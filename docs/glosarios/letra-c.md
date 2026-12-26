@@ -20,7 +20,14 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**493 términos**, con la versión simple y la técnica.
+**601 términos**, con la versión simple y la técnica.
+
+### cabildo
+
+Corporación municipal de las ciudades hispanoamericanas, con funciones de gobierno local y justicia.
+
+- **En simple:** El gobierno de una ciudad en la época colonial.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md), [15](../../curriculum/modulos/modulo-15.md)
 
 ### cadáver
 
@@ -56,6 +63,13 @@ Pérdida del derecho sobre una marca por causas como falta de uso o renovación,
 
 - **En simple:** Pérdida del registro de una marca.
 - **Módulos:** [62](../../curriculum/modulos/modulo-62.md)
+
+### caducidad de una verificación
+
+Plazo o hecho tras el cual un dato verificado debe revisarse nuevamente por la posibilidad de que haya cambiado.
+
+- **En simple:** Momento desde el cual ya no conviene confiar en una comprobación antigua.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
 
 ### caducidad del contrato
 
@@ -100,6 +114,13 @@ Operación que establece la relación entre las indicaciones de un equipo y los 
 - **En simple:** Comprobar un instrumento contra una referencia conocida.
 - **Módulos:** [37](../../curriculum/modulos/modulo-37.md), [38](../../curriculum/modulos/modulo-38.md)
 
+### calidad de una fuente
+
+Grado en que una fuente es pertinente, verificable y fiable atendidos su origen, método, vigencia y propósito.
+
+- **En simple:** Qué tan confiable es una fuente para cierto uso.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md), [16](../../curriculum/modulos/modulo-16.md)
+
 ### calidad indígena
 
 Condición jurídica acreditada conforme a la ley indígena, que otorga acceso a ciertos derechos y beneficios.
@@ -128,6 +149,13 @@ Operación de subsumir los hechos en una norma o institución jurídica determin
 - **En simple:** Decidir qué figura legal corresponde a los hechos de un caso.
 - **Módulos:** [82](../../curriculum/modulos/modulo-82.md)
 
+### calificador (modelo de Toulmin)
+
+Elemento que modula la fuerza de la pretensión, como probablemente o salvo que, en el modelo de Toulmin.
+
+- **En simple:** La expresión que indica cuán segura es la conclusión.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
 ### calumnia
 
 Delito contra el honor que consiste en imputar falsamente a otro un delito determinado, perseguible de oficio. Se distingue de la injuria, que ofende sin atribuir un delito específico.
@@ -142,6 +170,20 @@ Rama del Congreso Nacional integrada por diputados electos por voto popular, con
 
 - **En simple:** La cámara del Congreso cuyos miembros son elegidos por distritos y que fiscaliza al gobierno.
 - **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
+### cámara de origen
+
+Corporación en la que se inicia la tramitación de un proyecto y que cumple el primer trámite constitucional.
+
+- **En simple:** La cámara donde ingresa el proyecto.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md), [11](../../curriculum/modulos/modulo-11.md), [12](../../curriculum/modulos/modulo-12.md)
+
+### cámara revisora
+
+Corporación que conoce en segundo trámite el proyecto aprobado por la cámara de origen y puede aprobarlo, modificarlo o rechazarlo.
+
+- **En simple:** La segunda cámara que examina el proyecto.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md), [12](../../curriculum/modulos/modulo-12.md)
 
 ### cambio climático (derecho internacional)
 
@@ -185,6 +227,13 @@ Agrupación de viviendas precarias establecidas sin título sobre el terreno, su
 - **En simple:** Asentamiento informal de viviendas en terrenos sin autorización.
 - **Módulos:** [59](../../curriculum/modulos/modulo-59.md)
 
+### campo jurídico
+
+Concepto de Bourdieu sobre el ámbito de competencia entre agentes por el monopolio de decir qué es el Derecho.
+
+- **En simple:** El espacio social donde se disputa quién dice el Derecho.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
 ### canal de denuncias
 
 Mecanismo interno que permite reportar conductas ilícitas, con resguardo de la identidad del denunciante.
@@ -192,12 +241,35 @@ Mecanismo interno que permite reportar conductas ilícitas, con resguardo de la 
 - **En simple:** Medio seguro para que se informen irregularidades en una organización.
 - **Módulos:** [41](../../curriculum/modulos/modulo-41.md)
 
+### cancelación de datos
+
+Derecho u operación por la que se eliminan datos personales cuando carecen de fundamento legal, han caducado u opera otra causal.
+
+- **En simple:** Borrar datos personales cuando corresponde.
+- **No confundir con:** Bloqueo, que suspende sin borrar.
+- **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
+
 ### candidatura independiente
 
 Postulación de quien no está afiliado a un partido político, sujeta a requisitos de patrocinio o respaldo ciudadano.
 
 - **En simple:** La de una persona que se presenta sin pertenecer a un partido.
 - **Módulos:** [84](../../curriculum/modulos/modulo-84.md)
+
+### canon de interpretación
+
+Criterio admitido, como el gramatical, sistemático, histórico o teleológico, para atribuir significado a una norma.
+
+- **En simple:** Una pauta reconocida para fijar el sentido de un texto.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### canon (norma eclesiástica)
+
+Norma del derecho canónico, numerada en sus compilaciones y códigos.
+
+- **En simple:** Cada disposición del derecho de la Iglesia.
+- **No confundir con:** Con el canon de interpretación o el canon de arrendamiento.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
 
 ### capacidad
 
@@ -257,6 +329,14 @@ Inversión en empresas jóvenes con alto potencial de crecimiento, asumiendo un 
 - **En simple:** Dinero de inversionistas que apuestan por empresas nuevas con alto potencial.
 - **Módulos:** [49](../../curriculum/modulos/modulo-49.md)
 
+### capital propio tributario
+
+Diferencia entre activos y pasivos exigibles determinada conforme a las normas tributarias, utilizada entre otros fines como base de la patente municipal.
+
+- **En simple:** Patrimonio de un negocio calculado según las reglas tributarias; sirve de base para la patente.
+- **No confundir con:** Capital social inscrito y patrimonio contable.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
 ### capital social
 
 Cifra de aportes comprometidos por los socios que constituye el patrimonio inicial y límite de responsabilidad en algunas formas sociales.
@@ -306,6 +386,14 @@ Rasgos adquiridos por uso, daño o azar en la fabricación, cuyo valor identific
 - **En simple:** Marcas propias de un objeto que ayudan a distinguirlo de otros iguales.
 - **Módulos:** [37](../../curriculum/modulos/modulo-37.md), [93](../../curriculum/modulos/modulo-93.md)
 
+### carga de argumentación
+
+Exigencia de justificar que recae sobre quien se aparta de la interpretación evidente, de un precedente o de la regla general.
+
+- **En simple:** Quien propone la lectura menos obvia debe dar más razones.
+- **No confundir con:** Con la carga de la prueba.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
 ### carga de la prueba
 
 Regla que determina cuál parte debe acreditar determinados hechos y soporta las consecuencias adversas si no lo hace. Su distribución depende de la materia y de la naturaleza de los hechos.
@@ -326,6 +414,30 @@ Volumen de causas ingresadas, pendientes y terminadas por tribunal, que se usa p
 
 - **En simple:** Cantidad de causas que debe atender un tribunal.
 - **Módulos:** [79](../../curriculum/modulos/modulo-79.md)
+
+### carga jurídica
+
+Conducta facultativa cuya omisión produce un perjuicio o la pérdida de un beneficio para quien la tiene, sin que otro pueda exigirla.
+
+- **En simple:** Algo que conviene hacer para no perder una ventaja propia.
+- **No confundir con:** Con el deber jurídico.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### cargas públicas
+
+Sacrificios personales o patrimoniales exigidos en interés general, que deben repartirse con igualdad entre quienes deben soportarlos.
+
+- **En simple:** Costos u obligaciones que la vida en sociedad impone a las personas.
+- **No confundir con:** Tributos, que son solo una especie.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
+### cargo de exclusiva confianza
+
+Cargo cuya designación y remoción dependen de la libre decisión de la autoridad facultada para nombrar, sin concurso que asegure permanencia.
+
+- **En simple:** Cargo que dura mientras la autoridad que nombró mantenga su confianza en quien lo ocupa.
+- **No confundir con:** Cargo de carrera: su titular goza de estabilidad.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
 
 ### carpeta del caso ficticio
 
@@ -453,12 +565,26 @@ Recurso extraordinario que busca anular una sentencia por vicios de forma graves
 - **En simple:** Recurso que anula una sentencia por vicios del procedimiento.
 - **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
+### caso difícil
+
+Caso cuya solución no se desprende sin discusión de las normas por vaguedad, laguna, antinomia o conflicto de principios.
+
+- **En simple:** Un caso en que las reglas no dan una respuesta clara.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md), [04](../../curriculum/modulos/modulo-04.md)
+
 ### caso emblemático
 
 Caso de alta relevancia pública que impulsa reformas o cambios de práctica.
 
 - **En simple:** Caso muy conocido que provocó cambios o debates en el sistema.
 - **Módulos:** [81](../../curriculum/modulos/modulo-81.md)
+
+### caso fácil
+
+Caso cuya solución se sigue de normas claras y hechos no controvertidos.
+
+- **En simple:** Ninguna premisa se discute seriamente.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
 ### caso fortuito o fuerza mayor
 
@@ -467,12 +593,33 @@ Imprevisto a que no es posible resistir; exime de responsabilidad cuando impide 
 - **En simple:** Es un hecho imprevisible e imposible de resistir, como un terremoto.
 - **Módulos:** [14](../../curriculum/modulos/modulo-14.md), [19](../../curriculum/modulos/modulo-19.md), [21](../../curriculum/modulos/modulo-21.md)
 
+### casuismo
+
+Técnica normativa o de decisión que resuelve situaciones particulares sin formular reglas abstractas.
+
+- **En simple:** Regular caso por caso en vez de con reglas generales.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### catálogo de biblioteca
+
+Instrumento que describe y ubica las obras de una colección y permite buscarlas por autor, título o materia.
+
+- **En simple:** Registro de lo que una biblioteca tiene.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### catastro público de aguas
 
 Sistema de información a cargo de la autoridad de aguas que reúne antecedentes técnicos y jurídicos sobre cuencas, derechos y obras hidráulicas.
 
 - **En simple:** Base de datos oficial con información de las aguas y sus derechos.
 - **Módulos:** [58](../../curriculum/modulos/modulo-58.md)
+
+### categoría protegida
+
+Característica, como el sexo o la religión, respecto de la cual las diferencias de trato reciben especial protección o escrutinio.
+
+- **En simple:** Motivo de discriminación que la ley menciona especialmente.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### categoría sospechosa
 
@@ -487,6 +634,14 @@ Criterio de distinción presumido discriminatorio, que requiere justificación e
 
 - **En simple:** El lugar por donde corre un río o arroyo.
 - **Módulos:** [58](../../curriculum/modulos/modulo-58.md)
+
+### caución
+
+Obligación que se contrae para la seguridad de otra obligación, propia o ajena, como la fianza, la prenda o la hipoteca.
+
+- **En simple:** Garantía para asegurar que una obligación se cumplirá.
+- **No confundir con:** Fianza, que es solo una especie de caución.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
 
 ### caudal ecológico
 
@@ -622,6 +777,13 @@ Control estatal previo sobre contenidos que impide su difusión. Está proscrita
 
 - **En simple:** Que una autoridad revise y prohíba un contenido antes de que se publique.
 - **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
+### centralización
+
+Forma de organización administrativa en que las competencias se radican en órganos de alcance nacional y jerárquicamente unificados.
+
+- **En simple:** Concentrar las decisiones en los órganos centrales.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md), [13](../../curriculum/modulos/modulo-13.md)
 
 ### centro de cultivo
 
@@ -764,6 +926,22 @@ Fenómeno de difusión de modelos normativos, doctrinales y jurisprudenciales en
 - **En simple:** El paso de ideas y reglas jurídicas de unos países a otros.
 - **Módulos:** [72](../../curriculum/modulos/modulo-72.md)
 
+### circular administrativa
+
+Acto de alcance general mediante el cual un órgano instruye a sus funcionarios o a los sujetos fiscalizados, con la fuerza que le otorgue la ley que lo habilita.
+
+- **En simple:** Indicación general de un órgano sobre cómo interpretar o cumplir las reglas.
+- **No confundir con:** Ley o reglamento; y guía de recomendaciones sin fuerza obligatoria.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
+### circunscripción senatorial
+
+División territorial definida por la ley para elegir a los integrantes del Senado.
+
+- **En simple:** Territorio electoral en que se eligen senadores.
+- **No confundir con:** Distrito electoral, que se usa para elegir diputados.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
 ### circunstancia agravante
 
 Circunstancia modificatoria que aumenta la responsabilidad penal, como la alevosía o la reincidencia. Opera en la determinación de la pena conforme a las reglas legales de compensación.
@@ -799,12 +977,34 @@ Causas como el consentimiento, la legítima defensa, las contramedidas, la fuerz
 - **En simple:** Situaciones, como la legítima defensa o la fuerza mayor, que justifican una conducta que normalmente sería ilegal.
 - **Módulos:** [68](../../curriculum/modulos/modulo-68.md)
 
+### cita cruzada
+
+Error de fuente que consiste en invocar una norma o criterio auténtico fuera de su ámbito de aplicación, frecuente en respuestas generadas automáticamente.
+
+- **En simple:** Aplicar una regla que existe, pero en una materia donde no rige.
+- **No confundir con:** Cita inventada o alucinación: ahí la fuente no existe.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
+### cita de segunda mano
+
+Referencia a un texto conocido solo a través de una obra intermedia, que debe declararse como tal.
+
+- **En simple:** La que se toma de quien cita a otro, sin ver el original.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### cita legítima
 
 Excepción al derecho de autor que permite reproducir fragmentos para fines de comentario o crítica, con mención de fuente y autor.
 
 - **En simple:** Uso de un fragmento de una obra ajena indicando el autor, dentro de lo permitido.
 - **Módulos:** [62](../../curriculum/modulos/modulo-62.md)
+
+### cita recortada o fuera de contexto
+
+Reproducción parcial que omite contexto, condiciones o excepciones y altera el sentido de la fuente citada.
+
+- **En simple:** Fragmento verdadero que, separado del resto, parece decir algo que el texto no dice.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
 
 ### cita textual
 
@@ -842,6 +1042,14 @@ Tradición romano-germánica en la que predomina la ley codificada como fuente. 
 - **En simple:** Tradición jurídica donde la ley escrita y los códigos son la fuente principal.
 - **No confundir con:** Derecho civil: aquí designa una familia jurídica, no la rama que regula las relaciones privadas.
 - **Módulos:** [72](../../curriculum/modulos/modulo-72.md)
+
+### claridad
+
+Cualidad de un texto que permite a su lector identificar, comprender y usar la información con un esfuerzo razonable.
+
+- **En simple:** Facilidad con que el destinatario entiende qué dice un texto.
+- **No confundir con:** No equivale a brevedad.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
 ### clase de referencia
 
@@ -899,6 +1107,13 @@ Estipulación que expresa la autonomía de la voluntad en contratos internaciona
 - **En simple:** Parte de un contrato en que las partes acuerdan qué ley regirá.
 - **Módulos:** [69](../../curriculum/modulos/modulo-69.md), [71](../../curriculum/modulos/modulo-71.md)
 
+### cláusula de escape
+
+Estipulación de contornos abiertos que deja a la discreción de un contratante la exigibilidad o el alcance de una obligación.
+
+- **En simple:** Frase vaga que permite a una parte decidir sola si cumple.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
 ### cláusula de incumplimiento
 
 Estipulación que define los supuestos de incumplimiento y sus consecuencias, como exigibilidad anticipada, intereses, garantías o término del acuerdo.
@@ -919,6 +1134,14 @@ Estipulación según la cual el instrumento contiene el acuerdo completo sobre s
 
 - **En simple:** El contrato escrito reemplaza las conversaciones previas.
 - **Módulos:** [73](../../curriculum/modulos/modulo-73.md)
+
+### cláusula de ley aplicable
+
+Estipulación por la que las partes designan el ordenamiento que regulará su relación, dentro de los límites que las normas permitan.
+
+- **En simple:** Parte del contrato donde se elige qué derecho lo rige.
+- **No confundir con:** No fija qué tribunal conoce del conflicto.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
 ### cláusula de nación más favorecida
 
@@ -962,6 +1185,13 @@ Disposición formulada en términos abiertos que remite a estándares valorativo
 - **En simple:** Regla amplia que da al juez un criterio flexible.
 - **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
+### cláusula intangible
+
+Precepto que excluye determinadas materias o principios del poder de reforma constitucional.
+
+- **En simple:** Disposición que la propia Constitución declara imposible de reformar.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
 ### cláusula penal
 
 Avalúo anticipado de los perjuicios, en que una persona se sujeta a una pena para asegurar el cumplimiento de una obligación.
@@ -982,6 +1212,14 @@ Sanción administrativa que suspende o pone término al funcionamiento de un est
 
 - **En simple:** El cierre de un local o actividad por incumplir normas.
 - **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
+### clave de recuperación
+
+Indicio presente en el momento de recordar que facilita el acceso a una información aprendida.
+
+- **En simple:** Pista que ayuda a encontrar en la memoria lo guardado.
+- **No confundir con:** No confundir con las claves de acceso informáticas.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
 ### cliente libre
 
@@ -1046,6 +1284,13 @@ Realización conjunta del hecho por varias personas con división del trabajo y 
 
 - **En simple:** Son varias personas que cometen juntas el delito, repartiéndose las tareas.
 - **Módulos:** [30](../../curriculum/modulos/modulo-30.md)
+
+### cobertura
+
+Conjunto de riesgos, prestaciones y porcentajes de su costo que asume un sistema de protección o un asegurador.
+
+- **En simple:** La parte que el sistema o seguro financia.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### cobranza extrajudicial
 
@@ -1117,6 +1362,13 @@ Convención de derecho internacional privado adoptada por Estados americanos, co
 - **En simple:** Tratado americano antiguo con reglas para resolver conflictos entre leyes de distintos países.
 - **Módulos:** [69](../../curriculum/modulos/modulo-69.md)
 
+### código de marcas
+
+Sistema convencional y estable de señales usado para anotar un texto de modo consistente y recuperable.
+
+- **En simple:** Conjunto fijo de símbolos, cada uno con un significado.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
 ### Código del Trabajo
 
 Cuerpo normativo chileno que regula las relaciones individuales y colectivas entre empleadores y trabajadores, así como el procedimiento laboral. Se aplica a la mayoría de las relaciones de trabajo, con exclusiones y regímenes especiales.
@@ -1143,6 +1395,13 @@ Forma ejecutable del programa obtenida a partir del código fuente, también pro
 Característica del Derecho consistente en la posibilidad de imponer el cumplimiento de las normas, o sus consecuencias, mediante el aparato coactivo del Estado. Distingue al Derecho de otros órdenes normativos como la moral.
 
 - **En simple:** Posibilidad de que el Estado obligue por la fuerza a cumplir una norma o aplique una sanción.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### coerción
+
+Posibilidad de imponer el cumplimiento de una norma o de sus consecuencias mediante órganos autorizados, aun contra la voluntad del obligado.
+
+- **En simple:** La posibilidad de obligar a cumplir por una vía institucional.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
 ### cohecho
@@ -1179,6 +1438,21 @@ Establecimiento educacional que se financia directamente con aportes de los apod
 
 - **En simple:** Colegio financiado solo por las familias.
 - **Módulos:** [61](../../curriculum/modulos/modulo-61.md)
+
+### colisión de derechos
+
+Conflicto en que el ejercicio de un derecho fundamental afecta otro y exige armonizarlos o ponderarlos.
+
+- **En simple:** Choque entre derechos de personas distintas.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
+### colisión de principios
+
+Conflicto en que dos principios aplicables conducen a soluciones incompatibles y debe ponderarse cuál prevalece en el caso.
+
+- **En simple:** Cuando dos principios chocan en un caso concreto.
+- **No confundir con:** Con el conflicto de reglas.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
 ### colusión
 
@@ -1222,6 +1496,13 @@ Actividad de contratación a distancia por medios electrónicos, sujeta a debere
 - **En simple:** Compra y venta de bienes o servicios por internet.
 - **Módulos:** [56](../../curriculum/modulos/modulo-56.md)
 
+### comicios romanos
+
+Asambleas del pueblo en Roma que elegían magistrados y aprobaban las leyes propuestas por estos.
+
+- **En simple:** Las asambleas en que el pueblo romano votaba.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
 ### comisión
 
 Remuneración variable, calculada sobre un porcentaje del valor de operaciones concretadas por el trabajador.
@@ -1235,6 +1516,21 @@ Remuneración variable, calculada sobre un porcentaje del valor de operaciones c
 
 - **En simple:** Grupo creado para investigar y contar lo ocurrido durante graves violaciones de derechos humanos.
 - **Módulos:** [70](../../curriculum/modulos/modulo-70.md)
+
+### comisión especial
+
+Tribunal o instancia establecida después de los hechos o ad hoc para juzgar, contraria al derecho al juez natural.
+
+- **En simple:** Órgano creado para juzgar un caso o a personas determinadas, lo que está prohibido.
+- **No confundir con:** No confundir con las comisiones parlamentarias o técnicas.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
+### Comisión Experta
+
+Órgano de integrantes designados por el Congreso que elaboró el anteproyecto base para la deliberación del Consejo Constitucional.
+
+- **En simple:** Órgano del segundo proceso constituyente chileno que preparó un anteproyecto.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
 
 ### Comisión Interamericana de Derechos Humanos
 
@@ -1344,12 +1640,34 @@ Institución humanitaria imparcial con un mandato reconocido en los convenios de
 - **En simple:** Grupo de trabajadores y empresa que cuida la seguridad en el trabajo.
 - **Módulos:** [46](../../curriculum/modulos/modulo-46.md)
 
+### comité parlamentario
+
+Agrupación de parlamentarios, generalmente por afinidad política, que actúa como instancia de coordinación y representación ante la dirección de la corporación respectiva.
+
+- **En simple:** Grupo en que se organizan los parlamentarios para coordinar su trabajo en la Cámara o el Senado.
+- **No confundir con:** Comisión parlamentaria: órgano que estudia e informa proyectos o materias.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
+### Comité Técnico de Admisibilidad
+
+Instancia de juristas facultada para conocer requerimientos contra propuestas de norma que contravinieran las bases institucionales.
+
+- **En simple:** Órgano del segundo proceso constituyente que resolvía reclamos sobre normas contrarias a las bases.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
 ### common law
 
 Tradición de origen inglés basada en el precedente judicial y desarrollada por los tribunales, con menor peso de la codificación.
 
 - **En simple:** Tradición jurídica de países como Inglaterra y Estados Unidos, donde los jueces crean derecho con sus sentencias.
 - **Módulos:** [72](../../curriculum/modulos/modulo-72.md)
+
+### communis opinio doctorum
+
+Opinión mayoritaria de la doctrina que en el derecho común se invocaba como argumento de gran peso.
+
+- **En simple:** La opinión compartida por la mayoría de los doctores.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
 
 ### comodato
 
@@ -1422,6 +1740,28 @@ Competencia que se asigna dentro de tribunales del mismo tipo y jerarquía, seg�
 - **En simple:** Que el tribunal sea el correspondiente por el territorio.
 - **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
+### compilación
+
+Obra que recoge y ordena normas o textos jurídicos preexistentes, pudiendo adaptarlos.
+
+- **En simple:** Reunir textos antiguos en un cuerpo ordenado.
+- **No confundir con:** Con el código, que crea un cuerpo sistemático nuevo.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### compilación privada de normas
+
+Recopilación sin carácter oficial de textos normativos, útil para consulta pero que debe cotejarse con la publicación oficial.
+
+- **En simple:** Reunión de normas hecha por una editorial, institución o persona.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
+
+### complacencia de la inteligencia artificial
+
+Sesgo de un modelo generativo que adapta su contestación a las expectativas del usuario aun contra la evidencia.
+
+- **En simple:** Tendencia de una respuesta a dar la razón a quien pregunta.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### complementariedad
 
 Principio del Estatuto de Roma por el cual la Corte Penal Internacional interviene únicamente si el Estado competente no puede o no está dispuesto a investigar y juzgar genuinamente los crímenes.
@@ -1479,6 +1819,14 @@ Acuerdo en que las partes someten un conflicto ya existente al conocimiento de u
 - **En simple:** Acuerdo para someter un conflicto concreto a arbitraje.
 - **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
+### compromiso presupuestario
+
+Decisión formal de la autoridad que vincula una parte del presupuesto autorizado a una obligación determinada, previa a su devengo y pago.
+
+- **En simple:** Decisión que reserva parte del presupuesto para una obligación que habrá que pagar.
+- **No confundir con:** Devengo, en que nace la obligación de pagar, y egreso, que es el pago.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md), [14](../../curriculum/modulos/modulo-14.md)
+
 ### comunicación de no perseverar
 
 Decisión del fiscal, tras formalizar, de no continuar con la persecución por falta de fundamento para acusar. Se comunica al juez y permite a la víctima formular su acusación particular.
@@ -1492,6 +1840,13 @@ Mecanismo por el cual una víctima alega ante un comité de tratados la violaci�
 
 - **En simple:** Reclamo que una persona presenta ante un comité internacional cuando dice que su país violó sus derechos.
 - **Módulos:** [66](../../curriculum/modulos/modulo-66.md)
+
+### comunicación privada
+
+Intercambio de información destinado a personas específicas, protegido contra el acceso de terceros.
+
+- **En simple:** Mensaje dirigido a destinatarios determinados.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### comunidad
 
@@ -1548,6 +1903,14 @@ Miembro del concejo municipal electo por sufragio, que participa en las decision
 
 - **En simple:** El grupo de concejales que fiscaliza al alcalde y aprueba decisiones clave del municipio.
 - **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
+### concepto
+
+Representación intelectual del conjunto de notas que definen una clase, también llamado intensión.
+
+- **En simple:** La idea de los rasgos que algo debe reunir.
+- **No confundir con:** Con la extensión, que son los casos a que se aplica.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md), [06](../../curriculum/modulos/modulo-06.md)
 
 ### concepto jurídico indeterminado
 
@@ -1655,6 +2018,41 @@ Solución de la controversia por acuerdo, que el juez promueve y aprueba y que p
 - **En simple:** Acuerdo entre las partes propuesto por el juez para terminar el conflicto.
 - **Módulos:** [46](../../curriculum/modulos/modulo-46.md)
 
+### concilio
+
+Asamblea eclesiástica que delibera y legisla sobre doctrina y disciplina, fuente relevante del derecho canónico.
+
+- **En simple:** Reunión de obispos que toma decisiones.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### conclusión condicionada
+
+Conclusión cuya validez se supedita expresamente a la verificación de un hecho, texto o supuesto.
+
+- **En simple:** Una respuesta que depende de un dato o fuente aún por confirmar.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### conclusión de un argumento
+
+Enunciado cuya aceptación se pretende justificar mediante las premisas de un argumento.
+
+- **En simple:** La afirmación que se quiere establecer.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### conclusión proporcionada
+
+Conclusión cuyo grado de certeza y alcance corresponde a la solidez de las premisas y la evidencia.
+
+- **En simple:** La que afirma exactamente lo que el análisis permite.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
+### concordancia normativa
+
+Referencia entre preceptos que regulan materias conexas y ayudan a interpretarse conjuntamente.
+
+- **En simple:** Indicación de otra disposición relacionada con la que se lee.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
+
 ### concurso aparente de leyes
 
 Situación en que una misma conducta parece caer en varios tipos penales, pero solo uno la abarca por completo, según criterios como especialidad, consunción y subsidiariedad. No hay verdadero concurso de delitos.
@@ -1676,6 +2074,14 @@ Situación en que a un mismo sujeto se le imputan varios hechos delictivos, ya s
 - **En simple:** Es cuando una misma persona comete varios delitos y la ley decide cómo se suman o se combinan las penas.
 - **No confundir con:** No es el concurso aparente de leyes, donde varias normas parecen aplicables pero solo una rige.
 - **Módulos:** [30](../../curriculum/modulos/modulo-30.md), [31](../../curriculum/modulos/modulo-31.md)
+
+### concurso de selección
+
+Procedimiento competitivo que selecciona entre postulantes conforme a condiciones y criterios de evaluación previamente publicados.
+
+- **En simple:** Proceso con bases públicas, requisitos y etapas para elegir a quien ocupa un cargo o recibe un beneficio.
+- **No confundir con:** No confundir con el concurso de delitos ni con los procedimientos concursales de insolvencia.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
 ### concurso ideal
 
@@ -1704,6 +2110,27 @@ Modalidad que subordina el nacimiento o la extinción de un derecho a un hecho f
 
 - **En simple:** Un hecho futuro e incierto del que depende que un derecho nazca o desaparezca.
 - **Módulos:** [18](../../curriculum/modulos/modulo-18.md), [19](../../curriculum/modulos/modulo-19.md)
+
+### condición acumulativa
+
+Elemento de un supuesto normativo cuya concurrencia conjunta con los restantes es necesaria para que se produzca el efecto.
+
+- **En simple:** Requisito que debe cumplirse junto con todos los demás.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### condición alternativa
+
+Elemento de un supuesto normativo cuya concurrencia aislada es suficiente para producir el efecto previsto.
+
+- **En simple:** Requisito que basta por sí solo entre varias opciones.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### condición de refutación
+
+Criterio de método por el cual una conclusión indica las circunstancias que, de verificarse, obligarían a modificarla.
+
+- **En simple:** Decir qué dato haría cambiar la conclusión.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
 ### condición resolutoria
 
@@ -1777,12 +2204,27 @@ Reconocimiento que una parte hace en juicio de hechos que le son desfavorables. 
 - **En simple:** Cuando una parte reconoce ante el tribunal un hecho que le perjudica.
 - **Módulos:** [75](../../curriculum/modulos/modulo-75.md)
 
+### confesión religiosa
+
+Entidad que agrupa a quienes comparten una religión y puede contar con personalidad jurídica y autonomía propia.
+
+- **En simple:** Comunidad organizada en torno a una fe.
+- **No confundir con:** No confundir con la confesión como medio de prueba.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### confianza del testigo
 
 Grado de certeza que el declarante atribuye a su recuerdo; puede inflarse con la retroalimentación posterior y no debe tratarse por sí sola como prueba de exactitud.
 
 - **En simple:** La seguridad con que alguien afirma algo no garantiza que sea cierto.
 - **Módulos:** [81](../../curriculum/modulos/modulo-81.md)
+
+### confirmación selectiva
+
+Práctica de reunir o ponderar únicamente la información favorable a una hipótesis, omitiendo la contraria.
+
+- **En simple:** Buscar solo lo que apoya la propia idea.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [11](../../curriculum/modulos/modulo-11.md)
 
 ### conflicto de interés
 
@@ -1840,6 +2282,13 @@ Límite de la sana crítica constituido por afirmaciones científicas suficiente
 - **En simple:** Saber respaldado por la ciencia que el tribunal no puede contradecir al valorar la prueba.
 - **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [75](../../curriculum/modulos/modulo-75.md), [93](../../curriculum/modulos/modulo-93.md)
 
+### conocimiento común
+
+Información de dominio general dentro de una comunidad, que normalmente no requiere atribución a una fuente específica.
+
+- **En simple:** Dato ampliamente sabido y no discutido en el campo.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### conocimiento de embarque
 
 Título representativo de mercancías transportadas, con valor probatorio y de entrega.
@@ -1868,6 +2317,21 @@ Efecto que la norma atribuye a la realización de su supuesto de hecho: nacimien
 - **En simple:** Lo que la regla ordena que suceda cuando se da la situación que describe, como una obligación, un permiso o una sanción.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
+### consecuente
+
+Segunda parte de un enunciado condicional, que se afirma para el caso de cumplirse el antecedente.
+
+- **En simple:** La parte «entonces» de un condicional.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### Consejo Constitucional
+
+Órgano de elección popular encargado de debatir y aprobar, a partir del anteproyecto, el texto sometido a plebiscito.
+
+- **En simple:** Órgano electo del segundo proceso constituyente chileno que discutió y aprobó una propuesta.
+- **No confundir con:** No confundir con consejos constitucionales de otros países, que controlan la constitucionalidad.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
 ### Consejo de Derechos Humanos
 
 Órgano intergubernamental de las Naciones Unidas que examina situaciones de derechos humanos, dirige el examen periódico universal, y designa o supervisa los procedimientos especiales y las comisiones de investigación.
@@ -1881,6 +2345,14 @@ Cuerpo que asistía al monarca en materias legislativas, administrativas y judic
 
 - **En simple:** Organismo de la Corona que gobernaba los asuntos americanos desde España.
 - **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### consejo de la sociedad civil
+
+Órgano consultivo integrado por representantes de organizaciones sin fines de lucro, que emite opinión sobre materias del respectivo órgano sin decidir por él.
+
+- **En simple:** Instancia en que organizaciones ciudadanas opinan ante un órgano público.
+- **No confundir con:** El concejo municipal u otros órganos resolutivos.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md), [16](../../curriculum/modulos/modulo-16.md)
 
 ### Consejo de Seguridad
 
@@ -1987,6 +2459,13 @@ Depósito judicial de la suma o cosa debida, hecha por el deudor cuando el acree
 - **En simple:** Depositar lo debido ante el tribunal cuando el acreedor se niega a recibirlo.
 - **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
 
+### consilium
+
+Dictamen jurídico medieval emitido por un doctor sobre un caso concreto, a solicitud de partes o jueces.
+
+- **En simple:** Un dictamen sobre un caso pedido por partes o autoridades.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
 ### constatación de lesiones
 
 Evaluación médica que describe lesiones, su origen probable y su data, útil como antecedente en investigaciones penales.
@@ -2006,6 +2485,29 @@ Norma suprema del ordenamiento jurídico que organiza los poderes del Estado, es
 Constitución chilena que estructuró la república durante gran parte del siglo XIX, con predominio presidencial y sucesivas reformas.
 
 - **En simple:** Carta chilena del siglo XIX con un Ejecutivo fuerte y larga vigencia.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### Constitución en sentido formal
+
+Cuerpo normativo identificado como Constitución por su forma de establecimiento y reforma, distinto del de la legislación ordinaria.
+
+- **En simple:** El texto aprobado y reformado mediante un procedimiento especial.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
+### Constitución en sentido material
+
+Conjunto de normas y prácticas que organizan el poder y reconocen derechos fundamentales, con independencia de su forma.
+
+- **En simple:** Las reglas fundamentales de un Estado, estén donde estén.
+- **No confundir con:** No confundir con la Constitución en sentido formal.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
+### constitución imperial
+
+Disposición emanada del emperador, como edictos, decretos, rescriptos o mandatos, con fuerza normativa.
+
+- **En simple:** Una decisión del emperador romano con valor de norma.
+- **No confundir con:** Con la Constitución de un Estado.
 - **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
 
 ### Constitución material y formal
@@ -2086,6 +2588,14 @@ Introducción de material o alteración externa en un indicio durante su recolec
 - **En simple:** Cuando a una muestra le llega material ajeno y el resultado deja de ser confiable.
 - **Módulos:** [81](../../curriculum/modulos/modulo-81.md)
 
+### contaminación de materiales
+
+Propagación de un dato erróneo desde una fuente de estudio hacia los materiales derivados de ella.
+
+- **En simple:** Que un error se copie a las fichas, mapas o resúmenes hechos a partir de él.
+- **No confundir con:** No confundir con la contaminación ambiental ni con la de la escena del delito.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md), [07](../../curriculum/modulos/modulo-07.md), [10](../../curriculum/modulos/modulo-10.md)
+
 ### contaminación del testimonio
 
 Alteración del relato de un testigo por información posterior al hecho, preguntas sugestivas, conversaciones con otros testigos o exposición a la prensa.
@@ -2093,12 +2603,27 @@ Alteración del relato de un testigo por información posterior al hecho, pregun
 - **En simple:** Cuando lo que el testigo oye o ve después termina metido en su recuerdo.
 - **Módulos:** [81](../../curriculum/modulos/modulo-81.md)
 
+### contaminación temporal
+
+Error que consiste en aplicar un texto anterior, posterior o aún no vigente a hechos regidos por otra versión de la norma.
+
+- **En simple:** Usar para un caso una versión de la norma que no le corresponde por la fecha.
+- **No confundir con:** Efecto retroactivo dispuesto por una norma.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
 ### contaminador pagador
 
 Principio que internaliza las externalidades ambientales, haciendo recaer sobre quien genera la contaminación los costos de prevención, control y reparación, en lugar de la sociedad o el Estado.
 
 - **En simple:** Quien contamina o daña el ambiente debe hacerse cargo del costo de evitarlo o repararlo.
 - **Módulos:** [57](../../curriculum/modulos/modulo-57.md)
+
+### contaminante
+
+Sustancia, elemento, energía o combinación de ellos cuya presencia en ciertas concentraciones puede constituir un riesgo ambiental o sanitario.
+
+- **En simple:** Elemento o energía que puede poner en riesgo a las personas o al ambiente.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### contencioso administrativo
 
@@ -2121,6 +2646,20 @@ Escrito en que el demandado responde a la demanda, aceptándola, negándola o in
 - **En simple:** Respuesta del demandado a la demanda.
 - **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
+### contexto de la ley
+
+Conjunto de disposiciones, títulos y estructura del cuerpo legal que ilustra el sentido de cada parte.
+
+- **En simple:** Lo que rodea a una disposición y ayuda a entenderla.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### contexto de una norma extranjera
+
+Entorno jurídico y social que condiciona el funcionamiento de una institución y que debe considerarse al compararla.
+
+- **En simple:** Las instituciones, prácticas, costos y cultura que rodean una regla.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### contienda de competencia
 
 Conflicto entre autoridades políticas o administrativas y tribunales superiores de justicia sobre quién es competente, cuya solución se atribuye a un órgano distinto según el caso.
@@ -2142,6 +2681,13 @@ Introducción o extracción ilícita de mercancías eludiendo el control aduaner
 - **En simple:** Introducir o sacar mercancías del país evadiendo la aduana.
 - **Módulos:** [41](../../curriculum/modulos/modulo-41.md)
 
+### contraejemplo
+
+Caso que satisface las premisas o condiciones de una generalización y contradice su conclusión.
+
+- **En simple:** Un caso que demuestra que una afirmación general falla.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md), [14](../../curriculum/modulos/modulo-14.md), [15](../../curriculum/modulos/modulo-15.md)
+
 ### contraexamen
 
 Interrogatorio realizado por la contraparte de quien presentó al testigo, para cuestionar su credibilidad o precisar su relato. En los procedimientos orales, como el penal, suele admitirse formular preguntas sugestivas. Se desarrolla tras el examen directo y está sujeto a objeciones.
@@ -2149,6 +2695,13 @@ Interrogatorio realizado por la contraparte de quien presentó al testigo, para 
 - **En simple:** Las preguntas que el abogado de la otra parte hace al testigo para ponerlo a prueba.
 - **No confundir con:** Es distinto del examen directo, que hace quien presentó al testigo.
 - **Módulos:** [74](../../curriculum/modulos/modulo-74.md)
+
+### Contralor General de la República
+
+Jefatura superior de la Contraloría General de la República, encargada de dirigir el control de legalidad de los actos y la fiscalización de los recursos públicos.
+
+- **En simple:** La máxima autoridad de la Contraloría.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
 
 ### Contraloría General de la República
 
@@ -2178,12 +2731,35 @@ Pericia encargada para controlar método, datos o conclusiones de otra, pudiendo
 - **En simple:** Segundo informe experto que revisa o rebate el primero.
 - **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [37](../../curriculum/modulos/modulo-37.md), [75](../../curriculum/modulos/modulo-75.md)
 
+### contraprueba de una conclusión
+
+Búsqueda deliberada de evidencia o argumentos contrarios a una tesis antes de sostenerla.
+
+- **En simple:** Buscar datos para derribar la propia conclusión.
+- **No confundir con:** No confundir con la contraprueba rendida en un juicio.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
+
+### contrarius actus
+
+Principio según el cual dejar sin efecto o modificar un acto requiere, en general, competencia y formalidades equivalentes a las de su dictación, salvo regla distinta.
+
+- **En simple:** Idea de que un acto se deshace siguiendo formas semejantes a las usadas para hacerlo.
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
+
 ### contratación electrónica
 
 Contratación realizada por medios electrónicos, regida por reglas generales y por normas especiales de consumo y firma electrónica.
 
 - **En simple:** Son contratos celebrados por internet o medios digitales.
 - **Módulos:** [20](../../curriculum/modulos/modulo-20.md), [89](../../curriculum/modulos/modulo-89.md)
+
+### contratación pública
+
+Conjunto de procedimientos y contratos por los cuales los órganos públicos adquieren bienes, servicios u obras, bajo principios de legalidad, probidad, transparencia y competencia.
+
+- **En simple:** Compra de bienes o contratación de servicios por organismos del Estado.
+- **No confundir con:** Compra entre particulares; además no toda contratación estatal sigue el mismo régimen.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
 
 ### contratante de seguro
 
@@ -2483,6 +3059,13 @@ Contrato que requiere la entrega de la cosa para perfeccionarse.
 - **En simple:** Es el que se perfecciona solo al entregar la cosa, como el préstamo.
 - **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
+### contrato social
+
+Teoría que fundamenta la obligación política en un pacto, efectivo o hipotético, entre los miembros de la comunidad.
+
+- **En simple:** Un acuerdo, real o imaginado, que justifica la autoridad.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
 ### contrato solemne
 
 Contrato cuya validez exige el cumplimiento de formalidades que la ley establece.
@@ -2569,6 +3152,22 @@ Facultad policial de requerir la identificación de una persona en supuestos leg
 - **En simple:** Es cuando la policía pide a una persona que se identifique, en casos permitidos por la ley.
 - **Módulos:** [36](../../curriculum/modulos/modulo-36.md)
 
+### control de legalidad
+
+Examen de la conformidad de un acto o actuación con la Constitución, las leyes y demás normas, excluida la valoración de mérito u oportunidad.
+
+- **En simple:** Revisar que un acto respete el derecho, sin juzgar si fue conveniente.
+- **No confundir con:** Control de mérito.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
+### control de mérito
+
+Examen de la conveniencia u oportunidad de una decisión, que por regla general queda fuera o muy restringido en el control jurídico.
+
+- **En simple:** Revisar si una decisión fue conveniente u oportuna, no solo si fue legal.
+- **No confundir con:** Control de legalidad.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
 ### control de orden público
 
 Actividades de policía para el resguardo de la tranquilidad pública, con límites en derechos fundamentales.
@@ -2582,6 +3181,13 @@ Procedimiento que identifica versiones, autores, fechas y modificaciones para ev
 
 - **En simple:** Saber cuál es el borrador vigente y qué cambió.
 - **Módulos:** [73](../../curriculum/modulos/modulo-73.md)
+
+### control de vigencia
+
+Verificación de la vigencia, modificaciones y ámbito temporal de una norma antes de aplicarla o citarla.
+
+- **En simple:** Comprobar si un texto rige, en qué versión y desde cuándo.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md), [08](../../curriculum/modulos/modulo-08.md), [15](../../curriculum/modulos/modulo-15.md)
 
 ### control difuso
 
@@ -2597,6 +3203,30 @@ Proceso diseñado y ejecutado por la administración para dar seguridad razonabl
 - **En simple:** Procedimientos de una empresa para evitar errores y fraudes y cuidar sus recursos.
 - **Módulos:** [53](../../curriculum/modulos/modulo-53.md)
 
+### control judicial de actos administrativos
+
+Examen que ejerce un tribunal, a solicitud de parte, sobre la conformidad a derecho de la actuación administrativa, mediante las acciones y reclamaciones previstas.
+
+- **En simple:** Revisión por un tribunal de lo decidido por la autoridad.
+- **No confundir con:** Volver a fiscalizar o sustituir la decisión técnica del órgano.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
+### control obligatorio
+
+Control de constitucionalidad que la Constitución impone respecto de determinadas normas, de modo que deben remitirse al órgano competente sin necesidad de requerimiento de parte.
+
+- **En simple:** Revisión de ciertas normas que debe hacerse aunque nadie la pida.
+- **No confundir con:** Control facultativo: solo opera si alguien legitimado lo solicita.
+- **Módulos:** [11](../../curriculum/modulos/modulo-11.md)
+
+### control posterior
+
+Modalidad de control de constitucionalidad que recae sobre normas ya vigentes, habitualmente con ocasión de su aplicación o por impugnación de quien está facultado para ello.
+
+- **En simple:** Revisión de una norma que ya está vigente para saber si respeta la Constitución.
+- **No confundir con:** Control previo: opera antes de que la norma rija.
+- **Módulos:** [11](../../curriculum/modulos/modulo-11.md)
+
 ### control preventivo obligatorio
 
 Control de constitucionalidad previo a la promulgación al que están sometidas obligatoriamente ciertas materias, como las leyes orgánicas constitucionales, antes de su entrada en vigor.
@@ -2610,6 +3240,22 @@ Clasificación temporal del control de constitucionalidad: el preventivo opera d
 
 - **En simple:** El primero revisa una norma antes de que entre en vigor; el segundo, cuando ya rige.
 - **Módulos:** [11](../../curriculum/modulos/modulo-11.md)
+
+### control previo
+
+Modalidad de control de constitucionalidad que se ejerce sobre un proyecto o norma antes de su promulgación o entrada en vigencia, para impedir que rija lo contrario a la Constitución.
+
+- **En simple:** Revisión de si una norma respeta la Constitución antes de que empiece a regir.
+- **No confundir con:** Control posterior: se ejerce sobre normas que ya rigen.
+- **Módulos:** [11](../../curriculum/modulos/modulo-11.md)
+
+### control represivo
+
+Control de constitucionalidad que se ejerce sobre normas ya vigentes, con ocasión de su aplicación o en abstracto.
+
+- **En simple:** La revisión de una norma cuando ya está rigiendo.
+- **No confundir con:** Con el control preventivo, anterior a la vigencia.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
 ### control social
 
@@ -2676,6 +3322,13 @@ Pacto aprobado por el juez de garantía en la preparación del juicio, que tiene
 - **En simple:** Acuerdo de las partes para dar por probado un hecho y no discutirlo.
 - **No confundir con:** No es un reconocimiento de culpabilidad.
 - **Módulos:** [33](../../curriculum/modulos/modulo-33.md), [34](../../curriculum/modulos/modulo-34.md)
+
+### convencional constituyente
+
+Miembro electo de un órgano constituyente encargado de elaborar una propuesta de texto constitucional.
+
+- **En simple:** Integrante de la convención elegida para redactar una Constitución.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
 
 ### Convenio 169 de la OIT
 
@@ -2789,6 +3442,13 @@ Entidad asociativa que busca el beneficio común de sus socios, con gestión dem
 - **En simple:** Organización de personas que se unen para hacer actividades útiles a todas.
 - **Módulos:** [47](../../curriculum/modulos/modulo-47.md)
 
+### coordinar un texto legal
+
+Adecuación formal de remisiones, denominaciones y numeración dentro de un cuerpo normativo, sin alterar su sentido.
+
+- **En simple:** Ajustar referencias y nombres para que el texto no se contradiga.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
+
 ### copia bit a bit
 
 Duplicación sector por sector que conserva espacio no asignado y remanentes de archivos.
@@ -2860,6 +3520,21 @@ Profesional independiente que asesora y ofrece cobertura a los interesados en co
 
 - **En simple:** Intermediario que asesora y ayuda a contratar seguros.
 - **Módulos:** [55](../../curriculum/modulos/modulo-55.md)
+
+### correlación
+
+Asociación estadística entre variables, que por sí sola no demuestra una relación causal.
+
+- **En simple:** Dos cosas que varían juntas, sin que una cause la otra.
+- **No confundir con:** Con la causalidad.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
+### correlación de artículos
+
+Instrumento que relaciona los preceptos de un texto anterior con los que les corresponden en el texto refundido o nuevo.
+
+- **En simple:** Tabla que une la numeración antigua con la nueva.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
 
 ### correlación y causalidad
 
@@ -2989,6 +3664,13 @@ Conjunto de gastos, honorarios, tiempo y riesgos asociados a obtener el cumplimi
 - **En simple:** Lo que cuesta intentar cobrar, que puede superar lo recuperable.
 - **Módulos:** [83](../../curriculum/modulos/modulo-83.md)
 
+### costo directo de reproducción
+
+Gasto estrictamente necesario para reproducir y entregar lo solicitado, único cobro admisible cuando rige el principio de gratuidad.
+
+- **En simple:** Lo que cuesta copiar o entregar la información, y nada más.
+- **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
+
 ### costo total del crédito
 
 Indicador que informa al consumidor el costo completo de un crédito, incluyendo intereses, comisiones y gastos, para facilitar la comparación entre ofertas, según la normativa de consumo y bancaria.
@@ -3024,6 +3706,14 @@ Fuente del Derecho consistente en una práctica general y uniforme, repetida en 
 - **En simple:** Práctica repetida por la gente porque la considera obligatoria, que la ley reconoce en ciertos casos.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
+### cotejo con la fuente
+
+Verificación que contrasta un producto propio con el texto del que proviene para detectar omisiones y errores.
+
+- **En simple:** Comparar lo que uno produjo con la fuente original.
+- **No confundir con:** No confundir con el cotejo dactilar o genético.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
 ### cotejo dactilar
 
 Examen comparativo entre una huella indubitada y una dubitada para determinar si provienen de la misma persona, a cargo de un perito.
@@ -3044,6 +3734,13 @@ Aporte obligatorio que se destina al financiamiento del seguro de salud elegido 
 
 - **En simple:** Parte del sueldo que se destina a financiar la salud del trabajador.
 - **Módulos:** [60](../../curriculum/modulos/modulo-60.md)
+
+### cotización obligatoria
+
+Pago obligatorio calculado sobre la remuneración o renta, destinado a un sistema de seguridad social o salud.
+
+- **En simple:** Aporte que la ley puede exigir para financiar salud u otra protección social.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### cotización previsional
 
@@ -3100,6 +3797,13 @@ Crédito común, que se paga con lo que quede tras los preferentes.
 
 - **En simple:** Deuda sin garantía ni privilegio.
 - **Módulos:** [50](../../curriculum/modulos/modulo-50.md)
+
+### creencia
+
+Convicción profunda sobre lo religioso, moral o filosófico, protegida por la libertad de conciencia.
+
+- **En simple:** Convicción religiosa o filosófica.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### crestas papilares
 
@@ -3193,6 +3897,27 @@ Criterio de solución de antinomias por el cual la norma posterior deroga o desp
 - **En simple:** Si dos normas chocan, prevalece la más reciente.
 - **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
+### criterio de clasificación
+
+Propiedad o aspecto elegido para distribuir los elementos de un conjunto en categorías, que debe aplicarse de manera uniforme.
+
+- **En simple:** La pregunta que separa las ramas de una clasificación.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### criterio de comparación
+
+Parámetro uniforme aplicado a cada objeto de una comparación para que sus resultados sean contrastables.
+
+- **En simple:** Aspecto que se examina en todos los casos comparados.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
+### criterio de competencia
+
+Criterio que resuelve un conflicto según cuál fuente u órgano está habilitado para regular la materia.
+
+- **En simple:** Cada órgano o tipo de norma tiene su materia propia.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
 ### criterio de especialidad
 
 Criterio de solución de antinomias por el cual la norma especial prevalece sobre la general en el ámbito que regula.
@@ -3214,6 +3939,28 @@ Criterio de eficiencia potencial: un cambio es eficiente si los beneficiados pod
 - **En simple:** Un cambio es bueno si quienes ganan podrían compensar a quienes pierden, aunque no lo hagan.
 - **No confundir con:** Se distingue del óptimo de Pareto, que no admite perjudicados.
 - **Módulos:** [91](../../curriculum/modulos/modulo-91.md)
+
+### criterio de logro
+
+Descripción verificable del desempeño esperado, usada para evaluar un aprendizaje.
+
+- **En simple:** Lo observable que cuenta como bien hecho.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### criterio jerárquico
+
+Criterio de solución de antinomias que da preferencia a la norma superior sobre la inferior.
+
+- **En simple:** Gana la norma de mayor rango.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### criterio temporal
+
+Criterio de solución de antinomias que prefiere la norma posterior entre normas comparables.
+
+- **En simple:** Gana la norma más reciente.
+- **No confundir con:** Con el criterio jerárquico.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
 ### criterios de aceptación
 
@@ -3334,6 +4081,13 @@ Informe que el Presidente presenta al Congreso reunido en pleno sobre la situaci
 - **En simple:** El discurso anual del Presidente al Congreso sobre el estado del país.
 - **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
 
+### cuentadante
+
+Funcionario o persona que administra, recauda, invierte o custodia recursos públicos y responde de ellos mediante la rendición de cuentas.
+
+- **En simple:** Quien debe rendir cuenta del manejo de fondos o bienes públicos.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
 ### cuentas en participación
 
 Contrato en que el gestor actúa en su nombre y el partícipe aporta y comparte beneficios, sin personalidad jurídica propia.
@@ -3348,12 +4102,35 @@ Corporación de derecho privado que cumple funciones de servicio público de com
 - **En simple:** Institución voluntaria que combate incendios y atiende emergencias.
 - **Módulos:** [94](../../curriculum/modulos/modulo-94.md)
 
+### cuestión de constitucionalidad
+
+Planteamiento preciso que identifica la norma impugnada, la disposición constitucional que se estima infringida y la forma en que se produciría la contradicción, y que delimita lo que el tribunal debe resolver.
+
+- **En simple:** La duda u objeción concreta de que una norma choca con la Constitución.
+- **No confundir con:** Cuestión de legalidad: discute la conformidad con la ley, no con la Constitución.
+- **Módulos:** [11](../../curriculum/modulos/modulo-11.md)
+
 ### cuestión jurídica
 
 Problema normativo concreto que el tribunal o el analista debe resolver a partir de los hechos relevantes y de las alegaciones planteadas.
 
 - **En simple:** La pregunta de Derecho que el caso obliga a responder.
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### cuestión por resolver
+
+Punto de hecho o de derecho controvertido o incierto que un análisis debe identificar y decidir por separado.
+
+- **En simple:** Cada pregunta jurídica que hay que contestar.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
+### cuestión previa
+
+Planteamiento de que una acusación o petición no cumple los requisitos para ser tramitada, que se decide antes de examinar su mérito; es propio, entre otros, de la acusación constitucional.
+
+- **En simple:** Alegación que debe resolverse antes de entrar al fondo del asunto.
+- **No confundir con:** Defensa de fondo: discute si los hechos ocurrieron o constituyen infracción.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
 
 ### cuidado alternativo
 
@@ -3432,12 +4209,26 @@ Tercer elemento del concepto de delito: juicio de reproche al autor de un hecho 
 - **En simple:** Es la posibilidad de reprochar personalmente a alguien lo que hizo, porque pudo comportarse de otro modo.
 - **Módulos:** [30](../../curriculum/modulos/modulo-30.md)
 
+### culto
+
+Conjunto de ritos y prácticas con que se expresa una fe, individual o colectivamente, en público o en privado.
+
+- **En simple:** Actos de adoración o práctica religiosa.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### cultura jurídica
 
 Conjunto de valores, creencias y prácticas sobre el Derecho en una sociedad, interna cuando es de operadores y externa cuando es de la población.
 
 - **En simple:** Ideas y actitudes de la gente y de los juristas sobre el Derecho.
 - **Módulos:** [92](../../curriculum/modulos/modulo-92.md)
+
+### cumplimiento de la decisión
+
+Realización efectiva de lo ordenado por una sentencia o acuerdo, parte integrante de la tutela judicial.
+
+- **En simple:** Que lo resuelto se ejecute.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [11](../../curriculum/modulos/modulo-11.md)
 
 ### cumplimiento de la sentencia
 
@@ -3502,6 +4293,13 @@ Guarda que se otorga a quienes, siendo mayores de edad o menores emancipados, no
 
 - **En simple:** Protección legal de una persona mayor que no puede administrar sus bienes.
 - **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
+### cursiva
+
+Variante tipográfica que se emplea convencionalmente para títulos de obras, voces extranjeras o énfasis.
+
+- **En simple:** Letra inclinada usada para ciertos títulos o voces.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
 
 ### curva del olvido
 

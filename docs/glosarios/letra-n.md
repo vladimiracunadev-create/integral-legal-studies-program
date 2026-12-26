@@ -20,7 +20,15 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**66 términos**, con la versión simple y la técnica.
+**87 términos**, con la versión simple y la técnica.
+
+### nación
+
+Comunidad política a la que la Constitución atribuye la titularidad de la soberanía, ejercida por el pueblo y las autoridades establecidas.
+
+- **En simple:** El conjunto de personas en que reside la soberanía según la Constitución.
+- **No confundir con:** No confundir con Estado, que es la organización jurídica y política.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
 
 ### nacionalidad
 
@@ -185,6 +193,14 @@ Corriente que enfatiza la fuerza normativa de la Constitución, la importancia d
 - **En simple:** Enfoque que da gran peso a la Constitución y sus principios en todas las áreas del Derecho.
 - **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
+### nepotismo
+
+Uso de una posición de poder para beneficiar a familiares en nombramientos o decisiones, en desmedro del mérito y la imparcialidad.
+
+- **En simple:** Favorecer a parientes al repartir cargos o beneficios.
+- **No confundir con:** No es por sí mismo la denominación de una infracción específica.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
 ### net billing
 
 Mecanismo de generación distribuida que permite inyectar excedentes a la red y recibir una compensación por ellos; el régimen concreto se rige por la normativa sectorial vigente.
@@ -208,6 +224,14 @@ Principio que obliga a proveedores de acceso a tratar de forma no discriminatori
 - **No confundir con:** Neutralidad de red, entrada general.
 - **Módulos:** [63](../../curriculum/modulos/modulo-63.md)
 
+### neutralidad religiosa del Estado
+
+Principio de imparcialidad estatal frente a las religiones y convicciones.
+
+- **En simple:** Que el Estado trate las creencias sin preferir ni hostilizar ninguna.
+- **No confundir con:** No confundir con la neutralidad de red.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### nexo causal
 
 Relación entre la conducta y el resultado exigida en los delitos de resultado. Se analiza con teorías como la equivalencia de condiciones, corregida luego por criterios de imputación objetiva.
@@ -221,6 +245,21 @@ Relación de causalidad que debe acreditarse entre la acción u omisión atribui
 
 - **En simple:** La conexión entre la actuación del Estado y el daño.
 - **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
+### nexo de imputación
+
+Vínculo normativo por el cual, verificado el supuesto de hecho, debe seguirse la consecuencia jurídica prevista.
+
+- **En simple:** El «entonces» de la norma: une una condición con su consecuencia.
+- **No confundir con:** Con la causalidad natural.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### nivel de logro
+
+Categoría de una escala de evaluación que describe la calidad alcanzada en un criterio.
+
+- **En simple:** El grado de dominio que se demostró.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
 
 ### niveles de proposición
 
@@ -271,6 +310,20 @@ Principio que impide sancionar a una persona más de una vez por un mismo hecho,
 - **En simple:** Nadie debe ser castigado dos veces por el mismo hecho.
 - **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
 
+### norma aplicable
+
+Precepto vigente cuyo ámbito comprende los hechos analizados y que rige su solución.
+
+- **En simple:** La disposición que responde la pregunta del caso.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
+### norma complementaria
+
+Disposición que precisa el significado, ámbito o consecuencias de otra y se integra con ella para formar la regla aplicable.
+
+- **En simple:** La que define un término o completa el efecto de otra.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
 ### norma de calidad ambiental
 
 Norma que establece los valores de concentración o niveles máximos o mínimos permitidos de elementos, compuestos o contaminantes en el ambiente, cuyo objetivo es proteger la salud de la población y el patrimonio ambiental.
@@ -279,12 +332,34 @@ Norma que establece los valores de concentración o niveles máximos o mínimos 
 - **No confundir con:** Se confunde con la norma de emisión, que regula lo que sale de la fuente emisora.
 - **Módulos:** [57](../../curriculum/modulos/modulo-57.md)
 
+### norma de calidad y de emisión
+
+Disposiciones que establecen concentraciones o cantidades máximas de contaminantes en el entorno receptor o en el efluente de una fuente.
+
+- **En simple:** Reglas que fijan niveles admisibles en el ambiente o en lo que se descarga.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### norma de emisión
 
 Norma que fija la cantidad máxima de un contaminante permitida a una fuente emisora, medida en el efluente o emisión. Controla la fuente, a diferencia de la norma de calidad, que protege el ambiente receptor.
 
 - **En simple:** Es el límite de contaminantes que puede liberar una fuente, como una chimenea o una planta.
 - **Módulos:** [57](../../curriculum/modulos/modulo-57.md)
+
+### norma de remisión
+
+Disposición que no describe por sí sola toda la conducta o consecuencia, sino que la integra mediante el reenvío a otra norma que debe identificarse.
+
+- **En simple:** Regla que envía a otra para completar su contenido.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
+### norma especial
+
+Norma cuyo supuesto está comprendido en el de otra más amplia y que establece para él un tratamiento propio.
+
+- **En simple:** Una regla para un grupo de casos más acotado dentro de otro mayor.
+- **No confundir con:** Con la excepción, noción cercana que se define por apartarse de la regla.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
 ### norma fundamental
 
@@ -293,6 +368,13 @@ Concepto de la teoría pura del Derecho de Kelsen: norma supuesta, no puesta, qu
 - **En simple:** Idea de Kelsen de una norma básica que da validez a todo el sistema jurídico.
 - **No confundir con:** No es la Constitución misma.
 - **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
+### norma general
+
+Norma que se dirige a una clase de sujetos o de casos, sin individualizarlos, y se aplica cada vez que concurre su supuesto.
+
+- **En simple:** Una regla pensada para muchos casos o personas.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [08](../../curriculum/modulos/modulo-08.md)
 
 ### norma general antielusión
 
@@ -316,6 +398,13 @@ Norma aceptada por la comunidad internacional como inderogable, que sólo puede 
 - **En simple:** Regla tan fundamental que ningún acuerdo entre países puede dejarla sin efecto.
 - **Módulos:** [68](../../curriculum/modulos/modulo-68.md)
 
+### norma internacional
+
+Disposición que emana de tratados, costumbre u otras fuentes del derecho internacional y vincula a sus sujetos.
+
+- **En simple:** Regla que obliga a Estados en virtud de fuentes internacionales.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### norma jurídica
 
 Enunciado de deber ser, de carácter general y obligatorio, que vincula un supuesto de hecho con una consecuencia jurídica y cuya observancia puede exigirse mediante la coacción del Estado.
@@ -337,6 +426,13 @@ Disposición que sustituye, intercala, agrega o suprime partes de un texto vigen
 - **En simple:** Regla que cambia el texto de otra.
 - **Módulos:** [73](../../curriculum/modulos/modulo-73.md)
 
+### norma particular
+
+Norma que establece derechos u obligaciones para sujetos o casos individualizados.
+
+- **En simple:** Una regla que rige solo para personas determinadas, como un contrato o un fallo.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
 ### norma permisiva
 
 Norma que faculta a un sujeto para realizar o no una conducta, reconociéndole un ámbito de libertad dentro del Derecho. No impone un deber, sino que habilita su ejercicio.
@@ -351,6 +447,13 @@ Norma que veda una conducta determinada, de modo que su ejecución constituye un
 - **En simple:** Norma que prohíbe hacer algo.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
+### norma social
+
+Pauta de conducta compartida y respaldada por sanciones informales, sin necesidad de estar en una fuente jurídica.
+
+- **En simple:** Una expectativa de conducta que el grupo sostiene con aprobación o reproche.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
 ### norma supletoria
 
 Norma de derecho dispositivo que rige a falta de voluntad expresa de los interesados y puede ser modificada por ellos. Se contrapone a las normas imperativas o de orden público, que no admiten pacto en contrario.
@@ -358,6 +461,13 @@ Norma de derecho dispositivo que rige a falta de voluntad expresa de los interes
 - **En simple:** Norma que se aplica solo si las partes no acordaron algo distinto.
 - **No confundir con:** No confundir con una norma «subsidiaria» de otra fuente.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### norma transitoria
+
+Disposición que regula la aplicación de una reforma a situaciones pendientes o difiere su vigencia durante el cambio de régimen.
+
+- **En simple:** La regla que ordena el paso de un régimen antiguo a uno nuevo.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [07](../../curriculum/modulos/modulo-07.md)
 
 ### normas internacionales de información financiera
 
@@ -379,6 +489,35 @@ Instrumento de deuda convertible en capital bajo condiciones futuras. Mientras n
 
 - **En simple:** Préstamo que luego se convierte en acciones.
 - **Módulos:** [49](../../curriculum/modulos/modulo-49.md)
+
+### nota de duda
+
+Anotación que deja constancia de un punto no verificado, de su relevancia y de la fuente con que se resolvería.
+
+- **En simple:** Registro de lo que no se pudo comprobar y cómo se podría comprobar.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### nota de estudio
+
+Reelaboración personal y revisada de un contenido, con referencia a su fuente, destinada al aprendizaje y la consulta.
+
+- **En simple:** Texto rehecho con palabras propias sobre una idea o pasaje.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### nota de origen
+
+Referencia marginal de un texto actualizado que identifica la modificación que introdujo un pasaje.
+
+- **En simple:** Anotación que indica de qué norma proviene una frase o un precepto.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
+
+### notable abandono de deberes
+
+Causal de responsabilidad de determinadas autoridades por infracciones o inobservancias de entidad grave y reiterada a sus deberes esenciales, apreciada por el órgano competente.
+
+- **En simple:** Incumplimiento muy grave de las obligaciones del cargo, que permite remover a ciertas autoridades.
+- **No confundir con:** Un error aislado o una decisión discutible.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md), [15](../../curriculum/modulos/modulo-15.md)
 
 ### notario
 
@@ -414,6 +553,21 @@ Sustitución de una obligación por otra, que extingue la primera con sus acceso
 
 - **En simple:** Reemplazar una obligación por otra nueva, extinguiendo la anterior.
 - **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
+
+### Novelas de Justiniano
+
+Constituciones imperiales promulgadas con posterioridad al Código de Justiniano, muchas de ellas en griego.
+
+- **En simple:** Las leyes nuevas dictadas después de la compilación.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### núcleo de significado
+
+Zona de aplicación indiscutida de un término general, en la que no hay duda razonable de que el caso queda comprendido.
+
+- **En simple:** Los casos en que claramente se aplica una palabra o regla.
+- **No confundir con:** No es toda la norma: convive con una zona de penumbra.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
 ### nuda propiedad
 

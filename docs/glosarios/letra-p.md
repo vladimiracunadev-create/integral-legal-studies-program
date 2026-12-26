@@ -20,7 +20,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**351 términos**, con la versión simple y la técnica.
+**439 términos**, con la versión simple y la técnica.
 
 ### pacta sunt servanda
 
@@ -155,6 +155,13 @@ Anticipo de impuestos que se imputa contra el impuesto anual definitivo, calcula
 - **En simple:** Anticipo mensual de impuestos que las empresas pagan antes de la declaración anual.
 - **Módulos:** [51](../../curriculum/modulos/modulo-51.md)
 
+### palabra ancla
+
+Voz clave que actúa como pista de recuperación de un contenido más amplio ya estudiado.
+
+- **En simple:** Término que al verlo permite reconstruir una idea.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
 ### palacio de la memoria
 
 Técnica nemotécnica que asocia elementos a lugares de un itinerario familiar para recuperarlos en un orden determinado.
@@ -204,6 +211,13 @@ Vínculo entre personas que proviene de la consanguinidad, de la afinidad o de l
 - **En simple:** Lazo de familia entre personas, por sangre, por matrimonio o por adopción.
 - **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
+### parlamentarios en ejercicio
+
+Base de cómputo formada por los diputados o senadores que se encuentran desempeñando el cargo, distinta de la de los presentes.
+
+- **En simple:** Quienes ocupan efectivamente el cargo, base para calcular ciertas mayorías.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
 ### parque nacional
 
 Categoría de área protegida donde se preserva ecosistemas de interés, con uso limitado.
@@ -239,6 +253,13 @@ Sección de la sentencia que contiene los fundamentos de hecho y de derecho, la 
 - **En simple:** La parte donde el tribunal explica sus razones.
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
+### parte dogmática de la Constitución
+
+Sección de una Constitución que declara las bases del orden político y reconoce derechos, deberes y garantías.
+
+- **En simple:** Los principios, derechos y deberes que consagra.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
 ### parte expositiva
 
 Sección del fallo que identifica a las partes y sintetiza sus pretensiones, defensas y las actuaciones relevantes del proceso.
@@ -246,6 +267,13 @@ Sección del fallo que identifica a las partes y sintetiza sus pretensiones, def
 - **En simple:** La parte de la sentencia que resume quiénes litigan, qué piden y qué pasó en el juicio.
 - **No confundir con:** La parte considerativa razona; la expositiva solo relata.
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### parte orgánica de la Constitución
+
+Sección de una Constitución que organiza los poderes y órganos públicos, sus competencias y relaciones.
+
+- **En simple:** Las reglas sobre los órganos del Estado y sus atribuciones.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
 
 ### parte policial
 
@@ -331,12 +359,27 @@ Instalación o depósito abandonado o paralizado que constituye un riesgo para l
 - **En simple:** Es el daño o riesgo que una mina abandonada deja en el ambiente.
 - **Módulos:** [58](../../curriculum/modulos/modulo-58.md)
 
+### pasivo contingente
+
+Obligación posible, surgida de hechos pasados, cuya existencia o monto depende de sucesos futuros inciertos y que debe informarse.
+
+- **En simple:** Deuda que podría llegar a existir según lo que ocurra, como una demanda pendiente.
+- **No confundir con:** Pasivo cierto ya devengado.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
 ### pasivo del patrimonio
 
 Conjunto de deudas y obligaciones de contenido económico de una persona, que forman la parte negativa de su patrimonio.
 
 - **En simple:** Son las deudas y obligaciones que alguien debe.
 - **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [19](../../curriculum/modulos/modulo-19.md)
+
+### paso del ser al deber ser
+
+Error que deriva una conclusión normativa de premisas puramente descriptivas, sin premisa valorativa o normativa.
+
+- **En simple:** Sacar una obligación solo de una descripción de hechos.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
 ### patente comercial
 
@@ -430,6 +473,13 @@ Análisis de morfología y distribución de la sangre proyectada o transferida, 
 - **En simple:** Estudio de la forma de las manchas para reconstruir cómo se produjeron.
 - **Módulos:** [37](../../curriculum/modulos/modulo-37.md), [38](../../curriculum/modulos/modulo-38.md)
 
+### pauta de evaluación
+
+Instrumento que define de antemano los aspectos evaluados, sus niveles de logro y el puntaje asignado a cada uno.
+
+- **En simple:** Criterios con los que se corrige un trabajo o examen.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
 ### pena
 
 Sanción jurídica que el Estado impone, mediante sentencia firme, a quien ha cometido un delito. Se orienta por fines de prevención, retribución y reinserción según la teoría que se adopte.
@@ -443,6 +493,13 @@ Sanción que la ley impone en conjunto con la pena principal, como la suspensió
 
 - **En simple:** Es una pena adicional que se agrega automáticamente a la pena principal.
 - **Módulos:** [31](../../curriculum/modulos/modulo-31.md)
+
+### pena aflictiva
+
+Sanción penal de cierta gravedad a la que se asocian consecuencias sobre los derechos políticos.
+
+- **En simple:** Categoría de penas graves que afecta la ciudadanía.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
 
 ### pena privativa de libertad
 
@@ -464,6 +521,13 @@ Sanción que, cumplidos los requisitos legales, el tribunal impone en lugar de l
 
 - **En simple:** Es una pena que reemplaza la cárcel, como cumplir en libertad con controles o hacer trabajos para la comunidad.
 - **Módulos:** [31](../../curriculum/modulos/modulo-31.md), [43](../../curriculum/modulos/modulo-43.md)
+
+### pendiente de verificar
+
+Marca de método que identifica una afirmación sin fuente confirmada, para que no se use como establecida.
+
+- **En simple:** Un dato que no se pudo comprobar y se declara así.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md), [03](../../curriculum/modulos/modulo-03.md), [07](../../curriculum/modulos/modulo-07.md), [08](../../curriculum/modulos/modulo-08.md), [09](../../curriculum/modulos/modulo-09.md), [10](../../curriculum/modulos/modulo-10.md), [11](../../curriculum/modulos/modulo-11.md), [12](../../curriculum/modulos/modulo-12.md), [13](../../curriculum/modulos/modulo-13.md), [14](../../curriculum/modulos/modulo-14.md), [15](../../curriculum/modulos/modulo-15.md), [16](../../curriculum/modulos/modulo-16.md)
 
 ### pendiente resbaladiza
 
@@ -507,6 +571,13 @@ Beneficio del pilar solidario de pensiones. Su régimen vigente debe verificarse
 - **En simple:** Pensión básica que el Estado entrega a quienes cumplen ciertos requisitos.
 - **Módulos:** [87](../../curriculum/modulos/modulo-87.md)
 
+### penumbra
+
+Ámbito de indeterminación de un término general en el que la inclusión del caso es discutible y exige una justificación expresa.
+
+- **En simple:** Zona dudosa, donde hay razones para aplicar una regla y también para no aplicarla.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
 ### pequeña minería
 
 Actividad minera ejecutada por productores de menor escala, que cuenta con un régimen de fomento y asistencia estatal, sujeta a las normas generales de seguridad minera.
@@ -527,6 +598,22 @@ Cesación de la calidad de ciudadano por las causales que establece la Constituc
 
 - **En simple:** Que una persona deja de poder votar y ser elegida por una causa que fija la Constitución.
 - **Módulos:** [09](../../curriculum/modulos/modulo-09.md), [84](../../curriculum/modulos/modulo-84.md)
+
+### pérdida de la nacionalidad
+
+Terminación de la condición de nacional por las causales taxativas que fija la Constitución.
+
+- **En simple:** Extinción del vínculo de nacionalidad por causales determinadas.
+- **No confundir con:** No confundir con la pérdida de la ciudadanía.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
+### pérdida de oportunidad
+
+Partida de daño que indemniza la frustración de una posibilidad seria de obtener un beneficio o evitar un perjuicio, sin certeza de que el resultado se habría producido.
+
+- **En simple:** Daño que consiste en haber perdido la posibilidad de un resultado mejor.
+- **No confundir con:** Lucro cesante, que requiere certeza razonable de la ganancia.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
 
 ### perfil de ADN
 
@@ -562,6 +649,13 @@ Delimitación física del sitio del suceso que restringe el acceso de personas y
 
 - **En simple:** Zona acordonada para que nadie ingrese y altere la escena.
 - **Módulos:** [37](../../curriculum/modulos/modulo-37.md)
+
+### periodización
+
+Operación metodológica que delimita períodos históricos según rasgos comunes y criterios que deben explicitarse.
+
+- **En simple:** Dividir la historia en etapas para estudiarla.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
 
 ### peritaje antropológico
 
@@ -647,6 +741,21 @@ Acto administrativo otorgado por la Dirección de Obras Municipales que habilita
 - **En simple:** Es la autorización de la municipalidad para construir.
 - **Módulos:** [59](../../curriculum/modulos/modulo-59.md)
 
+### permiso débil
+
+Situación de una conducta permitida solo porque el sistema no contiene una norma que la prohíba.
+
+- **En simple:** No hay norma que prohíba.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### permiso fuerte
+
+Permiso que resulta de una norma que faculta o autoriza la conducta.
+
+- **En simple:** Hay una norma que autoriza expresamente.
+- **No confundir con:** Con el permiso débil.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
 ### permiso laboral
 
 Derecho del trabajador a ausentarse con goce de remuneración en casos previstos por ley, como nacimiento de un hijo, matrimonio o fallecimiento de familiares cercanos.
@@ -661,6 +770,13 @@ Período de permiso posterior al descanso postnatal, con subsidio, que puede eje
 - **En simple:** Tiempo adicional de descanso tras el parto, que puede usar la madre o el padre.
 - **Módulos:** [44](../../curriculum/modulos/modulo-44.md)
 
+### permitido
+
+Calificación deóntica de una conducta que puede realizarse sin infringir la norma, expresa o implícitamente.
+
+- **En simple:** Algo que no está prohibido.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
 ### permuta
 
 Contrato en que las partes se obligan a dar una especie o cuerpo cierto por otra. Se rige, en lo pertinente, por las reglas de la compraventa.
@@ -674,6 +790,13 @@ Parte final del discurso que recapitula los argumentos y mueve a decidir.
 
 - **En simple:** Cierre de un discurso que resume y apela a la decisión.
 - **Módulos:** [95](../../curriculum/modulos/modulo-95.md)
+
+### perpetración
+
+Realización de la conducta delictiva, relevante para determinar la ley aplicable en el tiempo y la responsabilidad.
+
+- **En simple:** El momento o acto de cometer un delito.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
 ### persona
 
@@ -775,12 +898,26 @@ Unidad de medida de la concesión minera de explotación, expresada en un sólid
 - **En simple:** Es el terreno concreto sobre el que se tiene el derecho a explotar una mina.
 - **Módulos:** [58](../../curriculum/modulos/modulo-58.md)
 
+### pertinencia
+
+Relación de relevancia entre una premisa o prueba y la conclusión que pretende apoyar.
+
+- **En simple:** Que la razón tenga que ver con lo que se quiere concluir.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
 ### pertinencia de ingreso
 
 Consulta que el titular puede formular a la autoridad ambiental para que determine si un proyecto o su modificación debe someterse al sistema de evaluación; el pronunciamiento es de carácter administrativo y puede ser revisado.
 
 - **En simple:** Consulta previa para saber si un proyecto o su modificación necesita pasar por evaluación ambiental.
 - **Módulos:** [57](../../curriculum/modulos/modulo-57.md)
+
+### perturbación de un derecho
+
+Turbación que entorpece el ejercicio legítimo de un derecho sin suprimirlo, distinta de la privación y la amenaza.
+
+- **En simple:** Alteración o molestia en su ejercicio.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### pesca artesanal
 
@@ -867,6 +1004,14 @@ Apropiación de la obra ajena sin atribución. Constituye falta ética y puede t
 - **En simple:** Presentar ideas o palabras de otro como propias.
 - **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
 
+### plan de cumplimiento
+
+Programa de medidas, con responsables y plazos, para volver al cumplimiento normativo, que cuando la ley lo regula puede incidir en el procedimiento sancionatorio.
+
+- **En simple:** Conjunto de acciones que un fiscalizado propone para corregir sus incumplimientos.
+- **No confundir con:** Programa de cumplimiento preventivo interno de una empresa.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
 ### plan de desarrollo profesional
 
 Programa personal que fija objetivos de competencias, acciones, recursos y plazos de revisión a partir de una evaluación del desempeño.
@@ -937,6 +1082,13 @@ Instrumento de planificación que regula áreas metropolitanas con funciones sup
 - **En simple:** Plan que ordena el territorio de una gran área urbana compuesta de varias comunas.
 - **Módulos:** [59](../../curriculum/modulos/modulo-59.md)
 
+### planificación hacia atrás
+
+Método de planificación que fija primero el resultado y su plazo y deriva de allí la secuencia de actividades previas.
+
+- **En simple:** Ordenar las tareas partiendo de la fecha límite hasta hoy.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
 ### planificación tributaria
 
 Organización lícita de las operaciones para optimizar la carga tributaria dentro de los márgenes de la ley, con razones económicas reales.
@@ -960,6 +1112,13 @@ Modalidades de designación de funcionarios: la planta corresponde a cargos perm
 - **No confundir con:** Se confunde con el contrato laboral común, que es del Código del Trabajo.
 - **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
 
+### plantilla
+
+Formato preestablecido con contenido fijo y variables, que debe revisarse frente al caso y a la norma vigente antes de cada uso.
+
+- **En simple:** Documento modelo que se reutiliza y puede quedar desactualizado.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md), [16](../../curriculum/modulos/modulo-16.md)
+
 ### plataforma continental
 
 Lecho y subsuelo marino prolongación natural del territorio, en que el Estado ejerce derechos sobre recursos.
@@ -982,12 +1141,41 @@ Modalidad que consiste en un hecho futuro y cierto del que depende el ejercicio 
 - **No confundir con:** Se diferencia de la condición, que es incierta.
 - **Módulos:** [18](../../curriculum/modulos/modulo-18.md), [19](../../curriculum/modulos/modulo-19.md)
 
+### plazo crítico
+
+Término que condiciona la estrategia de un asunto porque su vencimiento compromete derechos o actuaciones.
+
+- **En simple:** El plazo que vence primero o cuya pérdida no tiene remedio.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
+### plazo de reserva
+
+Duración de la calificación de reserva o secreto de un acto o documento, transcurrida la cual puede accederse a él salvo prórroga o excepción.
+
+- **En simple:** Tiempo durante el cual una información se mantiene reservada o secreta.
+- **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
+
+### plazo fatal
+
+Plazo cuyo solo vencimiento extingue la facultad de realizar la actuación, sin necesidad de declaración ni de petición de la contraparte.
+
+- **En simple:** Plazo que, una vez vencido, hace perder la posibilidad de actuar.
+- **No confundir con:** Plazo no fatal, que permite actuar mientras no se declare la rebeldía u otra consecuencia.
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md), [15](../../curriculum/modulos/modulo-15.md)
+
 ### plazo procesal
 
 Término dentro del cual debe realizarse un acto en el proceso. Su incumplimiento puede acarrear caducidad o preclusión.
 
 - **En simple:** Tiempo que la ley da para realizar un acto en el juicio, como apelar.
 - **Módulos:** [78](../../curriculum/modulos/modulo-78.md)
+
+### plazo razonable
+
+Garantía de que un proceso se resuelva sin dilaciones indebidas, valorada según la complejidad, la conducta de los intervinientes y la afectación.
+
+- **En simple:** Una duración que no sea excesiva.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### plazo suspensivo y extintivo
 
@@ -1011,12 +1199,35 @@ Mecanismo de democracia directa por el cual el cuerpo electoral ratifica o recha
 - **En simple:** Votación en que la ciudadanía aprueba o rechaza un texto de Constitución o una reforma importante.
 - **Módulos:** [09](../../curriculum/modulos/modulo-09.md), [84](../../curriculum/modulos/modulo-84.md)
 
+### plebiscito de salida
+
+Consulta ciudadana que ratifica o rechaza el texto elaborado por un órgano constituyente.
+
+- **En simple:** Votación final para aprobar o rechazar una propuesta de Constitución.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
+### pluralismo
+
+Principio que protege la coexistencia de opiniones, organizaciones y medios diversos en la vida democrática.
+
+- **En simple:** Diversidad de voces y posiciones.
+- **No confundir con:** No confundir con el pluralismo jurídico.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [11](../../curriculum/modulos/modulo-11.md)
+
 ### pluralismo jurídico
 
 Coexistencia de ordenamientos jurídicos distintos, como el estatal y el indígena.
 
 - **En simple:** Existencia de varios sistemas de normas en un mismo territorio.
 - **Módulos:** [85](../../curriculum/modulos/modulo-85.md)
+
+### pluralismo normativo
+
+Coexistencia en un espacio social de sistemas normativos distintos que pueden superponerse o entrar en conflicto.
+
+- **En simple:** Varios órdenes de reglas conviven en un mismo lugar.
+- **No confundir con:** Con el pluralismo jurídico, referido a órdenes reputados jurídicos.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
 ### población de referencia
 
@@ -1146,6 +1357,14 @@ Orientación de la política criminal que privilegia respuestas punitivas de efe
 - **En simple:** Responder a un caso que causa conmoción endureciendo penas sin estudiar si sirve.
 - **Módulos:** [81](../../curriculum/modulos/modulo-81.md)
 
+### portabilidad de datos
+
+Derecho del titular a obtener sus datos en un formato estructurado y de uso común y a transmitirlos a otro responsable, en los casos previstos.
+
+- **En simple:** Derecho a recibir los datos propios o hacer que se trasladen a otro proveedor.
+- **No confundir con:** Portabilidad numérica en telefonía.
+- **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
+
 ### portabilidad numérica
 
 Derecho del usuario a conservar su numeración al cambiar de prestador, regulado por la ley.
@@ -1239,6 +1458,36 @@ En negociación, posición es la demanda declarada y interés la necesidad subya
 - **En simple:** La posición es lo que alguien exige; el interés es la necesidad o razón que hay detrás.
 - **Módulos:** [74](../../curriculum/modulos/modulo-74.md), [95](../../curriculum/modulos/modulo-95.md)
 
+### posición original
+
+Situación hipotética de Rawls en que se escogen principios de justicia tras un velo de ignorancia.
+
+- **En simple:** Imaginar elegir las reglas sin saber qué lugar ocuparás.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
+### positivación
+
+Incorporación de un valor o pretensión moral al ordenamiento mediante normas jurídicas.
+
+- **En simple:** Convertir una exigencia moral en Derecho escrito.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
+### positivismo excluyente
+
+Variante del positivismo según la cual la identificación del Derecho depende solo de fuentes sociales, sin juicios morales.
+
+- **En simple:** La validez nunca depende de argumentos morales.
+- **No confundir con:** Con el positivismo incluyente.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
+### positivismo incluyente
+
+Variante del positivismo que admite que la regla de reconocimiento incorpore criterios morales de validez.
+
+- **En simple:** La moral puede ser criterio de validez si el propio sistema lo dispone.
+- **No confundir con:** Con el positivismo excluyente.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
 ### positivismo jurídico
 
 Corriente que separa el concepto de Derecho de su valoración moral: una norma es jurídica por haber sido creada conforme a criterios establecidos por el propio ordenamiento, no por su contenido justo.
@@ -1253,12 +1502,36 @@ Probabilidad de rechazar la hipótesis nula cuando es falsa; depende del tamaño
 - **En simple:** Capacidad de un estudio para detectar un efecto cuando existe.
 - **Módulos:** [93](../../curriculum/modulos/modulo-93.md)
 
+### potestad
+
+Poder jurídico que habilita a su titular para crear, modificar o extinguir situaciones de otros, ejercido en interés ajeno o público y dentro de límites.
+
+- **En simple:** Un poder reconocido por el Derecho para producir efectos sobre otros sin pedirles permiso.
+- **No confundir con:** Con el derecho subjetivo, que se ejerce en interés propio.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [03](../../curriculum/modulos/modulo-03.md), [04](../../curriculum/modulos/modulo-04.md), [12](../../curriculum/modulos/modulo-12.md), [13](../../curriculum/modulos/modulo-13.md), [14](../../curriculum/modulos/modulo-14.md)
+
 ### potestad administrativa
 
 Poder jurídico otorgado por el ordenamiento a un órgano administrativo para producir efectos jurídicos en la esfera de los particulares, sujeto al principio de legalidad.
 
 - **En simple:** El poder que la ley da a un organismo público para decidir o actuar.
 - **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
+
+### potestad discrecional
+
+Poder cuyo ejercicio admite valorar circunstancias y optar entre alternativas jurídicamente válidas, dentro de la competencia, el fin legal, la motivación y el control judicial.
+
+- **En simple:** Margen que la ley da a la autoridad para elegir entre opciones, sin permitirle actuar a su antojo.
+- **No confundir con:** Arbitrariedad: decidir sin fundamento; y potestad reglada.
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md), [14](../../curriculum/modulos/modulo-14.md)
+
+### potestad normativa
+
+Poder jurídico atribuido a un órgano o sujeto para crear, modificar o derogar normas dentro de su competencia.
+
+- **En simple:** El poder de dictar normas.
+- **No confundir con:** Con la potestad reglamentaria, que es una de sus formas.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
 ### potestad reglada
 
@@ -1274,6 +1547,22 @@ Atribución de ciertas autoridades, principalmente el Presidente de la Repúblic
 
 - **En simple:** La facultad del Presidente de dictar normas para ejecutar las leyes, de rango inferior a ellas.
 - **Módulos:** [12](../../curriculum/modulos/modulo-12.md), [13](../../curriculum/modulos/modulo-13.md)
+
+### potestad reglamentaria autónoma
+
+Facultad normativa del Presidente de la República para regular, sin una ley previa que desarrollar, las materias que la Constitución no ha reservado al dominio legal.
+
+- **En simple:** Poder del Presidente para dictar reglamentos sobre materias que no están reservadas a la ley.
+- **No confundir con:** Potestad reglamentaria de ejecución: desarrolla una ley y debe respetarla.
+- **Módulos:** [11](../../curriculum/modulos/modulo-11.md), [12](../../curriculum/modulos/modulo-12.md)
+
+### potestad reglamentaria de ejecución
+
+Facultad normativa que permite dictar reglamentos, decretos e instrucciones necesarios para aplicar una ley, sin contradecirla, ampliarla ni restringirla.
+
+- **En simple:** Poder de dictar reglamentos que detallan cómo se aplica una ley.
+- **No confundir con:** Potestad reglamentaria autónoma: regula materias fuera del dominio legal.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
 
 ### potestad sancionadora
 
@@ -1332,6 +1621,13 @@ Distinción propia del common law: el precedente vinculante debe ser seguido por
 - **En simple:** Un fallo anterior puede obligar a un tribunal a seguirlo, o solo servirle de guía.
 - **Módulos:** [72](../../curriculum/modulos/modulo-72.md)
 
+### precepto legal
+
+Enunciado o parte de un texto con rango de ley que puede identificarse e impugnarse o aplicarse de manera separada.
+
+- **En simple:** Una disposición concreta contenida en una ley.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [11](../../curriculum/modulos/modulo-11.md)
+
 ### precio
 
 Contraprestación en dinero que el comprador paga al vendedor, que debe ser real, serio y determinado o determinable.
@@ -1345,6 +1641,14 @@ Precios pactados en operaciones entre partes relacionadas, que deben ajustarse a
 
 - **En simple:** Precios entre empresas del mismo grupo, que deben ser similares a los del mercado.
 - **Módulos:** [51](../../curriculum/modulos/modulo-51.md)
+
+### precisión
+
+Cualidad de un enunciado que delimita su contenido de modo que reduce las interpretaciones no pretendidas.
+
+- **En simple:** Cuánto descarta un texto las lecturas que no se querían.
+- **No confundir con:** No equivale a claridad: un texto preciso puede ser difícil de entender.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
 ### predio dominante y sirviente
 
@@ -1381,6 +1685,21 @@ Pregunta que no sugiere la respuesta y permite al testigo narrar libremente. Es 
 - **En simple:** Pregunta que deja al testigo explicar con sus propias palabras, como «¿qué ocurrió luego?».
 - **Módulos:** [74](../../curriculum/modulos/modulo-74.md)
 
+### pregunta auxiliar
+
+Interrogante subordinada que descompone el problema de investigación en partes abordables.
+
+- **En simple:** Pregunta menor que hay que resolver para contestar la principal.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
+### pregunta cargada
+
+Interrogante que incorpora una premisa discutible de modo que cualquier respuesta parece aceptarla.
+
+- **En simple:** La que da por probado lo que habría que probar.
+- **No confundir con:** No confundir con la pregunta sugestiva de un interrogatorio.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### pregunta cerrada
 
 Pregunta que limita la respuesta a una afirmación, negación o dato concreto. Es útil para precisar hechos y controlar al testigo, especialmente en el contraexamen.
@@ -1416,11 +1735,83 @@ Conjunto de reglas legales que ordenan el pago a los acreedores según la clase 
 - **En simple:** Es el orden en que se pagan las deudas cuando no alcanza para todos.
 - **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
 
+### prelación de fuentes
+
+Secuencia establecida para acudir a las distintas fuentes normativas cuando la preferente no resuelve el caso.
+
+- **En simple:** El orden en que se deben consultar las fuentes.
+- **No confundir con:** Con la prelación de créditos.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
 ### premisa
 
 Proposición que sirve de punto de partida o de apoyo en un argumento. En el silogismo jurídico hay una premisa mayor normativa y una menor fáctica.
 
 - **En simple:** Afirmación de la que parte un argumento para llegar a una conclusión.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### premisa escondida
+
+Supuesto no explicitado del que depende una pregunta o argumento y que debe examinarse.
+
+- **En simple:** Afirmación que se da por cierta sin decirlo.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
+### premisa fáctica
+
+Enunciado sobre los hechos del caso que se usa como premisa y requiere respaldo probatorio.
+
+- **En simple:** Lo que se afirma que ocurrió.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### premisa mayor
+
+En el silogismo jurídico, enunciado normativo que asocia un supuesto con una consecuencia.
+
+- **En simple:** La regla general de la que parte el razonamiento jurídico.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### premisa menor
+
+En el silogismo jurídico, enunciado que subsume los hechos probados en el supuesto de la norma.
+
+- **En simple:** La afirmación de que en el caso ocurrió el hecho de la regla.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### premisa normativa
+
+Enunciado que expresa la norma aplicada en un argumento jurídico.
+
+- **En simple:** La regla de la que parte el razonamiento.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### premisa oculta
+
+Proposición no expresada de la que depende la validez de un razonamiento o la formulación de una pregunta, y que conviene explicitar y verificar.
+
+- **En simple:** Supuesto que un argumento o pregunta da por cierto sin decirlo.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
+### premisa tácita
+
+Premisa necesaria para la validez de un argumento que no se formula expresamente.
+
+- **En simple:** Una idea que se usa sin decirla.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### premisas convergentes y conjuntas
+
+Estructura en que varias premisas justifican la conclusión solo consideradas en conjunto.
+
+- **En simple:** Razones que solo apoyan cuando van unidas.
+- **No confundir con:** Con las premisas independientes.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### premisas independientes
+
+Estructura en que cada premisa ofrece apoyo propio a la conclusión, aunque se retiren las demás.
+
+- **En simple:** Razones que apoyan cada una por sí sola.
 - **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
 ### prenatal y postnatal
@@ -1522,6 +1913,13 @@ Modo de extinguir la facultad del Fisco para revisar, liquidar o cobrar tributos
 - **En simple:** Pérdida del derecho del Fisco de cobrar o del contribuyente de pedir por el paso del tiempo.
 - **Módulos:** [51](../../curriculum/modulos/modulo-51.md), [52](../../curriculum/modulos/modulo-52.md)
 
+### presidencialismo
+
+Sistema de gobierno en que el jefe del Estado y del gobierno se elige separadamente y no depende de la confianza parlamentaria.
+
+- **En simple:** El presidente gobierna con independencia del Congreso.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md), [09](../../curriculum/modulos/modulo-09.md)
+
 ### Presidente de la República (atribuciones)
 
 Conjunto de competencias del jefe de Estado y de gobierno: administración del país, colegislación, potestad reglamentaria, nombramientos y conducción de relaciones exteriores, entre otras.
@@ -1542,6 +1940,13 @@ Objeto de la obligación, consistente en una conducta del deudor que puede ser d
 
 - **En simple:** Es lo que debe cumplir el deudor: dar, hacer o no hacer algo.
 - **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
+
+### prestaciones básicas uniformes
+
+Estándar homogéneo de beneficios de seguridad social a cuyo acceso se dirige la acción estatal, sea que se otorguen por entidades públicas o privadas.
+
+- **En simple:** El mínimo común de beneficios que el Estado debe orientarse a garantizar.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### prestaciones mutuas
 
@@ -1564,12 +1969,35 @@ Persona natural o jurídica que presta servicios turísticos, sujeta a registro 
 - **En simple:** Persona o empresa que ofrece hospedaje, viajes o excursiones.
 - **Módulos:** [65](../../curriculum/modulos/modulo-65.md)
 
+### préstamo lingüístico
+
+Incorporación de una voz de otra lengua en su forma original, usualmente en cursiva y con explicación cuando el destinatario la requiere.
+
+- **En simple:** Usar la palabra extranjera tal cual, sin traducirla.
+- **No confundir con:** No confundir con el calco, que traduce la forma de la palabra.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
 ### presunción
 
 Operación por la cual, a partir de un hecho base acreditado, se infiere otro hecho desconocido. Puede ser legal o judicial y, según su naturaleza, admitir o no prueba en contrario.
 
 - **En simple:** Conclusión que se saca de un hecho conocido para dar por cierto otro hecho no probado directamente.
 - **Módulos:** [75](../../curriculum/modulos/modulo-75.md)
+
+### presunción de conocimiento de la ley
+
+Regla que impide excusarse alegando ignorancia de la ley una vez cumplida su publicación y entrada en vigencia.
+
+- **En simple:** Regla por la que la ley publicada se entiende conocida de todos.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
+
+### presunción de derecho
+
+Presunción que, acreditado el hecho base, impide demostrar la inexistencia del hecho presumido.
+
+- **En simple:** La que no admite prueba en contrario.
+- **No confundir con:** No confundir con la presunción simplemente legal, que sí admite prueba contraria.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### presunción de inocencia
 
@@ -1599,12 +2027,36 @@ Regla legal por la cual se presume padre de un hijo al cónyuge de la madre cuan
 - **En simple:** Regla que supone que el hijo de una mujer casada es de su marido.
 - **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
+### presunción de sustracción
+
+Presunción legal que recae sobre el responsable que no justifica la falta de recursos o bienes a su cargo, y que admite la prueba y las consecuencias que la ley prevé.
+
+- **En simple:** Si faltan fondos o bienes sin justificar, puede presumirse que fueron sustraídos.
+- **No confundir con:** Sentencia penal que declare un delito.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
+### pretensión anulatoria
+
+Petición dirigida a que se declare la nulidad de un acto, sin que por sí sola comprenda el reconocimiento de derechos o la indemnización de perjuicios.
+
+- **En simple:** Pedir a un tribunal que deje sin efecto un acto por ser contrario a derecho.
+- **No confundir con:** Acción de plena jurisdicción, que pide además restablecer un derecho o reparar.
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
+
 ### pretor
 
 Magistrado romano encargado de la jurisdicción, cuyo edicto anunciaba las acciones y defensas que concedería y fue fuente de innovación jurídica.
 
 - **En simple:** Magistrado romano que administraba justicia y podía crear soluciones nuevas.
 - **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### prevaricación
+
+Denominación de los delitos cometidos en el ejercicio de la función judicial, y en ciertos casos por otros funcionarios o abogados, al infringir gravemente los deberes del cargo.
+
+- **En simple:** Falta grave de un juez u otro funcionario que actúa a sabiendas, o con negligencia inexcusable, contra el derecho.
+- **No confundir con:** Error judicial: equivocarse no basta para prevaricar.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
 
 ### prevención de lavado de activos en el tercer sector
 
@@ -1670,6 +2122,13 @@ Principio estructural del proceso penal que separa las funciones de investigar y
 - **En simple:** El juez que decide no es quien investiga ni quien acusa: la acusación la presenta otro y el juez resuelve imparcialmente.
 - **Módulos:** [33](../../curriculum/modulos/modulo-33.md)
 
+### principio de caridad
+
+Regla de argumentación que exige reconstruir la posición ajena en el sentido más sólido que sus palabras permitan.
+
+- **En simple:** Interpretar al otro en su versión más razonable antes de criticarlo.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md), [04](../../curriculum/modulos/modulo-04.md)
+
 ### principio de concentración
 
 Principio que busca concentrar los actos procesales en pocas audiencias para evitar dilaciones.
@@ -1684,6 +2143,13 @@ Principio que favorece la estabilidad de la relación laboral, presumiendo su du
 - **En simple:** La idea de que, en lo posible, el contrato de trabajo debe mantenerse en el tiempo.
 - **Módulos:** [44](../../curriculum/modulos/modulo-44.md)
 
+### principio de contradicción
+
+Garantía procesal por la que cada parte puede conocer, rebatir y controvertir las alegaciones y pruebas de la contraria.
+
+- **En simple:** Derecho a responder lo que la otra parte afirma y prueba.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [13](../../curriculum/modulos/modulo-13.md)
+
 ### principio de culpabilidad
 
 Exigencia de que la responsabilidad sancionatoria se funde en la conducta culpable del infractor, con matices en el ámbito administrativo.
@@ -1697,6 +2163,14 @@ Principio del derecho humanitario que obliga a las partes a distinguir entre com
 
 - **En simple:** En una guerra hay que diferenciar siempre entre objetivos militares y personas o bienes civiles.
 - **Módulos:** [70](../../curriculum/modulos/modulo-70.md)
+
+### principio de divisibilidad
+
+Principio de acceso a la información según el cual la reserva de una parte de un acto o documento no impide entregar el resto.
+
+- **En simple:** Si un documento tiene partes públicas y reservadas, se entregan las públicas y se tachan las otras.
+- **No confundir con:** Cláusula de divisibilidad de un contrato.
+- **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
 
 ### principio de especialidad (extradición)
 
@@ -1769,6 +2243,13 @@ Principio que exige que la conducta lesione o ponga en peligro un bien jurídico
 - **En simple:** Solo debería castigarse lo que daña o pone en peligro algo importante para la sociedad.
 - **Módulos:** [30](../../curriculum/modulos/modulo-30.md)
 
+### principio de máxima divulgación
+
+Principio según el cual los órganos obligados deben proporcionar la información de la manera más amplia posible, interpretando restrictivamente las excepciones.
+
+- **En simple:** Entregar la información en los términos más amplios, excluyendo solo lo exceptuado.
+- **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
+
 ### principio de no devolución
 
 Norma central del derecho de refugio y de los derechos humanos que impide expulsar, devolver o extraditar a una persona a un territorio donde su vida o libertad corran peligro grave.
@@ -1839,6 +2320,21 @@ Criterio de organización según el cual el Estado apoya o suple la actuación d
 - **En simple:** Idea de que el Estado debe intervenir sobre todo cuando las personas o grupos no pueden hacerlo por sí mismos.
 - **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
 
+### principio de territorialidad
+
+Criterio según el cual el derecho de un Estado rige sobre las personas, bienes y hechos situados en su territorio.
+
+- **En simple:** La ley se aplica a lo que ocurre dentro del país.
+- **No confundir con:** Con la extraterritorialidad.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### principio de unidad de la Constitución
+
+Criterio interpretativo según el cual cada precepto constitucional se entiende en armonía con los demás, evitando contradicciones.
+
+- **En simple:** La Constitución se lee como un todo coherente.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
 ### principio jurídico
 
 Norma de carácter general que ordena realizar algo en la mayor medida posible según las circunstancias, y que se pondera con otros principios, a diferencia de las reglas, que se aplican por todo o nada.
@@ -1877,6 +2373,13 @@ Orientación fundante del Derecho laboral que compensa la desigualdad entre las 
 - **En simple:** El Derecho del Trabajo busca equilibrar la relación porque el trabajador suele tener menos poder que su empleador.
 - **Módulos:** [44](../../curriculum/modulos/modulo-44.md)
 
+### principios generales
+
+Criterios de carácter amplio que inspiran el ordenamiento y sirven para interpretarlo e integrar sus vacíos.
+
+- **En simple:** Ideas rectoras que se extraen del conjunto del Derecho.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [04](../../curriculum/modulos/modulo-04.md), [05](../../curriculum/modulos/modulo-05.md)
+
 ### principios generales del Derecho
 
 Criterios fundamentales que informan el ordenamiento y que se emplean para integrar o interpretar el Derecho a falta de norma expresa. El Código Civil alude a la equidad natural y al espíritu general de la legislación.
@@ -1890,6 +2393,13 @@ Marco de soft law de la ONU basado en tres pilares: el deber estatal de proteger
 
 - **En simple:** Reglas de la ONU que dicen que las empresas también deben evitar dañar los derechos de las personas.
 - **Módulos:** [66](../../curriculum/modulos/modulo-66.md)
+
+### priorizar
+
+Asignar un orden de atención a asuntos según su gravedad, urgencia y consecuencias de la demora.
+
+- **En simple:** Ordenar las tareas según el daño posible y el plazo.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### prisión preventiva
 
@@ -1905,6 +2415,28 @@ Combatiente que cae en poder de la parte adversa, con derecho a trato humano, a 
 
 - **En simple:** Combatiente capturado por el enemigo, que debe ser tratado con humanidad.
 - **Módulos:** [70](../../curriculum/modulos/modulo-70.md)
+
+### privación o desconocimiento de la nacionalidad
+
+Acto o resolución administrativa que despoja de la nacionalidad o rehúsa reconocerla, susceptible de reclamación judicial.
+
+- **En simple:** Acto de autoridad que quita o niega la nacionalidad chilena.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md), [10](../../curriculum/modulos/modulo-10.md)
+
+### privilegio deliberativo
+
+Fundamento de reserva de antecedentes o deliberaciones previas a una decisión o política, cuando su divulgación afectaría el cumplimiento de funciones, sin perjuicio de su publicidad posterior.
+
+- **En simple:** Posibilidad de reservar antecedentes mientras la autoridad todavía no decide.
+- **No confundir con:** Secreto permanente.
+- **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
+
+### pro indiviso
+
+Locución que designa la propiedad en común de una cosa en que cada titular tiene una cuota abstracta y no una porción determinada.
+
+- **En simple:** Expresión latina para lo que pertenece a varios sin estar dividido en partes materiales.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
 ### probabilidad
 
@@ -1980,6 +2512,13 @@ Principio que exige a quienes ejercen funciones públicas observar una conducta 
 - **En simple:** El deber de los funcionarios de actuar con honestidad, anteponiendo el interés general al personal.
 - **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
 
+### problema jurídico
+
+Formulación precisa de la cuestión de derecho o de hecho que un análisis o una decisión deben resolver.
+
+- **En simple:** Lo que hay que decidir, dicho en una pregunta.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [09](../../curriculum/modulos/modulo-09.md)
+
 ### procedimiento abreviado
 
 Procedimiento especial en que el imputado, con acuerdo del fiscal, acepta los hechos y los antecedentes de la investigación y renuncia al juicio oral, a cambio de una rebaja o límite de la pena. Se resuelve por el juez de garantía.
@@ -1993,6 +2532,14 @@ Sucesión ordenada de trámites y actos que culmina con una decisión de la Admi
 
 - **En simple:** La secuencia de pasos que sigue un organismo público para tomar una decisión.
 - **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
+
+### procedimiento breve y sumario
+
+Procedimiento concentrado, con pocas formalidades y plazos reducidos, para resolver con prontitud.
+
+- **En simple:** Trámite rápido y simple.
+- **No confundir con:** No confundir con el juicio sumario regulado en el procedimiento civil.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### procedimiento formulario
 
@@ -2100,6 +2647,13 @@ Garantía de integridad personal que proscribe la tortura y las penas o tratos c
 - **En simple:** Está prohibido torturar y dar tratos crueles o degradantes a cualquier persona, sin excepciones.
 - **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [67](../../curriculum/modulos/modulo-67.md)
 
+### prohibido
+
+Calificación deóntica de una conducta cuya realización infringe la norma; equivale a la obligación de no hacerla.
+
+- **En simple:** Algo que se debe omitir.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
 ### promedio
 
 Medida de tendencia central. Puede ser engañosa si hay valores extremos, por lo que se complementa con la mediana.
@@ -2178,12 +2732,50 @@ Titular del dominio sometido a la condición de pasar a otra persona, el fideico
 - **En simple:** Es quien tiene un bien por ahora, pero deberá entregarlo cuando se cumpla una condición.
 - **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
 
+### proposición
+
+Contenido de un enunciado declarativo susceptible de ser verdadero o falso, distinto de las palabras que lo expresan.
+
+- **En simple:** Lo que se afirma, y puede ser verdadero o falso.
+- **No confundir con:** Con la oración.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md), [06](../../curriculum/modulos/modulo-06.md), [12](../../curriculum/modulos/modulo-12.md)
+
+### proposición normativa
+
+Enunciado descriptivo, verdadero o falso, acerca de la existencia o contenido de una norma.
+
+- **En simple:** Una afirmación sobre lo que dice una norma.
+- **No confundir con:** Con la norma misma, que no es verdadera ni falsa.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### propósito del documento
+
+Finalidad comunicativa de un documento, que determina qué información incluye, en qué orden y qué acción pide al destinatario.
+
+- **En simple:** Lo que un texto busca que ocurra después de leerlo.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### prórroga
+
+Prolongación de un término o estado antes de su vencimiento, conforme a las condiciones que la norma exija.
+
+- **En simple:** Extensión de un plazo o de la vigencia de una medida.
+- **No confundir con:** No confundir con la prórroga de competencia.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [16](../../curriculum/modulos/modulo-16.md)
+
 ### prórroga de la competencia
 
 Acuerdo expreso o tácito por el cual las partes someten un asunto a un tribunal distinto del que correspondía por territorio.
 
 - **En simple:** Acuerdo de las partes para que un tribunal vea su caso.
 - **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
+### proselitismo
+
+Actividad de difusión orientada a sumar adherentes, amparada por la libertad siempre que no emplee coacción.
+
+- **En simple:** Intentar convencer a otros de las propias ideas o fe.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### protección civil
 
@@ -2290,6 +2882,14 @@ Iniciativa legislativa, por mensaje del Presidente o por moción de parlamentari
 - **En simple:** Propuesta de ley que se discute en el Congreso antes de ser aprobada.
 - **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
 
+### prueba adversarial
+
+Revisión en que se buscan activamente contraejemplos, ataques o fallas de un producto o argumento antes de usarlo.
+
+- **En simple:** Intento deliberado de hacer fallar un trabajo para mejorarlo.
+- **No confundir con:** No confundir con la prueba en un juicio de sistema adversarial.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### prueba anticipada
 
 Diligencia probatoria practicada ante juez y con contradicción por riesgo fundado de imposibilidad posterior.
@@ -2303,6 +2903,13 @@ Prueba consistente en imágenes, fotografías, videos o grabaciones. Para que te
 
 - **En simple:** Imágenes, videos o grabaciones que se presentan para acreditar un hecho, como el registro de una cámara de seguridad.
 - **Módulos:** [37](../../curriculum/modulos/modulo-37.md), [42](../../curriculum/modulos/modulo-42.md)
+
+### prueba con usuarios
+
+Método de evaluación en que destinatarios representativos realizan tareas con un documento y se registran sus errores y dudas.
+
+- **En simple:** Observar a lectores reales usando un texto para ver si lo entienden.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
 ### prueba confesional
 
@@ -2338,6 +2945,13 @@ Elementos ofrecidos o disponibles que niegan la imputación, apoyan una explicac
 
 - **En simple:** Prueba que favorece al acusado.
 - **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [35](../../curriculum/modulos/modulo-35.md), [75](../../curriculum/modulos/modulo-75.md)
+
+### prueba de inversión
+
+Control de coherencia que invierte o modifica una circunstancia y examina si la conclusión cambia como la regla predice.
+
+- **En simple:** Cambiar un dato del caso para ver si el razonamiento se sostiene.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
 
 ### prueba de orientación
 
@@ -2454,6 +3068,14 @@ Acto de difusión oficial de la ley, generalmente en el Diario Oficial, que cond
 - **En simple:** Dar a conocer la ley en el Diario Oficial para que rija.
 - **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
 
+### publicación de las normas
+
+Acto por el cual el texto de una norma se da a conocer por el medio oficial previsto, requisito habitual para su obligatoriedad.
+
+- **En simple:** La difusión oficial que permite conocer una norma y exigirla.
+- **No confundir con:** Con la promulgación, que es el acto que declara la existencia de la ley y ordena cumplirla.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [05](../../curriculum/modulos/modulo-05.md), [06](../../curriculum/modulos/modulo-06.md), [07](../../curriculum/modulos/modulo-07.md), [08](../../curriculum/modulos/modulo-08.md), [11](../../curriculum/modulos/modulo-11.md), [12](../../curriculum/modulos/modulo-12.md)
+
 ### publicidad de las actuaciones
 
 Principio que permite el control público de la actividad judicial, con las excepciones de reserva que establece el ordenamiento.
@@ -2467,6 +3089,14 @@ Comunicación publicitaria que, por afirmaciones falsas o por omisión, induce a
 
 - **En simple:** Es un anuncio que induce a error sobre las características o el precio de un producto.
 - **Módulos:** [63](../../curriculum/modulos/modulo-63.md)
+
+### pueblo
+
+Conjunto de ciudadanos que participa en el ejercicio de la soberanía a través de los mecanismos previstos por la Constitución.
+
+- **En simple:** Quienes ejercen la soberanía mediante plebiscitos y elecciones.
+- **No confundir con:** No confundir con pueblo indígena.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
 
 ### pueblo indígena
 
@@ -2495,6 +3125,28 @@ Elemento de la norma de conflicto, como la nacionalidad, el domicilio, la ubicac
 
 - **En simple:** El dato que decide qué ley se aplica a un caso con elementos de varios países, como el domicilio o el lugar del contrato.
 - **Módulos:** [69](../../curriculum/modulos/modulo-69.md)
+
+### punto de control de lectura
+
+Interrupción planificada en una lectura o tarea para verificar la comprensión o el avance antes de continuar.
+
+- **En simple:** Pausa programada para comprobar lo entendido sin mirar el texto.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### punto de vista externo
+
+Perspectiva del observador que describe regularidades de comportamiento sin asumir la regla como razón para actuar.
+
+- **En simple:** Observar la conducta como un hecho repetido, sin adherir a la regla.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
+### punto de vista interno
+
+Actitud de quien acepta una regla como criterio de conducta y de crítica, según la teoría de Hart.
+
+- **En simple:** Mirar la regla como una razón para actuar y juzgar.
+- **No confundir con:** Con el punto de vista externo.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
 ### punto débil del caso
 

@@ -20,7 +20,21 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**312 términos**, con la versión simple y la técnica.
+**388 términos**, con la versión simple y la técnica.
+
+### a maiore ad minus
+
+Especie de argumento a fortiori que extiende un permiso o facultad a lo comprendido como menor.
+
+- **En simple:** Quien puede lo más puede lo menos.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### a minore ad maius
+
+Especie de argumento a fortiori que extiende una prohibición a una conducta de mayor gravedad del mismo tipo.
+
+- **En simple:** Si está prohibido lo menor, también lo mayor.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
 ### abandono de personas mayores
 
@@ -42,6 +56,13 @@ Sanción procesal que se declara cuando las partes dejan de gestionar durante el
 
 - **En simple:** Fin del juicio por falta de actividad de las partes.
 - **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
+### abducción
+
+Razonamiento que infiere una hipótesis explicativa a partir de los hechos observados, sujeta a contraste.
+
+- **En simple:** Proponer la explicación más probable de unos datos.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
 ### abigeato
 
@@ -141,6 +162,13 @@ Corporación del Poder Judicial encargada de la formación y perfeccionamiento d
 - **En simple:** Institución que forma a quienes quieren ser jueces y capacita a los que ya lo son.
 - **Módulos:** [76](../../curriculum/modulos/modulo-76.md)
 
+### acatamiento
+
+Conformidad externa de la conducta con lo que una norma dispone, con independencia de la adhesión del sujeto.
+
+- **En simple:** Comportarse como exige la norma, sea cual sea el motivo.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
 ### accesibilidad judicial
 
 Condiciones físicas, lingüísticas y tecnológicas que permiten el acceso efectivo de las personas a la justicia.
@@ -168,6 +196,13 @@ Posibilidad efectiva de acudir a instituciones de justicia y obtener una soluci�
 
 - **En simple:** Posibilidad real de las personas de reclamar sus derechos ante los tribunales.
 - **Módulos:** [92](../../curriculum/modulos/modulo-92.md)
+
+### acceso a la justicia y a las prestaciones
+
+Posibilidad real y sin barreras de obtener un servicio, información o tutela.
+
+- **En simple:** Poder llegar y ser efectivamente atendido.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [16](../../curriculum/modulos/modulo-16.md)
 
 ### acceso a remedio
 
@@ -415,6 +450,13 @@ Acto por el cual el asignatario manifiesta su voluntad de recibir la herencia, d
 - **En simple:** Decisión de recibir la herencia.
 - **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
 
+### acomodo razonable por creencias
+
+Adaptación de una regla general para compatibilizarla con las convicciones de una persona sin imponer cargas desproporcionadas.
+
+- **En simple:** Ajuste que permite cumplir un deber sin una carga excesiva sobre la conciencia.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### acoso escolar
 
 Conducta de hostigamiento reiterado entre estudiantes, que obliga al establecimiento a adoptar medidas de protección y sanción.
@@ -478,6 +520,20 @@ Sujeto activo de una obligación, titular del derecho a exigir la prestación al
 - **En simple:** La persona que tiene derecho a exigir que se le cumpla una obligación.
 - **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
 
+### acróstico o sigla mnemotécnica
+
+Recurso de memoria que codifica una serie de elementos mediante sus letras iniciales.
+
+- **En simple:** Palabra o frase hecha con las iniciales de lo que se quiere recordar.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### acta constitucional
+
+Cuerpo normativo de jerarquía constitucional dictado separadamente, en especial por regímenes de facto, para regular materias fundamentales.
+
+- **En simple:** Norma de rango constitucional dictada en ciertos momentos históricos.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
 ### acta de acuerdo posterior al fallo
 
 Documento que registra los términos convenidos después de la sentencia sobre forma, plazos, garantías y consecuencias del incumplimiento, dentro de lo disponible para las partes.
@@ -519,6 +575,21 @@ Remedio procesal reconocido para un tipo determinado de reclamación, en torno a
 
 - **En simple:** La herramienta procesal para reclamar un derecho ante la justicia romana.
 - **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### actividad económica
+
+Organización de recursos para producir, distribuir o comercializar bienes y servicios.
+
+- **En simple:** Producir o intercambiar bienes y servicios.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
+### actividad empresarial del Estado
+
+Participación del Estado en la producción o comercialización de bienes y servicios mediante una organización de empresa, sujeta a la autorización legal y a las reglas que la Constitución exige.
+
+- **En simple:** Cuando el Estado produce o vende bienes o servicios como lo haría una empresa.
+- **No confundir con:** Prestación de servicios públicos sin carácter empresarial.
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
 
 ### activo
 
@@ -570,12 +641,36 @@ Presupuesto del recurso de protección. Es ilegal el acto contrario a la ley y a
 - **No confundir con:** Se confunde con inconstitucional: la protección requiere que se afecte un derecho protegido, no basta la mera ilegalidad.
 - **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
+### acto constitutivo
+
+Acto cuyo efecto consiste en crear, modificar o extinguir una relación o situación jurídica que no existía o era distinta antes de dictarse.
+
+- **En simple:** Acto que crea, cambia o pone fin a una situación jurídica.
+- **No confundir con:** Acto declarativo.
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
+
 ### acto de administración
 
 Acto tendiente a conservar y hacer fructificar el patrimonio sin alterar sustancialmente su composición.
 
 - **En simple:** Es el que busca conservar o hacer producir los bienes, como arrendar una casa.
 - **Módulos:** [18](../../curriculum/modulos/modulo-18.md), [26](../../curriculum/modulos/modulo-26.md)
+
+### acto de alcance general
+
+Acto administrativo de destinatarios no individualizados o que mira al interés general, cuya eficacia suele depender de su publicación.
+
+- **En simple:** Decisión que se dirige a un número indeterminado de personas.
+- **No confundir con:** Acto individual.
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
+
+### acto de alcance individual
+
+Acto administrativo cuyos destinatarios están identificados y que, por regla general, debe notificárseles para producir efectos.
+
+- **En simple:** Decisión de la autoridad dirigida a personas determinadas.
+- **No confundir con:** Acto de alcance general.
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
 
 ### acto de comercio
 
@@ -591,11 +686,27 @@ Acto que implica enajenar o gravar un bien o derecho del patrimonio, modificando
 - **En simple:** Es el que cambia la propiedad de un bien, como venderlo o regalarlo.
 - **Módulos:** [18](../../curriculum/modulos/modulo-18.md), [26](../../curriculum/modulos/modulo-26.md)
 
+### acto de gravamen
+
+Acto administrativo que restringe, priva o limita derechos o intereses del destinatario o le impone deberes, por lo que exige especial motivación y respeto del debido procedimiento.
+
+- **En simple:** Decisión que impone una carga, quita algo o sanciona.
+- **No confundir con:** Acto favorable.
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
+
 ### acto de trámite
 
 Acto administrativo preparatorio dictado dentro de un procedimiento. Solo es impugnable de forma autónoma si determina la imposibilidad de continuarlo o produce indefensión.
 
 - **En simple:** Un paso intermedio dentro de un procedimiento, no la decisión final.
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
+
+### acto declarativo
+
+Acto que constata o reconoce un hecho, derecho o situación preexistente sin crearlo, modificarlo ni extinguirlo.
+
+- **En simple:** Acto que reconoce una situación que ya existía.
+- **No confundir con:** Acto constitutivo.
 - **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
 
 ### acto entre vivos
@@ -604,6 +715,30 @@ Acto cuyos efectos se producen en vida de los otorgantes, en oposición a los ac
 
 - **En simple:** Es el que produce efectos mientras las personas viven, como una compraventa.
 - **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
+### acto exento de toma de razón
+
+Acto administrativo excluido del control previo de juridicidad por disposición legal o de la Contraloría, sin quedar libre de otros controles.
+
+- **En simple:** Acto que no necesita revisión previa de la Contraloría.
+- **No confundir con:** Acto sin control alguno.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
+### acto expropiatorio
+
+Acto de la autoridad habilitada por ley que individualiza el bien y ordena su expropiación, abriendo las etapas de indemnización y toma de posesión.
+
+- **En simple:** La decisión oficial que dispone expropiar un bien determinado.
+- **No confundir con:** La ley expropiatoria que autoriza a expropiar.
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
+
+### acto favorable
+
+Acto administrativo que amplía la esfera jurídica del destinatario, reconociendo u otorgando derechos, facultades o ventajas; puede afectar a terceros.
+
+- **En simple:** Decisión que le da a una persona un derecho o beneficio.
+- **No confundir con:** Acto de gravamen.
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
 
 ### acto jurídico
 
@@ -632,6 +767,14 @@ Acto cuyos efectos se verifican a partir del fallecimiento de su autor, siendo e
 
 - **En simple:** Es el que produce efectos recién cuando la persona fallece, como un testamento.
 - **Módulos:** [18](../../curriculum/modulos/modulo-18.md), [25](../../curriculum/modulos/modulo-25.md)
+
+### acto terminal
+
+Acto administrativo que pone fin al procedimiento resolviendo la cuestión principal, a diferencia de las actuaciones intermedias que lo preparan.
+
+- **En simple:** La decisión que resuelve el fondo y cierra un procedimiento.
+- **No confundir con:** Acto de trámite.
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
 
 ### actos judiciales no contenciosos
 
@@ -809,6 +952,13 @@ Protocolo que evita señales involuntarias del funcionario al testigo durante la
 - **En simple:** Quien muestra las fotos tampoco sabe quién es el sospechoso.
 - **Módulos:** [36](../../curriculum/modulos/modulo-36.md), [39](../../curriculum/modulos/modulo-39.md), [81](../../curriculum/modulos/modulo-81.md)
 
+### administración financiera del Estado
+
+Conjunto de procesos, normas y sistemas para obtener, asignar, ejecutar, registrar y controlar los recursos públicos, que comprende presupuesto, contabilidad y fondos.
+
+- **En simple:** Procesos con que el Estado obtiene recursos y los usa para cumplir sus objetivos.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
 ### administrador de condominio
 
 Persona natural o jurídica designada para administrar los bienes comunes y cobrar los gastos comunes, bajo supervisión de la asamblea.
@@ -829,6 +979,14 @@ Entidad que gestiona cuentas individuales de afiliados y otorga prestaciones, ba
 
 - **En simple:** Empresa que administra el ahorro previsional de los trabajadores.
 - **Módulos:** [46](../../curriculum/modulos/modulo-46.md)
+
+### admisibilidad
+
+Examen preliminar que verifica si una solicitud, recurso o postulación cumple las exigencias para ser conocida o evaluada.
+
+- **En simple:** Control previo de requisitos formales antes de revisar el fondo.
+- **No confundir con:** No confundir con la procedencia de fondo de lo pedido.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md), [10](../../curriculum/modulos/modulo-10.md), [11](../../curriculum/modulos/modulo-11.md)
 
 ### admisibilidad del recurso
 
@@ -894,6 +1052,13 @@ Declaración judicial de que un niño puede ser adoptado, que se dicta cuando se
 - **En simple:** Que un niño pueda ser adoptado por ciertas razones legales.
 - **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
 
+### adquisición de la nacionalidad
+
+Hecho o acto jurídico por el que se obtiene el vínculo de nacionalidad, ya sea por nacimiento, filiación o concesión.
+
+- **En simple:** La forma en que una persona pasa a ser chilena.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
 ### adquisición forense
 
 Obtención documentada de datos digitales con métodos que preservan su integridad y permiten verificarla.
@@ -914,6 +1079,20 @@ Aparato que puede sustentarse en la atmósfera, sujeto a matrícula, nacionalida
 
 - **En simple:** Vehículo que vuela, como avión o helicóptero.
 - **Módulos:** [64](../../curriculum/modulos/modulo-64.md)
+
+### afectación de un derecho
+
+Menoscabo en el ejercicio legítimo de un derecho causado por un acto u omisión.
+
+- **En simple:** Privar, perturbar o amenazar su ejercicio.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [16](../../curriculum/modulos/modulo-16.md)
+
+### afectación directa a pueblos indígenas
+
+Incidencia particular y diferenciada de una medida legislativa o administrativa sobre un pueblo indígena.
+
+- **En simple:** Efecto específico de una medida sobre un pueblo, que activa la consulta.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### afiliación sindical
 
@@ -936,6 +1115,21 @@ Parentesco que existe entre una persona que está o ha estado casada y los consa
 - **En simple:** Parentesco que une a una persona con la familia de su cónyuge.
 - **No confundir con:** No es lo mismo que consanguinidad: aquí el vínculo nace del matrimonio, no de la sangre.
 - **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
+### afirmación dependiente
+
+Enunciado cuya verdad está condicionada a la vigencia y contenido de una disposición determinada.
+
+- **En simple:** Frase que dejaría de ser cierta si cambia la norma.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
+
+### Agencia de Protección de Datos Personales
+
+Órgano público creado por la reforma a la protección de datos personales para fiscalizar su cumplimiento, resolver reclamos y sancionar, según la vigencia de dicha reforma.
+
+- **En simple:** Órgano chileno creado para supervigilar el uso de datos personales.
+- **No confundir con:** Consejo para la Transparencia.
+- **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
 
 ### agencia de viajes
 
@@ -985,6 +1179,13 @@ Requisito de admisibilidad ante órganos internacionales de protección: la víc
 
 - **En simple:** Exigencia de intentar primero todos los caminos judiciales del propio país antes de acudir a una instancia internacional.
 - **Módulos:** [66](../../curriculum/modulos/modulo-66.md), [67](../../curriculum/modulos/modulo-67.md), [68](../../curriculum/modulos/modulo-68.md)
+
+### agrupación de información
+
+Estrategia que organiza datos en unidades significativas para reducir la carga de la memoria de trabajo.
+
+- **En simple:** Juntar elementos sueltos en bloques con sentido.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
 ### aguas subterráneas
 
@@ -1064,6 +1265,14 @@ Determinación de la concentración de alcohol en la sangre, relevante en delito
 - **En simple:** Medición de alcohol en la sangre de una persona.
 - **Módulos:** [38](../../curriculum/modulos/modulo-38.md)
 
+### alegación
+
+Afirmación de hecho o de derecho que una parte sostiene ante quien decide.
+
+- **En simple:** Lo que una parte afirma y todavía habría que probar.
+- **No confundir con:** Con el alegato oral.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md), [13](../../curriculum/modulos/modulo-13.md)
+
 ### alegato ante tribunal superior
 
 Intervención oral en la vista de la causa ante una Corte, centrada en los errores de la resolución impugnada y en la solicitud de enmienda. Es más breve y técnica que el juicio oral.
@@ -1098,6 +1307,13 @@ Descenso de la temperatura corporal hacia la ambiental, influido por múltiples 
 
 - **En simple:** Enfriamiento del cuerpo después de la muerte.
 - **Módulos:** [38](../../curriculum/modulos/modulo-38.md)
+
+### alieni iuris
+
+Condición romana de la persona sujeta a la potestad de un tercero, como el hijo de familia.
+
+- **En simple:** En Roma, quien estaba sometido a la potestad de otro.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
 
 ### alimentante
 
@@ -1198,6 +1414,28 @@ Defecto o rasgo del lenguaje por el cual una expresión admite varios sentidos d
 - **En simple:** Cuando una palabra o frase puede entenderse de dos o más maneras.
 - **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
+### ambigüedad léxica
+
+Ambigüedad originada en la polisemia u homonimia de un término, que con frecuencia se resuelve atendiendo al contexto.
+
+- **En simple:** Duda que nace de una palabra con varios significados posibles.
+- **No confundir con:** No confundir con la vaguedad, donde el significado es uno pero sus límites son difusos.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### ambigüedad referencial
+
+Ambigüedad producida cuando una expresión anafórica o un pronombre admite más de un antecedente posible dentro del texto.
+
+- **En simple:** Duda sobre a quién o a qué se refiere una palabra como «su», «dicho» o «el mismo».
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### ámbito de aplicación
+
+Delimitación personal, material, territorial y temporal de los casos regidos por una disposición.
+
+- **En simple:** A quiénes, a qué hechos, dónde y desde cuándo se aplica una norma.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### amenaza natural
 
 Fenómeno de origen natural capaz de ocasionar daño, como sismos, tsunamis o aluviones.
@@ -1270,6 +1508,13 @@ Obligación del titular de una concesión minera de mantener vigente su derecho,
 - **En simple:** Es el pago o actividad que debe cumplir el dueño de una concesión para no perderla.
 - **Módulos:** [58](../../curriculum/modulos/modulo-58.md)
 
+### anacronismo
+
+Error de método histórico que proyecta categorías, palabras o valores de un tiempo sobre otro.
+
+- **En simple:** Atribuir a una época ideas o instituciones de otra.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md), [08](../../curriculum/modulos/modulo-08.md)
+
 ### análisis costo-beneficio
 
 Técnica de evaluación de normas, proyectos o políticas que compara costos y beneficios para estimar su conveniencia.
@@ -1333,6 +1578,13 @@ Aplicación de un tipo o de una pena a un caso no previsto, por semejanza con un
 - **En simple:** Aplicar una ley penal a un caso parecido que la ley no menciona, perjudicando al acusado. Está prohibido.
 - **Módulos:** [30](../../curriculum/modulos/modulo-30.md)
 
+### analogía iuris
+
+Analogía que extrae de un conjunto de disposiciones un principio y lo aplica al caso no regulado.
+
+- **En simple:** Se apoya en un principio sacado de varias normas.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
 ### analogía jurídica
 
 Método de integración del Derecho que extiende la solución de un caso regulado a otro no previsto que presenta semejanza esencial. Tiene límites, y en materia penal está restringida por el principio de legalidad.
@@ -1341,12 +1593,33 @@ Método de integración del Derecho que extiende la solución de un caso regulad
 - **No confundir con:** La analogía no es lo mismo que la interpretación extensiva.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [04](../../curriculum/modulos/modulo-04.md)
 
+### analogía legis
+
+Analogía que extiende la solución de una disposición determinada a un caso no regulado con igual razón.
+
+- **En simple:** Se apoya en una norma concreta para resolver un caso parecido.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### anclaje
+
+Sesgo por el cual una primera información condiciona indebidamente las estimaciones o juicios posteriores.
+
+- **En simple:** Quedarse pegado a la primera cifra o respuesta vista.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [05](../../curriculum/modulos/modulo-05.md), [09](../../curriculum/modulos/modulo-09.md), [10](../../curriculum/modulos/modulo-10.md), [11](../../curriculum/modulos/modulo-11.md), [12](../../curriculum/modulos/modulo-12.md)
+
 ### Andrés Bello
 
 Jurista, filólogo y educador venezolano radicado en Chile, principal redactor del Código Civil chileno y fundador de la Universidad de Chile, figura central de la codificación en América Latina.
 
 - **En simple:** Jurista y humanista venezolano que redactó el Código Civil de Chile.
 - **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### anexo
+
+Documento o sección adjunta que contiene antecedentes, tablas o textos complementarios.
+
+- **En simple:** Material de apoyo que no interrumpe el texto principal.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
 
 ### anexo de contrato
 
@@ -1376,6 +1649,20 @@ Tratamiento que impide identificar a las personas titulares de la información, 
 
 - **En simple:** Quitar datos que identifican a las personas de una base de datos.
 - **Módulos:** [92](../../curriculum/modulos/modulo-92.md), [93](../../curriculum/modulos/modulo-93.md)
+
+### anormalidad del daño
+
+Cualidad del perjuicio que excede las molestias o cargas ordinarias que la convivencia impone, apreciada según el contexto y usada en algunos regímenes de responsabilidad estatal.
+
+- **En simple:** Daño que supera lo que todos deben tolerar por vivir en sociedad.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
+### anotación
+
+Marca o comentario que se añade a un texto durante la lectura para señalar estructura, dudas, relaciones o juicios propios.
+
+- **En simple:** Todo lo que el lector escribe sobre el texto o a su lado.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
 ### antejardín
 
@@ -1412,6 +1699,34 @@ Contradicción entre normas del mismo ordenamiento que atribuyen consecuencias i
 - **En simple:** Choque entre dos reglas que dicen cosas incompatibles sobre el mismo caso.
 - **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
+### antinomia de segundo grado
+
+Conflicto entre los criterios de jerarquía, especialidad y temporalidad al resolver una antinomia.
+
+- **En simple:** Cuando los propios criterios para resolver conflictos chocan.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### antinomia parcial-parcial
+
+Conflicto entre normas cuyos ámbitos se cruzan parcialmente y resultan incompatibles en la zona común.
+
+- **En simple:** Dos normas chocan solo en parte de sus casos.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### antinomia total-parcial
+
+Conflicto en que el ámbito de una norma está incluido en el de otra con consecuencia incompatible, a menudo regla y excepción.
+
+- **En simple:** Una norma cabe entera dentro de la otra y la contradice.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### antinomia total-total
+
+Conflicto entre normas con igual ámbito de aplicación y consecuencias incompatibles, de modo que nunca pueden aplicarse ambas.
+
+- **En simple:** Dos normas que chocan en todos sus casos.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
 ### antropología forense
 
 Disciplina que analiza restos óseos para establecer identidad, edad, sexo, estatura y posibles causas de muerte.
@@ -1446,6 +1761,14 @@ Recurso ordinario que permite que el tribunal superior revise una resolución de
 
 - **En simple:** Pedir a un tribunal superior que revise un fallo.
 - **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
+### apelación indebida a la autoridad
+
+Falacia que sustituye las razones o pruebas por el prestigio de quien afirma, sobre todo fuera de su competencia.
+
+- **En simple:** Dar algo por probado porque lo dijo alguien prestigioso.
+- **No confundir con:** Con la cita pertinente de una autoridad competente.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
 ### apelación (penal)
 
@@ -1496,6 +1819,29 @@ Operación mediante la cual el tribunal valora la fuerza de los medios de prueba
 - **En simple:** Cómo el juez valora las pruebas.
 - **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
+### apreciación en conciencia
+
+Sistema de ponderación de la prueba que no asigna un valor fijado de antemano a cada medio y entrega la convicción al juzgador, quien debe exponer los fundamentos de su decisión.
+
+- **En simple:** Forma de valorar las pruebas en que el juzgador se convence con libertad, pero debe explicar sus razones.
+- **No confundir con:** Sana crítica, que exige respetar expresamente la lógica, las máximas de experiencia y el conocimiento científico; y prueba legal o tasada.
+- **Módulos:** [11](../../curriculum/modulos/modulo-11.md)
+
+### apreciar como jurado
+
+Modo de apreciación de los hechos en que el tribunal forma convicción sin sujeción a reglas de prueba tasada, debiendo fundar su decisión.
+
+- **En simple:** Valorar los hechos en conciencia, con mayor libertad que la prueba legal.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md), [12](../../curriculum/modulos/modulo-12.md)
+
+### apremio ilegítimo
+
+Coacción física o psíquica no autorizada por el derecho, especialmente contra quien está privado de libertad o sometido a la autoridad.
+
+- **En simple:** Presión o trato prohibido ejercido sobre una persona.
+- **No confundir con:** No confundir con los apremios legítimos que un juez puede decretar.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md), [10](../../curriculum/modulos/modulo-10.md)
+
 ### apremio por no pago de alimentos
 
 Medidas coercitivas que el tribunal de familia puede decretar contra el deudor de alimentos, como arresto, arraigo o suspensión de licencia, según lo que la ley establece.
@@ -1510,6 +1856,14 @@ Modalidad formativa que combina la ejecución de tareas reales o simuladas con r
 - **En simple:** Aprender haciendo y luego pensando en lo que se hizo.
 - **Módulos:** [82](../../curriculum/modulos/modulo-82.md)
 
+### aprobación de un proyecto de ley
+
+Manifestación de la voluntad de una cámara o del Congreso que acepta un proyecto en una etapa de su tramitación.
+
+- **En simple:** El acuerdo de las cámaras sobre un proyecto.
+- **No confundir con:** No confundir con la promulgación ni con la publicación.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
+
 ### apropiación indebida
 
 Delito que consiste en apropiarse o distraer dinero, efectos o cosas muebles recibidas en depósito, comisión o administración, o por otro título que obligue a restituirlas.
@@ -1517,6 +1871,13 @@ Delito que consiste en apropiarse o distraer dinero, efectos o cosas muebles rec
 - **En simple:** Es quedarse con algo que se recibió con obligación de devolverlo o entregarlo.
 - **No confundir con:** No es el hurto, donde la cosa no se recibe legítimamente.
 - **Módulos:** [32](../../curriculum/modulos/modulo-32.md)
+
+### apunte
+
+Anotación tomada durante una clase o lectura, que requiere revisión posterior antes de usarse como material de estudio.
+
+- **En simple:** Registro rápido y provisional de lo que se escucha o se lee.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
 ### arancel
 
@@ -1581,6 +1942,21 @@ Mecanismo por el cual las partes encomiendan a un árbitro resolver su conflicto
 - **En simple:** Decisión de un árbitro que resuelve el conflicto colectivo.
 - **Módulos:** [45](../../curriculum/modulos/modulo-45.md)
 
+### arbitrariedad
+
+Actuación que carece de fundamento racional o responde al mero capricho del que decide, aun dentro de sus atribuciones formales.
+
+- **En simple:** Decidir sin razón o justificación, aunque se tenga poder para hacerlo.
+- **No confundir con:** Con la discrecionalidad, que es un margen legítimo que exige motivos.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [09](../../curriculum/modulos/modulo-09.md), [10](../../curriculum/modulos/modulo-10.md), [13](../../curriculum/modulos/modulo-13.md), [14](../../curriculum/modulos/modulo-14.md)
+
+### arbitrariedad e ilegalidad
+
+Vicios distintos de un acto: es arbitrario si carece de fundamento racional e ilegal si contraviene el ordenamiento.
+
+- **En simple:** Actuar sin razón suficiente, por capricho, o contra la norma.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [14](../../curriculum/modulos/modulo-14.md)
+
 ### árbitro
 
 Juez privado que las partes designan o la ley autoriza para resolver un asunto determinado.
@@ -1616,6 +1992,13 @@ Persona o tribunal colegiado designado conforme al convenio arbitral para resolv
 - **En simple:** Árbitro que sigue la ley en el procedimiento y la equidad en el fondo.
 - **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
+### árbol de clasificación
+
+Representación jerárquica que separa un género en especies aplicando un criterio explícito en cada nivel.
+
+- **En simple:** Esquema que divide una clase en tipos según un criterio.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
 ### árbol de decisión
 
 Representación ramificada de alternativas, eventos inciertos y resultados, que permite comparar estrategias explicitando supuestos y estimaciones.
@@ -1644,6 +2027,13 @@ Decisión del Ministerio Público de suspender la investigación cuando no exist
 - **En simple:** Es cuando la fiscalía deja el caso guardado porque no hay datos para seguir investigando.
 - **Módulos:** [33](../../curriculum/modulos/modulo-33.md)
 
+### área de desarrollo indígena
+
+Territorio declarado conforme a la ley en el que los organismos públicos focalizan acciones en beneficio de comunidades indígenas.
+
+- **En simple:** Zona definida por la autoridad para fines de desarrollo de pueblos indígenas.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### área de influencia
 
 Zona donde se manifiestan los impactos ambientales de un proyecto o actividad, definida para efectos de su evaluación y de la delimitación de la línea de base y de las medidas ambientales.
@@ -1664,6 +2054,13 @@ Porción del territorio, terrestre o marítimo, cuya protección se establece co
 
 - **En simple:** Es un territorio que el Estado reserva para cuidar su naturaleza, como un parque.
 - **Módulos:** [57](../../curriculum/modulos/modulo-57.md), [90](../../curriculum/modulos/modulo-90.md)
+
+### argumento
+
+Conjunto de enunciados en que unos, las premisas, pretenden justificar otro, la conclusión.
+
+- **En simple:** Un conjunto de razones que apoyan una conclusión.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
 ### argumento a contrario
 
@@ -1693,6 +2090,21 @@ Falacia que consiste en distorsionar o exagerar la tesis del adversario para ref
 - **En simple:** Deformar la postura del contrario para atacarla más fácilmente.
 - **Módulos:** [04](../../curriculum/modulos/modulo-04.md), [95](../../curriculum/modulos/modulo-95.md)
 
+### argumento por analogía
+
+Argumento que extiende una consecuencia a un caso no regulado cuando comparte con el regulado la razón que la justifica.
+
+- **En simple:** Aplicar la solución de un caso a otro parecido porque vale la misma razón.
+- **No confundir con:** Con la interpretación extensiva.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### argumento sistemático
+
+Argumento interpretativo que fija el sentido de una disposición a partir de su ubicación y coherencia con el resto.
+
+- **En simple:** Entender una parte según su relación con el conjunto.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
 ### argumento teleológico
 
 Argumento que justifica una interpretación en el propósito o finalidad perseguida por la norma o la institución. Se vincula con la interpretación sistemática y lógica.
@@ -1713,6 +2125,13 @@ Profesional responsable del proyecto de arquitectura y de su conformidad con la 
 
 - **En simple:** Profesional que diseña los planos de una obra.
 - **Módulos:** [59](../../curriculum/modulos/modulo-59.md)
+
+### arquitectura del documento
+
+Estructura visible de un documento que permite al lector orientarse, localizar información y seguir las relaciones entre sus partes.
+
+- **En simple:** La organización de un texto en títulos, secciones, tablas y remisiones.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
 ### arraigo
 
@@ -1763,6 +2182,14 @@ Medida cautelar personal que consiste en permanecer en el domicilio del imputado
 - **En simple:** Es permanecer en la casa, como medida cautelar mientras dura el proceso.
 - **Módulos:** [33](../../curriculum/modulos/modulo-33.md)
 
+### arresto y detención
+
+Medidas que restringen temporalmente la libertad ambulatoria, sometidas a causales, formas y control legalmente establecidos.
+
+- **En simple:** Privaciones de libertad ordenadas o practicadas según la ley.
+- **No confundir con:** El arresto suele ser un apremio o sanción; la detención, una medida cautelar.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### arribada forzosa
 
 Entrada de una nave a un puerto no previsto por causa de peligro o accidente.
@@ -1783,6 +2210,14 @@ Conjunto sistemático de disposiciones de un texto normativo, agrupadas en libro
 
 - **En simple:** El cuerpo de una ley ordenado en disposiciones numeradas.
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### artículo de revista
+
+Trabajo académico o profesional sobre un punto específico difundido en una revista, a veces tras revisión de pares.
+
+- **En simple:** Estudio breve publicado en una publicación periódica.
+- **No confundir con:** No confundir con el artículo de una ley.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
 
 ### asamblea
 
@@ -1932,12 +2367,34 @@ Organización de indígenas con personalidad jurídica, reconocida por la ley, q
 - **En simple:** Organización de personas indígenas con fines comunes.
 - **Módulos:** [85](../../curriculum/modulos/modulo-85.md)
 
+### asunto litigioso
+
+Cuestión controvertida entre partes que se encuentra sometida a un juez, respecto de la cual otros órganos, como la Contraloría, se abstienen de dictaminar.
+
+- **En simple:** Conflicto que está en manos de los tribunales.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
+### atomicidad de la ficha
+
+Criterio de organización según el cual cada registro contiene una unidad de contenido autónoma, reutilizable y enlazable con otras.
+
+- **En simple:** Regla de poner una sola idea en cada ficha.
+- **No confundir con:** No confundir con la atomicidad de las transacciones informáticas.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
 ### atribución de conducta al Estado
 
 Criterios para imputar al Estado la conducta de sus órganos, de personas facultadas para ejercer autoridad pública y, en ciertos casos, de particulares que actúan bajo su instrucción o control.
 
 - **En simple:** Reglas que determinan cuándo lo que hizo una persona se considera hecho por el Estado.
 - **Módulos:** [68](../../curriculum/modulos/modulo-68.md)
+
+### atributos del dominio
+
+Poderes que integran el derecho de propiedad: servirse de la cosa, percibir sus frutos y enajenarla o consumirla.
+
+- **En simple:** Las facultades de usar, gozar y disponer de una cosa.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### audiencia de conciliación
 
@@ -1988,6 +2445,14 @@ Audiencia del procedimiento ordinario de familia donde se intenta conciliación,
 - **En simple:** Primera audiencia donde se ordena el juicio de familia.
 - **Módulos:** [23](../../curriculum/modulos/modulo-23.md), [26](../../curriculum/modulos/modulo-26.md)
 
+### audiencia pública
+
+Sesión convocada conforme a reglas previas en la que personas u organizaciones exponen sobre un asunto de interés ante la autoridad.
+
+- **En simple:** Instancia abierta para que las autoridades escuchen a la comunidad o a interesados.
+- **No confundir con:** Audiencia de un juicio.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
 ### audiencia remota
 
 Audiencia realizada total o parcialmente por medios telemáticos. Requisitos, identificación de los intervinientes y registro: a verificar en la norma y en cada tribunal.
@@ -2001,6 +2466,14 @@ Audiencia realizada mediante medios tecnológicos de transmisión audiovisual, c
 
 - **En simple:** Audiencia realizada por videollamada, en que las personas participan desde distintos lugares.
 - **Módulos:** [74](../../curriculum/modulos/modulo-74.md), [79](../../curriculum/modulos/modulo-79.md)
+
+### auditoría adversarial
+
+Método de control de calidad en que quien revisa intenta refutar afirmaciones, citas y razonamientos para detectar fallas antes de usar el resultado.
+
+- **En simple:** Revisión que busca a propósito los errores de un trabajo en vez de confirmarlo.
+- **No confundir con:** Corrección de estilo o relectura confirmatoria.
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
 
 ### auditoría externa
 
@@ -2037,6 +2510,14 @@ Verificación de identidad mediante credenciales u otros factores antes de permi
 
 - **En simple:** Comprobar que quien entra al sistema es quien dice ser.
 - **Módulos:** [79](../../curriculum/modulos/modulo-79.md)
+
+### autenticidad de un documento
+
+Correspondencia entre la autoría aparente de un documento y su autoría real, y conservación de su integridad.
+
+- **En simple:** Que un documento proviene realmente de quien dice.
+- **No confundir con:** Con la veracidad de lo que el documento afirma.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
 ### auto acordado
 
@@ -2080,12 +2561,34 @@ Derecho reconocido por instrumentos internacionales a los pueblos para determina
 - **En simple:** Derecho de los pueblos a decidir su propio desarrollo.
 - **Módulos:** [85](../../curriculum/modulos/modulo-85.md)
 
+### autoevaluación
+
+Valoración del desempeño propio según criterios explícitos para identificar mejoras.
+
+- **En simple:** Juzgar el propio trabajo con criterios claros.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md), [04](../../curriculum/modulos/modulo-04.md), [06](../../curriculum/modulos/modulo-06.md), [14](../../curriculum/modulos/modulo-14.md)
+
+### autoidentificación indígena
+
+Criterio según el cual el reconocimiento de la propia identidad es fundamental para determinar la pertenencia a un pueblo indígena.
+
+- **En simple:** La conciencia de pertenecer a un pueblo indígena.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### automatización de documentos
 
 Generación de documentos a partir de plantillas y cuestionarios, que reduce errores y tiempo. Exige revisión humana.
 
 - **En simple:** Crear contratos o escritos a partir de plantillas rellenando solo algunos datos.
 - **Módulos:** [80](../../curriculum/modulos/modulo-80.md)
+
+### autonomía
+
+Capacidad de un sujeto o entidad para darse normas o decidir por sí dentro de un ámbito, sin imposición externa en lo que ese ámbito comprende.
+
+- **En simple:** La capacidad de darse reglas a sí mismo.
+- **No confundir con:** Con la autonomía de la voluntad, referida a la libertad para contratar.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [09](../../curriculum/modulos/modulo-09.md), [16](../../curriculum/modulos/modulo-16.md)
 
 ### autonomía de la voluntad
 
@@ -2100,6 +2603,21 @@ Facultad de los pueblos indígenas de autogobierno en asuntos internos y locales
 
 - **En simple:** Capacidad de un pueblo para gobernarse en sus asuntos internos.
 - **Módulos:** [85](../../curriculum/modulos/modulo-85.md)
+
+### autonomía privada
+
+Poder que el ordenamiento reconoce a los particulares para crear, modificar y extinguir relaciones jurídicas dentro de sus límites.
+
+- **En simple:** La libertad de las personas para organizar sus propias relaciones.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
+### autoplagio
+
+Presentación como original de un contenido ya entregado o publicado por el mismo autor, sin declararlo.
+
+- **En simple:** Reutilizar trabajo propio anterior sin avisarlo, como si fuera nuevo.
+- **No confundir con:** No confundir con el plagio de obra ajena.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
 
 ### autopsia
 
@@ -2122,12 +2640,27 @@ Calidad de quien ejecuta el hecho típico como propio. Comprende al autor direct
 - **En simple:** Autor es quien realiza el delito y tiene dominio de lo que ocurre.
 - **Módulos:** [30](../../curriculum/modulos/modulo-30.md)
 
+### autoría ficticia
+
+Atribución de autoría a quien no contribuyó intelectualmente a la obra de manera que lo justifique.
+
+- **En simple:** Figurar como autor de lo que otro escribió, o permitirlo.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### autoría mediata
 
 Forma de autoría en que el autor realiza el hecho a través de otro que actúa sin responsabilidad plena, por error, coacción o inimputabilidad, o a través de un aparato organizado de poder.
 
 - **En simple:** Es cuando alguien comete un delito usando a otra persona como un instrumento.
 - **Módulos:** [30](../../curriculum/modulos/modulo-30.md)
+
+### autoridad aparente
+
+Apariencia de sustento creada por citas, cargos o formatos que en realidad no apoyan la afirmación.
+
+- **En simple:** Algo que parece respaldado pero no lo está.
+- **No confundir con:** No confundir con el mandato aparente en materia de representación.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
 
 ### autoridad central (cooperación judicial)
 
@@ -2136,12 +2669,36 @@ Forma de autoría en que el autor realiza el hecho a través de otro que actúa 
 - **En simple:** El organismo de cada país designado para recibir y enviar los pedidos de cooperación entre tribunales.
 - **Módulos:** [69](../../curriculum/modulos/modulo-69.md)
 
+### autoridad normativa
+
+Fuerza vinculante que un texto posee por emanar de una fuente competente, distinta de su valor persuasivo.
+
+- **En simple:** Capacidad de un texto de obligar.
+- **No confundir con:** No confundir con el prestigio de un autor ni con un órgano administrativo.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### autoridad parental
 
 Conjunto de derechos y deberes de los padres respecto de la persona y bienes de sus hijos, destinada a su crianza y protección en consideración a su interés superior.
 
 - **En simple:** Conjunto de deberes y derechos de los padres sobre sus hijos.
 - **Módulos:** [23](../../curriculum/modulos/modulo-23.md), [24](../../curriculum/modulos/modulo-24.md)
+
+### autoridad persuasiva
+
+Fuerza de un texto o decisión que puede invocarse por la calidad de sus razones, sin que el aplicador esté obligado a seguirlo.
+
+- **En simple:** El peso de una opinión o fallo que convence, sin obligar.
+- **No confundir con:** Con la autoridad vinculante.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [02](../../curriculum/modulos/modulo-02.md), [04](../../curriculum/modulos/modulo-04.md)
+
+### autoridad vinculante
+
+Fuerza obligatoria que el ordenamiento atribuye a una norma o decisión, de modo que el aplicador no puede apartarse sin fundamento jurídico.
+
+- **En simple:** Aquello que debe seguirse porque el ordenamiento lo hace obligatorio.
+- **No confundir con:** Con la autoridad persuasiva.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
 ### autorización de firma
 
@@ -2200,6 +2757,13 @@ Valor de un inmueble determinado administrativamente por el Servicio de Impuesto
 - **En simple:** Valor que el Estado le asigna a una propiedad para calcular los impuestos que debe pagar.
 - **No confundir con:** No es el valor comercial ni el precio de venta.
 - **Módulos:** [51](../../curriculum/modulos/modulo-51.md)
+
+### avecindamiento
+
+Permanencia en el país con las condiciones exigidas, que se considera para ciertos derechos políticos de extranjeros y nacionales.
+
+- **En simple:** Residencia en Chile cumplida según las reglas.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
 
 ### avenimiento
 

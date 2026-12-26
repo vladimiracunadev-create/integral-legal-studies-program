@@ -20,7 +20,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**148 términos**, con la versión simple y la técnica.
+**185 términos**, con la versión simple y la técnica.
 
 ### tabla de agravios
 
@@ -171,6 +171,13 @@ Conjunto de deberes del dueño o tenedor de un animal de compañía, con infracc
 - **En simple:** Obligación de cuidar bien a un animal de compañía y evitar que dañe a otros.
 - **Módulos:** [21](../../curriculum/modulos/modulo-21.md), [57](../../curriculum/modulos/modulo-57.md)
 
+### tenor literal
+
+Sentido que resulta de las palabras de una norma, considerado como punto de partida y límite de la interpretación.
+
+- **En simple:** Lo que dicen las palabras de un texto.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [02](../../curriculum/modulos/modulo-02.md), [04](../../curriculum/modulos/modulo-04.md), [06](../../curriculum/modulos/modulo-06.md), [08](../../curriculum/modulos/modulo-08.md)
+
 ### tentativa
 
 Grado de desarrollo del delito en que el autor da principio a su ejecución por hechos directos, pero no logra completar todos los actos necesarios para su consumación por causas ajenas a su voluntad. Se sanciona con menor pena que el delito consumado.
@@ -206,6 +213,13 @@ Doctrina que admite revisar un contrato ante hechos sobrevinientes e imprevisibl
 - **En simple:** Es la idea de ajustar un contrato cuando algo imprevisible lo hace injusto.
 - **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
+### teoría de la voluntad de los derechos
+
+Concepción según la cual tener un derecho es poder exigir o renunciar al cumplimiento del deber correlativo.
+
+- **En simple:** Un derecho da a su titular control sobre el deber ajeno.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
 ### teoría del caso
 
 Visión unitaria y estratégica que cada parte construye sobre los hechos, la prueba y el derecho aplicable, que guía su actuación en el juicio. Integra una dimensión fáctica, una jurídica y una probatoria.
@@ -220,12 +234,42 @@ Enfoque que sostiene que la reacción social y la atribución de la etiqueta de 
 - **En simple:** Idea de que ser rotulado como delincuente puede reforzar esa conducta.
 - **Módulos:** [39](../../curriculum/modulos/modulo-39.md)
 
+### teoría del interés de los derechos
+
+Concepción según la cual tener un derecho es ser beneficiario de deberes justificados por la protección de un interés propio.
+
+- **En simple:** Un derecho protege un interés tan importante que impone deberes a otros.
+- **No confundir con:** Con la teoría de la voluntad.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
+### teoría predictiva del Derecho
+
+Concepción realista que entiende las afirmaciones jurídicas como pronósticos sobre la decisión de los órganos aplicadores.
+
+- **En simple:** Entender el Derecho como lo que probablemente decidirán los tribunales.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md), [06](../../curriculum/modulos/modulo-06.md)
+
+### teoría pura del Derecho
+
+Teoría de Kelsen que describe el Derecho como sistema de normas, depurado de elementos valorativos y fácticos.
+
+- **En simple:** Estudiar el Derecho sin mezclar moral, política ni sociología.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
 ### tercería
 
 Incidente por el que un tercero ingresa a un juicio ejecutivo para reclamar el dominio de bienes embargados o preferencia de pago.
 
 - **En simple:** Intervención de un tercero en un juicio para defender su derecho.
 - **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
+### tercero afectado
+
+Persona cuyos derechos pueden resultar afectados por la entrega de lo solicitado, a quien se comunica la petición para que pueda oponerse.
+
+- **En simple:** Persona distinta de quien pide la información, cuyos derechos podrían verse afectados.
+- **No confundir con:** Tercerista en un juicio.
+- **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
 
 ### term sheet
 
@@ -241,12 +285,27 @@ Término del contrato antes de su vencimiento por mutuo acuerdo, incumplimiento 
 - **En simple:** El fin de un contrato público antes de lo previsto, por una causa específica.
 - **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
 
+### término anticipado del contrato
+
+Extinción del contrato antes de su vencimiento por concurrir una causal legal, reglamentaria o pactada, declarada mediante decisión fundada cuando corresponde.
+
+- **En simple:** Fin de un contrato antes del plazo, por una causa prevista.
+- **No confundir con:** Vencimiento del plazo.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
 ### término de causas
 
 Indicador y estado que refleja la conclusión de un asunto por sentencia, acuerdo u otra forma, según criterios de registro definidos.
 
 - **En simple:** Asuntos que el tribunal cierra en un período.
 - **Módulos:** [79](../../curriculum/modulos/modulo-79.md)
+
+### término de comparación
+
+Referente respecto del cual se examina si existe una diferencia de trato en un juicio de igualdad.
+
+- **En simple:** El grupo o persona con que se contrasta un trato.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### término definido
 
@@ -255,12 +314,43 @@ Expresión cuyo significado se fija una vez en un instrumento y se emplea de mod
 - **En simple:** Palabra que el documento define y luego usa siempre igual.
 - **Módulos:** [73](../../curriculum/modulos/modulo-73.md)
 
+### término (lógica)
+
+En lógica, expresión que designa un objeto o clase y ocupa un lugar en una proposición o silogismo.
+
+- **En simple:** La palabra o expresión que nombra una clase o cosa.
+- **No confundir con:** Con el plazo.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### término medio
+
+Término que aparece en ambas premisas y no en la conclusión, y que permite enlazarlas.
+
+- **En simple:** El concepto que une las dos premisas de un silogismo.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
 ### término probatorio administrativo
 
 Fase destinada a rendir y ponderar los medios de prueba ofrecidos o dispuestos en un procedimiento administrativo, según su regulación.
 
 - **En simple:** Etapa en que se presentan las pruebas dentro del procedimiento.
 - **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
+### término técnico
+
+Unidad léxica con sentido delimitado dentro de una ciencia, arte u oficio, que se entiende según el uso de quienes lo practican; se llama también término de arte o sentido técnico.
+
+- **En simple:** Palabra cuyo significado ha sido fijado por una disciplina y puede no coincidir con el de la calle.
+- **No confundir con:** No confundir con la jerga informal, que no tiene un significado fijado.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### terna
+
+Nómina de tres candidatos que un órgano propone a otro para que designe a uno de ellos.
+
+- **En simple:** Lista de tres nombres de la que se elige a una persona para un cargo.
+- **No confundir con:** Quina, que contiene cinco nombres.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
 
 ### terreno de playa
 
@@ -283,6 +373,14 @@ Elemento del Estado que comprende el espacio terrestre, el mar territorial y el 
 - **En simple:** El espacio de tierra, mar y aire sobre el que un Estado ejerce su autoridad.
 - **Módulos:** [68](../../curriculum/modulos/modulo-68.md)
 
+### territorio especial
+
+Categoría constitucional para zonas insulares que se rigen por un estatuto especial de gobierno y administración, sin dejar de integrar el Estado.
+
+- **En simple:** Territorio que la Constitución somete a un régimen de gobierno propio por sus particularidades.
+- **No confundir con:** Autonomía política o independencia.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
 ### territorio indígena
 
 Hábitat total de las regiones que los pueblos ocupan o utilizan de alguna otra manera, según el derecho internacional.
@@ -303,6 +401,37 @@ Materia regulada por numerosos convenios sectoriales y resoluciones; no existe u
 
 - **En simple:** Actos violentos para infundir terror y presionar a gobiernos o poblaciones, cuyo combate se coordina entre países.
 - **Módulos:** [70](../../curriculum/modulos/modulo-70.md)
+
+### tesis
+
+Proposición central que un trabajo sostiene mediante argumentos y evidencia.
+
+- **En simple:** La respuesta que el autor defiende.
+- **No confundir con:** No confundir con la tesis de grado, que es el trabajo completo.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
+### tesis de la separación
+
+Tesis positivista que niega una conexión necesaria entre la validez jurídica y la corrección moral.
+
+- **En simple:** Que algo sea Derecho no asegura que sea moralmente correcto.
+- **No confundir con:** No niega que existan relaciones contingentes entre Derecho y moral.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
+### tesis de las fuentes sociales
+
+Tesis positivista según la cual la existencia y contenido del Derecho se determinan por hechos sociales y no por su valor moral.
+
+- **En simple:** Que algo sea Derecho depende de hechos sociales, como quién lo dictó.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
+### tesis o memoria de título
+
+Obra académica original y guiada que aborda un problema con método declarado, como requisito de titulación o graduación.
+
+- **En simple:** Trabajo escrito de investigación que algunos programas exigen para obtener un grado o título.
+- **No confundir con:** No confundir con la memoria entendida como recuerdo ni con la memoria anual de una entidad.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md), [07](../../curriculum/modulos/modulo-07.md)
 
 ### Tesorería General de la República
 
@@ -389,12 +518,56 @@ Testigo respecto del cual se adoptan medidas de protección debido a un riesgo p
 - **En simple:** Testigo cuya identidad y seguridad se resguardan.
 - **Módulos:** [40](../../curriculum/modulos/modulo-40.md)
 
+### texto consolidado
+
+Versión que integra en el texto original las modificaciones vigentes a una fecha determinada, útil para la lectura pero dependiente de su actualización.
+
+- **En simple:** Versión de una norma que ya incorpora los cambios posteriores hasta una fecha.
+- **No confundir con:** Texto refundido, que se dicta formalmente con habilitación para sistematizar normas.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
+### texto histórico
+
+Redacción anterior o proyectada de una norma que sirve como antecedente y no como regla actual.
+
+- **En simple:** El que rigió o se propuso antes y ya no se aplica.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### texto inalterable
+
+Fragmento cuya redacción está fijada por una fuente o exigencia formal y que no admite paráfrasis ni corrección al reproducirlo.
+
+- **En simple:** Parte que debe copiarse exactamente, como una cita legal.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### texto normativo
+
+Documento emanado de una autoridad competente cuyo contenido son disposiciones vinculantes, organizadas en unidades como artículos o títulos.
+
+- **En simple:** El que establece reglas obligatorias, como una ley o un reglamento.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### texto original de una norma
+
+Redacción inicial de una disposición, sin incorporar las modificaciones posteriores.
+
+- **En simple:** El publicado cuando la norma nació o cuando se fijó ese cuerpo.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
+
 ### texto refundido
 
 Texto elaborado por mandato legal que integra una ley y sus modificaciones, con numeración ordenada, a fin de facilitar su aplicación.
 
 - **En simple:** Versión que reúne en un solo texto una ley con sus modificaciones, ordenada oficialmente.
 - **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
+
+### texto vigente
+
+Redacción de una norma que rige en la fecha relevante para el análisis.
+
+- **En simple:** El que obliga en el momento considerado.
+- **No confundir con:** Con el texto histórico.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
 
 ### textura abierta
 
@@ -438,6 +611,21 @@ Primer elemento del concepto analítico de delito: adecuación de una conducta c
 - **En simple:** Es que lo que alguien hizo calce exactamente con la descripción de un delito que está en la ley.
 - **Módulos:** [30](../../curriculum/modulos/modulo-30.md)
 
+### tipo de norma
+
+Categoría formal de una disposición según el órgano que la dicta y el procedimiento, de la que dependen su jerarquía y efectos.
+
+- **En simple:** La clase a la que pertenece una norma, como ley, decreto o reglamento.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
+
+### tipo infraccional
+
+Formulación normativa del hecho u omisión que constituye infracción, a la cual se asocia una sanción, sola o completada por remisión a otras normas.
+
+- **En simple:** Descripción de la conducta que puede ser sancionada administrativamente.
+- **No confundir con:** Tipo penal, propio de los delitos.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
 ### tipo penal
 
 Descripción legal de una conducta que se amenaza con una pena. Tiene elementos objetivos (conducta, resultado, sujetos, circunstancias) y subjetivos (dolo y, en ciertos casos, otros elementos).
@@ -458,6 +646,13 @@ Persona natural identificada o identificable a quien se refieren los datos perso
 
 - **En simple:** La persona a quien pertenecen los datos personales.
 - **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
+
+### titular de un derecho
+
+Persona o grupo a quien el ordenamiento atribuye un derecho y la facultad de exigirlo.
+
+- **En simple:** Quien puede invocar un derecho.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [16](../../curriculum/modulos/modulo-16.md)
 
 ### titular del proyecto
 
@@ -500,6 +695,13 @@ Sección introductoria del Código Civil que contiene normas generales sobre la 
 
 - **En simple:** Es la parte inicial del Código Civil con reglas generales sobre cómo entender y aplicar las leyes.
 - **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
+
+### toma de posesión material
+
+Acto por el cual se ocupa efectivamente un bien, por ejemplo tras una expropiación y cumplidos sus requisitos.
+
+- **En simple:** La entrada física de la autoridad o adquirente al bien.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [13](../../curriculum/modulos/modulo-13.md)
 
 ### toma de razón
 
@@ -637,6 +839,14 @@ Modo de adquirir el dominio de bienes muebles mediante entrega real o formas sim
 - **En simple:** Es entregar un bien mueble de manera real o simbólica.
 - **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
 
+### tradición jurídica
+
+Conjunto de actitudes, fuentes, métodos y categorías históricamente transmitidos que comparten varios sistemas jurídicos.
+
+- **En simple:** Una forma heredada de entender el Derecho que comparten varios países.
+- **No confundir con:** Con la tradición como modo de adquirir el dominio.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
 ### traducción funcional
 
 Método que busca el término o la explicación que cumpla una función jurídica comparable en el idioma de destino, advirtiendo las diferencias entre sistemas.
@@ -694,12 +904,35 @@ Conjunto de etapas del proceso legislativo: ingreso, comisiones, discusión en c
 - **En simple:** Camino que sigue un proyecto desde su ingreso hasta que es ley.
 - **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
 
+### trámite de consulta judicial
+
+Control de oficio de ciertas resoluciones por el tribunal superior cuando no se ha interpuesto apelación y la ley lo ordena.
+
+- **En simple:** Revisión por el tribunal superior aunque nadie apele.
+- **No confundir con:** No confundir con la consulta indígena.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [16](../../curriculum/modulos/modulo-16.md)
+
+### trampa de mezcla
+
+Error en que se combinan premisas correctas de ámbitos o supuestos distintos para derivar una consecuencia que ninguna autoriza.
+
+- **En simple:** Unir dos reglas verdaderas de modo que la conclusión resulte falsa.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
 ### transacción
 
 Contrato en que las partes terminan extrajudicialmente un litigio pendiente o precaven uno eventual, haciéndose concesiones recíprocas.
 
 - **En simple:** Es un acuerdo en que las partes ceden algo para evitar un juicio o terminarlo.
 - **Módulos:** [20](../../curriculum/modulos/modulo-20.md), [26](../../curriculum/modulos/modulo-26.md), [29](../../curriculum/modulos/modulo-29.md)
+
+### transferencia de competencias
+
+Mecanismo de descentralización por el cual atribuciones de órganos centrales pasan a los gobiernos regionales, de manera temporal o definitiva, conforme al procedimiento legal.
+
+- **En simple:** Traspaso de funciones desde ministerios o servicios a los gobiernos regionales.
+- **No confundir con:** Delegación o desconcentración: la función no sale de la estructura central.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
 
 ### transferencia de jugador
 
@@ -824,6 +1057,13 @@ Delito que consiste en captar, trasladar, acoger o recibir personas con fines de
 - **No confundir con:** Se confunde con el tráfico de migrantes, que trata de la entrada irregular al país y no exige explotación.
 - **Módulos:** [40](../../curriculum/modulos/modulo-40.md)
 
+### tratado
+
+Acuerdo internacional celebrado por sujetos de derecho internacional y regido por este, que genera derechos y obligaciones.
+
+- **En simple:** Un acuerdo entre Estados u organizaciones que los obliga.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [07](../../curriculum/modulos/modulo-07.md), [10](../../curriculum/modulos/modulo-10.md), [12](../../curriculum/modulos/modulo-12.md)
+
 ### tratado bilateral y multilateral
 
 Clasificación de los tratados según el número de partes: los bilaterales vinculan a dos sujetos, y los multilaterales a varios, con frecuente apertura a la adhesión posterior de otros Estados.
@@ -866,6 +1106,13 @@ Operación o conjunto de operaciones sobre datos personales, como recolección, 
 - **En simple:** Cualquier uso que se haga de datos personales, como guardarlos o compartirlos.
 - **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
 
+### trato digno
+
+Estándar que exige a órganos y particulares un comportamiento respetuoso, sin humillaciones ni discriminación.
+
+- **En simple:** Relacionarse con las personas respetando su dignidad.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
 ### trato directo
 
 Modalidad excepcional de contratación sin licitación, procedente únicamente en los supuestos legales, que debe ser fundada y publicada.
@@ -886,6 +1133,28 @@ Principio comercial que obliga a otorgar a productos y servicios importados un t
 
 - **En simple:** Los productos extranjeros, una vez dentro del país, no pueden ser tratados peor que los nacionales.
 - **Módulos:** [71](../../curriculum/modulos/modulo-71.md)
+
+### tratos crueles, inhumanos o degradantes
+
+Actos que causan sufrimiento o humillación graves, proscritos por el derecho internacional de los derechos humanos.
+
+- **En simple:** Formas graves de maltrato prohibidas.
+- **No confundir con:** No confundir con la tortura, que exige elementos más estrictos.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
+### trazabilidad
+
+Propiedad de un trabajo que permite identificar la fuente, versión, fecha y razonamiento de cada afirmación.
+
+- **En simple:** Poder reconstruir de dónde salió cada afirmación.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [02](../../curriculum/modulos/modulo-02.md), [03](../../curriculum/modulos/modulo-03.md), [04](../../curriculum/modulos/modulo-04.md), [05](../../curriculum/modulos/modulo-05.md), [06](../../curriculum/modulos/modulo-06.md), [07](../../curriculum/modulos/modulo-07.md), [09](../../curriculum/modulos/modulo-09.md), [10](../../curriculum/modulos/modulo-10.md), [13](../../curriculum/modulos/modulo-13.md), [14](../../curriculum/modulos/modulo-14.md), [15](../../curriculum/modulos/modulo-15.md), [16](../../curriculum/modulos/modulo-16.md)
+
+### trazabilidad de cambios
+
+Registro que permite reconstruir las versiones de un documento, sus modificaciones, autores y razones.
+
+- **En simple:** Dejar constancia de qué decía antes un texto y por qué cambió.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
 
 ### tribunal ambiental
 
@@ -998,6 +1267,13 @@ Tribunal establecido por el Consejo de Seguridad para un conflicto determinado, 
 
 - **En simple:** Tribunal creado especialmente para juzgar crímenes graves de un conflicto concreto.
 - **Módulos:** [70](../../curriculum/modulos/modulo-70.md)
+
+### tribunal pleno
+
+Formación de un tribunal colegiado integrada por la totalidad de sus miembros disponibles para resolver ciertas materias.
+
+- **En simple:** Todos los ministros habilitados de una Corte reunidos.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
 
 ### tribunal simulado
 

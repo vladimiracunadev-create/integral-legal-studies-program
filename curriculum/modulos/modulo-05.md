@@ -177,48 +177,108 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 📖 Términos de este módulo
 
-40 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
+100 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
 
 - **[accessorium sequitur principale](../../docs/glosarios/letra-a.md):** Lo accesorio sigue la suerte de lo principal.
 - **[ambigüedad](../../docs/glosarios/letra-a.md):** Cuando una palabra o frase puede entenderse de dos o más maneras.
+- **[ambigüedad léxica](../../docs/glosarios/letra-a.md):** Duda que nace de una palabra con varios significados posibles.
+- **[ambigüedad referencial](../../docs/glosarios/letra-a.md):** Duda sobre a quién o a qué se refiere una palabra como «su», «dicho» o «el mismo».
+- **[anclaje](../../docs/glosarios/letra-a.md):** Quedarse pegado a la primera cifra o respuesta vista.
 - **[anfibología](../../docs/glosarios/letra-a.md):** Frase que puede entenderse de dos maneras por cómo está armada.
 - **[arcaísmo forense](../../docs/glosarios/letra-a.md):** Palabra o giro antiguo que se sigue usando en los escritos.
+- **[arquitectura del documento](../../docs/glosarios/letra-a.md):** La organización de un texto en títulos, secciones, tablas y remisiones.
+- **[brevedad](../../docs/glosarios/letra-b.md):** Decir lo necesario sin palabras de relleno.
 - **[brocardo](../../docs/glosarios/letra-b.md):** Frase breve, casi siempre en latín, que resume una regla del Derecho.
 - **[calco lingüístico](../../docs/glosarios/letra-c.md):** Copiar la forma de una expresión extranjera y que suene raro o engañe.
+- **[claridad](../../docs/glosarios/letra-c.md):** Facilidad con que el destinatario entiende qué dice un texto.
+- **[cláusula de escape](../../docs/glosarios/letra-c.md):** Frase vaga que permite a una parte decidir sola si cumple.
+- **[cláusula de ley aplicable](../../docs/glosarios/letra-c.md):** Parte del contrato donde se elige qué derecho lo rige.
 - **[cláusula general](../../docs/glosarios/letra-c.md):** Regla amplia que da al juez un criterio flexible.
 - **[concepto jurídico indeterminado](../../docs/glosarios/letra-c.md):** Expresión abierta, como «buena fe», que se precisa en cada caso.
 - **[consideration](../../docs/glosarios/letra-c.md):** En inglés jurídico contractual, «consideration» no suele significar «consideración»: es lo que cada parte entrega o promete a cambio, parecido a una contraprestación.
+- **[definición circular](../../docs/glosarios/letra-d.md):** La que usa la misma palabra definida para explicarla, así que no informa nada.
+- **[definición estipulativa](../../docs/glosarios/letra-d.md):** La que alguien fija para usar una palabra de cierta manera en su documento.
 - **[definición legal](../../docs/glosarios/letra-d.md):** Significado de una palabra que la propia ley establece para sus fines.
+- **[definición lexicográfica](../../docs/glosarios/letra-d.md):** La que cuenta cómo se usa una palabra, como en un diccionario.
+- **[definición por género y diferencia](../../docs/glosarios/letra-d.md):** Definir diciendo a qué clase pertenece algo y qué lo distingue dentro de ella.
+- **[definición trampa](../../docs/glosarios/letra-d.md):** Definición que cambia el sentido esperado de una palabra sin advertirlo.
+- **[definir](../../docs/glosarios/letra-d.md):** Fijar o explicar qué significa una expresión.
+- **[derecho continental](../../docs/glosarios/letra-d.md):** Tradición jurídica, a la que pertenece Chile, organizada en torno a códigos y leyes escritas.
+- **[destinatario](../../docs/glosarios/letra-d.md):** La persona para quien se escribe un texto.
+- **[disparador de actualización](../../docs/glosarios/letra-d.md):** Un suceso que obliga a volver a revisar lo concluido.
 - **[doblete jurídico (legal doublet)](../../docs/glosarios/letra-d.md):** Parejas de palabras casi iguales, típicas del inglés legal.
 - **[dura lex sed lex](../../docs/glosarios/letra-d.md):** La ley es dura, pero es la ley.
+- **[encabezado de cláusula](../../docs/glosarios/letra-e.md):** Título que orienta sobre el tema de una cláusula, sin reemplazar su lectura.
+- **[enunciado prescriptivo](../../docs/glosarios/letra-e.md):** Frase que ordena, prohíbe o permite algo, aunque no use el modo imperativo.
+- **[equivalencia funcional](../../docs/glosarios/letra-e.md):** Comparar o traducir usando la institución que cumple un papel parecido, aunque no sea idéntica.
+- **[equivalencia jurídica](../../docs/glosarios/letra-e.md):** Que la versión más clara de un texto conserve los mismos derechos, deberes, condiciones y plazos.
 - **[estipulación de significado](../../docs/glosarios/letra-e.md):** Decir en un documento qué se entenderá por una palabra.
+- **[extensión de un concepto](../../docs/glosarios/letra-e.md):** Los casos a los que un término se aplica.
+- **[falacia de equívoco](../../docs/glosarios/letra-f.md):** Cambiar el sentido de una palabra en medio de un razonamiento.
 - **[falsos amigos](../../docs/glosarios/letra-f.md):** Palabras de otro idioma que se parecen a una española pero significan otra cosa.
+- **[fidelidad al texto original](../../docs/glosarios/letra-f.md):** Conservar obligaciones, condiciones, excepciones y plazos al reescribir.
+- **[fórmula procesal romana](../../docs/glosarios/letra-f.md):** Un texto breve que decía al juez qué debía decidir.
 - **[gerundio de posterioridad](../../docs/glosarios/letra-g.md):** Usar un gerundio para algo que ocurrió después, lo que es incorrecto.
+- **[gravedad de un defecto](../../docs/glosarios/letra-g.md):** Cuánto afecta un error a la conclusión.
+- **[hallazgo](../../docs/glosarios/letra-h.md):** Un defecto identificado, ubicado y explicado.
 - **[ignorantia juris non excusat](../../docs/glosarios/letra-i.md):** No saber la ley no libera de cumplirla.
+- **[in solidum](../../docs/glosarios/letra-i.md):** Expresión latina para responder cada uno por el total.
+- **[indeterminación del Derecho](../../docs/glosarios/letra-i.md):** Que las normas admitan varias lecturas.
+- **[integración del Derecho](../../docs/glosarios/letra-i.md):** Llenar un vacío cuando no hay regla para un caso.
+- **[jerarquía de información](../../docs/glosarios/letra-j.md):** Ordenar el contenido según lo que el lector necesita primero.
+- **[latinismo decorativo](../../docs/glosarios/letra-l.md):** Expresión en latín que adorna pero no agrega precisión.
+- **[lectura adversarial](../../docs/glosarios/letra-l.md):** Releer un texto buscando a propósito la interpretación que lo haría fallar.
 - **[lectura fácil](../../docs/glosarios/letra-l.md):** Texto adaptado para personas con dificultades de comprensión.
+- **[lectura rival](../../docs/glosarios/letra-l.md):** La otra interpretación defendible de un mismo texto.
 - **[legibilidad](../../docs/glosarios/letra-l.md):** Qué tan fácil es leer un texto.
 - **[lenguaje claro](../../docs/glosarios/letra-l.md):** Escribir los documentos jurídicos de forma que cualquier persona los entienda.
 - **[lenguaje inclusivo en el Derecho](../../docs/glosarios/letra-l.md):** Uso de expresiones que no excluyan a personas, especialmente por género.
 - **[lenguaje jurídico](../../docs/glosarios/letra-l.md):** Forma de hablar y escribir propia del Derecho, con términos técnicos.
+- **[lenguaje natural](../../docs/glosarios/letra-l.md):** La lengua que se aprende hablando, sin reglas fijadas de antemano por una disciplina.
 - **[lex posterior](../../docs/glosarios/letra-l.md):** La regla más nueva desplaza a la anterior del mismo nivel.
 - **[lex specialis](../../docs/glosarios/letra-l.md):** La regla especial prevalece sobre la general.
+- **[léxico](../../docs/glosarios/letra-l.md):** El conjunto de palabras propio de una lengua, una persona o un oficio.
 - **[locución latina](../../docs/glosarios/letra-l.md):** Expresión en latín que se usa en el lenguaje jurídico.
+- **[máxima](../../docs/glosarios/letra-m.md):** Frase corta que resume una orientación general.
+- **[muletilla](../../docs/glosarios/letra-m.md):** Fórmula que se repite sin agregar nada.
 - **[muletilla jurídica](../../docs/glosarios/letra-m.md):** Frase de relleno que se repite sin agregar nada.
 - **[nemo auditur](../../docs/glosarios/letra-n.md):** Nadie puede aprovecharse de su propia mala conducta para pedir algo.
 - **[nominalización](../../docs/glosarios/letra-n.md):** Convertir acciones en sustantivos, lo que vuelve pesada la frase.
+- **[nota de duda](../../docs/glosarios/letra-n.md):** Registro de lo que no se pudo comprobar y cómo se podría comprobar.
+- **[núcleo de significado](../../docs/glosarios/letra-n.md):** Los casos en que claramente se aplica una palabra o regla.
+- **[oración rectora](../../docs/glosarios/letra-o.md):** La oración que contiene la idea principal de un párrafo.
+- **[penumbra](../../docs/glosarios/letra-p.md):** Zona dudosa, donde hay razones para aplicar una regla y también para no aplicarla.
+- **[plantilla](../../docs/glosarios/letra-p.md):** Documento modelo que se reutiliza y puede quedar desactualizado.
 - **[polisemia](../../docs/glosarios/letra-p.md):** Cuando una palabra tiene más de un significado.
 - **[polisemia jurídica](../../docs/glosarios/letra-p.md):** Una misma palabra con varios sentidos según la materia.
+- **[precisión](../../docs/glosarios/letra-p.md):** Cuánto descarta un texto las lecturas que no se querían.
+- **[préstamo lingüístico](../../docs/glosarios/letra-p.md):** Usar la palabra extranjera tal cual, sin traducirla.
+- **[principios generales](../../docs/glosarios/letra-p.md):** Ideas rectoras que se extraen del conjunto del Derecho.
+- **[pro indiviso](../../docs/glosarios/letra-p.md):** Expresión latina para lo que pertenece a varios sin estar dividido en partes materiales.
+- **[propósito del documento](../../docs/glosarios/letra-p.md):** Lo que un texto busca que ocurra después de leerlo.
+- **[prueba con usuarios](../../docs/glosarios/letra-p.md):** Observar a lectores reales usando un texto para ver si lo entienden.
+- **[publicación de las normas](../../docs/glosarios/letra-p.md):** La difusión oficial que permite conocer una norma y exigirla.
 - **[redacción jurídica](../../docs/glosarios/letra-r.md):** Escritura propia de contratos, escritos y sentencias, clara y ordenada.
 - **[registro lingüístico](../../docs/glosarios/letra-r.md):** El nivel de formalidad que se elige según a quién se habla.
+- **[regla positiva](../../docs/glosarios/letra-r.md):** Regla contenida en una norma que está vigente.
+- **[retroactividad](../../docs/glosarios/letra-r.md):** Cuando una ley nueva alcanza hechos anteriores.
+- **[rúbrica](../../docs/glosarios/letra-r.md):** Una tabla de criterios y puntajes para corregir.
 - **[semántica jurídica](../../docs/glosarios/letra-s.md):** El estudio de qué significan las palabras en el Derecho.
 - **[sentido natural y obvio](../../docs/glosarios/letra-s.md):** El significado corriente que una palabra tiene para cualquiera.
+- **[sustento](../../docs/glosarios/letra-s.md):** La norma, texto o dato que respalda una afirmación.
 - **[tecnicismo](../../docs/glosarios/letra-t.md):** Palabra propia de una disciplina, con un sentido preciso.
 - **[tecnicismo jurídico (term of art)](../../docs/glosarios/letra-t.md):** Palabra con un sentido propio del oficio, distinto del corriente.
+- **[término técnico](../../docs/glosarios/letra-t.md):** Palabra cuyo significado ha sido fijado por una disciplina y puede no coincidir con el de la calle.
+- **[texto inalterable](../../docs/glosarios/letra-t.md):** Parte que debe copiarse exactamente, como una cita legal.
 - **[textura abierta](../../docs/glosarios/letra-t.md):** Toda regla tiene zonas dudosas donde su aplicación no es obvia.
 - **[traducción funcional](../../docs/glosarios/letra-t.md):** Traducir pensando en qué hace la figura, no palabra por palabra.
+- **[trazabilidad](../../docs/glosarios/letra-t.md):** Poder reconstruir de dónde salió cada afirmación.
 - **[ubi lex non distinguit](../../docs/glosarios/letra-u.md):** Donde la ley no distingue, el intérprete tampoco debe hacerlo.
 - **[vaguedad](../../docs/glosarios/letra-v.md):** Falta de límites claros en una palabra, que deja dudosos algunos casos.
+- **[versión consultada](../../docs/glosarios/letra-v.md):** El texto concreto que se leyó, identificado por su fecha.
+- **[voz activa](../../docs/glosarios/letra-v.md):** Construcción en que el sujeto de la oración es quien hace la acción.
 - **[voz pasiva encubridora](../../docs/glosarios/letra-v.md):** Frases en que no se sabe quién hizo la acción.
+- **[voz pasiva o impersonal](../../docs/glosarios/letra-v.md):** Construcción en que quien actúa queda al final o desaparece.
 
 ## 🧪 Práctica y cierre
 

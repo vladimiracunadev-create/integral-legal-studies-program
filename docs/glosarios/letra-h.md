@@ -20,7 +20,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**42 términos**, con la versión simple y la técnica.
+**52 términos**, con la versión simple y la técnica.
 
 ### habeas data
 
@@ -43,12 +43,27 @@ Activo de la sociedad conyugal, formado por los bienes que ingresan a ella, como
 - **En simple:** Conjunto de bienes que forman parte de la sociedad conyugal.
 - **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
+### hallazgo
+
+Resultado documentado de una revisión o auditoría que señala un problema, su ubicación, sus razones y su gravedad.
+
+- **En simple:** Un defecto identificado, ubicado y explicado.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md), [05](../../curriculum/modulos/modulo-05.md), [07](../../curriculum/modulos/modulo-07.md), [13](../../curriculum/modulos/modulo-13.md)
+
 ### hash
 
 Resultado de una función criptográfica usada para comprobar la integridad de la evidencia digital.
 
 - **En simple:** Huella matemática que permite verificar que un archivo no cambió.
 - **Módulos:** [42](../../curriculum/modulos/modulo-42.md)
+
+### hecho acreditado
+
+Enunciado sobre lo ocurrido que el decisor tiene por establecido según la prueba y los criterios de valoración aplicables.
+
+- **En simple:** Un hecho que se da por probado.
+- **No confundir con:** Con la mera alegación.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md), [04](../../curriculum/modulos/modulo-04.md)
 
 ### hecho controvertido
 
@@ -92,12 +107,26 @@ Hecho que guarda relación lógica con la pretensión o la defensa y puede influ
 - **En simple:** Hecho que tiene relación directa con lo que se discute en el juicio.
 - **Módulos:** [75](../../curriculum/modulos/modulo-75.md)
 
+### hecho relevante
+
+Circunstancia fáctica que incide en la aplicación de una norma, a diferencia del hecho distractor, que parece importar pero no altera la respuesta.
+
+- **En simple:** El hecho que, si cambiara, podría cambiar la solución del caso.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md), [09](../../curriculum/modulos/modulo-09.md)
+
 ### hechos relevantes
 
 Circunstancias fácticas que inciden en la aplicación de una norma o en la decisión, distinguidas de los detalles meramente narrativos.
 
 - **En simple:** Los hechos que, si cambiaran, podrían cambiar la solución.
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### hegemonía
+
+Concepto asociado a Gramsci sobre la dirección de una sociedad mediante el consenso cultural además de la coacción.
+
+- **En simple:** Un dominio que funciona porque los dominados aceptan sus ideas.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
 ### heredero
 
@@ -148,6 +177,13 @@ Forma de solucionar un conflicto por decisión de un tercero a quien las partes 
 
 - **En simple:** Solución del conflicto por un tercero que decide.
 - **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
+### heteronomía
+
+Rasgo de una norma cuya obligatoriedad no depende de que el destinatario la haya dictado o aceptado.
+
+- **En simple:** La regla viene de fuera de quien la debe cumplir.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
 ### hidrocarburo
 
@@ -214,11 +250,25 @@ Conjunto de antecedentes del proceso legislativo, como mensajes, informes y acta
 - **En simple:** Documentos de la tramitación de una ley que ayudan a entender qué quiso decir el legislador.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [08](../../curriculum/modulos/modulo-08.md)
 
+### historia fidedigna de la ley
+
+Registro de mensajes, informes y debates de la tramitación que sirve para conocer el sentido y propósito de un precepto.
+
+- **En simple:** Los antecedentes comprobables de cómo se aprobó una ley.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [02](../../curriculum/modulos/modulo-02.md), [04](../../curriculum/modulos/modulo-04.md), [08](../../curriculum/modulos/modulo-08.md)
+
 ### historia procesal
 
 Relación sucinta de las actuaciones y resoluciones previas de un asunto y de los recursos que lo llevaron ante el tribunal que decide.
 
 - **En simple:** El camino del caso: quién demandó, qué se resolvió y quién reclamó.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### hito
+
+Logro o fecha de referencia que permite verificar el avance de un proyecto.
+
+- **En simple:** Punto intermedio de un plan que se puede comprobar.
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
 ### hito del proyecto
@@ -227,6 +277,13 @@ Momento verificable de un plan de trabajo, asociado a un entregable o decisión,
 
 - **En simple:** Punto de control que marca que una etapa importante quedó terminada.
 - **Módulos:** [83](../../curriculum/modulos/modulo-83.md)
+
+### hoja de estilo
+
+Registro de las convenciones adoptadas en un documento para mantenerlas de manera uniforme.
+
+- **En simple:** Resumen propio de las decisiones de formato de un trabajo.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
 
 ### hoja de hechos
 
@@ -241,6 +298,13 @@ Registro de control de obligaciones derivadas de sentencias o acuerdos, con resp
 
 - **En simple:** Planilla donde se anota qué debe cumplirse, quién, cuándo y qué falta.
 - **Módulos:** [83](../../curriculum/modulos/modulo-83.md)
+
+### holgura
+
+Margen incorporado a un plan para absorber retrasos sin afectar la fecha final.
+
+- **En simple:** Tiempo reservado sin tarea asignada para imprevistos.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
 ### homicidio calificado
 
@@ -306,6 +370,13 @@ Impresión visible dejada por contacto con una sustancia o sobre una superficie 
 - **En simple:** Huella que se ve a simple vista.
 - **No confundir con:** No confundir con huella latente.
 - **Módulos:** [37](../../curriculum/modulos/modulo-37.md)
+
+### humanismo jurídico
+
+Movimiento del Renacimiento que aplicó la filología y la historia al estudio del derecho romano, criticando a glosadores y comentaristas.
+
+- **En simple:** Corriente que buscó el texto romano original y criticó a los medievales.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
 
 ### humedal
 

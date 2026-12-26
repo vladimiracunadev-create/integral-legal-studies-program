@@ -20,7 +20,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**139 términos**, con la versión simple y la técnica.
+**173 términos**, con la versión simple y la técnica.
 
 ### maltrato animal
 
@@ -71,12 +71,27 @@ Contrato en que una persona confía la gestión de uno o más negocios a otra, q
 - **En simple:** Encargo que una persona da a otra para que actúe por su cuenta y riesgo.
 - **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
+### mandato de optimización
+
+Concepción de Alexy según la cual los principios ordenan realizar algo en la mayor medida posible según las posibilidades fácticas y jurídicas.
+
+- **En simple:** Una exigencia que se puede cumplir en mayor o menor grado.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
 ### mandato de salvaguarda
 
 Instrumento por el cual una persona anticipa la designación de quien administrará sus asuntos en caso de pérdida de capacidad. PENDIENTE DE VERIFICAR su regulación.
 
 - **En simple:** Documento en que una persona nombra a alguien de confianza para decidir por ella si pierde sus facultades.
 - **Módulos:** [61](../../curriculum/modulos/modulo-61.md)
+
+### mandato especial de administración de valores
+
+Mecanismo por el cual ciertas autoridades entregan la administración de sus valores a un tercero independiente, para prevenir conflictos de interés.
+
+- **En simple:** Encargo a un tercero para que administre las inversiones de una autoridad sin que ella intervenga.
+- **No confundir con:** Mandato civil común, donde el mandante instruye al mandatario.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
 
 ### mandato judicial
 
@@ -98,6 +113,13 @@ Clasificación médico legal del origen de la muerte según su contexto, que ori
 
 - **En simple:** Si la muerte fue natural, accidental, suicida u homicida.
 - **Módulos:** [38](../../curriculum/modulos/modulo-38.md)
+
+### manifestación de creencias
+
+Exteriorización de convicciones religiosas o de conciencia mediante culto, enseñanza, práctica u observancia, sujeta a los límites legítimos.
+
+- **En simple:** La expresión exterior de lo que se cree.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### manifestación de voluntad
 
@@ -127,6 +149,27 @@ Conductas que distorsionan precios o volúmenes de transacción de valores para 
 - **En simple:** Maniobras para alterar artificialmente el precio de un valor.
 - **Módulos:** [41](../../curriculum/modulos/modulo-41.md)
 
+### mantenimiento de fichas
+
+Revisión periódica de un fichero de estudio para enlazar las fichas aisladas y verificar las que dependen de normas modificadas.
+
+- **En simple:** Detectar fichas sin conexiones o con apoyo normativo desactualizado.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### manual
+
+Obra doctrinal de exposición general y sistemática de una disciplina, destinada principalmente a la enseñanza.
+
+- **En simple:** Libro de estudio que recorre toda una materia.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
+### manual de estilo
+
+Obra normativa de referencia que establece convenciones de escritura, presentación y citación.
+
+- **En simple:** Publicación que fija un estilo de redacción o de citas.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### mapa conceptual
 
 Representación gráfica de conceptos y relaciones entre ellos, útil para organizar instituciones jurídicas y comprender su estructura.
@@ -134,12 +177,27 @@ Representación gráfica de conceptos y relaciones entre ellos, útil para organ
 - **En simple:** Esquema que une ideas con flechas para ver cómo se relacionan.
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
+### mapa de dependencias
+
+Representación de las relaciones entre afirmaciones y sus fundamentos, que permite saber qué revisar ante un cambio.
+
+- **En simple:** Esquema que muestra qué conclusiones se apoyan en qué normas.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
 ### mapa del proceso
 
 Representación ordenada de las fases, actos, alternativas, recursos y puntos de decisión de un procedimiento, usada para planificar y anticipar riesgos.
 
 - **En simple:** Dibujo de las etapas del juicio, sus decisiones y sus salidas.
 - **Módulos:** [83](../../curriculum/modulos/modulo-83.md)
+
+### mapa mental
+
+Representación gráfica ramificada que organiza asociaciones en torno a una idea principal, normalmente sin rotular las relaciones.
+
+- **En simple:** Dibujo radial de ideas asociadas alrededor de un tema central.
+- **No confundir con:** No confundir con el mapa conceptual, que nombra cada relación.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
 ### mar territorial
 
@@ -176,12 +234,26 @@ Secuencias cortas repetidas en tándem cuyo número de repeticiones conforma el 
 - **En simple:** Trozos repetidos del ADN que varían entre personas y sirven para identificar.
 - **Módulos:** [38](../../curriculum/modulos/modulo-38.md), [93](../../curriculum/modulos/modulo-93.md)
 
+### marco doctrinal
+
+Exposición sistemática de las opiniones doctrinales pertinentes a un problema, que sirve de base al análisis propio.
+
+- **En simple:** Las posiciones de los autores sobre las cuestiones discutidas, puestas en orden.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### marco normativo
 
 Delimitación y ordenación de las normas vigentes, de distinto nivel, aplicables a un problema jurídico, que sirve de base para su análisis dentro de una investigación o un dictamen.
 
 - **En simple:** Conjunto de normas que regulan el tema que se estudia.
 - **Módulos:** [07](../../curriculum/modulos/modulo-07.md), [08](../../curriculum/modulos/modulo-08.md)
+
+### margen de configuración
+
+Ámbito de libertad del legislador para elegir entre alternativas compatibles con la Constitución.
+
+- **En simple:** El espacio en que varias soluciones son constitucionalmente válidas.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
 ### margen de error
 
@@ -204,12 +276,27 @@ Conjunto del patrimonio del causante que da base a la sucesión y sobre el cual 
 - **En simple:** Conjunto de bienes del fallecido que se reparte.
 - **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
 
+### materia de ley
+
+Materia que la Constitución reserva a la potestad legislativa, de modo que sus reglas fundamentales no pueden fijarse originariamente por vía administrativa.
+
+- **En simple:** Asunto que la Constitución manda regular por ley y no por otra norma.
+- **No confundir con:** No todo asunto importante es materia de ley.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
 ### material de explotación sexual infantil
 
 Contenido que representa abuso sexual de menores, cuya producción, tenencia y difusión se sancionan.
 
 - **En simple:** Imágenes de abuso de menores, cuya posesión y difusión son delito.
 - **Módulos:** [42](../../curriculum/modulos/modulo-42.md)
+
+### matrícula y su cancelación
+
+La matrícula formaliza la pertenencia del alumno a un establecimiento; su cancelación la termina y está sujeta a causales y debido proceso.
+
+- **En simple:** Vínculo de un estudiante con un colegio y su término.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### matrimonio
 
@@ -253,6 +340,14 @@ Autor clásico que analizó el Derecho moderno como racional y formal y tipific�
 - **En simple:** Sociólogo clásico que estudió la autoridad y el tipo de racionalidad del Derecho.
 - **Módulos:** [92](../../curriculum/modulos/modulo-92.md)
 
+### máxima
+
+Enunciado breve que expresa un criterio general de interpretación o de justicia, cuya pertinencia depende de condiciones que hay que verificar.
+
+- **En simple:** Frase corta que resume una orientación general.
+- **No confundir con:** No es por sí misma una norma vigente ni una máxima de la experiencia.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
 ### máximas de la experiencia
 
 Generalizaciones obtenidas de la observación común, que junto a la lógica y el conocimiento científico limitan la valoración judicial.
@@ -260,12 +355,28 @@ Generalizaciones obtenidas de la observación común, que junto a la lógica y e
 - **En simple:** Enseñanzas generales de la vida usadas para razonar sobre la prueba.
 - **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [75](../../curriculum/modulos/modulo-75.md)
 
+### mayoría absoluta
+
+Exigencia de que una opción reúna más de la mitad de los votos o de los integrantes considerados como base de cómputo, base que la norma aplicable determina.
+
+- **En simple:** Más de la mitad del total que sirve de base para contar.
+- **No confundir con:** Mayoría relativa o simple: basta obtener más votos que las otras opciones.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md), [15](../../curriculum/modulos/modulo-15.md)
+
 ### mayoría de edad
 
 Edad fijada por la ley a partir de la cual la persona natural alcanza la plena capacidad de ejercicio, salvo que esté en interdicción.
 
 - **En simple:** Es la edad desde la cual la ley considera que una persona puede actuar por sí misma en todos sus asuntos.
 - **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [23](../../curriculum/modulos/modulo-23.md)
+
+### mayoría relativa
+
+Regla de decisión o elección en que triunfa la alternativa que obtiene el mayor número de preferencias, sin que se exija superar la mitad de las emitidas.
+
+- **En simple:** La opción que junta más votos, aunque no llegue a la mitad.
+- **No confundir con:** Mayoría absoluta: exige más de la mitad.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
 
 ### mecanismo de muerte
 
@@ -380,6 +491,21 @@ Medida que recae sobre bienes del imputado o demandado para asegurar el cumplimi
 - **En simple:** Es la medida que protege bienes, como prohibir vender una propiedad, mientras dura el juicio.
 - **Módulos:** [33](../../curriculum/modulos/modulo-33.md)
 
+### medida correctiva
+
+Exigencia que la autoridad impone para hacer cesar o reparar un incumplimiento o sus efectos, que puede acompañar o reemplazar a la sanción según la norma aplicable.
+
+- **En simple:** Orden de arreglar una situación irregular.
+- **No confundir con:** Sanción, que tiene carácter de castigo.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
+### medida de alcance particular
+
+Acto dirigido a individuos identificados, en oposición a las medidas generales.
+
+- **En simple:** La que recae sobre personas determinadas.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### medida de protección
 
 Medida judicial que dispone el tribunal de familia para cesar la vulneración de derechos de un niño, como inscripción en programas, orden de reparación o cuidado alternativo.
@@ -393,6 +519,14 @@ Consecuencia prevista en el estatuto aplicable que se impone tras un procedimien
 
 - **En simple:** Sanción al funcionario por incumplir sus deberes.
 - **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
+### medida disciplinaria de destitución
+
+Sanción disciplinaria que pone término a las funciones de un funcionario por infracciones graves, aplicada mediante el procedimiento y las causales que la ley establece.
+
+- **En simple:** La sanción más grave a un funcionario: sacarlo de su cargo.
+- **No confundir con:** Remoción por pérdida de confianza, que no es sanción.
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md), [14](../../curriculum/modulos/modulo-14.md), [15](../../curriculum/modulos/modulo-15.md)
 
 ### medida prejudicial
 
@@ -474,6 +608,13 @@ Garantía constitucional chilena que protege el derecho a vivir en un medio ambi
 - **En simple:** Es el derecho de toda persona a vivir en un entorno limpio, que la Constitución protege.
 - **Módulos:** [57](../../curriculum/modulos/modulo-57.md)
 
+### medio de comunicación social
+
+Instrumento apto para transmitir regularmente informaciones y opiniones al público, sujeto al estatuto que la ley define.
+
+- **En simple:** Soporte estable y periódico destinado al público.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### medio de prueba
 
 Instrumento o procedimiento por el que se incorporan al proceso elementos de convicción sobre los hechos. Su admisibilidad y valor dependen de la ley y del procedimiento aplicable.
@@ -524,6 +665,13 @@ Trabajo de investigación individual o grupal que algunas universidades exigen p
 - **En simple:** Trabajo de investigación escrito para obtener el grado en Derecho.
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
+### memoria de sentido
+
+Retención del significado de un contenido con independencia de las palabras originales.
+
+- **En simple:** Recordar la idea y poder decirla de otra manera.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
 ### memoria histórica
 
 Conjunto de procesos sociales, educativos y simbólicos que preservan el recuerdo de violaciones masivas de derechos humanos como forma de reparación y de prevención de su repetición.
@@ -545,6 +693,13 @@ Trabajo escrito que desarrolla un problema jurídico con estructura académica: 
 - **En simple:** Informe escrito que analiza un problema de Derecho con método y fuentes.
 - **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
 
+### memoria literal
+
+Retención de la formulación precisa de un texto, necesaria cuando la redacción determina el sentido.
+
+- **En simple:** Recordar las palabras exactas.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
 ### memoria reconstructiva
 
 Concepción según la cual el recuerdo se reelabora en cada recuperación y puede incorporar información posterior.
@@ -558,6 +713,13 @@ Datos en memoria de trabajo, como procesos y conexiones, cuya captura debe prior
 
 - **En simple:** Información que se pierde al apagar el equipo.
 - **Módulos:** [42](../../curriculum/modulos/modulo-42.md)
+
+### mención abreviada
+
+Referencia reducida a una fuente ya identificada por completo, que evita repetir todos sus datos.
+
+- **En simple:** Forma corta para citas repetidas.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
 
 ### menor adulto
 
@@ -579,6 +741,14 @@ Las dos formas de iniciativa legislativa: el mensaje proviene del Presidente de 
 
 - **En simple:** El mensaje es un proyecto de ley que presenta el Presidente; la moción, uno que presentan parlamentarios.
 - **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
+### mera expectativa
+
+Situación de quien confía en adquirir un derecho cuyos presupuestos aún no se han cumplido y que la ley nueva puede alterar.
+
+- **En simple:** La esperanza de llegar a tener un derecho que todavía no existe.
+- **No confundir con:** Con el derecho adquirido.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
 ### mera tenencia
 
@@ -658,12 +828,40 @@ Conjunto de procedimientos para contrastar sistemas, instituciones o normas de d
 - **En simple:** La forma de estudiar el derecho de varios países para ver parecidos y diferencias.
 - **Módulos:** [72](../../curriculum/modulos/modulo-72.md)
 
+### método de investigación
+
+Conjunto ordenado y explícito de operaciones con que se obtiene y analiza información para responder una pregunta.
+
+- **En simple:** Camino declarado para llegar a la respuesta.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
+### método de los lugares
+
+Técnica mnemotécnica que vincula los elementos por recordar con ubicaciones ordenadas de un espacio familiar.
+
+- **En simple:** Asociar ideas a puntos de un recorrido conocido.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
 ### método del caso
 
 Estrategia de estudio que analiza un asunto particular para extraer problemas, criterios de decisión y lecciones, cuidando no generalizar más allá de lo que el caso permite.
 
 - **En simple:** Aprender estudiando un asunto concreto: qué pasó, qué se decidió y qué habría podido hacerse mejor.
 - **Módulos:** [81](../../curriculum/modulos/modulo-81.md)
+
+### método escolástico
+
+Método medieval de estudio que examina cuestiones mediante argumentos a favor y en contra y resuelve con distinciones.
+
+- **En simple:** Razonar planteando preguntas, objeciones y distinciones.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### método exegético
+
+Método de interpretación que analiza el texto legal en su orden, buscando la intención del legislador.
+
+- **En simple:** Explicar el código artículo por artículo, ceñido al texto.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
 
 ### método funcional
 
@@ -692,6 +890,14 @@ Venta o transferencia de pequeñas cantidades de droga, sancionada específicame
 
 - **En simple:** Venta de drogas en pequeñas cantidades.
 - **Módulos:** [40](../../curriculum/modulos/modulo-40.md)
+
+### miembros en ejercicio
+
+Base de cómputo formada por quienes integran actualmente un órgano colegiado y están habilitados, excluidos los cargos vacantes y los casos que la norma descuente.
+
+- **En simple:** Integrantes que en ese momento ocupan efectivamente su cargo y pueden actuar.
+- **No confundir con:** Miembros presentes, que son solo quienes asisten; y el total de cargos previstos.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
 
 ### militante
 
@@ -826,6 +1032,13 @@ Hecho al que la ley atribuye la facultad de hacer adquirir el dominio: ocupació
 - **En simple:** Es la forma legal para llegar a ser dueño de algo.
 - **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
 
+### monografía
+
+Estudio extenso y especializado sobre un tema delimitado, con aparato de fuentes propio.
+
+- **En simple:** Libro dedicado a un problema acotado.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### monumento nacional
 
 Categoría de protección patrimonial regulada por la ley respectiva, que incluye monumentos históricos, zonas típicas, santuarios de la naturaleza y monumentos arqueológicos.
@@ -854,6 +1067,35 @@ Orden normativo que valora la conducta según su bondad interna, cuya exigencia 
 - **En simple:** Conjunto de ideas personales o sociales sobre lo bueno y lo malo, que no se puede imponer por la fuerza del Estado.
 - **No confundir con:** Una conducta inmoral no siempre es ilícita, ni toda conducta ilícita es inmoral.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### moral personal
+
+Conjunto de convicciones que una persona asume como guía propia de su conducta, cuyo reproche es principalmente de conciencia.
+
+- **En simple:** Las convicciones propias sobre lo bueno y lo debido.
+- **No confundir con:** Con la moral social, compartida por un grupo.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### moral social
+
+Valoraciones y pautas de conducta compartidas por un grupo en un momento dado, respaldadas por aprobación o reproche social.
+
+- **En simple:** Lo que un grupo considera correcto o incorrecto en una época.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### mos maiorum
+
+Conjunto de usos y valores transmitidos por los antepasados romanos, con fuerza normativa antes y junto a la ley escrita.
+
+- **En simple:** Las formas de obrar respetadas en Roma por tradición.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### motivación
+
+Exposición de los fundamentos fácticos y jurídicos que sustentan un acto o sentencia y permiten controlarlo.
+
+- **En simple:** Las razones de hecho y de derecho que justifican una decisión.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [09](../../curriculum/modulos/modulo-09.md), [13](../../curriculum/modulos/modulo-13.md), [14](../../curriculum/modulos/modulo-14.md)
 
 ### motivación de la sentencia
 
@@ -948,6 +1190,13 @@ Selección no probabilística basada en la disponibilidad de los casos, que limi
 
 - **En simple:** Estudiar a quienes resulta más fácil encontrar.
 - **Módulos:** [93](../../curriculum/modulos/modulo-93.md)
+
+### muletilla
+
+Expresión reiterada por hábito que no aporta contenido ni precisión y puede suprimirse sin alterar el sentido.
+
+- **En simple:** Fórmula que se repite sin agregar nada.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
 ### muletilla jurídica
 

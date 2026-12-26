@@ -20,7 +20,15 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**93 términos**, con la versión simple y la técnica.
+**114 términos**, con la versión simple y la técnica.
+
+### obediencia
+
+Conducta conforme a una norma motivada por reconocerla como razón para actuar.
+
+- **En simple:** Cumplir porque la norma lo manda.
+- **No confundir con:** Con el acatamiento por cualquier motivo.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
 ### obediencia debida
 
@@ -43,12 +51,26 @@ Planteamiento de una parte ante el tribunal para que no se admita una pregunta, 
 - **En simple:** Reclamo que hace un abogado en pleno juicio para impedir una pregunta o prueba que considera indebida.
 - **Módulos:** [74](../../curriculum/modulos/modulo-74.md)
 
+### objeción contramayoritaria
+
+Problema de legitimidad que plantea que un órgano no electo pueda invalidar decisiones de la mayoría democrática.
+
+- **En simple:** Que jueces no elegidos anulen lo que decidieron los representantes.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
 ### objeción de conciencia
 
 Rechazo a cumplir un deber jurídico por convicciones morales o religiosas profundas. Su reconocimiento depende del ordenamiento y se estudia en la discusión sobre obediencia al Derecho.
 
 - **En simple:** Negarse a cumplir una norma por razones de conciencia, asumiendo las consecuencias.
 - **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
+### objetivo de investigación
+
+Formulación del resultado que un estudio se propone alcanzar, expresada de modo verificable y coherente con la pregunta.
+
+- **En simple:** Lo que se hará, dicho con un verbo que se pueda comprobar.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
 
 ### objeto de la prueba
 
@@ -57,6 +79,13 @@ Afirmaciones sobre hechos relevantes y controvertidos respecto de las cuales las
 - **En simple:** Los hechos que hay que demostrar en un juicio.
 - **No confundir con:** No confundir con el medio de prueba.
 - **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [75](../../curriculum/modulos/modulo-75.md)
+
+### objeto de la relación jurídica
+
+Prestación, bien o conducta sobre la que recaen los derechos y deberes de una relación jurídica.
+
+- **En simple:** La cosa, servicio o abstención sobre lo que recae el vínculo.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [12](../../curriculum/modulos/modulo-12.md)
 
 ### objeto del acto jurídico
 
@@ -185,6 +214,13 @@ Obligaciones generales de la Convención Americana: respetar los derechos recono
 - **En simple:** Deber del Estado de no violar los derechos y de asegurar que las personas puedan ejercerlos.
 - **Módulos:** [67](../../curriculum/modulos/modulo-67.md)
 
+### obligación de servir
+
+Carga del prestador de un servicio público de otorgarlo a quien lo solicite dentro de su área y en las condiciones que la regulación fija, sin discriminar arbitrariamente.
+
+- **En simple:** Deber de quien presta un servicio concedido de atender a todos los que lo pidan cumpliendo las condiciones.
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
+
 ### obligación de sujeto múltiple
 
 Obligación en la que hay pluralidad de sujetos, que puede ser simplemente conjunta, solidaria o indivisible.
@@ -254,6 +290,27 @@ Vínculo jurídico de derecho público entre el Estado y el contribuyente, de fu
 
 - **En simple:** Deber de pagar un impuesto que nace cuando se cumple lo que la ley describe.
 - **Módulos:** [51](../../curriculum/modulos/modulo-51.md)
+
+### obligado por un derecho
+
+Sujeto sobre el que recaen los deberes correlativos a un derecho, sea el Estado o un particular.
+
+- **En simple:** Quien debe respetarlo, protegerlo o cumplirlo.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
+### obligatoriedad escolar
+
+Carácter exigible de ciertos niveles de educación, correlativo a deberes del Estado de garantizar acceso.
+
+- **En simple:** El deber de cursar un nivel de enseñanza.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
+### obligatorio
+
+Calificación deóntica de una conducta cuya omisión infringe la norma.
+
+- **En simple:** Algo que se debe hacer.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
 ### obra
 
@@ -402,6 +459,14 @@ Acto procesal por el cual cada parte señala los medios de prueba que pretende r
 - **En simple:** Etapa en que las partes dicen qué pruebas quieren presentar en el juicio.
 - **Módulos:** [75](../../curriculum/modulos/modulo-75.md), [82](../../curriculum/modulos/modulo-82.md)
 
+### olvido
+
+Disminución de la accesibilidad de una información almacenada en la memoria, especialmente si no se practica su recuperación.
+
+- **En simple:** Pérdida gradual de la capacidad de recordar lo aprendido.
+- **No confundir con:** No confundir con el derecho al olvido.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
 ### omisión impropia
 
 También llamada comisión por omisión: quien tiene posición de garante no evita un resultado típico y responde como si lo hubiera producido. Es discutida su compatibilidad con la legalidad cuando el tipo no la prevé.
@@ -452,6 +517,28 @@ Acto, operación o transacción que, según los usos y la legislación, resulta 
 - **En simple:** Movimiento de dinero que parece raro y se reporta a la autoridad.
 - **Módulos:** [41](../../curriculum/modulos/modulo-41.md)
 
+### operador de búsqueda
+
+Instrucción que relaciona o restringe los términos de una consulta en un buscador o base de datos.
+
+- **En simple:** Signo o palabra que combina términos en una búsqueda.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
+### operador deóntico
+
+Expresión que califica una conducta como obligatoria, prohibida o permitida, explícita o implícita en el verbo.
+
+- **En simple:** La palabra que marca si algo se debe, no se puede o se permite.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### opinio iuris
+
+Elemento subjetivo de la costumbre, consistente en la convicción de quienes la practican de que la conducta es jurídicamente debida.
+
+- **En simple:** La convicción de que una práctica se cumple porque es obligatoria en Derecho.
+- **No confundir con:** Con la mera repetición o cortesía.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
 ### opinión consultiva
 
 Interpretación que la Corte Interamericana emite, a solicitud de Estados u órganos legitimados, sobre la Convención u otros tratados de derechos humanos. No resuelve un litigio, pero tiene gran autoridad interpretativa.
@@ -494,12 +581,42 @@ Criterio de eficiencia según el cual una asignación es óptima si no es posibl
 - **En simple:** Situación en la que nadie puede mejorar sin que otro empeore.
 - **Módulos:** [91](../../curriculum/modulos/modulo-91.md)
 
+### oración
+
+Unidad lingüística con la que puede afirmarse, preguntarse u ordenarse, según el contexto de uso.
+
+- **En simple:** Una secuencia de palabras con sentido completo en un idioma.
+- **No confundir con:** Con la proposición.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### oración rectora
+
+Enunciado que anuncia la tesis o el punto central de un párrafo y gobierna las demás oraciones que lo desarrollan.
+
+- **En simple:** La oración que contiene la idea principal de un párrafo.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
 ### oratoria forense
 
 Técnica de comunicación oral aplicada al litigio, que combina estructura del discurso, voz, lenguaje corporal y adecuación al auditorio para exponer la posición de una parte ante un tribunal.
 
 - **En simple:** Arte de hablar en juicios y audiencias de manera clara, ordenada y convincente.
 - **Módulos:** [74](../../curriculum/modulos/modulo-74.md), [95](../../curriculum/modulos/modulo-95.md)
+
+### ordalía
+
+Medio probatorio antiguo que somete al acusado a una prueba física cuyo resultado se interpreta como juicio divino.
+
+- **En simple:** Una antigua prueba de señales físicas atribuidas a Dios.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### orden de compra
+
+Documento emitido por el comprador que individualiza lo adquirido, el precio y las condiciones, y que en ciertos casos, una vez aceptado, perfecciona el contrato.
+
+- **En simple:** Documento con que se formaliza un pedido de bienes o servicios.
+- **No confundir con:** Factura, que emite el vendedor.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
 
 ### orden de detención
 
@@ -529,6 +646,13 @@ Medida cautelar que la Corte decreta para suspender los efectos del acto reclama
 - **En simple:** Una orden del tribunal para que nada cambie mientras se resuelve el caso.
 - **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
+### orden normativo
+
+Conjunto de normas que comparten un criterio de pertenencia o unidad y orientan la conducta, como el Derecho, la moral o la religión.
+
+- **En simple:** Un conjunto de reglas con cierta unidad que guía la conducta, sea jurídico o no.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
 ### orden público
 
 Conjunto de principios e intereses esenciales de la organización social que limitan la autonomía privada. Las normas de orden público son irrenunciables y los actos que las contravengan pueden ser nulos.
@@ -549,6 +673,20 @@ Límite que permite al juez negarse a aplicar derecho extranjero o reconocer una
 
 - **En simple:** Principios básicos del país que impiden aplicar una ley o sentencia extranjera contraria a ellos.
 - **Módulos:** [69](../../curriculum/modulos/modulo-69.md), [71](../../curriculum/modulos/modulo-71.md)
+
+### ordenamiento jurídico
+
+Conjunto de normas organizado mediante relaciones de jerarquía, competencia y tiempo, que fija cómo se crean, modifican y aplican.
+
+- **En simple:** El conjunto de normas de un país, relacionadas entre sí.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [07](../../curriculum/modulos/modulo-07.md)
+
+### ordenanza
+
+Cuerpo de disposiciones generales dictado por una autoridad para regular una materia, actividad u organización.
+
+- **En simple:** Un conjunto de reglas sobre una materia u organismo.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md), [15](../../curriculum/modulos/modulo-15.md)
 
 ### ordenanza ambiental municipal
 
@@ -647,6 +785,21 @@ Organización internacional que administra los acuerdos comerciales multilateral
 
 - **En simple:** Organismo internacional que fija reglas para el comercio entre países y resuelve sus disputas.
 - **Módulos:** [71](../../curriculum/modulos/modulo-71.md)
+
+### órgano autónomo
+
+Órgano al que el ordenamiento sustrae de la dependencia jerárquica del Gobierno en el ejercicio de sus funciones propias, sin eximirlo de la ley, de la rendición de cuentas ni de los controles que correspondan.
+
+- **En simple:** Órgano del Estado que hace su trabajo sin depender del Gobierno.
+- **No confundir con:** Organismo descentralizado: tiene personalidad propia pero se relaciona con el Presidente y queda sujeto a su supervigilancia.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md), [13](../../curriculum/modulos/modulo-13.md)
+
+### órgano obligado
+
+Entidad que la ley incluye en su ámbito de aplicación y sobre la que pesan los deberes correspondientes, cuyo alcance puede variar según su tipo.
+
+- **En simple:** Institución que debe cumplir las reglas de transparencia u otro deber legal.
+- **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
 
 ### orientación sexual
 

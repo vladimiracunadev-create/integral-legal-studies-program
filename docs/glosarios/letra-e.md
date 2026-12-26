@@ -20,7 +20,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**201 términos**, con la versión simple y la técnica.
+**258 términos**, con la versión simple y la técnica.
 
 ### ecosistema
 
@@ -28,6 +28,13 @@ Complejo dinámico de comunidades de organismos y su medio físico que interact�
 
 - **En simple:** Conjunto de seres vivos y el lugar donde viven y se relacionan entre sí.
 - **Módulos:** [57](../../curriculum/modulos/modulo-57.md)
+
+### edición crítica
+
+Edición que establece un texto a partir del cotejo de sus testimonios y señala las variantes.
+
+- **En simple:** Versión moderna que compara manuscritos antiguos.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
 
 ### edicto del pretor
 
@@ -64,12 +71,49 @@ Fenómeno descrito en psicología del testimonio por el que un objeto amenazante
 - **En simple:** Un arma acapara la atención y se recuerdan peor otros detalles.
 - **Módulos:** [39](../../curriculum/modulos/modulo-39.md), [81](../../curriculum/modulos/modulo-81.md)
 
+### efecto de irradiación
+
+Efecto de los derechos y valores constitucionales sobre la interpretación de las normas de todas las ramas.
+
+- **En simple:** La Constitución influye en cómo se lee todo el resto del Derecho.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
+### efecto devolutivo
+
+Efecto de un recurso que entrega al superior el conocimiento del asunto; cuando se concede solo en este efecto, no suspende el cumplimiento de la resolución.
+
+- **En simple:** La apelación la revisa un tribunal superior, pero lo resuelto igual puede cumplirse entretanto.
+- **No confundir con:** Efecto suspensivo.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
 ### efecto inmediato de la ley
 
 Principio por el cual la ley nueva se aplica a las situaciones que ocurran desde su entrada en vigencia y a los efectos futuros de las situaciones anteriores, salvo regla transitoria. Su alcance debe verificarse en las disposiciones transitorias.
 
 - **En simple:** Que una ley nueva rige desde que entra en vigencia para situaciones futuras y en curso.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [08](../../curriculum/modulos/modulo-08.md)
+
+### efecto jurídico
+
+Consecuencia que el ordenamiento asocia a la realización del supuesto de hecho de una norma.
+
+- **En simple:** Lo que se sigue si se cumplen las condiciones de una regla.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md), [11](../../curriculum/modulos/modulo-11.md)
+
+### efecto mediato de los derechos
+
+Tesis según la cual los derechos fundamentales irradian las relaciones privadas por intermedio de la legislación y la labor interpretativa.
+
+- **En simple:** Que obliguen entre particulares a través de las leyes y su interpretación.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
+### efecto relativo de las sentencias
+
+Regla según la cual la fuerza obligatoria de una sentencia se limita, por regla general, a la causa en que se pronuncia.
+
+- **En simple:** El fallo obliga en el caso en que se dicta, no a todo el mundo.
+- **No confundir con:** Con el efecto relativo de los contratos.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
 ### efecto relativo de los contratos
 
@@ -85,6 +129,13 @@ Grado en que una norma es observada por sus destinatarios o aplicada por los ór
 - **En simple:** Que la regla realmente se cumpla en la vida diaria y no quede solo escrita.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [92](../../curriculum/modulos/modulo-92.md)
 
+### eficacia directa de la Constitución
+
+Aplicabilidad inmediata de las disposiciones constitucionales por órganos y particulares, sin necesidad de mediación legislativa.
+
+- **En simple:** Poder invocarla sin esperar una ley que la desarrolle.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
 ### eficacia horizontal de los derechos
 
 Doctrina según la cual los derechos fundamentales vinculan no solo a los poderes públicos sino también a los particulares en sus relaciones recíprocas, con matices según el derecho y la situación de poder o asimetría de las partes.
@@ -92,6 +143,14 @@ Doctrina según la cual los derechos fundamentales vinculan no solo a los podere
 - **En simple:** La idea de que los derechos también se deben respetar entre particulares, y no solo frente al Estado.
 - **No confundir con:** Se confunde con la eficacia vertical, que es la oponibilidad de los derechos frente al Estado.
 - **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
+### eficacia jurídica
+
+Aptitud de una norma o acto para producir sus efectos y, en sentido social, grado en que es efectivamente obedecido o aplicado.
+
+- **En simple:** Que una norma o acto se cumpla o produzca efectos.
+- **No confundir con:** Con la validez.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [03](../../curriculum/modulos/modulo-03.md), [13](../../curriculum/modulos/modulo-13.md)
 
 ### eficacia social
 
@@ -101,12 +160,27 @@ Grado en que una norma modifica efectivamente conductas sociales, objeto de estu
 - **No confundir con:** Se confunde con la validez formal de la norma.
 - **Módulos:** [92](../../curriculum/modulos/modulo-92.md)
 
+### eficacia vertical de los derechos
+
+Efecto de los derechos fundamentales en las relaciones entre las personas y los órganos públicos.
+
+- **En simple:** La obligación de respetarlos frente al Estado.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### eficiencia económica
 
 Criterio que evalúa si los recursos se asignan para maximizar el bienestar social. En análisis económico del Derecho sirve para evaluar normas.
 
 - **En simple:** Usar los recursos de la mejor manera para lograr lo máximo con lo que hay.
 - **Módulos:** [91](../../curriculum/modulos/modulo-91.md)
+
+### egreso
+
+Salida efectiva de recursos en el pago de una obligación, registrada con cargo al presupuesto o a las cuentas correspondientes.
+
+- **En simple:** Pago que efectivamente sale de la caja.
+- **No confundir con:** Compromiso o devengo: la obligación puede existir sin haberse pagado.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
 
 ### ejecución extrajudicial
 
@@ -115,12 +189,35 @@ Privación arbitraria de la vida cometida por agentes estatales o con su aquiesc
 - **En simple:** Matar a una persona por orden o con apoyo del Estado, sin juicio ni proceso legal.
 - **Módulos:** [67](../../curriculum/modulos/modulo-67.md), [70](../../curriculum/modulos/modulo-70.md)
 
+### ejecutoriedad
+
+Atributo del acto administrativo que permite a la Administración ponerlo en ejecución de oficio, salvo suspensión o exigencia legal de intervención judicial.
+
+- **En simple:** Posibilidad de que la autoridad haga cumplir su acto sin pedir antes permiso a un juez.
+- **No confundir con:** Imperio u obligatoriedad del acto, y ejecutoria de una sentencia.
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md), [14](../../curriculum/modulos/modulo-14.md)
+
 ### ejercicio legítimo de un derecho
 
 Causa de justificación según la cual la conducta típica realizada en ejercicio de un derecho, dentro de sus límites, no es antijurídica. El exceso puede quedar fuera de la justificante.
 
 - **En simple:** Es hacer algo que normalmente sería delito pero que la ley reconoce como un derecho.
 - **Módulos:** [30](../../curriculum/modulos/modulo-30.md)
+
+### ejercicio presupuestario
+
+Período anual durante el cual se ejecutan los ingresos y gastos autorizados por el presupuesto y al que se imputan contablemente.
+
+- **En simple:** El año para el que rige un presupuesto.
+- **No confundir con:** Período de gobierno: no coincide necesariamente.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
+### elaboración
+
+Estrategia de aprendizaje que enriquece la información relacionándola con conocimientos previos, explicaciones y ejemplos.
+
+- **En simple:** Conectar lo nuevo con un porqué, un ejemplo o algo que ya se sabe.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
 ### electroforesis
 
@@ -149,6 +246,13 @@ Criterio interpretativo que examina la conexión interna entre las partes de la 
 
 - **En simple:** Interpretar una ley buscando su sentido razonable y coherente con su finalidad.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [04](../../curriculum/modulos/modulo-04.md)
+
+### elemento material de la costumbre
+
+Práctica general, constante y prolongada que, junto con la convicción de obligatoriedad, integra la costumbre jurídica.
+
+- **En simple:** La repetición real de una conducta en el tiempo.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
 ### elemento sistemático
 
@@ -292,6 +396,14 @@ Empresa que encarga obras o servicios a un contratista, y que responde de obliga
 - **En simple:** La empresa que contrata a otra para que haga parte de su trabajo.
 - **Módulos:** [44](../../curriculum/modulos/modulo-44.md)
 
+### empresa pública
+
+Entidad de propiedad estatal, con organización empresarial, creada por ley y que se rige por su estatuto y por las normas que este hace aplicables.
+
+- **En simple:** Empresa del Estado creada por ley para desarrollar una actividad económica o un servicio.
+- **No confundir con:** Sociedad con participación estatal, que se constituye bajo el derecho privado con autorización legal.
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
+
 ### enajenación mental
 
 Alteración psíquica grave que priva de la capacidad de comprender o determinarse, y que puede eximir de responsabilidad penal según la normativa.
@@ -300,6 +412,20 @@ Alteración psíquica grave que priva de la capacidad de comprender o determinar
 - **No confundir con:** Es un concepto jurídico, no un diagnóstico clínico exacto.
 - **Módulos:** [39](../../curriculum/modulos/modulo-39.md)
 
+### encabezado de cláusula
+
+Rótulo que identifica el contenido de una disposición contractual y que no sustituye al texto para determinar derechos y obligaciones.
+
+- **En simple:** Título que orienta sobre el tema de una cláusula, sin reemplazar su lectura.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md), [08](../../curriculum/modulos/modulo-08.md)
+
+### encadenamiento de argumentos
+
+Estructura en que la conclusión de un argumento funciona como premisa del siguiente.
+
+- **En simple:** Una conclusión intermedia sirve de razón para otra.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
 ### encaje bancario
 
 Reserva que las entidades bancarias deben mantener según normas de la autoridad, destinada a resguardar la liquidez ante retiros. Su determinación se encuentra en regulación del banco central.
@@ -307,12 +433,27 @@ Reserva que las entidades bancarias deben mantener según normas de la autoridad
 - **En simple:** Parte del dinero de los clientes que el banco debe mantener guardado como reserva.
 - **Módulos:** [54](../../curriculum/modulos/modulo-54.md)
 
+### encargo
+
+Petición de trabajo que debe precisarse en sus objetivos, alcance, plazo y destinatario antes de ejecutarse.
+
+- **En simple:** La solicitud tal como llega, muchas veces imprecisa.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### encargo profesional simulado
 
 Delimitación del objeto, alcance, exclusiones, responsables y condiciones de la asistencia prestada en un ejercicio clínico.
 
 - **En simple:** Definir qué pide el cliente ficticio y hasta dónde llega el servicio.
 - **Módulos:** [82](../../curriculum/modulos/modulo-82.md)
+
+### encomienda
+
+Institución indiana por la que la Corona cedía a un particular el derecho a percibir tributo de un grupo indígena a cambio de deberes de protección y evangelización.
+
+- **En simple:** Asignar indígenas a un español, que cobraba su tributo y debía protegerlos.
+- **No confundir con:** Con la merced de tierras.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
 
 ### encubrimiento
 
@@ -341,6 +482,13 @@ Patología causada de manera directa por el ejercicio de la profesión o trabajo
 
 - **En simple:** Enfermedad causada por el trabajo que se hace.
 - **Módulos:** [46](../../curriculum/modulos/modulo-46.md)
+
+### enlace cruzado
+
+Conexión en un mapa conceptual que vincula conceptos de segmentos diferentes y revela relaciones entre materias.
+
+- **En simple:** Relación entre ideas que están en ramas distintas de un mapa.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
 ### enriquecimiento ilícito
 
@@ -441,6 +589,51 @@ Técnica de entrevista que privilegia el relato libre y las preguntas abiertas, 
 - **En simple:** Preguntar de forma abierta para que la persona cuente, sin ponerle palabras en la boca.
 - **Módulos:** [81](../../curriculum/modulos/modulo-81.md)
 
+### enumeración ejemplar
+
+Listado que ilustra casos comprendidos en una categoría sin excluir otros que reúnan sus rasgos.
+
+- **En simple:** Una lista abierta que solo da ejemplos.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### enumeración taxativa
+
+Listado legal o contractual que agota los casos comprendidos y excluye su ampliación.
+
+- **En simple:** Una lista cerrada: nada fuera de ella.
+- **No confundir con:** Con la enumeración ejemplar.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### enunciado
+
+Emisión concreta de una oración por un hablante en un contexto, que determina qué se afirma, ordena o pregunta.
+
+- **En simple:** Una oración dicha por alguien en un contexto con cierto propósito.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### enunciado condicional
+
+Proposición que afirma que, dado el antecedente, se sigue el consecuente.
+
+- **En simple:** Una frase del tipo «si pasa esto, entonces aquello».
+- **No confundir con:** Con la obligación condicional.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### enunciado normativo
+
+Enunciado que califica deónticamente una conducta y no se comprueba observando los hechos.
+
+- **En simple:** El que dice que algo es obligatorio, prohibido o permitido.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### enunciado prescriptivo
+
+Enunciado cuya función es dirigir la conducta mediante obligaciones, prohibiciones o permisos, a diferencia del enunciado que describe hechos.
+
+- **En simple:** Frase que ordena, prohíbe o permite algo, aunque no use el modo imperativo.
+- **No confundir con:** No confundir con el enunciado descriptivo, que puede ser verdadero o falso.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
 ### epígrafe
 
 Encabezamiento de un libro, título, párrafo o disposición que identifica su materia y sirve de guía de ubicación e interpretación sistemática.
@@ -448,12 +641,33 @@ Encabezamiento de un libro, título, párrafo o disposición que identifica su m
 - **En simple:** El título corto de una parte del texto que anuncia su contenido.
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
+### equidad
+
+Criterio de ajuste de la regla o de decisión según las circunstancias particulares, en los casos en que el ordenamiento lo admite.
+
+- **En simple:** La justicia aplicada a las particularidades del caso concreto.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [03](../../curriculum/modulos/modulo-03.md), [04](../../curriculum/modulos/modulo-04.md)
+
+### equidad canónica
+
+Criterio del derecho canónico que modera la aplicación estricta de la norma según las circunstancias y los fines de salvación.
+
+- **En simple:** Suavizar el rigor de la norma atendiendo a la situación concreta.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
 ### equidad natural
 
 Criterio de justicia del caso particular al que el ordenamiento remite para integrar las lagunas, en ausencia de norma aplicable. No autoriza desconocer la ley expresa.
 
 - **En simple:** Criterio de justicia aplicado al caso concreto cuando la ley es insuficiente.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### equilibrio financiero del contrato
+
+Correspondencia económica entre las prestaciones pactadas al celebrar un contrato, que ciertas normas protegen cuando la autoridad lo modifica o sobrevienen hechos previstos.
+
+- **En simple:** Mantener la relación original entre lo que cada parte da y recibe.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
 
 ### equimosis
 
@@ -475,6 +689,20 @@ Conjunto de principios y remedios de origen inglés, desarrollados por tribunale
 
 - **En simple:** Reglas del common law inglés creadas para corregir la rigidez de la ley y dar soluciones más justas.
 - **Módulos:** [72](../../curriculum/modulos/modulo-72.md)
+
+### equivalencia funcional
+
+Criterio de traducción y de comparación que relaciona instituciones de distintos sistemas según el problema que resuelven, advirtiendo sus diferencias.
+
+- **En simple:** Comparar o traducir usando la institución que cumple un papel parecido, aunque no sea idéntica.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md), [07](../../curriculum/modulos/modulo-07.md)
+
+### equivalencia jurídica
+
+Correspondencia de efectos jurídicos entre un texto original y su reescritura o traducción, sin agregar ni suprimir obligaciones.
+
+- **En simple:** Que la versión más clara de un texto conserve los mismos derechos, deberes, condiciones y plazos.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
 ### error
 
@@ -541,6 +769,14 @@ No rechazo de una hipótesis nula falsa, asociado a muestras pequeñas o efectos
 - **En simple:** No detectar un efecto que sí existe.
 - **Módulos:** [93](../../curriculum/modulos/modulo-93.md)
 
+### error injustificado
+
+Estándar calificado de error, que exige una actuación carente de fundamento atendible y no basta con que la decisión sea después revocada o considerada equivocada.
+
+- **En simple:** Equivocación que no tiene explicación razonable.
+- **No confundir con:** Cualquier error o revocación de una resolución.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
 ### error judicial
 
 Decisión jurisdiccional errada. En el sentido constitucional chileno, se refiere a la condena o resolución injustificadamente errónea o arbitraria declarada como tal por la Corte Suprema, que da derecho a indemnización del Estado; distinto de los recursos ordinarios y de la revisión de sentencias firmes.
@@ -554,6 +790,13 @@ Error sobre la naturaleza del acto o la identidad de la cosa específica, que im
 
 - **En simple:** Es un error tan grande que las partes no se están entendiendo ni sobre lo básico del negocio.
 - **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
+### error sembrado
+
+Defecto introducido deliberadamente en un ejercicio para evaluar la capacidad de detección y corrección.
+
+- **En simple:** Falla puesta a propósito en un material para que se la encuentre.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md), [07](../../curriculum/modulos/modulo-07.md)
 
 ### error sistemático
 
@@ -598,6 +841,27 @@ Espacio físico en que se habría cometido un hecho delictivo y en que se encuen
 - **En simple:** Lugar donde ocurrió un delito y donde pueden quedar huellas útiles.
 - **No confundir con:** A veces el lugar del hallazgo no es el lugar donde ocurrió el hecho.
 - **Módulos:** [37](../../curriculum/modulos/modulo-37.md)
+
+### escepticismo de las reglas
+
+Corriente realista según la cual las reglas no determinan los fallos y los jueces las eligen o reconstruyen después.
+
+- **En simple:** Dudar de que la regla determine la decisión del juez.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
+### escepticismo de los hechos
+
+Postura realista que subraya que la fijación de los hechos en juicio es incierta por la prueba y la percepción.
+
+- **En simple:** Dudar de que se sepa cómo ocurrieron realmente los hechos.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
+### escepticismo ético
+
+Postura según la cual los juicios de valor no son verificables ni demostrables como verdaderos.
+
+- **En simple:** La idea de que no se puede demostrar qué es justo.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
 ### escrito de trámite
 
@@ -719,6 +983,13 @@ Método que ioniza moléculas y separa los iones según su relación masa-carga,
 - **En simple:** Técnica que identifica sustancias según la masa de sus fragmentos.
 - **Módulos:** [38](../../curriculum/modulos/modulo-38.md)
 
+### espíritu de la ley
+
+Finalidad y orientación de un texto legal, reconstruida desde su contexto e historia, que auxilia en la interpretación de pasajes oscuros.
+
+- **En simple:** El propósito o intención general que anima una ley.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [08](../../curriculum/modulos/modulo-08.md)
+
 ### esponsales
 
 Promesa mutua de matrimonio que no produce obligación legal de contraerlo ni permite exigir una multa o indemnización por el incumplimiento; se regula solo en cuanto a ciertos efectos patrimoniales.
@@ -796,6 +1067,21 @@ Situación jurídica, regulada en la Constitución, que habilita limitar derecho
 - **En simple:** Régimen especial que permite al gobierno restringir ciertos derechos ante una emergencia grave.
 - **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [89](../../curriculum/modulos/modulo-89.md)
 
+### estado de la cuestión
+
+Revisión ordenada y crítica de la producción existente sobre un tema, que identifica posiciones, consensos y vacíos.
+
+- **En simple:** Lo que ya se ha dicho e investigado sobre un problema.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
+### estado de naturaleza
+
+Hipótesis de la filosofía política que describe la condición previa al Estado para justificar o criticar su autoridad.
+
+- **En simple:** Imaginar cómo se viviría sin autoridad política.
+- **No confundir con:** Con un relato histórico.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
 ### estado de necesidad
 
 Situación en que se sacrifica un bien jurídico para evitar un mal mayor, propio o ajeno, no evitable de otro modo. Puede justificar o exculpar según la ponderación entre los bienes en conflicto.
@@ -838,11 +1124,32 @@ Sujeto principal del derecho internacional, que según la doctrina clásica requ
 - **En simple:** Una comunidad con territorio, población y gobierno propios, reconocida como país.
 - **Módulos:** [68](../../curriculum/modulos/modulo-68.md)
 
+### estado diario
+
+Registro que el tribunal publica cada día con las causas en que se dictaron resoluciones, cuya inclusión produce notificación.
+
+- **En simple:** Lista diaria de resoluciones que sirve como forma de notificación.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [15](../../curriculum/modulos/modulo-15.md)
+
+### Estado empresario
+
+Intervención del Estado o sus organismos como agente que produce bienes o presta servicios en el mercado, sujeta a autorización y reglas propias.
+
+- **En simple:** El Estado cuando desarrolla actividades empresariales.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### Estado federal
 
 Forma de Estado en que coexisten un poder central y entidades territoriales con autonomía política y normativa garantizada constitucionalmente. Contrasta con el Estado unitario, que es el modelo chileno.
 
 - **En simple:** País formado por varias unidades con gobierno y leyes propias que comparten un gobierno nacional.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
+### Estado liberal clásico
+
+Forma de Estado centrada en proteger libertades, propiedad y orden, con escasa intervención en la vida económica y social.
+
+- **En simple:** Modelo de Estado con funciones limitadas.
 - **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
 
 ### Estado Mayor Conjunto
@@ -851,6 +1158,13 @@ Forma de Estado en que coexisten un poder central y entidades territoriales con 
 
 - **En simple:** Organismo que asesora en la planificación militar.
 - **Módulos:** [89](../../curriculum/modulos/modulo-89.md)
+
+### Estado social
+
+Forma de Estado que compromete su acción en garantizar condiciones materiales de vida y prestaciones como salud, educación y seguridad social.
+
+- **En simple:** Modelo en que el Estado asume responsabilidades para asegurar derechos sociales.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
 
 ### Estado unitario
 
@@ -881,6 +1195,14 @@ Delito patrimonial en que el autor, mediante engaño, induce a error a otro y lo
 - **En simple:** Es engañar a alguien para que entregue dinero u otra cosa, causándole un perjuicio.
 - **Módulos:** [32](../../curriculum/modulos/modulo-32.md)
 
+### estamento
+
+Categoría social de la sociedad antigua dotada de un estatuto jurídico diferenciado, como nobleza, clero o estado llano.
+
+- **En simple:** Un grupo social con derechos y deberes propios.
+- **No confundir con:** Con la clase social.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
 ### estándar de prueba
 
 Grado de convicción o de suficiencia probatoria exigido para tener por acreditado un hecho, que varía según la materia, y es más exigente en lo penal que en lo civil.
@@ -908,6 +1230,20 @@ Tratado constitutivo de la Corte Penal Internacional, que fija su competencia, p
 
 - **En simple:** Tratado que creó la Corte Penal Internacional y define los crímenes de su competencia.
 - **Módulos:** [70](../../curriculum/modulos/modulo-70.md)
+
+### estatuto personal
+
+Categoría del derecho internacional privado y de la aplicación de la ley que comprende normas sobre estado, capacidad y familia ligadas a la persona.
+
+- **En simple:** Las reglas que siguen a la persona, como su estado y capacidad.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### estatuto real
+
+Categoría que comprende las normas aplicables a los bienes por el lugar de su situación.
+
+- **En simple:** Las reglas que siguen a las cosas según dónde estén.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
 ### estatutos
 
@@ -937,6 +1273,13 @@ Creencia generalizada sobre atributos y roles supuestamente propios de cada gén
 - **En simple:** Es una idea fija sobre cómo deben ser o comportarse las mujeres y los hombres, que puede llevar a trato injusto.
 - **Módulos:** [86](../../curriculum/modulos/modulo-86.md)
 
+### estilo de citación
+
+Sistema normalizado que determina el orden, formato y puntuación de las citas y de la bibliografía.
+
+- **En simple:** Conjunto de reglas para presentar citas y referencias.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### estipulación a favor de otro
 
 Contrato en que una parte estipula para un tercero, que puede exigir el beneficio una vez aceptado.
@@ -964,6 +1307,13 @@ Huellas mecánicas producidas por el cañón, la aguja percutora y otras piezas,
 
 - **En simple:** Señales que un arma deja en balas y vainillas.
 - **Módulos:** [37](../../curriculum/modulos/modulo-37.md)
+
+### estructura escalonada del orden jurídico
+
+Concepción según la cual cada norma deriva su validez de otra superior que regula su creación, hasta una norma fundamental.
+
+- **En simple:** El Derecho ordenado en niveles donde cada uno regula cómo se crea el siguiente.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
 ### estructura lógica del escrito
 
@@ -1041,6 +1391,13 @@ Conjunto de deberes morales y normas de conducta que rigen el ejercicio de la pr
 
 - **En simple:** Conjunto de reglas y valores que guían cómo debe actuar un abogado.
 - **Módulos:** [77](../../curriculum/modulos/modulo-77.md)
+
+### etiqueta temática
+
+Descriptor asignado a un registro para agruparlo y recuperarlo con independencia de su ubicación principal.
+
+- **En simple:** Palabra clave que permite reunir materiales de temas cruzados.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md), [15](../../curriculum/modulos/modulo-15.md)
 
 ### etiquetado de alimentos
 
@@ -1170,6 +1527,14 @@ Técnica de contraexamen o examen que confronta lo declarado en juicio con una d
 - **En simple:** Mostrar que el testigo había dicho algo distinto antes.
 - **Módulos:** [34](../../curriculum/modulos/modulo-34.md)
 
+### examen de cuentas
+
+Control que verifica la legalidad, exactitud y respaldo de los ingresos y gastos rendidos, y que puede dar lugar a reparos.
+
+- **En simple:** Revisión de que los gastos rendidos sean legales y estén respaldados.
+- **No confundir con:** Juicio de cuentas, que es la etapa jurisdiccional posterior.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
 ### examen de grado
 
 Prueba final de la carrera cuya modalidad depende de cada universidad. Su estructura debe consultarse en la normativa de la institución. PENDIENTE DE VERIFICAR por universidad.
@@ -1212,6 +1577,14 @@ Tamizaje, a menudo inmunológico, cuyo positivo requiere confirmación por una t
 - **En simple:** Primer examen que sugiere la presencia de drogas o tóxicos.
 - **Módulos:** [38](../../curriculum/modulos/modulo-38.md)
 
+### excepción a una regla
+
+Disposición que sustrae ciertos casos comprendidos en una regla general de su consecuencia o les asigna otra.
+
+- **En simple:** Un caso en que la regla general no se aplica o cambia su efecto.
+- **No confundir con:** Con la excepción procesal, que es una defensa del demandado.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [04](../../curriculum/modulos/modulo-04.md), [06](../../curriculum/modulos/modulo-06.md), [16](../../curriculum/modulos/modulo-16.md)
+
 ### excepción de contrato no cumplido
 
 Defensa propia de los contratos bilaterales por la que una parte puede negarse a cumplir mientras la otra no cumpla o no esté llana a cumplir.
@@ -1246,6 +1619,13 @@ Defensas taxativas que el ejecutado puede oponer contra la ejecución, como pago
 
 - **En simple:** Defensas posibles para el deudor en el juicio ejecutivo.
 - **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
+### exceso reglamentario
+
+Vicio en que incurre una norma reglamentaria que sobrepasa la habilitación o el contenido de la ley que desarrolla, creando cargas, excepciones o reglas que esta no autoriza.
+
+- **En simple:** Cuando un reglamento va más allá de lo que la ley le permitía regular.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
 
 ### exclusión de cobertura
 
@@ -1333,6 +1713,27 @@ Parte inicial del discurso en la retórica clásica, que presenta el tema y busc
 - **En simple:** Introducción de un discurso que capta la atención.
 - **Módulos:** [95](../../curriculum/modulos/modulo-95.md)
 
+### expectativa de reserva
+
+Criterio que pondera si, según las circunstancias, una persona podía confiar en que su conducta o mensaje no sería conocido por terceros.
+
+- **En simple:** Esperanza razonable de no ser observado.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
+### expediente
+
+Registro físico o electrónico que reúne las presentaciones, pruebas y resoluciones de un procedimiento.
+
+- **En simple:** Conjunto ordenado de escritos y actuaciones de un asunto.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md), [09](../../curriculum/modulos/modulo-09.md)
+
+### expediente electrónico
+
+Conjunto de documentos y actuaciones de un procedimiento conservados en soporte digital, con integridad y acceso conforme a la regulación.
+
+- **En simple:** Registro digital completo y ordenado de un procedimiento.
+- **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
+
 ### expediente ficticio
 
 Conjunto de piezas procesales creadas con fines docentes. Debe rotularse FICTICIO.
@@ -1403,6 +1804,21 @@ Aplicación de beneficios del instrumento colectivo a trabajadores no afiliados,
 
 - **En simple:** Dar a otros trabajadores los beneficios logrados en la negociación.
 - **Módulos:** [45](../../curriculum/modulos/modulo-45.md)
+
+### extensión de un concepto
+
+Conjunto de objetos o situaciones comprendidos bajo un concepto, que varía al cambiar sus notas.
+
+- **En simple:** Los casos a los que un término se aplica.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md), [05](../../curriculum/modulos/modulo-05.md)
+
+### exterioridad
+
+Rasgo atribuido al Derecho según el cual basta que la conducta externa se ajuste a la norma, cualquiera sea el motivo interior.
+
+- **En simple:** La norma mira sobre todo la conducta que se ve, no lo que se siente al cumplirla.
+- **No confundir con:** Con la irrelevancia total de la intención, que el Derecho sí considera a veces.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
 ### externalidad
 

@@ -218,45 +218,116 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 📖 Términos de este módulo
 
-37 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
+108 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
 
+- **[acto exento de toma de razón](../../docs/glosarios/letra-a.md):** Acto que no necesita revisión previa de la Contraloría.
 - **[adjudicación](../../docs/glosarios/letra-a.md):** La decisión de entregar el contrato a la oferta elegida.
 - **[alcalde](../../docs/glosarios/letra-a.md):** La autoridad máxima de la municipalidad, elegida por la comunidad.
+- **[asunto litigioso](../../docs/glosarios/letra-a.md):** Conflicto que está en manos de los tribunales.
+- **[audiencia pública](../../docs/glosarios/letra-a.md):** Instancia abierta para que las autoridades escuchen a la comunidad o a interesados.
 - **[bases de licitación](../../docs/glosarios/letra-b.md):** El documento que explica las reglas del concurso para elegir al proveedor del Estado.
+- **[bases de un concurso](../../docs/glosarios/letra-b.md):** Documento que fija las reglas de un concurso concreto.
+- **[beneficiario final](../../docs/glosarios/letra-b.md):** La persona natural que realmente controla o se beneficia de una sociedad.
+- **[cabildo](../../docs/glosarios/letra-c.md):** El gobierno de una ciudad en la época colonial.
+- **[capital propio tributario](../../docs/glosarios/letra-c.md):** Patrimonio de un negocio calculado según las reglas tributarias; sirve de base para la patente.
+- **[caución](../../docs/glosarios/letra-c.md):** Garantía para asegurar que una obligación se cumplirá.
 - **[concejal](../../docs/glosarios/letra-c.md):** Persona elegida para integrar el concejo municipal.
 - **[concejo municipal](../../docs/glosarios/letra-c.md):** El grupo de concejales que fiscaliza al alcalde y aprueba decisiones clave del municipio.
 - **[concesión de obra pública](../../docs/glosarios/letra-c.md):** Que un privado construye y opera una obra pública y se paga con su uso.
 - **[concesión de servicio público](../../docs/glosarios/letra-c.md):** Autorización del Estado a un particular para prestar un servicio público bajo ciertas reglas.
 - **[conflicto de intereses](../../docs/glosarios/letra-c.md):** Cuando el interés personal de un funcionario puede influir en una decisión pública que debe tomar.
+- **[consejo de la sociedad civil](../../docs/glosarios/letra-c.md):** Instancia en que organizaciones ciudadanas opinan ante un órgano público.
+- **[contraejemplo](../../docs/glosarios/letra-c.md):** Un caso que demuestra que una afirmación general falla.
+- **[Contralor General de la República](../../docs/glosarios/letra-c.md):** La máxima autoridad de la Contraloría.
 - **[Contraloría General de la República](../../docs/glosarios/letra-c.md):** El organismo que controla que los actos del Estado respeten la ley y que revisa el uso de los dineros públicos.
+- **[contratación pública](../../docs/glosarios/letra-c.md):** Compra de bienes o contratación de servicios por organismos del Estado.
 - **[contrato administrativo](../../docs/glosarios/letra-c.md):** Contrato en que una de las partes es un organismo del Estado para cumplir fines públicos.
+- **[control de legalidad](../../docs/glosarios/letra-c.md):** Revisar que un acto respete el derecho, sin juzgar si fue conveniente.
+- **[control de vigencia](../../docs/glosarios/letra-c.md):** Comprobar si un texto rige, en qué versión y desde cuándo.
 - **[convenio marco](../../docs/glosarios/letra-c.md):** Un acuerdo previo con proveedores para que los organismos compren de un catálogo.
+- **[cuentadante](../../docs/glosarios/letra-c.md):** Quien debe rendir cuenta del manejo de fondos o bienes públicos.
+- **[dato sensible](../../docs/glosarios/letra-d.md):** Información personal delicada, como la salud o las creencias, con protección reforzada.
 - **[declaración de intereses y patrimonio](../../docs/glosarios/letra-d.md):** Documento donde una autoridad informa sus bienes y relaciones para prevenir conflictos.
+- **[declaración jurada](../../docs/glosarios/letra-d.md):** Documento en que alguien afirma algo bajo su responsabilidad.
+- **[decreto alcaldicio](../../docs/glosarios/letra-d.md):** Decisión formal del alcalde.
+- **[déficit presupuestario](../../docs/glosarios/letra-d.md):** Cuando los ingresos no alcanzan para cubrir los gastos.
 - **[dictamen](../../docs/glosarios/letra-d.md):** Opinión formal de la Contraloría sobre cómo interpretar la ley para los organismos públicos.
 - **[Dirección de Compras Públicas](../../docs/glosarios/letra-d.md):** El organismo que administra el sistema de compras del Estado.
+- **[efecto devolutivo](../../docs/glosarios/letra-e.md):** La apelación la revisa un tribunal superior, pero lo resuelto igual puede cumplirse entretanto.
+- **[equilibrio financiero del contrato](../../docs/glosarios/letra-e.md):** Mantener la relación original entre lo que cada parte da y recibe.
+- **[estado diario](../../docs/glosarios/letra-e.md):** Lista diaria de resoluciones que sirve como forma de notificación.
+- **[etiqueta temática](../../docs/glosarios/letra-e.md):** Palabra clave que permite reunir materiales de temas cruzados.
+- **[examen de cuentas](../../docs/glosarios/letra-e.md):** Revisión de que los gastos rendidos sean legales y estén respaldados.
+- **[fecha del hecho](../../docs/glosarios/letra-f.md):** Cuándo ocurrió lo que se juzga.
+- **[fiscal judicial](../../docs/glosarios/letra-f.md):** Funcionario del Poder Judicial que informa a las cortes en ciertos asuntos; no decide.
+- **[Fondo Común Municipal](../../docs/glosarios/letra-f.md):** Mecanismo que redistribuye recursos entre las comunas.
+- **[fraccionamiento de compras](../../docs/glosarios/letra-f.md):** Dividir una compra en partes para esquivar el procedimiento que correspondía.
 - **[funcionario público](../../docs/glosarios/letra-f.md):** Persona que trabaja para el Estado y se rige por reglas especiales.
+- **[funciones municipales compartidas](../../docs/glosarios/letra-f.md):** Tareas que la municipalidad puede desarrollar junto con otros organismos.
+- **[funciones municipales privativas](../../docs/glosarios/letra-f.md):** Tareas que le corresponden exclusivamente a la municipalidad en su comuna.
+- **[fundamento](../../docs/glosarios/letra-f.md):** La razón que justifica algo, como un derecho o una decisión.
 - **[garantía de fiel cumplimiento](../../docs/glosarios/letra-g.md):** Un respaldo para asegurar que el contratista cumplirá lo prometido.
 - **[garantía de seriedad de la oferta](../../docs/glosarios/letra-g.md):** Un respaldo que deja el oferente para asegurar que mantendrá su oferta.
 - **[gobierno regional](../../docs/glosarios/letra-g.md):** El gobierno de una región, formado por el gobernador y el consejo regional.
+- **[inadmisibilidad de la oferta](../../docs/glosarios/letra-i.md):** Dejar fuera una oferta porque no cumple lo exigido.
+- **[incompatibilidad de normas](../../docs/glosarios/letra-i.md):** Que dos reglas no puedan aplicarse al mismo caso sin contradecirse.
 - **[inhabilidad e incompatibilidad](../../docs/glosarios/letra-i.md):** Impedimentos para ocupar un cargo o ejercer a la vez ciertas actividades.
 - **[inhabilidad para contratar](../../docs/glosarios/letra-i.md):** Impedimento legal para que ciertas personas o empresas contraten con el Estado.
+- **[insistencia del Congreso](../../docs/glosarios/letra-i.md):** Nueva aprobación de las Cámaras frente a una objeción, con mayoría reforzada.
+- **[inspector fiscal](../../docs/glosarios/letra-i.md):** Funcionario que supervisa que un contratista o concesionario cumpla el contrato.
+- **[integración del Derecho](../../docs/glosarios/letra-i.md):** Llenar un vacío cuando no hay regla para un caso.
+- **[interés general](../../docs/glosarios/letra-i.md):** Lo que conviene a la comunidad en su conjunto.
 - **[juicio de cuentas](../../docs/glosarios/letra-j.md):** El juicio donde se revisa si quien administró fondos públicos los manejó bien.
+- **[jurisprudencia administrativa](../../docs/glosarios/letra-j.md):** Criterios que fijan los dictámenes de la Contraloría y otros órganos.
+- **[licitación desierta](../../docs/glosarios/letra-l.md):** Licitación que termina sin ganador porque no hubo ofertas útiles.
 - **[licitación privada](../../docs/glosarios/letra-l.md):** Concurso restringido a algunos invitados para contratar con el Estado.
 - **[licitación pública](../../docs/glosarios/letra-l.md):** Procedimiento abierto en que el Estado invita a competir para contratar al mejor oferente.
+- **[mandato especial de administración de valores](../../docs/glosarios/letra-m.md):** Encargo a un tercero para que administre las inversiones de una autoridad sin que ella intervenga.
+- **[mayoría absoluta](../../docs/glosarios/letra-m.md):** Más de la mitad del total que sirve de base para contar.
+- **[medida disciplinaria de destitución](../../docs/glosarios/letra-m.md):** La sanción más grave a un funcionario: sacarlo de su cargo.
 - **[municipalidad](../../docs/glosarios/letra-m.md):** El gobierno local de una comuna, con alcalde y concejo, que atiende necesidades de sus vecinos.
+- **[nepotismo](../../docs/glosarios/letra-n.md):** Favorecer a parientes al repartir cargos o beneficios.
+- **[notable abandono de deberes](../../docs/glosarios/letra-n.md):** Incumplimiento muy grave de las obligaciones del cargo, que permite remover a ciertas autoridades.
 - **[obra pública](../../docs/glosarios/letra-o.md):** Construcción de infraestructura para uso de la comunidad, como un puente o una carretera.
 - **[oferente](../../docs/glosarios/letra-o.md):** La persona o empresa que presenta una oferta en una licitación.
+- **[orden de compra](../../docs/glosarios/letra-o.md):** Documento con que se formaliza un pedido de bienes o servicios.
+- **[ordenanza](../../docs/glosarios/letra-o.md):** Un conjunto de reglas sobre una materia u organismo.
 - **[ordenanza municipal](../../docs/glosarios/letra-o.md):** Una norma local dictada por el municipio que rige en su comuna.
+- **[pasivo contingente](../../docs/glosarios/letra-p.md):** Deuda que podría llegar a existir según lo que ocurra, como una demanda pendiente.
 - **[patente comercial](../../docs/glosarios/letra-p.md):** La autorización y pago local para ejercer un negocio en la comuna.
+- **[pendiente de verificar](../../docs/glosarios/letra-p.md):** Un dato que no se pudo comprobar y se declara así.
 - **[plan regulador comunal](../../docs/glosarios/letra-p.md):** El plan que define cómo se pueden usar los terrenos de una comuna.
+- **[plazo fatal](../../docs/glosarios/letra-p.md):** Plazo que, una vez vencido, hace perder la posibilidad de actuar.
+- **[presunción de sustracción](../../docs/glosarios/letra-p.md):** Si faltan fondos o bienes sin justificar, puede presumirse que fueron sustraídos.
 - **[probidad](../../docs/glosarios/letra-p.md):** Actuar con honradez y anteponer el interés público al propio.
 - **[probidad administrativa](../../docs/glosarios/letra-p.md):** El deber de los funcionarios de actuar con honestidad, anteponiendo el interés general al personal.
+- **[recepción del Derecho](../../docs/glosarios/letra-r.md):** Cuando un derecho pasa a usarse en otro tiempo o lugar.
+- **[Registro de Proveedores del Estado](../../docs/glosarios/letra-r.md):** Lista oficial electrónica de quienes pueden contratar con el Estado.
+- **[reintegro de fondos](../../docs/glosarios/letra-r.md):** Devolver dinero recibido o usado indebidamente.
+- **[rendición de cuentas](../../docs/glosarios/letra-r.md):** Informar y probar cómo se usaron los recursos recibidos.
+- **[reparo de cuentas](../../docs/glosarios/letra-r.md):** Objeción formal a una cuenta, que da inicio a un juicio; no es una condena.
+- **[resciliación](../../docs/glosarios/letra-r.md):** Acuerdo de las dos partes para dejar sin efecto un contrato.
+- **[resolución](../../docs/glosarios/letra-r.md):** Decisión escrita de un juez o de una autoridad.
 - **[responsabilidad del funcionario](../../docs/glosarios/letra-r.md):** La obligación del funcionario de responder por sus faltas administrativas, civiles o penales.
+- **[retroalimentación](../../docs/glosarios/letra-r.md):** Información sobre qué mejorar y cómo.
+- **[rúbrica](../../docs/glosarios/letra-r.md):** Una tabla de criterios y puntajes para corregir.
+- **[sesgo de automatización](../../docs/glosarios/letra-s.md):** Creerle a una máquina solo porque lo dice la máquina.
+- **[supuesto implícito](../../docs/glosarios/letra-s.md):** Una idea que se da por sentada para que el razonamiento funcione.
+- **[suspensión](../../docs/glosarios/letra-s.md):** Interrupción temporal de un derecho, plazo, acto o procedimiento.
 - **[terminación anticipada del contrato](../../docs/glosarios/letra-t.md):** El fin de un contrato público antes de lo previsto, por una causa específica.
+- **[término anticipado del contrato](../../docs/glosarios/letra-t.md):** Fin de un contrato antes del plazo, por una causa prevista.
 - **[toma de razón](../../docs/glosarios/letra-t.md):** El control previo de la Contraloría que revisa la legalidad de ciertos decretos antes de que rijan.
 - **[tráfico de influencias](../../docs/glosarios/letra-t.md):** Usar el cargo público para conseguir favores o ventajas.
 - **[trato directo](../../docs/glosarios/letra-t.md):** Contratar con un proveedor sin hacer concurso, solo en casos que la ley permite.
+- **[trazabilidad](../../docs/glosarios/letra-t.md):** Poder reconstruir de dónde salió cada afirmación.
 - **[Tribunal de Contratación Pública](../../docs/glosarios/letra-t.md):** El tribunal que revisa si una licitación del Estado cumplió la ley.
+- **[unidad de control municipal](../../docs/glosarios/letra-u.md):** Oficina de la municipalidad que revisa que sus actos se ajusten a la ley.
+- **[valor por dinero](../../docs/glosarios/letra-v.md):** Obtener la mejor relación entre lo que se paga y lo que se recibe, no solo el precio más bajo.
+- **[verificación](../../docs/glosarios/letra-v.md):** Comprobar una afirmación en una fuente independiente que pueda probarla.
+- **[versión de una norma](../../docs/glosarios/letra-v.md):** El texto de una norma tal como regía en cierto período.
+- **[vía de impugnación](../../docs/glosarios/letra-v.md):** El camino institucional para discutir una decisión.
+- **[voto dirimente](../../docs/glosarios/letra-v.md):** Voto que decide cuando hay empate.
+- **[zonificación](../../docs/glosarios/letra-z.md):** División del territorio según los usos permitidos en cada zona.
 
 ## 🧪 Práctica y cierre
 

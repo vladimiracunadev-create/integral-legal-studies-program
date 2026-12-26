@@ -182,52 +182,126 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 📖 Términos de este módulo
 
-44 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
+118 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
 
 - **[actio romana](../../docs/glosarios/letra-a.md):** La herramienta procesal para reclamar un derecho ante la justicia romana.
+- **[alieni iuris](../../docs/glosarios/letra-a.md):** En Roma, quien estaba sometido a la potestad de otro.
+- **[anacronismo](../../docs/glosarios/letra-a.md):** Atribuir a una época ideas o instituciones de otra.
 - **[Andrés Bello](../../docs/glosarios/letra-a.md):** Jurista y humanista venezolano que redactó el Código Civil de Chile.
+- **[autoevaluación](../../docs/glosarios/letra-a.md):** Juzgar el propio trabajo con criterios claros.
+- **[autoridad persuasiva](../../docs/glosarios/letra-a.md):** El peso de una opinión o fallo que convence, sin obligar.
+- **[cabildo](../../docs/glosarios/letra-c.md):** El gobierno de una ciudad en la época colonial.
+- **[canon (norma eclesiástica)](../../docs/glosarios/letra-c.md):** Cada disposición del derecho de la Iglesia.
+- **[casuismo](../../docs/glosarios/letra-c.md):** Regular caso por caso en vez de con reglas generales.
 - **[codificación](../../docs/glosarios/letra-c.md):** Reunir las leyes de una materia en un solo cuerpo ordenado, llamado código.
 - **[Código Civil de Chile](../../docs/glosarios/letra-c.md):** Texto de 1855 que ordena el derecho privado chileno: personas, bienes, herencia y contratos.
 - **[Código Civil francés](../../docs/glosarios/letra-c.md):** Código de 1804 que sirvió de modelo a muchos códigos civiles del mundo.
 - **[comentaristas](../../docs/glosarios/letra-c.md):** Juristas medievales posteriores que aplicaron el Derecho romano a los problemas de su época.
+- **[comicios romanos](../../docs/glosarios/letra-c.md):** Las asambleas en que el pueblo romano votaba.
+- **[communis opinio doctorum](../../docs/glosarios/letra-c.md):** La opinión compartida por la mayoría de los doctores.
+- **[compilación](../../docs/glosarios/letra-c.md):** Reunir textos antiguos en un cuerpo ordenado.
+- **[concilio](../../docs/glosarios/letra-c.md):** Reunión de obispos que toma decisiones.
 - **[Consejo de Indias](../../docs/glosarios/letra-c.md):** Organismo de la Corona que gobernaba los asuntos americanos desde España.
+- **[consilium](../../docs/glosarios/letra-c.md):** Un dictamen sobre un caso pedido por partes o autoridades.
 - **[Constitución](../../docs/glosarios/letra-c.md):** La ley más importante del país: organiza el Estado y reconoce los derechos de las personas.
 - **[Constitución de 1833](../../docs/glosarios/letra-c.md):** Carta chilena del siglo XIX con un Ejecutivo fuerte y larga vigencia.
+- **[constitución imperial](../../docs/glosarios/letra-c.md):** Una decisión del emperador romano con valor de norma.
 - **[constitucionalismo](../../docs/glosarios/letra-c.md):** Movimiento y teoría que busca limitar el poder del Estado mediante una constitución.
+- **[control de vigencia](../../docs/glosarios/letra-c.md):** Comprobar si un texto rige, en qué versión y desde cuándo.
 - **[Corpus Iuris Civilis](../../docs/glosarios/letra-c.md):** Gran recopilación de textos jurídicos romanos ordenada por el emperador Justiniano.
+- **[criterio de logro](../../docs/glosarios/letra-c.md):** Lo observable que cuenta como bien hecho.
+- **[decretal](../../docs/glosarios/letra-d.md):** Una decisión del papa con valor de norma.
+- **[democracia protegida](../../docs/glosarios/letra-d.md):** Modelo con órganos y reglas que limitan la decisión de las mayorías.
 - **[derecho canónico](../../docs/glosarios/letra-d.md):** Normas propias de la Iglesia Católica, que influyeron en el derecho de familia y de contratos.
+- **[derecho castellano](../../docs/glosarios/letra-d.md):** El derecho de la Corona de Castilla, aplicado también en Indias.
 - **[derecho común](../../docs/glosarios/letra-d.md):** Derecho formado por el Derecho romano y el canónico que se aplicó en gran parte de Europa en la Edad Media.
 - **[derecho indiano](../../docs/glosarios/letra-d.md):** Derecho dictado por la Corona española para sus territorios de América.
+- **[derecho propio](../../docs/glosarios/letra-d.md):** Las normas particulares de una ciudad, reino o gremio.
 - **[Derecho romano](../../docs/glosarios/letra-d.md):** Sistema jurídico de la antigua Roma, base de gran parte del Derecho occidental.
 - **[Digesto](../../docs/glosarios/letra-d.md):** La gran selección de opiniones de juristas romanos ordenada por Justiniano.
+- **[disparador de actualización](../../docs/glosarios/letra-d.md):** Un suceso que obliga a volver a revisar lo concluido.
+- **[distinción](../../docs/glosarios/letra-d.md):** Separar casos para que dos textos no se contradigan.
+- **[edición crítica](../../docs/glosarios/letra-e.md):** Versión moderna que compara manuscritos antiguos.
 - **[edicto del pretor](../../docs/glosarios/letra-e.md):** Anuncio del magistrado sobre cómo resolvería los casos durante su cargo.
+- **[encomienda](../../docs/glosarios/letra-e.md):** Asignar indígenas a un español, que cobraba su tributo y debía protegerlos.
 - **[ensayos constitucionales](../../docs/glosarios/letra-e.md):** Los intentos de organizar el país en los primeros años republicanos.
+- **[equidad canónica](../../docs/glosarios/letra-e.md):** Suavizar el rigor de la norma atendiendo a la situación concreta.
 - **[escuela de la exégesis](../../docs/glosarios/letra-e.md):** Forma de estudiar el código artículo por artículo, apegada a su texto.
 - **[Escuela Histórica del Derecho](../../docs/glosarios/letra-e.md):** Corriente que ve el Derecho como fruto de la historia de cada pueblo.
+- **[estamento](../../docs/glosarios/letra-e.md):** Un grupo social con derechos y deberes propios.
+- **[falacia genética](../../docs/glosarios/letra-f.md):** Juzgar una idea solo por dónde vino.
+- **[federalismo](../../docs/glosarios/letra-f.md):** Reparto del poder entre un centro y unidades con autonomía.
+- **[forma del acto jurídico](../../docs/glosarios/letra-f.md):** Los requisitos externos para que un acto valga.
+- **[fórmula procesal romana](../../docs/glosarios/letra-f.md):** Un texto breve que decía al juez qué debía decidir.
+- **[fuente del Derecho](../../docs/glosarios/letra-f.md):** El lugar o procedimiento del que sale una norma, como una ley o una costumbre.
+- **[fuero eclesiástico](../../docs/glosarios/letra-f.md):** La jurisdicción de los tribunales de la Iglesia.
 - **[Fuero Juzgo](../../docs/glosarios/letra-f.md):** Código de la tradición visigoda traducido al castellano.
 - **[fuero local](../../docs/glosarios/letra-f.md):** Conjunto de normas y privilegios propios de una villa o grupo.
+- **[genealogía de una institución](../../docs/glosarios/letra-g.md):** El relato del origen de una figura y sus cambios.
+- **[glosa](../../docs/glosarios/letra-g.md):** Una nota explicativa al margen de un texto.
+- **[glosa ordinaria](../../docs/glosarios/letra-g.md):** El conjunto de glosas que se volvió referencia obligada.
 - **[glosadores](../../docs/glosarios/letra-g.md):** Juristas medievales que explicaban los textos romanos con notas al margen.
+- **[historia fidedigna de la ley](../../docs/glosarios/letra-h.md):** Los antecedentes comprobables de cómo se aprobó una ley.
+- **[humanismo jurídico](../../docs/glosarios/letra-h.md):** Corriente que buscó el texto romano original y criticó a los medievales.
 - **[Ilustración jurídica](../../docs/glosarios/letra-i.md):** Ideas de razón, igualdad y leyes claras que inspiraron reformas.
+- **[inciso](../../docs/glosarios/letra-i.md):** Cada párrafo dentro de un artículo.
 - **[Independencia de Chile](../../docs/glosarios/letra-i.md):** Proceso del siglo XIX por el cual Chile dejó de depender de la monarquía española.
+- **[Instituciones (manual romano)](../../docs/glosarios/letra-i.md):** Manual elemental de Derecho romano con fuerza de ley en la obra de Justiniano.
 - **[Instituta de Justiniano](../../docs/glosarios/letra-i.md):** Manual de enseñanza incluido en la compilación de Justiniano.
+- **[integración del Derecho](../../docs/glosarios/letra-i.md):** Llenar un vacío cuando no hay regla para un caso.
+- **[interpolación](../../docs/glosarios/letra-i.md):** Un cambio que los compiladores metieron en un texto antiguo.
 - **[ius civile](../../docs/glosarios/letra-i.md):** El Derecho propio de los ciudadanos romanos.
 - **[ius gentium](../../docs/glosarios/letra-i.md):** Reglas romanas aplicables también a extranjeros, consideradas comunes a los pueblos.
 - **[ius honorarium](../../docs/glosarios/letra-i.md):** El Derecho creado por los magistrados romanos, en especial el pretor.
 - **[iusnaturalismo racionalista](../../docs/glosarios/letra-i.md):** Corriente que buscaba deducir por la razón un Derecho válido para todos.
+- **[juicio de residencia](../../docs/glosarios/letra-j.md):** La revisión de la gestión de un funcionario al dejar el cargo.
+- **[jurisconsulto](../../docs/glosarios/letra-j.md):** Un experto en Derecho que aconseja, opina y escribe.
 - **[jurisconsultos romanos](../../docs/glosarios/letra-j.md):** Expertos que aconsejaban y explicaban el Derecho en Roma.
 - **[Las Siete Partidas](../../docs/glosarios/letra-l.md):** Gran obra jurídica castellana vinculada a Alfonso X.
 - **[Ley de las XII Tablas](../../docs/glosarios/letra-l.md):** Antiguo código romano que puso por escrito reglas básicas.
+- **[ley interpretativa](../../docs/glosarios/letra-l.md):** Una ley que aclara qué quiso decir otra.
 - **[mancipatio](../../docs/glosarios/letra-m.md):** Acto solemne romano para transferir ciertas cosas.
+- **[método escolástico](../../docs/glosarios/letra-m.md):** Razonar planteando preguntas, objeciones y distinciones.
+- **[método exegético](../../docs/glosarios/letra-m.md):** Explicar el código artículo por artículo, ceñido al texto.
+- **[mos maiorum](../../docs/glosarios/letra-m.md):** Las formas de obrar respetadas en Roma por tradición.
+- **[Novelas de Justiniano](../../docs/glosarios/letra-n.md):** Las leyes nuevas dictadas después de la compilación.
+- **[ordalía](../../docs/glosarios/letra-o.md):** Una antigua prueba de señales físicas atribuidas a Dios.
+- **[ordenanza](../../docs/glosarios/letra-o.md):** Un conjunto de reglas sobre una materia u organismo.
 - **[pandectística](../../docs/glosarios/letra-p.md):** Escuela alemana que ordenó en sistema conceptual el Derecho romano.
 - **[paterfamilias](../../docs/glosarios/letra-p.md):** El jefe de la familia romana, con amplios poderes.
+- **[pendiente de verificar](../../docs/glosarios/letra-p.md):** Un dato que no se pudo comprobar y se declara así.
+- **[periodización](../../docs/glosarios/letra-p.md):** Dividir la historia en etapas para estudiarla.
+- **[prelación de fuentes](../../docs/glosarios/letra-p.md):** El orden en que se deben consultar las fuentes.
+- **[presidencialismo](../../docs/glosarios/letra-p.md):** El presidente gobierna con independencia del Congreso.
 - **[pretor](../../docs/glosarios/letra-p.md):** Magistrado romano que administraba justicia y podía crear soluciones nuevas.
 - **[procedimiento formulario](../../docs/glosarios/letra-p.md):** Sistema romano en que el magistrado fijaba por escrito qué debía resolver el juez.
 - **[propiedad quiritaria](../../docs/glosarios/letra-p.md):** La forma más antigua y formal de propiedad romana, reservada a ciudadanos.
 - **[Real Audiencia](../../docs/glosarios/letra-r.md):** Alto tribunal de la Corona en América, que además asesoraba al gobierno.
+- **[real cédula](../../docs/glosarios/letra-r.md):** Una orden del rey sobre un asunto determinado.
+- **[recepción del Derecho](../../docs/glosarios/letra-r.md):** Cuando un derecho pasa a usarse en otro tiempo o lugar.
 - **[recepción del Derecho romano](../../docs/glosarios/letra-r.md):** La vuelta del Derecho romano a la enseñanza y práctica en Europa.
+- **[recopilación](../../docs/glosarios/letra-r.md):** Reunir ordenadamente normas que ya existían.
 - **[Recopilación de Leyes de Indias](../../docs/glosarios/letra-r.md):** Colección de normas de la Corona para sus territorios americanos.
+- **[régimen parlamentario](../../docs/glosarios/letra-r.md):** El gobierno depende del respaldo del Parlamento.
+- **[registro de consulta](../../docs/glosarios/letra-r.md):** Anotar qué fuente se revisó, dónde y cuándo.
+- **[reglamento constitucional](../../docs/glosarios/letra-r.md):** Un texto provisorio que organiza el poder, propio de los comienzos republicanos.
 - **[Reglamento constitucional de la Patria Vieja](../../docs/glosarios/letra-r.md):** Uno de los primeros ensayos chilenos de ordenar el gobierno.
 - **[res mancipi](../../docs/glosarios/letra-r.md):** Cosas romanas más valiosas cuya transferencia exigía formalidades.
+- **[retroalimentación](../../docs/glosarios/letra-r.md):** Información sobre qué mejorar y cómo.
+- **[revisión adversarial](../../docs/glosarios/letra-r.md):** Leer un texto buscando activamente en qué puede estar equivocado.
+- **[rúbrica](../../docs/glosarios/letra-r.md):** Una tabla de criterios y puntajes para corregir.
+- **[senadoconsulto](../../docs/glosarios/letra-s.md):** Una resolución del Senado romano.
+- **[sesgo narrativo](../../docs/glosarios/letra-s.md):** Preferir la versión que cuenta una historia redonda.
+- **[severidad de un hallazgo](../../docs/glosarios/letra-s.md):** Cuán grave es el daño que causa un error.
+- **[sobrecorrección](../../docs/glosarios/letra-s.md):** Al corregir, afirmar lo contrario sin tener mejor respaldo.
+- **[sufragio censitario](../../docs/glosarios/letra-s.md):** Solo votan quienes cumplen requisitos de renta o bienes.
+- **[sui iuris](../../docs/glosarios/letra-s.md):** En Roma, quien no estaba bajo la potestad de otro.
+- **[tenor literal](../../docs/glosarios/letra-t.md):** Lo que dicen las palabras de un texto.
+- **[texto histórico](../../docs/glosarios/letra-t.md):** El que rigió o se propuso antes y ya no se aplica.
+- **[texto vigente](../../docs/glosarios/letra-t.md):** El que obliga en el momento considerado.
+- **[trazabilidad](../../docs/glosarios/letra-t.md):** Poder reconstruir de dónde salió cada afirmación.
+- **[versión de una norma](../../docs/glosarios/letra-v.md):** El texto de una norma tal como regía en cierto período.
+- **[veto](../../docs/glosarios/letra-v.md):** La facultad de oponerse a un proyecto de ley.
 
 ## 🧪 Práctica y cierre
 

@@ -227,48 +227,120 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 📖 Términos de este módulo
 
-40 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
+112 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
 
 - **[acusación constitucional](../../docs/glosarios/letra-a.md):** Juicio político en el Congreso contra altas autoridades por infracciones graves a sus deberes.
+- **[administración financiera del Estado](../../docs/glosarios/letra-a.md):** Procesos con que el Estado obtiene recursos y los usa para cumplir sus objetivos.
+- **[anclaje](../../docs/glosarios/letra-a.md):** Quedarse pegado a la primera cifra o respuesta vista.
+- **[apreciar como jurado](../../docs/glosarios/letra-a.md):** Valorar los hechos en conciencia, con mayor libertad que la prueba legal.
 - **[Banco Central](../../docs/glosarios/letra-b.md):** El banco autónomo que cuida la estabilidad de los precios y del sistema de pagos.
 - **[bicameralismo](../../docs/glosarios/letra-b.md):** Sistema en que el Congreso tiene dos cámaras que revisan las leyes.
+- **[boletín legislativo](../../docs/glosarios/letra-b.md):** Número que identifica un proyecto en el Congreso.
+- **[buen comportamiento](../../docs/glosarios/letra-b.md):** Condición para que los jueces permanezcan en su cargo.
 - **[Cámara de Diputados](../../docs/glosarios/letra-c.md):** La cámara del Congreso cuyos miembros son elegidos por distritos y que fiscaliza al gobierno.
+- **[cámara de origen](../../docs/glosarios/letra-c.md):** La cámara donde ingresa el proyecto.
+- **[cámara revisora](../../docs/glosarios/letra-c.md):** La segunda cámara que examina el proyecto.
+- **[cargo de exclusiva confianza](../../docs/glosarios/letra-c.md):** Cargo que dura mientras la autoridad que nombró mantenga su confianza en quien lo ocupa.
+- **[circunscripción senatorial](../../docs/glosarios/letra-c.md):** Territorio electoral en que se eligen senadores.
 - **[comisión investigadora](../../docs/glosarios/letra-c.md):** Grupo de diputados que investiga hechos del Gobierno para fiscalizarlo.
 - **[comisión mixta](../../docs/glosarios/letra-c.md):** Grupo de diputados y senadores que busca acuerdo cuando las dos cámaras discrepan sobre un proyecto.
+- **[comité parlamentario](../../docs/glosarios/letra-c.md):** Grupo en que se organizan los parlamentarios para coordinar su trabajo en la Cámara o el Senado.
+- **[compromiso presupuestario](../../docs/glosarios/letra-c.md):** Decisión que reserva parte del presupuesto para una obligación que habrá que pagar.
 - **[Consejo de Seguridad Nacional](../../docs/glosarios/letra-c.md):** Organismo que asesora al Presidente en materias de seguridad.
 - **[consejo regional](../../docs/glosarios/letra-c.md):** El órgano que fiscaliza y toma decisiones sobre los asuntos de la región.
 - **[contienda de competencia](../../docs/glosarios/letra-c.md):** Disputa sobre qué autoridad debe resolver un asunto.
 - **[cuenta pública](../../docs/glosarios/letra-c.md):** El discurso anual del Presidente al Congreso sobre el estado del país.
+- **[cuestión previa](../../docs/glosarios/letra-c.md):** Alegación que debe resolverse antes de entrar al fondo del asunto.
 - **[decreto con fuerza de ley](../../docs/glosarios/letra-d.md):** Norma dictada por el Presidente con autorización del Congreso, que tiene el mismo rango que una ley.
 - **[decreto supremo](../../docs/glosarios/letra-d.md):** Orden escrita del Presidente o de un ministro que da una instrucción sobre un asunto de gobierno.
+- **[defensa oral](../../docs/glosarios/letra-d.md):** Explicar un trabajo sin apuntes y responder preguntas.
 - **[delegado presidencial](../../docs/glosarios/letra-d.md):** Representante del Presidente en una región o provincia.
+- **[discusión general](../../docs/glosarios/letra-d.md):** Primera revisión de un proyecto de ley, sobre su idea de legislar.
+- **[discusión particular](../../docs/glosarios/letra-d.md):** Revisión artículo por artículo de un proyecto de ley ya aprobado en general.
+- **[disparador de actualización](../../docs/glosarios/letra-d.md):** Un suceso que obliga a volver a revisar lo concluido.
+- **[egreso](../../docs/glosarios/letra-e.md):** Pago que efectivamente sale de la caja.
+- **[ejercicio presupuestario](../../docs/glosarios/letra-e.md):** El año para el que rige un presupuesto.
+- **[exceso reglamentario](../../docs/glosarios/letra-e.md):** Cuando un reglamento va más allá de lo que la ley le permitía regular.
+- **[ficha de verificación](../../docs/glosarios/letra-f.md):** Registro escrito de los controles hechos sobre un dato.
+- **[firma ministerial](../../docs/glosarios/letra-f.md):** Firma del ministro que debe acompañar ciertos actos del Presidente para que se obedezcan.
+- **[firma por orden del Presidente](../../docs/glosarios/letra-f.md):** Fórmula con que un ministro firma solo un decreto, cuando la ley lo autoriza.
+- **[Fondo Nacional de Desarrollo Regional](../../docs/glosarios/letra-f.md):** Fondo de inversión pública que se reparte entre las regiones.
+- **[formación de causa](../../docs/glosarios/letra-f.md):** Decisión de que hay motivo para procesar a una autoridad protegida por fuero.
+- **[freno y contrapeso](../../docs/glosarios/letra-f.md):** Herramientas con que un poder del Estado limita o revisa a otro para evitar abusos.
 - **[fuero parlamentario](../../docs/glosarios/letra-f.md):** Protección que impide procesar a un diputado o senador sin un trámite previo ante los tribunales.
+- **[gabinete ministerial](../../docs/glosarios/letra-g.md):** Nombre que se da al conjunto de los ministros de un gobierno.
 - **[gobernador regional](../../docs/glosarios/letra-g.md):** La autoridad elegida por voto popular que dirige el gobierno de la región.
 - **[gobierno regional](../../docs/glosarios/letra-g.md):** El gobierno de una región, formado por el gobernador y el consejo regional.
+- **[ideas matrices](../../docs/glosarios/letra-i.md):** El tema central de un proyecto de ley, que fija hasta dónde pueden llegar los cambios.
+- **[incompatibilidad de normas](../../docs/glosarios/letra-i.md):** Que dos reglas no puedan aplicarse al mismo caso sin contradecirse.
+- **[indicación parlamentaria](../../docs/glosarios/letra-i.md):** Propuesta de agregar, cambiar o quitar parte de un proyecto.
+- **[inexcusabilidad](../../docs/glosarios/letra-i.md):** El juez no puede dejar de resolver porque no hay ley.
+- **[informe en derecho y técnico](../../docs/glosarios/letra-i.md):** Documento que responde una consulta para que alguien decida.
 - **[iniciativa exclusiva](../../docs/glosarios/letra-i.md):** Materias de ley que solo el Presidente puede proponer.
 - **[iniciativa popular de ley](../../docs/glosarios/letra-i.md):** La posibilidad de que la ciudadanía proponga una ley reuniendo firmas.
+- **[insistencia del Congreso](../../docs/glosarios/letra-i.md):** Nueva aprobación de las Cámaras frente a una objeción, con mayoría reforzada.
+- **[instrucción administrativa](../../docs/glosarios/letra-i.md):** Una orden interna de un jefe sobre cómo deben actuar los funcionarios.
 - **[interpelación](../../docs/glosarios/letra-i.md):** Cuando la Cámara cita a un ministro a responder preguntas sobre su gestión.
+- **[investidura regular](../../docs/glosarios/letra-i.md):** Haber llegado al cargo conforme a las reglas.
 - **[inviolabilidad parlamentaria](../../docs/glosarios/letra-i.md):** Los parlamentarios no pueden ser perseguidos por lo que opinan o votan en el ejercicio de su cargo.
 - **[jefe de Estado y jefe de gobierno](../../docs/glosarios/letra-j.md):** El primero representa al país y el segundo dirige la acción de gobierno; en Chile ambos roles los cumple el Presidente.
 - **[jerarquía de las normas](../../docs/glosarios/letra-j.md):** El orden de importancia de las normas: si dos chocan, gana la de rango superior.
+- **[juicio político](../../docs/glosarios/letra-j.md):** Proceso en que el parlamento acusa y juzga a una alta autoridad para sacarla del cargo.
+- **[ley común](../../docs/glosarios/letra-l.md):** La ley ordinaria, que se aprueba con la regla general de votación.
 - **[Ley de Presupuestos](../../docs/glosarios/letra-l.md):** La ley anual que fija cuánto puede gastar el Estado y en qué.
+- **[ley interpretativa](../../docs/glosarios/letra-l.md):** Una ley que aclara qué quiso decir otra.
 - **[ley interpretativa constitucional](../../docs/glosarios/letra-l.md):** Ley que aclara el sentido de un artículo de la Constitución.
 - **[ley orgánica constitucional](../../docs/glosarios/letra-l.md):** Una ley sobre materias que la Constitución exige regular con mayoría reforzada, como los tribunales o los partidos.
+- **[materia de ley](../../docs/glosarios/letra-m.md):** Asunto que la Constitución manda regular por ley y no por otra norma.
+- **[mayoría absoluta](../../docs/glosarios/letra-m.md):** Más de la mitad del total que sirve de base para contar.
+- **[mayoría relativa](../../docs/glosarios/letra-m.md):** La opción que junta más votos, aunque no llegue a la mitad.
 - **[mensaje y moción](../../docs/glosarios/letra-m.md):** El mensaje es un proyecto de ley que presenta el Presidente; la moción, uno que presentan parlamentarios.
+- **[miembros en ejercicio](../../docs/glosarios/letra-m.md):** Integrantes que en ese momento ocupan efectivamente su cargo y pueden actuar.
 - **[ministro de Estado](../../docs/glosarios/letra-m.md):** Colaborador directo del Presidente que dirige un ministerio.
+- **[notable abandono de deberes](../../docs/glosarios/letra-n.md):** Incumplimiento muy grave de las obligaciones del cargo, que permite remover a ciertas autoridades.
+- **[objeto de la relación jurídica](../../docs/glosarios/letra-o.md):** La cosa, servicio o abstención sobre lo que recae el vínculo.
+- **[órgano autónomo](../../docs/glosarios/letra-o.md):** Órgano del Estado que hace su trabajo sin depender del Gobierno.
+- **[pendiente de verificar](../../docs/glosarios/letra-p.md):** Un dato que no se pudo comprobar y se declara así.
+- **[potestad](../../docs/glosarios/letra-p.md):** Un poder reconocido por el Derecho para producir efectos sobre otros sin pedirles permiso.
 - **[potestad reglamentaria](../../docs/glosarios/letra-p.md):** La facultad del Presidente de dictar normas para ejecutar las leyes, de rango inferior a ellas.
+- **[potestad reglamentaria autónoma](../../docs/glosarios/letra-p.md):** Poder del Presidente para dictar reglamentos sobre materias que no están reservadas a la ley.
+- **[potestad reglamentaria de ejecución](../../docs/glosarios/letra-p.md):** Poder de dictar reglamentos que detallan cómo se aplica una ley.
 - **[Presidente de la República (atribuciones)](../../docs/glosarios/letra-p.md):** Las facultades que le da la Constitución al Presidente, como gobernar, nombrar ministros y proponer leyes.
+- **[prevaricación](../../docs/glosarios/letra-p.md):** Falta grave de un juez u otro funcionario que actúa a sabiendas, o con negligencia inexcusable, contra el derecho.
 - **[promulgación y publicación de la ley](../../docs/glosarios/letra-p.md):** La orden del Presidente de que una ley rige y su difusión oficial en el Diario Oficial.
+- **[proposición](../../docs/glosarios/letra-p.md):** Lo que se afirma, y puede ser verdadero o falso.
 - **[proyecto de acuerdo](../../docs/glosarios/letra-p.md):** Una petición de la Cámara al Presidente, que no obliga pero expresa su postura.
+- **[publicación de las normas](../../docs/glosarios/letra-p.md):** La difusión oficial que permite conocer una norma y exigirla.
+- **[quina](../../docs/glosarios/letra-q.md):** Lista de cinco nombres de la que se elige a una persona para un cargo.
 - **[quórum calificado](../../docs/glosarios/letra-q.md):** Mayoría especial que exige más votos que la simple para aprobar ciertas leyes.
+- **[quórum para sesionar](../../docs/glosarios/letra-q.md):** Número mínimo de miembros presentes para que una reunión pueda abrirse y acordar.
 - **[régimen presidencial](../../docs/glosarios/letra-r.md):** Sistema donde el Presidente es a la vez jefe de Estado y de gobierno y no depende de la confianza del Congreso para seguir en el cargo.
 - **[reserva de ley](../../docs/glosarios/letra-r.md):** Que ciertos temas, como limitar derechos, solo puede decidirlos el legislador y no una autoridad por decreto.
+- **[responsabilidad política](../../docs/glosarios/letra-r.md):** Deber de responder ante el Parlamento o la ciudadanía por cómo se gobierna.
+- **[rúbrica](../../docs/glosarios/letra-r.md):** Una tabla de criterios y puntajes para corregir.
+- **[sala de una cámara](../../docs/glosarios/letra-s.md):** La reunión de la cámara completa.
+- **[sanción](../../docs/glosarios/letra-s.md):** La consecuencia prevista para quien incumple una norma, como una multa o una nulidad.
+- **[sanción tácita](../../docs/glosarios/letra-s.md):** Se entiende que el Presidente aprueba un proyecto porque dejó pasar el plazo sin objetarlo.
+- **[sector público](../../docs/glosarios/letra-s.md):** Conjunto de órganos y entidades estatales que abarca una norma, sobre todo para el presupuesto.
 - **[Senado](../../docs/glosarios/letra-s.md):** La cámara del Congreso cuyos miembros representan a las regiones y que decide las acusaciones constitucionales.
 - **[separación de funciones](../../docs/glosarios/letra-s.md):** El poder se reparte entre distintos órganos para que ninguno concentre todo y se controlen entre sí.
 - **[subrogación del Presidente](../../docs/glosarios/letra-s.md):** Quién reemplaza al Presidente cuando no puede ejercer su cargo.
+- **[subsecretaría](../../docs/glosarios/letra-s.md):** Órgano de un ministerio dirigido por un subsecretario.
 - **[subsecretario](../../docs/glosarios/letra-s.md):** Autoridad que sigue al ministro en un ministerio y lo subroga.
+- **[supuesto implícito](../../docs/glosarios/letra-s.md):** Una idea que se da por sentada para que el razonamiento funcione.
+- **[suspensión](../../docs/glosarios/letra-s.md):** Interrupción temporal de un derecho, plazo, acto o procedimiento.
+- **[terna](../../docs/glosarios/letra-t.md):** Lista de tres nombres de la que se elige a una persona para un cargo.
+- **[territorio especial](../../docs/glosarios/letra-t.md):** Territorio que la Constitución somete a un régimen de gobierno propio por sus particularidades.
+- **[texto consolidado](../../docs/glosarios/letra-t.md):** Versión de una norma que ya incorpora los cambios posteriores hasta una fecha.
+- **[transferencia de competencias](../../docs/glosarios/letra-t.md):** Traspaso de funciones desde ministerios o servicios a los gobiernos regionales.
+- **[tratado](../../docs/glosarios/letra-t.md):** Un acuerdo entre Estados u organizaciones que los obliga.
 - **[urgencia legislativa](../../docs/glosarios/letra-u.md):** Una orden del gobierno al Congreso para que despache un proyecto dentro de un plazo más corto.
 - **[veto presidencial](../../docs/glosarios/letra-v.md):** El Presidente devuelve una ley aprobada al Congreso con observaciones antes de promulgarla.
+- **[Vicepresidente de la República](../../docs/glosarios/letra-v.md):** Persona que reemplaza temporalmente al Presidente cuando este no puede ejercer.
+- **[vigencia diferida](../../docs/glosarios/letra-v.md):** La norma ya está publicada pero empieza a regir más adelante.
+- **[voto de censura](../../docs/glosarios/letra-v.md):** Votación con la que un parlamento retira su apoyo a un gobierno o ministro y lo obliga a salir.
+- **[voto de censura constructivo](../../docs/glosarios/letra-v.md):** Censura que exige elegir en la misma votación a quien reemplazará al gobierno.
+- **[voto en blanco o nulo](../../docs/glosarios/letra-v.md):** Voto que no expresa una preferencia válida por ninguna opción.
 
 ## 🧪 Práctica y cierre
 

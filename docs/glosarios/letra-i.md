@@ -20,7 +20,15 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**188 términos**, con la versión simple y la técnica.
+**247 términos**, con la versión simple y la técnica.
+
+### ideas matrices
+
+Núcleo temático y objetivos fundamentales de un proyecto de ley, que limitan la admisibilidad de indicaciones y observaciones ajenas a ellos.
+
+- **En simple:** El tema central de un proyecto de ley, que fija hasta dónde pueden llegar los cambios.
+- **No confundir con:** Fundamentos o mensaje: explican el proyecto en términos más amplios.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
 
 ### identidad de género
 
@@ -28,6 +36,21 @@ Experiencia personal del género, que puede o no corresponder con el sexo asigna
 
 - **En simple:** Vivencia interna de cada persona sobre su género.
 - **Módulos:** [86](../../curriculum/modulos/modulo-86.md)
+
+### identidad digital
+
+Conjunto de atributos y mecanismos de autenticación que permiten identificar a una persona en sistemas electrónicos oficiales.
+
+- **En simple:** Forma de acreditar quién es uno al hacer trámites en línea.
+- **No confundir con:** Firma electrónica, que vincula a la persona con un documento.
+- **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
+
+### ideología jurídica
+
+En la crítica jurídica, conjunto de representaciones que justifica relaciones de poder mostrándolas como neutrales o necesarias.
+
+- **En simple:** Ideas que presentan una situación particular como natural o general.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
 ### ignorantia juris non excusat
 
@@ -64,6 +87,13 @@ Principio constitucional que exige que la carga tributaria se distribuya con cri
 - **En simple:** Los impuestos deben tratar de igual forma a quienes están en la misma situación y no discriminar sin razón.
 - **Módulos:** [51](../../curriculum/modulos/modulo-51.md)
 
+### ilusión de saber
+
+Sesgo metacognitivo en que la familiaridad o fluidez de un material se interpreta como capacidad de recordarlo y aplicarlo; también llamado ilusión de dominio o de fluidez.
+
+- **En simple:** Creer que se domina algo solo porque resulta familiar o fácil de leer.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
 ### Ilustración jurídica
 
 Movimiento intelectual que criticó la dispersión normativa y los privilegios, promoviendo leyes generales, sistemáticas y racionales.
@@ -77,6 +107,13 @@ Copia bit a bit de un medio de almacenamiento, realizada para preservar y analiz
 
 - **En simple:** Copia exacta de un dispositivo digital para analizarla sin alterar el original.
 - **Módulos:** [42](../../curriculum/modulos/modulo-42.md)
+
+### imagen mental
+
+Construcción imaginada que se asocia a un contenido para facilitar su codificación y posterior evocación.
+
+- **En simple:** Representación visual creada para fijar una idea.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
 ### impacto ambiental
 
@@ -221,6 +258,14 @@ Capacidad de comprender el carácter ilícito del hecho y de determinarse confor
 - **No confundir con:** No es sinónimo de culpabilidad: la imputabilidad es solo uno de sus presupuestos.
 - **Módulos:** [30](../../curriculum/modulos/modulo-30.md), [39](../../curriculum/modulos/modulo-39.md)
 
+### imputación (en la teoría del Derecho)
+
+Relación normativa, distinta de la causalidad, que atribuye una consecuencia debida a la verificación de un supuesto.
+
+- **En simple:** El lazo que la norma pone entre una condición y su consecuencia.
+- **No confundir con:** Con la imputación penal de un hecho a una persona.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md), [14](../../curriculum/modulos/modulo-14.md)
+
 ### imputación objetiva
 
 Criterio normativo que complementa la causalidad: un resultado es atribuible a la conducta si esta creó o aumentó un riesgo jurídicamente desaprobado que se concretó en el resultado, dentro del alcance de la norma. Excluye, por ejemplo, riesgos permitidos y la propia responsabilidad de la víctima.
@@ -234,6 +279,21 @@ Persona a quien se atribuye participación en un hecho punible, desde la primera
 
 - **En simple:** Es la persona a la que se investiga o acusa de un delito, antes de ser condenada.
 - **Módulos:** [33](../../curriculum/modulos/modulo-33.md)
+
+### in solidum
+
+Locución que indica que cada uno de varios deudores puede ser obligado al pago íntegro de la prestación.
+
+- **En simple:** Expresión latina para responder cada uno por el total.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### inadmisibilidad de la oferta
+
+Declaración por la que una oferta se excluye de la evaluación por incumplir requisitos establecidos en la normativa o en las bases.
+
+- **En simple:** Dejar fuera una oferta porque no cumple lo exigido.
+- **No confundir con:** Licitación desierta; y una mala puntuación.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
 
 ### inaplicabilidad por inconstitucionalidad
 
@@ -327,12 +387,35 @@ Evento que afecta la confidencialidad, integridad o disponibilidad de la informa
 - **En simple:** Hecho que compromete la seguridad de los datos, como un hackeo o una filtración.
 - **Módulos:** [80](../../curriculum/modulos/modulo-80.md)
 
+### inciso
+
+Subdivisión de un artículo separada por punto aparte, que puede citarse de manera independiente.
+
+- **En simple:** Cada párrafo dentro de un artículo.
+- **No confundir con:** Con el numeral o la letra.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md), [06](../../curriculum/modulos/modulo-06.md)
+
+### incitación
+
+Conducta que instiga a otros a cometer actos ilícitos, violentos o discriminatorios y que puede quedar fuera de la protección de la expresión.
+
+- **En simple:** Llamar a actuar de modo ilícito o violento.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### inclusión laboral de personas con discapacidad
 
 Régimen que impone a ciertos empleadores obligaciones de contratación, ajustes razonables y no discriminación respecto de personas con discapacidad, con fiscalización administrativa.
 
 - **En simple:** Reglas para que las personas con discapacidad puedan trabajar en igualdad.
 - **Módulos:** [44](../../curriculum/modulos/modulo-44.md)
+
+### incompatibilidad de normas
+
+Antinomia que impide la aplicación simultánea de dos disposiciones y exige resolverla con criterios de jerarquía, especialidad o temporalidad.
+
+- **En simple:** Que dos reglas no puedan aplicarse al mismo caso sin contradecirse.
+- **No confundir con:** No confundir con las incompatibilidades de cargos.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md), [11](../../curriculum/modulos/modulo-11.md), [12](../../curriculum/modulos/modulo-12.md), [15](../../curriculum/modulos/modulo-15.md)
 
 ### incompetencia
 
@@ -341,12 +424,27 @@ Excepción o declaración que sostiene que el tribunal no tiene competencia para
 - **En simple:** Falta de facultad del tribunal para conocer un asunto.
 - **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
+### incomunicación
+
+Medida excepcional que limita la comunicación de un privado de libertad, sin afectar las garantías que la ley le reserva.
+
+- **En simple:** Restricción de los contactos de una persona detenida.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### incomunicación del testigo
 
 Medida para que el testigo declare con sus propios recuerdos y no influido por otros. No se confunde con la incomunicación de un detenido o imputado. En declaraciones remotas exige controles adicionales: cómo se aseguran y certifican, a verificar.
 
 - **En simple:** Impedir que un testigo hable con otros testigos o se entere de lo que pasa en la audiencia antes de declarar.
 - **Módulos:** [74](../../curriculum/modulos/modulo-74.md), [79](../../curriculum/modulos/modulo-79.md)
+
+### inconstitucionalidad
+
+Vicio de una norma que contradice la Constitución en su forma o contenido y cuya declaración corresponde al órgano competente.
+
+- **En simple:** La contradicción de una norma con la Constitución, que un órgano competente puede declarar.
+- **No confundir con:** Con la inaplicabilidad, limitada a una gestión concreta.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [04](../../curriculum/modulos/modulo-04.md), [11](../../curriculum/modulos/modulo-11.md), [14](../../curriculum/modulos/modulo-14.md)
 
 ### inconstitucionalidad con efecto general
 
@@ -362,6 +460,21 @@ Términos estandarizados de la Cámara de Comercio Internacional que distribuyen
 
 - **En simple:** Reglas internacionales que dicen quién paga el transporte y quién asume los riesgos en una venta internacional.
 - **Módulos:** [71](../../curriculum/modulos/modulo-71.md)
+
+### inculpado
+
+Sujeto contra quien se dirige una imputación en un procedimiento disciplinario o sancionatorio, amparado por las garantías de defensa mientras no se resuelva.
+
+- **En simple:** Persona a quien se le formulan cargos en un procedimiento; todavía no está declarada culpable.
+- **No confundir con:** Sancionado o condenado.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
+### indefensión
+
+Privación efectiva de la posibilidad de alegar o probar, con perjuicio para los intereses de una parte.
+
+- **En simple:** Situación en que alguien no pudo defenderse.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### indemnidad sexual
 
@@ -426,12 +539,34 @@ Propiedad de dos eventos cuando la ocurrencia de uno no altera la probabilidad d
 - **En simple:** Dos hechos son independientes si saber uno no cambia la probabilidad del otro.
 - **Módulos:** [93](../../curriculum/modulos/modulo-93.md)
 
+### indeterminación del Derecho
+
+Situación en que el texto y las reglas no fijan una única solución por vaguedad, ambigüedad o conflictos.
+
+- **En simple:** Que las normas admitan varias lecturas.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md), [05](../../curriculum/modulos/modulo-05.md)
+
 ### indicación geográfica
 
 Signo que identifica un producto como originario de una zona cuya calidad o reputación se debe a ese origen.
 
 - **En simple:** Nombre que identifica un producto por el lugar de donde viene.
 - **Módulos:** [62](../../curriculum/modulos/modulo-62.md)
+
+### indicación parlamentaria
+
+Enmienda formulada durante la tramitación legislativa por quienes están facultados, sobre materias relacionadas con las ideas matrices del proyecto.
+
+- **En simple:** Propuesta de agregar, cambiar o quitar parte de un proyecto.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md), [12](../../curriculum/modulos/modulo-12.md)
+
+### indicador de argumento
+
+Expresión lingüística que señala la función de premisa o conclusión de un enunciado.
+
+- **En simple:** Una palabra que anuncia razón o conclusión, como «porque».
+- **No confundir con:** Con los indicadores de desempeño.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
 ### indicador de desempeño
 
@@ -512,6 +647,13 @@ Gracia que remite o reduce una pena, concedida en los casos que la ley permite.
 - **En simple:** Perdón de la pena a una persona concreta.
 - **Módulos:** [43](../../curriculum/modulos/modulo-43.md)
 
+### inexcusabilidad
+
+Principio según el cual el tribunal, requerido dentro de su competencia, debe decidir aun cuando falte ley que resuelva el asunto.
+
+- **En simple:** El juez no puede dejar de resolver porque no hay ley.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [04](../../curriculum/modulos/modulo-04.md), [12](../../curriculum/modulos/modulo-12.md)
+
 ### inexigibilidad de otra conducta
 
 Fundamento general de varias causas de exculpación: en circunstancias extraordinarias no se puede exigir al autor un comportamiento conforme a derecho, por lo que se excluye o disminuye la culpabilidad.
@@ -519,12 +661,27 @@ Fundamento general de varias causas de exculpación: en circunstancias extraordi
 - **En simple:** Es cuando no se puede pedir razonablemente a alguien que actúe de otro modo.
 - **Módulos:** [30](../../curriculum/modulos/modulo-30.md)
 
+### inexistencia del acto
+
+Categoría doctrinal que niega existencia jurídica al acto carente de un elemento esencial, distinta de la nulidad, que supone un acto existente pero viciado.
+
+- **En simple:** Teoría según la cual ciertos actos son tan defectuosos que nunca llegaron a existir.
+- **No confundir con:** Nulidad o invalidez.
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
+
 ### infanticidio
 
 Delito contra la vida en que se mata a un niño dentro de las primeras horas o días tras el parto, según el tipo penal. Su vigencia y su alcance deben verificarse en el texto legal vigente.
 
 - **En simple:** Es el delito de matar a un recién nacido dentro de un tiempo cercano al parto.
 - **Módulos:** [32](../../curriculum/modulos/modulo-32.md)
+
+### inferencia
+
+Operación por la que se obtiene una conclusión a partir de premisas que la justifican con mayor o menor fuerza.
+
+- **En simple:** Pasar de unas afirmaciones a otra que se apoya en ellas.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
 ### información posterior engañosa
 
@@ -575,6 +732,13 @@ Documento pericial que registra hallazgos externos e internos, resultados de ex�
 - **En simple:** Documento donde el médico escribe lo que halló al examinar el cuerpo.
 - **Módulos:** [38](../../curriculum/modulos/modulo-38.md)
 
+### informe de comisión
+
+Documento de una comisión legislativa que expone la discusión, las opiniones oídas y los acuerdos sobre un proyecto.
+
+- **En simple:** Relato y conclusiones del grupo de parlamentarios que estudió un proyecto.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
+
 ### informe de fondo
 
 Informe en que la Comisión Interamericana establece si hubo violación de la Convención y formula recomendaciones al Estado. Si no se cumplen, el caso puede ser sometido a la Corte Interamericana.
@@ -588,6 +752,13 @@ Prueba pericial en que un especialista en una ciencia o técnica emite un inform
 
 - **En simple:** Opinión técnica de un especialista.
 - **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
+### informe en derecho y técnico
+
+Escrito que analiza antecedentes y entrega conclusiones fundadas a quien debe decidir, sin reemplazar esa decisión.
+
+- **En simple:** Documento que responde una consulta para que alguien decida.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md), [10](../../curriculum/modulos/modulo-10.md), [12](../../curriculum/modulos/modulo-12.md), [13](../../curriculum/modulos/modulo-13.md)
 
 ### informe pericial
 
@@ -696,6 +867,13 @@ Pena que priva o suspende al condenado de cargos públicos, derechos políticos 
 - **En simple:** Es la pérdida del derecho a ejercer un cargo, un oficio o ciertos derechos por un tiempo.
 - **Módulos:** [31](../../curriculum/modulos/modulo-31.md)
 
+### iniciativa de ley
+
+Facultad y acto de presentar un proyecto ante el Congreso, que corresponde al Presidente o a parlamentarios según la materia.
+
+- **En simple:** El acto que pone en marcha un proyecto de ley.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
+
 ### iniciativa exclusiva
 
 Reserva en favor del Presidente de la República para originar proyectos sobre determinados asuntos, como los relativos a la administración financiera del Estado, según fija la Constitución.
@@ -730,6 +908,13 @@ Sujeto que carece de la capacidad de culpabilidad por causa legal, como la enaje
 
 - **En simple:** Persona que, por su edad o por una enfermedad mental, no puede ser sancionada con pena como lo sería una persona que comprende y controla sus actos.
 - **Módulos:** [30](../../curriculum/modulos/modulo-30.md), [39](../../curriculum/modulos/modulo-39.md)
+
+### injerto en una cita
+
+Alteración de una reproducción literal mediante la inserción no advertida de texto que no está en la fuente.
+
+- **En simple:** Palabras ajenas agregadas dentro de una cita.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
 
 ### injuria
 
@@ -823,6 +1008,14 @@ Trámite judicial que la ley exige para validar ciertas donaciones; su régimen 
 - **En simple:** Es la autorización judicial que se exige para ciertas donaciones de cierto monto.
 - **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
+### insistencia del Congreso
+
+Ratificación por el Congreso de un texto observado por el Presidente, mediante el quórum agravado que la Constitución exige.
+
+- **En simple:** Nueva aprobación de las Cámaras frente a una objeción, con mayoría reforzada.
+- **No confundir con:** No confundir con el decreto de insistencia administrativo.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md), [11](../../curriculum/modulos/modulo-11.md), [12](../../curriculum/modulos/modulo-12.md), [15](../../curriculum/modulos/modulo-15.md)
+
 ### insolvencia
 
 Estado en que el patrimonio no alcanza para cumplir las obligaciones exigibles.
@@ -858,6 +1051,37 @@ Fiscalización técnica de la ejecución de una obra conforme al proyecto, exigi
 - **En simple:** Revisión independiente de que la obra se construya según lo proyectado.
 - **Módulos:** [59](../../curriculum/modulos/modulo-59.md)
 
+### inspector fiscal
+
+Persona designada por el organismo contratante para fiscalizar la ejecución del contrato, con las facultades que las bases y la normativa le asignen.
+
+- **En simple:** Funcionario que supervisa que un contratista o concesionario cumpla el contrato.
+- **No confundir con:** Inspector del Trabajo.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
+### institución jurídica
+
+Conjunto de normas que regulan de manera unitaria una relación o figura típica, como el contrato, la propiedad o la familia.
+
+- **En simple:** Una figura con reglas propias, como el arrendamiento o el matrimonio.
+- **No confundir con:** Con una institución en sentido de organismo o entidad.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [06](../../curriculum/modulos/modulo-06.md)
+
+### Instituciones (manual romano)
+
+Obra didáctica que expone de forma elemental el derecho; la de Justiniano se inspiró en Gayo y tuvo vigencia normativa.
+
+- **En simple:** Manual elemental de Derecho romano con fuerza de ley en la obra de Justiniano.
+- **No confundir con:** Con las instituciones jurídicas.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### instituciones representativas indígenas
+
+Organizaciones y autoridades a través de las cuales un pueblo indígena decide y se relaciona, según sus propias formas.
+
+- **En simple:** Las que el propio pueblo reconoce como suyas.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### Instituta de Justiniano
 
 Obra elemental del Corpus Iuris Civilis, con fuerza normativa, que ordena las materias para la formación de los estudiantes.
@@ -865,12 +1089,42 @@ Obra elemental del Corpus Iuris Civilis, con fuerza normativa, que ordena las ma
 - **En simple:** Manual de enseñanza incluido en la compilación de Justiniano.
 - **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
 
+### instrucción administrativa
+
+Directriz que un órgano superior imparte a sus subordinados sobre la forma de ejercer sus funciones, con eficacia principalmente interna.
+
+- **En simple:** Una orden interna de un jefe sobre cómo deben actuar los funcionarios.
+- **No confundir con:** Con el reglamento, que obliga también a terceros.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [12](../../curriculum/modulos/modulo-12.md), [13](../../curriculum/modulos/modulo-13.md), [14](../../curriculum/modulos/modulo-14.md)
+
+### instrucción general
+
+Acto de alcance general con el que un órgano competente orienta y obliga en la aplicación de una ley, sin poder modificarla.
+
+- **En simple:** Regla que dicta un órgano para aplicar de manera uniforme la ley que supervisa.
+- **No confundir con:** La ley o el reglamento, de rango superior.
+- **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
+
+### instrucción o prompt
+
+Entrada en lenguaje natural u otro formato con la que se orienta la respuesta de un modelo generativo.
+
+- **En simple:** Lo que se escribe para pedir algo a una herramienta de inteligencia artificial.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### instructor del procedimiento
 
 Funcionario encargado de dirigir la investigación y reunir antecedentes antes de la decisión sancionatoria.
 
 - **En simple:** Quien investiga y propone, distinto idealmente de quien sanciona.
 - **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
+### instrumentalización de la persona
+
+Trato que desconoce el valor propio de la persona al emplearla como mero instrumento de objetivos ajenos.
+
+- **En simple:** Usar a alguien solo como medio para un fin.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
 
 ### instrumento colectivo
 
@@ -900,6 +1154,14 @@ Documento autorizado con las solemnidades legales por funcionario competente, co
 - **En simple:** Documento autorizado por funcionario competente.
 - **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
 
+### integración del Derecho
+
+Operación por la que el aplicador suple la falta de norma recurriendo a la analogía, los principios o la equidad.
+
+- **En simple:** Llenar un vacío cuando no hay regla para un caso.
+- **No confundir con:** Con la interpretación, que presupone un texto.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [02](../../curriculum/modulos/modulo-02.md), [03](../../curriculum/modulos/modulo-03.md), [04](../../curriculum/modulos/modulo-04.md), [05](../../curriculum/modulos/modulo-05.md), [07](../../curriculum/modulos/modulo-07.md), [08](../../curriculum/modulos/modulo-08.md), [09](../../curriculum/modulos/modulo-09.md), [10](../../curriculum/modulos/modulo-10.md), [13](../../curriculum/modulos/modulo-13.md), [14](../../curriculum/modulos/modulo-14.md), [15](../../curriculum/modulos/modulo-15.md)
+
 ### integración horizontal
 
 Concentración entre empresas del mismo nivel de la cadena productiva, que puede reducir la competencia y estar sujeta a control de fusiones.
@@ -921,6 +1183,20 @@ Operación entre agentes de distintas etapas de una misma cadena productiva, que
 - **En simple:** Unión de empresas de distintos niveles de la cadena, como proveedor y distribuidor.
 - **Módulos:** [56](../../curriculum/modulos/modulo-56.md)
 
+### integridad física
+
+Dimensión del derecho a la integridad personal que protege contra lesiones y atentados corporales.
+
+- **En simple:** El resguardo del cuerpo y la salud.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
+### integridad psíquica
+
+Dimensión del derecho a la integridad personal que protege contra daños a la salud mental y sufrimientos psicológicos.
+
+- **En simple:** La protección de la mente y la estabilidad emocional.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### inteligencia artificial
 
 Sistemas computacionales que realizan tareas de análisis, predicción o generación de contenido. Su uso jurídico exige verificación humana.
@@ -928,12 +1204,27 @@ Sistemas computacionales que realizan tareas de análisis, predicción o generac
 - **En simple:** Programas que hacen tareas que normalmente requieren inteligencia humana, como leer textos.
 - **Módulos:** [77](../../curriculum/modulos/modulo-77.md), [80](../../curriculum/modulos/modulo-80.md)
 
+### inteligencia artificial generativa
+
+Sistema computacional entrenado con datos que genera contenido nuevo y plausible, sin garantía de veracidad.
+
+- **En simple:** Programa que produce texto, imágenes u otro contenido a partir de una instrucción.
+- **No confundir con:** No es una fuente y sus salidas deben verificarse.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### intercambio de información tributaria
 
 Mecanismo previsto en convenios y acuerdos por el cual administraciones tributarias de diferentes Estados se transmiten información relevante para determinar impuestos y combatir la evasión, con resguardos de confidencialidad.
 
 - **En simple:** Cooperación entre autoridades de distintos países para compartir datos y controlar impuestos.
 - **Módulos:** [51](../../curriculum/modulos/modulo-51.md)
+
+### intercepción de comunicaciones
+
+Captura o registro de un mensaje en tránsito por un tercero, que solo es lícita en los casos y formas que la ley autoriza.
+
+- **En simple:** Captar una comunicación ajena.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### interceptación de comunicaciones
 
@@ -956,6 +1247,13 @@ Juicio sumario destinado a conservar o recuperar la posesión de bienes raíces 
 - **En simple:** Acción rápida para proteger la posesión de un inmueble.
 - **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
+### interés actual
+
+Requisito de legitimación según el cual la afectación invocada debe ser vigente y no meramente eventual o pasada.
+
+- **En simple:** Que quien reclama esté afectado en el presente.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### interés asegurable
 
 Interés económico legítimo del asegurado en que el siniestro no ocurra. Es requisito de validez en seguros de daños.
@@ -976,6 +1274,21 @@ Interés pactado por las partes en un contrato de crédito, sujeto a límites le
 
 - **En simple:** Interés acordado libremente entre quien presta y quien recibe el préstamo, dentro de lo que la ley permite.
 - **Módulos:** [54](../../curriculum/modulos/modulo-54.md)
+
+### interés general
+
+Concepto jurídico que designa el interés de la colectividad y que sirve para justificar y limitar el ejercicio de potestades.
+
+- **En simple:** Lo que conviene a la comunidad en su conjunto.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [15](../../curriculum/modulos/modulo-15.md)
+
+### interés legítimo
+
+Base de licitud fundada en un interés real y lícito del responsable o de un tercero, que no puede prevalecer sobre los derechos del titular y debe ponderarse.
+
+- **En simple:** Razón válida de quien usa los datos que, en ciertos casos, permite hacerlo sin pedir consentimiento.
+- **No confundir con:** Consentimiento, que es otra base.
+- **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
 
 ### interés máximo convencional
 
@@ -1020,6 +1333,20 @@ Elementos centrales de la negociación: necesidades subyacentes y opciones fuera
 - **En simple:** Lo que importa a cada parte y lo que haría si no hay acuerdo.
 - **Módulos:** [95](../../curriculum/modulos/modulo-95.md)
 
+### interferencia de memoria
+
+Fenómeno por el que un aprendizaje dificulta la recuperación de otro semejante.
+
+- **En simple:** Confusión entre recuerdos parecidos.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### interioridad
+
+Rasgo atribuido a la moral según el cual importan la intención y la adhesión del sujeto, además de su conducta visible.
+
+- **En simple:** La regla mira la intención o la convicción de quien actúa.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
 ### intermediario digital
 
 Prestador de servicios de la sociedad de la información que transmite o aloja contenidos creados por terceros.
@@ -1041,6 +1368,13 @@ Hospitalización de una persona con trastorno mental sin su consentimiento, solo
 - **En simple:** Hospitalización psiquiátrica que se hace sin que la persona la acepte.
 - **Módulos:** [60](../../curriculum/modulos/modulo-60.md)
 
+### interoperabilidad
+
+Aptitud de sistemas y organizaciones para compartir datos y utilizarlos con significado consistente, mediante estándares y acuerdos comunes.
+
+- **En simple:** Capacidad de distintos sistemas para intercambiar información y usarla.
+- **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
+
 ### interpelación
 
 Mecanismo de fiscalización de la Cámara de Diputados por el cual se cita a un ministro de Estado para que responda preguntas relativas a materias vinculadas con su cartera.
@@ -1054,6 +1388,36 @@ Organización internacional de cooperación entre policías; no tiene agentes pr
 
 - **En simple:** Organización internacional que permite a las policías de distintos países intercambiar información sobre delitos.
 - **Módulos:** [40](../../curriculum/modulos/modulo-40.md)
+
+### interpolación
+
+Alteración introducida en un texto antiguo al incorporarlo a una compilación, detectable por la crítica textual.
+
+- **En simple:** Un cambio que los compiladores metieron en un texto antiguo.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### interpretación armonizadora
+
+Criterio que busca un sentido compatible de disposiciones aparentemente contradictorias sin contrariar su texto claro.
+
+- **En simple:** Leer dos normas de modo que se apliquen sin chocar.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### interpretación auténtica
+
+Fijación del sentido de una ley por el mismo órgano que puede dictarla, con efecto general.
+
+- **En simple:** La que hace el propio legislador, con fuerza para todos.
+- **No confundir con:** Con la interpretación judicial.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [09](../../curriculum/modulos/modulo-09.md)
+
+### interpretación conforme a la Constitución
+
+Criterio según el cual, entre los sentidos posibles de un texto, debe preferirse el compatible con la Constitución, sin forzar su letra.
+
+- **En simple:** Entre dos lecturas de una norma, preferir la que respeta la Constitución.
+- **No confundir con:** Con declarar inconstitucional la norma.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [09](../../curriculum/modulos/modulo-09.md), [10](../../curriculum/modulos/modulo-10.md)
 
 ### interpretación constitucional
 
@@ -1082,6 +1446,29 @@ Operación que fija el sentido y alcance de las cláusulas contractuales, guiada
 
 - **En simple:** Es descubrir qué quisieron realmente las partes cuando el contrato es poco claro.
 - **Módulos:** [18](../../curriculum/modulos/modulo-18.md), [20](../../curriculum/modulos/modulo-20.md)
+
+### interpretación extensiva
+
+Interpretación que atribuye al texto un alcance mayor que el aparente, dentro de sus sentidos posibles.
+
+- **En simple:** Dar a una palabra de la norma un sentido más amplio.
+- **No confundir con:** Con la analogía, que aplica la regla a un caso no comprendido.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### interpretación judicial
+
+Atribución de sentido a una norma por un tribunal al decidir un asunto, con efecto limitado, por regla general, a esa causa.
+
+- **En simple:** La que hace el juez para resolver su caso.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### interpretación jurídica
+
+Actividad de determinar el significado de enunciados normativos mediante criterios gramatical, histórico, sistemático y teleológico.
+
+- **En simple:** Atribuir sentido a una norma para aplicarla, mirando palabras, historia, contexto y finalidad.
+- **No confundir con:** No equivale a crear libremente una regla.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
 
 ### intérprete intercultural
 
@@ -1119,6 +1506,13 @@ Intervalo construido por un procedimiento que, repetido muchas veces, contendrí
 - **No confundir con:** No es la probabilidad de que ese intervalo concreto contenga el valor.
 - **Módulos:** [93](../../curriculum/modulos/modulo-93.md)
 
+### intervalo de repaso
+
+Lapso programado entre dos prácticas de un mismo contenido, que suele ampliarse a medida que el recuerdo se consolida.
+
+- **En simple:** Tiempo entre un repaso y el siguiente.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
 ### intervalo posmortem
 
 Lapso estimado entre el fallecimiento y el examen, expresado como rango por la variabilidad de los indicadores.
@@ -1133,6 +1527,13 @@ Sujetos procesales con facultades reconocidas por el Código Procesal Penal en e
 - **En simple:** Son quienes participan en el proceso penal con derechos, como fiscal, imputado, defensor y víctima.
 - **Módulos:** [33](../../curriculum/modulos/modulo-33.md), [35](../../curriculum/modulos/modulo-35.md)
 
+### intimación de la orden
+
+Acto de dar a conocer en forma legal una orden de detención u otra decisión a quien afecta.
+
+- **En simple:** Comunicarle formalmente a la persona la orden que se ejecuta.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### invalidación de actos administrativos
 
 Facultad de la Administración de dejar sin efecto, previa audiencia del interesado y dentro del plazo legal, un acto contrario a derecho, que se distingue de la revocación por mérito.
@@ -1140,6 +1541,14 @@ Facultad de la Administración de dejar sin efecto, previa audiencia del interes
 - **En simple:** Cuando la propia Administración deja sin efecto un acto suyo por ser ilegal.
 - **No confundir con:** Se confunde con la revocación, que se basa en razones de conveniencia.
 - **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
+
+### inventario
+
+Relación exhaustiva de los elementos pertinentes a una tarea, como materias, entregas o normas que sostienen un trabajo.
+
+- **En simple:** Lista completa de lo que hay que estudiar, entregar o revisar.
+- **No confundir con:** No confundir con el inventario de bienes del derecho sucesorio.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md), [08](../../curriculum/modulos/modulo-08.md)
 
 ### inventario de componentes de software
 
@@ -1168,6 +1577,20 @@ Inversionista individual que aporta capital en etapas iniciales. Suele aportar a
 
 - **En simple:** Persona que invierte su dinero en emprendimientos tempranos.
 - **Módulos:** [49](../../curriculum/modulos/modulo-49.md)
+
+### inversor de sentido
+
+Partícula negativa, excluyente o adversativa cuya omisión altera el contenido de un enunciado normativo.
+
+- **En simple:** Palabra breve que cambia la regla si se pierde, como «no» o «salvo».
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### investidura regular
+
+Acceso a una función pública mediante el nombramiento o elección válidos y vigentes, requisito de validez de los actos del órgano.
+
+- **En simple:** Haber llegado al cargo conforme a las reglas.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [09](../../curriculum/modulos/modulo-09.md), [12](../../curriculum/modulos/modulo-12.md)
 
 ### investigación cualitativa
 
@@ -1204,6 +1627,13 @@ Investigación que recoge y analiza datos sobre la aplicación del Derecho, por 
 - **En simple:** Estudio del Derecho a partir de datos observados de la realidad.
 - **Módulos:** [07](../../curriculum/modulos/modulo-07.md), [92](../../curriculum/modulos/modulo-92.md)
 
+### investigación histórica del derecho
+
+Indagación sobre el origen y la evolución de normas e instituciones a partir de fuentes situadas en su época.
+
+- **En simple:** Estudio de cómo nació y cambió una regla.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### investigación interna
 
 Procedimiento por el que una organización indaga hechos eventualmente ilícitos respetando derechos de las personas.
@@ -1217,6 +1647,14 @@ Actividad metódica de indagación sobre normas, doctrina, jurisprudencia o fen�
 
 - **En simple:** Estudio ordenado de un problema de Derecho para llegar a una conclusión fundada.
 - **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
+### investigación sumaria
+
+Procedimiento disciplinario de tramitación simplificada destinado a verificar hechos y determinar responsabilidades administrativas de menor complejidad o gravedad.
+
+- **En simple:** Procedimiento disciplinario breve para aclarar una posible falta de un funcionario.
+- **No confundir con:** Sumario administrativo, más formal.
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md), [14](../../curriculum/modulos/modulo-14.md)
 
 ### inviolabilidad de las comunicaciones
 

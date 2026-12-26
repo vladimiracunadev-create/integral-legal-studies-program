@@ -20,7 +20,15 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**45 términos**, con la versión simple y la técnica.
+**57 términos**, con la versión simple y la técnica.
+
+### gabinete ministerial
+
+Denominación colectiva de los ministros de Estado que colaboran con la jefatura del Ejecutivo; en Chile no constituye por ese solo nombre un órgano colegiado con decisiones propias.
+
+- **En simple:** Nombre que se da al conjunto de los ministros de un gobierno.
+- **No confundir con:** Gabinete o despacho de asesores de una autoridad.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
 
 ### gananciales
 
@@ -113,6 +121,13 @@ Servicio público a cargo de la custodia de los detenidos y presos y de la ejecu
 - **En simple:** Es la institución que vigila y administra las cárceles y controla a quienes cumplen penas.
 - **Módulos:** [43](../../curriculum/modulos/modulo-43.md)
 
+### genealogía de una institución
+
+Reconstrucción de la formación y transformaciones históricas de un concepto o institución jurídica.
+
+- **En simple:** El relato del origen de una figura y sus cambios.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
 ### generación eléctrica
 
 Etapa del sistema eléctrico consistente en producir energía, realizada por empresas generadoras que pueden vender su producción en el mercado o mediante contratos de suministro.
@@ -162,6 +177,14 @@ Sistema de seguimiento y control de expedientes, tareas y responsables dentro de
 - **En simple:** Forma de organizar los datos, documentos y tareas de cada caso.
 - **Módulos:** [78](../../curriculum/modulos/modulo-78.md)
 
+### gestión de interés particular
+
+Actividad no remunerada destinada a promover, defender o representar un interés particular para influir en decisiones públicas, sujeta a los deberes que la ley le imponga.
+
+- **En simple:** Hablar con una autoridad para favorecer un interés privado, aunque no se cobre por ello.
+- **No confundir con:** Lobby, que se caracteriza por ser remunerado.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md), [16](../../curriculum/modulos/modulo-16.md)
+
 ### gestión de negocios ajenos
 
 Cuasicontrato en el que una persona administra sin mandato los negocios de otra, quedando ambas obligadas recíprocamente.
@@ -190,6 +213,28 @@ Proceso de identificación, reducción y manejo de riesgos que incluye prevenci�
 - **En simple:** Forma de prevenir y reducir daños por catástrofes.
 - **Módulos:** [94](../../curriculum/modulos/modulo-94.md)
 
+### gestión pendiente
+
+Asunto en tramitación ante un tribunal en el cual el precepto impugnado puede aplicarse y resultar decisivo.
+
+- **En simple:** Un juicio o trámite judicial todavía abierto, necesario para pedir que no se aplique una ley en él.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [11](../../curriculum/modulos/modulo-11.md)
+
+### gestor de intereses particulares
+
+Persona natural o jurídica que, sin remuneración, gestiona intereses particulares ante autoridades obligadas a registrar esas audiencias.
+
+- **En simple:** Persona que sin cobrar promueve intereses privados ante autoridades.
+- **No confundir con:** Lobbista, que actúa a cambio de pago.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
+### gestor de referencias
+
+Aplicación que almacena metadatos bibliográficos y genera citas y listas según un estilo; sus resultados deben revisarse.
+
+- **En simple:** Programa que ordena los datos de las fuentes y da formato a las citas.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### giro de impuestos
 
 Orden de cobro de una suma determinada que emite la administración tributaria, por sí o previa liquidación, para exigir el pago de un tributo o multa.
@@ -203,6 +248,20 @@ Masa de hielo permanente con valor ecosistémico e hídrico, cuyo régimen de pr
 
 - **En simple:** Gran masa de hielo en las montañas o zonas frías, que guarda agua dulce.
 - **Módulos:** [57](../../curriculum/modulos/modulo-57.md), [58](../../curriculum/modulos/modulo-58.md)
+
+### glosa
+
+Anotación interlineal o marginal con que los juristas medievales explicaban el sentido de un texto de autoridad.
+
+- **En simple:** Una nota explicativa al margen de un texto.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md), [06](../../curriculum/modulos/modulo-06.md)
+
+### glosa ordinaria
+
+Colección de glosas que alcanzó autoridad general, como la de Acursio sobre el derecho justinianeo.
+
+- **En simple:** El conjunto de glosas que se volvió referencia obligada.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
 
 ### glosadores
 
@@ -289,12 +348,33 @@ Participación del trabajador en utilidades o beneficio equivalente, pagada seg�
 - **En simple:** Parte de las utilidades o pago adicional que reciben los trabajadores.
 - **Módulos:** [44](../../curriculum/modulos/modulo-44.md)
 
+### gratuidad educacional financiada por el Estado
+
+Régimen en que el financiamiento público permite acceder a la educación sin cobro a las familias o estudiantes en los casos previstos.
+
+- **En simple:** Sistema de enseñanza que paga el Estado.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### gratuidad en educación superior
 
 Política de financiamiento que cubre aranceles y matrícula para estudiantes que cumplen requisitos de acceso e instituciones adheridas.
 
 - **En simple:** Beneficio para que ciertos estudiantes no paguen su carrera.
 - **Módulos:** [61](../../curriculum/modulos/modulo-61.md)
+
+### gravamen especial
+
+Tributo o carga diferenciada impuesta a una actividad o territorio determinado, que exige fundamento normativo.
+
+- **En simple:** Carga que recae sobre un sector o una zona en particular.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
+### gravedad de un defecto
+
+Medida de la incidencia de un defecto en la validez o utilidad de un trabajo.
+
+- **En simple:** Cuánto afecta un error a la conclusión.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md), [05](../../curriculum/modulos/modulo-05.md), [06](../../curriculum/modulos/modulo-06.md), [10](../../curriculum/modulos/modulo-10.md), [11](../../curriculum/modulos/modulo-11.md), [14](../../curriculum/modulos/modulo-14.md)
 
 ### grooming
 
@@ -316,6 +396,13 @@ Conjunto de sociedades con relaciones de propiedad o de dirección común.
 
 - **En simple:** Conjunto de empresas bajo un mismo control.
 - **Módulos:** [47](../../curriculum/modulos/modulo-47.md)
+
+### grupos intermedios
+
+Asociaciones y comunidades mediante las cuales se organiza la sociedad y a las que se reconoce autonomía para sus fines propios.
+
+- **En simple:** Organizaciones que están entre la persona y el Estado.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
 
 ### guarda
 

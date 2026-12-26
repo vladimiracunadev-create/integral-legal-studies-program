@@ -191,34 +191,116 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 📖 Términos de este módulo
 
-26 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
+108 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
 
 - **[alucinación de la IA](../../docs/glosarios/letra-a.md):** Cuando una inteligencia artificial inventa con seguridad datos, citas o sentencias que no existen.
+- **[ámbito de aplicación](../../docs/glosarios/letra-a.md):** A quiénes, a qué hechos, dónde y desde cuándo se aplica una norma.
+- **[anexo](../../docs/glosarios/letra-a.md):** Material de apoyo que no interrumpe el texto principal.
+- **[artículo de revista](../../docs/glosarios/letra-a.md):** Estudio breve publicado en una publicación periódica.
+- **[autoplagio](../../docs/glosarios/letra-a.md):** Reutilizar trabajo propio anterior sin avisarlo, como si fuera nuevo.
+- **[autoría ficticia](../../docs/glosarios/letra-a.md):** Figurar como autor de lo que otro escribió, o permitirlo.
+- **[autoridad aparente](../../docs/glosarios/letra-a.md):** Algo que parece respaldado pero no lo está.
+- **[autoridad normativa](../../docs/glosarios/letra-a.md):** Capacidad de un texto de obligar.
+- **[base de datos académica](../../docs/glosarios/letra-b.md):** Colección organizada que permite buscar publicaciones.
 - **[bibliografía](../../docs/glosarios/letra-b.md):** Lista de las obras que se usaron o citaron en un trabajo.
+- **[calidad de una fuente](../../docs/glosarios/letra-c.md):** Qué tan confiable es una fuente para cierto uso.
+- **[catálogo de biblioteca](../../docs/glosarios/letra-c.md):** Registro de lo que una biblioteca tiene.
+- **[cita de segunda mano](../../docs/glosarios/letra-c.md):** La que se toma de quien cita a otro, sin ver el original.
 - **[cita textual](../../docs/glosarios/letra-c.md):** Reproducir las palabras exactas de una fuente entre comillas y con referencia.
 - **[citación](../../docs/glosarios/letra-c.md):** Indicar con precisión de dónde viene una norma, una sentencia o una idea.
+- **[complacencia de la inteligencia artificial](../../docs/glosarios/letra-c.md):** Tendencia de una respuesta a dar la razón a quien pregunta.
+- **[conclusión proporcionada](../../docs/glosarios/letra-c.md):** La que afirma exactamente lo que el análisis permite.
+- **[conocimiento común](../../docs/glosarios/letra-c.md):** Dato ampliamente sabido y no discutido en el campo.
+- **[contaminación de materiales](../../docs/glosarios/letra-c.md):** Que un error se copie a las fichas, mapas o resúmenes hechos a partir de él.
+- **[contexto de una norma extranjera](../../docs/glosarios/letra-c.md):** Las instituciones, prácticas, costos y cultura que rodean una regla.
+- **[criterio de comparación](../../docs/glosarios/letra-c.md):** Aspecto que se examina en todos los casos comparados.
+- **[cuestión por resolver](../../docs/glosarios/letra-c.md):** Cada pregunta jurídica que hay que contestar.
+- **[cursiva](../../docs/glosarios/letra-c.md):** Letra inclinada usada para ciertos títulos o voces.
+- **[defensa oral](../../docs/glosarios/letra-d.md):** Explicar un trabajo sin apuntes y responder preguntas.
+- **[delimitación](../../docs/glosarios/letra-d.md):** Las fronteras de materia, tiempo, lugar y sujetos de un estudio.
 - **[derecho comparado](../../docs/glosarios/letra-d.md):** Estudio de cómo distintos países regulan un mismo problema, para entender y mejorar el derecho.
+- **[descriptor de desempeño](../../docs/glosarios/letra-d.md):** La frase que describe cómo se ve un nivel de logro.
+- **[disparador de actualización](../../docs/glosarios/letra-d.md):** Un suceso que obliga a volver a revisar lo concluido.
 - **[doctrina](../../docs/glosarios/letra-d.md):** Opiniones y estudios de los juristas sobre cómo entender y aplicar el Derecho.
+- **[encargo](../../docs/glosarios/letra-e.md):** La solicitud tal como llega, muchas veces imprecisa.
+- **[equivalencia funcional](../../docs/glosarios/letra-e.md):** Comparar o traducir usando la institución que cumple un papel parecido, aunque no sea idéntica.
+- **[error sembrado](../../docs/glosarios/letra-e.md):** Falla puesta a propósito en un material para que se la encuentre.
+- **[estado de la cuestión](../../docs/glosarios/letra-e.md):** Lo que ya se ha dicho e investigado sobre un problema.
 - **[estado del arte](../../docs/glosarios/letra-e.md):** Resumen de lo que ya se ha escrito sobre el tema que se investiga.
+- **[estilo de citación](../../docs/glosarios/letra-e.md):** Conjunto de reglas para presentar citas y referencias.
+- **[falsabilidad](../../docs/glosarios/letra-f.md):** Que se pueda señalar qué hallazgo desmentiría una afirmación.
+- **[falso equivalente](../../docs/glosarios/letra-f.md):** Dos instituciones con nombre parecido que cumplen funciones distintas, o al revés.
 - **[fecha de consulta](../../docs/glosarios/letra-f.md):** Día en que se miró una norma, para saber qué versión se usó.
+- **[fecha de corte](../../docs/glosarios/letra-f.md):** Último día hasta el que se investigó o se reunieron datos.
+- **[ficha jurídica](../../docs/glosarios/letra-f.md):** Registro breve y de estructura fija sobre una sola unidad: concepto, norma, fallo o fuente.
+- **[fuente de información](../../docs/glosarios/letra-f.md):** El lugar de donde sale un dato y que permite comprobarlo.
+- **[fuente de referencia](../../docs/glosarios/letra-f.md):** La que orienta, como diccionarios, enciclopedias e índices.
 - **[fuente primaria](../../docs/glosarios/letra-f.md):** Documento original, como la ley o la sentencia misma.
 - **[fuente secundaria](../../docs/glosarios/letra-f.md):** Texto que explica o comenta las fuentes originales, como un manual.
+- **[gestor de referencias](../../docs/glosarios/letra-g.md):** Programa que ordena los datos de las fuentes y da formato a las citas.
+- **[hallazgo](../../docs/glosarios/letra-h.md):** Un defecto identificado, ubicado y explicado.
 - **[hipótesis](../../docs/glosarios/letra-h.md):** Respuesta provisional a la pregunta de investigación que se somete a prueba.
+- **[hoja de estilo](../../docs/glosarios/letra-h.md):** Resumen propio de las decisiones de formato de un trabajo.
+- **[informe en derecho y técnico](../../docs/glosarios/letra-i.md):** Documento que responde una consulta para que alguien decida.
+- **[instrucción o prompt](../../docs/glosarios/letra-i.md):** Lo que se escribe para pedir algo a una herramienta de inteligencia artificial.
+- **[integración del Derecho](../../docs/glosarios/letra-i.md):** Llenar un vacío cuando no hay regla para un caso.
+- **[inteligencia artificial generativa](../../docs/glosarios/letra-i.md):** Programa que produce texto, imágenes u otro contenido a partir de una instrucción.
 - **[investigación dogmática](../../docs/glosarios/letra-i.md):** Estudio de lo que dicen las normas y la doctrina sobre una institución.
 - **[investigación empírica](../../docs/glosarios/letra-i.md):** Estudio del Derecho a partir de datos observados de la realidad.
+- **[investigación histórica del derecho](../../docs/glosarios/letra-i.md):** Estudio de cómo nació y cambió una regla.
 - **[investigación jurídica](../../docs/glosarios/letra-i.md):** Estudio ordenado de un problema de Derecho para llegar a una conclusión fundada.
 - **[jurisprudencia](../../docs/glosarios/letra-j.md):** Lo que los tribunales han resuelto antes y que sirve para entender cómo se aplica una regla.
 - **[lectura crítica](../../docs/glosarios/letra-l.md):** Leer evaluando argumentos, supuestos y calidad de las fuentes.
+- **[lectura lateral](../../docs/glosarios/letra-l.md):** Abrir otras páginas para evaluar la que se está leyendo.
+- **[ley especial](../../docs/glosarios/letra-l.md):** Una ley que regula una materia concreta fuera del código.
+- **[línea jurisprudencial](../../docs/glosarios/letra-l.md):** Serie de decisiones sobre un mismo problema que muestra un criterio y su evolución.
+- **[lista de referencias](../../docs/glosarios/letra-l.md):** Las fuentes que efectivamente se citan.
+- **[localizador o pinpoint](../../docs/glosarios/letra-l.md):** El lugar exacto de la fuente, como la página o el considerando.
+- **[manual](../../docs/glosarios/letra-m.md):** Libro de estudio que recorre toda una materia.
+- **[manual de estilo](../../docs/glosarios/letra-m.md):** Publicación que fija un estilo de redacción o de citas.
+- **[marco doctrinal](../../docs/glosarios/letra-m.md):** Las posiciones de los autores sobre las cuestiones discutidas, puestas en orden.
 - **[marco normativo](../../docs/glosarios/letra-m.md):** Conjunto de normas que regulan el tema que se estudia.
 - **[memoria jurídica](../../docs/glosarios/letra-m.md):** Informe escrito que analiza un problema de Derecho con método y fuentes.
+- **[mención abreviada](../../docs/glosarios/letra-m.md):** Forma corta para citas repetidas.
+- **[método de investigación](../../docs/glosarios/letra-m.md):** Camino declarado para llegar a la respuesta.
+- **[monografía](../../docs/glosarios/letra-m.md):** Libro dedicado a un problema acotado.
 - **[muestreo](../../docs/glosarios/letra-m.md):** Elegir un grupo representativo de casos para estudiar en lugar de todos.
+- **[norma internacional](../../docs/glosarios/letra-n.md):** Regla que obliga a Estados en virtud de fuentes internacionales.
+- **[norma transitoria](../../docs/glosarios/letra-n.md):** La regla que ordena el paso de un régimen antiguo a uno nuevo.
 - **[obiter dicta](../../docs/glosarios/letra-o.md):** Comentarios que un juez hace de pasada en una sentencia, sin que sean la razón de su decisión.
+- **[objetivo de investigación](../../docs/glosarios/letra-o.md):** Lo que se hará, dicho con un verbo que se pueda comprobar.
+- **[operador de búsqueda](../../docs/glosarios/letra-o.md):** Signo o palabra que combina términos en una búsqueda.
+- **[ordenamiento jurídico](../../docs/glosarios/letra-o.md):** El conjunto de normas de un país, relacionadas entre sí.
 - **[paráfrasis](../../docs/glosarios/letra-p.md):** Expresar con tus palabras la idea de otro, citando igual la fuente.
+- **[pendiente de verificar](../../docs/glosarios/letra-p.md):** Un dato que no se pudo comprobar y se declara así.
 - **[plagio](../../docs/glosarios/letra-p.md):** Presentar ideas o palabras de otro como propias.
+- **[pregunta auxiliar](../../docs/glosarios/letra-p.md):** Pregunta menor que hay que resolver para contestar la principal.
+- **[pregunta cargada](../../docs/glosarios/letra-p.md):** La que da por probado lo que habría que probar.
 - **[pregunta de investigación](../../docs/glosarios/letra-p.md):** Pregunta concreta que un estudio jurídico busca responder.
+- **[premisa escondida](../../docs/glosarios/letra-p.md):** Afirmación que se da por cierta sin decirlo.
+- **[prueba adversarial](../../docs/glosarios/letra-p.md):** Intento deliberado de hacer fallar un trabajo para mejorarlo.
+- **[publicación de las normas](../../docs/glosarios/letra-p.md):** La difusión oficial que permite conocer una norma y exigirla.
 - **[ratio decidendi](../../docs/glosarios/letra-r.md):** Razón central que explica por qué un tribunal decidió como lo hizo.
+- **[recomendación](../../docs/glosarios/letra-r.md):** Curso de acción que se propone.
+- **[referencia bibliográfica](../../docs/glosarios/letra-r.md):** Los datos completos que permiten encontrar una fuente.
+- **[registro de búsqueda](../../docs/glosarios/letra-r.md):** Tabla con qué se buscó, dónde, cuándo y qué se hizo con cada resultado.
+- **[registro de uso de inteligencia artificial](../../docs/glosarios/letra-r.md):** Bitácora con las instrucciones, respuestas y revisiones.
+- **[repositorio institucional](../../docs/glosarios/letra-r.md):** Archivo digital de trabajos de una institución.
+- **[respuesta breve](../../docs/glosarios/letra-r.md):** Resumen inicial con la conclusión y lo esencial.
+- **[retractación o fe de erratas](../../docs/glosarios/letra-r.md):** Aviso de que algo publicado se retira o se corrige.
 - **[revisión de literatura](../../docs/glosarios/letra-r.md):** Lectura ordenada de lo escrito sobre un tema para fundar una investigación.
+- **[salto lógico](../../docs/glosarios/letra-s.md):** Pasar a una conclusión sin el paso intermedio necesario.
 - **[sistema de citación](../../docs/glosarios/letra-s.md):** Conjunto de reglas para citar fuentes de forma uniforme.
+- **[supuesto implícito](../../docs/glosarios/letra-s.md):** Una idea que se da por sentada para que el razonamiento funcione.
+- **[tesis](../../docs/glosarios/letra-t.md):** La respuesta que el autor defiende.
+- **[tesis o memoria de título](../../docs/glosarios/letra-t.md):** Trabajo escrito de investigación que algunos programas exigen para obtener un grado o título.
+- **[tratado](../../docs/glosarios/letra-t.md):** Un acuerdo entre Estados u organizaciones que los obliga.
+- **[trazabilidad](../../docs/glosarios/letra-t.md):** Poder reconstruir de dónde salió cada afirmación.
+- **[ultractividad](../../docs/glosarios/letra-u.md):** Que una regla antigua se siga aplicando a situaciones nacidas bajo ella.
+- **[verificación](../../docs/glosarios/letra-v.md):** Comprobar una afirmación en una fuente independiente que pueda probarla.
+- **[versión de una norma](../../docs/glosarios/letra-v.md):** El texto de una norma tal como regía en cierto período.
+- **[viabilidad](../../docs/glosarios/letra-v.md):** Posibilidad real de responder con los medios disponibles.
+- **[vigencia diferida](../../docs/glosarios/letra-v.md):** La norma ya está publicada pero empieza a regir más adelante.
 
 ## 🧪 Práctica y cierre
 

@@ -1,0 +1,1488 @@
+[
+ {
+  "termino": "control previo",
+  "simple": "Revisión de si una norma respeta la Constitución antes de que empiece a regir.",
+  "tecnica": "Modalidad de control de constitucionalidad que se ejerce sobre un proyecto o norma antes de su promulgación o entrada en vigencia, para impedir que rija lo contrario a la Constitución.",
+  "confundir": "Control posterior: se ejerce sobre normas que ya rigen.",
+  "modulos": [
+   11
+  ]
+ },
+ {
+  "termino": "control posterior",
+  "simple": "Revisión de una norma que ya está vigente para saber si respeta la Constitución.",
+  "tecnica": "Modalidad de control de constitucionalidad que recae sobre normas ya vigentes, habitualmente con ocasión de su aplicación o por impugnación de quien está facultado para ello.",
+  "confundir": "Control previo: opera antes de que la norma rija.",
+  "modulos": [
+   11
+  ]
+ },
+ {
+  "termino": "control obligatorio",
+  "simple": "Revisión de ciertas normas que debe hacerse aunque nadie la pida.",
+  "tecnica": "Control de constitucionalidad que la Constitución impone respecto de determinadas normas, de modo que deben remitirse al órgano competente sin necesidad de requerimiento de parte.",
+  "confundir": "Control facultativo: solo opera si alguien legitimado lo solicita.",
+  "modulos": [
+   11
+  ]
+ },
+ {
+  "termino": "cuestión de constitucionalidad",
+  "simple": "La duda u objeción concreta de que una norma choca con la Constitución.",
+  "tecnica": "Planteamiento preciso que identifica la norma impugnada, la disposición constitucional que se estima infringida y la forma en que se produciría la contradicción, y que delimita lo que el tribunal debe resolver.",
+  "confundir": "Cuestión de legalidad: discute la conformidad con la ley, no con la Constitución.",
+  "modulos": [
+   11
+  ]
+ },
+ {
+  "termino": "legitimado",
+  "simple": "La persona u órgano que el derecho autoriza para presentar una acción o petición.",
+  "tecnica": "Sujeto a quien el ordenamiento reconoce la facultad de promover válidamente una acción, requerimiento o recurso determinado, por su cargo, su calidad o su relación con el asunto.",
+  "confundir": "Interesado en sentido común: tener interés no basta si la norma no habilita.",
+  "modulos": [
+   11
+  ]
+ },
+ {
+  "termino": "subsanar",
+  "simple": "Arreglar un defecto u omisión para que algo pueda seguir adelante o ser válido.",
+  "tecnica": "Corregir un vicio, error u omisión de un acto, escrito o actuación, cuando el ordenamiento permite enmendarlo sin invalidar o rechazar lo obrado.",
+  "confundir": "Convalidar: validar lo viciado, a veces sin corregir nada materialmente.",
+  "modulos": [
+   11,
+   16
+  ]
+ },
+ {
+  "termino": "potestad reglamentaria autónoma",
+  "simple": "Poder del Presidente para dictar reglamentos sobre materias que no están reservadas a la ley.",
+  "tecnica": "Facultad normativa del Presidente de la República para regular, sin una ley previa que desarrollar, las materias que la Constitución no ha reservado al dominio legal.",
+  "confundir": "Potestad reglamentaria de ejecución: desarrolla una ley y debe respetarla.",
+  "modulos": [
+   11,
+   12
+  ]
+ },
+ {
+  "termino": "potestad reglamentaria de ejecución",
+  "simple": "Poder de dictar reglamentos que detallan cómo se aplica una ley.",
+  "tecnica": "Facultad normativa que permite dictar reglamentos, decretos e instrucciones necesarios para aplicar una ley, sin contradecirla, ampliarla ni restringirla.",
+  "confundir": "Potestad reglamentaria autónoma: regula materias fuera del dominio legal.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "exceso reglamentario",
+  "simple": "Cuando un reglamento va más allá de lo que la ley le permitía regular.",
+  "tecnica": "Vicio en que incurre una norma reglamentaria que sobrepasa la habilitación o el contenido de la ley que desarrolla, creando cargas, excepciones o reglas que esta no autoriza.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "apreciación en conciencia",
+  "simple": "Forma de valorar las pruebas en que el juzgador se convence con libertad, pero debe explicar sus razones.",
+  "tecnica": "Sistema de ponderación de la prueba que no asigna un valor fijado de antemano a cada medio y entrega la convicción al juzgador, quien debe exponer los fundamentos de su decisión.",
+  "confundir": "Sana crítica, que exige respetar expresamente la lógica, las máximas de experiencia y el conocimiento científico; y prueba legal o tasada.",
+  "modulos": [
+   11
+  ]
+ },
+ {
+  "termino": "freno y contrapeso",
+  "simple": "Herramientas con que un poder del Estado limita o revisa a otro para evitar abusos.",
+  "tecnica": "Atribuciones que permiten a un órgano controlar, condicionar, revisar o fiscalizar la actuación de otro, como parte de la distribución del poder estatal.",
+  "confundir": "Subordinación jerárquica: el control no convierte a un órgano en superior del otro.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "órgano autónomo",
+  "simple": "Órgano del Estado que hace su trabajo sin depender del Gobierno.",
+  "tecnica": "Órgano al que el ordenamiento sustrae de la dependencia jerárquica del Gobierno en el ejercicio de sus funciones propias, sin eximirlo de la ley, de la rendición de cuentas ni de los controles que correspondan.",
+  "confundir": "Organismo descentralizado: tiene personalidad propia pero se relaciona con el Presidente y queda sujeto a su supervigilancia.",
+  "modulos": [
+   12,
+   13
+  ]
+ },
+ {
+  "termino": "mayoría absoluta",
+  "simple": "Más de la mitad del total que sirve de base para contar.",
+  "tecnica": "Exigencia de que una opción reúna más de la mitad de los votos o de los integrantes considerados como base de cómputo, base que la norma aplicable determina.",
+  "confundir": "Mayoría relativa o simple: basta obtener más votos que las otras opciones.",
+  "modulos": [
+   12,
+   15
+  ]
+ },
+ {
+  "termino": "mayoría relativa",
+  "simple": "La opción que junta más votos, aunque no llegue a la mitad.",
+  "tecnica": "Regla de decisión o elección en que triunfa la alternativa que obtiene el mayor número de preferencias, sin que se exija superar la mitad de las emitidas.",
+  "confundir": "Mayoría absoluta: exige más de la mitad.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "voto en blanco o nulo",
+  "simple": "Voto que no expresa una preferencia válida por ninguna opción.",
+  "tecnica": "Sufragio emitido que no contiene una preferencia computable, sea por no marcarse opción alguna o por hacerlo de un modo que las reglas electorales tienen por inválido.",
+  "confundir": "Abstención: no concurrir o no votar.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "Vicepresidente de la República",
+  "simple": "Persona que reemplaza temporalmente al Presidente cuando este no puede ejercer.",
+  "tecnica": "Autoridad que asume de forma transitoria las funciones presidenciales en caso de impedimento o vacancia, según el orden de subrogación y las reglas constitucionales, sin ser un cargo elegido en paralelo.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "cargo de exclusiva confianza",
+  "simple": "Cargo que dura mientras la autoridad que nombró mantenga su confianza en quien lo ocupa.",
+  "tecnica": "Cargo cuya designación y remoción dependen de la libre decisión de la autoridad facultada para nombrar, sin concurso que asegure permanencia.",
+  "confundir": "Cargo de carrera: su titular goza de estabilidad.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "subsecretaría",
+  "simple": "Órgano de un ministerio dirigido por un subsecretario.",
+  "tecnica": "Órgano de colaboración inmediata del ministro, a cargo de un subsecretario, que coordina la acción de servicios y cumple las funciones administrativas internas que la ley le encomienda.",
+  "confundir": "Ministerio: la subsecretaría es parte de él.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "gabinete ministerial",
+  "simple": "Nombre que se da al conjunto de los ministros de un gobierno.",
+  "tecnica": "Denominación colectiva de los ministros de Estado que colaboran con la jefatura del Ejecutivo; en Chile no constituye por ese solo nombre un órgano colegiado con decisiones propias.",
+  "confundir": "Gabinete o despacho de asesores de una autoridad.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "firma ministerial",
+  "simple": "Firma del ministro que debe acompañar ciertos actos del Presidente para que se obedezcan.",
+  "tecnica": "Suscripción por el ministro respectivo de reglamentos y decretos del Presidente, exigida como requisito para su obediencia, que además lo hace responsable del acto.",
+  "confundir": "Firma «por orden del Presidente»: el ministro firma solo, en los casos autorizados.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "firma por orden del Presidente",
+  "simple": "Fórmula con que un ministro firma solo un decreto, cuando la ley lo autoriza.",
+  "tecnica": "Delegación de firma en virtud de la cual un ministro suscribe determinados actos por orden del Presidente de la República, dentro de las condiciones que la ley establece.",
+  "confundir": "Atribución propia del ministro: el acto sigue imputándose a la potestad presidencial.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "circunscripción senatorial",
+  "simple": "Territorio electoral en que se eligen senadores.",
+  "tecnica": "División territorial definida por la ley para elegir a los integrantes del Senado.",
+  "confundir": "Distrito electoral, que se usa para elegir diputados.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "quórum para sesionar",
+  "simple": "Número mínimo de miembros presentes para que una reunión pueda abrirse y acordar.",
+  "tecnica": "Asistencia mínima que la norma exige para que un órgano colegiado pueda constituirse válidamente en sesión y adoptar acuerdos.",
+  "confundir": "Quórum de aprobación: son los votos favorables necesarios para acordar.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "miembros en ejercicio",
+  "simple": "Integrantes que en ese momento ocupan efectivamente su cargo y pueden actuar.",
+  "tecnica": "Base de cómputo formada por quienes integran actualmente un órgano colegiado y están habilitados, excluidos los cargos vacantes y los casos que la norma descuente.",
+  "confundir": "Miembros presentes, que son solo quienes asisten; y el total de cargos previstos.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "comité parlamentario",
+  "simple": "Grupo en que se organizan los parlamentarios para coordinar su trabajo en la Cámara o el Senado.",
+  "tecnica": "Agrupación de parlamentarios, generalmente por afinidad política, que actúa como instancia de coordinación y representación ante la dirección de la corporación respectiva.",
+  "confundir": "Comisión parlamentaria: órgano que estudia e informa proyectos o materias.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "formación de causa",
+  "simple": "Decisión de que hay motivo para procesar a una autoridad protegida por fuero.",
+  "tecnica": "Declaración del tribunal competente que autoriza proceder penalmente contra quien goza de fuero, al estimar que existe mérito para ello; no afirma culpabilidad.",
+  "confundir": "Condena: la responsabilidad se determina en el proceso posterior.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "materia de ley",
+  "simple": "Asunto que la Constitución manda regular por ley y no por otra norma.",
+  "tecnica": "Materia que la Constitución reserva a la potestad legislativa, de modo que sus reglas fundamentales no pueden fijarse originariamente por vía administrativa.",
+  "confundir": "No todo asunto importante es materia de ley.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "ley común",
+  "simple": "La ley ordinaria, que se aprueba con la regla general de votación.",
+  "tecnica": "Ley que no requiere un quórum especial y se aprueba con la mayoría que rige por regla general el trabajo legislativo.",
+  "confundir": "Ley de quórum calificado u orgánica constitucional, que exigen mayorías especiales.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "discusión general",
+  "simple": "Primera revisión de un proyecto de ley, sobre su idea de legislar.",
+  "tecnica": "Etapa de la tramitación legislativa en que se debaten las ideas fundamentales del proyecto y se decide si se admite o desecha en su conjunto.",
+  "confundir": "Discusión particular: examina artículo por artículo.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "discusión particular",
+  "simple": "Revisión artículo por artículo de un proyecto de ley ya aprobado en general.",
+  "tecnica": "Etapa de la tramitación legislativa en que se examinan y votan los artículos del proyecto y las indicaciones presentadas, tras su aprobación en general.",
+  "confundir": "Discusión general: decide sobre las ideas principales.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "administración financiera del Estado",
+  "simple": "Procesos con que el Estado obtiene recursos y los usa para cumplir sus objetivos.",
+  "tecnica": "Conjunto de procesos, normas y sistemas para obtener, asignar, ejecutar, registrar y controlar los recursos públicos, que comprende presupuesto, contabilidad y fondos.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "sector público",
+  "simple": "Conjunto de órganos y entidades estatales que abarca una norma, sobre todo para el presupuesto.",
+  "tecnica": "Conjunto de servicios, instituciones y entidades que una norma determinada comprende bajo esa denominación para efectos presupuestarios o de gestión; su alcance depende de esa norma.",
+  "confundir": "Estado en sentido amplio: la definición legal puede excluir entidades estatales.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "ejercicio presupuestario",
+  "simple": "El año para el que rige un presupuesto.",
+  "tecnica": "Período anual durante el cual se ejecutan los ingresos y gastos autorizados por el presupuesto y al que se imputan contablemente.",
+  "confundir": "Período de gobierno: no coincide necesariamente.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "egreso",
+  "simple": "Pago que efectivamente sale de la caja.",
+  "tecnica": "Salida efectiva de recursos en el pago de una obligación, registrada con cargo al presupuesto o a las cuentas correspondientes.",
+  "confundir": "Compromiso o devengo: la obligación puede existir sin haberse pagado.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "compromiso presupuestario",
+  "simple": "Decisión que reserva parte del presupuesto para una obligación que habrá que pagar.",
+  "tecnica": "Decisión formal de la autoridad que vincula una parte del presupuesto autorizado a una obligación determinada, previa a su devengo y pago.",
+  "confundir": "Devengo, en que nace la obligación de pagar, y egreso, que es el pago.",
+  "modulos": [
+   12,
+   14
+  ]
+ },
+ {
+  "termino": "ideas matrices",
+  "simple": "El tema central de un proyecto de ley, que fija hasta dónde pueden llegar los cambios.",
+  "tecnica": "Núcleo temático y objetivos fundamentales de un proyecto de ley, que limitan la admisibilidad de indicaciones y observaciones ajenas a ellos.",
+  "confundir": "Fundamentos o mensaje: explican el proyecto en términos más amplios.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "sanción tácita",
+  "simple": "Se entiende que el Presidente aprueba un proyecto porque dejó pasar el plazo sin objetarlo.",
+  "tecnica": "Aprobación presidencial de un proyecto de ley que el ordenamiento presume cuando transcurre el plazo para devolverlo sin que se formulen observaciones.",
+  "confundir": "Sanción expresa, y veto u observaciones.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "cuestión previa",
+  "simple": "Alegación que debe resolverse antes de entrar al fondo del asunto.",
+  "tecnica": "Planteamiento de que una acusación o petición no cumple los requisitos para ser tramitada, que se decide antes de examinar su mérito; es propio, entre otros, de la acusación constitucional.",
+  "confundir": "Defensa de fondo: discute si los hechos ocurrieron o constituyen infracción.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "buen comportamiento",
+  "simple": "Condición para que los jueces permanezcan en su cargo.",
+  "tecnica": "Requisito de permanencia de los jueces en sus funciones, cuya pérdida solo puede declararse por las autoridades y mediante los procedimientos que el ordenamiento prevé.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "transferencia de competencias",
+  "simple": "Traspaso de funciones desde ministerios o servicios a los gobiernos regionales.",
+  "tecnica": "Mecanismo de descentralización por el cual atribuciones de órganos centrales pasan a los gobiernos regionales, de manera temporal o definitiva, conforme al procedimiento legal.",
+  "confundir": "Delegación o desconcentración: la función no sale de la estructura central.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "Fondo Nacional de Desarrollo Regional",
+  "simple": "Fondo de inversión pública que se reparte entre las regiones.",
+  "tecnica": "Programa de inversión pública destinado al financiamiento de acciones de desarrollo en las regiones, cuyos recursos administran los gobiernos regionales.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "prevaricación",
+  "simple": "Falta grave de un juez u otro funcionario que actúa a sabiendas, o con negligencia inexcusable, contra el derecho.",
+  "tecnica": "Denominación de los delitos cometidos en el ejercicio de la función judicial, y en ciertos casos por otros funcionarios o abogados, al infringir gravemente los deberes del cargo.",
+  "confundir": "Error judicial: equivocarse no basta para prevaricar.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "notable abandono de deberes",
+  "simple": "Incumplimiento muy grave de las obligaciones del cargo, que permite remover a ciertas autoridades.",
+  "tecnica": "Causal de responsabilidad de determinadas autoridades por infracciones o inobservancias de entidad grave y reiterada a sus deberes esenciales, apreciada por el órgano competente.",
+  "confundir": "Un error aislado o una decisión discutible.",
+  "modulos": [
+   12,
+   15
+  ]
+ },
+ {
+  "termino": "responsabilidad política",
+  "simple": "Deber de responder ante el Parlamento o la ciudadanía por cómo se gobierna.",
+  "tecnica": "Sujeción de una autoridad a consecuencias, como la remoción o la pérdida del cargo, por su conducción o gestión pública, mediante mecanismos de control político.",
+  "confundir": "Responsabilidad penal, civil o administrativa, que exigen otras infracciones y procedimientos.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "voto de censura",
+  "simple": "Votación con la que un parlamento retira su apoyo a un gobierno o ministro y lo obliga a salir.",
+  "tecnica": "Mecanismo propio de sistemas parlamentarios por el cual la asamblea expresa su desconfianza hacia el gobierno o un ministro, con el efecto de provocar su cese.",
+  "confundir": "Interpelación, que solo exige respuestas; no opera así respecto del Presidente chileno.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "voto de censura constructivo",
+  "simple": "Censura que exige elegir en la misma votación a quien reemplazará al gobierno.",
+  "tecnica": "Modalidad de moción de censura que solo prospera si la asamblea designa simultáneamente a un sucesor, para evitar vacíos de poder.",
+  "confundir": "Censura simple, que derriba sin proponer reemplazo.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "juicio político",
+  "simple": "Proceso en que el parlamento acusa y juzga a una alta autoridad para sacarla del cargo.",
+  "tecnica": "Procedimiento en que una cámara formula la acusación y otra la resuelve, por causales definidas, con la destitución como consecuencia principal.",
+  "confundir": "Juicio penal: no impone por sí una pena.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "quina",
+  "simple": "Lista de cinco nombres de la que se elige a una persona para un cargo.",
+  "tecnica": "Nómina de cinco candidatos que un órgano propone a otro para que designe a uno de ellos.",
+  "confundir": "Terna, que contiene tres nombres.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "terna",
+  "simple": "Lista de tres nombres de la que se elige a una persona para un cargo.",
+  "tecnica": "Nómina de tres candidatos que un órgano propone a otro para que designe a uno de ellos.",
+  "confundir": "Quina, que contiene cinco nombres.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "territorio especial",
+  "simple": "Territorio que la Constitución somete a un régimen de gobierno propio por sus particularidades.",
+  "tecnica": "Categoría constitucional para zonas insulares que se rigen por un estatuto especial de gobierno y administración, sin dejar de integrar el Estado.",
+  "confundir": "Autonomía política o independencia.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "texto consolidado",
+  "simple": "Versión de una norma que ya incorpora los cambios posteriores hasta una fecha.",
+  "tecnica": "Versión que integra en el texto original las modificaciones vigentes a una fecha determinada, útil para la lectura pero dependiente de su actualización.",
+  "confundir": "Texto refundido, que se dicta formalmente con habilitación para sistematizar normas.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "función administrativa",
+  "simple": "Tarea del Estado de atender necesidades públicas aplicando la ley.",
+  "tecnica": "Actividad estatal dirigida a satisfacer necesidades públicas en forma concreta y continua, mediante la ejecución de la ley y de políticas, bajo control jurídico.",
+  "confundir": "Funciones legislativa y jurisdiccional.",
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "termino": "jefe superior de servicio",
+  "simple": "Máxima autoridad de un servicio público.",
+  "tecnica": "Funcionario que ejerce la dirección superior de un servicio, con las facultades de organización y administración que la ley le asigna, y responde de su gestión.",
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "termino": "actividad empresarial del Estado",
+  "simple": "Cuando el Estado produce o vende bienes o servicios como lo haría una empresa.",
+  "tecnica": "Participación del Estado en la producción o comercialización de bienes y servicios mediante una organización de empresa, sujeta a la autorización legal y a las reglas que la Constitución exige.",
+  "confundir": "Prestación de servicios públicos sin carácter empresarial.",
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "termino": "empresa pública",
+  "simple": "Empresa del Estado creada por ley para desarrollar una actividad económica o un servicio.",
+  "tecnica": "Entidad de propiedad estatal, con organización empresarial, creada por ley y que se rige por su estatuto y por las normas que este hace aplicables.",
+  "confundir": "Sociedad con participación estatal, que se constituye bajo el derecho privado con autorización legal.",
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "termino": "potestad discrecional",
+  "simple": "Margen que la ley da a la autoridad para elegir entre opciones, sin permitirle actuar a su antojo.",
+  "tecnica": "Poder cuyo ejercicio admite valorar circunstancias y optar entre alternativas jurídicamente válidas, dentro de la competencia, el fin legal, la motivación y el control judicial.",
+  "confundir": "Arbitrariedad: decidir sin fundamento; y potestad reglada.",
+  "modulos": [
+   13,
+   14
+  ]
+ },
+ {
+  "termino": "desviación de fin",
+  "simple": "Usar un poder para un propósito distinto de aquel para el que la ley lo dio.",
+  "tecnica": "Vicio del acto administrativo dictado en ejercicio de una potestad con una finalidad ajena a la prevista por el ordenamiento, aunque formalmente sea de competencia del órgano.",
+  "confundir": "Incompetencia: el órgano no tenía la atribución.",
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "termino": "ejecutoriedad",
+  "simple": "Posibilidad de que la autoridad haga cumplir su acto sin pedir antes permiso a un juez.",
+  "tecnica": "Atributo del acto administrativo que permite a la Administración ponerlo en ejecución de oficio, salvo suspensión o exigencia legal de intervención judicial.",
+  "confundir": "Imperio u obligatoriedad del acto, y ejecutoria de una sentencia.",
+  "modulos": [
+   13,
+   14
+  ]
+ },
+ {
+  "termino": "acto de alcance individual",
+  "simple": "Decisión de la autoridad dirigida a personas determinadas.",
+  "tecnica": "Acto administrativo cuyos destinatarios están identificados y que, por regla general, debe notificárseles para producir efectos.",
+  "confundir": "Acto de alcance general.",
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "termino": "acto de alcance general",
+  "simple": "Decisión que se dirige a un número indeterminado de personas.",
+  "tecnica": "Acto administrativo de destinatarios no individualizados o que mira al interés general, cuya eficacia suele depender de su publicación.",
+  "confundir": "Acto individual.",
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "termino": "acto favorable",
+  "simple": "Decisión que le da a una persona un derecho o beneficio.",
+  "tecnica": "Acto administrativo que amplía la esfera jurídica del destinatario, reconociendo u otorgando derechos, facultades o ventajas; puede afectar a terceros.",
+  "confundir": "Acto de gravamen.",
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "termino": "acto de gravamen",
+  "simple": "Decisión que impone una carga, quita algo o sanciona.",
+  "tecnica": "Acto administrativo que restringe, priva o limita derechos o intereses del destinatario o le impone deberes, por lo que exige especial motivación y respeto del debido procedimiento.",
+  "confundir": "Acto favorable.",
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "termino": "acto declarativo",
+  "simple": "Acto que reconoce una situación que ya existía.",
+  "tecnica": "Acto que constata o reconoce un hecho, derecho o situación preexistente sin crearlo, modificarlo ni extinguirlo.",
+  "confundir": "Acto constitutivo.",
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "termino": "acto constitutivo",
+  "simple": "Acto que crea, cambia o pone fin a una situación jurídica.",
+  "tecnica": "Acto cuyo efecto consiste en crear, modificar o extinguir una relación o situación jurídica que no existía o era distinta antes de dictarse.",
+  "confundir": "Acto declarativo.",
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "termino": "acto terminal",
+  "simple": "La decisión que resuelve el fondo y cierra un procedimiento.",
+  "tecnica": "Acto administrativo que pone fin al procedimiento resolviendo la cuestión principal, a diferencia de las actuaciones intermedias que lo preparan.",
+  "confundir": "Acto de trámite.",
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "termino": "contrarius actus",
+  "simple": "Idea de que un acto se deshace siguiendo formas semejantes a las usadas para hacerlo.",
+  "tecnica": "Principio según el cual dejar sin efecto o modificar un acto requiere, en general, competencia y formalidades equivalentes a las de su dictación, salvo regla distinta.",
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "termino": "decaimiento del acto administrativo",
+  "simple": "Pérdida de sentido o de efecto de un acto porque cambiaron las circunstancias que lo sostenían.",
+  "tecnica": "Extinción de la eficacia de un acto por desaparición sobreviniente de sus presupuestos de hecho o de derecho, categoría de origen doctrinal y jurisprudencial.",
+  "confundir": "Decaimiento del procedimiento, invalidación o revocación.",
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "termino": "inexistencia del acto",
+  "simple": "Teoría según la cual ciertos actos son tan defectuosos que nunca llegaron a existir.",
+  "tecnica": "Categoría doctrinal que niega existencia jurídica al acto carente de un elemento esencial, distinta de la nulidad, que supone un acto existente pero viciado.",
+  "confundir": "Nulidad o invalidez.",
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "termino": "pretensión anulatoria",
+  "simple": "Pedir a un tribunal que deje sin efecto un acto por ser contrario a derecho.",
+  "tecnica": "Petición dirigida a que se declare la nulidad de un acto, sin que por sí sola comprenda el reconocimiento de derechos o la indemnización de perjuicios.",
+  "confundir": "Acción de plena jurisdicción, que pide además restablecer un derecho o reparar.",
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "termino": "función pública",
+  "simple": "Conjunto de tareas del Estado desempeñadas por las personas que trabajan para él.",
+  "tecnica": "Actividad de servicio desarrollada por quienes están vinculados a órganos del Estado, sometida a deberes especiales de probidad, legalidad y responsabilidad.",
+  "confundir": "Empleo regido por un único estatuto: los vínculos pueden ser distintos.",
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "termino": "investigación sumaria",
+  "simple": "Procedimiento disciplinario breve para aclarar una posible falta de un funcionario.",
+  "tecnica": "Procedimiento disciplinario de tramitación simplificada destinado a verificar hechos y determinar responsabilidades administrativas de menor complejidad o gravedad.",
+  "confundir": "Sumario administrativo, más formal.",
+  "modulos": [
+   13,
+   14
+  ]
+ },
+ {
+  "termino": "medida disciplinaria de destitución",
+  "simple": "La sanción más grave a un funcionario: sacarlo de su cargo.",
+  "tecnica": "Sanción disciplinaria que pone término a las funciones de un funcionario por infracciones graves, aplicada mediante el procedimiento y las causales que la ley establece.",
+  "confundir": "Remoción por pérdida de confianza, que no es sanción.",
+  "modulos": [
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "termino": "destinación de bienes",
+  "simple": "Asignar un bien del Estado al uso de un servicio público.",
+  "tecnica": "Acto por el que se entrega un bien fiscal a un órgano del Estado para que lo emplee en sus fines, sin transferir el dominio.",
+  "confundir": "Enajenación, concesión o arrendamiento.",
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "termino": "obligación de servir",
+  "simple": "Deber de quien presta un servicio concedido de atender a todos los que lo pidan cumpliendo las condiciones.",
+  "tecnica": "Carga del prestador de un servicio público de otorgarlo a quien lo solicite dentro de su área y en las condiciones que la regulación fija, sin discriminar arbitrariamente.",
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "termino": "acto expropiatorio",
+  "simple": "La decisión oficial que dispone expropiar un bien determinado.",
+  "tecnica": "Acto de la autoridad habilitada por ley que individualiza el bien y ordena su expropiación, abriendo las etapas de indemnización y toma de posesión.",
+  "confundir": "La ley expropiatoria que autoriza a expropiar.",
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "termino": "auditoría adversarial",
+  "simple": "Revisión que busca a propósito los errores de un trabajo en vez de confirmarlo.",
+  "tecnica": "Método de control de calidad en que quien revisa intenta refutar afirmaciones, citas y razonamientos para detectar fallas antes de usar el resultado.",
+  "confundir": "Corrección de estilo o relectura confirmatoria.",
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "termino": "sesgo de automatización",
+  "simple": "Creerle a una máquina solo porque lo dice la máquina.",
+  "tecnica": "Tendencia a aceptar la respuesta o recomendación de un sistema automatizado sin verificarla, incluso frente a indicios de que es errónea.",
+  "confundir": "Sesgo algorítmico: es un defecto del sistema, no de quien lo usa.",
+  "modulos": [
+   13,
+   14,
+   15,
+   16
+  ]
+ },
+ {
+  "termino": "plazo fatal",
+  "simple": "Plazo que, una vez vencido, hace perder la posibilidad de actuar.",
+  "tecnica": "Plazo cuyo solo vencimiento extingue la facultad de realizar la actuación, sin necesidad de declaración ni de petición de la contraparte.",
+  "confundir": "Plazo no fatal, que permite actuar mientras no se declare la rebeldía u otra consecuencia.",
+  "modulos": [
+   13,
+   15
+  ]
+ },
+ {
+  "termino": "medida correctiva",
+  "simple": "Orden de arreglar una situación irregular.",
+  "tecnica": "Exigencia que la autoridad impone para hacer cesar o reparar un incumplimiento o sus efectos, que puede acompañar o reemplazar a la sanción según la norma aplicable.",
+  "confundir": "Sanción, que tiene carácter de castigo.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "unidad tributaria anual",
+  "simple": "Unidad de cuenta, cuyo valor en pesos cambia, que se usa para expresar multas y otros montos.",
+  "tecnica": "Unidad reajustable que corresponde a la unidad tributaria mensual llevada a base anual, empleada para fijar sanciones y montos sin que pierdan valor.",
+  "confundir": "Unidad tributaria mensual.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "tipo infraccional",
+  "simple": "Descripción de la conducta que puede ser sancionada administrativamente.",
+  "tecnica": "Formulación normativa del hecho u omisión que constituye infracción, a la cual se asocia una sanción, sola o completada por remisión a otras normas.",
+  "confundir": "Tipo penal, propio de los delitos.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "norma de remisión",
+  "simple": "Regla que envía a otra para completar su contenido.",
+  "tecnica": "Disposición que no describe por sí sola toda la conducta o consecuencia, sino que la integra mediante el reenvío a otra norma que debe identificarse.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "circular administrativa",
+  "simple": "Indicación general de un órgano sobre cómo interpretar o cumplir las reglas.",
+  "tecnica": "Acto de alcance general mediante el cual un órgano instruye a sus funcionarios o a los sujetos fiscalizados, con la fuerza que le otorgue la ley que lo habilita.",
+  "confundir": "Ley o reglamento; y guía de recomendaciones sin fuerza obligatoria.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "regulación sectorial",
+  "simple": "Reglas propias de una actividad económica determinada.",
+  "tecnica": "Conjunto de normas, autoridades y mecanismos de fiscalización específicos para un sector, que se aplica junto con las reglas generales.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "control judicial de actos administrativos",
+  "simple": "Revisión por un tribunal de lo decidido por la autoridad.",
+  "tecnica": "Examen que ejerce un tribunal, a solicitud de parte, sobre la conformidad a derecho de la actuación administrativa, mediante las acciones y reclamaciones previstas.",
+  "confundir": "Volver a fiscalizar o sustituir la decisión técnica del órgano.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "deferencia técnica",
+  "simple": "Respeto del juez por el juicio especializado de la autoridad.",
+  "tecnica": "Criterio según el cual el tribunal evita reemplazar las apreciaciones técnicas razonables del órgano especializado, sin renunciar a controlar legalidad y fundamentos; su intensidad se discute.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "control de mérito",
+  "simple": "Revisar si una decisión fue conveniente u oportuna, no solo si fue legal.",
+  "tecnica": "Examen de la conveniencia u oportunidad de una decisión, que por regla general queda fuera o muy restringido en el control jurídico.",
+  "confundir": "Control de legalidad.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "riesgo inherente",
+  "simple": "Peligro propio de una actividad, que existe aunque se haga bien.",
+  "tecnica": "Riesgo consustancial a una actividad o procedimiento, que subsiste pese a actuar con el cuidado debido y que por sí solo no genera responsabilidad.",
+  "confundir": "Riesgo creado por negligencia.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "pérdida de oportunidad",
+  "simple": "Daño que consiste en haber perdido la posibilidad de un resultado mejor.",
+  "tecnica": "Partida de daño que indemniza la frustración de una posibilidad seria de obtener un beneficio o evitar un perjuicio, sin certeza de que el resultado se habría producido.",
+  "confundir": "Lucro cesante, que requiere certeza razonable de la ganancia.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "cargas públicas",
+  "simple": "Costos u obligaciones que la vida en sociedad impone a las personas.",
+  "tecnica": "Sacrificios personales o patrimoniales exigidos en interés general, que deben repartirse con igualdad entre quienes deben soportarlos.",
+  "confundir": "Tributos, que son solo una especie.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "anormalidad del daño",
+  "simple": "Daño que supera lo que todos deben tolerar por vivir en sociedad.",
+  "tecnica": "Cualidad del perjuicio que excede las molestias o cargas ordinarias que la convivencia impone, apreciada según el contexto y usada en algunos regímenes de responsabilidad estatal.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "error injustificado",
+  "simple": "Equivocación que no tiene explicación razonable.",
+  "tecnica": "Estándar calificado de error, que exige una actuación carente de fundamento atendible y no basta con que la decisión sea después revocada o considerada equivocada.",
+  "confundir": "Cualquier error o revocación de una resolución.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "responsabilidad del Estado legislador",
+  "simple": "Deber del Estado de reparar daños causados por una ley.",
+  "tecnica": "Tesis sobre la obligación estatal de indemnizar perjuicios ocasionados por normas legales, cuya procedencia y fundamento son discutidos.",
+  "confundir": "Inaplicabilidad o inconstitucionalidad de la ley, que no indemnizan.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "inculpado",
+  "simple": "Persona a quien se le formulan cargos en un procedimiento; todavía no está declarada culpable.",
+  "tecnica": "Sujeto contra quien se dirige una imputación en un procedimiento disciplinario o sancionatorio, amparado por las garantías de defensa mientras no se resuelva.",
+  "confundir": "Sancionado o condenado.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "plan de cumplimiento",
+  "simple": "Conjunto de acciones que un fiscalizado propone para corregir sus incumplimientos.",
+  "tecnica": "Programa de medidas, con responsables y plazos, para volver al cumplimiento normativo, que cuando la ley lo regula puede incidir en el procedimiento sancionatorio.",
+  "confundir": "Programa de cumplimiento preventivo interno de una empresa.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "vista fiscal",
+  "simple": "Opinión del fiscal de un sumario para que la autoridad decida.",
+  "tecnica": "Informe en que el fiscal instructor expone los hechos, las responsabilidades y la sanción o absolución que propone, sin que ello constituya la decisión final.",
+  "confundir": "Vista de la causa en un tribunal, y resolución sancionatoria.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "gestión de interés particular",
+  "simple": "Hablar con una autoridad para favorecer un interés privado, aunque no se cobre por ello.",
+  "tecnica": "Actividad no remunerada destinada a promover, defender o representar un interés particular para influir en decisiones públicas, sujeta a los deberes que la ley le imponga.",
+  "confundir": "Lobby, que se caracteriza por ser remunerado.",
+  "modulos": [
+   14,
+   16
+  ]
+ },
+ {
+  "termino": "gestor de intereses particulares",
+  "simple": "Persona que sin cobrar promueve intereses privados ante autoridades.",
+  "tecnica": "Persona natural o jurídica que, sin remuneración, gestiona intereses particulares ante autoridades obligadas a registrar esas audiencias.",
+  "confundir": "Lobbista, que actúa a cambio de pago.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "lobbista",
+  "simple": "Persona que cobra por influir en decisiones de autoridades a favor de un interés.",
+  "tecnica": "Persona natural o jurídica que, mediante remuneración, ejerce el lobby y queda sujeta a deberes de información.",
+  "confundir": "Gestor de intereses particulares, que no recibe remuneración.",
+  "modulos": [
+   14,
+   16
+  ]
+ },
+ {
+  "termino": "cita cruzada",
+  "simple": "Aplicar una regla que existe, pero en una materia donde no rige.",
+  "tecnica": "Error de fuente que consiste en invocar una norma o criterio auténtico fuera de su ámbito de aplicación, frecuente en respuestas generadas automáticamente.",
+  "confundir": "Cita inventada o alucinación: ahí la fuente no existe.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "contaminación temporal",
+  "simple": "Usar para un caso una versión de la norma que no le corresponde por la fecha.",
+  "tecnica": "Error que consiste en aplicar un texto anterior, posterior o aún no vigente a hechos regidos por otra versión de la norma.",
+  "confundir": "Efecto retroactivo dispuesto por una norma.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "premisa oculta",
+  "simple": "Supuesto que un argumento o pregunta da por cierto sin decirlo.",
+  "tecnica": "Proposición no expresada de la que depende la validez de un razonamiento o la formulación de una pregunta, y que conviene explicitar y verificar.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "contratación pública",
+  "simple": "Compra de bienes o contratación de servicios por organismos del Estado.",
+  "tecnica": "Conjunto de procedimientos y contratos por los cuales los órganos públicos adquieren bienes, servicios u obras, bajo principios de legalidad, probidad, transparencia y competencia.",
+  "confundir": "Compra entre particulares; además no toda contratación estatal sigue el mismo régimen.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "valor por dinero",
+  "simple": "Obtener la mejor relación entre lo que se paga y lo que se recibe, no solo el precio más bajo.",
+  "tecnica": "Criterio de gasto que pondera eficiencia, eficacia, economía y calidad durante la vida del bien o servicio para lograr el mejor resultado con los recursos.",
+  "confundir": "Menor precio.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "inadmisibilidad de la oferta",
+  "simple": "Dejar fuera una oferta porque no cumple lo exigido.",
+  "tecnica": "Declaración por la que una oferta se excluye de la evaluación por incumplir requisitos establecidos en la normativa o en las bases.",
+  "confundir": "Licitación desierta; y una mala puntuación.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "Registro de Proveedores del Estado",
+  "simple": "Lista oficial electrónica de quienes pueden contratar con el Estado.",
+  "tecnica": "Registro administrado por el sistema de compras públicas que acredita antecedentes y habilidad de los proveedores; inscribirse no asegura adjudicación.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "beneficiario final",
+  "simple": "La persona natural que realmente controla o se beneficia de una sociedad.",
+  "tecnica": "Persona natural que en último término posee o controla una entidad o se beneficia de una operación, directa o indirectamente.",
+  "confundir": "El titular formal de las acciones o el representante legal.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "orden de compra",
+  "simple": "Documento con que se formaliza un pedido de bienes o servicios.",
+  "tecnica": "Documento emitido por el comprador que individualiza lo adquirido, el precio y las condiciones, y que en ciertos casos, una vez aceptado, perfecciona el contrato.",
+  "confundir": "Factura, que emite el vendedor.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "licitación desierta",
+  "simple": "Licitación que termina sin ganador porque no hubo ofertas útiles.",
+  "tecnica": "Declaración que cierra una licitación sin adjudicación por falta de ofertas o porque ninguna resulta admisible o conveniente, mediante decisión fundada.",
+  "confundir": "Licitación revocada o anulada.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "fraccionamiento de compras",
+  "simple": "Dividir una compra en partes para esquivar el procedimiento que correspondía.",
+  "tecnica": "División artificial de una adquisición con el fin de eludir el mecanismo de contratación o los controles aplicables a su monto total, afectando la competencia y la probidad.",
+  "confundir": "División legítima en lotes, justificada y transparente.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "efecto devolutivo",
+  "simple": "La apelación la revisa un tribunal superior, pero lo resuelto igual puede cumplirse entretanto.",
+  "tecnica": "Efecto de un recurso que entrega al superior el conocimiento del asunto; cuando se concede solo en este efecto, no suspende el cumplimiento de la resolución.",
+  "confundir": "Efecto suspensivo.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "inspector fiscal",
+  "simple": "Funcionario que supervisa que un contratista o concesionario cumpla el contrato.",
+  "tecnica": "Persona designada por el organismo contratante para fiscalizar la ejecución del contrato, con las facultades que las bases y la normativa le asignen.",
+  "confundir": "Inspector del Trabajo.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "término anticipado del contrato",
+  "simple": "Fin de un contrato antes del plazo, por una causa prevista.",
+  "tecnica": "Extinción del contrato antes de su vencimiento por concurrir una causal legal, reglamentaria o pactada, declarada mediante decisión fundada cuando corresponde.",
+  "confundir": "Vencimiento del plazo.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "resciliación",
+  "simple": "Acuerdo de las dos partes para dejar sin efecto un contrato.",
+  "tecnica": "Convención por la que las partes, de común acuerdo, ponen término a las obligaciones pendientes de un contrato, en la medida que la ley lo permita.",
+  "confundir": "Resolución por incumplimiento y rescisión por nulidad relativa.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "equilibrio financiero del contrato",
+  "simple": "Mantener la relación original entre lo que cada parte da y recibe.",
+  "tecnica": "Correspondencia económica entre las prestaciones pactadas al celebrar un contrato, que ciertas normas protegen cuando la autoridad lo modifica o sobrevienen hechos previstos.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "funciones municipales privativas",
+  "simple": "Tareas que le corresponden exclusivamente a la municipalidad en su comuna.",
+  "tecnica": "Funciones que la ley asigna a las municipalidades como propias y exclusivas en el ámbito de su territorio.",
+  "confundir": "Funciones compartidas con otros órganos.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "funciones municipales compartidas",
+  "simple": "Tareas que la municipalidad puede desarrollar junto con otros organismos.",
+  "tecnica": "Funciones que las municipalidades pueden ejercer, directamente o en conjunto con otros órganos de la Administración, sin exclusividad.",
+  "confundir": "Funciones privativas.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "decreto alcaldicio",
+  "simple": "Decisión formal del alcalde.",
+  "tecnica": "Acto mediante el cual el alcalde resuelve casos particulares u otros asuntos de su competencia, con la forma y motivación que corresponda.",
+  "confundir": "Ordenanza, que es una norma general aprobada con el concejo.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "unidad de control municipal",
+  "simple": "Oficina de la municipalidad que revisa que sus actos se ajusten a la ley.",
+  "tecnica": "Unidad municipal encargada de la auditoría interna y del control de legalidad de las actuaciones, con el deber de representar las que estime ilegales.",
+  "confundir": "Contraloría General de la República, que es un control externo.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "voto dirimente",
+  "simple": "Voto que decide cuando hay empate.",
+  "tecnica": "Atribución de quien preside un órgano colegiado, o de quien la norma señale, para resolver un empate con su voto según el procedimiento previsto.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "fiscal judicial",
+  "simple": "Funcionario del Poder Judicial que informa a las cortes en ciertos asuntos; no decide.",
+  "tecnica": "Auxiliar de la administración de justicia que emite su parecer en los asuntos que la ley señala y vela por la conducta funcionaria en los tribunales.",
+  "confundir": "Fiscal del Ministerio Público, que investiga delitos.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "pasivo contingente",
+  "simple": "Deuda que podría llegar a existir según lo que ocurra, como una demanda pendiente.",
+  "tecnica": "Obligación posible, surgida de hechos pasados, cuya existencia o monto depende de sucesos futuros inciertos y que debe informarse.",
+  "confundir": "Pasivo cierto ya devengado.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "déficit presupuestario",
+  "simple": "Cuando los ingresos no alcanzan para cubrir los gastos.",
+  "tecnica": "Situación en que los gastos superan los ingresos previstos o efectivos de un presupuesto, o faltan recursos para cumplir las obligaciones.",
+  "confundir": "Deuda, que es lo que se debe acumulado.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "capital propio tributario",
+  "simple": "Patrimonio de un negocio calculado según las reglas tributarias; sirve de base para la patente.",
+  "tecnica": "Diferencia entre activos y pasivos exigibles determinada conforme a las normas tributarias, utilizada entre otros fines como base de la patente municipal.",
+  "confundir": "Capital social inscrito y patrimonio contable.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "zonificación",
+  "simple": "División del territorio según los usos permitidos en cada zona.",
+  "tecnica": "Técnica de planificación urbana que distribuye el territorio en áreas con usos de suelo permitidos o prohibidos y condiciones de edificación.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "declaración jurada",
+  "simple": "Documento en que alguien afirma algo bajo su responsabilidad.",
+  "tecnica": "Manifestación escrita en que una persona asevera la verdad de determinados hechos bajo juramento o promesa, con consecuencias si es falsa.",
+  "confundir": "Declaración notarial: el notario autoriza la firma, no certifica que lo dicho sea cierto.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "caución",
+  "simple": "Garantía para asegurar que una obligación se cumplirá.",
+  "tecnica": "Obligación que se contrae para la seguridad de otra obligación, propia o ajena, como la fianza, la prenda o la hipoteca.",
+  "confundir": "Fianza, que es solo una especie de caución.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "mandato especial de administración de valores",
+  "simple": "Encargo a un tercero para que administre las inversiones de una autoridad sin que ella intervenga.",
+  "tecnica": "Mecanismo por el cual ciertas autoridades entregan la administración de sus valores a un tercero independiente, para prevenir conflictos de interés.",
+  "confundir": "Mandato civil común, donde el mandante instruye al mandatario.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "dato sensible",
+  "simple": "Información personal delicada, como la salud o las creencias, con protección reforzada.",
+  "tecnica": "Dato personal referido a características físicas o morales o a hechos de la vida privada o intimidad, cuyo tratamiento está sujeto a exigencias más estrictas.",
+  "confundir": "Dato personal en general.",
+  "modulos": [
+   15,
+   16
+  ]
+ },
+ {
+  "termino": "Contralor General de la República",
+  "simple": "La máxima autoridad de la Contraloría.",
+  "tecnica": "Jefatura superior de la Contraloría General de la República, encargada de dirigir el control de legalidad de los actos y la fiscalización de los recursos públicos.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "control de legalidad",
+  "simple": "Revisar que un acto respete el derecho, sin juzgar si fue conveniente.",
+  "tecnica": "Examen de la conformidad de un acto o actuación con la Constitución, las leyes y demás normas, excluida la valoración de mérito u oportunidad.",
+  "confundir": "Control de mérito.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "cuentadante",
+  "simple": "Quien debe rendir cuenta del manejo de fondos o bienes públicos.",
+  "tecnica": "Funcionario o persona que administra, recauda, invierte o custodia recursos públicos y responde de ellos mediante la rendición de cuentas.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "asunto litigioso",
+  "simple": "Conflicto que está en manos de los tribunales.",
+  "tecnica": "Cuestión controvertida entre partes que se encuentra sometida a un juez, respecto de la cual otros órganos, como la Contraloría, se abstienen de dictaminar.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "jurisprudencia administrativa",
+  "simple": "Criterios que fijan los dictámenes de la Contraloría y otros órganos.",
+  "tecnica": "Conjunto de interpretaciones contenidas en los dictámenes de los órganos administrativos competentes, obligatorias para sus destinatarios en los casos que la ley señala.",
+  "confundir": "Jurisprudencia judicial.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "acto exento de toma de razón",
+  "simple": "Acto que no necesita revisión previa de la Contraloría.",
+  "tecnica": "Acto administrativo excluido del control previo de juridicidad por disposición legal o de la Contraloría, sin quedar libre de otros controles.",
+  "confundir": "Acto sin control alguno.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "rendición de cuentas",
+  "simple": "Informar y probar cómo se usaron los recursos recibidos.",
+  "tecnica": "Deber de quien administra recursos de informar documentadamente su percepción e inversión ante el órgano competente.",
+  "confundir": "Cuenta pública, que es un informe político a la ciudadanía.",
+  "modulos": [
+   15,
+   16
+  ]
+ },
+ {
+  "termino": "examen de cuentas",
+  "simple": "Revisión de que los gastos rendidos sean legales y estén respaldados.",
+  "tecnica": "Control que verifica la legalidad, exactitud y respaldo de los ingresos y gastos rendidos, y que puede dar lugar a reparos.",
+  "confundir": "Juicio de cuentas, que es la etapa jurisdiccional posterior.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "reparo de cuentas",
+  "simple": "Objeción formal a una cuenta, que da inicio a un juicio; no es una condena.",
+  "tecnica": "Objeción formulada a raíz del examen o investigación de una cuenta, que sirve de demanda para iniciar el juicio de cuentas.",
+  "confundir": "Condena, y observación de auditoría sin efecto procesal.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "presunción de sustracción",
+  "simple": "Si faltan fondos o bienes sin justificar, puede presumirse que fueron sustraídos.",
+  "tecnica": "Presunción legal que recae sobre el responsable que no justifica la falta de recursos o bienes a su cargo, y que admite la prueba y las consecuencias que la ley prevé.",
+  "confundir": "Sentencia penal que declare un delito.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "reintegro de fondos",
+  "simple": "Devolver dinero recibido o usado indebidamente.",
+  "tecnica": "Restitución al patrimonio público de sumas percibidas o gastadas sin derecho, que no elimina por sí sola otras responsabilidades.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "audiencia pública",
+  "simple": "Instancia abierta para que las autoridades escuchen a la comunidad o a interesados.",
+  "tecnica": "Sesión convocada conforme a reglas previas en la que personas u organizaciones exponen sobre un asunto de interés ante la autoridad.",
+  "confundir": "Audiencia de un juicio.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "nepotismo",
+  "simple": "Favorecer a parientes al repartir cargos o beneficios.",
+  "tecnica": "Uso de una posición de poder para beneficiar a familiares en nombramientos o decisiones, en desmedro del mérito y la imparcialidad.",
+  "confundir": "No es por sí mismo la denominación de una infracción específica.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "principio de divisibilidad",
+  "simple": "Si un documento tiene partes públicas y reservadas, se entregan las públicas y se tachan las otras.",
+  "tecnica": "Principio de acceso a la información según el cual la reserva de una parte de un acto o documento no impide entregar el resto.",
+  "confundir": "Cláusula de divisibilidad de un contrato.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "principio de máxima divulgación",
+  "simple": "Entregar la información en los términos más amplios, excluyendo solo lo exceptuado.",
+  "tecnica": "Principio según el cual los órganos obligados deben proporcionar la información de la manera más amplia posible, interpretando restrictivamente las excepciones.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "órgano obligado",
+  "simple": "Institución que debe cumplir las reglas de transparencia u otro deber legal.",
+  "tecnica": "Entidad que la ley incluye en su ámbito de aplicación y sobre la que pesan los deberes correspondientes, cuyo alcance puede variar según su tipo.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "tercero afectado",
+  "simple": "Persona distinta de quien pide la información, cuyos derechos podrían verse afectados.",
+  "tecnica": "Persona cuyos derechos pueden resultar afectados por la entrega de lo solicitado, a quien se comunica la petición para que pueda oponerse.",
+  "confundir": "Tercerista en un juicio.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "costo directo de reproducción",
+  "simple": "Lo que cuesta copiar o entregar la información, y nada más.",
+  "tecnica": "Gasto estrictamente necesario para reproducir y entregar lo solicitado, único cobro admisible cuando rige el principio de gratuidad.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "instrucción general",
+  "simple": "Regla que dicta un órgano para aplicar de manera uniforme la ley que supervisa.",
+  "tecnica": "Acto de alcance general con el que un órgano competente orienta y obliga en la aplicación de una ley, sin poder modificarla.",
+  "confundir": "La ley o el reglamento, de rango superior.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "privilegio deliberativo",
+  "simple": "Posibilidad de reservar antecedentes mientras la autoridad todavía no decide.",
+  "tecnica": "Fundamento de reserva de antecedentes o deliberaciones previas a una decisión o política, cuando su divulgación afectaría el cumplimiento de funciones, sin perjuicio de su publicidad posterior.",
+  "confundir": "Secreto permanente.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "plazo de reserva",
+  "simple": "Tiempo durante el cual una información se mantiene reservada o secreta.",
+  "tecnica": "Duración de la calificación de reserva o secreto de un acto o documento, transcurrida la cual puede accederse a él salvo prórroga o excepción.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "fuente de licitud",
+  "simple": "La razón legal que permite usar datos personales.",
+  "tecnica": "Fundamento jurídico, como el consentimiento o la ley, que habilita un tratamiento de datos personales y sin el cual este no es lícito.",
+  "confundir": "Finalidad del tratamiento, que es para qué se usan.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "cancelación de datos",
+  "simple": "Borrar datos personales cuando corresponde.",
+  "tecnica": "Derecho u operación por la que se eliminan datos personales cuando carecen de fundamento legal, han caducado u opera otra causal.",
+  "confundir": "Bloqueo, que suspende sin borrar.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "bloqueo de datos",
+  "simple": "Dejar de usar un dato por un tiempo, sin borrarlo.",
+  "tecnica": "Suspensión temporal de cualquier operación de tratamiento sobre datos almacenados, por ejemplo mientras se discute su exactitud o vigencia.",
+  "confundir": "Cancelación o supresión.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "supresión de datos",
+  "simple": "Eliminar datos personales cuando la ley lo permite.",
+  "tecnica": "Derecho del titular a que sus datos personales sean eliminados en los supuestos legales, con las excepciones que la norma establece.",
+  "confundir": "Anonimización, que conserva la información sin identificar a la persona.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "derecho de oposición al tratamiento",
+  "simple": "Derecho a negarse a que se usen los datos propios en ciertos casos.",
+  "tecnica": "Facultad del titular de datos para requerir que no se realice o que cese un tratamiento determinado en las situaciones que la ley prevé.",
+  "confundir": "Revocar el consentimiento, y la supresión.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "portabilidad de datos",
+  "simple": "Derecho a recibir los datos propios o hacer que se trasladen a otro proveedor.",
+  "tecnica": "Derecho del titular a obtener sus datos en un formato estructurado y de uso común y a transmitirlos a otro responsable, en los casos previstos.",
+  "confundir": "Portabilidad numérica en telefonía.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "interés legítimo",
+  "simple": "Razón válida de quien usa los datos que, en ciertos casos, permite hacerlo sin pedir consentimiento.",
+  "tecnica": "Base de licitud fundada en un interés real y lícito del responsable o de un tercero, que no puede prevalecer sobre los derechos del titular y debe ponderarse.",
+  "confundir": "Consentimiento, que es otra base.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "Agencia de Protección de Datos Personales",
+  "simple": "Órgano chileno creado para supervigilar el uso de datos personales.",
+  "tecnica": "Órgano público creado por la reforma a la protección de datos personales para fiscalizar su cumplimiento, resolver reclamos y sancionar, según la vigencia de dicha reforma.",
+  "confundir": "Consejo para la Transparencia.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "formato abierto",
+  "simple": "Formato de archivo que puede leer una máquina sin depender de un programa de pago o cerrado.",
+  "tecnica": "Formato de especificación pública y sin restricciones de uso que permite procesar y reutilizar los datos automáticamente.",
+  "confundir": "Documento escaneado como imagen.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "reutilización de la información",
+  "simple": "Uso de información pública por terceros para nuevos fines.",
+  "tecnica": "Utilización por personas o entidades de datos o documentos del sector público con fines distintos de aquellos para los que se produjeron, bajo las condiciones que correspondan.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "licencia de uso de datos",
+  "simple": "Condiciones que dicen qué se puede hacer con un conjunto de datos.",
+  "tecnica": "Declaración del titular sobre las facultades y obligaciones de quienes reutilizan datos, como la atribución o las restricciones.",
+  "confundir": "Licencia médica y licencia de conducir.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "interoperabilidad",
+  "simple": "Capacidad de distintos sistemas para intercambiar información y usarla.",
+  "tecnica": "Aptitud de sistemas y organizaciones para compartir datos y utilizarlos con significado consistente, mediante estándares y acuerdos comunes.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "consejo de la sociedad civil",
+  "simple": "Instancia en que organizaciones ciudadanas opinan ante un órgano público.",
+  "tecnica": "Órgano consultivo integrado por representantes de organizaciones sin fines de lucro, que emite opinión sobre materias del respectivo órgano sin decidir por él.",
+  "confundir": "El concejo municipal u otros órganos resolutivos.",
+  "modulos": [
+   15,
+   16
+  ]
+ },
+ {
+  "termino": "expediente electrónico",
+  "simple": "Registro digital completo y ordenado de un procedimiento.",
+  "tecnica": "Conjunto de documentos y actuaciones de un procedimiento conservados en soporte digital, con integridad y acceso conforme a la regulación.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "domicilio digital único",
+  "simple": "Dirección electrónica oficial donde el Estado envía las notificaciones a una persona.",
+  "tecnica": "Casilla electrónica que la regulación reconoce como lugar de notificación de las actuaciones administrativas a cada persona.",
+  "confundir": "Domicilio físico y un correo cualquiera.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "identidad digital",
+  "simple": "Forma de acreditar quién es uno al hacer trámites en línea.",
+  "tecnica": "Conjunto de atributos y mecanismos de autenticación que permiten identificar a una persona en sistemas electrónicos oficiales.",
+  "confundir": "Firma electrónica, que vincula a la persona con un documento.",
+  "modulos": [
+   16
+  ]
+ }
+]

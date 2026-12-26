@@ -14,13 +14,25 @@
 ---
 <!-- cabecera:fin -->
 
-**3.286 términos** con definición técnica, advertencia de confusiones frecuentes y los módulos donde se estudian. Pensado para quien ya conoce los fundamentos. Jurisdicción: Chile, salvo que se indique otra. Si algo no tiene fuente oficial verificada se marca `PENDIENTE DE VERIFICAR`.
+**4.129 términos** con definición técnica, advertencia de confusiones frecuentes y los módulos donde se estudian. Pensado para quien ya conoce los fundamentos. Jurisdicción: Chile, salvo que se indique otra. Si algo no tiene fuente oficial verificada se marca `PENDIENTE DE VERIFICAR`.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [Z](#z)
 
 ## A
+
+### a maiore ad minus
+
+Especie de argumento a fortiori que extiende un permiso o facultad a lo comprendido como menor.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### a minore ad maius
+
+Especie de argumento a fortiori que extiende una prohibición a una conducta de mayor gravedad del mismo tipo.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
 
 ### abandono de personas mayores
 
@@ -39,6 +51,12 @@ Delito o falta consistente en dejar sin autorización el lugar de servicio.
 Sanción procesal que se declara cuando las partes dejan de gestionar durante el tiempo legal, dejando sin efecto el procedimiento.
 
 - **Se estudia en:** [26](../curriculum/modulos/modulo-26.md)
+
+### abducción
+
+Razonamiento que infiere una hipótesis explicativa a partir de los hechos observados, sujeta a contraste.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
 
 ### abigeato
 
@@ -124,6 +142,12 @@ Corporación del Poder Judicial encargada de la formación y perfeccionamiento d
 
 - **Se estudia en:** [76](../curriculum/modulos/modulo-76.md)
 
+### acatamiento
+
+Conformidad externa de la conducta con lo que una norma dispone, con independencia de la adhesión del sujeto.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
 ### accesibilidad judicial
 
 Condiciones físicas, lingüísticas y tecnológicas que permiten el acceso efectivo de las personas a la justicia.
@@ -147,6 +171,12 @@ Modo de adquirir por el cual el dueño de una cosa pasa a serlo de lo que se jun
 Posibilidad efectiva de acudir a instituciones de justicia y obtener una solución justa, afectada por barreras económicas, geográficas, culturales y de información.
 
 - **Se estudia en:** [92](../curriculum/modulos/modulo-92.md)
+
+### acceso a la justicia y a las prestaciones
+
+Posibilidad real y sin barreras de obtener un servicio, información o tutela.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md), [16](../curriculum/modulos/modulo-16.md)
 
 ### acceso a remedio
 
@@ -359,6 +389,12 @@ Acto por el cual el asignatario manifiesta su voluntad de recibir la herencia, d
 
 - **Se estudia en:** [25](../curriculum/modulos/modulo-25.md)
 
+### acomodo razonable por creencias
+
+Adaptación de una regla general para compatibilizarla con las convicciones de una persona sin imponer cargas desproporcionadas.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### acoso escolar
 
 Conducta de hostigamiento reiterado entre estudiantes, que obliga al establecimiento a adoptar medidas de protección y sanción.
@@ -413,6 +449,18 @@ Sujeto activo de una obligación, titular del derecho a exigir la prestación al
 
 - **Se estudia en:** [19](../curriculum/modulos/modulo-19.md)
 
+### acróstico o sigla mnemotécnica
+
+Recurso de memoria que codifica una serie de elementos mediante sus letras iniciales.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
+### acta constitucional
+
+Cuerpo normativo de jerarquía constitucional dictado separadamente, en especial por regímenes de facto, para regular materias fundamentales.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
 ### acta de acuerdo posterior al fallo
 
 Documento que registra los términos convenidos después de la sentencia sobre forma, plazos, garantías y consecuencias del incumplimiento, dentro de lo disponible para las partes.
@@ -448,6 +496,19 @@ Documento que registra el acuerdo total o parcial o la falta de acuerdo de una m
 Remedio procesal reconocido para un tipo determinado de reclamación, en torno al cual se estructuró buena parte del pensamiento jurídico romano.
 
 - **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
+### actividad económica
+
+Organización de recursos para producir, distribuir o comercializar bienes y servicios.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
+### actividad empresarial del Estado
+
+Participación del Estado en la producción o comercialización de bienes y servicios mediante una organización de empresa, sujeta a la autorización legal y a las reglas que la Constitución exige.
+
+- **No confundir con:** Prestación de servicios públicos sin carácter empresarial.
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
 
 ### activo
 
@@ -492,11 +553,32 @@ Presupuesto del recurso de protección. Es ilegal el acto contrario a la ley y a
 - **No confundir con:** Se confunde con inconstitucional: la protección requiere que se afecte un derecho protegido, no basta la mera ilegalidad.
 - **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
+### acto constitutivo
+
+Acto cuyo efecto consiste en crear, modificar o extinguir una relación o situación jurídica que no existía o era distinta antes de dictarse.
+
+- **No confundir con:** Acto declarativo.
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
+
 ### acto de administración
 
 Acto tendiente a conservar y hacer fructificar el patrimonio sin alterar sustancialmente su composición.
 
 - **Se estudia en:** [18](../curriculum/modulos/modulo-18.md), [26](../curriculum/modulos/modulo-26.md)
+
+### acto de alcance general
+
+Acto administrativo de destinatarios no individualizados o que mira al interés general, cuya eficacia suele depender de su publicación.
+
+- **No confundir con:** Acto individual.
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
+
+### acto de alcance individual
+
+Acto administrativo cuyos destinatarios están identificados y que, por regla general, debe notificárseles para producir efectos.
+
+- **No confundir con:** Acto de alcance general.
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
 
 ### acto de comercio
 
@@ -510,10 +592,24 @@ Acto que implica enajenar o gravar un bien o derecho del patrimonio, modificando
 
 - **Se estudia en:** [18](../curriculum/modulos/modulo-18.md), [26](../curriculum/modulos/modulo-26.md)
 
+### acto de gravamen
+
+Acto administrativo que restringe, priva o limita derechos o intereses del destinatario o le impone deberes, por lo que exige especial motivación y respeto del debido procedimiento.
+
+- **No confundir con:** Acto favorable.
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
+
 ### acto de trámite
 
 Acto administrativo preparatorio dictado dentro de un procedimiento. Solo es impugnable de forma autónoma si determina la imposibilidad de continuarlo o produce indefensión.
 
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
+
+### acto declarativo
+
+Acto que constata o reconoce un hecho, derecho o situación preexistente sin crearlo, modificarlo ni extinguirlo.
+
+- **No confundir con:** Acto constitutivo.
 - **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
 
 ### acto entre vivos
@@ -521,6 +617,27 @@ Acto administrativo preparatorio dictado dentro de un procedimiento. Solo es imp
 Acto cuyos efectos se producen en vida de los otorgantes, en oposición a los actos por causa de muerte.
 
 - **Se estudia en:** [18](../curriculum/modulos/modulo-18.md)
+
+### acto exento de toma de razón
+
+Acto administrativo excluido del control previo de juridicidad por disposición legal o de la Contraloría, sin quedar libre de otros controles.
+
+- **No confundir con:** Acto sin control alguno.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
+
+### acto expropiatorio
+
+Acto de la autoridad habilitada por ley que individualiza el bien y ordena su expropiación, abriendo las etapas de indemnización y toma de posesión.
+
+- **No confundir con:** La ley expropiatoria que autoriza a expropiar.
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
+
+### acto favorable
+
+Acto administrativo que amplía la esfera jurídica del destinatario, reconociendo u otorgando derechos, facultades o ventajas; puede afectar a terceros.
+
+- **No confundir con:** Acto de gravamen.
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
 
 ### acto jurídico
 
@@ -545,6 +662,13 @@ Acto que requiere la manifestación de voluntad de una sola parte, que puede est
 Acto cuyos efectos se verifican a partir del fallecimiento de su autor, siendo el testamento el principal ejemplo.
 
 - **Se estudia en:** [18](../curriculum/modulos/modulo-18.md), [25](../curriculum/modulos/modulo-25.md)
+
+### acto terminal
+
+Acto administrativo que pone fin al procedimiento resolviendo la cuestión principal, a diferencia de las actuaciones intermedias que lo preparan.
+
+- **No confundir con:** Acto de trámite.
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
 
 ### actos judiciales no contenciosos
 
@@ -697,6 +821,12 @@ Protocolo que evita señales involuntarias del funcionario al testigo durante la
 
 - **Se estudia en:** [36](../curriculum/modulos/modulo-36.md), [39](../curriculum/modulos/modulo-39.md), [81](../curriculum/modulos/modulo-81.md)
 
+### administración financiera del Estado
+
+Conjunto de procesos, normas y sistemas para obtener, asignar, ejecutar, registrar y controlar los recursos públicos, que comprende presupuesto, contabilidad y fondos.
+
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
+
 ### administrador de condominio
 
 Persona natural o jurídica designada para administrar los bienes comunes y cobrar los gastos comunes, bajo supervisión de la asamblea.
@@ -714,6 +844,13 @@ Funcionario encargado de la gestión administrativa de ciertos tribunales, separ
 Entidad que gestiona cuentas individuales de afiliados y otorga prestaciones, bajo fiscalización estatal; su régimen está en reforma.
 
 - **Se estudia en:** [46](../curriculum/modulos/modulo-46.md)
+
+### admisibilidad
+
+Examen preliminar que verifica si una solicitud, recurso o postulación cumple las exigencias para ser conocida o evaluada.
+
+- **No confundir con:** No confundir con la procedencia de fondo de lo pedido.
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md), [10](../curriculum/modulos/modulo-10.md), [11](../curriculum/modulos/modulo-11.md)
 
 ### admisibilidad del recurso
 
@@ -770,6 +907,12 @@ Declaración judicial de que un niño puede ser adoptado, que se dicta cuando se
 
 - **Se estudia en:** [24](../curriculum/modulos/modulo-24.md)
 
+### adquisición de la nacionalidad
+
+Hecho o acto jurídico por el que se obtiene el vínculo de nacionalidad, ya sea por nacimiento, filiación o concesión.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
 ### adquisición forense
 
 Obtención documentada de datos digitales con métodos que preservan su integridad y permiten verificarla.
@@ -787,6 +930,18 @@ Servicio nacional encargado de fiscalizar el ingreso y salida de mercancías, co
 Aparato que puede sustentarse en la atmósfera, sujeto a matrícula, nacionalidad y certificación.
 
 - **Se estudia en:** [64](../curriculum/modulos/modulo-64.md)
+
+### afectación de un derecho
+
+Menoscabo en el ejercicio legítimo de un derecho causado por un acto u omisión.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md), [16](../curriculum/modulos/modulo-16.md)
+
+### afectación directa a pueblos indígenas
+
+Incidencia particular y diferenciada de una medida legislativa o administrativa sobre un pueblo indígena.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### afiliación sindical
 
@@ -806,6 +961,19 @@ Parentesco que existe entre una persona que está o ha estado casada y los consa
 
 - **No confundir con:** No es lo mismo que consanguinidad: aquí el vínculo nace del matrimonio, no de la sangre.
 - **Se estudia en:** [23](../curriculum/modulos/modulo-23.md)
+
+### afirmación dependiente
+
+Enunciado cuya verdad está condicionada a la vigencia y contenido de una disposición determinada.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
+
+### Agencia de Protección de Datos Personales
+
+Órgano público creado por la reforma a la protección de datos personales para fiscalizar su cumplimiento, resolver reclamos y sancionar, según la vigencia de dicha reforma.
+
+- **No confundir con:** Consejo para la Transparencia.
+- **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
 
 ### agencia de viajes
 
@@ -848,6 +1016,12 @@ Situación en que se han resuelto o precluido los recursos administrativos perti
 Requisito de admisibilidad ante órganos internacionales de protección: la víctima debe haber utilizado los recursos judiciales disponibles y eficaces del Estado, salvo excepciones como la inexistencia de debido proceso o el retardo injustificado.
 
 - **Se estudia en:** [66](../curriculum/modulos/modulo-66.md), [67](../curriculum/modulos/modulo-67.md), [68](../curriculum/modulos/modulo-68.md)
+
+### agrupación de información
+
+Estrategia que organiza datos en unidades significativas para reducir la carga de la memoria de trabajo.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
 
 ### aguas subterráneas
 
@@ -916,6 +1090,13 @@ Determinación de la concentración de alcohol en la sangre, relevante en delito
 
 - **Se estudia en:** [38](../curriculum/modulos/modulo-38.md)
 
+### alegación
+
+Afirmación de hecho o de derecho que una parte sostiene ante quien decide.
+
+- **No confundir con:** Con el alegato oral.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md), [13](../curriculum/modulos/modulo-13.md)
+
 ### alegato ante tribunal superior
 
 Intervención oral en la vista de la causa ante una Corte, centrada en los errores de la resolución impugnada y en la solicitud de enmienda. Es más breve y técnica que el juicio oral.
@@ -945,6 +1126,12 @@ Sistema de advertencia que emite avisos previos a la ocurrencia de un evento.
 Descenso de la temperatura corporal hacia la ambiental, influido por múltiples factores que limitan la estimación de la data.
 
 - **Se estudia en:** [38](../curriculum/modulos/modulo-38.md)
+
+### alieni iuris
+
+Condición romana de la persona sujeta a la potestad de un tercero, como el hijo de familia.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
 
 ### alimentante
 
@@ -1031,6 +1218,25 @@ Defecto o rasgo del lenguaje por el cual una expresión admite varios sentidos d
 
 - **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
+### ambigüedad léxica
+
+Ambigüedad originada en la polisemia u homonimia de un término, que con frecuencia se resuelve atendiendo al contexto.
+
+- **No confundir con:** No confundir con la vaguedad, donde el significado es uno pero sus límites son difusos.
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
+### ambigüedad referencial
+
+Ambigüedad producida cuando una expresión anafórica o un pronombre admite más de un antecedente posible dentro del texto.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
+### ámbito de aplicación
+
+Delimitación personal, material, territorial y temporal de los casos regidos por una disposición.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### amenaza natural
 
 Fenómeno de origen natural capaz de ocasionar daño, como sismos, tsunamis o aluviones.
@@ -1093,6 +1299,12 @@ Obligación del titular de una concesión minera de mantener vigente su derecho,
 
 - **Se estudia en:** [58](../curriculum/modulos/modulo-58.md)
 
+### anacronismo
+
+Error de método histórico que proyecta categorías, palabras o valores de un tiempo sobre otro.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md), [08](../curriculum/modulos/modulo-08.md)
+
 ### análisis costo-beneficio
 
 Técnica de evaluación de normas, proyectos o políticas que compara costos y beneficios para estimar su conveniencia.
@@ -1147,6 +1359,12 @@ Aplicación de un tipo o de una pena a un caso no previsto, por semejanza con un
 
 - **Se estudia en:** [30](../curriculum/modulos/modulo-30.md)
 
+### analogía iuris
+
+Analogía que extrae de un conjunto de disposiciones un principio y lo aplica al caso no regulado.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
 ### analogía jurídica
 
 Método de integración del Derecho que extiende la solución de un caso regulado a otro no previsto que presenta semejanza esencial. Tiene límites, y en materia penal está restringida por el principio de legalidad.
@@ -1154,11 +1372,29 @@ Método de integración del Derecho que extiende la solución de un caso regulad
 - **No confundir con:** La analogía no es lo mismo que la interpretación extensiva.
 - **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [04](../curriculum/modulos/modulo-04.md)
 
+### analogía legis
+
+Analogía que extiende la solución de una disposición determinada a un caso no regulado con igual razón.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### anclaje
+
+Sesgo por el cual una primera información condiciona indebidamente las estimaciones o juicios posteriores.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [05](../curriculum/modulos/modulo-05.md), [09](../curriculum/modulos/modulo-09.md), [10](../curriculum/modulos/modulo-10.md), [11](../curriculum/modulos/modulo-11.md), [12](../curriculum/modulos/modulo-12.md)
+
 ### Andrés Bello
 
 Jurista, filólogo y educador venezolano radicado en Chile, principal redactor del Código Civil chileno y fundador de la Universidad de Chile, figura central de la codificación en América Latina.
 
 - **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
+### anexo
+
+Documento o sección adjunta que contiene antecedentes, tablas o textos complementarios.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
 
 ### anexo de contrato
 
@@ -1184,6 +1420,18 @@ Concepto sociológico asociado a Durkheim que designa la debilitación de las no
 Tratamiento que impide identificar a las personas titulares de la información, necesario al publicar datos judiciales.
 
 - **Se estudia en:** [92](../curriculum/modulos/modulo-92.md), [93](../curriculum/modulos/modulo-93.md)
+
+### anormalidad del daño
+
+Cualidad del perjuicio que excede las molestias o cargas ordinarias que la convivencia impone, apreciada según el contexto y usada en algunos regímenes de responsabilidad estatal.
+
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
+
+### anotación
+
+Marca o comentario que se añade a un texto durante la lectura para señalar estructura, dudas, relaciones o juicios propios.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
 
 ### antejardín
 
@@ -1212,6 +1460,30 @@ Segundo elemento del concepto de delito: contradicción de la conducta típica c
 ### antinomia
 
 Contradicción entre normas del mismo ordenamiento que atribuyen consecuencias incompatibles a un mismo supuesto. Se resuelve con criterios como jerarquía, cronología y especialidad. Su existencia obliga al intérprete a determinar cuál prevalece o a armonizarlas.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### antinomia de segundo grado
+
+Conflicto entre los criterios de jerarquía, especialidad y temporalidad al resolver una antinomia.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### antinomia parcial-parcial
+
+Conflicto entre normas cuyos ámbitos se cruzan parcialmente y resultan incompatibles en la zona común.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### antinomia total-parcial
+
+Conflicto en que el ámbito de una norma está incluido en el de otra con consecuencia incompatible, a menudo regla y excepción.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### antinomia total-total
+
+Conflicto entre normas con igual ámbito de aplicación y consecuencias incompatibles, de modo que nunca pueden aplicarse ambas.
 
 - **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
 
@@ -1244,6 +1516,13 @@ Persona que ningún Estado considera su nacional conforme a su legislación. Su 
 Recurso ordinario que permite que el tribunal superior revise una resolución del tribunal inferior y la enmiende o revoque, en los casos que la ley lo permite.
 
 - **Se estudia en:** [27](../curriculum/modulos/modulo-27.md)
+
+### apelación indebida a la autoridad
+
+Falacia que sustituye las razones o pruebas por el prestigio de quien afirma, sobre todo fuera de su competencia.
+
+- **No confundir con:** Con la cita pertinente de una autoridad competente.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
 
 ### apelación (penal)
 
@@ -1287,6 +1566,26 @@ Operación mediante la cual el tribunal valora la fuerza de los medios de prueba
 
 - **Se estudia en:** [26](../curriculum/modulos/modulo-26.md)
 
+### apreciación en conciencia
+
+Sistema de ponderación de la prueba que no asigna un valor fijado de antemano a cada medio y entrega la convicción al juzgador, quien debe exponer los fundamentos de su decisión.
+
+- **No confundir con:** Sana crítica, que exige respetar expresamente la lógica, las máximas de experiencia y el conocimiento científico; y prueba legal o tasada.
+- **Se estudia en:** [11](../curriculum/modulos/modulo-11.md)
+
+### apreciar como jurado
+
+Modo de apreciación de los hechos en que el tribunal forma convicción sin sujeción a reglas de prueba tasada, debiendo fundar su decisión.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md), [12](../curriculum/modulos/modulo-12.md)
+
+### apremio ilegítimo
+
+Coacción física o psíquica no autorizada por el derecho, especialmente contra quien está privado de libertad o sometido a la autoridad.
+
+- **No confundir con:** No confundir con los apremios legítimos que un juez puede decretar.
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md), [10](../curriculum/modulos/modulo-10.md)
+
 ### apremio por no pago de alimentos
 
 Medidas coercitivas que el tribunal de familia puede decretar contra el deudor de alimentos, como arresto, arraigo o suspensión de licencia, según lo que la ley establece.
@@ -1299,12 +1598,25 @@ Modalidad formativa que combina la ejecución de tareas reales o simuladas con r
 
 - **Se estudia en:** [82](../curriculum/modulos/modulo-82.md)
 
+### aprobación de un proyecto de ley
+
+Manifestación de la voluntad de una cámara o del Congreso que acepta un proyecto en una etapa de su tramitación.
+
+- **No confundir con:** No confundir con la promulgación ni con la publicación.
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
+
 ### apropiación indebida
 
 Delito que consiste en apropiarse o distraer dinero, efectos o cosas muebles recibidas en depósito, comisión o administración, o por otro título que obligue a restituirlas.
 
 - **No confundir con:** No es el hurto, donde la cosa no se recibe legítimamente.
 - **Se estudia en:** [32](../curriculum/modulos/modulo-32.md)
+
+### apunte
+
+Anotación tomada durante una clase o lectura, que requiere revisión posterior antes de usarse como material de estudio.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
 
 ### arancel
 
@@ -1360,6 +1672,19 @@ Mecanismo por el cual las partes encomiendan a un árbitro resolver su conflicto
 
 - **Se estudia en:** [45](../curriculum/modulos/modulo-45.md)
 
+### arbitrariedad
+
+Actuación que carece de fundamento racional o responde al mero capricho del que decide, aun dentro de sus atribuciones formales.
+
+- **No confundir con:** Con la discrecionalidad, que es un margen legítimo que exige motivos.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [09](../curriculum/modulos/modulo-09.md), [10](../curriculum/modulos/modulo-10.md), [13](../curriculum/modulos/modulo-13.md), [14](../curriculum/modulos/modulo-14.md)
+
+### arbitrariedad e ilegalidad
+
+Vicios distintos de un acto: es arbitrario si carece de fundamento racional e ilegal si contraviene el ordenamiento.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md), [14](../curriculum/modulos/modulo-14.md)
+
 ### árbitro
 
 Juez privado que las partes designan o la ley autoriza para resolver un asunto determinado.
@@ -1390,6 +1715,12 @@ Persona o tribunal colegiado designado conforme al convenio arbitral para resolv
 
 - **Se estudia en:** [28](../curriculum/modulos/modulo-28.md)
 
+### árbol de clasificación
+
+Representación jerárquica que separa un género en especies aplicando un criterio explícito en cada nivel.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
 ### árbol de decisión
 
 Representación ramificada de alternativas, eventos inciertos y resultados, que permite comparar estrategias explicitando supuestos y estimaciones.
@@ -1414,6 +1745,12 @@ Decisión del Ministerio Público de suspender la investigación cuando no exist
 
 - **Se estudia en:** [33](../curriculum/modulos/modulo-33.md)
 
+### área de desarrollo indígena
+
+Territorio declarado conforme a la ley en el que los organismos públicos focalizan acciones en beneficio de comunidades indígenas.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### área de influencia
 
 Zona donde se manifiestan los impactos ambientales de un proyecto o actividad, definida para efectos de su evaluación y de la delimitación de la línea de base y de las medidas ambientales.
@@ -1431,6 +1768,12 @@ Zona donde se manifiestan los impactos ambientales de un proyecto o actividad, d
 Porción del territorio, terrestre o marítimo, cuya protección se establece conforme a la normativa aplicable con fines de conservación de la biodiversidad, del patrimonio natural y de los ecosistemas.
 
 - **Se estudia en:** [57](../curriculum/modulos/modulo-57.md), [90](../curriculum/modulos/modulo-90.md)
+
+### argumento
+
+Conjunto de enunciados en que unos, las premisas, pretenden justificar otro, la conclusión.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
 
 ### argumento a contrario
 
@@ -1456,6 +1799,19 @@ Falacia que consiste en distorsionar o exagerar la tesis del adversario para ref
 
 - **Se estudia en:** [04](../curriculum/modulos/modulo-04.md), [95](../curriculum/modulos/modulo-95.md)
 
+### argumento por analogía
+
+Argumento que extiende una consecuencia a un caso no regulado cuando comparte con el regulado la razón que la justifica.
+
+- **No confundir con:** Con la interpretación extensiva.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
+### argumento sistemático
+
+Argumento interpretativo que fija el sentido de una disposición a partir de su ubicación y coherencia con el resto.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
 ### argumento teleológico
 
 Argumento que justifica una interpretación en el propósito o finalidad perseguida por la norma o la institución. Se vincula con la interpretación sistemática y lógica.
@@ -1473,6 +1829,12 @@ Persona que utiliza una nave en su propio nombre y asume responsabilidad por ell
 Profesional responsable del proyecto de arquitectura y de su conformidad con la normativa urbanística, con responsabilidad en caso de infracción.
 
 - **Se estudia en:** [59](../curriculum/modulos/modulo-59.md)
+
+### arquitectura del documento
+
+Estructura visible de un documento que permite al lector orientarse, localizar información y seguir las relaciones entre sus partes.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
 ### arraigo
 
@@ -1516,6 +1878,13 @@ Medida cautelar personal que consiste en permanecer en el domicilio del imputado
 
 - **Se estudia en:** [33](../curriculum/modulos/modulo-33.md)
 
+### arresto y detención
+
+Medidas que restringen temporalmente la libertad ambulatoria, sometidas a causales, formas y control legalmente establecidos.
+
+- **No confundir con:** El arresto suele ser un apremio o sanción; la detención, una medida cautelar.
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### arribada forzosa
 
 Entrada de una nave a un puerto no previsto por causa de peligro o accidente.
@@ -1533,6 +1902,13 @@ Instrumento o aparejo para la captura de recursos, con regulación de uso.
 Conjunto sistemático de disposiciones de un texto normativo, agrupadas en libros, títulos, párrafos u otras divisiones que orientan su lectura.
 
 - **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
+### artículo de revista
+
+Trabajo académico o profesional sobre un punto específico difundido en una revista, a veces tras revisión de pares.
+
+- **No confundir con:** No confundir con el artículo de una ley.
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
 
 ### asamblea
 
@@ -1661,11 +2037,30 @@ Organización de indígenas con personalidad jurídica, reconocida por la ley, q
 
 - **Se estudia en:** [85](../curriculum/modulos/modulo-85.md)
 
+### asunto litigioso
+
+Cuestión controvertida entre partes que se encuentra sometida a un juez, respecto de la cual otros órganos, como la Contraloría, se abstienen de dictaminar.
+
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
+
+### atomicidad de la ficha
+
+Criterio de organización según el cual cada registro contiene una unidad de contenido autónoma, reutilizable y enlazable con otras.
+
+- **No confundir con:** No confundir con la atomicidad de las transacciones informáticas.
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
 ### atribución de conducta al Estado
 
 Criterios para imputar al Estado la conducta de sus órganos, de personas facultadas para ejercer autoridad pública y, en ciertos casos, de particulares que actúan bajo su instrucción o control.
 
 - **Se estudia en:** [68](../curriculum/modulos/modulo-68.md)
+
+### atributos del dominio
+
+Poderes que integran el derecho de propiedad: servirse de la cosa, percibir sus frutos y enajenarla o consumirla.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### audiencia de conciliación
 
@@ -1709,6 +2104,13 @@ Audiencia del procedimiento ordinario de familia donde se intenta conciliación,
 
 - **Se estudia en:** [23](../curriculum/modulos/modulo-23.md), [26](../curriculum/modulos/modulo-26.md)
 
+### audiencia pública
+
+Sesión convocada conforme a reglas previas en la que personas u organizaciones exponen sobre un asunto de interés ante la autoridad.
+
+- **No confundir con:** Audiencia de un juicio.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
+
 ### audiencia remota
 
 Audiencia realizada total o parcialmente por medios telemáticos. Requisitos, identificación de los intervinientes y registro: a verificar en la norma y en cada tribunal.
@@ -1720,6 +2122,13 @@ Audiencia realizada total o parcialmente por medios telemáticos. Requisitos, id
 Audiencia realizada mediante medios tecnológicos de transmisión audiovisual, conforme a las reglas procesales que la autoricen. Exige verificar conectividad, identidad de los intervinientes y resguardo de garantías.
 
 - **Se estudia en:** [74](../curriculum/modulos/modulo-74.md), [79](../curriculum/modulos/modulo-79.md)
+
+### auditoría adversarial
+
+Método de control de calidad en que quien revisa intenta refutar afirmaciones, citas y razonamientos para detectar fallas antes de usar el resultado.
+
+- **No confundir con:** Corrección de estilo o relectura confirmatoria.
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
 
 ### auditoría externa
 
@@ -1751,6 +2160,13 @@ Acreditación previa del origen, identidad e integridad de una pieza antes de at
 Verificación de identidad mediante credenciales u otros factores antes de permitir acceso o actuaciones en un sistema electrónico.
 
 - **Se estudia en:** [79](../curriculum/modulos/modulo-79.md)
+
+### autenticidad de un documento
+
+Correspondencia entre la autoría aparente de un documento y su autoría real, y conservación de su integridad.
+
+- **No confundir con:** Con la veracidad de lo que el documento afirma.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
 
 ### auto acordado
 
@@ -1788,11 +2204,30 @@ Derecho reconocido por instrumentos internacionales a los pueblos para determina
 
 - **Se estudia en:** [85](../curriculum/modulos/modulo-85.md)
 
+### autoevaluación
+
+Valoración del desempeño propio según criterios explícitos para identificar mejoras.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md), [04](../curriculum/modulos/modulo-04.md), [06](../curriculum/modulos/modulo-06.md), [14](../curriculum/modulos/modulo-14.md)
+
+### autoidentificación indígena
+
+Criterio según el cual el reconocimiento de la propia identidad es fundamental para determinar la pertenencia a un pueblo indígena.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### automatización de documentos
 
 Generación de documentos a partir de plantillas y cuestionarios, que reduce errores y tiempo. Exige revisión humana.
 
 - **Se estudia en:** [80](../curriculum/modulos/modulo-80.md)
+
+### autonomía
+
+Capacidad de un sujeto o entidad para darse normas o decidir por sí dentro de un ámbito, sin imposición externa en lo que ese ámbito comprende.
+
+- **No confundir con:** Con la autonomía de la voluntad, referida a la libertad para contratar.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [09](../curriculum/modulos/modulo-09.md), [16](../curriculum/modulos/modulo-16.md)
 
 ### autonomía de la voluntad
 
@@ -1805,6 +2240,19 @@ Principio que reconoce a los particulares la facultad de celebrar los contratos 
 Facultad de los pueblos indígenas de autogobierno en asuntos internos y locales, reconocida en grados diversos por los ordenamientos.
 
 - **Se estudia en:** [85](../curriculum/modulos/modulo-85.md)
+
+### autonomía privada
+
+Poder que el ordenamiento reconoce a los particulares para crear, modificar y extinguir relaciones jurídicas dentro de sus límites.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
+### autoplagio
+
+Presentación como original de un contenido ya entregado o publicado por el mismo autor, sin declararlo.
+
+- **No confundir con:** No confundir con el plagio de obra ajena.
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
 
 ### autopsia
 
@@ -1824,11 +2272,24 @@ Calidad de quien ejecuta el hecho típico como propio. Comprende al autor direct
 
 - **Se estudia en:** [30](../curriculum/modulos/modulo-30.md)
 
+### autoría ficticia
+
+Atribución de autoría a quien no contribuyó intelectualmente a la obra de manera que lo justifique.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### autoría mediata
 
 Forma de autoría en que el autor realiza el hecho a través de otro que actúa sin responsabilidad plena, por error, coacción o inimputabilidad, o a través de un aparato organizado de poder.
 
 - **Se estudia en:** [30](../curriculum/modulos/modulo-30.md)
+
+### autoridad aparente
+
+Apariencia de sustento creada por citas, cargos o formatos que en realidad no apoyan la afirmación.
+
+- **No confundir con:** No confundir con el mandato aparente en materia de representación.
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
 
 ### autoridad central (cooperación judicial)
 
@@ -1836,11 +2297,32 @@ Forma de autoría en que el autor realiza el hecho a través de otro que actúa 
 
 - **Se estudia en:** [69](../curriculum/modulos/modulo-69.md)
 
+### autoridad normativa
+
+Fuerza vinculante que un texto posee por emanar de una fuente competente, distinta de su valor persuasivo.
+
+- **No confundir con:** No confundir con el prestigio de un autor ni con un órgano administrativo.
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### autoridad parental
 
 Conjunto de derechos y deberes de los padres respecto de la persona y bienes de sus hijos, destinada a su crianza y protección en consideración a su interés superior.
 
 - **Se estudia en:** [23](../curriculum/modulos/modulo-23.md), [24](../curriculum/modulos/modulo-24.md)
+
+### autoridad persuasiva
+
+Fuerza de un texto o decisión que puede invocarse por la calidad de sus razones, sin que el aplicador esté obligado a seguirlo.
+
+- **No confundir con:** Con la autoridad vinculante.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [02](../curriculum/modulos/modulo-02.md), [04](../curriculum/modulos/modulo-04.md)
+
+### autoridad vinculante
+
+Fuerza obligatoria que el ordenamiento atribuye a una norma o decisión, de modo que el aplicador no puede apartarse sin fundamento jurídico.
+
+- **No confundir con:** Con la autoridad persuasiva.
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
 
 ### autorización de firma
 
@@ -1891,6 +2373,12 @@ Valor de un inmueble determinado administrativamente por el Servicio de Impuesto
 
 - **No confundir con:** No es el valor comercial ni el precio de venta.
 - **Se estudia en:** [51](../curriculum/modulos/modulo-51.md)
+
+### avecindamiento
+
+Permanencia en el país con las condiciones exigidas, que se considera para ciertos derechos políticos de extranjeros y nacionales.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
 
 ### avenimiento
 
@@ -1961,6 +2449,12 @@ Factores económicos, geográficos, culturales, lingüísticos o institucionales
 
 - **Se estudia en:** [92](../curriculum/modulos/modulo-92.md)
 
+### base de datos académica
+
+Sistema que indexa publicaciones científicas y ofrece búsqueda por campos, filtros y operadores.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### base de datos genética
 
 Sistema que almacena perfiles genéticos con fines de investigación penal, sujeto a reglas sobre ingreso, acceso, conservación y eliminación.
@@ -1985,6 +2479,19 @@ Documento que fija las condiciones, requisitos y criterios de evaluación de un 
 
 - **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
 
+### bases de un concurso
+
+Conjunto de condiciones que establece requisitos, etapas, plazos, criterios de evaluación y forma de decidir un proceso competitivo.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md), [15](../curriculum/modulos/modulo-15.md)
+
+### bases institucionales del proceso constituyente
+
+Límites de contenido fijados previamente al órgano encargado de redactar una nueva Constitución.
+
+- **No confundir con:** No confundir con las bases de la institucionalidad del texto vigente.
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
 ### beneficiario de pensión
 
 Persona a quien la ley reconoce derecho a pensión de sobrevivencia, o titular del beneficio, según la clase de prestación.
@@ -1996,6 +2503,13 @@ Persona a quien la ley reconoce derecho a pensión de sobrevivencia, o titular d
 Persona designada en la póliza para percibir la indemnización o el capital asegurado. En seguros de vida suele ser distinta del asegurado.
 
 - **Se estudia en:** [55](../curriculum/modulos/modulo-55.md)
+
+### beneficiario final
+
+Persona natural que en último término posee o controla una entidad o se beneficia de una operación, directa o indirectamente.
+
+- **No confundir con:** El titular formal de las acciones o el representante legal.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
 
 ### beneficio de excusión
 
@@ -2232,6 +2746,13 @@ Dispositivo o programa que permite leer un soporte sin enviarle órdenes que cam
 
 - **Se estudia en:** [42](../curriculum/modulos/modulo-42.md)
 
+### bloqueo de datos
+
+Suspensión temporal de cualquier operación de tratamiento sobre datos almacenados, por ejemplo mientras se discute su exactitud o vigencia.
+
+- **No confundir con:** Cancelación o supresión.
+- **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
+
 ### boleta
 
 Documento tributario emitido por vendedores o prestadores de servicios a consumidores finales que acredita la operación y el impuesto cobrado. No da derecho a crédito fiscal en la forma de la factura.
@@ -2244,6 +2765,12 @@ Documento tributario emitido por vendedores o prestadores de servicios a consumi
 Garantía emitida por un banco a solicitud de un cliente, a favor de un tercero, para cubrir el cumplimiento de obligaciones contractuales. Se hace efectiva ante el incumplimiento.
 
 - **Se estudia en:** [54](../curriculum/modulos/modulo-54.md)
+
+### boletín legislativo
+
+Código con que se individualiza y sigue la tramitación de un proyecto de ley o de reforma.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md), [12](../curriculum/modulos/modulo-12.md)
 
 ### bolsa de valores
 
@@ -2305,11 +2832,23 @@ Distancia observable entre la norma formal y su aplicación efectiva, objeto de 
 
 - **Se estudia en:** [92](../curriculum/modulos/modulo-92.md)
 
+### brevedad
+
+Cualidad de estilo que consiste en omitir las palabras que no aportan información, sin sacrificar condiciones ni excepciones.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
 ### brocardo
 
 Máxima o aforismo jurídico, generalmente en latín, que condensa un principio y se utiliza en la argumentación y la docencia.
 
 - **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
+### buen comportamiento
+
+Requisito de permanencia de los jueces en sus funciones, cuya pérdida solo puede declararse por las autoridades y mediante los procedimientos que el ordenamiento prevé.
+
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
 
 ### buena fe
 
@@ -2329,8 +2868,20 @@ Convicción de haber adquirido el dominio por medios legítimos, exentos de frau
 
 - **Se estudia en:** [22](../curriculum/modulos/modulo-22.md)
 
+### buscador de jurisprudencia
+
+Sistema de consulta de decisiones judiciales por materia, tribunal, fecha, rol o texto, cuya cobertura no es necesariamente completa.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
+
 
 ## C
+
+### cabildo
+
+Corporación municipal de las ciudades hispanoamericanas, con funciones de gobierno local y justicia.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md), [15](../curriculum/modulos/modulo-15.md)
 
 ### cadáver
 
@@ -2361,6 +2912,12 @@ Conjunto de proveedores y etapas que intervienen en la producción y distribuci�
 Pérdida del derecho sobre una marca por causas como falta de uso o renovación, declarada por el organismo competente.
 
 - **Se estudia en:** [62](../curriculum/modulos/modulo-62.md)
+
+### caducidad de una verificación
+
+Plazo o hecho tras el cual un dato verificado debe revisarse nuevamente por la posibilidad de que haya cambiado.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
 
 ### caducidad del contrato
 
@@ -2399,6 +2956,12 @@ Operación que establece la relación entre las indicaciones de un equipo y los 
 
 - **Se estudia en:** [37](../curriculum/modulos/modulo-37.md), [38](../curriculum/modulos/modulo-38.md)
 
+### calidad de una fuente
+
+Grado en que una fuente es pertinente, verificable y fiable atendidos su origen, método, vigencia y propósito.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md), [16](../curriculum/modulos/modulo-16.md)
+
 ### calidad indígena
 
 Condición jurídica acreditada conforme a la ley indígena, que otorga acceso a ciertos derechos y beneficios.
@@ -2423,6 +2986,12 @@ Operación de subsumir los hechos en una norma o institución jurídica determin
 
 - **Se estudia en:** [82](../curriculum/modulos/modulo-82.md)
 
+### calificador (modelo de Toulmin)
+
+Elemento que modula la fuerza de la pretensión, como probablemente o salvo que, en el modelo de Toulmin.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
 ### calumnia
 
 Delito contra el honor que consiste en imputar falsamente a otro un delito determinado, perseguible de oficio. Se distingue de la injuria, que ofende sin atribuir un delito específico.
@@ -2435,6 +3004,18 @@ Delito contra el honor que consiste en imputar falsamente a otro un delito deter
 Rama del Congreso Nacional integrada por diputados electos por voto popular, con atribuciones legislativas y de fiscalización, entre ellas la de iniciar la acusación constitucional.
 
 - **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
+
+### cámara de origen
+
+Corporación en la que se inicia la tramitación de un proyecto y que cumple el primer trámite constitucional.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md), [11](../curriculum/modulos/modulo-11.md), [12](../curriculum/modulos/modulo-12.md)
+
+### cámara revisora
+
+Corporación que conoce en segundo trámite el proyecto aprobado por la cámara de origen y puede aprobarlo, modificarlo o rechazarlo.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md), [12](../curriculum/modulos/modulo-12.md)
 
 ### cambio climático (derecho internacional)
 
@@ -2472,17 +3053,43 @@ Agrupación de viviendas precarias establecidas sin título sobre el terreno, su
 
 - **Se estudia en:** [59](../curriculum/modulos/modulo-59.md)
 
+### campo jurídico
+
+Concepto de Bourdieu sobre el ámbito de competencia entre agentes por el monopolio de decir qué es el Derecho.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
 ### canal de denuncias
 
 Mecanismo interno que permite reportar conductas ilícitas, con resguardo de la identidad del denunciante.
 
 - **Se estudia en:** [41](../curriculum/modulos/modulo-41.md)
 
+### cancelación de datos
+
+Derecho u operación por la que se eliminan datos personales cuando carecen de fundamento legal, han caducado u opera otra causal.
+
+- **No confundir con:** Bloqueo, que suspende sin borrar.
+- **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
+
 ### candidatura independiente
 
 Postulación de quien no está afiliado a un partido político, sujeta a requisitos de patrocinio o respaldo ciudadano.
 
 - **Se estudia en:** [84](../curriculum/modulos/modulo-84.md)
+
+### canon de interpretación
+
+Criterio admitido, como el gramatical, sistemático, histórico o teleológico, para atribuir significado a una norma.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### canon (norma eclesiástica)
+
+Norma del derecho canónico, numerada en sus compilaciones y códigos.
+
+- **No confundir con:** Con el canon de interpretación o el canon de arrendamiento.
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
 
 ### capacidad
 
@@ -2534,6 +3141,13 @@ Inversión en empresas jóvenes con alto potencial de crecimiento, asumiendo un 
 
 - **Se estudia en:** [49](../curriculum/modulos/modulo-49.md)
 
+### capital propio tributario
+
+Diferencia entre activos y pasivos exigibles determinada conforme a las normas tributarias, utilizada entre otros fines como base de la patente municipal.
+
+- **No confundir con:** Capital social inscrito y patrimonio contable.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
+
 ### capital social
 
 Cifra de aportes comprometidos por los socios que constituye el patrimonio inicial y límite de responsabilidad en algunas formas sociales.
@@ -2576,6 +3190,13 @@ Rasgos adquiridos por uso, daño o azar en la fabricación, cuyo valor identific
 
 - **Se estudia en:** [37](../curriculum/modulos/modulo-37.md), [93](../curriculum/modulos/modulo-93.md)
 
+### carga de argumentación
+
+Exigencia de justificar que recae sobre quien se aparta de la interpretación evidente, de un precedente o de la regla general.
+
+- **No confundir con:** Con la carga de la prueba.
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
 ### carga de la prueba
 
 Regla que determina cuál parte debe acreditar determinados hechos y soporta las consecuencias adversas si no lo hace. Su distribución depende de la materia y de la naturaleza de los hechos.
@@ -2593,6 +3214,27 @@ Regla según la cual corresponde a la parte acusadora acreditar los hechos y la 
 Volumen de causas ingresadas, pendientes y terminadas por tribunal, que se usa para medir eficiencia.
 
 - **Se estudia en:** [79](../curriculum/modulos/modulo-79.md)
+
+### carga jurídica
+
+Conducta facultativa cuya omisión produce un perjuicio o la pérdida de un beneficio para quien la tiene, sin que otro pueda exigirla.
+
+- **No confundir con:** Con el deber jurídico.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
+### cargas públicas
+
+Sacrificios personales o patrimoniales exigidos en interés general, que deben repartirse con igualdad entre quienes deben soportarlos.
+
+- **No confundir con:** Tributos, que son solo una especie.
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
+
+### cargo de exclusiva confianza
+
+Cargo cuya designación y remoción dependen de la libre decisión de la autoridad facultada para nombrar, sin concurso que asegure permanencia.
+
+- **No confundir con:** Cargo de carrera: su titular goza de estabilidad.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
 
 ### carpeta del caso ficticio
 
@@ -2702,11 +3344,23 @@ Recurso extraordinario que busca anular una sentencia por vicios de forma graves
 
 - **Se estudia en:** [27](../curriculum/modulos/modulo-27.md)
 
+### caso difícil
+
+Caso cuya solución no se desprende sin discusión de las normas por vaguedad, laguna, antinomia o conflicto de principios.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md), [04](../curriculum/modulos/modulo-04.md)
+
 ### caso emblemático
 
 Caso de alta relevancia pública que impulsa reformas o cambios de práctica.
 
 - **Se estudia en:** [81](../curriculum/modulos/modulo-81.md)
+
+### caso fácil
+
+Caso cuya solución se sigue de normas claras y hechos no controvertidos.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
 
 ### caso fortuito o fuerza mayor
 
@@ -2714,11 +3368,29 @@ Imprevisto a que no es posible resistir; exime de responsabilidad cuando impide 
 
 - **Se estudia en:** [14](../curriculum/modulos/modulo-14.md), [19](../curriculum/modulos/modulo-19.md), [21](../curriculum/modulos/modulo-21.md)
 
+### casuismo
+
+Técnica normativa o de decisión que resuelve situaciones particulares sin formular reglas abstractas.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
+### catálogo de biblioteca
+
+Instrumento que describe y ubica las obras de una colección y permite buscarlas por autor, título o materia.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### catastro público de aguas
 
 Sistema de información a cargo de la autoridad de aguas que reúne antecedentes técnicos y jurídicos sobre cuencas, derechos y obras hidráulicas.
 
 - **Se estudia en:** [58](../curriculum/modulos/modulo-58.md)
+
+### categoría protegida
+
+Característica, como el sexo o la religión, respecto de la cual las diferencias de trato reciben especial protección o escrutinio.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### categoría sospechosa
 
@@ -2731,6 +3403,13 @@ Criterio de distinción presumido discriminatorio, que requiere justificación e
 Álveo o lecho natural por donde escurren las aguas; su delimitación es relevante para el dominio de riberas, el uso y las obras que se ejecuten en él.
 
 - **Se estudia en:** [58](../curriculum/modulos/modulo-58.md)
+
+### caución
+
+Obligación que se contrae para la seguridad de otra obligación, propia o ajena, como la fianza, la prenda o la hipoteca.
+
+- **No confundir con:** Fianza, que es solo una especie de caución.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
 
 ### caudal ecológico
 
@@ -2847,6 +3526,12 @@ Establecimiento de sepultación sujeto a reglas sanitarias y de funcionamiento. 
 Control estatal previo sobre contenidos que impide su difusión. Está proscrita en general por las garantías de libertad de expresión, sin perjuicio de la responsabilidad posterior por abusos.
 
 - **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
+### centralización
+
+Forma de organización administrativa en que las competencias se radican en órganos de alcance nacional y jerárquicamente unificados.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md), [13](../curriculum/modulos/modulo-13.md)
 
 ### centro de cultivo
 
@@ -2969,6 +3654,20 @@ Fenómeno de difusión de modelos normativos, doctrinales y jurisprudenciales en
 
 - **Se estudia en:** [72](../curriculum/modulos/modulo-72.md)
 
+### circular administrativa
+
+Acto de alcance general mediante el cual un órgano instruye a sus funcionarios o a los sujetos fiscalizados, con la fuerza que le otorgue la ley que lo habilita.
+
+- **No confundir con:** Ley o reglamento; y guía de recomendaciones sin fuerza obligatoria.
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
+
+### circunscripción senatorial
+
+División territorial definida por la ley para elegir a los integrantes del Senado.
+
+- **No confundir con:** Distrito electoral, que se usa para elegir diputados.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
+
 ### circunstancia agravante
 
 Circunstancia modificatoria que aumenta la responsabilidad penal, como la alevosía o la reincidencia. Opera en la determinación de la pena conforme a las reglas legales de compensación.
@@ -2999,11 +3698,30 @@ Causas como el consentimiento, la legítima defensa, las contramedidas, la fuerz
 
 - **Se estudia en:** [68](../curriculum/modulos/modulo-68.md)
 
+### cita cruzada
+
+Error de fuente que consiste en invocar una norma o criterio auténtico fuera de su ámbito de aplicación, frecuente en respuestas generadas automáticamente.
+
+- **No confundir con:** Cita inventada o alucinación: ahí la fuente no existe.
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
+
+### cita de segunda mano
+
+Referencia a un texto conocido solo a través de una obra intermedia, que debe declararse como tal.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### cita legítima
 
 Excepción al derecho de autor que permite reproducir fragmentos para fines de comentario o crítica, con mención de fuente y autor.
 
 - **Se estudia en:** [62](../curriculum/modulos/modulo-62.md)
+
+### cita recortada o fuera de contexto
+
+Reproducción parcial que omite contexto, condiciones o excepciones y altera el sentido de la fuente citada.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
 
 ### cita textual
 
@@ -3036,6 +3754,13 @@ Tradición romano-germánica en la que predomina la ley codificada como fuente. 
 
 - **No confundir con:** Derecho civil: aquí designa una familia jurídica, no la rama que regula las relaciones privadas.
 - **Se estudia en:** [72](../curriculum/modulos/modulo-72.md)
+
+### claridad
+
+Cualidad de un texto que permite a su lector identificar, comprender y usar la información con un esfuerzo razonable.
+
+- **No confundir con:** No equivale a brevedad.
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
 ### clase de referencia
 
@@ -3085,6 +3810,12 @@ Estipulación que expresa la autonomía de la voluntad en contratos internaciona
 
 - **Se estudia en:** [69](../curriculum/modulos/modulo-69.md), [71](../curriculum/modulos/modulo-71.md)
 
+### cláusula de escape
+
+Estipulación de contornos abiertos que deja a la discreción de un contratante la exigibilidad o el alcance de una obligación.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
 ### cláusula de incumplimiento
 
 Estipulación que define los supuestos de incumplimiento y sus consecuencias, como exigibilidad anticipada, intereses, garantías o término del acuerdo.
@@ -3102,6 +3833,13 @@ Estipulación que fija la responsabilidad de una parte por incumplimiento de dec
 Estipulación según la cual el instrumento contiene el acuerdo completo sobre su objeto y sustituye tratativas anteriores.
 
 - **Se estudia en:** [73](../curriculum/modulos/modulo-73.md)
+
+### cláusula de ley aplicable
+
+Estipulación por la que las partes designan el ordenamiento que regulará su relación, dentro de los límites que las normas permitan.
+
+- **No confundir con:** No fija qué tribunal conoce del conflicto.
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
 ### cláusula de nación más favorecida
 
@@ -3139,6 +3877,12 @@ Disposición formulada en términos abiertos que remite a estándares valorativo
 
 - **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
+### cláusula intangible
+
+Precepto que excluye determinadas materias o principios del poder de reforma constitucional.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
 ### cláusula penal
 
 Avalúo anticipado de los perjuicios, en que una persona se sujeta a una pena para asegurar el cumplimiento de una obligación.
@@ -3156,6 +3900,13 @@ Disposición declarada inmodificable por el propio constituyente o considerada i
 Sanción administrativa que suspende o pone término al funcionamiento de un establecimiento o actividad por infringir la normativa sectorial.
 
 - **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
+
+### clave de recuperación
+
+Indicio presente en el momento de recordar que facilita el acceso a una información aprendida.
+
+- **No confundir con:** No confundir con las claves de acceso informáticas.
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
 
 ### cliente libre
 
@@ -3211,6 +3962,12 @@ Delito que consiste en forzar a otro, mediante violencia o intimidación, a ejec
 Realización conjunta del hecho por varias personas con división del trabajo y concierto previo o simultáneo. Cada coautor responde por el hecho completo dentro de lo acordado.
 
 - **Se estudia en:** [30](../curriculum/modulos/modulo-30.md)
+
+### cobertura
+
+Conjunto de riesgos, prestaciones y porcentajes de su costo que asume un sistema de protección o un asegurador.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### cobranza extrajudicial
 
@@ -3272,6 +4029,12 @@ Convención de derecho internacional privado adoptada por Estados americanos, co
 
 - **Se estudia en:** [69](../curriculum/modulos/modulo-69.md)
 
+### código de marcas
+
+Sistema convencional y estable de señales usado para anotar un texto de modo consistente y recuperable.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
 ### Código del Trabajo
 
 Cuerpo normativo chileno que regula las relaciones individuales y colectivas entre empleadores y trabajadores, así como el procedimiento laboral. Se aplica a la mayoría de las relaciones de trabajo, con exclusiones y regímenes especiales.
@@ -3293,6 +4056,12 @@ Forma ejecutable del programa obtenida a partir del código fuente, también pro
 ### coercibilidad
 
 Característica del Derecho consistente en la posibilidad de imponer el cumplimiento de las normas, o sus consecuencias, mediante el aparato coactivo del Estado. Distingue al Derecho de otros órdenes normativos como la moral.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
+### coerción
+
+Posibilidad de imponer el cumplimiento de una norma o de sus consecuencias mediante órganos autorizados, aun contra la voluntad del obligado.
 
 - **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
 
@@ -3325,6 +4094,19 @@ Intervención de la potestad reglamentaria para precisar aspectos de una infracc
 Establecimiento educacional que se financia directamente con aportes de los apoderados, sin subvención estatal.
 
 - **Se estudia en:** [61](../curriculum/modulos/modulo-61.md)
+
+### colisión de derechos
+
+Conflicto en que el ejercicio de un derecho fundamental afecta otro y exige armonizarlos o ponderarlos.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
+### colisión de principios
+
+Conflicto en que dos principios aplicables conducen a soluciones incompatibles y debe ponderarse cuál prevalece en el caso.
+
+- **No confundir con:** Con el conflicto de reglas.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
 
 ### colusión
 
@@ -3362,6 +4144,12 @@ Actividad de contratación a distancia por medios electrónicos, sujeta a debere
 
 - **Se estudia en:** [56](../curriculum/modulos/modulo-56.md)
 
+### comicios romanos
+
+Asambleas del pueblo en Roma que elegían magistrados y aprobaban las leyes propuestas por estos.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
 ### comisión
 
 Remuneración variable, calculada sobre un porcentaje del valor de operaciones concretadas por el trabajador.
@@ -3373,6 +4161,19 @@ Remuneración variable, calculada sobre un porcentaje del valor de operaciones c
 Órgano temporal y no judicial que investiga patrones de violaciones graves en un período, establece hechos, escucha a las víctimas y formula recomendaciones de reparación y no repetición.
 
 - **Se estudia en:** [70](../curriculum/modulos/modulo-70.md)
+
+### comisión especial
+
+Tribunal o instancia establecida después de los hechos o ad hoc para juzgar, contraria al derecho al juez natural.
+
+- **No confundir con:** No confundir con las comisiones parlamentarias o técnicas.
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
+### Comisión Experta
+
+Órgano de integrantes designados por el Congreso que elaboró el anteproyecto base para la deliberación del Consejo Constitucional.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
 
 ### Comisión Interamericana de Derechos Humanos
 
@@ -3467,11 +4268,30 @@ Institución humanitaria imparcial con un mandato reconocido en los convenios de
 
 - **Se estudia en:** [46](../curriculum/modulos/modulo-46.md)
 
+### comité parlamentario
+
+Agrupación de parlamentarios, generalmente por afinidad política, que actúa como instancia de coordinación y representación ante la dirección de la corporación respectiva.
+
+- **No confundir con:** Comisión parlamentaria: órgano que estudia e informa proyectos o materias.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
+
+### Comité Técnico de Admisibilidad
+
+Instancia de juristas facultada para conocer requerimientos contra propuestas de norma que contravinieran las bases institucionales.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
 ### common law
 
 Tradición de origen inglés basada en el precedente judicial y desarrollada por los tribunales, con menor peso de la codificación.
 
 - **Se estudia en:** [72](../curriculum/modulos/modulo-72.md)
+
+### communis opinio doctorum
+
+Opinión mayoritaria de la doctrina que en el derecho común se invocaba como argumento de gran peso.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
 
 ### comodato
 
@@ -3534,6 +4354,25 @@ Competencia que se asigna dentro de tribunales del mismo tipo y jerarquía, seg�
 
 - **Se estudia en:** [26](../curriculum/modulos/modulo-26.md)
 
+### compilación
+
+Obra que recoge y ordena normas o textos jurídicos preexistentes, pudiendo adaptarlos.
+
+- **No confundir con:** Con el código, que crea un cuerpo sistemático nuevo.
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
+### compilación privada de normas
+
+Recopilación sin carácter oficial de textos normativos, útil para consulta pero que debe cotejarse con la publicación oficial.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
+
+### complacencia de la inteligencia artificial
+
+Sesgo de un modelo generativo que adapta su contestación a las expectativas del usuario aun contra la evidencia.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### complementariedad
 
 Principio del Estatuto de Roma por el cual la Corte Penal Internacional interviene únicamente si el Estado competente no puede o no está dispuesto a investigar y juzgar genuinamente los crímenes.
@@ -3583,6 +4422,13 @@ Acuerdo en que las partes someten un conflicto ya existente al conocimiento de u
 
 - **Se estudia en:** [28](../curriculum/modulos/modulo-28.md)
 
+### compromiso presupuestario
+
+Decisión formal de la autoridad que vincula una parte del presupuesto autorizado a una obligación determinada, previa a su devengo y pago.
+
+- **No confundir con:** Devengo, en que nace la obligación de pagar, y egreso, que es el pago.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md), [14](../curriculum/modulos/modulo-14.md)
+
 ### comunicación de no perseverar
 
 Decisión del fiscal, tras formalizar, de no continuar con la persecución por falta de fundamento para acusar. Se comunica al juez y permite a la víctima formular su acusación particular.
@@ -3594,6 +4440,12 @@ Decisión del fiscal, tras formalizar, de no continuar con la persecución por f
 Mecanismo por el cual una víctima alega ante un comité de tratados la violación de derechos por un Estado, siempre que éste haya aceptado la competencia del comité y se hayan agotado los recursos internos. Termina en un dictamen o constataciones.
 
 - **Se estudia en:** [66](../curriculum/modulos/modulo-66.md)
+
+### comunicación privada
+
+Intercambio de información destinado a personas específicas, protegido contra el acceso de terceros.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### comunidad
 
@@ -3642,6 +4494,13 @@ Miembro del concejo municipal electo por sufragio, que participa en las decision
 Órgano colegiado de la municipalidad con funciones normativas, resolutivas y fiscalizadoras, integrado por concejales elegidos por votación popular.
 
 - **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
+
+### concepto
+
+Representación intelectual del conjunto de notas que definen una clase, también llamado intensión.
+
+- **No confundir con:** Con la extensión, que son los casos a que se aplica.
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md), [06](../curriculum/modulos/modulo-06.md)
 
 ### concepto jurídico indeterminado
 
@@ -3734,6 +4593,36 @@ Solución de la controversia por acuerdo, que el juez promueve y aprueba y que p
 
 - **Se estudia en:** [46](../curriculum/modulos/modulo-46.md)
 
+### concilio
+
+Asamblea eclesiástica que delibera y legisla sobre doctrina y disciplina, fuente relevante del derecho canónico.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
+### conclusión condicionada
+
+Conclusión cuya validez se supedita expresamente a la verificación de un hecho, texto o supuesto.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
+### conclusión de un argumento
+
+Enunciado cuya aceptación se pretende justificar mediante las premisas de un argumento.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### conclusión proporcionada
+
+Conclusión cuyo grado de certeza y alcance corresponde a la solidez de las premisas y la evidencia.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
+### concordancia normativa
+
+Referencia entre preceptos que regulan materias conexas y ayudan a interpretarse conjuntamente.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
+
 ### concurso aparente de leyes
 
 Situación en que una misma conducta parece caer en varios tipos penales, pero solo uno la abarca por completo, según criterios como especialidad, consunción y subsidiariedad. No hay verdadero concurso de delitos.
@@ -3752,6 +4641,13 @@ Situación en que a un mismo sujeto se le imputan varios hechos delictivos, ya s
 
 - **No confundir con:** No es el concurso aparente de leyes, donde varias normas parecen aplicables pero solo una rige.
 - **Se estudia en:** [30](../curriculum/modulos/modulo-30.md), [31](../curriculum/modulos/modulo-31.md)
+
+### concurso de selección
+
+Procedimiento competitivo que selecciona entre postulantes conforme a condiciones y criterios de evaluación previamente publicados.
+
+- **No confundir con:** No confundir con el concurso de delitos ni con los procedimientos concursales de insolvencia.
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
 
 ### concurso ideal
 
@@ -3776,6 +4672,24 @@ Condena dictada por error, sea porque la persona es inocente o porque se violaro
 Modalidad que subordina el nacimiento o la extinción de un derecho a un hecho futuro e incierto. Puede ser suspensiva o resolutoria.
 
 - **Se estudia en:** [18](../curriculum/modulos/modulo-18.md), [19](../curriculum/modulos/modulo-19.md)
+
+### condición acumulativa
+
+Elemento de un supuesto normativo cuya concurrencia conjunta con los restantes es necesaria para que se produzca el efecto.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
+### condición alternativa
+
+Elemento de un supuesto normativo cuya concurrencia aislada es suficiente para producir el efecto previsto.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
+### condición de refutación
+
+Criterio de método por el cual una conclusión indica las circunstancias que, de verificarse, obligarían a modificarla.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
 
 ### condición resolutoria
 
@@ -3839,11 +4753,24 @@ Reconocimiento que una parte hace en juicio de hechos que le son desfavorables. 
 
 - **Se estudia en:** [75](../curriculum/modulos/modulo-75.md)
 
+### confesión religiosa
+
+Entidad que agrupa a quienes comparten una religión y puede contar con personalidad jurídica y autonomía propia.
+
+- **No confundir con:** No confundir con la confesión como medio de prueba.
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### confianza del testigo
 
 Grado de certeza que el declarante atribuye a su recuerdo; puede inflarse con la retroalimentación posterior y no debe tratarse por sí sola como prueba de exactitud.
 
 - **Se estudia en:** [81](../curriculum/modulos/modulo-81.md)
+
+### confirmación selectiva
+
+Práctica de reunir o ponderar únicamente la información favorable a una hipótesis, omitiendo la contraria.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md), [11](../curriculum/modulos/modulo-11.md)
 
 ### conflicto de interés
 
@@ -3893,6 +4820,12 @@ Límite de la sana crítica constituido por afirmaciones científicas suficiente
 
 - **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [75](../curriculum/modulos/modulo-75.md), [93](../curriculum/modulos/modulo-93.md)
 
+### conocimiento común
+
+Información de dominio general dentro de una comunidad, que normalmente no requiere atribución a una fuente específica.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### conocimiento de embarque
 
 Título representativo de mercancías transportadas, con valor probatorio y de entrega.
@@ -3917,6 +4850,19 @@ Efecto que la norma atribuye a la realización de su supuesto de hecho: nacimien
 
 - **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
 
+### consecuente
+
+Segunda parte de un enunciado condicional, que se afirma para el caso de cumplirse el antecedente.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### Consejo Constitucional
+
+Órgano de elección popular encargado de debatir y aprobar, a partir del anteproyecto, el texto sometido a plebiscito.
+
+- **No confundir con:** No confundir con consejos constitucionales de otros países, que controlan la constitucionalidad.
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
 ### Consejo de Derechos Humanos
 
 Órgano intergubernamental de las Naciones Unidas que examina situaciones de derechos humanos, dirige el examen periódico universal, y designa o supervisa los procedimientos especiales y las comisiones de investigación.
@@ -3928,6 +4874,13 @@ Efecto que la norma atribuye a la realización de su supuesto de hecho: nacimien
 Cuerpo que asistía al monarca en materias legislativas, administrativas y judiciales relativas a las Indias.
 
 - **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
+### consejo de la sociedad civil
+
+Órgano consultivo integrado por representantes de organizaciones sin fines de lucro, que emite opinión sobre materias del respectivo órgano sin decidir por él.
+
+- **No confundir con:** El concejo municipal u otros órganos resolutivos.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md), [16](../curriculum/modulos/modulo-16.md)
 
 ### Consejo de Seguridad
 
@@ -4019,6 +4972,12 @@ Depósito judicial de la suma o cosa debida, hecha por el deudor cuando el acree
 
 - **Se estudia en:** [19](../curriculum/modulos/modulo-19.md)
 
+### consilium
+
+Dictamen jurídico medieval emitido por un doctor sobre un caso concreto, a solicitud de partes o jueces.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
 ### constatación de lesiones
 
 Evaluación médica que describe lesiones, su origen probable y su data, útil como antecedente en investigaciones penales.
@@ -4035,6 +4994,26 @@ Norma suprema del ordenamiento jurídico que organiza los poderes del Estado, es
 
 Constitución chilena que estructuró la república durante gran parte del siglo XIX, con predominio presidencial y sucesivas reformas.
 
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
+### Constitución en sentido formal
+
+Cuerpo normativo identificado como Constitución por su forma de establecimiento y reforma, distinto del de la legislación ordinaria.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
+### Constitución en sentido material
+
+Conjunto de normas y prácticas que organizan el poder y reconocen derechos fundamentales, con independencia de su forma.
+
+- **No confundir con:** No confundir con la Constitución en sentido formal.
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
+### constitución imperial
+
+Disposición emanada del emperador, como edictos, decretos, rescriptos o mandatos, con fuerza normativa.
+
+- **No confundir con:** Con la Constitución de un Estado.
 - **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
 
 ### Constitución material y formal
@@ -4104,17 +5083,37 @@ Introducción de material o alteración externa en un indicio durante su recolec
 
 - **Se estudia en:** [81](../curriculum/modulos/modulo-81.md)
 
+### contaminación de materiales
+
+Propagación de un dato erróneo desde una fuente de estudio hacia los materiales derivados de ella.
+
+- **No confundir con:** No confundir con la contaminación ambiental ni con la de la escena del delito.
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md), [07](../curriculum/modulos/modulo-07.md), [10](../curriculum/modulos/modulo-10.md)
+
 ### contaminación del testimonio
 
 Alteración del relato de un testigo por información posterior al hecho, preguntas sugestivas, conversaciones con otros testigos o exposición a la prensa.
 
 - **Se estudia en:** [81](../curriculum/modulos/modulo-81.md)
 
+### contaminación temporal
+
+Error que consiste en aplicar un texto anterior, posterior o aún no vigente a hechos regidos por otra versión de la norma.
+
+- **No confundir con:** Efecto retroactivo dispuesto por una norma.
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
+
 ### contaminador pagador
 
 Principio que internaliza las externalidades ambientales, haciendo recaer sobre quien genera la contaminación los costos de prevención, control y reparación, en lugar de la sociedad o el Estado.
 
 - **Se estudia en:** [57](../curriculum/modulos/modulo-57.md)
+
+### contaminante
+
+Sustancia, elemento, energía o combinación de ellos cuya presencia en ciertas concentraciones puede constituir un riesgo ambiental o sanitario.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### contencioso administrativo
 
@@ -4134,6 +5133,18 @@ Escrito en que el demandado responde a la demanda, aceptándola, negándola o in
 
 - **Se estudia en:** [26](../curriculum/modulos/modulo-26.md)
 
+### contexto de la ley
+
+Conjunto de disposiciones, títulos y estructura del cuerpo legal que ilustra el sentido de cada parte.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### contexto de una norma extranjera
+
+Entorno jurídico y social que condiciona el funcionamiento de una institución y que debe considerarse al compararla.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### contienda de competencia
 
 Conflicto entre autoridades políticas o administrativas y tribunales superiores de justicia sobre quién es competente, cuya solución se atribuye a un órgano distinto según el caso.
@@ -4152,12 +5163,24 @@ Introducción o extracción ilícita de mercancías eludiendo el control aduaner
 
 - **Se estudia en:** [41](../curriculum/modulos/modulo-41.md)
 
+### contraejemplo
+
+Caso que satisface las premisas o condiciones de una generalización y contradice su conclusión.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md), [14](../curriculum/modulos/modulo-14.md), [15](../curriculum/modulos/modulo-15.md)
+
 ### contraexamen
 
 Interrogatorio realizado por la contraparte de quien presentó al testigo, para cuestionar su credibilidad o precisar su relato. En los procedimientos orales, como el penal, suele admitirse formular preguntas sugestivas. Se desarrolla tras el examen directo y está sujeto a objeciones.
 
 - **No confundir con:** Es distinto del examen directo, que hace quien presentó al testigo.
 - **Se estudia en:** [74](../curriculum/modulos/modulo-74.md)
+
+### Contralor General de la República
+
+Jefatura superior de la Contraloría General de la República, encargada de dirigir el control de legalidad de los actos y la fiscalización de los recursos públicos.
+
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
 
 ### Contraloría General de la República
 
@@ -4183,11 +5206,31 @@ Pericia encargada para controlar método, datos o conclusiones de otra, pudiendo
 
 - **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [37](../curriculum/modulos/modulo-37.md), [75](../curriculum/modulos/modulo-75.md)
 
+### contraprueba de una conclusión
+
+Búsqueda deliberada de evidencia o argumentos contrarios a una tesis antes de sostenerla.
+
+- **No confundir con:** No confundir con la contraprueba rendida en un juicio.
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
+
+### contrarius actus
+
+Principio según el cual dejar sin efecto o modificar un acto requiere, en general, competencia y formalidades equivalentes a las de su dictación, salvo regla distinta.
+
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
+
 ### contratación electrónica
 
 Contratación realizada por medios electrónicos, regida por reglas generales y por normas especiales de consumo y firma electrónica.
 
 - **Se estudia en:** [20](../curriculum/modulos/modulo-20.md), [89](../curriculum/modulos/modulo-89.md)
+
+### contratación pública
+
+Conjunto de procedimientos y contratos por los cuales los órganos públicos adquieren bienes, servicios u obras, bajo principios de legalidad, probidad, transparencia y competencia.
+
+- **No confundir con:** Compra entre particulares; además no toda contratación estatal sigue el mismo régimen.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
 
 ### contratante de seguro
 
@@ -4445,6 +5488,12 @@ Contrato que requiere la entrega de la cosa para perfeccionarse.
 
 - **Se estudia en:** [20](../curriculum/modulos/modulo-20.md)
 
+### contrato social
+
+Teoría que fundamenta la obligación política en un pacto, efectivo o hipotético, entre los miembros de la comunidad.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
 ### contrato solemne
 
 Contrato cuya validez exige el cumplimiento de formalidades que la ley establece.
@@ -4519,6 +5568,20 @@ Facultad policial de requerir la identificación de una persona en supuestos leg
 
 - **Se estudia en:** [36](../curriculum/modulos/modulo-36.md)
 
+### control de legalidad
+
+Examen de la conformidad de un acto o actuación con la Constitución, las leyes y demás normas, excluida la valoración de mérito u oportunidad.
+
+- **No confundir con:** Control de mérito.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
+
+### control de mérito
+
+Examen de la conveniencia u oportunidad de una decisión, que por regla general queda fuera o muy restringido en el control jurídico.
+
+- **No confundir con:** Control de legalidad.
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
+
 ### control de orden público
 
 Actividades de policía para el resguardo de la tranquilidad pública, con límites en derechos fundamentales.
@@ -4530,6 +5593,12 @@ Actividades de policía para el resguardo de la tranquilidad pública, con lími
 Procedimiento que identifica versiones, autores, fechas y modificaciones para evitar usar o firmar un texto superado.
 
 - **Se estudia en:** [73](../curriculum/modulos/modulo-73.md)
+
+### control de vigencia
+
+Verificación de la vigencia, modificaciones y ámbito temporal de una norma antes de aplicarla o citarla.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md), [08](../curriculum/modulos/modulo-08.md), [15](../curriculum/modulos/modulo-15.md)
 
 ### control difuso
 
@@ -4543,6 +5612,27 @@ Proceso diseñado y ejecutado por la administración para dar seguridad razonabl
 
 - **Se estudia en:** [53](../curriculum/modulos/modulo-53.md)
 
+### control judicial de actos administrativos
+
+Examen que ejerce un tribunal, a solicitud de parte, sobre la conformidad a derecho de la actuación administrativa, mediante las acciones y reclamaciones previstas.
+
+- **No confundir con:** Volver a fiscalizar o sustituir la decisión técnica del órgano.
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
+
+### control obligatorio
+
+Control de constitucionalidad que la Constitución impone respecto de determinadas normas, de modo que deben remitirse al órgano competente sin necesidad de requerimiento de parte.
+
+- **No confundir con:** Control facultativo: solo opera si alguien legitimado lo solicita.
+- **Se estudia en:** [11](../curriculum/modulos/modulo-11.md)
+
+### control posterior
+
+Modalidad de control de constitucionalidad que recae sobre normas ya vigentes, habitualmente con ocasión de su aplicación o por impugnación de quien está facultado para ello.
+
+- **No confundir con:** Control previo: opera antes de que la norma rija.
+- **Se estudia en:** [11](../curriculum/modulos/modulo-11.md)
+
 ### control preventivo obligatorio
 
 Control de constitucionalidad previo a la promulgación al que están sometidas obligatoriamente ciertas materias, como las leyes orgánicas constitucionales, antes de su entrada en vigor.
@@ -4554,6 +5644,20 @@ Control de constitucionalidad previo a la promulgación al que están sometidas 
 Clasificación temporal del control de constitucionalidad: el preventivo opera durante la tramitación de la norma y el represivo sobre normas ya vigentes.
 
 - **Se estudia en:** [11](../curriculum/modulos/modulo-11.md)
+
+### control previo
+
+Modalidad de control de constitucionalidad que se ejerce sobre un proyecto o norma antes de su promulgación o entrada en vigencia, para impedir que rija lo contrario a la Constitución.
+
+- **No confundir con:** Control posterior: se ejerce sobre normas que ya rigen.
+- **Se estudia en:** [11](../curriculum/modulos/modulo-11.md)
+
+### control represivo
+
+Control de constitucionalidad que se ejerce sobre normas ya vigentes, con ocasión de su aplicación o en abstracto.
+
+- **No confundir con:** Con el control preventivo, anterior a la vigencia.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
 
 ### control social
 
@@ -4611,6 +5715,12 @@ Pacto aprobado por el juez de garantía en la preparación del juicio, que tiene
 
 - **No confundir con:** No es un reconocimiento de culpabilidad.
 - **Se estudia en:** [33](../curriculum/modulos/modulo-33.md), [34](../curriculum/modulos/modulo-34.md)
+
+### convencional constituyente
+
+Miembro electo de un órgano constituyente encargado de elaborar una propuesta de texto constitucional.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
 
 ### Convenio 169 de la OIT
 
@@ -4708,6 +5818,12 @@ Entidad asociativa que busca el beneficio común de sus socios, con gestión dem
 
 - **Se estudia en:** [47](../curriculum/modulos/modulo-47.md)
 
+### coordinar un texto legal
+
+Adecuación formal de remisiones, denominaciones y numeración dentro de un cuerpo normativo, sin alterar su sentido.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
+
 ### copia bit a bit
 
 Duplicación sector por sector que conserva espacio no asignado y remanentes de archivos.
@@ -4769,6 +5885,19 @@ Intermediario autorizado para ejecutar órdenes de compra y venta de valores en 
 Profesional independiente que asesora y ofrece cobertura a los interesados en contratar un seguro. Es supervisado por la autoridad conforme a la ley.
 
 - **Se estudia en:** [55](../curriculum/modulos/modulo-55.md)
+
+### correlación
+
+Asociación estadística entre variables, que por sí sola no demuestra una relación causal.
+
+- **No confundir con:** Con la causalidad.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
+### correlación de artículos
+
+Instrumento que relaciona los preceptos de un texto anterior con los que les corresponden en el texto refundido o nuevo.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
 
 ### correlación y causalidad
 
@@ -4880,6 +6009,12 @@ Conjunto de gastos, honorarios, tiempo y riesgos asociados a obtener el cumplimi
 
 - **Se estudia en:** [83](../curriculum/modulos/modulo-83.md)
 
+### costo directo de reproducción
+
+Gasto estrictamente necesario para reproducir y entregar lo solicitado, único cobro admisible cuando rige el principio de gratuidad.
+
+- **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
+
 ### costo total del crédito
 
 Indicador que informa al consumidor el costo completo de un crédito, incluyendo intereses, comisiones y gastos, para facilitar la comparación entre ofertas, según la normativa de consumo y bancaria.
@@ -4910,6 +6045,13 @@ Fuente del Derecho consistente en una práctica general y uniforme, repetida en 
 
 - **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
 
+### cotejo con la fuente
+
+Verificación que contrasta un producto propio con el texto del que proviene para detectar omisiones y errores.
+
+- **No confundir con:** No confundir con el cotejo dactilar o genético.
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
 ### cotejo dactilar
 
 Examen comparativo entre una huella indubitada y una dubitada para determinar si provienen de la misma persona, a cargo de un perito.
@@ -4927,6 +6069,12 @@ Análisis que compara perfiles genéticos para establecer coincidencia o exclusi
 Aporte obligatorio que se destina al financiamiento del seguro de salud elegido por el afiliado, conforme a la ley previsional de salud.
 
 - **Se estudia en:** [60](../curriculum/modulos/modulo-60.md)
+
+### cotización obligatoria
+
+Pago obligatorio calculado sobre la remuneración o renta, destinado a un sistema de seguridad social o salud.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### cotización previsional
 
@@ -4975,6 +6123,12 @@ Crédito favorecido por la ley con prioridad de pago. Los privilegios los fija l
 Crédito común, que se paga con lo que quede tras los preferentes.
 
 - **Se estudia en:** [50](../curriculum/modulos/modulo-50.md)
+
+### creencia
+
+Convicción profunda sobre lo religioso, moral o filosófico, protegida por la libertad de conciencia.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### crestas papilares
 
@@ -5055,6 +6209,24 @@ Criterio de solución de antinomias por el cual la norma posterior deroga o desp
 
 - **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
 
+### criterio de clasificación
+
+Propiedad o aspecto elegido para distribuir los elementos de un conjunto en categorías, que debe aplicarse de manera uniforme.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
+### criterio de comparación
+
+Parámetro uniforme aplicado a cada objeto de una comparación para que sus resultados sean contrastables.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
+### criterio de competencia
+
+Criterio que resuelve un conflicto según cuál fuente u órgano está habilitado para regular la materia.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
 ### criterio de especialidad
 
 Criterio de solución de antinomias por el cual la norma especial prevalece sobre la general en el ámbito que regula.
@@ -5073,6 +6245,25 @@ Criterio de eficiencia potencial: un cambio es eficiente si los beneficiados pod
 
 - **No confundir con:** Se distingue del óptimo de Pareto, que no admite perjudicados.
 - **Se estudia en:** [91](../curriculum/modulos/modulo-91.md)
+
+### criterio de logro
+
+Descripción verificable del desempeño esperado, usada para evaluar un aprendizaje.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
+### criterio jerárquico
+
+Criterio de solución de antinomias que da preferencia a la norma superior sobre la inferior.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### criterio temporal
+
+Criterio de solución de antinomias que prefiere la norma posterior entre normas comparables.
+
+- **No confundir con:** Con el criterio jerárquico.
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
 
 ### criterios de aceptación
 
@@ -5176,6 +6367,12 @@ Informe que el Presidente presenta al Congreso reunido en pleno sobre la situaci
 
 - **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
 
+### cuentadante
+
+Funcionario o persona que administra, recauda, invierte o custodia recursos públicos y responde de ellos mediante la rendición de cuentas.
+
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
+
 ### cuentas en participación
 
 Contrato en que el gestor actúa en su nombre y el partícipe aporta y comparte beneficios, sin personalidad jurídica propia.
@@ -5188,11 +6385,31 @@ Corporación de derecho privado que cumple funciones de servicio público de com
 
 - **Se estudia en:** [94](../curriculum/modulos/modulo-94.md)
 
+### cuestión de constitucionalidad
+
+Planteamiento preciso que identifica la norma impugnada, la disposición constitucional que se estima infringida y la forma en que se produciría la contradicción, y que delimita lo que el tribunal debe resolver.
+
+- **No confundir con:** Cuestión de legalidad: discute la conformidad con la ley, no con la Constitución.
+- **Se estudia en:** [11](../curriculum/modulos/modulo-11.md)
+
 ### cuestión jurídica
 
 Problema normativo concreto que el tribunal o el analista debe resolver a partir de los hechos relevantes y de las alegaciones planteadas.
 
 - **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
+### cuestión por resolver
+
+Punto de hecho o de derecho controvertido o incierto que un análisis debe identificar y decidir por separado.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
+### cuestión previa
+
+Planteamiento de que una acusación o petición no cumple los requisitos para ser tramitada, que se decide antes de examinar su mérito; es propio, entre otros, de la acusación constitucional.
+
+- **No confundir con:** Defensa de fondo: discute si los hechos ocurrieron o constituyen infracción.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
 
 ### cuidado alternativo
 
@@ -5260,11 +6477,23 @@ Tercer elemento del concepto de delito: juicio de reproche al autor de un hecho 
 
 - **Se estudia en:** [30](../curriculum/modulos/modulo-30.md)
 
+### culto
+
+Conjunto de ritos y prácticas con que se expresa una fe, individual o colectivamente, en público o en privado.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### cultura jurídica
 
 Conjunto de valores, creencias y prácticas sobre el Derecho en una sociedad, interna cuando es de operadores y externa cuando es de la población.
 
 - **Se estudia en:** [92](../curriculum/modulos/modulo-92.md)
+
+### cumplimiento de la decisión
+
+Realización efectiva de lo ordenado por una sentencia o acuerdo, parte integrante de la tutela judicial.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md), [11](../curriculum/modulos/modulo-11.md)
 
 ### cumplimiento de la sentencia
 
@@ -5321,6 +6550,12 @@ Guarda que se otorga a quienes, siendo mayores de edad o menores emancipados, no
 
 - **Se estudia en:** [23](../curriculum/modulos/modulo-23.md)
 
+### cursiva
+
+Variante tipográfica que se emplea convencionalmente para títulos de obras, voces extranjeras o énfasis.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### curva del olvido
 
 Representación del decaimiento de la retención tras el aprendizaje, que justifica distribuir repasos en vez de concentrarlos.
@@ -5360,6 +6595,13 @@ Representación de hechos o información en forma procesable por un sistema info
 
 - **Se estudia en:** [42](../curriculum/modulos/modulo-42.md)
 
+### dato sensible
+
+Dato personal referido a características físicas o morales o a hechos de la vida privada o intimidad, cuyo tratamiento está sujeto a exigencias más estrictas.
+
+- **No confundir con:** Dato personal en general.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md), [16](../curriculum/modulos/modulo-16.md)
+
 ### datos abiertos
 
 Datos publicados en formatos accesibles y reutilizables, sin restricciones, para fomentar la participación y la innovación.
@@ -5378,6 +6620,13 @@ Datos relativos a origen, destino, fecha, duración y ruta de una comunicación.
 Datos de causas y resoluciones puestos a disposición pública con fines de transparencia y estudio, con resguardo de datos personales.
 
 - **Se estudia en:** [93](../curriculum/modulos/modulo-93.md)
+
+### datos (modelo de Toulmin)
+
+Información que se ofrece como base de la pretensión en el modelo de Toulmin.
+
+- **No confundir con:** Con los datos informáticos o personales.
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
 
 ### datos personales
 
@@ -5489,11 +6738,24 @@ Deber del administrador de actuar en interés social, evitando conflictos de int
 
 - **Se estudia en:** [47](../curriculum/modulos/modulo-47.md)
 
+### deber de obedecer el Derecho
+
+Problema de filosofía jurídica sobre si existe una razón general para cumplir las normas por el solo hecho de ser Derecho.
+
+- **No confundir con:** Con la obediencia debida.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
 ### deber de protección del empleador
 
 Obligación del empleador de adoptar todas las medidas necesarias para proteger eficazmente a los trabajadores.
 
 - **Se estudia en:** [44](../curriculum/modulos/modulo-44.md), [46](../curriculum/modulos/modulo-46.md)
+
+### deber de protección del Estado
+
+Deber estatal de adoptar medidas razonables para prevenir afectaciones de derechos, incluso causadas por particulares.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### deber de reserva
 
@@ -5512,6 +6774,13 @@ Obligación de los cónyuges de proveer a las necesidades del otro según sus fa
 Deber del abogado de no inducir a error al tribunal ni presentar hechos o documentos que sabe falsos.
 
 - **Se estudia en:** [77](../curriculum/modulos/modulo-77.md)
+
+### deber jurídico
+
+Conducta que una norma exige a un sujeto y cuyo incumplimiento puede acarrear una consecuencia jurídica.
+
+- **No confundir con:** Con la carga, cuyo incumplimiento solo hace perder una ventaja propia.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
 
 ### debida diligencia
 
@@ -5555,6 +6824,13 @@ Monto del impuesto al valor agregado que el vendedor o prestador recarga en sus 
 
 - **No confundir con:** Se compensa con el crédito fiscal.
 - **Se estudia en:** [51](../curriculum/modulos/modulo-51.md)
+
+### decaimiento del acto administrativo
+
+Extinción de la eficacia de un acto por desaparición sobreviniente de sus presupuestos de hecho o de derecho, categoría de origen doctrinal y jurisprudencial.
+
+- **No confundir con:** Decaimiento del procedimiento, invalidación o revocación.
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
 
 ### decaimiento del procedimiento
 
@@ -5600,11 +6876,24 @@ Transparencia sobre la herramienta empleada y verificación humana de sus result
 
 - **Se estudia en:** [80](../curriculum/modulos/modulo-80.md), [83](../curriculum/modulos/modulo-83.md)
 
+### declaración de uso de inteligencia artificial
+
+Constancia del empleo de herramientas de inteligencia artificial en un trabajo, de su alcance y de la verificación realizada.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
 ### declaración del riesgo
 
 Deber del contratante de informar con exactitud las circunstancias que permiten al asegurador apreciar el riesgo. La inexactitud puede acarrear consecuencias sobre la cobertura.
 
 - **Se estudia en:** [55](../curriculum/modulos/modulo-55.md)
+
+### declaración jurada
+
+Manifestación escrita en que una persona asevera la verdad de determinados hechos bajo juramento o promesa, con consecuencias si es falsa.
+
+- **No confundir con:** Declaración notarial: el notario autoriza la firma, no certifica que lo dicho sea cierto.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
 
 ### Declaración Universal de Derechos Humanos
 
@@ -5625,6 +6914,12 @@ Consecuencia accesoria de la condena por la cual el Estado se apropia de instrum
 - **No confundir con:** No es lo mismo que el embargo, que es una medida para asegurar el pago de una deuda.
 - **Se estudia en:** [31](../curriculum/modulos/modulo-31.md), [40](../curriculum/modulos/modulo-40.md)
 
+### decretal
+
+Carta o decisión pontificia que resuelve una cuestión y adquiere valor normativo, recogida en colecciones.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
 ### decreto
 
 Acto administrativo escrito dictado por el Presidente de la República o por un ministro por orden de este, que puede contener normas generales o decisiones particulares. Se distingue de la ley por su origen y su jerarquía inferior.
@@ -5632,11 +6927,25 @@ Acto administrativo escrito dictado por el Presidente de la República o por un 
 - **No confundir con:** No es sinónimo de ley, aunque se publique también en el Diario Oficial.
 - **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
 
+### decreto alcaldicio
+
+Acto mediante el cual el alcalde resuelve casos particulares u otros asuntos de su competencia, con la forma y motivación que corresponda.
+
+- **No confundir con:** Ordenanza, que es una norma general aprobada con el concejo.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
+
 ### decreto con fuerza de ley
 
 Norma dictada por el Presidente de la República en virtud de una delegación del Congreso sobre materias de ley, con los límites de materia y plazo que fije la ley delegatoria.
 
 - **Se estudia en:** [12](../curriculum/modulos/modulo-12.md), [13](../curriculum/modulos/modulo-13.md)
+
+### decreto ley
+
+Norma de rango legal dictada por el poder gubernativo sin delegación del Congreso, propia de períodos de quiebre constitucional.
+
+- **No confundir con:** Con el decreto con fuerza de ley, que nace de una delegación legislativa.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
 
 ### decreto supremo
 
@@ -5644,6 +6953,13 @@ Acto administrativo dictado por el Presidente de la República, en ejercicio de 
 
 - **No confundir con:** Se confunde con la ley: el decreto es de rango inferior y debe respetarla.
 - **Se estudia en:** [12](../curriculum/modulos/modulo-12.md), [13](../curriculum/modulos/modulo-13.md)
+
+### deducción
+
+Razonamiento en que, si las premisas son verdaderas, la conclusión no puede ser falsa.
+
+- **No confundir con:** Con la verdad de las premisas, que la deducción no garantiza.
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
 
 ### deducible
 
@@ -5656,6 +6972,25 @@ Monto o porcentaje de la pérdida que queda de cargo del asegurado conforme a la
 Contenido sintético generado con IA que imita a personas, y plantea riesgos probatorios y de fraude.
 
 - **Se estudia en:** [80](../curriculum/modulos/modulo-80.md)
+
+### defectos de forma subsanables
+
+Infracciones a requisitos de una presentación o actuación que admiten reparación sin afectar el fondo.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
+### defensa jurídica
+
+Derecho a ser asesorado y representado por un letrado para hacer valer los propios intereses.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
+### defensa oral
+
+Exposición verbal en que el autor justifica su producto y contesta objeciones ante quien evalúa.
+
+- **No confundir con:** No confundir con la defensa de un imputado o demandado.
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md), [07](../curriculum/modulos/modulo-07.md), [10](../curriculum/modulos/modulo-10.md), [12](../curriculum/modulos/modulo-12.md)
 
 ### defensa oral del proyecto
 
@@ -5682,9 +7017,53 @@ Servicio público destinado a proporcionar defensa penal a imputados o acusados 
 
 - **Se estudia en:** [35](../curriculum/modulos/modulo-35.md)
 
+### deferencia técnica
+
+Criterio según el cual el tribunal evita reemplazar las apreciaciones técnicas razonables del órgano especializado, sin renunciar a controlar legalidad y fundamentos; su intensidad se discute.
+
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
+
+### déficit presupuestario
+
+Situación en que los gastos superan los ingresos previstos o efectivos de un presupuesto, o faltan recursos para cumplir las obligaciones.
+
+- **No confundir con:** Deuda, que es lo que se debe acumulado.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
+
+### definición circular
+
+Defecto de la definición en que el término definido, o uno que depende de él, reaparece en la explicación.
+
+- **No confundir con:** No confundir con la petición de principio, que afecta a un argumento.
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
+### definición estipulativa
+
+Definición que asigna o precisa el sentido de un término para un contexto determinado, pudiendo apartarse del uso común.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
 ### definición legal
 
 Definición que fija el legislador para un término, obligatoria en la aplicación de esa norma. Prevalece sobre el significado común.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
+### definición lexicográfica
+
+Definición descriptiva que informa los significados que una expresión tiene en el uso de una comunidad, sin prescribirlos.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
+### definición por género y diferencia
+
+Técnica de definición que ubica lo definido en un género próximo y añade la diferencia específica que lo separa de las demás especies.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
+### definición trampa
+
+Definición estipulativa que altera de modo sorpresivo el significado usual de un término y modifica así el alcance de las obligaciones.
 
 - **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
@@ -5693,6 +7072,18 @@ Definición que fija el legislador para un término, obligatoria en la aplicaci�
 Sección que fija el significado de términos clave usados en el contrato para uniformar su interpretación y reducir disputas. Debe usarse de forma consistente en todo el texto.
 
 - **Se estudia en:** [73](../curriculum/modulos/modulo-73.md)
+
+### definir
+
+Operación por la que se delimita el significado de un término, distinta de demostrar que aquello que nombra existe.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
+### deformación mnemotécnica
+
+Distorsión del contenido causada por simplificar o forzar la información para ajustarla a un recurso de memoria.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
 
 ### delación compensada
 
@@ -5712,11 +7103,23 @@ Traspaso de competencias dentro de una organización que puede trasladar deberes
 
 - **Se estudia en:** [41](../curriculum/modulos/modulo-41.md)
 
+### delegación presidencial
+
+Órgano que ejerce en una región o provincia funciones de gobierno interior como representante del Presidente de la República.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
 ### delegado presidencial
 
 Autoridad designada por el Presidente de la República para ejercer el gobierno interior en una región o provincia, distinta del gobernador regional electo.
 
 - **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
+
+### delimitación
+
+Definición del alcance de una investigación que precisa qué incluye y qué queda fuera.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
 
 ### delito
 
@@ -5858,6 +7261,12 @@ Exigencia de que los partidos se organicen y decidan según procedimientos democ
 
 - **Se estudia en:** [84](../curriculum/modulos/modulo-84.md)
 
+### democracia protegida
+
+Concepto con que se describe un diseño constitucional que restringe el pluralismo y la regla de mayoría mediante contrapesos especiales.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
 ### denegación de embarque
 
 Negativa de abordo que puede generar derechos de compensación al pasajero conforme a la normativa.
@@ -5984,6 +7393,12 @@ Derecho de la personalidad que protege la esfera privada y familiar frente a int
 
 - **Se estudia en:** [17](../curriculum/modulos/modulo-17.md), [45](../curriculum/modulos/modulo-45.md)
 
+### derecho a la protección de la salud
+
+Derecho constitucional que asegura el acceso libre e igualitario a acciones de salud y la libertad de elegir sistema.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### derecho a la salud
 
 Derecho que comprende el libre e igualitario acceso a acciones de promoción, protección y recuperación de la salud, con el Estado como garante del acceso a prestaciones y del control de su ejercicio.
@@ -6057,6 +7472,12 @@ Ordenamiento jurídico de la Iglesia Católica. Influyó históricamente en mate
 
 - **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
 
+### derecho castellano
+
+Ordenamiento de la Corona de Castilla, con textos como las Siete Partidas, que rigió supletoriamente en América.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
 ### derecho comparado
 
 Disciplina y método que confronta ordenamientos jurídicos para identificar semejanzas y diferencias, clasificarlos y explicar su evolución, y para fundamentar interpretaciones o reformas.
@@ -6080,6 +7501,13 @@ Conjunto de normas de origen consuetudinario aplicadas por los pueblos, reconoci
 Familia o conjunto de ordenamientos fundados principalmente en costumbres comunitarias transmitidas y aplicadas por autoridades tradicionales, con distinto grado de convivencia con el derecho estatal.
 
 - **Se estudia en:** [72](../curriculum/modulos/modulo-72.md)
+
+### derecho continental
+
+Familia de ordenamientos de raíz romanista en que la ley escrita y la codificación son la fuente principal y la doctrina cumple un papel sistematizador.
+
+- **No confundir con:** No significa que la jurisprudencia carezca de influencia.
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
 ### derecho de acceso a la información pública
 
@@ -6150,6 +7578,13 @@ Conjunto de normas que regulan la conducción de hostilidades y protegen a quien
 
 - **Se estudia en:** [89](../curriculum/modulos/modulo-89.md)
 
+### derecho de oposición al tratamiento
+
+Facultad del titular de datos para requerir que no se realice o que cese un tratamiento determinado en las situaciones que la ley prevé.
+
+- **No confundir con:** Revocar el consentimiento, y la supresión.
+- **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
+
 ### derecho de petición
 
 Facultad de dirigirse a la autoridad para presentar solicitudes sobre asuntos de interés público o privado, sin otra limitación que proceder en términos respetuosos y convenientes.
@@ -6179,6 +7614,13 @@ Derecho de quien es afectado por informaciones inexactas o agraviantes a que el 
 Ficción legal por la cual una persona ocupa el lugar y grado de su padre o madre que no puede o no quiere suceder, para recibir lo que habría recibido.
 
 - **Se estudia en:** [25](../curriculum/modulos/modulo-25.md)
+
+### derecho de resistencia
+
+Doctrina sobre la facultad de oponerse a una autoridad o norma tiránica o ilegítima, con distintos límites según cada autor.
+
+- **No confundir con:** Con la desobediencia civil, pacífica y pública.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
 
 ### derecho de retracto
 
@@ -6253,6 +7695,20 @@ Conjunto de derechos personales, perpetuos y no renunciables, como paternidad, i
 
 - **Se estudia en:** [62](../curriculum/modulos/modulo-62.md)
 
+### Derecho natural
+
+Conjunto de principios que, según el iusnaturalismo, rigen la conducta por razón o naturaleza y sirven de criterio al derecho positivo.
+
+- **No confundir con:** Con las leyes de la naturaleza física.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
+### Derecho objetivo
+
+Conjunto de normas jurídicas que integran un ordenamiento o una parte de él, con independencia de quién pueda invocarlas en un caso.
+
+- **No confundir con:** Con derecho subjetivo, que es la facultad de una persona determinada.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
 ### derecho patrimonial del autor
 
 Facultades de contenido económico del autor para utilizar, reproducir, comunicar y distribuir su obra, y autorizar o prohibir su uso por terceros, que son transferibles y de duración limitada.
@@ -6271,11 +7727,30 @@ Derecho que sólo puede reclamarse de ciertas personas que, por un hecho suyo o 
 
 - **Se estudia en:** [17](../curriculum/modulos/modulo-17.md), [22](../curriculum/modulos/modulo-22.md)
 
+### Derecho positivo
+
+Conjunto de normas creadas y reconocidas por hechos sociales o actos de autoridad en una comunidad determinada.
+
+- **No confundir con:** Positivo no significa bueno ni favorable.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
+### derecho prestacional
+
+Derecho cuyo cumplimiento requiere una actividad positiva de provisión de bienes o servicios.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### derecho privado
 
 Conjunto de normas que regulan las relaciones entre particulares, o del Estado cuando actúa sin potestad pública, bajo el principio de autonomía de la voluntad. Comprende el derecho civil y el derecho comercial, entre otras ramas.
 
 - **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
+### derecho propio
+
+Ordenamiento particular de una comunidad, opuesto históricamente al derecho común y preferido a este en su ámbito.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
 
 ### derecho público
 
@@ -6320,6 +7795,12 @@ Facultad o poder atribuido por el ordenamiento a un sujeto para exigir de otro u
 Conjunto de normas que establecen derechos, obligaciones, delitos y sus consecuencias, y definen el contenido de las relaciones jurídicas. Se distingue del derecho adjetivo, que regula los procedimientos para hacerlos valer.
 
 - **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
+### Derecho vivo
+
+Expresión de Ehrlich para las normas efectivamente observadas en la vida social, más allá de las escritas.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
 
 ### derechos adquiridos
 
@@ -6420,6 +7901,12 @@ Derechos a decidir de forma libre sobre la propia sexualidad y a no sufrir viole
 
 - **Se estudia en:** [86](../curriculum/modulos/modulo-86.md)
 
+### derechos sociales
+
+Derechos que exigen del Estado acciones, prestaciones o regulación para asegurar condiciones de vida digna.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
 ### derivación del caso
 
 Remisión fundada de un consultante a otro servicio o profesional cuando el asunto excede la competencia, el alcance o las posibilidades de la clínica.
@@ -6439,11 +7926,36 @@ Pérdida de vigencia de una norma por declaración explícita de otra posterior 
 - **No confundir con:** No es lo mismo que la derogación tácita.
 - **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
 
+### derogación orgánica
+
+Pérdida de vigencia que se entiende producida cuando una ley posterior regula íntegramente la materia de la anterior.
+
+- **No confundir con:** Categoría doctrinal con límites.
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### derogación parcial
+
+Pérdida de vigencia de una parte de un cuerpo normativo, que subsiste en lo restante.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md)
+
 ### derogación tácita
 
 Pérdida de vigencia de una norma por la dictación de otra posterior de contenido incompatible, sin declaración expresa.
 
 - **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
+
+### derogación total y parcial
+
+Clasificación de la derogación según su extensión: comprende el cuerpo completo o únicamente algunas de sus disposiciones o reglas.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
+
+### desactualización
+
+Defecto de un material que no recoge cambios normativos o el agotamiento de disposiciones temporales.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
 
 ### desafuero
 
@@ -6487,6 +7999,19 @@ Técnica de organización mediante la cual se transfieren competencias a entes c
 
 - **No confundir con:** Se confunde con desconcentración, que reparte funciones dentro de un mismo órgano sin crear persona jurídica nueva.
 - **Se estudia en:** [09](../curriculum/modulos/modulo-09.md), [13](../curriculum/modulos/modulo-13.md)
+
+### desconcentración
+
+Radicación legal de competencias en un órgano inferior de una misma persona jurídica, sin crear un ente distinto.
+
+- **No confundir con:** No confundir con la descentralización, que traspasa a una persona jurídica distinta.
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md), [13](../curriculum/modulos/modulo-13.md)
+
+### descriptor de desempeño
+
+Enunciado de una rúbrica que especifica las características observables de un nivel de desempeño.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md), [06](../curriculum/modulos/modulo-06.md), [07](../curriculum/modulos/modulo-07.md)
 
 ### descuento legal
 
@@ -6560,11 +8085,38 @@ Persona que abandona su residencia por efectos de desastres o deterioro ambienta
 
 - **Se estudia en:** [94](../curriculum/modulos/modulo-94.md)
 
+### destinación de bienes
+
+Acto por el que se entrega un bien fiscal a un órgano del Estado para que lo emplee en sus fines, sin transferir el dominio.
+
+- **No confundir con:** Enajenación, concesión o arrendamiento.
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
+
+### destinatario
+
+Receptor previsto de un documento, cuyas necesidades y conocimientos previos determinan el contenido, el orden y el nivel de explicación.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
 ### destino de los bienes
 
 Regla que determina a quién pasan los bienes al disolverse la entidad, normalmente a entidades sin fines de lucro, conforme a estatutos y ley.
 
 - **Se estudia en:** [88](../curriculum/modulos/modulo-88.md)
+
+### desuso
+
+Falta prolongada de aplicación u observancia de una norma, que por regla general no la deroga.
+
+- **No confundir con:** Con la derogación.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
+### desviación de fin
+
+Vicio del acto administrativo dictado en ejercicio de una potestad con una finalidad ajena a la prevista por el ordenamiento, aunque formalmente sea de competencia del órgano.
+
+- **No confundir con:** Incompetencia: el órgano no tenía la atribución.
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
 
 ### desviación estándar
 
@@ -6584,6 +8136,12 @@ Operación judicial que fija la clase y cantidad de pena aplicable, considerando
 
 - **Se estudia en:** [31](../curriculum/modulos/modulo-31.md)
 
+### deuda de repaso
+
+Conjunto de prácticas, tarjetas o cotejos pendientes respecto del calendario de estudio planificado.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
 ### deudor
 
 Sujeto pasivo de la obligación, obligado a cumplir la prestación a favor del acreedor.
@@ -6595,6 +8153,12 @@ Sujeto pasivo de la obligación, obligado a cumplir la prestación a favor del a
 Restitución al contribuyente de sumas pagadas o retenidas en exceso respecto de su obligación tributaria, previa solicitud o determinación, conforme a las reglas del Código Tributario y de la ley de impuesto a la renta.
 
 - **Se estudia en:** [51](../curriculum/modulos/modulo-51.md)
+
+### diagrama de flujo
+
+Representación gráfica de una secuencia de actividades y bifurcaciones, con símbolos conectados que indican el orden y las condiciones.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
 
 ### diálogo social
 
@@ -6627,6 +8191,12 @@ Informe razonado en que un abogado analiza una consulta, expone hechos, normas y
 - **No confundir con:** Se confunde con el memorando, que es un documento interno de análisis y no siempre concluye con recomendación formal.
 - **Se estudia en:** [73](../curriculum/modulos/modulo-73.md)
 
+### diferencia relevante
+
+Característica distintiva entre casos que hace inaplicable el fundamento de la regla o del precedente.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
 ### dificultad progresiva
 
 Diseño formativo que ordena las actividades según la complejidad de hechos, prueba, derecho y destrezas exigidas, sumando desafíos a medida que se logran los anteriores.
@@ -6638,6 +8208,12 @@ Diseño formativo que ordena las actividades según la complejidad de hechos, pr
 Parte del Corpus Iuris Civilis que reúne fragmentos de la jurisprudencia clásica, también conocida como Pandectas.
 
 - **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
+### dignidad humana
+
+Valor intrínseco atribuido a toda persona, fundamento de los derechos y límite del poder.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md), [09](../curriculum/modulos/modulo-09.md)
 
 ### dilema ético
 
@@ -6717,6 +8293,13 @@ Concepto de la convención universal de la materia que ve la discapacidad como r
 
 - **Se estudia en:** [66](../curriculum/modulos/modulo-66.md)
 
+### discrecionalidad
+
+Espacio de elección entre alternativas jurídicamente admisibles, sujeto a razones y límites.
+
+- **No confundir con:** Con la arbitrariedad.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
 ### discrecionalidad administrativa
 
 Espacio de apreciación que la ley otorga a la Administración para elegir entre alternativas legítimas, que no equivale a arbitrariedad y está sujeto a control de los elementos reglados y de la motivación.
@@ -6760,6 +8343,20 @@ Toda distinción, exclusión, restricción o preferencia basada en raza, color, 
 
 - **Se estudia en:** [66](../curriculum/modulos/modulo-66.md)
 
+### discusión general
+
+Etapa de la tramitación legislativa en que se debaten las ideas fundamentales del proyecto y se decide si se admite o desecha en su conjunto.
+
+- **No confundir con:** Discusión particular: examina artículo por artículo.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
+
+### discusión particular
+
+Etapa de la tramitación legislativa en que se examinan y votan los artículos del proyecto y las indicaciones presentadas, tras su aprobación en general.
+
+- **No confundir con:** Discusión general: decide sobre las ideas principales.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
+
 ### diseño industrial
 
 Derecho sobre la forma ornamental de un producto industrial. Se protege mediante registro ante el organismo competente de propiedad industrial y se distingue de la patente de invención porque no protege la función técnica.
@@ -6796,6 +8393,36 @@ Extinción del vínculo social por causales legales o estatutarias, que da paso 
 
 - **Se estudia en:** [47](../curriculum/modulos/modulo-47.md)
 
+### disolución de una organización
+
+Acto que pone fin a la existencia de una organización conforme a las causales y procedimientos legales.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
+### disparador de actualización
+
+Hecho previsto, como una reforma o un fallo nuevo, que hace necesario revisar una conclusión o documento.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [02](../curriculum/modulos/modulo-02.md), [03](../curriculum/modulos/modulo-03.md), [04](../curriculum/modulos/modulo-04.md), [05](../curriculum/modulos/modulo-05.md), [06](../curriculum/modulos/modulo-06.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md), [10](../curriculum/modulos/modulo-10.md), [11](../curriculum/modulos/modulo-11.md), [12](../curriculum/modulos/modulo-12.md), [13](../curriculum/modulos/modulo-13.md), [14](../curriculum/modulos/modulo-14.md), [16](../curriculum/modulos/modulo-16.md)
+
+### disparador de revisión
+
+Acontecimiento previamente identificado, como un cambio normativo, que activa la revisión de un documento o conclusión.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
+### dispersión de una manifestación
+
+Actuación policial que pone fin a una reunión en lugar público, sujeta a legalidad, necesidad y proporcionalidad.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
+### disposición permanente
+
+Precepto destinado a regir indefinidamente, a diferencia de las disposiciones transitorias.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
+
 ### disposición transitoria
 
 Norma que regula la transición entre regímenes y la aplicación de la ley nueva a situaciones en curso.
@@ -6807,6 +8434,12 @@ Norma que regula la transición entre regímenes y la aplicación de la ley nuev
 Inferencia a partir de residuos y características del orificio de entrada, idealmente con ensayos usando arma y munición comparables.
 
 - **Se estudia en:** [37](../curriculum/modulos/modulo-37.md), [38](../curriculum/modulos/modulo-38.md)
+
+### distinción
+
+Técnica argumentativa que delimita supuestos diferentes para armonizar textos o apartar un precedente.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md), [04](../curriculum/modulos/modulo-04.md)
 
 ### distribución de causas
 
@@ -6912,6 +8545,12 @@ Instrumento de respaldo de operaciones, como facturas o boletas, emitido y regis
 
 - **Se estudia en:** [51](../curriculum/modulos/modulo-51.md)
 
+### dogmática jurídica
+
+Disciplina que sistematiza e interpreta el derecho positivo de un ordenamiento y construye conceptos para su aplicación.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
 ### dolo (civil)
 
 Maquinación fraudulenta para inducir a otro a celebrar un acto o, en materia contractual, la intención de dañar al no cumplir. Como vicio, debe ser determinante y obra de una de las partes.
@@ -6964,6 +8603,13 @@ Residencia en un lugar determinado acompañada del ánimo real o presunto de per
 - **No confundir con:** No es lo mismo que la residencia, que es solo la presencia en un lugar sin ánimo de permanencia.
 - **Se estudia en:** [17](../curriculum/modulos/modulo-17.md), [26](../curriculum/modulos/modulo-26.md)
 
+### domicilio digital único
+
+Casilla electrónica que la regulación reconoce como lugar de notificación de las actuaciones administrativas a cada persona.
+
+- **No confundir con:** Domicilio físico y un correo cualquiera.
+- **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
+
 ### domicilio político
 
 Territorio del Estado, o de una de sus divisiones, en que se radica la persona, relevante para derechos políticos; contrasta con el domicilio civil, que se refiere a un lugar específico.
@@ -6975,6 +8621,12 @@ Territorio del Estado, o de una de sus divisiones, en que se radica la persona, 
 Derecho real en una cosa corporal, para gozar y disponer de ella arbitrariamente, no siendo contra ley o derecho ajeno.
 
 - **Se estudia en:** [22](../curriculum/modulos/modulo-22.md)
+
+### dominio legal
+
+Ámbito de materias que la Constitución reserva a la ley y que no pueden regularse autónomamente por normas de rango inferior.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
 
 ### dominio minero
 
@@ -7011,6 +8663,12 @@ Persona que, en vida o por expresión de voluntad respecto de su fallecimiento, 
 Infracción deportiva por el uso o posesión de sustancias o métodos prohibidos, sujeta a control antidopaje.
 
 - **Se estudia en:** [65](../curriculum/modulos/modulo-65.md)
+
+### dosier
+
+Carpeta de antecedentes reunidos sobre un asunto o caso, que sirve de base para su análisis.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
 
 ### duda razonable
 
@@ -7057,6 +8715,12 @@ Complejo dinámico de comunidades de organismos y su medio físico que interact�
 
 - **Se estudia en:** [57](../curriculum/modulos/modulo-57.md)
 
+### edición crítica
+
+Edición que establece un texto a partir del cotejo de sus testimonios y señala las variantes.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
 ### edicto del pretor
 
 Declaración pública en que el pretor exponía los remedios procesales que otorgaría, vehículo principal del derecho honorario.
@@ -7087,11 +8751,43 @@ Fenómeno descrito en psicología del testimonio por el que un objeto amenazante
 
 - **Se estudia en:** [39](../curriculum/modulos/modulo-39.md), [81](../curriculum/modulos/modulo-81.md)
 
+### efecto de irradiación
+
+Efecto de los derechos y valores constitucionales sobre la interpretación de las normas de todas las ramas.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
+### efecto devolutivo
+
+Efecto de un recurso que entrega al superior el conocimiento del asunto; cuando se concede solo en este efecto, no suspende el cumplimiento de la resolución.
+
+- **No confundir con:** Efecto suspensivo.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
+
 ### efecto inmediato de la ley
 
 Principio por el cual la ley nueva se aplica a las situaciones que ocurran desde su entrada en vigencia y a los efectos futuros de las situaciones anteriores, salvo regla transitoria. Su alcance debe verificarse en las disposiciones transitorias.
 
 - **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md)
+
+### efecto jurídico
+
+Consecuencia que el ordenamiento asocia a la realización del supuesto de hecho de una norma.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md), [11](../curriculum/modulos/modulo-11.md)
+
+### efecto mediato de los derechos
+
+Tesis según la cual los derechos fundamentales irradian las relaciones privadas por intermedio de la legislación y la labor interpretativa.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
+### efecto relativo de las sentencias
+
+Regla según la cual la fuerza obligatoria de una sentencia se limita, por regla general, a la causa en que se pronuncia.
+
+- **No confundir con:** Con el efecto relativo de los contratos.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
 
 ### efecto relativo de los contratos
 
@@ -7105,12 +8801,25 @@ Grado en que una norma es observada por sus destinatarios o aplicada por los ór
 
 - **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [92](../curriculum/modulos/modulo-92.md)
 
+### eficacia directa de la Constitución
+
+Aplicabilidad inmediata de las disposiciones constitucionales por órganos y particulares, sin necesidad de mediación legislativa.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
 ### eficacia horizontal de los derechos
 
 Doctrina según la cual los derechos fundamentales vinculan no solo a los poderes públicos sino también a los particulares en sus relaciones recíprocas, con matices según el derecho y la situación de poder o asimetría de las partes.
 
 - **No confundir con:** Se confunde con la eficacia vertical, que es la oponibilidad de los derechos frente al Estado.
 - **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
+### eficacia jurídica
+
+Aptitud de una norma o acto para producir sus efectos y, en sentido social, grado en que es efectivamente obedecido o aplicado.
+
+- **No confundir con:** Con la validez.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [03](../curriculum/modulos/modulo-03.md), [13](../curriculum/modulos/modulo-13.md)
 
 ### eficacia social
 
@@ -7119,11 +8828,24 @@ Grado en que una norma modifica efectivamente conductas sociales, objeto de estu
 - **No confundir con:** Se confunde con la validez formal de la norma.
 - **Se estudia en:** [92](../curriculum/modulos/modulo-92.md)
 
+### eficacia vertical de los derechos
+
+Efecto de los derechos fundamentales en las relaciones entre las personas y los órganos públicos.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### eficiencia económica
 
 Criterio que evalúa si los recursos se asignan para maximizar el bienestar social. En análisis económico del Derecho sirve para evaluar normas.
 
 - **Se estudia en:** [91](../curriculum/modulos/modulo-91.md)
+
+### egreso
+
+Salida efectiva de recursos en el pago de una obligación, registrada con cargo al presupuesto o a las cuentas correspondientes.
+
+- **No confundir con:** Compromiso o devengo: la obligación puede existir sin haberse pagado.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
 
 ### ejecución extrajudicial
 
@@ -7131,11 +8853,31 @@ Privación arbitraria de la vida cometida por agentes estatales o con su aquiesc
 
 - **Se estudia en:** [67](../curriculum/modulos/modulo-67.md), [70](../curriculum/modulos/modulo-70.md)
 
+### ejecutoriedad
+
+Atributo del acto administrativo que permite a la Administración ponerlo en ejecución de oficio, salvo suspensión o exigencia legal de intervención judicial.
+
+- **No confundir con:** Imperio u obligatoriedad del acto, y ejecutoria de una sentencia.
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md), [14](../curriculum/modulos/modulo-14.md)
+
 ### ejercicio legítimo de un derecho
 
 Causa de justificación según la cual la conducta típica realizada en ejercicio de un derecho, dentro de sus límites, no es antijurídica. El exceso puede quedar fuera de la justificante.
 
 - **Se estudia en:** [30](../curriculum/modulos/modulo-30.md)
+
+### ejercicio presupuestario
+
+Período anual durante el cual se ejecutan los ingresos y gastos autorizados por el presupuesto y al que se imputan contablemente.
+
+- **No confundir con:** Período de gobierno: no coincide necesariamente.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
+
+### elaboración
+
+Estrategia de aprendizaje que enriquece la información relacionándola con conocimientos previos, explicaciones y ejemplos.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
 
 ### electroforesis
 
@@ -7160,6 +8902,12 @@ Criterio interpretativo que recurre a los antecedentes de la formación de la no
 Criterio interpretativo que examina la conexión interna entre las partes de la ley y su finalidad, para dar un sentido armónico y evitar contradicciones. Es uno de los elementos que reconoce el Código Civil.
 
 - **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [04](../curriculum/modulos/modulo-04.md)
+
+### elemento material de la costumbre
+
+Práctica general, constante y prolongada que, junto con la convicción de obligatoriedad, integra la costumbre jurídica.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
 
 ### elemento sistemático
 
@@ -7283,6 +9031,13 @@ Empresa que encarga obras o servicios a un contratista, y que responde de obliga
 
 - **Se estudia en:** [44](../curriculum/modulos/modulo-44.md)
 
+### empresa pública
+
+Entidad de propiedad estatal, con organización empresarial, creada por ley y que se rige por su estatuto y por las normas que este hace aplicables.
+
+- **No confundir con:** Sociedad con participación estatal, que se constituye bajo el derecho privado con autorización legal.
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
+
 ### enajenación mental
 
 Alteración psíquica grave que priva de la capacidad de comprender o determinarse, y que puede eximir de responsabilidad penal según la normativa.
@@ -7290,17 +9045,42 @@ Alteración psíquica grave que priva de la capacidad de comprender o determinar
 - **No confundir con:** Es un concepto jurídico, no un diagnóstico clínico exacto.
 - **Se estudia en:** [39](../curriculum/modulos/modulo-39.md)
 
+### encabezado de cláusula
+
+Rótulo que identifica el contenido de una disposición contractual y que no sustituye al texto para determinar derechos y obligaciones.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md), [08](../curriculum/modulos/modulo-08.md)
+
+### encadenamiento de argumentos
+
+Estructura en que la conclusión de un argumento funciona como premisa del siguiente.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
 ### encaje bancario
 
 Reserva que las entidades bancarias deben mantener según normas de la autoridad, destinada a resguardar la liquidez ante retiros. Su determinación se encuentra en regulación del banco central.
 
 - **Se estudia en:** [54](../curriculum/modulos/modulo-54.md)
 
+### encargo
+
+Petición de trabajo que debe precisarse en sus objetivos, alcance, plazo y destinatario antes de ejecutarse.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### encargo profesional simulado
 
 Delimitación del objeto, alcance, exclusiones, responsables y condiciones de la asistencia prestada en un ejercicio clínico.
 
 - **Se estudia en:** [82](../curriculum/modulos/modulo-82.md)
+
+### encomienda
+
+Institución indiana por la que la Corona cedía a un particular el derecho a percibir tributo de un grupo indígena a cambio de deberes de protección y evangelización.
+
+- **No confundir con:** Con la merced de tierras.
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
 
 ### encubrimiento
 
@@ -7325,6 +9105,12 @@ Acto por el cual el tenedor transfiere un título de crédito a otra persona, co
 Patología causada de manera directa por el ejercicio de la profesión o trabajo y que produce incapacidad.
 
 - **Se estudia en:** [46](../curriculum/modulos/modulo-46.md)
+
+### enlace cruzado
+
+Conexión en un mapa conceptual que vincula conceptos de segmentos diferentes y revela relaciones entre materias.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
 
 ### enriquecimiento ilícito
 
@@ -7411,17 +9197,74 @@ Técnica de entrevista que privilegia el relato libre y las preguntas abiertas, 
 
 - **Se estudia en:** [81](../curriculum/modulos/modulo-81.md)
 
+### enumeración ejemplar
+
+Listado que ilustra casos comprendidos en una categoría sin excluir otros que reúnan sus rasgos.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
+### enumeración taxativa
+
+Listado legal o contractual que agota los casos comprendidos y excluye su ampliación.
+
+- **No confundir con:** Con la enumeración ejemplar.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
+### enunciado
+
+Emisión concreta de una oración por un hablante en un contexto, que determina qué se afirma, ordena o pregunta.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### enunciado condicional
+
+Proposición que afirma que, dado el antecedente, se sigue el consecuente.
+
+- **No confundir con:** Con la obligación condicional.
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### enunciado normativo
+
+Enunciado que califica deónticamente una conducta y no se comprueba observando los hechos.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### enunciado prescriptivo
+
+Enunciado cuya función es dirigir la conducta mediante obligaciones, prohibiciones o permisos, a diferencia del enunciado que describe hechos.
+
+- **No confundir con:** No confundir con el enunciado descriptivo, que puede ser verdadero o falso.
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
 ### epígrafe
 
 Encabezamiento de un libro, título, párrafo o disposición que identifica su materia y sirve de guía de ubicación e interpretación sistemática.
 
 - **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
 
+### equidad
+
+Criterio de ajuste de la regla o de decisión según las circunstancias particulares, en los casos en que el ordenamiento lo admite.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [03](../curriculum/modulos/modulo-03.md), [04](../curriculum/modulos/modulo-04.md)
+
+### equidad canónica
+
+Criterio del derecho canónico que modera la aplicación estricta de la norma según las circunstancias y los fines de salvación.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
 ### equidad natural
 
 Criterio de justicia del caso particular al que el ordenamiento remite para integrar las lagunas, en ausencia de norma aplicable. No autoriza desconocer la ley expresa.
 
 - **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
+### equilibrio financiero del contrato
+
+Correspondencia económica entre las prestaciones pactadas al celebrar un contrato, que ciertas normas protegen cuando la autoridad lo modifica o sobrevienen hechos previstos.
+
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
 
 ### equimosis
 
@@ -7440,6 +9283,18 @@ Conjunto de revisores encargado deliberadamente de cuestionar hechos, prueba, ar
 Conjunto de principios y remedios de origen inglés, desarrollados por tribunales distintos de los del common law, para suplir las insuficiencias de este. Hoy se aplica por tribunales unificados en muchos sistemas.
 
 - **Se estudia en:** [72](../curriculum/modulos/modulo-72.md)
+
+### equivalencia funcional
+
+Criterio de traducción y de comparación que relaciona instituciones de distintos sistemas según el problema que resuelven, advirtiendo sus diferencias.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md), [07](../curriculum/modulos/modulo-07.md)
+
+### equivalencia jurídica
+
+Correspondencia de efectos jurídicos entre un texto original y su reescritura o traducción, sin agregar ni suprimir obligaciones.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
 ### error
 
@@ -7497,6 +9352,13 @@ No rechazo de una hipótesis nula falsa, asociado a muestras pequeñas o efectos
 
 - **Se estudia en:** [93](../curriculum/modulos/modulo-93.md)
 
+### error injustificado
+
+Estándar calificado de error, que exige una actuación carente de fundamento atendible y no basta con que la decisión sea después revocada o considerada equivocada.
+
+- **No confundir con:** Cualquier error o revocación de una resolución.
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
+
 ### error judicial
 
 Decisión jurisdiccional errada. En el sentido constitucional chileno, se refiere a la condena o resolución injustificadamente errónea o arbitraria declarada como tal por la Corte Suprema, que da derecho a indemnización del Estado; distinto de los recursos ordinarios y de la revisión de sentencias firmes.
@@ -7508,6 +9370,12 @@ Decisión jurisdiccional errada. En el sentido constitucional chileno, se refier
 Error sobre la naturaleza del acto o la identidad de la cosa específica, que impide la formación del consentimiento.
 
 - **Se estudia en:** [18](../curriculum/modulos/modulo-18.md)
+
+### error sembrado
+
+Defecto introducido deliberadamente en un ejercicio para evaluar la capacidad de detección y corrección.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md), [07](../curriculum/modulos/modulo-07.md)
 
 ### error sistemático
 
@@ -7546,6 +9414,24 @@ Espacio físico en que se habría cometido un hecho delictivo y en que se encuen
 
 - **No confundir con:** A veces el lugar del hallazgo no es el lugar donde ocurrió el hecho.
 - **Se estudia en:** [37](../curriculum/modulos/modulo-37.md)
+
+### escepticismo de las reglas
+
+Corriente realista según la cual las reglas no determinan los fallos y los jueces las eligen o reconstruyen después.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
+### escepticismo de los hechos
+
+Postura realista que subraya que la fijación de los hechos en juicio es incierta por la prueba y la percepción.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
+### escepticismo ético
+
+Postura según la cual los juicios de valor no son verificables ni demostrables como verdaderos.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
 
 ### escrito de trámite
 
@@ -7650,6 +9536,12 @@ Método que ioniza moléculas y separa los iones según su relación masa-carga,
 
 - **Se estudia en:** [38](../curriculum/modulos/modulo-38.md)
 
+### espíritu de la ley
+
+Finalidad y orientación de un texto legal, reconstruida desde su contexto e historia, que auxilia en la interpretación de pasajes oscuros.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md)
+
 ### esponsales
 
 Promesa mutua de matrimonio que no produce obligación legal de contraerlo ni permite exigir una multa o indemnización por el incumplimiento; se regula solo en cuanto a ciertos efectos patrimoniales.
@@ -7716,6 +9608,19 @@ Situación jurídica, regulada en la Constitución, que habilita limitar derecho
 
 - **Se estudia en:** [10](../curriculum/modulos/modulo-10.md), [89](../curriculum/modulos/modulo-89.md)
 
+### estado de la cuestión
+
+Revisión ordenada y crítica de la producción existente sobre un tema, que identifica posiciones, consensos y vacíos.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
+### estado de naturaleza
+
+Hipótesis de la filosofía política que describe la condición previa al Estado para justificar o criticar su autoridad.
+
+- **No confundir con:** Con un relato histórico.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
 ### estado de necesidad
 
 Situación en que se sacrifica un bien jurídico para evitar un mal mayor, propio o ajeno, no evitable de otro modo. Puede justificar o exculpar según la ponderación entre los bienes en conflicto.
@@ -7752,9 +9657,27 @@ Sujeto principal del derecho internacional, que según la doctrina clásica requ
 
 - **Se estudia en:** [68](../curriculum/modulos/modulo-68.md)
 
+### estado diario
+
+Registro que el tribunal publica cada día con las causas en que se dictaron resoluciones, cuya inclusión produce notificación.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md), [15](../curriculum/modulos/modulo-15.md)
+
+### Estado empresario
+
+Intervención del Estado o sus organismos como agente que produce bienes o presta servicios en el mercado, sujeta a autorización y reglas propias.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### Estado federal
 
 Forma de Estado en que coexisten un poder central y entidades territoriales con autonomía política y normativa garantizada constitucionalmente. Contrasta con el Estado unitario, que es el modelo chileno.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
+### Estado liberal clásico
+
+Forma de Estado centrada en proteger libertades, propiedad y orden, con escasa intervención en la vida económica y social.
 
 - **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
 
@@ -7763,6 +9686,12 @@ Forma de Estado en que coexisten un poder central y entidades territoriales con 
 Órgano de asesoría del ministro en la planificación y coordinación conjunta de las ramas.
 
 - **Se estudia en:** [89](../curriculum/modulos/modulo-89.md)
+
+### Estado social
+
+Forma de Estado que compromete su acción en garantizar condiciones materiales de vida y prestaciones como salud, educación y seguridad social.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
 
 ### Estado unitario
 
@@ -7789,6 +9718,13 @@ Delito patrimonial en que el autor, mediante engaño, induce a error a otro y lo
 
 - **Se estudia en:** [32](../curriculum/modulos/modulo-32.md)
 
+### estamento
+
+Categoría social de la sociedad antigua dotada de un estatuto jurídico diferenciado, como nobleza, clero o estado llano.
+
+- **No confundir con:** Con la clase social.
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
 ### estándar de prueba
 
 Grado de convicción o de suficiencia probatoria exigido para tener por acreditado un hecho, que varía según la materia, y es más exigente en lo penal que en lo civil.
@@ -7812,6 +9748,18 @@ Criterio construido por la Comisión y la Corte Interamericanas en su jurisprude
 Tratado constitutivo de la Corte Penal Internacional, que fija su competencia, procedimiento, organización y los crímenes que juzga.
 
 - **Se estudia en:** [70](../curriculum/modulos/modulo-70.md)
+
+### estatuto personal
+
+Categoría del derecho internacional privado y de la aplicación de la ley que comprende normas sobre estado, capacidad y familia ligadas a la persona.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
+### estatuto real
+
+Categoría que comprende las normas aplicables a los bienes por el lugar de su situación.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
 
 ### estatutos
 
@@ -7837,6 +9785,12 @@ Creencia generalizada sobre atributos y roles supuestamente propios de cada gén
 
 - **Se estudia en:** [86](../curriculum/modulos/modulo-86.md)
 
+### estilo de citación
+
+Sistema normalizado que determina el orden, formato y puntuación de las citas y de la bibliografía.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### estipulación a favor de otro
 
 Contrato en que una parte estipula para un tercero, que puede exigir el beneficio una vez aceptado.
@@ -7860,6 +9814,12 @@ Diseño de las pruebas que se ofrecerán, su orden y propósito, derivado de la 
 Huellas mecánicas producidas por el cañón, la aguja percutora y otras piezas, usadas para comparar proyectiles y casquillos.
 
 - **Se estudia en:** [37](../curriculum/modulos/modulo-37.md)
+
+### estructura escalonada del orden jurídico
+
+Concepción según la cual cada norma deriva su validez de otra superior que regula su creación, hasta una norma fundamental.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
 
 ### estructura lógica del escrito
 
@@ -7926,6 +9886,12 @@ Recursos retóricos clásicos: ethos, que es la credibilidad de quien habla; pat
 Conjunto de deberes morales y normas de conducta que rigen el ejercicio de la profesión, como probidad, lealtad y reserva, contenidos en códigos y en principios generales.
 
 - **Se estudia en:** [77](../curriculum/modulos/modulo-77.md)
+
+### etiqueta temática
+
+Descriptor asignado a un registro para agruparlo y recuperarlo con independencia de su ubicación principal.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md), [15](../curriculum/modulos/modulo-15.md)
 
 ### etiquetado de alimentos
 
@@ -8037,6 +10003,13 @@ Técnica de contraexamen o examen que confronta lo declarado en juicio con una d
 
 - **Se estudia en:** [34](../curriculum/modulos/modulo-34.md)
 
+### examen de cuentas
+
+Control que verifica la legalidad, exactitud y respaldo de los ingresos y gastos rendidos, y que puede dar lugar a reparos.
+
+- **No confundir con:** Juicio de cuentas, que es la etapa jurisdiccional posterior.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
+
 ### examen de grado
 
 Prueba final de la carrera cuya modalidad depende de cada universidad. Su estructura debe consultarse en la normativa de la institución. PENDIENTE DE VERIFICAR por universidad.
@@ -8073,6 +10046,13 @@ Tamizaje, a menudo inmunológico, cuyo positivo requiere confirmación por una t
 
 - **Se estudia en:** [38](../curriculum/modulos/modulo-38.md)
 
+### excepción a una regla
+
+Disposición que sustrae ciertos casos comprendidos en una regla general de su consecuencia o les asigna otra.
+
+- **No confundir con:** Con la excepción procesal, que es una defensa del demandado.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [04](../curriculum/modulos/modulo-04.md), [06](../curriculum/modulos/modulo-06.md), [16](../curriculum/modulos/modulo-16.md)
+
 ### excepción de contrato no cumplido
 
 Defensa propia de los contratos bilaterales por la que una parte puede negarse a cumplir mientras la otra no cumpla o no esté llana a cumplir.
@@ -8102,6 +10082,12 @@ Planteamiento previo del Estado ante la Corte Interamericana que busca impedir e
 Defensas taxativas que el ejecutado puede oponer contra la ejecución, como pago, prescripción o falta de requisitos del título.
 
 - **Se estudia en:** [27](../curriculum/modulos/modulo-27.md)
+
+### exceso reglamentario
+
+Vicio en que incurre una norma reglamentaria que sobrepasa la habilitación o el contenido de la ley que desarrolla, creando cargas, excepciones o reglas que esta no autoriza.
+
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
 
 ### exclusión de cobertura
 
@@ -8177,6 +10163,24 @@ Parte inicial del discurso en la retórica clásica, que presenta el tema y busc
 
 - **Se estudia en:** [95](../curriculum/modulos/modulo-95.md)
 
+### expectativa de reserva
+
+Criterio que pondera si, según las circunstancias, una persona podía confiar en que su conducta o mensaje no sería conocido por terceros.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
+### expediente
+
+Registro físico o electrónico que reúne las presentaciones, pruebas y resoluciones de un procedimiento.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md), [09](../curriculum/modulos/modulo-09.md)
+
+### expediente electrónico
+
+Conjunto de documentos y actuaciones de un procedimiento conservados en soporte digital, con integridad y acceso conforme a la regulación.
+
+- **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
+
 ### expediente ficticio
 
 Conjunto de piezas procesales creadas con fines docentes. Debe rotularse FICTICIO.
@@ -8237,6 +10241,19 @@ Medidas disciplinarias extremas sujetas a procedimiento previo, causales y garan
 Aplicación de beneficios del instrumento colectivo a trabajadores no afiliados, sujeta al pago de cuota o aporte y a reglas legales.
 
 - **Se estudia en:** [45](../curriculum/modulos/modulo-45.md)
+
+### extensión de un concepto
+
+Conjunto de objetos o situaciones comprendidos bajo un concepto, que varía al cambiar sus notas.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md), [05](../curriculum/modulos/modulo-05.md)
+
+### exterioridad
+
+Rasgo atribuido al Derecho según el cual basta que la conducta externa se ajuste a la norma, cualquiera sea el motivo interior.
+
+- **No confundir con:** Con la irrelevancia total de la intención, que el Derecho sí considera a veces.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
 
 ### externalidad
 
@@ -8314,6 +10331,12 @@ Potestad del fiscal de no iniciar una investigación cuando los hechos no son co
 
 - **Se estudia en:** [33](../curriculum/modulos/modulo-33.md)
 
+### facultativo
+
+Calificación de una conducta que no es obligatoria ni está prohibida.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
 ### falacia
 
 Error de razonamiento que invalida o debilita una argumentación aunque parezca persuasiva. Puede ser formal, por defecto de estructura lógica, o informal, por apelar a elementos irrelevantes o engañosos.
@@ -8325,6 +10348,12 @@ Error de razonamiento que invalida o debilita una argumentación aunque parezca 
 Falacia informal que descalifica un argumento por rasgos personales de quien lo sostiene, y no por su contenido. Es frecuente en el debate forense cuando se cuestiona al testigo en lugar de su declaración.
 
 - **Se estudia en:** [04](../curriculum/modulos/modulo-04.md), [95](../curriculum/modulos/modulo-95.md)
+
+### falacia de equívoco
+
+Falacia en la que un mismo término se usa con significados distintos en las premisas o en la conclusión, aparentando una inferencia válida.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
 ### falacia de la conjunción
 
@@ -8344,11 +10373,24 @@ Error de suponer que sucesos independientes compensan resultados anteriores, alt
 
 - **Se estudia en:** [93](../curriculum/modulos/modulo-93.md)
 
+### falacia del defensor
+
+Error probatorio que resta todo valor a una coincidencia porque otras personas también la presentan.
+
+- **No confundir con:** Con la falacia del fiscal.
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
 ### falacia del fiscal
 
 Error probabilístico de tratar la probabilidad de que la evidencia coincida, si el acusado fuera inocente, como si fuera la probabilidad de que sea inocente, pese a que son cantidades distintas.
 
 - **Se estudia en:** [93](../curriculum/modulos/modulo-93.md)
+
+### falacia del hombre de paja
+
+Falacia que sustituye la tesis del adversario por una versión debilitada y combate esta.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md), [04](../curriculum/modulos/modulo-04.md)
 
 ### falacia del tirador de Texas
 
@@ -8356,17 +10398,35 @@ Error de definir la hipótesis o el grupo de análisis una vez observadas las co
 
 - **Se estudia en:** [93](../curriculum/modulos/modulo-93.md)
 
+### falacia en el ámbito forense
+
+Patrón de argumentación defectuoso que se presenta al valorar pruebas o aplicar normas en un proceso.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
 ### falacia formal
 
 Error de estructura lógica de un argumento, como afirmar el consecuente, que invalida la inferencia con independencia del contenido de sus premisas.
 
 - **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
 
+### falacia genética
+
+Error de razonamiento que decide la verdad o el valor de una tesis por su procedencia y no por sus razones.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
 ### falacia informal
 
 Error argumentativo vinculado a la relevancia, ambigüedad o presunción indebida, como el ataque personal, el hombre de paja o la generalización apresurada.
 
 - **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### falla crítica
+
+Defecto de tal gravedad que impide aprobar un producto con independencia del resultado global de su evaluación.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
 
 ### fallo arbitral
 
@@ -8380,6 +10440,18 @@ Circunstancia que impide que el mercado asigne eficientemente, como externalidad
 
 - **Se estudia en:** [91](../curriculum/modulos/modulo-91.md)
 
+### falsa dicotomía
+
+Falacia que reduce indebidamente las alternativas a dos, excluyendo otras posibles.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
+### falsabilidad
+
+Propiedad de una proposición empírica que admite observaciones capaces de refutarla.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md)
+
 ### falsificación de instrumento público
 
 Delito contra la fe pública que consiste en contrahacer o alterar un documento público, o hacerlo aparecer con contenido falso, en perjuicio de terceros o del interés social.
@@ -8391,6 +10463,12 @@ Delito contra la fe pública que consiste en contrahacer o alterar un documento 
 Conducta ilícita de reproducir signos protegidos, con sanciones civiles y penales.
 
 - **Se estudia en:** [62](../curriculum/modulos/modulo-62.md)
+
+### falso equivalente
+
+Error de comparación o traducción que asimila figuras de distintos sistemas por su apariencia verbal y no por su régimen y función.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
 
 ### falso negativo
 
@@ -8466,11 +10544,35 @@ Dato de cita que registra cuándo se revisó una fuente, esencial en normas que 
 
 - **Se estudia en:** [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md)
 
+### fecha de corte
+
+Fecha límite que acota la información considerada en un trabajo y advierte que cambios posteriores no están recogidos.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### fecha de corte de la investigación
 
 Indicación de la fecha límite de las consultas en que se apoya un trabajo, que delimita su vigencia y advierte la necesidad de revisión ulterior.
 
 - **Se estudia en:** [83](../curriculum/modulos/modulo-83.md)
+
+### fecha de los hechos
+
+Referencia temporal que determina, en principio, qué versión de las normas es aplicable a un caso.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
+
+### fecha del hecho
+
+Momento del suceso relevante, que determina normalmente la versión de las normas aplicable y el cómputo de plazos.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [15](../curriculum/modulos/modulo-15.md)
+
+### fecha relevante
+
+Momento elegido según las reglas de aplicación temporal para determinar las normas que rigen un caso.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
 
 ### federación deportiva
 
@@ -8483,6 +10585,12 @@ Entidad que agrupa a clubes o asociaciones para regir un deporte a nivel naciona
 Organizaciones sindicales de grado superior: la federación agrupa a sindicatos y la confederación a federaciones y sindicatos, con funciones de representación y apoyo.
 
 - **Se estudia en:** [45](../curriculum/modulos/modulo-45.md)
+
+### federalismo
+
+Forma de organización territorial en que la competencia se distribuye constitucionalmente entre el Estado central y entidades federadas.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
 
 ### femicidio
 
@@ -8551,11 +10659,30 @@ Registro de estudio que consigna tribunal, rol, fecha, hechos, historia procesal
 
 - **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
 
+### ficha de verificación
+
+Documento que anota qué afirmación se comprobó, en qué fuente, en qué fecha y con qué resultado.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md), [12](../curriculum/modulos/modulo-12.md)
+
+### ficha jurídica
+
+Instrumento de estudio e investigación con campos predefinidos que resume una unidad y conserva los datos para localizarla y verificarla.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md), [07](../curriculum/modulos/modulo-07.md)
+
 ### fideicomiso
 
 Institución en que la propiedad de un bien se encuentra sujeta al gravamen de pasar a otra persona por un hecho condicional.
 
 - **Se estudia en:** [22](../curriculum/modulos/modulo-22.md), [25](../curriculum/modulos/modulo-25.md)
+
+### fidelidad al texto original
+
+Exigencia de que una reescritura, resumen o traducción mantenga el contenido del original sin omisiones ni añadidos.
+
+- **No confundir con:** No confundir con los deberes de lealtad de una relación jurídica.
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
 ### fijación de la escena
 
@@ -8630,6 +10757,20 @@ Cualquier sonido, símbolo o proceso electrónico que permite identificar al fir
 - **No confundir con:** No tiene el mismo valor que la firma electrónica avanzada.
 - **Se estudia en:** [29](../curriculum/modulos/modulo-29.md)
 
+### firma ministerial
+
+Suscripción por el ministro respectivo de reglamentos y decretos del Presidente, exigida como requisito para su obediencia, que además lo hace responsable del acto.
+
+- **No confundir con:** Firma «por orden del Presidente»: el ministro firma solo, en los casos autorizados.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
+
+### firma por orden del Presidente
+
+Delegación de firma en virtud de la cual un ministro suscribe determinados actos por orden del Presidente de la República, dentro de las condiciones que la ley establece.
+
+- **No confundir con:** Atribución propia del ministro: el acto sigue imputándose a la potestad presidencial.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
+
 ### fiscal
 
 Funcionario del Ministerio Público que dirige la investigación penal, decide diligencias y representa la acusación ante los tribunales.
@@ -8641,6 +10782,13 @@ Funcionario del Ministerio Público que dirige la investigación penal, decide d
 Funcionario del Ministerio Público que dirige la investigación, ejerce la acción penal pública y sostiene la acusación. Actúa conforme al principio de objetividad.
 
 - **Se estudia en:** [35](../curriculum/modulos/modulo-35.md)
+
+### fiscal judicial
+
+Auxiliar de la administración de justicia que emite su parecer en los asuntos que la ley señala y vela por la conducta funcionaria en los tribunales.
+
+- **No confundir con:** Fiscal del Ministerio Público, que investiga delitos.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
 
 ### Fiscal Nacional
 
@@ -8714,6 +10862,12 @@ Fondo Nacional de Salud, organismo público que administra el seguro público de
 
 - **Se estudia en:** [60](../curriculum/modulos/modulo-60.md)
 
+### Fondo Común Municipal
+
+Sistema de reparto solidario de ingresos municipales destinado a reducir las diferencias de recursos entre municipalidades.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md), [15](../curriculum/modulos/modulo-15.md)
+
 ### fondo de cesantía solidario
 
 Componente del seguro de cesantía que complementa prestaciones cuando el trabajador cumple condiciones legales. Su alcance debe verificarse en la norma vigente.
@@ -8732,11 +10886,31 @@ Patrimonio integrado por aportes de personas, destinado a invertir en valores, a
 
 - **Se estudia en:** [54](../curriculum/modulos/modulo-54.md)
 
+### Fondo Nacional de Desarrollo Regional
+
+Programa de inversión pública destinado al financiamiento de acciones de desarrollo en las regiones, cuyos recursos administran los gobiernos regionales.
+
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
+
 ### forensia digital
 
 Disciplina que adquiere, preserva, analiza y presenta evidencia digital con métodos que garantizan su integridad, como la copia forense y el registro documentado de cada paso.
 
 - **Se estudia en:** [37](../curriculum/modulos/modulo-37.md), [42](../curriculum/modulos/modulo-42.md)
+
+### forma del acto jurídico
+
+Modo de manifestación de la voluntad o conjunto de solemnidades exigidas para la existencia, validez o prueba de un acto.
+
+- **No confundir con:** Con el fondo del asunto.
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md), [09](../curriculum/modulos/modulo-09.md)
+
+### formación de causa
+
+Declaración del tribunal competente que autoriza proceder penalmente contra quien goza de fuero, al estimar que existe mérito para ello; no afirma culpabilidad.
+
+- **No confundir con:** Condena: la responsabilidad se determina en el proceso posterior.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
 
 ### formalidad de publicidad
 
@@ -8756,11 +10930,38 @@ Requisito de forma exigido solo para acreditar la existencia del acto, cuya omis
 
 - **Se estudia en:** [18](../curriculum/modulos/modulo-18.md), [50](../curriculum/modulos/modulo-50.md)
 
+### formalismo jurídico
+
+Posición que concibe el Derecho como un sistema completo y la decisión como deducción sin valoración del aplicador.
+
+- **No confundir con:** Con el positivismo, que muchas veces lo rechaza.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
 ### formalización de la investigación
 
 Comunicación que el fiscal hace al imputado, en presencia del juez de garantía, de que desarrolla una investigación en su contra por determinados hechos. Produce efectos como el cómputo de plazos y permite solicitar medidas cautelares.
 
 - **Se estudia en:** [33](../curriculum/modulos/modulo-33.md)
+
+### formato abierto
+
+Formato de especificación pública y sin restricciones de uso que permite procesar y reutilizar los datos automáticamente.
+
+- **No confundir con:** Documento escaneado como imagen.
+- **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
+
+### fórmula de Radbruch
+
+Tesis según la cual el derecho positivo prevalece salvo que su injusticia sea insoportable, caso en que carece de carácter jurídico.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
+### fórmula procesal romana
+
+Instrucción escrita del magistrado romano que fijaba los términos de la controversia y las condiciones para condenar o absolver.
+
+- **No confundir con:** Con las fórmulas de estilo de los escritos.
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md), [05](../curriculum/modulos/modulo-05.md)
 
 ### formulación de cargos
 
@@ -8773,6 +10974,13 @@ Acto inicial de muchos procedimientos sancionatorios mediante el cual se notific
 Registro con testigo métrico y encuadre controlado que posibilita dimensionar objetos y marcas.
 
 - **Se estudia en:** [37](../curriculum/modulos/modulo-37.md)
+
+### fraccionamiento de compras
+
+División artificial de una adquisición con el fin de eludir el mecanismo de contratación o los controles aplicables a su monto total, afectando la competencia y la probidad.
+
+- **No confundir con:** División legítima en lotes, justificada y transparente.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
 
 ### franja electoral
 
@@ -8816,6 +11024,13 @@ Formato de presentación que expresa la información como casos sobre un total, 
 
 - **Se estudia en:** [93](../curriculum/modulos/modulo-93.md)
 
+### freno y contrapeso
+
+Atribuciones que permiten a un órgano controlar, condicionar, revisar o fiscalizar la actuación de otro, como parte de la distribución del poder estatal.
+
+- **No confundir con:** Subordinación jerárquica: el control no convierte a un órgano en superior del otro.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
+
 ### frutos naturales y civiles
 
 Los naturales los da la naturaleza con o sin cultivo; los civiles son rentas, como el arriendo.
@@ -8828,11 +11043,32 @@ Información disponible públicamente, utilizada en investigaciones de inteligen
 
 - **Se estudia en:** [42](../curriculum/modulos/modulo-42.md)
 
+### fuente de conocimiento del Derecho
+
+Soporte o repertorio que permite conocer el contenido de las normas, como publicaciones oficiales, bases de datos o compilaciones.
+
+- **No confundir con:** Con la fuente formal, que es la que crea la norma.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
+### fuente de información
+
+Documento, registro u objeto que aporta información verificable para una investigación o argumentación.
+
+- **No confundir con:** No confundir con las fuentes del derecho, que producen normas.
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md), [13](../curriculum/modulos/modulo-13.md)
+
 ### fuente de las obligaciones
 
 Hecho jurídico que da nacimiento a una obligación; el Código reconoce contrato, cuasicontrato, delito, cuasidelito y la ley.
 
 - **Se estudia en:** [19](../curriculum/modulos/modulo-19.md)
+
+### fuente de licitud
+
+Fundamento jurídico, como el consentimiento o la ley, que habilita un tratamiento de datos personales y sin el cual este no es lícito.
+
+- **No confundir con:** Finalidad del tratamiento, que es para qué se usan.
+- **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
 
 ### fuente de prueba
 
@@ -8840,11 +11076,48 @@ Realidad extraprocesal que posee datos sobre los hechos y que se incorpora al pr
 
 - **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [75](../curriculum/modulos/modulo-75.md)
 
+### fuente de referencia
+
+Obra de consulta que ofrece definiciones, datos o pistas para localizar otras fuentes, sin ser el apoyo principal de una tesis.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
+### fuente del Derecho
+
+Hecho, acto o procedimiento al que un ordenamiento atribuye la capacidad de crear normas jurídicas, o que sirve para conocerlas o explicarlas.
+
+- **No confundir con:** Con fuente formal, que es solo una de sus especies.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [02](../curriculum/modulos/modulo-02.md)
+
+### fuente doctrinal
+
+Trabajo académico que interpreta o teoriza sobre normas e instituciones y tiene valor persuasivo.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
+### fuente emisora
+
+Actividad, instalación o equipo desde el cual se liberan contaminantes hacia el ambiente circundante.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### fuente formal del Derecho
 
 Modo de producción o de manifestación de las normas jurídicas reconocido por el ordenamiento, como la Constitución, la ley, el reglamento, la costumbre, la jurisprudencia y la doctrina, según el valor que cada sistema les asigne.
 
 - **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
+### fuente material
+
+Factores sociales, económicos, políticos o ideológicos que explican el contenido de una norma, sin darle por sí mismos obligatoriedad.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
+### fuente oficial
+
+Medio de publicación o registro del órgano autorizado que da fe del contenido de una norma, decisión o dato.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md), [11](../curriculum/modulos/modulo-11.md)
 
 ### fuente primaria
 
@@ -8881,6 +11154,12 @@ Modos de producción de normas jurídicas reconocidos en un ordenamiento. Su jer
 Calidad de ciertas personas o cargos que determina el tribunal competente para conocer sus asuntos.
 
 - **Se estudia en:** [26](../curriculum/modulos/modulo-26.md)
+
+### fuero eclesiástico
+
+Ámbito de competencia de la jurisdicción de la Iglesia sobre ciertas personas y materias.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
 
 ### Fuero Juzgo
 
@@ -8956,6 +11235,20 @@ Instituciones policiales encargadas de garantizar el orden público y la segurid
 
 - **Se estudia en:** [89](../curriculum/modulos/modulo-89.md)
 
+### función administrativa
+
+Actividad estatal dirigida a satisfacer necesidades públicas en forma concreta y continua, mediante la ejecución de la ley y de políticas, bajo control jurídico.
+
+- **No confundir con:** Funciones legislativa y jurisdiccional.
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
+
+### función pública
+
+Actividad de servicio desarrollada por quienes están vinculados a órganos del Estado, sometida a deberes especiales de probidad, legalidad y responsabilidad.
+
+- **No confundir con:** Empleo regido por un único estatuto: los vínculos pueden ser distintos.
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
+
 ### función social de la propiedad
 
 Fundamento constitucional de las limitaciones y obligaciones impuestas a la propiedad por el interés general, la seguridad nacional, la utilidad pública, la salud pública y la conservación del patrimonio ambiental.
@@ -8967,6 +11260,20 @@ Fundamento constitucional de las limitaciones y obligaciones impuestas a la prop
 Persona que presta servicios en la Administración, ya sea en planta o a contrata, sujeta al estatuto administrativo y a deberes especiales de probidad y de responsabilidad.
 
 - **Se estudia en:** [13](../curriculum/modulos/modulo-13.md), [15](../curriculum/modulos/modulo-15.md)
+
+### funciones municipales compartidas
+
+Funciones que las municipalidades pueden ejercer, directamente o en conjunto con otros órganos de la Administración, sin exclusividad.
+
+- **No confundir con:** Funciones privativas.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
+
+### funciones municipales privativas
+
+Funciones que la ley asigna a las municipalidades como propias y exclusivas en el ámbito de su territorio.
+
+- **No confundir con:** Funciones compartidas con otros órganos.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
 
 ### fundación
 
@@ -8987,6 +11294,12 @@ Parte del recurso en que el recurrente identifica el perjuicio que le causa la r
 
 - **Se estudia en:** [73](../curriculum/modulos/modulo-73.md)
 
+### fundamento
+
+Razón o conjunto de razones en que se sostiene una norma, derecho, pretensión o decisión.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md), [11](../curriculum/modulos/modulo-11.md), [13](../curriculum/modulos/modulo-13.md), [15](../curriculum/modulos/modulo-15.md), [16](../curriculum/modulos/modulo-16.md)
+
 ### fundamentos de derecho
 
 Sección que identifica las reglas aplicables y explica su conexión con los hechos para sustentar las peticiones.
@@ -9001,6 +11314,13 @@ Operación por la cual dos o más sociedades se reúnen en una sola que adquiere
 
 
 ## G
+
+### gabinete ministerial
+
+Denominación colectiva de los ministros de Estado que colaboran con la jefatura del Ejecutivo; en Chile no constituye por ese solo nombre un órgano colegiado con decisiones propias.
+
+- **No confundir con:** Gabinete o despacho de asesores de una autoridad.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
 
 ### gananciales
 
@@ -9080,6 +11400,12 @@ Servicio público a cargo de la custodia de los detenidos y presos y de la ejecu
 
 - **Se estudia en:** [43](../curriculum/modulos/modulo-43.md)
 
+### genealogía de una institución
+
+Reconstrucción de la formación y transformaciones históricas de un concepto o institución jurídica.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
 ### generación eléctrica
 
 Etapa del sistema eléctrico consistente en producir energía, realizada por empresas generadoras que pueden vender su producción en el mercado o mediante contratos de suministro.
@@ -9122,6 +11448,13 @@ Sistema de seguimiento y control de expedientes, tareas y responsables dentro de
 
 - **Se estudia en:** [78](../curriculum/modulos/modulo-78.md)
 
+### gestión de interés particular
+
+Actividad no remunerada destinada a promover, defender o representar un interés particular para influir en decisiones públicas, sujeta a los deberes que la ley le imponga.
+
+- **No confundir con:** Lobby, que se caracteriza por ser remunerado.
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md), [16](../curriculum/modulos/modulo-16.md)
+
 ### gestión de negocios ajenos
 
 Cuasicontrato en el que una persona administra sin mandato los negocios de otra, quedando ambas obligadas recíprocamente.
@@ -9146,6 +11479,25 @@ Proceso de identificación, reducción y manejo de riesgos que incluye prevenci�
 
 - **Se estudia en:** [94](../curriculum/modulos/modulo-94.md)
 
+### gestión pendiente
+
+Asunto en tramitación ante un tribunal en el cual el precepto impugnado puede aplicarse y resultar decisivo.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [11](../curriculum/modulos/modulo-11.md)
+
+### gestor de intereses particulares
+
+Persona natural o jurídica que, sin remuneración, gestiona intereses particulares ante autoridades obligadas a registrar esas audiencias.
+
+- **No confundir con:** Lobbista, que actúa a cambio de pago.
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
+
+### gestor de referencias
+
+Aplicación que almacena metadatos bibliográficos y genera citas y listas según un estilo; sus resultados deben revisarse.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### giro de impuestos
 
 Orden de cobro de una suma determinada que emite la administración tributaria, por sí o previa liquidación, para exigir el pago de un tributo o multa.
@@ -9157,6 +11509,18 @@ Orden de cobro de una suma determinada que emite la administración tributaria, 
 Masa de hielo permanente con valor ecosistémico e hídrico, cuyo régimen de protección en el ordenamiento chileno es materia de debate y regulación en evolución. PENDIENTE DE VERIFICAR la norma vigente.
 
 - **Se estudia en:** [57](../curriculum/modulos/modulo-57.md), [58](../curriculum/modulos/modulo-58.md)
+
+### glosa
+
+Anotación interlineal o marginal con que los juristas medievales explicaban el sentido de un texto de autoridad.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md), [06](../curriculum/modulos/modulo-06.md)
+
+### glosa ordinaria
+
+Colección de glosas que alcanzó autoridad general, como la de Acursio sobre el derecho justinianeo.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
 
 ### glosadores
 
@@ -9231,11 +11595,29 @@ Participación del trabajador en utilidades o beneficio equivalente, pagada seg�
 
 - **Se estudia en:** [44](../curriculum/modulos/modulo-44.md)
 
+### gratuidad educacional financiada por el Estado
+
+Régimen en que el financiamiento público permite acceder a la educación sin cobro a las familias o estudiantes en los casos previstos.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### gratuidad en educación superior
 
 Política de financiamiento que cubre aranceles y matrícula para estudiantes que cumplen requisitos de acceso e instituciones adheridas.
 
 - **Se estudia en:** [61](../curriculum/modulos/modulo-61.md)
+
+### gravamen especial
+
+Tributo o carga diferenciada impuesta a una actividad o territorio determinado, que exige fundamento normativo.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
+### gravedad de un defecto
+
+Medida de la incidencia de un defecto en la validez o utilidad de un trabajo.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md), [05](../curriculum/modulos/modulo-05.md), [06](../curriculum/modulos/modulo-06.md), [10](../curriculum/modulos/modulo-10.md), [11](../curriculum/modulos/modulo-11.md), [14](../curriculum/modulos/modulo-14.md)
 
 ### grooming
 
@@ -9254,6 +11636,12 @@ Conjunto de unidades no expuestas al tratamiento estudiado, usado para estimar q
 Conjunto de sociedades con relaciones de propiedad o de dirección común.
 
 - **Se estudia en:** [47](../curriculum/modulos/modulo-47.md)
+
+### grupos intermedios
+
+Asociaciones y comunidades mediante las cuales se organiza la sociedad y a las que se reconoce autonomía para sus fines propios.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
 
 ### guarda
 
@@ -9294,11 +11682,24 @@ Activo de la sociedad conyugal, formado por los bienes que ingresan a ella, como
 
 - **Se estudia en:** [23](../curriculum/modulos/modulo-23.md)
 
+### hallazgo
+
+Resultado documentado de una revisión o auditoría que señala un problema, su ubicación, sus razones y su gravedad.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md), [05](../curriculum/modulos/modulo-05.md), [07](../curriculum/modulos/modulo-07.md), [13](../curriculum/modulos/modulo-13.md)
+
 ### hash
 
 Resultado de una función criptográfica usada para comprobar la integridad de la evidencia digital.
 
 - **Se estudia en:** [42](../curriculum/modulos/modulo-42.md)
+
+### hecho acreditado
+
+Enunciado sobre lo ocurrido que el decisor tiene por establecido según la prueba y los criterios de valoración aplicables.
+
+- **No confundir con:** Con la mera alegación.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md), [04](../curriculum/modulos/modulo-04.md)
 
 ### hecho controvertido
 
@@ -9336,11 +11737,23 @@ Hecho que guarda relación lógica con la pretensión o la defensa y puede influ
 
 - **Se estudia en:** [75](../curriculum/modulos/modulo-75.md)
 
+### hecho relevante
+
+Circunstancia fáctica que incide en la aplicación de una norma, a diferencia del hecho distractor, que parece importar pero no altera la respuesta.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md), [09](../curriculum/modulos/modulo-09.md)
+
 ### hechos relevantes
 
 Circunstancias fácticas que inciden en la aplicación de una norma o en la decisión, distinguidas de los detalles meramente narrativos.
 
 - **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
+### hegemonía
+
+Concepto asociado a Gramsci sobre la dirección de una sociedad mediante el consenso cultural además de la coacción.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
 
 ### heredero
 
@@ -9384,6 +11797,12 @@ Lesión en que predomina la profundidad sobre el orificio externo, causada por u
 Forma de solucionar un conflicto por decisión de un tercero a quien las partes se someten, como el juez o el árbitro.
 
 - **Se estudia en:** [28](../curriculum/modulos/modulo-28.md)
+
+### heteronomía
+
+Rasgo de una norma cuya obligatoriedad no depende de que el destinatario la haya dictado o aceptado.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
 
 ### hidrocarburo
 
@@ -9441,9 +11860,21 @@ Conjunto de antecedentes del proceso legislativo, como mensajes, informes y acta
 
 - **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md)
 
+### historia fidedigna de la ley
+
+Registro de mensajes, informes y debates de la tramitación que sirve para conocer el sentido y propósito de un precepto.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [02](../curriculum/modulos/modulo-02.md), [04](../curriculum/modulos/modulo-04.md), [08](../curriculum/modulos/modulo-08.md)
+
 ### historia procesal
 
 Relación sucinta de las actuaciones y resoluciones previas de un asunto y de los recursos que lo llevaron ante el tribunal que decide.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
+### hito
+
+Logro o fecha de referencia que permite verificar el avance de un proyecto.
 
 - **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
 
@@ -9452,6 +11883,12 @@ Relación sucinta de las actuaciones y resoluciones previas de un asunto y de lo
 Momento verificable de un plan de trabajo, asociado a un entregable o decisión, que permite medir avance y corregir desviaciones.
 
 - **Se estudia en:** [83](../curriculum/modulos/modulo-83.md)
+
+### hoja de estilo
+
+Registro de las convenciones adoptadas en un documento para mantenerlas de manera uniforme.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
 
 ### hoja de hechos
 
@@ -9464,6 +11901,12 @@ Documento de trabajo que sistematiza los hechos del caso distinguiendo los acred
 Registro de control de obligaciones derivadas de sentencias o acuerdos, con responsable, vencimiento, estado, respaldo de cumplimiento y acciones pendientes.
 
 - **Se estudia en:** [83](../curriculum/modulos/modulo-83.md)
+
+### holgura
+
+Margen incorporado a un plan para absorber retrasos sin afectar la fecha final.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
 
 ### homicidio calificado
 
@@ -9521,6 +11964,12 @@ Impresión visible dejada por contacto con una sustancia o sobre una superficie 
 - **No confundir con:** No confundir con huella latente.
 - **Se estudia en:** [37](../curriculum/modulos/modulo-37.md)
 
+### humanismo jurídico
+
+Movimiento del Renacimiento que aplicó la filología y la historia al estudio del derecho romano, criticando a glosadores y comentaristas.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
 ### humedal
 
 Extensión de terreno de naturaleza acuática temporal o permanente que cumple funciones ecológicas relevantes y que puede gozar de protección específica, incluida su calidad de sitio protegido o urbano según la normativa aplicable.
@@ -9536,11 +11985,31 @@ Delito contra la propiedad que consiste en apropiarse de cosa mueble ajena, sin 
 
 ## I
 
+### ideas matrices
+
+Núcleo temático y objetivos fundamentales de un proyecto de ley, que limitan la admisibilidad de indicaciones y observaciones ajenas a ellos.
+
+- **No confundir con:** Fundamentos o mensaje: explican el proyecto en términos más amplios.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
+
 ### identidad de género
 
 Experiencia personal del género, que puede o no corresponder con el sexo asignado al nacer.
 
 - **Se estudia en:** [86](../curriculum/modulos/modulo-86.md)
+
+### identidad digital
+
+Conjunto de atributos y mecanismos de autenticación que permiten identificar a una persona en sistemas electrónicos oficiales.
+
+- **No confundir con:** Firma electrónica, que vincula a la persona con un documento.
+- **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
+
+### ideología jurídica
+
+En la crítica jurídica, conjunto de representaciones que justifica relaciones de poder mostrándolas como neutrales o necesarias.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
 
 ### ignorantia juris non excusat
 
@@ -9572,6 +12041,12 @@ Principio constitucional que exige que la carga tributaria se distribuya con cri
 
 - **Se estudia en:** [51](../curriculum/modulos/modulo-51.md)
 
+### ilusión de saber
+
+Sesgo metacognitivo en que la familiaridad o fluidez de un material se interpreta como capacidad de recordarlo y aplicarlo; también llamado ilusión de dominio o de fluidez.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
 ### Ilustración jurídica
 
 Movimiento intelectual que criticó la dispersión normativa y los privilegios, promoviendo leyes generales, sistemáticas y racionales.
@@ -9583,6 +12058,12 @@ Movimiento intelectual que criticó la dispersión normativa y los privilegios, 
 Copia bit a bit de un medio de almacenamiento, realizada para preservar y analizar la evidencia.
 
 - **Se estudia en:** [42](../curriculum/modulos/modulo-42.md)
+
+### imagen mental
+
+Construcción imaginada que se asocia a un contenido para facilitar su codificación y posterior evocación.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
 
 ### impacto ambiental
 
@@ -9707,6 +12188,13 @@ Capacidad de comprender el carácter ilícito del hecho y de determinarse confor
 - **No confundir con:** No es sinónimo de culpabilidad: la imputabilidad es solo uno de sus presupuestos.
 - **Se estudia en:** [30](../curriculum/modulos/modulo-30.md), [39](../curriculum/modulos/modulo-39.md)
 
+### imputación (en la teoría del Derecho)
+
+Relación normativa, distinta de la causalidad, que atribuye una consecuencia debida a la verificación de un supuesto.
+
+- **No confundir con:** Con la imputación penal de un hecho a una persona.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md), [14](../curriculum/modulos/modulo-14.md)
+
 ### imputación objetiva
 
 Criterio normativo que complementa la causalidad: un resultado es atribuible a la conducta si esta creó o aumentó un riesgo jurídicamente desaprobado que se concretó en el resultado, dentro del alcance de la norma. Excluye, por ejemplo, riesgos permitidos y la propia responsabilidad de la víctima.
@@ -9718,6 +12206,19 @@ Criterio normativo que complementa la causalidad: un resultado es atribuible a l
 Persona a quien se atribuye participación en un hecho punible, desde la primera actuación del procedimiento dirigida en su contra hasta la terminación del proceso. Goza de la presunción de inocencia.
 
 - **Se estudia en:** [33](../curriculum/modulos/modulo-33.md)
+
+### in solidum
+
+Locución que indica que cada uno de varios deudores puede ser obligado al pago íntegro de la prestación.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
+### inadmisibilidad de la oferta
+
+Declaración por la que una oferta se excluye de la evaluación por incumplir requisitos establecidos en la normativa o en las bases.
+
+- **No confundir con:** Licitación desierta; y una mala puntuación.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
 
 ### inaplicabilidad por inconstitucionalidad
 
@@ -9798,11 +12299,31 @@ Evento que afecta la confidencialidad, integridad o disponibilidad de la informa
 
 - **Se estudia en:** [80](../curriculum/modulos/modulo-80.md)
 
+### inciso
+
+Subdivisión de un artículo separada por punto aparte, que puede citarse de manera independiente.
+
+- **No confundir con:** Con el numeral o la letra.
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md), [06](../curriculum/modulos/modulo-06.md)
+
+### incitación
+
+Conducta que instiga a otros a cometer actos ilícitos, violentos o discriminatorios y que puede quedar fuera de la protección de la expresión.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### inclusión laboral de personas con discapacidad
 
 Régimen que impone a ciertos empleadores obligaciones de contratación, ajustes razonables y no discriminación respecto de personas con discapacidad, con fiscalización administrativa.
 
 - **Se estudia en:** [44](../curriculum/modulos/modulo-44.md)
+
+### incompatibilidad de normas
+
+Antinomia que impide la aplicación simultánea de dos disposiciones y exige resolverla con criterios de jerarquía, especialidad o temporalidad.
+
+- **No confundir con:** No confundir con las incompatibilidades de cargos.
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md), [11](../curriculum/modulos/modulo-11.md), [12](../curriculum/modulos/modulo-12.md), [15](../curriculum/modulos/modulo-15.md)
 
 ### incompetencia
 
@@ -9810,11 +12331,24 @@ Excepción o declaración que sostiene que el tribunal no tiene competencia para
 
 - **Se estudia en:** [26](../curriculum/modulos/modulo-26.md)
 
+### incomunicación
+
+Medida excepcional que limita la comunicación de un privado de libertad, sin afectar las garantías que la ley le reserva.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### incomunicación del testigo
 
 Medida para que el testigo declare con sus propios recuerdos y no influido por otros. No se confunde con la incomunicación de un detenido o imputado. En declaraciones remotas exige controles adicionales: cómo se aseguran y certifican, a verificar.
 
 - **Se estudia en:** [74](../curriculum/modulos/modulo-74.md), [79](../curriculum/modulos/modulo-79.md)
+
+### inconstitucionalidad
+
+Vicio de una norma que contradice la Constitución en su forma o contenido y cuya declaración corresponde al órgano competente.
+
+- **No confundir con:** Con la inaplicabilidad, limitada a una gestión concreta.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [04](../curriculum/modulos/modulo-04.md), [11](../curriculum/modulos/modulo-11.md), [14](../curriculum/modulos/modulo-14.md)
 
 ### inconstitucionalidad con efecto general
 
@@ -9828,6 +12362,19 @@ Declaración por el Tribunal Constitucional de que un precepto legal es contrari
 Términos estandarizados de la Cámara de Comercio Internacional que distribuyen entre vendedor y comprador costos, riesgos y obligaciones de entrega en el transporte de mercaderías. Se incorporan por voluntad de las partes.
 
 - **Se estudia en:** [71](../curriculum/modulos/modulo-71.md)
+
+### inculpado
+
+Sujeto contra quien se dirige una imputación en un procedimiento disciplinario o sancionatorio, amparado por las garantías de defensa mientras no se resuelva.
+
+- **No confundir con:** Sancionado o condenado.
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
+
+### indefensión
+
+Privación efectiva de la posibilidad de alegar o probar, con perjuicio para los intereses de una parte.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### indemnidad sexual
 
@@ -9883,11 +12430,30 @@ Propiedad de dos eventos cuando la ocurrencia de uno no altera la probabilidad d
 
 - **Se estudia en:** [93](../curriculum/modulos/modulo-93.md)
 
+### indeterminación del Derecho
+
+Situación en que el texto y las reglas no fijan una única solución por vaguedad, ambigüedad o conflictos.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md), [05](../curriculum/modulos/modulo-05.md)
+
 ### indicación geográfica
 
 Signo que identifica un producto como originario de una zona cuya calidad o reputación se debe a ese origen.
 
 - **Se estudia en:** [62](../curriculum/modulos/modulo-62.md)
+
+### indicación parlamentaria
+
+Enmienda formulada durante la tramitación legislativa por quienes están facultados, sobre materias relacionadas con las ideas matrices del proyecto.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md), [12](../curriculum/modulos/modulo-12.md)
+
+### indicador de argumento
+
+Expresión lingüística que señala la función de premisa o conclusión de un enunciado.
+
+- **No confundir con:** Con los indicadores de desempeño.
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
 
 ### indicador de desempeño
 
@@ -9957,17 +12523,36 @@ Gracia que remite o reduce una pena, concedida en los casos que la ley permite.
 
 - **Se estudia en:** [43](../curriculum/modulos/modulo-43.md)
 
+### inexcusabilidad
+
+Principio según el cual el tribunal, requerido dentro de su competencia, debe decidir aun cuando falte ley que resuelva el asunto.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [04](../curriculum/modulos/modulo-04.md), [12](../curriculum/modulos/modulo-12.md)
+
 ### inexigibilidad de otra conducta
 
 Fundamento general de varias causas de exculpación: en circunstancias extraordinarias no se puede exigir al autor un comportamiento conforme a derecho, por lo que se excluye o disminuye la culpabilidad.
 
 - **Se estudia en:** [30](../curriculum/modulos/modulo-30.md)
 
+### inexistencia del acto
+
+Categoría doctrinal que niega existencia jurídica al acto carente de un elemento esencial, distinta de la nulidad, que supone un acto existente pero viciado.
+
+- **No confundir con:** Nulidad o invalidez.
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
+
 ### infanticidio
 
 Delito contra la vida en que se mata a un niño dentro de las primeras horas o días tras el parto, según el tipo penal. Su vigencia y su alcance deben verificarse en el texto legal vigente.
 
 - **Se estudia en:** [32](../curriculum/modulos/modulo-32.md)
+
+### inferencia
+
+Operación por la que se obtiene una conclusión a partir de premisas que la justifican con mayor o menor fuerza.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
 
 ### información posterior engañosa
 
@@ -10011,6 +12596,12 @@ Documento pericial que registra hallazgos externos e internos, resultados de ex�
 
 - **Se estudia en:** [38](../curriculum/modulos/modulo-38.md)
 
+### informe de comisión
+
+Documento de una comisión legislativa que expone la discusión, las opiniones oídas y los acuerdos sobre un proyecto.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
+
 ### informe de fondo
 
 Informe en que la Comisión Interamericana establece si hubo violación de la Convención y formula recomendaciones al Estado. Si no se cumplen, el caso puede ser sometido a la Corte Interamericana.
@@ -10022,6 +12613,12 @@ Informe en que la Comisión Interamericana establece si hubo violación de la Co
 Prueba pericial en que un especialista en una ciencia o técnica emite un informe fundado sobre materias que requieren conocimientos especiales.
 
 - **Se estudia en:** [26](../curriculum/modulos/modulo-26.md)
+
+### informe en derecho y técnico
+
+Escrito que analiza antecedentes y entrega conclusiones fundadas a quien debe decidir, sin reemplazar esa decisión.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md), [10](../curriculum/modulos/modulo-10.md), [12](../curriculum/modulos/modulo-12.md), [13](../curriculum/modulos/modulo-13.md)
 
 ### informe pericial
 
@@ -10115,6 +12712,12 @@ Pena que priva o suspende al condenado de cargos públicos, derechos políticos 
 
 - **Se estudia en:** [31](../curriculum/modulos/modulo-31.md)
 
+### iniciativa de ley
+
+Facultad y acto de presentar un proyecto ante el Congreso, que corresponde al Presidente o a parlamentarios según la materia.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
+
 ### iniciativa exclusiva
 
 Reserva en favor del Presidente de la República para originar proyectos sobre determinados asuntos, como los relativos a la administración financiera del Estado, según fija la Constitución.
@@ -10144,6 +12747,12 @@ Exención de responsabilidad penal para quienes no han alcanzado la edad mínima
 Sujeto que carece de la capacidad de culpabilidad por causa legal, como la enajenación mental, la privación de razón o la minoría de edad. No se le impone pena, aunque puede quedar sometido a medidas de seguridad o a un régimen especial.
 
 - **Se estudia en:** [30](../curriculum/modulos/modulo-30.md), [39](../curriculum/modulos/modulo-39.md)
+
+### injerto en una cita
+
+Alteración de una reproducción literal mediante la inserción no advertida de texto que no está en la fuente.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
 
 ### injuria
 
@@ -10224,6 +12833,13 @@ Trámite judicial que la ley exige para validar ciertas donaciones; su régimen 
 
 - **Se estudia en:** [20](../curriculum/modulos/modulo-20.md)
 
+### insistencia del Congreso
+
+Ratificación por el Congreso de un texto observado por el Presidente, mediante el quórum agravado que la Constitución exige.
+
+- **No confundir con:** No confundir con el decreto de insistencia administrativo.
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md), [11](../curriculum/modulos/modulo-11.md), [12](../curriculum/modulos/modulo-12.md), [15](../curriculum/modulos/modulo-15.md)
+
 ### insolvencia
 
 Estado en que el patrimonio no alcanza para cumplir las obligaciones exigibles.
@@ -10254,17 +12870,70 @@ Fiscalización técnica de la ejecución de una obra conforme al proyecto, exigi
 
 - **Se estudia en:** [59](../curriculum/modulos/modulo-59.md)
 
+### inspector fiscal
+
+Persona designada por el organismo contratante para fiscalizar la ejecución del contrato, con las facultades que las bases y la normativa le asignen.
+
+- **No confundir con:** Inspector del Trabajo.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
+
+### institución jurídica
+
+Conjunto de normas que regulan de manera unitaria una relación o figura típica, como el contrato, la propiedad o la familia.
+
+- **No confundir con:** Con una institución en sentido de organismo o entidad.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [06](../curriculum/modulos/modulo-06.md)
+
+### Instituciones (manual romano)
+
+Obra didáctica que expone de forma elemental el derecho; la de Justiniano se inspiró en Gayo y tuvo vigencia normativa.
+
+- **No confundir con:** Con las instituciones jurídicas.
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
+### instituciones representativas indígenas
+
+Organizaciones y autoridades a través de las cuales un pueblo indígena decide y se relaciona, según sus propias formas.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### Instituta de Justiniano
 
 Obra elemental del Corpus Iuris Civilis, con fuerza normativa, que ordena las materias para la formación de los estudiantes.
 
 - **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
 
+### instrucción administrativa
+
+Directriz que un órgano superior imparte a sus subordinados sobre la forma de ejercer sus funciones, con eficacia principalmente interna.
+
+- **No confundir con:** Con el reglamento, que obliga también a terceros.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [12](../curriculum/modulos/modulo-12.md), [13](../curriculum/modulos/modulo-13.md), [14](../curriculum/modulos/modulo-14.md)
+
+### instrucción general
+
+Acto de alcance general con el que un órgano competente orienta y obliga en la aplicación de una ley, sin poder modificarla.
+
+- **No confundir con:** La ley o el reglamento, de rango superior.
+- **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
+
+### instrucción o prompt
+
+Entrada en lenguaje natural u otro formato con la que se orienta la respuesta de un modelo generativo.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### instructor del procedimiento
 
 Funcionario encargado de dirigir la investigación y reunir antecedentes antes de la decisión sancionatoria.
 
 - **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
+
+### instrumentalización de la persona
+
+Trato que desconoce el valor propio de la persona al emplearla como mero instrumento de objetivos ajenos.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
 
 ### instrumento colectivo
 
@@ -10290,6 +12959,13 @@ Documento autorizado con las solemnidades legales por funcionario competente, co
 
 - **Se estudia en:** [29](../curriculum/modulos/modulo-29.md)
 
+### integración del Derecho
+
+Operación por la que el aplicador suple la falta de norma recurriendo a la analogía, los principios o la equidad.
+
+- **No confundir con:** Con la interpretación, que presupone un texto.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [02](../curriculum/modulos/modulo-02.md), [03](../curriculum/modulos/modulo-03.md), [04](../curriculum/modulos/modulo-04.md), [05](../curriculum/modulos/modulo-05.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md), [09](../curriculum/modulos/modulo-09.md), [10](../curriculum/modulos/modulo-10.md), [13](../curriculum/modulos/modulo-13.md), [14](../curriculum/modulos/modulo-14.md), [15](../curriculum/modulos/modulo-15.md)
+
 ### integración horizontal
 
 Concentración entre empresas del mismo nivel de la cadena productiva, que puede reducir la competencia y estar sujeta a control de fusiones.
@@ -10308,17 +12984,42 @@ Operación entre agentes de distintas etapas de una misma cadena productiva, que
 
 - **Se estudia en:** [56](../curriculum/modulos/modulo-56.md)
 
+### integridad física
+
+Dimensión del derecho a la integridad personal que protege contra lesiones y atentados corporales.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
+### integridad psíquica
+
+Dimensión del derecho a la integridad personal que protege contra daños a la salud mental y sufrimientos psicológicos.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### inteligencia artificial
 
 Sistemas computacionales que realizan tareas de análisis, predicción o generación de contenido. Su uso jurídico exige verificación humana.
 
 - **Se estudia en:** [77](../curriculum/modulos/modulo-77.md), [80](../curriculum/modulos/modulo-80.md)
 
+### inteligencia artificial generativa
+
+Sistema computacional entrenado con datos que genera contenido nuevo y plausible, sin garantía de veracidad.
+
+- **No confundir con:** No es una fuente y sus salidas deben verificarse.
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### intercambio de información tributaria
 
 Mecanismo previsto en convenios y acuerdos por el cual administraciones tributarias de diferentes Estados se transmiten información relevante para determinar impuestos y combatir la evasión, con resguardos de confidencialidad.
 
 - **Se estudia en:** [51](../curriculum/modulos/modulo-51.md)
+
+### intercepción de comunicaciones
+
+Captura o registro de un mensaje en tránsito por un tercero, que solo es lícita en los casos y formas que la ley autoriza.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### interceptación de comunicaciones
 
@@ -10338,6 +13039,12 @@ Juicio sumario destinado a conservar o recuperar la posesión de bienes raíces 
 
 - **Se estudia en:** [27](../curriculum/modulos/modulo-27.md)
 
+### interés actual
+
+Requisito de legitimación según el cual la afectación invocada debe ser vigente y no meramente eventual o pasada.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### interés asegurable
 
 Interés económico legítimo del asegurado en que el siniestro no ocurra. Es requisito de validez en seguros de daños.
@@ -10355,6 +13062,19 @@ Forma de cálculo en que los intereses se capitalizan y generan nuevos intereses
 Interés pactado por las partes en un contrato de crédito, sujeto a límites legales que impiden que se supere el máximo permitido. Su regulación debe verificarse en la norma vigente.
 
 - **Se estudia en:** [54](../curriculum/modulos/modulo-54.md)
+
+### interés general
+
+Concepto jurídico que designa el interés de la colectividad y que sirve para justificar y limitar el ejercicio de potestades.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [15](../curriculum/modulos/modulo-15.md)
+
+### interés legítimo
+
+Base de licitud fundada en un interés real y lícito del responsable o de un tercero, que no puede prevalecer sobre los derechos del titular y debe ponderarse.
+
+- **No confundir con:** Consentimiento, que es otra base.
+- **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
 
 ### interés máximo convencional
 
@@ -10393,6 +13113,18 @@ Elementos centrales de la negociación: necesidades subyacentes y opciones fuera
 
 - **Se estudia en:** [95](../curriculum/modulos/modulo-95.md)
 
+### interferencia de memoria
+
+Fenómeno por el que un aprendizaje dificulta la recuperación de otro semejante.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
+### interioridad
+
+Rasgo atribuido a la moral según el cual importan la intención y la adhesión del sujeto, además de su conducta visible.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
 ### intermediario digital
 
 Prestador de servicios de la sociedad de la información que transmite o aloja contenidos creados por terceros.
@@ -10411,6 +13143,12 @@ Hospitalización de una persona con trastorno mental sin su consentimiento, solo
 
 - **Se estudia en:** [60](../curriculum/modulos/modulo-60.md)
 
+### interoperabilidad
+
+Aptitud de sistemas y organizaciones para compartir datos y utilizarlos con significado consistente, mediante estándares y acuerdos comunes.
+
+- **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
+
 ### interpelación
 
 Mecanismo de fiscalización de la Cámara de Diputados por el cual se cita a un ministro de Estado para que responda preguntas relativas a materias vinculadas con su cartera.
@@ -10422,6 +13160,32 @@ Mecanismo de fiscalización de la Cámara de Diputados por el cual se cita a un 
 Organización internacional de cooperación entre policías; no tiene agentes propios con poder de detener en Chile, lo que corresponde a las policías nacionales. Opera por canales formales e informales y no sustituye la cooperación judicial.
 
 - **Se estudia en:** [40](../curriculum/modulos/modulo-40.md)
+
+### interpolación
+
+Alteración introducida en un texto antiguo al incorporarlo a una compilación, detectable por la crítica textual.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
+### interpretación armonizadora
+
+Criterio que busca un sentido compatible de disposiciones aparentemente contradictorias sin contrariar su texto claro.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### interpretación auténtica
+
+Fijación del sentido de una ley por el mismo órgano que puede dictarla, con efecto general.
+
+- **No confundir con:** Con la interpretación judicial.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [09](../curriculum/modulos/modulo-09.md)
+
+### interpretación conforme a la Constitución
+
+Criterio según el cual, entre los sentidos posibles de un texto, debe preferirse el compatible con la Constitución, sin forzar su letra.
+
+- **No confundir con:** Con declarar inconstitucional la norma.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [09](../curriculum/modulos/modulo-09.md), [10](../curriculum/modulos/modulo-10.md)
 
 ### interpretación constitucional
 
@@ -10446,6 +13210,26 @@ Operación por la cual se fija el sentido y alcance de una norma para su aplicac
 Operación que fija el sentido y alcance de las cláusulas contractuales, guiada por la intención común de las partes y las reglas de interpretación del Código Civil.
 
 - **Se estudia en:** [18](../curriculum/modulos/modulo-18.md), [20](../curriculum/modulos/modulo-20.md)
+
+### interpretación extensiva
+
+Interpretación que atribuye al texto un alcance mayor que el aparente, dentro de sus sentidos posibles.
+
+- **No confundir con:** Con la analogía, que aplica la regla a un caso no comprendido.
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### interpretación judicial
+
+Atribución de sentido a una norma por un tribunal al decidir un asunto, con efecto limitado, por regla general, a esa causa.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
+### interpretación jurídica
+
+Actividad de determinar el significado de enunciados normativos mediante criterios gramatical, histórico, sistemático y teleológico.
+
+- **No confundir con:** No equivale a crear libremente una regla.
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
 
 ### intérprete intercultural
 
@@ -10478,6 +13262,12 @@ Intervalo construido por un procedimiento que, repetido muchas veces, contendrí
 - **No confundir con:** No es la probabilidad de que ese intervalo concreto contenga el valor.
 - **Se estudia en:** [93](../curriculum/modulos/modulo-93.md)
 
+### intervalo de repaso
+
+Lapso programado entre dos prácticas de un mismo contenido, que suele ampliarse a medida que el recuerdo se consolida.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
 ### intervalo posmortem
 
 Lapso estimado entre el fallecimiento y el examen, expresado como rango por la variabilidad de los indicadores.
@@ -10490,12 +13280,25 @@ Sujetos procesales con facultades reconocidas por el Código Procesal Penal en e
 
 - **Se estudia en:** [33](../curriculum/modulos/modulo-33.md), [35](../curriculum/modulos/modulo-35.md)
 
+### intimación de la orden
+
+Acto de dar a conocer en forma legal una orden de detención u otra decisión a quien afecta.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### invalidación de actos administrativos
 
 Facultad de la Administración de dejar sin efecto, previa audiencia del interesado y dentro del plazo legal, un acto contrario a derecho, que se distingue de la revocación por mérito.
 
 - **No confundir con:** Se confunde con la revocación, que se basa en razones de conveniencia.
 - **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
+
+### inventario
+
+Relación exhaustiva de los elementos pertinentes a una tarea, como materias, entregas o normas que sostienen un trabajo.
+
+- **No confundir con:** No confundir con el inventario de bienes del derecho sucesorio.
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md), [08](../curriculum/modulos/modulo-08.md)
 
 ### inventario de componentes de software
 
@@ -10520,6 +13323,18 @@ Aporte de capital o activos por un inversionista de un Estado en la economía de
 Inversionista individual que aporta capital en etapas iniciales. Suele aportar además experiencia y contactos, y se incorpora al emprendimiento mediante aumento de capital o instrumento convertible.
 
 - **Se estudia en:** [49](../curriculum/modulos/modulo-49.md)
+
+### inversor de sentido
+
+Partícula negativa, excluyente o adversativa cuya omisión altera el contenido de un enunciado normativo.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
+### investidura regular
+
+Acceso a una función pública mediante el nombramiento o elección válidos y vigentes, requisito de validez de los actos del órgano.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [09](../curriculum/modulos/modulo-09.md), [12](../curriculum/modulos/modulo-12.md)
 
 ### investigación cualitativa
 
@@ -10551,6 +13366,12 @@ Investigación que recoge y analiza datos sobre la aplicación del Derecho, por 
 
 - **Se estudia en:** [07](../curriculum/modulos/modulo-07.md), [92](../curriculum/modulos/modulo-92.md)
 
+### investigación histórica del derecho
+
+Indagación sobre el origen y la evolución de normas e instituciones a partir de fuentes situadas en su época.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### investigación interna
 
 Procedimiento por el que una organización indaga hechos eventualmente ilícitos respetando derechos de las personas.
@@ -10562,6 +13383,13 @@ Procedimiento por el que una organización indaga hechos eventualmente ilícitos
 Actividad metódica de indagación sobre normas, doctrina, jurisprudencia o fenómenos jurídicos, con método explícito y fuentes verificables.
 
 - **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
+### investigación sumaria
+
+Procedimiento disciplinario de tramitación simplificada destinado a verificar hechos y determinar responsabilidades administrativas de menor complejidad o gravedad.
+
+- **No confundir con:** Sumario administrativo, más formal.
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md), [14](../curriculum/modulos/modulo-14.md)
 
 ### inviolabilidad de las comunicaciones
 
@@ -10694,11 +13522,23 @@ Autoridad designada en estados de excepción para conducir fuerzas en el territo
 
 - **Se estudia en:** [89](../curriculum/modulos/modulo-89.md)
 
+### jefe superior de servicio
+
+Funcionario que ejerce la dirección superior de un servicio, con las facultades de organización y administración que la ley le asigna, y responde de su gestión.
+
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
+
 ### jerarquía administrativa
 
 Estructura de subordinación en que el superior imparte instrucciones, controla y puede revisar los actos del inferior, con deber de obediencia dentro de los límites legales.
 
 - **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
+
+### jerarquía de información
+
+Disposición del contenido de modo que las conclusiones, deberes y plazos relevantes precedan a los detalles de apoyo.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
 ### jerarquía de las normas
 
@@ -10748,6 +13588,18 @@ Juez que en el proceso penal chileno controla la legalidad de la investigación,
 
 - **Se estudia en:** [33](../curriculum/modulos/modulo-33.md), [43](../curriculum/modulos/modulo-43.md)
 
+### juez Hércules
+
+Modelo ideal con que Dworkin ilustra cómo debería buscarse la mejor respuesta coherente con los principios del Derecho.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
+### juez imparcial
+
+Garantía de que quien juzga carezca de interés, vínculo o predisposición que comprometa su neutralidad.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### juez natural
 
 Garantía de que el órgano que juzga debe estar previamente establecido por la ley y su competencia determinada antes del hecho, lo que prohíbe comisiones especiales o tribunales ad hoc.
@@ -10778,11 +13630,37 @@ Procedimiento especial en que el Fisco es demandado o demandante, sujeto a regla
 
 - **Se estudia en:** [27](../curriculum/modulos/modulo-27.md)
 
+### juicio de idoneidad
+
+Subprincipio de la proporcionalidad que exige que la medida sea apta para contribuir a un fin legítimo.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
+### juicio de necesidad
+
+Subprincipio de la proporcionalidad que exige elegir la medida menos lesiva entre las igualmente idóneas.
+
+- **No confundir con:** Con el estado de necesidad.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
 ### juicio de oposición minero
 
 Contienda en que un tercero se opone a la constitución de una concesión por afectar derechos anteriores o por defectos del procedimiento.
 
 - **Se estudia en:** [58](../curriculum/modulos/modulo-58.md)
+
+### juicio de residencia
+
+Procedimiento indiano y castellano para examinar la conducta de una autoridad al término de sus funciones y recibir reclamos.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
+### juicio de valor
+
+Afirmación que atribuye valor o disvalor y cuya justificación exige explicitar criterios.
+
+- **No confundir con:** Con el juicio de hecho.
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
 
 ### juicio ejecutivo
 
@@ -10801,6 +13679,13 @@ Etapa central del proceso penal, oral y pública, donde las partes presentan y d
 Valoración pública de un asunto pendiente, construida por medios o redes, que puede afectar la presunción de inocencia, la imparcialidad y la memoria de los testigos.
 
 - **Se estudia en:** [81](../curriculum/modulos/modulo-81.md)
+
+### juicio político
+
+Procedimiento en que una cámara formula la acusación y otra la resuelve, por causales definidas, con la destitución como consecuencia principal.
+
+- **No confundir con:** Juicio penal: no impone por sí una pena.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
 
 ### junta de accionistas
 
@@ -10863,6 +13748,13 @@ Aplicación de métodos cuantitativos y estadísticos al estudio de decisiones j
 
 - **Se estudia en:** [92](../curriculum/modulos/modulo-92.md), [93](../curriculum/modulos/modulo-93.md)
 
+### jurisconsulto
+
+Persona versada en Derecho que emite dictámenes y elabora doctrina, figura central del derecho romano clásico.
+
+- **No confundir con:** Con el juez.
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
 ### jurisconsultos romanos
 
 Juristas cuya actividad de respuesta a consultas, asistencia y escritura doctrinal dio forma técnica al Derecho romano.
@@ -10892,6 +13784,13 @@ Principio que habilita a un Estado a investigar y sancionar crímenes de interé
 Conjunto de decisiones de los tribunales que interpretan y aplican el Derecho. En Chile, por regla general, no obliga formalmente en casos futuros, pero tiene gran valor persuasivo.
 
 - **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md)
+
+### jurisprudencia administrativa
+
+Conjunto de interpretaciones contenidas en los dictámenes de los órganos administrativos competentes, obligatorias para sus destinatarios en los casos que la ley señala.
+
+- **No confundir con:** Jurisprudencia judicial.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
 
 ### jurisprudencia (civil law)
 
@@ -10923,11 +13822,30 @@ Enfoque que reclama distribución equitativa de cargas y beneficios ambientales,
 
 - **Se estudia en:** [57](../curriculum/modulos/modulo-57.md)
 
+### justicia correctiva
+
+Especie de justicia que restablece la situación entre las partes afectada por un ilícito o un intercambio desigual.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
+### justicia distributiva
+
+Especie de justicia que regula la asignación de beneficios y cargas según un criterio de merecimiento, necesidad o igualdad.
+
+- **No confundir con:** Con la justicia correctiva.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
 ### justicia militar
 
 Jurisdicción especial que conoce de delitos de naturaleza militar y de infracciones de la disciplina militar. Su competencia respecto de civiles y menores de edad fue limitada por ley (PENDIENTE DE VERIFICAR la norma vigente) y responde además a estándares constitucionales e interamericanos.
 
 - **Se estudia en:** [89](../curriculum/modulos/modulo-89.md)
+
+### justicia procedimental
+
+Valoración de la corrección de una decisión según las garantías, imparcialidad y reglas del procedimiento que la produce.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
 
 ### justicia transicional
 
@@ -10940,6 +13858,26 @@ Conjunto de mecanismos judiciales y no judiciales, como juicios, comisiones de v
 Mecanismos locales e informales para resolver conflictos vecinales o comunitarios.
 
 - **Se estudia en:** [28](../curriculum/modulos/modulo-28.md)
+
+### justificación de una decisión
+
+Exposición de razones normativas y fácticas que sustentan la corrección de una decisión.
+
+- **No confundir con:** Con la explicación causal de por qué se decidió.
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### justificación externa
+
+Exigencia de dar razones para aceptar las premisas normativas y fácticas de una decisión.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### justificación interna
+
+Exigencia de que la decisión derive lógicamente de las premisas normativas y fácticas declaradas.
+
+- **No confundir con:** Con la justificación externa.
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
 
 ### justificación interna y externa
 
@@ -10986,10 +13924,31 @@ Tribunal con competencia sobre infracciones menores, faltas de tránsito y asunt
 
 ## L
 
+### laguna
+
+Ausencia, en el ordenamiento, de una solución normativa para un caso que requiere ser resuelto jurídicamente.
+
+- **No confundir con:** Con el silencio deliberado, en que se optó por no regular.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [04](../curriculum/modulos/modulo-04.md), [06](../curriculum/modulos/modulo-06.md)
+
+### laguna axiológica
+
+Situación en que existe una solución normativa que el intérprete estima inadecuada por omitir una distinción valorativamente relevante.
+
+- **No confundir con:** Con la laguna normativa; su carácter de laguna es discutido.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [04](../curriculum/modulos/modulo-04.md)
+
 ### laguna jurídica
 
 Ausencia de norma aplicable a un caso que el ordenamiento pretende regular. Se resuelve mediante integración, por analogía o principios generales, sin que el juez pueda excusarse de resolver.
 
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [04](../curriculum/modulos/modulo-04.md)
+
+### laguna normativa
+
+Caso relevante para el que el sistema no contiene consecuencia normativa alguna.
+
+- **No confundir con:** Con la laguna axiológica.
 - **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [04](../curriculum/modulos/modulo-04.md)
 
 ### Las Siete Partidas
@@ -10997,6 +13956,12 @@ Ausencia de norma aplicable a un caso que el ordenamiento pretende regular. Se r
 Cuerpo normativo y doctrinal castellano de inspiración romano-canónica, de amplia influencia en España, América y en la formación del derecho privado.
 
 - **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
+### latinismo decorativo
+
+Uso de una locución latina que puede sustituirse por una expresión corriente sin pérdida de contenido jurídico.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
 ### laudo
 
@@ -11023,6 +13988,12 @@ Conjunto de operaciones para ocultar o disimular el origen ilícito de bienes y 
 
 - **Se estudia en:** [40](../curriculum/modulos/modulo-40.md), [41](../curriculum/modulos/modulo-41.md)
 
+### law in books y law in action
+
+Distinción asociada a Pound entre el derecho declarado en los textos y el que opera efectivamente en la práctica.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
 ### leasing
 
 Contrato de arrendamiento con opción de compra, usado como financiamiento.
@@ -11035,6 +14006,12 @@ Registro sistemático de aciertos, errores y ajustes identificados al cerrar un 
 
 - **Se estudia en:** [83](../curriculum/modulos/modulo-83.md)
 
+### lectura adversarial
+
+Técnica de revisión en que se asume la posición de quien quiere aprovechar ambigüedades, vacíos o contradicciones de un documento.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
 ### lectura analítica
 
 Lectura detenida que descompone un texto en sujetos, supuestos, excepciones, consecuencias y relaciones, verificando la comprensión.
@@ -11046,6 +14023,12 @@ Lectura detenida que descompone un texto en sujetos, supuestos, excepciones, con
 Lectura analítica que busca identificar la tesis, premisas y evidencias de un texto y juzgar su solidez.
 
 - **Se estudia en:** [06](../curriculum/modulos/modulo-06.md), [07](../curriculum/modulos/modulo-07.md)
+
+### lectura de comprensión
+
+Modo de lectura orientado a entender la estructura y las razones de un texto, distinto de la búsqueda de un dato puntual.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
 
 ### lectura en frío
 
@@ -11066,6 +14049,18 @@ Metodología de redacción y diseño, validada con sus destinatarios, que adapta
 - **No confundir con:** El lenguaje claro se dirige al público general; la lectura fácil, a necesidades específicas de accesibilidad.
 - **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
+### lectura lateral
+
+Técnica de verificación que consiste en salir del sitio examinado y contrastar en fuentes externas quién lo publica y qué se dice de él.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
+### lectura rival
+
+Interpretación alternativa y razonable de un enunciado que compite con la propuesta y que debe ser enfrentada con argumentos.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
 ### legado
 
 Asignación por causa de muerte a título singular, que recae sobre una especie o cuerpo cierto o un género determinado.
@@ -11078,6 +14073,13 @@ Asignación por causa de muerte a título singular, que recae sobre una especie 
 Disciplina que aplica gestión, procesos, datos y tecnología a la operación de un departamento jurídico para aumentar su eficiencia, control de costos y valor para la organización.
 
 - **Se estudia en:** [78](../curriculum/modulos/modulo-78.md), [80](../curriculum/modulos/modulo-80.md)
+
+### legalidad
+
+Principio por el que los poderes públicos deben ajustar su actuación a las normas que les atribuyen competencia y fijan límites.
+
+- **No confundir con:** Con la legitimidad.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md), [09](../curriculum/modulos/modulo-09.md), [14](../curriculum/modulos/modulo-14.md)
 
 ### legalización de documentos
 
@@ -11129,11 +14131,32 @@ Distinción de la legítima según se calcule sin considerar o considerando la p
 
 - **Se estudia en:** [25](../curriculum/modulos/modulo-25.md)
 
+### legitimación
+
+Aptitud de una persona u órgano para ejercer una acción o intervenir en un procedimiento por su relación con el objeto de este.
+
+- **No confundir con:** No confundir con la legitima de la herencia.
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md), [10](../curriculum/modulos/modulo-10.md), [13](../curriculum/modulos/modulo-13.md)
+
+### legitimado
+
+Sujeto a quien el ordenamiento reconoce la facultad de promover válidamente una acción, requerimiento o recurso determinado, por su cargo, su calidad o su relación con el asunto.
+
+- **No confundir con:** Interesado en sentido común: tener interés no basta si la norma no habilita.
+- **Se estudia en:** [11](../curriculum/modulos/modulo-11.md)
+
 ### legitimario
 
 Persona a quien la ley asigna una legítima, como hijos, ascendientes y cónyuge, en los términos que la ley establece.
 
 - **Se estudia en:** [25](../curriculum/modulos/modulo-25.md)
+
+### legitimidad
+
+Cualidad atribuida a una autoridad o norma cuando existen razones aceptables para mandar y obedecer, de origen o de ejercicio.
+
+- **No confundir con:** Con la validez, que se mide con criterios del propio ordenamiento.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [03](../curriculum/modulos/modulo-03.md), [09](../curriculum/modulos/modulo-09.md)
 
 ### legitimidad judicial
 
@@ -11157,6 +14180,13 @@ Criterios de redacción que evitan expresiones que invisibilicen a personas por 
 
 Variedad del lenguaje con vocabulario, estructuras y convenciones propias, empleada en leyes, sentencias, contratos y escritos, con rasgos de formalidad y precisión.
 
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
+### lenguaje natural
+
+Lengua de uso común, adquirida espontáneamente, cuyos significados dependen del contexto y que sirve de base a los lenguajes especializados.
+
+- **No confundir con:** No confundir con lenguaje claro, que es una forma deliberada de redactar.
 - **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
 ### lesión
@@ -11257,11 +14287,31 @@ Criterio de solución de antinomias según el cual la norma que regula más espe
 - **No confundir con:** Es la forma latina del criterio de especialidad. La lex posterior atiende al momento en que se dictó la norma, no a su especialidad.
 - **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
+### léxico
+
+Repertorio de unidades léxicas de una lengua o de un ámbito especializado, incluidos los préstamos incorporados desde otros usos.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
+### ley aplicable
+
+Ordenamiento o norma que, por las reglas de conexión, tiempo o materia, rige la solución sustantiva de un caso.
+
+- **No confundir con:** Con el tribunal competente.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
 ### Ley Chile
 
 Plataforma de consulta de normas del Congreso con textos, versiones y antecedentes. Debe citarse con fecha de consulta.
 
 - **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
+
+### ley común
+
+Ley que no requiere un quórum especial y se aprueba con la mayoría que rige por regla general el trabajo legislativo.
+
+- **No confundir con:** Ley de quórum calificado u orgánica constitucional, que exigen mayorías especiales.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
 
 ### ley de amnistía
 
@@ -11287,11 +14337,24 @@ Régimen excepcional que ha permitido pactos de suspensión o reducción de jorn
 
 - **Se estudia en:** [44](../curriculum/modulos/modulo-44.md), [46](../curriculum/modulos/modulo-46.md)
 
+### ley especial
+
+Ley que disciplina una materia o actividad determinada y se aplica con preferencia al régimen común en lo que regula.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md)
+
 ### ley (fuente formal)
 
 Norma jurídica de carácter general y obligatorio, emanada del órgano legislativo conforme al procedimiento constitucional. En Chile existen distintas clases según la materia y el quórum, y se ubica bajo la Constitución y sobre el reglamento.
 
 - **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md)
+
+### ley interpretativa
+
+Ley cuyo objeto es declarar el sentido de una ley anterior, sin crear en apariencia reglas nuevas.
+
+- **No confundir con:** Con la ley modificatoria, que cambia el contenido.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [02](../curriculum/modulos/modulo-02.md), [08](../curriculum/modulos/modulo-08.md), [11](../curriculum/modulos/modulo-11.md), [12](../curriculum/modulos/modulo-12.md)
 
 ### ley interpretativa constitucional
 
@@ -11305,12 +14368,24 @@ Categoría de ley dictada sobre materias que la Constitución encarga expresamen
 
 - **Se estudia en:** [11](../curriculum/modulos/modulo-11.md), [12](../curriculum/modulos/modulo-12.md)
 
+### ley orgánica de los estados de excepción
+
+Ley de quórum especial que desarrolla la declaración, efectos y facultades propias de los estados de excepción.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### ley penal en blanco
 
 Norma que describe la sanción pero remite, para completar la conducta típica, a otra norma de igual o inferior jerarquía. Su validez se discute frente a la exigencia de ley en materia penal y su certeza.
 
 - **No confundir con:** No es una ley incompleta o defectuosa: el complemento viene de otra norma.
 - **Se estudia en:** [30](../curriculum/modulos/modulo-30.md)
+
+### ley penal más favorable
+
+Principio que permite aplicar retroactivamente la ley penal posterior que exime de responsabilidad o atenúa la pena.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
 
 ### ley personal (nacionalidad y domicilio)
 
@@ -11329,6 +14404,12 @@ Sanción que sujeta al adolescente a supervisión y programas, sin privarlo de l
 Beneficio que permite cumplir parte de la condena en libertad, sujeto a requisitos.
 
 - **Se estudia en:** [43](../curriculum/modulos/modulo-43.md)
+
+### libertad de conciencia
+
+Derecho a adoptar, mantener y cambiar convicciones morales o religiosas sin coacción.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### libertad de culto
 
@@ -11355,11 +14436,29 @@ Facultad de investigar, recibir y difundir hechos e ideas por cualquier medio, s
 - **No confundir con:** Se confunde con la libertad de opinión, que protege las ideas y valoraciones y no la transmisión de hechos.
 - **Se estudia en:** [10](../curriculum/modulos/modulo-10.md), [16](../curriculum/modulos/modulo-16.md)
 
+### libertad de no asociarse
+
+Dimensión negativa de la libertad de asociación que impide obligar a alguien a integrarse o permanecer en un grupo.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
+### libertad de opinión
+
+Derecho a sostener y difundir valoraciones y pensamientos sin censura previa, respondiendo por los abusos.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### libertad de prensa
 
 Garantía del ejercicio de la actividad periodística y de la difusión de información e ideas sin interferencias indebidas.
 
 - **Se estudia en:** [63](../curriculum/modulos/modulo-63.md)
+
+### libertad de reunión
+
+Derecho a concurrir con otras personas de forma pacífica y sin permiso previo, con sujeción a las reglas sobre lugares de uso público.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### libertad de trabajo
 
@@ -11422,6 +14521,13 @@ Contrato por el cual el titular de un derecho de propiedad intelectual o industr
 - **No confundir con:** No es una cesión, que transfiere el derecho.
 - **Se estudia en:** [62](../curriculum/modulos/modulo-62.md)
 
+### licencia de uso de datos
+
+Declaración del titular sobre las facultades y obligaciones de quienes reutilizan datos, como la atribución o las restricciones.
+
+- **No confundir con:** Licencia médica y licencia de conducir.
+- **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
+
 ### licencia médica
 
 Documento médico que autoriza ausentarse del trabajo y da derecho a subsidio por incapacidad laboral.
@@ -11439,6 +14545,13 @@ Licencia de código abierto que permite reutilizar e incorporar el código en ot
 Grado académico otorgado por una universidad; es requisito previo al título de abogado, que otorga la Corte Suprema. El grado no habilita por sí solo para ejercer.
 
 - **Se estudia en:** [76](../curriculum/modulos/modulo-76.md)
+
+### licitación desierta
+
+Declaración que cierra una licitación sin adjudicación por falta de ofertas o porque ninguna resulta admisible o conveniente, mediante decisión fundada.
+
+- **No confundir con:** Licitación revocada o anulada.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
 
 ### licitación privada
 
@@ -11460,11 +14573,30 @@ Carga impuesta por ley en razón de la función social, que no priva del dominio
 
 - **Se estudia en:** [10](../curriculum/modulos/modulo-10.md), [13](../curriculum/modulos/modulo-13.md)
 
+### limitación de un derecho
+
+Restricción establecida por una fuente habilitada que reduce las facultades del titular, sujeta a justificación y a respetar el contenido esencial.
+
+- **No confundir con:** No confundir con la suspensión, que es temporal y excepcional.
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md), [13](../curriculum/modulos/modulo-13.md), [14](../curriculum/modulos/modulo-14.md)
+
 ### límite de responsabilidad del porteador
 
 Restricción cuantitativa de la indemnización del porteador fijada por ley o convenio, con excepciones por dolo.
 
 - **Se estudia en:** [64](../curriculum/modulos/modulo-64.md)
+
+### límite formal a la reforma
+
+Restricción de procedimiento, órgano, quórum u oportunidad a la que se sujeta el poder de reforma.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
+### límite material a la reforma
+
+Restricción de contenido que se reconoce al poder de reforma, de modo expreso o según cierta doctrina.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
 
 ### límite urbano
 
@@ -11477,6 +14609,13 @@ Límite que define el área urbana en un instrumento de planificación territori
 Descripción detallada del área de influencia de un proyecto antes de su ejecución, que sirve como punto de comparación para predecir, evaluar y fiscalizar posteriormente los impactos ambientales.
 
 - **Se estudia en:** [57](../curriculum/modulos/modulo-57.md)
+
+### línea jurisprudencial
+
+Conjunto ordenado de sentencias sobre una cuestión semejante, analizado para identificar reglas, continuidades y cambios.
+
+- **No confundir con:** Una sola sentencia no constituye una línea.
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
 
 ### línea oficial
 
@@ -11544,6 +14683,13 @@ Resultado de la calificación anual de los funcionarios judiciales. Figurar en e
 
 - **Se estudia en:** [76](../curriculum/modulos/modulo-76.md)
 
+### lista de referencias
+
+Relación ordenada de las obras y documentos citados en el texto.
+
+- **No confundir con:** No confundir con la bibliografía, que puede incluir obras consultadas y no citadas.
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### lista electoral
 
 Nómina de candidaturas que presentan los partidos o pactos para competir en conjunto en una elección.
@@ -11593,17 +14739,36 @@ Coloración de las zonas declives por sedimentación sanguínea, útil para esti
 - **No confundir con:** No confundir con equimosis.
 - **Se estudia en:** [38](../curriculum/modulos/modulo-38.md)
 
+### lobbista
+
+Persona natural o jurídica que, mediante remuneración, ejerce el lobby y queda sujeta a deberes de información.
+
+- **No confundir con:** Gestor de intereses particulares, que no recibe remuneración.
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md), [16](../curriculum/modulos/modulo-16.md)
+
 ### lobby
 
 Gestión remunerada o no de intereses particulares ante autoridades para influir en sus decisiones, regulada para asegurar su publicidad.
 
 - **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
 
+### localizador o pinpoint
+
+Indicación precisa del pasaje citado dentro de una fuente, que permite comprobar la afirmación.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### locución latina
 
 Expresión de origen latino incorporada al vocabulario jurídico, como las de uso procesal o civil. Su uso debe respetar el sentido que le asigna la doctrina.
 
 - **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
+### lógica deóntica
+
+Rama de la lógica que analiza las relaciones entre obligación, prohibición y permiso.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
 
 ### lógica jurídica
 
@@ -11623,6 +14788,12 @@ División de un predio en lotes con apertura de calles, espacios públicos u obr
 Rubro de daño patrimonial que consiste en la pérdida de ganancias que la víctima habría percibido de no mediar el hecho dañoso.
 
 - **Se estudia en:** [21](../curriculum/modulos/modulo-21.md), [53](../curriculum/modulos/modulo-53.md)
+
+### lugar de uso público
+
+Bien o espacio destinado al uso de la generalidad de las personas, cuyo empleo admite regulación.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### luminol
 
@@ -11675,11 +14846,24 @@ Contrato en que una persona confía la gestión de uno o más negocios a otra, q
 
 - **Se estudia en:** [20](../curriculum/modulos/modulo-20.md)
 
+### mandato de optimización
+
+Concepción de Alexy según la cual los principios ordenan realizar algo en la mayor medida posible según las posibilidades fácticas y jurídicas.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
 ### mandato de salvaguarda
 
 Instrumento por el cual una persona anticipa la designación de quien administrará sus asuntos en caso de pérdida de capacidad. PENDIENTE DE VERIFICAR su regulación.
 
 - **Se estudia en:** [61](../curriculum/modulos/modulo-61.md)
+
+### mandato especial de administración de valores
+
+Mecanismo por el cual ciertas autoridades entregan la administración de sus valores a un tercero independiente, para prevenir conflictos de interés.
+
+- **No confundir con:** Mandato civil común, donde el mandante instruye al mandatario.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
 
 ### mandato judicial
 
@@ -11698,6 +14882,12 @@ Contrato en que el mandatario ejecuta actos de comercio por cuenta del mandante.
 Clasificación médico legal del origen de la muerte según su contexto, que orienta la investigación, pero no equivale a una conclusión jurídica de responsabilidad.
 
 - **Se estudia en:** [38](../curriculum/modulos/modulo-38.md)
+
+### manifestación de creencias
+
+Exteriorización de convicciones religiosas o de conciencia mediante culto, enseñanza, práctica u observancia, sujeta a los límites legítimos.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### manifestación de voluntad
 
@@ -11723,17 +14913,48 @@ Conductas que distorsionan precios o volúmenes de transacción de valores para 
 
 - **Se estudia en:** [41](../curriculum/modulos/modulo-41.md)
 
+### mantenimiento de fichas
+
+Revisión periódica de un fichero de estudio para enlazar las fichas aisladas y verificar las que dependen de normas modificadas.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
+### manual
+
+Obra doctrinal de exposición general y sistemática de una disciplina, destinada principalmente a la enseñanza.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
+### manual de estilo
+
+Obra normativa de referencia que establece convenciones de escritura, presentación y citación.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### mapa conceptual
 
 Representación gráfica de conceptos y relaciones entre ellos, útil para organizar instituciones jurídicas y comprender su estructura.
 
 - **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
 
+### mapa de dependencias
+
+Representación de las relaciones entre afirmaciones y sus fundamentos, que permite saber qué revisar ante un cambio.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
 ### mapa del proceso
 
 Representación ordenada de las fases, actos, alternativas, recursos y puntos de decisión de un procedimiento, usada para planificar y anticipar riesgos.
 
 - **Se estudia en:** [83](../curriculum/modulos/modulo-83.md)
+
+### mapa mental
+
+Representación gráfica ramificada que organiza asociaciones en torno a una idea principal, normalmente sin rotular las relaciones.
+
+- **No confundir con:** No confundir con el mapa conceptual, que nombra cada relación.
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
 
 ### mar territorial
 
@@ -11765,11 +14986,23 @@ Secuencias cortas repetidas en tándem cuyo número de repeticiones conforma el 
 
 - **Se estudia en:** [38](../curriculum/modulos/modulo-38.md), [93](../curriculum/modulos/modulo-93.md)
 
+### marco doctrinal
+
+Exposición sistemática de las opiniones doctrinales pertinentes a un problema, que sirve de base al análisis propio.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### marco normativo
 
 Delimitación y ordenación de las normas vigentes, de distinto nivel, aplicables a un problema jurídico, que sirve de base para su análisis dentro de una investigación o un dictamen.
 
 - **Se estudia en:** [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md)
+
+### margen de configuración
+
+Ámbito de libertad del legislador para elegir entre alternativas compatibles con la Constitución.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
 
 ### margen de error
 
@@ -11789,11 +15022,24 @@ Conjunto del patrimonio del causante que da base a la sucesión y sobre el cual 
 
 - **Se estudia en:** [25](../curriculum/modulos/modulo-25.md)
 
+### materia de ley
+
+Materia que la Constitución reserva a la potestad legislativa, de modo que sus reglas fundamentales no pueden fijarse originariamente por vía administrativa.
+
+- **No confundir con:** No todo asunto importante es materia de ley.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
+
 ### material de explotación sexual infantil
 
 Contenido que representa abuso sexual de menores, cuya producción, tenencia y difusión se sancionan.
 
 - **Se estudia en:** [42](../curriculum/modulos/modulo-42.md)
+
+### matrícula y su cancelación
+
+La matrícula formaliza la pertenencia del alumno a un establecimiento; su cancelación la termina y está sujeta a causales y debido proceso.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### matrimonio
 
@@ -11831,17 +15077,38 @@ Autor clásico que analizó el Derecho moderno como racional y formal y tipific�
 
 - **Se estudia en:** [92](../curriculum/modulos/modulo-92.md)
 
+### máxima
+
+Enunciado breve que expresa un criterio general de interpretación o de justicia, cuya pertinencia depende de condiciones que hay que verificar.
+
+- **No confundir con:** No es por sí misma una norma vigente ni una máxima de la experiencia.
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
 ### máximas de la experiencia
 
 Generalizaciones obtenidas de la observación común, que junto a la lógica y el conocimiento científico limitan la valoración judicial.
 
 - **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [75](../curriculum/modulos/modulo-75.md)
 
+### mayoría absoluta
+
+Exigencia de que una opción reúna más de la mitad de los votos o de los integrantes considerados como base de cómputo, base que la norma aplicable determina.
+
+- **No confundir con:** Mayoría relativa o simple: basta obtener más votos que las otras opciones.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md), [15](../curriculum/modulos/modulo-15.md)
+
 ### mayoría de edad
 
 Edad fijada por la ley a partir de la cual la persona natural alcanza la plena capacidad de ejercicio, salvo que esté en interdicción.
 
 - **Se estudia en:** [17](../curriculum/modulos/modulo-17.md), [23](../curriculum/modulos/modulo-23.md)
+
+### mayoría relativa
+
+Regla de decisión o elección en que triunfa la alternativa que obtiene el mayor número de preferencias, sin que se exija superar la mitad de las emitidas.
+
+- **No confundir con:** Mayoría absoluta: exige más de la mitad.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
 
 ### mecanismo de muerte
 
@@ -11940,6 +15207,19 @@ Medida que recae sobre bienes del imputado o demandado para asegurar el cumplimi
 
 - **Se estudia en:** [33](../curriculum/modulos/modulo-33.md)
 
+### medida correctiva
+
+Exigencia que la autoridad impone para hacer cesar o reparar un incumplimiento o sus efectos, que puede acompañar o reemplazar a la sanción según la norma aplicable.
+
+- **No confundir con:** Sanción, que tiene carácter de castigo.
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
+
+### medida de alcance particular
+
+Acto dirigido a individuos identificados, en oposición a las medidas generales.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### medida de protección
 
 Medida judicial que dispone el tribunal de familia para cesar la vulneración de derechos de un niño, como inscripción en programas, orden de reparación o cuidado alternativo.
@@ -11951,6 +15231,13 @@ Medida judicial que dispone el tribunal de familia para cesar la vulneración de
 Consecuencia prevista en el estatuto aplicable que se impone tras un procedimiento, como censura, multa, suspensión o destitución.
 
 - **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
+
+### medida disciplinaria de destitución
+
+Sanción disciplinaria que pone término a las funciones de un funcionario por infracciones graves, aplicada mediante el procedimiento y las causales que la ley establece.
+
+- **No confundir con:** Remoción por pérdida de confianza, que no es sanción.
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md), [14](../curriculum/modulos/modulo-14.md), [15](../curriculum/modulos/modulo-15.md)
 
 ### medida prejudicial
 
@@ -12021,6 +15308,12 @@ Garantía constitucional chilena que protege el derecho a vivir en un medio ambi
 
 - **Se estudia en:** [57](../curriculum/modulos/modulo-57.md)
 
+### medio de comunicación social
+
+Instrumento apto para transmitir regularmente informaciones y opiniones al público, sujeto al estatuto que la ley define.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### medio de prueba
 
 Instrumento o procedimiento por el que se incorporan al proceso elementos de convicción sobre los hechos. Su admisibilidad y valor dependen de la ley y del procedimiento aplicable.
@@ -12064,6 +15357,12 @@ Trabajo de investigación individual o grupal que algunas universidades exigen p
 
 - **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
 
+### memoria de sentido
+
+Retención del significado de un contenido con independencia de las palabras originales.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
 ### memoria histórica
 
 Conjunto de procesos sociales, educativos y simbólicos que preservan el recuerdo de violaciones masivas de derechos humanos como forma de reparación y de prevención de su repetición.
@@ -12082,6 +15381,12 @@ Trabajo escrito que desarrolla un problema jurídico con estructura académica: 
 
 - **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
 
+### memoria literal
+
+Retención de la formulación precisa de un texto, necesaria cuando la redacción determina el sentido.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
 ### memoria reconstructiva
 
 Concepción según la cual el recuerdo se reelabora en cada recuperación y puede incorporar información posterior.
@@ -12093,6 +15398,12 @@ Concepción según la cual el recuerdo se reelabora en cada recuperación y pued
 Datos en memoria de trabajo, como procesos y conexiones, cuya captura debe priorizarse cuando sea pertinente.
 
 - **Se estudia en:** [42](../curriculum/modulos/modulo-42.md)
+
+### mención abreviada
+
+Referencia reducida a una fuente ya identificada por completo, que evita repetir todos sus datos.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
 
 ### menor adulto
 
@@ -12111,6 +15422,13 @@ Iniciativa legislativa del Presidente de la República, distinta de la moción p
 Las dos formas de iniciativa legislativa: el mensaje proviene del Presidente de la República y la moción de diputados o senadores, con materias de iniciativa exclusiva que corresponden solo al primero.
 
 - **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
+
+### mera expectativa
+
+Situación de quien confía en adquirir un derecho cuyos presupuestos aún no se han cumplido y que la ley nueva puede alterar.
+
+- **No confundir con:** Con el derecho adquirido.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
 
 ### mera tenencia
 
@@ -12179,11 +15497,35 @@ Conjunto de procedimientos para contrastar sistemas, instituciones o normas de d
 
 - **Se estudia en:** [72](../curriculum/modulos/modulo-72.md)
 
+### método de investigación
+
+Conjunto ordenado y explícito de operaciones con que se obtiene y analiza información para responder una pregunta.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
+### método de los lugares
+
+Técnica mnemotécnica que vincula los elementos por recordar con ubicaciones ordenadas de un espacio familiar.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
 ### método del caso
 
 Estrategia de estudio que analiza un asunto particular para extraer problemas, criterios de decisión y lecciones, cuidando no generalizar más allá de lo que el caso permite.
 
 - **Se estudia en:** [81](../curriculum/modulos/modulo-81.md)
+
+### método escolástico
+
+Método medieval de estudio que examina cuestiones mediante argumentos a favor y en contra y resuelve con distinciones.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
+### método exegético
+
+Método de interpretación que analiza el texto legal en su orden, buscando la intención del legislador.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
 
 ### método funcional
 
@@ -12208,6 +15550,13 @@ Niveles del análisis comparado: la microcomparación contrasta normas e institu
 Venta o transferencia de pequeñas cantidades de droga, sancionada específicamente por la ley.
 
 - **Se estudia en:** [40](../curriculum/modulos/modulo-40.md)
+
+### miembros en ejercicio
+
+Base de cómputo formada por quienes integran actualmente un órgano colegiado y están habilitados, excluidos los cargos vacantes y los casos que la norma descuente.
+
+- **No confundir con:** Miembros presentes, que son solo quienes asisten; y el total de cargos previstos.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
 
 ### militante
 
@@ -12323,6 +15672,12 @@ Hecho al que la ley atribuye la facultad de hacer adquirir el dominio: ocupació
 
 - **Se estudia en:** [22](../curriculum/modulos/modulo-22.md)
 
+### monografía
+
+Estudio extenso y especializado sobre un tema delimitado, con aparato de fuentes propio.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### monumento nacional
 
 Categoría de protección patrimonial regulada por la ley respectiva, que incluye monumentos históricos, zonas típicas, santuarios de la naturaleza y monumentos arqueológicos.
@@ -12347,6 +15702,31 @@ Orden normativo que valora la conducta según su bondad interna, cuya exigencia 
 
 - **No confundir con:** Una conducta inmoral no siempre es ilícita, ni toda conducta ilícita es inmoral.
 - **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
+### moral personal
+
+Conjunto de convicciones que una persona asume como guía propia de su conducta, cuyo reproche es principalmente de conciencia.
+
+- **No confundir con:** Con la moral social, compartida por un grupo.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
+### moral social
+
+Valoraciones y pautas de conducta compartidas por un grupo en un momento dado, respaldadas por aprobación o reproche social.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
+### mos maiorum
+
+Conjunto de usos y valores transmitidos por los antepasados romanos, con fuerza normativa antes y junto a la ley escrita.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
+### motivación
+
+Exposición de los fundamentos fácticos y jurídicos que sustentan un acto o sentencia y permiten controlarlo.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [09](../curriculum/modulos/modulo-09.md), [13](../curriculum/modulos/modulo-13.md), [14](../curriculum/modulos/modulo-14.md)
 
 ### motivación de la sentencia
 
@@ -12429,6 +15809,12 @@ Selección no probabilística basada en la disponibilidad de los casos, que limi
 
 - **Se estudia en:** [93](../curriculum/modulos/modulo-93.md)
 
+### muletilla
+
+Expresión reiterada por hábito que no aporta contenido ni precisión y puede suprimirse sin alterar el sentido.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
 ### muletilla jurídica
 
 Fórmula reiterada por costumbre en escritos o resoluciones que alarga el texto y puede oscurecer la idea principal.
@@ -12480,6 +15866,13 @@ Causal de término fundada en el consentimiento de empleador y trabajador, que d
 
 
 ## N
+
+### nación
+
+Comunidad política a la que la Constitución atribuye la titularidad de la soberanía, ejercida por el pueblo y las autoridades establecidas.
+
+- **No confundir con:** No confundir con Estado, que es la organización jurídica y política.
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
 
 ### nacionalidad
 
@@ -12621,6 +16014,13 @@ Corriente que enfatiza la fuerza normativa de la Constitución, la importancia d
 
 - **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
 
+### nepotismo
+
+Uso de una posición de poder para beneficiar a familiares en nombramientos o decisiones, en desmedro del mérito y la imparcialidad.
+
+- **No confundir con:** No es por sí mismo la denominación de una infracción específica.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
+
 ### net billing
 
 Mecanismo de generación distribuida que permite inyectar excedentes a la red y recibir una compensación por ellos; el régimen concreto se rige por la normativa sectorial vigente.
@@ -12641,6 +16041,13 @@ Principio que obliga a proveedores de acceso a tratar de forma no discriminatori
 - **No confundir con:** Neutralidad de red, entrada general.
 - **Se estudia en:** [63](../curriculum/modulos/modulo-63.md)
 
+### neutralidad religiosa del Estado
+
+Principio de imparcialidad estatal frente a las religiones y convicciones.
+
+- **No confundir con:** No confundir con la neutralidad de red.
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### nexo causal
 
 Relación entre la conducta y el resultado exigida en los delitos de resultado. Se analiza con teorías como la equivalencia de condiciones, corregida luego por criterios de imputación objetiva.
@@ -12652,6 +16059,19 @@ Relación entre la conducta y el resultado exigida en los delitos de resultado. 
 Relación de causalidad que debe acreditarse entre la acción u omisión atribuible al órgano público y el perjuicio reclamado.
 
 - **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
+
+### nexo de imputación
+
+Vínculo normativo por el cual, verificado el supuesto de hecho, debe seguirse la consecuencia jurídica prevista.
+
+- **No confundir con:** Con la causalidad natural.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
+### nivel de logro
+
+Categoría de una escala de evaluación que describe la calidad alcanzada en un criterio.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
 
 ### niveles de proposición
 
@@ -12695,6 +16115,18 @@ Principio que impide sancionar a una persona más de una vez por un mismo hecho,
 
 - **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
 
+### norma aplicable
+
+Precepto vigente cuyo ámbito comprende los hechos analizados y que rige su solución.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
+### norma complementaria
+
+Disposición que precisa el significado, ámbito o consecuencias de otra y se integra con ella para formar la regla aplicable.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
 ### norma de calidad ambiental
 
 Norma que establece los valores de concentración o niveles máximos o mínimos permitidos de elementos, compuestos o contaminantes en el ambiente, cuyo objetivo es proteger la salud de la población y el patrimonio ambiental.
@@ -12702,11 +16134,30 @@ Norma que establece los valores de concentración o niveles máximos o mínimos 
 - **No confundir con:** Se confunde con la norma de emisión, que regula lo que sale de la fuente emisora.
 - **Se estudia en:** [57](../curriculum/modulos/modulo-57.md)
 
+### norma de calidad y de emisión
+
+Disposiciones que establecen concentraciones o cantidades máximas de contaminantes en el entorno receptor o en el efluente de una fuente.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### norma de emisión
 
 Norma que fija la cantidad máxima de un contaminante permitida a una fuente emisora, medida en el efluente o emisión. Controla la fuente, a diferencia de la norma de calidad, que protege el ambiente receptor.
 
 - **Se estudia en:** [57](../curriculum/modulos/modulo-57.md)
+
+### norma de remisión
+
+Disposición que no describe por sí sola toda la conducta o consecuencia, sino que la integra mediante el reenvío a otra norma que debe identificarse.
+
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
+
+### norma especial
+
+Norma cuyo supuesto está comprendido en el de otra más amplia y que establece para él un tratamiento propio.
+
+- **No confundir con:** Con la excepción, noción cercana que se define por apartarse de la regla.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
 
 ### norma fundamental
 
@@ -12714,6 +16165,12 @@ Concepto de la teoría pura del Derecho de Kelsen: norma supuesta, no puesta, qu
 
 - **No confundir con:** No es la Constitución misma.
 - **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
+### norma general
+
+Norma que se dirige a una clase de sujetos o de casos, sin individualizarlos, y se aplica cada vez que concurre su supuesto.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md)
 
 ### norma general antielusión
 
@@ -12734,6 +16191,12 @@ Norma aceptada por la comunidad internacional como inderogable, que sólo puede 
 
 - **Se estudia en:** [68](../curriculum/modulos/modulo-68.md)
 
+### norma internacional
+
+Disposición que emana de tratados, costumbre u otras fuentes del derecho internacional y vincula a sus sujetos.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### norma jurídica
 
 Enunciado de deber ser, de carácter general y obligatorio, que vincula un supuesto de hecho con una consecuencia jurídica y cuya observancia puede exigirse mediante la coacción del Estado.
@@ -12752,6 +16215,12 @@ Disposición que sustituye, intercala, agrega o suprime partes de un texto vigen
 
 - **Se estudia en:** [73](../curriculum/modulos/modulo-73.md)
 
+### norma particular
+
+Norma que establece derechos u obligaciones para sujetos o casos individualizados.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
 ### norma permisiva
 
 Norma que faculta a un sujeto para realizar o no una conducta, reconociéndole un ámbito de libertad dentro del Derecho. No impone un deber, sino que habilita su ejercicio.
@@ -12764,12 +16233,24 @@ Norma que veda una conducta determinada, de modo que su ejecución constituye un
 
 - **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
 
+### norma social
+
+Pauta de conducta compartida y respaldada por sanciones informales, sin necesidad de estar en una fuente jurídica.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
 ### norma supletoria
 
 Norma de derecho dispositivo que rige a falta de voluntad expresa de los interesados y puede ser modificada por ellos. Se contrapone a las normas imperativas o de orden público, que no admiten pacto en contrario.
 
 - **No confundir con:** No confundir con una norma «subsidiaria» de otra fuente.
 - **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
+### norma transitoria
+
+Disposición que regula la aplicación de una reforma a situaciones pendientes o difiere su vigencia durante el cambio de régimen.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md)
 
 ### normas internacionales de información financiera
 
@@ -12788,6 +16269,31 @@ Recurso editorial que ubica referencias o precisiones accesorias fuera del cuerp
 Instrumento de deuda convertible en capital bajo condiciones futuras. Mientras no se convierte es una deuda; al ocurrir el evento pactado, como una ronda posterior, el monto adeudado se transforma en acciones con las condiciones acordadas.
 
 - **Se estudia en:** [49](../curriculum/modulos/modulo-49.md)
+
+### nota de duda
+
+Anotación que deja constancia de un punto no verificado, de su relevancia y de la fuente con que se resolvería.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
+### nota de estudio
+
+Reelaboración personal y revisada de un contenido, con referencia a su fuente, destinada al aprendizaje y la consulta.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
+### nota de origen
+
+Referencia marginal de un texto actualizado que identifica la modificación que introdujo un pasaje.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
+
+### notable abandono de deberes
+
+Causal de responsabilidad de determinadas autoridades por infracciones o inobservancias de entidad grave y reiterada a sus deberes esenciales, apreciada por el órgano competente.
+
+- **No confundir con:** Un error aislado o una decisión discutible.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md), [15](../curriculum/modulos/modulo-15.md)
 
 ### notario
 
@@ -12818,6 +16324,19 @@ Mecanismo por el cual se comunica a un intermediario la existencia de contenido 
 Sustitución de una obligación por otra, que extingue la primera con sus accesorios. Puede cambiar el objeto, la causa o los sujetos.
 
 - **Se estudia en:** [19](../curriculum/modulos/modulo-19.md)
+
+### Novelas de Justiniano
+
+Constituciones imperiales promulgadas con posterioridad al Código de Justiniano, muchas de ellas en griego.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
+### núcleo de significado
+
+Zona de aplicación indiscutida de un término general, en la que no hay duda razonable de que el caso queda comprendido.
+
+- **No confundir con:** No es toda la norma: convive con una zona de penumbra.
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
 ### nuda propiedad
 
@@ -12890,6 +16409,13 @@ Sanción por omitir un requisito establecido en atención a la calidad o estado 
 
 ## O
 
+### obediencia
+
+Conducta conforme a una norma motivada por reconocerla como razón para actuar.
+
+- **No confundir con:** Con el acatamiento por cualquier motivo.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
 ### obediencia debida
 
 Deber de cumplimiento de órdenes del servicio, que no ampara órdenes manifiestamente ilícitas.
@@ -12908,11 +16434,23 @@ Planteamiento de una parte ante el tribunal para que no se admita una pregunta, 
 
 - **Se estudia en:** [74](../curriculum/modulos/modulo-74.md)
 
+### objeción contramayoritaria
+
+Problema de legitimidad que plantea que un órgano no electo pueda invalidar decisiones de la mayoría democrática.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
 ### objeción de conciencia
 
 Rechazo a cumplir un deber jurídico por convicciones morales o religiosas profundas. Su reconocimiento depende del ordenamiento y se estudia en la discusión sobre obediencia al Derecho.
 
 - **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
+### objetivo de investigación
+
+Formulación del resultado que un estudio se propone alcanzar, expresada de modo verificable y coherente con la pregunta.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
 
 ### objeto de la prueba
 
@@ -12920,6 +16458,12 @@ Afirmaciones sobre hechos relevantes y controvertidos respecto de las cuales las
 
 - **No confundir con:** No confundir con el medio de prueba.
 - **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [75](../curriculum/modulos/modulo-75.md)
+
+### objeto de la relación jurídica
+
+Prestación, bien o conducta sobre la que recaen los derechos y deberes de una relación jurídica.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [12](../curriculum/modulos/modulo-12.md)
 
 ### objeto del acto jurídico
 
@@ -13030,6 +16574,12 @@ Obligaciones generales de la Convención Americana: respetar los derechos recono
 
 - **Se estudia en:** [67](../curriculum/modulos/modulo-67.md)
 
+### obligación de servir
+
+Carga del prestador de un servicio público de otorgarlo a quien lo solicite dentro de su área y en las condiciones que la regulación fija, sin discriminar arbitrariamente.
+
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
+
 ### obligación de sujeto múltiple
 
 Obligación en la que hay pluralidad de sujetos, que puede ser simplemente conjunta, solidaria o indivisible.
@@ -13089,6 +16639,24 @@ Obligación con varios deudores o acreedores en que cada deudor debe la totalida
 Vínculo jurídico de derecho público entre el Estado y el contribuyente, de fuente legal, por el cual este debe pagar una suma de dinero al verificarse el hecho gravado. Se distingue de los deberes formales, que son obligaciones de hacer o no hacer.
 
 - **Se estudia en:** [51](../curriculum/modulos/modulo-51.md)
+
+### obligado por un derecho
+
+Sujeto sobre el que recaen los deberes correlativos a un derecho, sea el Estado o un particular.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
+### obligatoriedad escolar
+
+Carácter exigible de ciertos niveles de educación, correlativo a deberes del Estado de garantizar acceso.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
+### obligatorio
+
+Calificación deóntica de una conducta cuya omisión infringe la norma.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
 
 ### obra
 
@@ -13216,6 +16784,13 @@ Acto procesal por el cual cada parte señala los medios de prueba que pretende r
 
 - **Se estudia en:** [75](../curriculum/modulos/modulo-75.md), [82](../curriculum/modulos/modulo-82.md)
 
+### olvido
+
+Disminución de la accesibilidad de una información almacenada en la memoria, especialmente si no se practica su recuperación.
+
+- **No confundir con:** No confundir con el derecho al olvido.
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
 ### omisión impropia
 
 También llamada comisión por omisión: quien tiene posición de garante no evita un resultado típico y responde como si lo hubiera producido. Es discutida su compatibilidad con la legalidad cuando el tipo no la prevé.
@@ -13259,6 +16834,25 @@ Acto, operación o transacción que, según los usos y la legislación, resulta 
 
 - **Se estudia en:** [41](../curriculum/modulos/modulo-41.md)
 
+### operador de búsqueda
+
+Instrucción que relaciona o restringe los términos de una consulta en un buscador o base de datos.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
+### operador deóntico
+
+Expresión que califica una conducta como obligatoria, prohibida o permitida, explícita o implícita en el verbo.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### opinio iuris
+
+Elemento subjetivo de la costumbre, consistente en la convicción de quienes la practican de que la conducta es jurídicamente debida.
+
+- **No confundir con:** Con la mera repetición o cortesía.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
 ### opinión consultiva
 
 Interpretación que la Corte Interamericana emite, a solicitud de Estados u órganos legitimados, sobre la Convención u otros tratados de derechos humanos. No resuelve un litigio, pero tiene gran autoridad interpretativa.
@@ -13295,11 +16889,37 @@ Criterio de eficiencia según el cual una asignación es óptima si no es posibl
 
 - **Se estudia en:** [91](../curriculum/modulos/modulo-91.md)
 
+### oración
+
+Unidad lingüística con la que puede afirmarse, preguntarse u ordenarse, según el contexto de uso.
+
+- **No confundir con:** Con la proposición.
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### oración rectora
+
+Enunciado que anuncia la tesis o el punto central de un párrafo y gobierna las demás oraciones que lo desarrollan.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
 ### oratoria forense
 
 Técnica de comunicación oral aplicada al litigio, que combina estructura del discurso, voz, lenguaje corporal y adecuación al auditorio para exponer la posición de una parte ante un tribunal.
 
 - **Se estudia en:** [74](../curriculum/modulos/modulo-74.md), [95](../curriculum/modulos/modulo-95.md)
+
+### ordalía
+
+Medio probatorio antiguo que somete al acusado a una prueba física cuyo resultado se interpreta como juicio divino.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
+### orden de compra
+
+Documento emitido por el comprador que individualiza lo adquirido, el precio y las condiciones, y que en ciertos casos, una vez aceptado, perfecciona el contrato.
+
+- **No confundir con:** Factura, que emite el vendedor.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
 
 ### orden de detención
 
@@ -13325,6 +16945,12 @@ Medida cautelar que la Corte decreta para suspender los efectos del acto reclama
 
 - **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
+### orden normativo
+
+Conjunto de normas que comparten un criterio de pertenencia o unidad y orientan la conducta, como el Derecho, la moral o la religión.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
 ### orden público
 
 Conjunto de principios e intereses esenciales de la organización social que limitan la autonomía privada. Las normas de orden público son irrenunciables y los actos que las contravengan pueden ser nulos.
@@ -13342,6 +16968,18 @@ Conjunto de principios y normas que organizan la economía y establecen sus lím
 Límite que permite al juez negarse a aplicar derecho extranjero o reconocer una sentencia foránea cuando sus efectos contradicen principios fundamentales del ordenamiento nacional.
 
 - **Se estudia en:** [69](../curriculum/modulos/modulo-69.md), [71](../curriculum/modulos/modulo-71.md)
+
+### ordenamiento jurídico
+
+Conjunto de normas organizado mediante relaciones de jerarquía, competencia y tiempo, que fija cómo se crean, modifican y aplican.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md)
+
+### ordenanza
+
+Cuerpo de disposiciones generales dictado por una autoridad para regular una materia, actividad u organización.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md), [15](../curriculum/modulos/modulo-15.md)
 
 ### ordenanza ambiental municipal
 
@@ -13426,6 +17064,19 @@ Organismo tripartito de Naciones Unidas que adopta convenios y recomendaciones s
 Organización internacional que administra los acuerdos comerciales multilaterales y cuenta con un sistema de solución de diferencias entre sus miembros.
 
 - **Se estudia en:** [71](../curriculum/modulos/modulo-71.md)
+
+### órgano autónomo
+
+Órgano al que el ordenamiento sustrae de la dependencia jerárquica del Gobierno en el ejercicio de sus funciones propias, sin eximirlo de la ley, de la rendición de cuentas ni de los controles que correspondan.
+
+- **No confundir con:** Organismo descentralizado: tiene personalidad propia pero se relaciona con el Presidente y queda sujeto a su supervigilancia.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md), [13](../curriculum/modulos/modulo-13.md)
+
+### órgano obligado
+
+Entidad que la ley incluye en su ámbito de aplicación y sobre la que pesan los deberes correspondientes, cuyo alcance puede variar según su tipo.
+
+- **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
 
 ### orientación sexual
 
@@ -13569,6 +17220,12 @@ Anticipo de impuestos que se imputa contra el impuesto anual definitivo, calcula
 
 - **Se estudia en:** [51](../curriculum/modulos/modulo-51.md)
 
+### palabra ancla
+
+Voz clave que actúa como pista de recuperación de un contenido más amplio ya estudiado.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
 ### palacio de la memoria
 
 Técnica nemotécnica que asocia elementos a lugares de un itinerario familiar para recuperarlos en un orden determinado.
@@ -13611,6 +17268,12 @@ Vínculo entre personas que proviene de la consanguinidad, de la afinidad o de l
 
 - **Se estudia en:** [23](../curriculum/modulos/modulo-23.md)
 
+### parlamentarios en ejercicio
+
+Base de cómputo formada por los diputados o senadores que se encuentran desempeñando el cargo, distinta de la de los presentes.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
 ### parque nacional
 
 Categoría de área protegida donde se preserva ecosistemas de interés, con uso limitado.
@@ -13641,12 +17304,24 @@ Sección de la sentencia que contiene los fundamentos de hecho y de derecho, la 
 
 - **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
 
+### parte dogmática de la Constitución
+
+Sección de una Constitución que declara las bases del orden político y reconoce derechos, deberes y garantías.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
 ### parte expositiva
 
 Sección del fallo que identifica a las partes y sintetiza sus pretensiones, defensas y las actuaciones relevantes del proceso.
 
 - **No confundir con:** La parte considerativa razona; la expositiva solo relata.
 - **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
+### parte orgánica de la Constitución
+
+Sección de una Constitución que organiza los poderes y órganos públicos, sus competencias y relaciones.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
 
 ### parte policial
 
@@ -13720,11 +17395,24 @@ Instalación o depósito abandonado o paralizado que constituye un riesgo para l
 
 - **Se estudia en:** [58](../curriculum/modulos/modulo-58.md)
 
+### pasivo contingente
+
+Obligación posible, surgida de hechos pasados, cuya existencia o monto depende de sucesos futuros inciertos y que debe informarse.
+
+- **No confundir con:** Pasivo cierto ya devengado.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
+
 ### pasivo del patrimonio
 
 Conjunto de deudas y obligaciones de contenido económico de una persona, que forman la parte negativa de su patrimonio.
 
 - **Se estudia en:** [17](../curriculum/modulos/modulo-17.md), [19](../curriculum/modulos/modulo-19.md)
+
+### paso del ser al deber ser
+
+Error que deriva una conclusión normativa de premisas puramente descriptivas, sin premisa valorativa o normativa.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
 
 ### patente comercial
 
@@ -13805,6 +17493,12 @@ Análisis de morfología y distribución de la sangre proyectada o transferida, 
 
 - **Se estudia en:** [37](../curriculum/modulos/modulo-37.md), [38](../curriculum/modulos/modulo-38.md)
 
+### pauta de evaluación
+
+Instrumento que define de antemano los aspectos evaluados, sus niveles de logro y el puntaje asignado a cada uno.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
 ### pena
 
 Sanción jurídica que el Estado impone, mediante sentencia firme, a quien ha cometido un delito. Se orienta por fines de prevención, retribución y reinserción según la teoría que se adopte.
@@ -13816,6 +17510,12 @@ Sanción jurídica que el Estado impone, mediante sentencia firme, a quien ha co
 Sanción que la ley impone en conjunto con la pena principal, como la suspensión o inhabilitación de cargos u oficios mientras dura la condena. Sigue la suerte de la pena principal.
 
 - **Se estudia en:** [31](../curriculum/modulos/modulo-31.md)
+
+### pena aflictiva
+
+Sanción penal de cierta gravedad a la que se asocian consecuencias sobre los derechos políticos.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
 
 ### pena privativa de libertad
 
@@ -13834,6 +17534,12 @@ Sanción que restringe la libertad de residencia o de circulación del condenado
 Sanción que, cumplidos los requisitos legales, el tribunal impone en lugar de la pena privativa de libertad. Permite que el condenado cumpla en libertad bajo condiciones y control, y su incumplimiento puede llevar a convertirla en pena de cárcel.
 
 - **Se estudia en:** [31](../curriculum/modulos/modulo-31.md), [43](../curriculum/modulos/modulo-43.md)
+
+### pendiente de verificar
+
+Marca de método que identifica una afirmación sin fuente confirmada, para que no se use como establecida.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md), [03](../curriculum/modulos/modulo-03.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md), [09](../curriculum/modulos/modulo-09.md), [10](../curriculum/modulos/modulo-10.md), [11](../curriculum/modulos/modulo-11.md), [12](../curriculum/modulos/modulo-12.md), [13](../curriculum/modulos/modulo-13.md), [14](../curriculum/modulos/modulo-14.md), [15](../curriculum/modulos/modulo-15.md), [16](../curriculum/modulos/modulo-16.md)
 
 ### pendiente resbaladiza
 
@@ -13871,6 +17577,12 @@ Beneficio del pilar solidario de pensiones. Su régimen vigente debe verificarse
 
 - **Se estudia en:** [87](../curriculum/modulos/modulo-87.md)
 
+### penumbra
+
+Ámbito de indeterminación de un término general en el que la inclusión del caso es discutible y exige una justificación expresa.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
 ### pequeña minería
 
 Actividad minera ejecutada por productores de menor escala, que cuenta con un régimen de fomento y asistencia estatal, sujeta a las normas generales de seguridad minera.
@@ -13888,6 +17600,20 @@ Valor que divide una distribución ordenada dejando por debajo un porcentaje det
 Cesación de la calidad de ciudadano por las causales que establece la Constitución, entre ellas la pérdida de la nacionalidad y la condena a ciertas penas. Se distingue de la suspensión del derecho a sufragio.
 
 - **Se estudia en:** [09](../curriculum/modulos/modulo-09.md), [84](../curriculum/modulos/modulo-84.md)
+
+### pérdida de la nacionalidad
+
+Terminación de la condición de nacional por las causales taxativas que fija la Constitución.
+
+- **No confundir con:** No confundir con la pérdida de la ciudadanía.
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
+### pérdida de oportunidad
+
+Partida de daño que indemniza la frustración de una posibilidad seria de obtener un beneficio o evitar un perjuicio, sin certeza de que el resultado se habría producido.
+
+- **No confundir con:** Lucro cesante, que requiere certeza razonable de la ganancia.
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
 
 ### perfil de ADN
 
@@ -13918,6 +17644,12 @@ Examen realizado por un psiquiatra para valorar la salud mental, que puede incid
 Delimitación física del sitio del suceso que restringe el acceso de personas y protege los indicios mientras se realizan las diligencias iniciales.
 
 - **Se estudia en:** [37](../curriculum/modulos/modulo-37.md)
+
+### periodización
+
+Operación metodológica que delimita períodos históricos según rasgos comunes y criterios que deben explicitarse.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
 
 ### peritaje antropológico
 
@@ -13991,6 +17723,19 @@ Acto administrativo otorgado por la Dirección de Obras Municipales que habilita
 
 - **Se estudia en:** [59](../curriculum/modulos/modulo-59.md)
 
+### permiso débil
+
+Situación de una conducta permitida solo porque el sistema no contiene una norma que la prohíba.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### permiso fuerte
+
+Permiso que resulta de una norma que faculta o autoriza la conducta.
+
+- **No confundir con:** Con el permiso débil.
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
 ### permiso laboral
 
 Derecho del trabajador a ausentarse con goce de remuneración en casos previstos por ley, como nacimiento de un hijo, matrimonio o fallecimiento de familiares cercanos.
@@ -14003,6 +17748,12 @@ Período de permiso posterior al descanso postnatal, con subsidio, que puede eje
 
 - **Se estudia en:** [44](../curriculum/modulos/modulo-44.md)
 
+### permitido
+
+Calificación deóntica de una conducta que puede realizarse sin infringir la norma, expresa o implícitamente.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
 ### permuta
 
 Contrato en que las partes se obligan a dar una especie o cuerpo cierto por otra. Se rige, en lo pertinente, por las reglas de la compraventa.
@@ -14014,6 +17765,12 @@ Contrato en que las partes se obligan a dar una especie o cuerpo cierto por otra
 Parte final del discurso que recapitula los argumentos y mueve a decidir.
 
 - **Se estudia en:** [95](../curriculum/modulos/modulo-95.md)
+
+### perpetración
+
+Realización de la conducta delictiva, relevante para determinar la ley aplicable en el tiempo y la responsabilidad.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
 
 ### persona
 
@@ -14101,11 +17858,23 @@ Unidad de medida de la concesión minera de explotación, expresada en un sólid
 
 - **Se estudia en:** [58](../curriculum/modulos/modulo-58.md)
 
+### pertinencia
+
+Relación de relevancia entre una premisa o prueba y la conclusión que pretende apoyar.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
 ### pertinencia de ingreso
 
 Consulta que el titular puede formular a la autoridad ambiental para que determine si un proyecto o su modificación debe someterse al sistema de evaluación; el pronunciamiento es de carácter administrativo y puede ser revisado.
 
 - **Se estudia en:** [57](../curriculum/modulos/modulo-57.md)
+
+### perturbación de un derecho
+
+Turbación que entorpece el ejercicio legítimo de un derecho sin suprimirlo, distinta de la privación y la amenaza.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### pesca artesanal
 
@@ -14180,6 +17949,13 @@ Apropiación de la obra ajena sin atribución. Constituye falta ética y puede t
 
 - **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
 
+### plan de cumplimiento
+
+Programa de medidas, con responsables y plazos, para volver al cumplimiento normativo, que cuando la ley lo regula puede incidir en el procedimiento sancionatorio.
+
+- **No confundir con:** Programa de cumplimiento preventivo interno de una empresa.
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
+
 ### plan de desarrollo profesional
 
 Programa personal que fija objetivos de competencias, acciones, recursos y plazos de revisión a partir de una evaluación del desempeño.
@@ -14240,6 +18016,12 @@ Instrumento de planificación que regula áreas metropolitanas con funciones sup
 
 - **Se estudia en:** [59](../curriculum/modulos/modulo-59.md)
 
+### planificación hacia atrás
+
+Método de planificación que fija primero el resultado y su plazo y deriva de allí la secuencia de actividades previas.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
 ### planificación tributaria
 
 Organización lícita de las operaciones para optimizar la carga tributaria dentro de los márgenes de la ley, con razones económicas reales.
@@ -14260,6 +18042,12 @@ Modalidades de designación de funcionarios: la planta corresponde a cargos perm
 - **No confundir con:** Se confunde con el contrato laboral común, que es del Código del Trabajo.
 - **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
 
+### plantilla
+
+Formato preestablecido con contenido fijo y variables, que debe revisarse frente al caso y a la norma vigente antes de cada uso.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md), [16](../curriculum/modulos/modulo-16.md)
+
 ### plataforma continental
 
 Lecho y subsuelo marino prolongación natural del territorio, en que el Estado ejerce derechos sobre recursos.
@@ -14279,11 +18067,36 @@ Modalidad que consiste en un hecho futuro y cierto del que depende el ejercicio 
 - **No confundir con:** Se diferencia de la condición, que es incierta.
 - **Se estudia en:** [18](../curriculum/modulos/modulo-18.md), [19](../curriculum/modulos/modulo-19.md)
 
+### plazo crítico
+
+Término que condiciona la estrategia de un asunto porque su vencimiento compromete derechos o actuaciones.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
+### plazo de reserva
+
+Duración de la calificación de reserva o secreto de un acto o documento, transcurrida la cual puede accederse a él salvo prórroga o excepción.
+
+- **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
+
+### plazo fatal
+
+Plazo cuyo solo vencimiento extingue la facultad de realizar la actuación, sin necesidad de declaración ni de petición de la contraparte.
+
+- **No confundir con:** Plazo no fatal, que permite actuar mientras no se declare la rebeldía u otra consecuencia.
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md), [15](../curriculum/modulos/modulo-15.md)
+
 ### plazo procesal
 
 Término dentro del cual debe realizarse un acto en el proceso. Su incumplimiento puede acarrear caducidad o preclusión.
 
 - **Se estudia en:** [78](../curriculum/modulos/modulo-78.md)
+
+### plazo razonable
+
+Garantía de que un proceso se resuelva sin dilaciones indebidas, valorada según la complejidad, la conducta de los intervinientes y la afectación.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### plazo suspensivo y extintivo
 
@@ -14304,11 +18117,31 @@ Mecanismo de democracia directa por el cual el cuerpo electoral ratifica o recha
 
 - **Se estudia en:** [09](../curriculum/modulos/modulo-09.md), [84](../curriculum/modulos/modulo-84.md)
 
+### plebiscito de salida
+
+Consulta ciudadana que ratifica o rechaza el texto elaborado por un órgano constituyente.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
+### pluralismo
+
+Principio que protege la coexistencia de opiniones, organizaciones y medios diversos en la vida democrática.
+
+- **No confundir con:** No confundir con el pluralismo jurídico.
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md), [11](../curriculum/modulos/modulo-11.md)
+
 ### pluralismo jurídico
 
 Coexistencia de ordenamientos jurídicos distintos, como el estatal y el indígena.
 
 - **Se estudia en:** [85](../curriculum/modulos/modulo-85.md)
+
+### pluralismo normativo
+
+Coexistencia en un espacio social de sistemas normativos distintos que pueden superponerse o entrar en conflicto.
+
+- **No confundir con:** Con el pluralismo jurídico, referido a órdenes reputados jurídicos.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
 
 ### población de referencia
 
@@ -14420,6 +18253,13 @@ Orientación de la política criminal que privilegia respuestas punitivas de efe
 
 - **Se estudia en:** [81](../curriculum/modulos/modulo-81.md)
 
+### portabilidad de datos
+
+Derecho del titular a obtener sus datos en un formato estructurado y de uso común y a transmitirlos a otro responsable, en los casos previstos.
+
+- **No confundir con:** Portabilidad numérica en telefonía.
+- **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
+
 ### portabilidad numérica
 
 Derecho del usuario a conservar su numeración al cambiar de prestador, regulado por la ley.
@@ -14500,6 +18340,32 @@ En negociación, posición es la demanda declarada y interés la necesidad subya
 
 - **Se estudia en:** [74](../curriculum/modulos/modulo-74.md), [95](../curriculum/modulos/modulo-95.md)
 
+### posición original
+
+Situación hipotética de Rawls en que se escogen principios de justicia tras un velo de ignorancia.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
+### positivación
+
+Incorporación de un valor o pretensión moral al ordenamiento mediante normas jurídicas.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
+### positivismo excluyente
+
+Variante del positivismo según la cual la identificación del Derecho depende solo de fuentes sociales, sin juicios morales.
+
+- **No confundir con:** Con el positivismo incluyente.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
+### positivismo incluyente
+
+Variante del positivismo que admite que la regla de reconocimiento incorpore criterios morales de validez.
+
+- **No confundir con:** Con el positivismo excluyente.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
 ### positivismo jurídico
 
 Corriente que separa el concepto de Derecho de su valoración moral: una norma es jurídica por haber sido creada conforme a criterios establecidos por el propio ordenamiento, no por su contenido justo.
@@ -14512,11 +18378,32 @@ Probabilidad de rechazar la hipótesis nula cuando es falsa; depende del tamaño
 
 - **Se estudia en:** [93](../curriculum/modulos/modulo-93.md)
 
+### potestad
+
+Poder jurídico que habilita a su titular para crear, modificar o extinguir situaciones de otros, ejercido en interés ajeno o público y dentro de límites.
+
+- **No confundir con:** Con el derecho subjetivo, que se ejerce en interés propio.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [03](../curriculum/modulos/modulo-03.md), [04](../curriculum/modulos/modulo-04.md), [12](../curriculum/modulos/modulo-12.md), [13](../curriculum/modulos/modulo-13.md), [14](../curriculum/modulos/modulo-14.md)
+
 ### potestad administrativa
 
 Poder jurídico otorgado por el ordenamiento a un órgano administrativo para producir efectos jurídicos en la esfera de los particulares, sujeto al principio de legalidad.
 
 - **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
+
+### potestad discrecional
+
+Poder cuyo ejercicio admite valorar circunstancias y optar entre alternativas jurídicamente válidas, dentro de la competencia, el fin legal, la motivación y el control judicial.
+
+- **No confundir con:** Arbitrariedad: decidir sin fundamento; y potestad reglada.
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md), [14](../curriculum/modulos/modulo-14.md)
+
+### potestad normativa
+
+Poder jurídico atribuido a un órgano o sujeto para crear, modificar o derogar normas dentro de su competencia.
+
+- **No confundir con:** Con la potestad reglamentaria, que es una de sus formas.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
 
 ### potestad reglada
 
@@ -14530,6 +18417,20 @@ Facultad en que la norma determina con precisión los supuestos y el contenido d
 Atribución de ciertas autoridades, principalmente el Presidente de la República, de dictar normas generales y particulares subordinadas a la ley para su ejecución, en los ámbitos que la Constitución permite.
 
 - **Se estudia en:** [12](../curriculum/modulos/modulo-12.md), [13](../curriculum/modulos/modulo-13.md)
+
+### potestad reglamentaria autónoma
+
+Facultad normativa del Presidente de la República para regular, sin una ley previa que desarrollar, las materias que la Constitución no ha reservado al dominio legal.
+
+- **No confundir con:** Potestad reglamentaria de ejecución: desarrolla una ley y debe respetarla.
+- **Se estudia en:** [11](../curriculum/modulos/modulo-11.md), [12](../curriculum/modulos/modulo-12.md)
+
+### potestad reglamentaria de ejecución
+
+Facultad normativa que permite dictar reglamentos, decretos e instrucciones necesarios para aplicar una ley, sin contradecirla, ampliarla ni restringirla.
+
+- **No confundir con:** Potestad reglamentaria autónoma: regula materias fuera del dominio legal.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
 
 ### potestad sancionadora
 
@@ -14580,6 +18481,12 @@ Distinción propia del common law: el precedente vinculante debe ser seguido por
 
 - **Se estudia en:** [72](../curriculum/modulos/modulo-72.md)
 
+### precepto legal
+
+Enunciado o parte de un texto con rango de ley que puede identificarse e impugnarse o aplicarse de manera separada.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [11](../curriculum/modulos/modulo-11.md)
+
 ### precio
 
 Contraprestación en dinero que el comprador paga al vendedor, que debe ser real, serio y determinado o determinable.
@@ -14591,6 +18498,13 @@ Contraprestación en dinero que el comprador paga al vendedor, que debe ser real
 Precios pactados en operaciones entre partes relacionadas, que deben ajustarse a condiciones de mercado para efectos tributarios, de modo de evitar el traslado artificial de utilidades.
 
 - **Se estudia en:** [51](../curriculum/modulos/modulo-51.md)
+
+### precisión
+
+Cualidad de un enunciado que delimita su contenido de modo que reduce las interpretaciones no pretendidas.
+
+- **No confundir con:** No equivale a claridad: un texto preciso puede ser difícil de entender.
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
 ### predio dominante y sirviente
 
@@ -14622,6 +18536,19 @@ Pregunta que no sugiere la respuesta y permite al testigo narrar libremente. Es 
 
 - **Se estudia en:** [74](../curriculum/modulos/modulo-74.md)
 
+### pregunta auxiliar
+
+Interrogante subordinada que descompone el problema de investigación en partes abordables.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
+### pregunta cargada
+
+Interrogante que incorpora una premisa discutible de modo que cualquier respuesta parece aceptarla.
+
+- **No confundir con:** No confundir con la pregunta sugestiva de un interrogatorio.
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### pregunta cerrada
 
 Pregunta que limita la respuesta a una afirmación, negación o dato concreto. Es útil para precisar hechos y controlar al testigo, especialmente en el contraexamen.
@@ -14652,9 +18579,71 @@ Conjunto de reglas legales que ordenan el pago a los acreedores según la clase 
 
 - **Se estudia en:** [19](../curriculum/modulos/modulo-19.md)
 
+### prelación de fuentes
+
+Secuencia establecida para acudir a las distintas fuentes normativas cuando la preferente no resuelve el caso.
+
+- **No confundir con:** Con la prelación de créditos.
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
 ### premisa
 
 Proposición que sirve de punto de partida o de apoyo en un argumento. En el silogismo jurídico hay una premisa mayor normativa y una menor fáctica.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### premisa escondida
+
+Supuesto no explicitado del que depende una pregunta o argumento y que debe examinarse.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
+### premisa fáctica
+
+Enunciado sobre los hechos del caso que se usa como premisa y requiere respaldo probatorio.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### premisa mayor
+
+En el silogismo jurídico, enunciado normativo que asocia un supuesto con una consecuencia.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### premisa menor
+
+En el silogismo jurídico, enunciado que subsume los hechos probados en el supuesto de la norma.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### premisa normativa
+
+Enunciado que expresa la norma aplicada en un argumento jurídico.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### premisa oculta
+
+Proposición no expresada de la que depende la validez de un razonamiento o la formulación de una pregunta, y que conviene explicitar y verificar.
+
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
+
+### premisa tácita
+
+Premisa necesaria para la validez de un argumento que no se formula expresamente.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### premisas convergentes y conjuntas
+
+Estructura en que varias premisas justifican la conclusión solo consideradas en conjunto.
+
+- **No confundir con:** Con las premisas independientes.
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### premisas independientes
+
+Estructura en que cada premisa ofrece apoyo propio a la conclusión, aunque se retiren las demás.
 
 - **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
 
@@ -14743,6 +18732,12 @@ Modo de extinguir la facultad del Fisco para revisar, liquidar o cobrar tributos
 
 - **Se estudia en:** [51](../curriculum/modulos/modulo-51.md), [52](../curriculum/modulos/modulo-52.md)
 
+### presidencialismo
+
+Sistema de gobierno en que el jefe del Estado y del gobierno se elige separadamente y no depende de la confianza parlamentaria.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md), [09](../curriculum/modulos/modulo-09.md)
+
 ### Presidente de la República (atribuciones)
 
 Conjunto de competencias del jefe de Estado y de gobierno: administración del país, colegislación, potestad reglamentaria, nombramientos y conducción de relaciones exteriores, entre otras.
@@ -14760,6 +18755,12 @@ Penas privativas de libertad previstas en el Código Penal, divididas en grados 
 Objeto de la obligación, consistente en una conducta del deudor que puede ser de dar, hacer o no hacer.
 
 - **Se estudia en:** [19](../curriculum/modulos/modulo-19.md)
+
+### prestaciones básicas uniformes
+
+Estándar homogéneo de beneficios de seguridad social a cuyo acceso se dirige la acción estatal, sea que se otorguen por entidades públicas o privadas.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### prestaciones mutuas
 
@@ -14779,11 +18780,31 @@ Persona natural o jurídica que presta servicios turísticos, sujeta a registro 
 
 - **Se estudia en:** [65](../curriculum/modulos/modulo-65.md)
 
+### préstamo lingüístico
+
+Incorporación de una voz de otra lengua en su forma original, usualmente en cursiva y con explicación cuando el destinatario la requiere.
+
+- **No confundir con:** No confundir con el calco, que traduce la forma de la palabra.
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
 ### presunción
 
 Operación por la cual, a partir de un hecho base acreditado, se infiere otro hecho desconocido. Puede ser legal o judicial y, según su naturaleza, admitir o no prueba en contrario.
 
 - **Se estudia en:** [75](../curriculum/modulos/modulo-75.md)
+
+### presunción de conocimiento de la ley
+
+Regla que impide excusarse alegando ignorancia de la ley una vez cumplida su publicación y entrada en vigencia.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
+
+### presunción de derecho
+
+Presunción que, acreditado el hecho base, impide demostrar la inexistencia del hecho presumido.
+
+- **No confundir con:** No confundir con la presunción simplemente legal, que sí admite prueba contraria.
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### presunción de inocencia
 
@@ -14809,11 +18830,32 @@ Regla legal por la cual se presume padre de un hijo al cónyuge de la madre cuan
 
 - **Se estudia en:** [23](../curriculum/modulos/modulo-23.md)
 
+### presunción de sustracción
+
+Presunción legal que recae sobre el responsable que no justifica la falta de recursos o bienes a su cargo, y que admite la prueba y las consecuencias que la ley prevé.
+
+- **No confundir con:** Sentencia penal que declare un delito.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
+
+### pretensión anulatoria
+
+Petición dirigida a que se declare la nulidad de un acto, sin que por sí sola comprenda el reconocimiento de derechos o la indemnización de perjuicios.
+
+- **No confundir con:** Acción de plena jurisdicción, que pide además restablecer un derecho o reparar.
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
+
 ### pretor
 
 Magistrado romano encargado de la jurisdicción, cuyo edicto anunciaba las acciones y defensas que concedería y fue fuente de innovación jurídica.
 
 - **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
+### prevaricación
+
+Denominación de los delitos cometidos en el ejercicio de la función judicial, y en ciertos casos por otros funcionarios o abogados, al infringir gravemente los deberes del cargo.
+
+- **No confundir con:** Error judicial: equivocarse no basta para prevaricar.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
 
 ### prevención de lavado de activos en el tercer sector
 
@@ -14870,6 +18912,12 @@ Principio estructural del proceso penal que separa las funciones de investigar y
 
 - **Se estudia en:** [33](../curriculum/modulos/modulo-33.md)
 
+### principio de caridad
+
+Regla de argumentación que exige reconstruir la posición ajena en el sentido más sólido que sus palabras permitan.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md), [04](../curriculum/modulos/modulo-04.md)
+
 ### principio de concentración
 
 Principio que busca concentrar los actos procesales en pocas audiencias para evitar dilaciones.
@@ -14882,6 +18930,12 @@ Principio que favorece la estabilidad de la relación laboral, presumiendo su du
 
 - **Se estudia en:** [44](../curriculum/modulos/modulo-44.md)
 
+### principio de contradicción
+
+Garantía procesal por la que cada parte puede conocer, rebatir y controvertir las alegaciones y pruebas de la contraria.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md), [13](../curriculum/modulos/modulo-13.md)
+
 ### principio de culpabilidad
 
 Exigencia de que la responsabilidad sancionatoria se funde en la conducta culpable del infractor, con matices en el ámbito administrativo.
@@ -14893,6 +18947,13 @@ Exigencia de que la responsabilidad sancionatoria se funde en la conducta culpab
 Principio del derecho humanitario que obliga a las partes a distinguir entre combatientes y civiles, y entre objetivos militares y bienes civiles, y a dirigir los ataques solo contra los primeros.
 
 - **Se estudia en:** [70](../curriculum/modulos/modulo-70.md)
+
+### principio de divisibilidad
+
+Principio de acceso a la información según el cual la reserva de una parte de un acto o documento no impide entregar el resto.
+
+- **No confundir con:** Cláusula de divisibilidad de un contrato.
+- **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
 
 ### principio de especialidad (extradición)
 
@@ -14955,6 +19016,12 @@ Principio que exige que la conducta lesione o ponga en peligro un bien jurídico
 
 - **Se estudia en:** [30](../curriculum/modulos/modulo-30.md)
 
+### principio de máxima divulgación
+
+Principio según el cual los órganos obligados deben proporcionar la información de la manera más amplia posible, interpretando restrictivamente las excepciones.
+
+- **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
+
 ### principio de no devolución
 
 Norma central del derecho de refugio y de los derechos humanos que impide expulsar, devolver o extraditar a una persona a un territorio donde su vida o libertad corran peligro grave.
@@ -15015,6 +19082,19 @@ Criterio de organización según el cual el Estado apoya o suple la actuación d
 
 - **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
 
+### principio de territorialidad
+
+Criterio según el cual el derecho de un Estado rige sobre las personas, bienes y hechos situados en su territorio.
+
+- **No confundir con:** Con la extraterritorialidad.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
+### principio de unidad de la Constitución
+
+Criterio interpretativo según el cual cada precepto constitucional se entiende en armonía con los demás, evitando contradicciones.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
 ### principio jurídico
 
 Norma de carácter general que ordena realizar algo en la mayor medida posible según las circunstancias, y que se pondera con otros principios, a diferencia de las reglas, que se aplican por todo o nada.
@@ -15048,6 +19128,12 @@ Orientación fundante del Derecho laboral que compensa la desigualdad entre las 
 
 - **Se estudia en:** [44](../curriculum/modulos/modulo-44.md)
 
+### principios generales
+
+Criterios de carácter amplio que inspiran el ordenamiento y sirven para interpretarlo e integrar sus vacíos.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [04](../curriculum/modulos/modulo-04.md), [05](../curriculum/modulos/modulo-05.md)
+
 ### principios generales del Derecho
 
 Criterios fundamentales que informan el ordenamiento y que se emplean para integrar o interpretar el Derecho a falta de norma expresa. El Código Civil alude a la equidad natural y al espíritu general de la legislación.
@@ -15059,6 +19145,12 @@ Criterios fundamentales que informan el ordenamiento y que se emplean para integ
 Marco de soft law de la ONU basado en tres pilares: el deber estatal de proteger, la responsabilidad empresarial de respetar y el acceso a reparación. Introduce la debida diligencia en derechos humanos como estándar de conducta empresarial.
 
 - **Se estudia en:** [66](../curriculum/modulos/modulo-66.md)
+
+### priorizar
+
+Asignar un orden de atención a asuntos según su gravedad, urgencia y consecuencias de la demora.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### prisión preventiva
 
@@ -15072,6 +19164,25 @@ Medida cautelar personal de mayor gravedad que priva de libertad al imputado dur
 Combatiente que cae en poder de la parte adversa, con derecho a trato humano, a no ser sometido a procesos arbitrarios y a ser liberado y repatriado al término de las hostilidades, conforme al convenio de la materia.
 
 - **Se estudia en:** [70](../curriculum/modulos/modulo-70.md)
+
+### privación o desconocimiento de la nacionalidad
+
+Acto o resolución administrativa que despoja de la nacionalidad o rehúsa reconocerla, susceptible de reclamación judicial.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md), [10](../curriculum/modulos/modulo-10.md)
+
+### privilegio deliberativo
+
+Fundamento de reserva de antecedentes o deliberaciones previas a una decisión o política, cuando su divulgación afectaría el cumplimiento de funciones, sin perjuicio de su publicidad posterior.
+
+- **No confundir con:** Secreto permanente.
+- **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
+
+### pro indiviso
+
+Locución que designa la propiedad en común de una cosa en que cada titular tiene una cuota abstracta y no una porción determinada.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
 ### probabilidad
 
@@ -15137,6 +19248,12 @@ Principio que exige a quienes ejercen funciones públicas observar una conducta 
 
 - **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
 
+### problema jurídico
+
+Formulación precisa de la cuestión de derecho o de hecho que un análisis o una decisión deben resolver.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [09](../curriculum/modulos/modulo-09.md)
+
 ### procedimiento abreviado
 
 Procedimiento especial en que el imputado, con acuerdo del fiscal, acepta los hechos y los antecedentes de la investigación y renuncia al juicio oral, a cambio de una rebaja o límite de la pena. Se resuelve por el juez de garantía.
@@ -15148,6 +19265,13 @@ Procedimiento especial en que el imputado, con acuerdo del fiscal, acepta los he
 Sucesión ordenada de trámites y actos que culmina con una decisión de la Administración, regido por principios como el de escrituración, impulso de oficio, contradictoriedad y celeridad.
 
 - **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
+
+### procedimiento breve y sumario
+
+Procedimiento concentrado, con pocas formalidades y plazos reducidos, para resolver con prontitud.
+
+- **No confundir con:** No confundir con el juicio sumario regulado en el procedimiento civil.
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### procedimiento formulario
 
@@ -15240,6 +19364,12 @@ Garantía de integridad personal que proscribe la tortura y las penas o tratos c
 
 - **Se estudia en:** [10](../curriculum/modulos/modulo-10.md), [67](../curriculum/modulos/modulo-67.md)
 
+### prohibido
+
+Calificación deóntica de una conducta cuya realización infringe la norma; equivale a la obligación de no hacerla.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
 ### promedio
 
 Medida de tendencia central. Puede ser engañosa si hay valores extremos, por lo que se complementa con la mediana.
@@ -15307,11 +19437,44 @@ Titular del dominio sometido a la condición de pasar a otra persona, el fideico
 
 - **Se estudia en:** [22](../curriculum/modulos/modulo-22.md)
 
+### proposición
+
+Contenido de un enunciado declarativo susceptible de ser verdadero o falso, distinto de las palabras que lo expresan.
+
+- **No confundir con:** Con la oración.
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md), [06](../curriculum/modulos/modulo-06.md), [12](../curriculum/modulos/modulo-12.md)
+
+### proposición normativa
+
+Enunciado descriptivo, verdadero o falso, acerca de la existencia o contenido de una norma.
+
+- **No confundir con:** Con la norma misma, que no es verdadera ni falsa.
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### propósito del documento
+
+Finalidad comunicativa de un documento, que determina qué información incluye, en qué orden y qué acción pide al destinatario.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
+### prórroga
+
+Prolongación de un término o estado antes de su vencimiento, conforme a las condiciones que la norma exija.
+
+- **No confundir con:** No confundir con la prórroga de competencia.
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md), [16](../curriculum/modulos/modulo-16.md)
+
 ### prórroga de la competencia
 
 Acuerdo expreso o tácito por el cual las partes someten un asunto a un tribunal distinto del que correspondía por territorio.
 
 - **Se estudia en:** [26](../curriculum/modulos/modulo-26.md)
+
+### proselitismo
+
+Actividad de difusión orientada a sumar adherentes, amparada por la libertad siempre que no emplee coacción.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### protección civil
 
@@ -15403,6 +19566,13 @@ Iniciativa legislativa, por mensaje del Presidente o por moción de parlamentari
 
 - **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
 
+### prueba adversarial
+
+Revisión en que se buscan activamente contraejemplos, ataques o fallas de un producto o argumento antes de usarlo.
+
+- **No confundir con:** No confundir con la prueba en un juicio de sistema adversarial.
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### prueba anticipada
 
 Diligencia probatoria practicada ante juez y con contradicción por riesgo fundado de imposibilidad posterior.
@@ -15414,6 +19584,12 @@ Diligencia probatoria practicada ante juez y con contradicción por riesgo funda
 Prueba consistente en imágenes, fotografías, videos o grabaciones. Para que tenga valor conviene poder acreditar su origen, su integridad y su cadena de custodia, y puede ser cuestionada por edición o manipulación.
 
 - **Se estudia en:** [37](../curriculum/modulos/modulo-37.md), [42](../curriculum/modulos/modulo-42.md)
+
+### prueba con usuarios
+
+Método de evaluación en que destinatarios representativos realizan tareas con un documento y se registran sus errores y dudas.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
 ### prueba confesional
 
@@ -15444,6 +19620,12 @@ Ensayo confirmatorio de mayor especificidad que verifica un resultado presuntivo
 Elementos ofrecidos o disponibles que niegan la imputación, apoyan una explicación alternativa o atenúan la responsabilidad.
 
 - **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [35](../curriculum/modulos/modulo-35.md), [75](../curriculum/modulos/modulo-75.md)
+
+### prueba de inversión
+
+Control de coherencia que invierte o modifica una circunstancia y examina si la conclusión cambia como la regla predice.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
 
 ### prueba de orientación
 
@@ -15544,6 +19726,13 @@ Acto de difusión oficial de la ley, generalmente en el Diario Oficial, que cond
 
 - **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
 
+### publicación de las normas
+
+Acto por el cual el texto de una norma se da a conocer por el medio oficial previsto, requisito habitual para su obligatoriedad.
+
+- **No confundir con:** Con la promulgación, que es el acto que declara la existencia de la ley y ordena cumplirla.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [05](../curriculum/modulos/modulo-05.md), [06](../curriculum/modulos/modulo-06.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md), [11](../curriculum/modulos/modulo-11.md), [12](../curriculum/modulos/modulo-12.md)
+
 ### publicidad de las actuaciones
 
 Principio que permite el control público de la actividad judicial, con las excepciones de reserva que establece el ordenamiento.
@@ -15555,6 +19744,13 @@ Principio que permite el control público de la actividad judicial, con las exce
 Comunicación publicitaria que, por afirmaciones falsas o por omisión, induce a error o engaño respecto de las características, condiciones o precio de un bien o servicio, sancionable conforme a la normativa de consumo.
 
 - **Se estudia en:** [63](../curriculum/modulos/modulo-63.md)
+
+### pueblo
+
+Conjunto de ciudadanos que participa en el ejercicio de la soberanía a través de los mecanismos previstos por la Constitución.
+
+- **No confundir con:** No confundir con pueblo indígena.
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
 
 ### pueblo indígena
 
@@ -15579,6 +19775,25 @@ Colectivos descendientes de poblaciones preexistentes a la formación del Estado
 Elemento de la norma de conflicto, como la nacionalidad, el domicilio, la ubicación del bien o el lugar de celebración, que determina el ordenamiento aplicable a una relación jurídica con elementos extranjeros.
 
 - **Se estudia en:** [69](../curriculum/modulos/modulo-69.md)
+
+### punto de control de lectura
+
+Interrupción planificada en una lectura o tarea para verificar la comprensión o el avance antes de continuar.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
+### punto de vista externo
+
+Perspectiva del observador que describe regularidades de comportamiento sin asumir la regla como razón para actuar.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
+### punto de vista interno
+
+Actitud de quien acepta una regla como criterio de conducta y de crítica, según la teoría de Hart.
+
+- **No confundir con:** Con el punto de vista externo.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
 
 ### punto débil del caso
 
@@ -15637,6 +19852,13 @@ Estado de insolvencia sometido a procedimiento concursal para liquidar bienes y 
 
 - **Se estudia en:** [41](../curriculum/modulos/modulo-41.md)
 
+### quina
+
+Nómina de cinco candidatos que un órgano propone a otro para que designe a uno de ellos.
+
+- **No confundir con:** Terna, que contiene tres nombres.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
+
 ### quórum
 
 Número mínimo de miembros presentes o votos requeridos para que una reunión o acuerdo sea válido.
@@ -15648,6 +19870,13 @@ Número mínimo de miembros presentes o votos requeridos para que una reunión o
 Mayoría reforzada de parlamentarios en ejercicio exigida por la Constitución para aprobar determinadas materias. Su cifra exacta depende de la norma vigente y se verifica en el texto constitucional.
 
 - **Se estudia en:** [09](../curriculum/modulos/modulo-09.md), [12](../curriculum/modulos/modulo-12.md)
+
+### quórum para sesionar
+
+Asistencia mínima que la norma exige para que un órgano colegiado pueda constituirse válidamente en sesión y adoptar acuerdos.
+
+- **No confundir con:** Quórum de aprobación: son los votos favorables necesarios para acordar.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
 
 
 ## R
@@ -15734,6 +19963,12 @@ Inferencia que generaliza a partir de observaciones y concluye con probabilidad 
 
 - **Se estudia en:** [04](../curriculum/modulos/modulo-04.md), [93](../curriculum/modulos/modulo-93.md)
 
+### razonamiento motivado
+
+Sesgo por el que se buscan y valoran razones para sostener una conclusión ya preferida.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
 ### reacción en cadena de la polimerasa
 
 Amplificación enzimática de segmentos específicos que permite analizar cantidades pequeñas y exige controles de contaminación.
@@ -15749,6 +19984,12 @@ Mecanismo de actualización del monto de una obligación de dinero conforme a un
 ### Real Audiencia
 
 Órgano colegiado de justicia superior en el período hispano, con funciones judiciales y consultivas sobre su distrito.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
+### real cédula
+
+Disposición firmada por el monarca español para resolver un asunto o consulta, de gran importancia en el derecho indiano.
 
 - **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
 
@@ -15776,6 +20017,12 @@ Situación de quien, debidamente notificado, no realiza el acto procesal que le 
 Incremento porcentual sobre la indemnización por años de servicio cuando el tribunal declara injustificada, indebida o improcedente la causal invocada.
 
 - **Se estudia en:** [44](../curriculum/modulos/modulo-44.md), [46](../curriculum/modulos/modulo-46.md)
+
+### recepción del Derecho
+
+Proceso por el que un ordenamiento o doctrina ajena se incorpora total o parcialmente a otra comunidad jurídica.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md), [15](../curriculum/modulos/modulo-15.md)
 
 ### recepción del Derecho romano
 
@@ -15863,6 +20110,12 @@ Pena sustitutiva consistente en permanecer en el domicilio o recinto durante cie
 - **No confundir con:** No es el arresto domiciliario cautelar, que es una medida previa a la condena.
 - **Se estudia en:** [31](../curriculum/modulos/modulo-31.md)
 
+### recomendación
+
+Propuesta fundada de conducta que un asesor formula, con sus riesgos y alternativas, para que decida el destinatario.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### reconocimiento constitucional de pueblos indígenas
 
 Incorporación expresa de los pueblos indígenas en la norma fundamental; su estado en Chile requiere revisión actualizada. PENDIENTE DE VERIFICAR.
@@ -15929,6 +20182,13 @@ Demanda que el demandado interpone contra el demandante dentro del mismo proceso
 
 - **Se estudia en:** [26](../curriculum/modulos/modulo-26.md)
 
+### recopilación
+
+Obra que agrupa normas vigentes dispersas por materias, sin crear un sistema nuevo como el de un código.
+
+- **No confundir con:** Con la codificación.
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
 ### Recopilación de Leyes de Indias
 
 Compilación sistemática de disposiciones dictadas para las Indias, fuente principal del derecho indiano escrito.
@@ -15940,6 +20200,13 @@ Compilación sistemática de disposiciones dictadas para las Indias, fuente prin
 Alerta programada antes de un hito o plazo, asignada a un responsable y con respaldo, para prevenir omisiones en la gestión de un asunto.
 
 - **Se estudia en:** [83](../curriculum/modulos/modulo-83.md)
+
+### recta razón
+
+Noción clásica según la cual la razón bien ejercida descubre lo debido, base de varias teorías del derecho natural.
+
+- **No confundir con:** Con la opinión personal de cada uno.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
 
 ### rectificación de partida
 
@@ -15953,11 +20220,23 @@ Técnica que consiste en evocar la información sin consultarla, por ejemplo con
 
 - **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
 
+### recuperación activa
+
+Estrategia de estudio que consiste en evocar la información sin apoyo y luego contrastarla, lo que fortalece el recuerdo.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
 ### recuperación de activos
 
 Conjunto de acciones para identificar, asegurar y restituir bienes provenientes de actividades criminales.
 
 - **Se estudia en:** [40](../curriculum/modulos/modulo-40.md)
+
+### recurrente y recurrido
+
+Denominación de las partes en un recurso o acción de tutela: el que lo deduce y el autor del acto u omisión impugnado o la contraparte.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### recurso
 
@@ -16059,6 +20338,12 @@ Recurso extraordinario del proceso laboral que busca unificar la jurisprudencia 
 
 - **Se estudia en:** [46](../curriculum/modulos/modulo-46.md)
 
+### recurso efectivo
+
+Medio de impugnación o tutela idóneo, accesible y con capacidad real de restablecer el derecho afectado.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### recurso extraordinario de revisión
 
 Recurso administrativo excepcional procedente contra actos firmes por causales taxativas, como el error evidente o la aparición de documentos esenciales.
@@ -16070,6 +20355,12 @@ Recurso administrativo excepcional procedente contra actos firmes por causales t
 Recurso administrativo que se deduce ante el superior jerárquico del órgano que dictó el acto, el cual puede conocerse junto con la reposición de modo subsidiario.
 
 - **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
+
+### recurso subsidiario
+
+Petición formulada en forma condicional, que el tribunal conoce solo si desestima la principal.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### recursos hidrobiológicos
 
@@ -16095,6 +20386,13 @@ Disciplina de la escritura de documentos jurídicos, que exige exactitud, orden,
 
 - **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
+### redundancia normativa
+
+Superposición de disposiciones que atribuyen igual consecuencia al mismo supuesto, sin conflicto entre ellas.
+
+- **No confundir con:** Con la antinomia.
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
 ### reemplazo en huelga
 
 Facultad limitada del empleador para sustituir trabajadores en huelga, sujeta a condiciones legales, con sanciones si es indebido.
@@ -16107,6 +20405,12 @@ Fenómeno que se produce cuando la norma de conflicto extranjera declarada aplic
 
 - **Se estudia en:** [69](../curriculum/modulos/modulo-69.md)
 
+### referencia bibliográfica
+
+Descripción normalizada de una obra o documento, con los elementos necesarios para identificarlo y localizarlo.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### referencia circular
 
 Defecto de redacción en que las remisiones o definiciones se refieren recíprocamente y no permiten determinar el contenido.
@@ -16118,6 +20422,12 @@ Defecto de redacción en que las remisiones o definiciones se refieren recíproc
 Mecanismo de democracia directa por el cual el electorado se pronuncia sobre una norma o decisión. En Chile se usa sobre todo el término plebiscito.
 
 - **Se estudia en:** [84](../curriculum/modulos/modulo-84.md)
+
+### reforma
+
+Modificación de una norma o de la Constitución mediante los órganos y trámites establecidos al efecto.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md), [10](../curriculum/modulos/modulo-10.md), [11](../curriculum/modulos/modulo-11.md)
 
 ### reforma agraria
 
@@ -16163,6 +20473,13 @@ Institución de protección internacional que reconoce la condición de refugiad
 
 - **Se estudia en:** [61](../curriculum/modulos/modulo-61.md)
 
+### refundir
+
+Operación por la que se integran en un texto único disposiciones dispersas y sus reformas, conforme a la autorización correspondiente.
+
+- **No confundir con:** Refundir no es cambiar el contenido de fondo.
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
+
 ### refutación
 
 Operación argumentativa que cuestiona las premisas, la inferencia o la conclusión de la tesis contraria, aportando razones o pruebas en contrario.
@@ -16181,6 +20498,12 @@ Prestación patrimonial asociada a la explotación de recursos mineros; su dise�
 
 - **Se estudia en:** [58](../curriculum/modulos/modulo-58.md)
 
+### régimen antiguo
+
+Conjunto de disposiciones anteriores que puede seguir rigiendo ciertas situaciones según las reglas transitorias.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
+
 ### régimen de bienes en el matrimonio
 
 Conjunto de reglas que determinan la titularidad, la administración y la liquidación de los bienes de los cónyuges. Según la ley chilena puede ser la sociedad conyugal, la separación de bienes o la participación en los gananciales, y se elige o pacta en la forma que la ley permite.
@@ -16198,6 +20521,19 @@ Denominación usada para un régimen tributario en que las rentas se atribuyen a
 Conjunto de normas que regulan las relaciones patrimoniales entre los cónyuges y respecto de terceros durante el matrimonio y a su término; en Chile pueden ser sociedad conyugal, separación de bienes o participación en los gananciales.
 
 - **Se estudia en:** [23](../curriculum/modulos/modulo-23.md)
+
+### régimen militar en Chile
+
+Período en que una junta militar asumió los poderes constituyente y legislativo y el Ejecutivo, sin las instituciones democráticas ordinarias.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
+### régimen parlamentario
+
+Sistema de gobierno en que el gabinete surge de la mayoría parlamentaria y responde políticamente ante ella.
+
+- **No confundir con:** Con el presidencialismo.
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md), [09](../curriculum/modulos/modulo-09.md)
 
 ### régimen penitenciario
 
@@ -16229,6 +20565,24 @@ Servicio público encargado de llevar los registros del estado civil de las pers
 
 - **Se estudia en:** [17](../curriculum/modulos/modulo-17.md), [23](../curriculum/modulos/modulo-23.md)
 
+### registro de búsqueda
+
+Constancia de la estrategia de búsqueda que permite reproducirla y justificar la selección de fuentes.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
+### registro de consulta
+
+Constancia de las fuentes consultadas, su versión y la fecha de acceso, que da trazabilidad a una investigación.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
+### registro de errores
+
+Bitácora de equivocaciones que anota la respuesta dada, el motivo del error, la corrección y la fecha de nueva práctica.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
 ### registro de marca
 
 Procedimiento administrativo que concede el derecho exclusivo sobre la marca para ciertos productos o servicios, por tiempo renovable.
@@ -16253,11 +20607,35 @@ Inscripción en el registro correspondiente, declarativa y no constitutiva, que 
 
 - **Se estudia en:** [62](../curriculum/modulos/modulo-62.md)
 
+### Registro de Proveedores del Estado
+
+Registro administrado por el sistema de compras públicas que acredita antecedentes y habilidad de los proveedores; inscribirse no asegura adjudicación.
+
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
+
+### registro de tiempo
+
+Constancia de la duración efectiva de las actividades, usada para corregir estimaciones y planificar mejor.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
+### registro de uso de inteligencia artificial
+
+Constancia documentada del empleo de una herramienta generativa en un trabajo, que permite auditarlo y declararlo.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### registro de verificación de fuentes
 
 Constancia del contraste de cada norma, fallo o cita con su fuente oficial, con fecha de consulta y estado; lo no comprobado queda señalado como pendiente.
 
 - **Se estudia en:** [83](../curriculum/modulos/modulo-83.md)
+
+### registro de vigencia
+
+Control que anota la situación de vigencia de las disposiciones de un trabajo y la fecha en que se consultó.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
 
 ### registro lingüístico
 
@@ -16277,6 +20655,12 @@ Registro público que habilita a ejercer pesca artesanal. La inscripción es req
 
 - **Se estudia en:** [90](../curriculum/modulos/modulo-90.md)
 
+### registro público
+
+Asiento llevado por una autoridad que documenta hechos o actos y permite su control y publicidad.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md), [16](../curriculum/modulos/modulo-16.md)
+
 ### registro sanitario
 
 Inscripción obligatoria de productos farmacéuticos y otros ante la autoridad sanitaria, que verifica su seguridad y eficacia antes de comercializarlos.
@@ -16288,6 +20672,19 @@ Inscripción obligatoria de productos farmacéuticos y otros ante la autoridad s
 Archivos que consignan eventos con marcas de tiempo, útiles para reconstruir accesos si se preservan íntegros.
 
 - **Se estudia en:** [42](../curriculum/modulos/modulo-42.md)
+
+### regla de adjudicación
+
+Regla secundaria que confiere competencia para determinar con autoridad si se ha infringido una norma y establece el procedimiento.
+
+- **No confundir con:** Con la adjudicación de bienes o contratos.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
+### regla de cambio
+
+Regla secundaria que confiere potestad para introducir o eliminar normas y fija el procedimiento.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
 
 ### regla de la suma
 
@@ -16314,11 +20711,44 @@ Norma que establece un deber definitivo que se cumple o se incumple. Se distingu
 - **No confundir con:** Regla y principio no son sinónimos en la teoría de los principios.
 - **Se estudia en:** [03](../curriculum/modulos/modulo-03.md), [04](../curriculum/modulos/modulo-04.md)
 
+### regla positiva
+
+Disposición puesta por una autoridad competente y vigente en un ordenamiento, a diferencia de un principio doctrinal o una máxima.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
+### regla primaria
+
+Regla que impone deberes o prohibiciones a las personas, según la distinción de Hart.
+
+- **No confundir con:** Con la regla secundaria, que trata sobre las propias reglas.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
+### regla secundaria
+
+Regla que confiere potestades o fija criterios para identificar, modificar y aplicar las reglas primarias.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
+### regla social
+
+Práctica de conducta acompañada de una actitud crítica reflexiva de quienes la siguen y la exigen a otros.
+
+- **No confundir con:** Con el mero hábito.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
 ### reglamento
 
 Norma de carácter general dictada por el Presidente de la República u otra autoridad administrativa habilitada, que complementa o ejecuta la ley dentro de su ámbito. Está subordinado a la ley y a la Constitución.
 
 - **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
+### reglamento constitucional
+
+Norma fundamental de carácter provisorio que organiza los poderes mientras no existe una constitución definitiva.
+
+- **No confundir con:** Con el reglamento administrativo.
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md), [09](../curriculum/modulos/modulo-09.md)
 
 ### Reglamento constitucional de la Patria Vieja
 
@@ -16356,11 +20786,30 @@ Tendencia estadística de las mediciones extremas a ser seguidas por valores pr�
 
 - **Se estudia en:** [93](../curriculum/modulos/modulo-93.md)
 
+### regresión ocular
+
+Movimiento de los ojos hacia un fragmento ya leído, que puede servir para resolver dudas de comprensión o indicar pérdida de atención.
+
+- **No confundir con:** No confundir con la regresión estadística.
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
+### regulación de un derecho
+
+Fijación de condiciones y modalidades para el ejercicio de un derecho, sin privarlo de su contenido.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### regulación económica
 
 Intervención estatal que fija condiciones de operación en mercados con fallas, como monopolios naturales o asimetrías de información.
 
 - **Se estudia en:** [56](../curriculum/modulos/modulo-56.md), [91](../curriculum/modulos/modulo-91.md)
+
+### regulación sectorial
+
+Conjunto de normas, autoridades y mecanismos de fiscalización específicos para un sector, que se aplica junto con las reglas generales.
+
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
 
 ### regularización de derechos de agua
 
@@ -16392,11 +20841,23 @@ Proceso orientado a que las personas condenadas recuperen un lugar en la socieda
 
 - **Se estudia en:** [39](../curriculum/modulos/modulo-39.md), [43](../curriculum/modulos/modulo-43.md)
 
+### reintegro de fondos
+
+Restitución al patrimonio público de sumas percibidas o gastadas sin derecho, que no elimina por sí sola otras responsabilidades.
+
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
+
 ### relación de la causa
 
 Exposición que hace el relator del contenido y estado de la causa ante la sala de la Corte antes de que los abogados aleguen.
 
 - **Se estudia en:** [74](../curriculum/modulos/modulo-74.md), [76](../curriculum/modulos/modulo-76.md)
+
+### relación de poder
+
+Situación de asimetría entre sujetos que justifica especial atención a la protección de los derechos de la parte débil.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### relación directa y regular
 
@@ -16415,6 +20876,12 @@ Asociación estadística debida al azar, a una tercera variable o a la forma de 
 Vínculo entre dos o más sujetos, regulado por el ordenamiento, de que surgen facultades y deberes. Sus elementos son los sujetos, el objeto y el contenido, y puede tener su origen en un hecho jurídico.
 
 - **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
+### relativismo cultural
+
+Posición según la cual la validez de los juicios morales depende del contexto cultural en que se emiten.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
 
 ### relato de hechos
 
@@ -16495,6 +20962,13 @@ Contraprestaciones en dinero y adicionales en especie avaluables en dinero que e
 - **No confundir con:** No toda suma que paga el empleador es remuneración; ciertas asignaciones expresamente no lo son.
 - **Se estudia en:** [44](../curriculum/modulos/modulo-44.md)
 
+### rendición de cuentas
+
+Deber de quien administra recursos de informar documentadamente su percepción e inversión ante el órgano competente.
+
+- **No confundir con:** Cuenta pública, que es un informe político a la ciudadanía.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md), [16](../curriculum/modulos/modulo-16.md)
+
 ### renegociación de deudas
 
 Procedimiento concursal para repactar deudas de personas naturales. Busca un acuerdo con los acreedores bajo supervisión de la autoridad concursal y del tribunal, para reorganizar el pago de pasivos sin liquidar de inmediato.
@@ -16526,6 +21000,13 @@ Modalidad de pensión en que el afiliado contrata con una compañía de seguros 
 - **No confundir con:** Distinta del retiro programado, que sale de la propia cuenta.
 - **Se estudia en:** [55](../curriculum/modulos/modulo-55.md), [87](../curriculum/modulos/modulo-87.md)
 
+### renuncia de derechos
+
+Acto voluntario por el que el titular abdica de un derecho, admitido solo cuando mira a su interés particular y no está prohibido.
+
+- **No confundir con:** Con la renuncia al empleo.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
 ### renuncia del trabajador
 
 Término del contrato por voluntad unilateral del trabajador, con aviso previo, sin derecho a indemnización por años de servicio, salvo pacto.
@@ -16550,9 +21031,22 @@ Principio del sistema interamericano por el cual la Corte ordena medidas de rest
 
 - **Se estudia en:** [67](../curriculum/modulos/modulo-67.md), [70](../curriculum/modulos/modulo-70.md)
 
+### reparo de cuentas
+
+Objeción formulada a raíz del examen o investigación de una cuenta, que sirve de demanda para iniciar el juicio de cuentas.
+
+- **No confundir con:** Condena, y observación de auditoría sin efecto procesal.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
+
 ### repaso espaciado
 
 Técnica de estudio basada en revisar el contenido en intervalos crecientes de tiempo para consolidar la memoria a largo plazo.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
+### repaso pasivo
+
+Forma de revisión en que el estudiante se expone de nuevo al material sin exigirse recuperar la información de memoria.
 
 - **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
 
@@ -16568,6 +21062,18 @@ Grado de concordancia entre mediciones sucesivas hechas por el mismo operador, e
 Escrito del demandante que responde a la contestación del demandado.
 
 - **Se estudia en:** [26](../curriculum/modulos/modulo-26.md)
+
+### réplica y dúplica
+
+Escritos o intervenciones sucesivas en que el actor responde a la contestación y el demandado a la réplica.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### repositorio institucional
+
+Plataforma que almacena, preserva y da acceso a la producción académica o documental de una entidad.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
 
 ### representación
 
@@ -16629,6 +21135,13 @@ Acción que pueden ejercer el Presidente de la República, cualquiera de las Cá
 
 - **Se estudia en:** [11](../curriculum/modulos/modulo-11.md)
 
+### requisición
+
+Acto por el que la autoridad dispone de bienes o servicios de particulares ante una necesidad extraordinaria, con derecho a indemnización.
+
+- **No confundir con:** No confundir con la expropiación.
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### requisito de existencia
 
 Condición sin la cual el acto jurídico no nace a la vida del derecho; su falta produce inexistencia o, según la doctrina chilena, nulidad absoluta.
@@ -16641,11 +21154,32 @@ Condición necesaria para que un acto producto de voluntad existente genere efec
 
 - **Se estudia en:** [18](../curriculum/modulos/modulo-18.md)
 
+### requisitos alternativos
+
+Elementos de un supuesto de los cuales basta la concurrencia de cualquiera para que se produzca la consecuencia.
+
+- **No confundir con:** Con los requisitos copulativos.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
+### requisitos copulativos
+
+Elementos de un supuesto que deben concurrir conjuntamente, de modo que la falta de uno impide la consecuencia.
+
+- **No confundir con:** Con los requisitos alternativos.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
 ### res mancipi
 
 Categoría de bienes de especial importancia económica cuya transmisión plena requería actos solemnes, a diferencia de las res nec mancipi.
 
 - **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
+### resciliación
+
+Convención por la que las partes, de común acuerdo, ponen término a las obligaciones pendientes de un contrato, en la medida que la ley lo permita.
+
+- **No confundir con:** Resolución por incumplimiento y rescisión por nulidad relativa.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
 
 ### rescisión
 
@@ -16664,6 +21198,13 @@ Declaración unilateral de un Estado, al firmar o ratificar un tratado, que excl
 Regla de confidencialidad sobre depósitos y demás operaciones bancarias (el régimen distingue secreto y reserva según el tipo de operación: a verificar). Admite excepciones, como el requerimiento de la autoridad competente. Alcance y procedimiento de levantamiento: a verificar en la norma vigente.
 
 - **Se estudia en:** [41](../curriculum/modulos/modulo-41.md), [54](../curriculum/modulos/modulo-54.md)
+
+### reserva de información
+
+Limitación legalmente fundada a la publicidad de actuaciones o antecedentes.
+
+- **No confundir con:** No confundir con las reservas a un tratado.
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md), [10](../curriculum/modulos/modulo-10.md), [16](../curriculum/modulos/modulo-16.md)
 
 ### reserva de ley
 
@@ -16695,6 +21236,12 @@ Lugar en que una persona se encuentra de hecho, sin necesariamente tener ánimo 
 
 - **Se estudia en:** [17](../curriculum/modulos/modulo-17.md)
 
+### residencia definitiva
+
+Autorización migratoria que permite a un extranjero radicarse indefinidamente y ejercer actividades lícitas en el país.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
 ### residencia habitual
 
 Punto de conexión basado en el centro de vida estable de la persona, usado en convenios sobre menores y obligaciones alimentarias; se determina según las circunstancias de cada caso.
@@ -16719,6 +21266,13 @@ Restos del cebador y la pólvora depositados por una descarga, cuya presencia no
 
 - **Se estudia en:** [37](../curriculum/modulos/modulo-37.md), [38](../curriculum/modulos/modulo-38.md)
 
+### resolución
+
+Acto por el que un tribunal u órgano administrativo decide un trámite o el fondo de un asunto.
+
+- **No confundir con:** No confundir con la resolución como término de un contrato.
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md), [13](../curriculum/modulos/modulo-13.md), [15](../curriculum/modulos/modulo-15.md)
+
 ### resolución de calificación ambiental
 
 Acto administrativo terminal del proceso de evaluación que califica favorable o desfavorablemente el proyecto, estableciendo en su caso condiciones y medidas. Es impugnable mediante reclamaciones administrativas y judiciales ante tribunales ambientales.
@@ -16731,11 +21285,23 @@ Sanción que deja sin efecto un contrato bilateral por incumplimiento, con opci�
 
 - **Se estudia en:** [20](../curriculum/modulos/modulo-20.md)
 
+### resolución en cuenta
+
+Forma en que un tribunal colegiado resuelve a partir de la relación escrita o verbal de un funcionario, sin vista de la causa ni alegatos.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### resolución sancionatoria
 
 Acto administrativo que, concluido el procedimiento, establece hechos, infracción, responsable, sanción, fundamentos y recursos procedentes.
 
 - **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
+
+### respaldo (modelo de Toulmin)
+
+Fundamento que apoya la garantía que permite pasar de los datos a la pretensión.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
 
 ### responsabilidad civil
 
@@ -16778,6 +21344,13 @@ Deber de indemnizar los perjuicios derivados del incumplimiento de obligaciones 
 Responsabilidad por hecho ajeno de quien tiene la dirección de la actividad por los daños del dependiente.
 
 - **Se estudia en:** [21](../curriculum/modulos/modulo-21.md), [27](../curriculum/modulos/modulo-27.md)
+
+### responsabilidad del Estado legislador
+
+Tesis sobre la obligación estatal de indemnizar perjuicios ocasionados por normas legales, cuya procedencia y fundamento son discutidos.
+
+- **No confundir con:** Inaplicabilidad o inconstitucionalidad de la ley, que no indemnizan.
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
 
 ### responsabilidad del Estado por error judicial
 
@@ -16859,6 +21432,13 @@ Principio por el cual los individuos responden directamente ante el derecho inte
 
 - **Se estudia en:** [70](../curriculum/modulos/modulo-70.md)
 
+### responsabilidad política
+
+Sujeción de una autoridad a consecuencias, como la remoción o la pérdida del cargo, por su conducción o gestión pública, mediante mecanismos de control político.
+
+- **No confundir con:** Responsabilidad penal, civil o administrativa, que exigen otras infracciones y procedimientos.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
+
 ### responsabilidad por el hecho ajeno
 
 Responsabilidad de una persona por los daños causados por otros que están bajo su cuidado o dependencia.
@@ -16896,17 +21476,36 @@ Responsabilidad que se hace efectiva únicamente cuando el obligado principal no
 - **No confundir con:** No es lo mismo que la solidaria: aquí primero se debe intentar cobrar al deudor principal.
 - **Se estudia en:** [44](../curriculum/modulos/modulo-44.md)
 
+### responsabilidad ulterior
+
+Consecuencia jurídica posterior a la difusión de expresiones que lesionan derechos o bienes protegidos, prevista por la ley.
+
+- **No confundir con:** No confundir con la censura previa.
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### responsable de datos
 
 Quien determina los fines y medios del tratamiento de datos personales y responde por su cumplimiento.
 
 - **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
 
+### respuesta breve
+
+Sección de un memorándum o informe que anticipa la contestación a la consulta y sus principales razones y reservas.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### respuesta del empleador
 
 Documento por el cual el empleador responde al proyecto colectivo, aceptando o proponiendo cambios.
 
 - **Se estudia en:** [45](../curriculum/modulos/modulo-45.md)
+
+### restablecer el imperio del derecho
+
+Finalidad de las medidas de tutela que ordenan cesar la vulneración y reponer al afectado en el ejercicio de su derecho.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### restitución
 
@@ -16925,6 +21524,12 @@ Obligación del arrendatario de devolver el inmueble al término del contrato, e
 Procedimiento regido por el convenio de la materia que busca el retorno inmediato del niño trasladado o retenido ilícitamente a su residencia habitual, sin resolver el fondo de la tuición.
 
 - **Se estudia en:** [69](../curriculum/modulos/modulo-69.md)
+
+### restricción ambiental a derechos
+
+Restricción específica a determinados derechos o libertades establecida por ley con finalidad de protección ambiental.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### restricción legítima de derechos
 
@@ -16981,6 +21586,12 @@ Facultad del oferente de retirar la oferta antes de su aceptación, con límites
 
 - **Se estudia en:** [20](../curriculum/modulos/modulo-20.md)
 
+### retractación o fe de erratas
+
+Comunicación formal de un editor o autor que deja sin efecto una publicación o enmienda errores de ella.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### retracto
 
 Facultad del consumidor de dejar sin efecto ciertos contratos dentro del plazo legal, en los casos que la ley lo permite, como compras a distancia.
@@ -16993,11 +21604,24 @@ Incumplimiento de horario que genera responsabilidad del porteador en las condic
 
 - **Se estudia en:** [64](../curriculum/modulos/modulo-64.md)
 
+### retroactividad
+
+Aplicación de una norma a hechos, actos o efectos ocurridos antes de su vigencia, sujeta a límites constitucionales y legales.
+
+- **No confundir con:** Con el efecto inmediato, que rige hacia el futuro.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [05](../curriculum/modulos/modulo-05.md), [08](../curriculum/modulos/modulo-08.md), [11](../curriculum/modulos/modulo-11.md)
+
 ### retroactividad favorable
 
 Excepción a la irretroactividad de la ley penal: la ley posterior que suprime el carácter delictivo del hecho, reduce la pena o mejora de otro modo la situación del imputado se aplica a hechos anteriores, incluso si ya hay condena, en los términos que fija el Código Penal.
 
 - **Se estudia en:** [30](../curriculum/modulos/modulo-30.md)
+
+### retroalimentación
+
+Información específica sobre un desempeño que se entrega a su autor para orientar la mejora.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md), [04](../curriculum/modulos/modulo-04.md), [06](../curriculum/modulos/modulo-06.md), [15](../curriculum/modulos/modulo-15.md)
 
 ### retroalimentación al testigo
 
@@ -17023,11 +21647,23 @@ Procedimiento por el cual familiares directos pueden obtener visa por su víncul
 
 - **Se estudia en:** [61](../curriculum/modulos/modulo-61.md)
 
+### reutilización de la información
+
+Utilización por personas o entidades de datos o documentos del sector público con fines distintos de aquellos para los que se produjeron, bajo las condiciones que correspondan.
+
+- **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
+
 ### revelado de huellas
 
 Aplicación de métodos físicos, químicos u ópticos para contrastar impresiones latentes según el soporte.
 
 - **Se estudia en:** [37](../curriculum/modulos/modulo-37.md)
+
+### revisión adversarial
+
+Método de control en que se intenta refutar las afirmaciones propias o ajenas para detectar errores, omisiones y objeciones.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [02](../curriculum/modulos/modulo-02.md), [04](../curriculum/modulos/modulo-04.md)
 
 ### revisión de la resolución de calificación
 
@@ -17065,6 +21701,12 @@ Aplicación de agua a los cultivos mediante obras, ligada al régimen de aguas y
 
 - **Se estudia en:** [58](../curriculum/modulos/modulo-58.md), [65](../curriculum/modulos/modulo-65.md)
 
+### riesgo
+
+Posibilidad de que ocurra un evento perjudicial, valorada según su probabilidad y su impacto.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### riesgo absoluto
 
 Proporción de casos nuevos en una población durante un periodo, sin comparación con otro grupo.
@@ -17076,6 +21718,13 @@ Proporción de casos nuevos en una población durante un periodo, sin comparaci�
 Evento futuro e incierto, cuya ocurrencia no depende exclusivamente de la voluntad del asegurado, y que puede ser cubierto por contrato de seguro.
 
 - **Se estudia en:** [55](../curriculum/modulos/modulo-55.md)
+
+### riesgo inherente
+
+Riesgo consustancial a una actividad o procedimiento, que subsiste pese a actuar con el cuidado debido y que por sí solo no genera responsabilidad.
+
+- **No confundir con:** Riesgo creado por negligencia.
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
 
 ### riesgo moral
 
@@ -17090,6 +21739,12 @@ Cociente entre la proporción de casos en el grupo expuesto y en el no expuesto.
 
 - **No confundir con:** No confundir con el riesgo absoluto.
 - **Se estudia en:** [93](../curriculum/modulos/modulo-93.md)
+
+### riesgo vital
+
+Situación clínica en que la falta de atención inmediata puede causar la muerte o un daño grave.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### rigor mortis
 
@@ -17165,6 +21820,12 @@ Identificación adherida al embalaje con número, descripción, lugar, hora y re
 
 - **Se estudia en:** [37](../curriculum/modulos/modulo-37.md)
 
+### rúbrica
+
+Instrumento de evaluación que define criterios, niveles de desempeño y su puntaje para juzgar un trabajo.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [02](../curriculum/modulos/modulo-02.md), [05](../curriculum/modulos/modulo-05.md), [09](../curriculum/modulos/modulo-09.md), [10](../curriculum/modulos/modulo-10.md), [11](../curriculum/modulos/modulo-11.md), [12](../curriculum/modulos/modulo-12.md), [13](../curriculum/modulos/modulo-13.md), [14](../curriculum/modulos/modulo-14.md), [15](../curriculum/modulos/modulo-15.md), [16](../curriculum/modulos/modulo-16.md)
+
 ### rúbrica de evaluación
 
 Instrumento que describe dimensiones evaluadas y niveles de logro observables, para calificar y retroalimentar con consistencia.
@@ -17217,6 +21878,13 @@ Dependencia destinada a resguardar a declarantes antes y durante la audiencia, e
 
 - **Se estudia en:** [79](../curriculum/modulos/modulo-79.md)
 
+### sala de una cámara
+
+Instancia plenaria del Senado o de la Cámara de Diputados que debate y vota los proyectos.
+
+- **No confundir con:** No confundir con las salas de un tribunal.
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md), [11](../curriculum/modulos/modulo-11.md), [12](../curriculum/modulos/modulo-12.md)
+
 ### salida alternativa
 
 Mecanismo que permite poner término al procedimiento sin sentencia condenatoria: la suspensión condicional del procedimiento y el acuerdo reparatorio. Exigen requisitos y aprobación del juez.
@@ -17228,6 +21896,12 @@ Mecanismo que permite poner término al procedimiento sin sentencia condenatoria
 Venta de la empresa, venta de participación u oferta pública que permite liquidar la inversión.
 
 - **Se estudia en:** [49](../curriculum/modulos/modulo-49.md)
+
+### salto lógico
+
+Defecto de razonamiento en que la conclusión no se sigue de las premisas expresadas porque falta un eslabón justificativo.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
 
 ### salud mental
 
@@ -17246,6 +21920,13 @@ Auxilio a naves o bienes en peligro, con derecho a remuneración a favor del sal
 Sistema de valoración de la prueba en que el tribunal no queda sujeto a reglas tasadas, pero debe respetar los principios de la lógica, las máximas de la experiencia y los conocimientos científicamente afianzados, y fundamentar su decisión.
 
 - **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [75](../curriculum/modulos/modulo-75.md)
+
+### sanción
+
+Consecuencia jurídica que un ordenamiento prevé ante el incumplimiento de un deber y que impone un órgano o mecanismo institucional.
+
+- **No confundir con:** Con la coerción, que es la posibilidad de imponerla por la fuerza legítima.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [03](../curriculum/modulos/modulo-03.md), [12](../curriculum/modulos/modulo-12.md)
 
 ### sanción administrativa
 
@@ -17270,6 +21951,13 @@ Medida disciplinaria aplicada por órganos deportivos, como multas, suspensiones
 Sanciones del régimen adolescente, con finalidad educativa y de reintegración social.
 
 - **Se estudia en:** [43](../curriculum/modulos/modulo-43.md)
+
+### sanción tácita
+
+Aprobación presidencial de un proyecto de ley que el ordenamiento presume cuando transcurre el plazo para devolverlo sin que se formulen observaciones.
+
+- **No confundir con:** Sanción expresa, y veto u observaciones.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
 
 ### sanciones internacionales
 
@@ -17348,6 +22036,13 @@ Obligación de reserva sobre la información conocida por razón del ejercicio p
 Obligación de reserva respecto de información conocida en el ejercicio profesional, con excepciones previstas por la ley.
 
 - **Se estudia en:** [60](../curriculum/modulos/modulo-60.md)
+
+### sector público
+
+Conjunto de servicios, instituciones y entidades que una norma determinada comprende bajo esa denominación para efectos presupuestarios o de gestión; su alcance depende de esa norma.
+
+- **No confundir con:** Estado en sentido amplio: la definición legal puede excluir entidades estatales.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
 
 ### secuestro
 
@@ -17487,11 +22182,23 @@ Análisis del significado de expresiones y enunciados jurídicos, de sus usos, r
 
 - **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
+### semejanza relevante
+
+Coincidencia entre dos casos que se relaciona con el fundamento de la norma y justifica tratarlos igual.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
 ### Senado
 
 Rama del Congreso Nacional integrada por senadores electos por voto popular, con atribuciones legislativas y exclusivas, como actuar de jurado en las acusaciones constitucionales.
 
 - **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
+
+### senadoconsulto
+
+Acuerdo del Senado romano que, con el tiempo, adquirió fuerza normativa equivalente a la ley.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
 
 ### sensibilidad de una prueba
 
@@ -17523,6 +22230,13 @@ Sentencia judicial que, cumplidos los trámites de mensura y publicidad, constit
 
 - **Se estudia en:** [58](../curriculum/modulos/modulo-58.md)
 
+### sentencia de término
+
+Sentencia que concluye la última instancia prevista, aunque puedan quedar recursos extraordinarios.
+
+- **No confundir con:** Con la sentencia ejecutoriada.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
 ### sentencia definitiva
 
 Resolución que pone fin a la instancia y resuelve el asunto controvertido en su fondo.
@@ -17540,6 +22254,12 @@ Resolución de un tribunal de otro Estado que, para producir efectos en Chile, d
 Sentencia respecto de la cual no procede ningún recurso o cuyos plazos de impugnación ya vencieron.
 
 - **Se estudia en:** [26](../curriculum/modulos/modulo-26.md), [27](../curriculum/modulos/modulo-27.md)
+
+### sentencia fundada
+
+Decisión judicial que expone los hechos establecidos, la valoración de la prueba y los fundamentos de derecho.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### sentencia interlocutoria
 
@@ -17595,6 +22315,12 @@ Declaración judicial que suspende los deberes de convivencia y fidelidad entre 
 Escasez hídrica prolongada que puede dar lugar a declaraciones de zona de escasez y a medidas administrativas especiales sobre uso y distribución de las aguas.
 
 - **Se estudia en:** [58](../curriculum/modulos/modulo-58.md)
+
+### ser y deber ser
+
+Distinción entre enunciados sobre lo que ocurre y enunciados sobre lo que es debido, que no se derivan unos de otros sin premisa normativa.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
 
 ### series de acciones
 
@@ -17729,6 +22455,19 @@ Influencia de datos irrelevantes para el análisis técnico, como confesiones o 
 
 - **Se estudia en:** [37](../curriculum/modulos/modulo-37.md), [39](../curriculum/modulos/modulo-39.md), [75](../curriculum/modulos/modulo-75.md)
 
+### sesgo de automatización
+
+Tendencia a aceptar la respuesta o recomendación de un sistema automatizado sin verificarla, incluso frente a indicios de que es errónea.
+
+- **No confundir con:** Sesgo algorítmico: es un defecto del sistema, no de quien lo usa.
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md), [14](../curriculum/modulos/modulo-14.md), [15](../curriculum/modulos/modulo-15.md), [16](../curriculum/modulos/modulo-16.md)
+
+### sesgo de autoridad
+
+Inclinación a aceptar afirmaciones por el prestigio de su emisor sin examinar sus razones o fuentes.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [09](../curriculum/modulos/modulo-09.md)
+
 ### sesgo de confirmación
 
 Sesgo cognitivo consistente en privilegiar la información que confirma una hipótesis previa y descartar la contraria.
@@ -17779,6 +22518,12 @@ Tendencia de investigadores u operadores a seleccionar y valorar información qu
 - **No confundir con:** El sesgo de confirmación es el mecanismo mental; la visión de túnel es su efecto sostenido sobre toda una investigación.
 - **Se estudia en:** [36](../curriculum/modulos/modulo-36.md), [39](../curriculum/modulos/modulo-39.md), [81](../curriculum/modulos/modulo-81.md)
 
+### sesgo narrativo
+
+Inclinación a aceptar como verdadera la explicación más coherente o atractiva aunque su prueba sea débil.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
 ### sesgo retrospectivo
 
 Distorsión que lleva a sobrestimar la previsibilidad de un resultado una vez conocido, relevante al juzgar conductas pasadas.
@@ -17797,6 +22542,12 @@ Nombre ficticio adoptado por una persona para su actividad, especialmente artís
 
 - **No confundir con:** No sustituye el nombre civil registrado.
 - **Se estudia en:** [17](../curriculum/modulos/modulo-17.md)
+
+### severidad de un hallazgo
+
+Grado de gravedad asignado a un defecto según el perjuicio que produce si se usa el texto que lo contiene.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [02](../curriculum/modulos/modulo-02.md), [03](../curriculum/modulos/modulo-03.md)
 
 ### sexo
 
@@ -17823,6 +22574,20 @@ Regla de que el silencio, por regla general, no es manifestación de voluntad, s
 
 - **Se estudia en:** [18](../curriculum/modulos/modulo-18.md)
 
+### silencio de la ley
+
+Falta de regla expresa, que puede deberse a una laguna, a una exclusión deliberada o a un ámbito libre.
+
+- **No confundir con:** Con el silencio administrativo.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
+### silencio deliberado del legislador
+
+Omisión normativa que expresa la voluntad de excluir o no regular una materia, lo que impide tratarla como laguna.
+
+- **No confundir con:** Con la laguna normativa.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
 ### silogismo jurídico
 
 Esquema deductivo en que la premisa mayor es la norma, la premisa menor es el hecho probado y la conclusión es la consecuencia jurídica aplicable al caso. Constituye la justificación interna de la decisión.
@@ -17847,6 +22612,12 @@ Disimulo del verdadero negocio celebrado mediante otro aparente, con fines de oc
 
 - **No confundir con:** Se confunde con elusión; la simulación implica ocultar la realidad del acto.
 - **Se estudia en:** [51](../curriculum/modulos/modulo-51.md)
+
+### simulacro
+
+Práctica que reproduce el formato, el tiempo y las restricciones de una evaluación o actuación para preparar su desempeño.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
 
 ### sindicato
 
@@ -17884,6 +22655,12 @@ Ocurrencia del riesgo asegurado, que obliga al asegurador a pagar la indemnizaci
 
 - **Se estudia en:** [55](../curriculum/modulos/modulo-55.md)
 
+### síntesis
+
+Exposición breve que integra y jerarquiza las ideas principales de un material, no solo las abrevia.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
 ### sistema adversarial
 
 Modelo procesal en que las partes conducen la presentación de pruebas y argumentos ante un juez o jurado imparcial, a diferencia del inquisitivo, en que el juez dirige la investigación.
@@ -17903,6 +22680,12 @@ Normas de formato para referenciar autores, obras, normas y sentencias, como los
 
 - **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
 
+### sistema de estudio
+
+Organización estable de métodos de lectura, registro, práctica y revisión que se retroalimentan.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
 ### Sistema de Evaluación de Impacto Ambiental
 
 Procedimiento administrativo de carácter preventivo que permite determinar si el impacto ambiental de un proyecto o actividad se ajusta a la normativa vigente, mediante declaración o estudio de impacto ambiental, y que concluye con una resolución de calificación ambiental.
@@ -17914,6 +22697,12 @@ Procedimiento administrativo de carácter preventivo que permite determinar si e
 Conjunto de políticas, instituciones y normas destinadas a garantizar y proteger el ejercicio de los derechos de niños, niñas y adolescentes en Chile; su organización debe verificarse en la norma vigente.
 
 - **Se estudia en:** [24](../curriculum/modulos/modulo-24.md)
+
+### sistema de salud
+
+Organización de instituciones, financiamiento y prestaciones que provee atención sanitaria, pública o privada.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### Sistema del Tratado Antártico
 
@@ -17945,6 +22734,12 @@ Modelo procesal en que el juez concentra funciones de investigación y decisión
 
 - **Se estudia en:** [72](../curriculum/modulos/modulo-72.md)
 
+### sistema jurídico
+
+Conjunto organizado de normas, instituciones, operadores y prácticas mediante el cual una comunidad política crea y aplica su Derecho.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
 ### sistema jurídico mixto
 
 Ordenamiento que reúne rasgos de dos o más familias jurídicas, como civil law y common law, o derecho estatal y consuetudinario o religioso.
@@ -17957,11 +22752,30 @@ Sistema donde resulta electo quien alcanza la mayoría exigida, ya sea simple o 
 
 - **Se estudia en:** [84](../curriculum/modulos/modulo-84.md)
 
+### sistema normativo dinámico
+
+Sistema en que una norma pertenece por haber sido producida por el órgano y procedimiento previstos por otra superior.
+
+- **No confundir con:** Con el sistema estático.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
+### sistema normativo estático
+
+Sistema en que las normas pertenecen porque su contenido se deriva lógicamente de una norma superior.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
 ### sistema proporcional
 
 Sistema que reparte escaños en proporción a los votos de cada partido o lista, mediante una fórmula de conversión.
 
 - **Se estudia en:** [84](../curriculum/modulos/modulo-84.md)
+
+### sistematizar normas
+
+Reorganización estructural de disposiciones según un plan lógico, para facilitar su conocimiento y aplicación.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
 
 ### sitio del suceso
 
@@ -17969,11 +22783,24 @@ Lugar físico donde se presume ocurrió un hecho delictivo y donde se encuentran
 
 - **Se estudia en:** [37](../curriculum/modulos/modulo-37.md)
 
+### situación jurídica en curso
+
+Relación o estado jurídico iniciado bajo una norma anterior cuyos efectos se prolongan bajo la nueva, lo que plantea qué regla la rige.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md)
+
 ### soberanía
 
 Poder supremo de la comunidad política que, según la tradición constitucional chilena, reside esencialmente en la Nación y se ejerce por el pueblo mediante plebiscitos y elecciones periódicas, y por las autoridades que la Constitución establece.
 
 - **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
+### soberano (teoría del Derecho)
+
+En la teoría imperativa, persona o cuerpo a quien se obedece habitualmente y que no presta tal obediencia a un superior.
+
+- **No confundir con:** Con la soberanía como atributo del Estado.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
 
 ### soborno
 
@@ -17986,6 +22813,12 @@ Oferta o entrega de beneficio a una persona para que actúe contra sus deberes, 
 Presentación de conclusiones periciales con un alcance, certeza o exclusividad que no respaldan la validez del método ni los datos disponibles.
 
 - **Se estudia en:** [81](../curriculum/modulos/modulo-81.md)
+
+### sobrecorrección
+
+Error de revisión que reemplaza una afirmación por su opuesta con igual o menor sustento que la original.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [02](../curriculum/modulos/modulo-02.md), [03](../curriculum/modulos/modulo-03.md)
 
 ### sobrerreserva
 
@@ -18205,6 +23038,13 @@ Obligación en la que cada deudor está obligado al total, y pagando uno se exti
 
 - **Se estudia en:** [19](../curriculum/modulos/modulo-19.md)
 
+### solidez de un argumento
+
+Propiedad del argumento deductivo que es válido y cuyas premisas son efectivamente verdaderas.
+
+- **No confundir con:** Con la validez lógica.
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
 ### solución amistosa
 
 Mecanismo del procedimiento ante la Comisión Interamericana por el cual las partes acuerdan una reparación sobre bases de respeto a los derechos humanos, con homologación por la Comisión.
@@ -18241,6 +23081,12 @@ Categoría de incapaz absoluto prevista en el Código Civil para quien no puede 
 Persona natural o jurídica que, como titular del reconocimiento oficial, administra un establecimiento educacional y responde por el cumplimiento de la normativa.
 
 - **Se estudia en:** [61](../curriculum/modulos/modulo-61.md)
+
+### sostenedor y proyecto educativo
+
+El sostenedor es la persona responsable del funcionamiento de un establecimiento; el proyecto educativo expresa sus principios, objetivos y orientación.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### sostenibilidad empresarial
 
@@ -18297,11 +23143,31 @@ Mecanismo de reemplazo temporal o definitivo del Presidente en caso de impedimen
 
 - **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
 
+### subsanar
+
+Corregir un vicio, error u omisión de un acto, escrito o actuación, cuando el ordenamiento permite enmendarlo sin invalidar o rechazar lo obrado.
+
+- **No confundir con:** Convalidar: validar lo viciado, a veces sin corregir nada materialmente.
+- **Se estudia en:** [11](../curriculum/modulos/modulo-11.md), [16](../curriculum/modulos/modulo-16.md)
+
+### subsecretaría
+
+Órgano de colaboración inmediata del ministro, a cargo de un subsecretario, que coordina la acción de servicios y cumple las funciones administrativas internas que la ley le encomienda.
+
+- **No confundir con:** Ministerio: la subsecretaría es parte de él.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
+
 ### subsecretario
 
 Jefe superior de servicio inmediatamente bajo el ministro, que coordina la acción de los órganos del ministerio y lo reemplaza en su ausencia.
 
 - **Se estudia en:** [12](../curriculum/modulos/modulo-12.md), [13](../curriculum/modulos/modulo-13.md)
+
+### subsidiariedad negativa y positiva
+
+Dos dimensiones de la subsidiariedad: la que limita la intervención estatal y la que la exige ante la insuficiencia de personas y grupos.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
 
 ### subsidio familiar
 
@@ -18376,6 +23242,26 @@ Derecho político por el cual los ciudadanos participan en la elección de autor
 
 - **Se estudia en:** [84](../curriculum/modulos/modulo-84.md)
 
+### sufragio censitario
+
+Derecho de voto restringido según la riqueza, la propiedad o la contribución del elector.
+
+- **No confundir con:** Con el sufragio universal.
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
+### sui iuris
+
+Condición romana de la persona no sometida a potestad ajena, con capacidad para ser titular de un patrimonio.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
+### sujeción
+
+Situación pasiva correlativa a una potestad, en la que el sujeto no puede impedir que se produzcan efectos sobre su esfera jurídica.
+
+- **No confundir con:** Con el deber, que exige una conducta propia.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
 ### sujeto activo
 
 Titular del crédito tributario que puede exigir su pago al sujeto pasivo. En Chile corresponde al Fisco o a entes con potestad de recaudación autorizada por ley, como las municipalidades en ciertos tributos.
@@ -18399,6 +23285,12 @@ Ente capaz de ser titular de derechos y obligaciones: las personas naturales y l
 Entidad con personalidad jurídica internacional, titular de derechos y obligaciones en ese ordenamiento. Principalmente los Estados y las organizaciones internacionales; en ciertos ámbitos, también las personas.
 
 - **Se estudia en:** [68](../curriculum/modulos/modulo-68.md)
+
+### sujeto de la norma
+
+Persona u órgano a quien una disposición atribuye la obligación, facultad o prohibición.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
 
 ### sujeto obligado
 
@@ -18497,6 +23389,13 @@ Conjunto de atribuciones de supervigilancia de la Corte Suprema sobre el funcion
 
 - **Se estudia en:** [76](../curriculum/modulos/modulo-76.md), [79](../curriculum/modulos/modulo-79.md)
 
+### supervigilancia
+
+Función de vigilancia de la autoridad sobre entidades o actividades para asegurar el cumplimiento de sus deberes.
+
+- **No confundir con:** No confundir con la tutela ni con el control jerárquico.
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md), [13](../curriculum/modulos/modulo-13.md)
+
 ### supervisión clínica
 
 Acompañamiento y control del trabajo del estudiante por un responsable habilitado, que cuida la calidad, la ética y los intereses de quienes son atendidos o simulados.
@@ -18521,17 +23420,43 @@ Principio que sitúa a la Constitución en la cúspide del ordenamiento jurídic
 
 - **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [09](../curriculum/modulos/modulo-09.md), [11](../curriculum/modulos/modulo-11.md)
 
+### supresión de datos
+
+Derecho del titular a que sus datos personales sean eliminados en los supuestos legales, con las excepciones que la norma establece.
+
+- **No confundir con:** Anonimización, que conserva la información sin identificar a la persona.
+- **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
+
 ### supuesto de hecho
 
 Hipótesis descrita en la norma cuya verificación en la realidad desencadena la consecuencia jurídica prevista. Su comprobación mediante prueba es el paso previo a la aplicación de la norma al caso.
 
 - **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [04](../curriculum/modulos/modulo-04.md)
 
+### supuesto implícito
+
+Premisa no expresada de la que depende la fuerza de un apoyo o conclusión.
+
+- **No confundir con:** Con el supuesto de hecho de una norma.
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md), [07](../curriculum/modulos/modulo-07.md), [12](../curriculum/modulos/modulo-12.md), [14](../curriculum/modulos/modulo-14.md), [15](../curriculum/modulos/modulo-15.md)
+
+### suspensión
+
+Paralización transitoria de efectos o de ejercicio en los casos que el ordenamiento prevé, sin extinguir aquello que se suspende.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md), [11](../curriculum/modulos/modulo-11.md), [12](../curriculum/modulos/modulo-12.md), [13](../curriculum/modulos/modulo-13.md), [14](../curriculum/modulos/modulo-14.md), [15](../curriculum/modulos/modulo-15.md), [16](../curriculum/modulos/modulo-16.md)
+
 ### suspensión condicional del procedimiento
 
 Salida alternativa en que se suspende el proceso por un plazo bajo el cumplimiento de condiciones fijadas por el juez, y que, al cumplirse, extingue la acción penal. Procede respecto de ciertos delitos y exige acuerdo entre fiscal e imputado.
 
 - **Se estudia en:** [33](../curriculum/modulos/modulo-33.md)
+
+### suspensión de efectos del acto
+
+Efecto por el cual la presentación de un recurso o una decisión provisional impide que el acto impugnado se ejecute mientras se resuelve.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
 
 ### suspensión de garantías
 
@@ -18544,6 +23469,12 @@ Facultad excepcional del Estado, en situaciones de guerra, peligro público u ot
 Sustancia mineral susceptible de ser objeto de concesión minera conforme al Código de Minería, con exclusión de las reservadas al Estado o con régimen especial.
 
 - **Se estudia en:** [58](../curriculum/modulos/modulo-58.md)
+
+### sustento
+
+Apoyo verificable que justifica una afirmación y permite a un tercero comprobarla.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
 ### sustracción de menores
 
@@ -18688,6 +23619,12 @@ Conjunto de deberes del dueño o tenedor de un animal de compañía, con infracc
 
 - **Se estudia en:** [21](../curriculum/modulos/modulo-21.md), [57](../curriculum/modulos/modulo-57.md)
 
+### tenor literal
+
+Sentido que resulta de las palabras de una norma, considerado como punto de partida y límite de la interpretación.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [02](../curriculum/modulos/modulo-02.md), [04](../curriculum/modulos/modulo-04.md), [06](../curriculum/modulos/modulo-06.md), [08](../curriculum/modulos/modulo-08.md)
+
 ### tentativa
 
 Grado de desarrollo del delito en que el autor da principio a su ejecución por hechos directos, pero no logra completar todos los actos necesarios para su consumación por causas ajenas a su voluntad. Se sanciona con menor pena que el delito consumado.
@@ -18718,6 +23655,12 @@ Doctrina que admite revisar un contrato ante hechos sobrevinientes e imprevisibl
 
 - **Se estudia en:** [20](../curriculum/modulos/modulo-20.md)
 
+### teoría de la voluntad de los derechos
+
+Concepción según la cual tener un derecho es poder exigir o renunciar al cumplimiento del deber correlativo.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
 ### teoría del caso
 
 Visión unitaria y estratégica que cada parte construye sobre los hechos, la prueba y el derecho aplicable, que guía su actuación en el juicio. Integra una dimensión fáctica, una jurídica y una probatoria.
@@ -18730,11 +23673,37 @@ Enfoque que sostiene que la reacción social y la atribución de la etiqueta de 
 
 - **Se estudia en:** [39](../curriculum/modulos/modulo-39.md)
 
+### teoría del interés de los derechos
+
+Concepción según la cual tener un derecho es ser beneficiario de deberes justificados por la protección de un interés propio.
+
+- **No confundir con:** Con la teoría de la voluntad.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
+### teoría predictiva del Derecho
+
+Concepción realista que entiende las afirmaciones jurídicas como pronósticos sobre la decisión de los órganos aplicadores.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md), [06](../curriculum/modulos/modulo-06.md)
+
+### teoría pura del Derecho
+
+Teoría de Kelsen que describe el Derecho como sistema de normas, depurado de elementos valorativos y fácticos.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
 ### tercería
 
 Incidente por el que un tercero ingresa a un juicio ejecutivo para reclamar el dominio de bienes embargados o preferencia de pago.
 
 - **Se estudia en:** [27](../curriculum/modulos/modulo-27.md)
+
+### tercero afectado
+
+Persona cuyos derechos pueden resultar afectados por la entrega de lo solicitado, a quien se comunica la petición para que pueda oponerse.
+
+- **No confundir con:** Tercerista en un juicio.
+- **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
 
 ### term sheet
 
@@ -18748,11 +23717,24 @@ Término del contrato antes de su vencimiento por mutuo acuerdo, incumplimiento 
 
 - **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
 
+### término anticipado del contrato
+
+Extinción del contrato antes de su vencimiento por concurrir una causal legal, reglamentaria o pactada, declarada mediante decisión fundada cuando corresponde.
+
+- **No confundir con:** Vencimiento del plazo.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
+
 ### término de causas
 
 Indicador y estado que refleja la conclusión de un asunto por sentencia, acuerdo u otra forma, según criterios de registro definidos.
 
 - **Se estudia en:** [79](../curriculum/modulos/modulo-79.md)
+
+### término de comparación
+
+Referente respecto del cual se examina si existe una diferencia de trato en un juicio de igualdad.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### término definido
 
@@ -18760,11 +23742,38 @@ Expresión cuyo significado se fija una vez en un instrumento y se emplea de mod
 
 - **Se estudia en:** [73](../curriculum/modulos/modulo-73.md)
 
+### término (lógica)
+
+En lógica, expresión que designa un objeto o clase y ocupa un lugar en una proposición o silogismo.
+
+- **No confundir con:** Con el plazo.
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
+### término medio
+
+Término que aparece en ambas premisas y no en la conclusión, y que permite enlazarlas.
+
+- **Se estudia en:** [04](../curriculum/modulos/modulo-04.md)
+
 ### término probatorio administrativo
 
 Fase destinada a rendir y ponderar los medios de prueba ofrecidos o dispuestos en un procedimiento administrativo, según su regulación.
 
 - **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
+
+### término técnico
+
+Unidad léxica con sentido delimitado dentro de una ciencia, arte u oficio, que se entiende según el uso de quienes lo practican; se llama también término de arte o sentido técnico.
+
+- **No confundir con:** No confundir con la jerga informal, que no tiene un significado fijado.
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
+### terna
+
+Nómina de tres candidatos que un órgano propone a otro para que designe a uno de ellos.
+
+- **No confundir con:** Quina, que contiene cinco nombres.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
 
 ### terreno de playa
 
@@ -18784,6 +23793,13 @@ Elemento del Estado que comprende el espacio terrestre, el mar territorial y el 
 
 - **Se estudia en:** [68](../curriculum/modulos/modulo-68.md)
 
+### territorio especial
+
+Categoría constitucional para zonas insulares que se rigen por un estatuto especial de gobierno y administración, sin dejar de integrar el Estado.
+
+- **No confundir con:** Autonomía política o independencia.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
+
 ### territorio indígena
 
 Hábitat total de las regiones que los pueblos ocupan o utilizan de alguna otra manera, según el derecho internacional.
@@ -18801,6 +23817,33 @@ Delitos cometidos con finalidad de causar temor en la población o de imponer de
 Materia regulada por numerosos convenios sectoriales y resoluciones; no existe una definición general plenamente aceptada. Su tipificación en Chile debe revisarse en la ley vigente: PENDIENTE DE VERIFICAR.
 
 - **Se estudia en:** [70](../curriculum/modulos/modulo-70.md)
+
+### tesis
+
+Proposición central que un trabajo sostiene mediante argumentos y evidencia.
+
+- **No confundir con:** No confundir con la tesis de grado, que es el trabajo completo.
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
+### tesis de la separación
+
+Tesis positivista que niega una conexión necesaria entre la validez jurídica y la corrección moral.
+
+- **No confundir con:** No niega que existan relaciones contingentes entre Derecho y moral.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
+### tesis de las fuentes sociales
+
+Tesis positivista según la cual la existencia y contenido del Derecho se determinan por hechos sociales y no por su valor moral.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
+### tesis o memoria de título
+
+Obra académica original y guiada que aborda un problema con método declarado, como requisito de titulación o graduación.
+
+- **No confundir con:** No confundir con la memoria entendida como recuerdo ni con la memoria anual de una entidad.
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md), [07](../curriculum/modulos/modulo-07.md)
 
 ### Tesorería General de la República
 
@@ -18875,11 +23918,49 @@ Testigo respecto del cual se adoptan medidas de protección debido a un riesgo p
 
 - **Se estudia en:** [40](../curriculum/modulos/modulo-40.md)
 
+### texto consolidado
+
+Versión que integra en el texto original las modificaciones vigentes a una fecha determinada, útil para la lectura pero dependiente de su actualización.
+
+- **No confundir con:** Texto refundido, que se dicta formalmente con habilitación para sistematizar normas.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
+
+### texto histórico
+
+Redacción anterior o proyectada de una norma que sirve como antecedente y no como regla actual.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
+
+### texto inalterable
+
+Fragmento cuya redacción está fijada por una fuente o exigencia formal y que no admite paráfrasis ni corrección al reproducirlo.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
+### texto normativo
+
+Documento emanado de una autoridad competente cuyo contenido son disposiciones vinculantes, organizadas en unidades como artículos o títulos.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
+### texto original de una norma
+
+Redacción inicial de una disposición, sin incorporar las modificaciones posteriores.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
+
 ### texto refundido
 
 Texto elaborado por mandato legal que integra una ley y sus modificaciones, con numeración ordenada, a fin de facilitar su aplicación.
 
 - **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
+
+### texto vigente
+
+Redacción de una norma que rige en la fecha relevante para el análisis.
+
+- **No confundir con:** Con el texto histórico.
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
 
 ### textura abierta
 
@@ -18917,6 +23998,19 @@ Primer elemento del concepto analítico de delito: adecuación de una conducta c
 
 - **Se estudia en:** [30](../curriculum/modulos/modulo-30.md)
 
+### tipo de norma
+
+Categoría formal de una disposición según el órgano que la dicta y el procedimiento, de la que dependen su jerarquía y efectos.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
+
+### tipo infraccional
+
+Formulación normativa del hecho u omisión que constituye infracción, a la cual se asocia una sanción, sola o completada por remisión a otras normas.
+
+- **No confundir con:** Tipo penal, propio de los delitos.
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
+
 ### tipo penal
 
 Descripción legal de una conducta que se amenaza con una pena. Tiene elementos objetivos (conducta, resultado, sujetos, circunstancias) y subjetivos (dolo y, en ciertos casos, otros elementos).
@@ -18934,6 +24028,12 @@ Clasificación de las audiencias judiciales según su función, como preparatori
 Persona natural identificada o identificable a quien se refieren los datos personales, titular de los derechos de acceso, rectificación, supresión y oposición.
 
 - **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
+
+### titular de un derecho
+
+Persona o grupo a quien el ordenamiento atribuye un derecho y la facultad de exigirlo.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md), [16](../curriculum/modulos/modulo-16.md)
 
 ### titular del proyecto
 
@@ -18970,6 +24070,12 @@ Documento al que la ley atribuye mérito para exigir el cumplimiento de una obli
 Sección introductoria del Código Civil que contiene normas generales sobre la ley, su publicación, efectos, interpretación y derogación, además de definiciones de uso común en todo el ordenamiento.
 
 - **Se estudia en:** [17](../curriculum/modulos/modulo-17.md)
+
+### toma de posesión material
+
+Acto por el cual se ocupa efectivamente un bien, por ejemplo tras una expropiación y cumplidos sus requisitos.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md), [13](../curriculum/modulos/modulo-13.md)
 
 ### toma de razón
 
@@ -19088,6 +24194,13 @@ Modo de adquirir el dominio de bienes muebles mediante entrega real o formas sim
 
 - **Se estudia en:** [22](../curriculum/modulos/modulo-22.md)
 
+### tradición jurídica
+
+Conjunto de actitudes, fuentes, métodos y categorías históricamente transmitidos que comparten varios sistemas jurídicos.
+
+- **No confundir con:** Con la tradición como modo de adquirir el dominio.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
+
 ### traducción funcional
 
 Método que busca el término o la explicación que cumpla una función jurídica comparable en el idioma de destino, advirtiendo las diferencias entre sistemas.
@@ -19137,11 +24250,31 @@ Conjunto de etapas del proceso legislativo: ingreso, comisiones, discusión en c
 
 - **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
 
+### trámite de consulta judicial
+
+Control de oficio de ciertas resoluciones por el tribunal superior cuando no se ha interpuesto apelación y la ley lo ordena.
+
+- **No confundir con:** No confundir con la consulta indígena.
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md), [16](../curriculum/modulos/modulo-16.md)
+
+### trampa de mezcla
+
+Error en que se combinan premisas correctas de ámbitos o supuestos distintos para derivar una consecuencia que ninguna autoriza.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
 ### transacción
 
 Contrato en que las partes terminan extrajudicialmente un litigio pendiente o precaven uno eventual, haciéndose concesiones recíprocas.
 
 - **Se estudia en:** [20](../curriculum/modulos/modulo-20.md), [26](../curriculum/modulos/modulo-26.md), [29](../curriculum/modulos/modulo-29.md)
+
+### transferencia de competencias
+
+Mecanismo de descentralización por el cual atribuciones de órganos centrales pasan a los gobiernos regionales, de manera temporal o definitiva, conforme al procedimiento legal.
+
+- **No confundir con:** Delegación o desconcentración: la función no sale de la estructura central.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
 
 ### transferencia de jugador
 
@@ -19249,6 +24382,12 @@ Delito que consiste en captar, trasladar, acoger o recibir personas con fines de
 - **No confundir con:** Se confunde con el tráfico de migrantes, que trata de la entrada irregular al país y no exige explotación.
 - **Se estudia en:** [40](../curriculum/modulos/modulo-40.md)
 
+### tratado
+
+Acuerdo internacional celebrado por sujetos de derecho internacional y regido por este, que genera derechos y obligaciones.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md), [10](../curriculum/modulos/modulo-10.md), [12](../curriculum/modulos/modulo-12.md)
+
 ### tratado bilateral y multilateral
 
 Clasificación de los tratados según el número de partes: los bilaterales vinculan a dos sujetos, y los multilaterales a varios, con frecuente apertura a la adhesión posterior de otros Estados.
@@ -19285,6 +24424,12 @@ Operación o conjunto de operaciones sobre datos personales, como recolección, 
 
 - **Se estudia en:** [16](../curriculum/modulos/modulo-16.md)
 
+### trato digno
+
+Estándar que exige a órganos y particulares un comportamiento respetuoso, sin humillaciones ni discriminación.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
 ### trato directo
 
 Modalidad excepcional de contratación sin licitación, procedente únicamente en los supuestos legales, que debe ser fundada y publicada.
@@ -19302,6 +24447,25 @@ Estándar de protección de los tratados de inversión cuyo contenido incluye, s
 Principio comercial que obliga a otorgar a productos y servicios importados un trato no menos favorable que el dado a los nacionales, una vez ingresados al mercado.
 
 - **Se estudia en:** [71](../curriculum/modulos/modulo-71.md)
+
+### tratos crueles, inhumanos o degradantes
+
+Actos que causan sufrimiento o humillación graves, proscritos por el derecho internacional de los derechos humanos.
+
+- **No confundir con:** No confundir con la tortura, que exige elementos más estrictos.
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
+### trazabilidad
+
+Propiedad de un trabajo que permite identificar la fuente, versión, fecha y razonamiento de cada afirmación.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [02](../curriculum/modulos/modulo-02.md), [03](../curriculum/modulos/modulo-03.md), [04](../curriculum/modulos/modulo-04.md), [05](../curriculum/modulos/modulo-05.md), [06](../curriculum/modulos/modulo-06.md), [07](../curriculum/modulos/modulo-07.md), [09](../curriculum/modulos/modulo-09.md), [10](../curriculum/modulos/modulo-10.md), [13](../curriculum/modulos/modulo-13.md), [14](../curriculum/modulos/modulo-14.md), [15](../curriculum/modulos/modulo-15.md), [16](../curriculum/modulos/modulo-16.md)
+
+### trazabilidad de cambios
+
+Registro que permite reconstruir las versiones de un documento, sus modificaciones, autores y razones.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
 
 ### tribunal ambiental
 
@@ -19399,6 +24563,12 @@ Tribunal establecido por el Consejo de Seguridad para un conflicto determinado, 
 
 - **Se estudia en:** [70](../curriculum/modulos/modulo-70.md)
 
+### tribunal pleno
+
+Formación de un tribunal colegiado integrada por la totalidad de sus miembros disponibles para resolver ciertas materias.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
 ### tribunal simulado
 
 Integrantes que dirigen un debate simulado, formulan preguntas, deciden y explican sus razones con fines de aprendizaje.
@@ -19482,6 +24652,19 @@ Idea de que el derecho penal es subsidiario y fragmentario: solo debe intervenir
 
 - **Se estudia en:** [30](../curriculum/modulos/modulo-30.md)
 
+### ultraactividad
+
+Aplicación de una norma derogada a hechos o relaciones que nacieron durante su vigencia.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md), [14](../curriculum/modulos/modulo-14.md)
+
+### ultractividad
+
+Aplicación de una norma derogada o modificada a hechos o situaciones que continúan regidos por ella.
+
+- **No confundir con:** No confundir con la retroactividad, en que la norma nueva rige hechos anteriores.
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
 ### unidad de administración de causas
 
 Área responsable de ingresar, actualizar, controlar, notificar y archivar las causas y sus registros y de gestionar su tramitación administrativa.
@@ -19494,11 +24677,25 @@ Idea de que el derecho penal es subsidiario y fragmentario: solo debe intervenir
 
 - **Se estudia en:** [79](../curriculum/modulos/modulo-79.md)
 
+### unidad de control municipal
+
+Unidad municipal encargada de la auditoría interna y del control de legalidad de las actuaciones, con el deber de representar las que estime ilegales.
+
+- **No confundir con:** Contraloría General de la República, que es un control externo.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
+
 ### unidad de sala
 
 Área que prepara la sala, verifica asistencia, registra audiencias y apoya al juez durante su desarrollo.
 
 - **Se estudia en:** [79](../curriculum/modulos/modulo-79.md)
+
+### unidad tributaria anual
+
+Unidad reajustable que corresponde a la unidad tributaria mensual llevada a base anual, empleada para fijar sanciones y montos sin que pierdan valor.
+
+- **No confundir con:** Unidad tributaria mensual.
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
 
 ### uniformidad terminológica
 
@@ -19517,6 +24714,13 @@ Principio según el cual los derechos humanos corresponden a toda persona por su
 Conjunto de bienes, derechos y obligaciones considerado como un todo unitario por la ley; el patrimonio y la herencia son ejemplos.
 
 - **Se estudia en:** [17](../curriculum/modulos/modulo-17.md), [25](../curriculum/modulos/modulo-25.md)
+
+### universalismo
+
+Posición según la cual existen principios o derechos válidos con independencia de la cultura o el país.
+
+- **No confundir con:** Con el relativismo cultural.
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
 
 ### urbanización
 
@@ -19559,6 +24763,13 @@ Atributos del dominio: uso, goce o aprovechamiento de frutos, y disposición.
 Noción comparada de excepción amplia a derechos de autor; en Chile existen excepciones tasadas y no una cláusula general abierta. PENDIENTE DE VERIFICAR alcances actuales.
 
 - **Se estudia en:** [62](../curriculum/modulos/modulo-62.md)
+
+### uso social
+
+Conducta habitual de un grupo seguida por cortesía, conveniencia o hábito, sin convicción de obligatoriedad jurídica.
+
+- **No confundir con:** Con la costumbre jurídica.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
 
 ### usos sociales
 
@@ -19614,6 +24825,12 @@ Fin de interés general que el legislador declara para justificar medidas como l
 
 - **Se estudia en:** [10](../curriculum/modulos/modulo-10.md), [13](../curriculum/modulos/modulo-13.md)
 
+### utilitarismo
+
+Doctrina ética que juzga acciones e instituciones por la suma de utilidad o bienestar que producen.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md)
+
 
 ## V
 
@@ -19649,6 +24866,13 @@ Cualidad de una norma de pertenecer al ordenamiento por haber sido dictada por e
 - **No confundir con:** Validez, vigencia y eficacia son cosas distintas.
 - **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [03](../curriculum/modulos/modulo-03.md)
 
+### validez jurídica
+
+Cualidad de una norma o acto que satisface los requisitos de competencia, procedimiento y contenido para pertenecer al ordenamiento o producir efectos.
+
+- **No confundir con:** Con la eficacia, que es su cumplimiento real.
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [03](../curriculum/modulos/modulo-03.md), [04](../curriculum/modulos/modulo-04.md), [09](../curriculum/modulos/modulo-09.md)
+
 ### valor actual
 
 Valor presente de un flujo futuro descontado a una tasa. Se utiliza para comparar cantidades de dinero en distintos momentos.
@@ -19679,6 +24903,13 @@ Probabilidad, calculada bajo la hipótesis nula, de obtener un estadístico al m
 
 - **No confundir con:** No es la probabilidad de que la hipótesis nula sea cierta.
 - **Se estudia en:** [93](../curriculum/modulos/modulo-93.md)
+
+### valor por dinero
+
+Criterio de gasto que pondera eficiencia, eficacia, economía y calidad durante la vida del bien o servicio para lograr el mejor resultado con los recursos.
+
+- **No confundir con:** Menor precio.
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
 
 ### valor predictivo negativo
 
@@ -19740,17 +24971,35 @@ Auxiliar del procedimiento concursal que fiscaliza la administración durante la
 
 - **Se estudia en:** [50](../curriculum/modulos/modulo-50.md)
 
+### verbo rector
+
+Verbo que expresa la conducta nuclear regulada por una disposición y en torno al cual se ordenan sujeto, objeto y condiciones.
+
+- **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
 ### veredicto
 
 Decisión del tribunal oral sobre la absolución o condena. Se comunica de forma verbal al terminar la deliberación y luego se fundamenta en la sentencia escrita.
 
 - **Se estudia en:** [34](../curriculum/modulos/modulo-34.md)
 
+### verificación
+
+Contraste de un dato o enunciado con una fuente idónea y distinta de la herramienta o texto que lo propuso.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md), [15](../curriculum/modulos/modulo-15.md), [16](../curriculum/modulos/modulo-16.md)
+
 ### verificación ciega
 
 Control de calidad en que el verificador desconoce el resultado previo, para evitar que influya en su juicio.
 
 - **Se estudia en:** [37](../curriculum/modulos/modulo-37.md), [93](../curriculum/modulos/modulo-93.md)
+
+### verificación cruzada
+
+Comprobación mediante dos o más fuentes que no dependen entre sí, para reducir el riesgo de error.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
 
 ### verificación de créditos
 
@@ -19770,15 +25019,71 @@ Control del profesional sobre resultados automatizados, indispensable para respo
 
 - **Se estudia en:** [77](../curriculum/modulos/modulo-77.md), [80](../curriculum/modulos/modulo-80.md)
 
+### verosimilitud
+
+Cualidad de un enunciado creíble o probable en apariencia, que no acredita por sí mismo su verdad.
+
+- **No confundir con:** No confundir con la razón de verosimilitud estadística.
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
+
+### versión consultada
+
+Redacción específica de una norma o documento utilizada en un trabajo, individualizada por fecha y fuente de consulta.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
+### versión de una norma
+
+Redacción de una disposición vigente durante un intervalo determinado, distinta de las anteriores o posteriores por sus modificaciones.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [02](../curriculum/modulos/modulo-02.md), [03](../curriculum/modulos/modulo-03.md), [04](../curriculum/modulos/modulo-04.md), [06](../curriculum/modulos/modulo-06.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md), [09](../curriculum/modulos/modulo-09.md), [10](../curriculum/modulos/modulo-10.md), [11](../curriculum/modulos/modulo-11.md), [13](../curriculum/modulos/modulo-13.md), [15](../curriculum/modulos/modulo-15.md), [16](../curriculum/modulos/modulo-16.md)
+
+### versiones de una norma
+
+Sucesivos estados del texto de una disposición según sus modificaciones; la aplicable se determina por la fecha de los hechos.
+
+- **No confundir con:** La última versión no necesariamente rige el caso.
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
+
 ### vesting
 
 Mecanismo contractual de adquisición gradual de derechos sobre acciones o participaciones.
 
 - **Se estudia en:** [49](../curriculum/modulos/modulo-49.md)
 
+### veto
+
+Atribución de un órgano, habitualmente el Ejecutivo, para observar o rechazar un proyecto aprobado por el legislativo.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md), [09](../curriculum/modulos/modulo-09.md)
+
 ### veto presidencial
 
 Facultad del Presidente de la República de formular observaciones a un proyecto aprobado por el Congreso, que puede ser aditivo, sustitutivo o supresivo, y que debe ser considerado por las Cámaras.
+
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
+
+### vía de impugnación
+
+Recurso, reclamo o procedimiento por el que puede pedirse la revisión de un acto o decisión.
+
+- **Se estudia en:** [03](../curriculum/modulos/modulo-03.md), [10](../curriculum/modulos/modulo-10.md), [11](../curriculum/modulos/modulo-11.md), [13](../curriculum/modulos/modulo-13.md), [15](../curriculum/modulos/modulo-15.md)
+
+### vía o medio indirecto de censura
+
+Restricción a la libertad de expresión mediante mecanismos aparentemente neutros, como el control abusivo de insumos o frecuencias.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
+
+### viabilidad
+
+Condición de un proyecto que puede ejecutarse atendidos el tiempo, las fuentes, el acceso y las capacidades.
+
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md)
+
+### Vicepresidente de la República
+
+Autoridad que asume de forma transitoria las funciones presidenciales en caso de impedimento o vacancia, según el orden de subrogación y las reglas constitucionales, sin ser un cargo elegido en paralelo.
 
 - **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
 
@@ -19837,12 +25142,30 @@ Disciplina que analiza a la víctima, su relación con el hecho, sus necesidades
 
 - **Se estudia en:** [39](../curriculum/modulos/modulo-39.md)
 
+### vida privada
+
+Ámbito de la existencia personal y familiar que el titular puede sustraer del conocimiento e injerencia de terceros.
+
+- **Se estudia en:** [09](../curriculum/modulos/modulo-09.md), [10](../curriculum/modulos/modulo-10.md)
+
 ### vigencia
 
 Cualidad de la norma que ha sido válidamente publicada y no ha sido derogada ni ha expirado, por lo que forma parte del ordenamiento y es susceptible de aplicarse en un momento determinado.
 
 - **No confundir con:** Se confunde con validez, que mira si la norma fue bien creada, y con eficacia, que mira si realmente se cumple.
 - **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md)
+
+### vigencia diferida
+
+Situación en que el propio ordenamiento posterga el momento desde el cual una norma obliga respecto de su publicación.
+
+- **Se estudia en:** [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md), [12](../curriculum/modulos/modulo-12.md), [14](../curriculum/modulos/modulo-14.md), [16](../curriculum/modulos/modulo-16.md)
+
+### vigencia inmediata, gradual y condicionada
+
+Modalidades de entrada en vigor según la norma rija desde su publicación, de modo escalonado para materias o destinatarios, o sujeta a un acontecimiento futuro.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
 
 ### vínculo jurídico
 
@@ -19916,6 +25239,13 @@ Etapa en que el tribunal superior oye los alegatos de los abogados respecto del 
 
 - **Se estudia en:** [74](../curriculum/modulos/modulo-74.md), [76](../curriculum/modulos/modulo-76.md)
 
+### vista fiscal
+
+Informe en que el fiscal instructor expone los hechos, las responsabilidades y la sanción o absolución que propone, sin que ello constituya la decisión final.
+
+- **No confundir con:** Vista de la causa en un tribunal, y resolución sancionatoria.
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
+
 ### vistos
 
 Sección de una resolución o acto que individualiza los antecedentes y normas tenidos a la vista antes de sus fundamentos y decisión.
@@ -19939,6 +25269,12 @@ Ciudadano designado para integrar la mesa receptora de sufragios y cumplir tarea
 Comunicación pública sobre un caso, respetando reserva y presunción de inocencia.
 
 - **Se estudia en:** [95](../curriculum/modulos/modulo-95.md)
+
+### voluntad del legislador
+
+Intención atribuida al autor de la norma, reconstruida a partir del texto y de la historia de su establecimiento.
+
+- **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
 
 ### voluntad tácita
 
@@ -19964,11 +25300,31 @@ Acuerdo adoptado por los trabajadores involucrados en la negociación para aprob
 
 - **Se estudia en:** [45](../curriculum/modulos/modulo-45.md)
 
+### voto de censura
+
+Mecanismo propio de sistemas parlamentarios por el cual la asamblea expresa su desconfianza hacia el gobierno o un ministro, con el efecto de provocar su cese.
+
+- **No confundir con:** Interpelación, que solo exige respuestas; no opera así respecto del Presidente chileno.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
+
+### voto de censura constructivo
+
+Modalidad de moción de censura que solo prospera si la asamblea designa simultáneamente a un sucesor, para evitar vacíos de poder.
+
+- **No confundir con:** Censura simple, que derriba sin proponer reemplazo.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
+
 ### voto de prevención
 
 Parecer de un miembro de un tribunal colegiado que concurre a la decisión con fundamentos propios, adicionales o diferentes a los de la mayoría.
 
 - **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
+### voto dirimente
+
+Atribución de quien preside un órgano colegiado, o de quien la norma señale, para resolver un empate con su voto según el procedimiento previsto.
+
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
 
 ### voto disidente
 
@@ -19976,6 +25332,13 @@ Parecer razonado de un integrante de un tribunal colegiado que discrepa de la de
 
 - **No confundir con:** El voto de prevención comparte la decisión, pero por razones distintas o adicionales.
 - **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
+
+### voto en blanco o nulo
+
+Sufragio emitido que no contiene una preferencia computable, sea por no marcarse opción alguna o por hacerlo de un modo que las reglas electorales tienen por inválido.
+
+- **No confundir con:** Abstención: no concurrir o no votar.
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
 
 ### voto obligatorio
 
@@ -19989,9 +25352,21 @@ Régimen en que el sufragio es un derecho cuyo ejercicio queda a elección de ca
 
 - **Se estudia en:** [84](../curriculum/modulos/modulo-84.md)
 
+### voz activa
+
+Forma verbal en la que el agente ocupa la posición de sujeto, lo que permite identificar con facilidad quién debe actuar.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
 ### voz pasiva encubridora
 
 Construcción que omite o relega al agente y que en textos jurídicos puede dejar indeterminado quién debe actuar o responder.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
+### voz pasiva o impersonal
+
+Construcción verbal que desplaza u omite al agente; puede ocultar quién debe cumplir un deber o quién realizó un acto.
 
 - **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
@@ -20009,6 +25384,12 @@ Hecho u omisión que lesiona o amenaza los derechos de un niño, que habilita la
 
 
 ## Z
+
+### zona afectada
+
+Ámbito territorial respecto del cual se declara una situación de excepción o emergencia y se ejercen las facultades asociadas.
+
+- **Se estudia en:** [10](../curriculum/modulos/modulo-10.md)
 
 ### zona contigua
 
@@ -20072,6 +25453,12 @@ Zona geográfica en que una o más normas de calidad ambiental se encuentran sob
 
 - **No confundir con:** Zona latente, donde la contaminación está en un nivel intermedio.
 - **Se estudia en:** [57](../curriculum/modulos/modulo-57.md)
+
+### zonificación
+
+Técnica de planificación urbana que distribuye el territorio en áreas con usos de suelo permitidos o prohibidos y condiciones de edificación.
+
+- **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
 
 <!-- pie:inicio -->
 ---

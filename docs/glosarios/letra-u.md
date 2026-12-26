@@ -20,7 +20,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**25 términos**, con la versión simple y la técnica.
+**32 términos**, con la versión simple y la técnica.
 
 ### ubi lex non distinguit
 
@@ -43,6 +43,21 @@ Idea de que el derecho penal es subsidiario y fragmentario: solo debe intervenir
 - **En simple:** El castigo penal debe ser el último recurso, cuando otras soluciones no bastan.
 - **Módulos:** [30](../../curriculum/modulos/modulo-30.md)
 
+### ultraactividad
+
+Aplicación de una norma derogada a hechos o relaciones que nacieron durante su vigencia.
+
+- **En simple:** La ley ya derogada sigue rigiendo ciertos casos antiguos.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [08](../../curriculum/modulos/modulo-08.md), [14](../../curriculum/modulos/modulo-14.md)
+
+### ultractividad
+
+Aplicación de una norma derogada o modificada a hechos o situaciones que continúan regidos por ella.
+
+- **En simple:** Que una regla antigua se siga aplicando a situaciones nacidas bajo ella.
+- **No confundir con:** No confundir con la retroactividad, en que la norma nueva rige hechos anteriores.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### unidad de administración de causas
 
 Área responsable de ingresar, actualizar, controlar, notificar y archivar las causas y sus registros y de gestionar su tramitación administrativa.
@@ -57,12 +72,28 @@ Idea de que el derecho penal es subsidiario y fragmentario: solo debe intervenir
 - **En simple:** El lugar del tribunal donde se recibe y orienta a las personas.
 - **Módulos:** [79](../../curriculum/modulos/modulo-79.md)
 
+### unidad de control municipal
+
+Unidad municipal encargada de la auditoría interna y del control de legalidad de las actuaciones, con el deber de representar las que estime ilegales.
+
+- **En simple:** Oficina de la municipalidad que revisa que sus actos se ajusten a la ley.
+- **No confundir con:** Contraloría General de la República, que es un control externo.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
 ### unidad de sala
 
 Área que prepara la sala, verifica asistencia, registra audiencias y apoya al juez durante su desarrollo.
 
 - **En simple:** El equipo que asiste para que las audiencias funcionen.
 - **Módulos:** [79](../../curriculum/modulos/modulo-79.md)
+
+### unidad tributaria anual
+
+Unidad reajustable que corresponde a la unidad tributaria mensual llevada a base anual, empleada para fijar sanciones y montos sin que pierdan valor.
+
+- **En simple:** Unidad de cuenta, cuyo valor en pesos cambia, que se usa para expresar multas y otros montos.
+- **No confundir con:** Unidad tributaria mensual.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
 
 ### uniformidad terminológica
 
@@ -84,6 +115,14 @@ Conjunto de bienes, derechos y obligaciones considerado como un todo unitario po
 
 - **En simple:** Es un conjunto de bienes y deudas que la ley trata como una sola unidad, como una herencia.
 - **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [25](../../curriculum/modulos/modulo-25.md)
+
+### universalismo
+
+Posición según la cual existen principios o derechos válidos con independencia de la cultura o el país.
+
+- **En simple:** Los derechos valen para todas las personas en todas partes.
+- **No confundir con:** Con el relativismo cultural.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
 ### urbanización
 
@@ -133,6 +172,14 @@ Noción comparada de excepción amplia a derechos de autor; en Chile existen exc
 
 - **En simple:** Uso permitido de obras sin pagar, en casos limitados.
 - **Módulos:** [62](../../curriculum/modulos/modulo-62.md)
+
+### uso social
+
+Conducta habitual de un grupo seguida por cortesía, conveniencia o hábito, sin convicción de obligatoriedad jurídica.
+
+- **En simple:** Una práctica repetida que nadie considera legalmente obligatoria.
+- **No confundir con:** Con la costumbre jurídica.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
 ### usos sociales
 
@@ -196,6 +243,13 @@ Fin de interés general que el legislador declara para justificar medidas como l
 
 - **En simple:** El beneficio para toda la comunidad que justifica ciertas restricciones o expropiaciones.
 - **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [13](../../curriculum/modulos/modulo-13.md)
+
+### utilitarismo
+
+Doctrina ética que juzga acciones e instituciones por la suma de utilidad o bienestar que producen.
+
+- **En simple:** Lo justo es lo que produce el mayor bienestar total.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
 <!-- pie:inicio -->
 ---

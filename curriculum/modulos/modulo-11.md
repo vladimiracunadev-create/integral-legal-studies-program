@@ -187,29 +187,63 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 📖 Términos de este módulo
 
-21 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
+55 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
 
 - **[acción pública de inconstitucionalidad](../../docs/glosarios/letra-a.md):** Reclamo que cualquier persona puede presentar para pedir que una norma ya declarada inaplicable salga del ordenamiento.
+- **[admisibilidad](../../docs/glosarios/letra-a.md):** Control previo de requisitos formales antes de revisar el fondo.
+- **[anclaje](../../docs/glosarios/letra-a.md):** Quedarse pegado a la primera cifra o respuesta vista.
+- **[apreciación en conciencia](../../docs/glosarios/letra-a.md):** Forma de valorar las pruebas en que el juzgador se convence con libertad, pero debe explicar sus razones.
+- **[cámara de origen](../../docs/glosarios/letra-c.md):** La cámara donde ingresa el proyecto.
+- **[confirmación selectiva](../../docs/glosarios/letra-c.md):** Buscar solo lo que apoya la propia idea.
 - **[contienda de competencia](../../docs/glosarios/letra-c.md):** Disputa sobre qué autoridad debe resolver un asunto.
 - **[control abstracto y concreto](../../docs/glosarios/letra-c.md):** El abstracto examina una norma en general; el concreto, cómo se aplicaría en un caso real.
 - **[control concentrado](../../docs/glosarios/letra-c.md):** Sistema donde un solo tribunal especial revisa la constitucionalidad de las leyes.
 - **[control de constitucionalidad](../../docs/glosarios/letra-c.md):** Revisar si una ley o acto respeta la Constitución, y dejarlo sin efecto si no lo hace.
 - **[control difuso](../../docs/glosarios/letra-c.md):** Sistema donde cualquier juez puede decidir no aplicar una norma por ser inconstitucional.
+- **[control obligatorio](../../docs/glosarios/letra-c.md):** Revisión de ciertas normas que debe hacerse aunque nadie la pida.
+- **[control posterior](../../docs/glosarios/letra-c.md):** Revisión de una norma que ya está vigente para saber si respeta la Constitución.
 - **[control preventivo obligatorio](../../docs/glosarios/letra-c.md):** Revisión previa que el Tribunal Constitucional hace de ciertas leyes antes de que entren en vigencia.
 - **[control preventivo y represivo](../../docs/glosarios/letra-c.md):** El primero revisa una norma antes de que entre en vigor; el segundo, cuando ya rige.
+- **[control previo](../../docs/glosarios/letra-c.md):** Revisión de si una norma respeta la Constitución antes de que empiece a regir.
 - **[cosa juzgada constitucional](../../docs/glosarios/letra-c.md):** Que lo resuelto por el tribunal constitucional ya no puede discutirse otra vez en los mismos términos.
+- **[cuestión de constitucionalidad](../../docs/glosarios/letra-c.md):** La duda u objeción concreta de que una norma choca con la Constitución.
+- **[cumplimiento de la decisión](../../docs/glosarios/letra-c.md):** Que lo resuelto se ejecute.
+- **[disparador de actualización](../../docs/glosarios/letra-d.md):** Un suceso que obliga a volver a revisar lo concluido.
+- **[efecto jurídico](../../docs/glosarios/letra-e.md):** Lo que se sigue si se cumplen las condiciones de una regla.
+- **[fuente oficial](../../docs/glosarios/letra-f.md):** La que el ordenamiento o el órgano competente publica como propia.
+- **[fundamento](../../docs/glosarios/letra-f.md):** La razón que justifica algo, como un derecho o una decisión.
+- **[gestión pendiente](../../docs/glosarios/letra-g.md):** Un juicio o trámite judicial todavía abierto, necesario para pedir que no se aplique una ley en él.
+- **[gravedad de un defecto](../../docs/glosarios/letra-g.md):** Cuánto afecta un error a la conclusión.
 - **[inaplicabilidad por inconstitucionalidad](../../docs/glosarios/letra-i.md):** Pedir que no se use una ley en un caso concreto porque en ese caso viola la Constitución.
+- **[incompatibilidad de normas](../../docs/glosarios/letra-i.md):** Que dos reglas no puedan aplicarse al mismo caso sin contradecirse.
+- **[inconstitucionalidad](../../docs/glosarios/letra-i.md):** La contradicción de una norma con la Constitución, que un órgano competente puede declarar.
 - **[inconstitucionalidad con efecto general](../../docs/glosarios/letra-i.md):** La declaración de que una ley viola la Constitución y por eso desaparece para todos.
+- **[insistencia del Congreso](../../docs/glosarios/letra-i.md):** Nueva aprobación de las Cámaras frente a una objeción, con mayoría reforzada.
 - **[interpretación constitucional](../../docs/glosarios/letra-i.md):** Los métodos para entender qué significa una norma de la Constitución, que suele ser más abierta que una ley.
+- **[legitimado](../../docs/glosarios/letra-l.md):** La persona u órgano que el derecho autoriza para presentar una acción o petición.
+- **[ley interpretativa](../../docs/glosarios/letra-l.md):** Una ley que aclara qué quiso decir otra.
 - **[ley interpretativa constitucional](../../docs/glosarios/letra-l.md):** Ley que aclara el sentido de un artículo de la Constitución.
 - **[ley orgánica constitucional](../../docs/glosarios/letra-l.md):** Una ley sobre materias que la Constitución exige regular con mayoría reforzada, como los tribunales o los partidos.
+- **[pendiente de verificar](../../docs/glosarios/letra-p.md):** Un dato que no se pudo comprobar y se declara así.
+- **[pluralismo](../../docs/glosarios/letra-p.md):** Diversidad de voces y posiciones.
+- **[potestad reglamentaria autónoma](../../docs/glosarios/letra-p.md):** Poder del Presidente para dictar reglamentos sobre materias que no están reservadas a la ley.
+- **[precepto legal](../../docs/glosarios/letra-p.md):** Una disposición concreta contenida en una ley.
+- **[publicación de las normas](../../docs/glosarios/letra-p.md):** La difusión oficial que permite conocer una norma y exigirla.
 - **[recurso de inaplicabilidad](../../docs/glosarios/letra-r.md):** Reclamo para que no se aplique una norma legal inconstitucional en un caso concreto en trámite.
+- **[reforma](../../docs/glosarios/letra-r.md):** Cambio formal de un texto siguiendo el procedimiento previsto.
 - **[requerimiento parlamentario](../../docs/glosarios/letra-r.md):** Petición que hacen parlamentarios al Tribunal Constitucional cuando creen que un proyecto de ley viola la Constitución.
 - **[responsabilidad constitucional de partidos](../../docs/glosarios/letra-r.md):** La posibilidad de sancionar a un partido que atente contra los principios democráticos básicos.
+- **[retroactividad](../../docs/glosarios/letra-r.md):** Cuando una ley nueva alcanza hechos anteriores.
+- **[rúbrica](../../docs/glosarios/letra-r.md):** Una tabla de criterios y puntajes para corregir.
+- **[sala de una cámara](../../docs/glosarios/letra-s.md):** La reunión de la cámara completa.
 - **[sentencia interpretativa](../../docs/glosarios/letra-s.md):** Fallo que dice qué sentido de una norma es compatible con la Constitución.
+- **[subsanar](../../docs/glosarios/letra-s.md):** Arreglar un defecto u omisión para que algo pueda seguir adelante o ser válido.
 - **[supremacía constitucional](../../docs/glosarios/letra-s.md):** Principio según el cual la Constitución está por encima de todas las demás normas, y ninguna ley u orden puede contradecirla.
+- **[suspensión](../../docs/glosarios/letra-s.md):** Interrupción temporal de un derecho, plazo, acto o procedimiento.
 - **[Tribunal Constitucional](../../docs/glosarios/letra-t.md):** El tribunal que revisa si leyes y otros actos respetan la Constitución.
 - **[Tribunal Constitucional (composición)](../../docs/glosarios/letra-t.md):** El tribunal que revisa si las leyes respetan la Constitución. Lo integran ministros designados por distintos órganos.
+- **[versión de una norma](../../docs/glosarios/letra-v.md):** El texto de una norma tal como regía en cierto período.
+- **[vía de impugnación](../../docs/glosarios/letra-v.md):** El camino institucional para discutir una decisión.
 
 ## 🧪 Práctica y cierre
 

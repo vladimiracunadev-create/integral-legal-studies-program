@@ -20,7 +20,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**250 términos**, con la versión simple y la técnica.
+**318 términos**, con la versión simple y la técnica.
 
 ### racionalidad económica
 
@@ -117,6 +117,13 @@ Inferencia que generaliza a partir de observaciones y concluye con probabilidad 
 - **En simple:** Partir de casos particulares para sacar una regla general probable.
 - **Módulos:** [04](../../curriculum/modulos/modulo-04.md), [93](../../curriculum/modulos/modulo-93.md)
 
+### razonamiento motivado
+
+Sesgo por el que se buscan y valoran razones para sostener una conclusión ya preferida.
+
+- **En simple:** Elegir las premisas según el resultado que se desea.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
 ### reacción en cadena de la polimerasa
 
 Amplificación enzimática de segmentos específicos que permite analizar cantidades pequeñas y exige controles de contaminación.
@@ -136,6 +143,13 @@ Mecanismo de actualización del monto de una obligación de dinero conforme a un
 Órgano colegiado de justicia superior en el período hispano, con funciones judiciales y consultivas sobre su distrito.
 
 - **En simple:** Alto tribunal de la Corona en América, que además asesoraba al gobierno.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### real cédula
+
+Disposición firmada por el monarca español para resolver un asunto o consulta, de gran importancia en el derecho indiano.
+
+- **En simple:** Una orden del rey sobre un asunto determinado.
 - **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
 
 ### realismo jurídico
@@ -166,6 +180,13 @@ Incremento porcentual sobre la indemnización por años de servicio cuando el tr
 
 - **En simple:** Aumento del pago cuando el despido se declara injustificado.
 - **Módulos:** [44](../../curriculum/modulos/modulo-44.md), [46](../../curriculum/modulos/modulo-46.md)
+
+### recepción del Derecho
+
+Proceso por el que un ordenamiento o doctrina ajena se incorpora total o parcialmente a otra comunidad jurídica.
+
+- **En simple:** Cuando un derecho pasa a usarse en otro tiempo o lugar.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md), [15](../../curriculum/modulos/modulo-15.md)
 
 ### recepción del Derecho romano
 
@@ -267,6 +288,13 @@ Pena sustitutiva consistente en permanecer en el domicilio o recinto durante cie
 - **No confundir con:** No es el arresto domiciliario cautelar, que es una medida previa a la condena.
 - **Módulos:** [31](../../curriculum/modulos/modulo-31.md)
 
+### recomendación
+
+Propuesta fundada de conducta que un asesor formula, con sus riesgos y alternativas, para que decida el destinatario.
+
+- **En simple:** Curso de acción que se propone.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### reconocimiento constitucional de pueblos indígenas
 
 Incorporación expresa de los pueblos indígenas en la norma fundamental; su estado en Chile requiere revisión actualizada. PENDIENTE DE VERIFICAR.
@@ -344,6 +372,14 @@ Demanda que el demandado interpone contra el demandante dentro del mismo proceso
 - **En simple:** Demanda del demandado contra el demandante en el mismo juicio.
 - **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
+### recopilación
+
+Obra que agrupa normas vigentes dispersas por materias, sin crear un sistema nuevo como el de un código.
+
+- **En simple:** Reunir ordenadamente normas que ya existían.
+- **No confundir con:** Con la codificación.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
 ### Recopilación de Leyes de Indias
 
 Compilación sistemática de disposiciones dictadas para las Indias, fuente principal del derecho indiano escrito.
@@ -357,6 +393,14 @@ Alerta programada antes de un hito o plazo, asignada a un responsable y con resp
 
 - **En simple:** Aviso anticipado para que ninguna fecha se pase.
 - **Módulos:** [83](../../curriculum/modulos/modulo-83.md)
+
+### recta razón
+
+Noción clásica según la cual la razón bien ejercida descubre lo debido, base de varias teorías del derecho natural.
+
+- **En simple:** La razón que delibera correctamente sobre cómo actuar.
+- **No confundir con:** Con la opinión personal de cada uno.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
 ### rectificación de partida
 
@@ -372,12 +416,26 @@ Técnica que consiste en evocar la información sin consultarla, por ejemplo con
 - **En simple:** Estudiar tratando de recordar sin mirar los apuntes.
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
+### recuperación activa
+
+Estrategia de estudio que consiste en evocar la información sin apoyo y luego contrastarla, lo que fortalece el recuerdo.
+
+- **En simple:** Intentar traer la respuesta a la mente antes de mirarla.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
 ### recuperación de activos
 
 Conjunto de acciones para identificar, asegurar y restituir bienes provenientes de actividades criminales.
 
 - **En simple:** Proceso de ubicar y recobrar bienes obtenidos con el delito.
 - **Módulos:** [40](../../curriculum/modulos/modulo-40.md)
+
+### recurrente y recurrido
+
+Denominación de las partes en un recurso o acción de tutela: el que lo deduce y el autor del acto u omisión impugnado o la contraparte.
+
+- **En simple:** Quien interpone la acción o recurso y aquel contra quien se dirige.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### recurso
 
@@ -495,6 +553,13 @@ Recurso extraordinario del proceso laboral que busca unificar la jurisprudencia 
 - **En simple:** Recurso para que la Corte Suprema uniforme criterios cuando los tribunales fallan distinto.
 - **Módulos:** [46](../../curriculum/modulos/modulo-46.md)
 
+### recurso efectivo
+
+Medio de impugnación o tutela idóneo, accesible y con capacidad real de restablecer el derecho afectado.
+
+- **En simple:** Vía capaz de reparar de verdad una vulneración.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### recurso extraordinario de revisión
 
 Recurso administrativo excepcional procedente contra actos firmes por causales taxativas, como el error evidente o la aparición de documentos esenciales.
@@ -508,6 +573,13 @@ Recurso administrativo que se deduce ante el superior jerárquico del órgano qu
 
 - **En simple:** Pedir al jefe superior que revise la decisión de su subordinado.
 - **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
+
+### recurso subsidiario
+
+Petición formulada en forma condicional, que el tribunal conoce solo si desestima la principal.
+
+- **En simple:** El que se pide para el caso de que el principal sea rechazado.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### recursos hidrobiológicos
 
@@ -537,6 +609,14 @@ Disciplina de la escritura de documentos jurídicos, que exige exactitud, orden,
 - **En simple:** Escritura propia de contratos, escritos y sentencias, clara y ordenada.
 - **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
+### redundancia normativa
+
+Superposición de disposiciones que atribuyen igual consecuencia al mismo supuesto, sin conflicto entre ellas.
+
+- **En simple:** Dos normas dicen lo mismo para el mismo caso.
+- **No confundir con:** Con la antinomia.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
 ### reemplazo en huelga
 
 Facultad limitada del empleador para sustituir trabajadores en huelga, sujeta a condiciones legales, con sanciones si es indebido.
@@ -551,6 +631,13 @@ Fenómeno que se produce cuando la norma de conflicto extranjera declarada aplic
 - **En simple:** Cuando la ley extranjera aplicable remite de vuelta a la ley del país del juez o a la de un tercer país.
 - **Módulos:** [69](../../curriculum/modulos/modulo-69.md)
 
+### referencia bibliográfica
+
+Descripción normalizada de una obra o documento, con los elementos necesarios para identificarlo y localizarlo.
+
+- **En simple:** Los datos completos que permiten encontrar una fuente.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### referencia circular
 
 Defecto de redacción en que las remisiones o definiciones se refieren recíprocamente y no permiten determinar el contenido.
@@ -564,6 +651,13 @@ Mecanismo de democracia directa por el cual el electorado se pronuncia sobre una
 
 - **En simple:** Votación para aprobar o rechazar una decisión pública importante.
 - **Módulos:** [84](../../curriculum/modulos/modulo-84.md)
+
+### reforma
+
+Modificación de una norma o de la Constitución mediante los órganos y trámites establecidos al efecto.
+
+- **En simple:** Cambio formal de un texto siguiendo el procedimiento previsto.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md), [10](../../curriculum/modulos/modulo-10.md), [11](../../curriculum/modulos/modulo-11.md)
 
 ### reforma agraria
 
@@ -616,6 +710,14 @@ Institución de protección internacional que reconoce la condición de refugiad
 - **En simple:** Es la protección que da un país a quien huye de persecución en el suyo.
 - **Módulos:** [61](../../curriculum/modulos/modulo-61.md)
 
+### refundir
+
+Operación por la que se integran en un texto único disposiciones dispersas y sus reformas, conforme a la autorización correspondiente.
+
+- **En simple:** Reunir en un solo texto una norma y sus modificaciones.
+- **No confundir con:** Refundir no es cambiar el contenido de fondo.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
+
 ### refutación
 
 Operación argumentativa que cuestiona las premisas, la inferencia o la conclusión de la tesis contraria, aportando razones o pruebas en contrario.
@@ -637,6 +739,13 @@ Prestación patrimonial asociada a la explotación de recursos mineros; su dise�
 - **En simple:** Pago adicional que una empresa minera hace al Estado por explotar recursos que pertenecen a todos.
 - **Módulos:** [58](../../curriculum/modulos/modulo-58.md)
 
+### régimen antiguo
+
+Conjunto de disposiciones anteriores que puede seguir rigiendo ciertas situaciones según las reglas transitorias.
+
+- **En simple:** Las reglas que una norma nueva reemplaza.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
+
 ### régimen de bienes en el matrimonio
 
 Conjunto de reglas que determinan la titularidad, la administración y la liquidación de los bienes de los cónyuges. Según la ley chilena puede ser la sociedad conyugal, la separación de bienes o la participación en los gananciales, y se elige o pacta en la forma que la ley permite.
@@ -657,6 +766,21 @@ Conjunto de normas que regulan las relaciones patrimoniales entre los cónyuges 
 
 - **En simple:** Reglas sobre cómo se manejan los bienes de un matrimonio.
 - **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
+### régimen militar en Chile
+
+Período en que una junta militar asumió los poderes constituyente y legislativo y el Ejecutivo, sin las instituciones democráticas ordinarias.
+
+- **En simple:** El gobierno ejercido por las Fuerzas Armadas tras el golpe de Estado.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
+### régimen parlamentario
+
+Sistema de gobierno en que el gabinete surge de la mayoría parlamentaria y responde políticamente ante ella.
+
+- **En simple:** El gobierno depende del respaldo del Parlamento.
+- **No confundir con:** Con el presidencialismo.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md), [09](../../curriculum/modulos/modulo-09.md)
 
 ### régimen penitenciario
 
@@ -693,6 +817,27 @@ Servicio público encargado de llevar los registros del estado civil de las pers
 - **En simple:** Es la oficina del Estado donde se anotan nacimientos, matrimonios y defunciones de las personas.
 - **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [23](../../curriculum/modulos/modulo-23.md)
 
+### registro de búsqueda
+
+Constancia de la estrategia de búsqueda que permite reproducirla y justificar la selección de fuentes.
+
+- **En simple:** Tabla con qué se buscó, dónde, cuándo y qué se hizo con cada resultado.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
+### registro de consulta
+
+Constancia de las fuentes consultadas, su versión y la fecha de acceso, que da trazabilidad a una investigación.
+
+- **En simple:** Anotar qué fuente se revisó, dónde y cuándo.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### registro de errores
+
+Bitácora de equivocaciones que anota la respuesta dada, el motivo del error, la corrección y la fecha de nueva práctica.
+
+- **En simple:** Lista de fallos con su causa y cuándo se volverán a intentar.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
 ### registro de marca
 
 Procedimiento administrativo que concede el derecho exclusivo sobre la marca para ciertos productos o servicios, por tiempo renovable.
@@ -721,12 +866,40 @@ Inscripción en el registro correspondiente, declarativa y no constitutiva, que 
 - **En simple:** Anotación oficial de una obra que sirve como prueba de autoría.
 - **Módulos:** [62](../../curriculum/modulos/modulo-62.md)
 
+### Registro de Proveedores del Estado
+
+Registro administrado por el sistema de compras públicas que acredita antecedentes y habilidad de los proveedores; inscribirse no asegura adjudicación.
+
+- **En simple:** Lista oficial electrónica de quienes pueden contratar con el Estado.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
+### registro de tiempo
+
+Constancia de la duración efectiva de las actividades, usada para corregir estimaciones y planificar mejor.
+
+- **En simple:** Anotación de cuánto tardó realmente cada tarea.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### registro de uso de inteligencia artificial
+
+Constancia documentada del empleo de una herramienta generativa en un trabajo, que permite auditarlo y declararlo.
+
+- **En simple:** Bitácora con las instrucciones, respuestas y revisiones.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### registro de verificación de fuentes
 
 Constancia del contraste de cada norma, fallo o cita con su fuente oficial, con fecha de consulta y estado; lo no comprobado queda señalado como pendiente.
 
 - **En simple:** Tabla que muestra cada cita, dónde se comprobó y cuándo.
 - **Módulos:** [83](../../curriculum/modulos/modulo-83.md)
+
+### registro de vigencia
+
+Control que anota la situación de vigencia de las disposiciones de un trabajo y la fecha en que se consultó.
+
+- **En simple:** Tabla actualizada con el estado y fecha de cada norma usada.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
 
 ### registro lingüístico
 
@@ -749,6 +922,13 @@ Registro público que habilita a ejercer pesca artesanal. La inscripción es req
 - **En simple:** Lista oficial de pescadores artesanales y sus embarcaciones.
 - **Módulos:** [90](../../curriculum/modulos/modulo-90.md)
 
+### registro público
+
+Asiento llevado por una autoridad que documenta hechos o actos y permite su control y publicidad.
+
+- **En simple:** Constancia oficial abierta a consulta, como la de personas detenidas.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [16](../../curriculum/modulos/modulo-16.md)
+
 ### registro sanitario
 
 Inscripción obligatoria de productos farmacéuticos y otros ante la autoridad sanitaria, que verifica su seguridad y eficacia antes de comercializarlos.
@@ -762,6 +942,21 @@ Archivos que consignan eventos con marcas de tiempo, útiles para reconstruir ac
 
 - **En simple:** Anotaciones automáticas de lo que ocurre en un sistema.
 - **Módulos:** [42](../../curriculum/modulos/modulo-42.md)
+
+### regla de adjudicación
+
+Regla secundaria que confiere competencia para determinar con autoridad si se ha infringido una norma y establece el procedimiento.
+
+- **En simple:** La que dice quién decide si se infringió una regla y cómo.
+- **No confundir con:** Con la adjudicación de bienes o contratos.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
+### regla de cambio
+
+Regla secundaria que confiere potestad para introducir o eliminar normas y fija el procedimiento.
+
+- **En simple:** La que permite crear, modificar y derogar reglas.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
 ### regla de la suma
 
@@ -792,12 +987,50 @@ Norma que establece un deber definitivo que se cumple o se incumple. Se distingu
 - **No confundir con:** Regla y principio no son sinónimos en la teoría de los principios.
 - **Módulos:** [03](../../curriculum/modulos/modulo-03.md), [04](../../curriculum/modulos/modulo-04.md)
 
+### regla positiva
+
+Disposición puesta por una autoridad competente y vigente en un ordenamiento, a diferencia de un principio doctrinal o una máxima.
+
+- **En simple:** Regla contenida en una norma que está vigente.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### regla primaria
+
+Regla que impone deberes o prohibiciones a las personas, según la distinción de Hart.
+
+- **En simple:** La que manda o prohíbe conductas.
+- **No confundir con:** Con la regla secundaria, que trata sobre las propias reglas.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
+### regla secundaria
+
+Regla que confiere potestades o fija criterios para identificar, modificar y aplicar las reglas primarias.
+
+- **En simple:** Reglas sobre las reglas: cómo se reconocen, cambian y aplican.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
+### regla social
+
+Práctica de conducta acompañada de una actitud crítica reflexiva de quienes la siguen y la exigen a otros.
+
+- **En simple:** Una pauta que la gente usa para exigir y criticar.
+- **No confundir con:** Con el mero hábito.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
 ### reglamento
 
 Norma de carácter general dictada por el Presidente de la República u otra autoridad administrativa habilitada, que complementa o ejecuta la ley dentro de su ámbito. Está subordinado a la ley y a la Constitución.
 
 - **En simple:** Norma dictada por la autoridad administrativa, especialmente el Presidente, para aplicar y detallar una ley.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### reglamento constitucional
+
+Norma fundamental de carácter provisorio que organiza los poderes mientras no existe una constitución definitiva.
+
+- **En simple:** Un texto provisorio que organiza el poder, propio de los comienzos republicanos.
+- **No confundir con:** Con el reglamento administrativo.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md), [09](../../curriculum/modulos/modulo-09.md)
 
 ### Reglamento constitucional de la Patria Vieja
 
@@ -841,12 +1074,34 @@ Tendencia estadística de las mediciones extremas a ser seguidas por valores pr�
 - **En simple:** Después de un resultado muy extremo suele venir uno más cercano a lo normal.
 - **Módulos:** [93](../../curriculum/modulos/modulo-93.md)
 
+### regresión ocular
+
+Movimiento de los ojos hacia un fragmento ya leído, que puede servir para resolver dudas de comprensión o indicar pérdida de atención.
+
+- **En simple:** Volver atrás con la vista para releer.
+- **No confundir con:** No confundir con la regresión estadística.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### regulación de un derecho
+
+Fijación de condiciones y modalidades para el ejercicio de un derecho, sin privarlo de su contenido.
+
+- **En simple:** Norma que ordena la forma de ejercerlo.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### regulación económica
 
 Intervención estatal que fija condiciones de operación en mercados con fallas, como monopolios naturales o asimetrías de información.
 
 - **En simple:** Reglas del Estado para controlar precios, calidad o acceso en ciertos mercados.
 - **Módulos:** [56](../../curriculum/modulos/modulo-56.md), [91](../../curriculum/modulos/modulo-91.md)
+
+### regulación sectorial
+
+Conjunto de normas, autoridades y mecanismos de fiscalización específicos para un sector, que se aplica junto con las reglas generales.
+
+- **En simple:** Reglas propias de una actividad económica determinada.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
 
 ### regularización de derechos de agua
 
@@ -883,12 +1138,26 @@ Proceso orientado a que las personas condenadas recuperen un lugar en la socieda
 - **En simple:** Es el proceso para que una persona que cumplió una condena pueda volver a vivir en sociedad sin delinquir.
 - **Módulos:** [39](../../curriculum/modulos/modulo-39.md), [43](../../curriculum/modulos/modulo-43.md)
 
+### reintegro de fondos
+
+Restitución al patrimonio público de sumas percibidas o gastadas sin derecho, que no elimina por sí sola otras responsabilidades.
+
+- **En simple:** Devolver dinero recibido o usado indebidamente.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
 ### relación de la causa
 
 Exposición que hace el relator del contenido y estado de la causa ante la sala de la Corte antes de que los abogados aleguen.
 
 - **En simple:** Resumen oral o escrito del caso que hace un funcionario ante la Corte antes de los alegatos.
 - **Módulos:** [74](../../curriculum/modulos/modulo-74.md), [76](../../curriculum/modulos/modulo-76.md)
+
+### relación de poder
+
+Situación de asimetría entre sujetos que justifica especial atención a la protección de los derechos de la parte débil.
+
+- **En simple:** Desigualdad que permite a una parte imponer condiciones.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### relación directa y regular
 
@@ -910,6 +1179,13 @@ Vínculo entre dos o más sujetos, regulado por el ordenamiento, de que surgen f
 
 - **En simple:** Vínculo entre personas regulado por el Derecho que les da derechos y deberes.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### relativismo cultural
+
+Posición según la cual la validez de los juicios morales depende del contexto cultural en que se emiten.
+
+- **En simple:** Los valores dependen de cada cultura.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
 ### relato de hechos
 
@@ -1003,6 +1279,14 @@ Contraprestaciones en dinero y adicionales en especie avaluables en dinero que e
 - **No confundir con:** No toda suma que paga el empleador es remuneración; ciertas asignaciones expresamente no lo son.
 - **Módulos:** [44](../../curriculum/modulos/modulo-44.md)
 
+### rendición de cuentas
+
+Deber de quien administra recursos de informar documentadamente su percepción e inversión ante el órgano competente.
+
+- **En simple:** Informar y probar cómo se usaron los recursos recibidos.
+- **No confundir con:** Cuenta pública, que es un informe político a la ciudadanía.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md), [16](../../curriculum/modulos/modulo-16.md)
+
 ### renegociación de deudas
 
 Procedimiento concursal para repactar deudas de personas naturales. Busca un acuerdo con los acreedores bajo supervisión de la autoridad concursal y del tribunal, para reorganizar el pago de pasivos sin liquidar de inmediato.
@@ -1039,6 +1323,14 @@ Modalidad de pensión en que el afiliado contrata con una compañía de seguros 
 - **No confundir con:** Distinta del retiro programado, que sale de la propia cuenta.
 - **Módulos:** [55](../../curriculum/modulos/modulo-55.md), [87](../../curriculum/modulos/modulo-87.md)
 
+### renuncia de derechos
+
+Acto voluntario por el que el titular abdica de un derecho, admitido solo cuando mira a su interés particular y no está prohibido.
+
+- **En simple:** Abandonar voluntariamente un derecho propio.
+- **No confundir con:** Con la renuncia al empleo.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
 ### renuncia del trabajador
 
 Término del contrato por voluntad unilateral del trabajador, con aviso previo, sin derecho a indemnización por años de servicio, salvo pacto.
@@ -1067,11 +1359,26 @@ Principio del sistema interamericano por el cual la Corte ordena medidas de rest
 - **En simple:** Conjunto de medidas para compensar y remediar el daño a una víctima, no solo con dinero.
 - **Módulos:** [67](../../curriculum/modulos/modulo-67.md), [70](../../curriculum/modulos/modulo-70.md)
 
+### reparo de cuentas
+
+Objeción formulada a raíz del examen o investigación de una cuenta, que sirve de demanda para iniciar el juicio de cuentas.
+
+- **En simple:** Objeción formal a una cuenta, que da inicio a un juicio; no es una condena.
+- **No confundir con:** Condena, y observación de auditoría sin efecto procesal.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
 ### repaso espaciado
 
 Técnica de estudio basada en revisar el contenido en intervalos crecientes de tiempo para consolidar la memoria a largo plazo.
 
 - **En simple:** Repasar lo aprendido a intervalos crecientes para recordarlo mejor.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### repaso pasivo
+
+Forma de revisión en que el estudiante se expone de nuevo al material sin exigirse recuperar la información de memoria.
+
+- **En simple:** Releer o volver a escuchar sin intentar recordar.
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
 ### repetibilidad
@@ -1088,6 +1395,20 @@ Escrito del demandante que responde a la contestación del demandado.
 
 - **En simple:** Respuesta del demandante a la contestación.
 - **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
+### réplica y dúplica
+
+Escritos o intervenciones sucesivas en que el actor responde a la contestación y el demandado a la réplica.
+
+- **En simple:** La respuesta a la contestación y la respuesta a esa respuesta.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### repositorio institucional
+
+Plataforma que almacena, preserva y da acceso a la producción académica o documental de una entidad.
+
+- **En simple:** Archivo digital de trabajos de una institución.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
 
 ### representación
 
@@ -1159,6 +1480,14 @@ Acción que pueden ejercer el Presidente de la República, cualquiera de las Cá
 - **En simple:** Petición que hacen parlamentarios al Tribunal Constitucional cuando creen que un proyecto de ley viola la Constitución.
 - **Módulos:** [11](../../curriculum/modulos/modulo-11.md)
 
+### requisición
+
+Acto por el que la autoridad dispone de bienes o servicios de particulares ante una necesidad extraordinaria, con derecho a indemnización.
+
+- **En simple:** Toma de bienes por la autoridad en situaciones excepcionales.
+- **No confundir con:** No confundir con la expropiación.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### requisito de existencia
 
 Condición sin la cual el acto jurídico no nace a la vida del derecho; su falta produce inexistencia o, según la doctrina chilena, nulidad absoluta.
@@ -1173,12 +1502,36 @@ Condición necesaria para que un acto producto de voluntad existente genere efec
 - **En simple:** Es lo que debe cumplir un acto para ser plenamente válido: capacidad, voluntad sin vicios, objeto y causa lícitos.
 - **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
 
+### requisitos alternativos
+
+Elementos de un supuesto de los cuales basta la concurrencia de cualquiera para que se produzca la consecuencia.
+
+- **En simple:** Basta que se cumpla una de varias condiciones.
+- **No confundir con:** Con los requisitos copulativos.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### requisitos copulativos
+
+Elementos de un supuesto que deben concurrir conjuntamente, de modo que la falta de uno impide la consecuencia.
+
+- **En simple:** Condiciones que deben cumplirse todas.
+- **No confundir con:** Con los requisitos alternativos.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
 ### res mancipi
 
 Categoría de bienes de especial importancia económica cuya transmisión plena requería actos solemnes, a diferencia de las res nec mancipi.
 
 - **En simple:** Cosas romanas más valiosas cuya transferencia exigía formalidades.
 - **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### resciliación
+
+Convención por la que las partes, de común acuerdo, ponen término a las obligaciones pendientes de un contrato, en la medida que la ley lo permita.
+
+- **En simple:** Acuerdo de las dos partes para dejar sin efecto un contrato.
+- **No confundir con:** Resolución por incumplimiento y rescisión por nulidad relativa.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
 
 ### rescisión
 
@@ -1200,6 +1553,14 @@ Regla de confidencialidad sobre depósitos y demás operaciones bancarias (el r�
 
 - **En simple:** Norma que protege los datos de las cuentas y operaciones de una persona frente a terceros.
 - **Módulos:** [41](../../curriculum/modulos/modulo-41.md), [54](../../curriculum/modulos/modulo-54.md)
+
+### reserva de información
+
+Limitación legalmente fundada a la publicidad de actuaciones o antecedentes.
+
+- **En simple:** Restricción de acceso para proteger personas o asuntos.
+- **No confundir con:** No confundir con las reservas a un tratado.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md), [10](../../curriculum/modulos/modulo-10.md), [16](../../curriculum/modulos/modulo-16.md)
 
 ### reserva de ley
 
@@ -1236,6 +1597,13 @@ Lugar en que una persona se encuentra de hecho, sin necesariamente tener ánimo 
 - **En simple:** Es el lugar donde la persona está o vive, aunque sea de paso.
 - **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
+### residencia definitiva
+
+Autorización migratoria que permite a un extranjero radicarse indefinidamente y ejercer actividades lícitas en el país.
+
+- **En simple:** Permiso para vivir en Chile de forma indefinida.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
 ### residencia habitual
 
 Punto de conexión basado en el centro de vida estable de la persona, usado en convenios sobre menores y obligaciones alimentarias; se determina según las circunstancias de cada caso.
@@ -1264,6 +1632,14 @@ Restos del cebador y la pólvora depositados por una descarga, cuya presencia no
 - **En simple:** Partículas que pueden quedar en manos o ropa al disparar.
 - **Módulos:** [37](../../curriculum/modulos/modulo-37.md), [38](../../curriculum/modulos/modulo-38.md)
 
+### resolución
+
+Acto por el que un tribunal u órgano administrativo decide un trámite o el fondo de un asunto.
+
+- **En simple:** Decisión escrita de un juez o de una autoridad.
+- **No confundir con:** No confundir con la resolución como término de un contrato.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md), [13](../../curriculum/modulos/modulo-13.md), [15](../../curriculum/modulos/modulo-15.md)
+
 ### resolución de calificación ambiental
 
 Acto administrativo terminal del proceso de evaluación que califica favorable o desfavorablemente el proyecto, estableciendo en su caso condiciones y medidas. Es impugnable mediante reclamaciones administrativas y judiciales ante tribunales ambientales.
@@ -1278,12 +1654,26 @@ Sanción que deja sin efecto un contrato bilateral por incumplimiento, con opci�
 - **En simple:** Es dejar sin efecto un contrato porque una parte no cumplió.
 - **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
+### resolución en cuenta
+
+Forma en que un tribunal colegiado resuelve a partir de la relación escrita o verbal de un funcionario, sin vista de la causa ni alegatos.
+
+- **En simple:** Decidir sin escuchar alegatos.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### resolución sancionatoria
 
 Acto administrativo que, concluido el procedimiento, establece hechos, infracción, responsable, sanción, fundamentos y recursos procedentes.
 
 - **En simple:** Decisión que declara la infracción e impone la sanción.
 - **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
+### respaldo (modelo de Toulmin)
+
+Fundamento que apoya la garantía que permite pasar de los datos a la pretensión.
+
+- **En simple:** Lo que sostiene la garantía de un argumento.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
 ### responsabilidad civil
 
@@ -1333,6 +1723,14 @@ Responsabilidad por hecho ajeno de quien tiene la dirección de la actividad por
 
 - **En simple:** Es la responsabilidad de quien contrata por los daños que causa su trabajador.
 - **Módulos:** [21](../../curriculum/modulos/modulo-21.md), [27](../../curriculum/modulos/modulo-27.md)
+
+### responsabilidad del Estado legislador
+
+Tesis sobre la obligación estatal de indemnizar perjuicios ocasionados por normas legales, cuya procedencia y fundamento son discutidos.
+
+- **En simple:** Deber del Estado de reparar daños causados por una ley.
+- **No confundir con:** Inaplicabilidad o inconstitucionalidad de la ley, que no indemnizan.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
 
 ### responsabilidad del Estado por error judicial
 
@@ -1427,6 +1825,14 @@ Principio por el cual los individuos responden directamente ante el derecho inte
 - **En simple:** Las personas, no solo los Estados, pueden ser juzgadas por crímenes internacionales.
 - **Módulos:** [70](../../curriculum/modulos/modulo-70.md)
 
+### responsabilidad política
+
+Sujeción de una autoridad a consecuencias, como la remoción o la pérdida del cargo, por su conducción o gestión pública, mediante mecanismos de control político.
+
+- **En simple:** Deber de responder ante el Parlamento o la ciudadanía por cómo se gobierna.
+- **No confundir con:** Responsabilidad penal, civil o administrativa, que exigen otras infracciones y procedimientos.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
 ### responsabilidad por el hecho ajeno
 
 Responsabilidad de una persona por los daños causados por otros que están bajo su cuidado o dependencia.
@@ -1470,6 +1876,14 @@ Responsabilidad que se hace efectiva únicamente cuando el obligado principal no
 - **No confundir con:** No es lo mismo que la solidaria: aquí primero se debe intentar cobrar al deudor principal.
 - **Módulos:** [44](../../curriculum/modulos/modulo-44.md)
 
+### responsabilidad ulterior
+
+Consecuencia jurídica posterior a la difusión de expresiones que lesionan derechos o bienes protegidos, prevista por la ley.
+
+- **En simple:** Responder por un abuso después de difundir algo, sin censura previa.
+- **No confundir con:** No confundir con la censura previa.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### responsable de datos
 
 Quien determina los fines y medios del tratamiento de datos personales y responde por su cumplimiento.
@@ -1477,12 +1891,26 @@ Quien determina los fines y medios del tratamiento de datos personales y respond
 - **En simple:** La persona o empresa que decide cómo y para qué se usan los datos.
 - **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
 
+### respuesta breve
+
+Sección de un memorándum o informe que anticipa la contestación a la consulta y sus principales razones y reservas.
+
+- **En simple:** Resumen inicial con la conclusión y lo esencial.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### respuesta del empleador
 
 Documento por el cual el empleador responde al proyecto colectivo, aceptando o proponiendo cambios.
 
 - **En simple:** Contestación formal a la propuesta de los trabajadores.
 - **Módulos:** [45](../../curriculum/modulos/modulo-45.md)
+
+### restablecer el imperio del derecho
+
+Finalidad de las medidas de tutela que ordenan cesar la vulneración y reponer al afectado en el ejercicio de su derecho.
+
+- **En simple:** Volver la situación a lo que el derecho permite.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### restitución
 
@@ -1504,6 +1932,13 @@ Procedimiento regido por el convenio de la materia que busca el retorno inmediat
 
 - **En simple:** El regreso de un niño llevado ilegalmente a otro país por uno de sus padres, al país donde vivía.
 - **Módulos:** [69](../../curriculum/modulos/modulo-69.md)
+
+### restricción ambiental a derechos
+
+Restricción específica a determinados derechos o libertades establecida por ley con finalidad de protección ambiental.
+
+- **En simple:** Limitación legal de otros derechos para proteger el ambiente.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### restricción legítima de derechos
 
@@ -1569,6 +2004,13 @@ Facultad del oferente de retirar la oferta antes de su aceptación, con límites
 - **En simple:** Es arrepentirse de una oferta antes de que sea aceptada.
 - **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
+### retractación o fe de erratas
+
+Comunicación formal de un editor o autor que deja sin efecto una publicación o enmienda errores de ella.
+
+- **En simple:** Aviso de que algo publicado se retira o se corrige.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### retracto
 
 Facultad del consumidor de dejar sin efecto ciertos contratos dentro del plazo legal, en los casos que la ley lo permite, como compras a distancia.
@@ -1583,12 +2025,27 @@ Incumplimiento de horario que genera responsabilidad del porteador en las condic
 - **En simple:** Cuando el vuelo sale muy tarde o no se realiza.
 - **Módulos:** [64](../../curriculum/modulos/modulo-64.md)
 
+### retroactividad
+
+Aplicación de una norma a hechos, actos o efectos ocurridos antes de su vigencia, sujeta a límites constitucionales y legales.
+
+- **En simple:** Cuando una ley nueva alcanza hechos anteriores.
+- **No confundir con:** Con el efecto inmediato, que rige hacia el futuro.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [05](../../curriculum/modulos/modulo-05.md), [08](../../curriculum/modulos/modulo-08.md), [11](../../curriculum/modulos/modulo-11.md)
+
 ### retroactividad favorable
 
 Excepción a la irretroactividad de la ley penal: la ley posterior que suprime el carácter delictivo del hecho, reduce la pena o mejora de otro modo la situación del imputado se aplica a hechos anteriores, incluso si ya hay condena, en los términos que fija el Código Penal.
 
 - **En simple:** Si después del hecho se dicta una ley más beneficiosa para el acusado, esa ley nueva se le aplica aunque el delito sea anterior.
 - **Módulos:** [30](../../curriculum/modulos/modulo-30.md)
+
+### retroalimentación
+
+Información específica sobre un desempeño que se entrega a su autor para orientar la mejora.
+
+- **En simple:** Información sobre qué mejorar y cómo.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md), [04](../../curriculum/modulos/modulo-04.md), [06](../../curriculum/modulos/modulo-06.md), [15](../../curriculum/modulos/modulo-15.md)
 
 ### retroalimentación al testigo
 
@@ -1618,12 +2075,26 @@ Procedimiento por el cual familiares directos pueden obtener visa por su víncul
 - **En simple:** Posibilidad de que un migrante traiga a su familia al país.
 - **Módulos:** [61](../../curriculum/modulos/modulo-61.md)
 
+### reutilización de la información
+
+Utilización por personas o entidades de datos o documentos del sector público con fines distintos de aquellos para los que se produjeron, bajo las condiciones que correspondan.
+
+- **En simple:** Uso de información pública por terceros para nuevos fines.
+- **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
+
 ### revelado de huellas
 
 Aplicación de métodos físicos, químicos u ópticos para contrastar impresiones latentes según el soporte.
 
 - **En simple:** Hacer visible una huella que no se veía.
 - **Módulos:** [37](../../curriculum/modulos/modulo-37.md)
+
+### revisión adversarial
+
+Método de control en que se intenta refutar las afirmaciones propias o ajenas para detectar errores, omisiones y objeciones.
+
+- **En simple:** Leer un texto buscando activamente en qué puede estar equivocado.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [02](../../curriculum/modulos/modulo-02.md), [04](../../curriculum/modulos/modulo-04.md)
 
 ### revisión de la resolución de calificación
 
@@ -1667,6 +2138,13 @@ Aplicación de agua a los cultivos mediante obras, ligada al régimen de aguas y
 - **En simple:** Aportar agua a los cultivos de forma artificial.
 - **Módulos:** [58](../../curriculum/modulos/modulo-58.md), [65](../../curriculum/modulos/modulo-65.md)
 
+### riesgo
+
+Posibilidad de que ocurra un evento perjudicial, valorada según su probabilidad y su impacto.
+
+- **En simple:** Algo que puede salir mal.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### riesgo absoluto
 
 Proporción de casos nuevos en una población durante un periodo, sin comparación con otro grupo.
@@ -1680,6 +2158,14 @@ Evento futuro e incierto, cuya ocurrencia no depende exclusivamente de la volunt
 
 - **En simple:** Posible evento incierto y no deseado que un seguro puede cubrir.
 - **Módulos:** [55](../../curriculum/modulos/modulo-55.md)
+
+### riesgo inherente
+
+Riesgo consustancial a una actividad o procedimiento, que subsiste pese a actuar con el cuidado debido y que por sí solo no genera responsabilidad.
+
+- **En simple:** Peligro propio de una actividad, que existe aunque se haga bien.
+- **No confundir con:** Riesgo creado por negligencia.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
 
 ### riesgo moral
 
@@ -1696,6 +2182,13 @@ Cociente entre la proporción de casos en el grupo expuesto y en el no expuesto.
 - **En simple:** Cuántas veces es más probable algo en un grupo que en otro.
 - **No confundir con:** No confundir con el riesgo absoluto.
 - **Módulos:** [93](../../curriculum/modulos/modulo-93.md)
+
+### riesgo vital
+
+Situación clínica en que la falta de atención inmediata puede causar la muerte o un daño grave.
+
+- **En simple:** Peligro inminente para la vida.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### rigor mortis
 
@@ -1782,6 +2275,13 @@ Identificación adherida al embalaje con número, descripción, lugar, hora y re
 
 - **En simple:** Etiqueta que identifica cada objeto recogido.
 - **Módulos:** [37](../../curriculum/modulos/modulo-37.md)
+
+### rúbrica
+
+Instrumento de evaluación que define criterios, niveles de desempeño y su puntaje para juzgar un trabajo.
+
+- **En simple:** Una tabla de criterios y puntajes para corregir.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [02](../../curriculum/modulos/modulo-02.md), [05](../../curriculum/modulos/modulo-05.md), [09](../../curriculum/modulos/modulo-09.md), [10](../../curriculum/modulos/modulo-10.md), [11](../../curriculum/modulos/modulo-11.md), [12](../../curriculum/modulos/modulo-12.md), [13](../../curriculum/modulos/modulo-13.md), [14](../../curriculum/modulos/modulo-14.md), [15](../../curriculum/modulos/modulo-15.md), [16](../../curriculum/modulos/modulo-16.md)
 
 ### rúbrica de evaluación
 

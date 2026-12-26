@@ -20,7 +20,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**64 términos**, con la versión simple y la técnica.
+**89 términos**, con la versión simple y la técnica.
 
 ### vacaciones
 
@@ -59,6 +59,14 @@ Cualidad de una norma de pertenecer al ordenamiento por haber sido dictada por e
 - **No confundir con:** Validez, vigencia y eficacia son cosas distintas.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [03](../../curriculum/modulos/modulo-03.md)
 
+### validez jurídica
+
+Cualidad de una norma o acto que satisface los requisitos de competencia, procedimiento y contenido para pertenecer al ordenamiento o producir efectos.
+
+- **En simple:** Que una norma o acto fue hecho por quien podía, como debía y sin contradecir normas superiores.
+- **No confundir con:** Con la eficacia, que es su cumplimiento real.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [03](../../curriculum/modulos/modulo-03.md), [04](../../curriculum/modulos/modulo-04.md), [09](../../curriculum/modulos/modulo-09.md)
+
 ### valor actual
 
 Valor presente de un flujo futuro descontado a una tasa. Se utiliza para comparar cantidades de dinero en distintos momentos.
@@ -94,6 +102,14 @@ Probabilidad, calculada bajo la hipótesis nula, de obtener un estadístico al m
 - **En simple:** Probabilidad de ver datos así o más extremos si no hubiera efecto.
 - **No confundir con:** No es la probabilidad de que la hipótesis nula sea cierta.
 - **Módulos:** [93](../../curriculum/modulos/modulo-93.md)
+
+### valor por dinero
+
+Criterio de gasto que pondera eficiencia, eficacia, economía y calidad durante la vida del bien o servicio para lograr el mejor resultado con los recursos.
+
+- **En simple:** Obtener la mejor relación entre lo que se paga y lo que se recibe, no solo el precio más bajo.
+- **No confundir con:** Menor precio.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
 
 ### valor predictivo negativo
 
@@ -165,6 +181,13 @@ Auxiliar del procedimiento concursal que fiscaliza la administración durante la
 - **En simple:** Persona que supervisa el proceso de reorganización.
 - **Módulos:** [50](../../curriculum/modulos/modulo-50.md)
 
+### verbo rector
+
+Verbo que expresa la conducta nuclear regulada por una disposición y en torno al cual se ordenan sujeto, objeto y condiciones.
+
+- **En simple:** La acción central que una norma ordena, prohíbe o permite.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
 ### veredicto
 
 Decisión del tribunal oral sobre la absolución o condena. Se comunica de forma verbal al terminar la deliberación y luego se fundamenta en la sentencia escrita.
@@ -172,12 +195,26 @@ Decisión del tribunal oral sobre la absolución o condena. Se comunica de forma
 - **En simple:** Es la decisión del tribunal sobre si el acusado es culpable o inocente.
 - **Módulos:** [34](../../curriculum/modulos/modulo-34.md)
 
+### verificación
+
+Contraste de un dato o enunciado con una fuente idónea y distinta de la herramienta o texto que lo propuso.
+
+- **En simple:** Comprobar una afirmación en una fuente independiente que pueda probarla.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md), [08](../../curriculum/modulos/modulo-08.md), [15](../../curriculum/modulos/modulo-15.md), [16](../../curriculum/modulos/modulo-16.md)
+
 ### verificación ciega
 
 Control de calidad en que el verificador desconoce el resultado previo, para evitar que influya en su juicio.
 
 - **En simple:** Un segundo experto revisa sin saber qué concluyó el primero.
 - **Módulos:** [37](../../curriculum/modulos/modulo-37.md), [93](../../curriculum/modulos/modulo-93.md)
+
+### verificación cruzada
+
+Comprobación mediante dos o más fuentes que no dependen entre sí, para reducir el riesgo de error.
+
+- **En simple:** Contrastar un dato con otra fuente independiente, idealmente oficial.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
 
 ### verificación de créditos
 
@@ -200,6 +237,36 @@ Control del profesional sobre resultados automatizados, indispensable para respo
 - **En simple:** Revisión que hace una persona de lo que produjo una IA antes de usarlo.
 - **Módulos:** [77](../../curriculum/modulos/modulo-77.md), [80](../../curriculum/modulos/modulo-80.md)
 
+### verosimilitud
+
+Cualidad de un enunciado creíble o probable en apariencia, que no acredita por sí mismo su verdad.
+
+- **En simple:** Apariencia de ser verdad, que no es lo mismo que serlo.
+- **No confundir con:** No confundir con la razón de verosimilitud estadística.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
+### versión consultada
+
+Redacción específica de una norma o documento utilizada en un trabajo, individualizada por fecha y fuente de consulta.
+
+- **En simple:** El texto concreto que se leyó, identificado por su fecha.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### versión de una norma
+
+Redacción de una disposición vigente durante un intervalo determinado, distinta de las anteriores o posteriores por sus modificaciones.
+
+- **En simple:** El texto de una norma tal como regía en cierto período.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [02](../../curriculum/modulos/modulo-02.md), [03](../../curriculum/modulos/modulo-03.md), [04](../../curriculum/modulos/modulo-04.md), [06](../../curriculum/modulos/modulo-06.md), [07](../../curriculum/modulos/modulo-07.md), [08](../../curriculum/modulos/modulo-08.md), [09](../../curriculum/modulos/modulo-09.md), [10](../../curriculum/modulos/modulo-10.md), [11](../../curriculum/modulos/modulo-11.md), [13](../../curriculum/modulos/modulo-13.md), [15](../../curriculum/modulos/modulo-15.md), [16](../../curriculum/modulos/modulo-16.md)
+
+### versiones de una norma
+
+Sucesivos estados del texto de una disposición según sus modificaciones; la aplicable se determina por la fecha de los hechos.
+
+- **En simple:** Las distintas redacciones que ha tenido: la actualizada, la última y la que regía en cierta fecha.
+- **No confundir con:** La última versión no necesariamente rige el caso.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
+
 ### vesting
 
 Mecanismo contractual de adquisición gradual de derechos sobre acciones o participaciones.
@@ -207,11 +274,46 @@ Mecanismo contractual de adquisición gradual de derechos sobre acciones o parti
 - **En simple:** Obtener poco a poco el derecho a las acciones con el tiempo.
 - **Módulos:** [49](../../curriculum/modulos/modulo-49.md)
 
+### veto
+
+Atribución de un órgano, habitualmente el Ejecutivo, para observar o rechazar un proyecto aprobado por el legislativo.
+
+- **En simple:** La facultad de oponerse a un proyecto de ley.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md), [09](../../curriculum/modulos/modulo-09.md)
+
 ### veto presidencial
 
 Facultad del Presidente de la República de formular observaciones a un proyecto aprobado por el Congreso, que puede ser aditivo, sustitutivo o supresivo, y que debe ser considerado por las Cámaras.
 
 - **En simple:** El Presidente devuelve una ley aprobada al Congreso con observaciones antes de promulgarla.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
+### vía de impugnación
+
+Recurso, reclamo o procedimiento por el que puede pedirse la revisión de un acto o decisión.
+
+- **En simple:** El camino institucional para discutir una decisión.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md), [10](../../curriculum/modulos/modulo-10.md), [11](../../curriculum/modulos/modulo-11.md), [13](../../curriculum/modulos/modulo-13.md), [15](../../curriculum/modulos/modulo-15.md)
+
+### vía o medio indirecto de censura
+
+Restricción a la libertad de expresión mediante mecanismos aparentemente neutros, como el control abusivo de insumos o frecuencias.
+
+- **En simple:** Restringir la expresión de forma disfrazada, por ejemplo controlando recursos.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
+### viabilidad
+
+Condición de un proyecto que puede ejecutarse atendidos el tiempo, las fuentes, el acceso y las capacidades.
+
+- **En simple:** Posibilidad real de responder con los medios disponibles.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
+### Vicepresidente de la República
+
+Autoridad que asume de forma transitoria las funciones presidenciales en caso de impedimento o vacancia, según el orden de subrogación y las reglas constitucionales, sin ser un cargo elegido en paralelo.
+
+- **En simple:** Persona que reemplaza temporalmente al Presidente cuando este no puede ejercer.
 - **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
 
 ### vicio del consentimiento
@@ -278,6 +380,13 @@ Disciplina que analiza a la víctima, su relación con el hecho, sus necesidades
 - **En simple:** Estudio de las víctimas de los delitos y de lo que viven.
 - **Módulos:** [39](../../curriculum/modulos/modulo-39.md)
 
+### vida privada
+
+Ámbito de la existencia personal y familiar que el titular puede sustraer del conocimiento e injerencia de terceros.
+
+- **En simple:** El espacio propio de cada persona, protegido de intromisiones.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md), [10](../../curriculum/modulos/modulo-10.md)
+
 ### vigencia
 
 Cualidad de la norma que ha sido válidamente publicada y no ha sido derogada ni ha expirado, por lo que forma parte del ordenamiento y es susceptible de aplicarse en un momento determinado.
@@ -285,6 +394,20 @@ Cualidad de la norma que ha sido válidamente publicada y no ha sido derogada ni
 - **En simple:** Tiempo durante el cual una regla existe y se puede aplicar.
 - **No confundir con:** Se confunde con validez, que mira si la norma fue bien creada, y con eficacia, que mira si realmente se cumple.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [08](../../curriculum/modulos/modulo-08.md)
+
+### vigencia diferida
+
+Situación en que el propio ordenamiento posterga el momento desde el cual una norma obliga respecto de su publicación.
+
+- **En simple:** La norma ya está publicada pero empieza a regir más adelante.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [07](../../curriculum/modulos/modulo-07.md), [08](../../curriculum/modulos/modulo-08.md), [12](../../curriculum/modulos/modulo-12.md), [14](../../curriculum/modulos/modulo-14.md), [16](../../curriculum/modulos/modulo-16.md)
+
+### vigencia inmediata, gradual y condicionada
+
+Modalidades de entrada en vigor según la norma rija desde su publicación, de modo escalonado para materias o destinatarios, o sujeta a un acontecimiento futuro.
+
+- **En simple:** Formas de empezar a regir: desde la publicación, por etapas, o cuando ocurra un hecho.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
 
 ### vínculo jurídico
 
@@ -370,6 +493,14 @@ Etapa en que el tribunal superior oye los alegatos de los abogados respecto del 
 - **En simple:** Audiencia en que una Corte escucha a los abogados antes de resolver un recurso.
 - **Módulos:** [74](../../curriculum/modulos/modulo-74.md), [76](../../curriculum/modulos/modulo-76.md)
 
+### vista fiscal
+
+Informe en que el fiscal instructor expone los hechos, las responsabilidades y la sanción o absolución que propone, sin que ello constituya la decisión final.
+
+- **En simple:** Opinión del fiscal de un sumario para que la autoridad decida.
+- **No confundir con:** Vista de la causa en un tribunal, y resolución sancionatoria.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
 ### vistos
 
 Sección de una resolución o acto que individualiza los antecedentes y normas tenidos a la vista antes de sus fundamentos y decisión.
@@ -397,6 +528,13 @@ Comunicación pública sobre un caso, respetando reserva y presunción de inocen
 
 - **En simple:** Hablar a la prensa o al público sobre un caso con cuidado.
 - **Módulos:** [95](../../curriculum/modulos/modulo-95.md)
+
+### voluntad del legislador
+
+Intención atribuida al autor de la norma, reconstruida a partir del texto y de la historia de su establecimiento.
+
+- **En simple:** Idea sobre lo que quisieron quienes hicieron la ley.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
 
 ### voluntad tácita
 
@@ -426,12 +564,35 @@ Acuerdo adoptado por los trabajadores involucrados en la negociación para aprob
 - **En simple:** Votación de los trabajadores para decidir si paran o aceptan.
 - **Módulos:** [45](../../curriculum/modulos/modulo-45.md)
 
+### voto de censura
+
+Mecanismo propio de sistemas parlamentarios por el cual la asamblea expresa su desconfianza hacia el gobierno o un ministro, con el efecto de provocar su cese.
+
+- **En simple:** Votación con la que un parlamento retira su apoyo a un gobierno o ministro y lo obliga a salir.
+- **No confundir con:** Interpelación, que solo exige respuestas; no opera así respecto del Presidente chileno.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
+### voto de censura constructivo
+
+Modalidad de moción de censura que solo prospera si la asamblea designa simultáneamente a un sucesor, para evitar vacíos de poder.
+
+- **En simple:** Censura que exige elegir en la misma votación a quien reemplazará al gobierno.
+- **No confundir con:** Censura simple, que derriba sin proponer reemplazo.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
 ### voto de prevención
 
 Parecer de un miembro de un tribunal colegiado que concurre a la decisión con fundamentos propios, adicionales o diferentes a los de la mayoría.
 
 - **En simple:** Un juez concuerda con el resultado, pero agrega o cambia razones.
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### voto dirimente
+
+Atribución de quien preside un órgano colegiado, o de quien la norma señale, para resolver un empate con su voto según el procedimiento previsto.
+
+- **En simple:** Voto que decide cuando hay empate.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
 
 ### voto disidente
 
@@ -440,6 +601,14 @@ Parecer razonado de un integrante de un tribunal colegiado que discrepa de la de
 - **En simple:** Opinión del juez que no está de acuerdo con la mayoría.
 - **No confundir con:** El voto de prevención comparte la decisión, pero por razones distintas o adicionales.
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### voto en blanco o nulo
+
+Sufragio emitido que no contiene una preferencia computable, sea por no marcarse opción alguna o por hacerlo de un modo que las reglas electorales tienen por inválido.
+
+- **En simple:** Voto que no expresa una preferencia válida por ninguna opción.
+- **No confundir con:** Abstención: no concurrir o no votar.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
 
 ### voto obligatorio
 
@@ -455,11 +624,25 @@ Régimen en que el sufragio es un derecho cuyo ejercicio queda a elección de ca
 - **En simple:** El sistema en que cada persona decide si va a votar.
 - **Módulos:** [84](../../curriculum/modulos/modulo-84.md)
 
+### voz activa
+
+Forma verbal en la que el agente ocupa la posición de sujeto, lo que permite identificar con facilidad quién debe actuar.
+
+- **En simple:** Construcción en que el sujeto de la oración es quien hace la acción.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
 ### voz pasiva encubridora
 
 Construcción que omite o relega al agente y que en textos jurídicos puede dejar indeterminado quién debe actuar o responder.
 
 - **En simple:** Frases en que no se sabe quién hizo la acción.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### voz pasiva o impersonal
+
+Construcción verbal que desplaza u omite al agente; puede ocultar quién debe cumplir un deber o quién realizó un acto.
+
+- **En simple:** Construcción en que quien actúa queda al final o desaparece.
 - **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
 ### vulnerabilidad

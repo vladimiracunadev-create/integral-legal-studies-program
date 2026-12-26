@@ -228,54 +228,108 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 📖 Términos de este módulo
 
-46 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
+100 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
 
 - **[acción de plena jurisdicción](../../docs/glosarios/letra-a.md):** Demanda que además de anular el acto administrativo busca reparar el daño que causó.
+- **[actividad empresarial del Estado](../../docs/glosarios/letra-a.md):** Cuando el Estado produce o vende bienes o servicios como lo haría una empresa.
 - **[acto administrativo](../../docs/glosarios/letra-a.md):** Decisión de un organismo público que produce efectos jurídicos concretos, como otorgar un permiso o aplicar una multa.
 - **[acto administrativo terminal](../../docs/glosarios/letra-a.md):** La decisión final de la Administración que pone fin al procedimiento.
+- **[acto constitutivo](../../docs/glosarios/letra-a.md):** Acto que crea, cambia o pone fin a una situación jurídica.
+- **[acto de alcance general](../../docs/glosarios/letra-a.md):** Decisión que se dirige a un número indeterminado de personas.
+- **[acto de alcance individual](../../docs/glosarios/letra-a.md):** Decisión de la autoridad dirigida a personas determinadas.
+- **[acto de gravamen](../../docs/glosarios/letra-a.md):** Decisión que impone una carga, quita algo o sanciona.
 - **[acto de trámite](../../docs/glosarios/letra-a.md):** Un paso intermedio dentro de un procedimiento, no la decisión final.
+- **[acto declarativo](../../docs/glosarios/letra-a.md):** Acto que reconoce una situación que ya existía.
+- **[acto expropiatorio](../../docs/glosarios/letra-a.md):** La decisión oficial que dispone expropiar un bien determinado.
+- **[acto favorable](../../docs/glosarios/letra-a.md):** Decisión que le da a una persona un derecho o beneficio.
+- **[acto terminal](../../docs/glosarios/letra-a.md):** La decisión que resuelve el fondo y cierra un procedimiento.
 - **[Administración del Estado](../../docs/glosarios/letra-a.md):** El conjunto de organismos públicos que ejecutan las políticas y prestan servicios.
+- **[alegación](../../docs/glosarios/letra-a.md):** Lo que una parte afirma y todavía habría que probar.
 - **[alta dirección pública](../../docs/glosarios/letra-a.md):** Sistema de concursos para nombrar a jefes y directivos del Estado según perfiles y evaluaciones.
+- **[arbitrariedad](../../docs/glosarios/letra-a.md):** Decidir sin razón o justificación, aunque se tenga poder para hacerlo.
+- **[auditoría adversarial](../../docs/glosarios/letra-a.md):** Revisión que busca a propósito los errores de un trabajo en vez de confirmarlo.
 - **[bienes fiscales](../../docs/glosarios/letra-b.md):** Bienes del Estado que usa la Administración y que no están a disposición de todos.
+- **[centralización](../../docs/glosarios/letra-c.md):** Concentrar las decisiones en los órganos centrales.
 - **[competencia administrativa](../../docs/glosarios/letra-c.md):** La facultad de un organismo para decidir sobre ciertos asuntos y no otros.
 - **[concesión de obra pública](../../docs/glosarios/letra-c.md):** Que un privado construye y opera una obra pública y se paga con su uso.
 - **[concesión de servicio público](../../docs/glosarios/letra-c.md):** Autorización del Estado a un particular para prestar un servicio público bajo ciertas reglas.
 - **[concesionaria de servicio público](../../docs/glosarios/letra-c.md):** Empresa que presta un servicio público por encargo del Estado.
 - **[contencioso administrativo](../../docs/glosarios/letra-c.md):** Los juicios en que se discute la legalidad de lo que hace la Administración.
+- **[contrarius actus](../../docs/glosarios/letra-c.md):** Idea de que un acto se deshace siguiendo formas semejantes a las usadas para hacerlo.
+- **[decaimiento del acto administrativo](../../docs/glosarios/letra-d.md):** Pérdida de sentido o de efecto de un acto porque cambiaron las circunstancias que lo sostenían.
 - **[decreto con fuerza de ley](../../docs/glosarios/letra-d.md):** Norma dictada por el Presidente con autorización del Congreso, que tiene el mismo rango que una ley.
 - **[decreto supremo](../../docs/glosarios/letra-d.md):** Orden escrita del Presidente o de un ministro que da una instrucción sobre un asunto de gobierno.
 - **[Derecho administrativo](../../docs/glosarios/letra-d.md):** La rama del derecho que regula cómo funciona la Administración y su relación con las personas.
 - **[derecho de petición](../../docs/glosarios/letra-d.md):** El derecho a pedir algo a las autoridades y a recibir respuesta.
 - **[descargos](../../docs/glosarios/letra-d.md):** La respuesta con que la persona acusada se defiende de los cargos.
 - **[descentralización](../../docs/glosarios/letra-d.md):** Traspasar poder y recursos desde el gobierno central a gobiernos más cercanos a la gente.
+- **[desconcentración](../../docs/glosarios/letra-d.md):** Traspasar funciones a órganos del mismo servicio en el territorio u otro nivel interno.
+- **[destinación de bienes](../../docs/glosarios/letra-d.md):** Asignar un bien del Estado al uso de un servicio público.
+- **[desviación de fin](../../docs/glosarios/letra-d.md):** Usar un poder para un propósito distinto de aquel para el que la ley lo dio.
 - **[discrecionalidad administrativa](../../docs/glosarios/letra-d.md):** Margen que la ley da a la autoridad para elegir entre varias decisiones válidas.
+- **[disparador de actualización](../../docs/glosarios/letra-d.md):** Un suceso que obliga a volver a revisar lo concluido.
+- **[eficacia jurídica](../../docs/glosarios/letra-e.md):** Que una norma o acto se cumpla o produzca efectos.
+- **[ejecutoriedad](../../docs/glosarios/letra-e.md):** Posibilidad de que la autoridad haga cumplir su acto sin pedir antes permiso a un juez.
 - **[elementos del acto administrativo](../../docs/glosarios/letra-e.md):** Las partes que debe tener una decisión de la Administración para ser válida.
 - **[empresa del Estado](../../docs/glosarios/letra-e.md):** Empresa que pertenece al Estado y funciona como un negocio.
+- **[empresa pública](../../docs/glosarios/letra-e.md):** Empresa del Estado creada por ley para desarrollar una actividad económica o un servicio.
 - **[expropiación](../../docs/glosarios/letra-e.md):** Cuando el Estado toma una propiedad privada por razones de interés público y debe pagar una indemnización.
 - **[fiscalización](../../docs/glosarios/letra-f.md):** Control que hace la autoridad para comprobar que se cumple la ley.
+- **[fuente de información](../../docs/glosarios/letra-f.md):** El lugar de donde sale un dato y que permite comprobarlo.
+- **[función administrativa](../../docs/glosarios/letra-f.md):** Tarea del Estado de atender necesidades públicas aplicando la ley.
+- **[función pública](../../docs/glosarios/letra-f.md):** Conjunto de tareas del Estado desempeñadas por las personas que trabajan para él.
 - **[funcionario público](../../docs/glosarios/letra-f.md):** Persona que trabaja para el Estado y se rige por reglas especiales.
+- **[fundamento](../../docs/glosarios/letra-f.md):** La razón que justifica algo, como un derecho o una decisión.
+- **[hallazgo](../../docs/glosarios/letra-h.md):** Un defecto identificado, ubicado y explicado.
 - **[indemnización expropiatoria](../../docs/glosarios/letra-i.md):** El pago que recibe el dueño cuando el Estado le quita un bien por razones de interés público.
+- **[inexistencia del acto](../../docs/glosarios/letra-i.md):** Teoría según la cual ciertos actos son tan defectuosos que nunca llegaron a existir.
+- **[informe en derecho y técnico](../../docs/glosarios/letra-i.md):** Documento que responde una consulta para que alguien decida.
+- **[instrucción administrativa](../../docs/glosarios/letra-i.md):** Una orden interna de un jefe sobre cómo deben actuar los funcionarios.
+- **[integración del Derecho](../../docs/glosarios/letra-i.md):** Llenar un vacío cuando no hay regla para un caso.
 - **[interesado en el procedimiento](../../docs/glosarios/letra-i.md):** La persona que tiene derechos o intereses que se ven afectados por una decisión administrativa.
 - **[invalidación de actos administrativos](../../docs/glosarios/letra-i.md):** Cuando la propia Administración deja sin efecto un acto suyo por ser ilegal.
+- **[investigación sumaria](../../docs/glosarios/letra-i.md):** Procedimiento disciplinario breve para aclarar una posible falta de un funcionario.
+- **[jefe superior de servicio](../../docs/glosarios/letra-j.md):** Máxima autoridad de un servicio público.
 - **[jerarquía administrativa](../../docs/glosarios/letra-j.md):** La relación en que los funcionarios superiores dirigen y controlan a los inferiores.
+- **[legitimación](../../docs/glosarios/letra-l.md):** Quién puede actuar en un asunto.
 - **[limitación a la propiedad](../../docs/glosarios/letra-l.md):** Una restricción legal sobre lo que el dueño puede hacer con su bien, sin quitárselo.
+- **[limitación de un derecho](../../docs/glosarios/letra-l.md):** Norma que recorta o condiciona el ejercicio de un derecho.
+- **[medida disciplinaria de destitución](../../docs/glosarios/letra-m.md):** La sanción más grave a un funcionario: sacarlo de su cargo.
+- **[motivación](../../docs/glosarios/letra-m.md):** Las razones de hecho y de derecho que justifican una decisión.
 - **[nulidad de derecho público](../../docs/glosarios/letra-n.md):** Acción para declarar que un acto del Estado es nulo por vulnerar la Constitución o la ley.
+- **[obligación de servir](../../docs/glosarios/letra-o.md):** Deber de quien presta un servicio concedido de atender a todos los que lo pidan cumpliendo las condiciones.
 - **[organismo desconcentrado](../../docs/glosarios/letra-o.md):** Una oficina del Estado que tiene más autonomía de decisión pero sigue dependiendo de su jefe.
+- **[órgano autónomo](../../docs/glosarios/letra-o.md):** Órgano del Estado que hace su trabajo sin depender del Gobierno.
+- **[pendiente de verificar](../../docs/glosarios/letra-p.md):** Un dato que no se pudo comprobar y se declara así.
 - **[planta y contrata](../../docs/glosarios/letra-p.md):** Dos formas de empleo público: la planta es permanente y la contrata es por plazo limitado.
+- **[plazo fatal](../../docs/glosarios/letra-p.md):** Plazo que, una vez vencido, hace perder la posibilidad de actuar.
+- **[potestad](../../docs/glosarios/letra-p.md):** Un poder reconocido por el Derecho para producir efectos sobre otros sin pedirles permiso.
 - **[potestad administrativa](../../docs/glosarios/letra-p.md):** El poder que la ley da a un organismo público para decidir o actuar.
+- **[potestad discrecional](../../docs/glosarios/letra-p.md):** Margen que la ley da a la autoridad para elegir entre opciones, sin permitirle actuar a su antojo.
 - **[potestad reglada](../../docs/glosarios/letra-p.md):** El poder administrativo que la ley regula de forma tan detallada que la autoridad no tiene opciones.
 - **[potestad reglamentaria](../../docs/glosarios/letra-p.md):** La facultad del Presidente de dictar normas para ejecutar las leyes, de rango inferior a ellas.
+- **[pretensión anulatoria](../../docs/glosarios/letra-p.md):** Pedir a un tribunal que deje sin efecto un acto por ser contrario a derecho.
+- **[principio de contradicción](../../docs/glosarios/letra-p.md):** Derecho a responder lo que la otra parte afirma y prueba.
 - **[principio de juridicidad](../../docs/glosarios/letra-p.md):** Los órganos del Estado solo pueden hacer lo que la ley les permite y deben actuar dentro de sus competencias.
 - **[procedimiento administrativo](../../docs/glosarios/letra-p.md):** La secuencia de pasos que sigue un organismo público para tomar una decisión.
 - **[reclamo de ilegalidad contra sanciones](../../docs/glosarios/letra-r.md):** Demanda para que un tribunal revise si una sanción de la Administración fue legal.
 - **[recurso de reposición](../../docs/glosarios/letra-r.md):** Pedir al mismo organismo que cambie su decisión.
 - **[recurso extraordinario de revisión](../../docs/glosarios/letra-r.md):** Recurso especial para pedir que se revise una decisión firme por causas muy limitadas.
 - **[recurso jerárquico](../../docs/glosarios/letra-r.md):** Pedir al jefe superior que revise la decisión de su subordinado.
+- **[resolución](../../docs/glosarios/letra-r.md):** Decisión escrita de un juez o de una autoridad.
+- **[rúbrica](../../docs/glosarios/letra-r.md):** Una tabla de criterios y puntajes para corregir.
 - **[servicio público](../../docs/glosarios/letra-s.md):** Organismo o actividad del Estado que satisface necesidades de la comunidad de manera regular.
+- **[sesgo de automatización](../../docs/glosarios/letra-s.md):** Creerle a una máquina solo porque lo dice la máquina.
 - **[silencio administrativo](../../docs/glosarios/letra-s.md):** Lo que ocurre cuando la autoridad no responde una solicitud dentro del plazo, con efectos que fija la ley.
 - **[subsecretario](../../docs/glosarios/letra-s.md):** Autoridad que sigue al ministro en un ministerio y lo subroga.
 - **[sumario administrativo](../../docs/glosarios/letra-s.md):** Investigación interna que averigua si un funcionario cometió una falta.
+- **[supervigilancia](../../docs/glosarios/letra-s.md):** Control estatal sobre cómo se ejerce un derecho o funciona una actividad.
+- **[suspensión](../../docs/glosarios/letra-s.md):** Interrupción temporal de un derecho, plazo, acto o procedimiento.
+- **[toma de posesión material](../../docs/glosarios/letra-t.md):** La entrada física de la autoridad o adquirente al bien.
+- **[trazabilidad](../../docs/glosarios/letra-t.md):** Poder reconstruir de dónde salió cada afirmación.
 - **[utilidad pública](../../docs/glosarios/letra-u.md):** El beneficio para toda la comunidad que justifica ciertas restricciones o expropiaciones.
+- **[versión de una norma](../../docs/glosarios/letra-v.md):** El texto de una norma tal como regía en cierto período.
+- **[vía de impugnación](../../docs/glosarios/letra-v.md):** El camino institucional para discutir una decisión.
 
 ## 🧪 Práctica y cierre
 

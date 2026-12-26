@@ -191,25 +191,114 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 📖 Términos de este módulo
 
-17 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
+106 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
 
+- **[acatamiento](../../docs/glosarios/letra-a.md):** Comportarse como exige la norma, sea cual sea el motivo.
+- **[alegación](../../docs/glosarios/letra-a.md):** Lo que una parte afirma y todavía habría que probar.
+- **[apelación indebida a la autoridad](../../docs/glosarios/letra-a.md):** Dar algo por probado porque lo dijo alguien prestigioso.
+- **[campo jurídico](../../docs/glosarios/letra-c.md):** El espacio social donde se disputa quién dice el Derecho.
+- **[caso difícil](../../docs/glosarios/letra-c.md):** Un caso en que las reglas no dan una respuesta clara.
+- **[colisión de principios](../../docs/glosarios/letra-c.md):** Cuando dos principios chocan en un caso concreto.
+- **[contrato social](../../docs/glosarios/letra-c.md):** Un acuerdo, real o imaginado, que justifica la autoridad.
+- **[correlación](../../docs/glosarios/letra-c.md):** Dos cosas que varían juntas, sin que una cause la otra.
+- **[deber de obedecer el Derecho](../../docs/glosarios/letra-d.md):** La obligación moral o política de cumplir la ley por serlo.
+- **[derecho de resistencia](../../docs/glosarios/letra-d.md):** Oponerse a un poder que se considera ilegítimo.
+- **[Derecho natural](../../docs/glosarios/letra-d.md):** Principios de justicia que se consideran válidos aunque ninguna autoridad los haya dictado.
+- **[Derecho positivo](../../docs/glosarios/letra-d.md):** El Derecho puesto por autoridades o prácticas sociales.
+- **[Derecho vivo](../../docs/glosarios/letra-d.md):** Las reglas que de hecho ordenan la vida de los grupos.
 - **[desobediencia civil](../../docs/glosarios/letra-d.md):** Incumplir una ley públicamente y sin violencia para protestar contra su injusticia.
+- **[desuso](../../docs/glosarios/letra-d.md):** Cuando una norma se deja de cumplir o aplicar por mucho tiempo.
+- **[dignidad humana](../../docs/glosarios/letra-d.md):** El valor de cada persona, que impide tratarla solo como un medio.
+- **[discrecionalidad](../../docs/glosarios/letra-d.md):** Margen para elegir cuando las normas no imponen una sola solución.
+- **[disparador de actualización](../../docs/glosarios/letra-d.md):** Un suceso que obliga a volver a revisar lo concluido.
+- **[dogmática jurídica](../../docs/glosarios/letra-d.md):** El estudio que ordena e interpreta las normas vigentes para resolver casos.
+- **[efecto de irradiación](../../docs/glosarios/letra-e.md):** La Constitución influye en cómo se lee todo el resto del Derecho.
+- **[eficacia jurídica](../../docs/glosarios/letra-e.md):** Que una norma o acto se cumpla o produzca efectos.
+- **[equidad](../../docs/glosarios/letra-e.md):** La justicia aplicada a las particularidades del caso concreto.
+- **[escepticismo de las reglas](../../docs/glosarios/letra-e.md):** Dudar de que la regla determine la decisión del juez.
+- **[escepticismo de los hechos](../../docs/glosarios/letra-e.md):** Dudar de que se sepa cómo ocurrieron realmente los hechos.
+- **[escepticismo ético](../../docs/glosarios/letra-e.md):** La idea de que no se puede demostrar qué es justo.
+- **[estado de naturaleza](../../docs/glosarios/letra-e.md):** Imaginar cómo se viviría sin autoridad política.
+- **[estructura escalonada del orden jurídico](../../docs/glosarios/letra-e.md):** El Derecho ordenado en niveles donde cada uno regula cómo se crea el siguiente.
+- **[falacia del hombre de paja](../../docs/glosarios/letra-f.md):** Deformar la postura ajena para refutarla fácil.
+- **[falsa dicotomía](../../docs/glosarios/letra-f.md):** Presentar dos opciones como si fueran las únicas.
 - **[filosofía del Derecho](../../docs/glosarios/letra-f.md):** Rama que reflexiona sobre qué es el Derecho, qué lo hace justo y por qué obliga.
+- **[formalismo jurídico](../../docs/glosarios/letra-f.md):** La idea de que el juez solo aplica mecánicamente la ley.
+- **[fórmula de Radbruch](../../docs/glosarios/letra-f.md):** Una ley extremadamente injusta deja de valer como Derecho.
+- **[fuente doctrinal](../../docs/glosarios/letra-f.md):** Una obra que explica el Derecho, sin obligar.
+- **[fundamento](../../docs/glosarios/letra-f.md):** La razón que justifica algo, como un derecho o una decisión.
+- **[hecho acreditado](../../docs/glosarios/letra-h.md):** Un hecho que se da por probado.
+- **[hegemonía](../../docs/glosarios/letra-h.md):** Un dominio que funciona porque los dominados aceptan sus ideas.
+- **[ideología jurídica](../../docs/glosarios/letra-i.md):** Ideas que presentan una situación particular como natural o general.
+- **[imputación (en la teoría del Derecho)](../../docs/glosarios/letra-i.md):** El lazo que la norma pone entre una condición y su consecuencia.
+- **[indeterminación del Derecho](../../docs/glosarios/letra-i.md):** Que las normas admitan varias lecturas.
+- **[integración del Derecho](../../docs/glosarios/letra-i.md):** Llenar un vacío cuando no hay regla para un caso.
 - **[iusnaturalismo](../../docs/glosarios/letra-i.md):** Idea de que existen principios de justicia anteriores a las leyes humanas, que las leyes no deberían contradecir.
 - **[iuspositivismo normativista](../../docs/glosarios/letra-i.md):** Teoría que entiende el Derecho como un sistema de normas válidas por su origen y no por su contenido moral.
+- **[juez Hércules](../../docs/glosarios/letra-j.md):** Un juez imaginario con tiempo y saber ilimitados.
+- **[juicio de idoneidad](../../docs/glosarios/letra-j.md):** Comprobar que la medida sirve para el fin buscado.
+- **[juicio de necesidad](../../docs/glosarios/letra-j.md):** Comprobar que no hay otro medio igual de eficaz y menos dañino.
 - **[justicia](../../docs/glosarios/letra-j.md):** Dar a cada uno lo que le corresponde; valor que se espera del Derecho.
+- **[justicia correctiva](../../docs/glosarios/letra-j.md):** Reparar el desequilibrio que un daño produce entre dos personas.
+- **[justicia distributiva](../../docs/glosarios/letra-j.md):** Cómo repartir bienes y cargas entre las personas.
+- **[justicia procedimental](../../docs/glosarios/letra-j.md):** Que el camino por el que se decide sea justo.
+- **[law in books y law in action](../../docs/glosarios/letra-l.md):** La diferencia entre lo que dice la ley y lo que pasa al aplicarla.
+- **[legalidad](../../docs/glosarios/letra-l.md):** Actuar conforme a la ley y solo cuando ella lo permite.
+- **[legitimidad](../../docs/glosarios/letra-l.md):** Las razones por las que se considera justificado que alguien mande y otros obedezcan.
+- **[mandato de optimización](../../docs/glosarios/letra-m.md):** Una exigencia que se puede cumplir en mayor o menor grado.
+- **[margen de configuración](../../docs/glosarios/letra-m.md):** El espacio en que varias soluciones son constitucionalmente válidas.
 - **[neoconstitucionalismo](../../docs/glosarios/letra-n.md):** Enfoque que da gran peso a la Constitución y sus principios en todas las áreas del Derecho.
 - **[norma fundamental](../../docs/glosarios/letra-n.md):** Idea de Kelsen de una norma básica que da validez a todo el sistema jurídico.
+- **[norma social](../../docs/glosarios/letra-n.md):** Una expectativa de conducta que el grupo sostiene con aprobación o reproche.
+- **[obediencia](../../docs/glosarios/letra-o.md):** Cumplir porque la norma lo manda.
+- **[objeción contramayoritaria](../../docs/glosarios/letra-o.md):** Que jueces no elegidos anulen lo que decidieron los representantes.
 - **[objeción de conciencia](../../docs/glosarios/letra-o.md):** Negarse a cumplir una norma por razones de conciencia, asumiendo las consecuencias.
+- **[paso del ser al deber ser](../../docs/glosarios/letra-p.md):** Sacar una obligación solo de una descripción de hechos.
+- **[pendiente de verificar](../../docs/glosarios/letra-p.md):** Un dato que no se pudo comprobar y se declara así.
+- **[pluralismo normativo](../../docs/glosarios/letra-p.md):** Varios órdenes de reglas conviven en un mismo lugar.
 - **[ponderación](../../docs/glosarios/letra-p.md):** Pesar dos derechos o valores que chocan para decidir cuál debe ceder más en el caso concreto.
+- **[posición original](../../docs/glosarios/letra-p.md):** Imaginar elegir las reglas sin saber qué lugar ocuparás.
+- **[positivación](../../docs/glosarios/letra-p.md):** Convertir una exigencia moral en Derecho escrito.
+- **[positivismo excluyente](../../docs/glosarios/letra-p.md):** La validez nunca depende de argumentos morales.
+- **[positivismo incluyente](../../docs/glosarios/letra-p.md):** La moral puede ser criterio de validez si el propio sistema lo dispone.
 - **[positivismo jurídico](../../docs/glosarios/letra-p.md):** Idea de que el Derecho es lo que las autoridades competentes dictan, sin importar si es justo.
+- **[potestad](../../docs/glosarios/letra-p.md):** Un poder reconocido por el Derecho para producir efectos sobre otros sin pedirles permiso.
+- **[principio de caridad](../../docs/glosarios/letra-p.md):** Interpretar al otro en su versión más razonable antes de criticarlo.
 - **[principio jurídico](../../docs/glosarios/letra-p.md):** Mandato general y flexible que orienta cómo decidir, más amplio que una regla concreta.
+- **[punto de vista externo](../../docs/glosarios/letra-p.md):** Observar la conducta como un hecho repetido, sin adherir a la regla.
+- **[punto de vista interno](../../docs/glosarios/letra-p.md):** Mirar la regla como una razón para actuar y juzgar.
 - **[realismo jurídico](../../docs/glosarios/letra-r.md):** Corriente que dice que el Derecho es lo que los jueces y los tribunales realmente hacen.
+- **[recta razón](../../docs/glosarios/letra-r.md):** La razón que delibera correctamente sobre cómo actuar.
+- **[regla de adjudicación](../../docs/glosarios/letra-r.md):** La que dice quién decide si se infringió una regla y cómo.
+- **[regla de cambio](../../docs/glosarios/letra-r.md):** La que permite crear, modificar y derogar reglas.
 - **[regla de reconocimiento](../../docs/glosarios/letra-r.md):** Regla que usan los jueces y funcionarios para identificar qué normas son parte del Derecho.
 - **[regla (norma)](../../docs/glosarios/letra-r.md):** Norma que se cumple o no se cumple, de forma todo o nada.
+- **[regla primaria](../../docs/glosarios/letra-r.md):** La que manda o prohíbe conductas.
+- **[regla secundaria](../../docs/glosarios/letra-r.md):** Reglas sobre las reglas: cómo se reconocen, cambian y aplican.
+- **[regla social](../../docs/glosarios/letra-r.md):** Una pauta que la gente usa para exigir y criticar.
+- **[relativismo cultural](../../docs/glosarios/letra-r.md):** Los valores dependen de cada cultura.
+- **[sanción](../../docs/glosarios/letra-s.md):** La consecuencia prevista para quien incumple una norma, como una multa o una nulidad.
+- **[ser y deber ser](../../docs/glosarios/letra-s.md):** El plano de los hechos frente al plano de lo que debe hacerse.
+- **[severidad de un hallazgo](../../docs/glosarios/letra-s.md):** Cuán grave es el daño que causa un error.
+- **[sistema normativo dinámico](../../docs/glosarios/letra-s.md):** La validez depende de cómo se creó la norma.
+- **[sistema normativo estático](../../docs/glosarios/letra-s.md):** La validez se deduce del contenido de otra norma.
+- **[soberano (teoría del Derecho)](../../docs/glosarios/letra-s.md):** Quien es obedecido habitualmente y no obedece a nadie más.
+- **[sobrecorrección](../../docs/glosarios/letra-s.md):** Al corregir, afirmar lo contrario sin tener mejor respaldo.
 - **[sociología del Derecho](../../docs/glosarios/letra-s.md):** Estudia cómo funciona el Derecho dentro de la sociedad.
+- **[teoría de la voluntad de los derechos](../../docs/glosarios/letra-t.md):** Un derecho da a su titular control sobre el deber ajeno.
+- **[teoría del interés de los derechos](../../docs/glosarios/letra-t.md):** Un derecho protege un interés tan importante que impone deberes a otros.
+- **[teoría predictiva del Derecho](../../docs/glosarios/letra-t.md):** Entender el Derecho como lo que probablemente decidirán los tribunales.
+- **[teoría pura del Derecho](../../docs/glosarios/letra-t.md):** Estudiar el Derecho sin mezclar moral, política ni sociología.
+- **[tesis de la separación](../../docs/glosarios/letra-t.md):** Que algo sea Derecho no asegura que sea moralmente correcto.
+- **[tesis de las fuentes sociales](../../docs/glosarios/letra-t.md):** Que algo sea Derecho depende de hechos sociales, como quién lo dictó.
 - **[textura abierta](../../docs/glosarios/letra-t.md):** Toda regla tiene zonas dudosas donde su aplicación no es obvia.
+- **[trazabilidad](../../docs/glosarios/letra-t.md):** Poder reconstruir de dónde salió cada afirmación.
+- **[universalismo](../../docs/glosarios/letra-u.md):** Los derechos valen para todas las personas en todas partes.
+- **[utilitarismo](../../docs/glosarios/letra-u.md):** Lo justo es lo que produce el mayor bienestar total.
 - **[validez de la norma](../../docs/glosarios/letra-v.md):** Que la norma fue creada por quien podía y por el procedimiento correcto.
+- **[validez jurídica](../../docs/glosarios/letra-v.md):** Que una norma o acto fue hecho por quien podía, como debía y sin contradecir normas superiores.
+- **[versión de una norma](../../docs/glosarios/letra-v.md):** El texto de una norma tal como regía en cierto período.
+- **[vía de impugnación](../../docs/glosarios/letra-v.md):** El camino institucional para discutir una decisión.
 
 ## 🧪 Práctica y cierre
 

@@ -183,38 +183,98 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 📖 Términos de este módulo
 
-30 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
+90 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
 
+- **[afirmación dependiente](../../docs/glosarios/letra-a.md):** Frase que dejaría de ser cierta si cambia la norma.
+- **[anacronismo](../../docs/glosarios/letra-a.md):** Atribuir a una época ideas o instituciones de otra.
+- **[aprobación de un proyecto de ley](../../docs/glosarios/letra-a.md):** El acuerdo de las cámaras sobre un proyecto.
 - **[Banco de sentencias](../../docs/glosarios/letra-b.md):** Base oficial de sentencias de tribunales de consulta pública.
 - **[Biblioteca del Congreso Nacional](../../docs/glosarios/letra-b.md):** Institución que mantiene la base oficial de leyes y su historia.
+- **[boletín legislativo](../../docs/glosarios/letra-b.md):** Número que identifica un proyecto en el Congreso.
+- **[buscador de jurisprudencia](../../docs/glosarios/letra-b.md):** Herramienta para hallar fallos según criterios.
+- **[caducidad de una verificación](../../docs/glosarios/letra-c.md):** Momento desde el cual ya no conviene confiar en una comprobación antigua.
+- **[cámara de origen](../../docs/glosarios/letra-c.md):** La cámara donde ingresa el proyecto.
+- **[cámara revisora](../../docs/glosarios/letra-c.md):** La segunda cámara que examina el proyecto.
+- **[cita recortada o fuera de contexto](../../docs/glosarios/letra-c.md):** Fragmento verdadero que, separado del resto, parece decir algo que el texto no dice.
 - **[citación](../../docs/glosarios/letra-c.md):** Indicar con precisión de dónde viene una norma, una sentencia o una idea.
 - **[comisión legislativa](../../docs/glosarios/letra-c.md):** Grupo de parlamentarios que estudia un proyecto antes de votarlo en la sala.
+- **[compilación privada de normas](../../docs/glosarios/letra-c.md):** Reunión de normas hecha por una editorial, institución o persona.
+- **[concordancia normativa](../../docs/glosarios/letra-c.md):** Indicación de otra disposición relacionada con la que se lee.
+- **[contraprueba de una conclusión](../../docs/glosarios/letra-c.md):** Buscar datos para derribar la propia conclusión.
+- **[control de vigencia](../../docs/glosarios/letra-c.md):** Comprobar si un texto rige, en qué versión y desde cuándo.
+- **[coordinar un texto legal](../../docs/glosarios/letra-c.md):** Ajustar referencias y nombres para que el texto no se contradiga.
+- **[correlación de artículos](../../docs/glosarios/letra-c.md):** Tabla que une la numeración antigua con la nueva.
 - **[derogación](../../docs/glosarios/letra-d.md):** Dejar sin efecto una regla ya existente, ya sea por otra ley nueva o por incompatibilidad.
 - **[derogación expresa](../../docs/glosarios/letra-d.md):** Cuando una ley nueva dice claramente que deja sin efecto a una anterior.
+- **[derogación parcial](../../docs/glosarios/letra-d.md):** Deja sin efecto solo una parte de una norma.
 - **[derogación tácita](../../docs/glosarios/letra-d.md):** Cuando una ley nueva es incompatible con una anterior y esta queda sin efecto sin decirlo.
+- **[derogación total y parcial](../../docs/glosarios/letra-d.md):** Dejar sin efecto toda una norma anterior o solo una parte.
 - **[Diario Oficial](../../docs/glosarios/letra-d.md):** Publicación oficial donde se hacen públicas las leyes y otras normas para que empiecen a regir.
+- **[disparador de actualización](../../docs/glosarios/letra-d.md):** Un suceso que obliga a volver a revisar lo concluido.
+- **[disposición permanente](../../docs/glosarios/letra-d.md):** La que regula la materia de modo estable.
 - **[disposición transitoria](../../docs/glosarios/letra-d.md):** Regla que dice cómo pasar de la ley antigua a la nueva.
 - **[efecto inmediato de la ley](../../docs/glosarios/letra-e.md):** Que una ley nueva rige desde que entra en vigencia para situaciones futuras y en curso.
 - **[elemento histórico](../../docs/glosarios/letra-e.md):** Interpretar una ley según las discusiones y circunstancias de cuando se creó.
+- **[encabezado de cláusula](../../docs/glosarios/letra-e.md):** Título que orienta sobre el tema de una cláusula, sin reemplazar su lectura.
+- **[espíritu de la ley](../../docs/glosarios/letra-e.md):** El propósito o intención general que anima una ley.
+- **[expediente](../../docs/glosarios/letra-e.md):** Conjunto ordenado de escritos y actuaciones de un asunto.
+- **[falsabilidad](../../docs/glosarios/letra-f.md):** Que se pueda señalar qué hallazgo desmentiría una afirmación.
 - **[fecha de consulta](../../docs/glosarios/letra-f.md):** Día en que se miró una norma, para saber qué versión se usó.
+- **[fecha de los hechos](../../docs/glosarios/letra-f.md):** El momento de la conducta, contrato o situación que se analiza.
+- **[ficha de verificación](../../docs/glosarios/letra-f.md):** Registro escrito de los controles hechos sobre un dato.
+- **[fuente oficial](../../docs/glosarios/letra-f.md):** La que el ordenamiento o el órgano competente publica como propia.
 - **[fuente primaria](../../docs/glosarios/letra-f.md):** Documento original, como la ley o la sentencia misma.
 - **[historia de la ley](../../docs/glosarios/letra-h.md):** Documentos de la tramitación de una ley que ayudan a entender qué quiso decir el legislador.
+- **[historia fidedigna de la ley](../../docs/glosarios/letra-h.md):** Los antecedentes comprobables de cómo se aprobó una ley.
+- **[incompatibilidad de normas](../../docs/glosarios/letra-i.md):** Que dos reglas no puedan aplicarse al mismo caso sin contradecirse.
+- **[indicación parlamentaria](../../docs/glosarios/letra-i.md):** Propuesta de agregar, cambiar o quitar parte de un proyecto.
+- **[informe de comisión](../../docs/glosarios/letra-i.md):** Relato y conclusiones del grupo de parlamentarios que estudió un proyecto.
+- **[iniciativa de ley](../../docs/glosarios/letra-i.md):** El acto que pone en marcha un proyecto de ley.
+- **[injerto en una cita](../../docs/glosarios/letra-i.md):** Palabras ajenas agregadas dentro de una cita.
+- **[integración del Derecho](../../docs/glosarios/letra-i.md):** Llenar un vacío cuando no hay regla para un caso.
+- **[inventario](../../docs/glosarios/letra-i.md):** Lista completa de lo que hay que estudiar, entregar o revisar.
 - **[jurisprudencia](../../docs/glosarios/letra-j.md):** Lo que los tribunales han resuelto antes y que sirve para entender cómo se aplica una regla.
 - **[Ley Chile](../../docs/glosarios/letra-l.md):** Sitio de la Biblioteca del Congreso con las leyes de Chile y sus versiones.
 - **[ley (fuente formal)](../../docs/glosarios/letra-l.md):** Norma general y obligatoria dictada por el órgano competente siguiendo el procedimiento que fija la Constitución.
+- **[ley interpretativa](../../docs/glosarios/letra-l.md):** Una ley que aclara qué quiso decir otra.
 - **[marco normativo](../../docs/glosarios/letra-m.md):** Conjunto de normas que regulan el tema que se estudia.
 - **[mensaje](../../docs/glosarios/letra-m.md):** Proyecto de ley presentado por el Presidente de la República.
 - **[moción parlamentaria](../../docs/glosarios/letra-m.md):** Proyecto de ley presentado por diputados o senadores.
+- **[norma general](../../docs/glosarios/letra-n.md):** Una regla pensada para muchos casos o personas.
+- **[nota de origen](../../docs/glosarios/letra-n.md):** Anotación que indica de qué norma proviene una frase o un precepto.
 - **[Oficina Judicial Virtual](../../docs/glosarios/letra-o.md):** Plataforma web del Poder Judicial para seguir causas y presentar escritos por internet.
+- **[pendiente de verificar](../../docs/glosarios/letra-p.md):** Un dato que no se pudo comprobar y se declara así.
+- **[presunción de conocimiento de la ley](../../docs/glosarios/letra-p.md):** Regla por la que la ley publicada se entiende conocida de todos.
 - **[promulgación](../../docs/glosarios/letra-p.md):** Acto del Presidente que declara que una ley existe y ordena publicarla.
 - **[proyecto de ley](../../docs/glosarios/letra-p.md):** Propuesta de ley que se discute en el Congreso antes de ser aprobada.
 - **[publicación de la ley](../../docs/glosarios/letra-p.md):** Dar a conocer la ley en el Diario Oficial para que rija.
+- **[publicación de las normas](../../docs/glosarios/letra-p.md):** La difusión oficial que permite conocer una norma y exigirla.
+- **[refundir](../../docs/glosarios/letra-r.md):** Reunir en un solo texto una norma y sus modificaciones.
+- **[régimen antiguo](../../docs/glosarios/letra-r.md):** Las reglas que una norma nueva reemplaza.
+- **[registro de vigencia](../../docs/glosarios/letra-r.md):** Tabla actualizada con el estado y fecha de cada norma usada.
+- **[reserva de información](../../docs/glosarios/letra-r.md):** Restricción de acceso para proteger personas o asuntos.
+- **[resolución](../../docs/glosarios/letra-r.md):** Decisión escrita de un juez o de una autoridad.
+- **[retroactividad](../../docs/glosarios/letra-r.md):** Cuando una ley nueva alcanza hechos anteriores.
+- **[sala de una cámara](../../docs/glosarios/letra-s.md):** La reunión de la cámara completa.
+- **[sistematizar normas](../../docs/glosarios/letra-s.md):** Ordenar las reglas por materias, títulos y párrafos.
+- **[situación jurídica en curso](../../docs/glosarios/letra-s.md):** Una relación que nació antes de un cambio legal y sigue produciendo efectos.
 - **[técnica legislativa](../../docs/glosarios/letra-t.md):** Conjunto de reglas para redactar leyes de forma clara, ordenada y coherente.
+- **[tenor literal](../../docs/glosarios/letra-t.md):** Lo que dicen las palabras de un texto.
+- **[texto original de una norma](../../docs/glosarios/letra-t.md):** El publicado cuando la norma nació o cuando se fijó ese cuerpo.
 - **[texto refundido](../../docs/glosarios/letra-t.md):** Versión que reúne en un solo texto una ley con sus modificaciones, ordenada oficialmente.
+- **[tipo de norma](../../docs/glosarios/letra-t.md):** La clase a la que pertenece una norma, como ley, decreto o reglamento.
 - **[tramitación legislativa](../../docs/glosarios/letra-t.md):** Camino que sigue un proyecto desde su ingreso hasta que es ley.
+- **[trazabilidad de cambios](../../docs/glosarios/letra-t.md):** Dejar constancia de qué decía antes un texto y por qué cambió.
+- **[ultraactividad](../../docs/glosarios/letra-u.md):** La ley ya derogada sigue rigiendo ciertos casos antiguos.
 - **[vacancia legal](../../docs/glosarios/letra-v.md):** Plazo entre la publicación de una ley y el momento en que empieza a regir.
+- **[verificación](../../docs/glosarios/letra-v.md):** Comprobar una afirmación en una fuente independiente que pueda probarla.
 - **[verificación de la norma](../../docs/glosarios/letra-v.md):** Comprobar que la ley que se cita está vigente y bien transcrita.
+- **[versión de una norma](../../docs/glosarios/letra-v.md):** El texto de una norma tal como regía en cierto período.
+- **[versiones de una norma](../../docs/glosarios/letra-v.md):** Las distintas redacciones que ha tenido: la actualizada, la última y la que regía en cierta fecha.
 - **[vigencia](../../docs/glosarios/letra-v.md):** Tiempo durante el cual una regla existe y se puede aplicar.
+- **[vigencia diferida](../../docs/glosarios/letra-v.md):** La norma ya está publicada pero empieza a regir más adelante.
+- **[vigencia inmediata, gradual y condicionada](../../docs/glosarios/letra-v.md):** Formas de empezar a regir: desde la publicación, por etapas, o cuando ocurra un hecho.
+- **[voluntad del legislador](../../docs/glosarios/letra-v.md):** Idea sobre lo que quisieron quienes hicieron la ley.
 
 ## 🧪 Práctica y cierre
 

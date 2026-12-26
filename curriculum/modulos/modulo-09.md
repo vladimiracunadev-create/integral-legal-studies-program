@@ -199,39 +199,119 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 📖 Términos de este módulo
 
-31 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
+111 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
 
 - **[acción de reclamación de nacionalidad](../../docs/glosarios/letra-a.md):** Reclamo ante la Corte Suprema de quien ha perdido o le han desconocido su nacionalidad.
+- **[acta constitucional](../../docs/glosarios/letra-a.md):** Norma de rango constitucional dictada en ciertos momentos históricos.
+- **[adquisición de la nacionalidad](../../docs/glosarios/letra-a.md):** La forma en que una persona pasa a ser chilena.
+- **[anclaje](../../docs/glosarios/letra-a.md):** Quedarse pegado a la primera cifra o respuesta vista.
+- **[apreciar como jurado](../../docs/glosarios/letra-a.md):** Valorar los hechos en conciencia, con mayor libertad que la prueba legal.
+- **[apremio ilegítimo](../../docs/glosarios/letra-a.md):** Presión o trato prohibido ejercido sobre una persona.
+- **[arbitrariedad](../../docs/glosarios/letra-a.md):** Decidir sin razón o justificación, aunque se tenga poder para hacerlo.
 - **[Asamblea constituyente](../../docs/glosarios/letra-a.md):** Un grupo de personas elegidas para redactar una Constitución nueva.
+- **[autonomía](../../docs/glosarios/letra-a.md):** La capacidad de darse reglas a sí mismo.
+- **[avecindamiento](../../docs/glosarios/letra-a.md):** Residencia en Chile cumplida según las reglas.
 - **[bases de la institucionalidad](../../docs/glosarios/letra-b.md):** Los principios fundamentales con que la Constitución describe cómo es el Estado y cómo debe actuar.
+- **[bases institucionales del proceso constituyente](../../docs/glosarios/letra-b.md):** Contenidos mínimos que la propuesta de Constitución debía respetar.
 - **[carta de nacionalización](../../docs/glosarios/letra-c.md):** Documento que reconoce como chilena a una persona extranjera que cumplió los requisitos para ello.
+- **[centralización](../../docs/glosarios/letra-c.md):** Concentrar las decisiones en los órganos centrales.
 - **[ciudadanía](../../docs/glosarios/letra-c.md):** La condición que permite votar y ser elegido para cargos públicos.
+- **[cláusula intangible](../../docs/glosarios/letra-c.md):** Disposición que la propia Constitución declara imposible de reformar.
 - **[cláusula pétrea](../../docs/glosarios/letra-c.md):** Una parte de la Constitución que no se puede cambiar.
+- **[Comisión Experta](../../docs/glosarios/letra-c.md):** Órgano del segundo proceso constituyente chileno que preparó un anteproyecto.
+- **[Comité Técnico de Admisibilidad](../../docs/glosarios/letra-c.md):** Órgano del segundo proceso constituyente que resolvía reclamos sobre normas contrarias a las bases.
+- **[Consejo Constitucional](../../docs/glosarios/letra-c.md):** Órgano electo del segundo proceso constituyente chileno que discutió y aprobó una propuesta.
+- **[Constitución en sentido formal](../../docs/glosarios/letra-c.md):** El texto aprobado y reformado mediante un procedimiento especial.
+- **[Constitución en sentido material](../../docs/glosarios/letra-c.md):** Las reglas fundamentales de un Estado, estén donde estén.
 - **[Constitución material y formal](../../docs/glosarios/letra-c.md):** La formal es el documento escrito; la material es el conjunto de reglas y prácticas que de verdad organizan el poder, estén o no en ese documento.
 - **[Constitución rígida y flexible](../../docs/glosarios/letra-c.md):** Una Constitución es rígida si cambiarla exige un trámite más difícil que el de una ley común, y flexible si se cambia igual que una ley.
+- **[convencional constituyente](../../docs/glosarios/letra-c.md):** Integrante de la convención elegida para redactar una Constitución.
+- **[delegación presidencial](../../docs/glosarios/letra-d.md):** Representación del Presidente en el territorio.
 - **[derecho a sufragio](../../docs/glosarios/letra-d.md):** El derecho a votar en las elecciones y consultas.
+- **[derechos sociales](../../docs/glosarios/letra-d.md):** Derechos como salud, educación y seguridad social.
+- **[desactualización](../../docs/glosarios/letra-d.md):** Presentar como vigente una regla modificada o ya cumplida.
 - **[descentralización](../../docs/glosarios/letra-d.md):** Traspasar poder y recursos desde el gobierno central a gobiernos más cercanos a la gente.
+- **[desconcentración](../../docs/glosarios/letra-d.md):** Traspasar funciones a órganos del mismo servicio en el territorio u otro nivel interno.
+- **[dignidad humana](../../docs/glosarios/letra-d.md):** El valor de cada persona, que impide tratarla solo como un medio.
+- **[disparador de revisión](../../docs/glosarios/letra-d.md):** Hecho que obliga a volver a verificar.
+- **[eficacia directa de la Constitución](../../docs/glosarios/letra-e.md):** Poder invocarla sin esperar una ley que la desarrolle.
 - **[Estado de Derecho](../../docs/glosarios/letra-e.md):** Un Estado donde todos, también las autoridades, deben respetar la ley y sus actos pueden ser controlados.
 - **[Estado federal](../../docs/glosarios/letra-e.md):** País formado por varias unidades con gobierno y leyes propias que comparten un gobierno nacional.
+- **[Estado liberal clásico](../../docs/glosarios/letra-e.md):** Modelo de Estado con funciones limitadas.
+- **[Estado social](../../docs/glosarios/letra-e.md):** Modelo en que el Estado asume responsabilidades para asegurar derechos sociales.
 - **[Estado unitario](../../docs/glosarios/letra-e.md):** País con un solo gobierno central que manda en todo el territorio, aunque delegue tareas a regiones y comunas.
+- **[expediente](../../docs/glosarios/letra-e.md):** Conjunto ordenado de escritos y actuaciones de un asunto.
+- **[Fondo Común Municipal](../../docs/glosarios/letra-f.md):** Mecanismo que redistribuye recursos entre las comunas.
+- **[forma del acto jurídico](../../docs/glosarios/letra-f.md):** Los requisitos externos para que un acto valga.
 - **[fuerza normativa de la Constitución](../../docs/glosarios/letra-f.md):** Que la Constitución no es solo una declaración de principios: obliga de verdad a las autoridades y a las personas.
 - **[garantías constitucionales](../../docs/glosarios/letra-g.md):** Los mecanismos y protecciones que aseguran que los derechos de la Constitución se respeten.
+- **[grupos intermedios](../../docs/glosarios/letra-g.md):** Organizaciones que están entre la persona y el Estado.
+- **[hecho relevante](../../docs/glosarios/letra-h.md):** El hecho que, si cambiara, podría cambiar la solución del caso.
+- **[insistencia del Congreso](../../docs/glosarios/letra-i.md):** Nueva aprobación de las Cámaras frente a una objeción, con mayoría reforzada.
+- **[instrumentalización de la persona](../../docs/glosarios/letra-i.md):** Usar a alguien solo como medio para un fin.
+- **[integración del Derecho](../../docs/glosarios/letra-i.md):** Llenar un vacío cuando no hay regla para un caso.
+- **[interpretación auténtica](../../docs/glosarios/letra-i.md):** La que hace el propio legislador, con fuerza para todos.
+- **[interpretación conforme a la Constitución](../../docs/glosarios/letra-i.md):** Entre dos lecturas de una norma, preferir la que respeta la Constitución.
 - **[interpretación constitucional](../../docs/glosarios/letra-i.md):** Los métodos para entender qué significa una norma de la Constitución, que suele ser más abierta que una ley.
+- **[interpretación jurídica](../../docs/glosarios/letra-i.md):** Atribuir sentido a una norma para aplicarla, mirando palabras, historia, contexto y finalidad.
+- **[investidura regular](../../docs/glosarios/letra-i.md):** Haber llegado al cargo conforme a las reglas.
 - **[jerarquía de las normas](../../docs/glosarios/letra-j.md):** El orden de importancia de las normas: si dos chocan, gana la de rango superior.
+- **[legalidad](../../docs/glosarios/letra-l.md):** Actuar conforme a la ley y solo cuando ella lo permite.
+- **[legitimación](../../docs/glosarios/letra-l.md):** Quién puede actuar en un asunto.
+- **[legitimidad](../../docs/glosarios/letra-l.md):** Las razones por las que se considera justificado que alguien mande y otros obedezcan.
+- **[límite formal a la reforma](../../docs/glosarios/letra-l.md):** Exigencia sobre cómo debe hacerse una reforma constitucional.
+- **[límite material a la reforma](../../docs/glosarios/letra-l.md):** Exigencia sobre qué puede o no contener una reforma constitucional.
+- **[mapa de dependencias](../../docs/glosarios/letra-m.md):** Esquema que muestra qué conclusiones se apoyan en qué normas.
+- **[motivación](../../docs/glosarios/letra-m.md):** Las razones de hecho y de derecho que justifican una decisión.
+- **[nación](../../docs/glosarios/letra-n.md):** El conjunto de personas en que reside la soberanía según la Constitución.
 - **[nacionalidad](../../docs/glosarios/letra-n.md):** El vínculo jurídico de una persona con un país, que le da derechos y deberes especiales.
 - **[nacionalidad por ius soli y ius sanguinis](../../docs/glosarios/letra-n.md):** Dos formas de ser chileno: por nacer en el territorio o por ser hijo de chilenos.
+- **[nivel de logro](../../docs/glosarios/letra-n.md):** El grado de dominio que se demostró.
+- **[norma aplicable](../../docs/glosarios/letra-n.md):** La disposición que responde la pregunta del caso.
+- **[parlamentarios en ejercicio](../../docs/glosarios/letra-p.md):** Quienes ocupan efectivamente el cargo, base para calcular ciertas mayorías.
+- **[parte dogmática de la Constitución](../../docs/glosarios/letra-p.md):** Los principios, derechos y deberes que consagra.
+- **[parte orgánica de la Constitución](../../docs/glosarios/letra-p.md):** Las reglas sobre los órganos del Estado y sus atribuciones.
+- **[pena aflictiva](../../docs/glosarios/letra-p.md):** Categoría de penas graves que afecta la ciudadanía.
+- **[pendiente de verificar](../../docs/glosarios/letra-p.md):** Un dato que no se pudo comprobar y se declara así.
 - **[pérdida de la ciudadanía](../../docs/glosarios/letra-p.md):** Que una persona deja de poder votar y ser elegida por una causa que fija la Constitución.
+- **[pérdida de la nacionalidad](../../docs/glosarios/letra-p.md):** Extinción del vínculo de nacionalidad por causales determinadas.
 - **[plebiscito constitucional](../../docs/glosarios/letra-p.md):** Votación en que la ciudadanía aprueba o rechaza un texto de Constitución o una reforma importante.
+- **[plebiscito de salida](../../docs/glosarios/letra-p.md):** Votación final para aprobar o rechazar una propuesta de Constitución.
 - **[poder constituyente derivado](../../docs/glosarios/letra-p.md):** La facultad de cambiar la Constitución siguiendo las reglas que ella misma establece, como las votaciones y mayorías exigidas.
 - **[poder constituyente originario](../../docs/glosarios/letra-p.md):** La fuerza que crea una Constitución nueva desde cero, sin depender de reglas anteriores. Se entiende que nace del pueblo.
+- **[presidencialismo](../../docs/glosarios/letra-p.md):** El presidente gobierna con independencia del Congreso.
 - **[principio de juridicidad](../../docs/glosarios/letra-p.md):** Los órganos del Estado solo pueden hacer lo que la ley les permite y deben actuar dentro de sus competencias.
 - **[principio de subsidiariedad](../../docs/glosarios/letra-p.md):** Idea de que el Estado debe intervenir sobre todo cuando las personas o grupos no pueden hacerlo por sí mismos.
+- **[principio de unidad de la Constitución](../../docs/glosarios/letra-p.md):** La Constitución se lee como un todo coherente.
+- **[privación o desconocimiento de la nacionalidad](../../docs/glosarios/letra-p.md):** Acto de autoridad que quita o niega la nacionalidad chilena.
+- **[problema jurídico](../../docs/glosarios/letra-p.md):** Lo que hay que decidir, dicho en una pregunta.
+- **[prueba de inversión](../../docs/glosarios/letra-p.md):** Cambiar un dato del caso para ver si el razonamiento se sostiene.
+- **[pueblo](../../docs/glosarios/letra-p.md):** Quienes ejercen la soberanía mediante plebiscitos y elecciones.
 - **[quórum calificado](../../docs/glosarios/letra-q.md):** Mayoría especial que exige más votos que la simple para aprobar ciertas leyes.
+- **[reforma](../../docs/glosarios/letra-r.md):** Cambio formal de un texto siguiendo el procedimiento previsto.
 - **[reforma constitucional](../../docs/glosarios/letra-r.md):** Cambio formal al texto de la Constitución, aprobado con mayorías especiales.
+- **[régimen militar en Chile](../../docs/glosarios/letra-r.md):** El gobierno ejercido por las Fuerzas Armadas tras el golpe de Estado.
+- **[régimen parlamentario](../../docs/glosarios/letra-r.md):** El gobierno depende del respaldo del Parlamento.
 - **[régimen presidencial](../../docs/glosarios/letra-r.md):** Sistema donde el Presidente es a la vez jefe de Estado y de gobierno y no depende de la confianza del Congreso para seguir en el cargo.
+- **[reglamento constitucional](../../docs/glosarios/letra-r.md):** Un texto provisorio que organiza el poder, propio de los comienzos republicanos.
 - **[república democrática](../../docs/glosarios/letra-r.md):** Forma de gobierno donde las autoridades son elegidas y el poder se ejerce en nombre del pueblo.
+- **[residencia definitiva](../../docs/glosarios/letra-r.md):** Permiso para vivir en Chile de forma indefinida.
+- **[rúbrica](../../docs/glosarios/letra-r.md):** Una tabla de criterios y puntajes para corregir.
+- **[sesgo de autoridad](../../docs/glosarios/letra-s.md):** Creer algo por el cargo, el tono o la firma de quien lo dice.
 - **[soberanía](../../docs/glosarios/letra-s.md):** El poder supremo de una comunidad para decidir su destino, que se ejerce por votación y por las autoridades.
+- **[subsidiariedad negativa y positiva](../../docs/glosarios/letra-s.md):** Abstenerse cuando otros pueden hacerlo bien, y ayudar cuando no alcanzan.
 - **[supremacía constitucional](../../docs/glosarios/letra-s.md):** Principio según el cual la Constitución está por encima de todas las demás normas, y ninguna ley u orden puede contradecirla.
+- **[suspensión de efectos del acto](../../docs/glosarios/letra-s.md):** Que interponer una acción detenga el acto reclamado.
+- **[trampa de mezcla](../../docs/glosarios/letra-t.md):** Unir dos reglas verdaderas de modo que la conclusión resulte falsa.
+- **[trato digno](../../docs/glosarios/letra-t.md):** Relacionarse con las personas respetando su dignidad.
+- **[trazabilidad](../../docs/glosarios/letra-t.md):** Poder reconstruir de dónde salió cada afirmación.
+- **[tribunal pleno](../../docs/glosarios/letra-t.md):** Todos los ministros habilitados de una Corte reunidos.
+- **[validez jurídica](../../docs/glosarios/letra-v.md):** Que una norma o acto fue hecho por quien podía, como debía y sin contradecir normas superiores.
+- **[verificación cruzada](../../docs/glosarios/letra-v.md):** Contrastar un dato con otra fuente independiente, idealmente oficial.
+- **[verosimilitud](../../docs/glosarios/letra-v.md):** Apariencia de ser verdad, que no es lo mismo que serlo.
+- **[versión de una norma](../../docs/glosarios/letra-v.md):** El texto de una norma tal como regía en cierto período.
+- **[veto](../../docs/glosarios/letra-v.md):** La facultad de oponerse a un proyecto de ley.
+- **[vida privada](../../docs/glosarios/letra-v.md):** El espacio propio de cada persona, protegido de intromisiones.
 
 ## 🧪 Práctica y cierre
 

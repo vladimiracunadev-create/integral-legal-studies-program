@@ -20,7 +20,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**50 términos**, con la versión simple y la técnica.
+**67 términos**, con la versión simple y la técnica.
 
 ### jefe de Estado y jefe de gobierno
 
@@ -36,12 +36,26 @@ Autoridad designada en estados de excepción para conducir fuerzas en el territo
 - **En simple:** Autoridad militar a cargo de un territorio en un estado de excepción.
 - **Módulos:** [89](../../curriculum/modulos/modulo-89.md)
 
+### jefe superior de servicio
+
+Funcionario que ejerce la dirección superior de un servicio, con las facultades de organización y administración que la ley le asigna, y responde de su gestión.
+
+- **En simple:** Máxima autoridad de un servicio público.
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
+
 ### jerarquía administrativa
 
 Estructura de subordinación en que el superior imparte instrucciones, controla y puede revisar los actos del inferior, con deber de obediencia dentro de los límites legales.
 
 - **En simple:** La relación en que los funcionarios superiores dirigen y controlan a los inferiores.
 - **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
+
+### jerarquía de información
+
+Disposición del contenido de modo que las conclusiones, deberes y plazos relevantes precedan a los detalles de apoyo.
+
+- **En simple:** Ordenar el contenido según lo que el lector necesita primero.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
 ### jerarquía de las normas
 
@@ -99,6 +113,20 @@ Juez que en el proceso penal chileno controla la legalidad de la investigación,
 - **En simple:** Es el juez que cuida que se respeten los derechos de las personas durante la investigación de un delito.
 - **Módulos:** [33](../../curriculum/modulos/modulo-33.md), [43](../../curriculum/modulos/modulo-43.md)
 
+### juez Hércules
+
+Modelo ideal con que Dworkin ilustra cómo debería buscarse la mejor respuesta coherente con los principios del Derecho.
+
+- **En simple:** Un juez imaginario con tiempo y saber ilimitados.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
+### juez imparcial
+
+Garantía de que quien juzga carezca de interés, vínculo o predisposición que comprometa su neutralidad.
+
+- **En simple:** Juez sin interés ni prejuicio en el caso.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### juez natural
 
 Garantía de que el órgano que juzga debe estar previamente establecido por la ley y su competencia determinada antes del hecho, lo que prohíbe comisiones especiales o tribunales ad hoc.
@@ -134,12 +162,42 @@ Procedimiento especial en que el Fisco es demandado o demandante, sujeto a regla
 - **En simple:** Juicio en que el Fisco es parte.
 - **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
+### juicio de idoneidad
+
+Subprincipio de la proporcionalidad que exige que la medida sea apta para contribuir a un fin legítimo.
+
+- **En simple:** Comprobar que la medida sirve para el fin buscado.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
+### juicio de necesidad
+
+Subprincipio de la proporcionalidad que exige elegir la medida menos lesiva entre las igualmente idóneas.
+
+- **En simple:** Comprobar que no hay otro medio igual de eficaz y menos dañino.
+- **No confundir con:** Con el estado de necesidad.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
 ### juicio de oposición minero
 
 Contienda en que un tercero se opone a la constitución de una concesión por afectar derechos anteriores o por defectos del procedimiento.
 
 - **En simple:** Pleito para impugnar una solicitud minera que afecta derechos propios.
 - **Módulos:** [58](../../curriculum/modulos/modulo-58.md)
+
+### juicio de residencia
+
+Procedimiento indiano y castellano para examinar la conducta de una autoridad al término de sus funciones y recibir reclamos.
+
+- **En simple:** La revisión de la gestión de un funcionario al dejar el cargo.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### juicio de valor
+
+Afirmación que atribuye valor o disvalor y cuya justificación exige explicitar criterios.
+
+- **En simple:** Calificar algo como bueno, justo o grave.
+- **No confundir con:** Con el juicio de hecho.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
 ### juicio ejecutivo
 
@@ -161,6 +219,14 @@ Valoración pública de un asunto pendiente, construida por medios o redes, que 
 
 - **En simple:** Cuando los medios o las redes «condenan» a alguien antes que el tribunal.
 - **Módulos:** [81](../../curriculum/modulos/modulo-81.md)
+
+### juicio político
+
+Procedimiento en que una cámara formula la acusación y otra la resuelve, por causales definidas, con la destitución como consecuencia principal.
+
+- **En simple:** Proceso en que el parlamento acusa y juzga a una alta autoridad para sacarla del cargo.
+- **No confundir con:** Juicio penal: no impone por sí una pena.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
 
 ### junta de accionistas
 
@@ -233,6 +299,14 @@ Aplicación de métodos cuantitativos y estadísticos al estudio de decisiones j
 - **En simple:** Estudio con números y datos de cómo deciden los tribunales.
 - **Módulos:** [92](../../curriculum/modulos/modulo-92.md), [93](../../curriculum/modulos/modulo-93.md)
 
+### jurisconsulto
+
+Persona versada en Derecho que emite dictámenes y elabora doctrina, figura central del derecho romano clásico.
+
+- **En simple:** Un experto en Derecho que aconseja, opina y escribe.
+- **No confundir con:** Con el juez.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
 ### jurisconsultos romanos
 
 Juristas cuya actividad de respuesta a consultas, asistencia y escritura doctrinal dio forma técnica al Derecho romano.
@@ -267,6 +341,14 @@ Conjunto de decisiones de los tribunales que interpretan y aplican el Derecho. E
 
 - **En simple:** Lo que los tribunales han resuelto antes y que sirve para entender cómo se aplica una regla.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [07](../../curriculum/modulos/modulo-07.md), [08](../../curriculum/modulos/modulo-08.md)
+
+### jurisprudencia administrativa
+
+Conjunto de interpretaciones contenidas en los dictámenes de los órganos administrativos competentes, obligatorias para sus destinatarios en los casos que la ley señala.
+
+- **En simple:** Criterios que fijan los dictámenes de la Contraloría y otros órganos.
+- **No confundir con:** Jurisprudencia judicial.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
 
 ### jurisprudencia (civil law)
 
@@ -303,12 +385,34 @@ Enfoque que reclama distribución equitativa de cargas y beneficios ambientales,
 - **En simple:** Idea de que los beneficios y los daños ambientales deben repartirse de manera justa entre las personas.
 - **Módulos:** [57](../../curriculum/modulos/modulo-57.md)
 
+### justicia correctiva
+
+Especie de justicia que restablece la situación entre las partes afectada por un ilícito o un intercambio desigual.
+
+- **En simple:** Reparar el desequilibrio que un daño produce entre dos personas.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
+### justicia distributiva
+
+Especie de justicia que regula la asignación de beneficios y cargas según un criterio de merecimiento, necesidad o igualdad.
+
+- **En simple:** Cómo repartir bienes y cargas entre las personas.
+- **No confundir con:** Con la justicia correctiva.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
 ### justicia militar
 
 Jurisdicción especial que conoce de delitos de naturaleza militar y de infracciones de la disciplina militar. Su competencia respecto de civiles y menores de edad fue limitada por ley (PENDIENTE DE VERIFICAR la norma vigente) y responde además a estándares constitucionales e interamericanos.
 
 - **En simple:** El sistema de tribunales y reglas especial para delitos propios de las Fuerzas Armadas.
 - **Módulos:** [89](../../curriculum/modulos/modulo-89.md)
+
+### justicia procedimental
+
+Valoración de la corrección de una decisión según las garantías, imparcialidad y reglas del procedimiento que la produce.
+
+- **En simple:** Que el camino por el que se decide sea justo.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
 ### justicia transicional
 
@@ -323,6 +427,29 @@ Mecanismos locales e informales para resolver conflictos vecinales o comunitario
 
 - **En simple:** Solución de conflictos de la comunidad por medios cercanos.
 - **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
+### justificación de una decisión
+
+Exposición de razones normativas y fácticas que sustentan la corrección de una decisión.
+
+- **En simple:** Las razones que hacen aceptable lo decidido.
+- **No confundir con:** Con la explicación causal de por qué se decidió.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### justificación externa
+
+Exigencia de dar razones para aceptar las premisas normativas y fácticas de una decisión.
+
+- **En simple:** Que cada premisa esté fundada.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### justificación interna
+
+Exigencia de que la decisión derive lógicamente de las premisas normativas y fácticas declaradas.
+
+- **En simple:** Que la conclusión se siga de las premisas usadas.
+- **No confundir con:** Con la justificación externa.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
 ### justificación interna y externa
 

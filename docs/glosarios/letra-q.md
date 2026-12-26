@@ -20,7 +20,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**9 términos**, con la versión simple y la técnica.
+**11 términos**, con la versión simple y la técnica.
 
 ### querella
 
@@ -71,6 +71,14 @@ Estado de insolvencia sometido a procedimiento concursal para liquidar bienes y 
 - **En simple:** Situación de una empresa que no puede pagar sus deudas y entra a un procedimiento concursal.
 - **Módulos:** [41](../../curriculum/modulos/modulo-41.md)
 
+### quina
+
+Nómina de cinco candidatos que un órgano propone a otro para que designe a uno de ellos.
+
+- **En simple:** Lista de cinco nombres de la que se elige a una persona para un cargo.
+- **No confundir con:** Terna, que contiene tres nombres.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
 ### quórum
 
 Número mínimo de miembros presentes o votos requeridos para que una reunión o acuerdo sea válido.
@@ -84,6 +92,14 @@ Mayoría reforzada de parlamentarios en ejercicio exigida por la Constitución p
 
 - **En simple:** Mayoría especial que exige más votos que la simple para aprobar ciertas leyes.
 - **Módulos:** [09](../../curriculum/modulos/modulo-09.md), [12](../../curriculum/modulos/modulo-12.md)
+
+### quórum para sesionar
+
+Asistencia mínima que la norma exige para que un órgano colegiado pueda constituirse válidamente en sesión y adoptar acuerdos.
+
+- **En simple:** Número mínimo de miembros presentes para que una reunión pueda abrirse y acordar.
+- **No confundir con:** Quórum de aprobación: son los votos favorables necesarios para acordar.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
 
 <!-- pie:inicio -->
 ---

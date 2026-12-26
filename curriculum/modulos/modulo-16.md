@@ -186,35 +186,85 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 📖 Términos de este módulo
 
-27 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
+77 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
 
+- **[acceso a la justicia y a las prestaciones](../../docs/glosarios/letra-a.md):** Poder llegar y ser efectivamente atendido.
+- **[afectación de un derecho](../../docs/glosarios/letra-a.md):** Privar, perturbar o amenazar su ejercicio.
+- **[Agencia de Protección de Datos Personales](../../docs/glosarios/letra-a.md):** Órgano chileno creado para supervigilar el uso de datos personales.
 - **[amparo del derecho de acceso a la información](../../docs/glosarios/letra-a.md):** Reclamo ante el Consejo para la Transparencia cuando te niegan información.
+- **[autonomía](../../docs/glosarios/letra-a.md):** La capacidad de darse reglas a sí mismo.
+- **[bloqueo de datos](../../docs/glosarios/letra-b.md):** Dejar de usar un dato por un tiempo, sin borrarlo.
 - **[brecha de seguridad de datos](../../docs/glosarios/letra-b.md):** Cuando se filtran, pierden o roban datos personales.
+- **[calidad de una fuente](../../docs/glosarios/letra-c.md):** Qué tan confiable es una fuente para cierto uso.
+- **[cancelación de datos](../../docs/glosarios/letra-c.md):** Borrar datos personales cuando corresponde.
 - **[causales de reserva](../../docs/glosarios/letra-c.md):** Razones legales por las que el Estado puede negarse a entregar cierta información.
+- **[consejo de la sociedad civil](../../docs/glosarios/letra-c.md):** Instancia en que organizaciones ciudadanas opinan ante un órgano público.
 - **[Consejo para la Transparencia](../../docs/glosarios/letra-c.md):** El organismo que vela por el acceso a la información pública y resuelve reclamos.
 - **[consentimiento del titular](../../docs/glosarios/letra-c.md):** El permiso libre e informado de la persona para usar sus datos.
+- **[costo directo de reproducción](../../docs/glosarios/letra-c.md):** Lo que cuesta copiar o entregar la información, y nada más.
+- **[dato sensible](../../docs/glosarios/letra-d.md):** Información personal delicada, como la salud o las creencias, con protección reforzada.
 - **[datos abiertos](../../docs/glosarios/letra-d.md):** Información pública publicada para que cualquiera pueda reutilizarla.
 - **[datos personales](../../docs/glosarios/letra-d.md):** Información que identifica o permite identificar a una persona, como nombre, RUT o dirección.
 - **[datos sensibles](../../docs/glosarios/letra-d.md):** Información muy íntima, como salud o creencias, que exige protección reforzada.
 - **[declaración de intereses y patrimonio](../../docs/glosarios/letra-d.md):** Documento donde una autoridad informa sus bienes y relaciones para prevenir conflictos.
 - **[derecho de acceso a la información pública](../../docs/glosarios/letra-d.md):** El derecho de pedir información a los organismos del Estado.
+- **[derecho de oposición al tratamiento](../../docs/glosarios/letra-d.md):** Derecho a negarse a que se usen los datos propios en ciertos casos.
 - **[derechos ARCO](../../docs/glosarios/letra-d.md):** Los derechos de acceder a tus datos, corregirlos, cancelarlos y oponerte a su uso.
+- **[disparador de actualización](../../docs/glosarios/letra-d.md):** Un suceso que obliga a volver a revisar lo concluido.
+- **[domicilio digital único](../../docs/glosarios/letra-d.md):** Dirección electrónica oficial donde el Estado envía las notificaciones a una persona.
+- **[excepción a una regla](../../docs/glosarios/letra-e.md):** Un caso en que la regla general no se aplica o cambia su efecto.
+- **[expediente electrónico](../../docs/glosarios/letra-e.md):** Registro digital completo y ordenado de un procedimiento.
+- **[formato abierto](../../docs/glosarios/letra-f.md):** Formato de archivo que puede leer una máquina sin depender de un programa de pago o cerrado.
+- **[fuente de licitud](../../docs/glosarios/letra-f.md):** La razón legal que permite usar datos personales.
+- **[fundamento](../../docs/glosarios/letra-f.md):** La razón que justifica algo, como un derecho o una decisión.
+- **[gestión de interés particular](../../docs/glosarios/letra-g.md):** Hablar con una autoridad para favorecer un interés privado, aunque no se cobre por ello.
 - **[gobierno abierto](../../docs/glosarios/letra-g.md):** Forma de gobernar con información pública, participación ciudadana y rendición de cuentas.
 - **[habeas data](../../docs/glosarios/letra-h.md):** El derecho a conocer, corregir y borrar tus datos personales.
+- **[identidad digital](../../docs/glosarios/letra-i.md):** Forma de acreditar quién es uno al hacer trámites en línea.
+- **[instrucción general](../../docs/glosarios/letra-i.md):** Regla que dicta un órgano para aplicar de manera uniforme la ley que supervisa.
+- **[interés legítimo](../../docs/glosarios/letra-i.md):** Razón válida de quien usa los datos que, en ciertos casos, permite hacerlo sin pedir consentimiento.
+- **[interoperabilidad](../../docs/glosarios/letra-i.md):** Capacidad de distintos sistemas para intercambiar información y usarla.
 - **[libertad de información](../../docs/glosarios/letra-l.md):** El derecho a buscar, recibir y difundir información y noticias.
+- **[licencia de uso de datos](../../docs/glosarios/letra-l.md):** Condiciones que dicen qué se puede hacer con un conjunto de datos.
+- **[lobbista](../../docs/glosarios/letra-l.md):** Persona que cobra por influir en decisiones de autoridades a favor de un interés.
 - **[lobby](../../docs/glosarios/letra-l.md):** La actividad de influir en decisiones públicas, que debe registrarse.
 - **[oposición de terceros](../../docs/glosarios/letra-o.md):** Cuando una persona que aparece en la información pedida se opone a que se entregue.
+- **[órgano obligado](../../docs/glosarios/letra-o.md):** Institución que debe cumplir las reglas de transparencia u otro deber legal.
 - **[participación ciudadana](../../docs/glosarios/letra-p.md):** La posibilidad de que las personas opinen e incidan en decisiones públicas.
+- **[pendiente de verificar](../../docs/glosarios/letra-p.md):** Un dato que no se pudo comprobar y se declara así.
+- **[plantilla](../../docs/glosarios/letra-p.md):** Documento modelo que se reutiliza y puede quedar desactualizado.
+- **[plazo de reserva](../../docs/glosarios/letra-p.md):** Tiempo durante el cual una información se mantiene reservada o secreta.
+- **[portabilidad de datos](../../docs/glosarios/letra-p.md):** Derecho a recibir los datos propios o hacer que se trasladen a otro proveedor.
+- **[principio de divisibilidad](../../docs/glosarios/letra-p.md):** Si un documento tiene partes públicas y reservadas, se entregan las públicas y se tachan las otras.
+- **[principio de máxima divulgación](../../docs/glosarios/letra-p.md):** Entregar la información en los términos más amplios, excluyendo solo lo exceptuado.
 - **[principio de publicidad](../../docs/glosarios/letra-p.md):** Que los actos del Estado deben ser públicos y se pueden conocer.
+- **[privilegio deliberativo](../../docs/glosarios/letra-p.md):** Posibilidad de reservar antecedentes mientras la autoridad todavía no decide.
+- **[prórroga](../../docs/glosarios/letra-p.md):** Extensión de un plazo o de la vigencia de una medida.
+- **[registro público](../../docs/glosarios/letra-r.md):** Constancia oficial abierta a consulta, como la de personas detenidas.
+- **[rendición de cuentas](../../docs/glosarios/letra-r.md):** Informar y probar cómo se usaron los recursos recibidos.
+- **[reserva de información](../../docs/glosarios/letra-r.md):** Restricción de acceso para proteger personas o asuntos.
 - **[responsable de datos](../../docs/glosarios/letra-r.md):** La persona o empresa que decide cómo y para qué se usan los datos.
+- **[reutilización de la información](../../docs/glosarios/letra-r.md):** Uso de información pública por terceros para nuevos fines.
+- **[rúbrica](../../docs/glosarios/letra-r.md):** Una tabla de criterios y puntajes para corregir.
 - **[secreto o reserva legal](../../docs/glosarios/letra-s.md):** Información que solo se puede mantener reservada si una ley lo establece.
+- **[sesgo de automatización](../../docs/glosarios/letra-s.md):** Creerle a una máquina solo porque lo dice la máquina.
 - **[solicitud de acceso a la información](../../docs/glosarios/letra-s.md):** El pedido formal que presentas para obtener información de un organismo público.
+- **[subsanar](../../docs/glosarios/letra-s.md):** Arreglar un defecto u omisión para que algo pueda seguir adelante o ser válido.
 - **[sujeto pasivo de lobby](../../docs/glosarios/letra-s.md):** La autoridad con quien se reúnen quienes hacen lobby y cuya agenda debe ser pública.
+- **[supresión de datos](../../docs/glosarios/letra-s.md):** Eliminar datos personales cuando la ley lo permite.
+- **[suspensión](../../docs/glosarios/letra-s.md):** Interrupción temporal de un derecho, plazo, acto o procedimiento.
+- **[tercero afectado](../../docs/glosarios/letra-t.md):** Persona distinta de quien pide la información, cuyos derechos podrían verse afectados.
 - **[titular de datos](../../docs/glosarios/letra-t.md):** La persona a quien pertenecen los datos personales.
+- **[titular de un derecho](../../docs/glosarios/letra-t.md):** Quien puede invocar un derecho.
+- **[trámite de consulta judicial](../../docs/glosarios/letra-t.md):** Revisión por el tribunal superior aunque nadie apele.
 - **[transparencia](../../docs/glosarios/letra-t.md):** Que la información del Estado esté abierta y accesible para controlar a las autoridades.
 - **[transparencia activa](../../docs/glosarios/letra-t.md):** Obligación del Estado de publicar en línea, sin que se lo pidan, información sobre su gestión.
 - **[transparencia pasiva](../../docs/glosarios/letra-t.md):** El derecho de cualquier persona a pedir información al Estado y obtener respuesta.
 - **[tratamiento de datos](../../docs/glosarios/letra-t.md):** Cualquier uso que se haga de datos personales, como guardarlos o compartirlos.
+- **[trazabilidad](../../docs/glosarios/letra-t.md):** Poder reconstruir de dónde salió cada afirmación.
+- **[verificación](../../docs/glosarios/letra-v.md):** Comprobar una afirmación en una fuente independiente que pueda probarla.
+- **[versión de una norma](../../docs/glosarios/letra-v.md):** El texto de una norma tal como regía en cierto período.
+- **[vigencia diferida](../../docs/glosarios/letra-v.md):** La norma ya está publicada pero empieza a regir más adelante.
 
 ## 🧪 Práctica y cierre
 

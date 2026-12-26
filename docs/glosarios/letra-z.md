@@ -20,7 +20,14 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**10 términos**, con la versión simple y la técnica.
+**12 términos**, con la versión simple y la técnica.
+
+### zona afectada
+
+Ámbito territorial respecto del cual se declara una situación de excepción o emergencia y se ejercen las facultades asociadas.
+
+- **En simple:** El territorio donde rige un estado de excepción.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### zona contigua
 
@@ -94,6 +101,13 @@ Zona geográfica en que una o más normas de calidad ambiental se encuentran sob
 - **En simple:** Lugar donde la contaminación supera lo permitido por la norma de calidad ambiental.
 - **No confundir con:** Zona latente, donde la contaminación está en un nivel intermedio.
 - **Módulos:** [57](../../curriculum/modulos/modulo-57.md)
+
+### zonificación
+
+Técnica de planificación urbana que distribuye el territorio en áreas con usos de suelo permitidos o prohibidos y condiciones de edificación.
+
+- **En simple:** División del territorio según los usos permitidos en cada zona.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
 
 <!-- pie:inicio -->
 ---

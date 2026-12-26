@@ -20,7 +20,23 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**105 términos**, con la versión simple y la técnica.
+**141 términos**, con la versión simple y la técnica.
+
+### laguna
+
+Ausencia, en el ordenamiento, de una solución normativa para un caso que requiere ser resuelto jurídicamente.
+
+- **En simple:** Falta de regla para un caso que debería tenerla.
+- **No confundir con:** Con el silencio deliberado, en que se optó por no regular.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [04](../../curriculum/modulos/modulo-04.md), [06](../../curriculum/modulos/modulo-06.md)
+
+### laguna axiológica
+
+Situación en que existe una solución normativa que el intérprete estima inadecuada por omitir una distinción valorativamente relevante.
+
+- **En simple:** Hay regla, pero parece injusta porque ignora algo importante.
+- **No confundir con:** Con la laguna normativa; su carácter de laguna es discutido.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [04](../../curriculum/modulos/modulo-04.md)
 
 ### laguna jurídica
 
@@ -29,12 +45,27 @@ Ausencia de norma aplicable a un caso que el ordenamiento pretende regular. Se r
 - **En simple:** Situación para la que ninguna regla da una respuesta directa.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [04](../../curriculum/modulos/modulo-04.md)
 
+### laguna normativa
+
+Caso relevante para el que el sistema no contiene consecuencia normativa alguna.
+
+- **En simple:** No existe ninguna norma que resuelva el caso.
+- **No confundir con:** Con la laguna axiológica.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [04](../../curriculum/modulos/modulo-04.md)
+
 ### Las Siete Partidas
 
 Cuerpo normativo y doctrinal castellano de inspiración romano-canónica, de amplia influencia en España, América y en la formación del derecho privado.
 
 - **En simple:** Gran obra jurídica castellana vinculada a Alfonso X.
 - **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### latinismo decorativo
+
+Uso de una locución latina que puede sustituirse por una expresión corriente sin pérdida de contenido jurídico.
+
+- **En simple:** Expresión en latín que adorna pero no agrega precisión.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
 ### laudo
 
@@ -65,6 +96,13 @@ Conjunto de operaciones para ocultar o disimular el origen ilícito de bienes y 
 - **En simple:** Es disfrazar dinero que viene de un delito para que parezca que se obtuvo legalmente.
 - **Módulos:** [40](../../curriculum/modulos/modulo-40.md), [41](../../curriculum/modulos/modulo-41.md)
 
+### law in books y law in action
+
+Distinción asociada a Pound entre el derecho declarado en los textos y el que opera efectivamente en la práctica.
+
+- **En simple:** La diferencia entre lo que dice la ley y lo que pasa al aplicarla.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
 ### leasing
 
 Contrato de arrendamiento con opción de compra, usado como financiamiento.
@@ -79,6 +117,13 @@ Registro sistemático de aciertos, errores y ajustes identificados al cerrar un 
 - **En simple:** Lo que conviene repetir o cambiar la próxima vez.
 - **Módulos:** [83](../../curriculum/modulos/modulo-83.md)
 
+### lectura adversarial
+
+Técnica de revisión en que se asume la posición de quien quiere aprovechar ambigüedades, vacíos o contradicciones de un documento.
+
+- **En simple:** Releer un texto buscando a propósito la interpretación que lo haría fallar.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
 ### lectura analítica
 
 Lectura detenida que descompone un texto en sujetos, supuestos, excepciones, consecuencias y relaciones, verificando la comprensión.
@@ -92,6 +137,13 @@ Lectura analítica que busca identificar la tesis, premisas y evidencias de un t
 
 - **En simple:** Leer evaluando argumentos, supuestos y calidad de las fuentes.
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md), [07](../../curriculum/modulos/modulo-07.md)
+
+### lectura de comprensión
+
+Modo de lectura orientado a entender la estructura y las razones de un texto, distinto de la búsqueda de un dato puntual.
+
+- **En simple:** Lectura continua que sigue el hilo del argumento.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
 ### lectura en frío
 
@@ -115,6 +167,20 @@ Metodología de redacción y diseño, validada con sus destinatarios, que adapta
 - **No confundir con:** El lenguaje claro se dirige al público general; la lectura fácil, a necesidades específicas de accesibilidad.
 - **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
+### lectura lateral
+
+Técnica de verificación que consiste en salir del sitio examinado y contrastar en fuentes externas quién lo publica y qué se dice de él.
+
+- **En simple:** Abrir otras páginas para evaluar la que se está leyendo.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
+### lectura rival
+
+Interpretación alternativa y razonable de un enunciado que compite con la propuesta y que debe ser enfrentada con argumentos.
+
+- **En simple:** La otra interpretación defendible de un mismo texto.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
 ### legado
 
 Asignación por causa de muerte a título singular, que recae sobre una especie o cuerpo cierto o un género determinado.
@@ -129,6 +195,14 @@ Disciplina que aplica gestión, procesos, datos y tecnología a la operación de
 
 - **En simple:** Forma de organizar y mejorar la gestión del trabajo legal, con procesos y tecnología.
 - **Módulos:** [78](../../curriculum/modulos/modulo-78.md), [80](../../curriculum/modulos/modulo-80.md)
+
+### legalidad
+
+Principio por el que los poderes públicos deben ajustar su actuación a las normas que les atribuyen competencia y fijan límites.
+
+- **En simple:** Actuar conforme a la ley y solo cuando ella lo permite.
+- **No confundir con:** Con la legitimidad.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md), [09](../../curriculum/modulos/modulo-09.md), [14](../../curriculum/modulos/modulo-14.md)
 
 ### legalización de documentos
 
@@ -188,12 +262,36 @@ Distinción de la legítima según se calcule sin considerar o considerando la p
 - **En simple:** Dos formas de calcular la parte reservada de la herencia.
 - **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
 
+### legitimación
+
+Aptitud de una persona u órgano para ejercer una acción o intervenir en un procedimiento por su relación con el objeto de este.
+
+- **En simple:** Quién puede actuar en un asunto.
+- **No confundir con:** No confundir con la legitima de la herencia.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md), [10](../../curriculum/modulos/modulo-10.md), [13](../../curriculum/modulos/modulo-13.md)
+
+### legitimado
+
+Sujeto a quien el ordenamiento reconoce la facultad de promover válidamente una acción, requerimiento o recurso determinado, por su cargo, su calidad o su relación con el asunto.
+
+- **En simple:** La persona u órgano que el derecho autoriza para presentar una acción o petición.
+- **No confundir con:** Interesado en sentido común: tener interés no basta si la norma no habilita.
+- **Módulos:** [11](../../curriculum/modulos/modulo-11.md)
+
 ### legitimario
 
 Persona a quien la ley asigna una legítima, como hijos, ascendientes y cónyuge, en los términos que la ley establece.
 
 - **En simple:** Heredero que la ley protege con una parte reservada.
 - **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### legitimidad
+
+Cualidad atribuida a una autoridad o norma cuando existen razones aceptables para mandar y obedecer, de origen o de ejercicio.
+
+- **En simple:** Las razones por las que se considera justificado que alguien mande y otros obedezcan.
+- **No confundir con:** Con la validez, que se mide con criterios del propio ordenamiento.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [03](../../curriculum/modulos/modulo-03.md), [09](../../curriculum/modulos/modulo-09.md)
 
 ### legitimidad judicial
 
@@ -221,6 +319,14 @@ Criterios de redacción que evitan expresiones que invisibilicen a personas por 
 Variedad del lenguaje con vocabulario, estructuras y convenciones propias, empleada en leyes, sentencias, contratos y escritos, con rasgos de formalidad y precisión.
 
 - **En simple:** Forma de hablar y escribir propia del Derecho, con términos técnicos.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### lenguaje natural
+
+Lengua de uso común, adquirida espontáneamente, cuyos significados dependen del contexto y que sirve de base a los lenguajes especializados.
+
+- **En simple:** La lengua que se aprende hablando, sin reglas fijadas de antemano por una disciplina.
+- **No confundir con:** No confundir con lenguaje claro, que es una forma deliberada de redactar.
 - **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
 ### lesión
@@ -337,12 +443,35 @@ Criterio de solución de antinomias según el cual la norma que regula más espe
 - **No confundir con:** Es la forma latina del criterio de especialidad. La lex posterior atiende al momento en que se dictó la norma, no a su especialidad.
 - **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
+### léxico
+
+Repertorio de unidades léxicas de una lengua o de un ámbito especializado, incluidos los préstamos incorporados desde otros usos.
+
+- **En simple:** El conjunto de palabras propio de una lengua, una persona o un oficio.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### ley aplicable
+
+Ordenamiento o norma que, por las reglas de conexión, tiempo o materia, rige la solución sustantiva de un caso.
+
+- **En simple:** El derecho que decide el fondo del asunto.
+- **No confundir con:** Con el tribunal competente.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
 ### Ley Chile
 
 Plataforma de consulta de normas del Congreso con textos, versiones y antecedentes. Debe citarse con fecha de consulta.
 
 - **En simple:** Sitio de la Biblioteca del Congreso con las leyes de Chile y sus versiones.
 - **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
+
+### ley común
+
+Ley que no requiere un quórum especial y se aprueba con la mayoría que rige por regla general el trabajo legislativo.
+
+- **En simple:** La ley ordinaria, que se aprueba con la regla general de votación.
+- **No confundir con:** Ley de quórum calificado u orgánica constitucional, que exigen mayorías especiales.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
 
 ### ley de amnistía
 
@@ -372,12 +501,27 @@ Régimen excepcional que ha permitido pactos de suspensión o reducción de jorn
 - **En simple:** Reglas que permiten suspender o reducir jornada en crisis, manteniendo el vínculo.
 - **Módulos:** [44](../../curriculum/modulos/modulo-44.md), [46](../../curriculum/modulos/modulo-46.md)
 
+### ley especial
+
+Ley que disciplina una materia o actividad determinada y se aplica con preferencia al régimen común en lo que regula.
+
+- **En simple:** Una ley que regula una materia concreta fuera del código.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [07](../../curriculum/modulos/modulo-07.md)
+
 ### ley (fuente formal)
 
 Norma jurídica de carácter general y obligatorio, emanada del órgano legislativo conforme al procedimiento constitucional. En Chile existen distintas clases según la materia y el quórum, y se ubica bajo la Constitución y sobre el reglamento.
 
 - **En simple:** Norma general y obligatoria dictada por el órgano competente siguiendo el procedimiento que fija la Constitución.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [08](../../curriculum/modulos/modulo-08.md)
+
+### ley interpretativa
+
+Ley cuyo objeto es declarar el sentido de una ley anterior, sin crear en apariencia reglas nuevas.
+
+- **En simple:** Una ley que aclara qué quiso decir otra.
+- **No confundir con:** Con la ley modificatoria, que cambia el contenido.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [02](../../curriculum/modulos/modulo-02.md), [08](../../curriculum/modulos/modulo-08.md), [11](../../curriculum/modulos/modulo-11.md), [12](../../curriculum/modulos/modulo-12.md)
 
 ### ley interpretativa constitucional
 
@@ -393,6 +537,13 @@ Categoría de ley dictada sobre materias que la Constitución encarga expresamen
 - **En simple:** Una ley sobre materias que la Constitución exige regular con mayoría reforzada, como los tribunales o los partidos.
 - **Módulos:** [11](../../curriculum/modulos/modulo-11.md), [12](../../curriculum/modulos/modulo-12.md)
 
+### ley orgánica de los estados de excepción
+
+Ley de quórum especial que desarrolla la declaración, efectos y facultades propias de los estados de excepción.
+
+- **En simple:** La que regula en detalle los estados de excepción constitucional.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### ley penal en blanco
 
 Norma que describe la sanción pero remite, para completar la conducta típica, a otra norma de igual o inferior jerarquía. Su validez se discute frente a la exigencia de ley en materia penal y su certeza.
@@ -400,6 +551,13 @@ Norma que describe la sanción pero remite, para completar la conducta típica, 
 - **En simple:** Es una ley penal que prohíbe algo pero deja a otra norma el detalle de qué conducta exacta se castiga.
 - **No confundir con:** No es una ley incompleta o defectuosa: el complemento viene de otra norma.
 - **Módulos:** [30](../../curriculum/modulos/modulo-30.md)
+
+### ley penal más favorable
+
+Principio que permite aplicar retroactivamente la ley penal posterior que exime de responsabilidad o atenúa la pena.
+
+- **En simple:** Si una ley posterior beneficia al imputado, se le aplica.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
 ### ley personal (nacionalidad y domicilio)
 
@@ -421,6 +579,13 @@ Beneficio que permite cumplir parte de la condena en libertad, sujeto a requisit
 
 - **En simple:** Salida anticipada de la cárcel con condiciones.
 - **Módulos:** [43](../../curriculum/modulos/modulo-43.md)
+
+### libertad de conciencia
+
+Derecho a adoptar, mantener y cambiar convicciones morales o religiosas sin coacción.
+
+- **En simple:** Capacidad de formar y seguir convicciones propias.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### libertad de culto
 
@@ -451,12 +616,33 @@ Facultad de investigar, recibir y difundir hechos e ideas por cualquier medio, s
 - **No confundir con:** Se confunde con la libertad de opinión, que protege las ideas y valoraciones y no la transmisión de hechos.
 - **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [16](../../curriculum/modulos/modulo-16.md)
 
+### libertad de no asociarse
+
+Dimensión negativa de la libertad de asociación que impide obligar a alguien a integrarse o permanecer en un grupo.
+
+- **En simple:** Derecho a no pertenecer a una organización.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
+### libertad de opinión
+
+Derecho a sostener y difundir valoraciones y pensamientos sin censura previa, respondiendo por los abusos.
+
+- **En simple:** Poder expresar juicios e ideas.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### libertad de prensa
 
 Garantía del ejercicio de la actividad periodística y de la difusión de información e ideas sin interferencias indebidas.
 
 - **En simple:** Libertad de los medios de comunicación para informar.
 - **Módulos:** [63](../../curriculum/modulos/modulo-63.md)
+
+### libertad de reunión
+
+Derecho a concurrir con otras personas de forma pacífica y sin permiso previo, con sujeción a las reglas sobre lugares de uso público.
+
+- **En simple:** Juntarse temporalmente con otros con un fin común.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### libertad de trabajo
 
@@ -529,6 +715,14 @@ Contrato por el cual el titular de un derecho de propiedad intelectual o industr
 - **No confundir con:** No es una cesión, que transfiere el derecho.
 - **Módulos:** [62](../../curriculum/modulos/modulo-62.md)
 
+### licencia de uso de datos
+
+Declaración del titular sobre las facultades y obligaciones de quienes reutilizan datos, como la atribución o las restricciones.
+
+- **En simple:** Condiciones que dicen qué se puede hacer con un conjunto de datos.
+- **No confundir con:** Licencia médica y licencia de conducir.
+- **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
+
 ### licencia médica
 
 Documento médico que autoriza ausentarse del trabajo y da derecho a subsidio por incapacidad laboral.
@@ -549,6 +743,14 @@ Grado académico otorgado por una universidad; es requisito previo al título de
 
 - **En simple:** Grado universitario en Derecho que se exige antes de pedir el título de abogado.
 - **Módulos:** [76](../../curriculum/modulos/modulo-76.md)
+
+### licitación desierta
+
+Declaración que cierra una licitación sin adjudicación por falta de ofertas o porque ninguna resulta admisible o conveniente, mediante decisión fundada.
+
+- **En simple:** Licitación que termina sin ganador porque no hubo ofertas útiles.
+- **No confundir con:** Licitación revocada o anulada.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
 
 ### licitación privada
 
@@ -573,12 +775,34 @@ Carga impuesta por ley en razón de la función social, que no priva del dominio
 - **En simple:** Una restricción legal sobre lo que el dueño puede hacer con su bien, sin quitárselo.
 - **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [13](../../curriculum/modulos/modulo-13.md)
 
+### limitación de un derecho
+
+Restricción establecida por una fuente habilitada que reduce las facultades del titular, sujeta a justificación y a respetar el contenido esencial.
+
+- **En simple:** Norma que recorta o condiciona el ejercicio de un derecho.
+- **No confundir con:** No confundir con la suspensión, que es temporal y excepcional.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [13](../../curriculum/modulos/modulo-13.md), [14](../../curriculum/modulos/modulo-14.md)
+
 ### límite de responsabilidad del porteador
 
 Restricción cuantitativa de la indemnización del porteador fijada por ley o convenio, con excepciones por dolo.
 
 - **En simple:** Tope de dinero que el transportista debe pagar si hay daño a la carga.
 - **Módulos:** [64](../../curriculum/modulos/modulo-64.md)
+
+### límite formal a la reforma
+
+Restricción de procedimiento, órgano, quórum u oportunidad a la que se sujeta el poder de reforma.
+
+- **En simple:** Exigencia sobre cómo debe hacerse una reforma constitucional.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
+### límite material a la reforma
+
+Restricción de contenido que se reconoce al poder de reforma, de modo expreso o según cierta doctrina.
+
+- **En simple:** Exigencia sobre qué puede o no contener una reforma constitucional.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
 
 ### límite urbano
 
@@ -593,6 +817,14 @@ Descripción detallada del área de influencia de un proyecto antes de su ejecuc
 
 - **En simple:** Es la fotografía del estado del ambiente en una zona antes de que un proyecto se instale.
 - **Módulos:** [57](../../curriculum/modulos/modulo-57.md)
+
+### línea jurisprudencial
+
+Conjunto ordenado de sentencias sobre una cuestión semejante, analizado para identificar reglas, continuidades y cambios.
+
+- **En simple:** Serie de decisiones sobre un mismo problema que muestra un criterio y su evolución.
+- **No confundir con:** Una sola sentencia no constituye una línea.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
 
 ### línea oficial
 
@@ -671,6 +903,14 @@ Resultado de la calificación anual de los funcionarios judiciales. Figurar en e
 - **En simple:** Lista de funcionarios judiciales bien calificados, que sirve para ser considerados al nombrar o ascender a un cargo.
 - **Módulos:** [76](../../curriculum/modulos/modulo-76.md)
 
+### lista de referencias
+
+Relación ordenada de las obras y documentos citados en el texto.
+
+- **En simple:** Las fuentes que efectivamente se citan.
+- **No confundir con:** No confundir con la bibliografía, que puede incluir obras consultadas y no citadas.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### lista electoral
 
 Nómina de candidaturas que presentan los partidos o pactos para competir en conjunto en una elección.
@@ -728,6 +968,14 @@ Coloración de las zonas declives por sedimentación sanguínea, útil para esti
 - **No confundir con:** No confundir con equimosis.
 - **Módulos:** [38](../../curriculum/modulos/modulo-38.md)
 
+### lobbista
+
+Persona natural o jurídica que, mediante remuneración, ejerce el lobby y queda sujeta a deberes de información.
+
+- **En simple:** Persona que cobra por influir en decisiones de autoridades a favor de un interés.
+- **No confundir con:** Gestor de intereses particulares, que no recibe remuneración.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md), [16](../../curriculum/modulos/modulo-16.md)
+
 ### lobby
 
 Gestión remunerada o no de intereses particulares ante autoridades para influir en sus decisiones, regulada para asegurar su publicidad.
@@ -735,12 +983,26 @@ Gestión remunerada o no de intereses particulares ante autoridades para influir
 - **En simple:** La actividad de influir en decisiones públicas, que debe registrarse.
 - **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
 
+### localizador o pinpoint
+
+Indicación precisa del pasaje citado dentro de una fuente, que permite comprobar la afirmación.
+
+- **En simple:** El lugar exacto de la fuente, como la página o el considerando.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### locución latina
 
 Expresión de origen latino incorporada al vocabulario jurídico, como las de uso procesal o civil. Su uso debe respetar el sentido que le asigna la doctrina.
 
 - **En simple:** Expresión en latín que se usa en el lenguaje jurídico.
 - **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### lógica deóntica
+
+Rama de la lógica que analiza las relaciones entre obligación, prohibición y permiso.
+
+- **En simple:** El estudio lógico de lo obligatorio, prohibido y permitido.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
 ### lógica jurídica
 
@@ -763,6 +1025,13 @@ Rubro de daño patrimonial que consiste en la pérdida de ganancias que la víct
 
 - **En simple:** La ganancia que alguien dejó de recibir por culpa de un daño.
 - **Módulos:** [21](../../curriculum/modulos/modulo-21.md), [53](../../curriculum/modulos/modulo-53.md)
+
+### lugar de uso público
+
+Bien o espacio destinado al uso de la generalidad de las personas, cuyo empleo admite regulación.
+
+- **En simple:** Plazas, calles y otros espacios abiertos a todos.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### luminol
 

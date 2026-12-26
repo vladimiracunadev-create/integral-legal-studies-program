@@ -194,41 +194,142 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 📖 Términos de este módulo
 
-33 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
+134 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
 
+- **[a maiore ad minus](../../docs/glosarios/letra-a.md):** Quien puede lo más puede lo menos.
+- **[a minore ad maius](../../docs/glosarios/letra-a.md):** Si está prohibido lo menor, también lo mayor.
+- **[abducción](../../docs/glosarios/letra-a.md):** Proponer la explicación más probable de unos datos.
 - **[analogía](../../docs/glosarios/letra-a.md):** Aplicar a un caso sin regla la solución prevista para un caso parecido.
+- **[analogía iuris](../../docs/glosarios/letra-a.md):** Se apoya en un principio sacado de varias normas.
 - **[analogía jurídica](../../docs/glosarios/letra-a.md):** Aplicar a un caso no regulado la norma de un caso parecido, por la misma razón.
+- **[analogía legis](../../docs/glosarios/letra-a.md):** Se apoya en una norma concreta para resolver un caso parecido.
 - **[antinomia](../../docs/glosarios/letra-a.md):** Choque entre dos reglas que dicen cosas incompatibles sobre el mismo caso.
+- **[antinomia de segundo grado](../../docs/glosarios/letra-a.md):** Cuando los propios criterios para resolver conflictos chocan.
+- **[antinomia parcial-parcial](../../docs/glosarios/letra-a.md):** Dos normas chocan solo en parte de sus casos.
+- **[antinomia total-parcial](../../docs/glosarios/letra-a.md):** Una norma cabe entera dentro de la otra y la contradice.
+- **[antinomia total-total](../../docs/glosarios/letra-a.md):** Dos normas que chocan en todos sus casos.
+- **[argumento](../../docs/glosarios/letra-a.md):** Un conjunto de razones que apoyan una conclusión.
 - **[argumento a contrario](../../docs/glosarios/letra-a.md):** Concluir que lo que la ley no menciona queda excluido de su regla.
 - **[argumento a fortiori](../../docs/glosarios/letra-a.md):** Razonar que, si algo vale para un caso menor, con más razón vale para uno mayor.
 - **[argumento de autoridad](../../docs/glosarios/letra-a.md):** Apoyar una tesis en que la sostiene una persona o fuente respetada.
 - **[argumento de hombre de paja](../../docs/glosarios/letra-a.md):** Deformar la postura del contrario para atacarla más fácilmente.
+- **[argumento sistemático](../../docs/glosarios/letra-a.md):** Entender una parte según su relación con el conjunto.
 - **[argumento teleológico](../../docs/glosarios/letra-a.md):** Interpretar la norma según el fin que busca lograr.
+- **[autoevaluación](../../docs/glosarios/letra-a.md):** Juzgar el propio trabajo con criterios claros.
+- **[autoridad persuasiva](../../docs/glosarios/letra-a.md):** El peso de una opinión o fallo que convence, sin obligar.
+- **[autoridad vinculante](../../docs/glosarios/letra-a.md):** Aquello que debe seguirse porque el ordenamiento lo hace obligatorio.
+- **[calificador (modelo de Toulmin)](../../docs/glosarios/letra-c.md):** La expresión que indica cuán segura es la conclusión.
+- **[canon de interpretación](../../docs/glosarios/letra-c.md):** Una pauta reconocida para fijar el sentido de un texto.
+- **[carga de argumentación](../../docs/glosarios/letra-c.md):** Quien propone la lectura menos obvia debe dar más razones.
+- **[caso difícil](../../docs/glosarios/letra-c.md):** Un caso en que las reglas no dan una respuesta clara.
+- **[caso fácil](../../docs/glosarios/letra-c.md):** Ninguna premisa se discute seriamente.
+- **[concepto](../../docs/glosarios/letra-c.md):** La idea de los rasgos que algo debe reunir.
+- **[conclusión de un argumento](../../docs/glosarios/letra-c.md):** La afirmación que se quiere establecer.
 - **[conflicto normativo](../../docs/glosarios/letra-c.md):** Cuando dos normas ordenan cosas incompatibles para el mismo caso.
+- **[consecuente](../../docs/glosarios/letra-c.md):** La parte «entonces» de un condicional.
+- **[contexto de la ley](../../docs/glosarios/letra-c.md):** Lo que rodea a una disposición y ayuda a entenderla.
 - **[contraargumento](../../docs/glosarios/letra-c.md):** Argumento que se opone a otro para debilitarlo.
+- **[contraejemplo](../../docs/glosarios/letra-c.md):** Un caso que demuestra que una afirmación general falla.
 - **[criterio cronológico](../../docs/glosarios/letra-c.md):** Si dos normas chocan, prevalece la más reciente.
+- **[criterio de competencia](../../docs/glosarios/letra-c.md):** Cada órgano o tipo de norma tiene su materia propia.
 - **[criterio de especialidad](../../docs/glosarios/letra-c.md):** Si dos normas chocan, prevalece la más específica sobre la general.
 - **[criterio de jerarquía](../../docs/glosarios/letra-c.md):** Si dos normas chocan, prevalece la de rango superior.
+- **[criterio jerárquico](../../docs/glosarios/letra-c.md):** Gana la norma de mayor rango.
+- **[criterio temporal](../../docs/glosarios/letra-c.md):** Gana la norma más reciente.
+- **[datos (modelo de Toulmin)](../../docs/glosarios/letra-d.md):** Los hechos de partida de un argumento.
+- **[deducción](../../docs/glosarios/letra-d.md):** La conclusión se sigue necesariamente de las premisas.
+- **[derogación orgánica](../../docs/glosarios/letra-d.md):** Una ley nueva regula por completo una materia y desplaza a la antigua.
+- **[descriptor de desempeño](../../docs/glosarios/letra-d.md):** La frase que describe cómo se ve un nivel de logro.
+- **[diferencia relevante](../../docs/glosarios/letra-d.md):** Un rasgo que impide aplicar la misma razón.
+- **[disparador de actualización](../../docs/glosarios/letra-d.md):** Un suceso que obliga a volver a revisar lo concluido.
+- **[distinción](../../docs/glosarios/letra-d.md):** Separar casos para que dos textos no se contradigan.
 - **[elemento lógico](../../docs/glosarios/letra-e.md):** Interpretar una ley buscando su sentido razonable y coherente con su finalidad.
+- **[encadenamiento de argumentos](../../docs/glosarios/letra-e.md):** Una conclusión intermedia sirve de razón para otra.
+- **[enunciado](../../docs/glosarios/letra-e.md):** Una oración dicha por alguien en un contexto con cierto propósito.
+- **[enunciado condicional](../../docs/glosarios/letra-e.md):** Una frase del tipo «si pasa esto, entonces aquello».
+- **[enunciado normativo](../../docs/glosarios/letra-e.md):** El que dice que algo es obligatorio, prohibido o permitido.
+- **[equidad](../../docs/glosarios/letra-e.md):** La justicia aplicada a las particularidades del caso concreto.
+- **[excepción a una regla](../../docs/glosarios/letra-e.md):** Un caso en que la regla general no se aplica o cambia su efecto.
+- **[extensión de un concepto](../../docs/glosarios/letra-e.md):** Los casos a los que un término se aplica.
+- **[facultativo](../../docs/glosarios/letra-f.md):** Se puede hacer y también omitir.
 - **[falacia](../../docs/glosarios/letra-f.md):** Razonamiento que parece bueno pero tiene un error que lo hace engañoso.
 - **[falacia ad hominem](../../docs/glosarios/letra-f.md):** Atacar a la persona que opina en vez de responder a lo que dice.
+- **[falacia del defensor](../../docs/glosarios/letra-f.md):** Descartar una coincidencia porque muchos comparten el rasgo.
+- **[falacia del hombre de paja](../../docs/glosarios/letra-f.md):** Deformar la postura ajena para refutarla fácil.
+- **[falacia en el ámbito forense](../../docs/glosarios/letra-f.md):** Un error de razonamiento típico al discutir pruebas o normas.
 - **[falacia formal](../../docs/glosarios/letra-f.md):** Error en la forma del razonamiento que hace inválida la conclusión aunque las premisas parezcan ciertas.
 - **[falacia informal](../../docs/glosarios/letra-f.md):** Error de razonamiento que depende del contenido o del contexto, no de la forma.
+- **[fecha relevante](../../docs/glosarios/letra-f.md):** El momento cuyo Derecho gobierna el hecho analizado.
+- **[gravedad de un defecto](../../docs/glosarios/letra-g.md):** Cuánto afecta un error a la conclusión.
+- **[hallazgo](../../docs/glosarios/letra-h.md):** Un defecto identificado, ubicado y explicado.
+- **[hecho acreditado](../../docs/glosarios/letra-h.md):** Un hecho que se da por probado.
+- **[historia fidedigna de la ley](../../docs/glosarios/letra-h.md):** Los antecedentes comprobables de cómo se aprobó una ley.
+- **[inconstitucionalidad](../../docs/glosarios/letra-i.md):** La contradicción de una norma con la Constitución, que un órgano competente puede declarar.
+- **[indicador de argumento](../../docs/glosarios/letra-i.md):** Una palabra que anuncia razón o conclusión, como «porque».
+- **[inexcusabilidad](../../docs/glosarios/letra-i.md):** El juez no puede dejar de resolver porque no hay ley.
+- **[inferencia](../../docs/glosarios/letra-i.md):** Pasar de unas afirmaciones a otra que se apoya en ellas.
+- **[integración del Derecho](../../docs/glosarios/letra-i.md):** Llenar un vacío cuando no hay regla para un caso.
+- **[interpretación armonizadora](../../docs/glosarios/letra-i.md):** Leer dos normas de modo que se apliquen sin chocar.
+- **[interpretación extensiva](../../docs/glosarios/letra-i.md):** Dar a una palabra de la norma un sentido más amplio.
+- **[juicio de valor](../../docs/glosarios/letra-j.md):** Calificar algo como bueno, justo o grave.
+- **[justificación de una decisión](../../docs/glosarios/letra-j.md):** Las razones que hacen aceptable lo decidido.
+- **[justificación externa](../../docs/glosarios/letra-j.md):** Que cada premisa esté fundada.
+- **[justificación interna](../../docs/glosarios/letra-j.md):** Que la conclusión se siga de las premisas usadas.
 - **[justificación interna y externa](../../docs/glosarios/letra-j.md):** Una decisión debe ser lógica por dentro y tener premisas bien fundadas por fuera.
+- **[laguna](../../docs/glosarios/letra-l.md):** Falta de regla para un caso que debería tenerla.
+- **[laguna axiológica](../../docs/glosarios/letra-l.md):** Hay regla, pero parece injusta porque ignora algo importante.
 - **[laguna jurídica](../../docs/glosarios/letra-l.md):** Situación para la que ninguna regla da una respuesta directa.
+- **[laguna normativa](../../docs/glosarios/letra-l.md):** No existe ninguna norma que resuelva el caso.
+- **[lógica deóntica](../../docs/glosarios/letra-l.md):** El estudio lógico de lo obligatorio, prohibido y permitido.
 - **[lógica jurídica](../../docs/glosarios/letra-l.md):** Reglas del buen razonamiento aplicadas al Derecho.
+- **[norma complementaria](../../docs/glosarios/letra-n.md):** La que define un término o completa el efecto de otra.
+- **[obligatorio](../../docs/glosarios/letra-o.md):** Algo que se debe hacer.
+- **[operador deóntico](../../docs/glosarios/letra-o.md):** La palabra que marca si algo se debe, no se puede o se permite.
+- **[oración](../../docs/glosarios/letra-o.md):** Una secuencia de palabras con sentido completo en un idioma.
 - **[pendiente resbaladiza](../../docs/glosarios/letra-p.md):** Sostener sin pruebas que un paso llevará inevitablemente a una cadena de males.
+- **[permiso débil](../../docs/glosarios/letra-p.md):** No hay norma que prohíba.
+- **[permiso fuerte](../../docs/glosarios/letra-p.md):** Hay una norma que autoriza expresamente.
+- **[permitido](../../docs/glosarios/letra-p.md):** Algo que no está prohibido.
+- **[pertinencia](../../docs/glosarios/letra-p.md):** Que la razón tenga que ver con lo que se quiere concluir.
 - **[petición de principio](../../docs/glosarios/letra-p.md):** Dar por probado en la premisa lo mismo que se quiere demostrar.
 - **[ponderación](../../docs/glosarios/letra-p.md):** Pesar dos derechos o valores que chocan para decidir cuál debe ceder más en el caso concreto.
+- **[potestad](../../docs/glosarios/letra-p.md):** Un poder reconocido por el Derecho para producir efectos sobre otros sin pedirles permiso.
 - **[premisa](../../docs/glosarios/letra-p.md):** Afirmación de la que parte un argumento para llegar a una conclusión.
+- **[premisa fáctica](../../docs/glosarios/letra-p.md):** Lo que se afirma que ocurrió.
+- **[premisa mayor](../../docs/glosarios/letra-p.md):** La regla general de la que parte el razonamiento jurídico.
+- **[premisa menor](../../docs/glosarios/letra-p.md):** La afirmación de que en el caso ocurrió el hecho de la regla.
+- **[premisa normativa](../../docs/glosarios/letra-p.md):** La regla de la que parte el razonamiento.
+- **[premisa tácita](../../docs/glosarios/letra-p.md):** Una idea que se usa sin decirla.
+- **[premisas convergentes y conjuntas](../../docs/glosarios/letra-p.md):** Razones que solo apoyan cuando van unidas.
+- **[premisas independientes](../../docs/glosarios/letra-p.md):** Razones que apoyan cada una por sí sola.
+- **[principio de caridad](../../docs/glosarios/letra-p.md):** Interpretar al otro en su versión más razonable antes de criticarlo.
+- **[principios generales](../../docs/glosarios/letra-p.md):** Ideas rectoras que se extraen del conjunto del Derecho.
+- **[prohibido](../../docs/glosarios/letra-p.md):** Algo que se debe omitir.
+- **[proposición](../../docs/glosarios/letra-p.md):** Lo que se afirma, y puede ser verdadero o falso.
+- **[proposición normativa](../../docs/glosarios/letra-p.md):** Una afirmación sobre lo que dice una norma.
 - **[razonamiento deductivo](../../docs/glosarios/letra-r.md):** Partir de una regla general para llegar a una conclusión sobre un caso particular.
 - **[razonamiento inductivo](../../docs/glosarios/letra-r.md):** Partir de casos particulares para sacar una regla general probable.
+- **[razonamiento motivado](../../docs/glosarios/letra-r.md):** Elegir las premisas según el resultado que se desea.
+- **[redundancia normativa](../../docs/glosarios/letra-r.md):** Dos normas dicen lo mismo para el mismo caso.
 - **[refutación](../../docs/glosarios/letra-r.md):** Mostrar con razones que un argumento es incorrecto.
 - **[regla (norma)](../../docs/glosarios/letra-r.md):** Norma que se cumple o no se cumple, de forma todo o nada.
+- **[réplica y dúplica](../../docs/glosarios/letra-r.md):** La respuesta a la contestación y la respuesta a esa respuesta.
+- **[respaldo (modelo de Toulmin)](../../docs/glosarios/letra-r.md):** Lo que sostiene la garantía de un argumento.
+- **[retroalimentación](../../docs/glosarios/letra-r.md):** Información sobre qué mejorar y cómo.
+- **[revisión adversarial](../../docs/glosarios/letra-r.md):** Leer un texto buscando activamente en qué puede estar equivocado.
+- **[semejanza relevante](../../docs/glosarios/letra-s.md):** Un rasgo compartido que importa para la razón de la regla.
 - **[sesgo de confirmación](../../docs/glosarios/letra-s.md):** Tendencia a buscar solo datos que apoyan lo que ya se cree.
 - **[silogismo jurídico](../../docs/glosarios/letra-s.md):** Razonamiento en que la regla general y los hechos del caso llevan a una conclusión.
+- **[solidez de un argumento](../../docs/glosarios/letra-s.md):** Un argumento bien construido y además con premisas verdaderas.
 - **[subsunción](../../docs/glosarios/letra-s.md):** Comprobar que un hecho real encaja dentro de lo que describe la regla.
 - **[supuesto de hecho](../../docs/glosarios/letra-s.md):** La situación que la regla describe y que, si ocurre en la vida real, hace que la regla se aplique.
+- **[supuesto implícito](../../docs/glosarios/letra-s.md):** Una idea que se da por sentada para que el razonamiento funcione.
+- **[tenor literal](../../docs/glosarios/letra-t.md):** Lo que dicen las palabras de un texto.
+- **[término (lógica)](../../docs/glosarios/letra-t.md):** La palabra o expresión que nombra una clase o cosa.
+- **[término medio](../../docs/glosarios/letra-t.md):** El concepto que une las dos premisas de un silogismo.
+- **[trazabilidad](../../docs/glosarios/letra-t.md):** Poder reconstruir de dónde salió cada afirmación.
+- **[validez jurídica](../../docs/glosarios/letra-v.md):** Que una norma o acto fue hecho por quien podía, como debía y sin contradecir normas superiores.
+- **[versión de una norma](../../docs/glosarios/letra-v.md):** El texto de una norma tal como regía en cierto período.
 
 ## 🧪 Práctica y cierre
 

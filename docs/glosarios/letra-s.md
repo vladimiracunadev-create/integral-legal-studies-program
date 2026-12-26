@@ -20,7 +20,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**227 términos**, con la versión simple y la técnica.
+**269 términos**, con la versión simple y la técnica.
 
 ### sabotaje informático
 
@@ -64,6 +64,14 @@ Dependencia destinada a resguardar a declarantes antes y durante la audiencia, e
 - **En simple:** Espacio para que un testigo o víctima espere sin encontrarse con la otra parte.
 - **Módulos:** [79](../../curriculum/modulos/modulo-79.md)
 
+### sala de una cámara
+
+Instancia plenaria del Senado o de la Cámara de Diputados que debate y vota los proyectos.
+
+- **En simple:** La reunión de la cámara completa.
+- **No confundir con:** No confundir con las salas de un tribunal.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md), [11](../../curriculum/modulos/modulo-11.md), [12](../../curriculum/modulos/modulo-12.md)
+
 ### salida alternativa
 
 Mecanismo que permite poner término al procedimiento sin sentencia condenatoria: la suspensión condicional del procedimiento y el acuerdo reparatorio. Exigen requisitos y aprobación del juez.
@@ -77,6 +85,13 @@ Venta de la empresa, venta de participación u oferta pública que permite liqui
 
 - **En simple:** Cómo los inversionistas recuperan su inversión.
 - **Módulos:** [49](../../curriculum/modulos/modulo-49.md)
+
+### salto lógico
+
+Defecto de razonamiento en que la conclusión no se sigue de las premisas expresadas porque falta un eslabón justificativo.
+
+- **En simple:** Pasar a una conclusión sin el paso intermedio necesario.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
 
 ### salud mental
 
@@ -98,6 +113,14 @@ Sistema de valoración de la prueba en que el tribunal no queda sujeto a reglas 
 
 - **En simple:** Es la forma en que los jueces valoran la prueba: usando la lógica, la experiencia y el conocimiento científico, y explicando por qué.
 - **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [75](../../curriculum/modulos/modulo-75.md)
+
+### sanción
+
+Consecuencia jurídica que un ordenamiento prevé ante el incumplimiento de un deber y que impone un órgano o mecanismo institucional.
+
+- **En simple:** La consecuencia prevista para quien incumple una norma, como una multa o una nulidad.
+- **No confundir con:** Con la coerción, que es la posibilidad de imponerla por la fuerza legítima.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [03](../../curriculum/modulos/modulo-03.md), [12](../../curriculum/modulos/modulo-12.md)
 
 ### sanción administrativa
 
@@ -126,6 +149,14 @@ Sanciones del régimen adolescente, con finalidad educativa y de reintegración 
 
 - **En simple:** Consecuencia del delito para un joven, enfocada en su reinserción.
 - **Módulos:** [43](../../curriculum/modulos/modulo-43.md)
+
+### sanción tácita
+
+Aprobación presidencial de un proyecto de ley que el ordenamiento presume cuando transcurre el plazo para devolverlo sin que se formulen observaciones.
+
+- **En simple:** Se entiende que el Presidente aprueba un proyecto porque dejó pasar el plazo sin objetarlo.
+- **No confundir con:** Sanción expresa, y veto u observaciones.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
 
 ### sanciones internacionales
 
@@ -217,6 +248,14 @@ Obligación de reserva respecto de información conocida en el ejercicio profesi
 
 - **En simple:** Deber del médico de no revelar lo que sabe de su paciente.
 - **Módulos:** [60](../../curriculum/modulos/modulo-60.md)
+
+### sector público
+
+Conjunto de servicios, instituciones y entidades que una norma determinada comprende bajo esa denominación para efectos presupuestarios o de gestión; su alcance depende de esa norma.
+
+- **En simple:** Conjunto de órganos y entidades estatales que abarca una norma, sobre todo para el presupuesto.
+- **No confundir con:** Estado en sentido amplio: la definición legal puede excluir entidades estatales.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
 
 ### secuestro
 
@@ -379,12 +418,26 @@ Análisis del significado de expresiones y enunciados jurídicos, de sus usos, r
 - **En simple:** El estudio de qué significan las palabras en el Derecho.
 - **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
+### semejanza relevante
+
+Coincidencia entre dos casos que se relaciona con el fundamento de la norma y justifica tratarlos igual.
+
+- **En simple:** Un rasgo compartido que importa para la razón de la regla.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
 ### Senado
 
 Rama del Congreso Nacional integrada por senadores electos por voto popular, con atribuciones legislativas y exclusivas, como actuar de jurado en las acusaciones constitucionales.
 
 - **En simple:** La cámara del Congreso cuyos miembros representan a las regiones y que decide las acusaciones constitucionales.
 - **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
+### senadoconsulto
+
+Acuerdo del Senado romano que, con el tiempo, adquirió fuerza normativa equivalente a la ley.
+
+- **En simple:** Una resolución del Senado romano.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
 
 ### sensibilidad de una prueba
 
@@ -421,6 +474,14 @@ Sentencia judicial que, cumplidos los trámites de mensura y publicidad, constit
 - **En simple:** Resolución del juez que crea la concesión minera.
 - **Módulos:** [58](../../curriculum/modulos/modulo-58.md)
 
+### sentencia de término
+
+Sentencia que concluye la última instancia prevista, aunque puedan quedar recursos extraordinarios.
+
+- **En simple:** La que pone fin a la última instancia del juicio.
+- **No confundir con:** Con la sentencia ejecutoriada.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
 ### sentencia definitiva
 
 Resolución que pone fin a la instancia y resuelve el asunto controvertido en su fondo.
@@ -441,6 +502,13 @@ Sentencia respecto de la cual no procede ningún recurso o cuyos plazos de impug
 
 - **En simple:** Fallo que ya no puede ser impugnado.
 - **Módulos:** [26](../../curriculum/modulos/modulo-26.md), [27](../../curriculum/modulos/modulo-27.md)
+
+### sentencia fundada
+
+Decisión judicial que expone los hechos establecidos, la valoración de la prueba y los fundamentos de derecho.
+
+- **En simple:** Fallo que explica sus razones a partir del proceso.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### sentencia interlocutoria
 
@@ -505,6 +573,13 @@ Escasez hídrica prolongada que puede dar lugar a declaraciones de zona de escas
 
 - **En simple:** Período largo con mucha menos agua de la normal.
 - **Módulos:** [58](../../curriculum/modulos/modulo-58.md)
+
+### ser y deber ser
+
+Distinción entre enunciados sobre lo que ocurre y enunciados sobre lo que es debido, que no se derivan unos de otros sin premisa normativa.
+
+- **En simple:** El plano de los hechos frente al plano de lo que debe hacerse.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
 ### series de acciones
 
@@ -661,6 +736,21 @@ Influencia de datos irrelevantes para el análisis técnico, como confesiones o 
 - **En simple:** Información del caso que influye en la opinión de un experto sin que lo note.
 - **Módulos:** [37](../../curriculum/modulos/modulo-37.md), [39](../../curriculum/modulos/modulo-39.md), [75](../../curriculum/modulos/modulo-75.md)
 
+### sesgo de automatización
+
+Tendencia a aceptar la respuesta o recomendación de un sistema automatizado sin verificarla, incluso frente a indicios de que es errónea.
+
+- **En simple:** Creerle a una máquina solo porque lo dice la máquina.
+- **No confundir con:** Sesgo algorítmico: es un defecto del sistema, no de quien lo usa.
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md), [14](../../curriculum/modulos/modulo-14.md), [15](../../curriculum/modulos/modulo-15.md), [16](../../curriculum/modulos/modulo-16.md)
+
+### sesgo de autoridad
+
+Inclinación a aceptar afirmaciones por el prestigio de su emisor sin examinar sus razones o fuentes.
+
+- **En simple:** Creer algo por el cargo, el tono o la firma de quien lo dice.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [09](../../curriculum/modulos/modulo-09.md)
+
 ### sesgo de confirmación
 
 Sesgo cognitivo consistente en privilegiar la información que confirma una hipótesis previa y descartar la contraria.
@@ -719,6 +809,13 @@ Tendencia de investigadores u operadores a seleccionar y valorar información qu
 - **No confundir con:** El sesgo de confirmación es el mecanismo mental; la visión de túnel es su efecto sostenido sobre toda una investigación.
 - **Módulos:** [36](../../curriculum/modulos/modulo-36.md), [39](../../curriculum/modulos/modulo-39.md), [81](../../curriculum/modulos/modulo-81.md)
 
+### sesgo narrativo
+
+Inclinación a aceptar como verdadera la explicación más coherente o atractiva aunque su prueba sea débil.
+
+- **En simple:** Preferir la versión que cuenta una historia redonda.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
 ### sesgo retrospectivo
 
 Distorsión que lleva a sobrestimar la previsibilidad de un resultado una vez conocido, relevante al juzgar conductas pasadas.
@@ -740,6 +837,13 @@ Nombre ficticio adoptado por una persona para su actividad, especialmente artís
 - **En simple:** Es un nombre falso o artístico que alguien usa en vez del suyo, por ejemplo para publicar o actuar.
 - **No confundir con:** No sustituye el nombre civil registrado.
 - **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
+
+### severidad de un hallazgo
+
+Grado de gravedad asignado a un defecto según el perjuicio que produce si se usa el texto que lo contiene.
+
+- **En simple:** Cuán grave es el daño que causa un error.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [02](../../curriculum/modulos/modulo-02.md), [03](../../curriculum/modulos/modulo-03.md)
 
 ### sexo
 
@@ -770,6 +874,22 @@ Regla de que el silencio, por regla general, no es manifestación de voluntad, s
 - **En simple:** Es el caso excepcional en que no decir nada se toma como aceptación.
 - **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
 
+### silencio de la ley
+
+Falta de regla expresa, que puede deberse a una laguna, a una exclusión deliberada o a un ámbito libre.
+
+- **En simple:** La ley no dice nada sobre un caso.
+- **No confundir con:** Con el silencio administrativo.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### silencio deliberado del legislador
+
+Omisión normativa que expresa la voluntad de excluir o no regular una materia, lo que impide tratarla como laguna.
+
+- **En simple:** El legislador decidió a propósito no regular algo.
+- **No confundir con:** Con la laguna normativa.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
 ### silogismo jurídico
 
 Esquema deductivo en que la premisa mayor es la norma, la premisa menor es el hecho probado y la conclusión es la consecuencia jurídica aplicable al caso. Constituye la justificación interna de la decisión.
@@ -798,6 +918,13 @@ Disimulo del verdadero negocio celebrado mediante otro aparente, con fines de oc
 - **En simple:** Fingir un acto o negocio que en realidad no es el que se hizo, para pagar menos impuesto.
 - **No confundir con:** Se confunde con elusión; la simulación implica ocultar la realidad del acto.
 - **Módulos:** [51](../../curriculum/modulos/modulo-51.md)
+
+### simulacro
+
+Práctica que reproduce el formato, el tiempo y las restricciones de una evaluación o actuación para preparar su desempeño.
+
+- **En simple:** Ensayo en condiciones parecidas a las reales.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
 ### sindicato
 
@@ -841,6 +968,13 @@ Ocurrencia del riesgo asegurado, que obliga al asegurador a pagar la indemnizaci
 - **En simple:** Hecho que activa la cobertura del seguro, como un incendio o accidente.
 - **Módulos:** [55](../../curriculum/modulos/modulo-55.md)
 
+### síntesis
+
+Exposición breve que integra y jerarquiza las ideas principales de un material, no solo las abrevia.
+
+- **En simple:** Resumen hecho con criterio.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### sistema adversarial
 
 Modelo procesal en que las partes conducen la presentación de pruebas y argumentos ante un juez o jurado imparcial, a diferencia del inquisitivo, en que el juez dirige la investigación.
@@ -863,6 +997,13 @@ Normas de formato para referenciar autores, obras, normas y sentencias, como los
 - **En simple:** Conjunto de reglas para citar fuentes de forma uniforme.
 - **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
 
+### sistema de estudio
+
+Organización estable de métodos de lectura, registro, práctica y revisión que se retroalimentan.
+
+- **En simple:** Técnicas conectadas donde el resultado de una alimenta la siguiente.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
 ### Sistema de Evaluación de Impacto Ambiental
 
 Procedimiento administrativo de carácter preventivo que permite determinar si el impacto ambiental de un proyecto o actividad se ajusta a la normativa vigente, mediante declaración o estudio de impacto ambiental, y que concluye con una resolución de calificación ambiental.
@@ -876,6 +1017,13 @@ Conjunto de políticas, instituciones y normas destinadas a garantizar y protege
 
 - **En simple:** Red de instituciones que protegen los derechos de los niños.
 - **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+
+### sistema de salud
+
+Organización de instituciones, financiamiento y prestaciones que provee atención sanitaria, pública o privada.
+
+- **En simple:** El régimen público o privado en que una persona se atiende.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### Sistema del Tratado Antártico
 
@@ -912,6 +1060,13 @@ Modelo procesal en que el juez concentra funciones de investigación y decisión
 - **En simple:** Modelo de proceso en que el juez dirige la investigación y gran parte del caso.
 - **Módulos:** [72](../../curriculum/modulos/modulo-72.md)
 
+### sistema jurídico
+
+Conjunto organizado de normas, instituciones, operadores y prácticas mediante el cual una comunidad política crea y aplica su Derecho.
+
+- **En simple:** El conjunto de normas, instituciones y prácticas de un país.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
 ### sistema jurídico mixto
 
 Ordenamiento que reúne rasgos de dos o más familias jurídicas, como civil law y common law, o derecho estatal y consuetudinario o religioso.
@@ -926,12 +1081,34 @@ Sistema donde resulta electo quien alcanza la mayoría exigida, ya sea simple o 
 - **En simple:** Sistema donde gana quien obtiene más votos.
 - **Módulos:** [84](../../curriculum/modulos/modulo-84.md)
 
+### sistema normativo dinámico
+
+Sistema en que una norma pertenece por haber sido producida por el órgano y procedimiento previstos por otra superior.
+
+- **En simple:** La validez depende de cómo se creó la norma.
+- **No confundir con:** Con el sistema estático.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
+### sistema normativo estático
+
+Sistema en que las normas pertenecen porque su contenido se deriva lógicamente de una norma superior.
+
+- **En simple:** La validez se deduce del contenido de otra norma.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
 ### sistema proporcional
 
 Sistema que reparte escaños en proporción a los votos de cada partido o lista, mediante una fórmula de conversión.
 
 - **En simple:** Sistema donde los cargos se reparten según la proporción de votos de cada lista.
 - **Módulos:** [84](../../curriculum/modulos/modulo-84.md)
+
+### sistematizar normas
+
+Reorganización estructural de disposiciones según un plan lógico, para facilitar su conocimiento y aplicación.
+
+- **En simple:** Ordenar las reglas por materias, títulos y párrafos.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
 
 ### sitio del suceso
 
@@ -940,12 +1117,27 @@ Lugar físico donde se presume ocurrió un hecho delictivo y donde se encuentran
 - **En simple:** Es el lugar donde ocurrió un delito y donde pueden estar las pruebas, que debe protegerse sin alterarlo.
 - **Módulos:** [37](../../curriculum/modulos/modulo-37.md)
 
+### situación jurídica en curso
+
+Relación o estado jurídico iniciado bajo una norma anterior cuyos efectos se prolongan bajo la nueva, lo que plantea qué regla la rige.
+
+- **En simple:** Una relación que nació antes de un cambio legal y sigue produciendo efectos.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [08](../../curriculum/modulos/modulo-08.md)
+
 ### soberanía
 
 Poder supremo de la comunidad política que, según la tradición constitucional chilena, reside esencialmente en la Nación y se ejerce por el pueblo mediante plebiscitos y elecciones periódicas, y por las autoridades que la Constitución establece.
 
 - **En simple:** El poder supremo de una comunidad para decidir su destino, que se ejerce por votación y por las autoridades.
 - **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
+### soberano (teoría del Derecho)
+
+En la teoría imperativa, persona o cuerpo a quien se obedece habitualmente y que no presta tal obediencia a un superior.
+
+- **En simple:** Quien es obedecido habitualmente y no obedece a nadie más.
+- **No confundir con:** Con la soberanía como atributo del Estado.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
 ### soborno
 
@@ -960,6 +1152,13 @@ Presentación de conclusiones periciales con un alcance, certeza o exclusividad 
 
 - **En simple:** Cuando el perito dice con más seguridad de lo que su método permite.
 - **Módulos:** [81](../../curriculum/modulos/modulo-81.md)
+
+### sobrecorrección
+
+Error de revisión que reemplaza una afirmación por su opuesta con igual o menor sustento que la original.
+
+- **En simple:** Al corregir, afirmar lo contrario sin tener mejor respaldo.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [02](../../curriculum/modulos/modulo-02.md), [03](../../curriculum/modulos/modulo-03.md)
 
 ### sobrerreserva
 
@@ -1215,6 +1414,14 @@ Obligación en la que cada deudor está obligado al total, y pagando uno se exti
 - **En simple:** Es cuando cada deudor responde por toda la deuda.
 - **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
 
+### solidez de un argumento
+
+Propiedad del argumento deductivo que es válido y cuyas premisas son efectivamente verdaderas.
+
+- **En simple:** Un argumento bien construido y además con premisas verdaderas.
+- **No confundir con:** Con la validez lógica.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
 ### solución amistosa
 
 Mecanismo del procedimiento ante la Comisión Interamericana por el cual las partes acuerdan una reparación sobre bases de respeto a los derechos humanos, con homologación por la Comisión.
@@ -1257,6 +1464,13 @@ Persona natural o jurídica que, como titular del reconocimiento oficial, admini
 
 - **En simple:** Persona o entidad que mantiene y administra un colegio.
 - **Módulos:** [61](../../curriculum/modulos/modulo-61.md)
+
+### sostenedor y proyecto educativo
+
+El sostenedor es la persona responsable del funcionamiento de un establecimiento; el proyecto educativo expresa sus principios, objetivos y orientación.
+
+- **En simple:** Quien mantiene un establecimiento y la orientación que este declara.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### sostenibilidad empresarial
 
@@ -1322,12 +1536,35 @@ Mecanismo de reemplazo temporal o definitivo del Presidente en caso de impedimen
 - **En simple:** Quién reemplaza al Presidente cuando no puede ejercer su cargo.
 - **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
 
+### subsanar
+
+Corregir un vicio, error u omisión de un acto, escrito o actuación, cuando el ordenamiento permite enmendarlo sin invalidar o rechazar lo obrado.
+
+- **En simple:** Arreglar un defecto u omisión para que algo pueda seguir adelante o ser válido.
+- **No confundir con:** Convalidar: validar lo viciado, a veces sin corregir nada materialmente.
+- **Módulos:** [11](../../curriculum/modulos/modulo-11.md), [16](../../curriculum/modulos/modulo-16.md)
+
+### subsecretaría
+
+Órgano de colaboración inmediata del ministro, a cargo de un subsecretario, que coordina la acción de servicios y cumple las funciones administrativas internas que la ley le encomienda.
+
+- **En simple:** Órgano de un ministerio dirigido por un subsecretario.
+- **No confundir con:** Ministerio: la subsecretaría es parte de él.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
 ### subsecretario
 
 Jefe superior de servicio inmediatamente bajo el ministro, que coordina la acción de los órganos del ministerio y lo reemplaza en su ausencia.
 
 - **En simple:** Autoridad que sigue al ministro en un ministerio y lo subroga.
 - **Módulos:** [12](../../curriculum/modulos/modulo-12.md), [13](../../curriculum/modulos/modulo-13.md)
+
+### subsidiariedad negativa y positiva
+
+Dos dimensiones de la subsidiariedad: la que limita la intervención estatal y la que la exige ante la insuficiencia de personas y grupos.
+
+- **En simple:** Abstenerse cuando otros pueden hacerlo bien, y ayudar cuando no alcanzan.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
 
 ### subsidio familiar
 
@@ -1414,6 +1651,29 @@ Derecho político por el cual los ciudadanos participan en la elección de autor
 - **En simple:** El derecho y acto de votar para elegir autoridades o decidir una consulta.
 - **Módulos:** [84](../../curriculum/modulos/modulo-84.md)
 
+### sufragio censitario
+
+Derecho de voto restringido según la riqueza, la propiedad o la contribución del elector.
+
+- **En simple:** Solo votan quienes cumplen requisitos de renta o bienes.
+- **No confundir con:** Con el sufragio universal.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### sui iuris
+
+Condición romana de la persona no sometida a potestad ajena, con capacidad para ser titular de un patrimonio.
+
+- **En simple:** En Roma, quien no estaba bajo la potestad de otro.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### sujeción
+
+Situación pasiva correlativa a una potestad, en la que el sujeto no puede impedir que se produzcan efectos sobre su esfera jurídica.
+
+- **En simple:** La posición de quien debe soportar los efectos de una decisión ajena.
+- **No confundir con:** Con el deber, que exige una conducta propia.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
 ### sujeto activo
 
 Titular del crédito tributario que puede exigir su pago al sujeto pasivo. En Chile corresponde al Fisco o a entes con potestad de recaudación autorizada por ley, como las municipalidades en ciertos tributos.
@@ -1441,6 +1701,13 @@ Entidad con personalidad jurídica internacional, titular de derechos y obligaci
 
 - **En simple:** Quien puede tener derechos y deberes directamente según las reglas entre países.
 - **Módulos:** [68](../../curriculum/modulos/modulo-68.md)
+
+### sujeto de la norma
+
+Persona u órgano a quien una disposición atribuye la obligación, facultad o prohibición.
+
+- **En simple:** Quien debe, puede o no puede actuar según una regla.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
 ### sujeto obligado
 
@@ -1555,6 +1822,14 @@ Conjunto de atribuciones de supervigilancia de la Corte Suprema sobre el funcion
 - **En simple:** Facultad de la Corte Suprema de vigilar, corregir y administrar a los tribunales.
 - **Módulos:** [76](../../curriculum/modulos/modulo-76.md), [79](../../curriculum/modulos/modulo-79.md)
 
+### supervigilancia
+
+Función de vigilancia de la autoridad sobre entidades o actividades para asegurar el cumplimiento de sus deberes.
+
+- **En simple:** Control estatal sobre cómo se ejerce un derecho o funciona una actividad.
+- **No confundir con:** No confundir con la tutela ni con el control jerárquico.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [13](../../curriculum/modulos/modulo-13.md)
+
 ### supervisión clínica
 
 Acompañamiento y control del trabajo del estudiante por un responsable habilitado, que cuida la calidad, la ética y los intereses de quienes son atendidos o simulados.
@@ -1583,6 +1858,14 @@ Principio que sitúa a la Constitución en la cúspide del ordenamiento jurídic
 - **En simple:** Principio según el cual la Constitución está por encima de todas las demás normas, y ninguna ley u orden puede contradecirla.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [09](../../curriculum/modulos/modulo-09.md), [11](../../curriculum/modulos/modulo-11.md)
 
+### supresión de datos
+
+Derecho del titular a que sus datos personales sean eliminados en los supuestos legales, con las excepciones que la norma establece.
+
+- **En simple:** Eliminar datos personales cuando la ley lo permite.
+- **No confundir con:** Anonimización, que conserva la información sin identificar a la persona.
+- **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
+
 ### supuesto de hecho
 
 Hipótesis descrita en la norma cuya verificación en la realidad desencadena la consecuencia jurídica prevista. Su comprobación mediante prueba es el paso previo a la aplicación de la norma al caso.
@@ -1590,12 +1873,34 @@ Hipótesis descrita en la norma cuya verificación en la realidad desencadena la
 - **En simple:** La situación que la regla describe y que, si ocurre en la vida real, hace que la regla se aplique.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [04](../../curriculum/modulos/modulo-04.md)
 
+### supuesto implícito
+
+Premisa no expresada de la que depende la fuerza de un apoyo o conclusión.
+
+- **En simple:** Una idea que se da por sentada para que el razonamiento funcione.
+- **No confundir con:** Con el supuesto de hecho de una norma.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md), [07](../../curriculum/modulos/modulo-07.md), [12](../../curriculum/modulos/modulo-12.md), [14](../../curriculum/modulos/modulo-14.md), [15](../../curriculum/modulos/modulo-15.md)
+
+### suspensión
+
+Paralización transitoria de efectos o de ejercicio en los casos que el ordenamiento prevé, sin extinguir aquello que se suspende.
+
+- **En simple:** Interrupción temporal de un derecho, plazo, acto o procedimiento.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [11](../../curriculum/modulos/modulo-11.md), [12](../../curriculum/modulos/modulo-12.md), [13](../../curriculum/modulos/modulo-13.md), [14](../../curriculum/modulos/modulo-14.md), [15](../../curriculum/modulos/modulo-15.md), [16](../../curriculum/modulos/modulo-16.md)
+
 ### suspensión condicional del procedimiento
 
 Salida alternativa en que se suspende el proceso por un plazo bajo el cumplimiento de condiciones fijadas por el juez, y que, al cumplirse, extingue la acción penal. Procede respecto de ciertos delitos y exige acuerdo entre fiscal e imputado.
 
 - **En simple:** Es un acuerdo por el cual el caso se detiene y se cierra si la persona cumple ciertas condiciones durante un tiempo.
 - **Módulos:** [33](../../curriculum/modulos/modulo-33.md)
+
+### suspensión de efectos del acto
+
+Efecto por el cual la presentación de un recurso o una decisión provisional impide que el acto impugnado se ejecute mientras se resuelve.
+
+- **En simple:** Que interponer una acción detenga el acto reclamado.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
 
 ### suspensión de garantías
 
@@ -1610,6 +1915,13 @@ Sustancia mineral susceptible de ser objeto de concesión minera conforme al Có
 
 - **En simple:** Mineral que cualquier persona puede pedir permiso para explotar.
 - **Módulos:** [58](../../curriculum/modulos/modulo-58.md)
+
+### sustento
+
+Apoyo verificable que justifica una afirmación y permite a un tercero comprobarla.
+
+- **En simple:** La norma, texto o dato que respalda una afirmación.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
 ### sustracción de menores
 

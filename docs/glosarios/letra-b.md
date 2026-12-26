@@ -20,7 +20,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**68 términos**, con la versión simple y la técnica.
+**77 términos**, con la versión simple y la técnica.
 
 ### balance general
 
@@ -78,6 +78,13 @@ Factores económicos, geográficos, culturales, lingüísticos o institucionales
 - **En simple:** Obstáculos que impiden que alguien reclame sus derechos, como costos o distancia.
 - **Módulos:** [92](../../curriculum/modulos/modulo-92.md)
 
+### base de datos académica
+
+Sistema que indexa publicaciones científicas y ofrece búsqueda por campos, filtros y operadores.
+
+- **En simple:** Colección organizada que permite buscar publicaciones.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
 ### base de datos genética
 
 Sistema que almacena perfiles genéticos con fines de investigación penal, sujeto a reglas sobre ingreso, acceso, conservación y eliminación.
@@ -106,6 +113,21 @@ Documento que fija las condiciones, requisitos y criterios de evaluación de un 
 - **En simple:** El documento que explica las reglas del concurso para elegir al proveedor del Estado.
 - **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
 
+### bases de un concurso
+
+Conjunto de condiciones que establece requisitos, etapas, plazos, criterios de evaluación y forma de decidir un proceso competitivo.
+
+- **En simple:** Documento que fija las reglas de un concurso concreto.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md), [15](../../curriculum/modulos/modulo-15.md)
+
+### bases institucionales del proceso constituyente
+
+Límites de contenido fijados previamente al órgano encargado de redactar una nueva Constitución.
+
+- **En simple:** Contenidos mínimos que la propuesta de Constitución debía respetar.
+- **No confundir con:** No confundir con las bases de la institucionalidad del texto vigente.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
 ### beneficiario de pensión
 
 Persona a quien la ley reconoce derecho a pensión de sobrevivencia, o titular del beneficio, según la clase de prestación.
@@ -119,6 +141,14 @@ Persona designada en la póliza para percibir la indemnización o el capital ase
 
 - **En simple:** Persona que recibe el dinero del seguro cuando ocurre el evento.
 - **Módulos:** [55](../../curriculum/modulos/modulo-55.md)
+
+### beneficiario final
+
+Persona natural que en último término posee o controla una entidad o se beneficia de una operación, directa o indirectamente.
+
+- **En simple:** La persona natural que realmente controla o se beneficia de una sociedad.
+- **No confundir con:** El titular formal de las acciones o el representante legal.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
 
 ### beneficio de excusión
 
@@ -393,6 +423,14 @@ Dispositivo o programa que permite leer un soporte sin enviarle órdenes que cam
 - **En simple:** Aparato que impide modificar un disco mientras se copia.
 - **Módulos:** [42](../../curriculum/modulos/modulo-42.md)
 
+### bloqueo de datos
+
+Suspensión temporal de cualquier operación de tratamiento sobre datos almacenados, por ejemplo mientras se discute su exactitud o vigencia.
+
+- **En simple:** Dejar de usar un dato por un tiempo, sin borrarlo.
+- **No confundir con:** Cancelación o supresión.
+- **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
+
 ### boleta
 
 Documento tributario emitido por vendedores o prestadores de servicios a consumidores finales que acredita la operación y el impuesto cobrado. No da derecho a crédito fiscal en la forma de la factura.
@@ -407,6 +445,13 @@ Garantía emitida por un banco a solicitud de un cliente, a favor de un tercero,
 
 - **En simple:** Documento bancario que asegura que se cumplirá un contrato o una oferta.
 - **Módulos:** [54](../../curriculum/modulos/modulo-54.md)
+
+### boletín legislativo
+
+Código con que se individualiza y sigue la tramitación de un proyecto de ley o de reforma.
+
+- **En simple:** Número que identifica un proyecto en el Congreso.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md), [12](../../curriculum/modulos/modulo-12.md)
 
 ### bolsa de valores
 
@@ -478,12 +523,26 @@ Distancia observable entre la norma formal y su aplicación efectiva, objeto de 
 - **En simple:** Diferencia entre lo que dice la norma y lo que realmente ocurre.
 - **Módulos:** [92](../../curriculum/modulos/modulo-92.md)
 
+### brevedad
+
+Cualidad de estilo que consiste en omitir las palabras que no aportan información, sin sacrificar condiciones ni excepciones.
+
+- **En simple:** Decir lo necesario sin palabras de relleno.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
 ### brocardo
 
 Máxima o aforismo jurídico, generalmente en latín, que condensa un principio y se utiliza en la argumentación y la docencia.
 
 - **En simple:** Frase breve, casi siempre en latín, que resume una regla del Derecho.
 - **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### buen comportamiento
+
+Requisito de permanencia de los jueces en sus funciones, cuya pérdida solo puede declararse por las autoridades y mediante los procedimientos que el ordenamiento prevé.
+
+- **En simple:** Condición para que los jueces permanezcan en su cargo.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
 
 ### buena fe
 
@@ -505,6 +564,13 @@ Convicción de haber adquirido el dominio por medios legítimos, exentos de frau
 
 - **En simple:** Es creer que se adquirió la cosa legítimamente, sin fraude.
 - **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+
+### buscador de jurisprudencia
+
+Sistema de consulta de decisiones judiciales por materia, tribunal, fecha, rol o texto, cuya cobertura no es necesariamente completa.
+
+- **En simple:** Herramienta para hallar fallos según criterios.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
 
 <!-- pie:inicio -->
 ---

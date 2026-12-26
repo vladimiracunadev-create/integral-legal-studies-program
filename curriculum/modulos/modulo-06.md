@@ -185,43 +185,120 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 📖 Términos de este módulo
 
-38 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
+115 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
 
+- **[acróstico o sigla mnemotécnica](../../docs/glosarios/letra-a.md):** Palabra o frase hecha con las iniciales de lo que se quiere recordar.
+- **[admisibilidad](../../docs/glosarios/letra-a.md):** Control previo de requisitos formales antes de revisar el fondo.
+- **[agrupación de información](../../docs/glosarios/letra-a.md):** Juntar elementos sueltos en bloques con sentido.
+- **[anotación](../../docs/glosarios/letra-a.md):** Todo lo que el lector escribe sobre el texto o a su lado.
+- **[apunte](../../docs/glosarios/letra-a.md):** Registro rápido y provisional de lo que se escucha o se lee.
+- **[árbol de clasificación](../../docs/glosarios/letra-a.md):** Esquema que divide una clase en tipos según un criterio.
 - **[articulado](../../docs/glosarios/letra-a.md):** El cuerpo de una ley ordenado en disposiciones numeradas.
+- **[atomicidad de la ficha](../../docs/glosarios/letra-a.md):** Regla de poner una sola idea en cada ficha.
+- **[autoevaluación](../../docs/glosarios/letra-a.md):** Juzgar el propio trabajo con criterios claros.
+- **[bases de un concurso](../../docs/glosarios/letra-b.md):** Documento que fija las reglas de un concurso concreto.
 - **[cedulario](../../docs/glosarios/letra-c.md):** Lista de temas o preguntas que pueden salir en un examen oral.
+- **[clave de recuperación](../../docs/glosarios/letra-c.md):** Pista que ayuda a encontrar en la memoria lo guardado.
+- **[código de marcas](../../docs/glosarios/letra-c.md):** Conjunto fijo de símbolos, cada uno con un significado.
+- **[concepto](../../docs/glosarios/letra-c.md):** La idea de los rasgos que algo debe reunir.
 - **[concurso de antecedentes](../../docs/glosarios/letra-c.md):** Selección para un cargo comparando los méritos de los postulantes.
+- **[concurso de selección](../../docs/glosarios/letra-c.md):** Proceso con bases públicas, requisitos y etapas para elegir a quien ocupa un cargo o recibe un beneficio.
+- **[condición acumulativa](../../docs/glosarios/letra-c.md):** Requisito que debe cumplirse junto con todos los demás.
+- **[condición alternativa](../../docs/glosarios/letra-c.md):** Requisito que basta por sí solo entre varias opciones.
 - **[considerando](../../docs/glosarios/letra-c.md):** Cada razón o fundamento numerado que el juez expone en la sentencia.
+- **[contaminación de materiales](../../docs/glosarios/letra-c.md):** Que un error se copie a las fichas, mapas o resúmenes hechos a partir de él.
+- **[cotejo con la fuente](../../docs/glosarios/letra-c.md):** Comparar lo que uno produjo con la fuente original.
+- **[criterio de clasificación](../../docs/glosarios/letra-c.md):** La pregunta que separa las ramas de una clasificación.
 - **[cronograma de estudio](../../docs/glosarios/letra-c.md):** Plan con qué estudiar cada día y cuándo repasar.
 - **[cuadro comparativo](../../docs/glosarios/letra-c.md):** Tabla que pone lado a lado instituciones parecidas.
 - **[cuestión jurídica](../../docs/glosarios/letra-c.md):** La pregunta de Derecho que el caso obliga a responder.
 - **[curva del olvido](../../docs/glosarios/letra-c.md):** Lo aprendido se va borrando con el tiempo si no se repasa.
+- **[defensa oral](../../docs/glosarios/letra-d.md):** Explicar un trabajo sin apuntes y responder preguntas.
+- **[deformación mnemotécnica](../../docs/glosarios/letra-d.md):** Error que introduce el propio truco para recordar.
+- **[descriptor de desempeño](../../docs/glosarios/letra-d.md):** La frase que describe cómo se ve un nivel de logro.
+- **[deuda de repaso](../../docs/glosarios/letra-d.md):** Repasos y revisiones atrasados que se van acumulando.
+- **[diagrama de flujo](../../docs/glosarios/letra-d.md):** Dibujo de pasos y decisiones que muestra cómo se avanza en un proceso.
+- **[disparador de actualización](../../docs/glosarios/letra-d.md):** Un suceso que obliga a volver a revisar lo concluido.
+- **[dosier](../../docs/glosarios/letra-d.md):** Conjunto de documentos que se reciben para trabajar.
+- **[efecto jurídico](../../docs/glosarios/letra-e.md):** Lo que se sigue si se cumplen las condiciones de una regla.
+- **[elaboración](../../docs/glosarios/letra-e.md):** Conectar lo nuevo con un porqué, un ejemplo o algo que ya se sabe.
+- **[enlace cruzado](../../docs/glosarios/letra-e.md):** Relación entre ideas que están en ramas distintas de un mapa.
 - **[epígrafe](../../docs/glosarios/letra-e.md):** El título corto de una parte del texto que anuncia su contenido.
+- **[error sembrado](../../docs/glosarios/letra-e.md):** Falla puesta a propósito en un material para que se la encuentre.
+- **[etiqueta temática](../../docs/glosarios/letra-e.md):** Palabra clave que permite reunir materiales de temas cruzados.
 - **[examen de grado](../../docs/glosarios/letra-e.md):** Examen final con que se obtiene el grado o título universitario en Derecho.
+- **[excepción a una regla](../../docs/glosarios/letra-e.md):** Un caso en que la regla general no se aplica o cambia su efecto.
 - **[exposición de motivos](../../docs/glosarios/letra-e.md):** La parte que cuenta por qué se quiso dictar una norma.
+- **[falla crítica](../../docs/glosarios/letra-f.md):** Error que obliga a rehacer un trabajo aunque el puntaje alcance.
 - **[ficha de estudio](../../docs/glosarios/letra-f.md):** Tarjeta o resumen breve de una norma, sentencia o concepto para repasar.
 - **[ficha de sentencia](../../docs/glosarios/letra-f.md):** Resumen ordenado de un fallo: hechos, problema, decisión y razones.
+- **[ficha jurídica](../../docs/glosarios/letra-f.md):** Registro breve y de estructura fija sobre una sola unidad: concepto, norma, fallo o fuente.
+- **[glosa](../../docs/glosarios/letra-g.md):** Una nota explicativa al margen de un texto.
+- **[gravedad de un defecto](../../docs/glosarios/letra-g.md):** Cuánto afecta un error a la conclusión.
+- **[hecho relevante](../../docs/glosarios/letra-h.md):** El hecho que, si cambiara, podría cambiar la solución del caso.
 - **[hechos relevantes](../../docs/glosarios/letra-h.md):** Los hechos que, si cambiaran, podrían cambiar la solución.
 - **[historia procesal](../../docs/glosarios/letra-h.md):** El camino del caso: quién demandó, qué se resolvió y quién reclamó.
+- **[hito](../../docs/glosarios/letra-h.md):** Punto intermedio de un plan que se puede comprobar.
+- **[holgura](../../docs/glosarios/letra-h.md):** Tiempo reservado sin tarea asignada para imprevistos.
+- **[ilusión de saber](../../docs/glosarios/letra-i.md):** Creer que se domina algo solo porque resulta familiar o fácil de leer.
+- **[imagen mental](../../docs/glosarios/letra-i.md):** Representación visual creada para fijar una idea.
+- **[inciso](../../docs/glosarios/letra-i.md):** Cada párrafo dentro de un artículo.
+- **[institución jurídica](../../docs/glosarios/letra-i.md):** Una figura con reglas propias, como el arrendamiento o el matrimonio.
+- **[interferencia de memoria](../../docs/glosarios/letra-i.md):** Confusión entre recuerdos parecidos.
+- **[intervalo de repaso](../../docs/glosarios/letra-i.md):** Tiempo entre un repaso y el siguiente.
+- **[inventario](../../docs/glosarios/letra-i.md):** Lista completa de lo que hay que estudiar, entregar o revisar.
+- **[inversor de sentido](../../docs/glosarios/letra-i.md):** Palabra breve que cambia la regla si se pierde, como «no» o «salvo».
+- **[laguna](../../docs/glosarios/letra-l.md):** Falta de regla para un caso que debería tenerla.
 - **[lectura analítica](../../docs/glosarios/letra-l.md):** Leer despacio separando ideas, condiciones, excepciones y efectos.
 - **[lectura crítica](../../docs/glosarios/letra-l.md):** Leer evaluando argumentos, supuestos y calidad de las fuentes.
+- **[lectura de comprensión](../../docs/glosarios/letra-l.md):** Lectura continua que sigue el hilo del argumento.
 - **[lectura exploratoria](../../docs/glosarios/letra-l.md):** Mirada rápida inicial para saber de qué trata un texto y cómo está ordenado.
+- **[mantenimiento de fichas](../../docs/glosarios/letra-m.md):** Detectar fichas sin conexiones o con apoyo normativo desactualizado.
 - **[mapa conceptual](../../docs/glosarios/letra-m.md):** Esquema que une ideas con flechas para ver cómo se relacionan.
+- **[mapa mental](../../docs/glosarios/letra-m.md):** Dibujo radial de ideas asociadas alrededor de un tema central.
 - **[memoria de prueba](../../docs/glosarios/letra-m.md):** Trabajo de investigación escrito para obtener el grado en Derecho.
+- **[memoria de sentido](../../docs/glosarios/letra-m.md):** Recordar la idea y poder decirla de otra manera.
+- **[memoria literal](../../docs/glosarios/letra-m.md):** Recordar las palabras exactas.
 - **[metacognición](../../docs/glosarios/letra-m.md):** Darse cuenta de cuánto se entiende y ajustar la forma de estudiar.
+- **[método de los lugares](../../docs/glosarios/letra-m.md):** Asociar ideas a puntos de un recorrido conocido.
 - **[nemotecnia](../../docs/glosarios/letra-n.md):** Trucos para recordar, como siglas o imágenes.
+- **[nota de estudio](../../docs/glosarios/letra-n.md):** Texto rehecho con palabras propias sobre una idea o pasaje.
 - **[obiter dicta](../../docs/glosarios/letra-o.md):** Comentarios que un juez hace de pasada en una sentencia, sin que sean la razón de su decisión.
+- **[olvido](../../docs/glosarios/letra-o.md):** Pérdida gradual de la capacidad de recordar lo aprendido.
+- **[palabra ancla](../../docs/glosarios/letra-p.md):** Término que al verlo permite reconstruir una idea.
 - **[palacio de la memoria](../../docs/glosarios/letra-p.md):** Imaginar un recorrido conocido y ubicar en él lo que hay que recordar.
 - **[parte considerativa](../../docs/glosarios/letra-p.md):** La parte donde el tribunal explica sus razones.
 - **[parte expositiva](../../docs/glosarios/letra-p.md):** La parte de la sentencia que resume quiénes litigan, qué piden y qué pasó en el juicio.
 - **[parte resolutiva](../../docs/glosarios/letra-p.md):** Parte final de la sentencia donde el tribunal dice qué decide.
+- **[pauta de evaluación](../../docs/glosarios/letra-p.md):** Criterios con los que se corrige un trabajo o examen.
+- **[planificación hacia atrás](../../docs/glosarios/letra-p.md):** Ordenar las tareas partiendo de la fecha límite hasta hoy.
 - **[práctica de recuperación](../../docs/glosarios/letra-p.md):** Intentar recordar sin mirar, porque eso fija mejor lo aprendido.
 - **[práctica intercalada](../../docs/glosarios/letra-p.md):** Mezclar tipos de problemas en vez de repetir siempre el mismo.
+- **[proposición](../../docs/glosarios/letra-p.md):** Lo que se afirma, y puede ser verdadero o falso.
+- **[publicación de las normas](../../docs/glosarios/letra-p.md):** La difusión oficial que permite conocer una norma y exigirla.
+- **[punto de control de lectura](../../docs/glosarios/letra-p.md):** Pausa programada para comprobar lo entendido sin mirar el texto.
 - **[ratio decidendi](../../docs/glosarios/letra-r.md):** Razón central que explica por qué un tribunal decidió como lo hizo.
 - **[recuerdo activo](../../docs/glosarios/letra-r.md):** Estudiar tratando de recordar sin mirar los apuntes.
+- **[recuperación activa](../../docs/glosarios/letra-r.md):** Intentar traer la respuesta a la mente antes de mirarla.
+- **[registro de errores](../../docs/glosarios/letra-r.md):** Lista de fallos con su causa y cuándo se volverán a intentar.
+- **[registro de tiempo](../../docs/glosarios/letra-r.md):** Anotación de cuánto tardó realmente cada tarea.
+- **[regresión ocular](../../docs/glosarios/letra-r.md):** Volver atrás con la vista para releer.
 - **[repaso espaciado](../../docs/glosarios/letra-r.md):** Repasar lo aprendido a intervalos crecientes para recordarlo mejor.
+- **[repaso pasivo](../../docs/glosarios/letra-r.md):** Releer o volver a escuchar sin intentar recordar.
+- **[retroalimentación](../../docs/glosarios/letra-r.md):** Información sobre qué mejorar y cómo.
 - **[sentencia](../../docs/glosarios/letra-s.md):** Decisión final de un tribunal que resuelve un conflicto.
+- **[simulacro](../../docs/glosarios/letra-s.md):** Ensayo en condiciones parecidas a las reales.
+- **[sistema de estudio](../../docs/glosarios/letra-s.md):** Técnicas conectadas donde el resultado de una alimenta la siguiente.
 - **[subvocalización](../../docs/glosarios/letra-s.md):** Pronunciar mentalmente cada palabra mientras se lee.
+- **[sujeto de la norma](../../docs/glosarios/letra-s.md):** Quien debe, puede o no puede actuar según una regla.
 - **[tarjetas de estudio](../../docs/glosarios/letra-t.md):** Fichas con pregunta por un lado y respuesta por otro.
+- **[tenor literal](../../docs/glosarios/letra-t.md):** Lo que dicen las palabras de un texto.
+- **[teoría predictiva del Derecho](../../docs/glosarios/letra-t.md):** Entender el Derecho como lo que probablemente decidirán los tribunales.
+- **[tesis o memoria de título](../../docs/glosarios/letra-t.md):** Trabajo escrito de investigación que algunos programas exigen para obtener un grado o título.
+- **[texto normativo](../../docs/glosarios/letra-t.md):** El que establece reglas obligatorias, como una ley o un reglamento.
+- **[trazabilidad](../../docs/glosarios/letra-t.md):** Poder reconstruir de dónde salió cada afirmación.
+- **[verbo rector](../../docs/glosarios/letra-v.md):** La acción central que una norma ordena, prohíbe o permite.
+- **[versión de una norma](../../docs/glosarios/letra-v.md):** El texto de una norma tal como regía en cierto período.
 - **[vistos](../../docs/glosarios/letra-v.md):** Parte inicial de ciertos actos donde se listan los antecedentes considerados.
 - **[voto de prevención](../../docs/glosarios/letra-v.md):** Un juez concuerda con el resultado, pero agrega o cambia razones.
 - **[voto disidente](../../docs/glosarios/letra-v.md):** Opinión del juez que no está de acuerdo con la mayoría.

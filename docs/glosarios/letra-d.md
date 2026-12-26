@@ -20,7 +20,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**281 términos**, con la versión simple y la técnica.
+**347 términos**, con la versión simple y la técnica.
 
 ### dación en pago
 
@@ -57,6 +57,14 @@ Representación de hechos o información en forma procesable por un sistema info
 - **En simple:** Información digital almacenada o transmitida por un sistema.
 - **Módulos:** [42](../../curriculum/modulos/modulo-42.md)
 
+### dato sensible
+
+Dato personal referido a características físicas o morales o a hechos de la vida privada o intimidad, cuyo tratamiento está sujeto a exigencias más estrictas.
+
+- **En simple:** Información personal delicada, como la salud o las creencias, con protección reforzada.
+- **No confundir con:** Dato personal en general.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md), [16](../../curriculum/modulos/modulo-16.md)
+
 ### datos abiertos
 
 Datos publicados en formatos accesibles y reutilizables, sin restricciones, para fomentar la participación y la innovación.
@@ -78,6 +86,14 @@ Datos de causas y resoluciones puestos a disposición pública con fines de tran
 
 - **En simple:** Información de tribunales que se publica para que cualquiera la analice.
 - **Módulos:** [93](../../curriculum/modulos/modulo-93.md)
+
+### datos (modelo de Toulmin)
+
+Información que se ofrece como base de la pretensión en el modelo de Toulmin.
+
+- **En simple:** Los hechos de partida de un argumento.
+- **No confundir con:** Con los datos informáticos o personales.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
 ### datos personales
 
@@ -207,12 +223,27 @@ Deber del administrador de actuar en interés social, evitando conflictos de int
 - **En simple:** Obligación de no anteponer el interés propio al de la sociedad.
 - **Módulos:** [47](../../curriculum/modulos/modulo-47.md)
 
+### deber de obedecer el Derecho
+
+Problema de filosofía jurídica sobre si existe una razón general para cumplir las normas por el solo hecho de ser Derecho.
+
+- **En simple:** La obligación moral o política de cumplir la ley por serlo.
+- **No confundir con:** Con la obediencia debida.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
 ### deber de protección del empleador
 
 Obligación del empleador de adoptar todas las medidas necesarias para proteger eficazmente a los trabajadores.
 
 - **En simple:** Obligación de cuidar la vida y salud de quienes trabajan.
 - **Módulos:** [44](../../curriculum/modulos/modulo-44.md), [46](../../curriculum/modulos/modulo-46.md)
+
+### deber de protección del Estado
+
+Deber estatal de adoptar medidas razonables para prevenir afectaciones de derechos, incluso causadas por particulares.
+
+- **En simple:** Obligación de actuar frente a riesgos conocidos para los derechos.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
 ### deber de reserva
 
@@ -234,6 +265,14 @@ Deber del abogado de no inducir a error al tribunal ni presentar hechos o docume
 
 - **En simple:** Obligación de no mentir ni engañar al tribunal.
 - **Módulos:** [77](../../curriculum/modulos/modulo-77.md)
+
+### deber jurídico
+
+Conducta que una norma exige a un sujeto y cuyo incumplimiento puede acarrear una consecuencia jurídica.
+
+- **En simple:** Lo que alguien está obligado a hacer o a no hacer porque una norma lo exige.
+- **No confundir con:** Con la carga, cuyo incumplimiento solo hace perder una ventaja propia.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
 ### debida diligencia
 
@@ -284,6 +323,14 @@ Monto del impuesto al valor agregado que el vendedor o prestador recarga en sus 
 - **En simple:** El IVA que cobra el vendedor a sus clientes y debe entregar al Fisco.
 - **No confundir con:** Se compensa con el crédito fiscal.
 - **Módulos:** [51](../../curriculum/modulos/modulo-51.md)
+
+### decaimiento del acto administrativo
+
+Extinción de la eficacia de un acto por desaparición sobreviniente de sus presupuestos de hecho o de derecho, categoría de origen doctrinal y jurisprudencial.
+
+- **En simple:** Pérdida de sentido o de efecto de un acto porque cambiaron las circunstancias que lo sostenían.
+- **No confundir con:** Decaimiento del procedimiento, invalidación o revocación.
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
 
 ### decaimiento del procedimiento
 
@@ -336,12 +383,27 @@ Transparencia sobre la herramienta empleada y verificación humana de sus result
 - **En simple:** Aviso que indica si se usó inteligencia artificial en un trabajo y cómo.
 - **Módulos:** [80](../../curriculum/modulos/modulo-80.md), [83](../../curriculum/modulos/modulo-83.md)
 
+### declaración de uso de inteligencia artificial
+
+Constancia del empleo de herramientas de inteligencia artificial en un trabajo, de su alcance y de la verificación realizada.
+
+- **En simple:** Contar qué se le pidió a la IA y qué se comprobó.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
 ### declaración del riesgo
 
 Deber del contratante de informar con exactitud las circunstancias que permiten al asegurador apreciar el riesgo. La inexactitud puede acarrear consecuencias sobre la cobertura.
 
 - **En simple:** Información que el asegurado entrega al asegurador sobre lo que quiere asegurar.
 - **Módulos:** [55](../../curriculum/modulos/modulo-55.md)
+
+### declaración jurada
+
+Manifestación escrita en que una persona asevera la verdad de determinados hechos bajo juramento o promesa, con consecuencias si es falsa.
+
+- **En simple:** Documento en que alguien afirma algo bajo su responsabilidad.
+- **No confundir con:** Declaración notarial: el notario autoriza la firma, no certifica que lo dicho sea cierto.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
 
 ### Declaración Universal de Derechos Humanos
 
@@ -365,6 +427,13 @@ Consecuencia accesoria de la condena por la cual el Estado se apropia de instrum
 - **No confundir con:** No es lo mismo que el embargo, que es una medida para asegurar el pago de una deuda.
 - **Módulos:** [31](../../curriculum/modulos/modulo-31.md), [40](../../curriculum/modulos/modulo-40.md)
 
+### decretal
+
+Carta o decisión pontificia que resuelve una cuestión y adquiere valor normativo, recogida en colecciones.
+
+- **En simple:** Una decisión del papa con valor de norma.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
 ### decreto
 
 Acto administrativo escrito dictado por el Presidente de la República o por un ministro por orden de este, que puede contener normas generales o decisiones particulares. Se distingue de la ley por su origen y su jerarquía inferior.
@@ -373,12 +442,28 @@ Acto administrativo escrito dictado por el Presidente de la República o por un 
 - **No confundir con:** No es sinónimo de ley, aunque se publique también en el Diario Oficial.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
+### decreto alcaldicio
+
+Acto mediante el cual el alcalde resuelve casos particulares u otros asuntos de su competencia, con la forma y motivación que corresponda.
+
+- **En simple:** Decisión formal del alcalde.
+- **No confundir con:** Ordenanza, que es una norma general aprobada con el concejo.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
 ### decreto con fuerza de ley
 
 Norma dictada por el Presidente de la República en virtud de una delegación del Congreso sobre materias de ley, con los límites de materia y plazo que fije la ley delegatoria.
 
 - **En simple:** Norma dictada por el Presidente con autorización del Congreso, que tiene el mismo rango que una ley.
 - **Módulos:** [12](../../curriculum/modulos/modulo-12.md), [13](../../curriculum/modulos/modulo-13.md)
+
+### decreto ley
+
+Norma de rango legal dictada por el poder gubernativo sin delegación del Congreso, propia de períodos de quiebre constitucional.
+
+- **En simple:** Una norma con fuerza de ley dictada por el gobierno en una ruptura institucional.
+- **No confundir con:** Con el decreto con fuerza de ley, que nace de una delegación legislativa.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
 ### decreto supremo
 
@@ -387,6 +472,14 @@ Acto administrativo dictado por el Presidente de la República, en ejercicio de 
 - **En simple:** Orden escrita del Presidente o de un ministro que da una instrucción sobre un asunto de gobierno.
 - **No confundir con:** Se confunde con la ley: el decreto es de rango inferior y debe respetarla.
 - **Módulos:** [12](../../curriculum/modulos/modulo-12.md), [13](../../curriculum/modulos/modulo-13.md)
+
+### deducción
+
+Razonamiento en que, si las premisas son verdaderas, la conclusión no puede ser falsa.
+
+- **En simple:** La conclusión se sigue necesariamente de las premisas.
+- **No confundir con:** Con la verdad de las premisas, que la deducción no garantiza.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
 ### deducible
 
@@ -401,6 +494,28 @@ Contenido sintético generado con IA que imita a personas, y plantea riesgos pro
 
 - **En simple:** Video, audio o imagen falsa creada con IA que parece real.
 - **Módulos:** [80](../../curriculum/modulos/modulo-80.md)
+
+### defectos de forma subsanables
+
+Infracciones a requisitos de una presentación o actuación que admiten reparación sin afectar el fondo.
+
+- **En simple:** Errores formales que se pueden corregir.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
+### defensa jurídica
+
+Derecho a ser asesorado y representado por un letrado para hacer valer los propios intereses.
+
+- **En simple:** La asistencia e intervención de un abogado.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
+### defensa oral
+
+Exposición verbal en que el autor justifica su producto y contesta objeciones ante quien evalúa.
+
+- **En simple:** Explicar un trabajo sin apuntes y responder preguntas.
+- **No confundir con:** No confundir con la defensa de un imputado o demandado.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md), [07](../../curriculum/modulos/modulo-07.md), [10](../../curriculum/modulos/modulo-10.md), [12](../../curriculum/modulos/modulo-12.md)
 
 ### defensa oral del proyecto
 
@@ -431,11 +546,62 @@ Servicio público destinado a proporcionar defensa penal a imputados o acusados 
 - **En simple:** Es el servicio del Estado que ofrece defensa gratuita a quienes no pueden pagar un abogado en un proceso penal.
 - **Módulos:** [35](../../curriculum/modulos/modulo-35.md)
 
+### deferencia técnica
+
+Criterio según el cual el tribunal evita reemplazar las apreciaciones técnicas razonables del órgano especializado, sin renunciar a controlar legalidad y fundamentos; su intensidad se discute.
+
+- **En simple:** Respeto del juez por el juicio especializado de la autoridad.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
+### déficit presupuestario
+
+Situación en que los gastos superan los ingresos previstos o efectivos de un presupuesto, o faltan recursos para cumplir las obligaciones.
+
+- **En simple:** Cuando los ingresos no alcanzan para cubrir los gastos.
+- **No confundir con:** Deuda, que es lo que se debe acumulado.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
+### definición circular
+
+Defecto de la definición en que el término definido, o uno que depende de él, reaparece en la explicación.
+
+- **En simple:** La que usa la misma palabra definida para explicarla, así que no informa nada.
+- **No confundir con:** No confundir con la petición de principio, que afecta a un argumento.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### definición estipulativa
+
+Definición que asigna o precisa el sentido de un término para un contexto determinado, pudiendo apartarse del uso común.
+
+- **En simple:** La que alguien fija para usar una palabra de cierta manera en su documento.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
 ### definición legal
 
 Definición que fija el legislador para un término, obligatoria en la aplicación de esa norma. Prevalece sobre el significado común.
 
 - **En simple:** Significado de una palabra que la propia ley establece para sus fines.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### definición lexicográfica
+
+Definición descriptiva que informa los significados que una expresión tiene en el uso de una comunidad, sin prescribirlos.
+
+- **En simple:** La que cuenta cómo se usa una palabra, como en un diccionario.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### definición por género y diferencia
+
+Técnica de definición que ubica lo definido en un género próximo y añade la diferencia específica que lo separa de las demás especies.
+
+- **En simple:** Definir diciendo a qué clase pertenece algo y qué lo distingue dentro de ella.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### definición trampa
+
+Definición estipulativa que altera de modo sorpresivo el significado usual de un término y modifica así el alcance de las obligaciones.
+
+- **En simple:** Definición que cambia el sentido esperado de una palabra sin advertirlo.
 - **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
 ### definiciones contractuales
@@ -444,6 +610,20 @@ Sección que fija el significado de términos clave usados en el contrato para u
 
 - **En simple:** Parte del contrato donde se explica qué significan las palabras importantes que se usarán después.
 - **Módulos:** [73](../../curriculum/modulos/modulo-73.md)
+
+### definir
+
+Operación por la que se delimita el significado de un término, distinta de demostrar que aquello que nombra existe.
+
+- **En simple:** Fijar o explicar qué significa una expresión.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### deformación mnemotécnica
+
+Distorsión del contenido causada por simplificar o forzar la información para ajustarla a un recurso de memoria.
+
+- **En simple:** Error que introduce el propio truco para recordar.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
 ### delación compensada
 
@@ -466,12 +646,26 @@ Traspaso de competencias dentro de una organización que puede trasladar deberes
 - **En simple:** Entregar a otro ciertas tareas con sus responsabilidades.
 - **Módulos:** [41](../../curriculum/modulos/modulo-41.md)
 
+### delegación presidencial
+
+Órgano que ejerce en una región o provincia funciones de gobierno interior como representante del Presidente de la República.
+
+- **En simple:** Representación del Presidente en el territorio.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
 ### delegado presidencial
 
 Autoridad designada por el Presidente de la República para ejercer el gobierno interior en una región o provincia, distinta del gobernador regional electo.
 
 - **En simple:** Representante del Presidente en una región o provincia.
 - **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
+### delimitación
+
+Definición del alcance de una investigación que precisa qué incluye y qué queda fuera.
+
+- **En simple:** Las fronteras de materia, tiempo, lugar y sujetos de un estudio.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
 
 ### delito
 
@@ -636,6 +830,13 @@ Exigencia de que los partidos se organicen y decidan según procedimientos democ
 - **En simple:** Reglas para que los partidos decidan sus autoridades y candidatos con participación de sus miembros.
 - **Módulos:** [84](../../curriculum/modulos/modulo-84.md)
 
+### democracia protegida
+
+Concepto con que se describe un diseño constitucional que restringe el pluralismo y la regla de mayoría mediante contrapesos especiales.
+
+- **En simple:** Modelo con órganos y reglas que limitan la decisión de las mayorías.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
 ### denegación de embarque
 
 Negativa de abordo que puede generar derechos de compensación al pasajero conforme a la normativa.
@@ -783,6 +984,13 @@ Derecho de la personalidad que protege la esfera privada y familiar frente a int
 - **En simple:** Es el derecho a que se respete la vida privada de cada persona.
 - **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [45](../../curriculum/modulos/modulo-45.md)
 
+### derecho a la protección de la salud
+
+Derecho constitucional que asegura el acceso libre e igualitario a acciones de salud y la libertad de elegir sistema.
+
+- **En simple:** Acceso a acciones para promover, proteger, recuperar y rehabilitar la salud.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### derecho a la salud
 
 Derecho que comprende el libre e igualitario acceso a acciones de promoción, protección y recuperación de la salud, con el Estado como garante del acceso a prestaciones y del control de su ejercicio.
@@ -868,6 +1076,13 @@ Ordenamiento jurídico de la Iglesia Católica. Influyó históricamente en mate
 - **En simple:** Normas propias de la Iglesia Católica, que influyeron en el derecho de familia y de contratos.
 - **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
 
+### derecho castellano
+
+Ordenamiento de la Corona de Castilla, con textos como las Siete Partidas, que rigió supletoriamente en América.
+
+- **En simple:** El derecho de la Corona de Castilla, aplicado también en Indias.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
 ### derecho comparado
 
 Disciplina y método que confronta ordenamientos jurídicos para identificar semejanzas y diferencias, clasificarlos y explicar su evolución, y para fundamentar interpretaciones o reformas.
@@ -895,6 +1110,14 @@ Familia o conjunto de ordenamientos fundados principalmente en costumbres comuni
 
 - **En simple:** Sistemas jurídicos en que las normas se basan sobre todo en la costumbre y la tradición de la comunidad.
 - **Módulos:** [72](../../curriculum/modulos/modulo-72.md)
+
+### derecho continental
+
+Familia de ordenamientos de raíz romanista en que la ley escrita y la codificación son la fuente principal y la doctrina cumple un papel sistematizador.
+
+- **En simple:** Tradición jurídica, a la que pertenece Chile, organizada en torno a códigos y leyes escritas.
+- **No confundir con:** No significa que la jurisprudencia carezca de influencia.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
 ### derecho de acceso a la información pública
 
@@ -976,6 +1199,14 @@ Conjunto de normas que regulan la conducción de hostilidades y protegen a quien
 - **En simple:** Reglas que limitan cómo se hace la guerra.
 - **Módulos:** [89](../../curriculum/modulos/modulo-89.md)
 
+### derecho de oposición al tratamiento
+
+Facultad del titular de datos para requerir que no se realice o que cese un tratamiento determinado en las situaciones que la ley prevé.
+
+- **En simple:** Derecho a negarse a que se usen los datos propios en ciertos casos.
+- **No confundir con:** Revocar el consentimiento, y la supresión.
+- **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
+
 ### derecho de petición
 
 Facultad de dirigirse a la autoridad para presentar solicitudes sobre asuntos de interés público o privado, sin otra limitación que proceder en términos respetuosos y convenientes.
@@ -1010,6 +1241,14 @@ Ficción legal por la cual una persona ocupa el lugar y grado de su padre o madr
 
 - **En simple:** Los hijos ocupan el lugar de su padre fallecido para heredar.
 - **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### derecho de resistencia
+
+Doctrina sobre la facultad de oponerse a una autoridad o norma tiránica o ilegítima, con distintos límites según cada autor.
+
+- **En simple:** Oponerse a un poder que se considera ilegítimo.
+- **No confundir con:** Con la desobediencia civil, pacífica y pública.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
 ### derecho de retracto
 
@@ -1096,6 +1335,22 @@ Conjunto de derechos personales, perpetuos y no renunciables, como paternidad, i
 - **En simple:** Derecho a que se reconozca la autoría y se respete la obra.
 - **Módulos:** [62](../../curriculum/modulos/modulo-62.md)
 
+### Derecho natural
+
+Conjunto de principios que, según el iusnaturalismo, rigen la conducta por razón o naturaleza y sirven de criterio al derecho positivo.
+
+- **En simple:** Principios de justicia que se consideran válidos aunque ninguna autoridad los haya dictado.
+- **No confundir con:** Con las leyes de la naturaleza física.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
+### Derecho objetivo
+
+Conjunto de normas jurídicas que integran un ordenamiento o una parte de él, con independencia de quién pueda invocarlas en un caso.
+
+- **En simple:** El conjunto de normas que rigen, por ejemplo las del trabajo.
+- **No confundir con:** Con derecho subjetivo, que es la facultad de una persona determinada.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
 ### derecho patrimonial del autor
 
 Facultades de contenido económico del autor para utilizar, reproducir, comunicar y distribuir su obra, y autorizar o prohibir su uso por terceros, que son transferibles y de duración limitada.
@@ -1117,12 +1372,34 @@ Derecho que sólo puede reclamarse de ciertas personas que, por un hecho suyo o 
 - **En simple:** Es un derecho que se tiene contra una persona determinada, como el derecho a que me paguen una deuda.
 - **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [22](../../curriculum/modulos/modulo-22.md)
 
+### Derecho positivo
+
+Conjunto de normas creadas y reconocidas por hechos sociales o actos de autoridad en una comunidad determinada.
+
+- **En simple:** El Derecho puesto por autoridades o prácticas sociales.
+- **No confundir con:** Positivo no significa bueno ni favorable.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
+### derecho prestacional
+
+Derecho cuyo cumplimiento requiere una actividad positiva de provisión de bienes o servicios.
+
+- **En simple:** El que exige acciones y recursos del Estado.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
 ### derecho privado
 
 Conjunto de normas que regulan las relaciones entre particulares, o del Estado cuando actúa sin potestad pública, bajo el principio de autonomía de la voluntad. Comprende el derecho civil y el derecho comercial, entre otras ramas.
 
 - **En simple:** Parte del Derecho que regula las relaciones entre particulares en condición de igualdad, como comprar, casarse o heredar.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### derecho propio
+
+Ordenamiento particular de una comunidad, opuesto históricamente al derecho común y preferido a este en su ámbito.
+
+- **En simple:** Las normas particulares de una ciudad, reino o gremio.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
 
 ### derecho público
 
@@ -1174,6 +1451,13 @@ Conjunto de normas que establecen derechos, obligaciones, delitos y sus consecue
 
 - **En simple:** Normas que dicen qué derechos y deberes tienen las personas, no cómo se reclaman.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### Derecho vivo
+
+Expresión de Ehrlich para las normas efectivamente observadas en la vida social, más allá de las escritas.
+
+- **En simple:** Las reglas que de hecho ordenan la vida de los grupos.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
 ### derechos adquiridos
 
@@ -1290,6 +1574,13 @@ Derechos a decidir de forma libre sobre la propia sexualidad y a no sufrir viole
 - **En simple:** Derecho a vivir la sexualidad libremente y con seguridad.
 - **Módulos:** [86](../../curriculum/modulos/modulo-86.md)
 
+### derechos sociales
+
+Derechos que exigen del Estado acciones, prestaciones o regulación para asegurar condiciones de vida digna.
+
+- **En simple:** Derechos como salud, educación y seguridad social.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
 ### derivación del caso
 
 Remisión fundada de un consultante a otro servicio o profesional cuando el asunto excede la competencia, el alcance o las posibilidades de la clínica.
@@ -1312,12 +1603,41 @@ Pérdida de vigencia de una norma por declaración explícita de otra posterior 
 - **No confundir con:** No es lo mismo que la derogación tácita.
 - **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
 
+### derogación orgánica
+
+Pérdida de vigencia que se entiende producida cuando una ley posterior regula íntegramente la materia de la anterior.
+
+- **En simple:** Una ley nueva regula por completo una materia y desplaza a la antigua.
+- **No confundir con:** Categoría doctrinal con límites.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### derogación parcial
+
+Pérdida de vigencia de una parte de un cuerpo normativo, que subsiste en lo restante.
+
+- **En simple:** Deja sin efecto solo una parte de una norma.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [08](../../curriculum/modulos/modulo-08.md)
+
 ### derogación tácita
 
 Pérdida de vigencia de una norma por la dictación de otra posterior de contenido incompatible, sin declaración expresa.
 
 - **En simple:** Cuando una ley nueva es incompatible con una anterior y esta queda sin efecto sin decirlo.
 - **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
+
+### derogación total y parcial
+
+Clasificación de la derogación según su extensión: comprende el cuerpo completo o únicamente algunas de sus disposiciones o reglas.
+
+- **En simple:** Dejar sin efecto toda una norma anterior o solo una parte.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
+
+### desactualización
+
+Defecto de un material que no recoge cambios normativos o el agotamiento de disposiciones temporales.
+
+- **En simple:** Presentar como vigente una regla modificada o ya cumplida.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
 
 ### desafuero
 
@@ -1368,6 +1688,21 @@ Técnica de organización mediante la cual se transfieren competencias a entes c
 - **En simple:** Traspasar poder y recursos desde el gobierno central a gobiernos más cercanos a la gente.
 - **No confundir con:** Se confunde con desconcentración, que reparte funciones dentro de un mismo órgano sin crear persona jurídica nueva.
 - **Módulos:** [09](../../curriculum/modulos/modulo-09.md), [13](../../curriculum/modulos/modulo-13.md)
+
+### desconcentración
+
+Radicación legal de competencias en un órgano inferior de una misma persona jurídica, sin crear un ente distinto.
+
+- **En simple:** Traspasar funciones a órganos del mismo servicio en el territorio u otro nivel interno.
+- **No confundir con:** No confundir con la descentralización, que traspasa a una persona jurídica distinta.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md), [13](../../curriculum/modulos/modulo-13.md)
+
+### descriptor de desempeño
+
+Enunciado de una rúbrica que especifica las características observables de un nivel de desempeño.
+
+- **En simple:** La frase que describe cómo se ve un nivel de logro.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md), [06](../../curriculum/modulos/modulo-06.md), [07](../../curriculum/modulos/modulo-07.md)
 
 ### descuento legal
 
@@ -1453,12 +1788,43 @@ Persona que abandona su residencia por efectos de desastres o deterioro ambienta
 - **En simple:** Persona que debe dejar su hogar por causas ambientales.
 - **Módulos:** [94](../../curriculum/modulos/modulo-94.md)
 
+### destinación de bienes
+
+Acto por el que se entrega un bien fiscal a un órgano del Estado para que lo emplee en sus fines, sin transferir el dominio.
+
+- **En simple:** Asignar un bien del Estado al uso de un servicio público.
+- **No confundir con:** Enajenación, concesión o arrendamiento.
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
+
+### destinatario
+
+Receptor previsto de un documento, cuyas necesidades y conocimientos previos determinan el contenido, el orden y el nivel de explicación.
+
+- **En simple:** La persona para quien se escribe un texto.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
 ### destino de los bienes
 
 Regla que determina a quién pasan los bienes al disolverse la entidad, normalmente a entidades sin fines de lucro, conforme a estatutos y ley.
 
 - **En simple:** Qué ocurre con los bienes al disolverse la organización.
 - **Módulos:** [88](../../curriculum/modulos/modulo-88.md)
+
+### desuso
+
+Falta prolongada de aplicación u observancia de una norma, que por regla general no la deroga.
+
+- **En simple:** Cuando una norma se deja de cumplir o aplicar por mucho tiempo.
+- **No confundir con:** Con la derogación.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
+### desviación de fin
+
+Vicio del acto administrativo dictado en ejercicio de una potestad con una finalidad ajena a la prevista por el ordenamiento, aunque formalmente sea de competencia del órgano.
+
+- **En simple:** Usar un poder para un propósito distinto de aquel para el que la ley lo dio.
+- **No confundir con:** Incompetencia: el órgano no tenía la atribución.
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
 
 ### desviación estándar
 
@@ -1481,6 +1847,13 @@ Operación judicial que fija la clase y cantidad de pena aplicable, considerando
 - **En simple:** Es el proceso por el cual el juez decide cuánta pena exacta le corresponde a una persona condenada.
 - **Módulos:** [31](../../curriculum/modulos/modulo-31.md)
 
+### deuda de repaso
+
+Conjunto de prácticas, tarjetas o cotejos pendientes respecto del calendario de estudio planificado.
+
+- **En simple:** Repasos y revisiones atrasados que se van acumulando.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
 ### deudor
 
 Sujeto pasivo de la obligación, obligado a cumplir la prestación a favor del acreedor.
@@ -1494,6 +1867,13 @@ Restitución al contribuyente de sumas pagadas o retenidas en exceso respecto de
 
 - **En simple:** Dinero que el Fisco regresa al contribuyente cuando pagó de más.
 - **Módulos:** [51](../../curriculum/modulos/modulo-51.md)
+
+### diagrama de flujo
+
+Representación gráfica de una secuencia de actividades y bifurcaciones, con símbolos conectados que indican el orden y las condiciones.
+
+- **En simple:** Dibujo de pasos y decisiones que muestra cómo se avanza en un proceso.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
 ### diálogo social
 
@@ -1531,6 +1911,13 @@ Informe razonado en que un abogado analiza una consulta, expone hechos, normas y
 - **No confundir con:** Se confunde con el memorando, que es un documento interno de análisis y no siempre concluye con recomendación formal.
 - **Módulos:** [73](../../curriculum/modulos/modulo-73.md)
 
+### diferencia relevante
+
+Característica distintiva entre casos que hace inaplicable el fundamento de la regla o del precedente.
+
+- **En simple:** Un rasgo que impide aplicar la misma razón.
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
 ### dificultad progresiva
 
 Diseño formativo que ordena las actividades según la complejidad de hechos, prueba, derecho y destrezas exigidas, sumando desafíos a medida que se logran los anteriores.
@@ -1544,6 +1931,13 @@ Parte del Corpus Iuris Civilis que reúne fragmentos de la jurisprudencia clási
 
 - **En simple:** La gran selección de opiniones de juristas romanos ordenada por Justiniano.
 - **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### dignidad humana
+
+Valor intrínseco atribuido a toda persona, fundamento de los derechos y límite del poder.
+
+- **En simple:** El valor de cada persona, que impide tratarla solo como un medio.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md), [09](../../curriculum/modulos/modulo-09.md)
 
 ### dilema ético
 
@@ -1636,6 +2030,14 @@ Concepto de la convención universal de la materia que ve la discapacidad como r
 - **En simple:** Hoy se entiende que la discapacidad nace de las barreras que pone la sociedad, no solo de la condición de la persona.
 - **Módulos:** [66](../../curriculum/modulos/modulo-66.md)
 
+### discrecionalidad
+
+Espacio de elección entre alternativas jurídicamente admisibles, sujeto a razones y límites.
+
+- **En simple:** Margen para elegir cuando las normas no imponen una sola solución.
+- **No confundir con:** Con la arbitrariedad.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
 ### discrecionalidad administrativa
 
 Espacio de apreciación que la ley otorga a la Administración para elegir entre alternativas legítimas, que no equivale a arbitrariedad y está sujeto a control de los elementos reglados y de la motivación.
@@ -1686,6 +2088,22 @@ Toda distinción, exclusión, restricción o preferencia basada en raza, color, 
 - **En simple:** Tratar peor a alguien por su raza, color, linaje u origen.
 - **Módulos:** [66](../../curriculum/modulos/modulo-66.md)
 
+### discusión general
+
+Etapa de la tramitación legislativa en que se debaten las ideas fundamentales del proyecto y se decide si se admite o desecha en su conjunto.
+
+- **En simple:** Primera revisión de un proyecto de ley, sobre su idea de legislar.
+- **No confundir con:** Discusión particular: examina artículo por artículo.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
+### discusión particular
+
+Etapa de la tramitación legislativa en que se examinan y votan los artículos del proyecto y las indicaciones presentadas, tras su aprobación en general.
+
+- **En simple:** Revisión artículo por artículo de un proyecto de ley ya aprobado en general.
+- **No confundir con:** Discusión general: decide sobre las ideas principales.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
 ### diseño industrial
 
 Derecho sobre la forma ornamental de un producto industrial. Se protege mediante registro ante el organismo competente de propiedad industrial y se distingue de la patente de invención porque no protege la función técnica.
@@ -1728,6 +2146,41 @@ Extinción del vínculo social por causales legales o estatutarias, que da paso 
 - **En simple:** Término de la sociedad por causa legal o por acuerdo.
 - **Módulos:** [47](../../curriculum/modulos/modulo-47.md)
 
+### disolución de una organización
+
+Acto que pone fin a la existencia de una organización conforme a las causales y procedimientos legales.
+
+- **En simple:** Término forzado o voluntario de una asociación según las reglas.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
+### disparador de actualización
+
+Hecho previsto, como una reforma o un fallo nuevo, que hace necesario revisar una conclusión o documento.
+
+- **En simple:** Un suceso que obliga a volver a revisar lo concluido.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [02](../../curriculum/modulos/modulo-02.md), [03](../../curriculum/modulos/modulo-03.md), [04](../../curriculum/modulos/modulo-04.md), [05](../../curriculum/modulos/modulo-05.md), [06](../../curriculum/modulos/modulo-06.md), [07](../../curriculum/modulos/modulo-07.md), [08](../../curriculum/modulos/modulo-08.md), [10](../../curriculum/modulos/modulo-10.md), [11](../../curriculum/modulos/modulo-11.md), [12](../../curriculum/modulos/modulo-12.md), [13](../../curriculum/modulos/modulo-13.md), [14](../../curriculum/modulos/modulo-14.md), [16](../../curriculum/modulos/modulo-16.md)
+
+### disparador de revisión
+
+Acontecimiento previamente identificado, como un cambio normativo, que activa la revisión de un documento o conclusión.
+
+- **En simple:** Hecho que obliga a volver a verificar.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
+### dispersión de una manifestación
+
+Actuación policial que pone fin a una reunión en lugar público, sujeta a legalidad, necesidad y proporcionalidad.
+
+- **En simple:** Término de una concentración por intervención de la autoridad.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
+### disposición permanente
+
+Precepto destinado a regir indefinidamente, a diferencia de las disposiciones transitorias.
+
+- **En simple:** La que regula la materia de modo estable.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
+
 ### disposición transitoria
 
 Norma que regula la transición entre regímenes y la aplicación de la ley nueva a situaciones en curso.
@@ -1741,6 +2194,13 @@ Inferencia a partir de residuos y características del orificio de entrada, idea
 
 - **En simple:** Estimación de cuán lejos estaba el arma al disparar.
 - **Módulos:** [37](../../curriculum/modulos/modulo-37.md), [38](../../curriculum/modulos/modulo-38.md)
+
+### distinción
+
+Técnica argumentativa que delimita supuestos diferentes para armonizar textos o apartar un precedente.
+
+- **En simple:** Separar casos para que dos textos no se contradigan.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md), [04](../../curriculum/modulos/modulo-04.md)
 
 ### distribución de causas
 
@@ -1863,6 +2323,13 @@ Instrumento de respaldo de operaciones, como facturas o boletas, emitido y regis
 - **En simple:** Factura, boleta u otro papel de venta emitido por medios electrónicos y reconocido por el Fisco.
 - **Módulos:** [51](../../curriculum/modulos/modulo-51.md)
 
+### dogmática jurídica
+
+Disciplina que sistematiza e interpreta el derecho positivo de un ordenamiento y construye conceptos para su aplicación.
+
+- **En simple:** El estudio que ordena e interpreta las normas vigentes para resolver casos.
+- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
 ### dolo (civil)
 
 Maquinación fraudulenta para inducir a otro a celebrar un acto o, en materia contractual, la intención de dañar al no cumplir. Como vicio, debe ser determinante y obra de una de las partes.
@@ -1923,6 +2390,14 @@ Residencia en un lugar determinado acompañada del ánimo real o presunto de per
 - **No confundir con:** No es lo mismo que la residencia, que es solo la presencia en un lugar sin ánimo de permanencia.
 - **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [26](../../curriculum/modulos/modulo-26.md)
 
+### domicilio digital único
+
+Casilla electrónica que la regulación reconoce como lugar de notificación de las actuaciones administrativas a cada persona.
+
+- **En simple:** Dirección electrónica oficial donde el Estado envía las notificaciones a una persona.
+- **No confundir con:** Domicilio físico y un correo cualquiera.
+- **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
+
 ### domicilio político
 
 Territorio del Estado, o de una de sus divisiones, en que se radica la persona, relevante para derechos políticos; contrasta con el domicilio civil, que se refiere a un lugar específico.
@@ -1936,6 +2411,13 @@ Derecho real en una cosa corporal, para gozar y disponer de ella arbitrariamente
 
 - **En simple:** Es el derecho de ser dueño de una cosa y usarla como se quiera dentro de la ley.
 - **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+
+### dominio legal
+
+Ámbito de materias que la Constitución reserva a la ley y que no pueden regularse autónomamente por normas de rango inferior.
+
+- **En simple:** Las materias que solo pueden regularse por ley.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
 ### dominio minero
 
@@ -1978,6 +2460,13 @@ Infracción deportiva por el uso o posesión de sustancias o métodos prohibidos
 
 - **En simple:** Uso de sustancias prohibidas para mejorar el rendimiento.
 - **Módulos:** [65](../../curriculum/modulos/modulo-65.md)
+
+### dosier
+
+Carpeta de antecedentes reunidos sobre un asunto o caso, que sirve de base para su análisis.
+
+- **En simple:** Conjunto de documentos que se reciben para trabajar.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
 ### duda razonable
 
