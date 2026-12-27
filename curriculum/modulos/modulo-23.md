@@ -113,37 +113,37 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 - **23-20 · [Patria potestad y autoridad parental 📄](../clases/23/23-20.md)** — Explica el conjunto de derechos y deberes de los padres sobre los hijos. Se ven los cambios hacia una visión centrada en el niño.  
   <sub>[← 23-19](#clase-23-19) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-21 →](#clase-23-21)</sub>
 <a id="clase-23-21"></a>
-- **23-21 · Guardas: tutelas, curadurías e interdicción por demencia** — Presenta las figuras de protección para quienes no pueden gobernarse a sí mismos. Se estudian sus requisitos y controles.  
+- **23-21 · [Guardas: tutelas, curadurías e interdicción por demencia 📄](../clases/23/23-21.md)** — Presenta las figuras de protección para quienes no pueden gobernarse a sí mismos. Se estudian sus requisitos y controles.  
   <sub>[← 23-20](#clase-23-20) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-22 →](#clase-23-22)</sub>
 <a id="clase-23-22"></a>
-- **23-22 · Alimentos y cuidado personal** — Explica el deber de alimentar a los hijos y quién puede pedirlo, y cómo se decide con quién vive el niño (cuidado personal); los criterios de fijación se verifican en la fuente oficial al desarrollar la clase.  
+- **23-22 · [Alimentos y cuidado personal 📄](../clases/23/23-22.md)** — Explica el deber de alimentar a los hijos y quién puede pedirlo, y cómo se decide con quién vive el niño (cuidado personal); los criterios de fijación se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 23-21](#clase-23-21) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-23 →](#clase-23-23)</sub>
 <a id="clase-23-23"></a>
-- **23-23 · Cumplimiento de la pensión de alimentos: apremios y retención** — Presenta las vías para obtener el pago de la pensión de alimentos, como la retención y los apremios, y qué efectos tiene su incumplimiento; las medidas vigentes se verifican en la fuente oficial al desarrollar la clase.  
+- **23-23 · [Cumplimiento de la pensión de alimentos: apremios y retención 📄](../clases/23/23-23.md)** — Presenta las vías para obtener el pago de la pensión de alimentos, como la retención y los apremios, y qué efectos tiene su incumplimiento; las medidas vigentes se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 23-22](#clase-23-22) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-24 →](#clase-23-24)</sub>
 <a id="clase-23-24"></a>
-- **23-24 · Tribunales de familia y procedimiento ordinario** — Explica cómo se organiza el tribunal de familia y cómo es el procedimiento general. Se destaca el rol de las audiencias.  
+- **23-24 · [Tribunales de familia y procedimiento ordinario 📄](../clases/23/23-24.md)** — Explica cómo se organiza el tribunal de familia y cómo es el procedimiento general. Se destaca el rol de las audiencias.  
   <sub>[← 23-23](#clase-23-23) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-25 →](#clase-23-25)</sub>
 <a id="clase-23-25"></a>
-- **23-25 · Audiencias del procedimiento ante tribunales de familia: preparatoria y de juicio** — Enseña qué se hace en la audiencia preparatoria (fijar los puntos en discusión y ofrecer prueba) y en la de juicio (rendir la prueba y alegar), con un caso FICTICIO.  
+- **23-25 · [Audiencias del procedimiento ante tribunales de familia: preparatoria y de juicio 📄](../clases/23/23-25.md)** — Enseña qué se hace en la audiencia preparatoria (fijar los puntos en discusión y ofrecer prueba) y en la de juicio (rendir la prueba y alegar), con un caso FICTICIO.  
   <sub>[← 23-24](#clase-23-24) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-26 →](#clase-23-26)</sub>
 <a id="clase-23-26"></a>
-- **23-26 · Audiencias de alimentos, cuidado personal y relación directa y regular: preparación y práctica** — Enseña cómo se prepara la prueba y se expone la posición de cada parte en las audiencias sobre alimentos, cuidado personal y relación directa y regular, con simulaciones FICTICIAS.  
+- **23-26 · [Audiencias de alimentos, cuidado personal y relación directa y regular: preparación y práctica 📄](../clases/23/23-26.md)** — Enseña cómo se prepara la prueba y se expone la posición de cada parte en las audiencias sobre alimentos, cuidado personal y relación directa y regular, con simulaciones FICTICIAS.  
   <sub>[← 23-25](#clase-23-25) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-27 →](#clase-23-27)</sub>
 <a id="clase-23-27"></a>
-- **23-27 · Audiencias en divorcio, compensación económica y filiación** — Presenta cómo se desarrollan las audiencias en estas materias y qué pruebas son habituales en cada una, con casos FICTICIOS.  
+- **23-27 · [Audiencias en divorcio, compensación económica y filiación 📄](../clases/23/23-27.md)** — Presenta cómo se desarrollan las audiencias en estas materias y qué pruebas son habituales en cada una, con casos FICTICIOS.  
   <sub>[← 23-26](#clase-23-26) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-28 →](#clase-23-28)</sub>
 <a id="clase-23-28"></a>
-- **23-28 · Cumplimiento de resoluciones de familia: audiencias de apremio e incumplimiento** — Explica qué ocurre cuando una parte no cumple lo resuelto, cómo se pide el apremio y qué se discute en la audiencia de incumplimiento, con un caso FICTICIO.  
+- **23-28 · [Cumplimiento de resoluciones de familia: audiencias de apremio e incumplimiento 📄](../clases/23/23-28.md)** — Explica qué ocurre cuando una parte no cumple lo resuelto, cómo se pide el apremio y qué se discute en la audiencia de incumplimiento, con un caso FICTICIO.  
   <sub>[← 23-27](#clase-23-27) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-29 →](#clase-23-29)</sub>
 <a id="clase-23-29"></a>
-- **23-29 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **23-29 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/23/23-29.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 23-28](#clase-23-28) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-30 →](#clase-23-30)</sub>
 <a id="clase-23-30"></a>
-- **23-30 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **23-30 · [Evaluación aplicada 📄](../clases/23/23-30.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 23-29](#clase-23-29) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-31 →](#clase-23-31)</sub>
 <a id="clase-23-31"></a>
-- **23-31 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+- **23-31 · [Integración y control de vigencia 📄](../clases/23/23-31.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
   <sub>[← 23-30](#clase-23-30) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [24-01 →](modulo-24.md#clase-24-01)</sub>
 
 ## 💡 Conceptos clave
@@ -241,17 +241,17 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 23-18 | [Filiación: determinación y acciones](../clases/23/23-18.md) | contenido | borrador |
 | 23-19 | [Reclamación e impugnación de filiación: legitimación y plazos](../clases/23/23-19.md) | contenido | borrador |
 | 23-20 | [Patria potestad y autoridad parental](../clases/23/23-20.md) | contenido | borrador |
-| 23-21 | Guardas: tutelas, curadurías e interdicción por demencia | contenido | planificada |
-| 23-22 | Alimentos y cuidado personal | contenido | planificada |
-| 23-23 | Cumplimiento de la pensión de alimentos: apremios y retención | contenido | planificada |
-| 23-24 | Tribunales de familia y procedimiento ordinario | contenido | planificada |
-| 23-25 | Audiencias del procedimiento ante tribunales de familia: preparatoria y de juicio | contenido | planificada |
-| 23-26 | Audiencias de alimentos, cuidado personal y relación directa y regular: preparación y práctica | contenido | planificada |
-| 23-27 | Audiencias en divorcio, compensación económica y filiación | contenido | planificada |
-| 23-28 | Cumplimiento de resoluciones de familia: audiencias de apremio e incumplimiento | contenido | planificada |
-| 23-29 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 23-30 | Evaluación aplicada | cierre | planificada |
-| 23-31 | Integración y control de vigencia | cierre | planificada |
+| 23-21 | [Guardas: tutelas, curadurías e interdicción por demencia](../clases/23/23-21.md) | contenido | borrador |
+| 23-22 | [Alimentos y cuidado personal](../clases/23/23-22.md) | contenido | borrador |
+| 23-23 | [Cumplimiento de la pensión de alimentos: apremios y retención](../clases/23/23-23.md) | contenido | borrador |
+| 23-24 | [Tribunales de familia y procedimiento ordinario](../clases/23/23-24.md) | contenido | borrador |
+| 23-25 | [Audiencias del procedimiento ante tribunales de familia: preparatoria y de juicio](../clases/23/23-25.md) | contenido | borrador |
+| 23-26 | [Audiencias de alimentos, cuidado personal y relación directa y regular: preparación y práctica](../clases/23/23-26.md) | contenido | borrador |
+| 23-27 | [Audiencias en divorcio, compensación económica y filiación](../clases/23/23-27.md) | contenido | borrador |
+| 23-28 | [Cumplimiento de resoluciones de familia: audiencias de apremio e incumplimiento](../clases/23/23-28.md) | contenido | borrador |
+| 23-29 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/23/23-29.md) | cierre | borrador |
+| 23-30 | [Evaluación aplicada](../clases/23/23-30.md) | cierre | borrador |
+| 23-31 | [Integración y control de vigencia](../clases/23/23-31.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
