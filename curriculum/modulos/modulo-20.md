@@ -113,34 +113,34 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 - **20-20 · [Depósito y secuestro 📄](../clases/20/20-20.md)** — Presenta los contratos en que se guarda algo ajeno y cuándo interviene la justicia. Se explican las obligaciones de custodia.  
   <sub>[← 20-19](#clase-20-19) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-21 →](#clase-20-21)</sub>
 <a id="clase-20-21"></a>
-- **20-21 · Fianza** — Explica cómo una persona garantiza la deuda de otra, qué derechos y obligaciones tienen fiador, deudor y acreedor y cómo se extingue la fianza. Se distingue del aval de los documentos de crédito, que es otra figura.  
+- **20-21 · [Fianza 📄](../clases/20/20-21.md)** — Explica cómo una persona garantiza la deuda de otra, qué derechos y obligaciones tienen fiador, deudor y acreedor y cómo se extingue la fianza. Se distingue del aval de los documentos de crédito, que es otra figura.  
   <sub>[← 20-20](#clase-20-20) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-22 →](#clase-20-22)</sub>
 <a id="clase-20-22"></a>
-- **20-22 · Prenda e hipoteca** — Estudia la prenda y la hipoteca como contratos: cómo se celebran, qué formalidades exigen y qué obligaciones generan entre quien da la garantía y el acreedor. Su efecto como derecho real sobre el bien se estudia en el módulo de derechos reales.  
+- **20-22 · [Prenda e hipoteca 📄](../clases/20/20-22.md)** — Estudia la prenda y la hipoteca como contratos: cómo se celebran, qué formalidades exigen y qué obligaciones generan entre quien da la garantía y el acreedor. Su efecto como derecho real sobre el bien se estudia en el módulo de derechos reales.  
   <sub>[← 20-21](#clase-20-21) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-23 →](#clase-20-23)</sub>
 <a id="clase-20-23"></a>
-- **20-23 · Contrato de transacción** — Explica cómo las partes terminan o evitan un conflicto con concesiones mutuas. Sirve para entender sus efectos y límites.  
+- **20-23 · [Contrato de transacción 📄](../clases/20/20-23.md)** — Explica cómo las partes terminan o evitan un conflicto con concesiones mutuas. Sirve para entender sus efectos y límites.  
   <sub>[← 20-22](#clase-20-22) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-24 →](#clase-20-24)</sub>
 <a id="clase-20-24"></a>
-- **20-24 · Sociedad civil** — Presenta el contrato por el cual varias personas aportan algo para obtener provecho común. Sirve para distinguirlo de figuras comerciales.  
+- **20-24 · [Sociedad civil 📄](../clases/20/20-24.md)** — Presenta el contrato por el cual varias personas aportan algo para obtener provecho común. Sirve para distinguirlo de figuras comerciales.  
   <sub>[← 20-23](#clase-20-23) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-25 →](#clase-20-25)</sub>
 <a id="clase-20-25"></a>
-- **20-25 · Renta vitalicia y juegos de azar** — Explica estos contratos aleatorios y las limitaciones que impone el Derecho. Se muestran ejemplos FICTICIOS sencillos.  
+- **20-25 · [Renta vitalicia y juegos de azar 📄](../clases/20/20-25.md)** — Explica estos contratos aleatorios y las limitaciones que impone el Derecho. Se muestran ejemplos FICTICIOS sencillos.  
   <sub>[← 20-24](#clase-20-24) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-26 →](#clase-20-26)</sub>
 <a id="clase-20-26"></a>
-- **20-26 · Donación entre vivos** — Explica el regalo en vida, sus formalidades y sus reglas de revocación. Los requisitos se verifican en la fuente oficial.  
+- **20-26 · [Donación entre vivos 📄](../clases/20/20-26.md)** — Explica el regalo en vida, sus formalidades y sus reglas de revocación. Los requisitos se verifican en la fuente oficial.  
   <sub>[← 20-25](#clase-20-25) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-27 →](#clase-20-27)</sub>
 <a id="clase-20-27"></a>
-- **20-27 · Contratos de adhesión y protección del consumidor** — Presenta contratos con cláusulas predispuestas y cómo se protege a quien contrata.  
+- **20-27 · [Contratos de adhesión y protección del consumidor 📄](../clases/20/20-27.md)** — Presenta contratos con cláusulas predispuestas y cómo se protege a quien contrata.  
   <sub>[← 20-26](#clase-20-26) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-28 →](#clase-20-28)</sub>
 <a id="clase-20-28"></a>
-- **20-28 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **20-28 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/20/20-28.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 20-27](#clase-20-27) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-29 →](#clase-20-29)</sub>
 <a id="clase-20-29"></a>
-- **20-29 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **20-29 · [Evaluación aplicada 📄](../clases/20/20-29.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 20-28](#clase-20-28) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-30 →](#clase-20-30)</sub>
 <a id="clase-20-30"></a>
-- **20-30 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+- **20-30 · [Integración y control de vigencia 📄](../clases/20/20-30.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
   <sub>[← 20-29](#clase-20-29) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [21-01 →](modulo-21.md#clase-21-01)</sub>
 
 ## 💡 Conceptos clave
@@ -238,16 +238,16 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 20-18 | [Mandato civil](../clases/20/20-18.md) | contenido | borrador |
 | 20-19 | [Mutuo y comodato](../clases/20/20-19.md) | contenido | borrador |
 | 20-20 | [Depósito y secuestro](../clases/20/20-20.md) | contenido | borrador |
-| 20-21 | Fianza | contenido | planificada |
-| 20-22 | Prenda e hipoteca | contenido | planificada |
-| 20-23 | Contrato de transacción | contenido | planificada |
-| 20-24 | Sociedad civil | contenido | planificada |
-| 20-25 | Renta vitalicia y juegos de azar | contenido | planificada |
-| 20-26 | Donación entre vivos | contenido | planificada |
-| 20-27 | Contratos de adhesión y protección del consumidor | contenido | planificada |
-| 20-28 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 20-29 | Evaluación aplicada | cierre | planificada |
-| 20-30 | Integración y control de vigencia | cierre | planificada |
+| 20-21 | [Fianza](../clases/20/20-21.md) | contenido | borrador |
+| 20-22 | [Prenda e hipoteca](../clases/20/20-22.md) | contenido | borrador |
+| 20-23 | [Contrato de transacción](../clases/20/20-23.md) | contenido | borrador |
+| 20-24 | [Sociedad civil](../clases/20/20-24.md) | contenido | borrador |
+| 20-25 | [Renta vitalicia y juegos de azar](../clases/20/20-25.md) | contenido | borrador |
+| 20-26 | [Donación entre vivos](../clases/20/20-26.md) | contenido | borrador |
+| 20-27 | [Contratos de adhesión y protección del consumidor](../clases/20/20-27.md) | contenido | borrador |
+| 20-28 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/20/20-28.md) | cierre | borrador |
+| 20-29 | [Evaluación aplicada](../clases/20/20-29.md) | cierre | borrador |
+| 20-30 | [Integración y control de vigencia](../clases/20/20-30.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 

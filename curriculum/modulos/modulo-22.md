@@ -53,34 +53,34 @@ Cuida el uso de las palabras: propietario, poseedor y mero tenedor no son lo mis
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-22-01"></a>
-- **22-01 · Derechos reales y derechos personales** — Distingue el poder directo sobre una cosa del derecho a exigir algo a otra persona. Sirve para clasificar derechos y entender sus efectos.  
+- **22-01 · [Derechos reales y derechos personales 📄](../clases/22/22-01.md)** — Distingue el poder directo sobre una cosa del derecho a exigir algo a otra persona. Sirve para clasificar derechos y entender sus efectos.  
   <sub>[← 21-15](modulo-21.md#clase-21-15) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-02 →](#clase-22-02)</sub>
 <a id="clase-22-02"></a>
-- **22-02 · La posesión: concepto, elementos y clases** — Explica qué es poseer, qué se necesita y qué tipos de posesión existen. Se ilustra con ejemplos FICTICIOS de poseedores.  
+- **22-02 · [La posesión: concepto, elementos y clases 📄](../clases/22/22-02.md)** — Explica qué es poseer, qué se necesita y qué tipos de posesión existen. Se ilustra con ejemplos FICTICIOS de poseedores.  
   <sub>[← 22-01](#clase-22-01) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-03 →](#clase-22-03)</sub>
 <a id="clase-22-03"></a>
-- **22-03 · Posesión regular e irregular** — Distingue la posesión que nace de un título adecuado de la que no. Sirve para entender sus consecuencias en la prescripción.  
+- **22-03 · [Posesión regular e irregular 📄](../clases/22/22-03.md)** — Distingue la posesión que nace de un título adecuado de la que no. Sirve para entender sus consecuencias en la prescripción.  
   <sub>[← 22-02](#clase-22-02) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-04 →](#clase-22-04)</sub>
 <a id="clase-22-04"></a>
-- **22-04 · La inscripción conservatoria y la posesión inscrita** — Explica el papel del registro de propiedad en la posesión de inmuebles. Los detalles se verifican en la fuente oficial.  
+- **22-04 · [La inscripción conservatoria y la posesión inscrita 📄](../clases/22/22-04.md)** — Explica el papel del registro de propiedad en la posesión de inmuebles. Los detalles se verifican en la fuente oficial.  
   <sub>[← 22-03](#clase-22-03) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-05 →](#clase-22-05)</sub>
 <a id="clase-22-05"></a>
-- **22-05 · Acciones posesorias** — Presenta las acciones para proteger o recuperar la posesión, quién puede ejercerlas y contra qué actos; los plazos se verifican en la fuente oficial al desarrollar la clase.  
+- **22-05 · [Acciones posesorias 📄](../clases/22/22-05.md)** — Presenta las acciones para proteger o recuperar la posesión, quién puede ejercerlas y contra qué actos; los plazos se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 22-04](#clase-22-04) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-06 →](#clase-22-06)</sub>
 <a id="clase-22-06"></a>
-- **22-06 · Precario, denuncia de obra nueva y obra ruinosa** — Explica estas figuras que protegen frente a ocupaciones, obras vecinas y construcciones en riesgo. Se ven ejemplos FICTICIOS entre vecinos.  
+- **22-06 · [Precario, denuncia de obra nueva y obra ruinosa 📄](../clases/22/22-06.md)** — Explica estas figuras que protegen frente a ocupaciones, obras vecinas y construcciones en riesgo. Se ven ejemplos FICTICIOS entre vecinos.  
   <sub>[← 22-05](#clase-22-05) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-07 →](#clase-22-07)</sub>
 <a id="clase-22-07"></a>
-- **22-07 · El derecho de propiedad y sus atributos** — Explica qué facultades da el dominio y qué límites tiene. Sirve para entender qué puede hacer y qué no un dueño.  
+- **22-07 · [El derecho de propiedad y sus atributos 📄](../clases/22/22-07.md)** — Explica qué facultades da el dominio y qué límites tiene. Sirve para entender qué puede hacer y qué no un dueño.  
   <sub>[← 22-06](#clase-22-06) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-08 →](#clase-22-08)</sub>
 <a id="clase-22-08"></a>
-- **22-08 · Modos de adquirir el dominio** — Presenta las formas en que se adquiere el dominio y cómo se clasifican. Sirve para ver cuál aplica en cada caso.  
+- **22-08 · [Modos de adquirir el dominio 📄](../clases/22/22-08.md)** — Presenta las formas en que se adquiere el dominio y cómo se clasifican. Sirve para ver cuál aplica en cada caso.  
   <sub>[← 22-07](#clase-22-07) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-09 →](#clase-22-09)</sub>
 <a id="clase-22-09"></a>
-- **22-09 · Ocupación y accesión** — Explica cómo se adquieren cosas sin dueño y cómo una cosa se une a otra principal.  
+- **22-09 · [Ocupación y accesión 📄](../clases/22/22-09.md)** — Explica cómo se adquieren cosas sin dueño y cómo una cosa se une a otra principal.  
   <sub>[← 22-08](#clase-22-08) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-10 →](#clase-22-10)</sub>
 <a id="clase-22-10"></a>
-- **22-10 · Tradición** — Explica cómo se transfiere el dominio tras un contrato. Sirve para distinguir el contrato de la transferencia.  
+- **22-10 · [Tradición 📄](../clases/22/22-10.md)** — Explica cómo se transfiere el dominio tras un contrato. Sirve para distinguir el contrato de la transferencia.  
   <sub>[← 22-09](#clase-22-09) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-11 →](#clase-22-11)</sub>
 <a id="clase-22-11"></a>
 - **22-11 · Prescripción adquisitiva** — Explica cómo se adquiere el dominio por poseer una cosa durante un tiempo y qué requisitos se exigen; los plazos se verifican en la fuente oficial al desarrollar la clase.  
@@ -186,16 +186,16 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 22-01 | Derechos reales y derechos personales | contenido | planificada |
-| 22-02 | La posesión: concepto, elementos y clases | contenido | planificada |
-| 22-03 | Posesión regular e irregular | contenido | planificada |
-| 22-04 | La inscripción conservatoria y la posesión inscrita | contenido | planificada |
-| 22-05 | Acciones posesorias | contenido | planificada |
-| 22-06 | Precario, denuncia de obra nueva y obra ruinosa | contenido | planificada |
-| 22-07 | El derecho de propiedad y sus atributos | contenido | planificada |
-| 22-08 | Modos de adquirir el dominio | contenido | planificada |
-| 22-09 | Ocupación y accesión | contenido | planificada |
-| 22-10 | Tradición | contenido | planificada |
+| 22-01 | [Derechos reales y derechos personales](../clases/22/22-01.md) | contenido | borrador |
+| 22-02 | [La posesión: concepto, elementos y clases](../clases/22/22-02.md) | contenido | borrador |
+| 22-03 | [Posesión regular e irregular](../clases/22/22-03.md) | contenido | borrador |
+| 22-04 | [La inscripción conservatoria y la posesión inscrita](../clases/22/22-04.md) | contenido | borrador |
+| 22-05 | [Acciones posesorias](../clases/22/22-05.md) | contenido | borrador |
+| 22-06 | [Precario, denuncia de obra nueva y obra ruinosa](../clases/22/22-06.md) | contenido | borrador |
+| 22-07 | [El derecho de propiedad y sus atributos](../clases/22/22-07.md) | contenido | borrador |
+| 22-08 | [Modos de adquirir el dominio](../clases/22/22-08.md) | contenido | borrador |
+| 22-09 | [Ocupación y accesión](../clases/22/22-09.md) | contenido | borrador |
+| 22-10 | [Tradición](../clases/22/22-10.md) | contenido | borrador |
 | 22-11 | Prescripción adquisitiva | contenido | planificada |
 | 22-12 | Acción reivindicatoria y prestaciones mutuas | contenido | planificada |
 | 22-13 | Copropiedad o comunidad | contenido | planificada |
