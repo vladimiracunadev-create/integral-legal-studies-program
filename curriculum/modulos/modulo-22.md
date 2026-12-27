@@ -83,34 +83,34 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 - **22-10 · [Tradición 📄](../clases/22/22-10.md)** — Explica cómo se transfiere el dominio tras un contrato. Sirve para distinguir el contrato de la transferencia.  
   <sub>[← 22-09](#clase-22-09) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-11 →](#clase-22-11)</sub>
 <a id="clase-22-11"></a>
-- **22-11 · Prescripción adquisitiva** — Explica cómo se adquiere el dominio por poseer una cosa durante un tiempo y qué requisitos se exigen; los plazos se verifican en la fuente oficial al desarrollar la clase.  
+- **22-11 · [Prescripción adquisitiva 📄](../clases/22/22-11.md)** — Explica cómo se adquiere el dominio por poseer una cosa durante un tiempo y qué requisitos se exigen; los plazos se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 22-10](#clase-22-10) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-12 →](#clase-22-12)</sub>
 <a id="clase-22-12"></a>
-- **22-12 · Acción reivindicatoria y prestaciones mutuas** — Explica cómo el dueño recupera lo que posee otro y qué debe devolverse. Sirve para entender frutos, mejoras y gastos.  
+- **22-12 · [Acción reivindicatoria y prestaciones mutuas 📄](../clases/22/22-12.md)** — Explica cómo el dueño recupera lo que posee otro y qué debe devolverse. Sirve para entender frutos, mejoras y gastos.  
   <sub>[← 22-11](#clase-22-11) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-13 →](#clase-22-13)</sub>
 <a id="clase-22-13"></a>
-- **22-13 · Copropiedad o comunidad** — Presenta cómo se usan y administran bienes entre varios dueños. Se explica cómo se sale de la comunidad.  
+- **22-13 · [Copropiedad o comunidad 📄](../clases/22/22-13.md)** — Presenta cómo se usan y administran bienes entre varios dueños. Se explica cómo se sale de la comunidad.  
   <sub>[← 22-12](#clase-22-12) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-14 →](#clase-22-14)</sub>
 <a id="clase-22-14"></a>
-- **22-14 · Usufructo, uso y habitación** — Presenta estos derechos de goce sobre cosa ajena, sus requisitos y su duración.  
+- **22-14 · [Usufructo, uso y habitación 📄](../clases/22/22-14.md)** — Presenta estos derechos de goce sobre cosa ajena, sus requisitos y su duración.  
   <sub>[← 22-13](#clase-22-13) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-15 →](#clase-22-15)</sub>
 <a id="clase-22-15"></a>
-- **22-15 · Servidumbres y propiedad fiduciaria** — Explica las servidumbres, cargas que benefician a un predio sobre otro, y cómo se constituyen y se extinguen. Nombra la propiedad fiduciaria, cuyo funcionamiento se desarrolla en la clase de fideicomiso.  
+- **22-15 · [Servidumbres y propiedad fiduciaria 📄](../clases/22/22-15.md)** — Explica las servidumbres, cargas que benefician a un predio sobre otro, y cómo se constituyen y se extinguen. Nombra la propiedad fiduciaria, cuyo funcionamiento se desarrolla en la clase de fideicomiso.  
   <sub>[← 22-14](#clase-22-14) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-16 →](#clase-22-16)</sub>
 <a id="clase-22-16"></a>
-- **22-16 · Derechos reales de garantía: prenda e hipoteca** — Estudia la prenda y la hipoteca como derechos reales: la preferencia y la persecución del bien que otorgan al acreedor y cómo se hacen valer frente a terceros. Su celebración como contrato está en el módulo de contratos civiles.  
+- **22-16 · [Derechos reales de garantía: prenda e hipoteca 📄](../clases/22/22-16.md)** — Estudia la prenda y la hipoteca como derechos reales: la preferencia y la persecución del bien que otorgan al acreedor y cómo se hacen valer frente a terceros. Su celebración como contrato está en el módulo de contratos civiles.  
   <sub>[← 22-15](#clase-22-15) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-17 →](#clase-22-17)</sub>
 <a id="clase-22-17"></a>
-- **22-17 · Fideicomiso y propiedad fiduciaria** — Explica el fideicomiso: un bien pasa a un propietario fiduciario con la condición de entregarse a otra persona si se cumple un hecho futuro, y qué facultades tiene cada uno mientras tanto.  
+- **22-17 · [Fideicomiso y propiedad fiduciaria 📄](../clases/22/22-17.md)** — Explica el fideicomiso: un bien pasa a un propietario fiduciario con la condición de entregarse a otra persona si se cumple un hecho futuro, y qué facultades tiene cada uno mientras tanto.  
   <sub>[← 22-16](#clase-22-16) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-18 →](#clase-22-18)</sub>
 <a id="clase-22-18"></a>
-- **22-18 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **22-18 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/22/22-18.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 22-17](#clase-22-17) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-19 →](#clase-22-19)</sub>
 <a id="clase-22-19"></a>
-- **22-19 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **22-19 · [Evaluación aplicada 📄](../clases/22/22-19.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 22-18](#clase-22-18) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-20 →](#clase-22-20)</sub>
 <a id="clase-22-20"></a>
-- **22-20 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+- **22-20 · [Integración y control de vigencia 📄](../clases/22/22-20.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
   <sub>[← 22-19](#clase-22-19) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [23-01 →](modulo-23.md#clase-23-01)</sub>
 
 ## 💡 Conceptos clave
@@ -196,16 +196,16 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 22-08 | [Modos de adquirir el dominio](../clases/22/22-08.md) | contenido | borrador |
 | 22-09 | [Ocupación y accesión](../clases/22/22-09.md) | contenido | borrador |
 | 22-10 | [Tradición](../clases/22/22-10.md) | contenido | borrador |
-| 22-11 | Prescripción adquisitiva | contenido | planificada |
-| 22-12 | Acción reivindicatoria y prestaciones mutuas | contenido | planificada |
-| 22-13 | Copropiedad o comunidad | contenido | planificada |
-| 22-14 | Usufructo, uso y habitación | contenido | planificada |
-| 22-15 | Servidumbres y propiedad fiduciaria | contenido | planificada |
-| 22-16 | Derechos reales de garantía: prenda e hipoteca | contenido | planificada |
-| 22-17 | Fideicomiso y propiedad fiduciaria | contenido | planificada |
-| 22-18 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 22-19 | Evaluación aplicada | cierre | planificada |
-| 22-20 | Integración y control de vigencia | cierre | planificada |
+| 22-11 | [Prescripción adquisitiva](../clases/22/22-11.md) | contenido | borrador |
+| 22-12 | [Acción reivindicatoria y prestaciones mutuas](../clases/22/22-12.md) | contenido | borrador |
+| 22-13 | [Copropiedad o comunidad](../clases/22/22-13.md) | contenido | borrador |
+| 22-14 | [Usufructo, uso y habitación](../clases/22/22-14.md) | contenido | borrador |
+| 22-15 | [Servidumbres y propiedad fiduciaria](../clases/22/22-15.md) | contenido | borrador |
+| 22-16 | [Derechos reales de garantía: prenda e hipoteca](../clases/22/22-16.md) | contenido | borrador |
+| 22-17 | [Fideicomiso y propiedad fiduciaria](../clases/22/22-17.md) | contenido | borrador |
+| 22-18 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/22/22-18.md) | cierre | borrador |
+| 22-19 | [Evaluación aplicada](../clases/22/22-19.md) | cierre | borrador |
+| 22-20 | [Integración y control de vigencia](../clases/22/22-20.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 

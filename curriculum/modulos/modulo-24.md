@@ -53,34 +53,34 @@ Ten claro que el módulo explica el sistema de protección, no sustituye la inte
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-24-01"></a>
-- **24-01 · Convención sobre los Derechos del Niño** — Presenta este tratado y sus principios centrales. Sirve para entender la base de las normas nacionales sobre infancia.  
+- **24-01 · [Convención sobre los Derechos del Niño 📄](../clases/24/24-01.md)** — Presenta este tratado y sus principios centrales. Sirve para entender la base de las normas nacionales sobre infancia.  
   <sub>[← 23-31](modulo-23.md#clase-23-31) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [24-02 →](#clase-24-02)</sub>
 <a id="clase-24-02"></a>
-- **24-02 · Interés superior del niño y derecho a ser oído** — Explica cómo este principio debe orientar toda decisión que afecte a un niño y cómo se escucha su opinión según su edad y madurez, con ejemplos FICTICIOS.  
+- **24-02 · [Interés superior del niño y derecho a ser oído 📄](../clases/24/24-02.md)** — Explica cómo este principio debe orientar toda decisión que afecte a un niño y cómo se escucha su opinión según su edad y madurez, con ejemplos FICTICIOS.  
   <sub>[← 24-01](#clase-24-01) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [24-03 →](#clase-24-03)</sub>
 <a id="clase-24-03"></a>
-- **24-03 · Sistema de protección de la niñez en Chile** — Describe qué instituciones forman el sistema de protección de la niñez y cómo se coordinan; las funciones de cada una se verifican en la fuente oficial al desarrollar la clase.  
+- **24-03 · [Sistema de protección de la niñez en Chile 📄](../clases/24/24-03.md)** — Describe qué instituciones forman el sistema de protección de la niñez y cómo se coordinan; las funciones de cada una se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 24-02](#clase-24-02) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [24-04 →](#clase-24-04)</sub>
 <a id="clase-24-04"></a>
-- **24-04 · Medidas de protección judiciales** — Presenta las medidas que un tribunal puede adoptar para proteger a un niño y cómo se revisan.  
+- **24-04 · [Medidas de protección judiciales 📄](../clases/24/24-04.md)** — Presenta las medidas que un tribunal puede adoptar para proteger a un niño y cómo se revisan.  
   <sub>[← 24-03](#clase-24-03) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [24-05 →](#clase-24-05)</sub>
 <a id="clase-24-05"></a>
-- **24-05 · Adopción** — Explica cuándo un niño puede adoptarse y cómo es el procedimiento general. Sirve para ver los pasos y los roles.  
+- **24-05 · [Adopción 📄](../clases/24/24-05.md)** — Explica cuándo un niño puede adoptarse y cómo es el procedimiento general. Sirve para ver los pasos y los roles.  
   <sub>[← 24-04](#clase-24-04) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [24-06 →](#clase-24-06)</sub>
 <a id="clase-24-06"></a>
-- **24-06 · Relación directa y regular con los hijos** — Explica cómo se mantiene el vínculo entre un niño y el padre o madre con quien no vive. Se ven acuerdos y resoluciones.  
+- **24-06 · [Relación directa y regular con los hijos 📄](../clases/24/24-06.md)** — Explica cómo se mantiene el vínculo entre un niño y el padre o madre con quien no vive. Se ven acuerdos y resoluciones.  
   <sub>[← 24-05](#clase-24-05) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [24-07 →](#clase-24-07)</sub>
 <a id="clase-24-07"></a>
-- **24-07 · Sustracción internacional de menores** — Presenta el traslado ilícito de niños entre países y los mecanismos para restituirlos.  
+- **24-07 · [Sustracción internacional de menores 📄](../clases/24/24-07.md)** — Presenta el traslado ilícito de niños entre países y los mecanismos para restituirlos.  
   <sub>[← 24-06](#clase-24-06) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [24-08 →](#clase-24-08)</sub>
 <a id="clase-24-08"></a>
-- **24-08 · Responsabilidad penal adolescente** — Explica cómo responden penalmente las personas menores de edad y qué sanciones y garantías existen.  
+- **24-08 · [Responsabilidad penal adolescente 📄](../clases/24/24-08.md)** — Explica cómo responden penalmente las personas menores de edad y qué sanciones y garantías existen.  
   <sub>[← 24-07](#clase-24-07) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [24-09 →](#clase-24-09)</sub>
 <a id="clase-24-09"></a>
-- **24-09 · Violencia intrafamiliar: concepto y sujetos** — Presenta qué se entiende por violencia intrafamiliar y quiénes pueden ser sujetos. Sirve para entender sus tipos.  
+- **24-09 · [Violencia intrafamiliar: concepto y sujetos 📄](../clases/24/24-09.md)** — Presenta qué se entiende por violencia intrafamiliar y quiénes pueden ser sujetos. Sirve para entender sus tipos.  
   <sub>[← 24-08](#clase-24-08) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [24-10 →](#clase-24-10)</sub>
 <a id="clase-24-10"></a>
-- **24-10 · Procedimiento y medidas cautelares en violencia intrafamiliar** — Explica cómo se tramitan las denuncias y qué medidas protegen a la víctima.  
+- **24-10 · [Procedimiento y medidas cautelares en violencia intrafamiliar 📄](../clases/24/24-10.md)** — Explica cómo se tramitan las denuncias y qué medidas protegen a la víctima.  
   <sub>[← 24-09](#clase-24-09) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [24-11 →](#clase-24-11)</sub>
 <a id="clase-24-11"></a>
 - **24-11 · Delitos de violencia en el ámbito familiar** — Presenta las conductas que pueden constituir delito en el hogar y sus sanciones. Se estudian sin referir casos reales.  
@@ -184,16 +184,16 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 24-01 | Convención sobre los Derechos del Niño | contenido | planificada |
-| 24-02 | Interés superior del niño y derecho a ser oído | contenido | planificada |
-| 24-03 | Sistema de protección de la niñez en Chile | contenido | planificada |
-| 24-04 | Medidas de protección judiciales | contenido | planificada |
-| 24-05 | Adopción | contenido | planificada |
-| 24-06 | Relación directa y regular con los hijos | contenido | planificada |
-| 24-07 | Sustracción internacional de menores | contenido | planificada |
-| 24-08 | Responsabilidad penal adolescente | contenido | planificada |
-| 24-09 | Violencia intrafamiliar: concepto y sujetos | contenido | planificada |
-| 24-10 | Procedimiento y medidas cautelares en violencia intrafamiliar | contenido | planificada |
+| 24-01 | [Convención sobre los Derechos del Niño](../clases/24/24-01.md) | contenido | borrador |
+| 24-02 | [Interés superior del niño y derecho a ser oído](../clases/24/24-02.md) | contenido | borrador |
+| 24-03 | [Sistema de protección de la niñez en Chile](../clases/24/24-03.md) | contenido | borrador |
+| 24-04 | [Medidas de protección judiciales](../clases/24/24-04.md) | contenido | borrador |
+| 24-05 | [Adopción](../clases/24/24-05.md) | contenido | borrador |
+| 24-06 | [Relación directa y regular con los hijos](../clases/24/24-06.md) | contenido | borrador |
+| 24-07 | [Sustracción internacional de menores](../clases/24/24-07.md) | contenido | borrador |
+| 24-08 | [Responsabilidad penal adolescente](../clases/24/24-08.md) | contenido | borrador |
+| 24-09 | [Violencia intrafamiliar: concepto y sujetos](../clases/24/24-09.md) | contenido | borrador |
+| 24-10 | [Procedimiento y medidas cautelares en violencia intrafamiliar](../clases/24/24-10.md) | contenido | borrador |
 | 24-11 | Delitos de violencia en el ámbito familiar | contenido | planificada |
 | 24-12 | Mediación familiar y derivación a redes de apoyo | contenido | planificada |
 | 24-13 | Audiencia de medidas de protección y revisión de medidas cautelares en familia | contenido | planificada |
