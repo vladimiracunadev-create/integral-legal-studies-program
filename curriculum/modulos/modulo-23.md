@@ -53,34 +53,34 @@ Anota siempre, para cada institución, qué objetivo protege (la familia, los hi
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-23-01"></a>
-- **23-01 · Principios y fuentes del Derecho de familia** — Explica cómo el Derecho entiende la familia y qué principios la guían. Se indican las fuentes que se consultan y verifican en la fuente oficial.  
+- **23-01 · [Principios y fuentes del Derecho de familia 📄](../clases/23/23-01.md)** — Explica cómo el Derecho entiende la familia y qué principios la guían. Se indican las fuentes que se consultan y verifican en la fuente oficial.  
   <sub>[← 22-20](modulo-22.md#clase-22-20) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-02 →](#clase-23-02)</sub>
 <a id="clase-23-02"></a>
-- **23-02 · Parentesco y sus efectos** — Explica el vínculo entre personas por sangre o por afinidad y para qué sirve.  
+- **23-02 · [Parentesco y sus efectos 📄](../clases/23/23-02.md)** — Explica el vínculo entre personas por sangre o por afinidad y para qué sirve.  
   <sub>[← 23-01](#clase-23-01) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-03 →](#clase-23-03)</sub>
 <a id="clase-23-03"></a>
-- **23-03 · Esponsales y requisitos del matrimonio** — Explica qué son los esponsales (la promesa de matrimonio) y qué requisitos se exigen para casarse válidamente; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
+- **23-03 · [Esponsales y requisitos del matrimonio 📄](../clases/23/23-03.md)** — Explica qué son los esponsales (la promesa de matrimonio) y qué requisitos se exigen para casarse válidamente; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 23-02](#clase-23-02) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-04 →](#clase-23-04)</sub>
 <a id="clase-23-04"></a>
-- **23-04 · Celebración del matrimonio y su prueba** — Explica cómo se celebra el matrimonio y cómo se acredita. Sirve para entender qué documentos se necesitan.  
+- **23-04 · [Celebración del matrimonio y su prueba 📄](../clases/23/23-04.md)** — Explica cómo se celebra el matrimonio y cómo se acredita. Sirve para entender qué documentos se necesitan.  
   <sub>[← 23-03](#clase-23-03) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-05 →](#clase-23-05)</sub>
 <a id="clase-23-05"></a>
-- **23-05 · Derechos y deberes entre los cónyuges** — Presenta los deberes personales entre cónyuges, como respeto, fidelidad, socorro y ayuda mutua, y qué consecuencias tiene incumplirlos, con ejemplos FICTICIOS.  
+- **23-05 · [Derechos y deberes entre los cónyuges 📄](../clases/23/23-05.md)** — Presenta los deberes personales entre cónyuges, como respeto, fidelidad, socorro y ayuda mutua, y qué consecuencias tiene incumplirlos, con ejemplos FICTICIOS.  
   <sub>[← 23-04](#clase-23-04) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-06 →](#clase-23-06)</sub>
 <a id="clase-23-06"></a>
-- **23-06 · Régimen de sociedad conyugal** — Explica el régimen en que se forma un patrimonio común administrado por el marido. Se verifican en la fuente oficial los cambios de la materia.  
+- **23-06 · [Régimen de sociedad conyugal 📄](../clases/23/23-06.md)** — Explica el régimen en que se forma un patrimonio común administrado por el marido. Se verifican en la fuente oficial los cambios de la materia.  
   <sub>[← 23-05](#clase-23-05) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-07 →](#clase-23-07)</sub>
 <a id="clase-23-07"></a>
-- **23-07 · Patrimonio reservado de la mujer casada en sociedad conyugal** — Explica cómo se protegen los bienes obtenidos por el trabajo de la cónyuge en este régimen. Se contrasta con los demás regímenes.  
+- **23-07 · [Patrimonio reservado de la mujer casada en sociedad conyugal 📄](../clases/23/23-07.md)** — Explica cómo se protegen los bienes obtenidos por el trabajo de la cónyuge en este régimen. Se contrasta con los demás regímenes.  
   <sub>[← 23-06](#clase-23-06) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-08 →](#clase-23-08)</sub>
 <a id="clase-23-08"></a>
-- **23-08 · Régimen de separación de bienes** — Explica el régimen en que cada cónyuge conserva y administra sus bienes. Se compara con los otros regímenes.  
+- **23-08 · [Régimen de separación de bienes 📄](../clases/23/23-08.md)** — Explica el régimen en que cada cónyuge conserva y administra sus bienes. Se compara con los otros regímenes.  
   <sub>[← 23-07](#clase-23-07) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-09 →](#clase-23-09)</sub>
 <a id="clase-23-09"></a>
-- **23-09 · Capitulaciones y pactos matrimoniales** — Explica los acuerdos que las personas pueden hacer antes o después de casarse sobre sus bienes. Se muestran los requisitos de forma.  
+- **23-09 · [Capitulaciones y pactos matrimoniales 📄](../clases/23/23-09.md)** — Explica los acuerdos que las personas pueden hacer antes o después de casarse sobre sus bienes. Se muestran los requisitos de forma.  
   <sub>[← 23-08](#clase-23-08) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-10 →](#clase-23-10)</sub>
 <a id="clase-23-10"></a>
-- **23-10 · Régimen de participación en los gananciales** — Explica el régimen en que cada cónyuge administra lo suyo y, al terminar, se compensan las ganancias de cada uno; se ilustra con un cálculo FICTICIO.  
+- **23-10 · [Régimen de participación en los gananciales 📄](../clases/23/23-10.md)** — Explica el régimen en que cada cónyuge administra lo suyo y, al terminar, se compensan las ganancias de cada uno; se ilustra con un cálculo FICTICIO.  
   <sub>[← 23-09](#clase-23-09) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-11 →](#clase-23-11)</sub>
 <a id="clase-23-11"></a>
 - **23-11 · Liquidación y partición de los regímenes matrimoniales** — Presenta cómo se reparten bienes cuando termina el régimen. Se ven pasos y errores comunes.  
@@ -221,16 +221,16 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 23-01 | Principios y fuentes del Derecho de familia | contenido | planificada |
-| 23-02 | Parentesco y sus efectos | contenido | planificada |
-| 23-03 | Esponsales y requisitos del matrimonio | contenido | planificada |
-| 23-04 | Celebración del matrimonio y su prueba | contenido | planificada |
-| 23-05 | Derechos y deberes entre los cónyuges | contenido | planificada |
-| 23-06 | Régimen de sociedad conyugal | contenido | planificada |
-| 23-07 | Patrimonio reservado de la mujer casada en sociedad conyugal | contenido | planificada |
-| 23-08 | Régimen de separación de bienes | contenido | planificada |
-| 23-09 | Capitulaciones y pactos matrimoniales | contenido | planificada |
-| 23-10 | Régimen de participación en los gananciales | contenido | planificada |
+| 23-01 | [Principios y fuentes del Derecho de familia](../clases/23/23-01.md) | contenido | borrador |
+| 23-02 | [Parentesco y sus efectos](../clases/23/23-02.md) | contenido | borrador |
+| 23-03 | [Esponsales y requisitos del matrimonio](../clases/23/23-03.md) | contenido | borrador |
+| 23-04 | [Celebración del matrimonio y su prueba](../clases/23/23-04.md) | contenido | borrador |
+| 23-05 | [Derechos y deberes entre los cónyuges](../clases/23/23-05.md) | contenido | borrador |
+| 23-06 | [Régimen de sociedad conyugal](../clases/23/23-06.md) | contenido | borrador |
+| 23-07 | [Patrimonio reservado de la mujer casada en sociedad conyugal](../clases/23/23-07.md) | contenido | borrador |
+| 23-08 | [Régimen de separación de bienes](../clases/23/23-08.md) | contenido | borrador |
+| 23-09 | [Capitulaciones y pactos matrimoniales](../clases/23/23-09.md) | contenido | borrador |
+| 23-10 | [Régimen de participación en los gananciales](../clases/23/23-10.md) | contenido | borrador |
 | 23-11 | Liquidación y partición de los regímenes matrimoniales | contenido | planificada |
 | 23-12 | Bienes familiares | contenido | planificada |
 | 23-13 | Separación judicial | contenido | planificada |
