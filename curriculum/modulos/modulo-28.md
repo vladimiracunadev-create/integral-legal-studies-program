@@ -53,40 +53,40 @@ Ten presente que la mediación y la negociación no son atajos para evitar la le
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-28-01"></a>
-- **28-01 · Autocomposición y heterocomposición** — Distingue resolver entre las propias partes de que lo resuelva un tercero. Sirve para ubicar cada mecanismo.  
+- **28-01 · [Autocomposición y heterocomposición 📄](../clases/28/28-01.md)** — Distingue resolver entre las propias partes de que lo resuelva un tercero. Sirve para ubicar cada mecanismo.  
   <sub>[← 27-30](modulo-27.md#clase-27-30) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-02 →](#clase-28-02)</sub>
 <a id="clase-28-02"></a>
-- **28-02 · Negociación colaborativa** — Presenta la negociación que busca beneficio mutuo y no solo ganar: intereses frente a posiciones, opciones de ganancia común y criterios objetivos, con ejemplos FICTICIOS.  
+- **28-02 · [Negociación colaborativa 📄](../clases/28/28-02.md)** — Presenta la negociación que busca beneficio mutuo y no solo ganar: intereses frente a posiciones, opciones de ganancia común y criterios objetivos, con ejemplos FICTICIOS.  
   <sub>[← 28-01](#clase-28-01) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-03 →](#clase-28-03)</sub>
 <a id="clase-28-03"></a>
-- **28-03 · Conciliación judicial** — Explica cómo funciona la conciliación en el juicio y qué efectos tiene lo acordado.  
+- **28-03 · [Conciliación judicial 📄](../clases/28/28-03.md)** — Explica cómo funciona la conciliación en el juicio y qué efectos tiene lo acordado.  
   <sub>[← 28-02](#clase-28-02) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-04 →](#clase-28-04)</sub>
 <a id="clase-28-04"></a>
-- **28-04 · Justicia vecinal y solución de conflictos comunitarios** — Presenta cómo se resuelven conflictos entre vecinos con apoyo de la comunidad; los programas vigentes se verifican en la fuente oficial al desarrollar la clase.  
+- **28-04 · [Justicia vecinal y solución de conflictos comunitarios 📄](../clases/28/28-04.md)** — Presenta cómo se resuelven conflictos entre vecinos con apoyo de la comunidad; los programas vigentes se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 28-03](#clase-28-03) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-05 →](#clase-28-05)</sub>
 <a id="clase-28-05"></a>
-- **28-05 · Mediación: principios y rol del mediador** — Explica los principios de la mediación y cómo actúa quien media. Sirve para distinguirla de la conciliación y del arbitraje.  
+- **28-05 · [Mediación: principios y rol del mediador 📄](../clases/28/28-05.md)** — Explica los principios de la mediación y cómo actúa quien media. Sirve para distinguirla de la conciliación y del arbitraje.  
   <sub>[← 28-04](#clase-28-04) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-06 →](#clase-28-06)</sub>
 <a id="clase-28-06"></a>
-- **28-06 · Mediación familiar** — Presenta qué es la mediación familiar, en qué materias se ofrece y cómo se desarrolla en general: mediador, sesiones y acuerdo. La preparación práctica de una sesión se trabaja en la última clase del módulo.  
+- **28-06 · [Mediación familiar 📄](../clases/28/28-06.md)** — Presenta qué es la mediación familiar, en qué materias se ofrece y cómo se desarrolla en general: mediador, sesiones y acuerdo. La preparación práctica de una sesión se trabaja en la última clase del módulo.  
   <sub>[← 28-05](#clase-28-05) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-07 →](#clase-28-07)</sub>
 <a id="clase-28-07"></a>
-- **28-07 · Mediación en salud y consumo** — Explica cómo funciona la mediación en conflictos de salud y de consumo y qué particularidades tiene; los sistemas vigentes se verifican en la fuente oficial al desarrollar la clase.  
+- **28-07 · [Mediación en salud y consumo 📄](../clases/28/28-07.md)** — Explica cómo funciona la mediación en conflictos de salud y de consumo y qué particularidades tiene; los sistemas vigentes se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 28-06](#clase-28-06) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-08 →](#clase-28-08)</sub>
 <a id="clase-28-08"></a>
-- **28-08 · Arbitraje: concepto y clases** — Explica qué es el arbitraje, por qué se elige y sus tipos. Sirve para distinguirlo del juicio ordinario.  
+- **28-08 · [Arbitraje: concepto y clases 📄](../clases/28/28-08.md)** — Explica qué es el arbitraje, por qué se elige y sus tipos. Sirve para distinguirlo del juicio ordinario.  
   <sub>[← 28-07](#clase-28-07) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-09 →](#clase-28-09)</sub>
 <a id="clase-28-09"></a>
-- **28-09 · Cláusula compromisoria y compromiso** — Distingue los acuerdos para someter un conflicto a un árbitro, antes o después de surgir. Se ilustran con cláusulas FICTICIAS.  
+- **28-09 · [Cláusula compromisoria y compromiso 📄](../clases/28/28-09.md)** — Distingue los acuerdos para someter un conflicto a un árbitro, antes o después de surgir. Se ilustran con cláusulas FICTICIAS.  
   <sub>[← 28-08](#clase-28-08) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-10 →](#clase-28-10)</sub>
 <a id="clase-28-10"></a>
-- **28-10 · Árbitro de derecho, arbitrador y mixto** — Presenta las tres clases de árbitro y cómo juzgan. Se explican las consecuencias de cada una.  
+- **28-10 · [Árbitro de derecho, arbitrador y mixto 📄](../clases/28/28-10.md)** — Presenta las tres clases de árbitro y cómo juzgan. Se explican las consecuencias de cada una.  
   <sub>[← 28-09](#clase-28-09) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-11 →](#clase-28-11)</sub>
 <a id="clase-28-11"></a>
-- **28-11 · Procedimiento arbitral** — Explica cómo se desarrolla un arbitraje en sus trámites generales: demanda, defensa, prueba y laudo; los reglamentos se verifican en la fuente oficial al desarrollar la clase.  
+- **28-11 · [Procedimiento arbitral 📄](../clases/28/28-11.md)** — Explica cómo se desarrolla un arbitraje en sus trámites generales: demanda, defensa, prueba y laudo; los reglamentos se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 28-10](#clase-28-10) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-12 →](#clase-28-12)</sub>
 <a id="clase-28-12"></a>
-- **28-12 · Recursos y cumplimiento del laudo** — Explica cómo puede revisarse un laudo y cómo se hace cumplir lo resuelto por el árbitro; las reglas se verifican en la fuente oficial al desarrollar la clase.  
+- **28-12 · [Recursos y cumplimiento del laudo 📄](../clases/28/28-12.md)** — Explica cómo puede revisarse un laudo y cómo se hace cumplir lo resuelto por el árbitro; las reglas se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 28-11](#clase-28-11) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-13 →](#clase-28-13)</sub>
 <a id="clase-28-13"></a>
 - **28-13 · Arbitraje comercial internacional** — Presenta cómo funciona el arbitraje entre partes de distintos países y qué tratados se aplican.  
@@ -236,18 +236,18 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 28-01 | Autocomposición y heterocomposición | contenido | planificada |
-| 28-02 | Negociación colaborativa | contenido | planificada |
-| 28-03 | Conciliación judicial | contenido | planificada |
-| 28-04 | Justicia vecinal y solución de conflictos comunitarios | contenido | planificada |
-| 28-05 | Mediación: principios y rol del mediador | contenido | planificada |
-| 28-06 | Mediación familiar | contenido | planificada |
-| 28-07 | Mediación en salud y consumo | contenido | planificada |
-| 28-08 | Arbitraje: concepto y clases | contenido | planificada |
-| 28-09 | Cláusula compromisoria y compromiso | contenido | planificada |
-| 28-10 | Árbitro de derecho, arbitrador y mixto | contenido | planificada |
-| 28-11 | Procedimiento arbitral | contenido | planificada |
-| 28-12 | Recursos y cumplimiento del laudo | contenido | planificada |
+| 28-01 | [Autocomposición y heterocomposición](../clases/28/28-01.md) | contenido | borrador |
+| 28-02 | [Negociación colaborativa](../clases/28/28-02.md) | contenido | borrador |
+| 28-03 | [Conciliación judicial](../clases/28/28-03.md) | contenido | borrador |
+| 28-04 | [Justicia vecinal y solución de conflictos comunitarios](../clases/28/28-04.md) | contenido | borrador |
+| 28-05 | [Mediación: principios y rol del mediador](../clases/28/28-05.md) | contenido | borrador |
+| 28-06 | [Mediación familiar](../clases/28/28-06.md) | contenido | borrador |
+| 28-07 | [Mediación en salud y consumo](../clases/28/28-07.md) | contenido | borrador |
+| 28-08 | [Arbitraje: concepto y clases](../clases/28/28-08.md) | contenido | borrador |
+| 28-09 | [Cláusula compromisoria y compromiso](../clases/28/28-09.md) | contenido | borrador |
+| 28-10 | [Árbitro de derecho, arbitrador y mixto](../clases/28/28-10.md) | contenido | borrador |
+| 28-11 | [Procedimiento arbitral](../clases/28/28-11.md) | contenido | borrador |
+| 28-12 | [Recursos y cumplimiento del laudo](../clases/28/28-12.md) | contenido | borrador |
 | 28-13 | Arbitraje comercial internacional | contenido | planificada |
 | 28-14 | Negociación directa y extrajudicial: preparación, fases y cierre | contenido | planificada |
 | 28-15 | Transacción judicial y extrajudicial: homologación y efectos procesales | contenido | planificada |
