@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"jerarquia","titulo":"Tres capas de una respuesta","alt":"Niveles: decisión, norma y riesgo","niveles":[{"t":"Decisión","d":"Qué se hace"},{"t":"Norma","d":"Qué artículo y qué dice"},{"t":"Riesgo","d":"Qué pasa si falla o falta un dato"}]},
+{"tipo":"linea","titulo":"Expediente de la panadería","alt":"Secuencia: entrega, demanda, excepción, recusación, prueba y sentencia firme","hitos":[{"t":"Entrega y daño","d":"2 de marzo: 60 sacos"},{"t":"Demanda","d":"Vía ordinaria"},{"t":"Excepción","d":"Ineptitud del libelo"},{"t":"Recusación","d":"Amistad estrecha"},{"t":"Prueba y acumulación","d":"Juicio por el precio"},{"t":"Sentencia firme","d":"Acoge en parte"}]},
+{"tipo":"flujo","titulo":"Contestar cada etapa","alt":"Pasos: acto que abre, tribunal y vía, actuación, plazo, contraparte y datos faltantes","pasos":[{"t":"Hito","d":"Fecha y acto"},{"t":"Tribunal y vía","d":"Regla aplicable"},{"t":"Actuación","d":"Con su norma"},{"t":"Plazo","d":"Feriados declarados"},{"t":"Contraparte","d":"Qué objetará"},{"t":"Faltantes","d":"Qué no se sabe"}]},
+{"tipo":"comparacion","titulo":"Excelente frente a deficiente","alt":"Columnas de respuesta excelente y deficiente","columnas":[{"t":"Excelente","items":["Decide y justifica","Cita el artículo","Declara supuestos"]},{"t":"Deficiente","items":["Generaliza","Sin norma","Inventa hechos o efectos"]}]}
+]}

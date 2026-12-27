@@ -116,37 +116,37 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 - **26-21 · [Cosa juzgada y costas 📄](../clases/26/26-21.md)** — Explica cuándo una sentencia ya no puede discutirse y quién paga los gastos.  
   <sub>[← 26-20](#clase-26-20) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-22 →](#clase-26-22)</sub>
 <a id="clase-26-22"></a>
-- **26-22 · Implicancias y recusaciones de los jueces** — Presenta las causas por las que un juez no puede conocer un caso y cómo se piden.  
+- **26-22 · [Implicancias y recusaciones de los jueces 📄](../clases/26/26-22.md)** — Presenta las causas por las que un juez no puede conocer un caso y cómo se piden.  
   <sub>[← 26-21](#clase-26-21) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-23 →](#clase-26-23)</sub>
 <a id="clase-26-23"></a>
-- **26-23 · Acumulación de autos y de acciones** — Explica cómo reunir varios procesos o varias demandas para resolverlos juntos.  
+- **26-23 · [Acumulación de autos y de acciones 📄](../clases/26/26-23.md)** — Explica cómo reunir varios procesos o varias demandas para resolverlos juntos.  
   <sub>[← 26-22](#clase-26-22) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-24 →](#clase-26-24)</sub>
 <a id="clase-26-24"></a>
-- **26-24 · Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba** — Enseña a preparar y conducir los comparendos en que se intenta la conciliación y se rinde la prueba, con un caso FICTICIO.  
+- **26-24 · [Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba 📄](../clases/26/26-24.md)** — Enseña a preparar y conducir los comparendos en que se intenta la conciliación y se rinde la prueba, con un caso FICTICIO.  
   <sub>[← 26-23](#clase-26-23) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-25 →](#clase-26-25)</sub>
 <a id="clase-26-25"></a>
-- **26-25 · Comparendos y audiencias del procedimiento civil: conciliación, contestación y prueba** — Compara cómo se ordenan las actuaciones según la etapa (contestación, conciliación y prueba) y qué consecuencias puede tener no comparecer o no probar a tiempo; las reglas exactas se verifican en la fuente oficial al desarrollar la clase.  
+- **26-25 · [Comparendos y audiencias del procedimiento civil: conciliación, contestación y prueba 📄](../clases/26/26-25.md)** — Compara cómo se ordenan las actuaciones según la etapa (contestación, conciliación y prueba) y qué consecuencias puede tener no comparecer o no probar a tiempo; las reglas exactas se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 26-24](#clase-26-24) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-26 →](#clase-26-26)</sub>
 <a id="clase-26-26"></a>
-- **26-26 · Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos** — Presenta cómo se practican la absolución de posiciones, la declaración de testigos y la exhibición de documentos, y qué efectos pueden tener, con ejemplos FICTICIOS.  
+- **26-26 · [Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos 📄](../clases/26/26-26.md)** — Presenta cómo se practican la absolución de posiciones, la declaración de testigos y la exhibición de documentos, y qué efectos pueden tener, con ejemplos FICTICIOS.  
   <sub>[← 26-25](#clase-26-25) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-27 →](#clase-26-27)</sub>
 <a id="clase-26-27"></a>
-- **26-27 · Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución** — Explica las actuaciones que se piden antes del juicio, como solicitar una diligencia, citar a la contraparte y rendir caución; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
+- **26-27 · [Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución 📄](../clases/26/26-27.md)** — Explica las actuaciones que se piden antes del juicio, como solicitar una diligencia, citar a la contraparte y rendir caución; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 26-26](#clase-26-26) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-28 →](#clase-26-28)</sub>
 <a id="clase-26-28"></a>
-- **26-28 · Reforma procesal civil y su efecto en las audiencias: estado de la reforma** — Explica el estado de la reforma de la justicia civil y cómo podría cambiar el proceso.  
+- **26-28 · [Reforma procesal civil y su efecto en las audiencias: estado de la reforma 📄](../clases/26/26-28.md)** — Explica el estado de la reforma de la justicia civil y cómo podría cambiar el proceso.  
   <sub>[← 26-27](#clase-26-27) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-29 →](#clase-26-29)</sub>
 <a id="clase-26-29"></a>
-- **26-29 · Lagunas procesales y supletoriedad entre procedimientos** — Explica qué se hace cuando el procedimiento no regula un asunto y qué normas se aplican por supletoriedad. Sirve para razonar con fundamento.  
+- **26-29 · [Lagunas procesales y supletoriedad entre procedimientos 📄](../clases/26/26-29.md)** — Explica qué se hace cuando el procedimiento no regula un asunto y qué normas se aplican por supletoriedad. Sirve para razonar con fundamento.  
   <sub>[← 26-28](#clase-26-28) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-30 →](#clase-26-30)</sub>
 <a id="clase-26-30"></a>
-- **26-30 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **26-30 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/26/26-30.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 26-29](#clase-26-29) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-31 →](#clase-26-31)</sub>
 <a id="clase-26-31"></a>
-- **26-31 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **26-31 · [Evaluación aplicada 📄](../clases/26/26-31.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 26-30](#clase-26-30) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-32 →](#clase-26-32)</sub>
 <a id="clase-26-32"></a>
-- **26-32 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+- **26-32 · [Integración y control de vigencia 📄](../clases/26/26-32.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
   <sub>[← 26-31](#clase-26-31) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [27-01 →](modulo-27.md#clase-27-01)</sub>
 
 ## 💡 Conceptos clave
@@ -247,17 +247,17 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 26-19 | [Medidas prejudiciales y cautelares](../clases/26/26-19.md) | contenido | borrador |
 | 26-20 | [La sentencia: requisitos y clases](../clases/26/26-20.md) | contenido | borrador |
 | 26-21 | [Cosa juzgada y costas](../clases/26/26-21.md) | contenido | borrador |
-| 26-22 | Implicancias y recusaciones de los jueces | contenido | planificada |
-| 26-23 | Acumulación de autos y de acciones | contenido | planificada |
-| 26-24 | Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba | contenido | planificada |
-| 26-25 | Comparendos y audiencias del procedimiento civil: conciliación, contestación y prueba | contenido | planificada |
-| 26-26 | Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos | contenido | planificada |
-| 26-27 | Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución | contenido | planificada |
-| 26-28 | Reforma procesal civil y su efecto en las audiencias: estado de la reforma | contenido | planificada |
-| 26-29 | Lagunas procesales y supletoriedad entre procedimientos | contenido | planificada |
-| 26-30 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 26-31 | Evaluación aplicada | cierre | planificada |
-| 26-32 | Integración y control de vigencia | cierre | planificada |
+| 26-22 | [Implicancias y recusaciones de los jueces](../clases/26/26-22.md) | contenido | borrador |
+| 26-23 | [Acumulación de autos y de acciones](../clases/26/26-23.md) | contenido | borrador |
+| 26-24 | [Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba](../clases/26/26-24.md) | contenido | borrador |
+| 26-25 | [Comparendos y audiencias del procedimiento civil: conciliación, contestación y prueba](../clases/26/26-25.md) | contenido | borrador |
+| 26-26 | [Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos](../clases/26/26-26.md) | contenido | borrador |
+| 26-27 | [Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución](../clases/26/26-27.md) | contenido | borrador |
+| 26-28 | [Reforma procesal civil y su efecto en las audiencias: estado de la reforma](../clases/26/26-28.md) | contenido | borrador |
+| 26-29 | [Lagunas procesales y supletoriedad entre procedimientos](../clases/26/26-29.md) | contenido | borrador |
+| 26-30 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/26/26-30.md) | cierre | borrador |
+| 26-31 | [Evaluación aplicada](../clases/26/26-31.md) | cierre | borrador |
+| 26-32 | [Integración y control de vigencia](../clases/26/26-32.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 

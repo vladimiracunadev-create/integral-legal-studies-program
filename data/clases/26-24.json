@@ -1,0 +1,5 @@
+{"figuras":[
+{"tipo":"flujo","titulo":"Comparendo de conciliación","alt":"Pasos: citación, propuesta del juez, deliberación, acta o certificación","pasos":[{"t":"Citación","d":"Entre el quinto y el decimoquinto día"},{"t":"Propuesta","d":"El juez ofrece bases"},{"t":"Deliberación","d":"Hasta media hora o tercero día"},{"t":"Acta","d":"Acuerdo: sentencia ejecutoriada"},{"t":"Certificación","d":"Fracaso: examen para recibir a prueba"}]},
+{"tipo":"comparacion","titulo":"Antes y durante la audiencia de testigos","alt":"Columnas de preparación y conducción","columnas":[{"t":"Antes","items":["Minuta de puntos","Nómina con domicilio","Pedir citación"]},{"t":"Durante","items":["Juramento separado","Tachas antes de declarar","Revisar el registro"]}]},
+{"tipo":"jerarquia","titulo":"Condiciones de la declaración","alt":"Niveles: figurar en nómina, ser hábil, jurar, dar razón y ratificar","niveles":[{"t":"En la nómina","d":"Art. 372"},{"t":"Hábil","d":"Arts. 356 a 358"},{"t":"Juramentado","d":"Art. 363"},{"t":"Da razón de sus dichos","d":"Art. 367"},{"t":"Ratificada y firmada","d":"Art. 370"}]}
+]}
