@@ -53,34 +53,34 @@ Cuida el tono: se trata de un tema sensible que involucra duelo y conflictos fam
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-25-01"></a>
-- **25-01 · Concepto de sucesión por causa de muerte** — Explica cómo los bienes de una persona pasan a otras al morir. Sirve para ubicar la materia dentro del derecho civil.  
+- **25-01 · [Concepto de sucesión por causa de muerte 📄](../clases/25/25-01.md)** — Explica cómo los bienes de una persona pasan a otras al morir. Sirve para ubicar la materia dentro del derecho civil.  
   <sub>[← 24-19](modulo-24.md#clase-24-19) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-02 →](#clase-25-02)</sub>
 <a id="clase-25-02"></a>
-- **25-02 · Apertura de la sucesión y delación de la herencia** — Explica cuándo se abre la sucesión y cuándo se ofrece la herencia a los herederos.  
+- **25-02 · [Apertura de la sucesión y delación de la herencia 📄](../clases/25/25-02.md)** — Explica cuándo se abre la sucesión y cuándo se ofrece la herencia a los herederos.  
   <sub>[← 25-01](#clase-25-01) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-03 →](#clase-25-03)</sub>
 <a id="clase-25-03"></a>
-- **25-03 · Capacidad e indignidad para suceder** — Explica quiénes pueden heredar y quiénes pierden ese derecho por su conducta.  
+- **25-03 · [Capacidad e indignidad para suceder 📄](../clases/25/25-03.md)** — Explica quiénes pueden heredar y quiénes pierden ese derecho por su conducta.  
   <sub>[← 25-02](#clase-25-02) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-04 →](#clase-25-04)</sub>
 <a id="clase-25-04"></a>
-- **25-04 · Sucesión testada: el testamento y sus clases** — Presenta el acto por el cual una persona dispone de sus bienes para después de su muerte y sus tipos. Sirve para entender sus límites.  
+- **25-04 · [Sucesión testada: el testamento y sus clases 📄](../clases/25/25-04.md)** — Presenta el acto por el cual una persona dispone de sus bienes para después de su muerte y sus tipos. Sirve para entender sus límites.  
   <sub>[← 25-03](#clase-25-03) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-05 →](#clase-25-05)</sub>
 <a id="clase-25-05"></a>
-- **25-05 · Solemnidades de los testamentos** — Explica qué formas se exigen para que un testamento valga y qué sucede si faltan.  
+- **25-05 · [Solemnidades de los testamentos 📄](../clases/25/25-05.md)** — Explica qué formas se exigen para que un testamento valga y qué sucede si faltan.  
   <sub>[← 25-04](#clase-25-04) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-06 →](#clase-25-06)</sub>
 <a id="clase-25-06"></a>
-- **25-06 · Asignaciones testamentarias: herencias y legados** — Distingue la herencia (cuota del patrimonio) del legado (cosa determinada) y explica quiénes responden por las deudas de cada una, con ejemplos FICTICIOS.  
+- **25-06 · [Asignaciones testamentarias: herencias y legados 📄](../clases/25/25-06.md)** — Distingue la herencia (cuota del patrimonio) del legado (cosa determinada) y explica quiénes responden por las deudas de cada una, con ejemplos FICTICIOS.  
   <sub>[← 25-05](#clase-25-05) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-07 →](#clase-25-07)</sub>
 <a id="clase-25-07"></a>
-- **25-07 · Asignaciones condicionales y modales** — Explica cómo se pueden sujetar las asignaciones a hechos futuros o cargas. Se compara con las modalidades del acto jurídico.  
+- **25-07 · [Asignaciones condicionales y modales 📄](../clases/25/25-07.md)** — Explica cómo se pueden sujetar las asignaciones a hechos futuros o cargas. Se compara con las modalidades del acto jurídico.  
   <sub>[← 25-06](#clase-25-06) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-08 →](#clase-25-08)</sub>
 <a id="clase-25-08"></a>
-- **25-08 · Sucesión intestada y órdenes de sucesión** — Presenta cómo se reparte la herencia cuando no hay testamento válido y quiénes la reciben primero.  
+- **25-08 · [Sucesión intestada y órdenes de sucesión 📄](../clases/25/25-08.md)** — Presenta cómo se reparte la herencia cuando no hay testamento válido y quiénes la reciben primero.  
   <sub>[← 25-07](#clase-25-07) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-09 →](#clase-25-09)</sub>
 <a id="clase-25-09"></a>
-- **25-09 · Legítimas, mejoras y cuarta de libre disposición** — Explica la parte de la herencia que la ley protege (alimentos forzosos, legítimas y cuarta de mejoras) y la que el testador puede asignar libremente (cuarta de libre disposición), con cálculos FICTICIOS.  
+- **25-09 · [Legítimas, mejoras y cuarta de libre disposición 📄](../clases/25/25-09.md)** — Explica la parte de la herencia que la ley protege (alimentos forzosos, legítimas y cuarta de mejoras) y la que el testador puede asignar libremente (cuarta de libre disposición), con cálculos FICTICIOS.  
   <sub>[← 25-08](#clase-25-08) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-10 →](#clase-25-10)</sub>
 <a id="clase-25-10"></a>
-- **25-10 · Desheredamiento y acción de reforma del testamento** — Explica cuándo se puede excluir a un heredero y cómo reclamar si se vulneran los derechos de los herederos.  
+- **25-10 · [Desheredamiento y acción de reforma del testamento 📄](../clases/25/25-10.md)** — Explica cuándo se puede excluir a un heredero y cómo reclamar si se vulneran los derechos de los herederos.  
   <sub>[← 25-09](#clase-25-09) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-11 →](#clase-25-11)</sub>
 <a id="clase-25-11"></a>
 - **25-11 · Derecho de representación y de acrecimiento** — Presenta cómo los descendientes ocupan el lugar de quien no puede heredar, por ejemplo porque murió antes, y qué es el acrecimiento entre coasignatarios; se usan esquemas FICTICIOS y se verifican las reglas en la fuente oficial al desarrollar la clase.  
@@ -188,16 +188,16 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 25-01 | Concepto de sucesión por causa de muerte | contenido | planificada |
-| 25-02 | Apertura de la sucesión y delación de la herencia | contenido | planificada |
-| 25-03 | Capacidad e indignidad para suceder | contenido | planificada |
-| 25-04 | Sucesión testada: el testamento y sus clases | contenido | planificada |
-| 25-05 | Solemnidades de los testamentos | contenido | planificada |
-| 25-06 | Asignaciones testamentarias: herencias y legados | contenido | planificada |
-| 25-07 | Asignaciones condicionales y modales | contenido | planificada |
-| 25-08 | Sucesión intestada y órdenes de sucesión | contenido | planificada |
-| 25-09 | Legítimas, mejoras y cuarta de libre disposición | contenido | planificada |
-| 25-10 | Desheredamiento y acción de reforma del testamento | contenido | planificada |
+| 25-01 | [Concepto de sucesión por causa de muerte](../clases/25/25-01.md) | contenido | borrador |
+| 25-02 | [Apertura de la sucesión y delación de la herencia](../clases/25/25-02.md) | contenido | borrador |
+| 25-03 | [Capacidad e indignidad para suceder](../clases/25/25-03.md) | contenido | borrador |
+| 25-04 | [Sucesión testada: el testamento y sus clases](../clases/25/25-04.md) | contenido | borrador |
+| 25-05 | [Solemnidades de los testamentos](../clases/25/25-05.md) | contenido | borrador |
+| 25-06 | [Asignaciones testamentarias: herencias y legados](../clases/25/25-06.md) | contenido | borrador |
+| 25-07 | [Asignaciones condicionales y modales](../clases/25/25-07.md) | contenido | borrador |
+| 25-08 | [Sucesión intestada y órdenes de sucesión](../clases/25/25-08.md) | contenido | borrador |
+| 25-09 | [Legítimas, mejoras y cuarta de libre disposición](../clases/25/25-09.md) | contenido | borrador |
+| 25-10 | [Desheredamiento y acción de reforma del testamento](../clases/25/25-10.md) | contenido | borrador |
 | 25-11 | Derecho de representación y de acrecimiento | contenido | planificada |
 | 25-12 | Aceptación y repudiación de la herencia | contenido | planificada |
 | 25-13 | Acción de petición de herencia y albaceas | contenido | planificada |
