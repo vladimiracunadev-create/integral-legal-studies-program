@@ -83,31 +83,31 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 - **25-10 · [Desheredamiento y acción de reforma del testamento 📄](../clases/25/25-10.md)** — Explica cuándo se puede excluir a un heredero y cómo reclamar si se vulneran los derechos de los herederos.  
   <sub>[← 25-09](#clase-25-09) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-11 →](#clase-25-11)</sub>
 <a id="clase-25-11"></a>
-- **25-11 · Derecho de representación y de acrecimiento** — Presenta cómo los descendientes ocupan el lugar de quien no puede heredar, por ejemplo porque murió antes, y qué es el acrecimiento entre coasignatarios; se usan esquemas FICTICIOS y se verifican las reglas en la fuente oficial al desarrollar la clase.  
+- **25-11 · [Derecho de representación y de acrecimiento 📄](../clases/25/25-11.md)** — Presenta cómo los descendientes ocupan el lugar de quien no puede heredar, por ejemplo porque murió antes, y qué es el acrecimiento entre coasignatarios; se usan esquemas FICTICIOS y se verifican las reglas en la fuente oficial al desarrollar la clase.  
   <sub>[← 25-10](#clase-25-10) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-12 →](#clase-25-12)</sub>
 <a id="clase-25-12"></a>
-- **25-12 · Aceptación y repudiación de la herencia** — Explica cómo se acepta o se rechaza una herencia y qué efectos produce cada decisión.  
+- **25-12 · [Aceptación y repudiación de la herencia 📄](../clases/25/25-12.md)** — Explica cómo se acepta o se rechaza una herencia y qué efectos produce cada decisión.  
   <sub>[← 25-11](#clase-25-11) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-13 →](#clase-25-13)</sub>
 <a id="clase-25-13"></a>
-- **25-13 · Acción de petición de herencia y albaceas** — Presenta cómo el heredero reclama la herencia y el rol de quien ejecuta el testamento. Sirve para entender estas acciones.  
+- **25-13 · [Acción de petición de herencia y albaceas 📄](../clases/25/25-13.md)** — Presenta cómo el heredero reclama la herencia y el rol de quien ejecuta el testamento. Sirve para entender estas acciones.  
   <sub>[← 25-12](#clase-25-12) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-14 →](#clase-25-14)</sub>
 <a id="clase-25-14"></a>
-- **25-14 · Beneficio de inventario** — Explica cómo limitar la responsabilidad por las deudas del causante. Se compara con aceptar sin esa protección.  
+- **25-14 · [Beneficio de inventario 📄](../clases/25/25-14.md)** — Explica cómo limitar la responsabilidad por las deudas del causante. Se compara con aceptar sin esa protección.  
   <sub>[← 25-13](#clase-25-13) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-15 →](#clase-25-15)</sub>
 <a id="clase-25-15"></a>
-- **25-15 · Partición de bienes y comunidad hereditaria** — Explica cómo se divide la herencia entre los herederos y qué reglas se aplican.  
+- **25-15 · [Partición de bienes y comunidad hereditaria 📄](../clases/25/25-15.md)** — Explica cómo se divide la herencia entre los herederos y qué reglas se aplican.  
   <sub>[← 25-14](#clase-25-14) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-16 →](#clase-25-16)</sub>
 <a id="clase-25-16"></a>
-- **25-16 · Posesión efectiva y pago de las deudas hereditarias** — Presenta el trámite para reconocer a los herederos y cómo se pagan las deudas.  
+- **25-16 · [Posesión efectiva y pago de las deudas hereditarias 📄](../clases/25/25-16.md)** — Presenta el trámite para reconocer a los herederos y cómo se pagan las deudas.  
   <sub>[← 25-15](#clase-25-15) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-17 →](#clase-25-17)</sub>
 <a id="clase-25-17"></a>
-- **25-17 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **25-17 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/25/25-17.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 25-16](#clase-25-16) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-18 →](#clase-25-18)</sub>
 <a id="clase-25-18"></a>
-- **25-18 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **25-18 · [Evaluación aplicada 📄](../clases/25/25-18.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 25-17](#clase-25-17) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-19 →](#clase-25-19)</sub>
 <a id="clase-25-19"></a>
-- **25-19 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+- **25-19 · [Integración y control de vigencia 📄](../clases/25/25-19.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
   <sub>[← 25-18](#clase-25-18) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [26-01 →](modulo-26.md#clase-26-01)</sub>
 
 ## 💡 Conceptos clave
@@ -198,15 +198,15 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 25-08 | [Sucesión intestada y órdenes de sucesión](../clases/25/25-08.md) | contenido | borrador |
 | 25-09 | [Legítimas, mejoras y cuarta de libre disposición](../clases/25/25-09.md) | contenido | borrador |
 | 25-10 | [Desheredamiento y acción de reforma del testamento](../clases/25/25-10.md) | contenido | borrador |
-| 25-11 | Derecho de representación y de acrecimiento | contenido | planificada |
-| 25-12 | Aceptación y repudiación de la herencia | contenido | planificada |
-| 25-13 | Acción de petición de herencia y albaceas | contenido | planificada |
-| 25-14 | Beneficio de inventario | contenido | planificada |
-| 25-15 | Partición de bienes y comunidad hereditaria | contenido | planificada |
-| 25-16 | Posesión efectiva y pago de las deudas hereditarias | contenido | planificada |
-| 25-17 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 25-18 | Evaluación aplicada | cierre | planificada |
-| 25-19 | Integración y control de vigencia | cierre | planificada |
+| 25-11 | [Derecho de representación y de acrecimiento](../clases/25/25-11.md) | contenido | borrador |
+| 25-12 | [Aceptación y repudiación de la herencia](../clases/25/25-12.md) | contenido | borrador |
+| 25-13 | [Acción de petición de herencia y albaceas](../clases/25/25-13.md) | contenido | borrador |
+| 25-14 | [Beneficio de inventario](../clases/25/25-14.md) | contenido | borrador |
+| 25-15 | [Partición de bienes y comunidad hereditaria](../clases/25/25-15.md) | contenido | borrador |
+| 25-16 | [Posesión efectiva y pago de las deudas hereditarias](../clases/25/25-16.md) | contenido | borrador |
+| 25-17 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/25/25-17.md) | cierre | borrador |
+| 25-18 | [Evaluación aplicada](../clases/25/25-18.md) | cierre | borrador |
+| 25-19 | [Integración y control de vigencia](../clases/25/25-19.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
