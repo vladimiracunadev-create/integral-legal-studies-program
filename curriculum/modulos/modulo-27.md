@@ -113,34 +113,34 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 - **27-20 · [Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer 📄](../clases/27/27-20.md)** — Presenta las medidas con que se exige cumplir obligaciones que no consisten en pagar dinero y qué puede pedir el acreedor si el deudor no cumple.  
   <sub>[← 27-19](#clase-27-19) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-21 →](#clase-27-21)</sub>
 <a id="clase-27-21"></a>
-- **27-21 · Recurso de hecho** — Explica este recurso para el caso en que el tribunal niega otro recurso que la parte considera procedente; las reglas se verifican en la fuente oficial al desarrollar la clase.  
+- **27-21 · [Recurso de hecho 📄](../clases/27/27-21.md)** — Explica este recurso para el caso en que el tribunal niega otro recurso que la parte considera procedente; las reglas se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 27-20](#clase-27-20) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-22 →](#clase-27-22)</sub>
 <a id="clase-27-22"></a>
-- **27-22 · Recurso de revisión de sentencias firmes: causales y tramitación** — Estudia en detalle cuándo puede pedirse revisar una sentencia ya firme, qué causales lo permiten y cómo se tramita; las causales exactas se verifican en la fuente oficial al desarrollar la clase.  
+- **27-22 · [Recurso de revisión de sentencias firmes: causales y tramitación 📄](../clases/27/27-22.md)** — Estudia en detalle cuándo puede pedirse revisar una sentencia ya firme, qué causales lo permiten y cómo se tramita; las causales exactas se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 27-21](#clase-27-21) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-23 →](#clase-27-23)</sub>
 <a id="clase-27-23"></a>
-- **27-23 · Remate judicial: bases, subasta y adjudicación como actuación procesal** — Se centra en la subasta como actuación procesal: elaboración de las bases, publicidad, desarrollo del remate y adjudicación, con un ejemplo FICTICIO.  
+- **27-23 · [Remate judicial: bases, subasta y adjudicación como actuación procesal 📄](../clases/27/27-23.md)** — Se centra en la subasta como actuación procesal: elaboración de las bases, publicidad, desarrollo del remate y adjudicación, con un ejemplo FICTICIO.  
   <sub>[← 27-22](#clase-27-22) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-24 →](#clase-27-24)</sub>
 <a id="clase-27-24"></a>
-- **27-24 · Apremios y desacato en la ejecución: comparación con el contempt estadounidense** — Compara cómo se sanciona el incumplimiento de una orden judicial en Chile con el desacato (contempt) del sistema estadounidense, aclarando que la comparación no importa reglas ajenas al Derecho chileno.  
+- **27-24 · [Apremios y desacato en la ejecución: comparación con el contempt estadounidense 📄](../clases/27/27-24.md)** — Compara cómo se sanciona el incumplimiento de una orden judicial en Chile con el desacato (contempt) del sistema estadounidense, aclarando que la comparación no importa reglas ajenas al Derecho chileno.  
   <sub>[← 27-23](#clase-27-23) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-25 →](#clase-27-25)</sub>
 <a id="clase-27-25"></a>
-- **27-25 · Tasación y cobro de costas procesales** — Explica cómo se determinan y se cobran los gastos del proceso; los criterios se verifican en la fuente oficial al desarrollar la clase.  
+- **27-25 · [Tasación y cobro de costas procesales 📄](../clases/27/27-25.md)** — Explica cómo se determinan y se cobran los gastos del proceso; los criterios se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 27-24](#clase-27-24) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-26 →](#clase-27-26)</sub>
 <a id="clase-27-26"></a>
-- **27-26 · Liquidación de obligaciones, reajustes e intereses en la ejecución** — Explica cómo se calculan las deudas al momento de cobrar. Se hace un cálculo FICTICIO simple.  
+- **27-26 · [Liquidación de obligaciones, reajustes e intereses en la ejecución 📄](../clases/27/27-26.md)** — Explica cómo se calculan las deudas al momento de cobrar. Se hace un cálculo FICTICIO simple.  
   <sub>[← 27-25](#clase-27-25) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-27 →](#clase-27-27)</sub>
 <a id="clase-27-27"></a>
-- **27-27 · Diligencias de ejecución: remate, lanzamiento, embargo y retiro de bienes** — Enseña las actuaciones materiales de la ejecución (embargo, retiro de bienes, lanzamiento) y quiénes intervienen en cada una, con un caso FICTICIO; el remate tiene su propia clase.  
+- **27-27 · [Diligencias de ejecución: remate, lanzamiento, embargo y retiro de bienes 📄](../clases/27/27-27.md)** — Enseña las actuaciones materiales de la ejecución (embargo, retiro de bienes, lanzamiento) y quiénes intervienen en cada una, con un caso FICTICIO; el remate tiene su propia clase.  
   <sub>[← 27-26](#clase-27-26) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-28 →](#clase-27-28)</sub>
 <a id="clase-27-28"></a>
-- **27-28 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **27-28 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/27/27-28.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 27-27](#clase-27-27) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-29 →](#clase-27-29)</sub>
 <a id="clase-27-29"></a>
-- **27-29 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **27-29 · [Evaluación aplicada 📄](../clases/27/27-29.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 27-28](#clase-27-28) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-30 →](#clase-27-30)</sub>
 <a id="clase-27-30"></a>
-- **27-30 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+- **27-30 · [Integración y control de vigencia 📄](../clases/27/27-30.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
   <sub>[← 27-29](#clase-27-29) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [28-01 →](modulo-28.md#clase-28-01)</sub>
 
 ## 💡 Conceptos clave
@@ -236,16 +236,16 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 27-18 | [Tercerías](../clases/27/27-18.md) | contenido | borrador |
 | 27-19 | [Cumplimiento incidental de la sentencia](../clases/27/27-19.md) | contenido | borrador |
 | 27-20 | [Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer](../clases/27/27-20.md) | contenido | borrador |
-| 27-21 | Recurso de hecho | contenido | planificada |
-| 27-22 | Recurso de revisión de sentencias firmes: causales y tramitación | contenido | planificada |
-| 27-23 | Remate judicial: bases, subasta y adjudicación como actuación procesal | contenido | planificada |
-| 27-24 | Apremios y desacato en la ejecución: comparación con el contempt estadounidense | contenido | planificada |
-| 27-25 | Tasación y cobro de costas procesales | contenido | planificada |
-| 27-26 | Liquidación de obligaciones, reajustes e intereses en la ejecución | contenido | planificada |
-| 27-27 | Diligencias de ejecución: remate, lanzamiento, embargo y retiro de bienes | contenido | planificada |
-| 27-28 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 27-29 | Evaluación aplicada | cierre | planificada |
-| 27-30 | Integración y control de vigencia | cierre | planificada |
+| 27-21 | [Recurso de hecho](../clases/27/27-21.md) | contenido | borrador |
+| 27-22 | [Recurso de revisión de sentencias firmes: causales y tramitación](../clases/27/27-22.md) | contenido | borrador |
+| 27-23 | [Remate judicial: bases, subasta y adjudicación como actuación procesal](../clases/27/27-23.md) | contenido | borrador |
+| 27-24 | [Apremios y desacato en la ejecución: comparación con el contempt estadounidense](../clases/27/27-24.md) | contenido | borrador |
+| 27-25 | [Tasación y cobro de costas procesales](../clases/27/27-25.md) | contenido | borrador |
+| 27-26 | [Liquidación de obligaciones, reajustes e intereses en la ejecución](../clases/27/27-26.md) | contenido | borrador |
+| 27-27 | [Diligencias de ejecución: remate, lanzamiento, embargo y retiro de bienes](../clases/27/27-27.md) | contenido | borrador |
+| 27-28 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/27/27-28.md) | cierre | borrador |
+| 27-29 | [Evaluación aplicada](../clases/27/27-29.md) | cierre | borrador |
+| 27-30 | [Integración y control de vigencia](../clases/27/27-30.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
