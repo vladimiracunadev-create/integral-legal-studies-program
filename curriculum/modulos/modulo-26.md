@@ -83,37 +83,37 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 - **26-10 · [Demanda y requisitos 📄](../clases/26/26-10.md)** — Explica qué debe contener la demanda y cómo se presenta. Se revisa una demanda FICTICIA.  
   <sub>[← 26-09](#clase-26-09) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-11 →](#clase-26-11)</sub>
 <a id="clase-26-11"></a>
-- **26-11 · Emplazamiento y contestación de la demanda** — Explica cómo se notifica la demanda al demandado y cómo responde. Se muestran los efectos de no contestar.  
+- **26-11 · [Emplazamiento y contestación de la demanda 📄](../clases/26/26-11.md)** — Explica cómo se notifica la demanda al demandado y cómo responde. Se muestran los efectos de no contestar.  
   <sub>[← 26-10](#clase-26-10) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-12 →](#clase-26-12)</sub>
 <a id="clase-26-12"></a>
-- **26-12 · Excepciones dilatorias y perentorias** — Distingue estas defensas por su objeto y por el momento en que se plantean.  
+- **26-12 · [Excepciones dilatorias y perentorias 📄](../clases/26/26-12.md)** — Distingue estas defensas por su objeto y por el momento en que se plantean.  
   <sub>[← 26-11](#clase-26-11) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-13 →](#clase-26-13)</sub>
 <a id="clase-26-13"></a>
-- **26-13 · Incidentes, nulidad procesal y abandono del procedimiento** — Presenta cómo se resuelven cuestiones accesorias, se declaran nulidades y se termina un proceso por inactividad.  
+- **26-13 · [Incidentes, nulidad procesal y abandono del procedimiento 📄](../clases/26/26-13.md)** — Presenta cómo se resuelven cuestiones accesorias, se declaran nulidades y se termina un proceso por inactividad.  
   <sub>[← 26-12](#clase-26-12) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-14 →](#clase-26-14)</sub>
 <a id="clase-26-14"></a>
-- **26-14 · Réplica, dúplica y conciliación** — Explica los escritos que siguen a la contestación y cómo se intenta un acuerdo en el juicio. Sirve para ver las etapas siguientes.  
+- **26-14 · [Réplica, dúplica y conciliación 📄](../clases/26/26-14.md)** — Explica los escritos que siguen a la contestación y cómo se intenta un acuerdo en el juicio. Sirve para ver las etapas siguientes.  
   <sub>[← 26-13](#clase-26-13) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-15 →](#clase-26-15)</sub>
 <a id="clase-26-15"></a>
-- **26-15 · Prueba: carga y medios de prueba** — Explica quién debe probar qué (carga de la prueba) y cuáles son los medios de prueba que admite la ley; la regulación vigente se verifica en la fuente oficial al desarrollar la clase.  
+- **26-15 · [Prueba: carga y medios de prueba 📄](../clases/26/26-15.md)** — Explica quién debe probar qué (carga de la prueba) y cuáles son los medios de prueba que admite la ley; la regulación vigente se verifica en la fuente oficial al desarrollar la clase.  
   <sub>[← 26-14](#clase-26-14) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-16 →](#clase-26-16)</sub>
 <a id="clase-26-16"></a>
-- **26-16 · Prueba instrumental, testimonial y confesional** — Presenta estos tres medios de prueba, cómo se ofrecen y cómo se practican, con ejemplos FICTICIOS.  
+- **26-16 · [Prueba instrumental, testimonial y confesional 📄](../clases/26/26-16.md)** — Presenta estos tres medios de prueba, cómo se ofrecen y cómo se practican, con ejemplos FICTICIOS.  
   <sub>[← 26-15](#clase-26-15) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-17 →](#clase-26-17)</sub>
 <a id="clase-26-17"></a>
-- **26-17 · Presunciones, inspección personal e informe de peritos** — Presenta las presunciones, la inspección del tribunal y el informe de peritos, y cómo se valoran como medios de prueba.  
+- **26-17 · [Presunciones, inspección personal e informe de peritos 📄](../clases/26/26-17.md)** — Presenta las presunciones, la inspección del tribunal y el informe de peritos, y cómo se valoran como medios de prueba.  
   <sub>[← 26-16](#clase-26-16) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-18 →](#clase-26-18)</sub>
 <a id="clase-26-18"></a>
-- **26-18 · Apreciación de la prueba** — Explica cómo el juez evalúa la prueba y qué sistemas existen. Sirve para ver cómo se estructura un argumento sobre los hechos.  
+- **26-18 · [Apreciación de la prueba 📄](../clases/26/26-18.md)** — Explica cómo el juez evalúa la prueba y qué sistemas existen. Sirve para ver cómo se estructura un argumento sobre los hechos.  
   <sub>[← 26-17](#clase-26-17) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-19 →](#clase-26-19)</sub>
 <a id="clase-26-19"></a>
-- **26-19 · Medidas prejudiciales y cautelares** — Presenta medidas para asegurar un derecho antes o durante el juicio. Se explican sus requisitos y su control.  
+- **26-19 · [Medidas prejudiciales y cautelares 📄](../clases/26/26-19.md)** — Presenta medidas para asegurar un derecho antes o durante el juicio. Se explican sus requisitos y su control.  
   <sub>[← 26-18](#clase-26-18) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-20 →](#clase-26-20)</sub>
 <a id="clase-26-20"></a>
-- **26-20 · La sentencia: requisitos y clases** — Explica el contenido de la sentencia y las formas en que puede terminar el juicio. Se revisa una sentencia FICTICIA.  
+- **26-20 · [La sentencia: requisitos y clases 📄](../clases/26/26-20.md)** — Explica el contenido de la sentencia y las formas en que puede terminar el juicio. Se revisa una sentencia FICTICIA.  
   <sub>[← 26-19](#clase-26-19) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-21 →](#clase-26-21)</sub>
 <a id="clase-26-21"></a>
-- **26-21 · Cosa juzgada y costas** — Explica cuándo una sentencia ya no puede discutirse y quién paga los gastos.  
+- **26-21 · [Cosa juzgada y costas 📄](../clases/26/26-21.md)** — Explica cuándo una sentencia ya no puede discutirse y quién paga los gastos.  
   <sub>[← 26-20](#clase-26-20) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-22 →](#clase-26-22)</sub>
 <a id="clase-26-22"></a>
 - **26-22 · Implicancias y recusaciones de los jueces** — Presenta las causas por las que un juez no puede conocer un caso y cómo se piden.  
@@ -236,17 +236,17 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 26-08 | [Principios formativos del procedimiento](../clases/26/26-08.md) | contenido | borrador |
 | 26-09 | [Actos procesales, plazos y notificaciones](../clases/26/26-09.md) | contenido | borrador |
 | 26-10 | [Demanda y requisitos](../clases/26/26-10.md) | contenido | borrador |
-| 26-11 | Emplazamiento y contestación de la demanda | contenido | planificada |
-| 26-12 | Excepciones dilatorias y perentorias | contenido | planificada |
-| 26-13 | Incidentes, nulidad procesal y abandono del procedimiento | contenido | planificada |
-| 26-14 | Réplica, dúplica y conciliación | contenido | planificada |
-| 26-15 | Prueba: carga y medios de prueba | contenido | planificada |
-| 26-16 | Prueba instrumental, testimonial y confesional | contenido | planificada |
-| 26-17 | Presunciones, inspección personal e informe de peritos | contenido | planificada |
-| 26-18 | Apreciación de la prueba | contenido | planificada |
-| 26-19 | Medidas prejudiciales y cautelares | contenido | planificada |
-| 26-20 | La sentencia: requisitos y clases | contenido | planificada |
-| 26-21 | Cosa juzgada y costas | contenido | planificada |
+| 26-11 | [Emplazamiento y contestación de la demanda](../clases/26/26-11.md) | contenido | borrador |
+| 26-12 | [Excepciones dilatorias y perentorias](../clases/26/26-12.md) | contenido | borrador |
+| 26-13 | [Incidentes, nulidad procesal y abandono del procedimiento](../clases/26/26-13.md) | contenido | borrador |
+| 26-14 | [Réplica, dúplica y conciliación](../clases/26/26-14.md) | contenido | borrador |
+| 26-15 | [Prueba: carga y medios de prueba](../clases/26/26-15.md) | contenido | borrador |
+| 26-16 | [Prueba instrumental, testimonial y confesional](../clases/26/26-16.md) | contenido | borrador |
+| 26-17 | [Presunciones, inspección personal e informe de peritos](../clases/26/26-17.md) | contenido | borrador |
+| 26-18 | [Apreciación de la prueba](../clases/26/26-18.md) | contenido | borrador |
+| 26-19 | [Medidas prejudiciales y cautelares](../clases/26/26-19.md) | contenido | borrador |
+| 26-20 | [La sentencia: requisitos y clases](../clases/26/26-20.md) | contenido | borrador |
+| 26-21 | [Cosa juzgada y costas](../clases/26/26-21.md) | contenido | borrador |
 | 26-22 | Implicancias y recusaciones de los jueces | contenido | planificada |
 | 26-23 | Acumulación de autos y de acciones | contenido | planificada |
 | 26-24 | Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba | contenido | planificada |
