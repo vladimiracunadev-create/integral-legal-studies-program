@@ -53,34 +53,34 @@ Anota siempre en tu esquema los plazos y las notificaciones como parte esencial:
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-26-01"></a>
-- **26-01 · Jurisdicción: concepto, características y límites** — Explica qué es la facultad de resolver conflictos y sus límites. Sirve para distinguir el rol del juez del de otras autoridades.  
+- **26-01 · [Jurisdicción: concepto, características y límites 📄](../clases/26/26-01.md)** — Explica qué es la facultad de resolver conflictos y sus límites. Sirve para distinguir el rol del juez del de otras autoridades.  
   <sub>[← 25-19](modulo-25.md#clase-25-19) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-02 →](#clase-26-02)</sub>
 <a id="clase-26-02"></a>
-- **26-02 · Acción, pretensión y proceso** — Distingue el derecho a pedir justicia, lo que se pide y el procedimiento. Se ilustra con una demanda FICTICIA.  
+- **26-02 · [Acción, pretensión y proceso 📄](../clases/26/26-02.md)** — Distingue el derecho a pedir justicia, lo que se pide y el procedimiento. Se ilustra con una demanda FICTICIA.  
   <sub>[← 26-01](#clase-26-01) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-03 →](#clase-26-03)</sub>
 <a id="clase-26-03"></a>
-- **26-03 · Organización de los tribunales civiles** — Presenta los tribunales que conocen asuntos civiles y cómo se relacionan entre sí; su estructura se verifica en la fuente oficial al desarrollar la clase.  
+- **26-03 · [Organización de los tribunales civiles 📄](../clases/26/26-03.md)** — Presenta los tribunales que conocen asuntos civiles y cómo se relacionan entre sí; su estructura se verifica en la fuente oficial al desarrollar la clase.  
   <sub>[← 26-02](#clase-26-02) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-04 →](#clase-26-04)</sub>
 <a id="clase-26-04"></a>
-- **26-04 · Competencia absoluta y relativa** — Explica cómo se determina qué tribunal debe conocer un caso, por materia y cuantía (absoluta) y por territorio (relativa); los criterios se verifican en la fuente oficial al desarrollar la clase.  
+- **26-04 · [Competencia absoluta y relativa 📄](../clases/26/26-04.md)** — Explica cómo se determina qué tribunal debe conocer un caso, por materia y cuantía (absoluta) y por territorio (relativa); los criterios se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 26-03](#clase-26-03) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-05 →](#clase-26-05)</sub>
 <a id="clase-26-05"></a>
-- **26-05 · Prórroga de competencia e incompetencia** — Explica cuándo las partes pueden acordar el tribunal y qué ocurre si uno no es competente.  
+- **26-05 · [Prórroga de competencia e incompetencia 📄](../clases/26/26-05.md)** — Explica cuándo las partes pueden acordar el tribunal y qué ocurre si uno no es competente.  
   <sub>[← 26-04](#clase-26-04) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-06 →](#clase-26-06)</sub>
 <a id="clase-26-06"></a>
-- **26-06 · Las partes y el patrocinio** — Presenta quiénes intervienen en el proceso y por qué se exige un abogado patrocinante; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
+- **26-06 · [Las partes y el patrocinio 📄](../clases/26/26-06.md)** — Presenta quiénes intervienen en el proceso y por qué se exige un abogado patrocinante; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 26-05](#clase-26-05) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-07 →](#clase-26-07)</sub>
 <a id="clase-26-07"></a>
-- **26-07 · Capacidad procesal y representación en juicio** — Explica quién puede actuar en juicio por sí y quién necesita representante, y cómo se acredita la representación, con ejemplos FICTICIOS.  
+- **26-07 · [Capacidad procesal y representación en juicio 📄](../clases/26/26-07.md)** — Explica quién puede actuar en juicio por sí y quién necesita representante, y cómo se acredita la representación, con ejemplos FICTICIOS.  
   <sub>[← 26-06](#clase-26-06) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-08 →](#clase-26-08)</sub>
 <a id="clase-26-08"></a>
-- **26-08 · Principios formativos del procedimiento** — Presenta los principios que ordenan el procedimiento y qué consecuencias tienen. Sirve para interpretar las reglas procesales.  
+- **26-08 · [Principios formativos del procedimiento 📄](../clases/26/26-08.md)** — Presenta los principios que ordenan el procedimiento y qué consecuencias tienen. Sirve para interpretar las reglas procesales.  
   <sub>[← 26-07](#clase-26-07) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-09 →](#clase-26-09)</sub>
 <a id="clase-26-09"></a>
-- **26-09 · Actos procesales, plazos y notificaciones** — Explica cómo se cuentan los plazos y cómo se avisa a las partes de las resoluciones.  
+- **26-09 · [Actos procesales, plazos y notificaciones 📄](../clases/26/26-09.md)** — Explica cómo se cuentan los plazos y cómo se avisa a las partes de las resoluciones.  
   <sub>[← 26-08](#clase-26-08) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-10 →](#clase-26-10)</sub>
 <a id="clase-26-10"></a>
-- **26-10 · Demanda y requisitos** — Explica qué debe contener la demanda y cómo se presenta. Se revisa una demanda FICTICIA.  
+- **26-10 · [Demanda y requisitos 📄](../clases/26/26-10.md)** — Explica qué debe contener la demanda y cómo se presenta. Se revisa una demanda FICTICIA.  
   <sub>[← 26-09](#clase-26-09) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-11 →](#clase-26-11)</sub>
 <a id="clase-26-11"></a>
 - **26-11 · Emplazamiento y contestación de la demanda** — Explica cómo se notifica la demanda al demandado y cómo responde. Se muestran los efectos de no contestar.  
@@ -226,16 +226,16 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 26-01 | Jurisdicción: concepto, características y límites | contenido | planificada |
-| 26-02 | Acción, pretensión y proceso | contenido | planificada |
-| 26-03 | Organización de los tribunales civiles | contenido | planificada |
-| 26-04 | Competencia absoluta y relativa | contenido | planificada |
-| 26-05 | Prórroga de competencia e incompetencia | contenido | planificada |
-| 26-06 | Las partes y el patrocinio | contenido | planificada |
-| 26-07 | Capacidad procesal y representación en juicio | contenido | planificada |
-| 26-08 | Principios formativos del procedimiento | contenido | planificada |
-| 26-09 | Actos procesales, plazos y notificaciones | contenido | planificada |
-| 26-10 | Demanda y requisitos | contenido | planificada |
+| 26-01 | [Jurisdicción: concepto, características y límites](../clases/26/26-01.md) | contenido | borrador |
+| 26-02 | [Acción, pretensión y proceso](../clases/26/26-02.md) | contenido | borrador |
+| 26-03 | [Organización de los tribunales civiles](../clases/26/26-03.md) | contenido | borrador |
+| 26-04 | [Competencia absoluta y relativa](../clases/26/26-04.md) | contenido | borrador |
+| 26-05 | [Prórroga de competencia e incompetencia](../clases/26/26-05.md) | contenido | borrador |
+| 26-06 | [Las partes y el patrocinio](../clases/26/26-06.md) | contenido | borrador |
+| 26-07 | [Capacidad procesal y representación en juicio](../clases/26/26-07.md) | contenido | borrador |
+| 26-08 | [Principios formativos del procedimiento](../clases/26/26-08.md) | contenido | borrador |
+| 26-09 | [Actos procesales, plazos y notificaciones](../clases/26/26-09.md) | contenido | borrador |
+| 26-10 | [Demanda y requisitos](../clases/26/26-10.md) | contenido | borrador |
 | 26-11 | Emplazamiento y contestación de la demanda | contenido | planificada |
 | 26-12 | Excepciones dilatorias y perentorias | contenido | planificada |
 | 26-13 | Incidentes, nulidad procesal y abandono del procedimiento | contenido | planificada |

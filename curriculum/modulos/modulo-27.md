@@ -53,34 +53,34 @@ Piensa el módulo como una pregunta práctica: «si alguien no paga lo que debe,
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-27-01"></a>
-- **27-01 · Procedimiento sumario** — Explica cuándo se usa este procedimiento más breve que el ordinario y cómo se tramita; las reglas vigentes se verifican en la fuente oficial al desarrollar la clase.  
+- **27-01 · [Procedimiento sumario 📄](../clases/27/27-01.md)** — Explica cuándo se usa este procedimiento más breve que el ordinario y cómo se tramita; las reglas vigentes se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 26-32](modulo-26.md#clase-26-32) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-02 →](#clase-27-02)</sub>
 <a id="clase-27-02"></a>
-- **27-02 · Procedimiento de menor cuantía y de mínima cuantía** — Presenta los procedimientos para asuntos de menor monto y cómo se diferencian.  
+- **27-02 · [Procedimiento de menor cuantía y de mínima cuantía 📄](../clases/27/27-02.md)** — Presenta los procedimientos para asuntos de menor monto y cómo se diferencian.  
   <sub>[← 27-01](#clase-27-01) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-03 →](#clase-27-03)</sub>
 <a id="clase-27-03"></a>
-- **27-03 · Juzgados de policía local: competencia y procedimiento** — Explica qué asuntos conocen estos juzgados y cómo funciona su procedimiento.  
+- **27-03 · [Juzgados de policía local: competencia y procedimiento 📄](../clases/27/27-03.md)** — Explica qué asuntos conocen estos juzgados y cómo funciona su procedimiento.  
   <sub>[← 27-02](#clase-27-02) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-04 →](#clase-27-04)</sub>
 <a id="clase-27-04"></a>
-- **27-04 · Procedimientos especiales en materia de arrendamiento** — Presenta los procedimientos para reclamar por contratos de arrendamiento. Sirve para saber qué vía usar.  
+- **27-04 · [Procedimientos especiales en materia de arrendamiento 📄](../clases/27/27-04.md)** — Presenta los procedimientos para reclamar por contratos de arrendamiento. Sirve para saber qué vía usar.  
   <sub>[← 27-03](#clase-27-03) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-05 →](#clase-27-05)</sub>
 <a id="clase-27-05"></a>
-- **27-05 · Juicios de partición** — Explica cómo se dividen los bienes comunes por vía judicial. Se ilustra con una partición FICTICIA.  
+- **27-05 · [Juicios de partición 📄](../clases/27/27-05.md)** — Explica cómo se dividen los bienes comunes por vía judicial. Se ilustra con una partición FICTICIA.  
   <sub>[← 27-04](#clase-27-04) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-06 →](#clase-27-06)</sub>
 <a id="clase-27-06"></a>
-- **27-06 · Procedimientos no contenciosos o actos judiciales no contenciosos** — Presenta los trámites en que no hay conflicto entre partes y el juez interviene a petición de una persona.  
+- **27-06 · [Procedimientos no contenciosos o actos judiciales no contenciosos 📄](../clases/27/27-06.md)** — Presenta los trámites en que no hay conflicto entre partes y el juez interviene a petición de una persona.  
   <sub>[← 27-05](#clase-27-05) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-07 →](#clase-27-07)</sub>
 <a id="clase-27-07"></a>
-- **27-07 · Procedimientos especiales: interdictos, jactancia, juicio de cuentas y juicio de hacienda** — Presenta estas figuras especiales y para qué sirve cada una; su vigencia se verifica en la fuente oficial al desarrollar la clase.  
+- **27-07 · [Procedimientos especiales: interdictos, jactancia, juicio de cuentas y juicio de hacienda 📄](../clases/27/27-07.md)** — Presenta estas figuras especiales y para qué sirve cada una; su vigencia se verifica en la fuente oficial al desarrollar la clase.  
   <sub>[← 27-06](#clase-27-06) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-08 →](#clase-27-08)</sub>
 <a id="clase-27-08"></a>
-- **27-08 · Recurso de reposición** — Explica qué resoluciones puede pedirse reconsiderar al mismo juez y en qué plazo.  
+- **27-08 · [Recurso de reposición 📄](../clases/27/27-08.md)** — Explica qué resoluciones puede pedirse reconsiderar al mismo juez y en qué plazo.  
   <sub>[← 27-07](#clase-27-07) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-09 →](#clase-27-09)</sub>
 <a id="clase-27-09"></a>
-- **27-09 · Recurso de apelación** — Explica cómo se pide revisión a un tribunal superior y qué se puede discutir.  
+- **27-09 · [Recurso de apelación 📄](../clases/27/27-09.md)** — Explica cómo se pide revisión a un tribunal superior y qué se puede discutir.  
   <sub>[← 27-08](#clase-27-08) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-10 →](#clase-27-10)</sub>
 <a id="clase-27-10"></a>
-- **27-10 · Recurso de casación en la forma** — Presenta los vicios de forma que permiten anular una sentencia. Sirve para entender los límites de este recurso.  
+- **27-10 · [Recurso de casación en la forma 📄](../clases/27/27-10.md)** — Presenta los vicios de forma que permiten anular una sentencia. Sirve para entender los límites de este recurso.  
   <sub>[← 27-09](#clase-27-09) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-11 →](#clase-27-11)</sub>
 <a id="clase-27-11"></a>
 - **27-11 · Recurso de casación en el fondo** — Presenta cómo se impugna una sentencia por error de derecho. Se explican su finalidad y sus requisitos.  
@@ -216,16 +216,16 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 27-01 | Procedimiento sumario | contenido | planificada |
-| 27-02 | Procedimiento de menor cuantía y de mínima cuantía | contenido | planificada |
-| 27-03 | Juzgados de policía local: competencia y procedimiento | contenido | planificada |
-| 27-04 | Procedimientos especiales en materia de arrendamiento | contenido | planificada |
-| 27-05 | Juicios de partición | contenido | planificada |
-| 27-06 | Procedimientos no contenciosos o actos judiciales no contenciosos | contenido | planificada |
-| 27-07 | Procedimientos especiales: interdictos, jactancia, juicio de cuentas y juicio de hacienda | contenido | planificada |
-| 27-08 | Recurso de reposición | contenido | planificada |
-| 27-09 | Recurso de apelación | contenido | planificada |
-| 27-10 | Recurso de casación en la forma | contenido | planificada |
+| 27-01 | [Procedimiento sumario](../clases/27/27-01.md) | contenido | borrador |
+| 27-02 | [Procedimiento de menor cuantía y de mínima cuantía](../clases/27/27-02.md) | contenido | borrador |
+| 27-03 | [Juzgados de policía local: competencia y procedimiento](../clases/27/27-03.md) | contenido | borrador |
+| 27-04 | [Procedimientos especiales en materia de arrendamiento](../clases/27/27-04.md) | contenido | borrador |
+| 27-05 | [Juicios de partición](../clases/27/27-05.md) | contenido | borrador |
+| 27-06 | [Procedimientos no contenciosos o actos judiciales no contenciosos](../clases/27/27-06.md) | contenido | borrador |
+| 27-07 | [Procedimientos especiales: interdictos, jactancia, juicio de cuentas y juicio de hacienda](../clases/27/27-07.md) | contenido | borrador |
+| 27-08 | [Recurso de reposición](../clases/27/27-08.md) | contenido | borrador |
+| 27-09 | [Recurso de apelación](../clases/27/27-09.md) | contenido | borrador |
+| 27-10 | [Recurso de casación en la forma](../clases/27/27-10.md) | contenido | borrador |
 | 27-11 | Recurso de casación en el fondo | contenido | planificada |
 | 27-12 | Recurso de queja y de revisión | contenido | planificada |
 | 27-13 | Juicio ejecutivo: título ejecutivo y requerimiento | contenido | planificada |
