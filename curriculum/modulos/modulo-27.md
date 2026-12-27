@@ -83,34 +83,34 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 - **27-10 · [Recurso de casación en la forma 📄](../clases/27/27-10.md)** — Presenta los vicios de forma que permiten anular una sentencia. Sirve para entender los límites de este recurso.  
   <sub>[← 27-09](#clase-27-09) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-11 →](#clase-27-11)</sub>
 <a id="clase-27-11"></a>
-- **27-11 · Recurso de casación en el fondo** — Presenta cómo se impugna una sentencia por error de derecho. Se explican su finalidad y sus requisitos.  
+- **27-11 · [Recurso de casación en el fondo 📄](../clases/27/27-11.md)** — Presenta cómo se impugna una sentencia por error de derecho. Se explican su finalidad y sus requisitos.  
   <sub>[← 27-10](#clase-27-10) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-12 →](#clase-27-12)</sub>
 <a id="clase-27-12"></a>
-- **27-12 · Recurso de queja y de revisión** — Explica el recurso de queja, que se dirige contra faltas o abusos graves de los jueces, y nombra el de revisión solo como idea general; el de revisión se estudia con detalle en su propia clase.  
+- **27-12 · [Recurso de queja y de revisión 📄](../clases/27/27-12.md)** — Explica el recurso de queja, que se dirige contra faltas o abusos graves de los jueces, y nombra el de revisión solo como idea general; el de revisión se estudia con detalle en su propia clase.  
   <sub>[← 27-11](#clase-27-11) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-13 →](#clase-27-13)</sub>
 <a id="clase-27-13"></a>
-- **27-13 · Juicio ejecutivo: título ejecutivo y requerimiento** — Explica qué es un título que permite cobrar y cómo se inicia el cobro. Se ve un ejemplo FICTICIO.  
+- **27-13 · [Juicio ejecutivo: título ejecutivo y requerimiento 📄](../clases/27/27-13.md)** — Explica qué es un título que permite cobrar y cómo se inicia el cobro. Se ve un ejemplo FICTICIO.  
   <sub>[← 27-12](#clase-27-12) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-14 →](#clase-27-14)</sub>
 <a id="clase-27-14"></a>
-- **27-14 · Preparación de la vía ejecutiva y medidas prejudiciales ejecutivas** — Presenta trámites previos para preparar un cobro ejecutivo y asegurar bienes.  
+- **27-14 · [Preparación de la vía ejecutiva y medidas prejudiciales ejecutivas 📄](../clases/27/27-14.md)** — Presenta trámites previos para preparar un cobro ejecutivo y asegurar bienes.  
   <sub>[← 27-13](#clase-27-13) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-15 →](#clase-27-15)</sub>
 <a id="clase-27-15"></a>
-- **27-15 · Excepciones del juicio ejecutivo** — Presenta las defensas con que puede oponerse el deudor ejecutado y el plazo para hacerlo; se verifican en la fuente oficial al desarrollar la clase.  
+- **27-15 · [Excepciones del juicio ejecutivo 📄](../clases/27/27-15.md)** — Presenta las defensas con que puede oponerse el deudor ejecutado y el plazo para hacerlo; se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 27-14](#clase-27-14) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-16 →](#clase-27-16)</sub>
 <a id="clase-27-16"></a>
-- **27-16 · Embargo y bienes inembargables** — Explica cómo se afectan bienes del deudor para asegurar el pago y cuáles la ley no permite embargar, con ejemplos FICTICIOS.  
+- **27-16 · [Embargo y bienes inembargables 📄](../clases/27/27-16.md)** — Explica cómo se afectan bienes del deudor para asegurar el pago y cuáles la ley no permite embargar, con ejemplos FICTICIOS.  
   <sub>[← 27-15](#clase-27-15) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-17 →](#clase-27-17)</sub>
 <a id="clase-27-17"></a>
-- **27-17 · Realización de bienes embargados** — Presenta las formas generales de convertir en dinero los bienes embargados y quiénes intervienen, antes de entrar al detalle de la subasta.  
+- **27-17 · [Realización de bienes embargados 📄](../clases/27/27-17.md)** — Presenta las formas generales de convertir en dinero los bienes embargados y quiénes intervienen, antes de entrar al detalle de la subasta.  
   <sub>[← 27-16](#clase-27-16) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-18 →](#clase-27-18)</sub>
 <a id="clase-27-18"></a>
-- **27-18 · Tercerías** — Explica cómo un tercero ajeno a la deuda reclama derechos sobre los bienes embargados y qué tipos de tercería existen; se verifican en la fuente oficial al desarrollar la clase.  
+- **27-18 · [Tercerías 📄](../clases/27/27-18.md)** — Explica cómo un tercero ajeno a la deuda reclama derechos sobre los bienes embargados y qué tipos de tercería existen; se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 27-17](#clase-27-17) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-19 →](#clase-27-19)</sub>
 <a id="clase-27-19"></a>
-- **27-19 · Cumplimiento incidental de la sentencia** — Explica cómo se hace cumplir una sentencia civil dentro del mismo proceso. Sirve para ver el paso del fallo a su cumplimiento.  
+- **27-19 · [Cumplimiento incidental de la sentencia 📄](../clases/27/27-19.md)** — Explica cómo se hace cumplir una sentencia civil dentro del mismo proceso. Sirve para ver el paso del fallo a su cumplimiento.  
   <sub>[← 27-18](#clase-27-18) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-20 →](#clase-27-20)</sub>
 <a id="clase-27-20"></a>
-- **27-20 · Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer** — Presenta las medidas con que se exige cumplir obligaciones que no consisten en pagar dinero y qué puede pedir el acreedor si el deudor no cumple.  
+- **27-20 · [Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer 📄](../clases/27/27-20.md)** — Presenta las medidas con que se exige cumplir obligaciones que no consisten en pagar dinero y qué puede pedir el acreedor si el deudor no cumple.  
   <sub>[← 27-19](#clase-27-19) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-21 →](#clase-27-21)</sub>
 <a id="clase-27-21"></a>
 - **27-21 · Recurso de hecho** — Explica este recurso para el caso en que el tribunal niega otro recurso que la parte considera procedente; las reglas se verifican en la fuente oficial al desarrollar la clase.  
@@ -226,16 +226,16 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 27-08 | [Recurso de reposición](../clases/27/27-08.md) | contenido | borrador |
 | 27-09 | [Recurso de apelación](../clases/27/27-09.md) | contenido | borrador |
 | 27-10 | [Recurso de casación en la forma](../clases/27/27-10.md) | contenido | borrador |
-| 27-11 | Recurso de casación en el fondo | contenido | planificada |
-| 27-12 | Recurso de queja y de revisión | contenido | planificada |
-| 27-13 | Juicio ejecutivo: título ejecutivo y requerimiento | contenido | planificada |
-| 27-14 | Preparación de la vía ejecutiva y medidas prejudiciales ejecutivas | contenido | planificada |
-| 27-15 | Excepciones del juicio ejecutivo | contenido | planificada |
-| 27-16 | Embargo y bienes inembargables | contenido | planificada |
-| 27-17 | Realización de bienes embargados | contenido | planificada |
-| 27-18 | Tercerías | contenido | planificada |
-| 27-19 | Cumplimiento incidental de la sentencia | contenido | planificada |
-| 27-20 | Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer | contenido | planificada |
+| 27-11 | [Recurso de casación en el fondo](../clases/27/27-11.md) | contenido | borrador |
+| 27-12 | [Recurso de queja y de revisión](../clases/27/27-12.md) | contenido | borrador |
+| 27-13 | [Juicio ejecutivo: título ejecutivo y requerimiento](../clases/27/27-13.md) | contenido | borrador |
+| 27-14 | [Preparación de la vía ejecutiva y medidas prejudiciales ejecutivas](../clases/27/27-14.md) | contenido | borrador |
+| 27-15 | [Excepciones del juicio ejecutivo](../clases/27/27-15.md) | contenido | borrador |
+| 27-16 | [Embargo y bienes inembargables](../clases/27/27-16.md) | contenido | borrador |
+| 27-17 | [Realización de bienes embargados](../clases/27/27-17.md) | contenido | borrador |
+| 27-18 | [Tercerías](../clases/27/27-18.md) | contenido | borrador |
+| 27-19 | [Cumplimiento incidental de la sentencia](../clases/27/27-19.md) | contenido | borrador |
+| 27-20 | [Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer](../clases/27/27-20.md) | contenido | borrador |
 | 27-21 | Recurso de hecho | contenido | planificada |
 | 27-22 | Recurso de revisión de sentencias firmes: causales y tramitación | contenido | planificada |
 | 27-23 | Remate judicial: bases, subasta y adjudicación como actuación procesal | contenido | planificada |
