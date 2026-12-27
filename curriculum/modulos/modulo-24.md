@@ -83,31 +83,31 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 - **24-10 · [Procedimiento y medidas cautelares en violencia intrafamiliar 📄](../clases/24/24-10.md)** — Explica cómo se tramitan las denuncias y qué medidas protegen a la víctima.  
   <sub>[← 24-09](#clase-24-09) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [24-11 →](#clase-24-11)</sub>
 <a id="clase-24-11"></a>
-- **24-11 · Delitos de violencia en el ámbito familiar** — Presenta las conductas que pueden constituir delito en el hogar y sus sanciones. Se estudian sin referir casos reales.  
+- **24-11 · [Delitos de violencia en el ámbito familiar 📄](../clases/24/24-11.md)** — Presenta las conductas que pueden constituir delito en el hogar y sus sanciones. Se estudian sin referir casos reales.  
   <sub>[← 24-10](#clase-24-10) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [24-12 →](#clase-24-12)</sub>
 <a id="clase-24-12"></a>
-- **24-12 · Mediación familiar y derivación a redes de apoyo** — Explica en qué casos la mediación familiar no corresponde, por ejemplo cuando hay violencia, y cómo se deriva a servicios de apoyo. Se distingue de la mediación estudiada en el módulo de mecanismos alternativos.  
+- **24-12 · [Mediación familiar y derivación a redes de apoyo 📄](../clases/24/24-12.md)** — Explica en qué casos la mediación familiar no corresponde, por ejemplo cuando hay violencia, y cómo se deriva a servicios de apoyo. Se distingue de la mediación estudiada en el módulo de mecanismos alternativos.  
   <sub>[← 24-11](#clase-24-11) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [24-13 →](#clase-24-13)</sub>
 <a id="clase-24-13"></a>
-- **24-13 · Audiencia de medidas de protección y revisión de medidas cautelares en familia** — Enseña cómo se prepara la audiencia en que se decide proteger a un niño y cómo se revisa después la medida, con un caso FICTICIO.  
+- **24-13 · [Audiencia de medidas de protección y revisión de medidas cautelares en familia 📄](../clases/24/24-13.md)** — Enseña cómo se prepara la audiencia en que se decide proteger a un niño y cómo se revisa después la medida, con un caso FICTICIO.  
   <sub>[← 24-12](#clase-24-12) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [24-14 →](#clase-24-14)</sub>
 <a id="clase-24-14"></a>
-- **24-14 · Audiencias en los procedimientos de adopción** — Explica el rol de cada participante en las audiencias de adopción y qué se examina en ellas, con un caso FICTICIO.  
+- **24-14 · [Audiencias en los procedimientos de adopción 📄](../clases/24/24-14.md)** — Explica el rol de cada participante en las audiencias de adopción y qué se examina en ellas, con un caso FICTICIO.  
   <sub>[← 24-13](#clase-24-13) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [24-15 →](#clase-24-15)</sub>
 <a id="clase-24-15"></a>
-- **24-15 · Audiencias de violencia intrafamiliar: cautelares y juicio** — Enseña qué se decide en la audiencia en que se piden medidas cautelares y en la de juicio por violencia intrafamiliar, con un caso FICTICIO.  
+- **24-15 · [Audiencias de violencia intrafamiliar: cautelares y juicio 📄](../clases/24/24-15.md)** — Enseña qué se decide en la audiencia en que se piden medidas cautelares y en la de juicio por violencia intrafamiliar, con un caso FICTICIO.  
   <sub>[← 24-14](#clase-24-14) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [24-16 →](#clase-24-16)</sub>
 <a id="clase-24-16"></a>
-- **24-16 · Entrevista reservada y escucha de niños, niñas y adolescentes en el proceso** — Explica cómo se escucha a un niño con respeto y reserva y cuáles son los riesgos de hacerlo mal.  
+- **24-16 · [Entrevista reservada y escucha de niños, niñas y adolescentes en el proceso 📄](../clases/24/24-16.md)** — Explica cómo se escucha a un niño con respeto y reserva y cuáles son los riesgos de hacerlo mal.  
   <sub>[← 24-15](#clase-24-15) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [24-17 →](#clase-24-17)</sub>
 <a id="clase-24-17"></a>
-- **24-17 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **24-17 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/24/24-17.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 24-16](#clase-24-16) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [24-18 →](#clase-24-18)</sub>
 <a id="clase-24-18"></a>
-- **24-18 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **24-18 · [Evaluación aplicada 📄](../clases/24/24-18.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 24-17](#clase-24-17) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [24-19 →](#clase-24-19)</sub>
 <a id="clase-24-19"></a>
-- **24-19 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+- **24-19 · [Integración y control de vigencia 📄](../clases/24/24-19.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
   <sub>[← 24-18](#clase-24-18) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [25-01 →](modulo-25.md#clase-25-01)</sub>
 
 ## 💡 Conceptos clave
@@ -194,15 +194,15 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 24-08 | [Responsabilidad penal adolescente](../clases/24/24-08.md) | contenido | borrador |
 | 24-09 | [Violencia intrafamiliar: concepto y sujetos](../clases/24/24-09.md) | contenido | borrador |
 | 24-10 | [Procedimiento y medidas cautelares en violencia intrafamiliar](../clases/24/24-10.md) | contenido | borrador |
-| 24-11 | Delitos de violencia en el ámbito familiar | contenido | planificada |
-| 24-12 | Mediación familiar y derivación a redes de apoyo | contenido | planificada |
-| 24-13 | Audiencia de medidas de protección y revisión de medidas cautelares en familia | contenido | planificada |
-| 24-14 | Audiencias en los procedimientos de adopción | contenido | planificada |
-| 24-15 | Audiencias de violencia intrafamiliar: cautelares y juicio | contenido | planificada |
-| 24-16 | Entrevista reservada y escucha de niños, niñas y adolescentes en el proceso | contenido | planificada |
-| 24-17 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 24-18 | Evaluación aplicada | cierre | planificada |
-| 24-19 | Integración y control de vigencia | cierre | planificada |
+| 24-11 | [Delitos de violencia en el ámbito familiar](../clases/24/24-11.md) | contenido | borrador |
+| 24-12 | [Mediación familiar y derivación a redes de apoyo](../clases/24/24-12.md) | contenido | borrador |
+| 24-13 | [Audiencia de medidas de protección y revisión de medidas cautelares en familia](../clases/24/24-13.md) | contenido | borrador |
+| 24-14 | [Audiencias en los procedimientos de adopción](../clases/24/24-14.md) | contenido | borrador |
+| 24-15 | [Audiencias de violencia intrafamiliar: cautelares y juicio](../clases/24/24-15.md) | contenido | borrador |
+| 24-16 | [Entrevista reservada y escucha de niños, niñas y adolescentes en el proceso](../clases/24/24-16.md) | contenido | borrador |
+| 24-17 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/24/24-17.md) | cierre | borrador |
+| 24-18 | [Evaluación aplicada](../clases/24/24-18.md) | cierre | borrador |
+| 24-19 | [Integración y control de vigencia](../clases/24/24-19.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 

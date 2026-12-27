@@ -1,0 +1,5 @@
+{"figuras":[
+{"tipo":"mapa","titulo":"Las seis estaciones","alt":"Mapa con la familia evaluada al centro y seis estaciones con puntaje","centro":"Familia Riquelme-Soto","detalle":"Caso FICTICIO","ramas":[{"t":"Triage","d":"10 puntos"},{"t":"Violencia","d":"20 puntos"},{"t":"Niños","d":"20 puntos"},{"t":"Contacto","d":"15 puntos"},{"t":"Adolescente","d":"15 puntos"},{"t":"Fronteras","d":"20 puntos"}]},
+{"tipo":"flujo","titulo":"Orden de resolución sugerido","alt":"Flujo desde la lectura de hechos hasta la autorrevisión","pasos":[{"t":"Marcar hechos","d":"Cierto, alegado y ausente"},{"t":"Triage","d":"Riesgo y sede"},{"t":"Violencia y niños","d":"Lo urgente y más puntuado"},{"t":"Contacto y fronteras","d":"Decisiones derivadas"},{"t":"Autorrevisión","d":"Traza y pendientes"}]},
+{"tipo":"jerarquia","titulo":"Niveles de desempeño","alt":"Cuatro niveles de la rúbrica de mayor a menor","niveles":[{"t":"Sobresaliente: 85 a 100","d":"Prioriza y funda"},{"t":"Logrado: 70 a 84","d":"Fundamentos incompletos"},{"t":"Suficiente: 60 a 69","d":"Lo esencial"},{"t":"Insuficiente: menos de 60","d":"Riesgos sin atender"}]}
+]}
