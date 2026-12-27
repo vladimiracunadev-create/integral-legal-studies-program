@@ -127,7 +127,7 @@ flowchart LR
 | 20 | [Contratos civiles](curriculum/modulos/modulo-20.md) | C | 30 | 30/30 ✅ |
 | 21 | [Responsabilidad civil contractual y extracontractual](curriculum/modulos/modulo-21.md) | C | 15 | 15/15 ✅ |
 | 22 | [Derechos reales, posesión y propiedad](curriculum/modulos/modulo-22.md) | C | 20 | 20/20 ✅ |
-| 23 | [Derecho de familia](curriculum/modulos/modulo-23.md) | C | 31 | 10/31 |
+| 23 | [Derecho de familia](curriculum/modulos/modulo-23.md) | C | 31 | 20/31 |
 | 24 | [Infancia, adolescencia y violencia intrafamiliar](curriculum/modulos/modulo-24.md) | C | 19 | 10/19 |
 | 25 | [Sucesiones y patrimonio](curriculum/modulos/modulo-25.md) | C | 19 | 0/19 |
 | 26 | [Procesal civil: teoría general y juicio ordinario](curriculum/modulos/modulo-26.md) | C | 32 | 0/32 |

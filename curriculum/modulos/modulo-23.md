@@ -83,34 +83,34 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 - **23-10 · [Régimen de participación en los gananciales 📄](../clases/23/23-10.md)** — Explica el régimen en que cada cónyuge administra lo suyo y, al terminar, se compensan las ganancias de cada uno; se ilustra con un cálculo FICTICIO.  
   <sub>[← 23-09](#clase-23-09) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-11 →](#clase-23-11)</sub>
 <a id="clase-23-11"></a>
-- **23-11 · Liquidación y partición de los regímenes matrimoniales** — Presenta cómo se reparten bienes cuando termina el régimen. Se ven pasos y errores comunes.  
+- **23-11 · [Liquidación y partición de los regímenes matrimoniales 📄](../clases/23/23-11.md)** — Presenta cómo se reparten bienes cuando termina el régimen. Se ven pasos y errores comunes.  
   <sub>[← 23-10](#clase-23-10) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-12 →](#clase-23-12)</sub>
 <a id="clase-23-12"></a>
-- **23-12 · Bienes familiares** — Explica cómo se protege la vivienda familiar y los bienes que la sirven, y qué limitaciones se imponen frente a ventas o gravámenes que haga uno solo de los cónyuges.  
+- **23-12 · [Bienes familiares 📄](../clases/23/23-12.md)** — Explica cómo se protege la vivienda familiar y los bienes que la sirven, y qué limitaciones se imponen frente a ventas o gravámenes que haga uno solo de los cónyuges.  
   <sub>[← 23-11](#clase-23-11) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-13 →](#clase-23-13)</sub>
 <a id="clase-23-13"></a>
-- **23-13 · Separación judicial** — Explica esta forma de relajar el vínculo sin disolverlo y cuándo procede. Se compara con el divorcio.  
+- **23-13 · [Separación judicial 📄](../clases/23/23-13.md)** — Explica esta forma de relajar el vínculo sin disolverlo y cuándo procede. Se compara con el divorcio.  
   <sub>[← 23-12](#clase-23-12) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-14 →](#clase-23-14)</sub>
 <a id="clase-23-14"></a>
-- **23-14 · Nulidad del matrimonio** — Explica cuándo y por qué un matrimonio se declara nulo. Se distingue de otras formas de término.  
+- **23-14 · [Nulidad del matrimonio 📄](../clases/23/23-14.md)** — Explica cuándo y por qué un matrimonio se declara nulo. Se distingue de otras formas de término.  
   <sub>[← 23-13](#clase-23-13) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-15 →](#clase-23-15)</sub>
 <a id="clase-23-15"></a>
-- **23-15 · Divorcio y sus causales** — Presenta las vías para obtener el divorcio y los requisitos de cada una; los plazos se verifican en la fuente oficial al desarrollar la clase.  
+- **23-15 · [Divorcio y sus causales 📄](../clases/23/23-15.md)** — Presenta las vías para obtener el divorcio y los requisitos de cada una; los plazos se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 23-14](#clase-23-14) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-16 →](#clase-23-16)</sub>
 <a id="clase-23-16"></a>
-- **23-16 · Compensación económica** — Explica cuándo un cónyuge puede reclamar compensación por haber dejado de ganar por cuidar a la familia.  
+- **23-16 · [Compensación económica 📄](../clases/23/23-16.md)** — Explica cuándo un cónyuge puede reclamar compensación por haber dejado de ganar por cuidar a la familia.  
   <sub>[← 23-15](#clase-23-15) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-17 →](#clase-23-17)</sub>
 <a id="clase-23-17"></a>
-- **23-17 · Acuerdo de unión civil** — Presenta esta forma de convivencia reconocida por la ley para parejas del mismo o distinto sexo y sus efectos; los detalles se verifican en la fuente oficial al desarrollar la clase.  
+- **23-17 · [Acuerdo de unión civil 📄](../clases/23/23-17.md)** — Presenta esta forma de convivencia reconocida por la ley para parejas del mismo o distinto sexo y sus efectos; los detalles se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 23-16](#clase-23-16) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-18 →](#clase-23-18)</sub>
 <a id="clase-23-18"></a>
-- **23-18 · Filiación: determinación y acciones** — Explica cómo se establece el vínculo entre padres e hijos y qué acciones existen. Sirve para entender sus efectos.  
+- **23-18 · [Filiación: determinación y acciones 📄](../clases/23/23-18.md)** — Explica cómo se establece el vínculo entre padres e hijos y qué acciones existen. Sirve para entender sus efectos.  
   <sub>[← 23-17](#clase-23-17) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-19 →](#clase-23-19)</sub>
 <a id="clase-23-19"></a>
-- **23-19 · Reclamación e impugnación de filiación: legitimación y plazos** — Explica quién puede reclamar o impugnar la filiación y dentro de qué plazos.  
+- **23-19 · [Reclamación e impugnación de filiación: legitimación y plazos 📄](../clases/23/23-19.md)** — Explica quién puede reclamar o impugnar la filiación y dentro de qué plazos.  
   <sub>[← 23-18](#clase-23-18) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-20 →](#clase-23-20)</sub>
 <a id="clase-23-20"></a>
-- **23-20 · Patria potestad y autoridad parental** — Explica el conjunto de derechos y deberes de los padres sobre los hijos. Se ven los cambios hacia una visión centrada en el niño.  
+- **23-20 · [Patria potestad y autoridad parental 📄](../clases/23/23-20.md)** — Explica el conjunto de derechos y deberes de los padres sobre los hijos. Se ven los cambios hacia una visión centrada en el niño.  
   <sub>[← 23-19](#clase-23-19) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-21 →](#clase-23-21)</sub>
 <a id="clase-23-21"></a>
 - **23-21 · Guardas: tutelas, curadurías e interdicción por demencia** — Presenta las figuras de protección para quienes no pueden gobernarse a sí mismos. Se estudian sus requisitos y controles.  
@@ -231,16 +231,16 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 23-08 | [Régimen de separación de bienes](../clases/23/23-08.md) | contenido | borrador |
 | 23-09 | [Capitulaciones y pactos matrimoniales](../clases/23/23-09.md) | contenido | borrador |
 | 23-10 | [Régimen de participación en los gananciales](../clases/23/23-10.md) | contenido | borrador |
-| 23-11 | Liquidación y partición de los regímenes matrimoniales | contenido | planificada |
-| 23-12 | Bienes familiares | contenido | planificada |
-| 23-13 | Separación judicial | contenido | planificada |
-| 23-14 | Nulidad del matrimonio | contenido | planificada |
-| 23-15 | Divorcio y sus causales | contenido | planificada |
-| 23-16 | Compensación económica | contenido | planificada |
-| 23-17 | Acuerdo de unión civil | contenido | planificada |
-| 23-18 | Filiación: determinación y acciones | contenido | planificada |
-| 23-19 | Reclamación e impugnación de filiación: legitimación y plazos | contenido | planificada |
-| 23-20 | Patria potestad y autoridad parental | contenido | planificada |
+| 23-11 | [Liquidación y partición de los regímenes matrimoniales](../clases/23/23-11.md) | contenido | borrador |
+| 23-12 | [Bienes familiares](../clases/23/23-12.md) | contenido | borrador |
+| 23-13 | [Separación judicial](../clases/23/23-13.md) | contenido | borrador |
+| 23-14 | [Nulidad del matrimonio](../clases/23/23-14.md) | contenido | borrador |
+| 23-15 | [Divorcio y sus causales](../clases/23/23-15.md) | contenido | borrador |
+| 23-16 | [Compensación económica](../clases/23/23-16.md) | contenido | borrador |
+| 23-17 | [Acuerdo de unión civil](../clases/23/23-17.md) | contenido | borrador |
+| 23-18 | [Filiación: determinación y acciones](../clases/23/23-18.md) | contenido | borrador |
+| 23-19 | [Reclamación e impugnación de filiación: legitimación y plazos](../clases/23/23-19.md) | contenido | borrador |
+| 23-20 | [Patria potestad y autoridad parental](../clases/23/23-20.md) | contenido | borrador |
 | 23-21 | Guardas: tutelas, curadurías e interdicción por demencia | contenido | planificada |
 | 23-22 | Alimentos y cuidado personal | contenido | planificada |
 | 23-23 | Cumplimiento de la pensión de alimentos: apremios y retención | contenido | planificada |
