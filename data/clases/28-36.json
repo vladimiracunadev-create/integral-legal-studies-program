@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"flujo","titulo":"Recorrido integrado","alt":"Cinco pasos: separar, filtrar, elegir, formalizar y revisar","pasos":[{"t":"Separar","d":"Piezas, plazos y cláusulas"},{"t":"Filtrar","d":"Vías previas y límites"},{"t":"Elegir","d":"Mecanismo y secuencia"},{"t":"Formalizar","d":"Fuerza y cumplimiento"},{"t":"Revisar","d":"Vigencia y pendientes"}]},
+{"tipo":"comparacion","titulo":"Tres fechas distintas","alt":"Columnas que comparan publicación, vigencia y versión","columnas":[{"t":"Publicación","items":["Se da a conocer","No siempre rige ya"]},{"t":"Vigencia","items":["Desde cuándo obliga","Puede ser escalonada"]},{"t":"Versión","items":["Texto de un período","Puede tener término"]}]},
+{"tipo":"mapa","titulo":"Disparadores de revisión","alt":"Mapa con disparadores por fecha, evento y uso","centro":"Revisar","detalle":"Con responsable","ramas":[{"t":"Fecha","d":"Término de una versión"},{"t":"Evento","d":"Ley o reglamento nuevo"},{"t":"Uso","d":"Antes de firmar"},{"t":"Hallazgo","d":"Error o duda detectada"}]},
+{"tipo":"linea","titulo":"Ciclo de control","alt":"Línea con las etapas de control de vigencia","hitos":[{"t":"Listar","d":"Normas y artículos"},{"t":"Abrir","d":"Fuente oficial"},{"t":"Comparar","d":"Versión registrada"},{"t":"Corregir","d":"Todas las apariciones"},{"t":"Agendar","d":"Próxima revisión"}]}
+]}

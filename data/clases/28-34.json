@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"flujo","titulo":"Matriz de ataque","alt":"Cinco columnas de revisión: afirmación, ámbito, norma, texto y veredicto","pasos":[{"t":"Afirmación","d":"Una sola idea"},{"t":"Ámbito","d":"Familia, salud, consumo u otro"},{"t":"Norma","d":"Cuál la sostendría"},{"t":"Texto","d":"Artículo completo"},{"t":"Veredicto","d":"Cierta, limitada, falsa o pendiente"}]},
+{"tipo":"comparacion","titulo":"Familias de trampas","alt":"Columnas con trampas de vocabulario, exclusión y plazos","columnas":[{"t":"Vocabulario","items":["Avenimiento sin juez","Experto llamado árbitro"]},{"t":"Exclusión","items":["Alimentos a árbitro","Violencia mediada"]},{"t":"Plazos","items":["Número de otra ley","Cómputo no dicho"]}]},
+{"tipo":"linea","titulo":"Ciclo de revisión","alt":"Línea con las etapas de revisión de una respuesta","hitos":[{"t":"Separar","d":"Afirmaciones"},{"t":"Atacar","d":"Absolutos y exclusiones"},{"t":"Comprobar","d":"Fuente oficial"},{"t":"Corregir","d":"Frase por frase"},{"t":"Registrar","d":"Fecha y pendientes"}]},
+{"tipo":"jerarquia","titulo":"Estado de una afirmación","alt":"Niveles de confianza desde verificada hasta eliminada","niveles":[{"t":"Verificada","d":"Texto leído la sostiene"},{"t":"Limitada","d":"Cierta solo en su ámbito"},{"t":"Pendiente","d":"Falta fuente"},{"t":"Eliminada","d":"Falsa o inventada"}]}
+]}

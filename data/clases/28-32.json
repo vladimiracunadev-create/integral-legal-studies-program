@@ -1,0 +1,5 @@
+{"figuras":[
+{"tipo":"comparacion","titulo":"Dos secuencias","alt":"Columnas comparan Med-Arb y Arb-Med","columnas":[{"t":"Med-Arb","items":["Se media primero","Se arbitra el saldo","Riesgo: confidencias"]},{"t":"Arb-Med","items":["Fallo sellado","Se media después","Costo del arbitraje completo"]}]},
+{"tipo":"mapa","titulo":"Puntos que sostienen un híbrido","alt":"Mapa con seis controles de una combinación de mediación y arbitraje","centro":"Híbrido","detalle":"Por escrito","ramas":[{"t":"Personas","d":"Misma o distinta"},{"t":"Caucus","d":"Sin él o con revelación"},{"t":"Plazo","d":"Cuándo fracasa"},{"t":"Veto","d":"Salida tras mediar"},{"t":"Nombramiento","d":"Menciones legales"},{"t":"Objeción","d":"A tiempo"}]},
+{"tipo":"flujo","titulo":"Med-Arb con veto","alt":"Cinco pasos desde el consentimiento hasta el laudo con posibilidad de cambiar de persona","pasos":[{"t":"Consentir","d":"Riesgos explicados"},{"t":"Mediar","d":"Con plazo"},{"t":"Cerrar parte","d":"Transacción escrita"},{"t":"Confirmar","d":"Veto o continuidad"},{"t":"Arbitrar","d":"Traslado a ambas"}]}
+]}

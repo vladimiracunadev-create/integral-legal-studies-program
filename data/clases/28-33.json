@@ -1,0 +1,5 @@
+{"figuras":[
+{"tipo":"comparacion","titulo":"Tres materias distintas","alt":"Columnas comparan cuidado personal, relación directa y regular y alimentos","columnas":[{"t":"Cuidado personal","items":["Uno o compartido","Forma exigida","Estabilidad"]},{"t":"Relación directa","items":["Periódica y estable","Calendario","Abuelos incluidos"]},{"t":"Alimentos","items":["Mesadas anticipadas","Irrenunciables","No se compensan"]}]},
+{"tipo":"linea","titulo":"Preparación de la sesión","alt":"Línea con las etapas de preparación del abogado y del cliente","hitos":[{"t":"Seguridad","d":"Exclusiones y riesgos"},{"t":"Documentos","d":"Gastos e ingresos"},{"t":"Intereses","d":"Límites y alternativa"},{"t":"Agenda","d":"Lo urgente primero"}]},
+{"tipo":"flujo","titulo":"Del acta al cumplimiento","alt":"Cinco pasos desde el borrador hasta la modificación","pasos":[{"t":"Borrador","d":"Leer con calma"},{"t":"Firma","d":"Partes y mediador"},{"t":"Aprobación","d":"Tribunal de familia"},{"t":"Cumplir","d":"Comprobantes y fechas"},{"t":"Ajustar","d":"Por la vía adecuada"}]}
+]}

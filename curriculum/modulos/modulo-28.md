@@ -125,40 +125,40 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 - **28-24 · [Reunión privada en la mediación (caucus) y participación de abogados 📄](../clases/28/28-24.md)** — Explica para qué se usan las reuniones privadas con cada parte (caucus) y qué papel pueden tener los abogados en una mediación, con sus ventajas y riesgos.  
   <sub>[← 28-23](#clase-28-23) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-25 →](#clase-28-25)</sub>
 <a id="clase-28-25"></a>
-- **28-25 · Negociación de indemnizaciones y reclamaciones por daños** — Enseña cómo se prepara y se conduce una negociación para reparar un daño: cómo calcular el perjuicio, qué prueba lo respalda y cuándo conviene transar, con casos FICTICIOS.  
+- **28-25 · [Negociación de indemnizaciones y reclamaciones por daños 📄](../clases/28/28-25.md)** — Enseña cómo se prepara y se conduce una negociación para reparar un daño: cómo calcular el perjuicio, qué prueba lo respalda y cuándo conviene transar, con casos FICTICIOS.  
   <sub>[← 28-24](#clase-28-24) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-26 →](#clase-28-26)</sub>
 <a id="clase-28-26"></a>
-- **28-26 · Justicia restaurativa y conferencia restaurativa** — Presenta el enfoque que busca reparar el daño y la relación entre las personas y cómo se organiza una conferencia restaurativa; los programas vigentes se verifican en la fuente oficial al desarrollar la clase.  
+- **28-26 · [Justicia restaurativa y conferencia restaurativa 📄](../clases/28/28-26.md)** — Presenta el enfoque que busca reparar el daño y la relación entre las personas y cómo se organiza una conferencia restaurativa; los programas vigentes se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 28-25](#clase-28-25) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-27 →](#clase-28-27)</sub>
 <a id="clase-28-27"></a>
-- **28-27 · Negociación asistida y facilitación de conversaciones difíciles** — Enseña técnicas para facilitar la comunicación cuando las partes no logran hablar por sí solas, como escuchar, reformular y reducir la tensión, con simulaciones FICTICIAS.  
+- **28-27 · [Negociación asistida y facilitación de conversaciones difíciles 📄](../clases/28/28-27.md)** — Enseña técnicas para facilitar la comunicación cuando las partes no logran hablar por sí solas, como escuchar, reformular y reducir la tensión, con simulaciones FICTICIAS.  
   <sub>[← 28-26](#clase-28-26) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-28 →](#clase-28-28)</sub>
 <a id="clase-28-28"></a>
-- **28-28 · Negociación multipartita y construcción de coaliciones** — Explica cómo cambia la negociación cuando intervienen más de dos partes y cómo se forman alianzas, y qué riesgos y límites éticos tiene hacerlo.  
+- **28-28 · [Negociación multipartita y construcción de coaliciones 📄](../clases/28/28-28.md)** — Explica cómo cambia la negociación cuando intervienen más de dos partes y cómo se forman alianzas, y qué riesgos y límites éticos tiene hacerlo.  
   <sub>[← 28-27](#clase-28-27) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-29 →](#clase-28-29)</sub>
 <a id="clase-28-29"></a>
-- **28-29 · Negociación posterior al juicio: cumplimiento, pagos y acuerdos de ejecución** — Enseña cómo se acuerdan pagos y formas de cumplir lo debido después de una sentencia, y cómo dejar ese acuerdo por escrito y verificable.  
+- **28-29 · [Negociación posterior al juicio: cumplimiento, pagos y acuerdos de ejecución 📄](../clases/28/28-29.md)** — Enseña cómo se acuerdan pagos y formas de cumplir lo debido después de una sentencia, y cómo dejar ese acuerdo por escrito y verificable.  
   <sub>[← 28-28](#clase-28-28) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-30 →](#clase-28-30)</sub>
 <a id="clase-28-30"></a>
-- **28-30 · Métodos alternativos de resolución de conflictos: panorama y selección del mecanismo** — Presenta los distintos mecanismos y criterios para elegir cuál usar. Sirve como guía final del módulo.  
+- **28-30 · [Métodos alternativos de resolución de conflictos: panorama y selección del mecanismo 📄](../clases/28/28-30.md)** — Presenta los distintos mecanismos y criterios para elegir cuál usar. Sirve como guía final del módulo.  
   <sub>[← 28-29](#clase-28-29) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-31 →](#clase-28-31)</sub>
 <a id="clase-28-31"></a>
-- **28-31 · Resolución de conflictos en línea (ODR): plataformas, garantías y límites** — Explica cómo se resuelven conflictos por plataformas digitales y qué garantías deben tener. Se discuten sus límites.  
+- **28-31 · [Resolución de conflictos en línea (ODR): plataformas, garantías y límites 📄](../clases/28/28-31.md)** — Explica cómo se resuelven conflictos por plataformas digitales y qué garantías deben tener. Se discuten sus límites.  
   <sub>[← 28-30](#clase-28-30) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-32 →](#clase-28-32)</sub>
 <a id="clase-28-32"></a>
-- **28-32 · Mecanismos híbridos: Med-Arb y Arb-Med** — Presenta combinaciones de mediación y arbitraje y cuándo conviene cada una. Se estudian sus riesgos.  
+- **28-32 · [Mecanismos híbridos: Med-Arb y Arb-Med 📄](../clases/28/28-32.md)** — Presenta combinaciones de mediación y arbitraje y cuándo conviene cada una. Se estudian sus riesgos.  
   <sub>[← 28-31](#clase-28-31) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-33 →](#clase-28-33)</sub>
 <a id="clase-28-33"></a>
-- **28-33 · Sesiones de mediación familiar y acuerdo parental: preparación del abogado y del cliente** — Enseña a preparar una sesión de mediación familiar y a revisar un acuerdo parental sobre cuidado, relación directa y regular y alimentos, para que sea claro y cumplible. Es una clase de práctica con casos FICTICIOS, no de asesoría.  
+- **28-33 · [Sesiones de mediación familiar y acuerdo parental: preparación del abogado y del cliente 📄](../clases/28/28-33.md)** — Enseña a preparar una sesión de mediación familiar y a revisar un acuerdo parental sobre cuidado, relación directa y regular y alimentos, para que sea claro y cumplible. Es una clase de práctica con casos FICTICIOS, no de asesoría.  
   <sub>[← 28-32](#clase-28-32) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-34 →](#clase-28-34)</sub>
 <a id="clase-28-34"></a>
-- **28-34 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **28-34 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/28/28-34.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 28-33](#clase-28-33) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-35 →](#clase-28-35)</sub>
 <a id="clase-28-35"></a>
-- **28-35 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **28-35 · [Evaluación aplicada 📄](../clases/28/28-35.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 28-34](#clase-28-34) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-36 →](#clase-28-36)</sub>
 <a id="clase-28-36"></a>
-- **28-36 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+- **28-36 · [Integración y control de vigencia 📄](../clases/28/28-36.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
   <sub>[← 28-35](#clase-28-35) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [29-01 →](modulo-29.md#clase-29-01)</sub>
 
 ## 💡 Conceptos clave
@@ -260,18 +260,18 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 28-22 | [Evaluación neutral temprana y determinación por experto](../clases/28/28-22.md) | contenido | borrador |
 | 28-23 | [Minijuicio extrajudicial (mini-trial) y procesos de información estructurada](../clases/28/28-23.md) | contenido | borrador |
 | 28-24 | [Reunión privada en la mediación (caucus) y participación de abogados](../clases/28/28-24.md) | contenido | borrador |
-| 28-25 | Negociación de indemnizaciones y reclamaciones por daños | contenido | planificada |
-| 28-26 | Justicia restaurativa y conferencia restaurativa | contenido | planificada |
-| 28-27 | Negociación asistida y facilitación de conversaciones difíciles | contenido | planificada |
-| 28-28 | Negociación multipartita y construcción de coaliciones | contenido | planificada |
-| 28-29 | Negociación posterior al juicio: cumplimiento, pagos y acuerdos de ejecución | contenido | planificada |
-| 28-30 | Métodos alternativos de resolución de conflictos: panorama y selección del mecanismo | contenido | planificada |
-| 28-31 | Resolución de conflictos en línea (ODR): plataformas, garantías y límites | contenido | planificada |
-| 28-32 | Mecanismos híbridos: Med-Arb y Arb-Med | contenido | planificada |
-| 28-33 | Sesiones de mediación familiar y acuerdo parental: preparación del abogado y del cliente | contenido | planificada |
-| 28-34 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 28-35 | Evaluación aplicada | cierre | planificada |
-| 28-36 | Integración y control de vigencia | cierre | planificada |
+| 28-25 | [Negociación de indemnizaciones y reclamaciones por daños](../clases/28/28-25.md) | contenido | borrador |
+| 28-26 | [Justicia restaurativa y conferencia restaurativa](../clases/28/28-26.md) | contenido | borrador |
+| 28-27 | [Negociación asistida y facilitación de conversaciones difíciles](../clases/28/28-27.md) | contenido | borrador |
+| 28-28 | [Negociación multipartita y construcción de coaliciones](../clases/28/28-28.md) | contenido | borrador |
+| 28-29 | [Negociación posterior al juicio: cumplimiento, pagos y acuerdos de ejecución](../clases/28/28-29.md) | contenido | borrador |
+| 28-30 | [Métodos alternativos de resolución de conflictos: panorama y selección del mecanismo](../clases/28/28-30.md) | contenido | borrador |
+| 28-31 | [Resolución de conflictos en línea (ODR): plataformas, garantías y límites](../clases/28/28-31.md) | contenido | borrador |
+| 28-32 | [Mecanismos híbridos: Med-Arb y Arb-Med](../clases/28/28-32.md) | contenido | borrador |
+| 28-33 | [Sesiones de mediación familiar y acuerdo parental: preparación del abogado y del cliente](../clases/28/28-33.md) | contenido | borrador |
+| 28-34 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/28/28-34.md) | cierre | borrador |
+| 28-35 | [Evaluación aplicada](../clases/28/28-35.md) | cierre | borrador |
+| 28-36 | [Integración y control de vigencia](../clases/28/28-36.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
