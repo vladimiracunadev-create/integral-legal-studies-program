@@ -53,31 +53,31 @@ Mantén una disciplina de verificación: los aranceles, requisitos y procedimien
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-29-01"></a>
-- **29-01 · Fe pública y su fundamento** — Explica por qué el Derecho da especial valor a ciertos documentos y por qué sirven.  
+- **29-01 · [Fe pública y su fundamento 📄](../clases/29/29-01.md)** — Explica por qué el Derecho da especial valor a ciertos documentos y por qué sirven.  
   <sub>[← 28-36](modulo-28.md#clase-28-36) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-02 →](#clase-29-02)</sub>
 <a id="clase-29-02"></a>
-- **29-02 · El Código Orgánico de Tribunales y los auxiliares de la administración de justicia** — Presenta qué cuerpo legal organiza a los tribunales y a sus auxiliares y qué hace cada uno de ellos; los textos se verifican en la fuente oficial al desarrollar la clase.  
+- **29-02 · [El Código Orgánico de Tribunales y los auxiliares de la administración de justicia 📄](../clases/29/29-02.md)** — Presenta qué cuerpo legal organiza a los tribunales y a sus auxiliares y qué hace cada uno de ellos; los textos se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 29-01](#clase-29-01) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-03 →](#clase-29-03)</sub>
 <a id="clase-29-03"></a>
-- **29-03 · Notarios: nombramiento y funciones** — Explica cómo se llega a ser notario y qué actos pueden autorizar; las reglas se verifican en la fuente oficial al desarrollar la clase.  
+- **29-03 · [Notarios: nombramiento y funciones 📄](../clases/29/29-03.md)** — Explica cómo se llega a ser notario y qué actos pueden autorizar; las reglas se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 29-02](#clase-29-02) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-04 →](#clase-29-04)</sub>
 <a id="clase-29-04"></a>
-- **29-04 · Escrituras públicas e instrumentos privados autorizados** — Distingue la escritura pública del instrumento privado autorizado por un notario y qué valor probatorio tiene cada uno.  
+- **29-04 · [Escrituras públicas e instrumentos privados autorizados 📄](../clases/29/29-04.md)** — Distingue la escritura pública del instrumento privado autorizado por un notario y qué valor probatorio tiene cada uno.  
   <sub>[← 29-03](#clase-29-03) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-05 →](#clase-29-05)</sub>
 <a id="clase-29-05"></a>
-- **29-05 · Protocolización y firma electrónica** — Explica qué es la protocolización de un documento y qué efecto tiene, y menciona la firma electrónica solo como idea general; sus niveles y prestadores se estudian en la clase de firma electrónica avanzada.  
+- **29-05 · [Protocolización y firma electrónica 📄](../clases/29/29-05.md)** — Explica qué es la protocolización de un documento y qué efecto tiene, y menciona la firma electrónica solo como idea general; sus niveles y prestadores se estudian en la clase de firma electrónica avanzada.  
   <sub>[← 29-04](#clase-29-04) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-06 →](#clase-29-06)</sub>
 <a id="clase-29-06"></a>
-- **29-06 · Conservadores de Bienes Raíces** — Presenta el papel del registro de propiedad y cómo se hacen las inscripciones.  
+- **29-06 · [Conservadores de Bienes Raíces 📄](../clases/29/29-06.md)** — Presenta el papel del registro de propiedad y cómo se hacen las inscripciones.  
   <sub>[← 29-05](#clase-29-05) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-07 →](#clase-29-07)</sub>
 <a id="clase-29-07"></a>
-- **29-07 · Registro de propiedad, hipotecas y prohibiciones** — Explica los registros que se llevan en el conservador y qué efectos tienen. Sirve para saber qué se puede comprobar con ellos.  
+- **29-07 · [Registro de propiedad, hipotecas y prohibiciones 📄](../clases/29/29-07.md)** — Explica los registros que se llevan en el conservador y qué efectos tienen. Sirve para saber qué se puede comprobar con ellos.  
   <sub>[← 29-06](#clase-29-06) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-08 →](#clase-29-08)</sub>
 <a id="clase-29-08"></a>
-- **29-08 · Registro de comercio y otros registros públicos** — Presenta registros que dan publicidad a actos de empresas y otras materias.  
+- **29-08 · [Registro de comercio y otros registros públicos 📄](../clases/29/29-08.md)** — Presenta registros que dan publicidad a actos de empresas y otras materias.  
   <sub>[← 29-07](#clase-29-07) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-09 →](#clase-29-09)</sub>
 <a id="clase-29-09"></a>
-- **29-09 · Registro Civil: inscripciones de nacimiento, matrimonio y defunción** — Explica cómo se inscriben los hechos vitales y cómo se obtienen certificados.  
+- **29-09 · [Registro Civil: inscripciones de nacimiento, matrimonio y defunción 📄](../clases/29/29-09.md)** — Explica cómo se inscriben los hechos vitales y cómo se obtienen certificados.  
   <sub>[← 29-08](#clase-29-08) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-10 →](#clase-29-10)</sub>
 <a id="clase-29-10"></a>
 - **29-10 · Archivero judicial y funcionarios auxiliares** — Presenta el rol del archivero y de otros funcionarios que asisten a los tribunales.  
@@ -182,15 +182,15 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 29-01 | Fe pública y su fundamento | contenido | planificada |
-| 29-02 | El Código Orgánico de Tribunales y los auxiliares de la administración de justicia | contenido | planificada |
-| 29-03 | Notarios: nombramiento y funciones | contenido | planificada |
-| 29-04 | Escrituras públicas e instrumentos privados autorizados | contenido | planificada |
-| 29-05 | Protocolización y firma electrónica | contenido | planificada |
-| 29-06 | Conservadores de Bienes Raíces | contenido | planificada |
-| 29-07 | Registro de propiedad, hipotecas y prohibiciones | contenido | planificada |
-| 29-08 | Registro de comercio y otros registros públicos | contenido | planificada |
-| 29-09 | Registro Civil: inscripciones de nacimiento, matrimonio y defunción | contenido | planificada |
+| 29-01 | [Fe pública y su fundamento](../clases/29/29-01.md) | contenido | borrador |
+| 29-02 | [El Código Orgánico de Tribunales y los auxiliares de la administración de justicia](../clases/29/29-02.md) | contenido | borrador |
+| 29-03 | [Notarios: nombramiento y funciones](../clases/29/29-03.md) | contenido | borrador |
+| 29-04 | [Escrituras públicas e instrumentos privados autorizados](../clases/29/29-04.md) | contenido | borrador |
+| 29-05 | [Protocolización y firma electrónica](../clases/29/29-05.md) | contenido | borrador |
+| 29-06 | [Conservadores de Bienes Raíces](../clases/29/29-06.md) | contenido | borrador |
+| 29-07 | [Registro de propiedad, hipotecas y prohibiciones](../clases/29/29-07.md) | contenido | borrador |
+| 29-08 | [Registro de comercio y otros registros públicos](../clases/29/29-08.md) | contenido | borrador |
+| 29-09 | [Registro Civil: inscripciones de nacimiento, matrimonio y defunción](../clases/29/29-09.md) | contenido | borrador |
 | 29-10 | Archivero judicial y funcionarios auxiliares | contenido | planificada |
 | 29-11 | Responsabilidad y fiscalización de la función notarial | contenido | planificada |
 | 29-12 | Firma electrónica avanzada, certificación y documento electrónico | contenido | planificada |
