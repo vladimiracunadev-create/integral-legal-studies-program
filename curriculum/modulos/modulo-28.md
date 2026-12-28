@@ -89,40 +89,40 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 - **28-12 · [Recursos y cumplimiento del laudo 📄](../clases/28/28-12.md)** — Explica cómo puede revisarse un laudo y cómo se hace cumplir lo resuelto por el árbitro; las reglas se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 28-11](#clase-28-11) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-13 →](#clase-28-13)</sub>
 <a id="clase-28-13"></a>
-- **28-13 · Arbitraje comercial internacional** — Presenta cómo funciona el arbitraje entre partes de distintos países y qué tratados se aplican.  
+- **28-13 · [Arbitraje comercial internacional 📄](../clases/28/28-13.md)** — Presenta cómo funciona el arbitraje entre partes de distintos países y qué tratados se aplican.  
   <sub>[← 28-12](#clase-28-12) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-14 →](#clase-28-14)</sub>
 <a id="clase-28-14"></a>
-- **28-14 · Negociación directa y extrajudicial: preparación, fases y cierre** — Enseña cómo prepararse para negociar frente a frente (objetivos, límites, alternativas), las fases de la conversación y cómo cerrar un acuerdo por escrito, con un ejemplo FICTICIO.  
+- **28-14 · [Negociación directa y extrajudicial: preparación, fases y cierre 📄](../clases/28/28-14.md)** — Enseña cómo prepararse para negociar frente a frente (objetivos, límites, alternativas), las fases de la conversación y cómo cerrar un acuerdo por escrito, con un ejemplo FICTICIO.  
   <sub>[← 28-13](#clase-28-13) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-15 →](#clase-28-15)</sub>
 <a id="clase-28-15"></a>
-- **28-15 · Transacción judicial y extrajudicial: homologación y efectos procesales** — Explica cómo un acuerdo extrajudicial se hace valer y cuándo el tribunal lo aprueba.  
+- **28-15 · [Transacción judicial y extrajudicial: homologación y efectos procesales 📄](../clases/28/28-15.md)** — Explica cómo un acuerdo extrajudicial se hace valer y cuándo el tribunal lo aprueba.  
   <sub>[← 28-14](#clase-28-14) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-16 →](#clase-28-16)</sub>
 <a id="clase-28-16"></a>
-- **28-16 · Negociación prejudicial y precontenciosa: requerimientos, cartas y propuestas de arreglo** — Enseña a redactar un requerimiento o una propuesta de arreglo previa al juicio y cómo ese primer escrito puede abrir o cerrar la negociación, con una carta FICTICIA.  
+- **28-16 · [Negociación prejudicial y precontenciosa: requerimientos, cartas y propuestas de arreglo 📄](../clases/28/28-16.md)** — Enseña a redactar un requerimiento o una propuesta de arreglo previa al juicio y cómo ese primer escrito puede abrir o cerrar la negociación, con una carta FICTICIA.  
   <sub>[← 28-15](#clase-28-15) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-17 →](#clase-28-17)</sub>
 <a id="clase-28-17"></a>
-- **28-17 · Mediación prejudicial y mediación privada: modalidades e instituciones** — Presenta las formas de mediación que se hacen antes de un juicio o de modo privado y qué instituciones las ofrecen; los servicios se verifican en la fuente oficial al desarrollar la clase.  
+- **28-17 · [Mediación prejudicial y mediación privada: modalidades e instituciones 📄](../clases/28/28-17.md)** — Presenta las formas de mediación que se hacen antes de un juicio o de modo privado y qué instituciones las ofrecen; los servicios se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 28-16](#clase-28-16) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-18 →](#clase-28-18)</sub>
 <a id="clase-28-18"></a>
-- **28-18 · Conciliación extrajudicial y conciliación en materias especiales** — Explica cómo se concilia fuera de un juicio y en materias con reglas propias; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
+- **28-18 · [Conciliación extrajudicial y conciliación en materias especiales 📄](../clases/28/28-18.md)** — Explica cómo se concilia fuera de un juicio y en materias con reglas propias; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 28-17](#clase-28-17) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-19 →](#clase-28-19)</sub>
 <a id="clase-28-19"></a>
-- **28-19 · Mediación comercial y negociación de disputas empresariales** — Explica cómo se aplican la mediación y la negociación a conflictos entre empresas: relaciones de largo plazo, confidencialidad y costos, con ejemplos FICTICIOS.  
+- **28-19 · [Mediación comercial y negociación de disputas empresariales 📄](../clases/28/28-19.md)** — Explica cómo se aplican la mediación y la negociación a conflictos entre empresas: relaciones de largo plazo, confidencialidad y costos, con ejemplos FICTICIOS.  
   <sub>[← 28-18](#clase-28-18) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-20 →](#clase-28-20)</sub>
 <a id="clase-28-20"></a>
-- **28-20 · Audiencia arbitral: prueba, alegatos y laudo en la práctica** — Enseña cómo se desarrollan las audiencias de arbitraje y cómo se llega al laudo.  
+- **28-20 · [Audiencia arbitral: prueba, alegatos y laudo en la práctica 📄](../clases/28/28-20.md)** — Enseña cómo se desarrollan las audiencias de arbitraje y cómo se llega al laudo.  
   <sub>[← 28-19](#clase-28-19) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-21 →](#clase-28-21)</sub>
 <a id="clase-28-21"></a>
-- **28-21 · Conferencia previa al arbitraje y organización del procedimiento arbitral** — Explica cómo se preparan las partes y se organiza el procedimiento antes de partir. Sirve para evitar problemas de forma.  
+- **28-21 · [Conferencia previa al arbitraje y organización del procedimiento arbitral 📄](../clases/28/28-21.md)** — Explica cómo se preparan las partes y se organiza el procedimiento antes de partir. Sirve para evitar problemas de forma.  
   <sub>[← 28-20](#clase-28-20) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-22 →](#clase-28-22)</sub>
 <a id="clase-28-22"></a>
-- **28-22 · Evaluación neutral temprana y determinación por experto** — Presenta estas formas de apoyar la solución de un conflicto con una opinión neutral. Se explican sus ventajas y límites.  
+- **28-22 · [Evaluación neutral temprana y determinación por experto 📄](../clases/28/28-22.md)** — Presenta estas formas de apoyar la solución de un conflicto con una opinión neutral. Se explican sus ventajas y límites.  
   <sub>[← 28-21](#clase-28-21) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-23 →](#clase-28-23)</sub>
 <a id="clase-28-23"></a>
-- **28-23 · Minijuicio extrajudicial (mini-trial) y procesos de información estructurada** — Presenta este mecanismo para exponer la posición de las partes ante personas con poder de decisión. Se verifica su uso en la fuente especializada.  
+- **28-23 · [Minijuicio extrajudicial (mini-trial) y procesos de información estructurada 📄](../clases/28/28-23.md)** — Presenta este mecanismo para exponer la posición de las partes ante personas con poder de decisión. Se verifica su uso en la fuente especializada.  
   <sub>[← 28-22](#clase-28-22) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-24 →](#clase-28-24)</sub>
 <a id="clase-28-24"></a>
-- **28-24 · Reunión privada en la mediación (caucus) y participación de abogados** — Explica para qué se usan las reuniones privadas con cada parte (caucus) y qué papel pueden tener los abogados en una mediación, con sus ventajas y riesgos.  
+- **28-24 · [Reunión privada en la mediación (caucus) y participación de abogados 📄](../clases/28/28-24.md)** — Explica para qué se usan las reuniones privadas con cada parte (caucus) y qué papel pueden tener los abogados en una mediación, con sus ventajas y riesgos.  
   <sub>[← 28-23](#clase-28-23) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [28-25 →](#clase-28-25)</sub>
 <a id="clase-28-25"></a>
 - **28-25 · Negociación de indemnizaciones y reclamaciones por daños** — Enseña cómo se prepara y se conduce una negociación para reparar un daño: cómo calcular el perjuicio, qué prueba lo respalda y cuándo conviene transar, con casos FICTICIOS.  
@@ -248,18 +248,18 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 28-10 | [Árbitro de derecho, arbitrador y mixto](../clases/28/28-10.md) | contenido | borrador |
 | 28-11 | [Procedimiento arbitral](../clases/28/28-11.md) | contenido | borrador |
 | 28-12 | [Recursos y cumplimiento del laudo](../clases/28/28-12.md) | contenido | borrador |
-| 28-13 | Arbitraje comercial internacional | contenido | planificada |
-| 28-14 | Negociación directa y extrajudicial: preparación, fases y cierre | contenido | planificada |
-| 28-15 | Transacción judicial y extrajudicial: homologación y efectos procesales | contenido | planificada |
-| 28-16 | Negociación prejudicial y precontenciosa: requerimientos, cartas y propuestas de arreglo | contenido | planificada |
-| 28-17 | Mediación prejudicial y mediación privada: modalidades e instituciones | contenido | planificada |
-| 28-18 | Conciliación extrajudicial y conciliación en materias especiales | contenido | planificada |
-| 28-19 | Mediación comercial y negociación de disputas empresariales | contenido | planificada |
-| 28-20 | Audiencia arbitral: prueba, alegatos y laudo en la práctica | contenido | planificada |
-| 28-21 | Conferencia previa al arbitraje y organización del procedimiento arbitral | contenido | planificada |
-| 28-22 | Evaluación neutral temprana y determinación por experto | contenido | planificada |
-| 28-23 | Minijuicio extrajudicial (mini-trial) y procesos de información estructurada | contenido | planificada |
-| 28-24 | Reunión privada en la mediación (caucus) y participación de abogados | contenido | planificada |
+| 28-13 | [Arbitraje comercial internacional](../clases/28/28-13.md) | contenido | borrador |
+| 28-14 | [Negociación directa y extrajudicial: preparación, fases y cierre](../clases/28/28-14.md) | contenido | borrador |
+| 28-15 | [Transacción judicial y extrajudicial: homologación y efectos procesales](../clases/28/28-15.md) | contenido | borrador |
+| 28-16 | [Negociación prejudicial y precontenciosa: requerimientos, cartas y propuestas de arreglo](../clases/28/28-16.md) | contenido | borrador |
+| 28-17 | [Mediación prejudicial y mediación privada: modalidades e instituciones](../clases/28/28-17.md) | contenido | borrador |
+| 28-18 | [Conciliación extrajudicial y conciliación en materias especiales](../clases/28/28-18.md) | contenido | borrador |
+| 28-19 | [Mediación comercial y negociación de disputas empresariales](../clases/28/28-19.md) | contenido | borrador |
+| 28-20 | [Audiencia arbitral: prueba, alegatos y laudo en la práctica](../clases/28/28-20.md) | contenido | borrador |
+| 28-21 | [Conferencia previa al arbitraje y organización del procedimiento arbitral](../clases/28/28-21.md) | contenido | borrador |
+| 28-22 | [Evaluación neutral temprana y determinación por experto](../clases/28/28-22.md) | contenido | borrador |
+| 28-23 | [Minijuicio extrajudicial (mini-trial) y procesos de información estructurada](../clases/28/28-23.md) | contenido | borrador |
+| 28-24 | [Reunión privada en la mediación (caucus) y participación de abogados](../clases/28/28-24.md) | contenido | borrador |
 | 28-25 | Negociación de indemnizaciones y reclamaciones por daños | contenido | planificada |
 | 28-26 | Justicia restaurativa y conferencia restaurativa | contenido | planificada |
 | 28-27 | Negociación asistida y facilitación de conversaciones difíciles | contenido | planificada |
