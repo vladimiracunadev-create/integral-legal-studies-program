@@ -133,7 +133,7 @@ flowchart LR
 | 26 | [Procesal civil: teoría general y juicio ordinario](curriculum/modulos/modulo-26.md) | C | 32 | 32/32 ✅ |
 | 27 | [Procesos especiales, recursos y ejecución](curriculum/modulos/modulo-27.md) | C | 30 | 30/30 ✅ |
 | 28 | [Medios alternativos: negociación, mediación y arbitraje](curriculum/modulos/modulo-28.md) | C | 36 | 24/36 |
-| 29 | [Función notarial, registral y fe pública](curriculum/modulos/modulo-29.md) | C | 18 | 9/18 |
+| 29 | [Función notarial, registral y fe pública](curriculum/modulos/modulo-29.md) | C | 18 | 18/18 ✅ |
 | 30 | [Ley penal y teoría del delito](curriculum/modulos/modulo-30.md) | D | 29 | 0/29 |
 | 31 | [Penas y consecuencias jurídicas del delito](curriculum/modulos/modulo-31.md) | D | 13 | 0/13 |
 | 32 | [Derecho penal especial](curriculum/modulos/modulo-32.md) | D | 40 | 0/40 |

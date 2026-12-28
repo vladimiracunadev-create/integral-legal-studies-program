@@ -80,31 +80,31 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 - **29-09 · [Registro Civil: inscripciones de nacimiento, matrimonio y defunción 📄](../clases/29/29-09.md)** — Explica cómo se inscriben los hechos vitales y cómo se obtienen certificados.  
   <sub>[← 29-08](#clase-29-08) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-10 →](#clase-29-10)</sub>
 <a id="clase-29-10"></a>
-- **29-10 · Archivero judicial y funcionarios auxiliares** — Presenta el rol del archivero y de otros funcionarios que asisten a los tribunales.  
+- **29-10 · [Archivero judicial y funcionarios auxiliares 📄](../clases/29/29-10.md)** — Presenta el rol del archivero y de otros funcionarios que asisten a los tribunales.  
   <sub>[← 29-09](#clase-29-09) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-11 →](#clase-29-11)</sub>
 <a id="clase-29-11"></a>
-- **29-11 · Responsabilidad y fiscalización de la función notarial** — Explica cómo se controla a los notarios y cuándo responden por sus actos; los órganos competentes se verifican en la fuente oficial al desarrollar la clase.  
+- **29-11 · [Responsabilidad y fiscalización de la función notarial 📄](../clases/29/29-11.md)** — Explica cómo se controla a los notarios y cuándo responden por sus actos; los órganos competentes se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 29-10](#clase-29-10) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-12 →](#clase-29-12)</sub>
 <a id="clase-29-12"></a>
-- **29-12 · Firma electrónica avanzada, certificación y documento electrónico** — Detalla los niveles de firma electrónica, la certificación y el valor del documento electrónico como prueba; los prestadores y las reglas vigentes se verifican en la fuente oficial al desarrollar la clase.  
+- **29-12 · [Firma electrónica avanzada, certificación y documento electrónico 📄](../clases/29/29-12.md)** — Detalla los niveles de firma electrónica, la certificación y el valor del documento electrónico como prueba; los prestadores y las reglas vigentes se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 29-11](#clase-29-11) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-13 →](#clase-29-13)</sub>
 <a id="clase-29-13"></a>
-- **29-13 · Autenticidad, fecha cierta y formalidad de un documento jurídico: qué lo hace válido y oponible** — Explica qué hace que un documento pruebe su fecha, su origen y sus efectos frente a terceros.  
+- **29-13 · [Autenticidad, fecha cierta y formalidad de un documento jurídico: qué lo hace válido y oponible 📄](../clases/29/29-13.md)** — Explica qué hace que un documento pruebe su fecha, su origen y sus efectos frente a terceros.  
   <sub>[← 29-12](#clase-29-12) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-14 →](#clase-29-14)</sub>
 <a id="clase-29-14"></a>
-- **29-14 · Poderes y mandatos notariales: otorgamiento, alcance y revocación** — Explica cómo se otorga un poder ante notario, qué alcance puede darse y cómo se revoca, con ejemplos FICTICIOS.  
+- **29-14 · [Poderes y mandatos notariales: otorgamiento, alcance y revocación 📄](../clases/29/29-14.md)** — Explica cómo se otorga un poder ante notario, qué alcance puede darse y cómo se revoca, con ejemplos FICTICIOS.  
   <sub>[← 29-13](#clase-29-13) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-15 →](#clase-29-15)</sub>
 <a id="clase-29-15"></a>
-- **29-15 · Legalización, apostilla y documentos destinados al extranjero** — Explica cómo se prepara un documento chileno para usarse en otro país y qué trámites de legalización o apostilla se requieren; se verifican en la fuente oficial al desarrollar la clase.  
+- **29-15 · [Legalización, apostilla y documentos destinados al extranjero 📄](../clases/29/29-15.md)** — Explica cómo se prepara un documento chileno para usarse en otro país y qué trámites de legalización o apostilla se requieren; se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 29-14](#clase-29-14) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-16 →](#clase-29-16)</sub>
 <a id="clase-29-16"></a>
-- **29-16 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **29-16 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/29/29-16.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 29-15](#clase-29-15) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-17 →](#clase-29-17)</sub>
 <a id="clase-29-17"></a>
-- **29-17 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **29-17 · [Evaluación aplicada 📄](../clases/29/29-17.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 29-16](#clase-29-16) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-18 →](#clase-29-18)</sub>
 <a id="clase-29-18"></a>
-- **29-18 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+- **29-18 · [Integración y control de vigencia 📄](../clases/29/29-18.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
   <sub>[← 29-17](#clase-29-17) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [30-01 →](modulo-30.md#clase-30-01)</sub>
 
 ## 💡 Conceptos clave
@@ -191,15 +191,15 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 29-07 | [Registro de propiedad, hipotecas y prohibiciones](../clases/29/29-07.md) | contenido | borrador |
 | 29-08 | [Registro de comercio y otros registros públicos](../clases/29/29-08.md) | contenido | borrador |
 | 29-09 | [Registro Civil: inscripciones de nacimiento, matrimonio y defunción](../clases/29/29-09.md) | contenido | borrador |
-| 29-10 | Archivero judicial y funcionarios auxiliares | contenido | planificada |
-| 29-11 | Responsabilidad y fiscalización de la función notarial | contenido | planificada |
-| 29-12 | Firma electrónica avanzada, certificación y documento electrónico | contenido | planificada |
-| 29-13 | Autenticidad, fecha cierta y formalidad de un documento jurídico: qué lo hace válido y oponible | contenido | planificada |
-| 29-14 | Poderes y mandatos notariales: otorgamiento, alcance y revocación | contenido | planificada |
-| 29-15 | Legalización, apostilla y documentos destinados al extranjero | contenido | planificada |
-| 29-16 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 29-17 | Evaluación aplicada | cierre | planificada |
-| 29-18 | Integración y control de vigencia | cierre | planificada |
+| 29-10 | [Archivero judicial y funcionarios auxiliares](../clases/29/29-10.md) | contenido | borrador |
+| 29-11 | [Responsabilidad y fiscalización de la función notarial](../clases/29/29-11.md) | contenido | borrador |
+| 29-12 | [Firma electrónica avanzada, certificación y documento electrónico](../clases/29/29-12.md) | contenido | borrador |
+| 29-13 | [Autenticidad, fecha cierta y formalidad de un documento jurídico: qué lo hace válido y oponible](../clases/29/29-13.md) | contenido | borrador |
+| 29-14 | [Poderes y mandatos notariales: otorgamiento, alcance y revocación](../clases/29/29-14.md) | contenido | borrador |
+| 29-15 | [Legalización, apostilla y documentos destinados al extranjero](../clases/29/29-15.md) | contenido | borrador |
+| 29-16 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/29/29-16.md) | cierre | borrador |
+| 29-17 | [Evaluación aplicada](../clases/29/29-17.md) | cierre | borrador |
+| 29-18 | [Integración y control de vigencia](../clases/29/29-18.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 

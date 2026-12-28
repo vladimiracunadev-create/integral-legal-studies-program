@@ -1,0 +1,5 @@
+{"figuras":[
+{"tipo":"flujo","titulo":"Resolver un caso","alt":"Cinco pasos: leer, elegir el hecho decisivo, citar, aplicar y declarar pendiente.","pasos":[{"t":"Leer completo","d":"Fechas, personas, documentos."},{"t":"Hecho decisivo","d":"El que cambiaría el resultado."},{"t":"Norma","d":"Texto y versión."},{"t":"Aplicación","d":"Hecho frente a regla."},{"t":"Pendiente","d":"Qué falta confirmar."}]},
+{"tipo":"linea","titulo":"Plazos del caso de Irene","alt":"Presentación el 10 de enero, reparo, reingreso el 20 y diez días para inscribir.","hitos":[{"t":"10 de enero","d":"Presentación y anotación."},{"t":"Reparo","d":"Falta el plano."},{"t":"20 de enero","d":"Reingreso."},{"t":"Diez días","d":"Plazo para inscribir."}]},
+{"tipo":"mapa","titulo":"Qué se mira al corregir","alt":"La respuesta al centro con cuatro ramas: norma, hecho, aplicación y pendiente.","centro":"Respuesta","detalle":"Cuatro dimensiones","ramas":[{"t":"Norma","d":"Existe y dice eso."},{"t":"Hecho","d":"El decisivo."},{"t":"Aplicación","d":"Razonamiento visible."},{"t":"Pendiente","d":"Límite declarado."}]}
+]}
