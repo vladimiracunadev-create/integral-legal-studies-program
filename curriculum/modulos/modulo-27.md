@@ -249,40 +249,133 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 📖 Términos de este módulo
 
-32 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+125 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
 
+- **[accederse provisionalmente](../../docs/glosarios/letra-a.md):** Conceder lo pedido por adelantado y revisable.
 - **[actos judiciales no contenciosos](../../docs/glosarios/letra-a.md):** Gestiones ante el juez en que no hay conflicto.
+- **[alucinación de la inteligencia artificial](../../docs/glosarios/letra-a.md):** Cuando un sistema de inteligencia artificial inventa algo y lo presenta como cierto.
+- **[ampliación del embargo](../../docs/glosarios/letra-a.md):** Embargar más bienes porque no alcanzan.
 - **[apelación (civil)](../../docs/glosarios/letra-a.md):** Pedir a un tribunal superior que revise un fallo.
+- **[apelación denegada](../../docs/glosarios/letra-a.md):** Cuando el tribunal no concede la apelación presentada.
+- **[apelación subsidiaria](../../docs/glosarios/letra-a.md):** Apelación que opera si no se acoge la reposición.
+- **[apelado](../../docs/glosarios/letra-a.md):** La parte contraria a quien apela.
+- **[apelante](../../docs/glosarios/letra-a.md):** Quien apela.
+- **[apremio coercitivo](../../docs/glosarios/letra-a.md):** Medida para doblegar una resistencia actual.
+- **[arresto como apremio](../../docs/glosarios/letra-a.md):** Privación breve de libertad para forzar el cumplimiento.
+- **[auxilio de la fuerza pública](../../docs/glosarios/letra-a.md):** Apoyo policial para cumplir una orden del juez.
+- **[bases del remate](../../docs/glosarios/letra-b.md):** Condiciones de la venta en subasta.
 - **[bienes inembargables](../../docs/glosarios/letra-b.md):** Bienes que la ley no permite retener por deudas.
+- **[capital](../../docs/glosarios/letra-c.md):** La suma que se debe, sin intereses ni reajustes.
+- **[carta certificada](../../docs/glosarios/letra-c.md):** Carta que deja registro de su envío.
 - **[casación](../../docs/glosarios/letra-c.md):** Recurso para anular sentencias que infringen la ley o el procedimiento.
 - **[casación en el fondo](../../docs/glosarios/letra-c.md):** Recurso contra una sentencia que aplicó mal la ley.
 - **[casación en la forma](../../docs/glosarios/letra-c.md):** Recurso que anula una sentencia por vicios del procedimiento.
+- **[causar ejecutoria](../../docs/glosarios/letra-c.md):** Poder cumplirse aunque haya recursos pendientes.
+- **[coadyuvante](../../docs/glosarios/letra-c.md):** Tercero que apoya a una de las partes.
+- **[comodato precario](../../docs/glosarios/letra-c.md):** Préstamo que el dueño puede pedir de vuelta en cualquier momento.
+- **[comparendo y bases de arreglo](../../docs/glosarios/letra-c.md):** Audiencia ante el juez donde puede proponerse un acuerdo.
+- **[comunero](../../docs/glosarios/letra-c.md):** Cada uno de los dueños de una cosa en común.
+- **[comunidad o indivisión](../../docs/glosarios/letra-c.md):** Situación en que varias personas son dueñas de lo mismo, sin dividirlo.
+- **[condena en costas](../../docs/glosarios/letra-c.md):** Decisión sobre quién paga los gastos del juicio.
+- **[confesión de deuda](../../docs/glosarios/letra-c.md):** Admitir ante el juez que se debe.
+- **[conocimiento de causa](../../docs/glosarios/letra-c.md):** Informarse de los hechos antes de resolver.
+- **[consignación judicial](../../docs/glosarios/letra-c.md):** Depositar dinero a la orden del tribunal.
+- **[consulta de la sentencia](../../docs/glosarios/letra-c.md):** Revisión obligatoria por la Corte de un fallo no apelado.
+- **[contempt](../../docs/glosarios/letra-c.md):** Figura anglosajona que sanciona desobedecer o faltar el respeto al tribunal.
+- **[contravención o falta](../../docs/glosarios/letra-c.md):** Infracción de poca gravedad.
+- **[costas personales](../../docs/glosarios/letra-c.md):** Honorarios de abogados y otros que intervinieron.
+- **[costas procesales](../../docs/glosarios/letra-c.md):** Gastos del propio juicio.
+- **[cuaderno de apremio](../../docs/glosarios/letra-c.md):** Carpeta donde se tramitan el embargo y la venta de bienes.
+- **[cuantía](../../docs/glosarios/letra-c.md):** El valor en dinero de lo que se discute.
+- **[cuenta o relación](../../docs/glosarios/letra-c.md):** Formas en que un tribunal superior toma conocimiento de un asunto.
 - **[cumplimiento incidental](../../docs/glosarios/letra-c.md):** Hacer cumplir la sentencia dentro del mismo juicio.
+- **[depositario](../../docs/glosarios/letra-d.md):** Quien guarda una cosa ajena y debe devolverla.
 - **[depositario judicial](../../docs/glosarios/letra-d.md):** Persona que guarda los bienes embargados.
+- **[efecto suspensivo de la apelación](../../docs/glosarios/letra-e.md):** La apelación frena al juez que dictó la resolución.
+- **[ejecutante y ejecutado](../../docs/glosarios/letra-e.md):** Quien cobra forzadamente y a quien se le cobra.
 - **[embargo](../../docs/glosarios/letra-e.md):** Retención de bienes del deudor para pagar la deuda.
+- **[error crítico](../../docs/glosarios/letra-e.md):** Falla que pone en riesgo a una persona o inventa derecho.
+- **[excepción](../../docs/glosarios/letra-e.md):** Defensa que busca frenar o dejar sin efecto lo que se cobra o demanda.
 - **[excepciones del juicio ejecutivo](../../docs/glosarios/letra-e.md):** Defensas posibles para el deudor en el juicio ejecutivo.
+- **[fallar de plano](../../docs/glosarios/letra-f.md):** Resolver sin oír antes a la otra parte.
+- **[falta o abuso grave](../../docs/glosarios/letra-f.md):** Conducta del juez que va más allá de un error común.
+- **[fianza de resultas](../../docs/glosarios/letra-f.md):** Garantía del que gana para cumplir mientras hay recurso pendiente.
+- **[gestión preparatoria](../../docs/glosarios/letra-g.md):** Trámite previo que crea o completa un título para cobrar.
+- **[ineptitud del libelo](../../docs/glosarios/letra-i.md):** Defecto de forma de la demanda.
+- **[influencia sustancial en lo dispositivo](../../docs/glosarios/letra-i.md):** El error cambió el resultado del fallo.
+- **[información sumaria de testigos](../../docs/glosarios/letra-i.md):** Prueba breve, sin juicio contra nadie, para acreditar un hecho.
 - **[interdicto posesorio](../../docs/glosarios/letra-i.md):** Acción rápida para proteger la posesión de un inmueble.
+- **[jactancia](../../docs/glosarios/letra-j.md):** Andar diciendo que se tiene un derecho contra otro sin reclamarlo.
 - **[juicio de arrendamiento](../../docs/glosarios/letra-j.md):** Juicio por problemas de un contrato de arriendo.
 - **[juicio de hacienda](../../docs/glosarios/letra-j.md):** Juicio en que el Fisco es parte.
+- **[juicio de menor cuantía](../../docs/glosarios/letra-j.md):** Juicio civil de valor intermedio-bajo, con trámites más breves.
+- **[juicio de mínima cuantía](../../docs/glosarios/letra-j.md):** Juicio civil de muy bajo valor, muy simplificado.
+- **[jurisdicción disciplinaria](../../docs/glosarios/letra-j.md):** Poder de los tribunales superiores para corregir la conducta de los jueces.
+- **[lanzamiento](../../docs/glosarios/letra-l.md):** Desalojo con orden de un juez.
+- **[legítimo contradictor](../../docs/glosarios/letra-l.md):** La persona que debe estar en el juicio para que el fallo valga para todos.
+- **[licitación en la partición](../../docs/glosarios/letra-l.md):** Remate de un bien común para repartir el dinero.
+- **[liquidación](../../docs/glosarios/letra-l.md):** Cerrar cuentas y repartir lo que queda.
+- **[litispendencia](../../docs/glosarios/letra-l.md):** Ya hay otro juicio pendiente sobre lo mismo.
 - **[mandamiento de ejecución y embargo](../../docs/glosarios/letra-m.md):** Orden del tribunal de requerir de pago y embargar.
+- **[maquinación fraudulenta](../../docs/glosarios/letra-m.md):** Engaño preparado para obtener un fallo.
 - **[medidas prejudiciales](../../docs/glosarios/letra-m.md):** Pasos que se piden antes de demandar para asegurar pruebas o bienes, como pedir que alguien declare o que un documento se exhiba.
+- **[mínimo del remate](../../docs/glosarios/letra-m.md):** Precio bajo el cual no se aceptan ofertas.
+- **[notificación por cédula](../../docs/glosarios/letra-n.md):** Aviso de una resolución con un documento dejado en el domicilio.
+- **[obligación líquida](../../docs/glosarios/letra-o.md):** Deuda de monto determinado o que se calcula fácilmente.
+- **[ordenata](../../docs/glosarios/letra-o.md):** Cuadro numérico que distribuye los bienes en la partición.
+- **[parte totalmente vencida](../../docs/glosarios/letra-p.md):** La que perdió en todo.
 - **[partición de bienes](../../docs/glosarios/letra-p.md):** División de lo que pertenece a varios dueños.
 - **[partidor](../../docs/glosarios/letra-p.md):** Árbitro que divide los bienes de la herencia.
+- **[perjuicio](../../docs/glosarios/letra-p.md):** Daño que sufre alguien y que puede pedir que se le repare.
+- **[pleno](../../docs/glosarios/letra-p.md):** Reunión de los ministros de un tribunal para resolver juntos.
+- **[postor y postura](../../docs/glosarios/letra-p.md):** Quien ofrece un precio en un remate y su oferta.
+- **[predio urbano](../../docs/glosarios/letra-p.md):** Propiedad situada dentro del límite de la ciudad.
+- **[prenda pretoria](../../docs/glosarios/letra-p.md):** Entregar bienes al acreedor para que se pague con sus frutos.
+- **[preparación del recurso de casación](../../docs/glosarios/letra-p.md):** Haber reclamado el vicio antes, para poder recurrir.
 - **[procedimiento ordinario](../../docs/glosarios/letra-p.md):** Tramitación general de los juicios civiles.
 - **[procedimiento sumario](../../docs/glosarios/letra-p.md):** Tramitación más rápida de ciertos juicios civiles.
+- **[protesto](../../docs/glosarios/letra-p.md):** Constancia formal de que un documento no se pagó o aceptó.
+- **[publicación](../../docs/glosarios/letra-p.md):** El acto de dar a conocer una norma en el Diario Oficial.
+- **[quebrantamiento de una sentencia](../../docs/glosarios/letra-q.md):** Hacer lo contrario de lo ordenado o ya cumplido.
+- **[realización de bienes](../../docs/glosarios/letra-r.md):** Convertir los bienes embargados en dinero o en pago.
+- **[reconocimiento de firma](../../docs/glosarios/letra-r.md):** Admitir que la firma es propia.
+- **[recurrido](../../docs/glosarios/letra-r.md):** Contra quién se dirige el recurso.
 - **[recurso](../../docs/glosarios/letra-r.md):** Medio para pedir que se revise una resolución.
 - **[recurso de hecho](../../docs/glosarios/letra-r.md):** Reclamo cuando el tribunal rechaza una apelación indebidamente.
 - **[recurso de queja](../../docs/glosarios/letra-r.md):** Reclamo por faltas graves de un juez al dictar una resolución.
 - **[recurso de revisión](../../docs/glosarios/letra-r.md):** Recurso para anular una sentencia firme por causas excepcionales.
+- **[regulación de costas](../../docs/glosarios/letra-r.md):** Fijar cuánto se debe por honorarios.
+- **[remanente](../../docs/glosarios/letra-r.md):** Lo que sobra después de pagar.
 - **[remate](../../docs/glosarios/letra-r.md):** Venta pública de bienes embargados.
+- **[requerimiento](../../docs/glosarios/letra-r.md):** Petición que pone en marcha un procedimiento o exige una actuación.
 - **[requerimiento de pago](../../docs/glosarios/letra-r.md):** Orden formal al deudor para que pague.
+- **[reserva de acciones o excepciones](../../docs/glosarios/letra-r.md):** Permiso para discutir después en juicio ordinario.
+- **[resolución firme o ejecutoriada](../../docs/glosarios/letra-r.md):** La que ya no admite recursos.
 - **[responsabilidad del empleador](../../docs/glosarios/letra-r.md):** Es la responsabilidad de quien contrata por los daños que causa su trabajador.
+- **[respuesta evasiva](../../docs/glosarios/letra-r.md):** Contestar sin afirmar ni negar.
+- **[revisión de sentencia firme](../../docs/glosarios/letra-r.md):** Volver a examinar un fallo que ya estaba firme.
+- **[revisión del contrato](../../docs/glosarios/letra-r.md):** Que un juez modifique lo pactado.
+- **[saldo insoluto](../../docs/glosarios/letra-s.md):** Lo que queda por pagar.
+- **[sentencia de reemplazo](../../docs/glosarios/letra-s.md):** La que se dicta en lugar de la anulada.
 - **[sentencia definitiva](../../docs/glosarios/letra-s.md):** Fallo que pone fin a la cuestión principal del juicio.
 - **[sentencia firme o ejecutoriada](../../docs/glosarios/letra-s.md):** Fallo que ya no puede ser impugnado.
+- **[supletoriedad](../../docs/glosarios/letra-s.md):** Usar otra norma para llenar lo que falta.
+- **[sustitución de sanción](../../docs/glosarios/letra-s.md):** Cambiar una sanción por otra menos gravosa.
+- **[tacha de falsedad](../../docs/glosarios/letra-t.md):** Alegar que la firma o el documento no son auténticos.
+- **[tasación](../../docs/glosarios/letra-t.md):** Ponerle valor a un bien.
 - **[tercería](../../docs/glosarios/letra-t.md):** Intervención de un tercero en un juicio para defender su derecho.
+- **[tercería de dominio](../../docs/glosarios/letra-t.md):** Un tercero reclama que el bien embargado es suyo.
+- **[tercería de pago](../../docs/glosarios/letra-t.md):** Un acreedor pide concurrir al reparto a prorrata.
+- **[tercería de posesión](../../docs/glosarios/letra-t.md):** Un tercero reclama que poseía el bien embargado.
+- **[tercería de prelación](../../docs/glosarios/letra-t.md):** Un acreedor pide pagarse antes que el que ejecuta.
 - **[tipos de audiencia](../../docs/glosarios/letra-t.md):** Distintos encuentros orales ante el juez.
 - **[título ejecutivo](../../docs/glosarios/letra-t.md):** Documento que permite cobrar judicialmente de forma directa.
+- **[traba del embargo](../../docs/glosarios/letra-t.md):** El momento en que el bien queda embargado.
+- **[trámite esencial](../../docs/glosarios/letra-t.md):** Diligencia cuya omisión permite anular el juicio.
+- **[tribunal a quo y ad quem](../../docs/glosarios/letra-t.md):** El que dictó la resolución y el que conoce del recurso.
 - **[tribunal de alzada](../../docs/glosarios/letra-t.md):** Tribunal superior que conoce una apelación.
+- **[última versión](../../docs/glosarios/letra-u.md):** El texto actualizado más reciente que publica la fuente.
+- **[venta al martillo](../../docs/glosarios/letra-v.md):** Remate a cargo de un martillero.
 
 ## 🧪 Práctica y cierre
 

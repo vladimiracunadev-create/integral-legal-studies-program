@@ -240,14 +240,19 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 📖 Términos de este módulo
 
-65 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+98 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
 
 - **[acción oblicua](../../docs/glosarios/letra-a.md):** Es cuando el acreedor ejerce los derechos que su deudor no usa.
 - **[acción pauliana](../../docs/glosarios/letra-a.md):** Acción para dejar sin efecto actos con que el deudor se despoja de bienes para no pagar.
 - **[acreedor](../../docs/glosarios/letra-a.md):** La persona que tiene derecho a exigir que se le cumpla una obligación.
+- **[alegación de la prescripción](../../docs/glosarios/letra-a.md):** Invocar la prescripción ante el juez, porque no opera sola.
+- **[alucinación de la inteligencia artificial](../../docs/glosarios/letra-a.md):** Cuando un sistema de inteligencia artificial inventa algo y lo presenta como cierto.
+- **[avaluación anticipada de perjuicios](../../docs/glosarios/letra-a.md):** Fijar de antemano cuánto se pagará si no se cumple.
 - **[beneficio de separación](../../docs/glosarios/letra-b.md):** Es proteger a los acreedores de una herencia para que cobren antes que los acreedores del heredero.
 - **[bien fungible](../../docs/glosarios/letra-b.md):** Es una cosa intercambiable por otra igual, como el dinero o el trigo.
 - **[caso fortuito o fuerza mayor](../../docs/glosarios/letra-c.md):** Es un hecho imprevisible e imposible de resistir, como un terremoto.
+- **[cesión de acciones al acreedor](../../docs/glosarios/letra-c.md):** Traspasar a otro las acciones contra quien causó la pérdida.
+- **[cláusula de limitación de responsabilidad](../../docs/glosarios/letra-c.md):** Pacto que pone tope a lo que se indemniza o excluye algunos daños.
 - **[cláusula penal](../../docs/glosarios/letra-c.md):** Es una multa pactada de antemano si alguien incumple el contrato.
 - **[compensación](../../docs/glosarios/letra-c.md):** Cuando dos personas se deben cosas similares y las deudas se descuentan hasta donde alcancen.
 - **[comunidad como cuasicontrato](../../docs/glosarios/letra-c.md):** Es la situación en que varios dueños comparten un bien sin haberlo pactado.
@@ -256,19 +261,30 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[condición suspensiva](../../docs/glosarios/letra-c.md):** Es un hecho futuro e incierto del que depende que el derecho nazca.
 - **[confusión](../../docs/glosarios/letra-c.md):** Es cuando una misma persona queda como deudora y acreedora de la misma deuda.
 - **[consignación](../../docs/glosarios/letra-c.md):** Depositar lo debido ante el tribunal cuando el acreedor se niega a recibirlo.
+- **[contraescritura](../../docs/glosarios/letra-c.md):** Documento que cambia en secreto o después lo pactado en una escritura.
 - **[cuasicontrato](../../docs/glosarios/letra-c.md):** Un hecho voluntario que, sin haber contrato, genera obligaciones, como pagar por error algo que no se debía.
 - **[cumplimiento específico](../../docs/glosarios/letra-c.md):** Es exigir exactamente lo prometido, no dinero a cambio.
 - **[cumplimiento forzado](../../docs/glosarios/letra-c.md):** Es obligar judicialmente al deudor a cumplir lo pactado.
 - **[dación en pago](../../docs/glosarios/letra-d.md):** Es cuando el acreedor acepta recibir otra cosa distinta de lo que se le debía.
 - **[derecho de prenda general](../../docs/glosarios/letra-d.md):** Es el derecho del acreedor sobre todos los bienes del deudor para cobrar su deuda.
+- **[deuda líquida](../../docs/glosarios/letra-d.md):** Deuda cuyo monto está claro o se saca con una cuenta simple.
 - **[deudor](../../docs/glosarios/letra-d.md):** Es quien debe dar, hacer o no hacer algo a otra persona.
 - **[enriquecimiento sin causa](../../docs/glosarios/letra-e.md):** Beneficiarse a costa de otro sin una razón que lo justifique.
+- **[excepción](../../docs/glosarios/letra-e.md):** Defensa que busca frenar o dejar sin efecto lo que se cobra o demanda.
+- **[exigibilidad](../../docs/glosarios/letra-e.md):** El momento desde el cual ya se puede cobrar.
+- **[fraude pauliano](../../docs/glosarios/letra-f.md):** Actuar sabiendo el mal estado de los negocios y perjudicando a los acreedores.
 - **[fuente de las obligaciones](../../docs/glosarios/letra-f.md):** Es el origen de una deuda: un contrato, un daño, una ley o un cuasicontrato.
 - **[garantía](../../docs/glosarios/letra-g.md):** Es algo que se da para asegurar que una deuda se pagará.
 - **[gestión de negocios ajenos](../../docs/glosarios/letra-g.md):** Es administrar sin permiso los asuntos de otro porque no puede hacerlo, y luego rendirle cuentas.
 - **[imposibilidad de cumplimiento](../../docs/glosarios/letra-i.md):** Es cuando algo ocurre que hace imposible cumplir lo debido, sin culpa del deudor.
+- **[imposibilidad sobrevenida](../../docs/glosarios/letra-i.md):** Cuando cumplir se vuelve imposible después de nacida la obligación.
 - **[indemnización de perjuicios](../../docs/glosarios/letra-i.md):** Dinero que paga quien causa un daño para compensarlo.
+- **[indemnización moratoria](../../docs/glosarios/letra-i.md):** Pago por el daño que causa el atraso.
 - **[intereses](../../docs/glosarios/letra-i.md):** Es la ganancia que produce el dinero prestado o adeudado.
+- **[interrupción de la prescripción](../../docs/glosarios/letra-i.md):** Hecho que borra el tiempo que ya había corrido.
+- **[juicio declarativo ordinario](../../docs/glosarios/letra-j.md):** Juicio donde primero se discute si el derecho existe.
+- **[medida conservativa](../../docs/glosarios/letra-m.md):** Medida que protege un bien o derecho sin ejecutarlo todavía.
+- **[modalidad](../../docs/glosarios/letra-m.md):** Cláusula que cambia los efectos normales de un acto, como un plazo.
 - **[mora del acreedor](../../docs/glosarios/letra-m.md):** Es cuando el acreedor se niega sin motivo a recibir lo que se le debe.
 - **[mora del deudor](../../docs/glosarios/letra-m.md):** Es el retraso culpable en cumplir una deuda, después de haber sido requerido.
 - **[novación](../../docs/glosarios/letra-n.md):** Reemplazar una obligación por otra nueva, extinguiendo la anterior.
@@ -296,16 +312,33 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[pago por consignación](../../docs/glosarios/letra-p.md):** Pagar una deuda depositándola en el tribunal cuando el acreedor no quiere o no puede recibirla.
 - **[pago por subrogación](../../docs/glosarios/letra-p.md):** Es cuando un tercero paga la deuda y pasa a ocupar el lugar del acreedor.
 - **[pasivo del patrimonio](../../docs/glosarios/letra-p.md):** Son las deudas y obligaciones que alguien debe.
+- **[pena compensatoria](../../docs/glosarios/letra-p.md):** Multa pactada que reemplaza lo que no se cumplió.
+- **[pena moratoria](../../docs/glosarios/letra-p.md):** Multa pactada por el solo atraso.
+- **[pérdida de la cosa debida](../../docs/glosarios/letra-p.md):** Que la cosa se destruya, salga del comercio o desaparezca.
+- **[perjuicio](../../docs/glosarios/letra-p.md):** Daño que sufre alguien y que puede pedir que se le repare.
 - **[plazo](../../docs/glosarios/letra-p.md):** Un momento o un período fijado para que algo comience o termine.
+- **[plazo de gracia](../../docs/glosarios/letra-p.md):** Espera que se da al deudor por consideración.
 - **[plazo suspensivo y extintivo](../../docs/glosarios/letra-p.md):** Es la fecha desde la cual comienza o hasta la cual dura un derecho.
 - **[prelación de créditos](../../docs/glosarios/letra-p.md):** Es el orden en que se pagan las deudas cuando no alcanza para todos.
+- **[prescripción de corto tiempo](../../docs/glosarios/letra-p.md):** Plazos especiales y más breves para ciertos cobros.
 - **[prescripción extintiva](../../docs/glosarios/letra-p.md):** La pérdida del derecho a reclamar por haber pasado el tiempo sin hacerlo.
 - **[prescripción liberatoria](../../docs/glosarios/letra-p.md):** Es la pérdida del derecho a cobrar una deuda por no haberla reclamado a tiempo.
 - **[prestación](../../docs/glosarios/letra-p.md):** Es lo que debe cumplir el deudor: dar, hacer o no hacer algo.
+- **[presunción de culpa contractual](../../docs/glosarios/letra-p.md):** Se presume que el incumplimiento fue culpa del deudor salvo que pruebe otra cosa.
+- **[previsibilidad del daño](../../docs/glosarios/letra-p.md):** Que el daño se podía anticipar.
+- **[privilegio](../../docs/glosarios/letra-p.md):** Preferencia de pago que la ley da a ciertos créditos.
+- **[purga de la mora](../../docs/glosarios/letra-p.md):** Cuando deja de producirse el efecto de estar en mora.
 - **[reajuste](../../docs/glosarios/letra-r.md):** Es el aumento de una deuda para mantener su valor ante la inflación.
+- **[reconvención judicial](../../docs/glosarios/letra-r.md):** Exigir el pago a través del tribunal.
 - **[remisión](../../docs/glosarios/letra-r.md):** Es el perdón de una deuda por parte del acreedor.
+- **[renuncia de la prescripción](../../docs/glosarios/letra-r.md):** Decidir no aprovechar una prescripción ya cumplida.
+- **[repetición de lo pagado](../../docs/glosarios/letra-r.md):** Pedir que se devuelva lo que se pagó.
+- **[reserva de garantías en la novación](../../docs/glosarios/letra-r.md):** Acuerdo para que las prendas e hipotecas sigan asegurando la nueva obligación.
+- **[retardo](../../docs/glosarios/letra-r.md):** Atraso de hecho, antes de calificarlo jurídicamente.
+- **[saneamiento del vicio](../../docs/glosarios/letra-s.md):** Que un defecto de un acto ya no pueda alegarse.
 - **[solidaridad activa](../../docs/glosarios/letra-s.md):** Es cuando cada acreedor puede cobrar toda la deuda.
 - **[solidaridad pasiva](../../docs/glosarios/letra-s.md):** Es cuando cada deudor responde por toda la deuda.
+- **[teoría del riesgo](../../docs/glosarios/letra-t.md):** Reglas sobre quién carga con la pérdida cuando nadie tuvo culpa.
 - **[vínculo jurídico](../../docs/glosarios/letra-v.md):** Es el lazo que obliga al deudor a cumplir y da al acreedor el derecho de exigirlo.
 
 ## 🧪 Práctica y cierre

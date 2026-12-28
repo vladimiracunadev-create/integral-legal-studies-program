@@ -16,13 +16,15 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**601 términos** con la advertencia de con qué no confundirlos. Los pares más habituales están en [conceptos frente a frente](pares.md).
+**760 términos** con la advertencia de con qué no confundirlos. Los pares más habituales están en [conceptos frente a frente](pares.md).
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
 | Término | Con qué se confunde | Módulos |
 |---|---|---|
 | **acción de reparación ambiental** | No es una indemnización: busca restaurar el ambiente, no compensar daños personales. | [57](../../curriculum/modulos/modulo-57.md) |
+| **acción redhibitoria** | No confundir con la evicción, que afecta el derecho sobre la cosa. | [20](../../curriculum/modulos/modulo-20.md) |
+| **acta notarial** | escritura pública, que contiene declaraciones de voluntad de los otorgantes. | [29](../../curriculum/modulos/modulo-29.md) |
 | **actividad empresarial del Estado** | Prestación de servicios públicos sin carácter empresarial. | [13](../../curriculum/modulos/modulo-13.md) |
 | **acto arbitrario o ilegal** | Se confunde con inconstitucional: la protección requiere que se afecte un derecho protegido, no basta la mera ilegalidad. | [10](../../curriculum/modulos/modulo-10.md) |
 | **acto constitutivo** | Acto declarativo. | [13](../../curriculum/modulos/modulo-13.md) |
@@ -34,28 +36,40 @@
 | **acto expropiatorio** | La ley expropiatoria que autoriza a expropiar. | [13](../../curriculum/modulos/modulo-13.md) |
 | **acto favorable** | Acto de gravamen. | [13](../../curriculum/modulos/modulo-13.md) |
 | **acto terminal** | Acto de trámite. | [13](../../curriculum/modulos/modulo-13.md) |
+| **actuario** | actuario de seguros, profesional que calcula riesgos. | [28](../../curriculum/modulos/modulo-28.md) |
+| **acumulación de acciones** | No confundir con la acumulación de autos. | [26](../../curriculum/modulos/modulo-26.md) |
+| **adjunción** | No confundir con la mezcla, en que las materias se confunden. | [22](../../curriculum/modulos/modulo-22.md) |
 | **administración de la sociedad conyugal** | Es una materia con discusión de reforma: PENDIENTE DE VERIFICAR el texto vigente. | [23](../../curriculum/modulos/modulo-23.md) |
 | **admisibilidad** | No confundir con la procedencia de fondo de lo pedido. | [06](../../curriculum/modulos/modulo-06.md), [10](../../curriculum/modulos/modulo-10.md), [11](../../curriculum/modulos/modulo-11.md) |
 | **admisibilidad del recurso** | El fondo (si el recurso debe ser acogido) se decide después: un recurso admisible puede ser rechazado. | [83](../../curriculum/modulos/modulo-83.md) |
 | **afinidad** | No es lo mismo que consanguinidad: aquí el vínculo nace del matrimonio, no de la sangre. | [23](../../curriculum/modulos/modulo-23.md) |
 | **Agencia de Protección de Datos Personales** | Consejo para la Transparencia. | [16](../../curriculum/modulos/modulo-16.md) |
+| **agente oficioso procesal** | No confundir con la agencia oficiosa civil. | [26](../../curriculum/modulos/modulo-26.md) |
 | **ajustes razonables** | Se confunde con accesibilidad universal, que es general y no para un caso particular. | [61](../../curriculum/modulos/modulo-61.md) |
 | **alegación** | Con el alegato oral. | [03](../../curriculum/modulos/modulo-03.md), [13](../../curriculum/modulos/modulo-13.md) |
 | **alimentos** | Se confunde con la comida o el sustento básico; en Derecho de familia comprende lo necesario para la subsistencia, como habitación, vestido, salud y educación, según la posición social del alimentario. | [23](../../curriculum/modulos/modulo-23.md) |
 | **ambigüedad léxica** | No confundir con la vaguedad, donde el significado es uno pero sus límites son difusos. | [05](../../curriculum/modulos/modulo-05.md) |
+| **amigable componedor** | No confundir con el árbitro arbitrador. | [26](../../curriculum/modulos/modulo-26.md) |
 | **amortización** | Se confunde con depreciación, aplicable a bienes físicos. | [53](../../curriculum/modulos/modulo-53.md), [54](../../curriculum/modulos/modulo-54.md) |
 | **amparo constitucional** | Se confunde con el recurso de protección, que ampara otros derechos. | [10](../../curriculum/modulos/modulo-10.md) |
 | **analogía jurídica** | La analogía no es lo mismo que la interpretación extensiva. | [01](../../curriculum/modulos/modulo-01.md), [04](../../curriculum/modulos/modulo-04.md) |
 | **anfibología** | La ambigüedad léxica proviene de una palabra con varios significados; la anfibología, de la estructura de la frase. | [05](../../curriculum/modulos/modulo-05.md) |
+| **anotación presuntiva** | inscripción, que es el asiento definitivo en el registro. | [29](../../curriculum/modulos/modulo-29.md) |
 | **apelación indebida a la autoridad** | Con la cita pertinente de una autoridad competente. | [03](../../curriculum/modulos/modulo-03.md) |
 | **apreciación en conciencia** | Sana crítica, que exige respetar expresamente la lógica, las máximas de experiencia y el conocimiento científico; y prueba legal o tasada. | [11](../../curriculum/modulos/modulo-11.md) |
+| **apremio coercitivo** | Se distingue de la sanción punitiva. | [27](../../curriculum/modulos/modulo-27.md) |
 | **apremio ilegítimo** | No confundir con los apremios legítimos que un juez puede decretar. | [09](../../curriculum/modulos/modulo-09.md), [10](../../curriculum/modulos/modulo-10.md) |
 | **aprobación de un proyecto de ley** | No confundir con la promulgación ni con la publicación. | [08](../../curriculum/modulos/modulo-08.md) |
 | **apropiación indebida** | No es el hurto, donde la cosa no se recibe legítimamente. | [32](../../curriculum/modulos/modulo-32.md) |
+| **arbitraje forzoso** | arbitraje voluntario, que nace del acuerdo de las partes. | [28](../../curriculum/modulos/modulo-28.md) |
+| **arbitraje voluntario** | arbitraje forzoso, impuesto por la ley. | [28](../../curriculum/modulos/modulo-28.md) |
 | **arbitrariedad** | Con la discrecionalidad, que es un margen legítimo que exige motivos. | [01](../../curriculum/modulos/modulo-01.md), [09](../../curriculum/modulos/modulo-09.md), [10](../../curriculum/modulos/modulo-10.md), [13](../../curriculum/modulos/modulo-13.md), [14](../../curriculum/modulos/modulo-14.md) |
+| **Arb-Med** | Med-Arb, en que la mediación va primero. | [28](../../curriculum/modulos/modulo-28.md) |
 | **argumento por analogía** | Con la interpretación extensiva. | [01](../../curriculum/modulos/modulo-01.md) |
+| **arresto como apremio** | No es una pena. | [27](../../curriculum/modulos/modulo-27.md) |
 | **arresto y detención** | El arresto suele ser un apremio o sanción; la detención, una medida cautelar. | [10](../../curriculum/modulos/modulo-10.md) |
 | **artículo de revista** | No confundir con el artículo de una ley. | [07](../../curriculum/modulos/modulo-07.md) |
+| **artículo transitorio** | disposiciones permanentes, que rigen indefinidamente. | [29](../../curriculum/modulos/modulo-29.md) |
 | **asegurado** | Distinto del beneficiario, quien recibe el pago. | [55](../../curriculum/modulos/modulo-55.md) |
 | **atomicidad de la ficha** | No confundir con la atomicidad de las transacciones informáticas. | [06](../../curriculum/modulos/modulo-06.md) |
 | **audiencia pública** | Audiencia de un juicio. | [15](../../curriculum/modulos/modulo-15.md) |
@@ -70,8 +84,10 @@
 | **autoridad vinculante** | Con la autoridad persuasiva. | [04](../../curriculum/modulos/modulo-04.md) |
 | **aval** | Diferente de la fianza civil en su forma y efectos. | [54](../../curriculum/modulos/modulo-54.md) |
 | **avalúo fiscal** | No es el valor comercial ni el precio de venta. | [51](../../curriculum/modulos/modulo-51.md) |
+| **balance** | No es el estado de resultados, que mide un período. | [17](../../curriculum/modulos/modulo-17.md) |
 | **bases institucionales del proceso constituyente** | No confundir con las bases de la institucionalidad del texto vigente. | [09](../../curriculum/modulos/modulo-09.md) |
 | **beneficiario final** | El titular formal de las acciones o el representante legal. | [15](../../curriculum/modulos/modulo-15.md) |
+| **bien** | No toda cosa es un bien: el aire libre no se apropia. | [17](../../curriculum/modulos/modulo-17.md) |
 | **bien común** | No es lo mismo que bien nacional de uso público. | [59](../../curriculum/modulos/modulo-59.md) |
 | **bien corporal** | Se opone a bien incorporal. | [17](../../curriculum/modulos/modulo-17.md) |
 | **bien incorporal** | No es sinónimo de bien inmueble o mueble: estas son otras clasificaciones. | [17](../../curriculum/modulos/modulo-17.md) |
@@ -87,48 +103,63 @@
 | **canon (norma eclesiástica)** | Con el canon de interpretación o el canon de arrendamiento. | [02](../../curriculum/modulos/modulo-02.md) |
 | **capacidad de ejercicio** | Se confunde con la capacidad de goce. | [17](../../curriculum/modulos/modulo-17.md), [18](../../curriculum/modulos/modulo-18.md) |
 | **capacidad de goce** | Se confunde con la capacidad de ejercicio. | [17](../../curriculum/modulos/modulo-17.md) |
+| **capacidad para ser parte** | No confundir con la capacidad para actuar por sí. | [26](../../curriculum/modulos/modulo-26.md) |
 | **capital propio tributario** | Capital social inscrito y patrimonio contable. | [15](../../curriculum/modulos/modulo-15.md) |
 | **carga de argumentación** | Con la carga de la prueba. | [04](../../curriculum/modulos/modulo-04.md) |
 | **carga jurídica** | Con el deber jurídico. | [01](../../curriculum/modulos/modulo-01.md) |
 | **cargas públicas** | Tributos, que son solo una especie. | [14](../../curriculum/modulos/modulo-14.md) |
 | **cargo de exclusiva confianza** | Cargo de carrera: su titular goza de estabilidad. | [12](../../curriculum/modulos/modulo-12.md) |
+| **carta de pago** | finiquito, término usado sobre todo al cerrar una relación laboral o contractual. | [28](../../curriculum/modulos/modulo-28.md) |
 | **caución** | Fianza, que es solo una especie de caución. | [15](../../curriculum/modulos/modulo-15.md) |
+| **caucus** | sesión conjunta, a la que asisten todas las partes. | [28](../../curriculum/modulos/modulo-28.md) |
 | **causa de exculpación** | Se confunde con las causas de justificación, que eliminan la antijuridicidad del hecho. | [30](../../curriculum/modulos/modulo-30.md) |
 | **causa de muerte** | No es lo mismo que la manera de muerte. | [38](../../curriculum/modulos/modulo-38.md) |
+| **causar ejecutoria** | No confundir con estar firme. | [27](../../curriculum/modulos/modulo-27.md) |
 | **cesión de derechos de autor** | Licencia, que solo autoriza usos. | [62](../../curriculum/modulos/modulo-62.md) |
 | **circular administrativa** | Ley o reglamento; y guía de recomendaciones sin fuerza obligatoria. | [14](../../curriculum/modulos/modulo-14.md) |
 | **circunscripción senatorial** | Distrito electoral, que se usa para elegir diputados. | [12](../../curriculum/modulos/modulo-12.md) |
 | **cita cruzada** | Cita inventada o alucinación: ahí la fuente no existe. | [14](../../curriculum/modulos/modulo-14.md) |
+| **cita desplazada** | alucinación, en que la fuente o el dato son inventados. | [28](../../curriculum/modulos/modulo-28.md), [29](../../curriculum/modulos/modulo-29.md) |
 | **ciudadanía** | Se confunde con nacionalidad, que es un vínculo más amplio. | [09](../../curriculum/modulos/modulo-09.md), [84](../../curriculum/modulos/modulo-84.md) |
 | **civil law** | Derecho civil: aquí designa una familia jurídica, no la rama que regula las relaciones privadas. | [72](../../curriculum/modulos/modulo-72.md) |
 | **claridad** | No equivale a brevedad. | [05](../../curriculum/modulos/modulo-05.md) |
 | **cláusula de ley aplicable** | No fija qué tribunal conoce del conflicto. | [05](../../curriculum/modulos/modulo-05.md) |
+| **cláusula de limitación de responsabilidad** | No confundir con la cláusula de exoneración, que excluye toda responsabilidad. | [19](../../curriculum/modulos/modulo-19.md) |
 | **clave de recuperación** | No confundir con las claves de acceso informáticas. | [06](../../curriculum/modulos/modulo-06.md) |
 | **cliente regulado** | Cliente libre. | [58](../../curriculum/modulos/modulo-58.md) |
+| **código** | No es una simple recopilación de leyes: tiene unidad y plan propio. | [17](../../curriculum/modulos/modulo-17.md) |
 | **colisión de principios** | Con el conflicto de reglas. | [03](../../curriculum/modulos/modulo-03.md) |
 | **comisión especial** | No confundir con las comisiones parlamentarias o técnicas. | [10](../../curriculum/modulos/modulo-10.md) |
 | **comisión mercantil** | Distinto del mandato: el comisionista contrata a nombre propio. | [48](../../curriculum/modulos/modulo-48.md) |
 | **comiso** | Se suele confundir con la incautación, que es una medida provisoria durante la investigación. | [31](../../curriculum/modulos/modulo-31.md), [40](../../curriculum/modulos/modulo-40.md) |
 | **comité de tratados** | Tribunal: el comité no dicta sentencias vinculantes en sentido estricto. | [66](../../curriculum/modulos/modulo-66.md) |
 | **comité parlamentario** | Comisión parlamentaria: órgano que estudia e informa proyectos o materias. | [12](../../curriculum/modulos/modulo-12.md) |
+| **comodato precario** | No confundir con el precario como mera tenencia sin contrato. | [27](../../curriculum/modulos/modulo-27.md) |
 | **competencia** | Todo juez tiene jurisdicción, pero solo es competente en ciertos asuntos. | [26](../../curriculum/modulos/modulo-26.md) |
 | **compilación** | Con el código, que crea un cuerpo sistemático nuevo. | [02](../../curriculum/modulos/modulo-02.md) |
 | **cómplice** | Se confunde con el encubridor, cuya ayuda ocurre después del delito. | [30](../../curriculum/modulos/modulo-30.md) |
+| **compromisario** | compromiso, que es el acuerdo que somete el asunto al árbitro. | [28](../../curriculum/modulos/modulo-28.md) |
 | **compromiso presupuestario** | Devengo, en que nace la obligación de pagar, y egreso, que es el pago. | [12](../../curriculum/modulos/modulo-12.md), [14](../../curriculum/modulos/modulo-14.md) |
+| **comunidad o indivisión** | No confundir con la sociedad, que nace de un contrato con aportes. | [22](../../curriculum/modulos/modulo-22.md), [27](../../curriculum/modulos/modulo-27.md) |
 | **concepto** | Con la extensión, que son los casos a que se aplica. | [04](../../curriculum/modulos/modulo-04.md), [06](../../curriculum/modulos/modulo-06.md) |
 | **conciliación** | En el caso de la mediación, el mediador no propone soluciones como lo puede hacer el juez. | [23](../../curriculum/modulos/modulo-23.md), [26](../../curriculum/modulos/modulo-26.md), [28](../../curriculum/modulos/modulo-28.md) |
 | **concurso de delitos** | No es el concurso aparente de leyes, donde varias normas parecen aplicables pero solo una rige. | [30](../../curriculum/modulos/modulo-30.md), [31](../../curriculum/modulos/modulo-31.md) |
 | **concurso de selección** | No confundir con el concurso de delitos ni con los procedimientos concursales de insolvencia. | [06](../../curriculum/modulos/modulo-06.md) |
+| **condición potestativa** | No vale la que consiste en la mera voluntad de quien se obliga. | [18](../../curriculum/modulos/modulo-18.md) |
+| **condición resolutoria tácita** | Requiere declaración judicial, a diferencia de la condición ordinaria. | [20](../../curriculum/modulos/modulo-20.md) |
 | **conferencia de preparación del juicio** | Es un ejercicio de simulación. En los procesos chilenos las instancias legales se llaman audiencia de preparación del juicio oral o audiencia preparatoria, según la materia. | [82](../../curriculum/modulos/modulo-82.md) |
 | **confesión inducida** | Una confesión falsa es la que no es veraz; la inducida se define por la presión con que se obtuvo, sea o no veraz. | [81](../../curriculum/modulos/modulo-81.md) |
 | **confesión religiosa** | No confundir con la confesión como medio de prueba. | [10](../../curriculum/modulos/modulo-10.md) |
+| **conflicto** | litigio, que es el conflicto ya llevado ante un órgano que decide. | [28](../../curriculum/modulos/modulo-28.md) |
 | **Consejo Constitucional** | No confundir con consejos constitucionales de otros países, que controlan la constitucionalidad. | [09](../../curriculum/modulos/modulo-09.md) |
 | **consejo de la sociedad civil** | El concejo municipal u otros órganos resolutivos. | [15](../../curriculum/modulos/modulo-15.md), [16](../../curriculum/modulos/modulo-16.md) |
+| **Conservador** | notario, que autoriza instrumentos pero no los inscribe en esos registros. | [29](../../curriculum/modulos/modulo-29.md) |
 | **Constitución en sentido material** | No confundir con la Constitución en sentido formal. | [09](../../curriculum/modulos/modulo-09.md) |
 | **constitución imperial** | Con la Constitución de un Estado. | [02](../../curriculum/modulos/modulo-02.md) |
 | **consulta indígena** | No es lo mismo que la participación ciudadana general. | [57](../../curriculum/modulos/modulo-57.md), [90](../../curriculum/modulos/modulo-90.md) |
 | **contaminación de materiales** | No confundir con la contaminación ambiental ni con la de la escena del delito. | [06](../../curriculum/modulos/modulo-06.md), [07](../../curriculum/modulos/modulo-07.md), [10](../../curriculum/modulos/modulo-10.md) |
 | **contaminación temporal** | Efecto retroactivo dispuesto por una norma. | [14](../../curriculum/modulos/modulo-14.md) |
+| **contempt** | No rige como tal en Chile. | [27](../../curriculum/modulos/modulo-27.md) |
 | **contraexamen** | Es distinto del examen directo, que hace quien presentó al testigo. | [74](../../curriculum/modulos/modulo-74.md) |
 | **contraprueba de una conclusión** | No confundir con la contraprueba rendida en un juicio. | [08](../../curriculum/modulos/modulo-08.md) |
 | **contratación pública** | Compra entre particulares; además no toda contratación estatal sigue el mismo régimen. | [15](../../curriculum/modulos/modulo-15.md) |
@@ -136,6 +167,7 @@
 | **contrato a precios unitarios** | Suma alzada, en que el precio es único y fijo. | [59](../../curriculum/modulos/modulo-59.md) |
 | **contrato a suma alzada** | No es lo mismo que precios unitarios, donde se paga según cantidades efectivamente ejecutadas. | [59](../../curriculum/modulos/modulo-59.md) |
 | **contrato colectivo** | Distinto del convenio colectivo, de efectos menos protegidos. | [45](../../curriculum/modulos/modulo-45.md) |
+| **contrato mixto** | No confundir con contratos conexos, que son varios. | [20](../../curriculum/modulos/modulo-20.md) |
 | **contribución de bienes raíces** | Se llama «contribución» pero es un impuesto, no una cuota por servicios. | [51](../../curriculum/modulos/modulo-51.md) |
 | **control concentrado** | Se confunde con el control difuso, donde cualquier juez puede dejar de aplicar la ley. | [11](../../curriculum/modulos/modulo-11.md) |
 | **control de legalidad** | Control de mérito. | [15](../../curriculum/modulos/modulo-15.md) |
@@ -153,10 +185,14 @@
 | **correlación** | Con la causalidad. | [03](../../curriculum/modulos/modulo-03.md) |
 | **corroboración** | No es repetir el mismo relato ante varias personas. | [34](../../curriculum/modulos/modulo-34.md), [75](../../curriculum/modulos/modulo-75.md) |
 | **Corte Penal Internacional** | Corte Internacional de Justicia: ésta juzga a Estados, no a personas. | [70](../../curriculum/modulos/modulo-70.md) |
+| **cosa accesoria** | No confundir con la obligación o contrato accesorio. | [17](../../curriculum/modulos/modulo-17.md), [18](../../curriculum/modulos/modulo-18.md) |
+| **cosa corporal** | Se opone a la incorporal, que consiste en derechos. | [17](../../curriculum/modulos/modulo-17.md) |
+| **cosa litigiosa** | No confundir con derechos litigiosos. | [18](../../curriculum/modulos/modulo-18.md) |
 | **cotejo con la fuente** | No confundir con el cotejo dactilar o genético. | [06](../../curriculum/modulos/modulo-06.md) |
 | **criminalística** | No es lo mismo que criminología, que estudia las causas sociales del delito. | [37](../../curriculum/modulos/modulo-37.md) |
 | **criterio de Kaldor-Hicks** | Se distingue del óptimo de Pareto, que no admite perjudicados. | [91](../../curriculum/modulos/modulo-91.md) |
 | **criterio temporal** | Con el criterio jerárquico. | [04](../../curriculum/modulos/modulo-04.md) |
+| **cuarta de mejoras** | No confundir con la parte de libre disposición. | [25](../../curriculum/modulos/modulo-25.md) |
 | **cuestión de constitucionalidad** | Cuestión de legalidad: discute la conformidad con la ley, no con la Constitución. | [11](../../curriculum/modulos/modulo-11.md) |
 | **cuestión previa** | Defensa de fondo: discute si los hechos ocurrieron o constituyen infracción. | [12](../../curriculum/modulos/modulo-12.md) |
 | **curador** | Se confunde con el tutor, que cuida a menores de edad. | [23](../../curriculum/modulos/modulo-23.md) |
@@ -172,6 +208,7 @@
 | **declaración de impacto ambiental** | No es un estudio de impacto ambiental, que es más complejo y se exige cuando hay efectos significativos. | [57](../../curriculum/modulos/modulo-57.md) |
 | **declaración de muerte presunta** | No equivale a la certeza de la muerte: es una presunción legal basada en la ausencia. | [17](../../curriculum/modulos/modulo-17.md), [25](../../curriculum/modulos/modulo-25.md) |
 | **declaración jurada** | Declaración notarial: el notario autoriza la firma, no certifica que lo dicho sea cierto. | [15](../../curriculum/modulos/modulo-15.md) |
+| **declinatoria** | Se opone a la inhibitoria. | [26](../../curriculum/modulos/modulo-26.md) |
 | **decomiso** | No es lo mismo que el embargo, que es una medida para asegurar el pago de una deuda. | [31](../../curriculum/modulos/modulo-31.md), [40](../../curriculum/modulos/modulo-40.md) |
 | **decreto** | No es sinónimo de ley, aunque se publique también en el Diario Oficial. | [01](../../curriculum/modulos/modulo-01.md) |
 | **decreto alcaldicio** | Ordenanza, que es una norma general aprobada con el concejo. | [15](../../curriculum/modulos/modulo-15.md) |
@@ -180,8 +217,10 @@
 | **deducción** | Con la verdad de las premisas, que la deducción no garantiza. | [04](../../curriculum/modulos/modulo-04.md) |
 | **defensa oral** | No confundir con la defensa de un imputado o demandado. | [06](../../curriculum/modulos/modulo-06.md), [07](../../curriculum/modulos/modulo-07.md), [10](../../curriculum/modulos/modulo-10.md), [12](../../curriculum/modulos/modulo-12.md) |
 | **defensa técnica** | No es lo mismo que la defensa material, que es la que ejerce personalmente el imputado. | [35](../../curriculum/modulos/modulo-35.md) |
+| **defensor de ausentes** | No es abogado contratado por el ausente. | [17](../../curriculum/modulos/modulo-17.md), [26](../../curriculum/modulos/modulo-26.md) |
 | **déficit presupuestario** | Deuda, que es lo que se debe acumulado. | [15](../../curriculum/modulos/modulo-15.md) |
 | **definición circular** | No confundir con la petición de principio, que afecta a un argumento. | [05](../../curriculum/modulos/modulo-05.md) |
+| **delación de la asignación** | No confundir con la apertura de la sucesión, que es el hecho que la hace posible. | [17](../../curriculum/modulos/modulo-17.md) |
 | **delito frustrado** | No es lo mismo que la tentativa, donde el autor no alcanza a ejecutar todo. | [30](../../curriculum/modulos/modulo-30.md) |
 | **delito militar** | Delito común cometido por un militar. | [89](../../curriculum/modulos/modulo-89.md) |
 | **derecho a sufragio** | Se confunde con la ciudadanía, que es la calidad que habilita ese derecho. | [09](../../curriculum/modulos/modulo-09.md), [84](../../curriculum/modulos/modulo-84.md) |
@@ -191,7 +230,9 @@
 | **derecho de asociación** | Se confunde con el derecho de reunión, que es transitorio. | [10](../../curriculum/modulos/modulo-10.md) |
 | **derecho de oposición al tratamiento** | Revocar el consentimiento, y la supresión. | [16](../../curriculum/modulos/modulo-16.md) |
 | **derecho de resistencia** | Con la desobediencia civil, pacífica y pública. | [03](../../curriculum/modulos/modulo-03.md) |
+| **derecho de transmisión** | No confundir con el derecho de representación. | [25](../../curriculum/modulos/modulo-25.md) |
 | **derecho internacional privado** | Derecho internacional público: éste regula las relaciones entre Estados. | [69](../../curriculum/modulos/modulo-69.md) |
+| **derecho legal de goce** | No confundir con la administración de esos bienes. | [23](../../curriculum/modulos/modulo-23.md) |
 | **Derecho natural** | Con las leyes de la naturaleza física. | [03](../../curriculum/modulos/modulo-03.md) |
 | **Derecho objetivo** | Con derecho subjetivo, que es la facultad de una persona determinada. | [01](../../curriculum/modulos/modulo-01.md) |
 | **Derecho positivo** | Positivo no significa bueno ni favorable. | [03](../../curriculum/modulos/modulo-03.md) |
@@ -207,20 +248,33 @@
 | **destinación de bienes** | Enajenación, concesión o arrendamiento. | [13](../../curriculum/modulos/modulo-13.md) |
 | **desuso** | Con la derogación. | [03](../../curriculum/modulos/modulo-03.md) |
 | **desviación de fin** | Incompetencia: el órgano no tenía la atribución. | [13](../../curriculum/modulos/modulo-13.md) |
+| **determinación por experto** | arbitraje, que decide una controversia jurídica con potestad jurisdiccional. | [28](../../curriculum/modulos/modulo-28.md) |
+| **deuda hereditaria** | No confundir con la deuda testamentaria. | [25](../../curriculum/modulos/modulo-25.md) |
+| **deuda líquida** | No confundir con exigible: se refiere al monto, no al momento de cobro. | [19](../../curriculum/modulos/modulo-19.md) |
+| **día presuntivo de la muerte** | No es la fecha en que se dicta la sentencia. | [17](../../curriculum/modulos/modulo-17.md) |
 | **dictamen jurídico** | Se confunde con el memorando, que es un documento interno de análisis y no siempre concluye con recomendación formal. | [73](../../curriculum/modulos/modulo-73.md) |
 | **discrecionalidad** | Con la arbitrariedad. | [03](../../curriculum/modulos/modulo-03.md) |
 | **discrecionalidad administrativa** | Se confunde con arbitrariedad, que carece de fundamento razonable. | [13](../../curriculum/modulos/modulo-13.md) |
 | **discusión general** | Discusión particular: examina artículo por artículo. | [12](../../curriculum/modulos/modulo-12.md) |
 | **discusión particular** | Discusión general: decide sobre las ideas principales. | [12](../../curriculum/modulos/modulo-12.md) |
+| **disipador interdicto** | El derrochador no declarado en interdicción conserva su capacidad. | [17](../../curriculum/modulos/modulo-17.md) |
+| **disociación de datos** | No confundir con la mera seudonimización, que permite reidentificar. | [17](../../curriculum/modulos/modulo-17.md) |
+| **disolución** | No confundir con la liquidación, que es la etapa posterior. | [17](../../curriculum/modulos/modulo-17.md), [20](../../curriculum/modulos/modulo-20.md), [23](../../curriculum/modulos/modulo-23.md) |
 | **divorcio** | Se diferencia de la nulidad, que declara que el matrimonio no fue válido. | [23](../../curriculum/modulos/modulo-23.md) |
 | **documento dubitado** | Dubitado es el que se duda; indubitado, el de origen cierto. | [37](../../curriculum/modulos/modulo-37.md) |
+| **documento privado con certificación** | instrumento público, autorizado íntegramente por funcionario competente. | [29](../../curriculum/modulos/modulo-29.md) |
+| **dolo como vicio del consentimiento** | No confundir con el dolo en el incumplimiento ni con el dolo penal. | [18](../../curriculum/modulos/modulo-18.md) |
 | **dolo eventual** | Se confunde con la culpa consciente: en esta el autor confía en que el resultado no ocurrirá. | [30](../../curriculum/modulos/modulo-30.md) |
 | **dolo principal e incidental** | No todo dolo anula el contrato: sólo el principal y obra de una parte. | [18](../../curriculum/modulos/modulo-18.md) |
 | **domicilio** | Se confunde con residencia, que es la mera morada sin ánimo de permanencia. | [17](../../curriculum/modulos/modulo-17.md), [26](../../curriculum/modulos/modulo-26.md) |
 | **domicilio civil** | No es lo mismo que la residencia, que es solo la presencia en un lugar sin ánimo de permanencia. | [17](../../curriculum/modulos/modulo-17.md), [26](../../curriculum/modulos/modulo-26.md) |
 | **domicilio digital único** | Domicilio físico y un correo cualquiera. | [16](../../curriculum/modulos/modulo-16.md) |
+| **domicilio especial o convencional** | No reemplaza el domicilio general de las partes. | [17](../../curriculum/modulos/modulo-17.md) |
+| **efecto declarativo de la partición** | No confundir con los títulos traslaticios de dominio. | [25](../../curriculum/modulos/modulo-25.md) |
 | **efecto devolutivo** | Efecto suspensivo. | [15](../../curriculum/modulos/modulo-15.md) |
+| **efecto erga omnes** | efecto relativo, limitado a las partes. | [28](../../curriculum/modulos/modulo-28.md) |
 | **efecto relativo de las sentencias** | Con el efecto relativo de los contratos. | [01](../../curriculum/modulos/modulo-01.md) |
+| **efecto suspensivo de la apelación** | Se opone al efecto devolutivo. | [27](../../curriculum/modulos/modulo-27.md) |
 | **eficacia horizontal de los derechos** | Se confunde con la eficacia vertical, que es la oponibilidad de los derechos frente al Estado. | [10](../../curriculum/modulos/modulo-10.md) |
 | **eficacia jurídica** | Con la validez. | [01](../../curriculum/modulos/modulo-01.md), [03](../../curriculum/modulos/modulo-03.md), [13](../../curriculum/modulos/modulo-13.md) |
 | **eficacia social** | Se confunde con la validez formal de la norma. | [92](../../curriculum/modulos/modulo-92.md) |
@@ -236,20 +290,29 @@
 | **enumeración taxativa** | Con la enumeración ejemplar. | [01](../../curriculum/modulos/modulo-01.md) |
 | **enunciado condicional** | Con la obligación condicional. | [04](../../curriculum/modulos/modulo-04.md) |
 | **enunciado prescriptivo** | No confundir con el enunciado descriptivo, que puede ser verdadero o falso. | [05](../../curriculum/modulos/modulo-05.md) |
+| **enunciativo** | dispositivo, lo que expresa el acto que se celebra. | [29](../../curriculum/modulos/modulo-29.md) |
 | **error de prohibición** | No es el error de tipo, que recae sobre los hechos y no sobre su prohibición. | [30](../../curriculum/modulos/modulo-30.md) |
 | **error de tipo I** | No confundir con el error de tipo penal. | [93](../../curriculum/modulos/modulo-93.md) |
 | **error injustificado** | Cualquier error o revocación de una resolución. | [14](../../curriculum/modulos/modulo-14.md) |
 | **error sistemático** | No confundir con el error aleatorio. | [38](../../curriculum/modulos/modulo-38.md), [93](../../curriculum/modulos/modulo-93.md) |
+| **Escalafón Secundario** | Escalafón Primario, que comprende a jueces y ministros. | [29](../../curriculum/modulos/modulo-29.md) |
 | **escena del crimen** | A veces el lugar del hallazgo no es el lugar donde ocurrió el hecho. | [37](../../curriculum/modulos/modulo-37.md) |
+| **especificación** | No confundir con la individualización de las cosas de género. | [22](../../curriculum/modulos/modulo-22.md) |
 | **especificidad de una prueba** | No confundir con la sensibilidad. | [38](../../curriculum/modulos/modulo-38.md), [93](../../curriculum/modulos/modulo-93.md) |
+| **espera** | quita, que rebaja el monto adeudado. | [28](../../curriculum/modulos/modulo-28.md) |
+| **esposos** | No confundir con cónyuges. | [23](../../curriculum/modulos/modulo-23.md) |
 | **estado de naturaleza** | Con un relato histórico. | [03](../../curriculum/modulos/modulo-03.md) |
+| **Estado Parte** | No confundir con el Estado que solo lo firmó. | [24](../../curriculum/modulos/modulo-24.md) |
 | **Estado unitario** | Se confunde con centralismo: un Estado unitario puede estar descentralizado. | [09](../../curriculum/modulos/modulo-09.md) |
 | **estamento** | Con la clase social. | [02](../../curriculum/modulos/modulo-02.md) |
 | **evaluación ambiental estratégica** | Evaluación de un proyecto específico. | [57](../../curriculum/modulos/modulo-57.md) |
 | **evidencia exculpatoria** | La evidencia inculpatoria apunta en sentido contrario, a sostener la responsabilidad. | [81](../../curriculum/modulos/modulo-81.md) |
+| **ex aequo et bono** | arbitraje de derecho, en que se falla aplicando la ley. | [28](../../curriculum/modulos/modulo-28.md) |
 | **examen de cuentas** | Juicio de cuentas, que es la etapa jurisdiccional posterior. | [15](../../curriculum/modulos/modulo-15.md) |
 | **excepción a una regla** | Con la excepción procesal, que es una defensa del demandado. | [01](../../curriculum/modulos/modulo-01.md), [04](../../curriculum/modulos/modulo-04.md), [06](../../curriculum/modulos/modulo-06.md), [16](../../curriculum/modulos/modulo-16.md) |
+| **excepción real** | Se opone a la excepción personal. | [20](../../curriculum/modulos/modulo-20.md) |
 | **exención tributaria** | No es lo mismo que no afectación, donde ni siquiera nace el hecho gravado. | [51](../../curriculum/modulos/modulo-51.md) |
+| **existencia natural** | No confundir con la existencia legal. | [17](../../curriculum/modulos/modulo-17.md) |
 | **exoneración** | No es el indulto, que perdona o rebaja la pena sin declarar inocencia. Tampoco es el sentido chileno de «exonerado político» (despedido por razones políticas). En materia penal chilena, ver sobreseimiento definitivo, absolución y revisión de la sentencia. | [81](../../curriculum/modulos/modulo-81.md) |
 | **exposición de motivos** | En Chile, los fundamentos de un proyecto de ley figuran en el mensaje (Presidente) o la moción (parlamentarios). | [06](../../curriculum/modulos/modulo-06.md) |
 | **exterioridad** | Con la irrelevancia total de la intención, que el Derecho sí considera a veces. | [01](../../curriculum/modulos/modulo-01.md) |
@@ -257,8 +320,11 @@
 | **falacia del defensor** | Con la falacia del fiscal. | [04](../../curriculum/modulos/modulo-04.md) |
 | **falso recuerdo** | No es lo mismo que mentir. | [39](../../curriculum/modulos/modulo-39.md) |
 | **falta de servicio** | La falta personal se atribuye al funcionario y puede concurrir con la del servicio. | [14](../../curriculum/modulos/modulo-14.md) |
+| **fecha electrónica** | fecha cierta, que es el efecto probatorio de la fecha frente a terceros. | [29](../../curriculum/modulos/modulo-29.md) |
 | **feriado anual** | No se pueden cambiar las vacaciones por dinero salvo término del contrato. | [44](../../curriculum/modulos/modulo-44.md) |
+| **fideicomisario** | No confundir con el fiduciario. | [22](../../curriculum/modulos/modulo-22.md) |
 | **fidelidad al texto original** | No confundir con los deberes de lealtad de una relación jurídica. | [05](../../curriculum/modulos/modulo-05.md) |
+| **firma a ruego** | firma por poder, en que se actúa como representante. | [29](../../curriculum/modulos/modulo-29.md) |
 | **firma electrónica simple** | No tiene el mismo valor que la firma electrónica avanzada. | [29](../../curriculum/modulos/modulo-29.md) |
 | **firma ministerial** | Firma «por orden del Presidente»: el ministro firma solo, en los casos autorizados. | [12](../../curriculum/modulos/modulo-12.md) |
 | **firma por orden del Presidente** | Atribución propia del ministro: el acto sigue imputándose a la potestad presidencial. | [12](../../curriculum/modulos/modulo-12.md) |
@@ -282,10 +348,15 @@
 | **funciones municipales privativas** | Funciones compartidas con otros órganos. | [15](../../curriculum/modulos/modulo-15.md) |
 | **fundación** | Se diferencia de la corporación, cuyo elemento esencial son los asociados. | [17](../../curriculum/modulos/modulo-17.md), [88](../../curriculum/modulos/modulo-88.md) |
 | **gabinete ministerial** | Gabinete o despacho de asesores de una autoridad. | [12](../../curriculum/modulos/modulo-12.md) |
+| **garantía real** | Se opone a la garantía personal, como la fianza. | [20](../../curriculum/modulos/modulo-20.md), [22](../../curriculum/modulos/modulo-22.md) |
 | **gestión de interés particular** | Lobby, que se caracteriza por ser remunerado. | [14](../../curriculum/modulos/modulo-14.md), [16](../../curriculum/modulos/modulo-16.md) |
 | **gestor de intereses particulares** | Lobbista, que actúa a cambio de pago. | [14](../../curriculum/modulos/modulo-14.md) |
 | **gobernador regional** | Se confunde con el delegado presidencial, que representa al Presidente y no es electo. | [12](../../curriculum/modulos/modulo-12.md) |
+| **habitación o morada** | No confundir con domicilio ni residencia. | [17](../../curriculum/modulos/modulo-17.md) |
 | **hecho acreditado** | Con la mera alegación. | [03](../../curriculum/modulos/modulo-03.md), [04](../../curriculum/modulos/modulo-04.md) |
+| **hecho alegado** | No confundir con hecho probado. | [25](../../curriculum/modulos/modulo-25.md) |
+| **hecho en sentido amplio** | No confundir con el hecho jurídico, que sí las produce. | [18](../../curriculum/modulos/modulo-18.md), [21](../../curriculum/modulos/modulo-21.md) |
+| **herederos presuntivos** | No confundir con quienes serían sus herederos hoy. | [17](../../curriculum/modulos/modulo-17.md) |
 | **herida contusa** | No confundir con herida cortante. | [38](../../curriculum/modulos/modulo-38.md) |
 | **hijo matrimonial y no matrimonial** | Hoy no hay diferencias de derechos entre ambos. | [23](../../curriculum/modulos/modulo-23.md) |
 | **hipótesis alternativa forense** | No es lo mismo que la hipótesis alternativa de una prueba estadística. | [38](../../curriculum/modulos/modulo-38.md), [93](../../curriculum/modulos/modulo-93.md) |
@@ -293,51 +364,69 @@
 | **huella patente** | No confundir con huella latente. | [37](../../curriculum/modulos/modulo-37.md) |
 | **ideas matrices** | Fundamentos o mensaje: explican el proyecto en términos más amplios. | [12](../../curriculum/modulos/modulo-12.md) |
 | **identidad digital** | Firma electrónica, que vincula a la persona con un documento. | [16](../../curriculum/modulos/modulo-16.md) |
+| **ignorancia** | El error es un conocimiento falso; la ignorancia, la falta de él. | [18](../../curriculum/modulos/modulo-18.md) |
+| **imparcialidad** | independencia, que se refiere a la ausencia de vínculos o presiones que afecten al tercero. | [28](../../curriculum/modulos/modulo-28.md) |
+| **imposibilidad sobrevenida** | No confundir con la imposibilidad original, que impide que la obligación nazca. | [19](../../curriculum/modulos/modulo-19.md) |
 | **impuesto** | Se confunde con tasa, que sí remunera un servicio determinado. | [51](../../curriculum/modulos/modulo-51.md) |
 | **impuesto de primera categoría** | Se distingue del impuesto de segunda categoría, que grava rentas del trabajo. | [51](../../curriculum/modulos/modulo-51.md) |
 | **imputabilidad** | No es sinónimo de culpabilidad: la imputabilidad es solo uno de sus presupuestos. | [30](../../curriculum/modulos/modulo-30.md), [39](../../curriculum/modulos/modulo-39.md) |
 | **imputación (en la teoría del Derecho)** | Con la imputación penal de un hecho a una persona. | [03](../../curriculum/modulos/modulo-03.md), [14](../../curriculum/modulos/modulo-14.md) |
 | **inadmisibilidad de la oferta** | Licitación desierta; y una mala puntuación. | [15](../../curriculum/modulos/modulo-15.md) |
 | **inaplicabilidad por inconstitucionalidad** | Se confunde con la inconstitucionalidad, cuyo efecto es general y elimina la norma. | [11](../../curriculum/modulos/modulo-11.md) |
+| **incapacidad particular** | No confundir con la incapacidad general absoluta o relativa. | [17](../../curriculum/modulos/modulo-17.md) |
+| **incapaz** | No carece de derechos: le falta poder ejercerlos por sí. | [17](../../curriculum/modulos/modulo-17.md), [26](../../curriculum/modulos/modulo-26.md) |
 | **inciso** | Con el numeral o la letra. | [02](../../curriculum/modulos/modulo-02.md), [06](../../curriculum/modulos/modulo-06.md) |
 | **incompatibilidad de normas** | No confundir con las incompatibilidades de cargos. | [08](../../curriculum/modulos/modulo-08.md), [11](../../curriculum/modulos/modulo-11.md), [12](../../curriculum/modulos/modulo-12.md), [15](../../curriculum/modulos/modulo-15.md) |
 | **inconstitucionalidad** | Con la inaplicabilidad, limitada a una gestión concreta. | [01](../../curriculum/modulos/modulo-01.md), [04](../../curriculum/modulos/modulo-04.md), [11](../../curriculum/modulos/modulo-11.md), [14](../../curriculum/modulos/modulo-14.md) |
 | **inconstitucionalidad con efecto general** | Se confunde con la inaplicabilidad, que solo afecta un caso. | [11](../../curriculum/modulos/modulo-11.md) |
 | **inculpado** | Sancionado o condenado. | [14](../../curriculum/modulos/modulo-14.md) |
+| **indemnización moratoria** | No confundir con la compensatoria, que sustituye la prestación. | [19](../../curriculum/modulos/modulo-19.md), [21](../../curriculum/modulos/modulo-21.md) |
 | **indicador de argumento** | Con los indicadores de desempeño. | [04](../../curriculum/modulos/modulo-04.md) |
 | **indicio** | Indicio y prueba no son sinónimos. | [37](../../curriculum/modulos/modulo-37.md) |
 | **indulto** | No es la amnistía, que borra el delito y sus efectos penales. | [31](../../curriculum/modulos/modulo-31.md) |
+| **ineficacia** | No toda ineficacia es nulidad. | [18](../../curriculum/modulos/modulo-18.md) |
 | **inexistencia del acto** | Nulidad o invalidez. | [13](../../curriculum/modulos/modulo-13.md) |
 | **infracción administrativa** | Se confunde con el delito, que lo sanciona un tribunal penal. | [14](../../curriculum/modulos/modulo-14.md) |
 | **infracción tributaria** | No es lo mismo que delito tributario. | [51](../../curriculum/modulos/modulo-51.md) |
 | **inoponibilidad** | Se confunde con la nulidad, pero el acto sigue siendo válido entre las partes. | [18](../../curriculum/modulos/modulo-18.md) |
 | **insistencia del Congreso** | No confundir con el decreto de insistencia administrativo. | [09](../../curriculum/modulos/modulo-09.md), [11](../../curriculum/modulos/modulo-11.md), [12](../../curriculum/modulos/modulo-12.md), [15](../../curriculum/modulos/modulo-15.md) |
 | **inspector fiscal** | Inspector del Trabajo. | [15](../../curriculum/modulos/modulo-15.md) |
+| **instancia** | La casación no constituye instancia. | [26](../../curriculum/modulos/modulo-26.md) |
 | **institución jurídica** | Con una institución en sentido de organismo o entidad. | [01](../../curriculum/modulos/modulo-01.md), [06](../../curriculum/modulos/modulo-06.md) |
 | **Instituciones (manual romano)** | Con las instituciones jurídicas. | [02](../../curriculum/modulos/modulo-02.md) |
 | **instrucción administrativa** | Con el reglamento, que obliga también a terceros. | [01](../../curriculum/modulos/modulo-01.md), [12](../../curriculum/modulos/modulo-12.md), [13](../../curriculum/modulos/modulo-13.md), [14](../../curriculum/modulos/modulo-14.md) |
 | **instrucción general** | La ley o el reglamento, de rango superior. | [16](../../curriculum/modulos/modulo-16.md) |
+| **integración** | No confundir con interpretar, que fija el sentido de lo dicho. | [18](../../curriculum/modulos/modulo-18.md), [20](../../curriculum/modulos/modulo-20.md) |
 | **integración del Derecho** | Con la interpretación, que presupone un texto. | [01](../../curriculum/modulos/modulo-01.md), [02](../../curriculum/modulos/modulo-02.md), [03](../../curriculum/modulos/modulo-03.md), [04](../../curriculum/modulos/modulo-04.md), [05](../../curriculum/modulos/modulo-05.md), [07](../../curriculum/modulos/modulo-07.md), [08](../../curriculum/modulos/modulo-08.md), [09](../../curriculum/modulos/modulo-09.md), [10](../../curriculum/modulos/modulo-10.md), [13](../../curriculum/modulos/modulo-13.md), [14](../../curriculum/modulos/modulo-14.md), [15](../../curriculum/modulos/modulo-15.md) |
 | **inteligencia artificial generativa** | No es una fuente y sus salidas deben verificarse. | [07](../../curriculum/modulos/modulo-07.md) |
+| **interés colectivo** | interés difuso, propio de un grupo indeterminado. | [28](../../curriculum/modulos/modulo-28.md) |
+| **interés colectivo de los consumidores** | No confundir con el interés difuso. | [21](../../curriculum/modulos/modulo-21.md) |
 | **interés legítimo** | Consentimiento, que es otra base. | [16](../../curriculum/modulos/modulo-16.md) |
 | **interés máximo convencional** | Se confunde con la tasa pactada, que debe respetar ese tope. | [54](../../curriculum/modulos/modulo-54.md) |
+| **interés negativo** | No confundir con el interés positivo. | [20](../../curriculum/modulos/modulo-20.md) |
+| **interino** | suplente, que reemplaza a un titular que existe. | [29](../../curriculum/modulos/modulo-29.md) |
+| **internación provisoria** | No confundir con la prisión preventiva de adultos. | [24](../../curriculum/modulos/modulo-24.md) |
 | **interpretación auténtica** | Con la interpretación judicial. | [01](../../curriculum/modulos/modulo-01.md), [09](../../curriculum/modulos/modulo-09.md) |
 | **interpretación conforme a la Constitución** | Con declarar inconstitucional la norma. | [01](../../curriculum/modulos/modulo-01.md), [09](../../curriculum/modulos/modulo-09.md), [10](../../curriculum/modulos/modulo-10.md) |
 | **interpretación extensiva** | Con la analogía, que aplica la regla a un caso no comprendido. | [04](../../curriculum/modulos/modulo-04.md) |
 | **interpretación jurídica** | No equivale a crear libremente una regla. | [09](../../curriculum/modulos/modulo-09.md) |
+| **interrupción de la prescripción** | No confundir con la suspensión, que solo detiene el cómputo. | [19](../../curriculum/modulos/modulo-19.md), [21](../../curriculum/modulos/modulo-21.md), [22](../../curriculum/modulos/modulo-22.md) |
 | **intervalo de confianza** | No es la probabilidad de que ese intervalo concreto contenga el valor. | [93](../../curriculum/modulos/modulo-93.md) |
 | **invalidación de actos administrativos** | Se confunde con la revocación, que se basa en razones de conveniencia. | [13](../../curriculum/modulos/modulo-13.md) |
+| **invención o hallazgo** | No confundir con las especies al parecer perdidas, que tienen dueño. | [22](../../curriculum/modulos/modulo-22.md) |
 | **inventario** | No confundir con el inventario de bienes del derecho sucesorio. | [06](../../curriculum/modulos/modulo-06.md), [08](../../curriculum/modulos/modulo-08.md) |
 | **investigación sumaria** | Sumario administrativo, más formal. | [13](../../curriculum/modulos/modulo-13.md), [14](../../curriculum/modulos/modulo-14.md) |
 | **ius civile** | El ius gentium regía relaciones en que participaban extranjeros. | [02](../../curriculum/modulos/modulo-02.md) |
 | **ius puniendi en sede administrativa** | «Ius puniendi» a secas suele referirse a la potestad penal. | [14](../../curriculum/modulos/modulo-14.md) |
 | **juicio de necesidad** | Con el estado de necesidad. | [03](../../curriculum/modulos/modulo-03.md) |
 | **juicio de valor** | Con el juicio de hecho. | [04](../../curriculum/modulos/modulo-04.md) |
+| **juicio declarativo ordinario** | No confundir con el juicio ejecutivo, que parte de un título. | [19](../../curriculum/modulos/modulo-19.md) |
 | **juicio político** | Juicio penal: no impone por sí una pena. | [12](../../curriculum/modulos/modulo-12.md) |
 | **junta de vigilancia (cuenca)** | No confundir con la junta de vecinos. | [58](../../curriculum/modulos/modulo-58.md) |
 | **jurisconsulto** | Con el juez. | [02](../../curriculum/modulos/modulo-02.md) |
 | **jurisprudencia administrativa** | Jurisprudencia judicial. | [15](../../curriculum/modulos/modulo-15.md) |
 | **justicia distributiva** | Con la justicia correctiva. | [03](../../curriculum/modulos/modulo-03.md) |
+| **justicia restaurativa** | justicia retributiva, centrada en el castigo. | [28](../../curriculum/modulos/modulo-28.md) |
 | **justificación de una decisión** | Con la explicación causal de por qué se decidió. | [04](../../curriculum/modulos/modulo-04.md) |
 | **justificación interna** | Con la justificación externa. | [04](../../curriculum/modulos/modulo-04.md) |
 | **laguna** | Con el silencio deliberado, en que se optó por no regular. | [01](../../curriculum/modulos/modulo-01.md), [04](../../curriculum/modulos/modulo-04.md), [06](../../curriculum/modulos/modulo-06.md) |
@@ -360,6 +449,7 @@
 | **ley interpretativa** | Con la ley modificatoria, que cambia el contenido. | [01](../../curriculum/modulos/modulo-01.md), [02](../../curriculum/modulos/modulo-02.md), [08](../../curriculum/modulos/modulo-08.md), [11](../../curriculum/modulos/modulo-11.md), [12](../../curriculum/modulos/modulo-12.md) |
 | **ley penal en blanco** | No es una ley incompleta o defectuosa: el complemento viene de otra norma. | [30](../../curriculum/modulos/modulo-30.md) |
 | **libertad de información** | Se confunde con la libertad de opinión, que protege las ideas y valoraciones y no la transmisión de hechos. | [10](../../curriculum/modulos/modulo-10.md), [16](../../curriculum/modulos/modulo-16.md) |
+| **libre convicción** | No confundir con la sana crítica, que exige razones y límites lógicos. | [26](../../curriculum/modulos/modulo-26.md) |
 | **licencia de uso** | No es una cesión, que transfiere el derecho. | [62](../../curriculum/modulos/modulo-62.md) |
 | **licencia de uso de datos** | Licencia médica y licencia de conducir. | [16](../../curriculum/modulos/modulo-16.md) |
 | **licitación desierta** | Licitación revocada o anulada. | [15](../../curriculum/modulos/modulo-15.md) |
@@ -368,15 +458,22 @@
 | **limitación de un derecho** | No confundir con la suspensión, que es temporal y excepcional. | [10](../../curriculum/modulos/modulo-10.md), [13](../../curriculum/modulos/modulo-13.md), [14](../../curriculum/modulos/modulo-14.md) |
 | **línea jurisprudencial** | Una sola sentencia no constituye una línea. | [07](../../curriculum/modulos/modulo-07.md) |
 | **lista de referencias** | No confundir con la bibliografía, que puede incluir obras consultadas y no citadas. | [07](../../curriculum/modulos/modulo-07.md) |
+| **litigio** | conflicto, que puede existir sin proceso alguno. | [28](../../curriculum/modulos/modulo-28.md) |
+| **litispendencia** | No confundir con cosa juzgada, que supone un fallo firme. | [26](../../curriculum/modulos/modulo-26.md), [27](../../curriculum/modulos/modulo-27.md) |
 | **livideces cadavéricas** | No confundir con equimosis. | [38](../../curriculum/modulos/modulo-38.md) |
 | **lobbista** | Gestor de intereses particulares, que no recibe remuneración. | [14](../../curriculum/modulos/modulo-14.md), [16](../../curriculum/modulos/modulo-16.md) |
 | **loteo** | No es lo mismo que subdivisión, que no implica abrir nuevas vías públicas. | [59](../../curriculum/modulos/modulo-59.md) |
 | **mandato especial de administración de valores** | Mandato civil común, donde el mandante instruye al mandatario. | [15](../../curriculum/modulos/modulo-15.md) |
+| **manifestación de matrimonio** | No confundir con la manifestación de voluntad en general. | [23](../../curriculum/modulos/modulo-23.md) |
+| **manifestación tácita de voluntad** | No confundir con el silencio. | [18](../../curriculum/modulos/modulo-18.md) |
 | **mapa mental** | No confundir con el mapa conceptual, que nombra cada relación. | [06](../../curriculum/modulos/modulo-06.md) |
 | **materia de ley** | No todo asunto importante es materia de ley. | [12](../../curriculum/modulos/modulo-12.md) |
+| **matriz** | copia autorizada, que la reproduce. | [29](../../curriculum/modulos/modulo-29.md) |
 | **máxima** | No es por sí misma una norma vigente ni una máxima de la experiencia. | [05](../../curriculum/modulos/modulo-05.md) |
 | **mayoría absoluta** | Mayoría relativa o simple: basta obtener más votos que las otras opciones. | [12](../../curriculum/modulos/modulo-12.md), [15](../../curriculum/modulos/modulo-15.md) |
 | **mayoría relativa** | Mayoría absoluta: exige más de la mitad. | [12](../../curriculum/modulos/modulo-12.md) |
+| **Med-Arb** | Arb-Med, en que el arbitraje precede a la mediación. | [28](../../curriculum/modulos/modulo-28.md) |
+| **mediación obligatoria** | voluntariedad del acuerdo, que se mantiene intacta. | [28](../../curriculum/modulos/modulo-28.md) |
 | **medida cautelar** | Medidas provisionales: las dicta la Corte Interamericana y son obligatorias; las cautelares las emite la Comisión. | [67](../../curriculum/modulos/modulo-67.md) |
 | **medida correctiva** | Sanción, que tiene carácter de castigo. | [14](../../curriculum/modulos/modulo-14.md) |
 | **medida disciplinaria de destitución** | Remoción por pérdida de confianza, que no es sanción. | [13](../../curriculum/modulos/modulo-13.md), [14](../../curriculum/modulos/modulo-14.md), [15](../../curriculum/modulos/modulo-15.md) |
@@ -384,9 +481,12 @@
 | **medidas de mitigación, reparación y compensación** | Mitigar, reparar y compensar no son sinónimos. | [57](../../curriculum/modulos/modulo-57.md) |
 | **medidas provisionales** | Las medidas cautelares las otorga la Comisión; las provisionales, la Corte. | [67](../../curriculum/modulos/modulo-67.md) |
 | **mejor alternativa a un acuerdo negociado** | Suele abreviarse como BATNA. | [82](../../curriculum/modulos/modulo-82.md), [95](../../curriculum/modulos/modulo-95.md) |
+| **mera ausencia** | No confundir con la muerte presunta, que requiere declaración judicial. | [17](../../curriculum/modulos/modulo-17.md) |
 | **mera expectativa** | Con el derecho adquirido. | [01](../../curriculum/modulos/modulo-01.md) |
 | **mera tenencia** | No es posesión, porque falta el ánimo de dueño. | [22](../../curriculum/modulos/modulo-22.md) |
 | **miembros en ejercicio** | Miembros presentes, que son solo quienes asisten; y el total de cargos previstos. | [12](../../curriculum/modulos/modulo-12.md) |
+| **migración societaria** | transformación, que cambia el tipo social. | [29](../../curriculum/modulos/modulo-29.md) |
+| **minijuicio** | juicio: no produce sentencia. | [28](../../curriculum/modulos/modulo-28.md) |
 | **moral** | Una conducta inmoral no siempre es ilícita, ni toda conducta ilícita es inmoral. | [01](../../curriculum/modulos/modulo-01.md) |
 | **moral personal** | Con la moral social, compartida por un grupo. | [01](../../curriculum/modulos/modulo-01.md) |
 | **muerte presunta** | Se confunde con la muerte natural, que es el fallecimiento comprobado. | [17](../../curriculum/modulos/modulo-17.md), [25](../../curriculum/modulos/modulo-25.md) |
@@ -398,15 +498,19 @@
 | **negociación distributiva** | Se confunde con la negociación integrativa, que busca ampliar el valor total en juego. | [74](../../curriculum/modulos/modulo-74.md), [95](../../curriculum/modulos/modulo-95.md) |
 | **nepotismo** | No es por sí mismo la denominación de una infracción específica. | [15](../../curriculum/modulos/modulo-15.md) |
 | **net billing** | Generación distribuida (concepto general). | [58](../../curriculum/modulos/modulo-58.md) |
+| **neutralidad** | imparcialidad, que se refiere al trato entre las partes y no al contenido. | [28](../../curriculum/modulos/modulo-28.md) |
 | **neutralidad de red (principio)** | Neutralidad de red, entrada general. | [63](../../curriculum/modulos/modulo-63.md) |
 | **neutralidad religiosa del Estado** | No confundir con la neutralidad de red. | [10](../../curriculum/modulos/modulo-10.md) |
 | **nexo de imputación** | Con la causalidad natural. | [01](../../curriculum/modulos/modulo-01.md) |
+| **nombre propio** | No confundir con el apellido. | [17](../../curriculum/modulos/modulo-17.md) |
 | **norma de calidad ambiental** | Se confunde con la norma de emisión, que regula lo que sale de la fuente emisora. | [57](../../curriculum/modulos/modulo-57.md) |
 | **norma especial** | Con la excepción, noción cercana que se define por apartarse de la regla. | [01](../../curriculum/modulos/modulo-01.md) |
 | **norma fundamental** | No es la Constitución misma. | [03](../../curriculum/modulos/modulo-03.md) |
 | **norma general antielusión** | No sanciona evasión: persigue la elusión, que no es necesariamente delito. | [51](../../curriculum/modulos/modulo-51.md) |
+| **norma supletiva** | Se opone a la norma imperativa. | [20](../../curriculum/modulos/modulo-20.md) |
 | **norma supletoria** | No confundir con una norma «subsidiaria» de otra fuente. | [01](../../curriculum/modulos/modulo-01.md) |
 | **notable abandono de deberes** | Un error aislado o una decisión discutible. | [12](../../curriculum/modulos/modulo-12.md), [15](../../curriculum/modulos/modulo-15.md) |
+| **notificación por cédula** | No confundir con la notificación personal ni por el estado diario. | [26](../../curriculum/modulos/modulo-26.md), [27](../../curriculum/modulos/modulo-27.md) |
 | **núcleo de significado** | No es toda la norma: convive con una zona de penumbra. | [05](../../curriculum/modulos/modulo-05.md) |
 | **nulidad absoluta** | Se diferencia de la nulidad relativa, que sólo protege a ciertos afectados. | [18](../../curriculum/modulos/modulo-18.md) |
 | **nulidad matrimonial** | No es lo mismo que divorcio: la nulidad parte de un defecto original. | [23](../../curriculum/modulos/modulo-23.md) |
@@ -416,18 +520,26 @@
 | **olvido** | No confundir con el derecho al olvido. | [06](../../curriculum/modulos/modulo-06.md) |
 | **omisión impropia** | Se confunde con la omisión propia, que es un delito autónomo de no actuar. | [30](../../curriculum/modulos/modulo-30.md) |
 | **opinio iuris** | Con la mera repetición o cortesía. | [01](../../curriculum/modulos/modulo-01.md) |
+| **oponibilidad** | Su contrario es la inoponibilidad. | [20](../../curriculum/modulos/modulo-20.md), [23](../../curriculum/modulos/modulo-23.md) |
+| **oponibilidad de un acto** | validez, que se refiere a que el acto cumpla sus requisitos. | [29](../../curriculum/modulos/modulo-29.md) |
 | **oración** | Con la proposición. | [04](../../curriculum/modulos/modulo-04.md) |
 | **orden de compra** | Factura, que emite el vendedor. | [15](../../curriculum/modulos/modulo-15.md) |
+| **orden procesal** | laudo, que decide la controversia. | [28](../../curriculum/modulos/modulo-28.md) |
 | **órgano autónomo** | Organismo descentralizado: tiene personalidad propia pero se relaciona con el Presidente y queda sujeto a su supervigilancia. | [12](../../curriculum/modulos/modulo-12.md), [13](../../curriculum/modulos/modulo-13.md) |
 | **orientación sexual** | No es lo mismo que la identidad de género. | [86](../../curriculum/modulos/modulo-86.md) |
+| **pacto comisorio en las garantías** | No confundir con el pacto comisorio de la compraventa. | [20](../../curriculum/modulos/modulo-20.md) |
 | **parte expositiva** | La parte considerativa razona; la expositiva solo relata. | [06](../../curriculum/modulos/modulo-06.md) |
+| **partida** | certificado, que reproduce o resume la partida. | [29](../../curriculum/modulos/modulo-29.md) |
 | **pasivo contingente** | Pasivo cierto ya devengado. | [15](../../curriculum/modulos/modulo-15.md) |
 | **patrimonio contable** | No es lo mismo que el patrimonio como universalidad jurídica. | [53](../../curriculum/modulos/modulo-53.md) |
+| **pena compensatoria** | No se acumula con la prestación, salvo pacto. | [19](../../curriculum/modulos/modulo-19.md) |
 | **pérdida de la nacionalidad** | No confundir con la pérdida de la ciudadanía. | [09](../../curriculum/modulos/modulo-09.md) |
 | **pérdida de oportunidad** | Lucro cesante, que requiere certeza razonable de la ganancia. | [14](../../curriculum/modulos/modulo-14.md) |
 | **permiso fuerte** | Con el permiso débil. | [04](../../curriculum/modulos/modulo-04.md) |
+| **permiso sobre bien público** | No confundir con la concesión, que da derechos más estables. | [17](../../curriculum/modulos/modulo-17.md) |
 | **persona natural** | Se confunde con persona jurídica, que es una entidad creada por el Derecho. | [17](../../curriculum/modulos/modulo-17.md) |
 | **personería jurídica** | Se confunde con la facultad de representar a la persona jurídica, que también suele llamarse personería. | [17](../../curriculum/modulos/modulo-17.md), [88](../../curriculum/modulos/modulo-88.md) |
+| **petición de nulidad** | apelación, que permite revisar lo decidido. | [28](../../curriculum/modulos/modulo-28.md) |
 | **petitorio** | Los fundamentos explican por qué; el petitorio dice qué se pide. | [73](../../curriculum/modulos/modulo-73.md) |
 | **plan de cumplimiento** | Programa de cumplimiento preventivo interno de una empresa. | [14](../../curriculum/modulos/modulo-14.md) |
 | **planificación tributaria** | Distinta de la elusión, que usa artificios para evitar el impuesto. | [51](../../curriculum/modulos/modulo-51.md) |
@@ -435,12 +547,17 @@
 | **plazo** | Se diferencia de la condición, que es incierta. | [18](../../curriculum/modulos/modulo-18.md), [19](../../curriculum/modulos/modulo-19.md) |
 | **plazo fatal** | Plazo no fatal, que permite actuar mientras no se declare la rebeldía u otra consecuencia. | [13](../../curriculum/modulos/modulo-13.md), [15](../../curriculum/modulos/modulo-15.md) |
 | **plebiscito** | Se confunde con consulta ciudadana, que muchas veces no es vinculante. | [84](../../curriculum/modulos/modulo-84.md) |
+| **plena prueba** | Se opone a la semiplena o base de presunción. | [26](../../curriculum/modulos/modulo-26.md) |
 | **pluralismo** | No confundir con el pluralismo jurídico. | [10](../../curriculum/modulos/modulo-10.md), [11](../../curriculum/modulos/modulo-11.md) |
 | **pluralismo normativo** | Con el pluralismo jurídico, referido a órdenes reputados jurídicos. | [03](../../curriculum/modulos/modulo-03.md) |
 | **poder constituyente originario** | Se confunde con el poder constituyente derivado, que solo modifica una Constitución ya existente. | [09](../../curriculum/modulos/modulo-09.md) |
+| **poder especial** | Se opone al poder general. | [18](../../curriculum/modulos/modulo-18.md) |
 | **polisemia** | Distinta de la vaguedad, que es imprecisión de límites. | [05](../../curriculum/modulos/modulo-05.md) |
 | **portabilidad de datos** | Portabilidad numérica en telefonía. | [16](../../curriculum/modulos/modulo-16.md) |
 | **posesión** | Se confunde con la mera tenencia. | [22](../../curriculum/modulos/modulo-22.md) |
+| **posesión definitiva** | No confundir con la posesión provisoria. | [17](../../curriculum/modulos/modulo-17.md) |
+| **posesión notoria del estado civil** | No confundir con la posesión de cosas. | [17](../../curriculum/modulos/modulo-17.md), [23](../../curriculum/modulos/modulo-23.md) |
+| **posesión provisoria** | No confundir con la posesión definitiva, que no tiene esas limitaciones. | [17](../../curriculum/modulos/modulo-17.md) |
 | **posición dominante** | Tener posición dominante no es ilegal; abusar de ella sí. | [56](../../curriculum/modulos/modulo-56.md) |
 | **positivismo excluyente** | Con el positivismo incluyente. | [03](../../curriculum/modulos/modulo-03.md) |
 | **positivismo incluyente** | Con el positivismo excluyente. | [03](../../curriculum/modulos/modulo-03.md) |
@@ -452,19 +569,26 @@
 | **potestad reglamentaria de ejecución** | Potestad reglamentaria autónoma: regula materias fuera del dominio legal. | [12](../../curriculum/modulos/modulo-12.md) |
 | **práctica de recuperación** | Releer da sensación de dominio, pero no comprueba que se pueda recordar. | [06](../../curriculum/modulos/modulo-06.md) |
 | **precisión** | No equivale a claridad: un texto preciso puede ser difícil de entender. | [05](../../curriculum/modulos/modulo-05.md) |
+| **preclusión** | No confundir con la prescripción, que extingue acciones y derechos. | [26](../../curriculum/modulos/modulo-26.md) |
 | **pregunta cargada** | No confundir con la pregunta sugestiva de un interrogatorio. | [07](../../curriculum/modulos/modulo-07.md) |
 | **prelación de fuentes** | Con la prelación de créditos. | [02](../../curriculum/modulos/modulo-02.md) |
 | **premisas convergentes y conjuntas** | Con las premisas independientes. | [04](../../curriculum/modulos/modulo-04.md) |
+| **prenda pretoria** | No confundir con la prenda contractual. | [27](../../curriculum/modulos/modulo-27.md) |
+| **prescripción adquisitiva ordinaria** | No confundir con la extraordinaria. | [22](../../curriculum/modulos/modulo-22.md) |
 | **prescripción extintiva** | Se diferencia de la prescripción adquisitiva, que permite ganar un bien. | [19](../../curriculum/modulos/modulo-19.md), [21](../../curriculum/modulos/modulo-21.md) |
 | **préstamo lingüístico** | No confundir con el calco, que traduce la forma de la palabra. | [05](../../curriculum/modulos/modulo-05.md) |
+| **presunción de culpa contractual** | No confundir con la responsabilidad extracontractual, donde por regla general se prueba la culpa. | [19](../../curriculum/modulos/modulo-19.md), [21](../../curriculum/modulos/modulo-21.md) |
 | **presunción de derecho** | No confundir con la presunción simplemente legal, que sí admite prueba contraria. | [10](../../curriculum/modulos/modulo-10.md) |
 | **presunción de sustracción** | Sentencia penal que declare un delito. | [15](../../curriculum/modulos/modulo-15.md) |
+| **presunción legal** | Se opone a la presunción de derecho. | [26](../../curriculum/modulos/modulo-26.md) |
+| **pretensión** | No confundir con la acción, que es el poder de acudir al tribunal. | [26](../../curriculum/modulos/modulo-26.md) |
 | **pretensión anulatoria** | Acción de plena jurisdicción, que pide además restablecer un derecho o reparar. | [13](../../curriculum/modulos/modulo-13.md) |
 | **prevaricación** | Error judicial: equivocarse no basta para prevaricar. | [12](../../curriculum/modulos/modulo-12.md) |
 | **prima** | No es la prima del derecho civil como ventaja ni un premio. | [55](../../curriculum/modulos/modulo-55.md) |
 | **principio de divisibilidad** | Cláusula de divisibilidad de un contrato. | [16](../../curriculum/modulos/modulo-16.md) |
 | **principio de juridicidad** | Se confunde con la libertad de los particulares, que pueden hacer todo lo que no está prohibido. | [09](../../curriculum/modulos/modulo-09.md), [13](../../curriculum/modulos/modulo-13.md) |
 | **principio de territorialidad** | Con la extraterritorialidad. | [01](../../curriculum/modulos/modulo-01.md) |
+| **principio dispositivo** | Se opone al inquisitivo. | [26](../../curriculum/modulos/modulo-26.md) |
 | **principio jurídico** | Se confunde con regla: la regla se cumple o no; el principio admite grados y ponderación. | [03](../../curriculum/modulos/modulo-03.md) |
 | **principio precautorio** | Se confunde con el principio preventivo, que se aplica cuando el riesgo ya es conocido. | [57](../../curriculum/modulos/modulo-57.md) |
 | **principio preventivo** | No es lo mismo que el principio precautorio, que opera con incertidumbre científica. | [57](../../curriculum/modulos/modulo-57.md) |
@@ -476,7 +600,9 @@
 | **probabilidad conjunta** | No confundir con probabilidad condicional. | [93](../../curriculum/modulos/modulo-93.md) |
 | **procedimiento breve y sumario** | No confundir con el juicio sumario regulado en el procedimiento civil. | [10](../../curriculum/modulos/modulo-10.md) |
 | **procedimiento formulario** | Las acciones de la ley, anteriores, se basaban en declaraciones solemnes y rígidas. | [02](../../curriculum/modulos/modulo-02.md) |
+| **proceso** | No confundir con procedimiento ni con expediente. | [26](../../curriculum/modulos/modulo-26.md) |
 | **promedio** | Promedio y mediana no son lo mismo. | [93](../../curriculum/modulos/modulo-93.md) |
+| **promesa de hecho ajeno** | No confundir con la estipulación en favor de otro. | [20](../../curriculum/modulos/modulo-20.md) |
 | **proposición** | Con la oración. | [04](../../curriculum/modulos/modulo-04.md), [06](../../curriculum/modulos/modulo-06.md), [12](../../curriculum/modulos/modulo-12.md) |
 | **proposición normativa** | Con la norma misma, que no es verdadera ni falsa. | [04](../../curriculum/modulos/modulo-04.md) |
 | **prórroga** | No confundir con la prórroga de competencia. | [10](../../curriculum/modulos/modulo-10.md), [16](../../curriculum/modulos/modulo-16.md) |
@@ -484,9 +610,12 @@
 | **prueba de orientación** | No es una prueba confirmatoria. | [37](../../curriculum/modulos/modulo-37.md), [38](../../curriculum/modulos/modulo-38.md) |
 | **prueba directa** | Se confunde con la prueba indirecta o indiciaria, que exige razonar a partir de otros hechos. | [75](../../curriculum/modulos/modulo-75.md) |
 | **prueba legal o tasada** | Se confunde con la sana crítica, donde el juez valora con reglas de lógica y experiencia. | [75](../../curriculum/modulos/modulo-75.md) |
+| **publicación** | No confundir con promulgación ni con entrada en vigencia. | [17](../../curriculum/modulos/modulo-17.md), [24](../../curriculum/modulos/modulo-24.md), [25](../../curriculum/modulos/modulo-25.md), [27](../../curriculum/modulos/modulo-27.md) |
 | **publicación de las normas** | Con la promulgación, que es el acto que declara la existencia de la ley y ordena cumplirla. | [01](../../curriculum/modulos/modulo-01.md), [05](../../curriculum/modulos/modulo-05.md), [06](../../curriculum/modulos/modulo-06.md), [07](../../curriculum/modulos/modulo-07.md), [08](../../curriculum/modulos/modulo-08.md), [11](../../curriculum/modulos/modulo-11.md), [12](../../curriculum/modulos/modulo-12.md) |
 | **pueblo** | No confundir con pueblo indígena. | [09](../../curriculum/modulos/modulo-09.md) |
+| **punto de retiro** | la mejor alternativa a un acuerdo, que es lo que se hará sin acuerdo; el punto de retiro se deriva de ella. | [28](../../curriculum/modulos/modulo-28.md) |
 | **punto de vista interno** | Con el punto de vista externo. | [03](../../curriculum/modulos/modulo-03.md) |
+| **purga de la hipoteca** | No confundir con la purga de la mora. | [20](../../curriculum/modulos/modulo-20.md), [22](../../curriculum/modulos/modulo-22.md), [25](../../curriculum/modulos/modulo-25.md) |
 | **quina** | Terna, que contiene tres nombres. | [12](../../curriculum/modulos/modulo-12.md) |
 | **quórum para sesionar** | Quórum de aprobación: son los votos favorables necesarios para acordar. | [12](../../curriculum/modulos/modulo-12.md) |
 | **ratificación** | Firma: firmar un tratado no siempre obliga al Estado. | [68](../../curriculum/modulos/modulo-68.md) |
@@ -496,6 +625,7 @@
 | **reapertura del caso** | No es la reapertura de la investigación del proceso penal, que opera antes de la sentencia, ni la revisión de una sentencia firme, que tiene causales propias. | [81](../../curriculum/modulos/modulo-81.md) |
 | **reclamación ambiental** | Recurso administrativo ante la propia autoridad. | [57](../../curriculum/modulos/modulo-57.md) |
 | **reclusión nocturna y reclusión parcial** | No es el arresto domiciliario cautelar, que es una medida previa a la condena. | [31](../../curriculum/modulos/modulo-31.md) |
+| **reconvención judicial** | No confundir con la demanda reconvencional del demandado. | [19](../../curriculum/modulos/modulo-19.md) |
 | **recopilación** | Con la codificación. | [02](../../curriculum/modulos/modulo-02.md) |
 | **recta razón** | Con la opinión personal de cada uno. | [03](../../curriculum/modulos/modulo-03.md) |
 | **recurso de amparo** | Se confunde con el recurso de protección, que ampara otros derechos distintos de la libertad personal. | [10](../../curriculum/modulos/modulo-10.md) |
@@ -513,17 +643,24 @@
 | **regla social** | Con el mero hábito. | [03](../../curriculum/modulos/modulo-03.md) |
 | **reglamento constitucional** | Con el reglamento administrativo. | [02](../../curriculum/modulos/modulo-02.md), [09](../../curriculum/modulos/modulo-09.md) |
 | **regresión ocular** | No confundir con la regresión estadística. | [06](../../curriculum/modulos/modulo-06.md) |
+| **relación** | alegato, en que exponen los abogados de las partes. | [29](../../curriculum/modulos/modulo-29.md) |
 | **remuneración** | No toda suma que paga el empleador es remuneración; ciertas asignaciones expresamente no lo son. | [44](../../curriculum/modulos/modulo-44.md) |
 | **rendición de cuentas** | Cuenta pública, que es un informe político a la ciudadanía. | [15](../../curriculum/modulos/modulo-15.md), [16](../../curriculum/modulos/modulo-16.md) |
 | **renta vitalicia** | Distinta del retiro programado, que sale de la propia cuenta. | [55](../../curriculum/modulos/modulo-55.md), [87](../../curriculum/modulos/modulo-87.md) |
 | **renuncia de derechos** | Con la renuncia al empleo. | [01](../../curriculum/modulos/modulo-01.md) |
+| **renuncia de la prescripción** | No se puede renunciar anticipadamente. | [19](../../curriculum/modulos/modulo-19.md), [23](../../curriculum/modulos/modulo-23.md) |
 | **reparo de cuentas** | Condena, y observación de auditoría sin efecto procesal. | [15](../../curriculum/modulos/modulo-15.md) |
+| **reparo registral** | reparo de cuentas, propio de la fiscalización financiera. | [29](../../curriculum/modulos/modulo-29.md) |
 | **repetibilidad** | No confundir con reproducibilidad. | [38](../../curriculum/modulos/modulo-38.md), [93](../../curriculum/modulos/modulo-93.md) |
+| **repetición de lo pagado** | No significa volver a hacer algo. | [18](../../curriculum/modulos/modulo-18.md), [19](../../curriculum/modulos/modulo-19.md), [20](../../curriculum/modulos/modulo-20.md), [21](../../curriculum/modulos/modulo-21.md) |
 | **requisición** | No confundir con la expropiación. | [10](../../curriculum/modulos/modulo-10.md) |
 | **requisitos alternativos** | Con los requisitos copulativos. | [01](../../curriculum/modulos/modulo-01.md) |
 | **requisitos copulativos** | Con los requisitos alternativos. | [01](../../curriculum/modulos/modulo-01.md) |
 | **resciliación** | Resolución por incumplimiento y rescisión por nulidad relativa. | [15](../../curriculum/modulos/modulo-15.md) |
+| **resciliación o mutuo disenso** | No confundir con la rescisión, que es nulidad relativa. | [20](../../curriculum/modulos/modulo-20.md) |
+| **reserva de garantías en la novación** | Sin pacto, las garantías se extinguen con la deuda antigua. | [19](../../curriculum/modulos/modulo-19.md) |
 | **reserva de información** | No confundir con las reservas a un tratado. | [08](../../curriculum/modulos/modulo-08.md), [10](../../curriculum/modulos/modulo-10.md), [16](../../curriculum/modulos/modulo-16.md) |
+| **reserva mental** | No confundir con la simulación, que es concertada entre las partes. | [18](../../curriculum/modulos/modulo-18.md) |
 | **resolución** | No confundir con la resolución como término de un contrato. | [08](../../curriculum/modulos/modulo-08.md), [13](../../curriculum/modulos/modulo-13.md), [15](../../curriculum/modulos/modulo-15.md) |
 | **responsabilidad del Estado legislador** | Inaplicabilidad o inconstitucionalidad de la ley, que no indemnizan. | [14](../../curriculum/modulos/modulo-14.md) |
 | **responsabilidad extracontractual** | Se diferencia de la contractual, que nace de un contrato incumplido. | [21](../../curriculum/modulos/modulo-21.md) |
@@ -531,8 +668,11 @@
 | **responsabilidad política** | Responsabilidad penal, civil o administrativa, que exigen otras infracciones y procedimientos. | [12](../../curriculum/modulos/modulo-12.md) |
 | **responsabilidad subsidiaria** | No es lo mismo que la solidaria: aquí primero se debe intentar cobrar al deudor principal. | [44](../../curriculum/modulos/modulo-44.md) |
 | **responsabilidad ulterior** | No confundir con la censura previa. | [10](../../curriculum/modulos/modulo-10.md) |
+| **retardo** | No confundir con la mora. | [19](../../curriculum/modulos/modulo-19.md) |
 | **retención de impuestos** | Distinta del pago provisional, que hace el propio contribuyente. | [51](../../curriculum/modulos/modulo-51.md) |
 | **retroactividad** | Con el efecto inmediato, que rige hacia el futuro. | [01](../../curriculum/modulos/modulo-01.md), [05](../../curriculum/modulos/modulo-05.md), [08](../../curriculum/modulos/modulo-08.md), [11](../../curriculum/modulos/modulo-11.md) |
+| **revelación del árbitro** | recusación, que es la solicitud de apartar al árbitro. | [28](../../curriculum/modulos/modulo-28.md) |
+| **revocación del mandato** | No confundir con la renuncia, que viene del mandatario. | [20](../../curriculum/modulos/modulo-20.md) |
 | **riesgo inherente** | Riesgo creado por negligencia. | [14](../../curriculum/modulos/modulo-14.md) |
 | **riesgo moral** | Distinto de la selección adversa, que ocurre antes de contratar. | [55](../../curriculum/modulos/modulo-55.md), [91](../../curriculum/modulos/modulo-91.md) |
 | **riesgo relativo** | No confundir con el riesgo absoluto. | [93](../../curriculum/modulos/modulo-93.md) |
@@ -542,10 +682,12 @@
 | **sala de una cámara** | No confundir con las salas de un tribunal. | [08](../../curriculum/modulos/modulo-08.md), [11](../../curriculum/modulos/modulo-11.md), [12](../../curriculum/modulos/modulo-12.md) |
 | **sanción** | Con la coerción, que es la posibilidad de imponerla por la fuerza legítima. | [01](../../curriculum/modulos/modulo-01.md), [03](../../curriculum/modulos/modulo-03.md), [12](../../curriculum/modulos/modulo-12.md) |
 | **sanción tácita** | Sanción expresa, y veto u observaciones. | [12](../../curriculum/modulos/modulo-12.md) |
+| **saneamiento del vicio** | No confundir con el saneamiento de la evicción o de los vicios redhibitorios. | [17](../../curriculum/modulos/modulo-17.md), [18](../../curriculum/modulos/modulo-18.md), [19](../../curriculum/modulos/modulo-19.md), [20](../../curriculum/modulos/modulo-20.md) |
 | **sector público** | Estado en sentido amplio: la definición legal puede excluir entidades estatales. | [12](../../curriculum/modulos/modulo-12.md) |
 | **sentencia de término** | Con la sentencia ejecutoriada. | [01](../../curriculum/modulos/modulo-01.md) |
 | **separación judicial** | El matrimonio sigue vigente: no se pueden casar de nuevo. | [23](../../curriculum/modulos/modulo-23.md) |
 | **servidumbre de acueducto** | Servidumbre de tránsito, que permite pasar personas o vehículos. | [58](../../curriculum/modulos/modulo-58.md), [65](../../curriculum/modulos/modulo-65.md) |
+| **servidumbre predial** | No confundir con una obligación personal entre vecinos. | [22](../../curriculum/modulos/modulo-22.md) |
 | **sesgo de automatización** | Sesgo algorítmico: es un defecto del sistema, no de quien lo usa. | [13](../../curriculum/modulos/modulo-13.md), [14](../../curriculum/modulos/modulo-14.md), [15](../../curriculum/modulos/modulo-15.md), [16](../../curriculum/modulos/modulo-16.md) |
 | **sesgo de resultado** | El sesgo retrospectivo afecta la percepción de previsibilidad; el de resultado, el juicio sobre la calidad de la decisión. | [81](../../curriculum/modulos/modulo-81.md) |
 | **sesgo de visión de túnel** | El sesgo de confirmación es el mecanismo mental; la visión de túnel es su efecto sostenido sobre toda una investigación. | [36](../../curriculum/modulos/modulo-36.md), [39](../../curriculum/modulos/modulo-39.md), [81](../../curriculum/modulos/modulo-81.md) |
@@ -554,23 +696,31 @@
 | **silencio de la ley** | Con el silencio administrativo. | [01](../../curriculum/modulos/modulo-01.md) |
 | **silencio deliberado del legislador** | Con la laguna normativa. | [01](../../curriculum/modulos/modulo-01.md) |
 | **simulación tributaria** | Se confunde con elusión; la simulación implica ocultar la realidad del acto. | [51](../../curriculum/modulos/modulo-51.md) |
+| **sin reconocer derecho** | reconocimiento de deuda, que puede interrumpir la prescripción. Se usa también la expresión sin perjuicio. | [28](../../curriculum/modulos/modulo-28.md) |
 | **sistema de capitalización individual** | Se distingue del reparto, donde los aportes de los trabajadores activos financian las pensiones vigentes. | [46](../../curriculum/modulos/modulo-46.md), [87](../../curriculum/modulos/modulo-87.md) |
 | **sistema normativo dinámico** | Con el sistema estático. | [03](../../curriculum/modulos/modulo-03.md) |
 | **soberano (teoría del Derecho)** | Con la soberanía como atributo del Estado. | [03](../../curriculum/modulos/modulo-03.md) |
 | **sobreseimiento temporal** | No es el sobreseimiento definitivo, que cierra el caso en forma permanente. | [33](../../curriculum/modulos/modulo-33.md) |
+| **socio comanditario** | Se opone al socio gestor. | [20](../../curriculum/modulos/modulo-20.md) |
 | **soft law** | Derecho vinculante: el soft law no obliga por sí mismo. | [66](../../curriculum/modulos/modulo-66.md), [68](../../curriculum/modulos/modulo-68.md) |
 | **solidez de un argumento** | Con la validez lógica. | [04](../../curriculum/modulos/modulo-04.md) |
 | **solvencia** | No es igual a liquidez, que mira solo el corto plazo. | [53](../../curriculum/modulos/modulo-53.md), [54](../../curriculum/modulos/modulo-54.md) |
 | **subordinación o dependencia** | No equivale a exclusividad ni a horario fijo; se aprecia por un conjunto de indicios. | [44](../../curriculum/modulos/modulo-44.md) |
 | **subsanar** | Convalidar: validar lo viciado, a veces sin corregir nada materialmente. | [11](../../curriculum/modulos/modulo-11.md), [16](../../curriculum/modulos/modulo-16.md) |
 | **subsecretaría** | Ministerio: la subsecretaría es parte de él. | [12](../../curriculum/modulos/modulo-12.md) |
+| **sucesión por cabezas** | Se opone a la sucesión por estirpes. | [25](../../curriculum/modulos/modulo-25.md) |
+| **sucesor a título singular** | No confundir con el heredero, sucesor a título universal. | [20](../../curriculum/modulos/modulo-20.md) |
 | **sucesos mutuamente excluyentes** | No son lo mismo que sucesos independientes. | [93](../../curriculum/modulos/modulo-93.md) |
 | **sufragio censitario** | Con el sufragio universal. | [02](../../curriculum/modulos/modulo-02.md) |
 | **sujeción** | Con el deber, que exige una conducta propia. | [01](../../curriculum/modulos/modulo-01.md) |
 | **suministro de trabajadores** | Se distingue de la subcontratación porque aquí el trabajador se integra a la organización de la usuaria. | [44](../../curriculum/modulos/modulo-44.md) |
 | **supervigilancia** | No confundir con la tutela ni con el control jerárquico. | [10](../../curriculum/modulos/modulo-10.md), [13](../../curriculum/modulos/modulo-13.md) |
+| **suplente** | interino, que sirve un cargo vacante. | [29](../../curriculum/modulos/modulo-29.md) |
 | **supresión de datos** | Anonimización, que conserva la información sin identificar a la persona. | [16](../../curriculum/modulos/modulo-16.md) |
 | **supuesto implícito** | Con el supuesto de hecho de una norma. | [04](../../curriculum/modulos/modulo-04.md), [07](../../curriculum/modulos/modulo-07.md), [12](../../curriculum/modulos/modulo-12.md), [14](../../curriculum/modulos/modulo-14.md), [15](../../curriculum/modulos/modulo-15.md) |
+| **suspensión condicional de la dictación de sentencia** | No confundir con la suspensión condicional del procedimiento penal. | [24](../../curriculum/modulos/modulo-24.md) |
+| **sustitución vulgar** | No confundir con la sustitución fideicomisaria. | [25](../../curriculum/modulos/modulo-25.md) |
+| **tácita reconducción** | No basta la mera retención de la cosa. | [20](../../curriculum/modulos/modulo-20.md) |
 | **tasa** | No es lo mismo que impuesto: este no tiene contraprestación directa. | [51](../../curriculum/modulos/modulo-51.md) |
 | **tasa impositiva** | No confundir con la tasa como tributo por un servicio. | [51](../../curriculum/modulos/modulo-51.md) |
 | **teoría del interés de los derechos** | Con la teoría de la voluntad. | [03](../../curriculum/modulos/modulo-03.md) |
@@ -584,9 +734,12 @@
 | **tesis de la separación** | No niega que existan relaciones contingentes entre Derecho y moral. | [03](../../curriculum/modulos/modulo-03.md) |
 | **tesis o memoria de título** | No confundir con la memoria entendida como recuerdo ni con la memoria anual de una entidad. | [06](../../curriculum/modulos/modulo-06.md), [07](../../curriculum/modulos/modulo-07.md) |
 | **testigo experto** | No confundir con perito. | [34](../../curriculum/modulos/modulo-34.md) |
+| **testigo instrumental** | No confundir con el testigo que declara en juicio sobre hechos. | [25](../../curriculum/modulos/modulo-25.md) |
+| **testimonio de un documento** | testimonio de un testigo, que es su declaración. | [29](../../curriculum/modulos/modulo-29.md) |
 | **texto consolidado** | Texto refundido, que se dicta formalmente con habilitación para sistematizar normas. | [12](../../curriculum/modulos/modulo-12.md) |
 | **texto vigente** | Con el texto histórico. | [02](../../curriculum/modulos/modulo-02.md) |
 | **tipo infraccional** | Tipo penal, propio de los delitos. | [14](../../curriculum/modulos/modulo-14.md) |
+| **titular del cargo** | suplente e interino. | [29](../../curriculum/modulos/modulo-29.md) |
 | **trabajador** | No todo el que presta servicios es trabajador: quien trabaja de forma independiente no lo es. | [44](../../curriculum/modulos/modulo-44.md) |
 | **trabajador a honorarios** | Firmar como honorarios no impide ser, de hecho, un trabajador con derechos laborales. | [44](../../curriculum/modulos/modulo-44.md) |
 | **tradición continental** | «Derecho civil» como familia jurídica no es lo mismo que la rama del derecho civil. | [01](../../curriculum/modulos/modulo-01.md) |
@@ -601,21 +754,27 @@
 | **tratos crueles, inhumanos o degradantes** | No confundir con la tortura, que exige elementos más estrictos. | [10](../../curriculum/modulos/modulo-10.md) |
 | **tributo** | No todo tributo es impuesto: la tasa se paga por un servicio específico recibido. | [51](../../curriculum/modulos/modulo-51.md) |
 | **tutela** | No confundir con la acción constitucional de tutela, que protege derechos fundamentales. | [23](../../curriculum/modulos/modulo-23.md) |
+| **última versión** | No confundir con la versión vigente a la fecha de los hechos. | [22](../../curriculum/modulos/modulo-22.md), [27](../../curriculum/modulos/modulo-27.md) |
 | **ultractividad** | No confundir con la retroactividad, en que la norma nueva rige hechos anteriores. | [07](../../curriculum/modulos/modulo-07.md) |
 | **unidad de control municipal** | Contraloría General de la República, que es un control externo. | [15](../../curriculum/modulos/modulo-15.md) |
+| **unidad de fomento** | No confundir con la unidad tributaria mensual. | [20](../../curriculum/modulos/modulo-20.md) |
 | **unidad tributaria anual** | Unidad tributaria mensual. | [14](../../curriculum/modulos/modulo-14.md) |
 | **universalismo** | Con el relativismo cultural. | [03](../../curriculum/modulos/modulo-03.md) |
 | **uso social** | Con la costumbre jurídica. | [01](../../curriculum/modulos/modulo-01.md) |
 | **vaguedad** | Se confunde con ambigüedad, que es tener más de un sentido. | [05](../../curriculum/modulos/modulo-05.md) |
 | **validez de la norma** | Validez, vigencia y eficacia son cosas distintas. | [01](../../curriculum/modulos/modulo-01.md), [03](../../curriculum/modulos/modulo-03.md) |
 | **validez jurídica** | Con la eficacia, que es su cumplimiento real. | [01](../../curriculum/modulos/modulo-01.md), [03](../../curriculum/modulos/modulo-03.md), [04](../../curriculum/modulos/modulo-04.md), [09](../../curriculum/modulos/modulo-09.md) |
+| **valor esperado** | resultado más probable, que es solo uno de los escenarios. | [28](../../curriculum/modulos/modulo-28.md) |
 | **valor p** | No es la probabilidad de que la hipótesis nula sea cierta. | [93](../../curriculum/modulos/modulo-93.md) |
 | **valor por dinero** | Menor precio. | [15](../../curriculum/modulos/modulo-15.md) |
 | **verosimilitud** | No confundir con la razón de verosimilitud estadística. | [09](../../curriculum/modulos/modulo-09.md) |
+| **versión consolidada** | texto refundido, fijado oficialmente por la autoridad habilitada. | [29](../../curriculum/modulos/modulo-29.md) |
+| **versión vigente** | No confundir con la última versión publicada, que puede no regir todavía. | [17](../../curriculum/modulos/modulo-17.md) |
 | **versiones de una norma** | La última versión no necesariamente rige el caso. | [08](../../curriculum/modulos/modulo-08.md) |
 | **victimización primaria** | No es lo mismo que la secundaria, que causa la respuesta institucional. | [39](../../curriculum/modulos/modulo-39.md) |
 | **vigencia** | Se confunde con validez, que mira si la norma fue bien creada, y con eficacia, que mira si realmente se cumple. | [01](../../curriculum/modulos/modulo-01.md), [08](../../curriculum/modulos/modulo-08.md) |
 | **vista fiscal** | Vista de la causa en un tribunal, y resolución sancionatoria. | [14](../../curriculum/modulos/modulo-14.md) |
+| **voluntariedad** | obligatoriedad de intentar la mediación: puede exigirse asistir, pero no acordar. | [28](../../curriculum/modulos/modulo-28.md) |
 | **voto de censura** | Interpelación, que solo exige respuestas; no opera así respecto del Presidente chileno. | [12](../../curriculum/modulos/modulo-12.md) |
 | **voto de censura constructivo** | Censura simple, que derriba sin proponer reemplazo. | [12](../../curriculum/modulos/modulo-12.md) |
 | **voto disidente** | El voto de prevención comparte la decisión, pero por razones distintas o adicionales. | [06](../../curriculum/modulos/modulo-06.md) |

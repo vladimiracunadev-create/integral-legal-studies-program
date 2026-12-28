@@ -16,11 +16,11 @@
 
 ⛔ · [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md) · [B →](letra-b.md)
 
-[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
+[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [K](letra-k.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**388 términos**, con la versión simple y la técnica.
+**469 términos**, con la versión simple y la técnica.
 
 ### a maiore ad minus
 
@@ -35,6 +35,13 @@ Especie de argumento a fortiori que extiende una prohibición a una conducta de 
 
 - **En simple:** Si está prohibido lo menor, también lo mayor.
 - **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### abandono de bienes
+
+Facultad de poner bienes a disposición de los acreedores o legatarios para exonerarse de responder más allá de ellos, en los casos legales.
+
+- **En simple:** Entregar bienes a los acreedores para liberarse.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
 
 ### abandono de personas mayores
 
@@ -99,6 +106,13 @@ Abogado dependiente de una organización que presta asesoría jurídica permanen
 - **En simple:** Abogado que trabaja dentro de una empresa y asesora a su organización.
 - **Módulos:** [76](../../curriculum/modulos/modulo-76.md), [78](../../curriculum/modulos/modulo-78.md)
 
+### abono de firmas
+
+Reconocimiento que hacen personas que conocen la letra o firma de quien no puede comparecer, para acreditar su autenticidad.
+
+- **En simple:** Declarar que una firma es auténtica por conocerla.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
 ### abono de tiempo
 
 Cómputo, en la sentencia, del tiempo que el condenado estuvo privado de libertad en la causa, que se abona a la pena impuesta.
@@ -162,12 +176,26 @@ Corporación del Poder Judicial encargada de la formación y perfeccionamiento d
 - **En simple:** Institución que forma a quienes quieren ser jueces y capacita a los que ya lo son.
 - **Módulos:** [76](../../curriculum/modulos/modulo-76.md)
 
+### acarreador
+
+Parte del contrato de transporte que se obliga a conducir personas o cosas de un lugar a otro por un precio.
+
+- **En simple:** Quien se encarga de transportar cosas o personas.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### acatamiento
 
 Conformidad externa de la conducta con lo que una norma dispone, con independencia de la adhesión del sujeto.
 
 - **En simple:** Comportarse como exige la norma, sea cual sea el motivo.
 - **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
+### accederse provisionalmente
+
+Otorgamiento anticipado y provisional de la pretensión, sujeto a lo que se resuelva en la sentencia.
+
+- **En simple:** Conceder lo pedido por adelantado y revisable.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
 ### accesibilidad judicial
 
@@ -273,6 +301,13 @@ Acción judicial destinada a proteger el interés colectivo o difuso de consumid
 
 - **En simple:** Demanda que defiende los intereses de muchos consumidores afectados por una misma situación.
 - **Módulos:** [56](../../curriculum/modulos/modulo-56.md)
+
+### acción de cosa juzgada
+
+Acción que corresponde a quien obtuvo en el juicio para exigir el cumplimiento de lo resuelto.
+
+- **En simple:** Poder pedir que se cumpla lo ya fallado.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### acción de dominio
 
@@ -387,6 +422,13 @@ Acción que ejerce el Ministerio Público respecto de los delitos de persecució
 - **En simple:** Es la acción para perseguir delitos que el Estado investiga por sí mismo, sin que lo pida la víctima.
 - **Módulos:** [33](../../curriculum/modulos/modulo-33.md)
 
+### acción popular
+
+Acción concedida a cualquiera del pueblo para proteger un interés general, como el uso de bienes públicos o evitar un daño.
+
+- **En simple:** Acción que puede presentar cualquier persona.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md), [22](../../curriculum/modulos/modulo-22.md)
+
 ### acción posesoria
 
 Acción judicial que protege la posesión de bienes raíces o derechos reales constituidos sobre ellos.
@@ -400,6 +442,14 @@ Acción que puede deducirse por cualquier persona cuando un precepto ya fue decl
 
 - **En simple:** Reclamo que cualquier persona puede presentar para pedir que una norma ya declarada inaplicable salga del ordenamiento.
 - **Módulos:** [11](../../curriculum/modulos/modulo-11.md)
+
+### acción redhibitoria
+
+Acción del comprador para que se rescinda la venta o se rebaje el precio por vicios ocultos de la cosa vendida.
+
+- **En simple:** Acción para deshacer la venta por defectos ocultos.
+- **No confundir con:** No confundir con la evicción, que afecta el derecho sobre la cosa.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### acción reivindicatoria
 
@@ -415,12 +465,26 @@ Acción que busca dejar sin efecto actos del deudor realizados en perjuicio de l
 - **En simple:** Demanda para anular actos del deudor que dejaron sin bienes a los acreedores.
 - **Módulos:** [50](../../curriculum/modulos/modulo-50.md)
 
+### acciones compatibles
+
+Pretensiones que no se excluyen entre sí y pueden deducirse conjuntamente.
+
+- **En simple:** Las que pueden acogerse a la vez.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
 ### acciones preferentes
 
 Acciones que otorgan privilegios económicos o políticos respecto de las ordinarias, como preferencia en el reparto de utilidades o en la liquidación, según lo que establezcan los estatutos.
 
 - **En simple:** Acciones que dan ventajas, como cobrar primero.
 - **Módulos:** [49](../../curriculum/modulos/modulo-49.md)
+
+### acciones subsidiarias
+
+Pretensiones, incluso incompatibles, deducidas una en defecto de la otra.
+
+- **En simple:** La segunda se examina solo si se rechaza la primera.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### accionista
 
@@ -436,6 +500,13 @@ Persona o grupo que, por su participación o acuerdos, puede influir decisivamen
 - **En simple:** Accionista que decide en la práctica los rumbos de la sociedad.
 - **Módulos:** [47](../../curriculum/modulos/modulo-47.md)
 
+### aceleración
+
+Exigibilidad anticipada del total del saldo pendiente ante el incumplimiento de una cuota u otra condición pactada o legal.
+
+- **En simple:** Si dejas de pagar, se puede cobrar de una vez todo lo que falta.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### aceptación
 
 Manifestación de voluntad por la cual el destinatario de la oferta adhiere a ella, perfeccionando el consentimiento.
@@ -448,6 +519,41 @@ Manifestación de voluntad por la cual el destinatario de la oferta adhiere a el
 Acto por el cual el asignatario manifiesta su voluntad de recibir la herencia, de forma expresa o tácita, con efecto retroactivo al momento de la delación.
 
 - **En simple:** Decisión de recibir la herencia.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### aceptación expresa de herencia
+
+Aceptación que consiste en tomar el título de heredero en un instrumento o acto de tramitación judicial.
+
+- **En simple:** Aceptar tomando derechamente la calidad de heredero.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### aceptación tácita
+
+Aceptación que se deduce de una conducta que revela inequívocamente la voluntad de asentir, como comenzar a ejecutar.
+
+- **En simple:** Aceptar actuando, sin decirlo.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md), [25](../../curriculum/modulos/modulo-25.md)
+
+### acervo
+
+Conjunto de bienes de la sucesión, que puede considerarse bruto, ilíquido, líquido o con agregaciones.
+
+- **En simple:** La masa de bienes que se toma en cuenta para repartir la herencia.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### acervo imaginario
+
+Masa teórica formada agregando al acervo líquido ciertas donaciones, para calcular legítimas y mejoras.
+
+- **En simple:** Cálculo que suma donaciones hechas en vida para proteger a los herederos forzosos.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### acervo líquido
+
+Masa que resulta de deducir del conjunto de bienes del causante las bajas generales, y sobre la que disponen el testador o la ley.
+
+- **En simple:** Lo que queda de la herencia después de los descuentos.
 - **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
 
 ### acomodo razonable por creencias
@@ -485,6 +591,13 @@ Requerimientos de carácter sexual no consentidos, hechos por una persona y que 
 - **En simple:** Es el requerimiento sexual no deseado hecho por alguien, en especial en el trabajo, que perjudica a quien lo recibe.
 - **Módulos:** [32](../../curriculum/modulos/modulo-32.md), [44](../../curriculum/modulos/modulo-44.md), [86](../../curriculum/modulos/modulo-86.md)
 
+### acrecimiento
+
+Derecho por el que la porción del coasignatario que falta se agrega a la de los llamados conjuntamente con él.
+
+- **En simple:** Que la parte de uno que falta aumente la de los demás.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
 ### acreditación de laboratorio
 
 Atestación por un organismo competente de que un laboratorio cumple requisitos técnicos y de gestión para un alcance determinado.
@@ -519,6 +632,13 @@ Sujeto activo de una obligación, titular del derecho a exigir la prestación al
 
 - **En simple:** La persona que tiene derecho a exigir que se le cumpla una obligación.
 - **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
+
+### acreedor prendario
+
+Titular del derecho real de prenda, que puede hacer realizar la cosa para pagarse con preferencia.
+
+- **En simple:** Acreedor que tiene una prenda como seguridad.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### acróstico o sigla mnemotécnica
 
@@ -569,6 +689,14 @@ Documento que registra el acuerdo total o parcial o la falta de acuerdo de una m
 - **En simple:** Documento que deja constancia del resultado de la mediación.
 - **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
+### acta notarial
+
+Instrumento en que el notario certifica hechos que presencia o le constan, a requerimiento de un interesado.
+
+- **En simple:** Constancia escrita de lo que el notario vio o le consta.
+- **No confundir con:** escritura pública, que contiene declaraciones de voluntad de los otorgantes.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
+
 ### actio romana
 
 Remedio procesal reconocido para un tipo determinado de reclamación, en torno al cual se estructuró buena parte del pensamiento jurídico romano.
@@ -605,6 +733,13 @@ Conjunto de bienes y derechos avaluables en dinero de que es titular una persona
 - **En simple:** Son los bienes y derechos que alguien tiene a su favor.
 - **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
+### activo y pasivo
+
+Componentes del patrimonio: el activo reúne bienes y derechos, y el pasivo, las obligaciones que lo gravan.
+
+- **En simple:** Los bienes y las deudas de un patrimonio.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
 ### acto a título gratuito
 
 Acto que sólo tiene por objeto la utilidad de una de las partes, sufriendo la otra el gravamen.
@@ -640,6 +775,13 @@ Presupuesto del recurso de protección. Es ilegal el acto contrario a la ley y a
 - **En simple:** Una decisión que no tiene base en la ley o que es caprichosa e injusta.
 - **No confundir con:** Se confunde con inconstitucional: la protección requiere que se afecte un derecho protegido, no basta la mera ilegalidad.
 - **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
+### acto conservativo
+
+Actuación destinada a preservar bienes o derechos, que no implica por sí sola aceptar la herencia.
+
+- **En simple:** Acto que cuida los bienes sin disponer de ellos.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
 
 ### acto constitutivo
 
@@ -740,6 +882,13 @@ Acto administrativo que amplía la esfera jurídica del destinatario, reconocien
 - **No confundir con:** Acto de gravamen.
 - **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
 
+### acto humano
+
+Comportamiento atribuible a la voluntad de una persona, que puede o no producir efectos jurídicos.
+
+- **En simple:** Conducta voluntaria de una persona.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
 ### acto jurídico
 
 Manifestación de voluntad realizada con la intención de crear, modificar o extinguir derechos, y que el ordenamiento reconoce con ese efecto.
@@ -768,6 +917,13 @@ Acto cuyos efectos se verifican a partir del fallecimiento de su autor, siendo e
 - **En simple:** Es el que produce efectos recién cuando la persona fallece, como un testamento.
 - **Módulos:** [18](../../curriculum/modulos/modulo-18.md), [25](../../curriculum/modulos/modulo-25.md)
 
+### acto procesal
+
+Actuación de las partes, del tribunal o de terceros que crea, modifica o extingue situaciones dentro del proceso.
+
+- **En simple:** Acto que produce efectos en un juicio.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
 ### acto terminal
 
 Acto administrativo que pone fin al procedimiento resolviendo la cuestión principal, a diferencia de las actuaciones intermedias que lo preparan.
@@ -775,6 +931,13 @@ Acto administrativo que pone fin al procedimiento resolviendo la cuestión princ
 - **En simple:** La decisión que resuelve el fondo y cierra un procedimiento.
 - **No confundir con:** Acto de trámite.
 - **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
+
+### actor
+
+Parte que ejerce la acción y formula la pretensión en un proceso, también llamada demandante.
+
+- **En simple:** Quien demanda.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### actos judiciales no contenciosos
 
@@ -790,6 +953,13 @@ Conductas anteriores al comienzo de ejecución del delito. Por regla general son
 - **En simple:** Son los pasos previos, como planear o conseguir herramientas, que normalmente no se castigan.
 - **Módulos:** [30](../../curriculum/modulos/modulo-30.md)
 
+### actuación de oficio
+
+Actuación que un tribunal o autoridad realiza por propia iniciativa, sin requerimiento de parte, cuando la ley lo autoriza.
+
+- **En simple:** Cuando un juez o autoridad actúa sin que nadie se lo pida.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
 ### actualización normativa
 
 Verificación de vigencia y modificaciones de normas y jurisprudencia aplicables.
@@ -797,12 +967,27 @@ Verificación de vigencia y modificaciones de normas y jurisprudencia aplicables
 - **En simple:** Revisión de qué cambios en leyes o fallos afectan un tema.
 - **Módulos:** [83](../../curriculum/modulos/modulo-83.md)
 
+### actuario
+
+Persona que autoriza las actuaciones de un procedimiento, especialmente arbitral, haciendo las veces de ministro de fe.
+
+- **En simple:** Quien da fe de lo actuado en un juicio cuando no hay ministro de fe.
+- **No confundir con:** actuario de seguros, profesional que calcula riesgos.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### acuerdo completo y suficiente
 
 Convenio entre los cónyuges que regula de manera equitativa sus relaciones mutuas y con los hijos, especialmente cuidado personal, relación directa y regular, alimentos y, en su caso, compensación económica; el tribunal controla su suficiencia.
 
 - **En simple:** Acuerdo que regula bien todo lo importante tras la separación.
 - **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
+### acuerdo de arbitraje
+
+Convenio por el que las partes someten a arbitraje controversias presentes o futuras; comprende tanto la cláusula contractual como el pacto posterior.
+
+- **En simple:** El pacto de resolver una disputa con árbitros y no con jueces.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### acuerdo de confidencialidad
 
@@ -860,6 +1045,14 @@ Actividad de cultivo de especies hidrobiológicas en cuerpos de agua o instalaci
 - **En simple:** Cultivo de peces, algas y mariscos.
 - **Módulos:** [90](../../curriculum/modulos/modulo-90.md)
 
+### acumulación de acciones
+
+Ejercicio conjunto de dos o más acciones en un mismo libelo, cuando son compatibles o se proponen en subsidio.
+
+- **En simple:** Reunir varias peticiones en una sola demanda.
+- **No confundir con:** No confundir con la acumulación de autos.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
 ### acumulación de autos
 
 Incidente por el que se reúnen en un solo tribunal procesos separados que tienen relación entre sí, para ser fallados conjuntamente.
@@ -916,6 +1109,14 @@ Acto administrativo que selecciona al oferente ganador de una licitación según
 - **En simple:** La decisión de entregar el contrato a la oferta elegida.
 - **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
 
+### adjunción
+
+Especie de accesión de mueble a mueble en que cosas de distintos dueños se juntan pudiendo separarse y subsistir cada una.
+
+- **En simple:** Unión de dos cosas muebles de distintos dueños que siguen distinguibles.
+- **No confundir con:** No confundir con la mezcla, en que las materias se confunden.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+
 ### administración de la sociedad conyugal
 
 Facultad que la ley entrega, por regla general, al marido para administrar los bienes sociales y los de la mujer, con limitaciones y autorizaciones; su régimen está en revisión normativa, por lo que debe consultarse el texto vigente.
@@ -965,6 +1166,13 @@ Persona natural o jurídica designada para administrar los bienes comunes y cobr
 
 - **En simple:** Persona encargada de gestionar el edificio o condominio.
 - **Módulos:** [59](../../curriculum/modulos/modulo-59.md)
+
+### administrador de la sociedad conyugal
+
+Cónyuge a quien la ley encarga la administración de los bienes sociales y propios del otro, con limitaciones en ciertos actos.
+
+- **En simple:** Quien gestiona los bienes de la sociedad conyugal.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
 ### administrador de tribunal
 
@@ -1031,6 +1239,13 @@ Persona que, en la edad legalmente fijada, es responsable penalmente bajo un ré
 - **En simple:** Joven que cometió un delito y es juzgado por un sistema especial.
 - **Módulos:** [43](../../curriculum/modulos/modulo-43.md)
 
+### adolescente para la ley penal juvenil
+
+Persona que, al iniciarse la ejecución del delito, es mayor de catorce y menor de dieciocho años, sujeta a responsabilidad penal especial.
+
+- **En simple:** Persona que puede responder penalmente bajo un régimen especial por su edad.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+
 ### adopción
 
 Institución que crea vínculo filial entre adoptante y adoptado, con los efectos de filiación y por resolución judicial, orientada al interés superior del niño.
@@ -1073,12 +1288,26 @@ Servicio nacional encargado de fiscalizar el ingreso y salida de mercancías, co
 - **En simple:** Servicio público que controla lo que entra y sale del país y cobra los derechos correspondientes.
 - **Módulos:** [52](../../curriculum/modulos/modulo-52.md)
 
+### adulterio
+
+Infracción del deber de fidelidad por la unión sexual de un cónyuge con persona distinta del otro.
+
+- **En simple:** Relación sexual de una persona casada con alguien que no es su cónyuge.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
 ### aeronave
 
 Aparato que puede sustentarse en la atmósfera, sujeto a matrícula, nacionalidad y certificación.
 
 - **En simple:** Vehículo que vuela, como avión o helicóptero.
 - **Módulos:** [64](../../curriculum/modulos/modulo-64.md)
+
+### afectación
+
+Vinculación jurídica de un bien o patrimonio a una finalidad determinada, que condiciona su uso o disposición.
+
+- **En simple:** Destinar un bien a un fin determinado.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [23](../../curriculum/modulos/modulo-23.md)
 
 ### afectación de un derecho
 
@@ -1115,6 +1344,13 @@ Parentesco que existe entre una persona que está o ha estado casada y los consa
 - **En simple:** Parentesco que une a una persona con la familia de su cónyuge.
 - **No confundir con:** No es lo mismo que consanguinidad: aquí el vínculo nace del matrimonio, no de la sangre.
 - **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
+### afirmación atómica
+
+Proposición indivisible que contiene un solo aserto verificable, usada para comprobar un texto parte por parte.
+
+- **En simple:** Frase mínima que puede ser verdadera o falsa por sí sola.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
 
 ### afirmación dependiente
 
@@ -1166,6 +1402,14 @@ Funcionario policial que, con autorización, oculta su identidad y se infiltra e
 - **En simple:** Es un policía que se hace pasar por otra persona para infiltrarse en una banda criminal e investigar.
 - **Módulos:** [36](../../curriculum/modulos/modulo-36.md), [40](../../curriculum/modulos/modulo-40.md)
 
+### agente oficioso procesal
+
+Persona que actúa en juicio por otra sin mandato, con garantía de que el interesado ratificará lo obrado.
+
+- **En simple:** Quien comparece por otro sin poder, para que este no sufra un perjuicio.
+- **No confundir con:** No confundir con la agencia oficiosa civil.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
 ### agotamiento de la vía administrativa
 
 Situación en que se han resuelto o precluido los recursos administrativos pertinentes; si es requisito previo depende de la norma aplicable. Si se opta por reclamar ante la Administración, hay reglas sobre cuándo puede recurrirse a tribunales, que se verifican en la fuente oficial.
@@ -1179,6 +1423,20 @@ Requisito de admisibilidad ante órganos internacionales de protección: la víc
 
 - **En simple:** Exigencia de intentar primero todos los caminos judiciales del propio país antes de acudir a una instancia internacional.
 - **Módulos:** [66](../../curriculum/modulos/modulo-66.md), [67](../../curriculum/modulos/modulo-67.md), [68](../../curriculum/modulos/modulo-68.md)
+
+### agregación de posesiones
+
+Facultad del poseedor de añadir a su posesión la de sus antecesores, apropiándosela con sus calidades y vicios.
+
+- **En simple:** Sumar al tiempo propio el de los poseedores anteriores.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+
+### agregación imaginaria al patrimonio final
+
+Adición contable al patrimonio final del valor de donaciones irregulares, dilapidaciones o actos en fraude del otro cónyuge.
+
+- **En simple:** Sumar en el cálculo lo que se sacó indebidamente.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
 ### agrupación de información
 
@@ -1207,6 +1465,13 @@ Rasgo de la relación laboral por el cual los frutos del trabajo y los riesgos d
 
 - **En simple:** Trabajar para otro, que se queda con los frutos y asume los riesgos del negocio.
 - **Módulos:** [44](../../curriculum/modulos/modulo-44.md)
+
+### ajuar
+
+Conjunto de muebles y enseres que alhajan y sirven a una casa habitada.
+
+- **En simple:** El conjunto de muebles de una casa habitada.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
 ### ajuste de precio
 
@@ -1244,6 +1509,13 @@ Persona designada por el testador o por el juez para ejecutar las disposiciones 
 - **En simple:** Persona encargada de cumplir lo que dice el testamento.
 - **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
 
+### albacea fiduciario
+
+Ejecutor al que el testador confía un encargo secreto de invertir o destinar cierta parte de sus bienes.
+
+- **En simple:** Persona de confianza a quien se encarga en secreto un destino de bienes.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
 ### alcalde
 
 Autoridad superior de la municipalidad, electa por votación popular, que la dirige y administra, con atribuciones ejecutivas y de representación.
@@ -1265,6 +1537,13 @@ Determinación de la concentración de alcohol en la sangre, relevante en delito
 - **En simple:** Medición de alcohol en la sangre de una persona.
 - **Módulos:** [38](../../curriculum/modulos/modulo-38.md)
 
+### alea
+
+Contingencia incierta de ganancia o pérdida que constituye el equivalente en los contratos aleatorios.
+
+- **En simple:** El riesgo o azar de un contrato.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### alegación
 
 Afirmación de hecho o de derecho que una parte sostiene ante quien decide.
@@ -1272,6 +1551,13 @@ Afirmación de hecho o de derecho que una parte sostiene ante quien decide.
 - **En simple:** Lo que una parte afirma y todavía habría que probar.
 - **No confundir con:** Con el alegato oral.
 - **Módulos:** [03](../../curriculum/modulos/modulo-03.md), [13](../../curriculum/modulos/modulo-13.md)
+
+### alegación de la prescripción
+
+Exigencia de que quien quiera aprovecharse de la prescripción la haga valer en juicio, sin que el juez pueda declararla de oficio por regla general.
+
+- **En simple:** Invocar la prescripción ante el juez, porque no opera sola.
+- **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
 
 ### alegato ante tribunal superior
 
@@ -1400,6 +1686,13 @@ Salida de un modelo de lenguaje que presenta información falsa como si fuera ci
 - **En simple:** Cuando una inteligencia artificial inventa con seguridad datos, citas o sentencias que no existen.
 - **Módulos:** [07](../../curriculum/modulos/modulo-07.md), [80](../../curriculum/modulos/modulo-80.md), [83](../../curriculum/modulos/modulo-83.md)
 
+### alucinación de la inteligencia artificial
+
+Contenido falso o inexistente, como normas, fallos o citas, que un sistema generativo produce con apariencia de veracidad.
+
+- **En simple:** Cuando un sistema de inteligencia artificial inventa algo y lo presenta como cierto.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [18](../../curriculum/modulos/modulo-18.md), [19](../../curriculum/modulos/modulo-19.md), [20](../../curriculum/modulos/modulo-20.md), [21](../../curriculum/modulos/modulo-21.md), [22](../../curriculum/modulos/modulo-22.md), [24](../../curriculum/modulos/modulo-24.md), [25](../../curriculum/modulos/modulo-25.md), [26](../../curriculum/modulos/modulo-26.md), [27](../../curriculum/modulos/modulo-27.md)
+
 ### aluvión
 
 Aumento de terreno que se forma lentamente en una ribera, que accede al dueño del predio.
@@ -1436,6 +1729,13 @@ Delimitación personal, material, territorial y temporal de los casos regidos po
 - **En simple:** A quiénes, a qué hechos, dónde y desde cuándo se aplica una norma.
 - **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
 
+### amenaza legítima
+
+Anuncio del ejercicio regular de un derecho, que por regla general no constituye fuerza que vicie el consentimiento.
+
+- **En simple:** Avisar que se ejercerá un derecho por las vías que corresponden.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
 ### amenaza natural
 
 Fenómeno de origen natural capaz de ocasionar daño, como sismos, tsunamis o aluviones.
@@ -1456,6 +1756,14 @@ Presentación de una persona u organización ajena al litigio que aporta argumen
 
 - **En simple:** Un tercero que presenta un escrito al tribunal para ayudarle con su experiencia, sin ser parte del juicio.
 - **Módulos:** [66](../../curriculum/modulos/modulo-66.md), [67](../../curriculum/modulos/modulo-67.md)
+
+### amigable componedor
+
+Papel del juez o tercero que propone bases de arreglo sin que sus opiniones lo inhabiliten.
+
+- **En simple:** Quien busca el acuerdo con libertad para proponer soluciones.
+- **No confundir con:** No confundir con el árbitro arbitrador.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### amnistía
 
@@ -1508,12 +1816,26 @@ Obligación del titular de una concesión minera de mantener vigente su derecho,
 - **En simple:** Es el pago o actividad que debe cumplir el dueño de una concesión para no perderla.
 - **Módulos:** [58](../../curriculum/modulos/modulo-58.md)
 
+### ampliación del embargo
+
+Extensión de la traba a otros bienes cuando existe motivo para temer que los embargados no basten.
+
+- **En simple:** Embargar más bienes porque no alcanzan.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
 ### anacronismo
 
 Error de método histórico que proyecta categorías, palabras o valores de un tiempo sobre otro.
 
 - **En simple:** Atribuir a una época ideas o instituciones de otra.
 - **Módulos:** [02](../../curriculum/modulos/modulo-02.md), [08](../../curriculum/modulos/modulo-08.md)
+
+### análisis contrafáctico
+
+Método que altera hipotéticamente un hecho para comprobar su peso en la solución o en la relación causal.
+
+- **En simple:** Cambiar un hecho para ver si cambia la conclusión.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
 
 ### análisis costo-beneficio
 
@@ -1600,6 +1922,13 @@ Analogía que extiende la solución de una disposición determinada a un caso no
 - **En simple:** Se apoya en una norma concreta para resolver un caso parecido.
 - **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
+### anatocismo
+
+Capitalización de intereses vencidos para que a su vez devenguen intereses, sujeta a las reglas legales.
+
+- **En simple:** Cobrar interés sobre los intereses.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### anclaje
 
 Sesgo por el cual una primera información condiciona indebidamente las estimaciones o juicios posteriores.
@@ -1636,6 +1965,20 @@ Ambigüedad originada en la construcción sintáctica o la puntuación de un enu
 - **No confundir con:** La ambigüedad léxica proviene de una palabra con varios significados; la anfibología, de la estructura de la frase.
 - **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
+### animal fiero
+
+Animal de naturaleza peligrosa sin utilidad para la guarda o servicio de un predio, cuyo daño siempre se imputa al tenedor.
+
+- **En simple:** Animal peligroso que no sirve para la guarda ni el trabajo del predio.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
+
+### ánimo de permanencia
+
+Elemento subjetivo del domicilio, consistente en la intención real o presunta de permanecer en un lugar determinado.
+
+- **En simple:** La intención de quedarse en un lugar.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
+
 ### anomia
 
 Concepto sociológico asociado a Durkheim que designa la debilitación de las normas sociales y la pérdida de su capacidad de orientar la conducta.
@@ -1663,6 +2006,14 @@ Marca o comentario que se añade a un texto durante la lectura para señalar est
 
 - **En simple:** Todo lo que el lector escribe sobre el texto o a su lado.
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### anotación presuntiva
+
+Anotación en el repertorio conservatorio de un título con defectos subsanables, que conserva provisionalmente su preferencia mientras se corrigen.
+
+- **En simple:** Ingreso provisional de un título que todavía no puede inscribirse.
+- **No confundir con:** inscripción, que es el asiento definitivo en el registro.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
 
 ### antejardín
 
@@ -1762,6 +2113,13 @@ Recurso ordinario que permite que el tribunal superior revise una resolución de
 - **En simple:** Pedir a un tribunal superior que revise un fallo.
 - **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
+### apelación denegada
+
+Situación que autoriza el recurso de hecho: negativa del inferior a conceder una apelación interpuesta.
+
+- **En simple:** Cuando el tribunal no concede la apelación presentada.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
 ### apelación indebida a la autoridad
 
 Falacia que sustituye las razones o pruebas por el prestigio de quien afirma, sobre todo fuera de su competencia.
@@ -1777,12 +2135,47 @@ Recurso procesal penal para que un tribunal superior revise resoluciones del jue
 - **En simple:** Es pedir a un tribunal superior que revise una resolución que se considera injusta o equivocada.
 - **Módulos:** [33](../../curriculum/modulos/modulo-33.md), [34](../../curriculum/modulos/modulo-34.md)
 
+### apelación subsidiaria
+
+Recurso de apelación deducido en el mismo escrito para el caso de rechazo de la reposición.
+
+- **En simple:** Apelación que opera si no se acoge la reposición.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
+### apelado
+
+Parte que no recurrió y en cuyo favor suele haberse dictado la resolución impugnada.
+
+- **En simple:** La parte contraria a quien apela.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
+### apelante
+
+Parte agraviada que interpone el recurso de apelación contra una resolución.
+
+- **En simple:** Quien apela.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
+### apellido
+
+Elemento del nombre que indica la filiación de una persona y que se determina según las reglas sobre filiación y orden de apellidos.
+
+- **En simple:** La parte del nombre que viene de los padres.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
+
 ### apertura de la sucesión
 
 Momento de la muerte del causante, que marca el instante en que se abre la sucesión y se determina quiénes son los sucesores, normalmente en su último domicilio.
 
 - **En simple:** Momento en que se abre el derecho a heredar.
 - **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### aporte en industria
+
+Contribución de un socio consistente en servicios, trabajo o habilidades apreciables en dinero.
+
+- **En simple:** Aportar trabajo o conocimientos en vez de bienes.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### aporte reservado
 
@@ -1834,6 +2227,14 @@ Modo de apreciación de los hechos en que el tribunal forma convicción sin suje
 - **En simple:** Valorar los hechos en conciencia, con mayor libertad que la prueba legal.
 - **Módulos:** [09](../../curriculum/modulos/modulo-09.md), [12](../../curriculum/modulos/modulo-12.md)
 
+### apremio coercitivo
+
+Medida dirigida a forzar el cumplimiento presente, que cesa al cumplirse.
+
+- **En simple:** Medida para doblegar una resistencia actual.
+- **No confundir con:** Se distingue de la sanción punitiva.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
 ### apremio ilegítimo
 
 Coacción física o psíquica no autorizada por el derecho, especialmente contra quien está privado de libertad o sometido a la autoridad.
@@ -1872,6 +2273,13 @@ Delito que consiste en apropiarse o distraer dinero, efectos o cosas muebles rec
 - **No confundir con:** No es el hurto, donde la cosa no se recibe legítimamente.
 - **Módulos:** [32](../../curriculum/modulos/modulo-32.md)
 
+### aprovechamiento del dolo ajeno
+
+Situación de quien obtiene provecho del dolo de un tercero sin ser cómplice y responde hasta el monto del beneficio.
+
+- **En simple:** Beneficiarse del engaño que otro hizo.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
+
 ### apunte
 
 Anotación tomada durante una clase o lectura, que requiere revisión posterior antes de usarse como material de estudio.
@@ -1893,6 +2301,13 @@ Instrumento que fija los derechos de aduana aplicables a mercancías importadas 
 - **En simple:** Tabla de porcentajes de impuesto que se cobran a los productos importados.
 - **Módulos:** [52](../../curriculum/modulos/modulo-52.md)
 
+### arbitrabilidad
+
+Aptitud de una controversia para ser sometida a arbitraje, atendida su naturaleza, las partes involucradas y las prohibiciones legales.
+
+- **En simple:** Si un asunto puede o no resolverse por árbitros.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### arbitraje
 
 Mecanismo de solución de conflictos en que las partes someten su controversia a uno o más árbitros que dictan laudo obligatorio.
@@ -1913,6 +2328,14 @@ Método de solución de controversias comerciales transfronterizas que se basa e
 
 - **En simple:** Forma de resolver disputas comerciales entre empresas de distintos países ante árbitros privados.
 - **Módulos:** [71](../../curriculum/modulos/modulo-71.md)
+
+### arbitraje forzoso
+
+Arbitraje impuesto por la ley para determinadas materias, que sustrae su conocimiento de los tribunales ordinarios sin requerir acuerdo previo de arbitrar.
+
+- **En simple:** Asuntos que la ley obliga a llevar ante un árbitro.
+- **No confundir con:** arbitraje voluntario, que nace del acuerdo de las partes.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### arbitraje institucional y ad hoc
 
@@ -1941,6 +2364,14 @@ Mecanismo por el cual las partes encomiendan a un árbitro resolver su conflicto
 
 - **En simple:** Decisión de un árbitro que resuelve el conflicto colectivo.
 - **Módulos:** [45](../../curriculum/modulos/modulo-45.md)
+
+### arbitraje voluntario
+
+Arbitraje cuyo origen es el consentimiento de las partes, expresado en una cláusula compromisoria o en un compromiso.
+
+- **En simple:** Ir a árbitro porque las partes así lo acordaron.
+- **No confundir con:** arbitraje forzoso, impuesto por la ley.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### arbitrariedad
 
@@ -1990,6 +2421,14 @@ Persona o tribunal colegiado designado conforme al convenio arbitral para resolv
 Árbitro que aplica reglas de procedimiento de derecho, pero decide con equidad, como lo permite la ley.
 
 - **En simple:** Árbitro que sigue la ley en el procedimiento y la equidad en el fondo.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
+### Arb-Med
+
+Mecanismo híbrido en que el tercero tramita y redacta un laudo que reserva, para mediar luego; el laudo se revela solo si no hay acuerdo.
+
+- **En simple:** Se arbitra, se guarda la decisión y después se media.
+- **No confundir con:** Med-Arb, en que la mediación va primero.
 - **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### árbol de clasificación
@@ -2105,6 +2544,13 @@ Argumento interpretativo que fija el sentido de una disposición a partir de su 
 - **En simple:** Entender una parte según su relación con el conjunto.
 - **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
+### argumento subsidiario
+
+Alegación o petición formulada para el evento de que la principal sea rechazada.
+
+- **En simple:** Argumento que se usa si no prospera el principal.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
+
 ### argumento teleológico
 
 Argumento que justifica una interpretación en el propósito o finalidad perseguida por la norma o la institución. Se vincula con la interpretación sistemática y lógica.
@@ -2147,6 +2593,13 @@ Cosa o suma entregada en garantía de la celebración o cumplimiento de un contr
 - **En simple:** Es una suma que se entrega para asegurar un contrato o para poder retractarse.
 - **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
+### arrendador
+
+Parte del arrendamiento obligada a conceder el goce de la cosa y que tiene derecho a percibir la renta.
+
+- **En simple:** Quien entrega la cosa en arriendo.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### arrendador y arrendatario
 
 Partes del contrato de arrendamiento: el arrendador concede el goce y el arrendatario paga la renta.
@@ -2159,6 +2612,13 @@ Partes del contrato de arrendamiento: el arrendador concede el goce y el arrenda
 Contrato en que una parte se obliga a conceder el goce de una cosa, o a ejecutar una obra o prestar un servicio, y la otra a pagar un precio determinado.
 
 - **En simple:** Contrato en que una persona usa una cosa de otra a cambio de un pago.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### arrendamiento de cosas
+
+Contrato en que una parte se obliga a conceder el goce de una cosa y la otra a pagar por ese goce un precio determinado.
+
+- **En simple:** Contrato para usar algo ajeno pagando un precio.
 - **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### arrendamiento de inmuebles urbanos
@@ -2174,6 +2634,21 @@ Contrato de arriendo de predios agrícolas con régimen civil y reglas especiale
 
 - **En simple:** Contrato para usar un campo a cambio de dinero.
 - **Módulos:** [65](../../curriculum/modulos/modulo-65.md)
+
+### arrendatario
+
+Parte del arrendamiento que goza de la cosa y se obliga a pagar la renta, cuidarla y restituirla.
+
+- **En simple:** Quien paga por usar la cosa arrendada.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### arresto como apremio
+
+Medida compulsiva decretada por el juez, en los casos legales, para vencer la resistencia del obligado.
+
+- **En simple:** Privación breve de libertad para forzar el cumplimiento.
+- **No confundir con:** No es una pena.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
 ### arresto domiciliario
 
@@ -2219,6 +2694,21 @@ Trabajo académico o profesional sobre un punto específico difundido en una rev
 - **No confundir con:** No confundir con el artículo de una ley.
 - **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
 
+### artículo transitorio
+
+Disposición de vigencia temporal que regula la transición entre el régimen anterior y el nuevo, como plazos y situaciones pendientes.
+
+- **En simple:** Regla que ordena el paso de la norma antigua a la nueva.
+- **No confundir con:** disposiciones permanentes, que rigen indefinidamente.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
+
+### artífice
+
+Persona que se obliga a confeccionar una obra material, aportando su trabajo y a veces los materiales.
+
+- **En simple:** Quien fabrica la obra encargada.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### asamblea
 
 Órgano de una corporación integrado por sus asociados, que adopta los acuerdos fundamentales, como elegir al directorio, aprobar cuentas y modificar estatutos, según su quórum y su convocatoria.
@@ -2253,6 +2743,13 @@ Tipos de asamblea según la periodicidad y los asuntos que trata.
 
 - **En simple:** Reuniones periódicas y reuniones especiales de los socios.
 - **Módulos:** [88](../../curriculum/modulos/modulo-88.md)
+
+### ascendiente y descendiente
+
+Ascendiente es aquel de quien se desciende; descendiente, quien procede de otro en línea recta.
+
+- **En simple:** Parientes anteriores o posteriores en la línea directa.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
 ### asegurado
 
@@ -2297,6 +2794,13 @@ Prestación familiar vinculada a las cargas de un trabajador o beneficiario, con
 - **En simple:** Pago que reciben algunas personas, como trabajadores o pensionados, por cada persona a su cargo.
 - **Módulos:** [87](../../curriculum/modulos/modulo-87.md)
 
+### asignación forzosa
+
+Asignación que el testador debe hacer y que se suple aun contra sus disposiciones expresas.
+
+- **En simple:** Parte que el testador está obligado a dejar a ciertas personas.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
 ### asignación modal
 
 Asignación en que se impone al asignatario una carga o modo, es decir, la obligación de destinar lo recibido a un fin determinado.
@@ -2316,6 +2820,27 @@ Asignación por causa de muerte que se hace por testamento, a título de herenci
 Persona a quien se defiere una asignación por causa de muerte, sea heredero o legatario, por testamento o por ley.
 
 - **En simple:** Persona llamada a recibir algo en una sucesión.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### asignatario modal
+
+Persona que recibe una asignación gravada con un modo, carga que debe cumplir sin que suspenda su adquisición.
+
+- **En simple:** Quien recibe algo con el encargo de destinarlo a un fin.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
+### asignatario o sucesor por causa de muerte
+
+Persona a quien se hace una asignación testamentaria o legal.
+
+- **En simple:** La persona a quien se deja algo al morir alguien.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### asignatario universal
+
+Heredero llamado a la universalidad de los bienes o a una cuota de ella, que representa al causante.
+
+- **En simple:** Quien hereda el total o una parte proporcional.
 - **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
 
 ### asimetría de información
@@ -2388,6 +2913,13 @@ Criterios para imputar al Estado la conducta de sus órganos, de personas facult
 
 - **En simple:** Reglas que determinan cuándo lo que hizo una persona se considera hecho por el Estado.
 - **Módulos:** [68](../../curriculum/modulos/modulo-68.md)
+
+### atributo de la personalidad
+
+Cualidad jurídica inherente e inseparable de toda persona, que la individualiza y determina su posición ante el Derecho.
+
+- **En simple:** Rasgo que toda persona tiene por el solo hecho de serlo, como el nombre o el domicilio.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
 ### atributos del dominio
 
@@ -2533,6 +3065,13 @@ Resolución del juez de garantía que cierra la preparación, delimita la acusac
 - **En simple:** Es la resolución que fija qué se va a juzgar y con qué pruebas.
 - **Módulos:** [33](../../curriculum/modulos/modulo-33.md)
 
+### auto de prueba
+
+Resolución que recibe la causa a prueba y señala los hechos sustanciales, pertinentes y controvertidos.
+
+- **En simple:** Resolución que abre la etapa de prueba y fija qué hay que probar.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
 ### autocomposición
 
 Forma de solucionar el conflicto por acuerdo de las partes, como la negociación, la transacción o la conciliación.
@@ -2611,6 +3150,13 @@ Poder que el ordenamiento reconoce a los particulares para crear, modificar y ex
 - **En simple:** La libertad de las personas para organizar sus propias relaciones.
 - **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
+### autonomía progresiva
+
+Principio según el cual el ejercicio de los derechos por niños y adolescentes se amplía conforme evolucionan sus facultades.
+
+- **En simple:** El niño ejerce más derechos por sí mismo a medida que madura.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+
 ### autoplagio
 
 Presentación como original de un contenido ya entregado o publicado por el mismo autor, sin declararlo.
@@ -2661,6 +3207,13 @@ Apariencia de sustento creada por citas, cargos o formatos que en realidad no ap
 - **En simple:** Algo que parece respaldado pero no lo está.
 - **No confundir con:** No confundir con el mandato aparente en materia de representación.
 - **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
+### autoridad apostillante
+
+Órgano designado por cada Estado parte del convenio respectivo para certificar la autenticidad de sus documentos públicos mediante apostilla.
+
+- **En simple:** La oficina que puede poner una apostilla.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
 
 ### autoridad central (cooperación judicial)
 
@@ -2728,12 +3281,33 @@ Sistema de códigos y tribunales privados creados por la industria para controla
 - **En simple:** Normas éticas que se da el propio sector de la publicidad.
 - **Módulos:** [63](../../curriculum/modulos/modulo-63.md)
 
+### autotutela
+
+Forma de solución del conflicto en que una parte impone por sí misma su interés, prohibida salvo las excepciones legales.
+
+- **En simple:** Hacerse justicia por mano propia.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
+### auxiliar de la administración de justicia
+
+Funcionario u organismo que coopera con la función jurisdiccional sin ejercer jurisdicción, como notarios, conservadores, archiveros o receptores.
+
+- **En simple:** Quien colabora con los tribunales sin ser juez.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
+
 ### auxilio al suicidio
 
 Delito consistente en prestar ayuda para que otra persona se quite la vida. Se distingue del homicidio porque la decisión y el acto final corresponden a la víctima.
 
 - **En simple:** Es ayudar a otra persona a quitarse la vida, lo que la ley castiga.
 - **Módulos:** [32](../../curriculum/modulos/modulo-32.md)
+
+### auxilio de la fuerza pública
+
+Intervención de la policía que el tribunal dispone para hacer cumplir sus resoluciones.
+
+- **En simple:** Apoyo policial para cumplir una orden del juez.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
 ### aval
 
@@ -2742,6 +3316,13 @@ Declaración que asegura el pago de un título de crédito por parte de un terce
 - **En simple:** Garantía personal que una persona da para responder del pago de un pagaré o letra.
 - **No confundir con:** Diferente de la fianza civil en su forma y efectos.
 - **Módulos:** [54](../../curriculum/modulos/modulo-54.md)
+
+### avaluación anticipada de perjuicios
+
+Determinación convencional y previa del monto de los perjuicios, propia de la cláusula penal.
+
+- **En simple:** Fijar de antemano cuánto se pagará si no se cumple.
+- **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
 
 ### avaluación del daño
 

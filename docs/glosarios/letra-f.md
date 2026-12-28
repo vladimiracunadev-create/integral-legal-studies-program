@@ -16,11 +16,11 @@
 
 [← E](letra-e.md) · [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md) · [G →](letra-g.md)
 
-[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
+[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [K](letra-k.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**165 términos**, con la versión simple y la técnica.
+**184 términos**, con la versión simple y la técnica.
 
 ### facilitación de conflictos
 
@@ -28,6 +28,13 @@ Intervención de un tercero que ordena la comunicación entre partes en conflict
 
 - **En simple:** Guiar una conversación difícil para que las personas se escuchen y avancen hacia acuerdos.
 - **Módulos:** [74](../../curriculum/modulos/modulo-74.md)
+
+### factor de comercio
+
+Mandatario dependiente encargado de administrar un establecimiento o negocio por cuenta y en nombre del comerciante.
+
+- **En simple:** Empleado que maneja un negocio en nombre del comerciante.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
 
 ### factores de riesgo
 
@@ -64,6 +71,13 @@ Potestad del fiscal de no iniciar una investigación cuando los hechos no son co
 
 - **En simple:** Es la decisión de la fiscalía de no investigar porque los hechos no constituyen delito.
 - **Módulos:** [33](../../curriculum/modulos/modulo-33.md)
+
+### facultades especiales del mandato judicial
+
+Atribuciones que no se entienden comprendidas en el mandato judicial ordinario, como transigir, desistirse o percibir.
+
+- **En simple:** Poderes que deben mencionarse expresamente para que el abogado los tenga.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### facultativo
 
@@ -178,6 +192,13 @@ Defecto de tal gravedad que impide aprobar un producto con independencia del res
 - **En simple:** Error que obliga a rehacer un trabajo aunque el puntaje alcance.
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
+### fallar de plano
+
+Decisión que el tribunal adopta sin conferir traslado ni tramitar incidente.
+
+- **En simple:** Resolver sin oír antes a la otra parte.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
 ### fallo arbitral
 
 Resolución del árbitro que, a falta de acuerdo, fija las condiciones del instrumento colectivo.
@@ -220,6 +241,13 @@ Conducta ilícita de reproducir signos protegidos, con sanciones civiles y penal
 - **En simple:** Imitar o copiar una marca para vender productos como si fueran del titular.
 - **Módulos:** [62](../../curriculum/modulos/modulo-62.md)
 
+### falso binario
+
+Falacia que reduce una cuestión abierta a dos alternativas excluyentes, ocultando otras posibles.
+
+- **En simple:** Presentar solo dos opciones cuando hay más.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
+
 ### falso equivalente
 
 Error de comparación o traducción que asimila figuras de distintos sistemas por su apariencia verbal y no por su régimen y función.
@@ -233,6 +261,13 @@ Resultado de una prueba que indica negativo para una condición presente.
 
 - **En simple:** Resultado que dice que algo no está presente cuando sí lo está.
 - **Módulos:** [93](../../curriculum/modulos/modulo-93.md)
+
+### falso parto o suplantación
+
+Fingimiento del parto o sustitución del niño que permite impugnar la maternidad.
+
+- **En simple:** Engaño sobre quién es la verdadera madre o el hijo.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
 ### falso positivo
 
@@ -271,6 +306,13 @@ Régimen de responsabilidad del Estado por el funcionamiento deficiente, tardío
 - **En simple:** Es cuando un hospital público atiende mal o tarde, y por eso causa un daño a un paciente.
 - **Módulos:** [60](../../curriculum/modulos/modulo-60.md)
 
+### falta o abuso grave
+
+Presupuesto del recurso de queja: falta o abuso de gravedad cometido al dictar una resolución jurisdiccional.
+
+- **En simple:** Conducta del juez que va más allá de un error común.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
 ### falta personal del funcionario
 
 Conducta reprochable imputable al agente, que puede generar su responsabilidad y, según las circunstancias, comprometer también la del Estado.
@@ -306,6 +348,13 @@ Atributo que la ley confiere a ciertos funcionarios y documentos, cuyas declarac
 - **En simple:** Garantía de que un documento o acto es verdadero.
 - **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
 
+### fecha cierta
+
+Data que la ley reconoce como indubitada respecto de terceros por constar en un medio determinado.
+
+- **En simple:** Fecha que se puede probar sin discusión frente a otros.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
 ### fecha de consulta
 
 Dato de cita que registra cuándo se revisó una fuente, esencial en normas que se modifican y en páginas web.
@@ -340,6 +389,14 @@ Momento del suceso relevante, que determina normalmente la versión de las norma
 
 - **En simple:** Cuándo ocurrió lo que se juzga.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [15](../../curriculum/modulos/modulo-15.md)
+
+### fecha electrónica
+
+Conjunto de datos en forma electrónica que permite constatar el momento de una actuación efectuada sobre otros datos.
+
+- **En simple:** Marca digital que muestra cuándo se hizo algo.
+- **No confundir con:** fecha cierta, que es el efecto probatorio de la fecha frente a terceros.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
 
 ### fecha relevante
 
@@ -419,6 +476,13 @@ Contrato accesorio por el cual un tercero se obliga a cumplir una obligación aj
 - **En simple:** Garantía en que una persona se compromete a pagar la deuda de otra si esta no paga.
 - **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
+### fianza de resultas
+
+Caución que rinde la parte vencedora para ejecutar el fallo impugnado, respondiendo si se revoca o casa.
+
+- **En simple:** Garantía del que gana para cumplir mientras hay recurso pendiente.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
 ### fianza y aval
 
 Garantías personales: en la fianza un tercero se obliga a cumplir; el aval lo hace en títulos de crédito.
@@ -454,12 +518,27 @@ Documento que anota qué afirmación se comprobó, en qué fuente, en qué fecha
 - **En simple:** Registro escrito de los controles hechos sobre un dato.
 - **Módulos:** [08](../../curriculum/modulos/modulo-08.md), [12](../../curriculum/modulos/modulo-12.md)
 
+### ficha de vigencia
+
+Anotación de la norma consultada, su versión, fecha de vigencia y fuente, para asegurar la trazabilidad del análisis.
+
+- **En simple:** Registro de qué norma y qué versión se revisó y cuándo.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md), [25](../../curriculum/modulos/modulo-25.md)
+
 ### ficha jurídica
 
 Instrumento de estudio e investigación con campos predefinidos que resume una unidad y conserva los datos para localizarla y verificarla.
 
 - **En simple:** Registro breve y de estructura fija sobre una sola unidad: concepto, norma, fallo o fuente.
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md), [07](../../curriculum/modulos/modulo-07.md)
+
+### fideicomisario
+
+Persona en cuyo favor se constituye el fideicomiso, que adquiere la propiedad al cumplirse la condición.
+
+- **En simple:** Quien recibirá la cosa si se cumple la condición.
+- **No confundir con:** No confundir con el fiduciario.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
 
 ### fideicomiso
 
@@ -538,6 +617,14 @@ Instrumento por el cual las partes dejan constancia del término del contrato y 
 
 - **En simple:** Documento que cierra la relación laboral y deja constancia de lo pagado.
 - **Módulos:** [44](../../curriculum/modulos/modulo-44.md)
+
+### firma a ruego
+
+Firma que estampa un tercero a petición del otorgante que no sabe o no puede firmar, con las formalidades que la ley exija.
+
+- **En simple:** Alguien firma por quien no sabe o no puede.
+- **No confundir con:** firma por poder, en que se actúa como representante.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
 
 ### firma electrónica
 
@@ -648,6 +735,13 @@ Actividad de los órganos de la Administración para inspeccionar, vigilar y ver
 - **En simple:** Control que hace la autoridad para comprobar que se cumple la ley.
 - **Módulos:** [13](../../curriculum/modulos/modulo-13.md), [14](../../curriculum/modulos/modulo-14.md)
 
+### Fisco
+
+Persona jurídica estatal en su faz patrimonial, que puede adquirir, obligarse y suceder.
+
+- **En simple:** El Estado como dueño de bienes y sujeto de cuentas.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
 ### flagrancia
 
 Estado en que se descubre a una persona cometiendo un delito o inmediatamente después, o con objetos o señales que lo vinculan al hecho. Habilita ciertas actuaciones policiales, como la detención sin orden judicial.
@@ -717,6 +811,13 @@ Programa de inversión pública destinado al financiamiento de acciones de desar
 
 - **En simple:** Fondo de inversión pública que se reparte entre las regiones.
 - **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
+### fondo social
+
+Conjunto de los aportes y de los bienes adquiridos con ellos, afecto al giro social.
+
+- **En simple:** Los bienes reunidos de la sociedad.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### forensia digital
 
@@ -857,6 +958,13 @@ Manipulación intencional de registros o estados financieros para ocultar o dist
 - **En simple:** Falsear los registros de una empresa para engañar sobre su situación real.
 - **Módulos:** [53](../../curriculum/modulos/modulo-53.md)
 
+### fraude pauliano
+
+Requisito de la acción pauliana: conocimiento del mal estado de los negocios del deudor con perjuicio de sus acreedores.
+
+- **En simple:** Actuar sabiendo el mal estado de los negocios y perjudicando a los acreedores.
+- **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
+
 ### frecuencia relativa
 
 Cociente entre el número de ocurrencias de una categoría y el total de observaciones.
@@ -878,6 +986,13 @@ Atribuciones que permiten a un órgano controlar, condicionar, revisar o fiscali
 - **En simple:** Herramientas con que un poder del Estado limita o revisa a otro para evitar abusos.
 - **No confundir con:** Subordinación jerárquica: el control no convierte a un órgano en superior del otro.
 - **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
+### frutos
+
+Productos que una cosa rinde sin menoscabo sustancial, sean naturales, con o sin industria humana, o civiles, como rentas e intereses.
+
+- **En simple:** Lo que una cosa produce periódicamente.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
 
 ### frutos naturales y civiles
 
@@ -1102,6 +1217,13 @@ Principio según el cual las disposiciones constitucionales son directamente vin
 - **No confundir con:** Se confunde con la mera supremacía: la supremacía ubica la norma arriba; la fuerza normativa afirma que obliga directamente.
 - **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
 
+### fuerza obligatoria del contrato
+
+Principio según el cual el contrato legalmente celebrado vincula a las partes y no puede dejarse sin efecto sino por acuerdo o causa legal.
+
+- **En simple:** Lo pactado obliga como si fuera ley para quienes lo firman.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### Fuerzas Armadas
 
 Instituciones del Estado dedicadas a la defensa nacional, obedientes y no deliberantes, bajo autoridad civil.
@@ -1184,6 +1306,13 @@ Parte del recurso en que el recurrente identifica el perjuicio que le causa la r
 - **En simple:** Explicación que da quien recurre sobre qué le perjudica de la resolución y por qué está equivocada.
 - **Módulos:** [73](../../curriculum/modulos/modulo-73.md)
 
+### fundamentación de la decisión
+
+Exigencia de explicitar los hechos, normas y razones que justifican una resolución o acto.
+
+- **En simple:** Dar razones expresas de lo decidido.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+
 ### fundamento
 
 Razón o conjunto de razones en que se sostiene una norma, derecho, pretensión o decisión.
@@ -1197,6 +1326,13 @@ Sección que identifica las reglas aplicables y explica su conexión con los hec
 
 - **En simple:** Las normas y razones jurídicas que apoyan lo que se pide.
 - **Módulos:** [73](../../curriculum/modulos/modulo-73.md)
+
+### fusión de entidades
+
+Reunión de dos o más entidades en una sola, sea por creación de una nueva o por absorción, con traspaso de sus patrimonios.
+
+- **En simple:** Unión de dos o más organizaciones en una.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
 ### fusión de sociedades
 

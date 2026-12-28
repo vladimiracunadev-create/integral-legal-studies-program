@@ -16,11 +16,11 @@
 
 [← C](letra-c.md) · [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md) · [E →](letra-e.md)
 
-[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
+[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [K](letra-k.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**347 términos**, con la versión simple y la técnica.
+**406 términos**, con la versión simple y la técnica.
 
 ### dación en pago
 
@@ -49,6 +49,13 @@ Estimación pericial del tiempo transcurrido desde el fallecimiento, basada en f
 
 - **En simple:** Cálculo aproximado de cuándo murió una persona.
 - **Módulos:** [38](../../curriculum/modulos/modulo-38.md)
+
+### dato ausente
+
+Información no proporcionada que debe identificarse, sin suplirla por suposiciones.
+
+- **En simple:** Hecho que no se conoce y que importa.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
 
 ### dato informático
 
@@ -130,6 +137,13 @@ Lesión patrimonial o extrapatrimonial que carece de título jurídico que oblig
 - **En simple:** Perjuicio que la persona no tiene el deber de soportar.
 - **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
 
+### daño contingente
+
+Daño posible que amenaza a personas indeterminadas o determinadas y que habilita una acción preventiva.
+
+- **En simple:** Daño que todavía no ocurre pero amenaza ocurrir.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
+
 ### daño directo
 
 Daño que es consecuencia inmediata y necesaria del incumplimiento o del hecho ilícito.
@@ -144,11 +158,32 @@ Pérdida efectiva o desembolso que sufre el patrimonio de la víctima como conse
 - **En simple:** Es lo que se pierde o gasta realmente por culpa de otro, como reparar un auto.
 - **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
 
+### daño eventual
+
+Perjuicio meramente hipotético o conjetural, que por falta de certeza no es indemnizable.
+
+- **En simple:** Daño que es solo una posibilidad insegura.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
+
+### daño material y moral
+
+Clasificación que distingue el menoscabo patrimonial de la lesión a intereses extrapatrimoniales, como la integridad o los afectos.
+
+- **En simple:** Daños en los bienes y sufrimientos personales que se pueden reparar.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
+
 ### daño moral
 
 Perjuicio no patrimonial que afecta bienes de la personalidad, como el dolor, la afectación afectiva o la lesión de derechos extrapatrimoniales, cuya reparación procede conforme al caso.
 
 - **En simple:** Sufrimiento o afectación emocional causada por un hecho ilícito.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
+
+### daño patrimonial
+
+Menoscabo pecuniario en los bienes, ingresos o expectativas de la víctima, que comprende daño emergente y lucro cesante.
+
+- **En simple:** Pérdida que se puede medir en dinero.
 - **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
 
 ### daño por caso fortuito
@@ -188,12 +223,26 @@ Obligación prevista en la Convención Americana por la cual el Estado debe adop
 - **En simple:** La obligación del Estado de cambiar sus leyes o prácticas para que los derechos se puedan cumplir.
 - **Módulos:** [67](../../curriculum/modulos/modulo-67.md)
 
+### deber de ayuda mutua
+
+Deber recíproco de asistencia personal y colaboración de los cónyuges en todas las circunstancias de la vida.
+
+- **En simple:** Cooperar y cuidarse en la vida diaria.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
 ### deber de cohabitación
 
 Deber de los cónyuges de vivir en un mismo hogar; su incumplimiento puede tener consecuencias en materia de separación, sin que se pueda ejecutar forzadamente.
 
 - **En simple:** Obligación de los cónyuges de vivir juntos.
 - **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
+### deber de denuncia
+
+Obligación legal que pesa sobre determinadas personas de poner en conocimiento de la autoridad hechos que pueden constituir delito o vulneración.
+
+- **En simple:** Obligación de comunicar ciertos hechos a la autoridad.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
 
 ### deber de diligencia
 
@@ -390,6 +439,13 @@ Constancia del empleo de herramientas de inteligencia artificial en un trabajo, 
 - **En simple:** Contar qué se le pidió a la IA y qué se comprobó.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
+### declaración de voluntad
+
+Manifestación externa, expresa o tácita, por la que la voluntad se hace perceptible y adquiere relevancia jurídica.
+
+- **En simple:** La señal exterior con que se da a conocer lo que se quiere.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
 ### declaración del riesgo
 
 Deber del contratante de informar con exactitud las circunstancias que permiten al asegurador apreciar el riesgo. La inexactitud puede acarrear consecuencias sobre la cobertura.
@@ -418,6 +474,14 @@ Cláusulas del contrato de compraventa de empresa en que una parte asegura la ve
 
 - **En simple:** Afirmaciones del vendedor sobre el estado del negocio, por las que responde si son falsas.
 - **Módulos:** [48](../../curriculum/modulos/modulo-48.md)
+
+### declinatoria
+
+Vía para reclamar la incompetencia ante el mismo tribunal que está conociendo del asunto.
+
+- **En simple:** Pedir al juez que conoce que se declare incompetente.
+- **No confundir con:** Se opone a la inhibitoria.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### decomiso
 
@@ -464,6 +528,13 @@ Norma de rango legal dictada por el poder gubernativo sin delegación del Congre
 - **En simple:** Una norma con fuerza de ley dictada por el gobierno en una ruptura institucional.
 - **No confundir con:** Con el decreto con fuerza de ley, que nace de una delegación legislativa.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### decreto promulgatorio de tratado
+
+Decreto del Presidente de la República que promulga un tratado aprobado y ratificado, ordenando su cumplimiento y publicación.
+
+- **En simple:** Acto que manda cumplir y publicar un tratado en Chile.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
 
 ### decreto supremo
 
@@ -531,6 +602,14 @@ Garantía de contar con la asistencia de un abogado desde la primera actuación 
 - **En simple:** Es el derecho a ser defendido por un abogado durante todo el proceso penal.
 - **No confundir con:** No es lo mismo que la defensa material, que es la que ejerce personalmente el imputado.
 - **Módulos:** [35](../../curriculum/modulos/modulo-35.md)
+
+### defensor de ausentes
+
+Auxiliar de la administración de justicia que representa o es oído para resguardar los intereses de personas ausentes en los casos legales.
+
+- **En simple:** Auxiliar de la justicia que cuida los intereses de quien no está.
+- **No confundir con:** No es abogado contratado por el ausente.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [26](../../curriculum/modulos/modulo-26.md)
 
 ### defensor penal público
 
@@ -632,11 +711,26 @@ Mecanismo que puede otorgar beneficios penales al partícipe que coopera en la i
 - **En simple:** Rebaja de pena a quien colabora entregando información sobre otros.
 - **Módulos:** [40](../../curriculum/modulos/modulo-40.md), [41](../../curriculum/modulos/modulo-41.md)
 
+### delación de la asignación
+
+Actual llamamiento que hace la ley a un asignatario para que acepte o repudie la herencia o legado que se le defiere.
+
+- **En simple:** El momento en que la ley llama a alguien a aceptar o rechazar una herencia o legado.
+- **No confundir con:** No confundir con la apertura de la sucesión, que es el hecho que la hace posible.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
+
 ### delación de la herencia
 
 Actualidad del llamamiento que la ley hace a una persona para aceptar o repudiar la asignación, que ocurre normalmente al fallecimiento del causante.
 
 - **En simple:** Ofrecimiento legal de la herencia a quienes pueden recibirla.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### delación de las asignaciones
+
+Actual llamamiento de la ley a aceptar o repudiar una asignación, que por regla general ocurre al morir el causante.
+
+- **En simple:** Momento en que se ofrece la herencia o legado para aceptar o rechazar.
 - **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
 
 ### delegación de funciones
@@ -865,6 +959,13 @@ Acción posesoria que busca suspender la construcción de una obra que perjudica
 - **En simple:** Es la acción para detener una obra que amenaza perjudicar a otro.
 - **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
 
+### denuncia de obra ruinosa
+
+Querella posesoria destinada a que el dueño de una construcción que amenaza ruina la derribe o repare.
+
+- **En simple:** Acción para que se repare o derribe un edificio peligroso.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
+
 ### denuncia de un tratado
 
 Acto unilateral por el cual un Estado parte manifiesta su voluntad de dejar de estar obligado por un tratado, conforme a lo previsto en él o a las reglas generales del derecho de los tratados.
@@ -879,12 +980,33 @@ Persona que informa hechos irregulares y a quien la normativa puede otorgar prot
 - **En simple:** Persona que alerta una irregularidad y debe estar a resguardo de represalias.
 - **Módulos:** [41](../../curriculum/modulos/modulo-41.md)
 
+### dependiente
+
+Persona que actúa bajo la dirección o subordinación de otra, cuyo hecho puede comprometer la responsabilidad de esta.
+
+- **En simple:** Quien trabaja o actúa bajo las órdenes de otro.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
+
 ### deportista profesional
 
 Persona que practica un deporte como actividad remunerada, con régimen laboral especial.
 
 - **En simple:** Persona que vive de practicar un deporte.
 - **Módulos:** [65](../../curriculum/modulos/modulo-65.md)
+
+### depositante
+
+Parte del depósito que entrega la cosa en custodia y puede reclamar su restitución.
+
+- **En simple:** Quien confía una cosa para que se la guarden.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### depositario
+
+Persona que recibe una cosa corporal para custodiarla y restituirla en especie.
+
+- **En simple:** Quien guarda una cosa ajena y debe devolverla.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md), [27](../../curriculum/modulos/modulo-27.md)
 
 ### depositario de un tratado
 
@@ -920,6 +1042,13 @@ Acuerdo por el que el código fuente se entrega en custodia a un tercero para li
 
 - **En simple:** Guardar el código con un tercero por si el proveedor falla.
 - **Módulos:** [62](../../curriculum/modulos/modulo-62.md)
+
+### depósito necesario
+
+Depósito provocado por una calamidad u otro apremio en que el depositante no puede escoger libremente al depositario.
+
+- **En simple:** Depósito en que no hay libertad de elegir a quién confiar la cosa.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### depreciación
 
@@ -1083,6 +1212,13 @@ Ordenamiento de la Corona de Castilla, con textos como las Siete Partidas, que r
 - **En simple:** El derecho de la Corona de Castilla, aplicado también en Indias.
 - **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
 
+### Derecho civil
+
+Rama común del Derecho privado que regula las personas, los bienes, las obligaciones, los contratos, la familia y la sucesión por causa de muerte.
+
+- **En simple:** Parte del Derecho que ordena la vida privada corriente: personas, bienes, contratos, familia y herencias.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
+
 ### derecho comparado
 
 Disciplina y método que confronta ordenamientos jurídicos para identificar semejanzas y diferencias, clasificarlos y explicar su evolución, y para fundamentar interpretaciones o reformas.
@@ -1192,6 +1328,20 @@ Derecho a constituir entidades estables con fines lícitos, sin autorización pr
 - **No confundir con:** Se confunde con el derecho de reunión, que es transitorio.
 - **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
+### derecho de custodia o tuición
+
+Derecho relativo al cuidado de la persona del niño y, en particular, a fijar su lugar de residencia, en el Derecho internacional de familia.
+
+- **En simple:** Cuidar al niño y decidir dónde vive.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+
+### Derecho de familia
+
+Conjunto de normas que regulan las relaciones personales y patrimoniales derivadas del matrimonio, la unión civil, la filiación y el parentesco.
+
+- **En simple:** Reglas sobre matrimonio, convivencia, hijos y sus efectos.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
 ### derecho de los conflictos armados
 
 Conjunto de normas que regulan la conducción de hostilidades y protegen a quienes no participan.
@@ -1250,6 +1400,13 @@ Doctrina sobre la facultad de oponerse a una autoridad o norma tiránica o ileg�
 - **No confundir con:** Con la desobediencia civil, pacífica y pública.
 - **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
+### derecho de retención
+
+Facultad de quien debe restituir una cosa para conservarla mientras no se le pague o caucione el crédito relacionado con ella.
+
+- **En simple:** Poder quedarse con la cosa hasta que se pague lo debido.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md), [23](../../curriculum/modulos/modulo-23.md), [26](../../curriculum/modulos/modulo-26.md)
+
 ### derecho de retracto
 
 Facultad del consumidor de dejar sin efecto ciertos contratos en un plazo legal, en las condiciones previstas por la ley.
@@ -1270,6 +1427,14 @@ Prohibición de distinciones, exclusiones o preferencias fundadas en motivos arb
 
 - **En simple:** Garantía de que en el trabajo no se discrimine por motivos prohibidos.
 - **Módulos:** [44](../../curriculum/modulos/modulo-44.md)
+
+### derecho de transmisión
+
+Facultad de los herederos de quien fallece sin aceptar ni repudiar para hacerlo en su lugar.
+
+- **En simple:** Pasar a los herederos el derecho de aceptar o rechazar que no se alcanzó a ejercer.
+- **No confundir con:** No confundir con el derecho de representación.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
 
 ### derecho de uso y habitación
 
@@ -1292,12 +1457,26 @@ Rama del derecho internacional que regula actividades en el espacio, como la res
 - **En simple:** Reglas jurídicas sobre actividades en el espacio ultraterrestre.
 - **Módulos:** [64](../../curriculum/modulos/modulo-64.md)
 
+### derecho eventual del que está por nacer
+
+Derecho que se defiere al que está en el vientre materno y permanece suspendido hasta que el nacimiento constituya un principio de existencia.
+
+- **En simple:** Derecho que queda esperando hasta que la criatura nazca.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
+
 ### derecho extranjero (uso en argumentación)
 
 Empleo de normas, jurisprudencia o doctrina de otros ordenamientos como ilustración o apoyo argumentativo, sin valor vinculante, y con rigor sobre la fuente, el contexto y su verificación.
 
 - **En simple:** Citar leyes o fallos de otros países para apoyar un argumento, con cuidado.
 - **Módulos:** [69](../../curriculum/modulos/modulo-69.md), [72](../../curriculum/modulos/modulo-72.md)
+
+### derecho extrapatrimonial
+
+Derecho subjetivo sin contenido pecuniario inmediato, como los de la personalidad y muchos de familia.
+
+- **En simple:** Derecho que no tiene un valor directo en dinero.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
 ### derecho indiano
 
@@ -1327,6 +1506,21 @@ Conjunto de normas que regulan situaciones privadas con elemento extranjero: det
 - **En simple:** Rama que decide qué ley y qué tribunal se aplican cuando un caso involucra a más de un país.
 - **No confundir con:** Derecho internacional público: éste regula las relaciones entre Estados.
 - **Módulos:** [69](../../curriculum/modulos/modulo-69.md)
+
+### derecho legal de goce
+
+Facultad del titular de la patria potestad de usar los bienes del hijo y percibir sus frutos, con cargo de conservarlos.
+
+- **En simple:** Derecho de los padres a usar y aprovechar los bienes del hijo.
+- **No confundir con:** No confundir con la administración de esos bienes.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
+### derecho litigioso
+
+Derecho cuya existencia es objeto de controversia en un juicio y cuya cesión comprende el evento incierto de la litis.
+
+- **En simple:** Derecho que está en juego en un juicio de resultado incierto.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### derecho moral del autor
 
@@ -1451,6 +1645,13 @@ Conjunto de normas que establecen derechos, obligaciones, delitos y sus consecue
 
 - **En simple:** Normas que dicen qué derechos y deberes tienen las personas, no cómo se reclaman.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### derecho transitorio
+
+Conjunto de disposiciones que determinan qué norma rige las situaciones nacidas antes y que subsisten tras una reforma.
+
+- **En simple:** Reglas para lo que venía de antes del cambio de una norma.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
 
 ### Derecho vivo
 
@@ -1581,6 +1782,13 @@ Derechos que exigen del Estado acciones, prestaciones o regulación para asegura
 - **En simple:** Derechos como salud, educación y seguridad social.
 - **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
 
+### derivación
+
+Traspaso fundado de un asunto a otro órgano o programa competente para su atención.
+
+- **En simple:** Enviar un caso, con razones, a otra institución.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+
 ### derivación del caso
 
 Remisión fundada de un consultante a otro servicio o profesional cuando el asunto excede la competencia, el alcance o las posibilidades de la clínica.
@@ -1638,6 +1846,13 @@ Defecto de un material que no recoge cambios normativos o el agotamiento de disp
 
 - **En simple:** Presentar como vigente una regla modificada o ya cumplida.
 - **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
+### desafectación de bien familiar
+
+Término de la calidad de bien familiar por acuerdo de los cónyuges o resolución judicial cuando ya no cumple su fin.
+
+- **En simple:** Quitar a un bien su protección de familiar.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
 ### desafuero
 
@@ -1711,12 +1926,26 @@ Deducción de la remuneración autorizada por ley o por acuerdo escrito, con lí
 - **En simple:** Monto que se rebaja del sueldo porque la ley lo exige, como cotizaciones.
 - **Módulos:** [44](../../curriculum/modulos/modulo-44.md)
 
+### desequilibrio importante
+
+Criterio de protección del consumidor para calificar como abusiva una cláusula que, contra la buena fe, perjudica significativamente al adherente.
+
+- **En simple:** Desbalance serio entre derechos y obligaciones de las partes.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### deserción
 
 Delito militar consistente en ausentarse sin autorización del servicio con ánimo de no regresar.
 
 - **En simple:** Ausentarse sin permiso por un tiempo prolongado y sin intención de volver.
 - **Módulos:** [89](../../curriculum/modulos/modulo-89.md)
+
+### desglose
+
+Retiro autorizado de un documento desde un expediente, protocolo o registro, dejando la constancia correspondiente.
+
+- **En simple:** Sacar un documento del lugar donde estaba agregado.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
 
 ### desheredamiento
 
@@ -1840,12 +2069,27 @@ Medida que priva a una persona de libertad ambulatoria por orden judicial o en c
 - **En simple:** Es privar de libertad a alguien por un corto tiempo para ponerlo ante un juez.
 - **Módulos:** [33](../../curriculum/modulos/modulo-33.md), [36](../../curriculum/modulos/modulo-36.md)
 
+### determinación de la filiación
+
+Establecimiento jurídico del vínculo filial por el parto, el reconocimiento, la presunción o la sentencia judicial.
+
+- **En simple:** Forma en que queda fijado legalmente quién es padre o madre.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
 ### determinación de la pena
 
 Operación judicial que fija la clase y cantidad de pena aplicable, considerando el grado de desarrollo del delito, la participación, las circunstancias modificatorias de responsabilidad y la extensión del mal causado. Se realiza dentro del marco legal.
 
 - **En simple:** Es el proceso por el cual el juez decide cuánta pena exacta le corresponde a una persona condenada.
 - **Módulos:** [31](../../curriculum/modulos/modulo-31.md)
+
+### determinación por experto
+
+Mecanismo contractual por el que las partes encargan a un tercero experto fijar una cuestión técnica acotada, con la fuerza que ellas le atribuyan.
+
+- **En simple:** Un especialista resuelve un punto técnico concreto.
+- **No confundir con:** arbitraje, que decide una controversia jurídica con potestad jurisdiccional.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### deuda de repaso
 
@@ -1854,6 +2098,29 @@ Conjunto de prácticas, tarjetas o cotejos pendientes respecto del calendario de
 - **En simple:** Repasos y revisiones atrasados que se van acumulando.
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
+### deuda hereditaria
+
+Obligación contraída por el causante en vida, que se divide entre los herederos a prorrata de sus cuotas.
+
+- **En simple:** Deuda que el difunto ya tenía.
+- **No confundir con:** No confundir con la deuda testamentaria.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### deuda líquida
+
+Obligación cuyo monto es cierto o puede determinarse mediante simples operaciones aritméticas con datos del mismo título.
+
+- **En simple:** Deuda cuyo monto está claro o se saca con una cuenta simple.
+- **No confundir con:** No confundir con exigible: se refiere al monto, no al momento de cobro.
+- **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
+
+### deuda testamentaria
+
+Carga que tiene su fuente en el testamento mismo y que soportan los asignatarios que el testador o la ley indiquen.
+
+- **En simple:** Obligación que nace del testamento, como entregar un legado.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
 ### deudor
 
 Sujeto pasivo de la obligación, obligado a cumplir la prestación a favor del acreedor.
@@ -1861,12 +2128,34 @@ Sujeto pasivo de la obligación, obligado a cumplir la prestación a favor del a
 - **En simple:** Es quien debe dar, hacer o no hacer algo a otra persona.
 - **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
 
+### deudor cedido
+
+Obligado a cumplir el crédito que se cede, quien no es parte en la cesión pero debe ser notificado o aceptarla para que le sea oponible.
+
+- **En simple:** El deudor de un crédito que fue traspasado.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### deudor principal
+
+Obligado cuya deuda es asegurada por la fianza u otra caución.
+
+- **En simple:** Quien debe en primer lugar, antes que el fiador.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### devolución de impuestos
 
 Restitución al contribuyente de sumas pagadas o retenidas en exceso respecto de su obligación tributaria, previa solicitud o determinación, conforme a las reglas del Código Tributario y de la ley de impuesto a la renta.
 
 - **En simple:** Dinero que el Fisco regresa al contribuyente cuando pagó de más.
 - **Módulos:** [51](../../curriculum/modulos/modulo-51.md)
+
+### día presuntivo de la muerte
+
+Fecha que la sentencia de muerte presunta fija como la del fallecimiento, según las reglas legales, y desde la que se determinan sus efectos.
+
+- **En simple:** La fecha que el juez fija como aquella en que murió un desaparecido.
+- **No confundir con:** No es la fecha en que se dicta la sentencia.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
 ### diagrama de flujo
 
@@ -1945,6 +2234,13 @@ Conflicto entre valores o deberes profesionales cuya solución exige ponderació
 
 - **En simple:** Situación donde dos deberes chocan y hay que decidir con criterio.
 - **Módulos:** [77](../../curriculum/modulos/modulo-77.md)
+
+### diligencia exigible
+
+Estándar de cuidado y atención que el deudor o el agente debe observar según la ley, el contrato y la actividad.
+
+- **En simple:** El cuidado que se debe poner al cumplir.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
 
 ### dilución
 
@@ -2029,6 +2325,13 @@ Concepto de la convención universal de la materia que ve la discapacidad como r
 
 - **En simple:** Hoy se entiende que la discapacidad nace de las barreras que pone la sociedad, no solo de la condición de la persona.
 - **Módulos:** [66](../../curriculum/modulos/modulo-66.md)
+
+### discernimiento
+
+Aptitud intelectual para distinguir el alcance de los propios actos, relevante para la responsabilidad de menores.
+
+- **En simple:** Comprender lo que se hace.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md), [23](../../curriculum/modulos/modulo-23.md)
 
 ### discrecionalidad
 
@@ -2125,6 +2428,30 @@ Persona que, por gastos desmedidos y sin justificación, es declarada en interdi
 - **En simple:** Es quien gasta sin sentido todo su dinero y por eso un juez puede limitarle la administración de sus bienes.
 - **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
+### disipador interdicto
+
+Persona declarada en interdicción por dilapidación, privada de la administración de sus bienes y representada por un curador.
+
+- **En simple:** Quien, por decisión judicial, no puede manejar sus bienes por malgastarlos.
+- **No confundir con:** El derrochador no declarado en interdicción conserva su capacidad.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
+
+### disociación de datos
+
+Procedimiento por el cual los datos personales no pueden asociarse a una persona identificada o identificable.
+
+- **En simple:** Tratar datos de modo que no se sepa de quién son.
+- **No confundir con:** No confundir con la mera seudonimización, que permite reidentificar.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
+
+### disolución
+
+Extinción de una persona jurídica, sociedad o régimen por una causa legal o convenida, seguida por regla general de la liquidación.
+
+- **En simple:** El fin de la existencia de una sociedad u organización, o de un vínculo.
+- **No confundir con:** No confundir con la liquidación, que es la etapa posterior.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [20](../../curriculum/modulos/modulo-20.md), [23](../../curriculum/modulos/modulo-23.md)
+
 ### disolución de la corporación
 
 Término de la personalidad jurídica por causas legales o estatutarias, que da lugar a la liquidación y destino de los bienes.
@@ -2174,6 +2501,13 @@ Actuación policial que pone fin a una reunión en lugar público, sujeta a lega
 - **En simple:** Término de una concentración por intervención de la autoridad.
 - **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
+### disposición captatoria
+
+Asignación hecha bajo condición de que el asignatario disponga en su testamento en favor del testador, sancionada con ineficacia.
+
+- **En simple:** Cláusula que busca que el beneficiado deje algo al testador a cambio.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
 ### disposición permanente
 
 Precepto destinado a regir indefinidamente, a diferencia de las disposiciones transitorias.
@@ -2187,6 +2521,13 @@ Norma que regula la transición entre regímenes y la aplicación de la ley nuev
 
 - **En simple:** Regla que dice cómo pasar de la ley antigua a la nueva.
 - **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
+
+### disputa comercial
+
+Controversia originada en una operación o relación de negocios, como un contrato de suministro, distribución o sociedad.
+
+- **En simple:** Conflicto que surge de un negocio entre empresas o comerciantes.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### distancia de disparo
 
@@ -2259,6 +2600,13 @@ Causa de término del matrimonio válido por sentencia judicial, que puede funda
 - **No confundir con:** Se diferencia de la nulidad, que declara que el matrimonio no fue válido.
 - **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
+### divorcio de común acuerdo
+
+Divorcio solicitado por ambos cónyuges tras el cese de convivencia legal, acompañando un acuerdo sobre sus consecuencias.
+
+- **En simple:** Divorcio que piden los dos juntos.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
 ### divorcio por culpa
 
 Divorcio fundado en una violación grave de los deberes y obligaciones del matrimonio o de los deberes para con los hijos, que haga intolerable la vida en común.
@@ -2301,6 +2649,13 @@ Conjunto de estudios y opiniones elaborados por juristas sobre las normas e inst
 - **En simple:** Opiniones y estudios de los juristas sobre cómo entender y aplicar el Derecho.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [07](../../curriculum/modulos/modulo-07.md)
 
+### doctrina de los actos propios
+
+Regla derivada de la buena fe que impide ejercer una pretensión incompatible con la conducta anterior que creó confianza legítima.
+
+- **En simple:** No se puede contradecir después la conducta que generó confianza en otro.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
 ### documento dubitado
 
 Documento sometido a pericia por existir dudas sobre su origen, su autoría o su alteración, que se compara con otros de origen cierto.
@@ -2314,6 +2669,14 @@ Documento sometido a pericia por existir dudas sobre su origen, su autoría o su
 Representación de hechos o actos en formato electrónico que puede tener el mismo valor que uno en papel si cumple los requisitos.
 
 - **En simple:** Documento almacenado en formato digital.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
+
+### documento privado con certificación
+
+Instrumento privado sobre el cual un ministro de fe certifica un hecho, como la autenticidad de una firma, sin convertirlo en instrumento público.
+
+- **En simple:** Documento particular al que un funcionario agregó una constancia.
+- **No confundir con:** instrumento público, autorizado íntegramente por funcionario competente.
 - **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
 
 ### documento tributario electrónico
@@ -2330,6 +2693,13 @@ Disciplina que sistematiza e interpreta el derecho positivo de un ordenamiento y
 - **En simple:** El estudio que ordena e interpreta las normas vigentes para resolver casos.
 - **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
+### dolo bueno
+
+Expresión doctrinal para el elogio o ponderación usual de la propia mercancía, que no alcanza a constituir engaño jurídicamente relevante.
+
+- **En simple:** La exageración publicitaria tolerada en el comercio.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
 ### dolo (civil)
 
 Maquinación fraudulenta para inducir a otro a celebrar un acto o, en materia contractual, la intención de dañar al no cumplir. Como vicio, debe ser determinante y obra de una de las partes.
@@ -2342,6 +2712,14 @@ Maquinación fraudulenta para inducir a otro a celebrar un acto o, en materia co
 Intención positiva de inferir injuria a la persona o propiedad de otro; como vicio del consentimiento exige engaño que sea obra de una parte y determinante para contratar.
 
 - **En simple:** Es engañar a alguien con maniobras para que contrate.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
+### dolo como vicio del consentimiento
+
+Maniobra o maquinación fraudulenta que vicia la voluntad cuando es obra de una de las partes y sin ella no se habría contratado.
+
+- **En simple:** Engaño que lleva a alguien a contratar.
+- **No confundir con:** No confundir con el dolo en el incumplimiento ni con el dolo penal.
 - **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
 
 ### dolo directo
@@ -2398,6 +2776,21 @@ Casilla electrónica que la regulación reconoce como lugar de notificación de 
 - **No confundir con:** Domicilio físico y un correo cualquiera.
 - **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
 
+### domicilio especial o convencional
+
+Domicilio civil que las partes fijan de común acuerdo para los efectos judiciales o extrajudiciales de un acto determinado.
+
+- **En simple:** El domicilio que las partes pactan para un contrato.
+- **No confundir con:** No reemplaza el domicilio general de las partes.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
+
+### domicilio legal
+
+Domicilio impuesto por la ley en atención a la condición de la persona, como el de quien vive bajo patria potestad o tutela.
+
+- **En simple:** El domicilio que la ley le asigna a alguien por su situación.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
+
 ### domicilio político
 
 Territorio del Estado, o de una de sus divisiones, en que se radica la persona, relevante para derechos políticos; contrasta con el domicilio civil, que se refiere a un lugar específico.
@@ -2440,6 +2833,20 @@ Acto por el cual una persona transfiere gratuita e irrevocablemente una parte de
 - **En simple:** Es regalar un bien en vida sin recibir nada a cambio.
 - **Módulos:** [20](../../curriculum/modulos/modulo-20.md), [25](../../curriculum/modulos/modulo-25.md)
 
+### donación a título universal
+
+Donación de la totalidad o de una cuota de los bienes, sujeta a inventario y a reservar lo necesario para la subsistencia.
+
+- **En simple:** Donar todos los bienes o una parte proporcional de ellos.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### donación con carga
+
+Donación en que se impone al donatario un gravamen u obligación que limita el beneficio.
+
+- **En simple:** Regalo que obliga a quien lo recibe a hacer algo.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### donación con fines de interés público
 
 Aporte a una entidad que persigue fines de interés público, que puede tener beneficios tributarios según la norma vigente.
@@ -2447,12 +2854,33 @@ Aporte a una entidad que persigue fines de interés público, que puede tener be
 - **En simple:** Aporte a una causa de beneficio social.
 - **Módulos:** [88](../../curriculum/modulos/modulo-88.md)
 
+### donación remuneratoria
+
+Donación hecha en recompensa de servicios específicos que usualmente se pagan, con reglas distintas en cuanto a su exceso.
+
+- **En simple:** Regalo que se hace para pagar un servicio de los que suelen cobrarse.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### donante
+
+Persona que transfiere gratuita e irrevocablemente una parte de sus bienes a otra que acepta.
+
+- **En simple:** Quien regala.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### donante de órganos
 
 Persona que, en vida o por expresión de voluntad respecto de su fallecimiento, consiente la donación de órganos o tejidos, con la regulación vigente de la manifestación de voluntad.
 
 - **En simple:** Persona que permite que sus órganos se usen para salvar a otros.
 - **Módulos:** [60](../../curriculum/modulos/modulo-60.md)
+
+### donatario
+
+Persona que acepta la donación que se le hace y adquiere lo donado.
+
+- **En simple:** Quien recibe el regalo.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### dopaje
 

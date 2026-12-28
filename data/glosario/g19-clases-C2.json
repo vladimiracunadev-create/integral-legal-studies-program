@@ -1,0 +1,1020 @@
+[
+ {
+  "termino": "conflicto",
+  "simple": "Choque entre personas que quieren cosas que parecen incompatibles.",
+  "tecnica": "Situación de oposición entre pretensiones, intereses o percepciones de dos o más sujetos, exista o no un proceso abierto.",
+  "confundir": "litigio, que es el conflicto ya llevado ante un órgano que decide.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "litigio",
+  "simple": "Pelea que ya se está discutiendo ante un juez u otro que decide.",
+  "tecnica": "Controversia jurídica sometida al conocimiento de un órgano jurisdiccional o arbitral que debe resolverla mediante un proceso.",
+  "confundir": "conflicto, que puede existir sin proceso alguno.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "punto de retiro",
+  "simple": "El peor acuerdo que todavía aceptarías antes de levantarte de la mesa.",
+  "tecnica": "Umbral de reserva de un negociador: condiciones mínimas bajo las cuales prefiere no acordar y recurrir a su alternativa. También llamado punto de retirada.",
+  "confundir": "la mejor alternativa a un acuerdo, que es lo que se hará sin acuerdo; el punto de retiro se deriva de ella.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "zona de acuerdo",
+  "simple": "Margen en que lo que uno acepta y lo que acepta el otro se cruzan.",
+  "tecnica": "Intervalo de resultados que superan simultáneamente los puntos de retiro de todas las partes y dentro del cual es posible pactar.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "criterio objetivo",
+  "simple": "Una referencia externa que no depende de lo que quiera cada parte.",
+  "tecnica": "Estándar independiente de la voluntad de los negociadores, como un precio de mercado o una pericia, usado para justificar una propuesta.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "unidad vecinal",
+  "simple": "El territorio en que se organiza una junta de vecinos.",
+  "tecnica": "Porción territorial delimitada de una comuna que sirve de base para constituir juntas de vecinos y organizar la participación local.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "condominio",
+  "simple": "Edificio o terreno con partes privadas y otras comunes a todos.",
+  "tecnica": "Régimen de propiedad inmobiliaria en que coexisten unidades de dominio exclusivo y bienes de dominio común, administrados según un reglamento.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "voluntariedad",
+  "simple": "Nadie está obligado a seguir ni a firmar si no quiere.",
+  "tecnica": "Principio de los mecanismos consensuales según el cual las partes participan libremente, pueden retirarse y solo quedan obligadas por lo que consienten.",
+  "confundir": "obligatoriedad de intentar la mediación: puede exigirse asistir, pero no acordar.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "confidencialidad",
+  "simple": "Lo que se dice o conoce en el proceso no se cuenta afuera.",
+  "tecnica": "Deber de reservar la información conocida en un procedimiento o relación, impidiendo su divulgación o uso fuera de los fines autorizados.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "imparcialidad",
+  "simple": "Quien media o decide no favorece a ninguna parte.",
+  "tecnica": "Actitud exigida al tercero de actuar sin preferencias ni prejuicios respecto de las partes, dando a cada una un trato equilibrado.",
+  "confundir": "independencia, que se refiere a la ausencia de vínculos o presiones que afecten al tercero.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "neutralidad",
+  "simple": "El tercero no impone su idea sobre cuál es el resultado correcto.",
+  "tecnica": "Postura del mediador o facilitador que se abstiene de imponer su propio criterio sobre el contenido del acuerdo, que corresponde a las partes.",
+  "confundir": "imparcialidad, que se refiere al trato entre las partes y no al contenido.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "mediación prejudicial",
+  "simple": "Intento de acordar con un tercero antes de demandar.",
+  "tecnica": "Mediación que se realiza antes de iniciar un proceso judicial, sea por decisión de las partes o porque es requisito para demandar.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "mediación obligatoria",
+  "simple": "Mediación que la ley exige intentar antes de poder demandar.",
+  "tecnica": "Mediación impuesta legalmente como trámite previo al ejercicio de la acción; obliga a intentar el procedimiento, no a alcanzar un acuerdo.",
+  "confundir": "voluntariedad del acuerdo, que se mantiene intacta.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "interés colectivo",
+  "simple": "Lo que afecta a un grupo identificable unido por un mismo vínculo.",
+  "tecnica": "Interés que corresponde a un conjunto determinado o determinable de personas ligadas entre sí o con un proveedor por un vínculo jurídico común.",
+  "confundir": "interés difuso, propio de un grupo indeterminado.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "Sello SERNAC",
+  "simple": "Distintivo para contratos que cumplen ciertas exigencias del consumidor.",
+  "tecnica": "Certificación que el servicio de protección al consumidor puede otorgar a contratos financieros que cumplen las condiciones legales, incluido un sistema de reclamo.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "arbitraje forzoso",
+  "simple": "Asuntos que la ley obliga a llevar ante un árbitro.",
+  "tecnica": "Arbitraje impuesto por la ley para determinadas materias, que sustrae su conocimiento de los tribunales ordinarios sin requerir acuerdo previo de arbitrar.",
+  "confundir": "arbitraje voluntario, que nace del acuerdo de las partes.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "arbitraje voluntario",
+  "simple": "Ir a árbitro porque las partes así lo acordaron.",
+  "tecnica": "Arbitraje cuyo origen es el consentimiento de las partes, expresado en una cláusula compromisoria o en un compromiso.",
+  "confundir": "arbitraje forzoso, impuesto por la ley.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "compromisario",
+  "simple": "El árbitro a quien se le encargó el asunto.",
+  "tecnica": "Persona designada para conocer y resolver como árbitro la controversia que las partes o la ley le someten.",
+  "confundir": "compromiso, que es el acuerdo que somete el asunto al árbitro.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "arbitrabilidad",
+  "simple": "Si un asunto puede o no resolverse por árbitros.",
+  "tecnica": "Aptitud de una controversia para ser sometida a arbitraje, atendida su naturaleza, las partes involucradas y las prohibiciones legales.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "tercero en discordia",
+  "simple": "Árbitro que desempata cuando los otros no se ponen de acuerdo.",
+  "tecnica": "Árbitro designado para dirimir las discrepancias entre los árbitros que impidan formar mayoría en la decisión.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "cláusula patológica",
+  "simple": "Cláusula de arbitraje mal escrita que no permite ponerlo en marcha.",
+  "tecnica": "Cláusula arbitral defectuosa, contradictoria o imprecisa, que impide o dificulta constituir el tribunal o determinar el alcance del arbitraje.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "acuerdo de arbitraje",
+  "simple": "El pacto de resolver una disputa con árbitros y no con jueces.",
+  "tecnica": "Convenio por el que las partes someten a arbitraje controversias presentes o futuras; comprende tanto la cláusula contractual como el pacto posterior.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "libre administrador",
+  "simple": "Persona que puede disponer de sus bienes por sí sola.",
+  "tecnica": "Sujeto que tiene la libre administración y disposición de sus bienes, sin requerir representante ni autorización de otro.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "actuario",
+  "simple": "Quien da fe de lo actuado en un juicio cuando no hay ministro de fe.",
+  "tecnica": "Persona que autoriza las actuaciones de un procedimiento, especialmente arbitral, haciendo las veces de ministro de fe.",
+  "confundir": "actuario de seguros, profesional que calcula riesgos.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "petición de nulidad",
+  "simple": "Forma de pedir que se anule un laudo internacional.",
+  "tecnica": "Recurso ante el tribunal de la sede para dejar sin efecto un laudo arbitral internacional por causales taxativas, sin revisar el fondo.",
+  "confundir": "apelación, que permite revisar lo decidido.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "Kompetenz-kompetenz",
+  "simple": "El árbitro puede decidir si le toca o no conocer el caso.",
+  "tecnica": "Principio según el cual el tribunal arbitral está facultado para pronunciarse sobre su propia competencia, incluida la validez del acuerdo arbitral.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "separabilidad de la cláusula arbitral",
+  "simple": "La cláusula de arbitraje sobrevive aunque se discuta el resto del contrato.",
+  "tecnica": "Principio según el cual el acuerdo arbitral se considera independiente del contrato que lo contiene, de modo que la nulidad de este no lo arrastra.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "ex aequo et bono",
+  "simple": "Decidir según lo que parece justo, sin atarse a reglas estrictas.",
+  "tecnica": "Facultad de resolver conforme a la equidad y no según normas jurídicas estrictas, que requiere autorización expresa de las partes.",
+  "confundir": "arbitraje de derecho, en que se falla aplicando la ley.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "homologación",
+  "simple": "Una autoridad revisa un acuerdo y lo aprueba para darle más fuerza.",
+  "tecnica": "Aprobación por un juez u otra autoridad de un acto o acuerdo, tras controlar su legalidad, que le atribuye determinados efectos, como el mérito ejecutivo.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "etapa prejudicial",
+  "simple": "Todo lo que pasa antes de presentar la demanda.",
+  "tecnica": "Fase anterior al inicio del proceso, en que se reúnen antecedentes, se requiere a la contraparte y se intentan soluciones o medidas preparatorias.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "sin reconocer derecho",
+  "simple": "Frase para ofrecer algo sin admitir que el otro tiene razón.",
+  "tecnica": "Fórmula con que se formula una propuesta o pago precisando que no implica admitir los hechos, la responsabilidad ni la pretensión reclamada.",
+  "confundir": "reconocimiento de deuda, que puede interrumpir la prescripción. Se usa también la expresión sin perjuicio.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "cláusula escalonada",
+  "simple": "Pacto de intentar negociar o mediar antes de arbitrar o demandar.",
+  "tecnica": "Estipulación que ordena etapas sucesivas de solución de controversias, condicionando el paso a la siguiente al agotamiento de la anterior.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "efecto erga omnes",
+  "simple": "Que vale para todos, no solo para quienes participaron.",
+  "tecnica": "Eficacia de un acto, acuerdo o sentencia que alcanza a todos, incluidas personas que no intervinieron, cuando la ley así lo dispone.",
+  "confundir": "efecto relativo, limitado a las partes.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "disputa comercial",
+  "simple": "Conflicto que surge de un negocio entre empresas o comerciantes.",
+  "tecnica": "Controversia originada en una operación o relación de negocios, como un contrato de suministro, distribución o sociedad.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "valor presente",
+  "simple": "Cuánto vale hoy una plata que se recibirá más adelante.",
+  "tecnica": "Valor actual de un flujo futuro, obtenido descontándolo a una tasa que refleja el costo del dinero y el riesgo de no percibirlo.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "aceleración",
+  "simple": "Si dejas de pagar, se puede cobrar de una vez todo lo que falta.",
+  "tecnica": "Exigibilidad anticipada del total del saldo pendiente ante el incumplimiento de una cuota u otra condición pactada o legal.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "laudo motivado",
+  "simple": "Decisión arbitral que explica por qué se resolvió así.",
+  "tecnica": "Laudo que expone los fundamentos de hecho y de derecho o de equidad que sostienen lo decidido por el tribunal arbitral.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "conferencia de organización",
+  "simple": "Primera reunión para acordar cómo se llevará el arbitraje.",
+  "tecnica": "Audiencia inicial en que el tribunal arbitral y las partes fijan reglas, calendario, forma de la prueba y demás aspectos de gestión del caso.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "calendario procesal",
+  "simple": "Fechas fijadas para cada etapa del juicio o arbitraje.",
+  "tecnica": "Programación acordada o dictada que señala las oportunidades en que deben cumplirse las actuaciones de un procedimiento.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "bifurcación",
+  "simple": "Resolver primero una cuestión y dejar lo demás para después.",
+  "tecnica": "División del procedimiento en fases, decidiendo por separado y antes cuestiones como competencia o responsabilidad, previo al resto.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "revelación del árbitro",
+  "simple": "El árbitro cuenta todo lo que podría hacer dudar de su imparcialidad.",
+  "tecnica": "Deber del árbitro de informar, al aceptar y durante el encargo, las circunstancias que puedan generar dudas justificadas sobre su imparcialidad o independencia.",
+  "confundir": "recusación, que es la solicitud de apartar al árbitro.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "provisión de fondos",
+  "simple": "Plata que se adelanta para gastos y honorarios.",
+  "tecnica": "Suma entregada anticipadamente para cubrir costas y honorarios de un arbitraje, una pericia o una gestión profesional.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "orden procesal",
+  "simple": "Resolución del árbitro que fija cómo sigue el procedimiento.",
+  "tecnica": "Decisión de trámite del tribunal arbitral que establece o modifica reglas del procedimiento sin resolver el fondo.",
+  "confundir": "laudo, que decide la controversia.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "evaluación neutral temprana",
+  "simple": "Un tercero opina al inicio sobre qué tan fuerte es cada caso.",
+  "tecnica": "Mecanismo en que un tercero experto escucha a las partes en una fase inicial y emite una opinión reservada y no vinculante sobre fortalezas y riesgos.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "determinación por experto",
+  "simple": "Un especialista resuelve un punto técnico concreto.",
+  "tecnica": "Mecanismo contractual por el que las partes encargan a un tercero experto fijar una cuestión técnica acotada, con la fuerza que ellas le atribuyan.",
+  "confundir": "arbitraje, que decide una controversia jurídica con potestad jurisdiccional.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "minijuicio",
+  "simple": "Cada lado muestra su caso en corto a sus jefes para que negocien.",
+  "tecnica": "Mecanismo en que las partes presentan de forma abreviada su caso ante representantes con poder de decisión, a veces con un asesor neutral, para luego negociar.",
+  "confundir": "juicio: no produce sentencia.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "hallazgo conjunto de hechos",
+  "simple": "Las partes investigan juntas lo que se discute.",
+  "tecnica": "Proceso en que las partes acuerdan método y expertos para establecer en común hechos o datos controvertidos antes de negociar.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "sala de datos",
+  "simple": "Lugar ordenado y controlado donde se comparten documentos.",
+  "tecnica": "Repositorio físico o virtual de acceso restringido y registrado en que una parte pone documentos a disposición de otra.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "caucus",
+  "simple": "Reunión privada del mediador con una sola de las partes.",
+  "tecnica": "Sesión separada en que el mediador se reúne con una parte para explorar intereses y riesgos, bajo reserva de lo que no autorice transmitir.",
+  "confundir": "sesión conjunta, a la que asisten todas las partes.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "prueba de realidad",
+  "simple": "Preguntas para que alguien mire con calma sus riesgos.",
+  "tecnica": "Técnica del mediador consistente en preguntar de modo que la parte contraste sus expectativas con los costos, riesgos y alternativas reales.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "poder para transigir",
+  "simple": "Autorización expresa para cerrar un acuerdo en nombre de otro.",
+  "tecnica": "Facultad especial que habilita al representante o abogado para poner término a un conflicto mediante concesiones, y que no se presume.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "valor esperado",
+  "simple": "Cada resultado posible pesado según qué tan probable es.",
+  "tecnica": "Promedio de los resultados posibles de una decisión ponderados por su probabilidad, usado para comparar litigar con acordar.",
+  "confundir": "resultado más probable, que es solo uno de los escenarios.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "justicia restaurativa",
+  "simple": "Enfoque que busca reparar el daño con quienes lo sufrieron y causaron.",
+  "tecnica": "Enfoque que aborda el daño o delito involucrando a afectados, responsables y comunidad para reconocerlo, repararlo y prevenir su repetición.",
+  "confundir": "justicia retributiva, centrada en el castigo.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "conferencia restaurativa",
+  "simple": "Reunión preparada entre el afectado, el responsable y sus apoyos.",
+  "tecnica": "Encuentro restaurativo dirigido por un facilitador en que víctima, ofensor y personas de apoyo dialogan sobre el daño y su reparación.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "reparación simbólica",
+  "simple": "Un gesto que no es dinero pero importa al afectado, como una disculpa.",
+  "tecnica": "Medida reparatoria no pecuniaria, como disculpas, reconocimiento o actos de memoria, dirigida a restituir la dignidad del afectado.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "reformulación",
+  "simple": "Repetir con otras palabras lo que alguien dijo, sin cambiar el sentido.",
+  "tecnica": "Técnica de comunicación en que el mediador expresa de modo neutro lo escuchado, conservando el contenido y reduciendo su carga agresiva.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "escalada del conflicto",
+  "simple": "La pelea va subiendo de tono y se vuelve más rígida.",
+  "tecnica": "Proceso de intensificación progresiva de un conflicto en que aumentan la agresividad, los temas en disputa y la rigidez de las posiciones.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "negociación multipartita",
+  "simple": "Negociación con tres o más lados que deciden.",
+  "tecnica": "Negociación en que intervienen tres o más centros de decisión, lo que permite coaliciones y exige reglas de participación y decisión.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "coalición",
+  "simple": "Algunos se juntan para pesar más frente a los demás.",
+  "tecnica": "Alianza entre parte de los participantes de una negociación o decisión colectiva para actuar concertadamente.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "coalición ganadora",
+  "simple": "Grupo que suma lo necesario para decidir.",
+  "tecnica": "Conjunto de participantes cuyos votos o poder bastan para adoptar una decisión conforme a la regla aplicable.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "coalición bloqueadora",
+  "simple": "Grupo que puede impedir que se decida.",
+  "tecnica": "Conjunto de participantes cuyos votos o poder bastan para impedir la adopción de una decisión, aunque no puedan imponer otra.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "convenio de pago",
+  "simple": "Acuerdo sobre cómo y cuándo se pagará una deuda.",
+  "tecnica": "Acuerdo entre acreedor y deudor que fija cuotas, plazos, modalidades y consecuencias del incumplimiento de una obligación.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "espera",
+  "simple": "Más plazo que el acreedor concede para pagar.",
+  "tecnica": "Plazo adicional otorgado al deudor para cumplir su obligación, por acuerdo o convenio, sin que por sí solo la extinga ni reduzca.",
+  "confundir": "quita, que rebaja el monto adeudado.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "carta de pago",
+  "simple": "Papel en que el acreedor declara que recibió el pago.",
+  "tecnica": "Documento en que el acreedor deja constancia de haber recibido total o parcialmente lo debido, sirviendo de prueba al deudor.",
+  "confundir": "finiquito, término usado sobre todo al cerrar una relación laboral o contractual.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "vía previa",
+  "simple": "Trámite que hay que cumplir antes de poder demandar.",
+  "tecnica": "Gestión administrativa, de reclamo o de mediación que la ley o el contrato exigen agotar antes de ejercer la acción judicial o arbitral.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "materia indisponible",
+  "simple": "Aquello que las partes no pueden negociar libremente.",
+  "tecnica": "Cuestión sustraída a la autonomía de la voluntad, por comprometer el orden público o derechos irrenunciables, que no admite transacción ni renuncia.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "ODR (resolución de disputas en línea)",
+  "simple": "Arreglar conflictos por internet.",
+  "tecnica": "Conjunto de mecanismos de solución de controversias tramitados mediante plataformas digitales, con o sin intervención de un tercero humano; sigla en inglés.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "negociación automatizada",
+  "simple": "El programa cruza las ofertas sin que intervenga una persona.",
+  "tecnica": "Modalidad en línea en que un sistema compara propuestas, a veces ocultas, y cierra acuerdo cuando cumplen reglas previamente aceptadas.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "comunicación asincrónica",
+  "simple": "Cada uno responde cuando puede, no al mismo tiempo.",
+  "tecnica": "Intercambio en que los participantes intervienen en momentos distintos, como mensajes en una plataforma, sin coincidencia simultánea.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "interfaz persuasiva",
+  "simple": "Pantalla diseñada para empujarte a decidir algo.",
+  "tecnica": "Diseño de una interfaz que orienta las decisiones del usuario mediante opciones predeterminadas, orden, urgencia u otros sesgos.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "Med-Arb",
+  "simple": "Primero se media y, si no hay acuerdo, se arbitra.",
+  "tecnica": "Mecanismo híbrido en que las partes intentan la mediación y someten lo no acordado a arbitraje, a veces ante el mismo tercero.",
+  "confundir": "Arb-Med, en que el arbitraje precede a la mediación.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "Arb-Med",
+  "simple": "Se arbitra, se guarda la decisión y después se media.",
+  "tecnica": "Mecanismo híbrido en que el tercero tramita y redacta un laudo que reserva, para mediar luego; el laudo se revela solo si no hay acuerdo.",
+  "confundir": "Med-Arb, en que la mediación va primero.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "laudo en términos convenidos",
+  "simple": "El acuerdo de las partes convertido en laudo.",
+  "tecnica": "Laudo que recoge, a petición de las partes y con la anuencia del tribunal arbitral, la transacción alcanzada durante el arbitraje.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "renuncia a objetar",
+  "simple": "Si no reclamas a tiempo, pierdes el derecho a hacerlo.",
+  "tecnica": "Regla según la cual la parte que conoce un incumplimiento del procedimiento arbitral y no lo alega oportunamente se entiende que renuncia a impugnarlo.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "cita desplazada",
+  "simple": "Cita que existe pero no dice lo que se le atribuye. También llamada atribución errónea.",
+  "tecnica": "Referencia a una fuente real que no respalda la afirmación para la cual se invoca, por atribuirle un contenido que no tiene.",
+  "confundir": "alucinación, en que la fuente o el dato son inventados.",
+  "modulos": [
+   28,
+   29
+  ]
+ },
+ {
+  "termino": "exceso de confianza",
+  "simple": "Creer que se sabe o se acierta más de lo real.",
+  "tecnica": "Sesgo cognitivo por el que se sobrestima la exactitud del propio juicio o la probabilidad de éxito, por ejemplo al litigar.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "instrucción inyectada",
+  "simple": "Texto escondido en un documento para manejar a una herramienta de IA.",
+  "tecnica": "Orden incluida en contenido que un sistema de inteligencia artificial procesa, destinada a desviar su comportamiento de lo pedido por el usuario.",
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "termino": "pendiente declarado",
+  "simple": "Dato que se reconoce abiertamente como no verificado.",
+  "tecnica": "Práctica de método consistente en marcar expresamente la información aún sin verificar en fuente oficial, en vez de presentarla como cierta.",
+  "modulos": [
+   28,
+   29
+  ]
+ },
+ {
+  "termino": "plena fe",
+  "simple": "La máxima fuerza de prueba que la ley da sobre un punto.",
+  "tecnica": "Valor probatorio completo que la ley asigna a un instrumento o constancia respecto de determinados hechos, mientras no se desvirtúe.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "auxiliar de la administración de justicia",
+  "simple": "Quien colabora con los tribunales sin ser juez.",
+  "tecnica": "Funcionario u organismo que coopera con la función jurisdiccional sin ejercer jurisdicción, como notarios, conservadores, archiveros o receptores.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "Escalafón Secundario",
+  "simple": "Ordenamiento de cargos auxiliares del Poder Judicial.",
+  "tecnica": "Clasificación legal, por series y categorías, de notarios, conservadores, archiveros y otros auxiliares para efectos de su nombramiento y carrera.",
+  "confundir": "Escalafón Primario, que comprende a jueces y ministros.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "relación",
+  "simple": "Exposición que se hace a la corte sobre un expediente antes de decidir.",
+  "tecnica": "Acto por el cual un relator u otro funcionario informa al tribunal colegiado los antecedentes del asunto que debe fallar.",
+  "confundir": "alegato, en que exponen los abogados de las partes.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "territorio jurisdiccional",
+  "simple": "La zona donde alguien puede ejercer su cargo.",
+  "tecnica": "Ámbito geográfico dentro del cual un tribunal o auxiliar, como un notario, puede ejercer válidamente sus funciones.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "titular del cargo",
+  "simple": "Quien ocupa el cargo en propiedad.",
+  "tecnica": "Persona nombrada para servir un cargo en propiedad, en contraste con quienes lo desempeñan transitoriamente.",
+  "confundir": "suplente e interino.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "suplente",
+  "simple": "Quien reemplaza por un tiempo al titular ausente.",
+  "tecnica": "Persona designada para desempeñar un cargo mientras el titular está ausente o inhabilitado, conservando este su propiedad.",
+  "confundir": "interino, que sirve un cargo vacante.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "interino",
+  "simple": "Quien ocupa temporalmente un cargo sin titular.",
+  "tecnica": "Persona designada para servir transitoriamente un cargo vacante, mientras se efectúa el nombramiento en propiedad.",
+  "confundir": "suplente, que reemplaza a un titular que existe.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "repertorio",
+  "simple": "Libro donde se numera en orden cada documento ingresado.",
+  "tecnica": "Registro en que notarios y conservadores anotan correlativamente los actos o títulos que ingresan, fijando fecha y orden.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "acta notarial",
+  "simple": "Constancia escrita de lo que el notario vio o le consta.",
+  "tecnica": "Instrumento en que el notario certifica hechos que presencia o le constan, a requerimiento de un interesado.",
+  "confundir": "escritura pública, que contiene declaraciones de voluntad de los otorgantes.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "matriz",
+  "simple": "El original firmado que queda guardado en la notaría.",
+  "tecnica": "Instrumento original suscrito por los comparecientes y autorizado por el notario, que se incorpora al protocolo y del que se dan copias.",
+  "confundir": "copia autorizada, que la reproduce.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "copia autorizada",
+  "simple": "Copia fiel firmada por quien puede certificarla.",
+  "tecnica": "Reproducción íntegra y fiel de un instrumento original, certificada por el funcionario habilitado, a la que la ley reconoce valor de original.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "comparecientes",
+  "simple": "Las personas que concurren a firmar una escritura o a una audiencia.",
+  "tecnica": "Sujetos que concurren personalmente o representados ante un funcionario o tribunal para otorgar un acto o intervenir en él.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "salvar enmiendas",
+  "simple": "Dejar constancia de una corrección antes de firmar.",
+  "tecnica": "Aprobación expresa, antes de las firmas, de las enmiendas, raspaduras o agregados de un instrumento para que tengan valor.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "firma a ruego",
+  "simple": "Alguien firma por quien no sabe o no puede.",
+  "tecnica": "Firma que estampa un tercero a petición del otorgante que no sabe o no puede firmar, con las formalidades que la ley exija.",
+  "confundir": "firma por poder, en que se actúa como representante.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "desglose",
+  "simple": "Sacar un documento del lugar donde estaba agregado.",
+  "tecnica": "Retiro autorizado de un documento desde un expediente, protocolo o registro, dejando la constancia correspondiente.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "Conservador",
+  "simple": "Funcionario que lleva los registros de propiedades y otros actos.",
+  "tecnica": "Ministro de fe encargado de los registros conservatorios, como los de bienes raíces, comercio y minas, y de certificar su contenido.",
+  "confundir": "notario, que autoriza instrumentos pero no los inscribe en esos registros.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "registro parcial del conservador",
+  "simple": "Cada libro separado del Conservador: propiedad, hipotecas, prohibiciones.",
+  "tecnica": "Cada uno de los registros en que se divide el Registro Conservatorio de Bienes Raíces, según la clase de título que se inscribe.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "anotación presuntiva",
+  "simple": "Ingreso provisional de un título que todavía no puede inscribirse.",
+  "tecnica": "Anotación en el repertorio conservatorio de un título con defectos subsanables, que conserva provisionalmente su preferencia mientras se corrigen.",
+  "confundir": "inscripción, que es el asiento definitivo en el registro.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "reparo registral",
+  "simple": "Observación que impide inscribir mientras no se corrija.",
+  "tecnica": "Defecto representado por el conservador u oficial registrador que obsta a la inscripción hasta que se subsane.",
+  "confundir": "reparo de cuentas, propio de la fiscalización financiera.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "inscripción",
+  "simple": "Anotar oficialmente un acto en un registro.",
+  "tecnica": "Asiento que se practica en un registro público con las menciones exigidas, para publicidad, prueba, oponibilidad o como forma de tradición.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "gravamen",
+  "simple": "Carga que pesa sobre un bien a favor de otro.",
+  "tecnica": "Carga o limitación que afecta un bien, como hipoteca o servidumbre, y que restringe el pleno ejercicio del dominio.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "subinscripción",
+  "simple": "Nota al margen que modifica una inscripción.",
+  "tecnica": "Asiento practicado al margen de una inscripción para modificarla, rectificarla, complementarla o cancelarla.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "cancelación de inscripción",
+  "simple": "Dejar sin efecto una inscripción.",
+  "tecnica": "Subinscripción o nueva inscripción que priva de efecto, total o parcialmente, a una inscripción anterior.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "factor de comercio",
+  "simple": "Empleado que maneja un negocio en nombre del comerciante.",
+  "tecnica": "Mandatario dependiente encargado de administrar un establecimiento o negocio por cuenta y en nombre del comerciante.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "migración societaria",
+  "simple": "Pasar una sociedad de un sistema de registro a otro.",
+  "tecnica": "Traslado de una sociedad desde el régimen registral tradicional al registro electrónico simplificado, o a la inversa, sin crear una persona nueva.",
+  "confundir": "transformación, que cambia el tipo social.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "oponibilidad de un acto",
+  "simple": "Poder hacer valer un acto frente a terceros. Se dice oponerlo.",
+  "tecnica": "Aptitud de un acto o derecho para hacerse valer frente a otras personas, incluidas las que no participaron en él, cumplidos los requisitos de publicidad.",
+  "confundir": "validez, que se refiere a que el acto cumpla sus requisitos.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "partida",
+  "simple": "Cada asiento del Registro Civil: nacimiento, matrimonio, defunción.",
+  "tecnica": "Inscripción practicada en el Registro Civil que deja constancia de un hecho o acto del estado civil.",
+  "confundir": "certificado, que reproduce o resume la partida.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "pase de sepultación",
+  "simple": "Permiso del Registro Civil para sepultar. También llamado licencia.",
+  "tecnica": "Autorización del Oficial del Registro Civil que permite la sepultación de un cadáver una vez inscrita la defunción o verificados sus antecedentes.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "proceso afinado",
+  "simple": "Juicio que ya terminó.",
+  "tecnica": "Causa o expediente completamente concluido, sin trámites pendientes, que puede archivarse.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "testimonio de un documento",
+  "simple": "Copia o certificación de lo que consta en un documento guardado.",
+  "tecnica": "Copia o certificación expedida por un ministro de fe que reproduce lo que consta en un documento bajo su custodia.",
+  "confundir": "testimonio de un testigo, que es su declaración.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "nota marginal",
+  "simple": "Anotación al margen de una escritura que la liga con algo posterior.",
+  "tecnica": "Constancia escrita al margen de un instrumento o inscripción que lo relaciona con un acto posterior que lo modifica o complementa.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "certificado de firma electrónica",
+  "simple": "Archivo que asegura de quién es una firma electrónica.",
+  "tecnica": "Certificación electrónica que da fe del vínculo entre el firmante y los datos con que crea su firma.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "prestador de servicios de certificación",
+  "simple": "Empresa u organismo que entrega certificados de firma electrónica.",
+  "tecnica": "Entidad que emite certificados de firma electrónica y puede prestar servicios relacionados, sujeta a acreditación cuando corresponda.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "fecha electrónica",
+  "simple": "Marca digital que muestra cuándo se hizo algo.",
+  "tecnica": "Conjunto de datos en forma electrónica que permite constatar el momento de una actuación efectuada sobre otros datos.",
+  "confundir": "fecha cierta, que es el efecto probatorio de la fecha frente a terceros.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "repositorio digital",
+  "simple": "Almacén electrónico de respaldo de documentos.",
+  "tecnica": "Sistema electrónico de almacenamiento y resguardo de documentos que asegura su integridad y consulta posterior.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "enunciativo",
+  "simple": "Lo que un documento menciona de paso, sin ser su objeto.",
+  "tecnica": "Declaración de un instrumento que relata o menciona hechos sin constituir su contenido dispositivo, con distinto valor probatorio.",
+  "confundir": "dispositivo, lo que expresa el acto que se celebra.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "autoridad apostillante",
+  "simple": "La oficina que puede poner una apostilla.",
+  "tecnica": "Órgano designado por cada Estado parte del convenio respectivo para certificar la autenticidad de sus documentos públicos mediante apostilla.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "Sistema Electrónico Único de Apostillas",
+  "simple": "Registro central chileno de apostillas electrónicas.",
+  "tecnica": "Sistema electrónico centralizado, a cargo del ministerio de relaciones exteriores, mediante el cual se otorgan y verifican las apostillas.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "documento privado con certificación",
+  "simple": "Documento particular al que un funcionario agregó una constancia.",
+  "tecnica": "Instrumento privado sobre el cual un ministro de fe certifica un hecho, como la autenticidad de una firma, sin convertirlo en instrumento público.",
+  "confundir": "instrumento público, autorizado íntegramente por funcionario competente.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "instrumento público extranjero",
+  "simple": "Documento oficial otorgado en otro país.",
+  "tecnica": "Instrumento autorizado fuera de Chile con carácter público según el país de origen, que requiere legalización o apostilla para valer.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "artículo transitorio",
+  "simple": "Regla que ordena el paso de la norma antigua a la nueva.",
+  "tecnica": "Disposición de vigencia temporal que regula la transición entre el régimen anterior y el nuevo, como plazos y situaciones pendientes.",
+  "confundir": "disposiciones permanentes, que rigen indefinidamente.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "versión consolidada",
+  "simple": "Texto de una norma con todos los cambios incorporados.",
+  "tecnica": "Texto que integra en un solo cuerpo las modificaciones vigentes a una fecha determinada, con fines de consulta.",
+  "confundir": "texto refundido, fijado oficialmente por la autoridad habilitada.",
+  "modulos": [
+   29
+  ]
+ }
+]

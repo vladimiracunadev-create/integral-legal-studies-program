@@ -16,11 +16,11 @@
 
 [← S](letra-s.md) · [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md) · [U →](letra-u.md)
 
-[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
+[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [K](letra-k.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**185 términos**, con la versión simple y la técnica.
+**218 términos**, con la versión simple y la técnica.
 
 ### tabla de agravios
 
@@ -29,12 +29,27 @@ Herramienta que relaciona cada decisión impugnada con el error atribuido, el pe
 - **En simple:** Cuadro que junta cada defecto del fallo con el perjuicio y lo que se pide.
 - **Módulos:** [83](../../curriculum/modulos/modulo-83.md)
 
+### tacha de falsedad
+
+Impugnación de la autenticidad de la firma o del instrumento en la oportunidad legal para hacerlo.
+
+- **En simple:** Alegar que la firma o el documento no son auténticos.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
 ### tacha de testigos
 
 Alegación de una causal legal de inhabilidad contra un testigo por existir circunstancias que afectan su imparcialidad o idoneidad.
 
 - **En simple:** Cuestionamiento de la credibilidad de un testigo.
 - **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
+### tácita reconducción
+
+Renovación del arrendamiento que resulta de hechos inequívocos de las partes tras su terminación, en las condiciones que la ley admite.
+
+- **En simple:** El arriendo sigue porque las partes actúan como si continuara.
+- **No confundir con:** No basta la mera retención de la cosa.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### talla mínima
 
@@ -122,6 +137,13 @@ Alícuota o proporción fijada por la ley que, aplicada a la base imponible, det
 - **No confundir con:** No confundir con la tasa como tributo por un servicio.
 - **Módulos:** [51](../../curriculum/modulos/modulo-51.md)
 
+### tasación
+
+Valoración de un bien que sirve de base para el remate u otros efectos.
+
+- **En simple:** Ponerle valor a un bien.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
 ### técnica legislativa
 
 Conjunto de criterios de estructura, lenguaje, definiciones y remisiones aplicables a la redacción de proyectos de ley y normas, con el fin de lograr coherencia, precisión y aplicabilidad.
@@ -163,6 +185,20 @@ Temor de disgustar a ascendientes u otras personas a quienes se debe sumisión y
 
 - **En simple:** Es el miedo a desagradar a una persona a la que se respeta mucho, como un padre o un jefe.
 - **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
+### tenedor fiduciario
+
+Persona que administra los bienes del fideicomiso cuando no hay propietario fiduciario determinado, con facultades propias de un curador de bienes.
+
+- **En simple:** Administrador de los bienes mientras se ve quién es el dueño fiduciario.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+
+### tenencia de bienes del albacea
+
+Facultad que el testador puede conferir al ejecutor para tener bienes, con los derechos y deberes de un curador de herencia yacente.
+
+- **En simple:** Poder del albacea para tener bienes de la sucesión.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
 
 ### tenencia responsable
 
@@ -242,6 +278,13 @@ Concepción según la cual tener un derecho es ser beneficiario de deberes justi
 - **No confundir con:** Con la teoría de la voluntad.
 - **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
+### teoría del riesgo
+
+Conjunto de reglas que determina cuál de las partes soporta la pérdida fortuita de la cosa debida y si subsiste la obligación correlativa.
+
+- **En simple:** Reglas sobre quién carga con la pérdida cuando nadie tuvo culpa.
+- **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
+
 ### teoría predictiva del Derecho
 
 Concepción realista que entiende las afirmaciones jurídicas como pronósticos sobre la decisión de los órganos aplicadores.
@@ -256,11 +299,46 @@ Teoría de Kelsen que describe el Derecho como sistema de normas, depurado de el
 - **En simple:** Estudiar el Derecho sin mezclar moral, política ni sociología.
 - **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
+### tercer poseedor de la finca hipotecada
+
+Persona que tiene la finca gravada sin haberse obligado personalmente a la deuda, contra quien se dirige la acción hipotecaria previa notificación.
+
+- **En simple:** Quien adquiere una propiedad hipotecada sin ser el deudor.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+
 ### tercería
 
 Incidente por el que un tercero ingresa a un juicio ejecutivo para reclamar el dominio de bienes embargados o preferencia de pago.
 
 - **En simple:** Intervención de un tercero en un juicio para defender su derecho.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
+### tercería de dominio
+
+Intervención de quien alega ser dueño de los bienes embargados para que se excluyan de la ejecución.
+
+- **En simple:** Un tercero reclama que el bien embargado es suyo.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
+### tercería de pago
+
+Intervención de un acreedor sin preferencia que pide participar en el producto porque el deudor carece de otros bienes.
+
+- **En simple:** Un acreedor pide concurrir al reparto a prorrata.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
+### tercería de posesión
+
+Intervención de quien sostiene ser poseedor de los bienes embargados para obtener su alzamiento.
+
+- **En simple:** Un tercero reclama que poseía el bien embargado.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
+### tercería de prelación
+
+Intervención de un tercero que invoca un crédito preferente sobre el producto de los bienes.
+
+- **En simple:** Un acreedor pide pagarse antes que el que ejecuta.
 - **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
 ### tercero afectado
@@ -270,6 +348,27 @@ Persona cuyos derechos pueden resultar afectados por la entrega de lo solicitado
 - **En simple:** Persona distinta de quien pide la información, cuyos derechos podrían verse afectados.
 - **No confundir con:** Tercerista en un juicio.
 - **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
+
+### tercero civilmente responsable
+
+Persona obligada a indemnizar por un hecho ajeno en razón de su vínculo con el autor.
+
+- **En simple:** Quien paga aunque no hizo el daño.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
+
+### tercero en discordia
+
+Árbitro designado para dirimir las discrepancias entre los árbitros que impidan formar mayoría en la decisión.
+
+- **En simple:** Árbitro que desempata cuando los otros no se ponen de acuerdo.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
+### tercero poseedor
+
+Persona que adquiere del obligado la cosa o un derecho sobre ella y que puede verse afectada por acciones de dominio, resolución o hipotecas.
+
+- **En simple:** Quien adquirió la cosa o un derecho sobre ella después.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### term sheet
 
@@ -284,6 +383,13 @@ Término del contrato antes de su vencimiento por mutuo acuerdo, incumplimiento 
 
 - **En simple:** El fin de un contrato público antes de lo previsto, por una causa específica.
 - **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
+### terminación unilateral del acuerdo de unión civil
+
+Término por voluntad de un conviviente civil manifestada con las formalidades legales y notificada al otro.
+
+- **En simple:** Fin de la unión por decisión de uno solo.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
 ### término anticipado del contrato
 
@@ -307,6 +413,13 @@ Referente respecto del cual se examina si existe una diferencia de trato en un j
 - **En simple:** El grupo o persona con que se contrasta un trato.
 - **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
+### término de emplazamiento
+
+Plazo que se concede al demandado, desde la notificación, para comparecer y contestar.
+
+- **En simple:** Plazo para contestar la demanda.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
 ### término definido
 
 Expresión cuyo significado se fija una vez en un instrumento y se emplea de modo uniforme, normalmente distinguida gráficamente.
@@ -328,6 +441,13 @@ Término que aparece en ambas premisas y no en la conclusión, y que permite enl
 
 - **En simple:** El concepto que une las dos premisas de un silogismo.
 - **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### término probatorio
+
+Lapso dentro del cual las partes deben producir sus pruebas, especialmente la testimonial.
+
+- **En simple:** Plazo para rendir la prueba.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### término probatorio administrativo
 
@@ -388,6 +508,13 @@ Hábitat total de las regiones que los pueblos ocupan o utilizan de alguna otra 
 - **En simple:** Espacio ocupado y utilizado por un pueblo indígena.
 - **Módulos:** [85](../../curriculum/modulos/modulo-85.md)
 
+### territorio jurisdiccional
+
+Ámbito geográfico dentro del cual un tribunal o auxiliar, como un notario, puede ejercer válidamente sus funciones.
+
+- **En simple:** La zona donde alguien puede ejercer su cargo.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
+
 ### terrorismo
 
 Delitos cometidos con finalidad de causar temor en la población o de imponer decisiones a la autoridad, sujetos a ley especial.
@@ -439,6 +566,13 @@ Servicio público a cargo de la recaudación de ingresos fiscales y de la cobran
 
 - **En simple:** Organismo del Estado que recauda impuestos y cobra las deudas con el Fisco.
 - **Módulos:** [52](../../curriculum/modulos/modulo-52.md)
+
+### tesoro
+
+Moneda, joyas u otros efectos preciosos elaborados por el hombre, sepultados o escondidos, sin memoria ni indicio de su dueño.
+
+- **En simple:** Cosas valiosas escondidas hace tanto que nadie recuerda al dueño.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
 
 ### testador
 
@@ -511,12 +645,28 @@ Declarante cuya actitud adversa dificulta el examen de quien lo presentó. Figur
 - **En simple:** Testigo que responde en contra de quien lo presentó o evade sus preguntas.
 - **Módulos:** [34](../../curriculum/modulos/modulo-34.md)
 
+### testigo instrumental
+
+Persona que asiste al otorgamiento de un instrumento o testamento para cumplir una solemnidad.
+
+- **En simple:** Testigo que presencia el acto como requisito de validez.
+- **No confundir con:** No confundir con el testigo que declara en juicio sobre hechos.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
 ### testigo protegido
 
 Testigo respecto del cual se adoptan medidas de protección debido a un riesgo para su vida o integridad.
 
 - **En simple:** Testigo cuya identidad y seguridad se resguardan.
 - **Módulos:** [40](../../curriculum/modulos/modulo-40.md)
+
+### testimonio de un documento
+
+Copia o certificación expedida por un ministro de fe que reproduce lo que consta en un documento bajo su custodia.
+
+- **En simple:** Copia o certificación de lo que consta en un documento guardado.
+- **No confundir con:** testimonio de un testigo, que es su declaración.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
 
 ### texto consolidado
 
@@ -525,6 +675,13 @@ Versión que integra en el texto original las modificaciones vigentes a una fech
 - **En simple:** Versión de una norma que ya incorpora los cambios posteriores hasta una fecha.
 - **No confundir con:** Texto refundido, que se dicta formalmente con habilitación para sistematizar normas.
 - **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
+### texto derogado
+
+Disposición privada de vigencia, que solo puede aplicarse a situaciones regidas por ella según las reglas de transitoriedad.
+
+- **En simple:** Redacción de una norma que ya no rige.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
 
 ### texto histórico
 
@@ -654,6 +811,14 @@ Persona o grupo a quien el ordenamiento atribuye un derecho y la facultad de exi
 - **En simple:** Quien puede invocar un derecho.
 - **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [16](../../curriculum/modulos/modulo-16.md)
 
+### titular del cargo
+
+Persona nombrada para servir un cargo en propiedad, en contraste con quienes lo desempeñan transitoriamente.
+
+- **En simple:** Quien ocupa el cargo en propiedad.
+- **No confundir con:** suplente e interino.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
+
 ### titular del proyecto
 
 Persona natural o jurídica que propone ejecutar un proyecto o actividad sometido a evaluación ambiental y que asume las obligaciones derivadas de la resolución de calificación y de la fiscalización posterior.
@@ -730,6 +895,13 @@ Disciplina que identifica y mide sustancias químicas en fluidos y tejidos para 
 
 - **En simple:** Detección de drogas, alcohol y venenos en el cuerpo o en muestras.
 - **Módulos:** [38](../../curriculum/modulos/modulo-38.md)
+
+### traba del embargo
+
+Perfeccionamiento del embargo mediante la entrega real o simbólica de los bienes a un depositario.
+
+- **En simple:** El momento en que el bien queda embargado.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
 ### trabajador
 
@@ -810,6 +982,13 @@ Servicios legales prestados sin remuneración a personas o causas que lo necesit
 - **En simple:** Trabajo jurídico voluntario y gratuito que realiza un abogado por interés público.
 - **Módulos:** [76](../../curriculum/modulos/modulo-76.md), [77](../../curriculum/modulos/modulo-77.md)
 
+### trabajo separado de la mujer casada
+
+Ejercicio de una actividad remunerada independiente de la del cónyuge, presupuesto del patrimonio reservado.
+
+- **En simple:** Empleo u oficio de la mujer distinto al del marido.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
 ### tradición
 
 Modo de adquirir el dominio de las cosas que consiste en su entrega por el dueño a otro, existiendo un título traslaticio y facultad e intención de transferir.
@@ -846,6 +1025,13 @@ Conjunto de actitudes, fuentes, métodos y categorías históricamente transmiti
 - **En simple:** Una forma heredada de entender el Derecho que comparten varios países.
 - **No confundir con:** Con la tradición como modo de adquirir el dominio.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### tradición simbólica o ficta
+
+Forma de tradición en que la entrega no es material, sino representada por un hecho que confiere al adquirente la disposición de la cosa.
+
+- **En simple:** Entregar una cosa mediante un signo, como las llaves.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
 
 ### traducción funcional
 
@@ -912,6 +1098,13 @@ Control de oficio de ciertas resoluciones por el tribunal superior cuando no se 
 - **No confundir con:** No confundir con la consulta indígena.
 - **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [16](../../curriculum/modulos/modulo-16.md)
 
+### trámite esencial
+
+Actuación que la ley considera indispensable y cuya falta constituye causal de casación en la forma.
+
+- **En simple:** Diligencia cuya omisión permite anular el juicio.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
 ### trampa de mezcla
 
 Error en que se combinan premisas correctas de ámbitos o supuestos distintos para derivar una consecuencia que ninguna autoriza.
@@ -925,6 +1118,13 @@ Contrato en que las partes terminan extrajudicialmente un litigio pendiente o pr
 
 - **En simple:** Es un acuerdo en que las partes ceden algo para evitar un juicio o terminarlo.
 - **Módulos:** [20](../../curriculum/modulos/modulo-20.md), [26](../../curriculum/modulos/modulo-26.md), [29](../../curriculum/modulos/modulo-29.md)
+
+### transeúnte
+
+Persona que se halla en un lugar sin tener allí domicilio ni residencia estable.
+
+- **En simple:** Persona que está de paso en un lugar.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
 ### transferencia de competencias
 
@@ -1028,6 +1228,13 @@ Estrategia de integrar la perspectiva de género en el diseño y evaluación de 
 - **En simple:** Incorporar el enfoque de género en toda política pública.
 - **Módulos:** [86](../../curriculum/modulos/modulo-86.md)
 
+### traslado o retención ilícita de niños
+
+Desplazamiento a otro Estado, o no restitución, de un niño con infracción de un derecho de custodia efectivamente ejercido.
+
+- **En simple:** Llevarse o no devolver a un niño violando derechos de cuidado.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+
 ### trasplante
 
 Procedimiento médico de sustitución de un órgano o tejido, sujeto a regulación de donación, asignación y prohibición de comercio.
@@ -1106,6 +1313,13 @@ Operación o conjunto de operaciones sobre datos personales, como recolección, 
 - **En simple:** Cualquier uso que se haga de datos personales, como guardarlos o compartirlos.
 - **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
 
+### tratativas preliminares
+
+Negociaciones previas sin oferta formal, que no obligan a contratar pero exigen actuar de buena fe.
+
+- **En simple:** Conversaciones antes de que haya una oferta firme.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### trato digno
 
 Estándar que exige a órganos y particulares un comportamiento respetuoso, sin humillaciones ni discriminación.
@@ -1155,6 +1369,20 @@ Registro que permite reconstruir las versiones de un documento, sus modificacion
 
 - **En simple:** Dejar constancia de qué decía antes un texto y por qué cambió.
 - **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
+
+### tribunal
+
+Órgano establecido por la ley para conocer, juzgar y hacer ejecutar lo juzgado en los asuntos de su competencia.
+
+- **En simple:** Órgano que juzga.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
+### tribunal a quo y ad quem
+
+Denominación del tribunal inferior cuya resolución se impugna y del superior llamado a revisarla.
+
+- **En simple:** El que dictó la resolución y el que conoce del recurso.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
 ### tribunal ambiental
 
@@ -1303,6 +1531,13 @@ Prestación pecuniaria exigida coactivamente por el Estado en ejercicio de su po
 - **En simple:** Pago obligatorio que las personas y empresas hacen al Estado para financiar los gastos públicos.
 - **No confundir con:** No todo tributo es impuesto: la tasa se paga por un servicio específico recibido.
 - **Módulos:** [51](../../curriculum/modulos/modulo-51.md)
+
+### tronco común
+
+Persona de la que proceden las líneas que unen a dos parientes colaterales.
+
+- **En simple:** El antepasado del que descienden dos parientes.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
 ### tuición
 

@@ -16,11 +16,11 @@
 
 [← T](letra-t.md) · [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md) · [V →](letra-v.md)
 
-[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
+[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [K](letra-k.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**32 términos**, con la versión simple y la técnica.
+**38 términos**, con la versión simple y la técnica.
 
 ### ubi lex non distinguit
 
@@ -43,6 +43,14 @@ Idea de que el derecho penal es subsidiario y fragmentario: solo debe intervenir
 - **En simple:** El castigo penal debe ser el último recurso, cuando otras soluciones no bastan.
 - **Módulos:** [30](../../curriculum/modulos/modulo-30.md)
 
+### última versión
+
+Redacción consolidada más reciente de una norma disponible en la fuente oficial, que puede no ser la aplicable al caso.
+
+- **En simple:** El texto actualizado más reciente que publica la fuente.
+- **No confundir con:** No confundir con la versión vigente a la fecha de los hechos.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md), [27](../../curriculum/modulos/modulo-27.md)
+
 ### ultraactividad
 
 Aplicación de una norma derogada a hechos o relaciones que nacieron durante su vigencia.
@@ -57,6 +65,13 @@ Aplicación de una norma derogada o modificada a hechos o situaciones que contin
 - **En simple:** Que una regla antigua se siga aplicando a situaciones nacidas bajo ella.
 - **No confundir con:** No confundir con la retroactividad, en que la norma nueva rige hechos anteriores.
 - **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
+### única instancia
+
+Conocimiento de un asunto en que la sentencia definitiva no es susceptible de recurso de apelación.
+
+- **En simple:** Fallo que no admite apelación.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### unidad de administración de causas
 
@@ -80,6 +95,14 @@ Unidad municipal encargada de la auditoría interna y del control de legalidad d
 - **No confundir con:** Contraloría General de la República, que es un control externo.
 - **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
 
+### unidad de fomento
+
+Unidad de cuenta reajustable de acuerdo con la inflación, empleada para expresar precios, rentas, créditos y obligaciones.
+
+- **En simple:** Unidad reajustable según el costo de la vida, muy usada en contratos.
+- **No confundir con:** No confundir con la unidad tributaria mensual.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### unidad de sala
 
 Área que prepara la sala, verifica asistencia, registra audiencias y apoya al juez durante su desarrollo.
@@ -95,12 +118,26 @@ Unidad reajustable que corresponde a la unidad tributaria mensual llevada a base
 - **No confundir con:** Unidad tributaria mensual.
 - **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
 
+### unidad vecinal
+
+Porción territorial delimitada de una comuna que sirve de base para constituir juntas de vecinos y organizar la participación local.
+
+- **En simple:** El territorio en que se organiza una junta de vecinos.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### uniformidad terminológica
 
 Criterio de redacción que evita alternar sinónimos para un mismo concepto, porque el lector puede suponer significados distintos.
 
 - **En simple:** Usar la misma palabra para la misma cosa en todo el texto.
 - **Módulos:** [73](../../curriculum/modulos/modulo-73.md)
+
+### universalidad
+
+Pluralidad de bienes o relaciones que el Derecho considera una unidad, sea de hecho o de derecho.
+
+- **En simple:** Conjunto de bienes y deudas tratado como una sola cosa.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
 
 ### universalidad de los derechos humanos
 
@@ -172,6 +209,13 @@ Noción comparada de excepción amplia a derechos de autor; en Chile existen exc
 
 - **En simple:** Uso permitido de obras sin pagar, en casos limitados.
 - **Módulos:** [62](../../curriculum/modulos/modulo-62.md)
+
+### uso privativo
+
+Aprovechamiento de un bien reservado exclusivamente a un sujeto, con exclusión de los demás.
+
+- **En simple:** Uso reservado a alguien en particular.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
 ### uso social
 

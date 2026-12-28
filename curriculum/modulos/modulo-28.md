@@ -275,29 +275,107 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 📖 Términos de este módulo
 
-21 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+99 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
 
+- **[aceleración](../../docs/glosarios/letra-a.md):** Si dejas de pagar, se puede cobrar de una vez todo lo que falta.
 - **[acta de mediación](../../docs/glosarios/letra-a.md):** Documento que deja constancia del resultado de la mediación.
+- **[actuario](../../docs/glosarios/letra-a.md):** Quien da fe de lo actuado en un juicio cuando no hay ministro de fe.
+- **[acuerdo de arbitraje](../../docs/glosarios/letra-a.md):** El pacto de resolver una disputa con árbitros y no con jueces.
+- **[arbitrabilidad](../../docs/glosarios/letra-a.md):** Si un asunto puede o no resolverse por árbitros.
 - **[arbitraje](../../docs/glosarios/letra-a.md):** Juicio resuelto por un árbitro y no por un juez.
+- **[arbitraje forzoso](../../docs/glosarios/letra-a.md):** Asuntos que la ley obliga a llevar ante un árbitro.
+- **[arbitraje voluntario](../../docs/glosarios/letra-a.md):** Ir a árbitro porque las partes así lo acordaron.
 - **[árbitro](../../docs/glosarios/letra-a.md):** Persona elegida para resolver un conflicto.
 - **[árbitro arbitrador](../../docs/glosarios/letra-a.md):** Árbitro que falla según su prudencia y equidad.
 - **[árbitro de derecho](../../docs/glosarios/letra-a.md):** Árbitro que falla aplicando la ley.
 - **[árbitro mixto](../../docs/glosarios/letra-a.md):** Árbitro que sigue la ley en el procedimiento y la equidad en el fondo.
+- **[Arb-Med](../../docs/glosarios/letra-a.md):** Se arbitra, se guarda la decisión y después se media.
 - **[audiencia de conciliación](../../docs/glosarios/letra-a.md):** Audiencia donde el juez propone un acuerdo.
 - **[autocomposición](../../docs/glosarios/letra-a.md):** Solución del conflicto por las propias partes.
 - **[avenimiento](../../docs/glosarios/letra-a.md):** Acuerdo al que llegan las partes para terminar un conflicto, que el tribunal aprueba.
+- **[bifurcación](../../docs/glosarios/letra-b.md):** Resolver primero una cuestión y dejar lo demás para después.
+- **[calendario procesal](../../docs/glosarios/letra-c.md):** Fechas fijadas para cada etapa del juicio o arbitraje.
+- **[carta de pago](../../docs/glosarios/letra-c.md):** Papel en que el acreedor declara que recibió el pago.
+- **[caucus](../../docs/glosarios/letra-c.md):** Reunión privada del mediador con una sola de las partes.
+- **[cita desplazada](../../docs/glosarios/letra-c.md):** Cita que existe pero no dice lo que se le atribuye. También llamada atribución errónea.
 - **[cláusula compromisoria](../../docs/glosarios/letra-c.md):** Cláusula del contrato que somete futuros conflictos a arbitraje.
+- **[cláusula escalonada](../../docs/glosarios/letra-c.md):** Pacto de intentar negociar o mediar antes de arbitrar o demandar.
+- **[cláusula patológica](../../docs/glosarios/letra-c.md):** Cláusula de arbitraje mal escrita que no permite ponerlo en marcha.
+- **[coalición](../../docs/glosarios/letra-c.md):** Algunos se juntan para pesar más frente a los demás.
+- **[coalición bloqueadora](../../docs/glosarios/letra-c.md):** Grupo que puede impedir que se decida.
+- **[coalición ganadora](../../docs/glosarios/letra-c.md):** Grupo que suma lo necesario para decidir.
+- **[compromisario](../../docs/glosarios/letra-c.md):** El árbitro a quien se le encargó el asunto.
 - **[compromiso arbitral](../../docs/glosarios/letra-c.md):** Acuerdo para someter un conflicto concreto a arbitraje.
+- **[comunicación asincrónica](../../docs/glosarios/letra-c.md):** Cada uno responde cuando puede, no al mismo tiempo.
 - **[conciliación](../../docs/glosarios/letra-c.md):** Acuerdo entre las partes propuesto con ayuda del juez.
+- **[condominio](../../docs/glosarios/letra-c.md):** Edificio o terreno con partes privadas y otras comunes a todos.
+- **[conferencia de organización](../../docs/glosarios/letra-c.md):** Primera reunión para acordar cómo se llevará el arbitraje.
+- **[conferencia restaurativa](../../docs/glosarios/letra-c.md):** Reunión preparada entre el afectado, el responsable y sus apoyos.
+- **[confidencialidad](../../docs/glosarios/letra-c.md):** Lo que se dice o conoce en el proceso no se cuenta afuera.
+- **[conflicto](../../docs/glosarios/letra-c.md):** Choque entre personas que quieren cosas que parecen incompatibles.
+- **[convenio de pago](../../docs/glosarios/letra-c.md):** Acuerdo sobre cómo y cuándo se pagará una deuda.
+- **[criterio objetivo](../../docs/glosarios/letra-c.md):** Una referencia externa que no depende de lo que quiera cada parte.
+- **[determinación por experto](../../docs/glosarios/letra-d.md):** Un especialista resuelve un punto técnico concreto.
+- **[disputa comercial](../../docs/glosarios/letra-d.md):** Conflicto que surge de un negocio entre empresas o comerciantes.
+- **[efecto erga omnes](../../docs/glosarios/letra-e.md):** Que vale para todos, no solo para quienes participaron.
+- **[escalada del conflicto](../../docs/glosarios/letra-e.md):** La pelea va subiendo de tono y se vuelve más rígida.
+- **[espera](../../docs/glosarios/letra-e.md):** Más plazo que el acreedor concede para pagar.
+- **[etapa prejudicial](../../docs/glosarios/letra-e.md):** Todo lo que pasa antes de presentar la demanda.
+- **[evaluación neutral temprana](../../docs/glosarios/letra-e.md):** Un tercero opina al inicio sobre qué tan fuerte es cada caso.
+- **[ex aequo et bono](../../docs/glosarios/letra-e.md):** Decidir según lo que parece justo, sin atarse a reglas estrictas.
+- **[exceso de confianza](../../docs/glosarios/letra-e.md):** Creer que se sabe o se acierta más de lo real.
+- **[hallazgo conjunto de hechos](../../docs/glosarios/letra-h.md):** Las partes investigan juntas lo que se discute.
 - **[heterocomposición](../../docs/glosarios/letra-h.md):** Solución del conflicto por un tercero que decide.
+- **[homologación](../../docs/glosarios/letra-h.md):** Una autoridad revisa un acuerdo y lo aprueba para darle más fuerza.
+- **[imparcialidad](../../docs/glosarios/letra-i.md):** Quien media o decide no favorece a ninguna parte.
+- **[instrucción inyectada](../../docs/glosarios/letra-i.md):** Texto escondido en un documento para manejar a una herramienta de IA.
+- **[interés colectivo](../../docs/glosarios/letra-i.md):** Lo que afecta a un grupo identificable unido por un mismo vínculo.
+- **[interfaz persuasiva](../../docs/glosarios/letra-i.md):** Pantalla diseñada para empujarte a decidir algo.
+- **[justicia restaurativa](../../docs/glosarios/letra-j.md):** Enfoque que busca reparar el daño con quienes lo sufrieron y causaron.
 - **[justicia vecinal](../../docs/glosarios/letra-j.md):** Solución de conflictos de la comunidad por medios cercanos.
+- **[Kompetenz-kompetenz](../../docs/glosarios/letra-k.md):** El árbitro puede decidir si le toca o no conocer el caso.
 - **[laudo](../../docs/glosarios/letra-l.md):** Sentencia que dicta el árbitro.
 - **[laudo arbitral](../../docs/glosarios/letra-l.md):** La decisión final que dicta un árbitro.
+- **[laudo en términos convenidos](../../docs/glosarios/letra-l.md):** El acuerdo de las partes convertido en laudo.
+- **[laudo motivado](../../docs/glosarios/letra-l.md):** Decisión arbitral que explica por qué se resolvió así.
+- **[libre administrador](../../docs/glosarios/letra-l.md):** Persona que puede disponer de sus bienes por sí sola.
+- **[litigio](../../docs/glosarios/letra-l.md):** Pelea que ya se está discutiendo ante un juez u otro que decide.
+- **[materia indisponible](../../docs/glosarios/letra-m.md):** Aquello que las partes no pueden negociar libremente.
+- **[Med-Arb](../../docs/glosarios/letra-m.md):** Primero se media y, si no hay acuerdo, se arbitra.
 - **[mediación familiar](../../docs/glosarios/letra-m.md):** Proceso en que un tercero ayuda a la familia a llegar a acuerdos.
+- **[mediación obligatoria](../../docs/glosarios/letra-m.md):** Mediación que la ley exige intentar antes de poder demandar.
+- **[mediación prejudicial](../../docs/glosarios/letra-m.md):** Intento de acordar con un tercero antes de demandar.
 - **[mediación previa familiar](../../docs/glosarios/letra-m.md):** Intento obligatorio de acuerdo antes de ir a juicio en ciertas causas de familia.
 - **[mediador](../../docs/glosarios/letra-m.md):** Tercero imparcial que ayuda a las partes a conversar.
+- **[minijuicio](../../docs/glosarios/letra-m.md):** Cada lado muestra su caso en corto a sus jefes para que negocien.
 - **[negociación](../../docs/glosarios/letra-n.md):** Conversación directa entre las partes para llegar a un acuerdo.
+- **[negociación automatizada](../../docs/glosarios/letra-n.md):** El programa cruza las ofertas sin que intervenga una persona.
+- **[negociación multipartita](../../docs/glosarios/letra-n.md):** Negociación con tres o más lados que deciden.
+- **[neutralidad](../../docs/glosarios/letra-n.md):** El tercero no impone su idea sobre cuál es el resultado correcto.
+- **[ODR (resolución de disputas en línea)](../../docs/glosarios/letra-o.md):** Arreglar conflictos por internet.
+- **[orden procesal](../../docs/glosarios/letra-o.md):** Resolución del árbitro que fija cómo sigue el procedimiento.
 - **[partidor](../../docs/glosarios/letra-p.md):** Árbitro que divide los bienes de la herencia.
+- **[pendiente declarado](../../docs/glosarios/letra-p.md):** Dato que se reconoce abiertamente como no verificado.
+- **[petición de nulidad](../../docs/glosarios/letra-p.md):** Forma de pedir que se anule un laudo internacional.
+- **[poder para transigir](../../docs/glosarios/letra-p.md):** Autorización expresa para cerrar un acuerdo en nombre de otro.
+- **[provisión de fondos](../../docs/glosarios/letra-p.md):** Plata que se adelanta para gastos y honorarios.
+- **[prueba de realidad](../../docs/glosarios/letra-p.md):** Preguntas para que alguien mire con calma sus riesgos.
+- **[punto de retiro](../../docs/glosarios/letra-p.md):** El peor acuerdo que todavía aceptarías antes de levantarte de la mesa.
+- **[reformulación](../../docs/glosarios/letra-r.md):** Repetir con otras palabras lo que alguien dijo, sin cambiar el sentido.
+- **[renuncia a objetar](../../docs/glosarios/letra-r.md):** Si no reclamas a tiempo, pierdes el derecho a hacerlo.
+- **[reparación simbólica](../../docs/glosarios/letra-r.md):** Un gesto que no es dinero pero importa al afectado, como una disculpa.
+- **[revelación del árbitro](../../docs/glosarios/letra-r.md):** El árbitro cuenta todo lo que podría hacer dudar de su imparcialidad.
+- **[sala de datos](../../docs/glosarios/letra-s.md):** Lugar ordenado y controlado donde se comparten documentos.
+- **[Sello SERNAC](../../docs/glosarios/letra-s.md):** Distintivo para contratos que cumplen ciertas exigencias del consumidor.
+- **[separabilidad de la cláusula arbitral](../../docs/glosarios/letra-s.md):** La cláusula de arbitraje sobrevive aunque se discuta el resto del contrato.
+- **[sin reconocer derecho](../../docs/glosarios/letra-s.md):** Frase para ofrecer algo sin admitir que el otro tiene razón.
+- **[tercero en discordia](../../docs/glosarios/letra-t.md):** Árbitro que desempata cuando los otros no se ponen de acuerdo.
+- **[unidad vecinal](../../docs/glosarios/letra-u.md):** El territorio en que se organiza una junta de vecinos.
+- **[valor esperado](../../docs/glosarios/letra-v.md):** Cada resultado posible pesado según qué tan probable es.
+- **[valor presente](../../docs/glosarios/letra-v.md):** Cuánto vale hoy una plata que se recibirá más adelante.
+- **[vía previa](../../docs/glosarios/letra-v.md):** Trámite que hay que cumplir antes de poder demandar.
+- **[voluntariedad](../../docs/glosarios/letra-v.md):** Nadie está obligado a seguir ni a firmar si no quiere.
+- **[zona de acuerdo](../../docs/glosarios/letra-z.md):** Margen en que lo que uno acepta y lo que acepta el otro se cruzan.
 
 ## 🧪 Práctica y cierre
 

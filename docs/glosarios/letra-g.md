@@ -16,11 +16,11 @@
 
 [← F](letra-f.md) · [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md) · [H →](letra-h.md)
 
-[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
+[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [K](letra-k.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**57 términos**, con la versión simple y la técnica.
+**64 términos**, con la versión simple y la técnica.
 
 ### gabinete ministerial
 
@@ -79,6 +79,14 @@ Derecho del consumidor, dentro del plazo legal, a exigir reparación, cambio del
 - **En simple:** Derecho a reparación, cambio o devolución cuando un producto nuevo viene defectuoso.
 - **Módulos:** [56](../../curriculum/modulos/modulo-56.md)
 
+### garantía real
+
+Caución que afecta un bien específico al pago de una obligación, como la prenda o la hipoteca.
+
+- **En simple:** Seguridad que recae sobre una cosa determinada.
+- **No confundir con:** Se opone a la garantía personal, como la fianza.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md), [22](../../curriculum/modulos/modulo-22.md)
+
 ### garantías constitucionales
 
 Instrumentos normativos e institucionales destinados a asegurar la eficacia de los derechos y de la propia Constitución, como las acciones jurisdiccionales, los controles de constitucionalidad y las reservas de ley.
@@ -113,6 +121,13 @@ Costos de administración, conservación y reparación de bienes comunes de una 
 
 - **En simple:** Son los pagos mensuales que hacen los dueños de un edificio para mantener las áreas compartidas.
 - **Módulos:** [59](../../curriculum/modulos/modulo-59.md)
+
+### gastos extraordinarios
+
+Desembolsos no periódicos ni previsibles, distintos de los ordinarios comprendidos en la pensión, que requieren regulación específica.
+
+- **En simple:** Necesidades posteriores e imprevisibles que no cubre la pensión usual.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
 ### Gendarmería de Chile
 
@@ -213,12 +228,33 @@ Proceso de identificación, reducción y manejo de riesgos que incluye prevenci�
 - **En simple:** Forma de prevenir y reducir daños por catástrofes.
 - **Módulos:** [94](../../curriculum/modulos/modulo-94.md)
 
+### gestión no contenciosa
+
+Asunto en que el tribunal interviene sin que exista controversia entre partes.
+
+- **En simple:** Trámite ante juez sin contienda entre partes.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+
 ### gestión pendiente
 
 Asunto en tramitación ante un tribunal en el cual el precepto impugnado puede aplicarse y resultar decisivo.
 
 - **En simple:** Un juicio o trámite judicial todavía abierto, necesario para pedir que no se aplique una ley en él.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [11](../../curriculum/modulos/modulo-11.md)
+
+### gestión preparatoria
+
+Diligencia judicial anterior a la ejecución destinada a constituir o perfeccionar un título ejecutivo.
+
+- **En simple:** Trámite previo que crea o completa un título para cobrar.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md), [27](../../curriculum/modulos/modulo-27.md)
+
+### gestión útil
+
+Diligencia apta para dar curso progresivo a los autos, relevante para interrumpir el abandono.
+
+- **En simple:** Actuación que de verdad hace avanzar el juicio.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### gestor de intereses particulares
 
@@ -361,6 +397,20 @@ Política de financiamiento que cubre aranceles y matrícula para estudiantes qu
 
 - **En simple:** Beneficio para que ciertos estudiantes no paguen su carrera.
 - **Módulos:** [61](../../curriculum/modulos/modulo-61.md)
+
+### gratuito
+
+Carácter del acto que tiene por objeto la utilidad de una sola de las partes, sufriendo la otra el gravamen.
+
+- **En simple:** Acto en que solo una parte se beneficia.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md), [20](../../curriculum/modulos/modulo-20.md)
+
+### gravamen
+
+Carga o limitación que afecta un bien, como hipoteca o servidumbre, y que restringe el pleno ejercicio del dominio.
+
+- **En simple:** Carga que pesa sobre un bien a favor de otro.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
 
 ### gravamen especial
 

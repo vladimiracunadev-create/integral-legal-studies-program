@@ -16,11 +16,11 @@
 
 [← U](letra-u.md) · [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md) · [Z →](letra-z.md)
 
-[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
+[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [K](letra-k.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**89 términos**, con la versión simple y la técnica.
+**102 términos**, con la versión simple y la técnica.
 
 ### vacaciones
 
@@ -95,6 +95,14 @@ Principio financiero según el cual el dinero disponible hoy tiene mayor valor q
 - **En simple:** Una suma hoy vale más que la misma suma en el futuro.
 - **Módulos:** [53](../../curriculum/modulos/modulo-53.md)
 
+### valor esperado
+
+Promedio de los resultados posibles de una decisión ponderados por su probabilidad, usado para comparar litigar con acordar.
+
+- **En simple:** Cada resultado posible pesado según qué tan probable es.
+- **No confundir con:** resultado más probable, que es solo uno de los escenarios.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### valor p
 
 Probabilidad, calculada bajo la hipótesis nula, de obtener un estadístico al menos tan extremo como el observado.
@@ -124,6 +132,13 @@ Proporción de resultados positivos que son verdaderos; depende de la sensibilid
 
 - **En simple:** Qué tan probable es que un resultado positivo sea correcto.
 - **Módulos:** [93](../../curriculum/modulos/modulo-93.md)
+
+### valor presente
+
+Valor actual de un flujo futuro, obtenido descontándolo a una tasa que refleja el costo del dinero y el riesgo de no percibirlo.
+
+- **En simple:** Cuánto vale hoy una plata que se recibirá más adelante.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### valor probatorio
 
@@ -180,6 +195,27 @@ Auxiliar del procedimiento concursal que fiscaliza la administración durante la
 
 - **En simple:** Persona que supervisa el proceso de reorganización.
 - **Módulos:** [50](../../curriculum/modulos/modulo-50.md)
+
+### venta al martillo
+
+Enajenación de bienes en subasta pública dirigida por un martillero.
+
+- **En simple:** Remate a cargo de un martillero.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
+### venta de cosa ajena
+
+Compraventa sobre una cosa que no pertenece al vendedor, válida entre las partes pero sin afectar los derechos del dueño mientras no se extingan.
+
+- **En simple:** Vender algo que no es del vendedor.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### venta forzada
+
+Enajenación que se realiza por ministerio de un tribunal para pagar a los acreedores, representando al dueño.
+
+- **En simple:** Venta hecha por orden de la justicia.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### verbo rector
 
@@ -245,6 +281,14 @@ Cualidad de un enunciado creíble o probable en apariencia, que no acredita por 
 - **No confundir con:** No confundir con la razón de verosimilitud estadística.
 - **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
 
+### versión consolidada
+
+Texto que integra en un solo cuerpo las modificaciones vigentes a una fecha determinada, con fines de consulta.
+
+- **En simple:** Texto de una norma con todos los cambios incorporados.
+- **No confundir con:** texto refundido, fijado oficialmente por la autoridad habilitada.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
+
 ### versión consultada
 
 Redacción específica de una norma o documento utilizada en un trabajo, individualizada por fecha y fuente de consulta.
@@ -258,6 +302,14 @@ Redacción de una disposición vigente durante un intervalo determinado, distint
 
 - **En simple:** El texto de una norma tal como regía en cierto período.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [02](../../curriculum/modulos/modulo-02.md), [03](../../curriculum/modulos/modulo-03.md), [04](../../curriculum/modulos/modulo-04.md), [06](../../curriculum/modulos/modulo-06.md), [07](../../curriculum/modulos/modulo-07.md), [08](../../curriculum/modulos/modulo-08.md), [09](../../curriculum/modulos/modulo-09.md), [10](../../curriculum/modulos/modulo-10.md), [11](../../curriculum/modulos/modulo-11.md), [13](../../curriculum/modulos/modulo-13.md), [15](../../curriculum/modulos/modulo-15.md), [16](../../curriculum/modulos/modulo-16.md)
+
+### versión vigente
+
+Texto de una norma, con sus modificaciones incorporadas, que produce efectos en una fecha determinada y que debe identificarse antes de aplicarla.
+
+- **En simple:** La redacción de una norma que rige en la fecha que interesa.
+- **No confundir con:** No confundir con la última versión publicada, que puede no regir todavía.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
 ### versiones de una norma
 
@@ -288,6 +340,13 @@ Facultad del Presidente de la República de formular observaciones a un proyecto
 - **En simple:** El Presidente devuelve una ley aprobada al Congreso con observaciones antes de promulgarla.
 - **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
 
+### vía administrativa
+
+Cauce para obtener una actuación o revisar una decisión ante la propia Administración, sin intervención de un tribunal.
+
+- **En simple:** Resolver algo ante un servicio público, sin ir a juicio.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
+
 ### vía de impugnación
 
 Recurso, reclamo o procedimiento por el que puede pedirse la revisión de un acto o decisión.
@@ -301,6 +360,13 @@ Restricción a la libertad de expresión mediante mecanismos aparentemente neutr
 
 - **En simple:** Restringir la expresión de forma disfrazada, por ejemplo controlando recursos.
 - **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+
+### vía previa
+
+Gestión administrativa, de reclamo o de mediación que la ley o el contrato exigen agotar antes de ejercer la acción judicial o arbitral.
+
+- **En simple:** Trámite que hay que cumplir antes de poder demandar.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### viabilidad
 
@@ -379,6 +445,13 @@ Disciplina que analiza a la víctima, su relación con el hecho, sus necesidades
 
 - **En simple:** Estudio de las víctimas de los delitos y de lo que viven.
 - **Módulos:** [39](../../curriculum/modulos/modulo-39.md)
+
+### vida contemplada en la renta vitalicia
+
+Persona natural de cuya existencia depende la duración de la renta vitalicia, que puede no ser el pensionario.
+
+- **En simple:** La persona cuya vida fija cuánto dura el pago.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### vida privada
 
@@ -472,6 +545,13 @@ Forma de violencia que afecta la integridad emocional mediante humillación, con
 - **En simple:** Maltrato que daña la mente o la autoestima.
 - **Módulos:** [86](../../curriculum/modulos/modulo-86.md)
 
+### violencia psíquica
+
+Conducta que afecta la salud o integridad psicológica de una persona, incluida en el concepto de violencia intrafamiliar.
+
+- **En simple:** Daño con humillaciones, amenazas o control.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+
 ### violencia sexual
 
 Actos de naturaleza sexual cometidos sin consentimiento, mediante fuerza, coacción o abuso.
@@ -536,6 +616,13 @@ Intención atribuida al autor de la norma, reconstruida a partir del texto y de 
 - **En simple:** Idea sobre lo que quisieron quienes hicieron la ley.
 - **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
 
+### voluntad real o interna
+
+Querer íntimo del sujeto, distinto de la manifestación exterior por la que se da a conocer.
+
+- **En simple:** Lo que la persona de verdad quiere.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
 ### voluntad tácita
 
 Manifestación de voluntad que se deduce de hechos o conductas inequívocas, sin declaración expresa.
@@ -549,6 +636,14 @@ Actividad solidaria realizada de forma libre y sin remuneración, en el marco de
 
 - **En simple:** Trabajo que alguien hace por decisión propia, sin pago, para ayudar a otros.
 - **Módulos:** [88](../../curriculum/modulos/modulo-88.md)
+
+### voluntariedad
+
+Principio de los mecanismos consensuales según el cual las partes participan libremente, pueden retirarse y solo quedan obligadas por lo que consienten.
+
+- **En simple:** Nadie está obligado a seguir ni a firmar si no quiere.
+- **No confundir con:** obligatoriedad de intentar la mediación: puede exigirse asistir, pero no acordar.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### voluntario
 

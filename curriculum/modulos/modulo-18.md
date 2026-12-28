@@ -202,7 +202,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 📖 Términos de este módulo
 
-74 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+129 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
 
 - **[abuso del derecho](../../docs/glosarios/letra-a.md):** Usar un derecho propio con el único fin de perjudicar a otro.
 - **[acto a título gratuito](../../docs/glosarios/letra-a.md):** Es el que beneficia a una persona sin que esta pague nada a cambio, como una donación.
@@ -210,66 +210,120 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[acto de administración](../../docs/glosarios/letra-a.md):** Es el que busca conservar o hacer producir los bienes, como arrendar una casa.
 - **[acto de disposición](../../docs/glosarios/letra-a.md):** Es el que cambia la propiedad de un bien, como venderlo o regalarlo.
 - **[acto entre vivos](../../docs/glosarios/letra-a.md):** Es el que produce efectos mientras las personas viven, como una compraventa.
+- **[acto humano](../../docs/glosarios/letra-a.md):** Conducta voluntaria de una persona.
 - **[acto jurídico](../../docs/glosarios/letra-a.md):** Es una decisión de una persona hecha para producir un efecto que la ley reconoce, como vender una casa.
 - **[acto jurídico bilateral](../../docs/glosarios/letra-a.md):** Es el que nace del acuerdo entre dos o más personas, como un contrato.
 - **[acto jurídico unilateral](../../docs/glosarios/letra-a.md):** Es el que nace de la voluntad de una sola persona, como un testamento.
 - **[acto por causa de muerte](../../docs/glosarios/letra-a.md):** Es el que produce efectos recién cuando la persona fallece, como un testamento.
+- **[actuación de oficio](../../docs/glosarios/letra-a.md):** Cuando un juez o autoridad actúa sin que nadie se lo pida.
+- **[afirmación atómica](../../docs/glosarios/letra-a.md):** Frase mínima que puede ser verdadera o falsa por sí sola.
 - **[agencia oficiosa](../../docs/glosarios/letra-a.md):** Cuando alguien administra los asuntos de otra persona sin que se lo hayan pedido, para evitarle un perjuicio.
+- **[alucinación de la inteligencia artificial](../../docs/glosarios/letra-a.md):** Cuando un sistema de inteligencia artificial inventa algo y lo presenta como cierto.
+- **[amenaza legítima](../../docs/glosarios/letra-a.md):** Avisar que se ejercerá un derecho por las vías que corresponden.
+- **[asignatario modal](../../docs/glosarios/letra-a.md):** Quien recibe algo con el encargo de destinarlo a un fin.
+- **[bitácora de verificación](../../docs/glosarios/letra-b.md):** Registro de qué se comprobó, cuándo y con qué resultado.
 - **[buena fe](../../docs/glosarios/letra-b.md):** Actuar con honestidad y lealtad en los acuerdos y en el cumplimiento.
+- **[buena fe objetiva](../../docs/glosarios/letra-b.md):** Deber de comportarse con lealtad y corrección.
+- **[buena fe subjetiva](../../docs/glosarios/letra-b.md):** Creer honestamente que se actúa conforme a Derecho.
 - **[capacidad](../../docs/glosarios/letra-c.md):** Es la aptitud de una persona para tener derechos y para ejercerlos por sí misma.
 - **[capacidad de ejercicio](../../docs/glosarios/letra-c.md):** La posibilidad de celebrar actos y contratos por uno mismo, sin necesitar a otra persona.
 - **[capacidad para contratar](../../docs/glosarios/letra-c.md):** Es la aptitud de las partes para firmar un contrato válido por sí mismas.
 - **[causa](../../docs/glosarios/letra-c.md):** La razón que movió a alguien a obligarse, que debe ser real y lícita.
 - **[causa del acto jurídico](../../docs/glosarios/letra-c.md):** Es la razón inmediata por la que alguien se obliga, como recibir el precio al vender.
 - **[causa ilícita](../../docs/glosarios/letra-c.md):** Es cuando el motivo del negocio va contra la ley, el orden público o las buenas costumbres.
+- **[cesionario](../../docs/glosarios/letra-c.md):** Quien recibe los derechos que otro le traspasa.
 - **[condición](../../docs/glosarios/letra-c.md):** Un hecho futuro e incierto del que depende que un derecho nazca o desaparezca.
+- **[condición fallida](../../docs/glosarios/letra-c.md):** Condición que ya se sabe que no se va a cumplir.
+- **[condición potestativa](../../docs/glosarios/letra-c.md):** Condición que depende de la voluntad de una parte.
 - **[condición resolutoria](../../docs/glosarios/letra-c.md):** Es un hecho futuro e incierto que, si ocurre, hace desaparecer un derecho ya adquirido.
 - **[condición suspensiva](../../docs/glosarios/letra-c.md):** Es un hecho futuro e incierto del que depende que el derecho nazca.
+- **[condonación](../../docs/glosarios/letra-c.md):** Perdonar una deuda.
+- **[consensualismo](../../docs/glosarios/letra-c.md):** Regla de que basta el acuerdo para obligarse, salvo excepciones.
 - **[consentimiento](../../docs/glosarios/letra-c.md):** Es el acuerdo de las partes en celebrar un contrato.
+- **[contraescritura](../../docs/glosarios/letra-c.md):** Documento que cambia en secreto o después lo pactado en una escritura.
 - **[convención](../../docs/glosarios/letra-c.md):** Es un acuerdo entre personas para crear, cambiar o terminar derechos.
+- **[cosa accesoria](../../docs/glosarios/letra-c.md):** Cosa que acompaña y sigue la suerte de otra principal.
+- **[cosa comerciable](../../docs/glosarios/letra-c.md):** Cosa que puede ser objeto de negocios entre particulares.
+- **[cosa litigiosa](../../docs/glosarios/letra-c.md):** Cosa cuyo dueño se está discutiendo en juicio.
+- **[cronología de hechos](../../docs/glosarios/letra-c.md):** Lista de hechos y documentos ordenados por fecha.
+- **[declaración de voluntad](../../docs/glosarios/letra-d.md):** La señal exterior con que se da a conocer lo que se quiere.
 - **[demente](../../docs/glosarios/letra-d.md):** Es la persona con una enfermedad mental grave que le impide manejar sus asuntos, según el término antiguo del Código.
+- **[doctrina de los actos propios](../../docs/glosarios/letra-d.md):** No se puede contradecir después la conducta que generó confianza en otro.
+- **[dolo bueno](../../docs/glosarios/letra-d.md):** La exageración publicitaria tolerada en el comercio.
 - **[dolo (civil)](../../docs/glosarios/letra-d.md):** Engaño o maniobra para que alguien celebre un acuerdo.
 - **[dolo como engaño](../../docs/glosarios/letra-d.md):** Es engañar a alguien con maniobras para que contrate.
+- **[dolo como vicio del consentimiento](../../docs/glosarios/letra-d.md):** Engaño que lleva a alguien a contratar.
 - **[dolo principal e incidental](../../docs/glosarios/letra-d.md):** Es la diferencia entre un engaño que hizo contratar y uno que solo hizo contratar peor.
+- **[elemento contextual](../../docs/glosarios/letra-e.md):** Entender una parte mirando el resto del texto y la conducta.
 - **[elementos de la esencia, de la naturaleza y accidentales](../../docs/glosarios/letra-e.md):** Son las partes de un contrato: lo imprescindible, lo que va de forma automática y lo que se agrega.
+- **[enajenación](../../docs/glosarios/letra-e.md):** Traspasar un bien o gravarlo con un derecho de otro.
 - **[error](../../docs/glosarios/letra-e.md):** Equivocarse sobre un aspecto importante al celebrar un contrato.
 - **[error accidental](../../docs/glosarios/letra-e.md):** Es un error sobre una cualidad secundaria de la cosa, que importa solo si fue lo que movió a contratar.
 - **[error de derecho](../../docs/glosarios/letra-e.md):** Es equivocarse sobre la ley, creer que algo está permitido cuando no lo está.
 - **[error de hecho](../../docs/glosarios/letra-e.md):** Es equivocarse sobre un dato real del negocio, como creer que compro un caballo y es una yegua.
+- **[error en la calidad de la cosa](../../docs/glosarios/letra-e.md):** Equivocarse sobre una cualidad de la cosa que se contrata.
 - **[error obstáculo](../../docs/glosarios/letra-e.md):** Es un error tan grande que las partes no se están entendiendo ni sobre lo básico del negocio.
 - **[error sobre la persona](../../docs/glosarios/letra-e.md):** Es equivocarse sobre quién es la otra parte, cuando esa persona era decisiva para el contrato.
 - **[error sustancial](../../docs/glosarios/letra-e.md):** Es un error sobre la calidad esencial de lo que se compra, como creer que es oro y es bronce.
+- **[excepción](../../docs/glosarios/letra-e.md):** Defensa que busca frenar o dejar sin efecto lo que se cobra o demanda.
+- **[excusabilidad del error](../../docs/glosarios/letra-e.md):** Exigencia de que el error no venga de un descuido grave propio.
 - **[formalidad de publicidad](../../docs/glosarios/letra-f.md):** Es una forma que busca que otros se enteren del acto, como inscribirlo o notificarlo.
 - **[formalidad habilitante](../../docs/glosarios/letra-f.md):** Es una autorización que permite a un incapaz actuar, como el permiso del juez.
 - **[formalidad por vía de prueba](../../docs/glosarios/letra-f.md):** Es una forma que sirve para probar el acto, pero que no lo hace nulo si falta.
 - **[fraude a la ley](../../docs/glosarios/letra-f.md):** Es usar un camino aparentemente legal para lograr algo que la ley prohíbe.
 - **[fuerza](../../docs/glosarios/letra-f.md):** Presión o amenaza grave que lleva a alguien a firmar algo que no quería.
 - **[fuerza física y moral](../../docs/glosarios/letra-f.md):** Es amenazar o presionar a alguien para que firme algo que no quería.
+- **[gratuito](../../docs/glosarios/letra-g.md):** Acto en que solo una parte se beneficia.
+- **[hecho en sentido amplio](../../docs/glosarios/letra-h.md):** Cualquier suceso que ocurre en el mundo.
+- **[hecho jurídico natural](../../docs/glosarios/letra-h.md):** Suceso de la naturaleza que produce efectos legales, como la muerte.
+- **[hecho simple o material](../../docs/glosarios/letra-h.md):** Suceso al que el Derecho no le da consecuencias.
+- **[ignorancia](../../docs/glosarios/letra-i.md):** No saber algo.
 - **[impúber](../../docs/glosarios/letra-i.md):** Es un niño menor de cierta edad, que la ley considera sin capacidad para actuar solo.
 - **[incapacidad absoluta](../../docs/glosarios/letra-i.md):** Situación de quien no puede actuar jurídicamente por sí mismo bajo ningún caso y necesita siempre a un representante.
 - **[incapacidad relativa](../../docs/glosarios/letra-i.md):** Situación de quien puede actuar solo con ayuda o autorización de su representante.
+- **[ineficacia](../../docs/glosarios/letra-i.md):** Que un acto no produzca efectos, del todo o frente a algunos.
 - **[inoponibilidad](../../docs/glosarios/letra-i.md):** Cuando un acto válido no puede afectar a personas ajenas a él.
+- **[integración](../../docs/glosarios/letra-i.md):** Llenar lo que el contrato o la ley no dijeron.
+- **[intención de los contratantes](../../docs/glosarios/letra-i.md):** Lo que las partes quisieron de verdad al contratar.
 - **[interpretación de los contratos](../../docs/glosarios/letra-i.md):** Es descubrir qué quisieron realmente las partes cuando el contrato es poco claro.
+- **[justo temor](../../docs/glosarios/letra-j.md):** Miedo razonable considerando la edad, sexo y condición de quien lo sufre.
 - **[lesión](../../docs/glosarios/letra-l.md):** Es el perjuicio económico que sufre quien da mucho más de lo que recibe en un negocio.
+- **[mal irreparable y grave](../../docs/glosarios/letra-m.md):** Daño serio que sería muy difícil deshacer.
 - **[manifestación de voluntad](../../docs/glosarios/letra-m.md):** Es expresar de algún modo la decisión, por palabras, por escrito o por hechos.
+- **[manifestación expresa de voluntad](../../docs/glosarios/letra-m.md):** Decir lo que se quiere de forma directa.
+- **[manifestación tácita de voluntad](../../docs/glosarios/letra-m.md):** Voluntad que se deduce de lo que alguien hace.
+- **[modalidad](../../docs/glosarios/letra-m.md):** Cláusula que cambia los efectos normales de un acto, como un plazo.
 - **[modo](../../docs/glosarios/letra-m.md):** Es una carga que se impone a quien recibe algo, como destinar una herencia a una obra.
 - **[nulidad](../../docs/glosarios/letra-n.md):** Es la sanción que deja sin efecto un acto por no cumplir lo que la ley exige para su validez.
 - **[nulidad absoluta](../../docs/glosarios/letra-n.md):** Sanción que deja sin efecto un acto por un defecto grave que interesa a toda la sociedad.
 - **[nulidad relativa](../../docs/glosarios/letra-n.md):** Sanción que permite anular un acto solo a la persona que protege, por ejemplo quien fue engañado.
 - **[objeto del acto jurídico](../../docs/glosarios/letra-o.md):** Es sobre qué recae el acuerdo: la cosa que se da o el servicio que se presta.
+- **[objeto determinado o determinable](../../docs/glosarios/letra-o.md):** Que se sabe qué es, o puede llegar a saberse.
 - **[objeto ilícito](../../docs/glosarios/letra-o.md):** Algo que la ley prohíbe contratar, como vender lo que no se puede vender.
+- **[oneroso](../../docs/glosarios/letra-o.md):** Acto en que las dos partes ganan algo y ponen algo.
+- **[opinión legal](../../docs/glosarios/letra-o.md):** Respuesta razonada de un abogado sobre una consulta, con su grado de seguridad.
 - **[persona incapaz](../../docs/glosarios/letra-p.md):** Es quien la ley no permite que celebre contratos solo, porque necesita representante o autorización.
+- **[petición concreta](../../docs/glosarios/letra-p.md):** Lo que exactamente se pide.
 - **[plazo](../../docs/glosarios/letra-p.md):** Un momento o un período fijado para que algo comience o termine.
 - **[plazo suspensivo y extintivo](../../docs/glosarios/letra-p.md):** Es la fecha desde la cual comienza o hasta la cual dura un derecho.
 - **[poder de representación](../../docs/glosarios/letra-p.md):** Es la autorización que permite a una persona actuar a nombre de otra.
+- **[poder especial](../../docs/glosarios/letra-p.md):** Poder para actos determinados.
+- **[regla del efecto útil](../../docs/glosarios/letra-r.md):** Entre dos sentidos, preferir aquel en que la cláusula sirve para algo.
+- **[repetición de lo pagado](../../docs/glosarios/letra-r.md):** Pedir que se devuelva lo que se pagó.
 - **[representación](../../docs/glosarios/letra-r.md):** Actuar en nombre de otra persona de modo que los efectos recaigan en ella.
 - **[representación legal](../../docs/glosarios/letra-r.md):** Es la que la ley otorga a ciertas personas para actuar por quienes no pueden, como los padres respecto de sus hijos.
 - **[representación voluntaria](../../docs/glosarios/letra-r.md):** Es la que una persona entrega a otra para que actúe en su nombre, como con un poder.
+- **[representado](../../docs/glosarios/letra-r.md):** Aquel por quien otro actúa, y en quien recaen los efectos.
 - **[representante legal](../../docs/glosarios/letra-r.md):** Es la persona autorizada por la ley para actuar a nombre de otra o de una organización.
 - **[requisito de existencia](../../docs/glosarios/letra-r.md):** Es lo mínimo que debe tener un acto para que exista: voluntad, objeto, causa y a veces formalidades.
 - **[requisito de validez](../../docs/glosarios/letra-r.md):** Es lo que debe cumplir un acto para ser plenamente válido: capacidad, voluntad sin vicios, objeto y causa lícitos.
 - **[rescisión](../../docs/glosarios/letra-r.md):** Es el nombre antiguo de la nulidad relativa, que deja sin efecto un acto por un vicio.
+- **[reserva mental](../../docs/glosarios/letra-r.md):** Querer en secreto algo distinto de lo que se declara.
+- **[restituciones mutuas](../../docs/glosarios/letra-r.md):** Devolverse lo recibido después de anulado un acto.
+- **[reticencia dolosa](../../docs/glosarios/letra-r.md):** Callar a propósito lo que se debía decir para engañar.
 - **[saneamiento de la nulidad](../../docs/glosarios/letra-s.md):** Es corregir un acto defectuoso para que quede válido, por ejemplo por confirmación o por el paso del tiempo.
+- **[saneamiento del vicio](../../docs/glosarios/letra-s.md):** Que un defecto de un acto ya no pueda alegarse.
+- **[sentido literal](../../docs/glosarios/letra-s.md):** Lo que dicen las palabras en su significado propio.
 - **[silencio como manifestación de voluntad](../../docs/glosarios/letra-s.md):** Es el caso excepcional en que no decir nada se toma como aceptación.
 - **[simulación](../../docs/glosarios/letra-s.md):** Es fingir un acto que no es real o esconder el real tras otro aparente.
 - **[solemnidad](../../docs/glosarios/letra-s.md):** Un requisito de forma que la ley exige para que un acto valga, como una escritura pública.
@@ -277,6 +331,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[sordo o sordomudo que no puede darse a entender](../../docs/glosarios/letra-s.md):** Es una persona sorda que no logra comunicar su voluntad y por eso la ley le exige apoyo para actuar.
 - **[temor reverencial](../../docs/glosarios/letra-t.md):** Es el miedo a desagradar a una persona a la que se respeta mucho, como un padre o un jefe.
 - **[vicio del consentimiento](../../docs/glosarios/letra-v.md):** Un defecto en la decisión de alguien al firmar, por ejemplo si fue engañado o presionado.
+- **[voluntad real o interna](../../docs/glosarios/letra-v.md):** Lo que la persona de verdad quiere.
 - **[voluntad tácita](../../docs/glosarios/letra-v.md):** Es la que se entiende por actos, sin palabras, como seguir pagando el arriendo.
 
 ## 🧪 Práctica y cierre

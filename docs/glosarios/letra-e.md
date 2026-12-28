@@ -16,11 +16,11 @@
 
 [← D](letra-d.md) · [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md) · [F →](letra-f.md)
 
-[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
+[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [K](letra-k.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**258 términos**, con la versión simple y la técnica.
+**297 términos**, con la versión simple y la técnica.
 
 ### ecosistema
 
@@ -78,6 +78,14 @@ Efecto de los derechos y valores constitucionales sobre la interpretación de la
 - **En simple:** La Constitución influye en cómo se lee todo el resto del Derecho.
 - **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
+### efecto declarativo de la partición
+
+Efecto por el que cada adjudicatario se reputa haber sucedido inmediata y exclusivamente al causante en lo adjudicado, sin parte en lo demás.
+
+- **En simple:** Se entiende que cada uno recibió su parte directamente del difunto.
+- **No confundir con:** No confundir con los títulos traslaticios de dominio.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
 ### efecto devolutivo
 
 Efecto de un recurso que entrega al superior el conocimiento del asunto; cuando se concede solo en este efecto, no suspende el cumplimiento de la resolución.
@@ -85,6 +93,14 @@ Efecto de un recurso que entrega al superior el conocimiento del asunto; cuando 
 - **En simple:** La apelación la revisa un tribunal superior, pero lo resuelto igual puede cumplirse entretanto.
 - **No confundir con:** Efecto suspensivo.
 - **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
+### efecto erga omnes
+
+Eficacia de un acto, acuerdo o sentencia que alcanza a todos, incluidas personas que no intervinieron, cuando la ley así lo dispone.
+
+- **En simple:** Que vale para todos, no solo para quienes participaron.
+- **No confundir con:** efecto relativo, limitado a las partes.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### efecto inmediato de la ley
 
@@ -121,6 +137,14 @@ Principio según el cual los contratos producen efectos solo entre las partes y 
 
 - **En simple:** Significa que el contrato obliga a quienes lo firman, no a terceros.
 - **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### efecto suspensivo de la apelación
+
+Efecto por el que la interposición del recurso suspende la competencia del inferior para seguir conociendo y ejecutar.
+
+- **En simple:** La apelación frena al juez que dictó la resolución.
+- **No confundir con:** Se opone al efecto devolutivo.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
 ### eficacia de la norma
 
@@ -189,6 +213,20 @@ Privación arbitraria de la vida cometida por agentes estatales o con su aquiesc
 - **En simple:** Matar a una persona por orden o con apoyo del Estado, sin juicio ni proceso legal.
 - **Módulos:** [67](../../curriculum/modulos/modulo-67.md), [70](../../curriculum/modulos/modulo-70.md)
 
+### ejecución sobre los bienes
+
+Actividad dirigida a obtener forzadamente el cumplimiento de una obligación realizando bienes del patrimonio del deudor.
+
+- **En simple:** Perseguir los bienes del deudor para cobrar.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
+
+### ejecutante y ejecutado
+
+Partes del juicio ejecutivo: el acreedor que pide la ejecución y el deudor contra quien se dirige.
+
+- **En simple:** Quien cobra forzadamente y a quien se le cobra.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
 ### ejecutoriedad
 
 Atributo del acto administrativo que permite a la Administración ponerlo en ejecución de oficio, salvo suspensión o exigencia legal de intervención judicial.
@@ -225,6 +263,13 @@ Separación de moléculas cargadas según su movilidad en un campo eléctrico, e
 
 - **En simple:** Técnica que separa fragmentos de material biológico mediante electricidad.
 - **Módulos:** [38](../../curriculum/modulos/modulo-38.md)
+
+### elemento contextual
+
+Criterio que interpreta cada cláusula o disposición en relación con el conjunto y con las circunstancias y conducta de las partes.
+
+- **En simple:** Entender una parte mirando el resto del texto y la conducta.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
 
 ### elemento gramatical
 
@@ -403,6 +448,20 @@ Entidad de propiedad estatal, con organización empresarial, creada por ley y qu
 - **En simple:** Empresa del Estado creada por ley para desarrollar una actividad económica o un servicio.
 - **No confundir con:** Sociedad con participación estatal, que se constituye bajo el derecho privado con autorización legal.
 - **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
+
+### empresario de una obra
+
+Contratista que asume la ejecución completa de una obra material, en los contratos de construcción a precio único.
+
+- **En simple:** Quien se encarga de toda una obra por un precio fijo.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md), [21](../../curriculum/modulos/modulo-21.md)
+
+### enajenación
+
+Acto por el que se transfiere el dominio o, en sentido amplio, se constituye sobre la cosa un derecho real que lo limita.
+
+- **En simple:** Traspasar un bien o gravarlo con un derecho de otro.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
 
 ### enajenación mental
 
@@ -589,6 +648,13 @@ Técnica de entrevista que privilegia el relato libre y las preguntas abiertas, 
 - **En simple:** Preguntar de forma abierta para que la persona cuente, sin ponerle palabras en la boca.
 - **Módulos:** [81](../../curriculum/modulos/modulo-81.md)
 
+### entrevista reservada
+
+Audiencia privada del juez, con apoyo técnico, para oír a un niño en un ambiente protegido.
+
+- **En simple:** Escuchar a alguien sin que estén las partes.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+
 ### enumeración ejemplar
 
 Listado que ilustra casos comprendidos en una categoría sin excluir otros que reúnan sus rasgos.
@@ -633,6 +699,14 @@ Enunciado cuya función es dirigir la conducta mediante obligaciones, prohibicio
 - **En simple:** Frase que ordena, prohíbe o permite algo, aunque no use el modo imperativo.
 - **No confundir con:** No confundir con el enunciado descriptivo, que puede ser verdadero o falso.
 - **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### enunciativo
+
+Declaración de un instrumento que relata o menciona hechos sin constituir su contenido dispositivo, con distinto valor probatorio.
+
+- **En simple:** Lo que un documento menciona de paso, sin ser su objeto.
+- **No confundir con:** dispositivo, lo que expresa el acto que se celebra.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
 
 ### epígrafe
 
@@ -725,6 +799,13 @@ Componente de la medición que fluctúa sin patrón y cuyo efecto promedio se re
 - **En simple:** Variación imprevisible entre mediciones de una misma cosa.
 - **Módulos:** [38](../../curriculum/modulos/modulo-38.md), [93](../../curriculum/modulos/modulo-93.md)
 
+### error crítico
+
+Equivocación de tal gravedad que invalida un análisis o actuación completa, con independencia del resto.
+
+- **En simple:** Falla que pone en riesgo a una persona o inventa derecho.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md), [27](../../curriculum/modulos/modulo-27.md)
+
 ### error de derecho
 
 Ignorancia o falsa creencia sobre una norma jurídica, que no vicia el consentimiento: nadie puede alegar ignorancia de la ley.
@@ -769,6 +850,13 @@ No rechazo de una hipótesis nula falsa, asociado a muestras pequeñas o efectos
 - **En simple:** No detectar un efecto que sí existe.
 - **Módulos:** [93](../../curriculum/modulos/modulo-93.md)
 
+### error en la calidad de la cosa
+
+Falsa representación sobre la sustancia o una calidad de la cosa, que vicia el consentimiento cuando es esencial o fue motivo determinante conocido por la otra parte.
+
+- **En simple:** Equivocarse sobre una cualidad de la cosa que se contrata.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
 ### error injustificado
 
 Estándar calificado de error, que exige una actuación carente de fundamento atendible y no basta con que la decisión sea después revocada o considerada equivocada.
@@ -783,6 +871,13 @@ Decisión jurisdiccional errada. En el sentido constitucional chileno, se refier
 
 - **En simple:** Decisión de un tribunal que resulta equivocada. Solo en casos graves y declarados por la Corte Suprema, como una condena injustificada en lo penal, da derecho a indemnización del Estado.
 - **Módulos:** [81](../../curriculum/modulos/modulo-81.md)
+
+### error manifiesto
+
+Equivocación evidente que se advierte de la sola lectura de la inscripción o de sus antecedentes y que admite corrección administrativa.
+
+- **En simple:** El error que salta a la vista al leer la inscripción o sus antecedentes.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
 ### error obstáculo
 
@@ -827,12 +922,27 @@ Convención que traduce rangos de razón de verosimilitud a expresiones como apo
 - **En simple:** Frases con que un perito describe cuánto respalda un hallazgo una versión frente a otra.
 - **Módulos:** [38](../../curriculum/modulos/modulo-38.md), [93](../../curriculum/modulos/modulo-93.md)
 
+### escalada del conflicto
+
+Proceso de intensificación progresiva de un conflicto en que aumentan la agresividad, los temas en disputa y la rigidez de las posiciones.
+
+- **En simple:** La pelea va subiendo de tono y se vuelve más rígida.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### escalafón judicial
 
 Ordenamiento de los funcionarios judiciales en tres ramas: el escalafón primario (jueces, ministros, relatores y secretarios, por categorías), el secundario (por series, como notarios, conservadores, procuradores del número y receptores) y el del personal de empleados. Dentro de cada categoría se ordena por antigüedad; los cargos del primario se proveen por ternas.
 
 - **En simple:** Lista ordenada de los cargos y funcionarios del Poder Judicial, por categorías, en la que se asciende.
 - **Módulos:** [76](../../curriculum/modulos/modulo-76.md)
+
+### Escalafón Secundario
+
+Clasificación legal, por series y categorías, de notarios, conservadores, archiveros y otros auxiliares para efectos de su nombramiento y carrera.
+
+- **En simple:** Ordenamiento de cargos auxiliares del Poder Judicial.
+- **No confundir con:** Escalafón Primario, que comprende a jueces y ministros.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
 
 ### escena del crimen
 
@@ -961,6 +1071,14 @@ Categoría de conservación que se aplica a especies con riesgo alto de desapare
 - **En simple:** Animal o planta de la que quedan tan pocos ejemplares que podría desaparecer.
 - **Módulos:** [57](../../curriculum/modulos/modulo-57.md), [90](../../curriculum/modulos/modulo-90.md)
 
+### especificación
+
+Especie de accesión en que de materia ajena se produce una obra o artefacto, lo que obliga a decidir a quién pertenece.
+
+- **En simple:** Hacer una obra nueva con material de otro.
+- **No confundir con:** No confundir con la individualización de las cosas de género.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+
 ### especificidad de una prueba
 
 Proporción de casos verdaderamente negativos que el método identifica como negativos.
@@ -983,6 +1101,14 @@ Método que ioniza moléculas y separa los iones según su relación masa-carga,
 - **En simple:** Técnica que identifica sustancias según la masa de sus fragmentos.
 - **Módulos:** [38](../../curriculum/modulos/modulo-38.md)
 
+### espera
+
+Plazo adicional otorgado al deudor para cumplir su obligación, por acuerdo o convenio, sin que por sí solo la extinga ni reduzca.
+
+- **En simple:** Más plazo que el acreedor concede para pagar.
+- **No confundir con:** quita, que rebaja el monto adeudado.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### espíritu de la ley
 
 Finalidad y orientación de un texto legal, reconstruida desde su contexto e historia, que auxilia en la interpretación de pasajes oscuros.
@@ -995,6 +1121,14 @@ Finalidad y orientación de un texto legal, reconstruida desde su contexto e his
 Promesa mutua de matrimonio que no produce obligación legal de contraerlo ni permite exigir una multa o indemnización por el incumplimiento; se regula solo en cuanto a ciertos efectos patrimoniales.
 
 - **En simple:** Promesa de matrimonio hecha entre dos personas.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
+### esposos
+
+En el lenguaje del Código, quienes van a contraer matrimonio, por oposición a los cónyuges ya casados.
+
+- **En simple:** Quienes están comprometidos a casarse.
+- **No confundir con:** No confundir con cónyuges.
 - **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
 ### establecimiento de larga estadía
@@ -1158,6 +1292,14 @@ Forma de Estado centrada en proteger libertades, propiedad y orden, con escasa i
 
 - **En simple:** Organismo que asesora en la planificación militar.
 - **Módulos:** [89](../../curriculum/modulos/modulo-89.md)
+
+### Estado Parte
+
+Estado que ha consentido en obligarse por un tratado y respecto del cual este está en vigor.
+
+- **En simple:** Estado que quedó obligado por un tratado.
+- **No confundir con:** No confundir con el Estado que solo lo firmó.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
 
 ### Estado social
 
@@ -1371,6 +1513,20 @@ Delito sexual en que se accede carnalmente a una persona mayor de cierta edad le
 - **En simple:** Es el acto sexual con una persona menor, que no es violación, pero en que hay engaño o abuso de confianza.
 - **Módulos:** [32](../../curriculum/modulos/modulo-32.md)
 
+### etapa de cumplimiento
+
+Fase posterior a la resolución destinada a ejecutar o hacer cumplir lo decidido.
+
+- **En simple:** Momento en que se hace efectivo lo resuelto.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
+### etapa prejudicial
+
+Fase anterior al inicio del proceso, en que se reúnen antecedentes, se requiere a la contraparte y se intentan soluciones o medidas preparatorias.
+
+- **En simple:** Todo lo que pasa antes de presentar la demanda.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### etapas del lavado de activos
 
 Fases que suelen distinguirse en el lavado: colocación, estratificación e integración de los bienes.
@@ -1470,6 +1626,13 @@ Análisis de probabilidades, costos y consecuencias de las opciones procesales.
 - **En simple:** Cálculo de qué puede salir bien o mal en un caso.
 - **Módulos:** [82](../../curriculum/modulos/modulo-82.md)
 
+### evaluación neutral temprana
+
+Mecanismo en que un tercero experto escucha a las partes en una fase inicial y emite una opinión reservada y no vinculante sobre fortalezas y riesgos.
+
+- **En simple:** Un tercero opina al inicio sobre qué tan fuerte es cada caso.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### evasión tributaria
 
 Incumplimiento de la obligación tributaria mediante ocultación o engaño al fisco, que puede constituir infracción administrativa o delito tributario, según su gravedad.
@@ -1527,6 +1690,14 @@ Técnica de contraexamen o examen que confronta lo declarado en juicio con una d
 - **En simple:** Mostrar que el testigo había dicho algo distinto antes.
 - **Módulos:** [34](../../curriculum/modulos/modulo-34.md)
 
+### ex aequo et bono
+
+Facultad de resolver conforme a la equidad y no según normas jurídicas estrictas, que requiere autorización expresa de las partes.
+
+- **En simple:** Decidir según lo que parece justo, sin atarse a reglas estrictas.
+- **No confundir con:** arbitraje de derecho, en que se falla aplicando la ley.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### examen de cuentas
 
 Control que verifica la legalidad, exactitud y respaldo de los ingresos y gastos rendidos, y que puede dar lugar a reparos.
@@ -1577,6 +1748,13 @@ Tamizaje, a menudo inmunológico, cuyo positivo requiere confirmación por una t
 - **En simple:** Primer examen que sugiere la presencia de drogas o tóxicos.
 - **Módulos:** [38](../../curriculum/modulos/modulo-38.md)
 
+### excepción
+
+Defensa del demandado que impide, modifica o extingue la pretensión, o corrige el procedimiento.
+
+- **En simple:** Defensa que busca frenar o dejar sin efecto lo que se cobra o demanda.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md), [19](../../curriculum/modulos/modulo-19.md), [20](../../curriculum/modulos/modulo-20.md), [26](../../curriculum/modulos/modulo-26.md), [27](../../curriculum/modulos/modulo-27.md)
+
 ### excepción a una regla
 
 Disposición que sustrae ciertos casos comprendidos en una regla general de su consecuencia o les asigna otra.
@@ -1585,12 +1763,26 @@ Disposición que sustrae ciertos casos comprendidos en una regla general de su c
 - **No confundir con:** Con la excepción procesal, que es una defensa del demandado.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [04](../../curriculum/modulos/modulo-04.md), [06](../../curriculum/modulos/modulo-06.md), [16](../../curriculum/modulos/modulo-16.md)
 
+### excepción anómala
+
+Excepción perentoria que la ley permite alegar después de la contestación, en cualquier estado de la causa y con límites.
+
+- **En simple:** Defensa de fondo que se puede oponer más tarde en el juicio.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
 ### excepción de contrato no cumplido
 
 Defensa propia de los contratos bilaterales por la que una parte puede negarse a cumplir mientras la otra no cumpla o no esté llana a cumplir.
 
 - **En simple:** Defensa de quien no cumple porque la otra parte tampoco ha cumplido.
 - **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### excepción de cosa juzgada
+
+Excepción que impide un nuevo juicio cuando concurren identidad de personas, cosa pedida y causa de pedir.
+
+- **En simple:** Defensa para que no se vuelva a discutir lo ya fallado.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### excepción dilatoria
 
@@ -1599,12 +1791,33 @@ Defensa del demandado que se refiere a la forma del juicio, como incompetencia o
 - **En simple:** Defensa que corrige o retrasa el juicio sin discutir el fondo.
 - **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
+### excepción omitida
+
+Error consistente en enunciar una regla general sin advertir las salvedades que la modifican.
+
+- **En simple:** Decir la regla sin el caso que la limita.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
 ### excepción perentoria
 
 Defensa de fondo del demandado que ataca la existencia o exigibilidad del derecho, como pago o prescripción.
 
 - **En simple:** Defensa que busca terminar el derecho reclamado.
 - **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
+### excepción personal
+
+Excepción fundada en circunstancias propias de un deudor, que en principio solo él puede invocar.
+
+- **En simple:** Defensa que solo puede usar una persona por su situación.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### excepción por incumplimiento de alimentos en el divorcio
+
+Defensa que permite rechazar el divorcio unilateral cuando el demandante incumplió reiteradamente su obligación de alimentos pudiendo cumplirla.
+
+- **En simple:** Defensa contra quien pide divorcio habiendo dejado de pagar alimentos.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
 ### excepción preliminar
 
@@ -1613,12 +1826,27 @@ Planteamiento previo del Estado ante la Corte Interamericana que busca impedir e
 - **En simple:** Alegación del Estado, al inicio de un caso internacional, para que no se examine el fondo.
 - **Módulos:** [67](../../curriculum/modulos/modulo-67.md), [68](../../curriculum/modulos/modulo-68.md)
 
+### excepción real
+
+Excepción inherente a la obligación principal, que puede oponer tanto el deudor como el fiador o codeudor.
+
+- **En simple:** Defensa que nace de la deuda misma y que cualquier obligado puede usar.
+- **No confundir con:** Se opone a la excepción personal.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### excepciones del juicio ejecutivo
 
 Defensas taxativas que el ejecutado puede oponer contra la ejecución, como pago, prescripción o falta de requisitos del título.
 
 - **En simple:** Defensas posibles para el deudor en el juicio ejecutivo.
 - **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
+### exceso de confianza
+
+Sesgo cognitivo por el que se sobrestima la exactitud del propio juicio o la probabilidad de éxito, por ejemplo al litigar.
+
+- **En simple:** Creer que se sabe o se acierta más de lo real.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### exceso reglamentario
 
@@ -1648,6 +1876,13 @@ Lesión por fricción que compromete la epidermis o dermis superficial y puede o
 - **En simple:** Raspadura que daña la capa superficial de la piel.
 - **Módulos:** [38](../../curriculum/modulos/modulo-38.md)
 
+### excusabilidad del error
+
+Requisito discutido en la doctrina según el cual solo puede invocarse el error que no proviene de negligencia grave del que lo sufre.
+
+- **En simple:** Exigencia de que el error no venga de un descuido grave propio.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
 ### exención tributaria
 
 Disposición legal que, verificado el hecho gravado, dispensa del pago del tributo en todo o parte. Es de interpretación estricta y debe estar contemplada expresamente en la ley.
@@ -1662,6 +1897,13 @@ Procedimiento ante la Corte Suprema de Chile para reconocer y dar fuerza ejecuti
 
 - **En simple:** Trámite para que una sentencia dictada en otro país valga en Chile.
 - **Módulos:** [69](../../curriculum/modulos/modulo-69.md)
+
+### exheredación o desheredamiento
+
+Disposición testamentaria que priva a un legitimario de todo o parte de su legítima, fundada en causa legal probada.
+
+- **En simple:** Privar a un heredero forzoso de su parte por causas legales.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
 
 ### exhibición de documentos
 
@@ -1684,6 +1926,13 @@ Comunicación de cooperación judicial por la que un tribunal solicita a una aut
 - **En simple:** Solicitud de un tribunal a otro de otro país para que realice una diligencia, como notificar o tomar declaración.
 - **Módulos:** [69](../../curriculum/modulos/modulo-69.md)
 
+### exigibilidad
+
+Cualidad de la obligación cuyo cumplimiento puede reclamarse actualmente, por no estar sujeta a plazo ni condición suspensiva pendientes.
+
+- **En simple:** El momento desde el cual ya se puede cobrar.
+- **Módulos:** [19](../../curriculum/modulos/modulo-19.md), [21](../../curriculum/modulos/modulo-21.md)
+
 ### eximente de responsabilidad
 
 Circunstancia que excluye o limita la responsabilidad, como el caso fortuito o la culpa de la víctima.
@@ -1696,6 +1945,14 @@ Circunstancia que excluye o limita la responsabilidad, como el caso fortuito o l
 Comienzo de la personalidad de la persona natural, que la ley fija en el nacimiento, cuando la criatura se separa completamente de la madre y sobrevive aunque sea un instante. Antes, el no nacido recibe protección especial.
 
 - **En simple:** Es el momento desde el cual la ley reconoce a alguien como persona, al nacer.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
+
+### existencia natural
+
+Expresión doctrinal para la vida del ser humano en el vientre materno, previa al nacimiento, que el Derecho protege aunque todavía no hay personalidad civil.
+
+- **En simple:** La vida antes de nacer.
+- **No confundir con:** No confundir con la existencia legal.
 - **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
 ### exoneración
@@ -1741,6 +1998,20 @@ Conjunto de piezas procesales creadas con fines docentes. Debe rotularse FICTICI
 - **En simple:** Carpeta de práctica con un caso inventado para ejercitar el trabajo del abogado.
 - **Módulos:** [82](../../curriculum/modulos/modulo-82.md)
 
+### expensas o mejoras necesarias
+
+Desembolsos sin los cuales la cosa se habría perdido o deteriorado, abonables al poseedor vencido según las reglas.
+
+- **En simple:** Gastos indispensables para conservar la cosa.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+
+### expensas para la litis
+
+Suma que un cónyuge debe suministrar al otro para costear su defensa en juicio cuando carece de recursos propios.
+
+- **En simple:** Dinero para que el otro cónyuge pueda defenderse en juicio.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
 ### experimento aleatorio
 
 Procedimiento repetible o concebible cuyo resultado es incierto y pertenece a un conjunto definido de resultados posibles.
@@ -1769,6 +2040,13 @@ Explicación de los antecedentes, finalidades y líneas de un proyecto o texto n
 - **En simple:** La parte que cuenta por qué se quiso dictar una norma.
 - **No confundir con:** En Chile, los fundamentos de un proyecto de ley figuran en el mensaje (Presidente) o la moción (parlamentarios).
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### exposición imprudente al daño
+
+Conducta culpable de la víctima que contribuye a su propio daño y autoriza a reducir la apreciación del perjuicio.
+
+- **En simple:** La víctima se puso en riesgo y eso reduce la indemnización.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
 
 ### expropiación
 
@@ -1833,6 +2111,13 @@ Conjunto de causas que ponen fin a la responsabilidad penal, como la muerte del 
 
 - **En simple:** Son las razones por las que ya no se puede castigar, como la muerte o el paso del tiempo.
 - **Módulos:** [31](../../curriculum/modulos/modulo-31.md)
+
+### extracto
+
+Síntesis de un acto, escritura o gestión que la ley ordena publicar o inscribir para dar publicidad a terceros.
+
+- **En simple:** Resumen de una solicitud o resolución que se publica para que otros se enteren.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
 ### extradición
 

@@ -203,30 +203,75 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 📖 Términos de este módulo
 
-22 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+67 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
 
+- **[acta notarial](../../docs/glosarios/letra-a.md):** Constancia escrita de lo que el notario vio o le consta.
+- **[anotación presuntiva](../../docs/glosarios/letra-a.md):** Ingreso provisional de un título que todavía no puede inscribirse.
 - **[archivero judicial](../../docs/glosarios/letra-a.md):** Funcionario que guarda los expedientes y documentos judiciales.
+- **[artículo transitorio](../../docs/glosarios/letra-a.md):** Regla que ordena el paso de la norma antigua a la nueva.
+- **[autoridad apostillante](../../docs/glosarios/letra-a.md):** La oficina que puede poner una apostilla.
 - **[autorización de firma](../../docs/glosarios/letra-a.md):** Verificación notarial de la firma de un documento.
+- **[auxiliar de la administración de justicia](../../docs/glosarios/letra-a.md):** Quien colabora con los tribunales sin ser juez.
+- **[cancelación de inscripción](../../docs/glosarios/letra-c.md):** Dejar sin efecto una inscripción.
 - **[certificado de dominio vigente](../../docs/glosarios/letra-c.md):** Documento que muestra quién es el dueño de un inmueble.
+- **[certificado de firma electrónica](../../docs/glosarios/letra-c.md):** Archivo que asegura de quién es una firma electrónica.
 - **[certificado de hipotecas y gravámenes](../../docs/glosarios/letra-c.md):** Documento que muestra si un inmueble tiene deudas o limitaciones.
 - **[certificado de nacimiento](../../docs/glosarios/letra-c.md):** Documento que prueba la fecha y datos del nacimiento.
+- **[cita desplazada](../../docs/glosarios/letra-c.md):** Cita que existe pero no dice lo que se le atribuye. También llamada atribución errónea.
+- **[comparecientes](../../docs/glosarios/letra-c.md):** Las personas que concurren a firmar una escritura o a una audiencia.
+- **[Conservador](../../docs/glosarios/letra-c.md):** Funcionario que lleva los registros de propiedades y otros actos.
+- **[copia autorizada](../../docs/glosarios/letra-c.md):** Copia fiel firmada por quien puede certificarla.
+- **[desglose](../../docs/glosarios/letra-d.md):** Sacar un documento del lugar donde estaba agregado.
 - **[documento electrónico](../../docs/glosarios/letra-d.md):** Documento almacenado en formato digital.
+- **[documento privado con certificación](../../docs/glosarios/letra-d.md):** Documento particular al que un funcionario agregó una constancia.
+- **[enunciativo](../../docs/glosarios/letra-e.md):** Lo que un documento menciona de paso, sin ser su objeto.
+- **[Escalafón Secundario](../../docs/glosarios/letra-e.md):** Ordenamiento de cargos auxiliares del Poder Judicial.
 - **[escritura pública](../../docs/glosarios/letra-e.md):** Documento hecho ante notario con formalidades legales.
+- **[factor de comercio](../../docs/glosarios/letra-f.md):** Empleado que maneja un negocio en nombre del comerciante.
 - **[fe pública](../../docs/glosarios/letra-f.md):** Garantía de que un documento o acto es verdadero.
+- **[fecha electrónica](../../docs/glosarios/letra-f.md):** Marca digital que muestra cuándo se hizo algo.
+- **[firma a ruego](../../docs/glosarios/letra-f.md):** Alguien firma por quien no sabe o no puede.
 - **[firma electrónica avanzada](../../docs/glosarios/letra-f.md):** Firma digital con mayor seguridad que permite acreditar quién firmó.
 - **[firma electrónica simple](../../docs/glosarios/letra-f.md):** Firma digital sin mayores garantías.
+- **[gravamen](../../docs/glosarios/letra-g.md):** Carga que pesa sobre un bien a favor de otro.
+- **[inscripción](../../docs/glosarios/letra-i.md):** Anotar oficialmente un acto en un registro.
 - **[instrumento privado](../../docs/glosarios/letra-i.md):** Documento hecho por particulares sin intervención de funcionario.
 - **[instrumento público](../../docs/glosarios/letra-i.md):** Documento autorizado por funcionario competente.
+- **[instrumento público extranjero](../../docs/glosarios/letra-i.md):** Documento oficial otorgado en otro país.
+- **[interino](../../docs/glosarios/letra-i.md):** Quien ocupa temporalmente un cargo sin titular.
 - **[legalización de firma](../../docs/glosarios/letra-l.md):** Certificación de que una firma es auténtica.
+- **[matriz](../../docs/glosarios/letra-m.md):** El original firmado que queda guardado en la notaría.
+- **[migración societaria](../../docs/glosarios/letra-m.md):** Pasar una sociedad de un sistema de registro a otro.
 - **[ministro de fe](../../docs/glosarios/letra-m.md):** Funcionario que certifica la verdad de un acto.
+- **[nota marginal](../../docs/glosarios/letra-n.md):** Anotación al margen de una escritura que la liga con algo posterior.
 - **[notario](../../docs/glosarios/letra-n.md):** Funcionario que da fe de actos y contratos.
 - **[oficial del Registro Civil](../../docs/glosarios/letra-o.md):** Funcionario que celebra los matrimonios y los inscribe.
+- **[oponibilidad de un acto](../../docs/glosarios/letra-o.md):** Poder hacer valer un acto frente a terceros. Se dice oponerlo.
+- **[partida](../../docs/glosarios/letra-p.md):** Cada asiento del Registro Civil: nacimiento, matrimonio, defunción.
+- **[pase de sepultación](../../docs/glosarios/letra-p.md):** Permiso del Registro Civil para sepultar. También llamado licencia.
+- **[pendiente declarado](../../docs/glosarios/letra-p.md):** Dato que se reconoce abiertamente como no verificado.
+- **[plena fe](../../docs/glosarios/letra-p.md):** La máxima fuerza de prueba que la ley da sobre un punto.
+- **[prestador de servicios de certificación](../../docs/glosarios/letra-p.md):** Empresa u organismo que entrega certificados de firma electrónica.
+- **[proceso afinado](../../docs/glosarios/letra-p.md):** Juicio que ya terminó.
 - **[protocolización](../../docs/glosarios/letra-p.md):** Archivar un documento en el protocolo del notario.
 - **[protocolo](../../docs/glosarios/letra-p.md):** Registro de escrituras y documentos del notario.
 - **[receptor judicial](../../docs/glosarios/letra-r.md):** Funcionario que realiza notificaciones y diligencias.
+- **[registro parcial del conservador](../../docs/glosarios/letra-r.md):** Cada libro separado del Conservador: propiedad, hipotecas, prohibiciones.
+- **[relación](../../docs/glosarios/letra-r.md):** Exposición que se hace a la corte sobre un expediente antes de decidir.
 - **[relator](../../docs/glosarios/letra-r.md):** Funcionario que expone las causas ante tribunales superiores.
+- **[reparo registral](../../docs/glosarios/letra-r.md):** Observación que impide inscribir mientras no se corrija.
+- **[repertorio](../../docs/glosarios/letra-r.md):** Libro donde se numera en orden cada documento ingresado.
+- **[repositorio digital](../../docs/glosarios/letra-r.md):** Almacén electrónico de respaldo de documentos.
+- **[salvar enmiendas](../../docs/glosarios/letra-s.md):** Dejar constancia de una corrección antes de firmar.
 - **[secretario de tribunal](../../docs/glosarios/letra-s.md):** Funcionario que da fe de actos del tribunal.
+- **[Sistema Electrónico Único de Apostillas](../../docs/glosarios/letra-s.md):** Registro central chileno de apostillas electrónicas.
+- **[subinscripción](../../docs/glosarios/letra-s.md):** Nota al margen que modifica una inscripción.
+- **[suplente](../../docs/glosarios/letra-s.md):** Quien reemplaza por un tiempo al titular ausente.
+- **[territorio jurisdiccional](../../docs/glosarios/letra-t.md):** La zona donde alguien puede ejercer su cargo.
+- **[testimonio de un documento](../../docs/glosarios/letra-t.md):** Copia o certificación de lo que consta en un documento guardado.
+- **[titular del cargo](../../docs/glosarios/letra-t.md):** Quien ocupa el cargo en propiedad.
 - **[transacción](../../docs/glosarios/letra-t.md):** Es un acuerdo en que las partes ceden algo para evitar un juicio o terminarlo.
+- **[versión consolidada](../../docs/glosarios/letra-v.md):** Texto de una norma con todos los cambios incorporados.
 
 ## 🧪 Práctica y cierre
 

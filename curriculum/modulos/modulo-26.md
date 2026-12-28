@@ -261,58 +261,134 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 📖 Términos de este módulo
 
-65 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+152 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
 
 - **[abandono del procedimiento](../../docs/glosarios/letra-a.md):** Fin del juicio por falta de actividad de las partes.
 - **[absolución de posiciones](../../docs/glosarios/letra-a.md):** Interrogatorio que una parte hace a otra.
+- **[acción de cosa juzgada](../../docs/glosarios/letra-a.md):** Poder pedir que se cumpla lo ya fallado.
+- **[acciones compatibles](../../docs/glosarios/letra-a.md):** Las que pueden acogerse a la vez.
+- **[acciones subsidiarias](../../docs/glosarios/letra-a.md):** La segunda se examina solo si se rechaza la primera.
 - **[acto de administración](../../docs/glosarios/letra-a.md):** Es el que busca conservar o hacer producir los bienes, como arrendar una casa.
 - **[acto de disposición](../../docs/glosarios/letra-a.md):** Es el que cambia la propiedad de un bien, como venderlo o regalarlo.
+- **[acto procesal](../../docs/glosarios/letra-a.md):** Acto que produce efectos en un juicio.
+- **[actor](../../docs/glosarios/letra-a.md):** Quien demanda.
+- **[acumulación de acciones](../../docs/glosarios/letra-a.md):** Reunir varias peticiones en una sola demanda.
 - **[acumulación de autos](../../docs/glosarios/letra-a.md):** Reunir varios juicios en uno solo.
+- **[agente oficioso procesal](../../docs/glosarios/letra-a.md):** Quien comparece por otro sin poder, para que este no sufra un perjuicio.
+- **[alucinación de la inteligencia artificial](../../docs/glosarios/letra-a.md):** Cuando un sistema de inteligencia artificial inventa algo y lo presenta como cierto.
+- **[amigable componedor](../../docs/glosarios/letra-a.md):** Quien busca el acuerdo con libertad para proponer soluciones.
 - **[apreciación de la prueba](../../docs/glosarios/letra-a.md):** Cómo el juez valora las pruebas.
 - **[audiencia de conciliación](../../docs/glosarios/letra-a.md):** Audiencia donde el juez propone un acuerdo.
 - **[audiencia de juicio](../../docs/glosarios/letra-a.md):** Audiencia donde se rinde la prueba y se discute el caso.
 - **[audiencia preparatoria](../../docs/glosarios/letra-a.md):** Primera audiencia donde se ordena el juicio de familia.
+- **[auto de prueba](../../docs/glosarios/letra-a.md):** Resolución que abre la etapa de prueba y fija qué hay que probar.
+- **[autotutela](../../docs/glosarios/letra-a.md):** Hacerse justicia por mano propia.
+- **[base de presunción judicial](../../docs/glosarios/letra-b.md):** Dato que ayuda a deducir un hecho, pero no basta solo.
+- **[boletín de un proyecto de ley](../../docs/glosarios/letra-b.md):** Número con que se sigue un proyecto en el Congreso.
+- **[capacidad para ser parte](../../docs/glosarios/letra-c.md):** Aptitud para figurar en un juicio como demandante o demandado.
 - **[capacidad procesal](../../docs/glosarios/letra-c.md):** Aptitud de una persona para actuar por sí misma en un juicio.
+- **[causa de pedir](../../docs/glosarios/letra-c.md):** La razón jurídica concreta en que se funda lo pedido.
+- **[comparendo y bases de arreglo](../../docs/glosarios/letra-c.md):** Audiencia ante el juez donde puede proponerse un acuerdo.
 - **[competencia](../../docs/glosarios/letra-c.md):** Facultad de un tribunal para conocer un asunto concreto.
 - **[competencia absoluta](../../docs/glosarios/letra-c.md):** Que el tribunal sea apto por la naturaleza del asunto.
 - **[competencia relativa](../../docs/glosarios/letra-c.md):** Que el tribunal sea el correspondiente por el territorio.
 - **[conciliación](../../docs/glosarios/letra-c.md):** Acuerdo entre las partes propuesto con ayuda del juez.
 - **[confesión](../../docs/glosarios/letra-c.md):** Reconocimiento de un hecho por la propia parte.
+- **[confesión expresa](../../docs/glosarios/letra-c.md):** Reconocer claramente un hecho.
+- **[confesión ficta, tácita o presunta](../../docs/glosarios/letra-c.md):** Se tiene por confesado a quien no comparece o responde con evasivas.
+- **[congruencia](../../docs/glosarios/letra-c.md):** El fallo debe ajustarse a lo pedido.
 - **[contestación de la demanda](../../docs/glosarios/letra-c.md):** Respuesta del demandado a la demanda.
+- **[continencia de la causa](../../docs/glosarios/letra-c.md):** Que un mismo conflicto no se parta en varios juicios.
+- **[convalidación del acto procesal](../../docs/glosarios/letra-c.md):** El acto defectuoso queda firme porque no se reclamó.
 - **[cosa juzgada](../../docs/glosarios/letra-c.md):** Efecto de una sentencia firme que impide volver a discutir lo resuelto.
+- **[cosa pedida](../../docs/glosarios/letra-c.md):** El beneficio que se reclama en el juicio.
 - **[costas](../../docs/glosarios/letra-c.md):** Gastos del juicio que paga quien pierde.
+- **[cuaderno separado](../../docs/glosarios/letra-c.md):** Carpeta aparte para un asunto, sin frenar el juicio principal.
+- **[cuantía](../../docs/glosarios/letra-c.md):** El valor en dinero de lo que se discute.
+- **[cuerda separada](../../docs/glosarios/letra-c.md):** Tramitar algo en carpeta aparte.
+- **[declinatoria](../../docs/glosarios/letra-d.md):** Pedir al juez que conoce que se declare incompetente.
+- **[defensor de ausentes](../../docs/glosarios/letra-d.md):** Auxiliar de la justicia que cuida los intereses de quien no está.
 - **[demanda](../../docs/glosarios/letra-d.md):** Escrito con que se inicia un juicio.
 - **[demandado](../../docs/glosarios/letra-d.md):** Persona a quien se demanda.
 - **[demandante](../../docs/glosarios/letra-d.md):** Persona que presenta la demanda.
+- **[derecho de retención](../../docs/glosarios/letra-d.md):** Poder quedarse con la cosa hasta que se pague lo debido.
 - **[domicilio](../../docs/glosarios/letra-d.md):** El lugar donde una persona vive o donde la ley considera que está para ciertos efectos.
 - **[domicilio civil](../../docs/glosarios/letra-d.md):** Es el lugar donde una persona vive con ánimo de quedarse, y que importa para trámites y juicios.
 - **[dúplica](../../docs/glosarios/letra-d.md):** Respuesta del demandado a la réplica.
 - **[emplazamiento](../../docs/glosarios/letra-e.md):** Llamado formal al demandado para que se defienda.
+- **[excepción](../../docs/glosarios/letra-e.md):** Defensa que busca frenar o dejar sin efecto lo que se cobra o demanda.
+- **[excepción anómala](../../docs/glosarios/letra-e.md):** Defensa de fondo que se puede oponer más tarde en el juicio.
+- **[excepción de cosa juzgada](../../docs/glosarios/letra-e.md):** Defensa para que no se vuelva a discutir lo ya fallado.
 - **[excepción dilatoria](../../docs/glosarios/letra-e.md):** Defensa que corrige o retrasa el juicio sin discutir el fondo.
 - **[excepción perentoria](../../docs/glosarios/letra-e.md):** Defensa que busca terminar el derecho reclamado.
+- **[facultades especiales del mandato judicial](../../docs/glosarios/letra-f.md):** Poderes que deben mencionarse expresamente para que el abogado los tenga.
 - **[fuero](../../docs/glosarios/letra-f.md):** Privilegio de ser juzgado por un tribunal especial por la calidad de la persona.
+- **[gestión preparatoria](../../docs/glosarios/letra-g.md):** Trámite previo que crea o completa un título para cobrar.
+- **[gestión útil](../../docs/glosarios/letra-g.md):** Actuación que de verdad hace avanzar el juicio.
+- **[identidad legal de personas](../../docs/glosarios/letra-i.md):** Que las partes sean jurídicamente las mismas.
 - **[implicancia](../../docs/glosarios/letra-i.md):** Causa que impide a un juez conocer un asunto.
+- **[incapaz](../../docs/glosarios/letra-i.md):** Persona a la que la ley no deja actuar por sí sola.
 - **[incidente](../../docs/glosarios/letra-i.md):** Cuestión secundaria que surge dentro del juicio.
+- **[incidente de previo y especial pronunciamiento](../../docs/glosarios/letra-i.md):** Cuestión que debe resolverse antes de seguir el juicio.
 - **[incompetencia](../../docs/glosarios/letra-i.md):** Falta de facultad del tribunal para conocer un asunto.
+- **[indicaciones](../../docs/glosarios/letra-i.md):** Cambios propuestos a un proyecto mientras se discute.
+- **[ineptitud del libelo](../../docs/glosarios/letra-i.md):** Defecto de forma de la demanda.
 - **[informe de peritos](../../docs/glosarios/letra-i.md):** Opinión técnica de un especialista.
+- **[inhabilidad del juez](../../docs/glosarios/letra-i.md):** Impedimento para que un juez conozca un asunto.
+- **[inhibitoria](../../docs/glosarios/letra-i.md):** Pedir al juez que se cree competente que reclame el asunto.
 - **[inspección personal del tribunal](../../docs/glosarios/letra-i.md):** Visita del juez para ver directamente el asunto.
+- **[instancia](../../docs/glosarios/letra-i.md):** Cada nivel en que se pueden revisar los hechos y el derecho.
+- **[instrumento](../../docs/glosarios/letra-i.md):** Documento que se presenta como prueba.
+- **[interventor judicial](../../docs/glosarios/letra-i.md):** Persona nombrada para vigilar una administración mientras dura el juicio.
 - **[jurisdicción](../../docs/glosarios/letra-j.md):** Poder de los tribunales para resolver conflictos.
+- **[juzgado de letras](../../docs/glosarios/letra-j.md):** El tribunal común de primera instancia con juez abogado.
+- **[lato conocimiento](../../docs/glosarios/letra-l.md):** Asunto que requiere un juicio amplio para discutirse.
+- **[leyes reguladoras de la prueba](../../docs/glosarios/letra-l.md):** Reglas sobre quién prueba, con qué medios y cuánto valen.
+- **[libelo](../../docs/glosarios/letra-l.md):** Nombre antiguo de la demanda.
+- **[libre convicción](../../docs/glosarios/letra-l.md):** El juez se convence sin reglas previas de valor.
 - **[litisconsorcio](../../docs/glosarios/letra-l.md):** Varias personas como demandantes o demandados en un mismo juicio.
+- **[litispendencia](../../docs/glosarios/letra-l.md):** Ya hay otro juicio pendiente sobre lo mismo.
 - **[mandante y mandatario](../../docs/glosarios/letra-m.md):** Son quien encarga un negocio y quien lo realiza a su nombre.
 - **[mandato judicial](../../docs/glosarios/letra-m.md):** Poder para que alguien represente a la parte en el juicio.
+- **[medida precautoria](../../docs/glosarios/letra-m.md):** Medida para asegurar que el fallo se pueda cumplir.
 - **[medida prejudicial](../../docs/glosarios/letra-m.md):** Medida que se pide antes de demandar.
 - **[medidas prejudiciales](../../docs/glosarios/letra-m.md):** Pasos que se piden antes de demandar para asegurar pruebas o bienes, como pedir que alguien declare o que un documento se exhiba.
 - **[medios de prueba](../../docs/glosarios/letra-m.md):** Formas permitidas de probar un hecho.
 - **[notificación](../../docs/glosarios/letra-n.md):** Comunicación oficial de una resolución.
+- **[notificación por cédula](../../docs/glosarios/letra-n.md):** Aviso de una resolución con un documento dejado en el domicilio.
 - **[nulidad procesal](../../docs/glosarios/letra-n.md):** Declaración de que un acto del juicio es inválido por vicios de forma.
+- **[oralidad](../../docs/glosarios/letra-o.md):** Las actuaciones se hacen hablando en audiencia.
 - **[parte](../../docs/glosarios/letra-p.md):** Persona que participa en el juicio.
 - **[patrocinio](../../docs/glosarios/letra-p.md):** Representación de la parte por un abogado.
+- **[período de discusión](../../docs/glosarios/letra-p.md):** Etapa en que las partes plantean sus posiciones.
+- **[perjuicio](../../docs/glosarios/letra-p.md):** Daño que sufre alguien y que puede pedir que se le repare.
+- **[personería](../../docs/glosarios/letra-p.md):** Calidad con que alguien representa a otro.
+- **[pieza separada](../../docs/glosarios/letra-p.md):** Cuaderno distinto del principal.
+- **[plena prueba](../../docs/glosarios/letra-p.md):** Prueba que basta por sí sola.
+- **[pleno](../../docs/glosarios/letra-p.md):** Reunión de los ministros de un tribunal para resolver juntos.
 - **[poder](../../docs/glosarios/letra-p.md):** Es el documento que autoriza a alguien a actuar por otro.
 - **[poder de representación](../../docs/glosarios/letra-p.md):** Es la autorización que permite a una persona actuar a nombre de otra.
+- **[preclusión](../../docs/glosarios/letra-p.md):** Perder una oportunidad procesal por no usarla a tiempo.
+- **[presunción judicial](../../docs/glosarios/letra-p.md):** Conclusión que el juez saca de indicios.
+- **[presunción legal](../../docs/glosarios/letra-p.md):** Antecedente que la ley da por cierto salvo prueba en contrario.
+- **[pretensión](../../docs/glosarios/letra-p.md):** Lo que concretamente se pide contra alguien.
+- **[prevención](../../docs/glosarios/letra-p.md):** El primer tribunal que conoce excluye a los demás competentes.
+- **[primer trámite constitucional](../../docs/glosarios/letra-p.md):** Discusión en la cámara donde ingresa el proyecto.
+- **[principio dispositivo](../../docs/glosarios/letra-p.md):** Las partes inician el juicio y fijan lo que se discute.
+- **[principio formativo del procedimiento](../../docs/glosarios/letra-p.md):** Idea que orienta cómo se organiza el juicio.
+- **[procedimiento](../../docs/glosarios/letra-p.md):** La forma y el orden en que se hacen los actos.
 - **[procedimiento ordinario](../../docs/glosarios/letra-p.md):** Tramitación general de los juicios civiles.
+- **[proceso](../../docs/glosarios/letra-p.md):** Conjunto de actos ordenados hasta que se decide un conflicto.
+- **[procurador común](../../docs/glosarios/letra-p.md):** Un solo representante para varias partes.
+- **[prohibición de celebrar actos y contratos](../../docs/glosarios/letra-p.md):** Orden de no vender ni gravar un bien mientras dura el juicio.
 - **[prórroga de la competencia](../../docs/glosarios/letra-p.md):** Acuerdo de las partes para que un tribunal vea su caso.
+- **[prórroga expresa de competencia](../../docs/glosarios/letra-p.md):** Acordar por escrito qué tribunal conocerá.
+- **[prórroga tácita de competencia](../../docs/glosarios/letra-p.md):** Aceptar un tribunal al actuar ante él sin reclamar.
+- **[prueba](../../docs/glosarios/letra-p.md):** Demostrar ante el juez que un hecho ocurrió.
 - **[prueba documental](../../docs/glosarios/letra-p.md):** Prueba por medio de documentos.
 - **[prueba testimonial](../../docs/glosarios/letra-p.md):** Prueba por declaración de testigos.
+- **[puntos de prueba](../../docs/glosarios/letra-p.md):** Los hechos discutidos que el juez ordena probar.
+- **[radicación](../../docs/glosarios/letra-r.md):** Una vez fijado el tribunal, no cambia por hechos posteriores.
 - **[rebeldía](../../docs/glosarios/letra-r.md):** No comparecer a una parte que fue notificada.
 - **[receptor judicial](../../docs/glosarios/letra-r.md):** Funcionario que realiza notificaciones y diligencias.
 - **[reconvención](../../docs/glosarios/letra-r.md):** Demanda del demandado contra el demandante en el mismo juicio.
@@ -321,13 +397,24 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[representación](../../docs/glosarios/letra-r.md):** Actuar en nombre de otra persona de modo que los efectos recaigan en ella.
 - **[representación voluntaria](../../docs/glosarios/letra-r.md):** Es la que una persona entrega a otra para que actúe en su nombre, como con un poder.
 - **[representante legal](../../docs/glosarios/letra-r.md):** Es la persona autorizada por la ley para actuar a nombre de otra o de una organización.
+- **[rescisión de lo obrado al rebelde](../../docs/glosarios/letra-r.md):** Anular lo hecho contra quien no se enteró del juicio.
+- **[resolución firme o ejecutoriada](../../docs/glosarios/letra-r.md):** La que ya no admite recursos.
+- **[sala](../../docs/glosarios/letra-s.md):** Grupo de ministros de una Corte que resuelve un asunto.
 - **[sentencia definitiva](../../docs/glosarios/letra-s.md):** Fallo que pone fin a la cuestión principal del juicio.
 - **[sentencia firme o ejecutoriada](../../docs/glosarios/letra-s.md):** Fallo que ya no puede ser impugnado.
 - **[sentencia interlocutoria](../../docs/glosarios/letra-s.md):** Fallo que resuelve un incidente que afecta derechos procesales.
+- **[sesgo de anclaje](../../docs/glosarios/letra-s.md):** Quedarse pegado a la primera cifra o idea.
+- **[sucesión procesal](../../docs/glosarios/letra-s.md):** Que otro ocupe el lugar de una parte en el juicio.
+- **[superior común](../../docs/glosarios/letra-s.md):** El tribunal que está por encima de los dos en conflicto.
+- **[supletoriedad](../../docs/glosarios/letra-s.md):** Usar otra norma para llenar lo que falta.
 - **[tacha de testigos](../../docs/glosarios/letra-t.md):** Cuestionamiento de la credibilidad de un testigo.
+- **[término de emplazamiento](../../docs/glosarios/letra-t.md):** Plazo para contestar la demanda.
+- **[término probatorio](../../docs/glosarios/letra-t.md):** Plazo para rendir la prueba.
 - **[testigo](../../docs/glosarios/letra-t.md):** Persona que declara sobre lo que conoce de un hecho.
 - **[tipos de audiencia](../../docs/glosarios/letra-t.md):** Distintos encuentros orales ante el juez.
 - **[transacción](../../docs/glosarios/letra-t.md):** Es un acuerdo en que las partes ceden algo para evitar un juicio o terminarlo.
+- **[tribunal](../../docs/glosarios/letra-t.md):** Órgano que juzga.
+- **[única instancia](../../docs/glosarios/letra-u.md):** Fallo que no admite apelación.
 
 ## 🧪 Práctica y cierre
 

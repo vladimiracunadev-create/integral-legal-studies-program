@@ -16,11 +16,18 @@
 
 [← B](letra-b.md) · [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md) · [D →](letra-d.md)
 
-[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
+[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [K](letra-k.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**601 términos**, con la versión simple y la técnica.
+**722 términos**, con la versión simple y la técnica.
+
+### cabida
+
+Extensión o superficie de un predio expresada en el contrato, cuya diferencia con la real puede dar acciones según cómo se vendió.
+
+- **En simple:** La superficie declarada de un terreno.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### cabildo
 
@@ -99,6 +106,13 @@ Programación de prestaciones fraccionadas derivadas de un acuerdo o resolución
 
 - **En simple:** Lista de cuánto y cuándo debe pagarse según lo acordado.
 - **Módulos:** [83](../../curriculum/modulos/modulo-83.md)
+
+### calendario procesal
+
+Programación acordada o dictada que señala las oportunidades en que deben cumplirse las actuaciones de un procedimiento.
+
+- **En simple:** Fechas fijadas para cada etapa del juicio o arbitraje.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### caleta
 
@@ -249,6 +263,13 @@ Derecho u operación por la que se eliminan datos personales cuando carecen de f
 - **No confundir con:** Bloqueo, que suspende sin borrar.
 - **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
 
+### cancelación de inscripción
+
+Subinscripción o nueva inscripción que priva de efecto, total o parcialmente, a una inscripción anterior.
+
+- **En simple:** Dejar sin efecto una inscripción.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
+
 ### candidatura independiente
 
 Postulación de quien no está afiliado a un partido político, sujeta a requisitos de patrocinio o respaldo ciudadano.
@@ -294,6 +315,13 @@ Aptitud para ser titular de derechos y obligaciones. Es un atributo de la person
 - **No confundir con:** Se confunde con la capacidad de ejercicio.
 - **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
+### capacidad delictual
+
+Capacidad de una persona para contraer responsabilidad por delito o cuasidelito civil, más amplia que la contractual.
+
+- **En simple:** Aptitud para responder por un daño que uno mismo causa.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
+
 ### capacidad jurídica de personas con discapacidad
 
 Principio de la Convención sobre los Derechos de las Personas con Discapacidad según el cual estas personas gozan de capacidad jurídica en igualdad de condiciones, con acceso a los apoyos necesarios para su ejercicio.
@@ -315,12 +343,34 @@ Requisito de validez consistente en la capacidad legal de ejercicio de cada cont
 - **En simple:** Es la aptitud de las partes para firmar un contrato válido por sí mismas.
 - **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
 
+### capacidad para ser parte
+
+Aptitud para ser sujeto de una relación procesal, correlativa a la capacidad de goce.
+
+- **En simple:** Aptitud para figurar en un juicio como demandante o demandado.
+- **No confundir con:** No confundir con la capacidad para actuar por sí.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
+### capacidad para suceder
+
+Aptitud legal para ser asignatario, cuya regla es general y las incapacidades, excepcionales.
+
+- **En simple:** Aptitud para recibir por causa de muerte.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
 ### capacidad procesal
 
 Capacidad para comparecer en juicio por sí, que se tiene normalmente al ser plenamente capaz; en otros casos se actúa por representante.
 
 - **En simple:** Aptitud de una persona para actuar por sí misma en un juicio.
 - **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
+### capital
+
+Suma principal originalmente debida o su saldo, distinta de sus intereses y accesorios.
+
+- **En simple:** La suma que se debe, sin intereses ni reajustes.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
 ### capital de riesgo
 
@@ -431,6 +481,13 @@ Sacrificios personales o patrimoniales exigidos en interés general, que deben r
 - **No confundir con:** Tributos, que son solo una especie.
 - **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
 
+### cargas testamentarias
+
+Gravámenes impuestos por el testador a herederos o legatarios, distintos de las deudas que tenía en vida.
+
+- **En simple:** Obligaciones que nacen del testamento.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
 ### cargo de exclusiva confianza
 
 Cargo cuya designación y remoción dependen de la libre decisión de la autoridad facultada para nombrar, sin concurso que asegure permanencia.
@@ -466,6 +523,13 @@ Régimen de ingreso, formación, calificación y ascenso de los miembros del Pod
 
 - **En simple:** Camino profesional de quienes trabajan como jueces, con ingreso, ascensos y evaluación.
 - **Módulos:** [76](../../curriculum/modulos/modulo-76.md)
+
+### carta certificada
+
+Envío postal registrado que la ley emplea como medio de notificación o comunicación.
+
+- **En simple:** Carta que deja registro de su envío.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
 ### carta de crédito
 
@@ -515,6 +579,14 @@ Acto administrativo por el cual el Estado concede la nacionalidad a un extranjer
 
 - **En simple:** Documento que reconoce como chilena a una persona extranjera que cumplió los requisitos para ello.
 - **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
+### carta de pago
+
+Documento en que el acreedor deja constancia de haber recibido total o parcialmente lo debido, sirviendo de prueba al deudor.
+
+- **En simple:** Papel en que el acreedor declara que recibió el pago.
+- **No confundir con:** finiquito, término usado sobre todo al cerrar una relación laboral o contractual.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### carta de porte
 
@@ -643,6 +715,14 @@ Obligación que se contrae para la seguridad de otra obligación, propia o ajena
 - **No confundir con:** Fianza, que es solo una especie de caución.
 - **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
 
+### caucus
+
+Sesión separada en que el mediador se reúne con una parte para explorar intereses y riesgos, bajo reserva de lo que no autorice transmitir.
+
+- **En simple:** Reunión privada del mediador con una sola de las partes.
+- **No confundir con:** sesión conjunta, a la que asisten todas las partes.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### caudal ecológico
 
 Caudal mínimo que debe mantenerse en un curso de agua para preservar la naturaleza y proteger los ecosistemas asociados. Es una limitante al ejercicio de derechos de aprovechamiento.
@@ -679,6 +759,13 @@ Lesión o enfermedad que desencadena el proceso que termina en el fallecimiento,
 - **En simple:** Lo que originó la muerte, como una enfermedad o una herida.
 - **No confundir con:** No es lo mismo que la manera de muerte.
 - **Módulos:** [38](../../curriculum/modulos/modulo-38.md)
+
+### causa de pedir
+
+Fundamento inmediato del derecho deducido en juicio, que junto a las partes y la cosa pedida identifica la pretensión.
+
+- **En simple:** La razón jurídica concreta en que se funda lo pedido.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### causa del acto jurídico
 
@@ -729,6 +816,20 @@ Relación de causa a efecto entre el hecho del responsable y el daño, requisito
 - **En simple:** Es el vínculo entre el hecho y el daño: que el daño se deba realmente al hecho.
 - **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
 
+### causalidad adecuada
+
+Teoría causal que imputa el resultado al antecedente que, según el curso ordinario de las cosas, era apto para producirlo.
+
+- **En simple:** Es causa lo que normalmente produce ese tipo de resultado.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
+
+### causalidad alternativa
+
+Hipótesis en que el daño proviene de la conducta de uno entre varios posibles autores que no puede identificarse.
+
+- **En simple:** Uno de varios causó el daño, pero no se sabe cuál.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
+
 ### causalidad inversa
 
 Error de atribución en que el supuesto efecto es en verdad la causa de la variable considerada explicativa.
@@ -742,6 +843,21 @@ Persona de cuya sucesión se trata, también llamada difunto o de cuius, cuyo pa
 
 - **En simple:** Persona fallecida cuyos bienes se heredan.
 - **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### causar ejecutoria
+
+Aptitud de una resolución para ejecutarse pese a encontrarse pendiente un recurso en su contra.
+
+- **En simple:** Poder cumplirse aunque haya recursos pendientes.
+- **No confundir con:** No confundir con estar firme.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
+### causas acumulativas
+
+Hipótesis en que concurren varios antecedentes, cada uno suficiente para producir el resultado.
+
+- **En simple:** Dos hechos que cada uno por sí solo habría causado el daño.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
 
 ### causas pendientes
 
@@ -757,6 +873,13 @@ Convención de Naciones Unidas sobre eliminación de toda forma de discriminaci�
 - **En simple:** Convención internacional contra la discriminación hacia las mujeres.
 - **Módulos:** [86](../../curriculum/modulos/modulo-86.md)
 
+### cedente
+
+Persona que transfiere a un cesionario un crédito o derecho del que es titular.
+
+- **En simple:** Quien traspasa un derecho a otro.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### cedulario
 
 Conjunto de materias agrupadas en cédulas que delimita los contenidos evaluables de un examen y orienta la preparación.
@@ -764,12 +887,26 @@ Conjunto de materias agrupadas en cédulas que delimita los contenidos evaluable
 - **En simple:** Lista de temas o preguntas que pueden salir en un examen oral.
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
+### celebración del matrimonio
+
+Acto en que los contrayentes prestan su consentimiento ante el funcionario o entidad competente, en presencia de testigos.
+
+- **En simple:** El acto de casarse ante el oficial o ministro autorizado.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
 ### cementerio
 
 Establecimiento de sepultación sujeto a reglas sanitarias y de funcionamiento. Qué otras autoridades intervienen, como la municipal: a verificar.
 
 - **En simple:** Lugar autorizado para sepultar cadáveres, sujeto a normas sanitarias.
 - **Módulos:** [60](../../curriculum/modulos/modulo-60.md)
+
+### censo vitalicio
+
+Renta vitalicia constituida como gravamen sobre una finca, que la paga quien la posea.
+
+- **En simple:** Renta de por vida cargada sobre un inmueble.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### censura previa
 
@@ -792,11 +929,25 @@ Establecimiento de acuicultura sujeto a normas sanitarias y ambientales. Su oper
 - **En simple:** Instalación donde se crían peces o mariscos.
 - **Módulos:** [90](../../curriculum/modulos/modulo-90.md)
 
+### certeza del daño
+
+Requisito según el cual solo se indemniza el daño real o que sobrevendrá con razonable seguridad, no el hipotético.
+
+- **En simple:** Que el daño ya ocurrió u ocurrirá con seguridad razonable.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
+
 ### certificado de dominio vigente
 
 Certificado emitido por el conservador que acredita la inscripción vigente del dominio de un inmueble.
 
 - **En simple:** Documento que muestra quién es el dueño de un inmueble.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
+
+### certificado de firma electrónica
+
+Certificación electrónica que da fe del vínculo entre el firmante y los datos con que crea su firma.
+
+- **En simple:** Archivo que asegura de quién es una firma electrónica.
 - **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
 
 ### certificado de hipotecas y gravámenes
@@ -827,6 +978,13 @@ Término de la vida en común de los cónyuges, que debe acreditarse por los med
 - **En simple:** Que la pareja casada deje de vivir junta.
 - **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
+### cesión de acciones al acreedor
+
+Obligación del deudor liberado de traspasar al acreedor los derechos y acciones que tenga contra terceros responsables de la pérdida de la cosa.
+
+- **En simple:** Traspasar a otro las acciones contra quien causó la pérdida.
+- **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
+
 ### cesión de créditos
 
 Contrato por el cual el acreedor transfiere su crédito a otra persona, requiriendo notificación o aceptación del deudor para producir efectos frente a él, según el Código Civil.
@@ -848,6 +1006,20 @@ Acto jurídico por el cual el titular transfiere total o parcialmente derechos p
 - **En simple:** Traspaso de derechos económicos sobre una obra.
 - **No confundir con:** Licencia, que solo autoriza usos.
 - **Módulos:** [62](../../curriculum/modulos/modulo-62.md)
+
+### cesión voluntaria en adopción
+
+Manifestación de voluntad del padre o madre ante el juez de entregar a su hijo en adopción, con posibilidad de retractación.
+
+- **En simple:** Cuando el padre o la madre declara que entrega al niño en adopción.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+
+### cesionario
+
+Persona que adquiere un derecho o crédito por cesión, ocupando la posición del cedente.
+
+- **En simple:** Quien recibe los derechos que otro le traspasa.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md), [20](../../curriculum/modulos/modulo-20.md)
 
 ### cheque
 
@@ -992,6 +1164,21 @@ Referencia a un texto conocido solo a través de una obra intermedia, que debe d
 - **En simple:** La que se toma de quien cita a otro, sin ver el original.
 - **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
 
+### cita desplazada
+
+Referencia a una fuente real que no respalda la afirmación para la cual se invoca, por atribuirle un contenido que no tiene.
+
+- **En simple:** Cita que existe pero no dice lo que se le atribuye. También llamada atribución errónea.
+- **No confundir con:** alucinación, en que la fuente o el dato son inventados.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md), [29](../../curriculum/modulos/modulo-29.md)
+
+### cita fantasma
+
+Cita de una norma, fallo u obra inexistente o que no contiene lo afirmado, frecuente en textos generados sin verificación.
+
+- **En simple:** Referencia inventada o que no dice lo que se le atribuye.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
 ### cita legítima
 
 Excepción al derecho de autor que permite reproducir fragmentos para fines de comentario o crítica, con mención de fuente y autor.
@@ -1006,6 +1193,13 @@ Reproducción parcial que omite contexto, condiciones o excepciones y altera el 
 - **En simple:** Fragmento verdadero que, separado del resto, parece decir algo que el texto no dice.
 - **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
 
+### cita sin lectura
+
+Referencia a una fuente que no se ha leído directamente, lo que impide confirmar su contenido y pertinencia.
+
+- **En simple:** Citar algo que no se revisó.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
+
 ### cita textual
 
 Reproducción literal de un fragmento de una fuente, entrecomillada y con indicación de autor, obra y página.
@@ -1019,6 +1213,13 @@ Práctica de identificar las fuentes de normas, sentencias y doctrina según un 
 
 - **En simple:** Indicar con precisión de dónde viene una norma, una sentencia o una idea.
 - **Módulos:** [07](../../curriculum/modulos/modulo-07.md), [08](../../curriculum/modulos/modulo-08.md), [73](../../curriculum/modulos/modulo-73.md)
+
+### citación de evicción
+
+Emplazamiento que el comprador demandado debe hacer al vendedor para que comparezca a defenderlo, bajo sanción de perder el saneamiento.
+
+- **En simple:** Aviso al vendedor para que venga a defender la cosa en juicio.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### citación tributaria
 
@@ -1072,6 +1273,13 @@ Estipulación que genera un desequilibrio injustificado en contra del consumidor
 - **En simple:** Cláusula injusta puesta por la empresa que daña al consumidor.
 - **Módulos:** [56](../../curriculum/modulos/modulo-56.md)
 
+### cláusula ambigua
+
+Estipulación cuyo texto permite más de una lectura razonable y exige aplicar reglas de interpretación.
+
+- **En simple:** Cláusula que admite dos sentidos razonables.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### cláusula antidilución
 
 Mecanismo que ajusta la participación del inversionista ante emisiones a menor valor.
@@ -1114,6 +1322,20 @@ Estipulación de contornos abiertos que deja a la discreción de un contratante 
 - **En simple:** Frase vaga que permite a una parte decidir sola si cumple.
 - **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
+### cláusula de exoneración de responsabilidad
+
+Estipulación que excluye anticipadamente la obligación de indemnizar, ineficaz frente al dolo y los límites del orden público.
+
+- **En simple:** Pacto para no responder.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
+
+### cláusula de fuerza mayor
+
+Estipulación que define los acontecimientos que suspenden o exoneran de las obligaciones y el procedimiento para invocarlos.
+
+- **En simple:** Pacto sobre qué hechos excusan o suspenden el cumplimiento.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### cláusula de incumplimiento
 
 Estipulación que define los supuestos de incumplimiento y sus consecuencias, como exigibilidad anticipada, intereses, garantías o término del acuerdo.
@@ -1142,6 +1364,14 @@ Estipulación por la que las partes designan el ordenamiento que regulará su re
 - **En simple:** Parte del contrato donde se elige qué derecho lo rige.
 - **No confundir con:** No fija qué tribunal conoce del conflicto.
 - **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### cláusula de limitación de responsabilidad
+
+Estipulación que restringe el monto o los rubros indemnizables del incumplimiento, válida dentro de los límites del orden público y sin amparar el dolo.
+
+- **En simple:** Pacto que pone tope a lo que se indemniza o excluye algunos daños.
+- **No confundir con:** No confundir con la cláusula de exoneración, que excluye toda responsabilidad.
+- **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
 
 ### cláusula de nación más favorecida
 
@@ -1178,6 +1408,13 @@ Estipulación contractual que determina funciones, lugar de prestación, jornada
 - **En simple:** Cada punto que se acuerda en el contrato: sueldo, horario, lugar y tareas.
 - **Módulos:** [44](../../curriculum/modulos/modulo-44.md)
 
+### cláusula escalonada
+
+Estipulación que ordena etapas sucesivas de solución de controversias, condicionando el paso a la siguiente al agotamiento de la anterior.
+
+- **En simple:** Pacto de intentar negociar o mediar antes de arbitrar o demandar.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### cláusula general
 
 Disposición formulada en términos abiertos que remite a estándares valorativos y permite adaptar la solución a supuestos diversos.
@@ -1191,6 +1428,13 @@ Precepto que excluye determinadas materias o principios del poder de reforma con
 
 - **En simple:** Disposición que la propia Constitución declara imposible de reformar.
 - **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
+### cláusula patológica
+
+Cláusula arbitral defectuosa, contradictoria o imprecisa, que impide o dificulta constituir el tribunal o determinar el alcance del arbitraje.
+
+- **En simple:** Cláusula de arbitraje mal escrita que no permite ponerlo en marcha.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### cláusula penal
 
@@ -1278,6 +1522,48 @@ Delito que consiste en forzar a otro, mediante violencia o intimidación, a ejec
 - **En simple:** Es obligar a alguien, con violencia o amenaza, a hacer o dejar de hacer algo.
 - **Módulos:** [32](../../curriculum/modulos/modulo-32.md)
 
+### coadyuvante
+
+Tercero con interés actual en el resultado que interviene para sostener la pretensión o defensa de una parte.
+
+- **En simple:** Tercero que apoya a una de las partes.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
+### coalición
+
+Alianza entre parte de los participantes de una negociación o decisión colectiva para actuar concertadamente.
+
+- **En simple:** Algunos se juntan para pesar más frente a los demás.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
+### coalición bloqueadora
+
+Conjunto de participantes cuyos votos o poder bastan para impedir la adopción de una decisión, aunque no puedan imponer otra.
+
+- **En simple:** Grupo que puede impedir que se decida.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
+### coalición ganadora
+
+Conjunto de participantes cuyos votos o poder bastan para adoptar una decisión conforme a la regla aplicable.
+
+- **En simple:** Grupo que suma lo necesario para decidir.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
+### coasignatario
+
+Persona llamada conjuntamente con otras a una misma asignación por causa de muerte.
+
+- **En simple:** Quien hereda o recibe algo junto con otros.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+
+### coasignatarios conjuntos
+
+Asignatarios asociados por una expresión copulativa o una denominación colectiva respecto de un mismo objeto.
+
+- **En simple:** Personas llamadas juntas a una misma cosa o cuota.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
 ### coautoría
 
 Realización conjunta del hecho por varias personas con división del trabajo y concierto previo o simultáneo. Cada coautor responde por el hecho completo dentro de lo acordado.
@@ -1326,6 +1612,14 @@ Proceso de sistematización de las normas de una rama del Derecho en un cuerpo �
 
 - **En simple:** Reunir las leyes de una materia en un solo cuerpo ordenado, llamado código.
 - **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### código
+
+Cuerpo legal que regula de forma sistemática y orgánica una materia completa, dividido en partes ordenadas según un plan.
+
+- **En simple:** Ley extensa que reúne y ordena las reglas de toda una materia.
+- **No confundir con:** No es una simple recopilación de leyes: tiene unidad y plan propio.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
 ### Código Civil
 
@@ -1403,6 +1697,20 @@ Posibilidad de imponer el cumplimiento de una norma o de sus consecuencias media
 
 - **En simple:** La posibilidad de obligar a cumplir por una vía institucional.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### cofiadores
+
+Pluralidad de fiadores de una misma obligación, entre quienes la deuda puede dividirse según las reglas.
+
+- **En simple:** Varios fiadores de una misma deuda.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### cohabitación
+
+Deber y situación de los cónyuges de compartir el hogar, salvo que alguno tenga razones graves para no hacerlo.
+
+- **En simple:** Vivir juntos en el hogar común.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
 ### cohecho
 
@@ -1669,12 +1977,41 @@ Opinión mayoritaria de la doctrina que en el derecho común se invocaba como ar
 - **En simple:** La opinión compartida por la mayoría de los doctores.
 - **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
 
+### comodante y comodatario
+
+Partes del comodato: el comodante entrega gratuitamente una especie para su uso y el comodatario debe restituir la misma.
+
+- **En simple:** Quien presta una cosa para su uso y quien la recibe.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### comodato
 
 Contrato real y gratuito en que una parte entrega a otra una especie para que la use y la restituya después.
 
 - **En simple:** Préstamo de una cosa para usarla y devolver la misma cosa.
 - **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### comodato precario
+
+Comodato en que no se pacta tiempo ni se asigna un servicio particular, o el comodante se reserva pedir la restitución cuando quiera.
+
+- **En simple:** Préstamo que el dueño puede pedir de vuelta en cualquier momento.
+- **No confundir con:** No confundir con el precario como mera tenencia sin contrato.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
+### comparecientes
+
+Sujetos que concurren personalmente o representados ante un funcionario o tribunal para otorgar un acto o intervenir en él.
+
+- **En simple:** Las personas que concurren a firmar una escritura o a una audiencia.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
+
+### comparendo y bases de arreglo
+
+Reunión de las partes ante el tribunal en la que, entre otros fines, el juez puede proponer fórmulas concretas de conciliación.
+
+- **En simple:** Audiencia ante el juez donde puede proponerse un acuerdo.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md), [27](../../curriculum/modulos/modulo-27.md)
 
 ### compatibilidad de licencias
 
@@ -1812,6 +2149,14 @@ Registro generado por el sistema que acredita fecha, hora e identificación de u
 - **En simple:** Constancia de que un escrito fue enviado y recibido.
 - **Módulos:** [79](../../curriculum/modulos/modulo-79.md)
 
+### compromisario
+
+Persona designada para conocer y resolver como árbitro la controversia que las partes o la ley le someten.
+
+- **En simple:** El árbitro a quien se le encargó el asunto.
+- **No confundir con:** compromiso, que es el acuerdo que somete el asunto al árbitro.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### compromiso arbitral
 
 Acuerdo en que las partes someten un conflicto ya existente al conocimiento de un árbitro.
@@ -1826,6 +2171,27 @@ Decisión formal de la autoridad que vincula una parte del presupuesto autorizad
 - **En simple:** Decisión que reserva parte del presupuesto para una obligación que habrá que pagar.
 - **No confundir con:** Devengo, en que nace la obligación de pagar, y egreso, que es el pago.
 - **Módulos:** [12](../../curriculum/modulos/modulo-12.md), [14](../../curriculum/modulos/modulo-14.md)
+
+### cómputo de plazos
+
+Operación de determinar el inicio, el transcurso y el vencimiento de un plazo según las reglas aplicables.
+
+- **En simple:** Contar expresamente cuándo empieza y termina un plazo.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### comunero
+
+Persona titular de una cuota en una comunidad de bienes o derechos.
+
+- **En simple:** Cada uno de los dueños de una cosa en común.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md), [25](../../curriculum/modulos/modulo-25.md), [27](../../curriculum/modulos/modulo-27.md)
+
+### comunicación asincrónica
+
+Intercambio en que los participantes intervienen en momentos distintos, como mensajes en una plataforma, sin coincidencia simultánea.
+
+- **En simple:** Cada uno responde cuando puede, no al mismo tiempo.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### comunicación de no perseverar
 
@@ -1869,6 +2235,13 @@ Organización de usuarios formada por titulares de derechos que se sirven de una
 - **En simple:** Grupo de personas que comparten un mismo canal o fuente de agua.
 - **Módulos:** [58](../../curriculum/modulos/modulo-58.md)
 
+### comunidad de bienes pactada en el acuerdo de unión civil
+
+Régimen que los convivientes civiles pueden convenir para que los bienes adquiridos a título oneroso durante la unión les pertenezcan en común.
+
+- **En simple:** Pacto para compartir lo comprado durante la unión.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
 ### comunidad hereditaria
 
 Comunidad que se forma entre los herederos sobre el patrimonio del causante desde la aceptación y hasta su partición, en proporción a sus cuotas.
@@ -1883,12 +2256,27 @@ Agrupación de personas de una misma etnia, constituida conforme a la ley indíg
 - **En simple:** Grupo de personas del mismo pueblo que se organiza formalmente.
 - **Módulos:** [85](../../curriculum/modulos/modulo-85.md)
 
+### comunidad o indivisión
+
+Situación jurídica en que dos o más personas tienen derechos de igual naturaleza sobre una misma cosa o universalidad.
+
+- **En simple:** Situación en que varias personas son dueñas de lo mismo, sin dividirlo.
+- **No confundir con:** No confundir con la sociedad, que nace de un contrato con aportes.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md), [27](../../curriculum/modulos/modulo-27.md)
+
 ### comurientes
 
 Personas que fallecen en un mismo acontecimiento sin poder determinarse el orden de sus muertes. La ley las considera muertas al mismo tiempo, de modo que no se suceden entre sí.
 
 - **En simple:** Son personas que mueren en el mismo accidente y no se sabe quién murió primero.
 - **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [25](../../curriculum/modulos/modulo-25.md)
+
+### concausa
+
+Antecedente que concurre con la conducta del demandado en la producción del resultado.
+
+- **En simple:** Otra causa que coopera en el daño.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
 
 ### concejal
 
@@ -2003,6 +2391,13 @@ Empresa a la que se otorga una concesión para prestar o explotar un servicio, s
 - **En simple:** Empresa que presta un servicio público por encargo del Estado.
 - **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
 
+### concesiones recíprocas
+
+Sacrificios o renuncias mutuas de las pretensiones, requisito característico del contrato de transacción.
+
+- **En simple:** Lo que cada parte cede para llegar a un acuerdo.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### conciliación
 
 Medio de resolver un conflicto en que el juez propone bases de arreglo y las partes llegan a un acuerdo que tiene valor de sentencia ejecutoriada.
@@ -2097,6 +2492,13 @@ Pluralidad de conductas independientes que configuran varios delitos de un mismo
 - **En simple:** Son varios hechos distintos que constituyen varios delitos, juzgados juntos.
 - **Módulos:** [30](../../curriculum/modulos/modulo-30.md), [31](../../curriculum/modulos/modulo-31.md)
 
+### condena en costas
+
+Pronunciamiento que impone a una parte el pago de las costas de la causa o del incidente.
+
+- **En simple:** Decisión sobre quién paga los gastos del juicio.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
 ### condena errónea
 
 Condena dictada por error, sea porque la persona es inocente o porque se violaron garantías, que puede dar lugar a revisión.
@@ -2132,6 +2534,21 @@ Criterio de método por el cual una conclusión indica las circunstancias que, d
 - **En simple:** Decir qué dato haría cambiar la conclusión.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
+### condición fallida
+
+Estado de la condición cuando es cierto que el hecho previsto no ocurrirá o expiró el tiempo en que debía verificarse.
+
+- **En simple:** Condición que ya se sabe que no se va a cumplir.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
+### condición potestativa
+
+Condición cuyo cumplimiento depende de la voluntad del acreedor o del deudor.
+
+- **En simple:** Condición que depende de la voluntad de una parte.
+- **No confundir con:** No vale la que consiste en la mera voluntad de quien se obliga.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
 ### condición resolutoria
 
 Hecho futuro e incierto cuyo cumplimiento extingue un derecho; puede ser expresa o tácita, esta última presente en los contratos bilaterales por incumplimiento.
@@ -2139,12 +2556,41 @@ Hecho futuro e incierto cuyo cumplimiento extingue un derecho; puede ser expresa
 - **En simple:** Es un hecho futuro e incierto que, si ocurre, hace desaparecer un derecho ya adquirido.
 - **Módulos:** [18](../../curriculum/modulos/modulo-18.md), [19](../../curriculum/modulos/modulo-19.md), [20](../../curriculum/modulos/modulo-20.md)
 
+### condición resolutoria tácita
+
+Condición envuelta en todo contrato bilateral, que faculta al contratante diligente a pedir la resolución o el cumplimiento, con indemnización.
+
+- **En simple:** Regla incluida en los contratos con obligaciones recíprocas: si uno no cumple, el otro puede pedir que se deshaga.
+- **No confundir con:** Requiere declaración judicial, a diferencia de la condición ordinaria.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### condición suspensiva
 
 Hecho futuro e incierto de cuyo cumplimiento depende el nacimiento de un derecho. Mientras no se cumple, el derecho no existe y sólo hay una expectativa.
 
 - **En simple:** Es un hecho futuro e incierto del que depende que el derecho nazca.
 - **Módulos:** [18](../../curriculum/modulos/modulo-18.md), [19](../../curriculum/modulos/modulo-19.md)
+
+### condiciones generales de contratación
+
+Estipulaciones predispuestas por una parte para una pluralidad de contratos, sin negociación individual con el adherente.
+
+- **En simple:** Cláusulas preparadas de antemano que una parte impone a muchos.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### condominio
+
+Régimen de propiedad inmobiliaria en que coexisten unidades de dominio exclusivo y bienes de dominio común, administrados según un reglamento.
+
+- **En simple:** Edificio o terreno con partes privadas y otras comunes a todos.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
+### condonación
+
+Modo de extinguir las obligaciones por el que el acreedor renuncia gratuitamente a exigir el crédito, también llamado remisión.
+
+- **En simple:** Perdonar una deuda.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md), [25](../../curriculum/modulos/modulo-25.md)
 
 ### conducción de la defensa
 
@@ -2167,6 +2613,13 @@ Expresión que hace explícita la relación entre enunciados o párrafos y permi
 - **En simple:** Palabra que une ideas mostrando causa, contraste o consecuencia.
 - **Módulos:** [73](../../curriculum/modulos/modulo-73.md)
 
+### conferencia de organización
+
+Audiencia inicial en que el tribunal arbitral y las partes fijan reglas, calendario, forma de la prueba y demás aspectos de gestión del caso.
+
+- **En simple:** Primera reunión para acordar cómo se llevará el arbitraje.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### conferencia de preparación del juicio
 
 Instancia anterior al juicio destinada a delimitar la controversia, resolver cuestiones de prueba y organizar el desarrollo del debate.
@@ -2175,11 +2628,32 @@ Instancia anterior al juicio destinada a delimitar la controversia, resolver cue
 - **No confundir con:** Es un ejercicio de simulación. En los procesos chilenos las instancias legales se llaman audiencia de preparación del juicio oral o audiencia preparatoria, según la materia.
 - **Módulos:** [82](../../curriculum/modulos/modulo-82.md)
 
+### conferencia restaurativa
+
+Encuentro restaurativo dirigido por un facilitador en que víctima, ofensor y personas de apoyo dialogan sobre el daño y su reparación.
+
+- **En simple:** Reunión preparada entre el afectado, el responsable y sus apoyos.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### confesión
 
 Reconocimiento que hace una parte de un hecho que le es perjudicial, prestada bajo juramento y con las formalidades legales.
 
 - **En simple:** Reconocimiento de un hecho por la propia parte.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
+### confesión de deuda
+
+Reconocimiento judicial de la deuda que, en gestión preparatoria, sirve de título ejecutivo.
+
+- **En simple:** Admitir ante el juez que se debe.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
+### confesión expresa
+
+Admisión en términos explícitos, hecha por una parte, de un hecho que le perjudica.
+
+- **En simple:** Reconocer claramente un hecho.
 - **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### confesión falsa
@@ -2188,6 +2662,13 @@ Reconocimiento de responsabilidad no veraz, a menudo por coacción, vulnerabilid
 
 - **En simple:** Declaración de culpa de alguien que no cometió el hecho, por presión o error.
 - **Módulos:** [81](../../curriculum/modulos/modulo-81.md)
+
+### confesión ficta, tácita o presunta
+
+Efecto legal que da por reconocidos los hechos cuando el citado no comparece en la segunda citación, se niega a declarar o contesta evasivamente.
+
+- **En simple:** Se tiene por confesado a quien no comparece o responde con evasivas.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### confesión inducida
 
@@ -2219,12 +2700,27 @@ Grado de certeza que el declarante atribuye a su recuerdo; puede inflarse con la
 - **En simple:** La seguridad con que alguien afirma algo no garantiza que sea cierto.
 - **Módulos:** [81](../../curriculum/modulos/modulo-81.md)
 
+### confidencialidad
+
+Deber de reservar la información conocida en un procedimiento o relación, impidiendo su divulgación o uso fuera de los fines autorizados.
+
+- **En simple:** Lo que se dice o conoce en el proceso no se cuenta afuera.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### confirmación selectiva
 
 Práctica de reunir o ponderar únicamente la información favorable a una hipótesis, omitiendo la contraria.
 
 - **En simple:** Buscar solo lo que apoya la propia idea.
 - **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [11](../../curriculum/modulos/modulo-11.md)
+
+### conflicto
+
+Situación de oposición entre pretensiones, intereses o percepciones de dos o más sujetos, exista o no un proceso abierto.
+
+- **En simple:** Choque entre personas que quieren cosas que parecen incompatibles.
+- **No confundir con:** litigio, que es el conflicto ya llevado ante un órgano que decide.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### conflicto de interés
 
@@ -2268,6 +2764,20 @@ Modo de extinguir obligaciones que ocurre cuando las calidades de acreedor y deu
 - **En simple:** Es cuando una misma persona queda como deudora y acreedora de la misma deuda.
 - **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
 
+### congruencia
+
+Correspondencia exigida entre las pretensiones y defensas de las partes y lo que resuelve la sentencia.
+
+- **En simple:** El fallo debe ajustarse a lo pedido.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
+### conmorientes
+
+Personas fallecidas en un mismo acontecimiento sin que pueda saberse el orden de sus muertes, por lo que se presume que murieron al mismo tiempo.
+
+- **En simple:** Personas que mueren en un mismo suceso sin saberse quién murió primero.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
+
 ### conmutación de pena
 
 Gracia por la cual se sustituye una pena por otra más benigna.
@@ -2288,6 +2798,13 @@ Información de dominio general dentro de una comunidad, que normalmente no requ
 
 - **En simple:** Dato ampliamente sabido y no discutido en el campo.
 - **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
+### conocimiento de causa
+
+Exigencia de que el tribunal se cerciore de las circunstancias antes de decidir, aunque no haya contienda.
+
+- **En simple:** Informarse de los hechos antes de resolver.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
 ### conocimiento de embarque
 
@@ -2389,6 +2906,13 @@ Grupo de profesionales de ciencias sociales que asesora a los jueces de familia 
 - **En simple:** Equipo de profesionales que asesora al juez de familia.
 - **Módulos:** [23](../../curriculum/modulos/modulo-23.md), [24](../../curriculum/modulos/modulo-24.md)
 
+### consensualismo
+
+Principio según el cual los actos se perfeccionan por el solo consentimiento, sin formalidades, salvo que la ley las exija.
+
+- **En simple:** Regla de que basta el acuerdo para obligarse, salvo excepciones.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
 ### consentimiento
 
 Concurso real de las voluntades de las partes sobre los elementos de un acto; en los contratos se forma por oferta y aceptación.
@@ -2431,6 +2955,14 @@ Manifestación libre y espontánea de voluntad de cada contrayente de casarse co
 - **En simple:** Voluntad libre de ambas personas de casarse.
 - **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
+### Conservador
+
+Ministro de fe encargado de los registros conservatorios, como los de bienes raíces, comercio y minas, y de certificar su contenido.
+
+- **En simple:** Funcionario que lleva los registros de propiedades y otros actos.
+- **No confundir con:** notario, que autoriza instrumentos pero no los inscribe en esos registros.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
+
 ### Conservador de Bienes Raíces
 
 Oficina pública que lleva los registros de propiedad, hipotecas y prohibiciones sobre bienes raíces.
@@ -2459,12 +2991,40 @@ Depósito judicial de la suma o cosa debida, hecha por el deudor cuando el acree
 - **En simple:** Depositar lo debido ante el tribunal cuando el acreedor se niega a recibirlo.
 - **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
 
+### consignación judicial
+
+Depósito de una suma a disposición de un tribunal para pagar, caucionar o cumplir un requisito.
+
+- **En simple:** Depositar dinero a la orden del tribunal.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
+### consignante y consignatario
+
+En el transporte, el consignante entrega las mercaderías para su conducción y el consignatario es el destinatario.
+
+- **En simple:** Quien envía una carga y quien la recibe.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### consilium
 
 Dictamen jurídico medieval emitido por un doctor sobre un caso concreto, a solicitud de partes o jueces.
 
 - **En simple:** Un dictamen sobre un caso pedido por partes o autoridades.
 - **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### consolidación
+
+Reunión en una misma persona de la nuda propiedad y el usufructo, que extingue este, o fin del fideicomiso en favor del fiduciario.
+
+- **En simple:** Que el derecho de gozar vuelva a juntarse con la propiedad.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+
+### constancia
+
+Anotación formal que deja testimonio de una actuación, declaración o fundamento para su control posterior.
+
+- **En simple:** Registro escrito de lo dicho o hecho y sus razones.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
 
 ### constatación de lesiones
 
@@ -2531,6 +3091,13 @@ Doctrina y proceso histórico que propone someter el poder a normas supremas par
 - **En simple:** Movimiento y teoría que busca limitar el poder del Estado mediante una constitución.
 - **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
 
+### constituyente del fideicomiso
+
+Persona que, por acto entre vivos o testamento, impone sobre lo suyo el gravamen de restitución.
+
+- **En simple:** Quien crea el fideicomiso.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+
 ### constructor
 
 Sujeto que ejecuta materialmente la obra, con responsabilidad por la correcta ejecución, por los vicios y por el cumplimiento del proyecto aprobado.
@@ -2544,6 +3111,13 @@ Mecanismo de participación por el cual se requiere la opinión de la ciudadaní
 
 - **En simple:** Votación no decisiva en que se pregunta la opinión de la comunidad.
 - **Módulos:** [84](../../curriculum/modulos/modulo-84.md)
+
+### consulta de la sentencia
+
+Trámite por el que el tribunal superior revisa de oficio, en los casos legales, una sentencia que no fue apelada.
+
+- **En simple:** Revisión obligatoria por la Corte de un fallo no apelado.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
 ### consulta indígena
 
@@ -2625,6 +3199,14 @@ Sustancia, elemento, energía o combinación de ellos cuya presencia en ciertas 
 - **En simple:** Elemento o energía que puede poner en riesgo a las personas o al ambiente.
 - **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
+### contempt
+
+Institución del derecho de tradición anglosajona que sanciona la desobediencia o el menosprecio a la autoridad del tribunal.
+
+- **En simple:** Figura anglosajona que sanciona desobedecer o faltar el respeto al tribunal.
+- **No confundir con:** No rige como tal en Chile.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
 ### contencioso administrativo
 
 Conjunto de acciones y procedimientos mediante los cuales las personas piden a los tribunales controlar la legalidad de la actuación administrativa y obtener su anulación o reparación.
@@ -2667,6 +3249,13 @@ Conflicto entre autoridades políticas o administrativas y tribunales superiores
 - **En simple:** Disputa sobre qué autoridad debe resolver un asunto.
 - **Módulos:** [11](../../curriculum/modulos/modulo-11.md), [12](../../curriculum/modulos/modulo-12.md)
 
+### continencia de la causa
+
+Unidad de la controversia que aconseja resolverla en un solo proceso para evitar fallos contradictorios.
+
+- **En simple:** Que un mismo conflicto no se parta en varios juicios.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
 ### contraargumento
 
 Razón que se presenta contra una tesis o contra el argumento de otro. En la práctica forense incluye la anticipación de objeciones.
@@ -2687,6 +3276,13 @@ Caso que satisface las premisas o condiciones de una generalización y contradic
 
 - **En simple:** Un caso que demuestra que una afirmación general falla.
 - **Módulos:** [04](../../curriculum/modulos/modulo-04.md), [14](../../curriculum/modulos/modulo-14.md), [15](../../curriculum/modulos/modulo-15.md)
+
+### contraescritura
+
+Instrumento destinado a modificar o desvirtuar lo estipulado en otro anterior, cuya eficacia frente a terceros es limitada.
+
+- **En simple:** Documento que cambia en secreto o después lo pactado en una escritura.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md), [19](../../curriculum/modulos/modulo-19.md)
 
 ### contraexamen
 
@@ -2723,6 +3319,13 @@ Fracción reservada en condiciones de conservación que permite repetir o contro
 
 - **En simple:** Porción de la muestra que se guarda para un análisis posterior.
 - **Módulos:** [37](../../curriculum/modulos/modulo-37.md), [38](../../curriculum/modulos/modulo-38.md)
+
+### contraoferta
+
+Contestación que modifica los términos de la oferta y que vale como una nueva propuesta, no como aceptación.
+
+- **En simple:** Respuesta que acepta cambiando las condiciones.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### contraperitaje
 
@@ -2767,6 +3370,13 @@ Parte que celebra el contrato de seguro con el asegurador y se obliga al pago de
 
 - **En simple:** Persona que firma el seguro y paga la prima.
 - **Módulos:** [55](../../curriculum/modulos/modulo-55.md)
+
+### contrateoría
+
+Versión de los hechos y del Derecho que puede sostener la contraparte, preparada para anticiparla y refutarla.
+
+- **En simple:** La mejor versión de la explicación contraria.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
 ### contratista
 
@@ -3031,6 +3641,14 @@ Acuerdo regulado por el Código de Comercio y leyes especiales, con reglas propi
 - **En simple:** Contrato que se hace en el ámbito del comercio.
 - **Módulos:** [48](../../curriculum/modulos/modulo-48.md)
 
+### contrato mixto
+
+Contrato único que combina prestaciones propias de distintas figuras típicas, lo que obliga a determinar qué reglas se aplican.
+
+- **En simple:** Un solo contrato que junta prestaciones de varios tipos.
+- **No confundir con:** No confundir con contratos conexos, que son varios.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### contrato nominado
 
 Contrato que tiene nombre y regulación legal específica. Se opone al contrato atípico, que carece de regulación legal propia.
@@ -3045,11 +3663,25 @@ Contrato cuya vigencia se vincula a la ejecución de una obra o servicio determi
 - **En simple:** Contrato que dura lo que dura una tarea o proyecto concreto.
 - **Módulos:** [44](../../curriculum/modulos/modulo-44.md)
 
+### contrato preparatorio
+
+Contrato cuyo objeto es asegurar o facilitar la celebración de un contrato futuro, como la promesa o la opción.
+
+- **En simple:** Contrato que sirve para celebrar otro después.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### contrato principal y accesorio
 
 Los contratos principales subsisten por sí mismos; los accesorios tienen por objeto asegurar el cumplimiento de una obligación principal.
 
 - **En simple:** Es la diferencia entre un contrato que vale solo y otro que depende de otro, como la fianza.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### contrato prometido
+
+Contrato definitivo cuya celebración constituye el objeto de la obligación nacida de una promesa.
+
+- **En simple:** El contrato que se va a celebrar después.
 - **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### contrato real
@@ -3079,6 +3711,27 @@ Contrato en el que una sola de las partes se obliga para con otra que no contrae
 
 - **En simple:** Es el contrato en que solo una parte queda obligada, como el préstamo.
 - **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### contratos conexos
+
+Pluralidad de contratos distintos vinculados por una finalidad económica común, de modo que la suerte de uno puede influir en otro.
+
+- **En simple:** Contratos separados unidos por un mismo fin.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### contravención o falta
+
+Infracción menor sancionada por una ley u ordenanza, frecuentemente conocida por juzgados de policía local.
+
+- **En simple:** Infracción de poca gravedad.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
+### contribución a las necesidades de la familia
+
+Deber de ambos cónyuges de proveer a las necesidades de la familia común atendiendo a sus facultades económicas y al régimen de bienes.
+
+- **En simple:** Lo que cada cónyuge aporta para los gastos del hogar.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
 ### contribución de bienes raíces
 
@@ -3264,6 +3917,13 @@ Conjunto de medios formales e informales para orientar la conducta y sancionar d
 - **En simple:** Mecanismos con que la sociedad hace que las personas cumplan las normas.
 - **Módulos:** [92](../../curriculum/modulos/modulo-92.md)
 
+### convalidación del acto procesal
+
+Saneamiento de la nulidad procesal por ratificación expresa o tácita de la parte facultada para alegarla.
+
+- **En simple:** El acto defectuoso queda firme porque no se reclamó.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
 ### convención
 
 Acuerdo de voluntades dirigido a crear, modificar o extinguir derechos y obligaciones; el contrato es la convención que genera obligaciones.
@@ -3365,6 +4025,13 @@ Tratado internacional que establece un mecanismo de cooperación entre autoridad
 - **En simple:** Tratado para devolver rápido a los niños llevados ilegalmente a otro país.
 - **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
 
+### convenio de pago
+
+Acuerdo entre acreedor y deudor que fija cuotas, plazos, modalidades y consecuencias del incumplimiento de una obligación.
+
+- **En simple:** Acuerdo sobre cómo y cuándo se pagará una deuda.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### convenio marco
 
 Modalidad de compra en que se licita un catálogo de bienes o servicios, al que los organismos adhieren sin licitar nuevamente.
@@ -3428,6 +4095,34 @@ Cada una de las personas unidas por matrimonio válido; la calidad de cónyuge p
 - **En simple:** Cada una de las personas que están casadas entre sí.
 - **Módulos:** [23](../../curriculum/modulos/modulo-23.md), [25](../../curriculum/modulos/modulo-25.md)
 
+### cónyuge beneficiario y cónyuge deudor de la compensación
+
+Partes de la compensación económica: el que sufrió el menoscabo y el obligado a resarcirlo.
+
+- **En simple:** Quien recibe la compensación y quien debe pagarla.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
+### cónyuge más débil
+
+Cónyuge que resulta desfavorecido por la ruptura y cuyo interés debe protegerse al resolver la separación, nulidad o divorcio.
+
+- **En simple:** El que queda en peor posición al romperse el matrimonio.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
+### cónyuge no propietario
+
+En el régimen de bienes familiares, cónyuge cuya autorización se requiere para enajenar o gravar el bien afectado.
+
+- **En simple:** El que no es dueño pero debe autorizar ciertos actos.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
+### cónyuge propietario
+
+En el régimen de bienes familiares, cónyuge titular del dominio o de los derechos sobre el bien afectado.
+
+- **En simple:** El dueño del bien familiar.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
 ### cooperación policial internacional
 
 Intercambio de información y asistencia entre policías por canales formales e informales, distinta de la asistencia judicial.
@@ -3448,6 +4143,13 @@ Adecuación formal de remisiones, denominaciones y numeración dentro de un cuer
 
 - **En simple:** Ajustar referencias y nombres para que el texto no se contradiga.
 - **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
+
+### copia autorizada
+
+Reproducción íntegra y fiel de un instrumento original, certificada por el funcionario habilitado, a la que la ley reconoce valor de original.
+
+- **En simple:** Copia fiel firmada por quien puede certificarla.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
 
 ### copia bit a bit
 
@@ -3622,6 +4324,43 @@ Término genérico que designa lo que no es persona; en el derecho civil las cos
 - **En simple:** Es cualquier objeto o realidad que puede ser sujeto de derechos, como un auto, una casa o un crédito.
 - **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
+### cosa accesoria
+
+Cosa que depende de otra principal y que, por regla general, sigue su régimen jurídico.
+
+- **En simple:** Cosa que acompaña y sigue la suerte de otra principal.
+- **No confundir con:** No confundir con la obligación o contrato accesorio.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [18](../../curriculum/modulos/modulo-18.md)
+
+### cosa comerciable
+
+Cosa susceptible de ser objeto de relaciones jurídicas privadas y de dominio o posesión particular.
+
+- **En simple:** Cosa que puede ser objeto de negocios entre particulares.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
+### cosa común
+
+Cosa singular o universalidad que pertenece en conjunto a los comuneros.
+
+- **En simple:** La cosa o conjunto de bienes que es de varios.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+
+### cosa corporal
+
+Cosa que tiene un ser real y puede ser percibida por los sentidos, como un libro o una casa.
+
+- **En simple:** Cosa que tiene materia y se puede percibir por los sentidos.
+- **No confundir con:** Se opone a la incorporal, que consiste en derechos.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
+
+### cosa incorporal
+
+Cosa que consiste en meros derechos, reales o personales, como los créditos y las servidumbres.
+
+- **En simple:** Cosa que no es material: consiste en derechos.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
+
 ### cosa juzgada
 
 Efecto de las sentencias firmes que impide un nuevo juicio entre las mismas partes, sobre la misma cosa y causa.
@@ -3643,12 +4382,41 @@ Efecto de definitividad de las sentencias de tribunales internacionales respecto
 - **En simple:** El caso ya resuelto por un tribunal internacional no se vuelve a discutir igual.
 - **Módulos:** [67](../../curriculum/modulos/modulo-67.md), [68](../../curriculum/modulos/modulo-68.md)
 
+### cosa litigiosa
+
+Especie cuya propiedad es objeto de controversia judicial, sujeta a restricciones de enajenación.
+
+- **En simple:** Cosa cuyo dueño se está discutiendo en juicio.
+- **No confundir con:** No confundir con derechos litigiosos.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
+### cosa pedida
+
+Beneficio jurídico inmediato cuyo reconocimiento o satisfacción se solicita al tribunal.
+
+- **En simple:** El beneficio que se reclama en el juicio.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
 ### costas
 
 Gastos del juicio, que incluyen costas procesales y personales, que normalmente debe pagar la parte vencida, salvo excepciones.
 
 - **En simple:** Gastos del juicio que paga quien pierde.
 - **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
+### costas personales
+
+Costas correspondientes a los honorarios de abogados y demás personas que intervienen en el negocio.
+
+- **En simple:** Honorarios de abogados y otros que intervinieron.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
+### costas procesales
+
+Costas causadas en la formación del proceso y correspondientes a servicios estimados en los aranceles judiciales.
+
+- **En simple:** Gastos del propio juicio.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
 ### costo de capital
 
@@ -3954,6 +4722,13 @@ Criterio de solución de antinomias que da preferencia a la norma superior sobre
 - **En simple:** Gana la norma de mayor rango.
 - **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
+### criterio objetivo
+
+Estándar independiente de la voluntad de los negociadores, como un precio de mercado o una pericia, usado para justificar una propuesta.
+
+- **En simple:** Una referencia externa que no depende de lo que quiera cada parte.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### criterio temporal
 
 Criterio de solución de antinomias que prefiere la norma posterior entre normas comparables.
@@ -3990,6 +4765,13 @@ Distribución calendarizada de materias, repasos, simulaciones y descansos segú
 - **En simple:** Plan con qué estudiar cada día y cuándo repasar.
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
+### cronología de hechos
+
+Ordenación temporal de los hechos y documentos de un caso, con indicación de su fuente, para analizar su relevancia.
+
+- **En simple:** Lista de hechos y documentos ordenados por fecha.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
 ### cronología del caso
 
 Ordenación temporal de hechos, comunicaciones, documentos y actuaciones, con indicación de la fuente, que ayuda a detectar vacíos, contradicciones y vencimientos.
@@ -4003,6 +4785,20 @@ Representación esquemática, con medidas y referencias, que complementa las fot
 
 - **En simple:** Dibujo simple del lugar con la ubicación de los hallazgos.
 - **Módulos:** [37](../../curriculum/modulos/modulo-37.md)
+
+### cuaderno de apremio
+
+Ramo del juicio ejecutivo en que se sustancian el embargo, la administración y la realización de los bienes.
+
+- **En simple:** Carpeta donde se tramitan el embargo y la venta de bienes.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
+### cuaderno separado
+
+Ramo del expediente en que se tramita un incidente o materia distinta, sin paralizar el cuaderno principal.
+
+- **En simple:** Carpeta aparte para un asunto, sin frenar el juicio principal.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### cuadro comparativo
 
@@ -4018,6 +4814,13 @@ Herramienta de revisión que relaciona hechos, fundamentos, prueba y peticiones 
 - **En simple:** Tabla que comprueba que cada petición tenga hechos y derecho que la apoyen.
 - **Módulos:** [73](../../curriculum/modulos/modulo-73.md)
 
+### cuantía
+
+Valor de lo disputado, que incide en la competencia, el procedimiento y los recursos.
+
+- **En simple:** El valor en dinero de lo que se discute.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md), [27](../../curriculum/modulos/modulo-27.md)
+
 ### cuarentena agrícola
 
 Medida sanitaria de retención o aislamiento de productos para evitar la diseminación de plagas.
@@ -4030,6 +4833,14 @@ Medida sanitaria de retención o aislamiento de productos para evitar la disemin
 Parte de la herencia de la cual el testador puede disponer sin restricciones de legítimas ni mejoras, conforme a las reglas vigentes que deben consultarse.
 
 - **En simple:** Porción de los bienes que el testador puede dejar a quien quiera.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### cuarta de mejoras
+
+Porción que, habiendo descendientes, cónyuge o ascendientes, el testador puede distribuir libremente entre ellos como mejora.
+
+- **En simple:** Parte de la herencia para favorecer a ciertos herederos forzosos.
+- **No confundir con:** No confundir con la parte de libre disposición.
 - **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
 
 ### cuasicontrato
@@ -4074,6 +4885,13 @@ Registro personal del trabajador en que se abonan las cotizaciones y su rentabil
 - **En simple:** Cuenta personal donde se acumula el dinero ahorrado para la pensión.
 - **Módulos:** [87](../../curriculum/modulos/modulo-87.md)
 
+### cuenta o relación
+
+Modos de vista: en cuenta se informa sin alegatos; previa vista de la causa hay relación y eventualmente alegatos.
+
+- **En simple:** Formas en que un tribunal superior toma conocimiento de un asunto.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
 ### cuenta pública
 
 Informe que el Presidente presenta al Congreso reunido en pleno sobre la situación administrativa y política de la nación, conforme a la tradición y normativa constitucional.
@@ -4094,6 +4912,13 @@ Contrato en que el gestor actúa en su nombre y el partícipe aporta y comparte 
 
 - **En simple:** Negocio donde un gestor actúa y otro aporta y comparte resultados.
 - **Módulos:** [48](../../curriculum/modulos/modulo-48.md)
+
+### cuerda separada
+
+Modo de sustanciar un asunto en un cuaderno distinto, sin suspender la causa principal.
+
+- **En simple:** Tramitar algo en carpeta aparte.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### Cuerpo de Bomberos
 
@@ -4153,6 +4978,13 @@ Régimen que fomenta la corresponsabilidad por el cual los padres que viven sepa
 - **En simple:** Cuando ambos padres cuidan a los hijos en forma alternada.
 - **Módulos:** [23](../../curriculum/modulos/modulo-23.md), [24](../../curriculum/modulos/modulo-24.md)
 
+### cuidado personal preadoptivo
+
+Medida por la que se confía el cuidado personal a los postulantes mientras se tramita la adopción.
+
+- **En simple:** Entrega provisoria del niño a quienes quieren adoptarlo.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+
 ### cuidado personal unilateral
 
 Régimen en que el cuidado cotidiano del hijo se asigna a uno de los padres, quedando al otro el derecho a una relación directa y regular, por acuerdo o resolución judicial.
@@ -4186,6 +5018,27 @@ Exposición imprudente al daño de la víctima, que reduce la apreciación de la
 Gradación de la culpa según el nivel de diligencia exigido: grave, la falta de cuidado que aun personas negligentes aplicarían; leve, el cuidado ordinario; y levísima, la esmerada diligencia.
 
 - **En simple:** Son los grados de descuido que la ley distingue, de mayor a menor.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
+
+### culpa grave o lata
+
+No manejar los negocios ajenos ni siquiera con el cuidado que las personas negligentes suelen emplear; en materia civil equivale al dolo.
+
+- **En simple:** Descuido enorme, que ni la persona menos cuidadosa tendría.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
+
+### culpa in eligendo
+
+Expresión doctrinal para la falta de cuidado al seleccionar al dependiente o auxiliar.
+
+- **En simple:** Culpa por elegir mal a quien se encarga algo.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
+
+### culpa in vigilando
+
+Expresión doctrinal para la falta de vigilancia sobre las personas cuyo hecho se responde.
+
+- **En simple:** Culpa por no vigilar a quien se debía vigilar.
 - **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
 
 ### culpa infraccional
@@ -4272,6 +5125,13 @@ Límite de extracción por especie fijado por la autoridad con base en informes 
 - **En simple:** Cantidad máxima de pesca permitida.
 - **Módulos:** [90](../../curriculum/modulos/modulo-90.md)
 
+### cuota reajustable
+
+Fracción de una suma pagadera en el tiempo, expresada en una unidad que se reajusta.
+
+- **En simple:** Pago en partes que se actualiza para no perder valor.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
 ### cuota sindical
 
 Contribución ordinaria o extraordinaria de los afiliados, descontada de la remuneración conforme a ley y estatutos.
@@ -4292,6 +5152,13 @@ Guardador designado para la administración de los bienes y, en su caso, el cuid
 Guarda que se otorga a quienes, siendo mayores de edad o menores emancipados, no pueden administrarse por sí mismos, como los declarados en interdicción; la ejerce un curador bajo control judicial.
 
 - **En simple:** Protección legal de una persona mayor que no puede administrar sus bienes.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
+### curaduría general
+
+Curaduría que se extiende a la persona y bienes de quienes no pueden gobernarse, como el menor adulto o el interdicto.
+
+- **En simple:** Guarda que abarca la persona y los bienes.
 - **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
 ### cursiva

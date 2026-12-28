@@ -207,9 +207,17 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 📖 Términos de este módulo
 
-78 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+140 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
 
 - **[activo del patrimonio](../../docs/glosarios/letra-a.md):** Son los bienes y derechos que alguien tiene a su favor.
+- **[afectación](../../docs/glosarios/letra-a.md):** Destinar un bien a un fin determinado.
+- **[ajuar](../../docs/glosarios/letra-a.md):** El conjunto de muebles de una casa habitada.
+- **[alucinación de la inteligencia artificial](../../docs/glosarios/letra-a.md):** Cuando un sistema de inteligencia artificial inventa algo y lo presenta como cierto.
+- **[ánimo de permanencia](../../docs/glosarios/letra-a.md):** La intención de quedarse en un lugar.
+- **[apellido](../../docs/glosarios/letra-a.md):** La parte del nombre que viene de los padres.
+- **[atributo de la personalidad](../../docs/glosarios/letra-a.md):** Rasgo que toda persona tiene por el solo hecho de serlo, como el nombre o el domicilio.
+- **[balance](../../docs/glosarios/letra-b.md):** Cuadro de lo que una entidad tiene y debe en una fecha.
+- **[bien](../../docs/glosarios/letra-b.md):** Cosa que sirve y sobre la que puede haber derechos.
 - **[bien consumible](../../docs/glosarios/letra-b.md):** Es una cosa que se acaba al usarla, como la comida o el combustible.
 - **[bien corporal](../../docs/glosarios/letra-b.md):** Cosa que se puede ver y tocar, como una casa, un auto o un libro.
 - **[bien de familia](../../docs/glosarios/letra-b.md):** Es una casa que la ley protege para que no se pierda por deudas ni se venda fácilmente.
@@ -218,6 +226,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[bien fiscal (Estado)](../../docs/glosarios/letra-b.md):** Son bienes del Estado que no usa el público en general, como edificios de oficinas.
 - **[bien fungible](../../docs/glosarios/letra-b.md):** Es una cosa intercambiable por otra igual, como el dinero o el trigo.
 - **[bien incorporal](../../docs/glosarios/letra-b.md):** Es un derecho que no se puede tocar, como un crédito o una deuda a favor.
+- **[bien inembargable](../../docs/glosarios/letra-b.md):** Bien que no se puede embargar para cobrar una deuda.
 - **[bien inmueble](../../docs/glosarios/letra-b.md):** Cosa que no se puede mover, como un terreno o una casa.
 - **[bien mueble](../../docs/glosarios/letra-b.md):** Cosa que se puede trasladar de un lugar a otro, como un vehículo o un mueble.
 - **[bien mueble por naturaleza](../../docs/glosarios/letra-b.md):** Es un objeto que se puede mover de un lugar a otro, como un auto o un celular.
@@ -229,45 +238,81 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[capacidad](../../docs/glosarios/letra-c.md):** Es la aptitud de una persona para tener derechos y para ejercerlos por sí misma.
 - **[capacidad de ejercicio](../../docs/glosarios/letra-c.md):** La posibilidad de celebrar actos y contratos por uno mismo, sin necesitar a otra persona.
 - **[capacidad de goce](../../docs/glosarios/letra-c.md):** El derecho de toda persona a tener derechos y obligaciones, aunque no pueda actuar sola.
+- **[código](../../docs/glosarios/letra-c.md):** Ley extensa que reúne y ordena las reglas de toda una materia.
 - **[Código Civil](../../docs/glosarios/letra-c.md):** Es el gran libro de la ley que ordena las reglas básicas de la vida privada: personas, familia, bienes, herencias y contratos.
 - **[comurientes](../../docs/glosarios/letra-c.md):** Son personas que mueren en el mismo accidente y no se sabe quién murió primero.
+- **[conmorientes](../../docs/glosarios/letra-c.md):** Personas que mueren en un mismo suceso sin saberse quién murió primero.
 - **[corporación](../../docs/glosarios/letra-c.md):** Grupo de personas que se une de manera estable para un fin común que no es ganar dinero.
 - **[cosa](../../docs/glosarios/letra-c.md):** Es cualquier objeto o realidad que puede ser sujeto de derechos, como un auto, una casa o un crédito.
+- **[cosa accesoria](../../docs/glosarios/letra-c.md):** Cosa que acompaña y sigue la suerte de otra principal.
+- **[cosa corporal](../../docs/glosarios/letra-c.md):** Cosa que tiene materia y se puede percibir por los sentidos.
+- **[cosa incorporal](../../docs/glosarios/letra-c.md):** Cosa que no es material: consiste en derechos.
 - **[criatura que está por nacer](../../docs/glosarios/letra-c.md):** Es el bebé aún no nacido, a quien la ley protege y le reserva sus derechos hasta que nazca.
 - **[declaración de muerte presunta](../../docs/glosarios/letra-d.md):** Es la decisión del juez que da por muerta a una persona desaparecida que no da noticias por mucho tiempo.
+- **[defensor de ausentes](../../docs/glosarios/letra-d.md):** Auxiliar de la justicia que cuida los intereses de quien no está.
+- **[delación de la asignación](../../docs/glosarios/letra-d.md):** El momento en que la ley llama a alguien a aceptar o rechazar una herencia o legado.
 - **[demente](../../docs/glosarios/letra-d.md):** Es la persona con una enfermedad mental grave que le impide manejar sus asuntos, según el término antiguo del Código.
 - **[derecho a la honra](../../docs/glosarios/letra-d.md):** Es el derecho a que no se dañe la buena fama y dignidad de una persona.
 - **[derecho a la imagen](../../docs/glosarios/letra-d.md):** Es el derecho a que nadie use mi foto o mi imagen sin permiso.
 - **[derecho a la intimidad](../../docs/glosarios/letra-d.md):** Es el derecho a que se respete la vida privada de cada persona.
+- **[Derecho civil](../../docs/glosarios/letra-d.md):** Parte del Derecho que ordena la vida privada corriente: personas, bienes, contratos, familia y herencias.
+- **[derecho eventual del que está por nacer](../../docs/glosarios/letra-d.md):** Derecho que queda esperando hasta que la criatura nazca.
+- **[derecho extrapatrimonial](../../docs/glosarios/letra-d.md):** Derecho que no tiene un valor directo en dinero.
 - **[derecho personal](../../docs/glosarios/letra-d.md):** Es un derecho que se tiene contra una persona determinada, como el derecho a que me paguen una deuda.
 - **[derecho real](../../docs/glosarios/letra-d.md):** Es un derecho que se tiene directamente sobre una cosa, como ser dueño de una casa.
 - **[derechos de la personalidad](../../docs/glosarios/letra-d.md):** Derechos que protegen aspectos propios de cada persona, como su honor, su imagen y su vida privada.
+- **[día presuntivo de la muerte](../../docs/glosarios/letra-d.md):** La fecha que el juez fija como aquella en que murió un desaparecido.
 - **[disipador](../../docs/glosarios/letra-d.md):** Es quien gasta sin sentido todo su dinero y por eso un juez puede limitarle la administración de sus bienes.
+- **[disipador interdicto](../../docs/glosarios/letra-d.md):** Quien, por decisión judicial, no puede manejar sus bienes por malgastarlos.
+- **[disociación de datos](../../docs/glosarios/letra-d.md):** Tratar datos de modo que no se sepa de quién son.
+- **[disolución](../../docs/glosarios/letra-d.md):** El fin de la existencia de una sociedad u organización, o de un vínculo.
 - **[domicilio](../../docs/glosarios/letra-d.md):** El lugar donde una persona vive o donde la ley considera que está para ciertos efectos.
 - **[domicilio civil](../../docs/glosarios/letra-d.md):** Es el lugar donde una persona vive con ánimo de quedarse, y que importa para trámites y juicios.
+- **[domicilio especial o convencional](../../docs/glosarios/letra-d.md):** El domicilio que las partes pactan para un contrato.
+- **[domicilio legal](../../docs/glosarios/letra-d.md):** El domicilio que la ley le asigna a alguien por su situación.
 - **[domicilio político](../../docs/glosarios/letra-d.md):** Es el lugar de la nación o región donde alguien vive, sin importar en qué casa exacta.
+- **[ejecución sobre los bienes](../../docs/glosarios/letra-e.md):** Perseguir los bienes del deudor para cobrar.
 - **[emancipación](../../docs/glosarios/letra-e.md):** Es cuando un hijo menor sale del control legal de sus padres.
+- **[error manifiesto](../../docs/glosarios/letra-e.md):** El error que salta a la vista al leer la inscripción o sus antecedentes.
 - **[estado civil](../../docs/glosarios/letra-e.md):** La situación de una persona frente a la familia: soltera, casada, viuda, etc.
 - **[estatutos](../../docs/glosarios/letra-e.md):** Las reglas internas de una organización: su nombre, objetivos, forma de decidir y de elegir autoridades.
 - **[existencia legal de la persona](../../docs/glosarios/letra-e.md):** Es el momento desde el cual la ley reconoce a alguien como persona, al nacer.
+- **[existencia natural](../../docs/glosarios/letra-e.md):** La vida antes de nacer.
+- **[extracto](../../docs/glosarios/letra-e.md):** Resumen de una solicitud o resolución que se publica para que otros se enteren.
 - **[fines de lucro](../../docs/glosarios/letra-f.md):** Son las ganancias que una organización busca repartir entre sus integrantes.
 - **[fundación](../../docs/glosarios/letra-f.md):** Organización creada para usar un conjunto de bienes en un fin determinado, como ayudar o educar.
+- **[fusión de entidades](../../docs/glosarios/letra-f.md):** Unión de dos o más organizaciones en una.
 - **[guarda](../../docs/glosarios/letra-g.md):** Es la institución legal para proteger a una persona incapaz y manejar sus asuntos.
+- **[habitación o morada](../../docs/glosarios/letra-h.md):** Lugar donde alguien está de paso o accidentalmente.
+- **[hecho probado](../../docs/glosarios/letra-h.md):** Hecho que se da por acreditado.
+- **[herederos presuntivos](../../docs/glosarios/letra-h.md):** Quienes habrían heredado al desaparecido en la fecha que se presume que murió.
 - **[impúber](../../docs/glosarios/letra-i.md):** Es un niño menor de cierta edad, que la ley considera sin capacidad para actuar solo.
+- **[impugnación](../../docs/glosarios/letra-i.md):** Atacar en juicio la verdad de algo declarado, por ejemplo una paternidad.
 - **[incapacidad absoluta](../../docs/glosarios/letra-i.md):** Situación de quien no puede actuar jurídicamente por sí mismo bajo ningún caso y necesita siempre a un representante.
+- **[incapacidad particular](../../docs/glosarios/letra-i.md):** Prohibición de ciertos actos a ciertas personas.
 - **[incapacidad relativa](../../docs/glosarios/letra-i.md):** Situación de quien puede actuar solo con ayuda o autorización de su representante.
+- **[incapaz](../../docs/glosarios/letra-i.md):** Persona a la que la ley no deja actuar por sí sola.
+- **[información sumaria de testigos](../../docs/glosarios/letra-i.md):** Prueba breve, sin juicio contra nadie, para acreditar un hecho.
 - **[inmueble por adherencia](../../docs/glosarios/letra-i.md):** Es un objeto que está pegado a un terreno, como un árbol o una construcción.
 - **[inmueble por destinación](../../docs/glosarios/letra-i.md):** Es un objeto móvil que se pone al servicio de un terreno de forma permanente y se considera parte de él.
+- **[inmueble por naturaleza](../../docs/glosarios/letra-i.md):** Lo que por sí mismo no puede moverse, como la tierra o una mina.
 - **[interdicción](../../docs/glosarios/letra-i.md):** Declaración judicial de que una persona no puede manejar sus bienes, por ejemplo por demencia o disipación.
+- **[legítimo contradictor](../../docs/glosarios/letra-l.md):** La persona que debe estar en el juicio para que el fallo valga para todos.
 - **[mayoría de edad](../../docs/glosarios/letra-m.md):** Es la edad desde la cual la ley considera que una persona puede actuar por sí misma en todos sus asuntos.
+- **[memoria anual](../../docs/glosarios/letra-m.md):** Informe escrito sobre lo que hizo una entidad en el año.
 - **[menor adulto](../../docs/glosarios/letra-m.md):** Es un adolescente que la ley trata distinto a un niño pequeño: puede actuar con ciertos apoyos.
+- **[mera ausencia](../../docs/glosarios/letra-m.md):** Etapa en que alguien desaparece y todavía se presume que puede estar vivo.
+- **[milla marina](../../docs/glosarios/letra-m.md):** Medida de distancia usada en el mar.
+- **[mueble por anticipación](../../docs/glosarios/letra-m.md):** Algo pegado a un inmueble que se trata como mueble antes de separarlo.
 - **[muerte natural](../../docs/glosarios/letra-m.md):** Es el fallecimiento comprobado de una persona, con el que se acaba su existencia legal.
 - **[muerte presunta](../../docs/glosarios/letra-m.md):** Cuando alguien desaparece por mucho tiempo y un juez declara que se presume que murió.
 - **[nacionalización](../../docs/glosarios/letra-n.md):** Es el proceso por el que un extranjero obtiene la nacionalidad de un país.
 - **[nombre](../../docs/glosarios/letra-n.md):** Es la palabra o palabras con que se identifica a cada persona: sus nombres y apellidos.
+- **[nombre propio](../../docs/glosarios/letra-n.md):** La parte individual del nombre, la de pila.
 - **[partida de nacimiento](../../docs/glosarios/letra-p.md):** Es el documento que prueba cuándo y de quién nació una persona.
 - **[pasivo del patrimonio](../../docs/glosarios/letra-p.md):** Son las deudas y obligaciones que alguien debe.
 - **[patrimonio](../../docs/glosarios/letra-p.md):** Todo lo que una persona tiene: bienes, derechos y también sus deudas.
+- **[permiso sobre bien público](../../docs/glosarios/letra-p.md):** Autorización precaria para usar u ocupar un espacio de todos.
 - **[persona](../../docs/glosarios/letra-p.md):** Es todo ser capaz de tener derechos y deberes: las personas naturales y las organizaciones reconocidas por la ley.
 - **[persona incapaz](../../docs/glosarios/letra-p.md):** Es quien la ley no permite que celebre contratos solo, porque necesita representante o autorización.
 - **[persona jurídica](../../docs/glosarios/letra-p.md):** Una organización, como una empresa o una fundación, que la ley trata como un sujeto propio, distinto de quienes la forman.
@@ -276,17 +321,34 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[persona natural](../../docs/glosarios/letra-p.md):** Todo ser humano, sin importar edad, sexo o condición.
 - **[personalidad jurídica](../../docs/glosarios/letra-p.md):** La capacidad de una persona o una organización para tener derechos y deberes reconocidos por la ley.
 - **[personería jurídica](../../docs/glosarios/letra-p.md):** Es el reconocimiento oficial de que una organización existe como persona ante la ley.
+- **[playa de mar](../../docs/glosarios/letra-p.md):** La franja que las olas cubren y descubren con las mareas.
+- **[plazo completo o cabal](../../docs/glosarios/letra-p.md):** Plazo contado entero, sin que falte ninguna fracción.
+- **[posesión definitiva](../../docs/glosarios/letra-p.md):** Entrega plena de los bienes del desaparecido, ya casi sin restricciones.
+- **[posesión notoria del estado civil](../../docs/glosarios/letra-p.md):** Vivir por años a la vista de todos como si se tuviera cierto estado.
+- **[posesión provisoria](../../docs/glosarios/letra-p.md):** Entrega condicionada de los bienes de un desaparecido a sus herederos.
+- **[predio o fundo](../../docs/glosarios/letra-p.md):** Terreno o propiedad raíz, con sus construcciones.
+- **[progenitor](../../docs/glosarios/letra-p.md):** El padre o la madre de una persona.
+- **[providencia de protección](../../docs/glosarios/letra-p.md):** Medida que un juez toma para resguardar a alguien o algo.
+- **[publicación](../../docs/glosarios/letra-p.md):** El acto de dar a conocer una norma en el Diario Oficial.
 - **[rectificación de partida](../../docs/glosarios/letra-r.md):** Es corregir un error de escritura en un documento del Registro Civil, como un nombre mal anotado.
 - **[Registro Civil](../../docs/glosarios/letra-r.md):** Es la oficina del Estado donde se anotan nacimientos, matrimonios y defunciones de las personas.
 - **[representante legal](../../docs/glosarios/letra-r.md):** Es la persona autorizada por la ley para actuar a nombre de otra o de una organización.
 - **[residencia](../../docs/glosarios/letra-r.md):** Es el lugar donde la persona está o vive, aunque sea de paso.
+- **[saneamiento del vicio](../../docs/glosarios/letra-s.md):** Que un defecto de un acto ya no pueda alegarse.
+- **[semoviente](../../docs/glosarios/letra-s.md):** Bien que se mueve solo, como un animal.
+- **[separación momentánea](../../docs/glosarios/letra-s.md):** Retirar algo por un rato de un inmueble para volver a ponerlo.
+- **[sesgo](../../docs/glosarios/letra-s.md):** Inclinación que tuerce el juicio sin que uno lo note.
 - **[seudónimo](../../docs/glosarios/letra-s.md):** Es un nombre falso o artístico que alguien usa en vez del suyo, por ejemplo para publicar o actuar.
 - **[sociedad](../../docs/glosarios/letra-s.md):** Es la unión de personas que ponen dinero o trabajo en común para obtener ganancias que se reparten.
 - **[sociedad civil](../../docs/glosarios/letra-s.md):** Es una sociedad que se dedica a negocios que no son comerciales, como servicios profesionales o agrícolas.
 - **[sordo o sordomudo que no puede darse a entender](../../docs/glosarios/letra-s.md):** Es una persona sorda que no logra comunicar su voluntad y por eso la ley le exige apoyo para actuar.
 - **[título preliminar](../../docs/glosarios/letra-t.md):** Es la parte inicial del Código Civil con reglas generales sobre cómo entender y aplicar las leyes.
+- **[transeúnte](../../docs/glosarios/letra-t.md):** Persona que está de paso en un lugar.
 - **[tutor](../../docs/glosarios/letra-t.md):** Es la persona encargada del cuidado de un menor cuando faltan sus padres que lo representen.
 - **[universalidad jurídica](../../docs/glosarios/letra-u.md):** Es un conjunto de bienes y deudas que la ley trata como una sola unidad, como una herencia.
+- **[uso privativo](../../docs/glosarios/letra-u.md):** Uso reservado a alguien en particular.
+- **[versión vigente](../../docs/glosarios/letra-v.md):** La redacción de una norma que rige en la fecha que interesa.
+- **[vía administrativa](../../docs/glosarios/letra-v.md):** Resolver algo ante un servicio público, sin ir a juicio.
 
 ## 🧪 Práctica y cierre
 

@@ -16,11 +16,11 @@
 
 [← M](letra-m.md) · [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md) · [O →](letra-o.md)
 
-[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
+[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [K](letra-k.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**87 términos**, con la versión simple y la técnica.
+**96 términos**, con la versión simple y la técnica.
 
 ### nación
 
@@ -115,6 +115,13 @@ Etapas iniciales de la celebración: los plenipotenciarios negocian y adoptan el
 - **En simple:** Las primeras etapas para hacer un tratado: conversar los términos, aprobar el texto y firmarlo.
 - **Módulos:** [68](../../curriculum/modulos/modulo-68.md)
 
+### negociación automatizada
+
+Modalidad en línea en que un sistema compara propuestas, a veces ocultas, y cierra acuerdo cuando cumplen reglas previamente aceptadas.
+
+- **En simple:** El programa cruza las ofertas sin que intervenga una persona.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### negociación basada en intereses
 
 Enfoque que busca acuerdos mediante la identificación de los intereses subyacentes de las partes y de sus alternativas fuera de la negociación, en vez de la confrontación de posiciones.
@@ -172,6 +179,13 @@ Enfoque que identifica intereses, necesidades y prioridades de las partes para g
 - **En simple:** Negociación que busca soluciones que beneficien a ambas partes, descubriendo qué le importa a cada una.
 - **Módulos:** [74](../../curriculum/modulos/modulo-74.md), [95](../../curriculum/modulos/modulo-95.md)
 
+### negociación multipartita
+
+Negociación en que intervienen tres o más centros de decisión, lo que permite coaliciones y exige reglas de participación y decisión.
+
+- **En simple:** Negociación con tres o más lados que deciden.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### nemo auditur
 
 Locución abreviada que alude al principio de que no se oye a quien invoca su propia torpeza para obtener una ventaja.
@@ -208,6 +222,14 @@ Mecanismo de generación distribuida que permite inyectar excedentes a la red y 
 - **En simple:** Sistema para que un hogar con paneles solares venda a la red la energía que le sobra.
 - **No confundir con:** Generación distribuida (concepto general).
 - **Módulos:** [58](../../curriculum/modulos/modulo-58.md)
+
+### neutralidad
+
+Postura del mediador o facilitador que se abstiene de imponer su propio criterio sobre el contenido del acuerdo, que corresponde a las partes.
+
+- **En simple:** El tercero no impone su idea sobre cuál es el resultado correcto.
+- **No confundir con:** imparcialidad, que se refiere al trato entre las partes y no al contenido.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### neutralidad de red
 
@@ -275,6 +297,13 @@ Persona menor de edad según la definición legal; la protección se determina s
 - **En simple:** Persona que aún no es adulta.
 - **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
 
+### niño según la Convención
+
+Definición convencional que comprende a todo ser humano menor de dieciocho años, salvo que la ley aplicable fije antes la mayoría de edad.
+
+- **En simple:** Toda persona menor de edad.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+
 ### no confiscatoriedad
 
 Límite constitucional a la potestad tributaria que prohíbe que un tributo, por su magnitud, afecte la esencia del derecho de propiedad o de otras garantías, equivaliendo en la práctica a una privación del patrimonio.
@@ -294,6 +323,14 @@ Principio constitucional que prohíbe a las fuerzas deliberar y ejercer funcione
 Atributo de la personalidad que individualiza a la persona en la sociedad y el derecho. Se compone del nombre propio y de los apellidos, y se inscribe en el Registro Civil.
 
 - **En simple:** Es la palabra o palabras con que se identifica a cada persona: sus nombres y apellidos.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
+
+### nombre propio
+
+Elemento del nombre de una persona natural que la individualiza dentro de su familia y que se elige al inscribir el nacimiento.
+
+- **En simple:** La parte individual del nombre, la de pila.
+- **No confundir con:** No confundir con el apellido.
 - **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
 ### nominalización
@@ -454,6 +491,14 @@ Pauta de conducta compartida y respaldada por sanciones informales, sin necesida
 - **En simple:** Una expectativa de conducta que el grupo sostiene con aprobación o reproche.
 - **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
+### norma supletiva
+
+Disposición que rige el acto en silencio de las partes y que ellas pueden modificar o excluir.
+
+- **En simple:** Regla que se aplica si las partes no dijeron otra cosa.
+- **No confundir con:** Se opone a la norma imperativa.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### norma supletoria
 
 Norma de derecho dispositivo que rige a falta de voluntad expresa de los interesados y puede ser modificada por ellos. Se contrapone a las normas imperativas o de orden público, que no admiten pacto en contrario.
@@ -511,6 +556,13 @@ Referencia marginal de un texto actualizado que identifica la modificación que 
 - **En simple:** Anotación que indica de qué norma proviene una frase o un precepto.
 - **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
 
+### nota marginal
+
+Constancia escrita al margen de un instrumento o inscripción que lo relaciona con un acto posterior que lo modifica o complementa.
+
+- **En simple:** Anotación al margen de una escritura que la liga con algo posterior.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
+
 ### notable abandono de deberes
 
 Causal de responsabilidad de determinadas autoridades por infracciones o inobservancias de entidad grave y reiterada a sus deberes esenciales, apreciada por el órgano competente.
@@ -539,6 +591,14 @@ Comunicación formal de una resolución mediante medios electrónicos, conforme 
 
 - **En simple:** Aviso oficial de una resolución enviado por correo o sistema digital.
 - **Módulos:** [79](../../curriculum/modulos/modulo-79.md)
+
+### notificación por cédula
+
+Forma de notificación consistente en entregar en el domicilio copia íntegra de la resolución y los datos necesarios.
+
+- **En simple:** Aviso de una resolución con un documento dejado en el domicilio.
+- **No confundir con:** No confundir con la notificación personal ni por el estado diario.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md), [27](../../curriculum/modulos/modulo-27.md)
 
 ### notificación y retirada
 
@@ -574,6 +634,13 @@ Zona de aplicación indiscutida de un término general, en la que no hay duda ra
 Dominio separado del goce, que corresponde al propietario cuando otro tiene el usufructo.
 
 - **En simple:** Es la propiedad que queda al dueño cuando otro tiene el usufructo.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+
+### nudo propietario
+
+Titular de la propiedad separada del goce, mientras subsiste un usufructo.
+
+- **En simple:** El dueño de una cosa cuyo disfrute tiene otro.
 - **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
 
 ### nulidad

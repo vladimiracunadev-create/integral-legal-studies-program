@@ -16,11 +16,11 @@
 
 [← R](letra-r.md) · [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md) · [T →](letra-t.md)
 
-[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
+[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [K](letra-k.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**269 términos**, con la versión simple y la técnica.
+**313 términos**, con la versión simple y la técnica.
 
 ### sabotaje informático
 
@@ -43,12 +43,26 @@ Instrumento de inversión convertible en capital en una ronda futura; su uso en 
 - **En simple:** Acuerdo para recibir acciones futuras a cambio de dinero hoy.
 - **Módulos:** [49](../../curriculum/modulos/modulo-49.md)
 
+### sala
+
+División de un tribunal colegiado que conoce y falla asuntos con la competencia del tribunal.
+
+- **En simple:** Grupo de ministros de una Corte que resuelve un asunto.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
 ### sala cuna
 
 Obligación del empleador, con requisitos legales, de proveer o costear el cuidado infantil de trabajadoras con hijos pequeños; su régimen está en reforma, por lo que debe consultarse la norma vigente.
 
 - **En simple:** Servicio de cuidado de hijos pequeños que ciertas empresas deben ofrecer o pagar.
 - **Módulos:** [44](../../curriculum/modulos/modulo-44.md)
+
+### sala de datos
+
+Repositorio físico o virtual de acceso restringido y registrado en que una parte pone documentos a disposición de otra.
+
+- **En simple:** Lugar ordenado y controlado donde se comparten documentos.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### sala de entrevista especial
 
@@ -71,6 +85,13 @@ Instancia plenaria del Senado o de la Cámara de Diputados que debate y vota los
 - **En simple:** La reunión de la cámara completa.
 - **No confundir con:** No confundir con las salas de un tribunal.
 - **Módulos:** [08](../../curriculum/modulos/modulo-08.md), [11](../../curriculum/modulos/modulo-11.md), [12](../../curriculum/modulos/modulo-12.md)
+
+### saldo insoluto
+
+Parte de una deuda que permanece impaga tras los abonos efectuados.
+
+- **En simple:** Lo que queda por pagar.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
 ### salida alternativa
 
@@ -106,6 +127,13 @@ Auxilio a naves o bienes en peligro, con derecho a remuneración a favor del sal
 
 - **En simple:** Rescate de un barco o carga en peligro en el mar.
 - **Módulos:** [64](../../curriculum/modulos/modulo-64.md)
+
+### salvar enmiendas
+
+Aprobación expresa, antes de las firmas, de las enmiendas, raspaduras o agregados de un instrumento para que tengan valor.
+
+- **En simple:** Dejar constancia de una corrección antes de firmar.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
 
 ### sana crítica
 
@@ -178,6 +206,14 @@ Situaciones en que el vicio que afecta un acto deja de poder ser alegado, por ra
 
 - **En simple:** Es corregir un acto defectuoso para que quede válido, por ejemplo por confirmación o por el paso del tiempo.
 - **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
+### saneamiento del vicio
+
+Desaparición de la posibilidad de invocar un vicio de nulidad, por ratificación, por el transcurso del tiempo u otro medio legal.
+
+- **En simple:** Que un defecto de un acto ya no pueda alegarse.
+- **No confundir con:** No confundir con el saneamiento de la evicción o de los vicios redhibitorios.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [18](../../curriculum/modulos/modulo-18.md), [19](../../curriculum/modulos/modulo-19.md), [20](../../curriculum/modulos/modulo-20.md)
 
 ### sanidad animal
 
@@ -256,6 +292,13 @@ Conjunto de servicios, instituciones y entidades que una norma determinada compr
 - **En simple:** Conjunto de órganos y entidades estatales que abarca una norma, sobre todo para el presupuesto.
 - **No confundir con:** Estado en sentido amplio: la definición legal puede excluir entidades estatales.
 - **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
+### secuestre
+
+Depositario en cuyas manos se pone una cosa disputada para restituirla a quien obtenga decisión favorable.
+
+- **En simple:** La persona que guarda una cosa que dos se disputan.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### secuestro
 
@@ -411,6 +454,13 @@ Precinto que deja señales visibles si se abre o manipula el embalaje y contribu
 - **En simple:** Precinto que muestra si alguien abrió un embalaje.
 - **Módulos:** [37](../../curriculum/modulos/modulo-37.md)
 
+### Sello SERNAC
+
+Certificación que el servicio de protección al consumidor puede otorgar a contratos financieros que cumplen las condiciones legales, incluido un sistema de reclamo.
+
+- **En simple:** Distintivo para contratos que cumplen ciertas exigencias del consumidor.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### semántica jurídica
 
 Análisis del significado de expresiones y enunciados jurídicos, de sus usos, referencias y problemas de indeterminación.
@@ -424,6 +474,13 @@ Coincidencia entre dos casos que se relaciona con el fundamento de la norma y ju
 
 - **En simple:** Un rasgo compartido que importa para la razón de la regla.
 - **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+
+### semoviente
+
+Cosa mueble capaz de trasladarse de un lugar a otro por sí misma, como el ganado.
+
+- **En simple:** Bien que se mueve solo, como un animal.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
 ### Senado
 
@@ -473,6 +530,13 @@ Sentencia judicial que, cumplidos los trámites de mensura y publicidad, constit
 
 - **En simple:** Resolución del juez que crea la concesión minera.
 - **Módulos:** [58](../../curriculum/modulos/modulo-58.md)
+
+### sentencia de reemplazo
+
+Fallo que el tribunal dicta separadamente tras invalidar la sentencia recurrida, resolviendo el asunto.
+
+- **En simple:** La que se dicta en lugar de la anulada.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
 ### sentencia de término
 
@@ -524,12 +588,33 @@ Resolución en la que el tribunal constitucional fija el sentido en que una disp
 - **En simple:** Fallo que dice qué sentido de una norma es compatible con la Constitución.
 - **Módulos:** [11](../../curriculum/modulos/modulo-11.md)
 
+### sentido literal
+
+Significado que resulta de las palabras empleadas en una norma o cláusula, punto de partida de la interpretación.
+
+- **En simple:** Lo que dicen las palabras en su significado propio.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
 ### sentido natural y obvio
 
 Criterio interpretativo que atiende al uso general de las palabras cuando no existe definición legal ni acepción técnica aplicable.
 
 - **En simple:** El significado corriente que una palabra tiene para cualquiera.
 - **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### separabilidad de la cláusula arbitral
+
+Principio según el cual el acuerdo arbitral se considera independiente del contrato que lo contiene, de modo que la nulidad de este no lo arrastra.
+
+- **En simple:** La cláusula de arbitraje sobrevive aunque se discuta el resto del contrato.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
+### separación convencional de bienes
+
+Régimen de separación pactado en las capitulaciones, al casarse o durante el matrimonio con las solemnidades legales.
+
+- **En simple:** Separación de bienes que acuerdan los cónyuges.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
 ### separación de bienes
 
@@ -567,6 +652,27 @@ Declaración judicial que suspende los deberes de convivencia y fidelidad entre 
 - **No confundir con:** El matrimonio sigue vigente: no se pueden casar de nuevo.
 - **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
+### separación legal de bienes
+
+Régimen de separación que opera por disposición de la ley, sin convenio de los cónyuges.
+
+- **En simple:** Separación de bienes que impone la ley.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
+### separación momentánea
+
+Desprendimiento temporal de una parte de un inmueble con ánimo de reponerla, que no le hace perder su calidad de inmueble.
+
+- **En simple:** Retirar algo por un rato de un inmueble para volver a ponerlo.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
+
+### separación parcial de bienes
+
+Régimen en que determinados bienes se administran separadamente, por pacto, donación o disposición legal, subsistiendo el resto del régimen.
+
+- **En simple:** Administrar aparte solo algunos bienes.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
 ### sequía
 
 Escasez hídrica prolongada que puede dar lugar a declaraciones de zona de escasez y a medidas administrativas especiales sobre uso y distribución de las aguas.
@@ -601,6 +707,13 @@ Servicio público que administra el Sistema de Evaluación de Impacto Ambiental:
 
 - **En simple:** Es el organismo público que revisa los proyectos para decidir si pueden hacerse y bajo qué condiciones ambientales.
 - **Módulos:** [57](../../curriculum/modulos/modulo-57.md)
+
+### Servicio de Protección Especializada
+
+Servicio público encargado de la atención especializada de niños gravemente vulnerados en sus derechos.
+
+- **En simple:** Servicio público para los casos más graves de protección de niños.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
 
 ### servicio de telecomunicaciones
 
@@ -715,6 +828,28 @@ Gravamen sobre predios superficiales o vecinos, establecido en favor del concesi
 - **En simple:** Es el derecho a usar terrenos vecinos para poder trabajar una mina.
 - **Módulos:** [58](../../curriculum/modulos/modulo-58.md)
 
+### servidumbre por destinación del padre de familia
+
+Constitución de una servidumbre cuando el dueño establece un servicio aparente entre dos predios que luego pasan a distintos dueños.
+
+- **En simple:** Servicio que el dueño estableció entre dos terrenos suyos y sigue al separarlos.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+
+### servidumbre predial
+
+Gravamen impuesto sobre un predio en utilidad de otro predio de distinto dueño.
+
+- **En simple:** Carga sobre un terreno en favor de otro de distinto dueño.
+- **No confundir con:** No confundir con una obligación personal entre vecinos.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+
+### sesgo
+
+Desviación sistemática en la percepción o el razonamiento que distorsiona una apreciación o decisión.
+
+- **En simple:** Inclinación que tuerce el juicio sin que uno lo note.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [23](../../curriculum/modulos/modulo-23.md)
+
 ### sesgo algorítmico
 
 Distorsión en resultados automatizados causada por datos o diseño sesgados, que puede producir decisiones discriminatorias.
@@ -736,6 +871,13 @@ Influencia de datos irrelevantes para el análisis técnico, como confesiones o 
 - **En simple:** Información del caso que influye en la opinión de un experto sin que lo note.
 - **Módulos:** [37](../../curriculum/modulos/modulo-37.md), [39](../../curriculum/modulos/modulo-39.md), [75](../../curriculum/modulos/modulo-75.md)
 
+### sesgo de anclaje
+
+Tendencia a dar un peso excesivo a la primera información recibida al estimar o decidir.
+
+- **En simple:** Quedarse pegado a la primera cifra o idea.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
 ### sesgo de automatización
 
 Tendencia a aceptar la respuesta o recomendación de un sistema automatizado sin verificarla, incluso frente a indicios de que es errónea.
@@ -750,6 +892,13 @@ Inclinación a aceptar afirmaciones por el prestigio de su emisor sin examinar s
 
 - **En simple:** Creer algo por el cargo, el tono o la firma de quien lo dice.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [09](../../curriculum/modulos/modulo-09.md)
+
+### sesgo de complacencia
+
+Inclinación, propia de personas y sistemas automáticos, a confirmar el supuesto o la preferencia contenidos en la consulta.
+
+- **En simple:** Tendencia a dar la razón a como se hizo la pregunta.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
 
 ### sesgo de confirmación
 
@@ -926,6 +1075,14 @@ Práctica que reproduce el formato, el tiempo y las restricciones de una evaluac
 - **En simple:** Ensayo en condiciones parecidas a las reales.
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
+### sin reconocer derecho
+
+Fórmula con que se formula una propuesta o pago precisando que no implica admitir los hechos, la responsabilidad ni la pretensión reclamada.
+
+- **En simple:** Frase para ofrecer algo sin admitir que el otro tiene razón.
+- **No confundir con:** reconocimiento de deuda, que puede interrumpir la prescripción. Se usa también la expresión sin perjuicio.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### sindicato
 
 Organización de trabajadores o empleadores, constituida libremente, para promover y defender sus intereses, con personalidad jurídica otorgada por el depósito de sus estatutos.
@@ -1038,6 +1195,13 @@ Conjunto de reglas que determinan cómo se emiten los votos y cómo se convierte
 
 - **En simple:** La forma en que los votos se transforman en cargos en cada elección.
 - **Módulos:** [84](../../curriculum/modulos/modulo-84.md)
+
+### Sistema Electrónico Único de Apostillas
+
+Sistema electrónico centralizado, a cargo del ministerio de relaciones exteriores, mediante el cual se otorgan y verifican las apostillas.
+
+- **En simple:** Registro central chileno de apostillas electrónicas.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
 
 ### sistema excepcional de jornada
 
@@ -1160,12 +1324,26 @@ Error de revisión que reemplaza una afirmación por su opuesta con igual o meno
 - **En simple:** Al corregir, afirmar lo contrario sin tener mejor respaldo.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [02](../../curriculum/modulos/modulo-02.md), [03](../../curriculum/modulos/modulo-03.md)
 
+### sobregeneralización
+
+Error de razonamiento que aplica una regla especial o excepcional a supuestos que no comprende.
+
+- **En simple:** Extender a todo una regla que era solo para un caso.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
+
 ### sobrerreserva
 
 Práctica de aceptar reservas por sobre la capacidad, que puede generar responsabilidad hacia el cliente.
 
 - **En simple:** Reservar más cupos que los disponibles.
 - **Módulos:** [65](../../curriculum/modulos/modulo-65.md)
+
+### sobrescrito o cubierta del testamento cerrado
+
+Envoltura sellada en que se contiene el testamento cerrado y sobre la cual se extiende la diligencia de otorgamiento.
+
+- **En simple:** Sobre que guarda el testamento cerrado.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
 
 ### sobreseguro
 
@@ -1314,6 +1492,21 @@ Persona que aporta capital o trabajo a una sociedad y participa en sus resultado
 
 - **En simple:** Persona que forma parte de una sociedad aportando algo.
 - **Módulos:** [47](../../curriculum/modulos/modulo-47.md)
+
+### socio administrador
+
+Socio a quien se confiere la administración de la sociedad y que actúa en su representación.
+
+- **En simple:** El socio encargado de la gestión.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### socio comanditario
+
+Socio de una sociedad en comandita cuya responsabilidad se limita a su aporte y que no participa en la gestión.
+
+- **En simple:** Socio que solo arriesga lo que aportó y no administra.
+- **No confundir con:** Se opone al socio gestor.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### socio o asociado
 
@@ -1493,6 +1686,13 @@ Emprendimiento de base innovadora con escalabilidad, sin categoría jurídica pr
 - **En simple:** Empresa joven con ideas nuevas y gran potencial de crecimiento.
 - **Módulos:** [49](../../curriculum/modulos/modulo-49.md)
 
+### subarrendatario
+
+Persona que recibe en arriendo una cosa de quien a su vez la tiene arrendada, cuando el subarriendo está permitido.
+
+- **En simple:** Quien arrienda la cosa al arrendatario.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### subarriendo
 
 Contrato por el cual el arrendatario cede el goce de la cosa arrendada a un tercero, sujeto a autorización legal o contractual.
@@ -1513,6 +1713,20 @@ Partición de un predio en dos o más lotes, sujeta a aprobación de la autorida
 
 - **En simple:** Dividir un terreno en terrenos más pequeños.
 - **Módulos:** [59](../../curriculum/modulos/modulo-59.md)
+
+### subfiador
+
+Persona que se constituye fiadora de la obligación del fiador.
+
+- **En simple:** Quien garantiza al fiador.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### subinscripción
+
+Asiento practicado al margen de una inscripción para modificarla, rectificarla, complementarla o cancelarla.
+
+- **En simple:** Nota al margen que modifica una inscripción.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
 
 ### subordinación o dependencia
 
@@ -1558,6 +1772,13 @@ Jefe superior de servicio inmediatamente bajo el ministro, que coordina la acci�
 
 - **En simple:** Autoridad que sigue al ministro en un ministerio y lo subroga.
 - **Módulos:** [12](../../curriculum/modulos/modulo-12.md), [13](../../curriculum/modulos/modulo-13.md)
+
+### subsidiariedad de la adopción
+
+Principio según el cual la adopción procede cuando no puede asegurarse el desarrollo del niño en su familia de origen.
+
+- **En simple:** Solo se adopta si no es posible la familia de origen.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
 
 ### subsidiariedad negativa y positiva
 
@@ -1615,6 +1836,14 @@ Sucesión regulada por la ley cuando el causante no dispuso de sus bienes por te
 - **En simple:** Herencia que se reparte por ley porque no hay testamento.
 - **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
 
+### sucesión por cabezas
+
+Forma de distribución en que cada llamado personalmente recibe una porción individual.
+
+- **En simple:** Cada heredero por derecho propio cuenta como uno.
+- **No confundir con:** Se opone a la sucesión por estirpes.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
 ### sucesión por causa de muerte
 
 Modo de adquirir por el cual el patrimonio de una persona difunta, o una cuota de él, pasa a sus herederos y legatarios, conforme a la ley o al testamento.
@@ -1622,12 +1851,34 @@ Modo de adquirir por el cual el patrimonio de una persona difunta, o una cuota d
 - **En simple:** Traspaso de los bienes de una persona cuando fallece.
 - **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
 
+### sucesión por estirpes
+
+Distribución en que todos los representantes toman, en conjunto, la porción que habría correspondido al representado.
+
+- **En simple:** La rama que reemplaza a alguien se reparte su parte.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### sucesión procesal
+
+Reemplazo de quien ocupa una posición de parte por quien lo sucede en el derecho discutido.
+
+- **En simple:** Que otro ocupe el lugar de una parte en el juicio.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
 ### suceso complementario
 
 Conjunto de resultados del espacio muestral que no pertenecen al evento; su probabilidad y la del evento suman uno.
 
 - **En simple:** Todo lo que puede ocurrir cuando no ocurre el hecho que interesa.
 - **Módulos:** [93](../../curriculum/modulos/modulo-93.md)
+
+### sucesor a título singular
+
+Persona que sucede a otra en un derecho o cosa específica, por acto entre vivos o por legado.
+
+- **En simple:** Quien adquiere un bien o derecho determinado de otro.
+- **No confundir con:** No confundir con el heredero, sucesor a título universal.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### sucesos mutuamente excluyentes
 
@@ -1822,6 +2073,13 @@ Conjunto de atribuciones de supervigilancia de la Corte Suprema sobre el funcion
 - **En simple:** Facultad de la Corte Suprema de vigilar, corregir y administrar a los tribunales.
 - **Módulos:** [76](../../curriculum/modulos/modulo-76.md), [79](../../curriculum/modulos/modulo-79.md)
 
+### superior común
+
+Tribunal jerárquicamente superior a ambos tribunales en contienda, llamado a dirimirla.
+
+- **En simple:** El tribunal que está por encima de los dos en conflicto.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
 ### supervigilancia
 
 Función de vigilancia de la autoridad sobre entidades o actividades para asegurar el cumplimiento de sus deberes.
@@ -1851,6 +2109,21 @@ Uso indebido de la identidad de otra persona para engañar u obtener beneficios.
 - **En simple:** Hacerse pasar por otra persona.
 - **Módulos:** [42](../../curriculum/modulos/modulo-42.md)
 
+### suplente
+
+Persona designada para desempeñar un cargo mientras el titular está ausente o inhabilitado, conservando este su propiedad.
+
+- **En simple:** Quien reemplaza por un tiempo al titular ausente.
+- **No confundir con:** interino, que sirve un cargo vacante.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
+
+### supletoriedad
+
+Aplicación de las reglas de un cuerpo normativo en lo no previsto por otro especial.
+
+- **En simple:** Usar otra norma para llenar lo que falta.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md), [27](../../curriculum/modulos/modulo-27.md)
+
 ### supremacía constitucional
 
 Principio que sitúa a la Constitución en la cúspide del ordenamiento jurídico, de modo que toda norma y todo acto de autoridad deben conformarse a ella. Fundamenta los mecanismos de control de constitucionalidad.
@@ -1865,6 +2138,13 @@ Derecho del titular a que sus datos personales sean eliminados en los supuestos 
 - **En simple:** Eliminar datos personales cuando la ley lo permite.
 - **No confundir con:** Anonimización, que conserva la información sin identificar a la persona.
 - **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
+
+### supresión mental hipotética
+
+Método para verificar la relación causal que consiste en eliminar mentalmente la conducta y observar si el resultado subsiste.
+
+- **En simple:** Quitar con la imaginación la conducta y ver si el daño igual ocurre.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
 
 ### supuesto de hecho
 
@@ -1881,12 +2161,27 @@ Premisa no expresada de la que depende la fuerza de un apoyo o conclusión.
 - **No confundir con:** Con el supuesto de hecho de una norma.
 - **Módulos:** [04](../../curriculum/modulos/modulo-04.md), [07](../../curriculum/modulos/modulo-07.md), [12](../../curriculum/modulos/modulo-12.md), [14](../../curriculum/modulos/modulo-14.md), [15](../../curriculum/modulos/modulo-15.md)
 
+### susceptibilidad de adopción
+
+Resolución que, verificadas las causales legales, declara que un niño o niña puede ser dado en adopción.
+
+- **En simple:** Declaración judicial de que un niño puede ser adoptado.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+
 ### suspensión
 
 Paralización transitoria de efectos o de ejercicio en los casos que el ordenamiento prevé, sin extinguir aquello que se suspende.
 
 - **En simple:** Interrupción temporal de un derecho, plazo, acto o procedimiento.
 - **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [11](../../curriculum/modulos/modulo-11.md), [12](../../curriculum/modulos/modulo-12.md), [13](../../curriculum/modulos/modulo-13.md), [14](../../curriculum/modulos/modulo-14.md), [15](../../curriculum/modulos/modulo-15.md), [16](../../curriculum/modulos/modulo-16.md)
+
+### suspensión condicional de la dictación de sentencia
+
+Salida en procedimientos de violencia intrafamiliar ante familia que suspende la sentencia bajo obligaciones de reparación y cautela.
+
+- **En simple:** Se posterga el fallo si el denunciado cumple condiciones.
+- **No confundir con:** No confundir con la suspensión condicional del procedimiento penal.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
 
 ### suspensión condicional del procedimiento
 
@@ -1922,6 +2217,28 @@ Apoyo verificable que justifica una afirmación y permite a un tercero comprobar
 
 - **En simple:** La norma, texto o dato que respalda una afirmación.
 - **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### sustitución de sanción
+
+Reemplazo, durante el cumplimiento, de la sanción impuesta por otra más favorable a la reinserción.
+
+- **En simple:** Cambiar una sanción por otra menos gravosa.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md), [27](../../curriculum/modulos/modulo-27.md)
+
+### sustitución vulgar
+
+Designación de un asignatario para que ocupe el lugar de otro que no llega a aceptar.
+
+- **En simple:** Nombrar un reemplazante por si el primero falta.
+- **No confundir con:** No confundir con la sustitución fideicomisaria.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### sustituto del fideicomisario
+
+Persona designada para recibir en lugar del fideicomisario si este falta antes de cumplirse la condición.
+
+- **En simple:** Quien reemplaza al beneficiario que falta.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
 
 ### sustracción de menores
 

@@ -16,11 +16,11 @@
 
 [← G](letra-g.md) · [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md) · [I →](letra-i.md)
 
-[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
+[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [K](letra-k.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**52 términos**, con la versión simple y la técnica.
+**74 términos**, con la versión simple y la técnica.
 
 ### habeas data
 
@@ -43,6 +43,28 @@ Activo de la sociedad conyugal, formado por los bienes que ingresan a ella, como
 - **En simple:** Conjunto de bienes que forman parte de la sociedad conyugal.
 - **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
+### habilidad putativa del testigo
+
+Aptitud aparente de un testigo inhábil que, por error común, no anula el testamento en las condiciones legales.
+
+- **En simple:** Testigo que parecía hábil pero no lo era.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### habitación o morada
+
+Lugar en que una persona se encuentra o vive de modo accidental, sin el ánimo de permanecer que caracteriza al domicilio o residencia.
+
+- **En simple:** Lugar donde alguien está de paso o accidentalmente.
+- **No confundir con:** No confundir con domicilio ni residencia.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
+
+### habitualidad en el maltrato
+
+Elemento típico que atiende al número de actos de violencia y a su proximidad temporal, no solo a hechos aislados.
+
+- **En simple:** Repetición de hechos de violencia que la vuelve delito.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+
 ### hallazgo
 
 Resultado documentado de una revisión o auditoría que señala un problema, su ubicación, sus razones y su gravedad.
@@ -50,12 +72,26 @@ Resultado documentado de una revisión o auditoría que señala un problema, su 
 - **En simple:** Un defecto identificado, ubicado y explicado.
 - **Módulos:** [04](../../curriculum/modulos/modulo-04.md), [05](../../curriculum/modulos/modulo-05.md), [07](../../curriculum/modulos/modulo-07.md), [13](../../curriculum/modulos/modulo-13.md)
 
+### hallazgo conjunto de hechos
+
+Proceso en que las partes acuerdan método y expertos para establecer en común hechos o datos controvertidos antes de negociar.
+
+- **En simple:** Las partes investigan juntas lo que se discute.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### hash
 
 Resultado de una función criptográfica usada para comprobar la integridad de la evidencia digital.
 
 - **En simple:** Huella matemática que permite verificar que un archivo no cambió.
 - **Módulos:** [42](../../curriculum/modulos/modulo-42.md)
+
+### hecho a probar
+
+Hecho sustancial, pertinente y controvertido que el tribunal fija como materia de la prueba.
+
+- **En simple:** Afirmación discutida e importante que hay que demostrar.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md), [24](../../curriculum/modulos/modulo-24.md)
 
 ### hecho acreditado
 
@@ -65,12 +101,35 @@ Enunciado sobre lo ocurrido que el decisor tiene por establecido según la prueb
 - **No confundir con:** Con la mera alegación.
 - **Módulos:** [03](../../curriculum/modulos/modulo-03.md), [04](../../curriculum/modulos/modulo-04.md)
 
+### hecho alegado
+
+Afirmación de hecho sostenida por una parte que todavía no está acreditada.
+
+- **En simple:** Dato que alguien afirma y aún no prueba.
+- **No confundir con:** No confundir con hecho probado.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
 ### hecho controvertido
 
 Hecho sustancial y pertinente afirmado por una parte y negado por la otra, que constituye el objeto concreto de la prueba. Se determina en la etapa de discusión o en la audiencia correspondiente.
 
 - **En simple:** Hecho que las partes no están de acuerdo en si ocurrió o cómo ocurrió, y que por eso debe probarse.
 - **Módulos:** [75](../../curriculum/modulos/modulo-75.md)
+
+### hecho de un tercero
+
+Conducta de un tercero ajeno que puede interrumpir el nexo causal y liberar al demandado si reúne las condiciones.
+
+- **En simple:** Lo que hizo otra persona y explica el daño.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
+
+### hecho en sentido amplio
+
+Todo acontecimiento de la naturaleza o conducta humana, produzca o no consecuencias jurídicas.
+
+- **En simple:** Cualquier suceso que ocurre en el mundo.
+- **No confundir con:** No confundir con el hecho jurídico, que sí las produce.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md), [21](../../curriculum/modulos/modulo-21.md)
 
 ### hecho gravado
 
@@ -93,6 +152,13 @@ Acontecimiento, natural o humano, al que el ordenamiento atribuye consecuencias 
 - **En simple:** Suceso que la ley toma en cuenta para crear, cambiar o extinguir derechos.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
+### hecho jurídico natural
+
+Hecho no provocado por la voluntad humana al que el ordenamiento atribuye consecuencias jurídicas.
+
+- **En simple:** Suceso de la naturaleza que produce efectos legales, como la muerte.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
 ### hecho notorio
 
 Acontecimiento o circunstancia de conocimiento general en un lugar y época, cuya exoneración probatoria se aprecia según el procedimiento.
@@ -107,12 +173,26 @@ Hecho que guarda relación lógica con la pretensión o la defensa y puede influ
 - **En simple:** Hecho que tiene relación directa con lo que se discute en el juicio.
 - **Módulos:** [75](../../curriculum/modulos/modulo-75.md)
 
+### hecho probado
+
+Hecho que el tribunal o el análisis establece como cierto según la prueba rendida y sobre el cual se aplica el Derecho.
+
+- **En simple:** Hecho que se da por acreditado.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [25](../../curriculum/modulos/modulo-25.md)
+
 ### hecho relevante
 
 Circunstancia fáctica que incide en la aplicación de una norma, a diferencia del hecho distractor, que parece importar pero no altera la respuesta.
 
 - **En simple:** El hecho que, si cambiara, podría cambiar la solución del caso.
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md), [09](../../curriculum/modulos/modulo-09.md)
+
+### hecho simple o material
+
+Acontecimiento natural o humano al que ninguna norma atribuye efectos jurídicos de ninguna clase.
+
+- **En simple:** Suceso al que el Derecho no le da consecuencias.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
 
 ### hechos relevantes
 
@@ -134,6 +214,42 @@ Sucesor a título universal que continúa la personalidad del causante, recibien
 
 - **En simple:** Persona que recibe todo o parte de los bienes de un fallecido.
 - **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### heredero beneficiario
+
+Heredero que responde de las deudas hereditarias solo hasta el valor de los bienes recibidos.
+
+- **En simple:** El que aceptó con beneficio de inventario.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### heredero de cuota
+
+Heredero instituido en una parte alícuota y determinada del patrimonio del causante.
+
+- **En simple:** El llamado a una fracción de la herencia.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### heredero del remanente
+
+Heredero llamado a lo que resta después de las demás asignaciones.
+
+- **En simple:** El que recibe lo que sobra.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### heredero putativo
+
+Persona que ocupa una herencia con apariencia de heredero sin tener el derecho.
+
+- **En simple:** Quien parece heredero sin serlo.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### herederos presuntivos
+
+Herederos testamentarios o legítimos que lo eran del desaparecido a la fecha de la muerte presunta.
+
+- **En simple:** Quienes habrían heredado al desaparecido en la fecha que se presume que murió.
+- **No confundir con:** No confundir con quienes serían sus herederos hoy.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
 ### herencia
 
@@ -171,6 +287,20 @@ Lesión en que predomina la profundidad sobre el orificio externo, causada por u
 - **En simple:** Herida hecha por un objeto en punta.
 - **Módulos:** [38](../../curriculum/modulos/modulo-38.md)
 
+### hermanos de doble conjunción
+
+Parientes que proceden de ambos progenitores comunes, también llamados carnales.
+
+- **En simple:** Los que comparten padre y madre.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### hermanos de simple conjunción
+
+Parientes que tienen un único progenitor común, llamados medios hermanos.
+
+- **En simple:** Los que comparten solo el padre o solo la madre.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
 ### heterocomposición
 
 Forma de solucionar un conflicto por decisión de un tercero a quien las partes se someten, como el juez o el árbitro.
@@ -199,6 +329,27 @@ Distinción por el estado civil de los padres al nacer el hijo; la legislación 
 - **En simple:** Distinción histórica entre hijos de parejas casadas y no casadas.
 - **No confundir con:** Hoy no hay diferencias de derechos entre ambos.
 - **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
+### hijo póstumo
+
+Hijo que nace una vez fallecido su progenitor, con reglas propias sobre reconocimiento y acciones.
+
+- **En simple:** El que nace después de morir su padre o madre.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
+### hijuela
+
+Porción de bienes formada en la partición para pagar deudas o para enterar la cuota de un partícipe.
+
+- **En simple:** Lote de bienes separado para un fin o un heredero.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### hijuela de deudas
+
+Lote que se forma en la partición con bienes suficientes para cubrir las deudas conocidas.
+
+- **En simple:** Bienes apartados para pagar las deudas.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
 
 ### hipoteca
 
@@ -326,6 +477,13 @@ Delito contra la vida que consiste en matar a otro sin que concurran las circuns
 
 - **En simple:** Es matar a otra persona sin que concurran las circunstancias que lo hacen más grave.
 - **Módulos:** [32](../../curriculum/modulos/modulo-32.md)
+
+### homologación
+
+Aprobación por un juez u otra autoridad de un acto o acuerdo, tras controlar su legalidad, que le atribuye determinados efectos, como el mérito ejecutivo.
+
+- **En simple:** Una autoridad revisa un acuerdo y lo aprueba para darle más fuerza.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### honorarios
 

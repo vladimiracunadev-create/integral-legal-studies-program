@@ -192,32 +192,84 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 📖 Términos de este módulo
 
-36 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+92 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
 
 - **[abuso del derecho](../../docs/glosarios/letra-a.md):** Usar un derecho propio con el único fin de perjudicar a otro.
 - **[acción indemnizatoria](../../docs/glosarios/letra-a.md):** Es la demanda para exigir que se pague por el daño sufrido.
+- **[acción popular](../../docs/glosarios/letra-a.md):** Acción que puede presentar cualquier persona.
+- **[alucinación de la inteligencia artificial](../../docs/glosarios/letra-a.md):** Cuando un sistema de inteligencia artificial inventa algo y lo presenta como cierto.
+- **[animal fiero](../../docs/glosarios/letra-a.md):** Animal peligroso que no sirve para la guarda ni el trabajo del predio.
+- **[aprovechamiento del dolo ajeno](../../docs/glosarios/letra-a.md):** Beneficiarse del engaño que otro hizo.
+- **[argumento subsidiario](../../docs/glosarios/letra-a.md):** Argumento que se usa si no prospera el principal.
 - **[avaluación del daño](../../docs/glosarios/letra-a.md):** Es calcular cuánto vale el daño para fijar la indemnización.
+- **[capacidad delictual](../../docs/glosarios/letra-c.md):** Aptitud para responder por un daño que uno mismo causa.
 - **[caso fortuito o fuerza mayor](../../docs/glosarios/letra-c.md):** Es un hecho imprevisible e imposible de resistir, como un terremoto.
 - **[causalidad](../../docs/glosarios/letra-c.md):** Es el vínculo entre el hecho y el daño: que el daño se deba realmente al hecho.
+- **[causalidad adecuada](../../docs/glosarios/letra-c.md):** Es causa lo que normalmente produce ese tipo de resultado.
+- **[causalidad alternativa](../../docs/glosarios/letra-c.md):** Uno de varios causó el daño, pero no se sabe cuál.
+- **[causas acumulativas](../../docs/glosarios/letra-c.md):** Dos hechos que cada uno por sí solo habría causado el daño.
+- **[certeza del daño](../../docs/glosarios/letra-c.md):** Que el daño ya ocurrió u ocurrirá con seguridad razonable.
+- **[cita sin lectura](../../docs/glosarios/letra-c.md):** Citar algo que no se revisó.
+- **[cláusula de exoneración de responsabilidad](../../docs/glosarios/letra-c.md):** Pacto para no responder.
+- **[concausa](../../docs/glosarios/letra-c.md):** Otra causa que coopera en el daño.
 - **[cuasidelito civil](../../docs/glosarios/letra-c.md):** Es un hecho ilícito por descuido que daña a otro y obliga a reparar.
 - **[culpa](../../docs/glosarios/letra-c.md):** Es el descuido o falta de cuidado que causa un daño.
 - **[culpa de la víctima](../../docs/glosarios/letra-c.md):** Es cuando la propia víctima contribuyó al daño y por eso se rebaja lo que recibe.
 - **[culpa grave, leve y levísima](../../docs/glosarios/letra-c.md):** Son los grados de descuido que la ley distingue, de mayor a menor.
+- **[culpa grave o lata](../../docs/glosarios/letra-c.md):** Descuido enorme, que ni la persona menos cuidadosa tendría.
+- **[culpa in eligendo](../../docs/glosarios/letra-c.md):** Culpa por elegir mal a quien se encarga algo.
+- **[culpa in vigilando](../../docs/glosarios/letra-c.md):** Culpa por no vigilar a quien se debía vigilar.
 - **[culpa infraccional](../../docs/glosarios/letra-c.md):** Es el descuido que consiste en violar una norma de seguridad.
 - **[daño](../../docs/glosarios/letra-d.md):** Es el perjuicio o menoscabo que sufre una persona en su patrimonio o persona.
+- **[daño contingente](../../docs/glosarios/letra-d.md):** Daño que todavía no ocurre pero amenaza ocurrir.
 - **[daño directo](../../docs/glosarios/letra-d.md):** Es el daño que es consecuencia inmediata y necesaria del hecho.
 - **[daño emergente](../../docs/glosarios/letra-d.md):** Es lo que se pierde o gasta realmente por culpa de otro, como reparar un auto.
+- **[daño eventual](../../docs/glosarios/letra-d.md):** Daño que es solo una posibilidad insegura.
+- **[daño material y moral](../../docs/glosarios/letra-d.md):** Daños en los bienes y sufrimientos personales que se pueden reparar.
 - **[daño moral](../../docs/glosarios/letra-d.md):** Sufrimiento o afectación emocional causada por un hecho ilícito.
+- **[daño patrimonial](../../docs/glosarios/letra-d.md):** Pérdida que se puede medir en dinero.
 - **[daño por repercusión](../../docs/glosarios/letra-d.md):** Es el daño que sufre una persona por el daño causado a otra.
 - **[daño previsto e imprevisto](../../docs/glosarios/letra-d.md):** Es la diferencia entre el daño que se podía anticipar y el que no.
 - **[delito civil](../../docs/glosarios/letra-d.md):** Es un hecho ilícito hecho con la intención de dañar, que obliga a reparar.
+- **[denuncia de obra ruinosa](../../docs/glosarios/letra-d.md):** Acción para que se repare o derribe un edificio peligroso.
+- **[dependiente](../../docs/glosarios/letra-d.md):** Quien trabaja o actúa bajo las órdenes de otro.
+- **[derecho transitorio](../../docs/glosarios/letra-d.md):** Reglas para lo que venía de antes del cambio de una norma.
+- **[diligencia exigible](../../docs/glosarios/letra-d.md):** El cuidado que se debe poner al cumplir.
+- **[discernimiento](../../docs/glosarios/letra-d.md):** Comprender lo que se hace.
 - **[dolo (civil)](../../docs/glosarios/letra-d.md):** Engaño o maniobra para que alguien celebre un acuerdo.
+- **[empresario de una obra](../../docs/glosarios/letra-e.md):** Quien se encarga de toda una obra por un precio fijo.
+- **[exigibilidad](../../docs/glosarios/letra-e.md):** El momento desde el cual ya se puede cobrar.
 - **[eximente de responsabilidad](../../docs/glosarios/letra-e.md):** Es una circunstancia que libera a alguien de pagar por el daño.
+- **[exposición imprudente al daño](../../docs/glosarios/letra-e.md):** La víctima se puso en riesgo y eso reduce la indemnización.
+- **[falso binario](../../docs/glosarios/letra-f.md):** Presentar solo dos opciones cuando hay más.
+- **[ficha de vigencia](../../docs/glosarios/letra-f.md):** Registro de qué norma y qué versión se revisó y cuándo.
+- **[hecho de un tercero](../../docs/glosarios/letra-h.md):** Lo que hizo otra persona y explica el daño.
+- **[hecho en sentido amplio](../../docs/glosarios/letra-h.md):** Cualquier suceso que ocurre en el mundo.
+- **[imprevisibilidad](../../docs/glosarios/letra-i.md):** Que no se podía esperar razonablemente.
+- **[imputación](../../docs/glosarios/letra-i.md):** Atribuir un daño a alguien con razones jurídicas.
+- **[incumplimiento](../../docs/glosarios/letra-i.md):** No cumplir, cumplir mal, a medias o tarde.
 - **[indemnización de perjuicios](../../docs/glosarios/letra-i.md):** Dinero que paga quien causa un daño para compensarlo.
+- **[indemnización moratoria](../../docs/glosarios/letra-i.md):** Pago por el daño que causa el atraso.
+- **[interés colectivo de los consumidores](../../docs/glosarios/letra-i.md):** Interés común de un grupo de consumidores identificable.
+- **[interés difuso](../../docs/glosarios/letra-i.md):** Interés de un grupo de personas que no se puede determinar.
+- **[interrupción de la prescripción](../../docs/glosarios/letra-i.md):** Hecho que borra el tiempo que ya había corrido.
+- **[irresistibilidad](../../docs/glosarios/letra-i.md):** Que no se puede evitar aunque se ponga cuidado.
+- **[legitimación activa](../../docs/glosarios/letra-l.md):** Quién puede demandar.
+- **[legitimación pasiva](../../docs/glosarios/letra-l.md):** A quién se puede demandar.
+- **[liquidación](../../docs/glosarios/letra-l.md):** Cerrar cuentas y repartir lo que queda.
 - **[lucro cesante](../../docs/glosarios/letra-l.md):** La ganancia que alguien dejó de recibir por culpa de un daño.
 - **[mora del deudor](../../docs/glosarios/letra-m.md):** Es el retraso culpable en cumplir una deuda, después de haber sido requerido.
+- **[perjuicio](../../docs/glosarios/letra-p.md):** Daño que sufre alguien y que puede pedir que se le repare.
+- **[ponderación de argumentos](../../docs/glosarios/letra-p.md):** Comparar cuánto pesa cada razón.
 - **[prescripción extintiva](../../docs/glosarios/letra-p.md):** La pérdida del derecho a reclamar por haber pasado el tiempo sin hacerlo.
+- **[presunción de culpa contractual](../../docs/glosarios/letra-p.md):** Se presume que el incumplimiento fue culpa del deudor salvo que pruebe otra cosa.
+- **[previsibilidad del daño](../../docs/glosarios/letra-p.md):** Que el daño se podía anticipar.
+- **[producto peligroso](../../docs/glosarios/letra-p.md):** Producto cuyo uso puede ser riesgoso.
+- **[progenitor](../../docs/glosarios/letra-p.md):** El padre o la madre de una persona.
+- **[proindiviso](../../docs/glosarios/letra-p.md):** Propiedad de varios sin que cada uno tenga una parte física.
+- **[pupilo](../../docs/glosarios/letra-p.md):** Persona sujeta a tutela o curaduría.
 - **[reparación en naturaleza](../../docs/glosarios/letra-r.md):** Es reparar el daño devolviendo las cosas a su estado anterior, no con dinero.
+- **[repetición de lo pagado](../../docs/glosarios/letra-r.md):** Pedir que se devuelva lo que se pagó.
 - **[responsabilidad civil](../../docs/glosarios/letra-r.md):** La obligación de reparar el daño que se causa a otra persona.
 - **[responsabilidad contractual](../../docs/glosarios/letra-r.md):** Es la obligación de reparar el daño por incumplir un contrato.
 - **[responsabilidad del empleador](../../docs/glosarios/letra-r.md):** Es la responsabilidad de quien contrata por los daños que causa su trabajador.
@@ -228,8 +280,12 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[responsabilidad por ruina de edificio](../../docs/glosarios/letra-r.md):** Es la responsabilidad del dueño por daños de un edificio que se cae por falta de cuidado.
 - **[responsabilidad precontractual](../../docs/glosarios/letra-r.md):** Es la responsabilidad por romper negociaciones de mala fe antes de firmar un contrato.
 - **[seguro de responsabilidad civil](../../docs/glosarios/letra-s.md):** Seguro que paga lo que el asegurado deba a otro por un daño que le causó.
+- **[sobregeneralización](../../docs/glosarios/letra-s.md):** Extender a todo una regla que era solo para un caso.
 - **[solidaridad en la responsabilidad](../../docs/glosarios/letra-s.md):** Es cuando varios que causaron un daño responden todos por el total.
+- **[supresión mental hipotética](../../docs/glosarios/letra-s.md):** Quitar con la imaginación la conducta y ver si el daño igual ocurre.
 - **[tenencia responsable](../../docs/glosarios/letra-t.md):** Obligación de cuidar bien a un animal de compañía y evitar que dañe a otros.
+- **[tercero civilmente responsable](../../docs/glosarios/letra-t.md):** Quien paga aunque no hizo el daño.
+- **[texto derogado](../../docs/glosarios/letra-t.md):** Redacción de una norma que ya no rige.
 
 ## 🧪 Práctica y cierre
 

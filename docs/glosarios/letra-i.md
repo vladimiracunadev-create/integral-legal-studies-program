@@ -16,11 +16,11 @@
 
 [← H](letra-h.md) · [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md) · [J →](letra-j.md)
 
-[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
+[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [K](letra-k.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**247 términos**, con la versión simple y la técnica.
+**297 términos**, con la versión simple y la técnica.
 
 ### ideas matrices
 
@@ -45,12 +45,34 @@ Conjunto de atributos y mecanismos de autenticación que permiten identificar a 
 - **No confundir con:** Firma electrónica, que vincula a la persona con un documento.
 - **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
 
+### identidad legal de personas
+
+Requisito de la cosa juzgada que atiende a la calidad jurídica en que se actúa y no a la persona física.
+
+- **En simple:** Que las partes sean jurídicamente las mismas.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
 ### ideología jurídica
 
 En la crítica jurídica, conjunto de representaciones que justifica relaciones de poder mostrándolas como neutrales o necesarias.
 
 - **En simple:** Ideas que presentan una situación particular como natural o general.
 - **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+
+### idoneidad para adoptar
+
+Aptitud física, mental, psicológica y moral de los postulantes, acreditada mediante informes.
+
+- **En simple:** Evaluación de que quienes quieren adoptar están en condiciones.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+
+### ignorancia
+
+Ausencia de conocimiento sobre una cosa, hecho o norma, que el Derecho suele asimilar al error.
+
+- **En simple:** No saber algo.
+- **No confundir con:** El error es un conocimiento falso; la ignorancia, la falta de él.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
 
 ### ignorantia juris non excusat
 
@@ -122,6 +144,21 @@ Alteración del medio ambiente, provocada directa o indirectamente por un proyec
 - **En simple:** Cambio en el ambiente provocado por una obra o actividad humana.
 - **Módulos:** [57](../../curriculum/modulos/modulo-57.md)
 
+### imparcialidad
+
+Actitud exigida al tercero de actuar sin preferencias ni prejuicios respecto de las partes, dando a cada una un trato equilibrado.
+
+- **En simple:** Quien media o decide no favorece a ninguna parte.
+- **No confundir con:** independencia, que se refiere a la ausencia de vínculos o presiones que afecten al tercero.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
+### impedimento de parentesco o de delito
+
+Impedimento relativo que veda el matrimonio entre determinados parientes o entre quien fue condenado por ciertos delitos y el cónyuge de la víctima.
+
+- **En simple:** Prohibición de casarse con una persona por ser pariente o por cierto delito.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
 ### impedimento matrimonial
 
 Circunstancia legal que obsta a la celebración válida del matrimonio, como el vínculo matrimonial no disuelto, ciertos parentescos o la falta de edad o de aptitud; puede ser dirimente o impediente.
@@ -157,12 +194,27 @@ Modo de extinguir la obligación por pérdida de la cosa debida o hecho que impi
 - **En simple:** Es cuando algo ocurre que hace imposible cumplir lo debido, sin culpa del deudor.
 - **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
 
+### imposibilidad sobrevenida
+
+Circunstancia posterior al nacimiento de la obligación que impide ejecutar la prestación y que, sin culpa del deudor, puede extinguirla.
+
+- **En simple:** Cuando cumplir se vuelve imposible después de nacida la obligación.
+- **No confundir con:** No confundir con la imposibilidad original, que impide que la obligación nazca.
+- **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
+
 ### imprescriptibilidad
 
 Regla del derecho internacional por la cual ciertos crímenes, como el genocidio y los de lesa humanidad, no se extinguen por el transcurso del tiempo. Su aplicación interna debe revisarse en la normativa y jurisprudencia vigentes.
 
 - **En simple:** Los crímenes más graves se pueden perseguir sin importar el tiempo que haya pasado.
 - **Módulos:** [70](../../curriculum/modulos/modulo-70.md)
+
+### imprevisibilidad
+
+Elemento del caso fortuito según el cual el hecho no era previsible con un cálculo ordinario al tiempo de obligarse.
+
+- **En simple:** Que no se podía esperar razonablemente.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
 
 ### impúber
 
@@ -236,6 +288,13 @@ Impuesto personal y progresivo que grava la renta global de las personas natural
 - **En simple:** Impuesto anual que pagan las personas por el total de sus ingresos del año.
 - **Módulos:** [51](../../curriculum/modulos/modulo-51.md)
 
+### impugnación
+
+Acción o reclamo destinado a privar de efecto una declaración, filiación, inscripción o acto por no corresponder a la realidad o al Derecho.
+
+- **En simple:** Atacar en juicio la verdad de algo declarado, por ejemplo una paternidad.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
+
 ### impugnación de credibilidad
 
 Técnica del contraexamen para desacreditar al testigo, mediante contradicciones con declaraciones previas, intereses o limitaciones de percepción. Puede acompañarse de la lectura de declaraciones anteriores conforme a las reglas procesales.
@@ -257,6 +316,13 @@ Capacidad de comprender el carácter ilícito del hecho y de determinarse confor
 - **En simple:** Es la capacidad de una persona para entender que lo que hace es ilícito y para controlar su conducta de acuerdo con ello.
 - **No confundir con:** No es sinónimo de culpabilidad: la imputabilidad es solo uno de sus presupuestos.
 - **Módulos:** [30](../../curriculum/modulos/modulo-30.md), [39](../../curriculum/modulos/modulo-39.md)
+
+### imputación
+
+Juicio por el que se atribuye un hecho o sus consecuencias a una persona, a título de dolo, culpa u otro factor.
+
+- **En simple:** Atribuir un daño a alguien con razones jurídicas.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md), [25](../../curriculum/modulos/modulo-25.md)
 
 ### imputación (en la teoría del Derecho)
 
@@ -317,12 +383,28 @@ Impedimento que afecta a quienes no pueden recibir una herencia, como las person
 - **En simple:** Imposibilidad legal de heredar.
 - **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
 
+### incapacidad particular
+
+Prohibición que la ley impone a determinadas personas para ejecutar ciertos actos, por razones de interés o moralidad.
+
+- **En simple:** Prohibición de ciertos actos a ciertas personas.
+- **No confundir con:** No confundir con la incapacidad general absoluta o relativa.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
+
 ### incapacidad relativa
 
 Condición de quienes pueden actuar por medio de su representante o con la autorización de este. Los actos realizados sin esos requisitos adolecen de nulidad relativa.
 
 - **En simple:** Situación de quien puede actuar solo con ayuda o autorización de su representante.
 - **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [18](../../curriculum/modulos/modulo-18.md)
+
+### incapaz
+
+Persona a quien la ley priva, total o parcialmente, de capacidad de ejercicio, por lo que actúa representada o autorizada.
+
+- **En simple:** Persona a la que la ley no deja actuar por sí sola.
+- **No confundir con:** No carece de derechos: le falta poder ejercerlos por sí.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [26](../../curriculum/modulos/modulo-26.md)
 
 ### incautación
 
@@ -378,6 +460,13 @@ Conjunto de acciones de comunicación, campaña y trabajo con autoridades y legi
 Cuestión accesoria al asunto principal que requiere pronunciamiento especial del tribunal.
 
 - **En simple:** Cuestión secundaria que surge dentro del juicio.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
+### incidente de previo y especial pronunciamiento
+
+Incidente sin cuya resolución no puede continuar el curso de la causa principal.
+
+- **En simple:** Cuestión que debe resolverse antes de seguir el juicio.
 - **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### incidente de seguridad
@@ -469,6 +558,13 @@ Sujeto contra quien se dirige una imputación en un procedimiento disciplinario 
 - **No confundir con:** Sancionado o condenado.
 - **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
 
+### incumplimiento
+
+Falta de ejecución total, parcial, imperfecta o tardía de la prestación debida.
+
+- **En simple:** No cumplir, cumplir mal, a medias o tarde.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
+
 ### indefensión
 
 Privación efectiva de la posibilidad de alegar o probar, con perjuicio para los intereses de una parte.
@@ -510,6 +606,14 @@ Compensación patrimonial que debe pagarse al expropiado por el daño patrimonia
 
 - **En simple:** El pago que recibe el dueño cuando el Estado le quita un bien por razones de interés público.
 - **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [13](../../curriculum/modulos/modulo-13.md)
+
+### indemnización moratoria
+
+Indemnización que repara los perjuicios provocados por el retardo en el cumplimiento y que puede pedirse junto con la prestación.
+
+- **En simple:** Pago por el daño que causa el atraso.
+- **No confundir con:** No confundir con la compensatoria, que sustituye la prestación.
+- **Módulos:** [19](../../curriculum/modulos/modulo-19.md), [21](../../curriculum/modulos/modulo-21.md)
 
 ### indemnización por años de servicio
 
@@ -559,6 +663,13 @@ Enmienda formulada durante la tramitación legislativa por quienes están facult
 
 - **En simple:** Propuesta de agregar, cambiar o quitar parte de un proyecto.
 - **Módulos:** [08](../../curriculum/modulos/modulo-08.md), [12](../../curriculum/modulos/modulo-12.md)
+
+### indicaciones
+
+Proposiciones de enmienda, adición o supresión formuladas a un proyecto durante su tramitación.
+
+- **En simple:** Cambios propuestos a un proyecto mientras se discute.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### indicador de argumento
 
@@ -618,6 +729,13 @@ Consignación de los datos que permiten determinar sin equívocos a los intervin
 - **En simple:** Identificar con claridad quién pide y contra quién.
 - **Módulos:** [73](../../curriculum/modulos/modulo-73.md)
 
+### indivisibilidad de la garantía
+
+Carácter por el que la cosa gravada, y cada una de sus partes, responde de la totalidad de la obligación asegurada.
+
+- **En simple:** La prenda o hipoteca asegura completa cada parte de la deuda.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md), [22](../../curriculum/modulos/modulo-22.md)
+
 ### indivisibilidad e interdependencia de los derechos
 
 Principio que sostiene que los derechos civiles, políticos, económicos, sociales y culturales se encuentran vinculados entre sí, no admiten jerarquías rígidas y el goce de unos condiciona el de los otros.
@@ -646,6 +764,21 @@ Gracia que remite o reduce una pena, concedida en los casos que la ley permite.
 
 - **En simple:** Perdón de la pena a una persona concreta.
 - **Módulos:** [43](../../curriculum/modulos/modulo-43.md)
+
+### ineficacia
+
+Categoría amplia que comprende toda privación de efectos de un acto, como nulidad, inoponibilidad, resolución o caducidad.
+
+- **En simple:** Que un acto no produzca efectos, del todo o frente a algunos.
+- **No confundir con:** No toda ineficacia es nulidad.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
+### ineptitud del libelo
+
+Falta de alguno de los requisitos legales en el modo de proponer la demanda, que se reclama como excepción dilatoria.
+
+- **En simple:** Defecto de forma de la demanda.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md), [27](../../curriculum/modulos/modulo-27.md)
 
 ### inexcusabilidad
 
@@ -683,6 +816,20 @@ Operación por la que se obtiene una conclusión a partir de premisas que la jus
 - **En simple:** Pasar de unas afirmaciones a otra que se apoya en ellas.
 - **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
+### influencia sustancial en lo dispositivo
+
+Requisito de la casación en el fondo según el cual, sin la infracción, la decisión habría sido distinta.
+
+- **En simple:** El error cambió el resultado del fallo.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
+### información de testigos en el matrimonio
+
+Diligencia previa en que testigos declaran que los futuros contrayentes no tienen impedimentos ni prohibiciones.
+
+- **En simple:** Testigos que declaran que no hay impedimentos para casarse.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
 ### información posterior engañosa
 
 Contaminación de la memoria de un testigo por preguntas, conversaciones o noticias ulteriores.
@@ -696,6 +843,13 @@ Información reservada, no divulgada, capaz de influir en el precio de valores, 
 
 - **En simple:** Datos importantes y no públicos que dan ventaja al comprar o vender valores.
 - **Módulos:** [54](../../curriculum/modulos/modulo-54.md)
+
+### información sumaria de testigos
+
+Diligencia en que se reciben declaraciones de testigos sin contradictorio, para acreditar un hecho en una gestión no contenciosa o previa.
+
+- **En simple:** Prueba breve, sin juicio contra nadie, para acreditar un hecho.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [27](../../curriculum/modulos/modulo-27.md)
 
 ### informante
 
@@ -818,6 +972,13 @@ Manipulación psicológica orientada a obtener información o acciones que vulne
 - **En simple:** Engañar a una persona para que entregue datos o permita un acceso.
 - **Módulos:** [42](../../curriculum/modulos/modulo-42.md)
 
+### ingratitud del donatario
+
+Conducta del donatario que lo haría indigno de suceder al donante y que autoriza a revocar la donación.
+
+- **En simple:** Hecho ofensivo contra quien donó que permite revocar.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### ingreso al sistema de evaluación
 
 Presentación de la declaración o del estudio de impacto ambiental ante la autoridad ambiental, que da inicio a la tramitación y a la revisión de admisibilidad formal, previa a la evaluación de fondo.
@@ -846,6 +1007,13 @@ Percepción que, por disposición expresa de la ley, no se considera renta y por
 - **En simple:** Dinero que recibes pero que la ley dice que no cuenta como ganancia para efectos de impuesto.
 - **Módulos:** [51](../../curriculum/modulos/modulo-51.md)
 
+### inhabilidad del juez
+
+Circunstancia legal que priva a un juez de la imparcialidad exigida y permite hacerlo valer por implicancia o recusación.
+
+- **En simple:** Impedimento para que un juez conozca un asunto.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
 ### inhabilidad e incompatibilidad
 
 Las inhabilidades impiden acceder a un cargo y las incompatibilidades impiden ejercerlo junto a otra actividad. Ambas se fundan en el resguardo de la imparcialidad.
@@ -866,6 +1034,13 @@ Pena que priva o suspende al condenado de cargos públicos, derechos políticos 
 
 - **En simple:** Es la pérdida del derecho a ejercer un cargo, un oficio o ciertos derechos por un tiempo.
 - **Módulos:** [31](../../curriculum/modulos/modulo-31.md)
+
+### inhibitoria
+
+Vía para alegar incompetencia ante el tribunal que se estima competente, para que requiera al otro que se abstenga.
+
+- **En simple:** Pedir al juez que se cree competente que reclame el asunto.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### iniciativa de ley
 
@@ -923,6 +1098,20 @@ Delito contra el honor consistente en una expresión o acción ejecutada en desh
 - **En simple:** Es decir o hacer algo que daña el honor o la reputación de otra persona.
 - **Módulos:** [32](../../curriculum/modulos/modulo-32.md)
 
+### injuria atroz
+
+Agravio de extrema gravedad del alimentario contra el alimentante, que extingue o reduce el derecho de alimentos.
+
+- **En simple:** Ofensa especialmente grave que puede hacer perder los alimentos.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### inmediación
+
+Principio según el cual el tribunal presencia directamente las audiencias y la prueba sobre la que resuelve.
+
+- **En simple:** El juez recibe personalmente la prueba.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
 ### inmueble de conservación histórica
 
 Inmueble identificado en un plan regulador por su valor patrimonial local, que por esa calificación tiene restricciones de intervención.
@@ -943,6 +1132,13 @@ Cosa mueble que se destina permanentemente al uso, cultivo o beneficio de un inm
 
 - **En simple:** Es un objeto móvil que se pone al servicio de un terreno de forma permanente y se considera parte de él.
 - **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [22](../../curriculum/modulos/modulo-22.md)
+
+### inmueble por naturaleza
+
+Inmueble que lo es por su propia esencia física, como las tierras y las minas, sin depender de adherencia ni destinación.
+
+- **En simple:** Lo que por sí mismo no puede moverse, como la tierra o una mina.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
 ### inmunidad de ejecución
 
@@ -979,6 +1175,13 @@ Sanción por la que un acto válido entre las partes no produce efectos respecto
 - **En simple:** Cuando un acto válido no puede afectar a personas ajenas a él.
 - **No confundir con:** Se confunde con la nulidad, pero el acto sigue siendo válido entre las partes.
 - **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
+### inscripción
+
+Asiento que se practica en un registro público con las menciones exigidas, para publicidad, prueba, oponibilidad o como forma de tradición.
+
+- **En simple:** Anotar oficialmente un acto en un registro.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
 
 ### inscripción automática
 
@@ -1059,6 +1262,14 @@ Persona designada por el organismo contratante para fiscalizar la ejecución del
 - **No confundir con:** Inspector del Trabajo.
 - **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
 
+### instancia
+
+Grado de conocimiento en que un tribunal puede examinar tanto las cuestiones de hecho como de derecho.
+
+- **En simple:** Cada nivel en que se pueden revisar los hechos y el derecho.
+- **No confundir con:** La casación no constituye instancia.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
 ### institución jurídica
 
 Conjunto de normas que regulan de manera unitaria una relación o figura típica, como el contrato, la propiedad o la familia.
@@ -1105,6 +1316,13 @@ Acto de alcance general con el que un órgano competente orienta y obliga en la 
 - **No confundir con:** La ley o el reglamento, de rango superior.
 - **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
 
+### instrucción inyectada
+
+Orden incluida en contenido que un sistema de inteligencia artificial procesa, destinada a desviar su comportamiento de lo pedido por el usuario.
+
+- **En simple:** Texto escondido en un documento para manejar a una herramienta de IA.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### instrucción o prompt
 
 Entrada en lenguaje natural u otro formato con la que se orienta la respuesta de un modelo generativo.
@@ -1125,6 +1343,13 @@ Trato que desconoce el valor propio de la persona al emplearla como mero instrum
 
 - **En simple:** Usar a alguien solo como medio para un fin.
 - **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
+
+### instrumento
+
+Todo escrito en que se consigna un hecho, apto para acreditarlo en juicio.
+
+- **En simple:** Documento que se presenta como prueba.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### instrumento colectivo
 
@@ -1153,6 +1378,21 @@ Documento autorizado con las solemnidades legales por funcionario competente, co
 
 - **En simple:** Documento autorizado por funcionario competente.
 - **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
+
+### instrumento público extranjero
+
+Instrumento autorizado fuera de Chile con carácter público según el país de origen, que requiere legalización o apostilla para valer.
+
+- **En simple:** Documento oficial otorgado en otro país.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
+
+### integración
+
+Operación que completa lagunas de un acto o norma mediante la ley, la costumbre, la buena fe y la naturaleza de la obligación.
+
+- **En simple:** Llenar lo que el contrato o la ley no dijeron.
+- **No confundir con:** No confundir con interpretar, que fija el sentido de lo dicho.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md), [20](../../curriculum/modulos/modulo-20.md)
 
 ### integración del Derecho
 
@@ -1212,6 +1452,13 @@ Sistema computacional entrenado con datos que genera contenido nuevo y plausible
 - **No confundir con:** No es una fuente y sus salidas deben verificarse.
 - **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
 
+### intención de los contratantes
+
+Voluntad común de las partes que, conocida claramente, prevalece sobre lo literal de las palabras al interpretar el contrato.
+
+- **En simple:** Lo que las partes quisieron de verdad al contratar.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
 ### intercambio de información tributaria
 
 Mecanismo previsto en convenios y acuerdos por el cual administraciones tributarias de diferentes Estados se transmiten información relevante para determinar impuestos y combatir la evasión, con resguardos de confidencialidad.
@@ -1261,6 +1508,22 @@ Interés económico legítimo del asegurado en que el siniestro no ocurra. Es re
 - **En simple:** Relación económica con lo asegurado, de modo que si ocurre algo uno pierde algo.
 - **Módulos:** [55](../../curriculum/modulos/modulo-55.md)
 
+### interés colectivo
+
+Interés que corresponde a un conjunto determinado o determinable de personas ligadas entre sí o con un proveedor por un vínculo jurídico común.
+
+- **En simple:** Lo que afecta a un grupo identificable unido por un mismo vínculo.
+- **No confundir con:** interés difuso, propio de un grupo indeterminado.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
+### interés colectivo de los consumidores
+
+Interés de un conjunto determinado o determinable de consumidores ligados con un proveedor, protegible mediante acción conjunta.
+
+- **En simple:** Interés común de un grupo de consumidores identificable.
+- **No confundir con:** No confundir con el interés difuso.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
+
 ### interés compuesto
 
 Forma de cálculo en que los intereses se capitalizan y generan nuevos intereses. Se distingue del interés simple, calculado solo sobre el capital inicial.
@@ -1274,6 +1537,20 @@ Interés pactado por las partes en un contrato de crédito, sujeto a límites le
 
 - **En simple:** Interés acordado libremente entre quien presta y quien recibe el préstamo, dentro de lo que la ley permite.
 - **Módulos:** [54](../../curriculum/modulos/modulo-54.md)
+
+### interés corriente
+
+Promedio de las tasas cobradas en las operaciones de crédito según su tipo, determinado por la autoridad competente.
+
+- **En simple:** El interés promedio que cobran los bancos, fijado por la autoridad.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### interés difuso
+
+Interés que pertenece a un conjunto indeterminado de personas afectadas en sus derechos.
+
+- **En simple:** Interés de un grupo de personas que no se puede determinar.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
 
 ### interés general
 
@@ -1297,6 +1574,21 @@ Límite legal a la tasa de interés en operaciones de crédito de dinero, determ
 - **En simple:** Tope que la ley fija a los intereses que se pueden cobrar.
 - **No confundir con:** Se confunde con la tasa pactada, que debe respetar ese tope.
 - **Módulos:** [54](../../curriculum/modulos/modulo-54.md)
+
+### interés negativo
+
+Medida indemnizatoria que repara los gastos y pérdidas sufridos por confiar en un contrato que no llegó a formarse o no vale.
+
+- **En simple:** Dejar al otro como si nunca hubiera negociado.
+- **No confundir con:** No confundir con el interés positivo.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### interés positivo
+
+Medida indemnizatoria que busca colocar al acreedor en la situación que tendría con el cumplimiento exacto del contrato.
+
+- **En simple:** Dejar al otro como si el contrato se hubiera cumplido.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### interés público (litigación)
 
@@ -1333,12 +1625,27 @@ Elementos centrales de la negociación: necesidades subyacentes y opciones fuera
 - **En simple:** Lo que importa a cada parte y lo que haría si no hay acuerdo.
 - **Módulos:** [95](../../curriculum/modulos/modulo-95.md)
 
+### interfaz persuasiva
+
+Diseño de una interfaz que orienta las decisiones del usuario mediante opciones predeterminadas, orden, urgencia u otros sesgos.
+
+- **En simple:** Pantalla diseñada para empujarte a decidir algo.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### interferencia de memoria
 
 Fenómeno por el que un aprendizaje dificulta la recuperación de otro semejante.
 
 - **En simple:** Confusión entre recuerdos parecidos.
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### interino
+
+Persona designada para servir transitoriamente un cargo vacante, mientras se efectúa el nombramiento en propiedad.
+
+- **En simple:** Quien ocupa temporalmente un cargo sin titular.
+- **No confundir con:** suplente, que reemplaza a un titular que existe.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
 
 ### interioridad
 
@@ -1368,6 +1675,14 @@ Hospitalización de una persona con trastorno mental sin su consentimiento, solo
 - **En simple:** Hospitalización psiquiátrica que se hace sin que la persona la acepte.
 - **Módulos:** [60](../../curriculum/modulos/modulo-60.md)
 
+### internación provisoria
+
+Medida cautelar privativa de libertad aplicable a adolescentes imputados en los casos graves que la ley permite.
+
+- **En simple:** Encierro cautelar de un adolescente mientras dura el proceso.
+- **No confundir con:** No confundir con la prisión preventiva de adultos.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+
 ### interoperabilidad
 
 Aptitud de sistemas y organizaciones para compartir datos y utilizarlos con significado consistente, mediante estándares y acuerdos comunes.
@@ -1395,6 +1710,13 @@ Alteración introducida en un texto antiguo al incorporarlo a una compilación, 
 
 - **En simple:** Un cambio que los compiladores metieron en un texto antiguo.
 - **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### interposición de persona
+
+Maniobra por la que se dispone en favor de un tercero para que lo traspase a un incapaz o prohibido, sancionada con nulidad.
+
+- **En simple:** Usar a otro para que el beneficio llegue a quien no puede recibirlo.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
 
 ### interpretación armonizadora
 
@@ -1477,12 +1799,27 @@ Persona que facilita la comunicación entre el sistema judicial y personas que h
 - **En simple:** Persona que traduce la lengua y la cultura en un proceso.
 - **Módulos:** [85](../../curriculum/modulos/modulo-85.md)
 
+### interrogatorio
+
+Examen mediante preguntas de partes, testigos o peritos para obtener información sobre hechos controvertidos.
+
+- **En simple:** Preguntas a quien declara.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
 ### interrogatorio policial
 
 Actuación en que el imputado es preguntado sobre los hechos, con presencia de su defensor y respeto a su derecho a guardar silencio. Su validez depende del cumplimiento de las garantías.
 
 - **En simple:** Es cuando la policía pregunta a un imputado sobre los hechos, con sus derechos garantizados.
 - **Módulos:** [36](../../curriculum/modulos/modulo-36.md)
+
+### interrupción de la prescripción
+
+Hecho, natural o civil, que hace perder el tiempo de prescripción transcurrido por reconocimiento de la deuda o por reclamo del titular.
+
+- **En simple:** Hecho que borra el tiempo que ya había corrido.
+- **No confundir con:** No confundir con la suspensión, que solo detiene el cómputo.
+- **Módulos:** [19](../../curriculum/modulos/modulo-19.md), [21](../../curriculum/modulos/modulo-21.md), [22](../../curriculum/modulos/modulo-22.md)
 
 ### interrupción del embarazo
 
@@ -1520,6 +1857,13 @@ Lapso estimado entre el fallecimiento y el examen, expresado como rango por la v
 - **En simple:** Tiempo transcurrido desde la muerte.
 - **Módulos:** [38](../../curriculum/modulos/modulo-38.md)
 
+### interventor judicial
+
+Persona designada como medida precautoria para llevar cuenta y vigilar los bienes o actividades del demandado.
+
+- **En simple:** Persona nombrada para vigilar una administración mientras dura el juicio.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
 ### intervinientes
 
 Sujetos procesales con facultades reconocidas por el Código Procesal Penal en el procedimiento: el Ministerio Público, el imputado y su defensor, la víctima y el querellante.
@@ -1541,6 +1885,14 @@ Facultad de la Administración de dejar sin efecto, previa audiencia del interes
 - **En simple:** Cuando la propia Administración deja sin efecto un acto suyo por ser ilegal.
 - **No confundir con:** Se confunde con la revocación, que se basa en razones de conveniencia.
 - **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
+
+### invención o hallazgo
+
+Especie de ocupación por la que quien encuentra una cosa inanimada que no pertenece a nadie adquiere su dominio al apoderarse de ella.
+
+- **En simple:** Hacerse dueño de una cosa sin dueño que se encuentra.
+- **No confundir con:** No confundir con las especies al parecer perdidas, que tienen dueño.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
 
 ### inventario
 
@@ -1684,12 +2036,26 @@ Principio por el cual los derechos que el ordenamiento laboral reconoce al traba
 - **En simple:** El trabajador no puede renunciar por adelantado a los derechos mínimos que la ley le da mientras dura el contrato.
 - **Módulos:** [44](../../curriculum/modulos/modulo-44.md)
 
+### irrenunciable
+
+Carácter del derecho o beneficio establecido en interés que excede al titular y cuya renuncia no produce efectos.
+
+- **En simple:** Derecho que no se puede abandonar aunque se quiera.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
 ### irreprochable conducta anterior
 
 Circunstancia atenuante que beneficia a quien no ha sido condenado antes por delito. Se acredita normalmente con el extracto de filiación y antecedentes del imputado.
 
 - **En simple:** Es no tener condenas previas ni antecedentes penales, lo que puede rebajar la pena.
 - **Módulos:** [31](../../curriculum/modulos/modulo-31.md)
+
+### irresistibilidad
+
+Elemento del caso fortuito según el cual el deudor no puede impedir el hecho ni sus consecuencias.
+
+- **En simple:** Que no se puede evitar aunque se ponga cuidado.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
 
 ### irretroactividad
 

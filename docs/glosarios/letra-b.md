@@ -16,11 +16,26 @@
 
 [← A](letra-a.md) · [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md) · [C →](letra-c.md)
 
-[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
+[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [K](letra-k.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**77 términos**, con la versión simple y la técnica.
+**89 términos**, con la versión simple y la técnica.
+
+### bajas generales de la herencia
+
+Deducciones que se hacen del acervo, como costas, deudas y ciertas asignaciones forzosas, antes de distribuirlo.
+
+- **En simple:** Lo que se descuenta antes de repartir la herencia.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### balance
+
+Estado contable que presenta activos, pasivos y patrimonio de una entidad a una fecha determinada.
+
+- **En simple:** Cuadro de lo que una entidad tiene y debe en una fecha.
+- **No confundir con:** No es el estado de resultados, que mide un período.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
 ### balance general
 
@@ -92,6 +107,13 @@ Sistema que almacena perfiles genéticos con fines de investigación penal, suje
 - **En simple:** Registro de perfiles de ADN para compararlos en investigaciones.
 - **Módulos:** [38](../../curriculum/modulos/modulo-38.md)
 
+### base de presunción judicial
+
+Antecedente probatorio insuficiente por sí mismo, apto para fundar junto a otros una presunción.
+
+- **En simple:** Dato que ayuda a deducir un hecho, pero no basta solo.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
 ### base imponible
 
 Magnitud económica, determinada según la ley, a la que se aplica la tasa o alícuota para establecer el monto del impuesto. Su correcta determinación es elemento esencial de la obligación tributaria.
@@ -119,6 +141,13 @@ Conjunto de condiciones que establece requisitos, etapas, plazos, criterios de e
 
 - **En simple:** Documento que fija las reglas de un concurso concreto.
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md), [15](../../curriculum/modulos/modulo-15.md)
+
+### bases del remate
+
+Reglas que fijan el precio mínimo, las garantías, la forma de pago y demás condiciones de un remate.
+
+- **En simple:** Condiciones de la venta en subasta.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
 ### bases institucionales del proceso constituyente
 
@@ -149,6 +178,13 @@ Persona natural que en último término posee o controla una entidad o se benefi
 - **En simple:** La persona natural que realmente controla o se beneficia de una sociedad.
 - **No confundir con:** El titular formal de las acciones o el representante legal.
 - **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
+### beneficio de competencia
+
+Facultad de ciertos deudores de no ser obligados a pagar más de lo que buenamente puedan, dejándoles lo indispensable para subsistir.
+
+- **En simple:** Derecho de ciertos deudores a no quedar en la miseria al pagar.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### beneficio de excusión
 
@@ -205,6 +241,14 @@ Estructura legislativa de dos cuerpos colegiados, la Cámara de Diputados y el S
 
 - **En simple:** Sistema en que el Congreso tiene dos cámaras que revisan las leyes.
 - **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
+### bien
+
+Cosa susceptible de apropiación y de prestar utilidad, que puede ser objeto de derechos.
+
+- **En simple:** Cosa que sirve y sobre la que puede haber derechos.
+- **No confundir con:** No toda cosa es un bien: el aire libre no se apropia.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
 ### bien común
 
@@ -277,6 +321,13 @@ Cosa que consiste en meros derechos, reales o personales, y carece de existencia
 
 - **En simple:** Es un derecho que no se puede tocar, como un crédito o una deuda a favor.
 - **No confundir con:** No es sinónimo de bien inmueble o mueble: estas son otras clasificaciones.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
+
+### bien inembargable
+
+Bien que la ley excluye de la ejecución forzada, por razones de humanidad, interés social o por su naturaleza.
+
+- **En simple:** Bien que no se puede embargar para cobrar una deuda.
 - **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
 ### bien inmueble
@@ -381,6 +432,13 @@ Bienes cuyo dominio pertenece a la nación toda y cuyo uso corresponde a todos s
 - **No confundir con:** Se diferencian de los bienes fiscales, que el Estado administra como cualquier propietario.
 - **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [22](../../curriculum/modulos/modulo-22.md)
 
+### bifurcación
+
+División del procedimiento en fases, decidiendo por separado y antes cuestiones como competencia o responsabilidad, previo al resto.
+
+- **En simple:** Resolver primero una cuestión y dejar lo demás para después.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### bilateralidad
 
 Rasgo de la norma jurídica según el cual toda obligación se corresponde con una facultad de otro sujeto, de modo que existe una relación entre al menos dos partes. Lo distingue de la moral, que es unilateral.
@@ -394,6 +452,13 @@ Variabilidad de los organismos vivos y de los complejos ecológicos de que forma
 
 - **En simple:** Es la variedad de especies de plantas, animales y ecosistemas.
 - **Módulos:** [57](../../curriculum/modulos/modulo-57.md), [90](../../curriculum/modulos/modulo-90.md)
+
+### bitácora de verificación
+
+Anotación ordenada de las comprobaciones realizadas, sus fuentes, fechas y resultados, que permite rastrear un análisis.
+
+- **En simple:** Registro de qué se comprobó, cuándo y con qué resultado.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md), [23](../../curriculum/modulos/modulo-23.md), [25](../../curriculum/modulos/modulo-25.md)
 
 ### bitácora del proyecto
 
@@ -445,6 +510,13 @@ Garantía emitida por un banco a solicitud de un cliente, a favor de un tercero,
 
 - **En simple:** Documento bancario que asegura que se cumplirá un contrato o una oferta.
 - **Módulos:** [54](../../curriculum/modulos/modulo-54.md)
+
+### boletín de un proyecto de ley
+
+Número de identificación asignado a cada proyecto de ley, que permite seguir su tramitación.
+
+- **En simple:** Número con que se sigue un proyecto en el Congreso.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### boletín legislativo
 
@@ -564,6 +636,20 @@ Convicción de haber adquirido el dominio por medios legítimos, exentos de frau
 
 - **En simple:** Es creer que se adquirió la cosa legítimamente, sin fraude.
 - **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+
+### buena fe objetiva
+
+Estándar de conducta leal y correcta exigible en la formación y ejecución de los actos, con independencia de lo que la persona crea.
+
+- **En simple:** Deber de comportarse con lealtad y corrección.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md), [20](../../curriculum/modulos/modulo-20.md)
+
+### buena fe subjetiva
+
+Convicción interna de obrar legítimamente o de no dañar un derecho ajeno, relevante por ejemplo en la posesión.
+
+- **En simple:** Creer honestamente que se actúa conforme a Derecho.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md), [20](../../curriculum/modulos/modulo-20.md)
 
 ### buscador de jurisprudencia
 

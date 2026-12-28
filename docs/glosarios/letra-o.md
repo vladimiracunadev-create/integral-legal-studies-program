@@ -16,11 +16,11 @@
 
 [← N](letra-n.md) · [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md) · [P →](letra-p.md)
 
-[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
+[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [K](letra-k.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**114 términos**, con la versión simple y la técnica.
+**133 términos**, con la versión simple y la técnica.
 
 ### obediencia
 
@@ -100,6 +100,20 @@ Elemento de la relación jurídica sobre el cual recae el derecho o el deber, co
 
 - **En simple:** Aquello sobre lo cual recae un derecho: una cosa, una prestación o un bien.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### objeto del juicio
+
+Conjunto de pretensiones y defensas que delimitan la materia sobre la que debe pronunciarse el tribunal.
+
+- **En simple:** Lo que el juez debe resolver.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md), [24](../../curriculum/modulos/modulo-24.md)
+
+### objeto determinado o determinable
+
+Requisito del objeto de una declaración de voluntad que exige su identificación, al menos en cuanto a género y cantidad, o reglas para fijarlo.
+
+- **En simple:** Que se sabe qué es, o puede llegar a saberse.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
 
 ### objeto ilícito
 
@@ -256,6 +270,13 @@ Obligación cuyo objeto no puede dividirse sin perder su valor, o que se debe cu
 - **En simple:** Es la deuda que no se puede cumplir por partes, como entregar un caballo.
 - **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
 
+### obligación líquida
+
+Obligación cuyo monto está fijado o puede liquidarse con simples operaciones aritméticas con los datos del título.
+
+- **En simple:** Deuda de monto determinado o que se calcula fácilmente.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
 ### obligación modal
 
 Obligación de dar o hacer que se impone junto a una liberalidad, con el fin de cumplir una finalidad determinada.
@@ -340,6 +361,20 @@ Obra en cuya creación participan dos o más autores cuyos aportes no pueden sep
 - **En simple:** Obra creada entre varios autores en conjunto.
 - **Módulos:** [62](../../curriculum/modulos/modulo-62.md)
 
+### obra inmaterial
+
+Prestación de servicios en que predomina la inteligencia sobre la mano de obra, como una composición literaria o la corrección de un impreso.
+
+- **En simple:** Trabajo en que manda la inteligencia más que la mano.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### obra material
+
+Prestación de confección de obra cuyo resultado es una cosa corporal, regida por las reglas del contrato de obra o de venta.
+
+- **En simple:** Trabajo que produce una cosa física.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### obra pública
 
 Construcción, reparación o conservación de bienes de interés público ejecutada por o para el Estado, regida por la normativa de contratos de obras públicas.
@@ -354,6 +389,13 @@ Interpretación autorizada, no vinculante en sentido estricto, que emite un comi
 - **En simple:** Un texto en que un comité de expertos explica cómo entiende un derecho de un tratado.
 - **Módulos:** [66](../../curriculum/modulos/modulo-66.md)
 
+### observaciones a la prueba
+
+Alegación en que cada parte valora la prueba rendida y explica qué hechos estima acreditados.
+
+- **En simple:** Análisis de la prueba que hacen las partes antes del fallo.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
 ### observaciones finales
 
 Pronunciamiento del comité de un tratado tras examinar el informe periódico de un Estado, que señala aspectos positivos, preocupaciones y recomendaciones concretas. No es sentencia, pero sirve de guía de cumplimiento.
@@ -367,6 +409,20 @@ Persona encargada de registrar conductas y decisiones según criterios previos, 
 
 - **En simple:** Participante que no actúa: mira, anota y comenta.
 - **Módulos:** [82](../../curriculum/modulos/modulo-82.md)
+
+### obsolescencia de un contenido
+
+Pérdida de utilidad o exactitud de una información por el transcurso del tiempo o por cambios normativos.
+
+- **En simple:** Que un contenido quede desactualizado.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### obstaculización del régimen de visitas
+
+Conducta que entorpece o impide injustificadamente la relación directa y regular establecida, con consecuencias legales.
+
+- **En simple:** Impedir sin razón el contacto fijado.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
 
 ### obtención vegetal
 
@@ -396,6 +452,13 @@ Aplicación del estudio dental a la identificación de personas y al análisis d
 - **En simple:** Identificación de personas y lesiones a partir de los dientes.
 - **Módulos:** [38](../../curriculum/modulos/modulo-38.md)
 
+### ODR (resolución de disputas en línea)
+
+Conjunto de mecanismos de solución de controversias tramitados mediante plataformas digitales, con o sin intervención de un tercero humano; sigla en inglés.
+
+- **En simple:** Arreglar conflictos por internet.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### oferente
 
 Quien presenta una propuesta técnica y económica para ser adjudicatario de un contrato público.
@@ -408,6 +471,13 @@ Quien presenta una propuesta técnica y económica para ser adjudicatario de un 
 Declaración unilateral de voluntad por la que una persona propone un contrato, completa y con intención de obligarse si es aceptada.
 
 - **En simple:** Propuesta de contrato que alguien hace a otro, firme y con los elementos esenciales.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### oferta o propuesta
+
+Acto unilateral por el que una persona propone a otra la celebración de un contrato con sus elementos esenciales, de modo que baste la aceptación.
+
+- **En simple:** Proposición de celebrar un contrato con lo necesario para aceptarla.
 - **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### oferta pública de adquisición de acciones
@@ -452,6 +522,13 @@ Portal electrónico del Poder Judicial de Chile por el cual las partes y abogado
 - **En simple:** Plataforma web del Poder Judicial para seguir causas y presentar escritos por internet.
 - **Módulos:** [08](../../curriculum/modulos/modulo-08.md), [79](../../curriculum/modulos/modulo-79.md)
 
+### Oficina Local de la Niñez
+
+Órgano de nivel comunal o intercomunal encargado de la promoción y protección administrativa de los derechos de niños y adolescentes.
+
+- **En simple:** Oficina comunal que atiende la protección de niños.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+
 ### ofrecimiento de prueba
 
 Acto procesal por el cual cada parte señala los medios de prueba que pretende rendir y su finalidad, sujeto a control de admisibilidad.
@@ -481,6 +558,13 @@ Forma de conducta consistente en no realizar la acción esperada. La omisión pr
 
 - **En simple:** Es no hacer algo que la ley esperaba que hicieras y que podías hacer.
 - **Módulos:** [30](../../curriculum/modulos/modulo-30.md)
+
+### oneroso
+
+Carácter del acto que tiene por objeto la utilidad de ambos contratantes, gravándose cada uno en beneficio del otro.
+
+- **En simple:** Acto en que las dos partes ganan algo y ponen algo.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md), [20](../../curriculum/modulos/modulo-20.md)
 
 ### opciones de acciones
 
@@ -553,6 +637,29 @@ Dictamen del auditor externo sobre si los estados financieros presentan razonabl
 - **En simple:** Conclusión final del auditor sobre si los estados financieros son confiables.
 - **Módulos:** [53](../../curriculum/modulos/modulo-53.md)
 
+### opinión legal
+
+Dictamen fundado sobre un problema jurídico que expresa conclusiones, riesgos, supuestos y nivel de certeza.
+
+- **En simple:** Respuesta razonada de un abogado sobre una consulta, con su grado de seguridad.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
+### oponibilidad
+
+Aptitud de un acto, derecho o situación para surtir efectos respecto de quienes no intervinieron en él.
+
+- **En simple:** Que un acto pueda hacerse valer frente a terceros.
+- **No confundir con:** Su contrario es la inoponibilidad.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md), [23](../../curriculum/modulos/modulo-23.md)
+
+### oponibilidad de un acto
+
+Aptitud de un acto o derecho para hacerse valer frente a otras personas, incluidas las que no participaron en él, cumplidos los requisitos de publicidad.
+
+- **En simple:** Poder hacer valer un acto frente a terceros. Se dice oponerlo.
+- **No confundir con:** validez, que se refiere a que el acto cumpla sus requisitos.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
+
 ### oposición a la ejecución
 
 Escrito mediante el cual el ejecutado opone excepciones en el juicio ejecutivo.
@@ -595,6 +702,13 @@ Enunciado que anuncia la tesis o el punto central de un párrafo y gobierna las 
 
 - **En simple:** La oración que contiene la idea principal de un párrafo.
 - **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### oralidad
+
+Principio procedimental según el cual las alegaciones, pruebas y decisiones se producen principalmente de palabra, dejando registro.
+
+- **En simple:** Las actuaciones se hacen hablando en audiencia.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md), [26](../../curriculum/modulos/modulo-26.md)
 
 ### oratoria forense
 
@@ -653,6 +767,14 @@ Conjunto de normas que comparten un criterio de pertenencia o unidad y orientan 
 - **En simple:** Un conjunto de reglas con cierta unidad que guía la conducta, sea jurídico o no.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
+### orden procesal
+
+Decisión de trámite del tribunal arbitral que establece o modifica reglas del procedimiento sin resolver el fondo.
+
+- **En simple:** Resolución del árbitro que fija cómo sigue el procedimiento.
+- **No confundir con:** laudo, que decide la controversia.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### orden público
 
 Conjunto de principios e intereses esenciales de la organización social que limitan la autonomía privada. Las normas de orden público son irrenunciables y los actos que las contravengan pueden ser nulos.
@@ -708,6 +830,13 @@ Norma general y obligatoria aplicable a la comunidad local, dictada por el alcal
 
 - **En simple:** Una norma local dictada por el municipio que rige en su comuna.
 - **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
+### ordenata
+
+Liquidación y distribución numérica que acompaña al laudo del partidor.
+
+- **En simple:** Cuadro numérico que distribuye los bienes en la partición.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
 ### órdenes de sucesión
 
@@ -815,6 +944,13 @@ Criterio que identifica el país de producción de una mercancía y que determin
 
 - **En simple:** País donde se produjo un bien, relevante para pagar menos arancel si hay un tratado.
 - **Módulos:** [52](../../curriculum/modulos/modulo-52.md)
+
+### origen y dominio de los bienes
+
+Determinación de la procedencia y titularidad de un bien para decidir a qué patrimonio pertenece.
+
+- **En simple:** De dónde vino un bien y de quién es.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
 ### OSINT
 

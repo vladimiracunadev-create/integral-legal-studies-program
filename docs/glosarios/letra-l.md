@@ -14,13 +14,13 @@
 ---
 <!-- cabecera:fin -->
 
-[← J](letra-j.md) · [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md) · [M →](letra-m.md)
+[← K](letra-k.md) · [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md) · [M →](letra-m.md)
 
-[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
+[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [K](letra-k.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**141 términos**, con la versión simple y la técnica.
+**163 términos**, con la versión simple y la técnica.
 
 ### laguna
 
@@ -53,6 +53,13 @@ Caso relevante para el que el sistema no contiene consecuencia normativa alguna.
 - **No confundir con:** Con la laguna axiológica.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [04](../../curriculum/modulos/modulo-04.md)
 
+### lanzamiento
+
+Actuación por la que, en cumplimiento de una resolución judicial, se desaloja a los ocupantes de un inmueble.
+
+- **En simple:** Desalojo con orden de un juez.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md), [27](../../curriculum/modulos/modulo-27.md)
+
 ### Las Siete Partidas
 
 Cuerpo normativo y doctrinal castellano de inspiración romano-canónica, de amplia influencia en España, América y en la formación del derecho privado.
@@ -66,6 +73,13 @@ Uso de una locución latina que puede sustituirse por una expresión corriente s
 
 - **En simple:** Expresión en latín que adorna pero no agrega precisión.
 - **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### lato conocimiento
+
+Cuestión cuya complejidad exige discusión y prueba extensas y que no puede resolverse en un trámite breve.
+
+- **En simple:** Asunto que requiere un juicio amplio para discutirse.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### laudo
 
@@ -88,6 +102,20 @@ Resolución con la que el tribunal arbitral decide el fondo de la controversia. 
 
 - **En simple:** Decisión final de los árbitros.
 - **Módulos:** [71](../../curriculum/modulos/modulo-71.md)
+
+### laudo en términos convenidos
+
+Laudo que recoge, a petición de las partes y con la anuencia del tribunal arbitral, la transacción alcanzada durante el arbitraje.
+
+- **En simple:** El acuerdo de las partes convertido en laudo.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
+### laudo motivado
+
+Laudo que expone los fundamentos de hecho y de derecho o de equidad que sostienen lo decidido por el tribunal arbitral.
+
+- **En simple:** Decisión arbitral que explica por qué se resolvió así.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### lavado de activos
 
@@ -189,6 +217,20 @@ Asignación por causa de muerte a título singular, que recae sobre una especie 
 - **No confundir con:** Se diferencia de la herencia, que abarca todo el patrimonio o una cuota.
 - **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
 
+### legado de especie
+
+Asignación a título singular de un cuerpo cierto, que el legatario adquiere desde la delación.
+
+- **En simple:** Dejar en testamento una cosa determinada.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### legado de género
+
+Asignación a título singular de cosas de un género, que da al legatario un derecho personal para exigir su entrega.
+
+- **En simple:** Dejar en testamento una cantidad o cosa indeterminada de cierta clase.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
 ### legal operations
 
 Disciplina que aplica gestión, procesos, datos y tecnología a la operación de un departamento jurídico para aumentar su eficiencia, control de costos y valor para la organización.
@@ -270,6 +312,20 @@ Aptitud de una persona u órgano para ejercer una acción o intervenir en un pro
 - **No confundir con:** No confundir con la legitima de la herencia.
 - **Módulos:** [09](../../curriculum/modulos/modulo-09.md), [10](../../curriculum/modulos/modulo-10.md), [13](../../curriculum/modulos/modulo-13.md)
 
+### legitimación activa
+
+Calidad que habilita a una persona para ejercer determinada acción por ser titular del interés o derecho invocado.
+
+- **En simple:** Quién puede demandar.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
+
+### legitimación pasiva
+
+Calidad que permite dirigir válidamente una acción contra determinada persona como obligada o responsable.
+
+- **En simple:** A quién se puede demandar.
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
+
 ### legitimado
 
 Sujeto a quien el ordenamiento reconoce la facultad de promover válidamente una acción, requerimiento o recurso determinado, por su cargo, su calidad o su relación con el asunto.
@@ -299,6 +355,13 @@ Reconocimiento social y jurídico de la autoridad de los tribunales, apoyado en 
 
 - **En simple:** La razón por la que la gente acepta las decisiones de los jueces.
 - **Módulos:** [81](../../curriculum/modulos/modulo-81.md)
+
+### legítimo contradictor
+
+En los juicios sobre estado civil, persona que tiene la calidad de contraparte necesaria para que la sentencia produzca efectos absolutos.
+
+- **En simple:** La persona que debe estar en el juicio para que el fallo valga para todos.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [23](../../curriculum/modulos/modulo-23.md), [27](../../curriculum/modulos/modulo-27.md)
 
 ### lenguaje claro
 
@@ -342,6 +405,13 @@ Perjuicio por el desequilibrio excesivo de las prestaciones en ciertos contratos
 
 - **En simple:** Cuando en una compraventa de inmueble el precio es muy injusto para una de las partes.
 - **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### lesión grave en la herencia
+
+Disminución de más de la mitad del valor de la asignación por disposiciones ignoradas al aceptar, que permite rescindir la aceptación.
+
+- **En simple:** Perder más de la mitad de lo asignado por algo que no se conocía.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
 
 ### lesiones
 
@@ -566,6 +636,20 @@ Criterio de conexión para estado civil y capacidad. Los sistemas se dividen ent
 - **En simple:** La ley que sigue a la persona, según su nacionalidad o el lugar donde vive.
 - **Módulos:** [69](../../curriculum/modulos/modulo-69.md)
 
+### leyes reguladoras de la prueba
+
+Normas que distribuyen la carga, admiten o rechazan medios y fijan su valor, cuya infracción puede fundar casación de fondo.
+
+- **En simple:** Reglas sobre quién prueba, con qué medios y cuánto valen.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
+### libelo
+
+Escrito en que se deduce la demanda, denominación que se conserva en expresiones como ineptitud del libelo.
+
+- **En simple:** Nombre antiguo de la demanda.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
 ### libertad asistida
 
 Sanción que sujeta al adolescente a supervisión y programas, sin privarlo de libertad.
@@ -672,12 +756,27 @@ Pena sustitutiva que permite al condenado cumplir en libertad bajo la supervisi�
 - **En simple:** Es cumplir la pena en libertad, pero con control y obligaciones impuestas por un delegado.
 - **Módulos:** [31](../../curriculum/modulos/modulo-31.md), [43](../../curriculum/modulos/modulo-43.md)
 
+### libre administrador
+
+Sujeto que tiene la libre administración y disposición de sus bienes, sin requerir representante ni autorización de otro.
+
+- **En simple:** Persona que puede disponer de sus bienes por sí sola.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### libre competencia
 
 Principio y bien jurídico que protege el funcionamiento competitivo de los mercados.
 
 - **En simple:** Que las empresas compitan sin trampas, en beneficio de los consumidores.
 - **Módulos:** [56](../../curriculum/modulos/modulo-56.md)
+
+### libre convicción
+
+Sistema de valoración en que el juzgador aprecia la prueba sin tarifa legal preestablecida.
+
+- **En simple:** El juez se convence sin reglas previas de valor.
+- **No confundir con:** No confundir con la sana crítica, que exige razones y límites lógicos.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### libre valoración de la prueba
 
@@ -752,6 +851,13 @@ Declaración que cierra una licitación sin adjudicación por falta de ofertas o
 - **No confundir con:** Licitación revocada o anulada.
 - **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
 
+### licitación en la partición
+
+Venta en subasta de un bien indiviso, con o sin admisión de postores extraños.
+
+- **En simple:** Remate de un bien común para repartir el dinero.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
 ### licitación privada
 
 Procedimiento de contratación en que la Administración invita a determinados proveedores a ofertar, procedente solo en casos excepcionales previstos por la ley.
@@ -811,6 +917,13 @@ Límite que define el área urbana en un instrumento de planificación territori
 - **En simple:** Línea que separa la ciudad del campo para efectos de planificación.
 - **Módulos:** [59](../../curriculum/modulos/modulo-59.md)
 
+### línea colateral
+
+Parentesco entre personas que proceden de un tronco común sin ser una ascendiente de la otra.
+
+- **En simple:** Parentesco entre quienes tienen un antepasado común sin descender uno del otro.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
 ### línea de base
 
 Descripción detallada del área de influencia de un proyecto antes de su ejecución, que sirve como punto de comparación para predecir, evaluar y fiscalizar posteriormente los impactos ambientales.
@@ -832,6 +945,20 @@ Deslinde entre propiedad particular y bien nacional de uso público, que sirve d
 
 - **En simple:** Límite entre el terreno privado y la calle o espacio público.
 - **Módulos:** [59](../../curriculum/modulos/modulo-59.md)
+
+### línea recta
+
+Serie de parentesco formada por personas que descienden unas de otras, como ascendientes y descendientes.
+
+- **En simple:** Parentesco entre quienes descienden uno del otro.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
+### liquidación
+
+Conjunto de operaciones para determinar activos y pasivos, pagar y distribuir el remanente, o para fijar en cifras una deuda.
+
+- **En simple:** Cerrar cuentas y repartir lo que queda.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md), [21](../../curriculum/modulos/modulo-21.md), [23](../../curriculum/modulos/modulo-23.md), [27](../../curriculum/modulos/modulo-27.md)
 
 ### liquidación concursal
 
@@ -925,6 +1052,14 @@ Conjunto de técnicas para defender un caso ante un tribunal. Incluye teoría de
 - **En simple:** Es el trabajo del abogado para presentar un caso ante un tribunal con técnica y estrategia.
 - **Módulos:** [34](../../curriculum/modulos/modulo-34.md)
 
+### litigio
+
+Controversia jurídica sometida al conocimiento de un órgano jurisdiccional o arbitral que debe resolverla mediante un proceso.
+
+- **En simple:** Pelea que ya se está discutiendo ante un juez u otro que decide.
+- **No confundir con:** conflicto, que puede existir sin proceso alguno.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### litigio climático
 
 Litigio que persigue medidas de mitigación, adaptación o reparación por efectos del cambio climático.
@@ -946,6 +1081,20 @@ Uso planificado de acciones judiciales para producir cambios normativos o de pol
 - **En simple:** Llevar un caso a tribunales para lograr cambios que beneficien a muchas personas.
 - **Módulos:** [66](../../curriculum/modulos/modulo-66.md), [67](../../curriculum/modulos/modulo-67.md), [82](../../curriculum/modulos/modulo-82.md)
 
+### litigio eventual
+
+Controversia no judicializada cuya existencia futura es posible y que puede precaverse mediante una transacción.
+
+- **En simple:** Conflicto que aún no llega a juicio pero puede llegar.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### litigio pendiente
+
+Controversia sometida a un tribunal respecto de la cual no existe todavía sentencia firme.
+
+- **En simple:** Juicio que ya empezó y aún no termina.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### litio
 
 Mineral cuya calidad de sustancia no concesible y régimen especial lo vincula a la reserva del Estado y a contratos o autorizaciones específicas. PENDIENTE DE VERIFICAR el régimen vigente.
@@ -959,6 +1108,14 @@ Situación en que existen varias personas en la posición de demandante o demand
 
 - **En simple:** Varias personas como demandantes o demandados en un mismo juicio.
 - **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
+### litispendencia
+
+Existencia de un juicio pendiente entre las mismas partes sobre el mismo asunto, que obsta a tramitar el nuevo.
+
+- **En simple:** Ya hay otro juicio pendiente sobre lo mismo.
+- **No confundir con:** No confundir con cosa juzgada, que supone un fallo firme.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md), [27](../../curriculum/modulos/modulo-27.md)
 
 ### livideces cadavéricas
 

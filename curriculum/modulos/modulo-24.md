@@ -206,33 +206,79 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 📖 Términos de este módulo
 
-26 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+72 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
 
+- **[adolescente para la ley penal juvenil](../../docs/glosarios/letra-a.md):** Persona que puede responder penalmente bajo un régimen especial por su edad.
 - **[adopción](../../docs/glosarios/letra-a.md):** Proceso legal por el cual una persona pasa a ser hijo de quienes no son sus padres biológicos.
 - **[adopción internacional](../../docs/glosarios/letra-a.md):** Adopción en que los adoptantes viven en otro país.
 - **[adoptabilidad](../../docs/glosarios/letra-a.md):** Que un niño pueda ser adoptado por ciertas razones legales.
+- **[alucinación de la inteligencia artificial](../../docs/glosarios/letra-a.md):** Cuando un sistema de inteligencia artificial inventa algo y lo presenta como cierto.
+- **[autonomía progresiva](../../docs/glosarios/letra-a.md):** El niño ejerce más derechos por sí mismo a medida que madura.
 - **[autoridad parental](../../docs/glosarios/letra-a.md):** Conjunto de deberes y derechos de los padres sobre sus hijos.
 - **[avenimiento](../../docs/glosarios/letra-a.md):** Acuerdo al que llegan las partes para terminar un conflicto, que el tribunal aprueba.
+- **[cesión voluntaria en adopción](../../docs/glosarios/letra-c.md):** Cuando el padre o la madre declara que entrega al niño en adopción.
 - **[consejo técnico](../../docs/glosarios/letra-c.md):** Equipo de profesionales que asesora al juez de familia.
+- **[constancia](../../docs/glosarios/letra-c.md):** Registro escrito de lo dicho o hecho y sus razones.
 - **[Convenio de La Haya sobre sustracción de menores](../../docs/glosarios/letra-c.md):** Tratado para devolver rápido a los niños llevados ilegalmente a otro país.
 - **[cuidado alternativo](../../docs/glosarios/letra-c.md):** Que un niño viva en otro lugar cuando no puede estar con su familia.
 - **[cuidado personal](../../docs/glosarios/letra-c.md):** Quién vive con el niño y se ocupa de su día a día.
 - **[cuidado personal compartido](../../docs/glosarios/letra-c.md):** Cuando ambos padres cuidan a los hijos en forma alternada.
+- **[cuidado personal preadoptivo](../../docs/glosarios/letra-c.md):** Entrega provisoria del niño a quienes quieren adoptarlo.
 - **[cuidado personal unilateral](../../docs/glosarios/letra-c.md):** Cuando solo uno de los padres cuida a los hijos y el otro los visita.
+- **[dato ausente](../../docs/glosarios/letra-d.md):** Hecho que no se conoce y que importa.
+- **[deber de denuncia](../../docs/glosarios/letra-d.md):** Obligación de comunicar ciertos hechos a la autoridad.
+- **[decreto promulgatorio de tratado](../../docs/glosarios/letra-d.md):** Acto que manda cumplir y publicar un tratado en Chile.
 - **[derecho a ser oído](../../docs/glosarios/letra-d.md):** Derecho del niño a dar su opinión en lo que le afecta.
+- **[derecho de custodia o tuición](../../docs/glosarios/letra-d.md):** Cuidar al niño y decidir dónde vive.
+- **[derivación](../../docs/glosarios/letra-d.md):** Enviar un caso, con razones, a otra institución.
+- **[entrevista reservada](../../docs/glosarios/letra-e.md):** Escuchar a alguien sin que estén las partes.
+- **[error crítico](../../docs/glosarios/letra-e.md):** Falla que pone en riesgo a una persona o inventa derecho.
+- **[Estado Parte](../../docs/glosarios/letra-e.md):** Estado que quedó obligado por un tratado.
 - **[familia de acogida](../../docs/glosarios/letra-f.md):** Familia que cuida temporalmente a un niño ajeno.
+- **[fundamentación de la decisión](../../docs/glosarios/letra-f.md):** Dar razones expresas de lo decidido.
+- **[gestión no contenciosa](../../docs/glosarios/letra-g.md):** Trámite ante juez sin contienda entre partes.
+- **[habitualidad en el maltrato](../../docs/glosarios/letra-h.md):** Repetición de hechos de violencia que la vuelve delito.
+- **[hecho a probar](../../docs/glosarios/letra-h.md):** Afirmación discutida e importante que hay que demostrar.
+- **[idoneidad para adoptar](../../docs/glosarios/letra-i.md):** Evaluación de que quienes quieren adoptar están en condiciones.
 - **[inimputabilidad por edad](../../docs/glosarios/letra-i.md):** Menores de cierta edad no pueden ser penalmente responsables.
 - **[interés superior del niño](../../docs/glosarios/letra-i.md):** Principio de que lo mejor para el niño debe guiar toda decisión.
+- **[internación provisoria](../../docs/glosarios/letra-i.md):** Encierro cautelar de un adolescente mientras dura el proceso.
+- **[juicio propio del niño](../../docs/glosarios/letra-j.md):** Capacidad de formarse una opinión sobre lo que le afecta.
 - **[mediación familiar](../../docs/glosarios/letra-m.md):** Proceso en que un tercero ayuda a la familia a llegar a acuerdos.
+- **[mediación frustrada](../../docs/glosarios/letra-m.md):** La mediación que termina sin acuerdo.
+- **[mediación penal juvenil](../../docs/glosarios/letra-m.md):** Acercamiento entre adolescente y víctima con un tercero.
 - **[mediación previa familiar](../../docs/glosarios/letra-m.md):** Intento obligatorio de acuerdo antes de ir a juicio en ciertas causas de familia.
+- **[mediación prohibida](../../docs/glosarios/letra-m.md):** Asuntos que la ley no permite mediar.
 - **[medida cautelar de protección a la víctima](../../docs/glosarios/letra-m.md):** Orden del tribunal para proteger a quien denuncia violencia.
 - **[medida de protección](../../docs/glosarios/letra-m.md):** Decisión del juez para resguardar a un niño en riesgo.
+- **[medidas apropiadas](../../docs/glosarios/letra-m.md):** Lo que el Estado debe hacer para que un derecho se cumpla de verdad.
+- **[memorando](../../docs/glosarios/letra-m.md):** Informe breve para decidir.
+- **[monitoreo telemático](../../docs/glosarios/letra-m.md):** Control electrónico de que se respete una prohibición de acercarse.
 - **[niño, niña y adolescente](../../docs/glosarios/letra-n.md):** Persona que aún no es adulta.
+- **[niño según la Convención](../../docs/glosarios/letra-n.md):** Toda persona menor de edad.
+- **[objeto del juicio](../../docs/glosarios/letra-o.md):** Lo que el juez debe resolver.
+- **[obstaculización del régimen de visitas](../../docs/glosarios/letra-o.md):** Impedir sin razón el contacto fijado.
+- **[Oficina Local de la Niñez](../../docs/glosarios/letra-o.md):** Oficina comunal que atiende la protección de niños.
+- **[protección administrativa de la niñez](../../docs/glosarios/letra-p.md):** Protección que aplican órganos de la Administración sin juicio.
+- **[protección judicial de la niñez](../../docs/glosarios/letra-p.md):** Protección que decreta un tribunal de familia.
+- **[publicación](../../docs/glosarios/letra-p.md):** El acto de dar a conocer una norma en el Diario Oficial.
 - **[reconocimiento de paternidad](../../docs/glosarios/letra-r.md):** Declarar voluntariamente que se es madre o padre de un hijo.
+- **[red de apoyo](../../docs/glosarios/letra-r.md):** Personas e instituciones que sostienen a alguien.
 - **[relación directa y regular](../../docs/glosarios/letra-r.md):** El derecho del niño a mantener contacto frecuente con el progenitor con quien no vive.
+- **[requerimiento](../../docs/glosarios/letra-r.md):** Petición que pone en marcha un procedimiento o exige una actuación.
+- **[retractación](../../docs/glosarios/letra-r.md):** Retirar o desdecirse de lo propuesto o declarado.
+- **[revisión del contrato](../../docs/glosarios/letra-r.md):** Que un juez modifique lo pactado.
+- **[riesgo inminente](../../docs/glosarios/letra-r.md):** Peligro próximo de sufrir violencia.
+- **[Servicio de Protección Especializada](../../docs/glosarios/letra-s.md):** Servicio público para los casos más graves de protección de niños.
 - **[sistema de garantías de derechos de la niñez](../../docs/glosarios/letra-s.md):** Red de instituciones que protegen los derechos de los niños.
+- **[subsidiariedad de la adopción](../../docs/glosarios/letra-s.md):** Solo se adopta si no es posible la familia de origen.
+- **[susceptibilidad de adopción](../../docs/glosarios/letra-s.md):** Declaración judicial de que un niño puede ser adoptado.
+- **[suspensión condicional de la dictación de sentencia](../../docs/glosarios/letra-s.md):** Se posterga el fallo si el denunciado cumple condiciones.
+- **[sustitución de sanción](../../docs/glosarios/letra-s.md):** Cambiar una sanción por otra menos gravosa.
+- **[traslado o retención ilícita de niños](../../docs/glosarios/letra-t.md):** Llevarse o no devolver a un niño violando derechos de cuidado.
 - **[tribunal de familia](../../docs/glosarios/letra-t.md):** Tribunal que ve los conflictos familiares.
 - **[violencia intrafamiliar](../../docs/glosarios/letra-v.md):** Es la violencia, física o psicológica, que ocurre entre personas de una misma familia o que conviven.
+- **[violencia psíquica](../../docs/glosarios/letra-v.md):** Daño con humillaciones, amenazas o control.
 - **[vulneración de derechos](../../docs/glosarios/letra-v.md):** Situación en que se daña o se pone en riesgo a un niño.
 
 ## 🧪 Práctica y cierre

@@ -16,11 +16,18 @@
 
 [← L](letra-l.md) · [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md) · [N →](letra-n.md)
 
-[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
+[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [K](letra-k.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**173 términos**, con la versión simple y la técnica.
+**207 términos**, con la versión simple y la técnica.
+
+### mal irreparable y grave
+
+Perjuicio de entidad que amenaza a la persona o a sus cercanos y que la ley presume capaz de producir justo temor.
+
+- **En simple:** Daño serio que sería muy difícil deshacer.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
 
 ### maltrato animal
 
@@ -57,12 +64,26 @@ Resolución que ordena requerir de pago al deudor y, de no hacerlo, trabar embar
 - **En simple:** Orden del tribunal de requerir de pago y embargar.
 - **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
+### mandante o comitente
+
+Persona que confiere a otra la gestión de uno o más negocios por cuenta y riesgo suyo.
+
+- **En simple:** Quien encarga a otro un negocio.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
 ### mandante y mandatario
 
 Partes del mandato: el mandante confía la gestión y el mandatario la desempeña por cuenta del primero.
 
 - **En simple:** Son quien encarga un negocio y quien lo realiza a su nombre.
 - **Módulos:** [20](../../curriculum/modulos/modulo-20.md), [26](../../curriculum/modulos/modulo-26.md)
+
+### mandatario
+
+Persona que se hace cargo de la gestión de negocios ajenos en virtud de un mandato, también llamado apoderado o procurador.
+
+- **En simple:** Quien acepta el encargo de actuar por otro.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### mandato
 
@@ -121,11 +142,26 @@ Exteriorización de convicciones religiosas o de conciencia mediante culto, ense
 - **En simple:** La expresión exterior de lo que se cree.
 - **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
 
+### manifestación de matrimonio
+
+Declaración por la que los futuros contrayentes comunican al oficial civil su intención de casarse, con los antecedentes exigidos.
+
+- **En simple:** Aviso al Registro Civil de que dos personas quieren casarse.
+- **No confundir con:** No confundir con la manifestación de voluntad en general.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
 ### manifestación de voluntad
 
 Exteriorización de la voluntad interna, que puede ser expresa o tácita, y excepcionalmente deducirse del silencio cuando la ley lo permite.
 
 - **En simple:** Es expresar de algún modo la decisión, por palabras, por escrito o por hechos.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
+### manifestación expresa de voluntad
+
+Exteriorización de la voluntad en términos explícitos y directos, verbales, escritos o por signos inequívocos.
+
+- **En simple:** Decir lo que se quiere de forma directa.
 - **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
 
 ### manifestación minera
@@ -134,6 +170,14 @@ Acto de solicitud mediante el cual se inicia el procedimiento para constituir un
 
 - **En simple:** Aviso que hace quien descubre un mineral para iniciar el trámite de su concesión.
 - **Módulos:** [58](../../curriculum/modulos/modulo-58.md)
+
+### manifestación tácita de voluntad
+
+Exteriorización de la voluntad que se infiere inequívocamente de una conducta, sin declaración explícita.
+
+- **En simple:** Voluntad que se deduce de lo que alguien hace.
+- **No confundir con:** No confundir con el silencio.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
 
 ### manipulación
 
@@ -198,6 +242,13 @@ Representación gráfica ramificada que organiza asociaciones en torno a una ide
 - **En simple:** Dibujo radial de ideas asociadas alrededor de un tema central.
 - **No confundir con:** No confundir con el mapa conceptual, que nombra cada relación.
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### maquinación fraudulenta
+
+Artificio doloso destinado a lograr una sentencia injusta, causal de revisión.
+
+- **En simple:** Engaño preparado para obtener un fallo.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
 ### mar territorial
 
@@ -276,6 +327,13 @@ Conjunto del patrimonio del causante que da base a la sucesión y sobre el cual 
 - **En simple:** Conjunto de bienes del fallecido que se reparte.
 - **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
 
+### masa partible
+
+Conjunto de bienes comunes que, hechas las deducciones, se distribuyen entre los partícipes en la partición.
+
+- **En simple:** Los bienes en común que se van a dividir.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
 ### materia de ley
 
 Materia que la Constitución reserva a la potestad legislativa, de modo que sus reglas fundamentales no pueden fijarse originariamente por vía administrativa.
@@ -283,6 +341,13 @@ Materia que la Constitución reserva a la potestad legislativa, de modo que sus 
 - **En simple:** Asunto que la Constitución manda regular por ley y no por otra norma.
 - **No confundir con:** No todo asunto importante es materia de ley.
 - **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
+### materia indisponible
+
+Cuestión sustraída a la autonomía de la voluntad, por comprometer el orden público o derechos irrenunciables, que no admite transacción ni renuncia.
+
+- **En simple:** Aquello que las partes no pueden negociar libremente.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### material de explotación sexual infantil
 
@@ -311,6 +376,14 @@ Matrimonio declarado nulo que, habiendo sido celebrado con buena fe y justa caus
 
 - **En simple:** Matrimonio anulado en que se protege a quien actuó de buena fe.
 - **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
+### matriz
+
+Instrumento original suscrito por los comparecientes y autorizado por el notario, que se incorpora al protocolo y del que se dan copias.
+
+- **En simple:** El original firmado que queda guardado en la notaría.
+- **No confundir con:** copia autorizada, que la reproduce.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
 
 ### matriz de decisión de recurrir
 
@@ -385,6 +458,14 @@ Proceso fisiológico mediante el cual una causa produce la muerte, por ejemplo u
 - **En simple:** Forma en que el cuerpo dejó de funcionar hasta fallecer.
 - **Módulos:** [38](../../curriculum/modulos/modulo-38.md)
 
+### Med-Arb
+
+Mecanismo híbrido en que las partes intentan la mediación y someten lo no acordado a arbitraje, a veces ante el mismo tercero.
+
+- **En simple:** Primero se media y, si no hay acuerdo, se arbitra.
+- **No confundir con:** Arb-Med, en que el arbitraje precede a la mediación.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### mediación comercial
 
 Mecanismo voluntario donde un mediador facilita el acuerdo. El mediador no decide el conflicto; el acuerdo alcanzado vale como contrato entre las partes y puede hacerse cumplir en la forma que corresponda.
@@ -406,6 +487,13 @@ Proceso voluntario en que un mediador imparcial ayuda a las partes en conflictos
 - **En simple:** Proceso en que un tercero ayuda a la familia a llegar a acuerdos.
 - **Módulos:** [24](../../curriculum/modulos/modulo-24.md), [28](../../curriculum/modulos/modulo-28.md)
 
+### mediación frustrada
+
+Término del procedimiento de mediación sin acuerdo, por inasistencia o falta de avenencia, certificado en un acta.
+
+- **En simple:** La mediación que termina sin acuerdo.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+
 ### mediación laboral
 
 Procedimiento voluntario o legal en que un mediador, normalmente de la Dirección del Trabajo, facilita acuerdo entre las partes.
@@ -413,12 +501,41 @@ Procedimiento voluntario o legal en que un mediador, normalmente de la Direcció
 - **En simple:** Intervención de un tercero para ayudar a llegar a acuerdo en la negociación.
 - **Módulos:** [45](../../curriculum/modulos/modulo-45.md)
 
+### mediación obligatoria
+
+Mediación impuesta legalmente como trámite previo al ejercicio de la acción; obliga a intentar el procedimiento, no a alcanzar un acuerdo.
+
+- **En simple:** Mediación que la ley exige intentar antes de poder demandar.
+- **No confundir con:** voluntariedad del acuerdo, que se mantiene intacta.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
+### mediación penal juvenil
+
+Mecanismo restaurativo en que un mediador facilita acuerdos entre el adolescente imputado y la víctima, con efectos en el proceso.
+
+- **En simple:** Acercamiento entre adolescente y víctima con un tercero.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+
+### mediación prejudicial
+
+Mediación que se realiza antes de iniciar un proceso judicial, sea por decisión de las partes o porque es requisito para demandar.
+
+- **En simple:** Intento de acordar con un tercero antes de demandar.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### mediación previa familiar
 
 Etapa previa y obligatoria en materias como alimentos, cuidado personal y relación directa y regular, para que las partes busquen acuerdo con un mediador antes de demandar, con excepciones legales.
 
 - **En simple:** Intento obligatorio de acuerdo antes de ir a juicio en ciertas causas de familia.
 - **Módulos:** [23](../../curriculum/modulos/modulo-23.md), [24](../../curriculum/modulos/modulo-24.md), [28](../../curriculum/modulos/modulo-28.md)
+
+### mediación prohibida
+
+Materias o situaciones excluidas de la mediación, como las relativas al estado civil o la violencia contra niños.
+
+- **En simple:** Asuntos que la ley no permite mediar.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
 
 ### mediador
 
@@ -433,6 +550,13 @@ Medida de tendencia central que divide en dos mitades los datos ordenados y es m
 
 - **En simple:** Valor que queda en el centro al ordenar los datos de menor a mayor.
 - **Módulos:** [93](../../curriculum/modulos/modulo-93.md)
+
+### medianería
+
+Servidumbre legal en virtud de la cual los dueños de predios vecinos tienen derechos y cargas comunes sobre paredes, fosos o cercas divisorias.
+
+- **En simple:** Régimen de los muros o cercas que comparten dos vecinos.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
 
 ### medicina legal
 
@@ -491,6 +615,13 @@ Medida que recae sobre bienes del imputado o demandado para asegurar el cumplimi
 - **En simple:** Es la medida que protege bienes, como prohibir vender una propiedad, mientras dura el juicio.
 - **Módulos:** [33](../../curriculum/modulos/modulo-33.md)
 
+### medida conservativa
+
+Providencia destinada a resguardar la integridad de un bien o la eficacia de un derecho, sin satisfacerlo de inmediato.
+
+- **En simple:** Medida que protege un bien o derecho sin ejecutarlo todavía.
+- **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
+
 ### medida correctiva
 
 Exigencia que la autoridad impone para hacer cesar o reparar un incumplimiento o sus efectos, que puede acompañar o reemplazar a la sanción según la norma aplicable.
@@ -528,6 +659,13 @@ Sanción disciplinaria que pone término a las funciones de un funcionario por i
 - **No confundir con:** Remoción por pérdida de confianza, que no es sanción.
 - **Módulos:** [13](../../curriculum/modulos/modulo-13.md), [14](../../curriculum/modulos/modulo-14.md), [15](../../curriculum/modulos/modulo-15.md)
 
+### medida precautoria
+
+Medida cautelar civil destinada a asegurar el resultado de la acción, como el secuestro, la retención o la prohibición.
+
+- **En simple:** Medida para asegurar que el fallo se pueda cumplir.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
 ### medida prejudicial
 
 Gestión que se solicita antes de la demanda para preparar el juicio, asegurar pruebas o resguardar derechos.
@@ -542,6 +680,13 @@ Decisión cautelar, habilitada por ley, fundada y proporcionada, que protege el 
 - **En simple:** Medida urgente para evitar daños mientras se investiga.
 - **No confundir con:** No es una sanción: no presupone que la infracción esté acreditada.
 - **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
+### medidas apropiadas
+
+Acciones legislativas, administrativas y de otra índole que el Estado debe adoptar para dar efectividad a los derechos reconocidos.
+
+- **En simple:** Lo que el Estado debe hacer para que un derecho se cumpla de verdad.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
 
 ### medidas cautelares personales
 
@@ -644,6 +789,27 @@ Obras hechas en una cosa para conservarla, aumentarla o embellecerla, que pueden
 - **En simple:** Son las obras o gastos que aumentan o conservan el valor de una cosa.
 - **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
 
+### mejoras útiles
+
+Mejoras que, sin ser indispensables, incrementan el valor venal de la cosa, con abono condicionado a la buena fe.
+
+- **En simple:** Obras que aumentan el valor de venta de la cosa.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+
+### mejoras voluptuarias
+
+Mejoras que consisten en objetos de lujo y recreo, sin aumento proporcionado del valor venal, que por regla general no se abonan.
+
+- **En simple:** Obras de lujo o adorno que casi no suben el valor.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+
+### memorando
+
+Documento interno y conciso que expone hechos, problema, análisis y recomendación.
+
+- **En simple:** Informe breve para decidir.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+
 ### memorando de análisis del caso
 
 Documento de trabajo que expone los hechos, las cuestiones jurídicas, las fuentes verificadas, el análisis, los riesgos y una recomendación para decidir la estrategia.
@@ -657,6 +823,13 @@ Documento interno, habitualmente estructurado en hechos, cuestión jurídica, an
 
 - **En simple:** Nota interna que resume un problema legal, las normas y los riesgos para que otro abogado decida.
 - **Módulos:** [73](../../curriculum/modulos/modulo-73.md)
+
+### memoria anual
+
+Relación anual de las actividades y gestión de una persona jurídica, que se presenta a sus miembros junto a los estados financieros.
+
+- **En simple:** Informe escrito sobre lo que hizo una entidad en el año.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
 ### memoria de prueba
 
@@ -728,6 +901,13 @@ Persona menor de edad que ha superado la edad de la infancia legal según el Có
 - **En simple:** Es un adolescente que la ley trata distinto a un niño pequeño: puede actuar con ciertos apoyos.
 - **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [23](../../curriculum/modulos/modulo-23.md)
 
+### menoscabo económico
+
+Desventaja patrimonial de un cónyuge que no pudo desarrollar actividad remunerada, o lo hizo en menor medida, por cuidar hijos u hogar.
+
+- **En simple:** Pérdida por haberse dedicado a la familia en vez de trabajar.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
 ### mensaje
 
 Iniciativa legislativa del Presidente de la República, distinta de la moción parlamentaria.
@@ -741,6 +921,14 @@ Las dos formas de iniciativa legislativa: el mensaje proviene del Presidente de 
 
 - **En simple:** El mensaje es un proyecto de ley que presenta el Presidente; la moción, uno que presentan parlamentarios.
 - **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
+### mera ausencia
+
+Primera fase de la desaparición de una persona, en que se ignora su paradero, se presume que vive y solo se resguardan sus intereses.
+
+- **En simple:** Etapa en que alguien desaparece y todavía se presume que puede estar vivo.
+- **No confundir con:** No confundir con la muerte presunta, que requiere declaración judicial.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
 ### mera expectativa
 
@@ -778,6 +966,13 @@ Concesión histórica de uso de aguas otorgada bajo regímenes anteriores, que e
 
 - **En simple:** Antiguo nombre de los permisos para usar agua dados antes del código vigente.
 - **Módulos:** [58](../../curriculum/modulos/modulo-58.md)
+
+### mérito ejecutivo
+
+Aptitud de un título para fundar una ejecución sin necesidad de declaración previa del derecho.
+
+- **En simple:** Que un documento permite cobrar sin volver a discutir.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
 ### mesa receptora de sufragios
 
@@ -899,6 +1094,14 @@ Base de cómputo formada por quienes integran actualmente un órgano colegiado y
 - **No confundir con:** Miembros presentes, que son solo quienes asisten; y el total de cargos previstos.
 - **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
 
+### migración societaria
+
+Traslado de una sociedad desde el régimen registral tradicional al registro electrónico simplificado, o a la inversa, sin crear una persona nueva.
+
+- **En simple:** Pasar una sociedad de un sistema de registro a otro.
+- **No confundir con:** transformación, que cambia el tipo social.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
+
 ### militante
 
 Persona inscrita en un partido político, sujeta a sus estatutos y a su régimen interno.
@@ -906,12 +1109,34 @@ Persona inscrita en un partido político, sujeta a sus estatutos y a su régimen
 - **En simple:** Persona afiliada a un partido político.
 - **Módulos:** [84](../../curriculum/modulos/modulo-84.md)
 
+### milla marina
+
+Unidad de longitud usada en navegación y en el Derecho del mar para delimitar los espacios marítimos.
+
+- **En simple:** Medida de distancia usada en el mar.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
+
 ### mina
 
 Yacimiento o conjunto de labores destinadas a explotar sustancias minerales; en derecho minero distingue entre la sustancia concesible y las no concesibles.
 
 - **En simple:** Lugar de donde se extraen minerales.
 - **Módulos:** [58](../../curriculum/modulos/modulo-58.md)
+
+### minijuicio
+
+Mecanismo en que las partes presentan de forma abreviada su caso ante representantes con poder de decisión, a veces con un asesor neutral, para luego negociar.
+
+- **En simple:** Cada lado muestra su caso en corto a sus jefes para que negocien.
+- **No confundir con:** juicio: no produce sentencia.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
+### mínimo del remate
+
+Valor desde el cual deben formularse las posturas, determinado según las bases.
+
+- **En simple:** Precio bajo el cual no se aceptan ofertas.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
 ### Ministerio de Defensa Nacional
 
@@ -990,6 +1215,13 @@ Medida de tendencia central que identifica la categoría o valor de mayor frecue
 - **En simple:** El valor que más se repite en un conjunto de datos.
 - **Módulos:** [93](../../curriculum/modulos/modulo-93.md)
 
+### modalidad
+
+Elemento, por regla general accidental, que altera el nacimiento, ejercicio o extinción de un derecho: condición, plazo o modo.
+
+- **En simple:** Cláusula que cambia los efectos normales de un acto, como un plazo.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md), [19](../../curriculum/modulos/modulo-19.md), [23](../../curriculum/modulos/modulo-23.md)
+
 ### modelo de cobro
 
 Esquema de honorarios: por hora, tarifa fija (flat fee), retainer mensual o éxito, según el tipo de asunto y la voluntad de las partes.
@@ -1031,6 +1263,13 @@ Hecho al que la ley atribuye la facultad de hacer adquirir el dominio: ocupació
 
 - **En simple:** Es la forma legal para llegar a ser dueño de algo.
 - **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+
+### monitoreo telemático
+
+Supervisión por medios tecnológicos del cumplimiento de medidas de prohibición de aproximación.
+
+- **En simple:** Control electrónico de que se respete una prohibición de acercarse.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
 
 ### monografía
 
@@ -1110,6 +1349,13 @@ Acción colectiva organizada que busca cambios en la sociedad y que puede utiliz
 
 - **En simple:** Grupo organizado que busca cambios sociales, a veces usando el Derecho.
 - **Módulos:** [92](../../curriculum/modulos/modulo-92.md)
+
+### mueble por anticipación
+
+Producto o accesorio de un inmueble que se reputa mueble antes de su separación, para constituir derechos en favor de otra persona.
+
+- **En simple:** Algo pegado a un inmueble que se trata como mueble antes de separarlo.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
 
 ### muerte encefálica
 

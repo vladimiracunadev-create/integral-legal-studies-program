@@ -14,13 +14,20 @@
 ---
 <!-- cabecera:fin -->
 
-[← I](letra-i.md) · [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md) · [L →](letra-l.md)
+[← I](letra-i.md) · [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md) · [K →](letra-k.md)
 
-[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
+[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [K](letra-k.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**67 términos**, con la versión simple y la técnica.
+**77 términos**, con la versión simple y la técnica.
+
+### jactancia
+
+Manifestación de quien se atribuye un derecho del que no está gozando, que permite exigirle que demande bajo sanción.
+
+- **En simple:** Andar diciendo que se tiene un derecho contra otro sin reclamarlo.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
 ### jefe de Estado y jefe de gobierno
 
@@ -169,6 +176,20 @@ Subprincipio de la proporcionalidad que exige que la medida sea apta para contri
 - **En simple:** Comprobar que la medida sirve para el fin buscado.
 - **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
+### juicio de menor cuantía
+
+Procedimiento declarativo abreviado para asuntos cuyo valor se sitúa en el tramo que la ley fija sobre la mínima cuantía.
+
+- **En simple:** Juicio civil de valor intermedio-bajo, con trámites más breves.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
+### juicio de mínima cuantía
+
+Procedimiento declarativo concentrado para los asuntos de menor valor que no tienen procedimiento especial.
+
+- **En simple:** Juicio civil de muy bajo valor, muy simplificado.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
 ### juicio de necesidad
 
 Subprincipio de la proporcionalidad que exige elegir la medida menos lesiva entre las igualmente idóneas.
@@ -199,6 +220,14 @@ Afirmación que atribuye valor o disvalor y cuya justificación exige explicitar
 - **No confundir con:** Con el juicio de hecho.
 - **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
+### juicio declarativo ordinario
+
+Procedimiento de conocimiento de aplicación general, en que se declara o reconoce un derecho discutido antes de poder exigir su ejecución.
+
+- **En simple:** Juicio donde primero se discute si el derecho existe.
+- **No confundir con:** No confundir con el juicio ejecutivo, que parte de un título.
+- **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
+
 ### juicio ejecutivo
 
 Procedimiento destinado a obtener el cumplimiento forzado de una obligación que consta en un título ejecutivo, mediante el requerimiento de pago y el embargo de bienes del deudor.
@@ -227,6 +256,13 @@ Procedimiento en que una cámara formula la acusación y otra la resuelve, por c
 - **En simple:** Proceso en que el parlamento acusa y juzga a una alta autoridad para sacarla del cargo.
 - **No confundir con:** Juicio penal: no impone por sí una pena.
 - **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
+### juicio propio del niño
+
+Aptitud del niño para formarse un criterio, presupuesto de su derecho a expresar opinión y a que sea tenida en cuenta.
+
+- **En simple:** Capacidad de formarse una opinión sobre lo que le afecta.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
 
 ### junta de accionistas
 
@@ -328,6 +364,13 @@ Competencia basada en el consentimiento de los Estados, expresado por compromiso
 - **En simple:** Los casos que puede resolver la Corte de La Haya, que dependen de que los Estados la acepten.
 - **Módulos:** [68](../../curriculum/modulos/modulo-68.md)
 
+### jurisdicción disciplinaria
+
+Facultad de los tribunales para sancionar las faltas de los funcionarios judiciales y de quienes actúan ante ellos.
+
+- **En simple:** Poder de los tribunales superiores para corregir la conducta de los jueces.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
 ### jurisdicción universal
 
 Principio que habilita a un Estado a investigar y sancionar crímenes de interés de toda la comunidad internacional, con independencia del lugar, la nacionalidad del autor o de las víctimas.
@@ -414,6 +457,14 @@ Valoración de la corrección de una decisión según las garantías, imparciali
 - **En simple:** Que el camino por el que se decide sea justo.
 - **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
 
+### justicia restaurativa
+
+Enfoque que aborda el daño o delito involucrando a afectados, responsables y comunidad para reconocerlo, repararlo y prevenir su repetición.
+
+- **En simple:** Enfoque que busca reparar el daño con quienes lo sufrieron y causaron.
+- **No confundir con:** justicia retributiva, centrada en el castigo.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
 ### justicia transicional
 
 Conjunto de mecanismos judiciales y no judiciales, como juicios, comisiones de verdad, reparaciones y reformas, para abordar violaciones masivas de derechos humanos tras un conflicto o régimen autoritario.
@@ -458,6 +509,20 @@ La interna verifica que la conclusión se siga lógicamente de las premisas. La 
 - **En simple:** Una decisión debe ser lógica por dentro y tener premisas bien fundadas por fuera.
 - **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
+### justo precio
+
+Valor de la cosa al tiempo del contrato, que sirve de referencia para determinar si hay lesión enorme.
+
+- **En simple:** El valor de la cosa al momento de la venta.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### justo temor
+
+Impresión fuerte que la fuerza debe causar en una persona de sano juicio, apreciada según sus circunstancias personales.
+
+- **En simple:** Miedo razonable considerando la edad, sexo y condición de quien lo sufre.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
 ### justo título
 
 Hecho o acto jurídico que por su naturaleza sirve para transferir el dominio.
@@ -485,6 +550,13 @@ Tribunal que resguarda las garantías del imputado en la etapa de investigación
 
 - **En simple:** Tribunal penal que controla que se respeten derechos durante la investigación.
 - **Módulos:** [79](../../curriculum/modulos/modulo-79.md)
+
+### juzgado de letras
+
+Tribunal ordinario unipersonal, a cargo de juez letrado, con competencia general en su territorio jurisdiccional.
+
+- **En simple:** El tribunal común de primera instancia con juez abogado.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### Juzgado de Letras del Trabajo
 

@@ -20,11 +20,11 @@ El Derecho usa varios lenguajes a la vez: el de sus conceptos, el del foro, el d
 
 | Glosario | Para quién | Qué contiene | Entradas |
 |---|---|---|:-:|
-| 📘 [Glosario simple](GLOSARIO_SIMPLE.md) | Quien empieza o es ajeno al Derecho | Definiciones en lenguaje cotidiano | 4.129 |
-| 📕 [Glosario jurídico](GLOSARIO_JURIDICO.md) | Estudiantes avanzados y profesionales | Definición técnica, confusiones y módulos | 4.129 |
+| 📘 [Glosario simple](GLOSARIO_SIMPLE.md) | Quien empieza o es ajeno al Derecho | Definiciones en lenguaje cotidiano | 4.872 |
+| 📕 [Glosario jurídico](GLOSARIO_JURIDICO.md) | Estudiantes avanzados y profesionales | Definición técnica, confusiones y módulos | 4.872 |
 | 🗣️ [Vocabulario forense](VOCABULARIO_FORENSE.md) | Quien lee expedientes o asiste a audiencias | Todas las expresiones del foro | 590 |
 | 🔀 [Conceptos frente a frente](glosarios/pares.md) | Quien repasa para una evaluación | Pares que se confunden y su diferencia | 205 |
-| ⚖️ [Se suelen confundir](glosarios/se-confunden.md) | Quien duda de un término | Con qué no confundir cada uno | 601 |
+| ⚖️ [Se suelen confundir](glosarios/se-confunden.md) | Quien duda de un término | Con qué no confundir cada uno | 760 |
 | 🔬 [Prueba, estadística y forense](glosarios/prueba-estadistica-forense.md) | Quien lee pericias | Prueba, cifras y ciencias forenses | 159 |
 | 🌐 [Inglés – español](glosarios/ingles.md) | Quien lee en inglés | Equivalencias y falsos amigos | 274 |
 | [📜 Latinismos](glosarios/latinismos.md) | Consulta rápida | Extracto del vocabulario forense | 98 |
@@ -35,7 +35,7 @@ El Derecho usa varios lenguajes a la vez: el de sus conceptos, el del foro, el d
 
 ## 🔎 Diccionario por letra
 
-[A](glosarios/letra-a.md) · [B](glosarios/letra-b.md) · [C](glosarios/letra-c.md) · [D](glosarios/letra-d.md) · [E](glosarios/letra-e.md) · [F](glosarios/letra-f.md) · [G](glosarios/letra-g.md) · [H](glosarios/letra-h.md) · [I](glosarios/letra-i.md) · [J](glosarios/letra-j.md) · [L](glosarios/letra-l.md) · [M](glosarios/letra-m.md) · [N](glosarios/letra-n.md) · [O](glosarios/letra-o.md) · [P](glosarios/letra-p.md) · [Q](glosarios/letra-q.md) · [R](glosarios/letra-r.md) · [S](glosarios/letra-s.md) · [T](glosarios/letra-t.md) · [U](glosarios/letra-u.md) · [V](glosarios/letra-v.md) · [Z](glosarios/letra-z.md)
+[A](glosarios/letra-a.md) · [B](glosarios/letra-b.md) · [C](glosarios/letra-c.md) · [D](glosarios/letra-d.md) · [E](glosarios/letra-e.md) · [F](glosarios/letra-f.md) · [G](glosarios/letra-g.md) · [H](glosarios/letra-h.md) · [I](glosarios/letra-i.md) · [J](glosarios/letra-j.md) · [K](glosarios/letra-k.md) · [L](glosarios/letra-l.md) · [M](glosarios/letra-m.md) · [N](glosarios/letra-n.md) · [O](glosarios/letra-o.md) · [P](glosarios/letra-p.md) · [Q](glosarios/letra-q.md) · [R](glosarios/letra-r.md) · [S](glosarios/letra-s.md) · [T](glosarios/letra-t.md) · [U](glosarios/letra-u.md) · [V](glosarios/letra-v.md) · [Z](glosarios/letra-z.md)
 
 ## 🧱 Por bloque
 
@@ -45,7 +45,7 @@ El mismo término puede cambiar de sentido según el área.
 |---|:-:|
 | [Bloque A · Fundamentos y método](glosarios/bloque-A.md) | 784 |
 | [Bloque B · Derecho público](glosarios/bloque-B.md) | 677 |
-| [Bloque C · Derecho privado y procesal civil](glosarios/bloque-C.md) | 588 |
+| [Bloque C · Derecho privado y procesal civil](glosarios/bloque-C.md) | 1.331 |
 | [Bloque D · Penal, investigación y ciencias forenses](glosarios/bloque-D.md) | 509 |
 | [Bloque E · Laboral, empresa y finanzas](glosarios/bloque-E.md) | 490 |
 | [Bloque F · Sectores regulados y especiales](glosarios/bloque-F.md) | 359 |

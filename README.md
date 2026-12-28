@@ -47,7 +47,7 @@ Fuente oficial y vigencia verificadas, jurisdicción siempre explícita, y la IA
 > **Es un programa de estudio. No sustituye carrera, habilitación ni asesoría jurídica**, y no atiende casos reales. Base: 02-10-2026.
 
 > [!NOTE]
-> **Estado honesto:** el temario completo (bloques, módulos y clases), las guías, las plantillas, las rutas y las herramientas están completos. **Los bloques [A](curriculum/bloques/A/README.md) (módulos 01–08, 122 clases) y [B](curriculum/bloques/B/README.md) (módulos 09–16, 160 clases) ya tienen sus 282 clases redactadas**, de al menos 5.000 palabras y con figuras. Son **borradores hechos con apoyo de IA, sin revisión experta**: la jurisprudencia y varias normas figuran como `PENDIENTE DE VERIFICAR`. Las clases de los otros bloques siguen `planificada`. Ver el [roadmap](ROADMAP.md).
+> **Estado honesto:** el temario completo (bloques, módulos y clases), las guías, las plantillas, las rutas y las herramientas están completos. **Los bloques [A](curriculum/bloques/A/README.md) (módulos 01–08, 122 clases), [B](curriculum/bloques/B/README.md) (módulos 09–16, 160 clases) y [C](curriculum/bloques/C/README.md) (módulos 17–29, 314 clases) ya tienen sus 596 clases redactadas**, de al menos 5.000 palabras y con figuras. Son **borradores hechos con apoyo de IA, sin revisión experta**: la jurisprudencia y varias normas figuran como `PENDIENTE DE VERIFICAR`. Las clases de los otros bloques siguen `planificada`. Ver el [roadmap](ROADMAP.md).
 
 ## 🎯 Qué es
 
@@ -314,7 +314,7 @@ El método completo está en la [guía del estudiante](docs/GUIA_DEL_ESTUDIANTE.
 | 🧭 [Carreras jurídicas](docs/CARRERAS_JURIDICAS.md) | Cómo llegar a ser abogado y a los cargos del Poder Judicial, con requisitos verificados en el Código Orgánico de Tribunales; el resto, `PENDIENTE DE VERIFICAR` |
 | 🤝 [Gestión de reuniones](docs/GESTION_DE_REUNIONES.md) | Tipos de reuniones del abogado (cliente, contraparte, peritos, testigos, equipo, previas a audiencia), con agenda, preparación, acta y seguimiento |
 | 🧾 [Licencias de software](docs/LICENCIAS_DE_SOFTWARE.md) | Los documentos legales de un programa, lo que dice la ley leída en Ley Chile y una lista de revisión |
-| 📖 [Glosarios](docs/GLOSARIO.md) | 4.129 términos y 590 expresiones: [simple](docs/GLOSARIO_SIMPLE.md), [jurídico](docs/GLOSARIO_JURIDICO.md), [vocabulario forense](docs/VOCABULARIO_FORENSE.md), diccionario por letra, por bloque, [conceptos frente a frente](docs/glosarios/pares.md), [inglés–español](docs/glosarios/ingles.md) y [prueba y ciencias forenses](docs/glosarios/prueba-estadistica-forense.md) |
+| 📖 [Glosarios](docs/GLOSARIO.md) | 4.872 términos y 590 expresiones: [simple](docs/GLOSARIO_SIMPLE.md), [jurídico](docs/GLOSARIO_JURIDICO.md), [vocabulario forense](docs/VOCABULARIO_FORENSE.md), diccionario por letra, por bloque, [conceptos frente a frente](docs/glosarios/pares.md), [inglés–español](docs/glosarios/ingles.md) y [prueba y ciencias forenses](docs/glosarios/prueba-estadistica-forense.md) |
 | 🧾 [Plantillas](templates/) | Clase, ficha de norma, ficha de sentencia, expediente, acta de reunión y declaración de uso de IA |
 | 👥 [Roles del sistema](data/roles.json) | Competencias, límites, documentos y fuentes de cada actor del sistema |
 | 🤖 [Agentes de apoyo](agents/README.md) | Ocho perfiles de texto, opcionales, para estudiar con IA con controles |

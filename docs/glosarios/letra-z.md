@@ -16,11 +16,11 @@
 
 [← V](letra-v.md) · [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md) · ⛔
 
-[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
+[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [K](letra-k.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**12 términos**, con la versión simple y la técnica.
+**13 términos**, con la versión simple y la técnica.
 
 ### zona afectada
 
@@ -35,6 +35,13 @@ Zona adyacente al mar territorial donde el Estado ejerce control sobre materias 
 
 - **En simple:** Franja de mar junto al mar territorial donde el Estado puede controlar algunas materias.
 - **Módulos:** [90](../../curriculum/modulos/modulo-90.md)
+
+### zona de acuerdo
+
+Intervalo de resultados que superan simultáneamente los puntos de retiro de todas las partes y dentro del cual es posible pactar.
+
+- **En simple:** Margen en que lo que uno acepta y lo que acepta el otro se cruzan.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### zona de catástrofe
 
