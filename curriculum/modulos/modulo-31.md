@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 31 · Ley penal y teoría del delito
+# Módulo 31 · Procesos especiales, recursos y ejecución
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,178 +16,180 @@
 
 ![Módulo 31](../../assets/modulos/modulo-31.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 29 clases (26 de contenido y 3 de cierre) · Clases 31-01–31-29 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 30 clases (27 de contenido y 3 de cierre) · Clases 31-01–31-30 · Jurisdicción principal: Chile
 
-[← Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 32 →](modulo-32.md)
+[← Módulo 30](modulo-30.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 32 →](modulo-32.md)
 
 ## 🎯 Objetivo
 
-Comprender los principios, la estructura del delito y las formas de intervención para analizar casos penales con método.
+Conocer los procedimientos especiales, los recursos procesales y la ejecución civil.
 
 ## 📖 De qué trata
 
-Presenta los fundamentos del Derecho penal: su función y límites, el principio de legalidad, la vigencia de la ley penal y la teoría del delito paso a paso, hasta la autoría, la participación y el concurso. Sirve para analizar si una conducta constituye delito y quién responde.
+Completa el proceso civil con lo que ocurre después de la sentencia o fuera del juicio ordinario: procedimientos especiales, recursos y cobro forzado de una deuda. Se estudia con casos FICTICIOS y con la fuente oficial como referencia.
 
-Este módulo es la base de todo el Derecho penal. Parte con la función y los fines del derecho penal y con el principio de legalidad y sus garantías: no hay delito ni pena sin ley previa, escrita y estricta. Se estudian la ley penal en el tiempo y en el espacio, la extradición y los límites a la facultad de castigar.
+Este módulo completa el recorrido del proceso civil con los procedimientos que no siguen el juicio ordinario, las vías para revisar una sentencia y la ejecución forzada. Empieza con el procedimiento sumario y otros procedimientos especiales (incluidos los juzgados de policía local), con los juicios de partición y con asuntos no contenciosos.
 
-El núcleo es la teoría del delito: el concepto analítico de delito y las escuelas dogmáticas, y luego cada categoría por separado: la conducta o acción, la tipicidad (con dolo, culpa y error de tipo), la antijuridicidad y sus causas de justificación (legítima defensa, estado de necesidad), y la culpabilidad con su imputabilidad y el error de prohibición.
+Luego se estudian los recursos: apelación, casación en la forma y en el fondo, recurso de hecho y revisión, con sus requisitos, plazos y efectos. Una parte importante se dedica al juicio ejecutivo: título ejecutivo, requerimiento, embargo, excepciones del ejecutado y cumplimiento incidental de la sentencia. Se ve cómo se realizan los bienes embargados, el remate judicial, la tasación y el cobro de costas.
 
-Se agregan temas que completan la figura: el iter criminis (de la preparación a la consumación), la autoría y participación, el concurso de delitos y de leyes, la responsabilidad penal de las personas jurídicas, los delitos de omisión, de peligro y de resultado, y las normas penales en blanco, que remiten a otra norma para completar el tipo y plantean el límite frente a la analogía. Es un módulo de lógica ordenada: sirve para analizar cualquier hecho y decidir si hay delito y quién responde. Todos los casos son FICTICIOS.
+El módulo enseña qué hacer cuando el deudor no paga y cuál es el camino judicial para exigirlo, y también cómo el deudor puede defenderse. Le sirve a quien quiere comprender cómo se cobra una deuda y cómo se defiende quien es ejecutado, y a quien estudia el proceso civil. Todos los casos son FICTICIOS.
 
 ![Recorrido de las clases del módulo 31](../../assets/modulos/modulo-31-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-No tiene prerrequisitos formales, aunque se beneficia de lo visto en Introducción al Derecho (legalidad, interpretación, fuentes) y en Lógica y argumentación. Abre un bloque distinto, el de Derecho penal, investigación y forense.
+Continúa directamente a Procesal civil: teoría general y juicio ordinario, de donde toma plazos, notificaciones, prueba y cosa juzgada. Sin eso, la ejecución parece un conjunto de trámites sueltos.
 
-Es el cimiento de Penas y consecuencias jurídicas del delito, de Derecho penal especial (donde se aplican las categorías a delitos concretos) y de los módulos de procesal penal, litigación y delitos económicos. Por eso se estudia primero, antes de ver cualquier delito o proceso.
+También se apoya en Obligaciones, porque el juicio ejecutivo parte de un crédito; en Derechos reales, por el embargo y la realización de bienes; y habilita a Medios alternativos y a las materias de insolvencia y de práctica profesional. Es el cierre del bloque procesal civil y el paso previo a las materias de insolvencia y de práctica.
 
 ## 🧰 Antes de empezar
 
-No requiere conocimientos previos de Derecho penal. Sí exige una mente ordenada: cada categoría tiene sus preguntas, y se responde en orden. Conviene tener una plantilla de análisis a mano y completarla en cada ejercicio.
+Conviene dominar antes los conceptos de demanda, notificación y prueba. En este módulo los plazos son críticos, y errar uno puede tener consecuencias graves; se verifican siempre en la fuente oficial vigente.
 
-Los casos son FICTICIOS y no describen hechos reales. Se tratan con la serenidad que exige la materia, evitando detalles sensacionalistas. Cuando un tema depende de una regla concreta, el texto vigente se verifica en la fuente oficial al desarrollar cada clase.
+Piensa el módulo como una pregunta práctica: «si alguien no paga lo que debe, ¿qué hago y en qué orden?». Tendrás que mantener una mirada doble: la del acreedor y la del deudor, porque cada trámite tiene su defensa. Los ejemplos son FICTICIOS.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-31-01"></a>
-- **31-01 · Función y fines del derecho penal** — Explica para qué existe el derecho penal y qué fines persigue, y por qué se lo considera la última herramienta del Estado. Sirve para entender por qué no todo conflicto debe terminar en una sanción penal.  
-  <sub>[← 30-18](modulo-30.md#clase-30-18) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-02 →](#clase-31-02)</sub>
+- **31-01 · [Procedimiento sumario 📄](../clases/31/31-01.md)** — Explica cuándo se usa este procedimiento más breve que el ordinario y cómo se tramita; las reglas vigentes se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 30-34](modulo-30.md#clase-30-34) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-02 →](#clase-31-02)</sub>
 <a id="clase-31-02"></a>
-- **31-02 · Principios limitadores del ius puniendi** — Presenta los límites que debe respetar el Estado cuando castiga, como la proporcionalidad, la última ratio y la dignidad de la persona. Sirve para evaluar si una respuesta penal es excesiva.  
-  <sub>[← 31-01](#clase-31-01) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-03 →](#clase-31-03)</sub>
+- **31-02 · [Procedimiento de menor cuantía y de mínima cuantía 📄](../clases/31/31-02.md)** — Presenta los procedimientos para asuntos de menor monto y cómo se diferencian.  
+  <sub>[← 31-01](#clase-31-01) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-03 →](#clase-31-03)</sub>
 <a id="clase-31-03"></a>
-- **31-03 · Principio de legalidad y sus garantías** — Enseña qué exige el principio de legalidad: que la conducta y su sanción estén descritas en una ley previa, escrita y precisa. Sirve para detectar castigos que no tienen base legal.  
-  <sub>[← 31-02](#clase-31-02) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-04 →](#clase-31-04)</sub>
+- **31-03 · [Juzgados de policía local: competencia y procedimiento 📄](../clases/31/31-03.md)** — Explica qué asuntos conocen estos juzgados y cómo funciona su procedimiento.  
+  <sub>[← 31-02](#clase-31-02) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-04 →](#clase-31-04)</sub>
 <a id="clase-31-04"></a>
-- **31-04 · Ley penal en el tiempo y retroactividad favorable** — Explica qué ley se aplica cuando cambia entre el hecho y el juicio, y por qué una ley posterior más favorable puede beneficiar a quien ya cometió el hecho. Sirve para resolver casos con normas que se modifican.  
-  <sub>[← 31-03](#clase-31-03) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-05 →](#clase-31-05)</sub>
+- **31-04 · [Procedimientos especiales en materia de arrendamiento 📄](../clases/31/31-04.md)** — Presenta los procedimientos para reclamar por contratos de arrendamiento. Sirve para saber qué vía usar.  
+  <sub>[← 31-03](#clase-31-03) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-05 →](#clase-31-05)</sub>
 <a id="clase-31-05"></a>
-- **31-05 · Ley penal en el espacio y extradición** — Estudia hasta dónde llega la ley penal chilena cuando el hecho ocurre en parte o del todo fuera del país, y qué es la extradición entre Estados. Sirve para ubicar qué tribunal y qué país pueden actuar.  
-  <sub>[← 31-04](#clase-31-04) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-06 →](#clase-31-06)</sub>
+- **31-05 · [Juicios de partición 📄](../clases/31/31-05.md)** — Explica cómo se dividen los bienes comunes por vía judicial. Se ilustra con una partición FICTICIA.  
+  <sub>[← 31-04](#clase-31-04) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-06 →](#clase-31-06)</sub>
 <a id="clase-31-06"></a>
-- **31-06 · Interpretación de la ley penal y analogía** — Enseña cómo se interpreta una norma penal y por qué la analogía que perjudica a la persona está prohibida. Sirve para distinguir una interpretación válida de una ampliación indebida del delito.  
-  <sub>[← 31-05](#clase-31-05) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-07 →](#clase-31-07)</sub>
+- **31-06 · [Procedimientos no contenciosos o actos judiciales no contenciosos 📄](../clases/31/31-06.md)** — Presenta los trámites en que no hay conflicto entre partes y el juez interviene a petición de una persona.  
+  <sub>[← 31-05](#clase-31-05) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-07 →](#clase-31-07)</sub>
 <a id="clase-31-07"></a>
-- **31-07 · Concepto analítico de delito y escuelas dogmáticas** — Presenta los pasos con que se analiza un delito (conducta, tipicidad, antijuridicidad y culpabilidad) y cómo las escuelas dogmáticas los ordenan de distinta manera. Sirve para tener un método de análisis de casos.  
-  <sub>[← 31-06](#clase-31-06) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-08 →](#clase-31-08)</sub>
+- **31-07 · [Procedimientos especiales: interdictos, jactancia, juicio de cuentas y juicio de hacienda 📄](../clases/31/31-07.md)** — Presenta estas figuras especiales y para qué sirve cada una; su vigencia se verifica en la fuente oficial al desarrollar la clase.  
+  <sub>[← 31-06](#clase-31-06) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-08 →](#clase-31-08)</sub>
 <a id="clase-31-08"></a>
-- **31-08 · La conducta: acción, omisión y voluntad** — Explica qué conductas importan al derecho penal y por qué los pensamientos, los reflejos o la fuerza irresistible no cuentan como acción. Incluye cuándo no hacer algo equivale a una conducta penal.  
-  <sub>[← 31-07](#clase-31-07) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-09 →](#clase-31-09)</sub>
+- **31-08 · [Recurso de reposición 📄](../clases/31/31-08.md)** — Explica qué resoluciones puede pedirse reconsiderar al mismo juez y en qué plazo.  
+  <sub>[← 31-07](#clase-31-07) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-09 →](#clase-31-09)</sub>
 <a id="clase-31-09"></a>
-- **31-09 · Tipicidad: elementos objetivos y subjetivos del tipo** — Enseña a separar lo que el tipo penal describe (autor, acción, resultado, objeto) de lo que la persona sabía y quería. Sirve para comprobar si un hecho calza con la descripción legal.  
-  <sub>[← 31-08](#clase-31-08) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-10 →](#clase-31-10)</sub>
+- **31-09 · [Recurso de apelación 📄](../clases/31/31-09.md)** — Explica cómo se pide revisión a un tribunal superior y qué se puede discutir.  
+  <sub>[← 31-08](#clase-31-08) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-10 →](#clase-31-10)</sub>
 <a id="clase-31-10"></a>
-- **31-10 · Causalidad e imputación objetiva** — Estudia cuándo un resultado puede atribuirse a una conducta: primero el vínculo causal y luego el riesgo jurídicamente relevante creado. Sirve para no culpar a alguien por resultados que no le son atribuibles.  
-  <sub>[← 31-09](#clase-31-09) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-11 →](#clase-31-11)</sub>
+- **31-10 · [Recurso de casación en la forma 📄](../clases/31/31-10.md)** — Presenta los vicios de forma que permiten anular una sentencia. Sirve para entender los límites de este recurso.  
+  <sub>[← 31-09](#clase-31-09) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-11 →](#clase-31-11)</sub>
 <a id="clase-31-11"></a>
-- **31-11 · Dolo: clases y prueba** — Explica qué es actuar con dolo, es decir, conociendo y queriendo el hecho, y cuáles son sus clases. Enseña cómo se infiere desde lo que la persona hizo y dijo, porque la mente no se ve.  
-  <sub>[← 31-10](#clase-31-10) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-12 →](#clase-31-12)</sub>
+- **31-11 · [Recurso de casación en el fondo 📄](../clases/31/31-11.md)** — Presenta cómo se impugna una sentencia por error de derecho. Se explican su finalidad y sus requisitos.  
+  <sub>[← 31-10](#clase-31-10) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-12 →](#clase-31-12)</sub>
 <a id="clase-31-12"></a>
-- **31-12 · Culpa o imprudencia y cuasidelito** — Compara la culpa o imprudencia (infringir un deber de cuidado sin querer el daño) con el dolo, y explica el cuasidelito. Sirve para entender por qué un accidente puede ser o no punible.  
-  <sub>[← 31-11](#clase-31-11) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-13 →](#clase-31-13)</sub>
+- **31-12 · [Recurso de queja y de revisión 📄](../clases/31/31-12.md)** — Explica el recurso de queja, que se dirige contra faltas o abusos graves de los jueces, y nombra el de revisión solo como idea general; el de revisión se estudia con detalle en su propia clase.  
+  <sub>[← 31-11](#clase-31-11) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-13 →](#clase-31-13)</sub>
 <a id="clase-31-13"></a>
-- **31-13 · Error de tipo y error de prohibición** — Compara el error sobre los elementos del hecho con el error sobre si la conducta está prohibida y explica qué efecto tiene cada uno. Sirve para saber cuándo desconocer algo elimina o rebaja la responsabilidad.  
-  <sub>[← 31-12](#clase-31-12) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-14 →](#clase-31-14)</sub>
+- **31-13 · [Juicio ejecutivo: título ejecutivo y requerimiento 📄](../clases/31/31-13.md)** — Explica qué es un título que permite cobrar y cómo se inicia el cobro. Se ve un ejemplo FICTICIO.  
+  <sub>[← 31-12](#clase-31-12) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-14 →](#clase-31-14)</sub>
 <a id="clase-31-14"></a>
-- **31-14 · Antijuridicidad y causas de justificación** — Explica qué significa que una conducta típica sea contraria a Derecho y cómo las causas de justificación la vuelven permitida. Sirve para entender la lógica común de todas ellas antes de verlas una por una.  
-  <sub>[← 31-13](#clase-31-13) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-15 →](#clase-31-15)</sub>
+- **31-14 · [Preparación de la vía ejecutiva y medidas prejudiciales ejecutivas 📄](../clases/31/31-14.md)** — Presenta trámites previos para preparar un cobro ejecutivo y asegurar bienes.  
+  <sub>[← 31-13](#clase-31-13) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-15 →](#clase-31-15)</sub>
 <a id="clase-31-15"></a>
-- **31-15 · Legítima defensa y estado de necesidad** — Estudia los requisitos de la legítima defensa y del estado de necesidad, y cómo se diferencian: una responde a una agresión, la otra a un peligro. Sirve para evaluar con rigor casos de reacción frente a un riesgo.  
-  <sub>[← 31-14](#clase-31-14) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-16 →](#clase-31-16)</sub>
+- **31-15 · [Excepciones del juicio ejecutivo 📄](../clases/31/31-15.md)** — Presenta las defensas con que puede oponerse el deudor ejecutado y el plazo para hacerlo; se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 31-14](#clase-31-14) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-16 →](#clase-31-16)</sub>
 <a id="clase-31-16"></a>
-- **31-16 · Cumplimiento de un deber y ejercicio legítimo de un derecho** — Explica cuándo obrar en cumplimiento de un deber o en ejercicio de un derecho deja de ser delito, y dónde están sus límites. Sirve para analizar, por ejemplo, la actuación de funcionarios, siempre con casos FICTICIO.  
-  <sub>[← 31-15](#clase-31-15) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-17 →](#clase-31-17)</sub>
+- **31-16 · [Embargo y bienes inembargables 📄](../clases/31/31-16.md)** — Explica cómo se afectan bienes del deudor para asegurar el pago y cuáles la ley no permite embargar, con ejemplos FICTICIOS.  
+  <sub>[← 31-15](#clase-31-15) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-17 →](#clase-31-17)</sub>
 <a id="clase-31-17"></a>
-- **31-17 · Culpabilidad e imputabilidad** — Enseña qué es el reproche personal al autor y qué condiciones lo hacen posible, como la capacidad de comprender y de decidir. Sirve para entender por qué algunas personas no pueden ser penadas por un hecho típico.  
-  <sub>[← 31-16](#clase-31-16) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-18 →](#clase-31-18)</sub>
+- **31-17 · [Realización de bienes embargados 📄](../clases/31/31-17.md)** — Presenta las formas generales de convertir en dinero los bienes embargados y quiénes intervienen, antes de entrar al detalle de la subasta.  
+  <sub>[← 31-16](#clase-31-16) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-18 →](#clase-31-18)</sub>
 <a id="clase-31-18"></a>
-- **31-18 · Exigibilidad de otra conducta y causales de exculpación** — Estudia los casos en que, aunque el hecho sea típico y antijurídico, no se puede exigir a la persona otra conducta, como en ciertas situaciones de miedo insuperable. Sirve para distinguir exculpar de justificar.  
-  <sub>[← 31-17](#clase-31-17) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-19 →](#clase-31-19)</sub>
+- **31-18 · [Tercerías 📄](../clases/31/31-18.md)** — Explica cómo un tercero ajeno a la deuda reclama derechos sobre los bienes embargados y qué tipos de tercería existen; se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 31-17](#clase-31-17) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-19 →](#clase-31-19)</sub>
 <a id="clase-31-19"></a>
-- **31-19 · Iter criminis: tentativa y delito frustrado** — Explica las etapas de un delito desde la idea hasta su consumación, y cómo el castigo varía entre tentativa, delito frustrado y delito consumado. Sirve para saber desde cuándo interviene el derecho penal.  
-  <sub>[← 31-18](#clase-31-18) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-20 →](#clase-31-20)</sub>
+- **31-19 · [Cumplimiento incidental de la sentencia 📄](../clases/31/31-19.md)** — Explica cómo se hace cumplir una sentencia civil dentro del mismo proceso. Sirve para ver el paso del fallo a su cumplimiento.  
+  <sub>[← 31-18](#clase-31-18) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-20 →](#clase-31-20)</sub>
 <a id="clase-31-20"></a>
-- **31-20 · Desistimiento y actos preparatorios** — Estudia cuándo los actos preparatorios no se castigan y cuándo la ley los sanciona de forma excepcional, y qué efecto tiene que la persona abandone voluntariamente el intento. Sirve para ubicar el límite de la intervención penal.  
-  <sub>[← 31-19](#clase-31-19) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-21 →](#clase-31-21)</sub>
+- **31-20 · [Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer 📄](../clases/31/31-20.md)** — Presenta las medidas con que se exige cumplir obligaciones que no consisten en pagar dinero y qué puede pedir el acreedor si el deudor no cumple.  
+  <sub>[← 31-19](#clase-31-19) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-21 →](#clase-31-21)</sub>
 <a id="clase-31-21"></a>
-- **31-21 · Autoría, coautoría y autoría mediata** — Distingue a quien realiza el hecho, a quienes lo realizan juntos y a quien se vale de otra persona como instrumento. Sirve para atribuir responsabilidad principal en hechos con varias personas.  
-  <sub>[← 31-20](#clase-31-20) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-22 →](#clase-31-22)</sub>
+- **31-21 · [Recurso de hecho 📄](../clases/31/31-21.md)** — Explica este recurso para el caso en que el tribunal niega otro recurso que la parte considera procedente; las reglas se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 31-20](#clase-31-20) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-22 →](#clase-31-22)</sub>
 <a id="clase-31-22"></a>
-- **31-22 · Participación: inducción, cooperación y encubrimiento** — Estudia las formas de participar en un hecho ajeno, como inducir, cooperar o encubrir, y por qué se distinguen de la autoría. Sirve para medir el grado de responsabilidad de cada interviniente.  
-  <sub>[← 31-21](#clase-31-21) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-23 →](#clase-31-23)</sub>
+- **31-22 · [Recurso de revisión de sentencias firmes: causales y tramitación 📄](../clases/31/31-22.md)** — Estudia en detalle cuándo puede pedirse revisar una sentencia ya firme, qué causales lo permiten y cómo se tramita; las causales exactas se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 31-21](#clase-31-21) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-23 →](#clase-31-23)</sub>
 <a id="clase-31-23"></a>
-- **31-23 · Concurso de delitos y concurso aparente de leyes** — Explica qué ocurre cuando un hecho o varios hechos pueden encajar en más de una norma penal. Enseña a decidir si hay uno o varios delitos y cuántas penas se consideran, sin sancionar dos veces lo mismo.  
-  <sub>[← 31-22](#clase-31-22) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-24 →](#clase-31-24)</sub>
+- **31-23 · [Remate judicial: bases, subasta y adjudicación como actuación procesal 📄](../clases/31/31-23.md)** — Se centra en la subasta como actuación procesal: elaboración de las bases, publicidad, desarrollo del remate y adjudicación, con un ejemplo FICTICIO.  
+  <sub>[← 31-22](#clase-31-22) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-24 →](#clase-31-24)</sub>
 <a id="clase-31-24"></a>
-- **31-24 · Responsabilidad penal de las personas jurídicas** — Presenta cuándo una empresa u otra persona jurídica puede responder penalmente y por qué delitos, con ejemplos FICTICIO. Sirve para comprender la responsabilidad de la organización y no solo la de sus integrantes; el catálogo exacto se verifica en la fuente oficial.  
-  <sub>[← 31-23](#clase-31-23) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-25 →](#clase-31-25)</sub>
+- **31-24 · [Apremios y desacato en la ejecución: comparación con el contempt estadounidense 📄](../clases/31/31-24.md)** — Compara cómo se sanciona el incumplimiento de una orden judicial en Chile con el desacato (contempt) del sistema estadounidense, aclarando que la comparación no importa reglas ajenas al Derecho chileno.  
+  <sub>[← 31-23](#clase-31-23) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-25 →](#clase-31-25)</sub>
 <a id="clase-31-25"></a>
-- **31-25 · Delitos de omisión, de peligro y de resultado: clasificación** — Clasifica los delitos según se castigue no hacer algo, poner en riesgo o producir un daño efectivo, y explica por qué esa clasificación cambia la prueba. Sirve para elegir las preguntas correctas al analizar un caso.  
-  <sub>[← 31-24](#clase-31-24) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-26 →](#clase-31-26)</sub>
+- **31-25 · [Tasación y cobro de costas procesales 📄](../clases/31/31-25.md)** — Explica cómo se determinan y se cobran los gastos del proceso; los criterios se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 31-24](#clase-31-24) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-26 →](#clase-31-26)</sub>
 <a id="clase-31-26"></a>
-- **31-26 · Normas penales en blanco, remisiones y completación de tipos: límites frente a la analogía** — Estudia las normas penales que dejan parte de la descripción a otra norma de menor rango o a otra regulación, y los límites que impone la legalidad. Sirve para saber cuándo esa remisión es admisible y cuándo se acerca a la analogía prohibida.  
-  <sub>[← 31-25](#clase-31-25) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-27 →](#clase-31-27)</sub>
+- **31-26 · [Liquidación de obligaciones, reajustes e intereses en la ejecución 📄](../clases/31/31-26.md)** — Explica cómo se calculan las deudas al momento de cobrar. Se hace un cálculo FICTICIO simple.  
+  <sub>[← 31-25](#clase-31-25) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-27 →](#clase-31-27)</sub>
 <a id="clase-31-27"></a>
-- **31-27 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 31-26](#clase-31-26) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-28 →](#clase-31-28)</sub>
+- **31-27 · [Diligencias de ejecución: remate, lanzamiento, embargo y retiro de bienes 📄](../clases/31/31-27.md)** — Enseña las actuaciones materiales de la ejecución (embargo, retiro de bienes, lanzamiento) y quiénes intervienen en cada una, con un caso FICTICIO; el remate tiene su propia clase.  
+  <sub>[← 31-26](#clase-31-26) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-28 →](#clase-31-28)</sub>
 <a id="clase-31-28"></a>
-- **31-28 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 31-27](#clase-31-27) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-29 →](#clase-31-29)</sub>
+- **31-28 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/31/31-28.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 31-27](#clase-31-27) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-29 →](#clase-31-29)</sub>
 <a id="clase-31-29"></a>
-- **31-29 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 31-28](#clase-31-28) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [32-01 →](modulo-32.md#clase-32-01)</sub>
+- **31-29 · [Evaluación aplicada 📄](../clases/31/31-29.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 31-28](#clase-31-28) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [31-30 →](#clase-31-30)</sub>
+<a id="clase-31-30"></a>
+- **31-30 · [Integración y control de vigencia 📄](../clases/31/31-30.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 31-29](#clase-31-29) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque C](../bloques/C/README.md) · [32-01 →](modulo-32.md#clase-32-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Principio de legalidad
+### Título ejecutivo
 
-No hay delito ni pena sin ley previa, escrita y estricta. Es una garantía frente al poder del Estado: nadie puede ser castigado por algo que no estaba claramente descrito antes.
+Es un documento al que la ley da fuerza para exigir el pago sin pasar por un juicio largo. Como un pagaré FICTICIO: si cumple los requisitos, abre la vía rápida.
 
-### Estructura del delito
+### Embargo
 
-Un hecho es delito si es típico (encaja en la descripción legal), antijurídico (no está justificado) y culpable (se puede reprochar a su autor). Es como pasar por tres puertas sucesivas.
+Es la medida por la cual ciertos bienes del deudor quedan afectos al pago de la deuda. No es sinónimo de perder el bien, sino de asegurarlo para su eventual realización.
 
-### Dolo y culpa
+### Excepciones del ejecutado
 
-En el dolo hay conocimiento y voluntad de realizar el hecho; en la culpa hay infracción a un deber de cuidado. Cambian el análisis y suelen cambiar la pena.
+Son las defensas que el deudor puede oponer en el juicio ejecutivo. Tienen causas y plazos limitados.
 
-### Causas de justificación y de exculpación
+### Recursos
 
-Las primeras (como la legítima defensa) hacen lícito el hecho; las segundas permiten no reprochar al autor. Se distinguen por su fundamento y consecuencias.
+Son los medios para pedir que se revise una resolución: apelación, casación y otros. Cada uno tiene objetivos, requisitos y plazos propios.
 
-### Iter criminis
+### Remate
 
-Es el camino del delito: idea, preparación, tentativa y consumación. Permite saber desde cuándo hay responsabilidad y con qué grado.
+Es la venta pública y forzada de bienes embargados para pagar la deuda. Tiene reglas de publicidad, postura y adjudicación.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que todo hecho dañino es delito | Solo lo son los hechos que la ley tipifica. |
-| Confundir dolo con motivo | El dolo es conocimiento y voluntad del hecho; el motivo es la razón personal. |
-| Pensar que la legítima defensa es libre | Tiene requisitos estrictos y proporcionalidad. |
-| Ignorar el error | El error de tipo y de prohibición tienen efectos distintos. |
-| Confundir autor con partícipe | Hay reglas diferentes para autoría, coautoría, inducción y cooperación. |
-| Aplicar una ley penal posterior sin analizar la retroactividad | Hay reglas sobre aplicación temporal que deben revisarse en la norma vigente. |
+| Creer que cualquier papel es título ejecutivo | Solo lo son los que la ley señala y que cumplen requisitos. |
+| Apelar fuera de plazo | Los plazos de los recursos son breves y se verifican en la fuente oficial. |
+| Confundir casación con apelación | Tienen causales y finalidades distintas. |
+| Olvidar las excepciones del deudor | Quien ejecuta debe prever las defensas posibles. |
+| Pensar que el embargo extingue la deuda | Solo asegura bienes; la deuda se paga con el producto de su realización. |
+| Pensar que el remate es informal | Tiene reglas estrictas de publicidad y de procedimiento. |
 
 ## ✅ Al terminar podrás
 
-- Explicarás la función del Derecho penal y el principio de legalidad.
-- Aplicarás la ley penal en el tiempo y en el espacio.
-- Analizarás un caso ficticio en tipicidad, antijuridicidad y culpabilidad.
-- Distinguirás dolo, culpa y las clases de error.
-- Identificarás causas de justificación y exculpación.
-- Distinguirás tentativa y consumación, y autoría y participación.
-- Resolverás concursos de delitos y de leyes.
+- Distinguirás el procedimiento ordinario de los procedimientos especiales.
+- Explicarás los recursos principales y su finalidad.
+- Seguirás las etapas de un juicio ejecutivo ficticio.
+- Reconocerás las excepciones que puede oponer el ejecutado.
+- Describirás cómo se embarga y se realiza un bien.
+- Entenderás el cumplimiento de sentencias y el cobro de costas.
 
 ## 📚 Cómo estudiar el módulo
 
-Crea una plantilla de análisis de siete preguntas: ¿hay acción?, ¿es típica?, ¿hay dolo o culpa?, ¿es antijurídica?, ¿es culpable?, ¿en qué etapa?, ¿quién responde? Aplícala en cada caso FICTICIO. Con la repetición, el análisis se vuelve natural.
+Haz dos esquemas: uno de recursos (cuál, contra qué resolución, ante quién, plazo en la fuente oficial) y otro del juicio ejecutivo (título, requerimiento, embargo, excepciones, remate, pago). Hazlos desde el punto de vista del acreedor y luego desde el del deudor.
 
-Alterna sesiones teóricas con casos breves: una riña inventada, un accidente imaginario, una amenaza ficticia. Usa el laboratorio para ejercicios guiados, sobre todo con errores de orden (por ejemplo, discutir la culpabilidad antes de saber si el hecho es típico), y la evaluación de cierre para comprobar que sigues la secuencia del análisis. Para normas y artículos, consulta la fuente oficial con fecha de consulta; no cites de memoria.
+Con un pagaré FICTICIO, recorre todo el camino de cobro. Luego plantea tres excepciones posibles y analiza cómo se contestarían. Usa el laboratorio para reproducir estos pasos y la evaluación de cierre para comprobar que distingues recursos y etapas. Verifica los textos y los plazos en la fuente oficial, con fecha de consulta.
 
 ## 🏛️ Fuentes del módulo
 
@@ -195,19 +197,18 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Penal y leyes penales con texto actualizado, para citar cada norma con su publicación, vigencia y fecha de consulta. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales penales y sentencias, para ver cómo se aplican la tipicidad y la culpabilidad con tribunal, rol y fecha. |
-| [Ministerio Público · Fiscalía de Chile](https://www.fiscaliadechile.cl) | Persecución penal y organización del Ministerio Público. |
-| [Defensoría Penal Pública](https://www.dpp.cl) | Defensa penal y garantías. |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Política penal e información institucional. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Organización de tribunales civiles y de policía local. |
+| [Oficina Judicial Virtual](https://oficinajudicialvirtual.pjud.cl) | Tramitación electrónica de causas. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Normas procesales y de ejecución con texto actualizado. |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas del sector justicia; las reglas de ejecución se consultan en Ley Chile. |
 
 ## 🔗 Dónde encaja
 
-Este módulo pertenece al [bloque D](../bloques/D/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+Este módulo pertenece al [bloque C](../bloques/C/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
 
 ## 🧩 Prerrequisitos
 
-Ninguno.
+- [Módulo 30 · Procesal civil: teoría general y juicio ordinario](modulo-30.md)
 
 ## 📚 Clases
 
@@ -215,113 +216,181 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 31-01 | Función y fines del derecho penal | contenido | planificada |
-| 31-02 | Principios limitadores del ius puniendi | contenido | planificada |
-| 31-03 | Principio de legalidad y sus garantías | contenido | planificada |
-| 31-04 | Ley penal en el tiempo y retroactividad favorable | contenido | planificada |
-| 31-05 | Ley penal en el espacio y extradición | contenido | planificada |
-| 31-06 | Interpretación de la ley penal y analogía | contenido | planificada |
-| 31-07 | Concepto analítico de delito y escuelas dogmáticas | contenido | planificada |
-| 31-08 | La conducta: acción, omisión y voluntad | contenido | planificada |
-| 31-09 | Tipicidad: elementos objetivos y subjetivos del tipo | contenido | planificada |
-| 31-10 | Causalidad e imputación objetiva | contenido | planificada |
-| 31-11 | Dolo: clases y prueba | contenido | planificada |
-| 31-12 | Culpa o imprudencia y cuasidelito | contenido | planificada |
-| 31-13 | Error de tipo y error de prohibición | contenido | planificada |
-| 31-14 | Antijuridicidad y causas de justificación | contenido | planificada |
-| 31-15 | Legítima defensa y estado de necesidad | contenido | planificada |
-| 31-16 | Cumplimiento de un deber y ejercicio legítimo de un derecho | contenido | planificada |
-| 31-17 | Culpabilidad e imputabilidad | contenido | planificada |
-| 31-18 | Exigibilidad de otra conducta y causales de exculpación | contenido | planificada |
-| 31-19 | Iter criminis: tentativa y delito frustrado | contenido | planificada |
-| 31-20 | Desistimiento y actos preparatorios | contenido | planificada |
-| 31-21 | Autoría, coautoría y autoría mediata | contenido | planificada |
-| 31-22 | Participación: inducción, cooperación y encubrimiento | contenido | planificada |
-| 31-23 | Concurso de delitos y concurso aparente de leyes | contenido | planificada |
-| 31-24 | Responsabilidad penal de las personas jurídicas | contenido | planificada |
-| 31-25 | Delitos de omisión, de peligro y de resultado: clasificación | contenido | planificada |
-| 31-26 | Normas penales en blanco, remisiones y completación de tipos: límites frente a la analogía | contenido | planificada |
-| 31-27 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 31-28 | Evaluación aplicada | cierre | planificada |
-| 31-29 | Integración y control de vigencia | cierre | planificada |
+| 31-01 | [Procedimiento sumario](../clases/31/31-01.md) | contenido | borrador |
+| 31-02 | [Procedimiento de menor cuantía y de mínima cuantía](../clases/31/31-02.md) | contenido | borrador |
+| 31-03 | [Juzgados de policía local: competencia y procedimiento](../clases/31/31-03.md) | contenido | borrador |
+| 31-04 | [Procedimientos especiales en materia de arrendamiento](../clases/31/31-04.md) | contenido | borrador |
+| 31-05 | [Juicios de partición](../clases/31/31-05.md) | contenido | borrador |
+| 31-06 | [Procedimientos no contenciosos o actos judiciales no contenciosos](../clases/31/31-06.md) | contenido | borrador |
+| 31-07 | [Procedimientos especiales: interdictos, jactancia, juicio de cuentas y juicio de hacienda](../clases/31/31-07.md) | contenido | borrador |
+| 31-08 | [Recurso de reposición](../clases/31/31-08.md) | contenido | borrador |
+| 31-09 | [Recurso de apelación](../clases/31/31-09.md) | contenido | borrador |
+| 31-10 | [Recurso de casación en la forma](../clases/31/31-10.md) | contenido | borrador |
+| 31-11 | [Recurso de casación en el fondo](../clases/31/31-11.md) | contenido | borrador |
+| 31-12 | [Recurso de queja y de revisión](../clases/31/31-12.md) | contenido | borrador |
+| 31-13 | [Juicio ejecutivo: título ejecutivo y requerimiento](../clases/31/31-13.md) | contenido | borrador |
+| 31-14 | [Preparación de la vía ejecutiva y medidas prejudiciales ejecutivas](../clases/31/31-14.md) | contenido | borrador |
+| 31-15 | [Excepciones del juicio ejecutivo](../clases/31/31-15.md) | contenido | borrador |
+| 31-16 | [Embargo y bienes inembargables](../clases/31/31-16.md) | contenido | borrador |
+| 31-17 | [Realización de bienes embargados](../clases/31/31-17.md) | contenido | borrador |
+| 31-18 | [Tercerías](../clases/31/31-18.md) | contenido | borrador |
+| 31-19 | [Cumplimiento incidental de la sentencia](../clases/31/31-19.md) | contenido | borrador |
+| 31-20 | [Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer](../clases/31/31-20.md) | contenido | borrador |
+| 31-21 | [Recurso de hecho](../clases/31/31-21.md) | contenido | borrador |
+| 31-22 | [Recurso de revisión de sentencias firmes: causales y tramitación](../clases/31/31-22.md) | contenido | borrador |
+| 31-23 | [Remate judicial: bases, subasta y adjudicación como actuación procesal](../clases/31/31-23.md) | contenido | borrador |
+| 31-24 | [Apremios y desacato en la ejecución: comparación con el contempt estadounidense](../clases/31/31-24.md) | contenido | borrador |
+| 31-25 | [Tasación y cobro de costas procesales](../clases/31/31-25.md) | contenido | borrador |
+| 31-26 | [Liquidación de obligaciones, reajustes e intereses en la ejecución](../clases/31/31-26.md) | contenido | borrador |
+| 31-27 | [Diligencias de ejecución: remate, lanzamiento, embargo y retiro de bienes](../clases/31/31-27.md) | contenido | borrador |
+| 31-28 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/31/31-28.md) | cierre | borrador |
+| 31-29 | [Evaluación aplicada](../clases/31/31-29.md) | cierre | borrador |
+| 31-30 | [Integración y control de vigencia](../clases/31/31-30.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
-60 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+125 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
 
-- **[actos preparatorios](../../docs/glosarios/letra-a.md):** Son los pasos previos, como planear o conseguir herramientas, que normalmente no se castigan.
-- **[analogía in malam partem](../../docs/glosarios/letra-a.md):** Aplicar una ley penal a un caso parecido que la ley no menciona, perjudicando al acusado. Está prohibido.
-- **[antijuridicidad](../../docs/glosarios/letra-a.md):** Es que el hecho, además de calzar con un delito, sea contrario al derecho en general, es decir, que no exista un permiso que lo autorice.
-- **[autoría](../../docs/glosarios/letra-a.md):** Autor es quien realiza el delito y tiene dominio de lo que ocurre.
-- **[autoría mediata](../../docs/glosarios/letra-a.md):** Es cuando alguien comete un delito usando a otra persona como un instrumento.
-- **[bien jurídico](../../docs/glosarios/letra-b.md):** Es lo que la ley quiere proteger al castigar un delito, como la vida, la libertad, la propiedad o la fe pública.
-- **[causa de exculpación](../../docs/glosarios/letra-c.md):** Situaciones extremas en las que el hecho sigue siendo ilícito, pero no se puede exigir a la persona que actuara de otra forma.
-- **[causa de justificación](../../docs/glosarios/letra-c.md):** Es una situación en que la ley permite hacer algo que normalmente sería delito.
-- **[circunstancia eximente](../../docs/glosarios/letra-c.md):** Es una situación que impide que el acusado sea castigado, aunque haya realizado el hecho.
-- **[coautoría](../../docs/glosarios/letra-c.md):** Son varias personas que cometen juntas el delito, repartiéndose las tareas.
-- **[cómplice](../../docs/glosarios/letra-c.md):** Es quien ayuda a cometer el delito, pero sin ser su autor principal.
-- **[concurso aparente de leyes](../../docs/glosarios/letra-c.md):** Es cuando parece que varias leyes penales se aplican, pero en realidad solo una corresponde.
-- **[concurso de delitos](../../docs/glosarios/letra-c.md):** Es cuando una misma persona comete varios delitos y la ley decide cómo se suman o se combinan las penas.
-- **[concurso ideal](../../docs/glosarios/letra-c.md):** Es cuando un solo hecho constituye dos o más delitos a la vez.
-- **[concurso real](../../docs/glosarios/letra-c.md):** Son varios hechos distintos que constituyen varios delitos, juzgados juntos.
-- **[crimen, simple delito y falta](../../docs/glosarios/letra-c.md):** Son las tres categorías de gravedad de los hechos castigados: de más grave a menos grave.
-- **[cuasidelito](../../docs/glosarios/letra-c.md):** Es un delito cometido sin intención de causar el daño, por descuido o imprudencia.
-- **[culpa o imprudencia](../../docs/glosarios/letra-c.md):** Es causar un daño sin querer, pero por descuido: no tomar el cuidado que cualquier persona prudente habría tomado.
-- **[culpabilidad](../../docs/glosarios/letra-c.md):** Es la posibilidad de reprochar personalmente a alguien lo que hizo, porque pudo comportarse de otro modo.
-- **[cumplimiento de un deber](../../docs/glosarios/letra-c.md):** Es actuar porque la ley o una orden legítima lo exige, aunque se cause un daño.
-- **[delito](../../docs/glosarios/letra-d.md):** Es una conducta que la ley castiga con una pena, realizada de forma voluntaria y culpable.
-- **[delito continuado](../../docs/glosarios/letra-d.md):** Son varias acciones parecidas, con un mismo propósito, que se tratan como un solo delito.
-- **[delito de mera actividad](../../docs/glosarios/letra-d.md):** Es un delito que se comete con realizar la conducta, sin importar un resultado posterior.
-- **[delito de peligro](../../docs/glosarios/letra-d.md):** Se castiga aunque no ocurra daño, porque la conducta crea un riesgo para algo importante.
-- **[delito de resultado](../../docs/glosarios/letra-d.md):** Es un delito que se completa cuando ocurre un daño o efecto concreto.
-- **[delito frustrado](../../docs/glosarios/letra-d.md):** Es cuando la persona hizo todo lo necesario para cometer el delito, pero el resultado no ocurrió por causas ajenas.
-- **[desistimiento](../../docs/glosarios/letra-d.md):** Es abandonar voluntariamente un delito ya iniciado, antes de que se produzca el daño, sin que nada externo lo haya impedido.
-- **[dolo directo](../../docs/glosarios/letra-d.md):** Es cuando la persona quiere el resultado y actúa para lograrlo.
-- **[dolo eventual](../../docs/glosarios/letra-d.md):** Quien actúa sabe que su conducta puede producir un daño grave y, aun así, sigue adelante aceptando que ocurra.
-- **[dolo (penal)](../../docs/glosarios/letra-d.md):** Es hacer algo sabiendo lo que se hace y queriéndolo, o aceptando que pueda ocurrir el resultado dañino.
-- **[ejercicio legítimo de un derecho](../../docs/glosarios/letra-e.md):** Es hacer algo que normalmente sería delito pero que la ley reconoce como un derecho.
-- **[encubrimiento](../../docs/glosarios/letra-e.md):** Es ayudar a alguien después de un delito, por ejemplo escondiendo a la persona o las pruebas.
-- **[error de prohibición](../../docs/glosarios/letra-e.md):** Es creer por equivocación que lo que haces está permitido por la ley.
-- **[error de tipo](../../docs/glosarios/letra-e.md):** Es equivocarse sobre un hecho importante, como creer que se toma un objeto propio cuando en realidad es ajeno.
-- **[estado de necesidad](../../docs/glosarios/letra-e.md):** Es causar un daño menor para evitar uno mayor que amenaza a alguien.
-- **[extradición](../../docs/glosarios/letra-e.md):** Es la entrega de una persona, que está en un país, a otro país que la busca para juzgarla o para que cumpla una condena.
-- **[fuerza irresistible y miedo insuperable](../../docs/glosarios/letra-f.md):** Son presiones tan fuertes que la persona no tuvo verdadera posibilidad de actuar de otro modo.
-- **[imputabilidad](../../docs/glosarios/letra-i.md):** Es la capacidad de una persona para entender que lo que hace es ilícito y para controlar su conducta de acuerdo con ello.
-- **[imputación objetiva](../../docs/glosarios/letra-i.md):** Es una forma de decidir si un resultado le puede atribuir a quien actuó, según si creó un riesgo prohibido que terminó realmente en ese resultado.
-- **[inducción](../../docs/glosarios/letra-i.md):** Es convencer a otra persona de cometer un delito que antes no pensaba cometer.
-- **[inexigibilidad de otra conducta](../../docs/glosarios/letra-i.md):** Es cuando no se puede pedir razonablemente a alguien que actúe de otro modo.
-- **[inimputable](../../docs/glosarios/letra-i.md):** Persona que, por su edad o por una enfermedad mental, no puede ser sancionada con pena como lo sería una persona que comprende y controla sus actos.
-- **[iter criminis](../../docs/glosarios/letra-i.md):** Es el recorrido de un delito desde la idea hasta que se consuma, pasando por la preparación, el inicio de la ejecución y el resultado.
-- **[ius puniendi](../../docs/glosarios/letra-i.md):** Es el poder del Estado para castigar a quien comete un delito. Ese poder tiene límites que protegen a las personas.
-- **[legítima defensa](../../docs/glosarios/letra-l.md):** Es defenderse, o defender a otro, de un ataque ilegítimo usando un medio razonable para detenerlo.
-- **[ley penal en blanco](../../docs/glosarios/letra-l.md):** Es una ley penal que prohíbe algo pero deja a otra norma el detalle de qué conducta exacta se castiga.
-- **[modelo de prevención de delitos](../../docs/glosarios/letra-m.md):** Es el sistema que una empresa adopta para evitar que se cometan delitos dentro de ella.
-- **[nexo causal](../../docs/glosarios/letra-n.md):** Es el vínculo que muestra que el resultado dañoso fue producido por la conducta del acusado.
-- **[omisión impropia](../../docs/glosarios/letra-o.md):** Es cuando alguien que tenía el deber de proteger algo no actúa y por eso ocurre un daño grave.
-- **[omisión (penal)](../../docs/glosarios/letra-o.md):** Es no hacer algo que la ley esperaba que hicieras y que podías hacer.
-- **[posición de garante](../../docs/glosarios/letra-p.md):** Es el deber especial de una persona de evitar que ocurra un daño, por su rol o por haber creado el riesgo.
-- **[principio de legalidad (penal)](../../docs/glosarios/letra-p.md):** Nadie puede ser castigado por algo que la ley no había declarado delito ni con una pena que la ley no hubiera fijado antes de que ocurriera el hecho.
-- **[principio de lesividad](../../docs/glosarios/letra-p.md):** Solo debería castigarse lo que daña o pone en peligro algo importante para la sociedad.
-- **[responsabilidad penal de la persona jurídica](../../docs/glosarios/letra-r.md):** Es que una empresa u otra organización pueda ser castigada penalmente por delitos cometidos dentro de ella o en su beneficio.
-- **[retroactividad favorable](../../docs/glosarios/letra-r.md):** Si después del hecho se dicta una ley más beneficiosa para el acusado, esa ley nueva se le aplica aunque el delito sea anterior.
-- **[sujeto activo y sujeto pasivo](../../docs/glosarios/letra-s.md):** El activo es quien comete el delito y el pasivo es quien sufre el daño directo.
-- **[tentativa](../../docs/glosarios/letra-t.md):** Es intentar cometer un delito y empezar a ejecutarlo, pero sin completarlo por razones ajenas a la voluntad.
-- **[tipicidad (penal)](../../docs/glosarios/letra-t.md):** Es que lo que alguien hizo calce exactamente con la descripción de un delito que está en la ley.
-- **[tipo penal](../../docs/glosarios/letra-t.md):** Es la descripción que hace la ley de la conducta prohibida.
-- **[última ratio](../../docs/glosarios/letra-u.md):** El castigo penal debe ser el último recurso, cuando otras soluciones no bastan.
+- **[accederse provisionalmente](../../docs/glosarios/letra-a.md):** Conceder lo pedido por adelantado y revisable.
+- **[actos judiciales no contenciosos](../../docs/glosarios/letra-a.md):** Gestiones ante el juez en que no hay conflicto.
+- **[alucinación de la inteligencia artificial](../../docs/glosarios/letra-a.md):** Cuando un sistema de inteligencia artificial inventa algo y lo presenta como cierto.
+- **[ampliación del embargo](../../docs/glosarios/letra-a.md):** Embargar más bienes porque no alcanzan.
+- **[apelación (civil)](../../docs/glosarios/letra-a.md):** Pedir a un tribunal superior que revise un fallo.
+- **[apelación denegada](../../docs/glosarios/letra-a.md):** Cuando el tribunal no concede la apelación presentada.
+- **[apelación subsidiaria](../../docs/glosarios/letra-a.md):** Apelación que opera si no se acoge la reposición.
+- **[apelado](../../docs/glosarios/letra-a.md):** La parte contraria a quien apela.
+- **[apelante](../../docs/glosarios/letra-a.md):** Quien apela.
+- **[apremio coercitivo](../../docs/glosarios/letra-a.md):** Medida para doblegar una resistencia actual.
+- **[arresto como apremio](../../docs/glosarios/letra-a.md):** Privación breve de libertad para forzar el cumplimiento.
+- **[auxilio de la fuerza pública](../../docs/glosarios/letra-a.md):** Apoyo policial para cumplir una orden del juez.
+- **[bases del remate](../../docs/glosarios/letra-b.md):** Condiciones de la venta en subasta.
+- **[bienes inembargables](../../docs/glosarios/letra-b.md):** Bienes que la ley no permite retener por deudas.
+- **[capital](../../docs/glosarios/letra-c.md):** La suma que se debe, sin intereses ni reajustes.
+- **[carta certificada](../../docs/glosarios/letra-c.md):** Carta que deja registro de su envío.
+- **[casación](../../docs/glosarios/letra-c.md):** Recurso para anular sentencias que infringen la ley o el procedimiento.
+- **[casación en el fondo](../../docs/glosarios/letra-c.md):** Recurso contra una sentencia que aplicó mal la ley.
+- **[casación en la forma](../../docs/glosarios/letra-c.md):** Recurso que anula una sentencia por vicios del procedimiento.
+- **[causar ejecutoria](../../docs/glosarios/letra-c.md):** Poder cumplirse aunque haya recursos pendientes.
+- **[coadyuvante](../../docs/glosarios/letra-c.md):** Tercero que apoya a una de las partes.
+- **[comodato precario](../../docs/glosarios/letra-c.md):** Préstamo que el dueño puede pedir de vuelta en cualquier momento.
+- **[comparendo y bases de arreglo](../../docs/glosarios/letra-c.md):** Audiencia ante el juez donde puede proponerse un acuerdo.
+- **[comunero](../../docs/glosarios/letra-c.md):** Cada uno de los dueños de una cosa en común.
+- **[comunidad o indivisión](../../docs/glosarios/letra-c.md):** Situación en que varias personas son dueñas de lo mismo, sin dividirlo.
+- **[condena en costas](../../docs/glosarios/letra-c.md):** Decisión sobre quién paga los gastos del juicio.
+- **[confesión de deuda](../../docs/glosarios/letra-c.md):** Admitir ante el juez que se debe.
+- **[conocimiento de causa](../../docs/glosarios/letra-c.md):** Informarse de los hechos antes de resolver.
+- **[consignación judicial](../../docs/glosarios/letra-c.md):** Depositar dinero a la orden del tribunal.
+- **[consulta de la sentencia](../../docs/glosarios/letra-c.md):** Revisión obligatoria por la Corte de un fallo no apelado.
+- **[contempt](../../docs/glosarios/letra-c.md):** Figura anglosajona que sanciona desobedecer o faltar el respeto al tribunal.
+- **[contravención o falta](../../docs/glosarios/letra-c.md):** Infracción de poca gravedad.
+- **[costas personales](../../docs/glosarios/letra-c.md):** Honorarios de abogados y otros que intervinieron.
+- **[costas procesales](../../docs/glosarios/letra-c.md):** Gastos del propio juicio.
+- **[cuaderno de apremio](../../docs/glosarios/letra-c.md):** Carpeta donde se tramitan el embargo y la venta de bienes.
+- **[cuantía](../../docs/glosarios/letra-c.md):** El valor en dinero de lo que se discute.
+- **[cuenta o relación](../../docs/glosarios/letra-c.md):** Formas en que un tribunal superior toma conocimiento de un asunto.
+- **[cumplimiento incidental](../../docs/glosarios/letra-c.md):** Hacer cumplir la sentencia dentro del mismo juicio.
+- **[depositario](../../docs/glosarios/letra-d.md):** Quien guarda una cosa ajena y debe devolverla.
+- **[depositario judicial](../../docs/glosarios/letra-d.md):** Persona que guarda los bienes embargados.
+- **[efecto suspensivo de la apelación](../../docs/glosarios/letra-e.md):** La apelación frena al juez que dictó la resolución.
+- **[ejecutante y ejecutado](../../docs/glosarios/letra-e.md):** Quien cobra forzadamente y a quien se le cobra.
+- **[embargo](../../docs/glosarios/letra-e.md):** Retención de bienes del deudor para pagar la deuda.
+- **[error crítico](../../docs/glosarios/letra-e.md):** Falla que pone en riesgo a una persona o inventa derecho.
+- **[excepción](../../docs/glosarios/letra-e.md):** Defensa que busca frenar o dejar sin efecto lo que se cobra o demanda.
+- **[excepciones del juicio ejecutivo](../../docs/glosarios/letra-e.md):** Defensas posibles para el deudor en el juicio ejecutivo.
+- **[fallar de plano](../../docs/glosarios/letra-f.md):** Resolver sin oír antes a la otra parte.
+- **[falta o abuso grave](../../docs/glosarios/letra-f.md):** Conducta del juez que va más allá de un error común.
+- **[fianza de resultas](../../docs/glosarios/letra-f.md):** Garantía del que gana para cumplir mientras hay recurso pendiente.
+- **[gestión preparatoria](../../docs/glosarios/letra-g.md):** Trámite previo que crea o completa un título para cobrar.
+- **[ineptitud del libelo](../../docs/glosarios/letra-i.md):** Defecto de forma de la demanda.
+- **[influencia sustancial en lo dispositivo](../../docs/glosarios/letra-i.md):** El error cambió el resultado del fallo.
+- **[información sumaria de testigos](../../docs/glosarios/letra-i.md):** Prueba breve, sin juicio contra nadie, para acreditar un hecho.
+- **[interdicto posesorio](../../docs/glosarios/letra-i.md):** Acción rápida para proteger la posesión de un inmueble.
+- **[jactancia](../../docs/glosarios/letra-j.md):** Andar diciendo que se tiene un derecho contra otro sin reclamarlo.
+- **[juicio de arrendamiento](../../docs/glosarios/letra-j.md):** Juicio por problemas de un contrato de arriendo.
+- **[juicio de hacienda](../../docs/glosarios/letra-j.md):** Juicio en que el Fisco es parte.
+- **[juicio de menor cuantía](../../docs/glosarios/letra-j.md):** Juicio civil de valor intermedio-bajo, con trámites más breves.
+- **[juicio de mínima cuantía](../../docs/glosarios/letra-j.md):** Juicio civil de muy bajo valor, muy simplificado.
+- **[jurisdicción disciplinaria](../../docs/glosarios/letra-j.md):** Poder de los tribunales superiores para corregir la conducta de los jueces.
+- **[lanzamiento](../../docs/glosarios/letra-l.md):** Desalojo con orden de un juez.
+- **[legítimo contradictor](../../docs/glosarios/letra-l.md):** La persona que debe estar en el juicio para que el fallo valga para todos.
+- **[licitación en la partición](../../docs/glosarios/letra-l.md):** Remate de un bien común para repartir el dinero.
+- **[liquidación](../../docs/glosarios/letra-l.md):** Cerrar cuentas y repartir lo que queda.
+- **[litispendencia](../../docs/glosarios/letra-l.md):** Ya hay otro juicio pendiente sobre lo mismo.
+- **[mandamiento de ejecución y embargo](../../docs/glosarios/letra-m.md):** Orden del tribunal de requerir de pago y embargar.
+- **[maquinación fraudulenta](../../docs/glosarios/letra-m.md):** Engaño preparado para obtener un fallo.
+- **[medidas prejudiciales](../../docs/glosarios/letra-m.md):** Pasos que se piden antes de demandar para asegurar pruebas o bienes, como pedir que alguien declare o que un documento se exhiba.
+- **[mínimo del remate](../../docs/glosarios/letra-m.md):** Precio bajo el cual no se aceptan ofertas.
+- **[notificación por cédula](../../docs/glosarios/letra-n.md):** Aviso de una resolución con un documento dejado en el domicilio.
+- **[obligación líquida](../../docs/glosarios/letra-o.md):** Deuda de monto determinado o que se calcula fácilmente.
+- **[ordenata](../../docs/glosarios/letra-o.md):** Cuadro numérico que distribuye los bienes en la partición.
+- **[parte totalmente vencida](../../docs/glosarios/letra-p.md):** La que perdió en todo.
+- **[partición de bienes](../../docs/glosarios/letra-p.md):** División de lo que pertenece a varios dueños.
+- **[partidor](../../docs/glosarios/letra-p.md):** Árbitro que divide los bienes de la herencia.
+- **[perjuicio](../../docs/glosarios/letra-p.md):** Daño que sufre alguien y que puede pedir que se le repare.
+- **[pleno](../../docs/glosarios/letra-p.md):** Reunión de los ministros de un tribunal para resolver juntos.
+- **[postor y postura](../../docs/glosarios/letra-p.md):** Quien ofrece un precio en un remate y su oferta.
+- **[predio urbano](../../docs/glosarios/letra-p.md):** Propiedad situada dentro del límite de la ciudad.
+- **[prenda pretoria](../../docs/glosarios/letra-p.md):** Entregar bienes al acreedor para que se pague con sus frutos.
+- **[preparación del recurso de casación](../../docs/glosarios/letra-p.md):** Haber reclamado el vicio antes, para poder recurrir.
+- **[procedimiento ordinario](../../docs/glosarios/letra-p.md):** Tramitación general de los juicios civiles.
+- **[procedimiento sumario](../../docs/glosarios/letra-p.md):** Tramitación más rápida de ciertos juicios civiles.
+- **[protesto](../../docs/glosarios/letra-p.md):** Constancia formal de que un documento no se pagó o aceptó.
+- **[publicación](../../docs/glosarios/letra-p.md):** El acto de dar a conocer una norma en el Diario Oficial.
+- **[quebrantamiento de una sentencia](../../docs/glosarios/letra-q.md):** Hacer lo contrario de lo ordenado o ya cumplido.
+- **[realización de bienes](../../docs/glosarios/letra-r.md):** Convertir los bienes embargados en dinero o en pago.
+- **[reconocimiento de firma](../../docs/glosarios/letra-r.md):** Admitir que la firma es propia.
+- **[recurrido](../../docs/glosarios/letra-r.md):** Contra quién se dirige el recurso.
+- **[recurso](../../docs/glosarios/letra-r.md):** Medio para pedir que se revise una resolución.
+- **[recurso de hecho](../../docs/glosarios/letra-r.md):** Reclamo cuando el tribunal rechaza una apelación indebidamente.
+- **[recurso de queja](../../docs/glosarios/letra-r.md):** Reclamo por faltas graves de un juez al dictar una resolución.
+- **[recurso de revisión](../../docs/glosarios/letra-r.md):** Recurso para anular una sentencia firme por causas excepcionales.
+- **[regulación de costas](../../docs/glosarios/letra-r.md):** Fijar cuánto se debe por honorarios.
+- **[remanente](../../docs/glosarios/letra-r.md):** Lo que sobra después de pagar.
+- **[remate](../../docs/glosarios/letra-r.md):** Venta pública de bienes embargados.
+- **[requerimiento](../../docs/glosarios/letra-r.md):** Petición que pone en marcha un procedimiento o exige una actuación.
+- **[requerimiento de pago](../../docs/glosarios/letra-r.md):** Orden formal al deudor para que pague.
+- **[reserva de acciones o excepciones](../../docs/glosarios/letra-r.md):** Permiso para discutir después en juicio ordinario.
+- **[resolución firme o ejecutoriada](../../docs/glosarios/letra-r.md):** La que ya no admite recursos.
+- **[responsabilidad del empleador](../../docs/glosarios/letra-r.md):** Es la responsabilidad de quien contrata por los daños que causa su trabajador.
+- **[respuesta evasiva](../../docs/glosarios/letra-r.md):** Contestar sin afirmar ni negar.
+- **[revisión de sentencia firme](../../docs/glosarios/letra-r.md):** Volver a examinar un fallo que ya estaba firme.
+- **[revisión del contrato](../../docs/glosarios/letra-r.md):** Que un juez modifique lo pactado.
+- **[saldo insoluto](../../docs/glosarios/letra-s.md):** Lo que queda por pagar.
+- **[sentencia de reemplazo](../../docs/glosarios/letra-s.md):** La que se dicta en lugar de la anulada.
+- **[sentencia definitiva](../../docs/glosarios/letra-s.md):** Fallo que pone fin a la cuestión principal del juicio.
+- **[sentencia firme o ejecutoriada](../../docs/glosarios/letra-s.md):** Fallo que ya no puede ser impugnado.
+- **[supletoriedad](../../docs/glosarios/letra-s.md):** Usar otra norma para llenar lo que falta.
+- **[sustitución de sanción](../../docs/glosarios/letra-s.md):** Cambiar una sanción por otra menos gravosa.
+- **[tacha de falsedad](../../docs/glosarios/letra-t.md):** Alegar que la firma o el documento no son auténticos.
+- **[tasación](../../docs/glosarios/letra-t.md):** Ponerle valor a un bien.
+- **[tercería](../../docs/glosarios/letra-t.md):** Intervención de un tercero en un juicio para defender su derecho.
+- **[tercería de dominio](../../docs/glosarios/letra-t.md):** Un tercero reclama que el bien embargado es suyo.
+- **[tercería de pago](../../docs/glosarios/letra-t.md):** Un acreedor pide concurrir al reparto a prorrata.
+- **[tercería de posesión](../../docs/glosarios/letra-t.md):** Un tercero reclama que poseía el bien embargado.
+- **[tercería de prelación](../../docs/glosarios/letra-t.md):** Un acreedor pide pagarse antes que el que ejecuta.
+- **[tipos de audiencia](../../docs/glosarios/letra-t.md):** Distintos encuentros orales ante el juez.
+- **[título ejecutivo](../../docs/glosarios/letra-t.md):** Documento que permite cobrar judicialmente de forma directa.
+- **[traba del embargo](../../docs/glosarios/letra-t.md):** El momento en que el bien queda embargado.
+- **[trámite esencial](../../docs/glosarios/letra-t.md):** Diligencia cuya omisión permite anular el juicio.
+- **[tribunal a quo y ad quem](../../docs/glosarios/letra-t.md):** El que dictó la resolución y el que conoce del recurso.
+- **[tribunal de alzada](../../docs/glosarios/letra-t.md):** Tribunal superior que conoce una apelación.
+- **[última versión](../../docs/glosarios/letra-u.md):** El texto actualizado más reciente que publica la fuente.
+- **[venta al martillo](../../docs/glosarios/letra-v.md):** Remate a cargo de un martillero.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 31-27. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 31-28, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 31-28. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 31-29, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Fiscalía](../../rutas/fiscalia.md)
-- [Defensa penal](../../rutas/defensa-penal.md)
+- [Litigación](../../rutas/litigacion.md)
 - [Judicatura](../../rutas/judicatura.md)
-- [Defensa nacional y justicia militar](../../rutas/justicia-militar-defensa.md)
+- [Civil](../../rutas/civil.md)
+- [Familia](../../rutas/familia.md)
+- [Abogado del Estado y defensa fiscal](../../rutas/abogado-del-estado.md)
+- [Liquidador, veedor y asesor concursal](../../rutas/liquidador-concursal.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

@@ -3,9 +3,9 @@
 
 # 🗣️ Vocabulario forense
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -14,7 +14,7 @@
 ---
 <!-- cabecera:fin -->
 
-**590 expresiones** que los abogados usan a diario: latinismos, fórmulas de los escritos, expresiones de audiencia, jerga del oficio, siglas y abreviaturas. Los ejemplos son **FICTICIOS**. Conviene reconocerlas al leer un expediente o escuchar una audiencia; escribirlas bien es otra tarea (módulo [74](../curriculum/modulos/modulo-74.md)).
+**590 expresiones** que los abogados usan a diario: latinismos, fórmulas de los escritos, expresiones de audiencia, jerga del oficio, siglas y abreviaturas. Los ejemplos son **FICTICIOS**. Conviene reconocerlas al leer un expediente o escuchar una audiencia; escribirlas bien es otra tarea (módulo [78](../curriculum/modulos/modulo-78.md)).
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 

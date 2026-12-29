@@ -3,9 +3,9 @@
 
 # Módulo 04 · Filosofía y teoría del Derecho
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 04](../../assets/modulos/modulo-04.svg)
 
-**Bloque A · Fundamentos y método** · 15 clases (12 de contenido y 3 de cierre) · Clases 04-01–04-15 · Jurisdicción principal: Chile
+**Bloque A · Fundamentos y método** · 18 clases (15 de contenido y 3 de cierre) · Clases 04-01–04-18 · Jurisdicción principal: Chile
 
 [← Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 05 →](modulo-05.md)
 
@@ -89,14 +89,23 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 - **04-12 · [Eficacia, obediencia al Derecho y objeción de conciencia 📄](../clases/04/04-12.md)** — Explica por qué se cumple o no se cumple una norma y qué lugar tiene la objeción de conciencia. Se discuten ejemplos FICTICIOS sin tomar partido político.  
   <sub>[← 04-11](#clase-04-11) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-13 →](#clase-04-13)</sub>
 <a id="clase-04-13"></a>
-- **04-13 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/04/04-13.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **04-13 · Ética y Derecho: virtud, deber y consecuencias** — Las tres grandes familias de la filosofía moral aplicadas a un mismo dilema.  
   <sub>[← 04-12](#clase-04-12) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-14 →](#clase-04-14)</sub>
 <a id="clase-04-14"></a>
-- **04-14 · [Evaluación aplicada 📄](../clases/04/04-14.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **04-14 · Derecho natural clásico: bien común y razón práctica** — La tradición clásica sobre la ley justa y sus críticas.  
   <sub>[← 04-13](#clase-04-13) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-15 →](#clase-04-15)</sub>
 <a id="clase-04-15"></a>
-- **04-15 · [Integración y control de vigencia 📄](../clases/04/04-15.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 04-14](#clase-04-14) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [05-01 →](modulo-05.md#clase-05-01)</sub>
+- **04-15 · Dilemas morales del operador jurídico** — Casos FICTICIOS en que lo legal y lo correcto parecen separarse.  
+  <sub>[← 04-14](#clase-04-14) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-16 →](#clase-04-16)</sub>
+<a id="clase-04-16"></a>
+- **04-16 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/04/04-16.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 04-15](#clase-04-15) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-17 →](#clase-04-17)</sub>
+<a id="clase-04-17"></a>
+- **04-17 · [Evaluación aplicada 📄](../clases/04/04-17.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 04-16](#clase-04-16) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-18 →](#clase-04-18)</sub>
+<a id="clase-04-18"></a>
+- **04-18 · [Integración y control de vigencia 📄](../clases/04/04-18.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 04-17](#clase-04-17) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [05-01 →](modulo-05.md#clase-05-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -185,9 +194,12 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 04-10 | [Derecho y poder: perspectivas críticas](../clases/04/04-10.md) | contenido | borrador |
 | 04-11 | [Derecho y sociedad: enfoque sociológico del Derecho](../clases/04/04-11.md) | contenido | borrador |
 | 04-12 | [Eficacia, obediencia al Derecho y objeción de conciencia](../clases/04/04-12.md) | contenido | borrador |
-| 04-13 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/04/04-13.md) | cierre | borrador |
-| 04-14 | [Evaluación aplicada](../clases/04/04-14.md) | cierre | borrador |
-| 04-15 | [Integración y control de vigencia](../clases/04/04-15.md) | cierre | borrador |
+| 04-13 | Ética y Derecho: virtud, deber y consecuencias | contenido | planificada |
+| 04-14 | Derecho natural clásico: bien común y razón práctica | contenido | planificada |
+| 04-15 | Dilemas morales del operador jurídico | contenido | planificada |
+| 04-16 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/04/04-16.md) | cierre | borrador |
+| 04-17 | [Evaluación aplicada](../clases/04/04-17.md) | cierre | borrador |
+| 04-18 | [Integración y control de vigencia](../clases/04/04-18.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
@@ -302,8 +314,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 04-13. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 04-14, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 04-16. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 04-17, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

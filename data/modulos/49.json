@@ -1,89 +1,84 @@
 {
- "de_que_trata": "Este módulo reúne dos ideas que parecen distintas y en la práctica van juntas: los contratos con que funciona una empresa y las operaciones con que una empresa se compra, se vende o se une con otra. Parte de la teoría del contrato mercantil y de los contratos más comunes: compraventa y suministro, mandato y comisión, agencia, distribución y franquicia, transporte y logística, leasing, cuentas en participación y joint ventures, y las garantías mercantiles.\n\nLa segunda parte estudia la resolución de conflictos contractuales: cláusulas escalonadas, mediación, arbitraje comercial y dispute boards. Y la tercera lleva al mundo de las adquisiciones: etapas de una operación, cartas de intención y confidencialidad, debida diligencia, compraventa de acciones o de activos, declaraciones, garantías e indemnizaciones, ofertas públicas y cierre.\n\nUna parte importante es práctica: negociar un contrato, preparar borradores, identificar cláusulas críticas, hacer una matriz de riesgos, llevar una reunión de M&A y conducir procesos de licitación o de contratación nacional e internacional. Se usan operaciones FICTICIAS entre empresas inventadas.\n\nQuien estudia el módulo aprende a analizar un contrato identificando sus riesgos y a comprender cómo avanza una operación desde la primera conversación hasta el cierre.",
- "por_que_aqui": "El módulo requiere Obligaciones y Sociedades y gobierno corporativo. Lo primero para entender incumplimiento, cláusula penal o garantías; lo segundo para saber quién es la parte que contrata y quién decide por ella. Por eso se estudia después de ambos y como segunda estación del recorrido empresarial.\n\nSe vincula con Startups, venture capital y emprendimiento, que usa contratos de inversión y pactos; con Insolvencia, reorganización y cobranza, donde se ve el efecto del incumplimiento; con Libre competencia y protección del consumidor, porque ciertas cláusulas y operaciones tienen límites; y con Comercio internacional, inversión y arbitraje internacional, que amplía el panorama. También enlaza con Medios alternativos: negociación, mediación y arbitraje.\n\nEs el módulo más práctico del bloque: reúne contratos, riesgo y negociación en un solo recorrido.",
- "antes_de_empezar": "Se necesita comprender qué es una obligación y cómo se incumple. No se requiere experiencia en finanzas. Es útil leer un contrato FICTICIO completo antes de empezar para familiarizarte con su estructura: partes, objeto, precio, plazo, garantías, término y solución de controversias.\n\nHábito recomendado: ante cualquier cláusula pregunta qué riesgo reparte, a quién favorece y qué pasa si falla. Las normas aplicables y los requisitos de operaciones reguladas, como las ofertas públicas, se verifican en la fuente oficial. Se enseña a negociar con ética y sin engaños.",
+ "de_que_trata": "Si el módulo anterior mira a una persona que trabaja, este mira a las personas que se organizan para trabajar mejor. Empieza por la libertad sindical y los estándares de la Organización Internacional del Trabajo, que son el piso común de todo sistema. Luego recorre las organizaciones sindicales: cómo se constituyen, qué tipos existen, cómo funcionan sus asambleas y qué protección tienen sus dirigentes mediante el fuero. Se explican también las prácticas antisindicales y desleales, que son las conductas con que se debilita a un sindicato.\n\nLa segunda parte estudia la negociación colectiva: quiénes pueden negociar, cómo es el procedimiento reglado, qué contenido tiene un instrumento colectivo y qué efectos produce. Se incluyen los servicios mínimos y equipos de emergencia, y la huelga, con su concepto, efectos y reemplazo.\n\nLa tercera parte trata de cómo se resuelven los conflictos: mediación y conciliación, negociación con organizaciones sindicales y reuniones de negociación, desde la preparación hasta el cierre del instrumento. Se agrega el sector público y sus límites, y una mirada comparada del diálogo social.\n\nCon ejemplos FICTICIOS de empresas y sindicatos, el módulo enseña a preparar una mesa, entender las posiciones de ambas partes y redactar acuerdos que se puedan cumplir.",
+ "por_que_aqui": "El módulo viene después de Derecho del trabajo individual porque el derecho colectivo parte de lo que el contrato individual no puede resolver solo: la desigualdad de poder entre trabajador y empleador. Presupone ideas de contrato, jornada y remuneración y de término de la relación, que se usan como contenido de la negociación.\n\nHabilita a Proceso laboral, seguridad social y riesgos del trabajo, donde se tramitan prácticas antisindicales y tutela. Se conecta con Medios alternativos: negociación, mediación y arbitraje, que ofrece herramientas generales que aquí se aplican al conflicto laboral. También se vincula con Previsión social y con Derecho de la empresa, porque lo que se negocia afecta costos y organización.\n\nEs el módulo que une el derecho colectivo con la práctica de la negociación: permite comprender las posiciones del sindicato y de la empresa y preparar una mesa como ejercicio de estudio.",
+ "antes_de_empezar": "No se requiere haber participado en un sindicato ni haber negociado. Sí conviene tener claro el contrato individual y la noción de orden público laboral. Un hábito útil es leer cada situación desde ambas partes: qué quiere el sindicato, qué quiere la empresa y qué permite la ley.\n\nLos plazos, quórums y porcentajes exactos se verifican siempre en la norma vigente y en la Dirección del Trabajo. En el módulo se enseña la lógica, no se transcriben cifras. Los casos son FICTICIOS, sin datos personales.",
  "conceptos_clave": [
   {
-   "titulo": "Contrato mercantil",
-   "texto": "Es el contrato de empresa: busca rapidez, confianza y reglas adaptadas al comercio. Un suministro FICTICIO entre una panadería y un molino tiene condiciones de entrega, calidad y pago que un contrato civil común no prevé."
+   "titulo": "Libertad sindical",
+   "texto": "Es el derecho a organizarse sin permiso previo y sin represalias. Se parece al derecho de reunión, pero aplicado al mundo del trabajo: nadie debería temer perder su empleo por formar un sindicato."
   },
   {
-   "titulo": "Reparto de riesgos",
-   "texto": "Cada cláusula decide quién asume qué si algo sale mal. Una buena matriz de riesgos ordena las cláusulas críticas, su impacto y su mitigación."
+   "titulo": "Fuero y práctica antisindical",
+   "texto": "El fuero protege a ciertos dirigentes frente al despido; la práctica antisindical sanciona conductas que dañan la organización. En un caso FICTICIO, trasladar sin razón a quien preside el sindicato podría examinarse bajo estas figuras."
   },
   {
-   "titulo": "Debida diligencia",
-   "texto": "Es la revisión que hace el comprador para conocer lo que adquiere: contratos, deudas, litigios, permisos. Se parece a llevar un auto usado a un mecánico de confianza antes de pagarlo: no basta la pintura, se piden papeles, historial y se mira el motor. Los hallazgos pueden bajar el precio o llevar a no comprar."
+   "titulo": "Negociación colectiva reglada",
+   "texto": "Es un procedimiento con etapas, plazos y documentos, que busca un instrumento colectivo. Sirve como mapa: si una parte se salta una etapa, el resultado puede ser impugnado."
   },
   {
-   "titulo": "Declaraciones, garantías e indemnizaciones",
-   "texto": "El vendedor afirma hechos sobre la empresa, y si son falsos debe compensar. Estas cláusulas son el seguro del comprador y su redacción se negocia mucho."
+   "titulo": "Huelga y servicios mínimos",
+   "texto": "La huelga es un derecho con efectos sobre el contrato y con reglas, como los servicios mínimos para proteger bienes y servicios esenciales. Se explica con ejemplos de empresas FICTICIAS que operan servicios críticos."
   },
   {
-   "titulo": "Solución de controversias",
-   "texto": "Se prefieren mecanismos escalonados: primero negociar, luego mediar y por último arbitrar o litigar. Anticipar cómo se resolverán los conflictos evita costos futuros."
+   "titulo": "Diálogo social",
+   "texto": "Es la participación organizada de trabajadores, empleadores y Estado para decidir políticas laborales. Ofrece una alternativa a la confrontación: se discute en mesas formales antes del conflicto."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que un acuerdo de confidencialidad es solo una formalidad.",
-   "correccion": "Define qué información se protege, por cuánto tiempo y qué ocurre si se filtra."
+   "error": "Creer que negociar colectivamente solo significa pedir aumentos.",
+   "correccion": "También se negocian condiciones, beneficios, jornada y procedimientos."
   },
   {
-   "error": "Creer que la carta de intención siempre obliga, o que nunca obliga.",
-   "correccion": "Depende de cómo esté redactada: ciertas cláusulas, como confidencialidad o exclusividad, pueden obligar y otras solo expresan intención. Se revisa cláusula por cláusula."
+   "error": "Pensar que el fuero protege a cualquier trabajador de cualquier despido.",
+   "correccion": "Protege a las personas que la norma indica y dentro de ciertas condiciones."
   },
   {
-   "error": "Confundir compraventa de acciones con compraventa de activos.",
-   "correccion": "Cambian los riesgos, los impuestos y las autorizaciones."
+   "error": "Confundir mediación con conciliación.",
+   "correccion": "En la mediación una persona facilita el diálogo para que las partes construyan su propio acuerdo; en la conciliación quien conduce puede proponer bases de arreglo. Si cada vía es voluntaria o si la ley o el tribunal exigen intentarla en cierta instancia se verifica en la fuente oficial."
   },
   {
-   "error": "Firmar sin una matriz de riesgos.",
-   "correccion": "Sin ella es fácil ignorar cláusulas críticas."
+   "error": "Suponer que el empleador puede reemplazar a huelguistas sin límite.",
+   "correccion": "Existen reglas sobre reemplazo y sus consecuencias."
   },
   {
-   "error": "Suponer que el arbitraje es siempre más barato o más rápido.",
-   "correccion": "Depende del caso; se evalúa con costos, confidencialidad y recursos."
+   "error": "Asumir que el sector público negocia igual que el privado.",
+   "correccion": "Tiene límites propios, porque se vincula con presupuesto y funciones públicas."
   },
   {
-   "error": "Usar un modelo de contrato sin adaptarlo.",
-   "correccion": "Cada operación tiene riesgos propios; los modelos solo son punto de partida."
+   "error": "Ignorar el acta de una asamblea.",
+   "correccion": "La convocatoria, el quórum y el acta determinan la validez de lo que se decida."
   }
  ],
  "al_terminar": [
-  "Podrás explicar la teoría del contrato mercantil y reconocer los contratos más comunes.",
-  "Podrás distinguir agencia, distribución, franquicia y joint venture con ejemplos FICTICIOS.",
-  "Podrás describir las etapas de una operación de M&A y los documentos de cada una.",
-  "Podrás planificar una debida diligencia y ordenar sus hallazgos.",
-  "Podrás explicar declaraciones, garantías e indemnizaciones y negociarlas.",
-  "Podrás elegir una cláusula de solución de controversias adecuada.",
-  "Podrás preparar una matriz de riesgos de un contrato y una agenda de reunión de negociación."
+  "Podrás explicar la libertad sindical y los estándares de la OIT.",
+  "Podrás describir cómo se constituye un sindicato y qué protección tienen sus dirigentes.",
+  "Podrás reconocer prácticas antisindicales y desleales en casos FICTICIOS.",
+  "Podrás seguir el procedimiento de negociación colectiva reglada y el contenido del instrumento colectivo.",
+  "Podrás explicar la huelga, los servicios mínimos y las reglas de reemplazo.",
+  "Podrás distinguir mediación y conciliación y preparar una mesa de negociación.",
+  "Podrás redactar el acta de una asamblea con convocatoria y quórum."
  ],
- "como_estudiar": "Estudia primero los contratos, luego la resolución de conflictos y por último las operaciones. Para cada contrato, haz una ficha con partes, obligaciones centrales, riesgos y garantías. Para cada operación, dibuja la línea de tiempo desde la carta de intención hasta el cierre.\n\nEn el laboratorio adversarial recibirás borradores con cláusulas desequilibradas o contradictorias, como un precio sin mecanismo de ajuste, una garantía sin plazo o un arbitraje sin sede, y deberás encontrarlas y proponer una redacción mejor. Delegar el borrador a una IA es riesgoso: nunca es fuente y puede mezclar reglas de otro país. Practica con la evaluación aplicada una negociación FICTICIA con dos equipos y cierra con la integración. Verifica en la fuente oficial lo relativo a operaciones reguladas.",
+ "como_estudiar": "Estudia primero sindicatos, luego negociación, huelga y por último solución de conflictos. Para cada tema, arma una tabla «actor, derecho, límite, vía de reclamo». Cuando llegues a las clases de reuniones, practica con un caso FICTICIO: prepara posiciones de la empresa y del sindicato, y escribe un acta de acuerdos.\n\nEl laboratorio adversarial de este módulo pone a prueba tu neutralidad: debes defender primero la posición del sindicato y luego la de la empresa sobre un mismo hecho, y señalar qué etapa, plazo o prueba le falta a cada una. Si pides a una IA un resumen del procedimiento reglado, tómalo como borrador y contrástalo con la fuente. Resuelve la evaluación aplicada y la integración, y verifica en la fuente oficial cada quórum, plazo o porcentaje antes de usarlo.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente y fecha de publicación de las normas mercantiles y societarias aplicables a contratos y operaciones, para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente y fecha de publicación de las normas sobre organizaciones sindicales y negociación colectiva, para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Comisión para el Mercado Financiero",
-   "descripcion": "Ofertas públicas de adquisición y operaciones de empresas abiertas.",
-   "url": "https://www.cmfchile.cl"
+   "nombre": "Dirección del Trabajo",
+   "descripcion": "Registro de organizaciones sindicales, dictámenes y mediación.",
+   "url": "https://www.dt.gob.cl"
   },
   {
-   "nombre": "Fiscalía Nacional Económica",
-   "descripcion": "Control de concentraciones en operaciones de adquisición.",
-   "url": "https://www.fne.gob.cl"
-  },
-  {
-   "nombre": "Comisión de las Naciones Unidas para el Derecho Mercantil Internacional",
-   "descripcion": "Textos de referencia sobre comercio y arbitraje.",
-   "url": "https://uncitral.un.org"
+   "nombre": "Organización Internacional del Trabajo: NORMLEX",
+   "descripcion": "Convenios y comentarios sobre libertad sindical y negociación colectiva.",
+   "url": "https://normlex.ilo.org"
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Sentencias sobre incumplimiento contractual y alcance de cláusulas, para ubicar tribunal, rol y fecha de las decisiones que se comentan.",
+   "descripcion": "Sentencias sobre prácticas antisindicales, tutela y huelga, para ubicar tribunal, rol y fecha de las decisiones que se comentan.",
    "url": "https://www.pjud.cl"
   }
  ]

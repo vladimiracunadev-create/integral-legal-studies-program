@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 65 · Transporte, marítimo, aeronáutico y espacial
+# Módulo 65 · Salud, farmacia, bioética y responsabilidad médica
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,137 +16,164 @@
 
 ![Módulo 65](../../assets/modulos/modulo-65.svg)
 
-**Bloque F · Sectores regulados y especiales** · 14 clases (11 de contenido y 3 de cierre) · Clases 65-01–65-14 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 23 clases (20 de contenido y 3 de cierre) · Clases 65-01–65-23 · Jurisdicción principal: Chile
 
 [← Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 66 →](modulo-66.md)
 
 ## 🎯 Objetivo
 
-conocer los regímenes del transporte terrestre, marítimo, aéreo y espacial y sus reglas de responsabilidad.
+analizar el sistema de salud chileno, los derechos de los pacientes y la responsabilidad de los prestadores.
 
 ## 📖 De qué trata
 
-Recorre el Derecho del transporte en tierra, mar, aire y espacio, junto con el régimen portuario. Explica contratos, responsabilidad, seguros y autoridades. Sirve para resolver casos de accidentes, mercaderías, pasajeros y navegación.
+Estudia el Derecho de la salud: sistema público y privado, derechos de los pacientes, responsabilidad médica, medicamentos, investigación, trasplantes, salud mental, bioética y régimen sanitario. Sirve para entender qué se puede exigir al sistema de salud y cuándo hay responsabilidad.
 
-El módulo recorre los medios por los que se mueven las personas y las cosas: tierra, mar, aire y espacio. Parte con el transporte terrestre: contrato de transporte de personas y mercaderías, ley de tránsito, licencias, responsabilidad por accidentes y regulación del transporte público.
+El Derecho de la salud responde a una pregunta clara: qué puede esperar una persona del sistema de salud y qué puede exigir cuando algo sale mal. El módulo parte del derecho a la salud en la Constitución y de cómo conviven el sistema público y el privado. Estudia al Ministerio de Salud, la Superintendencia, el Fondo Nacional de Salud, las instituciones de salud previsional y el contrato de salud, las garantías explícitas y la protección financiera.
 
-La segunda parte entra al derecho marítimo: nave, armador y la Dirección General del Territorio Marítimo y Marina Mercante; contrato de fletamento, conocimiento de embarque, avería gruesa, abordaje, salvamento y contaminación marina; y el régimen portuario con puertos, empresas portuarias y concesiones.
+La segunda parte trata de la relación entre pacientes y profesionales: derechos y deberes de las personas en atención de salud, consentimiento informado, ficha clínica, responsabilidad civil médica y falta de servicio sanitario, y responsabilidad penal y ética.
 
-La tercera parte trata del derecho aeronáutico y del espacial: Código Aeronáutico, Dirección General de Aeronáutica Civil, transporte aéreo, Convenio de Montreal y derechos del pasajero, y tratados y responsabilidad internacional en el espacio. La parte final sobre seguros del transporte y responsabilidad del porteador conecta los modos entre sí.
+La tercera parte abre áreas especializadas: medicamentos, registro sanitario, farmacovigilancia y farmacias; investigación con seres humanos y comités de ética; donación y trasplante; salud mental e internación involuntaria; bioética del inicio y del final de la vida. Se suman el Código Sanitario, el sumario sanitario, las emergencias y cuarentenas, la regulación del tabaco y del alcohol, las medicinas complementarias y el régimen de cadáveres y cementerios.
 
-El hilo común es la responsabilidad: quién responde cuando la carga se pierde, el pasajero se retrasa o hay un accidente. Se trabaja con casos FICTICIOS: un camión que entrega tarde, un buque con carga dañada, un vuelo cancelado.
+Se trabaja con casos FICTICIOS, como un procedimiento sin consentimiento o una reacción adversa a un fármaco.
 
 ![Recorrido de las clases del módulo 65](../../assets/modulos/modulo-65-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Responsabilidad civil contractual y extracontractual. Lo primero, por la intervención de autoridades de tránsito, marítimas y aeronáuticas; lo segundo, porque el centro del transporte es la responsabilidad por daños y pérdidas.
+El módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Ley penal y teoría del delito. Lo primero porque el sistema de salud es una organización pública con atribuciones y sanciones; lo segundo, por la responsabilidad penal en salud. La responsabilidad civil se apoya en el módulo de Responsabilidad civil.
 
-Se conecta con Seguros, que trata los seguros del transporte; con Contratos comerciales y fusiones y adquisiciones, por los contratos de transporte y logística; con Comercio internacional, inversión y arbitraje internacional, por el transporte de mercancías; con Derecho tributario y Litigación tributaria y aduanera, por el régimen aduanero de las cargas; con Derecho ambiental, por contaminación marina; y con Derecho internacional público y tratados, por el derecho espacial.
+Se conecta con Medicina legal y ciencias forenses, que comparte la mirada médico-jurídica; con Seguros, por los seguros de salud y de responsabilidad; con Educación, discapacidad, personas mayores y migración, por la protección de grupos; con Derecho de familia, por decisiones sobre menores; y con Derechos humanos, por el derecho a la salud y la bioética. También con Emergencias, catástrofes y protección civil.
 
-Al cerrarlo, quien estudia puede seguir una misma carga FICTICIA por camión, buque y avión y decir en cada tramo qué contrato, qué autoridad y qué régimen de responsabilidad se aplican.
+Al terminarlo, quien estudia puede seguir un mismo hecho FICTICIO (una atención con daño) por tres caminos a la vez: el reclamo administrativo, la responsabilidad civil o por falta de servicio y la responsabilidad ética y penal, y ver dónde se cruzan.
 
 ## 🧰 Antes de empezar
 
-No se requiere conocimiento técnico de navegación ni de aviación. Se explican los términos con ejemplos simples. Conviene tener una idea clara de qué es un contrato de transporte: alguien se obliga a trasladar personas o cosas de un lugar a otro por un precio.
+No se requiere formación en salud. Se explican los términos con ejemplos cotidianos. Es importante abordar con respeto los temas sensibles, como el final de la vida, la salud mental y los cadáveres. Si algo es difícil, avanza con pausas.
 
-Para cada modo de transporte, completa una ficha con cuatro datos: el contrato, la autoridad, quién responde y hasta dónde. Los convenios internacionales se citan por su nombre desde la fuente oficial, sin transcribir números, y los límites de responsabilidad se verifican en el texto vigente. Los casos son FICTICIOS.
+Al leer cada caso FICTICIO de atención de salud, separa tres planos: qué ocurrió en la consulta, qué debía hacerse y quién responde según el prestador sea público o privado. Las normas sanitarias se actualizan; cada regla concreta se verifica en la norma vigente y en el sitio del Ministerio de Salud y de la Superintendencia de Salud.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-65-01"></a>
-- **65-01 · Contrato de transporte terrestre de personas y mercaderías** — Explica el contrato por el que alguien traslada personas o cosas por tierra a cambio de un precio, y las obligaciones del porteador, como entregar a salvo y a tiempo.  
-  <sub>[← 64-24](modulo-64.md#clase-64-24) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-02 →](#clase-65-02)</sub>
+- **65-01 · Derecho a la salud en la Constitución y sistema público y privado** — Explica cómo la Constitución reconoce el derecho a la salud y cómo conviven un sistema público y uno privado, y qué puede exigir la persona en cada uno. Sirve de mapa para el resto del módulo.  
+  <sub>[← 64-18](modulo-64.md#clase-64-18) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-02 →](#clase-65-02)</sub>
 <a id="clase-65-02"></a>
-- **65-02 · Ley de Tránsito, licencias y responsabilidad por accidentes** — Presenta las reglas del tránsito y de las licencias de conducir y cuándo quien conduce responde por un accidente.  
+- **65-02 · Ministerio de Salud, Superintendencia de Salud y Fonasa** — Distingue tres instituciones: la que define las políticas de salud, la que fiscaliza a prestadores y aseguradoras, y el fondo que financia la atención del sistema público. Sirve para saber ante quién reclamar.  
   <sub>[← 65-01](#clase-65-01) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-03 →](#clase-65-03)</sub>
 <a id="clase-65-03"></a>
-- **65-03 · Transporte público y regulación de servicios** — Estudia cómo se regulan los buses, taxis y otros servicios públicos de pasajeros, y qué derechos tiene quien los usa.  
+- **65-03 · Isapres y contrato de salud previsional** — Explica el contrato entre una persona y su aseguradora privada de salud: qué cubre, cómo puede cambiar su precio y cómo se reclama. Se estudia con un plan FICTICIO.  
   <sub>[← 65-02](#clase-65-02) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-04 →](#clase-65-04)</sub>
 <a id="clase-65-04"></a>
-- **65-04 · Derecho marítimo: nave, armador y Dirección General del Territorio Marítimo** — Introduce las ideas básicas del derecho del mar: qué es una nave, quién la explota como armador y qué hace la autoridad marítima.  
+- **65-04 · Garantías explícitas en salud y protección financiera** — Enseña qué problemas de salud tienen una cobertura asegurada y cómo se limita el gasto que debe asumir la persona. Cada cobertura se verifica en la fuente oficial.  
   <sub>[← 65-03](#clase-65-03) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-05 →](#clase-65-05)</sub>
 <a id="clase-65-05"></a>
-- **65-05 · Contrato de fletamento, conocimiento de embarque y avería gruesa** — Compara el contrato para usar un buque, el documento que acredita la carga embarcada y la avería gruesa, que reparte entre los interesados los sacrificios hechos para salvar la expedición.  
+- **65-05 · Ley de derechos y deberes de las personas en atención de salud** — Presenta los derechos y deberes de quien se atiende, como recibir información, trato digno y reserva de sus datos, y cómo exigirlos.  
   <sub>[← 65-04](#clase-65-04) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-06 →](#clase-65-06)</sub>
 <a id="clase-65-06"></a>
-- **65-06 · Abordaje, salvamento y contaminación marina** — Estudia tres hechos del mar: el choque entre naves, el rescate de una nave o de su carga y la contaminación marina, con sus responsabilidades.  
+- **65-06 · Consentimiento informado y ficha clínica** — Explica la autorización informada que da el paciente antes de un tratamiento y el registro clínico donde queda su historia, con quién puede acceder a él. Sirve para ver cómo se prueba lo ocurrido en una atención.  
   <sub>[← 65-05](#clase-65-05) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-07 →](#clase-65-07)</sub>
 <a id="clase-65-07"></a>
-- **65-07 · Código Aeronáutico y Dirección General de Aeronáutica Civil** — Explica el código que ordena la aviación civil y qué organismo autoriza aeronaves, aeropuertos y personal.  
+- **65-07 · Responsabilidad civil médica y falta de servicio sanitario** — Estudia cuándo un médico o un establecimiento debe indemnizar, qué es la falta de servicio en la atención pública y cómo se prueba el daño. Se trabaja con casos FICTICIO.  
   <sub>[← 65-06](#clase-65-06) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-08 →](#clase-65-08)</sub>
 <a id="clase-65-08"></a>
-- **65-08 · Transporte aéreo: Convenio de Montreal y derechos del pasajero** — Estudia el transporte aéreo de pasajeros, el convenio internacional que fija la responsabilidad por daños y retrasos y los derechos ante una cancelación. Los límites se verifican en la fuente oficial.  
+- **65-08 · Responsabilidad penal y ética profesional en salud** — Revisa cuándo un error clínico puede ser delito y cómo se relaciona con el reproche ético de los colegios profesionales. Distingue ambos caminos y sus consecuencias.  
   <sub>[← 65-07](#clase-65-07) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-09 →](#clase-65-09)</sub>
 <a id="clase-65-09"></a>
-- **65-09 · Seguros del transporte y responsabilidad del porteador** — Presenta los seguros que cubren daños en el transporte y cuándo responde el porteador o su aseguradora, comparando el caso terrestre, el marítimo y el aéreo.  
+- **65-09 · Medicamentos, registro sanitario y fármacovigilancia** — Explica cómo un medicamento obtiene permiso para venderse y cómo se vigilan sus efectos adversos después. Sirve para ver quién responde ante un fármaco inseguro.  
   <sub>[← 65-08](#clase-65-08) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-10 →](#clase-65-10)</sub>
 <a id="clase-65-10"></a>
-- **65-10 · Derecho espacial: tratados y responsabilidad internacional** — Explica los tratados que ordenan el uso del espacio y qué Estado responde internacionalmente por los objetos que lanza.  
+- **65-10 · Farmacias y regulación de la venta de medicamentos** — Estudia qué debe cumplir una farmacia, desde su personal hasta la venta de medicamentos con receta, y qué fiscaliza la autoridad.  
   <sub>[← 65-09](#clase-65-09) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-11 →](#clase-65-11)</sub>
 <a id="clase-65-11"></a>
-- **65-11 · Régimen portuario: puertos, empresas portuarias y concesiones** — Estudia cómo se organizan los puertos, qué hacen las empresas portuarias y cómo se otorgan concesiones para operarlos.  
+- **65-11 · Investigación científica con seres humanos y comités de ética** — Explica qué exige investigar con personas: consentimiento, protección frente al riesgo y revisión previa de un comité de ética. Sirve para ver quién autoriza un estudio.  
   <sub>[← 65-10](#clase-65-10) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-12 →](#clase-65-12)</sub>
 <a id="clase-65-12"></a>
-- **65-12 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **65-12 · Donación y trasplante de órganos** — Presenta cómo se regula donar y recibir órganos, con ideas como el consentimiento y la prohibición de lucrar con ellos. Los detalles se verifican en la fuente oficial.  
   <sub>[← 65-11](#clase-65-11) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-13 →](#clase-65-13)</sub>
 <a id="clase-65-13"></a>
-- **65-13 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **65-13 · Salud mental e internación involuntaria** — Estudia las situaciones en que una persona con un problema de salud mental es internada sin su voluntad y qué controles médicos y judiciales la protegen.  
   <sub>[← 65-12](#clase-65-12) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-14 →](#clase-65-14)</sub>
 <a id="clase-65-14"></a>
-- **65-14 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 65-13](#clase-65-13) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [66-01 →](modulo-66.md#clase-66-01)</sub>
+- **65-14 · Bioética: inicio y final de la vida en el debate jurídico** — Presenta, sin tomar partido, los debates jurídicos sobre cuándo empieza la vida protegida y cómo se decide sobre el final de la vida.  
+  <sub>[← 65-13](#clase-65-13) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-15 →](#clase-65-15)</sub>
+<a id="clase-65-15"></a>
+- **65-15 · Comités de ética y tribunales de ética profesional en salud: sesiones y audiencias** — Entrena la participación en sesiones y audiencias de estos órganos: preparar los antecedentes, declarar y defender una posición ordenada. Se practica con un caso FICTICIO.  
+  <sub>[← 65-14](#clase-65-14) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-16 →](#clase-65-16)</sub>
+<a id="clase-65-16"></a>
+- **65-16 · Código Sanitario y autoridad sanitaria: atribuciones, fiscalización y sumario sanitario** — Explica la ley que ordena el sector sanitario, las facultades de la autoridad sanitaria para inspeccionar y cómo es el sumario sanitario que puede terminar en una sanción.  
+  <sub>[← 65-15](#clase-65-15) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-17 →](#clase-65-17)</sub>
+<a id="clase-65-17"></a>
+- **65-17 · Alertas y emergencias sanitarias: facultades de la autoridad sanitaria, cuarentenas y su control, frente a los estados de excepción** — Estudia qué puede ordenar la autoridad sanitaria en una emergencia, como una cuarentena, qué controles tiene y cómo se distingue de los estados de excepción constitucional.  
+  <sub>[← 65-16](#clase-65-16) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-18 →](#clase-65-18)</sub>
+<a id="clase-65-18"></a>
+- **65-18 · Regulación sanitaria del tabaco y del alcohol; prevención y tratamiento de las adicciones** — Revisa cómo se limitan el consumo y la publicidad del tabaco y del alcohol, y qué se hace para prevenir y tratar las adicciones.  
+  <sub>[← 65-17](#clase-65-17) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-19 →](#clase-65-19)</sub>
+<a id="clase-65-19"></a>
+- **65-19 · Medicinas complementarias: qué está regulado, quién puede ejercerlas y límites de la publicidad** — Explica qué terapias complementarias están reguladas, quién puede ejercerlas legalmente y qué límites tiene anunciarlas.  
+  <sub>[← 65-18](#clase-65-18) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-20 →](#clase-65-20)</sub>
+<a id="clase-65-20"></a>
+- **65-20 · Cadáver, cementerios y servicios funerarios: régimen sanitario y derechos de los deudos** — Estudia el trato legal del cadáver, el funcionamiento de cementerios y servicios funerarios y los derechos de la familia en el duelo.  
+  <sub>[← 65-19](#clase-65-19) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-21 →](#clase-65-21)</sub>
+<a id="clase-65-21"></a>
+- **65-21 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 65-20](#clase-65-20) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-22 →](#clase-65-22)</sub>
+<a id="clase-65-22"></a>
+- **65-22 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 65-21](#clase-65-21) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-23 →](#clase-65-23)</sub>
+<a id="clase-65-23"></a>
+- **65-23 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 65-22](#clase-65-22) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [66-01 →](modulo-66.md#clase-66-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Contrato de transporte
+### Derecho a la salud y acceso
 
-Una persona o empresa porteadora se compromete a trasladar algo o a alguien. Responde por pérdida, daño o retraso, con reglas especiales según el modo de transporte.
+No es lo mismo tener derecho a la salud que recibir cualquier prestación. El sistema reconoce garantías explícitas para ciertos problemas de salud, con acceso, oportunidad, calidad y protección financiera.
 
-### Avería gruesa
+### Consentimiento informado
 
-En el mar, a veces se sacrifica parte de la carga para salvar el buque. Los daños se reparten entre los interesados. Es una idea de solidaridad marítima.
+La persona decide sobre su cuerpo con información suficiente. Para un procedimiento FICTICIO, el equipo debe explicar riesgos, alternativas y beneficios; firmar un papel sin explicar no basta.
 
-### Conocimiento de embarque
+### Falta de servicio y responsabilidad médica
 
-Es el documento que acredita que una mercadería fue embarcada y permite reclamarla. Funciona a la vez como recibo, contrato y título de la carga.
+Cuando el daño ocurre en un servicio público, se habla de falta de servicio; en un servicio privado, de responsabilidad civil por culpa. Las vías de reclamo y los plazos de cada régimen se verifican en la fuente oficial al desarrollar la clase.
 
-### Convenio de Montreal
+### Farmacovigilancia
 
-Es un tratado internacional sobre el transporte aéreo que regula la responsabilidad de las aerolíneas por pasajeros, equipaje y carga. Un vuelo FICTICIO con equipaje perdido se analiza con sus reglas.
+Es el seguimiento de los efectos de los medicamentos una vez en el mercado. Permite detectar reacciones adversas que no se vieron en los ensayos.
 
-### Derecho espacial
+### Autoridad sanitaria
 
-Regula la actividad en el espacio mediante tratados. Establece responsabilidad internacional de los Estados por sus actividades y por daños causados por objetos espaciales.
+Puede fiscalizar, sancionar y, en una emergencia, ordenar medidas como cuarentenas. Sus facultades son distintas de las de un estado de excepción y se controlan judicialmente.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que el porteador responde siempre por todo. | Hay límites y exenciones según el modo y el tratado. |
-| Pensar que las reglas del transporte terrestre sirven igual para el aéreo. | Cada modo tiene su régimen. |
-| Confundir abordaje con avería gruesa. | El abordaje es una colisión entre naves; la avería gruesa es un sacrificio para salvar la expedición. |
-| Suponer que el derecho espacial es solo ciencia ficción. | Es un ámbito real con tratados y responsabilidad internacional. |
-| Olvidar el seguro del transporte. | Es clave para cubrir pérdidas y repartir riesgos. |
-| Citar el monto máximo que debe pagar el porteador sin revisar el texto vigente del convenio. | Los límites cambian con las revisiones de los tratados; se consultan en la fuente oficial antes de usarlos en un caso. |
+| Creer que el consentimiento informado es solo una firma. | Es un proceso de información y decisión; el documento es su constancia. |
+| Pensar que toda complicación médica es mala praxis. | Hay riesgos propios del tratamiento; la responsabilidad requiere falta de diligencia. |
+| Confundir isapre con Fonasa. | Son sistemas distintos con reglas de contrato, financiamiento y garantías diferentes. |
+| Creer que las medicinas complementarias no tienen regulación. | Hay reglas sobre quién las ejerce y sobre su publicidad. |
+| Suponer que una internación involuntaria es una decisión libre del hospital. | Requiere control y garantías. |
+| Olvidar el derecho a acceder a la ficha clínica. | Tiene reglas de acceso y de reserva. |
 
 ## ✅ Al terminar podrás
 
-- Podrás explicar el contrato de transporte terrestre y la responsabilidad en accidentes de tránsito.
-- Podrás describir el régimen del transporte público y sus autoridades.
-- Podrás explicar nave, armador, fletamento, conocimiento de embarque y avería gruesa.
-- Podrás distinguir abordaje, salvamento y contaminación marina.
-- Podrás explicar los derechos de los pasajeros en el transporte aéreo y el rol del Convenio de Montreal.
-- Podrás describir el régimen portuario y sus concesiones.
-- Podrás explicar los principios del derecho espacial y la responsabilidad internacional.
+- Podrás explicar el derecho a la salud y cómo se organizan el sistema público y el privado.
+- Podrás distinguir las funciones del Ministerio, la Superintendencia y Fonasa.
+- Podrás explicar los derechos del paciente, el consentimiento informado y la ficha clínica.
+- Podrás distinguir responsabilidad civil médica y falta de servicio sanitario.
+- Podrás reconocer la regulación de medicamentos, farmacias e investigación con personas.
+- Podrás describir los marcos de trasplantes, salud mental y debates de bioética.
+- Podrás explicar las atribuciones de la autoridad sanitaria en fiscalización y emergencias.
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia modo por modo: tierra, mar, aire, espacio. Para cada uno, completa una ficha con contrato, autoridad, responsabilidad, seguro y límites. Con un caso FICTICIO de una mercadería que viaja en camión, buque y avión, detecta qué régimen se aplica en cada tramo.
+Estudia primero el sistema, luego la relación con pacientes, después las áreas especiales y por último la autoridad sanitaria. Para cada tema, arma una ficha con derecho, deber, responsable y vía de reclamo. Con un caso FICTICIO de una atención con daño, recorre las posibles responsabilidades.
 
-En el laboratorio adversarial aplica a una pérdida de carga marítima las reglas del camión, o a un equipaje aéreo las del bus, y explica por qué cada modo tiene su régimen. Un resumen de IA sobre límites de responsabilidad no es fuente: se compara con el texto oficial del convenio. Cierra con la evaluación aplicada y la integración.
+En el laboratorio adversarial prueba las confusiones típicas de este módulo: tratar a Fonasa y a las isapres como si fueran lo mismo, o llamar mala praxis a cualquier mal resultado. Recuerda que una IA no es fuente sobre tratamientos ni sobre derechos del paciente, y contrasta con el texto oficial cualquier afirmación suya. Cierra con la evaluación aplicada y la integración.
 
 ## 🏛️ Fuentes del módulo
 
@@ -154,13 +181,12 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas de tránsito, marítimas, aeronáuticas y portuarias. Sirve para citarlas con jurisdicción, número y fecha de consulta. |
-| [Ministerio de Defensa Nacional](https://www.defensa.cl) | Portal del ministerio del que dependen las autoridades marítima y aeronáutica; sus sitios propios se verifican al desarrollar la clase. |
-| [Servicio Nacional de Aduanas](https://www.aduana.cl) | Control aduanero de las cargas que entran y salen por puertos y aeropuertos. |
-| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Texto de los tratados de transporte aéreo, marítimo y espacial de que Chile es parte. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias sobre accidentes de tránsito y daños a la carga, ubicadas por tribunal, rol y fecha. |
-| [Directemar](https://www.directemar.cl) | Autoridad marítima: punto de partida para transporte marítimo. |
-| [Dirección General de Aeronáutica Civil](https://www.dgac.gob.cl) | Autoridad aeronáutica civil: punto de partida para transporte aéreo. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Sanitario, normas sobre derechos del paciente, medicamentos y trasplantes en su texto vigente. Sirve para citarlas con jurisdicción, número y fecha de consulta. |
+| [Superintendencia de Salud](https://www.supersalud.gob.cl) | Contratos de salud previsional, garantías explícitas y reclamos de usuarios contra isapres y prestadores. |
+| [Servicio Médico Legal](https://www.sml.gob.cl) | Peritajes médico-legales y de salud mental que pueden ordenarse en casos de responsabilidad médica. |
+| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Estándares de derechos humanos sobre el derecho a la salud y la situación de grupos vulnerables. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Fallos sobre responsabilidad médica y falta de servicio sanitario, identificados por tribunal, rol y fecha. |
+| [Ministerio de Salud](https://www.minsal.cl) | Portada del ministerio de salud; punto de partida para regulación sanitaria, farmacia y bioética. |
 
 ## 🔗 Dónde encaja
 
@@ -168,9 +194,9 @@ Este módulo pertenece al [bloque F](../bloques/F/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 14 · Derecho administrativo general](modulo-14.md)
-- [Módulo 15 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-15.md)
-- [Módulo 22 · Responsabilidad civil contractual y extracontractual](modulo-22.md)
+- [Módulo 15 · Derecho administrativo general](modulo-15.md)
+- [Módulo 16 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-16.md)
+- [Módulo 34 · Ley penal y teoría del delito](modulo-34.md)
 
 ## 📚 Clases
 
@@ -178,62 +204,80 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 65-01 | Contrato de transporte terrestre de personas y mercaderías | contenido | planificada |
-| 65-02 | Ley de Tránsito, licencias y responsabilidad por accidentes | contenido | planificada |
-| 65-03 | Transporte público y regulación de servicios | contenido | planificada |
-| 65-04 | Derecho marítimo: nave, armador y Dirección General del Territorio Marítimo | contenido | planificada |
-| 65-05 | Contrato de fletamento, conocimiento de embarque y avería gruesa | contenido | planificada |
-| 65-06 | Abordaje, salvamento y contaminación marina | contenido | planificada |
-| 65-07 | Código Aeronáutico y Dirección General de Aeronáutica Civil | contenido | planificada |
-| 65-08 | Transporte aéreo: Convenio de Montreal y derechos del pasajero | contenido | planificada |
-| 65-09 | Seguros del transporte y responsabilidad del porteador | contenido | planificada |
-| 65-10 | Derecho espacial: tratados y responsabilidad internacional | contenido | planificada |
-| 65-11 | Régimen portuario: puertos, empresas portuarias y concesiones | contenido | planificada |
-| 65-12 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 65-13 | Evaluación aplicada | cierre | planificada |
-| 65-14 | Integración y control de vigencia | cierre | planificada |
+| 65-01 | Derecho a la salud en la Constitución y sistema público y privado | contenido | planificada |
+| 65-02 | Ministerio de Salud, Superintendencia de Salud y Fonasa | contenido | planificada |
+| 65-03 | Isapres y contrato de salud previsional | contenido | planificada |
+| 65-04 | Garantías explícitas en salud y protección financiera | contenido | planificada |
+| 65-05 | Ley de derechos y deberes de las personas en atención de salud | contenido | planificada |
+| 65-06 | Consentimiento informado y ficha clínica | contenido | planificada |
+| 65-07 | Responsabilidad civil médica y falta de servicio sanitario | contenido | planificada |
+| 65-08 | Responsabilidad penal y ética profesional en salud | contenido | planificada |
+| 65-09 | Medicamentos, registro sanitario y fármacovigilancia | contenido | planificada |
+| 65-10 | Farmacias y regulación de la venta de medicamentos | contenido | planificada |
+| 65-11 | Investigación científica con seres humanos y comités de ética | contenido | planificada |
+| 65-12 | Donación y trasplante de órganos | contenido | planificada |
+| 65-13 | Salud mental e internación involuntaria | contenido | planificada |
+| 65-14 | Bioética: inicio y final de la vida en el debate jurídico | contenido | planificada |
+| 65-15 | Comités de ética y tribunales de ética profesional en salud: sesiones y audiencias | contenido | planificada |
+| 65-16 | Código Sanitario y autoridad sanitaria: atribuciones, fiscalización y sumario sanitario | contenido | planificada |
+| 65-17 | Alertas y emergencias sanitarias: facultades de la autoridad sanitaria, cuarentenas y su control, frente a los estados de excepción | contenido | planificada |
+| 65-18 | Regulación sanitaria del tabaco y del alcohol; prevención y tratamiento de las adicciones | contenido | planificada |
+| 65-19 | Medicinas complementarias: qué está regulado, quién puede ejercerlas y límites de la publicidad | contenido | planificada |
+| 65-20 | Cadáver, cementerios y servicios funerarios: régimen sanitario y derechos de los deudos | contenido | planificada |
+| 65-21 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 65-22 | Evaluación aplicada | cierre | planificada |
+| 65-23 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-27 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
+36 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
 
-- **[abordaje](../../docs/glosarios/letra-a.md):** Choque entre dos barcos.
-- **[accidente de tránsito](../../docs/glosarios/letra-a.md):** Choque o hecho en que participan vehículos en la vía y hay daños.
-- **[aeronave](../../docs/glosarios/letra-a.md):** Vehículo que vuela, como avión o helicóptero.
-- **[armador](../../docs/glosarios/letra-a.md):** Persona que explota un barco con fines comerciales.
-- **[arribada forzosa](../../docs/glosarios/letra-a.md):** Llegada a un puerto distinto por una emergencia.
-- **[avería gruesa](../../docs/glosarios/letra-a.md):** Es cuando se sacrifica parte de la carga o del barco para salvar la expedición, y todos comparten la pérdida.
-- **[capitán de nave](../../docs/glosarios/letra-c.md):** Persona que manda un barco.
-- **[carta de porte](../../docs/glosarios/letra-c.md):** Documento que acredita el transporte terrestre de mercaderías.
-- **[contrato de fletamento](../../docs/glosarios/letra-c.md):** Alquiler de un barco o de espacio en él para transportar carga.
-- **[denegación de embarque](../../docs/glosarios/letra-d.md):** Cuando la aerolínea no deja subir a un pasajero que tenía pasaje.
-- **[derecho espacial](../../docs/glosarios/letra-d.md):** Reglas jurídicas sobre actividades en el espacio ultraterrestre.
-- **[Dirección General del Territorio Marítimo](../../docs/glosarios/letra-d.md):** Autoridad marítima que controla puertos, naves y costas.
-- **[infracción de tránsito](../../docs/glosarios/letra-i.md):** Falta cometida al manejar o circular.
-- **[licencia de conducir](../../docs/glosarios/letra-l.md):** Permiso para manejar vehículos.
-- **[límite de responsabilidad del porteador](../../docs/glosarios/letra-l.md):** Tope de dinero que el transportista debe pagar si hay daño a la carga.
-- **[nave](../../docs/glosarios/letra-n.md):** Barco, embarcación apta para navegar.
-- **[naviero](../../docs/glosarios/letra-n.md):** Empresario que se dedica a la navegación mercante.
-- **[permiso de circulación](../../docs/glosarios/letra-p.md):** Pago y autorización anual para usar un vehículo.
-- **[porteador](../../docs/glosarios/letra-p.md):** Quien se encarga de transportar.
-- **[retraso y cancelación de vuelo](../../docs/glosarios/letra-r.md):** Cuando el vuelo sale muy tarde o no se realiza.
-- **[revisión técnica](../../docs/glosarios/letra-r.md):** Control periódico de que un vehículo está en condiciones de circular.
-- **[salvamento marítimo](../../docs/glosarios/letra-s.md):** Rescate de un barco o carga en peligro en el mar.
-- **[seguro de transporte](../../docs/glosarios/letra-s.md):** Seguro que cubre pérdidas de mercaderías durante el viaje.
-- **[seguro obligatorio de accidentes personales](../../docs/glosarios/letra-s.md):** Seguro que cubre a las víctimas de accidentes de tránsito.
-- **[sobreventa de pasajes](../../docs/glosarios/letra-s.md):** Venta de más pasajes que asientos disponibles.
-- **[transporte aéreo](../../docs/glosarios/letra-t.md):** Es el traslado de pasajeros o carga por avión.
-- **[varadura](../../docs/glosarios/letra-v.md):** Cuando un barco queda atascado en el fondo.
+- **[acreditación de prestadores](../../docs/glosarios/letra-a.md):** Certificación de que un centro de salud cumple estándares de calidad.
+- **[alta médica](../../docs/glosarios/letra-a.md):** Autorización del médico para que el paciente deje el hospital.
+- **[autorización sanitaria](../../docs/glosarios/letra-a.md):** Permiso que da la autoridad de salud para funcionar a locales y establecimientos.
+- **[cementerio](../../docs/glosarios/letra-c.md):** Lugar autorizado para sepultar cadáveres, sujeto a normas sanitarias.
+- **[comité ético científico](../../docs/glosarios/letra-c.md):** Grupo que revisa si una investigación con personas es ética.
+- **[consentimiento informado](../../docs/glosarios/letra-c.md):** Es la autorización que da un paciente luego de que le explican en qué consiste un tratamiento y sus riesgos.
+- **[cotización de salud](../../docs/glosarios/letra-c.md):** Parte del sueldo que se destina a financiar la salud del trabajador.
+- **[cuidados paliativos](../../docs/glosarios/letra-c.md):** Atención para aliviar el dolor y mejorar la calidad de vida de enfermos graves.
+- **[directriz anticipada](../../docs/glosarios/letra-d.md):** Instrucciones que alguien deja para su tratamiento si no puede decidir después.
+- **[donante de órganos](../../docs/glosarios/letra-d.md):** Persona que permite que sus órganos se usen para salvar a otros.
+- **[emergencia sanitaria](../../docs/glosarios/letra-e.md):** Situación grave de salud pública en que la autoridad puede tomar medidas excepcionales.
+- **[ensayo clínico](../../docs/glosarios/letra-e.md):** Estudio con personas para ver si un tratamiento funciona y es seguro.
+- **[eutanasia](../../docs/glosarios/letra-e.md):** Poner fin a la vida de una persona enferma para evitar su sufrimiento.
+- **[falta de servicio sanitario](../../docs/glosarios/letra-f.md):** Es cuando un hospital público atiende mal o tarde, y por eso causa un daño a un paciente.
+- **[farmacovigilancia](../../docs/glosarios/letra-f.md):** Vigilancia de los efectos no deseados de los medicamentos.
+- **[ficha clínica](../../docs/glosarios/letra-f.md):** Es el registro donde se anotan los datos de salud y tratamientos de un paciente.
+- **[Fonasa](../../docs/glosarios/letra-f.md):** Es el seguro público de salud en Chile.
+- **[garantías explícitas en salud](../../docs/glosarios/letra-g.md):** Es un conjunto de enfermedades con acceso, plazos y costos garantizados por ley.
+- **[historia clínica](../../docs/glosarios/letra-h.md):** Registro de la atención y evolución de un paciente.
+- **[internación involuntaria](../../docs/glosarios/letra-i.md):** Hospitalización psiquiátrica que se hace sin que la persona la acepte.
+- **[interrupción del embarazo](../../docs/glosarios/letra-i.md):** Término voluntario de un embarazo en las situaciones que la ley permite.
+- **[Isapre](../../docs/glosarios/letra-i.md):** Es una empresa privada de salud donde las personas pueden afiliarse y pagar su plan.
+- **[lex artis](../../docs/glosarios/letra-l.md):** Reglas y buenas prácticas de una profesión, como la medicina.
+- **[muerte encefálica](../../docs/glosarios/letra-m.md):** Pérdida total y definitiva de funciones del cerebro.
+- **[negligencia médica](../../docs/glosarios/letra-n.md):** Error o descuido grave de un profesional de la salud que daña al paciente.
+- **[obligación de medios](../../docs/glosarios/letra-o.md):** Compromiso de hacer lo posible, sin garantizar un resultado.
+- **[prestador de salud](../../docs/glosarios/letra-p.md):** Hospital, clínica, consultorio o profesional que entrega atención médica.
+- **[receta médica](../../docs/glosarios/letra-r.md):** Documento donde el médico indica un medicamento.
+- **[registro sanitario](../../docs/glosarios/letra-r.md):** Autorización para vender un medicamento o alimento.
+- **[secreto profesional médico](../../docs/glosarios/letra-s.md):** Deber del médico de no revelar lo que sabe de su paciente.
+- **[seguro de salud](../../docs/glosarios/letra-s.md):** Sistema que cubre parte de los gastos médicos de una persona.
+- **[servicios funerarios](../../docs/glosarios/letra-s.md):** Servicios que se contratan para velar, trasladar y sepultar o cremar a una persona fallecida.
+- **[sumario sanitario](../../docs/glosarios/letra-s.md):** Investigación de la autoridad de salud ante una infracción.
+- **[Superintendencia de Salud](../../docs/glosarios/letra-s.md):** Es el organismo que supervisa a las isapres, al Fonasa y a los prestadores de salud.
+- **[trasplante](../../docs/glosarios/letra-t.md):** Cirugía en que un órgano sano reemplaza a uno enfermo.
+- **[urgencia vital](../../docs/glosarios/letra-u.md):** Situación en que una persona puede morir o quedar con grave daño si no la atienden de inmediato.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 65-12. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 65-13, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 65-21. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 65-22, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Recursos naturales, pesca y mar](../../rutas/recursos-naturales-pesca.md)
+- [Sanitario](../../rutas/sanitario.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

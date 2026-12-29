@@ -1,90 +1,90 @@
 {
- "de_que_trata": "Este módulo trata de las reglas morales y profesionales que guían a quien ejerce el Derecho. Parte por la pregunta de por qué existe una ética profesional, con sus fundamentos filosóficos, y avanza al Código de Ética del Colegio de Abogados, la probidad, la lealtad y la veracidad ante el tribunal. Se detiene en dos deberes que definen la profesión: el secreto profesional y la gestión de conflictos de interés.\n\nLuego aborda temas prácticos: honorarios y transparencia, publicidad y captación de clientela, responsabilidad disciplinaria, civil y penal del abogado, y dilemas éticos de la práctica. Una parte actual estudia la ética del uso de inteligencia artificial: qué debe declararse, cómo se verifica una cita y qué responsabilidad disciplinaria o civil puede surgir por presentar contenido generado sin control, según las normas vigentes que se verifican en la fuente oficial. También se estudia el comité de ética y el régimen disciplinario interno de un estudio y el delicado límite entre el deber de callar y el deber de informar.\n\nEl módulo no se limita a enumerar reglas: enseña a tomar decisiones ante situaciones ambiguas, con un método de análisis (hechos, deberes en tensión, alternativas, consecuencias, consulta). Quien lo termina sabe qué hacer cuando un cliente pide algo dudoso, cuando hay un conflicto de intereses o cuando una herramienta de IA arroja una cita que no existe.",
- "por_que_aqui": "Este módulo sigue al de profesiones jurídicas, que mostró quiénes son los actores, y precede al de gestión del estudio, que organiza el trabajo diario. Va aquí porque cada decisión de gestión, desde cobrar hasta aceptar un cliente, tiene una dimensión ética.\n\nDa por sabidos los roles de jueces, fiscales, defensores y auxiliares, y los principios generales de responsabilidad civil y penal. Se conecta con el bloque penal por los deberes de la defensa y con el de LegalTech por la ética del uso de IA.\n\nHabilita los módulos de clínica jurídica y de proyecto final, donde los dilemas éticos forman parte de la evaluación, y los de persuasión y comunicación, que ponen el límite de la manipulación. Es un módulo que atraviesa toda la práctica, por eso su lugar es temprano en el bloque.",
- "antes_de_empezar": "No se necesita formación filosófica. Basta con la disposición a discutir casos incómodos y a aceptar que dos deberes valiosos pueden chocar. Se espera haber visto cómo funciona un estudio y cómo se relaciona un abogado con su cliente.\n\nHábitos propios: ante un dilema, escribe qué deberes están en tensión (por ejemplo, confidencialidad y protección de terceros), qué opciones tienes y a quién puedes consultar. Nunca decidas solo un dilema grave si hay un comité o un colega de confianza.\n\nSe citan los códigos y las reglas por su nombre; el contenido exacto de deberes, sanciones y procedimientos se verifica en la fuente oficial al desarrollar la clase. Los casos son FICTICIOS y sin datos personales.",
+ "de_que_trata": "Este módulo enseña a escribir como lo hacen los buenos profesionales del Derecho: con claridad, precisión y orden. Parte por las bases de la escritura jurídica, sus errores frecuentes y la estructura lógica de un texto, y sigue con la forma correcta de citar normas, sentencias y doctrina.\n\nLuego recorre los escritos que un abogado redacta día a día: demandas y contestaciones, escritos de trámite, recursos con su fundamentación, dictámenes y memorandos, y contratos y cláusulas. Se explica cómo se escribe una sentencia y cómo se motiva una decisión, aunque quien aprende sea abogado y no juez, porque entender la motivación mejora cualquier alegato. Se enseña lenguaje claro para documentos públicos, la técnica legislativa de un proyecto de ley y la edición y el control de calidad de un texto antes de firmarlo.\n\nHay clases prácticas sobre listas de verificación, uso de modelos y formularios, qué hacer cuando la norma es oscura o incompleta y cómo escribir en inglés jurídico. Quien termina el módulo debería poder redactar un escrito comprensible para un juez ocupado y un contrato comprensible para un cliente sin formación jurídica, y revisar su propio trabajo con método.",
+ "por_que_aqui": "Es el primer módulo del bloque de práctica profesional. Después de estudiar las materias, aquí se aprende a ponerlas por escrito. Antes de él, el bloque de comparado mostró que cada sistema tiene sus formas; aquí se aprenden las nuestras.\n\nDa por sabidas las nociones básicas de proceso civil, de contratos y de fuentes del Derecho, porque se redacta sobre esas materias. No exige conocimientos de lingüística.\n\nHabilita los módulos siguientes de práctica: la oratoria, que lleva a la voz lo que aquí se escribe, la prueba, que exige escritos bien fundados, y la ética y la gestión del estudio, que usan modelos y listas de control. También sirve para los módulos de clínica jurídica y proyecto final, donde se redactarán demandas, recursos y dictámenes completos.",
+ "antes_de_empezar": "Conviene tener a mano un escrito jurídico cualquiera, por ejemplo una demanda ficticia, y leerlo como lector, no como autor. Pregúntate qué entiendes y qué no. No se necesita talento literario; se necesita disciplina y revisión.\n\nHábitos de estudio propios: escribir primero la idea en una oración, luego el esqueleto del texto y por último el desarrollo; leer en voz alta cada párrafo; y revisar una vez más buscando solo errores de citas. Nunca se copia una cláusula o un modelo sin entender para qué sirve cada parte.\n\nSi se trabaja con una herramienta de IA para redactar, se declara su uso y se verifica cada cita y cada norma en la fuente oficial. La IA nunca es fuente.",
  "conceptos_clave": [
   {
-   "titulo": "Secreto profesional",
-   "texto": "El abogado debe guardar reserva de lo que su cliente le confía. Funciona como la confianza entre paciente y médico: sin ella nadie hablaría con franqueza."
+   "titulo": "Claridad y concisión",
+   "texto": "Un texto claro es el que se entiende a la primera lectura. Ejemplo FICTICIO: reemplazar una frase de sesenta palabras por tres frases cortas con el mismo contenido."
   },
   {
-   "titulo": "Conflicto de interés",
-   "texto": "Surge cuando el abogado tiene intereses o deberes que chocan con los de su cliente. Ejemplo FICTICIO: representar a dos socios cuyos intereses se oponen."
+   "titulo": "Estructura lógica",
+   "texto": "Todo escrito jurídico responde a un orden: hechos, derecho, petición. Es como el plano de una casa: sin él, los muros no se sostienen."
   },
   {
-   "titulo": "Lealtad y veracidad",
-   "texto": "El abogado es leal al cliente, pero no puede mentir al tribunal ni presentar pruebas falsas. La lealtad tiene límites."
+   "titulo": "Citación",
+   "texto": "Citar es decir de dónde viene cada afirmación. Una cita incompleta o inventada resta credibilidad y puede ser falta ética."
   },
   {
-   "titulo": "Control ético",
-   "texto": "Son los mecanismos disciplinarios del gremio y de los tribunales para sancionar faltas, sin perjuicio de la responsabilidad civil o penal."
+   "titulo": "Motivación",
+   "texto": "Explicar por qué se decide o se pide algo. Una decisión sin motivación no se puede revisar, y un alegato sin motivación no convence."
   },
   {
-   "titulo": "Ética de la inteligencia artificial",
-   "texto": "Usar IA no exime de responsabilidad. El abogado debe verificar toda cita, proteger los datos del cliente y declarar su uso cuando corresponda."
+   "titulo": "Técnica legislativa",
+   "texto": "Es el conjunto de reglas para redactar normas: definiciones, remisiones y coherencia. Sirve a quien redacta una ley y a quien debe interpretarla."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que el secreto profesional es absoluto.",
-   "correccion": "Tiene excepciones y límites que la clase analiza, y se verifican en la fuente oficial."
+   "error": "Escribir largo para parecer técnico.",
+   "correccion": "La brevedad y la precisión son signos de dominio; se elimina lo que no aporta."
   },
   {
-   "error": "Pensar que cobrar sin contrato escrito no genera problemas.",
-   "correccion": "La transparencia en honorarios evita conflictos y es un deber ético."
+   "error": "Mezclar hechos y argumentos jurídicos.",
+   "correccion": "Se separan en secciones para que el lector distinga lo que ocurrió de lo que se concluye."
   },
   {
-   "error": "Captar clientes con promesas de resultado.",
-   "correccion": "La publicidad debe ser veraz y no puede prometer lo que no depende del abogado."
+   "error": "Copiar un modelo sin adaptarlo.",
+   "correccion": "Un formulario es un punto de partida; hay que ajustarlo al caso y a la norma vigente."
   },
   {
-   "error": "Presentar una cita generada por IA sin verificarla.",
-   "correccion": "Se comprueba en la fuente oficial; presentar citas inexistentes puede acarrear responsabilidad disciplinaria o civil según las normas vigentes (se verifica en la fuente oficial)."
+   "error": "Citar de memoria.",
+   "correccion": "Toda cita se verifica en la fuente oficial y se anota la fecha de consulta."
   },
   {
-   "error": "Ignorar un conflicto de interés porque el cliente no se queja.",
-   "correccion": "El conflicto debe evaluarse antes de aceptar el encargo y, si procede, informarse y manejarse."
+   "error": "Usar latinismos y fórmulas sin necesidad.",
+   "correccion": "El lenguaje claro permite que el ciudadano entienda; se usa lo técnico solo cuando aporta precisión."
   },
   {
-   "error": "Resolver solo un dilema grave.",
-   "correccion": "Se recomienda consultar con el comité ético del estudio o con el gremio."
+   "error": "Entregar el texto sin revisión.",
+   "correccion": "La lista de control previa a firmar o presentar evita errores de plazo, competencia y firma."
   }
  ],
  "al_terminar": [
-  "explicarás por qué existe una ética profesional y cómo se justifica",
-  "aplicarás los deberes de probidad, lealtad y veracidad a casos prácticos",
-  "distinguirás el secreto profesional de la obligación de informar en casos excepcionales",
-  "detectarás un conflicto de interés y propondrás cómo manejarlo",
-  "explicarás el régimen disciplinario, civil y penal de la abogacía",
-  "usarás herramientas de IA con verificación y trazabilidad",
-  "analizarás un dilema ético con un método ordenado"
+  "redactarás una demanda y una contestación con estructura clara",
+  "fundamentarás un recurso identificando el agravio",
+  "escribirás un dictamen o memorando con conclusión útil",
+  "redactarás cláusulas contractuales claras y completas",
+  "aplicarás lenguaje claro en documentos dirigidos a ciudadanos",
+  "revisarás un texto con una lista de control antes de presentarlo",
+  "resolverás una redacción cuando la norma es oscura o incompleta"
  ],
- "como_estudiar": "Estudia en tres movimientos: fundamentos y código, deberes concretos (secreto, conflictos, honorarios, publicidad) y responsabilidad. Después de cada clase, resuelve un dilema FICTICIO con el método de análisis del módulo.\n\nEn el laboratorio adversarial toma una respuesta de IA sobre un deber ético y contrástala con la fuente oficial del gremio. La evaluación aplicada plantea un dilema con secreto profesional y riesgo para un tercero; defiende tu decisión por escrito. Mantén una lista de situaciones que te generaron duda y revísala al terminar.",
+ "como_estudiar": "Sigue el orden de los escritos: lenguaje y estructura, luego escritos judiciales, después dictámenes y contratos, y al final técnica legislativa y edición. Cada semana redacta un texto breve sobre un caso FICTICIO y pide a un compañero que lo lea y diga qué entendió.\n\nUsa la lista de control del módulo en cada ejercicio. En el laboratorio adversarial toma un escrito generado por IA y busca citas dudosas, frases vagas y errores de estructura. La evaluación aplicada pide redactar un escrito completo con fuentes verificadas. Guarda tus borradores para compararlos con la versión final y medir tu progreso.",
  "fuentes": [
   {
-   "nombre": "Poder Judicial",
-   "descripcion": "Deberes de los abogados ante los tribunales",
-   "url": "https://www.pjud.cl"
-  },
-  {
-   "nombre": "Ministerio de Justicia y Derechos Humanos",
-   "descripcion": "Regulación de la profesión",
-   "url": "https://www.minjusticia.gob.cl"
-  },
-  {
    "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Normas vigentes sobre ejercicio profesional",
+   "descripcion": "Textos vigentes y técnica legislativa",
    "url": "https://www.bcn.cl"
   },
   {
-   "nombre": "Defensoría Penal Pública",
-   "descripcion": "Deberes y reglas de actuación de la defensa penal; el Código de Ética del Colegio de Abogados se verifica en su portal oficial al desarrollar la clase",
-   "url": "https://www.dpp.cl"
+   "nombre": "Poder Judicial",
+   "descripcion": "Modelos de actuaciones y sentencias públicas",
+   "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Colegio de Abogados de Chile",
-   "descripcion": "Entidad gremial: punto de partida para la ética profesional (no es organismo público).",
-   "url": "https://www.colegioabogados.cl"
+   "nombre": "Cámara de Diputadas y Diputados",
+   "descripcion": "Proyectos de ley y su estructura",
+   "url": "https://www.camara.cl"
+  },
+  {
+   "nombre": "Senado",
+   "descripcion": "Proceso legislativo y textos en tramitación",
+   "url": "https://www.senado.cl"
+  },
+  {
+   "nombre": "Diario Oficial",
+   "descripcion": "Forma de publicación de las normas",
+   "url": "https://www.diariooficial.interior.gob.cl"
   }
  ]
 }

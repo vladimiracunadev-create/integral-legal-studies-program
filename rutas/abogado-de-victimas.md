@@ -3,9 +3,9 @@
 
 # 🕊️ Abogado de víctimas y querellante
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -61,33 +61,33 @@ El programa **no** te habilita para representar a nadie ni sustituye la formaci�
 
 ## 🗺️ Tu ruta en el programa
 
-**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 78 — Ética y deontología profesional](../curriculum/modulos/modulo-78.md). Hazlos primero; el resto se apoya en ellos.
+**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 82 — Ética y deontología profesional](../curriculum/modulos/modulo-82.md). Hazlos primero; el resto se apoya en ellos.
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 11 — Derechos fundamentales y garantías constitucionales**](../curriculum/modulos/modulo-11.md) (clases 11-01 a 11-26). Es el marco de derechos y garantías en que se mueve toda la víctima y todo imputado.
-   Clases clave: [11-01 · Teoría general de los derechos fundamentales](../curriculum/modulos/modulo-11.md), [11-08 · Debido proceso y garantías penales constitucionales](../curriculum/modulos/modulo-11.md), [11-23 · Tutela judicial efectiva y acceso a la justicia como derecho](../curriculum/modulos/modulo-11.md)
-2. 📚 [**Módulo 25 — Infancia, adolescencia y violencia intrafamiliar**](../curriculum/modulos/modulo-25.md) (clases 25-01 a 25-19). Cubre la violencia intrafamiliar y la protección de niñas, niños y adolescentes.
-   Clases clave: [25-02 · Interés superior del niño y derecho a ser oído](../curriculum/modulos/modulo-25.md), [25-09 · Violencia intrafamiliar: concepto y sujetos](../curriculum/modulos/modulo-25.md), [25-10 · Procedimiento y medidas cautelares en violencia intrafamiliar](../curriculum/modulos/modulo-25.md)
-3. 📚 [**Módulo 34 — Proceso penal: etapas y garantías**](../curriculum/modulos/modulo-34.md) (clases 34-01 a 34-35). Muestra las etapas por las que pasa una causa y dónde interviene la víctima.
-   Clases clave: [34-07 · Inicio del procedimiento: denuncia y querella](../curriculum/modulos/modulo-34.md), [34-10 · Formalización de la investigación](../curriculum/modulos/modulo-34.md), [34-18 · Salidas alternativas: suspensión condicional del procedimiento](../curriculum/modulos/modulo-34.md), [34-19 · Acuerdos reparatorios](../curriculum/modulos/modulo-34.md)
-4. 📚 [**Módulo 36 — Ministerio Público, defensa, querellante y víctima**](../curriculum/modulos/modulo-36.md) (clases 36-01 a 36-18). Es el módulo propio del rol: querellante, derechos de la víctima y reparación.
-   Clases clave: [36-07 · Querellante y su intervención en el proceso](../curriculum/modulos/modulo-36.md), [36-08 · Derechos de la víctima en el proceso penal](../curriculum/modulos/modulo-36.md), [36-10 · Medidas de protección de víctimas y testigos](../curriculum/modulos/modulo-36.md), [36-11 · Reparación a la víctima y acción civil](../curriculum/modulos/modulo-36.md)
-5. 📚 [**Módulo 40 — Psicología jurídica, victimología y criminología**](../curriculum/modulos/modulo-40.md) (clases 40-01 a 40-18). Explica cómo se vive el delito y por qué el proceso puede dañar de nuevo.
-   Clases clave: [40-06 · Victimología y tipologías de víctimas](../curriculum/modulos/modulo-40.md), [40-07 · Victimización secundaria](../curriculum/modulos/modulo-40.md), [40-11 · Credibilidad del relato y declaración de menores](../curriculum/modulos/modulo-40.md)
-6. 📚 [**Módulo 87 — Género, no discriminación y violencia contra las mujeres**](../curriculum/modulos/modulo-87.md) (clases 87-01 a 87-17). Aporta la perspectiva de género y la debida diligencia reforzada.
-   Clases clave: [87-05 · Estereotipos de género y sesgos en la decisión judicial](../curriculum/modulos/modulo-87.md), [87-07 · Convención de Belém do Pará y debida diligencia reforzada](../curriculum/modulos/modulo-87.md), [87-09 · Violencia en el ámbito de la pareja y medidas de protección](../curriculum/modulos/modulo-87.md)
+1. 📚 [**Módulo 12 — Derechos fundamentales y garantías constitucionales**](../curriculum/modulos/modulo-12.md) (clases 12-01 a 12-27). Es el marco de derechos y garantías en que se mueve toda la víctima y todo imputado.
+   Clases clave: [12-01 · Teoría general de los derechos fundamentales](../curriculum/modulos/modulo-12.md), [12-08 · Debido proceso y garantías penales constitucionales](../curriculum/modulos/modulo-12.md), [12-23 · Tutela judicial efectiva y acceso a la justicia como derecho](../curriculum/modulos/modulo-12.md)
+2. 📚 [**Módulo 27 — Infancia, adolescencia y violencia intrafamiliar**](../curriculum/modulos/modulo-27.md) (clases 27-01 a 27-20). Cubre la violencia intrafamiliar y la protección de niñas, niños y adolescentes.
+   Clases clave: [27-02 · Interés superior del niño y derecho a ser oído](../curriculum/modulos/modulo-27.md), [27-09 · Violencia intrafamiliar: concepto y sujetos](../curriculum/modulos/modulo-27.md), [27-10 · Procedimiento y medidas cautelares en violencia intrafamiliar](../curriculum/modulos/modulo-27.md)
+3. 📚 [**Módulo 37 — Proceso penal: etapas y garantías**](../curriculum/modulos/modulo-37.md) (clases 37-01 a 37-35). Muestra las etapas por las que pasa una causa y dónde interviene la víctima.
+   Clases clave: [37-07 · Inicio del procedimiento: denuncia y querella](../curriculum/modulos/modulo-37.md), [37-10 · Formalización de la investigación](../curriculum/modulos/modulo-37.md), [37-18 · Salidas alternativas: suspensión condicional del procedimiento](../curriculum/modulos/modulo-37.md), [37-19 · Acuerdos reparatorios](../curriculum/modulos/modulo-37.md)
+4. 📚 [**Módulo 39 — Ministerio Público, defensa, querellante y víctima**](../curriculum/modulos/modulo-39.md) (clases 39-01 a 39-20). Es el módulo propio del rol: querellante, derechos de la víctima y reparación.
+   Clases clave: [39-07 · Querellante y su intervención en el proceso](../curriculum/modulos/modulo-39.md), [39-08 · Derechos de la víctima en el proceso penal](../curriculum/modulos/modulo-39.md), [39-10 · Medidas de protección de víctimas y testigos](../curriculum/modulos/modulo-39.md), [39-11 · Reparación a la víctima y acción civil](../curriculum/modulos/modulo-39.md)
+5. 📚 [**Módulo 43 — Psicología jurídica, victimología y criminología**](../curriculum/modulos/modulo-43.md) (clases 43-01 a 43-18). Explica cómo se vive el delito y por qué el proceso puede dañar de nuevo.
+   Clases clave: [43-06 · Victimología y tipologías de víctimas](../curriculum/modulos/modulo-43.md), [43-07 · Victimización secundaria](../curriculum/modulos/modulo-43.md), [43-11 · Credibilidad del relato y declaración de menores](../curriculum/modulos/modulo-43.md)
+6. 📚 [**Módulo 91 — Género, no discriminación y violencia contra las mujeres**](../curriculum/modulos/modulo-91.md) (clases 91-01 a 91-17). Aporta la perspectiva de género y la debida diligencia reforzada.
+   Clases clave: [91-05 · Estereotipos de género y sesgos en la decisión judicial](../curriculum/modulos/modulo-91.md), [91-07 · Convención de Belém do Pará y debida diligencia reforzada](../curriculum/modulos/modulo-91.md), [91-09 · Violencia en el ámbito de la pareja y medidas de protección](../curriculum/modulos/modulo-91.md)
 
 ### Ampliación
 
-- [Módulo 31 — Ley penal y teoría del delito](../curriculum/modulos/modulo-31.md): teoría del delito, para entender qué se imputa.
-- [Módulo 33 — Derecho penal especial](../curriculum/modulos/modulo-33.md): delitos en particular, base de toda querella.
-- [Módulo 35 — Litigación penal y juicio oral](../curriculum/modulos/modulo-35.md): litigación penal y juicio oral.
-- [Módulo 37 — Policías e investigación criminal](../curriculum/modulos/modulo-37.md): policías e investigación criminal, para leer la carpeta.
-- [Módulo 22 — Responsabilidad civil contractual y extracontractual](../curriculum/modulos/modulo-22.md): responsabilidad civil, base de la reparación.
-- [Módulo 39 — Medicina legal y ciencias forenses](../curriculum/modulos/modulo-39.md): medicina legal y pericias.
-- [Módulo 75 — Oratoria, alegatos e interrogatorios](../curriculum/modulos/modulo-75.md): oratoria y alegatos.
-- [Módulo 76 — Teoría y estrategia de la prueba](../curriculum/modulos/modulo-76.md): teoría y estrategia de la prueba.
+- [Módulo 34 — Ley penal y teoría del delito](../curriculum/modulos/modulo-34.md): teoría del delito, para entender qué se imputa.
+- [Módulo 36 — Derecho penal especial](../curriculum/modulos/modulo-36.md): delitos en particular, base de toda querella.
+- [Módulo 38 — Litigación penal y juicio oral](../curriculum/modulos/modulo-38.md): litigación penal y juicio oral.
+- [Módulo 40 — Policías e investigación criminal](../curriculum/modulos/modulo-40.md): policías e investigación criminal, para leer la carpeta.
+- [Módulo 24 — Responsabilidad civil contractual y extracontractual](../curriculum/modulos/modulo-24.md): responsabilidad civil, base de la reparación.
+- [Módulo 42 — Medicina legal y ciencias forenses](../curriculum/modulos/modulo-42.md): medicina legal y pericias.
+- [Módulo 79 — Oratoria, alegatos e interrogatorios](../curriculum/modulos/modulo-79.md): oratoria y alegatos.
+- [Módulo 80 — Teoría y estrategia de la prueba](../curriculum/modulos/modulo-80.md): teoría y estrategia de la prueba.
 
 ### Práctica
 
@@ -111,7 +111,7 @@ El programa no habilita, no certifica ni autoriza el ejercicio profesional. Tamp
 - Representas a la víctima, no la sustituyes: ella decide sobre su causa con información veraz.
 - Lealtad al tribunal: no presentes hechos que sepas falsos ni alientes un relato exagerado.
 - Respeta las garantías del imputado: presunción de inocencia y debido proceso no son obstáculos.
-- Secreto y reserva: protege la identidad y los datos sensibles; revisa el módulo 78.
+- Secreto y reserva: protege la identidad y los datos sensibles; revisa el módulo 82.
 - IA: nunca es fuente. Declárala con la [Declaración de uso de IA](../templates/DECLARACION_USO_IA.md) y revisa [IA jurídica](../docs/IA_JURIDICA.md).
 - Sesgos: no juzgues a la víctima por su conducta, su género ni su relato; verifica los hechos.
 
@@ -125,9 +125,9 @@ El programa no habilita, no certifica ni autoriza el ejercicio profesional. Tamp
 
 ## 🚀 Siguientes pasos
 
-1. Haz la base común: módulos 01, 08, 09 y 78.
-2. Estudia el módulo 36 y dibuja quién hace qué: fiscal, querellante, defensa y víctima.
-3. Lee el módulo 34 y marca en qué etapas interviene la víctima.
+1. Haz la base común: módulos 01, 08, 09 y 82.
+2. Estudia el módulo 39 y dibuja quién hace qué: fiscal, querellante, defensa y víctima.
+3. Lee el módulo 37 y marca en qué etapas interviene la víctima.
 4. Redacta una querella FICTICIA con el laboratorio 6 y revísala con el [Revisor de escritos](../agents/revisor-de-escritos.md).
 5. Verifica una norma de punta a punta con el [Auditor de vigencia](../agents/auditor-de-vigencia.md) y [Ficha de norma](../templates/FICHA_NORMA.md).
 6. Entrega la querella con su plan y contrástala con la rúbrica.

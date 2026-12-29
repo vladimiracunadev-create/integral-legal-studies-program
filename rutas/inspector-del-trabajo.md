@@ -46,33 +46,33 @@ El programa **no** te habilita como funcionario de la Dirección del Trabajo. Te
 
 ## 🗺️ Tu ruta en el programa
 
-**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 78 — Ética y deontología profesional](../curriculum/modulos/modulo-78.md). Hazlos primero; el resto se apoya en ellos.
+**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 82 — Ética y deontología profesional](../curriculum/modulos/modulo-82.md). Hazlos primero; el resto se apoya en ellos.
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 14 — Derecho administrativo general**](../curriculum/modulos/modulo-14.md) (clases 14-01 a 14-24). Es la base de tu actuar público: acto administrativo, procedimiento y control.
-   Clases clave: [14-07 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-14.md), [14-09 · Procedimiento administrativo general](../curriculum/modulos/modulo-14.md), [14-12 · Recursos administrativos](../curriculum/modulos/modulo-14.md)
-2. 📚 [**Módulo 15 — Derecho administrativo sancionador y responsabilidad del Estado**](../curriculum/modulos/modulo-15.md) (clases 15-01 a 15-19). Explica la potestad sancionadora y las garantías del fiscalizado.
-   Clases clave: [15-01 · Potestad sancionadora de la Administración](../curriculum/modulos/modulo-15.md), [15-04 · Procedimiento sancionatorio y garantías](../curriculum/modulos/modulo-15.md), [15-05 · Superintendencias y órganos fiscalizadores](../curriculum/modulos/modulo-15.md)
-3. 📚 [**Módulo 29 — Medios alternativos: negociación, mediación y arbitraje**](../curriculum/modulos/modulo-29.md) (clases 29-01 a 29-36). Es tu método de conciliación: negociación, mediación y reglas básicas.
-   Clases clave: [29-02 · Negociación colaborativa](../curriculum/modulos/modulo-29.md), [29-03 · Conciliación judicial](../curriculum/modulos/modulo-29.md), [29-05 · Mediación: principios y rol del mediador](../curriculum/modulos/modulo-29.md)
-4. 📚 [**Módulo 45 — Derecho del trabajo individual**](../curriculum/modulos/modulo-45.md) (clases 45-01 a 45-32). Es el núcleo sustantivo: contrato, jornada, remuneraciones y término.
-   Clases clave: [45-04 · Subordinación, dependencia y primacía de la realidad](../curriculum/modulos/modulo-45.md), [45-12 · Jornada de trabajo, descansos y horas extraordinarias](../curriculum/modulos/modulo-45.md), [45-21 · Terminación del contrato: causales y finiquito](../curriculum/modulos/modulo-45.md)
-5. 📚 [**Módulo 46 — Derecho colectivo del trabajo**](../curriculum/modulos/modulo-46.md) (clases 46-01 a 46-17). Ordena sindicatos, negociación colectiva, huelga y prácticas antisindicales.
-   Clases clave: [46-03 · Fuero sindical y protección de dirigentes](../curriculum/modulos/modulo-46.md), [46-04 · Prácticas antisindicales y desleales](../curriculum/modulos/modulo-46.md), [46-05 · Negociación colectiva: titulares y procedimiento reglado](../curriculum/modulos/modulo-46.md)
-6. 📚 [**Módulo 47 — Proceso laboral, seguridad social y riesgos del trabajo**](../curriculum/modulos/modulo-47.md) (clases 47-01 a 47-26). Aborda justicia laboral, la Dirección del Trabajo y la seguridad social.
-   Clases clave: [47-02 · Procedimiento de aplicación general](../curriculum/modulos/modulo-47.md), [47-08 · Dirección del Trabajo: fiscalización y multas administrativas](../curriculum/modulos/modulo-47.md), [47-13 · Accidentes del trabajo y enfermedades profesionales](../curriculum/modulos/modulo-47.md)
-7. 📚 [**Módulo 62 — Educación, discapacidad, personas mayores y migración**](../curriculum/modulos/modulo-62.md) (clases 62-01 a 62-18). Cubre trabajo de personas con discapacidad, mayores y migrantes, con enfoque de derechos.
-   Clases clave: [62-05 · Convención sobre los Derechos de las Personas con Discapacidad](../curriculum/modulos/modulo-62.md), [62-07 · Accesibilidad universal y no discriminación](../curriculum/modulos/modulo-62.md), [62-10 · Ley de migración y extranjería: ingreso, residencia y expulsión](../curriculum/modulos/modulo-62.md)
+1. 📚 [**Módulo 15 — Derecho administrativo general**](../curriculum/modulos/modulo-15.md) (clases 15-01 a 15-26). Es la base de tu actuar público: acto administrativo, procedimiento y control.
+   Clases clave: [15-07 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-15.md), [15-09 · Procedimiento administrativo general](../curriculum/modulos/modulo-15.md), [15-12 · Recursos administrativos](../curriculum/modulos/modulo-15.md)
+2. 📚 [**Módulo 16 — Derecho administrativo sancionador y responsabilidad del Estado**](../curriculum/modulos/modulo-16.md) (clases 16-01 a 16-19). Explica la potestad sancionadora y las garantías del fiscalizado.
+   Clases clave: [16-01 · Potestad sancionadora de la Administración](../curriculum/modulos/modulo-16.md), [16-04 · Procedimiento sancionatorio y garantías](../curriculum/modulos/modulo-16.md), [16-05 · Superintendencias y órganos fiscalizadores](../curriculum/modulos/modulo-16.md)
+3. 📚 [**Módulo 32 — Medios alternativos: negociación, mediación y arbitraje**](../curriculum/modulos/modulo-32.md) (clases 32-01 a 32-36). Es tu método de conciliación: negociación, mediación y reglas básicas.
+   Clases clave: [32-02 · Negociación colaborativa](../curriculum/modulos/modulo-32.md), [32-03 · Conciliación judicial](../curriculum/modulos/modulo-32.md), [32-05 · Mediación: principios y rol del mediador](../curriculum/modulos/modulo-32.md)
+4. 📚 [**Módulo 48 — Derecho del trabajo individual**](../curriculum/modulos/modulo-48.md) (clases 48-01 a 48-35). Es el núcleo sustantivo: contrato, jornada, remuneraciones y término.
+   Clases clave: [48-04 · Subordinación, dependencia y primacía de la realidad](../curriculum/modulos/modulo-48.md), [48-12 · Jornada de trabajo, descansos y horas extraordinarias](../curriculum/modulos/modulo-48.md), [48-21 · Terminación del contrato: causales y finiquito](../curriculum/modulos/modulo-48.md)
+5. 📚 [**Módulo 49 — Derecho colectivo del trabajo**](../curriculum/modulos/modulo-49.md) (clases 49-01 a 49-17). Ordena sindicatos, negociación colectiva, huelga y prácticas antisindicales.
+   Clases clave: [49-03 · Fuero sindical y protección de dirigentes](../curriculum/modulos/modulo-49.md), [49-04 · Prácticas antisindicales y desleales](../curriculum/modulos/modulo-49.md), [49-05 · Negociación colectiva: titulares y procedimiento reglado](../curriculum/modulos/modulo-49.md)
+6. 📚 [**Módulo 50 — Proceso laboral, seguridad social y riesgos del trabajo**](../curriculum/modulos/modulo-50.md) (clases 50-01 a 50-26). Aborda justicia laboral, la Dirección del Trabajo y la seguridad social.
+   Clases clave: [50-02 · Procedimiento de aplicación general](../curriculum/modulos/modulo-50.md), [50-08 · Dirección del Trabajo: fiscalización y multas administrativas](../curriculum/modulos/modulo-50.md), [50-13 · Accidentes del trabajo y enfermedades profesionales](../curriculum/modulos/modulo-50.md)
+7. 📚 [**Módulo 66 — Educación, discapacidad, personas mayores y migración**](../curriculum/modulos/modulo-66.md) (clases 66-01 a 66-20). Cubre trabajo de personas con discapacidad, mayores y migrantes, con enfoque de derechos.
+   Clases clave: [66-05 · Convención sobre los Derechos de las Personas con Discapacidad](../curriculum/modulos/modulo-66.md), [66-07 · Accesibilidad universal y no discriminación](../curriculum/modulos/modulo-66.md), [66-10 · Ley de migración y extranjería: ingreso, residencia y expulsión](../curriculum/modulos/modulo-66.md)
 
 ### Ampliación
 
-- [Módulo 17 — Transparencia, datos personales y gobierno abierto](../curriculum/modulos/modulo-17.md): datos personales de trabajadores y reserva de lo que constatas.
-- [Módulo 18 — Personas y bienes](../curriculum/modulos/modulo-18.md): personas y capacidad, para entender a las partes.
-- [Módulo 20 — Obligaciones](../curriculum/modulos/modulo-20.md): obligaciones, base del contrato y del finiquito.
-- [Módulo 27 — Procesal civil: teoría general y juicio ordinario](../curriculum/modulos/modulo-27.md): procesal civil: lo que ocurre si el caso llega a tribunales.
-- [Módulo 78 — Ética y deontología profesional](../curriculum/modulos/modulo-78.md): ética: imparcialidad y conflictos de interés.
-- [Módulo 74 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-74.md): escritura: actas y resoluciones claras.
+- [Módulo 18 — Transparencia, datos personales y gobierno abierto](../curriculum/modulos/modulo-18.md): datos personales de trabajadores y reserva de lo que constatas.
+- [Módulo 20 — Personas y bienes](../curriculum/modulos/modulo-20.md): personas y capacidad, para entender a las partes.
+- [Módulo 22 — Obligaciones](../curriculum/modulos/modulo-22.md): obligaciones, base del contrato y del finiquito.
+- [Módulo 30 — Procesal civil: teoría general y juicio ordinario](../curriculum/modulos/modulo-30.md): procesal civil: lo que ocurre si el caso llega a tribunales.
+- [Módulo 82 — Ética y deontología profesional](../curriculum/modulos/modulo-82.md): ética: imparcialidad y conflictos de interés.
+- [Módulo 78 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-78.md): escritura: actas y resoluciones claras.
 
 ### Práctica
 
@@ -109,8 +109,8 @@ El programa no habilita, no certifica ni sustituye el título profesional o el c
 
 ## 🚀 Siguientes pasos
 
-1. Haz la base común: módulos 01, 08, 09 y 78.
-2. Estudia el módulo 45 y arma un esquema de obligaciones del empleador.
+1. Haz la base común: módulos 01, 08, 09 y 82.
+2. Estudia el módulo 48 y arma un esquema de obligaciones del empleador.
 3. Practica una conciliación FICTICIA con los laboratorios 7 y 8.
 4. Redacta un acta con el [Revisor de escritos](../agents/revisor-de-escritos.md).
 5. Verifica una norma con el [Auditor de vigencia](../agents/auditor-de-vigencia.md) y [Ficha de norma](../templates/FICHA_NORMA.md).

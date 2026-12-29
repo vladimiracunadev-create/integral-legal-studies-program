@@ -1,90 +1,90 @@
 {
- "de_que_trata": "Un proceso penal funciona porque varias personas e instituciones hacen su parte. Este módulo las estudia una por una. Comienza con el Ministerio Público: cómo está organizado, qué significa su autonomía, qué es el principio de objetividad y por qué la fiscalía debe investigar también lo que favorece a la persona imputada. Sigue con la política de persecución penal, que explica cómo se priorizan casos cuando los recursos son limitados.\n\nLuego pasa a la defensa. Explica la Defensoría Penal Pública, la defensa técnica, el derecho a ser asistido por un abogado desde el primer momento y los deberes de quien defiende en forma privada, entre ellos la lealtad con su cliente y la honestidad con el tribunal.\n\nLa tercera parte se dedica a la víctima y al querellante: sus derechos, las unidades que las atienden, las medidas de protección para víctimas y testigos y la reparación, incluida la acción civil. Se incluye la entrevista investigativa videograbada y la declaración de niños, niñas y adolescentes, que exige cuidados particulares.\n\nEl módulo termina con responsabilidad: control disciplinario, filtraciones, trato con la prensa y obligación de denunciar de los funcionarios públicos. Todo se explica con casos FICTICIOS, para que cada rol se entienda desde sus deberes y no solo desde sus poderes.",
- "por_que_aqui": "Este módulo viene después de Proceso penal: etapas y garantías porque aquel presenta a los sujetos de forma breve y este los desarrolla. Si no se conocen las etapas, los roles parecen una lista de cargos; con las etapas claras, se ve que cada interviniente actúa en momentos precisos.\n\nSe complementa con Litigación penal y juicio oral: allí se aprende a intervenir en audiencias y aquí a entender desde qué función se interviene y con qué límites. Se vincula con Policías e investigación criminal, donde se analiza la relación entre fiscal y policía, y con Psicología jurídica, victimología y criminología, que ofrece otra mirada sobre la experiencia de la víctima.\n\nSu aporte propio es la ética de cada rol: quien termina el módulo sabe qué le está prohibido a un fiscal, a un defensor y a un querellante aunque la estrategia lo tiente, y qué deberes de reserva y de denuncia pesan sobre ellos.",
- "antes_de_empezar": "Se recomienda tener clara la estructura del proceso penal y la diferencia entre investigación, etapa intermedia y juicio. No se necesitan conocimientos de psicología para las clases sobre niños, niñas y adolescentes: se enseña el marco jurídico y los cuidados, no técnicas clínicas.\n\nUn buen hábito es estudiar cada rol con tres preguntas: qué puede hacer, qué debe hacer y qué no puede hacer. Anótalas para cada interviniente en un cuadro. Y al leer sobre prensa y filtraciones, recuerda que los límites éticos se verifican en las normas y códigos vigentes de cada institución.",
+ "de_que_trata": "Este módulo aplica la teoría del delito a los delitos concretos que más aparecen en la práctica. Recorre los bienes jurídicos protegidos por orden: la vida (homicidios, infanticidio, aborto), la integridad corporal (lesiones), la libertad (amenazas, coacciones, secuestro), la libertad e indemnidad sexual, el honor, y la propiedad (robo, hurto, estafa, apropiación indebida, receptación, abigeato). Los daños y el incendio comparten clase, pero protegen intereses distintos: la propiedad ajena, en un caso, y la seguridad de personas y bienes frente al fuego, en el otro; la clase explica cómo separarlos y se verifica en la fuente oficial.\n\nLuego pasa a los delitos contra la fe pública y el orden público, los delitos de funcionarios (cohecho, tráfico de influencias, negociación incompatible, enriquecimiento ilícito), los de tránsito y conducción bajo la influencia del alcohol, y los que afectan la seguridad del Estado y el terrorismo. Cierra con delitos contra la administración de justicia, como el falso testimonio, la denuncia calumniosa y el quebrantamiento de condena, y con el maltrato a animales.\n\nEl módulo enseña a identificar, para cada delito, el bien jurídico, el verbo rector, los elementos del tipo, las formas agravadas o atenuadas y las diferencias con delitos parecidos. Los casos son FICTICIOS. Las penas y artículos exactos se verifican en la fuente oficial vigente.",
+ "por_que_aqui": "Requiere los dos módulos anteriores del bloque penal: Ley penal y teoría del delito (las categorías de análisis) y Penas y consecuencias jurídicas (qué ocurre tras la condena). Aquí se usan ambos.\n\nPrepara Procesal penal y Litigación penal, donde se debe probar cada elemento del tipo, y los módulos de delitos económicos, de la empresa y de funcionarios públicos, que profundizan algunos de los delitos aquí presentados. Por eso se ubica al cierre del tramo de fundamentos penales y antes de la investigación y el proceso.",
+ "antes_de_empezar": "Es un módulo extenso, con muchos delitos. No intentes memorizarlos todos de una vez: estudia por familias de bienes jurídicos y compara los parecidos (robo y hurto, estafa y fraude, lesiones y homicidio frustrado).\n\nMantén un tono sobrio. Algunos temas (delitos sexuales, violencia, aborto) son sensibles y se tratan con rigor técnico y respeto. Los ejemplos son FICTICIOS y sin detalles gráficos. Las descripciones típicas y las penas se verifican en la fuente oficial con fecha de consulta, nunca de memoria.",
  "conceptos_clave": [
   {
-   "titulo": "Autonomía y objetividad del fiscal",
-   "texto": "La fiscalía no es una parte que solo busca condenar. Es una institución autónoma que dirige la investigación y debe considerar también las circunstancias que favorecen al imputado. Piensa en una fiscal FICTICIA que encuentra una grabación que apoya la coartada del imputado: su deber es incorporarla, no esconderla."
+   "titulo": "Bien jurídico",
+   "texto": "Es el interés que la ley penal protege: la vida, la libertad, la propiedad, la fe pública. Conocerlo ayuda a entender para qué existe cada delito y cómo interpretarlo."
   },
   {
-   "titulo": "Defensa técnica",
-   "texto": "Toda persona imputada tiene derecho a un abogado desde el inicio del procedimiento. No es una formalidad: sin defensor, una declaración o una diligencia puede perder valor. La defensa pública y la privada comparten los mismos deberes de diligencia y lealtad."
+   "titulo": "Tipo penal y verbo rector",
+   "texto": "El tipo describe la conducta prohibida y el verbo rector (matar, apropiarse, falsificar) identifica la acción central. Es como la ficha de identidad de un delito: si faltan sus rasgos esenciales, la conducta no encaja en ese tipo."
   },
   {
-   "titulo": "Víctima y querellante",
-   "texto": "La víctima tiene derechos aunque no se querelle: ser informada, ser protegida y ser oída en ciertas decisiones. El querellante, además, es parte del proceso y puede aportar prueba. Son figuras distintas: una persona puede ser víctima sin ser querellante."
+   "titulo": "Delitos parecidos",
+   "texto": "Muchos delitos se distinguen por detalles: el modo, el lugar o la finalidad. Compararlos evita confusiones, por ejemplo entre robo y hurto o entre estafa y apropiación indebida."
   },
   {
-   "titulo": "Protección de víctimas y testigos",
-   "texto": "Existen medidas para evitar represalias y reducir el daño del proceso. Un testigo FICTICIO que teme a la persona imputada puede pedir resguardo; la medida concreta se verifica en la norma vigente y la decide la autoridad competente."
+   "titulo": "Delitos de funcionarios",
+   "texto": "Son los cometidos por quienes ejercen una función pública o contra la administración. Protegen la probidad y la confianza en el Estado."
   },
   {
-   "titulo": "Deberes éticos frente a la prensa",
-   "texto": "Fiscales y defensores no deben filtrar antecedentes de la investigación ni usar los medios para presionar. La presunción de inocencia y la protección de víctimas sirven de freno. Se trata de equilibrio entre información pública y reserva de la investigación."
+   "titulo": "Delitos contra la administración de justicia",
+   "texto": "Protegen el funcionamiento del sistema: falso testimonio, denuncia calumniosa y quebrantamiento. Su sanción busca preservar la verdad en el proceso."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Pensar que el fiscal solo representa a la víctima.",
-   "correccion": "El fiscal actúa en nombre del interés público y de la persecución penal, con deber de objetividad; la víctima tiene sus propios derechos."
+   "error": "Estudiar delitos como una lista aislada",
+   "correccion": "Se entienden mejor agrupándolos por bien jurídico y comparándolos."
   },
   {
-   "error": "Creer que la defensa pública es de menor calidad que la privada por definición.",
-   "correccion": "Ambas tienen los mismos deberes técnicos y éticos; la diferencia está en quién la presta, no en su exigencia."
+   "error": "Confundir robo con hurto",
+   "correccion": "Se diferencian por el medio empleado y otros elementos del tipo."
   },
   {
-   "error": "Confundir víctima con querellante.",
-   "correccion": "La víctima tiene derechos por serlo; el querellante es quien decidió ejercer la acción como parte."
+   "error": "Elegir el delito por la gravedad del daño y no por los elementos del tipo",
+   "correccion": "Un perjuicio grande no basta: se califica por el verbo rector, el bien jurídico y los demás elementos; y las penas se consultan en la fuente oficial, no se deducen de la intuición."
   },
   {
-   "error": "Suponer que toda declaración de un niño, niña o adolescente se toma como la de un adulto.",
-   "correccion": "Se aplican reglas especiales para evitar la victimización secundaria; se estudian en la clase correspondiente."
+   "error": "Ignorar las agravantes especiales",
+   "correccion": "Muchos delitos las tienen y cambian la pena."
   },
   {
-   "error": "Citar un deber ético de fiscales o defensores como si fuera el mismo para todos los roles",
-   "correccion": "Cada interviniente tiene deberes distintos (objetividad, lealtad, reserva); se ubican en las normas y códigos vigentes de cada institución al desarrollar la clase."
+   "error": "Creer que cualquier engaño es estafa",
+   "correccion": "Se requieren los elementos del tipo, no basta con una mentira."
   },
   {
-   "error": "Olvidar que los funcionarios públicos pueden tener obligación de denunciar.",
-   "correccion": "Existen deberes de denuncia con alcance y excepciones; se verifican en la norma vigente al desarrollar la clase."
+   "error": "Tratar con ligereza los temas sensibles",
+   "correccion": "Se aborda con rigor y sin detalles gráficos, con casos FICTICIOS."
   }
  ],
  "al_terminar": [
-  "Podrás explicar cómo se organiza el Ministerio Público y qué implica su autonomía y su deber de objetividad.",
-  "Podrás distinguir la defensa pública de la privada y enumerar los deberes del abogado defensor.",
-  "Podrás describir los derechos de la víctima y las diferencias con el querellante.",
-  "Podrás identificar medidas de protección y de reparación disponibles en un caso FICTICIO.",
-  "Podrás explicar por qué la entrevista a niños, niñas y adolescentes exige un procedimiento especial.",
-  "Podrás reconocer los límites éticos al hablar con la prensa y los mecanismos de control disciplinario.",
-  "Podrás ubicar el deber de denuncia de funcionarios públicos y sus excepciones."
+  "Identificarás el bien jurídico y los elementos de cada delito estudiado.",
+  "Distinguirás delitos parecidos por sus elementos diferenciadores.",
+  "Analizarás un caso ficticio y elegirás la figura penal aplicable.",
+  "Reconocerás delitos contra la libertad, la propiedad y la fe pública.",
+  "Comprenderás los delitos de funcionarios y contra la administración de justicia.",
+  "Explicarás las agravantes y atenuantes específicas de ciertos delitos.",
+  "Sabrás dónde verificar el texto vigente de cada delito."
  ],
- "como_estudiar": "Sigue el orden: fiscalía, defensa, víctima y querellante, y por último responsabilidad. Para cada rol arma una ficha con tres columnas: facultades, deberes y límites. Contrasta las fichas al terminar el módulo para ver dónde se cruzan los roles, por ejemplo entre fiscal y víctima, o entre defensor y cliente.\n\nEn el laboratorio adversarial revisa un caso FICTICIO donde varios intervinientes actúan a la vez y detecta quién se excede de su rol: un fiscal que filtra a la prensa, un defensor que oculta una prueba falsa, una víctima que cree que debe querellarse para ser protegida. Si una IA te resume derechos de la víctima, comprueba que no omita la diferencia con el querellante. Cierra con la evaluación aplicada y la integración, y marca como pendiente toda regla que debas verificar en la fuente oficial.",
+ "como_estudiar": "Arma fichas de delito con cinco campos: bien jurídico, verbo rector, elementos, diferencia con el más parecido y agravantes. Hazlas por familias: vida, integridad, libertad, sexualidad, honor, propiedad, fe pública, funcionarios y administración de justicia.\n\nResuelve casos FICTICIOS breves de calificación: «¿robo o hurto?», «¿estafa o incumplimiento de contrato?», «¿lesiones o amenazas?». Usa el laboratorio para esos ejercicios y la evaluación de cierre para comprobar que distingues los delitos. Para el texto vigente, consulta la fuente oficial y anota la fecha de consulta.",
  "fuentes": [
   {
-   "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Código Procesal Penal y normas orgánicas del Ministerio Público y la Defensoría, con texto vigente y fecha de consulta.",
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Código Penal y leyes penales especiales con texto actualizado.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Ministerio Público: Fiscalía de Chile",
-   "descripcion": "Organización, política de persecución y unidades de atención a víctimas y testigos.",
+   "nombre": "Ministerio Público · Fiscalía de Chile",
+   "descripcion": "Persecución penal y estadística oficial.",
    "url": "https://www.fiscaliadechile.cl"
   },
   {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Sentencias de tribunales penales, para ver cómo se califican los delitos parecidos, con tribunal, rol y fecha.",
+   "url": "https://www.pjud.cl"
+  },
+  {
    "nombre": "Defensoría Penal Pública",
-   "descripcion": "Defensa pública, estándares de actuación y derechos de las personas imputadas.",
+   "descripcion": "Defensa penal y garantías.",
    "url": "https://www.dpp.cl"
   },
   {
-   "nombre": "Defensoría de la Niñez",
-   "descripcion": "Derechos de niños, niñas y adolescentes en procesos judiciales.",
-   "url": "https://www.defensorianinez.cl"
-  },
-  {
-   "nombre": "Poder Judicial de Chile",
-   "descripcion": "Resoluciones que muestran cómo los tribunales resuelven querellas, protección de víctimas y deberes de los intervinientes.",
-   "url": "https://www.pjud.cl"
+   "nombre": "Servicio Médico Legal",
+   "descripcion": "Peritajes médico-legales ligados a ciertos delitos.",
+   "url": "https://www.sml.gob.cl"
   }
  ]
 }

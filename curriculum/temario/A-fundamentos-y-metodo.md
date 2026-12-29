@@ -3,9 +3,9 @@
 
 # Bloque A · Fundamentos y método
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -53,6 +53,9 @@ Prerrequisitos: 01
 - Andrés Bello y la codificación civil chilena
 - Historia constitucional de Chile: de la Independencia a 1925
 - Constitución de 1925, Constitución de 1980 y debates de reforma
+- Instituciones del Chile colonial
+- La formación de las instituciones republicanas
+- Administración y justicia en la historia de Chile de los siglos XIX y XX
 
 ## 03 · Derecho romano: instituciones, fundamentos y razonamiento jurídico
 Objetivo: comprender las instituciones del Derecho romano, leer sus fuentes y razonar casos como sus juristas, comparando con el Derecho chileno vigente sin confundirlo con él.
@@ -103,6 +106,9 @@ Prerrequisitos: 01, 02
 - Derecho y poder: perspectivas críticas
 - Derecho y sociedad: enfoque sociológico del Derecho
 - Eficacia, obediencia al Derecho y objeción de conciencia
+- Ética y Derecho: virtud, deber y consecuencias
+- Derecho natural clásico: bien común y razón práctica
+- Dilemas morales del operador jurídico
 
 ## 05 · Lógica, argumentación y falacias
 Objetivo: construir y evaluar razonamientos jurídicos con rigor lógico y argumentativo.

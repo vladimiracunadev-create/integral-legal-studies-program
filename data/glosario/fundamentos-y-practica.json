@@ -56,7 +56,7 @@
   "tecnica": "Grado en que una norma es observada por sus destinatarios o aplicada por los órganos competentes. Es una cuestión de hecho distinta de su validez formal y de su vigencia.",
   "modulos": [
    1,
-   93
+   97
   ]
  },
  {
@@ -174,7 +174,7 @@
   "tecnica": "Error de razonamiento que invalida o debilita una argumentación aunque parezca persuasiva. Puede ser formal, por defecto de estructura lógica, o informal, por apelar a elementos irrelevantes o engañosos.",
   "modulos": [
    5,
-   94
+   98
   ]
  },
  {
@@ -183,7 +183,7 @@
   "tecnica": "Falacia informal que descalifica un argumento por rasgos personales de quien lo sostiene, y no por su contenido. Es frecuente en el debate forense cuando se cuestiona al testigo en lugar de su declaración.",
   "modulos": [
    5,
-   96
+   100
   ]
  },
  {
@@ -226,7 +226,7 @@
   "tecnica": "Enfoque de redacción que busca que textos jurídicos y públicos sean comprensibles para sus destinatarios mediante estructura ordenada, frases breves y vocabulario simple, sin perder precisión técnica.",
   "modulos": [
    6,
-   74
+   78
   ]
  },
  {
@@ -291,7 +291,7 @@
   "modulos": [
    8,
    9,
-   74
+   78
   ]
  },
  {
@@ -324,7 +324,7 @@
   "simple": "Conjunto de reglas para redactar leyes de forma clara, ordenada y coherente.",
   "tecnica": "Conjunto de criterios de estructura, lenguaje, definiciones y remisiones aplicables a la redacción de proyectos de ley y normas, con el fin de lograr coherencia, precisión y aplicabilidad.",
   "modulos": [
-   74,
+   78,
    9
   ]
  },
@@ -333,7 +333,7 @@
   "simple": "Las preguntas que el abogado de la otra parte hace al testigo para ponerlo a prueba.",
   "tecnica": "Interrogatorio realizado por la contraparte de quien presentó al testigo, para cuestionar su credibilidad o precisar su relato. En los procedimientos orales, como el penal, suele admitirse formular preguntas sugestivas. Se desarrolla tras el examen directo y está sujeto a objeciones.",
   "modulos": [
-   75
+   79
   ],
   "confundir": "Es distinto del examen directo, que hace quien presentó al testigo."
  },
@@ -342,7 +342,7 @@
   "simple": "Reclamo que hace un abogado en pleno juicio para impedir una pregunta o prueba que considera indebida.",
   "tecnica": "Planteamiento de una parte ante el tribunal para que no se admita una pregunta, una respuesta o un medio de prueba por considerarlos contrarios a las reglas del proceso.",
   "modulos": [
-   75
+   79
   ]
  },
  {
@@ -350,8 +350,8 @@
   "simple": "Discurso final del abogado, que resume por qué el tribunal debe darle la razón.",
   "tecnica": "Exposición con la que una parte, al término de la actividad probatoria, analiza la prueba rendida, la relaciona con el Derecho y solicita una decisión favorable.",
   "modulos": [
-   75,
-   96
+   79,
+   100
   ]
  },
  {
@@ -359,7 +359,7 @@
   "simple": "Quién debe demostrar los hechos, y quien no lo logra puede perder el punto.",
   "tecnica": "Regla que determina cuál parte debe acreditar determinados hechos y soporta las consecuencias adversas si no lo hace. Su distribución depende de la materia y de la naturaleza de los hechos.",
   "modulos": [
-   76
+   80
   ]
  },
  {
@@ -367,8 +367,8 @@
   "simple": "Qué tan convencido debe estar el tribunal para dar por probado algo.",
   "tecnica": "Grado de convicción o de suficiencia probatoria exigido para tener por acreditado un hecho, que varía según la materia, y es más exigente en lo penal que en lo civil.",
   "modulos": [
-   76,
-   94
+   80,
+   98
   ]
  },
  {
@@ -376,7 +376,7 @@
   "simple": "Conclusión que se saca de un hecho conocido para dar por cierto otro hecho no probado directamente.",
   "tecnica": "Operación por la cual, a partir de un hecho base acreditado, se infiere otro hecho desconocido. Puede ser legal o judicial y, según su naturaleza, admitir o no prueba en contrario.",
   "modulos": [
-   76
+   80
   ]
  },
  {
@@ -384,8 +384,8 @@
   "simple": "Informe de una persona experta que explica al tribunal aspectos técnicos que el juez no domina.",
   "tecnica": "Medio de prueba consistente en el dictamen de un experto en ciencia, técnica o arte, que ilustra al tribunal sobre materias especializadas, y cuyo valor se aprecia según su metodología y fundamentos.",
   "modulos": [
-   76,
-   94
+   80,
+   98
   ]
  },
  {
@@ -393,8 +393,8 @@
   "simple": "Error mental habitual que nos hace razonar o decidir con inclinaciones sin darnos cuenta.",
   "tecnica": "Tendencia sistemática de juicio, como el sesgo de confirmación, que afecta la valoración de hechos y pruebas, tanto en testigos como en abogados y jueces.",
   "modulos": [
-   76,
-   96
+   80,
+   100
   ]
  },
  {
@@ -402,7 +402,7 @@
   "simple": "Deber del abogado de no revelar lo que su cliente le confía.",
   "tecnica": "Obligación de reserva sobre la información conocida por razón del ejercicio profesional, base de la confianza en la relación abogado-cliente, con límites que la ley y la ética fijan.",
   "modulos": [
-   78
+   82
   ]
  },
  {
@@ -410,8 +410,8 @@
   "simple": "Situación en que un abogado no puede ayudar a una persona porque sus intereses chocan con los de otra a quien también representa o ayudó.",
   "tecnica": "Circunstancia en que la representación de un cliente se ve comprometida por deberes hacia otro cliente, anterior o actual, o por intereses propios del profesional. Exige abstención o declaración, según el caso.",
   "modulos": [
-   78,
-   79
+   82,
+   83
   ]
  },
  {
@@ -419,7 +419,7 @@
   "simple": "Documento donde el abogado y el cliente dejan escrito qué servicio se prestará y bajo qué condiciones.",
   "tecnica": "Instrumento que delimita el alcance del servicio jurídico, los honorarios, las obligaciones de cada parte y las responsabilidades, para dar claridad y prevenir conflictos en la relación profesional.",
   "modulos": [
-   79
+   83
   ]
  },
  {
@@ -427,8 +427,8 @@
   "simple": "Forma de organizar y mejorar la gestión del trabajo legal, con procesos y tecnología.",
   "tecnica": "Disciplina que aplica gestión, procesos, datos y tecnología a la operación de un departamento jurídico para aumentar su eficiencia, control de costos y valor para la organización.",
   "modulos": [
-   79,
-   81
+   83,
+   85
   ]
  },
  {
@@ -436,7 +436,7 @@
   "simple": "Plataforma web del Poder Judicial para seguir causas y presentar escritos por internet.",
   "tecnica": "Portal electrónico del Poder Judicial de Chile por el cual las partes y abogados acceden a la tramitación electrónica de causas, presentan escritos y reciben notificaciones.",
   "modulos": [
-   80,
+   84,
    9
   ]
  },
@@ -445,9 +445,9 @@
   "simple": "Cuando una inteligencia artificial inventa con seguridad datos, citas o sentencias que no existen.",
   "tecnica": "Salida de un modelo de lenguaje que presenta información falsa como si fuera cierta, incluyendo normas, fallos o citas inexistentes, razón por la cual toda cita producida con IA debe verificarse en fuentes oficiales.",
   "modulos": [
-   81,
+   85,
    8,
-   84
+   88
   ]
  },
  {
@@ -455,7 +455,7 @@
   "simple": "Decisión de un tribunal que resulta equivocada. Solo en casos graves y declarados por la Corte Suprema, como una condena injustificada en lo penal, da derecho a indemnización del Estado.",
   "tecnica": "Decisión jurisdiccional errada. En el sentido constitucional chileno, se refiere a la condena o resolución injustificadamente errónea o arbitraria declarada como tal por la Corte Suprema, que da derecho a indemnización del Estado; distinto de los recursos ordinarios y de la revisión de sentencias firmes.",
   "modulos": [
-   82
+   86
   ]
  },
  {
@@ -463,7 +463,7 @@
   "simple": "Espacio de aprendizaje donde estudiantes trabajan casos reales o simulados bajo supervisión.",
   "tecnica": "Metodología de enseñanza práctica del Derecho en que estudiantes asumen casos, reales o ficticios, bajo la guía de docentes, desarrollando habilidades de entrevista, estrategia y litigación.",
   "modulos": [
-   83
+   87
   ]
  },
  {
@@ -471,7 +471,7 @@
   "simple": "Qué tanto la gente realmente sigue una regla en la sociedad.",
   "tecnica": "Grado en que una norma modifica efectivamente conductas sociales, objeto de estudio de la sociología jurídica, que distingue entre lo que dice la ley y su aplicación práctica.",
   "modulos": [
-   93
+   97
   ],
   "confundir": "Se confunde con la validez formal de la norma."
  },
@@ -480,8 +480,8 @@
   "simple": "Estudio con números y datos de cómo deciden los tribunales.",
   "tecnica": "Aplicación de métodos cuantitativos y estadísticos al estudio de decisiones judiciales y fenómenos jurídicos, para detectar patrones, tendencias y regularidades. Su uso exige rigor metodológico y cautela al extrapolar resultados a casos individuales.",
   "modulos": [
-   93,
-   94
+   97,
+   98
   ]
  },
  {
@@ -489,7 +489,7 @@
   "simple": "Fórmula para actualizar qué tan probable es algo cuando aparece nueva información.",
   "tecnica": "Regla de probabilidad que permite recalcular la probabilidad de una hipótesis a la luz de nueva evidencia, y que se emplea para evitar errores en la interpretación de pruebas científicas.",
   "modulos": [
-   94
+   98
   ]
  },
  {
@@ -497,7 +497,7 @@
   "simple": "Frecuencia general de algo en la población, que debe considerarse antes de interpretar un caso particular.",
   "tecnica": "Probabilidad previa de un hecho o característica en la población relevante. Ignorarla conduce a errores de interpretación de pruebas, como sobrestimar la significación de un resultado de laboratorio.",
   "modulos": [
-   94
+   98
   ]
  },
  {
@@ -505,7 +505,7 @@
   "simple": "Confundir la probabilidad de una coincidencia con la probabilidad de que el acusado sea culpable.",
   "tecnica": "Error probabilístico de tratar la probabilidad de que la evidencia coincida, si el acusado fuera inocente, como si fuera la probabilidad de que sea inocente, pese a que son cantidades distintas.",
   "modulos": [
-   94
+   98
   ]
  },
  {
@@ -513,7 +513,7 @@
   "simple": "Que dos cosas ocurran juntas no significa que una cause la otra.",
   "tecnica": "Distinción esencial en el razonamiento cuantitativo: la correlación indica asociación entre variables, mientras que la causalidad exige establecer que una produce a la otra y descartar factores de confusión.",
   "modulos": [
-   94
+   98
   ]
  },
  {
@@ -521,7 +521,7 @@
   "simple": "Arte de hablar o escribir para convencer.",
   "tecnica": "Disciplina del discurso persuasivo cuyo estudio, desde la tradición clásica, aporta técnicas de argumentación, estructura y estilo, aplicables al alegato y a los escritos jurídicos.",
   "modulos": [
-   96
+   100
   ]
  },
  {
@@ -529,7 +529,7 @@
   "simple": "Tres formas de convencer: con credibilidad, con emoción y con razones.",
   "tecnica": "Recursos retóricos clásicos: ethos, que es la credibilidad de quien habla; pathos, que apela a las emociones del auditorio; y logos, que es la fuerza lógica de los argumentos.",
   "modulos": [
-   96
+   100
   ]
  },
  {
@@ -537,8 +537,8 @@
   "simple": "Contar los hechos de un caso como una historia coherente y clara.",
   "tecnica": "Presentación ordenada de los hechos con personajes, secuencia y sentido, apoyada en la prueba, que facilita la comprensión y el recuerdo del tribunal y refuerza la teoría del caso.",
   "modulos": [
-   96,
-   75
+   100,
+   79
   ]
  },
  {
@@ -546,8 +546,8 @@
   "simple": "Negociar atendiendo a lo que cada parte realmente necesita, no solo a lo que pide.",
   "tecnica": "Enfoque que busca acuerdos mediante la identificación de los intereses subyacentes de las partes y de sus alternativas fuera de la negociación, en vez de la confrontación de posiciones.",
   "modulos": [
-   96,
-   75
+   100,
+   79
   ]
  },
  {
@@ -555,8 +555,8 @@
   "simple": "La mejor opción que tienes si la negociación fracasa.",
   "tecnica": "Concepto de negociación que designa el curso de acción más favorable disponible si no se alcanza acuerdo, y que determina el límite hasta donde conviene ceder.",
   "modulos": [
-   96,
-   83
+   100,
+   87
   ],
   "confundir": "Suele abreviarse como BATNA."
  },
@@ -565,8 +565,8 @@
   "simple": "Esfuerzo organizado para influir en leyes, políticas o decisiones públicas.",
   "tecnica": "Conjunto de acciones de comunicación, campaña y trabajo con autoridades y legisladores para promover cambios normativos o de política pública, complementarias al litigio. Su ejercicio debe respetar los límites éticos y la veracidad de la información.",
   "modulos": [
-   96,
-   93
+   100,
+   97
   ]
  }
 ]

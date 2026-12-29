@@ -1,95 +1,85 @@
 {
- "de_que_trata": "Este módulo explica cómo una sociedad protege a las personas frente a la vejez, la enfermedad, la invalidez, la muerte y la cesantía. Parte por los principios y fuentes de la seguridad social y por la evolución histórica de la previsión en Chile, para entender por qué el sistema es como es. Luego presenta el sistema de capitalización individual, las administradoras de fondos y la Superintendencia de Pensiones y los órganos de fiscalización.\n\nSe estudian las prestaciones una por una: pensión de vejez con sus requisitos y modalidades, pensión de invalidez y evaluación de la capacidad de trabajo, pensiones de sobrevivencia y beneficiarios, y el pilar solidario con la pensión garantizada universal. A ellas se suman la salud previsional (Fonasa, isapres y garantías explícitas), el seguro de cesantía y su fondo solidario, y el régimen de accidentes del trabajo y enfermedades profesionales.\n\nEl módulo cierra con las vías de reclamación y litigación ante tribunales, las cajas de compensación y el crédito social, y las asignaciones y subsidios familiares. Se explican las reglas con ejemplos FICTICIOS y se remite a la fuente oficial para montos, porcentajes y requisitos, que cambian con las reformas. Quien lo termina puede comprender qué beneficio podría corresponder en un caso FICTICIO y ante qué organismo se reclama.",
- "por_que_aqui": "Este módulo sigue a los de género e indígenas, y retoma el derecho laboral del bloque de empresa y trabajo, porque la previsión nace de la relación laboral y de las cotizaciones. También se apoya en el derecho de la salud y en el derecho administrativo, por la fiscalización de superintendencias.\n\nDa por sabidos el contrato de trabajo, el concepto de cotización y la organización de la Administración. No exige conocimientos de cálculo actuarial.\n\nHabilita los módulos de análisis económico del Derecho, que estudia incentivos y diseño de sistemas, y de sociología jurídica, que mira las brechas entre norma y práctica. Su lugar se explica porque las brechas de género y de informalidad laboral tienen efecto directo en las pensiones, y conviene haberlas visto antes.",
- "antes_de_empezar": "Es útil saber qué es una cotización y tener una idea de cómo se calcula una remuneración. No se necesitan matemáticas avanzadas. Se usan ejemplos FICTICIOS con cifras redondas, y se aclara que los valores reales cambian y se consultan siempre en la fuente oficial.\n\nHábitos propios: antes de afirmar un requisito o un monto, anota la fecha de consulta y el organismo que lo informa; separa lo que la ley garantiza de lo que depende de los ahorros individuales; y no prometas montos a nadie.\n\nNo se citan números de leyes, porcentajes ni plazos de memoria. La IA nunca es fuente; todo dato se contrasta con el sitio de la superintendencia, del ente previsional o del Congreso.",
+ "de_que_trata": "Este módulo es el cierre del bloque de práctica profesional: un proyecto que integra todo lo aprendido. Se lleva un caso FICTICIO completo, desde la definición del caso y el plan de trabajo hasta la discusión y la prueba, la sentencia y el análisis de su motivación, los recursos, el cumplimiento y la ejecución.\n\nSe agregan las dimensiones profesionales: análisis ético y de gestión del caso, informe de actualización normativa y jurisprudencial, verificación de fuentes con declaración del uso de IA, presentación oral del proyecto, evaluación de pares y plan de mejora. Algunas clases miran la etapa posterior a la sentencia: decidir con el cliente si se recurre, transacciones y acuerdos posteriores, plan de ejecución con investigación de bienes y control del cumplimiento de sentencias y acuerdos con hitos y recordatorios.\n\nEl módulo termina con el portafolio profesional y la planificación de la carrera jurídica. A diferencia de los demás, aquí el producto es un trabajo propio y verificable. La meta es demostrar, con un proyecto ordenado, que se sabe plantear un caso, sostenerlo con fuentes, defenderlo en audiencia, revisar su resultado y cuidar el cumplimiento.",
+ "por_que_aqui": "Es el último módulo del bloque de práctica profesional, que viene del de clínica jurídica y de todos los anteriores. Si la clínica enseña las partes, el proyecto final exige armarlas en un solo producto coherente y evaluable.\n\nDa por sabido todo el recorrido: escritura, oratoria, prueba, ética, gestión, tecnología y simulaciones. Cada decisión del proyecto debe poder justificarse con lo aprendido.\n\nHabilita el paso a las materias especiales y transversales del bloque siguiente, que se estudian con la mentalidad de aplicar y de verificar. Para quien ya terminó el programa, es también el punto de partida de una práctica de actualización permanente.",
+ "antes_de_empezar": "Antes de empezar, reúne el portafolio de los módulos anteriores: escritos, fichas, rúbricas y evaluaciones. Sirven como insumo. No se necesita tema nuevo; se necesita orden.\n\nHábitos propios: poner fechas intermedias de entrega, verificar cada cita al escribirla, no al final, y registrar el uso de IA desde el primer día. Pide a un compañero que revise tu proyecto con una lista de control antes de entregarlo.\n\nTodo el caso es FICTICIO y sin datos personales. Las normas citadas se verifican en la fuente oficial, con fecha de consulta, y las que no se puedan verificar se marcan como PENDIENTE DE VERIFICAR.",
  "conceptos_clave": [
   {
-   "titulo": "Capitalización individual",
-   "texto": "Cada persona ahorra en su cuenta y su pensión depende de lo acumulado y de su rentabilidad. Es como una alcancía personal, a diferencia de un fondo común. El sistema ha tenido reformas: el modelo vigente, con sus componentes solidarios o de seguro, se verifica en la fuente oficial."
+   "titulo": "Plan de trabajo",
+   "texto": "Es el calendario con hitos y responsables del proyecto. Evita dejar todo para el final."
   },
   {
-   "titulo": "Pilar solidario",
-   "texto": "Es el apoyo del Estado a quienes no alcanzan una pensión suficiente. Complementa el ahorro individual."
+   "titulo": "Motivación de la sentencia",
+   "texto": "Es el razonamiento por el cual el tribunal decide. Analizarla permite fundar un recurso con precisión."
   },
   {
-   "titulo": "Pensión de invalidez",
-   "texto": "Se otorga cuando una comisión médica evalúa una pérdida de capacidad de trabajo. Ejemplo FICTICIO: una trabajadora sufre una enfermedad que reduce su capacidad y solicita evaluación."
+   "titulo": "Ejecución de la sentencia",
+   "texto": "Es la etapa en que se hace cumplir lo ordenado. Ejemplo FICTICIO: se ubican bienes del deudor y se solicitan medidas para pagar la condena."
   },
   {
-   "titulo": "Beneficiarios de sobrevivencia",
-   "texto": "Son las personas que reciben pensión cuando fallece quien cotizaba, por ejemplo el cónyuge o los hijos, según los requisitos legales."
+   "titulo": "Informe de actualización",
+   "texto": "Es el documento que revisa qué cambió en normas y jurisprudencia desde el inicio del caso y qué efecto tiene en la estrategia."
   },
   {
-   "titulo": "Seguro de cesantía",
-   "texto": "Es una protección económica temporal por pérdida del empleo, con una cuenta individual y un fondo solidario."
+   "titulo": "Portafolio profesional",
+   "texto": "Es el conjunto de trabajos que muestran tu competencia. Se acompaña de una reflexión sobre tus fortalezas y tu plan de mejora."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que las pensiones dependen solo del Estado.",
-   "correccion": "En el sistema chileno se combinan ahorro individual y apoyo solidario."
+   "error": "Armar el proyecto con casos reales.",
+   "correccion": "Se usa un caso FICTICIO; los datos personales y expedientes reales están excluidos."
   },
   {
-   "error": "Confundir salud previsional con seguro de accidentes del trabajo.",
-   "correccion": "Tienen financiamiento, prestaciones y órganos distintos."
+   "error": "Dejar la verificación de fuentes para el final.",
+   "correccion": "Se verifica cada cita al incorporarla y se anota la fecha de consulta."
   },
   {
-   "error": "Pensar que cualquier reclamo previsional va directo a un tribunal.",
-   "correccion": "Hay etapas administrativas previas, que se verifican en la fuente."
+   "error": "Presentar un recurso sin analizar la motivación de la sentencia.",
+   "correccion": "El recurso se funda en los puntos concretos de la motivación."
   },
   {
-   "error": "Prometer un monto de pensión.",
-   "correccion": "Depende de variables como ahorro, rentabilidad y expectativa de vida; se simula y no se promete."
+   "error": "Olvidar la ejecución.",
+   "correccion": "Ganar no basta si no se cumple; se planifica la ejecución desde temprano."
   },
   {
-   "error": "Ignorar a los beneficiarios de pensión de sobrevivencia.",
-   "correccion": "Hay reglas específicas por tipo de beneficiario y requisitos."
+   "error": "No declarar el uso de IA.",
+   "correccion": "El uso de IA se declara y se documenta; la IA no es fuente."
   },
   {
-   "error": "Usar cifras antiguas.",
-   "correccion": "Los montos y requisitos se actualizan; se consulta la fuente con fecha."
+   "error": "Ignorar la evaluación de pares.",
+   "correccion": "La retroalimentación mejora el producto y forma criterio."
   }
  ],
  "al_terminar": [
-  "explicarás los principios de la seguridad social",
-  "describirás la evolución del sistema previsional chileno",
-  "distinguirás las pensiones de vejez, invalidez y sobrevivencia",
-  "identificarás el papel del pilar solidario",
-  "explicarás cómo funcionan la salud previsional y el seguro de cesantía",
-  "reconocerás el régimen de accidentes del trabajo y enfermedades profesionales",
-  "analizarás un reclamo previsional ante los organismos competentes"
+  "definirás un caso FICTICIO completo con plan de trabajo",
+  "desarrollarás la discusión y la prueba con coherencia",
+  "analizarás una sentencia y fundarás un recurso",
+  "planificarás la ejecución y el control del cumplimiento",
+  "actualizarás normas y jurisprudencia con fuentes verificadas",
+  "presentarás el proyecto oralmente y recibirás evaluación de pares",
+  "construirás un portafolio y un plan de carrera"
  ],
- "como_estudiar": "Sigue el ciclo de vida de una persona FICTICIA: empieza a trabajar, cotiza, se enferma, pierde su empleo, se accidenta, se jubila, fallece. En cada etapa identifica qué prestación se activa y qué organismo la administra. Eso entrega un panorama ordenado.\n\nLuego estudia las instituciones y las reclamaciones. En el laboratorio adversarial detecta errores de una IA sobre requisitos y montos y verifícalos en la fuente. La evaluación aplicada pide analizar el caso FICTICIO de una persona con trayectoria laboral discontinua. Cierra con la lista de datos que debes revisar por vigencia.",
+ "como_estudiar": "Divide el proyecto en seis entregas: definición y plan, discusión y prueba, sentencia, recursos, ejecución y cierre profesional. Cada una con fecha propia. Usa las rúbricas de la clínica para autoevaluarte antes de cada entrega.\n\nEn el laboratorio adversarial, somete el proyecto completo a una revisión crítica, buscando citas dudosas, saltos lógicos y errores de plazo. La evaluación aplicada es la presentación oral. Reserva tiempo para la actualización normativa y la declaración de uso de IA; son requisitos del proyecto.",
  "fuentes": [
   {
-   "nombre": "Superintendencia de Pensiones",
-   "descripcion": "Fiscalización del sistema de pensiones",
-   "url": "https://www.spensiones.cl"
-  },
-  {
-   "nombre": "Superintendencia de Seguridad Social",
-   "descripcion": "Accidentes del trabajo y seguridad social",
-   "url": "https://www.suseso.cl"
-  },
-  {
-   "nombre": "Superintendencia de Salud",
-   "descripcion": "Salud previsional, Fonasa e isapres",
-   "url": "https://www.supersalud.gob.cl"
-  },
-  {
-   "nombre": "Dirección del Trabajo",
-   "descripcion": "Relaciones laborales y cotizaciones",
-   "url": "https://www.dt.gob.cl"
+   "nombre": "Poder Judicial",
+   "descripcion": "Sentencias y plataformas de tramitación",
+   "url": "https://www.pjud.cl"
   },
   {
    "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Texto vigente de normas previsionales",
+   "descripcion": "Actualización normativa",
    "url": "https://www.bcn.cl"
   },
   {
-   "nombre": "Instituto de Previsión Social",
-   "descripcion": "Organismo que administra prestaciones previsionales.",
-   "url": "https://www.ips.gob.cl"
+   "nombre": "Diario Oficial",
+   "descripcion": "Publicación de normas nuevas",
+   "url": "https://www.diariooficial.interior.gob.cl"
+  },
+  {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Políticas de justicia y ejecución",
+   "url": "https://www.minjusticia.gob.cl"
   }
  ]
 }

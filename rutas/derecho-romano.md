@@ -3,9 +3,9 @@
 
 # 🏺 Derecho romano y tradición civil
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,19 +67,19 @@ Módulos núcleo de este rol, en orden numérico:
    Clases clave: [03-03 · Lectura de fuentes: Instituciones de Gayo, Digesto y Corpus Iuris Civilis](../curriculum/modulos/modulo-03.md), [03-04 · El método casuístico romano y la construcción del razonamiento jurídico](../curriculum/modulos/modulo-03.md), [03-30 · Acciones, excepciones y defensas: resolución integral de una controversia](../curriculum/modulos/modulo-03.md).
 4. 📚 [**Módulo 06 — Lectura jurídica, memoria y estudio**](../curriculum/modulos/modulo-06.md). Profundiza el latín jurídico y el cuidado con las traducciones.
 5. 📚 [**Módulo 08 — Fuentes chilenas, vigencia e historia de la ley**](../curriculum/modulos/modulo-08.md). Método para plantear una pregunta, manejar doctrina y citar fuentes antiguas.
-6. 📚 [**Módulo 73 — Escritura jurídica y técnica legislativa**](../curriculum/modulos/modulo-73.md). Compara la tradición continental, heredera de Roma, con el common law.
+6. 📚 [**Módulo 77 — Escritura jurídica y técnica legislativa**](../curriculum/modulos/modulo-77.md). Compara la tradición continental, heredera de Roma, con el common law.
 
 ### Ampliación
 
-- [**Módulo 18 — Acto jurídico**](../curriculum/modulos/modulo-18.md): compara la institución romana con la regulación chilena vigente.
-- [**Módulo 19 — Obligaciones**](../curriculum/modulos/modulo-19.md): compara la institución romana con la regulación chilena vigente.
-- [**Módulo 20 — Contratos civiles**](../curriculum/modulos/modulo-20.md): compara la institución romana con la regulación chilena vigente.
-- [**Módulo 21 — Responsabilidad civil contractual y extracontractual**](../curriculum/modulos/modulo-21.md): compara la institución romana con la regulación chilena vigente.
-- [**Módulo 22 — Derechos reales, posesión y propiedad**](../curriculum/modulos/modulo-22.md): compara la institución romana con la regulación chilena vigente.
-- [**Módulo 23 — Derecho de familia**](../curriculum/modulos/modulo-23.md): compara la institución romana con la regulación chilena vigente.
-- [**Módulo 24 — Infancia, adolescencia y violencia intrafamiliar**](../curriculum/modulos/modulo-24.md): compara la institución romana con la regulación chilena vigente.
-- [**Módulo 26 — Procesal civil: teoría general y juicio ordinario**](../curriculum/modulos/modulo-26.md): compara la institución romana con la regulación chilena vigente.
-- [**Módulo 27 — Procesos especiales, recursos y ejecución**](../curriculum/modulos/modulo-27.md): compara la institución romana con la regulación chilena vigente.
+- [**Módulo 20 — Acto jurídico**](../curriculum/modulos/modulo-20.md): compara la institución romana con la regulación chilena vigente.
+- [**Módulo 21 — Obligaciones**](../curriculum/modulos/modulo-21.md): compara la institución romana con la regulación chilena vigente.
+- [**Módulo 22 — Contratos civiles**](../curriculum/modulos/modulo-22.md): compara la institución romana con la regulación chilena vigente.
+- [**Módulo 23 — Responsabilidad civil contractual y extracontractual**](../curriculum/modulos/modulo-23.md): compara la institución romana con la regulación chilena vigente.
+- [**Módulo 24 — Derechos reales, posesión y propiedad**](../curriculum/modulos/modulo-24.md): compara la institución romana con la regulación chilena vigente.
+- [**Módulo 25 — Derecho de familia**](../curriculum/modulos/modulo-25.md): compara la institución romana con la regulación chilena vigente.
+- [**Módulo 26 — Infancia, adolescencia y violencia intrafamiliar**](../curriculum/modulos/modulo-26.md): compara la institución romana con la regulación chilena vigente.
+- [**Módulo 28 — Procesal civil: teoría general y juicio ordinario**](../curriculum/modulos/modulo-28.md): compara la institución romana con la regulación chilena vigente.
+- [**Módulo 30 — Procesos especiales, recursos y ejecución**](../curriculum/modulos/modulo-30.md): compara la institución romana con la regulación chilena vigente.
 
 ### Práctica
 

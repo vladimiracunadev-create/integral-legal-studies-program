@@ -1,90 +1,90 @@
 {
- "de_que_trata": "Este módulo estudia cómo actúa la Administración del Estado y qué reglas la limitan cuando se relaciona con las personas. Empieza con el concepto y las fuentes del Derecho administrativo y con la organización administrativa: ministerios, servicios públicos, descentralización y desconcentración, y la actividad empresarial del Estado.\n\nEl núcleo del módulo es el acto administrativo: qué es, qué elementos tiene, cuándo es válido, y cómo se tramita el procedimiento administrativo general, con sus plazos, notificaciones y recursos internos. Se estudia luego cuándo y cómo la Administración puede dejar sin efecto sus actos, por invalidación o revocación, y de qué manera los tribunales controlan lo que hace, en el llamado contencioso administrativo.\n\nLa segunda mitad cubre la función pública y el estatuto administrativo, los servicios públicos y las concesiones, y la expropiación y las limitaciones por utilidad pública. Cierra con un tema práctico: qué hacer ante un vacío normativo en el derecho público, donde la lógica no es la misma que en el privado. Sirve a quien trabaja con o contra la Administración.",
- "por_que_aqui": "Requiere Teoría de la Constitución y Orgánica del Estado: sin saber quién tiene qué competencia y con qué límites, el estudio del acto administrativo se queda sin base. La idea de legalidad, fundamental aquí, nace en esos módulos.\n\nHabilita Derecho administrativo sancionador y responsabilidad del Estado, Contratación pública, municipalidades, probidad y Contraloría, y Transparencia, datos personales y gobierno abierto. Es el módulo que todos esos tres necesitan como vocabulario común, y por eso se ubica antes en el bloque de Derecho público.",
- "antes_de_empezar": "No necesitas haber trabajado en el Estado. Sí te ayudará leer con ojo de ciudadano: cualquier trámite (un permiso, una patente, una beca) es un acto administrativo en potencia. Guarda ejemplos cotidianos para ilustrar cada concepto.\n\nRecuerda que en derecho público la regla de partida es inversa a la de los particulares: la Administración solo puede hacer lo que la ley le autoriza. Los textos exactos, plazos y órganos se verifican en la fuente oficial al desarrollar cada clase, y los ejemplos son FICTICIOS.",
+ "de_que_trata": "Este módulo explica cómo está organizado el poder del Estado chileno y cómo se hace una ley. Empieza con la separación de funciones y los órganos del Estado: quién gobierna, quién legisla y quién juzga. Sigue con el Presidente, los ministros de Estado y el gabinete, y con el Congreso Nacional: su composición, su funcionamiento y las atribuciones exclusivas de la Cámara de Diputadas y Diputados y del Senado.\n\nLuego se detiene en las materias de ley y la jerarquía de las leyes, el proceso legislativo paso a paso y la Ley de Presupuestos con la administración financiera del Estado. Después revisa mecanismos de control político y de responsabilidad: la acusación constitucional, que es la forma chilena de lo que en el Derecho comparado se llama juicio político, y la responsabilidad de ministros y de los magistrados.\n\nTambién recorre el gobierno y la administración regional y los regímenes territoriales especiales. Es un módulo amplio que sirve para entender quién puede hacer qué, con qué límites y cómo se responde por los abusos. Todo se explica con ejemplos FICTICIOS y remite a la fuente oficial para los textos vigentes.",
+ "por_que_aqui": "Se apoya en Teoría de la Constitución, de donde viene la idea de órganos y competencias. Conviene haber estudiado Derechos fundamentales y Justicia constitucional, que muestran los límites a estos poderes.\n\nHabilita Derecho administrativo general, que parte de la organización del Ejecutivo y de la idea de legalidad, y los módulos de contratación pública, municipalidades y control, donde se aplican las reglas presupuestarias y de responsabilidad. También sirve para quienes estudian políticas públicas, el trabajo legislativo o los reclamos contra el Estado.",
+ "antes_de_empezar": "No se necesita experiencia política. Se requiere distinguir lo jurídico (competencias, procedimientos, límites) de lo político (opiniones, estrategias). El módulo se enfoca en lo primero y describe las instituciones tal como la ley las organiza.\n\nTen un esquema simple a mano con los tres poderes y sus relaciones. Cuando se mencionen procedimientos de acusación, de tramitación de leyes o regímenes territoriales, el texto exacto y los plazos se verifican en la fuente oficial al desarrollar cada clase.",
  "conceptos_clave": [
   {
-   "titulo": "Principio de legalidad",
-   "texto": "La Administración solo actúa si una norma la habilita y dentro de lo que la norma permite. Es como un funcionario FICTICIO con un manual: lo que el manual no autoriza, no puede hacerlo."
+   "titulo": "Separación de funciones",
+   "texto": "El poder se reparte entre quienes hacen las leyes, las aplican y resuelven conflictos para evitar abusos. Es como una casa FICTICIA donde quien cocina, quien sirve y quien revisa la cuenta no es la misma persona."
   },
   {
-   "titulo": "Acto administrativo",
-   "texto": "Es la decisión formal de un órgano de la Administración que produce efectos jurídicos, como otorgar un permiso o aplicar una sanción. Tiene elementos que deben cumplirse para ser válido."
+   "titulo": "Proceso legislativo",
+   "texto": "Es el camino que sigue un proyecto desde su ingreso hasta su publicación: iniciativa, discusión en cada cámara, votación, eventual veto y promulgación. Conocer sus etapas permite ubicar dónde incide cada actor."
   },
   {
-   "titulo": "Procedimiento administrativo",
-   "texto": "Es la secuencia ordenada de pasos con que la Administración llega a una decisión, con derecho a ser oído, a aportar antecedentes y a recibir una resolución fundada."
+   "titulo": "Materias de ley",
+   "texto": "No todo se regula por ley: la Constitución reserva ciertos temas a la ley y deja otros a la potestad reglamentaria. Saber qué va dónde evita invadir competencias."
   },
   {
-   "titulo": "Invalidación y revocación",
-   "texto": "La invalidación deja sin efecto un acto ilegal; la revocación retira uno válido por razones de oportunidad. Se parecen en el resultado, pero se fundan en motivos distintos."
+   "titulo": "Ley de Presupuestos",
+   "texto": "Es la ley que fija los ingresos y gastos públicos de cada año. Muestra cómo se financia el Estado y limita lo que cada organismo puede gastar."
   },
   {
-   "titulo": "Contencioso administrativo",
-   "texto": "Es el control judicial de la actuación de la Administración: permite pedir a un tribunal que revise y, si procede, anule un acto o repare un daño."
+   "titulo": "Control político y responsabilidad",
+   "texto": "Son los instrumentos con que un poder fiscaliza a otro, como la acusación constitucional (que en el Derecho comparado se conoce como juicio político) y las demás formas de fiscalización que prevé la Constitución; cuáles son y cómo se llaman se verifica en la fuente oficial al desarrollar la clase. Se diferencian de la responsabilidad penal o civil, que se tramita en tribunales."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Aplicar a la Administración la lógica privada",
-   "correccion": "Un particular puede hacer lo no prohibido; la Administración solo lo que se le autoriza."
+   "error": "Confundir ley con decreto",
+   "correccion": "La ley la dicta el legislador por un procedimiento propio; el decreto lo dicta el Ejecutivo. Tienen rangos distintos."
   },
   {
-   "error": "Creer que cualquier decisión estatal es acto administrativo",
-   "correccion": "Hay actos de otra naturaleza; se examina qué órgano actúa y con qué efectos."
+   "error": "Pensar que el Congreso solo hace leyes",
+   "correccion": "También fiscaliza y ejerce otras funciones, como las atribuciones exclusivas de cada cámara."
   },
   {
-   "error": "Confundir invalidación y revocación",
-   "correccion": "La primera corrige una ilegalidad; la segunda retira un acto legal por razones de mérito."
+   "error": "Mezclar responsabilidad política con penal",
+   "correccion": "Son sistemas distintos con consecuencias, órganos y procedimientos diferentes."
   },
   {
-   "error": "Olvidar los recursos internos",
-   "correccion": "Antes o junto a la vía judicial suelen existir reclamaciones administrativas con plazos propios; se verifican en la fuente oficial."
+   "error": "Creer que el presupuesto es un trámite menor",
+   "correccion": "Condiciona qué programas pueden funcionar; su discusión es central."
   },
   {
-   "error": "Pensar que el silencio de la ley autoriza",
-   "correccion": "En derecho público el silencio no habilita; hay que buscar una norma de competencia."
+   "error": "Olvidar el nivel regional",
+   "correccion": "El Estado se organiza también en regiones y territorios con reglas especiales."
   },
   {
-   "error": "Equiparar servicio público con empresa privada",
-   "correccion": "El servicio público tiene fines, controles y regímenes distintos."
+   "error": "Describir etapas sin verificar la norma",
+   "correccion": "Los trámites y plazos se verifican en la fuente oficial vigente."
   }
  ],
  "al_terminar": [
-  "Explicarás el principio de legalidad y la distinción entre derecho público y privado en la actuación estatal.",
-  "Describirás la organización administrativa y sus formas de descentralización.",
-  "Identificarás los elementos de un acto administrativo y cuándo es inválido.",
-  "Seguirás un procedimiento administrativo y sus recursos en un caso ficticio.",
-  "Distinguirás invalidación, revocación y los medios de impugnación.",
-  "Reconocerás cuándo procede expropiación o limitación por utilidad pública.",
-  "Aplicarás un criterio ordenado ante un vacío normativo en derecho público."
+  "Explicarás la separación de funciones y los órganos del Estado chileno.",
+  "Describirás la composición y atribuciones del Congreso y de cada cámara.",
+  "Recorrerás las etapas del proceso legislativo con un ejemplo ficticio.",
+  "Distinguirás materias de ley y de reglamento.",
+  "Comprenderás la Ley de Presupuestos y la administración financiera.",
+  "Explicarás la acusación constitucional como versión chilena del juicio político comparado y distinguirás la responsabilidad de los magistrados.",
+  "Ubicarás el gobierno regional y los regímenes territoriales especiales."
  ],
- "como_estudiar": "Toma un trámite cotidiano FICTICIO (un permiso para instalar un puesto, por ejemplo) y síguelo clase por clase: ¿quién es el órgano? ¿qué acto emite? ¿qué procedimiento se sigue? ¿cómo se impugna? Al finalizar tendrás un mapa del módulo hecho con tu propio caso.\n\nUsa el laboratorio para ejercicios de calificación (¿es acto, es reglamento, es mera comunicación?) y la evaluación de cierre para comprobar que distingues invalidación y revocación y sabes explicar las vías de control. Para consultar normas, parte siempre de la Biblioteca del Congreso y de la Contraloría; anota fecha de consulta y verifica los plazos antes de afirmarlos.",
+ "como_estudiar": "Empieza con un dibujo del Estado a mano: tres poderes, órganos principales y flechas de control. Luego avanza por las clases agregando detalles. Para el proceso legislativo, sigue en la fuente oficial un proyecto cualquiera ya tramitado y marca cada etapa con su fecha; con eso verás el recorrido real sin repetir casos concretos.\n\nHaz un ejercicio de competencias con casos FICTICIOS: «¿Esto lo regula la ley o un reglamento?», «¿Quién puede iniciar este proyecto?». Usa el laboratorio para estos casos y la evaluación de cierre para comprobar que distingues los mecanismos de responsabilidad. Verifica siempre en la fuente oficial los textos y la fecha de consulta.",
  "fuentes": [
   {
+   "nombre": "Senado de la República",
+   "descripcion": "Funcionamiento, comisiones y tramitación en el Senado.",
+   "url": "https://www.senado.cl"
+  },
+  {
+   "nombre": "Cámara de Diputadas y Diputados",
+   "descripcion": "Funcionamiento y tramitación en la Cámara de Diputadas y Diputados.",
+   "url": "https://www.camara.cl"
+  },
+  {
    "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
-   "descripcion": "Texto oficial de las normas de organización y procedimiento administrativo.",
+   "descripcion": "Textos oficiales y proceso legislativo con su historia.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
    "nombre": "Contraloría General de la República",
-   "descripcion": "Dictámenes y control de legalidad de la Administración.",
+   "descripcion": "Control de legalidad y fiscalización de la administración.",
    "url": "https://www.contraloria.cl"
   },
   {
-   "nombre": "Consejo de Defensa del Estado",
-   "descripcion": "Defensa del Estado en juicios y su criterio institucional.",
-   "url": "https://www.cde.cl"
-  },
-  {
-   "nombre": "Poder Judicial de Chile",
-   "descripcion": "Tribunales que controlan la actuación administrativa.",
-   "url": "https://www.pjud.cl"
-  },
-  {
-   "nombre": "Diario Oficial",
-   "descripcion": "Publicación oficial de decretos y resoluciones.",
-   "url": "https://www.diariooficial.interior.gob.cl"
+   "nombre": "Tribunal Constitucional de Chile",
+   "descripcion": "Control de constitucionalidad en el proceso legislativo.",
+   "url": "https://www.tcchile.cl"
   }
  ]
 }

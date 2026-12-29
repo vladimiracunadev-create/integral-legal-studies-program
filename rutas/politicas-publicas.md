@@ -45,34 +45,35 @@ El programa **no** te forma como economista ni como estadístico, ni te habilita
 
 ## 🗺️ Tu ruta en el programa
 
-**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 78 — Ética y deontología profesional](../curriculum/modulos/modulo-78.md). Hazlos primero; el resto se apoya en ellos.
+**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 82 — Ética y deontología profesional](../curriculum/modulos/modulo-82.md). Hazlos primero; el resto se apoya en ellos.
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 13 — Orgánica del Estado: poderes, Congreso y proceso legislativo**](../curriculum/modulos/modulo-13.md) (clases 13-01 a 13-24). Ubica quién hace la política: Estado, Congreso, presupuesto y potestad reglamentaria.
-   Clases clave: [13-04 · Potestad reglamentaria y decretos](../curriculum/modulos/modulo-13.md), [13-10 · Iniciativa, tramitación y urgencias legislativas](../curriculum/modulos/modulo-13.md), [13-11 · Ley de Presupuestos y administración financiera del Estado](../curriculum/modulos/modulo-13.md)
-2. 📚 [**Módulo 14 — Derecho administrativo general**](../curriculum/modulos/modulo-14.md) (clases 14-01 a 14-24). Es el marco de actuación de la Administración: potestades, actos y control.
-   Clases clave: [14-01 · Concepto y fuentes del Derecho administrativo](../curriculum/modulos/modulo-14.md), [14-06 · Potestades administrativas y discrecionalidad](../curriculum/modulos/modulo-14.md), [14-13 · Contencioso administrativo y control judicial](../curriculum/modulos/modulo-14.md)
-3. 📚 [**Módulo 16 — Contratación pública, municipalidades, probidad y Contraloría**](../curriculum/modulos/modulo-16.md) (clases 16-01 a 16-22). Cubre contratación pública, municipalidades, probidad y Contraloría, donde la política se ejecuta.
-   Clases clave: [16-01 · Principios de la contratación pública](../curriculum/modulos/modulo-16.md), [16-12 · Principio de probidad administrativa](../curriculum/modulos/modulo-16.md), [16-15 · Contraloría General de la República](../curriculum/modulos/modulo-16.md)
-4. 📚 [**Módulo 57 — Libre competencia y protección del consumidor**](../curriculum/modulos/modulo-57.md) (clases 57-01 a 57-21). Muestra el mercado: competencia y consumo como destinatarios de la regulación.
-   Clases clave: [57-01 · Libre competencia: bien jurídico y principios](../curriculum/modulos/modulo-57.md), [57-09 · Ley de Protección de los Derechos del Consumidor: ámbito y derechos](../curriculum/modulos/modulo-57.md), [57-13 · Servicio Nacional del Consumidor y procedimientos de defensa](../curriculum/modulos/modulo-57.md)
-5. 📚 [**Módulo 92 — Análisis económico del Derecho y políticas públicas**](../curriculum/modulos/modulo-92.md) (clases 92-01 a 92-15). Es el centro del rol: eficiencia, incentivos, costo-beneficio y diseño de políticas.
-   Clases clave: [92-03 · Costos de transacción y teorema de Coase](../curriculum/modulos/modulo-92.md), [92-09 · Análisis costo-beneficio de normas y proyectos](../curriculum/modulos/modulo-92.md), [92-10 · Evaluación de impacto regulatorio y mejora regulatoria](../curriculum/modulos/modulo-92.md), [92-11 · Diseño de políticas públicas y litigio estratégico](../curriculum/modulos/modulo-92.md)
-6. 📚 [**Módulo 93 — Sociología jurídica y ciencias sociales del Derecho**](../curriculum/modulos/modulo-93.md) (clases 93-01 a 93-14). Aporta la mirada empírica: eficacia social, acceso a la justicia y métodos cualitativos.
-   Clases clave: [93-02 · Eficacia social de la norma y brecha entre ley y práctica](../curriculum/modulos/modulo-93.md), [93-04 · Acceso a la justicia y barreras sociales](../curriculum/modulos/modulo-93.md), [93-08 · Métodos cualitativos de investigación jurídica empírica](../curriculum/modulos/modulo-93.md)
-7. 📚 [**Módulo 94 — Estadística, probabilidad y razonamiento cuantitativo en la prueba**](../curriculum/modulos/modulo-94.md) (clases 94-01 a 94-16). Da herramientas para leer datos y prueba: probabilidad, falacias y estadísticas oficiales.
-   Clases clave: [94-03 · Teorema de Bayes aplicado a la prueba](../curriculum/modulos/modulo-94.md), [94-11 · Correlación, causalidad y variables de confusión](../curriculum/modulos/modulo-94.md), [94-12 · Visualización crítica de datos y gráficos engañosos](../curriculum/modulos/modulo-94.md)
+1. 📚 [**Módulo 14 — Orgánica del Estado: poderes, Congreso y proceso legislativo**](../curriculum/modulos/modulo-14.md) (clases 14-01 a 14-25). Ubica quién hace la política: Estado, Congreso, presupuesto y potestad reglamentaria.
+   Clases clave: [14-04 · Potestad reglamentaria y decretos](../curriculum/modulos/modulo-14.md), [14-10 · Iniciativa, tramitación y urgencias legislativas](../curriculum/modulos/modulo-14.md), [14-11 · Ley de Presupuestos y administración financiera del Estado](../curriculum/modulos/modulo-14.md)
+2. 📚 [**Módulo 15 — Derecho administrativo general**](../curriculum/modulos/modulo-15.md) (clases 15-01 a 15-26). Es el marco de actuación de la Administración: potestades, actos y control.
+   Clases clave: [15-01 · Concepto y fuentes del Derecho administrativo](../curriculum/modulos/modulo-15.md), [15-06 · Potestades administrativas y discrecionalidad](../curriculum/modulos/modulo-15.md), [15-13 · Contencioso administrativo y control judicial](../curriculum/modulos/modulo-15.md)
+3. 📚 [**Módulo 17 — Contratación pública, municipalidades, probidad y Contraloría**](../curriculum/modulos/modulo-17.md) (clases 17-01 a 17-22). Cubre contratación pública, municipalidades, probidad y Contraloría, donde la política se ejecuta.
+   Clases clave: [17-01 · Principios de la contratación pública](../curriculum/modulos/modulo-17.md), [17-12 · Principio de probidad administrativa](../curriculum/modulos/modulo-17.md), [17-15 · Contraloría General de la República](../curriculum/modulos/modulo-17.md)
+4. 📚 [**Módulo 61 — Libre competencia y protección del consumidor**](../curriculum/modulos/modulo-61.md) (clases 61-01 a 61-21). Muestra el mercado: competencia y consumo como destinatarios de la regulación.
+   Clases clave: [61-01 · Libre competencia: bien jurídico y principios](../curriculum/modulos/modulo-61.md), [61-09 · Ley de Protección de los Derechos del Consumidor: ámbito y derechos](../curriculum/modulos/modulo-61.md), [61-13 · Servicio Nacional del Consumidor y procedimientos de defensa](../curriculum/modulos/modulo-61.md)
+5. 📚 [**Módulo 96 — Análisis económico del Derecho y políticas públicas**](../curriculum/modulos/modulo-96.md) (clases 96-01 a 96-18). Es el centro del rol: eficiencia, incentivos, costo-beneficio y diseño de políticas.
+   Clases clave: [96-03 · Costos de transacción y teorema de Coase](../curriculum/modulos/modulo-96.md), [96-09 · Análisis costo-beneficio de normas y proyectos](../curriculum/modulos/modulo-96.md), [96-10 · Evaluación de impacto regulatorio y mejora regulatoria](../curriculum/modulos/modulo-96.md), [96-11 · Diseño de políticas públicas y litigio estratégico](../curriculum/modulos/modulo-96.md)
+6. 📚 [**Módulo 97 — Sociología jurídica y ciencias sociales del Derecho**](../curriculum/modulos/modulo-97.md) (clases 97-01 a 97-14). Aporta la mirada empírica: eficacia social, acceso a la justicia y métodos cualitativos.
+   Clases clave: [97-02 · Eficacia social de la norma y brecha entre ley y práctica](../curriculum/modulos/modulo-97.md), [97-04 · Acceso a la justicia y barreras sociales](../curriculum/modulos/modulo-97.md), [97-08 · Métodos cualitativos de investigación jurídica empírica](../curriculum/modulos/modulo-97.md)
+7. 📚 [**Módulo 98 — Estadística, probabilidad y razonamiento cuantitativo en la prueba**](../curriculum/modulos/modulo-98.md) (clases 98-01 a 98-16). Da herramientas para leer datos y prueba: probabilidad, falacias y estadísticas oficiales.
+   Clases clave: [98-03 · Teorema de Bayes aplicado a la prueba](../curriculum/modulos/modulo-98.md), [98-11 · Correlación, causalidad y variables de confusión](../curriculum/modulos/modulo-98.md), [98-12 · Visualización crítica de datos y gráficos engañosos](../curriculum/modulos/modulo-98.md)
 
 ### Ampliación
 
-- [Módulo 11 — Derechos fundamentales y garantías constitucionales](../curriculum/modulos/modulo-11.md): derechos fundamentales, límite de toda política.
-- [Módulo 17 — Transparencia, datos personales y gobierno abierto](../curriculum/modulos/modulo-17.md): transparencia, datos personales y gobierno abierto.
-- [Módulo 15 — Derecho administrativo sancionador y responsabilidad del Estado](../curriculum/modulos/modulo-15.md): responsabilidad del Estado y control sancionador.
-- [Módulo 51 — Insolvencia, reorganización y cobranza](../curriculum/modulos/modulo-51.md): insolvencia: efectos de políticas sobre deudores y acreedores.
-- [Módulo 52 — Derecho tributario](../curriculum/modulos/modulo-52.md): derecho tributario como instrumento de política pública.
-- [Módulo 67 — Derechos humanos: sistema universal](../curriculum/modulos/modulo-67.md): derechos humanos universales y litigio de interés público.
-- [Módulo 74 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-74.md): escritura jurídica y técnica legislativa para redactar propuestas.
+- [Módulo 12 — Derechos fundamentales y garantías constitucionales](../curriculum/modulos/modulo-12.md): derechos fundamentales, límite de toda política.
+- [Módulo 18 — Transparencia, datos personales y gobierno abierto](../curriculum/modulos/modulo-18.md): transparencia, datos personales y gobierno abierto.
+- [Módulo 16 — Derecho administrativo sancionador y responsabilidad del Estado](../curriculum/modulos/modulo-16.md): responsabilidad del Estado y control sancionador.
+- [Módulo 55 — Insolvencia, reorganización y cobranza](../curriculum/modulos/modulo-55.md): insolvencia: efectos de políticas sobre deudores y acreedores.
+- [Módulo 56 — Derecho tributario](../curriculum/modulos/modulo-56.md): derecho tributario como instrumento de política pública.
+- [Módulo 71 — Derechos humanos: sistema universal](../curriculum/modulos/modulo-71.md): derechos humanos universales y litigio de interés público.
+- [Módulo 78 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-78.md): escritura jurídica y técnica legislativa para redactar propuestas.
+- [Módulo 10 — Teoría política y del Estado](../curriculum/modulos/modulo-10.md) (complementario): Las ideas que la Constitución da por sabidas: Estado, soberanía, legitimidad, representación, formas de Estado y regímenes de gobierno.
 
 ### Práctica
 
@@ -109,10 +110,10 @@ El programa no habilita, no certifica ni reemplaza el título ni el proceso de a
 
 ## 🚀 Siguientes pasos
 
-1. Haz la base común: módulos 01, 08, 09 y 78.
-2. Estudia el módulo 13 y dibuja el camino de una política desde la idea hasta el decreto.
-3. Lee el módulo 92 y aplica costo-beneficio a un caso FICTICIO.
-4. Practica el módulo 94 detectando un gráfico engañoso.
+1. Haz la base común: módulos 01, 08, 09 y 82.
+2. Estudia el módulo 14 y dibuja el camino de una política desde la idea hasta el decreto.
+3. Lee el módulo 96 y aplica costo-beneficio a un caso FICTICIO.
+4. Practica el módulo 98 detectando un gráfico engañoso.
 5. Verifica una norma con el [Auditor de vigencia](../agents/auditor-de-vigencia.md) y [Ficha de norma](../templates/FICHA_NORMA.md).
 6. Entrega el informe y contrástalo con la rúbrica.
 

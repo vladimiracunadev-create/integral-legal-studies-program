@@ -1,89 +1,89 @@
 {
- "de_que_trata": "Este módulo estudia el derecho de la vida en familia: cómo se forma, qué deberes genera y cómo se reorganiza cuando termina. Parte con los principios y fuentes del Derecho de familia, y recorre el matrimonio, sus requisitos, los derechos y deberes entre cónyuges y los regímenes matrimoniales, con sus capitulaciones y pactos.\n\nLuego se ocupa de la ruptura: separación judicial, nulidad y divorcio con sus causales, la compensación económica y la liquidación y partición de los bienes. Aborda también el acuerdo de unión civil, la filiación y su reclamación o impugnación, la patria potestad, el cuidado personal, la relación directa y regular, los alimentos y las guardas.\n\nLa parte práctica explica el procedimiento ante los tribunales de familia y las audiencias típicas, desde la mediación hasta el juicio, y el cumplimiento de la pensión de alimentos. Es una materia cotidiana y sensible: se aborda con lenguaje claro, respeto y ejemplos FICTICIOS, sin datos de personas ni casos reales.",
- "por_que_aqui": "Requiere Personas y bienes (estado civil, capacidad) y Acto jurídico (el matrimonio y los pactos son actos jurídicos con formalidades). También se beneficia de lo visto en Obligaciones, porque los alimentos y los regímenes matrimoniales generan deudas y créditos.\n\nHabilita Infancia, adolescencia y violencia intrafamiliar y Sucesiones y patrimonio, pues la herencia depende de los lazos de familia. También se vincula con Mediación y medios alternativos y con Procedimiento de familia en la práctica profesional. Por eso se ubica entre las materias civiles sustantivas más sensibles.",
- "antes_de_empezar": "No se necesita experiencia previa. Se trata un tema que toca la vida de casi todos, por lo que conviene separar lo personal de lo técnico: este módulo explica reglas, no recomienda decisiones. Evita traer casos reales y trabaja con ejemplos FICTICIOS.\n\nAnota siempre, para cada institución, qué objetivo protege (la familia, los hijos, la parte más débil). Los requisitos, plazos y montos se verifican en la fuente oficial al desarrollar cada clase. Ten presente la importancia del respeto y de la confidencialidad en el estudio de estos casos.",
+ "de_que_trata": "Este módulo estudia cuándo una persona debe reparar el daño que causó. Parte con los fundamentos de la responsabilidad civil y distingue dos grandes vías: la contractual, que nace del incumplimiento de un contrato, y la extracontractual, que nace de un daño causado fuera de cualquier contrato, por ejemplo en un accidente.\n\nPara cada vía se estudian los elementos que deben concurrir: la conducta (incumplimiento, culpa o dolo), el daño y la relación de causalidad que une ambos. Se revisan las distintas clases de daño (patrimonial y moral), la forma de probarlos y cómo se calcula la indemnización, y se analizan supuestos especiales como la responsabilidad por el hecho de las cosas, de los animales y por el hecho ajeno.\n\nEl módulo termina con las causales de exoneración y eximentes: fuerza mayor, hecho de un tercero, culpa de la víctima y otras. Le sirve a quien debe responder por un daño, a quien lo sufrió y a quien quiere analizar el caso de cualquiera de ellos, y conecta con casi todas las ramas, pues el deber de reparar aparece en todos lados.",
+ "por_que_aqui": "Requiere Acto jurídico, Obligaciones y Contratos civiles. La responsabilidad contractual presupone un contrato y su incumplimiento, y la indemnización de perjuicios ya se introdujo en Obligaciones. Aquí se profundiza y se separa la vía extracontractual.\n\nPrepara Derecho de seguros, responsabilidad médica, de consumo, ambiental y laboral, donde el deber de reparar se especializa. También es la base para el módulo procesal civil, porque la acción indemnizatoria es una de las más comunes. Por eso va al final del tramo de teoría civil.",
+ "antes_de_empezar": "No se necesita conocer fallos. Se parte de ejemplos sencillos: un choque entre autos, una tubería rota que mojó el departamento vecino, un servicio mal prestado. Para cada ejemplo ficticio, pregunta quién causó el daño, qué daño hubo y cómo se conectan.\n\nTen claro que no todo daño da derecho a indemnización: es necesario probar los elementos. Las normas, los plazos de prescripción y los criterios de cálculo se verifican en la fuente oficial al desarrollar cada clase, y los casos son siempre FICTICIOS.",
  "conceptos_clave": [
   {
-   "titulo": "Matrimonio y régimen matrimonial",
-   "texto": "El matrimonio es un contrato solemne que genera deberes personales y un régimen de bienes. Existen varios regímenes que organizan quién administra y cómo se reparten los bienes."
+   "titulo": "Responsabilidad contractual y extracontractual",
+   "texto": "La contractual nace de un contrato incumplido; la extracontractual, de un daño causado sin contrato previo. Los requisitos y plazos pueden diferir."
   },
   {
-   "titulo": "Compensación económica",
-   "texto": "Es una forma de equilibrar la situación cuando un cónyuge se dedicó al cuidado de la familia y su proyecto laboral quedó postergado. Su procedencia y monto se analizan caso a caso."
+   "titulo": "Culpa y dolo",
+   "texto": "La culpa es descuido o falta de diligencia; el dolo es la intención de dañar. Cambian la extensión de la indemnización y la forma de analizar el caso."
   },
   {
-   "titulo": "Filiación",
-   "texto": "Es el vínculo jurídico entre padres e hijos. Puede determinarse por distintos medios, y existen acciones para reclamarla o impugnarla."
+   "titulo": "Daño",
+   "texto": "Es el menoscabo sufrido en el patrimonio o en la persona. Puede ser material o moral y debe probarse. Sin daño no hay indemnización."
   },
   {
-   "titulo": "Cuidado personal y relación directa y regular",
-   "texto": "Se refieren a con quién vive un niño y cómo se mantiene el vínculo con el otro progenitor. Se decide siempre pensando en el interés superior del niño."
+   "titulo": "Relación de causalidad",
+   "texto": "Es el vínculo entre la conducta y el daño. No basta con que haya ocurrido algo malo después de un hecho: el hecho debe ser causa del daño."
   },
   {
-   "titulo": "Alimentos",
-   "texto": "Es el deber de proveer lo necesario para la subsistencia a quien tiene derecho. Hay reglas sobre quién debe, quién puede pedir y cómo se hace cumplir."
+   "titulo": "Eximentes",
+   "texto": "Son circunstancias que liberan de responsabilidad, como la fuerza mayor o el hecho de un tercero. Es como un paraguas FICTICIO: no impide que llueva, pero evita mojarse en ciertos casos."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Confundir separación con divorcio",
-   "correccion": "La separación no disuelve el vínculo matrimonial; el divorcio sí."
+   "error": "Creer que todo daño se indemniza",
+   "correccion": "Se exige probar conducta, daño y causalidad."
   },
   {
-   "error": "Pensar que los bienes se reparten siempre por mitades",
-   "correccion": "Depende del régimen matrimonial y de lo pactado."
+   "error": "Mezclar la vía contractual y la extracontractual",
+   "correccion": "Tienen requisitos distintos; si se puede elegir entre ellas o acumularlas es un punto que la doctrina discute y se verifica en la fuente oficial."
   },
   {
-   "error": "Creer que el interés del niño es una frase vacía",
-   "correccion": "Es un criterio central que guía las decisiones."
+   "error": "Pensar que el daño moral no necesita prueba",
+   "correccion": "Debe fundamentarse, aunque su prueba tiene particularidades."
   },
   {
-   "error": "Olvidar la mediación previa en ciertos casos",
-   "correccion": "Es una etapa obligatoria en varios asuntos."
+   "error": "Ignorar la causa",
+   "correccion": "Si la causa del daño es otra, la responsabilidad se descarta o se reduce."
   },
   {
-   "error": "Asumir que una pensión de alimentos es fija",
-   "correccion": "Puede revisarse si cambian las circunstancias."
+   "error": "Olvidar la culpa de la víctima",
+   "correccion": "Puede reducir la indemnización."
   },
   {
-   "error": "Usar casos reales como ejemplo",
-   "correccion": "El módulo trabaja solo con casos FICTICIOS."
+   "error": "Citar plazos sin verificar",
+   "correccion": "Los plazos de prescripción se verifican en fuente oficial."
   }
  ],
  "al_terminar": [
-  "Explicarás los principios del Derecho de familia y sus fuentes.",
-  "Describirás los requisitos del matrimonio y los deberes entre cónyuges.",
-  "Distinguirás los regímenes matrimoniales y cómo se liquidan.",
-  "Diferenciarás separación, nulidad y divorcio.",
-  "Explicarás filiación, cuidado personal, relación directa y regular, y alimentos.",
-  "Seguirás el procedimiento ante tribunales de familia y sus audiencias."
+  "Distinguirás responsabilidad contractual y extracontractual.",
+  "Analizarás los elementos de la responsabilidad en un caso ficticio.",
+  "Explicarás qué son culpa, dolo y causalidad.",
+  "Identificarás clases de daño y su prueba.",
+  "Reconocerás supuestos especiales: cosas, animales y hecho ajeno.",
+  "Aplicarás eximentes y causales de exoneración."
  ],
- "como_estudiar": "Arma tres bloques de estudio: formación de la familia, ruptura, y relación con los hijos. Para cada uno, crea un caso FICTICIO con personajes inventados y lleva el mismo caso a lo largo de las clases para ver cómo cambian las reglas.\n\nHaz un ejercicio de audiencias: escribe el guion de una audiencia ficticia de divorcio con compensación económica y de una de alimentos. Usa el laboratorio para ensayar estos guiones y la evaluación de cierre para comprobar que distingues los conceptos. Verifica las normas y los requisitos en fuente oficial, con fecha de consulta.",
+ "como_estudiar": "Estudia con un mismo caso FICTICIO que evoluciona: una persona inventada deja un objeto mal asegurado y alguien resulta dañado. Cada clase agrega una dimensión: ¿hay contrato? ¿hay culpa? ¿hay daño? ¿hay causa? ¿hay eximentes?\n\nArma una plantilla de análisis con cinco preguntas (conducta, daño, causalidad, eximentes, prescripción) y úsala en cada ejercicio. Practica con el laboratorio y comprueba con la evaluación de cierre que distingues ambos regímenes. Verifica normas y plazos en fuente oficial, con fecha de consulta.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
-   "descripcion": "Código Civil y leyes de familia con texto actualizado.",
+   "descripcion": "Código Civil y leyes especiales sobre reparación de daños.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Tribunales de familia y orientación sobre audiencias.",
+   "descripcion": "Tribunales civiles y sentencias sobre responsabilidad.",
    "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Servicio de Registro Civil e Identificación",
-   "descripcion": "Registro del estado civil, matrimonios y filiación.",
-   "url": "https://www.registrocivil.cl"
+   "nombre": "Consejo de Defensa del Estado",
+   "descripcion": "Defensa del Estado en demandas por daños.",
+   "url": "https://www.cde.cl"
+  },
+  {
+   "nombre": "Servicio Nacional del Consumidor",
+   "descripcion": "Reparación de daños en relaciones de consumo.",
+   "url": "https://www.sernac.cl"
   },
   {
    "nombre": "Ministerio de Justicia y Derechos Humanos",
-   "descripcion": "Servicios de mediación familiar y justicia.",
+   "descripcion": "Políticas del sector justicia; las reglas de responsabilidad se consultan en Ley Chile.",
    "url": "https://www.minjusticia.gob.cl"
-  },
-  {
-   "nombre": "Defensoría de los Derechos de la Niñez",
-   "descripcion": "Derechos de niños, niñas y adolescentes.",
-   "url": "https://www.defensorianinez.cl"
   }
  ]
 }

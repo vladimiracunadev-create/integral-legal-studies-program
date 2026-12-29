@@ -3,9 +3,9 @@
 
 # 🧾 Licencias de software y sus documentos
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -14,9 +14,9 @@
 ---
 <!-- cabecera:fin -->
 
-[← Docs](README.md) · [Módulo 63](../curriculum/modulos/modulo-63.md) · [Guía del bloque F](../curriculum/bloques/F/README.md) · [🏠 README principal](../README.md)
+[← Docs](README.md) · [Módulo 67](../curriculum/modulos/modulo-67.md) · [Guía del bloque F](../curriculum/bloques/F/README.md) · [🏠 README principal](../README.md)
 
-Guía de estudio para leer y redactar los documentos que acompañan a un programa computacional. Las clases están en el [módulo 63](../curriculum/modulos/modulo-63.md). **No es asesoría ni un modelo listo para firmar.** Los ejemplos son **FICTICIOS**.
+Guía de estudio para leer y redactar los documentos que acompañan a un programa computacional. Las clases están en el [módulo 67](../curriculum/modulos/modulo-67.md). **No es asesoría ni un modelo listo para firmar.** Los ejemplos son **FICTICIOS**.
 
 ## La norma leída
 

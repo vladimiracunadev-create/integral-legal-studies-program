@@ -4,7 +4,7 @@
   "simple": "Lazo de familia entre personas, por sangre, por matrimonio o por adopción.",
   "tecnica": "Vínculo entre personas que proviene de la consanguinidad, de la afinidad o de la adopción, y que se mide por líneas y grados; produce efectos en alimentos, sucesión, inhabilidades e impedimentos.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -12,7 +12,7 @@
   "simple": "Parentesco entre personas que descienden unas de otras o de un antepasado común.",
   "tecnica": "Parentesco que existe entre quienes descienden de un mismo tronco o antepasado común, sea en línea recta o colateral, y que se cuenta por grados.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -20,7 +20,7 @@
   "simple": "Parentesco que une a una persona con la familia de su cónyuge.",
   "tecnica": "Parentesco que existe entre una persona que está o ha estado casada y los consanguíneos de su cónyuge; se cuenta por la misma línea y grado en que el cónyuge es pariente consanguíneo.",
   "modulos": [
-   24
+   26
   ],
   "confundir": "No es lo mismo que consanguinidad: aquí el vínculo nace del matrimonio, no de la sangre."
  },
@@ -29,8 +29,8 @@
   "simple": "Medida de la cercanía familiar entre dos personas.",
   "tecnica": "Cada generación que separa a dos parientes; sirve para determinar la proximidad del parentesco y sus efectos en materias como la sucesión intestada y los impedimentos.",
   "modulos": [
-   24,
-   26
+   26,
+   28
   ]
  },
  {
@@ -38,7 +38,7 @@
   "simple": "Promesa de matrimonio hecha entre dos personas.",
   "tecnica": "Promesa mutua de matrimonio que no produce obligación legal de contraerlo ni permite exigir una multa o indemnización por el incumplimiento; se regula solo en cuanto a ciertos efectos patrimoniales.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -46,7 +46,7 @@
   "simple": "Unión legal de dos personas para vivir juntas y ayudarse.",
   "tecnica": "Contrato solemne por el cual dos personas se unen actual e indefinidamente, con el fin de vivir juntas, procrear y auxiliarse mutuamente; produce efectos personales y patrimoniales entre los cónyuges.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -54,7 +54,7 @@
   "simple": "Circunstancia que prohíbe o invalida un matrimonio.",
   "tecnica": "Circunstancia legal que obsta a la celebración válida del matrimonio, como el vínculo matrimonial no disuelto, ciertos parentescos o la falta de edad o de aptitud; puede ser dirimente o impediente.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -62,7 +62,7 @@
   "simple": "Voluntad libre de ambas personas de casarse.",
   "tecnica": "Manifestación libre y espontánea de voluntad de cada contrayente de casarse con la otra persona, expresada ante el oficial del Registro Civil; su falta o vicio puede causar la nulidad del matrimonio.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -70,8 +70,8 @@
   "simple": "Funcionario que celebra los matrimonios y los inscribe.",
   "tecnica": "Funcionario del Servicio de Registro Civil e Identificación ante quien se celebra el matrimonio civil y que debe verificar los requisitos legales y levantar el acta correspondiente.",
   "modulos": [
-   24,
-   30
+   26,
+   33
   ]
  },
  {
@@ -79,8 +79,8 @@
   "simple": "Cada una de las personas que están casadas entre sí.",
   "tecnica": "Cada una de las personas unidas por matrimonio válido; la calidad de cónyuge produce derechos y deberes personales y patrimoniales, incluidos derechos sucesorios.",
   "modulos": [
-   24,
-   26
+   26,
+   28
   ]
  },
  {
@@ -88,7 +88,7 @@
   "simple": "Obligación de los cónyuges de ser leales entre sí.",
   "tecnica": "Obligación personal de los cónyuges de guardarse fe, cuyo incumplimiento grave puede fundar acciones de separación o divorcio por culpa en los términos de la ley.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -96,7 +96,7 @@
   "simple": "Obligación de los cónyuges de ayudarse en lo económico y en la vida diaria.",
   "tecnica": "Obligación de los cónyuges de proveer a las necesidades del otro según sus facultades, que se manifiesta en la obligación alimenticia entre ellos.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -104,7 +104,7 @@
   "simple": "Obligación de los cónyuges de vivir juntos.",
   "tecnica": "Deber de los cónyuges de vivir en un mismo hogar; su incumplimiento puede tener consecuencias en materia de separación, sin que se pueda ejecutar forzadamente.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -112,7 +112,7 @@
   "simple": "Reglas sobre cómo se manejan los bienes de un matrimonio.",
   "tecnica": "Conjunto de normas que regulan las relaciones patrimoniales entre los cónyuges y respecto de terceros durante el matrimonio y a su término; en Chile pueden ser sociedad conyugal, separación de bienes o participación en los gananciales.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -120,7 +120,7 @@
   "simple": "Conjunto de bienes que forman parte de la sociedad conyugal.",
   "tecnica": "Activo de la sociedad conyugal, formado por los bienes que ingresan a ella, como los frutos de los bienes propios y lo que adquieren los cónyuges a título oneroso durante el matrimonio.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -128,7 +128,7 @@
   "simple": "Bienes que cada cónyuge conserva como suyos dentro de la sociedad conyugal.",
   "tecnica": "Bienes que no ingresan al haber social, por los cuales el cónyuge conserva su dominio, pero que la sociedad debe restituir o compensar cuando corresponda.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -136,7 +136,7 @@
   "simple": "Quién maneja los bienes de la pareja en este régimen.",
   "tecnica": "Facultad que la ley entrega, por regla general, al marido para administrar los bienes sociales y los de la mujer, con limitaciones y autorizaciones; su régimen está en revisión normativa, por lo que debe consultarse el texto vigente.",
   "modulos": [
-   24
+   26
   ],
   "confundir": "Es una materia con discusión de reforma: PENDIENTE DE VERIFICAR el texto vigente."
  },
@@ -145,7 +145,7 @@
   "simple": "Bien que pertenece a uno solo de los cónyuges.",
   "tecnica": "Bien que pertenece exclusivamente a uno de los cónyuges por haberlo adquirido antes del matrimonio, a título gratuito o por otra causa que la ley determina, según el régimen matrimonial.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -153,7 +153,7 @@
   "simple": "Régimen en que cada cónyuge maneja sus propios bienes.",
   "tecnica": "Régimen matrimonial en el cual cada cónyuge administra y dispone libremente de su patrimonio, sin comunidad de bienes; puede ser convencional, legal o judicial.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -161,7 +161,7 @@
   "simple": "Pactos que los novios hacen sobre sus bienes antes o al casarse.",
   "tecnica": "Convenciones de carácter patrimonial que celebran los esposos antes de contraer matrimonio o en el acto de su celebración, para regular su régimen de bienes dentro de los márgenes legales.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -169,7 +169,7 @@
   "simple": "Utilidades o ganancias que se obtienen durante el matrimonio.",
   "tecnica": "En el régimen de participación en los gananciales, diferencia de valor del patrimonio de cada cónyuge entre el inicio y el término del régimen, que da lugar a un crédito de participación.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -177,7 +177,7 @@
   "simple": "Derecho a recibir parte de las ganancias del otro cónyuge.",
   "tecnica": "Crédito que corresponde al cónyuge que obtuvo menos gananciales para ser compensado por quien obtuvo más, al término del régimen de participación en los gananciales.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -185,7 +185,7 @@
   "simple": "Reparto final de los bienes cuando termina la sociedad conyugal.",
   "tecnica": "Conjunto de operaciones para determinar el activo y pasivo de la sociedad conyugal, pagar deudas, restituir aportes y dividir el remanente entre los cónyuges o sus herederos.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -193,7 +193,7 @@
   "simple": "Bienes que protegen la vivienda y el hogar de la familia.",
   "tecnica": "Declaración judicial sobre el inmueble que sirve de residencia principal de la familia y los bienes muebles que la guarnecen, que limita la libre disposición para proteger a la familia, cualquiera sea el régimen de bienes.",
   "modulos": [
-   24
+   26
   ],
   "confundir": "No cambia la propiedad del bien: solo restringe su enajenación sin autorización del cónyuge."
  },
@@ -202,7 +202,7 @@
   "simple": "Cuando una pareja casada vive separada sin que haya sentencia.",
   "tecnica": "Situación en que los cónyuges dejan de vivir juntos sin intervención judicial; puede tener efectos para el divorcio y para acuerdos sobre hijos y alimentos.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -210,7 +210,7 @@
   "simple": "Sentencia que permite a los cónyuges vivir separados sin disolver el matrimonio.",
   "tecnica": "Declaración judicial que suspende los deberes de convivencia y fidelidad entre los cónyuges sin poner fin al vínculo matrimonial; puede pedirse por culpa o por cese de la convivencia.",
   "modulos": [
-   24
+   26
   ],
   "confundir": "El matrimonio sigue vigente: no se pueden casar de nuevo."
  },
@@ -219,7 +219,7 @@
   "simple": "Declaración de que un matrimonio nunca fue válido.",
   "tecnica": "Sanción judicial que deja sin efecto un matrimonio celebrado con vicios que la ley establece, como falta de consentimiento libre, impedimento o incompetencia del oficial, con efectos retroactivos matizados por el matrimonio putativo.",
   "modulos": [
-   24
+   26
   ],
   "confundir": "No es lo mismo que divorcio: la nulidad parte de un defecto original."
  },
@@ -228,7 +228,7 @@
   "simple": "Matrimonio anulado en que se protege a quien actuó de buena fe.",
   "tecnica": "Matrimonio declarado nulo que, habiendo sido celebrado con buena fe y justa causa de error al menos por uno de los cónyuges, produce los mismos efectos civiles de uno válido hasta la sentencia.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -236,7 +236,7 @@
   "simple": "Divorcio pedido por ambos cónyuges de común acuerdo.",
   "tecnica": "Divorcio solicitado de común acuerdo por los cónyuges, que requiere cese de la convivencia por el tiempo legal y un acuerdo completo y suficiente que regule sus relaciones mutuas y con los hijos.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -244,7 +244,7 @@
   "simple": "Divorcio pedido por uno solo de los cónyuges.",
   "tecnica": "Divorcio solicitado por uno de los cónyuges sin consentimiento del otro, fundado en el cese efectivo de la convivencia durante el tiempo que la ley exige.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -252,7 +252,7 @@
   "simple": "Divorcio basado en una falta grave de uno de los cónyuges.",
   "tecnica": "Divorcio fundado en una violación grave de los deberes y obligaciones del matrimonio o de los deberes para con los hijos, que haga intolerable la vida en común.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -260,7 +260,7 @@
   "simple": "Que la pareja casada deje de vivir junta.",
   "tecnica": "Término de la vida en común de los cónyuges, que debe acreditarse por los medios legales y es presupuesto de ciertas formas de divorcio y de separación.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -268,7 +268,7 @@
   "simple": "Acuerdo que regula bien todo lo importante tras la separación.",
   "tecnica": "Convenio entre los cónyuges que regula de manera equitativa sus relaciones mutuas y con los hijos, especialmente cuidado personal, relación directa y regular, alimentos y, en su caso, compensación económica; el tribunal controla su suficiencia.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -276,7 +276,7 @@
   "simple": "Contrato que regula la vida en común de dos personas sin casarse.",
   "tecnica": "Contrato celebrado entre dos personas para regular los efectos jurídicos derivados de su vida afectiva en común, estable y permanente, que genera estado civil de conviviente civil.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -284,8 +284,8 @@
   "simple": "Persona que celebró un acuerdo de unión civil.",
   "tecnica": "Estado civil que adquieren quienes celebran un acuerdo de unión civil; produce derechos y deberes recíprocos, incluidos efectos patrimoniales y sucesorios.",
   "modulos": [
-   24,
-   26
+   26,
+   28
   ]
  },
  {
@@ -293,7 +293,7 @@
   "simple": "Pareja que vive junta sin casarse ni firmar un acuerdo.",
   "tecnica": "Situación de pareja que comparte vida en común sin vínculo matrimonial ni acuerdo de unión civil; tiene efectos jurídicos limitados y puede ser relevante en ciertas materias.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -301,7 +301,7 @@
   "simple": "Distinción histórica entre hijos de parejas casadas y no casadas.",
   "tecnica": "Distinción por el estado civil de los padres al nacer el hijo; la legislación actual iguala los derechos de los hijos, y la filiación se determina según reglas especiales.",
   "modulos": [
-   24
+   26
   ],
   "confundir": "Hoy no hay diferencias de derechos entre ambos."
  },
@@ -310,7 +310,7 @@
   "simple": "Regla que supone que el hijo de una mujer casada es de su marido.",
   "tecnica": "Regla legal por la cual se presume padre de un hijo al cónyuge de la madre cuando el nacimiento ocurre durante el matrimonio o dentro de plazos que la ley fija, salvo prueba o acción en contrario.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -318,7 +318,7 @@
   "simple": "Acto por el cual un padre o madre declara que alguien es su hijo.",
   "tecnica": "Acto voluntario, personalísimo y solemne por el cual una persona declara que es padre o madre de otra, que determina la filiación y puede hacerse en la forma que la ley establece.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -326,7 +326,7 @@
   "simple": "Demanda para que se declare quién es el padre o madre de una persona.",
   "tecnica": "Acción judicial para que se determine la filiación cuando no está establecida, que puede acreditarse con toda clase de pruebas, incluida la pericial biológica.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -334,7 +334,7 @@
   "simple": "Demanda para dejar sin efecto una filiación ya establecida.",
   "tecnica": "Acción judicial que busca desvirtuar la filiación determinada por presunción o por reconocimiento, y que solo puede ejercitarse por las personas y en los plazos que la ley señala.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -342,7 +342,7 @@
   "simple": "Examen de ADN usado para saber si hay parentesco.",
   "tecnica": "Peritaje basado en marcadores genéticos que permite establecer o descartar el vínculo biológico en juicios de filiación; el tribunal la valora con las demás pruebas del proceso.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -350,8 +350,8 @@
   "simple": "Conjunto de deberes y derechos de los padres sobre sus hijos.",
   "tecnica": "Conjunto de derechos y deberes de los padres respecto de la persona y bienes de sus hijos, destinada a su crianza y protección en consideración a su interés superior.",
   "modulos": [
-   24,
-   25
+   26,
+   27
   ]
  },
  {
@@ -359,7 +359,7 @@
   "simple": "Protección legal de una persona menor que no tiene padres que la representen.",
   "tecnica": "Especie de guarda destinada a la protección de menores de edad no sujetos a patria potestad, que otorga representación y administración de sus bienes a un tutor bajo control judicial.",
   "modulos": [
-   24
+   26
   ],
   "confundir": "No confundir con la acción constitucional de tutela, que protege derechos fundamentales."
  },
@@ -368,7 +368,7 @@
   "simple": "Protección legal de una persona mayor que no puede administrar sus bienes.",
   "tecnica": "Guarda que se otorga a quienes, siendo mayores de edad o menores emancipados, no pueden administrarse por sí mismos, como los declarados en interdicción; la ejerce un curador bajo control judicial.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -376,7 +376,7 @@
   "simple": "Persona que debe pagar los alimentos.",
   "tecnica": "Persona obligada por ley o por sentencia a proveer alimentos a otra, en proporción a sus facultades.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -384,7 +384,7 @@
   "simple": "Persona que tiene derecho a recibir alimentos.",
   "tecnica": "Persona que, por ley o sentencia, tiene derecho a recibir alimentos por no poder subsistir por sí misma.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -392,7 +392,7 @@
   "simple": "Pensión transitoria mientras dura el juicio de alimentos.",
   "tecnica": "Pensión que el juez fija mientras se tramita la causa, siempre que haya antecedentes que lo justifiquen, y que se mantiene hasta que se dicte sentencia definitiva.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -400,7 +400,7 @@
   "simple": "Lista pública de quienes no pagan la pensión de alimentos.",
   "tecnica": "Registro administrativo en que se inscriben las personas con obligación de alimentos incumplida, con consecuencias de retención y restricción de ciertos trámites; su régimen exacto debe consultarse en la norma vigente.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -408,7 +408,7 @@
   "simple": "Medida para obligar a pagar la pensión de alimentos.",
   "tecnica": "Medidas coercitivas que el tribunal de familia puede decretar contra el deudor de alimentos, como arresto, arraigo o suspensión de licencia, según lo que la ley establece.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -416,7 +416,7 @@
   "simple": "Descuento de la pensión directamente del sueldo.",
   "tecnica": "Orden judicial al empleador para que descuente la pensión de alimentos de las remuneraciones y la entregue al alimentario, por la forma que ordena el tribunal.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -424,8 +424,8 @@
   "simple": "Cuando ambos padres cuidan a los hijos en forma alternada.",
   "tecnica": "Régimen que fomenta la corresponsabilidad por el cual los padres que viven separados participan en forma activa, equitativa y permanente en la crianza y educación de los hijos.",
   "modulos": [
-   24,
-   25
+   26,
+   27
   ]
  },
  {
@@ -433,8 +433,8 @@
   "simple": "Cuando solo uno de los padres cuida a los hijos y el otro los visita.",
   "tecnica": "Régimen en que el cuidado cotidiano del hijo se asigna a uno de los padres, quedando al otro el derecho a una relación directa y regular, por acuerdo o resolución judicial.",
   "modulos": [
-   24,
-   25
+   26,
+   27
   ]
  },
  {
@@ -442,7 +442,7 @@
   "simple": "Antiguo nombre del cuidado personal de los hijos.",
   "tecnica": "Expresión tradicional con que se designaba el cuidado personal de los hijos; hoy la ley emplea «cuidado personal».",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -450,9 +450,9 @@
   "simple": "Intento obligatorio de acuerdo antes de ir a juicio en ciertas causas de familia.",
   "tecnica": "Etapa previa y obligatoria en materias como alimentos, cuidado personal y relación directa y regular, para que las partes busquen acuerdo con un mediador antes de demandar, con excepciones legales.",
   "modulos": [
-   24,
-   25,
-   29
+   26,
+   27,
+   32
   ]
  },
  {
@@ -460,8 +460,8 @@
   "simple": "Tribunal que ve los conflictos familiares.",
   "tecnica": "Tribunal especializado, con jueces y consejeros técnicos, que conoce asuntos de familia como alimentos, cuidado personal, divorcio, violencia intrafamiliar y medidas de protección.",
   "modulos": [
-   24,
-   25
+   26,
+   27
   ]
  },
  {
@@ -469,8 +469,8 @@
   "simple": "Equipo de profesionales que asesora al juez de familia.",
   "tecnica": "Grupo de profesionales de ciencias sociales que asesora a los jueces de familia con informes sobre aspectos psicosociales de las causas.",
   "modulos": [
-   24,
-   25
+   26,
+   27
   ]
  },
  {
@@ -478,8 +478,8 @@
   "simple": "Primera audiencia donde se ordena el juicio de familia.",
   "tecnica": "Audiencia del procedimiento ordinario de familia donde se intenta conciliación, se fijan los hechos a probar y se determina la prueba, y se cita al juicio.",
   "modulos": [
-   24,
-   27
+   26,
+   30
   ]
  },
  {
@@ -487,8 +487,8 @@
   "simple": "Audiencia donde se rinde la prueba y se discute el caso.",
   "tecnica": "Audiencia oral en que se rinde la prueba, se escuchan las alegaciones y se dicta sentencia, propia de los procedimientos orales como el de familia.",
   "modulos": [
-   24,
-   27
+   26,
+   30
   ]
  },
  {
@@ -496,9 +496,9 @@
   "simple": "Acuerdo entre las partes propuesto con ayuda del juez.",
   "tecnica": "Medio de resolver un conflicto en que el juez propone bases de arreglo y las partes llegan a un acuerdo que tiene valor de sentencia ejecutoriada.",
   "modulos": [
-   24,
-   27,
-   29
+   26,
+   30,
+   32
   ],
   "confundir": "En el caso de la mediación, el mediador no propone soluciones como lo puede hacer el juez."
  },
@@ -507,7 +507,7 @@
   "simple": "Persona que aún no es adulta.",
   "tecnica": "Persona menor de edad según la definición legal; la protección se determina según la etapa de desarrollo, y la capacidad penal y civil varía según la edad.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -515,7 +515,7 @@
   "simple": "Principio de que lo mejor para el niño debe guiar toda decisión.",
   "tecnica": "Principio que obliga a que toda decisión que afecte a un niño atienda a su bienestar integral y a la efectividad de sus derechos, considerando su opinión según su madurez.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -523,7 +523,7 @@
   "simple": "Derecho del niño a dar su opinión en lo que le afecta.",
   "tecnica": "Derecho del niño a expresar su opinión libremente y a que se la tome en cuenta en los asuntos que le conciernen, en procedimientos judiciales o administrativos.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -531,7 +531,7 @@
   "simple": "Red de instituciones que protegen los derechos de los niños.",
   "tecnica": "Conjunto de políticas, instituciones y normas destinadas a garantizar y proteger el ejercicio de los derechos de niños, niñas y adolescentes en Chile; su organización debe verificarse en la norma vigente.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -539,7 +539,7 @@
   "simple": "Decisión del juez para resguardar a un niño en riesgo.",
   "tecnica": "Medida judicial que dispone el tribunal de familia para cesar la vulneración de derechos de un niño, como inscripción en programas, orden de reparación o cuidado alternativo.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -547,7 +547,7 @@
   "simple": "Situación en que se daña o se pone en riesgo a un niño.",
   "tecnica": "Hecho u omisión que lesiona o amenaza los derechos de un niño, que habilita la intervención judicial o administrativa de protección.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -555,7 +555,7 @@
   "simple": "Que un niño viva en otro lugar cuando no puede estar con su familia.",
   "tecnica": "Medidas de acogida de niños separados de su familia, como cuidado en familia extensa, acogimiento en familia de acogida o en residencia, con carácter temporal y revisión judicial.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -563,7 +563,7 @@
   "simple": "Familia que cuida temporalmente a un niño ajeno.",
   "tecnica": "Familia que recibe en forma temporal a un niño separado de su familia de origen, bajo supervisión de una institución y control judicial.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -571,7 +571,7 @@
   "simple": "Que un niño pueda ser adoptado por ciertas razones legales.",
   "tecnica": "Declaración judicial de que un niño puede ser adoptado, que se dicta cuando se dan los requisitos legales, tras una evaluación de su situación familiar.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -579,7 +579,7 @@
   "simple": "Adopción en que los adoptantes viven en otro país.",
   "tecnica": "Adopción en que los adoptantes residen en el extranjero, sujeta a las reglas del tratado aplicable y a la intervención de autoridades centrales de los países involucrados.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -587,7 +587,7 @@
   "simple": "Tratado para devolver rápido a los niños llevados ilegalmente a otro país.",
   "tecnica": "Tratado internacional que establece un mecanismo de cooperación entre autoridades centrales para lograr la restitución inmediata de niños trasladados o retenidos ilícitamente.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -595,7 +595,7 @@
   "simple": "Menores de cierta edad no pueden ser penalmente responsables.",
   "tecnica": "Exención de responsabilidad penal para quienes no han alcanzado la edad mínima que fija la ley; en tales casos procede la protección y no el castigo.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -603,7 +603,7 @@
   "simple": "Orden del tribunal para proteger a quien denuncia violencia.",
   "tecnica": "Medida decretada por el tribunal para resguardar a la víctima de violencia intrafamiliar, como prohibición de acercarse, salida del hogar o suspensión de visitas.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -611,8 +611,8 @@
   "simple": "Proceso en que un tercero ayuda a la familia a llegar a acuerdos.",
   "tecnica": "Proceso voluntario en que un mediador imparcial ayuda a las partes en conflictos familiares a alcanzar acuerdos propios, sin imponer soluciones.",
   "modulos": [
-   25,
-   29
+   27,
+   32
   ]
  },
  {
@@ -620,7 +620,7 @@
   "simple": "Traspaso de los bienes de una persona cuando fallece.",
   "tecnica": "Modo de adquirir por el cual el patrimonio de una persona difunta, o una cuota de él, pasa a sus herederos y legatarios, conforme a la ley o al testamento.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -628,7 +628,7 @@
   "simple": "Persona fallecida cuyos bienes se heredan.",
   "tecnica": "Persona de cuya sucesión se trata, también llamada difunto o de cuius, cuyo patrimonio se transmite a sus sucesores.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -636,7 +636,7 @@
   "simple": "Persona que recibe todo o parte de los bienes de un fallecido.",
   "tecnica": "Sucesor a título universal que continúa la personalidad del causante, recibiendo la totalidad o una cuota de su patrimonio, incluidas deudas.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -644,7 +644,7 @@
   "simple": "Conjunto de bienes y deudas que deja una persona al morir.",
   "tecnica": "Conjunto de bienes, derechos y obligaciones transmisibles del causante, que pasa a sus herederos y que es objeto de aceptación, partición y posesión efectiva.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -652,7 +652,7 @@
   "simple": "Persona a quien se deja un bien determinado en el testamento.",
   "tecnica": "Sucesor a título singular que recibe una o más especies determinadas o una cantidad de bienes, y que no responde de las deudas hereditarias, salvo excepciones.",
   "modulos": [
-   26
+   28
   ],
   "confundir": "El heredero recibe una cuota del todo; el legatario recibe algo específico."
  },
@@ -661,7 +661,7 @@
   "simple": "Momento en que se abre el derecho a heredar.",
   "tecnica": "Momento de la muerte del causante, que marca el instante en que se abre la sucesión y se determina quiénes son los sucesores, normalmente en su último domicilio.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -669,7 +669,7 @@
   "simple": "Ofrecimiento legal de la herencia a quienes pueden recibirla.",
   "tecnica": "Actualidad del llamamiento que la ley hace a una persona para aceptar o repudiar la asignación, que ocurre normalmente al fallecimiento del causante.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -677,7 +677,7 @@
   "simple": "Persona llamada a recibir algo en una sucesión.",
   "tecnica": "Persona a quien se defiere una asignación por causa de muerte, sea heredero o legatario, por testamento o por ley.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -685,7 +685,7 @@
   "simple": "Impedimento para heredar a quien cometió faltas graves contra el difunto.",
   "tecnica": "Sanción que priva de la capacidad para suceder a quien ha incurrido en ciertas conductas graves contra el causante, que debe ser declarada judicialmente.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -693,7 +693,7 @@
   "simple": "Imposibilidad legal de heredar.",
   "tecnica": "Impedimento que afecta a quienes no pueden recibir una herencia, como las personas que no existen al tiempo de abrirse la sucesión, salvo excepciones legales.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -701,7 +701,7 @@
   "simple": "Testamento hecho con las formalidades que exige la ley.",
   "tecnica": "Testamento otorgado con las solemnidades legales, que puede ser abierto o cerrado, y que requiere la presencia de testigos y ministro de fe, según su forma.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -709,7 +709,7 @@
   "simple": "Testamento cuyo contenido conocen los testigos.",
   "tecnica": "Testamento solemne otorgado ante funcionario autorizado y testigos que toman conocimiento de su contenido, usualmente por escritura pública.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -717,7 +717,7 @@
   "simple": "Testamento escrito y sellado que no se lee al otorgarlo.",
   "tecnica": "Testamento solemne cuyo contenido no se revela a testigos ni al funcionario, y que se entrega en un sobre cerrado con las formalidades legales.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -725,7 +725,7 @@
   "simple": "Testamento con menos requisitos, para casos especiales.",
   "tecnica": "Testamento que la ley permite en circunstancias excepcionales, como el militar o el marítimo, con formalidades más simples.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -733,7 +733,7 @@
   "simple": "Persona que hace un testamento.",
   "tecnica": "Persona que dispone de sus bienes para después de su muerte mediante testamento.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -741,7 +741,7 @@
   "simple": "Formalidades que el testamento debe cumplir para ser válido.",
   "tecnica": "Requisitos de forma exigidos por la ley, como testigos, firma y presencia del funcionario, cuya omisión puede acarrear nulidad del testamento.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -749,7 +749,7 @@
   "simple": "Lo que el testamento deja a alguien.",
   "tecnica": "Asignación por causa de muerte que se hace por testamento, a título de herencia o legado.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -757,7 +757,7 @@
   "simple": "Herencia o legado sujeto a que ocurra un hecho futuro.",
   "tecnica": "Asignación sometida a una condición, es decir, a un hecho futuro e incierto que determina si se adquiere o se pierde el derecho.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -765,7 +765,7 @@
   "simple": "Herencia o legado que obliga a hacer algo con lo recibido.",
   "tecnica": "Asignación en que se impone al asignatario una carga o modo, es decir, la obligación de destinar lo recibido a un fin determinado.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -773,7 +773,7 @@
   "simple": "Herencia que se reparte por ley porque no hay testamento.",
   "tecnica": "Sucesión regulada por la ley cuando el causante no dispuso de sus bienes por testamento, o lo hizo sin efecto, siguiendo órdenes de sucesión.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -781,7 +781,7 @@
   "simple": "Orden de parientes llamados a heredar por ley.",
   "tecnica": "Orden de prelación en que la ley llama a los parientes y al cónyuge a suceder en la herencia intestada, de modo que unos excluyen a otros.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -789,7 +789,7 @@
   "simple": "Dos formas de calcular la parte reservada de la herencia.",
   "tecnica": "Distinción de la legítima según se calcule sin considerar o considerando la parte de mejoras, cuando ciertos herederos no concurren a la sucesión.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -797,7 +797,7 @@
   "simple": "Heredero que la ley protege con una parte reservada.",
   "tecnica": "Persona a quien la ley asigna una legítima, como hijos, ascendientes y cónyuge, en los términos que la ley establece.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -805,7 +805,7 @@
   "simple": "Porción de los bienes que el testador puede dejar a quien quiera.",
   "tecnica": "Parte de la herencia de la cual el testador puede disponer sin restricciones de legítimas ni mejoras, conforme a las reglas vigentes que deben consultarse.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -813,7 +813,7 @@
   "simple": "Privar de la herencia a un hijo por una causa legal.",
   "tecnica": "Disposición testamentaria que priva a un legitimario de su legítima por una causa grave que la ley establece, y que debe expresarse en el testamento.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -821,7 +821,7 @@
   "simple": "Demanda para corregir un testamento que perjudica la legítima.",
   "tecnica": "Acción que corresponde a los legitimarios para que se modifique el testamento que ha vulnerado sus derechos, respetando las asignaciones forzosas.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -829,7 +829,7 @@
   "simple": "Los hijos ocupan el lugar de su padre fallecido para heredar.",
   "tecnica": "Ficción legal por la cual una persona ocupa el lugar y grado de su padre o madre que no puede o no quiere suceder, para recibir lo que habría recibido.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -837,7 +837,7 @@
   "simple": "Parte del que no hereda se suma a los demás.",
   "tecnica": "Derecho por el cual la porción del asignatario que falta se agrega a los demás asignatarios, en los casos que la ley y el testamento determinan.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -845,7 +845,7 @@
   "simple": "Decisión de recibir la herencia.",
   "tecnica": "Acto por el cual el asignatario manifiesta su voluntad de recibir la herencia, de forma expresa o tácita, con efecto retroactivo al momento de la delación.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -853,7 +853,7 @@
   "simple": "Decisión de no recibir la herencia.",
   "tecnica": "Acto por el cual el asignatario rechaza la asignación, por lo cual se entiende que nunca fue heredero, y que debe hacerse en la forma que la ley establece.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -861,7 +861,7 @@
   "simple": "Demanda para que se reconozca a un heredero y se le entreguen los bienes.",
   "tecnica": "Acción que corresponde al heredero para que se le reconozca esa calidad y se le restituyan los bienes hereditarios en poder de otro que pretende ser heredero.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -869,7 +869,7 @@
   "simple": "Persona encargada de cumplir lo que dice el testamento.",
   "tecnica": "Persona designada por el testador o por el juez para ejecutar las disposiciones testamentarias, con facultades y deberes propios.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -877,7 +877,7 @@
   "simple": "Lista oficial de los bienes de la herencia.",
   "tecnica": "Lista de bienes del causante hecha con las formalidades que la ley exige, que se usa para el beneficio de inventario.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -885,7 +885,7 @@
   "simple": "Bienes de la herencia que pertenecen a todos los herederos mientras no se dividan.",
   "tecnica": "Comunidad que se forma entre los herederos sobre el patrimonio del causante desde la aceptación y hasta su partición, en proporción a sus cuotas.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -893,8 +893,8 @@
   "simple": "División de lo que pertenece a varios dueños.",
   "tecnica": "Conjunto de actos que ponen fin a la comunidad, asignando a cada comunero la parte que le corresponde, que puede hacerse de común acuerdo, por partidor o por justicia.",
   "modulos": [
-   26,
-   28
+   28,
+   31
   ]
  },
  {
@@ -902,9 +902,9 @@
   "simple": "Árbitro que divide los bienes de la herencia.",
   "tecnica": "Árbitro de derecho, designado de común acuerdo o por el juez, que lleva a cabo la partición de los bienes comunes.",
   "modulos": [
-   26,
    28,
-   29
+   31,
+   32
   ]
  },
  {
@@ -912,7 +912,7 @@
   "simple": "Quién y cómo se pagan las deudas del difunto.",
   "tecnica": "Regla que determina que las deudas del causante se dividen entre los herederos a prorrata de su cuota, con las excepciones que la ley establece.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -920,7 +920,7 @@
   "simple": "Conjunto de bienes del fallecido que se reparte.",
   "tecnica": "Conjunto del patrimonio del causante que da base a la sucesión y sobre el cual se calculan legítimas y asignaciones.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -928,7 +928,7 @@
   "simple": "Resolución que reconoce a los herederos como tales.",
   "tecnica": "Resolución judicial o administrativa que reconoce a quienes ostentan la calidad de herederos y les concede la posesión legal de la herencia, necesaria para inscribir bienes.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -936,7 +936,7 @@
   "simple": "Herencia que aún no ha sido aceptada.",
   "tecnica": "Herencia que no ha sido aceptada por ningún asignatario ni tiene albacea, y que se declara yacente por el juez, quien nombra un curador.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -944,7 +944,7 @@
   "simple": "Poder de los tribunales para resolver conflictos.",
   "tecnica": "Potestad pública que corresponde a los tribunales para conocer, resolver y hacer cumplir lo juzgado en los asuntos que la ley les atribuye.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -952,7 +952,7 @@
   "simple": "Facultad de un tribunal para conocer un asunto concreto.",
   "tecnica": "Medida o porción de la jurisdicción que corresponde a cada tribunal según materia, cuantía, territorio y fuero.",
   "modulos": [
-   27
+   30
   ],
   "confundir": "Todo juez tiene jurisdicción, pero solo es competente en ciertos asuntos."
  },
@@ -961,7 +961,7 @@
   "simple": "Que el tribunal sea apto por la naturaleza del asunto.",
   "tecnica": "Competencia determinada por la jerarquía, materia, cuantía y fuero del tribunal.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -969,7 +969,7 @@
   "simple": "Que el tribunal sea el correspondiente por el territorio.",
   "tecnica": "Competencia que se asigna dentro de tribunales del mismo tipo y jerarquía, según el territorio.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -977,7 +977,7 @@
   "simple": "Privilegio de ser juzgado por un tribunal especial por la calidad de la persona.",
   "tecnica": "Calidad de ciertas personas o cargos que determina el tribunal competente para conocer sus asuntos.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -985,7 +985,7 @@
   "simple": "Acuerdo de las partes para que un tribunal vea su caso.",
   "tecnica": "Acuerdo expreso o tácito por el cual las partes someten un asunto a un tribunal distinto del que correspondía por territorio.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -993,7 +993,7 @@
   "simple": "Falta de facultad del tribunal para conocer un asunto.",
   "tecnica": "Excepción o declaración que sostiene que el tribunal no tiene competencia para conocer de la causa.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1001,7 +1001,7 @@
   "simple": "Persona que participa en el juicio.",
   "tecnica": "Persona que sostiene una pretensión o resistencia en el proceso, como demandante o demandado.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1009,7 +1009,7 @@
   "simple": "Persona que presenta la demanda.",
   "tecnica": "Persona que ejerce la acción en juicio, solicitando la protección de un derecho.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1017,7 +1017,7 @@
   "simple": "Persona a quien se demanda.",
   "tecnica": "Persona contra la cual se dirige la demanda y a quien se notifica para que se defienda.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1025,7 +1025,7 @@
   "simple": "Representación de la parte por un abogado.",
   "tecnica": "Designación de un abogado habilitado para que asesore y defienda a una parte en el proceso.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1033,7 +1033,7 @@
   "simple": "Poder para que alguien represente a la parte en el juicio.",
   "tecnica": "Mandato en que una parte faculta a otra para actuar en juicio en su nombre.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1041,7 +1041,7 @@
   "simple": "Aptitud de una persona para actuar por sí misma en un juicio.",
   "tecnica": "Capacidad para comparecer en juicio por sí, que se tiene normalmente al ser plenamente capaz; en otros casos se actúa por representante.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1049,7 +1049,7 @@
   "simple": "Escrito con que se inicia un juicio.",
   "tecnica": "Escrito en que el demandante expone sus hechos, fundamentos de derecho y peticiones concretas, con que se inicia generalmente un juicio civil.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1057,7 +1057,7 @@
   "simple": "Llamado formal al demandado para que se defienda.",
   "tecnica": "Trámite por el cual se pone en conocimiento del demandado la demanda y se le otorga plazo para contestarla.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1065,7 +1065,7 @@
   "simple": "Comunicación oficial de una resolución.",
   "tecnica": "Acto por el cual se pone en conocimiento de las partes una resolución judicial, en la forma que establece la ley.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1073,7 +1073,7 @@
   "simple": "Respuesta del demandado a la demanda.",
   "tecnica": "Escrito en que el demandado responde a la demanda, aceptándola, negándola o interponiendo excepciones.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1081,7 +1081,7 @@
   "simple": "Defensa que corrige o retrasa el juicio sin discutir el fondo.",
   "tecnica": "Defensa del demandado que se refiere a la forma del juicio, como incompetencia o ineptitud del libelo, y no extingue el derecho.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1089,7 +1089,7 @@
   "simple": "Defensa que busca terminar el derecho reclamado.",
   "tecnica": "Defensa de fondo del demandado que ataca la existencia o exigibilidad del derecho, como pago o prescripción.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1097,7 +1097,7 @@
   "simple": "Demanda del demandado contra el demandante en el mismo juicio.",
   "tecnica": "Demanda que el demandado interpone contra el demandante dentro del mismo proceso, junto con la contestación.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1105,7 +1105,7 @@
   "simple": "Respuesta del demandante a la contestación.",
   "tecnica": "Escrito del demandante que responde a la contestación del demandado.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1113,7 +1113,7 @@
   "simple": "Respuesta del demandado a la réplica.",
   "tecnica": "Escrito del demandado que responde a la réplica del demandante.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1121,7 +1121,7 @@
   "simple": "No comparecer a una parte que fue notificada.",
   "tecnica": "Situación de quien, debidamente notificado, no realiza el acto procesal que le corresponde dentro de plazo.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1129,7 +1129,7 @@
   "simple": "Cuestión secundaria que surge dentro del juicio.",
   "tecnica": "Cuestión accesoria al asunto principal que requiere pronunciamiento especial del tribunal.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1137,7 +1137,7 @@
   "simple": "Declaración de que un acto del juicio es inválido por vicios de forma.",
   "tecnica": "Sanción que deja sin efecto un acto procesal que infringe la ley y ha causado perjuicio reparable solo con la invalidación.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1145,7 +1145,7 @@
   "simple": "Fin del juicio por falta de actividad de las partes.",
   "tecnica": "Sanción procesal que se declara cuando las partes dejan de gestionar durante el tiempo legal, dejando sin efecto el procedimiento.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1153,7 +1153,7 @@
   "simple": "Formas permitidas de probar un hecho.",
   "tecnica": "Instrumentos que la ley reconoce para acreditar hechos en juicio, como documentos, testigos, confesión, inspección, peritos y presunciones.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1161,7 +1161,7 @@
   "simple": "Prueba por medio de documentos.",
   "tecnica": "Prueba constituida por instrumentos públicos o privados, escritos o digitales, que acreditan hechos o actos.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1169,7 +1169,7 @@
   "simple": "Prueba por declaración de testigos.",
   "tecnica": "Prueba que consiste en la declaración de personas que han presenciado hechos y que deben ser examinadas y tachadas conforme a la ley.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1177,7 +1177,7 @@
   "simple": "Persona que declara sobre lo que conoce de un hecho.",
   "tecnica": "Persona ajena a las partes que declara en juicio sobre los hechos que ha percibido, bajo juramento.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1185,7 +1185,7 @@
   "simple": "Cuestionamiento de la credibilidad de un testigo.",
   "tecnica": "Alegación de una causal legal de inhabilidad contra un testigo por existir circunstancias que afectan su imparcialidad o idoneidad.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1193,7 +1193,7 @@
   "simple": "Reconocimiento de un hecho por la propia parte.",
   "tecnica": "Reconocimiento que hace una parte de un hecho que le es perjudicial, prestada bajo juramento y con las formalidades legales.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1201,7 +1201,7 @@
   "simple": "Interrogatorio que una parte hace a otra.",
   "tecnica": "Medio por el cual una parte debe contestar preguntas formuladas por su contraria para que confiese hechos del juicio.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1209,7 +1209,7 @@
   "simple": "Visita del juez para ver directamente el asunto.",
   "tecnica": "Medio de prueba en que el juez examina por sí mismo el lugar o cosa objeto del litigio y deja constancia.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1217,7 +1217,7 @@
   "simple": "Opinión técnica de un especialista.",
   "tecnica": "Prueba pericial en que un especialista en una ciencia o técnica emite un informe fundado sobre materias que requieren conocimientos especiales.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1225,7 +1225,7 @@
   "simple": "Cómo el juez valora las pruebas.",
   "tecnica": "Operación mediante la cual el tribunal valora la fuerza de los medios de prueba, según un sistema legal, de libre valoración o de sana crítica.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1233,7 +1233,7 @@
   "simple": "Medida que se pide antes de demandar.",
   "tecnica": "Gestión que se solicita antes de la demanda para preparar el juicio, asegurar pruebas o resguardar derechos.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1241,8 +1241,8 @@
   "simple": "Fallo que pone fin a la cuestión principal del juicio.",
   "tecnica": "Resolución que pone fin a la instancia y resuelve el asunto controvertido en su fondo.",
   "modulos": [
-   27,
-   28
+   30,
+   31
   ]
  },
  {
@@ -1250,7 +1250,7 @@
   "simple": "Fallo que resuelve un incidente que afecta derechos procesales.",
   "tecnica": "Resolución que falla un incidente estableciendo derechos permanentes a favor de las partes o resolviendo un trámite del que depende la prosecución.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1258,8 +1258,8 @@
   "simple": "Fallo que ya no puede ser impugnado.",
   "tecnica": "Sentencia respecto de la cual no procede ningún recurso o cuyos plazos de impugnación ya vencieron.",
   "modulos": [
-   27,
-   28
+   30,
+   31
   ]
  },
  {
@@ -1267,7 +1267,7 @@
   "simple": "Efecto de una sentencia firme que impide volver a discutir lo resuelto.",
   "tecnica": "Efecto de las sentencias firmes que impide un nuevo juicio entre las mismas partes, sobre la misma cosa y causa.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1275,7 +1275,7 @@
   "simple": "Gastos del juicio que paga quien pierde.",
   "tecnica": "Gastos del juicio, que incluyen costas procesales y personales, que normalmente debe pagar la parte vencida, salvo excepciones.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1283,7 +1283,7 @@
   "simple": "Causa que impide a un juez conocer un asunto.",
   "tecnica": "Causal legal que inhabilita a un juez para conocer de un asunto por ciertos vínculos o intereses.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1291,7 +1291,7 @@
   "simple": "Petición para apartar a un juez por falta de imparcialidad.",
   "tecnica": "Solicitud de una parte para que un juez se aparte del conocimiento de una causa por causal legal.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1299,7 +1299,7 @@
   "simple": "Reunir varios juicios en uno solo.",
   "tecnica": "Incidente por el que se reúnen en un solo tribunal procesos separados que tienen relación entre sí, para ser fallados conjuntamente.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1307,7 +1307,7 @@
   "simple": "Varias personas como demandantes o demandados en un mismo juicio.",
   "tecnica": "Situación en que existen varias personas en la posición de demandante o demandado en un proceso.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1315,8 +1315,8 @@
   "simple": "Audiencia donde el juez propone un acuerdo.",
   "tecnica": "Audiencia obligatoria en muchos procedimientos civiles en que el juez llama a las partes a conciliar.",
   "modulos": [
-   27,
-   29
+   30,
+   32
   ]
  },
  {
@@ -1324,8 +1324,8 @@
   "simple": "Distintos encuentros orales ante el juez.",
   "tecnica": "Clasificación de las audiencias judiciales según su función, como preparatoria, de conciliación, de juicio, de prueba o de lectura de sentencia.",
   "modulos": [
-   27,
-   28
+   30,
+   31
   ]
  },
  {
@@ -1333,8 +1333,8 @@
   "simple": "Tramitación general de los juicios civiles.",
   "tecnica": "Procedimiento común y general de lato conocimiento que se aplica a falta de uno especial.",
   "modulos": [
-   27,
-   28
+   30,
+   31
   ]
  },
  {
@@ -1342,7 +1342,7 @@
   "simple": "Tramitación más rápida de ciertos juicios civiles.",
   "tecnica": "Procedimiento breve y concentrado para asuntos que la ley indica o cuando la acción requiere pronta resolución.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -1350,7 +1350,7 @@
   "simple": "Gestiones ante el juez en que no hay conflicto.",
   "tecnica": "Asuntos que requieren intervención judicial pero no hay controversia entre partes, como la posesión efectiva o el nombramiento de guardador.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -1358,7 +1358,7 @@
   "simple": "Acción rápida para proteger la posesión de un inmueble.",
   "tecnica": "Juicio sumario destinado a conservar o recuperar la posesión de bienes raíces o a evitar perjuicios.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -1366,7 +1366,7 @@
   "simple": "Juicio en que el Fisco es parte.",
   "tecnica": "Procedimiento especial en que el Fisco es demandado o demandante, sujeto a reglas particulares.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -1374,7 +1374,7 @@
   "simple": "Juicio por problemas de un contrato de arriendo.",
   "tecnica": "Procedimiento destinado a resolver conflictos de arrendamiento, como el término del contrato, el pago de rentas o la restitución.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -1382,7 +1382,7 @@
   "simple": "Medio para pedir que se revise una resolución.",
   "tecnica": "Medio de impugnación que la ley otorga a las partes para obtener la modificación, anulación o enmienda de una resolución judicial.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -1390,7 +1390,7 @@
   "simple": "Pedir a un tribunal superior que revise un fallo.",
   "tecnica": "Recurso ordinario que permite que el tribunal superior revise una resolución del tribunal inferior y la enmiende o revoque, en los casos que la ley lo permite.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -1398,7 +1398,7 @@
   "simple": "Tribunal superior que conoce una apelación.",
   "tecnica": "Tribunal superior que revisa lo resuelto por uno inferior mediante apelación u otro recurso.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -1406,7 +1406,7 @@
   "simple": "Reclamo cuando el tribunal rechaza una apelación indebidamente.",
   "tecnica": "Recurso para que el tribunal superior ordene conceder o tramitar un recurso mal denegado por el inferior.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -1414,7 +1414,7 @@
   "simple": "Reclamo por faltas graves de un juez al dictar una resolución.",
   "tecnica": "Recurso de carácter disciplinario para corregir faltas o abusos graves en la dictación de resoluciones.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -1422,7 +1422,7 @@
   "simple": "Recurso para anular una sentencia firme por causas excepcionales.",
   "tecnica": "Recurso extraordinario que permite dejar sin efecto una sentencia firme por causales muy estrictas.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -1430,7 +1430,7 @@
   "simple": "Recurso que anula una sentencia por vicios del procedimiento.",
   "tecnica": "Recurso extraordinario que busca anular una sentencia por vicios de forma graves enumerados por la ley.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -1438,7 +1438,7 @@
   "simple": "Recurso contra una sentencia que aplicó mal la ley.",
   "tecnica": "Recurso extraordinario que busca anular una sentencia dictada con infracción de ley que influyó sustancialmente en lo resuelto.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -1446,7 +1446,7 @@
   "simple": "Documento que permite cobrar judicialmente de forma directa.",
   "tecnica": "Documento al que la ley atribuye mérito para exigir el cumplimiento de una obligación, como sentencia firme, escritura pública o pagaré.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -1454,7 +1454,7 @@
   "simple": "Orden del tribunal de requerir de pago y embargar.",
   "tecnica": "Resolución que ordena requerir de pago al deudor y, de no hacerlo, trabar embargo sobre sus bienes.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -1462,7 +1462,7 @@
   "simple": "Orden formal al deudor para que pague.",
   "tecnica": "Diligencia en que se ordena personalmente al deudor pagar la obligación demandada.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -1470,7 +1470,7 @@
   "simple": "Retención de bienes del deudor para pagar la deuda.",
   "tecnica": "Acto procesal por el cual se afectan bienes del deudor para que con su venta se pague al acreedor.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -1478,7 +1478,7 @@
   "simple": "Bienes que la ley no permite retener por deudas.",
   "tecnica": "Bienes que la ley declara no susceptibles de embargo, para resguardar necesidades mínimas del deudor.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -1486,7 +1486,7 @@
   "simple": "Venta pública de bienes embargados.",
   "tecnica": "Venta judicial al mejor postor de bienes embargados para pagar al acreedor.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -1494,7 +1494,7 @@
   "simple": "Persona que guarda los bienes embargados.",
   "tecnica": "Persona que queda a cargo de conservar los bienes embargados bajo responsabilidad.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -1502,7 +1502,7 @@
   "simple": "Defensas posibles para el deudor en el juicio ejecutivo.",
   "tecnica": "Defensas taxativas que el ejecutado puede oponer contra la ejecución, como pago, prescripción o falta de requisitos del título.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -1510,7 +1510,7 @@
   "simple": "Hacer cumplir la sentencia dentro del mismo juicio.",
   "tecnica": "Procedimiento para solicitar, ante el mismo tribunal, el cumplimiento de una sentencia dentro de un plazo desde que quedó firme.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -1518,7 +1518,7 @@
   "simple": "Solución del conflicto por las propias partes.",
   "tecnica": "Forma de solucionar el conflicto por acuerdo de las partes, como la negociación, la transacción o la conciliación.",
   "modulos": [
-   29
+   32
   ]
  },
  {
@@ -1526,7 +1526,7 @@
   "simple": "Solución del conflicto por un tercero que decide.",
   "tecnica": "Forma de solucionar un conflicto por decisión de un tercero a quien las partes se someten, como el juez o el árbitro.",
   "modulos": [
-   29
+   32
   ]
  },
  {
@@ -1534,7 +1534,7 @@
   "simple": "Conversación directa entre las partes para llegar a un acuerdo.",
   "tecnica": "Proceso en que las partes buscan por sí mismas un acuerdo sin intervención de un tercero que decida.",
   "modulos": [
-   29
+   32
   ]
  },
  {
@@ -1542,7 +1542,7 @@
   "simple": "Tercero imparcial que ayuda a las partes a conversar.",
   "tecnica": "Tercero neutral que facilita la comunicación entre las partes para que alcancen su propio acuerdo, sin decidir el conflicto.",
   "modulos": [
-   29
+   32
   ]
  },
  {
@@ -1550,7 +1550,7 @@
   "simple": "Documento que deja constancia del resultado de la mediación.",
   "tecnica": "Documento que registra el acuerdo total o parcial o la falta de acuerdo de una mediación, con efectos legales según su naturaleza.",
   "modulos": [
-   29
+   32
   ]
  },
  {
@@ -1558,7 +1558,7 @@
   "simple": "Juicio resuelto por un árbitro y no por un juez.",
   "tecnica": "Mecanismo de solución de conflictos en que las partes someten su controversia a uno o más árbitros que dictan laudo obligatorio.",
   "modulos": [
-   29
+   32
   ]
  },
  {
@@ -1566,7 +1566,7 @@
   "simple": "Persona elegida para resolver un conflicto.",
   "tecnica": "Juez privado que las partes designan o la ley autoriza para resolver un asunto determinado.",
   "modulos": [
-   29
+   32
   ]
  },
  {
@@ -1574,7 +1574,7 @@
   "simple": "Árbitro que falla aplicando la ley.",
   "tecnica": "Árbitro que debe seguir las reglas procesales y el derecho sustantivo.",
   "modulos": [
-   29
+   32
   ]
  },
  {
@@ -1582,7 +1582,7 @@
   "simple": "Árbitro que falla según su prudencia y equidad.",
   "tecnica": "Árbitro que decide conforme a lo que su prudencia y equidad le dicten, sin sujeción estricta a la ley.",
   "modulos": [
-   29
+   32
   ]
  },
  {
@@ -1590,7 +1590,7 @@
   "simple": "Árbitro que sigue la ley en el procedimiento y la equidad en el fondo.",
   "tecnica": "Árbitro que aplica reglas de procedimiento de derecho, pero decide con equidad, como lo permite la ley.",
   "modulos": [
-   29
+   32
   ]
  },
  {
@@ -1598,7 +1598,7 @@
   "simple": "Cláusula del contrato que somete futuros conflictos a arbitraje.",
   "tecnica": "Cláusula por la cual las partes acuerdan someter a arbitraje las controversias que surjan de un contrato.",
   "modulos": [
-   29
+   32
   ]
  },
  {
@@ -1606,7 +1606,7 @@
   "simple": "Acuerdo para someter un conflicto concreto a arbitraje.",
   "tecnica": "Acuerdo en que las partes someten un conflicto ya existente al conocimiento de un árbitro.",
   "modulos": [
-   29
+   32
   ]
  },
  {
@@ -1614,7 +1614,7 @@
   "simple": "Sentencia que dicta el árbitro.",
   "tecnica": "Resolución que pone fin al conflicto dictada por árbitro, con fuerza obligatoria.",
   "modulos": [
-   29
+   32
   ],
   "confundir": "Corresponde al laudo arbitral definido en otros módulos."
  },
@@ -1623,7 +1623,7 @@
   "simple": "Solución de conflictos de la comunidad por medios cercanos.",
   "tecnica": "Mecanismos locales e informales para resolver conflictos vecinales o comunitarios.",
   "modulos": [
-   29
+   32
   ]
  },
  {
@@ -1631,7 +1631,7 @@
   "simple": "Garantía de que un documento o acto es verdadero.",
   "tecnica": "Atributo que la ley confiere a ciertos funcionarios y documentos, cuyas declaraciones se tienen por ciertas mientras no se pruebe lo contrario.",
   "modulos": [
-   30
+   33
   ]
  },
  {
@@ -1639,7 +1639,7 @@
   "simple": "Funcionario que certifica la verdad de un acto.",
   "tecnica": "Funcionario que por ley está facultado para dar fe de actos y documentos, como notarios, conservadores y receptores.",
   "modulos": [
-   30
+   33
   ]
  },
  {
@@ -1647,7 +1647,7 @@
   "simple": "Funcionario que da fe de actos y contratos.",
   "tecnica": "Ministro de fe pública que autoriza escrituras, protocoliza documentos y legaliza firmas, entre otras funciones.",
   "modulos": [
-   30
+   33
   ]
  },
  {
@@ -1655,7 +1655,7 @@
   "simple": "Documento hecho ante notario con formalidades legales.",
   "tecnica": "Instrumento público otorgado ante notario, que se incorpora al protocolo y hace fe de los hechos que da cuenta.",
   "modulos": [
-   30
+   33
   ]
  },
  {
@@ -1663,7 +1663,7 @@
   "simple": "Documento autorizado por funcionario competente.",
   "tecnica": "Documento autorizado con las solemnidades legales por funcionario competente, con valor probatorio especial.",
   "modulos": [
-   30
+   33
   ]
  },
  {
@@ -1671,7 +1671,7 @@
   "simple": "Documento hecho por particulares sin intervención de funcionario.",
   "tecnica": "Documento otorgado por particulares sin autorización de funcionario público, cuyo valor depende de su reconocimiento.",
   "modulos": [
-   30
+   33
   ]
  },
  {
@@ -1679,7 +1679,7 @@
   "simple": "Registro de escrituras y documentos del notario.",
   "tecnica": "Conjunto de escrituras y documentos que el notario archiva con sus formalidades.",
   "modulos": [
-   30
+   33
   ]
  },
  {
@@ -1687,7 +1687,7 @@
   "simple": "Archivar un documento en el protocolo del notario.",
   "tecnica": "Incorporación de un documento al protocolo notarial, que le da fecha cierta pero no lo convierte en escritura pública.",
   "modulos": [
-   30
+   33
   ]
  },
  {
@@ -1695,7 +1695,7 @@
   "simple": "Certificación de que una firma es auténtica.",
   "tecnica": "Certificación notarial de que una firma ha sido puesta por la persona indicada.",
   "modulos": [
-   30
+   33
   ]
  },
  {
@@ -1703,7 +1703,7 @@
   "simple": "Verificación notarial de la firma de un documento.",
   "tecnica": "Acto por el cual el notario certifica que una firma fue puesta en su presencia o es reconocida.",
   "modulos": [
-   30
+   33
   ]
  },
  {
@@ -1711,7 +1711,7 @@
   "simple": "Documento que muestra quién es el dueño de un inmueble.",
   "tecnica": "Certificado emitido por el conservador que acredita la inscripción vigente del dominio de un inmueble.",
   "modulos": [
-   30
+   33
   ]
  },
  {
@@ -1719,7 +1719,7 @@
   "simple": "Documento que muestra si un inmueble tiene deudas o limitaciones.",
   "tecnica": "Certificado del conservador que informa sobre hipotecas, prohibiciones y otros gravámenes que afectan al inmueble.",
   "modulos": [
-   30
+   33
   ]
  },
  {
@@ -1727,7 +1727,7 @@
   "simple": "Documento que prueba la fecha y datos del nacimiento.",
   "tecnica": "Certificado extendido por el Registro Civil que da cuenta de la inscripción de nacimiento de una persona.",
   "modulos": [
-   30
+   33
   ]
  },
  {
@@ -1735,7 +1735,7 @@
   "simple": "Funcionario que guarda los expedientes y documentos judiciales.",
   "tecnica": "Auxiliar de la administración de justicia que custodia documentos y expedientes terminados.",
   "modulos": [
-   30
+   33
   ]
  },
  {
@@ -1743,8 +1743,8 @@
   "simple": "Funcionario que realiza notificaciones y diligencias.",
   "tecnica": "Ministro de fe que notifica resoluciones y practica diligencias ordenadas por el tribunal.",
   "modulos": [
-   30,
-   27
+   33,
+   30
   ]
  },
  {
@@ -1752,7 +1752,7 @@
   "simple": "Funcionario que expone las causas ante tribunales superiores.",
   "tecnica": "Auxiliar de la administración de justicia que da cuenta de los asuntos que se verán en los tribunales colegiados.",
   "modulos": [
-   30
+   33
   ]
  },
  {
@@ -1760,7 +1760,7 @@
   "simple": "Funcionario que da fe de actos del tribunal.",
   "tecnica": "Ministro de fe del tribunal que autoriza resoluciones y custodia expedientes.",
   "modulos": [
-   30
+   33
   ]
  },
  {
@@ -1768,7 +1768,7 @@
   "simple": "Firma digital sin mayores garantías.",
   "tecnica": "Cualquier sonido, símbolo o proceso electrónico que permite identificar al firmante, sin certificación especial.",
   "modulos": [
-   30
+   33
   ],
   "confundir": "No tiene el mismo valor que la firma electrónica avanzada."
  },
@@ -1777,7 +1777,7 @@
   "simple": "Documento almacenado en formato digital.",
   "tecnica": "Representación de hechos o actos en formato electrónico que puede tener el mismo valor que uno en papel si cumple los requisitos.",
   "modulos": [
-   30
+   33
   ]
  },
  {
@@ -1785,7 +1785,7 @@
   "simple": "Organización formal que no reparte ganancias entre sus miembros.",
   "tecnica": "Persona jurídica de derecho privado constituida para un fin distinto de la obtención de utilidades repartibles entre sus miembros.",
   "modulos": [
-   89
+   93
   ]
  },
  {
@@ -1793,7 +1793,7 @@
   "simple": "Grupo de personas que se une para un fin común.",
   "tecnica": "Persona jurídica sin fines de lucro formada por un conjunto de personas para un fin común.",
   "modulos": [
-   89
+   93
   ]
  },
  {
@@ -1801,7 +1801,7 @@
   "simple": "Integrante de una asociación.",
   "tecnica": "Miembro de una asociación o corporación con derechos y deberes según los estatutos.",
   "modulos": [
-   89
+   93
   ]
  },
  {
@@ -1809,7 +1809,7 @@
   "simple": "Persona que crea una fundación.",
   "tecnica": "Persona que destina bienes a un fin y da origen a una fundación.",
   "modulos": [
-   89
+   93
   ]
  },
  {
@@ -1817,7 +1817,7 @@
   "simple": "Conjunto de bienes dedicado a un objetivo.",
   "tecnica": "Conjunto de bienes destinado de manera permanente a un fin específico, base de la fundación.",
   "modulos": [
-   89
+   93
   ]
  },
  {
@@ -1825,7 +1825,7 @@
   "simple": "Reunión de todos los socios.",
   "tecnica": "Órgano máximo de una corporación o asociación, que reúne a todos los socios y decide asuntos fundamentales.",
   "modulos": [
-   89
+   93
   ]
  },
  {
@@ -1833,7 +1833,7 @@
   "simple": "Reuniones periódicas y reuniones especiales de los socios.",
   "tecnica": "Tipos de asamblea según la periodicidad y los asuntos que trata.",
   "modulos": [
-   89
+   93
   ]
  },
  {
@@ -1841,7 +1841,7 @@
   "simple": "Número mínimo de asistentes para decidir.",
   "tecnica": "Número mínimo de miembros presentes o votos requeridos para que una reunión o acuerdo sea válido.",
   "modulos": [
-   89
+   93
   ]
  },
  {
@@ -1849,7 +1849,7 @@
   "simple": "Documento que deja constancia de lo ocurrido en una reunión.",
   "tecnica": "Documento en que se registran asistentes, acuerdos y votos de una asamblea.",
   "modulos": [
-   89
+   93
   ]
  },
  {
@@ -1857,7 +1857,7 @@
   "simple": "Organización de los vecinos de una comunidad.",
   "tecnica": "Organización comunitaria territorial que representa a los vecinos de una unidad vecinal.",
   "modulos": [
-   89
+   93
   ]
  },
  {
@@ -1865,7 +1865,7 @@
   "simple": "Organización comunitaria por un fin específico.",
   "tecnica": "Organización comunitaria de carácter funcional que persigue fines específicos distintos de los territoriales, como clubes o centros.",
   "modulos": [
-   89
+   93
   ]
  },
  {
@@ -1873,7 +1873,7 @@
   "simple": "Aporte a una causa de beneficio social.",
   "tecnica": "Aporte a una entidad que persigue fines de interés público, que puede tener beneficios tributarios según la norma vigente.",
   "modulos": [
-   89
+   93
   ]
  },
  {
@@ -1881,7 +1881,7 @@
   "simple": "Ventaja en impuestos por una actividad.",
   "tecnica": "Régimen de exención o rebaja de impuestos asociado a determinadas conductas; su alcance debe verificarse en la norma vigente.",
   "modulos": [
-   89
+   93
   ]
  },
  {
@@ -1889,7 +1889,7 @@
   "simple": "Término legal de la existencia de una organización.",
   "tecnica": "Término de la personalidad jurídica por causas legales o estatutarias, que da lugar a la liquidación y destino de los bienes.",
   "modulos": [
-   89
+   93
   ]
  },
  {
@@ -1897,7 +1897,7 @@
   "simple": "Qué ocurre con los bienes al disolverse la organización.",
   "tecnica": "Regla que determina a quién pasan los bienes al disolverse la entidad, normalmente a entidades sin fines de lucro, conforme a estatutos y ley.",
   "modulos": [
-   89
+   93
   ]
  },
  {
@@ -1905,7 +1905,7 @@
   "simple": "Persona que colabora sin recibir remuneración.",
   "tecnica": "Persona que presta servicios para una organización de manera libre, gratuita y no remunerada, con ciertas reglas legales.",
   "modulos": [
-   89
+   93
   ]
  },
  {
@@ -1913,7 +1913,7 @@
   "simple": "Deber de informar sobre cómo se usan los recursos.",
   "tecnica": "Obligación de entregar información pública sobre estructura, finanzas y actividades de las organizaciones.",
   "modulos": [
-   89
+   93
   ]
  },
  {
@@ -1921,7 +1921,7 @@
   "simple": "Evitar que las organizaciones se usen para encubrir dinero ilícito.",
   "tecnica": "Conjunto de medidas de control y diligencia para evitar el uso de organizaciones sin fines de lucro con fines de lavado de activos.",
   "modulos": [
-   89
+   93
   ]
  },
  {
@@ -1929,7 +1929,7 @@
   "simple": "Registro público de estas organizaciones.",
   "tecnica": "Registro público que reúne información de las personas jurídicas sin fines de lucro, a cargo del Servicio de Registro Civil.",
   "modulos": [
-   89
+   93
   ]
  }
 ]

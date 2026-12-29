@@ -536,7 +536,7 @@
   "tecnica": "Disciplina que analiza el Derecho como fenómeno social, su origen, funciones, efectos y relación con la conducta de las personas, con métodos empíricos.",
   "modulos": [
    4,
-   93
+   97
   ]
  },
  {
@@ -561,7 +561,7 @@
   "tecnica": "Inferencia que generaliza a partir de observaciones y concluye con probabilidad y no con necesidad. Es relevante en la estadística, la prueba indiciaria y el análisis de jurisprudencia.",
   "modulos": [
    5,
-   94
+   98
   ]
  },
  {
@@ -651,7 +651,7 @@
   "tecnica": "Falacia que consiste en distorsionar o exagerar la tesis del adversario para refutar una versión más débil que la realmente sostenida.",
   "modulos": [
    5,
-   96
+   100
   ]
  },
  {
@@ -676,7 +676,7 @@
   "tecnica": "Operación argumentativa que cuestiona las premisas, la inferencia o la conclusión de la tesis contraria, aportando razones o pruebas en contrario.",
   "modulos": [
    5,
-   96
+   100
   ]
  },
  {
@@ -685,7 +685,7 @@
   "tecnica": "Razón que se presenta contra una tesis o contra el argumento de otro. En la práctica forense incluye la anticipación de objeciones.",
   "modulos": [
    5,
-   96
+   100
   ]
  },
  {
@@ -856,7 +856,7 @@
   "tecnica": "Investigación que recoge y analiza datos sobre la aplicación del Derecho, por ejemplo mediante encuestas, entrevistas o estadísticas.",
   "modulos": [
    8,
-   93
+   97
   ]
  },
  {
@@ -954,7 +954,7 @@
   "tecnica": "Procedimiento de selección de una parte de la población para investigar, cuya calidad determina la validez de las conclusiones.",
   "modulos": [
    8,
-   94
+   98
   ]
  },
  {
@@ -1100,7 +1100,7 @@
   "simple": "Situación en que las normas pierden fuerza o no se cumplen en la sociedad.",
   "tecnica": "Concepto sociológico asociado a Durkheim que designa la debilitación de las normas sociales y la pérdida de su capacidad de orientar la conducta.",
   "modulos": [
-   93
+   97
   ]
  },
  {
@@ -1108,7 +1108,7 @@
   "simple": "Sociólogo clásico que estudió cómo las normas y el derecho cohesionan a la sociedad.",
   "tecnica": "Autor clásico de la sociología que vinculó el tipo de derecho con la forma de solidaridad social y estudió la anomia.",
   "modulos": [
-   93
+   97
   ]
  },
  {
@@ -1116,7 +1116,7 @@
   "simple": "Sociólogo clásico que estudió la autoridad y el tipo de racionalidad del Derecho.",
   "tecnica": "Autor clásico que analizó el Derecho moderno como racional y formal y tipificó formas de dominación legítima.",
   "modulos": [
-   93
+   97
   ]
  },
  {
@@ -1124,7 +1124,7 @@
   "simple": "Mecanismos con que la sociedad hace que las personas cumplan las normas.",
   "tecnica": "Conjunto de medios formales e informales para orientar la conducta y sancionar desviaciones, entre ellos el Derecho.",
   "modulos": [
-   93
+   97
   ]
  },
  {
@@ -1132,7 +1132,7 @@
   "simple": "Diferencia entre lo que dice la norma y lo que realmente ocurre.",
   "tecnica": "Distancia observable entre la norma formal y su aplicación efectiva, objeto de estudio de la sociología jurídica.",
   "modulos": [
-   93
+   97
   ]
  },
  {
@@ -1140,7 +1140,7 @@
   "simple": "Posibilidad real de las personas de reclamar sus derechos ante los tribunales.",
   "tecnica": "Posibilidad efectiva de acudir a instituciones de justicia y obtener una solución justa, afectada por barreras económicas, geográficas, culturales y de información.",
   "modulos": [
-   93
+   97
   ]
  },
  {
@@ -1148,7 +1148,7 @@
   "simple": "Obstáculos que impiden que alguien reclame sus derechos, como costos o distancia.",
   "tecnica": "Factores económicos, geográficos, culturales, lingüísticos o institucionales que limitan el acceso real a los tribunales.",
   "modulos": [
-   93
+   97
   ]
  },
  {
@@ -1156,7 +1156,7 @@
   "simple": "Ideas y actitudes de la gente y de los juristas sobre el Derecho.",
   "tecnica": "Conjunto de valores, creencias y prácticas sobre el Derecho en una sociedad, interna cuando es de operadores y externa cuando es de la población.",
   "modulos": [
-   93
+   97
   ]
  },
  {
@@ -1164,7 +1164,7 @@
   "simple": "Grupo organizado que busca cambios sociales, a veces usando el Derecho.",
   "tecnica": "Acción colectiva organizada que busca cambios en la sociedad y que puede utilizar litigio, lobby o reformas normativas.",
   "modulos": [
-   93
+   97
   ]
  },
  {
@@ -1172,7 +1172,7 @@
   "simple": "Estudio basado en entrevistas y observación, no en números.",
   "tecnica": "Enfoque que busca comprender significados y prácticas mediante entrevistas, observación y análisis de textos.",
   "modulos": [
-   93
+   97
   ]
  },
  {
@@ -1180,8 +1180,8 @@
   "simple": "Estudio basado en datos numéricos y estadísticas.",
   "tecnica": "Enfoque que mide fenómenos mediante datos numéricos y análisis estadístico.",
   "modulos": [
-   93,
-   94
+   97,
+   98
   ]
  },
  {
@@ -1189,7 +1189,7 @@
   "simple": "Observar y recoger datos en el lugar donde ocurre el fenómeno, como un tribunal.",
   "tecnica": "Recolección directa de datos en el entorno, mediante observación, entrevistas o encuestas, en el estudio empírico del Derecho.",
   "modulos": [
-   93
+   97
   ]
  },
  {
@@ -1197,8 +1197,8 @@
   "simple": "Cuestionario aplicado a una muestra de personas para medir opiniones o hechos.",
   "tecnica": "Técnica de recolección de datos mediante preguntas estandarizadas a una muestra. Su validez depende del diseño y del muestreo.",
   "modulos": [
-   93,
-   94
+   97,
+   98
   ]
  },
  {
@@ -1206,7 +1206,7 @@
   "simple": "Oficios del Derecho como la abogacía, la judicatura y el notariado.",
   "tecnica": "Ocupaciones especializadas en el ejercicio del Derecho, objeto de estudio de la sociología de las profesiones.",
   "modulos": [
-   93
+   97
   ]
  },
  {
@@ -1214,7 +1214,7 @@
   "simple": "Medida de qué tan posible es que algo ocurra.",
   "tecnica": "Medida numérica de la posibilidad de un evento, entre cero y uno. Es base del razonamiento sobre la prueba incierta.",
   "modulos": [
-   94
+   98
   ]
  },
  {
@@ -1222,7 +1222,7 @@
   "simple": "Todos los resultados posibles de una situación incierta.",
   "tecnica": "Conjunto de todos los resultados posibles de un experimento aleatorio, sobre el que se definen eventos y probabilidades.",
   "modulos": [
-   94
+   98
   ]
  },
  {
@@ -1230,7 +1230,7 @@
   "simple": "Un resultado o grupo de resultados de interés dentro de una situación incierta.",
   "tecnica": "Subconjunto del espacio muestral al que se le asigna una probabilidad.",
   "modulos": [
-   94
+   98
   ]
  },
  {
@@ -1238,7 +1238,7 @@
   "simple": "Probabilidad de que algo ocurra sabiendo que otra cosa ya ocurrió.",
   "tecnica": "Probabilidad de un evento dado que otro ya se verificó. Es clave para interpretar la evidencia correctamente.",
   "modulos": [
-   94
+   98
   ],
   "confundir": "No es lo mismo que la probabilidad inversa."
  },
@@ -1247,7 +1247,7 @@
   "simple": "Dos hechos son independientes si saber uno no cambia la probabilidad del otro.",
   "tecnica": "Propiedad de dos eventos cuando la ocurrencia de uno no altera la probabilidad del otro. Suponerla sin fundamento es un error frecuente.",
   "modulos": [
-   94
+   98
   ]
  },
  {
@@ -1255,7 +1255,7 @@
   "simple": "Error de restar importancia a una coincidencia de evidencia alegando que otras personas también podrían coincidir.",
   "tecnica": "Error de razonamiento probabilístico que minimiza la fuerza de una evidencia comparando con el total de la población sin considerar el resto de la prueba.",
   "modulos": [
-   94
+   98
   ]
  },
  {
@@ -1263,7 +1263,7 @@
   "simple": "Resultado que dice que algo está presente cuando en realidad no.",
   "tecnica": "Resultado de una prueba que indica positivo para una condición ausente. Su frecuencia afecta el valor de la prueba.",
   "modulos": [
-   94
+   98
   ]
  },
  {
@@ -1271,7 +1271,7 @@
   "simple": "Resultado que dice que algo no está presente cuando sí lo está.",
   "tecnica": "Resultado de una prueba que indica negativo para una condición presente.",
   "modulos": [
-   94
+   98
   ]
  },
  {
@@ -1279,7 +1279,7 @@
   "simple": "Probabilidad de que otra persona al azar tenga el mismo perfil que una muestra.",
   "tecnica": "Medida estadística, usada en pericias como las de ADN, de la frecuencia con que un perfil aparece en una población de referencia.",
   "modulos": [
-   94
+   98
   ]
  },
  {
@@ -1287,7 +1287,7 @@
   "simple": "Examen del material genético para comparar muestras e identificar personas.",
   "tecnica": "Pericia biológica que compara perfiles genéticos. Su valor depende de la cadena de custodia, del laboratorio y de la interpretación estadística.",
   "modulos": [
-   94
+   98
   ]
  },
  {
@@ -1295,7 +1295,7 @@
   "simple": "Error por estudiar un grupo que no representa al total.",
   "tecnica": "Distorsión que ocurre cuando la muestra no representa a la población, y afecta las conclusiones del estudio.",
   "modulos": [
-   94
+   98
   ]
  },
  {
@@ -1303,7 +1303,7 @@
   "simple": "Factor oculto que hace parecer que dos cosas se relacionan sin que sea así.",
   "tecnica": "Variable que influye en dos fenómenos y genera una asociación aparente entre ellos, sin relación causal directa.",
   "modulos": [
-   94
+   98
   ]
  },
  {
@@ -1311,7 +1311,7 @@
   "simple": "Tendencia a buscar solo datos que apoyan lo que ya se cree.",
   "tecnica": "Sesgo cognitivo consistente en privilegiar la información que confirma una hipótesis previa y descartar la contraria.",
   "modulos": [
-   94,
+   98,
    5
   ]
  },
@@ -1320,7 +1320,7 @@
   "simple": "Gráfico que distorsiona la realidad, por ejemplo con ejes recortados.",
   "tecnica": "Representación visual que induce a error por escalas manipuladas, omisiones o comparaciones inadecuadas.",
   "modulos": [
-   94
+   98
   ]
  },
  {
@@ -1328,7 +1328,7 @@
   "simple": "Resume datos con promedios, porcentajes y gráficos.",
   "tecnica": "Rama que organiza y resume datos mediante medidas como promedio y mediana y representaciones gráficas.",
   "modulos": [
-   94
+   98
   ]
  },
  {
@@ -1336,7 +1336,7 @@
   "simple": "Valor típico que resulta de sumar datos y dividir por la cantidad.",
   "tecnica": "Medida de tendencia central. Puede ser engañosa si hay valores extremos, por lo que se complementa con la mediana.",
   "modulos": [
-   94
+   98
   ],
   "confundir": "Promedio y mediana no son lo mismo."
  },
@@ -1345,7 +1345,7 @@
   "simple": "Valor que queda en el centro al ordenar los datos de menor a mayor.",
   "tecnica": "Medida de tendencia central que divide en dos mitades los datos ordenados y es menos sensible a valores extremos.",
   "modulos": [
-   94
+   98
   ]
  },
  {
@@ -1353,7 +1353,7 @@
   "simple": "Total del grupo que se quiere estudiar.",
   "tecnica": "Conjunto completo de elementos sobre el cual se desea concluir, del cual se toma una muestra.",
   "modulos": [
-   94
+   98
   ]
  },
  {
@@ -1361,8 +1361,8 @@
   "simple": "Opinión de un experto que usa estadística para aclarar un hecho en un juicio.",
   "tecnica": "Pericia que aplica métodos estadísticos para interpretar datos relevantes en un proceso. Debe someterse a contradicción.",
   "modulos": [
-   94,
-   76
+   98,
+   80
   ]
  },
  {
@@ -1370,7 +1370,7 @@
   "simple": "Información de tribunales que se publica para que cualquiera la analice.",
   "tecnica": "Datos de causas y resoluciones puestos a disposición pública con fines de transparencia y estudio, con resguardo de datos personales.",
   "modulos": [
-   94
+   98
   ]
  },
  {
@@ -1378,8 +1378,8 @@
   "simple": "Quitar datos que identifican a las personas de una base de datos.",
   "tecnica": "Tratamiento que impide identificar a las personas titulares de la información, necesario al publicar datos judiciales.",
   "modulos": [
-   94,
-   93
+   98,
+   97
   ]
  },
  {
@@ -1387,7 +1387,7 @@
   "simple": "Fuerza con que una prueba convence al juez de un hecho.",
   "tecnica": "Peso que el tribunal asigna a un medio de prueba, según el sistema de valoración aplicable al procedimiento.",
   "modulos": [
-   94
+   98
   ]
  }
 ]

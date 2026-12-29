@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 80 · Administración de tribunales, diseño de cortes y Oficina Judicial Virtual
+# Módulo 80 · Teoría y estrategia de la prueba
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,143 +16,179 @@
 
 ![Módulo 80](../../assets/modulos/modulo-80.svg)
 
-**Bloque H · Práctica profesional** · 16 clases (13 de contenido y 3 de cierre) · Clases 80-01–80-16 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 28 clases (25 de contenido y 3 de cierre) · Clases 80-01–80-28 · Jurisdicción principal: Chile
 
 [← Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 81 →](modulo-81.md)
 
 ## 🎯 Objetivo
 
-entender cómo se organiza, administra y digitaliza el funcionamiento de los tribunales.
+comprender cómo se acredita un hecho y diseñar la estrategia probatoria de un caso.
 
 ## 📖 De qué trata
 
-Explica cómo funcionan los tribunales como organizaciones: administración, gestión de causas, estadísticas, diseño de salas, accesibilidad, tramitación electrónica, Oficina Judicial Virtual y audiencias remotas.
+Estudia cómo se demuestra un hecho ante un tribunal: qué se prueba, quién debe probar, cómo se valora la prueba y qué tipos hay. Incluye prueba ilícita, cadena de custodia, prueba electrónica, sesgos y estrategias probatorias.
 
-Este módulo mira la justicia desde adentro: cómo se organiza y se administra un tribunal, cómo se diseña el espacio en que ocurre una audiencia y cómo la tecnología cambia el modo de litigar. Parte por la organización y administración de los tribunales en Chile y por la Corporación Administrativa del Poder Judicial, y sigue con la gestión de causas, los flujos de trabajo y las estadísticas judiciales.
+Este módulo explica qué es la prueba, para qué sirve y cómo se maneja bien. Empieza por el concepto y la función de la prueba, el objeto de la prueba y los hechos controvertidos, la carga de la prueba y su distribución. Luego explica cómo valoran los jueces: prueba legal, libre y sana crítica, y qué estándares de prueba se exigen en materia civil y penal.
 
-Luego se ocupa del espacio físico: diseño y arquitectura de salas y edificios judiciales, acceso a la justicia y accesibilidad. Una clase propia enseña el protocolo y la conducta en la sala: dónde se ubica cada interviniente, cómo se dirige uno al tribunal y qué se espera de cada uno. A continuación se aborda el mundo digital: tramitación electrónica, Oficina Judicial Virtual con sus funciones, notificación y firma electrónica, audiencias remotas y declaración a distancia de testigos y peritos.
+Se recorren los medios de prueba uno a uno: presunciones e indicios, documentos públicos y privados, testigos y psicología del testimonio, confesión y declaración de parte, peritos y valoración de informes técnicos, inspección personal del tribunal y otros medios. Aparecen luego los límites: prueba ilícita y su exclusión, cadena de custodia, prueba electrónica y su incorporación. Una parte del módulo entra en el terreno del razonamiento: sesgos cognitivos, errores de valoración y construcción de una estrategia probatoria desde la teoría del caso.
 
-El módulo incluye además un mapa de tribunales especiales y jurisdicciones no ordinarias. El resultado es un conocimiento práctico: saber en qué orden se mueve una causa, cómo usar la plataforma electrónica sin cometer errores de forma y cómo comportarse en una audiencia presencial o remota.
+La parte práctica incluye consulta con peritos, revisión crítica de informes, declaraciones escritas, exhibición de documentos, preservación de evidencia, impugnación de pruebas, gestión de evidencia física y electrónica, líneas de tiempo, mapas de actores, careos y reconstitución de hechos. El resultado es un modo ordenado de pensar un caso a partir de lo que se puede probar.
 
 ![Recorrido de las clases del módulo 80](../../assets/modulos/modulo-80-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo sigue al de gestión del estudio, que mira la organización del abogado, y se sitúa antes de LegalTech, que analiza tecnologías como la inteligencia artificial. Es el eslabón entre ambos: cuenta cómo el sistema de justicia adopta la tecnología en su gestión diaria.
+Este módulo sigue a la oratoria porque lo que se dice en audiencia se apoya en la prueba. Viene antes de la ética, la gestión y las clínicas, que usan la prueba como material de trabajo. Es una pieza central del bloque de práctica profesional.
 
-Da por sabidas las nociones de organización del Poder Judicial (módulo de profesiones jurídicas) y de proceso civil y penal. No exige conocimientos de informática.
+Da por sabidas las nociones de proceso civil y penal, de derechos fundamentales y de debido proceso. Retoma, en clave práctica, lo visto sobre prueba en los módulos procesales y en el de derecho penal. No exige conocimientos científicos; el módulo explica qué debe preguntar un abogado a un perito.
 
-Habilita los módulos de tecnología, de casos históricos y errores judiciales, que miran el funcionamiento del sistema con ojo crítico, y los módulos de clínica jurídica, donde se simulan audiencias en sala y de manera remota. Se estudia aquí porque conocer el funcionamiento interno de un tribunal mejora la práctica de cualquier materia.
+Habilita el módulo de estadística y razonamiento cuantitativo, donde la prueba científica y las probabilidades se estudian con detalle, y el de LegalTech, donde se analiza la evidencia digital y los deepfakes. También sostiene el módulo de casos históricos y errores judiciales, que muestra qué ocurre cuando la prueba se maneja mal.
 
 ## 🧰 Antes de empezar
 
-Conviene haber asistido a una audiencia o haber visto una sesión pública, para tener una idea del espacio y los roles. No se necesita saber de arquitectura ni de sistemas; se explican con lenguaje simple.
+Conviene recordar qué diferencia hay entre un hecho y una opinión, y entre un documento público y uno privado. No hace falta saber ciencia forense: el módulo enseña a leer un informe pericial con preguntas simples.
 
-Hábitos propios: revisa siempre el estado de tu causa en la plataforma electrónica antes y después de una actuación, guarda constancia de cada notificación y de cada presentación, y prueba tu equipo antes de una audiencia remota. Los errores de forma pueden costar un plazo.
+Hábitos propios: ante cada caso, escribe tres listas, hechos que se alegan, hechos que se pueden probar y medios con que se probarán. Revisa siempre quién tiene la carga de probar cada hecho. Y desconfía de las certezas: busca qué evidencia contradice tu hipótesis.
 
-Las reglas concretas sobre notificación electrónica, firma y audiencias remotas se verifican en la fuente oficial del Poder Judicial al desarrollar cada clase. No se citan números de normas.
+Si usas IA para ordenar una cronología, verifica cada fecha contra el documento original. La IA no es fuente de prueba. Todos los casos son FICTICIOS y sin datos personales.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-80-01"></a>
-- **80-01 · Organización y administración de los tribunales en Chile** — Describe cómo se organizan y administran los tribunales y quién toma las decisiones de gestión.  
-  <sub>[← 79-36](modulo-79.md#clase-79-36) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-02 →](#clase-80-02)</sub>
+- **80-01 · Concepto y función de la prueba en el proceso** — Explica para qué sirve la prueba y cómo se relaciona con la decisión del juez.  
+  <sub>[← 79-23](modulo-79.md#clase-79-23) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-02 →](#clase-80-02)</sub>
 <a id="clase-80-02"></a>
-- **80-02 · Corporación Administrativa del Poder Judicial** — Explica qué hace el organismo administrativo del Poder Judicial y cómo se relaciona con los jueces.  
+- **80-02 · Objeto de la prueba y hechos controvertidos** — Enseña a distinguir los hechos que importan al caso de los que no, y los que están en discusión.  
   <sub>[← 80-01](#clase-80-01) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-03 →](#clase-80-03)</sub>
 <a id="clase-80-03"></a>
-- **80-03 · Gestión de causas y flujo de trabajo del tribunal** — Presenta cómo se ordena el trabajo de un tribunal, desde el ingreso de una causa hasta su término.  
+- **80-03 · Carga de la prueba y su distribución** — Explica quién debe probar cada hecho en un juicio y qué ocurre con el resultado si esa parte no logra hacerlo.  
   <sub>[← 80-02](#clase-80-02) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-04 →](#clase-80-04)</sub>
 <a id="clase-80-04"></a>
-- **80-04 · Estadísticas judiciales y medición del desempeño** — Explica cómo se miden los resultados de la justicia y qué cuidados hay al interpretar las cifras.  
+- **80-04 · Sistemas de valoración: prueba legal, libre y sana crítica** — Compara los modos de valorar la prueba y qué libertad tiene el juez en cada uno.  
   <sub>[← 80-03](#clase-80-03) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-05 →](#clase-80-05)</sub>
 <a id="clase-80-05"></a>
-- **80-05 · Diseño y arquitectura de salas y edificios judiciales** — Describe cómo el diseño de una sala influye en el desarrollo y en la dignidad de las audiencias.  
+- **80-05 · Estándares de prueba en materia civil y penal** — Explica cuánta certeza se necesita para decidir en distintas materias.  
   <sub>[← 80-04](#clase-80-04) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-06 →](#clase-80-06)</sub>
 <a id="clase-80-06"></a>
-- **80-06 · Acceso a la justicia y accesibilidad física** — Explica qué se necesita para que las personas con distintas necesidades puedan usar la justicia.  
+- **80-06 · Presunciones, indicios y prueba indirecta** — Presenta cómo se razona a partir de hechos conocidos para concluir otros no probados directamente.  
   <sub>[← 80-05](#clase-80-05) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-07 →](#clase-80-07)</sub>
 <a id="clase-80-07"></a>
-- **80-07 · Tramitación electrónica de causas** — Describe cómo se llevan las causas en formato electrónico y qué cambia para el trabajo del abogado.  
+- **80-07 · Prueba documental e instrumentos públicos y privados** — Explica el valor de los documentos y qué diferencia hay entre los públicos y los privados.  
   <sub>[← 80-06](#clase-80-06) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-08 →](#clase-80-08)</sub>
 <a id="clase-80-08"></a>
-- **80-08 · Oficina Judicial Virtual y sus funcionalidades** — Enseña qué se puede hacer en la plataforma y cómo se organiza una presentación electrónica. Se verifica en la fuente oficial.  
+- **80-08 · Prueba testimonial y psicología del testimonio** — Presenta cómo se prueba con testigos y qué dicen los estudios sobre la memoria y su fiabilidad.  
   <sub>[← 80-07](#clase-80-07) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-09 →](#clase-80-09)</sub>
 <a id="clase-80-09"></a>
-- **80-09 · Notificación electrónica y firma electrónica en el proceso** — Explica cómo funcionan la notificación y la firma electrónicas y qué efectos tienen.  
+- **80-09 · Confesión y declaración de parte** — Explica el valor de las declaraciones de las partes y sus límites.  
   <sub>[← 80-08](#clase-80-08) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-10 →](#clase-80-10)</sub>
 <a id="clase-80-10"></a>
-- **80-10 · Audiencias remotas y justicia digital** — Presenta cómo se realizan audiencias por videoconferencia y qué garantías deben resguardarse.  
+- **80-10 · Prueba pericial y valoración de informes técnicos** — Enseña qué es un informe pericial y cómo se evalúa su calidad y su método.  
   <sub>[← 80-09](#clase-80-09) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-11 →](#clase-80-11)</sub>
 <a id="clase-80-11"></a>
-- **80-11 · Tribunales especiales y jurisdicciones no ordinarias: mapa procesal** — Ofrece un mapa de los tribunales especiales y de los procedimientos que siguen.  
+- **80-11 · Inspección personal del tribunal y otros medios** — Describe cuándo el tribunal puede observar directamente y otros medios de prueba.  
   <sub>[← 80-10](#clase-80-10) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-12 →](#clase-80-12)</sub>
 <a id="clase-80-12"></a>
-- **80-12 · Protocolo y conducta en la sala de audiencias: ubicación de los intervinientes, tratamiento y presentación personal** — Explica cómo se ubican las personas, cómo se tratan entre sí y qué conducta se espera en una audiencia.  
+- **80-12 · Prueba ilícita y exclusión de prueba** — Explica cuándo una prueba obtenida con infracción de derechos puede excluirse y por qué.  
   <sub>[← 80-11](#clase-80-11) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-13 →](#clase-80-13)</sub>
 <a id="clase-80-13"></a>
-- **80-13 · Declaración a distancia de testigos y peritos en el proceso penal: identificación, incomunicación y exhibición de prueba** — Describe cómo se declara a distancia, cómo se asegura la identidad y la ausencia de influencias y cómo se exhibe la prueba.  
+- **80-13 · Cadena de custodia y conservación de la evidencia** — Enseña cómo se documenta el recorrido de una evidencia para asegurar su integridad.  
   <sub>[← 80-12](#clase-80-12) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-14 →](#clase-80-14)</sub>
 <a id="clase-80-14"></a>
-- **80-14 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **80-14 · Prueba electrónica y su incorporación al proceso** — Explica cómo se presentan correos, mensajes y otros datos digitales y qué problemas de autenticidad pueden surgir.  
   <sub>[← 80-13](#clase-80-13) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-15 →](#clase-80-15)</sub>
 <a id="clase-80-15"></a>
-- **80-15 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **80-15 · Sesgos cognitivos y errores en la valoración de la prueba** — Presenta los errores de pensamiento que afectan a quien valora la prueba y cómo reducirlos.  
   <sub>[← 80-14](#clase-80-14) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-16 →](#clase-80-16)</sub>
 <a id="clase-80-16"></a>
-- **80-16 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 80-15](#clase-80-15) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [81-01 →](modulo-81.md#clase-81-01)</sub>
+- **80-16 · Diseño de una estrategia probatoria a partir de la teoría del caso** — Enseña a seleccionar las pruebas según la historia que se quiere demostrar.  
+  <sub>[← 80-15](#clase-80-15) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-17 →](#clase-80-17)</sub>
+<a id="clase-80-17"></a>
+- **80-17 · Consulta con peritos: selección, encargo, comunicaciones y límites** — Describe cómo elegir y encargar el trabajo a un perito y qué comunicaciones son adecuadas.  
+  <sub>[← 80-16](#clase-80-16) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-18 →](#clase-80-18)</sub>
+<a id="clase-80-18"></a>
+- **80-18 · Revisión crítica de informes periciales y de evidencia forense** — Enseña a leer críticamente un informe pericial y a detectar sus debilidades.  
+  <sub>[← 80-17](#clase-80-17) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-19 →](#clase-80-19)</sub>
+<a id="clase-80-19"></a>
+- **80-19 · Declaraciones juradas y declaraciones escritas como material probatorio** — Explica cuándo y cómo se usan declaraciones escritas o juradas como prueba y cuáles son sus límites.  
+  <sub>[← 80-18](#clase-80-18) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-20 →](#clase-80-20)</sub>
+<a id="clase-80-20"></a>
+- **80-20 · Exhibición de documentos, oficios y citación de terceros en el proceso chileno** — Presenta cómo se pide a la otra parte o a terceros que entreguen documentos o información en un juicio chileno.  
+  <sub>[← 80-19](#clase-80-19) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-21 →](#clase-80-21)</sub>
+<a id="clase-80-21"></a>
+- **80-21 · Preservación de evidencia y deber de conservación en litigios** — Explica si existe en Chile un deber de conservar información cuando se prevé un litigio (PENDIENTE DE VERIFICAR en la fuente oficial) y lo contrasta con el legal hold del sistema estadounidense visto en derecho comparado.  
+  <sub>[← 80-20](#clase-80-20) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-22 →](#clase-80-22)</sub>
+<a id="clase-80-22"></a>
+- **80-22 · Impugnación de pruebas: tacha de testigos, objeción de documentos y desacreditación pericial** — Enseña cómo cuestionar la credibilidad de un testigo, un documento o un perito dentro de las reglas.  
+  <sub>[← 80-21](#clase-80-21) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-23 →](#clase-80-23)</sub>
+<a id="clase-80-23"></a>
+- **80-23 · Gestión de evidencia física y electrónica durante el caso: inventario, registro y trazabilidad** — Describe cómo se inventaría, registra y protege la evidencia, incluida la digital, durante el caso.  
+  <sub>[← 80-22](#clase-80-22) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-24 →](#clase-80-24)</sub>
+<a id="clase-80-24"></a>
+- **80-24 · Líneas de tiempo y mapas de actores en la preparación del caso** — Enseña a ordenar los hechos en el tiempo y a mapear a las personas que intervienen para preparar el caso.  
+  <sub>[← 80-23](#clase-80-23) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-25 →](#clase-80-25)</sub>
+<a id="clase-80-25"></a>
+- **80-25 · Careo, reconstitución de hechos y diligencias de contrastación de versiones** — Explica cómo se contrastan versiones distintas mediante careos y reconstrucciones y cuáles son sus límites.  
+  <sub>[← 80-24](#clase-80-24) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-26 →](#clase-80-26)</sub>
+<a id="clase-80-26"></a>
+- **80-26 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 80-25](#clase-80-25) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-27 →](#clase-80-27)</sub>
+<a id="clase-80-27"></a>
+- **80-27 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 80-26](#clase-80-26) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-28 →](#clase-80-28)</sub>
+<a id="clase-80-28"></a>
+- **80-28 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 80-27](#clase-80-27) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [81-01 →](modulo-81.md#clase-81-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Corporación Administrativa del Poder Judicial
+### Carga de la prueba
 
-Es el organismo que gestiona recursos, infraestructura y administración de los tribunales, para que los jueces se concentren en juzgar.
+Quien afirma un hecho debe probarlo, salvo reglas especiales. Es como en un partido: quien quiere anotar debe mover el balón; el otro equipo no tiene que demostrar que no lo hizo.
 
-### Tramitación electrónica
+### Sana crítica
 
-Es llevar la causa en soporte digital: presentaciones, resoluciones y notificaciones. Reduce papel y tiempos, pero exige cuidar firmas y plazos.
+El juez valora la prueba con lógica, experiencia y conocimientos científicos, explicando por qué. Se opone a la prueba legal tasada, donde la ley fija el valor.
 
-### Oficina Judicial Virtual
+### Estándar de prueba
 
-Es la plataforma en que abogados y partes consultan y presentan escritos. Ejemplo FICTICIO: un abogado ingresa un escrito y revisa el comprobante de recepción.
+Es el grado de convicción exigido: no es lo mismo en un juicio civil que en uno penal. Ejemplo FICTICIO: para condenar penalmente se exige más certeza que para fijar una indemnización civil.
 
-### Accesibilidad
+### Cadena de custodia
 
-Es que cualquier persona pueda llegar, entender y participar en el proceso, con rampas, intérpretes, lenguaje claro y otros apoyos.
+Es el registro de quién tuvo una evidencia y qué hizo con ella, desde que se halla hasta el juicio. Si se rompe, se duda de su autenticidad.
 
-### Audiencia remota
+### Prueba ilícita
 
-Es la audiencia hecha por videoconferencia. Plantea desafíos de identidad, prueba, publicidad y garantías.
+Es la obtenida con violación de derechos fundamentales; puede ser excluida del proceso. Protege las garantías y la confianza en el sistema.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que la gestión del tribunal no afecta el derecho de defensa. | Un mal flujo de trabajo o una plataforma inaccesible pueden vulnerar garantías. |
-| Presentar un escrito sin revisar el comprobante electrónico. | Se verifica la recepción y se guarda constancia. |
-| Confundir notificación electrónica con aviso informal. | Tiene reglas y efectos propios que se verifican en la fuente. |
-| Pensar que una audiencia remota es menos formal. | Se mantienen las reglas de conducta, identificación y orden. |
-| Ignorar la accesibilidad al diseñar o evaluar una sala. | Es parte del acceso a la justicia, no un lujo. |
-| Usar estadísticas judiciales sin entender sus límites. | Se revisa qué mide cada indicador y cómo se construyó. |
+| Confundir los hechos con las conclusiones. | Se separa lo que ocurrió de lo que se infiere; cada inferencia necesita fundamento. |
+| Creer que más prueba siempre es mejor. | La prueba debe ser pertinente y útil; acumular medios débiles resta fuerza. |
+| Aceptar un informe pericial sin revisarlo. | Se evalúan método, supuestos, límites de error y formación del perito. |
+| Pensar que un testigo seguro es un testigo veraz. | La confianza no garantiza exactitud; la psicología del testimonio explica los fallos de memoria. |
+| Descuidar la preservación de evidencia digital. | Los datos electrónicos se alteran con facilidad; se preservan con procedimientos y registro. |
+| Dejar la estrategia probatoria para el final. | Se diseña desde la teoría del caso, antes de que los plazos aprieten. |
 
 ## ✅ Al terminar podrás
 
-- explicarás cómo se organizan y administran los tribunales
-- interpretarás estadísticas judiciales con cuidado
-- describirás el flujo de una causa desde su ingreso hasta su cierre
-- usarás la plataforma electrónica con método y con constancias
-- aplicarás protocolo y conducta en una sala de audiencias
-- prepararás una audiencia remota o una declaración a distancia
-- reconocerás los tribunales especiales dentro del mapa procesal
+- identificarás los hechos que hay que probar y quién debe probarlos
+- distinguirás los sistemas de valoración de la prueba
+- explicarás el estándar de prueba civil y penal
+- evaluarás un medio de prueba (documento, testigo, peritaje) con criterios claros
+- reconocerás la prueba ilícita y la importancia de la cadena de custodia
+- identificarás sesgos que distorsionan la valoración
+- diseñarás una estrategia probatoria con línea de tiempo y mapa de actores
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia primero la organización, luego la gestión de causas, después el diseño de salas y la accesibilidad, y por último lo electrónico. Dibuja un esquema de sala con los lugares de cada interviniente y otro del recorrido de una causa.
+Haz el módulo con un caso FICTICIO único que vas completando. En la primera parte define hechos y carga de la prueba; en la segunda elige los medios; en la tercera revisa límites (ilicitud, custodia, electrónica); en la cuarta, estrategia y gestión.
 
-Para lo electrónico, haz una lista de verificación personal: qué revisar antes de presentar, qué guardar, qué confirmar. En el laboratorio adversarial detecta errores en una descripción de la plataforma hecha por IA. En la evaluación aplicada se prepara una audiencia remota FICTICIA. Cierra con la lista de reglas que debes revisar por vigencia.
+Construye una línea de tiempo con fuentes y un mapa de actores con vínculos. En el laboratorio adversarial detecta en una respuesta de IA afirmaciones sobre hechos sin respaldo. La evaluación aplicada exige un plan probatorio con medios, impugnaciones previstas y riesgos. Al cierre, lista los conceptos que debas verificar por vigencia.
 
 ## 🏛️ Fuentes del módulo
 
@@ -160,11 +196,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Poder Judicial](https://www.pjud.cl) | Organización, estadísticas y servicios en línea |
-| [Oficina Judicial Virtual](https://oficinajudicialvirtual.pjud.cl) | Plataforma de tramitación electrónica |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas de modernización de la justicia |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Normas sobre tramitación electrónica |
-| [Defensoría Penal Pública](https://www.dpp.cl) | Audiencias y acceso a la justicia |
+| [Poder Judicial](https://www.pjud.cl) | Normas de funcionamiento y jurisprudencia |
+| [Ministerio Público](https://www.fiscaliadechile.cl) | Cadena de custodia y prueba en la investigación |
+| [Servicio Médico Legal](https://www.sml.gob.cl) | Peritajes médicos y forenses |
+| [Defensoría Penal Pública](https://www.dpp.cl) | Defensa y prueba en el proceso penal |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de las reglas de prueba |
 
 ## 🔗 Dónde encaja
 
@@ -172,7 +208,8 @@ Este módulo pertenece al [bloque H](../bloques/H/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 77 · Profesiones jurídicas y auxiliares de la justicia](modulo-77.md)
+- [Módulo 30 · Procesal civil: teoría general y juicio ordinario](modulo-30.md)
+- [Módulo 37 · Proceso penal: etapas y garantías](modulo-37.md)
 
 ## 📚 Clases
 
@@ -180,84 +217,97 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 80-01 | Organización y administración de los tribunales en Chile | contenido | planificada |
-| 80-02 | Corporación Administrativa del Poder Judicial | contenido | planificada |
-| 80-03 | Gestión de causas y flujo de trabajo del tribunal | contenido | planificada |
-| 80-04 | Estadísticas judiciales y medición del desempeño | contenido | planificada |
-| 80-05 | Diseño y arquitectura de salas y edificios judiciales | contenido | planificada |
-| 80-06 | Acceso a la justicia y accesibilidad física | contenido | planificada |
-| 80-07 | Tramitación electrónica de causas | contenido | planificada |
-| 80-08 | Oficina Judicial Virtual y sus funcionalidades | contenido | planificada |
-| 80-09 | Notificación electrónica y firma electrónica en el proceso | contenido | planificada |
-| 80-10 | Audiencias remotas y justicia digital | contenido | planificada |
-| 80-11 | Tribunales especiales y jurisdicciones no ordinarias: mapa procesal | contenido | planificada |
-| 80-12 | Protocolo y conducta en la sala de audiencias: ubicación de los intervinientes, tratamiento y presentación personal | contenido | planificada |
-| 80-13 | Declaración a distancia de testigos y peritos en el proceso penal: identificación, incomunicación y exhibición de prueba | contenido | planificada |
-| 80-14 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 80-15 | Evaluación aplicada | cierre | planificada |
-| 80-16 | Integración y control de vigencia | cierre | planificada |
+| 80-01 | Concepto y función de la prueba en el proceso | contenido | planificada |
+| 80-02 | Objeto de la prueba y hechos controvertidos | contenido | planificada |
+| 80-03 | Carga de la prueba y su distribución | contenido | planificada |
+| 80-04 | Sistemas de valoración: prueba legal, libre y sana crítica | contenido | planificada |
+| 80-05 | Estándares de prueba en materia civil y penal | contenido | planificada |
+| 80-06 | Presunciones, indicios y prueba indirecta | contenido | planificada |
+| 80-07 | Prueba documental e instrumentos públicos y privados | contenido | planificada |
+| 80-08 | Prueba testimonial y psicología del testimonio | contenido | planificada |
+| 80-09 | Confesión y declaración de parte | contenido | planificada |
+| 80-10 | Prueba pericial y valoración de informes técnicos | contenido | planificada |
+| 80-11 | Inspección personal del tribunal y otros medios | contenido | planificada |
+| 80-12 | Prueba ilícita y exclusión de prueba | contenido | planificada |
+| 80-13 | Cadena de custodia y conservación de la evidencia | contenido | planificada |
+| 80-14 | Prueba electrónica y su incorporación al proceso | contenido | planificada |
+| 80-15 | Sesgos cognitivos y errores en la valoración de la prueba | contenido | planificada |
+| 80-16 | Diseño de una estrategia probatoria a partir de la teoría del caso | contenido | planificada |
+| 80-17 | Consulta con peritos: selección, encargo, comunicaciones y límites | contenido | planificada |
+| 80-18 | Revisión crítica de informes periciales y de evidencia forense | contenido | planificada |
+| 80-19 | Declaraciones juradas y declaraciones escritas como material probatorio | contenido | planificada |
+| 80-20 | Exhibición de documentos, oficios y citación de terceros en el proceso chileno | contenido | planificada |
+| 80-21 | Preservación de evidencia y deber de conservación en litigios | contenido | planificada |
+| 80-22 | Impugnación de pruebas: tacha de testigos, objeción de documentos y desacreditación pericial | contenido | planificada |
+| 80-23 | Gestión de evidencia física y electrónica durante el caso: inventario, registro y trazabilidad | contenido | planificada |
+| 80-24 | Líneas de tiempo y mapas de actores en la preparación del caso | contenido | planificada |
+| 80-25 | Careo, reconstitución de hechos y diligencias de contrastación de versiones | contenido | planificada |
+| 80-26 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 80-27 | Evaluación aplicada | cierre | planificada |
+| 80-28 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-45 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
+41 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
 
-- **[accesibilidad judicial](../../docs/glosarios/letra-a.md):** Posibilidad de que cualquier persona entre y use los tribunales sin barreras.
-- **[administrador de tribunal](../../docs/glosarios/letra-a.md):** Profesional que organiza recursos, agenda y personal del tribunal.
-- **[agendamiento de audiencias](../../docs/glosarios/letra-a.md):** Programar fechas, salas y jueces para las audiencias.
-- **[ajuste de procedimiento](../../docs/glosarios/letra-a.md):** Cambio razonable para que una persona con discapacidad pueda participar.
-- **[audiencia fallida](../../docs/glosarios/letra-a.md):** Audiencia citada que no se puede realizar.
-- **[audiencia remota](../../docs/glosarios/letra-a.md):** Audiencia en que uno o más participantes intervienen por videoconferencia.
-- **[audiencia telemática](../../docs/glosarios/letra-a.md):** Audiencia realizada por videollamada, en que las personas participan desde distintos lugares.
-- **[autenticación del usuario](../../docs/glosarios/letra-a.md):** Comprobar que quien entra al sistema es quien dice ser.
-- **[brecha digital](../../docs/glosarios/letra-b.md):** La desventaja de quien no tiene internet, equipo o manejo digital.
-- **[caída del sistema](../../docs/glosarios/letra-c.md):** Cuando la plataforma no funciona y no se puede tramitar.
-- **[carga de trabajo judicial](../../docs/glosarios/letra-c.md):** Cantidad de causas que debe atender un tribunal.
-- **[carpeta electrónica](../../docs/glosarios/letra-c.md):** El expediente de un juicio en formato digital.
-- **[causa reservada en el sistema](../../docs/glosarios/letra-c.md):** Causa cuyos datos no puede ver cualquiera.
-- **[causas pendientes](../../docs/glosarios/letra-c.md):** Los asuntos que siguen abiertos.
-- **[comité de jueces](../../docs/glosarios/letra-c.md):** Grupo de jueces que acuerda asuntos de organización interna.
-- **[comprobante de ingreso electrónico](../../docs/glosarios/letra-c.md):** Constancia de que un escrito fue enviado y recibido.
-- **[distribución de causas](../../docs/glosarios/letra-d.md):** Forma en que se asigna cada caso al juez que lo verá.
-- **[flujo de separación de usuarios](../../docs/glosarios/letra-f.md):** Rutas distintas en el edificio para que ciertas personas no se crucen.
-- **[gobierno judicial](../../docs/glosarios/letra-g.md):** Quién decide y administra los recursos y personas de los tribunales.
-- **[grabación de audiencia](../../docs/glosarios/letra-g.md):** El registro en audio o video de lo ocurrido en la sala.
-- **[incomunicación del testigo](../../docs/glosarios/letra-i.md):** Impedir que un testigo hable con otros testigos o se entere de lo que pasa en la audiencia antes de declarar.
-- **[ingreso de causas](../../docs/glosarios/letra-i.md):** Momento en que un asunto entra al sistema del tribunal.
-- **[juez presidente](../../docs/glosarios/letra-j.md):** Juez que coordina el funcionamiento de un tribunal con varios jueces.
-- **[juzgado](../../docs/glosarios/letra-j.md):** Tribunal con un solo juez que conoce y resuelve causas.
-- **[juzgado de familia](../../docs/glosarios/letra-j.md):** Tribunal que ve asuntos de familia, como pensiones, cuidado de hijos o divorcio.
-- **[juzgado de garantía](../../docs/glosarios/letra-j.md):** Tribunal penal que controla que se respeten derechos durante la investigación.
-- **[notificación electrónica](../../docs/glosarios/letra-n.md):** Aviso oficial de una resolución enviado por correo o sistema digital.
-- **[Oficina Judicial Virtual](../../docs/glosarios/letra-o.md):** Plataforma web del Poder Judicial para seguir causas y presentar escritos por internet.
-- **[primera y segunda instancia](../../docs/glosarios/letra-p.md):** Las dos etapas en que un caso puede ser revisado: primero en el juzgado y luego en la Corte.
-- **[publicidad de las actuaciones](../../docs/glosarios/letra-p.md):** Por regla general, lo que hace un tribunal puede conocerse.
-- **[rezago judicial](../../docs/glosarios/letra-r.md):** Acumulación de causas que demoran más de lo razonable.
-- **[rol de la causa](../../docs/glosarios/letra-r.md):** El número que identifica un juicio en el tribunal.
-- **[sala de entrevista especial](../../docs/glosarios/letra-s.md):** Lugar acondicionado para que niños o víctimas declaren con menos tensión.
-- **[sala de testigos reservada](../../docs/glosarios/letra-s.md):** Espacio para que un testigo o víctima espere sin encontrarse con la otra parte.
-- **[superintendencia directiva, correccional y económica](../../docs/glosarios/letra-s.md):** Facultad de la Corte Suprema de vigilar, corregir y administrar a los tribunales.
-- **[tasa de resolución](../../docs/glosarios/letra-t.md):** Cuántas causas se cierran en relación con las que entran.
-- **[término de causas](../../docs/glosarios/letra-t.md):** Asuntos que el tribunal cierra en un período.
-- **[tiempo de tramitación](../../docs/glosarios/letra-t.md):** Cuánto demora una causa desde que entra hasta que termina.
-- **[tramitación electrónica](../../docs/glosarios/letra-t.md):** Hacer los trámites del juicio por internet, sin papel.
-- **[transparencia judicial](../../docs/glosarios/letra-t.md):** Que se pueda saber cómo funcionan y deciden los tribunales.
-- **[tribunal de primera instancia](../../docs/glosarios/letra-t.md):** Tribunal donde parte un juicio.
-- **[tribunal oral en lo penal](../../docs/glosarios/letra-t.md):** Tribunal de tres jueces que realiza el juicio oral y decide si hay condena.
-- **[unidad de administración de causas](../../docs/glosarios/letra-u.md):** El equipo que lleva el orden de las causas y sus registros.
-- **[unidad de atención de público](../../docs/glosarios/letra-u.md):** El lugar del tribunal donde se recibe y orienta a las personas.
-- **[unidad de sala](../../docs/glosarios/letra-u.md):** El equipo que asiste para que las audiencias funcionen.
+- **[autenticación de la prueba](../../docs/glosarios/letra-a.md):** Demostrar que un objeto o documento es lo que se dice que es.
+- **[cadena de custodia](../../docs/glosarios/letra-c.md):** Es el registro de cada persona que tuvo una evidencia, para asegurar que no fue alterada desde que se encontró hasta el juicio.
+- **[carga de la prueba](../../docs/glosarios/letra-c.md):** Quién debe demostrar los hechos, y quien no lo logra puede perder el punto.
+- **[confesión judicial](../../docs/glosarios/letra-c.md):** Cuando una parte reconoce ante el tribunal un hecho que le perjudica.
+- **[conocimiento científicamente afianzado](../../docs/glosarios/letra-c.md):** Saber respaldado por la ciencia que el tribunal no puede contradecir al valorar la prueba.
+- **[contraperitaje](../../docs/glosarios/letra-c.md):** Segundo informe experto que revisa o rebate el primero.
+- **[convicción del juez](../../docs/glosarios/letra-c.md):** Seguridad que alcanza el juez, después de revisar la prueba, de que algo ocurrió o no.
+- **[corroboración](../../docs/glosarios/letra-c.md):** Apoyo que una prueba recibe de otra independiente.
+- **[credibilidad del testigo](../../docs/glosarios/letra-c.md):** Qué tan confiable resulta lo que cuenta una persona que declara.
+- **[efecto de anclaje](../../docs/glosarios/letra-e.md):** La primera cifra escuchada arrastra las estimaciones posteriores.
+- **[embalaje de evidencia](../../docs/glosarios/letra-e.md):** Forma de guardar y sellar un rastro para que no se dañe ni se cambie.
+- **[estándar de prueba](../../docs/glosarios/letra-e.md):** Qué tan convencido debe estar el tribunal para dar por probado algo.
+- **[estrategia probatoria](../../docs/glosarios/letra-e.md):** Plan de qué pruebas presentar y cómo, para demostrar lo que la parte necesita probar.
+- **[examen de testigos](../../docs/glosarios/letra-e.md):** Preguntas que las partes hacen a quien declara en el juicio para que cuente lo que sabe.
+- **[fuente de prueba](../../docs/glosarios/letra-f.md):** La persona o cosa que ya contiene la información antes del juicio.
+- **[hecho controvertido](../../docs/glosarios/letra-h.md):** Hecho que las partes no están de acuerdo en si ocurrió o cómo ocurrió, y que por eso debe probarse.
+- **[hecho notorio](../../docs/glosarios/letra-h.md):** Hecho tan conocido que no requiere ser probado.
+- **[hecho pertinente](../../docs/glosarios/letra-h.md):** Hecho que tiene relación directa con lo que se discute en el juicio.
+- **[libre valoración de la prueba](../../docs/glosarios/letra-l.md):** El juez evalúa la prueba según su convicción, explicando sus razones.
+- **[máximas de la experiencia](../../docs/glosarios/letra-m.md):** Enseñanzas generales de la vida usadas para razonar sobre la prueba.
+- **[medio de prueba](../../docs/glosarios/letra-m.md):** Forma permitida por la ley de demostrar ante el tribunal que algo ocurrió, como un documento o un testigo.
+- **[metapericia](../../docs/glosarios/letra-m.md):** Informe que evalúa cómo se hizo otra pericia.
+- **[objeto de la prueba](../../docs/glosarios/letra-o.md):** Los hechos que hay que demostrar en un juicio.
+- **[ofrecimiento de prueba](../../docs/glosarios/letra-o.md):** Etapa en que las partes dicen qué pruebas quieren presentar en el juicio.
+- **[peritaje estadístico](../../docs/glosarios/letra-p.md):** Opinión de un experto que usa estadística para aclarar un hecho en un juicio.
+- **[perito de parte](../../docs/glosarios/letra-p.md):** Experto que una de las partes presenta para que informe.
+- **[presunción](../../docs/glosarios/letra-p.md):** Conclusión que se saca de un hecho conocido para dar por cierto otro hecho no probado directamente.
+- **[prueba de cargo](../../docs/glosarios/letra-p.md):** Prueba que apoya la acusación.
+- **[prueba de descargo](../../docs/glosarios/letra-p.md):** Prueba que favorece al acusado.
+- **[prueba directa](../../docs/glosarios/letra-p.md):** Prueba que muestra el hecho mismo, por ejemplo un testigo que lo vio.
+- **[prueba electrónica](../../docs/glosarios/letra-p.md):** Prueba que consiste en información digital, como correos, mensajes, fotos o registros informáticos.
+- **[prueba ilícita](../../docs/glosarios/letra-p.md):** Es una prueba conseguida violando derechos fundamentales, que no puede usarse en el juicio.
+- **[prueba indiciaria](../../docs/glosarios/letra-p.md):** Prueba que no muestra el hecho, sino otros hechos que permiten concluir que probablemente ocurrió.
+- **[prueba legal o tasada](../../docs/glosarios/letra-p.md):** Sistema donde la ley dice cuánto vale cada prueba, sin dejar que el juez lo decida a su criterio.
+- **[prueba pericial](../../docs/glosarios/letra-p.md):** Informe de una persona experta que explica al tribunal aspectos técnicos que el juez no domina.
+- **[reconocimiento de personas](../../docs/glosarios/letra-r.md):** Cuando un testigo señala a alguien como autor, por ejemplo en una rueda.
+- **[sana crítica](../../docs/glosarios/letra-s.md):** Es la forma en que los jueces valoran la prueba: usando la lógica, la experiencia y el conocimiento científico, y explicando por qué.
+- **[sesgo cognitivo](../../docs/glosarios/letra-s.md):** Error mental habitual que nos hace razonar o decidir con inclinaciones sin darnos cuenta.
+- **[sesgo contextual](../../docs/glosarios/letra-s.md):** Información del caso que influye en la opinión de un experto sin que lo note.
+- **[sesgo retrospectivo](../../docs/glosarios/letra-s.md):** Ver algo como previsible solo porque ya se sabe cómo terminó.
+- **[teoría del caso](../../docs/glosarios/letra-t.md):** Es la historia coherente que cada parte presenta en el juicio sobre qué pasó, apoyada en las pruebas y en la ley.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 80-14. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 80-15, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 80-26. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 80-27, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
+- [Litigación](../../rutas/litigacion.md)
+- [Fiscalía](../../rutas/fiscalia.md)
+- [Defensa penal](../../rutas/defensa-penal.md)
 - [Judicatura](../../rutas/judicatura.md)
-- [LegalTech e IA](../../rutas/legaltech.md)
-- [Gestión judicial y de estudios](../../rutas/gestion-judicial.md)
+- [Criminalística y forense](../../rutas/criminalistica.md)
+- [Perito judicial](../../rutas/perito.md)
+- [Juez de policía local](../../rutas/juez-policia-local.md)
+- [Comunicación y persuasión jurídica](../../rutas/comunicacion-persuasion.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

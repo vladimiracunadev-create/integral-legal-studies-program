@@ -3,9 +3,9 @@
 
 # 👋 Empieza aquí
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -20,7 +20,7 @@ No tienes que hacer todas las clases. Elige la frase que más se parece a ti y s
 |---|---|---|
 | 📘 Quien quiere entender cada bloque y cada clase | Qué enseña cada clase, en lenguaje simple | [Guías de los 9 bloques](../curriculum/bloques/README.md) |
 | 🎓 Estudiante de Derecho | Una base sólida y hábitos de estudio | [Ruta Fundamentos](../rutas/fundamentos.md) · [módulo 01](../curriculum/modulos/modulo-01.md) |
-| ⚖️ Abogada o abogado | Ordenar tu método de investigación y escritura | [Módulo 08](../curriculum/modulos/modulo-08.md) · [módulo 74](../curriculum/modulos/modulo-74.md) |
+| ⚖️ Abogada o abogado | Ordenar tu método de investigación y escritura | [Módulo 08](../curriculum/modulos/modulo-08.md) · [módulo 78](../curriculum/modulos/modulo-78.md) |
 | 🏛️ Persona que se prepara para fiscalía, defensa o judicatura | Una ruta de práctica penal o de decisión | [Fiscalía](../rutas/fiscalia.md) · [Defensa penal](../rutas/defensa-penal.md) · [Judicatura](../rutas/judicatura.md) |
 | 💼 Profesional de empresa o compliance | Entender el marco económico y regulatorio | [Corporativo](../rutas/corporativo.md) · [Compliance](../rutas/compliance.md) |
 | 🔬 Peritos, criminalística, forense | Cadena de custodia y prueba | [Criminalística](../rutas/criminalistica.md) |
@@ -28,7 +28,7 @@ No tienes que hacer todas las clases. Elige la frase que más se parece a ti y s
 | 💻 LegalTech | IA, datos y ciberseguridad jurídica | [LegalTech e IA](../rutas/legaltech.md) · [IA jurídica](IA_JURIDICA.md) |
 | 📚 Docente o formador | Planificar y evaluar | [Guía del formador](GUIA_DEL_FORMADOR.md) |
 | 📖 Una palabra que no entiendo | Una explicación en lenguaje cotidiano, la definición técnica o el significado de una expresión del foro | [Glosario simple](GLOSARIO_SIMPLE.md) · [Glosario jurídico](GLOSARIO_JURIDICO.md) · [Vocabulario forense](VOCABULARIO_FORENSE.md) |
-| 🗣️ Convencer, negociar y hablar en audiencia | Retórica, narrativa del caso y límites éticos | [Comunicación y persuasión](../rutas/comunicacion-persuasion.md) · [módulo 96](../curriculum/modulos/modulo-96.md) |
+| 🗣️ Convencer, negociar y hablar en audiencia | Retórica, narrativa del caso y límites éticos | [Comunicación y persuasión](../rutas/comunicacion-persuasion.md) · [módulo 100](../curriculum/modulos/modulo-100.md) |
 | 🤝 Organizar mi práctica y mis reuniones | Reuniones con clientes, contraparte, peritos y equipo | [Gestión de reuniones](GESTION_DE_REUNIONES.md) · [Acta de reunión](../templates/ACTA_DE_REUNION.md) |
 | 🗣️ Usar bien el espacio y el lenguaje en una audiencia, interrogatorio o reunión | Criterios de preparación, sala, lenguaje claro y actuaciones remotas | [Espacios y lenguaje](ESPACIOS_Y_LENGUAJE_EN_AUDIENCIAS.md) |
 | 🧭 Saber cómo llegar a ser abogado, juez o notario | Requisitos y vías de acceso a cada cargo, con lo verificado y lo pendiente | [Carreras jurídicas](CARRERAS_JURIDICAS.md) |

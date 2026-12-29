@@ -38,6 +38,8 @@ class Manifiesto(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.man = json.loads(m.MANIFIESTO.read_text(encoding="utf-8"))
+        ruta = c.RAIZ / "data/migraciones/2026-12-29-ampliacion-4-modulos.json"
+        cls.amp = json.loads(ruta.read_text(encoding="utf-8"))["clases"]
 
     def test_correspondencia_uno_a_uno(self):
         clases = self.man["clases"]
@@ -49,12 +51,23 @@ class Manifiesto(unittest.TestCase):
             self.assertEqual(x["verificacion"], "conservada", x["id_anterior"])
             self.assertEqual(x["estado_anterior"], x["estado_posterior"])
 
+    def test_la_ampliacion_es_uno_a_uno_y_parte_donde_termino_la_primera(self):
+        self.assertEqual({x["id_anterior"] for x in self.amp} & {x["id_nuevo"] for x in self.man["clases"]},
+                         {x["id_nuevo"] for x in self.man["clases"]})
+        self.assertEqual(len({x["id_nuevo"] for x in self.amp}), len(self.amp))
+        for x in self.amp:
+            self.assertEqual(x["verificacion"], "conservada", x["id_anterior"])
+            self.assertEqual(x["estado_anterior"], x["estado_posterior"])
+
     def test_cada_clase_anterior_sigue_en_el_plan_con_su_titulo(self):
         plan = {f["clase"]: f["titulo"] for f in c.leer_plan()}
-        for x in self.man["clases"]:
+        for x in self.amp:
             self.assertEqual(plan.get(x["id_nuevo"]), x["titulo"], x["id_anterior"])
             if x["ruta_nueva"]:
                 self.assertTrue((c.RAIZ / x["ruta_nueva"]).is_file(), x["ruta_nueva"])
+        segundo = {x["id_anterior"]: x["id_nuevo"] for x in self.amp}
+        for x in self.man["clases"]:
+            self.assertEqual(plan.get(segundo[x["id_nuevo"]]), x["titulo"], x["id_anterior"])
 
     def test_el_modulo_nuevo_no_hereda_archivos(self):
         nuevas = {x["id_nuevo"] for x in self.man["clases"]}

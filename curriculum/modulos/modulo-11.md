@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 11 · Derechos fundamentales y garantías constitucionales
+# Módulo 11 · Teoría de la Constitución y bases de la institucionalidad
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,168 +16,141 @@
 
 ![Módulo 11](../../assets/modulos/modulo-11.svg)
 
-**Bloque B · Derecho público** · 26 clases (23 de contenido y 3 de cierre) · Clases 11-01–11-26 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 17 clases (14 de contenido y 3 de cierre) · Clases 11-01–11-17 · Jurisdicción principal: Chile
 
 [← Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 12 →](modulo-12.md)
 
 ## 🎯 Objetivo
 
-dominar la teoría de los derechos fundamentales, sus grupos principales y sus mecanismos de protección.
+comprender el concepto, la supremacía y la estructura de la Constitución chilena y sus bases institucionales.
 
 ## 📖 De qué trata
 
-Estudia los derechos de las personas frente al Estado y frente a otros particulares, y las acciones para protegerlos. Permite identificar cuándo un derecho fue afectado y por qué vía se reclama. Cada derecho se estudia con su contenido, sus límites y su vía de protección, siempre con casos FICTICIOS.
+Es el módulo que fija el lenguaje común del Derecho público: qué es una Constitución y por qué manda, de dónde viene la chilena y qué principios la sostienen. Lo que aquí se aprende se aplica en todos los módulos siguientes.
 
-Este módulo recorre los derechos fundamentales: qué son, quién los tiene, frente a quién se hacen valer y cómo se protegen. Comienza con la teoría general (naturaleza, titularidad, eficacia horizontal entre particulares y límites), y luego revisa uno por uno los derechos y libertades centrales: la igualdad y la no discriminación, la libertad personal y la seguridad individual, la vida privada, la honra y la inviolabilidad del hogar, y la libertad de expresión y de información.
+Este módulo explica qué es una Constitución y por qué es la norma que sostiene todas las demás. Parte con el concepto y las clases de Constitución (escrita o no, rígida o flexible, y sus contenidos típicos) y con la idea de supremacía constitucional y fuerza normativa: la Constitución no es una declaración de buenas intenciones, es una norma que obliga.
 
-Sigue con la libertad de enseñanza, el derecho a la educación, la propiedad y la expropiación, y el derecho a un medio ambiente libre de contaminación. Para cada uno, el módulo muestra el contenido básico, sus límites habituales y la forma de reclamarlos.
+Después revisa el proceso constituyente reciente y sus lecciones, tratado con cautela y sin tomar partido, para entender qué se discutió y qué dejó como aprendizaje. Con ese contexto se entra a las bases de la institucionalidad: los principios que organizan al Estado de Chile, la dignidad de la persona y el servicio del Estado a ella, la forma de Estado unitario y la descentralización.
 
-La última parte se ocupa de las garantías: el recurso de protección, el amparo constitucional y el amparo económico, y la tutela judicial efectiva como derecho en sí. Es un módulo central, pensado para quien necesita saber si un derecho fue vulnerado y por qué vía exigir su respeto. Se trabaja con ejemplos FICTICIOS, sin casos ni datos reales.
+El módulo cierra con la nacionalidad y la ciudadanía: cómo se adquiere y se pierde, y qué derechos políticos conlleva. Le sirve a quien quiere comprender el marco general antes de estudiar derechos, tribunales o administración, y a quien debe leer una norma constitucional con rigor, sin confundir lo que dice con lo que se comenta en la prensa.
 
 ![Recorrido de las clases del módulo 11](../../assets/modulos/modulo-11-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Depende de Teoría de la Constitución y bases de la institucionalidad: los derechos fundamentales cuelgan de la supremacía y de la dignidad que allí se explican. Antes de estudiar cómo se tutelan, conviene entender qué lugar ocupa la Constitución en el ordenamiento.
+Se coloca al comienzo del bloque de Derecho público porque casi todo lo que sigue cuelga de este módulo. Necesita lo visto en Introducción al Derecho (fuentes y jerarquía) e Historia del Derecho (historia constitucional) para entender por qué la Constitución ocupa la cima.
 
-Prepara el módulo siguiente, Justicia constitucional y Tribunal Constitucional, que explica los mecanismos de control, y tiene vínculos fuertes con Derecho administrativo (límites a la actuación del Estado), Procesal penal y casi todas las ramas, donde los derechos fundamentales aparecen como límite o como fundamento. Por eso es el segundo módulo del bloque de derecho público.
+Habilita de manera directa a Derechos fundamentales y garantías constitucionales, a Justicia constitucional y Tribunal Constitucional, y a Orgánica del Estado, poderes, Congreso y proceso legislativo. Sin las bases institucionales ni la idea de supremacía, esos módulos serían un catálogo de reglas sin hilo conductor.
 
 ## 🧰 Antes de empezar
 
-No se requiere haber leído jurisprudencia. Sí conviene familiaridad con el vocabulario básico de la Constitución y una actitud de equilibrio: casi todo derecho se ejerce con otros derechos que también merecen protección, y aprender a ponderar es parte de la tarea.
+No se exige conocimiento previo de política. Conviene separar con cuidado el estudio jurídico de las preferencias políticas: el módulo explica cómo funciona la institucionalidad, no qué sería mejor. Cuando se mencione el proceso constituyente reciente, se trata de forma descriptiva y con fuentes oficiales.
 
-Cuando una clase mencione una garantía concreta, el plazo, el tribunal competente y el texto exacto se verifican en la fuente oficial al desarrollarla. Evita memorizar listas sin ejemplos; construye para cada derecho un caso FICTICIO con una vulneración y su vía de reclamo.
+Lee las normas constitucionales en su texto vigente y anota la fecha de consulta; el módulo no las cita de memoria. Ten a mano la jerarquía de fuentes del primer módulo y un cuaderno para esquematizar quién hace qué en el Estado.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-11-01"></a>
-- **11-01 · [Teoría general de los derechos fundamentales 📄](../clases/11/11-01.md)** — Presenta qué es un derecho fundamental, cómo se clasifican y cuál es su función, como marco para estudiar los derechos uno por uno.  
-  <sub>[← 10-17](modulo-10.md#clase-10-17) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-02 →](#clase-11-02)</sub>
+- **11-01 · [Concepto y clases de Constitución 📄](../clases/11/11-01.md)** — Define qué es una Constitución y presenta sus clases según distintos criterios (escrita o no escrita, rígida o flexible), para que sepas con qué criterios se la describe y se la compara.  
+  <sub>[← 10-15](modulo-10.md#clase-10-15) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-02 →](#clase-11-02)</sub>
 <a id="clase-11-02"></a>
-- **11-02 · [Tratados de derechos humanos, bloque de constitucionalidad y control de convencionalidad 📄](../clases/11/11-02.md)** — Explica qué lugar tienen los tratados de derechos humanos en el orden interno, presenta como tema discutido la idea de bloque de constitucionalidad y explica el control de convencionalidad.  
+- **11-02 · [Poder constituyente originario y derivado 📄](../clases/11/11-02.md)** — Enseña la diferencia entre el poder que crea una Constitución y el que la reforma, y por qué ese origen importa para su legitimidad.  
   <sub>[← 11-01](#clase-11-01) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-03 →](#clase-11-03)</sub>
 <a id="clase-11-03"></a>
-- **11-03 · [Titularidad y eficacia horizontal de los derechos 📄](../clases/11/11-03.md)** — Enseña quiénes son titulares de los derechos y cómo estos también obligan a particulares, no solo al Estado, con ejemplos FICTICIOS.  
+- **11-03 · [Supremacía constitucional y fuerza normativa 📄](../clases/11/11-03.md)** — Explica por qué la Constitución está sobre las demás normas y obliga a jueces y autoridades, y qué significa que tenga fuerza normativa directa.  
   <sub>[← 11-02](#clase-11-02) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-04 →](#clase-11-04)</sub>
 <a id="clase-11-04"></a>
-- **11-04 · [Limitaciones, regulación y afectación de derechos 📄](../clases/11/11-04.md)** — Explica cómo se pueden regular, limitar o afectar los derechos sin vaciarlos de contenido, y qué criterios sirven para controlar esos límites.  
+- **11-04 · [Historia constitucional de Chile 📄](../clases/11/11-04.md)** — Recorre las principales etapas constitucionales de Chile para entender de dónde viene el texto actual y por qué se discute tanto.  
   <sub>[← 11-03](#clase-11-03) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-05 →](#clase-11-05)</sub>
 <a id="clase-11-05"></a>
-- **11-05 · [Igualdad ante la ley y no discriminación 📄](../clases/11/11-05.md)** — Estudia la igualdad ante la ley y la prohibición de discriminar, diferenciando trato distinto justificado de discriminación arbitraria.  
+- **11-05 · [Proceso constituyente reciente y sus lecciones 📄](../clases/11/11-05.md)** — Revisa el proceso constituyente reciente de forma neutral y extrae lecciones sobre cómo se diseña, se debate y se vota una Constitución.  
   <sub>[← 11-04](#clase-11-04) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-06 →](#clase-11-06)</sub>
 <a id="clase-11-06"></a>
-- **11-06 · [Derecho a la vida y a la integridad 📄](../clases/11/11-06.md)** — Revisa el alcance de la protección de la vida y de la integridad física y psíquica, los conflictos que plantea y la vía para reclamarla cuando se vulnera; el contenido se verifica en la fuente oficial al desarrollar la clase.  
+- **11-06 · [Interpretación constitucional y sus métodos 📄](../clases/11/11-06.md)** — Compara los métodos para interpretar la Constitución y enseña a usarlos al analizar un problema concreto, con ejemplos FICTICIOS.  
   <sub>[← 11-05](#clase-11-05) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-07 →](#clase-11-07)</sub>
 <a id="clase-11-07"></a>
-- **11-07 · [Libertad personal y seguridad individual 📄](../clases/11/11-07.md)** — Explica el contenido de la libertad personal y la seguridad individual y sus garantías frente a detenciones y restricciones.  
+- **11-07 · [Bases de la institucionalidad 📄](../clases/11/11-07.md)** — Explica las bases de la institucionalidad que fija el texto constitucional: el Estado al servicio de la persona, la familia como núcleo de la sociedad, la soberanía y el deber de actuar dentro de la ley.  
   <sub>[← 11-06](#clase-11-06) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-08 →](#clase-11-08)</sub>
 <a id="clase-11-08"></a>
-- **11-08 · [Debido proceso y garantías penales constitucionales 📄](../clases/11/11-08.md)** — Presenta el debido proceso y las garantías penales de rango constitucional, como base para los procesos del Bloque D.  
+- **11-08 · [Principio de subsidiariedad y Estado social: modelos y debates 📄](../clases/11/11-08.md)** — Presenta de forma neutral los modelos y debates sobre el rol del Estado, entre subsidiariedad y Estado social, para que puedas razonar cada posición.  
   <sub>[← 11-07](#clase-11-07) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-09 →](#clase-11-09)</sub>
 <a id="clase-11-09"></a>
-- **11-09 · [Vida privada, honra e inviolabilidad del hogar 📄](../clases/11/11-09.md)** — Estudia la protección de la vida privada, la honra y el hogar frente a intromisiones del Estado y de particulares.  
+- **11-09 · [Dignidad de la persona y servicio del Estado 📄](../clases/11/11-09.md)** — Explica la dignidad de la persona como punto de partida y el mandato de que el Estado esté al servicio de las personas.  
   <sub>[← 11-08](#clase-11-08) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-10 →](#clase-11-10)</sub>
 <a id="clase-11-10"></a>
-- **11-10 · [Libertad de conciencia y de culto 📄](../clases/11/11-10.md)** — Explica la libertad de conciencia y de culto, sus límites y la convivencia entre creencias distintas en un Estado.  
+- **11-10 · [Estado de Derecho y principio de juridicidad 📄](../clases/11/11-10.md)** — Enseña que las autoridades deben actuar dentro de su competencia y con las formas legales, y cómo se aplica la juridicidad en casos cotidianos.  
   <sub>[← 11-09](#clase-11-09) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-11 →](#clase-11-11)</sub>
 <a id="clase-11-11"></a>
-- **11-11 · [Libertad de expresión y de información 📄](../clases/11/11-11.md)** — Compara la libertad de expresión y la de información, sus límites y el equilibrio con otros derechos como la honra.  
+- **11-11 · [Forma de Estado unitario y descentralización 📄](../clases/11/11-11.md)** — Compara el Estado unitario con otras formas, explica la descentralización y muestra cómo se reparte el poder entre lo nacional y lo regional.  
   <sub>[← 11-10](#clase-11-10) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-12 →](#clase-11-12)</sub>
 <a id="clase-11-12"></a>
-- **11-12 · [Derechos de reunión, asociación y petición 📄](../clases/11/11-12.md)** — Enseña los derechos de reunión, asociación y petición, y cómo se ejercen en la práctica dentro de los límites legales.  
+- **11-12 · [Soberanía, nacionalidad y ciudadanía 📄](../clases/11/11-12.md)** — Distingue soberanía, nacionalidad y ciudadanía, que suelen confundirse, y explica quién tiene cada condición y qué derechos conlleva.  
   <sub>[← 11-11](#clase-11-11) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-13 →](#clase-11-13)</sub>
 <a id="clase-11-13"></a>
-- **11-13 · [Libertad de enseñanza y derecho a la educación 📄](../clases/11/11-13.md)** — Estudia la libertad de enseñanza y el derecho a la educación, y cómo se equilibran familias, establecimientos y Estado.  
+- **11-13 · [Adquisición y pérdida de la nacionalidad: acción de reclamación 📄](../clases/11/11-13.md)** — Enseña cómo se adquiere y se pierde la nacionalidad y cómo funciona la acción para reclamar cuando se la desconoce.  
   <sub>[← 11-12](#clase-11-12) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-14 →](#clase-11-14)</sub>
 <a id="clase-11-14"></a>
-- **11-14 · [Derecho a la salud y a la seguridad social 📄](../clases/11/11-14.md)** — Explica el derecho a la salud y a la seguridad social, y qué tipo de protección jurídica se puede exigir en cada caso.  
+- **11-14 · [Reforma constitucional y sus límites 📄](../clases/11/11-14.md)** — Explica cómo y por qué se reforma la Constitución y qué límites tiene ese cambio, para distinguir una reforma válida de una que no lo es.  
   <sub>[← 11-13](#clase-11-13) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-15 →](#clase-11-15)</sub>
 <a id="clase-11-15"></a>
-- **11-15 · [Derecho de propiedad y expropiación 📄](../clases/11/11-15.md)** — Estudia el derecho de propiedad y la expropiación, con sus requisitos y garantías, para saber cuándo el Estado puede privar de un bien.  
+- **11-15 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/11/11-15.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 11-14](#clase-11-14) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-16 →](#clase-11-16)</sub>
 <a id="clase-11-16"></a>
-- **11-16 · [Libertad económica y orden público económico 📄](../clases/11/11-16.md)** — Explica la libertad económica y el orden público económico, y cómo se compatibilizan con la regulación del Estado.  
+- **11-16 · [Evaluación aplicada 📄](../clases/11/11-16.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 11-15](#clase-11-15) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-17 →](#clase-11-17)</sub>
 <a id="clase-11-17"></a>
-- **11-17 · [Derecho a vivir en un medio ambiente libre de contaminación 📄](../clases/11/11-17.md)** — Presenta el derecho a vivir en un medio ambiente libre de contaminación y cómo se protege, con vínculo al Bloque F.  
-  <sub>[← 11-16](#clase-11-16) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-18 →](#clase-11-18)</sub>
-<a id="clase-11-18"></a>
-- **11-18 · [Derechos de los pueblos indígenas 📄](../clases/11/11-18.md)** — Revisa los derechos de los pueblos indígenas desde el marco constitucional e internacional, verificando las fuentes oficiales al desarrollar la clase.  
-  <sub>[← 11-17](#clase-11-17) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-19 →](#clase-11-19)</sub>
-<a id="clase-11-19"></a>
-- **11-19 · [Recurso de protección 📄](../clases/11/11-19.md)** — Enseña qué es el recurso de protección, para qué derechos sirve y en qué situaciones puede usarse.  
-  <sub>[← 11-18](#clase-11-18) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-20 →](#clase-11-20)</sub>
-<a id="clase-11-20"></a>
-- **11-20 · [Procedimiento del recurso de protección: admisibilidad, prueba y sentencia 📄](../clases/11/11-20.md)** — Describe las etapas del recurso de protección: admisibilidad, prueba y sentencia, y los errores que llevan a que no prospere.  
-  <sub>[← 11-19](#clase-11-19) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-21 →](#clase-11-21)</sub>
-<a id="clase-11-21"></a>
-- **11-21 · [Amparo constitucional y acción de amparo económico 📄](../clases/11/11-21.md)** — Compara el amparo constitucional con el amparo económico, y explica cuándo corresponde cada uno frente a una privación de libertad o a una actividad empresarial.  
-  <sub>[← 11-20](#clase-11-20) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-22 →](#clase-11-22)</sub>
-<a id="clase-11-22"></a>
-- **11-22 · [Estados de excepción constitucional 📄](../clases/11/11-22.md)** — Explica qué son los estados de excepción, quién los declara y qué derechos pueden restringirse y con qué límites.  
-  <sub>[← 11-21](#clase-11-21) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-23 →](#clase-11-23)</sub>
-<a id="clase-11-23"></a>
-- **11-23 · [Tutela judicial efectiva y acceso a la justicia como derecho 📄](../clases/11/11-23.md)** — Estudia la tutela judicial efectiva y el acceso a la justicia como derecho, y qué obstáculos reales enfrentan las personas.  
-  <sub>[← 11-22](#clase-11-22) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-24 →](#clase-11-24)</sub>
-<a id="clase-11-24"></a>
-- **11-24 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/11/11-24.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 11-23](#clase-11-23) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-25 →](#clase-11-25)</sub>
-<a id="clase-11-25"></a>
-- **11-25 · [Evaluación aplicada 📄](../clases/11/11-25.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 11-24](#clase-11-24) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-26 →](#clase-11-26)</sub>
-<a id="clase-11-26"></a>
-- **11-26 · [Integración y control de vigencia 📄](../clases/11/11-26.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 11-25](#clase-11-25) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [12-01 →](modulo-12.md#clase-12-01)</sub>
+- **11-17 · [Integración y control de vigencia 📄](../clases/11/11-17.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 11-16](#clase-11-16) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [12-01 →](modulo-12.md#clase-12-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Eficacia horizontal
+### Supremacía constitucional
 
-Los derechos fundamentales no solo valen frente al Estado, también pueden exigirse en ciertas relaciones entre particulares. Piensa en una empresa FICTICIA que revisa los mensajes privados de un trabajador: entra en juego su vida privada.
+Significa que ninguna norma, ley o acto del Estado puede contradecir la Constitución. Es como la regla principal de un juego FICTICIO: todas las demás reglas deben ajustarse a ella.
 
-### Ponderación
+### Fuerza normativa
 
-Cuando dos derechos chocan, no se elimina uno: se pesan según las circunstancias. La libertad de expresión puede convivir con el derecho a la honra, y el caso concreto marca el equilibrio.
+La Constitución obliga por sí misma, no depende de una ley que la desarrolle. Sus mandatos pueden invocarse y exigirse ante los tribunales según los mecanismos que ella establece.
 
-### Contenido esencial y límites
+### Bases de la institucionalidad
 
-Todo derecho tiene un núcleo que no puede vaciarse y zonas que admiten limitación por ley. Limitar no es lo mismo que suprimir.
+Son los principios iniciales del orden estatal: la dignidad de la persona, el servicio del Estado a ella, la familia como núcleo, la soberanía y la legalidad. Funcionan como cimientos para interpretar el resto.
 
-### Garantías constitucionales
+### Estado unitario y descentralización
 
-Son las vías para hacer efectivos los derechos: el recurso de protección, el amparo y otras acciones. Un derecho sin garantía es una promesa sin herramienta.
+En un Estado unitario hay un solo centro de poder político, pero puede traspasar funciones a regiones y municipios. Piensa en una empresa FICTICIA con sucursales que deciden ciertas cosas, pero bajo una misma dirección.
 
-### Tutela judicial efectiva
+### Nacionalidad y ciudadanía
 
-Es el derecho a acudir a un tribunal, ser oído con garantías y obtener una respuesta fundada. Es la puerta de entrada a los demás derechos.
+La nacionalidad es el vínculo jurídico con el Estado; la ciudadanía es la capacidad de ejercer derechos políticos. No son lo mismo, y pueden adquirirse y perderse por causas distintas.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que un derecho es absoluto | Casi todos admiten límites razonables fijados por ley. Lo prohibido es vaciarlos. |
-| Pensar que solo obligan al Estado | Pueden exigirse también en ciertas relaciones entre privados, según el caso. |
-| Usar el recurso de protección para cualquier conflicto | Tiene un ámbito acotado de derechos y plazos propios, que se verifican en la fuente oficial. |
-| Confundir libertad de expresión con ausencia de responsabilidad | Se puede responder después por los abusos, según la ley. |
-| Suponer que la igualdad exige tratar todo igual | Exige no discriminar de forma arbitraria; a veces requiere trato diferenciado. |
-| Estudiar los derechos como lista aislada | Se entienden mejor comparando cómo chocan y cómo se ponderan. |
+| Pensar que la Constitución es solo política | Es una norma jurídica con fuerza obligatoria que se aplica en tribunales. |
+| Confundir nacionalidad con ciudadanía | La primera es el vínculo con el Estado; la segunda habilita para votar y ser elegido. Se rigen por reglas distintas. |
+| Creer que Estado unitario es lo mismo que centralismo total | Un Estado unitario puede descentralizar funciones y recursos; lo que mantiene es una sola soberanía. |
+| Opinar sobre el proceso constituyente sin fuentes | Debe estudiarse con documentos oficiales, no con impresiones. |
+| Leer los principios como simples adornos | Las bases de la institucionalidad orientan la interpretación del resto del texto. |
+| Citar un artículo de memoria | Se verifica en la fuente oficial vigente, con fecha de consulta. |
 
 ## ✅ Al terminar podrás
 
-- Explicarás qué son los derechos fundamentales, su titularidad y su eficacia horizontal.
-- Distinguirás núcleo esencial, limitación y suspensión de un derecho.
-- Identificarás qué derecho está en juego en un caso ficticio.
-- Ponderarás dos derechos en conflicto con argumentos ordenados.
-- Elegirás la acción constitucional adecuada para tutelar un derecho.
-- Reconocerás el alcance de la tutela judicial efectiva y del acceso a la justicia.
+- Definirás Constitución y distinguirás sus clases principales.
+- Explicarás la supremacía constitucional y la fuerza normativa con un ejemplo.
+- Describirás con neutralidad el proceso constituyente reciente y qué lecciones dejó.
+- Identificarás las bases de la institucionalidad y su función interpretativa.
+- Distinguirás Estado unitario y descentralización.
+- Diferenciarás nacionalidad y ciudadanía y sus formas de adquisición y pérdida.
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia primero la teoría general y luego cada derecho con una ficha de cuatro campos: contenido, límites, quién puede reclamar y por qué vía. Después, resuelve casos FICTICIOS breves: un medio de comunicación inventado, una escuela imaginaria, un vecino con una obra molesta. Para cada uno nombra el derecho en juego y la vía de reclamo.
+Haz un esquema de una página con el Estado de Chile: principios, forma de Estado, poderes y nacionalidad. Complétalo clase por clase. Luego lee, en el texto vigente de la Constitución, el capítulo de bases y el de nacionalidad y ciudadanía; subraya los verbos (obliga, garantiza, reconoce) y anota su significado.
 
-Reserva una sesión final para ponderación: elige dos derechos que chocan (por ejemplo, expresión y honra) y construye un argumento para cada lado antes de decidir. Utiliza el laboratorio para esos ejercicios y la evaluación de cierre para comprobar que puedes explicar las garantías. Los textos y plazos se verifican en la fuente oficial con fecha de consulta.
+Practica con dos ejercicios FICTICIOS: una ley inventada que contradice una regla básica (¿qué ocurre?) y un caso de nacionalidad de una persona imaginaria. Usa el laboratorio para repetirlos y la evaluación de cierre para comprobar que explicas la supremacía y distingues nacionalidad y ciudadanía. Verifica siempre el texto oficial en la Biblioteca del Congreso.
 
 ## 🏛️ Fuentes del módulo
 
@@ -185,11 +158,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Texto constitucional vigente y normas sobre garantías. |
-| [Tribunal Constitucional de Chile](https://www.tcchile.cl) | Jurisprudencia constitucional sobre derechos fundamentales. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Información sobre la tramitación de acciones constitucionales. |
-| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Informes y recursos sobre derechos humanos en Chile. |
-| [Oficina del Alto Comisionado de la ONU para los Derechos Humanos](https://www.ohchr.org) | Estándares internacionales sobre derechos humanos. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de la Constitución y de sus reformas. |
+| [Senado de la República](https://www.senado.cl) | Información oficial del Congreso y de los procesos constitucionales. |
+| [Cámara de Diputadas y Diputados](https://www.camara.cl) | Documentos de la Cámara sobre reformas constitucionales. |
+| [Tribunal Constitucional de Chile](https://www.tcchile.cl) | Jurisprudencia sobre supremacía y fuerza normativa. |
+| [Servicio Electoral](https://www.servel.cl) | Información oficial sobre ciudadanía y derechos políticos. |
 
 ## 🔗 Dónde encaja
 
@@ -197,7 +170,8 @@ Este módulo pertenece al [bloque B](../bloques/B/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 10 · Teoría de la Constitución y bases de la institucionalidad](modulo-10.md)
+- [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)
+- [Módulo 02 · Historia del Derecho](modulo-02.md)
 
 ## 📚 Clases
 
@@ -205,234 +179,154 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 11-01 | [Teoría general de los derechos fundamentales](../clases/11/11-01.md) | contenido | borrador |
-| 11-02 | [Tratados de derechos humanos, bloque de constitucionalidad y control de convencionalidad](../clases/11/11-02.md) | contenido | borrador |
-| 11-03 | [Titularidad y eficacia horizontal de los derechos](../clases/11/11-03.md) | contenido | borrador |
-| 11-04 | [Limitaciones, regulación y afectación de derechos](../clases/11/11-04.md) | contenido | borrador |
-| 11-05 | [Igualdad ante la ley y no discriminación](../clases/11/11-05.md) | contenido | borrador |
-| 11-06 | [Derecho a la vida y a la integridad](../clases/11/11-06.md) | contenido | borrador |
-| 11-07 | [Libertad personal y seguridad individual](../clases/11/11-07.md) | contenido | borrador |
-| 11-08 | [Debido proceso y garantías penales constitucionales](../clases/11/11-08.md) | contenido | borrador |
-| 11-09 | [Vida privada, honra e inviolabilidad del hogar](../clases/11/11-09.md) | contenido | borrador |
-| 11-10 | [Libertad de conciencia y de culto](../clases/11/11-10.md) | contenido | borrador |
-| 11-11 | [Libertad de expresión y de información](../clases/11/11-11.md) | contenido | borrador |
-| 11-12 | [Derechos de reunión, asociación y petición](../clases/11/11-12.md) | contenido | borrador |
-| 11-13 | [Libertad de enseñanza y derecho a la educación](../clases/11/11-13.md) | contenido | borrador |
-| 11-14 | [Derecho a la salud y a la seguridad social](../clases/11/11-14.md) | contenido | borrador |
-| 11-15 | [Derecho de propiedad y expropiación](../clases/11/11-15.md) | contenido | borrador |
-| 11-16 | [Libertad económica y orden público económico](../clases/11/11-16.md) | contenido | borrador |
-| 11-17 | [Derecho a vivir en un medio ambiente libre de contaminación](../clases/11/11-17.md) | contenido | borrador |
-| 11-18 | [Derechos de los pueblos indígenas](../clases/11/11-18.md) | contenido | borrador |
-| 11-19 | [Recurso de protección](../clases/11/11-19.md) | contenido | borrador |
-| 11-20 | [Procedimiento del recurso de protección: admisibilidad, prueba y sentencia](../clases/11/11-20.md) | contenido | borrador |
-| 11-21 | [Amparo constitucional y acción de amparo económico](../clases/11/11-21.md) | contenido | borrador |
-| 11-22 | [Estados de excepción constitucional](../clases/11/11-22.md) | contenido | borrador |
-| 11-23 | [Tutela judicial efectiva y acceso a la justicia como derecho](../clases/11/11-23.md) | contenido | borrador |
-| 11-24 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/11/11-24.md) | cierre | borrador |
-| 11-25 | [Evaluación aplicada](../clases/11/11-25.md) | cierre | borrador |
-| 11-26 | [Integración y control de vigencia](../clases/11/11-26.md) | cierre | borrador |
+| 11-01 | [Concepto y clases de Constitución](../clases/11/11-01.md) | contenido | borrador |
+| 11-02 | [Poder constituyente originario y derivado](../clases/11/11-02.md) | contenido | borrador |
+| 11-03 | [Supremacía constitucional y fuerza normativa](../clases/11/11-03.md) | contenido | borrador |
+| 11-04 | [Historia constitucional de Chile](../clases/11/11-04.md) | contenido | borrador |
+| 11-05 | [Proceso constituyente reciente y sus lecciones](../clases/11/11-05.md) | contenido | borrador |
+| 11-06 | [Interpretación constitucional y sus métodos](../clases/11/11-06.md) | contenido | borrador |
+| 11-07 | [Bases de la institucionalidad](../clases/11/11-07.md) | contenido | borrador |
+| 11-08 | [Principio de subsidiariedad y Estado social: modelos y debates](../clases/11/11-08.md) | contenido | borrador |
+| 11-09 | [Dignidad de la persona y servicio del Estado](../clases/11/11-09.md) | contenido | borrador |
+| 11-10 | [Estado de Derecho y principio de juridicidad](../clases/11/11-10.md) | contenido | borrador |
+| 11-11 | [Forma de Estado unitario y descentralización](../clases/11/11-11.md) | contenido | borrador |
+| 11-12 | [Soberanía, nacionalidad y ciudadanía](../clases/11/11-12.md) | contenido | borrador |
+| 11-13 | [Adquisición y pérdida de la nacionalidad: acción de reclamación](../clases/11/11-13.md) | contenido | borrador |
+| 11-14 | [Reforma constitucional y sus límites](../clases/11/11-14.md) | contenido | borrador |
+| 11-15 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/11/11-15.md) | cierre | borrador |
+| 11-16 | [Evaluación aplicada](../clases/11/11-16.md) | cierre | borrador |
+| 11-17 | [Integración y control de vigencia](../clases/11/11-17.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
-179 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
+111 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
 
-- **[acceso a la justicia y a las prestaciones](../../docs/glosarios/letra-a.md):** Poder llegar y ser efectivamente atendido.
-- **[acción de tutela](../../docs/glosarios/letra-a.md):** Reclamo judicial para pedir protección inmediata de un derecho.
-- **[acomodo razonable por creencias](../../docs/glosarios/letra-a.md):** Ajuste que permite cumplir un deber sin una carga excesiva sobre la conciencia.
-- **[actividad económica](../../docs/glosarios/letra-a.md):** Producir o intercambiar bienes y servicios.
-- **[acto arbitrario o ilegal](../../docs/glosarios/letra-a.md):** Una decisión que no tiene base en la ley o que es caprichosa e injusta.
-- **[admisibilidad](../../docs/glosarios/letra-a.md):** Control previo de requisitos formales antes de revisar el fondo.
-- **[admisibilidad del recurso de protección](../../docs/glosarios/letra-a.md):** La revisión inicial de si el reclamo cumple los requisitos básicos para ser analizado.
-- **[afectación de un derecho](../../docs/glosarios/letra-a.md):** Privar, perturbar o amenazar su ejercicio.
-- **[afectación directa a pueblos indígenas](../../docs/glosarios/letra-a.md):** Efecto específico de una medida sobre un pueblo, que activa la consulta.
-- **[amparo constitucional](../../docs/glosarios/letra-a.md):** Acción para pedir que se detenga una privación ilegal de la libertad personal.
-- **[amparo económico](../../docs/glosarios/letra-a.md):** Acción para reclamar cuando se vulnera la libertad de emprender o el Estado actúa sin respetar las reglas de la actividad económica.
+- **[acción de reclamación de nacionalidad](../../docs/glosarios/letra-a.md):** Reclamo ante la Corte Suprema de quien ha perdido o le han desconocido su nacionalidad.
+- **[acta constitucional](../../docs/glosarios/letra-a.md):** Norma de rango constitucional dictada en ciertos momentos históricos.
+- **[adquisición de la nacionalidad](../../docs/glosarios/letra-a.md):** La forma en que una persona pasa a ser chilena.
 - **[anclaje](../../docs/glosarios/letra-a.md):** Quedarse pegado a la primera cifra o respuesta vista.
+- **[apreciar como jurado](../../docs/glosarios/letra-a.md):** Valorar los hechos en conciencia, con mayor libertad que la prueba legal.
 - **[apremio ilegítimo](../../docs/glosarios/letra-a.md):** Presión o trato prohibido ejercido sobre una persona.
 - **[arbitrariedad](../../docs/glosarios/letra-a.md):** Decidir sin razón o justificación, aunque se tenga poder para hacerlo.
-- **[arbitrariedad e ilegalidad](../../docs/glosarios/letra-a.md):** Actuar sin razón suficiente, por capricho, o contra la norma.
-- **[área de desarrollo indígena](../../docs/glosarios/letra-a.md):** Zona definida por la autoridad para fines de desarrollo de pueblos indígenas.
-- **[arresto y detención](../../docs/glosarios/letra-a.md):** Privaciones de libertad ordenadas o practicadas según la ley.
-- **[atributos del dominio](../../docs/glosarios/letra-a.md):** Las facultades de usar, gozar y disponer de una cosa.
-- **[auto acordado](../../docs/glosarios/letra-a.md):** Normas de funcionamiento que los propios tribunales superiores dictan para tramitar ciertos procesos.
-- **[autoidentificación indígena](../../docs/glosarios/letra-a.md):** La conciencia de pertenecer a un pueblo indígena.
-- **[autonomía privada](../../docs/glosarios/letra-a.md):** La libertad de las personas para organizar sus propias relaciones.
-- **[bloque de constitucionalidad](../../docs/glosarios/letra-b.md):** Conjunto de normas, incluidas algunas de tratados de derechos humanos, que se usan junto a la Constitución para juzgar leyes y actos.
-- **[categoría protegida](../../docs/glosarios/letra-c.md):** Motivo de discriminación que la ley menciona especialmente.
-- **[censura previa](../../docs/glosarios/letra-c.md):** Que una autoridad revise y prohíba un contenido antes de que se publique.
-- **[cobertura](../../docs/glosarios/letra-c.md):** La parte que el sistema o seguro financia.
-- **[colisión de derechos](../../docs/glosarios/letra-c.md):** Choque entre derechos de personas distintas.
-- **[comisión especial](../../docs/glosarios/letra-c.md):** Órgano creado para juzgar un caso o a personas determinadas, lo que está prohibido.
-- **[comunicación privada](../../docs/glosarios/letra-c.md):** Mensaje dirigido a destinatarios determinados.
-- **[confesión religiosa](../../docs/glosarios/letra-c.md):** Comunidad organizada en torno a una fe.
-- **[confirmación selectiva](../../docs/glosarios/letra-c.md):** Buscar solo lo que apoya la propia idea.
-- **[contaminación de materiales](../../docs/glosarios/letra-c.md):** Que un error se copie a las fichas, mapas o resúmenes hechos a partir de él.
-- **[contaminante](../../docs/glosarios/letra-c.md):** Elemento o energía que puede poner en riesgo a las personas o al ambiente.
-- **[contenido esencial de los derechos](../../docs/glosarios/letra-c.md):** El núcleo mínimo de un derecho que la ley no puede tocar.
-- **[control de convencionalidad](../../docs/glosarios/letra-c.md):** Revisar que las leyes y actos internos respeten los tratados de derechos humanos, especialmente la Convención Americana.
-- **[cotización obligatoria](../../docs/glosarios/letra-c.md):** Aporte que la ley puede exigir para financiar salud u otra protección social.
-- **[creencia](../../docs/glosarios/letra-c.md):** Convicción religiosa o filosófica.
-- **[culto](../../docs/glosarios/letra-c.md):** Actos de adoración o práctica religiosa.
-- **[cumplimiento de la decisión](../../docs/glosarios/letra-c.md):** Que lo resuelto se ejecute.
-- **[deber de protección del Estado](../../docs/glosarios/letra-d.md):** Obligación de actuar frente a riesgos conocidos para los derechos.
-- **[debido proceso](../../docs/glosarios/letra-d.md):** Es el derecho a un juicio justo, con un juez imparcial, derecho a defenderse y reglas conocidas de antemano.
-- **[defectos de forma subsanables](../../docs/glosarios/letra-d.md):** Errores formales que se pueden corregir.
-- **[defensa jurídica](../../docs/glosarios/letra-d.md):** La asistencia e intervención de un abogado.
-- **[defensa oral](../../docs/glosarios/letra-d.md):** Explicar un trabajo sin apuntes y responder preguntas.
-- **[derecho a la educación](../../docs/glosarios/letra-d.md):** El derecho de toda persona a estudiar y a que el Estado asegure ese acceso.
-- **[derecho a la protección de la salud](../../docs/glosarios/letra-d.md):** Acceso a acciones para promover, proteger, recuperar y rehabilitar la salud.
-- **[derecho a la salud](../../docs/glosarios/letra-d.md):** El derecho a proteger la salud y a recibir atención sanitaria.
-- **[derecho a la vida](../../docs/glosarios/letra-d.md):** El derecho a que nadie atente contra tu vida y a vivir con protección del Estado.
-- **[derecho a un medio ambiente libre de contaminación](../../docs/glosarios/letra-d.md):** El derecho a vivir en un entorno limpio y sano.
-- **[derecho de asociación](../../docs/glosarios/letra-d.md):** El derecho a formar organizaciones como clubes, sindicatos o fundaciones sin pedir permiso previo.
-- **[derecho de petición](../../docs/glosarios/letra-d.md):** El derecho a pedir algo a las autoridades y a recibir respuesta.
-- **[derecho de propiedad](../../docs/glosarios/letra-d.md):** El derecho a ser dueño de bienes y a que no se los quiten sin una causa legal y compensación.
-- **[derecho de reunión](../../docs/glosarios/letra-d.md):** El derecho a juntarse pacíficamente con otras personas.
-- **[derecho prestacional](../../docs/glosarios/letra-d.md):** El que exige acciones y recursos del Estado.
-- **[derechos civiles y políticos](../../docs/glosarios/letra-d.md):** Libertades personales y de participación, como expresarse, circular libremente o votar.
-- **[derechos económicos, sociales y culturales](../../docs/glosarios/letra-d.md):** Derechos como la salud, la educación o el trabajo, que requieren que el Estado ofrezca prestaciones.
-- **[derechos fundamentales](../../docs/glosarios/letra-d.md):** Los derechos básicos de toda persona, reconocidos por la Constitución, que el Estado debe respetar y proteger.
-- **[discriminación arbitraria](../../docs/glosarios/letra-d.md):** Es tratar peor a una persona sin justificación razonable por su sexo, origen, edad u otra característica.
-- **[disolución de una organización](../../docs/glosarios/letra-d.md):** Término forzado o voluntario de una asociación según las reglas.
-- **[disparador de actualización](../../docs/glosarios/letra-d.md):** Un suceso que obliga a volver a revisar lo concluido.
-- **[dispersión de una manifestación](../../docs/glosarios/letra-d.md):** Término de una concentración por intervención de la autoridad.
-- **[efecto mediato de los derechos](../../docs/glosarios/letra-e.md):** Que obliguen entre particulares a través de las leyes y su interpretación.
-- **[eficacia horizontal de los derechos](../../docs/glosarios/letra-e.md):** La idea de que los derechos también se deben respetar entre particulares, y no solo frente al Estado.
-- **[eficacia vertical de los derechos](../../docs/glosarios/letra-e.md):** La obligación de respetarlos frente al Estado.
-- **[estado de asamblea](../../docs/glosarios/letra-e.md):** Régimen de excepción para tiempos de guerra exterior.
-- **[estado de catástrofe](../../docs/glosarios/letra-e.md):** Régimen de excepción que se declara ante una calamidad pública, como un terremoto.
-- **[estado de emergencia](../../docs/glosarios/letra-e.md):** Régimen de excepción ante grave alteración del orden público o daño a la seguridad de la nación.
-- **[estado de excepción](../../docs/glosarios/letra-e.md):** Régimen especial que permite al gobierno restringir ciertos derechos ante una emergencia grave.
-- **[estado de sitio](../../docs/glosarios/letra-e.md):** Régimen de excepción para casos de guerra interna o conmoción grave.
-- **[estado diario](../../docs/glosarios/letra-e.md):** Lista diaria de resoluciones que sirve como forma de notificación.
-- **[Estado empresario](../../docs/glosarios/letra-e.md):** El Estado cuando desarrolla actividades empresariales.
-- **[estados de excepción constitucional](../../docs/glosarios/letra-e.md):** Situaciones graves, como guerra o catástrofe, en que la Constitución permite restringir temporalmente algunos derechos.
-- **[expectativa de reserva](../../docs/glosarios/letra-e.md):** Esperanza razonable de no ser observado.
-- **[expropiación](../../docs/glosarios/letra-e.md):** Cuando el Estado toma una propiedad privada por razones de interés público y debe pagar una indemnización.
-- **[fuente emisora](../../docs/glosarios/letra-f.md):** El origen de una emisión contaminante.
-- **[función social de la propiedad](../../docs/glosarios/letra-f.md):** Que el dominio puede tener límites cuando el interés de la comunidad lo exige.
+- **[Asamblea constituyente](../../docs/glosarios/letra-a.md):** Un grupo de personas elegidas para redactar una Constitución nueva.
+- **[autonomía](../../docs/glosarios/letra-a.md):** La capacidad de darse reglas a sí mismo.
+- **[avecindamiento](../../docs/glosarios/letra-a.md):** Residencia en Chile cumplida según las reglas.
+- **[bases de la institucionalidad](../../docs/glosarios/letra-b.md):** Los principios fundamentales con que la Constitución describe cómo es el Estado y cómo debe actuar.
+- **[bases institucionales del proceso constituyente](../../docs/glosarios/letra-b.md):** Contenidos mínimos que la propuesta de Constitución debía respetar.
+- **[carta de nacionalización](../../docs/glosarios/letra-c.md):** Documento que reconoce como chilena a una persona extranjera que cumplió los requisitos para ello.
+- **[centralización](../../docs/glosarios/letra-c.md):** Concentrar las decisiones en los órganos centrales.
+- **[ciudadanía](../../docs/glosarios/letra-c.md):** La condición que permite votar y ser elegido para cargos públicos.
+- **[cláusula intangible](../../docs/glosarios/letra-c.md):** Disposición que la propia Constitución declara imposible de reformar.
+- **[cláusula pétrea](../../docs/glosarios/letra-c.md):** Una parte de la Constitución que no se puede cambiar.
+- **[Comisión Experta](../../docs/glosarios/letra-c.md):** Órgano del segundo proceso constituyente chileno que preparó un anteproyecto.
+- **[Comité Técnico de Admisibilidad](../../docs/glosarios/letra-c.md):** Órgano del segundo proceso constituyente que resolvía reclamos sobre normas contrarias a las bases.
+- **[Consejo Constitucional](../../docs/glosarios/letra-c.md):** Órgano electo del segundo proceso constituyente chileno que discutió y aprobó una propuesta.
+- **[Constitución en sentido formal](../../docs/glosarios/letra-c.md):** El texto aprobado y reformado mediante un procedimiento especial.
+- **[Constitución en sentido material](../../docs/glosarios/letra-c.md):** Las reglas fundamentales de un Estado, estén donde estén.
+- **[Constitución material y formal](../../docs/glosarios/letra-c.md):** La formal es el documento escrito; la material es el conjunto de reglas y prácticas que de verdad organizan el poder, estén o no en ese documento.
+- **[Constitución rígida y flexible](../../docs/glosarios/letra-c.md):** Una Constitución es rígida si cambiarla exige un trámite más difícil que el de una ley común, y flexible si se cambia igual que una ley.
+- **[convencional constituyente](../../docs/glosarios/letra-c.md):** Integrante de la convención elegida para redactar una Constitución.
+- **[delegación presidencial](../../docs/glosarios/letra-d.md):** Representación del Presidente en el territorio.
+- **[derecho a sufragio](../../docs/glosarios/letra-d.md):** El derecho a votar en las elecciones y consultas.
+- **[derechos sociales](../../docs/glosarios/letra-d.md):** Derechos como salud, educación y seguridad social.
+- **[desactualización](../../docs/glosarios/letra-d.md):** Presentar como vigente una regla modificada o ya cumplida.
+- **[descentralización](../../docs/glosarios/letra-d.md):** Traspasar poder y recursos desde el gobierno central a gobiernos más cercanos a la gente.
+- **[desconcentración](../../docs/glosarios/letra-d.md):** Traspasar funciones a órganos del mismo servicio en el territorio u otro nivel interno.
+- **[dignidad humana](../../docs/glosarios/letra-d.md):** El valor de cada persona, que impide tratarla solo como un medio.
+- **[disparador de revisión](../../docs/glosarios/letra-d.md):** Hecho que obliga a volver a verificar.
+- **[eficacia directa de la Constitución](../../docs/glosarios/letra-e.md):** Poder invocarla sin esperar una ley que la desarrolle.
+- **[Estado de Derecho](../../docs/glosarios/letra-e.md):** Un Estado donde todos, también las autoridades, deben respetar la ley y sus actos pueden ser controlados.
+- **[Estado federal](../../docs/glosarios/letra-e.md):** País formado por varias unidades con gobierno y leyes propias que comparten un gobierno nacional.
+- **[Estado liberal clásico](../../docs/glosarios/letra-e.md):** Modelo de Estado con funciones limitadas.
+- **[Estado social](../../docs/glosarios/letra-e.md):** Modelo en que el Estado asume responsabilidades para asegurar derechos sociales.
+- **[Estado unitario](../../docs/glosarios/letra-e.md):** País con un solo gobierno central que manda en todo el territorio, aunque delegue tareas a regiones y comunas.
+- **[expediente](../../docs/glosarios/letra-e.md):** Conjunto ordenado de escritos y actuaciones de un asunto.
+- **[Fondo Común Municipal](../../docs/glosarios/letra-f.md):** Mecanismo que redistribuye recursos entre las comunas.
+- **[forma del acto jurídico](../../docs/glosarios/letra-f.md):** Los requisitos externos para que un acto valga.
+- **[fuerza normativa de la Constitución](../../docs/glosarios/letra-f.md):** Que la Constitución no es solo una declaración de principios: obliga de verdad a las autoridades y a las personas.
 - **[garantías constitucionales](../../docs/glosarios/letra-g.md):** Los mecanismos y protecciones que aseguran que los derechos de la Constitución se respeten.
-- **[garantías penales constitucionales](../../docs/glosarios/letra-g.md):** Reglas básicas que protegen a quien es investigado o acusado de un delito, como la presunción de inocencia.
-- **[gratuidad educacional financiada por el Estado](../../docs/glosarios/letra-g.md):** Sistema de enseñanza que paga el Estado.
-- **[gravamen especial](../../docs/glosarios/letra-g.md):** Carga que recae sobre un sector o una zona en particular.
-- **[gravedad de un defecto](../../docs/glosarios/letra-g.md):** Cuánto afecta un error a la conclusión.
-- **[honra](../../docs/glosarios/letra-h.md):** La buena fama y la dignidad de una persona frente a los demás.
-- **[igualdad ante la ley](../../docs/glosarios/letra-i.md):** Principio de que la ley no puede tratar distinto a las personas sin una razón justificada.
-- **[incitación](../../docs/glosarios/letra-i.md):** Llamar a actuar de modo ilícito o violento.
-- **[incomunicación](../../docs/glosarios/letra-i.md):** Restricción de los contactos de una persona detenida.
-- **[indefensión](../../docs/glosarios/letra-i.md):** Situación en que alguien no pudo defenderse.
-- **[indemnización expropiatoria](../../docs/glosarios/letra-i.md):** El pago que recibe el dueño cuando el Estado le quita un bien por razones de interés público.
-- **[informe en derecho y técnico](../../docs/glosarios/letra-i.md):** Documento que responde una consulta para que alguien decida.
-- **[instituciones representativas indígenas](../../docs/glosarios/letra-i.md):** Las que el propio pueblo reconoce como suyas.
+- **[grupos intermedios](../../docs/glosarios/letra-g.md):** Organizaciones que están entre la persona y el Estado.
+- **[hecho relevante](../../docs/glosarios/letra-h.md):** El hecho que, si cambiara, podría cambiar la solución del caso.
+- **[insistencia del Congreso](../../docs/glosarios/letra-i.md):** Nueva aprobación de las Cámaras frente a una objeción, con mayoría reforzada.
+- **[instrumentalización de la persona](../../docs/glosarios/letra-i.md):** Usar a alguien solo como medio para un fin.
 - **[integración del Derecho](../../docs/glosarios/letra-i.md):** Llenar un vacío cuando no hay regla para un caso.
-- **[integridad física](../../docs/glosarios/letra-i.md):** El resguardo del cuerpo y la salud.
-- **[integridad psíquica](../../docs/glosarios/letra-i.md):** La protección de la mente y la estabilidad emocional.
-- **[intercepción de comunicaciones](../../docs/glosarios/letra-i.md):** Captar una comunicación ajena.
-- **[interés actual](../../docs/glosarios/letra-i.md):** Que quien reclama esté afectado en el presente.
+- **[interpretación auténtica](../../docs/glosarios/letra-i.md):** La que hace el propio legislador, con fuerza para todos.
 - **[interpretación conforme a la Constitución](../../docs/glosarios/letra-i.md):** Entre dos lecturas de una norma, preferir la que respeta la Constitución.
-- **[intimación de la orden](../../docs/glosarios/letra-i.md):** Comunicarle formalmente a la persona la orden que se ejecuta.
-- **[inviolabilidad de las comunicaciones](../../docs/glosarios/letra-i.md):** Que nadie puede abrir ni intervenir tus cartas, llamadas o mensajes sin respaldo legal.
-- **[inviolabilidad del hogar](../../docs/glosarios/letra-i.md):** Que nadie puede entrar a tu casa ni revisarla sin una causa legal.
-- **[juez imparcial](../../docs/glosarios/letra-j.md):** Juez sin interés ni prejuicio en el caso.
-- **[juez natural](../../docs/glosarios/letra-j.md):** El derecho a ser juzgado por el tribunal que la ley fijó antes, no por uno creado para el caso.
+- **[interpretación constitucional](../../docs/glosarios/letra-i.md):** Los métodos para entender qué significa una norma de la Constitución, que suele ser más abierta que una ley.
+- **[interpretación jurídica](../../docs/glosarios/letra-i.md):** Atribuir sentido a una norma para aplicarla, mirando palabras, historia, contexto y finalidad.
+- **[investidura regular](../../docs/glosarios/letra-i.md):** Haber llegado al cargo conforme a las reglas.
+- **[jerarquía de las normas](../../docs/glosarios/letra-j.md):** El orden de importancia de las normas: si dos chocan, gana la de rango superior.
+- **[legalidad](../../docs/glosarios/letra-l.md):** Actuar conforme a la ley y solo cuando ella lo permite.
 - **[legitimación](../../docs/glosarios/letra-l.md):** Quién puede actuar en un asunto.
-- **[ley orgánica de los estados de excepción](../../docs/glosarios/letra-l.md):** La que regula en detalle los estados de excepción constitucional.
-- **[libertad de conciencia](../../docs/glosarios/letra-l.md):** Capacidad de formar y seguir convicciones propias.
-- **[libertad de culto](../../docs/glosarios/letra-l.md):** El derecho a practicar la religión que uno elija, o a no practicar ninguna.
-- **[libertad de expresión](../../docs/glosarios/letra-l.md):** El derecho a decir y publicar lo que piensas sin censura previa, respondiendo después por abusos.
-- **[libertad de información](../../docs/glosarios/letra-l.md):** El derecho a buscar, recibir y difundir información y noticias.
-- **[libertad de no asociarse](../../docs/glosarios/letra-l.md):** Derecho a no pertenecer a una organización.
-- **[libertad de opinión](../../docs/glosarios/letra-l.md):** Poder expresar juicios e ideas.
-- **[libertad de reunión](../../docs/glosarios/letra-l.md):** Juntarse temporalmente con otros con un fin común.
-- **[libertad de trabajo](../../docs/glosarios/letra-l.md):** El derecho a elegir y ejercer un trabajo sin imposiciones indebidas.
-- **[libertad personal](../../docs/glosarios/letra-l.md):** El derecho a moverse libremente y a no ser detenido sin razón legal.
-- **[limitación a la propiedad](../../docs/glosarios/letra-l.md):** Una restricción legal sobre lo que el dueño puede hacer con su bien, sin quitárselo.
-- **[limitación de un derecho](../../docs/glosarios/letra-l.md):** Norma que recorta o condiciona el ejercicio de un derecho.
-- **[lugar de uso público](../../docs/glosarios/letra-l.md):** Plazas, calles y otros espacios abiertos a todos.
-- **[manifestación de creencias](../../docs/glosarios/letra-m.md):** La expresión exterior de lo que se cree.
-- **[matrícula y su cancelación](../../docs/glosarios/letra-m.md):** Vínculo de un estudiante con un colegio y su término.
-- **[medida de alcance particular](../../docs/glosarios/letra-m.md):** La que recae sobre personas determinadas.
-- **[medio de comunicación social](../../docs/glosarios/letra-m.md):** Soporte estable y periódico destinado al público.
-- **[neutralidad religiosa del Estado](../../docs/glosarios/letra-n.md):** Que el Estado trate las creencias sin preferir ni hostilizar ninguna.
-- **[norma de calidad y de emisión](../../docs/glosarios/letra-n.md):** Reglas que fijan niveles admisibles en el ambiente o en lo que se descarga.
-- **[obligado por un derecho](../../docs/glosarios/letra-o.md):** Quien debe respetarlo, protegerlo o cumplirlo.
-- **[obligatoriedad escolar](../../docs/glosarios/letra-o.md):** El deber de cursar un nivel de enseñanza.
-- **[orden de no innovar](../../docs/glosarios/letra-o.md):** Una orden del tribunal para que nada cambie mientras se resuelve el caso.
-- **[orden público económico](../../docs/glosarios/letra-o.md):** Las reglas con que la Constitución y la ley organizan la economía y limitan la actuación del Estado y de los privados.
+- **[legitimidad](../../docs/glosarios/letra-l.md):** Las razones por las que se considera justificado que alguien mande y otros obedezcan.
+- **[límite formal a la reforma](../../docs/glosarios/letra-l.md):** Exigencia sobre cómo debe hacerse una reforma constitucional.
+- **[límite material a la reforma](../../docs/glosarios/letra-l.md):** Exigencia sobre qué puede o no contener una reforma constitucional.
+- **[mapa de dependencias](../../docs/glosarios/letra-m.md):** Esquema que muestra qué conclusiones se apoyan en qué normas.
+- **[motivación](../../docs/glosarios/letra-m.md):** Las razones de hecho y de derecho que justifican una decisión.
+- **[nación](../../docs/glosarios/letra-n.md):** El conjunto de personas en que reside la soberanía según la Constitución.
+- **[nacionalidad](../../docs/glosarios/letra-n.md):** El vínculo jurídico de una persona con un país, que le da derechos y deberes especiales.
+- **[nacionalidad por ius soli y ius sanguinis](../../docs/glosarios/letra-n.md):** Dos formas de ser chileno: por nacer en el territorio o por ser hijo de chilenos.
+- **[nivel de logro](../../docs/glosarios/letra-n.md):** El grado de dominio que se demostró.
+- **[norma aplicable](../../docs/glosarios/letra-n.md):** La disposición que responde la pregunta del caso.
+- **[parlamentarios en ejercicio](../../docs/glosarios/letra-p.md):** Quienes ocupan efectivamente el cargo, base para calcular ciertas mayorías.
+- **[parte dogmática de la Constitución](../../docs/glosarios/letra-p.md):** Los principios, derechos y deberes que consagra.
+- **[parte orgánica de la Constitución](../../docs/glosarios/letra-p.md):** Las reglas sobre los órganos del Estado y sus atribuciones.
+- **[pena aflictiva](../../docs/glosarios/letra-p.md):** Categoría de penas graves que afecta la ciudadanía.
 - **[pendiente de verificar](../../docs/glosarios/letra-p.md):** Un dato que no se pudo comprobar y se declara así.
-- **[perturbación de un derecho](../../docs/glosarios/letra-p.md):** Alteración o molestia en su ejercicio.
-- **[plazo crítico](../../docs/glosarios/letra-p.md):** El plazo que vence primero o cuya pérdida no tiene remedio.
-- **[plazo razonable](../../docs/glosarios/letra-p.md):** Una duración que no sea excesiva.
-- **[pluralismo](../../docs/glosarios/letra-p.md):** Diversidad de voces y posiciones.
-- **[prestaciones básicas uniformes](../../docs/glosarios/letra-p.md):** El mínimo común de beneficios que el Estado debe orientarse a garantizar.
-- **[presunción de derecho](../../docs/glosarios/letra-p.md):** La que no admite prueba en contrario.
-- **[principio de contradicción](../../docs/glosarios/letra-p.md):** Derecho a responder lo que la otra parte afirma y prueba.
-- **[principio de proporcionalidad](../../docs/glosarios/letra-p.md):** Que una restricción de un derecho debe ser adecuada, necesaria y razonable frente al fin que busca.
-- **[priorizar](../../docs/glosarios/letra-p.md):** Ordenar las tareas según el daño posible y el plazo.
+- **[pérdida de la ciudadanía](../../docs/glosarios/letra-p.md):** Que una persona deja de poder votar y ser elegida por una causa que fija la Constitución.
+- **[pérdida de la nacionalidad](../../docs/glosarios/letra-p.md):** Extinción del vínculo de nacionalidad por causales determinadas.
+- **[plebiscito constitucional](../../docs/glosarios/letra-p.md):** Votación en que la ciudadanía aprueba o rechaza un texto de Constitución o una reforma importante.
+- **[plebiscito de salida](../../docs/glosarios/letra-p.md):** Votación final para aprobar o rechazar una propuesta de Constitución.
+- **[poder constituyente derivado](../../docs/glosarios/letra-p.md):** La facultad de cambiar la Constitución siguiendo las reglas que ella misma establece, como las votaciones y mayorías exigidas.
+- **[poder constituyente originario](../../docs/glosarios/letra-p.md):** La fuerza que crea una Constitución nueva desde cero, sin depender de reglas anteriores. Se entiende que nace del pueblo.
+- **[presidencialismo](../../docs/glosarios/letra-p.md):** El presidente gobierna con independencia del Congreso.
+- **[principio de juridicidad](../../docs/glosarios/letra-p.md):** Los órganos del Estado solo pueden hacer lo que la ley les permite y deben actuar dentro de sus competencias.
+- **[principio de subsidiariedad](../../docs/glosarios/letra-p.md):** Idea de que el Estado debe intervenir sobre todo cuando las personas o grupos no pueden hacerlo por sí mismos.
+- **[principio de unidad de la Constitución](../../docs/glosarios/letra-p.md):** La Constitución se lee como un todo coherente.
 - **[privación o desconocimiento de la nacionalidad](../../docs/glosarios/letra-p.md):** Acto de autoridad que quita o niega la nacionalidad chilena.
-- **[procedimiento breve y sumario](../../docs/glosarios/letra-p.md):** Trámite rápido y simple.
-- **[prohibición de tortura y tratos crueles](../../docs/glosarios/letra-p.md):** Está prohibido torturar y dar tratos crueles o degradantes a cualquier persona, sin excepciones.
-- **[prórroga](../../docs/glosarios/letra-p.md):** Extensión de un plazo o de la vigencia de una medida.
-- **[proselitismo](../../docs/glosarios/letra-p.md):** Intentar convencer a otros de las propias ideas o fe.
-- **[pueblos indígenas](../../docs/glosarios/letra-p.md):** Comunidades originarias que existían antes del Estado y tienen una cultura e identidad propias.
-- **[recurrente y recurrido](../../docs/glosarios/letra-r.md):** Quien interpone la acción o recurso y aquel contra quien se dirige.
-- **[recurso de amparo](../../docs/glosarios/letra-r.md):** Solicitud urgente a un tribunal para que ordene liberar a quien está detenido o amenazado en su libertad sin respaldo legal.
-- **[recurso de protección](../../docs/glosarios/letra-r.md):** Acción rápida ante la Corte de Apelaciones para proteger derechos constitucionales amenazados o vulnerados por un acto ilegal o arbitrario.
-- **[recurso efectivo](../../docs/glosarios/letra-r.md):** Vía capaz de reparar de verdad una vulneración.
-- **[recurso subsidiario](../../docs/glosarios/letra-r.md):** El que se pide para el caso de que el principal sea rechazado.
+- **[problema jurídico](../../docs/glosarios/letra-p.md):** Lo que hay que decidir, dicho en una pregunta.
+- **[prueba de inversión](../../docs/glosarios/letra-p.md):** Cambiar un dato del caso para ver si el razonamiento se sostiene.
+- **[pueblo](../../docs/glosarios/letra-p.md):** Quienes ejercen la soberanía mediante plebiscitos y elecciones.
+- **[quórum calificado](../../docs/glosarios/letra-q.md):** Mayoría especial que exige más votos que la simple para aprobar ciertas leyes.
 - **[reforma](../../docs/glosarios/letra-r.md):** Cambio formal de un texto siguiendo el procedimiento previsto.
-- **[registro público](../../docs/glosarios/letra-r.md):** Constancia oficial abierta a consulta, como la de personas detenidas.
-- **[regulación de un derecho](../../docs/glosarios/letra-r.md):** Norma que ordena la forma de ejercerlo.
-- **[relación de poder](../../docs/glosarios/letra-r.md):** Desigualdad que permite a una parte imponer condiciones.
-- **[requisición](../../docs/glosarios/letra-r.md):** Toma de bienes por la autoridad en situaciones excepcionales.
-- **[reserva de información](../../docs/glosarios/letra-r.md):** Restricción de acceso para proteger personas o asuntos.
-- **[reserva de ley](../../docs/glosarios/letra-r.md):** Que ciertos temas, como limitar derechos, solo puede decidirlos el legislador y no una autoridad por decreto.
-- **[resolución en cuenta](../../docs/glosarios/letra-r.md):** Decidir sin escuchar alegatos.
-- **[responsabilidad ulterior](../../docs/glosarios/letra-r.md):** Responder por un abuso después de difundir algo, sin censura previa.
-- **[restablecer el imperio del derecho](../../docs/glosarios/letra-r.md):** Volver la situación a lo que el derecho permite.
-- **[restricción ambiental a derechos](../../docs/glosarios/letra-r.md):** Limitación legal de otros derechos para proteger el ambiente.
-- **[riesgo](../../docs/glosarios/letra-r.md):** Algo que puede salir mal.
-- **[riesgo vital](../../docs/glosarios/letra-r.md):** Peligro inminente para la vida.
+- **[reforma constitucional](../../docs/glosarios/letra-r.md):** Cambio formal al texto de la Constitución, aprobado con mayorías especiales.
+- **[régimen militar en Chile](../../docs/glosarios/letra-r.md):** El gobierno ejercido por las Fuerzas Armadas tras el golpe de Estado.
+- **[régimen parlamentario](../../docs/glosarios/letra-r.md):** El gobierno depende del respaldo del Parlamento.
+- **[régimen presidencial](../../docs/glosarios/letra-r.md):** Sistema donde el Presidente es a la vez jefe de Estado y de gobierno y no depende de la confianza del Congreso para seguir en el cargo.
+- **[reglamento constitucional](../../docs/glosarios/letra-r.md):** Un texto provisorio que organiza el poder, propio de los comienzos republicanos.
+- **[república democrática](../../docs/glosarios/letra-r.md):** Forma de gobierno donde las autoridades son elegidas y el poder se ejerce en nombre del pueblo.
+- **[residencia definitiva](../../docs/glosarios/letra-r.md):** Permiso para vivir en Chile de forma indefinida.
 - **[rúbrica](../../docs/glosarios/letra-r.md):** Una tabla de criterios y puntajes para corregir.
-- **[seguridad individual](../../docs/glosarios/letra-s.md):** La protección de que nadie sea arrestado ni preso de forma arbitraria y de conocer las razones.
-- **[sentencia fundada](../../docs/glosarios/letra-s.md):** Fallo que explica sus razones a partir del proceso.
-- **[síntesis](../../docs/glosarios/letra-s.md):** Resumen hecho con criterio.
-- **[sistema de salud](../../docs/glosarios/letra-s.md):** El régimen público o privado en que una persona se atiende.
-- **[sostenedor y proyecto educativo](../../docs/glosarios/letra-s.md):** Quien mantiene un establecimiento y la orientación que este declara.
-- **[supervigilancia](../../docs/glosarios/letra-s.md):** Control estatal sobre cómo se ejerce un derecho o funciona una actividad.
-- **[suspensión](../../docs/glosarios/letra-s.md):** Interrupción temporal de un derecho, plazo, acto o procedimiento.
-- **[término de comparación](../../docs/glosarios/letra-t.md):** El grupo o persona con que se contrasta un trato.
-- **[titular de un derecho](../../docs/glosarios/letra-t.md):** Quien puede invocar un derecho.
-- **[toma de posesión material](../../docs/glosarios/letra-t.md):** La entrada física de la autoridad o adquirente al bien.
-- **[trámite de consulta judicial](../../docs/glosarios/letra-t.md):** Revisión por el tribunal superior aunque nadie apele.
-- **[tratado](../../docs/glosarios/letra-t.md):** Un acuerdo entre Estados u organizaciones que los obliga.
-- **[tratos crueles, inhumanos o degradantes](../../docs/glosarios/letra-t.md):** Formas graves de maltrato prohibidas.
+- **[sesgo de autoridad](../../docs/glosarios/letra-s.md):** Creer algo por el cargo, el tono o la firma de quien lo dice.
+- **[soberanía](../../docs/glosarios/letra-s.md):** El poder supremo de una comunidad para decidir su destino, que se ejerce por votación y por las autoridades.
+- **[subsidiariedad negativa y positiva](../../docs/glosarios/letra-s.md):** Abstenerse cuando otros pueden hacerlo bien, y ayudar cuando no alcanzan.
+- **[supremacía constitucional](../../docs/glosarios/letra-s.md):** Principio según el cual la Constitución está por encima de todas las demás normas, y ninguna ley u orden puede contradecirla.
+- **[suspensión de efectos del acto](../../docs/glosarios/letra-s.md):** Que interponer una acción detenga el acto reclamado.
+- **[trampa de mezcla](../../docs/glosarios/letra-t.md):** Unir dos reglas verdaderas de modo que la conclusión resulte falsa.
+- **[trato digno](../../docs/glosarios/letra-t.md):** Relacionarse con las personas respetando su dignidad.
 - **[trazabilidad](../../docs/glosarios/letra-t.md):** Poder reconstruir de dónde salió cada afirmación.
-- **[tutela judicial efectiva](../../docs/glosarios/letra-t.md):** El derecho a acudir a un tribunal y obtener una respuesta real a tu reclamo.
-- **[utilidad pública](../../docs/glosarios/letra-u.md):** El beneficio para toda la comunidad que justifica ciertas restricciones o expropiaciones.
+- **[tribunal pleno](../../docs/glosarios/letra-t.md):** Todos los ministros habilitados de una Corte reunidos.
+- **[validez jurídica](../../docs/glosarios/letra-v.md):** Que una norma o acto fue hecho por quien podía, como debía y sin contradecir normas superiores.
+- **[verificación cruzada](../../docs/glosarios/letra-v.md):** Contrastar un dato con otra fuente independiente, idealmente oficial.
+- **[verosimilitud](../../docs/glosarios/letra-v.md):** Apariencia de ser verdad, que no es lo mismo que serlo.
 - **[versión de una norma](../../docs/glosarios/letra-v.md):** El texto de una norma tal como regía en cierto período.
-- **[vía de impugnación](../../docs/glosarios/letra-v.md):** El camino institucional para discutir una decisión.
-- **[vía o medio indirecto de censura](../../docs/glosarios/letra-v.md):** Restringir la expresión de forma disfrazada, por ejemplo controlando recursos.
+- **[veto](../../docs/glosarios/letra-v.md):** La facultad de oponerse a un proyecto de ley.
 - **[vida privada](../../docs/glosarios/letra-v.md):** El espacio propio de cada persona, protegido de intromisiones.
-- **[zona afectada](../../docs/glosarios/letra-z.md):** El territorio donde rige un estado de excepción.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 11-24. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 11-25, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 11-15. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 11-16, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Judicatura](../../rutas/judicatura.md)
+- [Asesor legislativo](../../rutas/asesor-legislativo.md)
 - [Derecho electoral y político](../../rutas/electoral-politico.md)
 - [Pueblos indígenas y derechos de grupos](../../rutas/pueblos-indigenas.md)
-- [Género y no discriminación](../../rutas/genero-no-discriminacion.md)
 - [Defensa nacional y justicia militar](../../rutas/justicia-militar-defensa.md)
-- [Defensor de la niñez](../../rutas/defensor-ninez.md)
 - [Derechos humanos y litigio de interés público](../../rutas/derechos-humanos.md)
-- [Abogado migratorio](../../rutas/abogado-migratorio.md)
-- [Abogado de víctimas y querellante](../../rutas/abogado-de-victimas.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

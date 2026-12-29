@@ -1,6 +1,6 @@
 {"figuras":[
-{"tipo":"mapa","titulo":"El módulo en una vista","alt":"Seis bloques","centro":"Módulo 17","detalle":"publicidad y datos","ramas":[{"t":"Publicidad y acceso"},{"t":"Reserva"},{"t":"Datos personales"},{"t":"Apertura"},{"t":"Lobby y participación"},{"t":"Gobierno digital"}]},
-{"tipo":"linea","titulo":"Calendario de vigencias","alt":"Hitos","hitos":[{"t":"Hoy: 25-12-2026"},{"t":"14-10-2027: último día de versiones actuales"},{"t":"15-10-2027: régimen Ley 21.719"},{"t":"31-12-2027: tope gradualidad digital"}]},
-{"tipo":"flujo","titulo":"Control de vigencia","alt":"Seis pasos","pasos":[{"t":"Listar normas"},{"t":"Anotar versión"},{"t":"Buscar cambios"},{"t":"Leer transitorios"},{"t":"Actualizar material"},{"t":"Registrar fecha"}]},
-{"tipo":"comparacion","titulo":"Dos preguntas de integración","alt":"Contraste","columnas":[{"t":"¿Puedo saber?","items":["Publicidad","Causales"]},{"t":"¿Puedo proteger?","items":["Datos","Reserva fundada"]}]}
+{"tipo":"mapa","titulo":"Qué contiene la declaración","alt":"Contenidos del artículo 7","centro":"Declaración","detalle":"art. 7","ramas":[{"t":"Actividades, incluidos 12 meses previos"},{"t":"Inmuebles"},{"t":"Aguas y concesiones"},{"t":"Muebles registrables y otros"}]},
+{"tipo":"linea","titulo":"Cuándo declarar","alt":"Momentos de declaración","hitos":[{"t":"30 días desde que asume"},{"t":"Actualizar cada marzo"},{"t":"Algunos también en septiembre"},{"t":"30 días al cesar"}]},
+{"tipo":"flujo","titulo":"Si no se declara","alt":"Procedimiento del artículo 11","pasos":[{"t":"Apercibimiento: 10 días"},{"t":"Cargos y contestación"},{"t":"Prueba"},{"t":"Multa de 5 a 50 UTM"},{"t":"Más de 4 meses: falta grave"}]},
+{"tipo":"comparacion","titulo":"Declarar y abstenerse","alt":"Dos deberes distintos","columnas":[{"t":"Declarar","items":["Hace visible el patrimonio","Periódico","Público"]},{"t":"Abstenerse","items":["Ante el caso concreto","Avisar al superior","No participar"]}]}
 ]}

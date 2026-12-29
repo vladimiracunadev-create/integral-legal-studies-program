@@ -1,95 +1,95 @@
 {
- "de_que_trata": "Este módulo trata de dos protecciones que cuidan el mercado desde lados distintos. La primera es la libre competencia: que las empresas compitan de manera justa para que los precios sean razonables y haya innovación. Estudia el bien jurídico y los principios, el mercado relevante y el poder de mercado, la colusión y los carteles, el abuso de posición dominante, las prácticas verticales, el control de operaciones de concentración, la Fiscalía Nacional Económica, el Tribunal de Defensa de la Libre Competencia la delación compensada y las sanciones, incluido el delito de colusión.\n\nLa segunda es la protección de las personas consumidoras. Estudia el ámbito de la ley, los derechos básicos, los contratos de adhesión, las cláusulas abusivas, la publicidad engañosa, los deberes de información, la garantía legal, el derecho de retracto, el Servicio Nacional del Consumidor, las acciones colectivas, el comercio electrónico, la protección de datos del consumidor y el procedimiento ante los juzgados de policía local.\n\nSe muestra cómo una misma conducta, como un acuerdo de precios, daña a la vez al mercado y a las personas, y cómo cada sistema ofrece vías distintas. Todo con casos FICTICIOS: un acuerdo entre farmacias inventadas, una promoción engañosa, un contrato abusivo.",
- "por_que_aqui": "El módulo requiere Obligaciones y Derecho tributario. Obligaciones, porque el derecho del consumidor modifica reglas de las obligaciones y los contratos. Derecho tributario figura como prerrequisito del temario como apoyo para leer las operaciones económicas de las empresas; su relación con este módulo es de contexto y no de contenido. Se estudia después de los módulos de sociedades, contratos comerciales y finanzas, que muestran a las empresas que aquí son reguladas.\n\nCierra el bloque de trabajo, empresa y finanzas, y abre la puerta a los sectores regulados del bloque siguiente: Derecho ambiental, Salud, Telecomunicaciones, Transporte y otros, donde la libre competencia y los derechos del consumidor reaparecen. También se conecta con Delitos económicos, por los delitos de colusión, y con Banca, mercado de valores y fintech, por los créditos de consumo.\n\nAl terminar, tendrás las dos mitades de esta regulación del mercado: la que cuida que existan competidores y la que cuida a la persona que compra.",
- "antes_de_empezar": "No se requiere formación económica, aunque ayudan nociones de oferta y demanda. Un buen punto de partida es pensar en tu propia experiencia como consumidor: una promoción, una garantía, una compra en línea. Con esa experiencia, los conceptos se vuelven concretos.\n\nUn hábito que rinde: ante cada conducta, pregunta qué daño produce, a quién, y qué organismo actúa. Los montos de multas, los plazos y las reglas de procedimiento se verifican en la norma vigente y en los sitios de la Fiscalía Nacional Económica y del Servicio Nacional del Consumidor. Los casos son FICTICIOS.",
+ "de_que_trata": "Este módulo trata de las discusiones entre el contribuyente y el Estado. Empieza por la auditoría: cómo se fiscaliza, qué derechos tiene la persona o empresa fiscalizada y cómo se prepara. Sigue con el procedimiento general de reclamaciones, la competencia de los Tribunales Tributarios y Aduaneros, la prueba y la sentencia, los recursos y el cobro ejecutivo de obligaciones tributarias.\n\nLa segunda parte entra al derecho aduanero: potestad aduanera, régimen de importación, valoración, clasificación y origen de las mercancías, infracciones y procedimiento. Se estudia cómo una disputa por el valor o la clasificación de un producto FICTICIO se discute ante la autoridad.\n\nLa tercera parte se dedica a la práctica: audiencias de conciliación, prueba y vista; diligencias probatorias y de fiscalización; acciones constitucionales para defender al contribuyente. El módulo no repite los impuestos, sino que enseña a analizar y a cuestionar decisiones sobre ellos.\n\nEl lector aprende a leer una liquidación, a reclamarla en tiempo y forma y a preparar una audiencia con documentos y peritos.",
+ "por_que_aqui": "Este módulo requiere Procesal civil y Derecho tributario. Del primero toma las reglas de proceso, de prueba y de recursos; del segundo, los impuestos que se discuten. Por eso viene después de ambos y cierra el recorrido tributario del bloque.\n\nSe conecta con Contabilidad, finanzas y peritaje económico, que aporta la lectura de balances y los informes periciales útiles en reclamaciones; con Delitos económicos y compliance, por los delitos tributarios y aduaneros; con Comercio internacional, inversión y arbitraje internacional, en el área aduanera; y con Derecho administrativo sancionador, porque las infracciones aduaneras y tributarias son sanciones administrativas.\n\nEs el módulo de litigio de la ruta tributaria: transforma el conocimiento teórico en un análisis con plazos y prueba.",
+ "antes_de_empezar": "Conviene recordar los conceptos de demanda, contestación, prueba y recurso del proceso civil. No hace falta conocer aduanas. Tener a mano un ejemplo FICTICIO de liquidación o de infracción ayuda a seguir cada etapa.\n\nUn recurso práctico es llevar un calendario FICTICIO de plazos para cada etapa del reclamo y recordar que los plazos reales se verifican en la norma vigente: en materia tributaria un plazo vencido puede cerrar la puerta. Las tasas y criterios se consultan en el sitio del Servicio de Impuestos Internos y de Aduanas.",
  "conceptos_clave": [
   {
-   "titulo": "Mercado relevante",
-   "texto": "Es el espacio de productos y zonas donde compiten las empresas. Sin definirlo, no se puede decir si una empresa tiene poder. Una panadería FICTICIA de pueblo no compite con una cadena nacional del mismo modo."
+   "titulo": "Fiscalización y derecho a defensa",
+   "texto": "La auditoría es una facultad de control con límites. El contribuyente puede aportar antecedentes y debe conocer lo que se le imputa antes de que se liquide un impuesto."
   },
   {
-   "titulo": "Colusión",
-   "texto": "Es el acuerdo entre competidores para subir precios, repartirse mercado o coordinar ofertas. Se considera especialmente grave porque elimina la competencia que debía existir. La delación compensada incentiva que un participante lo revele."
+   "titulo": "Reclamación tributaria",
+   "texto": "Es el procedimiento ante los tribunales especializados para impugnar una liquidación o una resolución. Tiene plazos fatales: una buena defensa tardía es una defensa perdida."
   },
   {
-   "titulo": "Abuso de posición dominante",
-   "texto": "Tener una posición fuerte no es ilícito; abusar de ella, sí. Por ejemplo, cobrar precios predatorios para sacar del mercado a un rival."
+   "titulo": "Prueba en materia tributaria",
+   "texto": "Contratos, facturas, registros contables y peritajes sostienen la posición del contribuyente. La coherencia documental pesa más que un buen discurso."
   },
   {
-   "titulo": "Cláusula abusiva",
-   "texto": "Es una cláusula de un contrato de adhesión que genera un desequilibrio injusto contra el consumidor. Puede quedar sin efecto aunque el consumidor haya firmado."
+   "titulo": "Valoración, clasificación y origen aduaneros",
+   "texto": "Son los tres pilares de la discusión aduanera: cuánto vale la mercancía, en qué categoría se clasifica y de dónde proviene. Un cambio en cualquiera altera el impuesto a pagar."
   },
   {
-   "titulo": "Derecho de retracto y garantía legal",
-   "texto": "El retracto permite arrepentirse de ciertas compras a distancia dentro de un plazo; la garantía legal protege frente a productos defectuosos. Ambas tienen condiciones que se verifican en la norma."
+   "titulo": "Defensa constitucional",
+   "texto": "Cuando existe una vulneración clara de derechos, hay acciones constitucionales como vía complementaria, sujetas a sus propios requisitos."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que tener mucha participación en un mercado es ilícito.",
-   "correccion": "Lo ilícito es abusar de ella o coordinarse para restringir la competencia."
+   "error": "Creer que se puede reclamar sin límite de tiempo.",
+   "correccion": "Los plazos son estrictos y se verifican en la norma vigente."
   },
   {
-   "error": "Pensar que la publicidad exagerada siempre es legal.",
-   "correccion": "La publicidad engañosa se sanciona y exige información veraz."
+   "error": "Confundir reclamación con recurso.",
+   "correccion": "La reclamación abre el juicio ante el tribunal tributario; los recursos impugnan sus resoluciones."
   },
   {
-   "error": "Confundir consumidor con cualquier comprador.",
-   "correccion": "La ley tiene un concepto específico de consumidor y proveedor."
+   "error": "Pensar que una factura sola prueba la operación.",
+   "correccion": "Se acompañan documentos y se explica la realidad económica."
   },
   {
-   "error": "Asumir que un reclamo se resuelve igual en todos los casos.",
-   "correccion": "Hay reclamos al proveedor, mediaciones, juicio en policía local y acciones colectivas."
+   "error": "Asumir que las infracciones aduaneras siguen el mismo procedimiento que las tributarias.",
+   "correccion": "Tienen reglas propias."
   },
   {
-   "error": "Creer que la FNE sanciona directamente.",
-   "correccion": "Investiga y presenta el caso ante el tribunal especializado, que es quien decide."
+   "error": "Dar por segura una interpretación administrativa sin comprobar su vigencia.",
+   "correccion": "Los criterios se consultan en el sitio oficial."
   },
   {
-   "error": "Olvidar los datos personales del consumidor.",
-   "correccion": "Su tratamiento comercial tiene reglas y límites."
+   "error": "Descuidar el cobro ejecutivo.",
+   "correccion": "Una deuda firme puede cobrarse con embargo y otras medidas; la defensa debe prever esa etapa."
   }
  ],
  "al_terminar": [
-  "Podrás explicar el bien jurídico de la libre competencia y definir un mercado relevante simple.",
-  "Podrás distinguir colusión, abuso de posición dominante y prácticas verticales.",
-  "Podrás explicar el control de concentraciones y la función de la FNE y del Tribunal.",
-  "Podrás describir la delación compensada y sus incentivos.",
-  "Podrás identificar derechos del consumidor, cláusulas abusivas y publicidad engañosa.",
-  "Podrás elegir la vía de reclamo de un consumidor: proveedor, SERNAC, policía local o acción colectiva.",
-  "Podrás preparar una audiencia o declaración en estos procedimientos con un caso FICTICIO."
+  "Podrás explicar cómo se desarrolla una auditoría tributaria y qué derechos tiene el fiscalizado.",
+  "Podrás elegir y plantear una reclamación ante los tribunales tributarios y aduaneros.",
+  "Podrás organizar la prueba de un caso FICTICIO de liquidación.",
+  "Podrás describir los recursos y el cobro ejecutivo.",
+  "Podrás explicar los pilares del derecho aduanero: valoración, clasificación y origen.",
+  "Podrás preparar una audiencia de conciliación, prueba y vista.",
+  "Podrás identificar cuándo corresponde una acción constitucional."
  ],
- "como_estudiar": "Estudia primero libre competencia, luego consumo. En cada parte, arma un cuadro de conducta, daño, organismo y vía. Después aplica el cuadro a un caso FICTICIO que mezcle ambos mundos, como un acuerdo de precios en una cadena de farmacias y sus efectos sobre las personas compradoras.\n\nEn el laboratorio adversarial te darán un caso FICTICIO con dos conductas parecidas, una colusión y una promoción engañosa, para que no las mezcles: nombra para cada una el daño, el organismo y la vía. Luego resuelve la evaluación aplicada y la integración, y comprueba en la fuente oficial montos, plazos y procedimientos; no uses un resumen de IA como fuente.",
+ "como_estudiar": "Estudia por línea de tiempo: fiscalización, reclamo, prueba, sentencia, recursos, cobro. Luego haz el mismo recorrido con aduanas. Para cada etapa arma un cuadro de plazos, documentos y riesgos, con el aviso de que los plazos reales se verifican.\n\nEn el laboratorio adversarial analiza expedientes FICTICIOS con errores sembrados: un reclamo fuera de plazo, una prueba incompleta, una infracción aduanera tramitada como si fuera tributaria. Contrasta con la fuente los criterios administrativos que te resuma una IA. Resuelve la evaluación aplicada y la integración con un caso FICTICIO de importación.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente de las normas de libre competencia y de protección del consumidor, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente y fecha de publicación de el Código Tributario, la normativa aduanera y las normas de procedimiento, para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Fiscalía Nacional Económica",
-   "descripcion": "Casos, guías y criterios de libre competencia.",
-   "url": "https://www.fne.gob.cl"
+   "nombre": "Servicio de Impuestos Internos",
+   "descripcion": "Circulares, procedimientos de fiscalización y cobro.",
+   "url": "https://www.sii.cl"
   },
   {
-   "nombre": "Tribunal de Defensa de la Libre Competencia",
-   "descripcion": "Sentencias y audiencias del tribunal que decide los casos de libre competencia.",
-   "url": "https://www.tdlc.cl"
-  },
-  {
-   "nombre": "Servicio Nacional del Consumidor",
-   "descripcion": "Derechos del consumidor y procedimientos de reclamo.",
-   "url": "https://www.sernac.cl"
+   "nombre": "Servicio Nacional de Aduanas",
+   "descripcion": "Régimen de importación, valoración y clasificación.",
+   "url": "https://www.aduana.cl"
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Resoluciones de juzgados de policía local y de cortes en causas de consumo, que se citan con tribunal, rol y fecha.",
+   "descripcion": "Sentencias que resuelven reclamaciones y recursos tributarios, para ubicar tribunal, rol y fecha de los casos que se estudian.",
    "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Consejo para la Transparencia",
-   "descripcion": "Transparencia y acceso a la información pública; qué organismo vela por los datos personales del consumidor se verifica en la fuente oficial al desarrollar la clase.",
-   "url": "https://www.consejotransparencia.cl"
+   "nombre": "Tesorería General de la República",
+   "descripcion": "Cobro de deudas tributarias y convenios de pago, para la clase de cobro ejecutivo.",
+   "url": "https://www.tgr.cl"
+  },
+  {
+   "nombre": "Tribunal Constitucional",
+   "descripcion": "Decisiones sobre acciones constitucionales, para la clase de defensa del contribuyente.",
+   "url": "https://www.tcchile.cl"
   }
  ]
 }

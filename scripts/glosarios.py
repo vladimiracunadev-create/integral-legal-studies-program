@@ -149,7 +149,7 @@ def vocabulario_md(vocab):
     out = ["# 🗣️ Vocabulario forense", "",
            f"**{c.NUM(len(vocab))} expresiones** que los abogados usan a diario: latinismos, fórmulas de los escritos, expresiones de audiencia, jerga del oficio, siglas y abreviaturas. "
            "Los ejemplos son **FICTICIOS**. Conviene reconocerlas al leer un expediente o escuchar una audiencia; escribirlas bien es otra tarea (módulo "
-           "[74](../curriculum/modulos/modulo-74.md)).", "", AVISO, "",
+           "[78](../curriculum/modulos/modulo-78.md)).", "", AVISO, "",
            "| Tipo | Cuántas |", "|---|:-:|"]
     for t in TIPOS:
         n = sum(1 for d in vocab if d["tipo"] == t)

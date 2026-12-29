@@ -1,6 +1,6 @@
 {"figuras":[
-{"tipo":"flujo","titulo":"Ciclo de una consulta","alt":"Seis pasos","pasos":[{"t":"Definir qué se decide"},{"t":"Informar a tiempo"},{"t":"Convocar ampliamente"},{"t":"Recibir aportes"},{"t":"Responder con razones"},{"t":"Decidir y publicar"}]},
-{"tipo":"comparacion","titulo":"Informar, consultar, decidir","alt":"Tres niveles","columnas":[{"t":"Informar","items":["Dar a conocer"]},{"t":"Consultar","items":["Recoger opinión","Responder"]},{"t":"Decidir","items":["Autoridad competente"]}]},
-{"tipo":"mapa","titulo":"Mecanismos legales","alt":"Seis","centro":"Participación","detalle":"Ley 18.575 y 19.880","ramas":[{"t":"Consulta ciudadana"},{"t":"Cuenta pública"},{"t":"Consejos de la sociedad civil"},{"t":"Información pública"},{"t":"Audiencias"},{"t":"Aportes escritos"}]},
-{"tipo":"jerarquia","titulo":"De dónde nace el deber","alt":"Fuentes","niveles":[{"t":"Ley 18.575 arts. 69 a 75"},{"t":"Ley 19.880 art. 39"},{"t":"Norma de cada órgano"},{"t":"Ordenanzas (verificar)"}]}
+{"tipo":"mapa","titulo":"De dónde vienen los ingresos","alt":"Fuentes del patrimonio municipal","centro":"Patrimonio","detalle":"art. 13","ramas":[{"t":"Bienes propios"},{"t":"Aporte regional"},{"t":"Fondo Común Municipal"},{"t":"Derechos y concesiones"},{"t":"Tributos locales"},{"t":"Multas y otros"}]},
+{"tipo":"flujo","titulo":"Ciclo del presupuesto","alt":"Etapas","pasos":[{"t":"Estimar ingresos"},{"t":"Fijar prioridades"},{"t":"Proyecto del alcalde"},{"t":"Acuerdo del concejo"},{"t":"Ejecución y control"},{"t":"Cuenta y auditoría"}]},
+{"tipo":"comparacion","titulo":"Aporta y recibe","alt":"El Fondo Común redistribuye","columnas":[{"t":"Al Fondo","items":["Parte del impuesto territorial","Parte de permisos de circulación","Parte de patentes"]},{"t":"Desde el Fondo","items":["Redistribución","Comunas con menos recursos","Según reglas de la ley"]}]},
+{"tipo":"linea","titulo":"Controles del año","alt":"Momentos de control","hitos":[{"t":"Aprobación financiada"},{"t":"Informe trimestral de control"},{"t":"Registro mensual de gastos"},{"t":"Cierre al 31 de diciembre"}]}
 ]}

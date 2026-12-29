@@ -30,26 +30,26 @@
   "marco": "Federal Rules of Criminal Procedure (EE. UU.), reglas sobre la comparecencia inicial; Criminal Procedure Law (Nueva York)",
   "comparacion": "Federal: initial appearance sin demora innecesaria tras el arresto y separada del arraignment. Nueva York: el arraignment ante el tribunal penal local cumple esa función inicial. En Chile la figura funcionalmente más cercana es la audiencia de control de la detención, pero no son idénticas (en Chile se controla la legalidad de la detención y se puede formalizar en el mismo acto). No aplicar lo estadounidense como derecho chileno. Garantías: Cuarta y Sexta Enmiendas.",
   "modulos": [
-   73
+   77
   ],
   "clases": [
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
     "nueva": true
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Garantías constitucionales del acusado en Estados Unidos: Cuarta, Quinta, Sexta y Octava Enmiendas",
     "nueva": true
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Primera comparecencia, audiencia preliminar y lectura de cargos en el proceso penal estadounidense",
     "nueva": true
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Procesos y roles del juez: sistema inquisitivo y adversarial",
     "nueva": false
    }
@@ -94,21 +94,21 @@
   "marco": "Federal Rules of Criminal Procedure (EE. UU.), regla sobre audiencia preliminar; Criminal Procedure Law (Nueva York), regla sobre audiencia de delito grave",
   "comparacion": "Federal: se celebra si el acusado no ha sido acusado por gran jurado; se evita si hay indictment. Nueva York: se denomina felony hearing y compite con la vía del gran jurado. Chile no tiene audiencia de causa probable equivalente; el filtro funcional posterior es la audiencia de preparación del juicio oral, y la formalización no exige prueba de causa probable. Detalles de plazos y renuncias: PENDIENTE DE VERIFICAR en texto oficial.",
   "modulos": [
-   73
+   77
   ],
   "clases": [
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
     "nueva": true
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Primera comparecencia, audiencia preliminar y lectura de cargos en el proceso penal estadounidense",
     "nueva": true
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Gran jurado en Estados Unidos: función, secreto y acusación formal",
     "nueva": true
    }
@@ -151,22 +151,22 @@
   "marco": "Federal Rules of Criminal Procedure (EE. UU.), regla sobre arraignment; Criminal Procedure Law (Nueva York)",
   "comparacion": "Federal: tras indictment o information, ante juez de distrito. Nueva York: primera aparición ante tribunal local y luego ante el tribunal superior tras la acusación. No existe equivalente exacto en Chile; la audiencia de formalización de la investigación comunica cargos pero el imputado no formula una alegación de culpabilidad.",
   "modulos": [
-   73,
-   83
+   77,
+   87
   ],
   "clases": [
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
     "nueva": true
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Primera comparecencia, audiencia preliminar y lectura de cargos en el proceso penal estadounidense",
     "nueva": true
    },
    {
-    "modulo": 83,
+    "modulo": 87,
     "titulo": "Simulación de audiencias penales estadounidenses: arraignment, fianza y voir dire",
     "nueva": true
    }
@@ -211,27 +211,27 @@
   "marco": "Bail Reform Act (EE. UU.); Criminal Procedure Law (Nueva York)",
   "comparacion": "Nueva York ha reformado su régimen de fianza en los últimos años: régimen vigente PENDIENTE DE VERIFICAR. Federal: la libertad es la regla salvo riesgo de fuga o peligro. Chile no usa fianza como eje: las medidas cautelares personales se discuten en la audiencia de medidas cautelares (la caución económica es una cautelar entre otras).",
   "modulos": [
-   73,
-   83
+   77,
+   87
   ],
   "clases": [
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
     "nueva": true
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Garantías constitucionales del acusado en Estados Unidos: Cuarta, Quinta, Sexta y Octava Enmiendas",
     "nueva": true
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Fianza y detención previa al juicio en Estados Unidos",
     "nueva": true
    },
    {
-    "modulo": 83,
+    "modulo": 87,
     "titulo": "Simulación de audiencias penales estadounidenses: arraignment, fianza y voir dire",
     "nueva": true
    }
@@ -275,21 +275,21 @@
   "marco": "Bail Reform Act (EE. UU.), régimen de detención previa al juicio",
   "comparacion": "Chile: equivalente funcional es la audiencia en que se discute la prisión preventiva dentro de las medidas cautelares personales. Los requisitos y presunciones difieren; no asimilar. Nueva York: criterios tras reformas, PENDIENTE DE VERIFICAR.",
   "modulos": [
-   73
+   77
   ],
   "clases": [
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
     "nueva": true
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Garantías constitucionales del acusado en Estados Unidos: Cuarta, Quinta, Sexta y Octava Enmiendas",
     "nueva": true
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Fianza y detención previa al juicio en Estados Unidos",
     "nueva": true
    }
@@ -331,21 +331,21 @@
   "marco": "Quinta Enmienda de la Constitución de EE. UU.; Federal Rules of Criminal Procedure (EE. UU.); Criminal Procedure Law (Nueva York)",
   "comparacion": "La Quinta Enmienda exige gran jurado para delitos graves federales pero no se aplica obligatoriamente a los estados; Nueva York lo exige por su propia Constitución para delitos graves. En Chile no existe: el fiscal formaliza y acusa bajo control judicial. Reglas de secreto, derecho a declarar: PENDIENTE DE VERIFICAR.",
   "modulos": [
-   73
+   77
   ],
   "clases": [
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
     "nueva": true
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Garantías constitucionales del acusado en Estados Unidos: Cuarta, Quinta, Sexta y Octava Enmiendas",
     "nueva": true
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Gran jurado en Estados Unidos: función, secreto y acusación formal",
     "nueva": true
    }
@@ -390,16 +390,16 @@
   "marco": "Debido proceso (Quinta y Decimocuarta Enmiendas); Federal Rules of Criminal Procedure (EE. UU.) y estatutos federales sobre incompetencia; Criminal Procedure Law (Nueva York)",
   "comparacion": "Chile: figuras funcionalmente cercanas son el procedimiento para la aplicación de medidas de seguridad al enajenado mental y la internación provisoria; no hay idéntica 'audiencia de competencia'. PENDIENTE DE VERIFICAR el tratamiento chileno de la incapacidad sobreviniente.",
   "modulos": [
-   73
+   77
   ],
   "clases": [
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
     "nueva": true
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Competencia mental para ser juzgado y acuerdos de culpabilidad en Estados Unidos",
     "nueva": true
    }
@@ -442,22 +442,22 @@
   "marco": "Federal Rules of Criminal Procedure (EE. UU.), regla sobre alegaciones; Criminal Procedure Law (Nueva York)",
   "comparacion": "Funcionalmente semejante al procedimiento abreviado chileno (aceptación de hechos y antecedentes), pero en EE. UU. hay negociación abierta de cargos y pena (plea bargaining) con intervención de la fiscalía; en Chile el control judicial y los topes de pena son distintos. No asimilar.",
   "modulos": [
-   73,
-   83
+   77,
+   87
   ],
   "clases": [
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
     "nueva": true
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Competencia mental para ser juzgado y acuerdos de culpabilidad en Estados Unidos",
     "nueva": true
    },
    {
-    "modulo": 83,
+    "modulo": 87,
     "titulo": "Simulación de audiencias penales estadounidenses: arraignment, fianza y voir dire",
     "nueva": true
    }
@@ -500,16 +500,16 @@
   "marco": "Federal Rules of Criminal Procedure (EE. UU.), regla sobre alegaciones; Criminal Procedure Law (Nueva York)",
   "comparacion": "No hay equivalente exacto en Chile; se acerca funcionalmente a la discusión sobre si el caso se tramita en procedimiento abreviado, pero no existe una 'alegación' que se pueda cambiar. Condiciones para retirar el plea: PENDIENTE DE VERIFICAR.",
   "modulos": [
-   73
+   77
   ],
   "clases": [
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
     "nueva": true
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Competencia mental para ser juzgado y acuerdos de culpabilidad en Estados Unidos",
     "nueva": true
    }
@@ -553,27 +553,27 @@
   "marco": "Sexta Enmienda de la Constitución de EE. UU.; Federal Rules of Criminal Procedure (EE. UU.); Criminal Procedure Law (Nueva York)",
   "comparacion": "En el juicio con jurado estadounidense los abogados participan activamente; en Nueva York y a nivel federal las prácticas difieren (quién interroga). Chile no tiene jurado: el juicio oral lo dicta un tribunal de tres jueces. Prohibición de discriminación en recusaciones perentorias: PENDIENTE DE VERIFICAR el detalle.",
   "modulos": [
-   73,
-   83
+   77,
+   87
   ],
   "clases": [
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
     "nueva": true
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Garantías constitucionales del acusado en Estados Unidos: Cuarta, Quinta, Sexta y Octava Enmiendas",
     "nueva": true
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Selección del jurado y juicio por jurado o ante juez en Estados Unidos",
     "nueva": true
    },
    {
-    "modulo": 83,
+    "modulo": 87,
     "titulo": "Simulación de audiencias penales estadounidenses: arraignment, fianza y voir dire",
     "nueva": true
    }
@@ -618,21 +618,21 @@
   "marco": "Sexta Enmienda de la Constitución de EE. UU.; Federal Rules of Criminal Procedure (EE. UU.); Criminal Procedure Law (Nueva York)",
   "comparacion": "El derecho al jurado existe para delitos no menores; número de jurados y unanimidad pueden variar por jurisdicción: PENDIENTE DE VERIFICAR. En Chile, el juicio oral es público y oral pero sin jurado; la valoración es por sana crítica con estándar de duda razonable.",
   "modulos": [
-   73
+   77
   ],
   "clases": [
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
     "nueva": true
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Garantías constitucionales del acusado en Estados Unidos: Cuarta, Quinta, Sexta y Octava Enmiendas",
     "nueva": true
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Selección del jurado y juicio por jurado o ante juez en Estados Unidos",
     "nueva": true
    }
@@ -674,16 +674,16 @@
   "marco": "Federal Rules of Criminal Procedure (EE. UU.), regla sobre renuncia al jurado; Criminal Procedure Law (Nueva York)",
   "comparacion": "Funcionalmente semejante al juicio oral chileno, que se desarrolla ante jueces letrados sin jurado (tribunal colegiado en el procedimiento ordinario; juez de garantía en el simplificado). No es equivalente: en EE. UU. la renuncia al jurado es una decisión del acusado sujeta a aprobación. Reglas de renuncia: PENDIENTE DE VERIFICAR.",
   "modulos": [
-   73
+   77
   ],
   "clases": [
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
     "nueva": true
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Selección del jurado y juicio por jurado o ante juez en Estados Unidos",
     "nueva": true
    }
@@ -728,22 +728,22 @@
   "marco": "Federal Rules of Criminal Procedure (EE. UU.) y United States Sentencing Guidelines; Penal Law y Criminal Procedure Law (Nueva York)",
   "comparacion": "En Chile, tras el veredicto de condena puede abrirse en el mismo juicio un debate específico sobre las circunstancias modificatorias y la pena; no hay informe presentencia equivalente al estadounidense. En EE. UU. hay una audiencia separada con informe presentencia y víctimas con derecho a ser oídas. Reglas de determinación: PENDIENTE DE VERIFICAR.",
   "modulos": [
-   73,
-   35
+   77,
+   38
   ],
   "clases": [
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
     "nueva": true
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Sentencia, restitución y revocación de la libertad vigilada en Estados Unidos",
     "nueva": true
    },
    {
-    "modulo": 35,
+    "modulo": 38,
     "titulo": "Veredicto, sentencia y determinación de pena",
     "nueva": false
    }
@@ -786,16 +786,16 @@
   "marco": "Mandatory Victims Restitution Act (EE. UU.); Penal Law (Nueva York)",
   "comparacion": "En Chile la reparación se obtiene por la acción civil en el proceso penal o mediante acuerdo reparatorio; no existe una audiencia de restitución idéntica. Alcance federal y estatal: PENDIENTE DE VERIFICAR.",
   "modulos": [
-   73
+   77
   ],
   "clases": [
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
     "nueva": true
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Sentencia, restitución y revocación de la libertad vigilada en Estados Unidos",
     "nueva": true
    }
@@ -839,22 +839,22 @@
   "marco": "Federal Rules of Criminal Procedure (EE. UU.), regla sobre revocación; Criminal Procedure Law (Nueva York)",
   "comparacion": "Funcionalmente semejante a las audiencias chilenas de revocación de la suspensión condicional del procedimiento o de discusión del incumplimiento de penas sustitutivas; no son idénticas. Debido proceso mínimo y estándar de prueba: PENDIENTE DE VERIFICAR.",
   "modulos": [
-   73,
-   34
+   77,
+   37
   ],
   "clases": [
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
     "nueva": true
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Sentencia, restitución y revocación de la libertad vigilada en Estados Unidos",
     "nueva": true
    },
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Salidas alternativas: condiciones, incumplimiento y revocación",
     "nueva": false
    }
@@ -896,22 +896,22 @@
   "marco": "Penal Law y Executive Law (Nueva York) sobre la Junta de Parole; Sentencing Reform Act (EE. UU.)",
   "comparacion": "En Chile la libertad condicional se resuelve por comisiones de libertad condicional (órgano colegiado especial ligado a las Cortes de Apelaciones y a Gendarmería), no en una audiencia judicial contradictoria como en el juicio; su composición y procedimiento vigentes: PENDIENTE DE VERIFICAR en fuente oficial. En el sistema federal estadounidense la parole fue abolida para delitos recientes y subsiste la supervised release.",
   "modulos": [
-   73,
-   44
+   77,
+   47
   ],
   "clases": [
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
     "nueva": true
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Libertad condicional, apelación y habeas corpus tras la condena en Estados Unidos",
     "nueva": true
    },
    {
-    "modulo": 44,
+    "modulo": 47,
     "titulo": "Libertad condicional y beneficios penitenciarios",
     "nueva": false
    }
@@ -953,16 +953,16 @@
   "marco": "Federal Rules of Criminal Procedure y Federal Rules of Appellate Procedure (EE. UU.); Criminal Procedure Law (Nueva York)",
   "comparacion": "En Chile los recursos principales son el de nulidad y la apelación (ver clases chilenas); la apelación estadounidense revisa errores y no repite el juicio. El fiscal no puede apelar una absolución del jurado por la prohibición de doble persecución. Detalles: PENDIENTE DE VERIFICAR.",
   "modulos": [
-   73
+   77
   ],
   "clases": [
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
     "nueva": true
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Libertad condicional, apelación y habeas corpus tras la condena en Estados Unidos",
     "nueva": true
    }
@@ -1005,22 +1005,22 @@
   "marco": "Habeas corpus (Constitución de EE. UU.) y estatutos federales sobre revisión; Criminal Procedure Law (Nueva York)",
   "comparacion": "Funcionalmente cercano, en Chile, al amparo y al recurso de revisión de sentencia firme; no equivalente exacto.",
   "modulos": [
-   73,
-   34
+   77,
+   37
   ],
   "clases": [
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
     "nueva": true
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Libertad condicional, apelación y habeas corpus tras la condena en Estados Unidos",
     "nueva": true
    },
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Acción de amparo ante el juez de garantía",
     "nueva": false
    }
@@ -1064,22 +1064,22 @@
   "marco": "Código Procesal Penal (Chile), reglas sobre detención y control de la detención",
   "comparacion": "EE. UU.: initial appearance; la semejanza es funcional, no idéntica. Países hispanohablantes con sistema acusatorio tienen audiencias similares con otros nombres.",
   "modulos": [
-   34,
-   83
+   37,
+   87
   ],
   "clases": [
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Detención y control de detención",
     "nueva": false
    },
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
     "nueva": true
    },
    {
-    "modulo": 83,
+    "modulo": 87,
     "titulo": "Simulación de audiencias penales chilenas: control de detención y formalización",
     "nueva": true
    }
@@ -1121,22 +1121,22 @@
   "marco": "Código Procesal Penal (Chile), reglas sobre formalización de la investigación",
   "comparacion": "No equivale a una acusación. EE. UU.: el indictment o information formaliza cargos para el juicio; en Chile la acusación es una etapa posterior. Latinoamérica: figuras similares con nombres variables.",
   "modulos": [
-   34,
-   83
+   37,
+   87
   ],
   "clases": [
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Formalización de la investigación",
     "nueva": false
    },
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
     "nueva": true
    },
    {
-    "modulo": 83,
+    "modulo": 87,
     "titulo": "Simulación de audiencias penales chilenas: control de detención y formalización",
     "nueva": true
    }
@@ -1178,26 +1178,26 @@
   "marco": "Código Procesal Penal (Chile), reglas sobre medidas cautelares personales",
   "comparacion": "EE. UU.: bail hearing y detention hearing, con mecanismos distintos (fianza). Funcionalmente semejante; no idéntica.",
   "modulos": [
-   34
+   37
   ],
   "clases": [
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Medidas cautelares personales",
     "nueva": false
    },
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Medidas cautelares personales distintas de la prisión preventiva",
     "nueva": false
    },
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Prisión preventiva y sus requisitos",
     "nueva": false
    },
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
     "nueva": true
    }
@@ -1240,16 +1240,16 @@
   "marco": "Código Procesal Penal (Chile), reglas sobre revisión y sustitución de medidas cautelares y sobre apelación",
   "comparacion": "EE. UU.: motion to reopen bail o review de bail; semejanza funcional.",
   "modulos": [
-   34
+   37
   ],
   "clases": [
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Audiencia de revisión, sustitución y apelación de cautelares",
     "nueva": false
    },
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
     "nueva": true
    }
@@ -1292,21 +1292,21 @@
   "marco": "Código Procesal Penal (Chile), reglas sobre cierre de la investigación y plazo para investigar",
   "comparacion": "Funcional: en EE. UU. la decisión de acusar o no recae en el fiscal o en el gran jurado. No hay audiencia equivalente.",
   "modulos": [
-   34
+   37
   ],
   "clases": [
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Cierre de la investigación y decisiones del fiscal",
     "nueva": false
    },
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Sobreseimiento y su impugnación",
     "nueva": false
    },
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
     "nueva": true
    }
@@ -1349,21 +1349,21 @@
   "marco": "Código Procesal Penal (Chile), reglas sobre la audiencia de preparación del juicio oral",
   "comparacion": "En EE. UU., la depuración se logra mediante mociones previas al juicio (por ejemplo, para suprimir evidencia) y conferencias. Semejanza funcional. Reino Unido: plea and trial preparation hearing, solo comparativo.",
   "modulos": [
-   34
+   37
   ],
   "clases": [
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Acusación y audiencia de preparación del juicio oral",
     "nueva": false
    },
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Audiencia de debate sobre exclusión de prueba y convenciones probatorias",
     "nueva": true
    },
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
     "nueva": true
    }
@@ -1405,16 +1405,16 @@
   "marco": "Código Procesal Penal (Chile), reglas sobre procedimiento abreviado",
   "comparacion": "EE. UU.: plea bargaining. Diferencias: en Chile hay topes legales de pena, aceptación de antecedentes y control judicial; en EE. UU. hay negociación más abierta. Derecho comparado: conformidad en España, procedimientos abreviados en Argentina.",
   "modulos": [
-   34
+   37
   ],
   "clases": [
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Procedimiento abreviado",
     "nueva": false
    },
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
     "nueva": true
    }
@@ -1456,16 +1456,16 @@
   "marco": "Código Procesal Penal (Chile), reglas sobre procedimiento simplificado",
   "comparacion": "EE. UU.: misdemeanor courts y summary trials; semejanza funcional.",
   "modulos": [
-   34
+   37
   ],
   "clases": [
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Procedimiento simplificado y monitorio",
     "nueva": false
    },
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
     "nueva": true
    }
@@ -1507,21 +1507,21 @@
   "marco": "Código Procesal Penal (Chile), reglas sobre suspensión condicional del procedimiento",
   "comparacion": "EE. UU.: deferred prosecution agreements y programas de diversion; semejanza funcional, con condiciones y control distintos.",
   "modulos": [
-   34
+   37
   ],
   "clases": [
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Salidas alternativas: suspensión condicional del procedimiento",
     "nueva": false
    },
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Salidas alternativas: condiciones, incumplimiento y revocación",
     "nueva": false
    },
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
     "nueva": true
    }
@@ -1563,16 +1563,16 @@
   "marco": "Código Procesal Penal (Chile), reglas sobre acuerdos reparatorios",
   "comparacion": "En EE. UU. existen mecanismos de reparación o compromiso civil solo en algunos estados y para delitos menores (detalle: PENDIENTE DE VERIFICAR); en general la acción pública no se extingue por pacto privado. Semejanza parcial.",
   "modulos": [
-   34
+   37
   ],
   "clases": [
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Acuerdos reparatorios",
     "nueva": false
    },
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
     "nueva": true
    }
@@ -1615,22 +1615,22 @@
   "marco": "Código Procesal Penal (Chile), reglas sobre juicio oral",
   "comparacion": "Sin jurado. EE. UU.: jury trial o bench trial. La prueba se valora por sana crítica con estándar de duda razonable.",
   "modulos": [
-   34,
-   35
+   37,
+   38
   ],
   "clases": [
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Audiencia de juicio oral: desarrollo y reglas de dirección",
     "nueva": false
    },
    {
-    "modulo": 35,
+    "modulo": 38,
     "titulo": "Veredicto, sentencia y determinación de pena",
     "nueva": false
    },
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
     "nueva": true
    }
@@ -1673,22 +1673,22 @@
   "marco": "Código Procesal Penal (Chile), reglas sobre deliberación y sentencia",
   "comparacion": "EE. UU.: el veredicto lo da el jurado y la sentencia es una audiencia aparte. No asimilar.",
   "modulos": [
-   35,
-   34
+   38,
+   37
   ],
   "clases": [
    {
-    "modulo": 35,
+    "modulo": 38,
     "titulo": "Veredicto, sentencia y determinación de pena",
     "nueva": false
    },
    {
-    "modulo": 35,
+    "modulo": 38,
     "titulo": "Sentencia penal: fundamentación, condena y absolución",
     "nueva": false
    },
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Comunicación de la sentencia y audiencia de determinación de pena en el juicio oral",
     "nueva": true
    }
@@ -1729,21 +1729,21 @@
   "marco": "Código Procesal Penal (Chile), reglas sobre ejecución; leyes sobre penas sustitutivas y Gendarmería (nombres a verificar)",
   "comparacion": "EE. UU.: probation y supervised release con revocation hearings; parole boards.",
   "modulos": [
-   44
+   47
   ],
   "clases": [
    {
-    "modulo": 44,
+    "modulo": 47,
     "titulo": "Juez de garantía y control de la ejecución",
     "nueva": false
    },
    {
-    "modulo": 44,
+    "modulo": 47,
     "titulo": "Cumplimiento de penas sustitutivas y su control",
     "nueva": false
    },
    {
-    "modulo": 44,
+    "modulo": 47,
     "titulo": "Audiencias de ejecución penal ante el juez de garantía: incidentes y control de la pena",
     "nueva": true
    }
@@ -1785,16 +1785,16 @@
   "marco": "Código Procesal Penal (Chile), reglas sobre sobreseimiento",
   "comparacion": "EE. UU.: motion to dismiss y dismissal; semejanza funcional.",
   "modulos": [
-   34
+   37
   ],
   "clases": [
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Sobreseimiento y su impugnación",
     "nueva": false
    },
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
     "nueva": true
    }
@@ -1835,21 +1835,21 @@
   "marco": "Código Procesal Penal (Chile), reglas sobre recursos",
   "comparacion": "EE. UU.: direct appeal y habeas corpus. En Chile la nulidad penal no repite el juicio ni revisa libremente los hechos: exige causales específicas y el recurso se conoce en audiencia ante la corte de apelaciones o la Corte Suprema según la causal.",
   "modulos": [
-   35
+   38
   ],
   "clases": [
    {
-    "modulo": 35,
+    "modulo": 38,
     "titulo": "Recursos: nulidad penal y apelación",
     "nueva": false
    },
    {
-    "modulo": 35,
+    "modulo": 38,
     "titulo": "Recurso de nulidad penal: causales y requisitos de procedencia",
     "nueva": false
    },
    {
-    "modulo": 35,
+    "modulo": 38,
     "titulo": "Tramitación del recurso de nulidad y recursos extraordinarios en lo penal",
     "nueva": false
    }
@@ -1891,16 +1891,16 @@
   "marco": "Código Procesal Penal (Chile), reglas sobre acción de amparo ante el juez de garantía",
   "comparacion": "EE. UU.: habeas corpus. Funcionalmente próximo.",
   "modulos": [
-   34
+   37
   ],
   "clases": [
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Acción de amparo ante el juez de garantía",
     "nueva": false
    },
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
     "nueva": true
    }
@@ -1942,16 +1942,16 @@
   "marco": "Código Procesal Penal (Chile), reglas sobre revocación de la suspensión condicional",
   "comparacion": "EE. UU.: probation revocation hearing; semejanza funcional.",
   "modulos": [
-   34
+   37
   ],
   "clases": [
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Salidas alternativas: condiciones, incumplimiento y revocación",
     "nueva": false
    },
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
     "nueva": true
    }
@@ -1992,22 +1992,22 @@
   "marco": "Código del Trabajo (Chile), reglas sobre procedimiento de aplicación general; leyes sobre tribunales laborales",
   "comparacion": "EE. UU. no tiene una jurisdicción laboral especializada general: los litigios laborales se tramitan ante tribunales civiles, y la fase comparable a la preparatoria es la pretrial conference. Semejanza solo funcional.",
   "modulos": [
-   47,
-   83
+   50,
+   87
   ],
   "clases": [
    {
-    "modulo": 47,
+    "modulo": 50,
     "titulo": "Procedimiento de aplicación general",
     "nueva": false
    },
    {
-    "modulo": 47,
+    "modulo": 50,
     "titulo": "Audiencias del procedimiento laboral de aplicación general: preparatoria, conciliación y juicio",
     "nueva": true
    },
    {
-    "modulo": 83,
+    "modulo": 87,
     "titulo": "Simulación de audiencia laboral: preparatoria, conciliación y juicio",
     "nueva": true
    }
@@ -2048,22 +2048,22 @@
   "marco": "Código del Trabajo (Chile), reglas sobre conciliación en el procedimiento laboral",
   "comparacion": "EE. UU.: settlement conference con juez distinto o mediador.",
   "modulos": [
-   29,
-   47
+   32,
+   50
   ],
   "clases": [
    {
-    "modulo": 29,
+    "modulo": 32,
     "titulo": "Conciliación judicial",
     "nueva": false
    },
    {
-    "modulo": 47,
+    "modulo": 50,
     "titulo": "Procedimiento de aplicación general",
     "nueva": false
    },
    {
-    "modulo": 47,
+    "modulo": 50,
     "titulo": "Audiencias del procedimiento laboral de aplicación general: preparatoria, conciliación y juicio",
     "nueva": true
    }
@@ -2106,27 +2106,27 @@
   "marco": "Código del Trabajo (Chile), reglas sobre audiencia de juicio",
   "comparacion": "Sin jurado. EE. UU.: trial ante juez o jurado según el caso.",
   "modulos": [
-   47,
-   83
+   50,
+   87
   ],
   "clases": [
    {
-    "modulo": 47,
+    "modulo": 50,
     "titulo": "Procedimiento de aplicación general",
     "nueva": false
    },
    {
-    "modulo": 47,
+    "modulo": 50,
     "titulo": "Prueba en el proceso laboral",
     "nueva": false
    },
    {
-    "modulo": 47,
+    "modulo": 50,
     "titulo": "Audiencias del procedimiento laboral de aplicación general: preparatoria, conciliación y juicio",
     "nueva": true
    },
    {
-    "modulo": 83,
+    "modulo": 87,
     "titulo": "Simulación de audiencia laboral: preparatoria, conciliación y juicio",
     "nueva": true
    }
@@ -2167,16 +2167,16 @@
   "marco": "Código del Trabajo (Chile), reglas sobre procedimiento monitorio",
   "comparacion": "EE. UU.: no existe figura equivalente; semejante a procedimientos monitorios europeos para créditos.",
   "modulos": [
-   47
+   50
   ],
   "clases": [
    {
-    "modulo": 47,
+    "modulo": 50,
     "titulo": "Procedimiento monitorio",
     "nueva": false
    },
    {
-    "modulo": 47,
+    "modulo": 50,
     "titulo": "Audiencia única del procedimiento monitorio laboral: contestación, conciliación y prueba",
     "nueva": true
    }
@@ -2217,16 +2217,16 @@
   "marco": "Dirección del Trabajo (Chile); Código del Trabajo (Chile)",
   "comparacion": "Funcionalmente semejante al reclamo ante la agencia laboral estatal (por ejemplo, el Departamento de Trabajo de EE. UU.); no equivalente.",
   "modulos": [
-   47
+   50
   ],
   "clases": [
    {
-    "modulo": 47,
+    "modulo": 50,
     "titulo": "Comparendo ante la Inspección del Trabajo y mediación laboral: conducción y acta",
     "nueva": true
    },
    {
-    "modulo": 47,
+    "modulo": 50,
     "titulo": "Dirección del Trabajo: fiscalización y multas administrativas",
     "nueva": false
    }
@@ -2266,17 +2266,17 @@
   "marco": "Código del Trabajo (Chile); Dirección del Trabajo (Chile)",
   "comparacion": "EE. UU.: Federal Mediation and Conciliation Service. Comparado con la mediación familiar y civil chilena.",
   "modulos": [
-   47,
-   29
+   50,
+   32
   ],
   "clases": [
    {
-    "modulo": 47,
+    "modulo": 50,
     "titulo": "Comparendo ante la Inspección del Trabajo y mediación laboral: conducción y acta",
     "nueva": true
    },
    {
-    "modulo": 29,
+    "modulo": 32,
     "titulo": "Mediación: principios y rol del mediador",
     "nueva": false
    }
@@ -2315,16 +2315,16 @@
   "marco": "Dirección del Trabajo (Chile); Código del Trabajo (Chile)",
   "comparacion": "EE. UU.: Wage and Hour Division y OSHA, con normas distintas.",
   "modulos": [
-   47
+   50
   ],
   "clases": [
    {
-    "modulo": 47,
+    "modulo": 50,
     "titulo": "Dirección del Trabajo: fiscalización y multas administrativas",
     "nueva": false
    },
    {
-    "modulo": 47,
+    "modulo": 50,
     "titulo": "Fiscalización laboral: visita inspectiva, descargos y reconsideración",
     "nueva": true
    }
@@ -2365,21 +2365,21 @@
   "marco": "Código del Trabajo (Chile), normas sobre negociación colectiva",
   "comparacion": "EE. UU.: National Labor Relations Act con deber de negociar de buena fe. Distintos modelos por país.",
   "modulos": [
-   46
+   49
   ],
   "clases": [
    {
-    "modulo": 46,
+    "modulo": 49,
     "titulo": "Negociación colectiva: titulares y procedimiento reglado",
     "nueva": false
    },
    {
-    "modulo": 46,
+    "modulo": 49,
     "titulo": "Instrumento colectivo: contenido y efectos",
     "nueva": false
    },
    {
-    "modulo": 46,
+    "modulo": 49,
     "titulo": "Reuniones de negociación colectiva: preparación, mesa y cierre del instrumento colectivo",
     "nueva": true
    }
@@ -2419,16 +2419,16 @@
   "marco": "Código del Trabajo (Chile), reglas sobre término del contrato y finiquito",
   "comparacion": "EE. UU.: severance agreements; en Chile los derechos laborales son irrenunciables mientras dura el contrato.",
   "modulos": [
-   45
+   48
   ],
   "clases": [
    {
-    "modulo": 45,
+    "modulo": 48,
     "titulo": "Terminación del contrato: causales y finiquito",
     "nueva": false
    },
    {
-    "modulo": 45,
+    "modulo": 48,
     "titulo": "Negociación de desvinculaciones: reunión, finiquito e indemnizaciones",
     "nueva": true
    }
@@ -2467,16 +2467,16 @@
   "marco": "Código del Trabajo (Chile); Código Civil (Chile) sobre transacción",
   "comparacion": "EE. UU.: settlement agreements con cláusulas de renuncia a reclamos.",
   "modulos": [
-   45
+   48
   ],
   "clases": [
    {
-    "modulo": 45,
+    "modulo": 48,
     "titulo": "Despido injustificado, indemnizaciones y tutela laboral",
     "nueva": false
    },
    {
-    "modulo": 45,
+    "modulo": 48,
     "titulo": "Negociación de desvinculaciones: reunión, finiquito e indemnizaciones",
     "nueva": true
    }
@@ -2516,16 +2516,16 @@
   "marco": "Código del Trabajo (Chile) y reglamento interno de la empresa; Ley Karin (Chile), referencia sin número",
   "comparacion": "EE. UU.: internal investigations con Upjohn warnings y privilegio abogado-cliente.",
   "modulos": [
-   45
+   48
   ],
   "clases": [
    {
-    "modulo": 45,
+    "modulo": 48,
     "titulo": "Investigación interna en la empresa: entrevistas, medidas de resguardo e informe",
     "nueva": true
    },
    {
-    "modulo": 45,
+    "modulo": 48,
     "titulo": "Ley Karin: acoso laboral, sexual y violencia en el trabajo",
     "nueva": false
    }
@@ -2566,22 +2566,22 @@
   "marco": "Ley Karin (Chile), referencia sin número; Código del Trabajo (Chile)",
   "comparacion": "EE. UU.: Title VII y EEOC; no equivalente al régimen chileno.",
   "modulos": [
-   45,
-   87
+   48,
+   91
   ],
   "clases": [
    {
-    "modulo": 45,
+    "modulo": 48,
     "titulo": "Ley Karin: acoso laboral, sexual y violencia en el trabajo",
     "nueva": false
    },
    {
-    "modulo": 87,
+    "modulo": 91,
     "titulo": "Acoso sexual y acoso laboral en el trabajo",
     "nueva": false
    },
    {
-    "modulo": 45,
+    "modulo": 48,
     "titulo": "Procedimiento de investigación de la Ley Karin: denuncia, entrevistas y resolución",
     "nueva": true
    }
@@ -2621,21 +2621,21 @@
   "marco": "Ley de accidentes del trabajo y enfermedades profesionales (Chile), referencia sin número; Código del Trabajo (Chile)",
   "comparacion": "EE. UU.: workers' compensation y OSHA con reglas distintas.",
   "modulos": [
-   47
+   50
   ],
   "clases": [
    {
-    "modulo": 47,
+    "modulo": 50,
     "titulo": "Accidentes del trabajo y enfermedades profesionales",
     "nueva": false
    },
    {
-    "modulo": 47,
+    "modulo": 50,
     "titulo": "Prevención de riesgos y responsabilidad civil del empleador",
     "nueva": false
    },
    {
-    "modulo": 47,
+    "modulo": 50,
     "titulo": "Reuniones y diligencias tras un accidente del trabajo",
     "nueva": true
    }
@@ -2675,16 +2675,16 @@
   "marco": "Código del Trabajo (Chile); leyes de seguridad social (Chile), referencia sin número",
   "comparacion": "Sin equivalente exacto en EE. UU.",
   "modulos": [
-   47
+   50
   ],
   "clases": [
    {
-    "modulo": 47,
+    "modulo": 50,
     "titulo": "Cobranza laboral y previsional",
     "nueva": false
    },
    {
-    "modulo": 47,
+    "modulo": 50,
     "titulo": "Cobro de cotizaciones previsionales: gestión extrajudicial y audiencias de cobranza",
     "nueva": true
    }
@@ -2725,16 +2725,16 @@
   "marco": "Código del Trabajo (Chile), reglas sobre tutela de derechos fundamentales",
   "comparacion": "En EE. UU. hay acciones antidiscriminación con otros estándares.",
   "modulos": [
-   47
+   50
   ],
   "clases": [
    {
-    "modulo": 47,
+    "modulo": 50,
     "titulo": "Procedimiento de tutela de derechos fundamentales",
     "nueva": false
    },
    {
-    "modulo": 47,
+    "modulo": 50,
     "titulo": "Procedimiento de tutela laboral en la práctica: indicios, audiencias y medidas cautelares",
     "nueva": true
    }
@@ -2772,16 +2772,16 @@
   "marco": "Código del Trabajo (Chile), reglas sobre cobranza laboral y previsional",
   "comparacion": "Funcionalmente semejante al juicio ejecutivo civil.",
   "modulos": [
-   47
+   50
   ],
   "clases": [
    {
-    "modulo": 47,
+    "modulo": 50,
     "titulo": "Cobranza laboral y previsional",
     "nueva": false
    },
    {
-    "modulo": 47,
+    "modulo": 50,
     "titulo": "Cobro de cotizaciones previsionales: gestión extrajudicial y audiencias de cobranza",
     "nueva": true
    }
@@ -2821,21 +2821,21 @@
   "marco": "Código del Trabajo (Chile), reglas sobre organizaciones sindicales",
   "comparacion": "EE. UU.: union meetings regulados por el LMRDA y la NLRA.",
   "modulos": [
-   46
+   49
   ],
   "clases": [
    {
-    "modulo": 46,
+    "modulo": 49,
     "titulo": "Organizaciones sindicales: constitución y tipos",
     "nueva": false
    },
    {
-    "modulo": 46,
+    "modulo": 49,
     "titulo": "Fuero sindical y protección de dirigentes",
     "nueva": false
    },
    {
-    "modulo": 46,
+    "modulo": 49,
     "titulo": "Asambleas y reuniones sindicales: convocatoria, quórum y acta",
     "nueva": true
    }
@@ -2875,21 +2875,21 @@
   "marco": "Código del Trabajo (Chile), normas sobre negociación colectiva",
   "comparacion": "Derecho comparado: convenios sectoriales en Europa.",
   "modulos": [
-   46
+   49
   ],
   "clases": [
    {
-    "modulo": 46,
+    "modulo": 49,
     "titulo": "Instrumento colectivo: contenido y efectos",
     "nueva": false
    },
    {
-    "modulo": 46,
+    "modulo": 49,
     "titulo": "Derecho colectivo comparado y diálogo social",
     "nueva": false
    },
    {
-    "modulo": 46,
+    "modulo": 49,
     "titulo": "Reuniones de negociación colectiva: preparación, mesa y cierre del instrumento colectivo",
     "nueva": true
    }
@@ -2929,28 +2929,28 @@
   "marco": "Código de Procedimiento Civil (Chile), reglas sobre conciliación",
   "comparacion": "EE. UU.: settlement conference o mediación annexed to the court; semejanza funcional.",
   "modulos": [
-   27,
-   29,
-   83
+   30,
+   32,
+   87
   ],
   "clases": [
    {
-    "modulo": 27,
+    "modulo": 30,
     "titulo": "Réplica, dúplica y conciliación",
     "nueva": false
    },
    {
-    "modulo": 29,
+    "modulo": 32,
     "titulo": "Conciliación judicial",
     "nueva": false
    },
    {
-    "modulo": 27,
+    "modulo": 30,
     "titulo": "Comparendos y audiencias del procedimiento civil: conciliación, contestación y prueba",
     "nueva": true
    },
    {
-    "modulo": 83,
+    "modulo": 87,
     "titulo": "Simulación de comparendo civil: conciliación y prueba testimonial",
     "nueva": true
    }
@@ -2989,17 +2989,17 @@
   "marco": "Código de Procedimiento Civil (Chile), reglas sobre procedimiento sumario",
   "comparacion": "Sin equivalente exacto en EE. UU.; semejante a una answer más una audiencia inicial.",
   "modulos": [
-   28,
-   27
+   31,
+   30
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Procedimiento sumario",
     "nueva": false
    },
    {
-    "modulo": 27,
+    "modulo": 30,
     "titulo": "Comparendos y audiencias del procedimiento civil: conciliación, contestación y prueba",
     "nueva": true
    }
@@ -3038,22 +3038,22 @@
   "marco": "Código de Procedimiento Civil (Chile), reglas sobre confesión en juicio",
   "comparacion": "EE. UU.: deposition y requests for admission, con alcance y control distintos (entre partes, fuera del tribunal).",
   "modulos": [
-   27,
-   76
+   30,
+   80
   ],
   "clases": [
    {
-    "modulo": 27,
+    "modulo": 30,
     "titulo": "Prueba instrumental, testimonial y confesional",
     "nueva": false
    },
    {
-    "modulo": 76,
+    "modulo": 80,
     "titulo": "Confesión y declaración de parte",
     "nueva": false
    },
    {
-    "modulo": 27,
+    "modulo": 30,
     "titulo": "Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos",
     "nueva": true
    }
@@ -3091,28 +3091,28 @@
   "marco": "Código de Procedimiento Civil (Chile), reglas sobre prueba testimonial",
   "comparacion": "EE. UU.: depositions y testimonio en vivo (live testimony) en el trial. En Chile el sistema procesal civil tradicional es predominantemente escrito; el efecto de la reforma procesal civil: PENDIENTE DE VERIFICAR.",
   "modulos": [
-   27,
-   76,
-   83
+   30,
+   80,
+   87
   ],
   "clases": [
    {
-    "modulo": 27,
+    "modulo": 30,
     "titulo": "Prueba instrumental, testimonial y confesional",
     "nueva": false
    },
    {
-    "modulo": 76,
+    "modulo": 80,
     "titulo": "Prueba testimonial y psicología del testimonio",
     "nueva": false
    },
    {
-    "modulo": 27,
+    "modulo": 30,
     "titulo": "Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos",
     "nueva": true
    },
    {
-    "modulo": 83,
+    "modulo": 87,
     "titulo": "Simulación de comparendo civil: conciliación y prueba testimonial",
     "nueva": true
    }
@@ -3150,17 +3150,17 @@
   "marco": "Código de Procedimiento Civil (Chile), reglas sobre inspección personal del tribunal",
   "comparacion": "EE. UU.: view of the premises; poco frecuente.",
   "modulos": [
-   27,
-   76
+   30,
+   80
   ],
   "clases": [
    {
-    "modulo": 27,
+    "modulo": 30,
     "titulo": "Presunciones, inspección personal e informe de peritos",
     "nueva": false
    },
    {
-    "modulo": 76,
+    "modulo": 80,
     "titulo": "Inspección personal del tribunal y otros medios",
     "nueva": false
    }
@@ -3199,28 +3199,28 @@
   "marco": "Código de Procedimiento Civil (Chile), reglas sobre informe de peritos",
   "comparacion": "EE. UU.: expert witnesses; Daubert o Frye en cuanto a admisibilidad (solo comparativo).",
   "modulos": [
-   27,
-   76,
-   54
+   30,
+   80,
+   58
   ],
   "clases": [
    {
-    "modulo": 27,
+    "modulo": 30,
     "titulo": "Presunciones, inspección personal e informe de peritos",
     "nueva": false
    },
    {
-    "modulo": 76,
+    "modulo": 80,
     "titulo": "Prueba pericial y valoración de informes técnicos",
     "nueva": false
    },
    {
-    "modulo": 54,
+    "modulo": 58,
     "titulo": "Informe pericial: contenido y valoración probatoria",
     "nueva": false
    },
    {
-    "modulo": 27,
+    "modulo": 30,
     "titulo": "Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos",
     "nueva": true
    }
@@ -3260,16 +3260,16 @@
   "marco": "Código de Procedimiento Civil (Chile), reglas sobre medidas prejudiciales",
   "comparacion": "EE. UU.: pre-suit discovery en ciertos estados; Reino Unido: pre-action protocols.",
   "modulos": [
-   27
+   30
   ],
   "clases": [
    {
-    "modulo": 27,
+    "modulo": 30,
     "titulo": "Medidas prejudiciales y cautelares",
     "nueva": false
    },
    {
-    "modulo": 27,
+    "modulo": 30,
     "titulo": "Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución",
     "nueva": true
    }
@@ -3309,16 +3309,16 @@
   "marco": "Código de Procedimiento Civil (Chile), reglas sobre medidas prejudiciales probatorias",
   "comparacion": "EE. UU.: petición para perpetuar testimonio antes de la demanda; semejanza parcial.",
   "modulos": [
-   27
+   30
   ],
   "clases": [
    {
-    "modulo": 27,
+    "modulo": 30,
     "titulo": "Medidas prejudiciales y cautelares",
     "nueva": false
    },
    {
-    "modulo": 27,
+    "modulo": 30,
     "titulo": "Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución",
     "nueva": true
    }
@@ -3357,16 +3357,16 @@
   "marco": "Código de Procedimiento Civil (Chile), reglas sobre medidas prejudiciales precautorias",
   "comparacion": "EE. UU.: temporary restraining order e injunctions en sentido amplio.",
   "modulos": [
-   27
+   30
   ],
   "clases": [
    {
-    "modulo": 27,
+    "modulo": 30,
     "titulo": "Medidas prejudiciales y cautelares",
     "nueva": false
    },
    {
-    "modulo": 27,
+    "modulo": 30,
     "titulo": "Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución",
     "nueva": true
    }
@@ -3406,16 +3406,16 @@
   "marco": "Código de Procedimiento Civil (Chile), reglas sobre medidas precautorias",
   "comparacion": "EE. UU.: preliminary injunction y prejudgment attachment.",
   "modulos": [
-   27
+   30
   ],
   "clases": [
    {
-    "modulo": 27,
+    "modulo": 30,
     "titulo": "Medidas prejudiciales y cautelares",
     "nueva": false
    },
    {
-    "modulo": 27,
+    "modulo": 30,
     "titulo": "Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución",
     "nueva": true
    }
@@ -3455,16 +3455,16 @@
   "marco": "Código de Procedimiento Civil (Chile), reglas sobre exhibición de documentos",
   "comparacion": "EE. UU.: discovery amplio entre partes, sin equivalente en Chile; Chile exige justificar pertinencia.",
   "modulos": [
-   27
+   30
   ],
   "clases": [
    {
-    "modulo": 27,
+    "modulo": 30,
     "titulo": "Prueba instrumental, testimonial y confesional",
     "nueva": false
    },
    {
-    "modulo": 27,
+    "modulo": 30,
     "titulo": "Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos",
     "nueva": true
    }
@@ -3502,17 +3502,17 @@
   "marco": "Código de Procedimiento Civil (Chile), reglas sobre preparación de la vía ejecutiva",
   "comparacion": "EE. UU.: no existe una figura equivalente; el cobro forzoso de deudas se apoya en sentencias y en reglas estatales de enforcement. Semejanza muy parcial.",
   "modulos": [
-   28,
-   27
+   31,
+   30
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Preparación de la vía ejecutiva y medidas prejudiciales ejecutivas",
     "nueva": false
    },
    {
-    "modulo": 27,
+    "modulo": 30,
     "titulo": "Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución",
     "nueva": true
    }
@@ -3552,26 +3552,26 @@
   "marco": "Código de Procedimiento Civil (Chile), reglas sobre juicio ejecutivo y cumplimiento",
   "comparacion": "EE. UU.: writs of execution y garnishment.",
   "modulos": [
-   28
+   31
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Juicio ejecutivo: título ejecutivo y requerimiento",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Embargo y bienes inembargables",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Realización de bienes embargados",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Cumplimiento incidental de la sentencia",
     "nueva": false
    }
@@ -3610,22 +3610,22 @@
   "marco": "Código de Procedimiento Civil (Chile), reglas sobre realización de bienes embargados",
   "comparacion": "EE. UU.: sheriff's sale o foreclosure auction con reglas estatales.",
   "modulos": [
-   28,
-   51
+   31,
+   55
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Realización de bienes embargados",
     "nueva": false
    },
    {
-    "modulo": 51,
+    "modulo": 55,
     "titulo": "Embargo, remate y tercerías",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Remate judicial: bases, subasta y adjudicación como actuación procesal",
     "nueva": true
    }
@@ -3663,11 +3663,11 @@
   "marco": "Código de Procedimiento Civil (Chile), reglas sobre actos judiciales no contenciosos",
   "comparacion": "EE. UU.: probate court y proceedings ex parte con regímenes estatales.",
   "modulos": [
-   28
+   31
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Procedimientos no contenciosos o actos judiciales no contenciosos",
     "nueva": false
    }
@@ -3705,16 +3705,16 @@
   "marco": "PENDIENTE DE VERIFICAR (proyecto o ley de reforma al procedimiento civil, Chile)",
   "comparacion": "Latinoamérica: Código General del Proceso en Uruguay, Colombia y otros.",
   "modulos": [
-   27
+   30
   ],
   "clases": [
    {
-    "modulo": 27,
+    "modulo": 30,
     "titulo": "Reforma procesal civil y su efecto en las audiencias: estado de la reforma",
     "nueva": true
    },
    {
-    "modulo": 27,
+    "modulo": 30,
     "titulo": "Comparendos y audiencias del procedimiento civil: conciliación, contestación y prueba",
     "nueva": true
    }
@@ -3753,22 +3753,22 @@
   "marco": "Ley que crea los Tribunales de Familia (Chile); reglamento de mediación familiar (Chile)",
   "comparacion": "EE. UU.: court-annexed family mediation. Derecho comparado: mediación en España y Argentina.",
   "modulos": [
-   29,
-   25
+   32,
+   27
   ],
   "clases": [
    {
-    "modulo": 29,
+    "modulo": 32,
     "titulo": "Mediación familiar",
     "nueva": false
    },
    {
-    "modulo": 25,
+    "modulo": 27,
     "titulo": "Mediación familiar y derivación a redes de apoyo",
     "nueva": false
    },
    {
-    "modulo": 29,
+    "modulo": 32,
     "titulo": "Sesiones de mediación familiar y acuerdo parental: preparación del abogado y del cliente",
     "nueva": true
    }
@@ -3807,22 +3807,22 @@
   "marco": "Ley que crea los Tribunales de Familia (Chile), reglas sobre procedimiento ordinario",
   "comparacion": "Similar a la pretrial conference estadounidense.",
   "modulos": [
-   24,
-   83
+   26,
+   87
   ],
   "clases": [
    {
-    "modulo": 24,
+    "modulo": 26,
     "titulo": "Tribunales de familia y procedimiento ordinario",
     "nueva": false
    },
    {
-    "modulo": 24,
+    "modulo": 26,
     "titulo": "Audiencias del procedimiento ante tribunales de familia: preparatoria y de juicio",
     "nueva": true
    },
    {
-    "modulo": 83,
+    "modulo": 87,
     "titulo": "Simulación de audiencia de familia: alimentos y cuidado personal",
     "nueva": true
    }
@@ -3863,22 +3863,22 @@
   "marco": "Ley que crea los Tribunales de Familia (Chile), reglas sobre procedimiento ordinario",
   "comparacion": "EE. UU.: bench trial en family court.",
   "modulos": [
-   24,
-   83
+   26,
+   87
   ],
   "clases": [
    {
-    "modulo": 24,
+    "modulo": 26,
     "titulo": "Tribunales de familia y procedimiento ordinario",
     "nueva": false
    },
    {
-    "modulo": 24,
+    "modulo": 26,
     "titulo": "Audiencias del procedimiento ante tribunales de familia: preparatoria y de juicio",
     "nueva": true
    },
    {
-    "modulo": 83,
+    "modulo": 87,
     "titulo": "Simulación de audiencia de familia: alimentos y cuidado personal",
     "nueva": true
    }
@@ -3917,21 +3917,21 @@
   "marco": "Ley que crea los Tribunales de Familia (Chile); leyes de protección de la niñez (Chile)",
   "comparacion": "EE. UU.: child protection hearings (dependency).",
   "modulos": [
-   25
+   27
   ],
   "clases": [
    {
-    "modulo": 25,
+    "modulo": 27,
     "titulo": "Medidas de protección judiciales",
     "nueva": false
    },
    {
-    "modulo": 25,
+    "modulo": 27,
     "titulo": "Sistema de protección de la niñez en Chile",
     "nueva": false
    },
    {
-    "modulo": 25,
+    "modulo": 27,
     "titulo": "Audiencia de medidas de protección y revisión de medidas cautelares en familia",
     "nueva": true
    }
@@ -3970,16 +3970,16 @@
   "marco": "Ley que crea los Tribunales de Familia (Chile), reglas sobre medidas cautelares",
   "comparacion": "Funcional similar a la modificación de medidas provisionales en EE. UU.",
   "modulos": [
-   25
+   27
   ],
   "clases": [
    {
-    "modulo": 25,
+    "modulo": 27,
     "titulo": "Medidas de protección judiciales",
     "nueva": false
    },
    {
-    "modulo": 25,
+    "modulo": 27,
     "titulo": "Audiencia de medidas de protección y revisión de medidas cautelares en familia",
     "nueva": true
    }
@@ -4021,16 +4021,16 @@
   "marco": "Ley de adopción (Chile), referencia sin número; Ley que crea los Tribunales de Familia (Chile)",
   "comparacion": "EE. UU.: adoption finalization hearings.",
   "modulos": [
-   25
+   27
   ],
   "clases": [
    {
-    "modulo": 25,
+    "modulo": 27,
     "titulo": "Adopción",
     "nueva": false
    },
    {
-    "modulo": 25,
+    "modulo": 27,
     "titulo": "Audiencias en los procedimientos de adopción",
     "nueva": true
    }
@@ -4070,27 +4070,27 @@
   "marco": "Ley sobre abandono de familia y pago de pensiones alimenticias (Chile), referencia sin número; Ley que crea los Tribunales de Familia (Chile)",
   "comparacion": "EE. UU.: child support guidelines estatales; modelos distintos.",
   "modulos": [
-   24,
-   83
+   26,
+   87
   ],
   "clases": [
    {
-    "modulo": 24,
+    "modulo": 26,
     "titulo": "Alimentos y cuidado personal",
     "nueva": false
    },
    {
-    "modulo": 24,
+    "modulo": 26,
     "titulo": "Cumplimiento de la pensión de alimentos: apremios y retención",
     "nueva": false
    },
    {
-    "modulo": 24,
+    "modulo": 26,
     "titulo": "Audiencias de alimentos, cuidado personal y relación directa y regular: preparación y práctica",
     "nueva": true
    },
    {
-    "modulo": 83,
+    "modulo": 87,
     "titulo": "Simulación de audiencia de familia: alimentos y cuidado personal",
     "nueva": true
    }
@@ -4130,28 +4130,28 @@
   "marco": "Código Civil (Chile) y Ley que crea los Tribunales de Familia (Chile)",
   "comparacion": "EE. UU.: child custody hearings. Terminología distinta.",
   "modulos": [
-   24,
-   25,
-   83
+   26,
+   27,
+   87
   ],
   "clases": [
    {
-    "modulo": 24,
+    "modulo": 26,
     "titulo": "Alimentos y cuidado personal",
     "nueva": false
    },
    {
-    "modulo": 25,
+    "modulo": 27,
     "titulo": "Interés superior del niño y derecho a ser oído",
     "nueva": false
    },
    {
-    "modulo": 24,
+    "modulo": 26,
     "titulo": "Audiencias de alimentos, cuidado personal y relación directa y regular: preparación y práctica",
     "nueva": true
    },
    {
-    "modulo": 83,
+    "modulo": 87,
     "titulo": "Simulación de audiencia de familia: alimentos y cuidado personal",
     "nueva": true
    }
@@ -4190,17 +4190,17 @@
   "marco": "Código Civil (Chile) y Ley que crea los Tribunales de Familia (Chile)",
   "comparacion": "EE. UU.: visitation / parenting time.",
   "modulos": [
-   25,
-   24
+   27,
+   26
   ],
   "clases": [
    {
-    "modulo": 25,
+    "modulo": 27,
     "titulo": "Relación directa y regular con los hijos",
     "nueva": false
    },
    {
-    "modulo": 24,
+    "modulo": 26,
     "titulo": "Audiencias de alimentos, cuidado personal y relación directa y regular: preparación y práctica",
     "nueva": true
    }
@@ -4241,21 +4241,21 @@
   "marco": "Ley sobre violencia intrafamiliar (Chile), referencia sin número; Ley que crea los Tribunales de Familia (Chile)",
   "comparacion": "EE. UU.: protective order hearings.",
   "modulos": [
-   25
+   27
   ],
   "clases": [
    {
-    "modulo": 25,
+    "modulo": 27,
     "titulo": "Violencia intrafamiliar: concepto y sujetos",
     "nueva": false
    },
    {
-    "modulo": 25,
+    "modulo": 27,
     "titulo": "Procedimiento y medidas cautelares en violencia intrafamiliar",
     "nueva": false
    },
    {
-    "modulo": 25,
+    "modulo": 27,
     "titulo": "Audiencias de violencia intrafamiliar: cautelares y juicio",
     "nueva": true
    }
@@ -4296,21 +4296,21 @@
   "marco": "Ley de matrimonio civil (Chile), referencia sin número; Ley que crea los Tribunales de Familia (Chile)",
   "comparacion": "EE. UU.: no-fault divorce con reglas estatales.",
   "modulos": [
-   24
+   26
   ],
   "clases": [
    {
-    "modulo": 24,
+    "modulo": 26,
     "titulo": "Divorcio y sus causales",
     "nueva": false
    },
    {
-    "modulo": 24,
+    "modulo": 26,
     "titulo": "Compensación económica",
     "nueva": false
    },
    {
-    "modulo": 24,
+    "modulo": 26,
     "titulo": "Audiencias en divorcio, compensación económica y filiación",
     "nueva": true
    }
@@ -4350,21 +4350,21 @@
   "marco": "Código Civil (Chile) y Ley que crea los Tribunales de Familia (Chile)",
   "comparacion": "EE. UU.: paternity actions.",
   "modulos": [
-   24
+   26
   ],
   "clases": [
    {
-    "modulo": 24,
+    "modulo": 26,
     "titulo": "Filiación: determinación y acciones",
     "nueva": false
    },
    {
-    "modulo": 24,
+    "modulo": 26,
     "titulo": "Reclamación e impugnación de filiación: legitimación y plazos",
     "nueva": false
    },
    {
-    "modulo": 24,
+    "modulo": 26,
     "titulo": "Audiencias en divorcio, compensación económica y filiación",
     "nueva": true
    }
@@ -4404,16 +4404,16 @@
   "marco": "Ley que crea los Tribunales de Familia (Chile), reglas sobre cumplimiento",
   "comparacion": "EE. UU.: contempt hearings.",
   "modulos": [
-   24
+   26
   ],
   "clases": [
    {
-    "modulo": 24,
+    "modulo": 26,
     "titulo": "Cumplimiento de la pensión de alimentos: apremios y retención",
     "nueva": false
    },
    {
-    "modulo": 24,
+    "modulo": 26,
     "titulo": "Cumplimiento de resoluciones de familia: audiencias de apremio e incumplimiento",
     "nueva": true
    }
@@ -4451,16 +4451,16 @@
   "marco": "Ley que crea los Tribunales de Familia (Chile); Convención sobre los Derechos del Niño",
   "comparacion": "EE. UU.: in camera interview o guardian ad litem; reglas variables.",
   "modulos": [
-   25
+   27
   ],
   "clases": [
    {
-    "modulo": 25,
+    "modulo": 27,
     "titulo": "Interés superior del niño y derecho a ser oído",
     "nueva": false
    },
    {
-    "modulo": 25,
+    "modulo": 27,
     "titulo": "Entrevista reservada y escucha de niños, niñas y adolescentes en el proceso",
     "nueva": true
    }

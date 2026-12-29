@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 85 · Derecho electoral, partidos políticos y participación ciudadana
+# Módulo 85 · LegalTech, datos, ciberseguridad e inteligencia artificial jurídica
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,149 +16,200 @@
 
 ![Módulo 85](../../assets/modulos/modulo-85.svg)
 
-**Bloque I · Materias especiales y transversales** · 18 clases (15 de contenido y 3 de cierre) · Clases 85-01–85-18 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 35 clases (32 de contenido y 3 de cierre) · Clases 85-01–85-35 · Jurisdicción principal: Chile
 
-[← Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 86 →](modulo-86.md)
+[← Módulo 84](modulo-84.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 86 →](modulo-86.md)
 
 ## 🎯 Objetivo
 
-comprender el sistema electoral chileno, la organización de los partidos y los mecanismos de participación y control de la política.
+usar y evaluar críticamente la tecnología en el ejercicio del Derecho, con atención a sus riesgos y límites.
 
 ## 📖 De qué trata
 
-Este módulo explica cómo se organizan las elecciones y la vida política regulada por el Derecho. Parte del sufragio y los sistemas electorales, sigue con los órganos que administran y juzgan las elecciones, y recorre los partidos políticos, el financiamiento de la política, la propaganda y los mecanismos de participación directa. Termina con los delitos electorales y los vínculos entre dinero y política. Sirve para entender las reglas del juego democrático y para actuar en causas electorales.
+Aborda cómo la tecnología cambia el Derecho: herramientas jurídicas, bases de datos, datos personales, ciberseguridad, evidencia digital, inteligencia artificial, blockchain y criptoactivos. Pone énfasis en verificar resultados, resguardar datos y asumir responsabilidad por el uso.
 
-Este módulo explica cómo se organiza el poder por medio del voto. Parte por el sufragio, el padrón y los principios del derecho electoral, y sigue con los sistemas electorales, o fórmulas que convierten votos en escaños. Para Chile se estudia la inscripción automática y el voto obligatorio, la administración de los procesos por el Servicio Electoral y la justicia electoral: el Tribunal Calificador de Elecciones y los tribunales electorales regionales.
+Este módulo estudia cómo la tecnología cambia el trabajo jurídico y qué riesgos trae. Parte por el panorama del LegalTech, la automatización de documentos, las bases de datos jurídicas y la analítica de jurisprudencia, y luego se detiene en la inteligencia artificial: sus fundamentos, los modelos de lenguaje, las alucinaciones, que producen citas inexistentes, y la responsabilidad humana de verificar.
 
-Se revisan después las reclamaciones, la calificación y el escrutinio, y el mundo de los partidos políticos: su constitución, su democracia interna y la disolución. Una parte importante trata del dinero en la política: financiamiento público y privado, control del gasto electoral, rendición de cuentas y propaganda, con la franja televisiva. Se agregan los plebiscitos, consultas y otros mecanismos de democracia directa.
+A continuación se ocupa de los efectos sociales de la IA: sesgos algorítmicos, decisiones automatizadas, regulación comparada y uso de IA por tribunales, fiscalías y policías, junto con la auditoría independiente de algoritmos. En paralelo se estudian los datos y la seguridad: protección de datos personales, flujos transfronterizos, ciberseguridad, delitos informáticos, respuesta a incidentes y comités de datos y seguridad.
 
-La última parte estudia el lado sancionador y práctico: delitos electorales, cohecho vinculado a elecciones (la denominación exacta se verifica en la fuente oficial), transparencia de campañas, intervencionismo electoral, financiamiento irregular y los vínculos entre política y corrupción, junto con las audiencias y alegatos ante la justicia electoral. Quien lo termina sabe quién organiza una elección, cómo se reclama un resultado y qué conductas son infracciones o delitos.
+Una tercera parte se ocupa de la prueba digital: evidencia electrónica, deepfakes, peritaje informático y autenticidad de documentos. Se agregan blockchain, contratos inteligentes y criptoactivos. El módulo cierra con una serie práctica: tipología de errores de IA, protocolo de verificación de una respuesta, confidencialidad al usar herramientas, declaración de uso y trazabilidad, taller de detección de errores en textos FICTICIOS y responsabilidad por daños causados por sistemas de IA. Es un módulo central para el criterio profesional de hoy.
 
 ![Recorrido de las clases del módulo 85](../../assets/modulos/modulo-85-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo abre el bloque de materias especiales y transversales. Retoma lo visto en derecho constitucional y administrativo sobre el Estado, los derechos políticos y la organización del poder, y lo especializa en la mecánica de elecciones y partidos. Viene después de la práctica profesional porque aplica sus habilidades: reclamar, alegar y probar ante tribunales especiales.
+Este módulo sigue al de administración de tribunales y Oficina Judicial Virtual, que mostró la tecnología en el sistema de justicia, y amplía el panorama hacia el trabajo del abogado y los riesgos de la IA. Precede a los módulos de casos históricos, clínica jurídica y proyecto final, donde se exigirá declarar y verificar el uso de IA.
 
-Da por sabidos los principios del Derecho constitucional, la separación de poderes y el procedimiento administrativo. No exige conocimientos de ciencia política.
+Da por sabidos los deberes éticos del módulo de ética, especialmente el secreto profesional y la veracidad, y las bases de la prueba. No exige programación; se explica cada concepto técnico en términos simples.
 
-Habilita el estudio de otros módulos del bloque con un punto de contacto, como el de sociología jurídica, que analiza la participación y los movimientos sociales, y el de pueblos indígenas, donde se vuelven a ver derechos de participación. También prepara para entender los temas de transparencia y probidad que cruzan todo el sector público.
+Es un módulo transversal: lo que aquí se aprende se aplica en todos los demás. Por eso esta ruta, y todo el programa, insiste en que la IA nunca es fuente, que su uso se declara y que todo lo que produce debe verificarse en la fuente oficial. Después de este módulo, ese hábito pasa a ser método.
 
 ## 🧰 Antes de empezar
 
-Basta con conocer el funcionamiento general del Estado chileno y la idea de que votar es un derecho político. No se necesita militancia ni opinión política: el módulo estudia las reglas, no a los partidos concretos.
+Se necesita la voluntad de desconfiar de lo que suena bien. Conviene haber usado alguna vez un asistente de IA para comprobar en carne propia cómo puede equivocarse con total seguridad.
 
-Hábitos propios: separar siempre la norma electoral de la opinión sobre ella; revisar la fecha de cada proceso o reforma; y comprobar cualquier dato de resultados o de gasto en la fuente oficial del organismo electoral. Los casos de estudio son FICTICIOS, con partidos y candidatos inventados.
+Hábitos propios: nunca pegar datos personales o confidenciales de clientes en una herramienta sin una política clara y autorizada; guardar el registro de instrucciones y respuestas; verificar cada norma, cada cita y cada fecha en la fuente oficial; y declarar el uso de IA en el trabajo que se entrega.
 
-Los plazos de reclamación, las reglas de financiamiento y los umbrales cambian con las reformas; se verifican en la fuente oficial al desarrollar cada clase. No se citan números de normas.
+Cada regla sobre datos personales, ciberseguridad o regulación de IA se verifica en la fuente oficial al desarrollar la clase; no se cita ninguna norma desde la memoria. Los textos de práctica son FICTICIOS.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-85-01"></a>
-- **85-01 · Sufragio, padrón y principios del derecho electoral** — Explica qué es el sufragio, qué es el padrón y qué principios guían el derecho electoral. Sirve para comprender las bases de cualquier elección.  
-  <sub>[← 84-19](modulo-84.md#clase-84-19) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-02 →](#clase-85-02)</sub>
+- **85-01 · Panorama del LegalTech y su ecosistema** — Ofrece un mapa de las herramientas y empresas que aplican tecnología al trabajo jurídico.  
+  <sub>[← 84-16](modulo-84.md#clase-84-16) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-02 →](#clase-85-02)</sub>
 <a id="clase-85-02"></a>
-- **85-02 · Sistemas electorales y fórmulas de conversión de votos en escaños** — Compara las formas de convertir votos en cargos y muestra cómo cambian los resultados con cada fórmula. Se usan ejemplos FICTICIOS con números sencillos.  
-  <sub>[← 85-01](#clase-85-01) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-03 →](#clase-85-03)</sub>
+- **85-02 · Automatización de documentos y flujos de trabajo** — Explica cómo se automatizan documentos y tareas repetitivas y qué cuidados se necesitan.  
+  <sub>[← 85-01](#clase-85-01) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-03 →](#clase-85-03)</sub>
 <a id="clase-85-03"></a>
-- **85-03 · Inscripción automática y voto obligatorio en el sistema chileno** — Describe cómo se arma el padrón y qué significa que el voto sea obligatorio. El régimen vigente se verifica en la fuente oficial al desarrollar la clase.  
-  <sub>[← 85-02](#clase-85-02) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-04 →](#clase-85-04)</sub>
+- **85-03 · Bases de datos jurídicas y búsqueda de información legal** — Enseña cómo buscar con eficacia en bases oficiales y comerciales y cómo contrastar resultados.  
+  <sub>[← 85-02](#clase-85-02) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-04 →](#clase-85-04)</sub>
 <a id="clase-85-04"></a>
-- **85-04 · Servicio Electoral y administración de los procesos electorales** — Presenta el órgano que organiza los procesos electorales y sus funciones principales. Sirve para saber a quién acudir en cada trámite.  
-  <sub>[← 85-03](#clase-85-03) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-05 →](#clase-85-05)</sub>
+- **85-04 · Analítica de datos y jurisprudencia cuantitativa** — Presenta cómo se analiza la jurisprudencia con datos y qué límites tiene esa información.  
+  <sub>[← 85-03](#clase-85-03) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-05 →](#clase-85-05)</sub>
 <a id="clase-85-05"></a>
-- **85-05 · Tribunal Calificador de Elecciones y tribunales electorales regionales** — Explica qué órganos juzgan las elecciones y cómo se reparte su competencia. Sirve para entender dónde se reclama cada tipo de conflicto.  
-  <sub>[← 85-04](#clase-85-04) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-06 →](#clase-85-06)</sub>
+- **85-05 · Fundamentos de la inteligencia artificial aplicada al Derecho** — Explica en términos simples qué es la inteligencia artificial y cómo se relaciona con el Derecho.  
+  <sub>[← 85-04](#clase-85-04) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-06 →](#clase-85-06)</sub>
 <a id="clase-85-06"></a>
-- **85-06 · Reclamaciones, calificación y escrutinio de elecciones** — Enseña las etapas desde el escrutinio hasta la proclamación y cuándo y cómo se puede reclamar. Los plazos se verifican en la fuente oficial.  
-  <sub>[← 85-05](#clase-85-05) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-07 →](#clase-85-07)</sub>
+- **85-06 · Modelos de lenguaje en el trabajo jurídico** — Describe qué pueden y qué no pueden hacer estos modelos al apoyar un trabajo jurídico.  
+  <sub>[← 85-05](#clase-85-05) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-07 →](#clase-85-07)</sub>
 <a id="clase-85-07"></a>
-- **85-07 · Constitución, democracia interna y disolución de partidos políticos** — Explica cómo nace un partido, cómo deben funcionar sus órganos internos y en qué casos puede disolverse. Sirve para entender su estatuto jurídico.  
-  <sub>[← 85-06](#clase-85-06) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-08 →](#clase-85-08)</sub>
+- **85-07 · Alucinaciones de la IA y citas inexistentes** — Explica por qué una IA puede inventar normas o sentencias y cómo detectarlo.  
+  <sub>[← 85-06](#clase-85-06) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-08 →](#clase-85-08)</sub>
 <a id="clase-85-08"></a>
-- **85-08 · Financiamiento público y privado de la política** — Distingue las fuentes de dinero de la política y los límites que se imponen. Sirve para ver por qué se regula esta materia con rigor.  
-  <sub>[← 85-07](#clase-85-07) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-09 →](#clase-85-09)</sub>
+- **85-08 · Verificación humana y responsabilidad por el uso de IA** — Enseña por qué la persona que firma el trabajo sigue siendo responsable y cómo documentar la revisión.  
+  <sub>[← 85-07](#clase-85-07) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-09 →](#clase-85-09)</sub>
 <a id="clase-85-09"></a>
-- **85-09 · Control del gasto electoral y rendición de cuentas** — Explica cómo se controla el gasto de las campañas y cómo se rinden cuentas. Se muestran las obligaciones de candidatos y administradores electorales.  
-  <sub>[← 85-08](#clase-85-08) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-10 →](#clase-85-10)</sub>
+- **85-09 · Sesgos algorítmicos y decisiones automatizadas** — Explica cómo los algoritmos pueden reproducir prejuicios y qué derechos se afectan en decisiones automatizadas.  
+  <sub>[← 85-08](#clase-85-08) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-10 →](#clase-85-10)</sub>
 <a id="clase-85-10"></a>
-- **85-10 · Propaganda electoral y franja televisiva** — Presenta las reglas sobre propaganda en distintos medios y cómo se asigna tiempo en televisión. Los detalles se verifican en la fuente oficial.  
-  <sub>[← 85-09](#clase-85-09) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-11 →](#clase-85-11)</sub>
+- **85-10 · Regulación de la inteligencia artificial en perspectiva comparada** — Compara cómo distintos países regulan la inteligencia artificial y qué enseñan sus modelos.  
+  <sub>[← 85-09](#clase-85-09) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-11 →](#clase-85-11)</sub>
 <a id="clase-85-11"></a>
-- **85-11 · Plebiscitos, consultas y mecanismos de democracia directa** — Compara plebiscitos, consultas y otras formas de decisión directa, y cuándo proceden. Sirve para ver cómo se complementa la democracia representativa.  
-  <sub>[← 85-10](#clase-85-10) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-12 →](#clase-85-12)</sub>
+- **85-11 · Flujos transfronterizos de datos y estándares globales de privacidad** — Describe cómo se mueven los datos entre países y qué estándares existen.  
+  <sub>[← 85-10](#clase-85-10) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-12 →](#clase-85-12)</sub>
 <a id="clase-85-12"></a>
-- **85-12 · Delitos electorales, cohecho político y transparencia de campañas** — Explica los delitos vinculados a las elecciones y las reglas de transparencia en las campañas; la denominación y el alcance de las figuras se verifican en la fuente oficial. Se estudian las conductas, sin referir casos reales.  
-  <sub>[← 85-11](#clase-85-11) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-13 →](#clase-85-13)</sub>
+- **85-12 · Protección de datos personales y privacidad en el estudio jurídico** — Explica los deberes del estudio como responsable de datos de sus clientes.  
+  <sub>[← 85-11](#clase-85-11) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-13 →](#clase-85-13)</sub>
 <a id="clase-85-13"></a>
-- **85-13 · Audiencias y alegatos ante la justicia electoral** — Enseña cómo se prepara y se desarrolla una audiencia ante un tribunal electoral: orden de los argumentos y uso de la prueba. Se practica con un caso FICTICIO.  
-  <sub>[← 85-12](#clase-85-12) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-14 →](#clase-85-14)</sub>
+- **85-13 · Ciberseguridad y protección de la información del cliente** — Presenta medidas básicas para proteger la información del cliente de accesos no autorizados.  
+  <sub>[← 85-12](#clase-85-12) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-14 →](#clase-85-14)</sub>
 <a id="clase-85-14"></a>
-- **85-14 · Intervencionismo electoral: intervención de funcionarios en campañas y reflejo en la probidad** — Explica por qué se limita que autoridades y funcionarios intervengan en campañas y cómo se relaciona con la probidad. Se usan ejemplos FICTICIOS.  
-  <sub>[← 85-13](#clase-85-13) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-15 →](#clase-85-15)</sub>
+- **85-14 · Delitos informáticos y respuesta a incidentes** — Describe tipos generales de delitos informáticos y cómo se responde de forma ordenada ante un incidente.  
+  <sub>[← 85-13](#clase-85-13) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-15 →](#clase-85-15)</sub>
 <a id="clase-85-15"></a>
-- **85-15 · Financiamiento irregular de campañas y vínculos entre política y corrupción** — Analiza cómo el aporte irregular a campañas puede conectar con corrupción y cómo se previene. Se estudian mecanismos de control, sin casos reales.  
-  <sub>[← 85-14](#clase-85-14) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-16 →](#clase-85-16)</sub>
+- **85-15 · Evidencia digital y su preservación** — Explica cómo se preserva un dato digital para que pueda usarse como prueba.  
+  <sub>[← 85-14](#clase-85-14) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-16 →](#clase-85-16)</sub>
 <a id="clase-85-16"></a>
-- **85-16 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 85-15](#clase-85-15) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-17 →](#clase-85-17)</sub>
+- **85-16 · Deepfakes y pruebas manipuladas** — Presenta cómo se identifican contenidos falsos creados por medios digitales y cómo afectan a la prueba.  
+  <sub>[← 85-15](#clase-85-15) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-17 →](#clase-85-17)</sub>
 <a id="clase-85-17"></a>
-- **85-17 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 85-16](#clase-85-16) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-18 →](#clase-85-18)</sub>
+- **85-17 · Peritaje informático y autenticidad de documentos digitales** — Explica cómo se determina si un documento digital es auténtico y qué hace el perito informático.  
+  <sub>[← 85-16](#clase-85-16) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-18 →](#clase-85-18)</sub>
 <a id="clase-85-18"></a>
-- **85-18 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 85-17](#clase-85-17) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [86-01 →](modulo-86.md#clase-86-01)</sub>
+- **85-18 · Blockchain, contratos inteligentes y su valor jurídico** — Describe qué son estos conceptos y qué valor jurídico se les reconoce.  
+  <sub>[← 85-17](#clase-85-17) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-19 →](#clase-85-19)</sub>
+<a id="clase-85-19"></a>
+- **85-19 · Criptoactivos y activos digitales ante el Derecho** — Explica qué son los activos digitales y cómo los trata el Derecho.  
+  <sub>[← 85-18](#clase-85-18) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-20 →](#clase-85-20)</sub>
+<a id="clase-85-20"></a>
+- **85-20 · Comité de protección de datos y de ciberseguridad en la empresa** — Describe cómo se organiza una instancia interna que supervisa la protección de datos y la seguridad.  
+  <sub>[← 85-19](#clase-85-19) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-21 →](#clase-85-21)</sub>
+<a id="clase-85-21"></a>
+- **85-21 · Innovación y LegalTech: comités de tecnología y adopción en el estudio** — Explica cómo un estudio decide adoptar nuevas tecnologías de manera responsable.  
+  <sub>[← 85-20](#clase-85-20) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-22 →](#clase-85-22)</sub>
+<a id="clase-85-22"></a>
+- **85-22 · Seguridad y confidencialidad de la información: políticas y comités del estudio** — Presenta políticas internas que protegen la información y las personas a cargo de supervisarlas.  
+  <sub>[← 85-21](#clase-85-21) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-23 →](#clase-85-23)</sub>
+<a id="clase-85-23"></a>
+- **85-23 · Uso de inteligencia artificial por tribunales, fiscalías y policías: garantías, transparencia y límites** — Analiza qué garantías y límites deben aplicarse cuando los organismos del sistema usan estas herramientas.  
+  <sub>[← 85-22](#clase-85-22) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-24 →](#clase-85-24)</sub>
+<a id="clase-85-24"></a>
+- **85-24 · Tipología de errores de la inteligencia artificial en el trabajo jurídico** — Presenta una clasificación de los errores típicos de la IA aplicada al Derecho y cómo reconocerlos.  
+  <sub>[← 85-23](#clase-85-23) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-25 →](#clase-85-25)</sub>
+<a id="clase-85-25"></a>
+- **85-25 · Protocolo de verificación de una respuesta de IA: normas, citas, vigencia y jurisdicción** — Enseña a comprobar una respuesta de IA en fuentes oficiales: norma, cita, vigencia y jurisdicción.  
+  <sub>[← 85-24](#clase-85-24) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-26 →](#clase-85-26)</sub>
+<a id="clase-85-26"></a>
+- **85-26 · Confidencialidad y datos del cliente al usar herramientas de inteligencia artificial** — Explica qué información del cliente no debe ingresarse en una herramienta y qué medidas tomar.  
+  <sub>[← 85-25](#clase-85-25) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-27 →](#clase-85-27)</sub>
+<a id="clase-85-27"></a>
+- **85-27 · Declaración de uso de IA, trazabilidad, registro de instrucciones y versiones y revisión del trabajo asistido** — Describe cómo declarar el uso de IA, qué registros llevar y cómo revisar un trabajo apoyado en ella.  
+  <sub>[← 85-26](#clase-85-26) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-28 →](#clase-85-28)</sub>
+<a id="clase-85-28"></a>
+- **85-28 · Taller de detección de errores en textos jurídicos ficticios generados por IA** — Propone un ejercicio con textos ficticios con errores para entrenar la revisión crítica.  
+  <sub>[← 85-27](#clase-85-27) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-29 →](#clase-85-29)</sub>
+<a id="clase-85-29"></a>
+- **85-29 · Responsabilidad penal y civil por daños causados por sistemas de inteligencia artificial** — Presenta los criterios para establecer quién responde cuando un sistema causa un daño.  
+  <sub>[← 85-28](#clase-85-28) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-30 →](#clase-85-30)</sub>
+<a id="clase-85-30"></a>
+- **85-30 · Auditoría independiente de algoritmos en la justicia: modelos y experiencias comparadas** — Explica cómo se revisan de manera independiente los algoritmos usados en la justicia y qué experiencias existen.  
+  <sub>[← 85-29](#clase-85-29) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-31 →](#clase-85-31)</sub>
+<a id="clase-85-31"></a>
+- **85-31 · Ley marco de ciberseguridad y deberes de reporte** — Sujetos obligados, autoridad competente, incidentes y sanciones.  
+  <sub>[← 85-30](#clase-85-30) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-32 →](#clase-85-32)</sub>
+<a id="clase-85-32"></a>
+- **85-32 · La regulación chilena de la inteligencia artificial en tramitación** — Contenido del proyecto, estado verificado y diferencias con una ley vigente.  
+  <sub>[← 85-31](#clase-85-31) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-33 →](#clase-85-33)</sub>
+<a id="clase-85-33"></a>
+- **85-33 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 85-32](#clase-85-32) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-34 →](#clase-85-34)</sub>
+<a id="clase-85-34"></a>
+- **85-34 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 85-33](#clase-85-33) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [85-35 →](#clase-85-35)</sub>
+<a id="clase-85-35"></a>
+- **85-35 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 85-34](#clase-85-34) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [86-01 →](modulo-86.md#clase-86-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Sistema electoral
+### Alucinación
 
-Es la fórmula que convierte votos en cargos. Ejemplo FICTICIO: con la misma cantidad de votos, dos fórmulas distintas pueden dar un número diferente de escaños a un partido.
+Es cuando un modelo de lenguaje inventa datos, normas o sentencias que parecen reales. Ejemplo FICTICIO: una IA cita una sentencia con rol y fecha plausibles que no existe.
 
-### Voto obligatorio e inscripción automática
+### Verificación humana
 
-Hoy los electores quedan inscritos automáticamente y votar es un deber con ciertas excepciones. Se estudia cómo se verifica en la fuente.
+Todo texto asistido por IA debe ser revisado por una persona que responde por él. Es la última barrera antes de firmar.
 
-### Justicia electoral
+### Sesgo algorítmico
 
-Son los tribunales que resuelven reclamaciones y califican elecciones, separados de los tribunales comunes.
+Es cuando un sistema reproduce prejuicios de los datos con que se entrenó y perjudica a ciertos grupos. Por eso se auditan los algoritmos usados en justicia.
 
-### Control del gasto electoral
+### Cadena de preservación digital
 
-Es la vigilancia de cuánto se gasta en campaña y quién financia. Busca igualdad entre candidatos y transparencia.
+Es el registro de cómo se obtuvo y se conservó una evidencia electrónica para demostrar que no fue alterada.
 
-### Democracia directa
+### Deepfake
 
-Son mecanismos en que la ciudadanía decide o se pronuncia, como plebiscitos y consultas. Complementan, no reemplazan, la representación.
+Es un video, audio o imagen creados o alterados con IA que simulan ser reales. Plantea desafíos nuevos de autenticidad.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Confundir el Servicio Electoral con el Tribunal Calificador de Elecciones. | El primero administra los procesos; el segundo resuelve reclamaciones y califica elecciones. |
-| Pensar que todo reclamo electoral va a los tribunales comunes. | Hay tribunales y procedimientos especiales con plazos propios. |
-| Creer que financiar una campaña es un asunto privado. | Está regulado por límites, transparencia y rendición de cuentas. |
-| Mezclar propaganda con intervencionismo. | La propaganda es regulada; el intervencionismo es uso indebido de un cargo para influir en una elección. |
-| Entender el plebiscito como una elección más. | Tiene reglas, objeto y efectos distintos. |
-| Citar resultados electorales de memoria. | Se verifican en la fuente oficial con fecha de consulta. |
+| Usar la respuesta de una IA como fuente. | La IA nunca es fuente; se contrasta con la norma, la sentencia o la doctrina oficial. |
+| Subir documentos de clientes a una herramienta sin revisar condiciones. | Se aplica una política de confidencialidad y se evita el ingreso de datos sensibles. |
+| Creer que una cita con formato correcto es verdadera. | El formato no prueba nada; se busca en el sitio oficial. |
+| Pensar que un sistema automatizado decide con neutralidad. | Puede reproducir sesgos; se exige transparencia y revisión humana. |
+| Descuidar la ciberseguridad del estudio. | La seguridad es un deber hacia el cliente; incluye contraseñas, copias y respuesta a incidentes. |
+| Aceptar un audio o video sin analizar su autenticidad. | Se pide peritaje y se revisa su origen y su integridad. |
 
 ## ✅ Al terminar podrás
 
-- explicarás cómo se organiza el sufragio y el padrón
-- compararás sistemas electorales y su efecto en la representación
-- distinguirás la función del Servicio Electoral y de la justicia electoral
-- explicarás las reglas de partidos políticos y su democracia interna
-- analizarás las reglas de financiamiento y control del gasto
-- identificarás los delitos e infracciones electorales
-- prepararás una reclamación o un alegato ante la justicia electoral
+- explicarás qué hacen y qué no hacen los modelos de lenguaje
+- aplicarás un protocolo de verificación a una respuesta de IA
+- detectarás las alucinaciones y las citas inexistentes
+- protegerás datos y confidencialidad al usar herramientas digitales
+- distinguirás los riesgos de sesgo y de decisiones automatizadas
+- reconocerás los desafíos de la prueba digital y los deepfakes
+- declararás y documentarás el uso de IA en tu trabajo
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia primero el voto y los sistemas, luego las instituciones (Servicio Electoral y tribunales), después partidos y financiamiento, y por último delitos, sanciones y audiencias. Haz un diagrama del ciclo de una elección, desde la convocatoria hasta la calificación.
+Haz el módulo en tres tramos: panorama y herramientas, IA y sus riesgos, datos, seguridad y prueba digital. Mantén durante todo el módulo un cuaderno de pruebas: cada vez que uses una herramienta, anota la pregunta, la respuesta y lo que comprobaste en la fuente.
 
-Ejercicio útil: aplica dos fórmulas electorales a una elección FICTICIA y compara los resultados. En el laboratorio adversarial verifica una afirmación de IA sobre el sistema vigente en la fuente oficial. La evaluación aplicada pide redactar un esquema de reclamación. Cierra anotando las reglas que debes revisar por vigencia.
+En los talleres de detección de errores trabaja con textos FICTICIOS que contienen fallas conocidas y marca cada una. En el laboratorio adversarial intenta engañar a una IA con una pregunta capciosa y registra cómo responde. La evaluación aplicada exige entregar un texto con declaración de uso y verificación de cada cita. Cierra con tu propia política de uso responsable de IA.
 
 ## 🏛️ Fuentes del módulo
 
@@ -166,19 +217,20 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Servicio Electoral de Chile](https://www.servel.cl) | Padrón, procesos y financiamiento electoral |
-| [Tribunal Calificador de Elecciones](https://www.tricel.cl) | Calificación y reclamaciones |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de normas electorales |
-| [Cámara de Diputadas y Diputados](https://www.camara.cl) | Tramitación de proyectos sobre materia electoral |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de normas sobre datos y delitos informáticos |
+| [Poder Judicial](https://www.pjud.cl) | Uso de tecnologías en la justicia |
+| [Ministerio Público](https://www.fiscaliadechile.cl) | Investigación de delitos informáticos y evidencia digital |
+| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Acceso a información pública; la autoridad vigente en protección de datos personales se verifica en su portal oficial al desarrollar la clase |
+| [Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos](https://www.ohchr.org) | Estándares sobre tecnología y derechos |
 
 ## 🔗 Dónde encaja
 
-Este módulo pertenece al [bloque I](../bloques/I/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+Este módulo pertenece al [bloque H](../bloques/H/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 10 · Teoría de la Constitución y bases de la institucionalidad](modulo-10.md)
-- [Módulo 13 · Orgánica del Estado: poderes, Congreso y proceso legislativo](modulo-13.md)
+- [Módulo 78 · Escritura jurídica y técnica legislativa](modulo-78.md)
+- [Módulo 80 · Teoría y estrategia de la prueba](modulo-80.md)
 
 ## 📚 Clases
 
@@ -186,79 +238,77 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 85-01 | Sufragio, padrón y principios del derecho electoral | contenido | planificada |
-| 85-02 | Sistemas electorales y fórmulas de conversión de votos en escaños | contenido | planificada |
-| 85-03 | Inscripción automática y voto obligatorio en el sistema chileno | contenido | planificada |
-| 85-04 | Servicio Electoral y administración de los procesos electorales | contenido | planificada |
-| 85-05 | Tribunal Calificador de Elecciones y tribunales electorales regionales | contenido | planificada |
-| 85-06 | Reclamaciones, calificación y escrutinio de elecciones | contenido | planificada |
-| 85-07 | Constitución, democracia interna y disolución de partidos políticos | contenido | planificada |
-| 85-08 | Financiamiento público y privado de la política | contenido | planificada |
-| 85-09 | Control del gasto electoral y rendición de cuentas | contenido | planificada |
-| 85-10 | Propaganda electoral y franja televisiva | contenido | planificada |
-| 85-11 | Plebiscitos, consultas y mecanismos de democracia directa | contenido | planificada |
-| 85-12 | Delitos electorales, cohecho político y transparencia de campañas | contenido | planificada |
-| 85-13 | Audiencias y alegatos ante la justicia electoral | contenido | planificada |
-| 85-14 | Intervencionismo electoral: intervención de funcionarios en campañas y reflejo en la probidad | contenido | planificada |
-| 85-15 | Financiamiento irregular de campañas y vínculos entre política y corrupción | contenido | planificada |
-| 85-16 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 85-17 | Evaluación aplicada | cierre | planificada |
-| 85-18 | Integración y control de vigencia | cierre | planificada |
+| 85-01 | Panorama del LegalTech y su ecosistema | contenido | planificada |
+| 85-02 | Automatización de documentos y flujos de trabajo | contenido | planificada |
+| 85-03 | Bases de datos jurídicas y búsqueda de información legal | contenido | planificada |
+| 85-04 | Analítica de datos y jurisprudencia cuantitativa | contenido | planificada |
+| 85-05 | Fundamentos de la inteligencia artificial aplicada al Derecho | contenido | planificada |
+| 85-06 | Modelos de lenguaje en el trabajo jurídico | contenido | planificada |
+| 85-07 | Alucinaciones de la IA y citas inexistentes | contenido | planificada |
+| 85-08 | Verificación humana y responsabilidad por el uso de IA | contenido | planificada |
+| 85-09 | Sesgos algorítmicos y decisiones automatizadas | contenido | planificada |
+| 85-10 | Regulación de la inteligencia artificial en perspectiva comparada | contenido | planificada |
+| 85-11 | Flujos transfronterizos de datos y estándares globales de privacidad | contenido | planificada |
+| 85-12 | Protección de datos personales y privacidad en el estudio jurídico | contenido | planificada |
+| 85-13 | Ciberseguridad y protección de la información del cliente | contenido | planificada |
+| 85-14 | Delitos informáticos y respuesta a incidentes | contenido | planificada |
+| 85-15 | Evidencia digital y su preservación | contenido | planificada |
+| 85-16 | Deepfakes y pruebas manipuladas | contenido | planificada |
+| 85-17 | Peritaje informático y autenticidad de documentos digitales | contenido | planificada |
+| 85-18 | Blockchain, contratos inteligentes y su valor jurídico | contenido | planificada |
+| 85-19 | Criptoactivos y activos digitales ante el Derecho | contenido | planificada |
+| 85-20 | Comité de protección de datos y de ciberseguridad en la empresa | contenido | planificada |
+| 85-21 | Innovación y LegalTech: comités de tecnología y adopción en el estudio | contenido | planificada |
+| 85-22 | Seguridad y confidencialidad de la información: políticas y comités del estudio | contenido | planificada |
+| 85-23 | Uso de inteligencia artificial por tribunales, fiscalías y policías: garantías, transparencia y límites | contenido | planificada |
+| 85-24 | Tipología de errores de la inteligencia artificial en el trabajo jurídico | contenido | planificada |
+| 85-25 | Protocolo de verificación de una respuesta de IA: normas, citas, vigencia y jurisdicción | contenido | planificada |
+| 85-26 | Confidencialidad y datos del cliente al usar herramientas de inteligencia artificial | contenido | planificada |
+| 85-27 | Declaración de uso de IA, trazabilidad, registro de instrucciones y versiones y revisión del trabajo asistido | contenido | planificada |
+| 85-28 | Taller de detección de errores en textos jurídicos ficticios generados por IA | contenido | planificada |
+| 85-29 | Responsabilidad penal y civil por daños causados por sistemas de inteligencia artificial | contenido | planificada |
+| 85-30 | Auditoría independiente de algoritmos en la justicia: modelos y experiencias comparadas | contenido | planificada |
+| 85-31 | Ley marco de ciberseguridad y deberes de reporte | contenido | planificada |
+| 85-32 | La regulación chilena de la inteligencia artificial en tramitación | contenido | planificada |
+| 85-33 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 85-34 | Evaluación aplicada | cierre | planificada |
+| 85-35 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-39 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
+16 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
 
-- **[aporte reservado](../../docs/glosarios/letra-a.md):** Una donación a una campaña cuyo autor no se hace público.
-- **[calificación de elecciones](../../docs/glosarios/letra-c.md):** La revisión oficial que declara válida una elección y proclama a los electos.
-- **[candidatura independiente](../../docs/glosarios/letra-c.md):** La de una persona que se presenta sin pertenecer a un partido.
-- **[ciudadanía](../../docs/glosarios/letra-c.md):** La condición que permite votar y ser elegido para cargos públicos.
-- **[cohecho electoral](../../docs/glosarios/letra-c.md):** Comprar o vender votos u ofrecer beneficios para influir en el voto.
-- **[consulta ciudadana](../../docs/glosarios/letra-c.md):** Votación no decisiva en que se pregunta la opinión de la comunidad.
-- **[democracia interna de partidos](../../docs/glosarios/letra-d.md):** Reglas para que los partidos decidan sus autoridades y candidatos con participación de sus miembros.
-- **[derecho a sufragio](../../docs/glosarios/letra-d.md):** El derecho a votar en las elecciones y consultas.
-- **[Derecho electoral](../../docs/glosarios/letra-d.md):** La rama del derecho que regula cómo se vota y se eligen autoridades.
-- **[distrito electoral](../../docs/glosarios/letra-d.md):** La zona geográfica donde se elige a ciertos candidatos.
-- **[escrutinio](../../docs/glosarios/letra-e.md):** El conteo de los votos.
-- **[financiamiento de campañas](../../docs/glosarios/letra-f.md):** El dinero con que se pagan las campañas electorales.
-- **[franja electoral](../../docs/glosarios/letra-f.md):** Los espacios de televisión gratuitos para propaganda de las candidaturas.
-- **[iniciativa popular de ley](../../docs/glosarios/letra-i.md):** La posibilidad de que la ciudadanía proponga una ley reuniendo firmas.
-- **[inscripción automática](../../docs/glosarios/letra-i.md):** Que las personas habilitadas queden en el padrón sin hacer trámites.
-- **[lista electoral](../../docs/glosarios/letra-l.md):** El conjunto de candidatos que se presenta junto en una elección.
-- **[mesa receptora de sufragios](../../docs/glosarios/letra-m.md):** La mesa donde se vota en cada local de votación.
-- **[militante](../../docs/glosarios/letra-m.md):** Persona afiliada a un partido político.
-- **[pacto electoral](../../docs/glosarios/letra-p.md):** Acuerdo entre partidos para competir juntos en una elección.
-- **[padrón electoral](../../docs/glosarios/letra-p.md):** La lista de las personas habilitadas para votar.
-- **[partido político](../../docs/glosarios/letra-p.md):** Organización de personas que busca participar en la vida pública y llegar a cargos de elección.
-- **[pérdida de la ciudadanía](../../docs/glosarios/letra-p.md):** Que una persona deja de poder votar y ser elegida por una causa que fija la Constitución.
-- **[plebiscito](../../docs/glosarios/letra-p.md):** Votación en que la ciudadanía decide directamente sobre una propuesta.
-- **[plebiscito constitucional](../../docs/glosarios/letra-p.md):** Votación en que la ciudadanía aprueba o rechaza un texto de Constitución o una reforma importante.
-- **[propaganda electoral](../../docs/glosarios/letra-p.md):** Mensajes para convencer de votar por una opción.
-- **[reclamación electoral](../../docs/glosarios/letra-r.md):** Presentación para impugnar el resultado o el proceso de una elección.
-- **[referéndum](../../docs/glosarios/letra-r.md):** Votación para aprobar o rechazar una decisión pública importante.
-- **[responsabilidad constitucional de partidos](../../docs/glosarios/letra-r.md):** La posibilidad de sancionar a un partido que atente contra los principios democráticos básicos.
-- **[segunda vuelta](../../docs/glosarios/letra-s.md):** Votación entre los dos más votados cuando nadie obtiene la mayoría necesaria.
-- **[Servicio Electoral](../../docs/glosarios/letra-s.md):** El organismo que administra el padrón y supervisa los procesos y gastos electorales.
-- **[sistema electoral](../../docs/glosarios/letra-s.md):** La forma en que los votos se transforman en cargos en cada elección.
-- **[sistema mayoritario](../../docs/glosarios/letra-s.md):** Sistema donde gana quien obtiene más votos.
-- **[sistema proporcional](../../docs/glosarios/letra-s.md):** Sistema donde los cargos se reparten según la proporción de votos de cada lista.
-- **[sufragio](../../docs/glosarios/letra-s.md):** El derecho y acto de votar para elegir autoridades o decidir una consulta.
-- **[Tribunal Calificador de Elecciones](../../docs/glosarios/letra-t.md):** El tribunal que revisa y declara oficialmente el resultado de elecciones importantes.
-- **[tribunal electoral regional](../../docs/glosarios/letra-t.md):** El tribunal que resuelve reclamos de elecciones en una región.
-- **[vocal de mesa](../../docs/glosarios/letra-v.md):** Persona designada para atender una mesa de votación el día de la elección.
-- **[voto obligatorio](../../docs/glosarios/letra-v.md):** El deber legal de ir a votar bajo sanción.
-- **[voto voluntario](../../docs/glosarios/letra-v.md):** El sistema en que cada persona decide si va a votar.
+- **[alucinación de la IA](../../docs/glosarios/letra-a.md):** Cuando una inteligencia artificial inventa con seguridad datos, citas o sentencias que no existen.
+- **[automatización de documentos](../../docs/glosarios/letra-a.md):** Crear contratos o escritos a partir de plantillas rellenando solo algunos datos.
+- **[cadena de bloques](../../docs/glosarios/letra-c.md):** Registro digital compartido y difícil de alterar.
+- **[ciberseguridad](../../docs/glosarios/letra-c.md):** Medidas para proteger sistemas y datos de ataques o filtraciones.
+- **[contrato inteligente](../../docs/glosarios/letra-c.md):** Programa que ejecuta automáticamente lo pactado cuando se cumple una condición.
+- **[declaración de uso de IA](../../docs/glosarios/letra-d.md):** Aviso que indica si se usó inteligencia artificial en un trabajo y cómo.
+- **[deepfake](../../docs/glosarios/letra-d.md):** Video, audio o imagen falsa creada con IA que parece real.
+- **[incidente de seguridad](../../docs/glosarios/letra-i.md):** Hecho que compromete la seguridad de los datos, como un hackeo o una filtración.
+- **[inteligencia artificial](../../docs/glosarios/letra-i.md):** Programas que hacen tareas que normalmente requieren inteligencia humana, como leer textos.
+- **[legal operations](../../docs/glosarios/letra-l.md):** Forma de organizar y mejorar la gestión del trabajo legal, con procesos y tecnología.
+- **[legaltech](../../docs/glosarios/letra-l.md):** Tecnología para hacer más eficiente el trabajo jurídico.
+- **[modelo de lenguaje](../../docs/glosarios/letra-m.md):** Programa que predice y genera texto a partir de grandes cantidades de datos.
+- **[protección de datos personales](../../docs/glosarios/letra-p.md):** Reglas para cuidar la información privada de las personas.
+- **[prueba electrónica](../../docs/glosarios/letra-p.md):** Prueba que consiste en información digital, como correos, mensajes, fotos o registros informáticos.
+- **[sesgo algorítmico](../../docs/glosarios/letra-s.md):** Error sistemático de un programa que perjudica a ciertos grupos.
+- **[verificación humana](../../docs/glosarios/letra-v.md):** Revisión que hace una persona de lo que produjo una IA antes de usarlo.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 85-16. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 85-17, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 85-33. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 85-34, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Asesor legislativo](../../rutas/asesor-legislativo.md)
-- [Derecho electoral y político](../../rutas/electoral-politico.md)
+- [Compliance y derecho penal económico](../../rutas/compliance.md)
+- [Propiedad intelectual](../../rutas/propiedad-intelectual.md)
+- [Financiero y fintech](../../rutas/financiero.md)
+- [LegalTech e IA](../../rutas/legaltech.md)
+- [Gestión judicial y de estudios](../../rutas/gestion-judicial.md)
+- [Abogado interno de empresa](../../rutas/abogado-in-house.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

@@ -1,90 +1,90 @@
 {
- "de_que_trata": "Este módulo mira el delito desde ciencias que no son el Derecho, para entender mejor lo que el Derecho regula. Empieza por la criminología: qué estudia, con qué métodos y cuáles son sus grandes escuelas y teorías, desde las que buscan causas hasta la criminología crítica y la política criminal. Sigue con la estadística criminal y la cifra negra, que recuerda que lo registrado no es todo lo ocurrido, y con la prevención del delito y la seguridad ciudadana.\n\nLa segunda parte se centra en las personas. La victimología estudia a las víctimas y sus tipologías; la victimización secundaria muestra cómo el propio proceso puede dañar. La psicología del testimonio y la memoria explica por qué un relato sincero puede ser inexacto, y los peritajes psicológicos y psiquiátricos muestran qué pueden aportar al juicio, incluida la imputabilidad y la salud mental.\n\nLa tercera parte trata temas aplicados: credibilidad del relato y declaración de menores, perfilación criminal y sus límites, violencia intrafamiliar y de género, reinserción social y desistimiento. Cierra con la justicia restaurativa, que propone encuentros, círculos y mediación como complemento al proceso penal.\n\nEl lector sale con herramientas para discutir con datos y conceptos, no solo con intuiciones.",
- "por_que_aqui": "El módulo se apoya en Ley penal y teoría del delito: sin saber qué es la imputabilidad o la culpabilidad, el análisis de la salud mental en el proceso no se entiende. Por eso su único prerrequisito es ese módulo y puede estudiarse junto con el módulo de Medicina legal y ciencias forenses, que también trata peritajes.\n\nSe complementa con Ministerio Público, defensa, querellante y víctima, que trata los derechos de la víctima desde el proceso; con Responsabilidad penal adolescente y ejecución de penas, donde la reinserción es protagonista; y con Crimen organizado, que usa teorías sobre organizaciones criminales. También ayuda a Litigación penal, ya que la psicología del testimonio mejora el examen y el contraexamen.\n\nSu aporte propio es el de las ciencias sociales: ofrece datos y conceptos para evaluar con evidencia una ley o un programa de prevención, algo que el análisis jurídico por sí solo no hace.",
- "antes_de_empezar": "No se necesita formación en psicología ni en estadística. Se explican los conceptos al paso y se trabaja con ejemplos FICTICIOS. Sí conviene estar dispuesto a cuestionar ideas del sentido común sobre quién delinque y por qué.\n\nDos prácticas ayudan: leer cada cifra preguntando qué mide y qué no mide, y evitar etiquetas sobre las personas, porque el módulo advierte contra los estereotipos. Anotar siempre la fuente de cualquier dato, preferentemente un organismo oficial como el Instituto Nacional de Estadísticas o el Ministerio Público.",
+ "de_que_trata": "Antes de llegar a un tribunal, casi toda causa penal pasa por manos de la policía. Este módulo estudia a Carabineros y a la Policía de Investigaciones: cómo se organizan, qué pueden hacer por su cuenta y qué solo pueden hacer con instrucciones de la fiscalía o con autorización de un juez. El hilo conductor es simple: cada diligencia tiene un límite, y ese límite protege derechos.\n\nLa primera parte recorre las diligencias que se ven en la calle y en los domicilios: control de identidad, registro, incautación, entrada y registro en lugares cerrados. Luego pasa a técnicas más intrusivas, como la interceptación de comunicaciones, el agente encubierto, la entrega vigilada y el uso de informantes, donde la autorización judicial y el control posterior son esenciales.\n\nLa segunda parte baja a la metodología de investigación: entrevista e interrogatorio, análisis criminal, hipótesis, planificación y coordinación con el fiscal. Se explica cómo se conduce una investigación sin caer en sesgos de confirmación y cómo se registra lo hecho.\n\nLa tercera parte trata de responsabilidad: control de legalidad, uso de la fuerza, control interno y externo, violaciones de derechos humanos, tortura y apremios ilegítimos, y condiciones de la sala de entrevista. Todo con ejemplos FICTICIOS.",
+ "por_que_aqui": "El módulo se ubica después de Proceso penal: etapas y garantías porque presupone el mapa del procedimiento: sin saber qué es el control de detención o la audiencia de exclusión de prueba, no se entiende por qué un registro mal hecho puede costar una causa. Es el primero del bloque dedicado a la investigación.\n\nHabilita a Criminalística y cadena de custodia, que se ocupa de la evidencia que las policías encuentran en el sitio del suceso; a Medicina legal y ciencias forenses; y a Crimen organizado y delitos complejos, donde las técnicas especiales son protagonistas. Se prolonga en Ciberdelitos, OSINT y forensia digital, que traslada estas ideas al mundo digital, y se vincula con Derecho penal especial porque la investigación se orienta por el tipo penal que se persigue.\n\nSu lugar propio es de bisagra entre las garantías y el uso de la fuerza: es donde el estudio de los derechos del detenido se encuentra con el control del poder de las policías, y por eso mira también los módulos de derechos humanos del Bloque G.",
+ "antes_de_empezar": "Conviene conocer el esquema del proceso penal y tener una idea de la diferencia entre actuaciones autónomas de la policía y actuaciones bajo instrucción. No se requiere formación policial ni conocimientos técnicos de criminalística.\n\nPara estudiar cada diligencia, formula tres preguntas: quién la ordena, qué derecho afecta y cómo se controla después. Si alguna queda sin respuesta, esa clase todavía no está comprendida. Cuando una clase mencione un requisito específico, como el contenido de una autorización, anótalo como pendiente de verificación en la fuente oficial. No se necesitan datos personales de nadie: los casos son FICTICIOS.",
  "conceptos_clave": [
   {
-   "titulo": "Cifra negra",
-   "texto": "Es la parte de los delitos que nunca se denuncia ni se registra. Imagina un iceberg: la estadística oficial muestra la punta. Una cifra baja de denuncias en un barrio FICTICIO puede significar poca delincuencia o poca confianza en denunciar."
+   "titulo": "Autónomo, bajo instrucción o con autorización judicial",
+   "texto": "Las diligencias se ordenan en tres niveles. Algunas la policía puede hacerlas por sí misma, otras requieren instrucción del fiscal y otras exigen la autorización de un juez de garantía. Es como una puerta con tres cerraduras: cuanto más intrusiva la medida, más llaves hacen falta."
   },
   {
-   "titulo": "Teorías explicativas",
-   "texto": "Cada escuela propone causas distintas: algo de la persona, del entorno, de las oportunidades o del poder. Ninguna lo explica todo; se usan como lentes que muestran aspectos diferentes de un mismo fenómeno."
+   "titulo": "Control de identidad y sus límites",
+   "texto": "Pedir a una persona que se identifique afecta su libertad personal. Por eso el módulo explica cuándo procede y cuáles son los límites. En un caso FICTICIO, una patrulla que detiene a alguien solo por su aspecto choca con las garantías."
   },
   {
-   "titulo": "Victimización secundaria",
-   "texto": "Es el daño adicional que una víctima sufre al interactuar con el sistema: repetir su relato, ser cuestionada o esperar sin información. Buenas prácticas buscan reducirla con trato digno y con menos repeticiones."
+   "titulo": "Técnicas especiales de investigación",
+   "texto": "Agente encubierto, entrega vigilada, interceptación y uso de informantes sirven para casos graves, pero invaden la intimidad y por eso se someten a control judicial y a reglas estrictas. La regla es excepcionalidad, proporcionalidad y registro."
   },
   {
-   "titulo": "Memoria y testimonio",
-   "texto": "Recordar no es reproducir un video: la memoria se reconstruye y puede alterarse con el tiempo o con preguntas sugestivas. Por eso un testigo sincero puede equivocarse, y por eso importa cómo se le entrevista."
+   "titulo": "Hipótesis y sesgo de confirmación",
+   "texto": "Una buena investigación formula hipótesis alternativas y busca refutarlas. El sesgo de confirmación ocurre cuando solo se buscan datos que apoyan la primera idea. Analizar un caso FICTICIO con varias hipótesis ayuda a evitarlo."
   },
   {
-   "titulo": "Justicia restaurativa",
-   "texto": "Propone reparar el daño y reconstruir relaciones mediante encuentros voluntarios entre víctima y ofensor. No sustituye automáticamente al proceso penal; exige voluntariedad, seguridad y supervisión."
+   "titulo": "Control de legalidad y responsabilidad",
+   "texto": "Si una diligencia vulnera derechos, el proceso puede excluir la prueba obtenida y el funcionario puede enfrentar responsabilidad administrativa o penal. Entre los casos más graves están la tortura y los apremios ilegítimos, que tienen un tratamiento específico."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que la criminología busca justificar el delito.",
-   "correccion": "Busca comprender y orientar políticas; comprender no es excusar."
+   "error": "Creer que la policía puede registrar cualquier lugar si sospecha de un delito.",
+   "correccion": "Los registros en lugares cerrados exigen reglas específicas y, según el caso, autorización judicial."
   },
   {
-   "error": "Usar estadísticas sin preguntarse qué se mide.",
-   "correccion": "Hay que distinguir denuncias, detenciones y encuestas de victimización."
+   "error": "Pensar que una confesión obtenida en una sala de interrogatorio siempre vale.",
+   "correccion": "Su valor depende de que se hayan respetado el derecho a defensa, el silencio y las condiciones de la sala."
   },
   {
-   "error": "Tratar un perfil criminal como prueba.",
-   "correccion": "La perfilación orienta hipótesis, pero tiene límites y no prueba autoría."
+   "error": "Confundir informante con agente encubierto.",
+   "correccion": "Son figuras distintas, con regímenes y controles diferentes."
   },
   {
-   "error": "Suponer que un niño o niña miente si su relato cambia.",
-   "correccion": "Los cambios pueden deberse a la memoria, al trauma o a la forma de preguntar; por eso se usan entrevistas especializadas."
+   "error": "Suponer que la fiscalía no dirige la investigación policial.",
+   "correccion": "La policía actúa bajo la dirección del Ministerio Público, salvo actuaciones autónomas legalmente previstas."
   },
   {
-   "error": "Pensar que enfermedad mental equivale a inimputabilidad.",
-   "correccion": "Se evalúa caso a caso y con peritajes; el tribunal decide."
+   "error": "Tratar un protocolo o una instrucción interna de una policía como si fuera una ley",
+   "correccion": "Un protocolo orienta la actuación, pero su valor y su jerarquía se verifican en la fuente oficial de la institución, con fecha y vigencia."
   },
   {
-   "error": "Considerar la justicia restaurativa como un trámite que se impone.",
-   "correccion": "Requiere voluntad libre y condiciones de seguridad para la víctima."
+   "error": "Considerar el uso de la fuerza como un tema solo operativo.",
+   "correccion": "Es un tema jurídico y de derechos humanos, con control interno y externo."
   }
  ],
  "al_terminar": [
-  "Podrás comparar las principales escuelas y teorías criminológicas con ejemplos FICTICIOS.",
-  "Podrás interpretar estadística criminal y explicar la cifra negra.",
-  "Podrás describir tipologías de víctimas y medidas para reducir la victimización secundaria.",
-  "Podrás explicar cómo funcionan la memoria y el testimonio y qué errores son frecuentes.",
-  "Podrás indicar qué puede y qué no puede aportar un peritaje psicológico o psiquiátrico.",
-  "Podrás reconocer los límites de la perfilación criminal.",
-  "Podrás explicar los fundamentos de la reinserción social y de la justicia restaurativa."
+  "Podrás distinguir las actuaciones policiales autónomas, bajo instrucción y con autorización judicial.",
+  "Podrás explicar los límites del control de identidad y del registro de lugares cerrados en un caso FICTICIO.",
+  "Podrás describir las técnicas especiales de investigación y sus controles.",
+  "Podrás plantear hipótesis alternativas y reconocer el sesgo de confirmación en una investigación.",
+  "Podrás evaluar si una diligencia policial cumple con el control de legalidad.",
+  "Podrás identificar los mecanismos de responsabilidad por uso de la fuerza, tortura y apremios ilegítimos.",
+  "Podrás describir las condiciones adecuadas de una sala de entrevista y el registro de la declaración."
  ],
- "como_estudiar": "Divide el estudio en tres bloques: criminología y datos, víctimas y testimonio, y aplicaciones como violencia, reinserción y justicia restaurativa. Tras cada bloque, escribe una página que responda: qué idea cambió mi visión y qué dato necesitaría para sostenerla.\n\nEn el laboratorio adversarial busca sesgos al describir a quien delinque, al leer una cifra de denuncias como si fuera la cifra real de delitos y al presentar un perfil como si probara autoría. Si una IA redacta una descripción de «perfil de delincuente», analiza qué estereotipos introduce. Resuelve la evaluación aplicada con un caso FICTICIO que combine víctima, testigo y peritaje, y cierra con la integración. Cada dato estadístico se cita desde un organismo oficial, con fecha.",
+ "como_estudiar": "Ordena el estudio así: primero las instituciones, luego las diligencias en la calle y en lugares cerrados, después las técnicas especiales, a continuación la metodología de la investigación y, por último, la responsabilidad. Para cada diligencia, completa una ficha con quién ordena, qué derecho afecta, qué control existe y qué pasa si se hace mal.\n\nEn el laboratorio adversarial analiza casos FICTICIOS con diligencias dudosas: un control de identidad sin motivo, un registro sin autorización, una declaración tomada sin defensor. Para cada uno, decide qué prueba podría quedar excluida. Si una IA resume una técnica especial, verifica que no omita la autorización judicial. Luego resuelve la evaluación aplicada y la integración, y comprueba en la fuente oficial las reglas concretas que anotaste como pendientes.",
  "fuentes": [
   {
-   "nombre": "Instituto Nacional de Estadísticas",
-   "descripcion": "Fuentes y metodología de encuestas y registros.",
-   "url": "https://www.ine.gob.cl"
+   "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
+   "descripcion": "Código Procesal Penal y normas orgánicas de las policías, con texto vigente y fecha de consulta.",
+   "url": "https://www.bcn.cl/leychile"
   },
   {
    "nombre": "Ministerio Público: Fiscalía de Chile",
-   "descripcion": "Estadísticas de denuncias y de casos.",
+   "descripcion": "Instrucciones y criterios de la fiscalía sobre investigación y coordinación con policías.",
    "url": "https://www.fiscaliadechile.cl"
   },
   {
-   "nombre": "Servicio Médico Legal",
-   "descripcion": "Peritajes psiquiátricos y psicológicos forenses.",
-   "url": "https://www.sml.gob.cl"
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Resoluciones sobre control de detención, exclusión de prueba y legalidad de diligencias, con tribunal, rol y fecha.",
+   "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Gendarmería de Chile",
-   "descripcion": "Reinserción social y programas de intervención.",
-   "url": "https://www.gendarmeria.gob.cl"
+   "nombre": "Instituto Nacional de Derechos Humanos",
+   "descripcion": "Informes y estándares sobre uso de la fuerza, tortura y derechos de las personas detenidas.",
+   "url": "https://www.indh.cl"
   },
   {
-   "nombre": "Defensoría de la Niñez",
-   "descripcion": "Derechos de niños, niñas y adolescentes y declaración en juicio.",
-   "url": "https://www.defensorianinez.cl"
+   "nombre": "Oficina del Alto Comisionado de la ONU para los Derechos Humanos",
+   "descripcion": "Estándares internacionales sobre tortura y uso de la fuerza.",
+   "url": "https://www.ohchr.org"
   }
  ]
 }

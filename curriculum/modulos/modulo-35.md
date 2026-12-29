@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 35 · Litigación penal y juicio oral
+# Módulo 35 · Penas y consecuencias jurídicas del delito
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,155 +16,129 @@
 
 ![Módulo 35](../../assets/modulos/modulo-35.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 20 clases (17 de contenido y 3 de cierre) · Clases 35-01–35-20 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 13 clases (10 de contenido y 3 de cierre) · Clases 35-01–35-13 · Jurisdicción principal: Chile
 
 [← Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 36 →](modulo-36.md)
 
 ## 🎯 Objetivo
 
-Desarrollar las destrezas de litigación para preparar y ejecutar un juicio oral penal.
+Conocer el sistema de penas, su determinación y las demás consecuencias jurídicas del delito.
 
 ## 📖 De qué trata
 
-Enseña la litigación penal: teoría del caso, alegatos, exámenes y contraexámenes, objeciones, prueba pericial, valoración y recursos. Termina con la ética de la litigación. Sirve para desarrollar habilidades prácticas de intervención en audiencias y juicio.
+Explica qué consecuencias tiene un delito: los fines de la pena, el catálogo de penas, las circunstancias que las modifican, las penas sustitutivas, la extinción de la responsabilidad y la reparación civil. Sirve para entender cómo se llega a una pena concreta y qué alternativas existen.
 
-Aquí el proceso penal deja de ser un mapa y se convierte en oficio. El módulo enseña a litigar: a preparar un caso con una teoría clara, a presentarla en el alegato de apertura, a producir prueba con examen directo, a someter la del adversario con contraexamen y a controlar todo con objeciones. Cada técnica se explica con un ejemplo FICTICIO corto, para ver qué pregunta sirve y cuál perjudica.
+Este módulo estudia qué ocurre después de declarada la responsabilidad penal: cuál es la consecuencia jurídica de un delito y cómo se determina. Parte con las teorías de la pena y los fines de la sanción: retribución, prevención y reinserción, y qué dicen sobre por qué se castiga.
 
-La segunda parte trata de la prueba como material de convicción: documentos y objetos, peritos, testigos de oídas y valoración con sana crítica. Se explica por qué el tribunal debe superar el estándar de la duda razonable para condenar y cómo se argumenta en el alegato de clausura que la prueba alcanzó, o no, ese estándar.
+Luego recorre las clases de penas: privativas y restrictivas de libertad, multas, penas accesorias e inhabilitaciones y penas sustitutivas, tal como las ordena el catálogo del Código Penal. Se estudia cómo el juez determina la pena concreta a imponer, con circunstancias atenuantes, agravantes y eximentes, y cómo se conectan esas reglas con lo ya visto sobre grados del delito y participación.
 
-La tercera parte sigue lo que ocurre después: veredicto, sentencia, determinación de pena, recurso de nulidad, apelación y recursos extraordinarios. Se estudia cómo se fundamenta una sentencia que condena y una que absuelve, y qué errores son reclamables. Tres clases recorren los recursos con enfoque distinto: una visión general de la nulidad frente a la apelación, las causales y los requisitos del recurso de nulidad, y su tramitación junto con los recursos extraordinarios.
-
-El módulo cierra con la ética de la litigación: lo que un abogado no puede hacer aunque ayude a ganar. Quien lo estudia sale con una mirada práctica de la audiencia y con una disciplina de trabajo: investigar, ordenar, anticipar y respetar límites.
+El módulo cierra con la extinción de la responsabilidad penal: los modos en que termina la responsabilidad penal, con especial atención a la prescripción, y con la responsabilidad civil derivada del delito y el comiso, cuya naturaleza y reglas se verifican en la fuente oficial al desarrollar la clase. Sirve a quien necesita entender cómo se pasa de una condena a una sanción concreta, y qué opciones existen para cumplirla, modificarla o extinguirla. Los casos son FICTICIOS.
 
 ![Recorrido de las clases del módulo 35](../../assets/modulos/modulo-35-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo depende de Proceso penal: etapas y garantías. Sin saber en qué audiencia se está y qué se puede pedir en ella, las técnicas de litigación se quedan en frases sueltas. Por eso ocupa el segundo lugar de la secuencia procesal, justo cuando ya se conoce el mapa y falta aprender a moverse dentro de él.
+Requiere Ley penal y teoría del delito: no se puede discutir la pena sin saber qué es delito, qué grado alcanzó y quién respondió. Es la continuación natural del módulo anterior.
 
-Dialoga con Ministerio Público, defensa, querellante y víctima, donde se ve cómo cada interviniente usa estas destrezas desde su rol. También se conecta con Criminalística y con Medicina legal, porque el examen de peritos solo se entiende si se conoce cómo nace la evidencia, y con Ciberdelitos, por la prueba digital.
-
-Es el módulo del bloque donde la teoría se convierte en ejercicio oral: ensayar preguntas, objeciones y alegatos sobre casos FICTICIOS antes de tener que hacerlo ante un tribunal, que es una etapa posterior de formación práctica.
+Prepara Derecho penal especial (donde cada delito tiene su pena), Procesal penal (porque la pena se discute en el juicio), y se prolonga en Responsabilidad penal adolescente y ejecución de penas (cómo se cumple una condena) y en Psicología jurídica, victimología y criminología (qué dicen las ciencias sociales sobre castigar y reinsertar). Se ubica en segundo lugar del bloque penal, porque une la teoría general con los delitos concretos y deja lista la mirada sobre las consecuencias que cada figura tendrá.
 
 ## 🧰 Antes de empezar
 
-No hace falta experiencia en tribunales ni una voz de orador. Sí conviene tener a mano el mapa de audiencias del módulo anterior y haber entendido qué es la prueba ilícita y cuándo se discute. Tampoco se necesita saber de psicología del testimonio, que se verá en otro módulo del bloque.
+Basta con haber seguido la teoría del delito. Piensa en la pena como una respuesta que debe tener sentido, límites y control; los ejercicios te ayudarán a verla así. Evita la discusión emocional: el análisis jurídico exige distinguir lo que se siente de lo que se justifica.
 
-Los hábitos que más ayudan son tres. Escribir cada pregunta de práctica en forma breve y abierta o cerrada según el objetivo. Grabarte, aunque sea en audio, leyendo un alegato FICTICIO, para escuchar el ritmo. Y leer sentencias solo desde sitios oficiales, anotando siempre tribunal, rol y fecha; no se cita un fallo sin esos tres datos.
+Las penas concretas, sus rangos y los plazos de prescripción se verifican en la fuente oficial al desarrollar cada clase; en este módulo se explica la lógica de cómo operan. Los casos son FICTICIOS y sin referencia a hechos reales.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-35-01"></a>
-- **35-01 · Teoría del caso y estrategia de litigación** — Enseña a construir una versión de los hechos que sea coherente con la prueba y con el Derecho, y a ordenar el trabajo para presentarla. Se practica con un caso FICTICIO para que la estrategia nazca de la teoría.  
-  <sub>[← 34-35](modulo-34.md#clase-34-35) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-02 →](#clase-35-02)</sub>
+- **35-01 · Teorías de la pena y fines de la sanción** — Compara las teorías que justifican la pena, como retribución, prevención y reinserción, y qué fines se atribuyen hoy a la sanción. Sirve para entender qué se busca con cada pena y cómo criticarla.  
+  <sub>[← 34-29](modulo-34.md#clase-34-29) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-02 →](#clase-35-02)</sub>
 <a id="clase-35-02"></a>
-- **35-02 · Alegato de apertura: teoría del caso en juicio penal** — Explica cómo se prepara y se presenta la primera intervención ante el tribunal, que anuncia lo que se probará sin argumentar en exceso. Sirve para que el tribunal entienda la teoría del caso desde el inicio.  
+- **35-02 · Catálogo de penas en el Código Penal chileno** — Presenta cómo se ordena el catálogo de penas del Código Penal chileno, según su naturaleza y su gravedad. Sirve para ubicar una pena concreta dentro del sistema; los textos se verifican en la fuente oficial.  
   <sub>[← 35-01](#clase-35-01) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-03 →](#clase-35-03)</sub>
 <a id="clase-35-03"></a>
-- **35-03 · Examen directo de testigos** — Enseña a interrogar a los testigos propios con preguntas abiertas que dejen hablar al testigo, sin inducir sus respuestas. Sirve para acreditar los hechos de la teoría del caso de manera creíble.  
+- **35-03 · Penas privativas y restrictivas de libertad** — Explica la diferencia entre las penas que encierran a una persona y las que solo limitan dónde puede estar o a dónde ir. Sirve para entender qué restricciones de libertad existen y cómo se cumplen.  
   <sub>[← 35-02](#clase-35-02) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-04 →](#clase-35-04)</sub>
 <a id="clase-35-04"></a>
-- **35-04 · Contraexamen y técnicas de refutación** — Presenta cómo se interroga al testigo de la otra parte, con preguntas cerradas, para poner a prueba su versión. Sirve para detectar contradicciones y límites de su conocimiento.  
+- **35-04 · Penas pecuniarias y multas** — Estudia las penas que consisten en dinero, como la multa, y cómo se fijan y se hacen efectivas. Sirve para distinguir la sanción económica de la reparación del daño a la víctima.  
   <sub>[← 35-03](#clase-35-03) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-05 →](#clase-35-05)</sub>
 <a id="clase-35-05"></a>
-- **35-05 · Objeciones y control de la prueba** — Explica cuándo y cómo se objeta una pregunta o una prueba, y por qué el tribunal debe resolver. Sirve para impedir que ingrese información que las reglas no permiten.  
+- **35-05 · Penas accesorias e inhabilitaciones** — Presenta las penas que se agregan a la principal, como las inhabilitaciones y suspensiones, y qué efectos tienen en la vida de la persona condenada. Sirve para ver consecuencias que no aparecen al leer solo la pena principal.  
   <sub>[← 35-04](#clase-35-04) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-06 →](#clase-35-06)</sub>
 <a id="clase-35-06"></a>
-- **35-06 · Incorporación de prueba documental y material** — Estudia cómo se presentan al juicio documentos y objetos para que el tribunal pueda valorarlos y de dónde deben provenir. Sirve para evitar que una prueba valiosa se pierda por una incorporación defectuosa.  
+- **35-06 · Circunstancias atenuantes y agravantes** — Explica cómo los hechos que rodean un delito pueden rebajar o aumentar la pena, y cuáles son las más conocidas. Sirve para entender por qué dos delitos del mismo tipo pueden tener penas distintas.  
   <sub>[← 35-05](#clase-35-05) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-07 →](#clase-35-07)</sub>
 <a id="clase-35-07"></a>
-- **35-07 · Declaración de peritos y su examen** — Enseña cómo se acredita la experiencia de un perito y cómo se pregunta por su método y conclusiones. Sirve para entender un informe técnico y saber qué cuestionar.  
+- **35-07 · Determinación judicial de la pena** — Enseña la secuencia con que el tribunal pasa de la pena que fija la ley a la pena concreta de un caso, considerando grado del delito, participación y circunstancias. Sirve para reconstruir paso a paso una determinación de pena FICTICIA.  
   <sub>[← 35-06](#clase-35-06) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-08 →](#clase-35-08)</sub>
 <a id="clase-35-08"></a>
-- **35-08 · Prueba de referencia y testigo de oídas** — Explica por qué lo que alguien oyó contar a otra persona tiene límites como prueba. Sirve para evaluar cuánto peso puede tener un testimonio de segunda mano.  
+- **35-08 · Penas sustitutivas a la privación de libertad** — Presenta las penas que permiten cumplir una condena en libertad, con controles, y cuándo proceden. Sirve para comprender qué alternativas a la cárcel existen y qué condiciones se exigen.  
   <sub>[← 35-07](#clase-35-07) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-09 →](#clase-35-09)</sub>
 <a id="clase-35-09"></a>
-- **35-09 · Valoración de la prueba y sana crítica** — Estudia cómo el tribunal razona sobre la prueba sin reglas tasadas, usando lógica, ciencia y experiencia, y por qué debe explicar su razonamiento. Sirve para analizar si una sentencia está bien fundamentada.  
+- **35-09 · Extinción de la responsabilidad penal y prescripción** — Estudia cómo se termina la responsabilidad penal, por ejemplo por muerte, cumplimiento o paso del tiempo, y qué distingue prescripción de la acción y de la pena. Sirve para saber cuándo ya no se puede perseguir ni ejecutar una sanción.  
   <sub>[← 35-08](#clase-35-08) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-10 →](#clase-35-10)</sub>
 <a id="clase-35-10"></a>
-- **35-10 · Estándar de convicción más allá de toda duda razonable** — Explica qué exige el estándar con que se puede condenar y por qué la duda razonable favorece a la persona acusada. Sirve para distinguir una duda razonable de una simple especulación.  
+- **35-10 · Responsabilidad civil derivada del delito y comiso** — Distingue la reparación civil del daño causado por el delito de las consecuencias propiamente penales, y explica el comiso de los bienes vinculados al hecho. En qué categoría legal se ubica el comiso se verifica en el texto oficial al desarrollar la clase.  
   <sub>[← 35-09](#clase-35-09) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-11 →](#clase-35-11)</sub>
 <a id="clase-35-11"></a>
-- **35-11 · Alegato de clausura: valoración de la prueba en juicio penal** — Enseña cómo se cierra el juicio, uniendo la prueba rendida con la teoría del caso, sin agregar hechos nuevos. Sirve para presentar al tribunal el análisis final de lo ocurrido en la audiencia.  
+- **35-11 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 35-10](#clase-35-10) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-12 →](#clase-35-12)</sub>
 <a id="clase-35-12"></a>
-- **35-12 · Veredicto, sentencia y determinación de pena** — Presenta cómo el tribunal comunica su decisión, de qué partes se compone la sentencia y cómo se fija la pena si hay condena. Sirve para seguir la secuencia de decisiones al final del juicio.  
+- **35-12 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 35-11](#clase-35-11) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-13 →](#clase-35-13)</sub>
 <a id="clase-35-13"></a>
-- **35-13 · Recursos: nulidad penal y apelación** — Compara las dos vías de revisión de decisiones penales, la nulidad y la apelación, y para qué decisiones sirve cada una. Sirve para saber a qué tribunal acudir cuando se reclama una resolución.  
-  <sub>[← 35-12](#clase-35-12) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-14 →](#clase-35-14)</sub>
-<a id="clase-35-14"></a>
-- **35-14 · Recurso de nulidad penal: causales y requisitos de procedencia** — Explica por qué el recurso de nulidad solo procede por ciertas causales y qué debe cumplir el escrito. Sirve para distinguir un vicio grave de un simple desacuerdo con la sentencia.  
-  <sub>[← 35-13](#clase-35-13) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-15 →](#clase-35-15)</sub>
-<a id="clase-35-15"></a>
-- **35-15 · Tramitación del recurso de nulidad y recursos extraordinarios en lo penal** — Describe cómo avanza el recurso de nulidad ante el tribunal superior y qué otros recursos excepcionales existen. Sirve para conocer los pasos y plazos, que se verifican en la fuente oficial.  
-  <sub>[← 35-14](#clase-35-14) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-16 →](#clase-35-16)</sub>
-<a id="clase-35-16"></a>
-- **35-16 · Ética de la litigación penal** — Revisa los deberes del abogado en el juicio penal, como no engañar al tribunal ni presentar pruebas falsas, y dónde termina la estrategia legítima. Sirve para actuar con lealtad hacia la persona representada y hacia el sistema.  
-  <sub>[← 35-15](#clase-35-15) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-17 →](#clase-35-17)</sub>
-<a id="clase-35-17"></a>
-- **35-17 · Sentencia penal: fundamentación, condena y absolución** — Estudia cómo el tribunal expone los hechos que da por probados y las razones de su decisión, tanto al condenar como al absolver. Sirve para leer una sentencia con ojo crítico.  
-  <sub>[← 35-16](#clase-35-16) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-18 →](#clase-35-18)</sub>
-<a id="clase-35-18"></a>
-- **35-18 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 35-17](#clase-35-17) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-19 →](#clase-35-19)</sub>
-<a id="clase-35-19"></a>
-- **35-19 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 35-18](#clase-35-18) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-20 →](#clase-35-20)</sub>
-<a id="clase-35-20"></a>
-- **35-20 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 35-19](#clase-35-19) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [36-01 →](modulo-36.md#clase-36-01)</sub>
+- **35-13 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 35-12](#clase-35-12) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [36-01 →](modulo-36.md#clase-36-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Teoría del caso
+### Fines de la pena
 
-Es la historia corta, coherente y apoyada en prueba que cada parte propone al tribunal. Como un mapa que se dibuja antes de empezar el viaje: si no sabes adónde vas, tus preguntas serán un paseo. En un caso FICTICIO de hurto, la teoría de la defensa podría ser que la persona imputada estaba en otro lugar; todo examen se mide contra esa idea.
+Las teorías discuten para qué se castiga: retribuir, prevenir, reinsertar. Cada una responde de modo distinto cuando se debe elegir una pena.
 
-### Examen directo y contraexamen
+### Pena privativa y sustitutiva
 
-En el directo, el abogado ayuda a su testigo a contar su relato, con preguntas abiertas y sin sugerir respuestas. En el contraexamen, en cambio, se controla al testigo con preguntas cerradas para exhibir contradicciones o límites de su conocimiento. Son dos herramientas con objetivos opuestos.
+La privativa implica privación de libertad; las sustitutivas permiten cumplir de otro modo bajo condiciones. Su elección responde a la gravedad y a las circunstancias.
 
-### Objeción
+### Circunstancias modificatorias
 
-Es el reclamo oportuno ante una pregunta o actuación que infringe una regla probatoria. No sirve para interrumpir por capricho: debe indicarse el motivo y hacerse a tiempo. Por ejemplo, una pregunta que sugiere la respuesta a un testigo propio puede objetarse.
+Son hechos que atenúan, agravan o eximen la responsabilidad y que el juez debe considerar al fijar la pena. Es como un termostato con ajustes: la misma conducta FICTICIA puede quedar en un punto más bajo o más alto de la escala según las circunstancias probadas.
 
-### Sana crítica y duda razonable
+### Determinación judicial de la pena
 
-El tribunal valora la prueba con sana crítica: lógica, máximas de la experiencia y conocimientos científicamente afianzados. Y para condenar debe llegar a una convicción más allá de toda duda razonable. Si queda una duda fundada, corresponde absolver.
+Es el proceso por el que el juez fija la pena concreta dentro de los márgenes legales. Debe fundamentar cada paso.
 
-### Recurso de nulidad
+### Extinción de la responsabilidad
 
-Es un recurso excepcional para anular un juicio o una sentencia por vicios de procedimiento o errores de derecho señalados como causales. No es una segunda instancia donde se vuelve a valorar toda la prueba; por eso la técnica de redacción del recurso importa.
+Son las causas por las que la responsabilidad penal termina: cumplimiento, muerte, indulto, prescripción y otras. Cada una tiene requisitos propios.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Preguntar al testigo propio con preguntas sugestivas. | Se pregunta abierto para que el testigo cuente su relato; las preguntas cerradas están reservadas, en general, para el contraexamen. |
-| Preparar el caso solo con la prueba favorable. | Una buena teoría del caso anticipa la prueba del adversario y las preguntas difíciles; ignorarlas debilita el alegato. |
-| Usar el alegato de clausura para volver a contar la historia entera. | Se vincula la prueba rendida con los elementos del caso y se argumenta sobre valoración y duda; no se repite el relato. |
-| Pensar que el recurso de nulidad permite revisar toda la prueba otra vez. | Solo procede por causales específicas; los fundamentos deben ajustarse a ellas. |
-| Citar sentencias sin tribunal, rol y fecha, o sacadas de resúmenes de IA. | Toda sentencia se cita con esos datos, tomada de una fuente oficial; la IA nunca es fuente. |
-| Creer que la ética de la litigación es un tema opcional. | Es una condición de ejercicio: define qué puede decirse al tribunal, cómo se trata a un testigo y qué se hace con una prueba falsa. |
+| Creer que la pena es solo castigo | Las teorías incluyen prevención y reinserción. |
+| Pensar que prisión es la única pena | Existen penas restrictivas, sustitutivas y multas. |
+| Ignorar las atenuantes y agravantes | Cambian la pena concreta; el juez debe analizarlas. |
+| Confundir indulto con prescripción | Son modos distintos de extinguir la responsabilidad con efectos diferentes. |
+| Olvidar las penas accesorias | Pueden afectar la vida de la persona más allá de la pena principal. |
+| Dar por sabido cuánto dura en la práctica una condena cuando hay sustitución o beneficios | La pena impuesta y la forma en que se cumple pueden diferir; se revisan las reglas de las penas sustitutivas y de la extinción en la fuente oficial, sin cifras de memoria. |
 
 ## ✅ Al terminar podrás
 
-- Podrás armar una teoría del caso breve y sostenerla con hechos, prueba y derecho para un caso FICTICIO.
-- Podrás redactar un alegato de apertura y uno de clausura con estructura clara.
-- Podrás formular un examen directo y un contraexamen con preguntas adecuadas a cada objetivo.
-- Podrás reconocer cuándo corresponde objetar y cómo fundamentarlo.
-- Podrás explicar cómo se incorpora y se valora la prueba documental, pericial y de referencia.
-- Podrás distinguir el recurso de nulidad de la apelación y esbozar sus causales y requisitos.
-- Podrás identificar los límites éticos de la litigación frente a un testigo, un perito o un juez.
+- Compararás las teorías de la pena y sus fines.
+- Distinguirás penas privativas, restrictivas y sustitutivas.
+- Explicarás las penas accesorias e inhabilitaciones.
+- Seguirás el proceso de determinación judicial de la pena en un caso ficticio.
+- Identificarás circunstancias modificatorias.
+- Reconocerás las causas de extinción de la responsabilidad penal.
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia en el orden del módulo y practica en voz alta. Después de cada clase de técnica, escribe cinco preguntas FICTICIAS para un testigo y evalúalas: ¿es abierta o cerrada?, ¿busca un hecho o una opinión?, ¿cabe una objeción? Al llegar a los alegatos, redacta uno de apertura y uno de clausura para el mismo caso y compáralos para ver qué cambió entre ambos.
+Elabora un cuadro de penas con cuatro columnas: tipo, qué restringe, cuándo se usa y qué fin persigue. Luego plantea un caso FICTICIO con un hecho, una persona inventada y circunstancias que cambian; calcula, sin cifras reales, cómo se movería la pena con cada circunstancia.
 
-En el laboratorio adversarial busca las trampas propias de la litigación: preguntas sugestivas al testigo propio, una objeción sin motivo y un alegato de clausura que repite el relato en lugar de valorar la prueba. Si una IA te propone preguntas o resume una sentencia, trátalo como borrador sin valor de fuente. Después resuelve la evaluación aplicada y la integración, y antes de cerrar verifica en la fuente oficial cada regla de procedimiento que hayas citado, sobre todo las causales del recurso de nulidad.
+Dedica una sesión a la extinción de la responsabilidad: arma una tabla de causas con ejemplos y límites. Usa el laboratorio para ejercicios de determinación y la evaluación de cierre para comprobar que distingues los conceptos. Verifica en la fuente oficial los textos aplicables, con fecha de consulta. Deja el comiso como pendiente en tu tabla hasta revisar en esa fuente qué naturaleza y reglas se le asignan.
 
 ## 🏛️ Fuentes del módulo
 
@@ -172,11 +146,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Procesal Penal y normas sobre prueba y recursos, con texto vigente, para citar con su publicación y fecha de consulta. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias penales y de recursos de nulidad, para leer fundamentaciones con tribunal, rol y fecha. |
-| [Defensoría Penal Pública](https://www.dpp.cl) | Material sobre defensa y litigación en el sistema acusatorio. |
-| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Perspectiva de la persecución penal y de la litigación del fiscal. |
-| [Corte Interamericana de Derechos Humanos](https://www.corteidh.or.cr) | Estándares sobre debido proceso y presunción de inocencia. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Penal y normas sobre penas con texto actualizado. |
+| [Gendarmería de Chile](https://www.gendarmeria.gob.cl) | Ejecución de penas privativas y alternativas. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones que fijan y revisan penas, con tribunal, rol y fecha, para estudiar cómo se fundamenta la determinación. |
+| [Defensoría Penal Pública](https://www.dpp.cl) | Defensa y garantías en la determinación de la pena. |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Política penitenciaria e información institucional. |
 
 ## 🔗 Dónde encaja
 
@@ -184,7 +158,7 @@ Este módulo pertenece al [bloque D](../bloques/D/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 34 · Proceso penal: etapas y garantías](modulo-34.md)
+- [Módulo 34 · Ley penal y teoría del delito](modulo-34.md)
 
 ## 📚 Clases
 
@@ -192,86 +166,64 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 35-01 | Teoría del caso y estrategia de litigación | contenido | planificada |
-| 35-02 | Alegato de apertura: teoría del caso en juicio penal | contenido | planificada |
-| 35-03 | Examen directo de testigos | contenido | planificada |
-| 35-04 | Contraexamen y técnicas de refutación | contenido | planificada |
-| 35-05 | Objeciones y control de la prueba | contenido | planificada |
-| 35-06 | Incorporación de prueba documental y material | contenido | planificada |
-| 35-07 | Declaración de peritos y su examen | contenido | planificada |
-| 35-08 | Prueba de referencia y testigo de oídas | contenido | planificada |
-| 35-09 | Valoración de la prueba y sana crítica | contenido | planificada |
-| 35-10 | Estándar de convicción más allá de toda duda razonable | contenido | planificada |
-| 35-11 | Alegato de clausura: valoración de la prueba en juicio penal | contenido | planificada |
-| 35-12 | Veredicto, sentencia y determinación de pena | contenido | planificada |
-| 35-13 | Recursos: nulidad penal y apelación | contenido | planificada |
-| 35-14 | Recurso de nulidad penal: causales y requisitos de procedencia | contenido | planificada |
-| 35-15 | Tramitación del recurso de nulidad y recursos extraordinarios en lo penal | contenido | planificada |
-| 35-16 | Ética de la litigación penal | contenido | planificada |
-| 35-17 | Sentencia penal: fundamentación, condena y absolución | contenido | planificada |
-| 35-18 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 35-19 | Evaluación aplicada | cierre | planificada |
-| 35-20 | Integración y control de vigencia | cierre | planificada |
+| 35-01 | Teorías de la pena y fines de la sanción | contenido | planificada |
+| 35-02 | Catálogo de penas en el Código Penal chileno | contenido | planificada |
+| 35-03 | Penas privativas y restrictivas de libertad | contenido | planificada |
+| 35-04 | Penas pecuniarias y multas | contenido | planificada |
+| 35-05 | Penas accesorias e inhabilitaciones | contenido | planificada |
+| 35-06 | Circunstancias atenuantes y agravantes | contenido | planificada |
+| 35-07 | Determinación judicial de la pena | contenido | planificada |
+| 35-08 | Penas sustitutivas a la privación de libertad | contenido | planificada |
+| 35-09 | Extinción de la responsabilidad penal y prescripción | contenido | planificada |
+| 35-10 | Responsabilidad civil derivada del delito y comiso | contenido | planificada |
+| 35-11 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 35-12 | Evaluación aplicada | cierre | planificada |
+| 35-13 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-42 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+29 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
 
-- **[acreditación del perito](../../docs/glosarios/letra-a.md):** Preguntas para mostrar que el experto sabe de lo que habla.
-- **[acusación](../../docs/glosarios/letra-a.md):** Es el documento donde la fiscalía dice qué delito atribuye al imputado y qué pruebas presentará.
-- **[alegato de apertura](../../docs/glosarios/letra-a.md):** Es el discurso inicial del abogado donde explica al tribunal qué probará.
-- **[apelación (penal)](../../docs/glosarios/letra-a.md):** Es pedir a un tribunal superior que revise una resolución que se considera injusta o equivocada.
-- **[autenticación de la prueba](../../docs/glosarios/letra-a.md):** Demostrar que un objeto o documento es lo que se dice que es.
-- **[carga de la prueba (penal)](../../docs/glosarios/letra-c.md):** Es la obligación de la fiscalía de demostrar la culpabilidad, no del acusado de probar su inocencia.
-- **[cohecho electoral](../../docs/glosarios/letra-c.md):** Comprar o vender votos u ofrecer beneficios para influir en el voto.
-- **[conocimiento científicamente afianzado](../../docs/glosarios/letra-c.md):** Saber respaldado por la ciencia que el tribunal no puede contradecir al valorar la prueba.
-- **[contraperitaje](../../docs/glosarios/letra-c.md):** Segundo informe experto que revisa o rebate el primero.
-- **[convención probatoria](../../docs/glosarios/letra-c.md):** Acuerdo de las partes para dar por probado un hecho y no discutirlo.
-- **[corroboración](../../docs/glosarios/letra-c.md):** Apoyo que una prueba recibe de otra independiente.
-- **[duda razonable](../../docs/glosarios/letra-d.md):** Es el nivel de seguridad que se exige para condenar: si queda una duda seria sobre la culpabilidad, se debe absolver.
-- **[evidenciar contradicción](../../docs/glosarios/letra-e.md):** Mostrar que el testigo había dicho algo distinto antes.
-- **[examen directo](../../docs/glosarios/letra-e.md):** Es el interrogatorio con que una parte pregunta a su propio testigo para que cuente lo que sabe.
-- **[exclusión de prueba](../../docs/glosarios/letra-e.md):** Es la decisión del juez de dejar fuera una prueba que no puede usarse en el juicio.
-- **[fuente de prueba](../../docs/glosarios/letra-f.md):** La persona o cosa que ya contiene la información antes del juicio.
-- **[hecho notorio](../../docs/glosarios/letra-h.md):** Hecho tan conocido que no requiere ser probado.
-- **[juicio oral](../../docs/glosarios/letra-j.md):** Es la audiencia pública donde se presentan las pruebas ante los jueces y se decide si el acusado es culpable.
-- **[litigación](../../docs/glosarios/letra-l.md):** Es el trabajo del abogado para presentar un caso ante un tribunal con técnica y estrategia.
-- **[máximas de la experiencia](../../docs/glosarios/letra-m.md):** Enseñanzas generales de la vida usadas para razonar sobre la prueba.
-- **[medida cautelar de protección](../../docs/glosarios/letra-m.md):** Medida urgente para proteger a una víctima durante el proceso.
-- **[metapericia](../../docs/glosarios/letra-m.md):** Informe que evalúa cómo se hizo otra pericia.
-- **[objeto de la prueba](../../docs/glosarios/letra-o.md):** Los hechos que hay que demostrar en un juicio.
-- **[perito de parte](../../docs/glosarios/letra-p.md):** Experto que una de las partes presenta para que informe.
-- **[presunción de inocencia](../../docs/glosarios/letra-p.md):** Toda persona debe ser tratada como inocente mientras no se pruebe su culpabilidad en un juicio con garantías.
-- **[prueba anticipada](../../docs/glosarios/letra-p.md):** Prueba que se rinde antes del juicio porque después podría no estar disponible.
-- **[prueba de cargo](../../docs/glosarios/letra-p.md):** Prueba que apoya la acusación.
-- **[prueba de descargo](../../docs/glosarios/letra-p.md):** Prueba que favorece al acusado.
-- **[prueba de referencia](../../docs/glosarios/letra-p.md):** Es cuando un testigo cuenta lo que otra persona le dijo, en vez de lo que él mismo vio o escuchó.
-- **[prueba ilícita](../../docs/glosarios/letra-p.md):** Es una prueba conseguida violando derechos fundamentales, que no puede usarse en el juicio.
-- **[prueba sobreviniente](../../docs/glosarios/letra-p.md):** Prueba sobre algo que surge o se conoce después del momento de ofrecerla.
-- **[recurso de nulidad penal](../../docs/glosarios/letra-r.md):** Es el recurso para pedir que se anule un juicio o una sentencia penal porque hubo errores graves de derecho o de procedimiento.
-- **[recurso de revisión (penal)](../../docs/glosarios/letra-r.md):** Es pedir reabrir un caso ya juzgado, cuando aparecen razones graves que muestran un error.
-- **[refrescar la memoria](../../docs/glosarios/letra-r.md):** Mostrar a quien declara lo que dijo antes para ayudarlo a recordar.
-- **[sana crítica](../../docs/glosarios/letra-s.md):** Es la forma en que los jueces valoran la prueba: usando la lógica, la experiencia y el conocimiento científico, y explicando por qué.
-- **[sentar las bases](../../docs/glosarios/letra-s.md):** Preguntas previas para mostrar al tribunal que una prueba se puede incorporar.
-- **[sentencia condenatoria y absolutoria](../../docs/glosarios/letra-s.md):** Es la sentencia que declara culpable al acusado o que lo declara inocente.
-- **[teoría del caso](../../docs/glosarios/letra-t.md):** Es la historia coherente que cada parte presenta en el juicio sobre qué pasó, apoyada en las pruebas y en la ley.
-- **[testigo de oídas](../../docs/glosarios/letra-t.md):** Es un testigo que no vio los hechos, solo escuchó que otro se los contó.
-- **[testigo experto](../../docs/glosarios/letra-t.md):** Testigo que presenció un hecho y, por sus conocimientos especiales, puede explicar mejor lo que vio.
-- **[testigo hostil](../../docs/glosarios/letra-t.md):** Testigo que responde en contra de quien lo presentó o evade sus preguntas.
-- **[veredicto](../../docs/glosarios/letra-v.md):** Es la decisión del tribunal sobre si el acusado es culpable o inocente.
+- **[abono de tiempo](../../docs/glosarios/letra-a.md):** Es descontar de la condena el tiempo que la persona ya estuvo detenida o en prisión preventiva.
+- **[acción civil en el proceso penal](../../docs/glosarios/letra-a.md):** Es la demanda para exigir una indemnización por el daño causado por el delito, presentada dentro del juicio penal.
+- **[amnistía](../../docs/glosarios/letra-a.md):** Es una ley que borra un delito o sus efectos penales, como si no se hubiera cometido.
+- **[circunstancia agravante](../../docs/glosarios/letra-c.md):** Es un hecho que permite subir la pena porque hace el delito más grave o reprochable.
+- **[circunstancia atenuante](../../docs/glosarios/letra-c.md):** Es un hecho que permite bajar la pena porque reduce la gravedad o la culpa del acusado.
+- **[circunstancia eximente](../../docs/glosarios/letra-c.md):** Es una situación que impide que el acusado sea castigado, aunque haya realizado el hecho.
+- **[comiso](../../docs/glosarios/letra-c.md):** Es la pérdida de los bienes o instrumentos usados en un delito o ganados con él, que pasan al Estado.
+- **[concurso de delitos](../../docs/glosarios/letra-c.md):** Es cuando una misma persona comete varios delitos y la ley decide cómo se suman o se combinan las penas.
+- **[concurso ideal](../../docs/glosarios/letra-c.md):** Es cuando un solo hecho constituye dos o más delitos a la vez.
+- **[concurso real](../../docs/glosarios/letra-c.md):** Son varios hechos distintos que constituyen varios delitos, juzgados juntos.
+- **[crimen, simple delito y falta](../../docs/glosarios/letra-c.md):** Son las tres categorías de gravedad de los hechos castigados: de más grave a menos grave.
+- **[decomiso](../../docs/glosarios/letra-d.md):** Pérdida de bienes ligados a un delito a favor del Estado.
+- **[determinación de la pena](../../docs/glosarios/letra-d.md):** Es el proceso por el cual el juez decide cuánta pena exacta le corresponde a una persona condenada.
+- **[extinción de la responsabilidad penal](../../docs/glosarios/letra-e.md):** Son las razones por las que ya no se puede castigar, como la muerte o el paso del tiempo.
+- **[indulto](../../docs/glosarios/letra-i.md):** Es el perdón total o parcial de una pena concedido por la autoridad.
+- **[inhabilitación](../../docs/glosarios/letra-i.md):** Es la pérdida del derecho a ejercer un cargo, un oficio o ciertos derechos por un tiempo.
+- **[irreprochable conducta anterior](../../docs/glosarios/letra-i.md):** Es no tener condenas previas ni antecedentes penales, lo que puede rebajar la pena.
+- **[libertad vigilada](../../docs/glosarios/letra-l.md):** Es cumplir la pena en libertad, pero con control y obligaciones impuestas por un delegado.
+- **[multa](../../docs/glosarios/letra-m.md):** Es una pena que obliga a pagar una suma de dinero al Estado.
+- **[pena](../../docs/glosarios/letra-p.md):** Es el castigo que impone un tribunal a quien es declarado culpable de un delito.
+- **[pena accesoria](../../docs/glosarios/letra-p.md):** Es una pena adicional que se agrega automáticamente a la pena principal.
+- **[pena restrictiva de libertad](../../docs/glosarios/letra-p.md):** Es una pena que limita dónde puede estar la persona, sin encerrarla en una cárcel.
+- **[pena sustitutiva](../../docs/glosarios/letra-p.md):** Es una pena que reemplaza la cárcel, como cumplir en libertad con controles o hacer trabajos para la comunidad.
+- **[prescripción de la acción penal](../../docs/glosarios/letra-p.md):** Es perder la posibilidad de perseguir un delito porque ha pasado demasiado tiempo.
+- **[prescripción de la pena](../../docs/glosarios/letra-p.md):** Es perder la posibilidad de hacer cumplir una pena porque ha pasado demasiado tiempo.
+- **[presidio y reclusión](../../docs/glosarios/letra-p.md):** Son dos nombres de penas de cárcel, que varían en gravedad y en duración.
+- **[reclusión nocturna y reclusión parcial](../../docs/glosarios/letra-r.md):** Es cumplir la pena durmiendo en un recinto, pero pudiendo salir durante el día.
+- **[reincidencia](../../docs/glosarios/letra-r.md):** Es cometer un nuevo delito después de haber sido condenado antes por otro.
+- **[remisión condicional de la pena](../../docs/glosarios/letra-r.md):** Es no cumplir la pena en la cárcel si se cumplen ciertas condiciones durante un tiempo.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 35-18. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 35-19, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 35-11. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 35-12, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Litigación](../../rutas/litigacion.md)
 - [Fiscalía](../../rutas/fiscalia.md)
 - [Defensa penal](../../rutas/defensa-penal.md)
-- [Judicatura](../../rutas/judicatura.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

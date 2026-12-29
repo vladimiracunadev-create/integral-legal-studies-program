@@ -3,9 +3,9 @@
 
 # 📖 Diccionario · letra H
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -27,28 +27,28 @@
 Conjunto de facultades que permiten al titular acceder a sus datos, rectificarlos, cancelarlos u oponerse a su tratamiento.
 
 - **En simple:** El derecho a conocer, corregir y borrar tus datos personales.
-- **Módulos:** [17](../../curriculum/modulos/modulo-17.md)
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
 
 ### haber propio
 
 Bienes que no ingresan al haber social, por los cuales el cónyuge conserva su dominio, pero que la sociedad debe restituir o compensar cuando corresponda.
 
 - **En simple:** Bienes que cada cónyuge conserva como suyos dentro de la sociedad conyugal.
-- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### haber social
 
 Activo de la sociedad conyugal, formado por los bienes que ingresan a ella, como los frutos de los bienes propios y lo que adquieren los cónyuges a título oneroso durante el matrimonio.
 
 - **En simple:** Conjunto de bienes que forman parte de la sociedad conyugal.
-- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### habilidad putativa del testigo
 
 Aptitud aparente de un testigo inhábil que, por error común, no anula el testamento en las condiciones legales.
 
 - **En simple:** Testigo que parecía hábil pero no lo era.
-- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### habitación o morada
 
@@ -56,42 +56,42 @@ Lugar en que una persona se encuentra o vive de modo accidental, sin el ánimo d
 
 - **En simple:** Lugar donde alguien está de paso o accidentalmente.
 - **No confundir con:** No confundir con domicilio ni residencia.
-- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### habitualidad en el maltrato
 
 Elemento típico que atiende al número de actos de violencia y a su proximidad temporal, no solo a hechos aislados.
 
 - **En simple:** Repetición de hechos de violencia que la vuelve delito.
-- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
 ### hallazgo
 
 Resultado documentado de una revisión o auditoría que señala un problema, su ubicación, sus razones y su gravedad.
 
 - **En simple:** Un defecto identificado, ubicado y explicado.
-- **Módulos:** [05](../../curriculum/modulos/modulo-05.md), [06](../../curriculum/modulos/modulo-06.md), [08](../../curriculum/modulos/modulo-08.md), [14](../../curriculum/modulos/modulo-14.md)
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md), [06](../../curriculum/modulos/modulo-06.md), [08](../../curriculum/modulos/modulo-08.md), [15](../../curriculum/modulos/modulo-15.md)
 
 ### hallazgo conjunto de hechos
 
 Proceso en que las partes acuerdan método y expertos para establecer en común hechos o datos controvertidos antes de negociar.
 
 - **En simple:** Las partes investigan juntas lo que se discute.
-- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
+- **Módulos:** [32](../../curriculum/modulos/modulo-32.md)
 
 ### hash
 
 Resultado de una función criptográfica usada para comprobar la integridad de la evidencia digital.
 
 - **En simple:** Huella matemática que permite verificar que un archivo no cambió.
-- **Módulos:** [43](../../curriculum/modulos/modulo-43.md)
+- **Módulos:** [46](../../curriculum/modulos/modulo-46.md)
 
 ### hecho a probar
 
 Hecho sustancial, pertinente y controvertido que el tribunal fija como materia de la prueba.
 
 - **En simple:** Afirmación discutida e importante que hay que demostrar.
-- **Módulos:** [24](../../curriculum/modulos/modulo-24.md), [25](../../curriculum/modulos/modulo-25.md)
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md), [27](../../curriculum/modulos/modulo-27.md)
 
 ### hecho acreditado
 
@@ -107,21 +107,21 @@ Afirmación de hecho sostenida por una parte que todavía no está acreditada.
 
 - **En simple:** Dato que alguien afirma y aún no prueba.
 - **No confundir con:** No confundir con hecho probado.
-- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### hecho controvertido
 
 Hecho sustancial y pertinente afirmado por una parte y negado por la otra, que constituye el objeto concreto de la prueba. Se determina en la etapa de discusión o en la audiencia correspondiente.
 
 - **En simple:** Hecho que las partes no están de acuerdo en si ocurrió o cómo ocurrió, y que por eso debe probarse.
-- **Módulos:** [76](../../curriculum/modulos/modulo-76.md)
+- **Módulos:** [80](../../curriculum/modulos/modulo-80.md)
 
 ### hecho de un tercero
 
 Conducta de un tercero ajeno que puede interrumpir el nexo causal y liberar al demandado si reúne las condiciones.
 
 - **En simple:** Lo que hizo otra persona y explica el daño.
-- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
 
 ### hecho en sentido amplio
 
@@ -129,21 +129,21 @@ Todo acontecimiento de la naturaleza o conducta humana, produzca o no consecuenc
 
 - **En simple:** Cualquier suceso que ocurre en el mundo.
 - **No confundir con:** No confundir con el hecho jurídico, que sí las produce.
-- **Módulos:** [19](../../curriculum/modulos/modulo-19.md), [22](../../curriculum/modulos/modulo-22.md)
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md), [24](../../curriculum/modulos/modulo-24.md)
 
 ### hecho gravado
 
 Presupuesto de hecho descrito por la ley cuya verificación da origen a la obligación tributaria. Su análisis comprende aspectos materiales, personales, espaciales y temporales.
 
 - **En simple:** Situación que, cuando ocurre, hace nacer la obligación de pagar un impuesto.
-- **Módulos:** [52](../../curriculum/modulos/modulo-52.md)
+- **Módulos:** [56](../../curriculum/modulos/modulo-56.md)
 
 ### hecho ilícito internacional
 
 Acción u omisión atribuible al Estado según el derecho internacional que constituye violación de una obligación internacional. Es el presupuesto de la responsabilidad internacional.
 
 - **En simple:** Una conducta de un Estado que incumple una obligación internacional.
-- **Módulos:** [69](../../curriculum/modulos/modulo-69.md)
+- **Módulos:** [73](../../curriculum/modulos/modulo-73.md)
 
 ### hecho jurídico
 
@@ -157,42 +157,42 @@ Acontecimiento, natural o humano, al que el ordenamiento atribuye consecuencias 
 Hecho no provocado por la voluntad humana al que el ordenamiento atribuye consecuencias jurídicas.
 
 - **En simple:** Suceso de la naturaleza que produce efectos legales, como la muerte.
-- **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
 
 ### hecho notorio
 
 Acontecimiento o circunstancia de conocimiento general en un lugar y época, cuya exoneración probatoria se aprecia según el procedimiento.
 
 - **En simple:** Hecho tan conocido que no requiere ser probado.
-- **Módulos:** [35](../../curriculum/modulos/modulo-35.md), [76](../../curriculum/modulos/modulo-76.md)
+- **Módulos:** [38](../../curriculum/modulos/modulo-38.md), [80](../../curriculum/modulos/modulo-80.md)
 
 ### hecho pertinente
 
 Hecho que guarda relación lógica con la pretensión o la defensa y puede influir en su decisión. La prueba sobre hechos impertinentes puede ser excluida.
 
 - **En simple:** Hecho que tiene relación directa con lo que se discute en el juicio.
-- **Módulos:** [76](../../curriculum/modulos/modulo-76.md)
+- **Módulos:** [80](../../curriculum/modulos/modulo-80.md)
 
 ### hecho probado
 
 Hecho que el tribunal o el análisis establece como cierto según la prueba rendida y sobre el cual se aplica el Derecho.
 
 - **En simple:** Hecho que se da por acreditado.
-- **Módulos:** [18](../../curriculum/modulos/modulo-18.md), [26](../../curriculum/modulos/modulo-26.md)
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md), [28](../../curriculum/modulos/modulo-28.md)
 
 ### hecho relevante
 
 Circunstancia fáctica que incide en la aplicación de una norma, a diferencia del hecho distractor, que parece importar pero no altera la respuesta.
 
 - **En simple:** El hecho que, si cambiara, podría cambiar la solución del caso.
-- **Módulos:** [07](../../curriculum/modulos/modulo-07.md), [10](../../curriculum/modulos/modulo-10.md)
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md), [11](../../curriculum/modulos/modulo-11.md)
 
 ### hecho simple o material
 
 Acontecimiento natural o humano al que ninguna norma atribuye efectos jurídicos de ninguna clase.
 
 - **En simple:** Suceso al que el Derecho no le da consecuencias.
-- **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
 
 ### hechos relevantes
 
@@ -213,35 +213,35 @@ Concepto asociado a Gramsci sobre la dirección de una sociedad mediante el cons
 Sucesor a título universal que continúa la personalidad del causante, recibiendo la totalidad o una cuota de su patrimonio, incluidas deudas.
 
 - **En simple:** Persona que recibe todo o parte de los bienes de un fallecido.
-- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### heredero beneficiario
 
 Heredero que responde de las deudas hereditarias solo hasta el valor de los bienes recibidos.
 
 - **En simple:** El que aceptó con beneficio de inventario.
-- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### heredero de cuota
 
 Heredero instituido en una parte alícuota y determinada del patrimonio del causante.
 
 - **En simple:** El llamado a una fracción de la herencia.
-- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### heredero del remanente
 
 Heredero llamado a lo que resta después de las demás asignaciones.
 
 - **En simple:** El que recibe lo que sobra.
-- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### heredero putativo
 
 Persona que ocupa una herencia con apariencia de heredero sin tener el derecho.
 
 - **En simple:** Quien parece heredero sin serlo.
-- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### herederos presuntivos
 
@@ -249,7 +249,7 @@ Herederos testamentarios o legítimos que lo eran del desaparecido a la fecha de
 
 - **En simple:** Quienes habrían heredado al desaparecido en la fecha que se presume que murió.
 - **No confundir con:** No confundir con quienes serían sus herederos hoy.
-- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### hereditas
 
@@ -263,14 +263,14 @@ Totalidad de las posiciones transmisibles de una persona fallecida, en la que el
 Conjunto de bienes, derechos y obligaciones transmisibles del causante, que pasa a sus herederos y que es objeto de aceptación, partición y posesión efectiva.
 
 - **En simple:** Conjunto de bienes y deudas que deja una persona al morir.
-- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### herencia yacente
 
 Herencia que no ha sido aceptada por ningún asignatario ni tiene albacea, y que se declara yacente por el juez, quien nombra un curador.
 
 - **En simple:** Herencia que aún no ha sido aceptada.
-- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### herida contusa
 
@@ -278,42 +278,42 @@ Solución de continuidad de bordes irregulares producida por un objeto romo medi
 
 - **En simple:** Rotura de la piel por un golpe.
 - **No confundir con:** No confundir con herida cortante.
-- **Módulos:** [39](../../curriculum/modulos/modulo-39.md)
+- **Módulos:** [42](../../curriculum/modulos/modulo-42.md)
 
 ### herida cortante
 
 Solución de continuidad de bordes netos producida por un instrumento con filo que se desliza sobre los tejidos.
 
 - **En simple:** Corte hecho por un filo.
-- **Módulos:** [39](../../curriculum/modulos/modulo-39.md)
+- **Módulos:** [42](../../curriculum/modulos/modulo-42.md)
 
 ### herida punzante
 
 Lesión en que predomina la profundidad sobre el orificio externo, causada por un instrumento aguzado.
 
 - **En simple:** Herida hecha por un objeto en punta.
-- **Módulos:** [39](../../curriculum/modulos/modulo-39.md)
+- **Módulos:** [42](../../curriculum/modulos/modulo-42.md)
 
 ### hermanos de doble conjunción
 
 Parientes que proceden de ambos progenitores comunes, también llamados carnales.
 
 - **En simple:** Los que comparten padre y madre.
-- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### hermanos de simple conjunción
 
 Parientes que tienen un único progenitor común, llamados medios hermanos.
 
 - **En simple:** Los que comparten solo el padre o solo la madre.
-- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### heterocomposición
 
 Forma de solucionar un conflicto por decisión de un tercero a quien las partes se someten, como el juez o el árbitro.
 
 - **En simple:** Solución del conflicto por un tercero que decide.
-- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
+- **Módulos:** [32](../../curriculum/modulos/modulo-32.md)
 
 ### heteronomía
 
@@ -327,7 +327,7 @@ Rasgo de una norma cuya obligatoriedad no depende de que el destinatario la haya
 Compuesto de carbono e hidrógeno de origen fósil, como petróleo y gas natural, cuya exploración y explotación se sujetan a un régimen especial de propiedad y concesión.
 
 - **En simple:** Combustible natural como el petróleo y el gas.
-- **Módulos:** [59](../../curriculum/modulos/modulo-59.md)
+- **Módulos:** [63](../../curriculum/modulos/modulo-63.md)
 
 ### hijo matrimonial y no matrimonial
 
@@ -335,35 +335,35 @@ Distinción por el estado civil de los padres al nacer el hijo; la legislación 
 
 - **En simple:** Distinción histórica entre hijos de parejas casadas y no casadas.
 - **No confundir con:** Hoy no hay diferencias de derechos entre ambos.
-- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### hijo póstumo
 
 Hijo que nace una vez fallecido su progenitor, con reglas propias sobre reconocimiento y acciones.
 
 - **En simple:** El que nace después de morir su padre o madre.
-- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
 
 ### hijuela
 
 Porción de bienes formada en la partición para pagar deudas o para enterar la cuota de un partícipe.
 
 - **En simple:** Lote de bienes separado para un fin o un heredero.
-- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### hijuela de deudas
 
 Lote que se forma en la partición con bienes suficientes para cubrir las deudas conocidas.
 
 - **En simple:** Bienes apartados para pagar las deudas.
-- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### hipoteca
 
 Derecho real de garantía constituido sobre un inmueble que continúa en poder del deudor, y que otorga al acreedor el derecho de perseguirlo y pagarse con preferencia.
 
 - **En simple:** Garantía sobre un inmueble que permite al acreedor cobrar con su venta si no le pagan.
-- **Módulos:** [21](../../curriculum/modulos/modulo-21.md), [23](../../curriculum/modulos/modulo-23.md)
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md), [25](../../curriculum/modulos/modulo-25.md)
 
 ### hipótesis
 
@@ -378,28 +378,28 @@ Proposición que compite con la de la acusación y frente a la cual el perito ev
 
 - **En simple:** La otra explicación posible del hallazgo, normalmente la que sostiene la defensa.
 - **No confundir con:** No es lo mismo que la hipótesis alternativa de una prueba estadística.
-- **Módulos:** [39](../../curriculum/modulos/modulo-39.md), [94](../../curriculum/modulos/modulo-94.md)
+- **Módulos:** [42](../../curriculum/modulos/modulo-42.md), [98](../../curriculum/modulos/modulo-98.md)
 
 ### hipótesis de investigación
 
 Explicación tentativa de los hechos, formulada a partir de los antecedentes disponibles, que orienta la planificación de diligencias y debe contrastarse con la evidencia.
 
 - **En simple:** Es la explicación provisional que se maneja sobre cómo ocurrió un delito, para guiar las diligencias.
-- **Módulos:** [37](../../curriculum/modulos/modulo-37.md)
+- **Módulos:** [40](../../curriculum/modulos/modulo-40.md)
 
 ### hipótesis nula
 
 Proposición que se somete a contraste y se rechaza o no según la compatibilidad de los datos observados con ella.
 
 - **En simple:** Punto de partida estadístico que supone que no hay efecto ni diferencia.
-- **Módulos:** [94](../../curriculum/modulos/modulo-94.md)
+- **Módulos:** [98](../../curriculum/modulos/modulo-98.md)
 
 ### historia clínica
 
 Conjunto de antecedentes médicos de una persona, usado indistintamente con ficha clínica, sujeto a reglas de custodia y acceso.
 
 - **En simple:** Registro de la atención y evolución de un paciente.
-- **Módulos:** [61](../../curriculum/modulos/modulo-61.md)
+- **Módulos:** [65](../../curriculum/modulos/modulo-65.md)
 
 ### historia de la ley
 
@@ -434,7 +434,7 @@ Logro o fecha de referencia que permite verificar el avance de un proyecto.
 Momento verificable de un plan de trabajo, asociado a un entregable o decisión, que permite medir avance y corregir desviaciones.
 
 - **En simple:** Punto de control que marca que una etapa importante quedó terminada.
-- **Módulos:** [84](../../curriculum/modulos/modulo-84.md)
+- **Módulos:** [88](../../curriculum/modulos/modulo-88.md)
 
 ### hoja de estilo
 
@@ -448,14 +448,14 @@ Registro de las convenciones adoptadas en un documento para mantenerlas de maner
 Documento de trabajo que sistematiza los hechos del caso distinguiendo los acreditados, los alegados, los controvertidos y los desconocidos, con su respaldo.
 
 - **En simple:** Resumen ordenado de lo que pasó, con su fuente y lo que aún falta.
-- **Módulos:** [83](../../curriculum/modulos/modulo-83.md)
+- **Módulos:** [87](../../curriculum/modulos/modulo-87.md)
 
 ### hoja de seguimiento del cumplimiento
 
 Registro de control de obligaciones derivadas de sentencias o acuerdos, con responsable, vencimiento, estado, respaldo de cumplimiento y acciones pendientes.
 
 - **En simple:** Planilla donde se anota qué debe cumplirse, quién, cuándo y qué falta.
-- **Módulos:** [84](../../curriculum/modulos/modulo-84.md)
+- **Módulos:** [88](../../curriculum/modulos/modulo-88.md)
 
 ### holgura
 
@@ -469,35 +469,35 @@ Margen incorporado a un plan para absorber retrasos sin afectar la fecha final.
 Figura agravada del homicidio en que la muerte se causa concurriendo alguna circunstancia que la ley califica, como alevosía, premio o promesa remuneratoria, veneno, ensañamiento o premeditación. Se sanciona con una pena mayor que el homicidio simple.
 
 - **En simple:** Es matar a otra persona con circunstancias especialmente graves, como actuar a traición, por premio o con ensañamiento.
-- **Módulos:** [33](../../curriculum/modulos/modulo-33.md)
+- **Módulos:** [36](../../curriculum/modulos/modulo-36.md)
 
 ### homicidio en riña
 
 Figura en que, en una riña o pelea confusa, se produce una muerte sin que conste su autor concreto. La ley establece una responsabilidad especial para los que ejercieron violencia.
 
 - **En simple:** Es una muerte ocurrida en una pelea entre varias personas, sin que se sepa quién la causó.
-- **Módulos:** [33](../../curriculum/modulos/modulo-33.md)
+- **Módulos:** [36](../../curriculum/modulos/modulo-36.md)
 
 ### homicidio simple
 
 Delito contra la vida que consiste en matar a otro sin que concurran las circunstancias del homicidio calificado ni de los tipos especiales, como el parricidio o el infanticidio.
 
 - **En simple:** Es matar a otra persona sin que concurran las circunstancias que lo hacen más grave.
-- **Módulos:** [33](../../curriculum/modulos/modulo-33.md)
+- **Módulos:** [36](../../curriculum/modulos/modulo-36.md)
 
 ### homologación
 
 Aprobación por un juez u otra autoridad de un acto o acuerdo, tras controlar su legalidad, que le atribuye determinados efectos, como el mérito ejecutivo.
 
 - **En simple:** Una autoridad revisa un acuerdo y lo aprueba para darle más fuerza.
-- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
+- **Módulos:** [32](../../curriculum/modulos/modulo-32.md)
 
 ### honorarios
 
 Retribución por servicios profesionales, pactada por las partes, con reglas éticas sobre transparencia y razonabilidad.
 
 - **En simple:** Pago que recibe un abogado por sus servicios.
-- **Módulos:** [78](../../curriculum/modulos/modulo-78.md), [79](../../curriculum/modulos/modulo-79.md)
+- **Módulos:** [82](../../curriculum/modulos/modulo-82.md), [83](../../curriculum/modulos/modulo-83.md)
 
 ### honra
 
@@ -505,28 +505,28 @@ Bien jurídico que comprende la reputación y la estima social de una persona, p
 
 - **En simple:** La buena fama y la dignidad de una persona frente a los demás.
 - **No confundir con:** Se confunde con la vida privada, que protege la intimidad y no la reputación pública.
-- **Módulos:** [11](../../curriculum/modulos/modulo-11.md)
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
 
 ### horas extraordinarias
 
 Las que exceden el máximo legal o la jornada pactada, si esta es menor. Deben pactarse por escrito para atender necesidades o situaciones temporales de la empresa, y se pagan con el recargo legal. También se pagan como extraordinarias las trabajadas en exceso con conocimiento del empleador, aunque no conste pacto escrito.
 
 - **En simple:** Horas trabajadas por sobre la jornada pactada, que se pagan con recargo.
-- **Módulos:** [45](../../curriculum/modulos/modulo-45.md)
+- **Módulos:** [48](../../curriculum/modulos/modulo-48.md)
 
 ### huelga
 
 Cesación o paralización colectiva y concertada del trabajo que, dentro del procedimiento de negociación colectiva, produce los efectos que regula la ley, como la suspensión de las obligaciones principales del contrato, y se vincula con las reglas sobre reemplazo.
 
 - **En simple:** Suspensión colectiva del trabajo para presionar en una negociación.
-- **Módulos:** [46](../../curriculum/modulos/modulo-46.md)
+- **Módulos:** [49](../../curriculum/modulos/modulo-49.md)
 
 ### huella latente
 
 Impresión de crestas papilares dejada por el contacto, no visible a simple vista, que requiere reactivos o técnicas de revelado para ser detectada y levantada.
 
 - **En simple:** Huella dactilar casi invisible que se revela con técnicas especiales.
-- **Módulos:** [38](../../curriculum/modulos/modulo-38.md)
+- **Módulos:** [41](../../curriculum/modulos/modulo-41.md)
 
 ### huella patente
 
@@ -534,7 +534,7 @@ Impresión visible dejada por contacto con una sustancia o sobre una superficie 
 
 - **En simple:** Huella que se ve a simple vista.
 - **No confundir con:** No confundir con huella latente.
-- **Módulos:** [38](../../curriculum/modulos/modulo-38.md)
+- **Módulos:** [41](../../curriculum/modulos/modulo-41.md)
 
 ### humanismo jurídico
 
@@ -548,14 +548,14 @@ Movimiento del Renacimiento que aplicó la filología y la historia al estudio d
 Extensión de terreno de naturaleza acuática temporal o permanente que cumple funciones ecológicas relevantes y que puede gozar de protección específica, incluida su calidad de sitio protegido o urbano según la normativa aplicable.
 
 - **En simple:** Zona con agua que sirve de refugio a muchas especies, como lagunas y pantanos.
-- **Módulos:** [58](../../curriculum/modulos/modulo-58.md), [91](../../curriculum/modulos/modulo-91.md)
+- **Módulos:** [62](../../curriculum/modulos/modulo-62.md), [95](../../curriculum/modulos/modulo-95.md)
 
 ### hurto
 
 Delito contra la propiedad que consiste en apropiarse de cosa mueble ajena, sin la voluntad de su dueño y con ánimo de lucro, sin violencia ni intimidación y sin fuerza en las cosas. Su pena se gradúa según el valor de lo sustraído.
 
 - **En simple:** Es llevarse algo que es de otra persona, sin su permiso, sin usar fuerza ni amenazas.
-- **Módulos:** [33](../../curriculum/modulos/modulo-33.md)
+- **Módulos:** [36](../../curriculum/modulos/modulo-36.md)
 
 <!-- pie:inicio -->
 ---

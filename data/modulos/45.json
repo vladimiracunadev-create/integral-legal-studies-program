@@ -1,90 +1,95 @@
 {
- "de_que_trata": "El Derecho del trabajo individual estudia la relación entre quien trabaja y quien contrata. El módulo empieza por lo básico: los principios que lo inspiran, las fuentes y el ámbito de aplicación del Código del Trabajo, y los conceptos de trabajador y empleador. A partir de ahí aparecen las preguntas difíciles de la actualidad: cuándo hay subordinación, qué es la primacía de la realidad, qué ocurre con los honorarios, el trabajo en plataformas digitales y el teletrabajo.\n\nLa segunda parte recorre la vida del contrato: formación, contenido, escrituración y modalidades de plazo fijo, indefinido o por obra; contratos especiales, trabajo de niños, niñas y adolescentes y de personas con discapacidad; jornada, descansos y horas extraordinarias; remuneraciones, gratificaciones, feriado y permisos; y protección de la maternidad y la parentalidad.\n\nLa tercera parte trata de situaciones complejas: subcontratación y responsabilidad del mandante, derechos fundamentales del trabajador, acoso laboral y sexual y violencia en el trabajo, con sus procedimientos de investigación. Cierra con la terminación del contrato: causales, finiquito, despido por necesidades de la empresa (decisión del empleador por razones del funcionamiento de la empresa), autodespido (decisión de la persona trabajadora cuando el empleador incumple gravemente sus obligaciones), despido injustificado y tutela, y con el análisis de cómo se prepara una reunión de desvinculación.\n\nTodo se explica con casos FICTICIOS, para entender cada derecho desde las dos orillas de la relación.",
- "por_que_aqui": "Este módulo depende de Personas y bienes y de Acto jurídico, que dan las nociones de persona, capacidad, voluntad y contrato. Sin ellas, el contrato de trabajo parecería un tema aislado, cuando en realidad es un contrato con reglas especiales que protegen a una de las partes.\n\nSe ubica al comienzo del bloque de trabajo, empresa y finanzas porque casi todo lo demás lo toca: Derecho colectivo del trabajo parte de la relación individual; Proceso laboral, seguridad social y riesgos del trabajo estudia cómo se defienden estos derechos y cómo se protege al trabajador; Sociedades y gobierno corporativo trata del empleador cuando es una empresa; y Derecho tributario se cruza con las remuneraciones.\n\nEn la ruta laboral es el módulo base: sin él, ninguno de los siguientes se entiende bien.",
- "antes_de_empezar": "No se necesita experiencia laboral, aunque ayuda haber visto un contrato de trabajo FICTICIO. Conviene recordar que el Derecho laboral tiene normas de orden público, es decir, derechos que no se pueden renunciar por contrato. Eso explica por qué el contenido real de la relación pesa más que el nombre del documento.\n\nPara estudiar este módulo, antes de cada tema escribe en una línea qué derecho mínimo de la persona trabajadora está en juego y qué obligación recae sobre el empleador. Los plazos y montos se verifican siempre en la norma vigente y en la Dirección del Trabajo.",
+ "de_que_trata": "Este módulo estudia los delitos que se cometen desde la empresa y el dinero, y los sistemas con que las organizaciones intentan prevenirlos. Empieza por el concepto de derecho penal económico y su bien jurídico, y por el régimen de delitos económicos en Chile. Recorre luego los delitos por sector: sociedades anónimas y mercado de valores, bancarios, tributarios, ambientales (cuyos tipos penales se ven en una clase y su relación con la regulación sectorial en otra), aduaneros, contra la libre competencia, concursales y contra la propiedad intelectual e industrial.\n\nLa segunda parte trata de corrupción: pública y privada, cohecho nacional y extranjero, convenciones anticorrupción de las organizaciones internacionales y leyes con efecto extraterritorial. Sigue con el lavado de activos y el financiamiento del terrorismo, y con el rol de la Unidad de Análisis Financiero y de los reportes de operaciones, además de los datos bancarios en la investigación.\n\nLa tercera parte es el corazón del compliance: responsabilidad penal de la persona jurídica, modelo de prevención, posiciones de garante, programas de cumplimiento, canal de denuncias, protección de denunciantes, investigación interna, comités y auditoría jurídica. Se explica cómo se diseña, se evalúa y se reporta un programa, siempre con empresas FICTICIAS.\n\nEl módulo no ofrece asesoría: sirve para comprender cómo una organización puede prevenir delitos, cómo se analiza uno ya ocurrido y qué papel juegan la regulación sectorial y la investigación penal.",
+ "por_que_aqui": "Este es de los módulos más exigentes de penal por sus tres prerrequisitos: Ley penal y teoría del delito, Derecho penal especial y Proceso penal. Se necesita la teoría para entender la responsabilidad de las personas jurídicas, los delitos en particular para reconocer las figuras de cohecho o fraude y el proceso para seguir cómo se investigan.\n\nSe conecta con módulos del bloque laboral, de empresa y finanzas (Sociedades y gobierno corporativo, Banca, mercado de valores y fintech, Derecho tributario) y con Libre competencia y protección del consumidor, del bloque de sectores regulados, porque cada delito económico se apoya en una regulación sectorial. También enlaza con Crimen organizado, pues el lavado de activos es el puente entre ambos mundos, y con el bloque de práctica profesional, donde se trabajan la ética y la gestión del trabajo jurídico.\n\nLo propio de este módulo es unir dos lenguajes: el del Derecho penal, que pregunta quién responde, y el de la gestión de riesgos, que pregunta qué controles evitan que ocurra.",
+ "antes_de_empezar": "Es útil conocer qué es una sociedad y qué es un directorio, aunque se explica al paso. No hace falta experiencia en auditoría. Sí conviene tener claro el concepto de tipicidad y de dolo, porque se usan al hablar de responsabilidad de quienes dirigen.\n\nAnte cada delito económico, pregunta qué regulación sectorial lo explica, quién fiscaliza y qué sanción administrativa podría coexistir con la penal. Verifica en la fuente oficial los alcances de los modelos de prevención y de las leyes extraterritoriales; no se citan números aquí.",
  "conceptos_clave": [
   {
-   "titulo": "Primacía de la realidad",
-   "texto": "Importa lo que ocurre, no el nombre del contrato. Si una persona FICTICIA trabaja con horario fijo y recibe órdenes, pero firma como prestadora de servicios, la realidad puede mostrar una relación laboral."
+   "titulo": "Bien jurídico colectivo",
+   "texto": "Muchos delitos económicos protegen algo difuso, como la confianza en el mercado o la libre competencia, y no a una persona concreta. Como una cañería de agua: si alguien la perfora, el daño llega a todo el edificio."
   },
   {
-   "titulo": "Subordinación y dependencia",
-   "texto": "Es el elemento que distingue el trabajo dependiente del independiente: dirección, supervisión y sujeción a instrucciones. Los modelos nuevos, como plataformas, obligan a revisar cómo se manifiesta."
+   "titulo": "Responsabilidad de la persona jurídica",
+   "texto": "Una empresa puede responder penalmente cuando un delito se comete en su beneficio y no tomó medidas adecuadas de prevención. El modelo de prevención es entonces su defensa. Una empresa FICTICIA sin canal de denuncias ni capacitación pierde esa defensa."
   },
   {
-   "titulo": "Derechos irrenunciables",
-   "texto": "Ciertos derechos mínimos no pueden pactarse a la baja. Una cláusula FICTICIA que renuncia a feriado o a cotizaciones no tiene efecto."
+   "titulo": "Posición de garante",
+   "texto": "Quien dirige tiene deberes de vigilancia sobre riesgos de su organización. Delegar funciones no elimina la responsabilidad por supervisar, aunque la reparte."
   },
   {
-   "titulo": "Subcontratación",
-   "texto": "Una empresa mandante contrata a otra para ejecutar trabajos con trabajadores de esta. El Derecho establece responsabilidades del mandante para proteger a esos trabajadores."
+   "titulo": "Lavado de activos",
+   "texto": "Consiste en dar apariencia legal a dinero de origen ilícito, en etapas que van desde introducirlo al sistema hasta integrarlo en la economía. La Unidad de Análisis Financiero recibe reportes de operaciones sospechosas para detectar patrones."
   },
   {
-   "titulo": "Acoso y violencia laboral",
-   "texto": "Se regula con deberes de prevención, procedimiento de denuncia e investigación. Un buen procedimiento resguarda a la persona denunciante y garantiza defensa a la denunciada."
+   "titulo": "Canal de denuncias y protección del denunciante",
+   "texto": "Un canal sirve solo si es confiable: acceso fácil, reserva, investigación imparcial y protección ante represalias. Sin ellas, nadie denuncia."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que si el contrato dice «honorarios» no hay relación laboral.",
-   "correccion": "Se analiza la realidad de la prestación; si hay subordinación, puede haber relación laboral."
+   "error": "Creer que tener un manual de compliance basta para eximir a la empresa.",
+   "correccion": "Debe estar implementado, supervisado y adaptado a los riesgos reales."
   },
   {
-   "error": "Pensar que el finiquito siempre cierra todo reclamo.",
-   "correccion": "Debe cumplir requisitos y reservas; un finiquito mal firmado puede no tener el efecto esperado."
+   "error": "Suponer que el compliance es solo para empresas grandes.",
+   "correccion": "El alcance y la forma varían, pero toda organización tiene riesgos."
   },
   {
-   "error": "Confundir despido por necesidades de la empresa con despido por bajo desempeño de la persona.",
-   "correccion": "Son figuras distintas, con requisitos y efectos propios: la primera responde a razones del funcionamiento de la empresa y no al rendimiento individual. Los requisitos de cada causal se verifican en la norma vigente."
+   "error": "Tratar corrupción pública y corrupción privada como si fueran lo mismo",
+   "correccion": "Se estudian por separado, con sujetos y bienes protegidos distintos; las figuras exactas se verifican en la fuente oficial al desarrollar la clase."
   },
   {
-   "error": "Suponer que el teletrabajo elimina el derecho a descanso.",
-   "correccion": "Existen reglas de jornada y desconexión que se verifican en la norma."
+   "error": "Pensar que reportar una operación sospechosa es acusar a alguien.",
+   "correccion": "Es un aviso para análisis; no implica un juicio de culpabilidad."
   },
   {
-   "error": "Creer que el mandante nunca responde por trabajadores de un contratista.",
-   "correccion": "Puede responder solidaria o subsidiariamente según el caso."
+   "error": "Usar una investigación interna sin garantías mínimas.",
+   "correccion": "Debe resguardar derechos de las personas investigadas, reserva y trazabilidad."
   },
   {
-   "error": "Asumir que la investigación de acoso es una formalidad.",
-   "correccion": "Requiere plan, entrevistas, resguardo e informe con fundamentos."
+   "error": "Dar por vigente una norma extranjera sin revisarla.",
+   "correccion": "Las leyes con efecto extraterritorial se verifican en la fuente oficial del país correspondiente."
   }
  ],
  "al_terminar": [
-  "Podrás explicar los principios del Derecho laboral y el ámbito de aplicación del Código del Trabajo.",
-  "Podrás aplicar subordinación y primacía de la realidad a casos FICTICIOS, incluidos honorarios y plataformas.",
-  "Podrás reconocer los contenidos y las modalidades del contrato de trabajo.",
-  "Podrás distinguir jornada, descansos y remuneraciones y sus protecciones.",
-  "Podrás explicar la responsabilidad del mandante en la subcontratación.",
-  "Podrás describir el procedimiento de investigación de acoso laboral y sexual.",
-  "Podrás analizar las causales de término, el finiquito y las vías ante un despido injustificado."
+  "Podrás explicar el bien jurídico y la lógica del derecho penal económico.",
+  "Podrás reconocer los principales delitos económicos por sector con ejemplos FICTICIOS.",
+  "Podrás describir las etapas del lavado de activos y el rol de la Unidad de Análisis Financiero.",
+  "Podrás explicar la responsabilidad penal de la persona jurídica y el modelo de prevención.",
+  "Podrás diseñar y evaluar un programa de cumplimiento con canal de denuncias.",
+  "Podrás planificar una investigación interna respetando garantías.",
+  "Podrás reconocer riesgos de corrupción y las convenciones anticorrupción relevantes."
  ],
- "como_estudiar": "Hazlo en cuatro etapas: quién es trabajador y empleador, vida del contrato, situaciones especiales y término. En cada etapa, elabora una ficha con requisitos, derechos y obligaciones, y una pregunta de caso FICTICIO. Resuelve al menos un caso por etapa antes de seguir.\n\nEl laboratorio adversarial de este módulo presenta documentos con fallas escondidas: un contrato a honorarios que oculta subordinación, un finiquito sin reservas, una carta de despido con la causal equivocada. Tu tarea es encontrarlas y explicar por qué fallan. Si una IA te resume causales de término, úsala solo para ordenar ideas y contrasta cada causal con la fuente oficial. Cierra con la evaluación aplicada y la integración, y revisa en la Dirección del Trabajo cada plazo y monto que hayas usado.",
+ "como_estudiar": "Divide el estudio en cuatro zonas: delitos por sector, corrupción, lavado de activos y compliance. En cada zona crea un cuadro de «riesgo, tipo penal, control preventivo». Al llegar a compliance, diseña un mini-programa para una empresa FICTICIA con política, canal de denuncias, capacitación y revisión.\n\nEn el laboratorio adversarial busca los atajos de una empresa FICTICIA: un manual sin implementar, un canal de denuncias sin reserva, un reporte de operación sospechosa tomado como acusación. Si usas una IA para redactar políticas, revisa que no copie un modelo ajeno a los riesgos de esa empresa. Luego realiza la evaluación aplicada y la integración, y verifica en la fuente oficial los textos del modelo de prevención y de las convenciones anticorrupción.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente y fecha de publicación de los códigos y las leyes laborales con sus modificaciones, para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Leyes sobre delitos económicos, lavado de activos y responsabilidad de la persona jurídica, con texto vigente y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Dirección del Trabajo",
-   "descripcion": "Dictámenes, orientaciones y fiscalización laboral.",
-   "url": "https://www.dt.gob.cl"
+   "nombre": "Comisión para el Mercado Financiero",
+   "descripcion": "Supervisión del mercado de valores y de entidades financieras, relevante para delitos de sociedades anónimas y bancarios.",
+   "url": "https://www.cmfchile.cl"
   },
   {
-   "nombre": "Organización Internacional del Trabajo: NORMLEX",
-   "descripcion": "Convenios y estándares internacionales del trabajo.",
-   "url": "https://normlex.ilo.org"
+   "nombre": "Unidad de Análisis Financiero",
+   "descripcion": "Servicio distinto de la CMF que recibe y analiza reportes de operaciones sospechosas de lavado de activos y financiamiento del terrorismo.",
+   "url": "https://www.uaf.cl"
   },
   {
-   "nombre": "Poder Judicial de Chile",
-   "descripcion": "Sentencias de los tribunales laborales y de la Corte Suprema para ubicar, con tribunal, rol y fecha, cómo se resuelven casos de honorarios, tutela y despidos.",
-   "url": "https://www.pjud.cl"
+   "nombre": "Fiscalía Nacional Económica",
+   "descripcion": "Libre competencia y colusión.",
+   "url": "https://www.fne.gob.cl"
   },
   {
-   "nombre": "Superintendencia de Seguridad Social",
-   "descripcion": "Licencias, accidentes y protección social.",
-   "url": "https://www.suseso.cl"
+   "nombre": "Contraloría General de la República",
+   "descripcion": "Probidad y control del gasto público.",
+   "url": "https://www.contraloria.cl"
+  },
+  {
+   "nombre": "Ministerio Público: Fiscalía de Chile",
+   "descripcion": "Persecución de delitos económicos y de corrupción.",
+   "url": "https://www.fiscaliadechile.cl"
   }
  ]
 }

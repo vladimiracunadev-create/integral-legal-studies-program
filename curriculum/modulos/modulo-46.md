@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 46 · Derecho colectivo del trabajo
+# Módulo 46 · Ciberdelitos, OSINT y forensia digital
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,146 +16,167 @@
 
 ![Módulo 46](../../assets/modulos/modulo-46.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 17 clases (14 de contenido y 3 de cierre) · Clases 46-01–46-17 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 24 clases (21 de contenido y 3 de cierre) · Clases 46-01–46-24 · Jurisdicción principal: Chile
 
-[← Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 47 →](modulo-47.md)
+[← Módulo 45](modulo-45.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 47 →](modulo-47.md)
 
 ## 🎯 Objetivo
 
-Analizar la organización sindical, la negociación colectiva y la huelga en el sistema chileno.
+Abordar la criminalidad informática y las técnicas de investigación y prueba digital.
 
 ## 📖 De qué trata
 
-Estudia el trabajo en conjunto: sindicatos, negociación colectiva y huelga. Explica cómo se forman las organizaciones, qué protección tienen sus dirigentes, cómo se negocia un contrato colectivo y cómo se resuelven los conflictos mediante la mediación y la conciliación.
+Estudia los ciberdelitos, la evidencia digital y las fuentes abiertas: tipos penales informáticos, forensia, admisibilidad de la prueba electrónica, cooperación internacional y límites de protección de datos. Sirve para entender cómo se investigan delitos en el entorno digital.
 
-Si el módulo anterior mira a una persona que trabaja, este mira a las personas que se organizan para trabajar mejor. Empieza por la libertad sindical y los estándares de la Organización Internacional del Trabajo, que son el piso común de todo sistema. Luego recorre las organizaciones sindicales: cómo se constituyen, qué tipos existen, cómo funcionan sus asambleas y qué protección tienen sus dirigentes mediante el fuero. Se explican también las prácticas antisindicales y desleales, que son las conductas con que se debilita a un sindicato.
+Este módulo lleva el Derecho penal y la prueba al entorno digital. Parte con el concepto y la clasificación de la delincuencia informática, la normativa chilena y los delitos más conocidos: acceso ilícito, sabotaje, fraude informático, suplantación de identidad, interceptación, espionaje, ransomware, extorsión digital y delitos sexuales en línea. Se suman figuras actuales, como los delitos con inteligencia artificial, la difusión no consentida de imágenes íntimas y el hostigamiento en línea.
 
-La segunda parte estudia la negociación colectiva: quiénes pueden negociar, cómo es el procedimiento reglado, qué contenido tiene un instrumento colectivo y qué efectos produce. Se incluyen los servicios mínimos y equipos de emergencia, y la huelga, con su concepto, efectos y reemplazo.
+La segunda parte se centra en la prueba. Explica qué es evidencia digital, cuándo es admisible, cómo se adquiere y se preserva y qué se analiza en dispositivos móviles y redes. Presenta el OSINT, es decir, investigación en fuentes abiertas, con su metodología y, sobre todo, con sus límites éticos y legales.
 
-La tercera parte trata de cómo se resuelven los conflictos: mediación y conciliación, negociación con organizaciones sindicales y reuniones de negociación, desde la preparación hasta el cierre del instrumento. Se agrega el sector público y sus límites, y una mirada comparada del diálogo social.
+La tercera parte trata de cooperación y garantías: el Convenio de Budapest, la conservación de datos de tráfico, los requerimientos a plataformas extranjeras, las redes de cooperación 24/7, la protección de datos personales y el uso de software de análisis de vínculos. Cierra con el fraude con tarjetas y transferencias, que se distingue del fraude informático.
 
-Con ejemplos FICTICIOS de empresas y sindicatos, el módulo enseña a preparar una mesa, entender las posiciones de ambas partes y redactar acuerdos que se puedan cumplir.
+Quien estudia el módulo aprende a analizar un caso digital FICTICIO sin confundir tecnología con derecho, y sin sacrificar garantías por velocidad.
 
 ![Recorrido de las clases del módulo 46](../../assets/modulos/modulo-46-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-El módulo viene después de Derecho del trabajo individual porque el derecho colectivo parte de lo que el contrato individual no puede resolver solo: la desigualdad de poder entre trabajador y empleador. Presupone ideas de contrato, jornada y remuneración y de término de la relación, que se usan como contenido de la negociación.
+El módulo requiere Proceso penal, para saber cómo se autoriza una diligencia, y Criminalística y cadena de custodia, porque la evidencia digital sigue la misma lógica de preservación aunque cambie el soporte. Por eso viene después de ambos y se ubica en la parte final del bloque penal.
 
-Habilita a Proceso laboral, seguridad social y riesgos del trabajo, donde se tramitan prácticas antisindicales y tutela. Se conecta con Medios alternativos: negociación, mediación y arbitraje, que ofrece herramientas generales que aquí se aplican al conflicto laboral. También se vincula con Previsión social y con Derecho de la empresa, porque lo que se negocia afecta costos y organización.
+Se vincula con Delitos económicos y compliance, donde aparecen fraudes y lavado con medios digitales; con Crimen organizado, por las plataformas y criptoactivos; con Transparencia, datos personales y gobierno abierto (Bloque B), donde se estudian los principios de protección de datos que aquí se aplican a la investigación penal, y con LegalTech, datos, ciberseguridad e inteligencia artificial jurídica (Bloque H), que desarrolla la dimensión técnica y de IA. También dialoga con Telecomunicaciones, medios y plataformas, que trata la responsabilidad de intermediarios.
 
-Es el módulo que une el derecho colectivo con la práctica de la negociación: permite comprender las posiciones del sindicato y de la empresa y preparar una mesa como ejercicio de estudio.
+Su rasgo propio es que obliga a pensar a la vez en tres planos: la técnica (cómo se obtiene el dato), la ley (con qué autorización) y la ética (hasta dónde se puede mirar).
 
 ## 🧰 Antes de empezar
 
-No se requiere haber participado en un sindicato ni haber negociado. Sí conviene tener claro el contrato individual y la noción de orden público laboral. Un hábito útil es leer cada situación desde ambas partes: qué quiere el sindicato, qué quiere la empresa y qué permite la ley.
+No necesitas ser programador. Se explican los conceptos técnicos con ejemplos sencillos, como entender una copia forense como la fotocopia certificada de un documento. Sí se requiere cuidado: no pruebes técnicas de intrusión en sistemas reales ni uses datos de otras personas. Todos los casos son FICTICIOS.
 
-Los plazos, quórums y porcentajes exactos se verifican siempre en la norma vigente y en la Dirección del Trabajo. En el módulo se enseña la lógica, no se transcriben cifras. Los casos son FICTICIOS, sin datos personales.
+Ante cada fuente digital que proponga una clase, verifica tres cosas: si hay autorización, si se afectó la intimidad y si se puede autenticar. Verifica el alcance de la normativa de datos y de los tratados en las fuentes oficiales.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-46-01"></a>
-- **46-01 · Libertad sindical y estándares de la OIT** — Explica qué es la libertad sindical, qué estándares internacionales de la OIT la respaldan y por qué son la base de todo el derecho colectivo.  
-  <sub>[← 45-32](modulo-45.md#clase-45-32) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-02 →](#clase-46-02)</sub>
+- **46-01 · Delincuencia informática: concepto y clasificación** — Define la delincuencia informática, distingue los delitos cometidos contra sistemas de los cometidos mediante sistemas y ofrece criterios para clasificarlos. Sirve para ordenar los tipos que se estudian después.  
+  <sub>[← 45-34](modulo-45.md#clase-45-34) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque D](../bloques/D/README.md) · [46-02 →](#clase-46-02)</sub>
 <a id="clase-46-02"></a>
-- **46-02 · Organizaciones sindicales: constitución y tipos** — Describe cómo se constituye un sindicato, qué tipos existen y qué funciones cumple cada uno en la empresa y fuera de ella.  
-  <sub>[← 46-01](#clase-46-01) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-03 →](#clase-46-03)</sub>
+- **46-02 · Normativa chilena sobre delitos informáticos** — Presenta cómo la ley chilena describe los delitos informáticos y qué conductas cubre, como el acceso o el daño a datos. Enseña a identificar qué figura aplica a un hecho FICTICIO; el detalle vigente se verifica en la fuente oficial al desarrollar la clase.  
+  <sub>[← 46-01](#clase-46-01) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque D](../bloques/D/README.md) · [46-03 →](#clase-46-03)</sub>
 <a id="clase-46-03"></a>
-- **46-03 · Fuero sindical y protección de dirigentes** — Explica por qué ciertos dirigentes y trabajadores tienen protección especial frente al despido y cuáles son los límites de esa protección.  
-  <sub>[← 46-02](#clase-46-02) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-04 →](#clase-46-04)</sub>
+- **46-03 · Acceso ilícito y sabotaje informático** — Explica cuándo entrar a un sistema sin permiso es delito y cuándo el daño o bloqueo de un sistema se considera sabotaje. Enseña a distinguir la curiosidad de una prueba de seguridad autorizada.  
+  <sub>[← 46-02](#clase-46-02) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque D](../bloques/D/README.md) · [46-04 →](#clase-46-04)</sub>
 <a id="clase-46-04"></a>
-- **46-04 · Prácticas antisindicales y desleales** — Enseña qué conductas del empleador o de otras personas atentan contra la libertad sindical o la buena fe de la negociación y cómo se denuncian.  
-  <sub>[← 46-03](#clase-46-03) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-05 →](#clase-46-05)</sub>
+- **46-04 · Fraude informático y suplantación de identidad** — Explica cómo se engaña a una persona o se manipula un sistema para obtener un beneficio, y cuándo hacerse pasar por otro constituye una figura propia. Enseña a distinguir el fraude informático del engaño común hecho por medios digitales.  
+  <sub>[← 46-03](#clase-46-03) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque D](../bloques/D/README.md) · [46-05 →](#clase-46-05)</sub>
 <a id="clase-46-05"></a>
-- **46-05 · Negociación colectiva: titulares y procedimiento reglado** — Presenta las reglas de la negociación colectiva reglada: quiénes pueden negociar, qué etapas tiene y qué ocurre si una parte se salta una de ellas.  
-  <sub>[← 46-04](#clase-46-04) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-06 →](#clase-46-06)</sub>
+- **46-05 · Interceptación y espionaje informático** — Explica cómo la captación indebida de comunicaciones o datos puede constituir delito y qué distingue interceptar de acceder a información guardada. Enseña a reconocer qué protege cada figura y cuándo una autoridad puede hacerlo con autorización.  
+  <sub>[← 46-04](#clase-46-04) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque D](../bloques/D/README.md) · [46-06 →](#clase-46-06)</sub>
 <a id="clase-46-06"></a>
-- **46-06 · Instrumento colectivo: contenido y efectos** — Explica qué contiene un contrato o convenio colectivo, a quiénes alcanza, cuánto dura y en qué se diferencia de un acuerdo individual.  
-  <sub>[← 46-05](#clase-46-05) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-07 →](#clase-46-07)</sub>
+- **46-06 · Ransomware y extorsión digital** — Explica cómo un programa que bloquea datos para exigir un pago se relaciona con las figuras de extorsión y daño informático. Enseña a ordenar la respuesta: contener, preservar evidencia y denunciar, sin aconsejar pagar.  
+  <sub>[← 46-05](#clase-46-05) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque D](../bloques/D/README.md) · [46-07 →](#clase-46-07)</sub>
 <a id="clase-46-07"></a>
-- **46-07 · Servicios mínimos y equipos de emergencia** — Describe qué son los servicios mínimos y los equipos de emergencia durante una huelga y por qué existen para proteger bienes y servicios esenciales.  
-  <sub>[← 46-06](#clase-46-06) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-08 →](#clase-46-08)</sub>
+- **46-07 · Delitos sexuales en línea y material de explotación sexual infantil** — Explica con enfoque de protección cómo se tratan penalmente la captación de menores en línea y el material de explotación sexual infantil. Enseña a las instituciones a resguardar a la víctima y a preservar evidencia sin reproducir ni difundir el material.  
+  <sub>[← 46-06](#clase-46-06) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque D](../bloques/D/README.md) · [46-08 →](#clase-46-08)</sub>
 <a id="clase-46-08"></a>
-- **46-08 · Huelga: concepto, efectos y reemplazo** — Explica qué es la huelga, qué efectos tiene sobre los contratos y qué reglas existen sobre el reemplazo de trabajadores durante ella.  
-  <sub>[← 46-07](#clase-46-07) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-09 →](#clase-46-09)</sub>
+- **46-08 · Convenio de Budapest sobre ciberdelincuencia** — Presenta el tratado internacional que armoniza los delitos informáticos y facilita la cooperación entre países para obtener prueba electrónica. Enseña a ubicar qué obligaciones crea y cómo se relaciona con la normativa chilena.  
+  <sub>[← 46-07](#clase-46-07) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque D](../bloques/D/README.md) · [46-09 →](#clase-46-09)</sub>
 <a id="clase-46-09"></a>
-- **46-09 · Negociación colectiva en el sector público y sus límites** — Enseña por qué el sector público negocia de manera distinta, qué límites impone el presupuesto y qué vías se usan en lugar de la negociación reglada.  
-  <sub>[← 46-08](#clase-46-08) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-10 →](#clase-46-10)</sub>
+- **46-09 · Evidencia digital y su admisibilidad** — Explica cuándo un dato digital, como un mensaje o un registro, puede usarse como prueba y qué se exige para considerarlo auténtico. Enseña a reconocer errores que ponen en duda su validez, como no documentar cómo se obtuvo.  
+  <sub>[← 46-08](#clase-46-08) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque D](../bloques/D/README.md) · [46-10 →](#clase-46-10)</sub>
 <a id="clase-46-10"></a>
-- **46-10 · Derecho colectivo comparado y diálogo social** — Presenta cómo otros países organizan el diálogo entre trabajadores, empleadores y Estado, para contrastar modelos con el chileno.  
-  <sub>[← 46-09](#clase-46-09) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-11 →](#clase-46-11)</sub>
+- **46-10 · Forensia digital: adquisición y preservación** — Explica cómo se copia y se resguarda la información de un equipo sin alterarla, con métodos que permiten verificar que la copia es idéntica. Enseña por qué trabajar sobre una copia protege el original.  
+  <sub>[← 46-09](#clase-46-09) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque D](../bloques/D/README.md) · [46-11 →](#clase-46-11)</sub>
 <a id="clase-46-11"></a>
-- **46-11 · Mediación y conciliación en conflictos laborales** — Describe las vías de acuerdo que buscan evitar el conflicto abierto y el papel de quien facilita o propone bases de arreglo.  
-  <sub>[← 46-10](#clase-46-10) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-12 →](#clase-46-12)</sub>
+- **46-11 · Análisis forense de dispositivos móviles y redes** — Explica qué información se puede obtener de teléfonos y de tráfico de red, como mensajes, ubicaciones o conexiones, y qué límites técnicos y legales tiene. Enseña a leer un informe de análisis distinguiendo datos de conclusiones.  
+  <sub>[← 46-10](#clase-46-10) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque D](../bloques/D/README.md) · [46-12 →](#clase-46-12)</sub>
 <a id="clase-46-12"></a>
-- **46-12 · Negociación con organizaciones sindicales: preparación, mesa y acuerdos** — Enseña a preparar una negociación con un sindicato: definir objetivos, reunir información, estudiar la posición de la otra parte y registrar los acuerdos.  
-  <sub>[← 46-11](#clase-46-11) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-13 →](#clase-46-13)</sub>
+- **46-12 · OSINT: fuentes abiertas y metodología** — Explica qué es la investigación en fuentes abiertas, cómo se planifican las búsquedas y cómo se documentan los hallazgos. Enseña a evaluar la fiabilidad de una fuente antes de usarla.  
+  <sub>[← 46-11](#clase-46-11) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque D](../bloques/D/README.md) · [46-13 →](#clase-46-13)</sub>
 <a id="clase-46-13"></a>
-- **46-13 · Reuniones de negociación colectiva: preparación, mesa y cierre del instrumento colectivo** — Se enfoca en la conducción de las sesiones: orden de las propuestas, manejo de los tiempos y cierre del instrumento colectivo. Se distingue de la clase anterior, que trata la preparación estratégica.  
-  <sub>[← 46-12](#clase-46-12) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-14 →](#clase-46-14)</sub>
+- **46-13 · Ética, límites y legalidad de la investigación en fuentes abiertas** — Explica por qué una información pública no siempre puede usarse sin límites y cuándo la recopilación pasa a vulnerar la privacidad. Enseña a distinguir una búsqueda legítima de la vigilancia o el engaño para obtener acceso.  
+  <sub>[← 46-12](#clase-46-12) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque D](../bloques/D/README.md) · [46-14 →](#clase-46-14)</sub>
 <a id="clase-46-14"></a>
-- **46-14 · Asambleas y reuniones sindicales: convocatoria, quórum y acta** — Explica cómo se convoca una asamblea sindical, qué quórum se requiere para decidir y cómo se levanta un acta que respalde lo acordado.  
-  <sub>[← 46-13](#clase-46-13) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-15 →](#clase-46-15)</sub>
+- **46-14 · Protección de datos personales en la investigación penal** — Explica qué reglas se aplican cuando una investigación penal recoge, usa o conserva datos de las personas. Enseña a pensar en la finalidad, la proporcionalidad y el control; el régimen vigente se verifica en la fuente oficial al desarrollar la clase.  
+  <sub>[← 46-13](#clase-46-13) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque D](../bloques/D/README.md) · [46-15 →](#clase-46-15)</sub>
 <a id="clase-46-15"></a>
-- **46-15 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 46-14](#clase-46-14) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-16 →](#clase-46-16)</sub>
+- **46-15 · Delitos cometidos con inteligencia artificial: cómo se aplican los tipos vigentes (suplantación, deepfakes y fraude)** — Explica cómo conductas como suplantar identidad con voz o imagen falsas o estafar con apoyo de herramientas automatizadas se analizan con las figuras penales que ya existen. Enseña a revisar si el hecho calza con un tipo vigente antes de hablar de un vacío.  
+  <sub>[← 46-14](#clase-46-14) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque D](../bloques/D/README.md) · [46-16 →](#clase-46-16)</sub>
 <a id="clase-46-16"></a>
-- **46-16 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 46-15](#clase-46-15) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-17 →](#clase-46-17)</sub>
+- **46-16 · Violencia y acoso digital: difusión no consentida de imágenes íntimas y hostigamiento en línea** — Explica qué es la difusión de imágenes íntimas sin consentimiento y el hostigamiento reiterado en línea, y cómo se protege a la víctima. Enseña a preservar evidencia, pedir la retirada de contenidos y distinguirlo de la crítica o la broma.  
+  <sub>[← 46-15](#clase-46-15) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque D](../bloques/D/README.md) · [46-17 →](#clase-46-17)</sub>
 <a id="clase-46-17"></a>
-- **46-17 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 46-16](#clase-46-16) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [47-01 →](modulo-47.md#clase-47-01)</sub>
+- **46-17 · Uso de inteligencia artificial para vulnerar sistemas: responsabilidad del proveedor y del usuario (caso práctico FICTICIO)** — Analiza, con un caso FICTICIO, quién responde cuando una herramienta de inteligencia artificial se usa para vulnerar sistemas: la persona que la usó, quien la ofreció o ambos. Enseña a ordenar el análisis por conocimiento, intención y control, sin dar por resuelta la responsabilidad del proveedor.  
+  <sub>[← 46-16](#clase-46-16) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque D](../bloques/D/README.md) · [46-18 →](#clase-46-18)</sub>
+<a id="clase-46-18"></a>
+- **46-18 · Conservación de datos de tráfico y requerimientos a plataformas extranjeras para identificar autores** — Explica qué datos de tráfico guardan los proveedores, por cuánto tiempo y cómo se piden a empresas con sede en otro país para identificar a un autor. Enseña por qué conviene pedir la conservación con rapidez, antes de que los datos se borren.  
+  <sub>[← 46-17](#clase-46-17) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque D](../bloques/D/README.md) · [46-19 →](#clase-46-19)</sub>
+<a id="clase-46-19"></a>
+- **46-19 · Cooperación penal internacional formal e informal para la prueba electrónica: redes 24/7 y asistencia mutua** — Compara los canales formales, como la asistencia mutua, con los informales, como las redes de contacto permanente, para conseguir prueba electrónica en otro país. Enseña a elegir según la urgencia y a cuidar que lo obtenido pueda usarse luego como prueba.  
+  <sub>[← 46-18](#clase-46-18) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque D](../bloques/D/README.md) · [46-20 →](#clase-46-20)</sub>
+<a id="clase-46-20"></a>
+- **46-20 · Software de análisis de vínculos y cruce de datos en la investigación penal: uso, control judicial y límites de la protección de datos** — Explica cómo se cruzan registros para ver relaciones entre personas o cuentas y qué control tiene el juez sobre esa técnica. Enseña a revisar si el uso del programa es proporcional y qué reglas de protección de datos se aplican.  
+  <sub>[← 46-19](#clase-46-19) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque D](../bloques/D/README.md) · [46-21 →](#clase-46-21)</sub>
+<a id="clase-46-21"></a>
+- **46-21 · Fraude con tarjetas y transferencias electrónicas: investigación penal y reclamo de la víctima ante el emisor, distinto del fraude informático** — Distingue el fraude con tarjetas y transferencias, que suele investigarse con el banco y la fiscalía, del fraude informático en sentido estricto. Explica cómo se presenta el reclamo ante el emisor y qué relación tiene con la denuncia penal.  
+  <sub>[← 46-20](#clase-46-20) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque D](../bloques/D/README.md) · [46-22 →](#clase-46-22)</sub>
+<a id="clase-46-22"></a>
+- **46-22 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 46-21](#clase-46-21) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque D](../bloques/D/README.md) · [46-23 →](#clase-46-23)</sub>
+<a id="clase-46-23"></a>
+- **46-23 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 46-22](#clase-46-22) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque D](../bloques/D/README.md) · [46-24 →](#clase-46-24)</sub>
+<a id="clase-46-24"></a>
+- **46-24 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 46-23](#clase-46-23) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque D](../bloques/D/README.md) · [47-01 →](modulo-47.md#clase-47-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Libertad sindical
+### Evidencia digital frágil
 
-Es el derecho a organizarse sin permiso previo y sin represalias. Se parece al derecho de reunión, pero aplicado al mundo del trabajo: nadie debería temer perder su empleo por formar un sindicato.
+Los datos digitales se copian y se alteran con facilidad, por eso se preservan con copias verificables y registro de cada paso. Es como un papel que se borra al tocarlo: se trabaja sobre una copia y se guarda el original.
 
-### Fuero y práctica antisindical
+### Autenticidad e integridad
 
-El fuero protege a ciertos dirigentes frente al despido; la práctica antisindical sanciona conductas que dañan la organización. En un caso FICTICIO, trasladar sin razón a quien preside el sindicato podría examinarse bajo estas figuras.
+Un archivo vale como prueba si se puede demostrar de dónde viene y que no cambió. Los métodos de verificación ayudan a afirmarlo. Una captura de pantalla FICTICIA sin contexto es débil; una copia con registro es más sólida.
 
-### Negociación colectiva reglada
+### OSINT y límites
 
-Es un procedimiento con etapas, plazos y documentos, que busca un instrumento colectivo. Sirve como mapa: si una parte se salta una etapa, el resultado puede ser impugnado.
+Recoger información pública no es lo mismo que invadir la intimidad. Que algo sea accesible no significa que su uso sea libre: importan la finalidad, la protección de datos y la legalidad de la fuente.
 
-### Huelga y servicios mínimos
+### Fraude informático y fraude con tarjetas
 
-La huelga es un derecho con efectos sobre el contrato y con reglas, como los servicios mínimos para proteger bienes y servicios esenciales. Se explica con ejemplos de empresas FICTICIAS que operan servicios críticos.
+Hackear un sistema y engañar a una persona para que transfiera dinero son hechos distintos, con tipos penales y reclamos diferentes, incluyendo el reclamo ante el emisor de la tarjeta.
 
-### Diálogo social
+### Cooperación internacional digital
 
-Es la participación organizada de trabajadores, empleadores y Estado para decidir políticas laborales. Ofrece una alternativa a la confrontación: se discute en mesas formales antes del conflicto.
+Los datos están en servidores en otros países. Para obtenerlos se usan convenios, redes de contacto 24/7 y requerimientos a plataformas, con plazos y requisitos que hay que verificar.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que negociar colectivamente solo significa pedir aumentos. | También se negocian condiciones, beneficios, jornada y procedimientos. |
-| Pensar que el fuero protege a cualquier trabajador de cualquier despido. | Protege a las personas que la norma indica y dentro de ciertas condiciones. |
-| Confundir mediación con conciliación. | En la mediación una persona facilita el diálogo para que las partes construyan su propio acuerdo; en la conciliación quien conduce puede proponer bases de arreglo. Si cada vía es voluntaria o si la ley o el tribunal exigen intentarla en cierta instancia se verifica en la fuente oficial. |
-| Suponer que el empleador puede reemplazar a huelguistas sin límite. | Existen reglas sobre reemplazo y sus consecuencias. |
-| Asumir que el sector público negocia igual que el privado. | Tiene límites propios, porque se vincula con presupuesto y funciones públicas. |
-| Ignorar el acta de una asamblea. | La convocatoria, el quórum y el acta determinan la validez de lo que se decida. |
+| Creer que todo lo que se ve en línea puede usarse en un proceso. | Debe obtenerse lícitamente y autenticarse; la finalidad y la protección de datos importan. |
+| Pensar que una captura de pantalla es prueba suficiente. | Suele requerir verificación de origen, contexto y, a veces, pericia. |
+| Confundir suplantación de identidad con acceso ilícito. | Son conductas distintas con tipos distintos. |
+| Suponer que la IA elimina la responsabilidad humana. | La responsabilidad del proveedor y del usuario se analiza con los tipos vigentes. |
+| Creer que el software de análisis de vínculos no necesita control. | Su uso implica tratamiento de datos y afecta derechos; requiere control judicial y límites. |
+| Considerar que la cooperación informal reemplaza la asistencia mutua. | Puede ser útil como primer paso, pero no siempre vale como prueba. |
 
 ## ✅ Al terminar podrás
 
-- Podrás explicar la libertad sindical y los estándares de la OIT.
-- Podrás describir cómo se constituye un sindicato y qué protección tienen sus dirigentes.
-- Podrás reconocer prácticas antisindicales y desleales en casos FICTICIOS.
-- Podrás seguir el procedimiento de negociación colectiva reglada y el contenido del instrumento colectivo.
-- Podrás explicar la huelga, los servicios mínimos y las reglas de reemplazo.
-- Podrás distinguir mediación y conciliación y preparar una mesa de negociación.
-- Podrás redactar el acta de una asamblea con convocatoria y quórum.
+- Podrás clasificar un delito informático y asociarlo con una figura penal vigente.
+- Podrás explicar cómo se preserva y se autentica una evidencia digital.
+- Podrás describir qué se analiza en un dispositivo móvil y en una red.
+- Podrás aplicar OSINT con reglas éticas y legales a un caso FICTICIO.
+- Podrás explicar cómo funciona el Convenio de Budapest y las redes de cooperación.
+- Podrás distinguir fraude informático, fraude con tarjetas y suplantación de identidad.
+- Podrás evaluar el uso de software de análisis de vínculos desde la protección de datos.
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia primero sindicatos, luego negociación, huelga y por último solución de conflictos. Para cada tema, arma una tabla «actor, derecho, límite, vía de reclamo». Cuando llegues a las clases de reuniones, practica con un caso FICTICIO: prepara posiciones de la empresa y del sindicato, y escribe un acta de acuerdos.
+Empieza por los tipos penales, sigue con la prueba digital y termina con cooperación y garantías. Después de cada clase, construye una tabla de «qué dato, dónde está, quién lo controla, cómo se obtiene lícitamente». Practica con un caso FICTICIO de ransomware o de suplantación y reconstruye su investigación paso a paso.
 
-El laboratorio adversarial de este módulo pone a prueba tu neutralidad: debes defender primero la posición del sindicato y luego la de la empresa sobre un mismo hecho, y señalar qué etapa, plazo o prueba le falta a cada una. Si pides a una IA un resumen del procedimiento reglado, tómalo como borrador y contrástalo con la fuente. Resuelve la evaluación aplicada y la integración, y verifica en la fuente oficial cada quórum, plazo o porcentaje antes de usarlo.
+En el laboratorio adversarial detecta errores de preservación (trabajar sobre el original, copias sin verificación), capturas de pantalla sin contexto y búsquedas OSINT que invaden la intimidad. Recuerda que la IA nunca es fuente: si genera o analiza una imagen, se trata como hipótesis hasta que un perito la autentique. Luego resuelve la evaluación aplicada y la integración, y comprueba en la fuente oficial los instrumentos internacionales citados.
 
 ## 🏛️ Fuentes del módulo
 
@@ -163,18 +184,20 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas sobre organizaciones sindicales y negociación colectiva, para citarlas con jurisdicción, número y fecha de consulta. |
-| [Dirección del Trabajo](https://www.dt.gob.cl) | Registro de organizaciones sindicales, dictámenes y mediación. |
-| [Organización Internacional del Trabajo: NORMLEX](https://normlex.ilo.org) | Convenios y comentarios sobre libertad sindical y negociación colectiva. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias sobre prácticas antisindicales, tutela y huelga, para ubicar tribunal, rol y fecha de las decisiones que se comentan. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Normas sobre delitos informáticos, prueba digital y datos personales, con texto vigente y fecha de consulta. |
+| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Unidades de cibercrimen y cooperación internacional. |
+| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Acceso a la información pública y transparencia; la reforma de la protección de datos personales se verifica en la fuente oficial al desarrollar la clase. |
+| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Tratados internacionales y cooperación. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones sobre prueba electrónica y delitos informáticos, con tribunal, rol y fecha. |
 
 ## 🔗 Dónde encaja
 
-Este módulo pertenece al [bloque E](../bloques/E/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+Este módulo pertenece al [bloque D](../bloques/D/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 45 · Derecho del trabajo individual](modulo-45.md)
+- [Módulo 37 · Proceso penal: etapas y garantías](modulo-37.md)
+- [Módulo 41 · Criminalística y cadena de custodia](modulo-41.md)
 
 ## 📚 Clases
 
@@ -182,84 +205,85 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 46-01 | Libertad sindical y estándares de la OIT | contenido | planificada |
-| 46-02 | Organizaciones sindicales: constitución y tipos | contenido | planificada |
-| 46-03 | Fuero sindical y protección de dirigentes | contenido | planificada |
-| 46-04 | Prácticas antisindicales y desleales | contenido | planificada |
-| 46-05 | Negociación colectiva: titulares y procedimiento reglado | contenido | planificada |
-| 46-06 | Instrumento colectivo: contenido y efectos | contenido | planificada |
-| 46-07 | Servicios mínimos y equipos de emergencia | contenido | planificada |
-| 46-08 | Huelga: concepto, efectos y reemplazo | contenido | planificada |
-| 46-09 | Negociación colectiva en el sector público y sus límites | contenido | planificada |
-| 46-10 | Derecho colectivo comparado y diálogo social | contenido | planificada |
-| 46-11 | Mediación y conciliación en conflictos laborales | contenido | planificada |
-| 46-12 | Negociación con organizaciones sindicales: preparación, mesa y acuerdos | contenido | planificada |
-| 46-13 | Reuniones de negociación colectiva: preparación, mesa y cierre del instrumento colectivo | contenido | planificada |
-| 46-14 | Asambleas y reuniones sindicales: convocatoria, quórum y acta | contenido | planificada |
-| 46-15 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 46-16 | Evaluación aplicada | cierre | planificada |
-| 46-17 | Integración y control de vigencia | cierre | planificada |
+| 46-01 | Delincuencia informática: concepto y clasificación | contenido | planificada |
+| 46-02 | Normativa chilena sobre delitos informáticos | contenido | planificada |
+| 46-03 | Acceso ilícito y sabotaje informático | contenido | planificada |
+| 46-04 | Fraude informático y suplantación de identidad | contenido | planificada |
+| 46-05 | Interceptación y espionaje informático | contenido | planificada |
+| 46-06 | Ransomware y extorsión digital | contenido | planificada |
+| 46-07 | Delitos sexuales en línea y material de explotación sexual infantil | contenido | planificada |
+| 46-08 | Convenio de Budapest sobre ciberdelincuencia | contenido | planificada |
+| 46-09 | Evidencia digital y su admisibilidad | contenido | planificada |
+| 46-10 | Forensia digital: adquisición y preservación | contenido | planificada |
+| 46-11 | Análisis forense de dispositivos móviles y redes | contenido | planificada |
+| 46-12 | OSINT: fuentes abiertas y metodología | contenido | planificada |
+| 46-13 | Ética, límites y legalidad de la investigación en fuentes abiertas | contenido | planificada |
+| 46-14 | Protección de datos personales en la investigación penal | contenido | planificada |
+| 46-15 | Delitos cometidos con inteligencia artificial: cómo se aplican los tipos vigentes (suplantación, deepfakes y fraude) | contenido | planificada |
+| 46-16 | Violencia y acoso digital: difusión no consentida de imágenes íntimas y hostigamiento en línea | contenido | planificada |
+| 46-17 | Uso de inteligencia artificial para vulnerar sistemas: responsabilidad del proveedor y del usuario (caso práctico FICTICIO) | contenido | planificada |
+| 46-18 | Conservación de datos de tráfico y requerimientos a plataformas extranjeras para identificar autores | contenido | planificada |
+| 46-19 | Cooperación penal internacional formal e informal para la prueba electrónica: redes 24/7 y asistencia mutua | contenido | planificada |
+| 46-20 | Software de análisis de vínculos y cruce de datos en la investigación penal: uso, control judicial y límites de la protección de datos | contenido | planificada |
+| 46-21 | Fraude con tarjetas y transferencias electrónicas: investigación penal y reclamo de la víctima ante el emisor, distinto del fraude informático | contenido | planificada |
+| 46-22 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 46-23 | Evaluación aplicada | cierre | planificada |
+| 46-24 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-44 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
+35 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
 
-- **[adecuaciones necesarias](../../docs/glosarios/letra-a.md):** Ajustes que debe hacer la empresa para mantener servicios esenciales durante la huelga.
-- **[afiliación sindical](../../docs/glosarios/letra-a.md):** Hacerse miembro de un sindicato.
-- **[arbitraje laboral](../../docs/glosarios/letra-a.md):** Decisión de un árbitro que resuelve el conflicto colectivo.
-- **[bien de uso público](../../docs/glosarios/letra-b.md):** Son los espacios que todos pueden usar, como plazas, calles y playas.
-- **[bien fiscal (Estado)](../../docs/glosarios/letra-b.md):** Son bienes del Estado que no usa el público en general, como edificios de oficinas.
-- **[bien nacional](../../docs/glosarios/letra-b.md):** Es un bien que pertenece al Estado y a toda la nación, como una calle o una playa.
-- **[bien público](../../docs/glosarios/letra-b.md):** Es lo que pertenece a la nación y sirve a toda la comunidad.
-- **[contrato colectivo](../../docs/glosarios/letra-c.md):** Contrato que fija las condiciones de trabajo de un grupo de trabajadores.
-- **[convenio colectivo](../../docs/glosarios/letra-c.md):** Acuerdo entre empleador y trabajadores fuera de la negociación reglada.
-- **[cuota sindical](../../docs/glosarios/letra-c.md):** Aporte que pagan los socios para sostener el sindicato.
-- **[derecho a la honra](../../docs/glosarios/letra-d.md):** Es el derecho a que no se dañe la buena fama y dignidad de una persona.
-- **[derecho a la intimidad](../../docs/glosarios/letra-d.md):** Es el derecho a que se respete la vida privada de cada persona.
-- **[derechos reales administrativos](../../docs/glosarios/letra-d.md):** Son derechos sobre bienes del Estado, como las concesiones.
-- **[desafuero](../../docs/glosarios/letra-d.md):** Autorización judicial para despedir a quien tiene fuero.
-- **[diálogo social](../../docs/glosarios/letra-d.md):** Conversación organizada entre trabajadores, empresas y Estado.
-- **[dirigente sindical](../../docs/glosarios/letra-d.md):** Trabajador elegido para representar al sindicato.
-- **[estatutos sindicales](../../docs/glosarios/letra-e.md):** Reglas internas del sindicato.
-- **[extensión de beneficios](../../docs/glosarios/letra-e.md):** Dar a otros trabajadores los beneficios logrados en la negociación.
-- **[fallo arbitral](../../docs/glosarios/letra-f.md):** Decisión del árbitro en un conflicto colectivo.
-- **[federación y confederación](../../docs/glosarios/letra-f.md):** Agrupaciones de sindicatos de distintos niveles.
-- **[fuero sindical](../../docs/glosarios/letra-f.md):** Protección que impide despedir a dirigentes sindicales sin permiso de un juez.
-- **[huelga](../../docs/glosarios/letra-h.md):** Suspensión colectiva del trabajo para presionar en una negociación.
-- **[instrumento colectivo](../../docs/glosarios/letra-i.md):** Acuerdo escrito que resulta de la negociación entre trabajadores y empleador.
-- **[libertad sindical](../../docs/glosarios/letra-l.md):** Derecho a formar sindicatos y a participar en ellos sin represalias.
-- **[mediación laboral](../../docs/glosarios/letra-m.md):** Intervención de un tercero para ayudar a llegar a acuerdo en la negociación.
-- **[negociación colectiva](../../docs/glosarios/letra-n.md):** Conversación formal entre trabajadores organizados y empleador para acordar condiciones de trabajo.
-- **[negociación colectiva no reglada](../../docs/glosarios/letra-n.md):** Negociación sin las etapas formales que fija la ley.
-- **[negociación colectiva reglada](../../docs/glosarios/letra-n.md):** Negociación con etapas y plazos que fija la ley.
-- **[Organización Internacional del Trabajo](../../docs/glosarios/letra-o.md):** Organismo internacional que fija estándares laborales y de libertad sindical.
-- **[persona jurídica de derecho público](../../docs/glosarios/letra-p.md):** Es un organismo del Estado que la ley reconoce como persona con derechos y deberes propios.
-- **[piso de la negociación](../../docs/glosarios/letra-p.md):** Beneficios mínimos que el nuevo contrato colectivo debe mantener.
-- **[práctica antisindical](../../docs/glosarios/letra-p.md):** Acto del empleador que perjudica o frena la actividad del sindicato.
-- **[práctica desleal en la negociación](../../docs/glosarios/letra-p.md):** Conducta de mala fe de las partes durante la negociación colectiva.
-- **[proyecto de contrato colectivo](../../docs/glosarios/letra-p.md):** Propuesta que presenta el sindicato al empleador para negociar.
-- **[reemplazo en huelga](../../docs/glosarios/letra-r.md):** Contratar a otras personas para hacer las tareas de quienes están en huelga.
-- **[respuesta del empleador](../../docs/glosarios/letra-r.md):** Contestación formal a la propuesta de los trabajadores.
-- **[servicios mínimos](../../docs/glosarios/letra-s.md):** Trabajos que deben seguir funcionando durante una huelga para evitar daños graves.
-- **[sindicato](../../docs/glosarios/letra-s.md):** Organización de trabajadores para defender sus intereses ante el empleador.
-- **[sindicato de empresa](../../docs/glosarios/letra-s.md):** Sindicato formado por trabajadores de una misma empresa.
-- **[sindicato de trabajadores independientes](../../docs/glosarios/letra-s.md):** Sindicato de personas que trabajan por cuenta propia.
-- **[sindicato de trabajadores transitorios](../../docs/glosarios/letra-s.md):** Sindicato de quienes trabajan por temporadas o por obra.
-- **[sindicato interempresa](../../docs/glosarios/letra-s.md):** Sindicato que reúne trabajadores de distintas empresas.
-- **[última oferta](../../docs/glosarios/letra-u.md):** Propuesta final del empleador antes de la huelga.
-- **[votación de huelga](../../docs/glosarios/letra-v.md):** Votación de los trabajadores para decidir si paran o aceptan.
+- **[acceso ilícito](../../docs/glosarios/letra-a.md):** Entrar a un sistema sin permiso.
+- **[adquisición forense](../../docs/glosarios/letra-a.md):** Copiar un dispositivo de manera controlada para analizarlo sin alterarlo.
+- **[análisis de vínculos](../../docs/glosarios/letra-a.md):** Método para ver cómo se relacionan personas, cuentas, teléfonos o lugares dentro de una investigación.
+- **[bloqueador de escritura](../../docs/glosarios/letra-b.md):** Aparato que impide modificar un disco mientras se copia.
+- **[ciberdelito](../../docs/glosarios/letra-c.md):** Delito cometido usando computadores o redes.
+- **[cifrado](../../docs/glosarios/letra-c.md):** Transformar información para que solo la lea quien tiene la clave.
+- **[clonación de tarjeta](../../docs/glosarios/letra-c.md):** Copiar los datos de una tarjeta para usarla sin que su dueño lo sepa.
+- **[Convenio de Budapest](../../docs/glosarios/letra-c.md):** Tratado internacional sobre ciberdelincuencia.
+- **[copia bit a bit](../../docs/glosarios/letra-c.md):** Réplica completa de un soporte, incluidas las zonas que parecen vacías.
+- **[dato informático](../../docs/glosarios/letra-d.md):** Información digital almacenada o transmitida por un sistema.
+- **[datos de tráfico](../../docs/glosarios/letra-d.md):** Información sobre una comunicación, sin incluir lo que se dijo.
+- **[delito informático](../../docs/glosarios/letra-d.md):** Es un delito que se comete usando sistemas informáticos o que atenta contra ellos o contra los datos.
+- **[evidencia digital](../../docs/glosarios/letra-e.md):** Es la información guardada en computadores, teléfonos o redes que sirve como prueba en un juicio.
+- **[forensia digital](../../docs/glosarios/letra-f.md):** Es el análisis técnico de aparatos y redes para recuperar y preservar datos que sirvan como prueba.
+- **[fuente abierta](../../docs/glosarios/letra-f.md):** Información accesible al público sin permisos especiales.
+- **[grooming](../../docs/glosarios/letra-g.md):** Engaño de un adulto a un menor por internet con fines sexuales.
+- **[hash](../../docs/glosarios/letra-h.md):** Huella matemática que permite verificar que un archivo no cambió.
+- **[imagen forense](../../docs/glosarios/letra-i.md):** Copia exacta de un dispositivo digital para analizarla sin alterar el original.
+- **[ingeniería social](../../docs/glosarios/letra-i.md):** Engañar a una persona para que entregue datos o permita un acceso.
+- **[interceptación de comunicaciones](../../docs/glosarios/letra-i.md):** Es la autorización de un juez para que la policía escuche o capte las comunicaciones de una persona en una investigación.
+- **[malware](../../docs/glosarios/letra-m.md):** Programa malicioso que daña o espía.
+- **[marca de tiempo](../../docs/glosarios/letra-m.md):** Fecha y hora que un sistema asocia a un archivo o evento.
+- **[material de explotación sexual infantil](../../docs/glosarios/letra-m.md):** Imágenes de abuso de menores, cuya posesión y difusión son delito.
+- **[memoria volátil](../../docs/glosarios/letra-m.md):** Información que se pierde al apagar el equipo.
+- **[metadatos](../../docs/glosarios/letra-m.md):** Datos que acompañan a un archivo y dicen cuándo, cómo y con qué se creó.
+- **[OSINT](../../docs/glosarios/letra-o.md):** Es obtener información útil investigando solo fuentes públicas, como sitios web y redes sociales.
+- **[phishing](../../docs/glosarios/letra-p.md):** Engaño por correo o mensaje para robar claves o dinero.
+- **[prueba audiovisual](../../docs/glosarios/letra-p.md):** Imágenes, videos o grabaciones que se presentan para acreditar un hecho, como el registro de una cámara de seguridad.
+- **[prueba digital](../../docs/glosarios/letra-p.md):** Información electrónica usada para probar hechos.
+- **[ransomware](../../docs/glosarios/letra-r.md):** Programa que bloquea datos y exige pago para liberarlos.
+- **[registros de actividad (logs)](../../docs/glosarios/letra-r.md):** Anotaciones automáticas de lo que ocurre en un sistema.
+- **[sabotaje informático](../../docs/glosarios/letra-s.md):** Dañar o inutilizar un sistema o sus datos.
+- **[sistema informático](../../docs/glosarios/letra-s.md):** Equipos y programas que procesan datos.
+- **[suplantación de identidad](../../docs/glosarios/letra-s.md):** Hacerse pasar por otra persona.
+- **[usurpación de identidad](../../docs/glosarios/letra-u.md):** Hacerse pasar por otra persona para usar sus datos, cuentas o documentos, con el fin de obtener un beneficio o de perjudicarla.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 46-15. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 46-16, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 46-22. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 46-23, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Laboral](../../rutas/laboral.md)
-- [Previsión social y pensiones](../../rutas/previsional.md)
-- [Fiscalizador y conciliador laboral](../../rutas/inspector-del-trabajo.md)
+- [Fiscalía](../../rutas/fiscalia.md)
+- [Compliance y derecho penal económico](../../rutas/compliance.md)
+- [Criminalística y forense](../../rutas/criminalistica.md)
+- [LegalTech e IA](../../rutas/legaltech.md)
+- [Perito judicial](../../rutas/perito.md)
+- [Policía y análisis de investigación](../../rutas/policia-investigativa.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

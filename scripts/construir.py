@@ -152,7 +152,7 @@ def rutas_indice(mods):
            "El programa es amplio y **no todas las clases son para todos a la vez**. Estas rutas ordenan el recorrido según el rol al que apuntas: "
            "qué módulos hacer, en qué orden, qué clases mirar primero, con qué laboratorios practicar y qué evidencia entregar. "
            "Todas parten de una **base común**: módulos [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md), "
-           "[09](../curriculum/modulos/modulo-09.md) y [78](../curriculum/modulos/modulo-78.md).", "",
+           "[09](../curriculum/modulos/modulo-09.md) y [82](../curriculum/modulos/modulo-82.md).", "",
            "> Leyenda: 📚 módulo · 🔑 clases clave · 🧪 laboratorio · 🎯 evidencia de aprendizaje · 🏛️ acceso y habilitación.", ">",
            "> ⚖️ Una ruta es una guía de lectura, **no un título ni una habilitación**. Los requisitos para ejercer un rol los fija la ley y se verifican en la fuente oficial.", "",
            "## 🗂️ Elige tu rol", "", lista_rutas(""), "",
@@ -223,7 +223,7 @@ def modulo(n, area, clases, mods, estados, rm):
     nxt = f"[Módulo {n + 1:02d} →](modulo-{n + 1:02d}.md)" if n < len(mods) else "último módulo ⛔"
     nav = f"{prev} · [📘 Bloque {letra}](../bloques/{letra}/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · {nxt}"
     rs = "\n".join(f"- [{r['nombre']}](../../rutas/{r['id']}.md)" for r in rm.get(n, [])) or "- Ninguna ruta lo incluye todavía."
-    filas = "\n".join(f"| {k['clase']} | {'[' + k['titulo'] + '](../clases/' + k['clase'][:2] + '/' + k['clase'] + '.md)' if redactadas.ruta_clase(k['clase']).is_file() else k['titulo']} | {'cierre' if k['tipo'] == 'cierre' else 'contenido'} | {c.estado_de(k['clase'], estados)} |" for k in clases)
+    filas = "\n".join(f"| {k['clase']} | {'[' + k['titulo'] + '](../clases/' + k['clase'].split('-')[0] + '/' + k['clase'] + '.md)' if redactadas.ruta_clase(k['clase']).is_file() else k['titulo']} | {'cierre' if k['tipo'] == 'cierre' else 'contenido'} | {c.estado_de(k['clase'], estados)} |" for k in clases)
     cierre = [k for k in clases if k["titulo"] == "Evaluación aplicada"][0]["clase"]
     lab = [k for k in clases if k["titulo"].startswith("Laboratorio")][0]["clase"]
     if m["prereqs"]:

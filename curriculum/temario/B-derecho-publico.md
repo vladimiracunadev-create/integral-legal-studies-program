@@ -3,9 +3,9 @@
 
 # Bloque B · Derecho público
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -15,7 +15,23 @@
 <!-- cabecera:fin -->
 > Constitución, derechos fundamentales, justicia constitucional, orgánica del Estado y Derecho administrativo chileno, con su control y su responsabilidad.
 
-## 10 · Teoría de la Constitución y bases de la institucionalidad
+## 10 · Teoría política y del Estado
+Objetivo: explicar qué es el Estado, cómo se legitima y organiza el poder y qué distingue a los regímenes políticos.
+Prerrequisitos: 01, 02
+- Política, poder y autoridad
+- El Estado: origen, elementos y fines
+- Soberanía y sus límites
+- Contractualismo y justificación del poder
+- Liberalismo, republicanismo, socialismo y conservadurismo
+- Democracia: modelos y condiciones
+- Representación política y partidos
+- Formas de Estado: unitario, federal y regional
+- Presidencialismo, parlamentarismo y semipresidencialismo
+- Separación de poderes y frenos institucionales
+- Regímenes autoritarios, quiebres y transiciones
+- Análisis de una crisis institucional
+
+## 11 · Teoría de la Constitución y bases de la institucionalidad
 Objetivo: comprender el concepto, la supremacía y la estructura de la Constitución chilena y sus bases institucionales.
 Prerrequisitos: 01, 02
 - Concepto y clases de Constitución
@@ -33,9 +49,9 @@ Prerrequisitos: 01, 02
 - Adquisición y pérdida de la nacionalidad: acción de reclamación
 - Reforma constitucional y sus límites
 
-## 11 · Derechos fundamentales y garantías constitucionales
+## 12 · Derechos fundamentales y garantías constitucionales
 Objetivo: dominar la teoría de los derechos fundamentales, sus grupos principales y sus mecanismos de protección.
-Prerrequisitos: 10
+Prerrequisitos: 11
 - Teoría general de los derechos fundamentales
 - Tratados de derechos humanos, bloque de constitucionalidad y control de convencionalidad
 - Titularidad y eficacia horizontal de los derechos
@@ -59,10 +75,11 @@ Prerrequisitos: 10
 - Amparo constitucional y acción de amparo económico
 - Estados de excepción constitucional
 - Tutela judicial efectiva y acceso a la justicia como derecho
+- Neuroderechos, integridad mental y datos cerebrales
 
-## 12 · Justicia constitucional y Tribunal Constitucional
+## 13 · Justicia constitucional y Tribunal Constitucional
 Objetivo: conocer la composición, atribuciones y procedimientos del control de constitucionalidad.
-Prerrequisitos: 10, 11
+Prerrequisitos: 11, 12
 - Modelos de control de constitucionalidad
 - Composición y estatuto del Tribunal Constitucional
 - Control preventivo obligatorio de leyes orgánicas
@@ -75,9 +92,9 @@ Prerrequisitos: 10, 11
 - Efectos de las sentencias constitucionales
 - Alegatos y audiencias de vista ante el Tribunal Constitucional
 
-## 13 · Orgánica del Estado: poderes, Congreso y proceso legislativo
+## 14 · Orgánica del Estado: poderes, Congreso y proceso legislativo
 Objetivo: entender la organización de los poderes del Estado y el proceso de formación de la ley.
-Prerrequisitos: 10
+Prerrequisitos: 11
 - Separación de funciones y órganos del Estado
 - Presidente de la República: elección y atribuciones
 - Ministros de Estado y gabinete
@@ -99,10 +116,11 @@ Prerrequisitos: 10
 - Juicio político y responsabilidad política de ministros: modelos comparados y contraste con la acusación constitucional
 - Control político de los nombramientos de alto nivel por el Senado: tribunales superiores, Fiscal Nacional y Contralor
 - Regímenes territoriales especiales: zonas extremas, territorios insulares y zonas rezagadas
+- Seguridad pública: institucionalidad y atribuciones ministeriales
 
-## 14 · Derecho administrativo general
+## 15 · Derecho administrativo general
 Objetivo: dominar los principios, la organización y los actos de la Administración del Estado.
-Prerrequisitos: 10, 13
+Prerrequisitos: 11, 14
 - Concepto y fuentes del Derecho administrativo
 - Principios de la Administración del Estado
 - Organización administrativa: centralización y descentralización
@@ -124,10 +142,12 @@ Prerrequisitos: 10, 13
 - Expropiación y limitaciones por utilidad pública
 - Audiencias y trámites orales en el procedimiento administrativo
 - Vacíos normativos en el derecho público: juridicidad, competencia y límites de la analogía
+- La actividad de policía administrativa
+- La actividad de fomento
 
-## 15 · Derecho administrativo sancionador y responsabilidad del Estado
+## 16 · Derecho administrativo sancionador y responsabilidad del Estado
 Objetivo: analizar la potestad sancionadora de la Administración y la responsabilidad patrimonial del Estado.
-Prerrequisitos: 14
+Prerrequisitos: 15
 - Potestad sancionadora de la Administración
 - Principios del Derecho administrativo sancionador
 - Tipicidad y legalidad de las infracciones
@@ -145,9 +165,9 @@ Prerrequisitos: 14
 - Reuniones con organismos reguladores: registro, transparencia y límites
 - Responsabilidad del Estado por la actuación del Ministerio Público: falta de servicio e indemnización
 
-## 16 · Contratación pública, municipalidades, probidad y Contraloría
+## 17 · Contratación pública, municipalidades, probidad y Contraloría
 Objetivo: conocer la contratación del Estado, el régimen municipal y los controles de probidad.
-Prerrequisitos: 14
+Prerrequisitos: 15
 - Principios de la contratación pública
 - Sistema de compras públicas y su portal
 - Licitación pública y trato directo
@@ -168,9 +188,9 @@ Prerrequisitos: 14
 - Cabildos, audiencias públicas y sesiones del concejo municipal
 - Nepotismo y uso de bienes y recursos públicos con fines particulares: probidad y control
 
-## 17 · Transparencia, datos personales y gobierno abierto
+## 18 · Transparencia, datos personales y gobierno abierto
 Objetivo: comprender los regímenes de acceso a la información pública y de protección de datos personales.
-Prerrequisitos: 11, 14
+Prerrequisitos: 12, 15
 - Principio de transparencia y publicidad
 - Transparencia activa y pasiva
 - Consejo para la Transparencia
@@ -182,6 +202,24 @@ Prerrequisitos: 11, 14
 - Lobby y gestión de intereses particulares
 - Audiencias públicas y consulta ciudadana en la elaboración de normas
 - Gobierno digital: identidad digital, interoperabilidad y procedimiento administrativo electrónico
+
+## 19 · Derecho económico: orden público económico, Banco Central y regulación
+Objetivo: comprender cómo el Derecho ordena la actividad económica, qué puede hacer el Estado y cómo se controla a los reguladores.
+Prerrequisitos: 11, 15
+- Concepto y fuentes del Derecho económico
+- Orden público económico constitucional
+- Libertad para desarrollar actividades económicas y sus límites
+- No discriminación arbitraria en materia económica y tributos
+- Estado empresario y principio de subsidiariedad
+- Banco Central: autonomía, objeto y atribuciones
+- Régimen monetario y de cambios internacionales
+- Teoría de la regulación y fallas de mercado
+- Órganos reguladores: diseño e independencia
+- Fijación de tarifas en servicios de red
+- Ayudas, subsidios y fomento de la actividad económica
+- Comercio exterior e inversión extranjera
+- Reclamación contra decisiones económicas del Estado
+- Resolución de un caso de regulación económica
 
 <!-- pie:inicio -->
 ---

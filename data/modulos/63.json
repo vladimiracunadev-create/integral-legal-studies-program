@@ -1,104 +1,95 @@
 {
- "de_que_trata": "Este módulo trata de proteger lo que la mente produce. Comienza con los fundamentos de la propiedad intelectual e industrial, y con su gran división: el derecho de autor y los derechos conexos, por un lado, y las marcas, patentes, diseños y otros registros industriales, por el otro. La primera parte recorre el derecho de autor: obra y autoría, derechos patrimoniales y morales, limitaciones y excepciones, gestión colectiva, contratos de cesión y licencia, derechos conexos de artistas, productores y organismos de radiodifusión, y la protección del software y de las bases de datos, con licencias abiertas.\n\nLa segunda parte estudia la propiedad industrial y el Instituto Nacional de Propiedad Industrial: registro, oposición y uso de marcas, marcas notorias y conflictos entre signos, patentes de invención, modelos de utilidad, diseños industriales, secretos comerciales, indicaciones geográficas y denominaciones de origen, obtenciones vegetales y conocimientos tradicionales.\n\nLa tercera parte trata de cómo se defienden estos derechos: infracciones, medidas cautelares, acciones civiles y penales; tratados internacionales; comparación con otros sistemas; y la gran pregunta actual de las obras y contenidos generados con inteligencia artificial.\n\nSe usan casos FICTICIOS: una canción, un logotipo, una receta, un invento.\n\nEl módulo dedica además un recorrido completo al software y a sus documentos: quién es titular de un programa, qué dice una licencia cláusula por cláusula, cómo funcionan las licencias abiertas, qué usos permite la ley sin autorización y cómo se prueba una infracción. Cierra con un taller de redacción sobre un caso FICTICIO.",
- "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador, Contratos civiles y Responsabilidad civil. Del derecho administrativo toma la lógica de registro y de procedimientos ante un servicio público; de los contratos, la cesión y la licencia; de la responsabilidad civil, las acciones por infracción.\n\nSe conecta con Startups, venture capital y emprendimiento, donde los activos intangibles son el centro del valor; con Telecomunicaciones, medios, publicidad y plataformas, por contenidos y remoción por infracción; con Delitos económicos, por los delitos contra la propiedad intelectual e industrial; con Comercio internacional, inversión y arbitraje internacional, por tratados; con LegalTech, datos y inteligencia artificial jurídica; y con Pueblos indígenas y derecho, por los conocimientos tradicionales.\n\nAl cerrarlo, quien estudia puede decidir, ante una creación FICTICIA, si le corresponde derecho de autor, marca, patente u otro registro, y qué vía de defensa existe si alguien la copia.",
- "antes_de_empezar": "No se necesita saber de arte ni de ingeniería. Para cada tema conviene pensar en una creación FICTICIA concreta: una melodía, una marca de panadería, un invento mecánico. Observa a qué régimen pertenece cada una.\n\nPara cada creación FICTICIA arma una tabla de cuatro columnas: titular, duración, si exige registro y usos permitidos sin autorización. Los plazos y requisitos se verifican en la norma vigente y en el sitio del Instituto Nacional de Propiedad Industrial; el organismo que lleva el registro del derecho de autor también se verifica en su sitio oficial al desarrollar la clase. El módulo no ofrece asesoría para un caso real.",
+ "de_que_trata": "El módulo estudia recursos naturales que tienen valor económico y que el Estado regula con cuidado: el agua, los minerales y la energía. Comienza con la idea de bienes nacionales de uso público y el dominio del Estado sobre los recursos. Luego estudia el agua: dominio público, derechos de aprovechamiento, su constitución, tramitación y regularización, las organizaciones de usuarios, la Dirección General de Aguas, los conflictos por extracción y caudales ecológicos, y los servicios sanitarios.\n\nLa segunda parte aborda la minería: concesión minera, pertenencia, amparo, dominio minero, exploración y explotación, contratos mineros, pequeña minería y seguridad, cierre de faenas y pasivos ambientales, y el debate regulatorio sobre litio y minerales estratégicos.\n\nLa tercera parte trata de energía: régimen eléctrico con generación, transmisión y distribución; hidrocarburos; el Coordinador Eléctrico Nacional y la Comisión Nacional de Energía; energías renovables, servidumbres y contratos de suministro; y energía nuclear con su régimen de seguridad radiológica.\n\nEn todos los casos hay una pregunta común: quién es dueño, quién puede usar y bajo qué condiciones. Se responde con ejemplos FICTICIOS de un proyecto agrícola, minero o solar.",
+ "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Derecho ambiental. Se ubica después del marco ambiental porque cada actividad que aquí se estudia, como explotar una mina o instalar una central, debe pasar por los controles ambientales. Las concesiones y permisos son actos administrativos, por eso se parte desde la base administrativa.\n\nEs complemento de Urbanismo, construcción e inmobiliario, que regula el territorio; de Pesca, acuicultura, recursos forestales y del mar, que trata otros recursos; y de Pueblos indígenas y derecho, porque muchos proyectos afectan tierras y aguas indígenas. También se conecta con Derecho tributario por regalías y patentes, y con Libre competencia por el mercado eléctrico.\n\nSu aporte propio es una pregunta que se repite en cada recurso: quién es dueño, quién otorga el derecho y bajo qué condiciones se pierde.",
+ "antes_de_empezar": "Hay que tener claro qué es un bien de dominio público y qué es una concesión. No se necesitan conocimientos de hidrología, geología ni ingeniería eléctrica. Los términos se explican con ejemplos FICTICIOS, como un vecino que tiene derecho a sacar una cantidad de agua de un canal compartido.\n\nUn hábito que rinde: ante cada recurso, responde quién es el dueño, quién otorga derechos, cómo se pierden y quién fiscaliza. El régimen de aguas y de minería ha tenido reformas, por lo que cada regla concreta se verifica en la norma vigente. Los casos son FICTICIOS.",
  "conceptos_clave": [
   {
-   "titulo": "Obra y autoría",
-   "texto": "El derecho de autor protege la expresión original, no la idea. La protección nace con la creación, sin registro obligatorio. Dos personas pueden escribir sobre un mismo tema; lo protegido es el modo propio de expresarlo."
+   "titulo": "Dominio público y derecho de aprovechamiento",
+   "texto": "El agua es un bien nacional de uso público, pero una persona puede tener un derecho de aprovechamiento para usarla. Ese derecho se estudia como derecho real, protegido por el ordenamiento: no se es dueño del río, sino titular de un derecho sobre su uso, cuyo alcance, duración y causales de término se verifican en el Código de Aguas vigente."
   },
   {
-   "titulo": "Derechos morales y patrimoniales",
-   "texto": "Los morales ligan la obra con su autor, como el derecho a ser reconocido. Los patrimoniales permiten explotarla económicamente y pueden cederse o licenciarse."
+   "titulo": "Concesión minera",
+   "texto": "El Estado conserva el dominio de los minerales, pero otorga a particulares el derecho exclusivo de explorarlos o explotarlos. Para mantenerlo existen obligaciones, como el pago de patentes."
   },
   {
-   "titulo": "Marca",
-   "texto": "Es el signo que distingue productos o servicios en el mercado. Se registra, puede ser objetada si se confunde con otra y se pierde si no se usa. Una marca FICTICIA parecida a otra famosa genera conflicto."
+   "titulo": "Cierre de faenas y pasivos ambientales",
+   "texto": "Una mina debe prever su cierre. Los pasivos son daños que quedan después de la actividad; planificar su manejo evita que los pague la comunidad."
   },
   {
-   "titulo": "Patente",
-   "texto": "Protege una invención nueva, con nivel inventivo y aplicación industrial, a cambio de divulgarla. Es un monopolio temporal."
+   "titulo": "Sistema eléctrico",
+   "texto": "Se divide en generar, transportar y distribuir electricidad, cada etapa con reglas propias. Coordinar el sistema permite que el suministro llegue sin cortes."
   },
   {
-   "titulo": "La licencia autoriza, no vende",
-   "texto": "Licenciar un programa es permitir ciertos usos bajo condiciones; la titularidad de la obra no pasa a quien la usa salvo que se ceda. Lo que no aparece autorizado no se presume concedido. Ejemplo FICTICIO: una empresa compra una licencia para diez puestos y la instala en cuarenta."
+   "titulo": "Servidumbres",
+   "texto": "Son derechos para pasar líneas, cañerías o caminos por terrenos ajenos. Permiten que los proyectos se conecten, pero exigen compensación y procedimiento."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que el derecho de autor protege ideas.",
-   "correccion": "Protege la forma de expresión de una idea."
+   "error": "Creer que tener un derecho de agua es ser dueño del agua.",
+   "correccion": "Se tiene un derecho de aprovechamiento, de naturaleza real, sobre el uso del agua en las condiciones del título; el agua misma sigue siendo un bien nacional de uso público."
   },
   {
-   "error": "Pensar que sin registro no hay protección de autor.",
-   "correccion": "El derecho nace con la creación, aunque el registro ayuda a probar."
+   "error": "Pensar que una concesión minera es propiedad plena del mineral.",
+   "correccion": "Es un derecho con su régimen propio, y el dominio del Estado persiste."
   },
   {
-   "error": "Confundir marca con nombre de empresa.",
-   "correccion": "Son figuras distintas con registros distintos."
+   "error": "Suponer que un proyecto energético no pasa por evaluación ambiental.",
+   "correccion": "Puede requerirla según sus características."
   },
   {
-   "error": "Suponer que toda copia es infracción.",
-   "correccion": "Existen limitaciones y excepciones, como la cita o ciertos usos educativos."
+   "error": "Confundir regulación sanitaria con derechos de agua.",
+   "correccion": "Los servicios sanitarios son un servicio público regulado, distinto de los derechos de aprovechamiento de aguas."
   },
   {
-   "error": "Creer que una licencia abierta significa renunciar a todo.",
-   "correccion": "Se otorgan permisos bajo condiciones que se deben cumplir."
+   "error": "Creer que el litio está regulado como cualquier mineral.",
+   "correccion": "Hay un debate regulatorio y regímenes especiales; se verifica en la fuente."
   },
   {
-   "error": "Creer que el código publicado en internet se puede usar libremente.",
-   "correccion": "Que se pueda ver no significa que se pueda copiar o distribuir: hay que leer su licencia; sin licencia, no se presume permiso."
-  },
-  {
-   "error": "Suponer que quien paga un desarrollo siempre recibe todo sin escrito.",
-   "correccion": "La regla depende del vínculo y de lo pactado; se revisa la norma vigente y se deja la titularidad por escrito."
+   "error": "Olvidar los pasivos al cierre.",
+   "correccion": "La responsabilidad no termina con el cese de la actividad."
   }
  ],
  "al_terminar": [
-  "Podrás explicar la diferencia entre propiedad intelectual y propiedad industrial.",
-  "Podrás distinguir derechos morales y patrimoniales y los contratos de cesión y licencia.",
-  "Podrás identificar una limitación al derecho de autor aplicable a un caso FICTICIO.",
-  "Podrás explicar el registro, la oposición y el uso de una marca.",
-  "Podrás describir los requisitos de una patente y la diferencia con modelo de utilidad y diseño.",
-  "Podrás reconocer secretos comerciales, indicaciones geográficas y obtenciones vegetales.",
-  "Podrás plantear las vías civiles y penales frente a una infracción y discutir las preguntas sobre obras con IA."
+  "Podrás explicar el dominio del Estado sobre los recursos naturales y la categoría de bienes nacionales de uso público.",
+  "Podrás describir cómo se constituye y regulariza un derecho de aguas y cómo se organiza su gestión.",
+  "Podrás analizar un conflicto FICTICIO por extracción y caudal ecológico.",
+  "Podrás explicar la concesión minera y sus obligaciones.",
+  "Podrás reconocer las responsabilidades de cierre de faenas.",
+  "Podrás describir el régimen eléctrico y los roles de sus organismos.",
+  "Podrás distinguir los regímenes de hidrocarburos, energías renovables y energía nuclear."
  ],
- "como_estudiar": "Estudia en dos tramos: autor y conexos, y propiedad industrial. Para cada tipo de creación, completa una ficha con titular, protección, duración, registro y límites. Con una creación FICTICIA, simula el proceso de registro de una marca y su oposición.\n\nEn el laboratorio adversarial intenta registrar como marca lo que es una obra, o proteger como patente lo que es solo una idea, y explica el error. Sobre las obras generadas con IA no hay una respuesta segura que memorizar: una IA puede inventar jurisprudencia y no es fuente. Cierra con la evaluación aplicada y la integración, verificando cada plazo y requisito en la fuente oficial.",
+ "como_estudiar": "Estudia por recurso: agua, minería, energía. Para cada uno, completa una ficha con dominio, título, organismo, obligaciones y causas de término. Con un caso FICTICIO de un proyecto minero con uso de agua y energía, une las fichas y detecta conflictos.\n\nEn el laboratorio adversarial recibirás un caso FICTICIO donde un título de aguas se trata como propiedad del agua y una concesión minera como dueña del mineral: corrige ambas ideas y revisa si alguna reforma cambia el resultado. Luego resuelve la evaluación aplicada y la integración uniendo tus fichas de agua, minería y energía, sin apoyarte en una IA como fuente.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente de las leyes de propiedad intelectual e industrial. Sirve para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente de los códigos de aguas y de minería y de las normas eléctricas, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Instituto Nacional de Propiedad Industrial",
-   "descripcion": "Registro de marcas y patentes, oposiciones y estado de los trámites de propiedad industrial.",
-   "url": "https://www.inapi.cl"
+   "nombre": "Servicio de Evaluación Ambiental",
+   "descripcion": "Evaluación de proyectos mineros, energéticos y de uso de agua.",
+   "url": "https://www.sea.gob.cl"
+  },
+  {
+   "nombre": "Superintendencia del Medio Ambiente",
+   "descripcion": "Fiscalización ambiental de actividades extractivas.",
+   "url": "https://portal.sma.gob.cl"
+  },
+  {
+   "nombre": "Contraloría General de la República",
+   "descripcion": "Control de actos de la autoridad en materia de recursos.",
+   "url": "https://www.contraloria.cl"
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Sentencias sobre infracciones de marcas, patentes y derecho de autor, ubicadas por tribunal, rol y fecha.",
+   "descripcion": "Resoluciones sobre derechos de agua, concesiones y servidumbres, que se citan con tribunal, rol y fecha.",
    "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Servicio Nacional de Aduanas",
-   "descripcion": "Control en frontera de mercancías que infringen derechos de marca o de autor.",
-   "url": "https://www.aduana.cl"
-  },
-  {
-   "nombre": "Organización Mundial de la Propiedad Intelectual",
-   "descripcion": "Tratados internacionales de propiedad intelectual e industrial, para la comparación con otros sistemas.",
-   "url": "https://www.wipo.int"
-  },
-  {
-   "nombre": "Departamento de Derechos Intelectuales",
-   "descripcion": "Registro de derechos de autor, incluidos los programas computacionales.",
-   "url": "https://www.propiedadintelectual.gob.cl"
-  },
-  {
-   "nombre": "SPDX · lista de licencias",
-   "descripcion": "Identificadores y textos de licencias de software; referencia técnica, no oficial del Estado.",
-   "url": "https://spdx.org/licenses/"
+   "nombre": "Dirección General de Aguas",
+   "descripcion": "Organismo que administra la información sobre aguas; para el módulo sirve de punto de partida para derechos de aprovechamiento.",
+   "url": "https://dga.mop.gob.cl"
   }
  ]
 }

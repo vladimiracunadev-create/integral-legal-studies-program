@@ -1,90 +1,89 @@
 {
- "de_que_trata": "Este módulo explica qué ocurre con el patrimonio de una persona cuando muere. Parte con el concepto de sucesión por causa de muerte, la apertura de la sucesión, la delación de las asignaciones y las reglas sobre capacidad e indignidad para suceder. Distingue la sucesión testada, la intestada y la mixta.\n\nLuego se estudian los testamentos: sus clases y solemnidades, junto con las asignaciones condicionales, a plazo y modales. Una parte central trata de las asignaciones forzosas, es decir, lo que la ley protege aunque haya testamento: los alimentos forzosos, las legítimas y la cuarta de mejoras, junto con la cuarta de libre disposición, que es la parte de la que el testador dispone libremente, además del derecho de representación y de acrecimiento.\n\nLa parte final aborda la vida posterior a la muerte: la aceptación o repudiación de la herencia, la acción de petición de herencia, los albaceas, la partición de bienes y la comunidad hereditaria, y cierra con la posesión efectiva y el pago de las deudas. La donación entre vivos se estudia en el módulo de contratos civiles. Le sirve a quien hereda, a quien quiere ordenar su patrimonio y a quien quiere comprender estos momentos delicados de una familia. Los ejemplos son FICTICIOS.",
- "por_que_aqui": "Requiere Personas y bienes, Obligaciones, Derechos reales y Derecho de familia. Sin saber qué es un patrimonio, cómo se transmiten los derechos reales y quién es pariente de quién, la sucesión resulta incomprensible.\n\nEs la culminación del Derecho civil sustantivo: reúne casi todo lo anterior en una sola institución. Habilita la planificación patrimonial en la práctica profesional, los procedimientos de partición y los trámites notariales y registrales vinculados a herencias. Por eso se ubica al final de las materias civiles sustantivas.",
- "antes_de_empezar": "No necesitas haber vivido una herencia. Sí ayuda tener claro quién es pariente de quién y qué es un patrimonio. Es útil dibujar un árbol genealógico FICTICIO para cada ejercicio.\n\nCuida el tono: se trata de un tema sensible que involucra duelo y conflictos familiares. Los ejemplos serán inventados y neutros. Las reglas exactas (porcentajes de legítimas, plazos de aceptación, requisitos de testamentos) se verifican en la fuente oficial al desarrollar cada clase, no se afirman de memoria.",
+ "de_que_trata": "Este módulo estudia el derecho de la vida en familia: cómo se forma, qué deberes genera y cómo se reorganiza cuando termina. Parte con los principios y fuentes del Derecho de familia, y recorre el matrimonio, sus requisitos, los derechos y deberes entre cónyuges y los regímenes matrimoniales, con sus capitulaciones y pactos.\n\nLuego se ocupa de la ruptura: separación judicial, nulidad y divorcio con sus causales, la compensación económica y la liquidación y partición de los bienes. Aborda también el acuerdo de unión civil, la filiación y su reclamación o impugnación, la patria potestad, el cuidado personal, la relación directa y regular, los alimentos y las guardas.\n\nLa parte práctica explica el procedimiento ante los tribunales de familia y las audiencias típicas, desde la mediación hasta el juicio, y el cumplimiento de la pensión de alimentos. Es una materia cotidiana y sensible: se aborda con lenguaje claro, respeto y ejemplos FICTICIOS, sin datos de personas ni casos reales.",
+ "por_que_aqui": "Requiere Personas y bienes (estado civil, capacidad) y Acto jurídico (el matrimonio y los pactos son actos jurídicos con formalidades). También se beneficia de lo visto en Obligaciones, porque los alimentos y los regímenes matrimoniales generan deudas y créditos.\n\nHabilita Infancia, adolescencia y violencia intrafamiliar y Sucesiones y patrimonio, pues la herencia depende de los lazos de familia. También se vincula con Mediación y medios alternativos y con Procedimiento de familia en la práctica profesional. Por eso se ubica entre las materias civiles sustantivas más sensibles.",
+ "antes_de_empezar": "No se necesita experiencia previa. Se trata un tema que toca la vida de casi todos, por lo que conviene separar lo personal de lo técnico: este módulo explica reglas, no recomienda decisiones. Evita traer casos reales y trabaja con ejemplos FICTICIOS.\n\nAnota siempre, para cada institución, qué objetivo protege (la familia, los hijos, la parte más débil). Los requisitos, plazos y montos se verifican en la fuente oficial al desarrollar cada clase. Ten presente la importancia del respeto y de la confidencialidad en el estudio de estos casos.",
  "conceptos_clave": [
   {
-   "titulo": "Apertura y delación",
-   "texto": "La sucesión se abre con la muerte; la delación es el ofrecimiento de la herencia a quienes la ley o el testamento llaman. Es como la llegada de un paquete: puede aceptarse o rechazarse."
+   "titulo": "Matrimonio y régimen matrimonial",
+   "texto": "El matrimonio es un contrato solemne que genera deberes personales y un régimen de bienes. Existen varios regímenes que organizan quién administra y cómo se reparten los bienes."
   },
   {
-   "titulo": "Sucesión testada e intestada",
-   "texto": "En la testada se sigue la voluntad del testador, dentro de ciertos límites. En la intestada, se aplican las reglas legales de parentesco."
+   "titulo": "Compensación económica",
+   "texto": "Es una forma de equilibrar la situación cuando un cónyuge se dedicó al cuidado de la familia y su proyecto laboral quedó postergado. Su procedencia y monto se analizan caso a caso."
   },
   {
-   "titulo": "Asignaciones forzosas",
-   "texto": "Son porciones que la ley protege aunque haya testamento, como las legítimas. Limitan la libertad de testar para proteger a ciertos familiares."
+   "titulo": "Filiación",
+   "texto": "Es el vínculo jurídico entre padres e hijos. Puede determinarse por distintos medios, y existen acciones para reclamarla o impugnarla."
   },
   {
-   "titulo": "Partición y comunidad hereditaria",
-   "texto": "Mientras no se reparte la herencia, los herederos son comuneros de los bienes. La partición pone fin a esa comunidad y asigna bienes concretos a cada uno."
+   "titulo": "Cuidado personal y relación directa y regular",
+   "texto": "Se refieren a con quién vive un niño y cómo se mantiene el vínculo con el otro progenitor. Se decide siempre pensando en el interés superior del niño."
   },
   {
-   "titulo": "Aceptación y repudiación",
-   "texto": "El heredero decide si acepta o no la herencia, con consecuencias sobre las deudas del causante. Es una decisión delicada que debe tomarse con información."
+   "titulo": "Alimentos",
+   "texto": "Es el deber de proveer lo necesario para la subsistencia a quien tiene derecho. Hay reglas sobre quién debe, quién puede pedir y cómo se hace cumplir."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que el testamento permite repartir todo libremente",
-   "correccion": "Existen asignaciones forzosas que limitan esa libertad."
+   "error": "Confundir separación con divorcio",
+   "correccion": "La separación no disuelve el vínculo matrimonial; el divorcio sí."
   },
   {
-   "error": "Pensar que heredar siempre es beneficioso",
-   "correccion": "La herencia incluye deudas; la aceptación tiene efectos que deben analizarse."
+   "error": "Pensar que los bienes se reparten siempre por mitades",
+   "correccion": "Depende del régimen matrimonial y de lo pactado."
   },
   {
-   "error": "Confundir albacea con heredero",
-   "correccion": "El albacea ejecuta la voluntad del testador; no necesariamente hereda."
+   "error": "Creer que el interés del niño es una frase vacía",
+   "correccion": "Es un criterio central que guía las decisiones."
   },
   {
-   "error": "Pensar que la partición es automática",
-   "correccion": "Debe hacerse con ciertas formas y puede ser judicial o extrajudicial."
+   "error": "Olvidar la mediación previa en ciertos casos",
+   "correccion": "Es una etapa obligatoria en varios asuntos."
   },
   {
-   "error": "Ignorar los trámites registrales",
-   "correccion": "Los inmuebles heredados requieren inscripciones; se verifican los pasos en fuente oficial."
+   "error": "Asumir que una pensión de alimentos es fija",
+   "correccion": "Puede revisarse si cambian las circunstancias."
   },
   {
-   "error": "Afirmar porcentajes sin verificar",
-   "correccion": "Se confirman en la fuente oficial vigente."
+   "error": "Usar casos reales como ejemplo",
+   "correccion": "El módulo trabaja solo con casos FICTICIOS."
   }
  ],
  "al_terminar": [
-  "Explicarás la apertura y delación de la sucesión.",
-  "Distinguirás sucesión testada, intestada y mixta.",
-  "Reconocerás las solemnidades de un testamento y sus riesgos.",
-  "Identificarás las asignaciones forzosas y su efecto sobre la libertad de testar.",
-  "Explicarás la aceptación y repudiación de la herencia y su alcance.",
-  "Seguirás el proceso de partición de una herencia ficticia.",
-  "Entenderás acciones como la petición de herencia y el rol del albacea."
+  "Explicarás los principios del Derecho de familia y sus fuentes.",
+  "Describirás los requisitos del matrimonio y los deberes entre cónyuges.",
+  "Distinguirás los regímenes matrimoniales y cómo se liquidan.",
+  "Diferenciarás separación, nulidad y divorcio.",
+  "Explicarás filiación, cuidado personal, relación directa y regular, y alimentos.",
+  "Seguirás el procedimiento ante tribunales de familia y sus audiencias."
  ],
- "como_estudiar": "Dibuja un árbol familiar FICTICIO y úsalo en todos los ejercicios: un causante inventado con cónyuge, dos hijos y un hermano. Aplica primero la sucesión intestada, luego agrega un testamento y comprueba qué límites impone la ley.\n\nPractica con un esquema de partición: bienes, deudas, herederos, cuotas, adjudicaciones. Usa el laboratorio para repetirlo y la evaluación de cierre para comprobar que distingues clases de asignaciones y acciones. En cada caso, verifica las normas en la fuente oficial con fecha de consulta; el módulo enseña la lógica, no reemplaza el texto vigente.",
+ "como_estudiar": "Arma tres bloques de estudio: formación de la familia, ruptura, y relación con los hijos. Para cada uno, crea un caso FICTICIO con personajes inventados y lleva el mismo caso a lo largo de las clases para ver cómo cambian las reglas.\n\nHaz un ejercicio de audiencias: escribe el guion de una audiencia ficticia de divorcio con compensación económica y de una de alimentos. Usa el laboratorio para ensayar estos guiones y la evaluación de cierre para comprobar que distingues los conceptos. Verifica las normas y los requisitos en fuente oficial, con fecha de consulta.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
-   "descripcion": "Código Civil y normas sobre sucesión con texto actualizado.",
+   "descripcion": "Código Civil y leyes de familia con texto actualizado.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Servicio de Registro Civil e Identificación",
-   "descripcion": "Registro de defunciones y de testamentos en su caso.",
-   "url": "https://www.registrocivil.cl"
-  },
-  {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Tribunales y procedimientos de partición.",
+   "descripcion": "Tribunales de familia y orientación sobre audiencias.",
    "url": "https://www.pjud.cl"
   },
   {
+   "nombre": "Servicio de Registro Civil e Identificación",
+   "descripcion": "Registro del estado civil, matrimonios y filiación.",
+   "url": "https://www.registrocivil.cl"
+  },
+  {
    "nombre": "Ministerio de Justicia y Derechos Humanos",
-   "descripcion": "Políticas del sector justicia; las reglas de sucesión se consultan en Ley Chile.",
+   "descripcion": "Servicios de mediación familiar y justicia.",
    "url": "https://www.minjusticia.gob.cl"
   },
   {
-   "nombre": "Servicio de Impuestos Internos",
-   "descripcion": "Información oficial sobre impuestos asociados a herencias y donaciones.",
-   "url": "https://www.sii.cl"
+   "nombre": "Defensoría de los Derechos de la Niñez",
+   "descripcion": "Derechos de niños, niñas y adolescentes.",
+   "url": "https://www.defensorianinez.cl"
   }
  ]
 }

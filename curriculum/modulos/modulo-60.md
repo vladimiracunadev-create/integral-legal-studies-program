@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 60 · Urbanismo, construcción e inmobiliario
+# Módulo 60 · Seguros
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,146 +16,131 @@
 
 ![Módulo 60](../../assets/modulos/modulo-60.svg)
 
-**Bloque F · Sectores regulados y especiales** · 17 clases (14 de contenido y 3 de cierre) · Clases 60-01–60-17 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 12 clases (9 de contenido y 3 de cierre) · Clases 60-01–60-12 · Jurisdicción principal: Chile
 
-[← Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 61 →](modulo-61.md)
+[← Módulo 59](modulo-59.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 61 →](modulo-61.md)
 
 ## 🎯 Objetivo
 
-manejar el marco normativo de uso del suelo, edificación y negocios inmobiliarios, incluyendo la protección de compradores.
+Analizar el contrato de seguro, su regulación y los conflictos que genera.
 
 ## 📖 De qué trata
 
-Cubre urbanismo, construcción e inmobiliario: planificación del territorio, permisos, contratos de construcción, compraventa, condominios, arriendo, expropiación, vivienda social y patrimonio. Sirve para comprender las reglas que afectan a quien construye, compra, arrienda o administra un inmueble.
+Presenta el seguro como contrato que traslada un riesgo: elementos, póliza, interés, prima, deberes de las partes, tipos de seguros, siniestro e indemnización, y el papel de los intermediarios y de los supervisores.
 
-El módulo trata de los lugares donde vivimos y de cómo se construyen, se compran, se administran y se arriendan. Parte por la ley general de urbanismo y construcciones y su ordenanza, y por los instrumentos de planificación territorial: regional, intercomunal y comunal. Sigue con los permisos de edificación, la recepción final y la responsabilidad de la Dirección de Obras Municipales y de los distintos profesionales.
+El seguro es un contrato muy cotidiano y a la vez muy técnico: se paga una prima para que, si ocurre un riesgo, otra persona compense el daño. Este módulo parte por sus elementos y su clasificación y sigue con la póliza, el riesgo asegurable y la declaración del riesgo, el interés asegurable y la prima. Explica las obligaciones del asegurado, como informar con veracidad y evitar agravar el riesgo, y las del asegurador, como pagar cuando corresponde.
 
-La segunda parte estudia el contrato de construcción, a suma alzada y a precios unitarios, y las garantías y responsabilidades por vicios. Luego pasa a los negocios inmobiliarios: promesa de compraventa, compraventa de inmuebles nuevos, loteo, subdivisión y urbanización.
+La segunda parte distingue los grandes grupos: seguros de daños, donde se indemniza una pérdida, y seguros de personas, donde se paga una suma por un hecho como el fallecimiento o una enfermedad. Se detiene en el seguro de responsabilidad civil, que protege al asegurado cuando causa daño a un tercero.
 
-La tercera parte se ocupa de vivir en comunidad y de los derechos sobre el espacio: la copropiedad inmobiliaria, con su régimen de condominios y su administración, y por separado la propiedad horizontal, donde se estudian la asamblea, los gastos comunes y los litigios entre copropietarios; arrendamiento de inmuebles urbanos; expropiación y servidumbres de utilidad pública; vivienda social y subsidios; y patrimonio cultural, con la protección de Monumentos Nacionales.
+La tercera parte sigue el siniestro: aviso, liquidación y pago de la indemnización, con la figura de los liquidadores. También presenta a corredores, liquidadores y la supervisión de las aseguradoras, y los seguros obligatorios.
 
-Se trabaja con casos FICTICIOS, como un edificio con una falla, un loteo sin urbanizar o un conflicto en una asamblea, para que cada regla tenga una cara concreta.
+Todo se ilustra con casos FICTICIOS cotidianos: un incendio en una tienda, un accidente de un vehículo, un reclamo por cobertura. Quien lo estudia aprende a leer una póliza con atención a las exclusiones y a comprender los intereses tanto de quien asegura como de quien reclama.
 
 ![Recorrido de las clases del módulo 60](../../assets/modulos/modulo-60-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Contratos civiles. Los permisos municipales y la planificación son derecho administrativo, y la compraventa, el arriendo y la construcción son contratos con reglas propias. Por eso viene después de ambos.
+El módulo requiere Obligaciones y Contratos civiles. Un seguro es un contrato con reglas especiales, y para entenderlas hace falta conocer la buena fe, el riesgo, la prestación y el incumplimiento. Por eso viene después de esos módulos.
 
-Se conecta con Derecho ambiental, porque los grandes proyectos urbanos pueden requerir evaluación; con Derechos reales, posesión y propiedad, por la copropiedad y el dominio; con Responsabilidad civil contractual y extracontractual, por los vicios de construcción; con Derecho tributario, por contribuciones; y con Seguros, por las garantías de obra. También dialoga con Derecho de familia y Sucesiones, ya que la vivienda es un patrimonio familiar clave.
+Se conecta con Responsabilidad civil contractual y extracontractual, porque el seguro de responsabilidad cubre lo que esa responsabilidad genera; con Banca, mercado de valores y fintech, que comparte regulación del sector; con Transporte, marítimo, aeronáutico y espacial, por los seguros del transporte; y con Salud y con Derecho del trabajo, por los seguros de personas y los de accidentes. También se vincula con Libre competencia y protección del consumidor.
 
-Al cerrar el módulo, quien estudia puede ubicar cualquier conflicto sobre una casa, un edificio o un terreno FICTICIO en su etapa (planificación, permiso, obra, venta, vida en comunidad) y reconocer qué organismo y qué contrato intervienen en ella.
+Su aporte propio es que el riesgo deja de ser solo un peligro y pasa a ser lo que se compra y se vende, con reglas especiales de buena fe.
 
 ## 🧰 Antes de empezar
 
-Es útil recordar qué es un contrato de compraventa y qué es una responsabilidad por daños. No hace falta saber de arquitectura. Conviene hacer un croquis simple de un terreno FICTICIO con un edificio para visualizar la relación entre planificación, permiso y recepción.
+Basta con entender qué es un contrato y una obligación. No se necesitan cálculos actuariales. Conviene traer una póliza FICTICIA o un modelo y leerlo con lápiz: marca qué cubre, qué excluye, qué debe declarar quien asegura y qué plazos tiene.
 
-Una costumbre que ayuda: pon fecha a cada papel del edificio FICTICIO (permiso, recepción, entrega, garantía) y ordénalos en una línea de tiempo, anotando quién lo emite y quién responde. Los plazos de garantía y los requisitos de permisos no se memorizan: se verifican en la norma vigente y en el sitio de la municipalidad o del ministerio correspondiente.
+Un hábito que rinde: ante cada póliza o siniestro, pregunta si el riesgo estaba cubierto, si se informó bien y si el siniestro fue avisado a tiempo. Los plazos y las reglas concretas se verifican en la norma vigente y en la Comisión para el Mercado Financiero, que supervisa a las aseguradoras.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-60-01"></a>
-- **60-01 · Ley General de Urbanismo y Construcciones y su ordenanza** — Explica la ley que ordena lo que se puede construir y la ordenanza que la detalla. Sirve para saber en qué texto buscar las normas sobre seguridad, altura o uso antes de tramitar una obra.  
-  <sub>[← 59-20](modulo-59.md#clase-59-20) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-02 →](#clase-60-02)</sub>
+- **60-01 · Contrato de seguro: elementos y clasificación** — Explica qué es un seguro, qué elementos lo componen y cómo se clasifican los distintos tipos.  
+  <sub>[← 59-22](modulo-59.md#clase-59-22) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque E](../bloques/E/README.md) · [60-02 →](#clase-60-02)</sub>
 <a id="clase-60-02"></a>
-- **60-02 · Instrumentos de planificación territorial: regional, intercomunal y comunal** — Compara los planes regional, intercomunal y comunal y cómo encajan, de lo general a lo local. Sirve para saber qué plan decide si un terreno admite una vivienda, un comercio o una industria.  
-  <sub>[← 60-01](#clase-60-01) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-03 →](#clase-60-03)</sub>
+- **60-02 · Póliza, riesgo asegurable y declaración del riesgo** — Describe qué contiene la póliza, qué riesgos pueden asegurarse y por qué una declaración inexacta del riesgo puede afectar la cobertura.  
+  <sub>[← 60-01](#clase-60-01) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque E](../bloques/E/README.md) · [60-03 →](#clase-60-03)</sub>
 <a id="clase-60-03"></a>
-- **60-03 · Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales** — Sigue el trámite de un edificio desde el permiso hasta la recepción final que permite habitarlo, y explica qué revisa la Dirección de Obras Municipales y cuándo responde.  
-  <sub>[← 60-02](#clase-60-02) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-04 →](#clase-60-04)</sub>
+- **60-03 · Interés asegurable y prima** — Explica por qué quien contrata un seguro debe tener interés en el bien o la persona asegurada y qué es la prima que paga a cambio.  
+  <sub>[← 60-02](#clase-60-02) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque E](../bloques/E/README.md) · [60-04 →](#clase-60-04)</sub>
 <a id="clase-60-04"></a>
-- **60-04 · Responsabilidad de propietario, constructor, arquitecto y revisor** — Distingue quién responde si una obra falla: el dueño del proyecto, la constructora, el arquitecto o el revisor independiente. Sirve para ubicar al responsable en un caso FICTICIO de grietas en un edificio.  
-  <sub>[← 60-03](#clase-60-03) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-05 →](#clase-60-05)</sub>
+- **60-04 · Obligaciones del asegurado y del asegurador** — Describe los deberes de cada parte, como informar el riesgo, pagar la prima y pagar la indemnización cuando corresponde.  
+  <sub>[← 60-03](#clase-60-03) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque E](../bloques/E/README.md) · [60-05 →](#clase-60-05)</sub>
 <a id="clase-60-05"></a>
-- **60-05 · Contrato de construcción: suma alzada y precios unitarios** — Compara el contrato a suma alzada, con un precio total fijo, y el de precios unitarios, que se paga por cantidades ejecutadas. Enseña cómo cambia el riesgo de cada parte y qué cláusulas conviene mirar.  
-  <sub>[← 60-04](#clase-60-04) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-06 →](#clase-60-06)</sub>
+- **60-05 · Seguros de daños y seguros de personas** — Distingue los seguros que cubren bienes de los que cubren a las personas y qué cambia en la indemnización.  
+  <sub>[← 60-04](#clase-60-04) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque E](../bloques/E/README.md) · [60-06 →](#clase-60-06)</sub>
 <a id="clase-60-06"></a>
-- **60-06 · Garantías y responsabilidad por vicios de construcción** — Estudia la garantía que debe dar quien construye después de entregar la obra y la responsabilidad por defectos que aparecen más tarde. Los plazos exactos se verifican en la fuente oficial.  
-  <sub>[← 60-05](#clase-60-05) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-07 →](#clase-60-07)</sub>
+- **60-06 · Seguro de responsabilidad civil** — Explica cómo un seguro puede cubrir los daños que el asegurado cause a terceros y qué límites y exclusiones suelen existir.  
+  <sub>[← 60-05](#clase-60-05) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque E](../bloques/E/README.md) · [60-07 →](#clase-60-07)</sub>
 <a id="clase-60-07"></a>
-- **60-07 · Promesa de compraventa y compraventa de inmuebles nuevos** — Distingue la promesa, que obliga a firmar el contrato más adelante, de la compraventa ya celebrada de una vivienda nueva, y explica los derechos del comprador frente a la inmobiliaria.  
-  <sub>[← 60-06](#clase-60-06) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-08 →](#clase-60-08)</sub>
+- **60-07 · Siniestro, liquidación y pago de indemnización** — Enseña cómo se avisa un siniestro, cómo se liquida el daño y cómo se paga la indemnización.  
+  <sub>[← 60-06](#clase-60-06) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque E](../bloques/E/README.md) · [60-08 →](#clase-60-08)</sub>
 <a id="clase-60-08"></a>
-- **60-08 · Loteo, subdivisión y urbanización** — Explica la diferencia entre dividir un terreno en lotes, subdividirlo y urbanizarlo con calles y servicios, y qué permiso exige cada operación.  
-  <sub>[← 60-07](#clase-60-07) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-09 →](#clase-60-09)</sub>
+- **60-08 · Corredores, liquidadores y supervisión de aseguradoras** — Presenta el papel de los corredores de seguros, de los liquidadores y de la autoridad que vigila a las aseguradoras, para saber a quién acudir en cada etapa.  
+  <sub>[← 60-07](#clase-60-07) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque E](../bloques/E/README.md) · [60-09 →](#clase-60-09)</sub>
 <a id="clase-60-09"></a>
-- **60-09 · Copropiedad inmobiliaria: régimen de condominios y administración** — Presenta el régimen de condominios: qué es propio, qué es común y cómo se administra con un comité y un administrador. Sirve para ubicar el marco general antes de estudiar sus conflictos.  
-  <sub>[← 60-08](#clase-60-08) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-10 →](#clase-60-10)</sub>
+- **60-09 · Seguros obligatorios y liquidadores de siniestros** — Explica qué seguros la ley exige, a quiénes se exige y cómo se resuelven los siniestros que los activan.  
+  <sub>[← 60-08](#clase-60-08) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque E](../bloques/E/README.md) · [60-10 →](#clase-60-10)</sub>
 <a id="clase-60-10"></a>
-- **60-10 · Propiedad horizontal: asamblea, gastos comunes y litigios** — Se centra en la vida diaria del edificio: cómo funciona la asamblea de copropietarios, cómo se fijan y se cobran los gastos comunes y cómo se resuelven los litigios entre vecinos. Complementa la clase anterior, que trata el régimen general.  
-  <sub>[← 60-09](#clase-60-09) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-11 →](#clase-60-11)</sub>
+- **60-10 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 60-09](#clase-60-09) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque E](../bloques/E/README.md) · [60-11 →](#clase-60-11)</sub>
 <a id="clase-60-11"></a>
-- **60-11 · Arrendamiento de inmuebles urbanos** — Estudia el contrato de arriendo de viviendas y locales: qué debe pagar y cuidar cada parte, cuándo termina y cómo se reclama ante un incumplimiento.  
-  <sub>[← 60-10](#clase-60-10) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-12 →](#clase-60-12)</sub>
+- **60-11 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 60-10](#clase-60-10) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque E](../bloques/E/README.md) · [60-12 →](#clase-60-12)</sub>
 <a id="clase-60-12"></a>
-- **60-12 · Expropiación y servidumbres de utilidad pública** — Explica cómo el Estado puede quitar una propiedad por utilidad pública pagando una indemnización, y las servidumbres que limitan un predio sin quitarlo. Sirve para ver las garantías de la persona afectada.  
-  <sub>[← 60-11](#clase-60-11) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-13 →](#clase-60-13)</sub>
-<a id="clase-60-13"></a>
-- **60-13 · Vivienda social, subsidios y políticas habitacionales** — Presenta qué es la vivienda social, cómo funcionan los subsidios habitacionales y qué políticas orientan el acceso. Los requisitos concretos se verifican en la fuente oficial.  
-  <sub>[← 60-12](#clase-60-12) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-14 →](#clase-60-14)</sub>
-<a id="clase-60-14"></a>
-- **60-14 · Patrimonio cultural y Monumentos Nacionales: protección, declaración y fiscalización** — Explica cómo se declara un bien como monumento o patrimonio, qué protección recibe y quién fiscaliza que no se dañe. Sirve para saber qué autorización exige intervenir un edificio histórico.  
-  <sub>[← 60-13](#clase-60-13) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-15 →](#clase-60-15)</sub>
-<a id="clase-60-15"></a>
-- **60-15 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 60-14](#clase-60-14) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-16 →](#clase-60-16)</sub>
-<a id="clase-60-16"></a>
-- **60-16 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 60-15](#clase-60-15) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-17 →](#clase-60-17)</sub>
-<a id="clase-60-17"></a>
-- **60-17 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 60-16](#clase-60-16) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [61-01 →](modulo-61.md#clase-61-01)</sub>
+- **60-12 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 60-11](#clase-60-11) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque E](../bloques/E/README.md) · [61-01 →](modulo-61.md#clase-61-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Planificación territorial
+### Riesgo y prima
 
-Es el mapa de reglas que dice qué se puede construir y dónde. Se parece a un plano de ciudad con colores: cada zona admite ciertos usos.
+El riesgo es un evento futuro e incierto; la prima es el precio de cubrirlo. Es como un fondo común: muchas personas pagan un poco para que unas pocas, afectadas por el evento, sean compensadas.
 
-### Permiso y recepción
+### Declaración del riesgo
 
-El permiso autoriza construir; la recepción final certifica que lo construido cumple. Habitar o vender sin recepción puede traer problemas.
+Quien contrata debe informar con veracidad lo que influye en el riesgo. Ocultar un dato relevante, como una enfermedad previa, puede afectar la cobertura.
 
-### Suma alzada y precios unitarios
+### Interés asegurable
 
-En la suma alzada, el constructor cobra un precio total fijo por la obra; en precios unitarios, se paga por cantidad de trabajo realizado. Cambia quién asume el riesgo de mayores costos.
+Solo puede asegurarse lo que se tiene interés legítimo en proteger. Nadie puede asegurar un bien ajeno sin relación, porque se convertiría en una apuesta.
 
-### Responsabilidad por vicios
+### Indemnización
 
-Los defectos de construcción pueden dar lugar a reclamos contra distintos profesionales, dentro de plazos que se verifican. La asignación de responsabilidad depende de quién tuvo la función que falló.
+En seguros de daños, la indemnización no puede enriquecer al asegurado: cubre la pérdida real hasta el límite del seguro. En seguros de personas, la lógica es distinta.
 
-### Copropiedad y comunidad
+### Siniestro y liquidación
 
-En un condominio, cada persona tiene un espacio propio y comparte espacios comunes. La asamblea decide los asuntos comunes, y los gastos comunes financian su mantención.
+Ocurrido el evento, se avisa, se investiga, se liquida y se paga. Los liquidadores evalúan el daño con reglas y criterios técnicos; su informe puede discutirse.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que el permiso de edificación basta para vender o habitar. | Se requiere recepción final de las obras. |
-| Confundir promesa de compraventa con compraventa. | La promesa obliga a celebrar el contrato futuro; la compraventa transfiere el derecho. |
-| Pensar que la responsabilidad de todos los profesionales es la misma. | Depende de su rol: propietario, constructor, arquitecto o revisor. |
-| Suponer que la asamblea puede decidir cualquier cosa. | Debe respetar la ley, el reglamento y los quórums. |
-| Creer que la vivienda social queda fuera del Derecho común. | Se rige por reglas especiales además del régimen general. |
-| Ignorar la protección del patrimonio cultural. | Declarar un bien como monumento impone limitaciones y deberes. |
+| Creer que toda póliza cubre todo. | Cada póliza define cobertura y exclusiones; se lee antes de contratar. |
+| Pensar que no declarar un detalle nunca importa. | La omisión o falsedad puede afectar la cobertura según su relevancia. |
+| Confundir seguro de daños con seguro de personas. | La indemnización y el interés asegurable funcionan de modo distinto. |
+| Asumir que el liquidador decide por sí solo el pago. | Emite un informe; hay vías para objetarlo. |
+| Creer que los seguros obligatorios son iguales a los voluntarios. | Tienen regulación y cobertura propias. |
+| Dejar pasar los plazos de aviso. | Avisar tarde puede traer consecuencias; se verifica el plazo aplicable. |
 
 ## ✅ Al terminar podrás
 
-- Podrás explicar cómo se relacionan planificación territorial, permiso y recepción de obras.
-- Podrás reconocer la responsabilidad de propietario, constructor, arquitecto y revisor.
-- Podrás comparar contrato a suma alzada y a precios unitarios.
-- Podrás explicar la promesa y la compraventa de inmuebles nuevos.
-- Podrás describir el régimen de condominios y la función de la asamblea.
-- Podrás aplicar las reglas del arrendamiento urbano a un caso FICTICIO.
-- Podrás explicar la expropiación, las servidumbres y la protección del patrimonio.
+- Podrás explicar los elementos del contrato de seguro y clasificar los seguros.
+- Podrás leer una póliza FICTICIA e identificar cobertura, exclusiones y deberes.
+- Podrás explicar la declaración del riesgo y el interés asegurable.
+- Podrás distinguir seguros de daños y de personas.
+- Podrás describir el seguro de responsabilidad civil y su relación con la responsabilidad del asegurado.
+- Podrás seguir el proceso de un siniestro hasta el pago.
+- Podrás reconocer el papel de corredores, liquidadores y supervisores.
 
 ## 📚 Cómo estudiar el módulo
 
-Sigue la vida de un edificio FICTICIO: terreno, planificación, permiso, construcción, recepción, venta, vida en comunidad y mejoras. En cada etapa, anota quién interviene y qué responsabilidades surgen. Haz un cuadro de plazos de garantía marcándolos como pendientes de verificación.
+Estudia primero el contrato y sus elementos, luego los tipos de seguros y al final el siniestro y los intermediarios. Con una póliza FICTICIA, subraya en tres colores: cobertura, exclusión y obligación. Después reconstruye un siniestro simple desde el aviso hasta el pago.
 
-En el laboratorio adversarial ponle trampas a tu propia línea de tiempo: vende el departamento FICTICIO antes de la recepción, o culpa al revisor de un defecto que nació en la obra, y explica por qué cada paso está mal. Después resuelve la evaluación aplicada y la integración, y deja anotado, junto a cada plazo de garantía, qué fuente oficial lo fija.
+En el laboratorio adversarial recibirás una póliza FICTICIA con una exclusión poco visible y un aviso de siniestro tardío: decide qué cambia en la cobertura y qué debes comprobar en la norma vigente. Después resuelve la evaluación aplicada y la integración reconstruyendo el recorrido completo de un siniestro, y no uses una IA para decidir si algo está cubierto: nunca es fuente.
 
 ## 🏛️ Fuentes del módulo
 
@@ -163,22 +148,19 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de la ley de urbanismo y construcciones, su ordenanza y las normas de condominios, arriendo y expropiación. Sirve para citarlas con jurisdicción, número y fecha de consulta. |
-| [Contraloría General de la República](https://www.contraloria.cl) | Dictámenes sobre permisos, planificación y actuación de las municipalidades y de las direcciones de obras. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias sobre vicios de construcción, copropiedad y arriendo, para ubicarlas por tribunal, rol y fecha. |
-| [Servicio de Evaluación Ambiental](https://www.sea.gob.cl) | Proyectos inmobiliarios y urbanos que ingresan a evaluación ambiental. |
-| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Derechos de quienes compran una vivienda nueva o contratan servicios inmobiliarios. |
-| [Ministerio de Vivienda y Urbanismo](https://www.minvu.cl) | Portada del ministerio de vivienda y urbanismo; punto de partida para instrumentos de planificación y construcción. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas sobre contrato de seguro y de las aseguradoras, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta. |
+| [Comisión para el Mercado Financiero](https://www.cmfchile.cl) | Supervisión de aseguradoras y corredores, y normas del sector. |
+| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Reclamos y derechos del consumidor de seguros. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones sobre cobertura, exclusiones e indemnización, que se citan con tribunal, rol y fecha. |
 
 ## 🔗 Dónde encaja
 
-Este módulo pertenece al [bloque F](../bloques/F/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+Este módulo pertenece al [bloque E](../bloques/E/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 14 · Derecho administrativo general](modulo-14.md)
-- [Módulo 15 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-15.md)
-- [Módulo 21 · Contratos civiles](modulo-21.md)
+- [Módulo 22 · Obligaciones](modulo-22.md)
+- [Módulo 23 · Contratos civiles](modulo-23.md)
 
 ## 📚 Clases
 
@@ -186,88 +168,63 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 60-01 | Ley General de Urbanismo y Construcciones y su ordenanza | contenido | planificada |
-| 60-02 | Instrumentos de planificación territorial: regional, intercomunal y comunal | contenido | planificada |
-| 60-03 | Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales | contenido | planificada |
-| 60-04 | Responsabilidad de propietario, constructor, arquitecto y revisor | contenido | planificada |
-| 60-05 | Contrato de construcción: suma alzada y precios unitarios | contenido | planificada |
-| 60-06 | Garantías y responsabilidad por vicios de construcción | contenido | planificada |
-| 60-07 | Promesa de compraventa y compraventa de inmuebles nuevos | contenido | planificada |
-| 60-08 | Loteo, subdivisión y urbanización | contenido | planificada |
-| 60-09 | Copropiedad inmobiliaria: régimen de condominios y administración | contenido | planificada |
-| 60-10 | Propiedad horizontal: asamblea, gastos comunes y litigios | contenido | planificada |
-| 60-11 | Arrendamiento de inmuebles urbanos | contenido | planificada |
-| 60-12 | Expropiación y servidumbres de utilidad pública | contenido | planificada |
-| 60-13 | Vivienda social, subsidios y políticas habitacionales | contenido | planificada |
-| 60-14 | Patrimonio cultural y Monumentos Nacionales: protección, declaración y fiscalización | contenido | planificada |
-| 60-15 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 60-16 | Evaluación aplicada | cierre | planificada |
-| 60-17 | Integración y control de vigencia | cierre | planificada |
+| 60-01 | Contrato de seguro: elementos y clasificación | contenido | planificada |
+| 60-02 | Póliza, riesgo asegurable y declaración del riesgo | contenido | planificada |
+| 60-03 | Interés asegurable y prima | contenido | planificada |
+| 60-04 | Obligaciones del asegurado y del asegurador | contenido | planificada |
+| 60-05 | Seguros de daños y seguros de personas | contenido | planificada |
+| 60-06 | Seguro de responsabilidad civil | contenido | planificada |
+| 60-07 | Siniestro, liquidación y pago de indemnización | contenido | planificada |
+| 60-08 | Corredores, liquidadores y supervisión de aseguradoras | contenido | planificada |
+| 60-09 | Seguros obligatorios y liquidadores de siniestros | contenido | planificada |
+| 60-10 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 60-11 | Evaluación aplicada | cierre | planificada |
+| 60-12 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-46 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
+28 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
 
-- **[administrador de condominio](../../docs/glosarios/letra-a.md):** Persona encargada de gestionar el edificio o condominio.
-- **[altura máxima y densidad](../../docs/glosarios/letra-a.md):** Reglas que limitan qué tan alto y con cuántas viviendas se puede construir.
-- **[antejardín](../../docs/glosarios/letra-a.md):** Espacio libre entre la calle y la fachada de la casa.
-- **[anteproyecto de edificación](../../docs/glosarios/letra-a.md):** Primer diseño de una obra que se somete a revisión antes del proyecto definitivo.
-- **[arquitecto proyectista](../../docs/glosarios/letra-a.md):** Profesional que diseña los planos de una obra.
-- **[arrendamiento de inmuebles urbanos](../../docs/glosarios/letra-a.md):** Contrato para usar una casa o departamento a cambio de un pago periódico.
-- **[bien común](../../docs/glosarios/letra-b.md):** Parte de un edificio o condominio que pertenece a todos los dueños.
-- **[bienes fiscales](../../docs/glosarios/letra-b.md):** Bienes del Estado que usa la Administración y que no están a disposición de todos.
-- **[cambio de uso de suelo rural](../../docs/glosarios/letra-c.md):** Autorización para usar un terreno rural en algo que no sea agrícola.
-- **[campamento](../../docs/glosarios/letra-c.md):** Asentamiento informal de viviendas en terrenos sin autorización.
-- **[certificado de informaciones previas](../../docs/glosarios/letra-c.md):** Documento municipal que informa qué se puede construir en un terreno.
-- **[comité de administración](../../docs/glosarios/letra-c.md):** Grupo de copropietarios que supervisa al administrador del edificio.
-- **[constructor](../../docs/glosarios/letra-c.md):** Persona o empresa que ejecuta la obra de construcción.
-- **[contrato a precios unitarios](../../docs/glosarios/letra-c.md):** Contrato de obra en que se paga según la cantidad de trabajo realizado.
-- **[contrato a suma alzada](../../docs/glosarios/letra-c.md):** Contrato de construcción donde el precio total se pacta de antemano, sin importar los cambios en la cantidad exacta de obra.
-- **[copropiedad inmobiliaria](../../docs/glosarios/letra-c.md):** Régimen que regula edificios y condominios con partes comunes y partes privadas.
-- **[derecho de propiedad](../../docs/glosarios/letra-d.md):** El derecho a ser dueño de bienes y a que no se los quiten sin una causa legal y compensación.
-- **[Dirección de Obras Municipales](../../docs/glosarios/letra-d.md):** Es la oficina de la municipalidad que revisa y autoriza las construcciones.
-- **[estado de pago](../../docs/glosarios/letra-e.md):** Cobro parcial de una obra según su avance.
-- **[expropiación](../../docs/glosarios/letra-e.md):** Cuando el Estado toma una propiedad privada por razones de interés público y debe pagar una indemnización.
-- **[gastos comunes](../../docs/glosarios/letra-g.md):** Son los pagos mensuales que hacen los dueños de un edificio para mantener las áreas compartidas.
-- **[inmueble de conservación histórica](../../docs/glosarios/letra-i.md):** Construcción que se protege por su valor histórico o arquitectónico.
-- **[inspección técnica de obra](../../docs/glosarios/letra-i.md):** Revisión independiente de que la obra se construya según lo proyectado.
-- **[límite urbano](../../docs/glosarios/letra-l.md):** Línea que separa la ciudad del campo para efectos de planificación.
-- **[línea oficial](../../docs/glosarios/letra-l.md):** Límite entre el terreno privado y la calle o espacio público.
-- **[loteo](../../docs/glosarios/letra-l.md):** Es dividir un terreno en varios sitios para venderlos, con calles y servicios.
-- **[monumento nacional](../../docs/glosarios/letra-m.md):** Bien histórico, natural o arqueológico protegido por el Estado.
-- **[ocupación de suelo](../../docs/glosarios/letra-o.md):** Parte del terreno que se puede cubrir con construcción.
-- **[ordenanza ambiental municipal](../../docs/glosarios/letra-o.md):** Norma que dicta una municipalidad para proteger el ambiente en su comuna.
-- **[Ordenanza General de Urbanismo y Construcciones](../../docs/glosarios/letra-o.md):** Reglamento detallado que dice cómo se debe construir y urbanizar.
-- **[permiso de edificación](../../docs/glosarios/letra-p.md):** Es la autorización de la municipalidad para construir.
-- **[plan regulador comunal](../../docs/glosarios/letra-p.md):** El plan que define cómo se pueden usar los terrenos de una comuna.
-- **[plan regulador intercomunal](../../docs/glosarios/letra-p.md):** Plan que ordena el uso del suelo de varias comunas que forman una unidad urbana.
-- **[plan regulador metropolitano](../../docs/glosarios/letra-p.md):** Plan que ordena el territorio de una gran área urbana compuesta de varias comunas.
-- **[recepción final](../../docs/glosarios/letra-r.md):** Es la aprobación de la municipalidad que certifica que la obra terminada cumple lo autorizado.
-- **[reglamento de copropiedad](../../docs/glosarios/letra-r.md):** Reglas internas que rigen la convivencia en un edificio o condominio.
-- **[restitución del inmueble arrendado](../../docs/glosarios/letra-r.md):** Devolver la propiedad al dueño cuando termina el arriendo.
-- **[retención de garantía](../../docs/glosarios/letra-r.md):** Parte del pago que el cliente guarda para asegurar la buena calidad de la obra.
-- **[seccional](../../docs/glosarios/letra-s.md):** Plan de detalle para una zona pequeña de una comuna.
-- **[servidumbre de utilidad pública](../../docs/glosarios/letra-s.md):** Restricción que se impone a un terreno por una necesidad colectiva.
-- **[subdivisión predial](../../docs/glosarios/letra-s.md):** Dividir un terreno en terrenos más pequeños.
-- **[subsidio habitacional](../../docs/glosarios/letra-s.md):** Ayuda económica del Estado para comprar, construir o arrendar una vivienda.
-- **[urbanización](../../docs/glosarios/letra-u.md):** Obras de calles, agua, luz y alcantarillado necesarias para que un terreno sea habitable.
-- **[uso de suelo](../../docs/glosarios/letra-u.md):** Para qué actividad está permitido usar un terreno: vivienda, comercio, industria.
-- **[vicios de construcción](../../docs/glosarios/letra-v.md):** Son defectos o fallas en una obra terminada que afectan su calidad o seguridad.
-- **[vivienda social](../../docs/glosarios/letra-v.md):** Casa o departamento de bajo costo para familias con menos recursos.
+- **[asegurado](../../docs/glosarios/letra-a.md):** Persona cuyo bien, vida o responsabilidad está protegida por el seguro.
+- **[asegurador](../../docs/glosarios/letra-a.md):** Empresa que se compromete a pagar si ocurre el evento cubierto por el seguro.
+- **[beneficiario de seguro](../../docs/glosarios/letra-b.md):** Persona que recibe el dinero del seguro cuando ocurre el evento.
+- **[Comisión para el Mercado Financiero](../../docs/glosarios/letra-c.md):** Organismo del Estado que supervisa bancos, bolsa y seguros.
+- **[contratante de seguro](../../docs/glosarios/letra-c.md):** Persona que firma el seguro y paga la prima.
+- **[contrato de seguro](../../docs/glosarios/letra-c.md):** Acuerdo donde, a cambio de una prima, una aseguradora asume un riesgo.
+- **[corredor de seguros](../../docs/glosarios/letra-c.md):** Intermediario que asesora y ayuda a contratar seguros.
+- **[declaración del riesgo](../../docs/glosarios/letra-d.md):** Información que el asegurado entrega al asegurador sobre lo que quiere asegurar.
+- **[deducible](../../docs/glosarios/letra-d.md):** Parte del daño que debe pagar el asegurado de su bolsillo antes de que el seguro pague.
+- **[exclusión de cobertura](../../docs/glosarios/letra-e.md):** Situaciones que el seguro no cubre, aunque ocurran.
+- **[indemnización de seguro](../../docs/glosarios/letra-i.md):** Pago que hace el asegurador por la pérdida cubierta.
+- **[infraseguro](../../docs/glosarios/letra-i.md):** Cuando se asegura un bien por menos de lo que vale y el seguro paga proporcionalmente menos.
+- **[interés asegurable](../../docs/glosarios/letra-i.md):** Relación económica con lo asegurado, de modo que si ocurre algo uno pierde algo.
+- **[liquidador de siniestros](../../docs/glosarios/letra-l.md):** Experto que evalúa el daño y propone el monto que debe pagar el seguro.
+- **[póliza](../../docs/glosarios/letra-p.md):** Documento que contiene las condiciones del seguro contratado.
+- **[prima](../../docs/glosarios/letra-p.md):** Precio que se paga por tener un seguro.
+- **[renta vitalicia](../../docs/glosarios/letra-r.md):** Pensión pagada por una aseguradora de por vida a cambio del ahorro del afiliado.
+- **[riesgo asegurable](../../docs/glosarios/letra-r.md):** Posible evento incierto y no deseado que un seguro puede cubrir.
+- **[riesgo moral](../../docs/glosarios/letra-r.md):** Cambio de conducta de quien se siente protegido de las consecuencias, por ejemplo por tener un seguro.
+- **[seguro de daños](../../docs/glosarios/letra-s.md):** Seguro que cubre pérdidas en bienes o en el patrimonio del asegurado.
+- **[seguro de responsabilidad civil](../../docs/glosarios/letra-s.md):** Seguro que paga lo que el asegurado deba a otro por un daño que le causó.
+- **[seguro de vida](../../docs/glosarios/letra-s.md):** Seguro que paga a los beneficiarios cuando fallece el asegurado.
+- **[seguro obligatorio](../../docs/glosarios/letra-s.md):** Seguro que la ley exige tener, como el de vehículos.
+- **[selección adversa](../../docs/glosarios/letra-s.md):** Que quienes más riesgo tienen sean quienes más buscan contratar, porque la otra parte no lo sabe.
+- **[siniestro](../../docs/glosarios/letra-s.md):** Hecho que activa la cobertura del seguro, como un incendio o accidente.
+- **[sobreseguro](../../docs/glosarios/letra-s.md):** Asegurar algo por más de su valor real, lo que no da derecho a cobrar de más.
+- **[subrogación del asegurador](../../docs/glosarios/letra-s.md):** El asegurador que pagó puede cobrar al responsable del daño lo que pagó.
+- **[suma asegurada](../../docs/glosarios/letra-s.md):** Máximo que el seguro pagará por el siniestro.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 60-15. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 60-16, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 60-10. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 60-11, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Ambiental](../../rutas/ambiental.md)
-- [Notarial y registral](../../rutas/notarial.md)
+- [Financiero y fintech](../../rutas/financiero.md)
 - [Emergencias y protección civil](../../rutas/emergencias-proteccion-civil.md)
-- [Abogado municipal](../../rutas/abogado-municipal.md)
-- [Juez de policía local](../../rutas/juez-policia-local.md)
+- [Abogado de superintendencias y reguladores](../../rutas/regulador-sectorial.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 36 · Ministerio Público, defensa, querellante y víctima
+# Módulo 36 · Derecho penal especial
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,149 +16,211 @@
 
 ![Módulo 36](../../assets/modulos/modulo-36.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 18 clases (15 de contenido y 3 de cierre) · Clases 36-01–36-18 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 40 clases (37 de contenido y 3 de cierre) · Clases 36-01–36-40 · Jurisdicción principal: Chile
 
 [← Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 37 →](modulo-37.md)
 
 ## 🎯 Objetivo
 
-Comprender el rol, las facultades y los deberes de los intervinientes del proceso penal.
+Analizar los tipos penales por bien jurídico protegido, con sus elementos, problemas y penalidad.
 
 ## 📖 De qué trata
 
-Explica los roles y derechos de quienes intervienen en el proceso: Ministerio Público, defensa, querellante y víctima, junto con las medidas de protección y los deberes éticos. Sirve para comprender las responsabilidades y límites de cada interviniente.
+Recorre los delitos en particular: contra la vida, la libertad, la integridad sexual, el honor, el patrimonio, la fe pública, la función pública, la seguridad y la administración de justicia. Sirve para identificar qué figura aplica a un hecho y qué la distingue de otras parecidas.
 
-Un proceso penal funciona porque varias personas e instituciones hacen su parte. Este módulo las estudia una por una. Comienza con el Ministerio Público: cómo está organizado, qué significa su autonomía, qué es el principio de objetividad y por qué la fiscalía debe investigar también lo que favorece a la persona imputada. Sigue con la política de persecución penal, que explica cómo se priorizan casos cuando los recursos son limitados.
+Este módulo aplica la teoría del delito a los delitos concretos que más aparecen en la práctica. Recorre los bienes jurídicos protegidos por orden: la vida (homicidios, infanticidio, aborto), la integridad corporal (lesiones), la libertad (amenazas, coacciones, secuestro), la libertad e indemnidad sexual, el honor, y la propiedad (robo, hurto, estafa, apropiación indebida, receptación, abigeato). Los daños y el incendio comparten clase, pero protegen intereses distintos: la propiedad ajena, en un caso, y la seguridad de personas y bienes frente al fuego, en el otro; la clase explica cómo separarlos y se verifica en la fuente oficial.
 
-Luego pasa a la defensa. Explica la Defensoría Penal Pública, la defensa técnica, el derecho a ser asistido por un abogado desde el primer momento y los deberes de quien defiende en forma privada, entre ellos la lealtad con su cliente y la honestidad con el tribunal.
+Luego pasa a los delitos contra la fe pública y el orden público, los delitos de funcionarios (cohecho, tráfico de influencias, negociación incompatible, enriquecimiento ilícito), los de tránsito y conducción bajo la influencia del alcohol, y los que afectan la seguridad del Estado y el terrorismo. Cierra con delitos contra la administración de justicia, como el falso testimonio, la denuncia calumniosa y el quebrantamiento de condena, y con el maltrato a animales.
 
-La tercera parte se dedica a la víctima y al querellante: sus derechos, las unidades que las atienden, las medidas de protección para víctimas y testigos y la reparación, incluida la acción civil. Se incluye la entrevista investigativa videograbada y la declaración de niños, niñas y adolescentes, que exige cuidados particulares.
-
-El módulo termina con responsabilidad: control disciplinario, filtraciones, trato con la prensa y obligación de denunciar de los funcionarios públicos. Todo se explica con casos FICTICIOS, para que cada rol se entienda desde sus deberes y no solo desde sus poderes.
+El módulo enseña a identificar, para cada delito, el bien jurídico, el verbo rector, los elementos del tipo, las formas agravadas o atenuadas y las diferencias con delitos parecidos. Los casos son FICTICIOS. Las penas y artículos exactos se verifican en la fuente oficial vigente.
 
 ![Recorrido de las clases del módulo 36](../../assets/modulos/modulo-36-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo viene después de Proceso penal: etapas y garantías porque aquel presenta a los sujetos de forma breve y este los desarrolla. Si no se conocen las etapas, los roles parecen una lista de cargos; con las etapas claras, se ve que cada interviniente actúa en momentos precisos.
+Requiere los dos módulos anteriores del bloque penal: Ley penal y teoría del delito (las categorías de análisis) y Penas y consecuencias jurídicas (qué ocurre tras la condena). Aquí se usan ambos.
 
-Se complementa con Litigación penal y juicio oral: allí se aprende a intervenir en audiencias y aquí a entender desde qué función se interviene y con qué límites. Se vincula con Policías e investigación criminal, donde se analiza la relación entre fiscal y policía, y con Psicología jurídica, victimología y criminología, que ofrece otra mirada sobre la experiencia de la víctima.
-
-Su aporte propio es la ética de cada rol: quien termina el módulo sabe qué le está prohibido a un fiscal, a un defensor y a un querellante aunque la estrategia lo tiente, y qué deberes de reserva y de denuncia pesan sobre ellos.
+Prepara Procesal penal y Litigación penal, donde se debe probar cada elemento del tipo, y los módulos de delitos económicos, de la empresa y de funcionarios públicos, que profundizan algunos de los delitos aquí presentados. Por eso se ubica al cierre del tramo de fundamentos penales y antes de la investigación y el proceso.
 
 ## 🧰 Antes de empezar
 
-Se recomienda tener clara la estructura del proceso penal y la diferencia entre investigación, etapa intermedia y juicio. No se necesitan conocimientos de psicología para las clases sobre niños, niñas y adolescentes: se enseña el marco jurídico y los cuidados, no técnicas clínicas.
+Es un módulo extenso, con muchos delitos. No intentes memorizarlos todos de una vez: estudia por familias de bienes jurídicos y compara los parecidos (robo y hurto, estafa y fraude, lesiones y homicidio frustrado).
 
-Un buen hábito es estudiar cada rol con tres preguntas: qué puede hacer, qué debe hacer y qué no puede hacer. Anótalas para cada interviniente en un cuadro. Y al leer sobre prensa y filtraciones, recuerda que los límites éticos se verifican en las normas y códigos vigentes de cada institución.
+Mantén un tono sobrio. Algunos temas (delitos sexuales, violencia, aborto) son sensibles y se tratan con rigor técnico y respeto. Los ejemplos son FICTICIOS y sin detalles gráficos. Las descripciones típicas y las penas se verifican en la fuente oficial con fecha de consulta, nunca de memoria.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-36-01"></a>
-- **36-01 · Organización y autonomía del Ministerio Público** — Explica cómo está organizado el Ministerio Público y por qué es un organismo autónomo, distinto del Poder Judicial y del Gobierno. Sirve para entender de quién depende cada decisión de investigar.  
-  <sub>[← 35-20](modulo-35.md#clase-35-20) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-02 →](#clase-36-02)</sub>
+- **36-01 · Delitos contra la vida: homicidio simple y calificado** — Estudia el homicidio simple y las formas calificadas, y qué circunstancias hacen más grave quitar la vida a otra persona. Sirve para distinguir el homicidio de otros delitos contra la vida.  
+  <sub>[← 35-13](modulo-35.md#clase-35-13) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-02 →](#clase-36-02)</sub>
 <a id="clase-36-02"></a>
-- **36-02 · Rol del fiscal y principio de objetividad** — Presenta el deber del fiscal de investigar tanto lo que perjudica como lo que favorece al imputado. Sirve para comprender por qué el fiscal no es solo un acusador.  
+- **36-02 · Parricidio y femicidio** — Explica por qué el parricidio y el femicidio se tratan aparte del homicidio, según la relación entre autor y víctima y el contexto. Sirve para identificar los elementos que los diferencian.  
   <sub>[← 36-01](#clase-36-01) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-03 →](#clase-36-03)</sub>
 <a id="clase-36-03"></a>
-- **36-03 · Persecución penal y política de persecución** — Estudia cómo el Ministerio Público define qué casos priorizar y con qué criterios. Sirve para entender por qué algunas investigaciones avanzan primero y qué control tienen esas decisiones.  
+- **36-03 · Infanticidio, aborto y su regulación** — Presenta con enfoque técnico y neutral cómo el Derecho penal trata el infanticidio y el aborto, y qué debate jurídico rodea esta materia. Sirve para comprender su regulación sin tomar posición ideológica.  
   <sub>[← 36-02](#clase-36-02) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-04 →](#clase-36-04)</sub>
 <a id="clase-36-04"></a>
-- **36-04 · Defensoría Penal Pública y defensa técnica** — Explica cómo funciona la defensa penal pública y qué significa que el Estado asegure un abogado a quien no puede pagarlo. Sirve para comprender cómo se hace efectivo el derecho de defensa.  
+- **36-04 · Auxilio al suicidio y homicidio en riña** — Estudia dos figuras de muerte con particularidades: ayudar a que otra persona se quite la vida y causar la muerte en una riña. Sirve para ver cómo cambia la responsabilidad cuando intervienen varias personas.  
   <sub>[← 36-03](#clase-36-03) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-05 →](#clase-36-05)</sub>
 <a id="clase-36-05"></a>
-- **36-05 · Derecho a la defensa y asistencia letrada** — Presenta el derecho de toda persona imputada a ser defendida por un abogado desde el inicio del proceso. Sirve para identificar cuándo una actuación sin defensor puede ser cuestionada.  
+- **36-05 · Lesiones y su gradación** — Explica cómo el Derecho gradúa las lesiones según la gravedad del daño y la secuela, y por qué la lesión leve se trata distinto de la grave. Sirve para clasificar un caso de lesiones con un informe médico.  
   <sub>[← 36-04](#clase-36-04) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-06 →](#clase-36-06)</sub>
 <a id="clase-36-06"></a>
-- **36-06 · Defensa privada y deberes del abogado defensor** — Estudia los deberes del abogado particular que defiende en materia penal, como la lealtad y la reserva. Sirve para entender qué se le puede pedir y qué no a quien defiende.  
+- **36-06 · Delitos contra la libertad: secuestro y sustracción de menores** — Presenta los delitos que afectan la libertad de movimiento, como el secuestro y la sustracción de menores, y qué los diferencia de una simple retención. Sirve para identificar cuándo hay privación ilegítima de libertad.  
   <sub>[← 36-05](#clase-36-05) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-07 →](#clase-36-07)</sub>
 <a id="clase-36-07"></a>
-- **36-07 · Querellante y su intervención en el proceso** — Explica cuándo la víctima u otra persona puede constituirse en parte activa del proceso y qué puede hacer como querellante. Sirve para ver cómo se interviene más allá de ser solo denunciante.  
+- **36-07 · Amenazas y coacciones** — Compara amenazar con un mal y obligar a otro a hacer o no hacer algo, y explica qué hace punible cada conducta. Sirve para separar la discusión acalorada del delito.  
   <sub>[← 36-06](#clase-36-06) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-08 →](#clase-36-08)</sub>
 <a id="clase-36-08"></a>
-- **36-08 · Derechos de la víctima en el proceso penal** — Presenta los derechos de la víctima, como ser informada, protegida y oída. Sirve para entender qué le corresponde a la víctima aunque no sea querellante.  
+- **36-08 · Delitos contra la integridad de niños, niñas y adolescentes** — Explica por qué niños, niñas y adolescentes tienen una protección reforzada frente a agresiones y abandonos, y qué conductas la ley sanciona de manera especial. Sirve para reconocer las figuras que los protegen.  
   <sub>[← 36-07](#clase-36-07) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-09 →](#clase-36-09)</sub>
 <a id="clase-36-09"></a>
-- **36-09 · Unidades de atención a víctimas y testigos** — Describe qué servicios ofrece el sistema para acompañar a víctimas y testigos y cómo se solicita su ayuda. Sirve para saber a quién acudir para recibir apoyo y orientación.  
+- **36-09 · Delitos contra la libertad e indemnidad sexual** — Presenta qué se protege con los delitos sexuales, que son la libertad de decidir y la indemnidad de quienes no pueden consentir, con enfoque técnico y respetuoso. Sirve para entender la estructura común antes de ver cada figura.  
   <sub>[← 36-08](#clase-36-08) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-10 →](#clase-36-10)</sub>
 <a id="clase-36-10"></a>
-- **36-10 · Medidas de protección de víctimas y testigos** — Estudia qué medidas puede ordenar el sistema para resguardar a quienes participan en un caso, y cuándo proceden. Sirve para comprender cómo se protege a las personas que temen represalias.  
+- **36-10 · Violación, abuso sexual y estupro: tipos y prueba** — Estudia violación, abuso sexual y estupro, cómo se diferencian según la edad y la forma de la conducta, y cómo se prueba el hecho, con enfoque estrictamente jurídico. Sirve para entender las dificultades de la prueba en estos delitos.  
   <sub>[← 36-09](#clase-36-09) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-11 →](#clase-36-11)</sub>
 <a id="clase-36-11"></a>
-- **36-11 · Reparación a la víctima y acción civil** — Explica cómo la víctima puede pedir que se repare el daño que sufrió, dentro del proceso penal o en uno civil aparte. Sirve para ver la diferencia entre sancionar al autor y compensar a la víctima.  
+- **36-11 · Acoso sexual, exhibicionismo y otros delitos sexuales menores** — Explica figuras sexuales de menor gravedad, como el acoso, el exhibicionismo y otras conductas, y en qué se diferencian de los delitos mayores. Sirve para ubicar el límite entre una falta, un delito y una infracción laboral.  
   <sub>[← 36-10](#clase-36-10) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-12 →](#clase-36-12)</sub>
 <a id="clase-36-12"></a>
-- **36-12 · Control disciplinario y responsabilidad de los intervinientes** — Presenta cómo se revisa la conducta de fiscales y abogados cuando incumplen sus deberes, y qué consecuencias pueden tener. Sirve para entender los controles sobre quienes intervienen en el proceso.  
+- **36-12 · Delitos contra la inviolabilidad del domicilio y la intimidad** — Estudia las conductas que invaden el hogar o la vida privada, como entrar sin permiso o apropiarse de comunicaciones ajenas. Sirve para entender cómo el Derecho protege el espacio íntimo de las personas.  
   <sub>[← 36-11](#clase-36-11) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-13 →](#clase-36-13)</sub>
 <a id="clase-36-13"></a>
-- **36-13 · Entrevista investigativa videograbada y declaración de niños, niñas y adolescentes víctimas** — Estudia cómo se toma declaración a niños, niñas y adolescentes con una sola entrevista grabada y personal capacitado. Sirve para entender cómo se equilibra la prueba con evitar que la víctima reviva lo ocurrido.  
+- **36-13 · Delitos contra el honor: injuria y calumnia** — Compara atribuir un hecho falso y delictivo a otra persona con ofenderla en su honra, y explica cómo la libertad de expresión limita estos delitos. Sirve para distinguir crítica legítima de ofensa punible.  
   <sub>[← 36-12](#clase-36-12) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-14 →](#clase-36-14)</sub>
 <a id="clase-36-14"></a>
-- **36-14 · Filtraciones y deberes éticos de fiscales y defensores frente a la prensa** — Explica los límites que tienen fiscales y defensores al hablar de un caso con la prensa, para no afectar la investigación ni los derechos de las partes. Sirve para ver por qué la reserva y la presunción de inocencia obligan a la prudencia.  
+- **36-14 · Hurto y robo con fuerza** — Distingue tomar una cosa sin fuerza de tomarla venciendo una protección, como una cerradura, y qué elementos separan hurto de robo con fuerza. Sirve para calificar correctamente delitos de apropiación.  
   <sub>[← 36-13](#clase-36-13) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-15 →](#clase-36-15)</sub>
 <a id="clase-36-15"></a>
-- **36-15 · Obligación de denunciar de los funcionarios públicos: alcance, sanción y excepciones** — Estudia a quiénes obliga la norma de denunciar un delito que conocen por su cargo, qué sanción trae no hacerlo y qué excepciones existen. Sirve para saber cuándo un funcionario debe avisar a la justicia.  
+- **36-15 · Robo en lugar habitado, no habitado y por sorpresa** — Compara cómo cambia el robo según el lugar donde ocurre y la forma de sustracción, y por qué la ley considera más grave entrar a una casa habitada. Sirve para identificar el tipo de robo en un caso FICTICIO.  
   <sub>[← 36-14](#clase-36-14) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-16 →](#clase-36-16)</sub>
 <a id="clase-36-16"></a>
-- **36-16 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **36-16 · Robo con violencia o intimidación** — Explica por qué el uso de violencia o intimidación hace del robo un delito más grave y qué distingue ambas formas de presión. Sirve para entender la mayor pena y la protección de las personas, además del patrimonio.  
   <sub>[← 36-15](#clase-36-15) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-17 →](#clase-36-17)</sub>
 <a id="clase-36-17"></a>
-- **36-17 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **36-17 · Receptación y abigeato** — Estudia dos delitos con contexto propio: quien recibe o guarda cosas de origen delictivo y quien sustrae ganado. Sirve para ver cómo la ley protege el patrimonio más allá del robo y el hurto.  
   <sub>[← 36-16](#clase-36-16) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-18 →](#clase-36-18)</sub>
 <a id="clase-36-18"></a>
-- **36-18 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 36-17](#clase-36-17) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [37-01 →](modulo-37.md#clase-37-01)</sub>
+- **36-18 · Usurpación y delitos contra la propiedad inmueble** — Presenta cómo el Derecho penal protege la propiedad de los inmuebles frente a ocupaciones o alteraciones de límites. Sirve para distinguir un conflicto civil de posesión de un delito.  
+  <sub>[← 36-17](#clase-36-17) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-19 →](#clase-36-19)</sub>
+<a id="clase-36-19"></a>
+- **36-19 · Estafa y otros engaños** — Explica cuándo el engaño que lleva a una persona a entregar bienes es delito, y por qué un simple incumplimiento de un contrato no lo es. Sirve para separar el fraude de la deuda impaga.  
+  <sub>[← 36-18](#clase-36-18) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-20 →](#clase-36-20)</sub>
+<a id="clase-36-20"></a>
+- **36-20 · Apropiación indebida y administración desleal** — Compara quedarse con lo que se recibió para devolver o administrar con perjudicar el patrimonio ajeno que se tenía a cargo. Sirve para distinguir delitos que parten de una confianza previa.  
+  <sub>[← 36-19](#clase-36-19) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-21 →](#clase-36-21)</sub>
+<a id="clase-36-21"></a>
+- **36-21 · Daños e incendio** — Distingue destruir o deteriorar bienes ajenos de provocar un incendio, que pone en riesgo a las personas y no solo al patrimonio. La clase explica por qué se estudian juntos y en qué se diferencian sus bienes jurídicos.  
+  <sub>[← 36-20](#clase-36-20) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-22 →](#clase-36-22)</sub>
+<a id="clase-36-22"></a>
+- **36-22 · Delitos de falsedad: falsificación de instrumentos** — Estudia cómo se sanciona falsificar o usar documentos falsos, y por qué importa tanto la confianza en lo que un documento acredita. Sirve para distinguir instrumentos públicos de privados.  
+  <sub>[← 36-21](#clase-36-21) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-23 →](#clase-36-23)</sub>
+<a id="clase-36-23"></a>
+- **36-23 · Delitos contra la fe pública y el orden público** — Presenta los delitos que dañan la confianza general en monedas, sellos, documentos y el orden en el espacio público. Sirve para ubicar figuras que no tienen una víctima individual evidente.  
+  <sub>[← 36-22](#clase-36-22) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-24 →](#clase-36-24)</sub>
+<a id="clase-36-24"></a>
+- **36-24 · Delitos de la función pública cometidos por funcionarios** — Estudia delitos que solo pueden cometer quienes ejercen un cargo público, como abusar del cargo o incumplir deberes funcionarios. Sirve para entender por qué la calidad de funcionario cambia la responsabilidad.  
+  <sub>[← 36-23](#clase-36-23) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-25 →](#clase-36-25)</sub>
+<a id="clase-36-25"></a>
+- **36-25 · Cohecho y soborno** — Explica el cohecho y el soborno desde ambos lados del acuerdo: el funcionario que recibe y quien ofrece. Sirve para identificar cuándo un beneficio entregado a un funcionario pasa a ser delito.  
+  <sub>[← 36-24](#clase-36-24) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-26 →](#clase-36-26)</sub>
+<a id="clase-36-26"></a>
+- **36-26 · Malversación de caudales públicos y fraude al fisco** — Presenta cómo se sanciona a quien usa para otros fines el dinero público a su cargo o perjudica al fisco en un acto. Sirve para entender la protección del patrimonio del Estado.  
+  <sub>[← 36-25](#clase-36-25) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-27 →](#clase-36-27)</sub>
+<a id="clase-36-27"></a>
+- **36-27 · Tráfico de influencias, negociación incompatible y enriquecimiento ilícito** — Estudia tres conductas de la función pública que ponen en riesgo la imparcialidad: usar influencias, favorecer un interés propio en un negocio y aumentar el patrimonio sin explicación. Sirve para distinguir sus elementos con casos FICTICIO.  
+  <sub>[← 36-26](#clase-36-26) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-28 →](#clase-36-28)</sub>
+<a id="clase-36-28"></a>
+- **36-28 · Delitos en materia de tráfico de drogas** — Explica desde lo jurídico cómo se estructuran los delitos de drogas, qué verbos penales abarcan y cómo se gradúa la sanción. Sirve para entender la regulación sin ninguna orientación operativa.  
+  <sub>[← 36-27](#clase-36-27) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-29 →](#clase-36-29)</sub>
+<a id="clase-36-29"></a>
+- **36-29 · Delitos de tránsito y conducción bajo la influencia del alcohol** — Presenta los delitos de tránsito, en especial manejar bajo los efectos del alcohol, y cuándo una infracción pasa a ser delito. Sirve para distinguir una falta de un delito con consecuencias penales.  
+  <sub>[← 36-28](#clase-36-28) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-30 →](#clase-36-30)</sub>
+<a id="clase-36-30"></a>
+- **36-30 · Control de armas y delitos de porte y tenencia** — Estudia cómo se controlan las armas y qué conductas de tener o portar se castigan sin necesidad de dañar a nadie. Sirve para entender los delitos de peligro abstracto como ejemplo de adelantamiento de la protección.  
+  <sub>[← 36-29](#clase-36-29) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-31 →](#clase-36-31)</sub>
+<a id="clase-36-31"></a>
+- **36-31 · Delitos contra la seguridad del Estado y terrorismo** — Explica con enfoque jurídico qué protegen los delitos contra el orden del Estado y qué caracteriza al terrorismo como figura, sin detallar métodos. Sirve para ver cómo estos tipos se limitan por las garantías del debido proceso.  
+  <sub>[← 36-30](#clase-36-30) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-32 →](#clase-36-32)</sub>
+<a id="clase-36-32"></a>
+- **36-32 · Ocultamiento, destrucción y alteración de pruebas: figuras penales aplicables y encubrimiento** — Estudia desde su sanción qué conductas penales se asocian a esconder o alterar pruebas y a ayudar a un autor después del hecho, sin explicar cómo se hacen. Sirve para entender cómo protege el Derecho la investigación.  
+  <sub>[← 36-31](#clase-36-31) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-33 →](#clase-36-33)</sub>
+<a id="clase-36-33"></a>
+- **36-33 · Falso testimonio y presentación de documentos o pruebas falsas** — Explica cómo se castiga mentir ante un tribunal y presentar documentos o pruebas falsas. Sirve para comprender por qué la verdad procesal está protegida penalmente.  
+  <sub>[← 36-32](#clase-36-32) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-34 →](#clase-36-34)</sub>
+<a id="clase-36-34"></a>
+- **36-34 · Prevaricación y abusos de empleados públicos contra particulares: figuras y límites** — Estudia los delitos de jueces y funcionarios que tuercen una decisión o abusan de su poder frente a particulares, y los límites de cada figura. Sirve para distinguir una resolución equivocada de una conducta delictiva.  
+  <sub>[← 36-33](#clase-36-33) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-35 →](#clase-36-35)</sub>
+<a id="clase-36-35"></a>
+- **36-35 · Denuncia calumniosa, simulación de delito y quebrantamiento de condena y de medidas cautelares** — Presenta cuatro delitos contra la administración de justicia: acusar con falsedad, inventar un delito, y no cumplir una condena o una medida cautelar. Sirve para ver cómo se protegen las decisiones del sistema penal.  
+  <sub>[← 36-34](#clase-36-34) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-36 →](#clase-36-36)</sub>
+<a id="clase-36-36"></a>
+- **36-36 · Obstrucción y amenazas a testigos, peritos e intervinientes en el proceso penal** — Explica cómo se sanciona a quien intimida o presiona a quienes declaran o intervienen en un proceso. Sirve para entender por qué estas conductas se castigan de manera específica además de las medidas de protección.  
+  <sub>[← 36-35](#clase-36-35) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-37 →](#clase-36-37)</sub>
+<a id="clase-36-37"></a>
+- **36-37 · Maltrato y crueldad contra animales: tipo penal, denuncia y prueba** — Estudia el maltrato y la crueldad hacia animales como delito, cómo se hace una denuncia y qué se necesita para probarlo. Sirve para ver cómo el Derecho ha ampliado la protección más allá de las personas.  
+  <sub>[← 36-36](#clase-36-36) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-38 →](#clase-36-38)</sub>
+<a id="clase-36-38"></a>
+- **36-38 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 36-37](#clase-36-37) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-39 →](#clase-36-39)</sub>
+<a id="clase-36-39"></a>
+- **36-39 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 36-38](#clase-36-38) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-40 →](#clase-36-40)</sub>
+<a id="clase-36-40"></a>
+- **36-40 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 36-39](#clase-36-39) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [37-01 →](modulo-37.md#clase-37-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Autonomía y objetividad del fiscal
+### Bien jurídico
 
-La fiscalía no es una parte que solo busca condenar. Es una institución autónoma que dirige la investigación y debe considerar también las circunstancias que favorecen al imputado. Piensa en una fiscal FICTICIA que encuentra una grabación que apoya la coartada del imputado: su deber es incorporarla, no esconderla.
+Es el interés que la ley penal protege: la vida, la libertad, la propiedad, la fe pública. Conocerlo ayuda a entender para qué existe cada delito y cómo interpretarlo.
 
-### Defensa técnica
+### Tipo penal y verbo rector
 
-Toda persona imputada tiene derecho a un abogado desde el inicio del procedimiento. No es una formalidad: sin defensor, una declaración o una diligencia puede perder valor. La defensa pública y la privada comparten los mismos deberes de diligencia y lealtad.
+El tipo describe la conducta prohibida y el verbo rector (matar, apropiarse, falsificar) identifica la acción central. Es como la ficha de identidad de un delito: si faltan sus rasgos esenciales, la conducta no encaja en ese tipo.
 
-### Víctima y querellante
+### Delitos parecidos
 
-La víctima tiene derechos aunque no se querelle: ser informada, ser protegida y ser oída en ciertas decisiones. El querellante, además, es parte del proceso y puede aportar prueba. Son figuras distintas: una persona puede ser víctima sin ser querellante.
+Muchos delitos se distinguen por detalles: el modo, el lugar o la finalidad. Compararlos evita confusiones, por ejemplo entre robo y hurto o entre estafa y apropiación indebida.
 
-### Protección de víctimas y testigos
+### Delitos de funcionarios
 
-Existen medidas para evitar represalias y reducir el daño del proceso. Un testigo FICTICIO que teme a la persona imputada puede pedir resguardo; la medida concreta se verifica en la norma vigente y la decide la autoridad competente.
+Son los cometidos por quienes ejercen una función pública o contra la administración. Protegen la probidad y la confianza en el Estado.
 
-### Deberes éticos frente a la prensa
+### Delitos contra la administración de justicia
 
-Fiscales y defensores no deben filtrar antecedentes de la investigación ni usar los medios para presionar. La presunción de inocencia y la protección de víctimas sirven de freno. Se trata de equilibrio entre información pública y reserva de la investigación.
+Protegen el funcionamiento del sistema: falso testimonio, denuncia calumniosa y quebrantamiento. Su sanción busca preservar la verdad en el proceso.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Pensar que el fiscal solo representa a la víctima. | El fiscal actúa en nombre del interés público y de la persecución penal, con deber de objetividad; la víctima tiene sus propios derechos. |
-| Creer que la defensa pública es de menor calidad que la privada por definición. | Ambas tienen los mismos deberes técnicos y éticos; la diferencia está en quién la presta, no en su exigencia. |
-| Confundir víctima con querellante. | La víctima tiene derechos por serlo; el querellante es quien decidió ejercer la acción como parte. |
-| Suponer que toda declaración de un niño, niña o adolescente se toma como la de un adulto. | Se aplican reglas especiales para evitar la victimización secundaria; se estudian en la clase correspondiente. |
-| Citar un deber ético de fiscales o defensores como si fuera el mismo para todos los roles | Cada interviniente tiene deberes distintos (objetividad, lealtad, reserva); se ubican en las normas y códigos vigentes de cada institución al desarrollar la clase. |
-| Olvidar que los funcionarios públicos pueden tener obligación de denunciar. | Existen deberes de denuncia con alcance y excepciones; se verifican en la norma vigente al desarrollar la clase. |
+| Estudiar delitos como una lista aislada | Se entienden mejor agrupándolos por bien jurídico y comparándolos. |
+| Confundir robo con hurto | Se diferencian por el medio empleado y otros elementos del tipo. |
+| Elegir el delito por la gravedad del daño y no por los elementos del tipo | Un perjuicio grande no basta: se califica por el verbo rector, el bien jurídico y los demás elementos; y las penas se consultan en la fuente oficial, no se deducen de la intuición. |
+| Ignorar las agravantes especiales | Muchos delitos las tienen y cambian la pena. |
+| Creer que cualquier engaño es estafa | Se requieren los elementos del tipo, no basta con una mentira. |
+| Tratar con ligereza los temas sensibles | Se aborda con rigor y sin detalles gráficos, con casos FICTICIOS. |
 
 ## ✅ Al terminar podrás
 
-- Podrás explicar cómo se organiza el Ministerio Público y qué implica su autonomía y su deber de objetividad.
-- Podrás distinguir la defensa pública de la privada y enumerar los deberes del abogado defensor.
-- Podrás describir los derechos de la víctima y las diferencias con el querellante.
-- Podrás identificar medidas de protección y de reparación disponibles en un caso FICTICIO.
-- Podrás explicar por qué la entrevista a niños, niñas y adolescentes exige un procedimiento especial.
-- Podrás reconocer los límites éticos al hablar con la prensa y los mecanismos de control disciplinario.
-- Podrás ubicar el deber de denuncia de funcionarios públicos y sus excepciones.
+- Identificarás el bien jurídico y los elementos de cada delito estudiado.
+- Distinguirás delitos parecidos por sus elementos diferenciadores.
+- Analizarás un caso ficticio y elegirás la figura penal aplicable.
+- Reconocerás delitos contra la libertad, la propiedad y la fe pública.
+- Comprenderás los delitos de funcionarios y contra la administración de justicia.
+- Explicarás las agravantes y atenuantes específicas de ciertos delitos.
+- Sabrás dónde verificar el texto vigente de cada delito.
 
 ## 📚 Cómo estudiar el módulo
 
-Sigue el orden: fiscalía, defensa, víctima y querellante, y por último responsabilidad. Para cada rol arma una ficha con tres columnas: facultades, deberes y límites. Contrasta las fichas al terminar el módulo para ver dónde se cruzan los roles, por ejemplo entre fiscal y víctima, o entre defensor y cliente.
+Arma fichas de delito con cinco campos: bien jurídico, verbo rector, elementos, diferencia con el más parecido y agravantes. Hazlas por familias: vida, integridad, libertad, sexualidad, honor, propiedad, fe pública, funcionarios y administración de justicia.
 
-En el laboratorio adversarial revisa un caso FICTICIO donde varios intervinientes actúan a la vez y detecta quién se excede de su rol: un fiscal que filtra a la prensa, un defensor que oculta una prueba falsa, una víctima que cree que debe querellarse para ser protegida. Si una IA te resume derechos de la víctima, comprueba que no omita la diferencia con el querellante. Cierra con la evaluación aplicada y la integración, y marca como pendiente toda regla que debas verificar en la fuente oficial.
+Resuelve casos FICTICIOS breves de calificación: «¿robo o hurto?», «¿estafa o incumplimiento de contrato?», «¿lesiones o amenazas?». Usa el laboratorio para esos ejercicios y la evaluación de cierre para comprobar que distingues los delitos. Para el texto vigente, consulta la fuente oficial y anota la fecha de consulta.
 
 ## 🏛️ Fuentes del módulo
 
@@ -166,11 +228,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Procesal Penal y normas orgánicas del Ministerio Público y la Defensoría, con texto vigente y fecha de consulta. |
-| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Organización, política de persecución y unidades de atención a víctimas y testigos. |
-| [Defensoría Penal Pública](https://www.dpp.cl) | Defensa pública, estándares de actuación y derechos de las personas imputadas. |
-| [Defensoría de la Niñez](https://www.defensorianinez.cl) | Derechos de niños, niñas y adolescentes en procesos judiciales. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones que muestran cómo los tribunales resuelven querellas, protección de víctimas y deberes de los intervinientes. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Penal y leyes penales especiales con texto actualizado. |
+| [Ministerio Público · Fiscalía de Chile](https://www.fiscaliadechile.cl) | Persecución penal y estadística oficial. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias de tribunales penales, para ver cómo se califican los delitos parecidos, con tribunal, rol y fecha. |
+| [Defensoría Penal Pública](https://www.dpp.cl) | Defensa penal y garantías. |
+| [Servicio Médico Legal](https://www.sml.gob.cl) | Peritajes médico-legales ligados a ciertos delitos. |
 
 ## 🔗 Dónde encaja
 
@@ -178,7 +240,8 @@ Este módulo pertenece al [bloque D](../bloques/D/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 34 · Proceso penal: etapas y garantías](modulo-34.md)
+- [Módulo 34 · Ley penal y teoría del delito](modulo-34.md)
+- [Módulo 35 · Penas y consecuencias jurídicas del delito](modulo-35.md)
 
 ## 📚 Clases
 
@@ -186,60 +249,111 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 36-01 | Organización y autonomía del Ministerio Público | contenido | planificada |
-| 36-02 | Rol del fiscal y principio de objetividad | contenido | planificada |
-| 36-03 | Persecución penal y política de persecución | contenido | planificada |
-| 36-04 | Defensoría Penal Pública y defensa técnica | contenido | planificada |
-| 36-05 | Derecho a la defensa y asistencia letrada | contenido | planificada |
-| 36-06 | Defensa privada y deberes del abogado defensor | contenido | planificada |
-| 36-07 | Querellante y su intervención en el proceso | contenido | planificada |
-| 36-08 | Derechos de la víctima en el proceso penal | contenido | planificada |
-| 36-09 | Unidades de atención a víctimas y testigos | contenido | planificada |
-| 36-10 | Medidas de protección de víctimas y testigos | contenido | planificada |
-| 36-11 | Reparación a la víctima y acción civil | contenido | planificada |
-| 36-12 | Control disciplinario y responsabilidad de los intervinientes | contenido | planificada |
-| 36-13 | Entrevista investigativa videograbada y declaración de niños, niñas y adolescentes víctimas | contenido | planificada |
-| 36-14 | Filtraciones y deberes éticos de fiscales y defensores frente a la prensa | contenido | planificada |
-| 36-15 | Obligación de denunciar de los funcionarios públicos: alcance, sanción y excepciones | contenido | planificada |
-| 36-16 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 36-17 | Evaluación aplicada | cierre | planificada |
-| 36-18 | Integración y control de vigencia | cierre | planificada |
+| 36-01 | Delitos contra la vida: homicidio simple y calificado | contenido | planificada |
+| 36-02 | Parricidio y femicidio | contenido | planificada |
+| 36-03 | Infanticidio, aborto y su regulación | contenido | planificada |
+| 36-04 | Auxilio al suicidio y homicidio en riña | contenido | planificada |
+| 36-05 | Lesiones y su gradación | contenido | planificada |
+| 36-06 | Delitos contra la libertad: secuestro y sustracción de menores | contenido | planificada |
+| 36-07 | Amenazas y coacciones | contenido | planificada |
+| 36-08 | Delitos contra la integridad de niños, niñas y adolescentes | contenido | planificada |
+| 36-09 | Delitos contra la libertad e indemnidad sexual | contenido | planificada |
+| 36-10 | Violación, abuso sexual y estupro: tipos y prueba | contenido | planificada |
+| 36-11 | Acoso sexual, exhibicionismo y otros delitos sexuales menores | contenido | planificada |
+| 36-12 | Delitos contra la inviolabilidad del domicilio y la intimidad | contenido | planificada |
+| 36-13 | Delitos contra el honor: injuria y calumnia | contenido | planificada |
+| 36-14 | Hurto y robo con fuerza | contenido | planificada |
+| 36-15 | Robo en lugar habitado, no habitado y por sorpresa | contenido | planificada |
+| 36-16 | Robo con violencia o intimidación | contenido | planificada |
+| 36-17 | Receptación y abigeato | contenido | planificada |
+| 36-18 | Usurpación y delitos contra la propiedad inmueble | contenido | planificada |
+| 36-19 | Estafa y otros engaños | contenido | planificada |
+| 36-20 | Apropiación indebida y administración desleal | contenido | planificada |
+| 36-21 | Daños e incendio | contenido | planificada |
+| 36-22 | Delitos de falsedad: falsificación de instrumentos | contenido | planificada |
+| 36-23 | Delitos contra la fe pública y el orden público | contenido | planificada |
+| 36-24 | Delitos de la función pública cometidos por funcionarios | contenido | planificada |
+| 36-25 | Cohecho y soborno | contenido | planificada |
+| 36-26 | Malversación de caudales públicos y fraude al fisco | contenido | planificada |
+| 36-27 | Tráfico de influencias, negociación incompatible y enriquecimiento ilícito | contenido | planificada |
+| 36-28 | Delitos en materia de tráfico de drogas | contenido | planificada |
+| 36-29 | Delitos de tránsito y conducción bajo la influencia del alcohol | contenido | planificada |
+| 36-30 | Control de armas y delitos de porte y tenencia | contenido | planificada |
+| 36-31 | Delitos contra la seguridad del Estado y terrorismo | contenido | planificada |
+| 36-32 | Ocultamiento, destrucción y alteración de pruebas: figuras penales aplicables y encubrimiento | contenido | planificada |
+| 36-33 | Falso testimonio y presentación de documentos o pruebas falsas | contenido | planificada |
+| 36-34 | Prevaricación y abusos de empleados públicos contra particulares: figuras y límites | contenido | planificada |
+| 36-35 | Denuncia calumniosa, simulación de delito y quebrantamiento de condena y de medidas cautelares | contenido | planificada |
+| 36-36 | Obstrucción y amenazas a testigos, peritos e intervinientes en el proceso penal | contenido | planificada |
+| 36-37 | Maltrato y crueldad contra animales: tipo penal, denuncia y prueba | contenido | planificada |
+| 36-38 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 36-39 | Evaluación aplicada | cierre | planificada |
+| 36-40 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-18 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+49 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
 
-- **[abogado defensor](../../docs/glosarios/letra-a.md):** Es el abogado que representa y protege los derechos de quien es investigado.
-- **[acción civil en el proceso penal](../../docs/glosarios/letra-a.md):** Es la demanda para exigir una indemnización por el daño causado por el delito, presentada dentro del juicio penal.
-- **[defensa técnica](../../docs/glosarios/letra-d.md):** Es el derecho a ser defendido por un abogado durante todo el proceso penal.
-- **[defensor penal público](../../docs/glosarios/letra-d.md):** Es el abogado del Estado que defiende gratuitamente a quienes no tienen defensor.
-- **[Defensoría Penal Pública](../../docs/glosarios/letra-d.md):** Es el servicio del Estado que ofrece defensa gratuita a quienes no pueden pagar un abogado en un proceso penal.
-- **[denuncia](../../docs/glosarios/letra-d.md):** Es avisar a la policía o a la fiscalía que ocurrió un delito.
-- **[derecho a guardar silencio](../../docs/glosarios/letra-d.md):** Es el derecho a no declarar si no se quiere, y que eso no pueda usarse en contra.
-- **[fiscal del Ministerio Público](../../docs/glosarios/letra-f.md):** Es el abogado del Estado que dirige la investigación de los delitos y acusa en el juicio.
-- **[Fiscal Nacional](../../docs/glosarios/letra-f.md):** Es la autoridad máxima del Ministerio Público en el país.
-- **[fiscalía regional](../../docs/glosarios/letra-f.md):** Es la oficina de la fiscalía que dirige las investigaciones en una región.
-- **[intervinientes](../../docs/glosarios/letra-i.md):** Son quienes participan en el proceso penal con derechos, como fiscal, imputado, defensor y víctima.
-- **[Ministerio Público](../../docs/glosarios/letra-m.md):** Es el organismo del Estado que investiga los delitos y acusa a los responsables ante los tribunales.
-- **[política de persecución penal](../../docs/glosarios/letra-p.md):** Son los criterios que fija la fiscalía para decidir en qué casos concentrar sus recursos.
-- **[principio de objetividad](../../docs/glosarios/letra-p.md):** Es el deber del fiscal de investigar con imparcialidad, buscando tanto lo que incrimina como lo que favorece al acusado.
-- **[prueba de descargo](../../docs/glosarios/letra-p.md):** Prueba que favorece al acusado.
-- **[querella](../../docs/glosarios/letra-q.md):** Es presentar un escrito ante el tribunal para acusar a alguien de un delito y actuar como parte en el proceso.
-- **[querellante particular](../../docs/glosarios/letra-q.md):** Es la víctima que decide participar activamente en el juicio, con sus propios abogados.
-- **[victimización secundaria](../../docs/glosarios/letra-v.md):** Es el daño extra que sufre una víctima por el trato que recibe en el sistema de justicia, además del delito.
+- **[abigeato](../../docs/glosarios/letra-a.md):** Es el robo de animales de campo, como vacas, caballos u ovejas.
+- **[aborto](../../docs/glosarios/letra-a.md):** Es la interrupción del embarazo, regulada de forma especial por la ley penal.
+- **[abuso sexual](../../docs/glosarios/letra-a.md):** Son actos sexuales sin consentimiento que no llegan a ser una violación.
+- **[acoso sexual](../../docs/glosarios/letra-a.md):** Es el requerimiento sexual no deseado hecho por alguien, en especial en el trabajo, que perjudica a quien lo recibe.
+- **[administración desleal](../../docs/glosarios/letra-a.md):** Es perjudicar a quien confió su patrimonio a otra persona, porque quien lo administra abusa de su cargo.
+- **[amenazas](../../docs/glosarios/letra-a.md):** Es anunciar a alguien que se le hará un mal, para asustarlo o presionarlo.
+- **[apropiación indebida](../../docs/glosarios/letra-a.md):** Es quedarse con algo que se recibió con obligación de devolverlo o entregarlo.
+- **[asociación ilícita](../../docs/glosarios/letra-a.md):** Es el acuerdo de varias personas para formar un grupo estable dedicado a cometer delitos.
+- **[auxilio al suicidio](../../docs/glosarios/letra-a.md):** Es ayudar a otra persona a quitarse la vida, lo que la ley castiga.
+- **[bien jurídico](../../docs/glosarios/letra-b.md):** Es lo que la ley quiere proteger al castigar un delito, como la vida, la libertad, la propiedad o la fe pública.
+- **[calumnia](../../docs/glosarios/letra-c.md):** Es acusar falsamente a alguien de haber cometido un delito.
+- **[coacción](../../docs/glosarios/letra-c.md):** Es obligar a alguien, con violencia o amenaza, a hacer o dejar de hacer algo.
+- **[cohecho](../../docs/glosarios/letra-c.md):** Es ofrecer, pedir o recibir dinero u otro beneficio indebido para que un funcionario haga o deje de hacer algo propio de su cargo.
+- **[conducción en estado de ebriedad](../../docs/glosarios/letra-c.md):** Es manejar un vehículo con alcohol en el cuerpo en niveles que la ley castiga.
+- **[daños](../../docs/glosarios/letra-d.md):** Es destruir o estropear una cosa que pertenece a otra persona.
+- **[delito](../../docs/glosarios/letra-d.md):** Es una conducta que la ley castiga con una pena, realizada de forma voluntaria y culpable.
+- **[delito de peligro](../../docs/glosarios/letra-d.md):** Se castiga aunque no ocurra daño, porque la conducta crea un riesgo para algo importante.
+- **[enriquecimiento ilícito](../../docs/glosarios/letra-e.md):** Es tener un patrimonio que no se puede explicar con los ingresos legales de un funcionario.
+- **[estafa](../../docs/glosarios/letra-e.md):** Es engañar a alguien para que entregue dinero u otra cosa, causándole un perjuicio.
+- **[estupro](../../docs/glosarios/letra-e.md):** Es el acto sexual con una persona menor, que no es violación, pero en que hay engaño o abuso de confianza.
+- **[exhibicionismo](../../docs/glosarios/letra-e.md):** Es mostrar los genitales o realizar actos sexuales ante otros, sin su consentimiento.
+- **[falsificación de instrumento público](../../docs/glosarios/letra-f.md):** Es hacer o alterar un documento oficial para que parezca verdadero.
+- **[femicidio](../../docs/glosarios/letra-f.md):** Es matar a una mujer por el hecho de ser mujer, o matar a quien es o ha sido su cónyuge, conviviente o pareja, en los casos que la ley señala.
+- **[femicidio íntimo](../../docs/glosarios/letra-f.md):** Muerte de una mujer a manos de su pareja o expareja.
+- **[homicidio calificado](../../docs/glosarios/letra-h.md):** Es matar a otra persona con circunstancias especialmente graves, como actuar a traición, por premio o con ensañamiento.
+- **[homicidio en riña](../../docs/glosarios/letra-h.md):** Es una muerte ocurrida en una pelea entre varias personas, sin que se sepa quién la causó.
+- **[homicidio simple](../../docs/glosarios/letra-h.md):** Es matar a otra persona sin que concurran las circunstancias que lo hacen más grave.
+- **[hurto](../../docs/glosarios/letra-h.md):** Es llevarse algo que es de otra persona, sin su permiso, sin usar fuerza ni amenazas.
+- **[incendio](../../docs/glosarios/letra-i.md):** Es provocar fuego en un lugar poniendo en peligro a las personas o los bienes.
+- **[indemnidad sexual](../../docs/glosarios/letra-i.md):** Es el derecho de niños y personas que no pueden consentir a no ser expuestos a conductas sexuales, para proteger su desarrollo.
+- **[infanticidio](../../docs/glosarios/letra-i.md):** Es el delito de matar a un recién nacido dentro de un tiempo cercano al parto.
+- **[injuria](../../docs/glosarios/letra-i.md):** Es decir o hacer algo que daña el honor o la reputación de otra persona.
+- **[lesiones](../../docs/glosarios/letra-l.md):** Son los daños al cuerpo o la salud de una persona causados por otra.
+- **[lesiones graves](../../docs/glosarios/letra-l.md):** Lesiones de mayor entidad, que dejan secuelas o incapacidad prolongada.
+- **[maltrato animal](../../docs/glosarios/letra-m.md):** Causar sufrimiento o daño innecesario a un animal.
+- **[malversación de caudales públicos](../../docs/glosarios/letra-m.md):** Es usar para fines distintos, o apropiarse, el dinero público que un funcionario administra.
+- **[parricidio](../../docs/glosarios/letra-p.md):** Es matar a un familiar cercano, como el padre, la madre, el hijo o la pareja, según lo describe la ley.
+- **[porte ilegal de arma](../../docs/glosarios/letra-p.md):** Es llevar consigo un arma sin tener autorización de la ley.
+- **[receptación](../../docs/glosarios/letra-r.md):** Es comprar, guardar o vender cosas que se sabe, o se debía saber, que eran robadas.
+- **[robo con fuerza](../../docs/glosarios/letra-r.md):** Es apropiarse de cosas ajenas entrando o rompiendo algo para llegar a ellas.
+- **[robo con intimidación](../../docs/glosarios/letra-r.md):** Es quitar algo ajeno amenazando a la víctima o usando la fuerza sobre ella.
+- **[robo en lugar habitado](../../docs/glosarios/letra-r.md):** Es entrar a una casa donde vive gente y llevarse cosas.
+- **[robo por sorpresa](../../docs/glosarios/letra-r.md):** Es quitar una cosa de las manos o del cuerpo de alguien de forma rápida e inesperada.
+- **[sustracción de menores](../../docs/glosarios/letra-s.md):** Es llevarse a un niño o niña de su casa o de quien lo cuida, sin autorización.
+- **[tráfico ilícito de drogas](../../docs/glosarios/letra-t.md):** Es producir, vender o transportar sustancias prohibidas sin autorización.
+- **[usurpación](../../docs/glosarios/letra-u.md):** Es ocupar un terreno o una propiedad ajena sin derecho para ello.
+- **[usurpación de identidad](../../docs/glosarios/letra-u.md):** Hacerse pasar por otra persona para usar sus datos, cuentas o documentos, con el fin de obtener un beneficio o de perjudicarla.
+- **[violación](../../docs/glosarios/letra-v.md):** Es el acto sexual sin consentimiento, con fuerza, amenaza o aprovechando la indefensión de la víctima.
+- **[violación de morada](../../docs/glosarios/letra-v.md):** Es entrar a la casa de otra persona sin su permiso y contra su voluntad.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 36-16. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 36-17, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 36-38. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 36-39, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Fiscalía](../../rutas/fiscalia.md)
 - [Defensa penal](../../rutas/defensa-penal.md)
-- [Policía y análisis de investigación](../../rutas/policia-investigativa.md)
-- [Abogado de víctimas y querellante](../../rutas/abogado-de-victimas.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

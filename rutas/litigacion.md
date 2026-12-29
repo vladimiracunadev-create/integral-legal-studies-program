@@ -3,9 +3,9 @@
 
 # ⚔️ Litigación
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -65,7 +65,7 @@ Lo que el programa no puede darte: audiencias reales, el nervio de un juicio, el
 
 ## 🗺️ Tu ruta en el programa
 
-Todo recorrido parte de la base común: los módulos [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md), [09](../curriculum/modulos/modulo-09.md) y [78](../curriculum/modulos/modulo-78.md). Después sigue el orden numérico de abajo.
+Todo recorrido parte de la base común: los módulos [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md), [09](../curriculum/modulos/modulo-09.md) y [82](../curriculum/modulos/modulo-82.md). Después sigue el orden numérico de abajo.
 
 1. 📚 [**Módulo 1 — Introducción al Derecho y pensamiento jurídico**](../curriculum/modulos/modulo-01.md) (clases 01-01 a 01-24). Fija los conceptos con los que se razona cualquier caso: normas, jerarquía, interpretación.
    Clases clave: [01-08 · Jerarquía normativa y control de la supremacía constitucional](../curriculum/modulos/modulo-01.md), [01-13 · Interpretación de la ley: elementos gramatical, lógico, histórico y sistemático](../curriculum/modulos/modulo-01.md), [01-14 · Aplicación de la ley en el tiempo: irretroactividad y derechos adquiridos](../curriculum/modulos/modulo-01.md)
@@ -75,34 +75,35 @@ Todo recorrido parte de la base común: los módulos [01](../curriculum/modulos/
    Clases clave: [08-07 · Construcción de un marco normativo y doctrinal](../curriculum/modulos/modulo-08.md), [08-09 · Citación de normas, sentencias y doctrina](../curriculum/modulos/modulo-08.md), [08-11 · Plagio, atribución y ética de la investigación](../curriculum/modulos/modulo-08.md)
 4. 📚 [**Módulo 9 — Fuentes chilenas, vigencia e historia de la ley**](../curriculum/modulos/modulo-09.md) (clases 09-01 a 09-13). Antes de citar una norma debes comprobar su vigencia; este módulo enseña cómo.
    Clases clave: [09-03 · Texto actualizado, versiones y fecha de consulta](../curriculum/modulos/modulo-09.md), [09-05 · Disposiciones transitorias y vigencia diferida](../curriculum/modulos/modulo-09.md), [09-10 · Verificación de una norma antes de citarla](../curriculum/modulos/modulo-09.md)
-5. 📚 [**Módulo 27 — Procesal civil: teoría general y juicio ordinario**](../curriculum/modulos/modulo-27.md) (clases 27-01 a 27-32). Es el esqueleto del juicio civil: demanda, contestación, prueba y sentencia.
-   Clases clave: [27-10 · Demanda y requisitos](../curriculum/modulos/modulo-27.md), [27-14 · Réplica, dúplica y conciliación](../curriculum/modulos/modulo-27.md), [27-20 · La sentencia: requisitos y clases](../curriculum/modulos/modulo-27.md)
-6. 📚 [**Módulo 28 — Procesos especiales, recursos y ejecución**](../curriculum/modulos/modulo-28.md) (clases 28-01 a 28-30). Cubre procedimientos especiales, recursos y la ejecución del fallo, donde se cobra lo ganado.
-   Clases clave: [28-01 · Procedimiento sumario](../curriculum/modulos/modulo-28.md), [28-09 · Recurso de apelación](../curriculum/modulos/modulo-28.md), [28-19 · Cumplimiento incidental de la sentencia](../curriculum/modulos/modulo-28.md)
-7. 📚 [**Módulo 34 — Proceso penal: etapas y garantías**](../curriculum/modulos/modulo-34.md) (clases 34-01 a 34-35). Te sitúa en el proceso penal: etapas, sujetos y garantías.
-   Clases clave: [34-05 · Sujetos procesales y sus roles](../curriculum/modulos/modulo-34.md), [34-15 · Medidas cautelares reales](../curriculum/modulos/modulo-34.md), [34-26 · Procedimiento simplificado y monitorio](../curriculum/modulos/modulo-34.md)
-8. 📚 [**Módulo 35 — Litigación penal y juicio oral**](../curriculum/modulos/modulo-35.md) (clases 35-01 a 35-20). Es el módulo de la audiencia penal: teoría del caso, examen, objeciones y alegato de clausura.
-   Clases clave: [35-01 · Teoría del caso y estrategia de litigación](../curriculum/modulos/modulo-35.md), [35-03 · Examen directo de testigos](../curriculum/modulos/modulo-35.md), [35-05 · Objeciones y control de la prueba](../curriculum/modulos/modulo-35.md), [35-11 · Alegato de clausura: valoración de la prueba en juicio penal](../curriculum/modulos/modulo-35.md)
-9. 📚 [**Módulo 74 — Escritura jurídica y técnica legislativa**](../curriculum/modulos/modulo-74.md) (clases 74-01 a 74-22). Escribir bien es la mitad del oficio: demandas, recursos, dictámenes y lenguaje claro.
-   Clases clave: [74-05 · Redacción de demandas y contestaciones](../curriculum/modulos/modulo-74.md), [74-07 · Redacción de recursos y fundamentación de agravios](../curriculum/modulos/modulo-74.md), [74-09 · Redacción de dictámenes y memorandos jurídicos](../curriculum/modulos/modulo-74.md)
-10. 📚 [**Módulo 75 — Oratoria, alegatos e interrogatorios**](../curriculum/modulos/modulo-75.md) (clases 75-01 a 75-23). Entrena oratoria, examen directo, objeciones y negociación.
-   Clases clave: [75-03 · Preparación de la audiencia y teoría del caso oral](../curriculum/modulos/modulo-75.md), [75-05 · Examen directo del testigo](../curriculum/modulos/modulo-75.md), [75-07 · Objeciones durante el interrogatorio](../curriculum/modulos/modulo-75.md), [75-09 · Técnica del alegato de clausura](../curriculum/modulos/modulo-75.md)
-11. 📚 [**Módulo 76 — Teoría y estrategia de la prueba**](../curriculum/modulos/modulo-76.md) (clases 76-01 a 76-28). Sin prueba no hay caso; aquí diseñas la estrategia probatoria desde la teoría del caso.
-   Clases clave: [76-04 · Sistemas de valoración: prueba legal, libre y sana crítica](../curriculum/modulos/modulo-76.md), [76-10 · Prueba pericial y valoración de informes técnicos](../curriculum/modulos/modulo-76.md), [76-13 · Cadena de custodia y conservación de la evidencia](../curriculum/modulos/modulo-76.md), [76-16 · Diseño de una estrategia probatoria a partir de la teoría del caso](../curriculum/modulos/modulo-76.md)
-12. 📚 [**Módulo 83 — Clínica jurídica y expedientes integrales**](../curriculum/modulos/modulo-83.md) (clases 83-01 a 83-39). Integra todo en una clínica: análisis, estrategia, redacción, simulación de audiencia e informe al cliente.
-   Clases clave: [83-03 · Análisis del caso y calificación jurídica](../curriculum/modulos/modulo-83.md), [83-05 · Diseño de la estrategia procesal](../curriculum/modulos/modulo-83.md), [83-09 · Simulación de audiencia](../curriculum/modulos/modulo-83.md), [83-11 · Informe al cliente y evaluación de riesgos](../curriculum/modulos/modulo-83.md)
-13. 📚 [**Módulo 84 — Proyecto final: juicio, recursos, ejecución y actualización**](../curriculum/modulos/modulo-84.md) (clases 84-01 a 84-19). Integra el recorrido en un caso completo, de la discusión y prueba a los recursos y la ejecución.
-   Clases clave: [84-02 · Fase de discusión y prueba](../curriculum/modulos/modulo-84.md), [84-04 · Recursos procedentes y fundamentación](../curriculum/modulos/modulo-84.md), [84-08 · Verificación de fuentes y declaración del uso de IA](../curriculum/modulos/modulo-84.md)
-14. 📚 [**Módulo 96 — Persuasión, retórica y comunicación jurídica**](../curriculum/modulos/modulo-96.md) (clases 96-01 a 96-26). Convencer con método y dentro de los límites éticos: narrativa del caso, auditorio, entrevista con el cliente, negociación y escalamiento a instancias superiores.
-   Clases clave: [96-04 · Narrativa del caso: hechos, personajes y coherencia](../curriculum/modulos/modulo-96.md), [96-05 · Estructura persuasiva del escrito y del alegato](../curriculum/modulos/modulo-96.md), [96-13 · Escalar un caso: recursos, instancias superiores y litigio estratégico](../curriculum/modulos/modulo-96.md), [96-16 · Límites éticos de la persuasión: veracidad, manipulación y respeto al tribunal](../curriculum/modulos/modulo-96.md)
+5. 📚 [**Módulo 30 — Procesal civil: teoría general y juicio ordinario**](../curriculum/modulos/modulo-30.md) (clases 30-01 a 30-34). Es el esqueleto del juicio civil: demanda, contestación, prueba y sentencia.
+   Clases clave: [30-10 · Demanda y requisitos](../curriculum/modulos/modulo-30.md), [30-14 · Réplica, dúplica y conciliación](../curriculum/modulos/modulo-30.md), [30-20 · La sentencia: requisitos y clases](../curriculum/modulos/modulo-30.md)
+6. 📚 [**Módulo 31 — Procesos especiales, recursos y ejecución**](../curriculum/modulos/modulo-31.md) (clases 31-01 a 31-30). Cubre procedimientos especiales, recursos y la ejecución del fallo, donde se cobra lo ganado.
+   Clases clave: [31-01 · Procedimiento sumario](../curriculum/modulos/modulo-31.md), [31-09 · Recurso de apelación](../curriculum/modulos/modulo-31.md), [31-19 · Cumplimiento incidental de la sentencia](../curriculum/modulos/modulo-31.md)
+7. 📚 [**Módulo 37 — Proceso penal: etapas y garantías**](../curriculum/modulos/modulo-37.md) (clases 37-01 a 37-35). Te sitúa en el proceso penal: etapas, sujetos y garantías.
+   Clases clave: [37-05 · Sujetos procesales y sus roles](../curriculum/modulos/modulo-37.md), [37-15 · Medidas cautelares reales](../curriculum/modulos/modulo-37.md), [37-26 · Procedimiento simplificado y monitorio](../curriculum/modulos/modulo-37.md)
+8. 📚 [**Módulo 38 — Litigación penal y juicio oral**](../curriculum/modulos/modulo-38.md) (clases 38-01 a 38-20). Es el módulo de la audiencia penal: teoría del caso, examen, objeciones y alegato de clausura.
+   Clases clave: [38-01 · Teoría del caso y estrategia de litigación](../curriculum/modulos/modulo-38.md), [38-03 · Examen directo de testigos](../curriculum/modulos/modulo-38.md), [38-05 · Objeciones y control de la prueba](../curriculum/modulos/modulo-38.md), [38-11 · Alegato de clausura: valoración de la prueba en juicio penal](../curriculum/modulos/modulo-38.md)
+9. 📚 [**Módulo 78 — Escritura jurídica y técnica legislativa**](../curriculum/modulos/modulo-78.md) (clases 78-01 a 78-22). Escribir bien es la mitad del oficio: demandas, recursos, dictámenes y lenguaje claro.
+   Clases clave: [78-05 · Redacción de demandas y contestaciones](../curriculum/modulos/modulo-78.md), [78-07 · Redacción de recursos y fundamentación de agravios](../curriculum/modulos/modulo-78.md), [78-09 · Redacción de dictámenes y memorandos jurídicos](../curriculum/modulos/modulo-78.md)
+10. 📚 [**Módulo 79 — Oratoria, alegatos e interrogatorios**](../curriculum/modulos/modulo-79.md) (clases 79-01 a 79-23). Entrena oratoria, examen directo, objeciones y negociación.
+   Clases clave: [79-03 · Preparación de la audiencia y teoría del caso oral](../curriculum/modulos/modulo-79.md), [79-05 · Examen directo del testigo](../curriculum/modulos/modulo-79.md), [79-07 · Objeciones durante el interrogatorio](../curriculum/modulos/modulo-79.md), [79-09 · Técnica del alegato de clausura](../curriculum/modulos/modulo-79.md)
+11. 📚 [**Módulo 80 — Teoría y estrategia de la prueba**](../curriculum/modulos/modulo-80.md) (clases 80-01 a 80-28). Sin prueba no hay caso; aquí diseñas la estrategia probatoria desde la teoría del caso.
+   Clases clave: [80-04 · Sistemas de valoración: prueba legal, libre y sana crítica](../curriculum/modulos/modulo-80.md), [80-10 · Prueba pericial y valoración de informes técnicos](../curriculum/modulos/modulo-80.md), [80-13 · Cadena de custodia y conservación de la evidencia](../curriculum/modulos/modulo-80.md), [80-16 · Diseño de una estrategia probatoria a partir de la teoría del caso](../curriculum/modulos/modulo-80.md)
+12. 📚 [**Módulo 87 — Clínica jurídica y expedientes integrales**](../curriculum/modulos/modulo-87.md) (clases 87-01 a 87-39). Integra todo en una clínica: análisis, estrategia, redacción, simulación de audiencia e informe al cliente.
+   Clases clave: [87-03 · Análisis del caso y calificación jurídica](../curriculum/modulos/modulo-87.md), [87-05 · Diseño de la estrategia procesal](../curriculum/modulos/modulo-87.md), [87-09 · Simulación de audiencia](../curriculum/modulos/modulo-87.md), [87-11 · Informe al cliente y evaluación de riesgos](../curriculum/modulos/modulo-87.md)
+13. 📚 [**Módulo 88 — Proyecto final: juicio, recursos, ejecución y actualización**](../curriculum/modulos/modulo-88.md) (clases 88-01 a 88-19). Integra el recorrido en un caso completo, de la discusión y prueba a los recursos y la ejecución.
+   Clases clave: [88-02 · Fase de discusión y prueba](../curriculum/modulos/modulo-88.md), [88-04 · Recursos procedentes y fundamentación](../curriculum/modulos/modulo-88.md), [88-08 · Verificación de fuentes y declaración del uso de IA](../curriculum/modulos/modulo-88.md)
+14. 📚 [**Módulo 100 — Persuasión, retórica y comunicación jurídica**](../curriculum/modulos/modulo-100.md) (clases 100-01 a 100-26). Convencer con método y dentro de los límites éticos: narrativa del caso, auditorio, entrevista con el cliente, negociación y escalamiento a instancias superiores.
+   Clases clave: [100-04 · Narrativa del caso: hechos, personajes y coherencia](../curriculum/modulos/modulo-100.md), [100-05 · Estructura persuasiva del escrito y del alegato](../curriculum/modulos/modulo-100.md), [100-13 · Escalar un caso: recursos, instancias superiores y litigio estratégico](../curriculum/modulos/modulo-100.md), [100-16 · Límites éticos de la persuasión: veracidad, manipulación y respeto al tribunal](../curriculum/modulos/modulo-100.md)
 
 ### Ampliación
 
-- 🔭 [**Módulo 78 — Ética y deontología profesional**](../curriculum/modulos/modulo-78.md): conflictos de interés, secreto y veracidad ante el tribunal, ya parte de la base.
-- 🔭 [**Módulo 31 — Ley penal y teoría del delito**](../curriculum/modulos/modulo-31.md): teoría del delito, si litigas en materia penal.
-- 🔭 [**Módulo 36 — Ministerio Público, defensa, querellante y víctima**](../curriculum/modulos/modulo-36.md): roles de fiscalía, defensa, querellante y víctima en el proceso penal.
-- 🔭 [**Módulo 77 — Profesiones jurídicas y auxiliares de la justicia**](../curriculum/modulos/modulo-77.md): para entender qué lugar ocupan los demás actores de la justicia.
+- 🔭 [**Módulo 82 — Ética y deontología profesional**](../curriculum/modulos/modulo-82.md): conflictos de interés, secreto y veracidad ante el tribunal, ya parte de la base.
+- 🔭 [**Módulo 34 — Ley penal y teoría del delito**](../curriculum/modulos/modulo-34.md): teoría del delito, si litigas en materia penal.
+- 🔭 [**Módulo 39 — Ministerio Público, defensa, querellante y víctima**](../curriculum/modulos/modulo-39.md): roles de fiscalía, defensa, querellante y víctima en el proceso penal.
+- 🔭 [**Módulo 81 — Profesiones jurídicas y auxiliares de la justicia**](../curriculum/modulos/modulo-81.md): para entender qué lugar ocupan los demás actores de la justicia.
 - [Módulo 03 — Derecho romano](../curriculum/modulos/modulo-03.md) (complementario): acciones, excepciones y resolución de casos como ejercicio de razonamiento.
+- [Módulo 29 — Derecho procesal orgánico: jurisdicción, competencia y tribunales](../curriculum/modulos/modulo-29.md) (complementario): El mapa del poder de juzgar: jurisdicción, competencia, clases de tribunales, integración, subrogación, auxiliares y gobierno judicial.
 
 ### Práctica
 
@@ -138,11 +139,11 @@ Litigar exige una habilitación profesional regulada. El programa no la otorga n
 
 ## 🚀 Siguientes pasos
 
-1. Completa la base común (01, 07, 08, 77) y enlaza cada norma con su fecha de consulta.
-2. Haz los módulos 27 y 28 y redacta una demanda ficticia.
-3. Estudia el proceso penal (33 y 34) y prepara un guion de examen y contraexamen.
-4. Trabaja los módulos 74 a 76 y graba o ensaya un alegato de diez minutos.
-5. Cierra con la clínica (módulo 83) y entrega el expediente integral.
+1. Completa la base común (01, 08, 09, 82) y enlaza cada norma con su fecha de consulta.
+2. Haz los módulos 30 y 31 y redacta una demanda ficticia.
+3. Estudia el proceso penal (37 y 38) y prepara un guion de examen y contraexamen.
+4. Trabaja los módulos 78 a 80 y graba o ensaya un alegato de diez minutos.
+5. Cierra con la clínica (módulo 87) y entrega el expediente integral.
 6. Pide revisión a un formador o colega y revisa los requisitos vigentes para ejercer en la fuente oficial.
 
 ---

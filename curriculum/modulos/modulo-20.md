@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 20 · Obligaciones
+# Módulo 20 · Personas y bienes
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,172 +16,147 @@
 
 ![Módulo 20](../../assets/modulos/modulo-20.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 27 clases (24 de contenido y 3 de cierre) · Clases 20-01–20-27 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 19 clases (16 de contenido y 3 de cierre) · Clases 20-01–20-19 · Jurisdicción principal: Chile
 
 [← Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 21 →](modulo-21.md)
 
 ## 🎯 Objetivo
 
-Dominar la teoría general de las obligaciones, sus efectos y modos de extinguirlas.
+Comprender la persona natural y jurídica y la clasificación de los bienes en el Código Civil chileno.
 
 ## 📖 De qué trata
 
-Sigue la vida de una deuda: cómo nace, de qué tipos puede ser, cómo se paga o se extingue y qué puede hacer el acreedor si no se cumple. Es la base de los contratos y de la responsabilidad. Se estudia con deudas FICTICIAS y con la fuente oficial como referencia.
+Entrega el vocabulario básico del Derecho civil: quién es persona, qué capacidad tiene y qué cosas son bienes. Es el punto de partida para todos los módulos civiles siguientes. Los ejemplos son FICTICIOS y la regulación vigente se verifica en la fuente oficial.
 
-Este módulo estudia el vínculo entre quien debe algo y quien puede exigirlo. Es una de las materias más importantes del Derecho civil, porque la mayoría de los conflictos privados se reduce a una obligación no cumplida. Comienza con el concepto y los elementos de la obligación, sus fuentes (contrato, cuasicontrato, delito, cuasidelito y ley) y las clasificaciones principales.
+Este módulo abre el Derecho civil con dos preguntas básicas: quién es sujeto de derechos y qué cosas pueden ser objeto de ellos. Parte con el Código Civil chileno, su estructura y su espíritu, y con el comienzo de la existencia de la persona natural, desde el nacimiento (existencia legal) hasta la muerte, con las reglas de protección de quien está por nacer.
 
-Recorre luego las modalidades: obligaciones de especie y de género, solidarias, alternativas y facultativas, con condición, plazo y modo. Después se estudia cómo se prueban las obligaciones y cómo se extinguen: pago, dación en pago, novación, compensación, remisión, prescripción y pérdida de la cosa debida, entre otras.
+Después recorre los atributos de la personalidad: nombre, domicilio, estado civil, nacionalidad, capacidad y patrimonio, y la distinción entre capacidad de goce y de ejercicio, con sus incapacidades absolutas y relativas. Una sección se dedica a las personas jurídicas, en particular corporaciones y fundaciones y su régimen de constitución y funcionamiento.
 
-La parte final se centra en el incumplimiento: cumplimiento forzado, derechos del acreedor, indemnización de perjuicios, y las garantías y prelación de créditos que protegen al acreedor. Incluye clases sobre cuasicontratos y enriquecimiento sin causa. Le sirve a quien debe pagar, a quien debe cobrar y a quien quiere analizar la situación de cualquiera de ellos.
+La segunda parte trata de los bienes: corporales e incorporales, muebles e inmuebles, y las demás clasificaciones, y del patrimonio con sus características. Es el módulo que da el vocabulario al resto del Derecho privado: casi todo contrato, herencia o juicio civil supone saber de quién se habla y sobre qué cosa recae.
 
 ![Recorrido de las clases del módulo 20](../../assets/modulos/modulo-20-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Requiere Personas y bienes (quién obliga y qué se debe) y Acto jurídico (la fuente más común de obligaciones). Sin ellos no se puede entender por qué una obligación nace válida o se extingue.
+Es el primer módulo del bloque de Derecho privado y se apoya en Introducción al Derecho (fuentes y jerarquía) e Historia del Derecho (tradición romano-civil y codificación). Allí se explica de dónde viene el Código Civil, aquí se empieza a usarlo.
 
-Es el pilar de los módulos siguientes: Contratos civiles aplica las reglas generales a cada contrato; Responsabilidad civil trata de la obligación de indemnizar; Derechos reales y Sucesiones usan nociones de obligaciones; y los módulos procesales de ejecución parten de cómo el acreedor hace valer su crédito. Por eso está en el centro del bloque de Derecho privado.
+Habilita casi todo lo que sigue: Acto jurídico, Obligaciones, Contratos, Derechos reales, Familia y Sucesiones suponen que ya sabes qué es una persona, una incapacidad, un bien y un patrimonio. Por eso es el primero del bloque, antes de las demás materias civiles.
 
 ## 🧰 Antes de empezar
 
-No necesitas haber celebrado contratos. Piensa en obligaciones cotidianas: devolver un préstamo, entregar una mercancía, pagar un servicio. En cada una pregúntate quién es el acreedor, quién el deudor y qué se debe.
+No necesitas experiencia previa. Conviene tener a mano una copia actualizada del Código Civil en la fuente oficial, para ver su orden y estilo, aunque no se te pedirá memorizar artículos. Aprende a leer el índice como un mapa.
 
-Cuida el vocabulario: «cumplir», «extinguir» y «incumplir» tienen significados técnicos. Los ejemplos son FICTICIOS y las referencias a normas se verifican en fuente oficial con fecha de consulta; el módulo explica la lógica, no reproduce artículos.
+Haz el hábito de separar tres cosas que se confunden: la persona (quién), el bien (sobre qué) y el patrimonio (el conjunto). Los ejemplos son FICTICIOS y las normas se verifican en la fuente oficial vigente con fecha de consulta, en lugar de repetirlas de memoria.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-20-01"></a>
-- **20-01 · [Concepto y elementos de la obligación 📄](../clases/20/20-01.md)** — Explica qué es una obligación y quiénes intervienen en ella. Se ilustra con una deuda FICTICIA entre dos personas.  
-  <sub>[← 19-18](modulo-19.md#clase-19-18) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-02 →](#clase-20-02)</sub>
+- **20-01 · [El Código Civil chileno: estructura y principios 📄](../clases/20/20-01.md)** — Presenta cómo está organizado el Código Civil y qué ideas lo inspiran. Sirve para ubicar rápidamente dónde buscar cada materia.  
+  <sub>[← 19-17](modulo-19.md#clase-19-17) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-02 →](#clase-20-02)</sub>
 <a id="clase-20-02"></a>
-- **20-02 · [Fuentes de las obligaciones 📄](../clases/20/20-02.md)** — Presenta de dónde nacen las obligaciones: contrato, hecho ilícito, ley y otras fuentes. Sirve para clasificar un caso desde el principio.  
+- **20-02 · [Concepto de persona y personalidad jurídica 📄](../clases/20/20-02.md)** — Explica qué es una persona para el Derecho y qué significa tener personalidad jurídica. Se contrasta con ejemplos FICTICIOS de personas naturales y jurídicas.  
   <sub>[← 20-01](#clase-20-01) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-03 →](#clase-20-03)</sub>
 <a id="clase-20-03"></a>
-- **20-03 · [Cuasicontratos: gestión de negocios ajenos y pago de lo no debido 📄](../clases/20/20-03.md)** — Explica estas figuras en que nace una obligación sin acuerdo previo. Se analizan con ejemplos FICTICIOS de ayuda a un vecino o de pagos hechos por error.  
+- **20-03 · [Comienzo de la existencia de la persona natural 📄](../clases/20/20-03.md)** — Explica desde cuándo se considera que una persona existe y qué efectos tiene ese momento. Los detalles se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 20-02](#clase-20-02) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-04 →](#clase-20-04)</sub>
 <a id="clase-20-04"></a>
-- **20-04 · [Obligaciones civiles y naturales 📄](../clases/20/20-04.md)** — Distingue la obligación que se puede exigir de la que solo permite retener lo pagado. Se explican las razones de esta diferencia.  
+- **20-04 · [Fin de la existencia: muerte natural y muerte presunta 📄](../clases/20/20-04.md)** — Distingue la muerte natural de la presunta y explica sus consecuencias. Sirve para entender cuándo se abre una sucesión.  
   <sub>[← 20-03](#clase-20-03) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-05 →](#clase-20-05)</sub>
 <a id="clase-20-05"></a>
-- **20-05 · [Enriquecimiento sin causa y su acción de restitución 📄](../clases/20/20-05.md)** — Explica cuándo una persona debe devolver lo que obtuvo a costa de otra sin una causa que lo justifique. Se aclaran sus requisitos.  
+- **20-05 · [Atributos de la personalidad: nombre y estado civil 📄](../clases/20/20-05.md)** — Explica qué es el nombre y el estado civil y por qué sirven para identificar a una persona.  
   <sub>[← 20-04](#clase-20-04) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-06 →](#clase-20-06)</sub>
 <a id="clase-20-06"></a>
-- **20-06 · [Obligaciones de dar, hacer y no hacer 📄](../clases/20/20-06.md)** — Distingue las obligaciones según lo que se debe. Sirve para saber qué se puede exigir y cómo se cumple cada una.  
+- **20-06 · [Cambio de nombre y rectificación de partidas del Registro Civil 📄](../clases/20/20-06.md)** — Enseña cómo se solicita un cambio de nombre o una corrección de una inscripción. Los requisitos y las vías se verifican en la fuente oficial.  
   <sub>[← 20-05](#clase-20-05) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-07 →](#clase-20-07)</sub>
 <a id="clase-20-07"></a>
-- **20-07 · [Obligaciones de especie o cuerpo cierto y de género 📄](../clases/20/20-07.md)** — Explica la diferencia entre deber una cosa determinada y deber una cantidad de cosas de cierta clase. Sirve para entender quién soporta el riesgo.  
+- **20-07 · [Atributos de la personalidad: domicilio y nacionalidad 📄](../clases/20/20-07.md)** — Explica qué es el domicilio y qué es la nacionalidad y para qué sirven jurídicamente.  
   <sub>[← 20-06](#clase-20-06) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-08 →](#clase-20-08)</sub>
 <a id="clase-20-08"></a>
-- **20-08 · [Obligaciones condicionales, a plazo y modales 📄](../clases/20/20-08.md)** — Explica cómo cambian los efectos de una obligación según los hechos futuros o las cargas que la afectan. Se comparan con las modalidades del acto jurídico.  
+- **20-08 · [Capacidad de goce y capacidad de ejercicio 📄](../clases/20/20-08.md)** — Distingue tener un derecho de poder ejercerlo por sí mismo. Sirve para comprender quién puede contratar por sí y quién necesita representante.  
   <sub>[← 20-07](#clase-20-07) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-09 →](#clase-20-09)</sub>
 <a id="clase-20-09"></a>
-- **20-09 · [Obligaciones solidarias 📄](../clases/20/20-09.md)** — Explica qué pasa cuando varias personas deben o son acreedoras de lo mismo y cada una puede exigir o ser exigida por el total.  
+- **20-09 · [Incapacidades absolutas y relativas 📄](../clases/20/20-09.md)** — Explica quiénes no pueden obrar solos o necesitan autorización y cuáles son las consecuencias.  
   <sub>[← 20-08](#clase-20-08) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-10 →](#clase-20-10)</sub>
 <a id="clase-20-10"></a>
-- **20-10 · [Obligaciones indivisibles y divisibles 📄](../clases/20/20-10.md)** — Explica cómo se reparte una deuda entre varios deudores y cuándo no puede dividirse. Sirve para ver quién debe cuánto.  
+- **20-10 · [Personas jurídicas: concepto, clases y constitución 📄](../clases/20/20-10.md)** — Presenta qué son las personas jurídicas, cómo se clasifican y cómo se constituyen. Sirve para distinguir una empresa de un socio.  
   <sub>[← 20-09](#clase-20-09) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-11 →](#clase-20-11)</sub>
 <a id="clase-20-11"></a>
-- **20-11 · [Obligaciones alternativas y facultativas 📄](../clases/20/20-11.md)** — Presenta estas obligaciones con pluralidad de objetos y cómo se escoge qué cumplir. Se contrastan en ejemplos FICTICIOS.  
+- **20-11 · [Corporaciones y fundaciones 📄](../clases/20/20-11.md)** — Explica estas dos figuras de personas jurídicas sin fines de lucro y sus diferencias. Prepara el estudio de fundaciones, corporaciones y organizaciones sin fines de lucro del módulo sobre ese tema, en el Bloque I.  
   <sub>[← 20-10](#clase-20-10) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-12 →](#clase-20-12)</sub>
 <a id="clase-20-12"></a>
-- **20-12 · [Cumplimiento voluntario: el pago 📄](../clases/20/20-12.md)** — Explica quién debe pagar, quién puede recibir, dónde, cuándo y cómo. Sirve como esquema de la forma normal de extinguir una obligación.  
+- **20-12 · [Concepto y clasificación de los bienes 📄](../clases/20/20-12.md)** — Explica cómo se clasifican las cosas y por qué la clasificación importa para su régimen. Sirve de base para propiedad y contratos.  
   <sub>[← 20-11](#clase-20-11) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-13 →](#clase-20-13)</sub>
 <a id="clase-20-13"></a>
-- **20-13 · [Prueba de las obligaciones y de su extinción 📄](../clases/20/20-13.md)** — Explica quién debe probar qué y con qué medios. Se revisan las reglas de prueba que cada materia exige, verificadas en la fuente oficial.  
+- **20-13 · [Bienes corporales e incorporales, muebles e inmuebles 📄](../clases/20/20-13.md)** — Distingue las cosas que se pueden tocar de las que no, y las que se mueven de las que no.  
   <sub>[← 20-12](#clase-20-12) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-14 →](#clase-20-14)</sub>
 <a id="clase-20-14"></a>
-- **20-14 · [Pago con subrogación y pago por consignación 📄](../clases/20/20-14.md)** — Presenta estas formas especiales de pago y sus efectos para el deudor y el acreedor. Se ven situaciones FICTICIAS de pago por un tercero o de acreedor que se niega a recibir.  
+- **20-14 · [Bienes nacionales de uso público y bienes fiscales 📄](../clases/20/20-14.md)** — Explica qué cosas son de uso de todos y cuáles pertenecen al Estado. Sirve para saber qué se puede adquirir y qué no.  
   <sub>[← 20-13](#clase-20-13) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-15 →](#clase-20-15)</sub>
 <a id="clase-20-15"></a>
-- **20-15 · [Dación en pago y novación 📄](../clases/20/20-15.md)** — Explica cómo se extingue una deuda con algo distinto de lo pactado o reemplazándola por otra. Sirve para distinguir figuras parecidas.  
+- **20-15 · [El patrimonio y sus características 📄](../clases/20/20-15.md)** — Presenta el patrimonio como conjunto de derechos y obligaciones de una persona y sus rasgos. Sirve para entender cómo responde una persona por sus deudas.  
   <sub>[← 20-14](#clase-20-14) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-16 →](#clase-20-16)</sub>
 <a id="clase-20-16"></a>
-- **20-16 · [Remisión, compensación y confusión 📄](../clases/20/20-16.md)** — Explica estas tres formas de extinguir obligaciones sin cumplirlas del todo.  
+- **20-16 · [Derechos de la personalidad: honor, imagen e intimidad 📄](../clases/20/20-16.md)** — Presenta los derechos que protegen la dignidad y la vida privada y cómo se reclaman.  
   <sub>[← 20-15](#clase-20-15) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-17 →](#clase-20-17)</sub>
 <a id="clase-20-17"></a>
-- **20-17 · [Pérdida de la cosa debida e imposibilidad de cumplimiento 📄](../clases/20/20-17.md)** — Explica cuándo el deudor queda liberado porque la cosa se destruyó o ya no puede cumplir. Sirve para ver quién soporta el riesgo.  
+- **20-17 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/20/20-17.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 20-16](#clase-20-16) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-18 →](#clase-20-18)</sub>
 <a id="clase-20-18"></a>
-- **20-18 · [Prescripción extintiva 📄](../clases/20/20-18.md)** — Explica cómo el paso del tiempo y la inactividad del acreedor extinguen la acción.  
+- **20-18 · [Evaluación aplicada 📄](../clases/20/20-18.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 20-17](#clase-20-17) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-19 →](#clase-20-19)</sub>
 <a id="clase-20-19"></a>
-- **20-19 · [Cumplimiento forzado y derechos del acreedor 📄](../clases/20/20-19.md)** — Presenta cómo el acreedor puede exigir lo debido y qué opciones tiene. Sirve para ver el vínculo con el proceso.  
-  <sub>[← 20-18](#clase-20-18) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-20 →](#clase-20-20)</sub>
-<a id="clase-20-20"></a>
-- **20-20 · [Mora del deudor: requisitos y efectos 📄](../clases/20/20-20.md)** — Explica desde cuándo se considera retrasado al deudor y qué efectos produce. Sirve para saber cuándo se pueden exigir indemnizaciones.  
-  <sub>[← 20-19](#clase-20-19) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-21 →](#clase-20-21)</sub>
-<a id="clase-20-21"></a>
-- **20-21 · [Indemnización de perjuicios por incumplimiento 📄](../clases/20/20-21.md)** — Explica cuándo y cómo se repara el daño causado por incumplir y qué se incluye. Sirve de base para la responsabilidad contractual.  
-  <sub>[← 20-20](#clase-20-20) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-22 →](#clase-20-22)</sub>
-<a id="clase-20-22"></a>
-- **20-22 · [Cláusula penal y estipulaciones sobre la indemnización 📄](../clases/20/20-22.md)** — Explica cómo las partes pueden fijar de antemano el monto de la indemnización y qué efectos tiene. Se analiza con un ejemplo FICTICIO.  
-  <sub>[← 20-21](#clase-20-21) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-23 →](#clase-20-23)</sub>
-<a id="clase-20-23"></a>
-- **20-23 · [Garantías y prelación de créditos 📄](../clases/20/20-23.md)** — Presenta, en términos generales, los medios que aseguran el pago (el patrimonio del deudor, las garantías personales y las reales) y el orden en que se pagan los acreedores cuando los bienes no alcanzan. La prenda y la hipoteca se estudian después, como contrato y como derecho real.  
-  <sub>[← 20-22](#clase-20-22) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-24 →](#clase-20-24)</sub>
-<a id="clase-20-24"></a>
-- **20-24 · [Acción oblicua, acción pauliana y medidas conservativas del acreedor 📄](../clases/20/20-24.md)** — Explica cómo el acreedor puede proteger su crédito cuando el deudor no actúa o disminuye su patrimonio.  
-  <sub>[← 20-23](#clase-20-23) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-25 →](#clase-20-25)</sub>
-<a id="clase-20-25"></a>
-- **20-25 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/20/20-25.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 20-24](#clase-20-24) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-26 →](#clase-20-26)</sub>
-<a id="clase-20-26"></a>
-- **20-26 · [Evaluación aplicada 📄](../clases/20/20-26.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 20-25](#clase-20-25) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-27 →](#clase-20-27)</sub>
-<a id="clase-20-27"></a>
-- **20-27 · [Integración y control de vigencia 📄](../clases/20/20-27.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 20-26](#clase-20-26) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [21-01 →](modulo-21.md#clase-21-01)</sub>
+- **20-19 · [Integración y control de vigencia 📄](../clases/20/20-19.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 20-18](#clase-20-18) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [21-01 →](modulo-21.md#clase-21-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Obligación
+### Persona natural y persona jurídica
 
-Es un vínculo jurídico por el que una persona debe dar, hacer o no hacer algo a favor de otra. Como una deuda entre vecinos FICTICIOS: uno debe devolver una herramienta, el otro puede exigirla.
+La natural es el ser humano; la jurídica es una organización a la que el Derecho reconoce como sujeto propio, como una fundación o una corporación. Una asociación FICTICIA de vecinos puede tener derechos y deudas distintas de las de sus miembros.
 
-### Modalidades
+### Capacidad de goce y de ejercicio
 
-Condición, plazo y modo modifican cuándo y cómo nace o se exige una obligación. Una compra con precio a un mes es un ejemplo de plazo.
+La primera es poder ser titular de derechos; la segunda, poder ejercerlos por sí mismo. Un niño tiene capacidad de goce pero necesita un representante para ejercer ciertos actos.
 
-### Modos de extinguir
+### Atributos de la personalidad
 
-Son las formas en que termina una obligación: pagarla, reemplazarla, compensarla, perdonarla, que se pierda la cosa o que prescriba. Cada una exige condiciones propias.
+Son rasgos jurídicos inseparables de la persona: nombre, domicilio, estado civil, nacionalidad, capacidad y patrimonio. Permiten identificarla e imputarle derechos y deberes.
 
-### Incumplimiento e indemnización
+### Clasificación de los bienes
 
-Si el deudor no cumple, el acreedor puede exigir el cumplimiento o la reparación del daño. La indemnización exige acreditar el incumplimiento, el perjuicio y la relación entre ambos.
+Se agrupan en corporales e incorporales, muebles e inmuebles y otras categorías. La clasificación importa porque cada tipo tiene reglas distintas de transferencia, prueba y protección.
 
-### Garantías y prelación de créditos
+### Patrimonio
 
-Son medios para asegurar el pago y reglas que ordenan quién cobra primero si el patrimonio del deudor no alcanza para todos.
+Es el conjunto de derechos y obligaciones apreciables en dinero de una persona. Funciona como una bolsa que responde por sus deudas.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Pensar que toda obligación nace de un contrato | También nacen de cuasicontratos, delitos, cuasidelitos y la ley. |
-| Confundir pago con cumplimiento forzado | El pago es el cumplimiento voluntario; el forzado se logra con ayuda de los tribunales. |
-| Creer que prescribe cualquier deuda por el solo paso del tiempo | La prescripción debe invocarse y cumplir requisitos. |
-| Olvidar la prueba | Quien alega una obligación o su extinción debe probarla. |
-| Mezclar solidaridad con garantía | La solidaridad permite exigir toda la deuda a cada deudor; la garantía asegura el pago con otros bienes o personas. |
-| Dar por conocidos plazos y montos | Se verifican en la fuente oficial vigente. |
+| Confundir capacidad con personalidad | Toda persona tiene personalidad; la capacidad de ejercicio puede estar limitada. |
+| Pensar que un incapaz no puede tener derechos | Los tiene, pero actúa mediante representante o autorización según el caso. |
+| Creer que las personas jurídicas son lo mismo que sus miembros | Tienen patrimonio y responsabilidad propios. |
+| Clasificar bienes solo por su apariencia | La clasificación depende de la naturaleza y de la ley, no solo de si algo se ve o se toca. |
+| Confundir patrimonio con bienes | El patrimonio incluye también las deudas y obligaciones. |
+| Citar un artículo del Código sin revisar su versión actual | Se verifica en la fuente oficial con fecha de consulta. |
 
 ## ✅ Al terminar podrás
 
-- Explicarás el concepto y los elementos de una obligación.
-- Distinguirás obligaciones de especie y de género, solidarias, alternativas y facultativas.
-- Identificarás los modos de extinguir obligaciones en un caso ficticio.
-- Explicarás cómo se prueban las obligaciones y su extinción.
-- Describirás los derechos del acreedor frente al incumplimiento.
-- Entenderás la indemnización de perjuicios, las garantías y la prelación de créditos.
-- Reconocerás cuasicontratos y el enriquecimiento sin causa.
+- Explicarás la estructura y finalidad del Código Civil chileno.
+- Determinarás cuándo empieza y termina la existencia de la persona natural.
+- Distinguirás atributos de la personalidad y capacidad de goce y de ejercicio.
+- Clasificarás un caso de incapacidad como absoluta o relativa.
+- Explicarás qué son las corporaciones y fundaciones y cómo se constituyen.
+- Clasificarás bienes y aplicarás la noción de patrimonio a un caso ficticio.
 
 ## 📚 Cómo estudiar el módulo
 
-Primero domina el lenguaje con un mapa conceptual: fuentes, clasificaciones, modalidades, efectos y extinción. Luego trabaja con una obligación ficticia sencilla (un préstamo de una herramienta) y haz que atraviese todas las situaciones del módulo: que se pierda, que se pague, que se incumpla, que haya varios deudores.
+Haz un cuadro con las clases de incapacidad y quién actúa por cada incapaz. Luego arma un segundo cuadro con la clasificación de bienes y un ejemplo FICTICIO de cada tipo (un reloj, una deuda por cobrar, un terreno).
 
-Dedica una sesión a la prelación de créditos con un ejercicio FICTICIO: un deudor con cinco acreedores y bienes insuficientes. Usa el laboratorio para repetir los casos y la evaluación de cierre para comprobar que clasificas bien. Consulta la norma vigente en la fuente oficial con fecha de consulta antes de afirmar un plazo o requisito.
+Resuelve ejercicios cortos: «Una niña inventada hereda un bien; ¿quién la representa?», «Una fundación imaginaria compra un inmueble; ¿qué se necesita?». En el laboratorio repetirás estos casos con corrección guiada, y la evaluación de cierre comprobará que distingues persona, bien y patrimonio. Para cualquier cita de norma, usa la Biblioteca del Congreso y anota la fecha.
 
 ## 🏛️ Fuentes del módulo
 
@@ -189,11 +164,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Civil y reglas de obligaciones con texto actualizado. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales civiles y sentencias sobre cumplimiento e indemnización. |
-| [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación oficial de reformas. |
-| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Derechos del consumidor y reclamos, que ilustran obligaciones en relaciones de consumo. |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas del sector justicia; la regulación civil se consulta en Ley Chile. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Civil y normas conexas con texto actualizado. |
+| [Servicio de Registro Civil e Identificación](https://www.registrocivil.cl) | Registro de estado civil e inscripción de personas. |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Información institucional sobre personas jurídicas sin fines de lucro. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales civiles y sentencias sobre personas, capacidad y bienes. |
+| [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación oficial de normas civiles. |
 
 ## 🔗 Dónde encaja
 
@@ -201,8 +176,8 @@ Este módulo pertenece al [bloque C](../bloques/C/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 18 · Personas y bienes](modulo-18.md)
-- [Módulo 19 · Acto jurídico](modulo-19.md)
+- [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)
+- [Módulo 02 · Historia del Derecho](modulo-02.md)
 
 ## 📚 Clases
 
@@ -210,148 +185,183 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 20-01 | [Concepto y elementos de la obligación](../clases/20/20-01.md) | contenido | borrador |
-| 20-02 | [Fuentes de las obligaciones](../clases/20/20-02.md) | contenido | borrador |
-| 20-03 | [Cuasicontratos: gestión de negocios ajenos y pago de lo no debido](../clases/20/20-03.md) | contenido | borrador |
-| 20-04 | [Obligaciones civiles y naturales](../clases/20/20-04.md) | contenido | borrador |
-| 20-05 | [Enriquecimiento sin causa y su acción de restitución](../clases/20/20-05.md) | contenido | borrador |
-| 20-06 | [Obligaciones de dar, hacer y no hacer](../clases/20/20-06.md) | contenido | borrador |
-| 20-07 | [Obligaciones de especie o cuerpo cierto y de género](../clases/20/20-07.md) | contenido | borrador |
-| 20-08 | [Obligaciones condicionales, a plazo y modales](../clases/20/20-08.md) | contenido | borrador |
-| 20-09 | [Obligaciones solidarias](../clases/20/20-09.md) | contenido | borrador |
-| 20-10 | [Obligaciones indivisibles y divisibles](../clases/20/20-10.md) | contenido | borrador |
-| 20-11 | [Obligaciones alternativas y facultativas](../clases/20/20-11.md) | contenido | borrador |
-| 20-12 | [Cumplimiento voluntario: el pago](../clases/20/20-12.md) | contenido | borrador |
-| 20-13 | [Prueba de las obligaciones y de su extinción](../clases/20/20-13.md) | contenido | borrador |
-| 20-14 | [Pago con subrogación y pago por consignación](../clases/20/20-14.md) | contenido | borrador |
-| 20-15 | [Dación en pago y novación](../clases/20/20-15.md) | contenido | borrador |
-| 20-16 | [Remisión, compensación y confusión](../clases/20/20-16.md) | contenido | borrador |
-| 20-17 | [Pérdida de la cosa debida e imposibilidad de cumplimiento](../clases/20/20-17.md) | contenido | borrador |
-| 20-18 | [Prescripción extintiva](../clases/20/20-18.md) | contenido | borrador |
-| 20-19 | [Cumplimiento forzado y derechos del acreedor](../clases/20/20-19.md) | contenido | borrador |
-| 20-20 | [Mora del deudor: requisitos y efectos](../clases/20/20-20.md) | contenido | borrador |
-| 20-21 | [Indemnización de perjuicios por incumplimiento](../clases/20/20-21.md) | contenido | borrador |
-| 20-22 | [Cláusula penal y estipulaciones sobre la indemnización](../clases/20/20-22.md) | contenido | borrador |
-| 20-23 | [Garantías y prelación de créditos](../clases/20/20-23.md) | contenido | borrador |
-| 20-24 | [Acción oblicua, acción pauliana y medidas conservativas del acreedor](../clases/20/20-24.md) | contenido | borrador |
-| 20-25 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/20/20-25.md) | cierre | borrador |
-| 20-26 | [Evaluación aplicada](../clases/20/20-26.md) | cierre | borrador |
-| 20-27 | [Integración y control de vigencia](../clases/20/20-27.md) | cierre | borrador |
+| 20-01 | [El Código Civil chileno: estructura y principios](../clases/20/20-01.md) | contenido | borrador |
+| 20-02 | [Concepto de persona y personalidad jurídica](../clases/20/20-02.md) | contenido | borrador |
+| 20-03 | [Comienzo de la existencia de la persona natural](../clases/20/20-03.md) | contenido | borrador |
+| 20-04 | [Fin de la existencia: muerte natural y muerte presunta](../clases/20/20-04.md) | contenido | borrador |
+| 20-05 | [Atributos de la personalidad: nombre y estado civil](../clases/20/20-05.md) | contenido | borrador |
+| 20-06 | [Cambio de nombre y rectificación de partidas del Registro Civil](../clases/20/20-06.md) | contenido | borrador |
+| 20-07 | [Atributos de la personalidad: domicilio y nacionalidad](../clases/20/20-07.md) | contenido | borrador |
+| 20-08 | [Capacidad de goce y capacidad de ejercicio](../clases/20/20-08.md) | contenido | borrador |
+| 20-09 | [Incapacidades absolutas y relativas](../clases/20/20-09.md) | contenido | borrador |
+| 20-10 | [Personas jurídicas: concepto, clases y constitución](../clases/20/20-10.md) | contenido | borrador |
+| 20-11 | [Corporaciones y fundaciones](../clases/20/20-11.md) | contenido | borrador |
+| 20-12 | [Concepto y clasificación de los bienes](../clases/20/20-12.md) | contenido | borrador |
+| 20-13 | [Bienes corporales e incorporales, muebles e inmuebles](../clases/20/20-13.md) | contenido | borrador |
+| 20-14 | [Bienes nacionales de uso público y bienes fiscales](../clases/20/20-14.md) | contenido | borrador |
+| 20-15 | [El patrimonio y sus características](../clases/20/20-15.md) | contenido | borrador |
+| 20-16 | [Derechos de la personalidad: honor, imagen e intimidad](../clases/20/20-16.md) | contenido | borrador |
+| 20-17 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/20/20-17.md) | cierre | borrador |
+| 20-18 | [Evaluación aplicada](../clases/20/20-18.md) | cierre | borrador |
+| 20-19 | [Integración y control de vigencia](../clases/20/20-19.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
-98 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+140 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
 
-- **[acción oblicua](../../docs/glosarios/letra-a.md):** Es cuando el acreedor ejerce los derechos que su deudor no usa.
-- **[acción pauliana](../../docs/glosarios/letra-a.md):** Acción para dejar sin efecto actos con que el deudor se despoja de bienes para no pagar.
-- **[acreedor](../../docs/glosarios/letra-a.md):** La persona que tiene derecho a exigir que se le cumpla una obligación.
-- **[alegación de la prescripción](../../docs/glosarios/letra-a.md):** Invocar la prescripción ante el juez, porque no opera sola.
+- **[activo del patrimonio](../../docs/glosarios/letra-a.md):** Son los bienes y derechos que alguien tiene a su favor.
+- **[afectación](../../docs/glosarios/letra-a.md):** Destinar un bien a un fin determinado.
+- **[ajuar](../../docs/glosarios/letra-a.md):** El conjunto de muebles de una casa habitada.
 - **[alucinación de la inteligencia artificial](../../docs/glosarios/letra-a.md):** Cuando un sistema de inteligencia artificial inventa algo y lo presenta como cierto.
-- **[avaluación anticipada de perjuicios](../../docs/glosarios/letra-a.md):** Fijar de antemano cuánto se pagará si no se cumple.
-- **[beneficio de separación](../../docs/glosarios/letra-b.md):** Es proteger a los acreedores de una herencia para que cobren antes que los acreedores del heredero.
+- **[ánimo de permanencia](../../docs/glosarios/letra-a.md):** La intención de quedarse en un lugar.
+- **[apellido](../../docs/glosarios/letra-a.md):** La parte del nombre que viene de los padres.
+- **[atributo de la personalidad](../../docs/glosarios/letra-a.md):** Rasgo que toda persona tiene por el solo hecho de serlo, como el nombre o el domicilio.
+- **[balance](../../docs/glosarios/letra-b.md):** Cuadro de lo que una entidad tiene y debe en una fecha.
+- **[bien](../../docs/glosarios/letra-b.md):** Cosa que sirve y sobre la que puede haber derechos.
+- **[bien consumible](../../docs/glosarios/letra-b.md):** Es una cosa que se acaba al usarla, como la comida o el combustible.
+- **[bien corporal](../../docs/glosarios/letra-b.md):** Cosa que se puede ver y tocar, como una casa, un auto o un libro.
+- **[bien de familia](../../docs/glosarios/letra-b.md):** Es una casa que la ley protege para que no se pierda por deudas ni se venda fácilmente.
+- **[bien de uso público](../../docs/glosarios/letra-b.md):** Son los espacios que todos pueden usar, como plazas, calles y playas.
+- **[bien fiscal](../../docs/glosarios/letra-b.md):** Bien del Estado que no está abierto al uso de todos, como un edificio de un servicio público.
+- **[bien fiscal (Estado)](../../docs/glosarios/letra-b.md):** Son bienes del Estado que no usa el público en general, como edificios de oficinas.
 - **[bien fungible](../../docs/glosarios/letra-b.md):** Es una cosa intercambiable por otra igual, como el dinero o el trigo.
-- **[caso fortuito o fuerza mayor](../../docs/glosarios/letra-c.md):** Es un hecho imprevisible e imposible de resistir, como un terremoto.
-- **[cesión de acciones al acreedor](../../docs/glosarios/letra-c.md):** Traspasar a otro las acciones contra quien causó la pérdida.
-- **[cláusula de limitación de responsabilidad](../../docs/glosarios/letra-c.md):** Pacto que pone tope a lo que se indemniza o excluye algunos daños.
-- **[cláusula penal](../../docs/glosarios/letra-c.md):** Es una multa pactada de antemano si alguien incumple el contrato.
-- **[compensación](../../docs/glosarios/letra-c.md):** Cuando dos personas se deben cosas similares y las deudas se descuentan hasta donde alcancen.
-- **[comunidad como cuasicontrato](../../docs/glosarios/letra-c.md):** Es la situación en que varios dueños comparten un bien sin haberlo pactado.
-- **[condición](../../docs/glosarios/letra-c.md):** Un hecho futuro e incierto del que depende que un derecho nazca o desaparezca.
-- **[condición resolutoria](../../docs/glosarios/letra-c.md):** Es un hecho futuro e incierto que, si ocurre, hace desaparecer un derecho ya adquirido.
-- **[condición suspensiva](../../docs/glosarios/letra-c.md):** Es un hecho futuro e incierto del que depende que el derecho nazca.
-- **[confusión](../../docs/glosarios/letra-c.md):** Es cuando una misma persona queda como deudora y acreedora de la misma deuda.
-- **[consignación](../../docs/glosarios/letra-c.md):** Depositar lo debido ante el tribunal cuando el acreedor se niega a recibirlo.
-- **[contraescritura](../../docs/glosarios/letra-c.md):** Documento que cambia en secreto o después lo pactado en una escritura.
-- **[cuasicontrato](../../docs/glosarios/letra-c.md):** Un hecho voluntario que, sin haber contrato, genera obligaciones, como pagar por error algo que no se debía.
-- **[cumplimiento específico](../../docs/glosarios/letra-c.md):** Es exigir exactamente lo prometido, no dinero a cambio.
-- **[cumplimiento forzado](../../docs/glosarios/letra-c.md):** Es obligar judicialmente al deudor a cumplir lo pactado.
-- **[dación en pago](../../docs/glosarios/letra-d.md):** Es cuando el acreedor acepta recibir otra cosa distinta de lo que se le debía.
-- **[derecho de prenda general](../../docs/glosarios/letra-d.md):** Es el derecho del acreedor sobre todos los bienes del deudor para cobrar su deuda.
-- **[deuda líquida](../../docs/glosarios/letra-d.md):** Deuda cuyo monto está claro o se saca con una cuenta simple.
-- **[deudor](../../docs/glosarios/letra-d.md):** Es quien debe dar, hacer o no hacer algo a otra persona.
-- **[enriquecimiento sin causa](../../docs/glosarios/letra-e.md):** Beneficiarse a costa de otro sin una razón que lo justifique.
-- **[excepción](../../docs/glosarios/letra-e.md):** Defensa que busca frenar o dejar sin efecto lo que se cobra o demanda.
-- **[exigibilidad](../../docs/glosarios/letra-e.md):** El momento desde el cual ya se puede cobrar.
-- **[fraude pauliano](../../docs/glosarios/letra-f.md):** Actuar sabiendo el mal estado de los negocios y perjudicando a los acreedores.
-- **[fuente de las obligaciones](../../docs/glosarios/letra-f.md):** Es el origen de una deuda: un contrato, un daño, una ley o un cuasicontrato.
-- **[garantía](../../docs/glosarios/letra-g.md):** Es algo que se da para asegurar que una deuda se pagará.
-- **[gestión de negocios ajenos](../../docs/glosarios/letra-g.md):** Es administrar sin permiso los asuntos de otro porque no puede hacerlo, y luego rendirle cuentas.
-- **[imposibilidad de cumplimiento](../../docs/glosarios/letra-i.md):** Es cuando algo ocurre que hace imposible cumplir lo debido, sin culpa del deudor.
-- **[imposibilidad sobrevenida](../../docs/glosarios/letra-i.md):** Cuando cumplir se vuelve imposible después de nacida la obligación.
-- **[indemnización de perjuicios](../../docs/glosarios/letra-i.md):** Dinero que paga quien causa un daño para compensarlo.
-- **[indemnización moratoria](../../docs/glosarios/letra-i.md):** Pago por el daño que causa el atraso.
-- **[intereses](../../docs/glosarios/letra-i.md):** Es la ganancia que produce el dinero prestado o adeudado.
-- **[interrupción de la prescripción](../../docs/glosarios/letra-i.md):** Hecho que borra el tiempo que ya había corrido.
-- **[juicio declarativo ordinario](../../docs/glosarios/letra-j.md):** Juicio donde primero se discute si el derecho existe.
-- **[medida conservativa](../../docs/glosarios/letra-m.md):** Medida que protege un bien o derecho sin ejecutarlo todavía.
-- **[modalidad](../../docs/glosarios/letra-m.md):** Cláusula que cambia los efectos normales de un acto, como un plazo.
-- **[mora del acreedor](../../docs/glosarios/letra-m.md):** Es cuando el acreedor se niega sin motivo a recibir lo que se le debe.
-- **[mora del deudor](../../docs/glosarios/letra-m.md):** Es el retraso culpable en cumplir una deuda, después de haber sido requerido.
-- **[novación](../../docs/glosarios/letra-n.md):** Reemplazar una obligación por otra nueva, extinguiendo la anterior.
-- **[obligación](../../docs/glosarios/letra-o.md):** Un vínculo por el cual alguien debe dar, hacer o no hacer algo a favor de otro.
-- **[obligación a plazo](../../docs/glosarios/letra-o.md):** Es la que debe cumplirse o termina en una fecha futura.
-- **[obligación alternativa](../../docs/glosarios/letra-o.md):** Es la deuda en que se puede cumplir con una u otra cosa, pero no con ambas.
-- **[obligación civil](../../docs/glosarios/letra-o.md):** Es la deuda que el acreedor puede exigir por la vía judicial.
-- **[obligación condicional](../../docs/glosarios/letra-o.md):** Es la que nace o desaparece según ocurra o no un hecho incierto.
-- **[obligación de dar](../../docs/glosarios/letra-o.md):** Es la deuda de entregar una cosa o transferir su propiedad.
-- **[obligación de dinero](../../docs/glosarios/letra-o.md):** Es la deuda de pagar una suma de plata.
-- **[obligación de especie o cuerpo cierto](../../docs/glosarios/letra-o.md):** Es la deuda de entregar una cosa determinada e individual, como este auto en particular.
-- **[obligación de género](../../docs/glosarios/letra-o.md):** Es la deuda de entregar una cantidad de cosas de una clase, como diez sacos de trigo.
-- **[obligación de hacer](../../docs/glosarios/letra-o.md):** Es la deuda de realizar una actividad, como construir o pintar.
-- **[obligación de no hacer](../../docs/glosarios/letra-o.md):** Es la deuda de abstenerse de algo, como no competir.
-- **[obligación de sujeto múltiple](../../docs/glosarios/letra-o.md):** Es la deuda en que hay varios acreedores o varios deudores.
-- **[obligación divisible](../../docs/glosarios/letra-o.md):** Es la deuda que se puede cumplir en partes.
-- **[obligación facultativa](../../docs/glosarios/letra-o.md):** Es la deuda de una cosa, pero se puede pagar con otra si el deudor lo prefiere.
-- **[obligación indivisible](../../docs/glosarios/letra-o.md):** Es la deuda que no se puede cumplir por partes, como entregar un caballo.
-- **[obligación modal](../../docs/glosarios/letra-o.md):** Es la que impone una carga específica al beneficiado.
-- **[obligación natural](../../docs/glosarios/letra-o.md):** Deuda que no se puede exigir en juicio, pero que si se paga voluntariamente no se puede reclamar de vuelta.
-- **[obligación simplemente conjunta](../../docs/glosarios/letra-o.md):** Es la deuda donde cada deudor debe solo su parte.
-- **[obligación solidaria](../../docs/glosarios/letra-o.md):** Deuda en que cada deudor puede ser obligado a pagar el total.
-- **[pago](../../docs/glosarios/letra-p.md):** Es cumplir con lo que se debe, entregando o haciendo lo pactado.
-- **[pago de lo no debido](../../docs/glosarios/letra-p.md):** Es pagar algo por error que en realidad no se debía y poder pedir su devolución.
-- **[pago por consignación](../../docs/glosarios/letra-p.md):** Pagar una deuda depositándola en el tribunal cuando el acreedor no quiere o no puede recibirla.
-- **[pago por subrogación](../../docs/glosarios/letra-p.md):** Es cuando un tercero paga la deuda y pasa a ocupar el lugar del acreedor.
+- **[bien incorporal](../../docs/glosarios/letra-b.md):** Es un derecho que no se puede tocar, como un crédito o una deuda a favor.
+- **[bien inembargable](../../docs/glosarios/letra-b.md):** Bien que no se puede embargar para cobrar una deuda.
+- **[bien inmueble](../../docs/glosarios/letra-b.md):** Cosa que no se puede mover, como un terreno o una casa.
+- **[bien mueble](../../docs/glosarios/letra-b.md):** Cosa que se puede trasladar de un lugar a otro, como un vehículo o un mueble.
+- **[bien mueble por naturaleza](../../docs/glosarios/letra-b.md):** Es un objeto que se puede mover de un lugar a otro, como un auto o un celular.
+- **[bien nacional](../../docs/glosarios/letra-b.md):** Es un bien que pertenece al Estado y a toda la nación, como una calle o una playa.
+- **[bien público](../../docs/glosarios/letra-b.md):** Es lo que pertenece a la nación y sirve a toda la comunidad.
+- **[bien singular](../../docs/glosarios/letra-b.md):** Es una cosa considerada sola, como un libro o una silla.
+- **[bienes nacionales de uso público](../../docs/glosarios/letra-b.md):** Bienes del Estado que usa toda la gente, como calles, plazas y playas.
+- **[cambio de nombre](../../docs/glosarios/letra-c.md):** Es el trámite para modificar legalmente el nombre propio o los apellidos de una persona.
+- **[capacidad](../../docs/glosarios/letra-c.md):** Es la aptitud de una persona para tener derechos y para ejercerlos por sí misma.
+- **[capacidad de ejercicio](../../docs/glosarios/letra-c.md):** La posibilidad de celebrar actos y contratos por uno mismo, sin necesitar a otra persona.
+- **[capacidad de goce](../../docs/glosarios/letra-c.md):** El derecho de toda persona a tener derechos y obligaciones, aunque no pueda actuar sola.
+- **[código](../../docs/glosarios/letra-c.md):** Ley extensa que reúne y ordena las reglas de toda una materia.
+- **[Código Civil](../../docs/glosarios/letra-c.md):** Es el gran libro de la ley que ordena las reglas básicas de la vida privada: personas, familia, bienes, herencias y contratos.
+- **[comurientes](../../docs/glosarios/letra-c.md):** Son personas que mueren en el mismo accidente y no se sabe quién murió primero.
+- **[conmorientes](../../docs/glosarios/letra-c.md):** Personas que mueren en un mismo suceso sin saberse quién murió primero.
+- **[corporación](../../docs/glosarios/letra-c.md):** Grupo de personas que se une de manera estable para un fin común que no es ganar dinero.
+- **[cosa](../../docs/glosarios/letra-c.md):** Es cualquier objeto o realidad que puede ser sujeto de derechos, como un auto, una casa o un crédito.
+- **[cosa accesoria](../../docs/glosarios/letra-c.md):** Cosa que acompaña y sigue la suerte de otra principal.
+- **[cosa corporal](../../docs/glosarios/letra-c.md):** Cosa que tiene materia y se puede percibir por los sentidos.
+- **[cosa incorporal](../../docs/glosarios/letra-c.md):** Cosa que no es material: consiste en derechos.
+- **[criatura que está por nacer](../../docs/glosarios/letra-c.md):** Es el bebé aún no nacido, a quien la ley protege y le reserva sus derechos hasta que nazca.
+- **[declaración de muerte presunta](../../docs/glosarios/letra-d.md):** Es la decisión del juez que da por muerta a una persona desaparecida que no da noticias por mucho tiempo.
+- **[defensor de ausentes](../../docs/glosarios/letra-d.md):** Auxiliar de la justicia que cuida los intereses de quien no está.
+- **[delación de la asignación](../../docs/glosarios/letra-d.md):** El momento en que la ley llama a alguien a aceptar o rechazar una herencia o legado.
+- **[demente](../../docs/glosarios/letra-d.md):** Es la persona con una enfermedad mental grave que le impide manejar sus asuntos, según el término antiguo del Código.
+- **[derecho a la honra](../../docs/glosarios/letra-d.md):** Es el derecho a que no se dañe la buena fama y dignidad de una persona.
+- **[derecho a la imagen](../../docs/glosarios/letra-d.md):** Es el derecho a que nadie use mi foto o mi imagen sin permiso.
+- **[derecho a la intimidad](../../docs/glosarios/letra-d.md):** Es el derecho a que se respete la vida privada de cada persona.
+- **[Derecho civil](../../docs/glosarios/letra-d.md):** Parte del Derecho que ordena la vida privada corriente: personas, bienes, contratos, familia y herencias.
+- **[derecho eventual del que está por nacer](../../docs/glosarios/letra-d.md):** Derecho que queda esperando hasta que la criatura nazca.
+- **[derecho extrapatrimonial](../../docs/glosarios/letra-d.md):** Derecho que no tiene un valor directo en dinero.
+- **[derecho personal](../../docs/glosarios/letra-d.md):** Es un derecho que se tiene contra una persona determinada, como el derecho a que me paguen una deuda.
+- **[derecho real](../../docs/glosarios/letra-d.md):** Es un derecho que se tiene directamente sobre una cosa, como ser dueño de una casa.
+- **[derechos de la personalidad](../../docs/glosarios/letra-d.md):** Derechos que protegen aspectos propios de cada persona, como su honor, su imagen y su vida privada.
+- **[día presuntivo de la muerte](../../docs/glosarios/letra-d.md):** La fecha que el juez fija como aquella en que murió un desaparecido.
+- **[disipador](../../docs/glosarios/letra-d.md):** Es quien gasta sin sentido todo su dinero y por eso un juez puede limitarle la administración de sus bienes.
+- **[disipador interdicto](../../docs/glosarios/letra-d.md):** Quien, por decisión judicial, no puede manejar sus bienes por malgastarlos.
+- **[disociación de datos](../../docs/glosarios/letra-d.md):** Tratar datos de modo que no se sepa de quién son.
+- **[disolución](../../docs/glosarios/letra-d.md):** El fin de la existencia de una sociedad u organización, o de un vínculo.
+- **[domicilio](../../docs/glosarios/letra-d.md):** El lugar donde una persona vive o donde la ley considera que está para ciertos efectos.
+- **[domicilio civil](../../docs/glosarios/letra-d.md):** Es el lugar donde una persona vive con ánimo de quedarse, y que importa para trámites y juicios.
+- **[domicilio especial o convencional](../../docs/glosarios/letra-d.md):** El domicilio que las partes pactan para un contrato.
+- **[domicilio legal](../../docs/glosarios/letra-d.md):** El domicilio que la ley le asigna a alguien por su situación.
+- **[domicilio político](../../docs/glosarios/letra-d.md):** Es el lugar de la nación o región donde alguien vive, sin importar en qué casa exacta.
+- **[ejecución sobre los bienes](../../docs/glosarios/letra-e.md):** Perseguir los bienes del deudor para cobrar.
+- **[emancipación](../../docs/glosarios/letra-e.md):** Es cuando un hijo menor sale del control legal de sus padres.
+- **[error manifiesto](../../docs/glosarios/letra-e.md):** El error que salta a la vista al leer la inscripción o sus antecedentes.
+- **[estado civil](../../docs/glosarios/letra-e.md):** La situación de una persona frente a la familia: soltera, casada, viuda, etc.
+- **[estatutos](../../docs/glosarios/letra-e.md):** Las reglas internas de una organización: su nombre, objetivos, forma de decidir y de elegir autoridades.
+- **[existencia legal de la persona](../../docs/glosarios/letra-e.md):** Es el momento desde el cual la ley reconoce a alguien como persona, al nacer.
+- **[existencia natural](../../docs/glosarios/letra-e.md):** La vida antes de nacer.
+- **[extracto](../../docs/glosarios/letra-e.md):** Resumen de una solicitud o resolución que se publica para que otros se enteren.
+- **[fines de lucro](../../docs/glosarios/letra-f.md):** Son las ganancias que una organización busca repartir entre sus integrantes.
+- **[fundación](../../docs/glosarios/letra-f.md):** Organización creada para usar un conjunto de bienes en un fin determinado, como ayudar o educar.
+- **[fusión de entidades](../../docs/glosarios/letra-f.md):** Unión de dos o más organizaciones en una.
+- **[guarda](../../docs/glosarios/letra-g.md):** Es la institución legal para proteger a una persona incapaz y manejar sus asuntos.
+- **[habitación o morada](../../docs/glosarios/letra-h.md):** Lugar donde alguien está de paso o accidentalmente.
+- **[hecho probado](../../docs/glosarios/letra-h.md):** Hecho que se da por acreditado.
+- **[herederos presuntivos](../../docs/glosarios/letra-h.md):** Quienes habrían heredado al desaparecido en la fecha que se presume que murió.
+- **[impúber](../../docs/glosarios/letra-i.md):** Es un niño menor de cierta edad, que la ley considera sin capacidad para actuar solo.
+- **[impugnación](../../docs/glosarios/letra-i.md):** Atacar en juicio la verdad de algo declarado, por ejemplo una paternidad.
+- **[incapacidad absoluta](../../docs/glosarios/letra-i.md):** Situación de quien no puede actuar jurídicamente por sí mismo bajo ningún caso y necesita siempre a un representante.
+- **[incapacidad particular](../../docs/glosarios/letra-i.md):** Prohibición de ciertos actos a ciertas personas.
+- **[incapacidad relativa](../../docs/glosarios/letra-i.md):** Situación de quien puede actuar solo con ayuda o autorización de su representante.
+- **[incapaz](../../docs/glosarios/letra-i.md):** Persona a la que la ley no deja actuar por sí sola.
+- **[información sumaria de testigos](../../docs/glosarios/letra-i.md):** Prueba breve, sin juicio contra nadie, para acreditar un hecho.
+- **[inmueble por adherencia](../../docs/glosarios/letra-i.md):** Es un objeto que está pegado a un terreno, como un árbol o una construcción.
+- **[inmueble por destinación](../../docs/glosarios/letra-i.md):** Es un objeto móvil que se pone al servicio de un terreno de forma permanente y se considera parte de él.
+- **[inmueble por naturaleza](../../docs/glosarios/letra-i.md):** Lo que por sí mismo no puede moverse, como la tierra o una mina.
+- **[interdicción](../../docs/glosarios/letra-i.md):** Declaración judicial de que una persona no puede manejar sus bienes, por ejemplo por demencia o disipación.
+- **[legítimo contradictor](../../docs/glosarios/letra-l.md):** La persona que debe estar en el juicio para que el fallo valga para todos.
+- **[mayoría de edad](../../docs/glosarios/letra-m.md):** Es la edad desde la cual la ley considera que una persona puede actuar por sí misma en todos sus asuntos.
+- **[memoria anual](../../docs/glosarios/letra-m.md):** Informe escrito sobre lo que hizo una entidad en el año.
+- **[menor adulto](../../docs/glosarios/letra-m.md):** Es un adolescente que la ley trata distinto a un niño pequeño: puede actuar con ciertos apoyos.
+- **[mera ausencia](../../docs/glosarios/letra-m.md):** Etapa en que alguien desaparece y todavía se presume que puede estar vivo.
+- **[milla marina](../../docs/glosarios/letra-m.md):** Medida de distancia usada en el mar.
+- **[mueble por anticipación](../../docs/glosarios/letra-m.md):** Algo pegado a un inmueble que se trata como mueble antes de separarlo.
+- **[muerte natural](../../docs/glosarios/letra-m.md):** Es el fallecimiento comprobado de una persona, con el que se acaba su existencia legal.
+- **[muerte presunta](../../docs/glosarios/letra-m.md):** Cuando alguien desaparece por mucho tiempo y un juez declara que se presume que murió.
+- **[nacionalización](../../docs/glosarios/letra-n.md):** Es el proceso por el que un extranjero obtiene la nacionalidad de un país.
+- **[nombre](../../docs/glosarios/letra-n.md):** Es la palabra o palabras con que se identifica a cada persona: sus nombres y apellidos.
+- **[nombre propio](../../docs/glosarios/letra-n.md):** La parte individual del nombre, la de pila.
+- **[partida de nacimiento](../../docs/glosarios/letra-p.md):** Es el documento que prueba cuándo y de quién nació una persona.
 - **[pasivo del patrimonio](../../docs/glosarios/letra-p.md):** Son las deudas y obligaciones que alguien debe.
-- **[pena compensatoria](../../docs/glosarios/letra-p.md):** Multa pactada que reemplaza lo que no se cumplió.
-- **[pena moratoria](../../docs/glosarios/letra-p.md):** Multa pactada por el solo atraso.
-- **[pérdida de la cosa debida](../../docs/glosarios/letra-p.md):** Que la cosa se destruya, salga del comercio o desaparezca.
-- **[perjuicio](../../docs/glosarios/letra-p.md):** Daño que sufre alguien y que puede pedir que se le repare.
-- **[plazo](../../docs/glosarios/letra-p.md):** Un momento o un período fijado para que algo comience o termine.
-- **[plazo de gracia](../../docs/glosarios/letra-p.md):** Espera que se da al deudor por consideración.
-- **[plazo suspensivo y extintivo](../../docs/glosarios/letra-p.md):** Es la fecha desde la cual comienza o hasta la cual dura un derecho.
-- **[prelación de créditos](../../docs/glosarios/letra-p.md):** Es el orden en que se pagan las deudas cuando no alcanza para todos.
-- **[prescripción de corto tiempo](../../docs/glosarios/letra-p.md):** Plazos especiales y más breves para ciertos cobros.
-- **[prescripción extintiva](../../docs/glosarios/letra-p.md):** La pérdida del derecho a reclamar por haber pasado el tiempo sin hacerlo.
-- **[prescripción liberatoria](../../docs/glosarios/letra-p.md):** Es la pérdida del derecho a cobrar una deuda por no haberla reclamado a tiempo.
-- **[prestación](../../docs/glosarios/letra-p.md):** Es lo que debe cumplir el deudor: dar, hacer o no hacer algo.
-- **[presunción de culpa contractual](../../docs/glosarios/letra-p.md):** Se presume que el incumplimiento fue culpa del deudor salvo que pruebe otra cosa.
-- **[previsibilidad del daño](../../docs/glosarios/letra-p.md):** Que el daño se podía anticipar.
-- **[privilegio](../../docs/glosarios/letra-p.md):** Preferencia de pago que la ley da a ciertos créditos.
-- **[purga de la mora](../../docs/glosarios/letra-p.md):** Cuando deja de producirse el efecto de estar en mora.
-- **[reajuste](../../docs/glosarios/letra-r.md):** Es el aumento de una deuda para mantener su valor ante la inflación.
-- **[reconvención judicial](../../docs/glosarios/letra-r.md):** Exigir el pago a través del tribunal.
-- **[remisión](../../docs/glosarios/letra-r.md):** Es el perdón de una deuda por parte del acreedor.
-- **[renuncia de la prescripción](../../docs/glosarios/letra-r.md):** Decidir no aprovechar una prescripción ya cumplida.
-- **[repetición de lo pagado](../../docs/glosarios/letra-r.md):** Pedir que se devuelva lo que se pagó.
-- **[reserva de garantías en la novación](../../docs/glosarios/letra-r.md):** Acuerdo para que las prendas e hipotecas sigan asegurando la nueva obligación.
-- **[retardo](../../docs/glosarios/letra-r.md):** Atraso de hecho, antes de calificarlo jurídicamente.
+- **[patrimonio](../../docs/glosarios/letra-p.md):** Todo lo que una persona tiene: bienes, derechos y también sus deudas.
+- **[permiso sobre bien público](../../docs/glosarios/letra-p.md):** Autorización precaria para usar u ocupar un espacio de todos.
+- **[persona](../../docs/glosarios/letra-p.md):** Es todo ser capaz de tener derechos y deberes: las personas naturales y las organizaciones reconocidas por la ley.
+- **[persona incapaz](../../docs/glosarios/letra-p.md):** Es quien la ley no permite que celebre contratos solo, porque necesita representante o autorización.
+- **[persona jurídica](../../docs/glosarios/letra-p.md):** Una organización, como una empresa o una fundación, que la ley trata como un sujeto propio, distinto de quienes la forman.
+- **[persona jurídica de derecho privado](../../docs/glosarios/letra-p.md):** Es una organización formada por particulares a la que la ley reconoce como si fuera una persona.
+- **[persona jurídica de derecho público](../../docs/glosarios/letra-p.md):** Es un organismo del Estado que la ley reconoce como persona con derechos y deberes propios.
+- **[persona natural](../../docs/glosarios/letra-p.md):** Todo ser humano, sin importar edad, sexo o condición.
+- **[personalidad jurídica](../../docs/glosarios/letra-p.md):** La capacidad de una persona o una organización para tener derechos y deberes reconocidos por la ley.
+- **[personería jurídica](../../docs/glosarios/letra-p.md):** Es el reconocimiento oficial de que una organización existe como persona ante la ley.
+- **[playa de mar](../../docs/glosarios/letra-p.md):** La franja que las olas cubren y descubren con las mareas.
+- **[plazo completo o cabal](../../docs/glosarios/letra-p.md):** Plazo contado entero, sin que falte ninguna fracción.
+- **[posesión definitiva](../../docs/glosarios/letra-p.md):** Entrega plena de los bienes del desaparecido, ya casi sin restricciones.
+- **[posesión notoria del estado civil](../../docs/glosarios/letra-p.md):** Vivir por años a la vista de todos como si se tuviera cierto estado.
+- **[posesión provisoria](../../docs/glosarios/letra-p.md):** Entrega condicionada de los bienes de un desaparecido a sus herederos.
+- **[predio o fundo](../../docs/glosarios/letra-p.md):** Terreno o propiedad raíz, con sus construcciones.
+- **[progenitor](../../docs/glosarios/letra-p.md):** El padre o la madre de una persona.
+- **[providencia de protección](../../docs/glosarios/letra-p.md):** Medida que un juez toma para resguardar a alguien o algo.
+- **[publicación](../../docs/glosarios/letra-p.md):** El acto de dar a conocer una norma en el Diario Oficial.
+- **[rectificación de partida](../../docs/glosarios/letra-r.md):** Es corregir un error de escritura en un documento del Registro Civil, como un nombre mal anotado.
+- **[Registro Civil](../../docs/glosarios/letra-r.md):** Es la oficina del Estado donde se anotan nacimientos, matrimonios y defunciones de las personas.
+- **[representante legal](../../docs/glosarios/letra-r.md):** Es la persona autorizada por la ley para actuar a nombre de otra o de una organización.
+- **[residencia](../../docs/glosarios/letra-r.md):** Es el lugar donde la persona está o vive, aunque sea de paso.
 - **[saneamiento del vicio](../../docs/glosarios/letra-s.md):** Que un defecto de un acto ya no pueda alegarse.
-- **[solidaridad activa](../../docs/glosarios/letra-s.md):** Es cuando cada acreedor puede cobrar toda la deuda.
-- **[solidaridad pasiva](../../docs/glosarios/letra-s.md):** Es cuando cada deudor responde por toda la deuda.
-- **[teoría del riesgo](../../docs/glosarios/letra-t.md):** Reglas sobre quién carga con la pérdida cuando nadie tuvo culpa.
-- **[vínculo jurídico](../../docs/glosarios/letra-v.md):** Es el lazo que obliga al deudor a cumplir y da al acreedor el derecho de exigirlo.
+- **[semoviente](../../docs/glosarios/letra-s.md):** Bien que se mueve solo, como un animal.
+- **[separación momentánea](../../docs/glosarios/letra-s.md):** Retirar algo por un rato de un inmueble para volver a ponerlo.
+- **[sesgo](../../docs/glosarios/letra-s.md):** Inclinación que tuerce el juicio sin que uno lo note.
+- **[seudónimo](../../docs/glosarios/letra-s.md):** Es un nombre falso o artístico que alguien usa en vez del suyo, por ejemplo para publicar o actuar.
+- **[sociedad](../../docs/glosarios/letra-s.md):** Es la unión de personas que ponen dinero o trabajo en común para obtener ganancias que se reparten.
+- **[sociedad civil](../../docs/glosarios/letra-s.md):** Es una sociedad que se dedica a negocios que no son comerciales, como servicios profesionales o agrícolas.
+- **[sordo o sordomudo que no puede darse a entender](../../docs/glosarios/letra-s.md):** Es una persona sorda que no logra comunicar su voluntad y por eso la ley le exige apoyo para actuar.
+- **[título preliminar](../../docs/glosarios/letra-t.md):** Es la parte inicial del Código Civil con reglas generales sobre cómo entender y aplicar las leyes.
+- **[transeúnte](../../docs/glosarios/letra-t.md):** Persona que está de paso en un lugar.
+- **[tutor](../../docs/glosarios/letra-t.md):** Es la persona encargada del cuidado de un menor cuando faltan sus padres que lo representen.
+- **[universalidad jurídica](../../docs/glosarios/letra-u.md):** Es un conjunto de bienes y deudas que la ley trata como una sola unidad, como una herencia.
+- **[uso privativo](../../docs/glosarios/letra-u.md):** Uso reservado a alguien en particular.
+- **[versión vigente](../../docs/glosarios/letra-v.md):** La redacción de una norma que rige en la fecha que interesa.
+- **[vía administrativa](../../docs/glosarios/letra-v.md):** Resolver algo ante un servicio público, sin ir a juicio.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 20-25. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 20-26, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 20-17. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 20-18, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Civil](../../rutas/civil.md)
-- [Árbitro y mediador](../../rutas/arbitro-mediador.md)
-- [Liquidador, veedor y asesor concursal](../../rutas/liquidador-concursal.md)
+- [Familia](../../rutas/familia.md)
+- [Notarial y registral](../../rutas/notarial.md)
+- [Organizaciones sin fines de lucro](../../rutas/tercer-sector.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

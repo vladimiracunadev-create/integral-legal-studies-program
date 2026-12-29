@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 79 · Gestión de estudio, clientes y legal operations
+# Módulo 79 · Oratoria, alegatos e interrogatorios
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,203 +16,164 @@
 
 ![Módulo 79](../../assets/modulos/modulo-79.svg)
 
-**Bloque H · Práctica profesional** · 36 clases (33 de contenido y 3 de cierre) · Clases 79-01–79-36 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 23 clases (20 de contenido y 3 de cierre) · Clases 79-01–79-23 · Jurisdicción principal: Chile
 
 [← Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 80 →](modulo-80.md)
 
 ## 🎯 Objetivo
 
-organizar un estudio jurídico o un departamento legal con criterios de gestión, eficiencia y servicio.
+desarrollar la expresión oral jurídica para alegar, interrogar y persuadir ante un tribunal.
 
 ## 📖 De qué trata
 
-Enseña a organizar un estudio jurídico y la relación con el cliente: captación, entrevista, encargo, honorarios, plazos, riesgos, conocimiento y tecnología. Cubre las reuniones clave, el cierre del caso y el desarrollo profesional.
+Enseña a hablar en el ámbito jurídico: voz y presencia, preparación de una audiencia, alegatos de apertura y clausura, interrogatorios de testigos y peritos, objeciones, negociación y audiencias a distancia. Incluye talleres con retroalimentación.
 
-Este módulo trata al estudio jurídico como una organización que hay que dirigir bien, además de saber Derecho. Recorre el ciclo completo de un cliente: la captación y la consulta inicial, la entrevista, la evaluación preliminar del caso, el control de conflictos, la carta de encargo, el presupuesto y los honorarios, la ejecución del trabajo, los informes periódicos y el cierre con la devolución de documentos.
+Este módulo enseña a hablar en una audiencia: cómo preparar la presentación, cómo usar la voz y el cuerpo, y cómo hacer preguntas a testigos y peritos sin perder el control del relato. Parte por los fundamentos de la oratoria forense y por la preparación de la audiencia a partir de una teoría del caso oral, y sigue con el alegato de apertura y el de clausura.
 
-En paralelo estudia el funcionamiento interno: modelos de organización, gestión de plazos y agenda, gestión de casos y expedientes, gestión del conocimiento y plantillas, indicadores de desempeño y rentabilidad. Se agregan las reuniones y comités que ordenan las decisiones del estudio: admisión de clientes, conflictos, reuniones de socios, asignación y supervisión de equipos, evaluación y promoción, facturación y distribución de ingresos, planificación estratégica.
+La parte técnica se ocupa del interrogatorio: el examen directo, el contraexamen y sus técnicas de confrontación, las objeciones y el interrogatorio de peritos. A eso se suman los alegatos ante tribunales superiores, la intervención en audiencias telemáticas, la negociación con la contraparte y la mediación comunitaria. Hay clases sobre la deposición (institución del sistema estadounidense, vista con fines comparados), preparación legítima de testigos y de peritos, uso de ayudas visuales y exhibición de prueba, talleres de interrogatorio con retroalimentación y ensayos de alegatos.
 
-También cubre la mirada desde la empresa: legal operations, contratación y supervisión de abogados externos y marketing jurídico responsable. Termina con temas de trayectoria: empleabilidad, puesta en marcha de un estudio propio, archivo y custodia del expediente y lugar y medios de las reuniones con el cliente. El resultado es una comprensión práctica de cómo un estudio protege a sus clientes y a sí mismo y de cómo se mide su trabajo.
+Una clase especial trata el lenguaje claro oral: cómo explicar una actuación a una víctima, a un imputado o a un testigo sin jerga. El resultado esperado es una persona capaz de preparar una intervención oral breve y un alegato estructurado, conducir un examen con preguntas bien formuladas y reaccionar con calma ante una objeción, siempre dentro de los límites éticos de la profesión.
 
 ![Recorrido de las clases del módulo 79](../../assets/modulos/modulo-79-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo sigue a la ética profesional porque casi cada tema de gestión toca un deber ético: el cobro de honorarios, el secreto, los conflictos de interés, la captación de clientes. Viene después del mapa de profesiones, que mostró con quién se trabaja, y antes del módulo de tribunales, que describe el otro lado, el funcionamiento interno de la justicia.
+Este módulo sigue a la escritura jurídica: lo que allí se aprende por escrito, aquí se lleva a la voz. Un buen alegato tiene la misma estructura que un buen escrito, pero con otro ritmo, otro cuidado del tiempo y otra relación con el público.
 
-Da por sabido lo visto en escritura, oratoria, prueba y ética, y las nociones de contrato de servicios. No exige conocimientos contables, aunque se explican las ideas básicas de costos e ingresos.
+Da por sabidas las nociones de proceso, prueba testimonial y teoría del caso, que se tratan en los módulos procesales. No exige haber hablado antes en público; el módulo parte de lo básico. Se conecta con el siguiente módulo, sobre teoría y estrategia de la prueba, porque el interrogatorio es la forma de producir y controlar prueba oral.
 
-Habilita los módulos de clínica jurídica y de proyecto final, donde se gestionan casos simulados con plazos, presupuestos y reportes, y conecta con LegalTech, que aporta herramientas para agenda, expedientes y conocimiento. También entrega las bases para quien piensa trabajar en la empresa o abrir su propio estudio.
+Habilita los módulos de ética, que fijan los límites de la preparación de testigos, y los de clínica jurídica, donde se simulan audiencias completas. También prepara para el módulo final de persuasión y retórica, que profundiza el estudio del auditorio, la narrativa y la presencia bajo presión.
 
 ## 🧰 Antes de empezar
 
-Es útil haber leído un contrato de prestación de servicios y haber visto una agenda de plazos. No se necesita experiencia en gestión. Se trabaja con casos FICTICIOS y modelos que se adaptan.
+Conviene haber visto cómo se desarrolla una audiencia en Chile, aunque sea en una grabación pública o en un ejercicio de simulación, y tener claro qué es un testigo, un perito y una objeción. No se necesita voz especial ni experiencia en teatro.
 
-Hábitos propios del módulo: documentar cada decisión relevante (aceptación del caso, alcance, cambios de estrategia), mirar los plazos como riesgo central y calcular siempre el costo total de un encargo antes de comprometerse. Una carta de encargo clara previene la mayoría de los conflictos con clientes.
+Hábitos propios: practicar en voz alta, grabar tus intervenciones y verlas con ojo crítico, medir el tiempo con reloj y escribir las preguntas de un examen antes de hacerlas. Nunca improvises una pregunta de contraexamen sin saber la respuesta probable.
 
-Si se citan reglas sobre honorarios, publicidad o conservación de documentos, su contenido y vigencia se verifican en la fuente oficial al desarrollar la clase. Los datos del cliente y del caso nunca se comparten sin autorización.
+Advertencia ética: preparar a un testigo es explicarle el procedimiento y ayudarlo a recordar, no ponerle palabras en la boca. La clase sobre preparación legítima de testigos fija ese límite. Los casos usados en el módulo son FICTICIOS.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-79-01"></a>
-- **79-01 · Modelos de organización de un estudio jurídico** — Compara formas de organizarse, como estudio individual, sociedad de socios o departamento interno.  
-  <sub>[← 78-17](modulo-78.md#clase-78-17) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-02 →](#clase-79-02)</sub>
+- **79-01 · Fundamentos de la oratoria forense** — Explica qué es la oratoria forense y qué la diferencia de un discurso común.  
+  <sub>[← 78-22](modulo-78.md#clase-78-22) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-02 →](#clase-79-02)</sub>
 <a id="clase-79-02"></a>
-- **79-02 · Captación, entrevista inicial y relación con el cliente** — Explica cómo recibir a un cliente, escuchar su problema y comenzar la relación profesional con confianza. Se centra en la conversación inicial, no en el control de conflictos.  
+- **79-02 · Voz, lenguaje corporal y presencia en la audiencia** — Enseña a cuidar la voz, la postura y la mirada para transmitir seguridad y respeto.  
   <sub>[← 79-01](#clase-79-01) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-03 →](#clase-79-03)</sub>
 <a id="clase-79-03"></a>
-- **79-03 · Cartas de encargo y definición del alcance del servicio** — Enseña a definir por escrito qué se hará y qué no, y a evitar malentendidos.  
+- **79-03 · Preparación de la audiencia y teoría del caso oral** — Muestra cómo se prepara una audiencia a partir de una historia coherente y una lista de objetivos.  
   <sub>[← 79-02](#clase-79-02) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-04 →](#clase-79-04)</sub>
 <a id="clase-79-04"></a>
-- **79-04 · Fijación de honorarios y modelos de cobro** — Presenta las formas de cobrar y cómo informarlas con transparencia.  
+- **79-04 · Técnica del alegato de apertura** — Enseña cómo abrir un juicio presentando la historia, qué prometer y qué evitar.  
   <sub>[← 79-03](#clase-79-03) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-05 →](#clase-79-05)</sub>
 <a id="clase-79-05"></a>
-- **79-05 · Gestión de plazos, agenda y vencimientos** — Explica cómo llevar el control de plazos y evitar vencimientos.  
+- **79-05 · Examen directo del testigo** — Explica cómo hacer preguntas abiertas y claras para que el testigo cuente su relato.  
   <sub>[← 79-04](#clase-79-04) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-06 →](#clase-79-06)</sub>
 <a id="clase-79-06"></a>
-- **79-06 · Gestión de casos y expedientes** — Enseña cómo mantener ordenados los antecedentes y el avance de cada caso.  
+- **79-06 · Contraexamen y técnicas de confrontación** — Presenta cómo cuestionar un testimonio de forma respetuosa y eficaz, sin acosar al testigo.  
   <sub>[← 79-05](#clase-79-05) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-07 →](#clase-79-07)</sub>
 <a id="clase-79-07"></a>
-- **79-07 · Control de conflictos y gestión de riesgos del estudio** — Describe cómo el estudio previene de forma permanente los conflictos y otros riesgos. Las reuniones y comités concretos se ven en otras clases del módulo.  
+- **79-07 · Objeciones durante el interrogatorio** — Explica qué son las objeciones, cuándo proceden y cómo se formulan con brevedad.  
   <sub>[← 79-06](#clase-79-06) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-08 →](#clase-79-08)</sub>
 <a id="clase-79-08"></a>
-- **79-08 · Gestión del conocimiento y plantillas** — Explica cómo guardar y reutilizar el aprendizaje del estudio de manera organizada.  
+- **79-08 · Interrogatorio de peritos y contraexamen pericial** — Enseña cómo preguntar a un perito y cómo cuestionar su informe de manera técnica.  
   <sub>[← 79-07](#clase-79-07) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-09 →](#clase-79-09)</sub>
 <a id="clase-79-09"></a>
-- **79-09 · Indicadores de desempeño y rentabilidad** — Enseña qué medir en un estudio y cómo interpretar esos indicadores sin perder el foco ético.  
+- **79-09 · Técnica del alegato de clausura** — Explica cómo cerrar el juicio resumiendo la prueba y vinculándola con la norma.  
   <sub>[← 79-08](#clase-79-08) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-10 →](#clase-79-10)</sub>
 <a id="clase-79-10"></a>
-- **79-10 · Legal operations en el departamento jurídico de una empresa** — Describe las funciones del área jurídica interna de una empresa y su relación con los abogados externos.  
+- **79-10 · Alegatos ante tribunales superiores y vista de la causa** — Enseña cómo se alega ante una corte y cómo se prepara un alegato breve y preciso.  
   <sub>[← 79-09](#clase-79-09) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-11 →](#clase-79-11)</sub>
 <a id="clase-79-11"></a>
-- **79-11 · Contratación y supervisión de abogados externos** — Explica cómo elegir, instruir y supervisar a abogados externos.  
+- **79-11 · Negociación y conversación con la contraparte** — Presenta cómo conversar y negociar con la contraparte de forma honesta y eficaz.  
   <sub>[← 79-10](#clase-79-10) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-12 →](#clase-79-12)</sub>
 <a id="clase-79-12"></a>
-- **79-12 · Marketing jurídico responsable y reputación profesional** — Presenta cómo promover el trabajo sin infringir las reglas de publicidad.  
+- **79-12 · Mediación comunitaria y facilitación de conflictos vecinales** — Describe cómo facilitar el diálogo en conflictos entre vecinos sin imponer soluciones.  
   <sub>[← 79-11](#clase-79-11) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-13 →](#clase-79-13)</sub>
 <a id="clase-79-13"></a>
-- **79-13 · Consulta jurídica inicial: preparación, estructura y cierre** — Enseña a preparar la primera consulta como una reunión con agenda: qué preguntar, cómo ordenar la información y cómo cerrar con acuerdos claros. Se distingue de la captación porque se centra en la estructura de la reunión.  
+- **79-13 · Intervención en audiencias telemáticas** — Enseña buenas prácticas en audiencias por videoconferencia, desde la conexión hasta la presentación de documentos.  
   <sub>[← 79-12](#clase-79-12) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-14 →](#clase-79-14)</sub>
 <a id="clase-79-14"></a>
-- **79-14 · Reunión de admisión del caso y apertura del expediente del cliente** — Describe qué se hace al aceptar un caso: documentos, datos y apertura del expediente.  
+- **79-14 · Deposición en la práctica: preparación del deponente y defensa de la deposición** — Describe, con fines comparados, cómo se prepara a una persona para declarar en una deposición (institución del sistema estadounidense, no chilena) y cómo se la defiende en esa instancia.  
   <sub>[← 79-13](#clase-79-13) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-15 →](#clase-79-15)</sub>
 <a id="clase-79-15"></a>
-- **79-15 · Evaluación preliminar del caso: viabilidad, alternativas y estimación de riesgos** — Explica cómo estimar con honestidad las posibilidades del caso y los riesgos.  
+- **79-15 · Preparación legítima de testigos y límites frente a la inducción o fabricación de declaraciones** — Explica qué es legítimo al preparar un testigo y qué sería inducir o fabricar una declaración.  
   <sub>[← 79-14](#clase-79-14) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-16 →](#clase-79-16)</sub>
 <a id="clase-79-16"></a>
-- **79-16 · Reunión de conflictos de interés: verificación, dispensas y rechazo del encargo** — Enseña a conducir la reunión en que se revisa un posible conflicto de un caso concreto, qué decisiones se toman (dispensa o rechazo) y cómo se documentan.  
+- **79-16 · Preparación de peritos: informe, exposición y contraexamen** — Enseña cómo preparar a un perito para exponer su informe y responder preguntas desafiantes.  
   <sub>[← 79-15](#clase-79-15) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-17 →](#clase-79-17)</sub>
 <a id="clase-79-17"></a>
-- **79-17 · Matriz de riesgos jurídicos y reunión de evaluación con el cliente** — Presenta cómo ordenar los riesgos de un asunto y conversarlos con el cliente.  
+- **79-17 · Taller de interrogatorio directo y contrainterrogatorio con retroalimentación** — Propone ejercicios guiados de preguntas a un testigo, con retroalimentación sobre qué mejorar.  
   <sub>[← 79-16](#clase-79-16) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-18 →](#clase-79-18)</sub>
 <a id="clase-79-18"></a>
-- **79-18 · Presupuesto y control de costos de un litigio** — Explica cómo calcular y controlar los costos de un litigio y comunicarlos.  
+- **79-18 · Ensayo de alegatos de apertura y de clausura con retroalimentación** — Propone ensayos de alegatos con observación de claridad, estructura y tiempo.  
   <sub>[← 79-17](#clase-79-17) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-19 →](#clase-79-19)</sub>
 <a id="clase-79-19"></a>
-- **79-19 · Coordinación entre abogados, equipos interdisciplinarios y asesores externos en un caso** — Describe cómo trabajar con peritos y otros asesores sin perder el control del caso.  
+- **79-19 · Ayudas visuales y exhibición de prueba en la audiencia: preparación, uso y objeciones** — Enseña a usar imágenes, planos y documentos en la audiencia y cómo se incorporan y se objetan.  
   <sub>[← 79-18](#clase-79-18) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-20 →](#clase-79-20)</sub>
 <a id="clase-79-20"></a>
-- **79-20 · Reuniones de socios y gobierno interno del estudio jurídico** — Presenta cómo se toman decisiones en un estudio y cómo se resuelven los desacuerdos entre socios.  
+- **79-20 · Lenguaje claro oral en la audiencia: explicar actuaciones a víctimas, testigos e imputados sin formación jurídica** — Enseña cómo explicar actuaciones a personas sin formación jurídica con palabras sencillas y trato respetuoso.  
   <sub>[← 79-19](#clase-79-19) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-21 →](#clase-79-21)</sub>
 <a id="clase-79-21"></a>
-- **79-21 · Comité de admisión de clientes y de conflictos de interés del estudio** — Explica cómo funciona el órgano permanente del estudio que decide la admisión de clientes y revisa conflictos de forma colectiva. Se distingue de la reunión de un caso concreto.  
+- **79-21 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 79-20](#clase-79-20) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-22 →](#clase-79-22)</sub>
 <a id="clase-79-22"></a>
-- **79-22 · Asignación de casos, coordinación y supervisión de equipos jurídicos** — Enseña cómo repartir el trabajo y supervisar para mantener la calidad.  
+- **79-22 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 79-21](#clase-79-21) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-23 →](#clase-79-23)</sub>
 <a id="clase-79-23"></a>
-- **79-23 · Evaluación del desempeño, carrera y promoción de socios** — Describe criterios de evaluación y desarrollo de la carrera dentro de un estudio.  
-  <sub>[← 79-22](#clase-79-22) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-24 →](#clase-79-24)</sub>
-<a id="clase-79-24"></a>
-- **79-24 · Facturación, cobranza y distribución de ingresos en el estudio** — Presenta cómo se cobran los servicios y cómo se reparten los ingresos.  
-  <sub>[← 79-23](#clase-79-23) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-25 →](#clase-79-25)</sub>
-<a id="clase-79-25"></a>
-- **79-25 · Planificación estratégica y captación de clientes del estudio** — Explica cómo planificar el crecimiento del estudio y buscar nuevos clientes dentro de las reglas.  
-  <sub>[← 79-24](#clase-79-24) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-26 →](#clase-79-26)</sub>
-<a id="clase-79-26"></a>
-- **79-26 · Estudios pequeños, medianos, grandes e internacionales: modelos de organización y gestión** — Compara modelos de estudios según su tamaño y alcance y sus formas de gestión.  
-  <sub>[← 79-25](#clase-79-25) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-27 →](#clase-79-27)</sub>
-<a id="clase-79-27"></a>
-- **79-27 · Cierre del caso: informe final y devolución de documentos** — Enseña cómo cerrar un caso con un informe y la devolución de documentos.  
-  <sub>[← 79-26](#clase-79-26) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-28 →](#clase-79-28)</sub>
-<a id="clase-79-28"></a>
-- **79-28 · Evaluación retrospectiva del desempeño y lecciones aprendidas** — Describe cómo revisar un caso concluido para aprender de aciertos y errores.  
-  <sub>[← 79-27](#clase-79-27) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-29 →](#clase-79-29)</sub>
-<a id="clase-79-29"></a>
-- **79-29 · Archivo, custodia y conservación del expediente y de la documentación del cliente** — Explica cómo guardar y proteger documentos del cliente. El plazo de conservación se verifica en la fuente oficial al desarrollar la clase.  
-  <sub>[← 79-28](#clase-79-28) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-30 →](#clase-79-30)</sub>
-<a id="clase-79-30"></a>
-- **79-30 · Informes periódicos al cliente y bitácora de actuaciones** — Enseña cómo informar al cliente de forma regular y registrar las actuaciones.  
-  <sub>[← 79-29](#clase-79-29) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-31 →](#clase-79-31)</sub>
-<a id="clase-79-31"></a>
-- **79-31 · Empleabilidad del abogado: currículum, entrevista y presentación profesional dentro de los límites éticos de la publicidad** — Presenta cómo preparar un currículum y una entrevista respetando las reglas sobre publicidad profesional.  
-  <sub>[← 79-30](#clase-79-30) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-32 →](#clase-79-32)</sub>
-<a id="clase-79-32"></a>
-- **79-32 · Puesta en marcha de un estudio propio: forma de organización, tributación y seguridad social del profesional independiente** — Explica cómo iniciar una práctica propia, qué forma de organización elegir y qué obligaciones tributarias y de seguridad social existen. Se verifican en las fuentes oficiales.  
-  <sub>[← 79-31](#clase-79-31) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-33 →](#clase-79-33)</sub>
-<a id="clase-79-33"></a>
-- **79-33 · Lugar y medios de la reunión con el cliente: privacidad, secreto profesional y reuniones por videoconferencia o con personas privadas de libertad** — Enseña cómo elegir el lugar y el medio de una reunión con el cliente protegiendo la privacidad, incluidas las videoconferencias y las visitas a personas privadas de libertad.  
-  <sub>[← 79-32](#clase-79-32) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-34 →](#clase-79-34)</sub>
-<a id="clase-79-34"></a>
-- **79-34 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 79-33](#clase-79-33) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-35 →](#clase-79-35)</sub>
-<a id="clase-79-35"></a>
-- **79-35 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 79-34](#clase-79-34) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-36 →](#clase-79-36)</sub>
-<a id="clase-79-36"></a>
-- **79-36 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 79-35](#clase-79-35) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [80-01 →](modulo-80.md#clase-80-01)</sub>
+- **79-23 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 79-22](#clase-79-22) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [80-01 →](modulo-80.md#clase-80-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Carta de encargo
+### Teoría del caso oral
 
-Es el documento que fija qué se hará, qué no, por cuánto y con qué responsabilidades. Es como el plano antes de construir: evita sorpresas.
+Es el relato breve y coherente que sostiene tu posición, expresado de modo que un juez lo recuerde. Es la columna vertebral de todo el alegato.
 
-### Control de conflictos
+### Examen directo
 
-Es revisar, antes de aceptar un caso, si hay intereses incompatibles con otros clientes. Se registra la verificación y se decide aceptar, pedir dispensa o rechazar.
+Se interroga al propio testigo con preguntas abiertas para que cuente su historia. Ejemplo FICTICIO: '¿Qué hizo usted esa mañana?' en lugar de 'Usted salió a las ocho, ¿cierto?'.
 
-### Gestión de plazos
+### Contraexamen
 
-Un plazo perdido puede extinguir un derecho. Se registra cada vencimiento con alertas y se asigna un responsable.
+Se interroga al testigo de la contraparte con preguntas cerradas y breves para controlar la respuesta y mostrar contradicciones. Requiere preparación, no improvisación.
 
-### Matriz de riesgos
+### Objeción
 
-Es una tabla que lista riesgos jurídicos, su probabilidad, su impacto y las medidas. Ejemplo FICTICIO: una empresa evalúa qué pasa si no renueva una licencia a tiempo.
+Es la intervención para impedir una pregunta o una respuesta indebida, por ejemplo sugerente o impertinente. Se hace de modo breve y fundado.
 
-### Legal operations
+### Lenguaje claro oral
 
-Es la gestión del departamento jurídico de una empresa como un servicio: procesos, tecnología, presupuesto y proveedores externos.
+Es explicar lo que ocurre en la audiencia sin jerga. Una persona que no entiende no puede ejercer sus derechos.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Aceptar un caso sin revisar conflictos. | El control previo evita tener que renunciar a medio proceso. |
-| Fijar honorarios sin explicar el alcance. | La carta de encargo debe decir qué incluye y qué queda fuera. |
-| Confiar en la memoria para los plazos. | Se usa un sistema de agenda con alertas y doble control. |
-| Medir el estudio solo por ingresos. | Se agregan indicadores de calidad, satisfacción del cliente y carga de trabajo. |
-| Guardar documentos del cliente sin criterio. | Se aplican reglas de archivo, custodia y devolución verificadas en la fuente. |
-| Prometer resultados en el marketing. | La publicidad debe ser veraz y respetar las reglas éticas. |
+| Leer el alegato en vez de exponerlo. | Se prepara un guion con ideas ordenadas y se practica hasta poder mirar al tribunal. |
+| Hacer preguntas largas y con varias ideas. | Una pregunta, una idea; así la respuesta es clara y el registro también. |
+| Pelear con el testigo en el contraexamen. | Se controla con preguntas cerradas y se deja la confrontación para el alegato de cierre. |
+| Objetar por reflejo. | Se objeta cuando hay fundamento y relevancia, no para interrumpir. |
+| Ensayar con un testigo hasta darle las respuestas. | La preparación legítima respeta la verdad y la libertad del testigo. |
+| Olvidar la cámara en una audiencia telemática. | Se cuida el encuadre, el sonido y el orden de los documentos, y se prueba la plataforma antes. |
 
 ## ✅ Al terminar podrás
 
-- organizarás el ciclo completo de atención de un cliente
-- redactarás una carta de encargo con alcance claro
-- verificarás conflictos de interés antes de aceptar un caso
-- construirás un sistema de plazos y agenda
-- elaborarás un presupuesto y un control de costos de un litigio
-- interpretarás indicadores de desempeño de un estudio
-- planificarás el cierre y archivo de un caso
+- prepararás una audiencia con una teoría del caso oral
+- construirás un alegato de apertura y uno de clausura
+- conducirás un examen directo con preguntas abiertas
+- aplicarás técnicas básicas de contraexamen
+- formularás objeciones fundadas y responderás a las que te hagan
+- prepararás a un testigo o perito dentro de los límites éticos
+- explicarás una actuación judicial en lenguaje claro a una persona sin formación jurídica
 
 ## 📚 Cómo estudiar el módulo
 
-Sigue el recorrido del cliente: consulta, evaluación, conflictos, encargo, presupuesto, trabajo, informes y cierre. En cada etapa, redacta o ajusta una plantilla simple (formulario de consulta, carta de encargo, lista de control).
+Avanza en tres fases. Primera: voz, presencia y teoría del caso. Segunda: interrogatorios (directo, contraexamen, peritos, objeciones). Tercera: alegatos, audiencias telemáticas, negociación y lenguaje claro.
 
-Luego estudia la gestión interna: plazos, expedientes, conocimiento, indicadores y comités. En el laboratorio adversarial revisa una carta de encargo generada por IA y busca vacíos. En la evaluación aplicada se simula la admisión de un caso FICTICIO con evaluación de riesgo y presupuesto. Termina con un plan de mejora para un estudio imaginario.
+En cada fase, graba un ejercicio de cinco minutos y evalúalo con una pauta de tres preguntas: ¿se entiende?, ¿tiene orden?, ¿respeta el tiempo? En los talleres de interrogatorio pide retroalimentación a un compañero. En el laboratorio adversarial revisa el guion de un alegato generado por IA y busca afirmaciones sin sustento. La evaluación aplicada pide ejecutar un examen y un contraexamen sobre un caso FICTICIO. Repite el ejercicio hasta poder hacerlo sin leer.
 
 ## 🏛️ Fuentes del módulo
 
@@ -220,11 +181,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Regulación de la profesión y servicios jurídicos |
-| [Poder Judicial](https://www.pjud.cl) | Plazos y tramitación electrónica |
-| [Servicio de Impuestos Internos](https://www.sii.cl) | Tributación de la actividad profesional |
-| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Información al consumidor de servicios |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Normas vigentes sobre contratos y servicios |
+| [Poder Judicial](https://www.pjud.cl) | Audiencias, normas de funcionamiento y salas |
+| [Defensoría Penal Pública](https://www.dpp.cl) | Práctica de la defensa penal y litigación |
+| [Ministerio Público](https://www.fiscaliadechile.cl) | Práctica de la acusación y organización de fiscalías |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de las reglas procesales |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Mediación y acceso a la justicia |
 
 ## 🔗 Dónde encaja
 
@@ -232,7 +193,7 @@ Este módulo pertenece al [bloque H](../bloques/H/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 78 · Ética y deontología profesional](modulo-78.md)
+- [Módulo 78 · Escritura jurídica y técnica legislativa](modulo-78.md)
 
 ## 📚 Clases
 
@@ -240,81 +201,74 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 79-01 | Modelos de organización de un estudio jurídico | contenido | planificada |
-| 79-02 | Captación, entrevista inicial y relación con el cliente | contenido | planificada |
-| 79-03 | Cartas de encargo y definición del alcance del servicio | contenido | planificada |
-| 79-04 | Fijación de honorarios y modelos de cobro | contenido | planificada |
-| 79-05 | Gestión de plazos, agenda y vencimientos | contenido | planificada |
-| 79-06 | Gestión de casos y expedientes | contenido | planificada |
-| 79-07 | Control de conflictos y gestión de riesgos del estudio | contenido | planificada |
-| 79-08 | Gestión del conocimiento y plantillas | contenido | planificada |
-| 79-09 | Indicadores de desempeño y rentabilidad | contenido | planificada |
-| 79-10 | Legal operations en el departamento jurídico de una empresa | contenido | planificada |
-| 79-11 | Contratación y supervisión de abogados externos | contenido | planificada |
-| 79-12 | Marketing jurídico responsable y reputación profesional | contenido | planificada |
-| 79-13 | Consulta jurídica inicial: preparación, estructura y cierre | contenido | planificada |
-| 79-14 | Reunión de admisión del caso y apertura del expediente del cliente | contenido | planificada |
-| 79-15 | Evaluación preliminar del caso: viabilidad, alternativas y estimación de riesgos | contenido | planificada |
-| 79-16 | Reunión de conflictos de interés: verificación, dispensas y rechazo del encargo | contenido | planificada |
-| 79-17 | Matriz de riesgos jurídicos y reunión de evaluación con el cliente | contenido | planificada |
-| 79-18 | Presupuesto y control de costos de un litigio | contenido | planificada |
-| 79-19 | Coordinación entre abogados, equipos interdisciplinarios y asesores externos en un caso | contenido | planificada |
-| 79-20 | Reuniones de socios y gobierno interno del estudio jurídico | contenido | planificada |
-| 79-21 | Comité de admisión de clientes y de conflictos de interés del estudio | contenido | planificada |
-| 79-22 | Asignación de casos, coordinación y supervisión de equipos jurídicos | contenido | planificada |
-| 79-23 | Evaluación del desempeño, carrera y promoción de socios | contenido | planificada |
-| 79-24 | Facturación, cobranza y distribución de ingresos en el estudio | contenido | planificada |
-| 79-25 | Planificación estratégica y captación de clientes del estudio | contenido | planificada |
-| 79-26 | Estudios pequeños, medianos, grandes e internacionales: modelos de organización y gestión | contenido | planificada |
-| 79-27 | Cierre del caso: informe final y devolución de documentos | contenido | planificada |
-| 79-28 | Evaluación retrospectiva del desempeño y lecciones aprendidas | contenido | planificada |
-| 79-29 | Archivo, custodia y conservación del expediente y de la documentación del cliente | contenido | planificada |
-| 79-30 | Informes periódicos al cliente y bitácora de actuaciones | contenido | planificada |
-| 79-31 | Empleabilidad del abogado: currículum, entrevista y presentación profesional dentro de los límites éticos de la publicidad | contenido | planificada |
-| 79-32 | Puesta en marcha de un estudio propio: forma de organización, tributación y seguridad social del profesional independiente | contenido | planificada |
-| 79-33 | Lugar y medios de la reunión con el cliente: privacidad, secreto profesional y reuniones por videoconferencia o con personas privadas de libertad | contenido | planificada |
-| 79-34 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 79-35 | Evaluación aplicada | cierre | planificada |
-| 79-36 | Integración y control de vigencia | cierre | planificada |
+| 79-01 | Fundamentos de la oratoria forense | contenido | planificada |
+| 79-02 | Voz, lenguaje corporal y presencia en la audiencia | contenido | planificada |
+| 79-03 | Preparación de la audiencia y teoría del caso oral | contenido | planificada |
+| 79-04 | Técnica del alegato de apertura | contenido | planificada |
+| 79-05 | Examen directo del testigo | contenido | planificada |
+| 79-06 | Contraexamen y técnicas de confrontación | contenido | planificada |
+| 79-07 | Objeciones durante el interrogatorio | contenido | planificada |
+| 79-08 | Interrogatorio de peritos y contraexamen pericial | contenido | planificada |
+| 79-09 | Técnica del alegato de clausura | contenido | planificada |
+| 79-10 | Alegatos ante tribunales superiores y vista de la causa | contenido | planificada |
+| 79-11 | Negociación y conversación con la contraparte | contenido | planificada |
+| 79-12 | Mediación comunitaria y facilitación de conflictos vecinales | contenido | planificada |
+| 79-13 | Intervención en audiencias telemáticas | contenido | planificada |
+| 79-14 | Deposición en la práctica: preparación del deponente y defensa de la deposición | contenido | planificada |
+| 79-15 | Preparación legítima de testigos y límites frente a la inducción o fabricación de declaraciones | contenido | planificada |
+| 79-16 | Preparación de peritos: informe, exposición y contraexamen | contenido | planificada |
+| 79-17 | Taller de interrogatorio directo y contrainterrogatorio con retroalimentación | contenido | planificada |
+| 79-18 | Ensayo de alegatos de apertura y de clausura con retroalimentación | contenido | planificada |
+| 79-19 | Ayudas visuales y exhibición de prueba en la audiencia: preparación, uso y objeciones | contenido | planificada |
+| 79-20 | Lenguaje claro oral en la audiencia: explicar actuaciones a víctimas, testigos e imputados sin formación jurídica | contenido | planificada |
+| 79-21 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 79-22 | Evaluación aplicada | cierre | planificada |
+| 79-23 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-23 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
+25 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
 
-- **[abogado externo](../../docs/glosarios/letra-a.md):** Abogado independiente al que una empresa contrata para casos puntuales.
-- **[abogado interno](../../docs/glosarios/letra-a.md):** Abogado que trabaja dentro de una empresa y asesora a su organización.
-- **[agenda de vencimientos](../../docs/glosarios/letra-a.md):** Calendario de fechas límite de los casos.
-- **[alcance del servicio](../../docs/glosarios/letra-a.md):** Lo que el abogado se compromete a hacer, y lo que no.
-- **[captación de clientes](../../docs/glosarios/letra-c.md):** Forma de conseguir nuevos clientes, que tiene límites éticos.
-- **[carta de encargo](../../docs/glosarios/letra-c.md):** Documento donde el abogado y el cliente dejan escrito qué servicio se prestará y bajo qué condiciones.
-- **[conflicto de interés](../../docs/glosarios/letra-c.md):** Situación en que un abogado no puede ayudar a una persona porque sus intereses chocan con los de otra a quien también representa o ayudó.
-- **[deber de información al cliente](../../docs/glosarios/letra-d.md):** Obligación de explicar al cliente cómo va su caso, sus riesgos y costos.
-- **[entrevista inicial](../../docs/glosarios/letra-e.md):** Primera conversación con el cliente para entender su problema.
-- **[estudio jurídico](../../docs/glosarios/letra-e.md):** Oficina donde uno o más abogados prestan servicios legales.
-- **[fiscalía interna de empresa](../../docs/glosarios/letra-f.md):** Equipo legal de una empresa.
-- **[gestión de casos](../../docs/glosarios/letra-g.md):** Forma de organizar los datos, documentos y tareas de cada caso.
-- **[gestión de riesgos del estudio](../../docs/glosarios/letra-g.md):** Medidas para evitar errores y reclamos en la oficina.
-- **[gestión del conocimiento](../../docs/glosarios/letra-g.md):** Forma de guardar y compartir lo que aprende el equipo.
-- **[honorarios](../../docs/glosarios/letra-h.md):** Pago que recibe un abogado por sus servicios.
-- **[indicador de desempeño](../../docs/glosarios/letra-i.md):** Medida que muestra qué tan bien funciona el estudio.
-- **[legal operations](../../docs/glosarios/letra-l.md):** Forma de organizar y mejorar la gestión del trabajo legal, con procesos y tecnología.
-- **[marketing jurídico](../../docs/glosarios/letra-m.md):** Forma de dar a conocer los servicios de un abogado respetando límites éticos.
-- **[modelo de cobro](../../docs/glosarios/letra-m.md):** Forma en que se calculan los honorarios, por hora, tarifa fija o por resultado.
-- **[pacto de cuota litis](../../docs/glosarios/letra-p.md):** Acuerdo en que el abogado cobra solo un porcentaje de lo que se gane en el juicio.
-- **[plazo procesal](../../docs/glosarios/letra-p.md):** Tiempo que la ley da para realizar un acto en el juicio, como apelar.
-- **[retainer](../../docs/glosarios/letra-r.md):** Pago periódico que el cliente hace para tener al abogado disponible.
-- **[socio y asociado](../../docs/glosarios/letra-s.md):** El socio es dueño o copropietario del estudio; el asociado trabaja allí sin ser dueño.
+- **[alegato ante tribunal superior](../../docs/glosarios/letra-a.md):** Exposición oral de los abogados ante los jueces que revisan una resolución.
+- **[alegato de clausura](../../docs/glosarios/letra-a.md):** Discurso final del abogado, que resume por qué el tribunal debe darle la razón.
+- **[audiencia remota](../../docs/glosarios/letra-a.md):** Audiencia en que uno o más participantes intervienen por videoconferencia.
+- **[audiencia telemática](../../docs/glosarios/letra-a.md):** Audiencia realizada por videollamada, en que las personas participan desde distintos lugares.
+- **[ayudas visuales](../../docs/glosarios/letra-a.md):** Imágenes, esquemas o planos que se usan en una audiencia para explicar mejor lo que se dice.
+- **[contraexamen](../../docs/glosarios/letra-c.md):** Las preguntas que el abogado de la otra parte hace al testigo para ponerlo a prueba.
+- **[credibilidad del testigo](../../docs/glosarios/letra-c.md):** Qué tan confiable resulta lo que cuenta una persona que declara.
+- **[examen de testigos](../../docs/glosarios/letra-e.md):** Preguntas que las partes hacen a quien declara en el juicio para que cuente lo que sabe.
+- **[examen directo](../../docs/glosarios/letra-e.md):** Es el interrogatorio con que una parte pregunta a su propio testigo para que cuente lo que sabe.
+- **[facilitación de conflictos](../../docs/glosarios/letra-f.md):** Guiar una conversación difícil para que las personas se escuchen y avancen hacia acuerdos.
+- **[impugnación de credibilidad](../../docs/glosarios/letra-i.md):** Intento de mostrar que lo que dijo un testigo no es confiable, por ejemplo porque antes dijo otra cosa.
+- **[incomunicación del testigo](../../docs/glosarios/letra-i.md):** Impedir que un testigo hable con otros testigos o se entere de lo que pasa en la audiencia antes de declarar.
+- **[mediación comunitaria](../../docs/glosarios/letra-m.md):** Ayuda de un tercero neutral para que vecinos o grupos conversen y resuelvan un conflicto cotidiano.
+- **[narrativa del caso](../../docs/glosarios/letra-n.md):** Contar los hechos de un caso como una historia coherente y clara.
+- **[negociación basada en intereses](../../docs/glosarios/letra-n.md):** Negociar atendiendo a lo que cada parte realmente necesita, no solo a lo que pide.
+- **[negociación distributiva](../../docs/glosarios/letra-n.md):** Negociación donde lo que gana una parte lo pierde la otra, como discutir solo el precio.
+- **[negociación integrativa](../../docs/glosarios/letra-n.md):** Negociación que busca soluciones que beneficien a ambas partes, descubriendo qué le importa a cada una.
+- **[objeción](../../docs/glosarios/letra-o.md):** Reclamo que hace un abogado en pleno juicio para impedir una pregunta o prueba que considera indebida.
+- **[oratoria forense](../../docs/glosarios/letra-o.md):** Arte de hablar en juicios y audiencias de manera clara, ordenada y convincente.
+- **[posición e interés](../../docs/glosarios/letra-p.md):** La posición es lo que alguien exige; el interés es la necesidad o razón que hay detrás.
+- **[pregunta abierta](../../docs/glosarios/letra-p.md):** Pregunta que deja al testigo explicar con sus propias palabras, como «¿qué ocurrió luego?».
+- **[pregunta cerrada](../../docs/glosarios/letra-p.md):** Pregunta que se responde con pocas palabras, como sí, no o un dato exacto.
+- **[relación de la causa](../../docs/glosarios/letra-r.md):** Resumen oral o escrito del caso que hace un funcionario ante la Corte antes de los alegatos.
+- **[teoría del caso](../../docs/glosarios/letra-t.md):** Es la historia coherente que cada parte presenta en el juicio sobre qué pasó, apoyada en las pruebas y en la ley.
+- **[vista de la causa](../../docs/glosarios/letra-v.md):** Audiencia en que una Corte escucha a los abogados antes de resolver un recurso.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 79-34. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 79-35, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 79-21. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 79-22, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Gestión judicial y de estudios](../../rutas/gestion-judicial.md)
-- [Abogado interno de empresa](../../rutas/abogado-in-house.md)
+- [Litigación](../../rutas/litigacion.md)
+- [Defensa penal](../../rutas/defensa-penal.md)
+- [Árbitro y mediador](../../rutas/arbitro-mediador.md)
+- [Abogado del Estado y defensa fiscal](../../rutas/abogado-del-estado.md)
+- [Derechos humanos y litigio de interés público](../../rutas/derechos-humanos.md)
+- [Comunicación y persuasión jurídica](../../rutas/comunicacion-persuasion.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

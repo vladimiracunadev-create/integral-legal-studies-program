@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 16 · Contratación pública, municipalidades, probidad y Contraloría
+# Módulo 16 · Derecho administrativo sancionador y responsabilidad del Estado
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,156 +16,147 @@
 
 ![Módulo 16](../../assets/modulos/modulo-16.svg)
 
-**Bloque B · Derecho público** · 22 clases (19 de contenido y 3 de cierre) · Clases 16-01–16-22 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 19 clases (16 de contenido y 3 de cierre) · Clases 16-01–16-19 · Jurisdicción principal: Chile
 
 [← Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 17 →](modulo-17.md)
 
 ## 🎯 Objetivo
 
-conocer la contratación del Estado, el régimen municipal y los controles de probidad.
+analizar la potestad sancionadora de la Administración y la responsabilidad patrimonial del Estado.
 
 ## 📖 De qué trata
 
-Lleva el Derecho público a la práctica: cómo contrata el Estado, cómo funcionan los municipios y cómo se protege la probidad. Enseña a seguir el camino del dinero y del poder público. Los casos son FICTICIOS y las reglas vigentes se verifican en la fuente oficial.
+Reúne dos consecuencias del actuar del Estado: la facultad de sancionar y el deber de reparar. Permite analizar si una sanción cumple sus garantías y si un daño puede dar lugar a indemnización. Se analiza con casos FICTICIOS y se remite a la fuente oficial para los textos vigentes.
 
-Este módulo reúne cuatro piezas que organizan el uso del poder y del dinero público: la contratación pública, las municipalidades, la probidad y la Contraloría. Comienza con los principios de la contratación pública (transparencia, competencia, igualdad de los oferentes), luego estudia la licitación pública y el trato directo como formas de elegir a quien contrata con el Estado, y sigue con la ejecución y el término de los contratos administrativos.
+Este módulo trata de dos caras de la misma moneda: cómo castiga la Administración y cómo responde el Estado cuando causa daño. Parte con la potestad sancionadora de la Administración y los límites que la rodean: legalidad, tipicidad, proporcionalidad, derecho a defensa y presunción de inocencia, que se trasladan, con matices, desde el Derecho penal.
 
-El tramo municipal explica qué es una municipalidad, qué funciones tiene y cómo se controlan sus actos, incluido el reclamo de ilegalidad municipal, y cómo se otorgan patentes, derechos y permisos locales. A continuación entra en la probidad: inhabilidades e incompatibilidades, nepotismo, y el uso de bienes y recursos públicos con fines particulares.
+Luego estudia las superintendencias y los órganos fiscalizadores, que son quienes aplican buena parte de las sanciones administrativas, y cómo se tramitan sus procedimientos. Una parte importante se dedica a las inspecciones, visitas y reuniones de fiscalización, y a las reuniones con organismos reguladores, que se ven desde la práctica y la conducta correcta del fiscalizado.
 
-Cierra con el control: la Contraloría General de la República y el juicio de cuentas, es decir, cómo se examina y se responde por la gestión de fondos. Sirve tanto a quien postula como proveedor del Estado, como a quien trabaja en un municipio o servicio y quiere actuar dentro de la ley.
+La segunda mitad analiza la responsabilidad del Estado: por actividad ilícita, por actividad lícita que produce un sacrificio especial, y la responsabilidad administrativa de los funcionarios. Sirve a quien estudia cómo se fiscaliza a las empresas reguladas, a quien trabaja en un servicio público y a quien reclama un daño causado por el Estado.
 
 ![Recorrido de las clases del módulo 16](../../assets/modulos/modulo-16-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Requiere Derecho administrativo general, que da el vocabulario de acto, procedimiento y control. También se relaciona con Orgánica del Estado, porque el presupuesto y la hacienda pública son su contexto.
+Parte de Derecho administrativo general, del que toma el acto administrativo, el procedimiento y el control judicial. Sin eso no se entiende qué es una sanción administrativa ni cómo se impugna.
 
-Es el módulo donde se aplica en concreto la idea de legalidad y control, y prepara a quienes seguirán con Transparencia y datos personales, con Derecho penal económico y de funcionarios públicos (delitos de cohecho y fraude), y con las áreas de compliance. Por eso se ubica después de lo administrativo general y antes de los sectores regulados.
+Es el paso previo a materias reguladas (sectores financieros, ambiente, consumo, competencia) del bloque de sectores regulados, y se conecta con Derecho penal, de donde provienen los principios que aquí se adaptan. También da herramientas para el módulo de Contratación pública y Contraloría, donde las responsabilidades de funcionarios son frecuentes.
 
 ## 🧰 Antes de empezar
 
-No necesitas saber de licitaciones. Tampoco es un módulo contable: se enfoca en reglas jurídicas, no en cálculos. Mira con atención los verbos que emplea cada norma (podrá, deberá, no podrá), porque marcan lo obligatorio, lo permitido y lo prohibido.
+No hace falta experiencia en fiscalización. Conviene tener claros dos conceptos de módulos anteriores: legalidad y debido proceso. Piensa en sanciones administrativas como multas, clausuras o amonestaciones, y en cómo se justifican.
 
-Cuida la ética desde el principio: se estudia la probidad para cumplirla, y los ejemplos son siempre FICTICIOS, sin referencias a casos o personas reales. Los textos exactos, montos y plazos se verifican en la fuente oficial al desarrollar cada clase.
+Para las clases prácticas sobre inspecciones y reuniones, el módulo enseña conductas ordenadas y respetuosas con la ley, nunca tácticas para ocultar información. Los ejemplos son FICTICIOS, y las normas concretas y los plazos se verifican en fuente oficial al desarrollar cada clase.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-16-01"></a>
-- **16-01 · [Principios de la contratación pública 📄](../clases/16/16-01.md)** — Presenta los principios que guían los contratos del Estado, como libre concurrencia, transparencia y estricta sujeción a las bases.  
-  <sub>[← 15-19](modulo-15.md#clase-15-19) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-02 →](#clase-16-02)</sub>
+- **16-01 · [Potestad sancionadora de la Administración 📄](../clases/16/16-01.md)** — Presenta la potestad de la Administración para sancionar y por qué requiere una habilitación legal expresa.  
+  <sub>[← 15-26](modulo-15.md#clase-15-26) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-02 →](#clase-16-02)</sub>
 <a id="clase-16-02"></a>
-- **16-02 · [Sistema de compras públicas y su portal 📄](../clases/16/16-02.md)** — Explica el sistema de compras públicas y su portal, y cómo participan en él proveedores y organismos.  
+- **16-02 · [Principios del Derecho administrativo sancionador 📄](../clases/16/16-02.md)** — Explica los principios que limitan la sanción administrativa, como proporcionalidad y debido proceso, y su relación con los principios penales.  
   <sub>[← 16-01](#clase-16-01) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-03 →](#clase-16-03)</sub>
 <a id="clase-16-03"></a>
-- **16-03 · [Licitación pública y trato directo 📄](../clases/16/16-03.md)** — Compara licitación pública y trato directo, y cuándo se puede usar cada uno.  
+- **16-03 · [Tipicidad y legalidad de las infracciones 📄](../clases/16/16-03.md)** — Enseña qué significan la tipicidad y la legalidad en las infracciones y por qué una sanción debe estar claramente prevista.  
   <sub>[← 16-02](#clase-16-02) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-04 →](#clase-16-04)</sub>
 <a id="clase-16-04"></a>
-- **16-04 · [Tribunal de Contratación Pública e impugnación de licitaciones 📄](../clases/16/16-04.md)** — Estudia el tribunal que revisa licitaciones y cómo se impugna una adjudicación, con un caso FICTICIO.  
+- **16-04 · [Procedimiento sancionatorio y garantías 📄](../clases/16/16-04.md)** — Recorre el procedimiento sancionatorio, sus etapas y garantías de defensa, con un caso FICTICIO.  
   <sub>[← 16-03](#clase-16-03) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-05 →](#clase-16-05)</sub>
 <a id="clase-16-05"></a>
-- **16-05 · [Ejecución y término de contratos administrativos 📄](../clases/16/16-05.md)** — Explica cómo se ejecutan y terminan los contratos administrativos, incluidas las prerrogativas de la Administración.  
+- **16-05 · [Superintendencias y órganos fiscalizadores 📄](../clases/16/16-05.md)** — Presenta las superintendencias y otros órganos fiscalizadores, qué controlan y cómo actúan.  
   <sub>[← 16-04](#clase-16-04) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-06 →](#clase-16-06)</sub>
 <a id="clase-16-06"></a>
-- **16-06 · [Contrato de obra pública y concesiones 📄](../clases/16/16-06.md)** — Presenta el contrato de obra pública y la concesión como formas de construir y operar infraestructura desde el punto de vista de la contratación del Estado: adjudicación, ejecución y término del contrato.  
+- **16-06 · [Control judicial de las sanciones 📄](../clases/16/16-06.md)** — Explica cómo se revisan judicialmente las sanciones administrativas y qué alcance tiene ese control.  
   <sub>[← 16-05](#clase-16-05) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-07 →](#clase-16-07)</sub>
 <a id="clase-16-07"></a>
-- **16-07 · [Municipalidades: organización y atribuciones 📄](../clases/16/16-07.md)** — Describe la organización y atribuciones de las municipalidades y su rol en el gobierno local.  
+- **16-07 · [Responsabilidad extracontractual del Estado 📄](../clases/16/16-07.md)** — Introduce la responsabilidad extracontractual del Estado y los criterios para exigir una indemnización.  
   <sub>[← 16-06](#clase-16-06) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-08 →](#clase-16-08)</sub>
 <a id="clase-16-08"></a>
-- **16-08 · [Alcalde y concejo municipal 📄](../clases/16/16-08.md)** — Estudia el papel del alcalde y del concejo municipal y cómo se reparten sus decisiones.  
+- **16-08 · [Falta de servicio 📄](../clases/16/16-08.md)** — Estudia la falta de servicio como fundamento de responsabilidad y cómo se prueba, con ejemplos FICTICIOS.  
   <sub>[← 16-07](#clase-16-07) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-09 →](#clase-16-09)</sub>
 <a id="clase-16-09"></a>
-- **16-09 · [Reclamo de ilegalidad municipal y control de los actos del municipio 📄](../clases/16/16-09.md)** — Enseña el reclamo de ilegalidad contra actos municipales y los controles sobre las decisiones del municipio.  
+- **16-09 · [Responsabilidad del Estado por actividad lícita y sacrificio especial 📄](../clases/16/16-09.md)** — Explica la responsabilidad por actividad lícita y el sacrificio especial, cuando el daño ocurre aunque el Estado actúe bien.  
   <sub>[← 16-08](#clase-16-08) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-10 →](#clase-16-10)</sub>
 <a id="clase-16-10"></a>
-- **16-10 · [Finanzas y patrimonio municipal 📄](../clases/16/16-10.md)** — Explica las finanzas y el patrimonio municipal y cómo se controlan los recursos locales.  
+- **16-10 · [Responsabilidad del Estado legislador y juez 📄](../clases/16/16-10.md)** — Revisa la posible responsabilidad del Estado por actos del legislador o de los jueces y los debates que plantea.  
   <sub>[← 16-09](#clase-16-09) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-11 →](#clase-16-11)</sub>
 <a id="clase-16-11"></a>
-- **16-11 · [Patentes, derechos y permisos municipales 📄](../clases/16/16-11.md)** — Revisa las patentes, derechos y permisos que otorgan los municipios y cómo se tramitan.  
+- **16-11 · [Responsabilidad administrativa de funcionarios 📄](../clases/16/16-11.md)** — Enseña la responsabilidad administrativa de funcionarios y los procedimientos para exigirla.  
   <sub>[← 16-10](#clase-16-10) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-12 →](#clase-16-12)</sub>
 <a id="clase-16-12"></a>
-- **16-12 · [Principio de probidad administrativa 📄](../clases/16/16-12.md)** — Estudia la probidad administrativa como principio exigible a quienes ejercen una función pública.  
+- **16-12 · [Reuniones y negociación con organismos reguladores y fiscalizadores 📄](../clases/16/16-12.md)** — Enseña a prepararse para una reunión con un organismo regulador o fiscalizador: qué pedir, qué documentar y cómo conducir una negociación dentro de la ley, con un caso FICTICIO.  
   <sub>[← 16-11](#clase-16-11) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-13 →](#clase-16-13)</sub>
 <a id="clase-16-13"></a>
-- **16-13 · [Inhabilidades e incompatibilidades 📄](../clases/16/16-13.md)** — Explica las inhabilidades e incompatibilidades y para qué existen en el ejercicio de cargos públicos.  
+- **16-13 · [Inspecciones, visitas y reuniones de fiscalización administrativa 📄](../clases/16/16-13.md)** — Explica cómo se desarrollan las inspecciones y visitas de fiscalización y qué derechos tiene la persona fiscalizada.  
   <sub>[← 16-12](#clase-16-12) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-14 →](#clase-16-14)</sub>
 <a id="clase-16-14"></a>
-- **16-14 · [Conflictos de intereses y declaraciones de patrimonio 📄](../clases/16/16-14.md)** — Enseña los conflictos de intereses y las declaraciones de patrimonio e intereses, como herramienta de prevención.  
+- **16-14 · [Investigación sumaria y sumario administrativo: declaraciones, cargos y descargos 📄](../clases/16/16-14.md)** — Estudia la investigación sumaria y el sumario administrativo, con declaraciones, cargos y descargos, y cómo defenderse.  
   <sub>[← 16-13](#clase-16-13) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-15 →](#clase-16-15)</sub>
 <a id="clase-16-15"></a>
-- **16-15 · [Contraloría General de la República 📄](../clases/16/16-15.md)** — Presenta la Contraloría General de la República, su rol de control de legalidad y sus facultades.  
+- **16-15 · [Reuniones con organismos reguladores: registro, transparencia y límites 📄](../clases/16/16-15.md)** — Se centra en el registro y la transparencia de esas reuniones y en los límites que existen, como la probidad; las reglas aplicables se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 16-14](#clase-16-14) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-16 →](#clase-16-16)</sub>
 <a id="clase-16-16"></a>
-- **16-16 · [Toma de razón y dictámenes 📄](../clases/16/16-16.md)** — Explica la toma de razón y los dictámenes, y el valor que tienen para la Administración.  
+- **16-16 · [Responsabilidad del Estado por la actuación del Ministerio Público: falta de servicio e indemnización 📄](../clases/16/16-16.md)** — Analiza qué estándar de responsabilidad se aplica por la actuación del Ministerio Público, cómo se relaciona con la falta de servicio y cuándo puede corresponder una indemnización; el estándar se verifica en la fuente oficial al desarrollar la clase.  
   <sub>[← 16-15](#clase-16-15) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-17 →](#clase-16-17)</sub>
 <a id="clase-16-17"></a>
-- **16-17 · [Juicio de cuentas y responsabilidad por la gestión de fondos 📄](../clases/16/16-17.md)** — Estudia el juicio de cuentas y la responsabilidad de quienes manejan fondos públicos.  
+- **16-17 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/16/16-17.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 16-16](#clase-16-16) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-18 →](#clase-16-18)</sub>
 <a id="clase-16-18"></a>
-- **16-18 · [Cabildos, audiencias públicas y sesiones del concejo municipal 📄](../clases/16/16-18.md)** — Explica cómo funcionan cabildos, audiencias públicas y sesiones del concejo, y cómo participar en ellos.  
+- **16-18 · [Evaluación aplicada 📄](../clases/16/16-18.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 16-17](#clase-16-17) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-19 →](#clase-16-19)</sub>
 <a id="clase-16-19"></a>
-- **16-19 · [Nepotismo y uso de bienes y recursos públicos con fines particulares: probidad y control 📄](../clases/16/16-19.md)** — Analiza el nepotismo y el uso de bienes y recursos públicos con fines particulares, y los controles que existen.  
-  <sub>[← 16-18](#clase-16-18) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-20 →](#clase-16-20)</sub>
-<a id="clase-16-20"></a>
-- **16-20 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/16/16-20.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 16-19](#clase-16-19) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-21 →](#clase-16-21)</sub>
-<a id="clase-16-21"></a>
-- **16-21 · [Evaluación aplicada 📄](../clases/16/16-21.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 16-20](#clase-16-20) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-22 →](#clase-16-22)</sub>
-<a id="clase-16-22"></a>
-- **16-22 · [Integración y control de vigencia 📄](../clases/16/16-22.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 16-21](#clase-16-21) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [17-01 →](modulo-17.md#clase-17-01)</sub>
+- **16-19 · [Integración y control de vigencia 📄](../clases/16/16-19.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 16-18](#clase-16-18) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [17-01 →](modulo-17.md#clase-17-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Licitación pública
+### Potestad sancionadora
 
-Es el procedimiento en que el Estado invita a competir a los interesados y elige la mejor oferta con criterios conocidos de antemano. Imagina un concurso FICTICIO con bases públicas: todos compiten con las mismas reglas.
+Es la facultad de la Administración de imponer sanciones por infracciones a normas que fiscaliza. Como un árbitro FICTICIO que sanciona faltas, pero solo las previstas en el reglamento y con derecho a defensa.
 
-### Trato directo
+### Tipicidad en lo administrativo
 
-Es una excepción: el Estado contrata sin licitar, solo en casos que la norma permite y que deben justificarse. No es un atajo para evitar competir.
+La conducta sancionable debe estar descrita en la norma con suficiente claridad. Se aplica con más flexibilidad que en lo penal, pero no desaparece.
 
-### Probidad administrativa
+### Proporcionalidad
 
-Es conducir la función pública con honestidad y preferencia por el interés general sobre el particular. Incluye evitar conflictos de interés.
+La sanción debe guardar relación con la gravedad de la infracción y las circunstancias del caso. Una multa desproporcionada puede impugnarse.
 
-### Municipalidad
+### Responsabilidad extracontractual del Estado
 
-Es el órgano local que administra la comuna y presta servicios a la comunidad. Tiene funciones propias, patrimonio y controles específicos.
+Es la obligación de reparar daños que causa la actividad del Estado fuera de un contrato. Exige analizar el hecho, el daño y la relación causal con el órgano.
 
-### Contraloría y juicio de cuentas
+### Sacrificio especial
 
-La Contraloría controla la legalidad de los actos y examina la gestión de fondos públicos. El juicio de cuentas busca determinar responsabilidades por pérdidas o mal uso.
+Aun cuando el Estado actúe de forma lícita, puede deber una reparación si un particular soporta una carga que los demás no soportan. Es una idea de igualdad ante las cargas públicas.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Pensar que la licitación es solo papeleo | Es una garantía de igualdad y de buen uso de recursos públicos. |
-| Usar el trato directo por comodidad | Solo procede en los casos que la norma autoriza, con fundamento escrito. |
-| Creer que el municipio es completamente autónomo | Está sujeto a la ley y al control de la Contraloría y de los tribunales. |
-| Confundir probidad con no cometer delitos | La probidad exige más: evitar conflictos de interés y actuar con imparcialidad. |
-| Dar por segura la vigencia de un monto o umbral | Los montos y umbrales se verifican en la fuente oficial vigente. |
-| Ignorar el plazo del reclamo de ilegalidad | Los plazos son breves y se verifican al preparar el caso. |
+| Pensar que la sanción administrativa no exige defensa | Se rige por garantías de debido proceso, que se adaptan al ámbito administrativo. |
+| Confundir sanción administrativa con pena | Tienen órganos, procedimientos y fines distintos, aunque comparten principios. |
+| Creer que el Estado nunca responde si actúa conforme a la ley | Puede deber reparación por sacrificios especiales y por daños de su actividad. |
+| Pensar que la responsabilidad del funcionario y la del Estado son lo mismo | Son regímenes distintos que pueden coexistir. |
+| Recibir una fiscalización sin preparación | Conviene saber qué se puede pedir, qué debe entregarse y cómo registrar lo que ocurre. |
+| Impugnar fuera de plazo | Los plazos son breves; se verifican en la fuente oficial al preparar el caso. |
 
 ## ✅ Al terminar podrás
 
-- Explicarás los principios de la contratación pública y por qué importan.
-- Distinguirás licitación pública, licitación privada y trato directo.
-- Seguirás el ciclo de un contrato administrativo desde su adjudicación hasta su término.
-- Describirás las funciones de la municipalidad y la vía para reclamar sus actos.
-- Reconocerás inhabilidades, incompatibilidades y conflictos de interés en un caso ficticio.
-- Explicarás el rol de la Contraloría y del juicio de cuentas.
+- Explicarás los límites de la potestad sancionadora de la Administración.
+- Analizarás la tipicidad y proporcionalidad de una sanción administrativa ficticia.
+- Identificarás las funciones de las superintendencias y órganos fiscalizadores.
+- Distinguirás la responsabilidad del Estado por actividad ilícita y por actividad lícita.
+- Diferenciarás responsabilidad del Estado y responsabilidad de funcionarios.
+- Prepararás con orden una visita de fiscalización o una reunión con un regulador.
 
 ## 📚 Cómo estudiar el módulo
 
-Haz un esquema del ciclo de contratación: necesidad, bases, publicación, ofertas, evaluación, adjudicación, contrato, ejecución, término. Luego avanza por las clases agregando a cada etapa los riesgos y los controles.
+Haz una tabla comparando sanción penal y sanción administrativa en cinco puntos: órgano, principios, procedimiento, finalidad y recursos. Luego trabaja con un caso FICTICIO: una empresa inventada recibe una fiscalización. Escribe qué documentos debe tener ordenados, qué derecho tiene, cómo se levanta un acta y qué recursos hay.
 
-Para probidad, practica con una lista de situaciones FICTICIAS (un funcionario inventado que contrata a un pariente, otro que usa un vehículo fiscal para un viaje personal) y decide en cada una qué norma se afectaría y qué control actuaría. En el laboratorio verás ejemplos guiados, y la evaluación de cierre comprueba que distingues licitación, trato directo y probidad. Consulta siempre las fuentes oficiales y anota la fecha de consulta.
+En el tramo de responsabilidad, analiza dos casos ficticios (uno de daño por falta de servicio y otro de sacrificio especial) con la secuencia hecho-daño-causalidad. En el laboratorio repetirás estos ejercicios; con la evaluación de cierre comprobarás que puedes distinguir ambos tipos de responsabilidad. Verifica las normas en fuente oficial con fecha de consulta.
 
 ## 🏛️ Fuentes del módulo
 
@@ -173,11 +164,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Contraloría General de la República](https://www.contraloria.cl) | Dictámenes, control y juicio de cuentas. |
-| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Normas oficiales de contratación y municipalidades. |
-| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Transparencia activa y acceso a la información sobre la gestión de los organismos públicos, incluida su contratación; el portal de compras públicas se verifica en la fuente oficial. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales que conocen reclamos municipales. |
-| [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación oficial de normas y decretos que afectan la contratación y los municipios. |
+| [Contraloría General de la República](https://www.contraloria.cl) | Control de legalidad y responsabilidad administrativa. |
+| [Consejo de Defensa del Estado](https://www.cde.cl) | Representación y defensa del Estado en demandas de responsabilidad. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Normas oficiales sobre procedimiento sancionador. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales que revisan sanciones y responsabilidad del Estado. |
+| [Comisión para el Mercado Financiero](https://www.cmfchile.cl) | Ejemplo de órgano fiscalizador con procedimiento sancionatorio público. |
 
 ## 🔗 Dónde encaja
 
@@ -185,7 +176,7 @@ Este módulo pertenece al [bloque B](../bloques/B/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 14 · Derecho administrativo general](modulo-14.md)
+- [Módulo 15 · Derecho administrativo general](modulo-15.md)
 
 ## 📚 Clases
 
@@ -193,156 +184,147 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 16-01 | [Principios de la contratación pública](../clases/16/16-01.md) | contenido | borrador |
-| 16-02 | [Sistema de compras públicas y su portal](../clases/16/16-02.md) | contenido | borrador |
-| 16-03 | [Licitación pública y trato directo](../clases/16/16-03.md) | contenido | borrador |
-| 16-04 | [Tribunal de Contratación Pública e impugnación de licitaciones](../clases/16/16-04.md) | contenido | borrador |
-| 16-05 | [Ejecución y término de contratos administrativos](../clases/16/16-05.md) | contenido | borrador |
-| 16-06 | [Contrato de obra pública y concesiones](../clases/16/16-06.md) | contenido | borrador |
-| 16-07 | [Municipalidades: organización y atribuciones](../clases/16/16-07.md) | contenido | borrador |
-| 16-08 | [Alcalde y concejo municipal](../clases/16/16-08.md) | contenido | borrador |
-| 16-09 | [Reclamo de ilegalidad municipal y control de los actos del municipio](../clases/16/16-09.md) | contenido | borrador |
-| 16-10 | [Finanzas y patrimonio municipal](../clases/16/16-10.md) | contenido | borrador |
-| 16-11 | [Patentes, derechos y permisos municipales](../clases/16/16-11.md) | contenido | borrador |
-| 16-12 | [Principio de probidad administrativa](../clases/16/16-12.md) | contenido | borrador |
-| 16-13 | [Inhabilidades e incompatibilidades](../clases/16/16-13.md) | contenido | borrador |
-| 16-14 | [Conflictos de intereses y declaraciones de patrimonio](../clases/16/16-14.md) | contenido | borrador |
-| 16-15 | [Contraloría General de la República](../clases/16/16-15.md) | contenido | borrador |
-| 16-16 | [Toma de razón y dictámenes](../clases/16/16-16.md) | contenido | borrador |
-| 16-17 | [Juicio de cuentas y responsabilidad por la gestión de fondos](../clases/16/16-17.md) | contenido | borrador |
-| 16-18 | [Cabildos, audiencias públicas y sesiones del concejo municipal](../clases/16/16-18.md) | contenido | borrador |
-| 16-19 | [Nepotismo y uso de bienes y recursos públicos con fines particulares: probidad y control](../clases/16/16-19.md) | contenido | borrador |
-| 16-20 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/16/16-20.md) | cierre | borrador |
-| 16-21 | [Evaluación aplicada](../clases/16/16-21.md) | cierre | borrador |
-| 16-22 | [Integración y control de vigencia](../clases/16/16-22.md) | cierre | borrador |
+| 16-01 | [Potestad sancionadora de la Administración](../clases/16/16-01.md) | contenido | borrador |
+| 16-02 | [Principios del Derecho administrativo sancionador](../clases/16/16-02.md) | contenido | borrador |
+| 16-03 | [Tipicidad y legalidad de las infracciones](../clases/16/16-03.md) | contenido | borrador |
+| 16-04 | [Procedimiento sancionatorio y garantías](../clases/16/16-04.md) | contenido | borrador |
+| 16-05 | [Superintendencias y órganos fiscalizadores](../clases/16/16-05.md) | contenido | borrador |
+| 16-06 | [Control judicial de las sanciones](../clases/16/16-06.md) | contenido | borrador |
+| 16-07 | [Responsabilidad extracontractual del Estado](../clases/16/16-07.md) | contenido | borrador |
+| 16-08 | [Falta de servicio](../clases/16/16-08.md) | contenido | borrador |
+| 16-09 | [Responsabilidad del Estado por actividad lícita y sacrificio especial](../clases/16/16-09.md) | contenido | borrador |
+| 16-10 | [Responsabilidad del Estado legislador y juez](../clases/16/16-10.md) | contenido | borrador |
+| 16-11 | [Responsabilidad administrativa de funcionarios](../clases/16/16-11.md) | contenido | borrador |
+| 16-12 | [Reuniones y negociación con organismos reguladores y fiscalizadores](../clases/16/16-12.md) | contenido | borrador |
+| 16-13 | [Inspecciones, visitas y reuniones de fiscalización administrativa](../clases/16/16-13.md) | contenido | borrador |
+| 16-14 | [Investigación sumaria y sumario administrativo: declaraciones, cargos y descargos](../clases/16/16-14.md) | contenido | borrador |
+| 16-15 | [Reuniones con organismos reguladores: registro, transparencia y límites](../clases/16/16-15.md) | contenido | borrador |
+| 16-16 | [Responsabilidad del Estado por la actuación del Ministerio Público: falta de servicio e indemnización](../clases/16/16-16.md) | contenido | borrador |
+| 16-17 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/16/16-17.md) | cierre | borrador |
+| 16-18 | [Evaluación aplicada](../clases/16/16-18.md) | cierre | borrador |
+| 16-19 | [Integración y control de vigencia](../clases/16/16-19.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
-108 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
+101 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
 
-- **[acto exento de toma de razón](../../docs/glosarios/letra-a.md):** Acto que no necesita revisión previa de la Contraloría.
-- **[adjudicación](../../docs/glosarios/letra-a.md):** La decisión de entregar el contrato a la oferta elegida.
-- **[alcalde](../../docs/glosarios/letra-a.md):** La autoridad máxima de la municipalidad, elegida por la comunidad.
-- **[asunto litigioso](../../docs/glosarios/letra-a.md):** Conflicto que está en manos de los tribunales.
-- **[audiencia pública](../../docs/glosarios/letra-a.md):** Instancia abierta para que las autoridades escuchen a la comunidad o a interesados.
-- **[bases de licitación](../../docs/glosarios/letra-b.md):** El documento que explica las reglas del concurso para elegir al proveedor del Estado.
-- **[bases de un concurso](../../docs/glosarios/letra-b.md):** Documento que fija las reglas de un concurso concreto.
-- **[beneficiario final](../../docs/glosarios/letra-b.md):** La persona natural que realmente controla o se beneficia de una sociedad.
-- **[cabildo](../../docs/glosarios/letra-c.md):** El gobierno de una ciudad en la época colonial.
-- **[capital propio tributario](../../docs/glosarios/letra-c.md):** Patrimonio de un negocio calculado según las reglas tributarias; sirve de base para la patente.
-- **[caución](../../docs/glosarios/letra-c.md):** Garantía para asegurar que una obligación se cumplirá.
-- **[concejal](../../docs/glosarios/letra-c.md):** Persona elegida para integrar el concejo municipal.
-- **[concejo municipal](../../docs/glosarios/letra-c.md):** El grupo de concejales que fiscaliza al alcalde y aprueba decisiones clave del municipio.
-- **[concesión de obra pública](../../docs/glosarios/letra-c.md):** Que un privado construye y opera una obra pública y se paga con su uso.
-- **[concesión de servicio público](../../docs/glosarios/letra-c.md):** Autorización del Estado a un particular para prestar un servicio público bajo ciertas reglas.
-- **[conflicto de intereses](../../docs/glosarios/letra-c.md):** Cuando el interés personal de un funcionario puede influir en una decisión pública que debe tomar.
-- **[consejo de la sociedad civil](../../docs/glosarios/letra-c.md):** Instancia en que organizaciones ciudadanas opinan ante un órgano público.
+- **[acción de repetición](../../docs/glosarios/letra-a.md):** El derecho del Estado a cobrar al funcionario lo que pagó por un daño que causó.
+- **[acta de fiscalización](../../docs/glosarios/letra-a.md):** Documento donde el fiscalizador anota lo que constató.
+- **[agotamiento de la vía administrativa](../../docs/glosarios/letra-a.md):** Terminar los recursos que se pueden o deben presentar ante la propia Administración antes de ir al juez.
+- **[anormalidad del daño](../../docs/glosarios/letra-a.md):** Daño que supera lo que todos deben tolerar por vivir en sociedad.
+- **[arbitrariedad](../../docs/glosarios/letra-a.md):** Decidir sin razón o justificación, aunque se tenga poder para hacerlo.
+- **[arbitrariedad e ilegalidad](../../docs/glosarios/letra-a.md):** Actuar sin razón suficiente, por capricho, o contra la norma.
+- **[autoevaluación](../../docs/glosarios/letra-a.md):** Juzgar el propio trabajo con criterios claros.
+- **[cargas públicas](../../docs/glosarios/letra-c.md):** Costos u obligaciones que la vida en sociedad impone a las personas.
+- **[caso fortuito o fuerza mayor](../../docs/glosarios/letra-c.md):** Es un hecho imprevisible e imposible de resistir, como un terremoto.
+- **[circular administrativa](../../docs/glosarios/letra-c.md):** Indicación general de un órgano sobre cómo interpretar o cumplir las reglas.
+- **[circunstancias modificatorias de la sanción](../../docs/glosarios/letra-c.md):** Hechos que hacen más leve o más severa la sanción.
+- **[cita cruzada](../../docs/glosarios/letra-c.md):** Aplicar una regla que existe, pero en una materia donde no rige.
+- **[clausura](../../docs/glosarios/letra-c.md):** El cierre de un local o actividad por incumplir normas.
+- **[colaboración reglamentaria](../../docs/glosarios/letra-c.md):** El reglamento completa detalles de una infracción que la ley describe en lo esencial.
+- **[compromiso presupuestario](../../docs/glosarios/letra-c.md):** Decisión que reserva parte del presupuesto para una obligación que habrá que pagar.
+- **[contaminación temporal](../../docs/glosarios/letra-c.md):** Usar para un caso una versión de la norma que no le corresponde por la fecha.
 - **[contraejemplo](../../docs/glosarios/letra-c.md):** Un caso que demuestra que una afirmación general falla.
-- **[Contralor General de la República](../../docs/glosarios/letra-c.md):** La máxima autoridad de la Contraloría.
-- **[Contraloría General de la República](../../docs/glosarios/letra-c.md):** El organismo que controla que los actos del Estado respeten la ley y que revisa el uso de los dineros públicos.
-- **[contratación pública](../../docs/glosarios/letra-c.md):** Compra de bienes o contratación de servicios por organismos del Estado.
-- **[contrato administrativo](../../docs/glosarios/letra-c.md):** Contrato en que una de las partes es un organismo del Estado para cumplir fines públicos.
-- **[control de legalidad](../../docs/glosarios/letra-c.md):** Revisar que un acto respete el derecho, sin juzgar si fue conveniente.
-- **[control de vigencia](../../docs/glosarios/letra-c.md):** Comprobar si un texto rige, en qué versión y desde cuándo.
-- **[convenio marco](../../docs/glosarios/letra-c.md):** Un acuerdo previo con proveedores para que los organismos compren de un catálogo.
-- **[cuentadante](../../docs/glosarios/letra-c.md):** Quien debe rendir cuenta del manejo de fondos o bienes públicos.
-- **[dato sensible](../../docs/glosarios/letra-d.md):** Información personal delicada, como la salud o las creencias, con protección reforzada.
-- **[declaración de intereses y patrimonio](../../docs/glosarios/letra-d.md):** Documento donde una autoridad informa sus bienes y relaciones para prevenir conflictos.
-- **[declaración jurada](../../docs/glosarios/letra-d.md):** Documento en que alguien afirma algo bajo su responsabilidad.
-- **[decreto alcaldicio](../../docs/glosarios/letra-d.md):** Decisión formal del alcalde.
-- **[déficit presupuestario](../../docs/glosarios/letra-d.md):** Cuando los ingresos no alcanzan para cubrir los gastos.
-- **[dictamen](../../docs/glosarios/letra-d.md):** Opinión formal de la Contraloría sobre cómo interpretar la ley para los organismos públicos.
-- **[Dirección de Compras Públicas](../../docs/glosarios/letra-d.md):** El organismo que administra el sistema de compras del Estado.
-- **[efecto devolutivo](../../docs/glosarios/letra-e.md):** La apelación la revisa un tribunal superior, pero lo resuelto igual puede cumplirse entretanto.
-- **[equilibrio financiero del contrato](../../docs/glosarios/letra-e.md):** Mantener la relación original entre lo que cada parte da y recibe.
-- **[estado diario](../../docs/glosarios/letra-e.md):** Lista diaria de resoluciones que sirve como forma de notificación.
-- **[etiqueta temática](../../docs/glosarios/letra-e.md):** Palabra clave que permite reunir materiales de temas cruzados.
-- **[examen de cuentas](../../docs/glosarios/letra-e.md):** Revisión de que los gastos rendidos sean legales y estén respaldados.
-- **[fecha del hecho](../../docs/glosarios/letra-f.md):** Cuándo ocurrió lo que se juzga.
-- **[fiscal judicial](../../docs/glosarios/letra-f.md):** Funcionario del Poder Judicial que informa a las cortes en ciertos asuntos; no decide.
-- **[Fondo Común Municipal](../../docs/glosarios/letra-f.md):** Mecanismo que redistribuye recursos entre las comunas.
-- **[fraccionamiento de compras](../../docs/glosarios/letra-f.md):** Dividir una compra en partes para esquivar el procedimiento que correspondía.
-- **[funcionario público](../../docs/glosarios/letra-f.md):** Persona que trabaja para el Estado y se rige por reglas especiales.
-- **[funciones municipales compartidas](../../docs/glosarios/letra-f.md):** Tareas que la municipalidad puede desarrollar junto con otros organismos.
-- **[funciones municipales privativas](../../docs/glosarios/letra-f.md):** Tareas que le corresponden exclusivamente a la municipalidad en su comuna.
-- **[fundamento](../../docs/glosarios/letra-f.md):** La razón que justifica algo, como un derecho o una decisión.
-- **[garantía de fiel cumplimiento](../../docs/glosarios/letra-g.md):** Un respaldo para asegurar que el contratista cumplirá lo prometido.
-- **[garantía de seriedad de la oferta](../../docs/glosarios/letra-g.md):** Un respaldo que deja el oferente para asegurar que mantendrá su oferta.
-- **[gobierno regional](../../docs/glosarios/letra-g.md):** El gobierno de una región, formado por el gobernador y el consejo regional.
-- **[inadmisibilidad de la oferta](../../docs/glosarios/letra-i.md):** Dejar fuera una oferta porque no cumple lo exigido.
-- **[incompatibilidad de normas](../../docs/glosarios/letra-i.md):** Que dos reglas no puedan aplicarse al mismo caso sin contradecirse.
-- **[inhabilidad e incompatibilidad](../../docs/glosarios/letra-i.md):** Impedimentos para ocupar un cargo o ejercer a la vez ciertas actividades.
-- **[inhabilidad para contratar](../../docs/glosarios/letra-i.md):** Impedimento legal para que ciertas personas o empresas contraten con el Estado.
-- **[insistencia del Congreso](../../docs/glosarios/letra-i.md):** Nueva aprobación de las Cámaras frente a una objeción, con mayoría reforzada.
-- **[inspector fiscal](../../docs/glosarios/letra-i.md):** Funcionario que supervisa que un contratista o concesionario cumpla el contrato.
+- **[control de mérito](../../docs/glosarios/letra-c.md):** Revisar si una decisión fue conveniente u oportuna, no solo si fue legal.
+- **[control judicial de actos administrativos](../../docs/glosarios/letra-c.md):** Revisión por un tribunal de lo decidido por la autoridad.
+- **[daño antijurídico](../../docs/glosarios/letra-d.md):** Perjuicio que la persona no tiene el deber de soportar.
+- **[debido procedimiento sancionatorio](../../docs/glosarios/letra-d.md):** Antes de sancionar hay que seguir pasos que permitan defenderse.
+- **[decaimiento del procedimiento](../../docs/glosarios/letra-d.md):** Cuando la demora excesiva vacía de sentido el procedimiento.
+- **[deferencia técnica](../../docs/glosarios/letra-d.md):** Respeto del juez por el juicio especializado de la autoridad.
+- **[demanda de indemnización contra el Fisco](../../docs/glosarios/letra-d.md):** Juicio para pedir al Estado compensación por un daño.
+- **[descargos](../../docs/glosarios/letra-d.md):** La respuesta con que la persona acusada se defiende de los cargos.
+- **[disparador de actualización](../../docs/glosarios/letra-d.md):** Un suceso que obliga a volver a revisar lo concluido.
+- **[ejecutoriedad](../../docs/glosarios/letra-e.md):** Posibilidad de que la autoridad haga cumplir su acto sin pedir antes permiso a un juez.
+- **[error injustificado](../../docs/glosarios/letra-e.md):** Equivocación que no tiene explicación razonable.
+- **[falta de servicio](../../docs/glosarios/letra-f.md):** Cuando un organismo público no actuó, lo hizo mal o tarde, y eso causó daño.
+- **[falta personal del funcionario](../../docs/glosarios/letra-f.md):** Error o abuso propio del funcionario, más allá del mal funcionamiento del servicio.
+- **[fiscalización](../../docs/glosarios/letra-f.md):** Control que hace la autoridad para comprobar que se cumple la ley.
+- **[formulación de cargos](../../docs/glosarios/letra-f.md):** El paso en que el organismo comunica por escrito qué infracción le imputa a la persona.
+- **[gestión de interés particular](../../docs/glosarios/letra-g.md):** Hablar con una autoridad para favorecer un interés privado, aunque no se cobre por ello.
+- **[gestor de intereses particulares](../../docs/glosarios/letra-g.md):** Persona que sin cobrar promueve intereses privados ante autoridades.
+- **[graduación de la sanción](../../docs/glosarios/letra-g.md):** Decidir cuánto castigar según la gravedad del caso.
+- **[gravedad de un defecto](../../docs/glosarios/letra-g.md):** Cuánto afecta un error a la conclusión.
+- **[imputación (en la teoría del Derecho)](../../docs/glosarios/letra-i.md):** El lazo que la norma pone entre una condición y su consecuencia.
+- **[inconstitucionalidad](../../docs/glosarios/letra-i.md):** La contradicción de una norma con la Constitución, que un órgano competente puede declarar.
+- **[inculpado](../../docs/glosarios/letra-i.md):** Persona a quien se le formulan cargos en un procedimiento; todavía no está declarada culpable.
+- **[infracción administrativa](../../docs/glosarios/letra-i.md):** Una falta a la ley que se castiga por un organismo público y no por un tribunal penal.
+- **[instrucción administrativa](../../docs/glosarios/letra-i.md):** Una orden interna de un jefe sobre cómo deben actuar los funcionarios.
+- **[instructor del procedimiento](../../docs/glosarios/letra-i.md):** Quien investiga y propone, distinto idealmente de quien sanciona.
 - **[integración del Derecho](../../docs/glosarios/letra-i.md):** Llenar un vacío cuando no hay regla para un caso.
-- **[interés general](../../docs/glosarios/letra-i.md):** Lo que conviene a la comunidad en su conjunto.
-- **[juicio de cuentas](../../docs/glosarios/letra-j.md):** El juicio donde se revisa si quien administró fondos públicos los manejó bien.
-- **[jurisprudencia administrativa](../../docs/glosarios/letra-j.md):** Criterios que fijan los dictámenes de la Contraloría y otros órganos.
-- **[licitación desierta](../../docs/glosarios/letra-l.md):** Licitación que termina sin ganador porque no hubo ofertas útiles.
-- **[licitación privada](../../docs/glosarios/letra-l.md):** Concurso restringido a algunos invitados para contratar con el Estado.
-- **[licitación pública](../../docs/glosarios/letra-l.md):** Procedimiento abierto en que el Estado invita a competir para contratar al mejor oferente.
-- **[mandato especial de administración de valores](../../docs/glosarios/letra-m.md):** Encargo a un tercero para que administre las inversiones de una autoridad sin que ella intervenga.
-- **[mayoría absoluta](../../docs/glosarios/letra-m.md):** Más de la mitad del total que sirve de base para contar.
+- **[investigación sumaria](../../docs/glosarios/letra-i.md):** Procedimiento disciplinario breve para aclarar una posible falta de un funcionario.
+- **[irretroactividad de la sanción](../../docs/glosarios/letra-i.md):** Que no se puede castigar con una norma dictada después de la conducta.
+- **[ius puniendi en sede administrativa](../../docs/glosarios/letra-i.md):** El poder del Estado para castigar, por delitos o infracciones.
+- **[legalidad](../../docs/glosarios/letra-l.md):** Actuar conforme a la ley y solo cuando ella lo permite.
+- **[limitación de un derecho](../../docs/glosarios/letra-l.md):** Norma que recorta o condiciona el ejercicio de un derecho.
+- **[lobbista](../../docs/glosarios/letra-l.md):** Persona que cobra por influir en decisiones de autoridades a favor de un interés.
+- **[medida correctiva](../../docs/glosarios/letra-m.md):** Orden de arreglar una situación irregular.
+- **[medida disciplinaria](../../docs/glosarios/letra-m.md):** Sanción al funcionario por incumplir sus deberes.
 - **[medida disciplinaria de destitución](../../docs/glosarios/letra-m.md):** La sanción más grave a un funcionario: sacarlo de su cargo.
-- **[municipalidad](../../docs/glosarios/letra-m.md):** El gobierno local de una comuna, con alcalde y concejo, que atiende necesidades de sus vecinos.
-- **[nepotismo](../../docs/glosarios/letra-n.md):** Favorecer a parientes al repartir cargos o beneficios.
-- **[notable abandono de deberes](../../docs/glosarios/letra-n.md):** Incumplimiento muy grave de las obligaciones del cargo, que permite remover a ciertas autoridades.
-- **[obra pública](../../docs/glosarios/letra-o.md):** Construcción de infraestructura para uso de la comunidad, como un puente o una carretera.
-- **[oferente](../../docs/glosarios/letra-o.md):** La persona o empresa que presenta una oferta en una licitación.
-- **[orden de compra](../../docs/glosarios/letra-o.md):** Documento con que se formaliza un pedido de bienes o servicios.
-- **[ordenanza](../../docs/glosarios/letra-o.md):** Un conjunto de reglas sobre una materia u organismo.
-- **[ordenanza municipal](../../docs/glosarios/letra-o.md):** Una norma local dictada por el municipio que rige en su comuna.
-- **[pasivo contingente](../../docs/glosarios/letra-p.md):** Deuda que podría llegar a existir según lo que ocurra, como una demanda pendiente.
-- **[patente comercial](../../docs/glosarios/letra-p.md):** La autorización y pago local para ejercer un negocio en la comuna.
+- **[medida provisional sancionatoria](../../docs/glosarios/letra-m.md):** Medida urgente para evitar daños mientras se investiga.
+- **[ministro de fe fiscalizador](../../docs/glosarios/letra-m.md):** Funcionario cuyos hechos constatados gozan de especial credibilidad.
+- **[motivación](../../docs/glosarios/letra-m.md):** Las razones de hecho y de derecho que justifican una decisión.
+- **[multa administrativa](../../docs/glosarios/letra-m.md):** Una sanción en dinero que impone un organismo público.
+- **[nexo causal estatal](../../docs/glosarios/letra-n.md):** La conexión entre la actuación del Estado y el daño.
+- **[non bis in idem](../../docs/glosarios/letra-n.md):** Nadie debe ser castigado dos veces por el mismo hecho.
+- **[norma de remisión](../../docs/glosarios/letra-n.md):** Regla que envía a otra para completar su contenido.
 - **[pendiente de verificar](../../docs/glosarios/letra-p.md):** Un dato que no se pudo comprobar y se declara así.
-- **[plan regulador comunal](../../docs/glosarios/letra-p.md):** El plan que define cómo se pueden usar los terrenos de una comuna.
-- **[plazo fatal](../../docs/glosarios/letra-p.md):** Plazo que, una vez vencido, hace perder la posibilidad de actuar.
-- **[presunción de sustracción](../../docs/glosarios/letra-p.md):** Si faltan fondos o bienes sin justificar, puede presumirse que fueron sustraídos.
-- **[probidad](../../docs/glosarios/letra-p.md):** Actuar con honradez y anteponer el interés público al propio.
-- **[probidad administrativa](../../docs/glosarios/letra-p.md):** El deber de los funcionarios de actuar con honestidad, anteponiendo el interés general al personal.
-- **[recepción del Derecho](../../docs/glosarios/letra-r.md):** Cuando un derecho pasa a usarse en otro tiempo o lugar.
-- **[Registro de Proveedores del Estado](../../docs/glosarios/letra-r.md):** Lista oficial electrónica de quienes pueden contratar con el Estado.
-- **[reintegro de fondos](../../docs/glosarios/letra-r.md):** Devolver dinero recibido o usado indebidamente.
-- **[rendición de cuentas](../../docs/glosarios/letra-r.md):** Informar y probar cómo se usaron los recursos recibidos.
-- **[reparo de cuentas](../../docs/glosarios/letra-r.md):** Objeción formal a una cuenta, que da inicio a un juicio; no es una condena.
-- **[resciliación](../../docs/glosarios/letra-r.md):** Acuerdo de las dos partes para dejar sin efecto un contrato.
-- **[resolución](../../docs/glosarios/letra-r.md):** Decisión escrita de un juez o de una autoridad.
+- **[pérdida de oportunidad](../../docs/glosarios/letra-p.md):** Daño que consiste en haber perdido la posibilidad de un resultado mejor.
+- **[plan de cumplimiento](../../docs/glosarios/letra-p.md):** Conjunto de acciones que un fiscalizado propone para corregir sus incumplimientos.
+- **[potestad](../../docs/glosarios/letra-p.md):** Un poder reconocido por el Derecho para producir efectos sobre otros sin pedirles permiso.
+- **[potestad discrecional](../../docs/glosarios/letra-p.md):** Margen que la ley da a la autoridad para elegir entre opciones, sin permitirle actuar a su antojo.
+- **[potestad sancionadora](../../docs/glosarios/letra-p.md):** La facultad de la Administración de aplicar castigos, como multas, por incumplir las normas.
+- **[premisa oculta](../../docs/glosarios/letra-p.md):** Supuesto que un argumento o pregunta da por cierto sin decirlo.
+- **[prescripción de la sanción](../../docs/glosarios/letra-p.md):** El paso del tiempo que extingue la posibilidad de castigar o de cobrar la sanción.
+- **[presunción de inocencia administrativa](../../docs/glosarios/letra-p.md):** Nadie debe ser sancionado sin que se acredite la infracción.
+- **[principio de culpabilidad](../../docs/glosarios/letra-p.md):** Que solo se puede sancionar a quien actuó con dolo o culpa, no por el mero resultado.
+- **[principio de legalidad sancionadora](../../docs/glosarios/letra-p.md):** No hay sanción sin una norma que la permita.
+- **[principio de proporcionalidad](../../docs/glosarios/letra-p.md):** Que una restricción de un derecho debe ser adecuada, necesaria y razonable frente al fin que busca.
+- **[programa de cumplimiento](../../docs/glosarios/letra-p.md):** Es un plan que presenta una empresa infractora para corregir sus incumplimientos y evitar una sanción.
+- **[reclamo de ilegalidad contra sanciones](../../docs/glosarios/letra-r.md):** Demanda para que un tribunal revise si una sanción de la Administración fue legal.
+- **[regulación sectorial](../../docs/glosarios/letra-r.md):** Reglas propias de una actividad económica determinada.
+- **[reincidencia administrativa](../../docs/glosarios/letra-r.md):** Volver a cometer una infracción después de haber sido sancionado.
+- **[requerimiento de información](../../docs/glosarios/letra-r.md):** Pedido formal de datos o documentos que hace la autoridad.
+- **[reserva legal sancionadora](../../docs/glosarios/letra-r.md):** La ley debe fijar lo esencial de lo que se castiga.
+- **[resolución sancionatoria](../../docs/glosarios/letra-r.md):** Decisión que declara la infracción e impone la sanción.
+- **[responsabilidad civil del Estado](../../docs/glosarios/letra-r.md):** La obligación del Estado de indemnizar los daños que causa a las personas.
+- **[responsabilidad del Estado legislador](../../docs/glosarios/letra-r.md):** Deber del Estado de reparar daños causados por una ley.
+- **[responsabilidad del Estado por error judicial](../../docs/glosarios/letra-r.md):** Posibilidad de que el Estado indemnice a quien fue perjudicado por una decisión judicial errónea.
 - **[responsabilidad del funcionario](../../docs/glosarios/letra-r.md):** La obligación del funcionario de responder por sus faltas administrativas, civiles o penales.
-- **[retroalimentación](../../docs/glosarios/letra-r.md):** Información sobre qué mejorar y cómo.
+- **[responsabilidad extracontractual del Estado](../../docs/glosarios/letra-r.md):** La obligación del Estado de indemnizar daños que causa a las personas sin existir un contrato.
+- **[responsabilidad objetiva](../../docs/glosarios/letra-r.md):** Responsabilidad que existe aunque no haya culpa del causante, por el solo hecho del daño.
+- **[riesgo inherente](../../docs/glosarios/letra-r.md):** Peligro propio de una actividad, que existe aunque se haga bien.
 - **[rúbrica](../../docs/glosarios/letra-r.md):** Una tabla de criterios y puntajes para corregir.
+- **[sacrificio especial](../../docs/glosarios/letra-s.md):** Cuando una actuación legítima del Estado perjudica de forma desigual a una persona y debe compensarla.
+- **[sanción administrativa](../../docs/glosarios/letra-s.md):** Un castigo que aplica un organismo público por infringir una norma, como una multa.
 - **[sesgo de automatización](../../docs/glosarios/letra-s.md):** Creerle a una máquina solo porque lo dice la máquina.
+- **[sumario administrativo](../../docs/glosarios/letra-s.md):** Investigación interna que averigua si un funcionario cometió una falta.
+- **[Superintendencia](../../docs/glosarios/letra-s.md):** Organismo del Estado que vigila y sanciona a empresas o instituciones de un sector regulado.
 - **[supuesto implícito](../../docs/glosarios/letra-s.md):** Una idea que se da por sentada para que el razonamiento funcione.
 - **[suspensión](../../docs/glosarios/letra-s.md):** Interrupción temporal de un derecho, plazo, acto o procedimiento.
-- **[terminación anticipada del contrato](../../docs/glosarios/letra-t.md):** El fin de un contrato público antes de lo previsto, por una causa específica.
-- **[término anticipado del contrato](../../docs/glosarios/letra-t.md):** Fin de un contrato antes del plazo, por una causa prevista.
-- **[toma de razón](../../docs/glosarios/letra-t.md):** El control previo de la Contraloría que revisa la legalidad de ciertos decretos antes de que rijan.
-- **[tráfico de influencias](../../docs/glosarios/letra-t.md):** Usar el cargo público para conseguir favores o ventajas.
-- **[trato directo](../../docs/glosarios/letra-t.md):** Contratar con un proveedor sin hacer concurso, solo en casos que la ley permite.
+- **[término probatorio administrativo](../../docs/glosarios/letra-t.md):** Etapa en que se presentan las pruebas dentro del procedimiento.
+- **[tipicidad (derecho sancionador)](../../docs/glosarios/letra-t.md):** Una conducta solo se puede castigar si la ley la describe previamente de forma clara.
+- **[tipo infraccional](../../docs/glosarios/letra-t.md):** Descripción de la conducta que puede ser sancionada administrativamente.
 - **[trazabilidad](../../docs/glosarios/letra-t.md):** Poder reconstruir de dónde salió cada afirmación.
-- **[Tribunal de Contratación Pública](../../docs/glosarios/letra-t.md):** El tribunal que revisa si una licitación del Estado cumplió la ley.
-- **[unidad de control municipal](../../docs/glosarios/letra-u.md):** Oficina de la municipalidad que revisa que sus actos se ajusten a la ley.
-- **[valor por dinero](../../docs/glosarios/letra-v.md):** Obtener la mejor relación entre lo que se paga y lo que se recibe, no solo el precio más bajo.
-- **[verificación](../../docs/glosarios/letra-v.md):** Comprobar una afirmación en una fuente independiente que pueda probarla.
-- **[versión de una norma](../../docs/glosarios/letra-v.md):** El texto de una norma tal como regía en cierto período.
-- **[vía de impugnación](../../docs/glosarios/letra-v.md):** El camino institucional para discutir una decisión.
-- **[voto dirimente](../../docs/glosarios/letra-v.md):** Voto que decide cuando hay empate.
-- **[zonificación](../../docs/glosarios/letra-z.md):** División del territorio según los usos permitidos en cada zona.
+- **[ultraactividad](../../docs/glosarios/letra-u.md):** La ley ya derogada sigue rigiendo ciertos casos antiguos.
+- **[unidad tributaria anual](../../docs/glosarios/letra-u.md):** Unidad de cuenta, cuyo valor en pesos cambia, que se usa para expresar multas y otros montos.
+- **[vigencia diferida](../../docs/glosarios/letra-v.md):** La norma ya está publicada pero empieza a regir más adelante.
+- **[vista fiscal](../../docs/glosarios/letra-v.md):** Opinión del fiscal de un sumario para que la autoridad decida.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 16-20. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 16-21, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 16-17. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 16-18, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Administrativo](../../rutas/administrativo.md)
-- [Organizaciones sin fines de lucro](../../rutas/tercer-sector.md)
-- [Políticas públicas y análisis económico](../../rutas/politicas-publicas.md)
+- [Ambiental](../../rutas/ambiental.md)
 - [Abogado municipal](../../rutas/abogado-municipal.md)
 - [Abogado del Estado y defensa fiscal](../../rutas/abogado-del-estado.md)
 - [Juez de policía local](../../rutas/juez-policia-local.md)
+- [Fiscalizador y conciliador laboral](../../rutas/inspector-del-trabajo.md)
+- [Abogado de superintendencias y reguladores](../../rutas/regulador-sectorial.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

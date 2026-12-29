@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 40 · Psicología jurídica, victimología y criminología
+# Módulo 40 · Policías e investigación criminal
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,149 +16,158 @@
 
 ![Módulo 40](../../assets/modulos/modulo-40.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 18 clases (15 de contenido y 3 de cierre) · Clases 40-01–40-18 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 21 clases (18 de contenido y 3 de cierre) · Clases 40-01–40-21 · Jurisdicción principal: Chile
 
 [← Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 41 →](modulo-41.md)
 
 ## 🎯 Objetivo
 
-Integrar los aportes de la psicología, la victimología y la criminología a la comprensión del delito.
+Conocer las facultades policiales y la metodología de investigación criminal bajo control judicial.
 
 ## 📖 De qué trata
 
-Reúne criminología, victimología y psicología jurídica: teorías sobre el delito, prevención, estadística, victimización, memoria y testimonio, peritajes psicológicos y reinserción. Sirve para comprender el delito y a las personas involucradas más allá de la norma.
+Estudia el trabajo de Carabineros y de la Policía de Investigaciones y cómo se conduce una investigación: controles, registros, interceptaciones, técnicas de entrevista y control de legalidad. Incluye responsabilidad policial y derechos humanos. Sirve para distinguir diligencias válidas de las que pueden anularse.
 
-Este módulo mira el delito desde ciencias que no son el Derecho, para entender mejor lo que el Derecho regula. Empieza por la criminología: qué estudia, con qué métodos y cuáles son sus grandes escuelas y teorías, desde las que buscan causas hasta la criminología crítica y la política criminal. Sigue con la estadística criminal y la cifra negra, que recuerda que lo registrado no es todo lo ocurrido, y con la prevención del delito y la seguridad ciudadana.
+Antes de llegar a un tribunal, casi toda causa penal pasa por manos de la policía. Este módulo estudia a Carabineros y a la Policía de Investigaciones: cómo se organizan, qué pueden hacer por su cuenta y qué solo pueden hacer con instrucciones de la fiscalía o con autorización de un juez. El hilo conductor es simple: cada diligencia tiene un límite, y ese límite protege derechos.
 
-La segunda parte se centra en las personas. La victimología estudia a las víctimas y sus tipologías; la victimización secundaria muestra cómo el propio proceso puede dañar. La psicología del testimonio y la memoria explica por qué un relato sincero puede ser inexacto, y los peritajes psicológicos y psiquiátricos muestran qué pueden aportar al juicio, incluida la imputabilidad y la salud mental.
+La primera parte recorre las diligencias que se ven en la calle y en los domicilios: control de identidad, registro, incautación, entrada y registro en lugares cerrados. Luego pasa a técnicas más intrusivas, como la interceptación de comunicaciones, el agente encubierto, la entrega vigilada y el uso de informantes, donde la autorización judicial y el control posterior son esenciales.
 
-La tercera parte trata temas aplicados: credibilidad del relato y declaración de menores, perfilación criminal y sus límites, violencia intrafamiliar y de género, reinserción social y desistimiento. Cierra con la justicia restaurativa, que propone encuentros, círculos y mediación como complemento al proceso penal.
+La segunda parte baja a la metodología de investigación: entrevista e interrogatorio, análisis criminal, hipótesis, planificación y coordinación con el fiscal. Se explica cómo se conduce una investigación sin caer en sesgos de confirmación y cómo se registra lo hecho.
 
-El lector sale con herramientas para discutir con datos y conceptos, no solo con intuiciones.
+La tercera parte trata de responsabilidad: control de legalidad, uso de la fuerza, control interno y externo, violaciones de derechos humanos, tortura y apremios ilegítimos, y condiciones de la sala de entrevista. Todo con ejemplos FICTICIOS.
 
 ![Recorrido de las clases del módulo 40](../../assets/modulos/modulo-40-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-El módulo se apoya en Ley penal y teoría del delito: sin saber qué es la imputabilidad o la culpabilidad, el análisis de la salud mental en el proceso no se entiende. Por eso su único prerrequisito es ese módulo y puede estudiarse junto con el módulo de Medicina legal y ciencias forenses, que también trata peritajes.
+El módulo se ubica después de Proceso penal: etapas y garantías porque presupone el mapa del procedimiento: sin saber qué es el control de detención o la audiencia de exclusión de prueba, no se entiende por qué un registro mal hecho puede costar una causa. Es el primero del bloque dedicado a la investigación.
 
-Se complementa con Ministerio Público, defensa, querellante y víctima, que trata los derechos de la víctima desde el proceso; con Responsabilidad penal adolescente y ejecución de penas, donde la reinserción es protagonista; y con Crimen organizado, que usa teorías sobre organizaciones criminales. También ayuda a Litigación penal, ya que la psicología del testimonio mejora el examen y el contraexamen.
+Habilita a Criminalística y cadena de custodia, que se ocupa de la evidencia que las policías encuentran en el sitio del suceso; a Medicina legal y ciencias forenses; y a Crimen organizado y delitos complejos, donde las técnicas especiales son protagonistas. Se prolonga en Ciberdelitos, OSINT y forensia digital, que traslada estas ideas al mundo digital, y se vincula con Derecho penal especial porque la investigación se orienta por el tipo penal que se persigue.
 
-Su aporte propio es el de las ciencias sociales: ofrece datos y conceptos para evaluar con evidencia una ley o un programa de prevención, algo que el análisis jurídico por sí solo no hace.
+Su lugar propio es de bisagra entre las garantías y el uso de la fuerza: es donde el estudio de los derechos del detenido se encuentra con el control del poder de las policías, y por eso mira también los módulos de derechos humanos del Bloque G.
 
 ## 🧰 Antes de empezar
 
-No se necesita formación en psicología ni en estadística. Se explican los conceptos al paso y se trabaja con ejemplos FICTICIOS. Sí conviene estar dispuesto a cuestionar ideas del sentido común sobre quién delinque y por qué.
+Conviene conocer el esquema del proceso penal y tener una idea de la diferencia entre actuaciones autónomas de la policía y actuaciones bajo instrucción. No se requiere formación policial ni conocimientos técnicos de criminalística.
 
-Dos prácticas ayudan: leer cada cifra preguntando qué mide y qué no mide, y evitar etiquetas sobre las personas, porque el módulo advierte contra los estereotipos. Anotar siempre la fuente de cualquier dato, preferentemente un organismo oficial como el Instituto Nacional de Estadísticas o el Ministerio Público.
+Para estudiar cada diligencia, formula tres preguntas: quién la ordena, qué derecho afecta y cómo se controla después. Si alguna queda sin respuesta, esa clase todavía no está comprendida. Cuando una clase mencione un requisito específico, como el contenido de una autorización, anótalo como pendiente de verificación en la fuente oficial. No se necesitan datos personales de nadie: los casos son FICTICIOS.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-40-01"></a>
-- **40-01 · Criminología: objeto, método y escuelas** — Explica qué estudia la criminología, con qué métodos lo hace y cuáles son sus escuelas, desde las clásicas hasta las modernas. Sirve para ubicar cada teoría en su época y entender que describe el delito como fenómeno social, no como norma.  
-  <sub>[← 39-18](modulo-39.md#clase-39-18) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-02 →](#clase-40-02)</sub>
+- **40-01 · Carabineros y Policía de Investigaciones: organización y funciones** — Presenta cómo se organizan las dos policías, qué funciones tiene cada una y cómo se reparten el trabajo con el Ministerio Público. Sirve para saber a qué institución corresponde cada actuación.  
+  <sub>[← 39-20](modulo-39.md#clase-39-20) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-02 →](#clase-40-02)</sub>
 <a id="clase-40-02"></a>
-- **40-02 · Teorías explicativas del delito** — Compara las grandes explicaciones del delito, como las biológicas, psicológicas y sociales, y las preguntas que cada una intenta responder. Enseña a reconocer qué evidencia apoya a cada teoría y por qué ninguna explica todos los casos.  
+- **40-02 · Control de identidad y sus límites** — Explica cuándo una policía puede pedir a una persona que se identifique y cuáles son los límites a esa facultad. Sirve para distinguir un control legítimo de un abuso, con un caso FICTICIO.  
   <sub>[← 40-01](#clase-40-01) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-03 →](#clase-40-03)</sub>
 <a id="clase-40-03"></a>
-- **40-03 · Criminología crítica y política criminal** — Explica cómo la criminología crítica cuestiona quién define qué es delito y cómo se persigue, y cómo la política criminal convierte esos debates en decisiones públicas. Sirve para analizar con espíritu crítico una propuesta de endurecer o suavizar las penas.  
+- **40-03 · Actuaciones policiales autónomas y bajo instrucción** — Distingue lo que las policías pueden hacer por iniciativa propia, por ejemplo en casos urgentes, de lo que hacen solo cuando el fiscal lo ordena. Sirve para comprender de quién depende cada diligencia.  
   <sub>[← 40-02](#clase-40-02) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-04 →](#clase-40-04)</sub>
 <a id="clase-40-04"></a>
-- **40-04 · Estadística criminal y cifra negra** — Explica por qué las cifras oficiales de delitos muestran solo una parte de lo ocurrido y qué es la cifra negra. Enseña a leer una estadística y a comparar denuncias con encuestas de victimización sin sacar conclusiones apresuradas.  
+- **40-04 · Registro, incautación e instrucciones generales** — Estudia cómo se registran lugares o personas y cómo se retienen objetos relacionados con el delito, y qué reglas generales ordenan estas actuaciones. Sirve para evaluar si la evidencia se obtuvo de forma válida.  
   <sub>[← 40-03](#clase-40-03) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-05 →](#clase-40-05)</sub>
 <a id="clase-40-05"></a>
-- **40-05 · Prevención del delito y seguridad ciudadana** — Compara las estrategias de prevención, como la situacional, la social y la comunitaria, y el papel de la seguridad ciudadana. Enseña a evaluar si un programa tiene evidencia de que funciona antes de darlo por bueno.  
+- **40-05 · Entrada y registro en lugares cerrados** — Explica qué exige entrar a un domicilio u otro lugar cerrado, cuándo basta el consentimiento y cuándo se necesita autorización. Sirve para entender cómo se equilibra la investigación con la inviolabilidad del hogar.  
   <sub>[← 40-04](#clase-40-04) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-06 →](#clase-40-06)</sub>
 <a id="clase-40-06"></a>
-- **40-06 · Victimología y tipologías de víctimas** — Explica cómo la victimología estudia a la víctima, su rol en el hecho y sus necesidades, y las clasificaciones que se han propuesto. Enseña a usar esas tipologías sin culpar a la víctima ni reducirla a una categoría.  
+- **40-06 · Interceptación de comunicaciones y autorización judicial** — Presenta por qué intervenir las comunicaciones de una persona requiere una decisión previa del juez y qué requisitos debe cumplir. Sirve para ver cómo se protege la privacidad aun en una investigación.  
   <sub>[← 40-05](#clase-40-05) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-07 →](#clase-40-07)</sub>
 <a id="clase-40-07"></a>
-- **40-07 · Victimización secundaria** — Explica cómo el trato recibido durante la denuncia, la investigación y el juicio puede causar un daño adicional a la víctima. Enseña prácticas para evitarlo, como reducir repeticiones del relato y brindar información clara y respetuosa.  
+- **40-07 · Agente encubierto y entrega vigilada** — Estudia dos técnicas especiales de investigación en las que el Estado actúa de forma reservada, y qué controles y límites tienen. Sirve para comprender por qué requieren autorización y no pueden provocar el delito.  
   <sub>[← 40-06](#clase-40-06) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-08 →](#clase-40-08)</sub>
 <a id="clase-40-08"></a>
-- **40-08 · Psicología del testimonio y memoria** — Explica cómo funciona la memoria al recordar un hecho, qué la deforma y por qué un testigo sincero puede equivocarse. Enseña a plantear preguntas que no sugieran la respuesta y a valorar un testimonio con cautela.  
+- **40-08 · Informantes y fuentes de información** — Explica qué papel tienen las personas que entregan datos a la policía, y cuánto valor tiene y cuál no esa información. Sirve para distinguir un dato de inteligencia de una prueba para el juicio.  
   <sub>[← 40-07](#clase-40-07) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-09 →](#clase-40-09)</sub>
 <a id="clase-40-09"></a>
-- **40-09 · Peritajes psicológicos y psiquiátricos forenses** — Explica qué puede aportar un psicólogo o un psiquiatra forense al proceso y qué preguntas puede responder. Enseña a leer esos informes distinguiendo lo que se observó de lo que se interpreta.  
+- **40-09 · Técnicas de entrevista e interrogatorio** — Presenta cómo se conversa con testigos y sospechosos y por qué ciertas prácticas están prohibidas. Sirve para entender los derechos de quien declara y por qué importa cómo se obtiene la declaración.  
   <sub>[← 40-08](#clase-40-08) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-10 →](#clase-40-10)</sub>
 <a id="clase-40-10"></a>
-- **40-10 · Imputabilidad y salud mental en el proceso penal** — Explica cómo la salud mental de una persona se relaciona con su responsabilidad penal y con las medidas que puede ordenar el tribunal. Distingue la enfermedad como diagnóstico de la imputabilidad como categoría jurídica, que decide el juez.  
+- **40-10 · Análisis criminal y hipótesis de investigación** — Introduce cómo se ordenan datos de varios hechos para encontrar patrones y cómo se formulan hipótesis que luego se comprueban. Sirve para distinguir una hipótesis de una conclusión.  
   <sub>[← 40-09](#clase-40-09) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-11 →](#clase-40-11)</sub>
 <a id="clase-40-11"></a>
-- **40-11 · Credibilidad del relato y declaración de menores** — Explica los criterios con que se evalúa si un relato es consistente y cómo se escucha a niños, niñas y adolescentes con medidas de resguardo. Enseña que ninguna técnica prueba por sí sola la verdad y que su resultado es un antecedente más.  
+- **40-11 · Planificación de la investigación y coordinación con el fiscal** — Explica cómo se define qué diligencias hacer, en qué orden, y cómo se mantiene a la fiscalía informada de lo que se encuentra. Sirve para ver que la investigación es dirigida por el fiscal y ejecutada por las policías.  
   <sub>[← 40-10](#clase-40-10) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-12 →](#clase-40-12)</sub>
 <a id="clase-40-12"></a>
-- **40-12 · Perfilación criminal y sus límites** — Explica qué es una perfilación criminal, qué intenta inferir de la escena y por qué sus conclusiones son hipótesis y no pruebas. Con un ejemplo FICTICIO muestra cómo un perfil puede orientar la búsqueda y también inducir a error.  
+- **40-12 · Control de legalidad de las diligencias policiales** — Estudia cómo el juez y las partes revisan si una diligencia respetó las reglas y qué ocurre si no lo hizo. Sirve para evaluar si la evidencia obtenida puede o no usarse en juicio.  
   <sub>[← 40-11](#clase-40-11) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-13 →](#clase-40-13)</sub>
 <a id="clase-40-13"></a>
-- **40-13 · Violencia intrafamiliar y violencia de género** — Examina cómo el derecho penal aborda la violencia dentro de la familia y la violencia por razón de género, y qué diferencia a una de otra. Enseña a ver el ciclo de la violencia y por qué las medidas de protección de la víctima son tan importantes como la sanción.  
+- **40-13 · Responsabilidad de las policías: uso de la fuerza, control interno y control externo** — Analiza cuándo la policía puede usar la fuerza, bajo qué criterios, y quién controla esas actuaciones dentro y fuera de la institución. Sirve para distinguir un uso legítimo de uno que genera responsabilidad.  
   <sub>[← 40-12](#clase-40-12) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-14 →](#clase-40-14)</sub>
 <a id="clase-40-14"></a>
-- **40-14 · Reinserción social y desistimiento delictivo** — Explica qué factores ayudan a que una persona deje de delinquir y cómo se organiza la reinserción social tras una condena. Sirve para evaluar con evidencia qué programas apoyan ese proceso.  
+- **40-14 · Violaciones de derechos humanos por agentes del Estado: investigación penal, sumario administrativo y reparación** — Estudia los caminos para responder a una violación de derechos humanos cometida por agentes del Estado: la persecución penal, la sanción administrativa y la reparación. Sirve para ver qué consecuencias se acumulan.  
   <sub>[← 40-13](#clase-40-13) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-15 →](#clase-40-15)</sub>
 <a id="clase-40-15"></a>
-- **40-15 · Justicia restaurativa: encuentros víctima-ofensor, círculos y mediación penal** — Compara los modelos que buscan reparar el daño mediante el diálogo entre víctima y ofensor, como los encuentros, los círculos y la mediación penal. Explica en qué casos pueden aplicarse, qué garantías necesitan y por qué no reemplazan sin más al proceso penal.  
+- **40-15 · Tortura y apremios ilegítimos: tipificación, investigación y prueba** — Explica cómo se define la tortura, qué es un apremio ilegítimo y cómo se investiga y se prueba. Sirve para entender por qué una declaración obtenida así carece de valor y qué responsabilidad conlleva.  
   <sub>[← 40-14](#clase-40-14) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-16 →](#clase-40-16)</sub>
 <a id="clase-40-16"></a>
-- **40-16 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **40-16 · Espacio de entrevista e interrogatorio: condiciones de la sala, registro de la declaración y presencia del defensor** — Estudia las condiciones que deben darse al interrogar: un lugar adecuado, el registro fiel de lo dicho y la presencia del defensor cuando corresponde. Sirve para evaluar si una declaración puede considerarse voluntaria y confiable.  
   <sub>[← 40-15](#clase-40-15) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-17 →](#clase-40-17)</sub>
 <a id="clase-40-17"></a>
-- **40-17 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **40-17 · Reglas de uso de la fuerza** — Principios, niveles de fuerza, deberes de informar y control posterior.  
   <sub>[← 40-16](#clase-40-16) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-18 →](#clase-40-18)</sub>
 <a id="clase-40-18"></a>
-- **40-18 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 40-17](#clase-40-17) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [41-01 →](modulo-41.md#clase-41-01)</sub>
+- **40-18 · Sistema de inteligencia del Estado y sus controles** — Qué órganos producen inteligencia, con qué límites y autorizaciones.  
+  <sub>[← 40-17](#clase-40-17) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-19 →](#clase-40-19)</sub>
+<a id="clase-40-19"></a>
+- **40-19 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 40-18](#clase-40-18) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-20 →](#clase-40-20)</sub>
+<a id="clase-40-20"></a>
+- **40-20 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 40-19](#clase-40-19) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-21 →](#clase-40-21)</sub>
+<a id="clase-40-21"></a>
+- **40-21 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 40-20](#clase-40-20) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [41-01 →](modulo-41.md#clase-41-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Cifra negra
+### Autónomo, bajo instrucción o con autorización judicial
 
-Es la parte de los delitos que nunca se denuncia ni se registra. Imagina un iceberg: la estadística oficial muestra la punta. Una cifra baja de denuncias en un barrio FICTICIO puede significar poca delincuencia o poca confianza en denunciar.
+Las diligencias se ordenan en tres niveles. Algunas la policía puede hacerlas por sí misma, otras requieren instrucción del fiscal y otras exigen la autorización de un juez de garantía. Es como una puerta con tres cerraduras: cuanto más intrusiva la medida, más llaves hacen falta.
 
-### Teorías explicativas
+### Control de identidad y sus límites
 
-Cada escuela propone causas distintas: algo de la persona, del entorno, de las oportunidades o del poder. Ninguna lo explica todo; se usan como lentes que muestran aspectos diferentes de un mismo fenómeno.
+Pedir a una persona que se identifique afecta su libertad personal. Por eso el módulo explica cuándo procede y cuáles son los límites. En un caso FICTICIO, una patrulla que detiene a alguien solo por su aspecto choca con las garantías.
 
-### Victimización secundaria
+### Técnicas especiales de investigación
 
-Es el daño adicional que una víctima sufre al interactuar con el sistema: repetir su relato, ser cuestionada o esperar sin información. Buenas prácticas buscan reducirla con trato digno y con menos repeticiones.
+Agente encubierto, entrega vigilada, interceptación y uso de informantes sirven para casos graves, pero invaden la intimidad y por eso se someten a control judicial y a reglas estrictas. La regla es excepcionalidad, proporcionalidad y registro.
 
-### Memoria y testimonio
+### Hipótesis y sesgo de confirmación
 
-Recordar no es reproducir un video: la memoria se reconstruye y puede alterarse con el tiempo o con preguntas sugestivas. Por eso un testigo sincero puede equivocarse, y por eso importa cómo se le entrevista.
+Una buena investigación formula hipótesis alternativas y busca refutarlas. El sesgo de confirmación ocurre cuando solo se buscan datos que apoyan la primera idea. Analizar un caso FICTICIO con varias hipótesis ayuda a evitarlo.
 
-### Justicia restaurativa
+### Control de legalidad y responsabilidad
 
-Propone reparar el daño y reconstruir relaciones mediante encuentros voluntarios entre víctima y ofensor. No sustituye automáticamente al proceso penal; exige voluntariedad, seguridad y supervisión.
+Si una diligencia vulnera derechos, el proceso puede excluir la prueba obtenida y el funcionario puede enfrentar responsabilidad administrativa o penal. Entre los casos más graves están la tortura y los apremios ilegítimos, que tienen un tratamiento específico.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que la criminología busca justificar el delito. | Busca comprender y orientar políticas; comprender no es excusar. |
-| Usar estadísticas sin preguntarse qué se mide. | Hay que distinguir denuncias, detenciones y encuestas de victimización. |
-| Tratar un perfil criminal como prueba. | La perfilación orienta hipótesis, pero tiene límites y no prueba autoría. |
-| Suponer que un niño o niña miente si su relato cambia. | Los cambios pueden deberse a la memoria, al trauma o a la forma de preguntar; por eso se usan entrevistas especializadas. |
-| Pensar que enfermedad mental equivale a inimputabilidad. | Se evalúa caso a caso y con peritajes; el tribunal decide. |
-| Considerar la justicia restaurativa como un trámite que se impone. | Requiere voluntad libre y condiciones de seguridad para la víctima. |
+| Creer que la policía puede registrar cualquier lugar si sospecha de un delito. | Los registros en lugares cerrados exigen reglas específicas y, según el caso, autorización judicial. |
+| Pensar que una confesión obtenida en una sala de interrogatorio siempre vale. | Su valor depende de que se hayan respetado el derecho a defensa, el silencio y las condiciones de la sala. |
+| Confundir informante con agente encubierto. | Son figuras distintas, con regímenes y controles diferentes. |
+| Suponer que la fiscalía no dirige la investigación policial. | La policía actúa bajo la dirección del Ministerio Público, salvo actuaciones autónomas legalmente previstas. |
+| Tratar un protocolo o una instrucción interna de una policía como si fuera una ley | Un protocolo orienta la actuación, pero su valor y su jerarquía se verifican en la fuente oficial de la institución, con fecha y vigencia. |
+| Considerar el uso de la fuerza como un tema solo operativo. | Es un tema jurídico y de derechos humanos, con control interno y externo. |
 
 ## ✅ Al terminar podrás
 
-- Podrás comparar las principales escuelas y teorías criminológicas con ejemplos FICTICIOS.
-- Podrás interpretar estadística criminal y explicar la cifra negra.
-- Podrás describir tipologías de víctimas y medidas para reducir la victimización secundaria.
-- Podrás explicar cómo funcionan la memoria y el testimonio y qué errores son frecuentes.
-- Podrás indicar qué puede y qué no puede aportar un peritaje psicológico o psiquiátrico.
-- Podrás reconocer los límites de la perfilación criminal.
-- Podrás explicar los fundamentos de la reinserción social y de la justicia restaurativa.
+- Podrás distinguir las actuaciones policiales autónomas, bajo instrucción y con autorización judicial.
+- Podrás explicar los límites del control de identidad y del registro de lugares cerrados en un caso FICTICIO.
+- Podrás describir las técnicas especiales de investigación y sus controles.
+- Podrás plantear hipótesis alternativas y reconocer el sesgo de confirmación en una investigación.
+- Podrás evaluar si una diligencia policial cumple con el control de legalidad.
+- Podrás identificar los mecanismos de responsabilidad por uso de la fuerza, tortura y apremios ilegítimos.
+- Podrás describir las condiciones adecuadas de una sala de entrevista y el registro de la declaración.
 
 ## 📚 Cómo estudiar el módulo
 
-Divide el estudio en tres bloques: criminología y datos, víctimas y testimonio, y aplicaciones como violencia, reinserción y justicia restaurativa. Tras cada bloque, escribe una página que responda: qué idea cambió mi visión y qué dato necesitaría para sostenerla.
+Ordena el estudio así: primero las instituciones, luego las diligencias en la calle y en lugares cerrados, después las técnicas especiales, a continuación la metodología de la investigación y, por último, la responsabilidad. Para cada diligencia, completa una ficha con quién ordena, qué derecho afecta, qué control existe y qué pasa si se hace mal.
 
-En el laboratorio adversarial busca sesgos al describir a quien delinque, al leer una cifra de denuncias como si fuera la cifra real de delitos y al presentar un perfil como si probara autoría. Si una IA redacta una descripción de «perfil de delincuente», analiza qué estereotipos introduce. Resuelve la evaluación aplicada con un caso FICTICIO que combine víctima, testigo y peritaje, y cierra con la integración. Cada dato estadístico se cita desde un organismo oficial, con fecha.
+En el laboratorio adversarial analiza casos FICTICIOS con diligencias dudosas: un control de identidad sin motivo, un registro sin autorización, una declaración tomada sin defensor. Para cada uno, decide qué prueba podría quedar excluida. Si una IA resume una técnica especial, verifica que no omita la autorización judicial. Luego resuelve la evaluación aplicada y la integración, y comprueba en la fuente oficial las reglas concretas que anotaste como pendientes.
 
 ## 🏛️ Fuentes del módulo
 
@@ -166,11 +175,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Instituto Nacional de Estadísticas](https://www.ine.gob.cl) | Fuentes y metodología de encuestas y registros. |
-| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Estadísticas de denuncias y de casos. |
-| [Servicio Médico Legal](https://www.sml.gob.cl) | Peritajes psiquiátricos y psicológicos forenses. |
-| [Gendarmería de Chile](https://www.gendarmeria.gob.cl) | Reinserción social y programas de intervención. |
-| [Defensoría de la Niñez](https://www.defensorianinez.cl) | Derechos de niños, niñas y adolescentes y declaración en juicio. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Procesal Penal y normas orgánicas de las policías, con texto vigente y fecha de consulta. |
+| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Instrucciones y criterios de la fiscalía sobre investigación y coordinación con policías. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones sobre control de detención, exclusión de prueba y legalidad de diligencias, con tribunal, rol y fecha. |
+| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Informes y estándares sobre uso de la fuerza, tortura y derechos de las personas detenidas. |
+| [Oficina del Alto Comisionado de la ONU para los Derechos Humanos](https://www.ohchr.org) | Estándares internacionales sobre tortura y uso de la fuerza. |
 
 ## 🔗 Dónde encaja
 
@@ -178,7 +187,7 @@ Este módulo pertenece al [bloque D](../bloques/D/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 31 · Ley penal y teoría del delito](modulo-31.md)
+- [Módulo 37 · Proceso penal: etapas y garantías](modulo-37.md)
 
 ## 📚 Clases
 
@@ -186,91 +195,70 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 40-01 | Criminología: objeto, método y escuelas | contenido | planificada |
-| 40-02 | Teorías explicativas del delito | contenido | planificada |
-| 40-03 | Criminología crítica y política criminal | contenido | planificada |
-| 40-04 | Estadística criminal y cifra negra | contenido | planificada |
-| 40-05 | Prevención del delito y seguridad ciudadana | contenido | planificada |
-| 40-06 | Victimología y tipologías de víctimas | contenido | planificada |
-| 40-07 | Victimización secundaria | contenido | planificada |
-| 40-08 | Psicología del testimonio y memoria | contenido | planificada |
-| 40-09 | Peritajes psicológicos y psiquiátricos forenses | contenido | planificada |
-| 40-10 | Imputabilidad y salud mental en el proceso penal | contenido | planificada |
-| 40-11 | Credibilidad del relato y declaración de menores | contenido | planificada |
-| 40-12 | Perfilación criminal y sus límites | contenido | planificada |
-| 40-13 | Violencia intrafamiliar y violencia de género | contenido | planificada |
-| 40-14 | Reinserción social y desistimiento delictivo | contenido | planificada |
-| 40-15 | Justicia restaurativa: encuentros víctima-ofensor, círculos y mediación penal | contenido | planificada |
-| 40-16 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 40-17 | Evaluación aplicada | cierre | planificada |
-| 40-18 | Integración y control de vigencia | cierre | planificada |
+| 40-01 | Carabineros y Policía de Investigaciones: organización y funciones | contenido | planificada |
+| 40-02 | Control de identidad y sus límites | contenido | planificada |
+| 40-03 | Actuaciones policiales autónomas y bajo instrucción | contenido | planificada |
+| 40-04 | Registro, incautación e instrucciones generales | contenido | planificada |
+| 40-05 | Entrada y registro en lugares cerrados | contenido | planificada |
+| 40-06 | Interceptación de comunicaciones y autorización judicial | contenido | planificada |
+| 40-07 | Agente encubierto y entrega vigilada | contenido | planificada |
+| 40-08 | Informantes y fuentes de información | contenido | planificada |
+| 40-09 | Técnicas de entrevista e interrogatorio | contenido | planificada |
+| 40-10 | Análisis criminal y hipótesis de investigación | contenido | planificada |
+| 40-11 | Planificación de la investigación y coordinación con el fiscal | contenido | planificada |
+| 40-12 | Control de legalidad de las diligencias policiales | contenido | planificada |
+| 40-13 | Responsabilidad de las policías: uso de la fuerza, control interno y control externo | contenido | planificada |
+| 40-14 | Violaciones de derechos humanos por agentes del Estado: investigación penal, sumario administrativo y reparación | contenido | planificada |
+| 40-15 | Tortura y apremios ilegítimos: tipificación, investigación y prueba | contenido | planificada |
+| 40-16 | Espacio de entrevista e interrogatorio: condiciones de la sala, registro de la declaración y presencia del defensor | contenido | planificada |
+| 40-17 | Reglas de uso de la fuerza | contenido | planificada |
+| 40-18 | Sistema de inteligencia del Estado y sus controles | contenido | planificada |
+| 40-19 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 40-20 | Evaluación aplicada | cierre | planificada |
+| 40-21 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-47 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+26 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
 
 - **[administración doble ciego del reconocimiento](../../docs/glosarios/letra-a.md):** Quien muestra las fotos tampoco sabe quién es el sospechoso.
-- **[cifra negra](../../docs/glosarios/letra-c.md):** Delitos que ocurren pero nunca llegan a conocerse.
-- **[criminología](../../docs/glosarios/letra-c.md):** Es el estudio científico del delito, de quienes lo cometen, de las víctimas y de cómo reacciona la sociedad.
-- **[desistimiento delictivo](../../docs/glosarios/letra-d.md):** Proceso por el cual alguien deja de delinquir.
-- **[efecto de anclaje](../../docs/glosarios/letra-e.md):** La primera cifra escuchada arrastra las estimaciones posteriores.
-- **[efecto de focalización en el arma](../../docs/glosarios/letra-e.md):** Un arma acapara la atención y se recuerdan peor otros detalles.
-- **[enajenación mental](../../docs/glosarios/letra-e.md):** Estado en que una persona no comprende ni controla lo que hace por grave enfermedad mental.
+- **[agente encubierto](../../docs/glosarios/letra-a.md):** Es un policía que se hace pasar por otra persona para infiltrarse en una banda criminal e investigar.
+- **[amparo ante el juez de garantía](../../docs/glosarios/letra-a.md):** Es pedir al juez que revise si una detención o una privación de libertad es legal.
+- **[análisis criminal](../../docs/glosarios/letra-a.md):** Es el estudio de datos de delitos para entender patrones y ayudar a investigar.
+- **[audiencia de control de detención](../../docs/glosarios/letra-a.md):** Es la audiencia en que un juez revisa si la detención fue legal.
+- **[Carabineros de Chile](../../docs/glosarios/letra-c.md):** Es la policía uniformada que mantiene el orden público y la seguridad.
+- **[control de identidad](../../docs/glosarios/letra-c.md):** Es cuando la policía pide a una persona que se identifique, en casos permitidos por la ley.
+- **[detención](../../docs/glosarios/letra-d.md):** Es privar de libertad a alguien por un corto tiempo para ponerlo ante un juez.
+- **[entrada y registro](../../docs/glosarios/letra-e.md):** Es cuando la policía entra a un lugar cerrado, como una casa, para buscar pruebas.
+- **[entrega vigilada](../../docs/glosarios/letra-e.md):** Dejar que un envío ilegal avance bajo observación para descubrir a los responsables.
 - **[entrevista cognitiva](../../docs/glosarios/letra-e.md):** Forma de preguntar que ayuda a recordar sin sugerir respuestas.
-- **[entrevista investigativa](../../docs/glosarios/letra-e.md):** Conversación técnica para obtener el relato de una persona sin influir en él.
-- **[escuela clásica](../../docs/glosarios/letra-e.md):** Corriente que veía al delincuente como alguien que elige actuar y debe ser castigado con proporcionalidad.
-- **[escuela positivista](../../docs/glosarios/letra-e.md):** Corriente que busca explicar el delito por causas científicas, biológicas o sociales.
-- **[evaluación de credibilidad](../../docs/glosarios/letra-e.md):** Análisis técnico para ver si un relato es consistente y fiable.
-- **[factores de riesgo](../../docs/glosarios/letra-f.md):** Circunstancias que aumentan la probabilidad de delinquir o de ser víctima.
-- **[factores protectores](../../docs/glosarios/letra-f.md):** Condiciones que reducen la probabilidad de delinquir.
-- **[falso recuerdo](../../docs/glosarios/letra-f.md):** Recordar con convicción algo que no ocurrió así.
-- **[imputabilidad](../../docs/glosarios/letra-i.md):** Es la capacidad de una persona para entender que lo que hace es ilícito y para controlar su conducta de acuerdo con ello.
+- **[flagrancia](../../docs/glosarios/letra-f.md):** Es la situación en que el delito se está cometiendo o acaba de cometerse y se sorprende a quien lo hace.
+- **[hipótesis de investigación](../../docs/glosarios/letra-h.md):** Es la explicación provisional que se maneja sobre cómo ocurrió un delito, para guiar las diligencias.
 - **[información posterior engañosa](../../docs/glosarios/letra-i.md):** Datos recibidos después del hecho que terminan alterando el recuerdo.
-- **[informe pericial](../../docs/glosarios/letra-i.md):** Documento escrito donde el perito explica su examen y conclusiones.
-- **[inimputable](../../docs/glosarios/letra-i.md):** Persona que, por su edad o por una enfermedad mental, no puede ser sancionada con pena como lo sería una persona que comprende y controla sus actos.
-- **[memoria reconstructiva](../../docs/glosarios/letra-m.md):** La memoria no graba como una cámara: se rearma al recordar.
-- **[metapericia](../../docs/glosarios/letra-m.md):** Informe que evalúa cómo se hizo otra pericia.
-- **[perfilación criminal](../../docs/glosarios/letra-p.md):** Intento de describir rasgos probables de un autor a partir del delito.
-- **[pericia psicológica](../../docs/glosarios/letra-p.md):** Es el informe de un psicólogo, pedido por la justicia, sobre el estado mental o el relato de una persona.
-- **[pericia psiquiátrica](../../docs/glosarios/letra-p.md):** Evaluación de un médico psiquiatra sobre la salud mental de una persona.
-- **[perito](../../docs/glosarios/letra-p.md):** Es un experto que, por su conocimiento especial, explica al tribunal asuntos técnicos de un caso.
-- **[política criminal](../../docs/glosarios/letra-p.md):** Decisiones del Estado sobre cómo prevenir y responder al delito.
-- **[pregunta sugestiva](../../docs/glosarios/letra-p.md):** Pregunta que ya insinúa la respuesta esperada.
-- **[prevención situacional](../../docs/glosarios/letra-p.md):** Medidas que reducen la oportunidad de cometer delitos, como mejor iluminación.
-- **[prevención social del delito](../../docs/glosarios/letra-p.md):** Programas que atacan causas sociales como la exclusión o la violencia temprana.
-- **[psicología del testimonio](../../docs/glosarios/letra-p.md):** Estudio de cómo las personas recuerdan y relatan lo que vieron.
+- **[interceptación de comunicaciones](../../docs/glosarios/letra-i.md):** Es la autorización de un juez para que la policía escuche o capte las comunicaciones de una persona en una investigación.
+- **[interrogatorio policial](../../docs/glosarios/letra-i.md):** Es cuando la policía pregunta a un imputado sobre los hechos, con sus derechos garantizados.
+- **[operación encubierta](../../docs/glosarios/letra-o.md):** Investigación en que un agente se infiltra para obtener información.
+- **[orden de detención](../../docs/glosarios/letra-o.md):** Es el mandato de un juez para detener a una persona.
+- **[orden de investigar](../../docs/glosarios/letra-o.md):** Es la instrucción del fiscal a la policía para que haga ciertas diligencias.
+- **[parte policial](../../docs/glosarios/letra-p.md):** Es el informe escrito que la policía hace sobre lo que ocurrió y lo que hizo.
+- **[Policía de Investigaciones](../../docs/glosarios/letra-p.md):** Es la policía civil que investiga los delitos y ayuda a la fiscalía.
 - **[reconocimiento fotográfico](../../docs/glosarios/letra-r.md):** Identificar a una persona entre varias fotografías.
-- **[reinserción social](../../docs/glosarios/letra-r.md):** Es el proceso para que una persona que cumplió una condena pueda volver a vivir en sociedad sin delinquir.
 - **[relato libre](../../docs/glosarios/letra-r.md):** Dejar que la persona cuente lo ocurrido con sus palabras.
 - **[rueda de reconocimiento](../../docs/glosarios/letra-r.md):** Pedir al testigo que señale a la persona entre varias parecidas.
-- **[salud mental](../../docs/glosarios/letra-s.md):** Estado de bienestar psicológico de una persona.
-- **[seguridad ciudadana](../../docs/glosarios/letra-s.md):** Condición de tranquilidad frente al delito en la vida diaria.
-- **[sesgo contextual](../../docs/glosarios/letra-s.md):** Información del caso que influye en la opinión de un experto sin que lo note.
 - **[sesgo de visión de túnel](../../docs/glosarios/letra-s.md):** Aferrarse a una sola explicación y dejar de mirar las demás.
-- **[sesgo retrospectivo](../../docs/glosarios/letra-s.md):** Ver algo como previsible solo porque ya se sabe cómo terminó.
-- **[teoría de la asociación diferencial](../../docs/glosarios/letra-t.md):** Idea de que se aprende a delinquir en el trato con otras personas.
-- **[teoría del etiquetamiento](../../docs/glosarios/letra-t.md):** Idea de que ser rotulado como delincuente puede reforzar esa conducta.
-- **[víctima](../../docs/glosarios/letra-v.md):** Persona que sufre un delito o sus consecuencias.
-- **[victimización primaria](../../docs/glosarios/letra-v.md):** Daño que produce el propio delito a la víctima.
-- **[victimización secundaria](../../docs/glosarios/letra-v.md):** Es el daño extra que sufre una víctima por el trato que recibe en el sistema de justicia, además del delito.
-- **[victimología](../../docs/glosarios/letra-v.md):** Estudio de las víctimas de los delitos y de lo que viven.
-- **[violencia de género](../../docs/glosarios/letra-v.md):** Es la violencia que se ejerce contra alguien por razón de su género, principalmente contra las mujeres.
-- **[violencia intrafamiliar](../../docs/glosarios/letra-v.md):** Es la violencia, física o psicológica, que ocurre entre personas de una misma familia o que conviven.
+- **[técnicas especiales de investigación](../../docs/glosarios/letra-t.md):** Son métodos especiales, como infiltrarse o interceptar comunicaciones, que se usan en delitos graves y complejos.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 40-16. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 40-17, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 40-19. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 40-20, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Fiscalía](../../rutas/fiscalia.md)
-- [Defensa penal](../../rutas/defensa-penal.md)
-- [Familia](../../rutas/familia.md)
 - [Criminalística y forense](../../rutas/criminalistica.md)
-- [Género y no discriminación](../../rutas/genero-no-discriminacion.md)
-- [Abogado de víctimas y querellante](../../rutas/abogado-de-victimas.md)
+- [Policía y análisis de investigación](../../rutas/policia-investigativa.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

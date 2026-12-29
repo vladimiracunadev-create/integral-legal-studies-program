@@ -3,9 +3,9 @@
 
 # Módulo 03 · Derecho romano: instituciones, fundamentos y razonamiento jurídico
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -56,7 +56,7 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 
 <a id="clase-03-01"></a>
 - **03-01 · Organización política y funciones de las instituciones jurídicas romanas** — Monarquía, República, Principado y Dominado: qué magistrados, asambleas y senado creaban o aplicaban Derecho en cada etapa. Sirve para fechar cada institución y no hablar de una sola Roma.  
-  <sub>[← 02-13](modulo-02.md#clase-02-13) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-02 →](#clase-03-02)</sub>
+  <sub>[← 02-16](modulo-02.md#clase-02-16) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-02 →](#clase-03-02)</sub>
 <a id="clase-03-02"></a>
 - **03-02 · Juristas romanos: Gayo, Ulpiano, Paulo, Papiniano y Modestino y sus aportaciones** — Quiénes fueron, en qué época escribieron, qué obras se les atribuyen y por qué su opinión llegó a pesar como fuente. Distingue al jurista del magistrado y del abogado.  
   <sub>[← 03-01](#clase-03-01) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-03 →](#clase-03-03)</sub>

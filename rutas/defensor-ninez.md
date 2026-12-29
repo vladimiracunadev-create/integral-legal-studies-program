@@ -46,34 +46,34 @@ El programa **no** te da la experiencia de acompañar a un niño en crisis ni te
 
 ## 🗺️ Tu ruta en el programa
 
-**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 78 — Ética y deontología profesional](../curriculum/modulos/modulo-78.md). Hazlos primero; el resto se apoya en ellos.
+**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 82 — Ética y deontología profesional](../curriculum/modulos/modulo-82.md). Hazlos primero; el resto se apoya en ellos.
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 11 — Derechos fundamentales y garantías constitucionales**](../curriculum/modulos/modulo-11.md) (clases 11-01 a 11-26). Fundamento del rol: derechos, igualdad, debido proceso y recurso de protección.
-   Clases clave: [11-01 · Teoría general de los derechos fundamentales](../curriculum/modulos/modulo-11.md), [11-05 · Igualdad ante la ley y no discriminación](../curriculum/modulos/modulo-11.md), [11-19 · Recurso de protección](../curriculum/modulos/modulo-11.md)
-2. 📚 [**Módulo 24 — Derecho de familia**](../curriculum/modulos/modulo-24.md) (clases 24-01 a 24-31). Cubre filiación, autoridad parental, alimentos y procedimiento ante familia.
-   Clases clave: [24-18 · Filiación: determinación y acciones](../curriculum/modulos/modulo-24.md), [24-20 · Patria potestad y autoridad parental](../curriculum/modulos/modulo-24.md), [24-22 · Alimentos y cuidado personal](../curriculum/modulos/modulo-24.md), [24-24 · Tribunales de familia y procedimiento ordinario](../curriculum/modulos/modulo-24.md)
-3. 📚 [**Módulo 25 — Infancia, adolescencia y violencia intrafamiliar**](../curriculum/modulos/modulo-25.md) (clases 25-01 a 25-19). Es el módulo propio del rol: interés superior, protección, adopción y violencia intrafamiliar.
-   Clases clave: [25-01 · Convención sobre los Derechos del Niño](../curriculum/modulos/modulo-25.md), [25-02 · Interés superior del niño y derecho a ser oído](../curriculum/modulos/modulo-25.md), [25-03 · Sistema de protección de la niñez en Chile](../curriculum/modulos/modulo-25.md), [25-04 · Medidas de protección judiciales](../curriculum/modulos/modulo-25.md)
-4. 📚 [**Módulo 44 — Responsabilidad penal adolescente y ejecución de penas**](../curriculum/modulos/modulo-44.md) (clases 44-01 a 44-17). Aborda el sistema penal adolescente y los derechos de quienes están privados de libertad.
-   Clases clave: [44-01 · Sistema de responsabilidad penal adolescente: principios](../curriculum/modulos/modulo-44.md), [44-03 · Sanciones y medidas en el régimen penal adolescente](../curriculum/modulos/modulo-44.md), [44-05 · Derechos de las personas privadas de libertad](../curriculum/modulos/modulo-44.md)
-5. 📚 [**Módulo 62 — Educación, discapacidad, personas mayores y migración**](../curriculum/modulos/modulo-62.md) (clases 62-01 a 62-18). Incluye educación, discapacidad y migración, áreas donde se afectan derechos de la niñez.
-   Clases clave: [62-04 · Convivencia escolar, inclusión y derechos de estudiantes](../curriculum/modulos/modulo-62.md), [62-06 · Ley de inclusión social de personas con discapacidad y capacidad jurídica](../curriculum/modulos/modulo-62.md), [62-12 · Derechos de personas migrantes y debido proceso en procedimientos migratorios](../curriculum/modulos/modulo-62.md)
-6. 📚 [**Módulo 67 — Derechos humanos: sistema universal**](../curriculum/modulos/modulo-67.md) (clases 67-01 a 67-19). Ofrece el sistema universal: tratados, comités y litigación estratégica.
-   Clases clave: [67-05 · Convenciones temáticas: tortura, discriminación racial, mujer, niñez](../curriculum/modulos/modulo-67.md), [67-08 · Comités de tratados y observaciones generales](../curriculum/modulos/modulo-67.md), [67-15 · Litigación estratégica de derechos humanos y causas de interés público](../curriculum/modulos/modulo-67.md)
-7. 📚 [**Módulo 68 — Derechos humanos: sistema interamericano**](../curriculum/modulos/modulo-68.md) (clases 68-01 a 68-19). Cubre el sistema interamericano: peticiones, medidas cautelares y reparaciones.
-   Clases clave: [68-03 · Convención Americana sobre Derechos Humanos: estructura y derechos](../curriculum/modulos/modulo-68.md), [68-06 · Procedimiento de petición individual ante la Comisión](../curriculum/modulos/modulo-68.md), [68-11 · Reparaciones integrales y garantías de no repetición](../curriculum/modulos/modulo-68.md)
+1. 📚 [**Módulo 12 — Derechos fundamentales y garantías constitucionales**](../curriculum/modulos/modulo-12.md) (clases 12-01 a 12-27). Fundamento del rol: derechos, igualdad, debido proceso y recurso de protección.
+   Clases clave: [12-01 · Teoría general de los derechos fundamentales](../curriculum/modulos/modulo-12.md), [12-05 · Igualdad ante la ley y no discriminación](../curriculum/modulos/modulo-12.md), [12-19 · Recurso de protección](../curriculum/modulos/modulo-12.md)
+2. 📚 [**Módulo 26 — Derecho de familia**](../curriculum/modulos/modulo-26.md) (clases 26-01 a 26-33). Cubre filiación, autoridad parental, alimentos y procedimiento ante familia.
+   Clases clave: [26-18 · Filiación: determinación y acciones](../curriculum/modulos/modulo-26.md), [26-20 · Patria potestad y autoridad parental](../curriculum/modulos/modulo-26.md), [26-22 · Alimentos y cuidado personal](../curriculum/modulos/modulo-26.md), [26-24 · Tribunales de familia y procedimiento ordinario](../curriculum/modulos/modulo-26.md)
+3. 📚 [**Módulo 27 — Infancia, adolescencia y violencia intrafamiliar**](../curriculum/modulos/modulo-27.md) (clases 27-01 a 27-20). Es el módulo propio del rol: interés superior, protección, adopción y violencia intrafamiliar.
+   Clases clave: [27-01 · Convención sobre los Derechos del Niño](../curriculum/modulos/modulo-27.md), [27-02 · Interés superior del niño y derecho a ser oído](../curriculum/modulos/modulo-27.md), [27-03 · Sistema de protección de la niñez en Chile](../curriculum/modulos/modulo-27.md), [27-04 · Medidas de protección judiciales](../curriculum/modulos/modulo-27.md)
+4. 📚 [**Módulo 47 — Responsabilidad penal adolescente y ejecución de penas**](../curriculum/modulos/modulo-47.md) (clases 47-01 a 47-18). Aborda el sistema penal adolescente y los derechos de quienes están privados de libertad.
+   Clases clave: [47-01 · Sistema de responsabilidad penal adolescente: principios](../curriculum/modulos/modulo-47.md), [47-03 · Sanciones y medidas en el régimen penal adolescente](../curriculum/modulos/modulo-47.md), [47-05 · Derechos de las personas privadas de libertad](../curriculum/modulos/modulo-47.md)
+5. 📚 [**Módulo 66 — Educación, discapacidad, personas mayores y migración**](../curriculum/modulos/modulo-66.md) (clases 66-01 a 66-20). Incluye educación, discapacidad y migración, áreas donde se afectan derechos de la niñez.
+   Clases clave: [66-04 · Convivencia escolar, inclusión y derechos de estudiantes](../curriculum/modulos/modulo-66.md), [66-06 · Ley de inclusión social de personas con discapacidad y capacidad jurídica](../curriculum/modulos/modulo-66.md), [66-12 · Derechos de personas migrantes y debido proceso en procedimientos migratorios](../curriculum/modulos/modulo-66.md)
+6. 📚 [**Módulo 71 — Derechos humanos: sistema universal**](../curriculum/modulos/modulo-71.md) (clases 71-01 a 71-19). Ofrece el sistema universal: tratados, comités y litigación estratégica.
+   Clases clave: [71-05 · Convenciones temáticas: tortura, discriminación racial, mujer, niñez](../curriculum/modulos/modulo-71.md), [71-08 · Comités de tratados y observaciones generales](../curriculum/modulos/modulo-71.md), [71-15 · Litigación estratégica de derechos humanos y causas de interés público](../curriculum/modulos/modulo-71.md)
+7. 📚 [**Módulo 72 — Derechos humanos: sistema interamericano**](../curriculum/modulos/modulo-72.md) (clases 72-01 a 72-19). Cubre el sistema interamericano: peticiones, medidas cautelares y reparaciones.
+   Clases clave: [72-03 · Convención Americana sobre Derechos Humanos: estructura y derechos](../curriculum/modulos/modulo-72.md), [72-06 · Procedimiento de petición individual ante la Comisión](../curriculum/modulos/modulo-72.md), [72-11 · Reparaciones integrales y garantías de no repetición](../curriculum/modulos/modulo-72.md)
 
 ### Ampliación
 
-- [Módulo 13 — Orgánica del Estado: poderes, Congreso y proceso legislativo](../curriculum/modulos/modulo-13.md): orgánica del Estado y políticas de protección.
-- [Módulo 14 — Derecho administrativo general](../curriculum/modulos/modulo-14.md): derecho administrativo: actos que afectan a la niñez.
-- [Módulo 15 — Derecho administrativo sancionador y responsabilidad del Estado](../curriculum/modulos/modulo-15.md): responsabilidad del Estado por falta de servicio.
-- [Módulo 17 — Transparencia, datos personales y gobierno abierto](../curriculum/modulos/modulo-17.md): datos personales y reserva de información sobre niños.
-- [Módulo 22 — Responsabilidad civil contractual y extracontractual](../curriculum/modulos/modulo-22.md): responsabilidad civil y reparación de daños.
-- [Módulo 74 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-74.md): escritura jurídica para presentaciones y recursos.
-- [Módulo 75 — Oratoria, alegatos e interrogatorios](../curriculum/modulos/modulo-75.md): oratoria y manejo de audiencias.
+- [Módulo 14 — Orgánica del Estado: poderes, Congreso y proceso legislativo](../curriculum/modulos/modulo-14.md): orgánica del Estado y políticas de protección.
+- [Módulo 15 — Derecho administrativo general](../curriculum/modulos/modulo-15.md): derecho administrativo: actos que afectan a la niñez.
+- [Módulo 16 — Derecho administrativo sancionador y responsabilidad del Estado](../curriculum/modulos/modulo-16.md): responsabilidad del Estado por falta de servicio.
+- [Módulo 18 — Transparencia, datos personales y gobierno abierto](../curriculum/modulos/modulo-18.md): datos personales y reserva de información sobre niños.
+- [Módulo 24 — Responsabilidad civil contractual y extracontractual](../curriculum/modulos/modulo-24.md): responsabilidad civil y reparación de daños.
+- [Módulo 78 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-78.md): escritura jurídica para presentaciones y recursos.
+- [Módulo 79 — Oratoria, alegatos e interrogatorios](../curriculum/modulos/modulo-79.md): oratoria y manejo de audiencias.
 
 ### Práctica
 
@@ -110,9 +110,9 @@ El programa no habilita, no certifica ni reemplaza el título ni el proceso de a
 
 ## 🚀 Siguientes pasos
 
-1. Haz la base común: módulos 01, 08, 09 y 78.
-2. Estudia el módulo 25 y arma un mapa de actores y medidas de protección.
-3. Lee el módulo 11 y repasa el recurso de protección.
+1. Haz la base común: módulos 01, 08, 09 y 82.
+2. Estudia el módulo 27 y arma un mapa de actores y medidas de protección.
+3. Lee el módulo 12 y repasa el recurso de protección.
 4. Practica una entrevista con el laboratorio 6 sobre un caso FICTICIO.
 5. Verifica una norma con el [Auditor de vigencia](../agents/auditor-de-vigencia.md) y [Ficha de norma](../templates/FICHA_NORMA.md).
 6. Entrega el informe y contrástalo con la rúbrica.

@@ -5,7 +5,7 @@
   "nota": "En contextos internacionales designa un acuerdo; su alcance jurídico depende del texto.",
   "falso_amigo": false,
   "modulos": [
-   69
+   73
   ]
  },
  {
@@ -14,7 +14,7 @@
   "nota": "Nacimiento contable o jurídico de un derecho o gasto, aunque aún no se pague.",
   "falso_amigo": false,
   "modulos": [
-   54
+   58
   ]
  },
  {
@@ -23,7 +23,7 @@
   "nota": "Persona contra la que se formuló una acusación; en Chile, imputado es término más amplio.",
   "falso_amigo": false,
   "modulos": [
-   34
+   37
   ]
  },
  {
@@ -32,7 +32,7 @@
   "nota": "Decisión que declara no responsable al acusado.",
   "falso_amigo": false,
   "modulos": [
-   35
+   38
   ]
  },
  {
@@ -41,7 +41,7 @@
   "nota": "Como norma, «Act» es una ley del parlamento; no traducir siempre por acto.",
   "falso_amigo": false,
   "modulos": [
-   73
+   77
   ]
  },
  {
@@ -50,7 +50,7 @@
   "nota": "En litigación, «action» suele ser un juicio o demanda.",
   "falso_amigo": false,
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -59,7 +59,7 @@
   "nota": "No significa actual. «Actual damages» son los daños efectivamente sufridos; actual en inglés es «current».",
   "falso_amigo": true,
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -74,7 +74,7 @@
   "nota": "El actuario chileno de un tribunal no es el «actuary», que calcula riesgos y primas.",
   "falso_amigo": true,
   "modulos": [
-   56
+   60
   ]
  },
  {
@@ -83,7 +83,7 @@
   "nota": "Postergación de una audiencia o sesión.",
   "falso_amigo": false,
   "modulos": [
-   75
+   79
   ]
  },
  {
@@ -92,8 +92,8 @@
   "nota": "No equivale a adjudicación de un bien en remate; es decidir una controversia.",
   "falso_amigo": true,
   "modulos": [
-   28,
-   29
+   31,
+   32
   ]
  },
  {
@@ -102,8 +102,8 @@
   "nota": "Su forma y valor varían según la jurisdicción.",
   "falso_amigo": false,
   "modulos": [
-   30,
-   70
+   33,
+   74
   ]
  },
  {
@@ -112,7 +112,7 @@
   "nota": "No es la agenda de citas personal; es la lista de materias de una reunión.",
   "falso_amigo": false,
   "modulos": [
-   48
+   52
   ]
  },
  {
@@ -121,7 +121,7 @@
   "nota": "Afirmación aún no probada.",
   "falso_amigo": false,
   "modulos": [
-   34
+   37
   ]
  },
  {
@@ -130,7 +130,7 @@
   "nota": "En litigación civil es el escrito de respuesta, no solo una respuesta verbal.",
   "falso_amigo": false,
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -139,7 +139,7 @@
   "nota": "En sentido amplio puede abarcar otras vías de impugnación, no solo la apelación chilena.",
   "falso_amigo": false,
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -148,7 +148,7 @@
   "nota": "Quien interpone el recurso.",
   "falso_amigo": false,
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -157,7 +157,7 @@
   "nota": "«Application» ante un tribunal es una solicitud, no un programa.",
   "falso_amigo": false,
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -166,7 +166,7 @@
   "nota": "En corporaciones es un nombramiento en un cargo.",
   "falso_amigo": false,
   "modulos": [
-   48
+   52
   ]
  },
  {
@@ -175,8 +175,8 @@
   "nota": "Figura del sistema anglosajón sin equivalente exacto en Chile.",
   "falso_amigo": false,
   "modulos": [
-   34,
-   73
+   37,
+   77
   ]
  },
  {
@@ -185,7 +185,7 @@
   "nota": "«Arrest» es detención; «arresto» chileno puede ser además una medida de apremio o sanción.",
   "falso_amigo": true,
   "modulos": [
-   34
+   37
   ]
  },
  {
@@ -194,7 +194,7 @@
   "nota": "No es siempre «asalto» en el sentido de robo; la definición depende de la jurisdicción.",
   "falso_amigo": true,
   "modulos": [
-   33
+   36
   ]
  },
  {
@@ -203,7 +203,7 @@
   "nota": "En tributario es la determinación del impuesto por la autoridad.",
   "falso_amigo": false,
   "modulos": [
-   53
+   57
   ]
  },
  {
@@ -212,8 +212,8 @@
   "nota": "Conjunto de bienes y derechos con valor económico.",
   "falso_amigo": false,
   "modulos": [
-   54,
-   51
+   58,
+   55
   ]
  },
  {
@@ -222,7 +222,7 @@
   "nota": "No es «asignación» en general cuando se refiere a traspasar un crédito.",
   "falso_amigo": true,
   "modulos": [
-   20
+   22
   ]
  },
  {
@@ -243,7 +243,7 @@
   "nota": "En Estados Unidos es el abogado en ejercicio; «attorney-in-fact» es un apoderado, sin necesidad de ser abogado.",
   "falso_amigo": false,
   "modulos": [
-   77
+   81
   ]
  },
  {
@@ -252,8 +252,8 @@
   "nota": "La audiencia judicial es «hearing»; «audience» es el público.",
   "falso_amigo": true,
   "modulos": [
-   75,
-   96
+   79,
+   100
   ]
  },
  {
@@ -262,7 +262,7 @@
   "nota": "Revisión de registros o procesos por un tercero o unidad independiente.",
   "falso_amigo": false,
   "modulos": [
-   54
+   58
   ]
  },
  {
@@ -271,8 +271,8 @@
   "nota": "El «arbitral award» es el laudo arbitral, no un premio.",
   "falso_amigo": false,
   "modulos": [
-   29,
-   72
+   32,
+   76
   ]
  },
  {
@@ -281,8 +281,8 @@
   "nota": "Institución que no coincide con el régimen chileno de cautelares y cauciones.",
   "falso_amigo": false,
   "modulos": [
-   34,
-   73
+   37,
+   77
   ]
  },
  {
@@ -291,8 +291,8 @@
   "nota": "Sus funciones varían; no equivale exactamente al receptor judicial.",
   "falso_amigo": false,
   "modulos": [
-   80,
-   73
+   84,
+   77
   ]
  },
  {
@@ -301,7 +301,7 @@
   "nota": "En el régimen chileno vigente se habla de reorganización o liquidación; el término inglés es más general.",
   "falso_amigo": false,
   "modulos": [
-   51
+   55
   ]
  },
  {
@@ -310,7 +310,7 @@
   "nota": "«Admitted to the bar» es estar habilitado para ejercer, no un bar.",
   "falso_amigo": false,
   "modulos": [
-   77
+   81
   ]
  },
  {
@@ -319,8 +319,8 @@
   "nota": "Se especializa en alegar ante tribunales; distinto del «solicitor».",
   "falso_amigo": false,
   "modulos": [
-   73,
-   77
+   77,
+   81
   ]
  },
  {
@@ -329,8 +329,8 @@
   "nota": "En trusts y seguros, quien recibe el beneficio.",
   "falso_amigo": false,
   "modulos": [
-   56,
-   89
+   60,
+   93
   ]
  },
  {
@@ -339,7 +339,7 @@
   "nota": "«The bench» alude a los jueces o su asiento.",
   "falso_amigo": false,
   "modulos": [
-   80
+   84
   ]
  },
  {
@@ -348,8 +348,8 @@
   "nota": "Antes de aprobarse una ley es un «bill».",
   "falso_amigo": false,
   "modulos": [
-   13,
-   74
+   14,
+   78
   ]
  },
  {
@@ -358,7 +358,7 @@
   "nota": "Que obliga; «binding precedent» es el precedente vinculante.",
   "falso_amigo": false,
   "modulos": [
-   73
+   77
   ]
  },
  {
@@ -367,8 +367,8 @@
   "nota": "Según el contexto es un título de deuda o una garantía.",
   "falso_amigo": false,
   "modulos": [
-   55,
-   34
+   59,
+   37
   ]
  },
  {
@@ -377,8 +377,8 @@
   "nota": "«Breach of contract» es incumplimiento contractual.",
   "falso_amigo": false,
   "modulos": [
-   20,
-   22
+   22,
+   24
   ]
  },
  {
@@ -387,7 +387,7 @@
   "nota": "No es «breve» ni solo un resumen: es un escrito que argumenta ante el tribunal.",
   "falso_amigo": false,
   "modulos": [
-   74
+   78
   ]
  },
  {
@@ -396,7 +396,7 @@
   "nota": "Determina quién debe acreditar un hecho.",
   "falso_amigo": false,
   "modulos": [
-   76
+   80
   ]
  },
  {
@@ -405,8 +405,8 @@
   "nota": "En sociedades complementan el instrumento constitutivo.",
   "falso_amigo": false,
   "modulos": [
-   48,
-   89
+   52,
+   93
   ]
  },
  {
@@ -415,7 +415,7 @@
   "nota": "«In his capacity as» significa en su calidad de.",
   "falso_amigo": false,
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -424,7 +424,7 @@
   "nota": "En inglés «jurisprudence» es otra cosa: la filosofía del Derecho.",
   "falso_amigo": false,
   "modulos": [
-   73,
+   77,
    8
   ]
  },
@@ -434,7 +434,7 @@
   "nota": "«In chambers» es en privado, fuera de sala.",
   "falso_amigo": false,
   "modulos": [
-   80
+   84
   ]
  },
  {
@@ -443,7 +443,7 @@
   "nota": "No es «carga» en sentido general; en penal es la imputación de un delito.",
   "falso_amigo": false,
   "modulos": [
-   34
+   37
   ]
  },
  {
@@ -452,8 +452,8 @@
   "nota": "En derecho internacional, «UN Charter» es la Carta de las Naciones Unidas.",
   "falso_amigo": false,
   "modulos": [
-   67,
-   89
+   71,
+   93
   ]
  },
  {
@@ -462,8 +462,8 @@
   "nota": "Término tradicional del common law.",
   "falso_amigo": false,
   "modulos": [
-   18,
-   73
+   20,
+   77
   ]
  },
  {
@@ -472,8 +472,8 @@
   "nota": "«Claim» puede ser la pretensión, el derecho alegado o el siniestro reclamado.",
   "falso_amigo": false,
   "modulos": [
-   27,
-   56
+   30,
+   60
   ]
  },
  {
@@ -482,7 +482,7 @@
   "nota": "Usado sobre todo en Reino Unido y en arbitraje.",
   "falso_amigo": false,
   "modulos": [
-   29
+   32
   ]
  },
  {
@@ -491,7 +491,7 @@
   "nota": "La regulación chilena de intereses colectivos difiere de la anglosajona.",
   "falso_amigo": false,
   "modulos": [
-   57
+   61
   ]
  },
  {
@@ -500,7 +500,7 @@
   "nota": "Disposición individual de un contrato o instrumento.",
   "falso_amigo": false,
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -509,8 +509,8 @@
   "nota": "En fusiones es el acto en que se perfecciona la operación.",
   "falso_amigo": false,
   "modulos": [
-   49,
-   75
+   53,
+   79
   ]
  },
  {
@@ -519,8 +519,8 @@
   "nota": "Normas internas de comportamiento de una organización.",
   "falso_amigo": false,
   "modulos": [
-   78,
-   42
+   82,
+   45
   ]
  },
  {
@@ -529,7 +529,7 @@
   "nota": "No es «colateral» de parentesco en finanzas.",
   "falso_amigo": false,
   "modulos": [
-   55
+   59
   ]
  },
  {
@@ -538,7 +538,7 @@
   "nota": "También puede significar internación en una institución.",
   "falso_amigo": false,
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -547,7 +547,7 @@
   "nota": "No confundir con derecho común chileno, que designa las reglas generales supletorias.",
   "falso_amigo": true,
   "modulos": [
-   73
+   77
   ]
  },
  {
@@ -556,8 +556,8 @@
   "nota": "«Compensation» no es la compensación de obligaciones, que en inglés es «set-off».",
   "falso_amigo": true,
   "modulos": [
-   20,
-   22
+   22,
+   24
   ]
  },
  {
@@ -566,8 +566,8 @@
   "nota": "Para competencia de un tribunal suele usarse «jurisdiction»; «competition» es competencia económica.",
   "falso_amigo": true,
   "modulos": [
-   27,
-   57
+   30,
+   61
   ]
  },
  {
@@ -576,7 +576,7 @@
   "nota": "En Estados Unidos se habla de «antitrust».",
   "falso_amigo": false,
   "modulos": [
-   57
+   61
   ]
  },
  {
@@ -585,7 +585,7 @@
   "nota": "No es solo una queja: en litigación estadounidense es el escrito de demanda.",
   "falso_amigo": true,
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -594,7 +594,7 @@
   "nota": "Programa de prevención y control del cumplimiento.",
   "falso_amigo": false,
   "modulos": [
-   42
+   45
   ]
  },
  {
@@ -603,7 +603,7 @@
   "nota": "No significa compromiso en el sentido de obligarse, que es «commitment» o «undertaking».",
   "falso_amigo": true,
   "modulos": [
-   29
+   32
   ]
  },
  {
@@ -612,7 +612,7 @@
   "nota": "«In confidence» es en reserva.",
   "falso_amigo": true,
   "modulos": [
-   78
+   82
   ]
  },
  {
@@ -621,8 +621,8 @@
   "nota": "Elemento del contrato en common law; no es «consideración» como respeto.",
   "falso_amigo": true,
   "modulos": [
-   73,
-   21
+   77,
+   23
   ]
  },
  {
@@ -631,7 +631,7 @@
   "nota": "No equivale a la conspiración chilena en todos sus alcances.",
   "falso_amigo": false,
   "modulos": [
-   41
+   44
   ]
  },
  {
@@ -640,7 +640,7 @@
   "nota": "Quien adquiere o usa bienes o servicios como destinatario final.",
   "falso_amigo": false,
   "modulos": [
-   57
+   61
   ]
  },
  {
@@ -649,8 +649,8 @@
   "nota": "El alcance y sanciones difieren entre sistemas.",
   "falso_amigo": false,
   "modulos": [
-   73,
-   80
+   77,
+   84
   ]
  },
  {
@@ -659,7 +659,7 @@
   "nota": "No es «contestar» una demanda, que es «answer».",
   "falso_amigo": true,
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -668,8 +668,8 @@
   "nota": "No es «convenio».",
   "falso_amigo": true,
   "modulos": [
-   30,
-   60
+   33,
+   64
   ]
  },
  {
@@ -678,7 +678,7 @@
   "nota": "No es solo convicción: en penal es el veredicto de culpabilidad.",
   "falso_amigo": true,
   "modulos": [
-   35
+   38
   ]
  },
  {
@@ -687,7 +687,7 @@
   "nota": "La tradición anglosajona enfatiza la explotación; la continental incluye derechos morales.",
   "falso_amigo": false,
   "modulos": [
-   63
+   67
   ]
  },
  {
@@ -696,8 +696,8 @@
   "nota": "No equivale a la corporación chilena sin fines de lucro: en inglés suele ser una sociedad con fines comerciales.",
   "falso_amigo": true,
   "modulos": [
-   48,
-   89
+   52,
+   93
   ]
  },
  {
@@ -706,7 +706,7 @@
   "nota": "«Three counts» son tres cargos.",
   "falso_amigo": false,
   "modulos": [
-   34
+   37
   ]
  },
  {
@@ -715,7 +715,7 @@
   "nota": "«General counsel» es el jefe legal de una organización.",
   "falso_amigo": false,
   "modulos": [
-   77
+   81
   ]
  },
  {
@@ -724,7 +724,7 @@
   "nota": "«Court» designa cualquier tribunal, no solo una corte de alzada.",
   "falso_amigo": false,
   "modulos": [
-   80
+   84
   ]
  },
  {
@@ -733,8 +733,8 @@
   "nota": "Obligación asumida en un contrato o instrumento.",
   "falso_amigo": false,
   "modulos": [
-   21,
-   55
+   23,
+   59
   ]
  },
  {
@@ -743,7 +743,7 @@
   "nota": "En Chile «crimen» designa los delitos de mayor gravedad; «crime» en inglés es cualquier delito.",
   "falso_amigo": true,
   "modulos": [
-   31
+   34
   ]
  },
  {
@@ -752,7 +752,7 @@
   "nota": "Interrogatorio de la parte contraria.",
   "falso_amigo": false,
   "modulos": [
-   75
+   79
   ]
  },
  {
@@ -761,8 +761,8 @@
   "nota": "Según el contexto. En familia, «child custody» se acerca al cuidado personal.",
   "falso_amigo": false,
   "modulos": [
-   24,
-   38
+   26,
+   41
   ]
  },
  {
@@ -771,7 +771,7 @@
   "nota": "Singular: el perjuicio sufrido.",
   "falso_amigo": false,
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -780,7 +780,7 @@
   "nota": "En plural es la suma reclamada o concedida, no solo «daños».",
   "falso_amigo": true,
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -789,7 +789,7 @@
   "nota": "Su sentido depende de la jurisdicción.",
   "falso_amigo": false,
   "modulos": [
-   14
+   15
   ]
  },
  {
@@ -798,7 +798,7 @@
   "nota": "También «hecho» o «hazaña» fuera del Derecho.",
   "falso_amigo": false,
   "modulos": [
-   30
+   33
   ]
  },
  {
@@ -807,8 +807,8 @@
   "nota": "«Default judgment» es fallo dictado sin comparecencia del demandado.",
   "falso_amigo": false,
   "modulos": [
-   20,
-   28
+   22,
+   31
   ]
  },
  {
@@ -817,8 +817,8 @@
   "nota": "Se traduce según sea civil o penal.",
   "falso_amigo": false,
   "modulos": [
-   27,
-   34
+   30,
+   37
   ]
  },
  {
@@ -827,7 +827,7 @@
   "nota": "No es «demanda» judicial: esa es «lawsuit» o «complaint».",
   "falso_amigo": true,
   "modulos": [
-   20
+   22
   ]
  },
  {
@@ -836,7 +836,7 @@
   "nota": "Interrogatorio bajo juramento fuera del tribunal y antes del juicio; no es la simple declaración de un testigo en la audiencia chilena.",
   "falso_amigo": true,
   "modulos": [
-   73
+   77
   ]
  },
  {
@@ -845,7 +845,7 @@
   "nota": "«Deprivation of liberty» es privación de libertad.",
   "falso_amigo": false,
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -854,8 +854,8 @@
   "nota": "No es «descubrimiento» en general; en Chile no existe en igual amplitud.",
   "falso_amigo": true,
   "modulos": [
-   73,
-   76
+   77,
+   80
   ]
  },
  {
@@ -864,8 +864,8 @@
   "nota": "Según se trate de una demanda o de un trabajador.",
   "falso_amigo": false,
   "modulos": [
-   45,
-   27
+   48,
+   30
   ]
  },
  {
@@ -874,8 +874,8 @@
   "nota": "Igual que «dismiss», depende del contexto.",
   "falso_amigo": false,
   "modulos": [
-   45,
-   27
+   48,
+   30
   ]
  },
  {
@@ -884,7 +884,7 @@
   "nota": "No es solo «disposición» o norma.",
   "falso_amigo": true,
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -893,8 +893,8 @@
   "nota": "El juez que no comparte la decisión.",
   "falso_amigo": false,
   "modulos": [
-   73,
-   68
+   77,
+   72
   ]
  },
  {
@@ -903,8 +903,8 @@
   "nota": "En transacciones es la revisión previa del objeto.",
   "falso_amigo": false,
   "modulos": [
-   49,
-   42
+   53,
+   45
   ]
  },
  {
@@ -913,8 +913,8 @@
   "nota": "Conjunto de garantías de un procedimiento justo.",
   "falso_amigo": false,
   "modulos": [
-   11,
-   34
+   12,
+   37
   ]
  },
  {
@@ -923,7 +923,7 @@
   "nota": "«Customs duty» es derecho de aduana.",
   "falso_amigo": false,
   "modulos": [
-   53
+   57
   ]
  },
  {
@@ -932,7 +932,7 @@
   "nota": "Derecho de usar predio ajeno para un fin.",
   "falso_amigo": false,
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -941,7 +941,7 @@
   "nota": "El alcance exacto depende del sistema.",
   "falso_amigo": false,
   "modulos": [
-   13
+   14
   ]
  },
  {
@@ -950,7 +950,7 @@
   "nota": "Carga que afecta un bien.",
   "falso_amigo": false,
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -959,8 +959,8 @@
   "nota": "No es «enforzar»; incluye la acción de la autoridad para hacer cumplir.",
   "falso_amigo": false,
   "modulos": [
-   28,
-   15
+   31,
+   16
   ]
  },
  {
@@ -969,8 +969,8 @@
   "nota": "Organización con existencia reconocida.",
   "falso_amigo": false,
   "modulos": [
-   18,
-   48
+   20,
+   52
   ]
  },
  {
@@ -979,8 +979,8 @@
   "nota": "En common law es además un cuerpo de doctrinas y remedios; en finanzas es el patrimonio.",
   "falso_amigo": true,
   "modulos": [
-   73,
-   54
+   77,
+   58
   ]
  },
  {
@@ -989,7 +989,7 @@
   "nota": "No es «estado».",
   "falso_amigo": true,
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -998,8 +998,8 @@
   "nota": "Impide contradecir conducta previa en que otro confió; no es idéntica a la figura continental.",
   "falso_amigo": false,
   "modulos": [
-   73,
-   19
+   77,
+   21
   ]
  },
  {
@@ -1020,7 +1020,7 @@
   "nota": "No significa solo «evidencia» en el sentido de algo obvio; es el conjunto de medios de prueba. Singular e incontable.",
   "falso_amigo": true,
   "modulos": [
-   76
+   80
   ]
  },
  {
@@ -1029,8 +1029,8 @@
   "nota": "«Execution of a contract» es su suscripción, no su cumplimiento.",
   "falso_amigo": true,
   "modulos": [
-   21,
-   30
+   23,
+   33
   ]
  },
  {
@@ -1039,8 +1039,8 @@
   "nota": "No es una exposición.",
   "falso_amigo": true,
   "modulos": [
-   75,
-   76
+   79,
+   80
   ]
  },
  {
@@ -1049,8 +1049,8 @@
   "nota": "Sus reglas difieren de las del perito chileno.",
   "falso_amigo": false,
   "modulos": [
-   76,
-   39
+   80,
+   42
   ]
  },
  {
@@ -1065,7 +1065,7 @@
   "nota": "No es «fe», que se traduce «faith».",
   "falso_amigo": false,
   "modulos": [
-   79
+   83
   ]
  },
  {
@@ -1074,8 +1074,8 @@
   "nota": "Aproximado a crimen; la clasificación de cada país no coincide.",
   "falso_amigo": true,
   "modulos": [
-   31,
-   73
+   34,
+   77
   ]
  },
  {
@@ -1084,8 +1084,8 @@
   "nota": "Quien actúa en interés de otro con deber de lealtad.",
   "falso_amigo": false,
   "modulos": [
-   48,
-   89
+   52,
+   93
   ]
  },
  {
@@ -1094,8 +1094,8 @@
   "nota": "«To file» es ingresar ante el tribunal.",
   "falso_amigo": false,
   "modulos": [
-   74,
-   80
+   78,
+   84
   ]
  },
  {
@@ -1104,7 +1104,7 @@
   "nota": "No es «hallazgo» solo físico; es lo que el tribunal da por establecido.",
   "falso_amigo": false,
   "modulos": [
-   76
+   80
   ]
  },
  {
@@ -1113,7 +1113,7 @@
   "nota": "El fiscal del Ministerio Público es «prosecutor»; «fiscal year» es el año financiero.",
   "falso_amigo": true,
   "modulos": [
-   52
+   56
   ]
  },
  {
@@ -1122,8 +1122,8 @@
   "nota": "Cláusula cuyo alcance depende de su redacción.",
   "falso_amigo": false,
   "modulos": [
-   20,
-   21
+   22,
+   23
   ]
  },
  {
@@ -1132,8 +1132,8 @@
   "nota": "Ciencia aplicada a cuestiones judiciales; «forensic accounting» es contabilidad pericial.",
   "falso_amigo": false,
   "modulos": [
-   38,
-   39
+   41,
+   42
   ]
  },
  {
@@ -1142,8 +1142,8 @@
   "nota": "Privación como sanción o consecuencia.",
   "falso_amigo": false,
   "modulos": [
-   32,
-   42
+   35,
+   45
   ]
  },
  {
@@ -1152,8 +1152,8 @@
   "nota": "Remate o realización del bien dado en garantía.",
   "falso_amigo": false,
   "modulos": [
-   28,
-   23
+   31,
+   25
   ]
  },
  {
@@ -1162,8 +1162,8 @@
   "nota": "No equivale siempre a estafa; su definición varía.",
   "falso_amigo": false,
   "modulos": [
-   33,
-   42
+   36,
+   45
   ]
  },
  {
@@ -1172,7 +1172,7 @@
   "nota": "Las limitaciones y su alcance difieren entre sistemas.",
   "falso_amigo": false,
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -1181,8 +1181,8 @@
   "nota": "Se aplica a sueldos o depósitos.",
   "falso_amigo": false,
   "modulos": [
-   28,
-   51
+   31,
+   55
   ]
  },
  {
@@ -1191,8 +1191,8 @@
   "nota": "Valor intangible de una empresa en marcha.",
   "falso_amigo": false,
   "modulos": [
-   49,
-   54
+   53,
+   58
   ]
  },
  {
@@ -1201,7 +1201,7 @@
   "nota": "En relaciones laborales, procedimiento de reclamo interno.",
   "falso_amigo": false,
   "modulos": [
-   46
+   49
   ]
  },
  {
@@ -1210,8 +1210,8 @@
   "nota": "«Guarantor» es el garante o fiador.",
   "falso_amigo": false,
   "modulos": [
-   21,
-   55
+   23,
+   59
   ]
  },
  {
@@ -1220,8 +1220,8 @@
   "nota": "No es «guardián»; designa a quien representa a un incapaz o menor.",
   "falso_amigo": true,
   "modulos": [
-   25,
-   62
+   27,
+   66
   ]
  },
  {
@@ -1230,7 +1230,7 @@
   "nota": "Veredicto o declaración de culpabilidad.",
   "falso_amigo": false,
   "modulos": [
-   35
+   38
   ]
  },
  {
@@ -1239,7 +1239,7 @@
   "nota": "Acto ante un tribunal o autoridad.",
   "falso_amigo": false,
   "modulos": [
-   75
+   79
   ]
  },
  {
@@ -1248,8 +1248,8 @@
   "nota": "Su admisibilidad varía entre sistemas.",
   "falso_amigo": false,
   "modulos": [
-   76,
-   73
+   80,
+   77
   ]
  },
  {
@@ -1258,7 +1258,7 @@
   "nota": "Quien sucede al causante.",
   "falso_amigo": false,
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -1267,8 +1267,8 @@
   "nota": "En jurisprudencia es la regla decidida; en sociedades, un holding.",
   "falso_amigo": false,
   "modulos": [
-   73,
-   48
+   77,
+   52
   ]
  },
  {
@@ -1277,7 +1277,7 @@
   "nota": "Incluye categorías lícitas e ilícitas según el sistema.",
   "falso_amigo": false,
   "modulos": [
-   33
+   36
   ]
  },
  {
@@ -1286,8 +1286,8 @@
   "nota": "No es la indemnización judicial de perjuicios sin más.",
   "falso_amigo": true,
   "modulos": [
-   21,
-   56
+   23,
+   60
   ]
  },
  {
@@ -1296,8 +1296,8 @@
   "nota": "Figura del sistema anglosajón; no equivale a la formalización chilena.",
   "falso_amigo": false,
   "modulos": [
-   34,
-   73
+   37,
+   77
   ]
  },
  {
@@ -1306,7 +1306,7 @@
   "nota": "En algunos procesos penales es un tipo de acusación escrita.",
   "falso_amigo": false,
   "modulos": [
-   73
+   77
   ]
  },
  {
@@ -1315,8 +1315,8 @@
   "nota": "No es «injunción»; se acerca a una medida cautelar o a una orden definitiva.",
   "falso_amigo": false,
   "modulos": [
-   27,
-   73
+   30,
+   77
   ]
  },
  {
@@ -1325,7 +1325,7 @@
   "nota": "No es injuria, que es «insult» o «slander».",
   "falso_amigo": true,
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -1334,7 +1334,7 @@
   "nota": "Incapacidad de pagar las obligaciones.",
   "falso_amigo": false,
   "modulos": [
-   51
+   55
   ]
  },
  {
@@ -1343,8 +1343,8 @@
   "nota": "Puede ser un título o un tratado.",
   "falso_amigo": false,
   "modulos": [
-   30,
-   69
+   33,
+   73
   ]
  },
  {
@@ -1353,7 +1353,7 @@
   "nota": "En seguros, «policy» es la póliza.",
   "falso_amigo": false,
   "modulos": [
-   56
+   60
   ]
  },
  {
@@ -1362,7 +1362,7 @@
   "nota": "En inglés abarca también patentes y marcas; en Chile se distingue de la propiedad industrial.",
   "falso_amigo": true,
   "modulos": [
-   63
+   67
   ]
  },
  {
@@ -1371,7 +1371,7 @@
   "nota": "En penal anglosajón «intent» se acerca al dolo, sin coincidencia plena.",
   "falso_amigo": false,
   "modulos": [
-   31
+   34
   ]
  },
  {
@@ -1380,8 +1380,8 @@
   "nota": "Protegen mientras se decide el fondo.",
   "falso_amigo": false,
   "modulos": [
-   68,
-   72
+   72,
+   76
   ]
  },
  {
@@ -1390,7 +1390,7 @@
   "nota": "Fallecer sin testamento.",
   "falso_amigo": false,
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -1399,7 +1399,7 @@
   "nota": "El acreedor puede exigir el total a cualquiera.",
   "falso_amigo": false,
   "modulos": [
-   20
+   22
   ]
  },
  {
@@ -1408,7 +1408,7 @@
   "nota": "Colaboración empresarial con formas jurídicas variables.",
   "falso_amigo": false,
   "modulos": [
-   49
+   53
   ]
  },
  {
@@ -1417,7 +1417,7 @@
   "nota": "«Judgement» es una variante ortográfica británica fuera del Derecho.",
   "falso_amigo": false,
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1426,8 +1426,8 @@
   "nota": "Su alcance varía; puede ser de constitucionalidad o de legalidad.",
   "falso_amigo": false,
   "modulos": [
-   12,
-   15
+   13,
+   16
   ]
  },
  {
@@ -1436,8 +1436,8 @@
   "nota": "No es «judiciario».",
   "falso_amigo": false,
   "modulos": [
-   13,
-   80
+   14,
+   84
   ]
  },
  {
@@ -1446,8 +1446,8 @@
   "nota": "En inglés cubre también lo que en Chile es competencia.",
   "falso_amigo": false,
   "modulos": [
-   27,
-   70
+   30,
+   74
   ]
  },
  {
@@ -1457,7 +1457,7 @@
   "falso_amigo": true,
   "modulos": [
    4,
-   73
+   77
   ]
  },
  {
@@ -1466,7 +1466,7 @@
   "nota": "El proceso penal chileno falla con jueces letrados, sin jurado.",
   "falso_amigo": false,
   "modulos": [
-   73
+   77
   ]
  },
  {
@@ -1475,7 +1475,7 @@
   "nota": "Proceso civil iniciado por una parte.",
   "falso_amigo": false,
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1484,7 +1484,7 @@
   "nota": "«Lessor» es arrendador y «lessee» arrendatario.",
   "falso_amigo": false,
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1502,7 +1502,7 @@
   "nota": "Disposición testamentaria de un bien específico; también herencia en sentido amplio.",
   "falso_amigo": false,
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -1511,7 +1511,7 @@
   "nota": "Servicio para quien no puede costear defensa.",
   "falso_amigo": false,
   "modulos": [
-   83
+   87
   ]
  },
  {
@@ -1529,7 +1529,7 @@
   "nota": "Fuera del Derecho puede significar auténtico.",
   "falso_amigo": false,
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -1538,8 +1538,8 @@
   "nota": "En contabilidad «liabilities» son pasivos.",
   "falso_amigo": false,
   "modulos": [
-   22,
-   54
+   24,
+   58
   ]
  },
  {
@@ -1548,8 +1548,8 @@
   "nota": "No es libelo como escrito judicial en general.",
   "falso_amigo": true,
   "modulos": [
-   33,
-   64
+   36,
+   68
   ]
  },
  {
@@ -1567,8 +1567,8 @@
   "nota": "Garantía sobre un bien para asegurar un crédito.",
   "falso_amigo": false,
   "modulos": [
-   23,
-   55
+   25,
+   59
   ]
  },
  {
@@ -1577,7 +1577,7 @@
   "nota": "Realización del patrimonio para pagar.",
   "falso_amigo": false,
   "modulos": [
-   51
+   55
   ]
  },
  {
@@ -1586,8 +1586,8 @@
   "nota": "Actividad de resolver disputas ante tribunales.",
   "falso_amigo": false,
   "modulos": [
-   35,
-   27
+   38,
+   30
   ]
  },
  {
@@ -1596,7 +1596,7 @@
   "nota": "No equivale a «magistrado» de tribunal superior en el uso chileno.",
   "falso_amigo": true,
   "modulos": [
-   73
+   77
   ]
  },
  {
@@ -1605,8 +1605,8 @@
   "nota": "Responsabilidad por mala práctica.",
   "falso_amigo": false,
   "modulos": [
-   61,
-   78
+   65,
+   82
   ]
  },
  {
@@ -1615,8 +1615,8 @@
   "nota": "Puede ser voluntario o involuntario; no equivale a una figura chilena única.",
   "falso_amigo": false,
   "modulos": [
-   33,
-   73
+   36,
+   77
   ]
  },
  {
@@ -1625,7 +1625,7 @@
   "nota": "En contratos, «merger clause» es la cláusula de integridad.",
   "falso_amigo": false,
   "modulos": [
-   49
+   53
   ]
  },
  {
@@ -1634,7 +1634,7 @@
   "nota": "Como adjetivo es «menor» en importancia.",
   "falso_amigo": false,
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -1643,7 +1643,7 @@
   "nota": "No son «minutos» en este uso.",
   "falso_amigo": true,
   "modulos": [
-   48
+   52
   ]
  },
  {
@@ -1652,8 +1652,8 @@
   "nota": "No coincide exactamente con simple delito o falta.",
   "falso_amigo": true,
   "modulos": [
-   31,
-   73
+   34,
+   77
   ]
  },
  {
@@ -1662,8 +1662,8 @@
   "nota": "Sus efectos dependen del sistema.",
   "falso_amigo": false,
   "modulos": [
-   21,
-   73
+   23,
+   77
   ]
  },
  {
@@ -1672,7 +1672,7 @@
   "nota": "Garantía sobre inmueble.",
   "falso_amigo": false,
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -1681,8 +1681,8 @@
   "nota": "En litigación es una petición; no solo moción parlamentaria.",
   "falso_amigo": false,
   "modulos": [
-   27,
-   13
+   30,
+   14
   ]
  },
  {
@@ -1691,7 +1691,7 @@
   "nota": "La equivalencia con homicidio calificado es aproximada.",
   "falso_amigo": false,
   "modulos": [
-   33
+   36
   ]
  },
  {
@@ -1700,8 +1700,8 @@
   "nota": "En common law es además un tort específico.",
   "falso_amigo": false,
   "modulos": [
-   22,
-   31
+   24,
+   34
   ]
  },
  {
@@ -1710,8 +1710,8 @@
   "nota": "El notary public anglosajón no tiene las funciones del notario chileno.",
   "falso_amigo": true,
   "modulos": [
-   30,
-   70
+   33,
+   74
   ]
  },
  {
@@ -1720,8 +1720,8 @@
   "nota": "No es «noticia», que es «news».",
   "falso_amigo": true,
   "modulos": [
-   27,
-   45
+   30,
+   48
   ]
  },
  {
@@ -1730,8 +1730,8 @@
   "nota": "Categoría del common law sin equivalente exacto.",
   "falso_amigo": false,
   "modulos": [
-   73,
-   58
+   77,
+   62
   ]
  },
  {
@@ -1740,7 +1740,7 @@
   "nota": "Declaración solemne de decir verdad.",
   "falso_amigo": false,
   "modulos": [
-   35
+   38
   ]
  },
  {
@@ -1749,7 +1749,7 @@
   "nota": "En audiencia, se plantea contra una pregunta o una prueba.",
   "falso_amigo": false,
   "modulos": [
-   75
+   79
   ]
  },
  {
@@ -1758,7 +1758,7 @@
   "nota": "Puede abarcar infracciones administrativas según el sistema.",
   "falso_amigo": false,
   "modulos": [
-   31
+   34
   ]
  },
  {
@@ -1767,7 +1767,7 @@
   "nota": "Figura cuyo alcance varía entre países.",
   "falso_amigo": false,
   "modulos": [
-   67
+   71
   ]
  },
  {
@@ -1776,8 +1776,8 @@
   "nota": "Norma local o de rango inferior.",
   "falso_amigo": false,
   "modulos": [
-   60,
-   14
+   64,
+   15
   ]
  },
  {
@@ -1786,8 +1786,8 @@
   "nota": "Depende del contexto.",
   "falso_amigo": false,
   "modulos": [
-   73,
-   75
+   77,
+   79
   ]
  },
  {
@@ -1796,7 +1796,7 @@
   "nota": "Libertad anticipada bajo condiciones tras cumplir parte de la pena; distinta de «probation», que sustituye o evita el encierro.",
   "falso_amigo": false,
   "modulos": [
-   44
+   47
   ]
  },
  {
@@ -1805,7 +1805,7 @@
   "nota": "En un juicio o contrato; no es «fiesta» aquí.",
   "falso_amigo": true,
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1814,7 +1814,7 @@
   "nota": "No es la patente municipal chilena, que es un permiso de funcionamiento.",
   "falso_amigo": false,
   "modulos": [
-   63
+   67
   ]
  },
  {
@@ -1823,8 +1823,8 @@
   "nota": "En contratos common law, «penalty» puede ser inexigible a diferencia de la cláusula penal.",
   "falso_amigo": false,
   "modulos": [
-   32,
-   21
+   35,
+   23
   ]
  },
  {
@@ -1833,7 +1833,7 @@
   "nota": "Mentir bajo juramento; el tipo penal varía.",
   "falso_amigo": false,
   "modulos": [
-   35
+   38
   ]
  },
  {
@@ -1842,7 +1842,7 @@
   "nota": "Escrito que pide algo a un tribunal o autoridad.",
   "falso_amigo": false,
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -1851,7 +1851,7 @@
   "nota": "Parte que inicia la demanda civil.",
   "falso_amigo": false,
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1860,8 +1860,8 @@
   "nota": "No es «pleito», que es «lawsuit».",
   "falso_amigo": false,
   "modulos": [
-   34,
-   73
+   37,
+   77
   ]
  },
  {
@@ -1870,7 +1870,7 @@
   "nota": "Demanda, contestación y escritos afines.",
   "falso_amigo": false,
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1879,8 +1879,8 @@
   "nota": "No es «policía» (police).",
   "falso_amigo": true,
   "modulos": [
-   56,
-   92
+   60,
+   96
   ]
  },
  {
@@ -1889,8 +1889,8 @@
   "nota": "No es necesario que el apoderado sea abogado.",
   "falso_amigo": false,
   "modulos": [
-   21,
-   30
+   23,
+   33
   ]
  },
  {
@@ -1899,7 +1899,7 @@
   "nota": "Fallo anterior que orienta o vincula casos posteriores.",
   "falso_amigo": false,
   "modulos": [
-   73
+   77
   ]
  },
  {
@@ -1908,7 +1908,7 @@
   "nota": "«Preliminary hearing» es una audiencia previa.",
   "falso_amigo": false,
   "modulos": [
-   35
+   38
   ]
  },
  {
@@ -1917,9 +1917,9 @@
   "nota": "En common law se usa sobre todo para derechos adquiridos por uso prolongado, como servidumbres; la extintiva suele ser «statute of limitations».",
   "falso_amigo": true,
   "modulos": [
-   20,
-   23,
-   61
+   22,
+   25,
+   65
   ]
  },
  {
@@ -1934,8 +1934,8 @@
   "nota": "No es «probación».",
   "falso_amigo": false,
   "modulos": [
-   32,
-   44
+   35,
+   47
   ]
  },
  {
@@ -1944,8 +1944,8 @@
   "nota": "No es «probar».",
   "falso_amigo": true,
   "modulos": [
-   26,
-   73
+   28,
+   77
   ]
  },
  {
@@ -1954,7 +1954,7 @@
   "nota": "Conjunto de actos de un proceso.",
   "falso_amigo": false,
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -1963,7 +1963,7 @@
   "nota": "No es «proseguir», que es «continue».",
   "falso_amigo": true,
   "modulos": [
-   36
+   39
   ]
  },
  {
@@ -1972,7 +1972,7 @@
   "nota": "Representa la acusación pública.",
   "falso_amigo": false,
   "modulos": [
-   36
+   39
   ]
  },
  {
@@ -1981,7 +1981,7 @@
   "nota": "En juntas de accionistas.",
   "falso_amigo": false,
   "modulos": [
-   48
+   52
   ]
  },
  {
@@ -1990,7 +1990,7 @@
   "nota": "Abogado que asume la defensa de imputados.",
   "falso_amigo": false,
   "modulos": [
-   36
+   39
   ]
  },
  {
@@ -1999,8 +1999,8 @@
   "nota": "Según el contexto, «contrary to public policy» es contrario al orden público.",
   "falso_amigo": true,
   "modulos": [
-   70,
-   92
+   74,
+   96
   ]
  },
  {
@@ -2018,8 +2018,8 @@
   "nota": "Sanción civil adicional propia del common law; no forma parte de la regla general chilena de reparación.",
   "falso_amigo": false,
   "modulos": [
-   22,
-   73
+   24,
+   77
   ]
  },
  {
@@ -2034,7 +2034,7 @@
   "nota": "No es «recordar».",
   "falso_amigo": true,
   "modulos": [
-   80
+   84
   ]
  },
  {
@@ -2043,8 +2043,8 @@
   "nota": "Un «release» contractual libera de reclamos.",
   "falso_amigo": false,
   "modulos": [
-   21,
-   45
+   23,
+   48
   ]
  },
  {
@@ -2053,8 +2053,8 @@
   "nota": "No es solo remedio médico.",
   "falso_amigo": false,
   "modulos": [
-   22,
-   73
+   24,
+   77
   ]
  },
  {
@@ -2063,7 +2063,7 @@
   "nota": "No es «remover» siempre en sentido de agitar; en cargos significa destituir.",
   "falso_amigo": false,
   "modulos": [
-   13
+   14
   ]
  },
  {
@@ -2081,8 +2081,8 @@
   "nota": "Su alcance no coincide con la nulidad relativa chilena.",
   "falso_amigo": true,
   "modulos": [
-   19,
-   73
+   21,
+   77
   ]
  },
  {
@@ -2091,7 +2091,7 @@
   "nota": "No es «resignación» de ánimo aquí.",
   "falso_amigo": true,
   "modulos": [
-   45
+   48
   ]
  },
  {
@@ -2100,8 +2100,8 @@
   "nota": "Depende del procedimiento.",
   "falso_amigo": false,
   "modulos": [
-   28,
-   29
+   31,
+   32
   ]
  },
  {
@@ -2110,8 +2110,8 @@
   "nota": "Se acerca a ciertas medidas de protección.",
   "falso_amigo": false,
   "modulos": [
-   25,
-   87
+   27,
+   91
   ]
  },
  {
@@ -2126,7 +2126,7 @@
   "nota": "No es «retenedor» de impuestos.",
   "falso_amigo": true,
   "modulos": [
-   79
+   83
   ]
  },
  {
@@ -2135,7 +2135,7 @@
   "nota": "Del tribunal o árbitro sobre un punto.",
   "falso_amigo": false,
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -2144,7 +2144,7 @@
   "nota": "Autorización para registrar un lugar.",
   "falso_amigo": false,
   "modulos": [
-   37
+   40
   ]
  },
  {
@@ -2159,8 +2159,8 @@
   "nota": "En penal es la pena impuesta, no toda sentencia, que es «judgment».",
   "falso_amigo": true,
   "modulos": [
-   32,
-   35
+   35,
+   38
   ]
  },
  {
@@ -2169,8 +2169,8 @@
   "nota": "No es un «servicio» al cliente.",
   "falso_amigo": false,
   "modulos": [
-   27,
-   70
+   30,
+   74
   ]
  },
  {
@@ -2179,7 +2179,7 @@
   "nota": "No es «apartar».",
   "falso_amigo": false,
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -2188,7 +2188,7 @@
   "nota": "No es «asentamiento» en este contexto.",
   "falso_amigo": false,
   "modulos": [
-   29
+   32
   ]
  },
  {
@@ -2197,7 +2197,7 @@
   "nota": "Titular de acciones de una sociedad.",
   "falso_amigo": false,
   "modulos": [
-   48
+   52
   ]
  },
  {
@@ -2206,7 +2206,7 @@
   "nota": "No coincide exactamente con injuria o calumnia.",
   "falso_amigo": false,
   "modulos": [
-   33
+   36
   ]
  },
  {
@@ -2215,8 +2215,8 @@
   "nota": "No es un «solicitante».",
   "falso_amigo": true,
   "modulos": [
-   73,
-   77
+   77,
+   81
   ]
  },
  {
@@ -2225,7 +2225,7 @@
   "nota": "No es «estatuto» de una sociedad, que es «bylaws» o «articles».",
   "falso_amigo": true,
   "modulos": [
-   73,
+   77,
    9
   ]
  },
@@ -2235,8 +2235,8 @@
   "nota": "Límite temporal para accionar, fijado por ley.",
   "falso_amigo": false,
   "modulos": [
-   20,
-   73
+   22,
+   77
   ]
  },
  {
@@ -2245,7 +2245,7 @@
   "nota": "No es «quedarse».",
   "falso_amigo": false,
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -2254,8 +2254,8 @@
   "nota": "Ordena comparecer o entregar documentos.",
   "falso_amigo": false,
   "modulos": [
-   73,
-   76
+   77,
+   80
   ]
  },
  {
@@ -2264,7 +2264,7 @@
   "nota": "Como sustantivo es la filial.",
   "falso_amigo": false,
   "modulos": [
-   48
+   52
   ]
  },
  {
@@ -2273,8 +2273,8 @@
   "nota": "Transmisión del patrimonio por causa de muerte; también sucesión de Estados.",
   "falso_amigo": false,
   "modulos": [
-   26,
-   69
+   28,
+   73
   ]
  },
  {
@@ -2283,7 +2283,7 @@
   "nota": "Iniciar un juicio civil.",
   "falso_amigo": false,
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -2292,7 +2292,7 @@
   "nota": "No es «sumario».",
   "falso_amigo": false,
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -2301,7 +2301,7 @@
   "nota": "Quien garantiza la deuda ajena.",
   "falso_amigo": false,
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -2310,7 +2310,7 @@
   "nota": "La declaración del testigo en juicio; no el testimonio de escritura chileno.",
   "falso_amigo": true,
   "modulos": [
-   35
+   38
   ]
  },
  {
@@ -2319,8 +2319,8 @@
   "nota": "No es «tortura» ni «entuerto»; se acerca a delito y cuasidelito civil.",
   "falso_amigo": false,
   "modulos": [
-   22,
-   73
+   24,
+   77
   ]
  },
  {
@@ -2329,7 +2329,7 @@
   "nota": "Información reservada con valor económico.",
   "falso_amigo": false,
   "modulos": [
-   63
+   67
   ]
  },
  {
@@ -2338,7 +2338,7 @@
   "nota": "Signo distintivo de productos o servicios.",
   "falso_amigo": false,
   "modulos": [
-   63
+   67
   ]
  },
  {
@@ -2347,7 +2347,7 @@
   "nota": "Acuerdo internacional; en algunos países «agreement» tiene tratamiento distinto.",
   "falso_amigo": false,
   "modulos": [
-   69
+   73
   ]
  },
  {
@@ -2356,8 +2356,8 @@
   "nota": "En otros contextos «trial» significa ensayo o prueba (clinical trial).",
   "falso_amigo": false,
   "modulos": [
-   35,
-   75
+   38,
+   79
   ]
  },
  {
@@ -2366,8 +2366,8 @@
   "nota": "No es el fideicomiso chileno ni solo confianza.",
   "falso_amigo": false,
   "modulos": [
-   73,
-   26
+   77,
+   28
   ]
  },
  {
@@ -2376,7 +2376,7 @@
   "nota": "No es un simple «encargado de confianza».",
   "falso_amigo": false,
   "modulos": [
-   73
+   77
   ]
  },
  {
@@ -2391,7 +2391,7 @@
   "nota": "En litigación es una promesa formal ante el tribunal.",
   "falso_amigo": false,
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -2400,8 +2400,8 @@
   "nota": "No es «venida».",
   "falso_amigo": false,
   "modulos": [
-   27,
-   70
+   30,
+   74
   ]
  },
  {
@@ -2410,7 +2410,7 @@
   "nota": "Decisión sobre los hechos y la culpabilidad.",
   "falso_amigo": false,
   "modulos": [
-   35
+   38
   ]
  },
  {
@@ -2419,7 +2419,7 @@
   "nota": "No es «exención» tributaria en general.",
   "falso_amigo": false,
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -2428,8 +2428,8 @@
   "nota": "«Arrest warrant» es orden de detención.",
   "falso_amigo": false,
   "modulos": [
-   34,
-   37
+   37,
+   40
   ]
  },
  {
@@ -2438,8 +2438,8 @@
   "nota": "Afirmación o promesa sobre la cosa o el servicio.",
   "falso_amigo": false,
   "modulos": [
-   21,
-   57
+   23,
+   61
   ]
  },
  {
@@ -2448,8 +2448,8 @@
   "nota": "Persona que informa irregularidades de una organización.",
   "falso_amigo": false,
   "modulos": [
-   42,
-   78
+   45,
+   82
   ]
  },
  {
@@ -2458,7 +2458,7 @@
   "nota": "Además de auxiliar de futuro, es sustantivo: testamento.",
   "falso_amigo": false,
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -2467,7 +2467,7 @@
   "nota": "Retención practicada por quien paga.",
   "falso_amigo": false,
   "modulos": [
-   52
+   56
   ]
  },
  {
@@ -2476,7 +2476,7 @@
   "nota": "También «presenciar».",
   "falso_amigo": false,
   "modulos": [
-   35
+   38
   ]
  },
  {
@@ -2485,7 +2485,7 @@
   "nota": "Forma tradicional del common law.",
   "falso_amigo": false,
   "modulos": [
-   73
+   77
   ]
  },
  {
@@ -2494,7 +2494,7 @@
   "nota": "Los requisitos y remedios dependen del sistema.",
   "falso_amigo": false,
   "modulos": [
-   45
+   48
   ]
  },
  {
@@ -2503,7 +2503,7 @@
   "nota": "Se acepta normalmente en línea.",
   "falso_amigo": false,
   "modulos": [
-   63
+   67
   ]
  },
  {
@@ -2512,7 +2512,7 @@
   "nota": "Custodia por un tercero.",
   "falso_amigo": false,
   "modulos": [
-   63
+   67
   ]
  },
  {
@@ -2521,7 +2521,7 @@
   "nota": "Fija parámetros medibles.",
   "falso_amigo": false,
   "modulos": [
-   63
+   67
   ]
  },
  {
@@ -2530,7 +2530,7 @@
   "nota": "Figura del derecho estadounidense; no equivale sin más a las reglas chilenas.",
   "falso_amigo": false,
   "modulos": [
-   63
+   67
   ]
  },
  {
@@ -2539,7 +2539,7 @@
   "nota": "«Free» alude a libertad, no necesariamente a gratuidad.",
   "falso_amigo": true,
   "modulos": [
-   63
+   67
   ]
  }
 ]

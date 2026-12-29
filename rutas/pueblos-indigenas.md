@@ -3,9 +3,9 @@
 
 # 🪶 Pueblos indígenas y derechos de grupos
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -61,32 +61,32 @@ El programa **no** te habilita ni te autoriza a representar a una comunidad. Te 
 
 ## 🗺️ Tu ruta en el programa
 
-**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 78 — Ética y deontología profesional](../curriculum/modulos/modulo-78.md). Hazlos primero; el resto se apoya en ellos.
+**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 82 — Ética y deontología profesional](../curriculum/modulos/modulo-82.md). Hazlos primero; el resto se apoya en ellos.
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 10 — Teoría de la Constitución y bases de la institucionalidad**](../curriculum/modulos/modulo-10.md) (clases 10-01 a 10-17). Es el marco constitucional y la historia del reconocimiento.
-   Clases clave: [10-04 · Historia constitucional de Chile](../curriculum/modulos/modulo-10.md), [10-05 · Proceso constituyente reciente y sus lecciones](../curriculum/modulos/modulo-10.md), [10-03 · Supremacía constitucional y fuerza normativa](../curriculum/modulos/modulo-10.md)
-2. 📚 [**Módulo 11 — Derechos fundamentales y garantías constitucionales**](../curriculum/modulos/modulo-11.md) (clases 11-01 a 11-26). Incluye los derechos de los pueblos indígenas y las garantías para exigirlos.
-   Clases clave: [11-18 · Derechos de los pueblos indígenas](../curriculum/modulos/modulo-11.md), [11-19 · Recurso de protección](../curriculum/modulos/modulo-11.md), [11-05 · Igualdad ante la ley y no discriminación](../curriculum/modulos/modulo-11.md)
-3. 📚 [**Módulo 58 — Derecho ambiental**](../curriculum/modulos/modulo-58.md) (clases 58-01 a 58-21). Conecta evaluación ambiental, participación y consulta indígena.
-   Clases clave: [58-07 · Participación ciudadana y consulta indígena en la evaluación ambiental](../curriculum/modulos/modulo-58.md), [58-05 · Sistema de Evaluación de Impacto Ambiental: proyectos y actividades sometidos](../curriculum/modulos/modulo-58.md), [58-14 · Tribunales Ambientales: competencia y procedimientos](../curriculum/modulos/modulo-58.md)
-4. 📚 [**Módulo 59 — Aguas, minería y energía**](../curriculum/modulos/modulo-59.md) (clases 59-01 a 59-20). Aborda aguas y recursos naturales, frecuentes en conflictos territoriales.
-   Clases clave: [59-02 · Código de Aguas: dominio público y derechos de aprovechamiento](../curriculum/modulos/modulo-59.md), [59-05 · Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso](../curriculum/modulos/modulo-59.md), [59-01 · Bienes nacionales de uso público y dominio del Estado sobre recursos naturales](../curriculum/modulos/modulo-59.md)
-5. 📚 [**Módulo 67 — Derechos humanos: sistema universal**](../curriculum/modulos/modulo-67.md) (clases 67-01 a 67-19). Da los estándares universales sobre derechos de pueblos y no discriminación.
-   Clases clave: [67-01 · Concepto y fundamentos de los derechos humanos](../curriculum/modulos/modulo-67.md), [67-05 · Convenciones temáticas: tortura, discriminación racial, mujer, niñez](../curriculum/modulos/modulo-67.md), [67-12 · Empresas y derechos humanos: principios rectores y debida diligencia](../curriculum/modulos/modulo-67.md)
-6. 📚 [**Módulo 68 — Derechos humanos: sistema interamericano**](../curriculum/modulos/modulo-68.md) (clases 68-01 a 68-19). Reúne la jurisprudencia y los mecanismos del sistema interamericano.
-   Clases clave: [68-12 · Control de convencionalidad](../curriculum/modulos/modulo-68.md), [68-11 · Reparaciones integrales y garantías de no repetición](../curriculum/modulos/modulo-68.md), [68-10 · Procedimiento contencioso ante la Corte](../curriculum/modulos/modulo-68.md)
-7. 📚 [**Módulo 86 — Pueblos indígenas y derecho**](../curriculum/modulos/modulo-86.md) (clases 86-01 a 86-16). Es el módulo propio del rol: consulta, tierras, derecho propio y peritajes culturales.
-   Clases clave: [86-02 · Convenio 169 de la OIT y su aplicación interna](../curriculum/modulos/modulo-86.md), [86-08 · Consulta previa libre e informada: contenido y procedimiento](../curriculum/modulos/modulo-86.md), [86-09 · Derecho propio y costumbre indígena como fuente](../curriculum/modulos/modulo-86.md), [86-12 · Peritajes culturales e informes antropológicos en juicio](../curriculum/modulos/modulo-86.md)
+1. 📚 [**Módulo 11 — Teoría de la Constitución y bases de la institucionalidad**](../curriculum/modulos/modulo-11.md) (clases 11-01 a 11-17). Es el marco constitucional y la historia del reconocimiento.
+   Clases clave: [11-04 · Historia constitucional de Chile](../curriculum/modulos/modulo-11.md), [11-05 · Proceso constituyente reciente y sus lecciones](../curriculum/modulos/modulo-11.md), [11-03 · Supremacía constitucional y fuerza normativa](../curriculum/modulos/modulo-11.md)
+2. 📚 [**Módulo 12 — Derechos fundamentales y garantías constitucionales**](../curriculum/modulos/modulo-12.md) (clases 12-01 a 12-27). Incluye los derechos de los pueblos indígenas y las garantías para exigirlos.
+   Clases clave: [12-18 · Derechos de los pueblos indígenas](../curriculum/modulos/modulo-12.md), [12-19 · Recurso de protección](../curriculum/modulos/modulo-12.md), [12-05 · Igualdad ante la ley y no discriminación](../curriculum/modulos/modulo-12.md)
+3. 📚 [**Módulo 62 — Derecho ambiental**](../curriculum/modulos/modulo-62.md) (clases 62-01 a 62-24). Conecta evaluación ambiental, participación y consulta indígena.
+   Clases clave: [62-07 · Participación ciudadana y consulta indígena en la evaluación ambiental](../curriculum/modulos/modulo-62.md), [62-05 · Sistema de Evaluación de Impacto Ambiental: proyectos y actividades sometidos](../curriculum/modulos/modulo-62.md), [62-14 · Tribunales Ambientales: competencia y procedimientos](../curriculum/modulos/modulo-62.md)
+4. 📚 [**Módulo 63 — Aguas, minería y energía**](../curriculum/modulos/modulo-63.md) (clases 63-01 a 63-20). Aborda aguas y recursos naturales, frecuentes en conflictos territoriales.
+   Clases clave: [63-02 · Código de Aguas: dominio público y derechos de aprovechamiento](../curriculum/modulos/modulo-63.md), [63-05 · Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso](../curriculum/modulos/modulo-63.md), [63-01 · Bienes nacionales de uso público y dominio del Estado sobre recursos naturales](../curriculum/modulos/modulo-63.md)
+5. 📚 [**Módulo 71 — Derechos humanos: sistema universal**](../curriculum/modulos/modulo-71.md) (clases 71-01 a 71-19). Da los estándares universales sobre derechos de pueblos y no discriminación.
+   Clases clave: [71-01 · Concepto y fundamentos de los derechos humanos](../curriculum/modulos/modulo-71.md), [71-05 · Convenciones temáticas: tortura, discriminación racial, mujer, niñez](../curriculum/modulos/modulo-71.md), [71-12 · Empresas y derechos humanos: principios rectores y debida diligencia](../curriculum/modulos/modulo-71.md)
+6. 📚 [**Módulo 72 — Derechos humanos: sistema interamericano**](../curriculum/modulos/modulo-72.md) (clases 72-01 a 72-19). Reúne la jurisprudencia y los mecanismos del sistema interamericano.
+   Clases clave: [72-12 · Control de convencionalidad](../curriculum/modulos/modulo-72.md), [72-11 · Reparaciones integrales y garantías de no repetición](../curriculum/modulos/modulo-72.md), [72-10 · Procedimiento contencioso ante la Corte](../curriculum/modulos/modulo-72.md)
+7. 📚 [**Módulo 90 — Pueblos indígenas y derecho**](../curriculum/modulos/modulo-90.md) (clases 90-01 a 90-16). Es el módulo propio del rol: consulta, tierras, derecho propio y peritajes culturales.
+   Clases clave: [90-02 · Convenio 169 de la OIT y su aplicación interna](../curriculum/modulos/modulo-90.md), [90-08 · Consulta previa libre e informada: contenido y procedimiento](../curriculum/modulos/modulo-90.md), [90-09 · Derecho propio y costumbre indígena como fuente](../curriculum/modulos/modulo-90.md), [90-12 · Peritajes culturales e informes antropológicos en juicio](../curriculum/modulos/modulo-90.md)
 
 ### Ampliación
 
-- [Módulo 18 — Personas y bienes](../curriculum/modulos/modulo-18.md): personas y bienes, base de la propiedad y la capacidad.
-- [Módulo 23 — Derechos reales, posesión y propiedad](../curriculum/modulos/modulo-23.md): derechos reales y propiedad, útiles para tierras.
-- [Módulo 24 — Derecho de familia](../curriculum/modulos/modulo-24.md): familia, con enfoque intercultural.
-- [Módulo 31 — Ley penal y teoría del delito](../curriculum/modulos/modulo-31.md): ley penal y estándares para casos con pertenencia indígena.
-- [Módulo 60 — Urbanismo, construcción e inmobiliario](../curriculum/modulos/modulo-60.md): urbanismo y suelo en zonas de conflicto territorial.
+- [Módulo 20 — Personas y bienes](../curriculum/modulos/modulo-20.md): personas y bienes, base de la propiedad y la capacidad.
+- [Módulo 25 — Derechos reales, posesión y propiedad](../curriculum/modulos/modulo-25.md): derechos reales y propiedad, útiles para tierras.
+- [Módulo 26 — Derecho de familia](../curriculum/modulos/modulo-26.md): familia, con enfoque intercultural.
+- [Módulo 34 — Ley penal y teoría del delito](../curriculum/modulos/modulo-34.md): ley penal y estándares para casos con pertenencia indígena.
+- [Módulo 64 — Urbanismo, construcción e inmobiliario](../curriculum/modulos/modulo-64.md): urbanismo y suelo en zonas de conflicto territorial.
 
 ### Práctica
 
@@ -118,17 +118,17 @@ El programa no habilita, no certifica ni reemplaza el título o la acreditación
 
 ## ❌ Mitos
 
-- **Mito: «La consulta es una formalidad previa.»** Es un proceso con contenido; estudia el módulo 86.
+- **Mito: «La consulta es una formalidad previa.»** Es un proceso con contenido; estudia el módulo 90.
 - **Mito: «Hay un solo pueblo y una sola cultura.»** Hay pueblos distintos con realidades diferentes.
 - **Mito: «El derecho propio no es derecho.»** El pluralismo jurídico se estudia con matices y límites.
 - **Mito: «Un peritaje cultural lo resuelve todo.»** Es una prueba más, que se valora con las demás.
 
 ## 🚀 Siguientes pasos
 
-1. Haz la base común: módulos 01, 08, 09 y 78.
-2. Estudia el módulo 86 y distingue consulta, participación y consentimiento.
-3. Lee el módulo 68 y resume dos estándares interamericanos con su fuente.
-4. Revisa el vínculo ambiental en el módulo 58.
+1. Haz la base común: módulos 01, 08, 09 y 82.
+2. Estudia el módulo 90 y distingue consulta, participación y consentimiento.
+3. Lee el módulo 72 y resume dos estándares interamericanos con su fuente.
+4. Revisa el vínculo ambiental en el módulo 62.
 5. Prepara el informe FICTICIO y verifícalo con el [Auditor de vigencia](../agents/auditor-de-vigencia.md).
 6. Entrega la evidencia y contrástala con la rúbrica.
 

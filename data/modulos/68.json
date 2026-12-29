@@ -1,90 +1,100 @@
 {
- "de_que_trata": "Este módulo enseña a usar el sistema interamericano de derechos humanos, el que más cerca queda de la práctica en Chile. Se parte de la Organización de los Estados Americanos y de la Declaración Americana, se estudia la Convención Americana con sus derechos y con las obligaciones de respetar y garantizar, y luego se recorren los dos órganos del sistema: la Comisión Interamericana y la Corte Interamericana.\n\nLa parte central sigue el camino de un caso. Primero la petición individual ante la Comisión, con sus requisitos, las medidas cautelares y las soluciones amistosas. Después, si el caso llega a la Corte, el procedimiento contencioso, la fase de reparaciones integrales y las garantías de no repetición. Aparecen además las opiniones consultivas, el control de convencionalidad, que obliga a los jueces internos a mirar la Convención, y la supervisión del cumplimiento de las sentencias.\n\nLa última parte baja a lo práctico: cómo ha cumplido el Estado de Chile las decisiones interamericanas, qué dice el sistema sobre el derecho a un medio ambiente sano y la emergencia climática, y cómo se preparan las audiencias ante la Comisión y la Corte. Quien lo termina entiende en qué momento conviene acudir al sistema, qué puede esperar del procedimiento, y sabe que sus decisiones se citan con la identificación exacta del órgano y del documento.",
- "por_que_aqui": "Este módulo sigue al de derechos humanos en el sistema universal y lo usa como base. Allí se aprendieron las ideas de tratado, comité y dictamen; aquí se ve un sistema regional que, a diferencia del universal, tiene un tribunal propio cuyas sentencias obligan al Estado condenado. Esa diferencia explica por qué se estudia con más detalle.\n\nDa por sabido el concepto de derechos humanos, la distinción entre obligaciones inmediatas y progresivas y las bases del Derecho constitucional chileno. Habilita el módulo de derecho internacional público, donde se profundiza la responsabilidad internacional del Estado, y los módulos de práctica que enseñan a litigar y a argumentar con jurisprudencia.\n\nEstá antes de los módulos más técnicos del bloque porque el control de convencionalidad y las reparaciones son conceptos que los jueces y abogados chilenos ya usan a diario. Verlos pronto permite reconocerlos cuando aparezcan en otras materias, como el derecho penal internacional o el de pueblos indígenas.",
- "antes_de_empezar": "Se requiere saber qué es un derecho fundamental y tener una idea de cómo funciona un proceso judicial en Chile. No hace falta haber leído sentencias internacionales; el módulo enseña a leerlas con una pauta: hechos, derechos alegados, razonamiento de la Corte, orden de reparación.\n\nHábito propio de este módulo: distinguir siempre entre Comisión y Corte. Muchas personas dicen 'la Corte Interamericana' para todo, y eso lleva a errores sobre quién decide qué. Anota, además, la etapa del caso: petición, admisibilidad, fondo, sumisión a la Corte, reparaciones, supervisión.\n\nNo se citan aquí artículos ni sentencias concretas desde la memoria. Cada vez que una clase use un caso real o una cifra, se verifica en el sitio oficial de la Corte o de la Comisión al desarrollar la clase.",
+ "de_que_trata": "El módulo estudia cómo se regulan los canales por los que circulan la voz, la imagen y los datos, y qué límites tienen los contenidos. La primera parte trata de telecomunicaciones: la ley general, la Subsecretaría, las concesiones, permisos y espectro radioeléctrico, los derechos de los usuarios, la neutralidad de red y la libre competencia en el sector.\n\nLa segunda parte entra a la libertad de expresión y los medios: prensa, derecho a la información, regulación de contenidos y rol del Consejo Nacional de Televisión, publicidad con sus límites y su autorregulación, derecho a la honra, rectificación y responsabilidad de los medios. Se agregan la actividad audiovisual y cinematográfica con su fomento y calificación.\n\nLa tercera parte lleva a lo digital: comercio electrónico y contratación a distancia, responsabilidad de plataformas e intermediarios, moderación de contenidos y remoción por infracción de derechos, y regulación de servicios digitales e inteligencia artificial desde una mirada comparada. Se suma un bloque sobre prensa y proceso penal: acceso a tribunales, reserva de la investigación, secreto de las fuentes, juicios paralelos, protección de periodistas y vías judiciales urgentes contra contenido en línea.\n\nLos casos son FICTICIOS, como un medio que publica un rumor o una plataforma que no remueve una imagen.\n\nUna clase aplica a plataformas, criptoactivos y datos el llamado «protocolo de vacío legal»: un método de análisis para situaciones nuevas que la ley no regula con claridad. Su contenido exacto se define al desarrollar la clase; mientras tanto, el criterio es ubicar la norma más cercana, comparar con otros sistemas y declarar qué queda sin resolver.",
+ "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Contratos civiles. Las concesiones y la regulación sectorial son derecho administrativo, y el comercio electrónico y la contratación a distancia se apoyan en la teoría del contrato.\n\nSe conecta con Derechos fundamentales y garantías constitucionales, que fundamentan la libertad de expresión y la honra; con Libre competencia y protección del consumidor, por la neutralidad y los derechos del usuario; con Transparencia, datos personales y gobierno abierto, y con LegalTech, datos, ciberseguridad e inteligencia artificial jurídica; con Ciberdelitos, OSINT y forensia digital, por la responsabilidad en línea; y con Proceso penal, por la relación entre prensa y reserva de la investigación. También con Propiedad intelectual e industrial, por el contenido.\n\nAl cerrarlo, quien estudia puede tomar un conflicto FICTICIO en línea o en un medio, nombrar los derechos que chocan y señalar qué vía, administrativa o judicial, corresponde primero.",
+ "antes_de_empezar": "No se necesitan conocimientos técnicos de redes. Sí conviene tener claro el significado de la libertad de expresión como derecho que tiene límites. Es útil seguir un caso FICTICIO de una publicación polémica y preguntarse qué derechos chocan.\n\nPara ordenar cada conflicto FICTICIO, responde cuatro preguntas: quién habla, quién resulta afectado, por qué canal se difunde y si hay una vía urgente. Las normas de plataformas e inteligencia artificial son cambiantes y se comparan entre países; se verifica cada regla en la fuente oficial. El módulo no ofrece asesoría sobre un caso real.",
  "conceptos_clave": [
   {
-   "titulo": "Respeto y garantía",
-   "texto": "Respetar es no violar el derecho; garantizar es organizar el Estado para que el derecho pueda ejercerse y se investiguen las violaciones. Es como un edificio: no basta no dañarlo, hay que mantenerlo seguro."
+   "titulo": "Espectro radioeléctrico",
+   "texto": "Es un recurso limitado por el que viajan señales de radio, televisión y datos. El Estado reparte su uso mediante concesiones y permisos para evitar interferencias."
   },
   {
-   "titulo": "Control de convencionalidad",
-   "texto": "Los jueces nacionales deben mirar la Convención y la interpretación de la Corte al aplicar el Derecho interno. Ejemplo FICTICIO: un juez revisa si una norma local se ajusta al estándar interamericano antes de aplicarla."
+   "titulo": "Neutralidad de red",
+   "texto": "Los proveedores de internet no deberían favorecer ni bloquear contenidos de forma arbitraria. Se compara con una carretera que no distingue entre autos."
   },
   {
-   "titulo": "Reparación integral",
-   "texto": "No es solo una indemnización: incluye restitución, rehabilitación, satisfacción y garantías de no repetición, como cambios de práctica o de ley. Busca arreglar el daño y evitar que se repita."
+   "titulo": "Libertad de expresión y honra",
+   "texto": "Ambas protegen bienes valiosos y pueden chocar. Se resuelve ponderando el interés público de la información, su veracidad y el daño a la persona."
   },
   {
-   "titulo": "Medidas cautelares",
-   "texto": "Son órdenes urgentes de la Comisión para evitar un daño grave e irreparable mientras se estudia un caso. Funcionan como un freno de emergencia, no como una decisión de fondo."
+   "titulo": "Juicios paralelos",
+   "texto": "Son la cobertura mediática que condena antes del tribunal. Pueden dañar la presunción de inocencia, y el Derecho busca equilibrar información y garantías."
   },
   {
-   "titulo": "Supervisión de cumplimiento",
-   "texto": "Después de la sentencia, la Corte revisa si el Estado cumplió cada medida ordenada. El caso no termina con el fallo, sino cuando se cumple."
+   "titulo": "Responsabilidad de plataformas",
+   "texto": "Las plataformas alojan contenido de terceros. Se discute cuándo deben removerlo, cómo se notifica y qué responsabilidad tienen si no actúan."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Llamar 'Corte' a todo el sistema.",
-   "correccion": "La Comisión recibe peticiones y decide su admisibilidad; la Corte juzga solo los casos que le son sometidos."
+   "error": "Creer que la libertad de expresión no tiene límites.",
+   "correccion": "Tiene límites como la honra y la protección de derechos; se ponderan en cada caso."
   },
   {
-   "error": "Pensar que cualquier persona puede demandar directamente ante la Corte.",
-   "correccion": "La petición individual va a la Comisión; el acceso a la Corte sigue otro camino y requisitos distintos."
+   "error": "Pensar que una plataforma nunca es responsable de lo que publican sus usuarios.",
+   "correccion": "Puede serlo según cómo actúe frente a avisos y según la regulación."
   },
   {
-   "error": "Creer que reparar es solo pagar dinero.",
-   "correccion": "Las reparaciones integrales incluyen medidas no económicas y garantías de no repetición."
+   "error": "Confundir rectificación con indemnización.",
+   "correccion": "La rectificación corrige la información; la indemnización compensa un daño."
   },
   {
-   "error": "Dar por cumplida una sentencia porque se pagó la indemnización.",
-   "correccion": "La supervisión mira todas las medidas ordenadas, y no se cierra hasta que el órgano lo declara."
+   "error": "Suponer que la prensa puede acceder a toda la investigación penal.",
+   "correccion": "Existe reserva de la investigación y protección de víctimas, que se equilibran con la información."
   },
   {
-   "error": "Citar una opinión consultiva como si fuera sentencia de un caso.",
-   "correccion": "Las opiniones consultivas interpretan la Convención en abstracto; tienen valor interpretativo, no resuelven una controversia."
+   "error": "Creer que el secreto de las fuentes es absoluto.",
+   "correccion": "Tiene alcance y límites, que se verifican en la norma."
   },
   {
-   "error": "Preparar una audiencia sin plan de prueba ni de tiempos.",
-   "correccion": "La clase de audiencias enseña a organizar exposición, testigos y peritos dentro del tiempo fijado por el órgano."
+   "error": "Citar una regulación extranjera de IA como si rigiera en Chile.",
+   "correccion": "Se presenta como comparación, salvo que la fuente indique otra cosa."
   }
  ],
  "al_terminar": [
-  "explicarás cómo se organiza el sistema interamericano y qué diferencia a la Comisión de la Corte",
-  "describirás las etapas de un caso desde la petición individual hasta la supervisión de cumplimiento",
-  "distinguirás medidas cautelares, soluciones amistosas, opiniones consultivas y casos contenciosos",
-  "explicarás las obligaciones de respeto y garantía con ejemplos",
-  "aplicarás la idea de control de convencionalidad a un caso FICTICIO",
-  "leerás una sentencia interamericana siguiendo hechos, razonamiento y reparaciones",
-  "prepararás un esquema de intervención para una audiencia ante la Comisión o la Corte"
+  "Podrás explicar cómo se regulan concesiones, espectro y derechos de usuarios de telecomunicaciones.",
+  "Podrás explicar la neutralidad de red y su relación con la competencia.",
+  "Podrás ponderar libertad de expresión y honra en un caso FICTICIO.",
+  "Podrás explicar límites de la publicidad y mecanismos de autorregulación.",
+  "Podrás describir la responsabilidad de plataformas y la moderación de contenidos.",
+  "Podrás elegir una vía judicial urgente frente a contenido íntimo o difamatorio en línea.",
+  "Podrás analizar la relación entre prensa y proceso penal, incluido el secreto de las fuentes y los juicios paralelos."
  ],
- "como_estudiar": "Sigue el orden natural de un caso: primero el marco (Organización, Declaración, Convención), luego la Comisión, después la Corte y por último el cumplimiento. Dibuja una línea de tiempo con las etapas y marca en cada una quién actúa y qué resultado puede haber.\n\nElige un caso FICTICIO, por ejemplo la desaparición de una persona sin investigación seria, y arma un borrador de petición con hechos, derechos invocados y agotamiento de recursos. En el laboratorio adversarial contrasta lo que una IA diga de una sentencia con el texto oficial en el sitio de la Corte. En la evaluación aplicada decide si corresponde pedir medidas cautelares y por qué. Termina anotando qué datos del módulo debes volver a verificar.",
+ "como_estudiar": "Recorre el módulo en tres partes: canales, contenidos y plataformas. Para cada conflicto, elabora una ficha con derechos en juego, vía de reclamo y organismo. Con un caso FICTICIO de una nota periodística sobre una causa penal, discute cómo equilibrar información, honra y reserva.\n\nEn el laboratorio adversarial presenta una regla extranjera sobre plataformas o inteligencia artificial como si rigiera en Chile y explica por qué es un error de jurisdicción; una IA que resume la responsabilidad de plataformas tampoco es fuente. Cierra con la evaluación aplicada y la integración, y verifica cada regla en el texto oficial.",
  "fuentes": [
   {
-   "nombre": "Corte Interamericana de Derechos Humanos",
-   "descripcion": "Sentencias, opiniones consultivas y supervisión",
-   "url": "https://www.corteidh.or.cr"
+   "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
+   "descripcion": "Texto vigente de las normas de telecomunicaciones, medios, publicidad y comercio electrónico. Sirve para citarlas con jurisdicción, número y fecha de consulta.",
+   "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Organización de los Estados Americanos",
-   "descripcion": "Comisión Interamericana y textos del sistema",
-   "url": "https://www.oas.org"
+   "nombre": "Cámara de Diputadas y Diputados",
+   "descripcion": "Proyectos de ley y debates parlamentarios sobre medios, plataformas e inteligencia artificial.",
+   "url": "https://www.camara.cl"
   },
   {
-   "nombre": "Ministerio de Relaciones Exteriores",
-   "descripcion": "Estado de los tratados y actuación del Estado de Chile",
-   "url": "https://www.minrel.gob.cl"
+   "nombre": "Servicio Nacional del Consumidor",
+   "descripcion": "Derechos de usuarios de servicios, publicidad engañosa y comercio electrónico.",
+   "url": "https://www.sernac.cl"
   },
   {
-   "nombre": "Instituto Nacional de Derechos Humanos",
-   "descripcion": "Seguimiento de estándares interamericanos en Chile",
-   "url": "https://www.indh.cl"
+   "nombre": "Consejo para la Transparencia",
+   "descripcion": "Acceso a la información pública. Quién ejerce hoy la protección de datos personales se verifica en la norma vigente, porque la institucionalidad cambia.",
+   "url": "https://www.consejotransparencia.cl"
   },
   {
-   "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Constitución y normas internas relacionadas",
-   "url": "https://www.bcn.cl"
+   "nombre": "Fiscalía Nacional Económica",
+   "descripcion": "Libre competencia en telecomunicaciones y mercados digitales, relacionada con la neutralidad de red.",
+   "url": "https://www.fne.gob.cl"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Cautelares y recursos de protección por contenido en línea, ubicados por tribunal, rol y fecha.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Subtel",
+   "descripcion": "Regulación de telecomunicaciones: punto de partida para concesiones y servicios.",
+   "url": "https://www.subtel.gob.cl"
   }
  ]
 }

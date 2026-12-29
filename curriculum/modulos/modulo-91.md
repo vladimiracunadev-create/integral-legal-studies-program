@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 91 · Pesca, acuicultura, recursos forestales y del mar
+# Módulo 91 · Género, no discriminación y violencia contra las mujeres
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,140 +16,146 @@
 
 ![Módulo 91](../../assets/modulos/modulo-91.svg)
 
-**Bloque I · Materias especiales y transversales** · 15 clases (12 de contenido y 3 de cierre) · Clases 91-01–91-15 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 17 clases (14 de contenido y 3 de cierre) · Clases 91-01–91-17 · Jurisdicción principal: Chile
 
 [← Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 92 →](modulo-92.md)
 
 ## 🎯 Objetivo
 
-dominar el régimen jurídico de los recursos hidrobiológicos, forestales y del espacio marítimo.
+aplicar la igualdad, la no discriminación y el enfoque de género al análisis jurídico y a la solución de casos.
 
 ## 📖 De qué trata
 
-Este módulo recorre el Derecho del mar, la pesca y los recursos naturales ligados al agua y al bosque. Explica las zonas marítimas, el régimen de recursos hidrobiológicos, la pesca industrial y artesanal, la acuicultura, las concesiones, la fiscalización, los espacios costeros de pueblos originarios y el régimen forestal. Termina con las áreas protegidas y la pesca ilegal. Sirve para comprender los derechos y deberes de pescadores, empresas y comunidades.
+Este módulo trata de la igualdad y la no discriminación, con énfasis en la violencia contra las mujeres. Parte de las ideas de igualdad y categorías sospechosas, sigue con la perspectiva de género y los estereotipos en la decisión judicial, revisa los tratados internacionales relevantes y recorre los tipos de violencia, el acoso, los derechos sexuales y reproductivos y la diversidad sexual. Termina con la institucionalidad de género. Sirve para analizar casos con rigor y sin prejuicios.
 
-Este módulo explica las reglas sobre los recursos del mar y de los bosques. Parte por la Convención sobre el Derecho del Mar y sus zonas marítimas, y por el dominio y uso de los recursos hidrobiológicos. Presenta la autoridad pesquera y la Subsecretaría de Pesca y Acuicultura, y las formas de pesca: industrial, con cuotas y límites de captura, y artesanal, con áreas de manejo.
+Este módulo explica cómo el Derecho trata la igualdad entre mujeres y hombres, la no discriminación y la violencia de género. Parte por los conceptos de igualdad formal y sustantiva, las categorías sospechosas y la discriminación indirecta, y por la distinción entre sexo y género y cómo el Derecho construye la diferencia. Sigue con la perspectiva de género en el razonamiento judicial y con los estereotipos y sesgos que pueden afectar las decisiones.
 
-Se estudian la acuicultura y las concesiones acuícolas, la fiscalización pesquera, las infracciones y los delitos, las concesiones marítimas y el borde costero, y los espacios costeros marinos de pueblos originarios. En la segunda parte se pasa a los bosques: el régimen forestal y el manejo del bosque nativo, y las áreas protegidas, la conservación y la biodiversidad marina. Cierra con la pesca ilegal y la cooperación internacional.
+Se estudian los dos grandes tratados: la convención sobre eliminación de la discriminación contra la mujer y la Convención de Belém do Pará, con su idea de debida diligencia reforzada. Luego se recorre la violencia de género: sus tipos y ámbitos, la violencia en la pareja y las medidas de protección, el femicidio, el tratamiento penal de la violencia sexual y el acoso sexual y laboral. Aparecen los derechos sexuales y reproductivos y la diversidad sexual, la identidad de género y el reconocimiento legal.
 
-El módulo ordena una materia con muchos actores, desde pescadores artesanales hasta empresas salmoneras, comunidades y Estado. El objetivo es identificar quién tiene derecho a qué recurso, bajo qué título, con qué límites y ante qué autoridad se reclama. Se enseña con casos FICTICIOS y se remite a fuentes oficiales para cuotas, zonas y requisitos.
+El módulo cierra con la institucionalidad de género y las políticas públicas de igualdad. Se enseña con lenguaje preciso y respetuoso, con casos FICTICIOS, sin datos personales, y con la regla de verificar todo dato legal en la fuente oficial al desarrollar cada clase.
 
 ![Recorrido de las clases del módulo 91](../../assets/modulos/modulo-91-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo sigue al de defensa nacional, porque la autoridad marítima y el control del borde costero tienen vínculos con él, y retoma el derecho del mar visto en derecho internacional público. También se conecta con el módulo de pueblos indígenas, por los espacios costeros marinos de pueblos originarios.
+Este módulo sigue a los de derecho electoral y de pueblos indígenas, y comparte con ellos la preocupación por la igualdad y la participación. Retoma los tratados de derechos humanos universal e interamericano, que ya dieron los estándares sobre discriminación de la mujer y violencia, y los aplica a Chile.
 
-Da por sabidos los conceptos de propiedad, bienes nacionales y concesión administrativa, y las nociones de derecho ambiental. No exige conocimientos de biología marina.
+Da por sabidos los derechos fundamentales, el principio de igualdad y las nociones de responsabilidad penal y civil. No exige formación en estudios de género.
 
-Habilita el módulo de emergencias y catástrofes, por temas de cambio climático y gestión del riesgo en el litoral, y el de análisis económico del Derecho, por los incentivos que generan las cuotas y las concesiones. Es un buen ejemplo de cómo un recurso común se administra con reglas.
+Habilita los módulos de previsión social, donde reaparecen las brechas de género en pensiones, y de sociología jurídica, que analiza la eficacia social de las normas. También conecta con ética y con persuasión, por el cuidado en el trato con víctimas y el lenguaje claro.
 
 ## 🧰 Antes de empezar
 
-Se necesita una idea de lo que es una concesión y de lo que son los bienes nacionales de uso público. Se explica cada término técnico, como cuota, área de manejo o concesión acuícola, con un ejemplo FICTICIO.
+Conviene llegar con apertura y con un manejo cuidadoso del lenguaje. Algunos temas, como la violencia sexual o el femicidio, son duros; se tratan con rigor técnico y respeto, sin detalles gráficos ni casos reales.
 
-Hábitos propios: ante cada situación, pregunta primero qué recurso es, quién puede aprovecharlo y bajo qué título, y qué autoridad lo fiscaliza. Pregunta también si el área está protegida o es de uso de una comunidad.
+Hábitos propios: distinguir siempre el hecho de la categoría jurídica; no atribuir a una persona una intención sin prueba; y usar el lenguaje que respeta la dignidad de las víctimas y de las personas con identidades diversas. Los ejemplos son FICTICIOS.
 
-Las cuotas, vedas, zonas y requisitos se actualizan; se verifican en la fuente oficial al desarrollar la clase, con fecha de consulta. No se citan números de leyes.
+Las reglas sobre medidas de protección, tipos penales y reconocimiento legal se verifican en la fuente oficial al desarrollar la clase. No se mencionan números de normas.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-91-01"></a>
-- **91-01 · Convención sobre el Derecho del Mar y zonas marítimas** — Explica cómo se divide el mar en zonas y qué derechos tiene el Estado en cada una. Sirve para ubicar la competencia sobre un hecho en el océano.  
-  <sub>[← 90-14](modulo-90.md#clase-90-14) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-02 →](#clase-91-02)</sub>
+- **91-01 · Igualdad formal, sustantiva y no discriminación** — Distingue la igualdad ante la ley de la igualdad real y explica qué es discriminar. Sirve para reconocer cuándo una diferencia de trato es justificada.  
+  <sub>[← 90-16](modulo-90.md#clase-90-16) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-02 →](#clase-91-02)</sub>
 <a id="clase-91-02"></a>
-- **91-02 · Dominio y uso de los recursos hidrobiológicos** — Presenta quién es dueño de los recursos del mar y cómo se autoriza su uso. Se verifican las reglas en la fuente oficial.  
+- **91-02 · Categorías sospechosas y discriminación indirecta** — Explica qué rasgos obligan a un examen más estricto y qué es la discriminación que no se nota en el texto de la norma. Se ven ejemplos FICTICIOS.  
   <sub>[← 91-01](#clase-91-01) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-03 →](#clase-91-03)</sub>
 <a id="clase-91-03"></a>
-- **91-03 · Autoridad pesquera y Subsecretaría de Pesca y Acuicultura** — Describe las funciones de la autoridad pesquera y cómo se coordina con otros servicios. Sirve para saber ante quién tramitar.  
+- **91-03 · Sexo, género y construcción jurídica de la diferencia** — Aclara los términos sexo y género y cómo los usa el Derecho. Sirve para leer normas y sentencias con un vocabulario preciso.  
   <sub>[← 91-02](#clase-91-02) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-04 →](#clase-91-04)</sub>
 <a id="clase-91-04"></a>
-- **91-04 · Pesca industrial, cuotas y límites de captura** — Explica cómo se reparten las capturas y qué controles existen. Los valores vigentes se verifican en la fuente oficial.  
+- **91-04 · Perspectiva de género en el razonamiento judicial** — Enseña a revisar un caso preguntando si hay desigualdades o prejuicios que afectan los hechos o la decisión. Se practica con casos FICTICIOS.  
   <sub>[← 91-03](#clase-91-03) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-05 →](#clase-91-05)</sub>
 <a id="clase-91-05"></a>
-- **91-05 · Pesca artesanal y áreas de manejo** — Presenta el régimen de la pesca artesanal y de las áreas donde las organizaciones manejan recursos. Sirve para analizar casos de caletas FICTICIAS con las fuentes oficiales.  
+- **91-05 · Estereotipos de género y sesgos en la decisión judicial** — Explica qué es un estereotipo, cómo sesga una decisión y cómo detectarlo en una resolución. Sirve para escribir y argumentar con más cuidado.  
   <sub>[← 91-04](#clase-91-04) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-06 →](#clase-91-06)</sub>
 <a id="clase-91-06"></a>
-- **91-06 · Acuicultura y concesiones acuícolas** — Explica qué es una concesión acuícola, cómo se solicita y qué obligaciones implica. Los requisitos se verifican en la fuente oficial.  
+- **91-06 · Convención sobre eliminación de la discriminación contra la mujer** — Presenta este tratado internacional y sus obligaciones para los Estados. Sirve para entender la base de muchas políticas de igualdad.  
   <sub>[← 91-05](#clase-91-05) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-07 →](#clase-91-07)</sub>
 <a id="clase-91-07"></a>
-- **91-07 · Fiscalización pesquera, infracciones y delitos** — Distingue infracciones administrativas de delitos y presenta el rol de los fiscalizadores. Sirve para analizar defensas y denuncias en casos FICTICIOS.  
+- **91-07 · Convención de Belém do Pará y debida diligencia reforzada** — Explica este tratado regional y qué significa actuar con debida diligencia reforzada frente a la violencia. Se verifica el texto en la fuente oficial.  
   <sub>[← 91-06](#clase-91-06) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-08 →](#clase-91-08)</sub>
 <a id="clase-91-08"></a>
-- **91-08 · Concesiones marítimas y borde costero** — Explica cómo se autoriza el uso de la costa y el mar territorial y por qué hay conflictos de uso. Se ve un ejemplo FICTICIO.  
+- **91-08 · Violencia de género: tipos y ámbitos de manifestación** — Distingue las formas de violencia de género y los ámbitos donde se manifiestan. Sirve para identificar el problema jurídico de cada caso.  
   <sub>[← 91-07](#clase-91-07) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-09 →](#clase-91-09)</sub>
 <a id="clase-91-09"></a>
-- **91-09 · Espacios costeros marinos de pueblos originarios** — Describe el régimen que protege el uso tradicional del mar por comunidades indígenas. Se verifican los detalles en la fuente oficial.  
+- **91-09 · Violencia en el ámbito de la pareja y medidas de protección** — Explica qué medidas protegen a una persona en riesgo dentro de una relación de pareja y cómo se tramitan. Los plazos se verifican en la fuente oficial.  
   <sub>[← 91-08](#clase-91-08) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-10 →](#clase-91-10)</sub>
 <a id="clase-91-10"></a>
-- **91-10 · Régimen forestal y manejo de bosque nativo** — Presenta el régimen del bosque nativo y cómo se autoriza su manejo. Sirve para entender los deberes de propietarios y empresas.  
+- **91-10 · Femicidio y tratamiento penal de la violencia sexual** — Presenta cómo el Derecho penal trata estas conductas y qué principios guían su aplicación. Se estudian los tipos penales sin referir casos reales.  
   <sub>[← 91-09](#clase-91-09) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-11 →](#clase-91-11)</sub>
 <a id="clase-91-11"></a>
-- **91-11 · Áreas protegidas, conservación y biodiversidad marina** — Explica cómo se protegen áreas naturales y especies marinas y qué instrumentos se usan. Se verifica el estado de cada figura en la fuente oficial.  
+- **91-11 · Acoso sexual y acoso laboral en el trabajo** — Distingue estas conductas, sus consecuencias y los deberes del empleador. Se analizan ejemplos FICTICIOS y las vías de reclamo.  
   <sub>[← 91-10](#clase-91-10) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-12 →](#clase-91-12)</sub>
 <a id="clase-91-12"></a>
-- **91-12 · Pesca ilegal y cooperación internacional** — Describe la pesca ilegal y cómo cooperan los países para enfrentarla. Sirve para ver cómo el Derecho interno y el internacional se conectan.  
+- **91-12 · Derechos sexuales y reproductivos en el derecho chileno** — Explica el marco jurídico vigente sobre estos derechos y los debates asociados. Se contrasta con fuentes oficiales y se evita tomar partido.  
   <sub>[← 91-11](#clase-91-11) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-13 →](#clase-91-13)</sub>
 <a id="clase-91-13"></a>
-- **91-13 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **91-13 · Diversidad sexual, identidad de género y reconocimiento legal** — Describe cómo reconoce el Derecho la diversidad sexual y de identidad de género y qué trámites existen. Los requisitos se verifican en la fuente oficial.  
   <sub>[← 91-12](#clase-91-12) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-14 →](#clase-91-14)</sub>
 <a id="clase-91-14"></a>
-- **91-14 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **91-14 · Institucionalidad de género y políticas públicas de igualdad** — Presenta los órganos y programas que impulsan la igualdad y cómo se evalúan. Sirve para conocer qué instituciones existen; sus competencias se verifican en su portal oficial al desarrollar la clase.  
   <sub>[← 91-13](#clase-91-13) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-15 →](#clase-91-15)</sub>
 <a id="clase-91-15"></a>
-- **91-15 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 91-14](#clase-91-14) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [92-01 →](modulo-92.md#clase-92-01)</sub>
+- **91-15 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 91-14](#clase-91-14) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-16 →](#clase-91-16)</sub>
+<a id="clase-91-16"></a>
+- **91-16 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 91-15](#clase-91-15) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-17 →](#clase-91-17)</sub>
+<a id="clase-91-17"></a>
+- **91-17 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 91-16](#clase-91-16) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [92-01 →](modulo-92.md#clase-92-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Zonas marítimas
+### Igualdad sustantiva
 
-Son franjas del mar con derechos distintos para el Estado costero. Cuanto más lejos de la costa, menos amplios son sus poderes.
+No basta tratar a todos igual; a veces hay que tratar de modo distinto para corregir desventajas. Es como dar una rampa a quien no puede subir escaleras.
 
-### Cuota de captura
+### Categoría sospechosa
 
-Es el límite de pesca permitido para cuidar el recurso. Ejemplo FICTICIO: se fija un máximo anual para una especie y se reparte entre quienes la pescan.
+Es un criterio como el sexo o el origen que, si se usa para distinguir, exige una justificación muy fuerte. Ejemplo FICTICIO: una oferta de trabajo que pide un sexo sin motivo objetivo.
 
-### Área de manejo
+### Discriminación indirecta
 
-Es un sector en que organizaciones de pescadores artesanales administran un recurso con un plan de manejo.
+Ocurre cuando una regla neutral perjudica a un grupo sin razón. Se detecta por sus efectos.
 
-### Concesión acuícola
+### Debida diligencia reforzada
 
-Es un título para usar un sector del mar o de aguas para cultivo, con obligaciones ambientales y sanitarias.
+El Estado debe prevenir, investigar y sancionar la violencia contra la mujer con especial cuidado.
 
-### Pesca ilegal
+### Perspectiva de género
 
-Es pescar sin autorización, fuera de cuota o en zonas vedadas. Requiere cooperación internacional porque cruza fronteras.
+Es el método de analizar un caso preguntándose si hay estereotipos o desigualdades que afectan a las personas involucradas.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que el mar es de libre uso para pescar. | Hay títulos, cuotas, vedas y autoridades que regulan la actividad. |
-| Confundir pesca artesanal con industrial. | Tienen regímenes, límites y derechos distintos. |
-| Pensar que una concesión da propiedad del mar. | Es un título de uso, no de propiedad, sujeto a obligaciones y a caducidad; su plazo y condiciones se verifican en la fuente oficial al desarrollar la clase. |
-| Ignorar los derechos de comunidades en el borde costero. | Existen espacios costeros marinos de pueblos originarios con régimen propio. |
-| Pasar por alto la protección de bosque nativo. | El manejo forestal requiere planes y autorizaciones. |
-| Usar cuotas o zonas antiguas. | Se consultan las vigentes en la fuente oficial. |
+| Confundir igualdad con trato idéntico. | La igualdad sustantiva puede exigir medidas distintas. |
+| Creer que la violencia de género es solo física. | Hay violencia psicológica, económica, sexual y simbólica, en distintos ámbitos. |
+| Pensar que la perspectiva de género favorece a una parte. | Es un método de análisis que busca decidir sin estereotipos. |
+| Mezclar acoso sexual con acoso laboral. | Tienen elementos y consecuencias propios, aunque a veces se superponen. |
+| Ignorar las medidas de protección en la violencia de pareja. | Son herramientas urgentes con requisitos y procedimiento propios. |
+| Usar lenguaje inexacto sobre identidad de género. | Se usan los términos jurídicos y respetuosos que la norma y la doctrina emplean. |
 
 ## ✅ Al terminar podrás
 
-- explicarás las zonas marítimas y el dominio de los recursos
-- distinguirás pesca industrial y artesanal
-- describirás el régimen de cuotas y áreas de manejo
-- explicarás cómo se obtiene y regula una concesión acuícola
-- reconocerás infracciones y delitos pesqueros
-- explicarás el manejo forestal y la protección del bosque nativo
-- identificarás las áreas protegidas y la cooperación contra la pesca ilegal
+- distinguirás igualdad formal y sustantiva y reconocerás discriminaciones directas e indirectas
+- aplicarás la perspectiva de género a un caso FICTICIO
+- explicarás los tratados sobre discriminación y violencia contra la mujer
+- identificarás los tipos de violencia de género y los ámbitos en que ocurren
+- describirás las medidas de protección y el tratamiento penal de ciertas conductas
+- explicarás el marco sobre acoso, derechos reproductivos y diversidad sexual
+- reconocerás la institucionalidad y las políticas de igualdad
 
 ## 📚 Cómo estudiar el módulo
 
-Haz el módulo en dos partes: mar y bosque. En el mar, dibuja un mapa de zonas y asigna a cada una quién puede qué. En el bosque, arma un cuadro con tipos de intervención y sus requisitos.
+Estudia en tres tramos: conceptos y sesgos, tratados y estándares, y violencia con sus respuestas jurídicas. En cada tramo, resuelve un caso FICTICIO preguntándote: ¿qué estereotipo puede aparecer, qué norma aplica y qué fuente verifico?
 
-Usa casos FICTICIOS de fiscalización: una embarcación fuera de cuota, un cultivo sin autorización. En el laboratorio adversarial verifica en la fuente oficial cualquier cuota o zona que una IA cite. La evaluación aplicada pide resolver un conflicto entre una concesión acuícola y una comunidad costera. Al final lista las reglas que debes revisar por vigencia.
+En el laboratorio adversarial revisa una argumentación de IA sobre discriminación y busca generalizaciones y errores. La evaluación aplicada pide analizar un caso de violencia en la pareja con medidas de protección. Al cierre, anota las normas que debes verificar por vigencia, sobre todo las que se reforman con frecuencia.
 
 ## 🏛️ Fuentes del módulo
 
@@ -157,12 +163,12 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Subsecretaría de Pesca y Acuicultura](https://www.subpesca.cl) | Regulación de pesca y acuicultura |
-| [Servicio Nacional de Pesca y Acuicultura](https://www.sernapesca.cl) | Fiscalización y sanidad |
-| [Servicio de Evaluación Ambiental](https://www.sea.gob.cl) | Evaluación de proyectos con efecto ambiental |
-| [Ministerio de Defensa Nacional](https://www.defensa.cl) | Autoridad marítima y borde costero |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de normas pesqueras y forestales; la autoridad forestal y sus fuentes se verifican en su portal oficial al desarrollar las clases forestales |
-| [Conaf](https://www.conaf.cl) | Recursos forestales: punto de partida para el componente forestal del módulo. |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de normas sobre igualdad y violencia |
+| [Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos](https://www.ohchr.org) | Convención sobre discriminación de la mujer y comité |
+| [Organización de los Estados Americanos](https://www.oas.org) | Convención de Belém do Pará y su seguimiento |
+| [Ministerio Público](https://www.fiscaliadechile.cl) | Atención a víctimas y persecución penal |
+| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Informes sobre derechos de las mujeres |
+| [Ministerio de la Mujer y la Equidad de Género](https://www.minmujeryeg.gob.cl) | Institucionalidad en materia de género y equidad. |
 
 ## 🔗 Dónde encaja
 
@@ -170,10 +176,9 @@ Este módulo pertenece al [bloque I](../bloques/I/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 10 · Teoría de la Constitución y bases de la institucionalidad](modulo-10.md)
-- [Módulo 13 · Orgánica del Estado: poderes, Congreso y proceso legislativo](modulo-13.md)
-- [Módulo 58 · Derecho ambiental](modulo-58.md)
-- [Módulo 59 · Aguas, minería y energía](modulo-59.md)
+- [Módulo 11 · Teoría de la Constitución y bases de la institucionalidad](modulo-11.md)
+- [Módulo 12 · Derechos fundamentales y garantías constitucionales](modulo-12.md)
+- [Módulo 71 · Derechos humanos: sistema universal](modulo-71.md)
 
 ## 📚 Clases
 
@@ -181,75 +186,76 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 91-01 | Convención sobre el Derecho del Mar y zonas marítimas | contenido | planificada |
-| 91-02 | Dominio y uso de los recursos hidrobiológicos | contenido | planificada |
-| 91-03 | Autoridad pesquera y Subsecretaría de Pesca y Acuicultura | contenido | planificada |
-| 91-04 | Pesca industrial, cuotas y límites de captura | contenido | planificada |
-| 91-05 | Pesca artesanal y áreas de manejo | contenido | planificada |
-| 91-06 | Acuicultura y concesiones acuícolas | contenido | planificada |
-| 91-07 | Fiscalización pesquera, infracciones y delitos | contenido | planificada |
-| 91-08 | Concesiones marítimas y borde costero | contenido | planificada |
-| 91-09 | Espacios costeros marinos de pueblos originarios | contenido | planificada |
-| 91-10 | Régimen forestal y manejo de bosque nativo | contenido | planificada |
-| 91-11 | Áreas protegidas, conservación y biodiversidad marina | contenido | planificada |
-| 91-12 | Pesca ilegal y cooperación internacional | contenido | planificada |
-| 91-13 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 91-14 | Evaluación aplicada | cierre | planificada |
-| 91-15 | Integración y control de vigencia | cierre | planificada |
+| 91-01 | Igualdad formal, sustantiva y no discriminación | contenido | planificada |
+| 91-02 | Categorías sospechosas y discriminación indirecta | contenido | planificada |
+| 91-03 | Sexo, género y construcción jurídica de la diferencia | contenido | planificada |
+| 91-04 | Perspectiva de género en el razonamiento judicial | contenido | planificada |
+| 91-05 | Estereotipos de género y sesgos en la decisión judicial | contenido | planificada |
+| 91-06 | Convención sobre eliminación de la discriminación contra la mujer | contenido | planificada |
+| 91-07 | Convención de Belém do Pará y debida diligencia reforzada | contenido | planificada |
+| 91-08 | Violencia de género: tipos y ámbitos de manifestación | contenido | planificada |
+| 91-09 | Violencia en el ámbito de la pareja y medidas de protección | contenido | planificada |
+| 91-10 | Femicidio y tratamiento penal de la violencia sexual | contenido | planificada |
+| 91-11 | Acoso sexual y acoso laboral en el trabajo | contenido | planificada |
+| 91-12 | Derechos sexuales y reproductivos en el derecho chileno | contenido | planificada |
+| 91-13 | Diversidad sexual, identidad de género y reconocimiento legal | contenido | planificada |
+| 91-14 | Institucionalidad de género y políticas públicas de igualdad | contenido | planificada |
+| 91-15 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 91-16 | Evaluación aplicada | cierre | planificada |
+| 91-17 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-38 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
+35 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
 
-- **[acuicultura](../../docs/glosarios/letra-a.md):** Cultivo de peces, algas y mariscos.
-- **[alta mar](../../docs/glosarios/letra-a.md):** Mar que está fuera de la jurisdicción de cualquier Estado.
-- **[área de manejo](../../docs/glosarios/letra-a.md):** Zona de la costa que organizaciones de pescadores administran para cuidar los recursos.
-- **[área protegida](../../docs/glosarios/letra-a.md):** Es un territorio que el Estado reserva para cuidar su naturaleza, como un parque.
-- **[arte de pesca](../../docs/glosarios/letra-a.md):** Instrumento usado para pescar, como redes o anzuelos.
-- **[autorización de pesca](../../docs/glosarios/letra-a.md):** Permiso para pescar una especie en una zona.
-- **[bien nacional de uso público](../../docs/glosarios/letra-b.md):** Es un bien que pertenece a la nación y que todos pueden usar, como calles, plazas o playas.
-- **[biodiversidad](../../docs/glosarios/letra-b.md):** Es la variedad de especies de plantas, animales y ecosistemas.
-- **[borde costero](../../docs/glosarios/letra-b.md):** Franja de tierra y mar junto a la costa.
-- **[bosque nativo](../../docs/glosarios/letra-b.md):** Bosque con árboles y especies originales del país.
-- **[caleta](../../docs/glosarios/letra-c.md):** Lugar de la costa donde desembarcan pescadores artesanales.
-- **[centro de cultivo](../../docs/glosarios/letra-c.md):** Instalación donde se crían peces o mariscos.
-- **[concesión de acuicultura](../../docs/glosarios/letra-c.md):** Autorización para cultivar peces o mariscos en un lugar determinado.
-- **[concesión marítima](../../docs/glosarios/letra-c.md):** Permiso para usar la playa o el mar para actividades.
-- **[consulta indígena](../../docs/glosarios/letra-c.md):** Es el proceso por el cual se pregunta a los pueblos indígenas antes de decidir medidas que puedan afectarlos directamente.
-- **[cuota de captura](../../docs/glosarios/letra-c.md):** Cantidad máxima de pesca permitida.
-- **[Dirección General del Territorio Marítimo](../../docs/glosarios/letra-d.md):** Autoridad marítima que controla puertos, naves y costas.
-- **[espacio costero marino de pueblos originarios](../../docs/glosarios/letra-e.md):** Es una zona del mar que se destina a las comunidades indígenas para su uso tradicional.
-- **[especie en peligro de extinción](../../docs/glosarios/letra-e.md):** Animal o planta de la que quedan tan pocos ejemplares que podría desaparecer.
-- **[humedal](../../docs/glosarios/letra-h.md):** Zona con agua que sirve de refugio a muchas especies, como lagunas y pantanos.
-- **[mar territorial](../../docs/glosarios/letra-m.md):** Es la franja de mar junto a la costa sobre la que un país ejerce su soberanía.
-- **[parque nacional](../../docs/glosarios/letra-p.md):** Área protegida de gran valor natural, de uso restringido.
-- **[pesca artesanal](../../docs/glosarios/letra-p.md):** Pesca hecha por pescadores en embarcaciones pequeñas.
-- **[pesca ilegal, no declarada y no reglamentada](../../docs/glosarios/letra-p.md):** Pesca fuera de la ley o sin informar a la autoridad.
-- **[pesca industrial](../../docs/glosarios/letra-p.md):** Pesca hecha por empresas con barcos grandes.
-- **[plan de manejo forestal](../../docs/glosarios/letra-p.md):** Documento técnico que explica cómo se explotará un bosque.
-- **[plataforma continental](../../docs/glosarios/letra-p.md):** Fondo marino que se extiende desde la costa.
-- **[playa](../../docs/glosarios/letra-p.md):** Orilla del mar donde llegan las olas.
-- **[recursos hidrobiológicos](../../docs/glosarios/letra-r.md):** Seres vivos del agua que se pueden pescar o cultivar.
-- **[registro pesquero artesanal](../../docs/glosarios/letra-r.md):** Lista oficial de pescadores artesanales y sus embarcaciones.
-- **[reserva marina](../../docs/glosarios/letra-r.md):** Zona del mar protegida para conservar especies.
-- **[santuario de la naturaleza](../../docs/glosarios/letra-s.md):** Lugar protegido por su valor científico o natural.
-- **[sernapesca](../../docs/glosarios/letra-s.md):** Servicio que fiscaliza la pesca y la acuicultura.
-- **[talla mínima](../../docs/glosarios/letra-t.md):** Tamaño mínimo de un pez para poder pescarlo.
-- **[terreno de playa](../../docs/glosarios/letra-t.md):** Terreno cerca de la costa, de propiedad fiscal.
-- **[veda](../../docs/glosarios/letra-v.md):** Prohibición temporal de pescar o cazar para proteger una especie.
-- **[zona contigua](../../docs/glosarios/letra-z.md):** Franja de mar junto al mar territorial donde el Estado puede controlar algunas materias.
-- **[zona económica exclusiva](../../docs/glosarios/letra-z.md):** Es el área del mar junto a la costa donde un país tiene derecho exclusivo a los recursos.
+- **[acción afirmativa](../../docs/glosarios/letra-a.md):** Medida temporal para corregir desigualdades históricas.
+- **[acoso sexual](../../docs/glosarios/letra-a.md):** Es el requerimiento sexual no deseado hecho por alguien, en especial en el trabajo, que perjudica a quien lo recibe.
+- **[brecha de género](../../docs/glosarios/letra-b.md):** Diferencia entre hombres y mujeres en acceso a recursos u oportunidades.
+- **[cambio de sexo registral](../../docs/glosarios/letra-c.md):** Modificar el nombre y sexo en el registro civil.
+- **[categoría sospechosa](../../docs/glosarios/letra-c.md):** Característica, como el sexo, cuyo uso para distinguir se mira con mucha desconfianza.
+- **[CEDAW](../../docs/glosarios/letra-c.md):** Convención internacional contra la discriminación hacia las mujeres.
+- **[Convención de Belém do Pará](../../docs/glosarios/letra-c.md):** Tratado americano contra la violencia hacia las mujeres.
+- **[debida diligencia reforzada](../../docs/glosarios/letra-d.md):** Es el deber del Estado de investigar con especial cuidado y rapidez la violencia contra las mujeres.
+- **[derechos reproductivos](../../docs/glosarios/letra-d.md):** Derecho a decidir sobre tener o no hijos.
+- **[derechos sexuales](../../docs/glosarios/letra-d.md):** Derecho a vivir la sexualidad libremente y con seguridad.
+- **[discriminación arbitraria](../../docs/glosarios/letra-d.md):** Es tratar peor a una persona sin justificación razonable por su sexo, origen, edad u otra característica.
+- **[discriminación directa](../../docs/glosarios/letra-d.md):** Trato desigual explícito por una característica.
+- **[discriminación indirecta](../../docs/glosarios/letra-d.md):** Regla neutra en apariencia que perjudica a un grupo.
+- **[estereotipo de género](../../docs/glosarios/letra-e.md):** Es una idea fija sobre cómo deben ser o comportarse las mujeres y los hombres, que puede llevar a trato injusto.
+- **[femicidio](../../docs/glosarios/letra-f.md):** Es matar a una mujer por el hecho de ser mujer, o matar a quien es o ha sido su cónyuge, conviviente o pareja, en los casos que la ley señala.
+- **[femicidio íntimo](../../docs/glosarios/letra-f.md):** Muerte de una mujer a manos de su pareja o expareja.
+- **[género](../../docs/glosarios/letra-g.md):** Roles y características que la sociedad asigna a hombres y mujeres.
+- **[identidad de género](../../docs/glosarios/letra-i.md):** Vivencia interna de cada persona sobre su género.
+- **[igualdad formal](../../docs/glosarios/letra-i.md):** Que la ley trate igual a todas las personas.
+- **[igualdad sustantiva](../../docs/glosarios/letra-i.md):** Igualdad real en resultados, no solo en el texto de la ley.
+- **[interseccionalidad](../../docs/glosarios/letra-i.md):** Es reconocer que varias condiciones, como ser mujer, indígena y pobre, se suman y generan discriminaciones distintas.
+- **[medida cautelar de protección](../../docs/glosarios/letra-m.md):** Medida urgente para proteger a una víctima durante el proceso.
+- **[orientación sexual](../../docs/glosarios/letra-o.md):** Atracción afectiva y sexual hacia otras personas.
+- **[perspectiva de género](../../docs/glosarios/letra-p.md):** Es mirar un caso considerando que hombres y mujeres suelen estar en posiciones desiguales, para no repetir prejuicios.
+- **[sesgo de género](../../docs/glosarios/letra-s.md):** Prejuicio que afecta decisiones por el género de las personas.
+- **[sexo](../../docs/glosarios/letra-s.md):** Características biológicas que distinguen a hombres y mujeres.
+- **[transversalización de género](../../docs/glosarios/letra-t.md):** Incorporar el enfoque de género en toda política pública.
+- **[víctima](../../docs/glosarios/letra-v.md):** Persona que sufre un delito o sus consecuencias.
+- **[victimización secundaria](../../docs/glosarios/letra-v.md):** Es el daño extra que sufre una víctima por el trato que recibe en el sistema de justicia, además del delito.
+- **[violencia de género](../../docs/glosarios/letra-v.md):** Es la violencia que se ejerce contra alguien por razón de su género, principalmente contra las mujeres.
+- **[violencia económica](../../docs/glosarios/letra-v.md):** Control del dinero para dominar a otra persona.
+- **[violencia en el pololeo](../../docs/glosarios/letra-v.md):** Maltrato dentro de relaciones de pareja sin convivencia.
+- **[violencia intrafamiliar](../../docs/glosarios/letra-v.md):** Es la violencia, física o psicológica, que ocurre entre personas de una misma familia o que conviven.
+- **[violencia psicológica](../../docs/glosarios/letra-v.md):** Maltrato que daña la mente o la autoestima.
+- **[violencia sexual](../../docs/glosarios/letra-v.md):** Cualquier acto sexual impuesto sin consentimiento.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 91-13. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 91-14, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 91-15. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 91-16, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Ambiental](../../rutas/ambiental.md)
-- [Recursos naturales, pesca y mar](../../rutas/recursos-naturales-pesca.md)
+- [Judicatura](../../rutas/judicatura.md)
+- [Familia](../../rutas/familia.md)
+- [Género y no discriminación](../../rutas/genero-no-discriminacion.md)
+- [Abogado de víctimas y querellante](../../rutas/abogado-de-victimas.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

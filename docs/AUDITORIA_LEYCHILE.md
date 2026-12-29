@@ -3,9 +3,9 @@
 
 # 🔎 Auditoría de cobertura contra LeyChile
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -29,62 +29,62 @@ Cruce entre el temario del programa y las dos clasificaciones oficiales de la **
 
 | Código | Módulos donde se estudia |
 |---|---|
-| Código Civil | 18–24, 26 |
-| Código Penal | 31–33 |
-| Código del Trabajo | 45–47 |
-| Código de Comercio | 48–49, 56, 65 |
-| Código Tributario | 52–53 |
-| Código de Procedimiento Civil | 27–28 |
-| Código Procesal Penal | 34–37 |
-| Código Orgánico de Tribunales | 13, 27, 30, 36, 77, 80 |
-| Código de Aguas | 59, 66, 86 |
-| Código de Minería | 59 |
-| Código Aeronáutico | 65 |
-| Código Sanitario | 61, 66 |
-| Código de Justicia Militar | 90 |
-| Código de Derecho Internacional Privado (Bustamante) | 70 |
+| Código Civil | 20–26, 28 |
+| Código Penal | 34–36 |
+| Código del Trabajo | 48–50 |
+| Código de Comercio | 52–53, 60, 69 |
+| Código Tributario | 56–57 |
+| Código de Procedimiento Civil | 30–31 |
+| Código Procesal Penal | 37–40 |
+| Código Orgánico de Tribunales | 14, 30, 33, 39, 81, 84 |
+| Código de Aguas | 63, 70, 90 |
+| Código de Minería | 63 |
+| Código Aeronáutico | 69 |
+| Código Sanitario | 65, 70 |
+| Código de Justicia Militar | 94 |
+| Código de Derecho Internacional Privado (Bustamante) | 74 |
 | Código de Procedimiento Penal (derogado) | Cobertura mínima: es un código derogado; solo aparece como contexto histórico de la reforma procesal penal (verificar) |
 
 ## Materias de la Legislación Temática
 
 | Materia (BCN) | Módulos donde se estudia |
 |---|---|
-| Incendios y emergencias de la naturaleza | 95, 91 |
-| COVID-19, alertas sanitarias y estados de excepción | 95, 61 |
-| Mujer, género y diversidad sexual | 87 |
-| Protección a la maternidad | 45 |
-| Prestaciones familiares y subsidios | 87 (los subsidios habitacionales están en el 59) |
-| Regionalización y zonas extremas | 13 |
-| Antártica chilena | 69 |
-| Transformación digital del Estado (gobierno digital, IA, datos, firma electrónica, ciberseguridad) | 17, 30, 43, 81 |
-| Actividad financiera (valores, seguros, crédito, banca) | 55, 56 |
-| Adulto mayor | 62 |
-| Bomberos | 95 |
-| Cultura (artistas, fomento, patrimonio, audiovisual) | 45, 60, 63, 64, 66 |
-| Delincuencia (régimen penitenciario, armas, reforma procesal penal) | 33, 34, 37, 44 |
-| Discapacidad y accesibilidad universal | 62 |
-| Educación (superior, escolar, técnico-profesional, especial) | 62 |
-| Elecciones y financiamiento electoral | 85 |
-| Empresas y PYMES | 47, 49 (ya existe una clase sobre empresas de menor tamaño; no era brecha) |
-| Energía (nuclear, renovable, institucionalidad) | 59 |
-| Extranjeros en Chile | 62 |
-| Familia (matrimonio, mediación, justicia de familia, VIF, adopción, alimentos) | 24, 25, 29 |
-| Fuerzas Armadas y de Orden y Seguridad | 37, 90 |
-| Gobierno y Estado (probidad, municipalidades, acceso a la información, empresas del Estado) | 14, 15, 16, 17 |
-| Aduanas | 42, 53, 72 |
-| Impuestos | 52 |
-| Infancia | 25, 44, 67 |
-| Legislación laboral y seguridad social | 45, 46, 47, 88 |
-| Medio ambiente (residuos, bosques, borde costero, animales, cambio climático) | 33, 58, 91 |
-| Pesca y acuicultura | 91 |
-| Pueblos originarios (consulta previa, CONADI, Rapa Nui) | 86 |
-| Salud (mediación, GES, trasplantes, medicamentos, tabaco y adicciones) | 29, 61 |
-| Servicios básicos (agua potable, gas, electricidad) | 59 |
-| Transportes (terrestre, marítimo, aéreo, puertos) | 65 |
-| Tratados de derechos humanos | 67, 68 |
-| Vivienda, construcciones y urbanismo | 60 |
-| Zonas francas | 72 |
-| Reajuste del sector público; feriados y días nacionales | No aplica como clase propia: se tocan al estudiar remuneraciones públicas y jornada laboral (13, 44) |
+| Incendios y emergencias de la naturaleza | 99, 95 |
+| COVID-19, alertas sanitarias y estados de excepción | 99, 65 |
+| Mujer, género y diversidad sexual | 91 |
+| Protección a la maternidad | 48 |
+| Prestaciones familiares y subsidios | 92 (los subsidios habitacionales están en el 64) |
+| Regionalización y zonas extremas | 14 |
+| Antártica chilena | 73 |
+| Transformación digital del Estado (gobierno digital, IA, datos, firma electrónica, ciberseguridad) | 18, 33, 46, 85 |
+| Actividad financiera (valores, seguros, crédito, banca) | 59, 60 |
+| Adulto mayor | 66 |
+| Bomberos | 99 |
+| Cultura (artistas, fomento, patrimonio, audiovisual) | 48, 64, 67, 68, 70 |
+| Delincuencia (régimen penitenciario, armas, reforma procesal penal) | 36, 37, 40, 47 |
+| Discapacidad y accesibilidad universal | 66 |
+| Educación (superior, escolar, técnico-profesional, especial) | 66 |
+| Elecciones y financiamiento electoral | 89 |
+| Empresas y PYMES | 52, 54 (ya existe una clase sobre empresas de menor tamaño; no era brecha) |
+| Energía (nuclear, renovable, institucionalidad) | 63 |
+| Extranjeros en Chile | 66 |
+| Familia (matrimonio, mediación, justicia de familia, VIF, adopción, alimentos) | 26, 27, 32 |
+| Fuerzas Armadas y de Orden y Seguridad | 40, 94 |
+| Gobierno y Estado (probidad, municipalidades, acceso a la información, empresas del Estado) | 15, 16, 17, 18 |
+| Aduanas | 45, 57, 76 |
+| Impuestos | 56 |
+| Infancia | 27, 47, 71 |
+| Legislación laboral y seguridad social | 48, 49, 50, 92 |
+| Medio ambiente (residuos, bosques, borde costero, animales, cambio climático) | 36, 62, 95 |
+| Pesca y acuicultura | 95 |
+| Pueblos originarios (consulta previa, CONADI, Rapa Nui) | 90 |
+| Salud (mediación, GES, trasplantes, medicamentos, tabaco y adicciones) | 32, 65 |
+| Servicios básicos (agua potable, gas, electricidad) | 63 |
+| Transportes (terrestre, marítimo, aéreo, puertos) | 69 |
+| Tratados de derechos humanos | 71, 72 |
+| Vivienda, construcciones y urbanismo | 64 |
+| Zonas francas | 76 |
+| Reajuste del sector público; feriados y días nacionales | No aplica como clase propia: se tocan al estudiar remuneraciones públicas y jornada laboral (15, 48) |
 
 ## Brechas encontradas y cerradas
 
@@ -92,29 +92,29 @@ Materias oficiales que no tenían ninguna clase o solo una mención lateral y qu
 
 | Módulo | Materia agregada |
 |---|---|
-| 6, 74 | Inglés jurídico: lectura y escritura |
-| 13 | Regímenes territoriales especiales: zonas extremas, territorios insulares y zonas rezagadas |
-| 17 | Gobierno digital: identidad digital, interoperabilidad y procedimiento administrativo electrónico |
-| 41 | Cooperación policial internacional: Interpol y canales informales |
-| 59 | Energía nuclear |
-| 61 | Código Sanitario y sumario sanitario; emergencias y alertas sanitarias; tabaco, alcohol y adicciones; medicinas complementarias; cementerios y servicios funerarios |
-| 62 | Educación parvularia, técnico-profesional y especial; financiamiento de la educación |
-| 60, 64, 66, 45 | Patrimonio cultural y Monumentos Nacionales (59); actividad audiovisual (63); institucionalidad cultural y fomento de las artes (65); trabajadores de las artes y la cultura (44) |
-| 65 | Régimen portuario |
-| 72 | Zonas francas y otros regímenes aduaneros especiales |
-| 77 | Trayectorias profesionales del abogado; comparación de los sistemas de ingreso a los cargos de la justicia |
-| 79 | Empleabilidad del abogado; puesta en marcha de un estudio propio |
-| 58, 33 | Tenencia responsable de mascotas y animales de compañía; maltrato y crueldad contra animales |
-| 88 | Asignación familiar y subsidio familiar |
-| 86 | Rapa Nui |
-| 88 | Cajas de compensación y crédito social |
+| 6, 78 | Inglés jurídico: lectura y escritura |
+| 14 | Regímenes territoriales especiales: zonas extremas, territorios insulares y zonas rezagadas |
+| 18 | Gobierno digital: identidad digital, interoperabilidad y procedimiento administrativo electrónico |
+| 44 | Cooperación policial internacional: Interpol y canales informales |
+| 63 | Energía nuclear |
+| 65 | Código Sanitario y sumario sanitario; emergencias y alertas sanitarias; tabaco, alcohol y adicciones; medicinas complementarias; cementerios y servicios funerarios |
+| 66 | Educación parvularia, técnico-profesional y especial; financiamiento de la educación |
+| 64, 68, 70, 48 | Patrimonio cultural y Monumentos Nacionales (64); actividad audiovisual (68); institucionalidad cultural y fomento de las artes (70); trabajadores de las artes y la cultura (48) |
+| 69 | Régimen portuario |
+| 76 | Zonas francas y otros regímenes aduaneros especiales |
+| 81 | Trayectorias profesionales del abogado; comparación de los sistemas de ingreso a los cargos de la justicia |
+| 83 | Empleabilidad del abogado; puesta en marcha de un estudio propio |
+| 62, 36 | Tenencia responsable de mascotas y animales de compañía; maltrato y crueldad contra animales |
+| 92 | Asignación familiar y subsidio familiar |
+| 90 | Rapa Nui |
+| 92 | Cajas de compensación y crédito social |
 
 ## Lo que sigue sin cubrir esta auditoría
 
 - **Leyes fuera de esas clasificaciones:** hay normas que no están agrupadas por tema en Ley Chile.
 - **Profundidad:** que haya una clase no significa que cubra la materia. Los textos aún no están escritos.
 - **Reformas en curso:** las materias en reforma (pensiones, aguas, procesal civil, tributario, entre otras) se tratan en general y con `PENDIENTE DE VERIFICAR`.
-- **Brechas confirmadas en una segunda pasada** y cerradas: tenencia de animales y maltrato animal (módulos 58 y 33) y asignación y subsidio familiar (módulo 88). El estatuto de las empresas de menor tamaño ya estaba cubierto en el módulo 48.
+- **Brechas confirmadas en una segunda pasada** y cerradas: tenencia de animales y maltrato animal (módulos 62 y 36) y asignación y subsidio familiar (módulo 92). El estatuto de las empresas de menor tamaño ya estaba cubierto en el módulo 52.
 - **Materias de la clasificación sin cruzar fila por fila:** libre competencia y consumidor, propiedad intelectual, telecomunicaciones, deporte, turismo y agricultura, seguros, mercado de valores, Registro Civil, fundaciones y voluntariado. Existen en el temario; falta el cruce explícito.
 - **Otras fuentes de contraste:** mallas curriculares universitarias, programa de formación de la Academia Judicial y temarios de concursos públicos; aún no se han leído.
 

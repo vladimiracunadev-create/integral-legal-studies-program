@@ -1,90 +1,100 @@
 {
- "de_que_trata": "Este módulo es el mapa general del Derecho entre Estados. Responde preguntas básicas: quién puede obligarse en el plano internacional, de dónde salen las reglas y qué ocurre cuando un Estado incumple. Se parte por el concepto y la evolución del derecho internacional público, sus fuentes (tratado, costumbre y principios generales), la jerarquía de normas y las normas imperativas que ningún acuerdo puede desplazar.\n\nLa segunda parte se centra en los tratados, que son el instrumento más usado. Se explica la Convención de Viena sobre el Derecho de los Tratados, cómo se celebran, se reservan, entran en vigor, se interpretan y terminan, y qué lugar ocupan las fuentes no vinculantes o soft law. Para Chile se estudia el procedimiento de aprobación y ratificación y el rango del tratado dentro del ordenamiento interno. Se agregan la responsabilidad internacional del Estado, las inmunidades de jurisdicción y de ejecución, la solución pacífica de controversias y el papel de la Corte Internacional de Justicia.\n\nLa tercera parte recorre espacios y temas especiales: territorio, mar y espacios internacionales, derecho del mar con sus zonas y delimitaciones, medio ambiente y cambio climático, Antártica y polos, integración regional (Mercosur, Alianza del Pacífico y UNASUR, cuya situación vigente se verifica en la fuente oficial) y organismos internacionales y su funcionariado. Cierra con la práctica de audiencias orales ante tribunales internacionales. Es una materia amplia; el módulo la ordena para que cada pieza tenga su lugar y su fuente oficial.",
- "por_que_aqui": "Este módulo viene después de los dos de derechos humanos, que ya mostraron el funcionamiento de tratados y órganos internacionales en un campo concreto. Aquí se vuelve al tronco común: las reglas generales que sostienen todos esos sistemas. Es como pasar de estudiar dos edificios a estudiar los cimientos que comparten.\n\nDa por sabidos los conceptos de norma, jerarquía y Estado del Derecho constitucional, y la idea de responsabilidad del Derecho civil. No exige conocimientos previos de relaciones internacionales. Habilita los módulos siguientes del bloque: el derecho internacional privado, que se ocupa de casos entre particulares con elementos extranjeros, el derecho penal internacional y el comercio y la inversión internacionales, que usan la teoría de los tratados y de la responsabilidad del Estado.\n\nTambién conecta con el módulo de pesca y recursos del mar del bloque de materias especiales, que retoma el derecho del mar visto aquí, y con el de emergencias y catástrofes, donde reaparece el cambio climático.",
- "antes_de_empezar": "Es útil saber cómo se aprueba una ley en Chile y qué hace un Presidente de la República en materia de relaciones exteriores, pero el módulo lo recuerda. No hace falta manejar idiomas extranjeros, aunque los textos originales de muchos tratados están en inglés y en francés; se trabajará con traducciones oficiales cuando existan.\n\nHábitos de estudio propios: distinguir siempre entre un tratado vigente para Chile y uno solo firmado o aprobado por otros Estados; anotar para cada tratado la fecha de vigencia y la fecha de consulta; y no confundir una resolución de un organismo internacional, que a menudo es soft law, con una obligación jurídica.\n\nCuando una clase mencione plazos, mayorías o procedimientos internos de aprobación, se verifica en la fuente oficial al desarrollarla. No se cita ningún artículo desde la memoria.",
+ "de_que_trata": "El módulo recorre los medios por los que se mueven las personas y las cosas: tierra, mar, aire y espacio. Parte con el transporte terrestre: contrato de transporte de personas y mercaderías, ley de tránsito, licencias, responsabilidad por accidentes y regulación del transporte público.\n\nLa segunda parte entra al derecho marítimo: nave, armador y la Dirección General del Territorio Marítimo y Marina Mercante; contrato de fletamento, conocimiento de embarque, avería gruesa, abordaje, salvamento y contaminación marina; y el régimen portuario con puertos, empresas portuarias y concesiones.\n\nLa tercera parte trata del derecho aeronáutico y del espacial: Código Aeronáutico, Dirección General de Aeronáutica Civil, transporte aéreo, Convenio de Montreal y derechos del pasajero, y tratados y responsabilidad internacional en el espacio. La parte final sobre seguros del transporte y responsabilidad del porteador conecta los modos entre sí.\n\nEl hilo común es la responsabilidad: quién responde cuando la carga se pierde, el pasajero se retrasa o hay un accidente. Se trabaja con casos FICTICIOS: un camión que entrega tarde, un buque con carga dañada, un vuelo cancelado.",
+ "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Responsabilidad civil contractual y extracontractual. Lo primero, por la intervención de autoridades de tránsito, marítimas y aeronáuticas; lo segundo, porque el centro del transporte es la responsabilidad por daños y pérdidas.\n\nSe conecta con Seguros, que trata los seguros del transporte; con Contratos comerciales y fusiones y adquisiciones, por los contratos de transporte y logística; con Comercio internacional, inversión y arbitraje internacional, por el transporte de mercancías; con Derecho tributario y Litigación tributaria y aduanera, por el régimen aduanero de las cargas; con Derecho ambiental, por contaminación marina; y con Derecho internacional público y tratados, por el derecho espacial.\n\nAl cerrarlo, quien estudia puede seguir una misma carga FICTICIA por camión, buque y avión y decir en cada tramo qué contrato, qué autoridad y qué régimen de responsabilidad se aplican.",
+ "antes_de_empezar": "No se requiere conocimiento técnico de navegación ni de aviación. Se explican los términos con ejemplos simples. Conviene tener una idea clara de qué es un contrato de transporte: alguien se obliga a trasladar personas o cosas de un lugar a otro por un precio.\n\nPara cada modo de transporte, completa una ficha con cuatro datos: el contrato, la autoridad, quién responde y hasta dónde. Los convenios internacionales se citan por su nombre desde la fuente oficial, sin transcribir números, y los límites de responsabilidad se verifican en el texto vigente. Los casos son FICTICIOS.",
  "conceptos_clave": [
   {
-   "titulo": "Fuentes del derecho internacional",
-   "texto": "Son el tratado, la costumbre y los principios generales. Un tratado es como un contrato entre Estados; la costumbre es una práctica repetida que los Estados sienten como obligatoria; los principios generales rellenan vacíos."
+   "titulo": "Contrato de transporte",
+   "texto": "Una persona o empresa porteadora se compromete a trasladar algo o a alguien. Responde por pérdida, daño o retraso, con reglas especiales según el modo de transporte."
   },
   {
-   "titulo": "Norma imperativa",
-   "texto": "Es una regla tan básica que ningún tratado puede pasarla por encima. Ejemplo FICTICIO: dos Estados firman un acuerdo para permitir esclavitud; ese pacto sería inválido por chocar con una norma imperativa."
+   "titulo": "Avería gruesa",
+   "texto": "En el mar, a veces se sacrifica parte de la carga para salvar el buque. Los daños se reparten entre los interesados. Es una idea de solidaridad marítima."
   },
   {
-   "titulo": "Reserva a un tratado",
-   "texto": "Es una declaración con la que un Estado excluye o modifica el efecto de una parte del tratado para sí. Permite sumarse sin aceptar todo, pero tiene límites."
+   "titulo": "Conocimiento de embarque",
+   "texto": "Es el documento que acredita que una mercadería fue embarcada y permite reclamarla. Funciona a la vez como recibo, contrato y título de la carga."
   },
   {
-   "titulo": "Responsabilidad internacional del Estado",
-   "texto": "Cuando un Estado incumple una obligación internacional, debe cesar y reparar. Es la versión entre Estados de la responsabilidad civil."
+   "titulo": "Convenio de Montreal",
+   "texto": "Es un tratado internacional sobre el transporte aéreo que regula la responsabilidad de las aerolíneas por pasajeros, equipaje y carga. Un vuelo FICTICIO con equipaje perdido se analiza con sus reglas."
   },
   {
-   "titulo": "Inmunidad de jurisdicción",
-   "texto": "Un Estado extranjero no puede ser juzgado sin más ante tribunales de otro Estado; hay excepciones. Se distingue de la inmunidad de ejecución, que protege sus bienes."
+   "titulo": "Derecho espacial",
+   "texto": "Regula la actividad en el espacio mediante tratados. Establece responsabilidad internacional de los Estados por sus actividades y por daños causados por objetos espaciales."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Tratar todo documento de la ONU como norma obligatoria.",
-   "correccion": "Muchas resoluciones son soft law: orientan pero no obligan por sí mismas."
+   "error": "Creer que el porteador responde siempre por todo.",
+   "correccion": "Hay límites y exenciones según el modo y el tratado."
   },
   {
-   "error": "Pensar que firmar un tratado es lo mismo que quedar obligado.",
-   "correccion": "La firma, la aprobación interna y la ratificación o adhesión son pasos distintos, y la entrada en vigor tiene su propia regla."
+   "error": "Pensar que las reglas del transporte terrestre sirven igual para el aéreo.",
+   "correccion": "Cada modo tiene su régimen."
   },
   {
-   "error": "Suponer que el rango de un tratado en Chile es igual para todos.",
-   "correccion": "El rango interno depende de la materia y de la interpretación; se verifica en la fuente al desarrollar la clase."
+   "error": "Confundir abordaje con avería gruesa.",
+   "correccion": "El abordaje es una colisión entre naves; la avería gruesa es un sacrificio para salvar la expedición."
   },
   {
-   "error": "Confundir inmunidad de jurisdicción con impunidad.",
-   "correccion": "Es una regla de respeto entre Estados con excepciones y mecanismos alternativos de reclamo."
+   "error": "Suponer que el derecho espacial es solo ciencia ficción.",
+   "correccion": "Es un ámbito real con tratados y responsabilidad internacional."
   },
   {
-   "error": "Creer que la Corte Internacional de Justicia puede juzgar a cualquier Estado sin su consentimiento.",
-   "correccion": "Su competencia se basa en el consentimiento de los Estados; hay distintas formas de otorgarlo."
+   "error": "Olvidar el seguro del transporte.",
+   "correccion": "Es clave para cubrir pérdidas y repartir riesgos."
   },
   {
-   "error": "Mezclar las zonas marítimas.",
-   "correccion": "Mar territorial, zona económica exclusiva y alta mar tienen reglas distintas; la clase las ordena con un esquema."
+   "error": "Citar el monto máximo que debe pagar el porteador sin revisar el texto vigente del convenio.",
+   "correccion": "Los límites cambian con las revisiones de los tratados; se consultan en la fuente oficial antes de usarlos en un caso."
   }
  ],
  "al_terminar": [
-  "distinguirás tratado, costumbre, principios generales y soft law, y sabrás qué fuerza tiene cada uno",
-  "explicarás el ciclo de vida de un tratado, desde su celebración hasta su terminación",
-  "describirás cómo se aprueba y se ratifica un tratado en Chile y qué lugar ocupa en el ordenamiento",
-  "explicarás cuándo un Estado es responsable internacionalmente y qué debe hacer",
-  "diferenciarás los medios pacíficos de solución de controversias y el papel de la Corte Internacional de Justicia",
-  "ubicarás las zonas del mar y los espacios internacionales en un mapa",
-  "reconocerás la estructura de las audiencias orales ante tribunales internacionales"
+  "Podrás explicar el contrato de transporte terrestre y la responsabilidad en accidentes de tránsito.",
+  "Podrás describir el régimen del transporte público y sus autoridades.",
+  "Podrás explicar nave, armador, fletamento, conocimiento de embarque y avería gruesa.",
+  "Podrás distinguir abordaje, salvamento y contaminación marina.",
+  "Podrás explicar los derechos de los pasajeros en el transporte aéreo y el rol del Convenio de Montreal.",
+  "Podrás describir el régimen portuario y sus concesiones.",
+  "Podrás explicar los principios del derecho espacial y la responsabilidad internacional."
  ],
- "como_estudiar": "Estudia el módulo como una escalera. Primer peldaño: fuentes y sujetos. Segundo: tratados, con un esquema del ciclo de vida. Tercero: responsabilidad, inmunidades y controversias. Cuarto: espacios, mar, medio ambiente y polos. Quinto: organizaciones y práctica de audiencias.\n\nPara cada peldaño prepara un cuadro de una página. Con el derecho del mar, dibuja un mapa propio de las zonas y explica en voz alta qué puede hacer un Estado costero en cada una. En el laboratorio adversarial revisa una respuesta de IA sobre un tratado y comprueba su texto y su estado de vigencia en la fuente oficial. En la evaluación aplicada se resuelve un caso FICTICIO de controversia entre dos Estados sobre un recurso del mar. Al cerrar, anota los tratados que debes revisar por vigencia.",
+ "como_estudiar": "Estudia modo por modo: tierra, mar, aire, espacio. Para cada uno, completa una ficha con contrato, autoridad, responsabilidad, seguro y límites. Con un caso FICTICIO de una mercadería que viaja en camión, buque y avión, detecta qué régimen se aplica en cada tramo.\n\nEn el laboratorio adversarial aplica a una pérdida de carga marítima las reglas del camión, o a un equipaje aéreo las del bus, y explica por qué cada modo tiene su régimen. Un resumen de IA sobre límites de responsabilidad no es fuente: se compara con el texto oficial del convenio. Cierra con la evaluación aplicada y la integración.",
  "fuentes": [
   {
-   "nombre": "Naciones Unidas: Corte Internacional de Justicia",
-   "descripcion": "Competencia, procedimiento y decisiones",
-   "url": "https://www.icj-cij.org"
+   "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
+   "descripcion": "Texto vigente de las normas de tránsito, marítimas, aeronáuticas y portuarias. Sirve para citarlas con jurisdicción, número y fecha de consulta.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Ministerio de Defensa Nacional",
+   "descripcion": "Portal del ministerio del que dependen las autoridades marítima y aeronáutica; sus sitios propios se verifican al desarrollar la clase.",
+   "url": "https://www.defensa.cl"
+  },
+  {
+   "nombre": "Servicio Nacional de Aduanas",
+   "descripcion": "Control aduanero de las cargas que entran y salen por puertos y aeropuertos.",
+   "url": "https://www.aduana.cl"
   },
   {
    "nombre": "Ministerio de Relaciones Exteriores",
-   "descripcion": "Tratados de Chile y práctica de la Cancillería",
+   "descripcion": "Texto de los tratados de transporte aéreo, marítimo y espacial de que Chile es parte.",
    "url": "https://www.minrel.gob.cl"
   },
   {
-   "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Texto de la Constitución y procedimiento de aprobación de tratados",
-   "url": "https://www.bcn.cl"
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Sentencias sobre accidentes de tránsito y daños a la carga, ubicadas por tribunal, rol y fecha.",
+   "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Organización Mundial del Comercio",
-   "descripcion": "Ejemplo de organismo internacional especializado",
-   "url": "https://www.wto.org"
+   "nombre": "Directemar",
+   "descripcion": "Autoridad marítima: punto de partida para transporte marítimo.",
+   "url": "https://www.directemar.cl"
   },
   {
-   "nombre": "Comisión de las Naciones Unidas para el Derecho Mercantil Internacional",
-   "descripcion": "Textos modelo y cooperación jurídica",
-   "url": "https://uncitral.un.org"
+   "nombre": "Dirección General de Aeronáutica Civil",
+   "descripcion": "Autoridad aeronáutica civil: punto de partida para transporte aéreo.",
+   "url": "https://www.dgac.gob.cl"
   }
  ]
 }

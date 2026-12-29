@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 75 · Oratoria, alegatos e interrogatorios
+# Módulo 75 · Derecho penal internacional y derecho humanitario
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,164 +16,161 @@
 
 ![Módulo 75](../../assets/modulos/modulo-75.svg)
 
-**Bloque H · Práctica profesional** · 23 clases (20 de contenido y 3 de cierre) · Clases 75-01–75-23 · Jurisdicción principal: Chile
+**Bloque G · Internacional y comparado** · 22 clases (19 de contenido y 3 de cierre) · Clases 75-01–75-22 · Jurisdicción principal: Chile
 
-[← Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 76 →](modulo-76.md)
+[← Módulo 74](modulo-74.md) · [📘 Bloque G](../bloques/G/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 76 →](modulo-76.md)
 
 ## 🎯 Objetivo
 
-desarrollar la expresión oral jurídica para alegar, interrogar y persuadir ante un tribunal.
+comprender los crímenes internacionales, la jurisdicción de la Corte Penal Internacional y las reglas del derecho humanitario.
 
 ## 📖 De qué trata
 
-Enseña a hablar en el ámbito jurídico: voz y presencia, preparación de una audiencia, alegatos de apertura y clausura, interrogatorios de testigos y peritos, objeciones, negociación y audiencias a distancia. Incluye talleres con retroalimentación.
+Estudia los crímenes que preocupan a toda la humanidad y las reglas que limitan la guerra: Corte Penal Internacional, genocidio, lesa humanidad, crímenes de guerra, extradición, Convenios de Ginebra y justicia transicional en Chile. Sirve para entender cuándo y cómo se persigue a las personas más allá de las fronteras.
 
-Este módulo enseña a hablar en una audiencia: cómo preparar la presentación, cómo usar la voz y el cuerpo, y cómo hacer preguntas a testigos y peritos sin perder el control del relato. Parte por los fundamentos de la oratoria forense y por la preparación de la audiencia a partir de una teoría del caso oral, y sigue con el alegato de apertura y el de clausura.
+Este módulo estudia cómo el Derecho trata los crímenes más graves, los que ofenden a toda la humanidad, y cómo se cooperan los Estados para perseguir delitos que cruzan fronteras. Se parte por el origen del derecho penal internacional, desde los tribunales creados para casos concretos hasta la Corte Penal Internacional y su estatuto, y se revisan los crímenes de su competencia: genocidio, lesa humanidad, guerra y agresión.
 
-La parte técnica se ocupa del interrogatorio: el examen directo, el contraexamen y sus técnicas de confrontación, las objeciones y el interrogatorio de peritos. A eso se suman los alegatos ante tribunales superiores, la intervención en audiencias telemáticas, la negociación con la contraparte y la mediación comunitaria. Hay clases sobre la deposición (institución del sistema estadounidense, vista con fines comparados), preparación legítima de testigos y de peritos, uso de ayudas visuales y exhibición de prueba, talleres de interrogatorio con retroalimentación y ensayos de alegatos.
+Se explica quién responde (la persona, y también el superior que no evitó los hechos), cómo funciona la complementariedad, según la cual la Corte actúa solo si el Estado no quiere o no puede juzgar, y qué es la jurisdicción universal. A continuación se ve la cooperación: la entrega de personas a la Corte, la extradición, la asistencia penal mutua y la concurrencia de jurisdicciones con el principio de no ser juzgado dos veces por lo mismo. Una segunda parte estudia el derecho internacional humanitario: los Convenios de Ginebra, sus principios y la protección de civiles, heridos y prisioneros.
 
-Una clase especial trata el lenguaje claro oral: cómo explicar una actuación a una víctima, a un imputado o a un testigo sin jerga. El resultado esperado es una persona capaz de preparar una intervención oral breve y un alegato estructurado, conducir un examen con preguntas bien formuladas y reaccionar con calma ante una objeción, siempre dentro de los límites éticos de la profesión.
+La tercera parte vuelve a Chile: el marco de la ley chilena sobre crímenes de lesa humanidad y genocidio, la justicia transicional, la memoria, la verdad y las reparaciones. Cierra con la práctica de audiencias ante la Corte Penal Internacional, el procedimiento de extradición y un caso FICTICIO sobre admisibilidad. Es una materia sensible: se estudia con rigor, sin casos reales y sin datos personales.
 
 ![Recorrido de las clases del módulo 75](../../assets/modulos/modulo-75-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo sigue a la escritura jurídica: lo que allí se aprende por escrito, aquí se lleva a la voz. Un buen alegato tiene la misma estructura que un buen escrito, pero con otro ritmo, otro cuidado del tiempo y otra relación con el público.
+Este módulo viene después del derecho internacional público, del que toma la idea de Estado, tratado y responsabilidad, y del derecho internacional privado, que le enseñó la cooperación judicial. Aquí la cooperación se vuelve penal: perseguir personas y no solo resolver conflictos civiles.
 
-Da por sabidas las nociones de proceso, prueba testimonial y teoría del caso, que se tratan en los módulos procesales. No exige haber hablado antes en público; el módulo parte de lo básico. Se conecta con el siguiente módulo, sobre teoría y estrategia de la prueba, porque el interrogatorio es la forma de producir y controlar prueba oral.
+Da por sabidos los principios del Derecho penal general, como legalidad y culpabilidad, y las garantías del debido proceso, que se estudian en el bloque penal. Se apoya también en los módulos de derechos humanos, porque muchos crímenes aquí tratados son violaciones graves de derechos fundamentales.
 
-Habilita los módulos de ética, que fijan los límites de la preparación de testigos, y los de clínica jurídica, donde se simulan audiencias completas. También prepara para el módulo final de persuasión y retórica, que profundiza el estudio del auditorio, la narrativa y la presencia bajo presión.
+Habilita el módulo de comercio y arbitraje, que trata las relaciones económicas entre Estados y empresas, y los módulos de práctica y de materias especiales, como defensa nacional y derecho militar, que usan el derecho humanitario. Está en este punto de la ruta porque exige tanto la teoría general de tratados como la sensibilidad por las garantías de las personas acusadas.
 
 ## 🧰 Antes de empezar
 
-Conviene haber visto cómo se desarrolla una audiencia en Chile, aunque sea en una grabación pública o en un ejercicio de simulación, y tener claro qué es un testigo, un perito y una objeción. No se necesita voz especial ni experiencia en teatro.
+Se recomienda haber visto los principios del Derecho penal y el concepto de debido proceso. No se necesita conocimiento militar ni de historia contemporánea; las clases dan el contexto mínimo. Sí conviene preparación emocional, pues se tratan hechos graves; se estudia siempre con lenguaje técnico y respeto a las víctimas.
 
-Hábitos propios: practicar en voz alta, grabar tus intervenciones y verlas con ojo crítico, medir el tiempo con reloj y escribir las preguntas de un examen antes de hacerlas. Nunca improvises una pregunta de contraexamen sin saber la respuesta probable.
+Hábitos propios del módulo: separar con claridad el delito de la persona que lo comete de la responsabilidad del Estado; distinguir la Corte Penal Internacional de la Corte Internacional de Justicia; y no atribuir a un caso real un hecho que no se pueda verificar en fuente oficial. Los casos son FICTICIOS y sin datos personales.
 
-Advertencia ética: preparar a un testigo es explicarle el procedimiento y ayudarlo a recordar, no ponerle palabras en la boca. La clase sobre preparación legítima de testigos fija ese límite. Los casos usados en el módulo son FICTICIOS.
+Cada referencia a la ley chilena sobre estos crímenes se verifica en la fuente oficial al desarrollar la clase; no se cita número alguno de memoria.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-75-01"></a>
-- **75-01 · Fundamentos de la oratoria forense** — Explica qué es la oratoria forense y qué la diferencia de un discurso común.  
-  <sub>[← 74-22](modulo-74.md#clase-74-22) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-02 →](#clase-75-02)</sub>
+- **75-01 · Origen del derecho penal internacional y tribunales ad hoc** — Cuenta cómo nació la justicia penal internacional y cómo funcionaron los tribunales creados para casos específicos.  
+  <sub>[← 74-23](modulo-74.md#clase-74-23) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque G](../bloques/G/README.md) · [75-02 →](#clase-75-02)</sub>
 <a id="clase-75-02"></a>
-- **75-02 · Voz, lenguaje corporal y presencia en la audiencia** — Enseña a cuidar la voz, la postura y la mirada para transmitir seguridad y respeto.  
-  <sub>[← 75-01](#clase-75-01) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-03 →](#clase-75-03)</sub>
+- **75-02 · Estatuto de Roma y la Corte Penal Internacional** — Explica cómo está organizada la Corte, qué crímenes juzga y quiénes pueden acudir a ella. Se verifica el texto en la fuente oficial.  
+  <sub>[← 75-01](#clase-75-01) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque G](../bloques/G/README.md) · [75-03 →](#clase-75-03)</sub>
 <a id="clase-75-03"></a>
-- **75-03 · Preparación de la audiencia y teoría del caso oral** — Muestra cómo se prepara una audiencia a partir de una historia coherente y una lista de objetivos.  
-  <sub>[← 75-02](#clase-75-02) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-04 →](#clase-75-04)</sub>
+- **75-03 · Genocidio y crímenes de lesa humanidad** — Define estos crímenes y explica qué los distingue de un delito común. Sirve para identificar sus elementos.  
+  <sub>[← 75-02](#clase-75-02) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque G](../bloques/G/README.md) · [75-04 →](#clase-75-04)</sub>
 <a id="clase-75-04"></a>
-- **75-04 · Técnica del alegato de apertura** — Enseña cómo abrir un juicio presentando la historia, qué prometer y qué evitar.  
-  <sub>[← 75-03](#clase-75-03) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-05 →](#clase-75-05)</sub>
+- **75-04 · Crímenes de guerra y crimen de agresión** — Presenta los crímenes de guerra y el de agresión y la forma en que se definen y se persiguen.  
+  <sub>[← 75-03](#clase-75-03) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque G](../bloques/G/README.md) · [75-05 →](#clase-75-05)</sub>
 <a id="clase-75-05"></a>
-- **75-05 · Examen directo del testigo** — Explica cómo hacer preguntas abiertas y claras para que el testigo cuente su relato.  
-  <sub>[← 75-04](#clase-75-04) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-06 →](#clase-75-06)</sub>
+- **75-05 · Responsabilidad penal individual y del superior** — Enseña cómo se atribuye responsabilidad a quien comete, ordena o no impide un crimen, incluyendo a quienes mandan.  
+  <sub>[← 75-04](#clase-75-04) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque G](../bloques/G/README.md) · [75-06 →](#clase-75-06)</sub>
 <a id="clase-75-06"></a>
-- **75-06 · Contraexamen y técnicas de confrontación** — Presenta cómo cuestionar un testimonio de forma respetuosa y eficaz, sin acosar al testigo.  
-  <sub>[← 75-05](#clase-75-05) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-07 →](#clase-75-07)</sub>
+- **75-06 · Principio de complementariedad y jurisdicción universal** — Explica que la Corte actúa solo cuando los Estados no investigan de verdad, y qué es la jurisdicción universal.  
+  <sub>[← 75-05](#clase-75-05) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque G](../bloques/G/README.md) · [75-07 →](#clase-75-07)</sub>
 <a id="clase-75-07"></a>
-- **75-07 · Objeciones durante el interrogatorio** — Explica qué son las objeciones, cuándo proceden y cómo se formulan con brevedad.  
-  <sub>[← 75-06](#clase-75-06) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-08 →](#clase-75-08)</sub>
+- **75-07 · Cooperación con la Corte Penal Internacional y entrega de personas** — Describe cómo colaboran los Estados con la Corte para detener y entregar personas, y qué dice Chile al respecto.  
+  <sub>[← 75-06](#clase-75-06) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque G](../bloques/G/README.md) · [75-08 →](#clase-75-08)</sub>
 <a id="clase-75-08"></a>
-- **75-08 · Interrogatorio de peritos y contraexamen pericial** — Enseña cómo preguntar a un perito y cómo cuestionar su informe de manera técnica.  
-  <sub>[← 75-07](#clase-75-07) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-09 →](#clase-75-09)</sub>
+- **75-08 · Extradición, asistencia penal mutua y cooperación penal transnacional** — Explica cómo un país pide a otro la entrega de una persona o ayuda en una investigación y qué requisitos se exigen.  
+  <sub>[← 75-07](#clase-75-07) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque G](../bloques/G/README.md) · [75-09 →](#clase-75-09)</sub>
 <a id="clase-75-09"></a>
-- **75-09 · Técnica del alegato de clausura** — Explica cómo cerrar el juicio resumiendo la prueba y vinculándola con la norma.  
-  <sub>[← 75-08](#clase-75-08) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-10 →](#clase-75-10)</sub>
+- **75-09 · Convenios de Ginebra y protocolos adicionales** — Presenta los tratados básicos que protegen a las personas en la guerra y su estructura general.  
+  <sub>[← 75-08](#clase-75-08) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque G](../bloques/G/README.md) · [75-10 →](#clase-75-10)</sub>
 <a id="clase-75-10"></a>
-- **75-10 · Alegatos ante tribunales superiores y vista de la causa** — Enseña cómo se alega ante una corte y cómo se prepara un alegato breve y preciso.  
-  <sub>[← 75-09](#clase-75-09) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-11 →](#clase-75-11)</sub>
+- **75-10 · Principios del derecho internacional humanitario** — Explica reglas como distinción, proporcionalidad y necesidad militar, y por qué existen.  
+  <sub>[← 75-09](#clase-75-09) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque G](../bloques/G/README.md) · [75-11 →](#clase-75-11)</sub>
 <a id="clase-75-11"></a>
-- **75-11 · Negociación y conversación con la contraparte** — Presenta cómo conversar y negociar con la contraparte de forma honesta y eficaz.  
-  <sub>[← 75-10](#clase-75-10) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-12 →](#clase-75-12)</sub>
+- **75-11 · Protección de civiles, heridos y prisioneros de guerra** — Enseña quiénes están protegidos durante un conflicto y qué obligaciones tienen los combatientes.  
+  <sub>[← 75-10](#clase-75-10) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque G](../bloques/G/README.md) · [75-12 →](#clase-75-12)</sub>
 <a id="clase-75-12"></a>
-- **75-12 · Mediación comunitaria y facilitación de conflictos vecinales** — Describe cómo facilitar el diálogo en conflictos entre vecinos sin imponer soluciones.  
-  <sub>[← 75-11](#clase-75-11) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-13 →](#clase-75-13)</sub>
+- **75-12 · Sanciones internacionales, terrorismo y financiamiento transfronterizo** — Explica cómo operan las sanciones y qué reglas buscan frenar el terrorismo y su financiamiento, y qué riesgos existen para los derechos.  
+  <sub>[← 75-11](#clase-75-11) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque G](../bloques/G/README.md) · [75-13 →](#clase-75-13)</sub>
 <a id="clase-75-13"></a>
-- **75-13 · Intervención en audiencias telemáticas** — Enseña buenas prácticas en audiencias por videoconferencia, desde la conexión hasta la presentación de documentos.  
-  <sub>[← 75-12](#clase-75-12) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-14 →](#clase-75-14)</sub>
+- **75-13 · Ley chilena sobre crímenes de lesa humanidad y genocidio: marco general** — Presenta de manera general cómo Chile tipifica y persigue estos crímenes. Se verifica la norma en la fuente oficial.  
+  <sub>[← 75-12](#clase-75-12) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque G](../bloques/G/README.md) · [75-14 →](#clase-75-14)</sub>
 <a id="clase-75-14"></a>
-- **75-14 · Deposición en la práctica: preparación del deponente y defensa de la deposición** — Describe, con fines comparados, cómo se prepara a una persona para declarar en una deposición (institución del sistema estadounidense, no chilena) y cómo se la defiende en esa instancia.  
-  <sub>[← 75-13](#clase-75-13) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-15 →](#clase-75-15)</sub>
+- **75-14 · Justicia transicional y memoria en Chile** — Explica cómo un país enfrenta un pasado de violaciones graves y cuál es el papel de la memoria. Se trata con respeto y rigor.  
+  <sub>[← 75-13](#clase-75-13) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque G](../bloques/G/README.md) · [75-15 →](#clase-75-15)</sub>
 <a id="clase-75-15"></a>
-- **75-15 · Preparación legítima de testigos y límites frente a la inducción o fabricación de declaraciones** — Explica qué es legítimo al preparar un testigo y qué sería inducir o fabricar una declaración.  
-  <sub>[← 75-14](#clase-75-14) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-16 →](#clase-75-16)</sub>
+- **75-15 · Verdad, reparación y garantías de no repetición: comisiones y programas** — Describe qué son las comisiones de verdad y los programas de reparación y cuál fue su rol en Chile.  
+  <sub>[← 75-14](#clase-75-14) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque G](../bloques/G/README.md) · [75-16 →](#clase-75-16)</sub>
 <a id="clase-75-16"></a>
-- **75-16 · Preparación de peritos: informe, exposición y contraexamen** — Enseña cómo preparar a un perito para exponer su informe y responder preguntas desafiantes.  
-  <sub>[← 75-15](#clase-75-15) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-17 →](#clase-75-17)</sub>
+- **75-16 · Audiencias ante la Corte Penal Internacional: confirmación de cargos, juicio y reparaciones** — Enseña las etapas de confirmación de cargos, juicio y reparaciones en la Corte y cómo se participa como parte o víctima.  
+  <sub>[← 75-15](#clase-75-15) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque G](../bloques/G/README.md) · [75-17 →](#clase-75-17)</sub>
 <a id="clase-75-17"></a>
-- **75-17 · Taller de interrogatorio directo y contrainterrogatorio con retroalimentación** — Propone ejercicios guiados de preguntas a un testigo, con retroalimentación sobre qué mejorar.  
-  <sub>[← 75-16](#clase-75-16) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-18 →](#clase-75-18)</sub>
+- **75-17 · Procedimiento de extradición: audiencia, decisión y entrega** — Explica cómo funciona la audiencia judicial de extradición, qué se discute y cómo se decide la entrega.  
+  <sub>[← 75-16](#clase-75-16) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque G](../bloques/G/README.md) · [75-18 →](#clase-75-18)</sub>
 <a id="clase-75-18"></a>
-- **75-18 · Ensayo de alegatos de apertura y de clausura con retroalimentación** — Propone ensayos de alegatos con observación de claridad, estructura y tiempo.  
-  <sub>[← 75-17](#clase-75-17) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-19 →](#clase-75-19)</sub>
+- **75-18 · Concurrencia de jurisdicciones penales entre Estados: ne bis in idem transnacional y cesión de jurisdicción** — Explica qué ocurre cuando dos Estados pueden perseguir el mismo hecho y cómo se evita juzgar a una persona dos veces.  
+  <sub>[← 75-17](#clase-75-17) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque G](../bloques/G/README.md) · [75-19 →](#clase-75-19)</sub>
 <a id="clase-75-19"></a>
-- **75-19 · Ayudas visuales y exhibición de prueba en la audiencia: preparación, uso y objeciones** — Enseña a usar imágenes, planos y documentos en la audiencia y cómo se incorporan y se objetan.  
-  <sub>[← 75-18](#clase-75-18) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-20 →](#clase-75-20)</sub>
+- **75-19 · Caso práctico FICTICIO: admisibilidad ante la Corte Penal Internacional y persecución en Chile (complementariedad)** — Propone un caso inventado para analizar si la Corte puede intervenir o si debe perseguir Chile, aplicando la idea de complementariedad.  
+  <sub>[← 75-18](#clase-75-18) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque G](../bloques/G/README.md) · [75-20 →](#clase-75-20)</sub>
 <a id="clase-75-20"></a>
-- **75-20 · Lenguaje claro oral en la audiencia: explicar actuaciones a víctimas, testigos e imputados sin formación jurídica** — Enseña cómo explicar actuaciones a personas sin formación jurídica con palabras sencillas y trato respetuoso.  
-  <sub>[← 75-19](#clase-75-19) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-21 →](#clase-75-21)</sub>
+- **75-20 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 75-19](#clase-75-19) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque G](../bloques/G/README.md) · [75-21 →](#clase-75-21)</sub>
 <a id="clase-75-21"></a>
-- **75-21 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 75-20](#clase-75-20) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-22 →](#clase-75-22)</sub>
+- **75-21 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 75-20](#clase-75-20) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque G](../bloques/G/README.md) · [75-22 →](#clase-75-22)</sub>
 <a id="clase-75-22"></a>
-- **75-22 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 75-21](#clase-75-21) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-23 →](#clase-75-23)</sub>
-<a id="clase-75-23"></a>
-- **75-23 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 75-22](#clase-75-22) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [76-01 →](modulo-76.md#clase-76-01)</sub>
+- **75-22 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 75-21](#clase-75-21) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque G](../bloques/G/README.md) · [76-01 →](modulo-76.md#clase-76-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Teoría del caso oral
+### Complementariedad
 
-Es el relato breve y coherente que sostiene tu posición, expresado de modo que un juez lo recuerde. Es la columna vertebral de todo el alegato.
+La Corte Penal Internacional solo actúa cuando el Estado no quiere o no puede investigar. Es como un médico de urgencia: interviene si el servicio local no responde.
 
-### Examen directo
+### Jurisdicción universal
 
-Se interroga al propio testigo con preguntas abiertas para que cuente su historia. Ejemplo FICTICIO: '¿Qué hizo usted esa mañana?' en lugar de 'Usted salió a las ocho, ¿cierto?'.
+Permite a un Estado juzgar ciertos crímenes graves sin importar dónde ocurrieron ni la nacionalidad. Se basa en que esos crímenes afectan a todos, y su uso tiene límites y requisitos.
 
-### Contraexamen
+### Responsabilidad del superior
 
-Se interroga al testigo de la contraparte con preguntas cerradas y breves para controlar la respuesta y mostrar contradicciones. Requiere preparación, no improvisación.
+Un jefe puede responder por crímenes de sus subordinados si sabía o debía saber y no los previno ni sancionó. Ejemplo FICTICIO: un comandante que conoce abusos y no hace nada.
 
-### Objeción
+### Derecho internacional humanitario
 
-Es la intervención para impedir una pregunta o una respuesta indebida, por ejemplo sugerente o impertinente. Se hace de modo breve y fundado.
+Es el conjunto de reglas para limitar el daño de los conflictos armados: distinguir civiles de combatientes, no atacar a heridos, tratar con humanidad a prisioneros.
 
-### Lenguaje claro oral
+### Justicia transicional
 
-Es explicar lo que ocurre en la audiencia sin jerga. Una persona que no entiende no puede ejercer sus derechos.
+Son los mecanismos con que una sociedad enfrenta violaciones masivas del pasado: verdad, justicia, reparación y garantías de no repetición.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Leer el alegato en vez de exponerlo. | Se prepara un guion con ideas ordenadas y se practica hasta poder mirar al tribunal. |
-| Hacer preguntas largas y con varias ideas. | Una pregunta, una idea; así la respuesta es clara y el registro también. |
-| Pelear con el testigo en el contraexamen. | Se controla con preguntas cerradas y se deja la confrontación para el alegato de cierre. |
-| Objetar por reflejo. | Se objeta cuando hay fundamento y relevancia, no para interrumpir. |
-| Ensayar con un testigo hasta darle las respuestas. | La preparación legítima respeta la verdad y la libertad del testigo. |
-| Olvidar la cámara en una audiencia telemática. | Se cuida el encuadre, el sonido y el orden de los documentos, y se prueba la plataforma antes. |
+| Confundir la Corte Penal Internacional con la Corte Internacional de Justicia. | La primera juzga a personas por crímenes; la segunda resuelve controversias entre Estados. |
+| Creer que la Corte Penal Internacional reemplaza a los tribunales nacionales. | Actúa por complementariedad, solo si el Estado no investiga ni juzga de verdad. |
+| Pensar que las reglas de la guerra solo obligan a los ejércitos de los Estados. | El derecho humanitario obliga a todas las partes de un conflicto armado. |
+| Entender la extradición como un trámite automático. | Hay una audiencia, una decisión y requisitos; la clase enseña el procedimiento y sus garantías. |
+| Mezclar verdad histórica con prueba judicial. | Las comisiones de verdad y los tribunales tienen funciones y estándares distintos. |
+| Usar casos reales sin verificar fuentes oficiales. | Aquí se trabaja con casos FICTICIOS y las citas reales se comprueban en el sitio del organismo. |
 
 ## ✅ Al terminar podrás
 
-- prepararás una audiencia con una teoría del caso oral
-- construirás un alegato de apertura y uno de clausura
-- conducirás un examen directo con preguntas abiertas
-- aplicarás técnicas básicas de contraexamen
-- formularás objeciones fundadas y responderás a las que te hagan
-- prepararás a un testigo o perito dentro de los límites éticos
-- explicarás una actuación judicial en lenguaje claro a una persona sin formación jurídica
+- distinguirás los cuatro crímenes de competencia de la Corte Penal Internacional
+- explicarás la responsabilidad del superior y la complementariedad
+- comprenderás cómo se coopera con la Corte y cómo funciona la extradición
+- aplicarás los principios básicos del derecho humanitario a una situación FICTICIA
+- describirás los mecanismos de justicia transicional en Chile
+- reconocerás las etapas de una audiencia ante la Corte Penal Internacional
+- resolverás un caso sobre admisibilidad con método
 
 ## 📚 Cómo estudiar el módulo
 
-Avanza en tres fases. Primera: voz, presencia y teoría del caso. Segunda: interrogatorios (directo, contraexamen, peritos, objeciones). Tercera: alegatos, audiencias telemáticas, negociación y lenguaje claro.
+Ordena el estudio en cuatro etapas: crímenes y responsabilidad, cooperación y extradición, derecho humanitario, y justicia transicional en Chile. Después de cada etapa, escribe una ficha con el concepto, un ejemplo FICTICIO y el organismo que interviene.
 
-En cada fase, graba un ejercicio de cinco minutos y evalúalo con una pauta de tres preguntas: ¿se entiende?, ¿tiene orden?, ¿respeta el tiempo? En los talleres de interrogatorio pide retroalimentación a un compañero. En el laboratorio adversarial revisa el guion de un alegato generado por IA y busca afirmaciones sin sustento. La evaluación aplicada pide ejecutar un examen y un contraexamen sobre un caso FICTICIO. Repite el ejercicio hasta poder hacerlo sin leer.
+Resuelve el caso FICTICIO de admisibilidad con una tabla de seis columnas: hechos, crimen alegado, Estado competente, investigación local, requisito de gravedad y conclusión. En el laboratorio adversarial detecta errores en una respuesta de IA que confunda los dos tribunales. La evaluación aplicada pide decidir si corresponde extraditar o investigar localmente. Cierra con la lista de convenios y normas que debes verificar por vigencia.
 
 ## 🏛️ Fuentes del módulo
 
@@ -181,19 +178,22 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Poder Judicial](https://www.pjud.cl) | Audiencias, normas de funcionamiento y salas |
-| [Defensoría Penal Pública](https://www.dpp.cl) | Práctica de la defensa penal y litigación |
-| [Ministerio Público](https://www.fiscaliadechile.cl) | Práctica de la acusación y organización de fiscalías |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de las reglas procesales |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Mediación y acceso a la justicia |
+| [Corte Penal Internacional](https://www.icc-cpi.int) | Estatuto, procedimiento y decisiones |
+| [Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos](https://www.ohchr.org) | Justicia transicional y estándares de derechos humanos; las fuentes del derecho humanitario se verifican al desarrollar la clase |
+| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Tratados y cooperación penal |
+| [Ministerio Público](https://www.fiscaliadechile.cl) | Persecución penal y cooperación internacional |
+| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Memoria, verdad y reparación en Chile |
+| [Comité Internacional de la Cruz Roja](https://www.icrc.org) | Fuente de referencia sobre derecho internacional humanitario. |
 
 ## 🔗 Dónde encaja
 
-Este módulo pertenece al [bloque H](../bloques/H/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+Este módulo pertenece al [bloque G](../bloques/G/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 74 · Escritura jurídica y técnica legislativa](modulo-74.md)
+- [Módulo 71 · Derechos humanos: sistema universal](modulo-71.md)
+- [Módulo 73 · Derecho internacional público y tratados](modulo-73.md)
+- [Módulo 07 · Lectura jurídica, memoria y estudio](modulo-07.md)
 
 ## 📚 Clases
 
@@ -201,74 +201,97 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 75-01 | Fundamentos de la oratoria forense | contenido | planificada |
-| 75-02 | Voz, lenguaje corporal y presencia en la audiencia | contenido | planificada |
-| 75-03 | Preparación de la audiencia y teoría del caso oral | contenido | planificada |
-| 75-04 | Técnica del alegato de apertura | contenido | planificada |
-| 75-05 | Examen directo del testigo | contenido | planificada |
-| 75-06 | Contraexamen y técnicas de confrontación | contenido | planificada |
-| 75-07 | Objeciones durante el interrogatorio | contenido | planificada |
-| 75-08 | Interrogatorio de peritos y contraexamen pericial | contenido | planificada |
-| 75-09 | Técnica del alegato de clausura | contenido | planificada |
-| 75-10 | Alegatos ante tribunales superiores y vista de la causa | contenido | planificada |
-| 75-11 | Negociación y conversación con la contraparte | contenido | planificada |
-| 75-12 | Mediación comunitaria y facilitación de conflictos vecinales | contenido | planificada |
-| 75-13 | Intervención en audiencias telemáticas | contenido | planificada |
-| 75-14 | Deposición en la práctica: preparación del deponente y defensa de la deposición | contenido | planificada |
-| 75-15 | Preparación legítima de testigos y límites frente a la inducción o fabricación de declaraciones | contenido | planificada |
-| 75-16 | Preparación de peritos: informe, exposición y contraexamen | contenido | planificada |
-| 75-17 | Taller de interrogatorio directo y contrainterrogatorio con retroalimentación | contenido | planificada |
-| 75-18 | Ensayo de alegatos de apertura y de clausura con retroalimentación | contenido | planificada |
-| 75-19 | Ayudas visuales y exhibición de prueba en la audiencia: preparación, uso y objeciones | contenido | planificada |
-| 75-20 | Lenguaje claro oral en la audiencia: explicar actuaciones a víctimas, testigos e imputados sin formación jurídica | contenido | planificada |
-| 75-21 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 75-22 | Evaluación aplicada | cierre | planificada |
-| 75-23 | Integración y control de vigencia | cierre | planificada |
+| 75-01 | Origen del derecho penal internacional y tribunales ad hoc | contenido | planificada |
+| 75-02 | Estatuto de Roma y la Corte Penal Internacional | contenido | planificada |
+| 75-03 | Genocidio y crímenes de lesa humanidad | contenido | planificada |
+| 75-04 | Crímenes de guerra y crimen de agresión | contenido | planificada |
+| 75-05 | Responsabilidad penal individual y del superior | contenido | planificada |
+| 75-06 | Principio de complementariedad y jurisdicción universal | contenido | planificada |
+| 75-07 | Cooperación con la Corte Penal Internacional y entrega de personas | contenido | planificada |
+| 75-08 | Extradición, asistencia penal mutua y cooperación penal transnacional | contenido | planificada |
+| 75-09 | Convenios de Ginebra y protocolos adicionales | contenido | planificada |
+| 75-10 | Principios del derecho internacional humanitario | contenido | planificada |
+| 75-11 | Protección de civiles, heridos y prisioneros de guerra | contenido | planificada |
+| 75-12 | Sanciones internacionales, terrorismo y financiamiento transfronterizo | contenido | planificada |
+| 75-13 | Ley chilena sobre crímenes de lesa humanidad y genocidio: marco general | contenido | planificada |
+| 75-14 | Justicia transicional y memoria en Chile | contenido | planificada |
+| 75-15 | Verdad, reparación y garantías de no repetición: comisiones y programas | contenido | planificada |
+| 75-16 | Audiencias ante la Corte Penal Internacional: confirmación de cargos, juicio y reparaciones | contenido | planificada |
+| 75-17 | Procedimiento de extradición: audiencia, decisión y entrega | contenido | planificada |
+| 75-18 | Concurrencia de jurisdicciones penales entre Estados: ne bis in idem transnacional y cesión de jurisdicción | contenido | planificada |
+| 75-19 | Caso práctico FICTICIO: admisibilidad ante la Corte Penal Internacional y persecución en Chile (complementariedad) | contenido | planificada |
+| 75-20 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 75-21 | Evaluación aplicada | cierre | planificada |
+| 75-22 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-25 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
+52 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque G](../../docs/glosarios/bloque-G.md).
 
-- **[alegato ante tribunal superior](../../docs/glosarios/letra-a.md):** Exposición oral de los abogados ante los jueces que revisan una resolución.
-- **[alegato de clausura](../../docs/glosarios/letra-a.md):** Discurso final del abogado, que resume por qué el tribunal debe darle la razón.
-- **[audiencia remota](../../docs/glosarios/letra-a.md):** Audiencia en que uno o más participantes intervienen por videoconferencia.
-- **[audiencia telemática](../../docs/glosarios/letra-a.md):** Audiencia realizada por videollamada, en que las personas participan desde distintos lugares.
-- **[ayudas visuales](../../docs/glosarios/letra-a.md):** Imágenes, esquemas o planos que se usan en una audiencia para explicar mejor lo que se dice.
-- **[contraexamen](../../docs/glosarios/letra-c.md):** Las preguntas que el abogado de la otra parte hace al testigo para ponerlo a prueba.
-- **[credibilidad del testigo](../../docs/glosarios/letra-c.md):** Qué tan confiable resulta lo que cuenta una persona que declara.
-- **[examen de testigos](../../docs/glosarios/letra-e.md):** Preguntas que las partes hacen a quien declara en el juicio para que cuente lo que sabe.
-- **[examen directo](../../docs/glosarios/letra-e.md):** Es el interrogatorio con que una parte pregunta a su propio testigo para que cuente lo que sabe.
-- **[facilitación de conflictos](../../docs/glosarios/letra-f.md):** Guiar una conversación difícil para que las personas se escuchen y avancen hacia acuerdos.
-- **[impugnación de credibilidad](../../docs/glosarios/letra-i.md):** Intento de mostrar que lo que dijo un testigo no es confiable, por ejemplo porque antes dijo otra cosa.
-- **[incomunicación del testigo](../../docs/glosarios/letra-i.md):** Impedir que un testigo hable con otros testigos o se entere de lo que pasa en la audiencia antes de declarar.
-- **[mediación comunitaria](../../docs/glosarios/letra-m.md):** Ayuda de un tercero neutral para que vecinos o grupos conversen y resuelvan un conflicto cotidiano.
-- **[narrativa del caso](../../docs/glosarios/letra-n.md):** Contar los hechos de un caso como una historia coherente y clara.
-- **[negociación basada en intereses](../../docs/glosarios/letra-n.md):** Negociar atendiendo a lo que cada parte realmente necesita, no solo a lo que pide.
-- **[negociación distributiva](../../docs/glosarios/letra-n.md):** Negociación donde lo que gana una parte lo pierde la otra, como discutir solo el precio.
-- **[negociación integrativa](../../docs/glosarios/letra-n.md):** Negociación que busca soluciones que beneficien a ambas partes, descubriendo qué le importa a cada una.
-- **[objeción](../../docs/glosarios/letra-o.md):** Reclamo que hace un abogado en pleno juicio para impedir una pregunta o prueba que considera indebida.
-- **[oratoria forense](../../docs/glosarios/letra-o.md):** Arte de hablar en juicios y audiencias de manera clara, ordenada y convincente.
-- **[posición e interés](../../docs/glosarios/letra-p.md):** La posición es lo que alguien exige; el interés es la necesidad o razón que hay detrás.
-- **[pregunta abierta](../../docs/glosarios/letra-p.md):** Pregunta que deja al testigo explicar con sus propias palabras, como «¿qué ocurrió luego?».
-- **[pregunta cerrada](../../docs/glosarios/letra-p.md):** Pregunta que se responde con pocas palabras, como sí, no o un dato exacto.
-- **[relación de la causa](../../docs/glosarios/letra-r.md):** Resumen oral o escrito del caso que hace un funcionario ante la Corte antes de los alegatos.
-- **[teoría del caso](../../docs/glosarios/letra-t.md):** Es la historia coherente que cada parte presenta en el juicio sobre qué pasó, apoyada en las pruebas y en la ley.
-- **[vista de la causa](../../docs/glosarios/letra-v.md):** Audiencia en que una Corte escucha a los abogados antes de resolver un recurso.
+- **[combatiente y persona civil](../../docs/glosarios/letra-c.md):** El combatiente puede participar en las hostilidades; el civil no, y debe ser protegido.
+- **[comisión de la verdad](../../docs/glosarios/letra-c.md):** Grupo creado para investigar y contar lo ocurrido durante graves violaciones de derechos humanos.
+- **[Comité Internacional de la Cruz Roja](../../docs/glosarios/letra-c.md):** Organización humanitaria que protege a víctimas de conflictos y promueve el cumplimiento de las reglas de la guerra.
+- **[complementariedad](../../docs/glosarios/letra-c.md):** La justicia internacional actúa solo si el país no puede o no quiere juzgar de verdad.
+- **[Consejo de Seguridad](../../docs/glosarios/letra-c.md):** El órgano de la ONU encargado de mantener la paz y la seguridad internacionales.
+- **[Convenios de Ginebra](../../docs/glosarios/letra-c.md):** Tratados que protegen a heridos, prisioneros y civiles en tiempo de guerra.
+- **[Corte Penal Internacional](../../docs/glosarios/letra-c.md):** Tribunal permanente que juzga a personas por los crímenes internacionales más graves.
+- **[crimen de agresión](../../docs/glosarios/letra-c.md):** El uso ilegal de la fuerza armada por un Estado contra otro, cometido por sus máximos dirigentes.
+- **[crimen de guerra](../../docs/glosarios/letra-c.md):** Violación grave de las reglas que rigen los conflictos armados.
+- **[crimen de lesa humanidad](../../docs/glosarios/letra-c.md):** Delito gravísimo cometido como parte de un ataque amplio o sistemático contra la población civil.
+- **[crimen internacional](../../docs/glosarios/letra-c.md):** Delito tan grave que afecta a toda la comunidad internacional y que se puede juzgar en el plano internacional.
+- **[delito político (extradición)](../../docs/glosarios/letra-d.md):** Los delitos de motivación política suelen estar excluidos de la extradición.
+- **[derecho a la verdad](../../docs/glosarios/letra-d.md):** Derecho de las víctimas y de la sociedad a conocer lo que ocurrió en graves violaciones de derechos humanos.
+- **[Derecho internacional humanitario](../../docs/glosarios/letra-d.md):** Reglas que limitan la violencia en la guerra y protegen a civiles y heridos.
+- **[derecho internacional humanitario (conflicto armado internacional y no internacional)](../../docs/glosarios/letra-d.md):** Las reglas de la guerra distinguen entre conflictos entre Estados y conflictos dentro de un Estado.
+- **[desaparición forzada](../../docs/glosarios/letra-d.md):** Cuando agentes del Estado o personas con su apoyo privan de libertad a alguien y niegan saber dónde está.
+- **[ejecución extrajudicial](../../docs/glosarios/letra-e.md):** Matar a una persona por orden o con apoyo del Estado, sin juicio ni proceso legal.
+- **[emblema protector](../../docs/glosarios/letra-e.md):** Símbolos, como la cruz roja, que indican que una persona o lugar debe ser respetado en la guerra.
+- **[entrega (cooperación con la Corte Penal Internacional)](../../docs/glosarios/letra-e.md):** Enviar a una persona buscada a la Corte Penal Internacional.
+- **[Estatuto de Roma](../../docs/glosarios/letra-e.md):** Tratado que creó la Corte Penal Internacional y define los crímenes de su competencia.
+- **[extradición](../../docs/glosarios/letra-e.md):** Es la entrega de una persona, que está en un país, a otro país que la busca para juzgarla o para que cumpla una condena.
+- **[extradición activa y pasiva](../../docs/glosarios/letra-e.md):** Pedir a otro país que entregue a una persona es extradición activa; recibir ese pedido es pasiva.
+- **[financiamiento transfronterizo del delito](../../docs/glosarios/letra-f.md):** Mover dinero entre países para pagar o esconder actividades criminales.
+- **[fiscalía de la Corte Penal Internacional](../../docs/glosarios/letra-f.md):** El órgano de la Corte encargado de investigar y acusar.
+- **[garantías de no repetición](../../docs/glosarios/letra-g.md):** Medidas para que lo ocurrido no vuelva a pasar.
+- **[genocidio](../../docs/glosarios/letra-g.md):** Actos destinados a destruir a un grupo nacional, étnico, racial o religioso, en todo o en parte.
+- **[imprescriptibilidad](../../docs/glosarios/letra-i.md):** Los crímenes más graves se pueden perseguir sin importar el tiempo que haya pasado.
+- **[indemnización compensatoria](../../docs/glosarios/letra-i.md):** Dinero que se paga a la víctima por los daños sufridos.
+- **[jurisdicción universal](../../docs/glosarios/letra-j.md):** Posibilidad de que un país juzgue ciertos crímenes gravísimos aunque no ocurrieran ahí ni los cometieran sus nacionales.
+- **[justicia transicional](../../docs/glosarios/letra-j.md):** Medidas para enfrentar violaciones masivas del pasado y ayudar a pasar de una dictadura o conflicto a la democracia.
+- **[ley de amnistía](../../docs/glosarios/letra-l.md):** Una ley que perdona delitos del pasado, de modo que no se castigue a sus autores.
+- **[medidas de satisfacción](../../docs/glosarios/letra-m.md):** Reparaciones no económicas que reconocen el daño, como disculpas públicas o recordatorios.
+- **[memoria histórica](../../docs/glosarios/letra-m.md):** El esfuerzo de una sociedad por recordar y comprender los hechos graves de su pasado.
+- **[obligación de investigar, juzgar y sancionar](../../docs/glosarios/letra-o.md):** Deber del Estado de investigar las violaciones graves y castigar a los responsables.
+- **[orden de detención internacional](../../docs/glosarios/letra-o.md):** Una orden de un tribunal para arrestar a una persona buscada, que otros países deben ayudar a cumplir.
+- **[principio de distinción](../../docs/glosarios/letra-p.md):** En una guerra hay que diferenciar siempre entre objetivos militares y personas o bienes civiles.
+- **[principio de especialidad (extradición)](../../docs/glosarios/letra-p.md):** A una persona extraditada solo se la puede juzgar por lo que se pidió al extraditarla.
+- **[principio de no devolución](../../docs/glosarios/letra-p.md):** Prohíbe enviar a una persona de vuelta a un país donde corre peligro de persecución o tortura.
+- **[principio de precaución en el ataque](../../docs/glosarios/letra-p.md):** Quien ataca debe tomar medidas para evitar o reducir los daños a civiles.
+- **[principio de proporcionalidad (humanitario)](../../docs/glosarios/letra-p.md):** Un ataque militar no puede causar daños a civiles excesivos frente a la ventaja militar buscada.
+- **[prisionero de guerra](../../docs/glosarios/letra-p.md):** Combatiente capturado por el enemigo, que debe ser tratado con humanidad.
+- **[reformas institucionales (justicia transicional)](../../docs/glosarios/letra-r.md):** Cambios en las instituciones para que los abusos del pasado no se repitan.
+- **[rehabilitación](../../docs/glosarios/letra-r.md):** Atención médica, psicológica o social para que las víctimas se recuperen del daño sufrido.
+- **[remisión de situación a la Corte Penal Internacional](../../docs/glosarios/letra-r.md):** La forma en que un caso llega a la Corte: por un Estado, por el Consejo de Seguridad o por iniciativa de la Fiscalía.
+- **[reparación integral](../../docs/glosarios/letra-r.md):** Conjunto de medidas para compensar y remediar el daño a una víctima, no solo con dinero.
+- **[responsabilidad del superior](../../docs/glosarios/letra-r.md):** Responsabilidad de un jefe por crímenes que cometen subordinados a quienes controla y no evita ni sanciona.
+- **[responsabilidad penal individual](../../docs/glosarios/letra-r.md):** Las personas, no solo los Estados, pueden ser juzgadas por crímenes internacionales.
+- **[restitución](../../docs/glosarios/letra-r.md):** Reparación que intenta devolver a la víctima a la situación en que estaba antes de la violación.
+- **[sanciones internacionales](../../docs/glosarios/letra-s.md):** Medidas, como bloqueos o restricciones, adoptadas contra Estados, empresas o personas para que cambien su conducta.
+- **[terrorismo (derecho internacional)](../../docs/glosarios/letra-t.md):** Actos violentos para infundir terror y presionar a gobiernos o poblaciones, cuyo combate se coordina entre países.
+- **[tribunal penal internacional ad hoc](../../docs/glosarios/letra-t.md):** Tribunal creado especialmente para juzgar crímenes graves de un conflicto concreto.
+- **[tribunales de Núremberg y Tokio](../../docs/glosarios/letra-t.md):** Los primeros tribunales internacionales que juzgaron a líderes por crímenes cometidos en la Segunda Guerra Mundial.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 75-21. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 75-22, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 75-20. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 75-21, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Litigación](../../rutas/litigacion.md)
-- [Defensa penal](../../rutas/defensa-penal.md)
-- [Árbitro y mediador](../../rutas/arbitro-mediador.md)
-- [Abogado del Estado y defensa fiscal](../../rutas/abogado-del-estado.md)
+- [Internacional y derechos humanos](../../rutas/internacional.md)
+- [Defensa nacional y justicia militar](../../rutas/justicia-militar-defensa.md)
 - [Derechos humanos y litigio de interés público](../../rutas/derechos-humanos.md)
-- [Comunicación y persuasión jurídica](../../rutas/comunicacion-persuasion.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

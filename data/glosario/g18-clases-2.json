@@ -388,7 +388,7 @@
   "tecnica": "Formato preestablecido con contenido fijo y variables, que debe revisarse frente al caso y a la norma vigente antes de cada uso.",
   "modulos": [
    6,
-   17
+   18
   ]
  },
  {
@@ -421,7 +421,7 @@
   "tecnica": "Consecuencia que el ordenamiento asocia a la realización del supuesto de hecho de una norma.",
   "modulos": [
    7,
-   12
+   13
   ]
  },
  {
@@ -446,7 +446,7 @@
   "tecnica": "Circunstancia fáctica que incide en la aplicación de una norma, a diferencia del hecho distractor, que parece importar pero no altera la respuesta.",
   "modulos": [
    7,
-   10
+   11
   ]
  },
  {
@@ -595,7 +595,7 @@
   "tecnica": "Descriptor asignado a un registro para agruparlo y recuperarlo con independencia de su ubicación principal.",
   "modulos": [
    7,
-   16
+   17
   ]
  },
  {
@@ -811,7 +811,7 @@
   "tecnica": "Conjunto de condiciones que establece requisitos, etapas, plazos, criterios de evaluación y forma de decidir un proceso competitivo.",
   "modulos": [
    7,
-   16
+   17
   ]
  },
  {
@@ -821,8 +821,8 @@
   "confundir": "No confundir con la procedencia de fondo de lo pedido.",
   "modulos": [
    7,
-   11,
-   12
+   12,
+   13
   ]
  },
  {
@@ -850,7 +850,7 @@
   "modulos": [
    7,
    8,
-   11
+   12
   ]
  },
  {
@@ -886,8 +886,8 @@
   "modulos": [
    7,
    8,
-   11,
-   13
+   12,
+   14
   ]
  },
  {
@@ -921,7 +921,7 @@
   "confundir": "No confundir con las fuentes del derecho, que producen normas.",
   "modulos": [
    8,
-   14
+   15
   ]
  },
  {
@@ -1053,7 +1053,7 @@
   "tecnica": "Grado en que una fuente es pertinente, verificable y fiable atendidos su origen, método, vigencia y propósito.",
   "modulos": [
    8,
-   17
+   18
   ]
  },
  {
@@ -1127,9 +1127,9 @@
   "tecnica": "Escrito que analiza antecedentes y entrega conclusiones fundadas a quien debe decidir, sin reemplazar esa decisión.",
   "modulos": [
    8,
-   11,
-   13,
-   14
+   12,
+   14,
+   15
   ]
  },
  {
@@ -1311,8 +1311,8 @@
   "modulos": [
    8,
    9,
-   16,
-   17
+   17,
+   18
   ]
  },
  {
@@ -1488,9 +1488,9 @@
   "confundir": "No confundir con las incompatibilidades de cargos.",
   "modulos": [
    9,
-   12,
    13,
-   16
+   14,
+   17
   ]
  },
  {
@@ -1580,7 +1580,7 @@
   "tecnica": "Enmienda formulada durante la tramitación legislativa por quienes están facultados, sobre materias relacionadas con las ideas matrices del proyecto.",
   "modulos": [
    9,
-   13
+   14
   ]
  },
  {
@@ -1590,8 +1590,8 @@
   "confundir": "No confundir con las salas de un tribunal.",
   "modulos": [
    9,
-   12,
-   13
+   13,
+   14
   ]
  },
  {
@@ -1624,7 +1624,7 @@
   "tecnica": "Código con que se individualiza y sigue la tramitación de un proyecto de ley o de reforma.",
   "modulos": [
    9,
-   13
+   14
   ]
  },
  {
@@ -1633,8 +1633,8 @@
   "tecnica": "Corporación en la que se inicia la tramitación de un proyecto y que cumple el primer trámite constitucional.",
   "modulos": [
    9,
-   12,
-   13
+   13,
+   14
   ]
  },
  {
@@ -1643,7 +1643,7 @@
   "tecnica": "Corporación que conoce en segundo trámite el proyecto aprobado por la cámara de origen y puede aprobarlo, modificarlo o rechazarlo.",
   "modulos": [
    9,
-   13
+   14
   ]
  },
  {
@@ -1652,7 +1652,7 @@
   "tecnica": "Registro físico o electrónico que reúne las presentaciones, pruebas y resoluciones de un procedimiento.",
   "modulos": [
    9,
-   10
+   11
   ]
  },
  {
@@ -1662,8 +1662,8 @@
   "confundir": "No confundir con la resolución como término de un contrato.",
   "modulos": [
    9,
-   14,
-   16
+   15,
+   17
   ]
  },
  {
@@ -1681,8 +1681,8 @@
   "confundir": "No confundir con las reservas a un tratado.",
   "modulos": [
    9,
-   11,
-   17
+   12,
+   18
   ]
  },
  {
@@ -1691,7 +1691,7 @@
   "tecnica": "Medio de publicación o registro del órgano autorizado que da fe del contenido de una norma, decisión o dato.",
   "modulos": [
    9,
-   12
+   13
   ]
  },
  {
@@ -1700,7 +1700,7 @@
   "tecnica": "Documento que anota qué afirmación se comprobó, en qué fuente, en qué fecha y con qué resultado.",
   "modulos": [
    9,
-   13
+   14
   ]
  },
  {
@@ -1758,7 +1758,7 @@
   "tecnica": "Conjunto de normas y prácticas que organizan el poder y reconocen derechos fundamentales, con independencia de su forma.",
   "confundir": "No confundir con la Constitución en sentido formal.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -1766,7 +1766,7 @@
   "simple": "El texto aprobado y reformado mediante un procedimiento especial.",
   "tecnica": "Cuerpo normativo identificado como Constitución por su forma de establecimiento y reforma, distinto del de la legislación ordinaria.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -1774,7 +1774,7 @@
   "simple": "Las reglas sobre los órganos del Estado y sus atribuciones.",
   "tecnica": "Sección de una Constitución que organiza los poderes y órganos públicos, sus competencias y relaciones.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -1782,7 +1782,7 @@
   "simple": "Los principios, derechos y deberes que consagra.",
   "tecnica": "Sección de una Constitución que declara las bases del orden político y reconoce derechos, deberes y garantías.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -1790,9 +1790,9 @@
   "simple": "Cambio formal de un texto siguiendo el procedimiento previsto.",
   "tecnica": "Modificación de una norma o de la Constitución mediante los órganos y trámites establecidos al efecto.",
   "modulos": [
-   10,
    11,
-   12
+   12,
+   13
   ]
  },
  {
@@ -1800,7 +1800,7 @@
   "simple": "Poder invocarla sin esperar una ley que la desarrolle.",
   "tecnica": "Aplicabilidad inmediata de las disposiciones constitucionales por órganos y particulares, sin necesidad de mediación legislativa.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -1808,7 +1808,7 @@
   "simple": "Norma de rango constitucional dictada en ciertos momentos históricos.",
   "tecnica": "Cuerpo normativo de jerarquía constitucional dictado separadamente, en especial por regímenes de facto, para regular materias fundamentales.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -1816,7 +1816,7 @@
   "simple": "El gobierno ejercido por las Fuerzas Armadas tras el golpe de Estado.",
   "tecnica": "Período en que una junta militar asumió los poderes constituyente y legislativo y el Ejecutivo, sin las instituciones democráticas ordinarias.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -1824,7 +1824,7 @@
   "simple": "Integrante de la convención elegida para redactar una Constitución.",
   "tecnica": "Miembro electo de un órgano constituyente encargado de elaborar una propuesta de texto constitucional.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -1832,7 +1832,7 @@
   "simple": "Órgano del segundo proceso constituyente chileno que preparó un anteproyecto.",
   "tecnica": "Órgano de integrantes designados por el Congreso que elaboró el anteproyecto base para la deliberación del Consejo Constitucional.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -1841,7 +1841,7 @@
   "tecnica": "Órgano de elección popular encargado de debatir y aprobar, a partir del anteproyecto, el texto sometido a plebiscito.",
   "confundir": "No confundir con consejos constitucionales de otros países, que controlan la constitucionalidad.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -1849,7 +1849,7 @@
   "simple": "Órgano del segundo proceso constituyente que resolvía reclamos sobre normas contrarias a las bases.",
   "tecnica": "Instancia de juristas facultada para conocer requerimientos contra propuestas de norma que contravinieran las bases institucionales.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -1858,7 +1858,7 @@
   "tecnica": "Límites de contenido fijados previamente al órgano encargado de redactar una nueva Constitución.",
   "confundir": "No confundir con las bases de la institucionalidad del texto vigente.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -1866,7 +1866,7 @@
   "simple": "Votación final para aprobar o rechazar una propuesta de Constitución.",
   "tecnica": "Consulta ciudadana que ratifica o rechaza el texto elaborado por un órgano constituyente.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -1875,7 +1875,7 @@
   "tecnica": "Actividad de determinar el significado de enunciados normativos mediante criterios gramatical, histórico, sistemático y teleológico.",
   "confundir": "No equivale a crear libremente una regla.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -1883,7 +1883,7 @@
   "simple": "La Constitución se lee como un todo coherente.",
   "tecnica": "Criterio interpretativo según el cual cada precepto constitucional se entiende en armonía con los demás, evitando contradicciones.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -1891,7 +1891,7 @@
   "simple": "Organizaciones que están entre la persona y el Estado.",
   "tecnica": "Asociaciones y comunidades mediante las cuales se organiza la sociedad y a las que se reconoce autonomía para sus fines propios.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -1900,7 +1900,7 @@
   "tecnica": "Comunidad política a la que la Constitución atribuye la titularidad de la soberanía, ejercida por el pueblo y las autoridades establecidas.",
   "confundir": "No confundir con Estado, que es la organización jurídica y política.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -1908,7 +1908,7 @@
   "simple": "Abstenerse cuando otros pueden hacerlo bien, y ayudar cuando no alcanzan.",
   "tecnica": "Dos dimensiones de la subsidiariedad: la que limita la intervención estatal y la que la exige ante la insuficiencia de personas y grupos.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -1916,7 +1916,7 @@
   "simple": "Modelo en que el Estado asume responsabilidades para asegurar derechos sociales.",
   "tecnica": "Forma de Estado que compromete su acción en garantizar condiciones materiales de vida y prestaciones como salud, educación y seguridad social.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -1924,7 +1924,7 @@
   "simple": "Modelo de Estado con funciones limitadas.",
   "tecnica": "Forma de Estado centrada en proteger libertades, propiedad y orden, con escasa intervención en la vida económica y social.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -1932,7 +1932,7 @@
   "simple": "Derechos como salud, educación y seguridad social.",
   "tecnica": "Derechos que exigen del Estado acciones, prestaciones o regulación para asegurar condiciones de vida digna.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -1940,8 +1940,8 @@
   "simple": "El espacio propio de cada persona, protegido de intromisiones.",
   "tecnica": "Ámbito de la existencia personal y familiar que el titular puede sustraer del conocimiento e injerencia de terceros.",
   "modulos": [
-   10,
-   11
+   11,
+   12
   ]
  },
  {
@@ -1950,8 +1950,8 @@
   "tecnica": "Coacción física o psíquica no autorizada por el derecho, especialmente contra quien está privado de libertad o sometido a la autoridad.",
   "confundir": "No confundir con los apremios legítimos que un juez puede decretar.",
   "modulos": [
-   10,
-   11
+   11,
+   12
   ]
  },
  {
@@ -1959,7 +1959,7 @@
   "simple": "Relacionarse con las personas respetando su dignidad.",
   "tecnica": "Estándar que exige a órganos y particulares un comportamiento respetuoso, sin humillaciones ni discriminación.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -1967,7 +1967,7 @@
   "simple": "Usar a alguien solo como medio para un fin.",
   "tecnica": "Trato que desconoce el valor propio de la persona al emplearla como mero instrumento de objetivos ajenos.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -1975,8 +1975,8 @@
   "simple": "Concentrar las decisiones en los órganos centrales.",
   "tecnica": "Forma de organización administrativa en que las competencias se radican en órganos de alcance nacional y jerárquicamente unificados.",
   "modulos": [
-   10,
-   14
+   11,
+   15
   ]
  },
  {
@@ -1985,8 +1985,8 @@
   "tecnica": "Radicación legal de competencias en un órgano inferior de una misma persona jurídica, sin crear un ente distinto.",
   "confundir": "No confundir con la descentralización, que traspasa a una persona jurídica distinta.",
   "modulos": [
-   10,
-   14
+   11,
+   15
   ]
  },
  {
@@ -1994,7 +1994,7 @@
   "simple": "Representación del Presidente en el territorio.",
   "tecnica": "Órgano que ejerce en una región o provincia funciones de gobierno interior como representante del Presidente de la República.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -2002,8 +2002,8 @@
   "simple": "Mecanismo que redistribuye recursos entre las comunas.",
   "tecnica": "Sistema de reparto solidario de ingresos municipales destinado a reducir las diferencias de recursos entre municipalidades.",
   "modulos": [
-   10,
-   16
+   11,
+   17
   ]
  },
  {
@@ -2012,7 +2012,7 @@
   "tecnica": "Conjunto de ciudadanos que participa en el ejercicio de la soberanía a través de los mecanismos previstos por la Constitución.",
   "confundir": "No confundir con pueblo indígena.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -2020,7 +2020,7 @@
   "simple": "Residencia en Chile cumplida según las reglas.",
   "tecnica": "Permanencia en el país con las condiciones exigidas, que se considera para ciertos derechos políticos de extranjeros y nacionales.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -2028,7 +2028,7 @@
   "simple": "Categoría de penas graves que afecta la ciudadanía.",
   "tecnica": "Sanción penal de cierta gravedad a la que se asocian consecuencias sobre los derechos políticos.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -2036,7 +2036,7 @@
   "simple": "Permiso para vivir en Chile de forma indefinida.",
   "tecnica": "Autorización migratoria que permite a un extranjero radicarse indefinidamente y ejercer actividades lícitas en el país.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -2044,7 +2044,7 @@
   "simple": "La forma en que una persona pasa a ser chilena.",
   "tecnica": "Hecho o acto jurídico por el que se obtiene el vínculo de nacionalidad, ya sea por nacimiento, filiación o concesión.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -2053,7 +2053,7 @@
   "tecnica": "Terminación de la condición de nacional por las causales taxativas que fija la Constitución.",
   "confundir": "No confundir con la pérdida de la ciudadanía.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -2061,8 +2061,8 @@
   "simple": "Acto de autoridad que quita o niega la nacionalidad chilena.",
   "tecnica": "Acto o resolución administrativa que despoja de la nacionalidad o rehúsa reconocerla, susceptible de reclamación judicial.",
   "modulos": [
-   10,
-   11
+   11,
+   12
   ]
  },
  {
@@ -2070,8 +2070,8 @@
   "simple": "Valorar los hechos en conciencia, con mayor libertad que la prueba legal.",
   "tecnica": "Modo de apreciación de los hechos en que el tribunal forma convicción sin sujeción a reglas de prueba tasada, debiendo fundar su decisión.",
   "modulos": [
-   10,
-   13
+   11,
+   14
   ]
  },
  {
@@ -2079,7 +2079,7 @@
   "simple": "Todos los ministros habilitados de una Corte reunidos.",
   "tecnica": "Formación de un tribunal colegiado integrada por la totalidad de sus miembros disponibles para resolver ciertas materias.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -2087,7 +2087,7 @@
   "simple": "Que interponer una acción detenga el acto reclamado.",
   "tecnica": "Efecto por el cual la presentación de un recurso o una decisión provisional impide que el acto impugnado se ejecute mientras se resuelve.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -2096,9 +2096,9 @@
   "tecnica": "Aptitud de una persona u órgano para ejercer una acción o intervenir en un procedimiento por su relación con el objeto de este.",
   "confundir": "No confundir con la legitima de la herencia.",
   "modulos": [
-   10,
    11,
-   14
+   12,
+   15
   ]
  },
  {
@@ -2106,7 +2106,7 @@
   "simple": "Quienes ocupan efectivamente el cargo, base para calcular ciertas mayorías.",
   "tecnica": "Base de cómputo formada por los diputados o senadores que se encuentran desempeñando el cargo, distinta de la de los presentes.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -2115,10 +2115,10 @@
   "tecnica": "Ratificación por el Congreso de un texto observado por el Presidente, mediante el quórum agravado que la Constitución exige.",
   "confundir": "No confundir con el decreto de insistencia administrativo.",
   "modulos": [
-   10,
-   12,
+   11,
    13,
-   16
+   14,
+   17
   ]
  },
  {
@@ -2126,7 +2126,7 @@
   "simple": "Exigencia sobre cómo debe hacerse una reforma constitucional.",
   "tecnica": "Restricción de procedimiento, órgano, quórum u oportunidad a la que se sujeta el poder de reforma.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -2134,7 +2134,7 @@
   "simple": "Exigencia sobre qué puede o no contener una reforma constitucional.",
   "tecnica": "Restricción de contenido que se reconoce al poder de reforma, de modo expreso o según cierta doctrina.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -2142,7 +2142,7 @@
   "simple": "Disposición que la propia Constitución declara imposible de reformar.",
   "tecnica": "Precepto que excluye determinadas materias o principios del poder de reforma constitucional.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -2151,7 +2151,7 @@
   "tecnica": "Cualidad de un enunciado creíble o probable en apariencia, que no acredita por sí mismo su verdad.",
   "confundir": "No confundir con la razón de verosimilitud estadística.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -2159,7 +2159,7 @@
   "simple": "Unir dos reglas verdaderas de modo que la conclusión resulte falsa.",
   "tecnica": "Error en que se combinan premisas correctas de ámbitos o supuestos distintos para derivar una consecuencia que ninguna autoriza.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -2167,7 +2167,7 @@
   "simple": "Presentar como vigente una regla modificada o ya cumplida.",
   "tecnica": "Defecto de un material que no recoge cambios normativos o el agotamiento de disposiciones temporales.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -2175,7 +2175,7 @@
   "simple": "Contrastar un dato con otra fuente independiente, idealmente oficial.",
   "tecnica": "Comprobación mediante dos o más fuentes que no dependen entre sí, para reducir el riesgo de error.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -2183,7 +2183,7 @@
   "simple": "Cambiar un dato del caso para ver si el razonamiento se sostiene.",
   "tecnica": "Control de coherencia que invierte o modifica una circunstancia y examina si la conclusión cambia como la regla predice.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -2191,7 +2191,7 @@
   "simple": "La disposición que responde la pregunta del caso.",
   "tecnica": "Precepto vigente cuyo ámbito comprende los hechos analizados y que rige su solución.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -2199,7 +2199,7 @@
   "simple": "El grado de dominio que se demostró.",
   "tecnica": "Categoría de una escala de evaluación que describe la calidad alcanzada en un criterio.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -2207,7 +2207,7 @@
   "simple": "Hecho que obliga a volver a verificar.",
   "tecnica": "Acontecimiento previamente identificado, como un cambio normativo, que activa la revisión de un documento o conclusión.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -2215,7 +2215,7 @@
   "simple": "Esquema que muestra qué conclusiones se apoyan en qué normas.",
   "tecnica": "Representación de las relaciones entre afirmaciones y sus fundamentos, que permite saber qué revisar ante un cambio.",
   "modulos": [
-   10
+   11
   ]
  },
  {
@@ -2223,8 +2223,8 @@
   "simple": "Quien puede invocar un derecho.",
   "tecnica": "Persona o grupo a quien el ordenamiento atribuye un derecho y la facultad de exigirlo.",
   "modulos": [
-   11,
-   17
+   12,
+   18
   ]
  },
  {
@@ -2232,7 +2232,7 @@
   "simple": "Quien debe respetarlo, protegerlo o cumplirlo.",
   "tecnica": "Sujeto sobre el que recaen los deberes correlativos a un derecho, sea el Estado o un particular.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2241,9 +2241,9 @@
   "tecnica": "Restricción establecida por una fuente habilitada que reduce las facultades del titular, sujeta a justificación y a respetar el contenido esencial.",
   "confundir": "No confundir con la suspensión, que es temporal y excepcional.",
   "modulos": [
-   11,
-   14,
-   15
+   12,
+   15,
+   16
   ]
  },
  {
@@ -2251,8 +2251,8 @@
   "simple": "Privar, perturbar o amenazar su ejercicio.",
   "tecnica": "Menoscabo en el ejercicio legítimo de un derecho causado por un acto u omisión.",
   "modulos": [
-   11,
-   17
+   12,
+   18
   ]
  },
  {
@@ -2260,7 +2260,7 @@
   "simple": "La obligación de respetarlos frente al Estado.",
   "tecnica": "Efecto de los derechos fundamentales en las relaciones entre las personas y los órganos públicos.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2268,7 +2268,7 @@
   "simple": "Que obliguen entre particulares a través de las leyes y su interpretación.",
   "tecnica": "Tesis según la cual los derechos fundamentales irradian las relaciones privadas por intermedio de la legislación y la labor interpretativa.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2276,7 +2276,7 @@
   "simple": "La libertad de las personas para organizar sus propias relaciones.",
   "tecnica": "Poder que el ordenamiento reconoce a los particulares para crear, modificar y extinguir relaciones jurídicas dentro de sus límites.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2284,7 +2284,7 @@
   "simple": "Desigualdad que permite a una parte imponer condiciones.",
   "tecnica": "Situación de asimetría entre sujetos que justifica especial atención a la protección de los derechos de la parte débil.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2292,7 +2292,7 @@
   "simple": "Choque entre derechos de personas distintas.",
   "tecnica": "Conflicto en que el ejercicio de un derecho fundamental afecta otro y exige armonizarlos o ponderarlos.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2300,7 +2300,7 @@
   "simple": "Norma que ordena la forma de ejercerlo.",
   "tecnica": "Fijación de condiciones y modalidades para el ejercicio de un derecho, sin privarlo de su contenido.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2308,13 +2308,13 @@
   "simple": "Interrupción temporal de un derecho, plazo, acto o procedimiento.",
   "tecnica": "Paralización transitoria de efectos o de ejercicio en los casos que el ordenamiento prevé, sin extinguir aquello que se suspende.",
   "modulos": [
-   11,
    12,
    13,
    14,
    15,
    16,
-   17
+   17,
+   18
   ]
  },
  {
@@ -2322,7 +2322,7 @@
   "simple": "El grupo o persona con que se contrasta un trato.",
   "tecnica": "Referente respecto del cual se examina si existe una diferencia de trato en un juicio de igualdad.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2330,7 +2330,7 @@
   "simple": "Motivo de discriminación que la ley menciona especialmente.",
   "tecnica": "Característica, como el sexo o la religión, respecto de la cual las diferencias de trato reciben especial protección o escrutinio.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2338,7 +2338,7 @@
   "simple": "El resguardo del cuerpo y la salud.",
   "tecnica": "Dimensión del derecho a la integridad personal que protege contra lesiones y atentados corporales.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2346,7 +2346,7 @@
   "simple": "La protección de la mente y la estabilidad emocional.",
   "tecnica": "Dimensión del derecho a la integridad personal que protege contra daños a la salud mental y sufrimientos psicológicos.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2355,7 +2355,7 @@
   "tecnica": "Actos que causan sufrimiento o humillación graves, proscritos por el derecho internacional de los derechos humanos.",
   "confundir": "No confundir con la tortura, que exige elementos más estrictos.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2363,7 +2363,7 @@
   "simple": "Obligación de actuar frente a riesgos conocidos para los derechos.",
   "tecnica": "Deber estatal de adoptar medidas razonables para prevenir afectaciones de derechos, incluso causadas por particulares.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2372,7 +2372,7 @@
   "tecnica": "Medidas que restringen temporalmente la libertad ambulatoria, sometidas a causales, formas y control legalmente establecidos.",
   "confundir": "El arresto suele ser un apremio o sanción; la detención, una medida cautelar.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2380,7 +2380,7 @@
   "simple": "Comunicarle formalmente a la persona la orden que se ejecuta.",
   "tecnica": "Acto de dar a conocer en forma legal una orden de detención u otra decisión a quien afecta.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2388,7 +2388,7 @@
   "simple": "Restricción de los contactos de una persona detenida.",
   "tecnica": "Medida excepcional que limita la comunicación de un privado de libertad, sin afectar las garantías que la ley le reserva.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2396,8 +2396,8 @@
   "simple": "Constancia oficial abierta a consulta, como la de personas detenidas.",
   "tecnica": "Asiento llevado por una autoridad que documenta hechos o actos y permite su control y publicidad.",
   "modulos": [
-   11,
-   17
+   12,
+   18
   ]
  },
  {
@@ -2406,7 +2406,7 @@
   "tecnica": "Tribunal o instancia establecida después de los hechos o ad hoc para juzgar, contraria al derecho al juez natural.",
   "confundir": "No confundir con las comisiones parlamentarias o técnicas.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2414,8 +2414,8 @@
   "simple": "Derecho a responder lo que la otra parte afirma y prueba.",
   "tecnica": "Garantía procesal por la que cada parte puede conocer, rebatir y controvertir las alegaciones y pruebas de la contraria.",
   "modulos": [
-   11,
-   14
+   12,
+   15
   ]
  },
  {
@@ -2424,7 +2424,7 @@
   "tecnica": "Presunción que, acreditado el hecho base, impide demostrar la inexistencia del hecho presumido.",
   "confundir": "No confundir con la presunción simplemente legal, que sí admite prueba contraria.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2432,7 +2432,7 @@
   "simple": "Fallo que explica sus razones a partir del proceso.",
   "tecnica": "Decisión judicial que expone los hechos establecidos, la valoración de la prueba y los fundamentos de derecho.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2440,7 +2440,7 @@
   "simple": "Situación en que alguien no pudo defenderse.",
   "tecnica": "Privación efectiva de la posibilidad de alegar o probar, con perjuicio para los intereses de una parte.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2448,7 +2448,7 @@
   "simple": "Captar una comunicación ajena.",
   "tecnica": "Captura o registro de un mensaje en tránsito por un tercero, que solo es lícita en los casos y formas que la ley autoriza.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2456,7 +2456,7 @@
   "simple": "Mensaje dirigido a destinatarios determinados.",
   "tecnica": "Intercambio de información destinado a personas específicas, protegido contra el acceso de terceros.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2464,7 +2464,7 @@
   "simple": "Esperanza razonable de no ser observado.",
   "tecnica": "Criterio que pondera si, según las circunstancias, una persona podía confiar en que su conducta o mensaje no sería conocido por terceros.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2472,7 +2472,7 @@
   "simple": "Capacidad de formar y seguir convicciones propias.",
   "tecnica": "Derecho a adoptar, mantener y cambiar convicciones morales o religiosas sin coacción.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2480,7 +2480,7 @@
   "simple": "Convicción religiosa o filosófica.",
   "tecnica": "Convicción profunda sobre lo religioso, moral o filosófico, protegida por la libertad de conciencia.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2488,7 +2488,7 @@
   "simple": "Actos de adoración o práctica religiosa.",
   "tecnica": "Conjunto de ritos y prácticas con que se expresa una fe, individual o colectivamente, en público o en privado.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2496,7 +2496,7 @@
   "simple": "La expresión exterior de lo que se cree.",
   "tecnica": "Exteriorización de convicciones religiosas o de conciencia mediante culto, enseñanza, práctica u observancia, sujeta a los límites legítimos.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2505,7 +2505,7 @@
   "tecnica": "Entidad que agrupa a quienes comparten una religión y puede contar con personalidad jurídica y autonomía propia.",
   "confundir": "No confundir con la confesión como medio de prueba.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2513,7 +2513,7 @@
   "simple": "Ajuste que permite cumplir un deber sin una carga excesiva sobre la conciencia.",
   "tecnica": "Adaptación de una regla general para compatibilizarla con las convicciones de una persona sin imponer cargas desproporcionadas.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2522,7 +2522,7 @@
   "tecnica": "Principio de imparcialidad estatal frente a las religiones y convicciones.",
   "confundir": "No confundir con la neutralidad de red.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2530,7 +2530,7 @@
   "simple": "Intentar convencer a otros de las propias ideas o fe.",
   "tecnica": "Actividad de difusión orientada a sumar adherentes, amparada por la libertad siempre que no emplee coacción.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2538,7 +2538,7 @@
   "simple": "Poder expresar juicios e ideas.",
   "tecnica": "Derecho a sostener y difundir valoraciones y pensamientos sin censura previa, respondiendo por los abusos.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2547,7 +2547,7 @@
   "tecnica": "Consecuencia jurídica posterior a la difusión de expresiones que lesionan derechos o bienes protegidos, prevista por la ley.",
   "confundir": "No confundir con la censura previa.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2555,7 +2555,7 @@
   "simple": "Soporte estable y periódico destinado al público.",
   "tecnica": "Instrumento apto para transmitir regularmente informaciones y opiniones al público, sujeto al estatuto que la ley define.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2564,8 +2564,8 @@
   "tecnica": "Principio que protege la coexistencia de opiniones, organizaciones y medios diversos en la vida democrática.",
   "confundir": "No confundir con el pluralismo jurídico.",
   "modulos": [
-   11,
-   12
+   12,
+   13
   ]
  },
  {
@@ -2573,7 +2573,7 @@
   "simple": "Llamar a actuar de modo ilícito o violento.",
   "tecnica": "Conducta que instiga a otros a cometer actos ilícitos, violentos o discriminatorios y que puede quedar fuera de la protección de la expresión.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2581,7 +2581,7 @@
   "simple": "Restringir la expresión de forma disfrazada, por ejemplo controlando recursos.",
   "tecnica": "Restricción a la libertad de expresión mediante mecanismos aparentemente neutros, como el control abusivo de insumos o frecuencias.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2589,7 +2589,7 @@
   "simple": "Juntarse temporalmente con otros con un fin común.",
   "tecnica": "Derecho a concurrir con otras personas de forma pacífica y sin permiso previo, con sujeción a las reglas sobre lugares de uso público.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2597,7 +2597,7 @@
   "simple": "Plazas, calles y otros espacios abiertos a todos.",
   "tecnica": "Bien o espacio destinado al uso de la generalidad de las personas, cuyo empleo admite regulación.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2605,7 +2605,7 @@
   "simple": "Derecho a no pertenecer a una organización.",
   "tecnica": "Dimensión negativa de la libertad de asociación que impide obligar a alguien a integrarse o permanecer en un grupo.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2613,7 +2613,7 @@
   "simple": "Término forzado o voluntario de una asociación según las reglas.",
   "tecnica": "Acto que pone fin a la existencia de una organización conforme a las causales y procedimientos legales.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2621,7 +2621,7 @@
   "simple": "Término de una concentración por intervención de la autoridad.",
   "tecnica": "Actuación policial que pone fin a una reunión en lugar público, sujeta a legalidad, necesidad y proporcionalidad.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2629,7 +2629,7 @@
   "simple": "Quien mantiene un establecimiento y la orientación que este declara.",
   "tecnica": "El sostenedor es la persona responsable del funcionamiento de un establecimiento; el proyecto educativo expresa sus principios, objetivos y orientación.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2637,7 +2637,7 @@
   "simple": "El deber de cursar un nivel de enseñanza.",
   "tecnica": "Carácter exigible de ciertos niveles de educación, correlativo a deberes del Estado de garantizar acceso.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2645,7 +2645,7 @@
   "simple": "Sistema de enseñanza que paga el Estado.",
   "tecnica": "Régimen en que el financiamiento público permite acceder a la educación sin cobro a las familias o estudiantes en los casos previstos.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2653,7 +2653,7 @@
   "simple": "Vínculo de un estudiante con un colegio y su término.",
   "tecnica": "La matrícula formaliza la pertenencia del alumno a un establecimiento; su cancelación la termina y está sujeta a causales y debido proceso.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2661,7 +2661,7 @@
   "simple": "Acceso a acciones para promover, proteger, recuperar y rehabilitar la salud.",
   "tecnica": "Derecho constitucional que asegura el acceso libre e igualitario a acciones de salud y la libertad de elegir sistema.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2669,7 +2669,7 @@
   "simple": "Aporte que la ley puede exigir para financiar salud u otra protección social.",
   "tecnica": "Pago obligatorio calculado sobre la remuneración o renta, destinado a un sistema de seguridad social o salud.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2677,7 +2677,7 @@
   "simple": "El régimen público o privado en que una persona se atiende.",
   "tecnica": "Organización de instituciones, financiamiento y prestaciones que provee atención sanitaria, pública o privada.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2685,7 +2685,7 @@
   "simple": "La parte que el sistema o seguro financia.",
   "tecnica": "Conjunto de riesgos, prestaciones y porcentajes de su costo que asume un sistema de protección o un asegurador.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2693,7 +2693,7 @@
   "simple": "El mínimo común de beneficios que el Estado debe orientarse a garantizar.",
   "tecnica": "Estándar homogéneo de beneficios de seguridad social a cuyo acceso se dirige la acción estatal, sea que se otorguen por entidades públicas o privadas.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2702,8 +2702,8 @@
   "tecnica": "Función de vigilancia de la autoridad sobre entidades o actividades para asegurar el cumplimiento de sus deberes.",
   "confundir": "No confundir con la tutela ni con el control jerárquico.",
   "modulos": [
-   11,
-   14
+   12,
+   15
   ]
  },
  {
@@ -2711,7 +2711,7 @@
   "simple": "El que exige acciones y recursos del Estado.",
   "tecnica": "Derecho cuyo cumplimiento requiere una actividad positiva de provisión de bienes o servicios.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2719,7 +2719,7 @@
   "simple": "Peligro inminente para la vida.",
   "tecnica": "Situación clínica en que la falta de atención inmediata puede causar la muerte o un daño grave.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2727,7 +2727,7 @@
   "simple": "Las facultades de usar, gozar y disponer de una cosa.",
   "tecnica": "Poderes que integran el derecho de propiedad: servirse de la cosa, percibir sus frutos y enajenarla o consumirla.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2735,8 +2735,8 @@
   "simple": "La entrada física de la autoridad o adquirente al bien.",
   "tecnica": "Acto por el cual se ocupa efectivamente un bien, por ejemplo tras una expropiación y cumplidos sus requisitos.",
   "modulos": [
-   11,
-   14
+   12,
+   15
   ]
  },
  {
@@ -2744,7 +2744,7 @@
   "simple": "Producir o intercambiar bienes y servicios.",
   "tecnica": "Organización de recursos para producir, distribuir o comercializar bienes y servicios.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2752,7 +2752,7 @@
   "simple": "El Estado cuando desarrolla actividades empresariales.",
   "tecnica": "Intervención del Estado o sus organismos como agente que produce bienes o presta servicios en el mercado, sujeta a autorización y reglas propias.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2760,7 +2760,7 @@
   "simple": "Carga que recae sobre un sector o una zona en particular.",
   "tecnica": "Tributo o carga diferenciada impuesta a una actividad o territorio determinado, que exige fundamento normativo.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2768,7 +2768,7 @@
   "simple": "Que quien reclama esté afectado en el presente.",
   "tecnica": "Requisito de legitimación según el cual la afectación invocada debe ser vigente y no meramente eventual o pasada.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2777,8 +2777,8 @@
   "tecnica": "Control de oficio de ciertas resoluciones por el tribunal superior cuando no se ha interpuesto apelación y la ley lo ordena.",
   "confundir": "No confundir con la consulta indígena.",
   "modulos": [
-   11,
-   17
+   12,
+   18
   ]
  },
  {
@@ -2786,7 +2786,7 @@
   "simple": "Elemento o energía que puede poner en riesgo a las personas o al ambiente.",
   "tecnica": "Sustancia, elemento, energía o combinación de ellos cuya presencia en ciertas concentraciones puede constituir un riesgo ambiental o sanitario.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2794,7 +2794,7 @@
   "simple": "Reglas que fijan niveles admisibles en el ambiente o en lo que se descarga.",
   "tecnica": "Disposiciones que establecen concentraciones o cantidades máximas de contaminantes en el entorno receptor o en el efluente de una fuente.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2802,7 +2802,7 @@
   "simple": "El origen de una emisión contaminante.",
   "tecnica": "Actividad, instalación o equipo desde el cual se liberan contaminantes hacia el ambiente circundante.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2810,7 +2810,7 @@
   "simple": "Limitación legal de otros derechos para proteger el ambiente.",
   "tecnica": "Restricción específica a determinados derechos o libertades establecida por ley con finalidad de protección ambiental.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2818,7 +2818,7 @@
   "simple": "La conciencia de pertenecer a un pueblo indígena.",
   "tecnica": "Criterio según el cual el reconocimiento de la propia identidad es fundamental para determinar la pertenencia a un pueblo indígena.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2826,7 +2826,7 @@
   "simple": "Efecto específico de una medida sobre un pueblo, que activa la consulta.",
   "tecnica": "Incidencia particular y diferenciada de una medida legislativa o administrativa sobre un pueblo indígena.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2834,7 +2834,7 @@
   "simple": "Las que el propio pueblo reconoce como suyas.",
   "tecnica": "Organizaciones y autoridades a través de las cuales un pueblo indígena decide y se relaciona, según sus propias formas.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2842,7 +2842,7 @@
   "simple": "Zona definida por la autoridad para fines de desarrollo de pueblos indígenas.",
   "tecnica": "Territorio declarado conforme a la ley en el que los organismos públicos focalizan acciones en beneficio de comunidades indígenas.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2850,7 +2850,7 @@
   "simple": "Quien interpone la acción o recurso y aquel contra quien se dirige.",
   "tecnica": "Denominación de las partes en un recurso o acción de tutela: el que lo deduce y el autor del acto u omisión impugnado o la contraparte.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2858,7 +2858,7 @@
   "simple": "Alteración o molestia en su ejercicio.",
   "tecnica": "Turbación que entorpece el ejercicio legítimo de un derecho sin suprimirlo, distinta de la privación y la amenaza.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2866,8 +2866,8 @@
   "simple": "Actuar sin razón suficiente, por capricho, o contra la norma.",
   "tecnica": "Vicios distintos de un acto: es arbitrario si carece de fundamento racional e ilegal si contraviene el ordenamiento.",
   "modulos": [
-   11,
-   15
+   12,
+   16
   ]
  },
  {
@@ -2875,7 +2875,7 @@
   "simple": "Volver la situación a lo que el derecho permite.",
   "tecnica": "Finalidad de las medidas de tutela que ordenan cesar la vulneración y reponer al afectado en el ejercicio de su derecho.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2883,7 +2883,7 @@
   "simple": "Decidir sin escuchar alegatos.",
   "tecnica": "Forma en que un tribunal colegiado resuelve a partir de la relación escrita o verbal de un funcionario, sin vista de la causa ni alegatos.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2891,7 +2891,7 @@
   "simple": "El que se pide para el caso de que el principal sea rechazado.",
   "tecnica": "Petición formulada en forma condicional, que el tribunal conoce solo si desestima la principal.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2899,8 +2899,8 @@
   "simple": "Lista diaria de resoluciones que sirve como forma de notificación.",
   "tecnica": "Registro que el tribunal publica cada día con las causas en que se dictaron resoluciones, cuya inclusión produce notificación.",
   "modulos": [
-   11,
-   16
+   12,
+   17
   ]
  },
  {
@@ -2909,7 +2909,7 @@
   "tecnica": "Procedimiento concentrado, con pocas formalidades y plazos reducidos, para resolver con prontitud.",
   "confundir": "No confundir con el juicio sumario regulado en el procedimiento civil.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2917,7 +2917,7 @@
   "simple": "Errores formales que se pueden corregir.",
   "tecnica": "Infracciones a requisitos de una presentación o actuación que admiten reparación sin afectar el fondo.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2925,7 +2925,7 @@
   "simple": "El territorio donde rige un estado de excepción.",
   "tecnica": "Ámbito territorial respecto del cual se declara una situación de excepción o emergencia y se ejercen las facultades asociadas.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2934,8 +2934,8 @@
   "tecnica": "Prolongación de un término o estado antes de su vencimiento, conforme a las condiciones que la norma exija.",
   "confundir": "No confundir con la prórroga de competencia.",
   "modulos": [
-   11,
-   17
+   12,
+   18
   ]
  },
  {
@@ -2944,7 +2944,7 @@
   "tecnica": "Acto por el que la autoridad dispone de bienes o servicios de particulares ante una necesidad extraordinaria, con derecho a indemnización.",
   "confundir": "No confundir con la expropiación.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2952,7 +2952,7 @@
   "simple": "La que recae sobre personas determinadas.",
   "tecnica": "Acto dirigido a individuos identificados, en oposición a las medidas generales.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2960,7 +2960,7 @@
   "simple": "La que regula en detalle los estados de excepción constitucional.",
   "tecnica": "Ley de quórum especial que desarrolla la declaración, efectos y facultades propias de los estados de excepción.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2968,8 +2968,8 @@
   "simple": "Poder llegar y ser efectivamente atendido.",
   "tecnica": "Posibilidad real y sin barreras de obtener un servicio, información o tutela.",
   "modulos": [
-   11,
-   17
+   12,
+   18
   ]
  },
  {
@@ -2977,7 +2977,7 @@
   "simple": "La asistencia e intervención de un abogado.",
   "tecnica": "Derecho a ser asesorado y representado por un letrado para hacer valer los propios intereses.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2985,7 +2985,7 @@
   "simple": "Una duración que no sea excesiva.",
   "tecnica": "Garantía de que un proceso se resuelva sin dilaciones indebidas, valorada según la complejidad, la conducta de los intervinientes y la afectación.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -2993,7 +2993,7 @@
   "simple": "Juez sin interés ni prejuicio en el caso.",
   "tecnica": "Garantía de que quien juzga carezca de interés, vínculo o predisposición que comprometa su neutralidad.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -3001,7 +3001,7 @@
   "simple": "Vía capaz de reparar de verdad una vulneración.",
   "tecnica": "Medio de impugnación o tutela idóneo, accesible y con capacidad real de restablecer el derecho afectado.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -3009,8 +3009,8 @@
   "simple": "Que lo resuelto se ejecute.",
   "tecnica": "Realización efectiva de lo ordenado por una sentencia o acuerdo, parte integrante de la tutela judicial.",
   "modulos": [
-   11,
-   12
+   12,
+   13
   ]
  },
  {
@@ -3018,8 +3018,8 @@
   "simple": "Buscar solo lo que apoya la propia idea.",
   "tecnica": "Práctica de reunir o ponderar únicamente la información favorable a una hipótesis, omitiendo la contraria.",
   "modulos": [
-   11,
-   12
+   12,
+   13
   ]
  },
  {
@@ -3027,7 +3027,7 @@
   "simple": "Ordenar las tareas según el daño posible y el plazo.",
   "tecnica": "Asignar un orden de atención a asuntos según su gravedad, urgencia y consecuencias de la demora.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -3035,7 +3035,7 @@
   "simple": "Algo que puede salir mal.",
   "tecnica": "Posibilidad de que ocurra un evento perjudicial, valorada según su probabilidad y su impacto.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -3043,7 +3043,7 @@
   "simple": "El plazo que vence primero o cuya pérdida no tiene remedio.",
   "tecnica": "Término que condiciona la estrategia de un asunto porque su vencimiento compromete derechos o actuaciones.",
   "modulos": [
-   11
+   12
   ]
  },
  {
@@ -3051,7 +3051,7 @@
   "simple": "Resumen hecho con criterio.",
   "tecnica": "Exposición breve que integra y jerarquiza las ideas principales de un material, no solo las abrevia.",
   "modulos": [
-   11
+   12
   ]
  }
 ]

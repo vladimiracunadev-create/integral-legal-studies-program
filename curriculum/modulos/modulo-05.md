@@ -3,9 +3,9 @@
 
 # Módulo 05 · Lógica, argumentación y falacias
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -54,7 +54,7 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 
 <a id="clase-05-01"></a>
 - **05-01 · [Proposiciones, términos y enunciados normativos 📄](../clases/05/05-01.md)** — Distingue proposiciones verdaderas o falsas de enunciados que mandan o prohíben, y enseña a identificar el tipo de frase que se tiene delante. Sirve para no mezclar descripción y mandato.  
-  <sub>[← 04-15](modulo-04.md#clase-04-15) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-02 →](#clase-05-02)</sub>
+  <sub>[← 04-18](modulo-04.md#clase-04-18) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-02 →](#clase-05-02)</sub>
 <a id="clase-05-02"></a>
 - **05-02 · [Razonamiento deductivo e inductivo 📄](../clases/05/05-02.md)** — Compara el razonamiento que va de lo general a lo particular con el que generaliza desde casos. Enseña a saber qué grado de seguridad ofrece cada uno.  
   <sub>[← 05-01](#clase-05-01) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-03 →](#clase-05-03)</sub>

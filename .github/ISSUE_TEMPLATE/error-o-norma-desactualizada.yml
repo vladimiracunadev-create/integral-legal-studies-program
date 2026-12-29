@@ -6,7 +6,7 @@ body:
     id: archivo
     attributes:
       label: Archivo o clase
-      placeholder: curriculum/modulos/modulo-17.md · clase 301
+      placeholder: curriculum/modulos/modulo-18.md · clase 301
     validations:
       required: true
   - type: textarea

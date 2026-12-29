@@ -1,85 +1,90 @@
 {
- "de_que_trata": "Este módulo explica cómo se organiza el poder por medio del voto. Parte por el sufragio, el padrón y los principios del derecho electoral, y sigue con los sistemas electorales, o fórmulas que convierten votos en escaños. Para Chile se estudia la inscripción automática y el voto obligatorio, la administración de los procesos por el Servicio Electoral y la justicia electoral: el Tribunal Calificador de Elecciones y los tribunales electorales regionales.\n\nSe revisan después las reclamaciones, la calificación y el escrutinio, y el mundo de los partidos políticos: su constitución, su democracia interna y la disolución. Una parte importante trata del dinero en la política: financiamiento público y privado, control del gasto electoral, rendición de cuentas y propaganda, con la franja televisiva. Se agregan los plebiscitos, consultas y otros mecanismos de democracia directa.\n\nLa última parte estudia el lado sancionador y práctico: delitos electorales, cohecho vinculado a elecciones (la denominación exacta se verifica en la fuente oficial), transparencia de campañas, intervencionismo electoral, financiamiento irregular y los vínculos entre política y corrupción, junto con las audiencias y alegatos ante la justicia electoral. Quien lo termina sabe quién organiza una elección, cómo se reclama un resultado y qué conductas son infracciones o delitos.",
- "por_que_aqui": "Este módulo abre el bloque de materias especiales y transversales. Retoma lo visto en derecho constitucional y administrativo sobre el Estado, los derechos políticos y la organización del poder, y lo especializa en la mecánica de elecciones y partidos. Viene después de la práctica profesional porque aplica sus habilidades: reclamar, alegar y probar ante tribunales especiales.\n\nDa por sabidos los principios del Derecho constitucional, la separación de poderes y el procedimiento administrativo. No exige conocimientos de ciencia política.\n\nHabilita el estudio de otros módulos del bloque con un punto de contacto, como el de sociología jurídica, que analiza la participación y los movimientos sociales, y el de pueblos indígenas, donde se vuelven a ver derechos de participación. También prepara para entender los temas de transparencia y probidad que cruzan todo el sector público.",
- "antes_de_empezar": "Basta con conocer el funcionamiento general del Estado chileno y la idea de que votar es un derecho político. No se necesita militancia ni opinión política: el módulo estudia las reglas, no a los partidos concretos.\n\nHábitos propios: separar siempre la norma electoral de la opinión sobre ella; revisar la fecha de cada proceso o reforma; y comprobar cualquier dato de resultados o de gasto en la fuente oficial del organismo electoral. Los casos de estudio son FICTICIOS, con partidos y candidatos inventados.\n\nLos plazos de reclamación, las reglas de financiamiento y los umbrales cambian con las reformas; se verifican en la fuente oficial al desarrollar cada clase. No se citan números de normas.",
+ "de_que_trata": "Este módulo estudia cómo la tecnología cambia el trabajo jurídico y qué riesgos trae. Parte por el panorama del LegalTech, la automatización de documentos, las bases de datos jurídicas y la analítica de jurisprudencia, y luego se detiene en la inteligencia artificial: sus fundamentos, los modelos de lenguaje, las alucinaciones, que producen citas inexistentes, y la responsabilidad humana de verificar.\n\nA continuación se ocupa de los efectos sociales de la IA: sesgos algorítmicos, decisiones automatizadas, regulación comparada y uso de IA por tribunales, fiscalías y policías, junto con la auditoría independiente de algoritmos. En paralelo se estudian los datos y la seguridad: protección de datos personales, flujos transfronterizos, ciberseguridad, delitos informáticos, respuesta a incidentes y comités de datos y seguridad.\n\nUna tercera parte se ocupa de la prueba digital: evidencia electrónica, deepfakes, peritaje informático y autenticidad de documentos. Se agregan blockchain, contratos inteligentes y criptoactivos. El módulo cierra con una serie práctica: tipología de errores de IA, protocolo de verificación de una respuesta, confidencialidad al usar herramientas, declaración de uso y trazabilidad, taller de detección de errores en textos FICTICIOS y responsabilidad por daños causados por sistemas de IA. Es un módulo central para el criterio profesional de hoy.",
+ "por_que_aqui": "Este módulo sigue al de administración de tribunales y Oficina Judicial Virtual, que mostró la tecnología en el sistema de justicia, y amplía el panorama hacia el trabajo del abogado y los riesgos de la IA. Precede a los módulos de casos históricos, clínica jurídica y proyecto final, donde se exigirá declarar y verificar el uso de IA.\n\nDa por sabidos los deberes éticos del módulo de ética, especialmente el secreto profesional y la veracidad, y las bases de la prueba. No exige programación; se explica cada concepto técnico en términos simples.\n\nEs un módulo transversal: lo que aquí se aprende se aplica en todos los demás. Por eso esta ruta, y todo el programa, insiste en que la IA nunca es fuente, que su uso se declara y que todo lo que produce debe verificarse en la fuente oficial. Después de este módulo, ese hábito pasa a ser método.",
+ "antes_de_empezar": "Se necesita la voluntad de desconfiar de lo que suena bien. Conviene haber usado alguna vez un asistente de IA para comprobar en carne propia cómo puede equivocarse con total seguridad.\n\nHábitos propios: nunca pegar datos personales o confidenciales de clientes en una herramienta sin una política clara y autorizada; guardar el registro de instrucciones y respuestas; verificar cada norma, cada cita y cada fecha en la fuente oficial; y declarar el uso de IA en el trabajo que se entrega.\n\nCada regla sobre datos personales, ciberseguridad o regulación de IA se verifica en la fuente oficial al desarrollar la clase; no se cita ninguna norma desde la memoria. Los textos de práctica son FICTICIOS.",
  "conceptos_clave": [
   {
-   "titulo": "Sistema electoral",
-   "texto": "Es la fórmula que convierte votos en cargos. Ejemplo FICTICIO: con la misma cantidad de votos, dos fórmulas distintas pueden dar un número diferente de escaños a un partido."
+   "titulo": "Alucinación",
+   "texto": "Es cuando un modelo de lenguaje inventa datos, normas o sentencias que parecen reales. Ejemplo FICTICIO: una IA cita una sentencia con rol y fecha plausibles que no existe."
   },
   {
-   "titulo": "Voto obligatorio e inscripción automática",
-   "texto": "Hoy los electores quedan inscritos automáticamente y votar es un deber con ciertas excepciones. Se estudia cómo se verifica en la fuente."
+   "titulo": "Verificación humana",
+   "texto": "Todo texto asistido por IA debe ser revisado por una persona que responde por él. Es la última barrera antes de firmar."
   },
   {
-   "titulo": "Justicia electoral",
-   "texto": "Son los tribunales que resuelven reclamaciones y califican elecciones, separados de los tribunales comunes."
+   "titulo": "Sesgo algorítmico",
+   "texto": "Es cuando un sistema reproduce prejuicios de los datos con que se entrenó y perjudica a ciertos grupos. Por eso se auditan los algoritmos usados en justicia."
   },
   {
-   "titulo": "Control del gasto electoral",
-   "texto": "Es la vigilancia de cuánto se gasta en campaña y quién financia. Busca igualdad entre candidatos y transparencia."
+   "titulo": "Cadena de preservación digital",
+   "texto": "Es el registro de cómo se obtuvo y se conservó una evidencia electrónica para demostrar que no fue alterada."
   },
   {
-   "titulo": "Democracia directa",
-   "texto": "Son mecanismos en que la ciudadanía decide o se pronuncia, como plebiscitos y consultas. Complementan, no reemplazan, la representación."
+   "titulo": "Deepfake",
+   "texto": "Es un video, audio o imagen creados o alterados con IA que simulan ser reales. Plantea desafíos nuevos de autenticidad."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Confundir el Servicio Electoral con el Tribunal Calificador de Elecciones.",
-   "correccion": "El primero administra los procesos; el segundo resuelve reclamaciones y califica elecciones."
+   "error": "Usar la respuesta de una IA como fuente.",
+   "correccion": "La IA nunca es fuente; se contrasta con la norma, la sentencia o la doctrina oficial."
   },
   {
-   "error": "Pensar que todo reclamo electoral va a los tribunales comunes.",
-   "correccion": "Hay tribunales y procedimientos especiales con plazos propios."
+   "error": "Subir documentos de clientes a una herramienta sin revisar condiciones.",
+   "correccion": "Se aplica una política de confidencialidad y se evita el ingreso de datos sensibles."
   },
   {
-   "error": "Creer que financiar una campaña es un asunto privado.",
-   "correccion": "Está regulado por límites, transparencia y rendición de cuentas."
+   "error": "Creer que una cita con formato correcto es verdadera.",
+   "correccion": "El formato no prueba nada; se busca en el sitio oficial."
   },
   {
-   "error": "Mezclar propaganda con intervencionismo.",
-   "correccion": "La propaganda es regulada; el intervencionismo es uso indebido de un cargo para influir en una elección."
+   "error": "Pensar que un sistema automatizado decide con neutralidad.",
+   "correccion": "Puede reproducir sesgos; se exige transparencia y revisión humana."
   },
   {
-   "error": "Entender el plebiscito como una elección más.",
-   "correccion": "Tiene reglas, objeto y efectos distintos."
+   "error": "Descuidar la ciberseguridad del estudio.",
+   "correccion": "La seguridad es un deber hacia el cliente; incluye contraseñas, copias y respuesta a incidentes."
   },
   {
-   "error": "Citar resultados electorales de memoria.",
-   "correccion": "Se verifican en la fuente oficial con fecha de consulta."
+   "error": "Aceptar un audio o video sin analizar su autenticidad.",
+   "correccion": "Se pide peritaje y se revisa su origen y su integridad."
   }
  ],
  "al_terminar": [
-  "explicarás cómo se organiza el sufragio y el padrón",
-  "compararás sistemas electorales y su efecto en la representación",
-  "distinguirás la función del Servicio Electoral y de la justicia electoral",
-  "explicarás las reglas de partidos políticos y su democracia interna",
-  "analizarás las reglas de financiamiento y control del gasto",
-  "identificarás los delitos e infracciones electorales",
-  "prepararás una reclamación o un alegato ante la justicia electoral"
+  "explicarás qué hacen y qué no hacen los modelos de lenguaje",
+  "aplicarás un protocolo de verificación a una respuesta de IA",
+  "detectarás las alucinaciones y las citas inexistentes",
+  "protegerás datos y confidencialidad al usar herramientas digitales",
+  "distinguirás los riesgos de sesgo y de decisiones automatizadas",
+  "reconocerás los desafíos de la prueba digital y los deepfakes",
+  "declararás y documentarás el uso de IA en tu trabajo"
  ],
- "como_estudiar": "Estudia primero el voto y los sistemas, luego las instituciones (Servicio Electoral y tribunales), después partidos y financiamiento, y por último delitos, sanciones y audiencias. Haz un diagrama del ciclo de una elección, desde la convocatoria hasta la calificación.\n\nEjercicio útil: aplica dos fórmulas electorales a una elección FICTICIA y compara los resultados. En el laboratorio adversarial verifica una afirmación de IA sobre el sistema vigente en la fuente oficial. La evaluación aplicada pide redactar un esquema de reclamación. Cierra anotando las reglas que debes revisar por vigencia.",
+ "como_estudiar": "Haz el módulo en tres tramos: panorama y herramientas, IA y sus riesgos, datos, seguridad y prueba digital. Mantén durante todo el módulo un cuaderno de pruebas: cada vez que uses una herramienta, anota la pregunta, la respuesta y lo que comprobaste en la fuente.\n\nEn los talleres de detección de errores trabaja con textos FICTICIOS que contienen fallas conocidas y marca cada una. En el laboratorio adversarial intenta engañar a una IA con una pregunta capciosa y registra cómo responde. La evaluación aplicada exige entregar un texto con declaración de uso y verificación de cada cita. Cierra con tu propia política de uso responsable de IA.",
  "fuentes": [
   {
-   "nombre": "Servicio Electoral de Chile",
-   "descripcion": "Padrón, procesos y financiamiento electoral",
-   "url": "https://www.servel.cl"
-  },
-  {
-   "nombre": "Tribunal Calificador de Elecciones",
-   "descripcion": "Calificación y reclamaciones",
-   "url": "https://www.tricel.cl"
-  },
-  {
    "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Texto vigente de normas electorales",
+   "descripcion": "Texto vigente de normas sobre datos y delitos informáticos",
    "url": "https://www.bcn.cl"
   },
   {
-   "nombre": "Cámara de Diputadas y Diputados",
-   "descripcion": "Tramitación de proyectos sobre materia electoral",
-   "url": "https://www.camara.cl"
+   "nombre": "Poder Judicial",
+   "descripcion": "Uso de tecnologías en la justicia",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Ministerio Público",
+   "descripcion": "Investigación de delitos informáticos y evidencia digital",
+   "url": "https://www.fiscaliadechile.cl"
+  },
+  {
+   "nombre": "Consejo para la Transparencia",
+   "descripcion": "Acceso a información pública; la autoridad vigente en protección de datos personales se verifica en su portal oficial al desarrollar la clase",
+   "url": "https://www.consejotransparencia.cl"
+  },
+  {
+   "nombre": "Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos",
+   "descripcion": "Estándares sobre tecnología y derechos",
+   "url": "https://www.ohchr.org"
   }
  ]
 }

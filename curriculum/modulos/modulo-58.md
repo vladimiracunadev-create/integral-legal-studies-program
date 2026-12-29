@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 58 · Derecho ambiental
+# Módulo 58 · Contabilidad, finanzas y peritaje económico
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,158 +16,140 @@
 
 ![Módulo 58](../../assets/modulos/modulo-58.svg)
 
-**Bloque F · Sectores regulados y especiales** · 21 clases (18 de contenido y 3 de cierre) · Clases 58-01–58-21 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 15 clases (12 de contenido y 3 de cierre) · Clases 58-01–58-15 · Jurisdicción principal: Chile
 
-[← Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 59 →](modulo-59.md)
+[← Módulo 57](modulo-57.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 59 →](modulo-59.md)
 
 ## 🎯 Objetivo
 
-comprender el sistema chileno de protección ambiental, su institucionalidad, instrumentos de gestión y mecanismos de reparación y sanción.
+Leer información financiera y emplear herramientas económicas en la práctica jurídica y pericial.
 
 ## 📖 De qué trata
 
-Recorre el Derecho ambiental chileno: el derecho a un medio ambiente libre de contaminación, los principios, la evaluación de proyectos, la participación ciudadana, la fiscalización, la responsabilidad por daño y los tribunales ambientales. Sirve para entender cómo se aprueba, vigila y sanciona una actividad que puede afectar el entorno.
+Entrega el lenguaje numérico que un abogado necesita: contabilidad, estados financieros, indicadores, valor del dinero en el tiempo, valoración de empresas y peritajes económicos. Se enseña desde cero, con ejemplos ficticios.
 
-Este módulo explica cómo el Derecho protege el medio ambiente y cómo decide qué proyectos pueden construirse. Parte por la Constitución y el derecho a vivir en un medio ambiente libre de contaminación, y por los principios que guían la materia: prevención, precaución y quien contamina paga. Luego presenta la ley de bases del medio ambiente y la institucionalidad: el Ministerio, el Servicio de Evaluación Ambiental y la Superintendencia del Medio Ambiente.
+Este módulo enseña el idioma de los números, pensado para quienes vienen del Derecho. La primera parte presenta la contabilidad desde cero: qué principios la rigen, cómo se lee un balance general, qué muestra un estado de resultados, qué cuenta el flujo de efectivo y cómo se compone el patrimonio. Sigue el análisis de estados financieros con indicadores, y la auditoría externa y el control interno, que son las formas de comprobar que esos estados dicen la verdad.
 
-La segunda parte sigue la vida de un proyecto. Un proyecto FICTICIO, como una planta industrial, ingresa al Sistema de Evaluación de Impacto Ambiental con una declaración o un estudio, pasa por participación ciudadana y, si corresponde, consulta indígena, y termina con una resolución de calificación ambiental y sus recursos. Se suman las normas de calidad y de emisión y los planes de prevención y de descontaminación.
+La segunda parte trae las herramientas de la economía financiera: valor del dinero en el tiempo, valoración de empresas y activos, costo de capital y estructura de financiamiento. Son ideas que se usan a diario en negociaciones, en litigios y en operaciones de compra y venta.
 
-La tercera parte trata de control y reparación: fiscalización y sanción, programas de cumplimiento, autodenuncia, responsabilidad por daño ambiental y acción de reparación, y los Tribunales Ambientales con sus audiencias y alegatos. Se amplía a biodiversidad, áreas protegidas, recursos forestales, cambio climático, residuos y responsabilidad extendida del productor, y, como tema vecino, a los deberes sobre mascotas y animales de compañía, que se estudian por su lógica de deber, sanción y responsabilidad civil.
+La tercera parte lleva todo a la práctica pericial: cálculo de daños y lucro cesante, peritaje contable y económico, contenido y valoración de un informe pericial y detección de fraudes mediante análisis forense financiero.
 
-El lector aprende a seguir un proyecto de principio a fin y a distinguir qué autoridad decide cada cosa.
+Todo se enseña con ejemplos FICTICIOS pequeños: una panadería, una consultora, un taller. La meta no es calcular como un contador, sino entender qué dice un informe, qué preguntas hacerle a un perito y cómo detectar un supuesto débil.
 
 ![Recorrido de las clases del módulo 58](../../assets/modulos/modulo-58-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y responsabilidad del Estado, y Contratación pública, municipalidades, probidad y Contraloría. El Derecho ambiental es en buena parte derecho administrativo: permisos, fiscalización, sanciones y recursos contra actos de la autoridad. Sin esa base, la evaluación ambiental parece un trámite aislado.
+El módulo tiene un solo prerrequisito, Sociedades y gobierno corporativo, porque los estados financieros son los documentos de una sociedad y su lectura exige saber qué es el capital, una utilidad o un dividendo. Es el puente entre el Derecho de empresa y los módulos que usan números.
 
-Es la puerta del Bloque F. De él dependen Aguas, minería y energía, que opera bajo el marco ambiental, y Urbanismo, construcción e inmobiliario, que comparte la lógica de permisos y planificación territorial. También se conecta con Pueblos indígenas y derecho, por la consulta indígena; con Pesca, acuicultura, recursos forestales y del mar; y con Emergencias, catástrofes y protección civil, por la gestión del riesgo.
+Se conecta con Derecho tributario, que parte de la renta y los ingresos; con Litigación tributaria y aduanera, donde la prueba es muchas veces contable; con Banca, mercado de valores y fintech, por el análisis de riesgo; con Insolvencia, reorganización y cobranza, por la lectura de la situación del deudor; y con Delitos económicos, por el fraude. También sirve al módulo de Estadística, probabilidad y razonamiento cuantitativo en la prueba y al de Teoría y estrategia de la prueba.
 
-Su idea más útil para el resto del bloque es el esquema permiso previo, fiscalización, sanción y reclamo, que reaparece en cada sector.
+Dentro de su bloque aporta la base numérica que luego usan Banca, Seguros y Libre competencia, cuando se discuten riesgos, primas y precios.
 
 ## 🧰 Antes de empezar
 
-Conviene recordar cómo se estructuran los actos administrativos y qué es un recurso administrativo. No se necesita formación científica: los conceptos técnicos, como contaminante o emisión, se explican al paso. Es útil dibujar la línea de tiempo de un proyecto con cada organismo que interviene.
+No se necesita saber matemática avanzada: bastan las cuatro operaciones y porcentajes. Se recomienda tener una calculadora a mano. Si los números te intimidan, avanza lento y repite cada ejemplo FICTICIO cambiando una cifra.
 
-Un hábito que rinde: ante cada instrumento ambiental, anota quién lo dicta, a quién obliga y quién fiscaliza. Las normas y los umbrales concretos se verifican en los sitios oficiales del Servicio de Evaluación Ambiental y de la Superintendencia del Medio Ambiente. Los casos son FICTICIOS, sin datos de proyectos reales.
+Un hábito que rinde: ante cualquier cifra, pregunta qué mide, de qué período es y quién la preparó. Las normas contables y de auditoría se consultan en las fuentes oficiales; el módulo explica su lógica, no entrega fórmulas para cualquier caso. Una IA puede equivocarse al calcular: siempre se recalcula.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-58-01"></a>
-- **58-01 · Constitución y derecho a vivir en un medio ambiente libre de contaminación** — Explica cómo la Constitución reconoce el derecho a vivir en un medio ambiente libre de contaminación y qué deber le impone al Estado de tutelarlo. Enseña también qué vía judicial permite reclamarlo, que se verifica en la fuente oficial.  
-  <sub>[← 57-21](modulo-57.md#clase-57-21) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-02 →](#clase-58-02)</sub>
+- **58-01 · Principios contables y normas de información financiera** — Explica qué son las normas contables y por qué las empresas las usan para presentar su información de forma comparable.  
+  <sub>[← 57-15](modulo-57.md#clase-57-15) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque E](../bloques/E/README.md) · [58-02 →](#clase-58-02)</sub>
 <a id="clase-58-02"></a>
-- **58-02 · Principios del derecho ambiental: prevención, precaución y contaminador pagador** — Compara tres ideas guía: prevenir un daño que ya se conoce, actuar con cautela ante un riesgo grave aunque falte certeza científica, y hacer que pague quien contamina. Se practican con un caso FICTICIO de una planta que descarga residuos.  
-  <sub>[← 58-01](#clase-58-01) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-03 →](#clase-58-03)</sub>
+- **58-02 · Balance general y estado de resultados** — Enseña a leer los dos informes principales de una empresa: el balance, que muestra lo que tiene y debe, y el estado de resultados, que muestra lo que ganó o perdió.  
+  <sub>[← 58-01](#clase-58-01) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque E](../bloques/E/README.md) · [58-03 →](#clase-58-03)</sub>
 <a id="clase-58-03"></a>
-- **58-03 · Ley sobre Bases Generales del Medio Ambiente: estructura y conceptos** — Presenta la ley marco ambiental como un mapa: qué define, qué instrumentos crea y cómo se ordenan. Sirve para saber en qué parte buscar cada tema antes de pasar a las clases siguientes.  
-  <sub>[← 58-02](#clase-58-02) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-04 →](#clase-58-04)</sub>
+- **58-03 · Flujo de efectivo y patrimonio** — Explica cómo entra y sale el dinero de la empresa y qué representa el patrimonio en sus estados financieros.  
+  <sub>[← 58-02](#clase-58-02) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque E](../bloques/E/README.md) · [58-04 →](#clase-58-04)</sub>
 <a id="clase-58-04"></a>
-- **58-04 · Institucionalidad ambiental: Ministerio, Servicio de Evaluación Ambiental y Superintendencia** — Reparte las tareas entre quien diseña la política ambiental, quien evalúa los proyectos y quien fiscaliza y sanciona. Sirve para saber ante qué organismo se presenta un proyecto y ante cuál se denuncia un incumplimiento.  
-  <sub>[← 58-03](#clase-58-03) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-05 →](#clase-58-05)</sub>
+- **58-04 · Análisis de estados financieros e indicadores** — Presenta indicadores simples y cómo se interpretan sin sacar conclusiones apresuradas de una sola cifra.  
+  <sub>[← 58-03](#clase-58-03) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque E](../bloques/E/README.md) · [58-05 →](#clase-58-05)</sub>
 <a id="clase-58-05"></a>
-- **58-05 · Sistema de Evaluación de Impacto Ambiental: proyectos y actividades sometidos** — Enseña a decidir si un proyecto debe pasar por la evaluación ambiental, revisando su tipo y su tamaño. Los listados y los umbrales exactos se verifican en la fuente oficial.  
-  <sub>[← 58-04](#clase-58-04) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-06 →](#clase-58-06)</sub>
+- **58-05 · Auditoría externa y control interno** — Describe cómo una persona independiente revisa la información financiera y para qué sirve el control interno de la empresa.  
+  <sub>[← 58-04](#clase-58-04) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque E](../bloques/E/README.md) · [58-06 →](#clase-58-06)</sub>
 <a id="clase-58-06"></a>
-- **58-06 · Declaración y Estudio de Impacto Ambiental: contenido y diferencias** — Compara la declaración, que basta cuando no hay efectos significativos, con el estudio, que se exige cuando sí los hay y debe proponer medidas. Sirve para entender qué contiene cada documento y por qué la revisión es más profunda en uno que en otro.  
-  <sub>[← 58-05](#clase-58-05) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-07 →](#clase-58-07)</sub>
+- **58-06 · Valor del dinero en el tiempo** — Explica por qué una suma recibida hoy vale distinto que la misma suma recibida más adelante, con un ejemplo numérico ficticio.  
+  <sub>[← 58-05](#clase-58-05) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque E](../bloques/E/README.md) · [58-07 →](#clase-58-07)</sub>
 <a id="clase-58-07"></a>
-- **58-07 · Participación ciudadana y consulta indígena en la evaluación ambiental** — Explica cómo la comunidad puede informarse y presentar observaciones a un proyecto, y en qué se distingue esa participación de la consulta indígena, que es un proceso propio. Enseña a ver qué ocurre con las observaciones recibidas.  
-  <sub>[← 58-06](#clase-58-06) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-08 →](#clase-58-08)</sub>
+- **58-07 · Valoración de empresas y de activos** — Presenta métodos para fijar el valor de una empresa o de un bien y qué supuestos hay detrás de cada uno.  
+  <sub>[← 58-06](#clase-58-06) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque E](../bloques/E/README.md) · [58-08 →](#clase-58-08)</sub>
 <a id="clase-58-08"></a>
-- **58-08 · Resolución de calificación ambiental y sus recursos administrativos** — Explica la decisión que aprueba o rechaza un proyecto y las condiciones que le impone. Enseña quién puede reclamar contra ella y qué recursos administrativos existen antes de llegar a un tribunal.  
-  <sub>[← 58-07](#clase-58-07) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-09 →](#clase-58-09)</sub>
+- **58-08 · Costo de capital y estructura de financiamiento** — Explica cuánto cuesta financiarse y cómo se combinan deuda y capital propio al decidir cómo pagar un proyecto.  
+  <sub>[← 58-07](#clase-58-07) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque E](../bloques/E/README.md) · [58-09 →](#clase-58-09)</sub>
 <a id="clase-58-09"></a>
-- **58-09 · Normas de calidad y de emisión** — Distingue la norma de calidad, que fija cuánto contaminante tolera el aire, el agua o el suelo, de la de emisión, que limita lo que puede liberar una fuente. Sirve para saber a quién obliga cada una y cómo se mide.  
-  <sub>[← 58-08](#clase-58-08) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-10 →](#clase-58-10)</sub>
+- **58-09 · Cálculo de daños y lucro cesante** — Enseña cómo se calculan los daños y las ganancias dejadas de percibir en un juicio y qué datos se necesitan para hacerlo.  
+  <sub>[← 58-08](#clase-58-08) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque E](../bloques/E/README.md) · [58-10 →](#clase-58-10)</sub>
 <a id="clase-58-10"></a>
-- **58-10 · Planes de prevención y de descontaminación** — Explica cuándo una zona con contaminación, o en riesgo de tenerla, recibe un plan de prevención o de descontaminación, y qué medidas puede imponer a las actividades del lugar. Sirve para anticipar las obligaciones locales de una empresa.  
-  <sub>[← 58-09](#clase-58-09) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-11 →](#clase-58-11)</sub>
+- **58-10 · Peritaje contable y económico en juicio** — Describe el rol de la persona perita en juicio y cómo se presenta su trabajo ante el tribunal.  
+  <sub>[← 58-09](#clase-58-09) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque E](../bloques/E/README.md) · [58-11 →](#clase-58-11)</sub>
 <a id="clase-58-11"></a>
-- **58-11 · Fiscalización y sanción por la Superintendencia del Medio Ambiente** — Explica cómo inspecciona y sanciona la Superintendencia, desde la fiscalización hasta la sanción, y qué derechos tiene la empresa fiscalizada para defenderse. Sirve para seguir un procedimiento sancionatorio paso a paso.  
-  <sub>[← 58-10](#clase-58-10) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-12 →](#clase-58-12)</sub>
+- **58-11 · Informe pericial: contenido y valoración probatoria** — Explica qué debe contener un informe pericial y cómo lo valora un tribunal frente a las demás pruebas.  
+  <sub>[← 58-10](#clase-58-10) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque E](../bloques/E/README.md) · [58-12 →](#clase-58-12)</sub>
 <a id="clase-58-12"></a>
-- **58-12 · Programas de cumplimiento y autodenuncia** — Enseña cómo una empresa puede proponer un plan para corregir la infracción, o denunciarse a sí misma, y qué cambia frente a una sanción directa. Sirve para comparar la salida cooperativa con el castigo.  
-  <sub>[← 58-11](#clase-58-11) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-13 →](#clase-58-13)</sub>
+- **58-12 · Detección de fraudes y análisis forense financiero** — Presenta señales de alerta de fraude financiero y métodos para analizarlas con cuidado, sin acusar sin pruebas.  
+  <sub>[← 58-11](#clase-58-11) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque E](../bloques/E/README.md) · [58-13 →](#clase-58-13)</sub>
 <a id="clase-58-13"></a>
-- **58-13 · Responsabilidad por daño ambiental y acción de reparación** — Explica qué es el daño ambiental en sentido jurídico, quién puede pedir que se repare y en qué consiste esa reparación. Se distingue de una indemnización común porque busca restablecer el entorno dañado.  
-  <sub>[← 58-12](#clase-58-12) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-14 →](#clase-58-14)</sub>
+- **58-13 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 58-12](#clase-58-12) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque E](../bloques/E/README.md) · [58-14 →](#clase-58-14)</sub>
 <a id="clase-58-14"></a>
-- **58-14 · Tribunales Ambientales: competencia y procedimientos** — Describe qué materias resuelven los Tribunales Ambientales, cómo se presenta un reclamo o una demanda y qué pasos sigue el procedimiento. Sirve para elegir el tribunal correcto y entender los plazos que se verifican en la fuente oficial.  
-  <sub>[← 58-13](#clase-58-13) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-15 →](#clase-58-15)</sub>
+- **58-14 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 58-13](#clase-58-13) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque E](../bloques/E/README.md) · [58-15 →](#clase-58-15)</sub>
 <a id="clase-58-15"></a>
-- **58-15 · Protección de la biodiversidad, áreas protegidas y recursos forestales** — Presenta cómo se protegen las especies, los ecosistemas, las áreas protegidas y los bosques, y qué permisos exige intervenirlos. Sirve para ver qué se necesita antes de usar un terreno con valor natural.  
-  <sub>[← 58-14](#clase-58-14) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-16 →](#clase-58-16)</sub>
-<a id="clase-58-16"></a>
-- **58-16 · Cambio climático, residuos y responsabilidad extendida del productor** — Introduce tres temas del sector: las reglas ante el cambio climático, el manejo de los residuos y la responsabilidad del productor por los residuos de lo que vende. Sirve para ver cómo el deber ambiental llega a toda la vida útil de un producto; la normativa vigente se verifica en la fuente oficial.  
-  <sub>[← 58-15](#clase-58-15) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-17 →](#clase-58-17)</sub>
-<a id="clase-58-17"></a>
-- **58-17 · Audiencias, alegatos y conciliación ante los Tribunales Ambientales** — Entrena la intervención oral en una audiencia ambiental: ordenar la prueba, preparar el alegato y proponer una conciliación. Se practica con un caso FICTICIO de reclamo contra una resolución.  
-  <sub>[← 58-16](#clase-58-16) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-18 →](#clase-58-18)</sub>
-<a id="clase-58-18"></a>
-- **58-18 · Tenencia responsable de mascotas y animales de compañía: deberes del tenedor, infracciones y multas, y responsabilidad civil por el daño del animal** — Explica qué deberes tiene quien cuida un animal de compañía, qué infracciones y multas se prevén y cuándo debe indemnizar el daño que el animal causa. Es un tema vecino al ambiental, que se estudia aquí por su estructura de deber, sanción y responsabilidad civil.  
-  <sub>[← 58-17](#clase-58-17) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-19 →](#clase-58-19)</sub>
-<a id="clase-58-19"></a>
-- **58-19 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 58-18](#clase-58-18) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-20 →](#clase-58-20)</sub>
-<a id="clase-58-20"></a>
-- **58-20 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 58-19](#clase-58-19) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-21 →](#clase-58-21)</sub>
-<a id="clase-58-21"></a>
-- **58-21 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 58-20](#clase-58-20) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [59-01 →](modulo-59.md#clase-59-01)</sub>
+- **58-15 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 58-14](#clase-58-14) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque E](../bloques/E/README.md) · [59-01 →](modulo-59.md#clase-59-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Principios ambientales
+### Balance y estado de resultados
 
-Prevención actúa cuando el riesgo es conocido; precaución, cuando hay duda científica seria sobre un daño grave; contaminador pagador, cuando alguien debe asumir el costo del daño que causa. Son como tres lámparas que se encienden según lo que se sabe del riesgo.
+El balance es una foto de lo que la empresa tiene y debe en un día; el estado de resultados es una película de lo que ganó o perdió en un período. Juntos muestran si una empresa FICTICIA es sólida y si es rentable.
 
-### Evaluación de impacto ambiental
+### Flujo de efectivo
 
-Es el procedimiento que revisa un proyecto antes de que se ejecute. Una declaración basta si no hay efectos significativos; si los hay, se exige un estudio más profundo con medidas de mitigación, reparación o compensación.
+Una empresa puede tener utilidades y no tener dinero para pagar. El flujo de efectivo muestra la caja real, y por eso es clave para ver si podrá cumplir sus obligaciones.
 
-### Participación ciudadana y consulta indígena
+### Valor del dinero en el tiempo
 
-Las comunidades pueden opinar y las observaciones deben ser consideradas. La consulta indígena es un proceso especial cuando un proyecto afecta directamente a pueblos indígenas.
+Un peso hoy vale más que uno mañana, porque puede invertirse. Este principio sirve para valorar empresas, calcular indemnizaciones y comparar ofertas con pagos en cuotas.
 
-### Fiscalización y programa de cumplimiento
+### Lucro cesante y daño emergente
 
-La Superintendencia vigila el cumplimiento de las condiciones. Ante una infracción, una empresa FICTICIA puede proponer un programa de cumplimiento para corregir el problema en lugar de enfrentar de inmediato una sanción.
+El daño emergente es lo que se perdió; el lucro cesante es lo que se dejó de ganar. Calcular el segundo exige un supuesto razonable y evidencia, no solo una cifra.
 
-### Daño ambiental
+### Informe pericial
 
-Es la pérdida o disminución significativa del medio ambiente. Quien lo causa por culpa o dolo debe repararlo. Los Tribunales Ambientales conocen estas demandas y otras reclamaciones contra actos de la autoridad.
+Un buen informe explica método, supuestos, datos y límites. Debe poder ser examinado y discutido. Un informe FICTICIO que oculta sus supuestos es fácil de cuestionar.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que todo proyecto necesita un estudio de impacto ambiental. | Solo ciertos proyectos ingresan al sistema y la vía depende de sus efectos. |
-| Pensar que la Superintendencia aprueba los proyectos. | La aprobación corresponde a la autoridad de evaluación; la Superintendencia fiscaliza y sanciona. |
-| Confundir daño ambiental con cualquier contaminación. | El daño ambiental tiene un concepto legal específico. |
-| Suponer que la participación ciudadana es solo informativa. | Debe responderse y puede influir en la resolución. |
-| Olvidar la dimensión climática y de residuos. | El Derecho ambiental incluye cambio climático y responsabilidad extendida del productor. |
-| Creer que los deberes sobre mascotas son parte de la evaluación de proyectos. | Son un tema vecino, regulado por deberes del tenedor y responsabilidad civil; se estudia en este módulo por su estructura de deber, sanción y reparación y no porque pertenezca al sistema de evaluación. |
+| Creer que utilidad significa dinero disponible. | La utilidad es contable; el dinero disponible se ve en el flujo de efectivo. |
+| Usar un indicador aislado para concluir. | Los indicadores se leen en conjunto y comparados en el tiempo o con otras empresas. |
+| Pensar que auditoría garantiza que no hay fraude. | Reduce el riesgo, pero no lo elimina. |
+| Calcular daños sin explicar supuestos. | El tribunal valora el razonamiento, no solo el resultado. |
+| Confiar ciegamente en números de una IA. | Siempre se recalculan con datos verificables. |
+| Olvidar la tasa de descuento al valorar. | Cambiarla altera mucho el resultado; debe justificarse. |
 
 ## ✅ Al terminar podrás
 
-- Podrás explicar el derecho a un medio ambiente libre de contaminación y los principios ambientales.
-- Podrás identificar los organismos ambientales y qué decide cada uno.
-- Podrás seguir un proyecto FICTICIO por el Sistema de Evaluación de Impacto Ambiental.
-- Podrás explicar el rol de la participación ciudadana y de la consulta indígena.
-- Podrás distinguir normas de calidad, normas de emisión y planes de descontaminación.
-- Podrás describir fiscalización, programa de cumplimiento y sanciones.
-- Podrás explicar la acción de reparación del daño ambiental y la competencia de los Tribunales Ambientales.
+- Podrás leer un balance y un estado de resultados FICTICIOS y explicar qué muestran.
+- Podrás interpretar el flujo de efectivo y el patrimonio.
+- Podrás calcular y comentar indicadores financieros básicos.
+- Podrás explicar el rol de la auditoría externa y del control interno.
+- Podrás aplicar el valor del dinero en el tiempo a un caso simple.
+- Podrás cuestionar un cálculo de daños y lucro cesante con preguntas precisas.
+- Podrás detectar señales de alerta de fraude financiero en un caso FICTICIO.
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia por etapas: marco y principios, evaluación de proyectos, normas e instrumentos, fiscalización y responsabilidad, tribunales. Para cada etapa arma un diagrama de «quién, qué decide, qué recurso existe». Con un caso FICTICIO de una planta, recorre todo el camino, desde la declaración de impacto hasta una eventual demanda.
+Estudia en el orden del módulo y resuelve a mano un ejemplo después de cada clase: arma un balance de una empresa FICTICIA, calcula dos indicadores y compáralos entre dos años. Para valoración y daños, repite los cálculos cambiando un supuesto y mira cómo varía el resultado.
 
-En el laboratorio adversarial se mezclan las atribuciones: un caso FICTICIO le asigna a la Superintendencia una decisión que corresponde al organismo que evalúa, y tu tarea es corregirlo y citar la fuente oficial. Luego resuelve la evaluación aplicada y la integración recorriendo el camino completo de la planta FICTICIA, y no uses una IA para fijar umbrales o plazos: nunca es fuente.
+En el laboratorio adversarial recibirás un informe pericial FICTICIO con un supuesto escondido y una suma mal hecha: tu tarea es encontrar ambas fallas y redactar las preguntas que le harías al perito. Antes de resolver la evaluación aplicada y la integración, recalcula cada cifra con calculadora, porque una IA puede equivocarse al sumar o al descontar y nunca es fuente.
 
 ## 🏛️ Fuentes del módulo
 
@@ -175,22 +157,18 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas ambientales, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta. |
-| [Servicio de Evaluación Ambiental](https://www.sea.gob.cl) | Sistema de evaluación y guías de procedimiento. |
-| [Superintendencia del Medio Ambiente](https://portal.sma.gob.cl) | Fiscalización, sanciones y programas de cumplimiento. |
-| [Consejo de Defensa del Estado](https://www.cde.cl) | Representación del Estado en acciones por daño ambiental; su alcance se verifica en la fuente oficial. |
-| [Contraloría General de la República](https://www.contraloria.cl) | Control de legalidad de actos administrativos. |
-| [Conaf](https://www.conaf.cl) | Bosques y áreas protegidas: dónde mirar para los temas forestales y de conservación del módulo. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas sobre contabilidad, auditoría y prueba pericial, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta. |
+| [Comisión para el Mercado Financiero](https://www.cmfchile.cl) | Información financiera que entregan las sociedades supervisadas y normas de información al mercado. |
+| [Servicio de Impuestos Internos](https://www.sii.cl) | Registros y documentos contables con efectos tributarios. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones donde los tribunales examinan peritajes e informes contables, que se citan con tribunal, rol y fecha. |
 
 ## 🔗 Dónde encaja
 
-Este módulo pertenece al [bloque F](../bloques/F/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+Este módulo pertenece al [bloque E](../bloques/E/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 14 · Derecho administrativo general](modulo-14.md)
-- [Módulo 15 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-15.md)
-- [Módulo 16 · Contratación pública, municipalidades, probidad y Contraloría](modulo-16.md)
+- [Módulo 52 · Sociedades y gobierno corporativo](modulo-52.md)
 
 ## 📚 Clases
 
@@ -198,110 +176,73 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 58-01 | Constitución y derecho a vivir en un medio ambiente libre de contaminación | contenido | planificada |
-| 58-02 | Principios del derecho ambiental: prevención, precaución y contaminador pagador | contenido | planificada |
-| 58-03 | Ley sobre Bases Generales del Medio Ambiente: estructura y conceptos | contenido | planificada |
-| 58-04 | Institucionalidad ambiental: Ministerio, Servicio de Evaluación Ambiental y Superintendencia | contenido | planificada |
-| 58-05 | Sistema de Evaluación de Impacto Ambiental: proyectos y actividades sometidos | contenido | planificada |
-| 58-06 | Declaración y Estudio de Impacto Ambiental: contenido y diferencias | contenido | planificada |
-| 58-07 | Participación ciudadana y consulta indígena en la evaluación ambiental | contenido | planificada |
-| 58-08 | Resolución de calificación ambiental y sus recursos administrativos | contenido | planificada |
-| 58-09 | Normas de calidad y de emisión | contenido | planificada |
-| 58-10 | Planes de prevención y de descontaminación | contenido | planificada |
-| 58-11 | Fiscalización y sanción por la Superintendencia del Medio Ambiente | contenido | planificada |
-| 58-12 | Programas de cumplimiento y autodenuncia | contenido | planificada |
-| 58-13 | Responsabilidad por daño ambiental y acción de reparación | contenido | planificada |
-| 58-14 | Tribunales Ambientales: competencia y procedimientos | contenido | planificada |
-| 58-15 | Protección de la biodiversidad, áreas protegidas y recursos forestales | contenido | planificada |
-| 58-16 | Cambio climático, residuos y responsabilidad extendida del productor | contenido | planificada |
-| 58-17 | Audiencias, alegatos y conciliación ante los Tribunales Ambientales | contenido | planificada |
-| 58-18 | Tenencia responsable de mascotas y animales de compañía: deberes del tenedor, infracciones y multas, y responsabilidad civil por el daño del animal | contenido | planificada |
-| 58-19 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 58-20 | Evaluación aplicada | cierre | planificada |
-| 58-21 | Integración y control de vigencia | cierre | planificada |
+| 58-01 | Principios contables y normas de información financiera | contenido | planificada |
+| 58-02 | Balance general y estado de resultados | contenido | planificada |
+| 58-03 | Flujo de efectivo y patrimonio | contenido | planificada |
+| 58-04 | Análisis de estados financieros e indicadores | contenido | planificada |
+| 58-05 | Auditoría externa y control interno | contenido | planificada |
+| 58-06 | Valor del dinero en el tiempo | contenido | planificada |
+| 58-07 | Valoración de empresas y de activos | contenido | planificada |
+| 58-08 | Costo de capital y estructura de financiamiento | contenido | planificada |
+| 58-09 | Cálculo de daños y lucro cesante | contenido | planificada |
+| 58-10 | Peritaje contable y económico en juicio | contenido | planificada |
+| 58-11 | Informe pericial: contenido y valoración probatoria | contenido | planificada |
+| 58-12 | Detección de fraudes y análisis forense financiero | contenido | planificada |
+| 58-13 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 58-14 | Evaluación aplicada | cierre | planificada |
+| 58-15 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-65 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
+32 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
 
-- **[acción de reparación ambiental](../../docs/glosarios/letra-a.md):** Es la demanda para exigir que se restaure el ambiente dañado.
-- **[adenda ambiental](../../docs/glosarios/letra-a.md):** Documento donde el titular responde las dudas y observaciones que le hacen los organismos durante la evaluación.
-- **[área de influencia](../../docs/glosarios/letra-a.md):** Es el territorio que puede verse afectado por un proyecto, aunque quede fuera del terreno donde se construye.
-- **[área protegida](../../docs/glosarios/letra-a.md):** Es un territorio que el Estado reserva para cuidar su naturaleza, como un parque.
-- **[autodenuncia](../../docs/glosarios/letra-a.md):** Es cuando la propia empresa avisa a la autoridad que cometió una infracción ambiental.
-- **[biodiversidad](../../docs/glosarios/letra-b.md):** Es la variedad de especies de plantas, animales y ecosistemas.
-- **[consulta indígena](../../docs/glosarios/letra-c.md):** Es el proceso por el cual se pregunta a los pueblos indígenas antes de decidir medidas que puedan afectarlos directamente.
-- **[contaminador pagador](../../docs/glosarios/letra-c.md):** Quien contamina o daña el ambiente debe hacerse cargo del costo de evitarlo o repararlo.
-- **[daño ambiental](../../docs/glosarios/letra-d.md):** Es una pérdida o deterioro importante del ambiente o de alguno de sus componentes.
-- **[declaración de impacto ambiental](../../docs/glosarios/letra-d.md):** Documento más simple que presenta una empresa para mostrar que su proyecto no causa efectos ambientales graves.
-- **[ecosistema](../../docs/glosarios/letra-e.md):** Conjunto de seres vivos y el lugar donde viven y se relacionan entre sí.
-- **[especie en peligro de extinción](../../docs/glosarios/letra-e.md):** Animal o planta de la que quedan tan pocos ejemplares que podría desaparecer.
-- **[estándar de remediación ambiental](../../docs/glosarios/letra-e.md):** Nivel de limpieza que se exige a un sitio contaminado para considerarlo reparado.
-- **[estudio de impacto ambiental](../../docs/glosarios/letra-e.md):** Informe detallado y completo que se exige a proyectos que pueden afectar de forma importante el ambiente o a las personas.
-- **[evaluación ambiental con condiciones](../../docs/glosarios/letra-e.md):** Aprobación de un proyecto, pero obligándolo a cumplir exigencias específicas.
-- **[evaluación ambiental estratégica](../../docs/glosarios/letra-e.md):** Análisis ambiental que se hace a una política o plan del Estado antes de aprobarlo, no a un proyecto concreto.
-- **[evaluación de riesgo ambiental](../../docs/glosarios/letra-e.md):** Estudio que calcula qué tan probable y grave puede ser un daño al ambiente.
-- **[glaciar](../../docs/glosarios/letra-g.md):** Gran masa de hielo en las montañas o zonas frías, que guarda agua dulce.
-- **[humedal](../../docs/glosarios/letra-h.md):** Zona con agua que sirve de refugio a muchas especies, como lagunas y pantanos.
-- **[impacto ambiental](../../docs/glosarios/letra-i.md):** Cambio en el ambiente provocado por una obra o actividad humana.
-- **[incendio forestal](../../docs/glosarios/letra-i.md):** Fuego que se propaga en bosques o campos.
-- **[ingreso al sistema de evaluación](../../docs/glosarios/letra-i.md):** Momento en que el titular presenta formalmente su proyecto para que sea revisado ambientalmente.
-- **[instrumento de gestión ambiental](../../docs/glosarios/letra-i.md):** Herramienta que usa el Estado para proteger el ambiente: normas, planes, evaluaciones, educación.
-- **[justicia ambiental](../../docs/glosarios/letra-j.md):** Idea de que los beneficios y los daños ambientales deben repartirse de manera justa entre las personas.
-- **[línea de base](../../docs/glosarios/letra-l.md):** Es la fotografía del estado del ambiente en una zona antes de que un proyecto se instale.
-- **[litigio climático](../../docs/glosarios/letra-l.md):** Juicio para exigir acciones frente al cambio climático.
-- **[maltrato animal](../../docs/glosarios/letra-m.md):** Causar sufrimiento o daño innecesario a un animal.
-- **[medidas de mitigación, reparación y compensación](../../docs/glosarios/letra-m.md):** Acciones que el proyecto debe hacer para reducir, arreglar o compensar el daño ambiental que causará.
-- **[medio ambiente libre de contaminación](../../docs/glosarios/letra-m.md):** Es el derecho de toda persona a vivir en un entorno limpio, que la Constitución protege.
-- **[mitigación del cambio climático](../../docs/glosarios/letra-m.md):** Acciones para reducir emisiones que causan el cambio climático.
-- **[monumento nacional](../../docs/glosarios/letra-m.md):** Bien histórico, natural o arqueológico protegido por el Estado.
-- **[norma de calidad ambiental](../../docs/glosarios/letra-n.md):** Es un límite que fija cuánta contaminación puede haber en el aire, el agua o el suelo para proteger a las personas.
-- **[norma de emisión](../../docs/glosarios/letra-n.md):** Es el límite de contaminantes que puede liberar una fuente, como una chimenea o una planta.
-- **[ordenanza ambiental municipal](../../docs/glosarios/letra-o.md):** Norma que dicta una municipalidad para proteger el ambiente en su comuna.
-- **[organismos con competencia ambiental](../../docs/glosarios/letra-o.md):** Servicios públicos que revisan un proyecto según su materia: agua, patrimonio, salud, suelo, etc.
-- **[parque nacional](../../docs/glosarios/letra-p.md):** Área protegida de gran valor natural, de uso restringido.
-- **[participación ciudadana ambiental](../../docs/glosarios/letra-p.md):** Es la posibilidad de que vecinos y organizaciones opinen y hagan observaciones durante la evaluación de un proyecto.
-- **[patrimonio ambiental](../../docs/glosarios/letra-p.md):** Los recursos naturales y culturales de un lugar que se consideran valiosos de proteger.
-- **[permiso ambiental sectorial](../../docs/glosarios/letra-p.md):** Autorización de un servicio específico que el proyecto necesita además de la aprobación ambiental.
-- **[pertinencia de ingreso](../../docs/glosarios/letra-p.md):** Consulta previa para saber si un proyecto o su modificación necesita pasar por evaluación ambiental.
-- **[plan de manejo forestal](../../docs/glosarios/letra-p.md):** Documento técnico que explica cómo se explotará un bosque.
-- **[plan de seguimiento ambiental](../../docs/glosarios/letra-p.md):** Controles que el titular debe hacer durante la vida del proyecto para ver si cumple lo prometido.
-- **[principio precautorio](../../docs/glosarios/letra-p.md):** Si hay una duda seria sobre si una actividad puede dañar gravemente el ambiente, se actúa con cautela aunque no haya certeza científica.
-- **[principio preventivo](../../docs/glosarios/letra-p.md):** Es la idea de que conviene evitar el daño al ambiente antes de que ocurra, cuando ya se conocen sus riesgos.
-- **[procedimiento sancionatorio ambiental](../../docs/glosarios/letra-p.md):** Proceso administrativo en que se investiga si una empresa incumplió y se decide su castigo.
-- **[programa de cumplimiento](../../docs/glosarios/letra-p.md):** Es un plan que presenta una empresa infractora para corregir sus incumplimientos y evitar una sanción.
-- **[reciclaje](../../docs/glosarios/letra-r.md):** Convertir desechos en materiales para volver a usarlos.
-- **[reclamación ambiental](../../docs/glosarios/letra-r.md):** Reclamo ante un tribunal especializado contra actos de la autoridad ambiental.
-- **[relave](../../docs/glosarios/letra-r.md):** Residuo líquido o pastoso que queda tras procesar el mineral.
-- **[residuo](../../docs/glosarios/letra-r.md):** Lo que se desecha después de usar algo.
-- **[resolución de calificación ambiental](../../docs/glosarios/letra-r.md):** Es la decisión oficial que aprueba o rechaza un proyecto desde el punto de vista ambiental.
-- **[responsabilidad extendida del productor](../../docs/glosarios/letra-r.md):** Obliga a fabricantes e importadores a hacerse cargo de los residuos que generan sus productos cuando se descartan.
-- **[revisión de la resolución de calificación](../../docs/glosarios/letra-r.md):** Posibilidad de que la autoridad modifique una aprobación ambiental si cambian las circunstancias previstas.
-- **[sanción administrativa ambiental](../../docs/glosarios/letra-s.md):** Castigo que impone la Superintendencia a quien incumple una exigencia ambiental.
-- **[santuario de la naturaleza](../../docs/glosarios/letra-s.md):** Lugar protegido por su valor científico o natural.
-- **[Servicio de Evaluación Ambiental](../../docs/glosarios/letra-s.md):** Es el organismo público que revisa los proyectos para decidir si pueden hacerse y bajo qué condiciones ambientales.
-- **[Sistema de Evaluación de Impacto Ambiental](../../docs/glosarios/letra-s.md):** Es el trámite en que se revisan los efectos ambientales de un proyecto antes de que pueda ejecutarse.
-- **[Superintendencia del Medio Ambiente](../../docs/glosarios/letra-s.md):** Es el organismo que vigila que las empresas cumplan sus compromisos ambientales y las sanciona si no lo hacen.
-- **[tenencia responsable](../../docs/glosarios/letra-t.md):** Obligación de cuidar bien a un animal de compañía y evitar que dañe a otros.
-- **[titular del proyecto](../../docs/glosarios/letra-t.md):** Persona o empresa que quiere realizar una obra o actividad y que debe pedir los permisos ambientales.
-- **[tribunal ambiental](../../docs/glosarios/letra-t.md):** Es un tribunal especializado que resuelve conflictos ambientales.
-- **[zona de interés turístico](../../docs/glosarios/letra-z.md):** Territorio declarado de valor para el turismo.
-- **[zona de sacrificio](../../docs/glosarios/letra-z.md):** Territorio donde se concentran muchas industrias contaminantes y la población sufre sus efectos.
-- **[zona latente](../../docs/glosarios/letra-z.md):** Es un territorio donde la contaminación está cerca del límite pero todavía no lo supera.
-- **[zona saturada](../../docs/glosarios/letra-z.md):** Lugar donde la contaminación supera lo permitido por la norma de calidad ambiental.
+- **[activo](../../docs/glosarios/letra-a.md):** Todo lo que una empresa posee y tiene valor, como dinero, bienes y derechos.
+- **[amortización](../../docs/glosarios/letra-a.md):** Reducción gradual de una deuda con pagos, o reparto del costo de un bien intangible en el tiempo.
+- **[análisis forense financiero](../../docs/glosarios/letra-a.md):** Rastreo de movimientos de dinero para descubrir fraudes o pérdidas, usable como prueba.
+- **[apalancamiento financiero](../../docs/glosarios/letra-a.md):** Uso de deuda para financiar un negocio y aumentar lo que podría ganar, a costa de más riesgo.
+- **[auditoría externa](../../docs/glosarios/letra-a.md):** Revisión independiente de las cuentas de una empresa.
+- **[auditoría interna](../../docs/glosarios/letra-a.md):** Revisión que una empresa hace de sus propios procesos para detectar fallas.
+- **[balance general](../../docs/glosarios/letra-b.md):** Foto de lo que tiene y lo que debe una empresa en un momento dado.
+- **[contabilidad tributaria](../../docs/glosarios/letra-c.md):** Registros de la empresa que sirven para calcular y justificar los impuestos que paga.
+- **[control interno](../../docs/glosarios/letra-c.md):** Procedimientos de una empresa para evitar errores y fraudes y cuidar sus recursos.
+- **[costo de capital](../../docs/glosarios/letra-c.md):** Lo que le cuesta a una empresa financiarse con deuda o con aportes de sus dueños.
+- **[depreciación](../../docs/glosarios/letra-d.md):** Pérdida de valor de un bien físico por el uso o el paso del tiempo.
+- **[estado de resultados](../../docs/glosarios/letra-e.md):** Documento que muestra cuánto ganó o perdió una empresa en un período.
+- **[estados financieros](../../docs/glosarios/letra-e.md):** Informes que muestran la situación y los resultados de una empresa.
+- **[flujo de caja descontado](../../docs/glosarios/letra-f.md):** Método para valorar un negocio sumando el valor actual de lo que se espera que genere.
+- **[flujo de efectivo](../../docs/glosarios/letra-f.md):** Registro de cuánto dinero entró y salió de una empresa en un período.
+- **[fraude contable](../../docs/glosarios/letra-f.md):** Falsear los registros de una empresa para engañar sobre su situación real.
+- **[indicador financiero](../../docs/glosarios/letra-i.md):** Cifra calculada con los estados financieros para entender cómo anda una empresa.
+- **[interés compuesto](../../docs/glosarios/letra-i.md):** Interés que se calcula sobre el capital más los intereses ya acumulados.
+- **[liquidez](../../docs/glosarios/letra-l.md):** Facilidad con que una empresa puede pagar sus deudas de corto plazo.
+- **[lucro cesante](../../docs/glosarios/letra-l.md):** La ganancia que alguien dejó de recibir por culpa de un daño.
+- **[normas internacionales de información financiera](../../docs/glosarios/letra-n.md):** Reglas contables comunes que usan muchos países para que los estados financieros sean comparables.
+- **[opinión de auditoría](../../docs/glosarios/letra-o.md):** Conclusión final del auditor sobre si los estados financieros son confiables.
+- **[pasivo](../../docs/glosarios/letra-p.md):** Todas las deudas y obligaciones que una empresa debe pagar.
+- **[patrimonio contable](../../docs/glosarios/letra-p.md):** Lo que realmente le queda a los dueños de la empresa después de pagar todas sus deudas.
+- **[peritaje contable](../../docs/glosarios/letra-p.md):** Informe de un experto en contabilidad que ayuda al juez a entender cuentas y cifras.
+- **[provisión](../../docs/glosarios/letra-p.md):** Dinero que la empresa aparta en sus cuentas por una deuda probable pero aún incierta.
+- **[rastreo de fondos](../../docs/glosarios/letra-r.md):** Seguimiento del camino que sigue el dinero entre cuentas para saber de dónde viene y a dónde fue.
+- **[solvencia](../../docs/glosarios/letra-s.md):** Capacidad de una empresa para pagar todas sus deudas a largo plazo.
+- **[tasa de descuento](../../docs/glosarios/letra-t.md):** Porcentaje usado para calcular cuánto vale hoy un dinero que se recibirá en el futuro.
+- **[utilidad](../../docs/glosarios/letra-u.md):** Ganancia que queda a una empresa después de restar todos sus costos y gastos.
+- **[valor actual](../../docs/glosarios/letra-v.md):** Lo que vale hoy una suma de dinero que se recibirá más adelante.
+- **[valor del dinero en el tiempo](../../docs/glosarios/letra-v.md):** Una suma hoy vale más que la misma suma en el futuro.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 58-19. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 58-20, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 58-13. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 58-14, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Ambiental](../../rutas/ambiental.md)
-- [Pueblos indígenas y derechos de grupos](../../rutas/pueblos-indigenas.md)
-- [Recursos naturales, pesca y mar](../../rutas/recursos-naturales-pesca.md)
-- [Abogado de superintendencias y reguladores](../../rutas/regulador-sectorial.md)
+- [Corporativo y M&A](../../rutas/corporativo.md)
+- [Compliance y derecho penal económico](../../rutas/compliance.md)
+- [Tributario](../../rutas/tributario.md)
+- [Perito judicial](../../rutas/perito.md)
+- [Abogado interno de empresa](../../rutas/abogado-in-house.md)
+- [Liquidador, veedor y asesor concursal](../../rutas/liquidador-concursal.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

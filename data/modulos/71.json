@@ -1,95 +1,90 @@
 {
- "de_que_trata": "Este módulo estudia cómo el Derecho trata los crímenes más graves, los que ofenden a toda la humanidad, y cómo se cooperan los Estados para perseguir delitos que cruzan fronteras. Se parte por el origen del derecho penal internacional, desde los tribunales creados para casos concretos hasta la Corte Penal Internacional y su estatuto, y se revisan los crímenes de su competencia: genocidio, lesa humanidad, guerra y agresión.\n\nSe explica quién responde (la persona, y también el superior que no evitó los hechos), cómo funciona la complementariedad, según la cual la Corte actúa solo si el Estado no quiere o no puede juzgar, y qué es la jurisdicción universal. A continuación se ve la cooperación: la entrega de personas a la Corte, la extradición, la asistencia penal mutua y la concurrencia de jurisdicciones con el principio de no ser juzgado dos veces por lo mismo. Una segunda parte estudia el derecho internacional humanitario: los Convenios de Ginebra, sus principios y la protección de civiles, heridos y prisioneros.\n\nLa tercera parte vuelve a Chile: el marco de la ley chilena sobre crímenes de lesa humanidad y genocidio, la justicia transicional, la memoria, la verdad y las reparaciones. Cierra con la práctica de audiencias ante la Corte Penal Internacional, el procedimiento de extradición y un caso FICTICIO sobre admisibilidad. Es una materia sensible: se estudia con rigor, sin casos reales y sin datos personales.",
- "por_que_aqui": "Este módulo viene después del derecho internacional público, del que toma la idea de Estado, tratado y responsabilidad, y del derecho internacional privado, que le enseñó la cooperación judicial. Aquí la cooperación se vuelve penal: perseguir personas y no solo resolver conflictos civiles.\n\nDa por sabidos los principios del Derecho penal general, como legalidad y culpabilidad, y las garantías del debido proceso, que se estudian en el bloque penal. Se apoya también en los módulos de derechos humanos, porque muchos crímenes aquí tratados son violaciones graves de derechos fundamentales.\n\nHabilita el módulo de comercio y arbitraje, que trata las relaciones económicas entre Estados y empresas, y los módulos de práctica y de materias especiales, como defensa nacional y derecho militar, que usan el derecho humanitario. Está en este punto de la ruta porque exige tanto la teoría general de tratados como la sensibilidad por las garantías de las personas acusadas.",
- "antes_de_empezar": "Se recomienda haber visto los principios del Derecho penal y el concepto de debido proceso. No se necesita conocimiento militar ni de historia contemporánea; las clases dan el contexto mínimo. Sí conviene preparación emocional, pues se tratan hechos graves; se estudia siempre con lenguaje técnico y respeto a las víctimas.\n\nHábitos propios del módulo: separar con claridad el delito de la persona que lo comete de la responsabilidad del Estado; distinguir la Corte Penal Internacional de la Corte Internacional de Justicia; y no atribuir a un caso real un hecho que no se pueda verificar en fuente oficial. Los casos son FICTICIOS y sin datos personales.\n\nCada referencia a la ley chilena sobre estos crímenes se verifica en la fuente oficial al desarrollar la clase; no se cita número alguno de memoria.",
+ "de_que_trata": "Este módulo explica cómo el mundo protege los derechos humanos a través de las Naciones Unidas. Parte por la pregunta más básica, qué son los derechos humanos y por qué se dicen universales, y avanza hacia las herramientas concretas: los grandes pactos, las convenciones sobre temas específicos, los comités que vigilan su cumplimiento y los caminos que tiene una persona para denunciar una violación.\n\nPrimero se estudia el origen histórico, desde la Declaración Universal posterior a la Segunda Guerra Mundial, y los dos pactos que la desarrollaron: uno de derechos civiles y políticos y otro de derechos económicos, sociales y culturales. Luego se comparan las convenciones sobre tortura, discriminación racial, mujer, niñez, migrantes, refugiados, apátridas y personas con discapacidad. La segunda parte pasa a los mecanismos: los comités de tratados, sus observaciones generales, las comunicaciones individuales, el Consejo de Derechos Humanos con su examen periódico universal, y los relatores especiales.\n\nLa tercera parte baja a la práctica chilena: cómo se incorporan los tratados al Derecho interno, cómo lee un abogado los informes periódicos de Chile y las recomendaciones recibidas, qué dicen los principios sobre empresas y derechos humanos y cómo funciona la litigación estratégica de interés público. Una clase final compara con el sistema europeo y otros regionales. Quien termina sabe a qué órgano acudir, con qué efecto y con qué límites, sin confundir una recomendación con una sentencia.",
+ "por_que_aqui": "Este módulo inaugura el bloque internacional y comparado. Antes que el sistema interamericano, que se estudia en el módulo siguiente, conviene conocer el sistema universal, porque es el marco general en el que los regionales se ubican y del que toman muchos conceptos. Aquí se aprende el vocabulario común: tratado, comité, observación general, examen periódico, dictamen.\n\nDa por sabidas las nociones de Derecho constitucional sobre derechos fundamentales y la idea de jerarquía de normas. No supone haber estudiado Derecho internacional público, aunque el módulo sobre derecho internacional público y tratados, que viene después, profundiza lo que aquí solo se usa: cómo se celebra, se interpreta y se termina un tratado.\n\nHabilita tres cosas: leer con criterio el sistema interamericano, entender cómo Chile responde ante organismos internacionales, y preparar causas de interés público en las que se combinan vías internas e internacionales. Por eso va primero: sin el mapa universal, los sistemas regionales parecen piezas sueltas.",
+ "antes_de_empezar": "Conviene saber qué es un derecho fundamental y cómo se protege dentro de un país, por ejemplo mediante acciones constitucionales. No se necesita dominar historia ni inglés, aunque muchos documentos de la ONU están también en español en sus sitios oficiales.\n\nEl hábito más útil en este módulo es distinguir con cuidado el tipo de acto internacional que se está leyendo: un tratado obliga, una observación general interpreta, una recomendación orienta, un dictamen individual tiene un valor propio que se discute. Anota siempre de qué clase de documento se trata antes de citarlo.\n\nOtro hábito: nunca atribuyas a un tratado lo que no dice. Cada vez que una clase mencione una regla de incorporación en Chile o el estado de ratificación de un tratado, se verifica en la fuente oficial al desarrollar la clase, con fecha de consulta.",
  "conceptos_clave": [
   {
-   "titulo": "Complementariedad",
-   "texto": "La Corte Penal Internacional solo actúa cuando el Estado no quiere o no puede investigar. Es como un médico de urgencia: interviene si el servicio local no responde."
+   "titulo": "Universalidad",
+   "texto": "Los derechos humanos se atribuyen a toda persona por ser persona, no por pertenecer a un país. Es como la regla de que a todo paciente se le debe atender con dignidad sin importar de dónde venga: la regla no depende de la nacionalidad."
   },
   {
-   "titulo": "Jurisdicción universal",
-   "texto": "Permite a un Estado juzgar ciertos crímenes graves sin importar dónde ocurrieron ni la nacionalidad. Se basa en que esos crímenes afectan a todos, y su uso tiene límites y requisitos."
+   "titulo": "Obligaciones inmediatas y progresivas",
+   "texto": "Algunos derechos exigen cumplimiento inmediato, como no torturar; otros, como la vivienda, se logran de modo gradual con el máximo de recursos disponibles. Distinguirlos evita decir que el Estado 'incumplió' por no haber logrado todo de golpe."
   },
   {
-   "titulo": "Responsabilidad del superior",
-   "texto": "Un jefe puede responder por crímenes de sus subordinados si sabía o debía saber y no los previno ni sancionó. Ejemplo FICTICIO: un comandante que conoce abusos y no hace nada."
+   "titulo": "Comités y observaciones generales",
+   "texto": "Cada gran tratado tiene un comité de personas expertas que vigila su cumplimiento y publica interpretaciones. Su peso es persuasivo e interpretativo; se citan con prudencia, indicando qué comité y qué documento."
   },
   {
-   "titulo": "Derecho internacional humanitario",
-   "texto": "Es el conjunto de reglas para limitar el daño de los conflictos armados: distinguir civiles de combatientes, no atacar a heridos, tratar con humanidad a prisioneros."
+   "titulo": "Comunicación individual",
+   "texto": "Es la denuncia de una persona ante un comité por una violación, tras agotar los recursos internos, cuando el Estado aceptó ese mecanismo. Ejemplo FICTICIO: una persona sin respuesta de los tribunales de su país acude al comité del tratado correspondiente."
   },
   {
-   "titulo": "Justicia transicional",
-   "texto": "Son los mecanismos con que una sociedad enfrenta violaciones masivas del pasado: verdad, justicia, reparación y garantías de no repetición."
+   "titulo": "Examen periódico universal",
+   "texto": "Es una revisión en que los Estados evalúan entre sí la situación de derechos humanos de cada país. Funciona como una auditoría entre pares: produce recomendaciones, no sentencias."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Confundir la Corte Penal Internacional con la Corte Internacional de Justicia.",
-   "correccion": "La primera juzga a personas por crímenes; la segunda resuelve controversias entre Estados."
+   "error": "Tratar toda recomendación internacional como si fuera una sentencia obligatoria.",
+   "correccion": "Se distingue entre tratado, dictamen, observación general y recomendación; cada uno tiene un valor distinto y se cita como tal."
   },
   {
-   "error": "Creer que la Corte Penal Internacional reemplaza a los tribunales nacionales.",
-   "correccion": "Actúa por complementariedad, solo si el Estado no investiga ni juzga de verdad."
+   "error": "Creer que todos los derechos humanos se exigen igual y al mismo tiempo.",
+   "correccion": "Hay obligaciones inmediatas y obligaciones de cumplimiento progresivo; hay que identificar cuál es la que se invoca."
   },
   {
-   "error": "Pensar que las reglas de la guerra solo obligan a los ejércitos de los Estados.",
-   "correccion": "El derecho humanitario obliga a todas las partes de un conflicto armado."
+   "error": "Confundir el sistema universal con el interamericano.",
+   "correccion": "Son sistemas distintos, con órganos distintos; el universal es de la ONU y el interamericano de la OEA, y se estudia en otro módulo."
   },
   {
-   "error": "Entender la extradición como un trámite automático.",
-   "correccion": "Hay una audiencia, una decisión y requisitos; la clase enseña el procedimiento y sus garantías."
+   "error": "Olvidar el agotamiento de los recursos internos.",
+   "correccion": "Para acudir a un comité se exigen requisitos, entre ellos haber intentado las vías internas; la clase enseña a revisarlos antes."
   },
   {
-   "error": "Mezclar verdad histórica con prueba judicial.",
-   "correccion": "Las comisiones de verdad y los tribunales tienen funciones y estándares distintos."
+   "error": "Afirmar que Chile obedece un tratado sin revisar cómo se incorporó.",
+   "correccion": "Se verifica el procedimiento de incorporación y la vigencia en la fuente oficial al desarrollar la clase."
   },
   {
-   "error": "Usar casos reales sin verificar fuentes oficiales.",
-   "correccion": "Aquí se trabaja con casos FICTICIOS y las citas reales se comprueban en el sitio del organismo."
+   "error": "Usar la litigación estratégica como si fuera cualquier demanda.",
+   "correccion": "Busca cambiar una situación general; exige elegir bien el caso, los aliados y respetar los límites éticos y los intereses de la persona afectada."
   }
  ],
  "al_terminar": [
-  "distinguirás los cuatro crímenes de competencia de la Corte Penal Internacional",
-  "explicarás la responsabilidad del superior y la complementariedad",
-  "comprenderás cómo se coopera con la Corte y cómo funciona la extradición",
-  "aplicarás los principios básicos del derecho humanitario a una situación FICTICIA",
-  "describirás los mecanismos de justicia transicional en Chile",
-  "reconocerás las etapas de una audiencia ante la Corte Penal Internacional",
-  "resolverás un caso sobre admisibilidad con método"
+  "explicarás qué son los derechos humanos y por qué se dicen universales",
+  "distinguirás los dos grandes pactos y las convenciones temáticas, y elegirás el tratado aplicable a un caso",
+  "diferenciarás el valor de un tratado, una observación general, un dictamen y una recomendación",
+  "describirás cómo una persona presenta una comunicación individual ante un comité y qué efecto tiene",
+  "leerás los informes de Chile y las recomendaciones recibidas con sentido crítico",
+  "explicarás cómo se incorporan los tratados de derechos humanos al Derecho chileno",
+  "reconocerás los límites y las posibilidades de la litigación estratégica de interés público"
  ],
- "como_estudiar": "Ordena el estudio en cuatro etapas: crímenes y responsabilidad, cooperación y extradición, derecho humanitario, y justicia transicional en Chile. Después de cada etapa, escribe una ficha con el concepto, un ejemplo FICTICIO y el organismo que interviene.\n\nResuelve el caso FICTICIO de admisibilidad con una tabla de seis columnas: hechos, crimen alegado, Estado competente, investigación local, requisito de gravedad y conclusión. En el laboratorio adversarial detecta errores en una respuesta de IA que confunda los dos tribunales. La evaluación aplicada pide decidir si corresponde extraditar o investigar localmente. Cierra con la lista de convenios y normas que debes verificar por vigencia.",
+ "como_estudiar": "Haz el módulo en tres vueltas. Primera: fundamentos, historia y pactos, con un cuadro que compare derechos civiles y derechos sociales. Segunda: convenciones temáticas, comités y mecanismos de denuncia, con una tabla que diga quién vigila qué y qué efecto tiene su decisión. Tercera: Chile, empresas, litigación estratégica y sistemas regionales.\n\nPara cada clase redacta un caso FICTICIO de cinco líneas y decide qué tratado y qué órgano corresponden. En el laboratorio adversarial pide a una IA que cite una observación general y comprueba si existe en el sitio oficial; si no aparece, descártala. La evaluación aplicada propone una situación con migrantes o con una empresa: justifica la vía elegida. Cierra con la lista de documentos que debes revisar por vigencia.",
  "fuentes": [
   {
-   "nombre": "Corte Penal Internacional",
-   "descripcion": "Estatuto, procedimiento y decisiones",
-   "url": "https://www.icc-cpi.int"
-  },
-  {
    "nombre": "Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos",
-   "descripcion": "Justicia transicional y estándares de derechos humanos; las fuentes del derecho humanitario se verifican al desarrollar la clase",
+   "descripcion": "Tratados, comités, examen periódico y relatores",
    "url": "https://www.ohchr.org"
   },
   {
    "nombre": "Ministerio de Relaciones Exteriores",
-   "descripcion": "Tratados y cooperación penal",
+   "descripcion": "Estado de los tratados ratificados por Chile",
    "url": "https://www.minrel.gob.cl"
   },
   {
-   "nombre": "Ministerio Público",
-   "descripcion": "Persecución penal y cooperación internacional",
-   "url": "https://www.fiscaliadechile.cl"
-  },
-  {
    "nombre": "Instituto Nacional de Derechos Humanos",
-   "descripcion": "Memoria, verdad y reparación en Chile",
+   "descripcion": "Informes y seguimiento de recomendaciones en Chile",
    "url": "https://www.indh.cl"
   },
   {
-   "nombre": "Comité Internacional de la Cruz Roja",
-   "descripcion": "Fuente de referencia sobre derecho internacional humanitario.",
-   "url": "https://www.icrc.org"
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Texto de la Constitución y de los tratados vigentes",
+   "url": "https://www.bcn.cl"
+  },
+  {
+   "nombre": "Organización de los Estados Americanos",
+   "descripcion": "Contraste con el sistema regional",
+   "url": "https://www.oas.org"
   }
  ]
 }

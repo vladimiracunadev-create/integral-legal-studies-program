@@ -23,7 +23,7 @@ TIPOS_FIGURA = ("flujo", "comparacion", "jerarquia", "mapa", "linea")
 
 
 def ruta_clase(codigo):
-    return CARPETA / codigo[:2] / f"{codigo}.md"
+    return CARPETA / codigo.split("-")[0] / f"{codigo}.md"
 
 
 def escritas(filas=None):
@@ -242,7 +242,7 @@ def validar(err, codigos=None):
     hechas = escritas(filas)
     validos = {f["clase"] for f in filas}
     for p in CARPETA.rglob("*.md"):
-        if p.stem not in validos or p.parent.name != p.stem[:2]:
+        if p.stem not in validos or p.parent.name != p.stem.split("-")[0]:
             err.append(f"clase {p.stem}: el archivo no corresponde a ninguna clase del plan")
     for f in hechas:
         if codigos is None or f["clase"] in codigos:

@@ -34,7 +34,7 @@ def validar(ids=None, err=None):
         for m in r["modulos"]:
             if f"modulo-{m:02d}.md" not in t:
                 err.append(f"{pre}: no enlaza el módulo núcleo {m:02d}")
-        for m in re.finditer(r"\[(\d{2}-\d{2}) · ([^\]]+)\]\(([^)]*modulo-(\d+)\.md[^)]*)\)", t):
+        for m in re.finditer(r"\[(\d{2,3}-\d{2}) · ([^\]]+)\]\(([^)]*modulo-(\d+)\.md[^)]*)\)", t):
             n, titulo, _, mod = m[1], m[2].strip(), m[3], int(m[4])
             f = filas.get(n)
             if not f:

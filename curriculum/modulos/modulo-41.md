@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 41 · Crimen organizado y delitos complejos
+# Módulo 41 · Criminalística y cadena de custodia
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,143 +16,149 @@
 
 ![Módulo 41](../../assets/modulos/modulo-41.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 16 clases (13 de contenido y 3 de cierre) · Clases 41-01–41-16 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 18 clases (15 de contenido y 3 de cierre) · Clases 41-01–41-18 · Jurisdicción principal: Chile
 
 [← Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 42 →](modulo-42.md)
 
 ## 🎯 Objetivo
 
-Analizar las estructuras criminales y los instrumentos jurídicos para su persecución.
+Aplicar los principios de la criminalística en la escena del delito y asegurar la integridad de la evidencia.
 
 ## 📖 De qué trata
 
-Estudia el crimen organizado y los delitos complejos: asociaciones criminales, tráficos, terrorismo, técnicas especiales de investigación, colaboración eficaz, protección de testigos, decomiso y cooperación internacional. Sirve para entender cómo se investigan y sancionan estructuras criminales.
+Introduce la criminalística: el sitio del suceso, la fijación y levantamiento de evidencias, la cadena de custodia y las principales pericias, como huellas, balística y documentos. Sirve para entender cómo nace una evidencia y qué valor probatorio tiene.
 
-El crimen organizado plantea un problema para el Derecho: los delitos ya no son hechos aislados, sino parte de estructuras que se mueven entre países, ocultan dinero y reclutan personas. Este módulo empieza por el concepto y las características de esas organizaciones, y por la asociación ilícita y su tratamiento penal. Luego recorre los fenómenos más importantes: tráfico de estupefacientes, tráfico de migrantes y trata de personas, tráfico de armas, y terrorismo.
+Este módulo explica cómo nace una evidencia. Parte del principio de intercambio, la idea de que todo contacto deja una huella, y sigue el recorrido de un sitio del suceso FICTICIO: se llega, se protege y se aísla la escena, se observa y se fija con fotografía y plano, se buscan, levantan y embalan las evidencias y se documenta cada paso en la cadena de custodia.
 
-La segunda parte muestra los instrumentos para enfrentarlos. Las técnicas especiales de investigación, la colaboración eficaz o delación compensada, la protección de testigos y personas en riesgo y el decomiso de bienes buscan desarticular estructuras y cortar su financiamiento. Cada herramienta se estudia con sus ventajas y sus riesgos para los derechos de las personas investigadas.
+La segunda parte presenta las pericias más comunes. La dactiloscopía enseña qué es una huella y qué permite concluir. La balística forense relaciona armas, proyectiles y vainillas. La grafotecnia compara escrituras y documentos dubitados. Las huellas de calzado y las marcas de herramientas, las fibras, los pelos y otras trazas muestran cómo evidencias pequeñas pueden ser valiosas. Incendios, explosiones y accidentes de tránsito requieren además reconstrucción de origen y secuencia.
 
-La tercera parte sube al ámbito internacional: cooperación penal y asistencia mutua, convenciones internacionales y cooperación policial a través de Interpol y redes de enlace, que se diferencia de la asistencia judicial formal. Todo con ejemplos FICTICIOS.
+La tercera parte cierra el circuito jurídico: cómo se escribe un informe pericial, qué valor probatorio tiene y cómo se obtiene y analiza una prueba audiovisual de forma lícita. Todo está pensado para que una persona de Derecho entienda el lenguaje del perito, sepa qué preguntarle y pueda detectar cuándo una cadena de custodia tiene un hueco.
 
-Quien estudia el módulo aprende a mirar un caso complejo como una red de delitos, personas, bienes y fronteras, y a elegir la herramienta jurídica adecuada para cada parte.
+No se forma al lector como técnico de laboratorio: se le enseña a leer y cuestionar una pericia con criterio.
 
 ![Recorrido de las clases del módulo 41](../../assets/modulos/modulo-41-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo viene después de Proceso penal y de Policías e investigación criminal, porque las técnicas especiales solo se entienden sabiendo el control judicial de las diligencias y las reglas de prueba. Por eso tiene esos dos prerrequisitos y es de los módulos avanzados del bloque de penal.
+El módulo sigue a Policías e investigación criminal porque la criminalística es el trabajo técnico que respalda esa investigación: quien aprende primero cómo actúa la policía entiende después por qué importa la preservación de la escena. Presupone también el mapa del proceso penal, para saber dónde se discute la admisibilidad de una evidencia.
 
-Se conecta con Derecho penal especial, que ofrece los tipos básicos de droga y armas; con Delitos económicos, corrupción, lavado de activos y compliance, que sigue el dinero de la criminalidad organizada; y con Ciberdelitos, OSINT y forensia digital, que añade la dimensión digital. También se conecta con el Bloque G, donde Derecho penal internacional y derecho humanitario y Derecho internacional privado y cooperación judicial amplían la cooperación entre Estados.
+Dialoga con Medicina legal y ciencias forenses, que continúa con la evidencia biológica, y es base de Ciberdelitos, OSINT y forensia digital, que traslada la lógica de cadena de custodia al ámbito digital. Nutre además la litigación: en Litigación penal y juicio oral se examina a peritos, y para eso hay que saber qué hizo cada uno.
 
-Su rasgo propio es unir tres miradas sobre un mismo caso: lo penal (qué delito hay), lo procesal (con qué herramienta se investiga) y lo internacional (cómo se obtiene prueba o bienes fuera del país).
+El aporte que lo distingue es la mirada de quien lee una pericia sin ser perito: una evidencia sin custodia documentada pierde fuerza aunque sea científicamente sólida, y este módulo enseña a ver ese hueco.
 
 ## 🧰 Antes de empezar
 
-Conviene dominar el esquema del proceso penal, las medidas cautelares y la noción de prueba ilícita, porque en este tema son centrales. No se necesitan conocimientos policiales ni de inteligencia.
+No hace falta formación científica. Basta con curiosidad por los procesos y disposición a trabajar con listas de verificación. Conviene haber estudiado la prueba ilícita en el módulo procesal y tener claro qué es un perito.
 
-Para cada figura (colaboración eficaz, decomiso, protección de testigos), registra qué problema resuelve, qué derecho tensiona y quién la controla. Cuando una clase hable de convenciones internacionales, ubícalas por su nombre oficial en el sitio del organismo correspondiente; no se trabaja con números de normas en este material.
+Para cada tipo de evidencia, completa una ficha con cuatro datos: cómo se encuentra, cómo se protege, qué pericia se solicita y qué puede o no concluir. No inventes protocolos: si una clase cita una guía institucional, ubícala en la fuente oficial del organismo y registra fecha de consulta. Los casos son FICTICIOS y no incluyen datos personales.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-41-01"></a>
-- **41-01 · Concepto y características del crimen organizado** — Explica qué distingue a una organización criminal de un delito cometido en grupo: estructura, permanencia, finalidad económica y capacidad de ocultamiento. Sirve para entender por qué estos casos exigen herramientas especiales.  
-  <sub>[← 40-18](modulo-40.md#clase-40-18) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [41-02 →](#clase-41-02)</sub>
+- **41-01 · Fundamentos de la criminalística y principio de intercambio** — Explica la idea de que todo contacto deja rastros y cómo ese principio sostiene el trabajo de la criminalística. Enseña a distinguir entre el rastro, la evidencia y la conclusión que un perito puede sacar de ella.  
+  <sub>[← 40-21](modulo-40.md#clase-40-21) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [41-02 →](#clase-41-02)</sub>
 <a id="clase-41-02"></a>
-- **41-02 · Asociación ilícita y organizaciones criminales** — Explica cuándo el solo acuerdo estable para cometer delitos constituye una figura penal propia y en qué se diferencia de la coautoría de un delito concreto. Enseña cómo se prueba la pertenencia a una organización sin presumirla.  
+- **41-02 · Protocolo de actuación en el sitio del suceso** — Enseña la secuencia ordenada con que se llega a un sitio del suceso FICTICIO: quién entra primero, qué se hace antes de tocar nada y cómo se dejan registrados los pasos. Sirve para entender por qué el orden evita perder o contaminar evidencia.  
   <sub>[← 41-01](#clase-41-01) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [41-03 →](#clase-41-03)</sub>
 <a id="clase-41-03"></a>
-- **41-03 · Tráfico ilícito de estupefacientes y sustancias psicotrópicas** — Explica cómo se describe y se sanciona el tráfico de drogas, desde la producción hasta la venta, y cómo se distingue de figuras menores como el consumo o el porte. Se estudian los grados de participación y la discusión sobre la proporcionalidad de las penas, que se verifican en la fuente oficial al desarrollar la clase.  
+- **41-03 · Protección y aislamiento de la escena** — Explica cómo se delimita, se resguarda y se controla el acceso a la escena para que nadie altere lo que hay en ella. Enseña a reconocer los errores típicos, como pisar una huella o mover un objeto, y por qué pueden restar valor a la prueba.  
   <sub>[← 41-02](#clase-41-02) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [41-04 →](#clase-41-04)</sub>
 <a id="clase-41-04"></a>
-- **41-04 · Tráfico de migrantes y trata de personas** — Distingue el tráfico de migrantes, que es el traslado ilegal de personas a cambio de un beneficio, de la trata, que busca explotar a la víctima. Enseña a identificar con un caso FICTICIO si hay consentimiento, explotación o engaño, y por qué esa diferencia cambia el trato a la víctima.  
+- **41-04 · Observación, fijación fotográfica y planimétrica** — Enseña a registrar la escena antes de intervenirla: fotografías generales y de detalle, croquis y planos con medidas. Compara qué aporta cada forma de registro y por qué ninguna reemplaza a las otras.  
   <sub>[← 41-03](#clase-41-03) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [41-05 →](#clase-41-05)</sub>
 <a id="clase-41-05"></a>
-- **41-05 · Tráfico de armas y delitos conexos** — Explica cómo se regulan la fabricación, la circulación y el comercio ilícito de armas y qué delitos suelen acompañarlo. Enseña a seguir la ruta de un arma desde su origen hasta su uso en otros delitos.  
+- **41-05 · Búsqueda, levantamiento y embalaje de evidencias** — Explica cómo se decide qué buscar y en qué orden, cómo se levanta cada evidencia con la técnica adecuada y cómo se embala para que llegue intacta al laboratorio. Muestra con un ejemplo FICTICIO cómo un mal embalaje echa a perder un buen hallazgo.  
   <sub>[← 41-04](#clase-41-04) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [41-06 →](#clase-41-06)</sub>
 <a id="clase-41-06"></a>
-- **41-06 · Terrorismo y su tratamiento penal** — Explica por qué el terrorismo tiene un tratamiento penal propio, qué exige para que un hecho se considere terrorista y qué discusión suscita su definición. Enseña a distinguirlo de la delincuencia común y a revisar las garantías que se mantienen.  
+- **41-06 · Cadena de custodia y su documentación** — Explica qué es la cadena de custodia, quién interviene en cada eslabón y qué registros prueban que la evidencia es la misma de principio a fin. Enseña a detectar un hueco en la documentación y qué consecuencias puede tener en el juicio.  
   <sub>[← 41-05](#clase-41-05) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [41-07 →](#clase-41-07)</sub>
 <a id="clase-41-07"></a>
-- **41-07 · Técnicas especiales de investigación** — Presenta herramientas como la entrega vigilada, el agente encubierto o la interceptación de comunicaciones y por qué requieren autorización y control. Enseña a verificar que cada una se aplique con los requisitos legales y a qué riesgo se expone la prueba si no se cumplen.  
+- **41-07 · Dactiloscopía y huellas dactilares** — Explica qué es una huella dactilar, cómo se revela y se compara con otra y qué puede y qué no puede concluir un perito a partir de ella. Enseña a no confundir una coincidencia con la identificación de una persona.  
   <sub>[← 41-06](#clase-41-06) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [41-08 →](#clase-41-08)</sub>
 <a id="clase-41-08"></a>
-- **41-08 · Colaboración eficaz y delación compensada** — Explica cómo una persona que participó en un delito puede obtener beneficios penales si entrega información útil para esclarecer a la organización. Con un caso FICTICIO muestra el dilema entre el interés público y la desconfianza que genera un relato interesado.  
+- **41-08 · Balística forense** — Explica cómo se relacionan armas, proyectiles y vainillas y qué comparaciones hace el perito. Enseña a distinguir lo que la balística puede establecer, como si un proyectil salió de cierta arma, de lo que no puede, como quién disparó.  
   <sub>[← 41-07](#clase-41-07) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [41-09 →](#clase-41-09)</sub>
 <a id="clase-41-09"></a>
-- **41-09 · Protección de testigos y personas en riesgo** — Explica qué medidas existen para resguardar a testigos, víctimas y otras personas que corren peligro por colaborar con la justicia. Enseña a distinguir esas medidas de la reserva de identidad y por qué el imputado conserva su derecho a defenderse.  
+- **41-09 · Documentos dubitados y grafotecnia** — Enseña a comparar la escritura o la firma dubitada con muestras indubitadas, y a reconocer alteraciones, borrados o agregados en un documento. Aclara las limitaciones de la comparación y por qué una conclusión pericial se expresa con grados de certeza.  
   <sub>[← 41-08](#clase-41-08) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [41-10 →](#clase-41-10)</sub>
 <a id="clase-41-10"></a>
-- **41-10 · Decomiso de bienes y recuperación de activos** — Explica cómo se identifican, se aseguran y se pierden los bienes ligados a la actividad criminal y cómo se busca recuperarlos aunque estén en otro país. Enseña a distinguir las medidas sobre bienes durante el proceso de lo que se decide en la sentencia; la naturaleza jurídica del decomiso se verifica en la fuente oficial al desarrollar la clase.  
+- **41-10 · Huellas de calzado y marcas de herramientas** — Explica cómo se interpretan las improntas que dejan un zapato o una herramienta sobre una superficie y cómo se comparan con un objeto sospechoso. Enseña a distinguir coincidencia de clase y coincidencia individual.  
   <sub>[← 41-09](#clase-41-09) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [41-11 →](#clase-41-11)</sub>
 <a id="clase-41-11"></a>
-- **41-11 · Cooperación penal internacional y asistencia mutua** — Explica cómo un Estado pide ayuda a otro para obtener pruebas, notificar o extraditar, y qué rol tienen los tratados y las autoridades centrales. Enseña a seguir el camino de una solicitud y por qué toma tiempo.  
+- **41-11 · Fibras, pelos y evidencias traza** — Explica qué son los materiales de transferencia mínima, como fibras, cabellos o fragmentos de vidrio y pintura, y por qué su valor depende de cómo se recogen. Enseña que suelen orientar una investigación más que probar un hecho por sí solos.  
   <sub>[← 41-10](#clase-41-10) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [41-12 →](#clase-41-12)</sub>
 <a id="clase-41-12"></a>
-- **41-12 · Convenciones internacionales contra la delincuencia organizada** — Presenta los principales tratados que obligan a los Estados a tipificar delitos, cooperar y proteger a víctimas frente a la delincuencia organizada. Explica cómo se incorporan al derecho interno y por qué son una base para la cooperación.  
+- **41-12 · Incendios y explosiones: investigación de origen** — Explica cómo se busca el punto de origen de un incendio o una explosión a partir de patrones de daño, restos y testimonios. Enseña a diferenciar una causa accidental de una intencional y por qué esa conclusión exige cautela.  
   <sub>[← 41-11](#clase-41-11) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [41-13 →](#clase-41-13)</sub>
 <a id="clase-41-13"></a>
-- **41-13 · Cooperación policial internacional: Interpol y redes de enlace policial, distinta de la asistencia judicial mutua** — Explica cómo las policías de distintos países intercambian información por canales como Interpol o redes de enlace, de manera más rápida y menos formal que la asistencia judicial. Enseña a diferenciar lo que sirve para orientar una investigación de lo que sirve como prueba en un tribunal.  
+- **41-13 · Accidentes de tránsito y reconstrucción** — Enseña cómo se documenta el lugar de un choque o atropello y cómo se estima, a partir de huellas y daños, la dinámica del hecho. Muestra con un caso FICTICIO cómo la reconstrucción orienta la discusión sobre responsabilidades.  
   <sub>[← 41-12](#clase-41-12) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [41-14 →](#clase-41-14)</sub>
 <a id="clase-41-14"></a>
-- **41-14 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **41-14 · Informe pericial y valor probatorio de la evidencia** — Enseña a leer un informe pericial: qué método usó el perito, qué muestras analizó, qué conclusión alcanzó y con qué margen de error. Explica cómo se pondera ese informe frente a otras pruebas y qué preguntas conviene hacerle al perito.  
   <sub>[← 41-13](#clase-41-13) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [41-15 →](#clase-41-15)</sub>
 <a id="clase-41-15"></a>
-- **41-15 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **41-15 · Prueba audiovisual: obtención lícita, autenticación y análisis pericial de imágenes y videos** — Explica cómo se obtiene un video o una imagen sin vulnerar derechos, cómo se prueba que no fue alterado y qué análisis pericial permite aclarar lo que muestra. Enseña a distinguir una grabación auténtica de una editada o fuera de contexto.  
   <sub>[← 41-14](#clase-41-14) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [41-16 →](#clase-41-16)</sub>
 <a id="clase-41-16"></a>
-- **41-16 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 41-15](#clase-41-15) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [42-01 →](modulo-42.md#clase-42-01)</sub>
+- **41-16 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 41-15](#clase-41-15) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [41-17 →](#clase-41-17)</sub>
+<a id="clase-41-17"></a>
+- **41-17 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 41-16](#clase-41-16) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [41-18 →](#clase-41-18)</sub>
+<a id="clase-41-18"></a>
+- **41-18 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 41-17](#clase-41-17) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [42-01 →](modulo-42.md#clase-42-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Estructura y no solo hecho
+### Principio de intercambio
 
-La organización criminal se analiza por su estructura: roles, financiamiento, continuidad. Es como estudiar una empresa ilegal: no basta mirar una venta, hay que mirar la cadena de suministro y las cuentas.
+Cuando dos cosas entran en contacto, se transfieren rastros mutuos. Es como pisar harina y luego caminar por la casa: el piso guarda tus pasos y tus zapatos guardan harina. En un robo FICTICIO, quien entra por una ventana puede dejar fibras y llevarse restos de pintura.
 
-### Técnicas especiales de investigación
+### Preservar la escena
 
-Son medidas excepcionales, como la vigilancia, la infiltración o la entrega vigilada, que se justifican por la gravedad del delito y el riesgo de que los métodos comunes fracasen. Exigen control y proporcionalidad.
+Lo primero es proteger el sitio del suceso para que nadie altere la evidencia. Un perímetro, una bitácora de ingreso y una persona a cargo evitan contaminación. Una escena mal resguardada es una evidencia debilitada.
 
-### Colaboración eficaz
+### Cadena de custodia
 
-Una persona imputada entrega información relevante a cambio de beneficios penales. Su valor depende de que la información sea verificable y de que el beneficio se otorgue con reglas claras. Plantea tensiones: puede esclarecer casos, pero también incentivar relatos interesados.
+Es el registro de quién tuvo la evidencia, cuándo y con qué fin, desde que se levanta hasta que llega al juicio. Si hay un vacío, la defensa puede cuestionar la autenticidad. Se parece a la firma de cada persona que recibe una encomienda importante.
 
-### Decomiso y recuperación de activos
+### Dubitado e indubitado
 
-Busca privar a la organización de los bienes obtenidos del delito. Se acompaña de medidas para detectar, inmovilizar y devolver activos, a veces entre países; su naturaleza y requisitos se verifican en la fuente oficial al desarrollar la clase.
+En peritajes comparativos, el material dubitado es el de origen discutido y el indubitado es el de origen conocido. Comparar una firma dudosa con muestras auténticas ilustra esta distinción.
 
-### Cooperación internacional
+### Informe pericial y su valoración
 
-Los delitos cruzan fronteras y la investigación también. Existe la asistencia judicial formal, a través de autoridades y tratados, y la cooperación policial, más ágil pero con menos valor probatorio directo.
+El informe debe explicar método, hallazgos y conclusiones con claridad. El tribunal lo valora con sana crítica: no es verdad automática. Un buen contraexamen pregunta por la metodología, los límites y las alternativas.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Confundir asociación ilícita con cualquier delito cometido entre varias personas. | Exige una organización con cierta permanencia y finalidad delictiva. |
-| Pensar que la colaboración eficaz equivale a un indulto. | Los beneficios dependen de la utilidad y la veracidad de la información. |
-| Mezclar tráfico de migrantes con trata de personas. | Son figuras distintas: la trata implica explotación; el tráfico, el traslado ilegal; se distingue en cada caso. |
-| Suponer que Interpol puede detener personas por sí misma. | Es una red de cooperación; las detenciones las realizan las policías nacionales según su derecho. |
-| Dar por resuelto que el decomiso tiene una sola naturaleza jurídica | Su naturaleza y sus reglas se verifican en la fuente oficial; Penas y consecuencias jurídicas del delito lo trata en la clase de responsabilidad civil y comiso, y aquí interesa como herramienta para recuperar activos. |
-| Aplicar una técnica especial sin autorización cuando se requiere. | Puede anular la diligencia y la prueba obtenida. |
+| Creer que una huella o un ADN prueba por sí solo la culpabilidad. | Una pericia es un elemento de prueba; se valora con el resto y con sus propios límites. |
+| Tocar o mover objetos en la escena para «ayudar» a ordenarla. | Cualquier alteración puede contaminar; se actúa según protocolo y se documenta. |
+| Pensar que la cadena de custodia es burocracia sin consecuencias. | Su ruptura puede restar valor probatorio o impedir usar la evidencia. |
+| Asumir que toda fotografía o video es prueba válida por existir. | Debe obtenerse lícitamente, autenticarse y, si corresponde, analizarse por un perito. |
+| Copiar conclusiones de una IA sobre balística o grafotecnia. | La IA no es fuente; las conclusiones periciales vienen de profesionales y de la fuente oficial. |
+| Olvidar que la reconstrucción de un accidente o de un incendio es una hipótesis fundada. | Se presenta con sus supuestos y márgenes, no como certeza absoluta. |
 
 ## ✅ Al terminar podrás
 
-- Podrás describir las características del crimen organizado y distinguir la asociación ilícita de otras formas de intervención.
-- Podrás diferenciar tráfico de drogas, de migrantes, de armas y trata de personas.
-- Podrás explicar qué es el terrorismo desde la perspectiva penal y qué debates plantea.
-- Podrás comparar las técnicas especiales de investigación y sus controles.
-- Podrás explicar la colaboración eficaz y los riesgos de incentivos mal diseñados.
-- Podrás explicar el decomiso y la recuperación de activos.
-- Podrás distinguir asistencia judicial formal y cooperación policial internacional.
+- Podrás explicar el principio de intercambio con ejemplos FICTICIOS.
+- Podrás describir los pasos de actuación en el sitio del suceso, desde el aislamiento hasta el embalaje.
+- Podrás documentar una cadena de custodia y detectar sus vacíos.
+- Podrás explicar qué aporta cada pericia, desde dactiloscopía hasta fibras y huellas de calzado.
+- Podrás diferenciar lo que una pericia permite concluir de lo que no permite.
+- Podrás analizar un informe pericial y formular preguntas para un examen.
+- Podrás reconocer requisitos de licitud y autenticación de una prueba audiovisual.
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia en tres tandas: tipos de criminalidad, herramientas de persecución y cooperación internacional. Elabora una matriz con las columnas problema, herramienta, riesgo para derechos y control. Al terminar, aplica la matriz a un caso FICTICIO de red de tráfico con movimientos de dinero.
+Recorre el módulo como si siguieras una escena de principio a fin. Primero la escena y la custodia, luego las pericias por tipo de evidencia y, al final, el informe y la prueba audiovisual. Elabora una ficha por pericia con cuatro campos: qué evidencia necesita, cómo se toma, qué concluye y qué no puede concluir.
 
-En el laboratorio adversarial busca errores como atribuir pertenencia a una organización por apariencias, confundir tráfico de migrantes con trata o creer que una red policial puede detener por sí sola. Si una IA te resume una convención internacional, ubica su texto en el sitio oficial del organismo, porque la IA nunca es fuente. Luego haz la evaluación aplicada y la integración.
+En el laboratorio adversarial trabaja con casos FICTICIOS que tengan fallas: una bolsa sin rotular, un acta sin hora, un video sin origen claro. Para cada uno, anota qué parte de la cadena de custodia se rompe y qué argumentaría la defensa. No tomes conclusiones de balística o grafotecnia de una IA: las conclusiones periciales vienen de peritos. Resuelve la evaluación aplicada y la integración, y verifica en la fuente oficial cualquier protocolo institucional que cites.
 
 ## 🏛️ Fuentes del módulo
 
@@ -160,11 +166,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Penal y leyes sobre drogas, asociación ilícita y técnicas de investigación, con texto vigente y fecha de consulta. |
-| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Unidades especializadas en crimen organizado y cooperación internacional. |
-| [Unidad de Análisis Financiero](https://www.uaf.cl) | Inteligencia financiera sobre operaciones sospechosas, útil para entender cómo se sigue el dinero de una organización criminal. |
-| [Oficina del Alto Comisionado de la ONU para los Derechos Humanos](https://www.ohchr.org) | Estándares de derechos humanos en la persecución penal. |
-| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Tratados y cooperación internacional del Estado de Chile. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Procesal Penal y normas sobre prueba pericial y cadena de custodia, con texto vigente y fecha de consulta. |
+| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Instrucciones y documentos sobre actuación en el sitio del suceso y cadena de custodia. |
+| [Servicio Médico Legal](https://www.sml.gob.cl) | Peritajes y estándares técnicos del organismo forense. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias donde se discute la autenticidad o la cadena de custodia de una evidencia, con tribunal, rol y fecha. |
+| [Defensoría Penal Pública](https://www.dpp.cl) | Perspectiva de la defensa frente a la prueba pericial. |
 
 ## 🔗 Dónde encaja
 
@@ -172,8 +178,7 @@ Este módulo pertenece al [bloque D](../bloques/D/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 34 · Proceso penal: etapas y garantías](modulo-34.md)
-- [Módulo 37 · Policías e investigación criminal](modulo-37.md)
+- [Módulo 40 · Policías e investigación criminal](modulo-40.md)
 
 ## 📚 Clases
 
@@ -181,71 +186,109 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 41-01 | Concepto y características del crimen organizado | contenido | planificada |
-| 41-02 | Asociación ilícita y organizaciones criminales | contenido | planificada |
-| 41-03 | Tráfico ilícito de estupefacientes y sustancias psicotrópicas | contenido | planificada |
-| 41-04 | Tráfico de migrantes y trata de personas | contenido | planificada |
-| 41-05 | Tráfico de armas y delitos conexos | contenido | planificada |
-| 41-06 | Terrorismo y su tratamiento penal | contenido | planificada |
-| 41-07 | Técnicas especiales de investigación | contenido | planificada |
-| 41-08 | Colaboración eficaz y delación compensada | contenido | planificada |
-| 41-09 | Protección de testigos y personas en riesgo | contenido | planificada |
-| 41-10 | Decomiso de bienes y recuperación de activos | contenido | planificada |
-| 41-11 | Cooperación penal internacional y asistencia mutua | contenido | planificada |
-| 41-12 | Convenciones internacionales contra la delincuencia organizada | contenido | planificada |
-| 41-13 | Cooperación policial internacional: Interpol y redes de enlace policial, distinta de la asistencia judicial mutua | contenido | planificada |
-| 41-14 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 41-15 | Evaluación aplicada | cierre | planificada |
-| 41-16 | Integración y control de vigencia | cierre | planificada |
+| 41-01 | Fundamentos de la criminalística y principio de intercambio | contenido | planificada |
+| 41-02 | Protocolo de actuación en el sitio del suceso | contenido | planificada |
+| 41-03 | Protección y aislamiento de la escena | contenido | planificada |
+| 41-04 | Observación, fijación fotográfica y planimétrica | contenido | planificada |
+| 41-05 | Búsqueda, levantamiento y embalaje de evidencias | contenido | planificada |
+| 41-06 | Cadena de custodia y su documentación | contenido | planificada |
+| 41-07 | Dactiloscopía y huellas dactilares | contenido | planificada |
+| 41-08 | Balística forense | contenido | planificada |
+| 41-09 | Documentos dubitados y grafotecnia | contenido | planificada |
+| 41-10 | Huellas de calzado y marcas de herramientas | contenido | planificada |
+| 41-11 | Fibras, pelos y evidencias traza | contenido | planificada |
+| 41-12 | Incendios y explosiones: investigación de origen | contenido | planificada |
+| 41-13 | Accidentes de tránsito y reconstrucción | contenido | planificada |
+| 41-14 | Informe pericial y valor probatorio de la evidencia | contenido | planificada |
+| 41-15 | Prueba audiovisual: obtención lícita, autenticación y análisis pericial de imágenes y videos | contenido | planificada |
+| 41-16 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 41-17 | Evaluación aplicada | cierre | planificada |
+| 41-18 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-34 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+68 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
 
-- **[agente encubierto](../../docs/glosarios/letra-a.md):** Es un policía que se hace pasar por otra persona para infiltrarse en una banda criminal e investigar.
-- **[asistencia penal mutua](../../docs/glosarios/letra-a.md):** Ayuda entre países para investigar y juzgar delitos.
-- **[asociación ilícita](../../docs/glosarios/letra-a.md):** Es el acuerdo de varias personas para formar un grupo estable dedicado a cometer delitos.
-- **[banda criminal](../../docs/glosarios/letra-b.md):** Grupo que actúa en conjunto para delinquir.
-- **[blanqueo de capitales](../../docs/glosarios/letra-b.md):** Disimular el origen ilegal de dinero para hacerlo pasar como legítimo.
-- **[colaboración eficaz](../../docs/glosarios/letra-c.md):** Es cuando un imputado entrega información útil a la justicia, a cambio de una rebaja de pena.
-- **[comiso](../../docs/glosarios/letra-c.md):** Es la pérdida de los bienes o instrumentos usados en un delito o ganados con él, que pasan al Estado.
-- **[Convención de Palermo](../../docs/glosarios/letra-c.md):** Tratado internacional contra la delincuencia organizada.
-- **[cooperación policial internacional](../../docs/glosarios/letra-c.md):** Ayuda entre policías de varios países para investigar delitos.
-- **[crimen organizado](../../docs/glosarios/letra-c.md):** Es la actividad delictiva de grupos estructurados que se coordinan para cometer delitos de forma sostenida y con fines de lucro.
-- **[decomiso](../../docs/glosarios/letra-d.md):** Pérdida de bienes ligados a un delito a favor del Estado.
-- **[delación compensada](../../docs/glosarios/letra-d.md):** Rebaja de pena a quien colabora entregando información sobre otros.
-- **[entrega vigilada](../../docs/glosarios/letra-e.md):** Dejar que un envío ilegal avance bajo observación para descubrir a los responsables.
-- **[estupefacientes](../../docs/glosarios/letra-e.md):** Drogas que alteran el sistema nervioso y causan dependencia.
-- **[explotación de personas](../../docs/glosarios/letra-e.md):** Aprovecharse de alguien para obtener beneficios mediante trabajo o servicios forzados.
-- **[extradición](../../docs/glosarios/letra-e.md):** Es la entrega de una persona, que está en un país, a otro país que la busca para juzgarla o para que cumpla una condena.
-- **[incautación](../../docs/glosarios/letra-i.md):** Retención de bienes por la autoridad durante una investigación.
-- **[informante](../../docs/glosarios/letra-i.md):** Persona que entrega información reservada a la policía o fiscalía.
-- **[Interpol](../../docs/glosarios/letra-i.md):** Organización internacional que permite a las policías de distintos países intercambiar información sobre delitos.
-- **[lavado de activos](../../docs/glosarios/letra-l.md):** Es disfrazar dinero que viene de un delito para que parezca que se obtuvo legalmente.
-- **[medidas de protección a testigos](../../docs/glosarios/letra-m.md):** Resguardos para que quien declara no sea dañado.
-- **[microtráfico](../../docs/glosarios/letra-m.md):** Venta de drogas en pequeñas cantidades.
-- **[operación encubierta](../../docs/glosarios/letra-o.md):** Investigación en que un agente se infiltra para obtener información.
-- **[organización criminal](../../docs/glosarios/letra-o.md):** Grupo estable de personas que se unen para cometer delitos.
-- **[política criminal](../../docs/glosarios/letra-p.md):** Decisiones del Estado sobre cómo prevenir y responder al delito.
-- **[recuperación de activos](../../docs/glosarios/letra-r.md):** Proceso de ubicar y recobrar bienes obtenidos con el delito.
-- **[técnicas especiales de investigación](../../docs/glosarios/letra-t.md):** Son métodos especiales, como infiltrarse o interceptar comunicaciones, que se usan en delitos graves y complejos.
-- **[terrorismo](../../docs/glosarios/letra-t.md):** Violencia para sembrar miedo y presionar a la sociedad o al Estado.
-- **[testigo protegido](../../docs/glosarios/letra-t.md):** Testigo cuya identidad y seguridad se resguardan.
-- **[tráfico de armas](../../docs/glosarios/letra-t.md):** Venta o traslado ilegal de armas.
-- **[tráfico de drogas](../../docs/glosarios/letra-t.md):** Producción o comercio ilegal de sustancias prohibidas.
-- **[tráfico de migrantes](../../docs/glosarios/letra-t.md):** Facilitar que personas crucen fronteras ilegalmente a cambio de dinero.
-- **[tráfico ilícito de drogas](../../docs/glosarios/letra-t.md):** Es producir, vender o transportar sustancias prohibidas sin autorización.
-- **[trata de personas](../../docs/glosarios/letra-t.md):** Es captar, trasladar, acoger o recibir a personas, aprovechándose de ellas, para someterlas a explotación sexual, trabajos forzados, servidumbre, esclavitud o extracción de órganos.
+- **[acreditación de laboratorio](../../docs/glosarios/letra-a.md):** Reconocimiento formal de que un laboratorio es competente para ciertos ensayos.
+- **[ADN de contacto](../../docs/glosarios/letra-a.md):** Rastro genético que queda al tocar algo.
+- **[autenticación de la prueba](../../docs/glosarios/letra-a.md):** Demostrar que un objeto o documento es lo que se dice que es.
+- **[balística](../../docs/glosarios/letra-b.md):** Estudio de las armas de fuego, sus proyectiles y los efectos que producen.
+- **[balística comparativa](../../docs/glosarios/letra-b.md):** Comparación de proyectiles o vainas para saber si salieron de una misma arma.
+- **[cadena de custodia](../../docs/glosarios/letra-c.md):** Es el registro de cada persona que tuvo una evidencia, para asegurar que no fue alterada desde que se encontró hasta el juicio.
+- **[calibración](../../docs/glosarios/letra-c.md):** Comprobar un instrumento contra una referencia conocida.
+- **[características de clase](../../docs/glosarios/letra-c.md):** Rasgos que comparten muchos objetos del mismo tipo.
+- **[características individuales](../../docs/glosarios/letra-c.md):** Marcas propias de un objeto que ayudan a distinguirlo de otros iguales.
+- **[contaminación de la escena](../../docs/glosarios/letra-c.md):** Alteración de un lugar del delito que hace perder o confundir los rastros.
+- **[contramuestra](../../docs/glosarios/letra-c.md):** Porción de la muestra que se guarda para un análisis posterior.
+- **[contraperitaje](../../docs/glosarios/letra-c.md):** Segundo informe experto que revisa o rebate el primero.
+- **[cotejo dactilar](../../docs/glosarios/letra-c.md):** Comparación de una huella hallada con la de una persona conocida.
+- **[crestas papilares](../../docs/glosarios/letra-c.md):** Relieves de la piel de dedos, palmas y plantas que dejan huellas.
+- **[criminalística](../../docs/glosarios/letra-c.md):** Ciencia que usa métodos técnicos para estudiar los rastros de un delito y ayudar a esclarecerlo.
+- **[cromatografía](../../docs/glosarios/letra-c.md):** Técnica que separa los componentes de una mezcla para identificarlos.
+- **[croquis del sitio del suceso](../../docs/glosarios/letra-c.md):** Dibujo simple del lugar con la ubicación de los hallazgos.
+- **[dactiloscopía](../../docs/glosarios/letra-d.md):** Identificación de personas por sus huellas dactilares.
+- **[distancia de disparo](../../docs/glosarios/letra-d.md):** Estimación de cuán lejos estaba el arma al disparar.
+- **[documento dubitado](../../docs/glosarios/letra-d.md):** Documento cuya autenticidad o autoría se pone en duda.
+- **[embalaje de evidencia](../../docs/glosarios/letra-e.md):** Forma de guardar y sellar un rastro para que no se dañe ni se cambie.
+- **[ensayo de aptitud](../../docs/glosarios/letra-e.md):** Examen externo en que un laboratorio analiza muestras cuya respuesta no conoce.
+- **[escena del crimen](../../docs/glosarios/letra-e.md):** Lugar donde ocurrió un delito y donde pueden quedar huellas útiles.
+- **[estrías y marcas de percusión](../../docs/glosarios/letra-e.md):** Señales que un arma deja en balas y vainillas.
+- **[evidencia física](../../docs/glosarios/letra-e.md):** Objeto o rastro material que puede mostrar qué pasó en un hecho.
+- **[evidencia traza](../../docs/glosarios/letra-e.md):** Rastros muy pequeños, como fibras o pelos, que pueden vincular a personas con lugares.
+- **[fijación de la escena](../../docs/glosarios/letra-f.md):** Dejar registrada la escena por fotos, planos y descripción antes de moverla.
+- **[forensia digital](../../docs/glosarios/letra-f.md):** Es el análisis técnico de aparatos y redes para recuperar y preservar datos que sirvan como prueba.
+- **[fotografía métrica](../../docs/glosarios/letra-f.md):** Foto con una escala que permite medir lo fotografiado.
+- **[grafotecnia](../../docs/glosarios/letra-g.md):** Estudio de la letra y las firmas para saber quién las hizo.
+- **[huella latente](../../docs/glosarios/letra-h.md):** Huella dactilar casi invisible que se revela con técnicas especiales.
+- **[huella patente](../../docs/glosarios/letra-h.md):** Huella que se ve a simple vista.
+- **[indicio](../../docs/glosarios/letra-i.md):** Señal o rastro que sugiere que algo ocurrió, aunque por sí solo no lo prueba.
+- **[informe pericial](../../docs/glosarios/letra-i.md):** Documento escrito donde el perito explica su examen y conclusiones.
+- **[levantamiento de evidencia](../../docs/glosarios/letra-l.md):** Retiro cuidadoso de un rastro del lugar para llevarlo a análisis.
+- **[levantamiento del cadáver](../../docs/glosarios/letra-l.md):** Retiro oficial del cuerpo desde el lugar del hallazgo.
+- **[luminol](../../docs/glosarios/letra-l.md):** Sustancia que brilla al contacto con restos que pueden ser sangre.
+- **[metadatos](../../docs/glosarios/letra-m.md):** Datos que acompañan a un archivo y dicen cuándo, cómo y con qué se creó.
+- **[minucias dactilares](../../docs/glosarios/letra-m.md):** Pequeños detalles de las líneas de los dedos que se comparan.
+- **[muestra biológica](../../docs/glosarios/letra-m.md):** Sangre, saliva u otro fluido del cuerpo que se analiza.
+- **[muestra dubitada](../../docs/glosarios/letra-m.md):** Rastro cuyo origen se desconoce y se quiere averiguar.
+- **[muestra indubitada](../../docs/glosarios/letra-m.md):** Muestra de la que se sabe con certeza de quién o de qué viene.
+- **[muestra testigo](../../docs/glosarios/letra-m.md):** Muestra tomada de una zona sin rastro para comparar y detectar contaminación.
+- **[niveles de proposición](../../docs/glosarios/letra-n.md):** Distinción entre preguntar de quién es un rastro, cómo llegó allí y si hubo delito.
+- **[patrón de manchas de sangre](../../docs/glosarios/letra-p.md):** Estudio de la forma de las manchas para reconstruir cómo se produjeron.
+- **[perímetro de seguridad](../../docs/glosarios/letra-p.md):** Zona acordonada para que nadie ingrese y altere la escena.
+- **[peritaje de accidentes de tránsito](../../docs/glosarios/letra-p.md):** Estudio técnico que explica cómo ocurrió un choque o atropello.
+- **[peritaje de incendios](../../docs/glosarios/letra-p.md):** Estudio para saber dónde y cómo empezó un incendio.
+- **[perito](../../docs/glosarios/letra-p.md):** Es un experto que, por su conocimiento especial, explica al tribunal asuntos técnicos de un caso.
+- **[planimetría forense](../../docs/glosarios/letra-p.md):** Plano que muestra dónde estaba cada cosa en la escena.
+- **[primer respondiente](../../docs/glosarios/letra-p.md):** Primer funcionario que llega a un hecho y cuida la escena.
+- **[principio de intercambio](../../docs/glosarios/letra-p.md):** Es la idea de que cuando dos cosas entran en contacto, siempre dejan algo una en la otra, y eso puede servir de pista.
+- **[prueba audiovisual](../../docs/glosarios/letra-p.md):** Imágenes, videos o grabaciones que se presentan para acreditar un hecho, como el registro de una cámara de seguridad.
+- **[prueba de certeza](../../docs/glosarios/letra-p.md):** Examen que confirma la identidad de una sustancia o rastro.
+- **[prueba de orientación](../../docs/glosarios/letra-p.md):** Examen rápido que sugiere qué puede ser algo, sin asegurarlo.
+- **[reconstrucción de hechos](../../docs/glosarios/letra-r.md):** Intento de reproducir cómo ocurrió un hecho a partir de las evidencias.
+- **[reconstrucción virtual de la escena](../../docs/glosarios/letra-r.md):** Modelo digital del lugar para analizar posiciones y trayectorias.
+- **[residuos de disparo](../../docs/glosarios/letra-r.md):** Partículas que pueden quedar en manos o ropa al disparar.
+- **[revelado de huellas](../../docs/glosarios/letra-r.md):** Hacer visible una huella que no se veía.
+- **[rótulo de evidencia](../../docs/glosarios/letra-r.md):** Etiqueta que identifica cada objeto recogido.
+- **[sello de seguridad](../../docs/glosarios/letra-s.md):** Precinto que muestra si alguien abrió un embalaje.
+- **[sesgo contextual](../../docs/glosarios/letra-s.md):** Información del caso que influye en la opinión de un experto sin que lo note.
+- **[sitio del suceso](../../docs/glosarios/letra-s.md):** Es el lugar donde ocurrió un delito y donde pueden estar las pruebas, que debe protegerse sin alterarlo.
+- **[tasa de error del método](../../docs/glosarios/letra-t.md):** Cada cuánto se equivoca una técnica cuando se pone a prueba.
+- **[transferencia secundaria de ADN](../../docs/glosarios/letra-t.md):** Rastro genético que llega a un lugar a través de otra persona u objeto.
+- **[trasposición de evidencia](../../docs/glosarios/letra-t.md):** Traspaso de rastros de un objeto o persona a otro por contacto.
+- **[validación de método](../../docs/glosarios/letra-v.md):** Demostrar con pruebas que una técnica sirve para lo que se usa.
+- **[verificación ciega](../../docs/glosarios/letra-v.md):** Un segundo experto revisa sin saber qué concluyó el primero.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 41-14. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 41-15, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 41-16. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 41-17, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Fiscalía](../../rutas/fiscalia.md)
+- [Criminalística y forense](../../rutas/criminalistica.md)
+- [Perito judicial](../../rutas/perito.md)
 - [Policía y análisis de investigación](../../rutas/policia-investigativa.md)
 
 ## ✅ Antes de dar por estudiada una clase

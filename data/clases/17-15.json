@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"mapa","titulo":"Funciones de la Contraloría","alt":"Cuatro funciones","centro":"Contraloría","detalle":"art. 98 Constitución y art. 1 Ley 10.336","ramas":[{"t":"Control de legalidad"},{"t":"Fiscalizar ingresos y gastos"},{"t":"Juzgar cuentas"},{"t":"Contabilidad de la Nación"}]},
+{"tipo":"comparacion","titulo":"Qué puede y qué no","alt":"Competencia y límites","columnas":[{"t":"Puede","items":["Tomar razón","Dictaminar","Fiscalizar fondos","Pedir informes"]},{"t":"No puede","items":["Intervenir en lo litigioso","Lo que está en tribunales","Reemplazar al juez"]}]},
+{"tipo":"jerarquia","titulo":"Estructura que la ley describe","alt":"Autoridades y órganos","niveles":[{"t":"Contralor General"},{"t":"Subcontralor"},{"t":"Departamentos y Fiscalía"},{"t":"Subdepartamentos"}]},
+{"tipo":"flujo","titulo":"Cómo presentar un antecedente","alt":"Pasos","pasos":[{"t":"Hechos con fechas"},{"t":"Norma que se cree infringida"},{"t":"Documentos"},{"t":"Verificar que no sea litigioso"},{"t":"Ingreso y seguimiento"}]}
+]}

@@ -1,95 +1,85 @@
 {
- "de_que_trata": "Este módulo explica cómo el Derecho protege el medio ambiente y cómo decide qué proyectos pueden construirse. Parte por la Constitución y el derecho a vivir en un medio ambiente libre de contaminación, y por los principios que guían la materia: prevención, precaución y quien contamina paga. Luego presenta la ley de bases del medio ambiente y la institucionalidad: el Ministerio, el Servicio de Evaluación Ambiental y la Superintendencia del Medio Ambiente.\n\nLa segunda parte sigue la vida de un proyecto. Un proyecto FICTICIO, como una planta industrial, ingresa al Sistema de Evaluación de Impacto Ambiental con una declaración o un estudio, pasa por participación ciudadana y, si corresponde, consulta indígena, y termina con una resolución de calificación ambiental y sus recursos. Se suman las normas de calidad y de emisión y los planes de prevención y de descontaminación.\n\nLa tercera parte trata de control y reparación: fiscalización y sanción, programas de cumplimiento, autodenuncia, responsabilidad por daño ambiental y acción de reparación, y los Tribunales Ambientales con sus audiencias y alegatos. Se amplía a biodiversidad, áreas protegidas, recursos forestales, cambio climático, residuos y responsabilidad extendida del productor, y, como tema vecino, a los deberes sobre mascotas y animales de compañía, que se estudian por su lógica de deber, sanción y responsabilidad civil.\n\nEl lector aprende a seguir un proyecto de principio a fin y a distinguir qué autoridad decide cada cosa.",
- "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y responsabilidad del Estado, y Contratación pública, municipalidades, probidad y Contraloría. El Derecho ambiental es en buena parte derecho administrativo: permisos, fiscalización, sanciones y recursos contra actos de la autoridad. Sin esa base, la evaluación ambiental parece un trámite aislado.\n\nEs la puerta del Bloque F. De él dependen Aguas, minería y energía, que opera bajo el marco ambiental, y Urbanismo, construcción e inmobiliario, que comparte la lógica de permisos y planificación territorial. También se conecta con Pueblos indígenas y derecho, por la consulta indígena; con Pesca, acuicultura, recursos forestales y del mar; y con Emergencias, catástrofes y protección civil, por la gestión del riesgo.\n\nSu idea más útil para el resto del bloque es el esquema permiso previo, fiscalización, sanción y reclamo, que reaparece en cada sector.",
- "antes_de_empezar": "Conviene recordar cómo se estructuran los actos administrativos y qué es un recurso administrativo. No se necesita formación científica: los conceptos técnicos, como contaminante o emisión, se explican al paso. Es útil dibujar la línea de tiempo de un proyecto con cada organismo que interviene.\n\nUn hábito que rinde: ante cada instrumento ambiental, anota quién lo dicta, a quién obliga y quién fiscaliza. Las normas y los umbrales concretos se verifican en los sitios oficiales del Servicio de Evaluación Ambiental y de la Superintendencia del Medio Ambiente. Los casos son FICTICIOS, sin datos de proyectos reales.",
+ "de_que_trata": "Este módulo enseña el idioma de los números, pensado para quienes vienen del Derecho. La primera parte presenta la contabilidad desde cero: qué principios la rigen, cómo se lee un balance general, qué muestra un estado de resultados, qué cuenta el flujo de efectivo y cómo se compone el patrimonio. Sigue el análisis de estados financieros con indicadores, y la auditoría externa y el control interno, que son las formas de comprobar que esos estados dicen la verdad.\n\nLa segunda parte trae las herramientas de la economía financiera: valor del dinero en el tiempo, valoración de empresas y activos, costo de capital y estructura de financiamiento. Son ideas que se usan a diario en negociaciones, en litigios y en operaciones de compra y venta.\n\nLa tercera parte lleva todo a la práctica pericial: cálculo de daños y lucro cesante, peritaje contable y económico, contenido y valoración de un informe pericial y detección de fraudes mediante análisis forense financiero.\n\nTodo se enseña con ejemplos FICTICIOS pequeños: una panadería, una consultora, un taller. La meta no es calcular como un contador, sino entender qué dice un informe, qué preguntas hacerle a un perito y cómo detectar un supuesto débil.",
+ "por_que_aqui": "El módulo tiene un solo prerrequisito, Sociedades y gobierno corporativo, porque los estados financieros son los documentos de una sociedad y su lectura exige saber qué es el capital, una utilidad o un dividendo. Es el puente entre el Derecho de empresa y los módulos que usan números.\n\nSe conecta con Derecho tributario, que parte de la renta y los ingresos; con Litigación tributaria y aduanera, donde la prueba es muchas veces contable; con Banca, mercado de valores y fintech, por el análisis de riesgo; con Insolvencia, reorganización y cobranza, por la lectura de la situación del deudor; y con Delitos económicos, por el fraude. También sirve al módulo de Estadística, probabilidad y razonamiento cuantitativo en la prueba y al de Teoría y estrategia de la prueba.\n\nDentro de su bloque aporta la base numérica que luego usan Banca, Seguros y Libre competencia, cuando se discuten riesgos, primas y precios.",
+ "antes_de_empezar": "No se necesita saber matemática avanzada: bastan las cuatro operaciones y porcentajes. Se recomienda tener una calculadora a mano. Si los números te intimidan, avanza lento y repite cada ejemplo FICTICIO cambiando una cifra.\n\nUn hábito que rinde: ante cualquier cifra, pregunta qué mide, de qué período es y quién la preparó. Las normas contables y de auditoría se consultan en las fuentes oficiales; el módulo explica su lógica, no entrega fórmulas para cualquier caso. Una IA puede equivocarse al calcular: siempre se recalcula.",
  "conceptos_clave": [
   {
-   "titulo": "Principios ambientales",
-   "texto": "Prevención actúa cuando el riesgo es conocido; precaución, cuando hay duda científica seria sobre un daño grave; contaminador pagador, cuando alguien debe asumir el costo del daño que causa. Son como tres lámparas que se encienden según lo que se sabe del riesgo."
+   "titulo": "Balance y estado de resultados",
+   "texto": "El balance es una foto de lo que la empresa tiene y debe en un día; el estado de resultados es una película de lo que ganó o perdió en un período. Juntos muestran si una empresa FICTICIA es sólida y si es rentable."
   },
   {
-   "titulo": "Evaluación de impacto ambiental",
-   "texto": "Es el procedimiento que revisa un proyecto antes de que se ejecute. Una declaración basta si no hay efectos significativos; si los hay, se exige un estudio más profundo con medidas de mitigación, reparación o compensación."
+   "titulo": "Flujo de efectivo",
+   "texto": "Una empresa puede tener utilidades y no tener dinero para pagar. El flujo de efectivo muestra la caja real, y por eso es clave para ver si podrá cumplir sus obligaciones."
   },
   {
-   "titulo": "Participación ciudadana y consulta indígena",
-   "texto": "Las comunidades pueden opinar y las observaciones deben ser consideradas. La consulta indígena es un proceso especial cuando un proyecto afecta directamente a pueblos indígenas."
+   "titulo": "Valor del dinero en el tiempo",
+   "texto": "Un peso hoy vale más que uno mañana, porque puede invertirse. Este principio sirve para valorar empresas, calcular indemnizaciones y comparar ofertas con pagos en cuotas."
   },
   {
-   "titulo": "Fiscalización y programa de cumplimiento",
-   "texto": "La Superintendencia vigila el cumplimiento de las condiciones. Ante una infracción, una empresa FICTICIA puede proponer un programa de cumplimiento para corregir el problema en lugar de enfrentar de inmediato una sanción."
+   "titulo": "Lucro cesante y daño emergente",
+   "texto": "El daño emergente es lo que se perdió; el lucro cesante es lo que se dejó de ganar. Calcular el segundo exige un supuesto razonable y evidencia, no solo una cifra."
   },
   {
-   "titulo": "Daño ambiental",
-   "texto": "Es la pérdida o disminución significativa del medio ambiente. Quien lo causa por culpa o dolo debe repararlo. Los Tribunales Ambientales conocen estas demandas y otras reclamaciones contra actos de la autoridad."
+   "titulo": "Informe pericial",
+   "texto": "Un buen informe explica método, supuestos, datos y límites. Debe poder ser examinado y discutido. Un informe FICTICIO que oculta sus supuestos es fácil de cuestionar."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que todo proyecto necesita un estudio de impacto ambiental.",
-   "correccion": "Solo ciertos proyectos ingresan al sistema y la vía depende de sus efectos."
+   "error": "Creer que utilidad significa dinero disponible.",
+   "correccion": "La utilidad es contable; el dinero disponible se ve en el flujo de efectivo."
   },
   {
-   "error": "Pensar que la Superintendencia aprueba los proyectos.",
-   "correccion": "La aprobación corresponde a la autoridad de evaluación; la Superintendencia fiscaliza y sanciona."
+   "error": "Usar un indicador aislado para concluir.",
+   "correccion": "Los indicadores se leen en conjunto y comparados en el tiempo o con otras empresas."
   },
   {
-   "error": "Confundir daño ambiental con cualquier contaminación.",
-   "correccion": "El daño ambiental tiene un concepto legal específico."
+   "error": "Pensar que auditoría garantiza que no hay fraude.",
+   "correccion": "Reduce el riesgo, pero no lo elimina."
   },
   {
-   "error": "Suponer que la participación ciudadana es solo informativa.",
-   "correccion": "Debe responderse y puede influir en la resolución."
+   "error": "Calcular daños sin explicar supuestos.",
+   "correccion": "El tribunal valora el razonamiento, no solo el resultado."
   },
   {
-   "error": "Olvidar la dimensión climática y de residuos.",
-   "correccion": "El Derecho ambiental incluye cambio climático y responsabilidad extendida del productor."
+   "error": "Confiar ciegamente en números de una IA.",
+   "correccion": "Siempre se recalculan con datos verificables."
   },
   {
-   "error": "Creer que los deberes sobre mascotas son parte de la evaluación de proyectos.",
-   "correccion": "Son un tema vecino, regulado por deberes del tenedor y responsabilidad civil; se estudia en este módulo por su estructura de deber, sanción y reparación y no porque pertenezca al sistema de evaluación."
+   "error": "Olvidar la tasa de descuento al valorar.",
+   "correccion": "Cambiarla altera mucho el resultado; debe justificarse."
   }
  ],
  "al_terminar": [
-  "Podrás explicar el derecho a un medio ambiente libre de contaminación y los principios ambientales.",
-  "Podrás identificar los organismos ambientales y qué decide cada uno.",
-  "Podrás seguir un proyecto FICTICIO por el Sistema de Evaluación de Impacto Ambiental.",
-  "Podrás explicar el rol de la participación ciudadana y de la consulta indígena.",
-  "Podrás distinguir normas de calidad, normas de emisión y planes de descontaminación.",
-  "Podrás describir fiscalización, programa de cumplimiento y sanciones.",
-  "Podrás explicar la acción de reparación del daño ambiental y la competencia de los Tribunales Ambientales."
+  "Podrás leer un balance y un estado de resultados FICTICIOS y explicar qué muestran.",
+  "Podrás interpretar el flujo de efectivo y el patrimonio.",
+  "Podrás calcular y comentar indicadores financieros básicos.",
+  "Podrás explicar el rol de la auditoría externa y del control interno.",
+  "Podrás aplicar el valor del dinero en el tiempo a un caso simple.",
+  "Podrás cuestionar un cálculo de daños y lucro cesante con preguntas precisas.",
+  "Podrás detectar señales de alerta de fraude financiero en un caso FICTICIO."
  ],
- "como_estudiar": "Estudia por etapas: marco y principios, evaluación de proyectos, normas e instrumentos, fiscalización y responsabilidad, tribunales. Para cada etapa arma un diagrama de «quién, qué decide, qué recurso existe». Con un caso FICTICIO de una planta, recorre todo el camino, desde la declaración de impacto hasta una eventual demanda.\n\nEn el laboratorio adversarial se mezclan las atribuciones: un caso FICTICIO le asigna a la Superintendencia una decisión que corresponde al organismo que evalúa, y tu tarea es corregirlo y citar la fuente oficial. Luego resuelve la evaluación aplicada y la integración recorriendo el camino completo de la planta FICTICIA, y no uses una IA para fijar umbrales o plazos: nunca es fuente.",
+ "como_estudiar": "Estudia en el orden del módulo y resuelve a mano un ejemplo después de cada clase: arma un balance de una empresa FICTICIA, calcula dos indicadores y compáralos entre dos años. Para valoración y daños, repite los cálculos cambiando un supuesto y mira cómo varía el resultado.\n\nEn el laboratorio adversarial recibirás un informe pericial FICTICIO con un supuesto escondido y una suma mal hecha: tu tarea es encontrar ambas fallas y redactar las preguntas que le harías al perito. Antes de resolver la evaluación aplicada y la integración, recalcula cada cifra con calculadora, porque una IA puede equivocarse al sumar o al descontar y nunca es fuente.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente de las normas ambientales, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente de las normas sobre contabilidad, auditoría y prueba pericial, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Servicio de Evaluación Ambiental",
-   "descripcion": "Sistema de evaluación y guías de procedimiento.",
-   "url": "https://www.sea.gob.cl"
+   "nombre": "Comisión para el Mercado Financiero",
+   "descripcion": "Información financiera que entregan las sociedades supervisadas y normas de información al mercado.",
+   "url": "https://www.cmfchile.cl"
   },
   {
-   "nombre": "Superintendencia del Medio Ambiente",
-   "descripcion": "Fiscalización, sanciones y programas de cumplimiento.",
-   "url": "https://portal.sma.gob.cl"
+   "nombre": "Servicio de Impuestos Internos",
+   "descripcion": "Registros y documentos contables con efectos tributarios.",
+   "url": "https://www.sii.cl"
   },
   {
-   "nombre": "Consejo de Defensa del Estado",
-   "descripcion": "Representación del Estado en acciones por daño ambiental; su alcance se verifica en la fuente oficial.",
-   "url": "https://www.cde.cl"
-  },
-  {
-   "nombre": "Contraloría General de la República",
-   "descripcion": "Control de legalidad de actos administrativos.",
-   "url": "https://www.contraloria.cl"
-  },
-  {
-   "nombre": "Conaf",
-   "descripcion": "Bosques y áreas protegidas: dónde mirar para los temas forestales y de conservación del módulo.",
-   "url": "https://www.conaf.cl"
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Resoluciones donde los tribunales examinan peritajes e informes contables, que se citan con tribunal, rol y fecha.",
+   "url": "https://www.pjud.cl"
   }
  ]
 }

@@ -3,9 +3,9 @@
 
 # 🧾 Tributario
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -59,22 +59,22 @@ El programa te da método y casos ficticios. **No** te da la experiencia de una 
 
 ## 🗺️ Tu ruta en el programa
 
-Base común: todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md), [09](../curriculum/modulos/modulo-09.md) y [78](../curriculum/modulos/modulo-78.md) (pensamiento jurídico, investigación y citación, fuentes chilenas y vigencia, ética profesional). Luego, en orden numérico:
+Base común: todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md), [09](../curriculum/modulos/modulo-09.md) y [82](../curriculum/modulos/modulo-82.md) (pensamiento jurídico, investigación y citación, fuentes chilenas y vigencia, ética profesional). Luego, en orden numérico:
 
-1. 📚 [**Módulo 52 — Derecho tributario**](../curriculum/modulos/modulo-52.md) (clases 52-01 a 52-26). Es el núcleo: principios, elusión, SII, IVA y delitos tributarios.
-   Clases clave: [52-04 · Interpretación y elusión tributaria](../curriculum/modulos/modulo-52.md), [52-07 · Servicio de Impuestos Internos: organización y facultades](../curriculum/modulos/modulo-52.md), [52-13 · Impuesto al valor agregado: hecho gravado y crédito fiscal](../curriculum/modulos/modulo-52.md), [52-21 · Infracciones y delitos tributarios](../curriculum/modulos/modulo-52.md)
-1. 📚 [**Módulo 53 — Litigación tributaria y aduanera**](../curriculum/modulos/modulo-53.md) (clases 53-01 a 53-15). Fiscalización, tribunales especializados, recursos y aduanas.
-   Clases clave: [53-01 · Fiscalización y proceso de auditoría tributaria](../curriculum/modulos/modulo-53.md), [53-03 · Tribunales Tributarios y Aduaneros: competencia](../curriculum/modulos/modulo-53.md), [53-05 · Recursos contra resoluciones tributarias](../curriculum/modulos/modulo-53.md)
-1. 📚 [**Módulo 54 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-54.md) (clases 54-01 a 54-15). Contabilidad, flujo y peritaje económico para leer y discutir números.
-   Clases clave: [54-01 · Principios contables y normas de información financiera](../curriculum/modulos/modulo-54.md), [54-05 · Auditoría externa y control interno](../curriculum/modulos/modulo-54.md), [54-11 · Informe pericial: contenido y valoración probatoria](../curriculum/modulos/modulo-54.md)
+1. 📚 [**Módulo 56 — Derecho tributario**](../curriculum/modulos/modulo-56.md) (clases 56-01 a 56-28). Es el núcleo: principios, elusión, SII, IVA y delitos tributarios.
+   Clases clave: [56-04 · Interpretación y elusión tributaria](../curriculum/modulos/modulo-56.md), [56-07 · Servicio de Impuestos Internos: organización y facultades](../curriculum/modulos/modulo-56.md), [56-13 · Impuesto al valor agregado: hecho gravado y crédito fiscal](../curriculum/modulos/modulo-56.md), [56-21 · Infracciones y delitos tributarios](../curriculum/modulos/modulo-56.md)
+1. 📚 [**Módulo 57 — Litigación tributaria y aduanera**](../curriculum/modulos/modulo-57.md) (clases 57-01 a 57-15). Fiscalización, tribunales especializados, recursos y aduanas.
+   Clases clave: [57-01 · Fiscalización y proceso de auditoría tributaria](../curriculum/modulos/modulo-57.md), [57-03 · Tribunales Tributarios y Aduaneros: competencia](../curriculum/modulos/modulo-57.md), [57-05 · Recursos contra resoluciones tributarias](../curriculum/modulos/modulo-57.md)
+1. 📚 [**Módulo 58 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-58.md) (clases 58-01 a 58-15). Contabilidad, flujo y peritaje económico para leer y discutir números.
+   Clases clave: [58-01 · Principios contables y normas de información financiera](../curriculum/modulos/modulo-58.md), [58-05 · Auditoría externa y control interno](../curriculum/modulos/modulo-58.md), [58-11 · Informe pericial: contenido y valoración probatoria](../curriculum/modulos/modulo-58.md)
 
 ### Ampliación
 
-- [Módulo 14 — Derecho administrativo general](../curriculum/modulos/modulo-14.md): derecho administrativo general que aplica a la Administración tributaria.
-- [Módulo 15 — Derecho administrativo sancionador y responsabilidad del Estado](../curriculum/modulos/modulo-15.md): potestad sancionadora.
-- [Módulo 27 — Procesal civil: teoría general y juicio ordinario](../curriculum/modulos/modulo-27.md): proceso civil que complementa el tributario.
-- [Módulo 42 — Delitos económicos, corrupción, lavado de activos y compliance](../curriculum/modulos/modulo-42.md): delitos tributarios dentro del derecho penal económico.
-- [Módulo 76 — Teoría y estrategia de la prueba](../curriculum/modulos/modulo-76.md): estrategia de la prueba en la defensa.
+- [Módulo 15 — Derecho administrativo general](../curriculum/modulos/modulo-15.md): derecho administrativo general que aplica a la Administración tributaria.
+- [Módulo 16 — Derecho administrativo sancionador y responsabilidad del Estado](../curriculum/modulos/modulo-16.md): potestad sancionadora.
+- [Módulo 30 — Procesal civil: teoría general y juicio ordinario](../curriculum/modulos/modulo-30.md): proceso civil que complementa el tributario.
+- [Módulo 45 — Delitos económicos, corrupción, lavado de activos y compliance](../curriculum/modulos/modulo-45.md): delitos tributarios dentro del derecho penal económico.
+- [Módulo 80 — Teoría y estrategia de la prueba](../curriculum/modulos/modulo-80.md): estrategia de la prueba en la defensa.
 
 ### Práctica
 
@@ -114,9 +114,9 @@ Las vías habituales son estudios, áreas tributarias de empresas y asesoría a 
 
 ## 🚀 Siguientes pasos
 
-1. Completa la base común: módulos 01, 08, 09 y 78.
-2. Estudia el módulo 52 con la normativa tributaria vigente.
-3. Lee los fundamentos de contabilidad del módulo 54.
+1. Completa la base común: módulos 01, 08, 09 y 82.
+2. Estudia el módulo 56 con la normativa tributaria vigente.
+3. Lee los fundamentos de contabilidad del módulo 58.
 4. Haz una ficha de norma sobre una disposición tributaria verificada.
 5. Redacta un escrito de reclamo ficticio y revísalo con la rúbrica.
 6. Verifica los requisitos vigentes de habilitación y busca práctica supervisada.

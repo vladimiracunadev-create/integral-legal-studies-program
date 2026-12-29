@@ -3,9 +3,9 @@
 
 # Módulo 02 · Historia del Derecho
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 02](../../assets/modulos/modulo-02.svg)
 
-**Bloque A · Fundamentos y método** · 13 clases (10 de contenido y 3 de cierre) · Clases 02-01–02-13 · Jurisdicción principal: Chile
+**Bloque A · Fundamentos y método** · 16 clases (13 de contenido y 3 de cierre) · Clases 02-01–02-16 · Jurisdicción principal: Chile
 
 [← Módulo 01](modulo-01.md) · [📘 Bloque A](../bloques/A/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 03 →](modulo-03.md)
 
@@ -83,14 +83,23 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 - **02-10 · [Constitución de 1925, Constitución de 1980 y debates de reforma 📄](../clases/02/02-10.md)** — Compara los rasgos generales de las Constituciones de 1925 y 1980 y los debates de reforma posteriores. Se apoya en fuentes oficiales y distingue hechos de opiniones.  
   <sub>[← 02-09](#clase-02-09) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [02-11 →](#clase-02-11)</sub>
 <a id="clase-02-11"></a>
-- **02-11 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/02/02-11.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **02-11 · Instituciones del Chile colonial** — Gobernador, Real Audiencia y cabildos: quién mandaba, quién juzgaba y con qué controles.  
   <sub>[← 02-10](#clase-02-10) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [02-12 →](#clase-02-12)</sub>
 <a id="clase-02-12"></a>
-- **02-12 · [Evaluación aplicada 📄](../clases/02/02-12.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **02-12 · La formación de las instituciones republicanas** — Cómo se organizaron gobierno, Congreso y tribunales tras la Independencia.  
   <sub>[← 02-11](#clase-02-11) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [02-13 →](#clase-02-13)</sub>
 <a id="clase-02-13"></a>
-- **02-13 · [Integración y control de vigencia 📄](../clases/02/02-13.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 02-12](#clase-02-12) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [03-01 →](modulo-03.md#clase-03-01)</sub>
+- **02-13 · Administración y justicia en la historia de Chile de los siglos XIX y XX** — Evolución del aparato estatal y judicial y sus reformas principales.  
+  <sub>[← 02-12](#clase-02-12) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [02-14 →](#clase-02-14)</sub>
+<a id="clase-02-14"></a>
+- **02-14 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/02/02-14.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 02-13](#clase-02-13) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [02-15 →](#clase-02-15)</sub>
+<a id="clase-02-15"></a>
+- **02-15 · [Evaluación aplicada 📄](../clases/02/02-15.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 02-14](#clase-02-14) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [02-16 →](#clase-02-16)</sub>
+<a id="clase-02-16"></a>
+- **02-16 · [Integración y control de vigencia 📄](../clases/02/02-16.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 02-15](#clase-02-15) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [03-01 →](modulo-03.md#clase-03-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -176,9 +185,12 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 02-08 | [Andrés Bello y la codificación civil chilena](../clases/02/02-08.md) | contenido | borrador |
 | 02-09 | [Historia constitucional de Chile: de la Independencia a 1925](../clases/02/02-09.md) | contenido | borrador |
 | 02-10 | [Constitución de 1925, Constitución de 1980 y debates de reforma](../clases/02/02-10.md) | contenido | borrador |
-| 02-11 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/02/02-11.md) | cierre | borrador |
-| 02-12 | [Evaluación aplicada](../clases/02/02-12.md) | cierre | borrador |
-| 02-13 | [Integración y control de vigencia](../clases/02/02-13.md) | cierre | borrador |
+| 02-11 | Instituciones del Chile colonial | contenido | planificada |
+| 02-12 | La formación de las instituciones republicanas | contenido | planificada |
+| 02-13 | Administración y justicia en la historia de Chile de los siglos XIX y XX | contenido | planificada |
+| 02-14 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/02/02-14.md) | cierre | borrador |
+| 02-15 | [Evaluación aplicada](../clases/02/02-15.md) | cierre | borrador |
+| 02-16 | [Integración y control de vigencia](../clases/02/02-16.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
@@ -305,8 +317,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 02-11. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 02-12, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 02-14. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 02-15, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

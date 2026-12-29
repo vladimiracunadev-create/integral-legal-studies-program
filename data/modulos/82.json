@@ -1,90 +1,90 @@
 {
- "de_que_trata": "Este módulo estudia la justicia desde sus fallas. Enseña un método para analizar casos históricos de manera crítica, sin quedarse en el relato, y se pregunta por qué ocurren los errores judiciales: pruebas defectuosas, reconocimientos equivocados, confesiones falsas, ciencia dudosa, presión pública, mala defensa o sesgos de quienes deciden.\n\nSe revisan los mecanismos que permiten corregir un error, como la revisión de sentencias de condenas erróneas, y la responsabilidad del Estado por error judicial. Se estudian juicios históricos y su impacto institucional, las crisis de confianza que producen y las reformas procesales motivadas por casos emblemáticos. La idea es entender cómo un hecho aislado puede llevar a cambios profundos en las reglas.\n\nEl módulo termina con lecciones de prevención y buenas prácticas, cómo reducir errores con mejores procedimientos de reconocimiento, control de pruebas periciales, defensa efectiva y transparencia. Los casos que se usan son FICTICIOS o descritos de manera general, sin datos personales ni expedientes reales; toda referencia a hechos históricos reales se verifica en fuente oficial. Se busca formar criterio, no escandalizar: aprender de los errores para ejercer con más cuidado.",
- "por_que_aqui": "Este módulo viene después de prueba, ética y tecnología, porque necesita sus herramientas: para entender un error judicial hay que saber qué es una prueba pericial, cómo se valora un testimonio y qué deberes tiene cada profesional. Es una mirada de síntesis y de crítica dentro del bloque de práctica profesional.\n\nDa por sabidos los conceptos de debido proceso, prueba ilícita, valoración y recursos. No exige conocimientos de historia, aunque las clases dan el contexto necesario.\n\nHabilita los módulos de clínica jurídica y proyecto final, donde se aplican las lecciones de prevención, y el módulo de estadística, que profundiza en los errores de razonamiento sobre probabilidades. También conversa con el de sociología jurídica, que estudia la confianza en las instituciones.",
- "antes_de_empezar": "Conviene tener ánimo de análisis más que de juicio moral. Estudiar errores no significa buscar culpables, sino identificar factores que se repiten y que pueden evitarse. Se espera una actitud respetuosa hacia las personas afectadas.\n\nHábitos propios: ante cada caso, escribe una línea de tiempo y marca en qué momento pudo corregirse el error; clasifica las causas (prueba, procedimiento, decisión, defensa); y separa hechos comprobados de interpretaciones. Todo caso usado en las clases es FICTICIO o presentado en términos generales.\n\nCuando se mencione una reforma o una cifra, se verifica en la fuente oficial al desarrollar la clase; no se citan datos de memoria.",
+ "de_que_trata": "Este módulo trata de las reglas morales y profesionales que guían a quien ejerce el Derecho. Parte por la pregunta de por qué existe una ética profesional, con sus fundamentos filosóficos, y avanza al Código de Ética del Colegio de Abogados, la probidad, la lealtad y la veracidad ante el tribunal. Se detiene en dos deberes que definen la profesión: el secreto profesional y la gestión de conflictos de interés.\n\nLuego aborda temas prácticos: honorarios y transparencia, publicidad y captación de clientela, responsabilidad disciplinaria, civil y penal del abogado, y dilemas éticos de la práctica. Una parte actual estudia la ética del uso de inteligencia artificial: qué debe declararse, cómo se verifica una cita y qué responsabilidad disciplinaria o civil puede surgir por presentar contenido generado sin control, según las normas vigentes que se verifican en la fuente oficial. También se estudia el comité de ética y el régimen disciplinario interno de un estudio y el delicado límite entre el deber de callar y el deber de informar.\n\nEl módulo no se limita a enumerar reglas: enseña a tomar decisiones ante situaciones ambiguas, con un método de análisis (hechos, deberes en tensión, alternativas, consecuencias, consulta). Quien lo termina sabe qué hacer cuando un cliente pide algo dudoso, cuando hay un conflicto de intereses o cuando una herramienta de IA arroja una cita que no existe.",
+ "por_que_aqui": "Este módulo sigue al de profesiones jurídicas, que mostró quiénes son los actores, y precede al de gestión del estudio, que organiza el trabajo diario. Va aquí porque cada decisión de gestión, desde cobrar hasta aceptar un cliente, tiene una dimensión ética.\n\nDa por sabidos los roles de jueces, fiscales, defensores y auxiliares, y los principios generales de responsabilidad civil y penal. Se conecta con el bloque penal por los deberes de la defensa y con el de LegalTech por la ética del uso de IA.\n\nHabilita los módulos de clínica jurídica y de proyecto final, donde los dilemas éticos forman parte de la evaluación, y los de persuasión y comunicación, que ponen el límite de la manipulación. Es un módulo que atraviesa toda la práctica, por eso su lugar es temprano en el bloque.",
+ "antes_de_empezar": "No se necesita formación filosófica. Basta con la disposición a discutir casos incómodos y a aceptar que dos deberes valiosos pueden chocar. Se espera haber visto cómo funciona un estudio y cómo se relaciona un abogado con su cliente.\n\nHábitos propios: ante un dilema, escribe qué deberes están en tensión (por ejemplo, confidencialidad y protección de terceros), qué opciones tienes y a quién puedes consultar. Nunca decidas solo un dilema grave si hay un comité o un colega de confianza.\n\nSe citan los códigos y las reglas por su nombre; el contenido exacto de deberes, sanciones y procedimientos se verifica en la fuente oficial al desarrollar la clase. Los casos son FICTICIOS y sin datos personales.",
  "conceptos_clave": [
   {
-   "titulo": "Error judicial",
-   "texto": "Es una decisión que condena o absuelve de modo equivocado por fallas de prueba, de procedimiento o de razonamiento. Ejemplo FICTICIO: se condena a una persona por un reconocimiento hecho en malas condiciones."
+   "titulo": "Secreto profesional",
+   "texto": "El abogado debe guardar reserva de lo que su cliente le confía. Funciona como la confianza entre paciente y médico: sin ella nadie hablaría con franqueza."
   },
   {
-   "titulo": "Revisión de sentencias",
-   "texto": "Es el mecanismo excepcional para reabrir una condena cuando aparecen hechos nuevos o se demuestra un error grave."
+   "titulo": "Conflicto de interés",
+   "texto": "Surge cuando el abogado tiene intereses o deberes que chocan con los de su cliente. Ejemplo FICTICIO: representar a dos socios cuyos intereses se oponen."
   },
   {
-   "titulo": "Confesión falsa",
-   "texto": "Es una confesión que no refleja los hechos, producto de presión, engaño o vulnerabilidad. Por eso se exigen garantías al tomar declaraciones."
+   "titulo": "Lealtad y veracidad",
+   "texto": "El abogado es leal al cliente, pero no puede mentir al tribunal ni presentar pruebas falsas. La lealtad tiene límites."
   },
   {
-   "titulo": "Ciencia dudosa",
-   "texto": "Son métodos periciales sin base científica sólida que se presentan con falsa certeza. Se combate exigiendo validez y tasas de error."
+   "titulo": "Control ético",
+   "texto": "Son los mecanismos disciplinarios del gremio y de los tribunales para sancionar faltas, sin perjuicio de la responsabilidad civil o penal."
   },
   {
-   "titulo": "Reforma motivada por un caso",
-   "texto": "Una crisis puede llevar a cambiar leyes y prácticas. El análisis pregunta si el cambio corrigió la causa del problema o solo respondió a la presión."
+   "titulo": "Ética de la inteligencia artificial",
+   "texto": "Usar IA no exime de responsabilidad. El abogado debe verificar toda cita, proteger los datos del cliente y declarar su uso cuando corresponda."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Culpar a una sola persona de un error colectivo.",
-   "correccion": "Los errores suelen tener varias causas encadenadas."
+   "error": "Creer que el secreto profesional es absoluto.",
+   "correccion": "Tiene excepciones y límites que la clase analiza, y se verifican en la fuente oficial."
   },
   {
-   "error": "Creer que un buen testigo no se equivoca.",
-   "correccion": "El reconocimiento y la memoria son falibles; se exigen procedimientos que reduzcan los errores."
+   "error": "Pensar que cobrar sin contrato escrito no genera problemas.",
+   "correccion": "La transparencia en honorarios evita conflictos y es un deber ético."
   },
   {
-   "error": "Aceptar una pericia por la autoridad del perito.",
-   "correccion": "Se evalúa el método, la validez y el margen de error."
+   "error": "Captar clientes con promesas de resultado.",
+   "correccion": "La publicidad debe ser veraz y no puede prometer lo que no depende del abogado."
   },
   {
-   "error": "Reformar solo por impulso mediático.",
-   "correccion": "Una reforma necesita diagnóstico y evaluación; la clase muestra cómo analizar su efecto."
+   "error": "Presentar una cita generada por IA sin verificarla.",
+   "correccion": "Se comprueba en la fuente oficial; presentar citas inexistentes puede acarrear responsabilidad disciplinaria o civil según las normas vigentes (se verifica en la fuente oficial)."
   },
   {
-   "error": "Confundir revisión de sentencia con una tercera instancia.",
-   "correccion": "Es un recurso excepcional con causales específicas, que se verifican en la fuente."
+   "error": "Ignorar un conflicto de interés porque el cliente no se queja.",
+   "correccion": "El conflicto debe evaluarse antes de aceptar el encargo y, si procede, informarse y manejarse."
   },
   {
-   "error": "Usar casos reales sin verificar fuentes oficiales.",
-   "correccion": "Se trabaja con casos FICTICIOS o con hechos verificables en sitios institucionales."
+   "error": "Resolver solo un dilema grave.",
+   "correccion": "Se recomienda consultar con el comité ético del estudio o con el gremio."
   }
  ],
  "al_terminar": [
-  "analizarás un caso de error judicial con un método ordenado",
-  "distinguirás las causas principales de un error judicial",
-  "explicarás cómo funciona la revisión de sentencias",
-  "evaluarás críticamente la prueba pericial y los reconocimientos",
-  "reconocerás cómo los casos emblemáticos impulsan reformas",
-  "explicarás la responsabilidad del Estado por error judicial",
-  "propondrás medidas de prevención y buenas prácticas"
+  "explicarás por qué existe una ética profesional y cómo se justifica",
+  "aplicarás los deberes de probidad, lealtad y veracidad a casos prácticos",
+  "distinguirás el secreto profesional de la obligación de informar en casos excepcionales",
+  "detectarás un conflicto de interés y propondrás cómo manejarlo",
+  "explicarás el régimen disciplinario, civil y penal de la abogacía",
+  "usarás herramientas de IA con verificación y trazabilidad",
+  "analizarás un dilema ético con un método ordenado"
  ],
- "como_estudiar": "Estudia el método de casos en la primera clase y aplícalo a cada una de las siguientes. Para cada caso FICTICIO haz una ficha: hechos, decisión, error, causas, medidas posibles. Al final del módulo, compara tus fichas para detectar patrones.\n\nEn el laboratorio adversarial toma una narración de IA sobre un caso histórico y verifica cada dato en fuente oficial; verás cuánto se adorna. La evaluación aplicada pide diseñar un procedimiento de prevención para un tipo de error (reconocimiento o pericia). Anota al cierre las fuentes que debas volver a consultar.",
+ "como_estudiar": "Estudia en tres movimientos: fundamentos y código, deberes concretos (secreto, conflictos, honorarios, publicidad) y responsabilidad. Después de cada clase, resuelve un dilema FICTICIO con el método de análisis del módulo.\n\nEn el laboratorio adversarial toma una respuesta de IA sobre un deber ético y contrástala con la fuente oficial del gremio. La evaluación aplicada plantea un dilema con secreto profesional y riesgo para un tercero; defiende tu decisión por escrito. Mantén una lista de situaciones que te generaron duda y revísala al terminar.",
  "fuentes": [
   {
    "nombre": "Poder Judicial",
-   "descripcion": "Sentencias y organización de la justicia",
+   "descripcion": "Deberes de los abogados ante los tribunales",
    "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Defensoría Penal Pública",
-   "descripcion": "Defensa y casos de condenas erróneas",
-   "url": "https://www.dpp.cl"
-  },
-  {
-   "nombre": "Servicio Médico Legal",
-   "descripcion": "Pericias médicas y forenses",
-   "url": "https://www.sml.gob.cl"
-  },
-  {
-   "nombre": "Instituto Nacional de Derechos Humanos",
-   "descripcion": "Garantías de las personas en el proceso",
-   "url": "https://www.indh.cl"
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Regulación de la profesión",
+   "url": "https://www.minjusticia.gob.cl"
   },
   {
    "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Historia de las reformas procesales",
+   "descripcion": "Normas vigentes sobre ejercicio profesional",
    "url": "https://www.bcn.cl"
+  },
+  {
+   "nombre": "Defensoría Penal Pública",
+   "descripcion": "Deberes y reglas de actuación de la defensa penal; el Código de Ética del Colegio de Abogados se verifica en su portal oficial al desarrollar la clase",
+   "url": "https://www.dpp.cl"
+  },
+  {
+   "nombre": "Colegio de Abogados de Chile",
+   "descripcion": "Entidad gremial: punto de partida para la ética profesional (no es organismo público).",
+   "url": "https://www.colegioabogados.cl"
   }
  ]
 }

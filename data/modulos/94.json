@@ -1,90 +1,90 @@
 {
- "de_que_trata": "Este módulo enseña a pensar con números cuando se discute la prueba. Parte por la probabilidad básica, con eventos, espacio muestral y reglas, y sigue con la probabilidad condicional y la independencia. El eje es el teorema de Bayes aplicado a la prueba: cómo debe cambiar una creencia cuando aparece nueva evidencia, y por qué las tasas base importan.\n\nA partir de ahí se estudian errores de razonamiento muy frecuentes: la falacia del fiscal y la de la defensa, y otras falacias probabilísticas. Luego se pasa a la prueba científica: evidencia de ADN y probabilidad de coincidencia, estadística forense de huellas, balística y cotejos, y valor probatorio de las pruebas científicas. La última parte trata de leer datos: estudios, muestreo y sesgos de selección, correlación y causalidad, variables de confusión, visualización crítica de gráficos engañosos, estadísticas oficiales y datos judiciales abiertos.\n\nLos ejemplos usan números inventados y casos FICTICIOS. El objetivo no es calcular como estadístico, sino evitar que se confunda una probabilidad con otra, y entender el alcance real de un informe pericial. Quien lo termina puede preguntar al perito lo que importa y detectar un gráfico o una cifra que engañan.",
- "por_que_aqui": "Este módulo sigue al de sociología jurídica, con el que comparte métodos, y se apoya en el de teoría y estrategia de la prueba, que enseñó qué es una prueba y cómo se valora. Aquí se agrega el lenguaje cuantitativo con que se discuten pericias de ADN, huellas y estadísticas.\n\nDa por sabidas las nociones de prueba pericial, estándar de prueba y sesgos cognitivos. Exige aritmética básica y la voluntad de leer ejemplos con calma.\n\nHabilita el módulo de emergencias y de persuasión, que en parte usan cifras, y retoma, con herramientas numéricas, lo visto sobre pericias dudosas en el módulo de casos históricos, errores judiciales y crisis. Por su carácter transversal, entrega un conjunto de herramientas que se pueden usar en cualquier materia que se apoye en datos.",
- "antes_de_empezar": "No se necesita saber estadística. Basta con aritmética y paciencia. Los ejemplos se hacen con tablas de frecuencias, por ejemplo 'de cada mil personas', que es la forma más clara de entender un cálculo probabilístico.\n\nHábitos propios: escribe siempre la pregunta exacta antes de calcular, por ejemplo, '¿cuál es la probabilidad de que sea culpable dado que coincide?' y no '¿cuál es la probabilidad de que coincida?'. Dibuja la tabla de frecuencias. Revisa qué datos faltan.\n\nTodas las cifras de ejemplo son FICTICIAS. Cuando se mencionen estadísticas oficiales reales, se verifican en la fuente. La IA puede equivocarse en cálculos; se verifica a mano.",
+ "de_que_trata": "Este módulo estudia cómo el Derecho organiza la fuerza armada del Estado y la controla. Parte por la defensa nacional y las Fuerzas Armadas en la Constitución, y por una idea central: la subordinación al poder civil y el control civil de la defensa. Sigue con los estados de excepción constitucional y el empleo de las Fuerzas Armadas en ellos.\n\nSe estudia la jurisdicción militar, su competencia y sus límites, los estándares interamericanos sobre justicia militar y civiles, los delitos militares y el Código de Justicia Militar. Aparece el derecho de los conflictos armados aplicado a las fuerzas chilenas, la carrera militar, la disciplina y el régimen sancionatorio interno, y los derechos fundamentales del personal uniformado. Una clase trata la seguridad pública, el orden público y el uso de la fuerza, y la última, las audiencias y diligencias ante la justicia militar y la Corte Marcial.\n\nQuien termina el módulo entiende que el poder de las armas se ejerce con reglas, quién controla a quién, cuándo puede intervenir la justicia militar y cuándo no, y qué derechos conservan las personas que integran las Fuerzas Armadas. Todo se trata con rigor, sin casos reales y con verificación de fuente oficial.",
+ "por_que_aqui": "Este módulo sigue al de organizaciones sin fines de lucro dentro del bloque de materias especiales y se apoya en los de derecho internacional público y penal internacional, que dieron el derecho humanitario y los estándares sobre justicia militar. También usa el derecho constitucional sobre estados de excepción y el derecho administrativo sobre organización del Estado.\n\nDa por sabidos el principio de legalidad, el debido proceso y la separación de poderes. No exige conocimientos militares.\n\nHabilita el módulo de emergencias y catástrofes, donde las Fuerzas Armadas intervienen en estados de excepción, y el de pesca y recursos del mar, por el papel de la autoridad marítima. Se estudia aquí por su carácter especial: es un régimen jurídico propio, con tribunales propios, que conviene entender frente al sistema común.",
+ "antes_de_empezar": "Conviene recordar los conceptos de derechos fundamentales y de estado de excepción. No se necesita experiencia militar. Se estudian reglas, no tácticas, y se evita cualquier descripción operativa.\n\nHábitos propios: distinguir siempre entre defensa nacional, seguridad pública y orden público, porque cada una tiene autoridades y reglas distintas; y comprobar quién tiene competencia para cada decisión. Los casos son FICTICIOS y sin referencias a personas reales.\n\nLos textos y límites de la jurisdicción militar y de los estados de excepción cambian por reformas; se verifican en la fuente oficial al desarrollar la clase. No se citan números de normas ni sentencias de memoria.",
  "conceptos_clave": [
   {
-   "titulo": "Probabilidad condicional",
-   "texto": "Es la probabilidad de un evento sabiendo que ocurrió otro. Ejemplo FICTICIO: la probabilidad de que una prueba dé positivo si la persona tiene la condición, no es la misma que la de tener la condición si la prueba da positivo."
+   "titulo": "Control civil",
+   "texto": "Las Fuerzas Armadas obedecen a la autoridad civil elegida. Es como un tren que sigue las vías que otros trazan: tiene fuerza, pero no decide el rumbo."
   },
   {
-   "titulo": "Tasa base",
-   "texto": "Es la frecuencia del fenómeno en la población. Ignorarla lleva a sobrestimar la fuerza de un indicio."
+   "titulo": "Estado de excepción",
+   "texto": "Es un régimen temporal que permite limitar ciertos derechos ante situaciones graves, con requisitos, controles y límites."
   },
   {
-   "titulo": "Falacia del fiscal",
-   "texto": "Es confundir la probabilidad de la coincidencia con la probabilidad de culpabilidad. Es un error de lógica que puede distorsionar un juicio."
+   "titulo": "Jurisdicción militar",
+   "texto": "Son los tribunales que juzgan delitos militares. Sus límites respecto a civiles y a violaciones de derechos humanos son un tema central."
   },
   {
-   "titulo": "Sesgo de selección",
-   "texto": "Ocurre cuando los datos no representan a la población, por cómo se eligieron."
+   "titulo": "Uso de la fuerza",
+   "texto": "Es el empleo de medios coercitivos con reglas de necesidad, proporcionalidad y legalidad. Se aplica distinto en seguridad pública y en conflicto armado."
   },
   {
-   "titulo": "Variable de confusión",
-   "texto": "Es un factor que afecta a dos fenómenos y crea la apariencia de una relación entre ellos."
+   "titulo": "Derechos del personal uniformado",
+   "texto": "Quienes integran las Fuerzas Armadas conservan derechos fundamentales, con las restricciones que la disciplina justifica."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Confundir la probabilidad de la evidencia con la probabilidad de la hipótesis.",
-   "correccion": "Son preguntas distintas; el teorema de Bayes las conecta."
+   "error": "Pensar que la justicia militar puede juzgar cualquier delito de un militar.",
+   "correccion": "Sus límites están fijados por la ley y por estándares internacionales."
   },
   {
-   "error": "Olvidar la tasa base.",
-   "correccion": "Una prueba muy precisa en una población con pocos casos igual produce muchos falsos positivos."
+   "error": "Confundir defensa nacional con seguridad pública.",
+   "correccion": "Son funciones distintas, con autoridades y reglas propias."
   },
   {
-   "error": "Interpretar 'una en un millón' como certeza.",
-   "correccion": "Se considera cuántas personas podrían coincidir y cómo se obtuvo la cifra."
+   "error": "Creer que en estado de excepción todo está permitido.",
+   "correccion": "Hay límites, controles y derechos que no se suspenden."
   },
   {
-   "error": "Concluir causalidad a partir de correlación.",
-   "correccion": "Se buscan variables de confusión y diseños que permitan inferir causa."
+   "error": "Suponer que el personal uniformado no tiene derechos.",
+   "correccion": "Tiene derechos con restricciones justificadas."
   },
   {
-   "error": "Aceptar un gráfico sin mirar los ejes.",
-   "correccion": "Un eje truncado o una escala engañosa distorsiona la lectura."
+   "error": "Aplicar el derecho humanitario a cualquier situación de violencia.",
+   "correccion": "Se aplica a conflictos armados; otras situaciones se rigen por derechos humanos y seguridad pública."
   },
   {
-   "error": "Creer que una prueba científica es infalible.",
-   "correccion": "Tienen error, límites y dependen del método y del perito."
+   "error": "Citar normas militares sin verificar vigencia.",
+   "correccion": "Se consulta la fuente oficial y se anota la fecha."
   }
  ],
  "al_terminar": [
-  "calcularás probabilidades simples con tablas de frecuencias",
-  "aplicarás el teorema de Bayes a un ejemplo de prueba",
-  "identificarás la falacia del fiscal y la de la defensa",
-  "interpretarás una coincidencia de ADN y sus límites",
-  "evaluarás el valor probatorio de una prueba científica",
-  "reconocerás sesgos de muestreo y de confusión",
-  "leerás gráficos y estadísticas oficiales con ojo crítico"
+  "explicarás el papel de las Fuerzas Armadas en la Constitución",
+  "describirás el control civil de la defensa",
+  "distinguirás los estados de excepción y sus límites",
+  "delimitarás la competencia de la justicia militar",
+  "aplicarás estándares interamericanos sobre justicia militar",
+  "explicarás el régimen disciplinario y los derechos del personal uniformado",
+  "distinguirás seguridad pública, orden público y uso de la fuerza"
  ],
- "como_estudiar": "Haz el módulo con lápiz y papel. Para cada concepto, resuelve dos ejercicios con tablas de frecuencias naturales, 'sobre mil casos'. Primero entiende con números pequeños y luego pasa a porcentajes.\n\nEn el laboratorio adversarial, pide a una IA un cálculo bayesiano y verifícalo a mano; anota si falla. La evaluación aplicada plantea un caso FICTICIO con ADN y pide al estudiante explicar a un juez qué significa la cifra. Cierra con una lista de preguntas para cualquier perito.",
+ "como_estudiar": "Estudia primero el marco constitucional, luego los estados de excepción, después la justicia militar y por último el régimen del personal y el uso de la fuerza. Dibuja un esquema que muestre quién da órdenes a quién y quién controla a quién.\n\nResuelve casos FICTICIOS de competencia: ¿conoce la justicia militar o la ordinaria? En el laboratorio adversarial revisa una respuesta de IA sobre estándares interamericanos y verifica el caso en la fuente. La evaluación aplicada pide decidir la competencia y fundamentarla. Cierra con la lista de normas y casos a verificar.",
  "fuentes": [
   {
-   "nombre": "Instituto Nacional de Estadísticas",
-   "descripcion": "Estadísticas oficiales y métodos",
-   "url": "https://www.ine.gob.cl"
-  },
-  {
-   "nombre": "Servicio Médico Legal",
-   "descripcion": "Peritajes de ADN y ciencias forenses",
-   "url": "https://www.sml.gob.cl"
-  },
-  {
-   "nombre": "Poder Judicial",
-   "descripcion": "Datos judiciales abiertos",
-   "url": "https://www.pjud.cl"
-  },
-  {
-   "nombre": "Ministerio Público",
-   "descripcion": "Información de investigación penal",
-   "url": "https://www.fiscaliadechile.cl"
+   "nombre": "Ministerio de Defensa Nacional",
+   "descripcion": "Organización de la defensa",
+   "url": "https://www.defensa.cl"
   },
   {
    "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Textos normativos sobre prueba",
+   "descripcion": "Texto vigente de normas militares y constitucionales",
    "url": "https://www.bcn.cl"
+  },
+  {
+   "nombre": "Corte Interamericana de Derechos Humanos",
+   "descripcion": "Estándares sobre justicia militar",
+   "url": "https://www.corteidh.or.cr"
+  },
+  {
+   "nombre": "Poder Judicial",
+   "descripcion": "Competencia y funcionamiento de tribunales",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Instituto Nacional de Derechos Humanos",
+   "descripcion": "Derechos y uso de la fuerza",
+   "url": "https://www.indh.cl"
   }
  ]
 }

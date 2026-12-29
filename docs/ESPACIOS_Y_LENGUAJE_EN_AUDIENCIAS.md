@@ -3,9 +3,9 @@
 
 # 🏛️ Espacios y lenguaje en reuniones, audiencias, juicios e interrogatorios
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -30,13 +30,13 @@ Una actuación se gana y se pierde también por cómo se ocupa el espacio y cóm
 
 | Actuación | Qué cuidar del espacio | Qué cuidar del lenguaje | Dónde se estudia |
 |---|---|---|---|
-| Reunión con el cliente | Privacidad, que nadie ajeno oiga, documentos fuera de la vista; si el cliente está privado de libertad, el lugar y las condiciones de la reunión: `PENDIENTE DE VERIFICAR` | Explicar sin tecnicismos y confirmar que entendió | [módulo 79](../curriculum/modulos/modulo-79.md), [módulo 83](../curriculum/modulos/modulo-83.md), [módulo 96](../curriculum/modulos/modulo-96.md) |
-| Audiencia en sala | Ubicación de los intervinientes, acceso, orden y respeto de la sala | Tratamiento al tribunal, turnos, brevedad | [módulo 80](../curriculum/modulos/modulo-80.md), [módulo 75](../curriculum/modulos/modulo-75.md) |
-| Juicio oral | Desplazarse con propósito, distancia con testigos, manejo de la prueba exhibida | Preguntas claras, objeciones, lenguaje corporal | [módulo 75](../curriculum/modulos/modulo-75.md) |
-| Interrogatorio o entrevista | Sala sin presiones indebidas, registro audiovisual si corresponde, presencia del defensor | Preguntas abiertas, lenguaje claro, no inducir | [módulo 37](../curriculum/modulos/modulo-37.md), [módulo 36](../curriculum/modulos/modulo-36.md) |
-| Audiencia o declaración remota | Fondo, luz, cámara, privacidad del entorno, incomunicación del declarante | Turnos, nombrar a quien se responde, avisar fallas | [módulo 80](../curriculum/modulos/modulo-80.md), [módulo 75](../curriculum/modulos/modulo-75.md) |
-| Intérprete o apoyo de lengua | Ubicación que le permita oír y ser oído sin interferir; cómo se solicita: `PENDIENTE DE VERIFICAR` | Frases cortas y pausas para la interpretación | [módulo 70](../curriculum/modulos/modulo-70.md) |
-| Mediación y reuniones de acuerdo | Disposición que no ponga a nadie en ventaja o aislamiento | Reformular, validar, evitar el tono de ataque | [módulo 29](../curriculum/modulos/modulo-29.md) |
+| Reunión con el cliente | Privacidad, que nadie ajeno oiga, documentos fuera de la vista; si el cliente está privado de libertad, el lugar y las condiciones de la reunión: `PENDIENTE DE VERIFICAR` | Explicar sin tecnicismos y confirmar que entendió | [módulo 83](../curriculum/modulos/modulo-83.md), [módulo 87](../curriculum/modulos/modulo-87.md), [módulo 100](../curriculum/modulos/modulo-100.md) |
+| Audiencia en sala | Ubicación de los intervinientes, acceso, orden y respeto de la sala | Tratamiento al tribunal, turnos, brevedad | [módulo 84](../curriculum/modulos/modulo-84.md), [módulo 79](../curriculum/modulos/modulo-79.md) |
+| Juicio oral | Desplazarse con propósito, distancia con testigos, manejo de la prueba exhibida | Preguntas claras, objeciones, lenguaje corporal | [módulo 79](../curriculum/modulos/modulo-79.md) |
+| Interrogatorio o entrevista | Sala sin presiones indebidas, registro audiovisual si corresponde, presencia del defensor | Preguntas abiertas, lenguaje claro, no inducir | [módulo 40](../curriculum/modulos/modulo-40.md), [módulo 39](../curriculum/modulos/modulo-39.md) |
+| Audiencia o declaración remota | Fondo, luz, cámara, privacidad del entorno, incomunicación del declarante | Turnos, nombrar a quien se responde, avisar fallas | [módulo 84](../curriculum/modulos/modulo-84.md), [módulo 79](../curriculum/modulos/modulo-79.md) |
+| Intérprete o apoyo de lengua | Ubicación que le permita oír y ser oído sin interferir; cómo se solicita: `PENDIENTE DE VERIFICAR` | Frases cortas y pausas para la interpretación | [módulo 74](../curriculum/modulos/modulo-74.md) |
+| Mediación y reuniones de acuerdo | Disposición que no ponga a nadie en ventaja o aislamiento | Reformular, validar, evitar el tono de ataque | [módulo 32](../curriculum/modulos/modulo-32.md) |
 
 ## 3. Antes de entrar
 
@@ -61,7 +61,7 @@ Víctimas, testigos, imputados y niños deben poder entender lo que se les pregu
 - Frases cortas y palabras de uso común; explicar el término técnico cuando es inevitable.
 - Anunciar qué viene («ahora le voy a hacer preguntas sobre…»).
 - Verificar que se entendió, sin presionar.
-- Tratar con especial cuidado a niños, niñas y adolescentes: las reglas de entrevista y declaración están en el [módulo 36](../curriculum/modulos/modulo-36.md).
+- Tratar con especial cuidado a niños, niñas y adolescentes: las reglas de entrevista y declaración están en el [módulo 39](../curriculum/modulos/modulo-39.md).
 
 ## 6. Interrogatorios y entrevistas
 

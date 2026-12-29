@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 73 · Derecho comparado: civil law y common law
+# Módulo 73 · Derecho internacional público y tratados
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,281 +16,170 @@
 
 ![Módulo 73](../../assets/modulos/modulo-73.svg)
 
-**Bloque G · Internacional y comparado** · 62 clases (59 de contenido y 3 de cierre) · Clases 73-01–73-62 · Jurisdicción principal: Chile
+**Bloque G · Internacional y comparado** · 25 clases (22 de contenido y 3 de cierre) · Clases 73-01–73-25 · Jurisdicción principal: Chile
 
 [← Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 74 →](modulo-74.md)
 
 ## 🎯 Objetivo
 
-comparar tradiciones jurídicas y usar el derecho extranjero como herramienta crítica, sin aplicarlo automáticamente.
+aplicar las fuentes, sujetos y reglas del derecho internacional y el régimen de tratados en el contexto chileno.
 
 ## 📖 De qué trata
 
-Compara distintos sistemas jurídicos para entender el propio con distancia. Parte de las familias jurídicas, el civil law y el common law, y recorre en detalle las audiencias, el discovery y el proceso penal de Estados Unidos, así como la organización judicial de varios países. Es un módulo de estudio comparado, no un manual para ejercer fuera de Chile.
+Presenta el derecho internacional público: cómo se crean las normas entre Estados, quiénes son sujetos del Derecho internacional, cómo funcionan los tratados, qué es la responsabilidad del Estado y cómo se resuelven las controversias. Incluye el mar, el medio ambiente, las organizaciones internacionales y la práctica ante tribunales.
 
-Este módulo enseña a mirar el Derecho propio desde afuera, comparándolo con el de otros países. Parte por el objeto y el método del derecho comparado, las grandes familias jurídicas y la diferencia entre la tradición romano-germánica, con códigos, y la del common law, con precedentes. Explica la influencia francesa y española en el Derecho chileno, cómo circulan los modelos jurídicos en América Latina y cómo usar con responsabilidad el derecho extranjero en un argumento.
+Este módulo es el mapa general del Derecho entre Estados. Responde preguntas básicas: quién puede obligarse en el plano internacional, de dónde salen las reglas y qué ocurre cuando un Estado incumple. Se parte por el concepto y la evolución del derecho internacional público, sus fuentes (tratado, costumbre y principios generales), la jerarquía de normas y las normas imperativas que ningún acuerdo puede desplazar.
 
-Se compara después el papel del juez y del precedente, las fuentes del derecho en ambos sistemas, el proceso inquisitivo y el adversarial, y las convergencias actuales. El módulo es muy largo porque incluye un estudio detallado del proceso estadounidense: conferencias previas al juicio, descubrimiento de pruebas (discovery y e-discovery), deposiciones, mociones, medidas cautelares, privilegio abogado-cliente, deber de preservación, reglas de evidencia, acuerdos y juicio por jurado, junto con el proceso penal federal y estatal, sus garantías, la fianza, el gran jurado y los recursos.
+La segunda parte se centra en los tratados, que son el instrumento más usado. Se explica la Convención de Viena sobre el Derecho de los Tratados, cómo se celebran, se reservan, entran en vigor, se interpretan y terminan, y qué lugar ocupan las fuentes no vinculantes o soft law. Para Chile se estudia el procedimiento de aprobación y ratificación y el rango del tratado dentro del ordenamiento interno. Se agregan la responsabilidad internacional del Estado, las inmunidades de jurisdicción y de ejecución, la solución pacífica de controversias y el papel de la Corte Internacional de Justicia.
 
-Una tercera parte compara la organización judicial de otros países: Reino Unido, España, Francia, Alemania, Argentina, Brasil, México, Colombia, Perú, la Unión Europea, Canadá, Australia e India. Las fuentes oficiales de cada país (portales de sus tribunales y de su legislación) se identifican y verifican al desarrollar cada clase. Se contrastan siempre con Chile, sin presentar como cierto lo que depende de fuentes que se verifican al desarrollar cada clase. El objetivo es poder explicar con claridad qué se parece y qué no, y evitar importar instituciones sin entender su contexto.
+La tercera parte recorre espacios y temas especiales: territorio, mar y espacios internacionales, derecho del mar con sus zonas y delimitaciones, medio ambiente y cambio climático, Antártica y polos, integración regional (Mercosur, Alianza del Pacífico y UNASUR, cuya situación vigente se verifica en la fuente oficial) y organismos internacionales y su funcionariado. Cierra con la práctica de audiencias orales ante tribunales internacionales. Es una materia amplia; el módulo la ordena para que cada pieza tenga su lugar y su fuente oficial.
 
 ![Recorrido de las clases del módulo 73](../../assets/modulos/modulo-73-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Viene después de los módulos de derecho internacional, que ya mostraron arbitraje, comercio y cooperación judicial entre países, y cierra el bloque internacional y comparado. Prepara para los módulos de práctica profesional, donde el abogado litiga, negocia y redacta, y donde la comparación sirve para entender mejor las reglas propias.
+Este módulo viene después de los dos de derechos humanos, que ya mostraron el funcionamiento de tratados y órganos internacionales en un campo concreto. Aquí se vuelve al tronco común: las reglas generales que sostienen todos esos sistemas. Es como pasar de estudiar dos edificios a estudiar los cimientos que comparten.
 
-Da por sabidos el proceso civil y penal chilenos, la idea de precedente y de jurisprudencia y la estructura del sistema de tribunales. Sin esa base la comparación no tiene punto de referencia. No exige conocer el inglés jurídico, aunque ayuda leer algunos términos en su idioma original, que el módulo traduce.
+Da por sabidos los conceptos de norma, jerarquía y Estado del Derecho constitucional, y la idea de responsabilidad del Derecho civil. No exige conocimientos previos de relaciones internacionales. Habilita los módulos siguientes del bloque: el derecho internacional privado, que se ocupa de casos entre particulares con elementos extranjeros, el derecho penal internacional y el comercio y la inversión internacionales, que usan la teoría de los tratados y de la responsabilidad del Estado.
 
-Habilita los módulos de escritura, oratoria y prueba: la deposición, la conferencia previa y el discovery son útiles para entender, por contraste, las audiencias preparatorias y la prueba en Chile. También aporta conceptos al módulo de análisis económico del Derecho y al de clínica jurídica y simulaciones.
+También conecta con el módulo de pesca y recursos del mar del bloque de materias especiales, que retoma el derecho del mar visto aquí, y con el de emergencias y catástrofes, donde reaparece el cambio climático.
 
 ## 🧰 Antes de empezar
 
-Conviene conocer cómo se desarrollan un juicio civil y un juicio penal en Chile, porque cada institución extranjera se presenta junto a su equivalente chileno. No se necesita haber visto un proceso estadounidense; no se pretende formar abogados de otro país, sino analistas capaces de comparar.
+Es útil saber cómo se aprueba una ley en Chile y qué hace un Presidente de la República en materia de relaciones exteriores, pero el módulo lo recuerda. No hace falta manejar idiomas extranjeros, aunque los textos originales de muchos tratados están en inglés y en francés; se trabajará con traducciones oficiales cuando existan.
 
-Hábito central del módulo: nunca importar una institución sin preguntar por su contexto. Un instituto extranjero cumple una función dentro de un sistema completo; sacado de él, puede no servir. Para cada clase, escribe qué problema resuelve la institución en su país y cómo se resuelve el mismo problema en Chile.
+Hábitos de estudio propios: distinguir siempre entre un tratado vigente para Chile y uno solo firmado o aprobado por otros Estados; anotar para cada tratado la fecha de vigencia y la fecha de consulta; y no confundir una resolución de un organismo internacional, que a menudo es soft law, con una obligación jurídica.
 
-Los datos de cada país, y de cada estado dentro de Estados Unidos, cambian; se verifican en fuente oficial al desarrollar la clase. No se citan reglas, plazos ni nombres de casos de memoria.
+Cuando una clase mencione plazos, mayorías o procedimientos internos de aprobación, se verifica en la fuente oficial al desarrollarla. No se cita ningún artículo desde la memoria.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-73-01"></a>
-- **73-01 · Objeto y método del derecho comparado** — Explica qué es comparar sistemas jurídicos, para qué sirve y cuáles son los cuidados del método, como evitar traducir mal las instituciones.  
+- **73-01 · Concepto y evolución del derecho internacional público** — Explica qué es el Derecho internacional público, cómo ha evolucionado y en qué se diferencia del Derecho interno. Sirve para fijar las ideas de base.  
   <sub>[← 72-19](modulo-72.md#clase-72-19) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-02 →](#clase-73-02)</sub>
 <a id="clase-73-02"></a>
-- **73-02 · Familias jurídicas y sus clasificaciones** — Presenta las clasificaciones más usadas de familias jurídicas y las críticas que reciben. Enseña a no tomarlas como etiquetas rígidas.  
+- **73-02 · Fuentes: tratado, costumbre y principios generales** — Presenta las tres grandes fuentes, qué las distingue y cómo se prueba cada una. Enseña a identificar la fuente adecuada ante un caso.  
   <sub>[← 73-01](#clase-73-01) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-03 →](#clase-73-03)</sub>
 <a id="clase-73-03"></a>
-- **73-03 · Sistemas religiosos, consuetudinarios y mixtos en perspectiva comparada** — Describe brevemente sistemas basados en religión, costumbre o mezcla y por qué importan en un mundo con migración y comercio.  
+- **73-03 · Jerarquía de normas y normas imperativas de derecho internacional** — Explica cómo se ordenan las normas internacionales y qué son las normas imperativas que ningún acuerdo puede desconocer.  
   <sub>[← 73-02](#clase-73-02) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-04 →](#clase-73-04)</sub>
 <a id="clase-73-04"></a>
-- **73-04 · Tradición romano-germánica y codificación** — Explica el origen romano y germano del sistema chileno y la importancia de los códigos en la forma de pensar el Derecho.  
+- **73-04 · Sujetos del derecho internacional: Estados y organizaciones** — Describe quiénes tienen personalidad internacional y qué diferencia a un Estado de una organización. Aclara el lugar de las personas y las empresas.  
   <sub>[← 73-03](#clase-73-03) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-05 →](#clase-73-05)</sub>
 <a id="clase-73-05"></a>
-- **73-05 · Influencia del Código Civil francés y del derecho español en Chile** — Cuenta cómo el Código Civil francés y la tradición española influyeron en el Derecho chileno y qué quedó de esa herencia.  
+- **73-05 · Convención de Viena sobre el Derecho de los Tratados** — Enseña la estructura básica de esta convención y las reglas que ordenan cómo se hacen y se aplican los tratados. Se verifica la fuente oficial.  
   <sub>[← 73-04](#clase-73-04) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-06 →](#clase-73-06)</sub>
 <a id="clase-73-06"></a>
-- **73-06 · Tradición del common law y su evolución histórica** — Presenta cómo nació el common law en Inglaterra y por qué el juez tuvo un lugar central en la creación del Derecho.  
+- **73-06 · Celebración, reservas y entrada en vigor de tratados** — Explica cómo se pasa de la negociación a la entrada en vigor, y qué son las reservas, que ajustan el efecto de un tratado para un Estado.  
   <sub>[← 73-05](#clase-73-05) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-07 →](#clase-73-07)</sub>
 <a id="clase-73-07"></a>
-- **73-07 · Precedente y jurisprudencia en civil law y common law** — Compara cómo se usan las decisiones judiciales anteriores en ambos sistemas y qué significa obligar o solo orientar.  
+- **73-07 · Interpretación y terminación de tratados** — Enseña las reglas de interpretación de buena fe y las causas por las que un tratado termina o se suspende. Sirve para argumentar el sentido de un texto.  
   <sub>[← 73-06](#clase-73-06) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-08 →](#clase-73-08)</sub>
 <a id="clase-73-08"></a>
-- **73-08 · Fuentes del derecho en ambos sistemas** — Enseña cómo se ordenan las fuentes en cada sistema y qué lugar ocupan la ley, la costumbre y la doctrina.  
+- **73-08 · Soft law, resoluciones y fuentes no vinculantes en la práctica** — Distingue lo que obliga de lo que solo orienta, como resoluciones y declaraciones, y explica por qué influyen en la práctica.  
   <sub>[← 73-07](#clase-73-07) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-09 →](#clase-73-09)</sub>
 <a id="clase-73-09"></a>
-- **73-09 · Procesos y roles del juez: sistema inquisitivo y adversarial** — Compara el rol del juez en un sistema donde investiga y en uno donde arbitra entre las partes, y sus consecuencias.  
+- **73-09 · Procedimiento de aprobación y ratificación de tratados en Chile** — Explica el camino que sigue un tratado en Chile desde su firma hasta su vigencia interna, con las instituciones que intervienen. Se verifica la fuente oficial.  
   <sub>[← 73-08](#clase-73-08) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-10 →](#clase-73-10)</sub>
 <a id="clase-73-10"></a>
-- **73-10 · Convergencias contemporáneas entre sistemas** — Explica cómo los sistemas se acercan, con más leyes en el common law y más jurisprudencia en el civil law.  
+- **73-10 · Rango de los tratados en el ordenamiento interno chileno** — Explica qué lugar ocupan los tratados en la jerarquía normativa chilena y cómo se discute ese rango. Sirve para argumentar con prudencia.  
   <sub>[← 73-09](#clase-73-09) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-11 →](#clase-73-11)</sub>
 <a id="clase-73-11"></a>
-- **73-11 · Derecho comparado latinoamericano y circulación de modelos jurídicos** — Describe cómo los modelos jurídicos viajan entre países de la región y qué se gana y qué se pierde al copiarlos.  
+- **73-11 · Responsabilidad internacional del Estado** — Enseña cuándo un hecho se atribuye a un Estado, qué es un hecho ilícito y qué consecuencias tiene, como cesar y reparar.  
   <sub>[← 73-10](#clase-73-10) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-12 →](#clase-73-12)</sub>
 <a id="clase-73-12"></a>
-- **73-12 · Uso responsable del derecho extranjero en argumentación jurídica** — Enseña a citar y usar el derecho extranjero sin distorsionarlo, indicando sus límites y verificando la fuente.  
+- **73-12 · Inmunidades de jurisdicción y de ejecución de Estados y agentes** — Explica por qué un Estado y sus agentes pueden no ser juzgados o ejecutados en otro país, y cuáles son las excepciones. Sirve para casos con Estados extranjeros.  
   <sub>[← 73-11](#clase-73-11) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-13 →](#clase-73-13)</sub>
 <a id="clase-73-13"></a>
-- **73-13 · Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status** — Explica cómo se organizan las conferencias iniciales y de seguimiento en el proceso civil federal estadounidense y qué se decide en ellas.  
+- **73-13 · Solución pacífica de controversias internacionales** — Describe los medios pacíficos, como la negociación, la mediación, el arbitraje y la vía judicial, para resolver una controversia entre Estados.  
   <sub>[← 73-12](#clase-73-12) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-14 →](#clase-73-14)</sub>
 <a id="clase-73-14"></a>
-- **73-14 · Audiencias preparatorias en sistemas europeos y latinoamericanos: audiencia previa, audiencia preliminar y saneamiento** — Compara las audiencias que preparan el juicio en Europa y Latinoamérica y qué buscan ordenar o depurar antes del debate.  
+- **73-14 · Corte Internacional de Justicia y tribunales internacionales** — Presenta la principal corte entre Estados y otros tribunales, su competencia y cómo se accede a ellos.  
   <sub>[← 73-13](#clase-73-13) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-15 →](#clase-73-15)</sub>
 <a id="clase-73-15"></a>
-- **73-15 · Final pretrial conference y orden previa al juicio en Estados Unidos** — Explica la conferencia final previa al juicio, qué se define allí y cómo se compara con las etapas finales de un proceso chileno.  
+- **73-15 · Territorio, mar y espacios internacionales** — Explica cómo se distribuyen y ejercen las competencias estatales sobre territorio, mar y otros espacios, como el aéreo y el ultraterrestre.  
   <sub>[← 73-14](#clase-73-14) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-16 →](#clase-73-16)</sub>
 <a id="clase-73-16"></a>
-- **73-16 · Case management y litigación compleja en tribunales estadounidenses** — Describe cómo el juez dirige activamente casos complejos y qué herramientas usa para controlar tiempos y costos.  
+- **73-16 · Derecho del mar: zonas marítimas, delimitación y recursos** — Describe las zonas marítimas, cómo se delimitan entre países y qué derechos tienen los Estados sobre sus recursos. Tiene especial interés para Chile.  
   <sub>[← 73-15](#clase-73-15) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-17 →](#clase-73-17)</sub>
 <a id="clase-73-17"></a>
-- **73-17 · Conferencias de cumplimiento y supervisión de órdenes judiciales en perspectiva comparada** — Compara cómo los tribunales vigilan el cumplimiento de sus órdenes y qué audiencias se usan para ello.  
+- **73-17 · Derecho internacional del medio ambiente y cambio climático** — Presenta los principios y tratados sobre ambiente y clima, y cómo se pasa de compromisos políticos a obligaciones jurídicas.  
   <sub>[← 73-16](#clase-73-16) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-18 →](#clase-73-18)</sub>
 <a id="clase-73-18"></a>
-- **73-18 · Meet and confer y conferencias de descubrimiento en Estados Unidos** — Enseña qué es la conversación previa entre abogados para delimitar el descubrimiento de pruebas y por qué evita conflictos.  
+- **73-18 · Antártica y espacios polares en el derecho internacional** — Explica el régimen especial de la Antártica y de las regiones polares y por qué interesa a Chile. Se verifica el texto oficial de los instrumentos.  
   <sub>[← 73-17](#clase-73-17) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-19 →](#clase-73-19)</sub>
 <a id="clase-73-19"></a>
-- **73-19 · Discovery en el proceso civil estadounidense: alcance, proporcionalidad y etapas** — Explica qué es el descubrimiento de información entre las partes, qué límites tiene y cómo se compara con el sistema chileno.  
+- **73-19 · Organizaciones internacionales y Naciones Unidas** — Describe cómo están organizadas las Naciones Unidas y otras organizaciones, y qué tipo de decisiones pueden tomar.  
   <sub>[← 73-18](#clase-73-18) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-20 →](#clase-73-20)</sub>
 <a id="clase-73-20"></a>
-- **73-20 · E-Discovery en Estados Unidos: información almacenada electrónicamente, fuentes y protocolos** — Describe el manejo de información digital en juicio, los protocolos de búsqueda y los problemas de costos y privacidad.  
+- **73-20 · Derecho de la integración regional: Mercosur, Alianza del Pacífico y UNASUR** — Compara los esquemas de integración de la región, sus objetivos y sus diferencias. Se verifica la situación vigente en la fuente oficial.  
   <sub>[← 73-19](#clase-73-19) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-21 →](#clase-73-21)</sub>
 <a id="clase-73-21"></a>
-- **73-21 · Audiencias probatorias en Estados Unidos: evidentiary y suppression hearings** — Explica cómo se debaten los hechos y la admisibilidad de la prueba antes del juicio en este sistema.  
+- **73-21 · Organismos internacionales especializados y funcionariado internacional** — Explica cómo funcionan los organismos especializados y qué reglas rigen a su personal. Sirve para conocer carreras en el ámbito internacional.  
   <sub>[← 73-20](#clase-73-20) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-22 →](#clase-73-22)</sub>
 <a id="clase-73-22"></a>
-- **73-22 · Audiencias de mociones en Estados Unidos: motion hearing, summary judgment y jurisdictional hearing** — Describe las audiencias en que se discuten mociones, como la de juicio sumario, y qué decide el juez en cada caso.  
+- **73-22 · Audiencias orales ante tribunales internacionales: fase escrita y fase oral** — Enseña a preparar la fase escrita y la oral ante un tribunal internacional, con orden de los argumentos y uso de la prueba. Usa casos ficticios.  
   <sub>[← 73-21](#clase-73-21) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-23 →](#clase-73-23)</sub>
 <a id="clase-73-23"></a>
-- **73-23 · Medidas cautelares en Estados Unidos: temporary restraining order y preliminary injunction** — Explica cómo funcionan las órdenes temporales y las medidas previas, y las compara con las medidas cautelares chilenas.  
+- **73-23 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 73-22](#clase-73-22) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-24 →](#clase-73-24)</sub>
 <a id="clase-73-24"></a>
-- **73-24 · Mociones in limine y audiencias Daubert** — Enseña a pedir que se excluyan pruebas o expertos antes del juicio y cómo el juez filtra la prueba científica.  
+- **73-24 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 73-23](#clase-73-23) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-25 →](#clase-73-25)</sub>
 <a id="clase-73-25"></a>
-- **73-25 · Estipulaciones y conferencias de acuerdo procesal en perspectiva comparada** — Compara los acuerdos de las partes sobre hechos o trámites y los efectos que tienen en distintos sistemas.  
-  <sub>[← 73-24](#clase-73-24) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-26 →](#clase-73-26)</sub>
-<a id="clase-73-26"></a>
-- **73-26 · Deposiciones en Estados Unidos: testigos, peritos, representantes corporativos y parte contraria** — Describe cómo se toman declaraciones de testigos y peritos fuera del tribunal y cómo se compara con la prueba testimonial chilena.  
-  <sub>[← 73-25](#clase-73-25) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-27 →](#clase-73-27)</sub>
-<a id="clase-73-27"></a>
-- **73-27 · Privilegio abogado-cliente, work product y protección de información confidencial en el discovery** — Explica qué información queda protegida por la confidencialidad del abogado y del trabajo del abogado y cómo se defiende en el descubrimiento.  
-  <sub>[← 73-26](#clase-73-26) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-28 →](#clase-73-28)</sub>
-<a id="clase-73-28"></a>
-- **73-28 · Inspección de bienes y lugares en el discovery estadounidense** — Describe cómo se inspeccionan lugares y objetos en el proceso de este sistema y qué reglas rigen.  
-  <sub>[← 73-27](#clase-73-27) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-29 →](#clase-73-29)</sub>
-<a id="clase-73-29"></a>
-- **73-29 · Legal hold y litigation hold: deber de preservación en Estados Unidos** — Explica el deber de conservar información cuando se prevé un litigio y qué ocurre si se destruye, y lo compara con Chile.  
-  <sub>[← 73-28](#clase-73-28) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-30 →](#clase-73-30)</sub>
-<a id="clase-73-30"></a>
-- **73-30 · Reglas de evidencia estadounidenses: relevancia, hearsay, autenticación y exclusión** — Presenta las reglas sobre relevancia, testimonio de oídas y autenticación y por qué se excluyen ciertas pruebas.  
-  <sub>[← 73-29](#clase-73-29) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-31 →](#clase-73-31)</sub>
-<a id="clase-73-31"></a>
-- **73-31 · Interrogatorios escritos, solicitudes de producción y solicitudes de admisión de hechos** — Describe herramientas de preguntas escritas y de pedido de documentos y de reconocimiento de hechos, y cómo ayudan a delimitar el conflicto.  
-  <sub>[← 73-30](#clase-73-30) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-32 →](#clase-73-32)</sub>
-<a id="clase-73-32"></a>
-- **73-32 · Subpoenas y citaciones a terceros en el discovery estadounidense** — Explica cómo se obliga a terceros a entregar información o declarar y qué límites tienen esas órdenes.  
-  <sub>[← 73-31](#clase-73-31) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-33 →](#clase-73-33)</sub>
-<a id="clase-73-33"></a>
-- **73-33 · Conferencia de acuerdo (settlement conference) estadounidense frente a la conciliación judicial chilena** — Compara la reunión de acuerdo dirigida por un juez estadounidense con la conciliación judicial en Chile y sus alcances.  
-  <sub>[← 73-32](#clase-73-32) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-34 →](#clase-73-34)</sub>
-<a id="clase-73-34"></a>
-- **73-34 · Negociación en el proceso penal: plea bargaining estadounidense frente al procedimiento abreviado y las salidas alternativas chilenas** — Compara la negociación entre fiscalía y acusado en Estados Unidos con el procedimiento abreviado y las salidas alternativas chilenas, y sus garantías.  
-  <sub>[← 73-33](#clase-73-33) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-35 →](#clase-73-35)</sub>
-<a id="clase-73-35"></a>
-- **73-35 · Oferta formal de transacción en el proceso civil estadounidense (offer of judgment) y figuras chilenas afines** — Explica cómo una oferta formal de pago puede traer consecuencias en costas y qué figuras chilenas se le parecen.  
-  <sub>[← 73-34](#clase-73-34) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-36 →](#clase-73-36)</sub>
-<a id="clase-73-36"></a>
-- **73-36 · Jurado simulado y selección simulada de jurado (mock voir dire) en la tradición estadounidense** — Presenta cómo se ensayan juicios con jurados simulados y la selección simulada de jurados, con sus usos y límites en la preparación.  
-  <sub>[← 73-35](#clase-73-35) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-37 →](#clase-73-37)</sub>
-<a id="clase-73-37"></a>
-- **73-37 · Proceso penal estadounidense: panorama federal y estatal y fases del caso** — Da un panorama de los sistemas federal y estatal, las fases de un caso penal y las diferencias con el procedimiento chileno.  
-  <sub>[← 73-36](#clase-73-36) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-38 →](#clase-73-38)</sub>
-<a id="clase-73-38"></a>
-- **73-38 · Garantías constitucionales del acusado en Estados Unidos: Cuarta, Quinta, Sexta y Octava Enmiendas** — Explica las garantías que la Constitución de ese país reconoce a una persona acusada y cómo se comparan con las chilenas.  
-  <sub>[← 73-37](#clase-73-37) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-39 →](#clase-73-39)</sub>
-<a id="clase-73-39"></a>
-- **73-39 · Primera comparecencia, audiencia preliminar y lectura de cargos en el proceso penal estadounidense** — Describe las primeras actuaciones ante el juez, el control del caso y la lectura de cargos, y su paralelo con el control de detención.  
-  <sub>[← 73-38](#clase-73-38) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-40 →](#clase-73-40)</sub>
-<a id="clase-73-40"></a>
-- **73-40 · Gran jurado en Estados Unidos: función, secreto y acusación formal** — Explica qué es este órgano que decide si hay motivo para acusar, por qué funciona en secreto y qué lo diferencia de la formalización chilena.  
-  <sub>[← 73-39](#clase-73-39) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-41 →](#clase-73-41)</sub>
-<a id="clase-73-41"></a>
-- **73-41 · Fianza y detención previa al juicio en Estados Unidos** — Describe cómo se decide la libertad o la prisión antes del juicio y se compara con la prisión preventiva en Chile.  
-  <sub>[← 73-40](#clase-73-40) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-42 →](#clase-73-42)</sub>
-<a id="clase-73-42"></a>
-- **73-42 · Competencia mental para ser juzgado y acuerdos de culpabilidad en Estados Unidos** — Explica cómo se evalúa si una persona entiende el proceso y qué implican los acuerdos de culpabilidad.  
-  <sub>[← 73-41](#clase-73-41) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-43 →](#clase-73-43)</sub>
-<a id="clase-73-43"></a>
-- **73-43 · Selección del jurado y juicio por jurado o ante juez en Estados Unidos** — Enseña cómo se elige a las personas del jurado, qué se decide ante jurado o ante juez y cómo se organiza el juicio.  
-  <sub>[← 73-42](#clase-73-42) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-44 →](#clase-73-44)</sub>
-<a id="clase-73-44"></a>
-- **73-44 · Sentencia, restitución y revocación de la libertad vigilada en Estados Unidos** — Describe cómo se determina la pena, la reparación y qué ocurre si se incumple la libertad vigilada.  
-  <sub>[← 73-43](#clase-73-43) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-45 →](#clase-73-45)</sub>
-<a id="clase-73-45"></a>
-- **73-45 · Libertad condicional, apelación y habeas corpus tras la condena en Estados Unidos** — Explica cómo se pide libertad condicional, cómo funciona la apelación y qué es el recurso de habeas corpus después de una condena.  
-  <sub>[← 73-44](#clase-73-44) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-46 →](#clase-73-46)</sub>
-<a id="clase-73-46"></a>
-- **73-46 · Mociones posteriores al juicio en el sistema federal estadounidense: new trial y relief from judgment** — Presenta las mociones para pedir un nuevo juicio o la revisión de lo resuelto y las compara con los recursos chilenos.  
-  <sub>[← 73-45](#clase-73-45) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-47 →](#clase-73-47)</sub>
-<a id="clase-73-47"></a>
-- **73-47 · Apelación y alegato oral en tribunales federales y de Nueva York** — Describe cómo se presenta una apelación y cómo es el alegato oral en estos tribunales.  
-  <sub>[← 73-46](#clase-73-46) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-48 →](#clase-73-48)</sub>
-<a id="clase-73-48"></a>
-- **73-48 · Audiencias de supervisión y confirmación en el Congreso de EE. UU.** — Explica las audiencias de control y de confirmación del Congreso y cómo se comparan con el control parlamentario chileno.  
-  <sub>[← 73-47](#clase-73-47) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-49 →](#clase-73-49)</sub>
-<a id="clase-73-49"></a>
-- **73-49 · Audiencias administrativas ante agencias federales estadounidenses y Administrative Law Judges** — Describe cómo las agencias resuelven conflictos mediante jueces administrativos y qué recursos hay después.  
-  <sub>[← 73-48](#clase-73-48) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-50 →](#clase-73-50)</sub>
-<a id="clase-73-50"></a>
-- **73-50 · Juicios de menor cuantía y small claims: comparación con la justicia de policía local** — Compara cómo se resuelven asuntos de pequeña cuantía en Estados Unidos y en Chile, con especial atención a la justicia de policía local.  
-  <sub>[← 73-49](#clase-73-49) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-51 →](#clase-73-51)</sub>
-<a id="clase-73-51"></a>
-- **73-51 · Tribunales administrativos y tribunales de primera instancia del Reino Unido: audiencias** — Explica cómo funcionan los tribunales administrativos y de primera instancia del Reino Unido y en qué se parecen a los chilenos.  
-  <sub>[← 73-50](#clase-73-50) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-52 →](#clase-73-52)</sub>
-<a id="clase-73-52"></a>
-- **73-52 · Jurisdicción personal, jurisdicción material y venue en el sistema estadounidense** — Aclara los conceptos de jurisdicción sobre personas, sobre la materia y el lugar donde se tramita el juicio en Estados Unidos.  
-  <sub>[← 73-51](#clase-73-51) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-53 →](#clase-73-53)</sub>
-<a id="clase-73-53"></a>
-- **73-53 · Organización judicial y competencia en el Reino Unido: Inglaterra y Gales, Escocia e Irlanda del Norte** — Compara cómo se organizan los tribunales en cada parte del Reino Unido y qué competencia tienen.  
-  <sub>[← 73-52](#clase-73-52) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-54 →](#clase-73-54)</sub>
-<a id="clase-73-54"></a>
-- **73-54 · Organización judicial en España y Francia: contencioso-administrativo integrado y dualidad de órdenes** — Describe la organización judicial de España y Francia y cómo trata la jurisdicción administrativa, en comparación con Chile.  
-  <sub>[← 73-53](#clase-73-53) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-55 →](#clase-73-55)</sub>
-<a id="clase-73-55"></a>
-- **73-55 · Organización judicial y competencia en Alemania: jurisdicciones especializadas** — Explica cómo se reparten las competencias en los tribunales alemanes y por qué existen jurisdicciones especializadas.  
-  <sub>[← 73-54](#clase-73-54) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-56 →](#clase-73-56)</sub>
-<a id="clase-73-56"></a>
-- **73-56 · Organización judicial y competencia en Argentina y Brasil: jurisdicción federal y estatal o provincial** — Compara la jurisdicción federal y la estatal o provincial en estos dos países y qué efectos tiene para quien litiga.  
-  <sub>[← 73-55](#clase-73-55) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-57 →](#clase-73-57)</sub>
-<a id="clase-73-57"></a>
-- **73-57 · Organización judicial y competencia en México, Colombia y Perú: amparo, tutela y jurisdicción constitucional** — Explica cómo estos países protegen derechos mediante acciones como el amparo o la tutela y las compara con las acciones constitucionales chilenas de protección de derechos, que se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 73-56](#clase-73-56) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-58 →](#clase-73-58)</sub>
-<a id="clase-73-58"></a>
-- **73-58 · Tribunal de Justicia de la Unión Europea: competencia y acceso** — Describe cómo funciona el tribunal de la Unión Europea, qué tipo de causas conoce y quién puede acudir a él.  
-  <sub>[← 73-57](#clase-73-57) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-59 →](#clase-73-59)</sub>
-<a id="clase-73-59"></a>
-- **73-59 · Precedente en el common law de Canadá, Australia e India: contrastes con Estados Unidos y el Reino Unido** — Compara el uso del precedente en estos países con el de Estados Unidos y el Reino Unido, para ver variaciones dentro del common law.  
-  <sub>[← 73-58](#clase-73-58) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-60 →](#clase-73-60)</sub>
-<a id="clase-73-60"></a>
-- **73-60 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 73-59](#clase-73-59) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-61 →](#clase-73-61)</sub>
-<a id="clase-73-61"></a>
-- **73-61 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 73-60](#clase-73-60) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [73-62 →](#clase-73-62)</sub>
-<a id="clase-73-62"></a>
-- **73-62 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 73-61](#clase-73-61) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [74-01 →](modulo-74.md#clase-74-01)</sub>
+- **73-25 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 73-24](#clase-73-24) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque G](../bloques/G/README.md) · [74-01 →](modulo-74.md#clase-74-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Familia jurídica
+### Fuentes del derecho internacional
 
-Es un grupo de sistemas que comparten origen, método y fuentes, como la romano-germánica o el common law. Sirve para clasificar y para anticipar cómo razona un sistema.
+Son el tratado, la costumbre y los principios generales. Un tratado es como un contrato entre Estados; la costumbre es una práctica repetida que los Estados sienten como obligatoria; los principios generales rellenan vacíos.
 
-### Precedente
+### Norma imperativa
 
-En el common law, una decisión anterior de un tribunal superior obliga a los tribunales inferiores en casos parecidos. En Chile la jurisprudencia orienta, pero no tiene ese efecto vinculante general.
+Es una regla tan básica que ningún tratado puede pasarla por encima. Ejemplo FICTICIO: dos Estados firman un acuerdo para permitir esclavitud; ese pacto sería inválido por chocar con una norma imperativa.
 
-### Discovery
+### Reserva a un tratado
 
-Es la etapa en que las partes se intercambian información y documentos antes del juicio. Ejemplo FICTICIO: una empresa debe entregar correos relevantes a la otra antes de que el caso se vea ante un jurado.
+Es una declaración con la que un Estado excluye o modifica el efecto de una parte del tratado para sí. Permite sumarse sin aceptar todo, pero tiene límites.
 
-### Sistema adversarial
+### Responsabilidad internacional del Estado
 
-El juez dirige y decide, pero las partes llevan la prueba y el debate. Se contrapone al modelo en que el juez investiga; hoy ambos modelos se mezclan en muchos países.
+Cuando un Estado incumple una obligación internacional, debe cesar y reparar. Es la versión entre Estados de la responsabilidad civil.
 
-### Plea bargaining
+### Inmunidad de jurisdicción
 
-Es un acuerdo en el proceso penal estadounidense por el que el acusado se declara culpable a cambio de beneficios. Se compara con las salidas alternativas y el procedimiento abreviado chileno.
+Un Estado extranjero no puede ser juzgado sin más ante tribunales de otro Estado; hay excepciones. Se distingue de la inmunidad de ejecución, que protege sus bienes.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Pensar que common law significa que no hay leyes escritas. | Existen leyes y códigos; la diferencia está en el peso del precedente y en el método. |
-| Creer que los países de civil law no usan jurisprudencia. | La usan, pero con un valor distinto, a menudo persuasivo. |
-| Aplicar al proceso chileno una regla estadounidense de prueba. | Cada sistema tiene reglas propias; se compara pero no se mezcla. |
-| Hablar de 'el derecho de Estados Unidos' como si fuera uno solo. | Hay un sistema federal y cincuenta estatales con reglas distintas. |
-| Citar derecho extranjero sin indicar fuente ni fecha. | Se identifica la norma o decisión, su jurisdicción y la fecha de consulta; la IA no es fuente. |
-| Considerar que un sistema es mejor que otro. | Se compara para entender funciones y costos; la valoración requiere criterios claros. |
+| Tratar todo documento de la ONU como norma obligatoria. | Muchas resoluciones son soft law: orientan pero no obligan por sí mismas. |
+| Pensar que firmar un tratado es lo mismo que quedar obligado. | La firma, la aprobación interna y la ratificación o adhesión son pasos distintos, y la entrada en vigor tiene su propia regla. |
+| Suponer que el rango de un tratado en Chile es igual para todos. | El rango interno depende de la materia y de la interpretación; se verifica en la fuente al desarrollar la clase. |
+| Confundir inmunidad de jurisdicción con impunidad. | Es una regla de respeto entre Estados con excepciones y mecanismos alternativos de reclamo. |
+| Creer que la Corte Internacional de Justicia puede juzgar a cualquier Estado sin su consentimiento. | Su competencia se basa en el consentimiento de los Estados; hay distintas formas de otorgarlo. |
+| Mezclar las zonas marítimas. | Mar territorial, zona económica exclusiva y alta mar tienen reglas distintas; la clase las ordena con un esquema. |
 
 ## ✅ Al terminar podrás
 
-- explicarás las diferencias esenciales entre civil law y common law
-- describirás cómo ha influido la tradición francesa y española en el Derecho chileno
-- compararás el rol del juez y el proceso inquisitivo y adversarial
-- identificarás las etapas del proceso civil y penal estadounidense y su equivalente chileno
-- entenderás cómo se organiza la justicia de otros países en términos generales
-- evaluarás con criterio cuándo se puede citar derecho extranjero en un argumento
-- evitarás trasplantar instituciones sin considerar su contexto
+- distinguirás tratado, costumbre, principios generales y soft law, y sabrás qué fuerza tiene cada uno
+- explicarás el ciclo de vida de un tratado, desde su celebración hasta su terminación
+- describirás cómo se aprueba y se ratifica un tratado en Chile y qué lugar ocupa en el ordenamiento
+- explicarás cuándo un Estado es responsable internacionalmente y qué debe hacer
+- diferenciarás los medios pacíficos de solución de controversias y el papel de la Corte Internacional de Justicia
+- ubicarás las zonas del mar y los espacios internacionales en un mapa
+- reconocerás la estructura de las audiencias orales ante tribunales internacionales
 
 ## 📚 Cómo estudiar el módulo
 
-Divide el módulo en cuatro tramos: método y familias, civil law y common law, proceso estadounidense (civil y penal) y organización judicial de otros países. Dentro del tramo estadounidense, estudia primero el proceso civil y luego el penal, y arma un cuadro paralelo con Chile.
+Estudia el módulo como una escalera. Primer peldaño: fuentes y sujetos. Segundo: tratados, con un esquema del ciclo de vida. Tercero: responsabilidad, inmunidades y controversias. Cuarto: espacios, mar, medio ambiente y polos. Quinto: organizaciones y práctica de audiencias.
 
-Usa fichas con tres columnas: institución, función y equivalente chileno. En el laboratorio adversarial busca errores en una comparación generada por IA, sobre todo generalizaciones de 'Estados Unidos' o de 'Europa'. La evaluación aplicada pide proponer qué institución extranjera podría inspirar una mejora y qué riesgos tendría trasplantarla. Termina anotando qué datos debes verificar por vigencia.
+Para cada peldaño prepara un cuadro de una página. Con el derecho del mar, dibuja un mapa propio de las zonas y explica en voz alta qué puede hacer un Estado costero en cada una. En el laboratorio adversarial revisa una respuesta de IA sobre un tratado y comprueba su texto y su estado de vigencia en la fuente oficial. En la evaluación aplicada se resuelve un caso FICTICIO de controversia entre dos Estados sobre un recurso del mar. Al cerrar, anota los tratados que debes revisar por vigencia.
 
 ## 🏛️ Fuentes del módulo
 
@@ -298,11 +187,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Textos de derecho chileno y comparado |
-| [Poder Judicial](https://www.pjud.cl) | Organización judicial y proceso en Chile para comparar |
-| [Naciones Unidas: Corte Internacional de Justicia](https://www.icj-cij.org) | Práctica de tribunales internacionales, solo como contraste |
-| [Organización de los Estados Americanos](https://www.oas.org) | Instrumentos regionales que circulan entre sistemas latinoamericanos |
-| [Comisión de las Naciones Unidas para el Derecho Mercantil Internacional](https://uncitral.un.org) | Armonización de reglas entre sistemas |
+| [Naciones Unidas: Corte Internacional de Justicia](https://www.icj-cij.org) | Competencia, procedimiento y decisiones |
+| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Tratados de Chile y práctica de la Cancillería |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto de la Constitución y procedimiento de aprobación de tratados |
+| [Organización Mundial del Comercio](https://www.wto.org) | Ejemplo de organismo internacional especializado |
+| [Comisión de las Naciones Unidas para el Derecho Mercantil Internacional](https://uncitral.un.org) | Textos modelo y cooperación jurídica |
 
 ## 🔗 Dónde encaja
 
@@ -312,7 +201,8 @@ Este módulo pertenece al [bloque G](../bloques/G/README.md), que explica el lug
 
 - [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)
 - [Módulo 02 · Historia del Derecho](modulo-02.md)
-- [Módulo 04 · Filosofía y teoría del Derecho](modulo-04.md)
+- [Módulo 11 · Teoría de la Constitución y bases de la institucionalidad](modulo-11.md)
+- [Módulo 71 · Derechos humanos: sistema universal](modulo-71.md)
 
 ## 📚 Clases
 
@@ -320,111 +210,106 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 73-01 | Objeto y método del derecho comparado | contenido | planificada |
-| 73-02 | Familias jurídicas y sus clasificaciones | contenido | planificada |
-| 73-03 | Sistemas religiosos, consuetudinarios y mixtos en perspectiva comparada | contenido | planificada |
-| 73-04 | Tradición romano-germánica y codificación | contenido | planificada |
-| 73-05 | Influencia del Código Civil francés y del derecho español en Chile | contenido | planificada |
-| 73-06 | Tradición del common law y su evolución histórica | contenido | planificada |
-| 73-07 | Precedente y jurisprudencia en civil law y common law | contenido | planificada |
-| 73-08 | Fuentes del derecho en ambos sistemas | contenido | planificada |
-| 73-09 | Procesos y roles del juez: sistema inquisitivo y adversarial | contenido | planificada |
-| 73-10 | Convergencias contemporáneas entre sistemas | contenido | planificada |
-| 73-11 | Derecho comparado latinoamericano y circulación de modelos jurídicos | contenido | planificada |
-| 73-12 | Uso responsable del derecho extranjero en argumentación jurídica | contenido | planificada |
-| 73-13 | Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status | contenido | planificada |
-| 73-14 | Audiencias preparatorias en sistemas europeos y latinoamericanos: audiencia previa, audiencia preliminar y saneamiento | contenido | planificada |
-| 73-15 | Final pretrial conference y orden previa al juicio en Estados Unidos | contenido | planificada |
-| 73-16 | Case management y litigación compleja en tribunales estadounidenses | contenido | planificada |
-| 73-17 | Conferencias de cumplimiento y supervisión de órdenes judiciales en perspectiva comparada | contenido | planificada |
-| 73-18 | Meet and confer y conferencias de descubrimiento en Estados Unidos | contenido | planificada |
-| 73-19 | Discovery en el proceso civil estadounidense: alcance, proporcionalidad y etapas | contenido | planificada |
-| 73-20 | E-Discovery en Estados Unidos: información almacenada electrónicamente, fuentes y protocolos | contenido | planificada |
-| 73-21 | Audiencias probatorias en Estados Unidos: evidentiary y suppression hearings | contenido | planificada |
-| 73-22 | Audiencias de mociones en Estados Unidos: motion hearing, summary judgment y jurisdictional hearing | contenido | planificada |
-| 73-23 | Medidas cautelares en Estados Unidos: temporary restraining order y preliminary injunction | contenido | planificada |
-| 73-24 | Mociones in limine y audiencias Daubert | contenido | planificada |
-| 73-25 | Estipulaciones y conferencias de acuerdo procesal en perspectiva comparada | contenido | planificada |
-| 73-26 | Deposiciones en Estados Unidos: testigos, peritos, representantes corporativos y parte contraria | contenido | planificada |
-| 73-27 | Privilegio abogado-cliente, work product y protección de información confidencial en el discovery | contenido | planificada |
-| 73-28 | Inspección de bienes y lugares en el discovery estadounidense | contenido | planificada |
-| 73-29 | Legal hold y litigation hold: deber de preservación en Estados Unidos | contenido | planificada |
-| 73-30 | Reglas de evidencia estadounidenses: relevancia, hearsay, autenticación y exclusión | contenido | planificada |
-| 73-31 | Interrogatorios escritos, solicitudes de producción y solicitudes de admisión de hechos | contenido | planificada |
-| 73-32 | Subpoenas y citaciones a terceros en el discovery estadounidense | contenido | planificada |
-| 73-33 | Conferencia de acuerdo (settlement conference) estadounidense frente a la conciliación judicial chilena | contenido | planificada |
-| 73-34 | Negociación en el proceso penal: plea bargaining estadounidense frente al procedimiento abreviado y las salidas alternativas chilenas | contenido | planificada |
-| 73-35 | Oferta formal de transacción en el proceso civil estadounidense (offer of judgment) y figuras chilenas afines | contenido | planificada |
-| 73-36 | Jurado simulado y selección simulada de jurado (mock voir dire) en la tradición estadounidense | contenido | planificada |
-| 73-37 | Proceso penal estadounidense: panorama federal y estatal y fases del caso | contenido | planificada |
-| 73-38 | Garantías constitucionales del acusado en Estados Unidos: Cuarta, Quinta, Sexta y Octava Enmiendas | contenido | planificada |
-| 73-39 | Primera comparecencia, audiencia preliminar y lectura de cargos en el proceso penal estadounidense | contenido | planificada |
-| 73-40 | Gran jurado en Estados Unidos: función, secreto y acusación formal | contenido | planificada |
-| 73-41 | Fianza y detención previa al juicio en Estados Unidos | contenido | planificada |
-| 73-42 | Competencia mental para ser juzgado y acuerdos de culpabilidad en Estados Unidos | contenido | planificada |
-| 73-43 | Selección del jurado y juicio por jurado o ante juez en Estados Unidos | contenido | planificada |
-| 73-44 | Sentencia, restitución y revocación de la libertad vigilada en Estados Unidos | contenido | planificada |
-| 73-45 | Libertad condicional, apelación y habeas corpus tras la condena en Estados Unidos | contenido | planificada |
-| 73-46 | Mociones posteriores al juicio en el sistema federal estadounidense: new trial y relief from judgment | contenido | planificada |
-| 73-47 | Apelación y alegato oral en tribunales federales y de Nueva York | contenido | planificada |
-| 73-48 | Audiencias de supervisión y confirmación en el Congreso de EE. UU. | contenido | planificada |
-| 73-49 | Audiencias administrativas ante agencias federales estadounidenses y Administrative Law Judges | contenido | planificada |
-| 73-50 | Juicios de menor cuantía y small claims: comparación con la justicia de policía local | contenido | planificada |
-| 73-51 | Tribunales administrativos y tribunales de primera instancia del Reino Unido: audiencias | contenido | planificada |
-| 73-52 | Jurisdicción personal, jurisdicción material y venue en el sistema estadounidense | contenido | planificada |
-| 73-53 | Organización judicial y competencia en el Reino Unido: Inglaterra y Gales, Escocia e Irlanda del Norte | contenido | planificada |
-| 73-54 | Organización judicial en España y Francia: contencioso-administrativo integrado y dualidad de órdenes | contenido | planificada |
-| 73-55 | Organización judicial y competencia en Alemania: jurisdicciones especializadas | contenido | planificada |
-| 73-56 | Organización judicial y competencia en Argentina y Brasil: jurisdicción federal y estatal o provincial | contenido | planificada |
-| 73-57 | Organización judicial y competencia en México, Colombia y Perú: amparo, tutela y jurisdicción constitucional | contenido | planificada |
-| 73-58 | Tribunal de Justicia de la Unión Europea: competencia y acceso | contenido | planificada |
-| 73-59 | Precedente en el common law de Canadá, Australia e India: contrastes con Estados Unidos y el Reino Unido | contenido | planificada |
-| 73-60 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 73-61 | Evaluación aplicada | cierre | planificada |
-| 73-62 | Integración y control de vigencia | cierre | planificada |
+| 73-01 | Concepto y evolución del derecho internacional público | contenido | planificada |
+| 73-02 | Fuentes: tratado, costumbre y principios generales | contenido | planificada |
+| 73-03 | Jerarquía de normas y normas imperativas de derecho internacional | contenido | planificada |
+| 73-04 | Sujetos del derecho internacional: Estados y organizaciones | contenido | planificada |
+| 73-05 | Convención de Viena sobre el Derecho de los Tratados | contenido | planificada |
+| 73-06 | Celebración, reservas y entrada en vigor de tratados | contenido | planificada |
+| 73-07 | Interpretación y terminación de tratados | contenido | planificada |
+| 73-08 | Soft law, resoluciones y fuentes no vinculantes en la práctica | contenido | planificada |
+| 73-09 | Procedimiento de aprobación y ratificación de tratados en Chile | contenido | planificada |
+| 73-10 | Rango de los tratados en el ordenamiento interno chileno | contenido | planificada |
+| 73-11 | Responsabilidad internacional del Estado | contenido | planificada |
+| 73-12 | Inmunidades de jurisdicción y de ejecución de Estados y agentes | contenido | planificada |
+| 73-13 | Solución pacífica de controversias internacionales | contenido | planificada |
+| 73-14 | Corte Internacional de Justicia y tribunales internacionales | contenido | planificada |
+| 73-15 | Territorio, mar y espacios internacionales | contenido | planificada |
+| 73-16 | Derecho del mar: zonas marítimas, delimitación y recursos | contenido | planificada |
+| 73-17 | Derecho internacional del medio ambiente y cambio climático | contenido | planificada |
+| 73-18 | Antártica y espacios polares en el derecho internacional | contenido | planificada |
+| 73-19 | Organizaciones internacionales y Naciones Unidas | contenido | planificada |
+| 73-20 | Derecho de la integración regional: Mercosur, Alianza del Pacífico y UNASUR | contenido | planificada |
+| 73-21 | Organismos internacionales especializados y funcionariado internacional | contenido | planificada |
+| 73-22 | Audiencias orales ante tribunales internacionales: fase escrita y fase oral | contenido | planificada |
+| 73-23 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 73-24 | Evaluación aplicada | cierre | planificada |
+| 73-25 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-26 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque G](../../docs/glosarios/bloque-G.md).
+59 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque G](../../docs/glosarios/bloque-G.md).
 
-- **[circulación de modelos jurídicos](../../docs/glosarios/letra-c.md):** El paso de ideas y reglas jurídicas de unos países a otros.
-- **[civil law](../../docs/glosarios/letra-c.md):** Tradición jurídica donde la ley escrita y los códigos son la fuente principal.
-- **[Código Civil francés (influencia)](../../docs/glosarios/letra-c.md):** El código napoleónico, que sirvió de modelo a muchos códigos de América Latina.
-- **[common law](../../docs/glosarios/letra-c.md):** Tradición jurídica de países como Inglaterra y Estados Unidos, donde los jueces crean derecho con sus sentencias.
-- **[convergencia de sistemas](../../docs/glosarios/letra-c.md):** Cada vez se parecen más los sistemas de distintos países en la forma de resolver conflictos.
-- **[derecho comparado](../../docs/glosarios/letra-d.md):** Estudio de cómo distintos países regulan un mismo problema, para entender y mejorar el derecho.
-- **[derecho consuetudinario (sistema)](../../docs/glosarios/letra-d.md):** Sistemas jurídicos en que las normas se basan sobre todo en la costumbre y la tradición de la comunidad.
-- **[derecho extranjero (uso en argumentación)](../../docs/glosarios/letra-d.md):** Citar leyes o fallos de otros países para apoyar un argumento, con cuidado.
-- **[derecho religioso (sistema)](../../docs/glosarios/letra-d.md):** Sistemas jurídicos en que las reglas provienen de textos y tradiciones religiosas.
-- **[derecho romano-germánico](../../docs/glosarios/letra-d.md):** Tradición jurídica basada en códigos y en el derecho romano, a la que pertenece Chile.
-- **[equity](../../docs/glosarios/letra-e.md):** Reglas del common law inglés creadas para corregir la rigidez de la ley y dar soluciones más justas.
-- **[falsos amigos](../../docs/glosarios/letra-f.md):** Palabras de otro idioma que se parecen a una española pero significan otra cosa.
-- **[familia jurídica](../../docs/glosarios/letra-f.md):** Grupo de sistemas jurídicos que comparten origen, técnicas y estilo.
-- **[fuentes formales del derecho](../../docs/glosarios/letra-f.md):** Las vías por las que nacen las normas: ley, costumbre, jurisprudencia, doctrina, entre otras.
-- **[jurado y juez profesional](../../docs/glosarios/letra-j.md):** En algunos países un grupo de ciudadanos decide los hechos; en otros, lo hace un juez profesional.
-- **[jurisprudencia (civil law)](../../docs/glosarios/letra-j.md):** El conjunto de fallos de los tribunales que ayudan a interpretar la ley.
-- **[método comparativo](../../docs/glosarios/letra-m.md):** La forma de estudiar el derecho de varios países para ver parecidos y diferencias.
-- **[método funcional](../../docs/glosarios/letra-m.md):** Comparar instituciones de distintos países según el problema que resuelven, no solo por su nombre.
-- **[microcomparación y macrocomparación](../../docs/glosarios/letra-m.md):** Comparar una institución concreta es microcomparación; comparar sistemas enteros es macrocomparación.
-- **[precedente vinculante y persuasivo](../../docs/glosarios/letra-p.md):** Un fallo anterior puede obligar a un tribunal a seguirlo, o solo servirle de guía.
-- **[ratio decidendi y obiter dictum](../../docs/glosarios/letra-r.md):** La razón central de un fallo y los comentarios laterales que contiene.
-- **[sistema adversarial](../../docs/glosarios/letra-s.md):** Modelo de juicio donde las partes se enfrentan ante un juez que actúa como árbitro neutral.
-- **[sistema inquisitivo](../../docs/glosarios/letra-s.md):** Modelo de proceso en que el juez dirige la investigación y gran parte del caso.
-- **[sistema jurídico mixto](../../docs/glosarios/letra-s.md):** Un país cuyo derecho combina elementos de más de una tradición.
-- **[stare decisis](../../docs/glosarios/letra-s.md):** Regla de que los tribunales deben seguir lo decidido en casos anteriores similares.
-- **[trasplante jurídico](../../docs/glosarios/letra-t.md):** Cuando una institución jurídica de un país se copia o adapta en otro.
+- **[adhesión](../../docs/glosarios/letra-a.md):** Cuando un Estado se une a un tratado que otros ya negociaron y firmaron.
+- **[agotamiento de los recursos internos](../../docs/glosarios/letra-a.md):** Exigencia de intentar primero todos los caminos judiciales del propio país antes de acudir a una instancia internacional.
+- **[arbitraje interestatal](../../docs/glosarios/letra-a.md):** Los Estados en disputa aceptan que un árbitro decida y respetan su decisión.
+- **[Asamblea General de las Naciones Unidas](../../docs/glosarios/letra-a.md):** El órgano de la ONU donde están representados todos los Estados miembros.
+- **[atribución de conducta al Estado](../../docs/glosarios/letra-a.md):** Reglas que determinan cuándo lo que hizo una persona se considera hecho por el Estado.
+- **[cambio climático (derecho internacional)](../../docs/glosarios/letra-c.md):** El calentamiento del planeta y las reglas internacionales para reducir sus causas y efectos.
+- **[cambio fundamental de circunstancias](../../docs/glosarios/letra-c.md):** Una situación nueva y muy distinta que, en casos muy limitados, permite terminar un tratado.
+- **[Carta de la Organización de los Estados Americanos](../../docs/glosarios/letra-c.md):** El tratado que creó la OEA y define cómo funciona.
+- **[Carta de las Naciones Unidas](../../docs/glosarios/letra-c.md):** El tratado fundacional de la ONU, que fija sus objetivos y órganos.
+- **[circunstancias que excluyen la ilicitud](../../docs/glosarios/letra-c.md):** Situaciones, como la legítima defensa o la fuerza mayor, que justifican una conducta que normalmente sería ilegal.
+- **[Consejo de Seguridad](../../docs/glosarios/letra-c.md):** El órgano de la ONU encargado de mantener la paz y la seguridad internacionales.
+- **[contramedida](../../docs/glosarios/letra-c.md):** Reacción de un Estado que responde a un acto ilegal de otro con una medida que normalmente sería ilegal.
+- **[Convención de Viena sobre el Derecho de los Tratados](../../docs/glosarios/letra-c.md):** Tratado que fija las reglas sobre cómo se hacen, interpretan y terminan los tratados.
+- **[Corte Internacional de Justicia](../../docs/glosarios/letra-c.md):** Tribunal principal de la ONU que resuelve conflictos entre países.
+- **[cosa juzgada internacional](../../docs/glosarios/letra-c.md):** El caso ya resuelto por un tribunal internacional no se vuelve a discutir igual.
+- **[costumbre internacional](../../docs/glosarios/letra-c.md):** Regla que los países siguen de manera constante porque la consideran obligatoria.
+- **[denuncia de un tratado](../../docs/glosarios/letra-d.md):** Cuando un Estado anuncia que se retira de un tratado.
+- **[depositario de un tratado](../../docs/glosarios/letra-d.md):** La entidad que guarda el texto del tratado y los documentos de los Estados que lo aceptan.
+- **[derechos esenciales que emanan de la naturaleza humana](../../docs/glosarios/letra-d.md):** Expresión de la Constitución que reconoce derechos que existen aunque no estén todos escritos en ella.
+- **[espacio ultraterrestre](../../docs/glosarios/letra-e.md):** El espacio más allá de la atmósfera, que no puede ser apropiado por ningún país.
+- **[Estado (derecho internacional)](../../docs/glosarios/letra-e.md):** Una comunidad con territorio, población y gobierno propios, reconocida como país.
+- **[excepción preliminar](../../docs/glosarios/letra-e.md):** Alegación del Estado, al inicio de un caso internacional, para que no se examine el fondo.
+- **[fuentes del derecho internacional](../../docs/glosarios/letra-f.md):** Las maneras en que nacen las reglas entre países: tratados, costumbre y principios generales.
+- **[hecho ilícito internacional](../../docs/glosarios/letra-h.md):** Una conducta de un Estado que incumple una obligación internacional.
+- **[inmunidad de ejecución](../../docs/glosarios/letra-i.md):** Protección de los bienes de un Estado extranjero frente a embargos o remates.
+- **[inmunidad de jurisdicción](../../docs/glosarios/letra-i.md):** Regla por la cual un país no puede ser juzgado por los tribunales de otro sin su consentimiento.
+- **[inmunidad diplomática](../../docs/glosarios/letra-i.md):** Protección que tienen los diplomáticos para que el país donde trabajan no los juzgue ni los detenga.
+- **[integración regional](../../docs/glosarios/letra-i.md):** Cuando varios países se unen para coordinar su economía o su política.
+- **[ius cogens](../../docs/glosarios/letra-i.md):** Normas tan fundamentales que ningún tratado puede contradecirlas.
+- **[jurisdicción de la Corte Internacional de Justicia](../../docs/glosarios/letra-j.md):** Los casos que puede resolver la Corte de La Haya, que dependen de que los Estados la acepten.
+- **[jurisprudencia y doctrina (fuentes auxiliares)](../../docs/glosarios/letra-j.md):** Fallos y opiniones de expertos que ayudan a determinar qué dice el derecho internacional.
+- **[jus cogens](../../docs/glosarios/letra-j.md):** Normas internacionales tan importantes que ningún país puede dejarlas de lado, ni siquiera por un tratado.
+- **[Naciones Unidas](../../docs/glosarios/letra-n.md):** Organización mundial de países creada para mantener la paz y promover los derechos y la cooperación.
+- **[negociación, adopción y firma del tratado](../../docs/glosarios/letra-n.md):** Las primeras etapas para hacer un tratado: conversar los términos, aprobar el texto y firmarlo.
+- **[negociación, buenos oficios, mediación y conciliación](../../docs/glosarios/letra-n.md):** Formas amistosas de resolver una disputa entre Estados, con o sin ayuda de un tercero.
+- **[norma imperativa de derecho internacional](../../docs/glosarios/letra-n.md):** Regla tan fundamental que ningún acuerdo entre países puede dejarla sin efecto.
+- **[nulidad de los tratados](../../docs/glosarios/letra-n.md):** Causas que dejan sin valor a un tratado, como el engaño o la fuerza.
+- **[obligación erga omnes](../../docs/glosarios/letra-o.md):** Obligación que un Estado debe a toda la comunidad internacional, no solo a otro país en particular.
+- **[opinión consultiva](../../docs/glosarios/letra-o.md):** Respuesta de un tribunal internacional a una consulta jurídica, sin resolver un conflicto concreto.
+- **[organización internacional](../../docs/glosarios/letra-o.md):** Una entidad creada por varios Estados para cumplir fines comunes, como la ONU.
+- **[pacta sunt servanda](../../docs/glosarios/letra-p.md):** Principio de que los acuerdos se cumplen.
+- **[principio de precaución](../../docs/glosarios/letra-p.md):** Ante un riesgo grave para el ambiente, se actúa para prevenirlo aunque falte certeza científica total.
+- **[protección diplomática](../../docs/glosarios/letra-p.md):** El Estado reclama a otro Estado en nombre de un nacional suyo perjudicado.
+- **[protocolo facultativo](../../docs/glosarios/letra-p.md):** Un tratado adicional que agrega algo a otro tratado, y que cada Estado decide si acepta o no.
+- **[ratificación](../../docs/glosarios/letra-r.md):** Acto por el cual un país confirma que quedará obligado por un tratado; normalmente sigue a la firma, aunque también puede obligarse por adhesión.
+- **[reconocimiento de Estados y gobiernos](../../docs/glosarios/letra-r.md):** Cuando un país acepta que otro es un Estado o que cierto gobierno lo representa.
+- **[reserva a un tratado](../../docs/glosarios/letra-r.md):** Declaración de un país que dice que no aceptará una parte de un tratado o la entenderá de cierto modo.
+- **[responsabilidad internacional del Estado](../../docs/glosarios/letra-r.md):** Obligación de un país de reparar cuando incumple una de sus obligaciones internacionales.
+- **[Secretaría General de las Naciones Unidas](../../docs/glosarios/letra-s.md):** El órgano administrativo de la ONU, dirigido por su Secretario General.
+- **[Sistema del Tratado Antártico](../../docs/glosarios/letra-s.md):** El conjunto de acuerdos que regulan el uso pacífico y científico de la Antártica.
+- **[soft law](../../docs/glosarios/letra-s.md):** Reglas o recomendaciones internacionales que no obligan jurídicamente, pero orientan la conducta de los países.
+- **[solución pacífica de controversias](../../docs/glosarios/letra-s.md):** Obligación de resolver los conflictos entre países sin usar la fuerza.
+- **[sujeto de derecho internacional](../../docs/glosarios/letra-s.md):** Quien puede tener derechos y deberes directamente según las reglas entre países.
+- **[territorio (derecho internacional)](../../docs/glosarios/letra-t.md):** El espacio de tierra, mar y aire sobre el que un Estado ejerce su autoridad.
+- **[tratado bilateral y multilateral](../../docs/glosarios/letra-t.md):** Un tratado entre dos Estados es bilateral; entre muchos, es multilateral.
+- **[tratado ejecutivo o acuerdo en forma simplificada](../../docs/glosarios/letra-t.md):** Acuerdo que entra en vigor sin pasar por todo el trámite de aprobación de un tratado completo.
+- **[tratado internacional](../../docs/glosarios/letra-t.md):** Acuerdo escrito entre Estados u organizaciones, regido por el derecho internacional.
+- **[Tribunal Internacional del Derecho del Mar](../../docs/glosarios/letra-t.md):** Tribunal especializado en disputas sobre el uso del mar.
+- **[zona de libre comercio y unión aduanera](../../docs/glosarios/letra-z.md):** En la zona de libre comercio los países se rebajan impuestos entre sí; en la unión aduanera, además, cobran lo mismo a terceros.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 73-60. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 73-61, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 73-23. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 73-24, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Internacional y derechos humanos](../../rutas/internacional.md)
-- [Académico](../../rutas/academico.md)
-- [Derecho romano y tradición civil](../../rutas/derecho-romano.md)
+- [Derechos humanos y litigio de interés público](../../rutas/derechos-humanos.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

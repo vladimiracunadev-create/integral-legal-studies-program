@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 14 · Derecho administrativo general
+# Módulo 14 · Orgánica del Estado: poderes, Congreso y proceso legislativo
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,163 +16,166 @@
 
 ![Módulo 14](../../assets/modulos/modulo-14.svg)
 
-**Bloque B · Derecho público** · 24 clases (21 de contenido y 3 de cierre) · Clases 14-01–14-24 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 25 clases (22 de contenido y 3 de cierre) · Clases 14-01–14-25 · Jurisdicción principal: Chile
 
 [← Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 15 →](modulo-15.md)
 
 ## 🎯 Objetivo
 
-dominar los principios, la organización y los actos de la Administración del Estado.
+entender la organización de los poderes del Estado y el proceso de formación de la ley.
 
 ## 📖 De qué trata
 
-Introduce la lógica propia del Derecho administrativo: una autoridad que actúa con poder, pero solo dentro de la ley. Enseña a analizar un acto administrativo, su procedimiento y los modos de impugnarlo.
+Muestra el reparto del poder en el Estado chileno y el camino que sigue una ley hasta ser norma. También revisa los controles políticos y el gobierno regional. Todo el módulo se apoya en ejemplos FICTICIOS y en el texto oficial vigente.
 
-Este módulo estudia cómo actúa la Administración del Estado y qué reglas la limitan cuando se relaciona con las personas. Empieza con el concepto y las fuentes del Derecho administrativo y con la organización administrativa: ministerios, servicios públicos, descentralización y desconcentración, y la actividad empresarial del Estado.
+Este módulo explica cómo está organizado el poder del Estado chileno y cómo se hace una ley. Empieza con la separación de funciones y los órganos del Estado: quién gobierna, quién legisla y quién juzga. Sigue con el Presidente, los ministros de Estado y el gabinete, y con el Congreso Nacional: su composición, su funcionamiento y las atribuciones exclusivas de la Cámara de Diputadas y Diputados y del Senado.
 
-El núcleo del módulo es el acto administrativo: qué es, qué elementos tiene, cuándo es válido, y cómo se tramita el procedimiento administrativo general, con sus plazos, notificaciones y recursos internos. Se estudia luego cuándo y cómo la Administración puede dejar sin efecto sus actos, por invalidación o revocación, y de qué manera los tribunales controlan lo que hace, en el llamado contencioso administrativo.
+Luego se detiene en las materias de ley y la jerarquía de las leyes, el proceso legislativo paso a paso y la Ley de Presupuestos con la administración financiera del Estado. Después revisa mecanismos de control político y de responsabilidad: la acusación constitucional, que es la forma chilena de lo que en el Derecho comparado se llama juicio político, y la responsabilidad de ministros y de los magistrados.
 
-La segunda mitad cubre la función pública y el estatuto administrativo, los servicios públicos y las concesiones, y la expropiación y las limitaciones por utilidad pública. Cierra con un tema práctico: qué hacer ante un vacío normativo en el derecho público, donde la lógica no es la misma que en el privado. Sirve a quien trabaja con o contra la Administración.
+También recorre el gobierno y la administración regional y los regímenes territoriales especiales. Es un módulo amplio que sirve para entender quién puede hacer qué, con qué límites y cómo se responde por los abusos. Todo se explica con ejemplos FICTICIOS y remite a la fuente oficial para los textos vigentes.
 
 ![Recorrido de las clases del módulo 14](../../assets/modulos/modulo-14-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Requiere Teoría de la Constitución y Orgánica del Estado: sin saber quién tiene qué competencia y con qué límites, el estudio del acto administrativo se queda sin base. La idea de legalidad, fundamental aquí, nace en esos módulos.
+Se apoya en Teoría de la Constitución, de donde viene la idea de órganos y competencias. Conviene haber estudiado Derechos fundamentales y Justicia constitucional, que muestran los límites a estos poderes.
 
-Habilita Derecho administrativo sancionador y responsabilidad del Estado, Contratación pública, municipalidades, probidad y Contraloría, y Transparencia, datos personales y gobierno abierto. Es el módulo que todos esos tres necesitan como vocabulario común, y por eso se ubica antes en el bloque de Derecho público.
+Habilita Derecho administrativo general, que parte de la organización del Ejecutivo y de la idea de legalidad, y los módulos de contratación pública, municipalidades y control, donde se aplican las reglas presupuestarias y de responsabilidad. También sirve para quienes estudian políticas públicas, el trabajo legislativo o los reclamos contra el Estado.
 
 ## 🧰 Antes de empezar
 
-No necesitas haber trabajado en el Estado. Sí te ayudará leer con ojo de ciudadano: cualquier trámite (un permiso, una patente, una beca) es un acto administrativo en potencia. Guarda ejemplos cotidianos para ilustrar cada concepto.
+No se necesita experiencia política. Se requiere distinguir lo jurídico (competencias, procedimientos, límites) de lo político (opiniones, estrategias). El módulo se enfoca en lo primero y describe las instituciones tal como la ley las organiza.
 
-Recuerda que en derecho público la regla de partida es inversa a la de los particulares: la Administración solo puede hacer lo que la ley le autoriza. Los textos exactos, plazos y órganos se verifican en la fuente oficial al desarrollar cada clase, y los ejemplos son FICTICIOS.
+Ten un esquema simple a mano con los tres poderes y sus relaciones. Cuando se mencionen procedimientos de acusación, de tramitación de leyes o regímenes territoriales, el texto exacto y los plazos se verifican en la fuente oficial al desarrollar cada clase.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-14-01"></a>
-- **14-01 · [Concepto y fuentes del Derecho administrativo 📄](../clases/14/14-01.md)** — Define el Derecho administrativo y explica de dónde provienen sus normas.  
-  <sub>[← 13-24](modulo-13.md#clase-13-24) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-02 →](#clase-14-02)</sub>
+- **14-01 · [Separación de funciones y órganos del Estado 📄](../clases/14/14-01.md)** — Explica cómo se reparten las funciones de gobernar, legislar y juzgar y qué es un órgano del Estado.  
+  <sub>[← 13-14](modulo-13.md#clase-13-14) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-02 →](#clase-14-02)</sub>
 <a id="clase-14-02"></a>
-- **14-02 · [Principios de la Administración del Estado 📄](../clases/14/14-02.md)** — Presenta los principios que rigen a la Administración del Estado, como legalidad, eficiencia y control, con ejemplos FICTICIOS.  
+- **14-02 · [Presidente de la República: elección y atribuciones 📄](../clases/14/14-02.md)** — Estudia cómo se elige al Presidente y cuáles son sus atribuciones como jefe de Estado y de Gobierno.  
   <sub>[← 14-01](#clase-14-01) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-03 →](#clase-14-03)</sub>
 <a id="clase-14-03"></a>
-- **14-03 · [Organización administrativa: centralización y descentralización 📄](../clases/14/14-03.md)** — Compara centralización y descentralización y muestra cómo se distribuyen las tareas entre órganos.  
+- **14-03 · [Ministros de Estado y gabinete 📄](../clases/14/14-03.md)** — Explica qué son los ministros, cómo se organiza el gabinete y qué responsabilidades asumen.  
   <sub>[← 14-02](#clase-14-02) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-04 →](#clase-14-04)</sub>
 <a id="clase-14-04"></a>
-- **14-04 · [Servicios públicos y órganos autónomos 📄](../clases/14/14-04.md)** — Explica qué son los servicios públicos y los órganos autónomos y qué diferencias tienen con el resto de la Administración.  
+- **14-04 · [Potestad reglamentaria y decretos 📄](../clases/14/14-04.md)** — Enseña la potestad reglamentaria y cómo se dictan decretos, con la diferencia entre ley y reglamento.  
   <sub>[← 14-03](#clase-14-03) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-05 →](#clase-14-05)</sub>
 <a id="clase-14-05"></a>
-- **14-05 · [Empresas públicas y actividad empresarial del Estado 📄](../clases/14/14-05.md)** — Estudia las empresas del Estado y el alcance de su actividad empresarial, con sus límites y controles.  
+- **14-05 · [Composición y funcionamiento del Congreso Nacional 📄](../clases/14/14-05.md)** — Describe cómo se compone el Congreso Nacional y cómo funcionan sus dos cámaras, comisiones y sesiones.  
   <sub>[← 14-04](#clase-14-04) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-06 →](#clase-14-06)</sub>
 <a id="clase-14-06"></a>
-- **14-06 · [Potestades administrativas y discrecionalidad 📄](../clases/14/14-06.md)** — Enseña qué son las potestades administrativas, cómo se ejercen y dónde termina la discrecionalidad.  
+- **14-06 · [Estatuto parlamentario: inviolabilidad y fuero 📄](../clases/14/14-06.md)** — Estudia las garantías parlamentarias como la inviolabilidad y el fuero, y por qué existen y qué límites tienen.  
   <sub>[← 14-05](#clase-14-05) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-07 →](#clase-14-07)</sub>
 <a id="clase-14-07"></a>
-- **14-07 · [Acto administrativo: concepto y elementos 📄](../clases/14/14-07.md)** — Define el acto administrativo y explica sus elementos, para poder analizar si una decisión es válida.  
+- **14-07 · [Atribuciones exclusivas de la Cámara y del Senado 📄](../clases/14/14-07.md)** — Compara las atribuciones exclusivas de la Cámara de Diputadas y Diputados y las del Senado.  
   <sub>[← 14-06](#clase-14-06) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-08 →](#clase-14-08)</sub>
 <a id="clase-14-08"></a>
-- **14-08 · [Clasificación de los actos administrativos 📄](../clases/14/14-08.md)** — Presenta los distintos tipos de actos administrativos y para qué sirve clasificarlos.  
+- **14-08 · [Fiscalización parlamentaria y comisiones investigadoras 📄](../clases/14/14-08.md)** — Explica la fiscalización parlamentaria y el funcionamiento de las comisiones investigadoras, y qué pueden y qué no pueden hacer.  
   <sub>[← 14-07](#clase-14-07) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-09 →](#clase-14-09)</sub>
 <a id="clase-14-09"></a>
-- **14-09 · [Procedimiento administrativo general 📄](../clases/14/14-09.md)** — Recorre el procedimiento administrativo general, sus etapas y principios, para saber qué debe cumplir una resolución.  
+- **14-09 · [Materias de ley y jerarquía de las leyes 📄](../clases/14/14-09.md)** — Enseña qué materias deben regularse por ley y cómo se ordenan los distintos tipos de leyes por jerarquía.  
   <sub>[← 14-08](#clase-14-08) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-10 →](#clase-14-10)</sub>
 <a id="clase-14-10"></a>
-- **14-10 · [Silencio administrativo 📄](../clases/14/14-10.md)** — Explica el silencio administrativo, cuándo ocurre y qué efectos tiene para quien espera una respuesta.  
+- **14-10 · [Iniciativa, tramitación y urgencias legislativas 📄](../clases/14/14-10.md)** — Recorre el camino de un proyecto: quién puede presentarlo, cómo se tramita y qué significan las urgencias.  
   <sub>[← 14-09](#clase-14-09) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-11 →](#clase-14-11)</sub>
 <a id="clase-14-11"></a>
-- **14-11 · [Invalidación y revocación de actos 📄](../clases/14/14-11.md)** — Distingue invalidación y revocación de actos y explica cuándo puede la Administración volver sobre sus decisiones.  
+- **14-11 · [Ley de Presupuestos y administración financiera del Estado 📄](../clases/14/14-11.md)** — Explica cómo se prepara y aprueba la ley de presupuestos y cómo se administran los recursos del Estado.  
   <sub>[← 14-10](#clase-14-10) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-12 →](#clase-14-12)</sub>
 <a id="clase-14-12"></a>
-- **14-12 · [Recursos administrativos 📄](../clases/14/14-12.md)** — Presenta los recursos administrativos, sus plazos generales y cómo elegir entre ellos, verificando lo pertinente en la fuente oficial.  
+- **14-12 · [Veto y promulgación de la ley 📄](../clases/14/14-12.md)** — Estudia el veto presidencial y la promulgación, y cómo termina el camino de una ley.  
   <sub>[← 14-11](#clase-14-11) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-13 →](#clase-14-13)</sub>
 <a id="clase-14-13"></a>
-- **14-13 · [Contencioso administrativo y control judicial 📄](../clases/14/14-13.md)** — Explica cómo se controla judicialmente a la Administración y qué vías existen para impugnar sus actos.  
+- **14-13 · [Acusación constitucional 📄](../clases/14/14-13.md)** — Explica la acusación constitucional, a quién se dirige, qué trámite sigue y qué consecuencias puede tener.  
   <sub>[← 14-12](#clase-14-12) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-14 →](#clase-14-14)</sub>
 <a id="clase-14-14"></a>
-- **14-14 · [Nulidad de derecho público y acción de plena jurisdicción 📄](../clases/14/14-14.md)** — Estudia la nulidad de derecho público y presenta «plena jurisdicción» como un término de la doctrina, para distinguir qué se puede pedir según las fuentes oficiales y la doctrina que se verifique al desarrollar la clase.  
+- **14-14 · [Poder Judicial y órganos autónomos del Estado 📄](../clases/14/14-14.md)** — Presenta el Poder Judicial y los órganos autónomos del Estado, y explica por qué se les protege de la influencia política.  
   <sub>[← 14-13](#clase-14-13) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-15 →](#clase-14-15)</sub>
 <a id="clase-14-15"></a>
-- **14-15 · [Función pública y estatuto administrativo 📄](../clases/14/14-15.md)** — Explica la función pública y el estatuto de los funcionarios, sus derechos y deberes.  
+- **14-15 · [Gobierno y administración regional 📄](../clases/14/14-15.md)** — Describe el gobierno y la administración regional, y cómo se reparten las tareas entre las autoridades regionales.  
   <sub>[← 14-14](#clase-14-14) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-16 →](#clase-14-16)</sub>
 <a id="clase-14-16"></a>
-- **14-16 · [Bienes nacionales y dominio público 📄](../clases/14/14-16.md)** — Define los bienes nacionales y el dominio público, y qué uso se permite a las personas sobre ellos.  
+- **14-16 · [Audiencias en comisiones legislativas: exposición de expertos y comparecencias 📄](../clases/14/14-16.md)** — Enseña a exponer ante comisiones legislativas y a comparecer ante ellas, con cuidado en el lenguaje y en el uso de las fuentes.  
   <sub>[← 14-15](#clase-14-15) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-17 →](#clase-14-17)</sub>
 <a id="clase-14-17"></a>
-- **14-17 · [Servicios públicos y concesiones 📄](../clases/14/14-17.md)** — Explica cómo la Administración encarga a un particular la prestación de un servicio público por concesión y qué obligaciones asume el concesionario. La obra pública y su financiamiento se ven en el módulo de contratación pública.  
+- **14-17 · [Responsabilidad de los magistrados: acusación constitucional y otras vías de remoción 📄](../clases/14/14-17.md)** — Compara las vías de remoción de magistrados, incluida la acusación constitucional, y las garantías de la independencia judicial.  
   <sub>[← 14-16](#clase-14-16) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-18 →](#clase-14-18)</sub>
 <a id="clase-14-18"></a>
-- **14-18 · [Servicios públicos regulados: tarifas, concesionarias y derechos del usuario 📄](../clases/14/14-18.md)** — Estudia servicios regulados como los de agua, energía o transporte, con sus tarifas y los derechos de las personas usuarias.  
+- **14-18 · [Abuso de atribuciones de autoridades del Ejecutivo y del Congreso: controles y responsabilidades 📄](../clases/14/14-18.md)** — Explica qué es el abuso de atribuciones, qué controles existen y qué responsabilidades puede acarrear para autoridades.  
   <sub>[← 14-17](#clase-14-17) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-19 →](#clase-14-19)</sub>
 <a id="clase-14-19"></a>
-- **14-19 · [Expropiación y limitaciones por utilidad pública 📄](../clases/14/14-19.md)** — Explica la expropiación y otras limitaciones por utilidad pública, con indemnización y garantías.  
+- **14-19 · [Juicio político y responsabilidad política de ministros: modelos comparados y contraste con la acusación constitucional 📄](../clases/14/14-19.md)** — Compara modelos de juicio político con la acusación constitucional chilena para entender semejanzas y diferencias.  
   <sub>[← 14-18](#clase-14-18) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-20 →](#clase-14-20)</sub>
 <a id="clase-14-20"></a>
-- **14-20 · [Audiencias y trámites orales en el procedimiento administrativo 📄](../clases/14/14-20.md)** — Enseña a participar en audiencias y trámites orales dentro de un procedimiento administrativo y cómo registrar lo dicho.  
+- **14-20 · [Control político de los nombramientos de alto nivel por el Senado: tribunales superiores, Fiscal Nacional y Contralor 📄](../clases/14/14-20.md)** — Estudia el rol del Senado en los nombramientos de alto nivel y cómo ese control equilibra el poder del Presidente.  
   <sub>[← 14-19](#clase-14-19) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-21 →](#clase-14-21)</sub>
 <a id="clase-14-21"></a>
-- **14-21 · [Vacíos normativos en el derecho público: juridicidad, competencia y límites de la analogía 📄](../clases/14/14-21.md)** — Estudia qué hacer cuando faltan reglas expresas en el Derecho público y por qué la analogía tiene límites.  
+- **14-21 · [Regímenes territoriales especiales: zonas extremas, territorios insulares y zonas rezagadas 📄](../clases/14/14-21.md)** — Revisa los regímenes especiales para zonas extremas, insulares y rezagadas y por qué se justifica un trato territorial distinto.  
   <sub>[← 14-20](#clase-14-20) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-22 →](#clase-14-22)</sub>
 <a id="clase-14-22"></a>
-- **14-22 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/14/14-22.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **14-22 · Seguridad pública: institucionalidad y atribuciones ministeriales** — Reparto de funciones en seguridad tras la creación de un ministerio especializado.  
   <sub>[← 14-21](#clase-14-21) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-23 →](#clase-14-23)</sub>
 <a id="clase-14-23"></a>
-- **14-23 · [Evaluación aplicada 📄](../clases/14/14-23.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **14-23 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/14/14-23.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 14-22](#clase-14-22) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-24 →](#clase-14-24)</sub>
 <a id="clase-14-24"></a>
-- **14-24 · [Integración y control de vigencia 📄](../clases/14/14-24.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 14-23](#clase-14-23) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [15-01 →](modulo-15.md#clase-15-01)</sub>
+- **14-24 · [Evaluación aplicada 📄](../clases/14/14-24.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 14-23](#clase-14-23) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-25 →](#clase-14-25)</sub>
+<a id="clase-14-25"></a>
+- **14-25 · [Integración y control de vigencia 📄](../clases/14/14-25.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 14-24](#clase-14-24) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [15-01 →](modulo-15.md#clase-15-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Principio de legalidad
+### Separación de funciones
 
-La Administración solo actúa si una norma la habilita y dentro de lo que la norma permite. Es como un funcionario FICTICIO con un manual: lo que el manual no autoriza, no puede hacerlo.
+El poder se reparte entre quienes hacen las leyes, las aplican y resuelven conflictos para evitar abusos. Es como una casa FICTICIA donde quien cocina, quien sirve y quien revisa la cuenta no es la misma persona.
 
-### Acto administrativo
+### Proceso legislativo
 
-Es la decisión formal de un órgano de la Administración que produce efectos jurídicos, como otorgar un permiso o aplicar una sanción. Tiene elementos que deben cumplirse para ser válido.
+Es el camino que sigue un proyecto desde su ingreso hasta su publicación: iniciativa, discusión en cada cámara, votación, eventual veto y promulgación. Conocer sus etapas permite ubicar dónde incide cada actor.
 
-### Procedimiento administrativo
+### Materias de ley
 
-Es la secuencia ordenada de pasos con que la Administración llega a una decisión, con derecho a ser oído, a aportar antecedentes y a recibir una resolución fundada.
+No todo se regula por ley: la Constitución reserva ciertos temas a la ley y deja otros a la potestad reglamentaria. Saber qué va dónde evita invadir competencias.
 
-### Invalidación y revocación
+### Ley de Presupuestos
 
-La invalidación deja sin efecto un acto ilegal; la revocación retira uno válido por razones de oportunidad. Se parecen en el resultado, pero se fundan en motivos distintos.
+Es la ley que fija los ingresos y gastos públicos de cada año. Muestra cómo se financia el Estado y limita lo que cada organismo puede gastar.
 
-### Contencioso administrativo
+### Control político y responsabilidad
 
-Es el control judicial de la actuación de la Administración: permite pedir a un tribunal que revise y, si procede, anule un acto o repare un daño.
+Son los instrumentos con que un poder fiscaliza a otro, como la acusación constitucional (que en el Derecho comparado se conoce como juicio político) y las demás formas de fiscalización que prevé la Constitución; cuáles son y cómo se llaman se verifica en la fuente oficial al desarrollar la clase. Se diferencian de la responsabilidad penal o civil, que se tramita en tribunales.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Aplicar a la Administración la lógica privada | Un particular puede hacer lo no prohibido; la Administración solo lo que se le autoriza. |
-| Creer que cualquier decisión estatal es acto administrativo | Hay actos de otra naturaleza; se examina qué órgano actúa y con qué efectos. |
-| Confundir invalidación y revocación | La primera corrige una ilegalidad; la segunda retira un acto legal por razones de mérito. |
-| Olvidar los recursos internos | Antes o junto a la vía judicial suelen existir reclamaciones administrativas con plazos propios; se verifican en la fuente oficial. |
-| Pensar que el silencio de la ley autoriza | En derecho público el silencio no habilita; hay que buscar una norma de competencia. |
-| Equiparar servicio público con empresa privada | El servicio público tiene fines, controles y regímenes distintos. |
+| Confundir ley con decreto | La ley la dicta el legislador por un procedimiento propio; el decreto lo dicta el Ejecutivo. Tienen rangos distintos. |
+| Pensar que el Congreso solo hace leyes | También fiscaliza y ejerce otras funciones, como las atribuciones exclusivas de cada cámara. |
+| Mezclar responsabilidad política con penal | Son sistemas distintos con consecuencias, órganos y procedimientos diferentes. |
+| Creer que el presupuesto es un trámite menor | Condiciona qué programas pueden funcionar; su discusión es central. |
+| Olvidar el nivel regional | El Estado se organiza también en regiones y territorios con reglas especiales. |
+| Describir etapas sin verificar la norma | Los trámites y plazos se verifican en la fuente oficial vigente. |
 
 ## ✅ Al terminar podrás
 
-- Explicarás el principio de legalidad y la distinción entre derecho público y privado en la actuación estatal.
-- Describirás la organización administrativa y sus formas de descentralización.
-- Identificarás los elementos de un acto administrativo y cuándo es inválido.
-- Seguirás un procedimiento administrativo y sus recursos en un caso ficticio.
-- Distinguirás invalidación, revocación y los medios de impugnación.
-- Reconocerás cuándo procede expropiación o limitación por utilidad pública.
-- Aplicarás un criterio ordenado ante un vacío normativo en derecho público.
+- Explicarás la separación de funciones y los órganos del Estado chileno.
+- Describirás la composición y atribuciones del Congreso y de cada cámara.
+- Recorrerás las etapas del proceso legislativo con un ejemplo ficticio.
+- Distinguirás materias de ley y de reglamento.
+- Comprenderás la Ley de Presupuestos y la administración financiera.
+- Explicarás la acusación constitucional como versión chilena del juicio político comparado y distinguirás la responsabilidad de los magistrados.
+- Ubicarás el gobierno regional y los regímenes territoriales especiales.
 
 ## 📚 Cómo estudiar el módulo
 
-Toma un trámite cotidiano FICTICIO (un permiso para instalar un puesto, por ejemplo) y síguelo clase por clase: ¿quién es el órgano? ¿qué acto emite? ¿qué procedimiento se sigue? ¿cómo se impugna? Al finalizar tendrás un mapa del módulo hecho con tu propio caso.
+Empieza con un dibujo del Estado a mano: tres poderes, órganos principales y flechas de control. Luego avanza por las clases agregando detalles. Para el proceso legislativo, sigue en la fuente oficial un proyecto cualquiera ya tramitado y marca cada etapa con su fecha; con eso verás el recorrido real sin repetir casos concretos.
 
-Usa el laboratorio para ejercicios de calificación (¿es acto, es reglamento, es mera comunicación?) y la evaluación de cierre para comprobar que distingues invalidación y revocación y sabes explicar las vías de control. Para consultar normas, parte siempre de la Biblioteca del Congreso y de la Contraloría; anota fecha de consulta y verifica los plazos antes de afirmarlos.
+Haz un ejercicio de competencias con casos FICTICIOS: «¿Esto lo regula la ley o un reglamento?», «¿Quién puede iniciar este proyecto?». Usa el laboratorio para estos casos y la evaluación de cierre para comprobar que distingues los mecanismos de responsabilidad. Verifica siempre en la fuente oficial los textos y la fecha de consulta.
 
 ## 🏛️ Fuentes del módulo
 
@@ -180,11 +183,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Texto oficial de las normas de organización y procedimiento administrativo. |
-| [Contraloría General de la República](https://www.contraloria.cl) | Dictámenes y control de legalidad de la Administración. |
-| [Consejo de Defensa del Estado](https://www.cde.cl) | Defensa del Estado en juicios y su criterio institucional. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales que controlan la actuación administrativa. |
-| [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación oficial de decretos y resoluciones. |
+| [Senado de la República](https://www.senado.cl) | Funcionamiento, comisiones y tramitación en el Senado. |
+| [Cámara de Diputadas y Diputados](https://www.camara.cl) | Funcionamiento y tramitación en la Cámara de Diputadas y Diputados. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Textos oficiales y proceso legislativo con su historia. |
+| [Contraloría General de la República](https://www.contraloria.cl) | Control de legalidad y fiscalización de la administración. |
+| [Tribunal Constitucional de Chile](https://www.tcchile.cl) | Control de constitucionalidad en el proceso legislativo. |
 
 ## 🔗 Dónde encaja
 
@@ -192,8 +195,7 @@ Este módulo pertenece al [bloque B](../bloques/B/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 10 · Teoría de la Constitución y bases de la institucionalidad](modulo-10.md)
-- [Módulo 13 · Orgánica del Estado: poderes, Congreso y proceso legislativo](modulo-13.md)
+- [Módulo 11 · Teoría de la Constitución y bases de la institucionalidad](modulo-11.md)
 
 ## 📚 Clases
 
@@ -201,156 +203,164 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 14-01 | [Concepto y fuentes del Derecho administrativo](../clases/14/14-01.md) | contenido | borrador |
-| 14-02 | [Principios de la Administración del Estado](../clases/14/14-02.md) | contenido | borrador |
-| 14-03 | [Organización administrativa: centralización y descentralización](../clases/14/14-03.md) | contenido | borrador |
-| 14-04 | [Servicios públicos y órganos autónomos](../clases/14/14-04.md) | contenido | borrador |
-| 14-05 | [Empresas públicas y actividad empresarial del Estado](../clases/14/14-05.md) | contenido | borrador |
-| 14-06 | [Potestades administrativas y discrecionalidad](../clases/14/14-06.md) | contenido | borrador |
-| 14-07 | [Acto administrativo: concepto y elementos](../clases/14/14-07.md) | contenido | borrador |
-| 14-08 | [Clasificación de los actos administrativos](../clases/14/14-08.md) | contenido | borrador |
-| 14-09 | [Procedimiento administrativo general](../clases/14/14-09.md) | contenido | borrador |
-| 14-10 | [Silencio administrativo](../clases/14/14-10.md) | contenido | borrador |
-| 14-11 | [Invalidación y revocación de actos](../clases/14/14-11.md) | contenido | borrador |
-| 14-12 | [Recursos administrativos](../clases/14/14-12.md) | contenido | borrador |
-| 14-13 | [Contencioso administrativo y control judicial](../clases/14/14-13.md) | contenido | borrador |
-| 14-14 | [Nulidad de derecho público y acción de plena jurisdicción](../clases/14/14-14.md) | contenido | borrador |
-| 14-15 | [Función pública y estatuto administrativo](../clases/14/14-15.md) | contenido | borrador |
-| 14-16 | [Bienes nacionales y dominio público](../clases/14/14-16.md) | contenido | borrador |
-| 14-17 | [Servicios públicos y concesiones](../clases/14/14-17.md) | contenido | borrador |
-| 14-18 | [Servicios públicos regulados: tarifas, concesionarias y derechos del usuario](../clases/14/14-18.md) | contenido | borrador |
-| 14-19 | [Expropiación y limitaciones por utilidad pública](../clases/14/14-19.md) | contenido | borrador |
-| 14-20 | [Audiencias y trámites orales en el procedimiento administrativo](../clases/14/14-20.md) | contenido | borrador |
-| 14-21 | [Vacíos normativos en el derecho público: juridicidad, competencia y límites de la analogía](../clases/14/14-21.md) | contenido | borrador |
-| 14-22 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/14/14-22.md) | cierre | borrador |
-| 14-23 | [Evaluación aplicada](../clases/14/14-23.md) | cierre | borrador |
-| 14-24 | [Integración y control de vigencia](../clases/14/14-24.md) | cierre | borrador |
+| 14-01 | [Separación de funciones y órganos del Estado](../clases/14/14-01.md) | contenido | borrador |
+| 14-02 | [Presidente de la República: elección y atribuciones](../clases/14/14-02.md) | contenido | borrador |
+| 14-03 | [Ministros de Estado y gabinete](../clases/14/14-03.md) | contenido | borrador |
+| 14-04 | [Potestad reglamentaria y decretos](../clases/14/14-04.md) | contenido | borrador |
+| 14-05 | [Composición y funcionamiento del Congreso Nacional](../clases/14/14-05.md) | contenido | borrador |
+| 14-06 | [Estatuto parlamentario: inviolabilidad y fuero](../clases/14/14-06.md) | contenido | borrador |
+| 14-07 | [Atribuciones exclusivas de la Cámara y del Senado](../clases/14/14-07.md) | contenido | borrador |
+| 14-08 | [Fiscalización parlamentaria y comisiones investigadoras](../clases/14/14-08.md) | contenido | borrador |
+| 14-09 | [Materias de ley y jerarquía de las leyes](../clases/14/14-09.md) | contenido | borrador |
+| 14-10 | [Iniciativa, tramitación y urgencias legislativas](../clases/14/14-10.md) | contenido | borrador |
+| 14-11 | [Ley de Presupuestos y administración financiera del Estado](../clases/14/14-11.md) | contenido | borrador |
+| 14-12 | [Veto y promulgación de la ley](../clases/14/14-12.md) | contenido | borrador |
+| 14-13 | [Acusación constitucional](../clases/14/14-13.md) | contenido | borrador |
+| 14-14 | [Poder Judicial y órganos autónomos del Estado](../clases/14/14-14.md) | contenido | borrador |
+| 14-15 | [Gobierno y administración regional](../clases/14/14-15.md) | contenido | borrador |
+| 14-16 | [Audiencias en comisiones legislativas: exposición de expertos y comparecencias](../clases/14/14-16.md) | contenido | borrador |
+| 14-17 | [Responsabilidad de los magistrados: acusación constitucional y otras vías de remoción](../clases/14/14-17.md) | contenido | borrador |
+| 14-18 | [Abuso de atribuciones de autoridades del Ejecutivo y del Congreso: controles y responsabilidades](../clases/14/14-18.md) | contenido | borrador |
+| 14-19 | [Juicio político y responsabilidad política de ministros: modelos comparados y contraste con la acusación constitucional](../clases/14/14-19.md) | contenido | borrador |
+| 14-20 | [Control político de los nombramientos de alto nivel por el Senado: tribunales superiores, Fiscal Nacional y Contralor](../clases/14/14-20.md) | contenido | borrador |
+| 14-21 | [Regímenes territoriales especiales: zonas extremas, territorios insulares y zonas rezagadas](../clases/14/14-21.md) | contenido | borrador |
+| 14-22 | Seguridad pública: institucionalidad y atribuciones ministeriales | contenido | planificada |
+| 14-23 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/14/14-23.md) | cierre | borrador |
+| 14-24 | [Evaluación aplicada](../clases/14/14-24.md) | cierre | borrador |
+| 14-25 | [Integración y control de vigencia](../clases/14/14-25.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
-100 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
+112 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
 
-- **[acción de plena jurisdicción](../../docs/glosarios/letra-a.md):** Demanda que además de anular el acto administrativo busca reparar el daño que causó.
-- **[actividad empresarial del Estado](../../docs/glosarios/letra-a.md):** Cuando el Estado produce o vende bienes o servicios como lo haría una empresa.
-- **[acto administrativo](../../docs/glosarios/letra-a.md):** Decisión de un organismo público que produce efectos jurídicos concretos, como otorgar un permiso o aplicar una multa.
-- **[acto administrativo terminal](../../docs/glosarios/letra-a.md):** La decisión final de la Administración que pone fin al procedimiento.
-- **[acto constitutivo](../../docs/glosarios/letra-a.md):** Acto que crea, cambia o pone fin a una situación jurídica.
-- **[acto de alcance general](../../docs/glosarios/letra-a.md):** Decisión que se dirige a un número indeterminado de personas.
-- **[acto de alcance individual](../../docs/glosarios/letra-a.md):** Decisión de la autoridad dirigida a personas determinadas.
-- **[acto de gravamen](../../docs/glosarios/letra-a.md):** Decisión que impone una carga, quita algo o sanciona.
-- **[acto de trámite](../../docs/glosarios/letra-a.md):** Un paso intermedio dentro de un procedimiento, no la decisión final.
-- **[acto declarativo](../../docs/glosarios/letra-a.md):** Acto que reconoce una situación que ya existía.
-- **[acto expropiatorio](../../docs/glosarios/letra-a.md):** La decisión oficial que dispone expropiar un bien determinado.
-- **[acto favorable](../../docs/glosarios/letra-a.md):** Decisión que le da a una persona un derecho o beneficio.
-- **[acto terminal](../../docs/glosarios/letra-a.md):** La decisión que resuelve el fondo y cierra un procedimiento.
-- **[Administración del Estado](../../docs/glosarios/letra-a.md):** El conjunto de organismos públicos que ejecutan las políticas y prestan servicios.
-- **[alegación](../../docs/glosarios/letra-a.md):** Lo que una parte afirma y todavía habría que probar.
-- **[alta dirección pública](../../docs/glosarios/letra-a.md):** Sistema de concursos para nombrar a jefes y directivos del Estado según perfiles y evaluaciones.
-- **[arbitrariedad](../../docs/glosarios/letra-a.md):** Decidir sin razón o justificación, aunque se tenga poder para hacerlo.
-- **[auditoría adversarial](../../docs/glosarios/letra-a.md):** Revisión que busca a propósito los errores de un trabajo en vez de confirmarlo.
-- **[bienes fiscales](../../docs/glosarios/letra-b.md):** Bienes del Estado que usa la Administración y que no están a disposición de todos.
-- **[centralización](../../docs/glosarios/letra-c.md):** Concentrar las decisiones en los órganos centrales.
-- **[competencia administrativa](../../docs/glosarios/letra-c.md):** La facultad de un organismo para decidir sobre ciertos asuntos y no otros.
-- **[concesión de obra pública](../../docs/glosarios/letra-c.md):** Que un privado construye y opera una obra pública y se paga con su uso.
-- **[concesión de servicio público](../../docs/glosarios/letra-c.md):** Autorización del Estado a un particular para prestar un servicio público bajo ciertas reglas.
-- **[concesionaria de servicio público](../../docs/glosarios/letra-c.md):** Empresa que presta un servicio público por encargo del Estado.
-- **[contencioso administrativo](../../docs/glosarios/letra-c.md):** Los juicios en que se discute la legalidad de lo que hace la Administración.
-- **[contrarius actus](../../docs/glosarios/letra-c.md):** Idea de que un acto se deshace siguiendo formas semejantes a las usadas para hacerlo.
-- **[decaimiento del acto administrativo](../../docs/glosarios/letra-d.md):** Pérdida de sentido o de efecto de un acto porque cambiaron las circunstancias que lo sostenían.
+- **[acusación constitucional](../../docs/glosarios/letra-a.md):** Juicio político en el Congreso contra altas autoridades por infracciones graves a sus deberes.
+- **[administración financiera del Estado](../../docs/glosarios/letra-a.md):** Procesos con que el Estado obtiene recursos y los usa para cumplir sus objetivos.
+- **[anclaje](../../docs/glosarios/letra-a.md):** Quedarse pegado a la primera cifra o respuesta vista.
+- **[apreciar como jurado](../../docs/glosarios/letra-a.md):** Valorar los hechos en conciencia, con mayor libertad que la prueba legal.
+- **[Banco Central](../../docs/glosarios/letra-b.md):** El banco autónomo que cuida la estabilidad de los precios y del sistema de pagos.
+- **[bicameralismo](../../docs/glosarios/letra-b.md):** Sistema en que el Congreso tiene dos cámaras que revisan las leyes.
+- **[boletín legislativo](../../docs/glosarios/letra-b.md):** Número que identifica un proyecto en el Congreso.
+- **[buen comportamiento](../../docs/glosarios/letra-b.md):** Condición para que los jueces permanezcan en su cargo.
+- **[Cámara de Diputados](../../docs/glosarios/letra-c.md):** La cámara del Congreso cuyos miembros son elegidos por distritos y que fiscaliza al gobierno.
+- **[cámara de origen](../../docs/glosarios/letra-c.md):** La cámara donde ingresa el proyecto.
+- **[cámara revisora](../../docs/glosarios/letra-c.md):** La segunda cámara que examina el proyecto.
+- **[cargo de exclusiva confianza](../../docs/glosarios/letra-c.md):** Cargo que dura mientras la autoridad que nombró mantenga su confianza en quien lo ocupa.
+- **[circunscripción senatorial](../../docs/glosarios/letra-c.md):** Territorio electoral en que se eligen senadores.
+- **[comisión investigadora](../../docs/glosarios/letra-c.md):** Grupo de diputados que investiga hechos del Gobierno para fiscalizarlo.
+- **[comisión mixta](../../docs/glosarios/letra-c.md):** Grupo de diputados y senadores que busca acuerdo cuando las dos cámaras discrepan sobre un proyecto.
+- **[comité parlamentario](../../docs/glosarios/letra-c.md):** Grupo en que se organizan los parlamentarios para coordinar su trabajo en la Cámara o el Senado.
+- **[compromiso presupuestario](../../docs/glosarios/letra-c.md):** Decisión que reserva parte del presupuesto para una obligación que habrá que pagar.
+- **[Consejo de Seguridad Nacional](../../docs/glosarios/letra-c.md):** Organismo que asesora al Presidente en materias de seguridad.
+- **[consejo regional](../../docs/glosarios/letra-c.md):** El órgano que fiscaliza y toma decisiones sobre los asuntos de la región.
+- **[contienda de competencia](../../docs/glosarios/letra-c.md):** Disputa sobre qué autoridad debe resolver un asunto.
+- **[cuenta pública](../../docs/glosarios/letra-c.md):** El discurso anual del Presidente al Congreso sobre el estado del país.
+- **[cuestión previa](../../docs/glosarios/letra-c.md):** Alegación que debe resolverse antes de entrar al fondo del asunto.
 - **[decreto con fuerza de ley](../../docs/glosarios/letra-d.md):** Norma dictada por el Presidente con autorización del Congreso, que tiene el mismo rango que una ley.
 - **[decreto supremo](../../docs/glosarios/letra-d.md):** Orden escrita del Presidente o de un ministro que da una instrucción sobre un asunto de gobierno.
-- **[Derecho administrativo](../../docs/glosarios/letra-d.md):** La rama del derecho que regula cómo funciona la Administración y su relación con las personas.
-- **[derecho de petición](../../docs/glosarios/letra-d.md):** El derecho a pedir algo a las autoridades y a recibir respuesta.
-- **[descargos](../../docs/glosarios/letra-d.md):** La respuesta con que la persona acusada se defiende de los cargos.
-- **[descentralización](../../docs/glosarios/letra-d.md):** Traspasar poder y recursos desde el gobierno central a gobiernos más cercanos a la gente.
-- **[desconcentración](../../docs/glosarios/letra-d.md):** Traspasar funciones a órganos del mismo servicio en el territorio u otro nivel interno.
-- **[destinación de bienes](../../docs/glosarios/letra-d.md):** Asignar un bien del Estado al uso de un servicio público.
-- **[desviación de fin](../../docs/glosarios/letra-d.md):** Usar un poder para un propósito distinto de aquel para el que la ley lo dio.
-- **[discrecionalidad administrativa](../../docs/glosarios/letra-d.md):** Margen que la ley da a la autoridad para elegir entre varias decisiones válidas.
+- **[defensa oral](../../docs/glosarios/letra-d.md):** Explicar un trabajo sin apuntes y responder preguntas.
+- **[delegado presidencial](../../docs/glosarios/letra-d.md):** Representante del Presidente en una región o provincia.
+- **[discusión general](../../docs/glosarios/letra-d.md):** Primera revisión de un proyecto de ley, sobre su idea de legislar.
+- **[discusión particular](../../docs/glosarios/letra-d.md):** Revisión artículo por artículo de un proyecto de ley ya aprobado en general.
 - **[disparador de actualización](../../docs/glosarios/letra-d.md):** Un suceso que obliga a volver a revisar lo concluido.
-- **[eficacia jurídica](../../docs/glosarios/letra-e.md):** Que una norma o acto se cumpla o produzca efectos.
-- **[ejecutoriedad](../../docs/glosarios/letra-e.md):** Posibilidad de que la autoridad haga cumplir su acto sin pedir antes permiso a un juez.
-- **[elementos del acto administrativo](../../docs/glosarios/letra-e.md):** Las partes que debe tener una decisión de la Administración para ser válida.
-- **[empresa del Estado](../../docs/glosarios/letra-e.md):** Empresa que pertenece al Estado y funciona como un negocio.
-- **[empresa pública](../../docs/glosarios/letra-e.md):** Empresa del Estado creada por ley para desarrollar una actividad económica o un servicio.
-- **[expropiación](../../docs/glosarios/letra-e.md):** Cuando el Estado toma una propiedad privada por razones de interés público y debe pagar una indemnización.
-- **[fiscalización](../../docs/glosarios/letra-f.md):** Control que hace la autoridad para comprobar que se cumple la ley.
-- **[fuente de información](../../docs/glosarios/letra-f.md):** El lugar de donde sale un dato y que permite comprobarlo.
-- **[función administrativa](../../docs/glosarios/letra-f.md):** Tarea del Estado de atender necesidades públicas aplicando la ley.
-- **[función pública](../../docs/glosarios/letra-f.md):** Conjunto de tareas del Estado desempeñadas por las personas que trabajan para él.
-- **[funcionario público](../../docs/glosarios/letra-f.md):** Persona que trabaja para el Estado y se rige por reglas especiales.
-- **[fundamento](../../docs/glosarios/letra-f.md):** La razón que justifica algo, como un derecho o una decisión.
-- **[hallazgo](../../docs/glosarios/letra-h.md):** Un defecto identificado, ubicado y explicado.
-- **[indemnización expropiatoria](../../docs/glosarios/letra-i.md):** El pago que recibe el dueño cuando el Estado le quita un bien por razones de interés público.
-- **[inexistencia del acto](../../docs/glosarios/letra-i.md):** Teoría según la cual ciertos actos son tan defectuosos que nunca llegaron a existir.
+- **[egreso](../../docs/glosarios/letra-e.md):** Pago que efectivamente sale de la caja.
+- **[ejercicio presupuestario](../../docs/glosarios/letra-e.md):** El año para el que rige un presupuesto.
+- **[exceso reglamentario](../../docs/glosarios/letra-e.md):** Cuando un reglamento va más allá de lo que la ley le permitía regular.
+- **[ficha de verificación](../../docs/glosarios/letra-f.md):** Registro escrito de los controles hechos sobre un dato.
+- **[firma ministerial](../../docs/glosarios/letra-f.md):** Firma del ministro que debe acompañar ciertos actos del Presidente para que se obedezcan.
+- **[firma por orden del Presidente](../../docs/glosarios/letra-f.md):** Fórmula con que un ministro firma solo un decreto, cuando la ley lo autoriza.
+- **[Fondo Nacional de Desarrollo Regional](../../docs/glosarios/letra-f.md):** Fondo de inversión pública que se reparte entre las regiones.
+- **[formación de causa](../../docs/glosarios/letra-f.md):** Decisión de que hay motivo para procesar a una autoridad protegida por fuero.
+- **[freno y contrapeso](../../docs/glosarios/letra-f.md):** Herramientas con que un poder del Estado limita o revisa a otro para evitar abusos.
+- **[fuero parlamentario](../../docs/glosarios/letra-f.md):** Protección que impide procesar a un diputado o senador sin un trámite previo ante los tribunales.
+- **[gabinete ministerial](../../docs/glosarios/letra-g.md):** Nombre que se da al conjunto de los ministros de un gobierno.
+- **[gobernador regional](../../docs/glosarios/letra-g.md):** La autoridad elegida por voto popular que dirige el gobierno de la región.
+- **[gobierno regional](../../docs/glosarios/letra-g.md):** El gobierno de una región, formado por el gobernador y el consejo regional.
+- **[ideas matrices](../../docs/glosarios/letra-i.md):** El tema central de un proyecto de ley, que fija hasta dónde pueden llegar los cambios.
+- **[incompatibilidad de normas](../../docs/glosarios/letra-i.md):** Que dos reglas no puedan aplicarse al mismo caso sin contradecirse.
+- **[indicación parlamentaria](../../docs/glosarios/letra-i.md):** Propuesta de agregar, cambiar o quitar parte de un proyecto.
+- **[inexcusabilidad](../../docs/glosarios/letra-i.md):** El juez no puede dejar de resolver porque no hay ley.
 - **[informe en derecho y técnico](../../docs/glosarios/letra-i.md):** Documento que responde una consulta para que alguien decida.
+- **[iniciativa exclusiva](../../docs/glosarios/letra-i.md):** Materias de ley que solo el Presidente puede proponer.
+- **[iniciativa popular de ley](../../docs/glosarios/letra-i.md):** La posibilidad de que la ciudadanía proponga una ley reuniendo firmas.
+- **[insistencia del Congreso](../../docs/glosarios/letra-i.md):** Nueva aprobación de las Cámaras frente a una objeción, con mayoría reforzada.
 - **[instrucción administrativa](../../docs/glosarios/letra-i.md):** Una orden interna de un jefe sobre cómo deben actuar los funcionarios.
-- **[integración del Derecho](../../docs/glosarios/letra-i.md):** Llenar un vacío cuando no hay regla para un caso.
-- **[interesado en el procedimiento](../../docs/glosarios/letra-i.md):** La persona que tiene derechos o intereses que se ven afectados por una decisión administrativa.
-- **[invalidación de actos administrativos](../../docs/glosarios/letra-i.md):** Cuando la propia Administración deja sin efecto un acto suyo por ser ilegal.
-- **[investigación sumaria](../../docs/glosarios/letra-i.md):** Procedimiento disciplinario breve para aclarar una posible falta de un funcionario.
-- **[jefe superior de servicio](../../docs/glosarios/letra-j.md):** Máxima autoridad de un servicio público.
-- **[jerarquía administrativa](../../docs/glosarios/letra-j.md):** La relación en que los funcionarios superiores dirigen y controlan a los inferiores.
-- **[legitimación](../../docs/glosarios/letra-l.md):** Quién puede actuar en un asunto.
-- **[limitación a la propiedad](../../docs/glosarios/letra-l.md):** Una restricción legal sobre lo que el dueño puede hacer con su bien, sin quitárselo.
-- **[limitación de un derecho](../../docs/glosarios/letra-l.md):** Norma que recorta o condiciona el ejercicio de un derecho.
-- **[medida disciplinaria de destitución](../../docs/glosarios/letra-m.md):** La sanción más grave a un funcionario: sacarlo de su cargo.
-- **[motivación](../../docs/glosarios/letra-m.md):** Las razones de hecho y de derecho que justifican una decisión.
-- **[nulidad de derecho público](../../docs/glosarios/letra-n.md):** Acción para declarar que un acto del Estado es nulo por vulnerar la Constitución o la ley.
-- **[obligación de servir](../../docs/glosarios/letra-o.md):** Deber de quien presta un servicio concedido de atender a todos los que lo pidan cumpliendo las condiciones.
-- **[organismo desconcentrado](../../docs/glosarios/letra-o.md):** Una oficina del Estado que tiene más autonomía de decisión pero sigue dependiendo de su jefe.
+- **[interpelación](../../docs/glosarios/letra-i.md):** Cuando la Cámara cita a un ministro a responder preguntas sobre su gestión.
+- **[investidura regular](../../docs/glosarios/letra-i.md):** Haber llegado al cargo conforme a las reglas.
+- **[inviolabilidad parlamentaria](../../docs/glosarios/letra-i.md):** Los parlamentarios no pueden ser perseguidos por lo que opinan o votan en el ejercicio de su cargo.
+- **[jefe de Estado y jefe de gobierno](../../docs/glosarios/letra-j.md):** El primero representa al país y el segundo dirige la acción de gobierno; en Chile ambos roles los cumple el Presidente.
+- **[jerarquía de las normas](../../docs/glosarios/letra-j.md):** El orden de importancia de las normas: si dos chocan, gana la de rango superior.
+- **[juicio político](../../docs/glosarios/letra-j.md):** Proceso en que el parlamento acusa y juzga a una alta autoridad para sacarla del cargo.
+- **[ley común](../../docs/glosarios/letra-l.md):** La ley ordinaria, que se aprueba con la regla general de votación.
+- **[Ley de Presupuestos](../../docs/glosarios/letra-l.md):** La ley anual que fija cuánto puede gastar el Estado y en qué.
+- **[ley interpretativa](../../docs/glosarios/letra-l.md):** Una ley que aclara qué quiso decir otra.
+- **[ley interpretativa constitucional](../../docs/glosarios/letra-l.md):** Ley que aclara el sentido de un artículo de la Constitución.
+- **[ley orgánica constitucional](../../docs/glosarios/letra-l.md):** Una ley sobre materias que la Constitución exige regular con mayoría reforzada, como los tribunales o los partidos.
+- **[materia de ley](../../docs/glosarios/letra-m.md):** Asunto que la Constitución manda regular por ley y no por otra norma.
+- **[mayoría absoluta](../../docs/glosarios/letra-m.md):** Más de la mitad del total que sirve de base para contar.
+- **[mayoría relativa](../../docs/glosarios/letra-m.md):** La opción que junta más votos, aunque no llegue a la mitad.
+- **[mensaje y moción](../../docs/glosarios/letra-m.md):** El mensaje es un proyecto de ley que presenta el Presidente; la moción, uno que presentan parlamentarios.
+- **[miembros en ejercicio](../../docs/glosarios/letra-m.md):** Integrantes que en ese momento ocupan efectivamente su cargo y pueden actuar.
+- **[ministro de Estado](../../docs/glosarios/letra-m.md):** Colaborador directo del Presidente que dirige un ministerio.
+- **[notable abandono de deberes](../../docs/glosarios/letra-n.md):** Incumplimiento muy grave de las obligaciones del cargo, que permite remover a ciertas autoridades.
+- **[objeto de la relación jurídica](../../docs/glosarios/letra-o.md):** La cosa, servicio o abstención sobre lo que recae el vínculo.
 - **[órgano autónomo](../../docs/glosarios/letra-o.md):** Órgano del Estado que hace su trabajo sin depender del Gobierno.
 - **[pendiente de verificar](../../docs/glosarios/letra-p.md):** Un dato que no se pudo comprobar y se declara así.
-- **[planta y contrata](../../docs/glosarios/letra-p.md):** Dos formas de empleo público: la planta es permanente y la contrata es por plazo limitado.
-- **[plazo fatal](../../docs/glosarios/letra-p.md):** Plazo que, una vez vencido, hace perder la posibilidad de actuar.
 - **[potestad](../../docs/glosarios/letra-p.md):** Un poder reconocido por el Derecho para producir efectos sobre otros sin pedirles permiso.
-- **[potestad administrativa](../../docs/glosarios/letra-p.md):** El poder que la ley da a un organismo público para decidir o actuar.
-- **[potestad discrecional](../../docs/glosarios/letra-p.md):** Margen que la ley da a la autoridad para elegir entre opciones, sin permitirle actuar a su antojo.
-- **[potestad reglada](../../docs/glosarios/letra-p.md):** El poder administrativo que la ley regula de forma tan detallada que la autoridad no tiene opciones.
 - **[potestad reglamentaria](../../docs/glosarios/letra-p.md):** La facultad del Presidente de dictar normas para ejecutar las leyes, de rango inferior a ellas.
-- **[pretensión anulatoria](../../docs/glosarios/letra-p.md):** Pedir a un tribunal que deje sin efecto un acto por ser contrario a derecho.
-- **[principio de contradicción](../../docs/glosarios/letra-p.md):** Derecho a responder lo que la otra parte afirma y prueba.
-- **[principio de juridicidad](../../docs/glosarios/letra-p.md):** Los órganos del Estado solo pueden hacer lo que la ley les permite y deben actuar dentro de sus competencias.
-- **[procedimiento administrativo](../../docs/glosarios/letra-p.md):** La secuencia de pasos que sigue un organismo público para tomar una decisión.
-- **[reclamo de ilegalidad contra sanciones](../../docs/glosarios/letra-r.md):** Demanda para que un tribunal revise si una sanción de la Administración fue legal.
-- **[recurso de reposición](../../docs/glosarios/letra-r.md):** Pedir al mismo organismo que cambie su decisión.
-- **[recurso extraordinario de revisión](../../docs/glosarios/letra-r.md):** Recurso especial para pedir que se revise una decisión firme por causas muy limitadas.
-- **[recurso jerárquico](../../docs/glosarios/letra-r.md):** Pedir al jefe superior que revise la decisión de su subordinado.
-- **[resolución](../../docs/glosarios/letra-r.md):** Decisión escrita de un juez o de una autoridad.
+- **[potestad reglamentaria autónoma](../../docs/glosarios/letra-p.md):** Poder del Presidente para dictar reglamentos sobre materias que no están reservadas a la ley.
+- **[potestad reglamentaria de ejecución](../../docs/glosarios/letra-p.md):** Poder de dictar reglamentos que detallan cómo se aplica una ley.
+- **[Presidente de la República (atribuciones)](../../docs/glosarios/letra-p.md):** Las facultades que le da la Constitución al Presidente, como gobernar, nombrar ministros y proponer leyes.
+- **[prevaricación](../../docs/glosarios/letra-p.md):** Falta grave de un juez u otro funcionario que actúa a sabiendas, o con negligencia inexcusable, contra el derecho.
+- **[promulgación y publicación de la ley](../../docs/glosarios/letra-p.md):** La orden del Presidente de que una ley rige y su difusión oficial en el Diario Oficial.
+- **[proposición](../../docs/glosarios/letra-p.md):** Lo que se afirma, y puede ser verdadero o falso.
+- **[proyecto de acuerdo](../../docs/glosarios/letra-p.md):** Una petición de la Cámara al Presidente, que no obliga pero expresa su postura.
+- **[publicación de las normas](../../docs/glosarios/letra-p.md):** La difusión oficial que permite conocer una norma y exigirla.
+- **[quina](../../docs/glosarios/letra-q.md):** Lista de cinco nombres de la que se elige a una persona para un cargo.
+- **[quórum calificado](../../docs/glosarios/letra-q.md):** Mayoría especial que exige más votos que la simple para aprobar ciertas leyes.
+- **[quórum para sesionar](../../docs/glosarios/letra-q.md):** Número mínimo de miembros presentes para que una reunión pueda abrirse y acordar.
+- **[régimen presidencial](../../docs/glosarios/letra-r.md):** Sistema donde el Presidente es a la vez jefe de Estado y de gobierno y no depende de la confianza del Congreso para seguir en el cargo.
+- **[reserva de ley](../../docs/glosarios/letra-r.md):** Que ciertos temas, como limitar derechos, solo puede decidirlos el legislador y no una autoridad por decreto.
+- **[responsabilidad política](../../docs/glosarios/letra-r.md):** Deber de responder ante el Parlamento o la ciudadanía por cómo se gobierna.
 - **[rúbrica](../../docs/glosarios/letra-r.md):** Una tabla de criterios y puntajes para corregir.
-- **[servicio público](../../docs/glosarios/letra-s.md):** Organismo o actividad del Estado que satisface necesidades de la comunidad de manera regular.
-- **[sesgo de automatización](../../docs/glosarios/letra-s.md):** Creerle a una máquina solo porque lo dice la máquina.
-- **[silencio administrativo](../../docs/glosarios/letra-s.md):** Lo que ocurre cuando la autoridad no responde una solicitud dentro del plazo, con efectos que fija la ley.
+- **[sala de una cámara](../../docs/glosarios/letra-s.md):** La reunión de la cámara completa.
+- **[sanción](../../docs/glosarios/letra-s.md):** La consecuencia prevista para quien incumple una norma, como una multa o una nulidad.
+- **[sanción tácita](../../docs/glosarios/letra-s.md):** Se entiende que el Presidente aprueba un proyecto porque dejó pasar el plazo sin objetarlo.
+- **[sector público](../../docs/glosarios/letra-s.md):** Conjunto de órganos y entidades estatales que abarca una norma, sobre todo para el presupuesto.
+- **[Senado](../../docs/glosarios/letra-s.md):** La cámara del Congreso cuyos miembros representan a las regiones y que decide las acusaciones constitucionales.
+- **[separación de funciones](../../docs/glosarios/letra-s.md):** El poder se reparte entre distintos órganos para que ninguno concentre todo y se controlen entre sí.
+- **[subrogación del Presidente](../../docs/glosarios/letra-s.md):** Quién reemplaza al Presidente cuando no puede ejercer su cargo.
+- **[subsecretaría](../../docs/glosarios/letra-s.md):** Órgano de un ministerio dirigido por un subsecretario.
 - **[subsecretario](../../docs/glosarios/letra-s.md):** Autoridad que sigue al ministro en un ministerio y lo subroga.
-- **[sumario administrativo](../../docs/glosarios/letra-s.md):** Investigación interna que averigua si un funcionario cometió una falta.
-- **[supervigilancia](../../docs/glosarios/letra-s.md):** Control estatal sobre cómo se ejerce un derecho o funciona una actividad.
+- **[supuesto implícito](../../docs/glosarios/letra-s.md):** Una idea que se da por sentada para que el razonamiento funcione.
 - **[suspensión](../../docs/glosarios/letra-s.md):** Interrupción temporal de un derecho, plazo, acto o procedimiento.
-- **[toma de posesión material](../../docs/glosarios/letra-t.md):** La entrada física de la autoridad o adquirente al bien.
-- **[trazabilidad](../../docs/glosarios/letra-t.md):** Poder reconstruir de dónde salió cada afirmación.
-- **[utilidad pública](../../docs/glosarios/letra-u.md):** El beneficio para toda la comunidad que justifica ciertas restricciones o expropiaciones.
-- **[versión de una norma](../../docs/glosarios/letra-v.md):** El texto de una norma tal como regía en cierto período.
-- **[vía de impugnación](../../docs/glosarios/letra-v.md):** El camino institucional para discutir una decisión.
+- **[terna](../../docs/glosarios/letra-t.md):** Lista de tres nombres de la que se elige a una persona para un cargo.
+- **[territorio especial](../../docs/glosarios/letra-t.md):** Territorio que la Constitución somete a un régimen de gobierno propio por sus particularidades.
+- **[texto consolidado](../../docs/glosarios/letra-t.md):** Versión de una norma que ya incorpora los cambios posteriores hasta una fecha.
+- **[transferencia de competencias](../../docs/glosarios/letra-t.md):** Traspaso de funciones desde ministerios o servicios a los gobiernos regionales.
+- **[tratado](../../docs/glosarios/letra-t.md):** Un acuerdo entre Estados u organizaciones que los obliga.
+- **[urgencia legislativa](../../docs/glosarios/letra-u.md):** Una orden del gobierno al Congreso para que despache un proyecto dentro de un plazo más corto.
+- **[veto presidencial](../../docs/glosarios/letra-v.md):** El Presidente devuelve una ley aprobada al Congreso con observaciones antes de promulgarla.
+- **[Vicepresidente de la República](../../docs/glosarios/letra-v.md):** Persona que reemplaza temporalmente al Presidente cuando este no puede ejercer.
+- **[vigencia diferida](../../docs/glosarios/letra-v.md):** La norma ya está publicada pero empieza a regir más adelante.
+- **[voto de censura](../../docs/glosarios/letra-v.md):** Votación con la que un parlamento retira su apoyo a un gobierno o ministro y lo obliga a salir.
+- **[voto de censura constructivo](../../docs/glosarios/letra-v.md):** Censura que exige elegir en la misma votación a quien reemplazará al gobierno.
+- **[voto en blanco o nulo](../../docs/glosarios/letra-v.md):** Voto que no expresa una preferencia válida por ninguna opción.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 14-22. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 14-23, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 14-23. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 14-24, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Administrativo](../../rutas/administrativo.md)
-- [Ambiental](../../rutas/ambiental.md)
 - [Asesor legislativo](../../rutas/asesor-legislativo.md)
-- [Recursos naturales, pesca y mar](../../rutas/recursos-naturales-pesca.md)
+- [Derecho electoral y político](../../rutas/electoral-politico.md)
+- [Organizaciones sin fines de lucro](../../rutas/tercer-sector.md)
 - [Políticas públicas y análisis económico](../../rutas/politicas-publicas.md)
 - [Emergencias y protección civil](../../rutas/emergencias-proteccion-civil.md)
 - [Abogado municipal](../../rutas/abogado-municipal.md)
-- [Abogado del Estado y defensa fiscal](../../rutas/abogado-del-estado.md)
-- [Juez de policía local](../../rutas/juez-policia-local.md)
-- [Fiscalizador y conciliador laboral](../../rutas/inspector-del-trabajo.md)
-- [Abogado migratorio](../../rutas/abogado-migratorio.md)
-- [Abogado de superintendencias y reguladores](../../rutas/regulador-sectorial.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

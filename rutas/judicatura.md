@@ -3,9 +3,9 @@
 
 # ⚖️ Judicatura
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -65,51 +65,52 @@ Lo que el programa no puede darte: la experiencia de resolver con un expediente 
 
 ## 🗺️ Tu ruta en el programa
 
-Todo recorrido parte de la base común: los módulos [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md), [09](../curriculum/modulos/modulo-09.md) y [78](../curriculum/modulos/modulo-78.md). Después sigue el orden numérico de abajo.
+Todo recorrido parte de la base común: los módulos [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md), [09](../curriculum/modulos/modulo-09.md) y [82](../curriculum/modulos/modulo-82.md). Después sigue el orden numérico de abajo.
 
-1. 📚 [**Módulo 10 — Teoría de la Constitución y bases de la institucionalidad**](../curriculum/modulos/modulo-10.md) (clases 10-01 a 10-17). Para ubicar toda decisión en el marco de la Constitución y las bases de la institucionalidad.
-   Clases clave: [10-03 · Supremacía constitucional y fuerza normativa](../curriculum/modulos/modulo-10.md), [10-07 · Bases de la institucionalidad](../curriculum/modulos/modulo-10.md), [10-10 · Estado de Derecho y principio de juridicidad](../curriculum/modulos/modulo-10.md)
-2. 📚 [**Módulo 11 — Derechos fundamentales y garantías constitucionales**](../curriculum/modulos/modulo-11.md) (clases 11-01 a 11-26). Es el catálogo de derechos que el juez debe respetar y ponderar, con foco en el debido proceso.
-   Clases clave: [11-01 · Teoría general de los derechos fundamentales](../curriculum/modulos/modulo-11.md), [11-05 · Igualdad ante la ley y no discriminación](../curriculum/modulos/modulo-11.md), [11-08 · Debido proceso y garantías penales constitucionales](../curriculum/modulos/modulo-11.md), [11-21 · Amparo constitucional y acción de amparo económico](../curriculum/modulos/modulo-11.md)
-3. 📚 [**Módulo 12 — Justicia constitucional y Tribunal Constitucional**](../curriculum/modulos/modulo-12.md) (clases 12-01 a 12-14). Entender el control de constitucionalidad y la inaplicabilidad.
-   Clases clave: [12-01 · Modelos de control de constitucionalidad](../curriculum/modulos/modulo-12.md), [12-03 · Control preventivo obligatorio de leyes orgánicas](../curriculum/modulos/modulo-12.md), [12-05 · Inaplicabilidad por inconstitucionalidad](../curriculum/modulos/modulo-12.md), [12-07 · Control de decretos y reglamentos](../curriculum/modulos/modulo-12.md)
-4. 📚 [**Módulo 24 — Derecho de familia**](../curriculum/modulos/modulo-24.md) (clases 24-01 a 24-31). Es la materia de fondo de buena parte de las causas que resuelves: matrimonio, filiación, alimentos y cuidado personal.
-   Clases clave: [24-01 · Principios y fuentes del Derecho de familia](../curriculum/modulos/modulo-24.md), [24-15 · Divorcio y sus causales](../curriculum/modulos/modulo-24.md), [24-22 · Alimentos y cuidado personal](../curriculum/modulos/modulo-24.md)
-5. 📚 [**Módulo 27 — Procesal civil: teoría general y juicio ordinario**](../curriculum/modulos/modulo-27.md) (clases 27-01 a 27-32). Es el esqueleto del juicio civil, desde la demanda hasta la sentencia.
-   Clases clave: [27-01 · Jurisdicción: concepto, características y límites](../curriculum/modulos/modulo-27.md), [27-04 · Competencia absoluta y relativa](../curriculum/modulos/modulo-27.md), [27-20 · La sentencia: requisitos y clases](../curriculum/modulos/modulo-27.md)
-6. 📚 [**Módulo 28 — Procesos especiales, recursos y ejecución**](../curriculum/modulos/modulo-28.md) (clases 28-01 a 28-30). Recursos, ejecución y cumplimiento del fallo.
-   Clases clave: [28-09 · Recurso de apelación](../curriculum/modulos/modulo-28.md), [28-12 · Recurso de queja y de revisión](../curriculum/modulos/modulo-28.md), [28-19 · Cumplimiento incidental de la sentencia](../curriculum/modulos/modulo-28.md)
-7. 📚 [**Módulo 31 — Ley penal y teoría del delito**](../curriculum/modulos/modulo-31.md) (clases 31-01 a 31-29). Es el marco para calificar la conducta y resolver con las garantías de legalidad y culpabilidad.
-   Clases clave: [31-03 · Principio de legalidad y sus garantías](../curriculum/modulos/modulo-31.md), [31-09 · Tipicidad: elementos objetivos y subjetivos del tipo](../curriculum/modulos/modulo-31.md), [31-14 · Antijuridicidad y causas de justificación](../curriculum/modulos/modulo-31.md), [31-17 · Culpabilidad e imputabilidad](../curriculum/modulos/modulo-31.md)
-8. 📚 [**Módulo 34 — Proceso penal: etapas y garantías**](../curriculum/modulos/modulo-34.md) (clases 34-01 a 34-35). Proceso penal: etapas, garantías y control de las partes.
-   Clases clave: [34-05 · Sujetos procesales y sus roles](../curriculum/modulos/modulo-34.md), [34-15 · Medidas cautelares reales](../curriculum/modulos/modulo-34.md), [34-21 · Cierre de la investigación y decisiones del fiscal](../curriculum/modulos/modulo-34.md), [34-26 · Procedimiento simplificado y monitorio](../curriculum/modulos/modulo-34.md)
-9. 📚 [**Módulo 45 — Derecho del trabajo individual**](../curriculum/modulos/modulo-45.md) (clases 45-01 a 45-32). Es la base sustantiva de los conflictos laborales que llegan a tribunales: contrato, jornada, remuneraciones y despido.
-   Clases clave: [45-04 · Subordinación, dependencia y primacía de la realidad](../curriculum/modulos/modulo-45.md), [45-21 · Terminación del contrato: causales y finiquito](../curriculum/modulos/modulo-45.md), [45-23 · Despido injustificado, indemnizaciones y tutela laboral](../curriculum/modulos/modulo-45.md)
-10. 📚 [**Módulo 74 — Escritura jurídica y técnica legislativa**](../curriculum/modulos/modulo-74.md) (clases 74-01 a 74-22). Redactar la sentencia exige claridad, estructura y motivación.
-   Clases clave: [74-01 · Claridad, precisión y concisión en el lenguaje jurídico](../curriculum/modulos/modulo-74.md), [74-03 · Estructura lógica de un texto jurídico](../curriculum/modulos/modulo-74.md), [74-12 · Plain language y lenguaje claro en documentos públicos](../curriculum/modulos/modulo-74.md), [74-22 · Integración y control de vigencia](../curriculum/modulos/modulo-74.md)
-11. 📚 [**Módulo 76 — Teoría y estrategia de la prueba**](../curriculum/modulos/modulo-76.md) (clases 76-01 a 76-28). Valoración de la prueba, sistemas y estrategia probatoria desde la perspectiva de quien decide.
-   Clases clave: [76-04 · Sistemas de valoración: prueba legal, libre y sana crítica](../curriculum/modulos/modulo-76.md), [76-07 · Prueba documental e instrumentos públicos y privados](../curriculum/modulos/modulo-76.md), [76-10 · Prueba pericial y valoración de informes técnicos](../curriculum/modulos/modulo-76.md), [76-13 · Cadena de custodia y conservación de la evidencia](../curriculum/modulos/modulo-76.md)
-12. 📚 [**Módulo 77 — Profesiones jurídicas y auxiliares de la justicia**](../curriculum/modulos/modulo-77.md) (clases 77-01 a 77-25). Describe la carrera judicial, otras profesiones y a quienes colaboran con la justicia.
-   Clases clave: [77-01 · La abogacía: acceso, título y habilitación](../curriculum/modulos/modulo-77.md), [77-03 · Jueces y carrera judicial](../curriculum/modulos/modulo-77.md), [77-08 · Receptores judiciales y funcionarios de tribunales](../curriculum/modulos/modulo-77.md), [77-10 · Peritos, mediadores y árbitros](../curriculum/modulos/modulo-77.md)
-13. 📚 [**Módulo 80 — Administración de tribunales, diseño de cortes y Oficina Judicial Virtual**](../curriculum/modulos/modulo-80.md) (clases 80-01 a 80-16). Gestión de causas, tramitación electrónica y organización del tribunal.
-   Clases clave: [80-01 · Organización y administración de los tribunales en Chile](../curriculum/modulos/modulo-80.md), [80-03 · Gestión de causas y flujo de trabajo del tribunal](../curriculum/modulos/modulo-80.md), [80-07 · Tramitación electrónica de causas](../curriculum/modulos/modulo-80.md), [80-09 · Notificación electrónica y firma electrónica en el proceso](../curriculum/modulos/modulo-80.md)
-14. 📚 [**Módulo 82 — Casos históricos, errores judiciales y crisis**](../curriculum/modulos/modulo-82.md) (clases 82-01 a 82-13). Conocer las causas de los errores judiciales ayuda a prevenirlos al decidir.
-   Clases clave: [82-03 · Condenas erróneas y revisión de sentencias](../curriculum/modulos/modulo-82.md), [82-04 · Reconocimiento de testigos y confesiones falsas](../curriculum/modulos/modulo-82.md), [82-10 · Lecciones de prevención y buenas prácticas](../curriculum/modulos/modulo-82.md)
-15. 📚 [**Módulo 87 — Género, no discriminación y violencia contra las mujeres**](../curriculum/modulos/modulo-87.md) (clases 87-01 a 87-17). Incorpora perspectiva de género y control de estereotipos en la decisión judicial.
-   Clases clave: [87-04 · Perspectiva de género en el razonamiento judicial](../curriculum/modulos/modulo-87.md), [87-09 · Violencia en el ámbito de la pareja y medidas de protección](../curriculum/modulos/modulo-87.md), [87-10 · Femicidio y tratamiento penal de la violencia sexual](../curriculum/modulos/modulo-87.md)
-16. 📚 [**Módulo 94 — Estadística, probabilidad y razonamiento cuantitativo en la prueba**](../curriculum/modulos/modulo-94.md) (clases 94-01 a 94-16). Permite valorar prueba científica y estadística sin caer en falacias probabilísticas.
-   Clases clave: [94-03 · Teorema de Bayes aplicado a la prueba](../curriculum/modulos/modulo-94.md), [94-05 · Falacia del fiscal y falacia de la defensa](../curriculum/modulos/modulo-94.md), [94-07 · Evidencia de ADN y probabilidad de coincidencia](../curriculum/modulos/modulo-94.md)
-17. 📚 [**Módulo 96 — Persuasión, retórica y comunicación jurídica**](../curriculum/modulos/modulo-96.md) (clases 96-01 a 96-26). Permite reconocer cómo se intenta persuadir al tribunal, los sesgos de quien decide y los límites éticos del discurso.
-   Clases clave: [96-02 · Ethos, pathos y logos en el discurso jurídico](../curriculum/modulos/modulo-96.md), [96-15 · Sesgos cognitivos y emociones de quien decide](../curriculum/modulos/modulo-96.md), [96-16 · Límites éticos de la persuasión: veracidad, manipulación y respeto al tribunal](../curriculum/modulos/modulo-96.md)
+1. 📚 [**Módulo 11 — Teoría de la Constitución y bases de la institucionalidad**](../curriculum/modulos/modulo-11.md) (clases 11-01 a 11-17). Para ubicar toda decisión en el marco de la Constitución y las bases de la institucionalidad.
+   Clases clave: [11-03 · Supremacía constitucional y fuerza normativa](../curriculum/modulos/modulo-11.md), [11-07 · Bases de la institucionalidad](../curriculum/modulos/modulo-11.md), [11-10 · Estado de Derecho y principio de juridicidad](../curriculum/modulos/modulo-11.md)
+2. 📚 [**Módulo 12 — Derechos fundamentales y garantías constitucionales**](../curriculum/modulos/modulo-12.md) (clases 12-01 a 12-27). Es el catálogo de derechos que el juez debe respetar y ponderar, con foco en el debido proceso.
+   Clases clave: [12-01 · Teoría general de los derechos fundamentales](../curriculum/modulos/modulo-12.md), [12-05 · Igualdad ante la ley y no discriminación](../curriculum/modulos/modulo-12.md), [12-08 · Debido proceso y garantías penales constitucionales](../curriculum/modulos/modulo-12.md), [12-21 · Amparo constitucional y acción de amparo económico](../curriculum/modulos/modulo-12.md)
+3. 📚 [**Módulo 13 — Justicia constitucional y Tribunal Constitucional**](../curriculum/modulos/modulo-13.md) (clases 13-01 a 13-14). Entender el control de constitucionalidad y la inaplicabilidad.
+   Clases clave: [13-01 · Modelos de control de constitucionalidad](../curriculum/modulos/modulo-13.md), [13-03 · Control preventivo obligatorio de leyes orgánicas](../curriculum/modulos/modulo-13.md), [13-05 · Inaplicabilidad por inconstitucionalidad](../curriculum/modulos/modulo-13.md), [13-07 · Control de decretos y reglamentos](../curriculum/modulos/modulo-13.md)
+4. 📚 [**Módulo 26 — Derecho de familia**](../curriculum/modulos/modulo-26.md) (clases 26-01 a 26-33). Es la materia de fondo de buena parte de las causas que resuelves: matrimonio, filiación, alimentos y cuidado personal.
+   Clases clave: [26-01 · Principios y fuentes del Derecho de familia](../curriculum/modulos/modulo-26.md), [26-15 · Divorcio y sus causales](../curriculum/modulos/modulo-26.md), [26-22 · Alimentos y cuidado personal](../curriculum/modulos/modulo-26.md)
+5. 📚 [**Módulo 30 — Procesal civil: teoría general y juicio ordinario**](../curriculum/modulos/modulo-30.md) (clases 30-01 a 30-34). Es el esqueleto del juicio civil, desde la demanda hasta la sentencia.
+   Clases clave: [30-01 · Jurisdicción: concepto, características y límites](../curriculum/modulos/modulo-30.md), [30-04 · Competencia absoluta y relativa](../curriculum/modulos/modulo-30.md), [30-20 · La sentencia: requisitos y clases](../curriculum/modulos/modulo-30.md)
+6. 📚 [**Módulo 31 — Procesos especiales, recursos y ejecución**](../curriculum/modulos/modulo-31.md) (clases 31-01 a 31-30). Recursos, ejecución y cumplimiento del fallo.
+   Clases clave: [31-09 · Recurso de apelación](../curriculum/modulos/modulo-31.md), [31-12 · Recurso de queja y de revisión](../curriculum/modulos/modulo-31.md), [31-19 · Cumplimiento incidental de la sentencia](../curriculum/modulos/modulo-31.md)
+7. 📚 [**Módulo 34 — Ley penal y teoría del delito**](../curriculum/modulos/modulo-34.md) (clases 34-01 a 34-29). Es el marco para calificar la conducta y resolver con las garantías de legalidad y culpabilidad.
+   Clases clave: [34-03 · Principio de legalidad y sus garantías](../curriculum/modulos/modulo-34.md), [34-09 · Tipicidad: elementos objetivos y subjetivos del tipo](../curriculum/modulos/modulo-34.md), [34-14 · Antijuridicidad y causas de justificación](../curriculum/modulos/modulo-34.md), [34-17 · Culpabilidad e imputabilidad](../curriculum/modulos/modulo-34.md)
+8. 📚 [**Módulo 37 — Proceso penal: etapas y garantías**](../curriculum/modulos/modulo-37.md) (clases 37-01 a 37-35). Proceso penal: etapas, garantías y control de las partes.
+   Clases clave: [37-05 · Sujetos procesales y sus roles](../curriculum/modulos/modulo-37.md), [37-15 · Medidas cautelares reales](../curriculum/modulos/modulo-37.md), [37-21 · Cierre de la investigación y decisiones del fiscal](../curriculum/modulos/modulo-37.md), [37-26 · Procedimiento simplificado y monitorio](../curriculum/modulos/modulo-37.md)
+9. 📚 [**Módulo 48 — Derecho del trabajo individual**](../curriculum/modulos/modulo-48.md) (clases 48-01 a 48-35). Es la base sustantiva de los conflictos laborales que llegan a tribunales: contrato, jornada, remuneraciones y despido.
+   Clases clave: [48-04 · Subordinación, dependencia y primacía de la realidad](../curriculum/modulos/modulo-48.md), [48-21 · Terminación del contrato: causales y finiquito](../curriculum/modulos/modulo-48.md), [48-23 · Despido injustificado, indemnizaciones y tutela laboral](../curriculum/modulos/modulo-48.md)
+10. 📚 [**Módulo 78 — Escritura jurídica y técnica legislativa**](../curriculum/modulos/modulo-78.md) (clases 78-01 a 78-22). Redactar la sentencia exige claridad, estructura y motivación.
+   Clases clave: [78-01 · Claridad, precisión y concisión en el lenguaje jurídico](../curriculum/modulos/modulo-78.md), [78-03 · Estructura lógica de un texto jurídico](../curriculum/modulos/modulo-78.md), [78-12 · Plain language y lenguaje claro en documentos públicos](../curriculum/modulos/modulo-78.md), [78-22 · Integración y control de vigencia](../curriculum/modulos/modulo-78.md)
+11. 📚 [**Módulo 80 — Teoría y estrategia de la prueba**](../curriculum/modulos/modulo-80.md) (clases 80-01 a 80-28). Valoración de la prueba, sistemas y estrategia probatoria desde la perspectiva de quien decide.
+   Clases clave: [80-04 · Sistemas de valoración: prueba legal, libre y sana crítica](../curriculum/modulos/modulo-80.md), [80-07 · Prueba documental e instrumentos públicos y privados](../curriculum/modulos/modulo-80.md), [80-10 · Prueba pericial y valoración de informes técnicos](../curriculum/modulos/modulo-80.md), [80-13 · Cadena de custodia y conservación de la evidencia](../curriculum/modulos/modulo-80.md)
+12. 📚 [**Módulo 81 — Profesiones jurídicas y auxiliares de la justicia**](../curriculum/modulos/modulo-81.md) (clases 81-01 a 81-28). Describe la carrera judicial, otras profesiones y a quienes colaboran con la justicia.
+   Clases clave: [81-01 · La abogacía: acceso, título y habilitación](../curriculum/modulos/modulo-81.md), [81-03 · Jueces y carrera judicial](../curriculum/modulos/modulo-81.md), [81-08 · Receptores judiciales y funcionarios de tribunales](../curriculum/modulos/modulo-81.md), [81-10 · Peritos, mediadores y árbitros](../curriculum/modulos/modulo-81.md)
+13. 📚 [**Módulo 84 — Administración de tribunales, diseño de cortes y Oficina Judicial Virtual**](../curriculum/modulos/modulo-84.md) (clases 84-01 a 84-16). Gestión de causas, tramitación electrónica y organización del tribunal.
+   Clases clave: [84-01 · Organización y administración de los tribunales en Chile](../curriculum/modulos/modulo-84.md), [84-03 · Gestión de causas y flujo de trabajo del tribunal](../curriculum/modulos/modulo-84.md), [84-07 · Tramitación electrónica de causas](../curriculum/modulos/modulo-84.md), [84-09 · Notificación electrónica y firma electrónica en el proceso](../curriculum/modulos/modulo-84.md)
+14. 📚 [**Módulo 86 — Casos históricos, errores judiciales y crisis**](../curriculum/modulos/modulo-86.md) (clases 86-01 a 86-13). Conocer las causas de los errores judiciales ayuda a prevenirlos al decidir.
+   Clases clave: [86-03 · Condenas erróneas y revisión de sentencias](../curriculum/modulos/modulo-86.md), [86-04 · Reconocimiento de testigos y confesiones falsas](../curriculum/modulos/modulo-86.md), [86-10 · Lecciones de prevención y buenas prácticas](../curriculum/modulos/modulo-86.md)
+15. 📚 [**Módulo 91 — Género, no discriminación y violencia contra las mujeres**](../curriculum/modulos/modulo-91.md) (clases 91-01 a 91-17). Incorpora perspectiva de género y control de estereotipos en la decisión judicial.
+   Clases clave: [91-04 · Perspectiva de género en el razonamiento judicial](../curriculum/modulos/modulo-91.md), [91-09 · Violencia en el ámbito de la pareja y medidas de protección](../curriculum/modulos/modulo-91.md), [91-10 · Femicidio y tratamiento penal de la violencia sexual](../curriculum/modulos/modulo-91.md)
+16. 📚 [**Módulo 98 — Estadística, probabilidad y razonamiento cuantitativo en la prueba**](../curriculum/modulos/modulo-98.md) (clases 98-01 a 98-16). Permite valorar prueba científica y estadística sin caer en falacias probabilísticas.
+   Clases clave: [98-03 · Teorema de Bayes aplicado a la prueba](../curriculum/modulos/modulo-98.md), [98-05 · Falacia del fiscal y falacia de la defensa](../curriculum/modulos/modulo-98.md), [98-07 · Evidencia de ADN y probabilidad de coincidencia](../curriculum/modulos/modulo-98.md)
+17. 📚 [**Módulo 100 — Persuasión, retórica y comunicación jurídica**](../curriculum/modulos/modulo-100.md) (clases 100-01 a 100-26). Permite reconocer cómo se intenta persuadir al tribunal, los sesgos de quien decide y los límites éticos del discurso.
+   Clases clave: [100-02 · Ethos, pathos y logos en el discurso jurídico](../curriculum/modulos/modulo-100.md), [100-15 · Sesgos cognitivos y emociones de quien decide](../curriculum/modulos/modulo-100.md), [100-16 · Límites éticos de la persuasión: veracidad, manipulación y respeto al tribunal](../curriculum/modulos/modulo-100.md)
 
 ### Ampliación
 
 - 🔭 [**Módulo 1 — Introducción al Derecho y pensamiento jurídico**](../curriculum/modulos/modulo-01.md): interpretación, jerarquía y aplicación de la ley en el tiempo.
 - 🔭 [**Módulo 5 — Lógica, argumentación y falacias**](../curriculum/modulos/modulo-05.md): argumentación jurídica y falacias, base de toda motivación.
 - 🔭 [**Módulo 9 — Fuentes chilenas, vigencia e historia de la ley**](../curriculum/modulos/modulo-09.md): vigencia de las normas y verificación antes de citarlas.
-- 🔭 [**Módulo 35 — Litigación penal y juicio oral**](../curriculum/modulos/modulo-35.md): litigación oral, para anticipar cómo trabajan las partes ante ti.
-- 🔭 [**Módulo 78 — Ética y deontología profesional**](../curriculum/modulos/modulo-78.md): deberes de probidad e imparcialidad.
+- 🔭 [**Módulo 38 — Litigación penal y juicio oral**](../curriculum/modulos/modulo-38.md): litigación oral, para anticipar cómo trabajan las partes ante ti.
+- 🔭 [**Módulo 82 — Ética y deontología profesional**](../curriculum/modulos/modulo-82.md): deberes de probidad e imparcialidad.
 - [Módulo 03 — Derecho romano](../curriculum/modulos/modulo-03.md) (complementario): método casuístico, papel de los juristas y evolución del proceso.
+- [Módulo 29 — Derecho procesal orgánico: jurisdicción, competencia y tribunales](../curriculum/modulos/modulo-29.md) (complementario): El mapa del poder de juzgar: jurisdicción, competencia, clases de tribunales, integración, subrogación, auxiliares y gobierno judicial.
 
 ### Práctica
 
@@ -124,7 +125,7 @@ Una sentencia ficticia completa: hechos probados con la prueba que los respalda,
 
 ## 🏛️ Acceso, habilitación y vías
 
-El ingreso a la carrera judicial es por cargo público, con procesos de selección y formación propios que cambian. El programa no los reemplaza ni los anticipa. Verifica los requisitos vigentes en la fuente oficial: [Poder Judicial](https://www.pjud.cl). El módulo 77 describe el panorama general de la carrera judicial. Para el control constitucional puedes revisar el [Tribunal Constitucional](https://www.tcchile.cl). El programa no habilita ni certifica.
+El ingreso a la carrera judicial es por cargo público, con procesos de selección y formación propios que cambian. El programa no los reemplaza ni los anticipa. Verifica los requisitos vigentes en la fuente oficial: [Poder Judicial](https://www.pjud.cl). El módulo 81 describe el panorama general de la carrera judicial. Para el control constitucional puedes revisar el [Tribunal Constitucional](https://www.tcchile.cl). El programa no habilita ni certifica.
 
 ## ⚖️ Límites y ética del rol
 
@@ -145,10 +146,10 @@ El ingreso a la carrera judicial es por cargo público, con procesos de selecci�
 
 ## 🚀 Siguientes pasos
 
-1. Completa la base común (01, 07, 08, 77).
-2. Estudia los módulos constitucionales (09 a 11).
-3. Estudia procesal civil y penal (26, 27 y 33) con foco en recursos y garantías.
-4. Trabaja prueba y escritura (75 y 73) y redacta una sentencia ficticia.
+1. Completa la base común (01, 08, 09, 82).
+2. Estudia los módulos constitucionales (11 a 13).
+3. Estudia procesal civil y penal (30, 31 y 37) con foco en recursos y garantías.
+4. Trabaja prueba y escritura (80 y 78) y redacta una sentencia ficticia.
 5. Haz los laboratorios 3, 18 y 20 y revisa tus citas con el agente verificador.
 6. Verifica en la fuente oficial los requisitos vigentes para ingresar a la carrera judicial.
 

@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 70 · Derecho internacional privado y cooperación judicial
+# Módulo 70 · Deporte, alimentos, agricultura y turismo
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,164 +16,146 @@
 
 ![Módulo 70](../../assets/modulos/modulo-70.svg)
 
-**Bloque G · Internacional y comparado** · 23 clases (20 de contenido y 3 de cierre) · Clases 70-01–70-23 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 17 clases (14 de contenido y 3 de cierre) · Clases 70-01–70-17 · Jurisdicción principal: Chile
 
-[← Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 71 →](modulo-71.md)
+[← Módulo 69](modulo-69.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 71 →](modulo-71.md)
 
 ## 🎯 Objetivo
 
-resolver conflictos de leyes y de jurisdicción y operar los mecanismos de cooperación judicial desde Chile.
+analizar regulaciones sectoriales de actividades económicas y sociales con normativa propia.
 
 ## 📖 De qué trata
 
-Estudia qué ocurre cuando un caso privado tiene elementos extranjeros: qué tribunal es competente, qué ley se aplica, cómo se prueba el derecho de otro país y cómo se cooperan los tribunales. Cubre contratos, familia, datos, insolvencia y documentos.
+Reúne el deporte, los alimentos, la agricultura y el turismo. Explica institucionalidad, contratos propios, sanidad y etiquetado, uso de la tierra y derechos del turista. Sirve para comprender actividades económicas con fuerte regulación sanitaria y territorial. El módulo es el último del bloque y reúne temas vecinos entre sí, incluida la institucionalidad cultural.
 
-Este módulo trata de los casos entre particulares que tocan más de un país: un contrato firmado en el extranjero, una familia con miembros en dos Estados, una sentencia dictada fuera que se quiere cumplir en Chile. Se llama derecho internacional privado y su pregunta central es doble: qué tribunal es competente y qué ley debe aplicarse.
+Este módulo reúne cuatro sectores económicos y sociales, más el fomento cultural, que tienen poco en común a primera vista, pero que comparten algo importante: cada uno vive bajo reglas propias, con su propia autoridad y su propio vocabulario. Se estudian el deporte, los alimentos, la agricultura y el turismo, y se aprende a reconocer, en cada uno, quién manda, qué se puede hacer y qué pasa si no se cumple.
 
-Se parte por el objeto y método de la materia, los conflictos de leyes y los puntos de conexión, que son los hilos que unen un caso con un país, como el domicilio o el lugar del contrato. Se estudia el Código de Bustamante y su aplicación en Chile, la jurisdicción internacional de los tribunales chilenos y la prueba del derecho extranjero. Enseguida se abordan las herramientas de cooperación: exhortos y cartas rogatorias, notificaciones y obtención de pruebas en el extranjero, el Convenio de La Haya, la apostilla y la legalización de documentos, y la traducción oficial.
+El recorrido empieza por el deporte: la institucionalidad deportiva, el contrato de trabajo del deportista profesional, la violencia en los estadios con su régimen disciplinario y el arbitraje deportivo, que se compara con el Tribunal de Arbitraje del Deporte. Sigue con los alimentos, donde se explica el reglamento sanitario, cómo se fiscaliza y qué debe decir una etiqueta para proteger a quien compra. Luego pasa al campo: el Servicio Agrícola y Ganadero, la sanidad vegetal y animal, los contratos agrarios, la tenencia de tierras rurales, el riego y las aguas de uso agrícola, y una mirada histórica a la reforma agraria. Termina con el turismo, el contrato de hospedaje y los paquetes turísticos, y con la institucionalidad cultural y el fomento de las artes.
 
-La parte aplicada incluye el reconocimiento y ejecución de sentencias extranjeras (exequátur), la insolvencia transfronteriza, los contratos internacionales con sus cláusulas de ley y jurisdicción, la familia con elemento extranjero (sustracción de menores, alimentos, adopción, matrimonio), la transferencia internacional de datos y la litispendencia entre países. Termina con una guía de decisión para resolver, paso a paso, jurisdicción y ley aplicable.
+La idea que ordena todo es sencilla: antes de resolver un caso en un sector regulado, hay que preguntar primero qué organismo vigila la actividad y qué norma especial desplaza o completa a la regla general. Quien termina el módulo sabe analizar el caso FICTICIO de un club, de un productor de alimentos, de un agricultor o de una agencia de viajes sin confundir sus obligaciones con las de otro sector. El módulo no ofrece asesoría para casos reales. Las clases están planificadas y cada norma concreta se verificará en la fuente oficial al desarrollarlas.
 
 ![Recorrido de las clases del módulo 70](../../assets/modulos/modulo-70-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Viene justo después del derecho internacional público, que trata las relaciones entre Estados; aquí se estudian las relaciones entre personas con elementos extranjeros. Se apoya en lo aprendido sobre tratados y su rango en el ordenamiento chileno, porque muchas reglas de cooperación judicial vienen de convenios internacionales.
+El módulo es el último del bloque de sectores regulados y especiales. La puerta de ese bloque es Derecho ambiental; este módulo no habilita a otros del bloque, sino que cierra el recorrido aplicando el mismo método a cinco áreas: deporte, alimentos, campo, turismo y cultura.
 
-Da por sabidas las nociones de competencia judicial, de proceso civil y de contrato y familia del Derecho privado. No exige dominar idiomas, aunque ayuda saber que el derecho extranjero se prueba y que los documentos pueden requerir traducción oficial.
+Requiere Derecho administrativo general, Derecho administrativo sancionador y Contratos civiles. De lo primero toma la idea de regulador y de fiscalización; de lo segundo, las sanciones; de lo tercero, el contrato de trabajo, de compraventa, de arrendamiento y de hospedaje que aquí se estudian con particularidades. No exige haber estudiado Derecho agrario ni deportivo antes.
 
-Habilita el módulo de comercio, inversión y arbitraje internacional, que usa la ley aplicable y el reconocimiento de laudos, y el módulo de práctica sobre prueba, donde reaparecen la prueba en el extranjero y la apostilla. Se estudia ahora porque su guía de decisión sirve como método para casos mixtos de cualquier rama.
+Se conecta con Aguas, minería y energía, porque el riego agrícola depende del derecho de aprovechamiento de aguas; con Derecho ambiental, por el suelo y la sanidad; con Libre competencia y protección del consumidor, por el etiquetado y los paquetes turísticos; y con Salud, farmacia, bioética y responsabilidad médica, por la autoridad sanitaria que también fiscaliza alimentos. Cuando se ve cómo el Servicio Agrícola y Ganadero fiscaliza el campo y cómo la autoridad sanitaria fiscaliza los alimentos, aparece un patrón que sirve para entender cualquier otro regulador.
 
 ## 🧰 Antes de empezar
 
-Conviene recordar qué es un contrato, qué significa que un tribunal sea competente y cómo se notifica una demanda. No se necesita conocer otro sistema jurídico; el módulo explica cómo se prueba y se aplica el derecho extranjero.
+Conviene llegar con una idea clara de qué es un contrato, qué es una infracción administrativa y cuál es la diferencia entre una obligación legal y una cláusula pactada. No se necesita saber nada de fútbol, de agricultura ni de hotelería: el módulo explica cada término desde cero, con ejemplos FICTICIOS.
 
-Hábito clave: ante cada caso con elemento extranjero, escribe primero los hechos y sus conexiones con cada país, y recién después pregunta por tribunal y ley. Es la guía de decisión que se enseña en la clase final.
+No hace falta memorizar nombres de reglamentos ni números de normas. Lo que se pide es el hábito de preguntar tres cosas ante cada situación: quién es la autoridad del sector, qué norma especial se aplica y cuál es la consecuencia de incumplir. Ese hábito sirve en las 14 clases de contenido y en las tres de cierre.
 
-Otro hábito: verificar para cada país si es parte del convenio que se invoca. Cuando una clase use un convenio, su vigencia para Chile y para el otro Estado se verifica en la fuente oficial al desarrollarla, con fecha de consulta.
+Una regla de estudio propia de este módulo: separar siempre lo que dice la norma de lo que cuenta la práctica del sector. Un club puede acostumbrar pagar de cierta manera, pero lo que vale es el contrato y la ley. Y toda regla sanitaria o agrícola cambia con frecuencia, así que se anota la fecha de consulta de cada fuente. El módulo nombra cinco áreas (deporte, alimentos, campo, turismo y cultura) y las tres clases de cierre las cruzan.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-70-01"></a>
-- **70-01 · Objeto y método del derecho internacional privado** — Explica qué problema resuelve esta rama y con qué métodos, y en qué se diferencia del Derecho internacional público.  
-  <sub>[← 69-25](modulo-69.md#clase-69-25) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-02 →](#clase-70-02)</sub>
+- **70-01 · Ley del Deporte e institucionalidad deportiva** — Presenta la ley que fomenta el deporte y las instituciones que lo organizan, desde el ministerio hasta los clubes y las federaciones.  
+  <sub>[← 69-14](modulo-69.md#clase-69-14) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque F](../bloques/F/README.md) · [70-02 →](#clase-70-02)</sub>
 <a id="clase-70-02"></a>
-- **70-02 · Conflictos de leyes y puntos de conexión** — Enseña qué es un conflicto de leyes y cómo los puntos de conexión, como el domicilio o el lugar del contrato, orientan la ley aplicable.  
-  <sub>[← 70-01](#clase-70-01) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-03 →](#clase-70-03)</sub>
+- **70-02 · Contrato de trabajo del deportista profesional** — Explica por qué el contrato de un deportista profesional tiene reglas propias frente al contrato de trabajo común, como su duración y las cláusulas propias de la actividad.  
+  <sub>[← 70-01](#clase-70-01) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque F](../bloques/F/README.md) · [70-03 →](#clase-70-03)</sub>
 <a id="clase-70-03"></a>
-- **70-03 · Código de Bustamante y su aplicación en Chile** — Presenta este tratado regional, su función y su lugar frente a las reglas internas de Chile. Se verifica la fuente oficial para su vigencia y reservas.  
-  <sub>[← 70-02](#clase-70-02) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-04 →](#clase-70-04)</sub>
+- **70-03 · Violencia en los estadios y régimen disciplinario deportivo** — Estudia cómo se previene y se sanciona la violencia en los estadios y cómo funciona la disciplina interna de clubes y federaciones.  
+  <sub>[← 70-02](#clase-70-02) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque F](../bloques/F/README.md) · [70-04 →](#clase-70-04)</sub>
 <a id="clase-70-04"></a>
-- **70-04 · Jurisdicción internacional y competencia de tribunales chilenos** — Explica cuándo un tribunal chileno puede conocer un caso con elementos extranjeros y qué reglas lo permiten o lo limitan.  
-  <sub>[← 70-03](#clase-70-03) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-05 →](#clase-70-05)</sub>
+- **70-04 · Arbitraje deportivo y comparación con el Tribunal de Arbitraje del Deporte** — Explica cómo resuelven conflictos los árbitros deportivos y lo compara con el tribunal internacional de arbitraje del deporte, rotulando lo extranjero.  
+  <sub>[← 70-03](#clase-70-03) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque F](../bloques/F/README.md) · [70-05 →](#clase-70-05)</sub>
 <a id="clase-70-05"></a>
-- **70-05 · Prueba y aplicación del derecho extranjero** — Enseña cómo se alega y se prueba el derecho de otro país en un proceso en Chile y cuál es el papel del tribunal.  
-  <sub>[← 70-04](#clase-70-04) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-06 →](#clase-70-06)</sub>
+- **70-05 · Reglamento Sanitario de los Alimentos y fiscalización** — Explica el reglamento que fija las condiciones sanitarias para producir, transportar y vender alimentos, y qué autoridad lo fiscaliza.  
+  <sub>[← 70-04](#clase-70-04) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque F](../bloques/F/README.md) · [70-06 →](#clase-70-06)</sub>
 <a id="clase-70-06"></a>
-- **70-06 · Exhorto internacional y cartas rogatorias** — Explica qué son los exhortos y cartas rogatorias, que permiten que un tribunal pida ayuda a otro país, y cómo se tramitan.  
-  <sub>[← 70-05](#clase-70-05) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-07 →](#clase-70-07)</sub>
+- **70-06 · Etiquetado de alimentos y protección del consumidor** — Estudia qué información debe llevar un alimento envasado y cómo esa regla protege al consumidor frente a engaños y riesgos.  
+  <sub>[← 70-05](#clase-70-05) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque F](../bloques/F/README.md) · [70-07 →](#clase-70-07)</sub>
 <a id="clase-70-07"></a>
-- **70-07 · Notificación y obtención de pruebas en el extranjero** — Describe cómo se notifica a una persona que está en el extranjero y qué requisitos importan; la parte probatoria se profundiza en la clase sobre el Convenio de La Haya.  
-  <sub>[← 70-06](#clase-70-06) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-08 →](#clase-70-08)</sub>
+- **70-07 · Servicio Agrícola y Ganadero y sanidad vegetal y animal** — Presenta el servicio público que vigila la sanidad de plantas y animales y controla el ingreso de productos del campo.  
+  <sub>[← 70-06](#clase-70-06) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque F](../bloques/F/README.md) · [70-08 →](#clase-70-08)</sub>
 <a id="clase-70-08"></a>
-- **70-08 · Transferencia internacional de datos personales y jurisdicción digital** — Explica cómo se aplican las reglas de datos cuando se transfieren a otro país y qué tribunal conoce de conflictos en el entorno digital.  
-  <sub>[← 70-07](#clase-70-07) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-09 →](#clase-70-09)</sub>
+- **70-08 · Contratos agrarios y tenencia de tierras rurales** — Compara contratos del campo, como el arriendo de predios rurales y la mediería, y explica qué formas existen de tener tierra rural.  
+  <sub>[← 70-07](#clase-70-07) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque F](../bloques/F/README.md) · [70-09 →](#clase-70-09)</sub>
 <a id="clase-70-09"></a>
-- **70-09 · Reconocimiento y ejecución de sentencias extranjeras (exequátur)** — Enseña cuándo una sentencia dictada en otro país puede cumplirse en Chile y con qué requisitos legales, que se verifican en la fuente oficial al desarrollar la clase. Es la visión de conjunto del tema.  
-  <sub>[← 70-08](#clase-70-08) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-10 →](#clase-70-10)</sub>
+- **70-09 · Turismo: Servicio Nacional de Turismo y prestadores de servicios** — Presenta el servicio que promueve el turismo y qué deben cumplir quienes prestan servicios turísticos.  
+  <sub>[← 70-08](#clase-70-08) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque F](../bloques/F/README.md) · [70-10 →](#clase-70-10)</sub>
 <a id="clase-70-10"></a>
-- **70-10 · Insolvencia transfronteriza y reconocimiento de procedimientos extranjeros** — Explica qué ocurre con una empresa deudora que tiene bienes en varios países y cómo se coordinan los procedimientos.  
-  <sub>[← 70-09](#clase-70-09) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-11 →](#clase-70-11)</sub>
+- **70-10 · Contrato de hospedaje y paquetes turísticos** — Explica el contrato de alojamiento y los paquetes que combinan transporte, hotel y excursiones, y qué derechos tiene el turista si algo no se cumple.  
+  <sub>[← 70-09](#clase-70-09) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque F](../bloques/F/README.md) · [70-11 →](#clase-70-11)</sub>
 <a id="clase-70-11"></a>
-- **70-11 · Apostilla y legalización de documentos públicos** — Describe cómo se da validez formal a un documento público otorgado en el extranjero y qué simplifica el trámite de apostilla.  
-  <sub>[← 70-10](#clase-70-10) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-12 →](#clase-70-12)</sub>
+- **70-11 · Derecho agrario: propiedad rural, riego y uso del suelo rural** — Se centra en la propiedad y el uso del suelo rural: cómo se divide, cómo se cambia su uso y qué límites tiene. El agua de riego se trata en otra clase del módulo.  
+  <sub>[← 70-10](#clase-70-10) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque F](../bloques/F/README.md) · [70-12 →](#clase-70-12)</sub>
 <a id="clase-70-12"></a>
-- **70-12 · Contratos internacionales: ley aplicable, jurisdicción y cláusulas de elección** — Enseña a redactar y negociar cláusulas de ley aplicable y de tribunal competente, y qué límites tiene la autonomía de las partes.  
-  <sub>[← 70-11](#clase-70-11) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-13 →](#clase-70-13)</sub>
+- **70-12 · Reforma agraria, regularización de tierras y propiedad rural en la historia chilena** — Recorre la historia de la reforma agraria chilena y de la regularización de títulos para entender por qué hoy se discute quién es dueño de ciertos campos.  
+  <sub>[← 70-11](#clase-70-11) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque F](../bloques/F/README.md) · [70-13 →](#clase-70-13)</sub>
 <a id="clase-70-13"></a>
-- **70-13 · Sustracción internacional de menores y cooperación familiar** — Explica cómo se protege a un niño trasladado o retenido sin autorización entre países y cómo cooperan las autoridades. Sensibiliza sobre el interés superior del niño.  
-  <sub>[← 70-12](#clase-70-12) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-14 →](#clase-70-14)</sub>
+- **70-13 · Riego y aguas de uso agrícola** — Se centra en el agua del campo: cómo se organizan las comunidades de regantes, cómo se reparte el riego y qué conflictos son comunes. Complementa la clase de derecho agrario, que trata la tierra.  
+  <sub>[← 70-12](#clase-70-12) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque F](../bloques/F/README.md) · [70-14 →](#clase-70-14)</sub>
 <a id="clase-70-14"></a>
-- **70-14 · Alimentos, adopción y matrimonio con elemento extranjero** — Presenta los problemas de pensiones alimenticias, adopciones y matrimonios cuando hay personas de distintos países.  
-  <sub>[← 70-13](#clase-70-13) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-15 →](#clase-70-15)</sub>
+- **70-14 · Institucionalidad cultural y fomento de las artes: financiamiento y concursos** — Presenta cómo el Estado apoya la cultura con fondos concursables, qué instituciones los administran y cómo se postula. Es un tema vecino a los demás del módulo, que se estudia por su lógica de fomento.  
+  <sub>[← 70-13](#clase-70-13) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque F](../bloques/F/README.md) · [70-15 →](#clase-70-15)</sub>
 <a id="clase-70-15"></a>
-- **70-15 · Obtención de pruebas en el extranjero: Convenio de La Haya y discovery transfronterizo** — Se centra en la prueba: compara el mecanismo de cooperación probatoria entre Estados con el sistema estadounidense de descubrimiento y explica sus tensiones.  
-  <sub>[← 70-14](#clase-70-14) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-16 →](#clase-70-16)</sub>
+- **70-15 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 70-14](#clase-70-14) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque F](../bloques/F/README.md) · [70-16 →](#clase-70-16)</sub>
 <a id="clase-70-16"></a>
-- **70-16 · Exequátur y ejecución de sentencias extranjeras: tramitación y audiencia** — Se centra en el trámite: enseña paso a paso cómo se tramita en Chile el reconocimiento de una sentencia extranjera y qué se discute en la audiencia.  
-  <sub>[← 70-15](#clase-70-15) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-17 →](#clase-70-17)</sub>
+- **70-16 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 70-15](#clase-70-15) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque F](../bloques/F/README.md) · [70-17 →](#clase-70-17)</sub>
 <a id="clase-70-17"></a>
-- **70-17 · Guía de decisión: jurisdicción y ley aplicable en un caso con elementos extranjeros** — Ofrece un esquema de decisión para analizar un caso ficticio con elementos extranjeros: primero la jurisdicción y luego la ley aplicable.  
-  <sub>[← 70-16](#clase-70-16) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-18 →](#clase-70-18)</sub>
-<a id="clase-70-18"></a>
-- **70-18 · Litispendencia internacional y conflictos de jurisdicción; forum non conveniens en perspectiva comparada** — Explica qué pasa cuando el mismo asunto se inicia en dos países y cómo el sistema estadounidense usa la idea de foro más conveniente.  
-  <sub>[← 70-17](#clase-70-17) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-19 →](#clase-70-19)</sub>
-<a id="clase-70-19"></a>
-- **70-19 · Valor probatorio de los instrumentos otorgados en el extranjero y su traducción en Chile** — Se centra en la valoración: enseña cómo se aprecia como prueba un documento otorgado en el extranjero ya apostillado o legalizado, y cómo se traduce para un tribunal chileno.  
-  <sub>[← 70-18](#clase-70-18) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-20 →](#clase-70-20)</sub>
-<a id="clase-70-20"></a>
-- **70-20 · Traducción oficial e intérpretes en documentos y actuaciones con elemento extranjero** — Explica quién puede hacer traducciones oficiales y cómo se usan intérpretes en audiencias y trámites, para evitar errores que afecten derechos.  
-  <sub>[← 70-19](#clase-70-19) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-21 →](#clase-70-21)</sub>
-<a id="clase-70-21"></a>
-- **70-21 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 70-20](#clase-70-20) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-22 →](#clase-70-22)</sub>
-<a id="clase-70-22"></a>
-- **70-22 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 70-21](#clase-70-21) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-23 →](#clase-70-23)</sub>
-<a id="clase-70-23"></a>
-- **70-23 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 70-22](#clase-70-22) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [71-01 →](modulo-71.md#clase-71-01)</sub>
+- **70-17 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 70-16](#clase-70-16) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque F](../bloques/F/README.md) · [71-01 →](modulo-71.md#clase-71-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Punto de conexión
+### Regulador sectorial
 
-Es el dato que vincula un caso con un país, como el domicilio, el lugar de celebración del contrato o la nacionalidad. Es como el hilo que indica de qué ovillo tirar para saber qué ley aplicar.
+Es el organismo que vigila una actividad y puede inspeccionar y sancionar. Se parece al inspector que recorre una feria: no vende, pero revisa que se cumplan las reglas. En este módulo el regulador cambia según el sector, y reconocerlo es el primer paso de todo análisis.
 
-### Exequátur
+### Ley especial frente a ley general
 
-Es el procedimiento para que una sentencia extranjera tenga efectos en Chile. El tribunal chileno no vuelve a juzgar el fondo, revisa requisitos legales, como el respeto del debido proceso y el orden público, que se verifican en la fuente oficial al desarrollar la clase.
+Cuando una ley especial de un sector dice algo distinto de la ley general, como el Código Civil sobre la venta, se aplica primero la especial. Un reglamento solo desarrolla y complementa la ley: no puede dejarla sin efecto por ser más específico, por la jerarquía de las normas. Ejemplo FICTICIO: una panadería no puede alegar que las partes pactaron libremente para saltarse el etiquetado obligatorio.
 
-### Apostilla
+### Contrato con particularidades
 
-Es un sello simplificado que certifica un documento público para usarlo en otro país parte del convenio. Reemplaza la cadena larga de legalizaciones.
+El contrato del deportista profesional es un contrato de trabajo, pero con rasgos propios por la duración de la carrera y la competencia. Lo mismo ocurre con los contratos agrarios: son contratos comunes con reglas adicionales por la naturaleza de la tierra.
 
-### Litispendencia internacional
+### Sanidad como bien protegido
 
-Ocurre cuando el mismo conflicto se está juzgando en dos países a la vez. Ejemplo FICTICIO: una pareja tramita el mismo divorcio en Chile y en otro país; hay que decidir cuál tribunal sigue.
+Tanto en alimentos como en el campo, el fin de las reglas es evitar daños a la salud de personas, animales y plantas. Por eso la fiscalización es preventiva: se actúa antes de que el daño ocurra.
 
-### Orden público internacional
+### Derechos del turista y del consumidor
 
-Es el límite que impide aplicar una ley extranjera o reconocer una sentencia si choca con principios básicos del país. Es la válvula de seguridad del sistema.
+Quien contrata un paquete turístico o compra un alimento está en posición desigual frente a la empresa. La ley le entrega derechos mínimos; hasta dónde se pueden renunciar o limitar por contrato se verifica en la fuente oficial al desarrollar la clase.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Aplicar siempre la ley chilena por estar en un tribunal chileno. | Las normas de conflicto pueden mandar aplicar ley extranjera; se prueba su contenido. |
-| Confundir competencia del tribunal con ley aplicable. | Son dos preguntas separadas: qué juez resuelve y con qué ley. |
-| Pedir exequátur esperando que se revise el fondo del caso. | No se rejuzga el fondo; se controlan los requisitos que fija la ley (se verifican en la fuente oficial al desarrollar la clase). |
-| Usar un documento extranjero sin apostilla o traducción cuando se exigen. | Se verifica si el país es parte del convenio y si hace falta traducción oficial. |
-| Dar por válida cualquier cláusula de jurisdicción en un contrato internacional. | Las cláusulas tienen límites; la clase explica cuándo se respetan y cuándo no. |
-| Olvidar el interés del niño en la sustracción internacional de menores. | El principio rector es la protección del menor y su pronta restitución con las excepciones previstas. |
+| Aplicar solo el Código Civil a un conflicto sectorial. | Primero se busca la norma especial del sector y su regulador; el Código Civil completa lo que esa norma no regula. |
+| Creer que el arbitraje deportivo reemplaza a los tribunales en todo. | El arbitraje deportivo tiene un campo limitado y no todo conflicto es arbitrable; la clase compara con el Tribunal de Arbitraje del Deporte para ver sus límites. |
+| Pensar que la etiqueta de un alimento es solo marketing. | El etiquetado es una exigencia legal para informar y proteger la salud; omitirlo o engañar con él es infracción. |
+| Confundir propiedad rural con derecho de aguas. | La tierra y el agua se regulan por separado: el derecho de aprovechamiento de aguas es un derecho real distinto del dominio del predio, y tener un predio no da, por sí solo, derecho a regar con cualquier agua (se verifica en el Código de Aguas). |
+| Suponer que un paquete turístico se rige solo por el folleto. | El folleto obliga, pero además hay derechos mínimos legales del turista que se verifican en la norma vigente. |
+| Citar una norma sanitaria sin revisar su vigencia. | Los reglamentos sectoriales se modifican seguido; se verifica en la fuente oficial y se anota la fecha de consulta. |
 
 ## ✅ Al terminar podrás
 
-- distinguirás las preguntas de jurisdicción y de ley aplicable en un caso con elemento extranjero
-- identificarás puntos de conexión y los usarás para elegir ley
-- explicarás cómo se prueba el derecho extranjero ante un tribunal chileno
-- describirás el camino de un exhorto o carta rogatoria y de la obtención de pruebas en el extranjero
-- explicarás qué revisa un tribunal chileno en un exequátur
-- prepararás la documentación con apostilla y traducción oficial cuando corresponda
-- seguirás una guía de decisión paso a paso para un caso mixto
+- Podrás identificar la autoridad y la norma especial que gobierna cada uno de los sectores del módulo.
+- Podrás explicar qué particularidades tiene el contrato de trabajo del deportista profesional.
+- Podrás distinguir infracciones disciplinarias deportivas de responsabilidades civiles y penales.
+- Podrás leer una etiqueta de alimentos sabiendo qué exige la regulación y qué protege.
+- Podrás diferenciar la tenencia de tierra rural, el contrato agrario y el derecho de aprovechamiento de aguas.
+- Podrás describir los derechos del turista en un contrato de hospedaje o paquete turístico.
+- Podrás ubicar los organismos culturales y los mecanismos de concurso de fomento de las artes.
 
 ## 📚 Cómo estudiar el módulo
 
-Parte por la guía de decisión de la clase 'Guía de decisión: jurisdicción y ley aplicable' como esquema y vuelve a ella en cada clase. Estudia primero la teoría de conflictos, luego la cooperación (exhortos, pruebas, apostilla), después reconocimiento de sentencias, y por último los contratos, la familia y la insolvencia.
+Estudia en el orden del módulo, un sector a la vez: deporte, alimentos, campo, turismo y cultura. Después de cada sector, escribe una ficha de media página con el regulador, la norma especial, un derecho y una sanción. Eso te deja cinco fichas comparables al final.
 
-Para cada bloque crea una situación FICTICIA con dos países y resuélvela con los pasos de la guía. En el laboratorio adversarial pide a una IA que indique la ley aplicable a un contrato y compárala con el método del módulo; busca el error. En la evaluación aplicada se resuelve un caso de exequátur con familia. Al final, lista los convenios que debes verificar por vigencia y por países parte.
+Resuelve en cada clase un ejercicio breve con un caso FICTICIO: un club que no paga a un jugador, una conservera con etiquetado incompleto, un arrendatario agrícola, una agencia que cancela un paquete. En el laboratorio adversarial busca los errores de una respuesta de IA sobre el sector y compárala con la fuente oficial; la IA nunca es fuente. La evaluación aplicada pide resolver un caso que cruza dos sectores, por ejemplo un producto agrícola que se vende como alimento. Al cerrar, haz la lista de normas que debes volver a consultar por vigencia.
 
 ## 🏛️ Fuentes del módulo
 
@@ -181,20 +163,23 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto de la normativa interna y de los tratados vigentes |
-| [Poder Judicial](https://www.pjud.cl) | Tribunales competentes y procedimiento de exequátur |
-| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Autoridad central y apostilla |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Cooperación judicial internacional |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas del deporte, los alimentos, el campo y el turismo y su historia. Sirve para citarlas con jurisdicción, número y fecha de consulta. |
+| [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación oficial de normas y reglamentos sectoriales, para comprobar su fecha de publicación. |
+| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Derechos de quien compra alimentos o contrata un paquete turístico. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias sobre contratos agrarios, hospedaje y contratos deportivos, ubicadas por tribunal, rol y fecha. |
+| [Contraloría General de la República](https://www.contraloria.cl) | Dictámenes sobre la actuación de los organismos públicos que fiscalizan estos sectores. |
+| [SAG](https://www.sag.gob.cl) | Servicio agrícola y ganadero: punto de partida para sanidad agropecuaria y alimentos. |
+| [Sernatur](https://www.sernatur.cl) | Servicio Nacional de Turismo: punto de partida para la regulación turística. |
 
 ## 🔗 Dónde encaja
 
-Este módulo pertenece al [bloque G](../bloques/G/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+Este módulo pertenece al [bloque F](../bloques/F/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 04 · Filosofía y teoría del Derecho](modulo-04.md)
-- [Módulo 06 · Lenguaje jurídico, semántica y latín](modulo-06.md)
-- [Módulo 69 · Derecho internacional público y tratados](modulo-69.md)
+- [Módulo 15 · Derecho administrativo general](modulo-15.md)
+- [Módulo 16 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-16.md)
+- [Módulo 23 · Contratos civiles](modulo-23.md)
 
 ## 📚 Clases
 
@@ -202,71 +187,72 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 70-01 | Objeto y método del derecho internacional privado | contenido | planificada |
-| 70-02 | Conflictos de leyes y puntos de conexión | contenido | planificada |
-| 70-03 | Código de Bustamante y su aplicación en Chile | contenido | planificada |
-| 70-04 | Jurisdicción internacional y competencia de tribunales chilenos | contenido | planificada |
-| 70-05 | Prueba y aplicación del derecho extranjero | contenido | planificada |
-| 70-06 | Exhorto internacional y cartas rogatorias | contenido | planificada |
-| 70-07 | Notificación y obtención de pruebas en el extranjero | contenido | planificada |
-| 70-08 | Transferencia internacional de datos personales y jurisdicción digital | contenido | planificada |
-| 70-09 | Reconocimiento y ejecución de sentencias extranjeras (exequátur) | contenido | planificada |
-| 70-10 | Insolvencia transfronteriza y reconocimiento de procedimientos extranjeros | contenido | planificada |
-| 70-11 | Apostilla y legalización de documentos públicos | contenido | planificada |
-| 70-12 | Contratos internacionales: ley aplicable, jurisdicción y cláusulas de elección | contenido | planificada |
-| 70-13 | Sustracción internacional de menores y cooperación familiar | contenido | planificada |
-| 70-14 | Alimentos, adopción y matrimonio con elemento extranjero | contenido | planificada |
-| 70-15 | Obtención de pruebas en el extranjero: Convenio de La Haya y discovery transfronterizo | contenido | planificada |
-| 70-16 | Exequátur y ejecución de sentencias extranjeras: tramitación y audiencia | contenido | planificada |
-| 70-17 | Guía de decisión: jurisdicción y ley aplicable en un caso con elementos extranjeros | contenido | planificada |
-| 70-18 | Litispendencia internacional y conflictos de jurisdicción; forum non conveniens en perspectiva comparada | contenido | planificada |
-| 70-19 | Valor probatorio de los instrumentos otorgados en el extranjero y su traducción en Chile | contenido | planificada |
-| 70-20 | Traducción oficial e intérpretes en documentos y actuaciones con elemento extranjero | contenido | planificada |
-| 70-21 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 70-22 | Evaluación aplicada | cierre | planificada |
-| 70-23 | Integración y control de vigencia | cierre | planificada |
+| 70-01 | Ley del Deporte e institucionalidad deportiva | contenido | planificada |
+| 70-02 | Contrato de trabajo del deportista profesional | contenido | planificada |
+| 70-03 | Violencia en los estadios y régimen disciplinario deportivo | contenido | planificada |
+| 70-04 | Arbitraje deportivo y comparación con el Tribunal de Arbitraje del Deporte | contenido | planificada |
+| 70-05 | Reglamento Sanitario de los Alimentos y fiscalización | contenido | planificada |
+| 70-06 | Etiquetado de alimentos y protección del consumidor | contenido | planificada |
+| 70-07 | Servicio Agrícola y Ganadero y sanidad vegetal y animal | contenido | planificada |
+| 70-08 | Contratos agrarios y tenencia de tierras rurales | contenido | planificada |
+| 70-09 | Turismo: Servicio Nacional de Turismo y prestadores de servicios | contenido | planificada |
+| 70-10 | Contrato de hospedaje y paquetes turísticos | contenido | planificada |
+| 70-11 | Derecho agrario: propiedad rural, riego y uso del suelo rural | contenido | planificada |
+| 70-12 | Reforma agraria, regularización de tierras y propiedad rural en la historia chilena | contenido | planificada |
+| 70-13 | Riego y aguas de uso agrícola | contenido | planificada |
+| 70-14 | Institucionalidad cultural y fomento de las artes: financiamiento y concursos | contenido | planificada |
+| 70-15 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 70-16 | Evaluación aplicada | cierre | planificada |
+| 70-17 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-26 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque G](../../docs/glosarios/bloque-G.md).
+34 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
 
-- **[apostilla](../../docs/glosarios/letra-a.md):** Sello que certifica que un documento público es auténtico para usarlo en otro país.
-- **[autoridad central (cooperación judicial)](../../docs/glosarios/letra-a.md):** El organismo de cada país designado para recibir y enviar los pedidos de cooperación entre tribunales.
-- **[calificación (derecho internacional privado)](../../docs/glosarios/letra-c.md):** Decidir a qué categoría jurídica pertenece un asunto para saber qué ley le toca.
-- **[carta rogatoria](../../docs/glosarios/letra-c.md):** Una petición de un tribunal a otro, de otro país, para que realice una diligencia, como notificar o tomar declaración.
-- **[cláusula de elección de ley](../../docs/glosarios/letra-c.md):** Parte de un contrato en que las partes acuerdan qué ley regirá.
-- **[cláusula de sumisión a jurisdicción](../../docs/glosarios/letra-c.md):** Parte de un contrato en que las partes acuerdan qué tribunales resolverán sus disputas.
-- **[Código de Bustamante](../../docs/glosarios/letra-c.md):** Tratado americano antiguo con reglas para resolver conflictos entre leyes de distintos países.
-- **[competencia judicial internacional](../../docs/glosarios/letra-c.md):** La pregunta de si un tribunal de un país puede resolver un caso con elementos de otro país.
-- **[conflicto de leyes](../../docs/glosarios/letra-c.md):** Situación en que dos o más países podrían aplicar su ley a un mismo asunto.
-- **[derecho extranjero (uso en argumentación)](../../docs/glosarios/letra-d.md):** Citar leyes o fallos de otros países para apoyar un argumento, con cuidado.
-- **[derecho internacional privado](../../docs/glosarios/letra-d.md):** Rama que decide qué ley y qué tribunal se aplican cuando un caso involucra a más de un país.
-- **[exequátur](../../docs/glosarios/letra-e.md):** Trámite para que una sentencia dictada en otro país valga en Chile.
-- **[exhorto internacional](../../docs/glosarios/letra-e.md):** Solicitud de un tribunal a otro de otro país para que realice una diligencia, como notificar o tomar declaración.
-- **[inmunidad de ejecución](../../docs/glosarios/letra-i.md):** Protección de los bienes de un Estado extranjero frente a embargos o remates.
-- **[legalización de documentos](../../docs/glosarios/letra-l.md):** Trámite para que un documento de un país sea aceptado como auténtico en otro.
-- **[lex fori](../../docs/glosarios/letra-l.md):** La ley del país donde se tramita el juicio.
-- **[lex loci celebrationis y lex loci executionis](../../docs/glosarios/letra-l.md):** Reglas sobre la ley aplicable a un contrato: la del lugar donde se firma o la del lugar donde se cumple.
-- **[ley personal (nacionalidad y domicilio)](../../docs/glosarios/letra-l.md):** La ley que sigue a la persona, según su nacionalidad o el lugar donde vive.
-- **[orden público internacional](../../docs/glosarios/letra-o.md):** Principios básicos del país que impiden aplicar una ley o sentencia extranjera contraria a ellos.
-- **[punto de conexión](../../docs/glosarios/letra-p.md):** El dato que decide qué ley se aplica a un caso con elementos de varios países, como el domicilio o el lugar del contrato.
-- **[reciprocidad (reconocimiento de sentencias)](../../docs/glosarios/letra-r.md):** Chile reconoce los fallos de un país si ese país reconoce los fallos chilenos.
-- **[reenvío](../../docs/glosarios/letra-r.md):** Cuando la ley extranjera aplicable remite de vuelta a la ley del país del juez o a la de un tercer país.
-- **[residencia habitual](../../docs/glosarios/letra-r.md):** El lugar donde una persona, especialmente un niño, vive de manera estable.
-- **[restitución internacional de menores](../../docs/glosarios/letra-r.md):** El regreso de un niño llevado ilegalmente a otro país por uno de sus padres, al país donde vivía.
-- **[sentencia extranjera](../../docs/glosarios/letra-s.md):** Fallo dictado por un tribunal de otro país, que puede o no valer en Chile.
-- **[sustracción internacional de menores](../../docs/glosarios/letra-s.md):** Cuando un niño es llevado o retenido en otro país sin consentimiento de quien tiene su cuidado.
+- **[agencia de viajes](../../docs/glosarios/letra-a.md):** Empresa que organiza y vende viajes.
+- **[alimento](../../docs/glosarios/letra-a.md):** Producto que se come o bebe para nutrirse.
+- **[aparcería](../../docs/glosarios/letra-a.md):** Contrato agrario en que se reparte la producción entre dueño y quien trabaja la tierra.
+- **[arrendamiento de predios rústicos](../../docs/glosarios/letra-a.md):** Contrato para usar un campo a cambio de dinero.
+- **[bono de riego](../../docs/glosarios/letra-b.md):** Subsidio del Estado para obras de riego.
+- **[cambio de uso de suelo rural](../../docs/glosarios/letra-c.md):** Autorización para usar un terreno rural en algo que no sea agrícola.
+- **[cláusula de salida](../../docs/glosarios/letra-c.md):** Monto pactado para que un jugador pueda dejar un club antes del término del contrato.
+- **[club deportivo](../../docs/glosarios/letra-c.md):** Organización que agrupa a personas para practicar un deporte.
+- **[contrato de hospedaje](../../docs/glosarios/letra-c.md):** Es el acuerdo para alojarse en un hotel u otro lugar a cambio de un pago.
+- **[cuarentena agrícola](../../docs/glosarios/letra-c.md):** Aislamiento para evitar que entren o se propaguen plagas.
+- **[deportista profesional](../../docs/glosarios/letra-d.md):** Persona que vive de practicar un deporte.
+- **[dopaje](../../docs/glosarios/letra-d.md):** Uso de sustancias prohibidas para mejorar el rendimiento.
+- **[estadio seguro](../../docs/glosarios/letra-e.md):** Programa de seguridad en recintos deportivos.
+- **[etiquetado de alimentos](../../docs/glosarios/letra-e.md):** Es la información que deben llevar los envases de alimentos sobre ingredientes y nutrición.
+- **[federación deportiva](../../docs/glosarios/letra-f.md):** Organización que agrupa a clubes de un mismo deporte.
+- **[inocuidad alimentaria](../../docs/glosarios/letra-i.md):** Garantía de que un alimento no hace daño a quien lo consume.
+- **[junta de vigilancia](../../docs/glosarios/letra-j.md):** Es la organización de los usuarios de un mismo río que reparte y cuida el agua entre ellos.
+- **[mediería](../../docs/glosarios/letra-m.md):** Contrato en que dueño y trabajador de un campo reparten lo producido.
+- **[paquete turístico](../../docs/glosarios/letra-p.md):** Conjunto de servicios de viaje vendidos juntos.
+- **[plaga](../../docs/glosarios/letra-p.md):** Organismo que daña cultivos o animales.
+- **[predio rústico](../../docs/glosarios/letra-p.md):** Terreno ubicado en el campo y usado para agricultura o ganadería.
+- **[prestador de servicios turísticos](../../docs/glosarios/letra-p.md):** Persona o empresa que ofrece hospedaje, viajes o excursiones.
+- **[reforma agraria](../../docs/glosarios/letra-r.md):** Redistribución de tierras agrícolas hecha por el Estado en el siglo pasado.
+- **[riego](../../docs/glosarios/letra-r.md):** Aportar agua a los cultivos de forma artificial.
+- **[rotulación de alimentos](../../docs/glosarios/letra-r.md):** Información escrita en el envase de un alimento.
+- **[sanción deportiva](../../docs/glosarios/letra-s.md):** Castigo impuesto por incumplir normas de un deporte.
+- **[sanidad animal](../../docs/glosarios/letra-s.md):** Salud de los animales y control de enfermedades.
+- **[sanidad vegetal](../../docs/glosarios/letra-s.md):** Salud de las plantas y control de plagas.
+- **[servidumbre de acueducto](../../docs/glosarios/letra-s.md):** Derecho a hacer pasar agua por un terreno ajeno.
+- **[sobrerreserva](../../docs/glosarios/letra-s.md):** Reservar más cupos que los disponibles.
+- **[sumario sanitario](../../docs/glosarios/letra-s.md):** Investigación de la autoridad de salud ante una infracción.
+- **[transferencia de jugador](../../docs/glosarios/letra-t.md):** Traspaso de un deportista de un club a otro.
+- **[tribunal de disciplina deportivo](../../docs/glosarios/letra-t.md):** Órgano que juzga infracciones en un deporte.
+- **[zona de interés turístico](../../docs/glosarios/letra-z.md):** Territorio declarado de valor para el turismo.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 70-21. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 70-22, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 70-15. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 70-16, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Internacional y derechos humanos](../../rutas/internacional.md)
-- [Abogado migratorio](../../rutas/abogado-migratorio.md)
+- [Recursos naturales, pesca y mar](../../rutas/recursos-naturales-pesca.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

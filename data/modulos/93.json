@@ -1,89 +1,89 @@
 {
- "de_que_trata": "Este módulo mira el Derecho como un hecho social. Parte por los clásicos de la sociología jurídica y por una pregunta: ¿se cumple realmente lo que dice la norma? Estudia la eficacia social de la norma y la brecha entre ley y práctica, el control social, el conflicto y el Derecho, el acceso a la justicia y sus barreras, y la cultura jurídica interna y externa.\n\nLuego examina a las profesiones jurídicas desde la sociología, los movimientos sociales y el uso estratégico del Derecho. Se explican métodos de investigación empírica: cualitativos, encuestas, entrevistas y trabajo de campo en tribunales, y la jurimetría o estudio cuantitativo de la jurisprudencia. Cierra con una clase sobre captura del Estado y clientelismo.\n\nEl módulo enseña a no creer que una norma funciona solo porque existe. Una ley puede ser clara y no aplicarse por falta de recursos, desconfianza o costumbre. Con ejemplos FICTICIOS se aprende a diseñar una pequeña investigación, a formular preguntas y a leer críticamente un estudio. Quien lo termina entiende mejor por qué las personas acuden, o no, a los tribunales, y cómo se puede medir el funcionamiento real de la justicia.",
- "por_que_aqui": "Este módulo sigue al de análisis económico del Derecho, y ambos se complementan: uno asume que las personas responden a incentivos, el otro observa cómo se comportan en realidad. Retoma lo visto en administración de tribunales y en profesiones jurídicas, porque las estadísticas judiciales y los roles profesionales son su materia prima.\n\nDa por sabidos los conceptos de norma, proceso y acceso a la justicia. No exige formación en ciencias sociales.\n\nHabilita el módulo de estadística y razonamiento cuantitativo, con el que comparte métodos, y el de persuasión y comunicación jurídica, porque entender al auditorio y a la sociedad mejora la argumentación. También da base crítica para las clínicas y el litigio de interés público.",
- "antes_de_empezar": "Conviene tener curiosidad por la diferencia entre lo que dicen las normas y lo que ocurre. No se necesita conocimiento estadístico previo; se explican las ideas básicas. Se trabaja con ejemplos FICTICIOS: una encuesta inventada, una entrevista imaginaria, una tabla de datos simulada.\n\nHábitos propios: distinguir entre lo que se observa, lo que se interpreta y lo que se desea; registrar cómo se obtuvieron los datos; y desconfiar de conclusiones sin muestra o sin método. Una buena pregunta de investigación es corta y se puede responder con evidencia.\n\nSi se citan datos reales, se verifican en la fuente oficial. La IA no es fuente de datos.",
+ "de_que_trata": "Este módulo trata de las organizaciones que existen para un fin social y no para repartir utilidades: fundaciones, corporaciones, juntas de vecinos y asociaciones. Parte por el concepto y la clasificación de las personas jurídicas sin fines de lucro y por su constitución: estatutos, otorgamiento de personalidad jurídica e inscripción en el registro nacional de personas jurídicas sin fines de lucro.\n\nSe estudia luego su vida interna: asambleas, directorio y responsabilidad de directores. Las fundaciones se ven como patrimonio afecto a un fin, mientras las organizaciones comunitarias, juntas de vecinos y asociaciones se explican con su lógica participativa. Se explican las donaciones, los beneficios tributarios y los fines de interés público, el voluntariado y el trabajo en organizaciones sociales, y la fiscalización, la disolución y el destino de los bienes.\n\nEl módulo cierra con el cumplimiento, la transparencia y la prevención de lavado de activos en el tercer sector. El objetivo es que quien estudia el tercer sector sepa qué debe escribirse en los estatutos de una organización social, cómo deben decidir sus órganos, qué obligaciones de transparencia tiene y qué riesgos corre si maneja mal el dinero de donantes.",
+ "por_que_aqui": "Este módulo sigue al de previsión social y tiene un punto de contacto claro: ambos tratan de cómo la sociedad organiza el bienestar, uno desde el Estado y otro desde la sociedad civil. Retoma el derecho civil de personas jurídicas, el derecho tributario básico y los deberes de probidad.\n\nDa por sabidos los conceptos de persona jurídica, patrimonio y contrato, y las bases de transparencia y probidad. No exige conocimientos de contabilidad.\n\nHabilita el estudio de módulos vecinos del bloque, como el de defensa nacional y el de pesca, que tratan otras materias especiales con el mismo método de preguntar quién tiene qué derecho ante qué autoridad, y se apoya en los conocimientos de ética y gestión para entender la gobernanza. Es útil para quien trabajará en una ONG, en una fundación o en el trabajo con comunidades.",
+ "antes_de_empezar": "Se necesita saber qué es una persona jurídica y qué es un estatuto. No se requiere experiencia en el sector social. Los ejemplos son FICTICIOS: una fundación de apoyo a la lectura, una junta de vecinos que organiza un fondo de emergencia, una asociación deportiva.\n\nHábitos propios: separa siempre el patrimonio de la organización del de sus integrantes, deja por escrito las decisiones importantes y guarda los respaldos de ingresos y gastos. La transparencia protege a la organización y a sus donantes.\n\nLos requisitos exactos de constitución, registro, beneficios tributarios y plazos se verifican en la fuente oficial al desarrollar la clase. No se citan números de leyes.",
  "conceptos_clave": [
   {
-   "titulo": "Eficacia social de la norma",
-   "texto": "Es el grado en que una norma se cumple en la práctica. Ejemplo FICTICIO: una ley que exige entregar información, pero nadie la solicita por desconocimiento."
+   "titulo": "Fundación",
+   "texto": "Es un patrimonio destinado a un fin de interés general. Ejemplo FICTICIO: una fundación que financia becas con los bienes que sus fundadores le entregaron."
   },
   {
-   "titulo": "Brecha entre ley y práctica",
-   "texto": "Es la distancia entre el texto y lo que ocurre. Se mide y se explica con factores como recursos, cultura y poder."
+   "titulo": "Corporación",
+   "texto": "Es una agrupación de personas con un fin común sin ánimo de lucro, que toma decisiones por sus miembros en asamblea."
   },
   {
-   "titulo": "Acceso a la justicia",
-   "texto": "Incluye barreras económicas, geográficas, culturales y de información que impiden usar el sistema."
+   "titulo": "Estatutos",
+   "texto": "Son las reglas internas de la organización: fines, órganos, atribuciones, reformas y disolución. Son su documento básico."
   },
   {
-   "titulo": "Cultura jurídica",
-   "texto": "Son las ideas y actitudes sobre el Derecho: interna (de los profesionales) y externa (de la ciudadanía)."
+   "titulo": "Responsabilidad de directores",
+   "texto": "Quienes dirigen la organización deben actuar con diligencia y lealtad; pueden responder si causan daño por negligencia o conflicto de interés."
   },
   {
-   "titulo": "Jurimetría",
-   "texto": "Es el estudio cuantitativo de decisiones judiciales para detectar patrones, con cuidado por sus límites y sesgos."
+   "titulo": "Prevención de lavado de activos",
+   "texto": "Las organizaciones deben cuidar que el dinero recibido no provenga de actividades ilícitas, con registros y debida diligencia."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Suponer que una ley cumplida en el papel se cumple en la realidad.",
-   "correccion": "Se mide la práctica, no solo el texto."
+   "error": "Creer que 'sin fines de lucro' significa 'sin ingresos'.",
+   "correccion": "Pueden generar ingresos y pagar remuneraciones; no pueden repartir utilidades."
   },
   {
-   "error": "Generalizar a partir de dos entrevistas.",
-   "correccion": "Se explica el alcance de la muestra y el método."
+   "error": "Usar los fondos de la fundación para fines distintos del estatuto.",
+   "correccion": "El patrimonio afecto a un fin debe destinarse a él."
   },
   {
-   "error": "Confundir correlación con causalidad.",
-   "correccion": "Dos fenómenos pueden ocurrir juntos sin que uno cause al otro."
+   "error": "Pensar que las juntas de vecinos y las fundaciones se rigen por las mismas reglas.",
+   "correccion": "Tienen estatutos, órganos y fiscalización distintos."
   },
   {
-   "error": "Pensar que el acceso a la justicia es solo cuestión de dinero.",
-   "correccion": "También influyen el lenguaje, la distancia, la confianza y la información."
+   "error": "Olvidar las obligaciones de transparencia.",
+   "correccion": "Hay deberes de información sobre finanzas y registros que la clase explica."
   },
   {
-   "error": "Usar datos sin conocer cómo se recogieron.",
-   "correccion": "Se revisa la fuente y sus límites."
+   "error": "Suponer que toda donación da beneficio tributario.",
+   "correccion": "Los beneficios dependen de requisitos que se verifican en la fuente."
   },
   {
-   "error": "Creer que la sociología jurídica critica al Derecho por principio.",
-   "correccion": "Busca entenderlo y mejorarlo con evidencia."
+   "error": "Descuidar el destino de los bienes al disolver.",
+   "correccion": "El estatuto y la ley fijan qué se hace con el patrimonio."
   }
  ],
  "al_terminar": [
-  "explicarás qué estudia la sociología jurídica",
-  "distinguirás la eficacia social de una norma y la brecha entre ley y práctica",
-  "identificarás barreras de acceso a la justicia",
-  "reconocerás rasgos de la cultura jurídica",
-  "diseñarás una pregunta de investigación empírica sencilla",
-  "leerás de forma crítica un estudio con encuestas o jurimetría",
-  "analizarás el uso estratégico del Derecho por movimientos sociales"
+  "distinguirás fundaciones, corporaciones y organizaciones comunitarias",
+  "redactarás las cláusulas esenciales de un estatuto",
+  "explicarás cómo se obtiene y se mantiene la personalidad jurídica",
+  "describirás el gobierno interno y la responsabilidad de directores",
+  "identificarás las reglas de donaciones y beneficios tributarios",
+  "reconocerás las obligaciones de fiscalización y transparencia",
+  "prevendrás riesgos de lavado de activos en una organización social"
  ],
- "como_estudiar": "Avanza de la teoría al método. Primero, clásicos y conceptos; luego, acceso a la justicia y profesiones; finalmente, métodos. Con cada método, diseña un mini estudio FICTICIO: pregunta, muestra, instrumento y límites.\n\nEn el laboratorio adversarial toma un informe generado por IA con 'datos' y comprueba si las cifras existen en una fuente. La evaluación aplicada pide proponer un diseño de investigación sobre acceso a la justicia en un tribunal imaginario. Anota al cierre las fuentes oficiales de datos judiciales que usarías.",
+ "como_estudiar": "Sigue el ciclo de vida de una organización FICTICIA: idea, estatuto, constitución, gobierno, financiamiento, fiscalización y disolución. Para cada etapa, redacta una página con los pasos y los documentos necesarios. Comparar una fundación con una junta de vecinos te ayuda a ver las diferencias.\n\nEn el laboratorio adversarial revisa un estatuto generado por IA y busca vacíos. La evaluación aplicada pide diseñar el gobierno y la política de transparencia de una organización. Al cierre, anota qué requisitos debes verificar por vigencia.",
  "fuentes": [
   {
-   "nombre": "Poder Judicial",
-   "descripcion": "Estadísticas e información judicial",
-   "url": "https://www.pjud.cl"
-  },
-  {
-   "nombre": "Instituto Nacional de Estadísticas",
-   "descripcion": "Datos oficiales y métodos",
-   "url": "https://www.ine.gob.cl"
-  },
-  {
    "nombre": "Ministerio de Justicia y Derechos Humanos",
-   "descripcion": "Políticas de acceso a la justicia",
+   "descripcion": "Políticas y normas sobre personas jurídicas; el organismo que administra el registro se verifica en la fuente oficial",
    "url": "https://www.minjusticia.gob.cl"
   },
   {
+   "nombre": "Servicio de Impuestos Internos",
+   "descripcion": "Tributación y beneficios por donaciones",
+   "url": "https://www.sii.cl"
+  },
+  {
+   "nombre": "Unidad de Análisis Financiero",
+   "descripcion": "Prevención de lavado de activos",
+   "url": "https://www.uaf.cl"
+  },
+  {
    "nombre": "Consejo para la Transparencia",
-   "descripcion": "Acceso a información pública",
+   "descripcion": "Transparencia y acceso a la información",
    "url": "https://www.consejotransparencia.cl"
   },
   {
    "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Textos normativos y estudios legislativos",
+   "descripcion": "Texto vigente de normas sobre personas jurídicas",
    "url": "https://www.bcn.cl"
   }
  ]

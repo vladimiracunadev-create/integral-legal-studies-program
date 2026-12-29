@@ -1,90 +1,90 @@
 {
- "de_que_trata": "Este módulo estudia cómo la tecnología cambia el trabajo jurídico y qué riesgos trae. Parte por el panorama del LegalTech, la automatización de documentos, las bases de datos jurídicas y la analítica de jurisprudencia, y luego se detiene en la inteligencia artificial: sus fundamentos, los modelos de lenguaje, las alucinaciones, que producen citas inexistentes, y la responsabilidad humana de verificar.\n\nA continuación se ocupa de los efectos sociales de la IA: sesgos algorítmicos, decisiones automatizadas, regulación comparada y uso de IA por tribunales, fiscalías y policías, junto con la auditoría independiente de algoritmos. En paralelo se estudian los datos y la seguridad: protección de datos personales, flujos transfronterizos, ciberseguridad, delitos informáticos, respuesta a incidentes y comités de datos y seguridad.\n\nUna tercera parte se ocupa de la prueba digital: evidencia electrónica, deepfakes, peritaje informático y autenticidad de documentos. Se agregan blockchain, contratos inteligentes y criptoactivos. El módulo cierra con una serie práctica: tipología de errores de IA, protocolo de verificación de una respuesta, confidencialidad al usar herramientas, declaración de uso y trazabilidad, taller de detección de errores en textos FICTICIOS y responsabilidad por daños causados por sistemas de IA. Es un módulo central para el criterio profesional de hoy.",
- "por_que_aqui": "Este módulo sigue al de administración de tribunales y Oficina Judicial Virtual, que mostró la tecnología en el sistema de justicia, y amplía el panorama hacia el trabajo del abogado y los riesgos de la IA. Precede a los módulos de casos históricos, clínica jurídica y proyecto final, donde se exigirá declarar y verificar el uso de IA.\n\nDa por sabidos los deberes éticos del módulo de ética, especialmente el secreto profesional y la veracidad, y las bases de la prueba. No exige programación; se explica cada concepto técnico en términos simples.\n\nEs un módulo transversal: lo que aquí se aprende se aplica en todos los demás. Por eso esta ruta, y todo el programa, insiste en que la IA nunca es fuente, que su uso se declara y que todo lo que produce debe verificarse en la fuente oficial. Después de este módulo, ese hábito pasa a ser método.",
- "antes_de_empezar": "Se necesita la voluntad de desconfiar de lo que suena bien. Conviene haber usado alguna vez un asistente de IA para comprobar en carne propia cómo puede equivocarse con total seguridad.\n\nHábitos propios: nunca pegar datos personales o confidenciales de clientes en una herramienta sin una política clara y autorizada; guardar el registro de instrucciones y respuestas; verificar cada norma, cada cita y cada fecha en la fuente oficial; y declarar el uso de IA en el trabajo que se entrega.\n\nCada regla sobre datos personales, ciberseguridad o regulación de IA se verifica en la fuente oficial al desarrollar la clase; no se cita ninguna norma desde la memoria. Los textos de práctica son FICTICIOS.",
+ "de_que_trata": "Este módulo presenta a las personas y las instituciones que hacen funcionar la justicia. Parte por la abogacía: cómo se accede al título y a la habilitación, qué papel cumple el Colegio de Abogados y qué carreras puede seguir un abogado. Luego presenta a quienes deciden y acusan: jueces y su carrera judicial, fiscales y Ministerio Público, y a quienes defienden y dan asistencia: Defensoría Penal Pública, corporaciones de asistencia judicial, pro bono y acceso a la justicia.\n\nSe estudian después los auxiliares de la administración de justicia: notarios, conservadores, archiveros judiciales, receptores, procuradores del número, relatores, peritos, mediadores y árbitros. Cada figura se explica con su función, sus límites y sus responsabilidades. Se incluye una mirada a las Cortes de Apelaciones y a la Corte Suprema, y a la gestión de fiscalías, defensorías y organismos públicos.\n\nLa parte final combina el mapa con preguntas de fondo: cómo responden jueces, fiscales y auxiliares por su actuación, cómo se fiscaliza y se rinde cuentas, cómo se nombran, califican y remueven, cómo se ejerce la abogacía fuera de Chile y cómo se comparan los sistemas de ingreso a cargos. Quien lo termina puede explicar quién hace qué en un juicio y a quién acudir ante un problema, y planear su propia trayectoria profesional.",
+ "por_que_aqui": "Este módulo viene después de la oratoria y de la prueba, que mostraron qué hace el abogado en la audiencia, y antes de la ética y la gestión del estudio. Da el mapa de actores que dichos módulos suponen: la ética se refiere a deberes de abogados, jueces y auxiliares, y la gestión del estudio necesita saber con quién se interactúa.\n\nDa por sabidas las nociones básicas de organización del Estado y del Poder Judicial, vistas en el bloque de derecho público, y de proceso civil y penal. No exige conocimientos de gestión pública.\n\nHabilita los módulos de administración de tribunales y de LegalTech, que describen cómo funciona el tribunal por dentro y cómo cambia con la tecnología, y los módulos de sociología jurídica y de casos históricos, que analizan a las profesiones y al sistema con mirada crítica. Conocer los roles evita errores prácticos, como dirigir un escrito a la persona equivocada.",
+ "antes_de_empezar": "Basta con haber seguido un proceso, aunque sea de manera simulada, y conocer la diferencia entre tribunal, fiscalía y defensoría. No hace falta memorizar leyes orgánicas; se explican las funciones por su nombre y se remite a la fuente oficial para los requisitos exactos.\n\nHábitos propios: al estudiar un cargo, responde cinco preguntas: quién lo nombra, qué hace, qué no puede hacer, cómo responde por sus actos y quién lo fiscaliza. Dibuja el cuadro de una página para cada figura.\n\nLos requisitos de acceso, plazos de carrera, calificaciones y causales de remoción cambian con las reformas; se verifican en la fuente oficial al desarrollar la clase. Nada se cita de memoria.",
  "conceptos_clave": [
   {
-   "titulo": "Alucinación",
-   "texto": "Es cuando un modelo de lenguaje inventa datos, normas o sentencias que parecen reales. Ejemplo FICTICIO: una IA cita una sentencia con rol y fecha plausibles que no existe."
+   "titulo": "Habilitación profesional",
+   "texto": "Para ejercer la abogacía hace falta título y cumplir los requisitos que la ley establece. Es como la licencia de conducir: no basta saber, hay que estar autorizado."
   },
   {
-   "titulo": "Verificación humana",
-   "texto": "Todo texto asistido por IA debe ser revisado por una persona que responde por él. Es la última barrera antes de firmar."
+   "titulo": "Carrera judicial",
+   "texto": "Es el camino de ingreso, ascenso, calificación y remoción de los jueces. Su diseño busca independencia e imparcialidad."
   },
   {
-   "titulo": "Sesgo algorítmico",
-   "texto": "Es cuando un sistema reproduce prejuicios de los datos con que se entrenó y perjudica a ciertos grupos. Por eso se auditan los algoritmos usados en justicia."
+   "titulo": "Auxiliares de la administración de justicia",
+   "texto": "Son personas que ayudan al tribunal sin ser jueces, como receptores, notarios o archiveros. Ejemplo FICTICIO: un receptor notifica una demanda y deja constancia."
   },
   {
-   "titulo": "Cadena de preservación digital",
-   "texto": "Es el registro de cómo se obtuvo y se conservó una evidencia electrónica para demostrar que no fue alterada."
+   "titulo": "Asistencia jurídica gratuita",
+   "texto": "Son servicios, públicos o privados, que dan orientación y defensa a quienes no pueden pagarlas. Se relacionan con el acceso a la justicia."
   },
   {
-   "titulo": "Deepfake",
-   "texto": "Es un video, audio o imagen creados o alterados con IA que simulan ser reales. Plantea desafíos nuevos de autenticidad."
+   "titulo": "Rendición de cuentas",
+   "texto": "Es el conjunto de controles para que quienes ejercen funciones judiciales respondan por su actuación, mediante visitas, calificaciones y responsabilidad civil, penal o disciplinaria."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Usar la respuesta de una IA como fuente.",
-   "correccion": "La IA nunca es fuente; se contrasta con la norma, la sentencia o la doctrina oficial."
+   "error": "Confundir al fiscal con el juez.",
+   "correccion": "El fiscal investiga y acusa; el juez decide. Sus funciones son distintas y separadas."
   },
   {
-   "error": "Subir documentos de clientes a una herramienta sin revisar condiciones.",
-   "correccion": "Se aplica una política de confidencialidad y se evita el ingreso de datos sensibles."
+   "error": "Pensar que el Colegio de Abogados otorga el título.",
+   "correccion": "El título se obtiene por vías legales; el Colegio tiene funciones gremiales y éticas, según la norma vigente."
   },
   {
-   "error": "Creer que una cita con formato correcto es verdadera.",
-   "correccion": "El formato no prueba nada; se busca en el sitio oficial."
+   "error": "Creer que los auxiliares son personal administrativo sin responsabilidad.",
+   "correccion": "Tienen deberes propios y responden civil, penal y disciplinariamente."
   },
   {
-   "error": "Pensar que un sistema automatizado decide con neutralidad.",
-   "correccion": "Puede reproducir sesgos; se exige transparencia y revisión humana."
+   "error": "Suponer que un juez no responde nunca por sus decisiones.",
+   "correccion": "Existen responsabilidades específicas, con requisitos exigentes, que la clase explica."
   },
   {
-   "error": "Descuidar la ciberseguridad del estudio.",
-   "correccion": "La seguridad es un deber hacia el cliente; incluye contraseñas, copias y respuesta a incidentes."
+   "error": "Mezclar los sistemas de ingreso a cargos de distintos países.",
+   "correccion": "Cada sistema tiene sus propias reglas; se compara con cuidado."
   },
   {
-   "error": "Aceptar un audio o video sin analizar su autenticidad.",
-   "correccion": "Se pide peritaje y se revisa su origen y su integridad."
+   "error": "Olvidar que la defensa pública y la asistencia judicial son servicios distintos.",
+   "correccion": "Tienen origen, organización y público distintos."
   }
  ],
  "al_terminar": [
-  "explicarás qué hacen y qué no hacen los modelos de lenguaje",
-  "aplicarás un protocolo de verificación a una respuesta de IA",
-  "detectarás las alucinaciones y las citas inexistentes",
-  "protegerás datos y confidencialidad al usar herramientas digitales",
-  "distinguirás los riesgos de sesgo y de decisiones automatizadas",
-  "reconocerás los desafíos de la prueba digital y los deepfakes",
-  "declararás y documentarás el uso de IA en tu trabajo"
+  "identificarás las principales profesiones jurídicas y sus funciones",
+  "distinguirás la tarea de jueces, fiscales y defensores",
+  "reconocerás a los auxiliares de la justicia y sus responsabilidades",
+  "explicarás cómo se organizan las Cortes de Apelaciones y la Corte Suprema en términos generales",
+  "describirás los mecanismos de control y rendición de cuentas del sistema",
+  "compararás sistemas de ingreso a la judicatura y la abogacía",
+  "planificarás una trayectoria profesional con información precisa"
  ],
- "como_estudiar": "Haz el módulo en tres tramos: panorama y herramientas, IA y sus riesgos, datos, seguridad y prueba digital. Mantén durante todo el módulo un cuaderno de pruebas: cada vez que uses una herramienta, anota la pregunta, la respuesta y lo que comprobaste en la fuente.\n\nEn los talleres de detección de errores trabaja con textos FICTICIOS que contienen fallas conocidas y marca cada una. En el laboratorio adversarial intenta engañar a una IA con una pregunta capciosa y registra cómo responde. La evaluación aplicada exige entregar un texto con declaración de uso y verificación de cada cita. Cierra con tu propia política de uso responsable de IA.",
+ "como_estudiar": "Empieza por la abogacía, sigue con jueces, fiscales y defensores, y luego recorre los auxiliares. Para cada figura haz una ficha con cinco preguntas: nombramiento, función, límites, responsabilidad y fiscalización. Al final tendrás un cuadro comparativo del sistema.\n\nResuelve ejercicios con casos FICTICIOS: a quién acudir ante un notario que se niega a otorgar una escritura, o ante un receptor que no notificó. En el laboratorio adversarial busca errores de una respuesta de IA sobre requisitos de acceso a un cargo y verifícalos en la fuente. En la evaluación aplicada, ubica a cada actor en el recorrido de un caso. Cierra con las normas orgánicas que debes revisar por vigencia.",
  "fuentes": [
   {
-   "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Texto vigente de normas sobre datos y delitos informáticos",
-   "url": "https://www.bcn.cl"
-  },
-  {
    "nombre": "Poder Judicial",
-   "descripcion": "Uso de tecnologías en la justicia",
+   "descripcion": "Organización de tribunales y carrera judicial",
    "url": "https://www.pjud.cl"
   },
   {
    "nombre": "Ministerio Público",
-   "descripcion": "Investigación de delitos informáticos y evidencia digital",
+   "descripcion": "Fiscalía y su organización",
    "url": "https://www.fiscaliadechile.cl"
   },
   {
-   "nombre": "Consejo para la Transparencia",
-   "descripcion": "Acceso a información pública; la autoridad vigente en protección de datos personales se verifica en su portal oficial al desarrollar la clase",
-   "url": "https://www.consejotransparencia.cl"
+   "nombre": "Defensoría Penal Pública",
+   "descripcion": "Defensa penal pública",
+   "url": "https://www.dpp.cl"
   },
   {
-   "nombre": "Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos",
-   "descripcion": "Estándares sobre tecnología y derechos",
-   "url": "https://www.ohchr.org"
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Asistencia jurídica, notarios y conservadores",
+   "url": "https://www.minjusticia.gob.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Normas orgánicas vigentes",
+   "url": "https://www.bcn.cl"
   }
  ]
 }

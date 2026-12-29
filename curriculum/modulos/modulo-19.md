@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 19 · Acto jurídico
+# Módulo 19 · Derecho económico: orden público económico, Banco Central y regulación
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,144 +16,141 @@
 
 ![Módulo 19](../../assets/modulos/modulo-19.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 18 clases (15 de contenido y 3 de cierre) · Clases 19-01–19-18 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 17 clases (14 de contenido y 3 de cierre) · Clases 19-01–19-17 · Jurisdicción principal: Chile
 
-[← Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 20 →](modulo-20.md)
+[← Módulo 18](modulo-18.md) · [📘 Bloque B](../bloques/B/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 20 →](modulo-20.md)
 
 ## 🎯 Objetivo
 
-Analizar los requisitos, vicios, efectos y extinción del acto jurídico.
+comprender cómo el Derecho ordena la actividad económica, qué puede hacer el Estado y cómo se controla a los reguladores.
 
 ## 📖 De qué trata
 
-Explica cómo la voluntad crea derechos: los requisitos de un acto jurídico, los vicios que lo debilitan, la representación y las sanciones cuando algo falla. Permite evaluar si un acuerdo FICTICIO es válido.
+Las reglas de la economía vistas desde el Derecho: libertad económica, Estado empresario, Banco Central, regulación de servicios y control de reguladores.
 
-Este módulo estudia la unidad de construcción del Derecho privado: el acto jurídico. Es la manifestación de voluntad dirigida a producir efectos jurídicos, como firmar un contrato, otorgar un testamento o aceptar una herencia. Parte con el hecho jurídico y el acto jurídico, y con su clasificación (unilateral y bilateral, gratuito y oneroso, entre otras).
+Las reglas de la economía vistas desde el Derecho: libertad económica, Estado empresario, Banco Central, regulación de servicios y control de reguladores.
 
-Luego se recorren los requisitos de existencia y de validez: voluntad, objeto, causa, capacidad y, cuando corresponde, formalidades. Una parte extensa se dedica a los vicios del consentimiento (error, fuerza y dolo), a las solemnidades y a la representación, es decir, actuar en nombre de otro.
+El recorrido tiene 14 clases de contenido. Empieza por «Concepto y fuentes del Derecho económico», sigue con «Orden público económico constitucional» y «Libertad para desarrollar actividades económicas y sus límites», y termina en «Resolución de un caso de regulación económica», donde todo se usa sobre un caso inventado. En cada clase se pregunta qué problema resuelve la institución, cuál es su fuente vigente, quién decide, qué puede discutir cada parte y qué no está resuelto.
 
-La parte final explica qué ocurre cuando falla algo: nulidad, inoponibilidad y otras sanciones de ineficacia, y cierra con los principios generales que gobiernan los actos jurídicos. Es un módulo de teoría con mucha práctica: casi todo contrato o negocio se analiza con estas piezas.
+Ninguna fecha, plazo, cifra ni artículo se afirma en esta guía: se verifican en la fuente oficial al redactar cada clase.
 
 ![Recorrido de las clases del módulo 19](../../assets/modulos/modulo-19-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Depende de Personas y bienes: se necesita saber quién puede celebrar un acto y qué cosas pueden ser su objeto. Apoya también lo visto en Introducción al Derecho sobre norma y relación jurídica.
+Sus prerrequisitos son los módulos 11, 15: entregan el vocabulario y las instituciones que aquí se dan por conocidas. El objetivo es comprender cómo el Derecho ordena la actividad económica, qué puede hacer el Estado y cómo se controla a los reguladores.
 
-Habilita Obligaciones, Contratos civiles y Responsabilidad civil, porque cada contrato es un acto jurídico y su validez se examina con estas reglas. También se vincula con Familia, Sucesiones y Derecho notarial, donde las solemnidades son centrales. Por eso es el segundo módulo del bloque de Derecho privado.
+Prepara los módulos que lo siguen en el bloque B, que vuelven sobre estas nociones con casos más especializados, y sirve de repaso a quien se prepara para una evaluación de grado.
 
 ## 🧰 Antes de empezar
 
-No requiere conocimientos previos de contratos. Sí conviene tener a mano ejemplos de la vida diaria: comprar algo, arrendar, firmar una autorización. Practica separar el acto (la voluntad manifestada) de su consecuencia (el efecto jurídico).
+Ten a mano la base oficial de normas y un cuaderno de fichas. Si una expresión de los módulos previos no te resulta clara, repásala en el glosario antes de avanzar.
 
-Presta atención a las palabras exactas: «existencia» y «validez» no son lo mismo, y de esa diferencia depende todo el módulo. Las referencias a normas se verifican en la fuente oficial vigente, y los ejemplos son siempre FICTICIOS.
+Hay dos precauciones: distinguir siempre entre lo que dice la norma vigente, lo que sostiene la doctrina y lo que han resuelto los tribunales; y anotar la fecha de consulta de todo lo que uses.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-19-01"></a>
-- **19-01 · [Hecho jurídico y acto jurídico: concepto y clasificación 📄](../clases/19/19-01.md)** — Distingue los hechos que producen efectos jurídicos de los actos hechos con intención de producirlos. Sirve para fijar el vocabulario del módulo.  
-  <sub>[← 18-19](modulo-18.md#clase-18-19) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-02 →](#clase-19-02)</sub>
+- **19-01 · Concepto y fuentes del Derecho económico** — Qué estudia, con qué fuentes trabaja y cómo se relaciona con el Derecho constitucional y administrativo.  
+  <sub>[← 18-14](modulo-18.md#clase-18-14) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque B](../bloques/B/README.md) · [19-02 →](#clase-19-02)</sub>
 <a id="clase-19-02"></a>
-- **19-02 · [Clasificación de los actos jurídicos 📄](../clases/19/19-02.md)** — Presenta las grandes formas de clasificar los actos: unilaterales y bilaterales, onerosos y gratuitos, entre vivos y por causa de muerte, entre otras.  
-  <sub>[← 19-01](#clase-19-01) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-03 →](#clase-19-03)</sub>
+- **19-02 · Orden público económico constitucional** — Principios y garantías que enmarcan la actividad económica y el debate sobre su alcance.  
+  <sub>[← 19-01](#clase-19-01) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque B](../bloques/B/README.md) · [19-03 →](#clase-19-03)</sub>
 <a id="clase-19-03"></a>
-- **19-03 · [Requisitos de existencia y de validez 📄](../clases/19/19-03.md)** — Explica qué se necesita para que un acto nazca y qué para que sea válido. Sirve como guía para analizar cualquier acto.  
-  <sub>[← 19-02](#clase-19-02) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-04 →](#clase-19-04)</sub>
+- **19-03 · Libertad para desarrollar actividades económicas y sus límites** — Qué protege esa libertad, qué límites admite y cómo se reclama su afectación.  
+  <sub>[← 19-02](#clase-19-02) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque B](../bloques/B/README.md) · [19-04 →](#clase-19-04)</sub>
 <a id="clase-19-04"></a>
-- **19-04 · [La voluntad y la manifestación de voluntad 📄](../clases/19/19-04.md)** — Explica cómo se forma y se manifiesta la voluntad y cuándo el silencio vale como declaración. Sirve para reconocer cuándo hay consentimiento.  
-  <sub>[← 19-03](#clase-19-03) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-05 →](#clase-19-05)</sub>
+- **19-04 · No discriminación arbitraria en materia económica y tributos** — Cuándo un trato distinto del Estado en economía es legítimo y cómo se prueba la arbitrariedad.  
+  <sub>[← 19-03](#clase-19-03) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque B](../bloques/B/README.md) · [19-05 →](#clase-19-05)</sub>
 <a id="clase-19-05"></a>
-- **19-05 · [El error como vicio del consentimiento 📄](../clases/19/19-05.md)** — Explica cuándo una equivocación afecta la validez del acto y qué tipos de error existen. Se ve con un ejemplo FICTICIO de compra.  
-  <sub>[← 19-04](#clase-19-04) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-06 →](#clase-19-06)</sub>
+- **19-05 · Estado empresario y principio de subsidiariedad** — Condiciones para que el Estado actúe como empresa y las controversias sobre ese papel.  
+  <sub>[← 19-04](#clase-19-04) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque B](../bloques/B/README.md) · [19-06 →](#clase-19-06)</sub>
 <a id="clase-19-06"></a>
-- **19-06 · [La fuerza como vicio del consentimiento 📄](../clases/19/19-06.md)** — Explica cuándo una presión ilegítima invalida un acto y qué requisitos tiene. Se compara con otras formas de presión permitidas.  
-  <sub>[← 19-05](#clase-19-05) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-07 →](#clase-19-07)</sub>
+- **19-06 · Banco Central: autonomía, objeto y atribuciones** — Qué persigue el instituto emisor, qué puede hacer, qué tiene prohibido y ante quién da cuenta.  
+  <sub>[← 19-05](#clase-19-05) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque B](../bloques/B/README.md) · [19-07 →](#clase-19-07)</sub>
 <a id="clase-19-07"></a>
-- **19-07 · [El dolo como vicio del consentimiento 📄](../clases/19/19-07.md)** — Explica cuándo un engaño intencionado afecta la validez del acto y qué efectos produce. Se distingue del simple exagerar las bondades de algo.  
-  <sub>[← 19-06](#clase-19-06) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-08 →](#clase-19-08)</sub>
+- **19-07 · Régimen monetario y de cambios internacionales** — Moneda, política monetaria y reglas sobre operaciones de cambio, con verificación de la normativa vigente.  
+  <sub>[← 19-06](#clase-19-06) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque B](../bloques/B/README.md) · [19-08 →](#clase-19-08)</sub>
 <a id="clase-19-08"></a>
-- **19-08 · [Objeto lícito y causa lícita 📄](../clases/19/19-08.md)** — Explica qué cosas pueden ser objeto de un acto y cuándo la causa es contraria a las normas. Sirve para identificar actos prohibidos.  
-  <sub>[← 19-07](#clase-19-07) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-09 →](#clase-19-09)</sub>
+- **19-08 · Teoría de la regulación y fallas de mercado** — Por qué se regula: monopolio natural, externalidades e información asimétrica, y los riesgos de regular mal.  
+  <sub>[← 19-07](#clase-19-07) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque B](../bloques/B/README.md) · [19-09 →](#clase-19-09)</sub>
 <a id="clase-19-09"></a>
-- **19-09 · [Solemnidades y formalidades 📄](../clases/19/19-09.md)** — Distingue las exigencias de forma que son requisito de validez de las que sirven solo de prueba. Se verifica en la fuente oficial qué actos exigen escritura.  
-  <sub>[← 19-08](#clase-19-08) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-10 →](#clase-19-10)</sub>
+- **19-09 · Órganos reguladores: diseño e independencia** — Superintendencias, comisiones y sus controles de gestión y de legalidad.  
+  <sub>[← 19-08](#clase-19-08) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque B](../bloques/B/README.md) · [19-10 →](#clase-19-10)</sub>
 <a id="clase-19-10"></a>
-- **19-10 · [Modalidades: condición, plazo y modo 📄](../clases/19/19-10.md)** — Presenta las tres modalidades y cómo cambian los efectos del acto. Se ilustra con ejemplos FICTICIOS de compra con fecha o con condición.  
-  <sub>[← 19-09](#clase-19-09) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-11 →](#clase-19-11)</sub>
+- **19-10 · Fijación de tarifas en servicios de red** — Cómo se determina un precio regulado y cómo se discute por las partes.  
+  <sub>[← 19-09](#clase-19-09) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque B](../bloques/B/README.md) · [19-11 →](#clase-19-11)</sub>
 <a id="clase-19-11"></a>
-- **19-11 · [Representación en los actos jurídicos 📄](../clases/19/19-11.md)** — Explica cómo una persona puede actuar por otra y cuáles son los efectos. Sirve para entender mandatos, poderes y representantes legales.  
-  <sub>[← 19-10](#clase-19-10) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-12 →](#clase-19-12)</sub>
+- **19-11 · Ayudas, subsidios y fomento de la actividad económica** — Instrumentos con que el Estado incentiva conductas y los controles sobre su entrega.  
+  <sub>[← 19-10](#clase-19-10) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque B](../bloques/B/README.md) · [19-12 →](#clase-19-12)</sub>
 <a id="clase-19-12"></a>
-- **19-12 · [Ineficacia: nulidad absoluta y relativa 📄](../clases/19/19-12.md)** — Presenta estas dos sanciones por defectos de validez, quién puede pedirlas y qué efectos tienen.  
-  <sub>[← 19-11](#clase-19-11) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-13 →](#clase-19-13)</sub>
+- **19-12 · Comercio exterior e inversión extranjera** — Marco interno de la inversión y el intercambio y su relación con los tratados.  
+  <sub>[← 19-11](#clase-19-11) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque B](../bloques/B/README.md) · [19-13 →](#clase-19-13)</sub>
 <a id="clase-19-13"></a>
-- **19-13 · [Inoponibilidad y otras sanciones de ineficacia 📄](../clases/19/19-13.md)** — Explica estas otras sanciones cuando un acto no produce efectos frente a terceros. Sirve para completar el mapa de la ineficacia.  
-  <sub>[← 19-12](#clase-19-12) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-14 →](#clase-19-14)</sub>
+- **19-13 · Reclamación contra decisiones económicas del Estado** — Vías para impugnar actos de reguladores y del Banco Central, con sus requisitos a verificar.  
+  <sub>[← 19-12](#clase-19-12) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque B](../bloques/B/README.md) · [19-14 →](#clase-19-14)</sub>
 <a id="clase-19-14"></a>
-- **19-14 · [Interpretación del acto jurídico 📄](../clases/19/19-14.md)** — Enseña cómo se determina el sentido de lo que las partes quisieron. Se aplican criterios de lectura con ejemplos FICTICIOS.  
-  <sub>[← 19-13](#clase-19-13) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-15 →](#clase-19-15)</sub>
+- **19-14 · Resolución de un caso de regulación económica** — Ejercicio integrador con una empresa y un regulador FICTICIOS.  
+  <sub>[← 19-13](#clase-19-13) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque B](../bloques/B/README.md) · [19-15 →](#clase-19-15)</sub>
 <a id="clase-19-15"></a>
-- **19-15 · [Principios generales: buena fe, abuso del derecho y fraude a la ley 📄](../clases/19/19-15.md)** — Presenta los principios que moderan el ejercicio de derechos y evitan conductas desleales. Se analiza cómo se invocan en casos concretos.  
-  <sub>[← 19-14](#clase-19-14) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-16 →](#clase-19-16)</sub>
+- **19-15 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 19-14](#clase-19-14) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque B](../bloques/B/README.md) · [19-16 →](#clase-19-16)</sub>
 <a id="clase-19-16"></a>
-- **19-16 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/19/19-16.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 19-15](#clase-19-15) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-17 →](#clase-19-17)</sub>
+- **19-16 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 19-15](#clase-19-15) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque B](../bloques/B/README.md) · [19-17 →](#clase-19-17)</sub>
 <a id="clase-19-17"></a>
-- **19-17 · [Evaluación aplicada 📄](../clases/19/19-17.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 19-16](#clase-19-16) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-18 →](#clase-19-18)</sub>
-<a id="clase-19-18"></a>
-- **19-18 · [Integración y control de vigencia 📄](../clases/19/19-18.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 19-17](#clase-19-17) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [20-01 →](modulo-20.md#clase-20-01)</sub>
+- **19-17 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 19-16](#clase-19-16) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque B](../bloques/B/README.md) · [20-01 →](modulo-20.md#clase-20-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Requisitos de existencia y de validez
+### Orden público económico
 
-La existencia es lo mínimo para que el acto exista (voluntad, objeto, causa, y a veces solemnidades). La validez exige que esos elementos estén sanos. Como una casa FICTICIA: puede existir una construcción mal hecha y no ser habitable.
+Conjunto de principios y reglas que organizan la economía. Ejemplo FICTICIO: la Municipalidad de Arauma quiere reservar un rubro a una empresa; hay que ver si puede.
 
-### Vicios del consentimiento
+### Autonomía del Banco Central
 
-Son defectos de la voluntad: error, fuerza y dolo. La voluntad existe, pero está afectada, y por eso el acto puede anularse.
+El emisor decide con independencia del gobierno de turno, dentro de su ley y dando cuenta.
 
-### Solemnidades
+### Falla de mercado
 
-Son formalidades exigidas por la ley para ciertos actos, sin las cuales el acto no existe o es nulo. Como firmar ante un funcionario o escriturar.
+Situación en que el mercado por sí solo no asigna bien, y que justifica evaluar una regulación.
 
-### Representación
+### Regulador
 
-Es actuar en nombre de otro de modo que los efectos recaigan en el representado. Puede ser legal (por ley), voluntaria (por mandato) o judicial.
+Órgano que dicta reglas, fiscaliza y a veces sanciona en un sector.
 
-### Ineficacia
+### Subsidiariedad
 
-Es el género de situaciones en que un acto no produce sus efectos: nulidad, inoponibilidad, resolución y otras. Cada una se diferencia por su causa y su remedio.
+Criterio debatido sobre cuándo el Estado debe actuar y cuándo dejar actuar a los particulares.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Confundir nulidad con inexistencia | Son sanciones distintas, con requisitos y efectos propios. |
-| Pensar que cualquier error anula el acto | Solo ciertos errores, con ciertas características, son vicio del consentimiento. |
-| Creer que el dolo es siempre delito | Como vicio civil tiene un alcance propio, distinto del penal. |
-| Creer que el representante puede actuar sin límites | El representante actúa dentro de los límites de su poder. |
-| Confundir inoponibilidad con nulidad | El acto inoponible es válido entre las partes, pero no afecta a terceros. |
-| Usar un ejemplo real sin fuente | Los ejemplos del módulo son FICTICIOS; las normas se verifican en fuente oficial. |
+| Confundir Derecho económico con economía | Se estudian reglas, competencias y controles; la economía aporta herramientas. |
+| Creer que toda regulación limita ilegítimamente | Hay que examinar fuente, finalidad, proporcionalidad y control. |
+| Tratar al Banco Central como un ministerio | Es un órgano autónomo con reglas propias. |
+| Citar tasas o cifras sin fecha | Toda cifra económica se informa con fuente y fecha de consulta. |
+| Olvidar la vía de reclamo específica | Cada sector puede tener recursos y plazos propios, que se verifican. |
+| Mezclar regulación y libre competencia | Una ordena un sector; la otra sanciona conductas que dañan la competencia. |
 
 ## ✅ Al terminar podrás
 
-- Explicarás qué es un acto jurídico y lo diferenciarás de un hecho jurídico.
-- Aplicarás los requisitos de existencia y de validez a un caso ficticio.
-- Reconocerás error, fuerza y dolo y sus consecuencias.
-- Distinguirás solemnidades y formalidades.
-- Explicarás cómo funciona la representación.
-- Compararás nulidad, inoponibilidad y otras sanciones de ineficacia.
+- Explicarás con tus palabras y con un ejemplo el tema «Orden público económico constitucional».
+- Explicarás con tus palabras y con un ejemplo el tema «Libertad para desarrollar actividades económicas y sus límites».
+- Explicarás con tus palabras y con un ejemplo el tema «Teoría de la regulación y fallas de mercado».
+- Identificarás la fuente vigente y la autoridad que decide en cada materia del módulo.
+- Resolverás un caso FICTICIO señalando hechos, regla, contraargumento y duda pendiente.
+- Distinguirás norma vigente, doctrina, jurisprudencia y propuesta en discusión.
 
 ## 📚 Cómo estudiar el módulo
 
-Arma una tabla con una fila por requisito y tres columnas: qué es, qué pasa si falta y un ejemplo FICTICIO. Luego resuelve ejercicios cortos: «Un contrato firmado bajo amenaza, ¿es válido?», «Un acto sin la solemnidad exigida, ¿existe?». Para cada uno, explica la sanción y por qué.
+Haz una ficha por clase con cinco entradas: concepto, fuente, ejemplo propio, objeción y duda. Al terminar cada tres clases, une las fichas en un esquema.
 
-Dedica una sesión a las sanciones de ineficacia con un diagrama de decisión: ¿falta un requisito? ¿hay vicio? ¿hay terceros afectados? Usa el laboratorio para casos guiados y la evaluación de cierre para comprobar que distingues cada sanción. Verifica las normas en fuente oficial con fecha de consulta.
+Deja el caso final para cuando puedas explicar el esquema sin mirarlo; después compara tu solución con la fuente oficial y corrige.
 
 ## 🏛️ Fuentes del módulo
 
@@ -161,19 +158,20 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Civil y reglas sobre actos jurídicos con texto actualizado. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Aplicación judicial de nulidad y vicios del consentimiento. |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas del sector justicia; las formalidades de los actos se consultan en Ley Chile. |
-| [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación oficial de cambios normativos. |
-| [Servicio de Registro Civil e Identificación](https://www.registrocivil.cl) | Registros relacionados con ciertos actos solemnes. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Texto vigente, versiones e historia de la ley para toda norma del módulo. |
+| [Tribunal Constitucional de Chile](https://www.tcchile.cl) | Sentencias sobre la materia, citadas con rol y fecha verificados. |
+| [Banco Central de Chile](https://www.bcentral.cl) | Normativa monetaria y cambiaria e informes oficiales del instituto emisor. |
+| [Comisión para el Mercado Financiero](https://www.cmfchile.cl) | Normativa y resoluciones del regulador financiero. |
+| [Contraloría General de la República](https://www.contraloria.cl) | Dictámenes e informes sobre la actuación de los órganos del Estado. |
 
 ## 🔗 Dónde encaja
 
-Este módulo pertenece al [bloque C](../bloques/C/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+Este módulo pertenece al [bloque B](../bloques/B/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 18 · Personas y bienes](modulo-18.md)
+- [Módulo 11 · Teoría de la Constitución y bases de la institucionalidad](modulo-11.md)
+- [Módulo 15 · Derecho administrativo general](modulo-15.md)
 
 ## 📚 Clases
 
@@ -181,168 +179,42 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 19-01 | [Hecho jurídico y acto jurídico: concepto y clasificación](../clases/19/19-01.md) | contenido | borrador |
-| 19-02 | [Clasificación de los actos jurídicos](../clases/19/19-02.md) | contenido | borrador |
-| 19-03 | [Requisitos de existencia y de validez](../clases/19/19-03.md) | contenido | borrador |
-| 19-04 | [La voluntad y la manifestación de voluntad](../clases/19/19-04.md) | contenido | borrador |
-| 19-05 | [El error como vicio del consentimiento](../clases/19/19-05.md) | contenido | borrador |
-| 19-06 | [La fuerza como vicio del consentimiento](../clases/19/19-06.md) | contenido | borrador |
-| 19-07 | [El dolo como vicio del consentimiento](../clases/19/19-07.md) | contenido | borrador |
-| 19-08 | [Objeto lícito y causa lícita](../clases/19/19-08.md) | contenido | borrador |
-| 19-09 | [Solemnidades y formalidades](../clases/19/19-09.md) | contenido | borrador |
-| 19-10 | [Modalidades: condición, plazo y modo](../clases/19/19-10.md) | contenido | borrador |
-| 19-11 | [Representación en los actos jurídicos](../clases/19/19-11.md) | contenido | borrador |
-| 19-12 | [Ineficacia: nulidad absoluta y relativa](../clases/19/19-12.md) | contenido | borrador |
-| 19-13 | [Inoponibilidad y otras sanciones de ineficacia](../clases/19/19-13.md) | contenido | borrador |
-| 19-14 | [Interpretación del acto jurídico](../clases/19/19-14.md) | contenido | borrador |
-| 19-15 | [Principios generales: buena fe, abuso del derecho y fraude a la ley](../clases/19/19-15.md) | contenido | borrador |
-| 19-16 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/19/19-16.md) | cierre | borrador |
-| 19-17 | [Evaluación aplicada](../clases/19/19-17.md) | cierre | borrador |
-| 19-18 | [Integración y control de vigencia](../clases/19/19-18.md) | cierre | borrador |
+| 19-01 | Concepto y fuentes del Derecho económico | contenido | planificada |
+| 19-02 | Orden público económico constitucional | contenido | planificada |
+| 19-03 | Libertad para desarrollar actividades económicas y sus límites | contenido | planificada |
+| 19-04 | No discriminación arbitraria en materia económica y tributos | contenido | planificada |
+| 19-05 | Estado empresario y principio de subsidiariedad | contenido | planificada |
+| 19-06 | Banco Central: autonomía, objeto y atribuciones | contenido | planificada |
+| 19-07 | Régimen monetario y de cambios internacionales | contenido | planificada |
+| 19-08 | Teoría de la regulación y fallas de mercado | contenido | planificada |
+| 19-09 | Órganos reguladores: diseño e independencia | contenido | planificada |
+| 19-10 | Fijación de tarifas en servicios de red | contenido | planificada |
+| 19-11 | Ayudas, subsidios y fomento de la actividad económica | contenido | planificada |
+| 19-12 | Comercio exterior e inversión extranjera | contenido | planificada |
+| 19-13 | Reclamación contra decisiones económicas del Estado | contenido | planificada |
+| 19-14 | Resolución de un caso de regulación económica | contenido | planificada |
+| 19-15 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 19-16 | Evaluación aplicada | cierre | planificada |
+| 19-17 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-129 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+4 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
 
-- **[abuso del derecho](../../docs/glosarios/letra-a.md):** Usar un derecho propio con el único fin de perjudicar a otro.
-- **[acto a título gratuito](../../docs/glosarios/letra-a.md):** Es el que beneficia a una persona sin que esta pague nada a cambio, como una donación.
-- **[acto a título oneroso](../../docs/glosarios/letra-a.md):** Es el que beneficia a ambas partes, que se dan algo una a la otra, como una compraventa.
-- **[acto de administración](../../docs/glosarios/letra-a.md):** Es el que busca conservar o hacer producir los bienes, como arrendar una casa.
-- **[acto de disposición](../../docs/glosarios/letra-a.md):** Es el que cambia la propiedad de un bien, como venderlo o regalarlo.
-- **[acto entre vivos](../../docs/glosarios/letra-a.md):** Es el que produce efectos mientras las personas viven, como una compraventa.
-- **[acto humano](../../docs/glosarios/letra-a.md):** Conducta voluntaria de una persona.
-- **[acto jurídico](../../docs/glosarios/letra-a.md):** Es una decisión de una persona hecha para producir un efecto que la ley reconoce, como vender una casa.
-- **[acto jurídico bilateral](../../docs/glosarios/letra-a.md):** Es el que nace del acuerdo entre dos o más personas, como un contrato.
-- **[acto jurídico unilateral](../../docs/glosarios/letra-a.md):** Es el que nace de la voluntad de una sola persona, como un testamento.
-- **[acto por causa de muerte](../../docs/glosarios/letra-a.md):** Es el que produce efectos recién cuando la persona fallece, como un testamento.
-- **[actuación de oficio](../../docs/glosarios/letra-a.md):** Cuando un juez o autoridad actúa sin que nadie se lo pida.
-- **[afirmación atómica](../../docs/glosarios/letra-a.md):** Frase mínima que puede ser verdadera o falsa por sí sola.
-- **[agencia oficiosa](../../docs/glosarios/letra-a.md):** Cuando alguien administra los asuntos de otra persona sin que se lo hayan pedido, para evitarle un perjuicio.
-- **[alucinación de la inteligencia artificial](../../docs/glosarios/letra-a.md):** Cuando un sistema de inteligencia artificial inventa algo y lo presenta como cierto.
-- **[amenaza legítima](../../docs/glosarios/letra-a.md):** Avisar que se ejercerá un derecho por las vías que corresponden.
-- **[asignatario modal](../../docs/glosarios/letra-a.md):** Quien recibe algo con el encargo de destinarlo a un fin.
-- **[bitácora de verificación](../../docs/glosarios/letra-b.md):** Registro de qué se comprobó, cuándo y con qué resultado.
-- **[buena fe](../../docs/glosarios/letra-b.md):** Actuar con honestidad y lealtad en los acuerdos y en el cumplimiento.
-- **[buena fe objetiva](../../docs/glosarios/letra-b.md):** Deber de comportarse con lealtad y corrección.
-- **[buena fe subjetiva](../../docs/glosarios/letra-b.md):** Creer honestamente que se actúa conforme a Derecho.
-- **[capacidad](../../docs/glosarios/letra-c.md):** Es la aptitud de una persona para tener derechos y para ejercerlos por sí misma.
-- **[capacidad de ejercicio](../../docs/glosarios/letra-c.md):** La posibilidad de celebrar actos y contratos por uno mismo, sin necesitar a otra persona.
-- **[capacidad para contratar](../../docs/glosarios/letra-c.md):** Es la aptitud de las partes para firmar un contrato válido por sí mismas.
-- **[causa](../../docs/glosarios/letra-c.md):** La razón que movió a alguien a obligarse, que debe ser real y lícita.
-- **[causa del acto jurídico](../../docs/glosarios/letra-c.md):** Es la razón inmediata por la que alguien se obliga, como recibir el precio al vender.
-- **[causa ilícita](../../docs/glosarios/letra-c.md):** Es cuando el motivo del negocio va contra la ley, el orden público o las buenas costumbres.
-- **[cesionario](../../docs/glosarios/letra-c.md):** Quien recibe los derechos que otro le traspasa.
-- **[condición](../../docs/glosarios/letra-c.md):** Un hecho futuro e incierto del que depende que un derecho nazca o desaparezca.
-- **[condición fallida](../../docs/glosarios/letra-c.md):** Condición que ya se sabe que no se va a cumplir.
-- **[condición potestativa](../../docs/glosarios/letra-c.md):** Condición que depende de la voluntad de una parte.
-- **[condición resolutoria](../../docs/glosarios/letra-c.md):** Es un hecho futuro e incierto que, si ocurre, hace desaparecer un derecho ya adquirido.
-- **[condición suspensiva](../../docs/glosarios/letra-c.md):** Es un hecho futuro e incierto del que depende que el derecho nazca.
-- **[condonación](../../docs/glosarios/letra-c.md):** Perdonar una deuda.
-- **[consensualismo](../../docs/glosarios/letra-c.md):** Regla de que basta el acuerdo para obligarse, salvo excepciones.
-- **[consentimiento](../../docs/glosarios/letra-c.md):** Es el acuerdo de las partes en celebrar un contrato.
-- **[contraescritura](../../docs/glosarios/letra-c.md):** Documento que cambia en secreto o después lo pactado en una escritura.
-- **[convención](../../docs/glosarios/letra-c.md):** Es un acuerdo entre personas para crear, cambiar o terminar derechos.
-- **[cosa accesoria](../../docs/glosarios/letra-c.md):** Cosa que acompaña y sigue la suerte de otra principal.
-- **[cosa comerciable](../../docs/glosarios/letra-c.md):** Cosa que puede ser objeto de negocios entre particulares.
-- **[cosa litigiosa](../../docs/glosarios/letra-c.md):** Cosa cuyo dueño se está discutiendo en juicio.
-- **[cronología de hechos](../../docs/glosarios/letra-c.md):** Lista de hechos y documentos ordenados por fecha.
-- **[declaración de voluntad](../../docs/glosarios/letra-d.md):** La señal exterior con que se da a conocer lo que se quiere.
-- **[demente](../../docs/glosarios/letra-d.md):** Es la persona con una enfermedad mental grave que le impide manejar sus asuntos, según el término antiguo del Código.
-- **[doctrina de los actos propios](../../docs/glosarios/letra-d.md):** No se puede contradecir después la conducta que generó confianza en otro.
-- **[dolo bueno](../../docs/glosarios/letra-d.md):** La exageración publicitaria tolerada en el comercio.
-- **[dolo (civil)](../../docs/glosarios/letra-d.md):** Engaño o maniobra para que alguien celebre un acuerdo.
-- **[dolo como engaño](../../docs/glosarios/letra-d.md):** Es engañar a alguien con maniobras para que contrate.
-- **[dolo como vicio del consentimiento](../../docs/glosarios/letra-d.md):** Engaño que lleva a alguien a contratar.
-- **[dolo principal e incidental](../../docs/glosarios/letra-d.md):** Es la diferencia entre un engaño que hizo contratar y uno que solo hizo contratar peor.
-- **[elemento contextual](../../docs/glosarios/letra-e.md):** Entender una parte mirando el resto del texto y la conducta.
-- **[elementos de la esencia, de la naturaleza y accidentales](../../docs/glosarios/letra-e.md):** Son las partes de un contrato: lo imprescindible, lo que va de forma automática y lo que se agrega.
-- **[enajenación](../../docs/glosarios/letra-e.md):** Traspasar un bien o gravarlo con un derecho de otro.
-- **[error](../../docs/glosarios/letra-e.md):** Equivocarse sobre un aspecto importante al celebrar un contrato.
-- **[error accidental](../../docs/glosarios/letra-e.md):** Es un error sobre una cualidad secundaria de la cosa, que importa solo si fue lo que movió a contratar.
-- **[error de derecho](../../docs/glosarios/letra-e.md):** Es equivocarse sobre la ley, creer que algo está permitido cuando no lo está.
-- **[error de hecho](../../docs/glosarios/letra-e.md):** Es equivocarse sobre un dato real del negocio, como creer que compro un caballo y es una yegua.
-- **[error en la calidad de la cosa](../../docs/glosarios/letra-e.md):** Equivocarse sobre una cualidad de la cosa que se contrata.
-- **[error obstáculo](../../docs/glosarios/letra-e.md):** Es un error tan grande que las partes no se están entendiendo ni sobre lo básico del negocio.
-- **[error sobre la persona](../../docs/glosarios/letra-e.md):** Es equivocarse sobre quién es la otra parte, cuando esa persona era decisiva para el contrato.
-- **[error sustancial](../../docs/glosarios/letra-e.md):** Es un error sobre la calidad esencial de lo que se compra, como creer que es oro y es bronce.
-- **[excepción](../../docs/glosarios/letra-e.md):** Defensa que busca frenar o dejar sin efecto lo que se cobra o demanda.
-- **[excusabilidad del error](../../docs/glosarios/letra-e.md):** Exigencia de que el error no venga de un descuido grave propio.
-- **[formalidad de publicidad](../../docs/glosarios/letra-f.md):** Es una forma que busca que otros se enteren del acto, como inscribirlo o notificarlo.
-- **[formalidad habilitante](../../docs/glosarios/letra-f.md):** Es una autorización que permite a un incapaz actuar, como el permiso del juez.
-- **[formalidad por vía de prueba](../../docs/glosarios/letra-f.md):** Es una forma que sirve para probar el acto, pero que no lo hace nulo si falta.
-- **[fraude a la ley](../../docs/glosarios/letra-f.md):** Es usar un camino aparentemente legal para lograr algo que la ley prohíbe.
-- **[fuerza](../../docs/glosarios/letra-f.md):** Presión o amenaza grave que lleva a alguien a firmar algo que no quería.
-- **[fuerza física y moral](../../docs/glosarios/letra-f.md):** Es amenazar o presionar a alguien para que firme algo que no quería.
-- **[gratuito](../../docs/glosarios/letra-g.md):** Acto en que solo una parte se beneficia.
-- **[hecho en sentido amplio](../../docs/glosarios/letra-h.md):** Cualquier suceso que ocurre en el mundo.
-- **[hecho jurídico natural](../../docs/glosarios/letra-h.md):** Suceso de la naturaleza que produce efectos legales, como la muerte.
-- **[hecho simple o material](../../docs/glosarios/letra-h.md):** Suceso al que el Derecho no le da consecuencias.
-- **[ignorancia](../../docs/glosarios/letra-i.md):** No saber algo.
-- **[impúber](../../docs/glosarios/letra-i.md):** Es un niño menor de cierta edad, que la ley considera sin capacidad para actuar solo.
-- **[incapacidad absoluta](../../docs/glosarios/letra-i.md):** Situación de quien no puede actuar jurídicamente por sí mismo bajo ningún caso y necesita siempre a un representante.
-- **[incapacidad relativa](../../docs/glosarios/letra-i.md):** Situación de quien puede actuar solo con ayuda o autorización de su representante.
-- **[ineficacia](../../docs/glosarios/letra-i.md):** Que un acto no produzca efectos, del todo o frente a algunos.
-- **[inoponibilidad](../../docs/glosarios/letra-i.md):** Cuando un acto válido no puede afectar a personas ajenas a él.
-- **[integración](../../docs/glosarios/letra-i.md):** Llenar lo que el contrato o la ley no dijeron.
-- **[intención de los contratantes](../../docs/glosarios/letra-i.md):** Lo que las partes quisieron de verdad al contratar.
-- **[interpretación de los contratos](../../docs/glosarios/letra-i.md):** Es descubrir qué quisieron realmente las partes cuando el contrato es poco claro.
-- **[justo temor](../../docs/glosarios/letra-j.md):** Miedo razonable considerando la edad, sexo y condición de quien lo sufre.
-- **[lesión](../../docs/glosarios/letra-l.md):** Es el perjuicio económico que sufre quien da mucho más de lo que recibe en un negocio.
-- **[mal irreparable y grave](../../docs/glosarios/letra-m.md):** Daño serio que sería muy difícil deshacer.
-- **[manifestación de voluntad](../../docs/glosarios/letra-m.md):** Es expresar de algún modo la decisión, por palabras, por escrito o por hechos.
-- **[manifestación expresa de voluntad](../../docs/glosarios/letra-m.md):** Decir lo que se quiere de forma directa.
-- **[manifestación tácita de voluntad](../../docs/glosarios/letra-m.md):** Voluntad que se deduce de lo que alguien hace.
-- **[modalidad](../../docs/glosarios/letra-m.md):** Cláusula que cambia los efectos normales de un acto, como un plazo.
-- **[modo](../../docs/glosarios/letra-m.md):** Es una carga que se impone a quien recibe algo, como destinar una herencia a una obra.
-- **[nulidad](../../docs/glosarios/letra-n.md):** Es la sanción que deja sin efecto un acto por no cumplir lo que la ley exige para su validez.
-- **[nulidad absoluta](../../docs/glosarios/letra-n.md):** Sanción que deja sin efecto un acto por un defecto grave que interesa a toda la sociedad.
-- **[nulidad relativa](../../docs/glosarios/letra-n.md):** Sanción que permite anular un acto solo a la persona que protege, por ejemplo quien fue engañado.
-- **[objeto del acto jurídico](../../docs/glosarios/letra-o.md):** Es sobre qué recae el acuerdo: la cosa que se da o el servicio que se presta.
-- **[objeto determinado o determinable](../../docs/glosarios/letra-o.md):** Que se sabe qué es, o puede llegar a saberse.
-- **[objeto ilícito](../../docs/glosarios/letra-o.md):** Algo que la ley prohíbe contratar, como vender lo que no se puede vender.
-- **[oneroso](../../docs/glosarios/letra-o.md):** Acto en que las dos partes ganan algo y ponen algo.
-- **[opinión legal](../../docs/glosarios/letra-o.md):** Respuesta razonada de un abogado sobre una consulta, con su grado de seguridad.
-- **[persona incapaz](../../docs/glosarios/letra-p.md):** Es quien la ley no permite que celebre contratos solo, porque necesita representante o autorización.
-- **[petición concreta](../../docs/glosarios/letra-p.md):** Lo que exactamente se pide.
-- **[plazo](../../docs/glosarios/letra-p.md):** Un momento o un período fijado para que algo comience o termine.
-- **[plazo suspensivo y extintivo](../../docs/glosarios/letra-p.md):** Es la fecha desde la cual comienza o hasta la cual dura un derecho.
-- **[poder de representación](../../docs/glosarios/letra-p.md):** Es la autorización que permite a una persona actuar a nombre de otra.
-- **[poder especial](../../docs/glosarios/letra-p.md):** Poder para actos determinados.
-- **[regla del efecto útil](../../docs/glosarios/letra-r.md):** Entre dos sentidos, preferir aquel en que la cláusula sirve para algo.
-- **[repetición de lo pagado](../../docs/glosarios/letra-r.md):** Pedir que se devuelva lo que se pagó.
-- **[representación](../../docs/glosarios/letra-r.md):** Actuar en nombre de otra persona de modo que los efectos recaigan en ella.
-- **[representación legal](../../docs/glosarios/letra-r.md):** Es la que la ley otorga a ciertas personas para actuar por quienes no pueden, como los padres respecto de sus hijos.
-- **[representación voluntaria](../../docs/glosarios/letra-r.md):** Es la que una persona entrega a otra para que actúe en su nombre, como con un poder.
-- **[representado](../../docs/glosarios/letra-r.md):** Aquel por quien otro actúa, y en quien recaen los efectos.
-- **[representante legal](../../docs/glosarios/letra-r.md):** Es la persona autorizada por la ley para actuar a nombre de otra o de una organización.
-- **[requisito de existencia](../../docs/glosarios/letra-r.md):** Es lo mínimo que debe tener un acto para que exista: voluntad, objeto, causa y a veces formalidades.
-- **[requisito de validez](../../docs/glosarios/letra-r.md):** Es lo que debe cumplir un acto para ser plenamente válido: capacidad, voluntad sin vicios, objeto y causa lícitos.
-- **[rescisión](../../docs/glosarios/letra-r.md):** Es el nombre antiguo de la nulidad relativa, que deja sin efecto un acto por un vicio.
-- **[reserva mental](../../docs/glosarios/letra-r.md):** Querer en secreto algo distinto de lo que se declara.
-- **[restituciones mutuas](../../docs/glosarios/letra-r.md):** Devolverse lo recibido después de anulado un acto.
-- **[reticencia dolosa](../../docs/glosarios/letra-r.md):** Callar a propósito lo que se debía decir para engañar.
-- **[saneamiento de la nulidad](../../docs/glosarios/letra-s.md):** Es corregir un acto defectuoso para que quede válido, por ejemplo por confirmación o por el paso del tiempo.
-- **[saneamiento del vicio](../../docs/glosarios/letra-s.md):** Que un defecto de un acto ya no pueda alegarse.
-- **[sentido literal](../../docs/glosarios/letra-s.md):** Lo que dicen las palabras en su significado propio.
-- **[silencio como manifestación de voluntad](../../docs/glosarios/letra-s.md):** Es el caso excepcional en que no decir nada se toma como aceptación.
-- **[simulación](../../docs/glosarios/letra-s.md):** Es fingir un acto que no es real o esconder el real tras otro aparente.
-- **[solemnidad](../../docs/glosarios/letra-s.md):** Un requisito de forma que la ley exige para que un acto valga, como una escritura pública.
-- **[solemnidad (acto)](../../docs/glosarios/letra-s.md):** Es un requisito de forma que la ley exige para que el acto exista, como una escritura pública.
-- **[sordo o sordomudo que no puede darse a entender](../../docs/glosarios/letra-s.md):** Es una persona sorda que no logra comunicar su voluntad y por eso la ley le exige apoyo para actuar.
-- **[temor reverencial](../../docs/glosarios/letra-t.md):** Es el miedo a desagradar a una persona a la que se respeta mucho, como un padre o un jefe.
-- **[vicio del consentimiento](../../docs/glosarios/letra-v.md):** Un defecto en la decisión de alguien al firmar, por ejemplo si fue engañado o presionado.
-- **[voluntad real o interna](../../docs/glosarios/letra-v.md):** Lo que la persona de verdad quiere.
-- **[voluntad tácita](../../docs/glosarios/letra-v.md):** Es la que se entiende por actos, sin palabras, como seguir pagando el arriendo.
+- **[falla de mercado](../../docs/glosarios/letra-f.md):** Situación en que el mercado solo no funciona bien.
+- **[orden público económico](../../docs/glosarios/letra-o.md):** Las reglas con que la Constitución y la ley organizan la economía y limitan la actuación del Estado y de los privados.
+- **[política monetaria](../../docs/glosarios/letra-p.md):** Decisiones sobre dinero y tasas para cuidar la estabilidad.
+- **[subsidio](../../docs/glosarios/letra-s.md):** Ayuda estatal que incentiva una conducta o apoya a un grupo.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 19-16. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 19-17, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 19-15. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 19-16, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Civil](../../rutas/civil.md)
+- Ninguna ruta lo incluye todavía.
 
 ## ✅ Antes de dar por estudiada una clase
 

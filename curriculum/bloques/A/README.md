@@ -3,9 +3,9 @@
 
 # 📘 Bloque A — Fundamentos y método
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../../README.md) · [📋 Clases](../../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../../rutas/README.md) · [📖 Docs](../../../docs/README.md) · [🏛️ Fuentes](../../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -20,7 +20,7 @@
 
 ![Mapa de los módulos del bloque A](../../../assets/bloques/A-mapa.svg)
 
-> **Estado.** Este bloque reúne 9 módulos y 155 clases. **122 de 155** clases ya están redactadas (borrador con apoyo de IA, sin revisión experta); las demás están planificadas. Nada aquí es asesoría jurídica ni una norma verificada; las normas se comprueban en la fuente oficial al desarrollar cada clase.
+> **Estado.** Este bloque reúne 9 módulos y 161 clases. **122 de 161** clases ya están redactadas (borrador con apoyo de IA, sin revisión experta); las demás están planificadas. Nada aquí es asesoría jurídica ni una norma verificada; las normas se comprueban en la fuente oficial al desarrollar cada clase.
 
 ## De qué trata
 
@@ -57,9 +57,9 @@ Qué NO se necesita: memoria prodigiosa, talento para la oratoria ni vocación p
 | Módulo | Qué recorre | Clases |
 |:-:|---|:-:|
 | [01](../../modulos/modulo-01.md) | **Introducción al Derecho y pensamiento jurídico** — Primer mapa del programa: qué es el Derecho, de dónde salen sus reglas, cuáles pesan más cuando chocan y cómo se leen, se aplican y se completan cuando falta una. Con este módulo ya puedes ubicar cualquier materia posterior dentro del sistema. | 01-01–01-24 (24) |
-| [02](../../modulos/modulo-02.md) | **Historia del Derecho** — Un recorrido histórico para entender por qué el Derecho chileno es como es: desde Roma hasta la codificación de Andrés Bello y la historia constitucional. Da el contexto que explica instituciones que verás después. | 02-01–02-13 (13) |
+| [02](../../modulos/modulo-02.md) | **Historia del Derecho** — Un recorrido histórico para entender por qué el Derecho chileno es como es: desde Roma hasta la codificación de Andrés Bello y la historia constitucional. Da el contexto que explica instituciones que verás después. | 02-01–02-16 (16) |
 | [03](../../modulos/modulo-03.md) | **Derecho romano: instituciones, fundamentos y razonamiento jurídico** — El Derecho romano por dentro: juristas, fuentes, personas y familia, propiedad y derechos reales, obligaciones y contratos, sucesión y proceso, resueltos con casos. Muestra qué llegó al Derecho chileno, qué cambió y qué no se aplica. | 03-01–03-33 (33) |
-| [04](../../modulos/modulo-04.md) | **Filosofía y teoría del Derecho** — Presenta las grandes escuelas que responden qué es el Derecho y por qué obliga, desde el iusnaturalismo hasta las visiones críticas. Sirve para reconocer desde qué idea del Derecho habla un texto o un argumento. | 04-01–04-15 (15) |
+| [04](../../modulos/modulo-04.md) | **Filosofía y teoría del Derecho** — Presenta las grandes escuelas que responden qué es el Derecho y por qué obliga, desde el iusnaturalismo hasta las visiones críticas. Sirve para reconocer desde qué idea del Derecho habla un texto o un argumento. | 04-01–04-18 (18) |
 | [05](../../modulos/modulo-05.md) | **Lógica, argumentación y falacias** — Entrena el razonamiento: cómo se arma un argumento, cómo se aplica una norma a un hecho y cómo se detectan errores de lógica. Es la base para escribir y evaluar cualquier análisis jurídico posterior. Se practica con casos FICTICIOS. | 05-01–05-16 (16) |
 | [06](../../modulos/modulo-06.md) | **Lenguaje jurídico, semántica y latín** — Se ocupa de las palabras del Derecho: cómo se definen, por qué se vuelven ambiguas y cómo se redacta con precisión y claridad. Incluye latinismos de uso corriente y una introducción al inglés jurídico. | 06-01–06-12 (12) |
 | [07](../../modulos/modulo-07.md) | **Lectura jurídica, memoria y estudio** — Es el módulo de método de estudio: aprender a leer leyes, sentencias y manuales y a organizar el aprendizaje con fichas, mapas y repaso. Está pensado para que el resto del programa se estudie con orden. | 07-01–07-14 (14) |
@@ -125,9 +125,12 @@ Un recorrido histórico para entender por qué el Derecho chileno es como es: de
 - **[02-08 · Andrés Bello y la codificación civil chilena](../../modulos/modulo-02.md#clase-02-08)** — Explica cómo Andrés Bello preparó el Código Civil chileno, qué fuentes tuvo en cuenta y por qué su obra duró tanto. La cronología se verifica en fuentes oficiales.
 - **[02-09 · Historia constitucional de Chile: de la Independencia a 1925](../../modulos/modulo-02.md#clase-02-09)** — Recorre las etapas constitucionales de Chile desde la Independencia hasta 1925, con sus ensayos y cambios. Enseña a leer cada texto en su contexto histórico.
 - **[02-10 · Constitución de 1925, Constitución de 1980 y debates de reforma](../../modulos/modulo-02.md#clase-02-10)** — Compara los rasgos generales de las Constituciones de 1925 y 1980 y los debates de reforma posteriores. Se apoya en fuentes oficiales y distingue hechos de opiniones.
-- **[02-11 · Laboratorio adversarial: errores, sesgos y trampas de IA](../../modulos/modulo-02.md#clase-02-11)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **[02-12 · Evaluación aplicada](../../modulos/modulo-02.md#clase-02-12)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **[02-13 · Integración y control de vigencia](../../modulos/modulo-02.md#clase-02-13)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+- **[02-11 · Instituciones del Chile colonial](../../modulos/modulo-02.md#clase-02-11)** — Gobernador, Real Audiencia y cabildos: quién mandaba, quién juzgaba y con qué controles.
+- **[02-12 · La formación de las instituciones republicanas](../../modulos/modulo-02.md#clase-02-12)** — Cómo se organizaron gobierno, Congreso y tribunales tras la Independencia.
+- **[02-13 · Administración y justicia en la historia de Chile de los siglos XIX y XX](../../modulos/modulo-02.md#clase-02-13)** — Evolución del aparato estatal y judicial y sus reformas principales.
+- **[02-14 · Laboratorio adversarial: errores, sesgos y trampas de IA](../../modulos/modulo-02.md#clase-02-14)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **[02-15 · Evaluación aplicada](../../modulos/modulo-02.md#clase-02-15)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **[02-16 · Integración y control de vigencia](../../modulos/modulo-02.md#clase-02-16)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
 
 ### Módulo 03 — Derecho romano: instituciones, fundamentos y razonamiento jurídico
 
@@ -183,9 +186,12 @@ Presenta las grandes escuelas que responden qué es el Derecho y por qué obliga
 - **[04-10 · Derecho y poder: perspectivas críticas](../../modulos/modulo-04.md#clase-04-10)** — Presenta enfoques críticos que preguntan quién se beneficia del Derecho y cómo se vincula con el poder. Enseña a leer una norma preguntando por sus efectos sociales.
 - **[04-11 · Derecho y sociedad: enfoque sociológico del Derecho](../../modulos/modulo-04.md#clase-04-11)** — Introduce el estudio del Derecho como fenómeno social y su relación con la economía, la cultura y las costumbres. Prepara el trabajo empírico de otros módulos.
 - **[04-12 · Eficacia, obediencia al Derecho y objeción de conciencia](../../modulos/modulo-04.md#clase-04-12)** — Explica por qué se cumple o no se cumple una norma y qué lugar tiene la objeción de conciencia. Se discuten ejemplos FICTICIOS sin tomar partido político.
-- **[04-13 · Laboratorio adversarial: errores, sesgos y trampas de IA](../../modulos/modulo-04.md#clase-04-13)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **[04-14 · Evaluación aplicada](../../modulos/modulo-04.md#clase-04-14)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **[04-15 · Integración y control de vigencia](../../modulos/modulo-04.md#clase-04-15)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+- **[04-13 · Ética y Derecho: virtud, deber y consecuencias](../../modulos/modulo-04.md#clase-04-13)** — Las tres grandes familias de la filosofía moral aplicadas a un mismo dilema.
+- **[04-14 · Derecho natural clásico: bien común y razón práctica](../../modulos/modulo-04.md#clase-04-14)** — La tradición clásica sobre la ley justa y sus críticas.
+- **[04-15 · Dilemas morales del operador jurídico](../../modulos/modulo-04.md#clase-04-15)** — Casos FICTICIOS en que lo legal y lo correcto parecen separarse.
+- **[04-16 · Laboratorio adversarial: errores, sesgos y trampas de IA](../../modulos/modulo-04.md#clase-04-16)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **[04-17 · Evaluación aplicada](../../modulos/modulo-04.md#clase-04-17)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **[04-18 · Integración y control de vigencia](../../modulos/modulo-04.md#clase-04-18)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
 
 ### Módulo 05 — Lógica, argumentación y falacias
 

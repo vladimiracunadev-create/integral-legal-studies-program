@@ -3,9 +3,9 @@
 
 # 🔍 Perito judicial
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -65,30 +65,30 @@ El programa **no** te forma en tu especialidad técnica (medicina, contabilidad,
 
 ## 🗺️ Tu ruta en el programa
 
-**Base común:** todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md), [Módulo 78 — Ética y deontología profesional](../curriculum/modulos/modulo-78.md).
+**Base común:** todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md), [Módulo 82 — Ética y deontología profesional](../curriculum/modulos/modulo-82.md).
 
-1. 📚 [**Módulo 34 — Proceso penal: etapas y garantías**](../curriculum/modulos/modulo-34.md) (clases 34-01 a 34-35). Debes saber en qué etapa y con qué garantías se produce y se discute tu informe.
-   Clases clave: [34-02 · Principios del sistema acusatorio](../curriculum/modulos/modulo-34.md), [34-24 · Exclusión de prueba y prueba ilícita](../curriculum/modulos/modulo-34.md), [34-08 · Investigación formalizada y desformalizada](../curriculum/modulos/modulo-34.md)
-2. 📚 [**Módulo 38 — Criminalística y cadena de custodia**](../curriculum/modulos/modulo-38.md) (clases 38-01 a 38-18). Es tu módulo técnico base: escena, evidencia, cadena de custodia e informe pericial.
-   Clases clave: [38-02 · Protocolo de actuación en el sitio del suceso](../curriculum/modulos/modulo-38.md), [38-06 · Cadena de custodia y su documentación](../curriculum/modulos/modulo-38.md), [38-14 · Informe pericial y valor probatorio de la evidencia](../curriculum/modulos/modulo-38.md)
-3. 📚 [**Módulo 39 — Medicina legal y ciencias forenses**](../curriculum/modulos/modulo-39.md) (clases 39-01 a 39-18). Para pericias médico-legales: autopsia, lesiones, toxicología, genética y documentación de tortura.
-   Clases clave: [39-03 · Autopsia médico legal y su protocolo](../curriculum/modulos/modulo-39.md), [39-05 · Lesionología y mecanismos de lesión](../curriculum/modulos/modulo-39.md), [39-07 · Toxicología forense](../curriculum/modulos/modulo-39.md), [39-14 · Protocolo de Estambul y documentación de la tortura](../curriculum/modulos/modulo-39.md)
-4. 📚 [**Módulo 43 — Ciberdelitos, OSINT y forensia digital**](../curriculum/modulos/modulo-43.md) (clases 43-01 a 43-24). Para pericias digitales: evidencia digital, adquisición, preservación y análisis.
-   Clases clave: [43-09 · Evidencia digital y su admisibilidad](../curriculum/modulos/modulo-43.md), [43-10 · Forensia digital: adquisición y preservación](../curriculum/modulos/modulo-43.md), [43-11 · Análisis forense de dispositivos móviles y redes](../curriculum/modulos/modulo-43.md)
-5. 📚 [**Módulo 54 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-54.md) (clases 54-01 a 54-15). Para pericias contables y económicas: cálculo de daños, informe y detección de fraudes.
-   Clases clave: [54-09 · Cálculo de daños y lucro cesante](../curriculum/modulos/modulo-54.md), [54-10 · Peritaje contable y económico en juicio](../curriculum/modulos/modulo-54.md), [54-11 · Informe pericial: contenido y valoración probatoria](../curriculum/modulos/modulo-54.md)
-6. 📚 [**Módulo 76 — Teoría y estrategia de la prueba**](../curriculum/modulos/modulo-76.md) (clases 76-01 a 76-28). Cómo se valora tu informe y cómo se diseña una estrategia probatoria alrededor de él.
-   Clases clave: [76-10 · Prueba pericial y valoración de informes técnicos](../curriculum/modulos/modulo-76.md), [76-13 · Cadena de custodia y conservación de la evidencia](../curriculum/modulos/modulo-76.md), [76-15 · Sesgos cognitivos y errores en la valoración de la prueba](../curriculum/modulos/modulo-76.md)
-7. 📚 [**Módulo 94 — Estadística, probabilidad y razonamiento cuantitativo en la prueba**](../curriculum/modulos/modulo-94.md) (clases 94-01 a 94-16). Permite interpretar prueba estadística y científica y comunicar su alcance sin caer en falacias.
-   Clases clave: [94-03 · Teorema de Bayes aplicado a la prueba](../curriculum/modulos/modulo-94.md), [94-05 · Falacia del fiscal y falacia de la defensa](../curriculum/modulos/modulo-94.md), [94-07 · Evidencia de ADN y probabilidad de coincidencia](../curriculum/modulos/modulo-94.md)
+1. 📚 [**Módulo 37 — Proceso penal: etapas y garantías**](../curriculum/modulos/modulo-37.md) (clases 37-01 a 37-35). Debes saber en qué etapa y con qué garantías se produce y se discute tu informe.
+   Clases clave: [37-02 · Principios del sistema acusatorio](../curriculum/modulos/modulo-37.md), [37-24 · Exclusión de prueba y prueba ilícita](../curriculum/modulos/modulo-37.md), [37-08 · Investigación formalizada y desformalizada](../curriculum/modulos/modulo-37.md)
+2. 📚 [**Módulo 41 — Criminalística y cadena de custodia**](../curriculum/modulos/modulo-41.md) (clases 41-01 a 41-18). Es tu módulo técnico base: escena, evidencia, cadena de custodia e informe pericial.
+   Clases clave: [41-02 · Protocolo de actuación en el sitio del suceso](../curriculum/modulos/modulo-41.md), [41-06 · Cadena de custodia y su documentación](../curriculum/modulos/modulo-41.md), [41-14 · Informe pericial y valor probatorio de la evidencia](../curriculum/modulos/modulo-41.md)
+3. 📚 [**Módulo 42 — Medicina legal y ciencias forenses**](../curriculum/modulos/modulo-42.md) (clases 42-01 a 42-18). Para pericias médico-legales: autopsia, lesiones, toxicología, genética y documentación de tortura.
+   Clases clave: [42-03 · Autopsia médico legal y su protocolo](../curriculum/modulos/modulo-42.md), [42-05 · Lesionología y mecanismos de lesión](../curriculum/modulos/modulo-42.md), [42-07 · Toxicología forense](../curriculum/modulos/modulo-42.md), [42-14 · Protocolo de Estambul y documentación de la tortura](../curriculum/modulos/modulo-42.md)
+4. 📚 [**Módulo 46 — Ciberdelitos, OSINT y forensia digital**](../curriculum/modulos/modulo-46.md) (clases 46-01 a 46-24). Para pericias digitales: evidencia digital, adquisición, preservación y análisis.
+   Clases clave: [46-09 · Evidencia digital y su admisibilidad](../curriculum/modulos/modulo-46.md), [46-10 · Forensia digital: adquisición y preservación](../curriculum/modulos/modulo-46.md), [46-11 · Análisis forense de dispositivos móviles y redes](../curriculum/modulos/modulo-46.md)
+5. 📚 [**Módulo 58 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-58.md) (clases 58-01 a 58-15). Para pericias contables y económicas: cálculo de daños, informe y detección de fraudes.
+   Clases clave: [58-09 · Cálculo de daños y lucro cesante](../curriculum/modulos/modulo-58.md), [58-10 · Peritaje contable y económico en juicio](../curriculum/modulos/modulo-58.md), [58-11 · Informe pericial: contenido y valoración probatoria](../curriculum/modulos/modulo-58.md)
+6. 📚 [**Módulo 80 — Teoría y estrategia de la prueba**](../curriculum/modulos/modulo-80.md) (clases 80-01 a 80-28). Cómo se valora tu informe y cómo se diseña una estrategia probatoria alrededor de él.
+   Clases clave: [80-10 · Prueba pericial y valoración de informes técnicos](../curriculum/modulos/modulo-80.md), [80-13 · Cadena de custodia y conservación de la evidencia](../curriculum/modulos/modulo-80.md), [80-15 · Sesgos cognitivos y errores en la valoración de la prueba](../curriculum/modulos/modulo-80.md)
+7. 📚 [**Módulo 98 — Estadística, probabilidad y razonamiento cuantitativo en la prueba**](../curriculum/modulos/modulo-98.md) (clases 98-01 a 98-16). Permite interpretar prueba estadística y científica y comunicar su alcance sin caer en falacias.
+   Clases clave: [98-03 · Teorema de Bayes aplicado a la prueba](../curriculum/modulos/modulo-98.md), [98-05 · Falacia del fiscal y falacia de la defensa](../curriculum/modulos/modulo-98.md), [98-07 · Evidencia de ADN y probabilidad de coincidencia](../curriculum/modulos/modulo-98.md)
 
 ### Ampliación
 
-- [Módulo 75 — Oratoria, alegatos e interrogatorios](../curriculum/modulos/modulo-75.md): Oratoria: interrogatorio de peritos y contraexamen pericial (clase 75-08).
-- [Módulo 35 — Litigación penal y juicio oral](../curriculum/modulos/modulo-35.md): Litigación penal y juicio oral: el escenario donde declaras.
-- [Módulo 81 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica](../curriculum/modulos/modulo-81.md): Peritaje informático y autenticidad de documentos digitales.
-- [Módulo 40 — Psicología jurídica, victimología y criminología](../curriculum/modulos/modulo-40.md): Psicología jurídica: pericias psicológicas y sesgos.
-- [Módulo 27 — Procesal civil: teoría general y juicio ordinario](../curriculum/modulos/modulo-27.md): Procesal civil: pericias en juicio civil.
+- [Módulo 79 — Oratoria, alegatos e interrogatorios](../curriculum/modulos/modulo-79.md): Oratoria: interrogatorio de peritos y contraexamen pericial (clase 79-08).
+- [Módulo 38 — Litigación penal y juicio oral](../curriculum/modulos/modulo-38.md): Litigación penal y juicio oral: el escenario donde declaras.
+- [Módulo 85 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica](../curriculum/modulos/modulo-85.md): Peritaje informático y autenticidad de documentos digitales.
+- [Módulo 43 — Psicología jurídica, victimología y criminología](../curriculum/modulos/modulo-43.md): Psicología jurídica: pericias psicológicas y sesgos.
+- [Módulo 30 — Procesal civil: teoría general y juicio ordinario](../curriculum/modulos/modulo-30.md): Procesal civil: pericias en juicio civil.
 
 ### Práctica
 
@@ -125,9 +125,9 @@ El programa no te habilita ni certifica como perito.
 
 ## 🚀 Siguientes pasos
 
-1. Cursa los módulos 01, 08, 09 y 78.
-2. Estudia el módulo 34 y el 76 para entender dónde entra tu informe.
-3. Profundiza en tu área: 37, 38, 42 o 53.
+1. Cursa los módulos 01, 08, 09 y 82.
+2. Estudia el módulo 37 y el 80 para entender dónde entra tu informe.
+3. Profundiza en tu área: 41, 42, 46 o 58.
 4. Haz los laboratorios 12 y 2, y corrige tus errores.
 5. Redacta tu informe ficticio y sométete a un contraexamen simulado.
 6. Consulta en la fuente oficial los requisitos vigentes para tu especialidad.

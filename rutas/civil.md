@@ -3,9 +3,9 @@
 
 # 📘 Civil
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -59,35 +59,37 @@ El programa te da método, estructura y práctica con casos ficticios. **No** te
 
 ## 🗺️ Tu ruta en el programa
 
-Base común: todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md), [09](../curriculum/modulos/modulo-09.md) y [78](../curriculum/modulos/modulo-78.md) (pensamiento jurídico, investigación y citación, fuentes chilenas y vigencia, ética profesional). Luego, en orden numérico:
+Base común: todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md), [09](../curriculum/modulos/modulo-09.md) y [82](../curriculum/modulos/modulo-82.md) (pensamiento jurídico, investigación y citación, fuentes chilenas y vigencia, ética profesional). Luego, en orden numérico:
 
 1. 📚 [**Módulo 03 — Derecho romano: instituciones, fundamentos y razonamiento jurídico**](../curriculum/modulos/modulo-03.md) (clases 03-01 a 03-33). Da la raíz de personas, bienes, obligaciones, contratos y sucesión antes de estudiar su regulación chilena, que es la única vigente.
    Clases clave: [03-12 · Modos de adquirir el dominio: mancipatio, traditio, ocupación y accesión](../curriculum/modulos/modulo-03.md), [03-17 · Concepto, fuentes y clasificación de las obligaciones romanas](../curriculum/modulos/modulo-03.md), [03-20 · Contratos consensuales: compraventa, arrendamiento, sociedad y mandato](../curriculum/modulos/modulo-03.md).
-1. 📚 [**Módulo 18 — Personas y bienes**](../curriculum/modulos/modulo-18.md) (clases 18-01 a 18-19). Es el vocabulario de base: capacidad, personas jurídicas y clasificación de bienes aparecen en todo conflicto.
-   Clases clave: [18-01 · El Código Civil chileno: estructura y principios](../curriculum/modulos/modulo-18.md), [18-08 · Capacidad de goce y capacidad de ejercicio](../curriculum/modulos/modulo-18.md), [18-12 · Concepto y clasificación de los bienes](../curriculum/modulos/modulo-18.md)
-1. 📚 [**Módulo 19 — Acto jurídico**](../curriculum/modulos/modulo-19.md) (clases 19-01 a 19-18). Define si un contrato o acto existe, es válido o puede anularse.
-   Clases clave: [19-03 · Requisitos de existencia y de validez](../curriculum/modulos/modulo-19.md), [19-05 · El error como vicio del consentimiento](../curriculum/modulos/modulo-19.md), [19-11 · Representación en los actos jurídicos](../curriculum/modulos/modulo-19.md)
-1. 📚 [**Módulo 20 — Obligaciones**](../curriculum/modulos/modulo-20.md) (clases 20-01 a 20-27). Es el centro del rol: qué se debe, cómo se paga y qué puede exigir el acreedor.
-   Clases clave: [20-01 · Concepto y elementos de la obligación](../curriculum/modulos/modulo-20.md), [20-12 · Cumplimiento voluntario: el pago](../curriculum/modulos/modulo-20.md), [20-19 · Cumplimiento forzado y derechos del acreedor](../curriculum/modulos/modulo-20.md)
-1. 📚 [**Módulo 21 — Contratos civiles**](../curriculum/modulos/modulo-21.md) (clases 21-01 a 21-30). Los contratos son la materia prima del trabajo diario, desde la promesa hasta las garantías.
-   Clases clave: [21-01 · Concepto y clasificación de los contratos](../curriculum/modulos/modulo-21.md), [21-08 · Contratos preparatorios: la promesa](../curriculum/modulos/modulo-21.md), [21-18 · Mandato civil](../curriculum/modulos/modulo-21.md)
-1. 📚 [**Módulo 22 — Responsabilidad civil contractual y extracontractual**](../curriculum/modulos/modulo-22.md) (clases 22-01 a 22-15). Para cobrar o defenderse de un daño: culpa, causalidad y eximentes.
-   Clases clave: [22-01 · Fundamentos de la responsabilidad civil](../curriculum/modulos/modulo-22.md), [22-05 · Elementos: hecho, culpa o dolo, daño y causalidad](../curriculum/modulos/modulo-22.md), [22-11 · Causales de exoneración y eximentes](../curriculum/modulos/modulo-22.md)
-1. 📚 [**Módulo 23 — Derechos reales, posesión y propiedad**](../curriculum/modulos/modulo-23.md) (clases 23-01 a 23-20). Propiedad, posesión y tradición: base para conflictos sobre inmuebles y muebles.
-   Clases clave: [23-03 · Posesión regular e irregular](../curriculum/modulos/modulo-23.md), [23-08 · Modos de adquirir el dominio](../curriculum/modulos/modulo-23.md), [23-12 · Acción reivindicatoria y prestaciones mutuas](../curriculum/modulos/modulo-23.md)
-1. 📚 [**Módulo 27 — Procesal civil: teoría general y juicio ordinario**](../curriculum/modulos/modulo-27.md) (clases 27-01 a 27-32). El camino de una demanda, de la competencia a la sentencia.
-   Clases clave: [27-04 · Competencia absoluta y relativa](../curriculum/modulos/modulo-27.md), [27-10 · Demanda y requisitos](../curriculum/modulos/modulo-27.md), [27-20 · La sentencia: requisitos y clases](../curriculum/modulos/modulo-27.md)
-1. 📚 [**Módulo 28 — Procesos especiales, recursos y ejecución**](../curriculum/modulos/modulo-28.md) (clases 28-01 a 28-30). Recursos, procedimientos especiales y ejecución: lo que hace efectivo el derecho.
-   Clases clave: [28-09 · Recurso de apelación](../curriculum/modulos/modulo-28.md), [28-16 · Embargo y bienes inembargables](../curriculum/modulos/modulo-28.md), [28-19 · Cumplimiento incidental de la sentencia](../curriculum/modulos/modulo-28.md)
-1. 📚 [**Módulo 29 — Medios alternativos: negociación, mediación y arbitraje**](../curriculum/modulos/modulo-29.md) (clases 29-01 a 29-36). Muchos conflictos civiles se resuelven por acuerdo o arbitraje.
-   Clases clave: [29-03 · Conciliación judicial](../curriculum/modulos/modulo-29.md), [29-08 · Arbitraje: concepto y clases](../curriculum/modulos/modulo-29.md), [29-12 · Recursos y cumplimiento del laudo](../curriculum/modulos/modulo-29.md)
+1. 📚 [**Módulo 20 — Personas y bienes**](../curriculum/modulos/modulo-20.md) (clases 20-01 a 20-19). Es el vocabulario de base: capacidad, personas jurídicas y clasificación de bienes aparecen en todo conflicto.
+   Clases clave: [20-01 · El Código Civil chileno: estructura y principios](../curriculum/modulos/modulo-20.md), [20-08 · Capacidad de goce y capacidad de ejercicio](../curriculum/modulos/modulo-20.md), [20-12 · Concepto y clasificación de los bienes](../curriculum/modulos/modulo-20.md)
+1. 📚 [**Módulo 21 — Acto jurídico**](../curriculum/modulos/modulo-21.md) (clases 21-01 a 21-20). Define si un contrato o acto existe, es válido o puede anularse.
+   Clases clave: [21-03 · Requisitos de existencia y de validez](../curriculum/modulos/modulo-21.md), [21-05 · El error como vicio del consentimiento](../curriculum/modulos/modulo-21.md), [21-11 · Representación en los actos jurídicos](../curriculum/modulos/modulo-21.md)
+1. 📚 [**Módulo 22 — Obligaciones**](../curriculum/modulos/modulo-22.md) (clases 22-01 a 22-30). Es el centro del rol: qué se debe, cómo se paga y qué puede exigir el acreedor.
+   Clases clave: [22-01 · Concepto y elementos de la obligación](../curriculum/modulos/modulo-22.md), [22-12 · Cumplimiento voluntario: el pago](../curriculum/modulos/modulo-22.md), [22-19 · Cumplimiento forzado y derechos del acreedor](../curriculum/modulos/modulo-22.md)
+1. 📚 [**Módulo 23 — Contratos civiles**](../curriculum/modulos/modulo-23.md) (clases 23-01 a 23-31). Los contratos son la materia prima del trabajo diario, desde la promesa hasta las garantías.
+   Clases clave: [23-01 · Concepto y clasificación de los contratos](../curriculum/modulos/modulo-23.md), [23-08 · Contratos preparatorios: la promesa](../curriculum/modulos/modulo-23.md), [23-18 · Mandato civil](../curriculum/modulos/modulo-23.md)
+1. 📚 [**Módulo 24 — Responsabilidad civil contractual y extracontractual**](../curriculum/modulos/modulo-24.md) (clases 24-01 a 24-17). Para cobrar o defenderse de un daño: culpa, causalidad y eximentes.
+   Clases clave: [24-01 · Fundamentos de la responsabilidad civil](../curriculum/modulos/modulo-24.md), [24-05 · Elementos: hecho, culpa o dolo, daño y causalidad](../curriculum/modulos/modulo-24.md), [24-11 · Causales de exoneración y eximentes](../curriculum/modulos/modulo-24.md)
+1. 📚 [**Módulo 25 — Derechos reales, posesión y propiedad**](../curriculum/modulos/modulo-25.md) (clases 25-01 a 25-21). Propiedad, posesión y tradición: base para conflictos sobre inmuebles y muebles.
+   Clases clave: [25-03 · Posesión regular e irregular](../curriculum/modulos/modulo-25.md), [25-08 · Modos de adquirir el dominio](../curriculum/modulos/modulo-25.md), [25-12 · Acción reivindicatoria y prestaciones mutuas](../curriculum/modulos/modulo-25.md)
+1. 📚 [**Módulo 30 — Procesal civil: teoría general y juicio ordinario**](../curriculum/modulos/modulo-30.md) (clases 30-01 a 30-34). El camino de una demanda, de la competencia a la sentencia.
+   Clases clave: [30-04 · Competencia absoluta y relativa](../curriculum/modulos/modulo-30.md), [30-10 · Demanda y requisitos](../curriculum/modulos/modulo-30.md), [30-20 · La sentencia: requisitos y clases](../curriculum/modulos/modulo-30.md)
+1. 📚 [**Módulo 31 — Procesos especiales, recursos y ejecución**](../curriculum/modulos/modulo-31.md) (clases 31-01 a 31-30). Recursos, procedimientos especiales y ejecución: lo que hace efectivo el derecho.
+   Clases clave: [31-09 · Recurso de apelación](../curriculum/modulos/modulo-31.md), [31-16 · Embargo y bienes inembargables](../curriculum/modulos/modulo-31.md), [31-19 · Cumplimiento incidental de la sentencia](../curriculum/modulos/modulo-31.md)
+1. 📚 [**Módulo 32 — Medios alternativos: negociación, mediación y arbitraje**](../curriculum/modulos/modulo-32.md) (clases 32-01 a 32-36). Muchos conflictos civiles se resuelven por acuerdo o arbitraje.
+   Clases clave: [32-03 · Conciliación judicial](../curriculum/modulos/modulo-32.md), [32-08 · Arbitraje: concepto y clases](../curriculum/modulos/modulo-32.md), [32-12 · Recursos y cumplimiento del laudo](../curriculum/modulos/modulo-32.md)
 
 ### Ampliación
 
-- [Módulo 30 — Función notarial, registral y fe pública](../curriculum/modulos/modulo-30.md): inscripciones y fe pública en operaciones sobre inmuebles.
-- [Módulo 76 — Teoría y estrategia de la prueba](../curriculum/modulos/modulo-76.md): estrategia de la prueba para tus demandas y contestaciones.
-- [Módulo 75 — Oratoria, alegatos e interrogatorios](../curriculum/modulos/modulo-75.md): alegatos y audiencias.
-- [Módulo 83 — Clínica jurídica y expedientes integrales](../curriculum/modulos/modulo-83.md): clínica jurídica con expedientes integrales.
+- [Módulo 33 — Función notarial, registral y fe pública](../curriculum/modulos/modulo-33.md): inscripciones y fe pública en operaciones sobre inmuebles.
+- [Módulo 80 — Teoría y estrategia de la prueba](../curriculum/modulos/modulo-80.md): estrategia de la prueba para tus demandas y contestaciones.
+- [Módulo 79 — Oratoria, alegatos e interrogatorios](../curriculum/modulos/modulo-79.md): alegatos y audiencias.
+- [Módulo 87 — Clínica jurídica y expedientes integrales](../curriculum/modulos/modulo-87.md): clínica jurídica con expedientes integrales.
+- [Módulo 29 — Derecho procesal orgánico: jurisdicción, competencia y tribunales](../curriculum/modulos/modulo-29.md) (complementario): El mapa del poder de juzgar: jurisdicción, competencia, clases de tribunales, integración, subrogación, auxiliares y gobierno judicial.
+- [Módulo 51 — Derecho comercial: parte general y títulos de crédito](../curriculum/modulos/modulo-51.md) (complementario): La puerta del Derecho comercial: acto de comercio, comerciante, empresa, establecimiento, registro, auxiliares y títulos de crédito.
 
 ### Práctica
 
@@ -127,8 +129,8 @@ Las vías habituales son el ejercicio independiente, estudios jurídicos, áreas
 
 ## 🚀 Siguientes pasos
 
-1. Completa la base común: módulos 01, 08, 09 y 78.
-2. Estudia 17, 18 y 19 antes de pasar a contratos y responsabilidad.
+1. Completa la base común: módulos 01, 08, 09 y 82.
+2. Estudia 20, 21 y 22 antes de pasar a contratos y responsabilidad.
 3. Haz fichas de norma y de sentencia de lo que leas.
 4. Redacta una demanda ficticia con el Laboratorio 4 y revísala contra la rúbrica.
 5. Practica una negociación y una conciliación con un compañero.

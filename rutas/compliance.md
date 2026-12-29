@@ -3,9 +3,9 @@
 
 # ✅ Compliance y derecho penal económico
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -59,25 +59,26 @@ El programa te da método y casos ficticios. **No** te da experiencia investigan
 
 ## 🗺️ Tu ruta en el programa
 
-Base común: todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md), [09](../curriculum/modulos/modulo-09.md) y [78](../curriculum/modulos/modulo-78.md) (pensamiento jurídico, investigación y citación, fuentes chilenas y vigencia, ética profesional). Luego, en orden numérico:
+Base común: todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md), [09](../curriculum/modulos/modulo-09.md) y [82](../curriculum/modulos/modulo-82.md) (pensamiento jurídico, investigación y citación, fuentes chilenas y vigencia, ética profesional). Luego, en orden numérico:
 
-1. 📚 [**Módulo 42 — Delitos económicos, corrupción, lavado de activos y compliance**](../curriculum/modulos/modulo-42.md) (clases 42-01 a 42-34). Es el núcleo: delitos económicos, corrupción, lavado y programas de cumplimiento.
-   Clases clave: [42-01 · Concepto y bien jurídico del derecho penal económico](../curriculum/modulos/modulo-42.md), [42-12 · Corrupción pública y privada](../curriculum/modulos/modulo-42.md), [42-19 · Programas de cumplimiento y compliance](../curriculum/modulos/modulo-42.md)
-1. 📚 [**Módulo 43 — Ciberdelitos, OSINT y forensia digital**](../curriculum/modulos/modulo-43.md) (clases 43-01 a 43-24). Evidencia digital y límites legales de la investigación en fuentes abiertas.
-   Clases clave: [43-09 · Evidencia digital y su admisibilidad](../curriculum/modulos/modulo-43.md), [43-13 · Ética, límites y legalidad de la investigación en fuentes abiertas](../curriculum/modulos/modulo-43.md), [43-22 · Laboratorio adversarial: errores, sesgos y trampas de IA](../curriculum/modulos/modulo-43.md)
-1. 📚 [**Módulo 54 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-54.md) (clases 54-01 a 54-15). Entender controles contables y auditoría para detectar anomalías.
-   Clases clave: [54-05 · Auditoría externa y control interno](../curriculum/modulos/modulo-54.md), [54-11 · Informe pericial: contenido y valoración probatoria](../curriculum/modulos/modulo-54.md), [54-13 · Laboratorio adversarial: errores, sesgos y trampas de IA](../curriculum/modulos/modulo-54.md)
-1. 📚 [**Módulo 55 — Banca, mercado de valores y fintech**](../curriculum/modulos/modulo-55.md) (clases 55-01 a 55-21). Prevención de lavado y abuso de mercado en banca y valores.
-   Clases clave: [55-12 · Información privilegiada y manipulación de mercado](../curriculum/modulos/modulo-55.md), [55-14 · Prevención de lavado de activos y financiamiento del terrorismo](../curriculum/modulos/modulo-55.md), [55-19 · Laboratorio adversarial: errores, sesgos y trampas de IA](../curriculum/modulos/modulo-55.md)
-1. 📚 [**Módulo 81 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica**](../curriculum/modulos/modulo-81.md) (clases 81-01 a 81-33). IA, datos y ciberseguridad aplicados al cumplimiento.
-   Clases clave: [81-07 · Alucinaciones de la IA y citas inexistentes](../curriculum/modulos/modulo-81.md), [81-14 · Delitos informáticos y respuesta a incidentes](../curriculum/modulos/modulo-81.md), [81-31 · Laboratorio adversarial: errores, sesgos y trampas de IA](../curriculum/modulos/modulo-81.md)
+1. 📚 [**Módulo 45 — Delitos económicos, corrupción, lavado de activos y compliance**](../curriculum/modulos/modulo-45.md) (clases 45-01 a 45-34). Es el núcleo: delitos económicos, corrupción, lavado y programas de cumplimiento.
+   Clases clave: [45-01 · Concepto y bien jurídico del derecho penal económico](../curriculum/modulos/modulo-45.md), [45-12 · Corrupción pública y privada](../curriculum/modulos/modulo-45.md), [45-19 · Programas de cumplimiento y compliance](../curriculum/modulos/modulo-45.md)
+1. 📚 [**Módulo 46 — Ciberdelitos, OSINT y forensia digital**](../curriculum/modulos/modulo-46.md) (clases 46-01 a 46-24). Evidencia digital y límites legales de la investigación en fuentes abiertas.
+   Clases clave: [46-09 · Evidencia digital y su admisibilidad](../curriculum/modulos/modulo-46.md), [46-13 · Ética, límites y legalidad de la investigación en fuentes abiertas](../curriculum/modulos/modulo-46.md), [46-22 · Laboratorio adversarial: errores, sesgos y trampas de IA](../curriculum/modulos/modulo-46.md)
+1. 📚 [**Módulo 58 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-58.md) (clases 58-01 a 58-15). Entender controles contables y auditoría para detectar anomalías.
+   Clases clave: [58-05 · Auditoría externa y control interno](../curriculum/modulos/modulo-58.md), [58-11 · Informe pericial: contenido y valoración probatoria](../curriculum/modulos/modulo-58.md), [58-13 · Laboratorio adversarial: errores, sesgos y trampas de IA](../curriculum/modulos/modulo-58.md)
+1. 📚 [**Módulo 59 — Banca, mercado de valores y fintech**](../curriculum/modulos/modulo-59.md) (clases 59-01 a 59-22). Prevención de lavado y abuso de mercado en banca y valores.
+   Clases clave: [59-12 · Información privilegiada y manipulación de mercado](../curriculum/modulos/modulo-59.md), [59-14 · Prevención de lavado de activos y financiamiento del terrorismo](../curriculum/modulos/modulo-59.md), [59-20 · Laboratorio adversarial: errores, sesgos y trampas de IA](../curriculum/modulos/modulo-59.md)
+1. 📚 [**Módulo 85 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica**](../curriculum/modulos/modulo-85.md) (clases 85-01 a 85-35). IA, datos y ciberseguridad aplicados al cumplimiento.
+   Clases clave: [85-07 · Alucinaciones de la IA y citas inexistentes](../curriculum/modulos/modulo-85.md), [85-14 · Delitos informáticos y respuesta a incidentes](../curriculum/modulos/modulo-85.md), [85-33 · Laboratorio adversarial: errores, sesgos y trampas de IA](../curriculum/modulos/modulo-85.md)
 
 ### Ampliación
 
-- [Módulo 48 — Sociedades y gobierno corporativo](../curriculum/modulos/modulo-48.md): gobierno corporativo y responsabilidad penal de la persona jurídica.
-- [Módulo 17 — Transparencia, datos personales y gobierno abierto](../curriculum/modulos/modulo-17.md): datos personales y transparencia.
-- [Módulo 15 — Derecho administrativo sancionador y responsabilidad del Estado](../curriculum/modulos/modulo-15.md): potestad sancionadora.
-- [Módulo 76 — Teoría y estrategia de la prueba](../curriculum/modulos/modulo-76.md): prueba en investigaciones internas.
+- [Módulo 52 — Sociedades y gobierno corporativo](../curriculum/modulos/modulo-52.md): gobierno corporativo y responsabilidad penal de la persona jurídica.
+- [Módulo 18 — Transparencia, datos personales y gobierno abierto](../curriculum/modulos/modulo-18.md): datos personales y transparencia.
+- [Módulo 16 — Derecho administrativo sancionador y responsabilidad del Estado](../curriculum/modulos/modulo-16.md): potestad sancionadora.
+- [Módulo 80 — Teoría y estrategia de la prueba](../curriculum/modulos/modulo-80.md): prueba en investigaciones internas.
+- [Módulo 19 — Derecho económico: orden público económico, Banco Central y regulación](../curriculum/modulos/modulo-19.md) (complementario): Las reglas de la economía vistas desde el Derecho: libertad económica, Estado empresario, Banco Central, regulación de servicios y control de reguladores.
 
 ### Práctica
 
@@ -118,11 +119,11 @@ Las vías habituales son áreas de cumplimiento de empresas, asesoría externa y
 
 ## 🚀 Siguientes pasos
 
-1. Completa la base común: módulos 01, 08, 09 y 78.
-2. Estudia el módulo 42 con la normativa vigente verificada.
+1. Completa la base común: módulos 01, 08, 09 y 82.
+2. Estudia el módulo 45 con la normativa vigente verificada.
 3. Arma una matriz de riesgos con el Laboratorio 14.
 4. Practica una investigación patrimonial ficticia en el Laboratorio 16.
-5. Revisa el módulo 81 para el uso responsable de IA y datos.
+5. Revisa el módulo 85 para el uso responsable de IA y datos.
 6. Verifica las exigencias vigentes del sector donde quieres trabajar.
 
 ---

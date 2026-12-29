@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 34 · Proceso penal: etapas y garantías
+# Módulo 34 · Ley penal y teoría del delito
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,200 +16,178 @@
 
 ![Módulo 34](../../assets/modulos/modulo-34.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 35 clases (32 de contenido y 3 de cierre) · Clases 34-01–34-35 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 29 clases (26 de contenido y 3 de cierre) · Clases 34-01–34-29 · Jurisdicción principal: Chile
 
 [← Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 35 →](modulo-35.md)
 
 ## 🎯 Objetivo
 
-Dominar las etapas del proceso penal chileno, sus actores y las garantías del debido proceso.
+Comprender los principios, la estructura del delito y las formas de intervención para analizar casos penales con método.
 
 ## 📖 De qué trata
 
-Estudia las etapas del proceso penal, desde la denuncia hasta el juicio oral y los procedimientos especiales. Cubre cautelares, salidas alternativas, prueba ilícita y el mapa de audiencias. Sirve para saber en qué etapa está un caso y qué garantías protegen a cada persona.
+Presenta los fundamentos del Derecho penal: su función y límites, el principio de legalidad, la vigencia de la ley penal y la teoría del delito paso a paso, hasta la autoría, la participación y el concurso. Sirve para analizar si una conducta constituye delito y quién responde.
 
-Este módulo recorre el proceso penal chileno como un camino con estaciones. Parte con una pregunta de historia: por qué el país cambió un sistema escrito y reservado por uno acusatorio, con audiencias orales y públicas, y qué ganó la persona imputada con ese cambio. También distingue las clases de acción penal: pública, privada y la figura «mixta» que menciona el título de la clase, cuya existencia y alcance se confirman en la fuente oficial al desarrollarla. Desde ahí presenta los principios del sistema acusatorio, el debido proceso, la presunción de inocencia, la competencia del juez de garantía y los sujetos que intervienen, para que el lector sepa quién es quién antes de seguir el expediente.
+Este módulo es la base de todo el Derecho penal. Parte con la función y los fines del derecho penal y con el principio de legalidad y sus garantías: no hay delito ni pena sin ley previa, escrita y estricta. Se estudian la ley penal en el tiempo y en el espacio, la extradición y los límites a la facultad de castigar.
 
-La segunda parte sigue el orden real de un caso FICTICIO. Se inicia con una denuncia o una querella, se investiga, se formaliza, se discuten medidas cautelares como la prisión preventiva y sus alternativas, se controla la detención y se ofrecen salidas como la suspensión condicional o los acuerdos reparatorios. Luego viene el cierre de la investigación, la acusación, la preparación del juicio oral, la exclusión de prueba ilícita y el juicio mismo.
+El núcleo es la teoría del delito: el concepto analítico de delito y las escuelas dogmáticas, y luego cada categoría por separado: la conducta o acción, la tipicidad (con dolo, culpa y error de tipo), la antijuridicidad y sus causas de justificación (legítima defensa, estado de necesidad), y la culpabilidad con su imputabilidad y el error de prohibición.
 
-La tercera parte muestra que no todo caso termina en un juicio oral largo: el procedimiento simplificado, el monitorio, el abreviado, el de acción penal privada y los juzgados de policía local son carriles distintos, cada uno con su propio ritmo. La clase que menciona la justicia vecinal se desarrolla verificando en la fuente oficial qué existe hoy en vigor y qué es todavía proyecto, sin darlo por establecido. El módulo cierra con un mapa de todas las audiencias y su secuencia, para ubicar en qué etapa está un caso y qué garantías protegen a cada persona en ese momento.
-
-Para quien estudia, el provecho es doble. Puede leer una causa penal sin perderse y puede detectar dónde una actuación se aparta del camino previsto. Las clases están planificadas: explican y comparan, y cada regla concreta se verifica en la fuente oficial al desarrollar la clase.
+Se agregan temas que completan la figura: el iter criminis (de la preparación a la consumación), la autoría y participación, el concurso de delitos y de leyes, la responsabilidad penal de las personas jurídicas, los delitos de omisión, de peligro y de resultado, y las normas penales en blanco, que remiten a otra norma para completar el tipo y plantean el límite frente a la analogía. Es un módulo de lógica ordenada: sirve para analizar cualquier hecho y decidir si hay delito y quién responde. Todos los casos son FICTICIOS.
 
 ![Recorrido de las clases del módulo 34](../../assets/modulos/modulo-34-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo es la puerta del proceso penal y su único prerrequisito es Ley penal y teoría del delito. Sin saber qué es un delito y qué garantías limitan al Estado, las etapas del proceso se memorizan sin entenderse. Por eso queda después de ese módulo y antes de todo lo que es práctica procesal.
+No tiene prerrequisitos formales, aunque se beneficia de lo visto en Introducción al Derecho (legalidad, interpretación, fuentes) y en Lógica y argumentación. Abre un bloque distinto, el de Derecho penal, investigación y forense.
 
-Dialoga con los módulos siguientes del bloque. Litigación penal y juicio oral toma las audiencias que aquí se describen y enseña a intervenir en ellas. Ministerio Público, defensa, querellante y víctima profundiza a los sujetos que aquí solo se presentan. Policías e investigación criminal explica cómo se produce la prueba que luego se discute en la audiencia de exclusión. Crimen organizado y Responsabilidad penal adolescente y ejecución de penas también parten de las etapas que este módulo ordena.
-
-También es el punto donde las garantías estudiadas en los módulos de derecho público, como el derecho a defensa, el plazo razonable, el juez imparcial y el control judicial de la libertad, se vuelven pasos concretos de un procedimiento.
+Es el cimiento de Penas y consecuencias jurídicas del delito, de Derecho penal especial (donde se aplican las categorías a delitos concretos) y de los módulos de procesal penal, litigación y delitos económicos. Por eso se estudia primero, antes de ver cualquier delito o proceso.
 
 ## 🧰 Antes de empezar
 
-Conviene llegar con claridad sobre tres ideas del módulo anterior de teoría del delito: tipicidad, culpabilidad y la diferencia entre delito y pena. No se necesita saber litigar ni haber pisado un tribunal, y tampoco hace falta memorizar plazos: en este módulo se aprende el orden de las etapas y la lógica de cada una.
+No requiere conocimientos previos de Derecho penal. Sí exige una mente ordenada: cada categoría tiene sus preguntas, y se responde en orden. Conviene tener una plantilla de análisis a mano y completarla en cada ejercicio.
 
-Un hábito útil es dibujar la línea del tiempo de un caso FICTICIO a medida que avanzas: denuncia, investigación, formalización, cautelares, cierre, acusación, juicio. Cada vez que aparezca una audiencia nueva, ubícala en esa línea y anota quién pide qué y quién decide. Cuando una clase dependa de una regla exacta de plazo o de requisito, anótala como pendiente y verifícala en la fuente oficial antes de usarla.
+Los casos son FICTICIOS y no describen hechos reales. Se tratan con la serenidad que exige la materia, evitando detalles sensacionalistas. Cuando un tema depende de una regla concreta, el texto vigente se verifica en la fuente oficial al desarrollar cada clase.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-34-01"></a>
-- **34-01 · Evolución del proceso penal chileno y la reforma procesal** — Recorre cómo se pasó de un proceso escrito y reservado a uno oral y público, y qué problemas buscó resolver esa reforma. Sirve para entender por qué las reglas actuales son como son.  
-  <sub>[← 33-40](modulo-33.md#clase-33-40) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-02 →](#clase-34-02)</sub>
+- **34-01 · Función y fines del derecho penal** — Explica para qué existe el derecho penal y qué fines persigue, y por qué se lo considera la última herramienta del Estado. Sirve para entender por qué no todo conflicto debe terminar en una sanción penal.  
+  <sub>[← 33-18](modulo-33.md#clase-33-18) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-02 →](#clase-34-02)</sub>
 <a id="clase-34-02"></a>
-- **34-02 · Principios del sistema acusatorio** — Presenta las ideas que organizan el proceso penal acusatorio, como separar a quien investiga de quien juzga, la oralidad y la contradicción. Sirve para comprender por qué cada actor tiene un rol distinto.  
+- **34-02 · Principios limitadores del ius puniendi** — Presenta los límites que debe respetar el Estado cuando castiga, como la proporcionalidad, la última ratio y la dignidad de la persona. Sirve para evaluar si una respuesta penal es excesiva.  
   <sub>[← 34-01](#clase-34-01) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-03 →](#clase-34-03)</sub>
 <a id="clase-34-03"></a>
-- **34-03 · Debido proceso y presunción de inocencia** — Explica qué protege el debido proceso en el proceso penal y qué significa tratar a una persona como inocente mientras no haya sentencia. Sirve para evaluar si una actuación respeta las garantías.  
+- **34-03 · Principio de legalidad y sus garantías** — Enseña qué exige el principio de legalidad: que la conducta y su sanción estén descritas en una ley previa, escrita y precisa. Sirve para detectar castigos que no tienen base legal.  
   <sub>[← 34-02](#clase-34-02) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-04 →](#clase-34-04)</sub>
 <a id="clase-34-04"></a>
-- **34-04 · Competencia penal y jueces de garantía** — Estudia qué tribunales conocen un caso penal y qué hace el juez de garantía, que vela por los derechos de las personas durante la investigación. Sirve para saber ante quién se plantea cada petición.  
+- **34-04 · Ley penal en el tiempo y retroactividad favorable** — Explica qué ley se aplica cuando cambia entre el hecho y el juicio, y por qué una ley posterior más favorable puede beneficiar a quien ya cometió el hecho. Sirve para resolver casos con normas que se modifican.  
   <sub>[← 34-03](#clase-34-03) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-05 →](#clase-34-05)</sub>
 <a id="clase-34-05"></a>
-- **34-05 · Sujetos procesales y sus roles** — Presenta quiénes intervienen en el proceso (fiscal, imputado, defensor, víctima, querellante, tribunal) y qué papel cumple cada uno. Sirve para identificar con quién se debe actuar en cada etapa.  
+- **34-05 · Ley penal en el espacio y extradición** — Estudia hasta dónde llega la ley penal chilena cuando el hecho ocurre en parte o del todo fuera del país, y qué es la extradición entre Estados. Sirve para ubicar qué tribunal y qué país pueden actuar.  
   <sub>[← 34-04](#clase-34-04) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-06 →](#clase-34-06)</sub>
 <a id="clase-34-06"></a>
-- **34-06 · Acción penal pública, privada y mixta** — Compara las clases de acción penal según quién puede ejercerla (el Ministerio Público, la víctima o ambos, según el delito) y qué efecto tiene cada una. La denominación exacta, incluida la «mixta» del título, se verifica en la fuente oficial al desarrollar la clase.  
+- **34-06 · Interpretación de la ley penal y analogía** — Enseña cómo se interpreta una norma penal y por qué la analogía que perjudica a la persona está prohibida. Sirve para distinguir una interpretación válida de una ampliación indebida del delito.  
   <sub>[← 34-05](#clase-34-05) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-07 →](#clase-34-07)</sub>
 <a id="clase-34-07"></a>
-- **34-07 · Inicio del procedimiento: denuncia y querella** — Explica cómo llega un hecho al sistema, por denuncia de cualquier persona o por querella de quien quiere ser parte. Sirve para entender qué cambia entre avisar de un delito y litigar como querellante.  
+- **34-07 · Concepto analítico de delito y escuelas dogmáticas** — Presenta los pasos con que se analiza un delito (conducta, tipicidad, antijuridicidad y culpabilidad) y cómo las escuelas dogmáticas los ordenan de distinta manera. Sirve para tener un método de análisis de casos.  
   <sub>[← 34-06](#clase-34-06) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-08 →](#clase-34-08)</sub>
 <a id="clase-34-08"></a>
-- **34-08 · Investigación formalizada y desformalizada** — Compara una investigación que ya se comunicó al imputado con la que todavía se lleva sin comunicarlo, y qué consecuencias tiene para su defensa. Sirve para saber en qué momento se conocen los antecedentes.  
+- **34-08 · La conducta: acción, omisión y voluntad** — Explica qué conductas importan al derecho penal y por qué los pensamientos, los reflejos o la fuerza irresistible no cuentan como acción. Incluye cuándo no hacer algo equivale a una conducta penal.  
   <sub>[← 34-07](#clase-34-07) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-09 →](#clase-34-09)</sub>
 <a id="clase-34-09"></a>
-- **34-09 · Principio de oportunidad y facultad de no investigar** — Estudia cuándo el fiscal puede decidir no seguir una investigación y qué controles existen sobre esa decisión. Sirve para entender por qué no todo hecho denunciado llega a juicio.  
+- **34-09 · Tipicidad: elementos objetivos y subjetivos del tipo** — Enseña a separar lo que el tipo penal describe (autor, acción, resultado, objeto) de lo que la persona sabía y quería. Sirve para comprobar si un hecho calza con la descripción legal.  
   <sub>[← 34-08](#clase-34-08) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-10 →](#clase-34-10)</sub>
 <a id="clase-34-10"></a>
-- **34-10 · Formalización de la investigación** — Explica el acto en que el fiscal comunica al imputado, ante el juez, que lo investiga por un delito, y qué efectos produce. Sirve para distinguir formalizar de acusar y de condenar.  
+- **34-10 · Causalidad e imputación objetiva** — Estudia cuándo un resultado puede atribuirse a una conducta: primero el vínculo causal y luego el riesgo jurídicamente relevante creado. Sirve para no culpar a alguien por resultados que no le son atribuibles.  
   <sub>[← 34-09](#clase-34-09) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-11 →](#clase-34-11)</sub>
 <a id="clase-34-11"></a>
-- **34-11 · Medidas cautelares personales** — Presenta qué son las medidas que limitan la libertad de la persona durante el proceso, para qué se usan y qué las justifica. Sirve para entender por qué deben ser excepcionales y proporcionales.  
+- **34-11 · Dolo: clases y prueba** — Explica qué es actuar con dolo, es decir, conociendo y queriendo el hecho, y cuáles son sus clases. Enseña cómo se infiere desde lo que la persona hizo y dijo, porque la mente no se ve.  
   <sub>[← 34-10](#clase-34-10) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-12 →](#clase-34-12)</sub>
 <a id="clase-34-12"></a>
-- **34-12 · Medidas cautelares personales distintas de la prisión preventiva** — Estudia las cautelares menos gravosas que la cárcel, como el arresto domiciliario o la firma periódica. Sirve para ver que la prisión preventiva no es la única opción del tribunal.  
+- **34-12 · Culpa o imprudencia y cuasidelito** — Compara la culpa o imprudencia (infringir un deber de cuidado sin querer el daño) con el dolo, y explica el cuasidelito. Sirve para entender por qué un accidente puede ser o no punible.  
   <sub>[← 34-11](#clase-34-11) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-13 →](#clase-34-13)</sub>
 <a id="clase-34-13"></a>
-- **34-13 · Prisión preventiva y sus requisitos** — Explica qué debe demostrar el fiscal para que el juez ordene que una persona espere el juicio en prisión. Sirve para analizar si una petición de prisión preventiva cumple los requisitos.  
+- **34-13 · Error de tipo y error de prohibición** — Compara el error sobre los elementos del hecho con el error sobre si la conducta está prohibida y explica qué efecto tiene cada uno. Sirve para saber cuándo desconocer algo elimina o rebaja la responsabilidad.  
   <sub>[← 34-12](#clase-34-12) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-14 →](#clase-34-14)</sub>
 <a id="clase-34-14"></a>
-- **34-14 · Audiencia de revisión, sustitución y apelación de cautelares** — Estudia cómo se pide que una cautelar se cambie, termine o se revise cuando cambian las circunstancias, y cómo se reclama una decisión ante un tribunal superior. Sirve para entender que estas decisiones no son definitivas.  
+- **34-14 · Antijuridicidad y causas de justificación** — Explica qué significa que una conducta típica sea contraria a Derecho y cómo las causas de justificación la vuelven permitida. Sirve para entender la lógica común de todas ellas antes de verlas una por una.  
   <sub>[← 34-13](#clase-34-13) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-15 →](#clase-34-15)</sub>
 <a id="clase-34-15"></a>
-- **34-15 · Medidas cautelares reales** — Presenta las medidas que recaen sobre bienes, como inmovilizar o asegurar objetos o dinero, para evitar que se pierdan. Sirve para distinguirlas de las medidas que afectan a la persona.  
+- **34-15 · Legítima defensa y estado de necesidad** — Estudia los requisitos de la legítima defensa y del estado de necesidad, y cómo se diferencian: una responde a una agresión, la otra a un peligro. Sirve para evaluar con rigor casos de reacción frente a un riesgo.  
   <sub>[← 34-14](#clase-34-14) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-16 →](#clase-34-16)</sub>
 <a id="clase-34-16"></a>
-- **34-16 · Detención y control de detención** — Explica cuándo se puede detener a una persona y cómo el juez controla que la detención haya sido legal. Sirve para identificar los derechos de quien es detenido; los plazos se verifican en la fuente oficial.  
+- **34-16 · Cumplimiento de un deber y ejercicio legítimo de un derecho** — Explica cuándo obrar en cumplimiento de un deber o en ejercicio de un derecho deja de ser delito, y dónde están sus límites. Sirve para analizar, por ejemplo, la actuación de funcionarios, siempre con casos FICTICIO.  
   <sub>[← 34-15](#clase-34-15) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-17 →](#clase-34-17)</sub>
 <a id="clase-34-17"></a>
-- **34-17 · Acción de amparo ante el juez de garantía** — Estudia la acción con que una persona detenida o amenazada en su libertad pide al juez que revise la legalidad de su situación. Sirve para conocer una herramienta rápida de defensa de la libertad.  
+- **34-17 · Culpabilidad e imputabilidad** — Enseña qué es el reproche personal al autor y qué condiciones lo hacen posible, como la capacidad de comprender y de decidir. Sirve para entender por qué algunas personas no pueden ser penadas por un hecho típico.  
   <sub>[← 34-16](#clase-34-16) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-18 →](#clase-34-18)</sub>
 <a id="clase-34-18"></a>
-- **34-18 · Salidas alternativas: suspensión condicional del procedimiento** — Explica cómo un caso puede terminar sin juicio cuando la persona cumple condiciones durante un tiempo. Sirve para entender qué gana el imputado y qué se compromete a hacer.  
+- **34-18 · Exigibilidad de otra conducta y causales de exculpación** — Estudia los casos en que, aunque el hecho sea típico y antijurídico, no se puede exigir a la persona otra conducta, como en ciertas situaciones de miedo insuperable. Sirve para distinguir exculpar de justificar.  
   <sub>[← 34-17](#clase-34-17) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-19 →](#clase-34-19)</sub>
 <a id="clase-34-19"></a>
-- **34-19 · Acuerdos reparatorios** — Presenta los acuerdos entre imputado y víctima para reparar el daño y terminar el caso, y en qué clase de delitos caben. Sirve para entender una salida que depende de la voluntad de la víctima.  
+- **34-19 · Iter criminis: tentativa y delito frustrado** — Explica las etapas de un delito desde la idea hasta su consumación, y cómo el castigo varía entre tentativa, delito frustrado y delito consumado. Sirve para saber desde cuándo interviene el derecho penal.  
   <sub>[← 34-18](#clase-34-18) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-20 →](#clase-34-20)</sub>
 <a id="clase-34-20"></a>
-- **34-20 · Salidas alternativas: condiciones, incumplimiento y revocación** — Estudia qué ocurre si la persona no cumple las condiciones de una salida alternativa y cómo se revoca. Sirve para comprender que estas salidas tienen consecuencias si se incumplen.  
+- **34-20 · Desistimiento y actos preparatorios** — Estudia cuándo los actos preparatorios no se castigan y cuándo la ley los sanciona de forma excepcional, y qué efecto tiene que la persona abandone voluntariamente el intento. Sirve para ubicar el límite de la intervención penal.  
   <sub>[← 34-19](#clase-34-19) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-21 →](#clase-34-21)</sub>
 <a id="clase-34-21"></a>
-- **34-21 · Cierre de la investigación y decisiones del fiscal** — Explica qué decisiones puede tomar el fiscal al terminar de investigar: acusar, pedir sobreseimiento o no perseverar. Sirve para ver el punto en que se define si hay juicio.  
+- **34-21 · Autoría, coautoría y autoría mediata** — Distingue a quien realiza el hecho, a quienes lo realizan juntos y a quien se vale de otra persona como instrumento. Sirve para atribuir responsabilidad principal en hechos con varias personas.  
   <sub>[← 34-20](#clase-34-20) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-22 →](#clase-34-22)</sub>
 <a id="clase-34-22"></a>
-- **34-22 · Sobreseimiento y su impugnación** — Presenta cuándo el tribunal pone fin al proceso sin condena por razones jurídicas y cómo se puede reclamar esa decisión. Sirve para distinguir el sobreseimiento de la absolución.  
+- **34-22 · Participación: inducción, cooperación y encubrimiento** — Estudia las formas de participar en un hecho ajeno, como inducir, cooperar o encubrir, y por qué se distinguen de la autoría. Sirve para medir el grado de responsabilidad de cada interviniente.  
   <sub>[← 34-21](#clase-34-21) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-23 →](#clase-34-23)</sub>
 <a id="clase-34-23"></a>
-- **34-23 · Acusación y audiencia de preparación del juicio oral** — Estudia el escrito que fija lo que se acusa y la audiencia en que se ordena la prueba que irá a juicio. Sirve para entender por qué el juicio se prepara antes de comenzar.  
+- **34-23 · Concurso de delitos y concurso aparente de leyes** — Explica qué ocurre cuando un hecho o varios hechos pueden encajar en más de una norma penal. Enseña a decidir si hay uno o varios delitos y cuántas penas se consideran, sin sancionar dos veces lo mismo.  
   <sub>[← 34-22](#clase-34-22) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-24 →](#clase-34-24)</sub>
 <a id="clase-34-24"></a>
-- **34-24 · Exclusión de prueba y prueba ilícita** — Explica cuándo el juez debe dejar fuera una prueba por haberse obtenido con violación de garantías y qué efecto tiene esa exclusión en el caso. Sirve para evaluar la validez de una prueba.  
+- **34-24 · Responsabilidad penal de las personas jurídicas** — Presenta cuándo una empresa u otra persona jurídica puede responder penalmente y por qué delitos, con ejemplos FICTICIO. Sirve para comprender la responsabilidad de la organización y no solo la de sus integrantes; el catálogo exacto se verifica en la fuente oficial.  
   <sub>[← 34-23](#clase-34-23) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-25 →](#clase-34-25)</sub>
 <a id="clase-34-25"></a>
-- **34-25 · Audiencia de juicio oral: desarrollo y reglas de dirección** — Describe el orden de las actuaciones del juicio oral y cómo el tribunal lo dirige, para que cada parte pueda hablar y probar. Sirve para seguir lo que ocurre en la sala, de la apertura al veredicto.  
+- **34-25 · Delitos de omisión, de peligro y de resultado: clasificación** — Clasifica los delitos según se castigue no hacer algo, poner en riesgo o producir un daño efectivo, y explica por qué esa clasificación cambia la prueba. Sirve para elegir las preguntas correctas al analizar un caso.  
   <sub>[← 34-24](#clase-34-24) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-26 →](#clase-34-26)</sub>
 <a id="clase-34-26"></a>
-- **34-26 · Procedimiento simplificado y monitorio** — Compara los procedimientos más breves para delitos de menor gravedad, que reducen etapas, con el juicio ordinario. Sirve para saber en qué casos el proceso es más rápido y qué se sacrifica.  
+- **34-26 · Normas penales en blanco, remisiones y completación de tipos: límites frente a la analogía** — Estudia las normas penales que dejan parte de la descripción a otra norma de menor rango o a otra regulación, y los límites que impone la legalidad. Sirve para saber cuándo esa remisión es admisible y cuándo se acerca a la analogía prohibida.  
   <sub>[← 34-25](#clase-34-25) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-27 →](#clase-34-27)</sub>
 <a id="clase-34-27"></a>
-- **34-27 · Juzgados de policía local y justicia vecinal** — Presenta los juzgados de policía local, que conocen infracciones menores, y deja para verificar en la fuente oficial qué existe hoy como justicia vecinal y si es un procedimiento penal o solo un proyecto. Sirve para no confundir estos tribunales con el proceso penal general.  
+- **34-27 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 34-26](#clase-34-26) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-28 →](#clase-34-28)</sub>
 <a id="clase-34-28"></a>
-- **34-28 · Procedimiento abreviado** — Explica el procedimiento en que el imputado acepta los hechos y acuerda con el fiscal que se discuta solo la pena, sin juicio oral. Sirve para entender qué renuncia y qué obtiene a cambio.  
+- **34-28 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 34-27](#clase-34-27) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-29 →](#clase-34-29)</sub>
 <a id="clase-34-29"></a>
-- **34-29 · Procedimiento por delito de acción penal privada** — Estudia el procedimiento de los delitos en que solo la víctima puede acusar, por lo que ella debe llevar el caso sin fiscal. Sirve para ver cómo cambia el rol de las partes.  
-  <sub>[← 34-28](#clase-34-28) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-30 →](#clase-34-30)</sub>
-<a id="clase-34-30"></a>
-- **34-30 · Mapa de las audiencias del proceso penal chileno y su secuencia** — Entrega una visión ordenada de todas las audiencias del proceso, de la primera a la última, y de cuál sigue a cuál. Sirve para ubicar en qué punto está un caso y qué se discute.  
-  <sub>[← 34-29](#clase-34-29) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-31 →](#clase-34-31)</sub>
-<a id="clase-34-31"></a>
-- **34-31 · Audiencia de debate sobre exclusión de prueba y convenciones probatorias** — Prepara para la audiencia en que se discute qué pruebas quedan fuera y qué hechos las partes dan por acordados. Sirve para entender cómo se acota el juicio y se ahorra prueba.  
-  <sub>[← 34-30](#clase-34-30) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-32 →](#clase-34-32)</sub>
-<a id="clase-34-32"></a>
-- **34-32 · Comunicación de la sentencia y audiencia de determinación de pena en el juicio oral** — Explica cómo se comunica la decisión del tribunal y por qué la pena se discute en una audiencia separada. Sirve para seguir el cierre del juicio oral.  
-  <sub>[← 34-31](#clase-34-31) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-33 →](#clase-34-33)</sub>
-<a id="clase-34-33"></a>
-- **34-33 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 34-32](#clase-34-32) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-34 →](#clase-34-34)</sub>
-<a id="clase-34-34"></a>
-- **34-34 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 34-33](#clase-34-33) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [34-35 →](#clase-34-35)</sub>
-<a id="clase-34-35"></a>
-- **34-35 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 34-34](#clase-34-34) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [35-01 →](modulo-35.md#clase-35-01)</sub>
+- **34-29 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 34-28](#clase-34-28) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [35-01 →](modulo-35.md#clase-35-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Garantía frente al poder de persecución
+### Principio de legalidad
 
-Imagina que el Estado es un vigilante con linterna: puede iluminar a una persona sospechosa, pero solo si un juez independiente lo autoriza y solo hasta donde sea necesario. El debido proceso y la presunción de inocencia son las reglas de esa linterna. En un caso FICTICIO, una fiscal pide ingresar a una bodega: sin control del juez de garantía, la diligencia puede terminar anulada.
+No hay delito ni pena sin ley previa, escrita y estricta. Es una garantía frente al poder del Estado: nadie puede ser castigado por algo que no estaba claramente descrito antes.
 
-### Etapas con un juez que controla
+### Estructura del delito
 
-El proceso se divide en investigación, etapa intermedia y juicio oral, y cada una tiene un juez distinto o una función distinta. El juez de garantía cuida los derechos mientras se investiga; el tribunal de juicio oral decide si hay condena. Separar roles evita que quien conoció todos los antecedentes de la investigación sea también quien decide la culpabilidad.
+Un hecho es delito si es típico (encaja en la descripción legal), antijurídico (no está justificado) y culpable (se puede reprochar a su autor). Es como pasar por tres puertas sucesivas.
 
-### Medidas cautelares: excepción y no castigo
+### Dolo y culpa
 
-Una medida cautelar no es una pena anticipada. La prisión preventiva busca asegurar que el proceso pueda seguir, y por eso exige fundamentos y revisión periódica. Piensa en una persona FICTICIA imputada por un robo: el juez evalúa primero medidas menos gravosas, como firma periódica o arresto domiciliario, antes de pensar en la cárcel.
+En el dolo hay conocimiento y voluntad de realizar el hecho; en la culpa hay infracción a un deber de cuidado. Cambian el análisis y suelen cambiar la pena.
 
-### Salidas alternativas y procedimientos especiales
+### Causas de justificación y de exculpación
 
-No todo caso necesita un juicio largo. Una suspensión condicional con condiciones, un acuerdo reparatorio entre víctima e imputado o un procedimiento abreviado son caminos más cortos que exigen consentimiento informado y control del juez. Lo importante es entender qué se cede y qué se gana en cada uno.
+Las primeras (como la legítima defensa) hacen lícito el hecho; las segundas permiten no reprochar al autor. Se distinguen por su fundamento y consecuencias.
 
-### Prueba ilícita
+### Iter criminis
 
-La prueba obtenida con vulneración de garantías puede quedar excluida en la audiencia de preparación del juicio. Es la forma en que el proceso castiga el atajo: una evidencia FICTICIA hallada tras un registro sin autorización no sirve de base para condenar, aunque parezca contundente.
+Es el camino del delito: idea, preparación, tentativa y consumación. Permite saber desde cuándo hay responsabilidad y con qué grado.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que formalizar es lo mismo que acusar o condenar. | La formalización solo comunica al imputado que se investiga un hecho; la acusación llega al cerrar la investigación y la condena solo al final del juicio. |
-| Pensar que la prisión preventiva es una pena adelantada. | Es una medida cautelar excepcional, con requisitos propios y revisión; la pena solo la impone la sentencia. |
-| Tratar a todas las audiencias como si fueran el juicio oral. | Cada audiencia tiene un objetivo acotado: control de detención, formalización, cautelares, preparación del juicio. Confundirlas lleva a pedir en una lo que solo corresponde en otra. |
-| Suponer que una salida alternativa borra la responsabilidad de modo automático. | Exige condiciones, plazo y cumplimiento; si se incumple, puede revocarse y el caso continúa. |
-| Memorizar un plazo de una medida o de una salida alternativa sin ubicarla en su etapa | Primero se entiende para qué sirve cada audiencia; el plazo o requisito exacto se verifica después en la norma vigente, con fecha de consulta. |
-| Pensar que la víctima no interviene en nada si no se querella. | La víctima tiene derechos propios aunque no sea querellante; se estudian en el módulo de intervinientes. |
+| Creer que todo hecho dañino es delito | Solo lo son los hechos que la ley tipifica. |
+| Confundir dolo con motivo | El dolo es conocimiento y voluntad del hecho; el motivo es la razón personal. |
+| Pensar que la legítima defensa es libre | Tiene requisitos estrictos y proporcionalidad. |
+| Ignorar el error | El error de tipo y de prohibición tienen efectos distintos. |
+| Confundir autor con partícipe | Hay reglas diferentes para autoría, coautoría, inducción y cooperación. |
+| Aplicar una ley penal posterior sin analizar la retroactividad | Hay reglas sobre aplicación temporal que deben revisarse en la norma vigente. |
 
 ## ✅ Al terminar podrás
 
-- Podrás ordenar las etapas del proceso penal desde la denuncia hasta la sentencia y ubicar en cuál está un caso FICTICIO.
-- Podrás explicar qué protegen el debido proceso y la presunción de inocencia en cada audiencia.
-- Podrás distinguir las medidas cautelares personales y reales y explicar por qué la prisión preventiva es excepcional.
-- Podrás comparar suspensión condicional, acuerdo reparatorio y procedimiento abreviado y decir qué exige cada uno.
-- Podrás explicar cuándo y por qué se excluye una prueba ilícita.
-- Podrás elegir el procedimiento adecuado: ordinario, simplificado, monitorio, abreviado, de acción privada o de policía local.
-- Podrás leer el mapa de audiencias y decir qué se resuelve en cada una.
+- Explicarás la función del Derecho penal y el principio de legalidad.
+- Aplicarás la ley penal en el tiempo y en el espacio.
+- Analizarás un caso ficticio en tipicidad, antijuridicidad y culpabilidad.
+- Distinguirás dolo, culpa y las clases de error.
+- Identificarás causas de justificación y exculpación.
+- Distinguirás tentativa y consumación, y autoría y participación.
+- Resolverás concursos de delitos y de leyes.
 
 ## 📚 Cómo estudiar el módulo
 
-Haz el módulo en tres vueltas. La primera, hasta la formalización, para tener el esqueleto del caso. La segunda, medidas cautelares, detención y salidas alternativas, que es donde más se discute la libertad de las personas. La tercera, acusación, exclusión de prueba, juicio y procedimientos especiales. Al terminar cada vuelta, redacta en media página la historia de un caso FICTICIO que recorra esas estaciones.
+Crea una plantilla de análisis de siete preguntas: ¿hay acción?, ¿es típica?, ¿hay dolo o culpa?, ¿es antijurídica?, ¿es culpable?, ¿en qué etapa?, ¿quién responde? Aplícala en cada caso FICTICIO. Con la repetición, el análisis se vuelve natural.
 
-En el laboratorio adversarial busca los errores típicos de este módulo: pedir en una audiencia lo que solo corresponde en otra, tratar una cautelar como pena o dar por terminada la responsabilidad apenas se ofrece una salida alternativa. Si una IA te resume las audiencias, contrasta su orden con el mapa del módulo, porque la IA nunca es fuente. Resuelve después la evaluación aplicada y la integración de cierre, y revisa en la fuente oficial lo que dejaste marcado como pendiente, incluida la clase sobre justicia vecinal.
+Alterna sesiones teóricas con casos breves: una riña inventada, un accidente imaginario, una amenaza ficticia. Usa el laboratorio para ejercicios guiados, sobre todo con errores de orden (por ejemplo, discutir la culpabilidad antes de saber si el hecho es típico), y la evaluación de cierre para comprobar que sigues la secuencia del análisis. Para normas y artículos, consulta la fuente oficial con fecha de consulta; no cites de memoria.
 
 ## 🏛️ Fuentes del módulo
 
@@ -217,11 +195,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Procesal Penal y normas sobre juzgados de policía local, con texto vigente y fecha de publicación, para citarlos con fecha de consulta. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Información de los juzgados de garantía y de las audiencias, y sentencias ubicables por tribunal, rol y fecha. |
-| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Organización de la persecución penal y sus unidades. |
-| [Defensoría Penal Pública](https://www.dpp.cl) | Defensa técnica y materiales sobre el sistema acusatorio. |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas del sistema de justicia penal. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Penal y leyes penales con texto actualizado, para citar cada norma con su publicación, vigencia y fecha de consulta. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales penales y sentencias, para ver cómo se aplican la tipicidad y la culpabilidad con tribunal, rol y fecha. |
+| [Ministerio Público · Fiscalía de Chile](https://www.fiscaliadechile.cl) | Persecución penal y organización del Ministerio Público. |
+| [Defensoría Penal Pública](https://www.dpp.cl) | Defensa penal y garantías. |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Política penal e información institucional. |
 
 ## 🔗 Dónde encaja
 
@@ -229,7 +207,7 @@ Este módulo pertenece al [bloque D](../bloques/D/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 31 · Ley penal y teoría del delito](modulo-31.md)
+Ninguno.
 
 ## 📚 Clases
 
@@ -237,116 +215,113 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 34-01 | Evolución del proceso penal chileno y la reforma procesal | contenido | planificada |
-| 34-02 | Principios del sistema acusatorio | contenido | planificada |
-| 34-03 | Debido proceso y presunción de inocencia | contenido | planificada |
-| 34-04 | Competencia penal y jueces de garantía | contenido | planificada |
-| 34-05 | Sujetos procesales y sus roles | contenido | planificada |
-| 34-06 | Acción penal pública, privada y mixta | contenido | planificada |
-| 34-07 | Inicio del procedimiento: denuncia y querella | contenido | planificada |
-| 34-08 | Investigación formalizada y desformalizada | contenido | planificada |
-| 34-09 | Principio de oportunidad y facultad de no investigar | contenido | planificada |
-| 34-10 | Formalización de la investigación | contenido | planificada |
-| 34-11 | Medidas cautelares personales | contenido | planificada |
-| 34-12 | Medidas cautelares personales distintas de la prisión preventiva | contenido | planificada |
-| 34-13 | Prisión preventiva y sus requisitos | contenido | planificada |
-| 34-14 | Audiencia de revisión, sustitución y apelación de cautelares | contenido | planificada |
-| 34-15 | Medidas cautelares reales | contenido | planificada |
-| 34-16 | Detención y control de detención | contenido | planificada |
-| 34-17 | Acción de amparo ante el juez de garantía | contenido | planificada |
-| 34-18 | Salidas alternativas: suspensión condicional del procedimiento | contenido | planificada |
-| 34-19 | Acuerdos reparatorios | contenido | planificada |
-| 34-20 | Salidas alternativas: condiciones, incumplimiento y revocación | contenido | planificada |
-| 34-21 | Cierre de la investigación y decisiones del fiscal | contenido | planificada |
-| 34-22 | Sobreseimiento y su impugnación | contenido | planificada |
-| 34-23 | Acusación y audiencia de preparación del juicio oral | contenido | planificada |
-| 34-24 | Exclusión de prueba y prueba ilícita | contenido | planificada |
-| 34-25 | Audiencia de juicio oral: desarrollo y reglas de dirección | contenido | planificada |
-| 34-26 | Procedimiento simplificado y monitorio | contenido | planificada |
-| 34-27 | Juzgados de policía local y justicia vecinal | contenido | planificada |
-| 34-28 | Procedimiento abreviado | contenido | planificada |
-| 34-29 | Procedimiento por delito de acción penal privada | contenido | planificada |
-| 34-30 | Mapa de las audiencias del proceso penal chileno y su secuencia | contenido | planificada |
-| 34-31 | Audiencia de debate sobre exclusión de prueba y convenciones probatorias | contenido | planificada |
-| 34-32 | Comunicación de la sentencia y audiencia de determinación de pena en el juicio oral | contenido | planificada |
-| 34-33 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 34-34 | Evaluación aplicada | cierre | planificada |
-| 34-35 | Integración y control de vigencia | cierre | planificada |
+| 34-01 | Función y fines del derecho penal | contenido | planificada |
+| 34-02 | Principios limitadores del ius puniendi | contenido | planificada |
+| 34-03 | Principio de legalidad y sus garantías | contenido | planificada |
+| 34-04 | Ley penal en el tiempo y retroactividad favorable | contenido | planificada |
+| 34-05 | Ley penal en el espacio y extradición | contenido | planificada |
+| 34-06 | Interpretación de la ley penal y analogía | contenido | planificada |
+| 34-07 | Concepto analítico de delito y escuelas dogmáticas | contenido | planificada |
+| 34-08 | La conducta: acción, omisión y voluntad | contenido | planificada |
+| 34-09 | Tipicidad: elementos objetivos y subjetivos del tipo | contenido | planificada |
+| 34-10 | Causalidad e imputación objetiva | contenido | planificada |
+| 34-11 | Dolo: clases y prueba | contenido | planificada |
+| 34-12 | Culpa o imprudencia y cuasidelito | contenido | planificada |
+| 34-13 | Error de tipo y error de prohibición | contenido | planificada |
+| 34-14 | Antijuridicidad y causas de justificación | contenido | planificada |
+| 34-15 | Legítima defensa y estado de necesidad | contenido | planificada |
+| 34-16 | Cumplimiento de un deber y ejercicio legítimo de un derecho | contenido | planificada |
+| 34-17 | Culpabilidad e imputabilidad | contenido | planificada |
+| 34-18 | Exigibilidad de otra conducta y causales de exculpación | contenido | planificada |
+| 34-19 | Iter criminis: tentativa y delito frustrado | contenido | planificada |
+| 34-20 | Desistimiento y actos preparatorios | contenido | planificada |
+| 34-21 | Autoría, coautoría y autoría mediata | contenido | planificada |
+| 34-22 | Participación: inducción, cooperación y encubrimiento | contenido | planificada |
+| 34-23 | Concurso de delitos y concurso aparente de leyes | contenido | planificada |
+| 34-24 | Responsabilidad penal de las personas jurídicas | contenido | planificada |
+| 34-25 | Delitos de omisión, de peligro y de resultado: clasificación | contenido | planificada |
+| 34-26 | Normas penales en blanco, remisiones y completación de tipos: límites frente a la analogía | contenido | planificada |
+| 34-27 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 34-28 | Evaluación aplicada | cierre | planificada |
+| 34-29 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-54 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+60 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
 
-- **[abono de tiempo](../../docs/glosarios/letra-a.md):** Es descontar de la condena el tiempo que la persona ya estuvo detenida o en prisión preventiva.
-- **[acción penal previa instancia particular](../../docs/glosarios/letra-a.md):** Es cuando el Estado puede investigar solo si antes la víctima lo denuncia.
-- **[acción penal privada](../../docs/glosarios/letra-a.md):** Es la acción para delitos que solo se persiguen si la víctima presenta una querella.
-- **[acción penal pública](../../docs/glosarios/letra-a.md):** Es la acción para perseguir delitos que el Estado investiga por sí mismo, sin que lo pida la víctima.
-- **[acuerdo reparatorio](../../docs/glosarios/letra-a.md):** Es un trato entre quien cometió ciertos delitos, como algunos patrimoniales o lesiones menos graves, y la víctima: se repara el daño, el juez lo aprueba y el caso termina.
-- **[acusación](../../docs/glosarios/letra-a.md):** Es el documento donde la fiscalía dice qué delito atribuye al imputado y qué pruebas presentará.
-- **[amparo ante el juez de garantía](../../docs/glosarios/letra-a.md):** Es pedir al juez que revise si una detención o una privación de libertad es legal.
-- **[apelación (penal)](../../docs/glosarios/letra-a.md):** Es pedir a un tribunal superior que revise una resolución que se considera injusta o equivocada.
-- **[archivo provisional](../../docs/glosarios/letra-a.md):** Es cuando la fiscalía deja el caso guardado porque no hay datos para seguir investigando.
-- **[arraigo](../../docs/glosarios/letra-a.md):** Es la prohibición de salir del país o de la ciudad mientras dura la causa.
-- **[arresto domiciliario](../../docs/glosarios/letra-a.md):** Es permanecer en la casa, como medida cautelar mientras dura el proceso.
-- **[audiencia de control de detención](../../docs/glosarios/letra-a.md):** Es la audiencia en que un juez revisa si la detención fue legal.
-- **[audiencia de formalización](../../docs/glosarios/letra-a.md):** Es la audiencia donde el fiscal informa al imputado, ante el juez, que se le investiga por un delito.
-- **[audiencia de preparación del juicio oral](../../docs/glosarios/letra-a.md):** Es la audiencia en que se define qué pruebas se usarán en el juicio.
-- **[auto de apertura del juicio oral](../../docs/glosarios/letra-a.md):** Es la resolución que fija qué se va a juzgar y con qué pruebas.
-- **[carpeta investigativa](../../docs/glosarios/letra-c.md):** Es el archivo donde la fiscalía guarda todo lo que se investiga en un caso penal.
-- **[comunicación de no perseverar](../../docs/glosarios/letra-c.md):** Es cuando la fiscalía informa que no seguirá con el proceso porque no tiene pruebas suficientes.
-- **[Conservador de Bienes Raíces](../../docs/glosarios/letra-c.md):** Es el funcionario y oficina donde se inscriben las propiedades y sus cambios.
-- **[convención probatoria](../../docs/glosarios/letra-c.md):** Acuerdo de las partes para dar por probado un hecho y no discutirlo.
+- **[actos preparatorios](../../docs/glosarios/letra-a.md):** Son los pasos previos, como planear o conseguir herramientas, que normalmente no se castigan.
+- **[analogía in malam partem](../../docs/glosarios/letra-a.md):** Aplicar una ley penal a un caso parecido que la ley no menciona, perjudicando al acusado. Está prohibido.
+- **[antijuridicidad](../../docs/glosarios/letra-a.md):** Es que el hecho, además de calzar con un delito, sea contrario al derecho en general, es decir, que no exista un permiso que lo autorice.
+- **[autoría](../../docs/glosarios/letra-a.md):** Autor es quien realiza el delito y tiene dominio de lo que ocurre.
+- **[autoría mediata](../../docs/glosarios/letra-a.md):** Es cuando alguien comete un delito usando a otra persona como un instrumento.
+- **[bien jurídico](../../docs/glosarios/letra-b.md):** Es lo que la ley quiere proteger al castigar un delito, como la vida, la libertad, la propiedad o la fe pública.
+- **[causa de exculpación](../../docs/glosarios/letra-c.md):** Situaciones extremas en las que el hecho sigue siendo ilícito, pero no se puede exigir a la persona que actuara de otra forma.
+- **[causa de justificación](../../docs/glosarios/letra-c.md):** Es una situación en que la ley permite hacer algo que normalmente sería delito.
+- **[circunstancia eximente](../../docs/glosarios/letra-c.md):** Es una situación que impide que el acusado sea castigado, aunque haya realizado el hecho.
+- **[coautoría](../../docs/glosarios/letra-c.md):** Son varias personas que cometen juntas el delito, repartiéndose las tareas.
+- **[cómplice](../../docs/glosarios/letra-c.md):** Es quien ayuda a cometer el delito, pero sin ser su autor principal.
+- **[concurso aparente de leyes](../../docs/glosarios/letra-c.md):** Es cuando parece que varias leyes penales se aplican, pero en realidad solo una corresponde.
+- **[concurso de delitos](../../docs/glosarios/letra-c.md):** Es cuando una misma persona comete varios delitos y la ley decide cómo se suman o se combinan las penas.
+- **[concurso ideal](../../docs/glosarios/letra-c.md):** Es cuando un solo hecho constituye dos o más delitos a la vez.
+- **[concurso real](../../docs/glosarios/letra-c.md):** Son varios hechos distintos que constituyen varios delitos, juzgados juntos.
 - **[crimen, simple delito y falta](../../docs/glosarios/letra-c.md):** Son las tres categorías de gravedad de los hechos castigados: de más grave a menos grave.
-- **[debido proceso](../../docs/glosarios/letra-d.md):** Es el derecho a un juicio justo, con un juez imparcial, derecho a defenderse y reglas conocidas de antemano.
-- **[denuncia](../../docs/glosarios/letra-d.md):** Es avisar a la policía o a la fiscalía que ocurrió un delito.
-- **[derecho a guardar silencio](../../docs/glosarios/letra-d.md):** Es el derecho a no declarar si no se quiere, y que eso no pueda usarse en contra.
-- **[detención](../../docs/glosarios/letra-d.md):** Es privar de libertad a alguien por un corto tiempo para ponerlo ante un juez.
-- **[exclusión de prueba](../../docs/glosarios/letra-e.md):** Es la decisión del juez de dejar fuera una prueba que no puede usarse en el juicio.
-- **[facultad de no investigar](../../docs/glosarios/letra-f.md):** Es la decisión de la fiscalía de no investigar porque los hechos no constituyen delito.
-- **[flagrancia](../../docs/glosarios/letra-f.md):** Es la situación en que el delito se está cometiendo o acaba de cometerse y se sorprende a quien lo hace.
-- **[formalización de la investigación](../../docs/glosarios/letra-f.md):** Es cuando el fiscal le comunica oficialmente a una persona, ante el juez, que la está investigando por un delito.
-- **[garantías penales constitucionales](../../docs/glosarios/letra-g.md):** Reglas básicas que protegen a quien es investigado o acusado de un delito, como la presunción de inocencia.
-- **[imputado](../../docs/glosarios/letra-i.md):** Es la persona a la que se investiga o acusa de un delito, antes de ser condenada.
-- **[intervinientes](../../docs/glosarios/letra-i.md):** Son quienes participan en el proceso penal con derechos, como fiscal, imputado, defensor y víctima.
-- **[investigación desformalizada](../../docs/glosarios/letra-i.md):** Es la etapa de investigación antes de que la persona sea informada formalmente de que se le investiga.
-- **[juez de garantía](../../docs/glosarios/letra-j.md):** Es el juez que cuida que se respeten los derechos de las personas durante la investigación de un delito.
-- **[juez natural](../../docs/glosarios/letra-j.md):** El derecho a ser juzgado por el tribunal que la ley fijó antes, no por uno creado para el caso.
-- **[juicio oral](../../docs/glosarios/letra-j.md):** Es la audiencia pública donde se presentan las pruebas ante los jueces y se decide si el acusado es culpable.
-- **[medida cautelar personal](../../docs/glosarios/letra-m.md):** Es una medida que limita la libertad de una persona durante el proceso, como la prisión preventiva o prohibir acercarse a alguien.
-- **[medida cautelar real](../../docs/glosarios/letra-m.md):** Es la medida que protege bienes, como prohibir vender una propiedad, mientras dura el juicio.
-- **[medidas cautelares personales](../../docs/glosarios/letra-m.md):** Medidas que limitan la libertad de una persona investigada mientras dura el proceso penal, como la prisión preventiva o el arresto domiciliario.
-- **[presunción de inocencia](../../docs/glosarios/letra-p.md):** Toda persona debe ser tratada como inocente mientras no se pruebe su culpabilidad en un juicio con garantías.
-- **[principio acusatorio](../../docs/glosarios/letra-p.md):** El juez que decide no es quien investiga ni quien acusa: la acusación la presenta otro y el juez resuelve imparcialmente.
-- **[principio de oportunidad](../../docs/glosarios/letra-p.md):** Es la facultad de la fiscalía de no perseguir un caso cuando es de poca gravedad.
-- **[prisión preventiva](../../docs/glosarios/letra-p.md):** Es mantener presa a una persona mientras se investiga o se la juzga, antes de que haya sentencia.
-- **[procedimiento abreviado](../../docs/glosarios/letra-p.md):** Es un juicio más corto en el que el acusado acepta los hechos y una pena menor, sin juicio oral completo.
-- **[procedimiento simplificado](../../docs/glosarios/letra-p.md):** Es una forma rápida de juzgar delitos menores y faltas.
-- **[prueba anticipada](../../docs/glosarios/letra-p.md):** Prueba que se rinde antes del juicio porque después podría no estar disponible.
-- **[prueba ilícita](../../docs/glosarios/letra-p.md):** Es una prueba conseguida violando derechos fundamentales, que no puede usarse en el juicio.
-- **[prueba sobreviniente](../../docs/glosarios/letra-p.md):** Prueba sobre algo que surge o se conoce después del momento de ofrecerla.
-- **[querella](../../docs/glosarios/letra-q.md):** Es presentar un escrito ante el tribunal para acusar a alguien de un delito y actuar como parte en el proceso.
-- **[salida alternativa](../../docs/glosarios/letra-s.md):** Es una forma de terminar un caso penal sin llegar a un juicio completo.
-- **[sobreseimiento](../../docs/glosarios/letra-s.md):** Es la decisión del juez de terminar un proceso penal sin condena, porque no hay mérito para seguir.
-- **[sobreseimiento definitivo](../../docs/glosarios/letra-s.md):** Es una decisión que cierra para siempre un caso penal.
-- **[sobreseimiento temporal](../../docs/glosarios/letra-s.md):** Es una decisión que suspende un caso penal por un tiempo, hasta que aparezcan nuevos antecedentes.
-- **[suspensión condicional del procedimiento](../../docs/glosarios/letra-s.md):** Es un acuerdo por el cual el caso se detiene y se cierra si la persona cumple ciertas condiciones durante un tiempo.
-- **[tribunal de juicio oral en lo penal](../../docs/glosarios/letra-t.md):** Es el tribunal formado por tres jueces que dicta sentencia en los juicios orales.
+- **[cuasidelito](../../docs/glosarios/letra-c.md):** Es un delito cometido sin intención de causar el daño, por descuido o imprudencia.
+- **[culpa o imprudencia](../../docs/glosarios/letra-c.md):** Es causar un daño sin querer, pero por descuido: no tomar el cuidado que cualquier persona prudente habría tomado.
+- **[culpabilidad](../../docs/glosarios/letra-c.md):** Es la posibilidad de reprochar personalmente a alguien lo que hizo, porque pudo comportarse de otro modo.
+- **[cumplimiento de un deber](../../docs/glosarios/letra-c.md):** Es actuar porque la ley o una orden legítima lo exige, aunque se cause un daño.
+- **[delito](../../docs/glosarios/letra-d.md):** Es una conducta que la ley castiga con una pena, realizada de forma voluntaria y culpable.
+- **[delito continuado](../../docs/glosarios/letra-d.md):** Son varias acciones parecidas, con un mismo propósito, que se tratan como un solo delito.
+- **[delito de mera actividad](../../docs/glosarios/letra-d.md):** Es un delito que se comete con realizar la conducta, sin importar un resultado posterior.
+- **[delito de peligro](../../docs/glosarios/letra-d.md):** Se castiga aunque no ocurra daño, porque la conducta crea un riesgo para algo importante.
+- **[delito de resultado](../../docs/glosarios/letra-d.md):** Es un delito que se completa cuando ocurre un daño o efecto concreto.
+- **[delito frustrado](../../docs/glosarios/letra-d.md):** Es cuando la persona hizo todo lo necesario para cometer el delito, pero el resultado no ocurrió por causas ajenas.
+- **[desistimiento](../../docs/glosarios/letra-d.md):** Es abandonar voluntariamente un delito ya iniciado, antes de que se produzca el daño, sin que nada externo lo haya impedido.
+- **[dolo directo](../../docs/glosarios/letra-d.md):** Es cuando la persona quiere el resultado y actúa para lograrlo.
+- **[dolo eventual](../../docs/glosarios/letra-d.md):** Quien actúa sabe que su conducta puede producir un daño grave y, aun así, sigue adelante aceptando que ocurra.
+- **[dolo (penal)](../../docs/glosarios/letra-d.md):** Es hacer algo sabiendo lo que se hace y queriéndolo, o aceptando que pueda ocurrir el resultado dañino.
+- **[ejercicio legítimo de un derecho](../../docs/glosarios/letra-e.md):** Es hacer algo que normalmente sería delito pero que la ley reconoce como un derecho.
+- **[encubrimiento](../../docs/glosarios/letra-e.md):** Es ayudar a alguien después de un delito, por ejemplo escondiendo a la persona o las pruebas.
+- **[error de prohibición](../../docs/glosarios/letra-e.md):** Es creer por equivocación que lo que haces está permitido por la ley.
+- **[error de tipo](../../docs/glosarios/letra-e.md):** Es equivocarse sobre un hecho importante, como creer que se toma un objeto propio cuando en realidad es ajeno.
+- **[estado de necesidad](../../docs/glosarios/letra-e.md):** Es causar un daño menor para evitar uno mayor que amenaza a alguien.
+- **[extradición](../../docs/glosarios/letra-e.md):** Es la entrega de una persona, que está en un país, a otro país que la busca para juzgarla o para que cumpla una condena.
+- **[fuerza irresistible y miedo insuperable](../../docs/glosarios/letra-f.md):** Son presiones tan fuertes que la persona no tuvo verdadera posibilidad de actuar de otro modo.
+- **[imputabilidad](../../docs/glosarios/letra-i.md):** Es la capacidad de una persona para entender que lo que hace es ilícito y para controlar su conducta de acuerdo con ello.
+- **[imputación objetiva](../../docs/glosarios/letra-i.md):** Es una forma de decidir si un resultado le puede atribuir a quien actuó, según si creó un riesgo prohibido que terminó realmente en ese resultado.
+- **[inducción](../../docs/glosarios/letra-i.md):** Es convencer a otra persona de cometer un delito que antes no pensaba cometer.
+- **[inexigibilidad de otra conducta](../../docs/glosarios/letra-i.md):** Es cuando no se puede pedir razonablemente a alguien que actúe de otro modo.
+- **[inimputable](../../docs/glosarios/letra-i.md):** Persona que, por su edad o por una enfermedad mental, no puede ser sancionada con pena como lo sería una persona que comprende y controla sus actos.
+- **[iter criminis](../../docs/glosarios/letra-i.md):** Es el recorrido de un delito desde la idea hasta que se consuma, pasando por la preparación, el inicio de la ejecución y el resultado.
+- **[ius puniendi](../../docs/glosarios/letra-i.md):** Es el poder del Estado para castigar a quien comete un delito. Ese poder tiene límites que protegen a las personas.
+- **[legítima defensa](../../docs/glosarios/letra-l.md):** Es defenderse, o defender a otro, de un ataque ilegítimo usando un medio razonable para detenerlo.
+- **[ley penal en blanco](../../docs/glosarios/letra-l.md):** Es una ley penal que prohíbe algo pero deja a otra norma el detalle de qué conducta exacta se castiga.
+- **[modelo de prevención de delitos](../../docs/glosarios/letra-m.md):** Es el sistema que una empresa adopta para evitar que se cometan delitos dentro de ella.
+- **[nexo causal](../../docs/glosarios/letra-n.md):** Es el vínculo que muestra que el resultado dañoso fue producido por la conducta del acusado.
+- **[omisión impropia](../../docs/glosarios/letra-o.md):** Es cuando alguien que tenía el deber de proteger algo no actúa y por eso ocurre un daño grave.
+- **[omisión (penal)](../../docs/glosarios/letra-o.md):** Es no hacer algo que la ley esperaba que hicieras y que podías hacer.
+- **[posición de garante](../../docs/glosarios/letra-p.md):** Es el deber especial de una persona de evitar que ocurra un daño, por su rol o por haber creado el riesgo.
+- **[principio de legalidad (penal)](../../docs/glosarios/letra-p.md):** Nadie puede ser castigado por algo que la ley no había declarado delito ni con una pena que la ley no hubiera fijado antes de que ocurriera el hecho.
+- **[principio de lesividad](../../docs/glosarios/letra-p.md):** Solo debería castigarse lo que daña o pone en peligro algo importante para la sociedad.
+- **[responsabilidad penal de la persona jurídica](../../docs/glosarios/letra-r.md):** Es que una empresa u otra organización pueda ser castigada penalmente por delitos cometidos dentro de ella o en su beneficio.
+- **[retroactividad favorable](../../docs/glosarios/letra-r.md):** Si después del hecho se dicta una ley más beneficiosa para el acusado, esa ley nueva se le aplica aunque el delito sea anterior.
+- **[sujeto activo y sujeto pasivo](../../docs/glosarios/letra-s.md):** El activo es quien comete el delito y el pasivo es quien sufre el daño directo.
+- **[tentativa](../../docs/glosarios/letra-t.md):** Es intentar cometer un delito y empezar a ejecutarlo, pero sin completarlo por razones ajenas a la voluntad.
+- **[tipicidad (penal)](../../docs/glosarios/letra-t.md):** Es que lo que alguien hizo calce exactamente con la descripción de un delito que está en la ley.
+- **[tipo penal](../../docs/glosarios/letra-t.md):** Es la descripción que hace la ley de la conducta prohibida.
+- **[última ratio](../../docs/glosarios/letra-u.md):** El castigo penal debe ser el último recurso, cuando otras soluciones no bastan.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 34-33. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 34-34, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 34-27. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 34-28, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Litigación](../../rutas/litigacion.md)
 - [Fiscalía](../../rutas/fiscalia.md)
 - [Defensa penal](../../rutas/defensa-penal.md)
 - [Judicatura](../../rutas/judicatura.md)
-- [Perito judicial](../../rutas/perito.md)
-- [Policía y análisis de investigación](../../rutas/policia-investigativa.md)
-- [Abogado de víctimas y querellante](../../rutas/abogado-de-victimas.md)
+- [Defensa nacional y justicia militar](../../rutas/justicia-militar-defensa.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

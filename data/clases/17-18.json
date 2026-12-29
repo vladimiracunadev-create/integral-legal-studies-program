@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"comparacion","titulo":"Tres espacios distintos","alt":"Sesión, audiencia y cabildo","columnas":[{"t":"Sesión del concejo","items":["Órgano municipal","Pública por regla","Adopta acuerdos"]},{"t":"Audiencia pública","items":["Se pide por firmas","Regulada por ordenanza","Escucha materias"]},{"t":"Cabildo","items":["Encuentro deliberativo","No verificada su regla","No acuerda por el concejo"]}]},
+{"tipo":"flujo","titulo":"Pedir una audiencia pública","alt":"Seis pasos","pasos":[{"t":"Leer la ordenanza"},{"t":"Definir la materia"},{"t":"Reunir firmas y fundamentos"},{"t":"Nombrar representantes"},{"t":"Presentar"},{"t":"Seguir el resultado"}]},
+{"tipo":"mapa","titulo":"Canales de participación","alt":"Cuatro canales","centro":"Participación","detalle":"Ley 18.695","ramas":[{"t":"Consejo de organizaciones"},{"t":"Audiencias públicas"},{"t":"Oficina de reclamos"},{"t":"Plebiscito comunal"}]},
+{"tipo":"jerarquia","titulo":"De dónde sale la regla","alt":"Orden de fuentes","niveles":[{"t":"Constitución"},{"t":"Ley 18.695"},{"t":"Ordenanza de participación"},{"t":"Reglamento interno del concejo"}]}
+]}

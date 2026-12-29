@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 55 · Banca, mercado de valores y fintech
+# Módulo 55 · Insolvencia, reorganización y cobranza
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,158 +16,155 @@
 
 ![Módulo 55](../../assets/modulos/modulo-55.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 21 clases (18 de contenido y 3 de cierre) · Clases 55-01–55-21 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 20 clases (17 de contenido y 3 de cierre) · Clases 55-01–55-20 · Jurisdicción principal: Chile
 
 [← Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 56 →](modulo-56.md)
 
 ## 🎯 Objetivo
 
-Comprender la regulación bancaria, bursátil y de servicios financieros tecnológicos en Chile.
+Manejar los procedimientos concursales y las herramientas de cobranza y recuperación de créditos.
 
 ## 📖 De qué trata
 
-Estudia cómo se financian las personas y las empresas y cómo se regula el sistema financiero: bancos, créditos, tarjetas, títulos de crédito, mercado de valores, fondos, información privilegiada, prevención del lavado de activos y tecnología financiera.
+Sigue el camino de una deuda impaga: cobranza, juicio ejecutivo, embargo y remate, y los procedimientos concursales para reorganizar o liquidar a una empresa o persona. Incluye la defensa de acreedores y deudores, las responsabilidades y los delitos asociados.
 
-El módulo explica cómo se financian las personas y las empresas, y cómo se vigila ese financiamiento. Parte con el sistema financiero chileno y sus reguladores, y con la supervisión de la banca. Sigue con los contratos de crédito, las tarjetas, el factoring, los créditos de consumo, la cuenta corriente, los cheques, los medios de pago y los títulos de crédito: letra de cambio, pagaré y factura. Se suman las garantías bancarias y el financiamiento estructurado.
+Este módulo sigue el camino de una deuda que no se paga. Parte de una idea sencilla: el patrimonio del deudor es la garantía general de todos sus acreedores, y por eso existen preferencias para ordenar quién cobra primero. Luego sigue la cobranza extrajudicial y la prescripción de las deudas, el juicio ejecutivo, el cumplimiento de títulos, el embargo, el remate y las tercerías.
 
-La segunda parte entra al mercado de valores: oferta pública, emisores, intermediarios, bolsas, fondos de inversión y administración de fondos, y los mecanismos de emisión de acciones, bonos y securitización. Se estudia también la información privilegiada, la manipulación de mercado, los hechos esenciales y las facultades sancionatorias de la Comisión para el Mercado Financiero.
+Cuando las deudas superan lo que una persona o empresa puede pagar, aparecen los procedimientos concursales. El módulo explica la reorganización y la liquidación de la empresa deudora, el acuerdo de reorganización judicial y extrajudicial, la verificación de créditos, la junta de acreedores, la realización de bienes, el pago, las acciones revocatorias, la responsabilidad concursal y los procedimientos para personas deudoras.
 
-La tercera parte trata de tecnología y riesgos: prevención de lavado de activos y financiamiento del terrorismo, servicios financieros tecnológicos, criptoactivos con una mirada comparada, y protección de datos en finanzas abiertas.
+Se agregan los delitos concursales, la insolvencia transfronteriza y la mirada comparada. En la parte práctica se trabajan reuniones de acreedores, audiencias de votación y la coordinación de crisis con administradores y acreedores.
 
-Se usan casos FICTICIOS, como un crédito a una pyme o una oferta de bonos, para que cada pieza se vea funcionar.
+Con casos FICTICIOS, el lector aprende a comprender la posición de quien cobra y la de quien debe, y a distinguir cuándo corresponde reorganizar y cuándo liquidar.
 
 ![Recorrido de las clases del módulo 55](../../assets/modulos/modulo-55-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-El módulo requiere Obligaciones, Contratos civiles, Sociedades y gobierno corporativo y Derecho tributario, porque cada operación financiera combina un contrato, una sociedad que lo celebra y un efecto tributario. Por eso se estudia con varias bases ya firmes.
+El módulo requiere Contratos civiles, Procesal civil: teoría general y juicio ordinario y Procesos especiales, recursos y ejecución. Se necesita saber cómo se incumple un contrato, cómo funciona el proceso civil y qué es un título ejecutivo. Sociedades y gobierno corporativo no es prerrequisito, pero ayuda cuando la deudora es una empresa. Por eso se ubica después de los módulos de procesal y de contratos.
 
-Se relaciona con Contabilidad, finanzas y peritaje económico, que da el lenguaje de los números; con Delitos económicos y compliance, por información privilegiada, lavado de activos y fraude; con Insolvencia, por el incumplimiento del crédito; con Libre competencia y protección del consumidor, por los créditos al consumo; y con Seguros, otro sector regulado de la economía. También mira hacia Transparencia, datos personales y gobierno abierto, por las finanzas abiertas.
+Se vincula con Delitos económicos y compliance, porque los delitos concursales y la insolvencia fraudulenta se estudian desde ambas orillas; con Contratos comerciales, por las garantías y el efecto del incumplimiento; con Derecho tributario, por créditos fiscales; y con Banca, mercado de valores y fintech, por los acreedores financieros.
 
-Dentro del bloque da el panorama del dinero que se presta, se invierte y se transfiere, antes de entrar a Seguros, donde el objeto del contrato es el riesgo.
+Es el módulo que enseña cómo el Derecho trata una crisis financiera, desde la deuda corriente hasta el concurso.
 
 ## 🧰 Antes de empezar
 
-Conviene conocer el contrato de mutuo y el pagaré en términos básicos. No hace falta saber de inversiones. Un buen hábito es ubicar siempre a tres actores: quien presta o invierte, quien recibe y quien regula.
+Hay que tener claro qué es una obligación, qué es un título que permite cobrar y cómo se notifica en un juicio. No se necesita contabilidad avanzada. Un buen hábito es dibujar siempre dos columnas con activos y deudas de un deudor FICTICIO, para ver qué pasa con cada acreedor.
 
-Las normas financieras cambian con frecuencia y cada reguladora publica sus criterios. Por eso, cada vez que una clase use una regla concreta, se verifica en el sitio de la Comisión para el Mercado Financiero y en la norma vigente. No se da asesoría de inversión: el módulo explica el marco jurídico, no recomienda productos.
+Los plazos, quórums de votación y montos mínimos se verifican en la norma vigente y en el sitio oficial correspondiente. No uses datos de personas reales: los ejemplos son inventados.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-55-01"></a>
-- **55-01 · Sistema financiero chileno y sus reguladores** — Presenta los actores del sistema financiero, como bancos, aseguradoras y bolsas, y qué autoridad supervisa a cada uno.  
-  <sub>[← 54-15](modulo-54.md#clase-54-15) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-02 →](#clase-55-02)</sub>
+- **55-01 · Derecho de prenda general y preferencias de créditos** — Explica que los bienes del deudor responden por todas sus deudas y cómo se ordena el pago cuando hay varios acreedores con preferencias distintas.  
+  <sub>[← 54-11](modulo-54.md#clase-54-11) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-02 →](#clase-55-02)</sub>
 <a id="clase-55-02"></a>
-- **55-02 · Ley General de Bancos y supervisión bancaria** — Explica cómo se supervisa a los bancos y qué cubre la normativa general bancaria; el texto vigente se consulta en la fuente oficial.  
+- **55-02 · Cobranza extrajudicial y prescripción de deudas** — Enseña cómo se cobra sin juicio, qué conductas de cobro son lícitas y cómo opera la prescripción de la deuda.  
   <sub>[← 55-01](#clase-55-01) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-03 →](#clase-55-03)</sub>
 <a id="clase-55-03"></a>
-- **55-03 · Operaciones de crédito de dinero y contratos bancarios** — Describe contratos como el crédito de dinero y las reglas sobre intereses, plazos y cobro.  
+- **55-03 · Juicio ejecutivo y cumplimiento de títulos** — Describe cómo se demanda ejecutivamente, qué títulos lo permiten y por qué la defensa del deudor está limitada a ciertas excepciones.  
   <sub>[← 55-02](#clase-55-02) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-04 →](#clase-55-04)</sub>
 <a id="clase-55-04"></a>
-- **55-04 · Tarjetas de crédito, factoring y créditos al consumo** — Explica tres formas de crédito muy usadas, la tarjeta, el factoring y el crédito de consumo, y los riesgos que presenta cada una para quien las usa.  
+- **55-04 · Embargo, remate y tercerías** — Explica cómo se embargan bienes, cómo se rematan para pagar y cuándo una persona ajena a la deuda puede reclamar derechos sobre ellos.  
   <sub>[← 55-03](#clase-55-03) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-05 →](#clase-55-05)</sub>
 <a id="clase-55-05"></a>
-- **55-05 · Cuenta corriente, cheques y medios de pago** — Describe cómo se usan la cuenta corriente y el cheque y cómo funcionan los medios de pago más modernos.  
+- **55-05 · Ley de reorganización y liquidación de empresas y personas** — Presenta el marco general de los procedimientos concursales y a quiénes se aplica; el texto vigente se consulta en la fuente oficial.  
   <sub>[← 55-04](#clase-55-04) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-06 →](#clase-55-06)</sub>
 <a id="clase-55-06"></a>
-- **55-06 · Títulos de crédito: letra de cambio, pagaré y factura** — Explica qué es la letra de cambio, el pagaré y la factura como títulos de crédito, y qué requisitos deben cumplir para servir al cobro de una deuda.  
+- **55-06 · Procedimiento concursal de reorganización de la empresa deudora** — Describe cómo una empresa en problemas puede buscar con sus acreedores un acuerdo para seguir funcionando.  
   <sub>[← 55-05](#clase-55-05) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-07 →](#clase-55-07)</sub>
 <a id="clase-55-07"></a>
-- **55-07 · Garantías bancarias y financiamiento estructurado** — Presenta las garantías que otorgan los bancos y los financiamientos en que participan varios acreedores a la vez.  
+- **55-07 · Acuerdo de reorganización judicial y extrajudicial** — Compara el acuerdo judicial con el extrajudicial, qué exige cada uno y qué ventajas ofrece.  
   <sub>[← 55-06](#clase-55-06) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-08 →](#clase-55-08)</sub>
 <a id="clase-55-08"></a>
-- **55-08 · Mercado de valores: oferta pública y emisores** — Explica qué significa ofrecer valores al público y qué obligaciones de información tienen quienes los emiten.  
+- **55-08 · Procedimiento concursal de liquidación de la empresa deudora** — Explica cómo se liquida una empresa y qué efectos tiene sobre los contratos y sobre los trabajadores.  
   <sub>[← 55-07](#clase-55-07) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-09 →](#clase-55-09)</sub>
 <a id="clase-55-09"></a>
-- **55-09 · Intermediarios de valores y bolsas** — Describe el rol de corredores, agentes y bolsas en la compra y venta de valores y cómo se supervisa su actividad.  
+- **55-09 · Verificación de créditos y junta de acreedores** — Enseña cómo los acreedores acreditan lo que se les debe y cómo funciona la junta en que se decide.  
   <sub>[← 55-08](#clase-55-08) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-10 →](#clase-55-10)</sub>
 <a id="clase-55-10"></a>
-- **55-10 · Fondos de inversión y administración de fondos** — Presenta cómo funcionan los fondos de inversión y quiénes los administran en nombre de los aportantes.  
+- **55-10 · Realización de bienes y pago a los acreedores** — Describe cómo se venden los bienes del deudor y cómo se reparte lo obtenido según el orden que corresponde.  
   <sub>[← 55-09](#clase-55-09) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-11 →](#clase-55-11)</sub>
 <a id="clase-55-11"></a>
-- **55-11 · Mercado de capitales: emisión de acciones, bonos y securitización** — Explica cómo una empresa obtiene recursos emitiendo acciones o bonos y qué es titulizar un conjunto de derechos de cobro.  
+- **55-11 · Acciones revocatorias y responsabilidad concursal** — Explica cuándo se pueden dejar sin efecto ciertos actos del deudor anteriores al concurso y quién puede ser responsable por ellos.  
   <sub>[← 55-10](#clase-55-10) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-12 →](#clase-55-12)</sub>
 <a id="clase-55-12"></a>
-- **55-12 · Información privilegiada y manipulación de mercado** — Define qué es información privilegiada y cuándo resulta ilícito usarla o manipular precios en el mercado.  
+- **55-12 · Procedimientos para personas deudoras** — Presenta las vías de ayuda a personas con sobreendeudamiento, distintas de las de una empresa, y qué buscan lograr.  
   <sub>[← 55-11](#clase-55-11) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-13 →](#clase-55-13)</sub>
 <a id="clase-55-13"></a>
-- **55-13 · Comisión para el Mercado Financiero: facultades sancionatorias** — Describe las facultades con que el organismo supervisor investiga y sanciona infracciones en el mercado financiero.  
+- **55-13 · Delitos concursales** — Describe los delitos que pueden asociarse a la insolvencia, como ocultar bienes, y por qué se sancionan.  
   <sub>[← 55-12](#clase-55-12) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-14 →](#clase-55-14)</sub>
 <a id="clase-55-14"></a>
-- **55-14 · Prevención de lavado de activos y financiamiento del terrorismo** — Explica cómo el sistema detecta operaciones sospechosas, a quién deben reportarlas los sujetos obligados y qué papel cumple la unidad de análisis financiero.  
+- **55-14 · Insolvencia transfronteriza y derecho comparado** — Presenta qué ocurre cuando un deudor tiene bienes o acreedores en varios países y cómo se compara el tratamiento con el de otros sistemas.  
   <sub>[← 55-13](#clase-55-13) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-15 →](#clase-55-15)</sub>
 <a id="clase-55-15"></a>
-- **55-15 · Ley Fintec y servicios financieros tecnológicos** — Presenta el marco que regula los servicios financieros que usan tecnología, como las plataformas de financiamiento; su estado actual se consulta en la fuente oficial.  
+- **55-15 · Reuniones de acreedores y negociación de acuerdos de reorganización** — Enseña a preparar una reunión con acreedores y a plantear las propuestas de un acuerdo de reorganización. Se trata de la estrategia de negociación, no de la votación formal.  
   <sub>[← 55-14](#clase-55-14) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-16 →](#clase-55-16)</sub>
 <a id="clase-55-16"></a>
-- **55-16 · Criptoactivos y regulación comparada** — Compara cómo distintos países regulan los activos digitales, sin afirmar un régimen único.  
+- **55-16 · Insolvencia y liquidación empresarial: coordinación de crisis con administradores y acreedores** — Explica cómo se coordina la crisis de una empresa entre sus administradores y sus acreedores antes y durante la liquidación.  
   <sub>[← 55-15](#clase-55-15) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-17 →](#clase-55-17)</sub>
 <a id="clase-55-17"></a>
-- **55-17 · Protección de datos y finanzas abiertas** — Explica cómo se comparten datos financieros con el consentimiento de la persona y qué resguardos se requieren.  
+- **55-17 · Audiencias y reuniones del procedimiento concursal: votación y acuerdos de acreedores** — Detalla cómo se desarrollan las audiencias y reuniones formales del concurso, con foco en la votación y en cómo se registran los acuerdos.  
   <sub>[← 55-16](#clase-55-16) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-18 →](#clase-55-18)</sub>
 <a id="clase-55-18"></a>
-- **55-18 · Hechos esenciales y deber de revelación en el mercado de valores: reserva y omisión de información** — Enseña qué hechos debe informar una empresa que cotiza en bolsa y en qué casos puede reservar temporalmente una información.  
+- **55-18 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 55-17](#clase-55-17) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-19 →](#clase-55-19)</sub>
 <a id="clase-55-19"></a>
-- **55-19 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **55-19 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 55-18](#clase-55-18) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-20 →](#clase-55-20)</sub>
 <a id="clase-55-20"></a>
-- **55-20 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 55-19](#clase-55-19) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-21 →](#clase-55-21)</sub>
-<a id="clase-55-21"></a>
-- **55-21 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 55-20](#clase-55-20) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [56-01 →](modulo-56.md#clase-56-01)</sub>
+- **55-20 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 55-19](#clase-55-19) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [56-01 →](modulo-56.md#clase-56-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Regulador y supervisado
+### Prenda general y preferencias
 
-Cada actor financiero tiene un supervisor que fija reglas, vigila y sanciona. Entender quién regula a quién ayuda a saber ante quién reclamar.
+Todos los bienes del deudor responden por sus deudas, pero algunos acreedores cobran antes según la ley, como ciertos créditos laborales, fiscales o con garantía real; el orden exacto se verifica en la fuente oficial. Piensa en una fila donde algunos tienen un lugar adelantado.
 
-### Título de crédito
+### Juicio ejecutivo
 
-Es un documento que incorpora un derecho de cobro y circula con reglas propias. Un pagaré FICTICIO puede cobrarse por la vía ejecutiva si cumple sus requisitos.
+Procede cuando existe un título que lleva fuerza ejecutiva. Es más rápido que un juicio ordinario porque la deuda ya consta. La defensa del deudor se limita a excepciones previstas.
 
-### Oferta pública y revelación
+### Reorganización y liquidación
 
-Quien ofrece valores al público debe entregar información veraz y completa. La regla busca que quien invierte decida con conocimiento, y no por rumor.
+La reorganización busca salvar una empresa viable con un acuerdo con sus acreedores; la liquidación vende los bienes para pagar. Elegir bien depende de si el negocio tiene futuro.
 
-### Información privilegiada
+### Junta de acreedores
 
-Es información relevante y no pública que otorga ventaja. Usarla para operar es una infracción, y los hechos esenciales buscan que la información se conozca de modo parejo.
+Es el órgano donde los acreedores votan acuerdos. En general, el resultado obliga a todos, incluso a quienes votaron en contra, si se alcanzan las mayorías que fija la ley. Preparar la mesa y los votos es parte del trabajo.
 
-### Servicios financieros tecnológicos
+### Acciones revocatorias
 
-La tecnología permite nuevos intermediarios, como plataformas de pagos o de financiamiento. Se regulan para proteger a usuarios y la estabilidad del sistema, y se comparan con regulaciones de otros países.
+Permiten dejar sin efecto ciertos actos del deudor hechos antes de la liquidación o del inicio del procedimiento concursal que perjudican a los acreedores, como vender un bien a un familiar a precio muy bajo.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que todo producto financiero está regulado igual. | Cada actor y producto tiene regulación propia o no la tiene; se verifica caso a caso. |
-| Pensar que un cheque garantiza el pago. | Puede rebotar; sus requisitos y consecuencias se regulan. |
-| Confundir factoring con crédito común. | Implica ceder una factura o documento a cambio de dinero; su estructura es distinta. |
-| Asumir que la manipulación de mercado solo se da en grandes operaciones. | Se evalúa por la conducta y su efecto, no solo por el tamaño. |
-| Pensar que criptoactivos están fuera del Derecho. | Hay regulación parcial y debates comparados; se estudia caso a caso. |
-| Entender el módulo como consejo de inversión. | Es una explicación jurídica, no una recomendación personal. |
+| Creer que todas las deudas se cobran con el mismo procedimiento. | Hay cobranza extrajudicial, ejecutiva y concursal, cada una con requisitos. |
+| Pensar que prescripción borra la deuda sin más. | La prescripción debe alegarse y tiene condiciones; se verifica en la norma. |
+| Confundir embargo con remate. | El embargo es la afectación del bien; el remate es su venta para pagar. |
+| Asumir que un concurso castiga siempre al deudor. | También ofrece salidas ordenadas y protección para continuar la actividad. |
+| Olvidar la responsabilidad de quienes administran. | Los administradores pueden responder por actuaciones durante la crisis. |
+| Pasar por alto la dimensión internacional. | Hay empresas con bienes en varios países; se estudia la insolvencia transfronteriza. |
 
 ## ✅ Al terminar podrás
 
-- Podrás identificar los reguladores del sistema financiero y sus funciones.
-- Podrás explicar los contratos bancarios y de crédito más comunes con ejemplos FICTICIOS.
-- Podrás distinguir letra de cambio, pagaré, factura y cheque.
-- Podrás describir cómo funciona una oferta pública de valores y quiénes intervienen.
-- Podrás explicar la información privilegiada, la manipulación de mercado y los hechos esenciales.
-- Podrás reconocer las obligaciones de prevención de lavado de activos.
-- Podrás comparar enfoques regulatorios sobre servicios financieros tecnológicos y criptoactivos.
+- Podrás explicar el derecho de prenda general y ordenar las preferencias de pago.
+- Podrás seguir la cobranza desde la gestión extrajudicial hasta el juicio ejecutivo.
+- Podrás distinguir embargo, remate y tercería.
+- Podrás comparar reorganización y liquidación de una empresa FICTICIA.
+- Podrás describir la verificación de créditos y la votación de acuerdos en la junta.
+- Podrás reconocer acciones revocatorias y responsabilidades concursales.
+- Podrás identificar delitos concursales y el tratamiento de la insolvencia transfronteriza.
 
 ## 📚 Cómo estudiar el módulo
 
-Recorre el módulo en tres tandas: banca y créditos, mercado de valores y riesgos y tecnología. Para cada producto, haz una ficha con partes, documento, regulador y riesgo. Con un caso FICTICIO de pyme que pide un crédito y emite bonos, sigue el recorrido jurídico completo.
+Sigue el curso de la deuda: cobranza, ejecución, concurso. En cada fase arma un diagrama de flujo con quién actúa, ante quién, qué se discute y cómo termina. Con un caso FICTICIO de empresa en crisis, realiza dos versiones: una de reorganización y otra de liquidación, y compara resultados.
 
-En el laboratorio adversarial te darán el relato FICTICIO de una pyme que pide un crédito y emite bonos, con un producto mal clasificado, por ejemplo un factoring tratado como préstamo, y una regla que ya no rige: márcalos y justifícalo con la fuente oficial. Luego resuelve la evaluación aplicada y la integración, y desconfía de las explicaciones de IA sobre criptoactivos y servicios fintech, que cambian rápido y nunca son fuente.
+El laboratorio adversarial de este módulo plantea crisis FICTICIAS con errores sembrados: un acreedor que cobra por la vía equivocada, una preferencia mal ordenada, un acuerdo votado sin las mayorías debidas. Debes detectarlos y explicar la consecuencia. Si una IA te explica mayorías o plazos de un concurso, contrástalo con la fuente. Resuelve luego la evaluación aplicada y la integración, y verifica en la fuente oficial cada quórum y plazo.
 
 ## 🏛️ Fuentes del módulo
 
@@ -175,12 +172,12 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas bancarias, de valores y de servicios financieros, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta. |
-| [Comisión para el Mercado Financiero](https://www.cmfchile.cl) | Regulación y supervisión bancaria, de valores y de seguros. |
-| [Unidad de Análisis Financiero](https://www.uaf.cl) | Prevención del lavado de activos y del financiamiento del terrorismo, distinta de la Comisión para el Mercado Financiero. |
-| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Derechos del consumidor financiero. |
-| [Servicio de Impuestos Internos](https://www.sii.cl) | Efectos tributarios de operaciones financieras. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones sobre cobro de créditos, cheques y pagarés, que se citan con tribunal, rol y fecha. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas de cobranza y de procedimientos concursales, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales civiles, juicios ejecutivos y causas concursales, para ubicar tribunal, rol y fecha de las resoluciones que se estudian. |
+| [Servicio de Impuestos Internos](https://www.sii.cl) | Créditos fiscales y tributación en la insolvencia. |
+| [Tesorería General de la República](https://www.tgr.cl) | Cobro de obligaciones fiscales y su lugar entre los acreedores de un deudor. |
+| [Comisión de las Naciones Unidas para el Derecho Mercantil Internacional](https://uncitral.un.org) | Textos modelo sobre insolvencia y cooperación transfronteriza, útiles para la clase de insolvencia transfronteriza y derecho comparado. |
+| [Superintendencia de Insolvencia y Reemprendimiento](https://www.superir.gob.cl) | Organismo del procedimiento concursal: punto de partida para liquidación y reorganización. |
 
 ## 🔗 Dónde encaja
 
@@ -188,10 +185,9 @@ Este módulo pertenece al [bloque E](../bloques/E/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 20 · Obligaciones](modulo-20.md)
-- [Módulo 21 · Contratos civiles](modulo-21.md)
-- [Módulo 48 · Sociedades y gobierno corporativo](modulo-48.md)
-- [Módulo 52 · Derecho tributario](modulo-52.md)
+- [Módulo 23 · Contratos civiles](modulo-23.md)
+- [Módulo 30 · Procesal civil: teoría general y juicio ordinario](modulo-30.md)
+- [Módulo 31 · Procesos especiales, recursos y ejecución](modulo-31.md)
 
 ## 📚 Clases
 
@@ -199,83 +195,68 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 55-01 | Sistema financiero chileno y sus reguladores | contenido | planificada |
-| 55-02 | Ley General de Bancos y supervisión bancaria | contenido | planificada |
-| 55-03 | Operaciones de crédito de dinero y contratos bancarios | contenido | planificada |
-| 55-04 | Tarjetas de crédito, factoring y créditos al consumo | contenido | planificada |
-| 55-05 | Cuenta corriente, cheques y medios de pago | contenido | planificada |
-| 55-06 | Títulos de crédito: letra de cambio, pagaré y factura | contenido | planificada |
-| 55-07 | Garantías bancarias y financiamiento estructurado | contenido | planificada |
-| 55-08 | Mercado de valores: oferta pública y emisores | contenido | planificada |
-| 55-09 | Intermediarios de valores y bolsas | contenido | planificada |
-| 55-10 | Fondos de inversión y administración de fondos | contenido | planificada |
-| 55-11 | Mercado de capitales: emisión de acciones, bonos y securitización | contenido | planificada |
-| 55-12 | Información privilegiada y manipulación de mercado | contenido | planificada |
-| 55-13 | Comisión para el Mercado Financiero: facultades sancionatorias | contenido | planificada |
-| 55-14 | Prevención de lavado de activos y financiamiento del terrorismo | contenido | planificada |
-| 55-15 | Ley Fintec y servicios financieros tecnológicos | contenido | planificada |
-| 55-16 | Criptoactivos y regulación comparada | contenido | planificada |
-| 55-17 | Protección de datos y finanzas abiertas | contenido | planificada |
-| 55-18 | Hechos esenciales y deber de revelación en el mercado de valores: reserva y omisión de información | contenido | planificada |
-| 55-19 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 55-20 | Evaluación aplicada | cierre | planificada |
-| 55-21 | Integración y control de vigencia | cierre | planificada |
+| 55-01 | Derecho de prenda general y preferencias de créditos | contenido | planificada |
+| 55-02 | Cobranza extrajudicial y prescripción de deudas | contenido | planificada |
+| 55-03 | Juicio ejecutivo y cumplimiento de títulos | contenido | planificada |
+| 55-04 | Embargo, remate y tercerías | contenido | planificada |
+| 55-05 | Ley de reorganización y liquidación de empresas y personas | contenido | planificada |
+| 55-06 | Procedimiento concursal de reorganización de la empresa deudora | contenido | planificada |
+| 55-07 | Acuerdo de reorganización judicial y extrajudicial | contenido | planificada |
+| 55-08 | Procedimiento concursal de liquidación de la empresa deudora | contenido | planificada |
+| 55-09 | Verificación de créditos y junta de acreedores | contenido | planificada |
+| 55-10 | Realización de bienes y pago a los acreedores | contenido | planificada |
+| 55-11 | Acciones revocatorias y responsabilidad concursal | contenido | planificada |
+| 55-12 | Procedimientos para personas deudoras | contenido | planificada |
+| 55-13 | Delitos concursales | contenido | planificada |
+| 55-14 | Insolvencia transfronteriza y derecho comparado | contenido | planificada |
+| 55-15 | Reuniones de acreedores y negociación de acuerdos de reorganización | contenido | planificada |
+| 55-16 | Insolvencia y liquidación empresarial: coordinación de crisis con administradores y acreedores | contenido | planificada |
+| 55-17 | Audiencias y reuniones del procedimiento concursal: votación y acuerdos de acreedores | contenido | planificada |
+| 55-18 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 55-19 | Evaluación aplicada | cierre | planificada |
+| 55-20 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-38 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
+25 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
 
-- **[amortización](../../docs/glosarios/letra-a.md):** Reducción gradual de una deuda con pagos, o reparto del costo de un bien intangible en el tiempo.
-- **[aval](../../docs/glosarios/letra-a.md):** Garantía personal que una persona da para responder del pago de un pagaré o letra.
-- **[boleta de garantía](../../docs/glosarios/letra-b.md):** Documento bancario que asegura que se cumplirá un contrato o una oferta.
-- **[bolsa de valores](../../docs/glosarios/letra-b.md):** Mercado organizado donde se compran y venden acciones y otros valores.
-- **[bono](../../docs/glosarios/letra-b.md):** Documento por el cual una empresa o el Estado se compromete a devolver un dinero con intereses.
-- **[cesión de créditos](../../docs/glosarios/letra-c.md):** Traspaso de un derecho de cobro de una persona a otra.
-- **[cheque](../../docs/glosarios/letra-c.md):** Orden escrita para que el banco pague una suma de dinero de la cuenta de quien lo firma.
-- **[clonación de tarjeta](../../docs/glosarios/letra-c.md):** Copiar los datos de una tarjeta para usarla sin que su dueño lo sepa.
-- **[Comisión para el Mercado Financiero](../../docs/glosarios/letra-c.md):** Organismo del Estado que supervisa bancos, bolsa y seguros.
-- **[corredor de bolsa](../../docs/glosarios/letra-c.md):** Profesional o empresa que compra y vende valores por encargo de otros.
-- **[costo total del crédito](../../docs/glosarios/letra-c.md):** Valor total que cuesta un préstamo, sumando intereses y otros cargos.
-- **[crédito de consumo](../../docs/glosarios/letra-c.md):** Préstamo que una persona pide para gastos personales, no para su negocio.
-- **[criptoactivo](../../docs/glosarios/letra-c.md):** Activo digital que se transfiere en redes electrónicas, como las criptomonedas.
-- **[cuenta corriente](../../docs/glosarios/letra-c.md):** Cuenta bancaria desde la que se puede girar dinero con cheques y otros medios.
-- **[depósito a plazo](../../docs/glosarios/letra-d.md):** Dinero que se deja en el banco por un tiempo fijo a cambio de intereses.
-- **[encaje bancario](../../docs/glosarios/letra-e.md):** Parte del dinero de los clientes que el banco debe mantener guardado como reserva.
-- **[endoso](../../docs/glosarios/letra-e.md):** Firma al reverso de un título para pasarlo a otra persona.
-- **[factoring](../../docs/glosarios/letra-f.md):** Venta de facturas por cobrar a una empresa financiera para obtener dinero antes.
-- **[factura](../../docs/glosarios/letra-f.md):** Documento que un vendedor entrega para registrar una venta, con datos del comprador y los impuestos.
-- **[finanzas abiertas](../../docs/glosarios/letra-f.md):** Sistema donde los clientes pueden compartir sus datos financieros con otras empresas con su permiso.
-- **[fondo mutuo](../../docs/glosarios/letra-f.md):** Dinero de muchas personas juntado y administrado por una empresa para invertirlo.
-- **[garantía bancaria](../../docs/glosarios/letra-g.md):** Compromiso del banco de pagar si su cliente no cumple una obligación.
-- **[información privilegiada](../../docs/glosarios/letra-i.md):** Datos importantes y no públicos que dan ventaja al comprar o vender valores.
-- **[interés compuesto](../../docs/glosarios/letra-i.md):** Interés que se calcula sobre el capital más los intereses ya acumulados.
-- **[interés convencional](../../docs/glosarios/letra-i.md):** Interés acordado libremente entre quien presta y quien recibe el préstamo, dentro de lo que la ley permite.
-- **[interés máximo convencional](../../docs/glosarios/letra-i.md):** Tope que la ley fija a los intereses que se pueden cobrar.
-- **[letra de cambio](../../docs/glosarios/letra-l.md):** Documento en que alguien ordena a otro pagar una suma a un tercero en una fecha.
-- **[levantamiento de la reserva bancaria](../../docs/glosarios/letra-l.md):** Autorización de la autoridad competente, por ejemplo un juez, para que un banco entregue datos protegidos de cuentas en una investigación.
-- **[oferta pública de valores](../../docs/glosarios/letra-o.md):** Invitar al público en general a comprar acciones, bonos u otros valores.
-- **[pagaré](../../docs/glosarios/letra-p.md):** Documento en que una persona promete pagar una suma a otra en una fecha.
-- **[protesto de cheque](../../docs/glosarios/letra-p.md):** Constancia de que un cheque no fue pagado por el banco.
-- **[reserva bancaria](../../docs/glosarios/letra-r.md):** Norma que protege los datos de las cuentas y operaciones de una persona frente a terceros.
-- **[securitización](../../docs/glosarios/letra-s.md):** Convertir deudas por cobrar en títulos que se pueden vender a inversionistas.
-- **[solvencia](../../docs/glosarios/letra-s.md):** Capacidad de una empresa para pagar todas sus deudas a largo plazo.
-- **[sujeto obligado](../../docs/glosarios/letra-s.md):** Persona o empresa a la que la ley le exige informar y controlar sus operaciones para prevenir delitos financieros.
-- **[tarjeta de crédito](../../docs/glosarios/letra-t.md):** Tarjeta que permite comprar hoy y pagar después, con un límite de crédito.
-- **[usura](../../docs/glosarios/letra-u.md):** Cobrar intereses que superan lo que la ley permite.
-- **[valores](../../docs/glosarios/letra-v.md):** Documentos o derechos negociables, como acciones y bonos, que representan inversión.
+- **[acción revocatoria concursal](../../docs/glosarios/letra-a.md):** Demanda para anular actos del deudor que dejaron sin bienes a los acreedores.
+- **[acuerdo de reorganización](../../docs/glosarios/letra-a.md):** Pacto entre deudor y acreedores para pagar de otra forma.
+- **[cobranza extrajudicial](../../docs/glosarios/letra-c.md):** Cobro de deudas sin ir a tribunales.
+- **[cobranza judicial](../../docs/glosarios/letra-c.md):** Cobro de una deuda mediante tribunales.
+- **[crédito privilegiado](../../docs/glosarios/letra-c.md):** Deuda que se paga antes que otras.
+- **[crédito valista](../../docs/glosarios/letra-c.md):** Deuda sin garantía ni privilegio.
+- **[delito concursal](../../docs/glosarios/letra-d.md):** Delito cometido en el contexto de una insolvencia.
+- **[fianza y aval](../../docs/glosarios/letra-f.md):** Garantía en que un tercero se obliga a pagar si el deudor no cumple.
+- **[formalidad por vía de prueba](../../docs/glosarios/letra-f.md):** Es una forma que sirve para probar el acto, pero que no lo hace nulo si falta.
+- **[insolvencia transfronteriza](../../docs/glosarios/letra-i.md):** Concurso con bienes o acreedores en varios países.
+- **[juicio ejecutivo](../../docs/glosarios/letra-j.md):** Juicio rápido para cobrar una deuda que consta en un documento con fuerza.
+- **[junta de acreedores](../../docs/glosarios/letra-j.md):** Reunión de acreedores para decidir sobre el concurso.
+- **[liquidación concursal](../../docs/glosarios/letra-l.md):** Venta de los bienes de un deudor para pagar a sus acreedores.
+- **[liquidador](../../docs/glosarios/letra-l.md):** Persona que vende los bienes del deudor en una liquidación.
+- **[oposición a la ejecución](../../docs/glosarios/letra-o.md):** Defensa del deudor contra el cobro.
+- **[persona deudora](../../docs/glosarios/letra-p.md):** Persona natural en situación de sobreendeudamiento.
+- **[preferencia de créditos](../../docs/glosarios/letra-p.md):** Orden en que se pagan las deudas cuando no alcanza para todos.
+- **[prenda general de los acreedores](../../docs/glosarios/letra-p.md):** Todos los bienes del deudor sirven para pagar sus deudas.
+- **[prenda sin desplazamiento](../../docs/glosarios/letra-p.md):** Garantía sobre un bien que el deudor sigue usando.
+- **[prescripción de la deuda](../../docs/glosarios/letra-p.md):** Pérdida del derecho a cobrar por el paso del tiempo.
+- **[renegociación de deudas](../../docs/glosarios/letra-r.md):** Nuevo acuerdo de pago para una persona endeudada.
+- **[reorganización de empresa deudora](../../docs/glosarios/letra-r.md):** Procedimiento para que una empresa en problemas llegue a acuerdo con sus acreedores y siga funcionando.
+- **[Superintendencia de Insolvencia y Reemprendimiento](../../docs/glosarios/letra-s.md):** Organismo que supervisa procesos de insolvencia.
+- **[veedor](../../docs/glosarios/letra-v.md):** Persona que supervisa el proceso de reorganización.
+- **[verificación de créditos](../../docs/glosarios/letra-v.md):** Acreditar ante el proceso la deuda que se tiene contra el deudor.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 55-19. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 55-20, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 55-18. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 55-19, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Corporativo y M&A](../../rutas/corporativo.md)
-- [Compliance y derecho penal económico](../../rutas/compliance.md)
-- [Financiero y fintech](../../rutas/financiero.md)
-- [Abogado de superintendencias y reguladores](../../rutas/regulador-sectorial.md)
+- [Abogado del Estado y defensa fiscal](../../rutas/abogado-del-estado.md)
+- [Liquidador, veedor y asesor concursal](../../rutas/liquidador-concursal.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

@@ -1,90 +1,104 @@
 {
- "de_que_trata": "Este módulo explica cómo el mundo protege los derechos humanos a través de las Naciones Unidas. Parte por la pregunta más básica, qué son los derechos humanos y por qué se dicen universales, y avanza hacia las herramientas concretas: los grandes pactos, las convenciones sobre temas específicos, los comités que vigilan su cumplimiento y los caminos que tiene una persona para denunciar una violación.\n\nPrimero se estudia el origen histórico, desde la Declaración Universal posterior a la Segunda Guerra Mundial, y los dos pactos que la desarrollaron: uno de derechos civiles y políticos y otro de derechos económicos, sociales y culturales. Luego se comparan las convenciones sobre tortura, discriminación racial, mujer, niñez, migrantes, refugiados, apátridas y personas con discapacidad. La segunda parte pasa a los mecanismos: los comités de tratados, sus observaciones generales, las comunicaciones individuales, el Consejo de Derechos Humanos con su examen periódico universal, y los relatores especiales.\n\nLa tercera parte baja a la práctica chilena: cómo se incorporan los tratados al Derecho interno, cómo lee un abogado los informes periódicos de Chile y las recomendaciones recibidas, qué dicen los principios sobre empresas y derechos humanos y cómo funciona la litigación estratégica de interés público. Una clase final compara con el sistema europeo y otros regionales. Quien termina sabe a qué órgano acudir, con qué efecto y con qué límites, sin confundir una recomendación con una sentencia.",
- "por_que_aqui": "Este módulo inaugura el bloque internacional y comparado. Antes que el sistema interamericano, que se estudia en el módulo siguiente, conviene conocer el sistema universal, porque es el marco general en el que los regionales se ubican y del que toman muchos conceptos. Aquí se aprende el vocabulario común: tratado, comité, observación general, examen periódico, dictamen.\n\nDa por sabidas las nociones de Derecho constitucional sobre derechos fundamentales y la idea de jerarquía de normas. No supone haber estudiado Derecho internacional público, aunque el módulo sobre derecho internacional público y tratados, que viene después, profundiza lo que aquí solo se usa: cómo se celebra, se interpreta y se termina un tratado.\n\nHabilita tres cosas: leer con criterio el sistema interamericano, entender cómo Chile responde ante organismos internacionales, y preparar causas de interés público en las que se combinan vías internas e internacionales. Por eso va primero: sin el mapa universal, los sistemas regionales parecen piezas sueltas.",
- "antes_de_empezar": "Conviene saber qué es un derecho fundamental y cómo se protege dentro de un país, por ejemplo mediante acciones constitucionales. No se necesita dominar historia ni inglés, aunque muchos documentos de la ONU están también en español en sus sitios oficiales.\n\nEl hábito más útil en este módulo es distinguir con cuidado el tipo de acto internacional que se está leyendo: un tratado obliga, una observación general interpreta, una recomendación orienta, un dictamen individual tiene un valor propio que se discute. Anota siempre de qué clase de documento se trata antes de citarlo.\n\nOtro hábito: nunca atribuyas a un tratado lo que no dice. Cada vez que una clase mencione una regla de incorporación en Chile o el estado de ratificación de un tratado, se verifica en la fuente oficial al desarrollar la clase, con fecha de consulta.",
+ "de_que_trata": "Este módulo trata de proteger lo que la mente produce. Comienza con los fundamentos de la propiedad intelectual e industrial, y con su gran división: el derecho de autor y los derechos conexos, por un lado, y las marcas, patentes, diseños y otros registros industriales, por el otro. La primera parte recorre el derecho de autor: obra y autoría, derechos patrimoniales y morales, limitaciones y excepciones, gestión colectiva, contratos de cesión y licencia, derechos conexos de artistas, productores y organismos de radiodifusión, y la protección del software y de las bases de datos, con licencias abiertas.\n\nLa segunda parte estudia la propiedad industrial y el Instituto Nacional de Propiedad Industrial: registro, oposición y uso de marcas, marcas notorias y conflictos entre signos, patentes de invención, modelos de utilidad, diseños industriales, secretos comerciales, indicaciones geográficas y denominaciones de origen, obtenciones vegetales y conocimientos tradicionales.\n\nLa tercera parte trata de cómo se defienden estos derechos: infracciones, medidas cautelares, acciones civiles y penales; tratados internacionales; comparación con otros sistemas; y la gran pregunta actual de las obras y contenidos generados con inteligencia artificial.\n\nSe usan casos FICTICIOS: una canción, un logotipo, una receta, un invento.\n\nEl módulo dedica además un recorrido completo al software y a sus documentos: quién es titular de un programa, qué dice una licencia cláusula por cláusula, cómo funcionan las licencias abiertas, qué usos permite la ley sin autorización y cómo se prueba una infracción. Cierra con un taller de redacción sobre un caso FICTICIO.",
+ "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador, Contratos civiles y Responsabilidad civil. Del derecho administrativo toma la lógica de registro y de procedimientos ante un servicio público; de los contratos, la cesión y la licencia; de la responsabilidad civil, las acciones por infracción.\n\nSe conecta con Startups, venture capital y emprendimiento, donde los activos intangibles son el centro del valor; con Telecomunicaciones, medios, publicidad y plataformas, por contenidos y remoción por infracción; con Delitos económicos, por los delitos contra la propiedad intelectual e industrial; con Comercio internacional, inversión y arbitraje internacional, por tratados; con LegalTech, datos y inteligencia artificial jurídica; y con Pueblos indígenas y derecho, por los conocimientos tradicionales.\n\nAl cerrarlo, quien estudia puede decidir, ante una creación FICTICIA, si le corresponde derecho de autor, marca, patente u otro registro, y qué vía de defensa existe si alguien la copia.",
+ "antes_de_empezar": "No se necesita saber de arte ni de ingeniería. Para cada tema conviene pensar en una creación FICTICIA concreta: una melodía, una marca de panadería, un invento mecánico. Observa a qué régimen pertenece cada una.\n\nPara cada creación FICTICIA arma una tabla de cuatro columnas: titular, duración, si exige registro y usos permitidos sin autorización. Los plazos y requisitos se verifican en la norma vigente y en el sitio del Instituto Nacional de Propiedad Industrial; el organismo que lleva el registro del derecho de autor también se verifica en su sitio oficial al desarrollar la clase. El módulo no ofrece asesoría para un caso real.",
  "conceptos_clave": [
   {
-   "titulo": "Universalidad",
-   "texto": "Los derechos humanos se atribuyen a toda persona por ser persona, no por pertenecer a un país. Es como la regla de que a todo paciente se le debe atender con dignidad sin importar de dónde venga: la regla no depende de la nacionalidad."
+   "titulo": "Obra y autoría",
+   "texto": "El derecho de autor protege la expresión original, no la idea. La protección nace con la creación, sin registro obligatorio. Dos personas pueden escribir sobre un mismo tema; lo protegido es el modo propio de expresarlo."
   },
   {
-   "titulo": "Obligaciones inmediatas y progresivas",
-   "texto": "Algunos derechos exigen cumplimiento inmediato, como no torturar; otros, como la vivienda, se logran de modo gradual con el máximo de recursos disponibles. Distinguirlos evita decir que el Estado 'incumplió' por no haber logrado todo de golpe."
+   "titulo": "Derechos morales y patrimoniales",
+   "texto": "Los morales ligan la obra con su autor, como el derecho a ser reconocido. Los patrimoniales permiten explotarla económicamente y pueden cederse o licenciarse."
   },
   {
-   "titulo": "Comités y observaciones generales",
-   "texto": "Cada gran tratado tiene un comité de personas expertas que vigila su cumplimiento y publica interpretaciones. Su peso es persuasivo e interpretativo; se citan con prudencia, indicando qué comité y qué documento."
+   "titulo": "Marca",
+   "texto": "Es el signo que distingue productos o servicios en el mercado. Se registra, puede ser objetada si se confunde con otra y se pierde si no se usa. Una marca FICTICIA parecida a otra famosa genera conflicto."
   },
   {
-   "titulo": "Comunicación individual",
-   "texto": "Es la denuncia de una persona ante un comité por una violación, tras agotar los recursos internos, cuando el Estado aceptó ese mecanismo. Ejemplo FICTICIO: una persona sin respuesta de los tribunales de su país acude al comité del tratado correspondiente."
+   "titulo": "Patente",
+   "texto": "Protege una invención nueva, con nivel inventivo y aplicación industrial, a cambio de divulgarla. Es un monopolio temporal."
   },
   {
-   "titulo": "Examen periódico universal",
-   "texto": "Es una revisión en que los Estados evalúan entre sí la situación de derechos humanos de cada país. Funciona como una auditoría entre pares: produce recomendaciones, no sentencias."
+   "titulo": "La licencia autoriza, no vende",
+   "texto": "Licenciar un programa es permitir ciertos usos bajo condiciones; la titularidad de la obra no pasa a quien la usa salvo que se ceda. Lo que no aparece autorizado no se presume concedido. Ejemplo FICTICIO: una empresa compra una licencia para diez puestos y la instala en cuarenta."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Tratar toda recomendación internacional como si fuera una sentencia obligatoria.",
-   "correccion": "Se distingue entre tratado, dictamen, observación general y recomendación; cada uno tiene un valor distinto y se cita como tal."
+   "error": "Creer que el derecho de autor protege ideas.",
+   "correccion": "Protege la forma de expresión de una idea."
   },
   {
-   "error": "Creer que todos los derechos humanos se exigen igual y al mismo tiempo.",
-   "correccion": "Hay obligaciones inmediatas y obligaciones de cumplimiento progresivo; hay que identificar cuál es la que se invoca."
+   "error": "Pensar que sin registro no hay protección de autor.",
+   "correccion": "El derecho nace con la creación, aunque el registro ayuda a probar."
   },
   {
-   "error": "Confundir el sistema universal con el interamericano.",
-   "correccion": "Son sistemas distintos, con órganos distintos; el universal es de la ONU y el interamericano de la OEA, y se estudia en otro módulo."
+   "error": "Confundir marca con nombre de empresa.",
+   "correccion": "Son figuras distintas con registros distintos."
   },
   {
-   "error": "Olvidar el agotamiento de los recursos internos.",
-   "correccion": "Para acudir a un comité se exigen requisitos, entre ellos haber intentado las vías internas; la clase enseña a revisarlos antes."
+   "error": "Suponer que toda copia es infracción.",
+   "correccion": "Existen limitaciones y excepciones, como la cita o ciertos usos educativos."
   },
   {
-   "error": "Afirmar que Chile obedece un tratado sin revisar cómo se incorporó.",
-   "correccion": "Se verifica el procedimiento de incorporación y la vigencia en la fuente oficial al desarrollar la clase."
+   "error": "Creer que una licencia abierta significa renunciar a todo.",
+   "correccion": "Se otorgan permisos bajo condiciones que se deben cumplir."
   },
   {
-   "error": "Usar la litigación estratégica como si fuera cualquier demanda.",
-   "correccion": "Busca cambiar una situación general; exige elegir bien el caso, los aliados y respetar los límites éticos y los intereses de la persona afectada."
+   "error": "Creer que el código publicado en internet se puede usar libremente.",
+   "correccion": "Que se pueda ver no significa que se pueda copiar o distribuir: hay que leer su licencia; sin licencia, no se presume permiso."
+  },
+  {
+   "error": "Suponer que quien paga un desarrollo siempre recibe todo sin escrito.",
+   "correccion": "La regla depende del vínculo y de lo pactado; se revisa la norma vigente y se deja la titularidad por escrito."
   }
  ],
  "al_terminar": [
-  "explicarás qué son los derechos humanos y por qué se dicen universales",
-  "distinguirás los dos grandes pactos y las convenciones temáticas, y elegirás el tratado aplicable a un caso",
-  "diferenciarás el valor de un tratado, una observación general, un dictamen y una recomendación",
-  "describirás cómo una persona presenta una comunicación individual ante un comité y qué efecto tiene",
-  "leerás los informes de Chile y las recomendaciones recibidas con sentido crítico",
-  "explicarás cómo se incorporan los tratados de derechos humanos al Derecho chileno",
-  "reconocerás los límites y las posibilidades de la litigación estratégica de interés público"
+  "Podrás explicar la diferencia entre propiedad intelectual y propiedad industrial.",
+  "Podrás distinguir derechos morales y patrimoniales y los contratos de cesión y licencia.",
+  "Podrás identificar una limitación al derecho de autor aplicable a un caso FICTICIO.",
+  "Podrás explicar el registro, la oposición y el uso de una marca.",
+  "Podrás describir los requisitos de una patente y la diferencia con modelo de utilidad y diseño.",
+  "Podrás reconocer secretos comerciales, indicaciones geográficas y obtenciones vegetales.",
+  "Podrás plantear las vías civiles y penales frente a una infracción y discutir las preguntas sobre obras con IA."
  ],
- "como_estudiar": "Haz el módulo en tres vueltas. Primera: fundamentos, historia y pactos, con un cuadro que compare derechos civiles y derechos sociales. Segunda: convenciones temáticas, comités y mecanismos de denuncia, con una tabla que diga quién vigila qué y qué efecto tiene su decisión. Tercera: Chile, empresas, litigación estratégica y sistemas regionales.\n\nPara cada clase redacta un caso FICTICIO de cinco líneas y decide qué tratado y qué órgano corresponden. En el laboratorio adversarial pide a una IA que cite una observación general y comprueba si existe en el sitio oficial; si no aparece, descártala. La evaluación aplicada propone una situación con migrantes o con una empresa: justifica la vía elegida. Cierra con la lista de documentos que debes revisar por vigencia.",
+ "como_estudiar": "Estudia en dos tramos: autor y conexos, y propiedad industrial. Para cada tipo de creación, completa una ficha con titular, protección, duración, registro y límites. Con una creación FICTICIA, simula el proceso de registro de una marca y su oposición.\n\nEn el laboratorio adversarial intenta registrar como marca lo que es una obra, o proteger como patente lo que es solo una idea, y explica el error. Sobre las obras generadas con IA no hay una respuesta segura que memorizar: una IA puede inventar jurisprudencia y no es fuente. Cierra con la evaluación aplicada y la integración, verificando cada plazo y requisito en la fuente oficial.",
  "fuentes": [
   {
-   "nombre": "Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos",
-   "descripcion": "Tratados, comités, examen periódico y relatores",
-   "url": "https://www.ohchr.org"
+   "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
+   "descripcion": "Texto vigente de las leyes de propiedad intelectual e industrial. Sirve para citarlas con jurisdicción, número y fecha de consulta.",
+   "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Ministerio de Relaciones Exteriores",
-   "descripcion": "Estado de los tratados ratificados por Chile",
-   "url": "https://www.minrel.gob.cl"
+   "nombre": "Instituto Nacional de Propiedad Industrial",
+   "descripcion": "Registro de marcas y patentes, oposiciones y estado de los trámites de propiedad industrial.",
+   "url": "https://www.inapi.cl"
   },
   {
-   "nombre": "Instituto Nacional de Derechos Humanos",
-   "descripcion": "Informes y seguimiento de recomendaciones en Chile",
-   "url": "https://www.indh.cl"
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Sentencias sobre infracciones de marcas, patentes y derecho de autor, ubicadas por tribunal, rol y fecha.",
+   "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Texto de la Constitución y de los tratados vigentes",
-   "url": "https://www.bcn.cl"
+   "nombre": "Servicio Nacional de Aduanas",
+   "descripcion": "Control en frontera de mercancías que infringen derechos de marca o de autor.",
+   "url": "https://www.aduana.cl"
   },
   {
-   "nombre": "Organización de los Estados Americanos",
-   "descripcion": "Contraste con el sistema regional",
-   "url": "https://www.oas.org"
+   "nombre": "Organización Mundial de la Propiedad Intelectual",
+   "descripcion": "Tratados internacionales de propiedad intelectual e industrial, para la comparación con otros sistemas.",
+   "url": "https://www.wipo.int"
+  },
+  {
+   "nombre": "Departamento de Derechos Intelectuales",
+   "descripcion": "Registro de derechos de autor, incluidos los programas computacionales.",
+   "url": "https://www.propiedadintelectual.gob.cl"
+  },
+  {
+   "nombre": "SPDX · lista de licencias",
+   "descripcion": "Identificadores y textos de licencias de software; referencia técnica, no oficial del Estado.",
+   "url": "https://spdx.org/licenses/"
   }
  ]
 }

@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 69 · Derecho internacional público y tratados
+# Módulo 69 · Transporte, marítimo, aeronáutico y espacial
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,170 +16,137 @@
 
 ![Módulo 69](../../assets/modulos/modulo-69.svg)
 
-**Bloque G · Internacional y comparado** · 25 clases (22 de contenido y 3 de cierre) · Clases 69-01–69-25 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 14 clases (11 de contenido y 3 de cierre) · Clases 69-01–69-14 · Jurisdicción principal: Chile
 
-[← Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 70 →](modulo-70.md)
+[← Módulo 68](modulo-68.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 70 →](modulo-70.md)
 
 ## 🎯 Objetivo
 
-aplicar las fuentes, sujetos y reglas del derecho internacional y el régimen de tratados en el contexto chileno.
+conocer los regímenes del transporte terrestre, marítimo, aéreo y espacial y sus reglas de responsabilidad.
 
 ## 📖 De qué trata
 
-Presenta el derecho internacional público: cómo se crean las normas entre Estados, quiénes son sujetos del Derecho internacional, cómo funcionan los tratados, qué es la responsabilidad del Estado y cómo se resuelven las controversias. Incluye el mar, el medio ambiente, las organizaciones internacionales y la práctica ante tribunales.
+Recorre el Derecho del transporte en tierra, mar, aire y espacio, junto con el régimen portuario. Explica contratos, responsabilidad, seguros y autoridades. Sirve para resolver casos de accidentes, mercaderías, pasajeros y navegación.
 
-Este módulo es el mapa general del Derecho entre Estados. Responde preguntas básicas: quién puede obligarse en el plano internacional, de dónde salen las reglas y qué ocurre cuando un Estado incumple. Se parte por el concepto y la evolución del derecho internacional público, sus fuentes (tratado, costumbre y principios generales), la jerarquía de normas y las normas imperativas que ningún acuerdo puede desplazar.
+El módulo recorre los medios por los que se mueven las personas y las cosas: tierra, mar, aire y espacio. Parte con el transporte terrestre: contrato de transporte de personas y mercaderías, ley de tránsito, licencias, responsabilidad por accidentes y regulación del transporte público.
 
-La segunda parte se centra en los tratados, que son el instrumento más usado. Se explica la Convención de Viena sobre el Derecho de los Tratados, cómo se celebran, se reservan, entran en vigor, se interpretan y terminan, y qué lugar ocupan las fuentes no vinculantes o soft law. Para Chile se estudia el procedimiento de aprobación y ratificación y el rango del tratado dentro del ordenamiento interno. Se agregan la responsabilidad internacional del Estado, las inmunidades de jurisdicción y de ejecución, la solución pacífica de controversias y el papel de la Corte Internacional de Justicia.
+La segunda parte entra al derecho marítimo: nave, armador y la Dirección General del Territorio Marítimo y Marina Mercante; contrato de fletamento, conocimiento de embarque, avería gruesa, abordaje, salvamento y contaminación marina; y el régimen portuario con puertos, empresas portuarias y concesiones.
 
-La tercera parte recorre espacios y temas especiales: territorio, mar y espacios internacionales, derecho del mar con sus zonas y delimitaciones, medio ambiente y cambio climático, Antártica y polos, integración regional (Mercosur, Alianza del Pacífico y UNASUR, cuya situación vigente se verifica en la fuente oficial) y organismos internacionales y su funcionariado. Cierra con la práctica de audiencias orales ante tribunales internacionales. Es una materia amplia; el módulo la ordena para que cada pieza tenga su lugar y su fuente oficial.
+La tercera parte trata del derecho aeronáutico y del espacial: Código Aeronáutico, Dirección General de Aeronáutica Civil, transporte aéreo, Convenio de Montreal y derechos del pasajero, y tratados y responsabilidad internacional en el espacio. La parte final sobre seguros del transporte y responsabilidad del porteador conecta los modos entre sí.
+
+El hilo común es la responsabilidad: quién responde cuando la carga se pierde, el pasajero se retrasa o hay un accidente. Se trabaja con casos FICTICIOS: un camión que entrega tarde, un buque con carga dañada, un vuelo cancelado.
 
 ![Recorrido de las clases del módulo 69](../../assets/modulos/modulo-69-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo viene después de los dos de derechos humanos, que ya mostraron el funcionamiento de tratados y órganos internacionales en un campo concreto. Aquí se vuelve al tronco común: las reglas generales que sostienen todos esos sistemas. Es como pasar de estudiar dos edificios a estudiar los cimientos que comparten.
+Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Responsabilidad civil contractual y extracontractual. Lo primero, por la intervención de autoridades de tránsito, marítimas y aeronáuticas; lo segundo, porque el centro del transporte es la responsabilidad por daños y pérdidas.
 
-Da por sabidos los conceptos de norma, jerarquía y Estado del Derecho constitucional, y la idea de responsabilidad del Derecho civil. No exige conocimientos previos de relaciones internacionales. Habilita los módulos siguientes del bloque: el derecho internacional privado, que se ocupa de casos entre particulares con elementos extranjeros, el derecho penal internacional y el comercio y la inversión internacionales, que usan la teoría de los tratados y de la responsabilidad del Estado.
+Se conecta con Seguros, que trata los seguros del transporte; con Contratos comerciales y fusiones y adquisiciones, por los contratos de transporte y logística; con Comercio internacional, inversión y arbitraje internacional, por el transporte de mercancías; con Derecho tributario y Litigación tributaria y aduanera, por el régimen aduanero de las cargas; con Derecho ambiental, por contaminación marina; y con Derecho internacional público y tratados, por el derecho espacial.
 
-También conecta con el módulo de pesca y recursos del mar del bloque de materias especiales, que retoma el derecho del mar visto aquí, y con el de emergencias y catástrofes, donde reaparece el cambio climático.
+Al cerrarlo, quien estudia puede seguir una misma carga FICTICIA por camión, buque y avión y decir en cada tramo qué contrato, qué autoridad y qué régimen de responsabilidad se aplican.
 
 ## 🧰 Antes de empezar
 
-Es útil saber cómo se aprueba una ley en Chile y qué hace un Presidente de la República en materia de relaciones exteriores, pero el módulo lo recuerda. No hace falta manejar idiomas extranjeros, aunque los textos originales de muchos tratados están en inglés y en francés; se trabajará con traducciones oficiales cuando existan.
+No se requiere conocimiento técnico de navegación ni de aviación. Se explican los términos con ejemplos simples. Conviene tener una idea clara de qué es un contrato de transporte: alguien se obliga a trasladar personas o cosas de un lugar a otro por un precio.
 
-Hábitos de estudio propios: distinguir siempre entre un tratado vigente para Chile y uno solo firmado o aprobado por otros Estados; anotar para cada tratado la fecha de vigencia y la fecha de consulta; y no confundir una resolución de un organismo internacional, que a menudo es soft law, con una obligación jurídica.
-
-Cuando una clase mencione plazos, mayorías o procedimientos internos de aprobación, se verifica en la fuente oficial al desarrollarla. No se cita ningún artículo desde la memoria.
+Para cada modo de transporte, completa una ficha con cuatro datos: el contrato, la autoridad, quién responde y hasta dónde. Los convenios internacionales se citan por su nombre desde la fuente oficial, sin transcribir números, y los límites de responsabilidad se verifican en el texto vigente. Los casos son FICTICIOS.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-69-01"></a>
-- **69-01 · Concepto y evolución del derecho internacional público** — Explica qué es el Derecho internacional público, cómo ha evolucionado y en qué se diferencia del Derecho interno. Sirve para fijar las ideas de base.  
-  <sub>[← 68-19](modulo-68.md#clase-68-19) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-02 →](#clase-69-02)</sub>
+- **69-01 · Contrato de transporte terrestre de personas y mercaderías** — Explica el contrato por el que alguien traslada personas o cosas por tierra a cambio de un precio, y las obligaciones del porteador, como entregar a salvo y a tiempo.  
+  <sub>[← 68-24](modulo-68.md#clase-68-24) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque F](../bloques/F/README.md) · [69-02 →](#clase-69-02)</sub>
 <a id="clase-69-02"></a>
-- **69-02 · Fuentes: tratado, costumbre y principios generales** — Presenta las tres grandes fuentes, qué las distingue y cómo se prueba cada una. Enseña a identificar la fuente adecuada ante un caso.  
-  <sub>[← 69-01](#clase-69-01) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-03 →](#clase-69-03)</sub>
+- **69-02 · Ley de Tránsito, licencias y responsabilidad por accidentes** — Presenta las reglas del tránsito y de las licencias de conducir y cuándo quien conduce responde por un accidente.  
+  <sub>[← 69-01](#clase-69-01) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque F](../bloques/F/README.md) · [69-03 →](#clase-69-03)</sub>
 <a id="clase-69-03"></a>
-- **69-03 · Jerarquía de normas y normas imperativas de derecho internacional** — Explica cómo se ordenan las normas internacionales y qué son las normas imperativas que ningún acuerdo puede desconocer.  
-  <sub>[← 69-02](#clase-69-02) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-04 →](#clase-69-04)</sub>
+- **69-03 · Transporte público y regulación de servicios** — Estudia cómo se regulan los buses, taxis y otros servicios públicos de pasajeros, y qué derechos tiene quien los usa.  
+  <sub>[← 69-02](#clase-69-02) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque F](../bloques/F/README.md) · [69-04 →](#clase-69-04)</sub>
 <a id="clase-69-04"></a>
-- **69-04 · Sujetos del derecho internacional: Estados y organizaciones** — Describe quiénes tienen personalidad internacional y qué diferencia a un Estado de una organización. Aclara el lugar de las personas y las empresas.  
-  <sub>[← 69-03](#clase-69-03) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-05 →](#clase-69-05)</sub>
+- **69-04 · Derecho marítimo: nave, armador y Dirección General del Territorio Marítimo** — Introduce las ideas básicas del derecho del mar: qué es una nave, quién la explota como armador y qué hace la autoridad marítima.  
+  <sub>[← 69-03](#clase-69-03) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque F](../bloques/F/README.md) · [69-05 →](#clase-69-05)</sub>
 <a id="clase-69-05"></a>
-- **69-05 · Convención de Viena sobre el Derecho de los Tratados** — Enseña la estructura básica de esta convención y las reglas que ordenan cómo se hacen y se aplican los tratados. Se verifica la fuente oficial.  
-  <sub>[← 69-04](#clase-69-04) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-06 →](#clase-69-06)</sub>
+- **69-05 · Contrato de fletamento, conocimiento de embarque y avería gruesa** — Compara el contrato para usar un buque, el documento que acredita la carga embarcada y la avería gruesa, que reparte entre los interesados los sacrificios hechos para salvar la expedición.  
+  <sub>[← 69-04](#clase-69-04) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque F](../bloques/F/README.md) · [69-06 →](#clase-69-06)</sub>
 <a id="clase-69-06"></a>
-- **69-06 · Celebración, reservas y entrada en vigor de tratados** — Explica cómo se pasa de la negociación a la entrada en vigor, y qué son las reservas, que ajustan el efecto de un tratado para un Estado.  
-  <sub>[← 69-05](#clase-69-05) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-07 →](#clase-69-07)</sub>
+- **69-06 · Abordaje, salvamento y contaminación marina** — Estudia tres hechos del mar: el choque entre naves, el rescate de una nave o de su carga y la contaminación marina, con sus responsabilidades.  
+  <sub>[← 69-05](#clase-69-05) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque F](../bloques/F/README.md) · [69-07 →](#clase-69-07)</sub>
 <a id="clase-69-07"></a>
-- **69-07 · Interpretación y terminación de tratados** — Enseña las reglas de interpretación de buena fe y las causas por las que un tratado termina o se suspende. Sirve para argumentar el sentido de un texto.  
-  <sub>[← 69-06](#clase-69-06) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-08 →](#clase-69-08)</sub>
+- **69-07 · Código Aeronáutico y Dirección General de Aeronáutica Civil** — Explica el código que ordena la aviación civil y qué organismo autoriza aeronaves, aeropuertos y personal.  
+  <sub>[← 69-06](#clase-69-06) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque F](../bloques/F/README.md) · [69-08 →](#clase-69-08)</sub>
 <a id="clase-69-08"></a>
-- **69-08 · Soft law, resoluciones y fuentes no vinculantes en la práctica** — Distingue lo que obliga de lo que solo orienta, como resoluciones y declaraciones, y explica por qué influyen en la práctica.  
-  <sub>[← 69-07](#clase-69-07) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-09 →](#clase-69-09)</sub>
+- **69-08 · Transporte aéreo: Convenio de Montreal y derechos del pasajero** — Estudia el transporte aéreo de pasajeros, el convenio internacional que fija la responsabilidad por daños y retrasos y los derechos ante una cancelación. Los límites se verifican en la fuente oficial.  
+  <sub>[← 69-07](#clase-69-07) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque F](../bloques/F/README.md) · [69-09 →](#clase-69-09)</sub>
 <a id="clase-69-09"></a>
-- **69-09 · Procedimiento de aprobación y ratificación de tratados en Chile** — Explica el camino que sigue un tratado en Chile desde su firma hasta su vigencia interna, con las instituciones que intervienen. Se verifica la fuente oficial.  
-  <sub>[← 69-08](#clase-69-08) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-10 →](#clase-69-10)</sub>
+- **69-09 · Seguros del transporte y responsabilidad del porteador** — Presenta los seguros que cubren daños en el transporte y cuándo responde el porteador o su aseguradora, comparando el caso terrestre, el marítimo y el aéreo.  
+  <sub>[← 69-08](#clase-69-08) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque F](../bloques/F/README.md) · [69-10 →](#clase-69-10)</sub>
 <a id="clase-69-10"></a>
-- **69-10 · Rango de los tratados en el ordenamiento interno chileno** — Explica qué lugar ocupan los tratados en la jerarquía normativa chilena y cómo se discute ese rango. Sirve para argumentar con prudencia.  
-  <sub>[← 69-09](#clase-69-09) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-11 →](#clase-69-11)</sub>
+- **69-10 · Derecho espacial: tratados y responsabilidad internacional** — Explica los tratados que ordenan el uso del espacio y qué Estado responde internacionalmente por los objetos que lanza.  
+  <sub>[← 69-09](#clase-69-09) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque F](../bloques/F/README.md) · [69-11 →](#clase-69-11)</sub>
 <a id="clase-69-11"></a>
-- **69-11 · Responsabilidad internacional del Estado** — Enseña cuándo un hecho se atribuye a un Estado, qué es un hecho ilícito y qué consecuencias tiene, como cesar y reparar.  
-  <sub>[← 69-10](#clase-69-10) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-12 →](#clase-69-12)</sub>
+- **69-11 · Régimen portuario: puertos, empresas portuarias y concesiones** — Estudia cómo se organizan los puertos, qué hacen las empresas portuarias y cómo se otorgan concesiones para operarlos.  
+  <sub>[← 69-10](#clase-69-10) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque F](../bloques/F/README.md) · [69-12 →](#clase-69-12)</sub>
 <a id="clase-69-12"></a>
-- **69-12 · Inmunidades de jurisdicción y de ejecución de Estados y agentes** — Explica por qué un Estado y sus agentes pueden no ser juzgados o ejecutados en otro país, y cuáles son las excepciones. Sirve para casos con Estados extranjeros.  
-  <sub>[← 69-11](#clase-69-11) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-13 →](#clase-69-13)</sub>
+- **69-12 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 69-11](#clase-69-11) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque F](../bloques/F/README.md) · [69-13 →](#clase-69-13)</sub>
 <a id="clase-69-13"></a>
-- **69-13 · Solución pacífica de controversias internacionales** — Describe los medios pacíficos, como la negociación, la mediación, el arbitraje y la vía judicial, para resolver una controversia entre Estados.  
-  <sub>[← 69-12](#clase-69-12) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-14 →](#clase-69-14)</sub>
+- **69-13 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 69-12](#clase-69-12) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque F](../bloques/F/README.md) · [69-14 →](#clase-69-14)</sub>
 <a id="clase-69-14"></a>
-- **69-14 · Corte Internacional de Justicia y tribunales internacionales** — Presenta la principal corte entre Estados y otros tribunales, su competencia y cómo se accede a ellos.  
-  <sub>[← 69-13](#clase-69-13) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-15 →](#clase-69-15)</sub>
-<a id="clase-69-15"></a>
-- **69-15 · Territorio, mar y espacios internacionales** — Explica cómo se distribuyen y ejercen las competencias estatales sobre territorio, mar y otros espacios, como el aéreo y el ultraterrestre.  
-  <sub>[← 69-14](#clase-69-14) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-16 →](#clase-69-16)</sub>
-<a id="clase-69-16"></a>
-- **69-16 · Derecho del mar: zonas marítimas, delimitación y recursos** — Describe las zonas marítimas, cómo se delimitan entre países y qué derechos tienen los Estados sobre sus recursos. Tiene especial interés para Chile.  
-  <sub>[← 69-15](#clase-69-15) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-17 →](#clase-69-17)</sub>
-<a id="clase-69-17"></a>
-- **69-17 · Derecho internacional del medio ambiente y cambio climático** — Presenta los principios y tratados sobre ambiente y clima, y cómo se pasa de compromisos políticos a obligaciones jurídicas.  
-  <sub>[← 69-16](#clase-69-16) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-18 →](#clase-69-18)</sub>
-<a id="clase-69-18"></a>
-- **69-18 · Antártica y espacios polares en el derecho internacional** — Explica el régimen especial de la Antártica y de las regiones polares y por qué interesa a Chile. Se verifica el texto oficial de los instrumentos.  
-  <sub>[← 69-17](#clase-69-17) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-19 →](#clase-69-19)</sub>
-<a id="clase-69-19"></a>
-- **69-19 · Organizaciones internacionales y Naciones Unidas** — Describe cómo están organizadas las Naciones Unidas y otras organizaciones, y qué tipo de decisiones pueden tomar.  
-  <sub>[← 69-18](#clase-69-18) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-20 →](#clase-69-20)</sub>
-<a id="clase-69-20"></a>
-- **69-20 · Derecho de la integración regional: Mercosur, Alianza del Pacífico y UNASUR** — Compara los esquemas de integración de la región, sus objetivos y sus diferencias. Se verifica la situación vigente en la fuente oficial.  
-  <sub>[← 69-19](#clase-69-19) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-21 →](#clase-69-21)</sub>
-<a id="clase-69-21"></a>
-- **69-21 · Organismos internacionales especializados y funcionariado internacional** — Explica cómo funcionan los organismos especializados y qué reglas rigen a su personal. Sirve para conocer carreras en el ámbito internacional.  
-  <sub>[← 69-20](#clase-69-20) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-22 →](#clase-69-22)</sub>
-<a id="clase-69-22"></a>
-- **69-22 · Audiencias orales ante tribunales internacionales: fase escrita y fase oral** — Enseña a preparar la fase escrita y la oral ante un tribunal internacional, con orden de los argumentos y uso de la prueba. Usa casos ficticios.  
-  <sub>[← 69-21](#clase-69-21) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-23 →](#clase-69-23)</sub>
-<a id="clase-69-23"></a>
-- **69-23 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 69-22](#clase-69-22) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-24 →](#clase-69-24)</sub>
-<a id="clase-69-24"></a>
-- **69-24 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 69-23](#clase-69-23) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-25 →](#clase-69-25)</sub>
-<a id="clase-69-25"></a>
-- **69-25 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 69-24](#clase-69-24) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [70-01 →](modulo-70.md#clase-70-01)</sub>
+- **69-14 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 69-13](#clase-69-13) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque F](../bloques/F/README.md) · [70-01 →](modulo-70.md#clase-70-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Fuentes del derecho internacional
+### Contrato de transporte
 
-Son el tratado, la costumbre y los principios generales. Un tratado es como un contrato entre Estados; la costumbre es una práctica repetida que los Estados sienten como obligatoria; los principios generales rellenan vacíos.
+Una persona o empresa porteadora se compromete a trasladar algo o a alguien. Responde por pérdida, daño o retraso, con reglas especiales según el modo de transporte.
 
-### Norma imperativa
+### Avería gruesa
 
-Es una regla tan básica que ningún tratado puede pasarla por encima. Ejemplo FICTICIO: dos Estados firman un acuerdo para permitir esclavitud; ese pacto sería inválido por chocar con una norma imperativa.
+En el mar, a veces se sacrifica parte de la carga para salvar el buque. Los daños se reparten entre los interesados. Es una idea de solidaridad marítima.
 
-### Reserva a un tratado
+### Conocimiento de embarque
 
-Es una declaración con la que un Estado excluye o modifica el efecto de una parte del tratado para sí. Permite sumarse sin aceptar todo, pero tiene límites.
+Es el documento que acredita que una mercadería fue embarcada y permite reclamarla. Funciona a la vez como recibo, contrato y título de la carga.
 
-### Responsabilidad internacional del Estado
+### Convenio de Montreal
 
-Cuando un Estado incumple una obligación internacional, debe cesar y reparar. Es la versión entre Estados de la responsabilidad civil.
+Es un tratado internacional sobre el transporte aéreo que regula la responsabilidad de las aerolíneas por pasajeros, equipaje y carga. Un vuelo FICTICIO con equipaje perdido se analiza con sus reglas.
 
-### Inmunidad de jurisdicción
+### Derecho espacial
 
-Un Estado extranjero no puede ser juzgado sin más ante tribunales de otro Estado; hay excepciones. Se distingue de la inmunidad de ejecución, que protege sus bienes.
+Regula la actividad en el espacio mediante tratados. Establece responsabilidad internacional de los Estados por sus actividades y por daños causados por objetos espaciales.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Tratar todo documento de la ONU como norma obligatoria. | Muchas resoluciones son soft law: orientan pero no obligan por sí mismas. |
-| Pensar que firmar un tratado es lo mismo que quedar obligado. | La firma, la aprobación interna y la ratificación o adhesión son pasos distintos, y la entrada en vigor tiene su propia regla. |
-| Suponer que el rango de un tratado en Chile es igual para todos. | El rango interno depende de la materia y de la interpretación; se verifica en la fuente al desarrollar la clase. |
-| Confundir inmunidad de jurisdicción con impunidad. | Es una regla de respeto entre Estados con excepciones y mecanismos alternativos de reclamo. |
-| Creer que la Corte Internacional de Justicia puede juzgar a cualquier Estado sin su consentimiento. | Su competencia se basa en el consentimiento de los Estados; hay distintas formas de otorgarlo. |
-| Mezclar las zonas marítimas. | Mar territorial, zona económica exclusiva y alta mar tienen reglas distintas; la clase las ordena con un esquema. |
+| Creer que el porteador responde siempre por todo. | Hay límites y exenciones según el modo y el tratado. |
+| Pensar que las reglas del transporte terrestre sirven igual para el aéreo. | Cada modo tiene su régimen. |
+| Confundir abordaje con avería gruesa. | El abordaje es una colisión entre naves; la avería gruesa es un sacrificio para salvar la expedición. |
+| Suponer que el derecho espacial es solo ciencia ficción. | Es un ámbito real con tratados y responsabilidad internacional. |
+| Olvidar el seguro del transporte. | Es clave para cubrir pérdidas y repartir riesgos. |
+| Citar el monto máximo que debe pagar el porteador sin revisar el texto vigente del convenio. | Los límites cambian con las revisiones de los tratados; se consultan en la fuente oficial antes de usarlos en un caso. |
 
 ## ✅ Al terminar podrás
 
-- distinguirás tratado, costumbre, principios generales y soft law, y sabrás qué fuerza tiene cada uno
-- explicarás el ciclo de vida de un tratado, desde su celebración hasta su terminación
-- describirás cómo se aprueba y se ratifica un tratado en Chile y qué lugar ocupa en el ordenamiento
-- explicarás cuándo un Estado es responsable internacionalmente y qué debe hacer
-- diferenciarás los medios pacíficos de solución de controversias y el papel de la Corte Internacional de Justicia
-- ubicarás las zonas del mar y los espacios internacionales en un mapa
-- reconocerás la estructura de las audiencias orales ante tribunales internacionales
+- Podrás explicar el contrato de transporte terrestre y la responsabilidad en accidentes de tránsito.
+- Podrás describir el régimen del transporte público y sus autoridades.
+- Podrás explicar nave, armador, fletamento, conocimiento de embarque y avería gruesa.
+- Podrás distinguir abordaje, salvamento y contaminación marina.
+- Podrás explicar los derechos de los pasajeros en el transporte aéreo y el rol del Convenio de Montreal.
+- Podrás describir el régimen portuario y sus concesiones.
+- Podrás explicar los principios del derecho espacial y la responsabilidad internacional.
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia el módulo como una escalera. Primer peldaño: fuentes y sujetos. Segundo: tratados, con un esquema del ciclo de vida. Tercero: responsabilidad, inmunidades y controversias. Cuarto: espacios, mar, medio ambiente y polos. Quinto: organizaciones y práctica de audiencias.
+Estudia modo por modo: tierra, mar, aire, espacio. Para cada uno, completa una ficha con contrato, autoridad, responsabilidad, seguro y límites. Con un caso FICTICIO de una mercadería que viaja en camión, buque y avión, detecta qué régimen se aplica en cada tramo.
 
-Para cada peldaño prepara un cuadro de una página. Con el derecho del mar, dibuja un mapa propio de las zonas y explica en voz alta qué puede hacer un Estado costero en cada una. En el laboratorio adversarial revisa una respuesta de IA sobre un tratado y comprueba su texto y su estado de vigencia en la fuente oficial. En la evaluación aplicada se resuelve un caso FICTICIO de controversia entre dos Estados sobre un recurso del mar. Al cerrar, anota los tratados que debes revisar por vigencia.
+En el laboratorio adversarial aplica a una pérdida de carga marítima las reglas del camión, o a un equipaje aéreo las del bus, y explica por qué cada modo tiene su régimen. Un resumen de IA sobre límites de responsabilidad no es fuente: se compara con el texto oficial del convenio. Cierra con la evaluación aplicada y la integración.
 
 ## 🏛️ Fuentes del módulo
 
@@ -187,22 +154,23 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Naciones Unidas: Corte Internacional de Justicia](https://www.icj-cij.org) | Competencia, procedimiento y decisiones |
-| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Tratados de Chile y práctica de la Cancillería |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto de la Constitución y procedimiento de aprobación de tratados |
-| [Organización Mundial del Comercio](https://www.wto.org) | Ejemplo de organismo internacional especializado |
-| [Comisión de las Naciones Unidas para el Derecho Mercantil Internacional](https://uncitral.un.org) | Textos modelo y cooperación jurídica |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas de tránsito, marítimas, aeronáuticas y portuarias. Sirve para citarlas con jurisdicción, número y fecha de consulta. |
+| [Ministerio de Defensa Nacional](https://www.defensa.cl) | Portal del ministerio del que dependen las autoridades marítima y aeronáutica; sus sitios propios se verifican al desarrollar la clase. |
+| [Servicio Nacional de Aduanas](https://www.aduana.cl) | Control aduanero de las cargas que entran y salen por puertos y aeropuertos. |
+| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Texto de los tratados de transporte aéreo, marítimo y espacial de que Chile es parte. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias sobre accidentes de tránsito y daños a la carga, ubicadas por tribunal, rol y fecha. |
+| [Directemar](https://www.directemar.cl) | Autoridad marítima: punto de partida para transporte marítimo. |
+| [Dirección General de Aeronáutica Civil](https://www.dgac.gob.cl) | Autoridad aeronáutica civil: punto de partida para transporte aéreo. |
 
 ## 🔗 Dónde encaja
 
-Este módulo pertenece al [bloque G](../bloques/G/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+Este módulo pertenece al [bloque F](../bloques/F/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)
-- [Módulo 02 · Historia del Derecho](modulo-02.md)
-- [Módulo 10 · Teoría de la Constitución y bases de la institucionalidad](modulo-10.md)
-- [Módulo 67 · Derechos humanos: sistema universal](modulo-67.md)
+- [Módulo 15 · Derecho administrativo general](modulo-15.md)
+- [Módulo 16 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-16.md)
+- [Módulo 24 · Responsabilidad civil contractual y extracontractual](modulo-24.md)
 
 ## 📚 Clases
 
@@ -210,106 +178,62 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 69-01 | Concepto y evolución del derecho internacional público | contenido | planificada |
-| 69-02 | Fuentes: tratado, costumbre y principios generales | contenido | planificada |
-| 69-03 | Jerarquía de normas y normas imperativas de derecho internacional | contenido | planificada |
-| 69-04 | Sujetos del derecho internacional: Estados y organizaciones | contenido | planificada |
-| 69-05 | Convención de Viena sobre el Derecho de los Tratados | contenido | planificada |
-| 69-06 | Celebración, reservas y entrada en vigor de tratados | contenido | planificada |
-| 69-07 | Interpretación y terminación de tratados | contenido | planificada |
-| 69-08 | Soft law, resoluciones y fuentes no vinculantes en la práctica | contenido | planificada |
-| 69-09 | Procedimiento de aprobación y ratificación de tratados en Chile | contenido | planificada |
-| 69-10 | Rango de los tratados en el ordenamiento interno chileno | contenido | planificada |
-| 69-11 | Responsabilidad internacional del Estado | contenido | planificada |
-| 69-12 | Inmunidades de jurisdicción y de ejecución de Estados y agentes | contenido | planificada |
-| 69-13 | Solución pacífica de controversias internacionales | contenido | planificada |
-| 69-14 | Corte Internacional de Justicia y tribunales internacionales | contenido | planificada |
-| 69-15 | Territorio, mar y espacios internacionales | contenido | planificada |
-| 69-16 | Derecho del mar: zonas marítimas, delimitación y recursos | contenido | planificada |
-| 69-17 | Derecho internacional del medio ambiente y cambio climático | contenido | planificada |
-| 69-18 | Antártica y espacios polares en el derecho internacional | contenido | planificada |
-| 69-19 | Organizaciones internacionales y Naciones Unidas | contenido | planificada |
-| 69-20 | Derecho de la integración regional: Mercosur, Alianza del Pacífico y UNASUR | contenido | planificada |
-| 69-21 | Organismos internacionales especializados y funcionariado internacional | contenido | planificada |
-| 69-22 | Audiencias orales ante tribunales internacionales: fase escrita y fase oral | contenido | planificada |
-| 69-23 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 69-24 | Evaluación aplicada | cierre | planificada |
-| 69-25 | Integración y control de vigencia | cierre | planificada |
+| 69-01 | Contrato de transporte terrestre de personas y mercaderías | contenido | planificada |
+| 69-02 | Ley de Tránsito, licencias y responsabilidad por accidentes | contenido | planificada |
+| 69-03 | Transporte público y regulación de servicios | contenido | planificada |
+| 69-04 | Derecho marítimo: nave, armador y Dirección General del Territorio Marítimo | contenido | planificada |
+| 69-05 | Contrato de fletamento, conocimiento de embarque y avería gruesa | contenido | planificada |
+| 69-06 | Abordaje, salvamento y contaminación marina | contenido | planificada |
+| 69-07 | Código Aeronáutico y Dirección General de Aeronáutica Civil | contenido | planificada |
+| 69-08 | Transporte aéreo: Convenio de Montreal y derechos del pasajero | contenido | planificada |
+| 69-09 | Seguros del transporte y responsabilidad del porteador | contenido | planificada |
+| 69-10 | Derecho espacial: tratados y responsabilidad internacional | contenido | planificada |
+| 69-11 | Régimen portuario: puertos, empresas portuarias y concesiones | contenido | planificada |
+| 69-12 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 69-13 | Evaluación aplicada | cierre | planificada |
+| 69-14 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-59 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque G](../../docs/glosarios/bloque-G.md).
+27 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
 
-- **[adhesión](../../docs/glosarios/letra-a.md):** Cuando un Estado se une a un tratado que otros ya negociaron y firmaron.
-- **[agotamiento de los recursos internos](../../docs/glosarios/letra-a.md):** Exigencia de intentar primero todos los caminos judiciales del propio país antes de acudir a una instancia internacional.
-- **[arbitraje interestatal](../../docs/glosarios/letra-a.md):** Los Estados en disputa aceptan que un árbitro decida y respetan su decisión.
-- **[Asamblea General de las Naciones Unidas](../../docs/glosarios/letra-a.md):** El órgano de la ONU donde están representados todos los Estados miembros.
-- **[atribución de conducta al Estado](../../docs/glosarios/letra-a.md):** Reglas que determinan cuándo lo que hizo una persona se considera hecho por el Estado.
-- **[cambio climático (derecho internacional)](../../docs/glosarios/letra-c.md):** El calentamiento del planeta y las reglas internacionales para reducir sus causas y efectos.
-- **[cambio fundamental de circunstancias](../../docs/glosarios/letra-c.md):** Una situación nueva y muy distinta que, en casos muy limitados, permite terminar un tratado.
-- **[Carta de la Organización de los Estados Americanos](../../docs/glosarios/letra-c.md):** El tratado que creó la OEA y define cómo funciona.
-- **[Carta de las Naciones Unidas](../../docs/glosarios/letra-c.md):** El tratado fundacional de la ONU, que fija sus objetivos y órganos.
-- **[circunstancias que excluyen la ilicitud](../../docs/glosarios/letra-c.md):** Situaciones, como la legítima defensa o la fuerza mayor, que justifican una conducta que normalmente sería ilegal.
-- **[Consejo de Seguridad](../../docs/glosarios/letra-c.md):** El órgano de la ONU encargado de mantener la paz y la seguridad internacionales.
-- **[contramedida](../../docs/glosarios/letra-c.md):** Reacción de un Estado que responde a un acto ilegal de otro con una medida que normalmente sería ilegal.
-- **[Convención de Viena sobre el Derecho de los Tratados](../../docs/glosarios/letra-c.md):** Tratado que fija las reglas sobre cómo se hacen, interpretan y terminan los tratados.
-- **[Corte Internacional de Justicia](../../docs/glosarios/letra-c.md):** Tribunal principal de la ONU que resuelve conflictos entre países.
-- **[cosa juzgada internacional](../../docs/glosarios/letra-c.md):** El caso ya resuelto por un tribunal internacional no se vuelve a discutir igual.
-- **[costumbre internacional](../../docs/glosarios/letra-c.md):** Regla que los países siguen de manera constante porque la consideran obligatoria.
-- **[denuncia de un tratado](../../docs/glosarios/letra-d.md):** Cuando un Estado anuncia que se retira de un tratado.
-- **[depositario de un tratado](../../docs/glosarios/letra-d.md):** La entidad que guarda el texto del tratado y los documentos de los Estados que lo aceptan.
-- **[derechos esenciales que emanan de la naturaleza humana](../../docs/glosarios/letra-d.md):** Expresión de la Constitución que reconoce derechos que existen aunque no estén todos escritos en ella.
-- **[espacio ultraterrestre](../../docs/glosarios/letra-e.md):** El espacio más allá de la atmósfera, que no puede ser apropiado por ningún país.
-- **[Estado (derecho internacional)](../../docs/glosarios/letra-e.md):** Una comunidad con territorio, población y gobierno propios, reconocida como país.
-- **[excepción preliminar](../../docs/glosarios/letra-e.md):** Alegación del Estado, al inicio de un caso internacional, para que no se examine el fondo.
-- **[fuentes del derecho internacional](../../docs/glosarios/letra-f.md):** Las maneras en que nacen las reglas entre países: tratados, costumbre y principios generales.
-- **[hecho ilícito internacional](../../docs/glosarios/letra-h.md):** Una conducta de un Estado que incumple una obligación internacional.
-- **[inmunidad de ejecución](../../docs/glosarios/letra-i.md):** Protección de los bienes de un Estado extranjero frente a embargos o remates.
-- **[inmunidad de jurisdicción](../../docs/glosarios/letra-i.md):** Regla por la cual un país no puede ser juzgado por los tribunales de otro sin su consentimiento.
-- **[inmunidad diplomática](../../docs/glosarios/letra-i.md):** Protección que tienen los diplomáticos para que el país donde trabajan no los juzgue ni los detenga.
-- **[integración regional](../../docs/glosarios/letra-i.md):** Cuando varios países se unen para coordinar su economía o su política.
-- **[ius cogens](../../docs/glosarios/letra-i.md):** Normas tan fundamentales que ningún tratado puede contradecirlas.
-- **[jurisdicción de la Corte Internacional de Justicia](../../docs/glosarios/letra-j.md):** Los casos que puede resolver la Corte de La Haya, que dependen de que los Estados la acepten.
-- **[jurisprudencia y doctrina (fuentes auxiliares)](../../docs/glosarios/letra-j.md):** Fallos y opiniones de expertos que ayudan a determinar qué dice el derecho internacional.
-- **[jus cogens](../../docs/glosarios/letra-j.md):** Normas internacionales tan importantes que ningún país puede dejarlas de lado, ni siquiera por un tratado.
-- **[Naciones Unidas](../../docs/glosarios/letra-n.md):** Organización mundial de países creada para mantener la paz y promover los derechos y la cooperación.
-- **[negociación, adopción y firma del tratado](../../docs/glosarios/letra-n.md):** Las primeras etapas para hacer un tratado: conversar los términos, aprobar el texto y firmarlo.
-- **[negociación, buenos oficios, mediación y conciliación](../../docs/glosarios/letra-n.md):** Formas amistosas de resolver una disputa entre Estados, con o sin ayuda de un tercero.
-- **[norma imperativa de derecho internacional](../../docs/glosarios/letra-n.md):** Regla tan fundamental que ningún acuerdo entre países puede dejarla sin efecto.
-- **[nulidad de los tratados](../../docs/glosarios/letra-n.md):** Causas que dejan sin valor a un tratado, como el engaño o la fuerza.
-- **[obligación erga omnes](../../docs/glosarios/letra-o.md):** Obligación que un Estado debe a toda la comunidad internacional, no solo a otro país en particular.
-- **[opinión consultiva](../../docs/glosarios/letra-o.md):** Respuesta de un tribunal internacional a una consulta jurídica, sin resolver un conflicto concreto.
-- **[organización internacional](../../docs/glosarios/letra-o.md):** Una entidad creada por varios Estados para cumplir fines comunes, como la ONU.
-- **[pacta sunt servanda](../../docs/glosarios/letra-p.md):** Principio de que los acuerdos se cumplen.
-- **[principio de precaución](../../docs/glosarios/letra-p.md):** Ante un riesgo grave para el ambiente, se actúa para prevenirlo aunque falte certeza científica total.
-- **[protección diplomática](../../docs/glosarios/letra-p.md):** El Estado reclama a otro Estado en nombre de un nacional suyo perjudicado.
-- **[protocolo facultativo](../../docs/glosarios/letra-p.md):** Un tratado adicional que agrega algo a otro tratado, y que cada Estado decide si acepta o no.
-- **[ratificación](../../docs/glosarios/letra-r.md):** Acto por el cual un país confirma que quedará obligado por un tratado; normalmente sigue a la firma, aunque también puede obligarse por adhesión.
-- **[reconocimiento de Estados y gobiernos](../../docs/glosarios/letra-r.md):** Cuando un país acepta que otro es un Estado o que cierto gobierno lo representa.
-- **[reserva a un tratado](../../docs/glosarios/letra-r.md):** Declaración de un país que dice que no aceptará una parte de un tratado o la entenderá de cierto modo.
-- **[responsabilidad internacional del Estado](../../docs/glosarios/letra-r.md):** Obligación de un país de reparar cuando incumple una de sus obligaciones internacionales.
-- **[Secretaría General de las Naciones Unidas](../../docs/glosarios/letra-s.md):** El órgano administrativo de la ONU, dirigido por su Secretario General.
-- **[Sistema del Tratado Antártico](../../docs/glosarios/letra-s.md):** El conjunto de acuerdos que regulan el uso pacífico y científico de la Antártica.
-- **[soft law](../../docs/glosarios/letra-s.md):** Reglas o recomendaciones internacionales que no obligan jurídicamente, pero orientan la conducta de los países.
-- **[solución pacífica de controversias](../../docs/glosarios/letra-s.md):** Obligación de resolver los conflictos entre países sin usar la fuerza.
-- **[sujeto de derecho internacional](../../docs/glosarios/letra-s.md):** Quien puede tener derechos y deberes directamente según las reglas entre países.
-- **[territorio (derecho internacional)](../../docs/glosarios/letra-t.md):** El espacio de tierra, mar y aire sobre el que un Estado ejerce su autoridad.
-- **[tratado bilateral y multilateral](../../docs/glosarios/letra-t.md):** Un tratado entre dos Estados es bilateral; entre muchos, es multilateral.
-- **[tratado ejecutivo o acuerdo en forma simplificada](../../docs/glosarios/letra-t.md):** Acuerdo que entra en vigor sin pasar por todo el trámite de aprobación de un tratado completo.
-- **[tratado internacional](../../docs/glosarios/letra-t.md):** Acuerdo escrito entre Estados u organizaciones, regido por el derecho internacional.
-- **[Tribunal Internacional del Derecho del Mar](../../docs/glosarios/letra-t.md):** Tribunal especializado en disputas sobre el uso del mar.
-- **[zona de libre comercio y unión aduanera](../../docs/glosarios/letra-z.md):** En la zona de libre comercio los países se rebajan impuestos entre sí; en la unión aduanera, además, cobran lo mismo a terceros.
+- **[abordaje](../../docs/glosarios/letra-a.md):** Choque entre dos barcos.
+- **[accidente de tránsito](../../docs/glosarios/letra-a.md):** Choque o hecho en que participan vehículos en la vía y hay daños.
+- **[aeronave](../../docs/glosarios/letra-a.md):** Vehículo que vuela, como avión o helicóptero.
+- **[armador](../../docs/glosarios/letra-a.md):** Persona que explota un barco con fines comerciales.
+- **[arribada forzosa](../../docs/glosarios/letra-a.md):** Llegada a un puerto distinto por una emergencia.
+- **[avería gruesa](../../docs/glosarios/letra-a.md):** Es cuando se sacrifica parte de la carga o del barco para salvar la expedición, y todos comparten la pérdida.
+- **[capitán de nave](../../docs/glosarios/letra-c.md):** Persona que manda un barco.
+- **[carta de porte](../../docs/glosarios/letra-c.md):** Documento que acredita el transporte terrestre de mercaderías.
+- **[contrato de fletamento](../../docs/glosarios/letra-c.md):** Alquiler de un barco o de espacio en él para transportar carga.
+- **[denegación de embarque](../../docs/glosarios/letra-d.md):** Cuando la aerolínea no deja subir a un pasajero que tenía pasaje.
+- **[derecho espacial](../../docs/glosarios/letra-d.md):** Reglas jurídicas sobre actividades en el espacio ultraterrestre.
+- **[Dirección General del Territorio Marítimo](../../docs/glosarios/letra-d.md):** Autoridad marítima que controla puertos, naves y costas.
+- **[infracción de tránsito](../../docs/glosarios/letra-i.md):** Falta cometida al manejar o circular.
+- **[licencia de conducir](../../docs/glosarios/letra-l.md):** Permiso para manejar vehículos.
+- **[límite de responsabilidad del porteador](../../docs/glosarios/letra-l.md):** Tope de dinero que el transportista debe pagar si hay daño a la carga.
+- **[nave](../../docs/glosarios/letra-n.md):** Barco, embarcación apta para navegar.
+- **[naviero](../../docs/glosarios/letra-n.md):** Empresario que se dedica a la navegación mercante.
+- **[permiso de circulación](../../docs/glosarios/letra-p.md):** Pago y autorización anual para usar un vehículo.
+- **[porteador](../../docs/glosarios/letra-p.md):** Quien se encarga de transportar.
+- **[retraso y cancelación de vuelo](../../docs/glosarios/letra-r.md):** Cuando el vuelo sale muy tarde o no se realiza.
+- **[revisión técnica](../../docs/glosarios/letra-r.md):** Control periódico de que un vehículo está en condiciones de circular.
+- **[salvamento marítimo](../../docs/glosarios/letra-s.md):** Rescate de un barco o carga en peligro en el mar.
+- **[seguro de transporte](../../docs/glosarios/letra-s.md):** Seguro que cubre pérdidas de mercaderías durante el viaje.
+- **[seguro obligatorio de accidentes personales](../../docs/glosarios/letra-s.md):** Seguro que cubre a las víctimas de accidentes de tránsito.
+- **[sobreventa de pasajes](../../docs/glosarios/letra-s.md):** Venta de más pasajes que asientos disponibles.
+- **[transporte aéreo](../../docs/glosarios/letra-t.md):** Es el traslado de pasajeros o carga por avión.
+- **[varadura](../../docs/glosarios/letra-v.md):** Cuando un barco queda atascado en el fondo.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 69-23. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 69-24, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 69-12. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 69-13, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Internacional y derechos humanos](../../rutas/internacional.md)
-- [Derechos humanos y litigio de interés público](../../rutas/derechos-humanos.md)
+- [Recursos naturales, pesca y mar](../../rutas/recursos-naturales-pesca.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

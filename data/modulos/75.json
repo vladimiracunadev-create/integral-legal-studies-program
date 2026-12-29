@@ -1,90 +1,95 @@
 {
- "de_que_trata": "Este módulo enseña a hablar en una audiencia: cómo preparar la presentación, cómo usar la voz y el cuerpo, y cómo hacer preguntas a testigos y peritos sin perder el control del relato. Parte por los fundamentos de la oratoria forense y por la preparación de la audiencia a partir de una teoría del caso oral, y sigue con el alegato de apertura y el de clausura.\n\nLa parte técnica se ocupa del interrogatorio: el examen directo, el contraexamen y sus técnicas de confrontación, las objeciones y el interrogatorio de peritos. A eso se suman los alegatos ante tribunales superiores, la intervención en audiencias telemáticas, la negociación con la contraparte y la mediación comunitaria. Hay clases sobre la deposición (institución del sistema estadounidense, vista con fines comparados), preparación legítima de testigos y de peritos, uso de ayudas visuales y exhibición de prueba, talleres de interrogatorio con retroalimentación y ensayos de alegatos.\n\nUna clase especial trata el lenguaje claro oral: cómo explicar una actuación a una víctima, a un imputado o a un testigo sin jerga. El resultado esperado es una persona capaz de preparar una intervención oral breve y un alegato estructurado, conducir un examen con preguntas bien formuladas y reaccionar con calma ante una objeción, siempre dentro de los límites éticos de la profesión.",
- "por_que_aqui": "Este módulo sigue a la escritura jurídica: lo que allí se aprende por escrito, aquí se lleva a la voz. Un buen alegato tiene la misma estructura que un buen escrito, pero con otro ritmo, otro cuidado del tiempo y otra relación con el público.\n\nDa por sabidas las nociones de proceso, prueba testimonial y teoría del caso, que se tratan en los módulos procesales. No exige haber hablado antes en público; el módulo parte de lo básico. Se conecta con el siguiente módulo, sobre teoría y estrategia de la prueba, porque el interrogatorio es la forma de producir y controlar prueba oral.\n\nHabilita los módulos de ética, que fijan los límites de la preparación de testigos, y los de clínica jurídica, donde se simulan audiencias completas. También prepara para el módulo final de persuasión y retórica, que profundiza el estudio del auditorio, la narrativa y la presencia bajo presión.",
- "antes_de_empezar": "Conviene haber visto cómo se desarrolla una audiencia en Chile, aunque sea en una grabación pública o en un ejercicio de simulación, y tener claro qué es un testigo, un perito y una objeción. No se necesita voz especial ni experiencia en teatro.\n\nHábitos propios: practicar en voz alta, grabar tus intervenciones y verlas con ojo crítico, medir el tiempo con reloj y escribir las preguntas de un examen antes de hacerlas. Nunca improvises una pregunta de contraexamen sin saber la respuesta probable.\n\nAdvertencia ética: preparar a un testigo es explicarle el procedimiento y ayudarlo a recordar, no ponerle palabras en la boca. La clase sobre preparación legítima de testigos fija ese límite. Los casos usados en el módulo son FICTICIOS.",
+ "de_que_trata": "Este módulo estudia cómo el Derecho trata los crímenes más graves, los que ofenden a toda la humanidad, y cómo se cooperan los Estados para perseguir delitos que cruzan fronteras. Se parte por el origen del derecho penal internacional, desde los tribunales creados para casos concretos hasta la Corte Penal Internacional y su estatuto, y se revisan los crímenes de su competencia: genocidio, lesa humanidad, guerra y agresión.\n\nSe explica quién responde (la persona, y también el superior que no evitó los hechos), cómo funciona la complementariedad, según la cual la Corte actúa solo si el Estado no quiere o no puede juzgar, y qué es la jurisdicción universal. A continuación se ve la cooperación: la entrega de personas a la Corte, la extradición, la asistencia penal mutua y la concurrencia de jurisdicciones con el principio de no ser juzgado dos veces por lo mismo. Una segunda parte estudia el derecho internacional humanitario: los Convenios de Ginebra, sus principios y la protección de civiles, heridos y prisioneros.\n\nLa tercera parte vuelve a Chile: el marco de la ley chilena sobre crímenes de lesa humanidad y genocidio, la justicia transicional, la memoria, la verdad y las reparaciones. Cierra con la práctica de audiencias ante la Corte Penal Internacional, el procedimiento de extradición y un caso FICTICIO sobre admisibilidad. Es una materia sensible: se estudia con rigor, sin casos reales y sin datos personales.",
+ "por_que_aqui": "Este módulo viene después del derecho internacional público, del que toma la idea de Estado, tratado y responsabilidad, y del derecho internacional privado, que le enseñó la cooperación judicial. Aquí la cooperación se vuelve penal: perseguir personas y no solo resolver conflictos civiles.\n\nDa por sabidos los principios del Derecho penal general, como legalidad y culpabilidad, y las garantías del debido proceso, que se estudian en el bloque penal. Se apoya también en los módulos de derechos humanos, porque muchos crímenes aquí tratados son violaciones graves de derechos fundamentales.\n\nHabilita el módulo de comercio y arbitraje, que trata las relaciones económicas entre Estados y empresas, y los módulos de práctica y de materias especiales, como defensa nacional y derecho militar, que usan el derecho humanitario. Está en este punto de la ruta porque exige tanto la teoría general de tratados como la sensibilidad por las garantías de las personas acusadas.",
+ "antes_de_empezar": "Se recomienda haber visto los principios del Derecho penal y el concepto de debido proceso. No se necesita conocimiento militar ni de historia contemporánea; las clases dan el contexto mínimo. Sí conviene preparación emocional, pues se tratan hechos graves; se estudia siempre con lenguaje técnico y respeto a las víctimas.\n\nHábitos propios del módulo: separar con claridad el delito de la persona que lo comete de la responsabilidad del Estado; distinguir la Corte Penal Internacional de la Corte Internacional de Justicia; y no atribuir a un caso real un hecho que no se pueda verificar en fuente oficial. Los casos son FICTICIOS y sin datos personales.\n\nCada referencia a la ley chilena sobre estos crímenes se verifica en la fuente oficial al desarrollar la clase; no se cita número alguno de memoria.",
  "conceptos_clave": [
   {
-   "titulo": "Teoría del caso oral",
-   "texto": "Es el relato breve y coherente que sostiene tu posición, expresado de modo que un juez lo recuerde. Es la columna vertebral de todo el alegato."
+   "titulo": "Complementariedad",
+   "texto": "La Corte Penal Internacional solo actúa cuando el Estado no quiere o no puede investigar. Es como un médico de urgencia: interviene si el servicio local no responde."
   },
   {
-   "titulo": "Examen directo",
-   "texto": "Se interroga al propio testigo con preguntas abiertas para que cuente su historia. Ejemplo FICTICIO: '¿Qué hizo usted esa mañana?' en lugar de 'Usted salió a las ocho, ¿cierto?'."
+   "titulo": "Jurisdicción universal",
+   "texto": "Permite a un Estado juzgar ciertos crímenes graves sin importar dónde ocurrieron ni la nacionalidad. Se basa en que esos crímenes afectan a todos, y su uso tiene límites y requisitos."
   },
   {
-   "titulo": "Contraexamen",
-   "texto": "Se interroga al testigo de la contraparte con preguntas cerradas y breves para controlar la respuesta y mostrar contradicciones. Requiere preparación, no improvisación."
+   "titulo": "Responsabilidad del superior",
+   "texto": "Un jefe puede responder por crímenes de sus subordinados si sabía o debía saber y no los previno ni sancionó. Ejemplo FICTICIO: un comandante que conoce abusos y no hace nada."
   },
   {
-   "titulo": "Objeción",
-   "texto": "Es la intervención para impedir una pregunta o una respuesta indebida, por ejemplo sugerente o impertinente. Se hace de modo breve y fundado."
+   "titulo": "Derecho internacional humanitario",
+   "texto": "Es el conjunto de reglas para limitar el daño de los conflictos armados: distinguir civiles de combatientes, no atacar a heridos, tratar con humanidad a prisioneros."
   },
   {
-   "titulo": "Lenguaje claro oral",
-   "texto": "Es explicar lo que ocurre en la audiencia sin jerga. Una persona que no entiende no puede ejercer sus derechos."
+   "titulo": "Justicia transicional",
+   "texto": "Son los mecanismos con que una sociedad enfrenta violaciones masivas del pasado: verdad, justicia, reparación y garantías de no repetición."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Leer el alegato en vez de exponerlo.",
-   "correccion": "Se prepara un guion con ideas ordenadas y se practica hasta poder mirar al tribunal."
+   "error": "Confundir la Corte Penal Internacional con la Corte Internacional de Justicia.",
+   "correccion": "La primera juzga a personas por crímenes; la segunda resuelve controversias entre Estados."
   },
   {
-   "error": "Hacer preguntas largas y con varias ideas.",
-   "correccion": "Una pregunta, una idea; así la respuesta es clara y el registro también."
+   "error": "Creer que la Corte Penal Internacional reemplaza a los tribunales nacionales.",
+   "correccion": "Actúa por complementariedad, solo si el Estado no investiga ni juzga de verdad."
   },
   {
-   "error": "Pelear con el testigo en el contraexamen.",
-   "correccion": "Se controla con preguntas cerradas y se deja la confrontación para el alegato de cierre."
+   "error": "Pensar que las reglas de la guerra solo obligan a los ejércitos de los Estados.",
+   "correccion": "El derecho humanitario obliga a todas las partes de un conflicto armado."
   },
   {
-   "error": "Objetar por reflejo.",
-   "correccion": "Se objeta cuando hay fundamento y relevancia, no para interrumpir."
+   "error": "Entender la extradición como un trámite automático.",
+   "correccion": "Hay una audiencia, una decisión y requisitos; la clase enseña el procedimiento y sus garantías."
   },
   {
-   "error": "Ensayar con un testigo hasta darle las respuestas.",
-   "correccion": "La preparación legítima respeta la verdad y la libertad del testigo."
+   "error": "Mezclar verdad histórica con prueba judicial.",
+   "correccion": "Las comisiones de verdad y los tribunales tienen funciones y estándares distintos."
   },
   {
-   "error": "Olvidar la cámara en una audiencia telemática.",
-   "correccion": "Se cuida el encuadre, el sonido y el orden de los documentos, y se prueba la plataforma antes."
+   "error": "Usar casos reales sin verificar fuentes oficiales.",
+   "correccion": "Aquí se trabaja con casos FICTICIOS y las citas reales se comprueban en el sitio del organismo."
   }
  ],
  "al_terminar": [
-  "prepararás una audiencia con una teoría del caso oral",
-  "construirás un alegato de apertura y uno de clausura",
-  "conducirás un examen directo con preguntas abiertas",
-  "aplicarás técnicas básicas de contraexamen",
-  "formularás objeciones fundadas y responderás a las que te hagan",
-  "prepararás a un testigo o perito dentro de los límites éticos",
-  "explicarás una actuación judicial en lenguaje claro a una persona sin formación jurídica"
+  "distinguirás los cuatro crímenes de competencia de la Corte Penal Internacional",
+  "explicarás la responsabilidad del superior y la complementariedad",
+  "comprenderás cómo se coopera con la Corte y cómo funciona la extradición",
+  "aplicarás los principios básicos del derecho humanitario a una situación FICTICIA",
+  "describirás los mecanismos de justicia transicional en Chile",
+  "reconocerás las etapas de una audiencia ante la Corte Penal Internacional",
+  "resolverás un caso sobre admisibilidad con método"
  ],
- "como_estudiar": "Avanza en tres fases. Primera: voz, presencia y teoría del caso. Segunda: interrogatorios (directo, contraexamen, peritos, objeciones). Tercera: alegatos, audiencias telemáticas, negociación y lenguaje claro.\n\nEn cada fase, graba un ejercicio de cinco minutos y evalúalo con una pauta de tres preguntas: ¿se entiende?, ¿tiene orden?, ¿respeta el tiempo? En los talleres de interrogatorio pide retroalimentación a un compañero. En el laboratorio adversarial revisa el guion de un alegato generado por IA y busca afirmaciones sin sustento. La evaluación aplicada pide ejecutar un examen y un contraexamen sobre un caso FICTICIO. Repite el ejercicio hasta poder hacerlo sin leer.",
+ "como_estudiar": "Ordena el estudio en cuatro etapas: crímenes y responsabilidad, cooperación y extradición, derecho humanitario, y justicia transicional en Chile. Después de cada etapa, escribe una ficha con el concepto, un ejemplo FICTICIO y el organismo que interviene.\n\nResuelve el caso FICTICIO de admisibilidad con una tabla de seis columnas: hechos, crimen alegado, Estado competente, investigación local, requisito de gravedad y conclusión. En el laboratorio adversarial detecta errores en una respuesta de IA que confunda los dos tribunales. La evaluación aplicada pide decidir si corresponde extraditar o investigar localmente. Cierra con la lista de convenios y normas que debes verificar por vigencia.",
  "fuentes": [
   {
-   "nombre": "Poder Judicial",
-   "descripcion": "Audiencias, normas de funcionamiento y salas",
-   "url": "https://www.pjud.cl"
+   "nombre": "Corte Penal Internacional",
+   "descripcion": "Estatuto, procedimiento y decisiones",
+   "url": "https://www.icc-cpi.int"
   },
   {
-   "nombre": "Defensoría Penal Pública",
-   "descripcion": "Práctica de la defensa penal y litigación",
-   "url": "https://www.dpp.cl"
+   "nombre": "Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos",
+   "descripcion": "Justicia transicional y estándares de derechos humanos; las fuentes del derecho humanitario se verifican al desarrollar la clase",
+   "url": "https://www.ohchr.org"
+  },
+  {
+   "nombre": "Ministerio de Relaciones Exteriores",
+   "descripcion": "Tratados y cooperación penal",
+   "url": "https://www.minrel.gob.cl"
   },
   {
    "nombre": "Ministerio Público",
-   "descripcion": "Práctica de la acusación y organización de fiscalías",
+   "descripcion": "Persecución penal y cooperación internacional",
    "url": "https://www.fiscaliadechile.cl"
   },
   {
-   "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Texto vigente de las reglas procesales",
-   "url": "https://www.bcn.cl"
+   "nombre": "Instituto Nacional de Derechos Humanos",
+   "descripcion": "Memoria, verdad y reparación en Chile",
+   "url": "https://www.indh.cl"
   },
   {
-   "nombre": "Ministerio de Justicia y Derechos Humanos",
-   "descripcion": "Mediación y acceso a la justicia",
-   "url": "https://www.minjusticia.gob.cl"
+   "nombre": "Comité Internacional de la Cruz Roja",
+   "descripcion": "Fuente de referencia sobre derecho internacional humanitario.",
+   "url": "https://www.icrc.org"
   }
  ]
 }

@@ -3,9 +3,9 @@
 
 # 🏛️ Pilares
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -18,10 +18,10 @@
 |---|---|---|
 | **Fuente primaria** | Siempre se va a la norma o sentencia, no al resumen | Módulos 08 y 09 |
 | **Vigencia** | Una norma derogada enseña mal | Cada clase 20 |
-| **Jurisdicción explícita** | Chile por defecto; lo demás, declarado | Módulos 67–73 |
-| **Dos lados** | Cada caso se reabre desde todos los roles | Módulos 75, 83 |
-| **Hechos separados** | Acreditado ≠ alegado ≠ decidido | Módulos 76, 34 |
-| **IA con control** | Apoyo, nunca fuente | Módulo 81 |
+| **Jurisdicción explícita** | Chile por defecto; lo demás, declarado | Módulos 71–77 |
+| **Dos lados** | Cada caso se reabre desde todos los roles | Módulos 79, 87 |
+| **Hechos separados** | Acreditado ≠ alegado ≠ decidido | Módulos 80, 37 |
+| **IA con control** | Apoyo, nunca fuente | Módulo 85 |
 | **Práctica** | Laboratorios, casos y expedientes | [labs](../labs/LABORATORIOS.md) · [cases](../cases/CASOS_Y_CARPETAS.md) |
 
 <!-- pie:inicio -->

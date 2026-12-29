@@ -1,95 +1,95 @@
 {
- "de_que_trata": "El Derecho de la salud responde a una pregunta clara: qué puede esperar una persona del sistema de salud y qué puede exigir cuando algo sale mal. El módulo parte del derecho a la salud en la Constitución y de cómo conviven el sistema público y el privado. Estudia al Ministerio de Salud, la Superintendencia, el Fondo Nacional de Salud, las instituciones de salud previsional y el contrato de salud, las garantías explícitas y la protección financiera.\n\nLa segunda parte trata de la relación entre pacientes y profesionales: derechos y deberes de las personas en atención de salud, consentimiento informado, ficha clínica, responsabilidad civil médica y falta de servicio sanitario, y responsabilidad penal y ética.\n\nLa tercera parte abre áreas especializadas: medicamentos, registro sanitario, farmacovigilancia y farmacias; investigación con seres humanos y comités de ética; donación y trasplante; salud mental e internación involuntaria; bioética del inicio y del final de la vida. Se suman el Código Sanitario, el sumario sanitario, las emergencias y cuarentenas, la regulación del tabaco y del alcohol, las medicinas complementarias y el régimen de cadáveres y cementerios.\n\nSe trabaja con casos FICTICIOS, como un procedimiento sin consentimiento o una reacción adversa a un fármaco.",
- "por_que_aqui": "El módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Ley penal y teoría del delito. Lo primero porque el sistema de salud es una organización pública con atribuciones y sanciones; lo segundo, por la responsabilidad penal en salud. La responsabilidad civil se apoya en el módulo de Responsabilidad civil.\n\nSe conecta con Medicina legal y ciencias forenses, que comparte la mirada médico-jurídica; con Seguros, por los seguros de salud y de responsabilidad; con Educación, discapacidad, personas mayores y migración, por la protección de grupos; con Derecho de familia, por decisiones sobre menores; y con Derechos humanos, por el derecho a la salud y la bioética. También con Emergencias, catástrofes y protección civil.\n\nAl terminarlo, quien estudia puede seguir un mismo hecho FICTICIO (una atención con daño) por tres caminos a la vez: el reclamo administrativo, la responsabilidad civil o por falta de servicio y la responsabilidad ética y penal, y ver dónde se cruzan.",
- "antes_de_empezar": "No se requiere formación en salud. Se explican los términos con ejemplos cotidianos. Es importante abordar con respeto los temas sensibles, como el final de la vida, la salud mental y los cadáveres. Si algo es difícil, avanza con pausas.\n\nAl leer cada caso FICTICIO de atención de salud, separa tres planos: qué ocurrió en la consulta, qué debía hacerse y quién responde según el prestador sea público o privado. Las normas sanitarias se actualizan; cada regla concreta se verifica en la norma vigente y en el sitio del Ministerio de Salud y de la Superintendencia de Salud.",
+ "de_que_trata": "Este módulo trata de dos protecciones que cuidan el mercado desde lados distintos. La primera es la libre competencia: que las empresas compitan de manera justa para que los precios sean razonables y haya innovación. Estudia el bien jurídico y los principios, el mercado relevante y el poder de mercado, la colusión y los carteles, el abuso de posición dominante, las prácticas verticales, el control de operaciones de concentración, la Fiscalía Nacional Económica, el Tribunal de Defensa de la Libre Competencia la delación compensada y las sanciones, incluido el delito de colusión.\n\nLa segunda es la protección de las personas consumidoras. Estudia el ámbito de la ley, los derechos básicos, los contratos de adhesión, las cláusulas abusivas, la publicidad engañosa, los deberes de información, la garantía legal, el derecho de retracto, el Servicio Nacional del Consumidor, las acciones colectivas, el comercio electrónico, la protección de datos del consumidor y el procedimiento ante los juzgados de policía local.\n\nSe muestra cómo una misma conducta, como un acuerdo de precios, daña a la vez al mercado y a las personas, y cómo cada sistema ofrece vías distintas. Todo con casos FICTICIOS: un acuerdo entre farmacias inventadas, una promoción engañosa, un contrato abusivo.",
+ "por_que_aqui": "El módulo requiere Obligaciones y Derecho tributario. Obligaciones, porque el derecho del consumidor modifica reglas de las obligaciones y los contratos. Derecho tributario figura como prerrequisito del temario como apoyo para leer las operaciones económicas de las empresas; su relación con este módulo es de contexto y no de contenido. Se estudia después de los módulos de sociedades, contratos comerciales y finanzas, que muestran a las empresas que aquí son reguladas.\n\nCierra el bloque de trabajo, empresa y finanzas, y abre la puerta a los sectores regulados del bloque siguiente: Derecho ambiental, Salud, Telecomunicaciones, Transporte y otros, donde la libre competencia y los derechos del consumidor reaparecen. También se conecta con Delitos económicos, por los delitos de colusión, y con Banca, mercado de valores y fintech, por los créditos de consumo.\n\nAl terminar, tendrás las dos mitades de esta regulación del mercado: la que cuida que existan competidores y la que cuida a la persona que compra.",
+ "antes_de_empezar": "No se requiere formación económica, aunque ayudan nociones de oferta y demanda. Un buen punto de partida es pensar en tu propia experiencia como consumidor: una promoción, una garantía, una compra en línea. Con esa experiencia, los conceptos se vuelven concretos.\n\nUn hábito que rinde: ante cada conducta, pregunta qué daño produce, a quién, y qué organismo actúa. Los montos de multas, los plazos y las reglas de procedimiento se verifican en la norma vigente y en los sitios de la Fiscalía Nacional Económica y del Servicio Nacional del Consumidor. Los casos son FICTICIOS.",
  "conceptos_clave": [
   {
-   "titulo": "Derecho a la salud y acceso",
-   "texto": "No es lo mismo tener derecho a la salud que recibir cualquier prestación. El sistema reconoce garantías explícitas para ciertos problemas de salud, con acceso, oportunidad, calidad y protección financiera."
+   "titulo": "Mercado relevante",
+   "texto": "Es el espacio de productos y zonas donde compiten las empresas. Sin definirlo, no se puede decir si una empresa tiene poder. Una panadería FICTICIA de pueblo no compite con una cadena nacional del mismo modo."
   },
   {
-   "titulo": "Consentimiento informado",
-   "texto": "La persona decide sobre su cuerpo con información suficiente. Para un procedimiento FICTICIO, el equipo debe explicar riesgos, alternativas y beneficios; firmar un papel sin explicar no basta."
+   "titulo": "Colusión",
+   "texto": "Es el acuerdo entre competidores para subir precios, repartirse mercado o coordinar ofertas. Se considera especialmente grave porque elimina la competencia que debía existir. La delación compensada incentiva que un participante lo revele."
   },
   {
-   "titulo": "Falta de servicio y responsabilidad médica",
-   "texto": "Cuando el daño ocurre en un servicio público, se habla de falta de servicio; en un servicio privado, de responsabilidad civil por culpa. Las vías de reclamo y los plazos de cada régimen se verifican en la fuente oficial al desarrollar la clase."
+   "titulo": "Abuso de posición dominante",
+   "texto": "Tener una posición fuerte no es ilícito; abusar de ella, sí. Por ejemplo, cobrar precios predatorios para sacar del mercado a un rival."
   },
   {
-   "titulo": "Farmacovigilancia",
-   "texto": "Es el seguimiento de los efectos de los medicamentos una vez en el mercado. Permite detectar reacciones adversas que no se vieron en los ensayos."
+   "titulo": "Cláusula abusiva",
+   "texto": "Es una cláusula de un contrato de adhesión que genera un desequilibrio injusto contra el consumidor. Puede quedar sin efecto aunque el consumidor haya firmado."
   },
   {
-   "titulo": "Autoridad sanitaria",
-   "texto": "Puede fiscalizar, sancionar y, en una emergencia, ordenar medidas como cuarentenas. Sus facultades son distintas de las de un estado de excepción y se controlan judicialmente."
+   "titulo": "Derecho de retracto y garantía legal",
+   "texto": "El retracto permite arrepentirse de ciertas compras a distancia dentro de un plazo; la garantía legal protege frente a productos defectuosos. Ambas tienen condiciones que se verifican en la norma."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que el consentimiento informado es solo una firma.",
-   "correccion": "Es un proceso de información y decisión; el documento es su constancia."
+   "error": "Creer que tener mucha participación en un mercado es ilícito.",
+   "correccion": "Lo ilícito es abusar de ella o coordinarse para restringir la competencia."
   },
   {
-   "error": "Pensar que toda complicación médica es mala praxis.",
-   "correccion": "Hay riesgos propios del tratamiento; la responsabilidad requiere falta de diligencia."
+   "error": "Pensar que la publicidad exagerada siempre es legal.",
+   "correccion": "La publicidad engañosa se sanciona y exige información veraz."
   },
   {
-   "error": "Confundir isapre con Fonasa.",
-   "correccion": "Son sistemas distintos con reglas de contrato, financiamiento y garantías diferentes."
+   "error": "Confundir consumidor con cualquier comprador.",
+   "correccion": "La ley tiene un concepto específico de consumidor y proveedor."
   },
   {
-   "error": "Creer que las medicinas complementarias no tienen regulación.",
-   "correccion": "Hay reglas sobre quién las ejerce y sobre su publicidad."
+   "error": "Asumir que un reclamo se resuelve igual en todos los casos.",
+   "correccion": "Hay reclamos al proveedor, mediaciones, juicio en policía local y acciones colectivas."
   },
   {
-   "error": "Suponer que una internación involuntaria es una decisión libre del hospital.",
-   "correccion": "Requiere control y garantías."
+   "error": "Creer que la FNE sanciona directamente.",
+   "correccion": "Investiga y presenta el caso ante el tribunal especializado, que es quien decide."
   },
   {
-   "error": "Olvidar el derecho a acceder a la ficha clínica.",
-   "correccion": "Tiene reglas de acceso y de reserva."
+   "error": "Olvidar los datos personales del consumidor.",
+   "correccion": "Su tratamiento comercial tiene reglas y límites."
   }
  ],
  "al_terminar": [
-  "Podrás explicar el derecho a la salud y cómo se organizan el sistema público y el privado.",
-  "Podrás distinguir las funciones del Ministerio, la Superintendencia y Fonasa.",
-  "Podrás explicar los derechos del paciente, el consentimiento informado y la ficha clínica.",
-  "Podrás distinguir responsabilidad civil médica y falta de servicio sanitario.",
-  "Podrás reconocer la regulación de medicamentos, farmacias e investigación con personas.",
-  "Podrás describir los marcos de trasplantes, salud mental y debates de bioética.",
-  "Podrás explicar las atribuciones de la autoridad sanitaria en fiscalización y emergencias."
+  "Podrás explicar el bien jurídico de la libre competencia y definir un mercado relevante simple.",
+  "Podrás distinguir colusión, abuso de posición dominante y prácticas verticales.",
+  "Podrás explicar el control de concentraciones y la función de la FNE y del Tribunal.",
+  "Podrás describir la delación compensada y sus incentivos.",
+  "Podrás identificar derechos del consumidor, cláusulas abusivas y publicidad engañosa.",
+  "Podrás elegir la vía de reclamo de un consumidor: proveedor, SERNAC, policía local o acción colectiva.",
+  "Podrás preparar una audiencia o declaración en estos procedimientos con un caso FICTICIO."
  ],
- "como_estudiar": "Estudia primero el sistema, luego la relación con pacientes, después las áreas especiales y por último la autoridad sanitaria. Para cada tema, arma una ficha con derecho, deber, responsable y vía de reclamo. Con un caso FICTICIO de una atención con daño, recorre las posibles responsabilidades.\n\nEn el laboratorio adversarial prueba las confusiones típicas de este módulo: tratar a Fonasa y a las isapres como si fueran lo mismo, o llamar mala praxis a cualquier mal resultado. Recuerda que una IA no es fuente sobre tratamientos ni sobre derechos del paciente, y contrasta con el texto oficial cualquier afirmación suya. Cierra con la evaluación aplicada y la integración.",
+ "como_estudiar": "Estudia primero libre competencia, luego consumo. En cada parte, arma un cuadro de conducta, daño, organismo y vía. Después aplica el cuadro a un caso FICTICIO que mezcle ambos mundos, como un acuerdo de precios en una cadena de farmacias y sus efectos sobre las personas compradoras.\n\nEn el laboratorio adversarial te darán un caso FICTICIO con dos conductas parecidas, una colusión y una promoción engañosa, para que no las mezcles: nombra para cada una el daño, el organismo y la vía. Luego resuelve la evaluación aplicada y la integración, y comprueba en la fuente oficial montos, plazos y procedimientos; no uses un resumen de IA como fuente.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Código Sanitario, normas sobre derechos del paciente, medicamentos y trasplantes en su texto vigente. Sirve para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente de las normas de libre competencia y de protección del consumidor, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Superintendencia de Salud",
-   "descripcion": "Contratos de salud previsional, garantías explícitas y reclamos de usuarios contra isapres y prestadores.",
-   "url": "https://www.supersalud.gob.cl"
+   "nombre": "Fiscalía Nacional Económica",
+   "descripcion": "Casos, guías y criterios de libre competencia.",
+   "url": "https://www.fne.gob.cl"
   },
   {
-   "nombre": "Servicio Médico Legal",
-   "descripcion": "Peritajes médico-legales y de salud mental que pueden ordenarse en casos de responsabilidad médica.",
-   "url": "https://www.sml.gob.cl"
+   "nombre": "Tribunal de Defensa de la Libre Competencia",
+   "descripcion": "Sentencias y audiencias del tribunal que decide los casos de libre competencia.",
+   "url": "https://www.tdlc.cl"
   },
   {
-   "nombre": "Instituto Nacional de Derechos Humanos",
-   "descripcion": "Estándares de derechos humanos sobre el derecho a la salud y la situación de grupos vulnerables.",
-   "url": "https://www.indh.cl"
+   "nombre": "Servicio Nacional del Consumidor",
+   "descripcion": "Derechos del consumidor y procedimientos de reclamo.",
+   "url": "https://www.sernac.cl"
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Fallos sobre responsabilidad médica y falta de servicio sanitario, identificados por tribunal, rol y fecha.",
+   "descripcion": "Resoluciones de juzgados de policía local y de cortes en causas de consumo, que se citan con tribunal, rol y fecha.",
    "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Ministerio de Salud",
-   "descripcion": "Portada del ministerio de salud; punto de partida para regulación sanitaria, farmacia y bioética.",
-   "url": "https://www.minsal.cl"
+   "nombre": "Consejo para la Transparencia",
+   "descripcion": "Transparencia y acceso a la información pública; qué organismo vela por los datos personales del consumidor se verifica en la fuente oficial al desarrollar la clase.",
+   "url": "https://www.consejotransparencia.cl"
   }
  ]
 }

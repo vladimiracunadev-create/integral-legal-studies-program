@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 44 · Responsabilidad penal adolescente y ejecución de penas
+# Módulo 44 · Crimen organizado y delitos complejos
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,146 +16,143 @@
 
 ![Módulo 44](../../assets/modulos/modulo-44.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 17 clases (14 de contenido y 3 de cierre) · Clases 44-01–44-17 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 16 clases (13 de contenido y 3 de cierre) · Clases 44-01–44-16 · Jurisdicción principal: Chile
 
 [← Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 45 →](modulo-45.md)
 
 ## 🎯 Objetivo
 
-Conocer el sistema penal juvenil y el régimen de cumplimiento y control de las penas.
+Analizar las estructuras criminales y los instrumentos jurídicos para su persecución.
 
 ## 📖 De qué trata
 
-Recorre la responsabilidad penal adolescente, el sistema penitenciario y la ejecución de las penas: derechos de las personas privadas de libertad, beneficios, control judicial y estándares internacionales. Sirve para conocer cómo se cumplen las condenas y qué garantías subsisten.
+Estudia el crimen organizado y los delitos complejos: asociaciones criminales, tráficos, terrorismo, técnicas especiales de investigación, colaboración eficaz, protección de testigos, decomiso y cooperación internacional. Sirve para entender cómo se investigan y sancionan estructuras criminales.
 
-El módulo sigue el recorrido de una condena, y de una responsabilidad penal, hasta que se cumple. Se divide en dos mundos. El primero es la justicia penal de adolescentes: sus principios, el procedimiento aplicable, las sanciones y las medidas, y la finalidad de integración social que la distingue del sistema de adultos. El segundo es la ejecución de las penas: el sistema penitenciario y Gendarmería de Chile, los derechos de las personas privadas de libertad, la libertad condicional, los beneficios y las penas sustitutivas.
+El crimen organizado plantea un problema para el Derecho: los delitos ya no son hechos aislados, sino parte de estructuras que se mueven entre países, ocultan dinero y reclutan personas. Este módulo empieza por el concepto y las características de esas organizaciones, y por la asociación ilícita y su tratamiento penal. Luego recorre los fenómenos más importantes: tráfico de estupefacientes, tráfico de migrantes y trata de personas, tráfico de armas, y terrorismo.
 
-La segunda parte se ocupa del control: el juez de garantía vigila la ejecución, hay audiencias de ejecución penal, se realizan visitas judiciales a establecimientos y existen vías para reclamar condiciones inadecuadas. También se estudian los indultos, la eliminación de antecedentes y los tribunales de tratamiento de drogas y de resolución de problemas, que ofrecen una alternativa ligada a tratamiento.
+La segunda parte muestra los instrumentos para enfrentarlos. Las técnicas especiales de investigación, la colaboración eficaz o delación compensada, la protección de testigos y personas en riesgo y el decomiso de bienes buscan desarticular estructuras y cortar su financiamiento. Cada herramienta se estudia con sus ventajas y sus riesgos para los derechos de las personas investigadas.
 
-La tercera parte incorpora estándares internacionales sobre privación de libertad y una clase sobre el régimen jurídico de la seguridad privada y la vigilancia, que se estudia aquí como un régimen de fiscalización distinto del de las policías y del sistema penitenciario.
+La tercera parte sube al ámbito internacional: cooperación penal y asistencia mutua, convenciones internacionales y cooperación policial a través de Interpol y redes de enlace, que se diferencia de la asistencia judicial formal. Todo con ejemplos FICTICIOS.
 
-El lector aprende que la condena no termina el Derecho: sigue un régimen de derechos, deberes y control. Todo se ilustra con casos FICTICIOS.
+Quien estudia el módulo aprende a mirar un caso complejo como una red de delitos, personas, bienes y fronteras, y a elegir la herramienta jurídica adecuada para cada parte.
 
 ![Recorrido de las clases del módulo 44](../../assets/modulos/modulo-44-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-El módulo viene después de Penas y consecuencias jurídicas del delito, donde se estudian las penas y sus fines, y de Proceso penal: etapas y garantías, porque la ejecución es la última etapa del camino procesal. Presupone saber qué es una pena sustitutiva y quién es el juez de garantía.
+Este módulo viene después de Proceso penal y de Policías e investigación criminal, porque las técnicas especiales solo se entienden sabiendo el control judicial de las diligencias y las reglas de prueba. Por eso tiene esos dos prerrequisitos y es de los módulos avanzados del bloque de penal.
 
-Se conecta con Psicología jurídica, victimología y criminología en su parte de reinserción, y con los módulos de derechos humanos del Bloque G (Derechos humanos: sistema universal y sistema interamericano), porque las condiciones de reclusión son un tema central de ese campo. También dialoga con Infancia, adolescencia y violencia intrafamiliar, del bloque de derecho privado, en lo relativo a la protección de niños, niñas y adolescentes.
+Se conecta con Derecho penal especial, que ofrece los tipos básicos de droga y armas; con Delitos económicos, corrupción, lavado de activos y compliance, que sigue el dinero de la criminalidad organizada; y con Ciberdelitos, OSINT y forensia digital, que añade la dimensión digital. También se conecta con el Bloque G, donde Derecho penal internacional y derecho humanitario y Derecho internacional privado y cooperación judicial amplían la cooperación entre Estados.
 
-Es el único módulo del bloque que sigue a la persona después de la sentencia: su aporte es mostrar que cumplir una pena sigue siendo una relación jurídica con derechos, plazos y control, y no un espacio sin Derecho.
+Su rasgo propio es unir tres miradas sobre un mismo caso: lo penal (qué delito hay), lo procesal (con qué herramienta se investiga) y lo internacional (cómo se obtiene prueba o bienes fuera del país).
 
 ## 🧰 Antes de empezar
 
-No se requiere experiencia penitenciaria. Sí conviene tener claro el catálogo de penas y la diferencia entre pena privativa de libertad y pena sustitutiva, estudiada en el módulo de penas. Se recomienda un tono respetuoso: se habla de personas privadas de libertad, no de etiquetas.
+Conviene dominar el esquema del proceso penal, las medidas cautelares y la noción de prueba ilícita, porque en este tema son centrales. No se necesitan conocimientos policiales ni de inteligencia.
 
-Para cada beneficio, completa una ficha con quién lo solicita, quién lo decide, qué requisitos tiene y cómo se revoca; los detalles se verifican en la fuente oficial. Todos los ejemplos son FICTICIOS.
+Para cada figura (colaboración eficaz, decomiso, protección de testigos), registra qué problema resuelve, qué derecho tensiona y quién la controla. Cuando una clase hable de convenciones internacionales, ubícalas por su nombre oficial en el sitio del organismo correspondiente; no se trabaja con números de normas en este material.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-44-01"></a>
-- **44-01 · Sistema de responsabilidad penal adolescente: principios** — Explica los principios que guían la justicia penal de adolescentes, como la finalidad de integración social, la privación de libertad como último recurso y las garantías adicionales. Enseña en qué se diferencia del sistema de adultos.  
-  <sub>[← 43-24](modulo-43.md#clase-43-24) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque D](../bloques/D/README.md) · [44-02 →](#clase-44-02)</sub>
+- **44-01 · Concepto y características del crimen organizado** — Explica qué distingue a una organización criminal de un delito cometido en grupo: estructura, permanencia, finalidad económica y capacidad de ocultamiento. Sirve para entender por qué estos casos exigen herramientas especiales.  
+  <sub>[← 43-18](modulo-43.md#clase-43-18) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque D](../bloques/D/README.md) · [44-02 →](#clase-44-02)</sub>
 <a id="clase-44-02"></a>
-- **44-02 · Procedimiento aplicable a adolescentes infractores** — Explica qué cambia cuando quien está siendo investigado es un adolescente: instituciones especializadas, plazos y salidas alternativas. Enseña a seguir el camino de un caso FICTICIO desde la denuncia hasta la sentencia.  
+- **44-02 · Asociación ilícita y organizaciones criminales** — Explica cuándo el solo acuerdo estable para cometer delitos constituye una figura penal propia y en qué se diferencia de la coautoría de un delito concreto. Enseña cómo se prueba la pertenencia a una organización sin presumirla.  
   <sub>[← 44-01](#clase-44-01) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque D](../bloques/D/README.md) · [44-03 →](#clase-44-03)</sub>
 <a id="clase-44-03"></a>
-- **44-03 · Sanciones y medidas en el régimen penal adolescente** — Compara las sanciones que pueden imponerse a adolescentes, como las que se cumplen en libertad y las que implican internación, y las medidas que apoyan su reintegración. Enseña a ver por qué la sanción se orienta a la integración y no solo al castigo.  
+- **44-03 · Tráfico ilícito de estupefacientes y sustancias psicotrópicas** — Explica cómo se describe y se sanciona el tráfico de drogas, desde la producción hasta la venta, y cómo se distingue de figuras menores como el consumo o el porte. Se estudian los grados de participación y la discusión sobre la proporcionalidad de las penas, que se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 44-02](#clase-44-02) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque D](../bloques/D/README.md) · [44-04 →](#clase-44-04)</sub>
 <a id="clase-44-04"></a>
-- **44-04 · Sistema penitenciario y Gendarmería de Chile** — Presenta cómo está organizada la institución que custodia a las personas condenadas y a quienes esperan juicio presos. Enseña qué funciones cumple, qué tipos de recintos existen y cómo se controla su actuación.  
+- **44-04 · Tráfico de migrantes y trata de personas** — Distingue el tráfico de migrantes, que es el traslado ilegal de personas a cambio de un beneficio, de la trata, que busca explotar a la víctima. Enseña a identificar con un caso FICTICIO si hay consentimiento, explotación o engaño, y por qué esa diferencia cambia el trato a la víctima.  
   <sub>[← 44-03](#clase-44-03) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque D](../bloques/D/README.md) · [44-05 →](#clase-44-05)</sub>
 <a id="clase-44-05"></a>
-- **44-05 · Derechos de las personas privadas de libertad** — Explica qué derechos conserva una persona que está presa, como la salud, la integridad, la defensa y la comunicación con su familia, y qué restricciones sí se justifican. Enseña a reconocer una condición de reclusión que vulnera esos derechos.  
+- **44-05 · Tráfico de armas y delitos conexos** — Explica cómo se regulan la fabricación, la circulación y el comercio ilícito de armas y qué delitos suelen acompañarlo. Enseña a seguir la ruta de un arma desde su origen hasta su uso en otros delitos.  
   <sub>[← 44-04](#clase-44-04) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque D](../bloques/D/README.md) · [44-06 →](#clase-44-06)</sub>
 <a id="clase-44-06"></a>
-- **44-06 · Libertad condicional y beneficios penitenciarios** — Explica cómo una persona condenada puede, cumplidos ciertos requisitos, salir antes en libertad vigilada o acceder a permisos de salida. Enseña a distinguir un beneficio, que se gana, de un derecho, y quién decide cada caso; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
+- **44-06 · Terrorismo y su tratamiento penal** — Explica por qué el terrorismo tiene un tratamiento penal propio, qué exige para que un hecho se considere terrorista y qué discusión suscita su definición. Enseña a distinguirlo de la delincuencia común y a revisar las garantías que se mantienen.  
   <sub>[← 44-05](#clase-44-05) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque D](../bloques/D/README.md) · [44-07 →](#clase-44-07)</sub>
 <a id="clase-44-07"></a>
-- **44-07 · Cumplimiento de penas sustitutivas y su control** — Explica cómo funcionan las penas que se cumplen fuera de la cárcel y quién supervisa que se respeten sus condiciones. Enseña qué ocurre si la persona incumple y cómo se discute el quebrantamiento.  
+- **44-07 · Técnicas especiales de investigación** — Presenta herramientas como la entrega vigilada, el agente encubierto o la interceptación de comunicaciones y por qué requieren autorización y control. Enseña a verificar que cada una se aplique con los requisitos legales y a qué riesgo se expone la prueba si no se cumplen.  
   <sub>[← 44-06](#clase-44-06) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque D](../bloques/D/README.md) · [44-08 →](#clase-44-08)</sub>
 <a id="clase-44-08"></a>
-- **44-08 · Juez de garantía y control de la ejecución** — Presenta cómo el juez de garantía vigila la ejecución de las condenas y resuelve las solicitudes de la persona condenada. Enseña por qué la condena no termina el control del tribunal sobre cómo se cumple.  
+- **44-08 · Colaboración eficaz y delación compensada** — Explica cómo una persona que participó en un delito puede obtener beneficios penales si entrega información útil para esclarecer a la organización. Con un caso FICTICIO muestra el dilema entre el interés público y la desconfianza que genera un relato interesado.  
   <sub>[← 44-07](#clase-44-07) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque D](../bloques/D/README.md) · [44-09 →](#clase-44-09)</sub>
 <a id="clase-44-09"></a>
-- **44-09 · Indultos y eliminación de antecedentes** — Explica qué es el indulto y cuándo se eliminan los antecedentes penales, y por qué ambas figuras son distintas de la libertad condicional. Enseña a distinguir lo que borra el registro de lo que solo reduce o suspende la pena.  
+- **44-09 · Protección de testigos y personas en riesgo** — Explica qué medidas existen para resguardar a testigos, víctimas y otras personas que corren peligro por colaborar con la justicia. Enseña a distinguir esas medidas de la reserva de identidad y por qué el imputado conserva su derecho a defenderse.  
   <sub>[← 44-08](#clase-44-08) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque D](../bloques/D/README.md) · [44-10 →](#clase-44-10)</sub>
 <a id="clase-44-10"></a>
-- **44-10 · Estándares internacionales sobre privación de libertad** — Explica qué reglas internacionales fijan estándares mínimos para tratar a quienes están privados de libertad, como las referidas a espacio, alimentación y trato. Enseña a usarlas como parámetro para evaluar una situación de reclusión.  
+- **44-10 · Decomiso de bienes y recuperación de activos** — Explica cómo se identifican, se aseguran y se pierden los bienes ligados a la actividad criminal y cómo se busca recuperarlos aunque estén en otro país. Enseña a distinguir las medidas sobre bienes durante el proceso de lo que se decide en la sentencia; la naturaleza jurídica del decomiso se verifica en la fuente oficial al desarrollar la clase.  
   <sub>[← 44-09](#clase-44-09) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque D](../bloques/D/README.md) · [44-11 →](#clase-44-11)</sub>
 <a id="clase-44-11"></a>
-- **44-11 · Seguridad privada y vigilancia: régimen jurídico** — Presenta cómo se regulan los servicios de guardias y de vigilancia privada, que son un tema vecino de la justicia penal, y qué diferencia hay entre su rol y el de las policías. Enseña a ubicar sus límites de actuación; el régimen vigente se verifica en la fuente oficial al desarrollar la clase.  
+- **44-11 · Cooperación penal internacional y asistencia mutua** — Explica cómo un Estado pide ayuda a otro para obtener pruebas, notificar o extraditar, y qué rol tienen los tratados y las autoridades centrales. Enseña a seguir el camino de una solicitud y por qué toma tiempo.  
   <sub>[← 44-10](#clase-44-10) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque D](../bloques/D/README.md) · [44-12 →](#clase-44-12)</sub>
 <a id="clase-44-12"></a>
-- **44-12 · Audiencias de ejecución penal ante el juez de garantía: incidentes y control de la pena** — Enseña cómo se prepara y se desarrolla una audiencia en que se discuten incidentes de la ejecución, como un beneficio o el cómputo de la pena. Sirve para practicar con un caso FICTICIO la presentación de una solicitud ante el juez.  
+- **44-12 · Convenciones internacionales contra la delincuencia organizada** — Presenta los principales tratados que obligan a los Estados a tipificar delitos, cooperar y proteger a víctimas frente a la delincuencia organizada. Explica cómo se incorporan al derecho interno y por qué son una base para la cooperación.  
   <sub>[← 44-11](#clase-44-11) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque D](../bloques/D/README.md) · [44-13 →](#clase-44-13)</sub>
 <a id="clase-44-13"></a>
-- **44-13 · Visitas judiciales a establecimientos penitenciarios y control de condiciones de reclusión** — Explica cómo un juez puede visitar un recinto y qué revisa en él, como instalaciones, higiene y trato. Enseña a usar los hallazgos para mejorar condiciones o resolver un reclamo.  
+- **44-13 · Cooperación policial internacional: Interpol y redes de enlace policial, distinta de la asistencia judicial mutua** — Explica cómo las policías de distintos países intercambian información por canales como Interpol o redes de enlace, de manera más rápida y menos formal que la asistencia judicial. Enseña a diferenciar lo que sirve para orientar una investigación de lo que sirve como prueba en un tribunal.  
   <sub>[← 44-12](#clase-44-12) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque D](../bloques/D/README.md) · [44-14 →](#clase-44-14)</sub>
 <a id="clase-44-14"></a>
-- **44-14 · Tribunales de tratamiento de drogas y tribunales de resolución de problemas** — Presenta los programas judiciales que ofrecen tratamiento en lugar de condena a personas cuyo delito se vincula con el consumo de drogas u otros problemas, con seguimiento del juez. Enseña a evaluar para quién resultan adecuados y qué compromisos exigen.  
+- **44-14 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 44-13](#clase-44-13) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque D](../bloques/D/README.md) · [44-15 →](#clase-44-15)</sub>
 <a id="clase-44-15"></a>
-- **44-15 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **44-15 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 44-14](#clase-44-14) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque D](../bloques/D/README.md) · [44-16 →](#clase-44-16)</sub>
 <a id="clase-44-16"></a>
-- **44-16 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 44-15](#clase-44-15) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque D](../bloques/D/README.md) · [44-17 →](#clase-44-17)</sub>
-<a id="clase-44-17"></a>
-- **44-17 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 44-16](#clase-44-16) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque D](../bloques/D/README.md) · [45-01 →](modulo-45.md#clase-45-01)</sub>
+- **44-16 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 44-15](#clase-44-15) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque D](../bloques/D/README.md) · [45-01 →](modulo-45.md#clase-45-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Principio de integración social en adolescentes
+### Estructura y no solo hecho
 
-El sistema de adolescentes busca responsabilizar y reintegrar, con sanciones proporcionales y programas. En un caso FICTICIO, un joven que comete un robo enfrenta una medida con acompañamiento educativo, distinta a la que recibiría un adulto.
+La organización criminal se analiza por su estructura: roles, financiamiento, continuidad. Es como estudiar una empresa ilegal: no basta mirar una venta, hay que mirar la cadena de suministro y las cuentas.
 
-### Derechos que subsisten en la prisión
+### Técnicas especiales de investigación
 
-Estar privado de libertad no suprime todos los derechos. Salud, comunicación, defensa y trato digno siguen vigentes, y la autoridad debe justificar toda restricción.
+Son medidas excepcionales, como la vigilancia, la infiltración o la entrega vigilada, que se justifican por la gravedad del delito y el riesgo de que los métodos comunes fracasen. Exigen control y proporcionalidad.
 
-### Control judicial de la ejecución
+### Colaboración eficaz
 
-El juez de garantía puede revisar incidentes de la ejecución: beneficios, traslados, sanciones disciplinarias. Es una garantía de que la pena se cumple dentro de la ley.
+Una persona imputada entrega información relevante a cambio de beneficios penales. Su valor depende de que la información sea verificable y de que el beneficio se otorgue con reglas claras. Plantea tensiones: puede esclarecer casos, pero también incentivar relatos interesados.
 
-### Pena sustitutiva
+### Decomiso y recuperación de activos
 
-Es una alternativa a la cárcel, como libertad vigilada o reclusión parcial, sujeta a condiciones. Si se incumple, puede revocarse y se cumple la pena original.
+Busca privar a la organización de los bienes obtenidos del delito. Se acompaña de medidas para detectar, inmovilizar y devolver activos, a veces entre países; su naturaleza y requisitos se verifican en la fuente oficial al desarrollar la clase.
 
-### Tribunales de tratamiento de drogas
+### Cooperación internacional
 
-Combinan supervisión judicial con tratamiento para personas con consumo problemático. El incentivo es completar el programa; el fracaso tiene consecuencias.
+Los delitos cruzan fronteras y la investigación también. Existe la asistencia judicial formal, a través de autoridades y tratados, y la cooperación policial, más ágil pero con menos valor probatorio directo.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Pensar que un adolescente infractor no recibe sanciones. | Recibe sanciones, pero con finalidad educativa y límites específicos. |
-| Creer que la libertad condicional se concede automáticamente. | Exige requisitos y una decisión del órgano competente. |
-| Suponer que las personas privadas de libertad no tienen derechos. | Conservan todos los derechos no afectados por la condena. |
-| Confundir indulto con eliminación de antecedentes. | El indulto afecta la pena; la eliminación de antecedentes afecta los registros. |
-| Pensar que la seguridad privada es una policía. | Es un régimen distinto, con límites y fiscalización específicos. |
-| Citar estándares internacionales sin verificar su texto. | Se consultan en el sitio oficial del organismo antes de citarlos. |
+| Confundir asociación ilícita con cualquier delito cometido entre varias personas. | Exige una organización con cierta permanencia y finalidad delictiva. |
+| Pensar que la colaboración eficaz equivale a un indulto. | Los beneficios dependen de la utilidad y la veracidad de la información. |
+| Mezclar tráfico de migrantes con trata de personas. | Son figuras distintas: la trata implica explotación; el tráfico, el traslado ilegal; se distingue en cada caso. |
+| Suponer que Interpol puede detener personas por sí misma. | Es una red de cooperación; las detenciones las realizan las policías nacionales según su derecho. |
+| Dar por resuelto que el decomiso tiene una sola naturaleza jurídica | Su naturaleza y sus reglas se verifican en la fuente oficial; Penas y consecuencias jurídicas del delito lo trata en la clase de responsabilidad civil y comiso, y aquí interesa como herramienta para recuperar activos. |
+| Aplicar una técnica especial sin autorización cuando se requiere. | Puede anular la diligencia y la prueba obtenida. |
 
 ## ✅ Al terminar podrás
 
-- Podrás explicar los principios del sistema penal adolescente y compararlo con el de adultos.
-- Podrás describir las sanciones y medidas aplicables a adolescentes.
-- Podrás explicar la estructura del sistema penitenciario y los derechos de las personas privadas de libertad.
-- Podrás distinguir libertad condicional, beneficios y penas sustitutivas.
-- Podrás describir el control judicial de la ejecución y las audiencias ante el juez de garantía.
-- Podrás reconocer estándares internacionales sobre privación de libertad.
-- Podrás explicar qué son los tribunales de tratamiento de drogas y el régimen de seguridad privada.
+- Podrás describir las características del crimen organizado y distinguir la asociación ilícita de otras formas de intervención.
+- Podrás diferenciar tráfico de drogas, de migrantes, de armas y trata de personas.
+- Podrás explicar qué es el terrorismo desde la perspectiva penal y qué debates plantea.
+- Podrás comparar las técnicas especiales de investigación y sus controles.
+- Podrás explicar la colaboración eficaz y los riesgos de incentivos mal diseñados.
+- Podrás explicar el decomiso y la recuperación de activos.
+- Podrás distinguir asistencia judicial formal y cooperación policial internacional.
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia primero adolescentes, luego el sistema penitenciario y por último el control judicial y los estándares. Con un caso FICTICIO de condena, dibuja la línea de tiempo: sentencia, ingreso, beneficios, incidentes, término. En cada hito anota quién decide y con qué control.
+Estudia en tres tandas: tipos de criminalidad, herramientas de persecución y cooperación internacional. Elabora una matriz con las columnas problema, herramienta, riesgo para derechos y control. Al terminar, aplica la matriz a un caso FICTICIO de red de tráfico con movimientos de dinero.
 
-En el laboratorio adversarial revisa los sesgos al hablar de reinserción (suponer que quien delinquió una vez volverá a hacerlo) y los errores sobre beneficios: darlos por automáticos o confundir indulto con eliminación de antecedentes. Si una IA te explica un beneficio penitenciario, contrasta cada requisito con la fuente oficial. Luego realiza la evaluación aplicada y la integración.
+En el laboratorio adversarial busca errores como atribuir pertenencia a una organización por apariencias, confundir tráfico de migrantes con trata o creer que una red policial puede detener por sí sola. Si una IA te resume una convención internacional, ubica su texto en el sitio oficial del organismo, porque la IA nunca es fuente. Luego haz la evaluación aplicada y la integración.
 
 ## 🏛️ Fuentes del módulo
 
@@ -163,12 +160,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Normas sobre justicia penal adolescente, penas sustitutivas y ejecución penal, con texto vigente y fecha de consulta. |
-| [Gendarmería de Chile](https://www.gendarmeria.gob.cl) | Régimen penitenciario y programas de reinserción. |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas penitenciarias y de justicia juvenil. |
-| [Defensoría Penal Pública](https://www.dpp.cl) | Defensa en ejecución de penas y justicia adolescente. |
-| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Visitas y estudios sobre condiciones de reclusión. |
-| [Oficina del Alto Comisionado de la ONU para los Derechos Humanos](https://www.ohchr.org) | Estándares sobre privación de libertad. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Penal y leyes sobre drogas, asociación ilícita y técnicas de investigación, con texto vigente y fecha de consulta. |
+| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Unidades especializadas en crimen organizado y cooperación internacional. |
+| [Unidad de Análisis Financiero](https://www.uaf.cl) | Inteligencia financiera sobre operaciones sospechosas, útil para entender cómo se sigue el dinero de una organización criminal. |
+| [Oficina del Alto Comisionado de la ONU para los Derechos Humanos](https://www.ohchr.org) | Estándares de derechos humanos en la persecución penal. |
+| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Tratados y cooperación internacional del Estado de Chile. |
 
 ## 🔗 Dónde encaja
 
@@ -176,8 +172,8 @@ Este módulo pertenece al [bloque D](../bloques/D/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 32 · Penas y consecuencias jurídicas del delito](modulo-32.md)
-- [Módulo 34 · Proceso penal: etapas y garantías](modulo-34.md)
+- [Módulo 37 · Proceso penal: etapas y garantías](modulo-37.md)
+- [Módulo 40 · Policías e investigación criminal](modulo-40.md)
 
 ## 📚 Clases
 
@@ -185,67 +181,72 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 44-01 | Sistema de responsabilidad penal adolescente: principios | contenido | planificada |
-| 44-02 | Procedimiento aplicable a adolescentes infractores | contenido | planificada |
-| 44-03 | Sanciones y medidas en el régimen penal adolescente | contenido | planificada |
-| 44-04 | Sistema penitenciario y Gendarmería de Chile | contenido | planificada |
-| 44-05 | Derechos de las personas privadas de libertad | contenido | planificada |
-| 44-06 | Libertad condicional y beneficios penitenciarios | contenido | planificada |
-| 44-07 | Cumplimiento de penas sustitutivas y su control | contenido | planificada |
-| 44-08 | Juez de garantía y control de la ejecución | contenido | planificada |
-| 44-09 | Indultos y eliminación de antecedentes | contenido | planificada |
-| 44-10 | Estándares internacionales sobre privación de libertad | contenido | planificada |
-| 44-11 | Seguridad privada y vigilancia: régimen jurídico | contenido | planificada |
-| 44-12 | Audiencias de ejecución penal ante el juez de garantía: incidentes y control de la pena | contenido | planificada |
-| 44-13 | Visitas judiciales a establecimientos penitenciarios y control de condiciones de reclusión | contenido | planificada |
-| 44-14 | Tribunales de tratamiento de drogas y tribunales de resolución de problemas | contenido | planificada |
-| 44-15 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 44-16 | Evaluación aplicada | cierre | planificada |
-| 44-17 | Integración y control de vigencia | cierre | planificada |
+| 44-01 | Concepto y características del crimen organizado | contenido | planificada |
+| 44-02 | Asociación ilícita y organizaciones criminales | contenido | planificada |
+| 44-03 | Tráfico ilícito de estupefacientes y sustancias psicotrópicas | contenido | planificada |
+| 44-04 | Tráfico de migrantes y trata de personas | contenido | planificada |
+| 44-05 | Tráfico de armas y delitos conexos | contenido | planificada |
+| 44-06 | Terrorismo y su tratamiento penal | contenido | planificada |
+| 44-07 | Técnicas especiales de investigación | contenido | planificada |
+| 44-08 | Colaboración eficaz y delación compensada | contenido | planificada |
+| 44-09 | Protección de testigos y personas en riesgo | contenido | planificada |
+| 44-10 | Decomiso de bienes y recuperación de activos | contenido | planificada |
+| 44-11 | Cooperación penal internacional y asistencia mutua | contenido | planificada |
+| 44-12 | Convenciones internacionales contra la delincuencia organizada | contenido | planificada |
+| 44-13 | Cooperación policial internacional: Interpol y redes de enlace policial, distinta de la asistencia judicial mutua | contenido | planificada |
+| 44-14 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 44-15 | Evaluación aplicada | cierre | planificada |
+| 44-16 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-26 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+34 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
 
-- **[adolescente infractor](../../docs/glosarios/letra-a.md):** Joven que cometió un delito y es juzgado por un sistema especial.
-- **[beneficio intrapenitenciario](../../docs/glosarios/letra-b.md):** Permiso o ventaja que se obtiene en la cárcel por buen comportamiento.
-- **[conmutación de pena](../../docs/glosarios/letra-c.md):** Reemplazo de una pena por otra menos gravosa.
-- **[desistimiento delictivo](../../docs/glosarios/letra-d.md):** Proceso por el cual alguien deja de delinquir.
-- **[eliminación de antecedentes](../../docs/glosarios/letra-e.md):** Borrar el registro de condena una vez cumplida la pena.
-- **[factores de riesgo](../../docs/glosarios/letra-f.md):** Circunstancias que aumentan la probabilidad de delinquir o de ser víctima.
-- **[Gendarmería de Chile](../../docs/glosarios/letra-g.md):** Es la institución que vigila y administra las cárceles y controla a quienes cumplen penas.
-- **[guardia de seguridad](../../docs/glosarios/letra-g.md):** Persona que vigila un lugar contratada por privados.
-- **[indulto particular](../../docs/glosarios/letra-i.md):** Perdón de la pena a una persona concreta.
-- **[internación en régimen cerrado](../../docs/glosarios/letra-i.md):** Privación de libertad del adolescente en un centro.
-- **[juez de garantía](../../docs/glosarios/letra-j.md):** Es el juez que cuida que se respeten los derechos de las personas durante la investigación de un delito.
-- **[libertad asistida](../../docs/glosarios/letra-l.md):** Sanción en que el joven vive en comunidad con apoyo y control.
-- **[libertad condicional](../../docs/glosarios/letra-l.md):** Salida anticipada de la cárcel con condiciones.
-- **[libertad vigilada](../../docs/glosarios/letra-l.md):** Es cumplir la pena en libertad, pero con control y obligaciones impuestas por un delegado.
-- **[pena privativa de libertad](../../docs/glosarios/letra-p.md):** Castigo que consiste en encierro.
-- **[pena sustitutiva](../../docs/glosarios/letra-p.md):** Es una pena que reemplaza la cárcel, como cumplir en libertad con controles o hacer trabajos para la comunidad.
-- **[régimen penitenciario](../../docs/glosarios/letra-r.md):** Reglas de vida y trato en las cárceles.
-- **[Reglas Mandela](../../docs/glosarios/letra-r.md):** Reglas internacionales sobre trato digno a las personas presas.
-- **[reinserción social](../../docs/glosarios/letra-r.md):** Es el proceso para que una persona que cumplió una condena pueda volver a vivir en sociedad sin delinquir.
-- **[remisión condicional de la pena](../../docs/glosarios/letra-r.md):** Es no cumplir la pena en la cárcel si se cumplen ciertas condiciones durante un tiempo.
-- **[responsabilidad penal adolescente](../../docs/glosarios/letra-r.md):** Es el sistema especial para juzgar y sancionar a adolescentes que cometen delitos, pensado para su edad.
-- **[sanción penal adolescente](../../docs/glosarios/letra-s.md):** Consecuencia del delito para un joven, enfocada en su reinserción.
-- **[seguridad ciudadana](../../docs/glosarios/letra-s.md):** Condición de tranquilidad frente al delito en la vida diaria.
-- **[seguridad privada](../../docs/glosarios/letra-s.md):** Servicios de vigilancia ofrecidos por empresas particulares.
-- **[Servicio Nacional de Menores](../../docs/glosarios/letra-s.md):** Institución que atiende a jóvenes en protección y justicia penal.
-- **[tortura](../../docs/glosarios/letra-t.md):** Daño grave, físico o mental, causado a una persona por funcionarios para castigarla u obtener algo.
+- **[agente encubierto](../../docs/glosarios/letra-a.md):** Es un policía que se hace pasar por otra persona para infiltrarse en una banda criminal e investigar.
+- **[asistencia penal mutua](../../docs/glosarios/letra-a.md):** Ayuda entre países para investigar y juzgar delitos.
+- **[asociación ilícita](../../docs/glosarios/letra-a.md):** Es el acuerdo de varias personas para formar un grupo estable dedicado a cometer delitos.
+- **[banda criminal](../../docs/glosarios/letra-b.md):** Grupo que actúa en conjunto para delinquir.
+- **[blanqueo de capitales](../../docs/glosarios/letra-b.md):** Disimular el origen ilegal de dinero para hacerlo pasar como legítimo.
+- **[colaboración eficaz](../../docs/glosarios/letra-c.md):** Es cuando un imputado entrega información útil a la justicia, a cambio de una rebaja de pena.
+- **[comiso](../../docs/glosarios/letra-c.md):** Es la pérdida de los bienes o instrumentos usados en un delito o ganados con él, que pasan al Estado.
+- **[Convención de Palermo](../../docs/glosarios/letra-c.md):** Tratado internacional contra la delincuencia organizada.
+- **[cooperación policial internacional](../../docs/glosarios/letra-c.md):** Ayuda entre policías de varios países para investigar delitos.
+- **[crimen organizado](../../docs/glosarios/letra-c.md):** Es la actividad delictiva de grupos estructurados que se coordinan para cometer delitos de forma sostenida y con fines de lucro.
+- **[decomiso](../../docs/glosarios/letra-d.md):** Pérdida de bienes ligados a un delito a favor del Estado.
+- **[delación compensada](../../docs/glosarios/letra-d.md):** Rebaja de pena a quien colabora entregando información sobre otros.
+- **[entrega vigilada](../../docs/glosarios/letra-e.md):** Dejar que un envío ilegal avance bajo observación para descubrir a los responsables.
+- **[estupefacientes](../../docs/glosarios/letra-e.md):** Drogas que alteran el sistema nervioso y causan dependencia.
+- **[explotación de personas](../../docs/glosarios/letra-e.md):** Aprovecharse de alguien para obtener beneficios mediante trabajo o servicios forzados.
+- **[extradición](../../docs/glosarios/letra-e.md):** Es la entrega de una persona, que está en un país, a otro país que la busca para juzgarla o para que cumpla una condena.
+- **[incautación](../../docs/glosarios/letra-i.md):** Retención de bienes por la autoridad durante una investigación.
+- **[informante](../../docs/glosarios/letra-i.md):** Persona que entrega información reservada a la policía o fiscalía.
+- **[Interpol](../../docs/glosarios/letra-i.md):** Organización internacional que permite a las policías de distintos países intercambiar información sobre delitos.
+- **[lavado de activos](../../docs/glosarios/letra-l.md):** Es disfrazar dinero que viene de un delito para que parezca que se obtuvo legalmente.
+- **[medidas de protección a testigos](../../docs/glosarios/letra-m.md):** Resguardos para que quien declara no sea dañado.
+- **[microtráfico](../../docs/glosarios/letra-m.md):** Venta de drogas en pequeñas cantidades.
+- **[operación encubierta](../../docs/glosarios/letra-o.md):** Investigación en que un agente se infiltra para obtener información.
+- **[organización criminal](../../docs/glosarios/letra-o.md):** Grupo estable de personas que se unen para cometer delitos.
+- **[política criminal](../../docs/glosarios/letra-p.md):** Decisiones del Estado sobre cómo prevenir y responder al delito.
+- **[recuperación de activos](../../docs/glosarios/letra-r.md):** Proceso de ubicar y recobrar bienes obtenidos con el delito.
+- **[técnicas especiales de investigación](../../docs/glosarios/letra-t.md):** Son métodos especiales, como infiltrarse o interceptar comunicaciones, que se usan en delitos graves y complejos.
+- **[terrorismo](../../docs/glosarios/letra-t.md):** Violencia para sembrar miedo y presionar a la sociedad o al Estado.
+- **[testigo protegido](../../docs/glosarios/letra-t.md):** Testigo cuya identidad y seguridad se resguardan.
+- **[tráfico de armas](../../docs/glosarios/letra-t.md):** Venta o traslado ilegal de armas.
+- **[tráfico de drogas](../../docs/glosarios/letra-t.md):** Producción o comercio ilegal de sustancias prohibidas.
+- **[tráfico de migrantes](../../docs/glosarios/letra-t.md):** Facilitar que personas crucen fronteras ilegalmente a cambio de dinero.
+- **[tráfico ilícito de drogas](../../docs/glosarios/letra-t.md):** Es producir, vender o transportar sustancias prohibidas sin autorización.
+- **[trata de personas](../../docs/glosarios/letra-t.md):** Es captar, trasladar, acoger o recibir a personas, aprovechándose de ellas, para someterlas a explotación sexual, trabajos forzados, servidumbre, esclavitud o extracción de órganos.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 44-15. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 44-16, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 44-14. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 44-15, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Fiscalía](../../rutas/fiscalia.md)
-- [Defensa penal](../../rutas/defensa-penal.md)
-- [Familia](../../rutas/familia.md)
-- [Defensor de la niñez](../../rutas/defensor-ninez.md)
+- [Policía y análisis de investigación](../../rutas/policia-investigativa.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

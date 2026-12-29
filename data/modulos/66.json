@@ -1,100 +1,95 @@
 {
- "de_que_trata": "Este módulo reúne cuatro sectores económicos y sociales, más el fomento cultural, que tienen poco en común a primera vista, pero que comparten algo importante: cada uno vive bajo reglas propias, con su propia autoridad y su propio vocabulario. Se estudian el deporte, los alimentos, la agricultura y el turismo, y se aprende a reconocer, en cada uno, quién manda, qué se puede hacer y qué pasa si no se cumple.\n\nEl recorrido empieza por el deporte: la institucionalidad deportiva, el contrato de trabajo del deportista profesional, la violencia en los estadios con su régimen disciplinario y el arbitraje deportivo, que se compara con el Tribunal de Arbitraje del Deporte. Sigue con los alimentos, donde se explica el reglamento sanitario, cómo se fiscaliza y qué debe decir una etiqueta para proteger a quien compra. Luego pasa al campo: el Servicio Agrícola y Ganadero, la sanidad vegetal y animal, los contratos agrarios, la tenencia de tierras rurales, el riego y las aguas de uso agrícola, y una mirada histórica a la reforma agraria. Termina con el turismo, el contrato de hospedaje y los paquetes turísticos, y con la institucionalidad cultural y el fomento de las artes.\n\nLa idea que ordena todo es sencilla: antes de resolver un caso en un sector regulado, hay que preguntar primero qué organismo vigila la actividad y qué norma especial desplaza o completa a la regla general. Quien termina el módulo sabe analizar el caso FICTICIO de un club, de un productor de alimentos, de un agricultor o de una agencia de viajes sin confundir sus obligaciones con las de otro sector. El módulo no ofrece asesoría para casos reales. Las clases están planificadas y cada norma concreta se verificará en la fuente oficial al desarrollarlas.",
- "por_que_aqui": "El módulo es el último del bloque de sectores regulados y especiales. La puerta de ese bloque es Derecho ambiental; este módulo no habilita a otros del bloque, sino que cierra el recorrido aplicando el mismo método a cinco áreas: deporte, alimentos, campo, turismo y cultura.\n\nRequiere Derecho administrativo general, Derecho administrativo sancionador y Contratos civiles. De lo primero toma la idea de regulador y de fiscalización; de lo segundo, las sanciones; de lo tercero, el contrato de trabajo, de compraventa, de arrendamiento y de hospedaje que aquí se estudian con particularidades. No exige haber estudiado Derecho agrario ni deportivo antes.\n\nSe conecta con Aguas, minería y energía, porque el riego agrícola depende del derecho de aprovechamiento de aguas; con Derecho ambiental, por el suelo y la sanidad; con Libre competencia y protección del consumidor, por el etiquetado y los paquetes turísticos; y con Salud, farmacia, bioética y responsabilidad médica, por la autoridad sanitaria que también fiscaliza alimentos. Cuando se ve cómo el Servicio Agrícola y Ganadero fiscaliza el campo y cómo la autoridad sanitaria fiscaliza los alimentos, aparece un patrón que sirve para entender cualquier otro regulador.",
- "antes_de_empezar": "Conviene llegar con una idea clara de qué es un contrato, qué es una infracción administrativa y cuál es la diferencia entre una obligación legal y una cláusula pactada. No se necesita saber nada de fútbol, de agricultura ni de hotelería: el módulo explica cada término desde cero, con ejemplos FICTICIOS.\n\nNo hace falta memorizar nombres de reglamentos ni números de normas. Lo que se pide es el hábito de preguntar tres cosas ante cada situación: quién es la autoridad del sector, qué norma especial se aplica y cuál es la consecuencia de incumplir. Ese hábito sirve en las 14 clases de contenido y en las tres de cierre.\n\nUna regla de estudio propia de este módulo: separar siempre lo que dice la norma de lo que cuenta la práctica del sector. Un club puede acostumbrar pagar de cierta manera, pero lo que vale es el contrato y la ley. Y toda regla sanitaria o agrícola cambia con frecuencia, así que se anota la fecha de consulta de cada fuente. El módulo nombra cinco áreas (deporte, alimentos, campo, turismo y cultura) y las tres clases de cierre las cruzan.",
+ "de_que_trata": "Este módulo reúne cuatro áreas donde el Derecho debe cuidar que nadie quede fuera: la educación, las personas con discapacidad, las personas mayores y las personas migrantes. Comienza con el derecho a la educación y la libertad de enseñanza, la ley general y el sistema de aseguramiento de la calidad, la educación superior con su acreditación y financiamiento, la convivencia escolar, la inclusión y los derechos de estudiantes, las distintas modalidades del sistema escolar y el financiamiento.\n\nLa segunda parte aborda la discapacidad: la Convención sobre los Derechos de las Personas con Discapacidad, la ley de inclusión y la capacidad jurídica, la accesibilidad universal y la no discriminación. Distingue el estándar de la Convención, que propone reconocer la capacidad de todas las personas con los apoyos necesarios, de lo que dice hoy el derecho interno chileno, que se verifica en la fuente oficial al desarrollar la clase.\n\nLa tercera parte trata de las personas mayores: su protección jurídica, el maltrato, los cuidados y la planificación anticipada de la vejez, donde el mandato de salvaguarda se estudia señalando si es una figura vigente en Chile, de derecho comparado o de proyecto (PENDIENTE DE VERIFICAR). Y de la migración: ley de migración y extranjería, ingreso, residencia y expulsión, refugio y protección complementaria, derechos de las personas migrantes, debido proceso en procedimientos migratorios y audiencias, con una comparación con el immigration court.\n\nSe usan casos FICTICIOS como un estudiante con una barrera de acceso, una persona mayor que quiere dejar dicho quién decidirá por ella y una familia que solicita residencia.",
+ "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Contratación pública, municipalidades, probidad y Contraloría, porque los derechos sociales se ejercen frente a organismos públicos y mediante procedimientos administrativos. Las superintendencias, el servicio de migraciones y los establecimientos educacionales son parte de esa organización.\n\nSe vincula con Derechos fundamentales y garantías constitucionales y con los módulos de Derechos humanos, por los estándares de igualdad y no discriminación. También con Salud, farmacia, bioética y responsabilidad médica; con Género, no discriminación y violencia contra las mujeres; con Infancia, adolescencia y violencia intrafamiliar; y con Pueblos indígenas y derecho. Con Derecho de familia y Sucesiones se cruzan la capacidad jurídica y los cuidados.\n\nAl cerrarlo, quien estudia puede tomar un derecho social, como la educación o la residencia, y seguirlo hasta el organismo, el procedimiento y el reclamo donde se hace efectivo.",
+ "antes_de_empezar": "No se requiere formación en educación ni en trabajo social. Sí se pide un enfoque de derechos: hablar con respeto de las personas, evitar etiquetas y recordar que los apoyos se diseñan junto con quienes los necesitan.\n\nUna forma de ordenarse: para cada grupo, escribe tres líneas, la barrera que enfrenta, el derecho que la contrarresta y el organismo que responde. Las reglas migratorias, de educación superior y de capacidad jurídica cambian con las reformas; se verifican en la norma vigente y en los sitios oficiales de la Superintendencia de Educación y del Servicio Nacional de Migraciones. Los casos son FICTICIOS.",
  "conceptos_clave": [
   {
-   "titulo": "Regulador sectorial",
-   "texto": "Es el organismo que vigila una actividad y puede inspeccionar y sancionar. Se parece al inspector que recorre una feria: no vende, pero revisa que se cumplan las reglas. En este módulo el regulador cambia según el sector, y reconocerlo es el primer paso de todo análisis."
+   "titulo": "Derecho a la educación y libertad de enseñanza",
+   "texto": "Conviven dos ideas: el Estado debe asegurar educación de calidad y las familias y los establecimientos tienen libertad para elegir y ofrecer proyectos educativos. El Derecho busca el equilibrio."
   },
   {
-   "titulo": "Ley especial frente a ley general",
-   "texto": "Cuando una ley especial de un sector dice algo distinto de la ley general, como el Código Civil sobre la venta, se aplica primero la especial. Un reglamento solo desarrolla y complementa la ley: no puede dejarla sin efecto por ser más específico, por la jerarquía de las normas. Ejemplo FICTICIO: una panadería no puede alegar que las partes pactaron libremente para saltarse el etiquetado obligatorio."
+   "titulo": "Modelo social de la discapacidad",
+   "texto": "La discapacidad no está solo en la persona, sino en las barreras del entorno. Una escalera sin rampa FICTICIA es una barrera: eliminarla garantiza el ejercicio de un derecho."
   },
   {
-   "titulo": "Contrato con particularidades",
-   "texto": "El contrato del deportista profesional es un contrato de trabajo, pero con rasgos propios por la duración de la carrera y la competencia. Lo mismo ocurre con los contratos agrarios: son contratos comunes con reglas adicionales por la naturaleza de la tierra."
+   "titulo": "Capacidad jurídica y apoyos",
+   "texto": "Según el estándar de la Convención, toda persona tiene capacidad para ejercer sus derechos y algunas necesitan apoyos para decidir; la idea es acompañar la voluntad en vez de sustituirla. Cuánto se ha acercado el derecho interno chileno a ese estándar se verifica en la fuente oficial al desarrollar la clase: aquí se distinguen siempre ambos planos."
   },
   {
-   "titulo": "Sanidad como bien protegido",
-   "texto": "Tanto en alimentos como en el campo, el fin de las reglas es evitar daños a la salud de personas, animales y plantas. Por eso la fiscalización es preventiva: se actúa antes de que el daño ocurra."
+   "titulo": "Mandato de salvaguarda",
+   "texto": "Es el nombre que da el temario a la planificación anticipada de los cuidados: que una persona, mientras puede decidir, deje dicho quién y cómo decidirá por ella si algún día no puede. Si esta figura existe como tal en Chile, o es derecho comparado o un proyecto, queda PENDIENTE DE VERIFICAR en la fuente oficial al desarrollar la clase."
   },
   {
-   "titulo": "Derechos del turista y del consumidor",
-   "texto": "Quien contrata un paquete turístico o compra un alimento está en posición desigual frente a la empresa. La ley le entrega derechos mínimos; hasta dónde se pueden renunciar o limitar por contrato se verifica en la fuente oficial al desarrollar la clase."
+   "titulo": "Debido proceso migratorio",
+   "texto": "Las personas migrantes tienen derecho a ser oídas, a defenderse y a reclamar decisiones. Una expulsión, por ejemplo, debe respetar garantías y puede ser revisada judicialmente."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Aplicar solo el Código Civil a un conflicto sectorial.",
-   "correccion": "Primero se busca la norma especial del sector y su regulador; el Código Civil completa lo que esa norma no regula."
+   "error": "Creer que la libertad de enseñanza significa ausencia de regulación.",
+   "correccion": "Los establecimientos están sujetos a estándares de calidad y supervisión."
   },
   {
-   "error": "Creer que el arbitraje deportivo reemplaza a los tribunales en todo.",
-   "correccion": "El arbitraje deportivo tiene un campo limitado y no todo conflicto es arbitrable; la clase compara con el Tribunal de Arbitraje del Deporte para ver sus límites."
+   "error": "Pensar que discapacidad equivale a incapacidad jurídica.",
+   "correccion": "Según el estándar de la Convención, la regla es la capacidad, con apoyos cuando se necesitan; cuánto lo recoge el derecho interno se verifica en la fuente oficial."
   },
   {
-   "error": "Pensar que la etiqueta de un alimento es solo marketing.",
-   "correccion": "El etiquetado es una exigencia legal para informar y proteger la salud; omitirlo o engañar con él es infracción."
+   "error": "Confundir refugio con visa de residencia común.",
+   "correccion": "Tienen fundamentos y procedimientos distintos."
   },
   {
-   "error": "Confundir propiedad rural con derecho de aguas.",
-   "correccion": "La tierra y el agua se regulan por separado: el derecho de aprovechamiento de aguas es un derecho real distinto del dominio del predio, y tener un predio no da, por sí solo, derecho a regar con cualquier agua (se verifica en el Código de Aguas)."
+   "error": "Suponer que una persona mayor pierde derechos con la edad.",
+   "correccion": "Conserva sus derechos y puede requerir protección ante abusos."
   },
   {
-   "error": "Suponer que un paquete turístico se rige solo por el folleto.",
-   "correccion": "El folleto obliga, pero además hay derechos mínimos legales del turista que se verifican en la norma vigente."
+   "error": "Creer que la expulsión no admite reclamo.",
+   "correccion": "Existen vías de reclamo y garantías de debido proceso."
   },
   {
-   "error": "Citar una norma sanitaria sin revisar su vigencia.",
-   "correccion": "Los reglamentos sectoriales se modifican seguido; se verifica en la fuente oficial y se anota la fecha de consulta."
+   "error": "Olvidar el financiamiento de la educación.",
+   "correccion": "Subvenciones, gratuidad y créditos condicionan el acceso y se regulan."
   }
  ],
  "al_terminar": [
-  "Podrás identificar la autoridad y la norma especial que gobierna cada uno de los sectores del módulo.",
-  "Podrás explicar qué particularidades tiene el contrato de trabajo del deportista profesional.",
-  "Podrás distinguir infracciones disciplinarias deportivas de responsabilidades civiles y penales.",
-  "Podrás leer una etiqueta de alimentos sabiendo qué exige la regulación y qué protege.",
-  "Podrás diferenciar la tenencia de tierra rural, el contrato agrario y el derecho de aprovechamiento de aguas.",
-  "Podrás describir los derechos del turista en un contrato de hospedaje o paquete turístico.",
-  "Podrás ubicar los organismos culturales y los mecanismos de concurso de fomento de las artes."
+  "Podrás explicar el derecho a la educación y su equilibrio con la libertad de enseñanza.",
+  "Podrás describir el sistema escolar y de educación superior y los organismos de supervisión.",
+  "Podrás aplicar el modelo de derechos de la discapacidad y la accesibilidad a un caso FICTICIO.",
+  "Podrás distinguir el estándar de la Convención sobre capacidad jurídica de lo que establece el derecho interno, y explicar la planificación anticipada de los cuidados (el mandato de salvaguarda se verifica en la fuente oficial).",
+  "Podrás reconocer formas de maltrato hacia personas mayores y los canales de protección.",
+  "Podrás distinguir residencia, refugio y protección complementaria.",
+  "Podrás analizar garantías de debido proceso en un procedimiento migratorio."
  ],
- "como_estudiar": "Estudia en el orden del módulo, un sector a la vez: deporte, alimentos, campo, turismo y cultura. Después de cada sector, escribe una ficha de media página con el regulador, la norma especial, un derecho y una sanción. Eso te deja cinco fichas comparables al final.\n\nResuelve en cada clase un ejercicio breve con un caso FICTICIO: un club que no paga a un jugador, una conservera con etiquetado incompleto, un arrendatario agrícola, una agencia que cancela un paquete. En el laboratorio adversarial busca los errores de una respuesta de IA sobre el sector y compárala con la fuente oficial; la IA nunca es fuente. La evaluación aplicada pide resolver un caso que cruza dos sectores, por ejemplo un producto agrícola que se vende como alimento. Al cerrar, haz la lista de normas que debes volver a consultar por vigencia.",
+ "como_estudiar": "Estudia por grupo: educación, discapacidad, personas mayores y migración. En cada uno, completa una tabla con barrera, derecho, organismo y vía de reclamo. Con un caso FICTICIO, como una familia migrante con un hijo con discapacidad, une las tablas y descubre dónde se cruzan los regímenes.\n\nEn el laboratorio adversarial reescribe una descripción llena de lenguaje estigmatizante hacia personas con discapacidad, mayores o migrantes, y revisa una regla migratoria pensando en cuánto pudo cambiar con las reformas. Una IA puede reproducir sesgos al describir a estos grupos y no es fuente. Cierra con la evaluación aplicada y la integración, verificando cada requisito en la fuente oficial.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente de las normas del deporte, los alimentos, el campo y el turismo y su historia. Sirve para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente de las normas de educación, discapacidad, personas mayores y migración. Sirve para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Diario Oficial",
-   "descripcion": "Publicación oficial de normas y reglamentos sectoriales, para comprobar su fecha de publicación.",
-   "url": "https://www.diariooficial.interior.gob.cl"
+   "nombre": "Superintendencia de Educación",
+   "descripcion": "Fiscaliza establecimientos de educación escolar y atiende reclamos de comunidades escolares. La educación superior (acreditación y su superintendencia) tiene otros organismos, que se verifican al desarrollar la clase.",
+   "url": "https://www.supereduc.cl"
   },
   {
-   "nombre": "Servicio Nacional del Consumidor",
-   "descripcion": "Derechos de quien compra alimentos o contrata un paquete turístico.",
-   "url": "https://www.sernac.cl"
+   "nombre": "Servicio Nacional de Migraciones",
+   "descripcion": "Residencia, visas, refugio y procedimientos migratorios.",
+   "url": "https://serviciomigraciones.cl"
   },
   {
-   "nombre": "Poder Judicial de Chile",
-   "descripcion": "Sentencias sobre contratos agrarios, hospedaje y contratos deportivos, ubicadas por tribunal, rol y fecha.",
-   "url": "https://www.pjud.cl"
+   "nombre": "Instituto Nacional de Derechos Humanos",
+   "descripcion": "Informes y estándares de derechos humanos sobre discapacidad, personas mayores y migrantes.",
+   "url": "https://www.indh.cl"
   },
   {
-   "nombre": "Contraloría General de la República",
-   "descripcion": "Dictámenes sobre la actuación de los organismos públicos que fiscalizan estos sectores.",
-   "url": "https://www.contraloria.cl"
+   "nombre": "Defensoría de la Niñez",
+   "descripcion": "Derechos de niños, niñas y adolescentes en la escuela y en el sistema de educación.",
+   "url": "https://www.defensorianinez.cl"
   },
   {
-   "nombre": "SAG",
-   "descripcion": "Servicio agrícola y ganadero: punto de partida para sanidad agropecuaria y alimentos.",
-   "url": "https://www.sag.gob.cl"
-  },
-  {
-   "nombre": "Sernatur",
-   "descripcion": "Servicio Nacional de Turismo: punto de partida para la regulación turística.",
-   "url": "https://www.sernatur.cl"
+   "nombre": "Ministerio de Educación",
+   "descripcion": "Portada del ministerio de educación; punto de partida para educación superior e inclusión.",
+   "url": "https://www.mineduc.cl"
   }
  ]
 }

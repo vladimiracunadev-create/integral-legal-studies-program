@@ -3,9 +3,9 @@
 
 # 🏢 Administrativo
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -66,26 +66,27 @@ El programa **no** te da lo esencial del oficio: práctica con expedientes reale
 
 ## 🗺️ Tu ruta en el programa
 
-Todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md), [09](../curriculum/modulos/modulo-09.md) y [78](../curriculum/modulos/modulo-78.md): base del Derecho, investigación y citación, fuentes chilenas con control de vigencia, y ética profesional. Sin ellos, lo demás se apoya en arena.
+Todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md), [09](../curriculum/modulos/modulo-09.md) y [82](../curriculum/modulos/modulo-82.md): base del Derecho, investigación y citación, fuentes chilenas con control de vigencia, y ética profesional. Sin ellos, lo demás se apoya en arena.
 
-1. 📚 [**Módulo 13 — Orgánica del Estado: poderes, Congreso y proceso legislativo**](../curriculum/modulos/modulo-13.md) (clases 13-01 a 13-24). Para saber quién tiene competencia y qué rango tiene cada norma que vas a invocar.
-   Clases clave: [13-04 · Potestad reglamentaria y decretos](../curriculum/modulos/modulo-13.md), [13-09 · Materias de ley y jerarquía de las leyes](../curriculum/modulos/modulo-13.md)
-2. 📚 [**Módulo 14 — Derecho administrativo general**](../curriculum/modulos/modulo-14.md) (clases 14-01 a 14-24). Es el centro del rol: acto, procedimiento, recursos y control judicial.
-   Clases clave: [14-07 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-14.md), [14-09 · Procedimiento administrativo general](../curriculum/modulos/modulo-14.md), [14-12 · Recursos administrativos](../curriculum/modulos/modulo-14.md), [14-13 · Contencioso administrativo y control judicial](../curriculum/modulos/modulo-14.md)
-3. 📚 [**Módulo 15 — Derecho administrativo sancionador y responsabilidad del Estado**](../curriculum/modulos/modulo-15.md) (clases 15-01 a 15-19). Para defender o sustentar una sanción con garantías, y para reclamar responsabilidad del Estado.
-   Clases clave: [15-02 · Principios del Derecho administrativo sancionador](../curriculum/modulos/modulo-15.md), [15-04 · Procedimiento sancionatorio y garantías](../curriculum/modulos/modulo-15.md), [15-08 · Falta de servicio](../curriculum/modulos/modulo-15.md)
-4. 📚 [**Módulo 16 — Contratación pública, municipalidades, probidad y Contraloría**](../curriculum/modulos/modulo-16.md) (clases 16-01 a 16-22). Para licitaciones, contratos con el Estado, municipios y control de la Contraloría.
-   Clases clave: [16-03 · Licitación pública y trato directo](../curriculum/modulos/modulo-16.md), [16-12 · Principio de probidad administrativa](../curriculum/modulos/modulo-16.md), [16-16 · Toma de razón y dictámenes](../curriculum/modulos/modulo-16.md)
-5. 📚 [**Módulo 17 — Transparencia, datos personales y gobierno abierto**](../curriculum/modulos/modulo-17.md) (clases 17-01 a 17-14). Para pedir y negar información pública, y proteger datos dentro del Estado.
-   Clases clave: [17-02 · Transparencia activa y pasiva](../curriculum/modulos/modulo-17.md), [17-04 · Causales de reserva y secreto](../curriculum/modulos/modulo-17.md), [17-06 · Principios y derechos del titular de datos](../curriculum/modulos/modulo-17.md)
+1. 📚 [**Módulo 14 — Orgánica del Estado: poderes, Congreso y proceso legislativo**](../curriculum/modulos/modulo-14.md) (clases 14-01 a 14-25). Para saber quién tiene competencia y qué rango tiene cada norma que vas a invocar.
+   Clases clave: [14-04 · Potestad reglamentaria y decretos](../curriculum/modulos/modulo-14.md), [14-09 · Materias de ley y jerarquía de las leyes](../curriculum/modulos/modulo-14.md)
+2. 📚 [**Módulo 15 — Derecho administrativo general**](../curriculum/modulos/modulo-15.md) (clases 15-01 a 15-26). Es el centro del rol: acto, procedimiento, recursos y control judicial.
+   Clases clave: [15-07 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-15.md), [15-09 · Procedimiento administrativo general](../curriculum/modulos/modulo-15.md), [15-12 · Recursos administrativos](../curriculum/modulos/modulo-15.md), [15-13 · Contencioso administrativo y control judicial](../curriculum/modulos/modulo-15.md)
+3. 📚 [**Módulo 16 — Derecho administrativo sancionador y responsabilidad del Estado**](../curriculum/modulos/modulo-16.md) (clases 16-01 a 16-19). Para defender o sustentar una sanción con garantías, y para reclamar responsabilidad del Estado.
+   Clases clave: [16-02 · Principios del Derecho administrativo sancionador](../curriculum/modulos/modulo-16.md), [16-04 · Procedimiento sancionatorio y garantías](../curriculum/modulos/modulo-16.md), [16-08 · Falta de servicio](../curriculum/modulos/modulo-16.md)
+4. 📚 [**Módulo 17 — Contratación pública, municipalidades, probidad y Contraloría**](../curriculum/modulos/modulo-17.md) (clases 17-01 a 17-22). Para licitaciones, contratos con el Estado, municipios y control de la Contraloría.
+   Clases clave: [17-03 · Licitación pública y trato directo](../curriculum/modulos/modulo-17.md), [17-12 · Principio de probidad administrativa](../curriculum/modulos/modulo-17.md), [17-16 · Toma de razón y dictámenes](../curriculum/modulos/modulo-17.md)
+5. 📚 [**Módulo 18 — Transparencia, datos personales y gobierno abierto**](../curriculum/modulos/modulo-18.md) (clases 18-01 a 18-14). Para pedir y negar información pública, y proteger datos dentro del Estado.
+   Clases clave: [18-02 · Transparencia activa y pasiva](../curriculum/modulos/modulo-18.md), [18-04 · Causales de reserva y secreto](../curriculum/modulos/modulo-18.md), [18-06 · Principios y derechos del titular de datos](../curriculum/modulos/modulo-18.md)
 
 ### Ampliación
 
-- [Módulo 10 — Teoría de la Constitución](../curriculum/modulos/modulo-10.md) y [Módulo 11 — Derechos fundamentales](../curriculum/modulos/modulo-11.md): límites constitucionales de la actuación estatal.
-- [Módulo 22 — Responsabilidad civil](../curriculum/modulos/modulo-22.md): base para reclamar daños al Estado.
-- [Módulo 27 — Procesal civil](../curriculum/modulos/modulo-27.md) y [Módulo 28 — Procesos especiales, recursos y ejecución](../curriculum/modulos/modulo-28.md): vías judiciales de impugnación.
-- [Módulo 42 — Delitos económicos, corrupción y compliance](../curriculum/modulos/modulo-42.md): cuando la irregularidad pasa de lo administrativo a lo penal.
-- [Módulo 74 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-74.md): redacción de recursos y descargos.
+- [Módulo 11 — Teoría de la Constitución](../curriculum/modulos/modulo-11.md) y [Módulo 12 — Derechos fundamentales](../curriculum/modulos/modulo-12.md): límites constitucionales de la actuación estatal.
+- [Módulo 24 — Responsabilidad civil](../curriculum/modulos/modulo-24.md): base para reclamar daños al Estado.
+- [Módulo 30 — Procesal civil](../curriculum/modulos/modulo-30.md) y [Módulo 31 — Procesos especiales, recursos y ejecución](../curriculum/modulos/modulo-31.md): vías judiciales de impugnación.
+- [Módulo 45 — Delitos económicos, corrupción y compliance](../curriculum/modulos/modulo-45.md): cuando la irregularidad pasa de lo administrativo a lo penal.
+- [Módulo 78 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-78.md): redacción de recursos y descargos.
+- [Módulo 19 — Derecho económico: orden público económico, Banco Central y regulación](../curriculum/modulos/modulo-19.md) (complementario): Las reglas de la economía vistas desde el Derecho: libertad económica, Estado empresario, Banco Central, regulación de servicios y control de reguladores.
 
 ### Práctica
 
@@ -107,7 +108,7 @@ Este rol no tiene una puerta única. Se puede trabajar desde el ejercicio libre,
 ## ⚖️ Límites y ética del rol
 
 - No inventas competencias ni plazos: si no los puedes citar, escribes PENDIENTE DE VERIFICAR.
-- Conflictos de interés: asesorar a un regulado y a quien lo fiscaliza por el mismo asunto, o haber sido funcionario del caso, exige revisión seria. Ver [módulo 78](../curriculum/modulos/modulo-78.md).
+- Conflictos de interés: asesorar a un regulado y a quien lo fiscaliza por el mismo asunto, o haber sido funcionario del caso, exige revisión seria. Ver [módulo 82](../curriculum/modulos/modulo-82.md).
 - Reserva: lo conocido en un expediente administrativo puede estar protegido; no lo uses fuera de su propósito.
 - IA: nunca es fuente y no redacta lo que no verificaste. Lee [IA jurídica](../docs/IA_JURIDICA.md) y declara su uso con la [plantilla](../templates/DECLARACION_USO_IA.md).
 - Sesgos a vigilar: deferencia automática a la Administración, o desconfianza automática hacia ella.
@@ -122,10 +123,10 @@ Este rol no tiene una puerta única. Se puede trabajar desde el ejercicio libre,
 
 ## 🚀 Siguientes pasos
 
-1. Completa la base común (módulos 01, 08, 09 y 78) y practica el control de vigencia en una norma.
-2. Estudia el módulo 14 entero y resume en una página el camino de un acto, de su dictación a su impugnación.
+1. Completa la base común (módulos 01, 08, 09 y 82) y practica el control de vigencia en una norma.
+2. Estudia el módulo 15 entero y resume en una página el camino de un acto, de su dictación a su impugnación.
 3. Haz el laboratorio 5 (OJV simulada) y el 4 (Escritura) con un caso ficticio.
-4. Lee el módulo 15 y arma la ficha de un procedimiento sancionatorio sin mirar apuntes.
+4. Lee el módulo 16 y arma la ficha de un procedimiento sancionatorio sin mirar apuntes.
 5. Revisa dictámenes públicos de la Contraloría y anota cuándo cambian de criterio.
 6. Entrega la evidencia de aprendizaje y pide retroalimentación con la rúbrica.
 

@@ -3,9 +3,9 @@
 
 # 🧱 Fundamentos
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -63,15 +63,15 @@ Lo que el programa no puede darte: experiencia con personas y casos reales, crit
 
 ## 🗺️ Tu ruta en el programa
 
-Todo recorrido parte de la base común: los módulos [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md), [09](../curriculum/modulos/modulo-09.md) y [78](../curriculum/modulos/modulo-78.md). Después sigue el orden numérico de abajo.
+Todo recorrido parte de la base común: los módulos [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md), [09](../curriculum/modulos/modulo-09.md) y [82](../curriculum/modulos/modulo-82.md). Después sigue el orden numérico de abajo.
 
 1. 📚 [**Módulo 1 — Introducción al Derecho y pensamiento jurídico**](../curriculum/modulos/modulo-01.md) (clases 01-01 a 01-24). Es la puerta de entrada: fuentes, jerarquía, validez, interpretación y aplicación de la ley.
    Clases clave: [01-01 · Qué es el Derecho y para qué sirve](../curriculum/modulos/modulo-01.md), [01-08 · Jerarquía normativa y control de la supremacía constitucional](../curriculum/modulos/modulo-01.md), [01-13 · Interpretación de la ley: elementos gramatical, lógico, histórico y sistemático](../curriculum/modulos/modulo-01.md), [01-16 · Integración del Derecho: lagunas, analogía y principios generales](../curriculum/modulos/modulo-01.md)
-2. 📚 [**Módulo 2 — Historia del Derecho**](../curriculum/modulos/modulo-02.md) (clases 02-01 a 02-13). Da perspectiva: de dónde vienen los códigos y las instituciones que luego estudiarás.
+2. 📚 [**Módulo 2 — Historia del Derecho**](../curriculum/modulos/modulo-02.md) (clases 02-01 a 02-16). Da perspectiva: de dónde vienen los códigos y las instituciones que luego estudiarás.
    Clases clave: [02-01 · El Derecho romano: periodos y fuentes principales](../curriculum/modulos/modulo-02.md), [02-07 · El movimiento codificador y el Código Civil francés](../curriculum/modulos/modulo-02.md), [02-09 · Historia constitucional de Chile: de la Independencia a 1925](../curriculum/modulos/modulo-02.md)
 3. 📚 [**Módulo 03 — Derecho romano: instituciones, fundamentos y razonamiento jurídico**](../curriculum/modulos/modulo-03.md) (clases 03-01 a 03-33). Muestra cómo nacieron las categorías de personas, cosas, obligaciones y acciones, y entrena el razonamiento por casos.
    Clases clave: [03-04 · El método casuístico romano y la construcción del razonamiento jurídico](../curriculum/modulos/modulo-03.md), [03-03 · Lectura de fuentes: Instituciones de Gayo, Digesto y Corpus Iuris Civilis](../curriculum/modulos/modulo-03.md), [03-17 · Concepto, fuentes y clasificación de las obligaciones romanas](../curriculum/modulos/modulo-03.md).
-4. 📚 [**Módulo 4 — Filosofía y teoría del Derecho**](../curriculum/modulos/modulo-04.md) (clases 04-01 a 04-15). Te enseña qué entienden distintas escuelas por Derecho y por derechos humanos.
+4. 📚 [**Módulo 4 — Filosofía y teoría del Derecho**](../curriculum/modulos/modulo-04.md) (clases 04-01 a 04-18). Te enseña qué entienden distintas escuelas por Derecho y por derechos humanos.
    Clases clave: [04-01 · Iusnaturalismo clásico y moderno](../curriculum/modulos/modulo-04.md), [04-03 · Kelsen y la teoría pura del Derecho](../curriculum/modulos/modulo-04.md), [04-07 · Neoconstitucionalismo y la teoría de Dworkin](../curriculum/modulos/modulo-04.md)
 5. 📚 [**Módulo 5 — Lógica, argumentación y falacias**](../curriculum/modulos/modulo-05.md) (clases 05-01 a 05-16). Entrena el razonamiento: silogismo, antinomias, estructura del argumento y falacias.
    Clases clave: [05-03 · El silogismo jurídico y la subsunción](../curriculum/modulos/modulo-05.md), [05-05 · Criterios de resolución de antinomias](../curriculum/modulos/modulo-05.md), [05-09 · Estructura de un argumento: premisas, conclusión y supuestos](../curriculum/modulos/modulo-05.md), [05-11 · Falacias propias del discurso jurídico y forense](../curriculum/modulos/modulo-05.md)
@@ -86,10 +86,10 @@ Todo recorrido parte de la base común: los módulos [01](../curriculum/modulos/
 
 ### Ampliación
 
-- 🔭 [**Módulo 10 — Teoría de la Constitución y bases de la institucionalidad**](../curriculum/modulos/modulo-10.md): para entender la base constitucional sobre la que descansa todo el orden jurídico.
-- 🔭 [**Módulo 11 — Derechos fundamentales y garantías constitucionales**](../curriculum/modulos/modulo-11.md): para ver cómo se protegen los derechos fundamentales en la práctica.
-- 🔭 [**Módulo 78 — Ética y deontología profesional**](../curriculum/modulos/modulo-78.md): para empezar a pensar la ética profesional antes de elegir un camino.
-- 🔭 [**Módulo 77 — Profesiones jurídicas y auxiliares de la justicia**](../curriculum/modulos/modulo-77.md): para conocer qué profesiones jurídicas existen y cómo se accede a ellas.
+- 🔭 [**Módulo 11 — Teoría de la Constitución y bases de la institucionalidad**](../curriculum/modulos/modulo-11.md): para entender la base constitucional sobre la que descansa todo el orden jurídico.
+- 🔭 [**Módulo 12 — Derechos fundamentales y garantías constitucionales**](../curriculum/modulos/modulo-12.md): para ver cómo se protegen los derechos fundamentales en la práctica.
+- 🔭 [**Módulo 82 — Ética y deontología profesional**](../curriculum/modulos/modulo-82.md): para empezar a pensar la ética profesional antes de elegir un camino.
+- 🔭 [**Módulo 81 — Profesiones jurídicas y auxiliares de la justicia**](../curriculum/modulos/modulo-81.md): para conocer qué profesiones jurídicas existen y cómo se accede a ellas.
 
 ### Práctica
 

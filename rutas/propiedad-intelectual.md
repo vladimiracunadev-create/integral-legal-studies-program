@@ -3,9 +3,9 @@
 
 # 💡 Propiedad intelectual
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -65,23 +65,23 @@ El programa **no** te da la práctica de tramitar registros reales, trato con cr
 
 ## 🗺️ Tu ruta en el programa
 
-Todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md), [09](../curriculum/modulos/modulo-09.md) y [78](../curriculum/modulos/modulo-78.md): base del Derecho, investigación y citación, fuentes chilenas con control de vigencia, y ética profesional. Sin ellos, lo demás se apoya en arena.
+Todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md), [09](../curriculum/modulos/modulo-09.md) y [82](../curriculum/modulos/modulo-82.md): base del Derecho, investigación y citación, fuentes chilenas con control de vigencia, y ética profesional. Sin ellos, lo demás se apoya en arena.
 
-1. 📚 [**Módulo 63 — Propiedad intelectual e industrial**](../curriculum/modulos/modulo-63.md) (clases 63-01 a 63-31). Es el centro del rol: autoría, marcas, patentes y acciones.
-   Clases clave: [63-03 · Derechos patrimoniales y morales del autor](../curriculum/modulos/modulo-63.md), [63-05 · Gestión colectiva y contratos de cesión y licencia](../curriculum/modulos/modulo-63.md), [63-20 · Marcas: registro, oposición y uso](../curriculum/modulos/modulo-63.md), [63-26 · Infracciones, medidas cautelares y acciones civiles y penales](../curriculum/modulos/modulo-63.md)
-2. 📚 [**Módulo 64 — Telecomunicaciones, medios, publicidad y plataformas**](../curriculum/modulos/modulo-64.md) (clases 64-01 a 64-24). Donde circulan las obras y las marcas: medios, publicidad y plataformas.
-   Clases clave: [64-07 · Publicidad: límites, publicidad engañosa y autorregulación](../curriculum/modulos/modulo-64.md), [64-10 · Responsabilidad de plataformas e intermediarios digitales](../curriculum/modulos/modulo-64.md), [64-11 · Moderación de contenidos y remoción por infracción de derechos](../curriculum/modulos/modulo-64.md)
-3. 📚 [**Módulo 81 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica**](../curriculum/modulos/modulo-81.md) (clases 81-01 a 81-33). Software, datos, IA generativa y pruebas digitales atraviesan hoy la autoría.
-   Clases clave: [81-05 · Fundamentos de la inteligencia artificial aplicada al Derecho](../curriculum/modulos/modulo-81.md), [81-07 · Alucinaciones de la IA y citas inexistentes](../curriculum/modulos/modulo-81.md), [81-15 · Evidencia digital y su preservación](../curriculum/modulos/modulo-81.md)
+1. 📚 [**Módulo 67 — Propiedad intelectual e industrial**](../curriculum/modulos/modulo-67.md) (clases 67-01 a 67-31). Es el centro del rol: autoría, marcas, patentes y acciones.
+   Clases clave: [67-03 · Derechos patrimoniales y morales del autor](../curriculum/modulos/modulo-67.md), [67-05 · Gestión colectiva y contratos de cesión y licencia](../curriculum/modulos/modulo-67.md), [67-20 · Marcas: registro, oposición y uso](../curriculum/modulos/modulo-67.md), [67-26 · Infracciones, medidas cautelares y acciones civiles y penales](../curriculum/modulos/modulo-67.md)
+2. 📚 [**Módulo 68 — Telecomunicaciones, medios, publicidad y plataformas**](../curriculum/modulos/modulo-68.md) (clases 68-01 a 68-24). Donde circulan las obras y las marcas: medios, publicidad y plataformas.
+   Clases clave: [68-07 · Publicidad: límites, publicidad engañosa y autorregulación](../curriculum/modulos/modulo-68.md), [68-10 · Responsabilidad de plataformas e intermediarios digitales](../curriculum/modulos/modulo-68.md), [68-11 · Moderación de contenidos y remoción por infracción de derechos](../curriculum/modulos/modulo-68.md)
+3. 📚 [**Módulo 85 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica**](../curriculum/modulos/modulo-85.md) (clases 85-01 a 85-35). Software, datos, IA generativa y pruebas digitales atraviesan hoy la autoría.
+   Clases clave: [85-05 · Fundamentos de la inteligencia artificial aplicada al Derecho](../curriculum/modulos/modulo-85.md), [85-07 · Alucinaciones de la IA y citas inexistentes](../curriculum/modulos/modulo-85.md), [85-15 · Evidencia digital y su preservación](../curriculum/modulos/modulo-85.md)
 
 ### Ampliación
 
-- [Módulo 19 — Acto jurídico](../curriculum/modulos/modulo-19.md) y [Módulo 21 — Contratos civiles](../curriculum/modulos/modulo-21.md): base de toda cesión y licencia.
-- [Módulo 49 — Contratos comerciales y fusiones y adquisiciones](../curriculum/modulos/modulo-49.md): activos intangibles en transacciones.
-- [Módulo 50 — Startups, venture capital y emprendimiento](../curriculum/modulos/modulo-50.md): titularidad de lo creado en empresas nuevas.
-- [Módulo 57 — Libre competencia y protección del consumidor](../curriculum/modulos/modulo-57.md): publicidad, marcas y competencia.
-- [Módulo 72 — Comercio internacional, inversión y arbitraje internacional](../curriculum/modulos/modulo-72.md): protección fuera de Chile.
-- [Módulo 11 — Derechos fundamentales](../curriculum/modulos/modulo-11.md): libertad de expresión y honra.
+- [Módulo 21 — Acto jurídico](../curriculum/modulos/modulo-21.md) y [Módulo 23 — Contratos civiles](../curriculum/modulos/modulo-23.md): base de toda cesión y licencia.
+- [Módulo 53 — Contratos comerciales y fusiones y adquisiciones](../curriculum/modulos/modulo-53.md): activos intangibles en transacciones.
+- [Módulo 54 — Startups, venture capital y emprendimiento](../curriculum/modulos/modulo-54.md): titularidad de lo creado en empresas nuevas.
+- [Módulo 61 — Libre competencia y protección del consumidor](../curriculum/modulos/modulo-61.md): publicidad, marcas y competencia.
+- [Módulo 76 — Comercio internacional, inversión y arbitraje internacional](../curriculum/modulos/modulo-76.md): protección fuera de Chile.
+- [Módulo 12 — Derechos fundamentales](../curriculum/modulos/modulo-12.md): libertad de expresión y honra.
 
 ### Práctica
 
@@ -103,7 +103,7 @@ Se trabaja en estudios especializados, empresas, productoras, universidades, pla
 ## ⚖️ Límites y ética del rol
 
 - No afirmas que algo es registrable o infractor sin búsqueda documentada y fuente verificada.
-- Conflictos de interés: representar a dos partes con intereses opuestos sobre una misma creación, o a un competidor del cliente. Ver [módulo 78](../curriculum/modulos/modulo-78.md).
+- Conflictos de interés: representar a dos partes con intereses opuestos sobre una misma creación, o a un competidor del cliente. Ver [módulo 82](../curriculum/modulos/modulo-82.md).
 - Reserva: invenciones y secretos comerciales pueden perder protección si se divulgan; maneja el material con cuidado.
 - IA: nunca es fuente, puede inventar jurisprudencia y no es autora de obras para este análisis. Lee [IA jurídica](../docs/IA_JURIDICA.md) y declara su uso.
 - Sesgos a vigilar: favorecer siempre al titular grande, o minimizar el derecho del creador pequeño.
@@ -118,11 +118,11 @@ Se trabaja en estudios especializados, empresas, productoras, universidades, pla
 
 ## 🚀 Siguientes pasos
 
-1. Completa la base común (módulos 01, 08, 09 y 78).
-2. Estudia el módulo 63 y arma un cuadro que diferencie derecho de autor, marca, patente y secreto.
+1. Completa la base común (módulos 01, 08, 09 y 82).
+2. Estudia el módulo 67 y arma un cuadro que diferencie derecho de autor, marca, patente y secreto.
 3. Haz el laboratorio 13 (Contratos) con una cláusula de cesión o licencia ficticia.
-4. Estudia el módulo 64 y revisa una campaña publicitaria inventada.
-5. Lee el módulo 81 y practica el laboratorio 18 con citas de IA que debas verificar.
+4. Estudia el módulo 68 y revisa una campaña publicitaria inventada.
+5. Lee el módulo 85 y practica el laboratorio 18 con citas de IA que debas verificar.
 6. Entrega la evidencia de aprendizaje y revisa tu trabajo con la rúbrica.
 
 ---

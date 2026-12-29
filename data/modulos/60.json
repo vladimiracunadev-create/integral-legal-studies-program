@@ -1,95 +1,85 @@
 {
- "de_que_trata": "El módulo trata de los lugares donde vivimos y de cómo se construyen, se compran, se administran y se arriendan. Parte por la ley general de urbanismo y construcciones y su ordenanza, y por los instrumentos de planificación territorial: regional, intercomunal y comunal. Sigue con los permisos de edificación, la recepción final y la responsabilidad de la Dirección de Obras Municipales y de los distintos profesionales.\n\nLa segunda parte estudia el contrato de construcción, a suma alzada y a precios unitarios, y las garantías y responsabilidades por vicios. Luego pasa a los negocios inmobiliarios: promesa de compraventa, compraventa de inmuebles nuevos, loteo, subdivisión y urbanización.\n\nLa tercera parte se ocupa de vivir en comunidad y de los derechos sobre el espacio: la copropiedad inmobiliaria, con su régimen de condominios y su administración, y por separado la propiedad horizontal, donde se estudian la asamblea, los gastos comunes y los litigios entre copropietarios; arrendamiento de inmuebles urbanos; expropiación y servidumbres de utilidad pública; vivienda social y subsidios; y patrimonio cultural, con la protección de Monumentos Nacionales.\n\nSe trabaja con casos FICTICIOS, como un edificio con una falla, un loteo sin urbanizar o un conflicto en una asamblea, para que cada regla tenga una cara concreta.",
- "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Contratos civiles. Los permisos municipales y la planificación son derecho administrativo, y la compraventa, el arriendo y la construcción son contratos con reglas propias. Por eso viene después de ambos.\n\nSe conecta con Derecho ambiental, porque los grandes proyectos urbanos pueden requerir evaluación; con Derechos reales, posesión y propiedad, por la copropiedad y el dominio; con Responsabilidad civil contractual y extracontractual, por los vicios de construcción; con Derecho tributario, por contribuciones; y con Seguros, por las garantías de obra. También dialoga con Derecho de familia y Sucesiones, ya que la vivienda es un patrimonio familiar clave.\n\nAl cerrar el módulo, quien estudia puede ubicar cualquier conflicto sobre una casa, un edificio o un terreno FICTICIO en su etapa (planificación, permiso, obra, venta, vida en comunidad) y reconocer qué organismo y qué contrato intervienen en ella.",
- "antes_de_empezar": "Es útil recordar qué es un contrato de compraventa y qué es una responsabilidad por daños. No hace falta saber de arquitectura. Conviene hacer un croquis simple de un terreno FICTICIO con un edificio para visualizar la relación entre planificación, permiso y recepción.\n\nUna costumbre que ayuda: pon fecha a cada papel del edificio FICTICIO (permiso, recepción, entrega, garantía) y ordénalos en una línea de tiempo, anotando quién lo emite y quién responde. Los plazos de garantía y los requisitos de permisos no se memorizan: se verifican en la norma vigente y en el sitio de la municipalidad o del ministerio correspondiente.",
+ "de_que_trata": "El seguro es un contrato muy cotidiano y a la vez muy técnico: se paga una prima para que, si ocurre un riesgo, otra persona compense el daño. Este módulo parte por sus elementos y su clasificación y sigue con la póliza, el riesgo asegurable y la declaración del riesgo, el interés asegurable y la prima. Explica las obligaciones del asegurado, como informar con veracidad y evitar agravar el riesgo, y las del asegurador, como pagar cuando corresponde.\n\nLa segunda parte distingue los grandes grupos: seguros de daños, donde se indemniza una pérdida, y seguros de personas, donde se paga una suma por un hecho como el fallecimiento o una enfermedad. Se detiene en el seguro de responsabilidad civil, que protege al asegurado cuando causa daño a un tercero.\n\nLa tercera parte sigue el siniestro: aviso, liquidación y pago de la indemnización, con la figura de los liquidadores. También presenta a corredores, liquidadores y la supervisión de las aseguradoras, y los seguros obligatorios.\n\nTodo se ilustra con casos FICTICIOS cotidianos: un incendio en una tienda, un accidente de un vehículo, un reclamo por cobertura. Quien lo estudia aprende a leer una póliza con atención a las exclusiones y a comprender los intereses tanto de quien asegura como de quien reclama.",
+ "por_que_aqui": "El módulo requiere Obligaciones y Contratos civiles. Un seguro es un contrato con reglas especiales, y para entenderlas hace falta conocer la buena fe, el riesgo, la prestación y el incumplimiento. Por eso viene después de esos módulos.\n\nSe conecta con Responsabilidad civil contractual y extracontractual, porque el seguro de responsabilidad cubre lo que esa responsabilidad genera; con Banca, mercado de valores y fintech, que comparte regulación del sector; con Transporte, marítimo, aeronáutico y espacial, por los seguros del transporte; y con Salud y con Derecho del trabajo, por los seguros de personas y los de accidentes. También se vincula con Libre competencia y protección del consumidor.\n\nSu aporte propio es que el riesgo deja de ser solo un peligro y pasa a ser lo que se compra y se vende, con reglas especiales de buena fe.",
+ "antes_de_empezar": "Basta con entender qué es un contrato y una obligación. No se necesitan cálculos actuariales. Conviene traer una póliza FICTICIA o un modelo y leerlo con lápiz: marca qué cubre, qué excluye, qué debe declarar quien asegura y qué plazos tiene.\n\nUn hábito que rinde: ante cada póliza o siniestro, pregunta si el riesgo estaba cubierto, si se informó bien y si el siniestro fue avisado a tiempo. Los plazos y las reglas concretas se verifican en la norma vigente y en la Comisión para el Mercado Financiero, que supervisa a las aseguradoras.",
  "conceptos_clave": [
   {
-   "titulo": "Planificación territorial",
-   "texto": "Es el mapa de reglas que dice qué se puede construir y dónde. Se parece a un plano de ciudad con colores: cada zona admite ciertos usos."
+   "titulo": "Riesgo y prima",
+   "texto": "El riesgo es un evento futuro e incierto; la prima es el precio de cubrirlo. Es como un fondo común: muchas personas pagan un poco para que unas pocas, afectadas por el evento, sean compensadas."
   },
   {
-   "titulo": "Permiso y recepción",
-   "texto": "El permiso autoriza construir; la recepción final certifica que lo construido cumple. Habitar o vender sin recepción puede traer problemas."
+   "titulo": "Declaración del riesgo",
+   "texto": "Quien contrata debe informar con veracidad lo que influye en el riesgo. Ocultar un dato relevante, como una enfermedad previa, puede afectar la cobertura."
   },
   {
-   "titulo": "Suma alzada y precios unitarios",
-   "texto": "En la suma alzada, el constructor cobra un precio total fijo por la obra; en precios unitarios, se paga por cantidad de trabajo realizado. Cambia quién asume el riesgo de mayores costos."
+   "titulo": "Interés asegurable",
+   "texto": "Solo puede asegurarse lo que se tiene interés legítimo en proteger. Nadie puede asegurar un bien ajeno sin relación, porque se convertiría en una apuesta."
   },
   {
-   "titulo": "Responsabilidad por vicios",
-   "texto": "Los defectos de construcción pueden dar lugar a reclamos contra distintos profesionales, dentro de plazos que se verifican. La asignación de responsabilidad depende de quién tuvo la función que falló."
+   "titulo": "Indemnización",
+   "texto": "En seguros de daños, la indemnización no puede enriquecer al asegurado: cubre la pérdida real hasta el límite del seguro. En seguros de personas, la lógica es distinta."
   },
   {
-   "titulo": "Copropiedad y comunidad",
-   "texto": "En un condominio, cada persona tiene un espacio propio y comparte espacios comunes. La asamblea decide los asuntos comunes, y los gastos comunes financian su mantención."
+   "titulo": "Siniestro y liquidación",
+   "texto": "Ocurrido el evento, se avisa, se investiga, se liquida y se paga. Los liquidadores evalúan el daño con reglas y criterios técnicos; su informe puede discutirse."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que el permiso de edificación basta para vender o habitar.",
-   "correccion": "Se requiere recepción final de las obras."
+   "error": "Creer que toda póliza cubre todo.",
+   "correccion": "Cada póliza define cobertura y exclusiones; se lee antes de contratar."
   },
   {
-   "error": "Confundir promesa de compraventa con compraventa.",
-   "correccion": "La promesa obliga a celebrar el contrato futuro; la compraventa transfiere el derecho."
+   "error": "Pensar que no declarar un detalle nunca importa.",
+   "correccion": "La omisión o falsedad puede afectar la cobertura según su relevancia."
   },
   {
-   "error": "Pensar que la responsabilidad de todos los profesionales es la misma.",
-   "correccion": "Depende de su rol: propietario, constructor, arquitecto o revisor."
+   "error": "Confundir seguro de daños con seguro de personas.",
+   "correccion": "La indemnización y el interés asegurable funcionan de modo distinto."
   },
   {
-   "error": "Suponer que la asamblea puede decidir cualquier cosa.",
-   "correccion": "Debe respetar la ley, el reglamento y los quórums."
+   "error": "Asumir que el liquidador decide por sí solo el pago.",
+   "correccion": "Emite un informe; hay vías para objetarlo."
   },
   {
-   "error": "Creer que la vivienda social queda fuera del Derecho común.",
-   "correccion": "Se rige por reglas especiales además del régimen general."
+   "error": "Creer que los seguros obligatorios son iguales a los voluntarios.",
+   "correccion": "Tienen regulación y cobertura propias."
   },
   {
-   "error": "Ignorar la protección del patrimonio cultural.",
-   "correccion": "Declarar un bien como monumento impone limitaciones y deberes."
+   "error": "Dejar pasar los plazos de aviso.",
+   "correccion": "Avisar tarde puede traer consecuencias; se verifica el plazo aplicable."
   }
  ],
  "al_terminar": [
-  "Podrás explicar cómo se relacionan planificación territorial, permiso y recepción de obras.",
-  "Podrás reconocer la responsabilidad de propietario, constructor, arquitecto y revisor.",
-  "Podrás comparar contrato a suma alzada y a precios unitarios.",
-  "Podrás explicar la promesa y la compraventa de inmuebles nuevos.",
-  "Podrás describir el régimen de condominios y la función de la asamblea.",
-  "Podrás aplicar las reglas del arrendamiento urbano a un caso FICTICIO.",
-  "Podrás explicar la expropiación, las servidumbres y la protección del patrimonio."
+  "Podrás explicar los elementos del contrato de seguro y clasificar los seguros.",
+  "Podrás leer una póliza FICTICIA e identificar cobertura, exclusiones y deberes.",
+  "Podrás explicar la declaración del riesgo y el interés asegurable.",
+  "Podrás distinguir seguros de daños y de personas.",
+  "Podrás describir el seguro de responsabilidad civil y su relación con la responsabilidad del asegurado.",
+  "Podrás seguir el proceso de un siniestro hasta el pago.",
+  "Podrás reconocer el papel de corredores, liquidadores y supervisores."
  ],
- "como_estudiar": "Sigue la vida de un edificio FICTICIO: terreno, planificación, permiso, construcción, recepción, venta, vida en comunidad y mejoras. En cada etapa, anota quién interviene y qué responsabilidades surgen. Haz un cuadro de plazos de garantía marcándolos como pendientes de verificación.\n\nEn el laboratorio adversarial ponle trampas a tu propia línea de tiempo: vende el departamento FICTICIO antes de la recepción, o culpa al revisor de un defecto que nació en la obra, y explica por qué cada paso está mal. Después resuelve la evaluación aplicada y la integración, y deja anotado, junto a cada plazo de garantía, qué fuente oficial lo fija.",
+ "como_estudiar": "Estudia primero el contrato y sus elementos, luego los tipos de seguros y al final el siniestro y los intermediarios. Con una póliza FICTICIA, subraya en tres colores: cobertura, exclusión y obligación. Después reconstruye un siniestro simple desde el aviso hasta el pago.\n\nEn el laboratorio adversarial recibirás una póliza FICTICIA con una exclusión poco visible y un aviso de siniestro tardío: decide qué cambia en la cobertura y qué debes comprobar en la norma vigente. Después resuelve la evaluación aplicada y la integración reconstruyendo el recorrido completo de un siniestro, y no uses una IA para decidir si algo está cubierto: nunca es fuente.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente de la ley de urbanismo y construcciones, su ordenanza y las normas de condominios, arriendo y expropiación. Sirve para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente de las normas sobre contrato de seguro y de las aseguradoras, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Contraloría General de la República",
-   "descripcion": "Dictámenes sobre permisos, planificación y actuación de las municipalidades y de las direcciones de obras.",
-   "url": "https://www.contraloria.cl"
-  },
-  {
-   "nombre": "Poder Judicial de Chile",
-   "descripcion": "Sentencias sobre vicios de construcción, copropiedad y arriendo, para ubicarlas por tribunal, rol y fecha.",
-   "url": "https://www.pjud.cl"
-  },
-  {
-   "nombre": "Servicio de Evaluación Ambiental",
-   "descripcion": "Proyectos inmobiliarios y urbanos que ingresan a evaluación ambiental.",
-   "url": "https://www.sea.gob.cl"
+   "nombre": "Comisión para el Mercado Financiero",
+   "descripcion": "Supervisión de aseguradoras y corredores, y normas del sector.",
+   "url": "https://www.cmfchile.cl"
   },
   {
    "nombre": "Servicio Nacional del Consumidor",
-   "descripcion": "Derechos de quienes compran una vivienda nueva o contratan servicios inmobiliarios.",
+   "descripcion": "Reclamos y derechos del consumidor de seguros.",
    "url": "https://www.sernac.cl"
   },
   {
-   "nombre": "Ministerio de Vivienda y Urbanismo",
-   "descripcion": "Portada del ministerio de vivienda y urbanismo; punto de partida para instrumentos de planificación y construcción.",
-   "url": "https://www.minvu.cl"
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Resoluciones sobre cobertura, exclusiones e indemnización, que se citan con tribunal, rol y fecha.",
+   "url": "https://www.pjud.cl"
   }
  ]
 }

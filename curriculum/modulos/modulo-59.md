@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 59 · Aguas, minería y energía
+# Módulo 59 · Banca, mercado de valores y fintech
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,155 +16,161 @@
 
 ![Módulo 59](../../assets/modulos/modulo-59.svg)
 
-**Bloque F · Sectores regulados y especiales** · 20 clases (17 de contenido y 3 de cierre) · Clases 59-01–59-20 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 22 clases (19 de contenido y 3 de cierre) · Clases 59-01–59-22 · Jurisdicción principal: Chile
 
-[← Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 60 →](modulo-60.md)
+[← Módulo 58](modulo-58.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 60 →](modulo-60.md)
 
 ## 🎯 Objetivo
 
-dominar el régimen de los recursos naturales de uso económico y su relación con propiedad, concesiones y regulación sectorial.
+Comprender la regulación bancaria, bursátil y de servicios financieros tecnológicos en Chile.
 
 ## 📖 De qué trata
 
-Estudia los recursos naturales y su explotación: aguas, minería y energía. Explica quién es dueño de qué, cómo se otorgan derechos, qué organismos regulan y cómo se resuelven conflictos. Sirve para analizar proyectos de infraestructura, minería y energía con una mirada jurídica completa.
+Estudia cómo se financian las personas y las empresas y cómo se regula el sistema financiero: bancos, créditos, tarjetas, títulos de crédito, mercado de valores, fondos, información privilegiada, prevención del lavado de activos y tecnología financiera.
 
-El módulo estudia recursos naturales que tienen valor económico y que el Estado regula con cuidado: el agua, los minerales y la energía. Comienza con la idea de bienes nacionales de uso público y el dominio del Estado sobre los recursos. Luego estudia el agua: dominio público, derechos de aprovechamiento, su constitución, tramitación y regularización, las organizaciones de usuarios, la Dirección General de Aguas, los conflictos por extracción y caudales ecológicos, y los servicios sanitarios.
+El módulo explica cómo se financian las personas y las empresas, y cómo se vigila ese financiamiento. Parte con el sistema financiero chileno y sus reguladores, y con la supervisión de la banca. Sigue con los contratos de crédito, las tarjetas, el factoring, los créditos de consumo, la cuenta corriente, los cheques, los medios de pago y los títulos de crédito: letra de cambio, pagaré y factura. Se suman las garantías bancarias y el financiamiento estructurado.
 
-La segunda parte aborda la minería: concesión minera, pertenencia, amparo, dominio minero, exploración y explotación, contratos mineros, pequeña minería y seguridad, cierre de faenas y pasivos ambientales, y el debate regulatorio sobre litio y minerales estratégicos.
+La segunda parte entra al mercado de valores: oferta pública, emisores, intermediarios, bolsas, fondos de inversión y administración de fondos, y los mecanismos de emisión de acciones, bonos y securitización. Se estudia también la información privilegiada, la manipulación de mercado, los hechos esenciales y las facultades sancionatorias de la Comisión para el Mercado Financiero.
 
-La tercera parte trata de energía: régimen eléctrico con generación, transmisión y distribución; hidrocarburos; el Coordinador Eléctrico Nacional y la Comisión Nacional de Energía; energías renovables, servidumbres y contratos de suministro; y energía nuclear con su régimen de seguridad radiológica.
+La tercera parte trata de tecnología y riesgos: prevención de lavado de activos y financiamiento del terrorismo, servicios financieros tecnológicos, criptoactivos con una mirada comparada, y protección de datos en finanzas abiertas.
 
-En todos los casos hay una pregunta común: quién es dueño, quién puede usar y bajo qué condiciones. Se responde con ejemplos FICTICIOS de un proyecto agrícola, minero o solar.
+Se usan casos FICTICIOS, como un crédito a una pyme o una oferta de bonos, para que cada pieza se vea funcionar.
 
 ![Recorrido de las clases del módulo 59](../../assets/modulos/modulo-59-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Derecho ambiental. Se ubica después del marco ambiental porque cada actividad que aquí se estudia, como explotar una mina o instalar una central, debe pasar por los controles ambientales. Las concesiones y permisos son actos administrativos, por eso se parte desde la base administrativa.
+El módulo requiere Obligaciones, Contratos civiles, Sociedades y gobierno corporativo y Derecho tributario, porque cada operación financiera combina un contrato, una sociedad que lo celebra y un efecto tributario. Por eso se estudia con varias bases ya firmes.
 
-Es complemento de Urbanismo, construcción e inmobiliario, que regula el territorio; de Pesca, acuicultura, recursos forestales y del mar, que trata otros recursos; y de Pueblos indígenas y derecho, porque muchos proyectos afectan tierras y aguas indígenas. También se conecta con Derecho tributario por regalías y patentes, y con Libre competencia por el mercado eléctrico.
+Se relaciona con Contabilidad, finanzas y peritaje económico, que da el lenguaje de los números; con Delitos económicos y compliance, por información privilegiada, lavado de activos y fraude; con Insolvencia, por el incumplimiento del crédito; con Libre competencia y protección del consumidor, por los créditos al consumo; y con Seguros, otro sector regulado de la economía. También mira hacia Transparencia, datos personales y gobierno abierto, por las finanzas abiertas.
 
-Su aporte propio es una pregunta que se repite en cada recurso: quién es dueño, quién otorga el derecho y bajo qué condiciones se pierde.
+Dentro del bloque da el panorama del dinero que se presta, se invierte y se transfiere, antes de entrar a Seguros, donde el objeto del contrato es el riesgo.
 
 ## 🧰 Antes de empezar
 
-Hay que tener claro qué es un bien de dominio público y qué es una concesión. No se necesitan conocimientos de hidrología, geología ni ingeniería eléctrica. Los términos se explican con ejemplos FICTICIOS, como un vecino que tiene derecho a sacar una cantidad de agua de un canal compartido.
+Conviene conocer el contrato de mutuo y el pagaré en términos básicos. No hace falta saber de inversiones. Un buen hábito es ubicar siempre a tres actores: quien presta o invierte, quien recibe y quien regula.
 
-Un hábito que rinde: ante cada recurso, responde quién es el dueño, quién otorga derechos, cómo se pierden y quién fiscaliza. El régimen de aguas y de minería ha tenido reformas, por lo que cada regla concreta se verifica en la norma vigente. Los casos son FICTICIOS.
+Las normas financieras cambian con frecuencia y cada reguladora publica sus criterios. Por eso, cada vez que una clase use una regla concreta, se verifica en el sitio de la Comisión para el Mercado Financiero y en la norma vigente. No se da asesoría de inversión: el módulo explica el marco jurídico, no recomienda productos.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-59-01"></a>
-- **59-01 · Bienes nacionales de uso público y dominio del Estado sobre recursos naturales** — Enseña qué son los bienes nacionales de uso público y qué significa que el Estado tenga dominio sobre ciertos recursos, como el agua o los minerales. Es la base para entender por qué los particulares reciben derechos de uso o de explotación y no la propiedad del recurso.  
-  <sub>[← 58-21](modulo-58.md#clase-58-21) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-02 →](#clase-59-02)</sub>
+- **59-01 · Sistema financiero chileno y sus reguladores** — Presenta los actores del sistema financiero, como bancos, aseguradoras y bolsas, y qué autoridad supervisa a cada uno.  
+  <sub>[← 58-15](modulo-58.md#clase-58-15) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque E](../bloques/E/README.md) · [59-02 →](#clase-59-02)</sub>
 <a id="clase-59-02"></a>
-- **59-02 · Código de Aguas: dominio público y derechos de aprovechamiento** — Explica que el agua es un bien nacional de uso público y qué es el derecho de aprovechamiento: un derecho para usarla, que se estudia como derecho real. Su alcance, su duración y su término se verifican en el Código vigente.  
-  <sub>[← 59-01](#clase-59-01) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-03 →](#clase-59-03)</sub>
+- **59-02 · Ley General de Bancos y supervisión bancaria** — Explica cómo se supervisa a los bancos y qué cubre la normativa general bancaria; el texto vigente se consulta en la fuente oficial.  
+  <sub>[← 59-01](#clase-59-01) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque E](../bloques/E/README.md) · [59-03 →](#clase-59-03)</sub>
 <a id="clase-59-03"></a>
-- **59-03 · Constitución, tramitación y regularización de derechos de aguas** — Sigue el camino de un derecho de aguas, desde su solicitud hasta su registro, y cómo se regulariza un uso antiguo que no tiene título. Enseña a revisar un título y a detectar sus fallas más comunes.  
-  <sub>[← 59-02](#clase-59-02) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-04 →](#clase-59-04)</sub>
+- **59-03 · Operaciones de crédito de dinero y contratos bancarios** — Describe contratos como el crédito de dinero y las reglas sobre intereses, plazos y cobro.  
+  <sub>[← 59-02](#clase-59-02) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque E](../bloques/E/README.md) · [59-04 →](#clase-59-04)</sub>
 <a id="clase-59-04"></a>
-- **59-04 · Organizaciones de usuarios y Dirección General de Aguas** — Presenta las comunidades y juntas de usuarios que reparten el agua y el organismo estatal que administra el recurso y lleva su información. Sirve para saber ante quién se pide un derecho y ante quién se reclama un reparto.  
-  <sub>[← 59-03](#clase-59-03) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-05 →](#clase-59-05)</sub>
+- **59-04 · Tarjetas de crédito, factoring y créditos al consumo** — Explica tres formas de crédito muy usadas, la tarjeta, el factoring y el crédito de consumo, y los riesgos que presenta cada una para quien las usa.  
+  <sub>[← 59-03](#clase-59-03) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque E](../bloques/E/README.md) · [59-05 →](#clase-59-05)</sub>
 <a id="clase-59-05"></a>
-- **59-05 · Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso** — Analiza conflictos entre quien extrae agua, quien necesita que el río conserve un caudal mínimo y quien tiene un uso prioritario, como el consumo humano. Se trabaja con un caso FICTICIO de un valle con poca agua.  
-  <sub>[← 59-04](#clase-59-04) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-06 →](#clase-59-06)</sub>
+- **59-05 · Cuenta corriente, cheques y medios de pago** — Describe cómo se usan la cuenta corriente y el cheque y cómo funcionan los medios de pago más modernos.  
+  <sub>[← 59-04](#clase-59-04) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque E](../bloques/E/README.md) · [59-06 →](#clase-59-06)</sub>
 <a id="clase-59-06"></a>
-- **59-06 · Servicios sanitarios: agua potable y alcantarillado regulados** — Explica cómo se regulan el agua potable y el alcantarillado como servicios públicos: quién los presta, qué derechos tiene la persona usuaria y ante quién reclama. Se distingue de los derechos de aprovechamiento del agua.  
-  <sub>[← 59-05](#clase-59-05) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-07 →](#clase-59-07)</sub>
+- **59-06 · Títulos de crédito: letra de cambio, pagaré y factura** — Explica qué es la letra de cambio, el pagaré y la factura como títulos de crédito, y qué requisitos deben cumplir para servir al cobro de una deuda.  
+  <sub>[← 59-05](#clase-59-05) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque E](../bloques/E/README.md) · [59-07 →](#clase-59-07)</sub>
 <a id="clase-59-07"></a>
-- **59-07 · Concesión minera: constitución de la pertenencia y amparo** — Enseña cómo se obtiene una concesión minera, qué significa que la pertenencia quede constituida y qué debe hacer su titular para mantenerla amparada. Sirve para entender por qué una concesión se puede perder.  
-  <sub>[← 59-06](#clase-59-06) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-08 →](#clase-59-08)</sub>
+- **59-07 · Garantías bancarias y financiamiento estructurado** — Presenta las garantías que otorgan los bancos y los financiamientos en que participan varios acreedores a la vez.  
+  <sub>[← 59-06](#clase-59-06) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque E](../bloques/E/README.md) · [59-08 →](#clase-59-08)</sub>
 <a id="clase-59-08"></a>
-- **59-08 · Código de Minería y dominio minero** — Presenta el código del sector y la idea de dominio minero: el Estado conserva el dominio de los minerales y el particular obtiene el derecho a explorarlos y explotarlos. Aclara la diferencia entre ser dueño del suelo y tener una concesión.  
-  <sub>[← 59-07](#clase-59-07) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-09 →](#clase-59-09)</sub>
+- **59-08 · Mercado de valores: oferta pública y emisores** — Explica qué significa ofrecer valores al público y qué obligaciones de información tienen quienes los emiten.  
+  <sub>[← 59-07](#clase-59-07) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque E](../bloques/E/README.md) · [59-09 →](#clase-59-09)</sub>
 <a id="clase-59-09"></a>
-- **59-09 · Exploración y explotación minera y contratos mineros** — Recorre las etapas de una operación minera, de la búsqueda de yacimientos a la extracción, y los contratos habituales entre quien tiene la concesión y quien la trabaja. Enseña qué suelen pactar las partes en cada etapa.  
-  <sub>[← 59-08](#clase-59-08) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-10 →](#clase-59-10)</sub>
+- **59-09 · Intermediarios de valores y bolsas** — Describe el rol de corredores, agentes y bolsas en la compra y venta de valores y cómo se supervisa su actividad.  
+  <sub>[← 59-08](#clase-59-08) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque E](../bloques/E/README.md) · [59-10 →](#clase-59-10)</sub>
 <a id="clase-59-10"></a>
-- **59-10 · Pequeña minería y seguridad minera** — Explica qué distingue a la pequeña minería de la grande y qué reglas de seguridad protegen a quienes trabajan en faenas, con la autoridad que las fiscaliza. Sirve para ver cómo cambia la carga regulatoria según el tamaño.  
-  <sub>[← 59-09](#clase-59-09) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-11 →](#clase-59-11)</sub>
+- **59-10 · Fondos de inversión y administración de fondos** — Presenta cómo funcionan los fondos de inversión y quiénes los administran en nombre de los aportantes.  
+  <sub>[← 59-09](#clase-59-09) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque E](../bloques/E/README.md) · [59-11 →](#clase-59-11)</sub>
 <a id="clase-59-11"></a>
-- **59-11 · Cierre de faenas mineras y pasivos ambientales** — Enseña qué debe hacer una empresa al terminar una faena, cómo se asegura que el cierre se cumpla y quién responde por el daño que queda. Las reglas vigentes se verifican en la fuente oficial.  
-  <sub>[← 59-10](#clase-59-10) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-12 →](#clase-59-12)</sub>
+- **59-11 · Mercado de capitales: emisión de acciones, bonos y securitización** — Explica cómo una empresa obtiene recursos emitiendo acciones o bonos y qué es titulizar un conjunto de derechos de cobro.  
+  <sub>[← 59-10](#clase-59-10) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque E](../bloques/E/README.md) · [59-12 →](#clase-59-12)</sub>
 <a id="clase-59-12"></a>
-- **59-12 · Litio y minerales estratégicos en la discusión regulatoria** — Presenta, sin tomar partido, las distintas posiciones sobre quién debe explotar el litio y los minerales considerados estratégicos. Enseña a separar lo que está vigente de lo que es solo propuesta política.  
-  <sub>[← 59-11](#clase-59-11) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-13 →](#clase-59-13)</sub>
+- **59-12 · Información privilegiada y manipulación de mercado** — Define qué es información privilegiada y cuándo resulta ilícito usarla o manipular precios en el mercado.  
+  <sub>[← 59-11](#clase-59-11) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque E](../bloques/E/README.md) · [59-13 →](#clase-59-13)</sub>
 <a id="clase-59-13"></a>
-- **59-13 · Régimen eléctrico: generación, transmisión y distribución** — Describe las tres etapas del sistema eléctrico: producir la energía, transportarla por líneas de alta tensión y llevarla a hogares y empresas. Sirve para saber qué reglas y qué actores corresponden a cada etapa.  
-  <sub>[← 59-12](#clase-59-12) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-14 →](#clase-59-14)</sub>
+- **59-13 · Comisión para el Mercado Financiero: facultades sancionatorias** — Describe las facultades con que el organismo supervisor investiga y sanciona infracciones en el mercado financiero.  
+  <sub>[← 59-12](#clase-59-12) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque E](../bloques/E/README.md) · [59-14 →](#clase-59-14)</sub>
 <a id="clase-59-14"></a>
-- **59-14 · Hidrocarburos: exploración, combustibles y distribución** — Explica cómo se busca y se produce petróleo y gas, y cómo se regula la distribución de combustibles hasta el consumidor. Enseña qué autoridades intervienen en cada tramo.  
-  <sub>[← 59-13](#clase-59-13) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-15 →](#clase-59-15)</sub>
+- **59-14 · Prevención de lavado de activos y financiamiento del terrorismo** — Explica cómo el sistema detecta operaciones sospechosas, a quién deben reportarlas los sujetos obligados y qué papel cumple la unidad de análisis financiero.  
+  <sub>[← 59-13](#clase-59-13) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque E](../bloques/E/README.md) · [59-15 →](#clase-59-15)</sub>
 <a id="clase-59-15"></a>
-- **59-15 · Coordinador Eléctrico Nacional y Comisión Nacional de Energía** — Distingue el organismo que coordina la operación del sistema eléctrico día a día de aquel que define normas y precios del sector. Sirve para saber a quién acudir según el problema.  
-  <sub>[← 59-14](#clase-59-14) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-16 →](#clase-59-16)</sub>
+- **59-15 · Ley Fintec y servicios financieros tecnológicos** — Presenta el marco que regula los servicios financieros que usan tecnología, como las plataformas de financiamiento; su estado actual se consulta en la fuente oficial.  
+  <sub>[← 59-14](#clase-59-14) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque E](../bloques/E/README.md) · [59-16 →](#clase-59-16)</sub>
 <a id="clase-59-16"></a>
-- **59-16 · Energías renovables, servidumbres eléctricas y contratos de suministro** — Estudia cómo se desarrollan proyectos de energía solar, eólica y otras renovables, qué servidumbres necesitan para pasar líneas por terrenos ajenos y cómo se pactan los contratos de suministro.  
-  <sub>[← 59-15](#clase-59-15) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-17 →](#clase-59-17)</sub>
+- **59-16 · Criptoactivos y regulación comparada** — Compara cómo distintos países regulan los activos digitales, sin afirmar un régimen único.  
+  <sub>[← 59-15](#clase-59-15) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque E](../bloques/E/README.md) · [59-17 →](#clase-59-17)</sub>
 <a id="clase-59-17"></a>
-- **59-17 · Energía nuclear: régimen jurídico, seguridad radiológica y autoridades competentes** — Explica quién autoriza y vigila las instalaciones y los materiales nucleares y radiactivos y qué reglas de seguridad radiológica se aplican. Cada dato se verifica en la fuente oficial.  
-  <sub>[← 59-16](#clase-59-16) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-18 →](#clase-59-18)</sub>
+- **59-17 · Protección de datos y finanzas abiertas** — Explica cómo se comparten datos financieros con el consentimiento de la persona y qué resguardos se requieren.  
+  <sub>[← 59-16](#clase-59-16) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque E](../bloques/E/README.md) · [59-18 →](#clase-59-18)</sub>
 <a id="clase-59-18"></a>
-- **59-18 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 59-17](#clase-59-17) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-19 →](#clase-59-19)</sub>
+- **59-18 · Hechos esenciales y deber de revelación en el mercado de valores: reserva y omisión de información** — Enseña qué hechos debe informar una empresa que cotiza en bolsa y en qué casos puede reservar temporalmente una información.  
+  <sub>[← 59-17](#clase-59-17) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque E](../bloques/E/README.md) · [59-19 →](#clase-59-19)</sub>
 <a id="clase-59-19"></a>
-- **59-19 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 59-18](#clase-59-18) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-20 →](#clase-59-20)</sub>
+- **59-19 · Sobreendeudamiento y registro consolidado de deudas** — Información de deudas, derechos del deudor y uso permitido de los datos.  
+  <sub>[← 59-18](#clase-59-18) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque E](../bloques/E/README.md) · [59-20 →](#clase-59-20)</sub>
 <a id="clase-59-20"></a>
-- **59-20 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 59-19](#clase-59-19) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [60-01 →](modulo-60.md#clase-60-01)</sub>
+- **59-20 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 59-19](#clase-59-19) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque E](../bloques/E/README.md) · [59-21 →](#clase-59-21)</sub>
+<a id="clase-59-21"></a>
+- **59-21 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 59-20](#clase-59-20) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque E](../bloques/E/README.md) · [59-22 →](#clase-59-22)</sub>
+<a id="clase-59-22"></a>
+- **59-22 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 59-21](#clase-59-21) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque E](../bloques/E/README.md) · [60-01 →](modulo-60.md#clase-60-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Dominio público y derecho de aprovechamiento
+### Regulador y supervisado
 
-El agua es un bien nacional de uso público, pero una persona puede tener un derecho de aprovechamiento para usarla. Ese derecho se estudia como derecho real, protegido por el ordenamiento: no se es dueño del río, sino titular de un derecho sobre su uso, cuyo alcance, duración y causales de término se verifican en el Código de Aguas vigente.
+Cada actor financiero tiene un supervisor que fija reglas, vigila y sanciona. Entender quién regula a quién ayuda a saber ante quién reclamar.
 
-### Concesión minera
+### Título de crédito
 
-El Estado conserva el dominio de los minerales, pero otorga a particulares el derecho exclusivo de explorarlos o explotarlos. Para mantenerlo existen obligaciones, como el pago de patentes.
+Es un documento que incorpora un derecho de cobro y circula con reglas propias. Un pagaré FICTICIO puede cobrarse por la vía ejecutiva si cumple sus requisitos.
 
-### Cierre de faenas y pasivos ambientales
+### Oferta pública y revelación
 
-Una mina debe prever su cierre. Los pasivos son daños que quedan después de la actividad; planificar su manejo evita que los pague la comunidad.
+Quien ofrece valores al público debe entregar información veraz y completa. La regla busca que quien invierte decida con conocimiento, y no por rumor.
 
-### Sistema eléctrico
+### Información privilegiada
 
-Se divide en generar, transportar y distribuir electricidad, cada etapa con reglas propias. Coordinar el sistema permite que el suministro llegue sin cortes.
+Es información relevante y no pública que otorga ventaja. Usarla para operar es una infracción, y los hechos esenciales buscan que la información se conozca de modo parejo.
 
-### Servidumbres
+### Servicios financieros tecnológicos
 
-Son derechos para pasar líneas, cañerías o caminos por terrenos ajenos. Permiten que los proyectos se conecten, pero exigen compensación y procedimiento.
+La tecnología permite nuevos intermediarios, como plataformas de pagos o de financiamiento. Se regulan para proteger a usuarios y la estabilidad del sistema, y se comparan con regulaciones de otros países.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que tener un derecho de agua es ser dueño del agua. | Se tiene un derecho de aprovechamiento, de naturaleza real, sobre el uso del agua en las condiciones del título; el agua misma sigue siendo un bien nacional de uso público. |
-| Pensar que una concesión minera es propiedad plena del mineral. | Es un derecho con su régimen propio, y el dominio del Estado persiste. |
-| Suponer que un proyecto energético no pasa por evaluación ambiental. | Puede requerirla según sus características. |
-| Confundir regulación sanitaria con derechos de agua. | Los servicios sanitarios son un servicio público regulado, distinto de los derechos de aprovechamiento de aguas. |
-| Creer que el litio está regulado como cualquier mineral. | Hay un debate regulatorio y regímenes especiales; se verifica en la fuente. |
-| Olvidar los pasivos al cierre. | La responsabilidad no termina con el cese de la actividad. |
+| Creer que todo producto financiero está regulado igual. | Cada actor y producto tiene regulación propia o no la tiene; se verifica caso a caso. |
+| Pensar que un cheque garantiza el pago. | Puede rebotar; sus requisitos y consecuencias se regulan. |
+| Confundir factoring con crédito común. | Implica ceder una factura o documento a cambio de dinero; su estructura es distinta. |
+| Asumir que la manipulación de mercado solo se da en grandes operaciones. | Se evalúa por la conducta y su efecto, no solo por el tamaño. |
+| Pensar que criptoactivos están fuera del Derecho. | Hay regulación parcial y debates comparados; se estudia caso a caso. |
+| Entender el módulo como consejo de inversión. | Es una explicación jurídica, no una recomendación personal. |
 
 ## ✅ Al terminar podrás
 
-- Podrás explicar el dominio del Estado sobre los recursos naturales y la categoría de bienes nacionales de uso público.
-- Podrás describir cómo se constituye y regulariza un derecho de aguas y cómo se organiza su gestión.
-- Podrás analizar un conflicto FICTICIO por extracción y caudal ecológico.
-- Podrás explicar la concesión minera y sus obligaciones.
-- Podrás reconocer las responsabilidades de cierre de faenas.
-- Podrás describir el régimen eléctrico y los roles de sus organismos.
-- Podrás distinguir los regímenes de hidrocarburos, energías renovables y energía nuclear.
+- Podrás identificar los reguladores del sistema financiero y sus funciones.
+- Podrás explicar los contratos bancarios y de crédito más comunes con ejemplos FICTICIOS.
+- Podrás distinguir letra de cambio, pagaré, factura y cheque.
+- Podrás describir cómo funciona una oferta pública de valores y quiénes intervienen.
+- Podrás explicar la información privilegiada, la manipulación de mercado y los hechos esenciales.
+- Podrás reconocer las obligaciones de prevención de lavado de activos.
+- Podrás comparar enfoques regulatorios sobre servicios financieros tecnológicos y criptoactivos.
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia por recurso: agua, minería, energía. Para cada uno, completa una ficha con dominio, título, organismo, obligaciones y causas de término. Con un caso FICTICIO de un proyecto minero con uso de agua y energía, une las fichas y detecta conflictos.
+Recorre el módulo en tres tandas: banca y créditos, mercado de valores y riesgos y tecnología. Para cada producto, haz una ficha con partes, documento, regulador y riesgo. Con un caso FICTICIO de pyme que pide un crédito y emite bonos, sigue el recorrido jurídico completo.
 
-En el laboratorio adversarial recibirás un caso FICTICIO donde un título de aguas se trata como propiedad del agua y una concesión minera como dueña del mineral: corrige ambas ideas y revisa si alguna reforma cambia el resultado. Luego resuelve la evaluación aplicada y la integración uniendo tus fichas de agua, minería y energía, sin apoyarte en una IA como fuente.
+En el laboratorio adversarial te darán el relato FICTICIO de una pyme que pide un crédito y emite bonos, con un producto mal clasificado, por ejemplo un factoring tratado como préstamo, y una regla que ya no rige: márcalos y justifícalo con la fuente oficial. Luego resuelve la evaluación aplicada y la integración, y desconfía de las explicaciones de IA sobre criptoactivos y servicios fintech, que cambian rápido y nunca son fuente.
 
 ## 🏛️ Fuentes del módulo
 
@@ -172,22 +178,23 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de los códigos de aguas y de minería y de las normas eléctricas, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta. |
-| [Servicio de Evaluación Ambiental](https://www.sea.gob.cl) | Evaluación de proyectos mineros, energéticos y de uso de agua. |
-| [Superintendencia del Medio Ambiente](https://portal.sma.gob.cl) | Fiscalización ambiental de actividades extractivas. |
-| [Contraloría General de la República](https://www.contraloria.cl) | Control de actos de la autoridad en materia de recursos. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones sobre derechos de agua, concesiones y servidumbres, que se citan con tribunal, rol y fecha. |
-| [Dirección General de Aguas](https://dga.mop.gob.cl) | Organismo que administra la información sobre aguas; para el módulo sirve de punto de partida para derechos de aprovechamiento. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas bancarias, de valores y de servicios financieros, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta. |
+| [Comisión para el Mercado Financiero](https://www.cmfchile.cl) | Regulación y supervisión bancaria, de valores y de seguros. |
+| [Unidad de Análisis Financiero](https://www.uaf.cl) | Prevención del lavado de activos y del financiamiento del terrorismo, distinta de la Comisión para el Mercado Financiero. |
+| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Derechos del consumidor financiero. |
+| [Servicio de Impuestos Internos](https://www.sii.cl) | Efectos tributarios de operaciones financieras. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones sobre cobro de créditos, cheques y pagarés, que se citan con tribunal, rol y fecha. |
 
 ## 🔗 Dónde encaja
 
-Este módulo pertenece al [bloque F](../bloques/F/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+Este módulo pertenece al [bloque E](../bloques/E/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 14 · Derecho administrativo general](modulo-14.md)
-- [Módulo 15 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-15.md)
-- [Módulo 58 · Derecho ambiental](modulo-58.md)
+- [Módulo 22 · Obligaciones](modulo-22.md)
+- [Módulo 23 · Contratos civiles](modulo-23.md)
+- [Módulo 52 · Sociedades y gobierno corporativo](modulo-52.md)
+- [Módulo 56 · Derecho tributario](modulo-56.md)
 
 ## 📚 Clases
 
@@ -195,106 +202,84 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 59-01 | Bienes nacionales de uso público y dominio del Estado sobre recursos naturales | contenido | planificada |
-| 59-02 | Código de Aguas: dominio público y derechos de aprovechamiento | contenido | planificada |
-| 59-03 | Constitución, tramitación y regularización de derechos de aguas | contenido | planificada |
-| 59-04 | Organizaciones de usuarios y Dirección General de Aguas | contenido | planificada |
-| 59-05 | Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso | contenido | planificada |
-| 59-06 | Servicios sanitarios: agua potable y alcantarillado regulados | contenido | planificada |
-| 59-07 | Concesión minera: constitución de la pertenencia y amparo | contenido | planificada |
-| 59-08 | Código de Minería y dominio minero | contenido | planificada |
-| 59-09 | Exploración y explotación minera y contratos mineros | contenido | planificada |
-| 59-10 | Pequeña minería y seguridad minera | contenido | planificada |
-| 59-11 | Cierre de faenas mineras y pasivos ambientales | contenido | planificada |
-| 59-12 | Litio y minerales estratégicos en la discusión regulatoria | contenido | planificada |
-| 59-13 | Régimen eléctrico: generación, transmisión y distribución | contenido | planificada |
-| 59-14 | Hidrocarburos: exploración, combustibles y distribución | contenido | planificada |
-| 59-15 | Coordinador Eléctrico Nacional y Comisión Nacional de Energía | contenido | planificada |
-| 59-16 | Energías renovables, servidumbres eléctricas y contratos de suministro | contenido | planificada |
-| 59-17 | Energía nuclear: régimen jurídico, seguridad radiológica y autoridades competentes | contenido | planificada |
-| 59-18 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 59-19 | Evaluación aplicada | cierre | planificada |
-| 59-20 | Integración y control de vigencia | cierre | planificada |
+| 59-01 | Sistema financiero chileno y sus reguladores | contenido | planificada |
+| 59-02 | Ley General de Bancos y supervisión bancaria | contenido | planificada |
+| 59-03 | Operaciones de crédito de dinero y contratos bancarios | contenido | planificada |
+| 59-04 | Tarjetas de crédito, factoring y créditos al consumo | contenido | planificada |
+| 59-05 | Cuenta corriente, cheques y medios de pago | contenido | planificada |
+| 59-06 | Títulos de crédito: letra de cambio, pagaré y factura | contenido | planificada |
+| 59-07 | Garantías bancarias y financiamiento estructurado | contenido | planificada |
+| 59-08 | Mercado de valores: oferta pública y emisores | contenido | planificada |
+| 59-09 | Intermediarios de valores y bolsas | contenido | planificada |
+| 59-10 | Fondos de inversión y administración de fondos | contenido | planificada |
+| 59-11 | Mercado de capitales: emisión de acciones, bonos y securitización | contenido | planificada |
+| 59-12 | Información privilegiada y manipulación de mercado | contenido | planificada |
+| 59-13 | Comisión para el Mercado Financiero: facultades sancionatorias | contenido | planificada |
+| 59-14 | Prevención de lavado de activos y financiamiento del terrorismo | contenido | planificada |
+| 59-15 | Ley Fintec y servicios financieros tecnológicos | contenido | planificada |
+| 59-16 | Criptoactivos y regulación comparada | contenido | planificada |
+| 59-17 | Protección de datos y finanzas abiertas | contenido | planificada |
+| 59-18 | Hechos esenciales y deber de revelación en el mercado de valores: reserva y omisión de información | contenido | planificada |
+| 59-19 | Sobreendeudamiento y registro consolidado de deudas | contenido | planificada |
+| 59-20 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 59-21 | Evaluación aplicada | cierre | planificada |
+| 59-22 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-63 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
+38 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
 
-- **[aguas subterráneas](../../docs/glosarios/letra-a.md):** Aguas que están bajo la tierra y se sacan con pozos.
-- **[aguas superficiales](../../docs/glosarios/letra-a.md):** Aguas que corren o están sobre la tierra, como ríos y lagos.
-- **[amparo minero](../../docs/glosarios/letra-a.md):** Es el pago o actividad que debe cumplir el dueño de una concesión para no perderla.
-- **[asociación de canalistas](../../docs/glosarios/letra-a.md):** Agrupación de regantes que usan un mismo canal.
-- **[bien nacional de uso público](../../docs/glosarios/letra-b.md):** Es un bien que pertenece a la nación y que todos pueden usar, como calles, plazas o playas.
-- **[catastro público de aguas](../../docs/glosarios/letra-c.md):** Base de datos oficial con información de las aguas y sus derechos.
-- **[cauce](../../docs/glosarios/letra-c.md):** El lugar por donde corre un río o arroyo.
-- **[caudal ecológico](../../docs/glosarios/letra-c.md):** Es la cantidad mínima de agua que debe quedar en un río para que su ecosistema siga vivo.
-- **[cierre de faenas mineras](../../docs/glosarios/letra-c.md):** Es el conjunto de tareas para dejar un lugar seguro y estable cuando una mina termina de operar.
-- **[cliente libre](../../docs/glosarios/letra-c.md):** Consumidor grande que negocia directamente el precio de su electricidad.
-- **[cliente regulado](../../docs/glosarios/letra-c.md):** Consumidor de electricidad que paga una tarifa fijada por la autoridad.
-- **[combustible líquido](../../docs/glosarios/letra-c.md):** Producto como bencina o diésel que se usa para mover motores.
-- **[comunidad de aguas](../../docs/glosarios/letra-c.md):** Grupo de personas que comparten un mismo canal o fuente de agua.
-- **[concesión de exploración](../../docs/glosarios/letra-c.md):** Permiso para buscar minerales en un terreno.
-- **[concesión de explotación](../../docs/glosarios/letra-c.md):** Permiso para extraer y aprovechar los minerales descubiertos.
-- **[concesión eléctrica](../../docs/glosarios/letra-c.md):** Autorización del Estado para instalar y operar líneas u obras eléctricas.
-- **[concesión minera](../../docs/glosarios/letra-c.md):** Es la autorización que da el Estado a una persona para explorar o explotar minerales en un lugar determinado.
-- **[concesión sanitaria](../../docs/glosarios/letra-c.md):** Autorización para que una empresa preste agua potable o alcantarillado en un territorio.
-- **[contrato de opción minero](../../docs/glosarios/letra-c.md):** Acuerdo por el cual una persona se reserva el derecho de comprar una concesión minera dentro de un plazo.
-- **[contrato de suministro eléctrico](../../docs/glosarios/letra-c.md):** Acuerdo por el que una empresa se obliga a entregar electricidad a un cliente.
-- **[contrato especial de operación petrolera](../../docs/glosarios/letra-c.md):** Acuerdo entre el Estado y una empresa para explorar o explotar petróleo.
-- **[cuenca hidrográfica](../../docs/glosarios/letra-c.md):** Territorio cuyas aguas desembocan en un mismo río, lago o mar.
-- **[demanda de mensura](../../docs/glosarios/letra-d.md):** Solicitud para medir y fijar los límites exactos de una concesión minera.
-- **[derecho de aprovechamiento consuntivo](../../docs/glosarios/letra-d.md):** Derecho a usar el agua gastándola, sin devolverla a su cauce.
-- **[derecho de aprovechamiento de aguas](../../docs/glosarios/letra-d.md):** Es el derecho a usar una cantidad de agua de ríos, lagos o napas, sin ser dueño del agua misma.
-- **[derecho de aprovechamiento de ejercicio eventual](../../docs/glosarios/letra-d.md):** Derecho a usar agua solo cuando sobra después de atender a los demás.
-- **[derecho de aprovechamiento de ejercicio permanente](../../docs/glosarios/letra-d.md):** Derecho a usar agua de manera continua, todo el año.
-- **[derecho de aprovechamiento no consuntivo](../../docs/glosarios/letra-d.md):** Derecho a usar el agua y devolverla, como en una central hidroeléctrica.
-- **[Dirección General de Aguas](../../docs/glosarios/letra-d.md):** Es el servicio público que administra y vigila el uso de las aguas del país.
-- **[distribución eléctrica](../../docs/glosarios/letra-d.md):** Entrega de la electricidad a hogares, comercios e industrias.
-- **[dominio minero](../../docs/glosarios/letra-d.md):** Es la idea de que el Estado es dueño de las minas y puede entregar derechos para trabajarlas.
-- **[empresa de servicios sanitarios](../../docs/glosarios/letra-e.md):** Compañía que entrega agua potable y recoge aguas servidas.
-- **[estudio de impacto en la red eléctrica](../../docs/glosarios/letra-e.md):** Análisis que ve cómo afectará un nuevo proyecto de energía al sistema.
-- **[generación eléctrica](../../docs/glosarios/letra-g.md):** Producción de electricidad en centrales, solares, eólicas, hidráulicas u otras.
-- **[glaciar](../../docs/glosarios/letra-g.md):** Gran masa de hielo en las montañas o zonas frías, que guarda agua dulce.
-- **[hidrocarburo](../../docs/glosarios/letra-h.md):** Combustible natural como el petróleo y el gas.
-- **[juicio de oposición minero](../../docs/glosarios/letra-j.md):** Pleito para impugnar una solicitud minera que afecta derechos propios.
-- **[junta de vigilancia](../../docs/glosarios/letra-j.md):** Es la organización de los usuarios de un mismo río que reparte y cuida el agua entre ellos.
-- **[junta de vigilancia (cuenca)](../../docs/glosarios/letra-j.md):** Organización que reparte el agua entre usuarios de un río o sección de él.
-- **[litio](../../docs/glosarios/letra-l.md):** Metal liviano usado en baterías, que genera debate sobre quién debe explotarlo.
-- **[manifestación minera](../../docs/glosarios/letra-m.md):** Aviso que hace quien descubre un mineral para iniciar el trámite de su concesión.
-- **[merced de agua](../../docs/glosarios/letra-m.md):** Antiguo nombre de los permisos para usar agua dados antes del código vigente.
-- **[mina](../../docs/glosarios/letra-m.md):** Lugar de donde se extraen minerales.
-- **[net billing](../../docs/glosarios/letra-n.md):** Sistema para que un hogar con paneles solares venda a la red la energía que le sobra.
-- **[pasivo ambiental minero](../../docs/glosarios/letra-p.md):** Es el daño o riesgo que una mina abandonada deja en el ambiente.
-- **[patente minera](../../docs/glosarios/letra-p.md):** Pago anual que debe hacer el dueño de una concesión para mantenerla.
-- **[pequeña minería](../../docs/glosarios/letra-p.md):** Es la minería hecha por productores de menor tamaño, con apoyo especial del Estado.
-- **[pertenencia minera](../../docs/glosarios/letra-p.md):** Es el terreno concreto sobre el que se tiene el derecho a explotar una mina.
-- **[regalía minera](../../docs/glosarios/letra-r.md):** Pago adicional que una empresa minera hace al Estado por explotar recursos que pertenecen a todos.
-- **[registro de propiedad de aguas](../../docs/glosarios/letra-r.md):** Libro público donde se anotan los derechos de agua y sus traspasos.
-- **[regularización de derechos de agua](../../docs/glosarios/letra-r.md):** Trámite para formalizar el uso de agua que se venía haciendo sin papeles al día.
-- **[relave](../../docs/glosarios/letra-r.md):** Residuo líquido o pastoso que queda tras procesar el mineral.
-- **[riego](../../docs/glosarios/letra-r.md):** Aportar agua a los cultivos de forma artificial.
-- **[sentencia constitutiva de concesión minera](../../docs/glosarios/letra-s.md):** Resolución del juez que crea la concesión minera.
-- **[sequía](../../docs/glosarios/letra-s.md):** Período largo con mucha menos agua de la normal.
-- **[servicio sanitario](../../docs/glosarios/letra-s.md):** Es el servicio de agua potable, alcantarillado y tratamiento de aguas servidas.
-- **[servidumbre de acueducto](../../docs/glosarios/letra-s.md):** Derecho a hacer pasar agua por un terreno ajeno.
-- **[servidumbre eléctrica](../../docs/glosarios/letra-s.md):** Derecho a pasar líneas o instalar torres eléctricas en terrenos ajenos.
-- **[servidumbre minera](../../docs/glosarios/letra-s.md):** Es el derecho a usar terrenos vecinos para poder trabajar una mina.
-- **[sustancia concesible](../../docs/glosarios/letra-s.md):** Mineral que cualquier persona puede pedir permiso para explotar.
-- **[tarifa de servicios sanitarios](../../docs/glosarios/letra-t.md):** Precio regulado que se cobra por el agua potable y alcantarillado.
-- **[transmisión eléctrica](../../docs/glosarios/letra-t.md):** Transporte de electricidad en alta tensión desde las centrales hacia las ciudades.
-- **[zona de escasez hídrica](../../docs/glosarios/letra-z.md):** Territorio donde se declara que falta agua y se permiten medidas especiales.
+- **[amortización](../../docs/glosarios/letra-a.md):** Reducción gradual de una deuda con pagos, o reparto del costo de un bien intangible en el tiempo.
+- **[aval](../../docs/glosarios/letra-a.md):** Garantía personal que una persona da para responder del pago de un pagaré o letra.
+- **[boleta de garantía](../../docs/glosarios/letra-b.md):** Documento bancario que asegura que se cumplirá un contrato o una oferta.
+- **[bolsa de valores](../../docs/glosarios/letra-b.md):** Mercado organizado donde se compran y venden acciones y otros valores.
+- **[bono](../../docs/glosarios/letra-b.md):** Documento por el cual una empresa o el Estado se compromete a devolver un dinero con intereses.
+- **[cesión de créditos](../../docs/glosarios/letra-c.md):** Traspaso de un derecho de cobro de una persona a otra.
+- **[cheque](../../docs/glosarios/letra-c.md):** Orden escrita para que el banco pague una suma de dinero de la cuenta de quien lo firma.
+- **[clonación de tarjeta](../../docs/glosarios/letra-c.md):** Copiar los datos de una tarjeta para usarla sin que su dueño lo sepa.
+- **[Comisión para el Mercado Financiero](../../docs/glosarios/letra-c.md):** Organismo del Estado que supervisa bancos, bolsa y seguros.
+- **[corredor de bolsa](../../docs/glosarios/letra-c.md):** Profesional o empresa que compra y vende valores por encargo de otros.
+- **[costo total del crédito](../../docs/glosarios/letra-c.md):** Valor total que cuesta un préstamo, sumando intereses y otros cargos.
+- **[crédito de consumo](../../docs/glosarios/letra-c.md):** Préstamo que una persona pide para gastos personales, no para su negocio.
+- **[criptoactivo](../../docs/glosarios/letra-c.md):** Activo digital que se transfiere en redes electrónicas, como las criptomonedas.
+- **[cuenta corriente](../../docs/glosarios/letra-c.md):** Cuenta bancaria desde la que se puede girar dinero con cheques y otros medios.
+- **[depósito a plazo](../../docs/glosarios/letra-d.md):** Dinero que se deja en el banco por un tiempo fijo a cambio de intereses.
+- **[encaje bancario](../../docs/glosarios/letra-e.md):** Parte del dinero de los clientes que el banco debe mantener guardado como reserva.
+- **[endoso](../../docs/glosarios/letra-e.md):** Firma al reverso de un título para pasarlo a otra persona.
+- **[factoring](../../docs/glosarios/letra-f.md):** Venta de facturas por cobrar a una empresa financiera para obtener dinero antes.
+- **[factura](../../docs/glosarios/letra-f.md):** Documento que un vendedor entrega para registrar una venta, con datos del comprador y los impuestos.
+- **[finanzas abiertas](../../docs/glosarios/letra-f.md):** Sistema donde los clientes pueden compartir sus datos financieros con otras empresas con su permiso.
+- **[fondo mutuo](../../docs/glosarios/letra-f.md):** Dinero de muchas personas juntado y administrado por una empresa para invertirlo.
+- **[garantía bancaria](../../docs/glosarios/letra-g.md):** Compromiso del banco de pagar si su cliente no cumple una obligación.
+- **[información privilegiada](../../docs/glosarios/letra-i.md):** Datos importantes y no públicos que dan ventaja al comprar o vender valores.
+- **[interés compuesto](../../docs/glosarios/letra-i.md):** Interés que se calcula sobre el capital más los intereses ya acumulados.
+- **[interés convencional](../../docs/glosarios/letra-i.md):** Interés acordado libremente entre quien presta y quien recibe el préstamo, dentro de lo que la ley permite.
+- **[interés máximo convencional](../../docs/glosarios/letra-i.md):** Tope que la ley fija a los intereses que se pueden cobrar.
+- **[letra de cambio](../../docs/glosarios/letra-l.md):** Documento en que alguien ordena a otro pagar una suma a un tercero en una fecha.
+- **[levantamiento de la reserva bancaria](../../docs/glosarios/letra-l.md):** Autorización de la autoridad competente, por ejemplo un juez, para que un banco entregue datos protegidos de cuentas en una investigación.
+- **[oferta pública de valores](../../docs/glosarios/letra-o.md):** Invitar al público en general a comprar acciones, bonos u otros valores.
+- **[pagaré](../../docs/glosarios/letra-p.md):** Documento en que una persona promete pagar una suma a otra en una fecha.
+- **[protesto de cheque](../../docs/glosarios/letra-p.md):** Constancia de que un cheque no fue pagado por el banco.
+- **[reserva bancaria](../../docs/glosarios/letra-r.md):** Norma que protege los datos de las cuentas y operaciones de una persona frente a terceros.
+- **[securitización](../../docs/glosarios/letra-s.md):** Convertir deudas por cobrar en títulos que se pueden vender a inversionistas.
+- **[solvencia](../../docs/glosarios/letra-s.md):** Capacidad de una empresa para pagar todas sus deudas a largo plazo.
+- **[sujeto obligado](../../docs/glosarios/letra-s.md):** Persona o empresa a la que la ley le exige informar y controlar sus operaciones para prevenir delitos financieros.
+- **[tarjeta de crédito](../../docs/glosarios/letra-t.md):** Tarjeta que permite comprar hoy y pagar después, con un límite de crédito.
+- **[usura](../../docs/glosarios/letra-u.md):** Cobrar intereses que superan lo que la ley permite.
+- **[valores](../../docs/glosarios/letra-v.md):** Documentos o derechos negociables, como acciones y bonos, que representan inversión.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 59-18. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 59-19, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 59-20. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 59-21, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Ambiental](../../rutas/ambiental.md)
-- [Pueblos indígenas y derechos de grupos](../../rutas/pueblos-indigenas.md)
-- [Recursos naturales, pesca y mar](../../rutas/recursos-naturales-pesca.md)
+- [Corporativo y M&A](../../rutas/corporativo.md)
+- [Compliance y derecho penal económico](../../rutas/compliance.md)
+- [Financiero y fintech](../../rutas/financiero.md)
+- [Abogado de superintendencias y reguladores](../../rutas/regulador-sectorial.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

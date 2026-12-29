@@ -3,9 +3,9 @@
 
 # COBERTURA_DERECHO_ROMANO
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -33,7 +33,7 @@ Recursos, evaluación y ejercicios de cada materia siguen el [estándar de clase
 
 ## Personas y familia
 
-**Fuente primaria a consultar:** Gayo, libro I; Instituciones de Justiniano, libro I. **Ya existía en:** [02-02](../curriculum/modulos/modulo-02.md) Personas, cosas y acciones en el Derecho romano, [18-02](../curriculum/modulos/modulo-18.md) Concepto de persona y personalidad jurídica, [24-01](../curriculum/modulos/modulo-24.md) Principios y fuentes del Derecho de familia.
+**Fuente primaria a consultar:** Gayo, libro I; Instituciones de Justiniano, libro I. **Ya existía en:** [02-02](../curriculum/modulos/modulo-02.md) Personas, cosas y acciones en el Derecho romano, [20-02](../curriculum/modulos/modulo-20.md) Concepto de persona y personalidad jurídica, [26-01](../curriculum/modulos/modulo-26.md) Principios y fuentes del Derecho de familia.
 
 | Clase nueva | Materia | Cobertura previa | Profundidad prevista | Estado |
 |---|---|---|---|---|
@@ -45,7 +45,7 @@ Recursos, evaluación y ejercicios de cada materia siguen el [estándar de clase
 
 ## Bienes y derechos reales
 
-**Fuente primaria a consultar:** Gayo, libro II; Digesto. **Ya existía en:** [02-02](../curriculum/modulos/modulo-02.md) Personas, cosas y acciones en el Derecho romano, [23-03](../curriculum/modulos/modulo-23.md) Posesión regular e irregular, [23-08](../curriculum/modulos/modulo-23.md) Modos de adquirir el dominio.
+**Fuente primaria a consultar:** Gayo, libro II; Digesto. **Ya existía en:** [02-02](../curriculum/modulos/modulo-02.md) Personas, cosas y acciones en el Derecho romano, [25-03](../curriculum/modulos/modulo-25.md) Posesión regular e irregular, [25-08](../curriculum/modulos/modulo-25.md) Modos de adquirir el dominio.
 
 | Clase nueva | Materia | Cobertura previa | Profundidad prevista | Estado |
 |---|---|---|---|---|
@@ -58,7 +58,7 @@ Recursos, evaluación y ejercicios de cada materia siguen el [estándar de clase
 
 ## Negocios, obligaciones y contratos
 
-**Fuente primaria a consultar:** Gayo, libro III; Digesto; Instituciones de Justiniano, libro III. **Ya existía en:** [19-03](../curriculum/modulos/modulo-19.md) Requisitos de existencia y de validez, [20-01](../curriculum/modulos/modulo-20.md) Concepto y elementos de la obligación, [21-01](../curriculum/modulos/modulo-21.md) Concepto y clasificación de los contratos.
+**Fuente primaria a consultar:** Gayo, libro III; Digesto; Instituciones de Justiniano, libro III. **Ya existía en:** [21-03](../curriculum/modulos/modulo-21.md) Requisitos de existencia y de validez, [22-01](../curriculum/modulos/modulo-22.md) Concepto y elementos de la obligación, [23-01](../curriculum/modulos/modulo-23.md) Concepto y clasificación de los contratos.
 
 | Clase nueva | Materia | Cobertura previa | Profundidad prevista | Estado |
 |---|---|---|---|---|
@@ -72,7 +72,7 @@ Recursos, evaluación y ejercicios de cada materia siguen el [estándar de clase
 
 ## Sucesión por causa de muerte
 
-**Fuente primaria a consultar:** Gayo, libros II y III; Instituciones de Justiniano. **Ya existía en:** [26-05](../curriculum/modulos/modulo-26.md) Solemnidades de los testamentos, [26-09](../curriculum/modulos/modulo-26.md) Legítimas, mejoras y cuarta de libre disposición.
+**Fuente primaria a consultar:** Gayo, libros II y III; Instituciones de Justiniano. **Ya existía en:** [28-05](../curriculum/modulos/modulo-28.md) Solemnidades de los testamentos, [28-09](../curriculum/modulos/modulo-28.md) Legítimas, mejoras y cuarta de libre disposición.
 
 | Clase nueva | Materia | Cobertura previa | Profundidad prevista | Estado |
 |---|---|---|---|---|
@@ -83,7 +83,7 @@ Recursos, evaluación y ejercicios de cada materia siguen el [estándar de clase
 
 ## Proceso
 
-**Fuente primaria a consultar:** Gayo, libro IV; Digesto. **Ya existía en:** [02-02](../curriculum/modulos/modulo-02.md) Personas, cosas y acciones en el Derecho romano, [27-01](../curriculum/modulos/modulo-27.md) Jurisdicción: concepto, características y límites.
+**Fuente primaria a consultar:** Gayo, libro IV; Digesto. **Ya existía en:** [02-02](../curriculum/modulos/modulo-02.md) Personas, cosas y acciones en el Derecho romano, [30-01](../curriculum/modulos/modulo-30.md) Jurisdicción: concepto, características y límites.
 
 | Clase nueva | Materia | Cobertura previa | Profundidad prevista | Estado |
 |---|---|---|---|---|

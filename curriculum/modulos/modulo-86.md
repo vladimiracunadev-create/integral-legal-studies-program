@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 86 · Pueblos indígenas y derecho
+# Módulo 86 · Casos históricos, errores judiciales y crisis
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,143 +16,134 @@
 
 ![Módulo 86](../../assets/modulos/modulo-86.svg)
 
-**Bloque I · Materias especiales y transversales** · 16 clases (13 de contenido y 3 de cierre) · Clases 86-01–86-16 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 13 clases (10 de contenido y 3 de cierre) · Clases 86-01–86-13 · Jurisdicción principal: Chile
 
-[← Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 87 →](modulo-87.md)
+[← Módulo 85](modulo-85.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 87 →](modulo-87.md)
 
 ## 🎯 Objetivo
 
-analizar el estatuto jurídico de los pueblos indígenas en Chile y los estándares internacionales aplicables.
+aprender de casos emblemáticos, errores de justicia y crisis institucionales para mejorar la práctica.
 
 ## 📖 De qué trata
 
-Este módulo estudia el Derecho de los pueblos indígenas. Parte del reconocimiento legal y, si corresponde, constitucional (estado vigente por verificar en la fuente oficial) y de los instrumentos internacionales, sigue con la institucionalidad, las tierras, las aguas y la consulta previa, y examina el derecho propio, el pluralismo jurídico y la interculturalidad en la justicia. Termina con el régimen especial de Rapa Nui. Sirve para trabajar con comunidades de forma respetuosa y técnicamente informada.
+Usa el estudio crítico de casos para aprender de las fallas de la justicia: causas de errores, condenas erróneas, reconocimientos, pericias dudosas, crisis de confianza y reformas. Se trabaja con método y respeto, sin reproducir datos de personas reales.
 
-Este módulo estudia cómo el Derecho reconoce y protege a los pueblos indígenas. Parte por el reconocimiento legal de los pueblos originarios y, si corresponde, su reconocimiento constitucional (el estado vigente se verifica en la fuente oficial al desarrollar la clase), el convenio de la Organización Internacional del Trabajo sobre pueblos indígenas, la declaración de las Naciones Unidas y la jurisprudencia interamericana, que dan el marco de derechos.
+Este módulo estudia la justicia desde sus fallas. Enseña un método para analizar casos históricos de manera crítica, sin quedarse en el relato, y se pregunta por qué ocurren los errores judiciales: pruebas defectuosas, reconocimientos equivocados, confesiones falsas, ciencia dudosa, presión pública, mala defensa o sesgos de quienes deciden.
 
-Luego baja a la institucionalidad en Chile, con la Corporación Nacional de Desarrollo Indígena, las tierras indígenas, las comunidades y su protección registral, y las aguas y territorios. Se detiene en un derecho central: la consulta previa, libre e informada, con su contenido y procedimiento. Se estudian el derecho propio y la costumbre indígena como fuente, el pluralismo jurídico y la jurisdicción indígena en perspectiva comparada, la interculturalidad en la justicia penal y de familia y los peritajes culturales e informes antropológicos.
+Se revisan los mecanismos que permiten corregir un error, como la revisión de sentencias de condenas erróneas, y la responsabilidad del Estado por error judicial. Se estudian juicios históricos y su impacto institucional, las crisis de confianza que producen y las reformas procesales motivadas por casos emblemáticos. La idea es entender cómo un hecho aislado puede llevar a cambios profundos en las reglas.
 
-Una clase final trata el régimen jurídico especial de Rapa Nui y los derechos del pueblo rapanui. El objetivo es entender que no se trata solo de un grupo con derechos individuales, sino de pueblos con derechos colectivos sobre su cultura, su territorio y su forma de decidir. Se evita el lenguaje condescendiente y se cita siempre fuente oficial.
+El módulo termina con lecciones de prevención y buenas prácticas, cómo reducir errores con mejores procedimientos de reconocimiento, control de pruebas periciales, defensa efectiva y transparencia. Los casos que se usan son FICTICIOS o descritos de manera general, sin datos personales ni expedientes reales; toda referencia a hechos históricos reales se verifica en fuente oficial. Se busca formar criterio, no escandalizar: aprender de los errores para ejercer con más cuidado.
 
 ![Recorrido de las clases del módulo 86](../../assets/modulos/modulo-86-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo viene después del de derecho electoral, del que retoma la participación política, y entronca con los módulos de derechos humanos del sistema universal y del interamericano, que dieron los estándares sobre pueblos indígenas. Es un caso en que los tratados internacionales cambian la práctica interna.
+Este módulo viene después de prueba, ética y tecnología, porque necesita sus herramientas: para entender un error judicial hay que saber qué es una prueba pericial, cómo se valora un testimonio y qué deberes tiene cada profesional. Es una mirada de síntesis y de crítica dentro del bloque de práctica profesional.
 
-Da por sabidos los principios constitucionales, la propiedad, la organización del Estado y las nociones de debido proceso. No exige conocimientos de antropología.
+Da por sabidos los conceptos de debido proceso, prueba ilícita, valoración y recursos. No exige conocimientos de historia, aunque las clases dan el contexto necesario.
 
-Habilita el estudio de módulos vecinos como el de pesca y recursos del mar, por los espacios costeros marinos de pueblos originarios, el de género y no discriminación, y el de sociología jurídica. Se coloca aquí para que las ideas de interculturalidad y de derechos colectivos se vean con herramientas ya adquiridas.
+Habilita los módulos de clínica jurídica y proyecto final, donde se aplican las lecciones de prevención, y el módulo de estadística, que profundiza en los errores de razonamiento sobre probabilidades. También conversa con el de sociología jurídica, que estudia la confianza en las instituciones.
 
 ## 🧰 Antes de empezar
 
-Conviene tener una idea de qué son los derechos colectivos frente a los individuales, y del funcionamiento de un registro de propiedad. No se necesita conocer culturas particulares; el módulo trabaja con ejemplos FICTICIOS y remite a las fuentes oficiales.
+Conviene tener ánimo de análisis más que de juicio moral. Estudiar errores no significa buscar culpables, sino identificar factores que se repiten y que pueden evitarse. Se espera una actitud respetuosa hacia las personas afectadas.
 
-Hábitos propios: no generalizar sobre «los indígenas» como si fueran uno; cada pueblo tiene historia, lengua e instituciones propias. Usa las denominaciones oficiales y respeta las formas en que cada pueblo se nombra.
+Hábitos propios: ante cada caso, escribe una línea de tiempo y marca en qué momento pudo corregirse el error; clasifica las causas (prueba, procedimiento, decisión, defensa); y separa hechos comprobados de interpretaciones. Todo caso usado en las clases es FICTICIO o presentado en términos generales.
 
-Todo dato sobre reconocimiento, tierras, aguas o consulta se verifica en la fuente oficial al desarrollar la clase. No se cita norma por número ni se afirman hechos que no se puedan comprobar.
+Cuando se mencione una reforma o una cifra, se verifica en la fuente oficial al desarrollar la clase; no se citan datos de memoria.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-86-01"></a>
-- **86-01 · Reconocimiento constitucional y legal de los pueblos originarios** — Explica cómo se reconoce a los pueblos originarios en las normas chilenas y qué efectos tiene ese reconocimiento. Se verifica el estado vigente en la fuente oficial.  
-  <sub>[← 85-18](modulo-85.md#clase-85-18) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-02 →](#clase-86-02)</sub>
+- **86-01 · Método de estudio de casos y su uso crítico** — Explica cómo se estudia un caso de manera crítica y cómo evitar extraer conclusiones apresuradas.  
+  <sub>[← 85-35](modulo-85.md#clase-85-35) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque H](../bloques/H/README.md) · [86-02 →](#clase-86-02)</sub>
 <a id="clase-86-02"></a>
-- **86-02 · Convenio 169 de la OIT y su aplicación interna** — Presenta este tratado internacional, qué reconoce y cómo se aplica dentro del país. Sirve para entender la base de la consulta y de otros derechos.  
-  <sub>[← 86-01](#clase-86-01) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-03 →](#clase-86-03)</sub>
+- **86-02 · Causas de los errores judiciales** — Presenta las causas más comunes de los errores judiciales, desde fallas de prueba hasta presiones institucionales.  
+  <sub>[← 86-01](#clase-86-01) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque H](../bloques/H/README.md) · [86-03 →](#clase-86-03)</sub>
 <a id="clase-86-03"></a>
-- **86-03 · Declaración de la ONU sobre derechos de los pueblos indígenas** — Explica el contenido de esta declaración y su valor como orientación internacional. Sirve para comparar derechos reconocidos con la práctica nacional.  
-  <sub>[← 86-02](#clase-86-02) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-04 →](#clase-86-04)</sub>
+- **86-03 · Condenas erróneas y revisión de sentencias** — Explica cómo se corrige una condena equivocada y qué vías de revisión existen.  
+  <sub>[← 86-02](#clase-86-02) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque H](../bloques/H/README.md) · [86-04 →](#clase-86-04)</sub>
 <a id="clase-86-04"></a>
-- **86-04 · Jurisprudencia interamericana sobre pueblos indígenas y tribales** — Presenta cómo la Corte y la Comisión interamericanas han tratado los derechos de pueblos indígenas y tribales. Se citan casos solo desde fuentes oficiales.  
-  <sub>[← 86-03](#clase-86-03) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-05 →](#clase-86-05)</sub>
+- **86-04 · Reconocimiento de testigos y confesiones falsas** — Describe por qué la memoria falla y por qué se pueden producir confesiones falsas.  
+  <sub>[← 86-03](#clase-86-03) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque H](../bloques/H/README.md) · [86-05 →](#clase-86-05)</sub>
 <a id="clase-86-05"></a>
-- **86-05 · Institucionalidad indígena y la Corporación Nacional de Desarrollo Indígena** — Describe qué órganos del Estado se ocupan de los asuntos indígenas y qué hace la Corporación. Sirve para saber ante quién acudir.  
-  <sub>[← 86-04](#clase-86-04) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-06 →](#clase-86-06)</sub>
+- **86-05 · Prueba pericial defectuosa y ciencia dudosa** — Explica cómo una pericia débil puede influir en una decisión y cómo prevenirlo.  
+  <sub>[← 86-04](#clase-86-04) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque H](../bloques/H/README.md) · [86-06 →](#clase-86-06)</sub>
 <a id="clase-86-06"></a>
-- **86-06 · Tierras indígenas, comunidades y su protección registral** — Explica cómo se protegen las tierras indígenas y qué papel tienen los registros. Sirve para entender los límites a su venta y su uso.  
-  <sub>[← 86-05](#clase-86-05) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-07 →](#clase-86-07)</sub>
+- **86-06 · Juicios históricos y su impacto institucional** — Muestra cómo ciertos procesos marcaron a las instituciones y qué enseñan hoy.  
+  <sub>[← 86-05](#clase-86-05) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque H](../bloques/H/README.md) · [86-07 →](#clase-86-07)</sub>
 <a id="clase-86-07"></a>
-- **86-07 · Aguas indígenas y territorios en el derecho chileno** — Presenta la relación entre aguas y territorios indígenas en el derecho chileno y los conflictos más comunes. Los detalles se verifican en la fuente oficial.  
-  <sub>[← 86-06](#clase-86-06) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-08 →](#clase-86-08)</sub>
+- **86-07 · Crisis de confianza en el sistema judicial** — Describe qué ocurre cuando la ciudadanía duda de sus tribunales y cómo se recupera la confianza.  
+  <sub>[← 86-06](#clase-86-06) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque H](../bloques/H/README.md) · [86-08 →](#clase-86-08)</sub>
 <a id="clase-86-08"></a>
-- **86-08 · Consulta previa libre e informada: contenido y procedimiento** — Explica en qué consiste el deber de consultar, quiénes participan y cómo se organiza el proceso. Sirve para evaluar si una consulta cumplió su finalidad.  
-  <sub>[← 86-07](#clase-86-07) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-09 →](#clase-86-09)</sub>
+- **86-08 · Reformas procesales motivadas por casos emblemáticos** — Explica cómo hechos que conmovieron a la sociedad dieron lugar a cambios legales.  
+  <sub>[← 86-07](#clase-86-07) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque H](../bloques/H/README.md) · [86-09 →](#clase-86-09)</sub>
 <a id="clase-86-09"></a>
-- **86-09 · Derecho propio y costumbre indígena como fuente** — Examina cuándo la costumbre indígena es reconocida por el Derecho estatal y cómo se prueba. Sirve para argumentar en casos concretos.  
-  <sub>[← 86-08](#clase-86-08) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-10 →](#clase-86-10)</sub>
+- **86-09 · Responsabilidad del Estado por error judicial** — Presenta los principios por los cuales el Estado puede tener que reparar un error de la justicia. Se verifican las normas en la fuente oficial.  
+  <sub>[← 86-08](#clase-86-08) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque H](../bloques/H/README.md) · [86-10 →](#clase-86-10)</sub>
 <a id="clase-86-10"></a>
-- **86-10 · Pluralismo jurídico y jurisdicción indígena comparada** — Compara cómo otros países reconocen sistemas propios de justicia indígena. Sirve para ver alternativas y los debates que generan.  
-  <sub>[← 86-09](#clase-86-09) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-11 →](#clase-86-11)</sub>
+- **86-10 · Lecciones de prevención y buenas prácticas** — Sintetiza prácticas que reducen el riesgo de errores y mejoran la calidad de la justicia.  
+  <sub>[← 86-09](#clase-86-09) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque H](../bloques/H/README.md) · [86-11 →](#clase-86-11)</sub>
 <a id="clase-86-11"></a>
-- **86-11 · Interculturalidad en justicia penal y familiar indígena** — Explica cómo tomar en cuenta la cultura de una persona indígena en procesos penales y de familia. Se estudian garantías y precauciones.  
-  <sub>[← 86-10](#clase-86-10) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-12 →](#clase-86-12)</sub>
+- **86-11 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 86-10](#clase-86-10) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque H](../bloques/H/README.md) · [86-12 →](#clase-86-12)</sub>
 <a id="clase-86-12"></a>
-- **86-12 · Peritajes culturales e informes antropológicos en juicio** — Enseña qué son estos informes, quién los elabora y cómo se usan como prueba. Se enfatiza la evaluación crítica y respetuosa.  
-  <sub>[← 86-11](#clase-86-11) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-13 →](#clase-86-13)</sub>
+- **86-12 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 86-11](#clase-86-11) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque H](../bloques/H/README.md) · [86-13 →](#clase-86-13)</sub>
 <a id="clase-86-13"></a>
-- **86-13 · Rapa Nui: régimen jurídico especial y derechos del pueblo rapanui** — Describe el régimen especial de la isla y los derechos de su pueblo. Los detalles se verifican en fuentes oficiales al desarrollar la clase.  
-  <sub>[← 86-12](#clase-86-12) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-14 →](#clase-86-14)</sub>
-<a id="clase-86-14"></a>
-- **86-14 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 86-13](#clase-86-13) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-15 →](#clase-86-15)</sub>
-<a id="clase-86-15"></a>
-- **86-15 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 86-14](#clase-86-14) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-16 →](#clase-86-16)</sub>
-<a id="clase-86-16"></a>
-- **86-16 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 86-15](#clase-86-15) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [87-01 →](modulo-87.md#clase-87-01)</sub>
+- **86-13 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 86-12](#clase-86-12) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque H](../bloques/H/README.md) · [87-01 →](modulo-87.md#clase-87-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Derechos colectivos
+### Error judicial
 
-Son derechos que pertenecen al pueblo como grupo, por ejemplo sobre su cultura o su territorio. No se reducen a la suma de derechos individuales.
+Es una decisión que condena o absuelve de modo equivocado por fallas de prueba, de procedimiento o de razonamiento. Ejemplo FICTICIO: se condena a una persona por un reconocimiento hecho en malas condiciones.
 
-### Consulta previa, libre e informada
+### Revisión de sentencias
 
-Es el deber del Estado de consultar a los pueblos antes de adoptar medidas que los afecten directamente. Ejemplo FICTICIO: antes de un proyecto en un territorio, se abre un proceso de diálogo de buena fe.
+Es el mecanismo excepcional para reabrir una condena cuando aparecen hechos nuevos o se demuestra un error grave.
 
-### Pluralismo jurídico
+### Confesión falsa
 
-Es la coexistencia de más de un orden normativo en un territorio, por ejemplo el derecho estatal y el derecho propio de un pueblo.
+Es una confesión que no refleja los hechos, producto de presión, engaño o vulnerabilidad. Por eso se exigen garantías al tomar declaraciones.
 
-### Peritaje cultural
+### Ciencia dudosa
 
-Es un informe que explica al tribunal prácticas y significados de una cultura para entender una conducta o un conflicto.
+Son métodos periciales sin base científica sólida que se presentan con falsa certeza. Se combate exigiendo validez y tasas de error.
 
-### Régimen especial de Rapa Nui
+### Reforma motivada por un caso
 
-Es un estatuto propio para el territorio y el pueblo rapanui, con reglas particulares sobre tierras, migración y gobierno.
+Una crisis puede llevar a cambiar leyes y prácticas. El análisis pregunta si el cambio corrigió la causa del problema o solo respondió a la presión.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Tratar a los pueblos indígenas como un solo grupo homogéneo. | Cada pueblo tiene instituciones y derechos propios. |
-| Creer que la consulta es solo informar. | Debe ser de buena fe, con la finalidad de llegar a acuerdo o consentimiento, según el caso. |
-| Pensar que la costumbre indígena siempre prevalece sobre la ley estatal. | Se estudia en qué casos se reconoce y con qué límites. |
-| Confundir la protección registral con la propiedad común. | Hay reglas especiales de inscripción y de uso de tierras indígenas. |
-| Aplicar normas de derecho penal sin considerar la interculturalidad. | Se evalúan aspectos culturales y peritajes. |
-| Citar jurisprudencia interamericana sin comprobar el caso. | Se identifica el caso en la fuente oficial de la Corte. |
+| Culpar a una sola persona de un error colectivo. | Los errores suelen tener varias causas encadenadas. |
+| Creer que un buen testigo no se equivoca. | El reconocimiento y la memoria son falibles; se exigen procedimientos que reduzcan los errores. |
+| Aceptar una pericia por la autoridad del perito. | Se evalúa el método, la validez y el margen de error. |
+| Reformar solo por impulso mediático. | Una reforma necesita diagnóstico y evaluación; la clase muestra cómo analizar su efecto. |
+| Confundir revisión de sentencia con una tercera instancia. | Es un recurso excepcional con causales específicas, que se verifican en la fuente. |
+| Usar casos reales sin verificar fuentes oficiales. | Se trabaja con casos FICTICIOS o con hechos verificables en sitios institucionales. |
 
 ## ✅ Al terminar podrás
 
-- explicarás cómo se reconocen los pueblos originarios en el Derecho chileno y verificarás su estado vigente en la fuente oficial
-- aplicarás los estándares del convenio de la Organización Internacional del Trabajo y de la declaración de la ONU
-- distinguirás tierras, aguas y territorios en el régimen indígena
-- describirás el procedimiento de consulta previa y sus requisitos
-- reconocerás el valor del derecho propio y de los peritajes culturales
-- entenderás el régimen especial de Rapa Nui
-- argumentarás con respeto y con fuentes verificadas
+- analizarás un caso de error judicial con un método ordenado
+- distinguirás las causas principales de un error judicial
+- explicarás cómo funciona la revisión de sentencias
+- evaluarás críticamente la prueba pericial y los reconocimientos
+- reconocerás cómo los casos emblemáticos impulsan reformas
+- explicarás la responsabilidad del Estado por error judicial
+- propondrás medidas de prevención y buenas prácticas
 
 ## 📚 Cómo estudiar el módulo
 
-Empieza por el marco nacional e internacional, sigue con tierras y aguas, y luego con consulta, derecho propio y justicia intercultural. Arma un mapa conceptual que relacione derechos colectivos, instituciones y procedimientos.
+Estudia el método de casos en la primera clase y aplícalo a cada una de las siguientes. Para cada caso FICTICIO haz una ficha: hechos, decisión, error, causas, medidas posibles. Al final del módulo, compara tus fichas para detectar patrones.
 
-En un caso FICTICIO de conflicto por tierras, escribe una lista de preguntas para saber qué normas y qué fuentes consultar. En el laboratorio adversarial revisa una respuesta de IA sobre la consulta previa y contrástala con la fuente. La evaluación aplicada pide diseñar un esquema de consulta respetuoso. Al cierre, anota qué normas debes verificar por vigencia.
+En el laboratorio adversarial toma una narración de IA sobre un caso histórico y verifica cada dato en fuente oficial; verás cuánto se adorna. La evaluación aplicada pide diseñar un procedimiento de prevención para un tipo de error (reconocimiento o pericia). Anota al cierre las fuentes que debas volver a consultar.
 
 ## 🏛️ Fuentes del módulo
 
@@ -160,21 +151,20 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Corporación Nacional de Desarrollo Indígena](https://www.conadi.gob.cl) | Institucionalidad, tierras y aguas indígenas |
-| [Corte Interamericana de Derechos Humanos](https://www.corteidh.or.cr) | Jurisprudencia sobre pueblos indígenas |
-| [Organización Internacional del Trabajo](https://normlex.ilo.org) | Normas internacionales sobre pueblos indígenas |
-| [Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos](https://www.ohchr.org) | Declaración de la ONU y mecanismos |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Textos vigentes de normas sobre pueblos indígenas |
+| [Poder Judicial](https://www.pjud.cl) | Sentencias y organización de la justicia |
+| [Defensoría Penal Pública](https://www.dpp.cl) | Defensa y casos de condenas erróneas |
+| [Servicio Médico Legal](https://www.sml.gob.cl) | Pericias médicas y forenses |
+| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Garantías de las personas en el proceso |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Historia de las reformas procesales |
 
 ## 🔗 Dónde encaja
 
-Este módulo pertenece al [bloque I](../bloques/I/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+Este módulo pertenece al [bloque H](../bloques/H/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 10 · Teoría de la Constitución y bases de la institucionalidad](modulo-10.md)
-- [Módulo 11 · Derechos fundamentales y garantías constitucionales](modulo-11.md)
-- [Módulo 67 · Derechos humanos: sistema universal](modulo-67.md)
+- [Módulo 80 · Teoría y estrategia de la prueba](modulo-80.md)
+- [Módulo 82 · Ética y deontología profesional](modulo-82.md)
 
 ## 📚 Clases
 
@@ -182,64 +172,69 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 86-01 | Reconocimiento constitucional y legal de los pueblos originarios | contenido | planificada |
-| 86-02 | Convenio 169 de la OIT y su aplicación interna | contenido | planificada |
-| 86-03 | Declaración de la ONU sobre derechos de los pueblos indígenas | contenido | planificada |
-| 86-04 | Jurisprudencia interamericana sobre pueblos indígenas y tribales | contenido | planificada |
-| 86-05 | Institucionalidad indígena y la Corporación Nacional de Desarrollo Indígena | contenido | planificada |
-| 86-06 | Tierras indígenas, comunidades y su protección registral | contenido | planificada |
-| 86-07 | Aguas indígenas y territorios en el derecho chileno | contenido | planificada |
-| 86-08 | Consulta previa libre e informada: contenido y procedimiento | contenido | planificada |
-| 86-09 | Derecho propio y costumbre indígena como fuente | contenido | planificada |
-| 86-10 | Pluralismo jurídico y jurisdicción indígena comparada | contenido | planificada |
-| 86-11 | Interculturalidad en justicia penal y familiar indígena | contenido | planificada |
-| 86-12 | Peritajes culturales e informes antropológicos en juicio | contenido | planificada |
-| 86-13 | Rapa Nui: régimen jurídico especial y derechos del pueblo rapanui | contenido | planificada |
-| 86-14 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 86-15 | Evaluación aplicada | cierre | planificada |
-| 86-16 | Integración y control de vigencia | cierre | planificada |
+| 86-01 | Método de estudio de casos y su uso crítico | contenido | planificada |
+| 86-02 | Causas de los errores judiciales | contenido | planificada |
+| 86-03 | Condenas erróneas y revisión de sentencias | contenido | planificada |
+| 86-04 | Reconocimiento de testigos y confesiones falsas | contenido | planificada |
+| 86-05 | Prueba pericial defectuosa y ciencia dudosa | contenido | planificada |
+| 86-06 | Juicios históricos y su impacto institucional | contenido | planificada |
+| 86-07 | Crisis de confianza en el sistema judicial | contenido | planificada |
+| 86-08 | Reformas procesales motivadas por casos emblemáticos | contenido | planificada |
+| 86-09 | Responsabilidad del Estado por error judicial | contenido | planificada |
+| 86-10 | Lecciones de prevención y buenas prácticas | contenido | planificada |
+| 86-11 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 86-12 | Evaluación aplicada | cierre | planificada |
+| 86-13 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-27 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
+34 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
 
-- **[asociación indígena](../../docs/glosarios/letra-a.md):** Organización de personas indígenas con fines comunes.
-- **[autodeterminación](../../docs/glosarios/letra-a.md):** Derecho de los pueblos a decidir su propio desarrollo.
-- **[autonomía indígena](../../docs/glosarios/letra-a.md):** Capacidad de un pueblo para gobernarse en sus asuntos internos.
-- **[buena fe en la consulta](../../docs/glosarios/letra-b.md):** Que el Estado consulte con ánimo real de llegar a acuerdo.
-- **[calidad indígena](../../docs/glosarios/letra-c.md):** Condición de ser reconocido legalmente como indígena.
-- **[comunidad indígena](../../docs/glosarios/letra-c.md):** Grupo de personas del mismo pueblo que se organiza formalmente.
-- **[consentimiento libre, previo e informado](../../docs/glosarios/letra-c.md):** Acuerdo de un pueblo antes de una decisión que lo afecta gravemente.
-- **[consulta previa indígena](../../docs/glosarios/letra-c.md):** Derecho de los pueblos indígenas a ser consultados antes de medidas que los puedan afectar.
-- **[Convenio 169 de la OIT](../../docs/glosarios/letra-c.md):** Tratado internacional que reconoce derechos de pueblos indígenas, como la consulta sobre decisiones que los afectan.
-- **[Corporación Nacional de Desarrollo Indígena](../../docs/glosarios/letra-c.md):** Organismo del Estado encargado de políticas para pueblos indígenas.
-- **[Corte Interamericana de Derechos Humanos (pueblos indígenas)](../../docs/glosarios/letra-c.md):** Tribunal regional que ha fallado sobre derechos de pueblos indígenas.
-- **[costumbre indígena como atenuante](../../docs/glosarios/letra-c.md):** Consideración de la cultura de la persona al juzgar delitos.
-- **[derecho consuetudinario indígena](../../docs/glosarios/letra-d.md):** Costumbres y normas propias de los pueblos indígenas.
-- **[Fondo de Tierras y Aguas Indígenas](../../docs/glosarios/letra-f.md):** Mecanismo para comprar o regularizar tierras y aguas para indígenas.
-- **[intérprete intercultural](../../docs/glosarios/letra-i.md):** Persona que traduce la lengua y la cultura en un proceso.
-- **[medida administrativa susceptible de afectar directamente](../../docs/glosarios/letra-m.md):** Decisión del Estado que puede cambiar la vida de un pueblo y exige consulta.
-- **[peritaje antropológico](../../docs/glosarios/letra-p.md):** Informe de un experto que explica la cultura de una persona indígena ante un tribunal.
-- **[peritaje cultural](../../docs/glosarios/letra-p.md):** Informe experto sobre prácticas culturales relevantes en un caso.
-- **[pluralismo jurídico](../../docs/glosarios/letra-p.md):** Existencia de varios sistemas de normas en un mismo territorio.
-- **[propiedad comunal indígena](../../docs/glosarios/letra-p.md):** Propiedad de la tierra que pertenece a toda la comunidad.
-- **[pueblo indígena](../../docs/glosarios/letra-p.md):** Pueblo originario con cultura e historia propias que existía antes del Estado.
-- **[pueblo tribal](../../docs/glosarios/letra-p.md):** Pueblo con identidad cultural propia no necesariamente originario.
-- **[Rapa Nui](../../docs/glosarios/letra-r.md):** Nombre de la Isla de Pascua y de su pueblo originario, con un régimen legal especial para su territorio.
-- **[reconocimiento constitucional de pueblos indígenas](../../docs/glosarios/letra-r.md):** Mención en la Constitución de que existen y tienen derechos.
-- **[territorio indígena](../../docs/glosarios/letra-t.md):** Espacio ocupado y utilizado por un pueblo indígena.
-- **[tierra indígena](../../docs/glosarios/letra-t.md):** Tierras que la ley protege por ser de personas o comunidades indígenas.
-- **[título de merced](../../docs/glosarios/letra-t.md):** Documento histórico que reconoció tierras a comunidades mapuche.
+- **[administración doble ciego del reconocimiento](../../docs/glosarios/letra-a.md):** Quien muestra las fotos tampoco sabe quién es el sospechoso.
+- **[análisis de incidentes sin culpa](../../docs/glosarios/letra-a.md):** Revisar un error para aprender de él, sin partir buscando a quién castigar.
+- **[caso emblemático](../../docs/glosarios/letra-c.md):** Caso muy conocido que provocó cambios o debates en el sistema.
+- **[causa raíz](../../docs/glosarios/letra-c.md):** La razón de fondo por la que algo falló, no solo el último tropiezo.
+- **[ciencia dudosa](../../docs/glosarios/letra-c.md):** Pruebas periciales sin base científica sólida.
+- **[condena errónea](../../docs/glosarios/letra-c.md):** Condena de una persona que en realidad no cometió el delito.
+- **[confesión falsa](../../docs/glosarios/letra-c.md):** Declaración de culpa de alguien que no cometió el hecho, por presión o error.
+- **[confesión inducida](../../docs/glosarios/letra-c.md):** Admitir un hecho porque la forma del interrogatorio empuja a hacerlo.
+- **[confianza del testigo](../../docs/glosarios/letra-c.md):** La seguridad con que alguien afirma algo no garantiza que sea cierto.
+- **[contaminación de la muestra](../../docs/glosarios/letra-c.md):** Cuando a una muestra le llega material ajeno y el resultado deja de ser confiable.
+- **[contaminación del testimonio](../../docs/glosarios/letra-c.md):** Cuando lo que el testigo oye o ve después termina metido en su recuerdo.
+- **[crisis institucional](../../docs/glosarios/letra-c.md):** Momento en que una institución deja de funcionar o de ser creída como antes.
+- **[efecto de focalización en el arma](../../docs/glosarios/letra-e.md):** Un arma acapara la atención y se recuerdan peor otros detalles.
+- **[entrevista investigativa no sugestiva](../../docs/glosarios/letra-e.md):** Preguntar de forma abierta para que la persona cuente, sin ponerle palabras en la boca.
+- **[error judicial](../../docs/glosarios/letra-e.md):** Decisión de un tribunal que resulta equivocada. Solo en casos graves y declarados por la Corte Suprema, como una condena injustificada en lo penal, da derecho a indemnización del Estado.
+- **[evidencia exculpatoria](../../docs/glosarios/letra-e.md):** Antecedente que ayuda a mostrar que la persona no es responsable.
+- **[exoneración](../../docs/glosarios/letra-e.md):** Reconocer que una persona condenada o acusada no era responsable.
+- **[incentivo del testigo](../../docs/glosarios/letra-i.md):** Beneficio que puede llevar a alguien a declarar lo que conviene.
+- **[juicio paralelo](../../docs/glosarios/letra-j.md):** Cuando los medios o las redes «condenan» a alguien antes que el tribunal.
+- **[legitimidad judicial](../../docs/glosarios/letra-l.md):** La razón por la que la gente acepta las decisiones de los jueces.
+- **[memoria histórica judicial](../../docs/glosarios/letra-m.md):** Recordar cómo actuó la justicia en momentos graves para no repetir sus faltas.
+- **[método del caso](../../docs/glosarios/letra-m.md):** Aprender estudiando un asunto concreto: qué pasó, qué se decidió y qué habría podido hacerse mejor.
+- **[populismo penal](../../docs/glosarios/letra-p.md):** Responder a un caso que causa conmoción endureciendo penas sin estudiar si sirve.
+- **[reapertura del caso](../../docs/glosarios/letra-r.md):** Volver a examinar un asunto porque aparecen antecedentes nuevos.
+- **[reconocimiento de personas](../../docs/glosarios/letra-r.md):** Cuando un testigo señala a alguien como autor, por ejemplo en una rueda.
+- **[reforma reactiva](../../docs/glosarios/letra-r.md):** Cambio de reglas impulsado por un caso que causó gran impacto.
+- **[registro audiovisual del interrogatorio](../../docs/glosarios/letra-r.md):** Grabar el interrogatorio permite revisar después cómo se preguntó y qué se respondió.
+- **[responsabilidad del Estado por error judicial](../../docs/glosarios/letra-r.md):** Posibilidad de que el Estado indemnice a quien fue perjudicado por una decisión judicial errónea.
+- **[retroalimentación al testigo](../../docs/glosarios/letra-r.md):** Decirle al testigo que «acertó» y con eso inflar su seguridad.
+- **[revisión integral de condenas](../../docs/glosarios/letra-r.md):** Equipo o proceso que examina si una condena pudo ser errónea.
+- **[rueda de reconocimiento](../../docs/glosarios/letra-r.md):** Pedir al testigo que señale a la persona entre varias parecidas.
+- **[sesgo de resultado](../../docs/glosarios/letra-s.md):** Juzgar una decisión solo por cómo terminó, no por lo que se sabía al tomarla.
+- **[sesgo de visión de túnel](../../docs/glosarios/letra-s.md):** Aferrarse a una sola explicación y dejar de mirar las demás.
+- **[sobreafirmación pericial](../../docs/glosarios/letra-s.md):** Cuando el perito dice con más seguridad de lo que su método permite.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 86-14. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 86-15, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 86-11. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 86-12, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Pueblos indígenas y derechos de grupos](../../rutas/pueblos-indigenas.md)
+- [Judicatura](../../rutas/judicatura.md)
+- [Académico](../../rutas/academico.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

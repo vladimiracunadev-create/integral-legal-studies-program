@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 61 · Salud, farmacia, bioética y responsabilidad médica
+# Módulo 61 · Libre competencia y protección del consumidor
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,164 +16,156 @@
 
 ![Módulo 61](../../assets/modulos/modulo-61.svg)
 
-**Bloque F · Sectores regulados y especiales** · 23 clases (20 de contenido y 3 de cierre) · Clases 61-01–61-23 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 21 clases (18 de contenido y 3 de cierre) · Clases 61-01–61-21 · Jurisdicción principal: Chile
 
-[← Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 62 →](modulo-62.md)
+[← Módulo 60](modulo-60.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 62 →](modulo-62.md)
 
 ## 🎯 Objetivo
 
-analizar el sistema de salud chileno, los derechos de los pacientes y la responsabilidad de los prestadores.
+Conocer la defensa de la libre competencia y los derechos de los consumidores en Chile.
 
 ## 📖 De qué trata
 
-Estudia el Derecho de la salud: sistema público y privado, derechos de los pacientes, responsabilidad médica, medicamentos, investigación, trasplantes, salud mental, bioética y régimen sanitario. Sirve para entender qué se puede exigir al sistema de salud y cuándo hay responsabilidad.
+Estudia las reglas que protegen el funcionamiento justo del mercado y a las personas consumidoras: libre competencia, colusión, abuso de posición dominante, control de fusiones, derechos del consumidor, cláusulas abusivas y publicidad, con las audiencias y procedimientos propios.
 
-El Derecho de la salud responde a una pregunta clara: qué puede esperar una persona del sistema de salud y qué puede exigir cuando algo sale mal. El módulo parte del derecho a la salud en la Constitución y de cómo conviven el sistema público y el privado. Estudia al Ministerio de Salud, la Superintendencia, el Fondo Nacional de Salud, las instituciones de salud previsional y el contrato de salud, las garantías explícitas y la protección financiera.
+Este módulo trata de dos protecciones que cuidan el mercado desde lados distintos. La primera es la libre competencia: que las empresas compitan de manera justa para que los precios sean razonables y haya innovación. Estudia el bien jurídico y los principios, el mercado relevante y el poder de mercado, la colusión y los carteles, el abuso de posición dominante, las prácticas verticales, el control de operaciones de concentración, la Fiscalía Nacional Económica, el Tribunal de Defensa de la Libre Competencia la delación compensada y las sanciones, incluido el delito de colusión.
 
-La segunda parte trata de la relación entre pacientes y profesionales: derechos y deberes de las personas en atención de salud, consentimiento informado, ficha clínica, responsabilidad civil médica y falta de servicio sanitario, y responsabilidad penal y ética.
+La segunda es la protección de las personas consumidoras. Estudia el ámbito de la ley, los derechos básicos, los contratos de adhesión, las cláusulas abusivas, la publicidad engañosa, los deberes de información, la garantía legal, el derecho de retracto, el Servicio Nacional del Consumidor, las acciones colectivas, el comercio electrónico, la protección de datos del consumidor y el procedimiento ante los juzgados de policía local.
 
-La tercera parte abre áreas especializadas: medicamentos, registro sanitario, farmacovigilancia y farmacias; investigación con seres humanos y comités de ética; donación y trasplante; salud mental e internación involuntaria; bioética del inicio y del final de la vida. Se suman el Código Sanitario, el sumario sanitario, las emergencias y cuarentenas, la regulación del tabaco y del alcohol, las medicinas complementarias y el régimen de cadáveres y cementerios.
-
-Se trabaja con casos FICTICIOS, como un procedimiento sin consentimiento o una reacción adversa a un fármaco.
+Se muestra cómo una misma conducta, como un acuerdo de precios, daña a la vez al mercado y a las personas, y cómo cada sistema ofrece vías distintas. Todo con casos FICTICIOS: un acuerdo entre farmacias inventadas, una promoción engañosa, un contrato abusivo.
 
 ![Recorrido de las clases del módulo 61](../../assets/modulos/modulo-61-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-El módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Ley penal y teoría del delito. Lo primero porque el sistema de salud es una organización pública con atribuciones y sanciones; lo segundo, por la responsabilidad penal en salud. La responsabilidad civil se apoya en el módulo de Responsabilidad civil.
+El módulo requiere Obligaciones y Derecho tributario. Obligaciones, porque el derecho del consumidor modifica reglas de las obligaciones y los contratos. Derecho tributario figura como prerrequisito del temario como apoyo para leer las operaciones económicas de las empresas; su relación con este módulo es de contexto y no de contenido. Se estudia después de los módulos de sociedades, contratos comerciales y finanzas, que muestran a las empresas que aquí son reguladas.
 
-Se conecta con Medicina legal y ciencias forenses, que comparte la mirada médico-jurídica; con Seguros, por los seguros de salud y de responsabilidad; con Educación, discapacidad, personas mayores y migración, por la protección de grupos; con Derecho de familia, por decisiones sobre menores; y con Derechos humanos, por el derecho a la salud y la bioética. También con Emergencias, catástrofes y protección civil.
+Cierra el bloque de trabajo, empresa y finanzas, y abre la puerta a los sectores regulados del bloque siguiente: Derecho ambiental, Salud, Telecomunicaciones, Transporte y otros, donde la libre competencia y los derechos del consumidor reaparecen. También se conecta con Delitos económicos, por los delitos de colusión, y con Banca, mercado de valores y fintech, por los créditos de consumo.
 
-Al terminarlo, quien estudia puede seguir un mismo hecho FICTICIO (una atención con daño) por tres caminos a la vez: el reclamo administrativo, la responsabilidad civil o por falta de servicio y la responsabilidad ética y penal, y ver dónde se cruzan.
+Al terminar, tendrás las dos mitades de esta regulación del mercado: la que cuida que existan competidores y la que cuida a la persona que compra.
 
 ## 🧰 Antes de empezar
 
-No se requiere formación en salud. Se explican los términos con ejemplos cotidianos. Es importante abordar con respeto los temas sensibles, como el final de la vida, la salud mental y los cadáveres. Si algo es difícil, avanza con pausas.
+No se requiere formación económica, aunque ayudan nociones de oferta y demanda. Un buen punto de partida es pensar en tu propia experiencia como consumidor: una promoción, una garantía, una compra en línea. Con esa experiencia, los conceptos se vuelven concretos.
 
-Al leer cada caso FICTICIO de atención de salud, separa tres planos: qué ocurrió en la consulta, qué debía hacerse y quién responde según el prestador sea público o privado. Las normas sanitarias se actualizan; cada regla concreta se verifica en la norma vigente y en el sitio del Ministerio de Salud y de la Superintendencia de Salud.
+Un hábito que rinde: ante cada conducta, pregunta qué daño produce, a quién, y qué organismo actúa. Los montos de multas, los plazos y las reglas de procedimiento se verifican en la norma vigente y en los sitios de la Fiscalía Nacional Económica y del Servicio Nacional del Consumidor. Los casos son FICTICIOS.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-61-01"></a>
-- **61-01 · Derecho a la salud en la Constitución y sistema público y privado** — Explica cómo la Constitución reconoce el derecho a la salud y cómo conviven un sistema público y uno privado, y qué puede exigir la persona en cada uno. Sirve de mapa para el resto del módulo.  
-  <sub>[← 60-17](modulo-60.md#clase-60-17) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque F](../bloques/F/README.md) · [61-02 →](#clase-61-02)</sub>
+- **61-01 · Libre competencia: bien jurídico y principios** — Explica qué protege la libre competencia y qué principios guían su aplicación.  
+  <sub>[← 60-12](modulo-60.md#clase-60-12) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque E](../bloques/E/README.md) · [61-02 →](#clase-61-02)</sub>
 <a id="clase-61-02"></a>
-- **61-02 · Ministerio de Salud, Superintendencia de Salud y Fonasa** — Distingue tres instituciones: la que define las políticas de salud, la que fiscaliza a prestadores y aseguradoras, y el fondo que financia la atención del sistema público. Sirve para saber ante quién reclamar.  
-  <sub>[← 61-01](#clase-61-01) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque F](../bloques/F/README.md) · [61-03 →](#clase-61-03)</sub>
+- **61-02 · Mercado relevante y poder de mercado** — Presenta cómo se define el mercado en que compiten las empresas y qué significa tener poder en él.  
+  <sub>[← 61-01](#clase-61-01) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque E](../bloques/E/README.md) · [61-03 →](#clase-61-03)</sub>
 <a id="clase-61-03"></a>
-- **61-03 · Isapres y contrato de salud previsional** — Explica el contrato entre una persona y su aseguradora privada de salud: qué cubre, cómo puede cambiar su precio y cómo se reclama. Se estudia con un plan FICTICIO.  
-  <sub>[← 61-02](#clase-61-02) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque F](../bloques/F/README.md) · [61-04 →](#clase-61-04)</sub>
+- **61-03 · Colusión y carteles** — Describe los acuerdos entre competidores que dañan el mercado, como repartirse clientes o fijar precios, y por qué se sancionan.  
+  <sub>[← 61-02](#clase-61-02) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque E](../bloques/E/README.md) · [61-04 →](#clase-61-04)</sub>
 <a id="clase-61-04"></a>
-- **61-04 · Garantías explícitas en salud y protección financiera** — Enseña qué problemas de salud tienen una cobertura asegurada y cómo se limita el gasto que debe asumir la persona. Cada cobertura se verifica en la fuente oficial.  
-  <sub>[← 61-03](#clase-61-03) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque F](../bloques/F/README.md) · [61-05 →](#clase-61-05)</sub>
+- **61-04 · Abuso de posición dominante** — Explica cuándo una empresa con gran poder abusa de él y cómo se prueba esa conducta.  
+  <sub>[← 61-03](#clase-61-03) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque E](../bloques/E/README.md) · [61-05 →](#clase-61-05)</sub>
 <a id="clase-61-05"></a>
-- **61-05 · Ley de derechos y deberes de las personas en atención de salud** — Presenta los derechos y deberes de quien se atiende, como recibir información, trato digno y reserva de sus datos, y cómo exigirlos.  
-  <sub>[← 61-04](#clase-61-04) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque F](../bloques/F/README.md) · [61-06 →](#clase-61-06)</sub>
+- **61-05 · Prácticas verticales y restricciones** — Presenta los acuerdos entre empresas de distintos niveles de la cadena y cuándo pueden preocupar a la autoridad.  
+  <sub>[← 61-04](#clase-61-04) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque E](../bloques/E/README.md) · [61-06 →](#clase-61-06)</sub>
 <a id="clase-61-06"></a>
-- **61-06 · Consentimiento informado y ficha clínica** — Explica la autorización informada que da el paciente antes de un tratamiento y el registro clínico donde queda su historia, con quién puede acceder a él. Sirve para ver cómo se prueba lo ocurrido en una atención.  
-  <sub>[← 61-05](#clase-61-05) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque F](../bloques/F/README.md) · [61-07 →](#clase-61-07)</sub>
+- **61-06 · Control de operaciones de concentración** — Explica por qué se revisan ciertas fusiones y adquisiciones y qué consecuencias puede tener esa revisión.  
+  <sub>[← 61-05](#clase-61-05) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque E](../bloques/E/README.md) · [61-07 →](#clase-61-07)</sub>
 <a id="clase-61-07"></a>
-- **61-07 · Responsabilidad civil médica y falta de servicio sanitario** — Estudia cuándo un médico o un establecimiento debe indemnizar, qué es la falta de servicio en la atención pública y cómo se prueba el daño. Se trabaja con casos FICTICIO.  
-  <sub>[← 61-06](#clase-61-06) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque F](../bloques/F/README.md) · [61-08 →](#clase-61-08)</sub>
+- **61-07 · Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia** — Describe cómo se reparten el trabajo la autoridad que investiga y el tribunal especializado que resuelve.  
+  <sub>[← 61-06](#clase-61-06) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque E](../bloques/E/README.md) · [61-08 →](#clase-61-08)</sub>
 <a id="clase-61-08"></a>
-- **61-08 · Responsabilidad penal y ética profesional en salud** — Revisa cuándo un error clínico puede ser delito y cómo se relaciona con el reproche ético de los colegios profesionales. Distingue ambos caminos y sus consecuencias.  
-  <sub>[← 61-07](#clase-61-07) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque F](../bloques/F/README.md) · [61-09 →](#clase-61-09)</sub>
+- **61-08 · Delitos y sanciones por colusión** — Presenta las consecuencias penales y económicas de la colusión; las sanciones concretas se consultan en la fuente oficial.  
+  <sub>[← 61-07](#clase-61-07) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque E](../bloques/E/README.md) · [61-09 →](#clase-61-09)</sub>
 <a id="clase-61-09"></a>
-- **61-09 · Medicamentos, registro sanitario y fármacovigilancia** — Explica cómo un medicamento obtiene permiso para venderse y cómo se vigilan sus efectos adversos después. Sirve para ver quién responde ante un fármaco inseguro.  
-  <sub>[← 61-08](#clase-61-08) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque F](../bloques/F/README.md) · [61-10 →](#clase-61-10)</sub>
+- **61-09 · Ley de Protección de los Derechos del Consumidor: ámbito y derechos** — Explica a quién protege la ley de consumidores y qué derechos básicos entrega.  
+  <sub>[← 61-08](#clase-61-08) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque E](../bloques/E/README.md) · [61-10 →](#clase-61-10)</sub>
 <a id="clase-61-10"></a>
-- **61-10 · Farmacias y regulación de la venta de medicamentos** — Estudia qué debe cumplir una farmacia, desde su personal hasta la venta de medicamentos con receta, y qué fiscaliza la autoridad.  
-  <sub>[← 61-09](#clase-61-09) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque F](../bloques/F/README.md) · [61-11 →](#clase-61-11)</sub>
+- **61-10 · Contratos de adhesión y cláusulas abusivas** — Enseña cuándo una cláusula de un contrato redactado por el proveedor deja al consumidor en desventaja injusta.  
+  <sub>[← 61-09](#clase-61-09) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque E](../bloques/E/README.md) · [61-11 →](#clase-61-11)</sub>
 <a id="clase-61-11"></a>
-- **61-11 · Investigación científica con seres humanos y comités de ética** — Explica qué exige investigar con personas: consentimiento, protección frente al riesgo y revisión previa de un comité de ética. Sirve para ver quién autoriza un estudio.  
-  <sub>[← 61-10](#clase-61-10) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque F](../bloques/F/README.md) · [61-12 →](#clase-61-12)</sub>
+- **61-11 · Publicidad engañosa y deberes de información** — Describe qué es la publicidad engañosa y qué información deben dar los proveedores sobre el producto o el precio.  
+  <sub>[← 61-10](#clase-61-10) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque E](../bloques/E/README.md) · [61-12 →](#clase-61-12)</sub>
 <a id="clase-61-12"></a>
-- **61-12 · Donación y trasplante de órganos** — Presenta cómo se regula donar y recibir órganos, con ideas como el consentimiento y la prohibición de lucrar con ellos. Los detalles se verifican en la fuente oficial.  
-  <sub>[← 61-11](#clase-61-11) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque F](../bloques/F/README.md) · [61-13 →](#clase-61-13)</sub>
+- **61-12 · Garantía legal y derecho de retracto** — Presenta dos derechos del consumidor, la garantía por productos defectuosos y el retracto o arrepentimiento en ciertas compras.  
+  <sub>[← 61-11](#clase-61-11) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque E](../bloques/E/README.md) · [61-13 →](#clase-61-13)</sub>
 <a id="clase-61-13"></a>
-- **61-13 · Salud mental e internación involuntaria** — Estudia las situaciones en que una persona con un problema de salud mental es internada sin su voluntad y qué controles médicos y judiciales la protegen.  
-  <sub>[← 61-12](#clase-61-12) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque F](../bloques/F/README.md) · [61-14 →](#clase-61-14)</sub>
+- **61-13 · Servicio Nacional del Consumidor y procedimientos de defensa** — Explica cómo actúa el servicio de consumo y qué vías tiene una persona afectada para reclamar.  
+  <sub>[← 61-12](#clase-61-12) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque E](../bloques/E/README.md) · [61-14 →](#clase-61-14)</sub>
 <a id="clase-61-14"></a>
-- **61-14 · Bioética: inicio y final de la vida en el debate jurídico** — Presenta, sin tomar partido, los debates jurídicos sobre cuándo empieza la vida protegida y cómo se decide sobre el final de la vida.  
-  <sub>[← 61-13](#clase-61-13) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque F](../bloques/F/README.md) · [61-15 →](#clase-61-15)</sub>
+- **61-14 · Acciones colectivas y comercio electrónico** — Describe cómo se reclama en grupo y qué particularidades tiene el comercio por internet.  
+  <sub>[← 61-13](#clase-61-13) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque E](../bloques/E/README.md) · [61-15 →](#clase-61-15)</sub>
 <a id="clase-61-15"></a>
-- **61-15 · Comités de ética y tribunales de ética profesional en salud: sesiones y audiencias** — Entrena la participación en sesiones y audiencias de estos órganos: preparar los antecedentes, declarar y defender una posición ordenada. Se practica con un caso FICTICIO.  
-  <sub>[← 61-14](#clase-61-14) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque F](../bloques/F/README.md) · [61-16 →](#clase-61-16)</sub>
+- **61-15 · Protección de datos del consumidor y tratamiento comercial** — Explica cómo se tratan los datos de las personas consumidoras y qué límites tiene su uso comercial.  
+  <sub>[← 61-14](#clase-61-14) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque E](../bloques/E/README.md) · [61-16 →](#clase-61-16)</sub>
 <a id="clase-61-16"></a>
-- **61-16 · Código Sanitario y autoridad sanitaria: atribuciones, fiscalización y sumario sanitario** — Explica la ley que ordena el sector sanitario, las facultades de la autoridad sanitaria para inspeccionar y cómo es el sumario sanitario que puede terminar en una sanción.  
-  <sub>[← 61-15](#clase-61-15) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque F](../bloques/F/README.md) · [61-17 →](#clase-61-17)</sub>
+- **61-16 · Procedimiento de consumo ante los juzgados de policía local** — Detalla cómo se desarrolla un reclamo de consumo ante el juzgado de policía local, desde la denuncia hasta la sentencia.  
+  <sub>[← 61-15](#clase-61-15) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque E](../bloques/E/README.md) · [61-17 →](#clase-61-17)</sub>
 <a id="clase-61-17"></a>
-- **61-17 · Alertas y emergencias sanitarias: facultades de la autoridad sanitaria, cuarentenas y su control, frente a los estados de excepción** — Estudia qué puede ordenar la autoridad sanitaria en una emergencia, como una cuarentena, qué controles tiene y cómo se distingue de los estados de excepción constitucional.  
-  <sub>[← 61-16](#clase-61-16) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque F](../bloques/F/README.md) · [61-18 →](#clase-61-18)</sub>
+- **61-17 · Audiencia pública y vista de la causa ante el Tribunal de Defensa de la Libre Competencia** — Describe qué ocurre en la audiencia pública y en la vista de la causa ante el tribunal de competencia.  
+  <sub>[← 61-16](#clase-61-16) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque E](../bloques/E/README.md) · [61-18 →](#clase-61-18)</sub>
 <a id="clase-61-18"></a>
-- **61-18 · Regulación sanitaria del tabaco y del alcohol; prevención y tratamiento de las adicciones** — Revisa cómo se limitan el consumo y la publicidad del tabaco y del alcohol, y qué se hace para prevenir y tratar las adicciones.  
-  <sub>[← 61-17](#clase-61-17) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque F](../bloques/F/README.md) · [61-19 →](#clase-61-19)</sub>
+- **61-18 · Declaraciones y delación compensada ante la Fiscalía Nacional Económica** — Explica cómo se presta declaración ante la Fiscalía Nacional Económica y qué es la delación compensada para quien coopera.  
+  <sub>[← 61-17](#clase-61-17) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque E](../bloques/E/README.md) · [61-19 →](#clase-61-19)</sub>
 <a id="clase-61-19"></a>
-- **61-19 · Medicinas complementarias: qué está regulado, quién puede ejercerlas y límites de la publicidad** — Explica qué terapias complementarias están reguladas, quién puede ejercerlas legalmente y qué límites tiene anunciarlas.  
-  <sub>[← 61-18](#clase-61-18) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque F](../bloques/F/README.md) · [61-20 →](#clase-61-20)</sub>
+- **61-19 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 61-18](#clase-61-18) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque E](../bloques/E/README.md) · [61-20 →](#clase-61-20)</sub>
 <a id="clase-61-20"></a>
-- **61-20 · Cadáver, cementerios y servicios funerarios: régimen sanitario y derechos de los deudos** — Estudia el trato legal del cadáver, el funcionamiento de cementerios y servicios funerarios y los derechos de la familia en el duelo.  
-  <sub>[← 61-19](#clase-61-19) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque F](../bloques/F/README.md) · [61-21 →](#clase-61-21)</sub>
+- **61-20 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 61-19](#clase-61-19) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque E](../bloques/E/README.md) · [61-21 →](#clase-61-21)</sub>
 <a id="clase-61-21"></a>
-- **61-21 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 61-20](#clase-61-20) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque F](../bloques/F/README.md) · [61-22 →](#clase-61-22)</sub>
-<a id="clase-61-22"></a>
-- **61-22 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 61-21](#clase-61-21) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque F](../bloques/F/README.md) · [61-23 →](#clase-61-23)</sub>
-<a id="clase-61-23"></a>
-- **61-23 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 61-22](#clase-61-22) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque F](../bloques/F/README.md) · [62-01 →](modulo-62.md#clase-62-01)</sub>
+- **61-21 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 61-20](#clase-61-20) · [⬆ Módulo 61](modulo-61.md) · [📘 Bloque E](../bloques/E/README.md) · [62-01 →](modulo-62.md#clase-62-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Derecho a la salud y acceso
+### Mercado relevante
 
-No es lo mismo tener derecho a la salud que recibir cualquier prestación. El sistema reconoce garantías explícitas para ciertos problemas de salud, con acceso, oportunidad, calidad y protección financiera.
+Es el espacio de productos y zonas donde compiten las empresas. Sin definirlo, no se puede decir si una empresa tiene poder. Una panadería FICTICIA de pueblo no compite con una cadena nacional del mismo modo.
 
-### Consentimiento informado
+### Colusión
 
-La persona decide sobre su cuerpo con información suficiente. Para un procedimiento FICTICIO, el equipo debe explicar riesgos, alternativas y beneficios; firmar un papel sin explicar no basta.
+Es el acuerdo entre competidores para subir precios, repartirse mercado o coordinar ofertas. Se considera especialmente grave porque elimina la competencia que debía existir. La delación compensada incentiva que un participante lo revele.
 
-### Falta de servicio y responsabilidad médica
+### Abuso de posición dominante
 
-Cuando el daño ocurre en un servicio público, se habla de falta de servicio; en un servicio privado, de responsabilidad civil por culpa. Las vías de reclamo y los plazos de cada régimen se verifican en la fuente oficial al desarrollar la clase.
+Tener una posición fuerte no es ilícito; abusar de ella, sí. Por ejemplo, cobrar precios predatorios para sacar del mercado a un rival.
 
-### Farmacovigilancia
+### Cláusula abusiva
 
-Es el seguimiento de los efectos de los medicamentos una vez en el mercado. Permite detectar reacciones adversas que no se vieron en los ensayos.
+Es una cláusula de un contrato de adhesión que genera un desequilibrio injusto contra el consumidor. Puede quedar sin efecto aunque el consumidor haya firmado.
 
-### Autoridad sanitaria
+### Derecho de retracto y garantía legal
 
-Puede fiscalizar, sancionar y, en una emergencia, ordenar medidas como cuarentenas. Sus facultades son distintas de las de un estado de excepción y se controlan judicialmente.
+El retracto permite arrepentirse de ciertas compras a distancia dentro de un plazo; la garantía legal protege frente a productos defectuosos. Ambas tienen condiciones que se verifican en la norma.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que el consentimiento informado es solo una firma. | Es un proceso de información y decisión; el documento es su constancia. |
-| Pensar que toda complicación médica es mala praxis. | Hay riesgos propios del tratamiento; la responsabilidad requiere falta de diligencia. |
-| Confundir isapre con Fonasa. | Son sistemas distintos con reglas de contrato, financiamiento y garantías diferentes. |
-| Creer que las medicinas complementarias no tienen regulación. | Hay reglas sobre quién las ejerce y sobre su publicidad. |
-| Suponer que una internación involuntaria es una decisión libre del hospital. | Requiere control y garantías. |
-| Olvidar el derecho a acceder a la ficha clínica. | Tiene reglas de acceso y de reserva. |
+| Creer que tener mucha participación en un mercado es ilícito. | Lo ilícito es abusar de ella o coordinarse para restringir la competencia. |
+| Pensar que la publicidad exagerada siempre es legal. | La publicidad engañosa se sanciona y exige información veraz. |
+| Confundir consumidor con cualquier comprador. | La ley tiene un concepto específico de consumidor y proveedor. |
+| Asumir que un reclamo se resuelve igual en todos los casos. | Hay reclamos al proveedor, mediaciones, juicio en policía local y acciones colectivas. |
+| Creer que la FNE sanciona directamente. | Investiga y presenta el caso ante el tribunal especializado, que es quien decide. |
+| Olvidar los datos personales del consumidor. | Su tratamiento comercial tiene reglas y límites. |
 
 ## ✅ Al terminar podrás
 
-- Podrás explicar el derecho a la salud y cómo se organizan el sistema público y el privado.
-- Podrás distinguir las funciones del Ministerio, la Superintendencia y Fonasa.
-- Podrás explicar los derechos del paciente, el consentimiento informado y la ficha clínica.
-- Podrás distinguir responsabilidad civil médica y falta de servicio sanitario.
-- Podrás reconocer la regulación de medicamentos, farmacias e investigación con personas.
-- Podrás describir los marcos de trasplantes, salud mental y debates de bioética.
-- Podrás explicar las atribuciones de la autoridad sanitaria en fiscalización y emergencias.
+- Podrás explicar el bien jurídico de la libre competencia y definir un mercado relevante simple.
+- Podrás distinguir colusión, abuso de posición dominante y prácticas verticales.
+- Podrás explicar el control de concentraciones y la función de la FNE y del Tribunal.
+- Podrás describir la delación compensada y sus incentivos.
+- Podrás identificar derechos del consumidor, cláusulas abusivas y publicidad engañosa.
+- Podrás elegir la vía de reclamo de un consumidor: proveedor, SERNAC, policía local o acción colectiva.
+- Podrás preparar una audiencia o declaración en estos procedimientos con un caso FICTICIO.
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia primero el sistema, luego la relación con pacientes, después las áreas especiales y por último la autoridad sanitaria. Para cada tema, arma una ficha con derecho, deber, responsable y vía de reclamo. Con un caso FICTICIO de una atención con daño, recorre las posibles responsabilidades.
+Estudia primero libre competencia, luego consumo. En cada parte, arma un cuadro de conducta, daño, organismo y vía. Después aplica el cuadro a un caso FICTICIO que mezcle ambos mundos, como un acuerdo de precios en una cadena de farmacias y sus efectos sobre las personas compradoras.
 
-En el laboratorio adversarial prueba las confusiones típicas de este módulo: tratar a Fonasa y a las isapres como si fueran lo mismo, o llamar mala praxis a cualquier mal resultado. Recuerda que una IA no es fuente sobre tratamientos ni sobre derechos del paciente, y contrasta con el texto oficial cualquier afirmación suya. Cierra con la evaluación aplicada y la integración.
+En el laboratorio adversarial te darán un caso FICTICIO con dos conductas parecidas, una colusión y una promoción engañosa, para que no las mezcles: nombra para cada una el daño, el organismo y la vía. Luego resuelve la evaluación aplicada y la integración, y comprueba en la fuente oficial montos, plazos y procedimientos; no uses un resumen de IA como fuente.
 
 ## 🏛️ Fuentes del módulo
 
@@ -181,22 +173,21 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Sanitario, normas sobre derechos del paciente, medicamentos y trasplantes en su texto vigente. Sirve para citarlas con jurisdicción, número y fecha de consulta. |
-| [Superintendencia de Salud](https://www.supersalud.gob.cl) | Contratos de salud previsional, garantías explícitas y reclamos de usuarios contra isapres y prestadores. |
-| [Servicio Médico Legal](https://www.sml.gob.cl) | Peritajes médico-legales y de salud mental que pueden ordenarse en casos de responsabilidad médica. |
-| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Estándares de derechos humanos sobre el derecho a la salud y la situación de grupos vulnerables. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Fallos sobre responsabilidad médica y falta de servicio sanitario, identificados por tribunal, rol y fecha. |
-| [Ministerio de Salud](https://www.minsal.cl) | Portada del ministerio de salud; punto de partida para regulación sanitaria, farmacia y bioética. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas de libre competencia y de protección del consumidor, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta. |
+| [Fiscalía Nacional Económica](https://www.fne.gob.cl) | Casos, guías y criterios de libre competencia. |
+| [Tribunal de Defensa de la Libre Competencia](https://www.tdlc.cl) | Sentencias y audiencias del tribunal que decide los casos de libre competencia. |
+| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Derechos del consumidor y procedimientos de reclamo. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones de juzgados de policía local y de cortes en causas de consumo, que se citan con tribunal, rol y fecha. |
+| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Transparencia y acceso a la información pública; qué organismo vela por los datos personales del consumidor se verifica en la fuente oficial al desarrollar la clase. |
 
 ## 🔗 Dónde encaja
 
-Este módulo pertenece al [bloque F](../bloques/F/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+Este módulo pertenece al [bloque E](../bloques/E/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 14 · Derecho administrativo general](modulo-14.md)
-- [Módulo 15 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-15.md)
-- [Módulo 31 · Ley penal y teoría del delito](modulo-31.md)
+- [Módulo 22 · Obligaciones](modulo-22.md)
+- [Módulo 56 · Derecho tributario](modulo-56.md)
 
 ## 📚 Clases
 
@@ -204,80 +195,72 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 61-01 | Derecho a la salud en la Constitución y sistema público y privado | contenido | planificada |
-| 61-02 | Ministerio de Salud, Superintendencia de Salud y Fonasa | contenido | planificada |
-| 61-03 | Isapres y contrato de salud previsional | contenido | planificada |
-| 61-04 | Garantías explícitas en salud y protección financiera | contenido | planificada |
-| 61-05 | Ley de derechos y deberes de las personas en atención de salud | contenido | planificada |
-| 61-06 | Consentimiento informado y ficha clínica | contenido | planificada |
-| 61-07 | Responsabilidad civil médica y falta de servicio sanitario | contenido | planificada |
-| 61-08 | Responsabilidad penal y ética profesional en salud | contenido | planificada |
-| 61-09 | Medicamentos, registro sanitario y fármacovigilancia | contenido | planificada |
-| 61-10 | Farmacias y regulación de la venta de medicamentos | contenido | planificada |
-| 61-11 | Investigación científica con seres humanos y comités de ética | contenido | planificada |
-| 61-12 | Donación y trasplante de órganos | contenido | planificada |
-| 61-13 | Salud mental e internación involuntaria | contenido | planificada |
-| 61-14 | Bioética: inicio y final de la vida en el debate jurídico | contenido | planificada |
-| 61-15 | Comités de ética y tribunales de ética profesional en salud: sesiones y audiencias | contenido | planificada |
-| 61-16 | Código Sanitario y autoridad sanitaria: atribuciones, fiscalización y sumario sanitario | contenido | planificada |
-| 61-17 | Alertas y emergencias sanitarias: facultades de la autoridad sanitaria, cuarentenas y su control, frente a los estados de excepción | contenido | planificada |
-| 61-18 | Regulación sanitaria del tabaco y del alcohol; prevención y tratamiento de las adicciones | contenido | planificada |
-| 61-19 | Medicinas complementarias: qué está regulado, quién puede ejercerlas y límites de la publicidad | contenido | planificada |
-| 61-20 | Cadáver, cementerios y servicios funerarios: régimen sanitario y derechos de los deudos | contenido | planificada |
-| 61-21 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 61-22 | Evaluación aplicada | cierre | planificada |
-| 61-23 | Integración y control de vigencia | cierre | planificada |
+| 61-01 | Libre competencia: bien jurídico y principios | contenido | planificada |
+| 61-02 | Mercado relevante y poder de mercado | contenido | planificada |
+| 61-03 | Colusión y carteles | contenido | planificada |
+| 61-04 | Abuso de posición dominante | contenido | planificada |
+| 61-05 | Prácticas verticales y restricciones | contenido | planificada |
+| 61-06 | Control de operaciones de concentración | contenido | planificada |
+| 61-07 | Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia | contenido | planificada |
+| 61-08 | Delitos y sanciones por colusión | contenido | planificada |
+| 61-09 | Ley de Protección de los Derechos del Consumidor: ámbito y derechos | contenido | planificada |
+| 61-10 | Contratos de adhesión y cláusulas abusivas | contenido | planificada |
+| 61-11 | Publicidad engañosa y deberes de información | contenido | planificada |
+| 61-12 | Garantía legal y derecho de retracto | contenido | planificada |
+| 61-13 | Servicio Nacional del Consumidor y procedimientos de defensa | contenido | planificada |
+| 61-14 | Acciones colectivas y comercio electrónico | contenido | planificada |
+| 61-15 | Protección de datos del consumidor y tratamiento comercial | contenido | planificada |
+| 61-16 | Procedimiento de consumo ante los juzgados de policía local | contenido | planificada |
+| 61-17 | Audiencia pública y vista de la causa ante el Tribunal de Defensa de la Libre Competencia | contenido | planificada |
+| 61-18 | Declaraciones y delación compensada ante la Fiscalía Nacional Económica | contenido | planificada |
+| 61-19 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 61-20 | Evaluación aplicada | cierre | planificada |
+| 61-21 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-36 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
+25 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
 
-- **[acreditación de prestadores](../../docs/glosarios/letra-a.md):** Certificación de que un centro de salud cumple estándares de calidad.
-- **[alta médica](../../docs/glosarios/letra-a.md):** Autorización del médico para que el paciente deje el hospital.
-- **[autorización sanitaria](../../docs/glosarios/letra-a.md):** Permiso que da la autoridad de salud para funcionar a locales y establecimientos.
-- **[cementerio](../../docs/glosarios/letra-c.md):** Lugar autorizado para sepultar cadáveres, sujeto a normas sanitarias.
-- **[comité ético científico](../../docs/glosarios/letra-c.md):** Grupo que revisa si una investigación con personas es ética.
-- **[consentimiento informado](../../docs/glosarios/letra-c.md):** Es la autorización que da un paciente luego de que le explican en qué consiste un tratamiento y sus riesgos.
-- **[cotización de salud](../../docs/glosarios/letra-c.md):** Parte del sueldo que se destina a financiar la salud del trabajador.
-- **[cuidados paliativos](../../docs/glosarios/letra-c.md):** Atención para aliviar el dolor y mejorar la calidad de vida de enfermos graves.
-- **[directriz anticipada](../../docs/glosarios/letra-d.md):** Instrucciones que alguien deja para su tratamiento si no puede decidir después.
-- **[donante de órganos](../../docs/glosarios/letra-d.md):** Persona que permite que sus órganos se usen para salvar a otros.
-- **[emergencia sanitaria](../../docs/glosarios/letra-e.md):** Situación grave de salud pública en que la autoridad puede tomar medidas excepcionales.
-- **[ensayo clínico](../../docs/glosarios/letra-e.md):** Estudio con personas para ver si un tratamiento funciona y es seguro.
-- **[eutanasia](../../docs/glosarios/letra-e.md):** Poner fin a la vida de una persona enferma para evitar su sufrimiento.
-- **[falta de servicio sanitario](../../docs/glosarios/letra-f.md):** Es cuando un hospital público atiende mal o tarde, y por eso causa un daño a un paciente.
-- **[farmacovigilancia](../../docs/glosarios/letra-f.md):** Vigilancia de los efectos no deseados de los medicamentos.
-- **[ficha clínica](../../docs/glosarios/letra-f.md):** Es el registro donde se anotan los datos de salud y tratamientos de un paciente.
-- **[Fonasa](../../docs/glosarios/letra-f.md):** Es el seguro público de salud en Chile.
-- **[garantías explícitas en salud](../../docs/glosarios/letra-g.md):** Es un conjunto de enfermedades con acceso, plazos y costos garantizados por ley.
-- **[historia clínica](../../docs/glosarios/letra-h.md):** Registro de la atención y evolución de un paciente.
-- **[internación involuntaria](../../docs/glosarios/letra-i.md):** Hospitalización psiquiátrica que se hace sin que la persona la acepte.
-- **[interrupción del embarazo](../../docs/glosarios/letra-i.md):** Término voluntario de un embarazo en las situaciones que la ley permite.
-- **[Isapre](../../docs/glosarios/letra-i.md):** Es una empresa privada de salud donde las personas pueden afiliarse y pagar su plan.
-- **[lex artis](../../docs/glosarios/letra-l.md):** Reglas y buenas prácticas de una profesión, como la medicina.
-- **[muerte encefálica](../../docs/glosarios/letra-m.md):** Pérdida total y definitiva de funciones del cerebro.
-- **[negligencia médica](../../docs/glosarios/letra-n.md):** Error o descuido grave de un profesional de la salud que daña al paciente.
-- **[obligación de medios](../../docs/glosarios/letra-o.md):** Compromiso de hacer lo posible, sin garantizar un resultado.
-- **[prestador de salud](../../docs/glosarios/letra-p.md):** Hospital, clínica, consultorio o profesional que entrega atención médica.
-- **[receta médica](../../docs/glosarios/letra-r.md):** Documento donde el médico indica un medicamento.
-- **[registro sanitario](../../docs/glosarios/letra-r.md):** Autorización para vender un medicamento o alimento.
-- **[secreto profesional médico](../../docs/glosarios/letra-s.md):** Deber del médico de no revelar lo que sabe de su paciente.
-- **[seguro de salud](../../docs/glosarios/letra-s.md):** Sistema que cubre parte de los gastos médicos de una persona.
-- **[servicios funerarios](../../docs/glosarios/letra-s.md):** Servicios que se contratan para velar, trasladar y sepultar o cremar a una persona fallecida.
-- **[sumario sanitario](../../docs/glosarios/letra-s.md):** Investigación de la autoridad de salud ante una infracción.
-- **[Superintendencia de Salud](../../docs/glosarios/letra-s.md):** Es el organismo que supervisa a las isapres, al Fonasa y a los prestadores de salud.
-- **[trasplante](../../docs/glosarios/letra-t.md):** Cirugía en que un órgano sano reemplaza a uno enfermo.
-- **[urgencia vital](../../docs/glosarios/letra-u.md):** Situación en que una persona puede morir o quedar con grave daño si no la atienden de inmediato.
+- **[abuso de posición dominante](../../docs/glosarios/letra-a.md):** Que una empresa muy poderosa use su fuerza para perjudicar a competidores.
+- **[acción colectiva de consumo](../../docs/glosarios/letra-a.md):** Demanda que defiende los intereses de muchos consumidores afectados por una misma situación.
+- **[asimetría de información](../../docs/glosarios/letra-a.md):** Cuando una parte sabe más que la otra en un negocio.
+- **[barrera de entrada](../../docs/glosarios/letra-b.md):** Obstáculo que dificulta que nuevas empresas ingresen a un mercado.
+- **[cartel](../../docs/glosarios/letra-c.md):** Acuerdo entre empresas competidoras para no competir, como fijar precios.
+- **[cláusula abusiva](../../docs/glosarios/letra-c.md):** Cláusula injusta puesta por la empresa que daña al consumidor.
+- **[colusión](../../docs/glosarios/letra-c.md):** Acuerdo secreto entre competidores para no competir.
+- **[comercio electrónico](../../docs/glosarios/letra-c.md):** Compra y venta de bienes o servicios por internet.
+- **[contrato de adhesión](../../docs/glosarios/letra-c.md):** Contrato con cláusulas fijadas por una parte, que la otra solo acepta o rechaza.
+- **[costo total del crédito](../../docs/glosarios/letra-c.md):** Valor total que cuesta un préstamo, sumando intereses y otros cargos.
+- **[crédito de consumo](../../docs/glosarios/letra-c.md):** Préstamo que una persona pide para gastos personales, no para su negocio.
+- **[derecho a un medio ambiente libre de contaminación](../../docs/glosarios/letra-d.md):** El derecho a vivir en un entorno limpio y sano.
+- **[Fiscalía Nacional Económica](../../docs/glosarios/letra-f.md):** Organismo que investiga y acusa atentados contra la libre competencia.
+- **[garantía legal del consumidor](../../docs/glosarios/letra-g.md):** Derecho a reparación, cambio o devolución cuando un producto nuevo viene defectuoso.
+- **[integración horizontal](../../docs/glosarios/letra-i.md):** Unión de empresas que compiten en el mismo mercado.
+- **[integración vertical](../../docs/glosarios/letra-i.md):** Unión de empresas de distintos niveles de la cadena, como proveedor y distribuidor.
+- **[juzgado de policía local](../../docs/glosarios/letra-j.md):** Tribunal local que conoce infracciones menores y los reclamos de consumidores.
+- **[libre competencia](../../docs/glosarios/letra-l.md):** Que las empresas compitan sin trampas, en beneficio de los consumidores.
+- **[mercado relevante](../../docs/glosarios/letra-m.md):** Ámbito de productos y zona geográfica donde compiten las empresas.
+- **[posición dominante](../../docs/glosarios/letra-p.md):** Situación de una empresa tan fuerte que puede actuar sin depender de sus competidores.
+- **[regulación económica](../../docs/glosarios/letra-r.md):** Reglas del Estado para controlar precios, calidad o acceso en ciertos mercados.
+- **[retracto](../../docs/glosarios/letra-r.md):** Derecho de arrepentirse de una compra dentro de un plazo y devolver el producto.
+- **[Servicio Nacional del Consumidor](../../docs/glosarios/letra-s.md):** Organismo del Estado que defiende los derechos de quienes compran o usan servicios.
+- **[tarjeta de crédito](../../docs/glosarios/letra-t.md):** Tarjeta que permite comprar hoy y pagar después, con un límite de crédito.
+- **[Tribunal de Defensa de la Libre Competencia](../../docs/glosarios/letra-t.md):** Tribunal especial que decide casos de prácticas que dañan la competencia.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 61-21. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 61-22, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 61-19. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 61-20, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Sanitario](../../rutas/sanitario.md)
+- [Corporativo y M&A](../../rutas/corporativo.md)
+- [Financiero y fintech](../../rutas/financiero.md)
+- [Políticas públicas y análisis económico](../../rutas/politicas-publicas.md)
+- [Juez de policía local](../../rutas/juez-policia-local.md)
+- [Abogado interno de empresa](../../rutas/abogado-in-house.md)
+- [Abogado de superintendencias y reguladores](../../rutas/regulador-sectorial.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

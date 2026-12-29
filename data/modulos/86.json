@@ -1,89 +1,89 @@
 {
- "de_que_trata": "Este módulo estudia cómo el Derecho reconoce y protege a los pueblos indígenas. Parte por el reconocimiento legal de los pueblos originarios y, si corresponde, su reconocimiento constitucional (el estado vigente se verifica en la fuente oficial al desarrollar la clase), el convenio de la Organización Internacional del Trabajo sobre pueblos indígenas, la declaración de las Naciones Unidas y la jurisprudencia interamericana, que dan el marco de derechos.\n\nLuego baja a la institucionalidad en Chile, con la Corporación Nacional de Desarrollo Indígena, las tierras indígenas, las comunidades y su protección registral, y las aguas y territorios. Se detiene en un derecho central: la consulta previa, libre e informada, con su contenido y procedimiento. Se estudian el derecho propio y la costumbre indígena como fuente, el pluralismo jurídico y la jurisdicción indígena en perspectiva comparada, la interculturalidad en la justicia penal y de familia y los peritajes culturales e informes antropológicos.\n\nUna clase final trata el régimen jurídico especial de Rapa Nui y los derechos del pueblo rapanui. El objetivo es entender que no se trata solo de un grupo con derechos individuales, sino de pueblos con derechos colectivos sobre su cultura, su territorio y su forma de decidir. Se evita el lenguaje condescendiente y se cita siempre fuente oficial.",
- "por_que_aqui": "Este módulo viene después del de derecho electoral, del que retoma la participación política, y entronca con los módulos de derechos humanos del sistema universal y del interamericano, que dieron los estándares sobre pueblos indígenas. Es un caso en que los tratados internacionales cambian la práctica interna.\n\nDa por sabidos los principios constitucionales, la propiedad, la organización del Estado y las nociones de debido proceso. No exige conocimientos de antropología.\n\nHabilita el estudio de módulos vecinos como el de pesca y recursos del mar, por los espacios costeros marinos de pueblos originarios, el de género y no discriminación, y el de sociología jurídica. Se coloca aquí para que las ideas de interculturalidad y de derechos colectivos se vean con herramientas ya adquiridas.",
- "antes_de_empezar": "Conviene tener una idea de qué son los derechos colectivos frente a los individuales, y del funcionamiento de un registro de propiedad. No se necesita conocer culturas particulares; el módulo trabaja con ejemplos FICTICIOS y remite a las fuentes oficiales.\n\nHábitos propios: no generalizar sobre «los indígenas» como si fueran uno; cada pueblo tiene historia, lengua e instituciones propias. Usa las denominaciones oficiales y respeta las formas en que cada pueblo se nombra.\n\nTodo dato sobre reconocimiento, tierras, aguas o consulta se verifica en la fuente oficial al desarrollar la clase. No se cita norma por número ni se afirman hechos que no se puedan comprobar.",
+ "de_que_trata": "Este módulo estudia la justicia desde sus fallas. Enseña un método para analizar casos históricos de manera crítica, sin quedarse en el relato, y se pregunta por qué ocurren los errores judiciales: pruebas defectuosas, reconocimientos equivocados, confesiones falsas, ciencia dudosa, presión pública, mala defensa o sesgos de quienes deciden.\n\nSe revisan los mecanismos que permiten corregir un error, como la revisión de sentencias de condenas erróneas, y la responsabilidad del Estado por error judicial. Se estudian juicios históricos y su impacto institucional, las crisis de confianza que producen y las reformas procesales motivadas por casos emblemáticos. La idea es entender cómo un hecho aislado puede llevar a cambios profundos en las reglas.\n\nEl módulo termina con lecciones de prevención y buenas prácticas, cómo reducir errores con mejores procedimientos de reconocimiento, control de pruebas periciales, defensa efectiva y transparencia. Los casos que se usan son FICTICIOS o descritos de manera general, sin datos personales ni expedientes reales; toda referencia a hechos históricos reales se verifica en fuente oficial. Se busca formar criterio, no escandalizar: aprender de los errores para ejercer con más cuidado.",
+ "por_que_aqui": "Este módulo viene después de prueba, ética y tecnología, porque necesita sus herramientas: para entender un error judicial hay que saber qué es una prueba pericial, cómo se valora un testimonio y qué deberes tiene cada profesional. Es una mirada de síntesis y de crítica dentro del bloque de práctica profesional.\n\nDa por sabidos los conceptos de debido proceso, prueba ilícita, valoración y recursos. No exige conocimientos de historia, aunque las clases dan el contexto necesario.\n\nHabilita los módulos de clínica jurídica y proyecto final, donde se aplican las lecciones de prevención, y el módulo de estadística, que profundiza en los errores de razonamiento sobre probabilidades. También conversa con el de sociología jurídica, que estudia la confianza en las instituciones.",
+ "antes_de_empezar": "Conviene tener ánimo de análisis más que de juicio moral. Estudiar errores no significa buscar culpables, sino identificar factores que se repiten y que pueden evitarse. Se espera una actitud respetuosa hacia las personas afectadas.\n\nHábitos propios: ante cada caso, escribe una línea de tiempo y marca en qué momento pudo corregirse el error; clasifica las causas (prueba, procedimiento, decisión, defensa); y separa hechos comprobados de interpretaciones. Todo caso usado en las clases es FICTICIO o presentado en términos generales.\n\nCuando se mencione una reforma o una cifra, se verifica en la fuente oficial al desarrollar la clase; no se citan datos de memoria.",
  "conceptos_clave": [
   {
-   "titulo": "Derechos colectivos",
-   "texto": "Son derechos que pertenecen al pueblo como grupo, por ejemplo sobre su cultura o su territorio. No se reducen a la suma de derechos individuales."
+   "titulo": "Error judicial",
+   "texto": "Es una decisión que condena o absuelve de modo equivocado por fallas de prueba, de procedimiento o de razonamiento. Ejemplo FICTICIO: se condena a una persona por un reconocimiento hecho en malas condiciones."
   },
   {
-   "titulo": "Consulta previa, libre e informada",
-   "texto": "Es el deber del Estado de consultar a los pueblos antes de adoptar medidas que los afecten directamente. Ejemplo FICTICIO: antes de un proyecto en un territorio, se abre un proceso de diálogo de buena fe."
+   "titulo": "Revisión de sentencias",
+   "texto": "Es el mecanismo excepcional para reabrir una condena cuando aparecen hechos nuevos o se demuestra un error grave."
   },
   {
-   "titulo": "Pluralismo jurídico",
-   "texto": "Es la coexistencia de más de un orden normativo en un territorio, por ejemplo el derecho estatal y el derecho propio de un pueblo."
+   "titulo": "Confesión falsa",
+   "texto": "Es una confesión que no refleja los hechos, producto de presión, engaño o vulnerabilidad. Por eso se exigen garantías al tomar declaraciones."
   },
   {
-   "titulo": "Peritaje cultural",
-   "texto": "Es un informe que explica al tribunal prácticas y significados de una cultura para entender una conducta o un conflicto."
+   "titulo": "Ciencia dudosa",
+   "texto": "Son métodos periciales sin base científica sólida que se presentan con falsa certeza. Se combate exigiendo validez y tasas de error."
   },
   {
-   "titulo": "Régimen especial de Rapa Nui",
-   "texto": "Es un estatuto propio para el territorio y el pueblo rapanui, con reglas particulares sobre tierras, migración y gobierno."
+   "titulo": "Reforma motivada por un caso",
+   "texto": "Una crisis puede llevar a cambiar leyes y prácticas. El análisis pregunta si el cambio corrigió la causa del problema o solo respondió a la presión."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Tratar a los pueblos indígenas como un solo grupo homogéneo.",
-   "correccion": "Cada pueblo tiene instituciones y derechos propios."
+   "error": "Culpar a una sola persona de un error colectivo.",
+   "correccion": "Los errores suelen tener varias causas encadenadas."
   },
   {
-   "error": "Creer que la consulta es solo informar.",
-   "correccion": "Debe ser de buena fe, con la finalidad de llegar a acuerdo o consentimiento, según el caso."
+   "error": "Creer que un buen testigo no se equivoca.",
+   "correccion": "El reconocimiento y la memoria son falibles; se exigen procedimientos que reduzcan los errores."
   },
   {
-   "error": "Pensar que la costumbre indígena siempre prevalece sobre la ley estatal.",
-   "correccion": "Se estudia en qué casos se reconoce y con qué límites."
+   "error": "Aceptar una pericia por la autoridad del perito.",
+   "correccion": "Se evalúa el método, la validez y el margen de error."
   },
   {
-   "error": "Confundir la protección registral con la propiedad común.",
-   "correccion": "Hay reglas especiales de inscripción y de uso de tierras indígenas."
+   "error": "Reformar solo por impulso mediático.",
+   "correccion": "Una reforma necesita diagnóstico y evaluación; la clase muestra cómo analizar su efecto."
   },
   {
-   "error": "Aplicar normas de derecho penal sin considerar la interculturalidad.",
-   "correccion": "Se evalúan aspectos culturales y peritajes."
+   "error": "Confundir revisión de sentencia con una tercera instancia.",
+   "correccion": "Es un recurso excepcional con causales específicas, que se verifican en la fuente."
   },
   {
-   "error": "Citar jurisprudencia interamericana sin comprobar el caso.",
-   "correccion": "Se identifica el caso en la fuente oficial de la Corte."
+   "error": "Usar casos reales sin verificar fuentes oficiales.",
+   "correccion": "Se trabaja con casos FICTICIOS o con hechos verificables en sitios institucionales."
   }
  ],
  "al_terminar": [
-  "explicarás cómo se reconocen los pueblos originarios en el Derecho chileno y verificarás su estado vigente en la fuente oficial",
-  "aplicarás los estándares del convenio de la Organización Internacional del Trabajo y de la declaración de la ONU",
-  "distinguirás tierras, aguas y territorios en el régimen indígena",
-  "describirás el procedimiento de consulta previa y sus requisitos",
-  "reconocerás el valor del derecho propio y de los peritajes culturales",
-  "entenderás el régimen especial de Rapa Nui",
-  "argumentarás con respeto y con fuentes verificadas"
+  "analizarás un caso de error judicial con un método ordenado",
+  "distinguirás las causas principales de un error judicial",
+  "explicarás cómo funciona la revisión de sentencias",
+  "evaluarás críticamente la prueba pericial y los reconocimientos",
+  "reconocerás cómo los casos emblemáticos impulsan reformas",
+  "explicarás la responsabilidad del Estado por error judicial",
+  "propondrás medidas de prevención y buenas prácticas"
  ],
- "como_estudiar": "Empieza por el marco nacional e internacional, sigue con tierras y aguas, y luego con consulta, derecho propio y justicia intercultural. Arma un mapa conceptual que relacione derechos colectivos, instituciones y procedimientos.\n\nEn un caso FICTICIO de conflicto por tierras, escribe una lista de preguntas para saber qué normas y qué fuentes consultar. En el laboratorio adversarial revisa una respuesta de IA sobre la consulta previa y contrástala con la fuente. La evaluación aplicada pide diseñar un esquema de consulta respetuoso. Al cierre, anota qué normas debes verificar por vigencia.",
+ "como_estudiar": "Estudia el método de casos en la primera clase y aplícalo a cada una de las siguientes. Para cada caso FICTICIO haz una ficha: hechos, decisión, error, causas, medidas posibles. Al final del módulo, compara tus fichas para detectar patrones.\n\nEn el laboratorio adversarial toma una narración de IA sobre un caso histórico y verifica cada dato en fuente oficial; verás cuánto se adorna. La evaluación aplicada pide diseñar un procedimiento de prevención para un tipo de error (reconocimiento o pericia). Anota al cierre las fuentes que debas volver a consultar.",
  "fuentes": [
   {
-   "nombre": "Corporación Nacional de Desarrollo Indígena",
-   "descripcion": "Institucionalidad, tierras y aguas indígenas",
-   "url": "https://www.conadi.gob.cl"
+   "nombre": "Poder Judicial",
+   "descripcion": "Sentencias y organización de la justicia",
+   "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Corte Interamericana de Derechos Humanos",
-   "descripcion": "Jurisprudencia sobre pueblos indígenas",
-   "url": "https://www.corteidh.or.cr"
+   "nombre": "Defensoría Penal Pública",
+   "descripcion": "Defensa y casos de condenas erróneas",
+   "url": "https://www.dpp.cl"
   },
   {
-   "nombre": "Organización Internacional del Trabajo",
-   "descripcion": "Normas internacionales sobre pueblos indígenas",
-   "url": "https://normlex.ilo.org"
+   "nombre": "Servicio Médico Legal",
+   "descripcion": "Pericias médicas y forenses",
+   "url": "https://www.sml.gob.cl"
   },
   {
-   "nombre": "Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos",
-   "descripcion": "Declaración de la ONU y mecanismos",
-   "url": "https://www.ohchr.org"
+   "nombre": "Instituto Nacional de Derechos Humanos",
+   "descripcion": "Garantías de las personas en el proceso",
+   "url": "https://www.indh.cl"
   },
   {
    "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Textos vigentes de normas sobre pueblos indígenas",
+   "descripcion": "Historia de las reformas procesales",
    "url": "https://www.bcn.cl"
   }
  ]

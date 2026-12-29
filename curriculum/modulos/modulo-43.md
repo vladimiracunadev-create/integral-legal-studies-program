@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 43 · Ciberdelitos, OSINT y forensia digital
+# Módulo 43 · Psicología jurídica, victimología y criminología
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,167 +16,149 @@
 
 ![Módulo 43](../../assets/modulos/modulo-43.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 24 clases (21 de contenido y 3 de cierre) · Clases 43-01–43-24 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 18 clases (15 de contenido y 3 de cierre) · Clases 43-01–43-18 · Jurisdicción principal: Chile
 
 [← Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 44 →](modulo-44.md)
 
 ## 🎯 Objetivo
 
-Abordar la criminalidad informática y las técnicas de investigación y prueba digital.
+Integrar los aportes de la psicología, la victimología y la criminología a la comprensión del delito.
 
 ## 📖 De qué trata
 
-Estudia los ciberdelitos, la evidencia digital y las fuentes abiertas: tipos penales informáticos, forensia, admisibilidad de la prueba electrónica, cooperación internacional y límites de protección de datos. Sirve para entender cómo se investigan delitos en el entorno digital.
+Reúne criminología, victimología y psicología jurídica: teorías sobre el delito, prevención, estadística, victimización, memoria y testimonio, peritajes psicológicos y reinserción. Sirve para comprender el delito y a las personas involucradas más allá de la norma.
 
-Este módulo lleva el Derecho penal y la prueba al entorno digital. Parte con el concepto y la clasificación de la delincuencia informática, la normativa chilena y los delitos más conocidos: acceso ilícito, sabotaje, fraude informático, suplantación de identidad, interceptación, espionaje, ransomware, extorsión digital y delitos sexuales en línea. Se suman figuras actuales, como los delitos con inteligencia artificial, la difusión no consentida de imágenes íntimas y el hostigamiento en línea.
+Este módulo mira el delito desde ciencias que no son el Derecho, para entender mejor lo que el Derecho regula. Empieza por la criminología: qué estudia, con qué métodos y cuáles son sus grandes escuelas y teorías, desde las que buscan causas hasta la criminología crítica y la política criminal. Sigue con la estadística criminal y la cifra negra, que recuerda que lo registrado no es todo lo ocurrido, y con la prevención del delito y la seguridad ciudadana.
 
-La segunda parte se centra en la prueba. Explica qué es evidencia digital, cuándo es admisible, cómo se adquiere y se preserva y qué se analiza en dispositivos móviles y redes. Presenta el OSINT, es decir, investigación en fuentes abiertas, con su metodología y, sobre todo, con sus límites éticos y legales.
+La segunda parte se centra en las personas. La victimología estudia a las víctimas y sus tipologías; la victimización secundaria muestra cómo el propio proceso puede dañar. La psicología del testimonio y la memoria explica por qué un relato sincero puede ser inexacto, y los peritajes psicológicos y psiquiátricos muestran qué pueden aportar al juicio, incluida la imputabilidad y la salud mental.
 
-La tercera parte trata de cooperación y garantías: el Convenio de Budapest, la conservación de datos de tráfico, los requerimientos a plataformas extranjeras, las redes de cooperación 24/7, la protección de datos personales y el uso de software de análisis de vínculos. Cierra con el fraude con tarjetas y transferencias, que se distingue del fraude informático.
+La tercera parte trata temas aplicados: credibilidad del relato y declaración de menores, perfilación criminal y sus límites, violencia intrafamiliar y de género, reinserción social y desistimiento. Cierra con la justicia restaurativa, que propone encuentros, círculos y mediación como complemento al proceso penal.
 
-Quien estudia el módulo aprende a analizar un caso digital FICTICIO sin confundir tecnología con derecho, y sin sacrificar garantías por velocidad.
+El lector sale con herramientas para discutir con datos y conceptos, no solo con intuiciones.
 
 ![Recorrido de las clases del módulo 43](../../assets/modulos/modulo-43-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-El módulo requiere Proceso penal, para saber cómo se autoriza una diligencia, y Criminalística y cadena de custodia, porque la evidencia digital sigue la misma lógica de preservación aunque cambie el soporte. Por eso viene después de ambos y se ubica en la parte final del bloque penal.
+El módulo se apoya en Ley penal y teoría del delito: sin saber qué es la imputabilidad o la culpabilidad, el análisis de la salud mental en el proceso no se entiende. Por eso su único prerrequisito es ese módulo y puede estudiarse junto con el módulo de Medicina legal y ciencias forenses, que también trata peritajes.
 
-Se vincula con Delitos económicos y compliance, donde aparecen fraudes y lavado con medios digitales; con Crimen organizado, por las plataformas y criptoactivos; con Transparencia, datos personales y gobierno abierto (Bloque B), donde se estudian los principios de protección de datos que aquí se aplican a la investigación penal, y con LegalTech, datos, ciberseguridad e inteligencia artificial jurídica (Bloque H), que desarrolla la dimensión técnica y de IA. También dialoga con Telecomunicaciones, medios y plataformas, que trata la responsabilidad de intermediarios.
+Se complementa con Ministerio Público, defensa, querellante y víctima, que trata los derechos de la víctima desde el proceso; con Responsabilidad penal adolescente y ejecución de penas, donde la reinserción es protagonista; y con Crimen organizado, que usa teorías sobre organizaciones criminales. También ayuda a Litigación penal, ya que la psicología del testimonio mejora el examen y el contraexamen.
 
-Su rasgo propio es que obliga a pensar a la vez en tres planos: la técnica (cómo se obtiene el dato), la ley (con qué autorización) y la ética (hasta dónde se puede mirar).
+Su aporte propio es el de las ciencias sociales: ofrece datos y conceptos para evaluar con evidencia una ley o un programa de prevención, algo que el análisis jurídico por sí solo no hace.
 
 ## 🧰 Antes de empezar
 
-No necesitas ser programador. Se explican los conceptos técnicos con ejemplos sencillos, como entender una copia forense como la fotocopia certificada de un documento. Sí se requiere cuidado: no pruebes técnicas de intrusión en sistemas reales ni uses datos de otras personas. Todos los casos son FICTICIOS.
+No se necesita formación en psicología ni en estadística. Se explican los conceptos al paso y se trabaja con ejemplos FICTICIOS. Sí conviene estar dispuesto a cuestionar ideas del sentido común sobre quién delinque y por qué.
 
-Ante cada fuente digital que proponga una clase, verifica tres cosas: si hay autorización, si se afectó la intimidad y si se puede autenticar. Verifica el alcance de la normativa de datos y de los tratados en las fuentes oficiales.
+Dos prácticas ayudan: leer cada cifra preguntando qué mide y qué no mide, y evitar etiquetas sobre las personas, porque el módulo advierte contra los estereotipos. Anotar siempre la fuente de cualquier dato, preferentemente un organismo oficial como el Instituto Nacional de Estadísticas o el Ministerio Público.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-43-01"></a>
-- **43-01 · Delincuencia informática: concepto y clasificación** — Define la delincuencia informática, distingue los delitos cometidos contra sistemas de los cometidos mediante sistemas y ofrece criterios para clasificarlos. Sirve para ordenar los tipos que se estudian después.  
-  <sub>[← 42-34](modulo-42.md#clase-42-34) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-02 →](#clase-43-02)</sub>
+- **43-01 · Criminología: objeto, método y escuelas** — Explica qué estudia la criminología, con qué métodos lo hace y cuáles son sus escuelas, desde las clásicas hasta las modernas. Sirve para ubicar cada teoría en su época y entender que describe el delito como fenómeno social, no como norma.  
+  <sub>[← 42-18](modulo-42.md#clase-42-18) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-02 →](#clase-43-02)</sub>
 <a id="clase-43-02"></a>
-- **43-02 · Normativa chilena sobre delitos informáticos** — Presenta cómo la ley chilena describe los delitos informáticos y qué conductas cubre, como el acceso o el daño a datos. Enseña a identificar qué figura aplica a un hecho FICTICIO; el detalle vigente se verifica en la fuente oficial al desarrollar la clase.  
+- **43-02 · Teorías explicativas del delito** — Compara las grandes explicaciones del delito, como las biológicas, psicológicas y sociales, y las preguntas que cada una intenta responder. Enseña a reconocer qué evidencia apoya a cada teoría y por qué ninguna explica todos los casos.  
   <sub>[← 43-01](#clase-43-01) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-03 →](#clase-43-03)</sub>
 <a id="clase-43-03"></a>
-- **43-03 · Acceso ilícito y sabotaje informático** — Explica cuándo entrar a un sistema sin permiso es delito y cuándo el daño o bloqueo de un sistema se considera sabotaje. Enseña a distinguir la curiosidad de una prueba de seguridad autorizada.  
+- **43-03 · Criminología crítica y política criminal** — Explica cómo la criminología crítica cuestiona quién define qué es delito y cómo se persigue, y cómo la política criminal convierte esos debates en decisiones públicas. Sirve para analizar con espíritu crítico una propuesta de endurecer o suavizar las penas.  
   <sub>[← 43-02](#clase-43-02) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-04 →](#clase-43-04)</sub>
 <a id="clase-43-04"></a>
-- **43-04 · Fraude informático y suplantación de identidad** — Explica cómo se engaña a una persona o se manipula un sistema para obtener un beneficio, y cuándo hacerse pasar por otro constituye una figura propia. Enseña a distinguir el fraude informático del engaño común hecho por medios digitales.  
+- **43-04 · Estadística criminal y cifra negra** — Explica por qué las cifras oficiales de delitos muestran solo una parte de lo ocurrido y qué es la cifra negra. Enseña a leer una estadística y a comparar denuncias con encuestas de victimización sin sacar conclusiones apresuradas.  
   <sub>[← 43-03](#clase-43-03) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-05 →](#clase-43-05)</sub>
 <a id="clase-43-05"></a>
-- **43-05 · Interceptación y espionaje informático** — Explica cómo la captación indebida de comunicaciones o datos puede constituir delito y qué distingue interceptar de acceder a información guardada. Enseña a reconocer qué protege cada figura y cuándo una autoridad puede hacerlo con autorización.  
+- **43-05 · Prevención del delito y seguridad ciudadana** — Compara las estrategias de prevención, como la situacional, la social y la comunitaria, y el papel de la seguridad ciudadana. Enseña a evaluar si un programa tiene evidencia de que funciona antes de darlo por bueno.  
   <sub>[← 43-04](#clase-43-04) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-06 →](#clase-43-06)</sub>
 <a id="clase-43-06"></a>
-- **43-06 · Ransomware y extorsión digital** — Explica cómo un programa que bloquea datos para exigir un pago se relaciona con las figuras de extorsión y daño informático. Enseña a ordenar la respuesta: contener, preservar evidencia y denunciar, sin aconsejar pagar.  
+- **43-06 · Victimología y tipologías de víctimas** — Explica cómo la victimología estudia a la víctima, su rol en el hecho y sus necesidades, y las clasificaciones que se han propuesto. Enseña a usar esas tipologías sin culpar a la víctima ni reducirla a una categoría.  
   <sub>[← 43-05](#clase-43-05) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-07 →](#clase-43-07)</sub>
 <a id="clase-43-07"></a>
-- **43-07 · Delitos sexuales en línea y material de explotación sexual infantil** — Explica con enfoque de protección cómo se tratan penalmente la captación de menores en línea y el material de explotación sexual infantil. Enseña a las instituciones a resguardar a la víctima y a preservar evidencia sin reproducir ni difundir el material.  
+- **43-07 · Victimización secundaria** — Explica cómo el trato recibido durante la denuncia, la investigación y el juicio puede causar un daño adicional a la víctima. Enseña prácticas para evitarlo, como reducir repeticiones del relato y brindar información clara y respetuosa.  
   <sub>[← 43-06](#clase-43-06) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-08 →](#clase-43-08)</sub>
 <a id="clase-43-08"></a>
-- **43-08 · Convenio de Budapest sobre ciberdelincuencia** — Presenta el tratado internacional que armoniza los delitos informáticos y facilita la cooperación entre países para obtener prueba electrónica. Enseña a ubicar qué obligaciones crea y cómo se relaciona con la normativa chilena.  
+- **43-08 · Psicología del testimonio y memoria** — Explica cómo funciona la memoria al recordar un hecho, qué la deforma y por qué un testigo sincero puede equivocarse. Enseña a plantear preguntas que no sugieran la respuesta y a valorar un testimonio con cautela.  
   <sub>[← 43-07](#clase-43-07) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-09 →](#clase-43-09)</sub>
 <a id="clase-43-09"></a>
-- **43-09 · Evidencia digital y su admisibilidad** — Explica cuándo un dato digital, como un mensaje o un registro, puede usarse como prueba y qué se exige para considerarlo auténtico. Enseña a reconocer errores que ponen en duda su validez, como no documentar cómo se obtuvo.  
+- **43-09 · Peritajes psicológicos y psiquiátricos forenses** — Explica qué puede aportar un psicólogo o un psiquiatra forense al proceso y qué preguntas puede responder. Enseña a leer esos informes distinguiendo lo que se observó de lo que se interpreta.  
   <sub>[← 43-08](#clase-43-08) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-10 →](#clase-43-10)</sub>
 <a id="clase-43-10"></a>
-- **43-10 · Forensia digital: adquisición y preservación** — Explica cómo se copia y se resguarda la información de un equipo sin alterarla, con métodos que permiten verificar que la copia es idéntica. Enseña por qué trabajar sobre una copia protege el original.  
+- **43-10 · Imputabilidad y salud mental en el proceso penal** — Explica cómo la salud mental de una persona se relaciona con su responsabilidad penal y con las medidas que puede ordenar el tribunal. Distingue la enfermedad como diagnóstico de la imputabilidad como categoría jurídica, que decide el juez.  
   <sub>[← 43-09](#clase-43-09) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-11 →](#clase-43-11)</sub>
 <a id="clase-43-11"></a>
-- **43-11 · Análisis forense de dispositivos móviles y redes** — Explica qué información se puede obtener de teléfonos y de tráfico de red, como mensajes, ubicaciones o conexiones, y qué límites técnicos y legales tiene. Enseña a leer un informe de análisis distinguiendo datos de conclusiones.  
+- **43-11 · Credibilidad del relato y declaración de menores** — Explica los criterios con que se evalúa si un relato es consistente y cómo se escucha a niños, niñas y adolescentes con medidas de resguardo. Enseña que ninguna técnica prueba por sí sola la verdad y que su resultado es un antecedente más.  
   <sub>[← 43-10](#clase-43-10) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-12 →](#clase-43-12)</sub>
 <a id="clase-43-12"></a>
-- **43-12 · OSINT: fuentes abiertas y metodología** — Explica qué es la investigación en fuentes abiertas, cómo se planifican las búsquedas y cómo se documentan los hallazgos. Enseña a evaluar la fiabilidad de una fuente antes de usarla.  
+- **43-12 · Perfilación criminal y sus límites** — Explica qué es una perfilación criminal, qué intenta inferir de la escena y por qué sus conclusiones son hipótesis y no pruebas. Con un ejemplo FICTICIO muestra cómo un perfil puede orientar la búsqueda y también inducir a error.  
   <sub>[← 43-11](#clase-43-11) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-13 →](#clase-43-13)</sub>
 <a id="clase-43-13"></a>
-- **43-13 · Ética, límites y legalidad de la investigación en fuentes abiertas** — Explica por qué una información pública no siempre puede usarse sin límites y cuándo la recopilación pasa a vulnerar la privacidad. Enseña a distinguir una búsqueda legítima de la vigilancia o el engaño para obtener acceso.  
+- **43-13 · Violencia intrafamiliar y violencia de género** — Examina cómo el derecho penal aborda la violencia dentro de la familia y la violencia por razón de género, y qué diferencia a una de otra. Enseña a ver el ciclo de la violencia y por qué las medidas de protección de la víctima son tan importantes como la sanción.  
   <sub>[← 43-12](#clase-43-12) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-14 →](#clase-43-14)</sub>
 <a id="clase-43-14"></a>
-- **43-14 · Protección de datos personales en la investigación penal** — Explica qué reglas se aplican cuando una investigación penal recoge, usa o conserva datos de las personas. Enseña a pensar en la finalidad, la proporcionalidad y el control; el régimen vigente se verifica en la fuente oficial al desarrollar la clase.  
+- **43-14 · Reinserción social y desistimiento delictivo** — Explica qué factores ayudan a que una persona deje de delinquir y cómo se organiza la reinserción social tras una condena. Sirve para evaluar con evidencia qué programas apoyan ese proceso.  
   <sub>[← 43-13](#clase-43-13) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-15 →](#clase-43-15)</sub>
 <a id="clase-43-15"></a>
-- **43-15 · Delitos cometidos con inteligencia artificial: cómo se aplican los tipos vigentes (suplantación, deepfakes y fraude)** — Explica cómo conductas como suplantar identidad con voz o imagen falsas o estafar con apoyo de herramientas automatizadas se analizan con las figuras penales que ya existen. Enseña a revisar si el hecho calza con un tipo vigente antes de hablar de un vacío.  
+- **43-15 · Justicia restaurativa: encuentros víctima-ofensor, círculos y mediación penal** — Compara los modelos que buscan reparar el daño mediante el diálogo entre víctima y ofensor, como los encuentros, los círculos y la mediación penal. Explica en qué casos pueden aplicarse, qué garantías necesitan y por qué no reemplazan sin más al proceso penal.  
   <sub>[← 43-14](#clase-43-14) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-16 →](#clase-43-16)</sub>
 <a id="clase-43-16"></a>
-- **43-16 · Violencia y acoso digital: difusión no consentida de imágenes íntimas y hostigamiento en línea** — Explica qué es la difusión de imágenes íntimas sin consentimiento y el hostigamiento reiterado en línea, y cómo se protege a la víctima. Enseña a preservar evidencia, pedir la retirada de contenidos y distinguirlo de la crítica o la broma.  
+- **43-16 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 43-15](#clase-43-15) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-17 →](#clase-43-17)</sub>
 <a id="clase-43-17"></a>
-- **43-17 · Uso de inteligencia artificial para vulnerar sistemas: responsabilidad del proveedor y del usuario (caso práctico FICTICIO)** — Analiza, con un caso FICTICIO, quién responde cuando una herramienta de inteligencia artificial se usa para vulnerar sistemas: la persona que la usó, quien la ofreció o ambos. Enseña a ordenar el análisis por conocimiento, intención y control, sin dar por resuelta la responsabilidad del proveedor.  
+- **43-17 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 43-16](#clase-43-16) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-18 →](#clase-43-18)</sub>
 <a id="clase-43-18"></a>
-- **43-18 · Conservación de datos de tráfico y requerimientos a plataformas extranjeras para identificar autores** — Explica qué datos de tráfico guardan los proveedores, por cuánto tiempo y cómo se piden a empresas con sede en otro país para identificar a un autor. Enseña por qué conviene pedir la conservación con rapidez, antes de que los datos se borren.  
-  <sub>[← 43-17](#clase-43-17) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-19 →](#clase-43-19)</sub>
-<a id="clase-43-19"></a>
-- **43-19 · Cooperación penal internacional formal e informal para la prueba electrónica: redes 24/7 y asistencia mutua** — Compara los canales formales, como la asistencia mutua, con los informales, como las redes de contacto permanente, para conseguir prueba electrónica en otro país. Enseña a elegir según la urgencia y a cuidar que lo obtenido pueda usarse luego como prueba.  
-  <sub>[← 43-18](#clase-43-18) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-20 →](#clase-43-20)</sub>
-<a id="clase-43-20"></a>
-- **43-20 · Software de análisis de vínculos y cruce de datos en la investigación penal: uso, control judicial y límites de la protección de datos** — Explica cómo se cruzan registros para ver relaciones entre personas o cuentas y qué control tiene el juez sobre esa técnica. Enseña a revisar si el uso del programa es proporcional y qué reglas de protección de datos se aplican.  
-  <sub>[← 43-19](#clase-43-19) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-21 →](#clase-43-21)</sub>
-<a id="clase-43-21"></a>
-- **43-21 · Fraude con tarjetas y transferencias electrónicas: investigación penal y reclamo de la víctima ante el emisor, distinto del fraude informático** — Distingue el fraude con tarjetas y transferencias, que suele investigarse con el banco y la fiscalía, del fraude informático en sentido estricto. Explica cómo se presenta el reclamo ante el emisor y qué relación tiene con la denuncia penal.  
-  <sub>[← 43-20](#clase-43-20) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-22 →](#clase-43-22)</sub>
-<a id="clase-43-22"></a>
-- **43-22 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 43-21](#clase-43-21) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-23 →](#clase-43-23)</sub>
-<a id="clase-43-23"></a>
-- **43-23 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 43-22](#clase-43-22) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-24 →](#clase-43-24)</sub>
-<a id="clase-43-24"></a>
-- **43-24 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 43-23](#clase-43-23) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [44-01 →](modulo-44.md#clase-44-01)</sub>
+- **43-18 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 43-17](#clase-43-17) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [44-01 →](modulo-44.md#clase-44-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Evidencia digital frágil
+### Cifra negra
 
-Los datos digitales se copian y se alteran con facilidad, por eso se preservan con copias verificables y registro de cada paso. Es como un papel que se borra al tocarlo: se trabaja sobre una copia y se guarda el original.
+Es la parte de los delitos que nunca se denuncia ni se registra. Imagina un iceberg: la estadística oficial muestra la punta. Una cifra baja de denuncias en un barrio FICTICIO puede significar poca delincuencia o poca confianza en denunciar.
 
-### Autenticidad e integridad
+### Teorías explicativas
 
-Un archivo vale como prueba si se puede demostrar de dónde viene y que no cambió. Los métodos de verificación ayudan a afirmarlo. Una captura de pantalla FICTICIA sin contexto es débil; una copia con registro es más sólida.
+Cada escuela propone causas distintas: algo de la persona, del entorno, de las oportunidades o del poder. Ninguna lo explica todo; se usan como lentes que muestran aspectos diferentes de un mismo fenómeno.
 
-### OSINT y límites
+### Victimización secundaria
 
-Recoger información pública no es lo mismo que invadir la intimidad. Que algo sea accesible no significa que su uso sea libre: importan la finalidad, la protección de datos y la legalidad de la fuente.
+Es el daño adicional que una víctima sufre al interactuar con el sistema: repetir su relato, ser cuestionada o esperar sin información. Buenas prácticas buscan reducirla con trato digno y con menos repeticiones.
 
-### Fraude informático y fraude con tarjetas
+### Memoria y testimonio
 
-Hackear un sistema y engañar a una persona para que transfiera dinero son hechos distintos, con tipos penales y reclamos diferentes, incluyendo el reclamo ante el emisor de la tarjeta.
+Recordar no es reproducir un video: la memoria se reconstruye y puede alterarse con el tiempo o con preguntas sugestivas. Por eso un testigo sincero puede equivocarse, y por eso importa cómo se le entrevista.
 
-### Cooperación internacional digital
+### Justicia restaurativa
 
-Los datos están en servidores en otros países. Para obtenerlos se usan convenios, redes de contacto 24/7 y requerimientos a plataformas, con plazos y requisitos que hay que verificar.
+Propone reparar el daño y reconstruir relaciones mediante encuentros voluntarios entre víctima y ofensor. No sustituye automáticamente al proceso penal; exige voluntariedad, seguridad y supervisión.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que todo lo que se ve en línea puede usarse en un proceso. | Debe obtenerse lícitamente y autenticarse; la finalidad y la protección de datos importan. |
-| Pensar que una captura de pantalla es prueba suficiente. | Suele requerir verificación de origen, contexto y, a veces, pericia. |
-| Confundir suplantación de identidad con acceso ilícito. | Son conductas distintas con tipos distintos. |
-| Suponer que la IA elimina la responsabilidad humana. | La responsabilidad del proveedor y del usuario se analiza con los tipos vigentes. |
-| Creer que el software de análisis de vínculos no necesita control. | Su uso implica tratamiento de datos y afecta derechos; requiere control judicial y límites. |
-| Considerar que la cooperación informal reemplaza la asistencia mutua. | Puede ser útil como primer paso, pero no siempre vale como prueba. |
+| Creer que la criminología busca justificar el delito. | Busca comprender y orientar políticas; comprender no es excusar. |
+| Usar estadísticas sin preguntarse qué se mide. | Hay que distinguir denuncias, detenciones y encuestas de victimización. |
+| Tratar un perfil criminal como prueba. | La perfilación orienta hipótesis, pero tiene límites y no prueba autoría. |
+| Suponer que un niño o niña miente si su relato cambia. | Los cambios pueden deberse a la memoria, al trauma o a la forma de preguntar; por eso se usan entrevistas especializadas. |
+| Pensar que enfermedad mental equivale a inimputabilidad. | Se evalúa caso a caso y con peritajes; el tribunal decide. |
+| Considerar la justicia restaurativa como un trámite que se impone. | Requiere voluntad libre y condiciones de seguridad para la víctima. |
 
 ## ✅ Al terminar podrás
 
-- Podrás clasificar un delito informático y asociarlo con una figura penal vigente.
-- Podrás explicar cómo se preserva y se autentica una evidencia digital.
-- Podrás describir qué se analiza en un dispositivo móvil y en una red.
-- Podrás aplicar OSINT con reglas éticas y legales a un caso FICTICIO.
-- Podrás explicar cómo funciona el Convenio de Budapest y las redes de cooperación.
-- Podrás distinguir fraude informático, fraude con tarjetas y suplantación de identidad.
-- Podrás evaluar el uso de software de análisis de vínculos desde la protección de datos.
+- Podrás comparar las principales escuelas y teorías criminológicas con ejemplos FICTICIOS.
+- Podrás interpretar estadística criminal y explicar la cifra negra.
+- Podrás describir tipologías de víctimas y medidas para reducir la victimización secundaria.
+- Podrás explicar cómo funcionan la memoria y el testimonio y qué errores son frecuentes.
+- Podrás indicar qué puede y qué no puede aportar un peritaje psicológico o psiquiátrico.
+- Podrás reconocer los límites de la perfilación criminal.
+- Podrás explicar los fundamentos de la reinserción social y de la justicia restaurativa.
 
 ## 📚 Cómo estudiar el módulo
 
-Empieza por los tipos penales, sigue con la prueba digital y termina con cooperación y garantías. Después de cada clase, construye una tabla de «qué dato, dónde está, quién lo controla, cómo se obtiene lícitamente». Practica con un caso FICTICIO de ransomware o de suplantación y reconstruye su investigación paso a paso.
+Divide el estudio en tres bloques: criminología y datos, víctimas y testimonio, y aplicaciones como violencia, reinserción y justicia restaurativa. Tras cada bloque, escribe una página que responda: qué idea cambió mi visión y qué dato necesitaría para sostenerla.
 
-En el laboratorio adversarial detecta errores de preservación (trabajar sobre el original, copias sin verificación), capturas de pantalla sin contexto y búsquedas OSINT que invaden la intimidad. Recuerda que la IA nunca es fuente: si genera o analiza una imagen, se trata como hipótesis hasta que un perito la autentique. Luego resuelve la evaluación aplicada y la integración, y comprueba en la fuente oficial los instrumentos internacionales citados.
+En el laboratorio adversarial busca sesgos al describir a quien delinque, al leer una cifra de denuncias como si fuera la cifra real de delitos y al presentar un perfil como si probara autoría. Si una IA redacta una descripción de «perfil de delincuente», analiza qué estereotipos introduce. Resuelve la evaluación aplicada con un caso FICTICIO que combine víctima, testigo y peritaje, y cierra con la integración. Cada dato estadístico se cita desde un organismo oficial, con fecha.
 
 ## 🏛️ Fuentes del módulo
 
@@ -184,11 +166,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Normas sobre delitos informáticos, prueba digital y datos personales, con texto vigente y fecha de consulta. |
-| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Unidades de cibercrimen y cooperación internacional. |
-| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Acceso a la información pública y transparencia; la reforma de la protección de datos personales se verifica en la fuente oficial al desarrollar la clase. |
-| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Tratados internacionales y cooperación. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones sobre prueba electrónica y delitos informáticos, con tribunal, rol y fecha. |
+| [Instituto Nacional de Estadísticas](https://www.ine.gob.cl) | Fuentes y metodología de encuestas y registros. |
+| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Estadísticas de denuncias y de casos. |
+| [Servicio Médico Legal](https://www.sml.gob.cl) | Peritajes psiquiátricos y psicológicos forenses. |
+| [Gendarmería de Chile](https://www.gendarmeria.gob.cl) | Reinserción social y programas de intervención. |
+| [Defensoría de la Niñez](https://www.defensorianinez.cl) | Derechos de niños, niñas y adolescentes y declaración en juicio. |
 
 ## 🔗 Dónde encaja
 
@@ -196,8 +178,7 @@ Este módulo pertenece al [bloque D](../bloques/D/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 34 · Proceso penal: etapas y garantías](modulo-34.md)
-- [Módulo 38 · Criminalística y cadena de custodia](modulo-38.md)
+- [Módulo 34 · Ley penal y teoría del delito](modulo-34.md)
 
 ## 📚 Clases
 
@@ -205,85 +186,91 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 43-01 | Delincuencia informática: concepto y clasificación | contenido | planificada |
-| 43-02 | Normativa chilena sobre delitos informáticos | contenido | planificada |
-| 43-03 | Acceso ilícito y sabotaje informático | contenido | planificada |
-| 43-04 | Fraude informático y suplantación de identidad | contenido | planificada |
-| 43-05 | Interceptación y espionaje informático | contenido | planificada |
-| 43-06 | Ransomware y extorsión digital | contenido | planificada |
-| 43-07 | Delitos sexuales en línea y material de explotación sexual infantil | contenido | planificada |
-| 43-08 | Convenio de Budapest sobre ciberdelincuencia | contenido | planificada |
-| 43-09 | Evidencia digital y su admisibilidad | contenido | planificada |
-| 43-10 | Forensia digital: adquisición y preservación | contenido | planificada |
-| 43-11 | Análisis forense de dispositivos móviles y redes | contenido | planificada |
-| 43-12 | OSINT: fuentes abiertas y metodología | contenido | planificada |
-| 43-13 | Ética, límites y legalidad de la investigación en fuentes abiertas | contenido | planificada |
-| 43-14 | Protección de datos personales en la investigación penal | contenido | planificada |
-| 43-15 | Delitos cometidos con inteligencia artificial: cómo se aplican los tipos vigentes (suplantación, deepfakes y fraude) | contenido | planificada |
-| 43-16 | Violencia y acoso digital: difusión no consentida de imágenes íntimas y hostigamiento en línea | contenido | planificada |
-| 43-17 | Uso de inteligencia artificial para vulnerar sistemas: responsabilidad del proveedor y del usuario (caso práctico FICTICIO) | contenido | planificada |
-| 43-18 | Conservación de datos de tráfico y requerimientos a plataformas extranjeras para identificar autores | contenido | planificada |
-| 43-19 | Cooperación penal internacional formal e informal para la prueba electrónica: redes 24/7 y asistencia mutua | contenido | planificada |
-| 43-20 | Software de análisis de vínculos y cruce de datos en la investigación penal: uso, control judicial y límites de la protección de datos | contenido | planificada |
-| 43-21 | Fraude con tarjetas y transferencias electrónicas: investigación penal y reclamo de la víctima ante el emisor, distinto del fraude informático | contenido | planificada |
-| 43-22 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 43-23 | Evaluación aplicada | cierre | planificada |
-| 43-24 | Integración y control de vigencia | cierre | planificada |
+| 43-01 | Criminología: objeto, método y escuelas | contenido | planificada |
+| 43-02 | Teorías explicativas del delito | contenido | planificada |
+| 43-03 | Criminología crítica y política criminal | contenido | planificada |
+| 43-04 | Estadística criminal y cifra negra | contenido | planificada |
+| 43-05 | Prevención del delito y seguridad ciudadana | contenido | planificada |
+| 43-06 | Victimología y tipologías de víctimas | contenido | planificada |
+| 43-07 | Victimización secundaria | contenido | planificada |
+| 43-08 | Psicología del testimonio y memoria | contenido | planificada |
+| 43-09 | Peritajes psicológicos y psiquiátricos forenses | contenido | planificada |
+| 43-10 | Imputabilidad y salud mental en el proceso penal | contenido | planificada |
+| 43-11 | Credibilidad del relato y declaración de menores | contenido | planificada |
+| 43-12 | Perfilación criminal y sus límites | contenido | planificada |
+| 43-13 | Violencia intrafamiliar y violencia de género | contenido | planificada |
+| 43-14 | Reinserción social y desistimiento delictivo | contenido | planificada |
+| 43-15 | Justicia restaurativa: encuentros víctima-ofensor, círculos y mediación penal | contenido | planificada |
+| 43-16 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 43-17 | Evaluación aplicada | cierre | planificada |
+| 43-18 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-35 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+47 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
 
-- **[acceso ilícito](../../docs/glosarios/letra-a.md):** Entrar a un sistema sin permiso.
-- **[adquisición forense](../../docs/glosarios/letra-a.md):** Copiar un dispositivo de manera controlada para analizarlo sin alterarlo.
-- **[análisis de vínculos](../../docs/glosarios/letra-a.md):** Método para ver cómo se relacionan personas, cuentas, teléfonos o lugares dentro de una investigación.
-- **[bloqueador de escritura](../../docs/glosarios/letra-b.md):** Aparato que impide modificar un disco mientras se copia.
-- **[ciberdelito](../../docs/glosarios/letra-c.md):** Delito cometido usando computadores o redes.
-- **[cifrado](../../docs/glosarios/letra-c.md):** Transformar información para que solo la lea quien tiene la clave.
-- **[clonación de tarjeta](../../docs/glosarios/letra-c.md):** Copiar los datos de una tarjeta para usarla sin que su dueño lo sepa.
-- **[Convenio de Budapest](../../docs/glosarios/letra-c.md):** Tratado internacional sobre ciberdelincuencia.
-- **[copia bit a bit](../../docs/glosarios/letra-c.md):** Réplica completa de un soporte, incluidas las zonas que parecen vacías.
-- **[dato informático](../../docs/glosarios/letra-d.md):** Información digital almacenada o transmitida por un sistema.
-- **[datos de tráfico](../../docs/glosarios/letra-d.md):** Información sobre una comunicación, sin incluir lo que se dijo.
-- **[delito informático](../../docs/glosarios/letra-d.md):** Es un delito que se comete usando sistemas informáticos o que atenta contra ellos o contra los datos.
-- **[evidencia digital](../../docs/glosarios/letra-e.md):** Es la información guardada en computadores, teléfonos o redes que sirve como prueba en un juicio.
-- **[forensia digital](../../docs/glosarios/letra-f.md):** Es el análisis técnico de aparatos y redes para recuperar y preservar datos que sirvan como prueba.
-- **[fuente abierta](../../docs/glosarios/letra-f.md):** Información accesible al público sin permisos especiales.
-- **[grooming](../../docs/glosarios/letra-g.md):** Engaño de un adulto a un menor por internet con fines sexuales.
-- **[hash](../../docs/glosarios/letra-h.md):** Huella matemática que permite verificar que un archivo no cambió.
-- **[imagen forense](../../docs/glosarios/letra-i.md):** Copia exacta de un dispositivo digital para analizarla sin alterar el original.
-- **[ingeniería social](../../docs/glosarios/letra-i.md):** Engañar a una persona para que entregue datos o permita un acceso.
-- **[interceptación de comunicaciones](../../docs/glosarios/letra-i.md):** Es la autorización de un juez para que la policía escuche o capte las comunicaciones de una persona en una investigación.
-- **[malware](../../docs/glosarios/letra-m.md):** Programa malicioso que daña o espía.
-- **[marca de tiempo](../../docs/glosarios/letra-m.md):** Fecha y hora que un sistema asocia a un archivo o evento.
-- **[material de explotación sexual infantil](../../docs/glosarios/letra-m.md):** Imágenes de abuso de menores, cuya posesión y difusión son delito.
-- **[memoria volátil](../../docs/glosarios/letra-m.md):** Información que se pierde al apagar el equipo.
-- **[metadatos](../../docs/glosarios/letra-m.md):** Datos que acompañan a un archivo y dicen cuándo, cómo y con qué se creó.
-- **[OSINT](../../docs/glosarios/letra-o.md):** Es obtener información útil investigando solo fuentes públicas, como sitios web y redes sociales.
-- **[phishing](../../docs/glosarios/letra-p.md):** Engaño por correo o mensaje para robar claves o dinero.
-- **[prueba audiovisual](../../docs/glosarios/letra-p.md):** Imágenes, videos o grabaciones que se presentan para acreditar un hecho, como el registro de una cámara de seguridad.
-- **[prueba digital](../../docs/glosarios/letra-p.md):** Información electrónica usada para probar hechos.
-- **[ransomware](../../docs/glosarios/letra-r.md):** Programa que bloquea datos y exige pago para liberarlos.
-- **[registros de actividad (logs)](../../docs/glosarios/letra-r.md):** Anotaciones automáticas de lo que ocurre en un sistema.
-- **[sabotaje informático](../../docs/glosarios/letra-s.md):** Dañar o inutilizar un sistema o sus datos.
-- **[sistema informático](../../docs/glosarios/letra-s.md):** Equipos y programas que procesan datos.
-- **[suplantación de identidad](../../docs/glosarios/letra-s.md):** Hacerse pasar por otra persona.
-- **[usurpación de identidad](../../docs/glosarios/letra-u.md):** Hacerse pasar por otra persona para usar sus datos, cuentas o documentos, con el fin de obtener un beneficio o de perjudicarla.
+- **[administración doble ciego del reconocimiento](../../docs/glosarios/letra-a.md):** Quien muestra las fotos tampoco sabe quién es el sospechoso.
+- **[cifra negra](../../docs/glosarios/letra-c.md):** Delitos que ocurren pero nunca llegan a conocerse.
+- **[criminología](../../docs/glosarios/letra-c.md):** Es el estudio científico del delito, de quienes lo cometen, de las víctimas y de cómo reacciona la sociedad.
+- **[desistimiento delictivo](../../docs/glosarios/letra-d.md):** Proceso por el cual alguien deja de delinquir.
+- **[efecto de anclaje](../../docs/glosarios/letra-e.md):** La primera cifra escuchada arrastra las estimaciones posteriores.
+- **[efecto de focalización en el arma](../../docs/glosarios/letra-e.md):** Un arma acapara la atención y se recuerdan peor otros detalles.
+- **[enajenación mental](../../docs/glosarios/letra-e.md):** Estado en que una persona no comprende ni controla lo que hace por grave enfermedad mental.
+- **[entrevista cognitiva](../../docs/glosarios/letra-e.md):** Forma de preguntar que ayuda a recordar sin sugerir respuestas.
+- **[entrevista investigativa](../../docs/glosarios/letra-e.md):** Conversación técnica para obtener el relato de una persona sin influir en él.
+- **[escuela clásica](../../docs/glosarios/letra-e.md):** Corriente que veía al delincuente como alguien que elige actuar y debe ser castigado con proporcionalidad.
+- **[escuela positivista](../../docs/glosarios/letra-e.md):** Corriente que busca explicar el delito por causas científicas, biológicas o sociales.
+- **[evaluación de credibilidad](../../docs/glosarios/letra-e.md):** Análisis técnico para ver si un relato es consistente y fiable.
+- **[factores de riesgo](../../docs/glosarios/letra-f.md):** Circunstancias que aumentan la probabilidad de delinquir o de ser víctima.
+- **[factores protectores](../../docs/glosarios/letra-f.md):** Condiciones que reducen la probabilidad de delinquir.
+- **[falso recuerdo](../../docs/glosarios/letra-f.md):** Recordar con convicción algo que no ocurrió así.
+- **[imputabilidad](../../docs/glosarios/letra-i.md):** Es la capacidad de una persona para entender que lo que hace es ilícito y para controlar su conducta de acuerdo con ello.
+- **[información posterior engañosa](../../docs/glosarios/letra-i.md):** Datos recibidos después del hecho que terminan alterando el recuerdo.
+- **[informe pericial](../../docs/glosarios/letra-i.md):** Documento escrito donde el perito explica su examen y conclusiones.
+- **[inimputable](../../docs/glosarios/letra-i.md):** Persona que, por su edad o por una enfermedad mental, no puede ser sancionada con pena como lo sería una persona que comprende y controla sus actos.
+- **[memoria reconstructiva](../../docs/glosarios/letra-m.md):** La memoria no graba como una cámara: se rearma al recordar.
+- **[metapericia](../../docs/glosarios/letra-m.md):** Informe que evalúa cómo se hizo otra pericia.
+- **[perfilación criminal](../../docs/glosarios/letra-p.md):** Intento de describir rasgos probables de un autor a partir del delito.
+- **[pericia psicológica](../../docs/glosarios/letra-p.md):** Es el informe de un psicólogo, pedido por la justicia, sobre el estado mental o el relato de una persona.
+- **[pericia psiquiátrica](../../docs/glosarios/letra-p.md):** Evaluación de un médico psiquiatra sobre la salud mental de una persona.
+- **[perito](../../docs/glosarios/letra-p.md):** Es un experto que, por su conocimiento especial, explica al tribunal asuntos técnicos de un caso.
+- **[política criminal](../../docs/glosarios/letra-p.md):** Decisiones del Estado sobre cómo prevenir y responder al delito.
+- **[pregunta sugestiva](../../docs/glosarios/letra-p.md):** Pregunta que ya insinúa la respuesta esperada.
+- **[prevención situacional](../../docs/glosarios/letra-p.md):** Medidas que reducen la oportunidad de cometer delitos, como mejor iluminación.
+- **[prevención social del delito](../../docs/glosarios/letra-p.md):** Programas que atacan causas sociales como la exclusión o la violencia temprana.
+- **[psicología del testimonio](../../docs/glosarios/letra-p.md):** Estudio de cómo las personas recuerdan y relatan lo que vieron.
+- **[reconocimiento fotográfico](../../docs/glosarios/letra-r.md):** Identificar a una persona entre varias fotografías.
+- **[reinserción social](../../docs/glosarios/letra-r.md):** Es el proceso para que una persona que cumplió una condena pueda volver a vivir en sociedad sin delinquir.
+- **[relato libre](../../docs/glosarios/letra-r.md):** Dejar que la persona cuente lo ocurrido con sus palabras.
+- **[rueda de reconocimiento](../../docs/glosarios/letra-r.md):** Pedir al testigo que señale a la persona entre varias parecidas.
+- **[salud mental](../../docs/glosarios/letra-s.md):** Estado de bienestar psicológico de una persona.
+- **[seguridad ciudadana](../../docs/glosarios/letra-s.md):** Condición de tranquilidad frente al delito en la vida diaria.
+- **[sesgo contextual](../../docs/glosarios/letra-s.md):** Información del caso que influye en la opinión de un experto sin que lo note.
+- **[sesgo de visión de túnel](../../docs/glosarios/letra-s.md):** Aferrarse a una sola explicación y dejar de mirar las demás.
+- **[sesgo retrospectivo](../../docs/glosarios/letra-s.md):** Ver algo como previsible solo porque ya se sabe cómo terminó.
+- **[teoría de la asociación diferencial](../../docs/glosarios/letra-t.md):** Idea de que se aprende a delinquir en el trato con otras personas.
+- **[teoría del etiquetamiento](../../docs/glosarios/letra-t.md):** Idea de que ser rotulado como delincuente puede reforzar esa conducta.
+- **[víctima](../../docs/glosarios/letra-v.md):** Persona que sufre un delito o sus consecuencias.
+- **[victimización primaria](../../docs/glosarios/letra-v.md):** Daño que produce el propio delito a la víctima.
+- **[victimización secundaria](../../docs/glosarios/letra-v.md):** Es el daño extra que sufre una víctima por el trato que recibe en el sistema de justicia, además del delito.
+- **[victimología](../../docs/glosarios/letra-v.md):** Estudio de las víctimas de los delitos y de lo que viven.
+- **[violencia de género](../../docs/glosarios/letra-v.md):** Es la violencia que se ejerce contra alguien por razón de su género, principalmente contra las mujeres.
+- **[violencia intrafamiliar](../../docs/glosarios/letra-v.md):** Es la violencia, física o psicológica, que ocurre entre personas de una misma familia o que conviven.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 43-22. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 43-23, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 43-16. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 43-17, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Fiscalía](../../rutas/fiscalia.md)
-- [Compliance y derecho penal económico](../../rutas/compliance.md)
+- [Defensa penal](../../rutas/defensa-penal.md)
+- [Familia](../../rutas/familia.md)
 - [Criminalística y forense](../../rutas/criminalistica.md)
-- [LegalTech e IA](../../rutas/legaltech.md)
-- [Perito judicial](../../rutas/perito.md)
-- [Policía y análisis de investigación](../../rutas/policia-investigativa.md)
+- [Género y no discriminación](../../rutas/genero-no-discriminacion.md)
+- [Abogado de víctimas y querellante](../../rutas/abogado-de-victimas.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

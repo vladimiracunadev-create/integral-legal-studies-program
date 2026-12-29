@@ -3,9 +3,9 @@
 
 # 📜 Asesor legislativo
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -65,32 +65,33 @@ El programa **no** te da experiencia en el Congreso real, ni contactos, ni la se
 
 ## 🗺️ Tu ruta en el programa
 
-**Base común:** todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md), [Módulo 78 — Ética y deontología profesional](../curriculum/modulos/modulo-78.md).
+**Base común:** todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md), [Módulo 82 — Ética y deontología profesional](../curriculum/modulos/modulo-82.md).
 
 1. 📚 [**Módulo 09 — Fuentes chilenas, vigencia e historia de la ley**](../curriculum/modulos/modulo-09.md) (clases 09-01 a 09-13). Es tu caja de herramientas diaria: vigencia, derogaciones, historia fidedigna y tramitación.
    Clases clave: [09-04 · Modificación, derogación expresa y derogación tácita](../curriculum/modulos/modulo-09.md), [09-07 · Historia fidedigna del establecimiento de la ley](../curriculum/modulos/modulo-09.md), [09-08 · Tramitación legislativa y sus documentos](../curriculum/modulos/modulo-09.md), [09-10 · Verificación de una norma antes de citarla](../curriculum/modulos/modulo-09.md)
-2. 📚 [**Módulo 10 — Teoría de la Constitución y bases de la institucionalidad**](../curriculum/modulos/modulo-10.md) (clases 10-01 a 10-17). Para el marco constitucional dentro del cual se legisla: supremacía, reforma y límites.
-   Clases clave: [10-03 · Supremacía constitucional y fuerza normativa](../curriculum/modulos/modulo-10.md), [10-06 · Interpretación constitucional y sus métodos](../curriculum/modulos/modulo-10.md), [10-14 · Reforma constitucional y sus límites](../curriculum/modulos/modulo-10.md)
-3. 📚 [**Módulo 13 — Orgánica del Estado: poderes, Congreso y proceso legislativo**](../curriculum/modulos/modulo-13.md) (clases 13-01 a 13-24). Es el módulo central: materias de ley, iniciativa, tramitación, urgencias y veto.
-   Clases clave: [13-09 · Materias de ley y jerarquía de las leyes](../curriculum/modulos/modulo-13.md), [13-10 · Iniciativa, tramitación y urgencias legislativas](../curriculum/modulos/modulo-13.md), [13-12 · Veto y promulgación de la ley](../curriculum/modulos/modulo-13.md)
-4. 📚 [**Módulo 14 — Derecho administrativo general**](../curriculum/modulos/modulo-14.md) (clases 14-01 a 14-24). Para entender potestades administrativas, el procedimiento y la reglamentación que desarrolla la ley.
-   Clases clave: [13-04 · Potestad reglamentaria y decretos](../curriculum/modulos/modulo-13.md), [14-06 · Potestades administrativas y discrecionalidad](../curriculum/modulos/modulo-14.md), [14-09 · Procedimiento administrativo general](../curriculum/modulos/modulo-14.md)
-5. 📚 [**Módulo 17 — Transparencia, datos personales y gobierno abierto**](../curriculum/modulos/modulo-17.md) (clases 17-01 a 17-14). Transparencia, datos personales y gobierno abierto: lo que toda ley moderna debe considerar.
-   Clases clave: [17-01 · Principio de transparencia y publicidad](../curriculum/modulos/modulo-17.md), [17-05 · Derecho a la protección de datos personales](../curriculum/modulos/modulo-17.md), [17-08 · Gobierno abierto y datos abiertos](../curriculum/modulos/modulo-17.md)
-6. 📚 [**Módulo 74 — Escritura jurídica y técnica legislativa**](../curriculum/modulos/modulo-74.md) (clases 74-01 a 74-22). Técnica legislativa: estructura del proyecto, definiciones, remisiones y revisión de calidad.
-   Clases clave: [74-13 · Técnica legislativa: estructura de un proyecto de ley](../curriculum/modulos/modulo-74.md), [74-14 · Definiciones, remisiones y coherencia normativa en la redacción de leyes](../curriculum/modulos/modulo-74.md), [74-15 · Revisión, edición y control de calidad de textos jurídicos](../curriculum/modulos/modulo-74.md)
-7. 📚 [**Módulo 85 — Derecho electoral, partidos políticos y participación ciudadana**](../curriculum/modulos/modulo-85.md) (clases 85-01 a 85-18). Ordena las reglas electorales y de financiamiento de la política, base de muchas reformas.
-   Clases clave: [85-05 · Tribunal Calificador de Elecciones y tribunales electorales regionales](../curriculum/modulos/modulo-85.md), [85-06 · Reclamaciones, calificación y escrutinio de elecciones](../curriculum/modulos/modulo-85.md), [85-08 · Financiamiento público y privado de la política](../curriculum/modulos/modulo-85.md)
-8. 📚 [**Módulo 92 — Análisis económico del Derecho y políticas públicas**](../curriculum/modulos/modulo-92.md) (clases 92-01 a 92-15). Entrega herramientas de análisis costo-beneficio y evaluación de impacto regulatorio para diseñar normas.
-   Clases clave: [92-01 · Fundamentos del análisis económico del Derecho](../curriculum/modulos/modulo-92.md), [92-09 · Análisis costo-beneficio de normas y proyectos](../curriculum/modulos/modulo-92.md), [92-10 · Evaluación de impacto regulatorio y mejora regulatoria](../curriculum/modulos/modulo-92.md)
+2. 📚 [**Módulo 11 — Teoría de la Constitución y bases de la institucionalidad**](../curriculum/modulos/modulo-11.md) (clases 11-01 a 11-17). Para el marco constitucional dentro del cual se legisla: supremacía, reforma y límites.
+   Clases clave: [11-03 · Supremacía constitucional y fuerza normativa](../curriculum/modulos/modulo-11.md), [11-06 · Interpretación constitucional y sus métodos](../curriculum/modulos/modulo-11.md), [11-14 · Reforma constitucional y sus límites](../curriculum/modulos/modulo-11.md)
+3. 📚 [**Módulo 14 — Orgánica del Estado: poderes, Congreso y proceso legislativo**](../curriculum/modulos/modulo-14.md) (clases 14-01 a 14-25). Es el módulo central: materias de ley, iniciativa, tramitación, urgencias y veto.
+   Clases clave: [14-09 · Materias de ley y jerarquía de las leyes](../curriculum/modulos/modulo-14.md), [14-10 · Iniciativa, tramitación y urgencias legislativas](../curriculum/modulos/modulo-14.md), [14-12 · Veto y promulgación de la ley](../curriculum/modulos/modulo-14.md)
+4. 📚 [**Módulo 15 — Derecho administrativo general**](../curriculum/modulos/modulo-15.md) (clases 15-01 a 15-26). Para entender potestades administrativas, el procedimiento y la reglamentación que desarrolla la ley.
+   Clases clave: [14-04 · Potestad reglamentaria y decretos](../curriculum/modulos/modulo-14.md), [15-06 · Potestades administrativas y discrecionalidad](../curriculum/modulos/modulo-15.md), [15-09 · Procedimiento administrativo general](../curriculum/modulos/modulo-15.md)
+5. 📚 [**Módulo 18 — Transparencia, datos personales y gobierno abierto**](../curriculum/modulos/modulo-18.md) (clases 18-01 a 18-14). Transparencia, datos personales y gobierno abierto: lo que toda ley moderna debe considerar.
+   Clases clave: [18-01 · Principio de transparencia y publicidad](../curriculum/modulos/modulo-18.md), [18-05 · Derecho a la protección de datos personales](../curriculum/modulos/modulo-18.md), [18-08 · Gobierno abierto y datos abiertos](../curriculum/modulos/modulo-18.md)
+6. 📚 [**Módulo 78 — Escritura jurídica y técnica legislativa**](../curriculum/modulos/modulo-78.md) (clases 78-01 a 78-22). Técnica legislativa: estructura del proyecto, definiciones, remisiones y revisión de calidad.
+   Clases clave: [78-13 · Técnica legislativa: estructura de un proyecto de ley](../curriculum/modulos/modulo-78.md), [78-14 · Definiciones, remisiones y coherencia normativa en la redacción de leyes](../curriculum/modulos/modulo-78.md), [78-15 · Revisión, edición y control de calidad de textos jurídicos](../curriculum/modulos/modulo-78.md)
+7. 📚 [**Módulo 89 — Derecho electoral, partidos políticos y participación ciudadana**](../curriculum/modulos/modulo-89.md) (clases 89-01 a 89-18). Ordena las reglas electorales y de financiamiento de la política, base de muchas reformas.
+   Clases clave: [89-05 · Tribunal Calificador de Elecciones y tribunales electorales regionales](../curriculum/modulos/modulo-89.md), [89-06 · Reclamaciones, calificación y escrutinio de elecciones](../curriculum/modulos/modulo-89.md), [89-08 · Financiamiento público y privado de la política](../curriculum/modulos/modulo-89.md)
+8. 📚 [**Módulo 96 — Análisis económico del Derecho y políticas públicas**](../curriculum/modulos/modulo-96.md) (clases 96-01 a 96-18). Entrega herramientas de análisis costo-beneficio y evaluación de impacto regulatorio para diseñar normas.
+   Clases clave: [96-01 · Fundamentos del análisis económico del Derecho](../curriculum/modulos/modulo-96.md), [96-09 · Análisis costo-beneficio de normas y proyectos](../curriculum/modulos/modulo-96.md), [96-10 · Evaluación de impacto regulatorio y mejora regulatoria](../curriculum/modulos/modulo-96.md)
 
 ### Ampliación
 
-- [Módulo 11 — Derechos fundamentales y garantías constitucionales](../curriculum/modulos/modulo-11.md): Derechos fundamentales: límites sustantivos de toda ley.
-- [Módulo 12 — Justicia constitucional y Tribunal Constitucional](../curriculum/modulos/modulo-12.md): Justicia constitucional: control del Tribunal Constitucional.
-- [Módulo 15 — Derecho administrativo sancionador y responsabilidad del Estado](../curriculum/modulos/modulo-15.md): Derecho administrativo sancionador: diseñar sanciones con garantías.
-- [Módulo 69 — Derecho internacional público y tratados](../curriculum/modulos/modulo-69.md): Derecho internacional público y tratados que la ley debe respetar.
-- [Módulo 73 — Derecho comparado: civil law y common law](../curriculum/modulos/modulo-73.md): Derecho comparado: aprender de soluciones de otros países.
+- [Módulo 12 — Derechos fundamentales y garantías constitucionales](../curriculum/modulos/modulo-12.md): Derechos fundamentales: límites sustantivos de toda ley.
+- [Módulo 13 — Justicia constitucional y Tribunal Constitucional](../curriculum/modulos/modulo-13.md): Justicia constitucional: control del Tribunal Constitucional.
+- [Módulo 16 — Derecho administrativo sancionador y responsabilidad del Estado](../curriculum/modulos/modulo-16.md): Derecho administrativo sancionador: diseñar sanciones con garantías.
+- [Módulo 73 — Derecho internacional público y tratados](../curriculum/modulos/modulo-73.md): Derecho internacional público y tratados que la ley debe respetar.
+- [Módulo 77 — Derecho comparado: civil law y common law](../curriculum/modulos/modulo-77.md): Derecho comparado: aprender de soluciones de otros países.
+- [Módulo 10 — Teoría política y del Estado](../curriculum/modulos/modulo-10.md) (complementario): Las ideas que la Constitución da por sabidas: Estado, soberanía, legitimidad, representación, formas de Estado y regímenes de gobierno.
 
 ### Práctica
 
@@ -127,11 +128,11 @@ El programa no habilita ni certifica para este rol.
 
 ## 🚀 Siguientes pasos
 
-1. Cursa los módulos 01, 08, 09 y 78.
-2. Estudia el módulo 13 con un proyecto real del sitio del Congreso al lado, solo como lectura.
+1. Cursa los módulos 01, 08, 09 y 82.
+2. Estudia el módulo 14 con un proyecto real del sitio del Congreso al lado, solo como lectura.
 3. Practica la verificación de vigencia del módulo 09 con una ficha de norma.
-4. Completa los módulos 10, 14 y 17.
-5. Escribe tu minuta e indicación ficticias con el módulo 74.
+4. Completa los módulos 11, 15 y 18.
+5. Escribe tu minuta e indicación ficticias con el módulo 78.
 6. Consulta en la fuente oficial los requisitos vigentes del lugar donde quieres trabajar.
 
 ---

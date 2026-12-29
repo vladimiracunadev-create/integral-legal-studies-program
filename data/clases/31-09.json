@@ -1,0 +1,5 @@
+{"figuras":[
+{"tipo":"jerarquia","titulo":"Puerta de entrada de la apelación","alt":"Qué resoluciones se apelan y cómo","niveles":[{"t":"Definitiva de primera instancia","d":"Directa, diez días."},{"t":"Interlocutoria de primera instancia","d":"Directa, cinco días."},{"t":"Auto o decreto que altera el trámite","d":"Solo en subsidio de reposición."},{"t":"Trámite regular","d":"No se apela."}]},
+{"tipo":"comparacion","titulo":"Efectos de la apelación","alt":"Efecto devolutivo frente a ambos efectos","columnas":[{"t":"Solo devolutivo","items":["El inferior sigue","Puede ejecutarse","Cabe orden de no innovar","Autos e interlocutorias"]},{"t":"Ambos efectos","items":["Se suspende al inferior","No hay cumplimiento","Regla si la ley no dice otra cosa"]}]},
+{"tipo":"linea","titulo":"De la notificación a la vista","alt":"Secuencia de la segunda instancia","hitos":[{"t":"Notificación","d":"Corren cinco o diez días."},{"t":"Concesión y remisión","d":"Antecedentes electrónicos."},{"t":"Certificación","d":"Cinco días para alegatos o adhesión."},{"t":"Admisibilidad","d":"Examen en cuenta."},{"t":"Vista","d":"Relación y alegatos de media hora."}]}
+]}

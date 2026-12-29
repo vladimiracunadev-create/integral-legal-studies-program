@@ -1,0 +1,5 @@
+{"figuras":[
+{"tipo":"comparacion","titulo":"Las dos puertas del artículo 181","alt":"Reposición sin nuevos antecedentes y modificación con nuevos antecedentes","columnas":[{"t":"Sin antecedentes nuevos","items":["Cinco días fatales","Se resuelve de plano","Negativa inapelable"]},{"t":"Con antecedentes nuevos","items":["Pueden hacerse valer sobre lo firme","Deben exigir el cambio","Se acompaña lo nuevo"]}]},
+{"tipo":"mapa","titulo":"Plazos según la resolución","alt":"Mapa de plazos de reposición","centro":"¿Qué se repone?","detalle":"Primero la regla especial","ramas":[{"t":"Auto o decreto","d":"Cinco días."},{"t":"Auto de prueba","d":"Tres días, puntos de prueba."},{"t":"Citación a sentencia","d":"Tres días, error de hecho."},{"t":"Multa de policía local","d":"Treinta días, según su ley."}]},
+{"tipo":"flujo","titulo":"Decidir y redactar una reposición","alt":"Secuencia de decisión para reponer","pasos":[{"t":"Clasificar","d":"Sentencia, auto o decreto."},{"t":"Plazo","d":"Regla especial o general."},{"t":"Apelación","d":"Subsidiaria si procede."},{"t":"Escribir","d":"Petición concreta y fundamento."},{"t":"Presentar","d":"Dentro del plazo fatal."}]}
+]}

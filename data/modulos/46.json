@@ -1,84 +1,89 @@
 {
- "de_que_trata": "Si el módulo anterior mira a una persona que trabaja, este mira a las personas que se organizan para trabajar mejor. Empieza por la libertad sindical y los estándares de la Organización Internacional del Trabajo, que son el piso común de todo sistema. Luego recorre las organizaciones sindicales: cómo se constituyen, qué tipos existen, cómo funcionan sus asambleas y qué protección tienen sus dirigentes mediante el fuero. Se explican también las prácticas antisindicales y desleales, que son las conductas con que se debilita a un sindicato.\n\nLa segunda parte estudia la negociación colectiva: quiénes pueden negociar, cómo es el procedimiento reglado, qué contenido tiene un instrumento colectivo y qué efectos produce. Se incluyen los servicios mínimos y equipos de emergencia, y la huelga, con su concepto, efectos y reemplazo.\n\nLa tercera parte trata de cómo se resuelven los conflictos: mediación y conciliación, negociación con organizaciones sindicales y reuniones de negociación, desde la preparación hasta el cierre del instrumento. Se agrega el sector público y sus límites, y una mirada comparada del diálogo social.\n\nCon ejemplos FICTICIOS de empresas y sindicatos, el módulo enseña a preparar una mesa, entender las posiciones de ambas partes y redactar acuerdos que se puedan cumplir.",
- "por_que_aqui": "El módulo viene después de Derecho del trabajo individual porque el derecho colectivo parte de lo que el contrato individual no puede resolver solo: la desigualdad de poder entre trabajador y empleador. Presupone ideas de contrato, jornada y remuneración y de término de la relación, que se usan como contenido de la negociación.\n\nHabilita a Proceso laboral, seguridad social y riesgos del trabajo, donde se tramitan prácticas antisindicales y tutela. Se conecta con Medios alternativos: negociación, mediación y arbitraje, que ofrece herramientas generales que aquí se aplican al conflicto laboral. También se vincula con Previsión social y con Derecho de la empresa, porque lo que se negocia afecta costos y organización.\n\nEs el módulo que une el derecho colectivo con la práctica de la negociación: permite comprender las posiciones del sindicato y de la empresa y preparar una mesa como ejercicio de estudio.",
- "antes_de_empezar": "No se requiere haber participado en un sindicato ni haber negociado. Sí conviene tener claro el contrato individual y la noción de orden público laboral. Un hábito útil es leer cada situación desde ambas partes: qué quiere el sindicato, qué quiere la empresa y qué permite la ley.\n\nLos plazos, quórums y porcentajes exactos se verifican siempre en la norma vigente y en la Dirección del Trabajo. En el módulo se enseña la lógica, no se transcriben cifras. Los casos son FICTICIOS, sin datos personales.",
+ "de_que_trata": "Este módulo lleva el Derecho penal y la prueba al entorno digital. Parte con el concepto y la clasificación de la delincuencia informática, la normativa chilena y los delitos más conocidos: acceso ilícito, sabotaje, fraude informático, suplantación de identidad, interceptación, espionaje, ransomware, extorsión digital y delitos sexuales en línea. Se suman figuras actuales, como los delitos con inteligencia artificial, la difusión no consentida de imágenes íntimas y el hostigamiento en línea.\n\nLa segunda parte se centra en la prueba. Explica qué es evidencia digital, cuándo es admisible, cómo se adquiere y se preserva y qué se analiza en dispositivos móviles y redes. Presenta el OSINT, es decir, investigación en fuentes abiertas, con su metodología y, sobre todo, con sus límites éticos y legales.\n\nLa tercera parte trata de cooperación y garantías: el Convenio de Budapest, la conservación de datos de tráfico, los requerimientos a plataformas extranjeras, las redes de cooperación 24/7, la protección de datos personales y el uso de software de análisis de vínculos. Cierra con el fraude con tarjetas y transferencias, que se distingue del fraude informático.\n\nQuien estudia el módulo aprende a analizar un caso digital FICTICIO sin confundir tecnología con derecho, y sin sacrificar garantías por velocidad.",
+ "por_que_aqui": "El módulo requiere Proceso penal, para saber cómo se autoriza una diligencia, y Criminalística y cadena de custodia, porque la evidencia digital sigue la misma lógica de preservación aunque cambie el soporte. Por eso viene después de ambos y se ubica en la parte final del bloque penal.\n\nSe vincula con Delitos económicos y compliance, donde aparecen fraudes y lavado con medios digitales; con Crimen organizado, por las plataformas y criptoactivos; con Transparencia, datos personales y gobierno abierto (Bloque B), donde se estudian los principios de protección de datos que aquí se aplican a la investigación penal, y con LegalTech, datos, ciberseguridad e inteligencia artificial jurídica (Bloque H), que desarrolla la dimensión técnica y de IA. También dialoga con Telecomunicaciones, medios y plataformas, que trata la responsabilidad de intermediarios.\n\nSu rasgo propio es que obliga a pensar a la vez en tres planos: la técnica (cómo se obtiene el dato), la ley (con qué autorización) y la ética (hasta dónde se puede mirar).",
+ "antes_de_empezar": "No necesitas ser programador. Se explican los conceptos técnicos con ejemplos sencillos, como entender una copia forense como la fotocopia certificada de un documento. Sí se requiere cuidado: no pruebes técnicas de intrusión en sistemas reales ni uses datos de otras personas. Todos los casos son FICTICIOS.\n\nAnte cada fuente digital que proponga una clase, verifica tres cosas: si hay autorización, si se afectó la intimidad y si se puede autenticar. Verifica el alcance de la normativa de datos y de los tratados en las fuentes oficiales.",
  "conceptos_clave": [
   {
-   "titulo": "Libertad sindical",
-   "texto": "Es el derecho a organizarse sin permiso previo y sin represalias. Se parece al derecho de reunión, pero aplicado al mundo del trabajo: nadie debería temer perder su empleo por formar un sindicato."
+   "titulo": "Evidencia digital frágil",
+   "texto": "Los datos digitales se copian y se alteran con facilidad, por eso se preservan con copias verificables y registro de cada paso. Es como un papel que se borra al tocarlo: se trabaja sobre una copia y se guarda el original."
   },
   {
-   "titulo": "Fuero y práctica antisindical",
-   "texto": "El fuero protege a ciertos dirigentes frente al despido; la práctica antisindical sanciona conductas que dañan la organización. En un caso FICTICIO, trasladar sin razón a quien preside el sindicato podría examinarse bajo estas figuras."
+   "titulo": "Autenticidad e integridad",
+   "texto": "Un archivo vale como prueba si se puede demostrar de dónde viene y que no cambió. Los métodos de verificación ayudan a afirmarlo. Una captura de pantalla FICTICIA sin contexto es débil; una copia con registro es más sólida."
   },
   {
-   "titulo": "Negociación colectiva reglada",
-   "texto": "Es un procedimiento con etapas, plazos y documentos, que busca un instrumento colectivo. Sirve como mapa: si una parte se salta una etapa, el resultado puede ser impugnado."
+   "titulo": "OSINT y límites",
+   "texto": "Recoger información pública no es lo mismo que invadir la intimidad. Que algo sea accesible no significa que su uso sea libre: importan la finalidad, la protección de datos y la legalidad de la fuente."
   },
   {
-   "titulo": "Huelga y servicios mínimos",
-   "texto": "La huelga es un derecho con efectos sobre el contrato y con reglas, como los servicios mínimos para proteger bienes y servicios esenciales. Se explica con ejemplos de empresas FICTICIAS que operan servicios críticos."
+   "titulo": "Fraude informático y fraude con tarjetas",
+   "texto": "Hackear un sistema y engañar a una persona para que transfiera dinero son hechos distintos, con tipos penales y reclamos diferentes, incluyendo el reclamo ante el emisor de la tarjeta."
   },
   {
-   "titulo": "Diálogo social",
-   "texto": "Es la participación organizada de trabajadores, empleadores y Estado para decidir políticas laborales. Ofrece una alternativa a la confrontación: se discute en mesas formales antes del conflicto."
+   "titulo": "Cooperación internacional digital",
+   "texto": "Los datos están en servidores en otros países. Para obtenerlos se usan convenios, redes de contacto 24/7 y requerimientos a plataformas, con plazos y requisitos que hay que verificar."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que negociar colectivamente solo significa pedir aumentos.",
-   "correccion": "También se negocian condiciones, beneficios, jornada y procedimientos."
+   "error": "Creer que todo lo que se ve en línea puede usarse en un proceso.",
+   "correccion": "Debe obtenerse lícitamente y autenticarse; la finalidad y la protección de datos importan."
   },
   {
-   "error": "Pensar que el fuero protege a cualquier trabajador de cualquier despido.",
-   "correccion": "Protege a las personas que la norma indica y dentro de ciertas condiciones."
+   "error": "Pensar que una captura de pantalla es prueba suficiente.",
+   "correccion": "Suele requerir verificación de origen, contexto y, a veces, pericia."
   },
   {
-   "error": "Confundir mediación con conciliación.",
-   "correccion": "En la mediación una persona facilita el diálogo para que las partes construyan su propio acuerdo; en la conciliación quien conduce puede proponer bases de arreglo. Si cada vía es voluntaria o si la ley o el tribunal exigen intentarla en cierta instancia se verifica en la fuente oficial."
+   "error": "Confundir suplantación de identidad con acceso ilícito.",
+   "correccion": "Son conductas distintas con tipos distintos."
   },
   {
-   "error": "Suponer que el empleador puede reemplazar a huelguistas sin límite.",
-   "correccion": "Existen reglas sobre reemplazo y sus consecuencias."
+   "error": "Suponer que la IA elimina la responsabilidad humana.",
+   "correccion": "La responsabilidad del proveedor y del usuario se analiza con los tipos vigentes."
   },
   {
-   "error": "Asumir que el sector público negocia igual que el privado.",
-   "correccion": "Tiene límites propios, porque se vincula con presupuesto y funciones públicas."
+   "error": "Creer que el software de análisis de vínculos no necesita control.",
+   "correccion": "Su uso implica tratamiento de datos y afecta derechos; requiere control judicial y límites."
   },
   {
-   "error": "Ignorar el acta de una asamblea.",
-   "correccion": "La convocatoria, el quórum y el acta determinan la validez de lo que se decida."
+   "error": "Considerar que la cooperación informal reemplaza la asistencia mutua.",
+   "correccion": "Puede ser útil como primer paso, pero no siempre vale como prueba."
   }
  ],
  "al_terminar": [
-  "Podrás explicar la libertad sindical y los estándares de la OIT.",
-  "Podrás describir cómo se constituye un sindicato y qué protección tienen sus dirigentes.",
-  "Podrás reconocer prácticas antisindicales y desleales en casos FICTICIOS.",
-  "Podrás seguir el procedimiento de negociación colectiva reglada y el contenido del instrumento colectivo.",
-  "Podrás explicar la huelga, los servicios mínimos y las reglas de reemplazo.",
-  "Podrás distinguir mediación y conciliación y preparar una mesa de negociación.",
-  "Podrás redactar el acta de una asamblea con convocatoria y quórum."
+  "Podrás clasificar un delito informático y asociarlo con una figura penal vigente.",
+  "Podrás explicar cómo se preserva y se autentica una evidencia digital.",
+  "Podrás describir qué se analiza en un dispositivo móvil y en una red.",
+  "Podrás aplicar OSINT con reglas éticas y legales a un caso FICTICIO.",
+  "Podrás explicar cómo funciona el Convenio de Budapest y las redes de cooperación.",
+  "Podrás distinguir fraude informático, fraude con tarjetas y suplantación de identidad.",
+  "Podrás evaluar el uso de software de análisis de vínculos desde la protección de datos."
  ],
- "como_estudiar": "Estudia primero sindicatos, luego negociación, huelga y por último solución de conflictos. Para cada tema, arma una tabla «actor, derecho, límite, vía de reclamo». Cuando llegues a las clases de reuniones, practica con un caso FICTICIO: prepara posiciones de la empresa y del sindicato, y escribe un acta de acuerdos.\n\nEl laboratorio adversarial de este módulo pone a prueba tu neutralidad: debes defender primero la posición del sindicato y luego la de la empresa sobre un mismo hecho, y señalar qué etapa, plazo o prueba le falta a cada una. Si pides a una IA un resumen del procedimiento reglado, tómalo como borrador y contrástalo con la fuente. Resuelve la evaluación aplicada y la integración, y verifica en la fuente oficial cada quórum, plazo o porcentaje antes de usarlo.",
+ "como_estudiar": "Empieza por los tipos penales, sigue con la prueba digital y termina con cooperación y garantías. Después de cada clase, construye una tabla de «qué dato, dónde está, quién lo controla, cómo se obtiene lícitamente». Practica con un caso FICTICIO de ransomware o de suplantación y reconstruye su investigación paso a paso.\n\nEn el laboratorio adversarial detecta errores de preservación (trabajar sobre el original, copias sin verificación), capturas de pantalla sin contexto y búsquedas OSINT que invaden la intimidad. Recuerda que la IA nunca es fuente: si genera o analiza una imagen, se trata como hipótesis hasta que un perito la autentique. Luego resuelve la evaluación aplicada y la integración, y comprueba en la fuente oficial los instrumentos internacionales citados.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente y fecha de publicación de las normas sobre organizaciones sindicales y negociación colectiva, para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Normas sobre delitos informáticos, prueba digital y datos personales, con texto vigente y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Dirección del Trabajo",
-   "descripcion": "Registro de organizaciones sindicales, dictámenes y mediación.",
-   "url": "https://www.dt.gob.cl"
+   "nombre": "Ministerio Público: Fiscalía de Chile",
+   "descripcion": "Unidades de cibercrimen y cooperación internacional.",
+   "url": "https://www.fiscaliadechile.cl"
   },
   {
-   "nombre": "Organización Internacional del Trabajo: NORMLEX",
-   "descripcion": "Convenios y comentarios sobre libertad sindical y negociación colectiva.",
-   "url": "https://normlex.ilo.org"
+   "nombre": "Consejo para la Transparencia",
+   "descripcion": "Acceso a la información pública y transparencia; la reforma de la protección de datos personales se verifica en la fuente oficial al desarrollar la clase.",
+   "url": "https://www.consejotransparencia.cl"
+  },
+  {
+   "nombre": "Ministerio de Relaciones Exteriores",
+   "descripcion": "Tratados internacionales y cooperación.",
+   "url": "https://www.minrel.gob.cl"
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Sentencias sobre prácticas antisindicales, tutela y huelga, para ubicar tribunal, rol y fecha de las decisiones que se comentan.",
+   "descripcion": "Resoluciones sobre prueba electrónica y delitos informáticos, con tribunal, rol y fecha.",
    "url": "https://www.pjud.cl"
   }
  ]

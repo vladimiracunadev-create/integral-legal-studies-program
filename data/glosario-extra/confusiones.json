@@ -47,7 +47,7 @@
   "diferencia": "La ratio decidendi es la razón necesaria para resolver el caso; el obiter dictum es una consideración accesoria que no sostiene la decisión.",
   "modulos": [
    8,
-   73
+   77
   ]
  },
  {
@@ -98,7 +98,7 @@
   "diferencia": "La falacia ataca a la persona para descartar su argumento; impugnar la credibilidad de un testigo cuestiona, con hechos pertinentes, la fiabilidad de su relato.",
   "modulos": [
    5,
-   75
+   79
   ]
  },
  {
@@ -107,7 +107,7 @@
   "diferencia": "Una norma es válida si fue dictada según las reglas del sistema; es eficaz si en la práctica se cumple o se aplica.",
   "modulos": [
    4,
-   93
+   97
   ]
  },
  {
@@ -139,8 +139,8 @@
   "b": "reglamento",
   "diferencia": "La ley nace del procedimiento legislativo; el reglamento lo dicta una autoridad administrativa y queda subordinado a la Constitución y a la ley.",
   "modulos": [
-   13,
-   14
+   14,
+   15
   ]
  },
  {
@@ -148,7 +148,7 @@
   "b": "mensaje",
   "diferencia": "La moción es un proyecto de ley iniciado por parlamentarios; el mensaje, el que inicia el Presidente de la República.",
   "modulos": [
-   13
+   14
   ]
  },
  {
@@ -156,8 +156,8 @@
   "b": "recurso de amparo",
   "diferencia": "La protección cautela ciertos derechos fundamentales frente a actos u omisiones arbitrarios o ilegales; el amparo resguarda la libertad personal y la seguridad individual.",
   "modulos": [
-   11,
-   12
+   12,
+   13
   ]
  },
  {
@@ -165,7 +165,7 @@
   "b": "inconstitucionalidad",
   "diferencia": "La inaplicabilidad impide aplicar un precepto legal en una gestión concreta; la declaración de inconstitucionalidad lo expulsa del ordenamiento con efectos generales.",
   "modulos": [
-   12
+   13
   ]
  },
  {
@@ -173,8 +173,8 @@
   "b": "potestad reglamentaria",
   "diferencia": "La reserva legal entrega ciertas materias solo a la ley; la potestad reglamentaria permite dictar normas administrativas dentro de los límites que la ley y la Constitución fijan.",
   "modulos": [
-   10,
-   13
+   11,
+   14
   ]
  },
  {
@@ -182,7 +182,7 @@
   "b": "descentralización",
   "diferencia": "La desconcentración radica atribuciones en un órgano inferior sin separar personalidad jurídica; la descentralización las entrega a un ente con personalidad propia.",
   "modulos": [
-   14
+   15
   ]
  },
  {
@@ -190,7 +190,7 @@
   "b": "delegación de atribuciones",
   "diferencia": "En la delegación de firma el delegante sigue siendo quien decide; en la de atribuciones se traspasa el ejercicio de la competencia al delegado.",
   "modulos": [
-   14
+   15
   ]
  },
  {
@@ -198,7 +198,7 @@
   "b": "revocación",
   "diferencia": "La invalidación deja sin efecto un acto por ser contrario a Derecho; la revocación lo hace por razones de mérito u oportunidad.",
   "modulos": [
-   14
+   15
   ]
  },
  {
@@ -206,7 +206,7 @@
   "b": "recurso jerárquico",
   "diferencia": "La reposición se presenta ante el mismo órgano que dictó el acto; el jerárquico, ante su superior.",
   "modulos": [
-   14
+   15
   ]
  },
  {
@@ -214,8 +214,8 @@
   "b": "arbitrariedad",
   "diferencia": "La discrecionalidad permite elegir entre opciones lícitas fundando la decisión; la arbitrariedad es actuar sin razón suficiente o por mero capricho.",
   "modulos": [
-   14,
-   15
+   15,
+   16
   ]
  },
  {
@@ -223,8 +223,8 @@
   "b": "pena penal",
   "diferencia": "La multa administrativa la impone un órgano de la Administración por infracción a su regulación; la pena penal la impone un tribunal con competencia penal por un delito.",
   "modulos": [
-   15,
-   32
+   16,
+   35
   ]
  },
  {
@@ -232,7 +232,7 @@
   "b": "responsabilidad objetiva",
   "diferencia": "La falta de servicio exige que el servicio no funcionara, lo hiciera mal o tarde; la responsabilidad objetiva prescinde de cualquier reproche al funcionamiento.",
   "modulos": [
-   15
+   16
   ]
  },
  {
@@ -240,7 +240,7 @@
   "b": "trato directo",
   "diferencia": "La licitación pública convoca abiertamente a ofertar; el trato directo contrata sin concurso, solo en los casos que la normativa permite y con fundamento.",
   "modulos": [
-   16
+   17
   ]
  },
  {
@@ -248,8 +248,8 @@
   "b": "Consejo para la Transparencia",
   "diferencia": "La Contraloría controla la legalidad y el uso de recursos de la Administración; el Consejo vela por el acceso a la información y la transparencia.",
   "modulos": [
-   16,
-   17
+   17,
+   18
   ]
  },
  {
@@ -257,7 +257,7 @@
   "b": "transparencia pasiva",
   "diferencia": "La activa obliga a publicar información sin que nadie la pida; la pasiva, a entregarla cuando se solicita.",
   "modulos": [
-   17
+   18
   ]
  },
  {
@@ -265,7 +265,7 @@
   "b": "dato sensible",
   "diferencia": "Dato personal es toda información sobre una persona identificada o identificable; el sensible toca aspectos íntimos y recibe protección reforzada.",
   "modulos": [
-   17
+   18
   ]
  },
  {
@@ -273,8 +273,8 @@
   "b": "seudonimización",
   "diferencia": "La anonimización impide volver a identificar a la persona; la seudonimización reemplaza identificadores, pero permite reidentificar con información adicional.",
   "modulos": [
-   17,
-   81
+   18,
+   85
   ]
  },
  {
@@ -282,8 +282,8 @@
   "b": "culpa civil",
   "diferencia": "El dolo es la intención de causar daño; la culpa es falta de la diligencia debida, sin esa intención.",
   "modulos": [
-   20,
-   22
+   22,
+   24
   ]
  },
  {
@@ -291,8 +291,8 @@
   "b": "caducidad",
   "diferencia": "La prescripción extingue acciones o permite adquirir por el paso del tiempo y debe, por regla general, alegarse; la caducidad extingue el derecho de actuar al vencer el término y suele operar de pleno derecho.",
   "modulos": [
-   19,
-   20
+   21,
+   22
   ]
  },
  {
@@ -300,8 +300,8 @@
   "b": "capacidad de ejercicio",
   "diferencia": "La de goce es la aptitud para ser titular de derechos; la de ejercicio, para ejercerlos por sí mismo.",
   "modulos": [
-   18,
-   19
+   20,
+   21
   ]
  },
  {
@@ -309,7 +309,7 @@
   "b": "persona jurídica",
   "diferencia": "La natural es todo individuo de la especie humana; la jurídica, una entidad ficticia capaz de derechos y obligaciones, representada por sus órganos o mandatarios.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -317,8 +317,8 @@
   "b": "bien inmueble",
   "diferencia": "El mueble puede trasladarse sin alterarse; el inmueble no, o la ley lo trata como tal por adherencia o destinación.",
   "modulos": [
-   18,
-   23
+   20,
+   25
   ]
  },
  {
@@ -326,7 +326,7 @@
   "b": "nulidad relativa",
   "diferencia": "La absoluta protege el interés general y puede alegarla todo interesado, con las excepciones legales; la relativa protege a ciertas personas y admite ratificación.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -334,7 +334,7 @@
   "b": "nulidad",
   "diferencia": "Para quienes la admiten (es discutido en Chile), la inexistencia supone que falta un elemento para que el acto nazca; la nulidad, que nació con un vicio y debe declararse.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -342,8 +342,8 @@
   "b": "contrato unilateral",
   "diferencia": "El acto unilateral se forma con una sola voluntad; el contrato unilateral requiere acuerdo, pero solo una parte se obliga.",
   "modulos": [
-   19,
-   21
+   21,
+   23
   ]
  },
  {
@@ -351,7 +351,7 @@
   "b": "fuerza",
   "diferencia": "El error es una representación falsa de la realidad; la fuerza es la presión que infunde temor para obtener el consentimiento.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -359,7 +359,7 @@
   "b": "plazo",
   "diferencia": "La condición depende de un hecho futuro e incierto; el plazo, de un hecho futuro y cierto.",
   "modulos": [
-   20
+   22
   ]
  },
  {
@@ -367,7 +367,7 @@
   "b": "indivisibilidad",
   "diferencia": "En la solidaridad cada deudor debe el total por ley, contrato o testamento; en la indivisibilidad el total se exige porque el objeto no admite cumplirse por partes.",
   "modulos": [
-   20
+   22
   ]
  },
  {
@@ -375,7 +375,7 @@
   "b": "subrogación",
   "diferencia": "La novación extingue una obligación y la reemplaza por otra; la subrogación mantiene la obligación y cambia quien ocupa el lugar del acreedor.",
   "modulos": [
-   20
+   22
   ]
  },
  {
@@ -383,8 +383,8 @@
   "b": "resciliación",
   "diferencia": "La resolución deja sin efecto un contrato por cumplirse una condición resolutoria, como el incumplimiento; la resciliación es el acuerdo de las partes para dejarlo sin efecto.",
   "modulos": [
-   20,
-   21
+   22,
+   23
   ]
  },
  {
@@ -392,8 +392,8 @@
   "b": "rescisión",
   "diferencia": "La resolución deriva de un hecho posterior, como el incumplimiento; la rescisión es la invalidación por un vicio de nulidad relativa.",
   "modulos": [
-   19,
-   20
+   21,
+   22
   ]
  },
  {
@@ -401,8 +401,8 @@
   "b": "indemnización de perjuicios",
   "diferencia": "La cláusula penal fija de antemano una pena por incumplir; la indemnización ordinaria exige probar el daño y su monto.",
   "modulos": [
-   20,
-   22
+   22,
+   24
   ]
  },
  {
@@ -410,8 +410,8 @@
   "b": "representación",
   "diferencia": "El mandato es un contrato que encarga gestiones; la representación es el efecto de que lo actuado obligue directamente a otro, y puede existir sin mandato.",
   "modulos": [
-   19,
-   21
+   21,
+   23
   ]
  },
  {
@@ -419,7 +419,7 @@
   "b": "mutuo",
   "diferencia": "En el comodato se presta una cosa para usarla y devolver la misma; en el mutuo se prestan cosas fungibles y se restituye igual cantidad y calidad.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -427,7 +427,7 @@
   "b": "promesa de compraventa",
   "diferencia": "La compraventa obliga a dar la cosa y pagar el precio; la promesa obliga a celebrar más adelante el contrato prometido.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -435,8 +435,8 @@
   "b": "usufructo",
   "diferencia": "El arrendamiento es un contrato que da un derecho personal de goce a cambio de renta; el usufructo es un derecho real de usar y gozar cosa ajena.",
   "modulos": [
-   21,
-   23
+   23,
+   25
   ]
  },
  {
@@ -444,7 +444,7 @@
   "b": "responsabilidad extracontractual",
   "diferencia": "La contractual nace del incumplimiento de una obligación previa; la extracontractual, de un daño causado sin vínculo previo que rija el hecho.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -452,7 +452,7 @@
   "b": "lucro cesante",
   "diferencia": "El daño emergente es la pérdida efectiva sufrida; el lucro cesante, la ganancia que se dejó de obtener.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -460,7 +460,7 @@
   "b": "mera tenencia",
   "diferencia": "El poseedor tiene la cosa con ánimo de señor y dueño; el mero tenedor reconoce dominio ajeno.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -468,7 +468,7 @@
   "b": "modo de adquirir",
   "diferencia": "El título es el antecedente que justifica la adquisición; el modo, el hecho que la produce, como la tradición.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -476,7 +476,7 @@
   "b": "entrega",
   "diferencia": "La tradición es un modo de transferir el dominio con intención de dar y adquirirlo; la mera entrega puede solo trasladar la tenencia.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -484,7 +484,7 @@
   "b": "acción posesoria",
   "diferencia": "La reivindicatoria la ejerce el dueño sin posesión para recuperar la cosa; las posesorias protegen la posesión de inmuebles y derechos reales constituidos en ellos.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -492,8 +492,8 @@
   "b": "prenda",
   "diferencia": "La hipoteca grava inmuebles que siguen en poder del deudor; la prenda recae sobre muebles, con o sin desplazamiento según su tipo.",
   "modulos": [
-   23,
-   21
+   25,
+   23
   ]
  },
  {
@@ -501,7 +501,7 @@
   "b": "nulidad de matrimonio",
   "diferencia": "El divorcio pone término a un matrimonio válido; la nulidad declara que hubo un vicio al celebrarlo.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -509,7 +509,7 @@
   "b": "divorcio",
   "diferencia": "La separación judicial suspende ciertos efectos sin disolver el vínculo; el divorcio lo disuelve.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -517,7 +517,7 @@
   "b": "participación en los gananciales",
   "diferencia": "En la sociedad conyugal se forma un haber común; en la participación cada cónyuge administra lo suyo y al término se compensan las ganancias.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -525,7 +525,7 @@
   "b": "acuerdo de unión civil",
   "diferencia": "Ambos crean vínculos familiares reconocidos, pero difieren en requisitos, efectos, régimen patrimonial y forma de terminar.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -533,8 +533,8 @@
   "b": "patria potestad",
   "diferencia": "El cuidado personal se refiere a la crianza del hijo; la patria potestad, a derechos y deberes sobre sus bienes y su representación.",
   "modulos": [
-   24,
-   25
+   26,
+   27
   ]
  },
  {
@@ -542,7 +542,7 @@
   "b": "compensación económica",
   "diferencia": "Los alimentos cubren necesidades actuales; la compensación repara el menoscabo de un cónyuge o conviviente civil que se dedicó al hogar o los hijos.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -550,8 +550,8 @@
   "b": "medida cautelar",
   "diferencia": "La de protección busca resguardar derechos de niños o víctimas; la cautelar asegura el resultado o los fines de un proceso.",
   "modulos": [
-   25,
-   27
+   27,
+   30
   ]
  },
  {
@@ -559,7 +559,7 @@
   "b": "legado",
   "diferencia": "El heredero sucede en la universalidad o una cuota de ella; el legatario sucede a título singular, en una especie o cuerpo cierto o en cosas de un género determinado.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -567,7 +567,7 @@
   "b": "desheredamiento",
   "diferencia": "La indignidad opera por causales legales y se declara judicialmente; el desheredamiento lo dispone el testador en su testamento por causa legal.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -575,7 +575,7 @@
   "b": "pretensión",
   "diferencia": "La acción es el poder de pedir la intervención del tribunal; la pretensión, lo que concretamente se pide contra alguien.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -583,7 +583,7 @@
   "b": "competencia",
   "diferencia": "La jurisdicción es la función de juzgar; la competencia, la porción de ella asignada a cada tribunal.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -591,7 +591,7 @@
   "b": "excepción perentoria",
   "diferencia": "La dilatoria corrige o suspende el curso del procedimiento; la perentoria ataca el fondo de la pretensión.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -599,7 +599,7 @@
   "b": "sentencia interlocutoria",
   "diferencia": "La definitiva pone fin a la instancia resolviendo el asunto; la interlocutoria falla un incidente con derechos permanentes o sirve de base a otra resolución.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -607,7 +607,7 @@
   "b": "abandono del procedimiento",
   "diferencia": "El desistimiento es un acto de voluntad del demandante; el abandono resulta de la inactividad de las partes durante el tiempo que fija la ley.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -615,7 +615,7 @@
   "b": "casación",
   "diferencia": "La apelación permite revisar los hechos y el derecho ante el superior; la casación busca invalidar el fallo por vicios o infracciones legales determinadas.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -623,7 +623,7 @@
   "b": "juicio ejecutivo",
   "diferencia": "El declarativo busca que se reconozca un derecho discutido; el ejecutivo, exigir una obligación que consta en un título con mérito ejecutivo.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -631,7 +631,7 @@
   "b": "arbitraje",
   "diferencia": "El mediador ayuda a las partes a lograr su propio acuerdo; el árbitro decide el conflicto con efectos obligatorios.",
   "modulos": [
-   29
+   32
   ]
  },
  {
@@ -639,8 +639,8 @@
   "b": "conciliación",
   "diferencia": "La transacción es un contrato que termina o precave un litigio con concesiones recíprocas; la conciliación se logra ante el juez o conciliador dentro de un proceso o instancia.",
   "modulos": [
-   29,
-   21
+   32,
+   23
   ]
  },
  {
@@ -648,7 +648,7 @@
   "b": "instrumento privado",
   "diferencia": "El público es autorizado con las solemnidades legales por el funcionario competente; el privado carece de esa intervención.",
   "modulos": [
-   30
+   33
   ]
  },
  {
@@ -656,7 +656,7 @@
   "b": "anotación",
   "diferencia": "La inscripción registra definitivamente un acto o derecho; la anotación o repertorio deja constancia del ingreso o de una situación provisoria.",
   "modulos": [
-   30
+   33
   ]
  },
  {
@@ -664,7 +664,7 @@
   "b": "culpa consciente",
   "diferencia": "En el dolo eventual el autor acepta el resultado que prevé; en la culpa consciente lo prevé pero confía en que no ocurrirá.",
   "modulos": [
-   31
+   34
   ]
  },
  {
@@ -672,7 +672,7 @@
   "b": "antijuridicidad",
   "diferencia": "La tipicidad es que el hecho encaje en la descripción legal; la antijuridicidad, que además sea contrario al Derecho sin causal que lo justifique.",
   "modulos": [
-   31
+   34
   ]
  },
  {
@@ -680,7 +680,7 @@
   "b": "causal de exculpación",
   "diferencia": "La justificación vuelve lícito el hecho; la exculpación mantiene su ilicitud pero excluye el reproche personal.",
   "modulos": [
-   31
+   34
   ]
  },
  {
@@ -688,7 +688,7 @@
   "b": "estado de necesidad",
   "diferencia": "En la defensa se repele una agresión ilegítima; en la necesidad se sacrifica un bien para salvar otro ante un peligro.",
   "modulos": [
-   31
+   34
   ]
  },
  {
@@ -696,7 +696,7 @@
   "b": "delito frustrado",
   "diferencia": "En la tentativa se inicia la ejecución sin completarla; en el frustrado se hace todo lo necesario y el resultado no ocurre por causas ajenas.",
   "modulos": [
-   31
+   34
   ]
  },
  {
@@ -704,7 +704,7 @@
   "b": "cómplice",
   "diferencia": "El autor interviene en el hecho en las formas que la ley define como autoría; el cómplice coopera con actos anteriores o simultáneos sin ser autor.",
   "modulos": [
-   31
+   34
   ]
  },
  {
@@ -712,7 +712,7 @@
   "b": "medida de seguridad",
   "diferencia": "La pena sustitutiva reemplaza el cumplimiento de una pena privativa o restrictiva de libertad; la medida de seguridad responde a la peligrosidad de quien no puede ser penado.",
   "modulos": [
-   32
+   35
   ]
  },
  {
@@ -720,7 +720,7 @@
   "b": "robo",
   "diferencia": "Ambos se apropian de cosa ajena sin voluntad del dueño; el robo requiere violencia, intimidación o fuerza en las cosas.",
   "modulos": [
-   33
+   36
   ]
  },
  {
@@ -728,8 +728,8 @@
   "b": "apropiación indebida",
   "diferencia": "En la estafa el engaño lleva a la víctima a disponer; en la apropiación se recibe lícitamente con deber de devolver y luego se hace propio.",
   "modulos": [
-   33,
-   42
+   36,
+   45
   ]
  },
  {
@@ -737,7 +737,7 @@
   "b": "calumnia",
   "diferencia": "La injuria es una expresión o acción en deshonra, descrédito o menosprecio; la calumnia imputa un delito determinado, falso y perseguible de oficio.",
   "modulos": [
-   33
+   36
   ]
  },
  {
@@ -745,7 +745,7 @@
   "b": "parricidio",
   "diferencia": "El homicidio es matar a otro; el parricidio exige el vínculo especial que la ley describe entre autor y víctima.",
   "modulos": [
-   33
+   36
   ]
  },
  {
@@ -753,8 +753,8 @@
   "b": "acusación",
   "diferencia": "La formalización comunica al imputado, ante el juez de garantía, que se le investiga por ciertos hechos; con la acusación el fiscal pide que sea juzgado y señala las penas.",
   "modulos": [
-   34,
-   35
+   37,
+   38
   ]
  },
  {
@@ -762,7 +762,7 @@
   "b": "prisión preventiva",
   "diferencia": "La detención es una privación breve de libertad para conducir ante el juez; la prisión preventiva es una cautelar decretada por el juez durante el proceso.",
   "modulos": [
-   34
+   37
   ]
  },
  {
@@ -770,7 +770,7 @@
   "b": "sobreseimiento temporal",
   "diferencia": "El definitivo termina el proceso con efecto de cosa juzgada; el temporal lo suspende hasta que desaparezca el motivo.",
   "modulos": [
-   34
+   37
   ]
  },
  {
@@ -778,7 +778,7 @@
   "b": "condenado",
   "diferencia": "El imputado es aquel a quien se atribuye participación y goza de presunción de inocencia; condenado es quien tiene una sentencia firme que lo declara responsable.",
   "modulos": [
-   34
+   37
   ]
  },
  {
@@ -786,8 +786,8 @@
   "b": "acuerdo reparatorio",
   "diferencia": "La suspensión impone condiciones al imputado por un periodo; el acuerdo reparatorio pacta una reparación con la víctima, aprobada por el juez.",
   "modulos": [
-   34,
-   36
+   37,
+   39
   ]
  },
  {
@@ -795,8 +795,8 @@
   "b": "decisión de no perseverar",
   "diferencia": "El archivo se usa cuando aún no interviene el juez y no hay antecedentes para esclarecer los hechos; la no perseverancia, cuando tras investigar no se reunió base suficiente para acusar.",
   "modulos": [
-   34,
-   36
+   37,
+   39
   ]
  },
  {
@@ -804,8 +804,8 @@
   "b": "procedimiento simplificado",
   "diferencia": "El abreviado descansa en que el acusado acepta los hechos y antecedentes; el simplificado es para infracciones de menor gravedad.",
   "modulos": [
-   34,
-   35
+   37,
+   38
   ]
  },
  {
@@ -813,8 +813,8 @@
   "b": "tribunal de juicio oral",
   "diferencia": "El juez de garantía controla la investigación y prepara el juicio; el tribunal oral en lo penal conoce y falla el juicio.",
   "modulos": [
-   34,
-   35
+   37,
+   38
   ]
  },
  {
@@ -822,8 +822,8 @@
   "b": "contraexamen",
   "diferencia": "El directo lo conduce quien presenta al testigo, con preguntas abiertas; el contraexamen, la contraparte, y admite preguntas sugestivas.",
   "modulos": [
-   35,
-   75
+   38,
+   79
   ]
  },
  {
@@ -831,8 +831,8 @@
   "b": "prueba impertinente",
   "diferencia": "La ilícita se obtuvo vulnerando garantías fundamentales; la impertinente no se relaciona con los hechos discutidos.",
   "modulos": [
-   35,
-   76
+   38,
+   80
   ]
  },
  {
@@ -840,7 +840,7 @@
   "b": "denunciante",
   "diferencia": "El denunciante solo pone en conocimiento el hecho; el querellante se hace parte y ejerce derechos en el proceso.",
   "modulos": [
-   36
+   39
   ]
  },
  {
@@ -848,7 +848,7 @@
   "b": "querellante",
   "diferencia": "La víctima es la persona ofendida por el delito; querellante es quien presentó querella, sea la víctima u otro habilitado.",
   "modulos": [
-   36
+   39
   ]
  },
  {
@@ -856,8 +856,8 @@
   "b": "detención",
   "diferencia": "El control de identidad permite verificar quién es una persona en los supuestos legales; la detención la priva de libertad para ponerla ante el juez.",
   "modulos": [
-   37,
-   34
+   40,
+   37
   ]
  },
  {
@@ -865,8 +865,8 @@
   "b": "criminología",
   "diferencia": "La criminalística analiza indicios para reconstruir un hecho; la criminología estudia el delito, sus causas y el control social.",
   "modulos": [
-   38,
-   40
+   41,
+   43
   ]
  },
  {
@@ -874,8 +874,8 @@
   "b": "prueba",
   "diferencia": "El indicio es un dato o rastro del que puede inferirse algo; prueba es lo incorporado al juicio para acreditar un hecho.",
   "modulos": [
-   38,
-   76
+   41,
+   80
   ]
  },
  {
@@ -883,7 +883,7 @@
   "b": "autopsia clínica",
   "diferencia": "La médico-legal se ordena para esclarecer una muerte con relevancia judicial; la clínica estudia la enfermedad con fines sanitarios.",
   "modulos": [
-   39
+   42
   ]
  },
  {
@@ -891,7 +891,7 @@
   "b": "manera de muerte",
   "diferencia": "La causa es la lesión o enfermedad que la produjo; la manera la califica como natural, accidental, suicida u homicida.",
   "modulos": [
-   39
+   42
   ]
  },
  {
@@ -899,8 +899,8 @@
   "b": "testigo",
   "diferencia": "El testigo relata lo que percibió; el perito opina con conocimientos especializados sobre hechos del caso.",
   "modulos": [
-   39,
-   76
+   42,
+   80
   ]
  },
  {
@@ -908,8 +908,8 @@
   "b": "responsabilidad penal",
   "diferencia": "La imputabilidad es la capacidad de comprender y dirigir la conducta; la responsabilidad penal exige además un hecho típico, antijurídico y culpable.",
   "modulos": [
-   40,
-   31
+   43,
+   34
   ]
  },
  {
@@ -917,7 +917,7 @@
   "b": "coautoría",
   "diferencia": "La asociación es una organización estable para delinquir, punible por sí misma; la coautoría es intervención conjunta en un delito concreto.",
   "modulos": [
-   41
+   44
   ]
  },
  {
@@ -925,8 +925,8 @@
   "b": "receptación",
   "diferencia": "El lavado oculta o disimula el origen ilícito de bienes; la receptación consiste en tener o comerciar especies de origen ilícito determinado.",
   "modulos": [
-   42,
-   33
+   45,
+   36
   ]
  },
  {
@@ -934,7 +934,7 @@
   "b": "fraude al fisco",
   "diferencia": "El cohecho supone un beneficio indebido vinculado a la función pública; el fraude al fisco, engañar o perjudicar el patrimonio público en operaciones en que se interviene.",
   "modulos": [
-   42
+   45
   ]
  },
  {
@@ -942,7 +942,7 @@
   "b": "pharming",
   "diferencia": "El phishing engaña con mensajes para obtener datos; el pharming redirige a sitios falsos alterando la resolución de direcciones.",
   "modulos": [
-   43
+   46
   ]
  },
  {
@@ -950,7 +950,7 @@
   "b": "copia de archivos",
   "diferencia": "La forense reproduce el soporte bit a bit y se verifica con un valor de integridad; copiar archivos no conserva lo borrado ni los metadatos con fidelidad.",
   "modulos": [
-   43
+   46
   ]
  },
  {
@@ -958,7 +958,7 @@
   "b": "interceptación",
   "diferencia": "OSINT usa fuentes abiertas accesibles; interceptar comunicaciones privadas requiere autorización judicial en los casos que la ley prevé.",
   "modulos": [
-   43
+   46
   ]
  },
  {
@@ -966,8 +966,8 @@
   "b": "medida de protección",
   "diferencia": "La responsabilidad adolescente sanciona un delito cometido por un adolescente; la protección resguarda derechos vulnerados sin finalidad punitiva.",
   "modulos": [
-   44,
-   25
+   47,
+   27
   ]
  },
  {
@@ -975,7 +975,7 @@
   "b": "contrato de honorarios",
   "diferencia": "El de trabajo implica subordinación y dependencia; el de honorarios es un encargo autónomo. Manda la realidad de los hechos sobre el nombre.",
   "modulos": [
-   45
+   48
   ]
  },
  {
@@ -983,7 +983,7 @@
   "b": "despido",
   "diferencia": "La renuncia es la voluntad del trabajador de terminar el vínculo; el despido, la del empleador, que exige causal y formalidades.",
   "modulos": [
-   45
+   48
   ]
  },
  {
@@ -991,7 +991,7 @@
   "b": "carta de despido",
   "diferencia": "La carta comunica el término y su causal; el finiquito deja constancia de la liquidación y de lo que las partes declaran respecto de la relación.",
   "modulos": [
-   45
+   48
   ]
  },
  {
@@ -999,8 +999,8 @@
   "b": "estabilidad laboral",
   "diferencia": "El fuero impide despedir a ciertos trabajadores sin autorización judicial previa; la estabilidad es la protección general contra el despido sin causa.",
   "modulos": [
-   45,
-   46
+   48,
+   49
   ]
  },
  {
@@ -1008,7 +1008,7 @@
   "b": "reclamo individual",
   "diferencia": "La negociación fija condiciones comunes entre empleador y sindicato o grupo; el reclamo individual persigue derechos de una sola persona.",
   "modulos": [
-   46
+   49
   ]
  },
  {
@@ -1016,8 +1016,8 @@
   "b": "vulneración de derechos fundamentales",
   "diferencia": "La práctica antisindical atenta contra la libertad sindical; la vulneración protege otros derechos del trabajador mediante la tutela.",
   "modulos": [
-   46,
-   47
+   49,
+   50
   ]
  },
  {
@@ -1025,7 +1025,7 @@
   "b": "enfermedad profesional",
   "diferencia": "El accidente es una lesión sufrida a causa o con ocasión del trabajo; la enfermedad es la causada de manera directa por el ejercicio del trabajo; en ambos casos debe producir incapacidad o muerte.",
   "modulos": [
-   47
+   50
   ]
  },
  {
@@ -1033,8 +1033,8 @@
   "b": "responsabilidad subsidiaria",
   "diferencia": "La solidaria permite exigir el total a cualquiera de los obligados; la subsidiaria solo cuando el principal no cumple.",
   "modulos": [
-   45,
-   47
+   48,
+   50
   ]
  },
  {
@@ -1042,7 +1042,7 @@
   "b": "sociedad por acciones",
   "diferencia": "Ambas dividen el capital en acciones; la por acciones admite un solo accionista y mayor libertad estatutaria.",
   "modulos": [
-   48
+   52
   ]
  },
  {
@@ -1050,7 +1050,7 @@
   "b": "gerente",
   "diferencia": "El directorio colegiado administra la sociedad; el gerente ejecuta y representa en las funciones que se le confían.",
   "modulos": [
-   48
+   52
   ]
  },
  {
@@ -1058,8 +1058,8 @@
   "b": "división",
   "diferencia": "En la fusión dos o más sociedades se reúnen en una; en la división el patrimonio de una se reparte entre varias.",
   "modulos": [
-   48,
-   49
+   52,
+   53
   ]
  },
  {
@@ -1067,7 +1067,7 @@
   "b": "compra de activos",
   "diferencia": "En la primera se adquiere la sociedad con sus pasivos; en la segunda, bienes determinados, con las excepciones que fije la ley.",
   "modulos": [
-   49
+   53
   ]
  },
  {
@@ -1075,7 +1075,7 @@
   "b": "deuda convertible",
   "diferencia": "La inversión entrega participación al momento; la deuda convertible es un préstamo que puede transformarse en participación bajo condiciones pactadas.",
   "modulos": [
-   50
+   54
   ]
  },
  {
@@ -1083,7 +1083,7 @@
   "b": "liquidación",
   "diferencia": "La reorganización busca que la empresa siga operando con un acuerdo con acreedores; la liquidación realiza los bienes para pagar.",
   "modulos": [
-   51
+   55
   ]
  },
  {
@@ -1091,7 +1091,7 @@
   "b": "cobranza judicial",
   "diferencia": "La extrajudicial requiere el pago sin tribunal y con límites legales; la judicial usa las vías procesales y puede llegar al embargo.",
   "modulos": [
-   51
+   55
   ]
  },
  {
@@ -1099,7 +1099,7 @@
   "b": "tasa",
   "diferencia": "El impuesto no exige una contraprestación directa; la tasa se paga por un servicio o uso individualizado.",
   "modulos": [
-   52
+   56
   ]
  },
  {
@@ -1107,7 +1107,7 @@
   "b": "evasión",
   "diferencia": "La evasión incumple ilícitamente la obligación tributaria; la elusión busca evitar el impuesto mediante abusos o simulaciones de las formas jurídicas, con efectos que fija la ley.",
   "modulos": [
-   52
+   56
   ]
  },
  {
@@ -1115,7 +1115,7 @@
   "b": "elusión",
   "diferencia": "La planificación elige opciones que la ley ofrece con razones legítimas; la elusión abusa de las formas para frustrar la norma.",
   "modulos": [
-   52
+   56
   ]
  },
  {
@@ -1123,7 +1123,7 @@
   "b": "liquidación tributaria",
   "diferencia": "La citación pide al contribuyente aclarar o rectificar; la liquidación determina el impuesto adeudado.",
   "modulos": [
-   53
+   57
   ]
  },
  {
@@ -1131,7 +1131,7 @@
   "b": "estado de resultados",
   "diferencia": "El balance muestra la situación patrimonial a una fecha; el estado de resultados, ingresos y gastos de un periodo.",
   "modulos": [
-   54
+   58
   ]
  },
  {
@@ -1139,7 +1139,7 @@
   "b": "flujo de caja",
   "diferencia": "La utilidad se mide por ingresos y gastos devengados; el flujo registra entradas y salidas efectivas de dinero.",
   "modulos": [
-   54
+   58
   ]
  },
  {
@@ -1147,7 +1147,7 @@
   "b": "bono",
   "diferencia": "La acción representa propiedad en una sociedad; el bono, una deuda que el emisor debe pagar.",
   "modulos": [
-   55
+   59
   ]
  },
  {
@@ -1155,7 +1155,7 @@
   "b": "beneficiario",
   "diferencia": "El asegurado es quien está expuesto al riesgo; el beneficiario, quien tiene derecho a cobrar la indemnización.",
   "modulos": [
-   56
+   60
   ]
  },
  {
@@ -1163,7 +1163,7 @@
   "b": "sublímite",
   "diferencia": "El deducible es la parte del siniestro que soporta el asegurado; el sublímite, el máximo de cobertura para un riesgo específico.",
   "modulos": [
-   56
+   60
   ]
  },
  {
@@ -1171,7 +1171,7 @@
   "b": "abuso de posición dominante",
   "diferencia": "La colusión es un acuerdo o práctica concertada entre competidores; el abuso lo comete quien tiene poder de mercado.",
   "modulos": [
-   57
+   61
   ]
  },
  {
@@ -1179,7 +1179,7 @@
   "b": "garantía voluntaria",
   "diferencia": "La legal la impone la ley al proveedor; la voluntaria la ofrece este además y no puede reducir aquella.",
   "modulos": [
-   57
+   61
   ]
  },
  {
@@ -1187,7 +1187,7 @@
   "b": "estudio de impacto ambiental",
   "diferencia": "La declaración afirma que el proyecto cumple la normativa sin efectos significativos; el estudio se exige cuando los genera y propone medidas.",
   "modulos": [
-   58
+   62
   ]
  },
  {
@@ -1195,7 +1195,7 @@
   "b": "infracción ambiental",
   "diferencia": "El daño es un menoscabo significativo al ambiente, reparable judicialmente; la infracción es incumplir una norma o resolución y puede sancionarse sin daño.",
   "modulos": [
-   58
+   62
   ]
  },
  {
@@ -1203,7 +1203,7 @@
   "b": "propiedad del agua",
   "diferencia": "El agua es bien nacional de uso público; el titular tiene un derecho de aprovechamiento, no el dominio del recurso.",
   "modulos": [
-   59
+   63
   ]
  },
  {
@@ -1211,7 +1211,7 @@
   "b": "concesión de explotación",
   "diferencia": "La de exploración permite investigar el terreno; la de explotación, extraer las sustancias concesibles.",
   "modulos": [
-   59
+   63
   ]
  },
  {
@@ -1219,7 +1219,7 @@
   "b": "recepción definitiva",
   "diferencia": "El permiso autoriza construir; la recepción verifica que lo construido cumple y permite ocuparlo.",
   "modulos": [
-   60
+   64
   ]
  },
  {
@@ -1227,8 +1227,8 @@
   "b": "ordenanza",
   "diferencia": "El plan regulador comunal fija usos y condiciones del suelo; su ordenanza local es la parte escrita con esas normas. La ordenanza municipal general es otra cosa y regula materias comunales diversas.",
   "modulos": [
-   60,
-   16
+   64,
+   17
   ]
  },
  {
@@ -1236,7 +1236,7 @@
   "b": "autorización administrativa",
   "diferencia": "El consentimiento lo da el paciente tras comprender riesgos y alternativas; la autorización la otorga un organismo para ejercer o comercializar.",
   "modulos": [
-   61
+   65
   ]
  },
  {
@@ -1244,8 +1244,8 @@
   "b": "obligación de resultado",
   "diferencia": "En la de medios se compromete una conducta diligente; en la de resultado, lograr un fin determinado.",
   "modulos": [
-   61,
-   20
+   65,
+   22
   ]
  },
  {
@@ -1253,7 +1253,7 @@
   "b": "refugiado",
   "diferencia": "El migrante se desplaza por diversas razones; el refugiado huye por un temor fundado de persecución u otra causal reconocida y recibe protección internacional.",
   "modulos": [
-   62
+   66
   ]
  },
  {
@@ -1261,7 +1261,7 @@
   "b": "marca",
   "diferencia": "La patente protege una invención; la marca, un signo que distingue productos o servicios.",
   "modulos": [
-   63
+   67
   ]
  },
  {
@@ -1269,7 +1269,7 @@
   "b": "propiedad industrial",
   "diferencia": "El de autor protege obras desde su creación; la industrial protege invenciones y signos, normalmente con registro.",
   "modulos": [
-   63
+   67
   ]
  },
  {
@@ -1277,8 +1277,8 @@
   "b": "publicidad comparativa",
   "diferencia": "La engañosa induce a error; la comparativa confronta productos y es lícita si es veraz y objetiva según las reglas aplicables.",
   "modulos": [
-   64,
-   57
+   68,
+   61
   ]
  },
  {
@@ -1286,7 +1286,7 @@
   "b": "guía aérea",
   "diferencia": "El conocimiento de embarque documenta transporte marítimo y puede representar la mercancía; la guía aérea acredita el contrato de transporte aéreo y no la representa del mismo modo.",
   "modulos": [
-   65
+   69
   ]
  },
  {
@@ -1294,7 +1294,7 @@
   "b": "pena penal",
   "diferencia": "La deportiva la impone un órgano de la organización según sus reglas; la penal, un tribunal del Estado por un delito.",
   "modulos": [
-   66
+   70
   ]
  },
  {
@@ -1302,8 +1302,8 @@
   "b": "sistema interamericano",
   "diferencia": "El universal es el de Naciones Unidas; el interamericano pertenece a la Organización de Estados Americanos.",
   "modulos": [
-   67,
-   68
+   71,
+   72
   ]
  },
  {
@@ -1311,7 +1311,7 @@
   "b": "Corte Interamericana",
   "diferencia": "La Comisión recibe peticiones, investiga y recomienda; la Corte es el órgano judicial que dicta sentencias.",
   "modulos": [
-   68
+   72
   ]
  },
  {
@@ -1319,7 +1319,7 @@
   "b": "ratificación",
   "diferencia": "La firma fija el texto y, a veces, el compromiso de no frustrarlo; la ratificación expresa el consentimiento en obligarse.",
   "modulos": [
-   69
+   73
   ]
  },
  {
@@ -1327,7 +1327,7 @@
   "b": "costumbre internacional",
   "diferencia": "El tratado es un acuerdo escrito entre sujetos internacionales; la costumbre, una práctica general aceptada como Derecho.",
   "modulos": [
-   69
+   73
   ]
  },
  {
@@ -1335,7 +1335,7 @@
   "b": "tribunal competente",
   "diferencia": "La ley aplicable dice qué Derecho rige el fondo; la competencia, qué juez conoce. Pueden pertenecer a países distintos.",
   "modulos": [
-   70
+   74
   ]
  },
  {
@@ -1343,7 +1343,7 @@
   "b": "exhorto internacional",
   "diferencia": "El exequátur permite cumplir una sentencia extranjera; el exhorto pide a una autoridad extranjera practicar una diligencia.",
   "modulos": [
-   70
+   74
   ]
  },
  {
@@ -1351,8 +1351,8 @@
   "b": "expulsión",
   "diferencia": "La extradición entrega a una persona a otro Estado para juzgarla o cumplir condena; la expulsión es una medida migratoria.",
   "modulos": [
-   70,
-   62
+   74,
+   66
   ]
  },
  {
@@ -1360,7 +1360,7 @@
   "b": "crimen de lesa humanidad",
   "diferencia": "El de guerra se vincula a un conflicto armado; el de lesa humanidad, a un ataque generalizado o sistemático contra población civil, también en paz.",
   "modulos": [
-   71
+   75
   ]
  },
  {
@@ -1368,8 +1368,8 @@
   "b": "Corte Internacional de Justicia",
   "diferencia": "La Penal juzga a personas; la de Justicia resuelve disputas entre Estados y emite opiniones consultivas.",
   "modulos": [
-   71,
-   69
+   75,
+   73
   ]
  },
  {
@@ -1377,7 +1377,7 @@
   "b": "arbitraje de inversión",
   "diferencia": "El comercial nace de un contrato entre partes; el de inversión, de un tratado o instrumento que permite a un inversionista demandar al Estado.",
   "modulos": [
-   72
+   76
   ]
  },
  {
@@ -1385,7 +1385,7 @@
   "b": "common law",
   "diferencia": "El civil law descansa principalmente en códigos y leyes; el common law asigna fuerza central al precedente judicial, sin excluir las leyes.",
   "modulos": [
-   73
+   77
   ]
  },
  {
@@ -1393,10 +1393,10 @@
   "b": "querella",
   "diferencia": "La demanda inicia una pretensión en materias civiles, laborales o de familia; en materia penal, la querella se presenta por un delito; en lo civil, las querellas posesorias son otra cosa.",
   "modulos": [
-   74,
-   27,
-   36,
-   23
+   78,
+   30,
+   39,
+   25
   ]
  },
  {
@@ -1404,7 +1404,7 @@
   "b": "alegato de clausura",
   "diferencia": "La apertura anuncia la teoría del caso sin argumentar la prueba aún no rendida; la clausura argumenta sobre lo que se probó.",
   "modulos": [
-   75
+   79
   ]
  },
  {
@@ -1412,7 +1412,7 @@
   "b": "estándar de prueba",
   "diferencia": "La carga señala quién pierde si algo no se acredita; el estándar, cuánta convicción se requiere.",
   "modulos": [
-   76
+   80
   ]
  },
  {
@@ -1420,7 +1420,7 @@
   "b": "máxima de la experiencia",
   "diferencia": "El hecho notorio es conocido generalmente y no necesita prueba; la máxima es una generalización usada para inferir a partir de la prueba.",
   "modulos": [
-   76
+   80
   ]
  },
  {
@@ -1428,8 +1428,8 @@
   "b": "mandatario judicial",
   "diferencia": "El patrocinante dirige la defensa técnica; el mandatario representa a la parte en los actos procesales. Una persona puede cumplir ambos roles.",
   "modulos": [
-   77,
-   27
+   81,
+   30
   ]
  },
  {
@@ -1437,8 +1437,8 @@
   "b": "conservador",
   "diferencia": "El notario autoriza actos y da fe; el conservador lleva registros como los de bienes raíces.",
   "modulos": [
-   77,
-   30
+   81,
+   33
   ]
  },
  {
@@ -1446,7 +1446,7 @@
   "b": "confidencialidad contractual",
   "diferencia": "El secreto es un deber y derecho propio de la profesión amparado por la ley; la confidencialidad nace del pacto y sus límites.",
   "modulos": [
-   78
+   82
   ]
  },
  {
@@ -1454,7 +1454,7 @@
   "b": "incompatibilidad",
   "diferencia": "El conflicto compromete la lealtad en un asunto concreto; la incompatibilidad impide ejercer ciertas funciones a la vez.",
   "modulos": [
-   78
+   82
   ]
  },
  {
@@ -1462,7 +1462,7 @@
   "b": "pacto de cuota litis",
   "diferencia": "El presupuesto estima el costo del servicio; la cuota litis condiciona la retribución a una parte del resultado.",
   "modulos": [
-   79
+   83
   ]
  },
  {
@@ -1470,7 +1470,7 @@
   "b": "expediente escaneado",
   "diferencia": "El electrónico se forma y tramita digitalmente con sus actuaciones; el escaneado es la copia digital de un papel.",
   "modulos": [
-   80
+   84
   ]
  },
  {
@@ -1478,7 +1478,7 @@
   "b": "firma electrónica avanzada",
   "diferencia": "La avanzada se certifica por un prestador acreditado y tiene mayor valor probatorio; la simple no cumple esos requisitos.",
   "modulos": [
-   81
+   85
   ]
  },
  {
@@ -1486,7 +1486,7 @@
   "b": "buscador jurídico",
   "diferencia": "La generativa compone texto que puede inventar datos; el buscador devuelve documentos existentes. Toda cita se verifica en la fuente.",
   "modulos": [
-   81,
+   85,
    8
   ]
  },
@@ -1495,8 +1495,8 @@
   "b": "precedente",
   "diferencia": "La cosa juzgada impide volver a discutir lo resuelto entre las partes; el precedente orienta otros casos.",
   "modulos": [
-   82,
-   27
+   86,
+   30
   ]
  },
  {
@@ -1504,8 +1504,8 @@
   "b": "falta de servicio judicial",
   "diferencia": "El error judicial es el supuesto constitucional, limitado al proceso penal, en que la Corte Suprema declara una resolución injustificadamente errónea o arbitraria y nace derecho a indemnización; el mal funcionamiento de la justicia en general no queda cubierto por esa garantía y su régimen es discutido.",
   "modulos": [
-   82,
-   15
+   86,
+   16
   ]
  },
  {
@@ -1513,8 +1513,8 @@
   "b": "teoría del caso",
   "diferencia": "Los hechos son lo que ocurrió según la evidencia; la teoría es la explicación que une hechos, derecho y petición.",
   "modulos": [
-   83,
-   76
+   87,
+   80
   ]
  },
  {
@@ -1522,8 +1522,8 @@
   "b": "sentencia cumplida",
   "diferencia": "La sentencia firme o ejecutoriada ya no puede impugnarse en los términos que fija la ley; cumplida es la que además se llevó a efecto.",
   "modulos": [
-   84,
-   28
+   88,
+   31
   ]
  },
  {
@@ -1531,7 +1531,7 @@
   "b": "elección",
   "diferencia": "El plebiscito pide decidir sobre una cuestión; la elección designa personas para cargos.",
   "modulos": [
-   85
+   89
   ]
  },
  {
@@ -1539,8 +1539,8 @@
   "b": "movimiento social",
   "diferencia": "El partido está constituido e inscrito para competir electoralmente; el movimiento es una acción colectiva sin esa forma legal.",
   "modulos": [
-   85,
-   93
+   89,
+   97
   ]
  },
  {
@@ -1548,7 +1548,7 @@
   "b": "participación ciudadana",
   "diferencia": "La consulta es un derecho específico de los pueblos indígenas ante medidas que puedan afectarles directamente; la participación ciudadana es general.",
   "modulos": [
-   86
+   90
   ]
  },
  {
@@ -1556,7 +1556,7 @@
   "b": "territorio indígena",
   "diferencia": "La tierra refiere a predios con régimen legal propio; el territorio, a un ámbito más amplio de uso y vínculo cultural.",
   "modulos": [
-   86
+   90
   ]
  },
  {
@@ -1564,7 +1564,7 @@
   "b": "discriminación indirecta",
   "diferencia": "La directa trata peor por una categoría protegida; la indirecta aplica una regla en apariencia neutra con efectos desventajosos injustificados.",
   "modulos": [
-   87
+   91
   ]
  },
  {
@@ -1572,8 +1572,8 @@
   "b": "violencia de género",
   "diferencia": "La intrafamiliar depende del vínculo entre agresor y víctima; la de género, de que se ejerza por razón de género, dentro o fuera de la familia.",
   "modulos": [
-   87,
-   25
+   91,
+   27
   ]
  },
  {
@@ -1581,7 +1581,7 @@
   "b": "sistema de reparto",
   "diferencia": "En la capitalización cada persona acumula su cuenta; en el reparto las cotizaciones actuales financian pensiones actuales.",
   "modulos": [
-   88
+   92
   ]
  },
  {
@@ -1589,7 +1589,7 @@
   "b": "renta vitalicia",
   "diferencia": "En el retiro los fondos siguen en la cuenta y la pensión se recalcula; en la renta se traspasan a una aseguradora que paga una pensión pactada.",
   "modulos": [
-   88
+   92
   ]
  },
  {
@@ -1597,8 +1597,8 @@
   "b": "corporación",
   "diferencia": "La fundación se organiza en torno a un patrimonio afecto a un fin; la corporación o asociación, en torno a sus miembros.",
   "modulos": [
-   89,
-   18
+   93,
+   20
   ]
  },
  {
@@ -1606,7 +1606,7 @@
   "b": "justicia ordinaria",
   "diferencia": "La militar conoce ciertos asuntos que la ley le asigna y con límites; la ordinaria es la regla general.",
   "modulos": [
-   90
+   94
   ]
  },
  {
@@ -1614,7 +1614,7 @@
   "b": "pesca industrial",
   "diferencia": "La artesanal se ejerce con embarcaciones y registro propios del sector; la industrial requiere los títulos previstos para flotas de mayor escala.",
   "modulos": [
-   91
+   95
   ]
  },
  {
@@ -1622,7 +1622,7 @@
   "b": "equidad",
   "diferencia": "La eficiencia busca el mayor bienestar con los recursos; la equidad atiende cómo se distribuyen.",
   "modulos": [
-   92
+   96
   ]
  },
  {
@@ -1630,8 +1630,8 @@
   "b": "causalidad",
   "diferencia": "La correlación muestra que dos variables varían juntas; la causalidad, que una produce el cambio en la otra.",
   "modulos": [
-   93,
-   94
+   97,
+   98
   ]
  },
  {
@@ -1639,7 +1639,7 @@
   "b": "probabilidad de la hipótesis",
   "diferencia": "No es lo mismo cuán probable es el hallazgo si alguien es inocente que cuán probable es la inocencia dado el hallazgo; confundirlo es la falacia del fiscal.",
   "modulos": [
-   94
+   98
   ]
  },
  {
@@ -1647,7 +1647,7 @@
   "b": "especificidad",
   "diferencia": "La sensibilidad mide cuántos positivos reales se detectan; la especificidad, cuántos negativos reales se descartan.",
   "modulos": [
-   94
+   98
   ]
  },
  {
@@ -1655,8 +1655,8 @@
   "b": "estado de emergencia",
   "diferencia": "Son estados de excepción distintos: el primero responde a calamidad pública; el segundo, a grave alteración del orden público o daño a la seguridad de la nación.",
   "modulos": [
-   95,
-   10
+   99,
+   11
   ]
  },
  {
@@ -1664,7 +1664,7 @@
   "b": "amenaza",
   "diferencia": "La amenaza es el fenómeno potencialmente dañino; el riesgo combina esa amenaza con exposición y vulnerabilidad.",
   "modulos": [
-   95
+   99
   ]
  },
  {
@@ -1672,7 +1672,7 @@
   "b": "manipulación",
   "diferencia": "La persuasión ofrece razones y respeta la decisión del receptor; la manipulación la sortea con engaños o presiones.",
   "modulos": [
-   96
+   100
   ]
  },
  {
@@ -1680,7 +1680,7 @@
   "b": "pathos",
   "diferencia": "El ethos apela a la credibilidad de quien habla; el pathos, a las emociones del auditorio.",
   "modulos": [
-   96
+   100
   ]
  },
  {
@@ -1688,7 +1688,7 @@
   "b": "Cesión de derechos",
   "diferencia": "La licencia autoriza usos bajo condiciones y el titular conserva su derecho; la cesión transfiere derechos patrimoniales a otra persona.",
   "modulos": [
-   63
+   67
   ]
  },
  {
@@ -1696,7 +1696,7 @@
   "b": "Software gratuito",
   "diferencia": "Libre se refiere a lo que se puede hacer con el programa; gratuito, a que no se paga. Un programa puede ser gratuito sin permitir modificarlo.",
   "modulos": [
-   63
+   67
   ]
  },
  {
@@ -1704,7 +1704,7 @@
   "b": "Copyleft",
   "diferencia": "La permisiva deja integrar el código en proyectos cerrados conservando avisos; el copyleft exige que las obras derivadas distribuidas mantengan condiciones equivalentes.",
   "modulos": [
-   63
+   67
   ]
  }
 ]

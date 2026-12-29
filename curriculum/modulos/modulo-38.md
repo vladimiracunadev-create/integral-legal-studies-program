@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 38 · Criminalística y cadena de custodia
+# Módulo 38 · Litigación penal y juicio oral
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,149 +16,155 @@
 
 ![Módulo 38](../../assets/modulos/modulo-38.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 18 clases (15 de contenido y 3 de cierre) · Clases 38-01–38-18 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 20 clases (17 de contenido y 3 de cierre) · Clases 38-01–38-20 · Jurisdicción principal: Chile
 
 [← Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 39 →](modulo-39.md)
 
 ## 🎯 Objetivo
 
-Aplicar los principios de la criminalística en la escena del delito y asegurar la integridad de la evidencia.
+Desarrollar las destrezas de litigación para preparar y ejecutar un juicio oral penal.
 
 ## 📖 De qué trata
 
-Introduce la criminalística: el sitio del suceso, la fijación y levantamiento de evidencias, la cadena de custodia y las principales pericias, como huellas, balística y documentos. Sirve para entender cómo nace una evidencia y qué valor probatorio tiene.
+Enseña la litigación penal: teoría del caso, alegatos, exámenes y contraexámenes, objeciones, prueba pericial, valoración y recursos. Termina con la ética de la litigación. Sirve para desarrollar habilidades prácticas de intervención en audiencias y juicio.
 
-Este módulo explica cómo nace una evidencia. Parte del principio de intercambio, la idea de que todo contacto deja una huella, y sigue el recorrido de un sitio del suceso FICTICIO: se llega, se protege y se aísla la escena, se observa y se fija con fotografía y plano, se buscan, levantan y embalan las evidencias y se documenta cada paso en la cadena de custodia.
+Aquí el proceso penal deja de ser un mapa y se convierte en oficio. El módulo enseña a litigar: a preparar un caso con una teoría clara, a presentarla en el alegato de apertura, a producir prueba con examen directo, a someter la del adversario con contraexamen y a controlar todo con objeciones. Cada técnica se explica con un ejemplo FICTICIO corto, para ver qué pregunta sirve y cuál perjudica.
 
-La segunda parte presenta las pericias más comunes. La dactiloscopía enseña qué es una huella y qué permite concluir. La balística forense relaciona armas, proyectiles y vainillas. La grafotecnia compara escrituras y documentos dubitados. Las huellas de calzado y las marcas de herramientas, las fibras, los pelos y otras trazas muestran cómo evidencias pequeñas pueden ser valiosas. Incendios, explosiones y accidentes de tránsito requieren además reconstrucción de origen y secuencia.
+La segunda parte trata de la prueba como material de convicción: documentos y objetos, peritos, testigos de oídas y valoración con sana crítica. Se explica por qué el tribunal debe superar el estándar de la duda razonable para condenar y cómo se argumenta en el alegato de clausura que la prueba alcanzó, o no, ese estándar.
 
-La tercera parte cierra el circuito jurídico: cómo se escribe un informe pericial, qué valor probatorio tiene y cómo se obtiene y analiza una prueba audiovisual de forma lícita. Todo está pensado para que una persona de Derecho entienda el lenguaje del perito, sepa qué preguntarle y pueda detectar cuándo una cadena de custodia tiene un hueco.
+La tercera parte sigue lo que ocurre después: veredicto, sentencia, determinación de pena, recurso de nulidad, apelación y recursos extraordinarios. Se estudia cómo se fundamenta una sentencia que condena y una que absuelve, y qué errores son reclamables. Tres clases recorren los recursos con enfoque distinto: una visión general de la nulidad frente a la apelación, las causales y los requisitos del recurso de nulidad, y su tramitación junto con los recursos extraordinarios.
 
-No se forma al lector como técnico de laboratorio: se le enseña a leer y cuestionar una pericia con criterio.
+El módulo cierra con la ética de la litigación: lo que un abogado no puede hacer aunque ayude a ganar. Quien lo estudia sale con una mirada práctica de la audiencia y con una disciplina de trabajo: investigar, ordenar, anticipar y respetar límites.
 
 ![Recorrido de las clases del módulo 38](../../assets/modulos/modulo-38-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-El módulo sigue a Policías e investigación criminal porque la criminalística es el trabajo técnico que respalda esa investigación: quien aprende primero cómo actúa la policía entiende después por qué importa la preservación de la escena. Presupone también el mapa del proceso penal, para saber dónde se discute la admisibilidad de una evidencia.
+Este módulo depende de Proceso penal: etapas y garantías. Sin saber en qué audiencia se está y qué se puede pedir en ella, las técnicas de litigación se quedan en frases sueltas. Por eso ocupa el segundo lugar de la secuencia procesal, justo cuando ya se conoce el mapa y falta aprender a moverse dentro de él.
 
-Dialoga con Medicina legal y ciencias forenses, que continúa con la evidencia biológica, y es base de Ciberdelitos, OSINT y forensia digital, que traslada la lógica de cadena de custodia al ámbito digital. Nutre además la litigación: en Litigación penal y juicio oral se examina a peritos, y para eso hay que saber qué hizo cada uno.
+Dialoga con Ministerio Público, defensa, querellante y víctima, donde se ve cómo cada interviniente usa estas destrezas desde su rol. También se conecta con Criminalística y con Medicina legal, porque el examen de peritos solo se entiende si se conoce cómo nace la evidencia, y con Ciberdelitos, por la prueba digital.
 
-El aporte que lo distingue es la mirada de quien lee una pericia sin ser perito: una evidencia sin custodia documentada pierde fuerza aunque sea científicamente sólida, y este módulo enseña a ver ese hueco.
+Es el módulo del bloque donde la teoría se convierte en ejercicio oral: ensayar preguntas, objeciones y alegatos sobre casos FICTICIOS antes de tener que hacerlo ante un tribunal, que es una etapa posterior de formación práctica.
 
 ## 🧰 Antes de empezar
 
-No hace falta formación científica. Basta con curiosidad por los procesos y disposición a trabajar con listas de verificación. Conviene haber estudiado la prueba ilícita en el módulo procesal y tener claro qué es un perito.
+No hace falta experiencia en tribunales ni una voz de orador. Sí conviene tener a mano el mapa de audiencias del módulo anterior y haber entendido qué es la prueba ilícita y cuándo se discute. Tampoco se necesita saber de psicología del testimonio, que se verá en otro módulo del bloque.
 
-Para cada tipo de evidencia, completa una ficha con cuatro datos: cómo se encuentra, cómo se protege, qué pericia se solicita y qué puede o no concluir. No inventes protocolos: si una clase cita una guía institucional, ubícala en la fuente oficial del organismo y registra fecha de consulta. Los casos son FICTICIOS y no incluyen datos personales.
+Los hábitos que más ayudan son tres. Escribir cada pregunta de práctica en forma breve y abierta o cerrada según el objetivo. Grabarte, aunque sea en audio, leyendo un alegato FICTICIO, para escuchar el ritmo. Y leer sentencias solo desde sitios oficiales, anotando siempre tribunal, rol y fecha; no se cita un fallo sin esos tres datos.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-38-01"></a>
-- **38-01 · Fundamentos de la criminalística y principio de intercambio** — Explica la idea de que todo contacto deja rastros y cómo ese principio sostiene el trabajo de la criminalística. Enseña a distinguir entre el rastro, la evidencia y la conclusión que un perito puede sacar de ella.  
-  <sub>[← 37-19](modulo-37.md#clase-37-19) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-02 →](#clase-38-02)</sub>
+- **38-01 · Teoría del caso y estrategia de litigación** — Enseña a construir una versión de los hechos que sea coherente con la prueba y con el Derecho, y a ordenar el trabajo para presentarla. Se practica con un caso FICTICIO para que la estrategia nazca de la teoría.  
+  <sub>[← 37-35](modulo-37.md#clase-37-35) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-02 →](#clase-38-02)</sub>
 <a id="clase-38-02"></a>
-- **38-02 · Protocolo de actuación en el sitio del suceso** — Enseña la secuencia ordenada con que se llega a un sitio del suceso FICTICIO: quién entra primero, qué se hace antes de tocar nada y cómo se dejan registrados los pasos. Sirve para entender por qué el orden evita perder o contaminar evidencia.  
+- **38-02 · Alegato de apertura: teoría del caso en juicio penal** — Explica cómo se prepara y se presenta la primera intervención ante el tribunal, que anuncia lo que se probará sin argumentar en exceso. Sirve para que el tribunal entienda la teoría del caso desde el inicio.  
   <sub>[← 38-01](#clase-38-01) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-03 →](#clase-38-03)</sub>
 <a id="clase-38-03"></a>
-- **38-03 · Protección y aislamiento de la escena** — Explica cómo se delimita, se resguarda y se controla el acceso a la escena para que nadie altere lo que hay en ella. Enseña a reconocer los errores típicos, como pisar una huella o mover un objeto, y por qué pueden restar valor a la prueba.  
+- **38-03 · Examen directo de testigos** — Enseña a interrogar a los testigos propios con preguntas abiertas que dejen hablar al testigo, sin inducir sus respuestas. Sirve para acreditar los hechos de la teoría del caso de manera creíble.  
   <sub>[← 38-02](#clase-38-02) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-04 →](#clase-38-04)</sub>
 <a id="clase-38-04"></a>
-- **38-04 · Observación, fijación fotográfica y planimétrica** — Enseña a registrar la escena antes de intervenirla: fotografías generales y de detalle, croquis y planos con medidas. Compara qué aporta cada forma de registro y por qué ninguna reemplaza a las otras.  
+- **38-04 · Contraexamen y técnicas de refutación** — Presenta cómo se interroga al testigo de la otra parte, con preguntas cerradas, para poner a prueba su versión. Sirve para detectar contradicciones y límites de su conocimiento.  
   <sub>[← 38-03](#clase-38-03) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-05 →](#clase-38-05)</sub>
 <a id="clase-38-05"></a>
-- **38-05 · Búsqueda, levantamiento y embalaje de evidencias** — Explica cómo se decide qué buscar y en qué orden, cómo se levanta cada evidencia con la técnica adecuada y cómo se embala para que llegue intacta al laboratorio. Muestra con un ejemplo FICTICIO cómo un mal embalaje echa a perder un buen hallazgo.  
+- **38-05 · Objeciones y control de la prueba** — Explica cuándo y cómo se objeta una pregunta o una prueba, y por qué el tribunal debe resolver. Sirve para impedir que ingrese información que las reglas no permiten.  
   <sub>[← 38-04](#clase-38-04) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-06 →](#clase-38-06)</sub>
 <a id="clase-38-06"></a>
-- **38-06 · Cadena de custodia y su documentación** — Explica qué es la cadena de custodia, quién interviene en cada eslabón y qué registros prueban que la evidencia es la misma de principio a fin. Enseña a detectar un hueco en la documentación y qué consecuencias puede tener en el juicio.  
+- **38-06 · Incorporación de prueba documental y material** — Estudia cómo se presentan al juicio documentos y objetos para que el tribunal pueda valorarlos y de dónde deben provenir. Sirve para evitar que una prueba valiosa se pierda por una incorporación defectuosa.  
   <sub>[← 38-05](#clase-38-05) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-07 →](#clase-38-07)</sub>
 <a id="clase-38-07"></a>
-- **38-07 · Dactiloscopía y huellas dactilares** — Explica qué es una huella dactilar, cómo se revela y se compara con otra y qué puede y qué no puede concluir un perito a partir de ella. Enseña a no confundir una coincidencia con la identificación de una persona.  
+- **38-07 · Declaración de peritos y su examen** — Enseña cómo se acredita la experiencia de un perito y cómo se pregunta por su método y conclusiones. Sirve para entender un informe técnico y saber qué cuestionar.  
   <sub>[← 38-06](#clase-38-06) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-08 →](#clase-38-08)</sub>
 <a id="clase-38-08"></a>
-- **38-08 · Balística forense** — Explica cómo se relacionan armas, proyectiles y vainillas y qué comparaciones hace el perito. Enseña a distinguir lo que la balística puede establecer, como si un proyectil salió de cierta arma, de lo que no puede, como quién disparó.  
+- **38-08 · Prueba de referencia y testigo de oídas** — Explica por qué lo que alguien oyó contar a otra persona tiene límites como prueba. Sirve para evaluar cuánto peso puede tener un testimonio de segunda mano.  
   <sub>[← 38-07](#clase-38-07) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-09 →](#clase-38-09)</sub>
 <a id="clase-38-09"></a>
-- **38-09 · Documentos dubitados y grafotecnia** — Enseña a comparar la escritura o la firma dubitada con muestras indubitadas, y a reconocer alteraciones, borrados o agregados en un documento. Aclara las limitaciones de la comparación y por qué una conclusión pericial se expresa con grados de certeza.  
+- **38-09 · Valoración de la prueba y sana crítica** — Estudia cómo el tribunal razona sobre la prueba sin reglas tasadas, usando lógica, ciencia y experiencia, y por qué debe explicar su razonamiento. Sirve para analizar si una sentencia está bien fundamentada.  
   <sub>[← 38-08](#clase-38-08) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-10 →](#clase-38-10)</sub>
 <a id="clase-38-10"></a>
-- **38-10 · Huellas de calzado y marcas de herramientas** — Explica cómo se interpretan las improntas que dejan un zapato o una herramienta sobre una superficie y cómo se comparan con un objeto sospechoso. Enseña a distinguir coincidencia de clase y coincidencia individual.  
+- **38-10 · Estándar de convicción más allá de toda duda razonable** — Explica qué exige el estándar con que se puede condenar y por qué la duda razonable favorece a la persona acusada. Sirve para distinguir una duda razonable de una simple especulación.  
   <sub>[← 38-09](#clase-38-09) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-11 →](#clase-38-11)</sub>
 <a id="clase-38-11"></a>
-- **38-11 · Fibras, pelos y evidencias traza** — Explica qué son los materiales de transferencia mínima, como fibras, cabellos o fragmentos de vidrio y pintura, y por qué su valor depende de cómo se recogen. Enseña que suelen orientar una investigación más que probar un hecho por sí solos.  
+- **38-11 · Alegato de clausura: valoración de la prueba en juicio penal** — Enseña cómo se cierra el juicio, uniendo la prueba rendida con la teoría del caso, sin agregar hechos nuevos. Sirve para presentar al tribunal el análisis final de lo ocurrido en la audiencia.  
   <sub>[← 38-10](#clase-38-10) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-12 →](#clase-38-12)</sub>
 <a id="clase-38-12"></a>
-- **38-12 · Incendios y explosiones: investigación de origen** — Explica cómo se busca el punto de origen de un incendio o una explosión a partir de patrones de daño, restos y testimonios. Enseña a diferenciar una causa accidental de una intencional y por qué esa conclusión exige cautela.  
+- **38-12 · Veredicto, sentencia y determinación de pena** — Presenta cómo el tribunal comunica su decisión, de qué partes se compone la sentencia y cómo se fija la pena si hay condena. Sirve para seguir la secuencia de decisiones al final del juicio.  
   <sub>[← 38-11](#clase-38-11) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-13 →](#clase-38-13)</sub>
 <a id="clase-38-13"></a>
-- **38-13 · Accidentes de tránsito y reconstrucción** — Enseña cómo se documenta el lugar de un choque o atropello y cómo se estima, a partir de huellas y daños, la dinámica del hecho. Muestra con un caso FICTICIO cómo la reconstrucción orienta la discusión sobre responsabilidades.  
+- **38-13 · Recursos: nulidad penal y apelación** — Compara las dos vías de revisión de decisiones penales, la nulidad y la apelación, y para qué decisiones sirve cada una. Sirve para saber a qué tribunal acudir cuando se reclama una resolución.  
   <sub>[← 38-12](#clase-38-12) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-14 →](#clase-38-14)</sub>
 <a id="clase-38-14"></a>
-- **38-14 · Informe pericial y valor probatorio de la evidencia** — Enseña a leer un informe pericial: qué método usó el perito, qué muestras analizó, qué conclusión alcanzó y con qué margen de error. Explica cómo se pondera ese informe frente a otras pruebas y qué preguntas conviene hacerle al perito.  
+- **38-14 · Recurso de nulidad penal: causales y requisitos de procedencia** — Explica por qué el recurso de nulidad solo procede por ciertas causales y qué debe cumplir el escrito. Sirve para distinguir un vicio grave de un simple desacuerdo con la sentencia.  
   <sub>[← 38-13](#clase-38-13) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-15 →](#clase-38-15)</sub>
 <a id="clase-38-15"></a>
-- **38-15 · Prueba audiovisual: obtención lícita, autenticación y análisis pericial de imágenes y videos** — Explica cómo se obtiene un video o una imagen sin vulnerar derechos, cómo se prueba que no fue alterado y qué análisis pericial permite aclarar lo que muestra. Enseña a distinguir una grabación auténtica de una editada o fuera de contexto.  
+- **38-15 · Tramitación del recurso de nulidad y recursos extraordinarios en lo penal** — Describe cómo avanza el recurso de nulidad ante el tribunal superior y qué otros recursos excepcionales existen. Sirve para conocer los pasos y plazos, que se verifican en la fuente oficial.  
   <sub>[← 38-14](#clase-38-14) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-16 →](#clase-38-16)</sub>
 <a id="clase-38-16"></a>
-- **38-16 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **38-16 · Ética de la litigación penal** — Revisa los deberes del abogado en el juicio penal, como no engañar al tribunal ni presentar pruebas falsas, y dónde termina la estrategia legítima. Sirve para actuar con lealtad hacia la persona representada y hacia el sistema.  
   <sub>[← 38-15](#clase-38-15) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-17 →](#clase-38-17)</sub>
 <a id="clase-38-17"></a>
-- **38-17 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **38-17 · Sentencia penal: fundamentación, condena y absolución** — Estudia cómo el tribunal expone los hechos que da por probados y las razones de su decisión, tanto al condenar como al absolver. Sirve para leer una sentencia con ojo crítico.  
   <sub>[← 38-16](#clase-38-16) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-18 →](#clase-38-18)</sub>
 <a id="clase-38-18"></a>
-- **38-18 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 38-17](#clase-38-17) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [39-01 →](modulo-39.md#clase-39-01)</sub>
+- **38-18 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 38-17](#clase-38-17) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-19 →](#clase-38-19)</sub>
+<a id="clase-38-19"></a>
+- **38-19 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 38-18](#clase-38-18) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-20 →](#clase-38-20)</sub>
+<a id="clase-38-20"></a>
+- **38-20 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 38-19](#clase-38-19) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [39-01 →](modulo-39.md#clase-39-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Principio de intercambio
+### Teoría del caso
 
-Cuando dos cosas entran en contacto, se transfieren rastros mutuos. Es como pisar harina y luego caminar por la casa: el piso guarda tus pasos y tus zapatos guardan harina. En un robo FICTICIO, quien entra por una ventana puede dejar fibras y llevarse restos de pintura.
+Es la historia corta, coherente y apoyada en prueba que cada parte propone al tribunal. Como un mapa que se dibuja antes de empezar el viaje: si no sabes adónde vas, tus preguntas serán un paseo. En un caso FICTICIO de hurto, la teoría de la defensa podría ser que la persona imputada estaba en otro lugar; todo examen se mide contra esa idea.
 
-### Preservar la escena
+### Examen directo y contraexamen
 
-Lo primero es proteger el sitio del suceso para que nadie altere la evidencia. Un perímetro, una bitácora de ingreso y una persona a cargo evitan contaminación. Una escena mal resguardada es una evidencia debilitada.
+En el directo, el abogado ayuda a su testigo a contar su relato, con preguntas abiertas y sin sugerir respuestas. En el contraexamen, en cambio, se controla al testigo con preguntas cerradas para exhibir contradicciones o límites de su conocimiento. Son dos herramientas con objetivos opuestos.
 
-### Cadena de custodia
+### Objeción
 
-Es el registro de quién tuvo la evidencia, cuándo y con qué fin, desde que se levanta hasta que llega al juicio. Si hay un vacío, la defensa puede cuestionar la autenticidad. Se parece a la firma de cada persona que recibe una encomienda importante.
+Es el reclamo oportuno ante una pregunta o actuación que infringe una regla probatoria. No sirve para interrumpir por capricho: debe indicarse el motivo y hacerse a tiempo. Por ejemplo, una pregunta que sugiere la respuesta a un testigo propio puede objetarse.
 
-### Dubitado e indubitado
+### Sana crítica y duda razonable
 
-En peritajes comparativos, el material dubitado es el de origen discutido y el indubitado es el de origen conocido. Comparar una firma dudosa con muestras auténticas ilustra esta distinción.
+El tribunal valora la prueba con sana crítica: lógica, máximas de la experiencia y conocimientos científicamente afianzados. Y para condenar debe llegar a una convicción más allá de toda duda razonable. Si queda una duda fundada, corresponde absolver.
 
-### Informe pericial y su valoración
+### Recurso de nulidad
 
-El informe debe explicar método, hallazgos y conclusiones con claridad. El tribunal lo valora con sana crítica: no es verdad automática. Un buen contraexamen pregunta por la metodología, los límites y las alternativas.
+Es un recurso excepcional para anular un juicio o una sentencia por vicios de procedimiento o errores de derecho señalados como causales. No es una segunda instancia donde se vuelve a valorar toda la prueba; por eso la técnica de redacción del recurso importa.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que una huella o un ADN prueba por sí solo la culpabilidad. | Una pericia es un elemento de prueba; se valora con el resto y con sus propios límites. |
-| Tocar o mover objetos en la escena para «ayudar» a ordenarla. | Cualquier alteración puede contaminar; se actúa según protocolo y se documenta. |
-| Pensar que la cadena de custodia es burocracia sin consecuencias. | Su ruptura puede restar valor probatorio o impedir usar la evidencia. |
-| Asumir que toda fotografía o video es prueba válida por existir. | Debe obtenerse lícitamente, autenticarse y, si corresponde, analizarse por un perito. |
-| Copiar conclusiones de una IA sobre balística o grafotecnia. | La IA no es fuente; las conclusiones periciales vienen de profesionales y de la fuente oficial. |
-| Olvidar que la reconstrucción de un accidente o de un incendio es una hipótesis fundada. | Se presenta con sus supuestos y márgenes, no como certeza absoluta. |
+| Preguntar al testigo propio con preguntas sugestivas. | Se pregunta abierto para que el testigo cuente su relato; las preguntas cerradas están reservadas, en general, para el contraexamen. |
+| Preparar el caso solo con la prueba favorable. | Una buena teoría del caso anticipa la prueba del adversario y las preguntas difíciles; ignorarlas debilita el alegato. |
+| Usar el alegato de clausura para volver a contar la historia entera. | Se vincula la prueba rendida con los elementos del caso y se argumenta sobre valoración y duda; no se repite el relato. |
+| Pensar que el recurso de nulidad permite revisar toda la prueba otra vez. | Solo procede por causales específicas; los fundamentos deben ajustarse a ellas. |
+| Citar sentencias sin tribunal, rol y fecha, o sacadas de resúmenes de IA. | Toda sentencia se cita con esos datos, tomada de una fuente oficial; la IA nunca es fuente. |
+| Creer que la ética de la litigación es un tema opcional. | Es una condición de ejercicio: define qué puede decirse al tribunal, cómo se trata a un testigo y qué se hace con una prueba falsa. |
 
 ## ✅ Al terminar podrás
 
-- Podrás explicar el principio de intercambio con ejemplos FICTICIOS.
-- Podrás describir los pasos de actuación en el sitio del suceso, desde el aislamiento hasta el embalaje.
-- Podrás documentar una cadena de custodia y detectar sus vacíos.
-- Podrás explicar qué aporta cada pericia, desde dactiloscopía hasta fibras y huellas de calzado.
-- Podrás diferenciar lo que una pericia permite concluir de lo que no permite.
-- Podrás analizar un informe pericial y formular preguntas para un examen.
-- Podrás reconocer requisitos de licitud y autenticación de una prueba audiovisual.
+- Podrás armar una teoría del caso breve y sostenerla con hechos, prueba y derecho para un caso FICTICIO.
+- Podrás redactar un alegato de apertura y uno de clausura con estructura clara.
+- Podrás formular un examen directo y un contraexamen con preguntas adecuadas a cada objetivo.
+- Podrás reconocer cuándo corresponde objetar y cómo fundamentarlo.
+- Podrás explicar cómo se incorpora y se valora la prueba documental, pericial y de referencia.
+- Podrás distinguir el recurso de nulidad de la apelación y esbozar sus causales y requisitos.
+- Podrás identificar los límites éticos de la litigación frente a un testigo, un perito o un juez.
 
 ## 📚 Cómo estudiar el módulo
 
-Recorre el módulo como si siguieras una escena de principio a fin. Primero la escena y la custodia, luego las pericias por tipo de evidencia y, al final, el informe y la prueba audiovisual. Elabora una ficha por pericia con cuatro campos: qué evidencia necesita, cómo se toma, qué concluye y qué no puede concluir.
+Estudia en el orden del módulo y practica en voz alta. Después de cada clase de técnica, escribe cinco preguntas FICTICIAS para un testigo y evalúalas: ¿es abierta o cerrada?, ¿busca un hecho o una opinión?, ¿cabe una objeción? Al llegar a los alegatos, redacta uno de apertura y uno de clausura para el mismo caso y compáralos para ver qué cambió entre ambos.
 
-En el laboratorio adversarial trabaja con casos FICTICIOS que tengan fallas: una bolsa sin rotular, un acta sin hora, un video sin origen claro. Para cada uno, anota qué parte de la cadena de custodia se rompe y qué argumentaría la defensa. No tomes conclusiones de balística o grafotecnia de una IA: las conclusiones periciales vienen de peritos. Resuelve la evaluación aplicada y la integración, y verifica en la fuente oficial cualquier protocolo institucional que cites.
+En el laboratorio adversarial busca las trampas propias de la litigación: preguntas sugestivas al testigo propio, una objeción sin motivo y un alegato de clausura que repite el relato en lugar de valorar la prueba. Si una IA te propone preguntas o resume una sentencia, trátalo como borrador sin valor de fuente. Después resuelve la evaluación aplicada y la integración, y antes de cerrar verifica en la fuente oficial cada regla de procedimiento que hayas citado, sobre todo las causales del recurso de nulidad.
 
 ## 🏛️ Fuentes del módulo
 
@@ -166,11 +172,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Procesal Penal y normas sobre prueba pericial y cadena de custodia, con texto vigente y fecha de consulta. |
-| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Instrucciones y documentos sobre actuación en el sitio del suceso y cadena de custodia. |
-| [Servicio Médico Legal](https://www.sml.gob.cl) | Peritajes y estándares técnicos del organismo forense. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias donde se discute la autenticidad o la cadena de custodia de una evidencia, con tribunal, rol y fecha. |
-| [Defensoría Penal Pública](https://www.dpp.cl) | Perspectiva de la defensa frente a la prueba pericial. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Procesal Penal y normas sobre prueba y recursos, con texto vigente, para citar con su publicación y fecha de consulta. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias penales y de recursos de nulidad, para leer fundamentaciones con tribunal, rol y fecha. |
+| [Defensoría Penal Pública](https://www.dpp.cl) | Material sobre defensa y litigación en el sistema acusatorio. |
+| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Perspectiva de la persecución penal y de la litigación del fiscal. |
+| [Corte Interamericana de Derechos Humanos](https://www.corteidh.or.cr) | Estándares sobre debido proceso y presunción de inocencia. |
 
 ## 🔗 Dónde encaja
 
@@ -178,7 +184,7 @@ Este módulo pertenece al [bloque D](../bloques/D/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 37 · Policías e investigación criminal](modulo-37.md)
+- [Módulo 37 · Proceso penal: etapas y garantías](modulo-37.md)
 
 ## 📚 Clases
 
@@ -186,110 +192,86 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 38-01 | Fundamentos de la criminalística y principio de intercambio | contenido | planificada |
-| 38-02 | Protocolo de actuación en el sitio del suceso | contenido | planificada |
-| 38-03 | Protección y aislamiento de la escena | contenido | planificada |
-| 38-04 | Observación, fijación fotográfica y planimétrica | contenido | planificada |
-| 38-05 | Búsqueda, levantamiento y embalaje de evidencias | contenido | planificada |
-| 38-06 | Cadena de custodia y su documentación | contenido | planificada |
-| 38-07 | Dactiloscopía y huellas dactilares | contenido | planificada |
-| 38-08 | Balística forense | contenido | planificada |
-| 38-09 | Documentos dubitados y grafotecnia | contenido | planificada |
-| 38-10 | Huellas de calzado y marcas de herramientas | contenido | planificada |
-| 38-11 | Fibras, pelos y evidencias traza | contenido | planificada |
-| 38-12 | Incendios y explosiones: investigación de origen | contenido | planificada |
-| 38-13 | Accidentes de tránsito y reconstrucción | contenido | planificada |
-| 38-14 | Informe pericial y valor probatorio de la evidencia | contenido | planificada |
-| 38-15 | Prueba audiovisual: obtención lícita, autenticación y análisis pericial de imágenes y videos | contenido | planificada |
-| 38-16 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 38-17 | Evaluación aplicada | cierre | planificada |
-| 38-18 | Integración y control de vigencia | cierre | planificada |
+| 38-01 | Teoría del caso y estrategia de litigación | contenido | planificada |
+| 38-02 | Alegato de apertura: teoría del caso en juicio penal | contenido | planificada |
+| 38-03 | Examen directo de testigos | contenido | planificada |
+| 38-04 | Contraexamen y técnicas de refutación | contenido | planificada |
+| 38-05 | Objeciones y control de la prueba | contenido | planificada |
+| 38-06 | Incorporación de prueba documental y material | contenido | planificada |
+| 38-07 | Declaración de peritos y su examen | contenido | planificada |
+| 38-08 | Prueba de referencia y testigo de oídas | contenido | planificada |
+| 38-09 | Valoración de la prueba y sana crítica | contenido | planificada |
+| 38-10 | Estándar de convicción más allá de toda duda razonable | contenido | planificada |
+| 38-11 | Alegato de clausura: valoración de la prueba en juicio penal | contenido | planificada |
+| 38-12 | Veredicto, sentencia y determinación de pena | contenido | planificada |
+| 38-13 | Recursos: nulidad penal y apelación | contenido | planificada |
+| 38-14 | Recurso de nulidad penal: causales y requisitos de procedencia | contenido | planificada |
+| 38-15 | Tramitación del recurso de nulidad y recursos extraordinarios en lo penal | contenido | planificada |
+| 38-16 | Ética de la litigación penal | contenido | planificada |
+| 38-17 | Sentencia penal: fundamentación, condena y absolución | contenido | planificada |
+| 38-18 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 38-19 | Evaluación aplicada | cierre | planificada |
+| 38-20 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-68 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+42 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
 
-- **[acreditación de laboratorio](../../docs/glosarios/letra-a.md):** Reconocimiento formal de que un laboratorio es competente para ciertos ensayos.
-- **[ADN de contacto](../../docs/glosarios/letra-a.md):** Rastro genético que queda al tocar algo.
+- **[acreditación del perito](../../docs/glosarios/letra-a.md):** Preguntas para mostrar que el experto sabe de lo que habla.
+- **[acusación](../../docs/glosarios/letra-a.md):** Es el documento donde la fiscalía dice qué delito atribuye al imputado y qué pruebas presentará.
+- **[alegato de apertura](../../docs/glosarios/letra-a.md):** Es el discurso inicial del abogado donde explica al tribunal qué probará.
+- **[apelación (penal)](../../docs/glosarios/letra-a.md):** Es pedir a un tribunal superior que revise una resolución que se considera injusta o equivocada.
 - **[autenticación de la prueba](../../docs/glosarios/letra-a.md):** Demostrar que un objeto o documento es lo que se dice que es.
-- **[balística](../../docs/glosarios/letra-b.md):** Estudio de las armas de fuego, sus proyectiles y los efectos que producen.
-- **[balística comparativa](../../docs/glosarios/letra-b.md):** Comparación de proyectiles o vainas para saber si salieron de una misma arma.
-- **[cadena de custodia](../../docs/glosarios/letra-c.md):** Es el registro de cada persona que tuvo una evidencia, para asegurar que no fue alterada desde que se encontró hasta el juicio.
-- **[calibración](../../docs/glosarios/letra-c.md):** Comprobar un instrumento contra una referencia conocida.
-- **[características de clase](../../docs/glosarios/letra-c.md):** Rasgos que comparten muchos objetos del mismo tipo.
-- **[características individuales](../../docs/glosarios/letra-c.md):** Marcas propias de un objeto que ayudan a distinguirlo de otros iguales.
-- **[contaminación de la escena](../../docs/glosarios/letra-c.md):** Alteración de un lugar del delito que hace perder o confundir los rastros.
-- **[contramuestra](../../docs/glosarios/letra-c.md):** Porción de la muestra que se guarda para un análisis posterior.
+- **[carga de la prueba (penal)](../../docs/glosarios/letra-c.md):** Es la obligación de la fiscalía de demostrar la culpabilidad, no del acusado de probar su inocencia.
+- **[cohecho electoral](../../docs/glosarios/letra-c.md):** Comprar o vender votos u ofrecer beneficios para influir en el voto.
+- **[conocimiento científicamente afianzado](../../docs/glosarios/letra-c.md):** Saber respaldado por la ciencia que el tribunal no puede contradecir al valorar la prueba.
 - **[contraperitaje](../../docs/glosarios/letra-c.md):** Segundo informe experto que revisa o rebate el primero.
-- **[cotejo dactilar](../../docs/glosarios/letra-c.md):** Comparación de una huella hallada con la de una persona conocida.
-- **[crestas papilares](../../docs/glosarios/letra-c.md):** Relieves de la piel de dedos, palmas y plantas que dejan huellas.
-- **[criminalística](../../docs/glosarios/letra-c.md):** Ciencia que usa métodos técnicos para estudiar los rastros de un delito y ayudar a esclarecerlo.
-- **[cromatografía](../../docs/glosarios/letra-c.md):** Técnica que separa los componentes de una mezcla para identificarlos.
-- **[croquis del sitio del suceso](../../docs/glosarios/letra-c.md):** Dibujo simple del lugar con la ubicación de los hallazgos.
-- **[dactiloscopía](../../docs/glosarios/letra-d.md):** Identificación de personas por sus huellas dactilares.
-- **[distancia de disparo](../../docs/glosarios/letra-d.md):** Estimación de cuán lejos estaba el arma al disparar.
-- **[documento dubitado](../../docs/glosarios/letra-d.md):** Documento cuya autenticidad o autoría se pone en duda.
-- **[embalaje de evidencia](../../docs/glosarios/letra-e.md):** Forma de guardar y sellar un rastro para que no se dañe ni se cambie.
-- **[ensayo de aptitud](../../docs/glosarios/letra-e.md):** Examen externo en que un laboratorio analiza muestras cuya respuesta no conoce.
-- **[escena del crimen](../../docs/glosarios/letra-e.md):** Lugar donde ocurrió un delito y donde pueden quedar huellas útiles.
-- **[estrías y marcas de percusión](../../docs/glosarios/letra-e.md):** Señales que un arma deja en balas y vainillas.
-- **[evidencia física](../../docs/glosarios/letra-e.md):** Objeto o rastro material que puede mostrar qué pasó en un hecho.
-- **[evidencia traza](../../docs/glosarios/letra-e.md):** Rastros muy pequeños, como fibras o pelos, que pueden vincular a personas con lugares.
-- **[fijación de la escena](../../docs/glosarios/letra-f.md):** Dejar registrada la escena por fotos, planos y descripción antes de moverla.
-- **[forensia digital](../../docs/glosarios/letra-f.md):** Es el análisis técnico de aparatos y redes para recuperar y preservar datos que sirvan como prueba.
-- **[fotografía métrica](../../docs/glosarios/letra-f.md):** Foto con una escala que permite medir lo fotografiado.
-- **[grafotecnia](../../docs/glosarios/letra-g.md):** Estudio de la letra y las firmas para saber quién las hizo.
-- **[huella latente](../../docs/glosarios/letra-h.md):** Huella dactilar casi invisible que se revela con técnicas especiales.
-- **[huella patente](../../docs/glosarios/letra-h.md):** Huella que se ve a simple vista.
-- **[indicio](../../docs/glosarios/letra-i.md):** Señal o rastro que sugiere que algo ocurrió, aunque por sí solo no lo prueba.
-- **[informe pericial](../../docs/glosarios/letra-i.md):** Documento escrito donde el perito explica su examen y conclusiones.
-- **[levantamiento de evidencia](../../docs/glosarios/letra-l.md):** Retiro cuidadoso de un rastro del lugar para llevarlo a análisis.
-- **[levantamiento del cadáver](../../docs/glosarios/letra-l.md):** Retiro oficial del cuerpo desde el lugar del hallazgo.
-- **[luminol](../../docs/glosarios/letra-l.md):** Sustancia que brilla al contacto con restos que pueden ser sangre.
-- **[metadatos](../../docs/glosarios/letra-m.md):** Datos que acompañan a un archivo y dicen cuándo, cómo y con qué se creó.
-- **[minucias dactilares](../../docs/glosarios/letra-m.md):** Pequeños detalles de las líneas de los dedos que se comparan.
-- **[muestra biológica](../../docs/glosarios/letra-m.md):** Sangre, saliva u otro fluido del cuerpo que se analiza.
-- **[muestra dubitada](../../docs/glosarios/letra-m.md):** Rastro cuyo origen se desconoce y se quiere averiguar.
-- **[muestra indubitada](../../docs/glosarios/letra-m.md):** Muestra de la que se sabe con certeza de quién o de qué viene.
-- **[muestra testigo](../../docs/glosarios/letra-m.md):** Muestra tomada de una zona sin rastro para comparar y detectar contaminación.
-- **[niveles de proposición](../../docs/glosarios/letra-n.md):** Distinción entre preguntar de quién es un rastro, cómo llegó allí y si hubo delito.
-- **[patrón de manchas de sangre](../../docs/glosarios/letra-p.md):** Estudio de la forma de las manchas para reconstruir cómo se produjeron.
-- **[perímetro de seguridad](../../docs/glosarios/letra-p.md):** Zona acordonada para que nadie ingrese y altere la escena.
-- **[peritaje de accidentes de tránsito](../../docs/glosarios/letra-p.md):** Estudio técnico que explica cómo ocurrió un choque o atropello.
-- **[peritaje de incendios](../../docs/glosarios/letra-p.md):** Estudio para saber dónde y cómo empezó un incendio.
-- **[perito](../../docs/glosarios/letra-p.md):** Es un experto que, por su conocimiento especial, explica al tribunal asuntos técnicos de un caso.
-- **[planimetría forense](../../docs/glosarios/letra-p.md):** Plano que muestra dónde estaba cada cosa en la escena.
-- **[primer respondiente](../../docs/glosarios/letra-p.md):** Primer funcionario que llega a un hecho y cuida la escena.
-- **[principio de intercambio](../../docs/glosarios/letra-p.md):** Es la idea de que cuando dos cosas entran en contacto, siempre dejan algo una en la otra, y eso puede servir de pista.
-- **[prueba audiovisual](../../docs/glosarios/letra-p.md):** Imágenes, videos o grabaciones que se presentan para acreditar un hecho, como el registro de una cámara de seguridad.
-- **[prueba de certeza](../../docs/glosarios/letra-p.md):** Examen que confirma la identidad de una sustancia o rastro.
-- **[prueba de orientación](../../docs/glosarios/letra-p.md):** Examen rápido que sugiere qué puede ser algo, sin asegurarlo.
-- **[reconstrucción de hechos](../../docs/glosarios/letra-r.md):** Intento de reproducir cómo ocurrió un hecho a partir de las evidencias.
-- **[reconstrucción virtual de la escena](../../docs/glosarios/letra-r.md):** Modelo digital del lugar para analizar posiciones y trayectorias.
-- **[residuos de disparo](../../docs/glosarios/letra-r.md):** Partículas que pueden quedar en manos o ropa al disparar.
-- **[revelado de huellas](../../docs/glosarios/letra-r.md):** Hacer visible una huella que no se veía.
-- **[rótulo de evidencia](../../docs/glosarios/letra-r.md):** Etiqueta que identifica cada objeto recogido.
-- **[sello de seguridad](../../docs/glosarios/letra-s.md):** Precinto que muestra si alguien abrió un embalaje.
-- **[sesgo contextual](../../docs/glosarios/letra-s.md):** Información del caso que influye en la opinión de un experto sin que lo note.
-- **[sitio del suceso](../../docs/glosarios/letra-s.md):** Es el lugar donde ocurrió un delito y donde pueden estar las pruebas, que debe protegerse sin alterarlo.
-- **[tasa de error del método](../../docs/glosarios/letra-t.md):** Cada cuánto se equivoca una técnica cuando se pone a prueba.
-- **[transferencia secundaria de ADN](../../docs/glosarios/letra-t.md):** Rastro genético que llega a un lugar a través de otra persona u objeto.
-- **[trasposición de evidencia](../../docs/glosarios/letra-t.md):** Traspaso de rastros de un objeto o persona a otro por contacto.
-- **[validación de método](../../docs/glosarios/letra-v.md):** Demostrar con pruebas que una técnica sirve para lo que se usa.
-- **[verificación ciega](../../docs/glosarios/letra-v.md):** Un segundo experto revisa sin saber qué concluyó el primero.
+- **[convención probatoria](../../docs/glosarios/letra-c.md):** Acuerdo de las partes para dar por probado un hecho y no discutirlo.
+- **[corroboración](../../docs/glosarios/letra-c.md):** Apoyo que una prueba recibe de otra independiente.
+- **[duda razonable](../../docs/glosarios/letra-d.md):** Es el nivel de seguridad que se exige para condenar: si queda una duda seria sobre la culpabilidad, se debe absolver.
+- **[evidenciar contradicción](../../docs/glosarios/letra-e.md):** Mostrar que el testigo había dicho algo distinto antes.
+- **[examen directo](../../docs/glosarios/letra-e.md):** Es el interrogatorio con que una parte pregunta a su propio testigo para que cuente lo que sabe.
+- **[exclusión de prueba](../../docs/glosarios/letra-e.md):** Es la decisión del juez de dejar fuera una prueba que no puede usarse en el juicio.
+- **[fuente de prueba](../../docs/glosarios/letra-f.md):** La persona o cosa que ya contiene la información antes del juicio.
+- **[hecho notorio](../../docs/glosarios/letra-h.md):** Hecho tan conocido que no requiere ser probado.
+- **[juicio oral](../../docs/glosarios/letra-j.md):** Es la audiencia pública donde se presentan las pruebas ante los jueces y se decide si el acusado es culpable.
+- **[litigación](../../docs/glosarios/letra-l.md):** Es el trabajo del abogado para presentar un caso ante un tribunal con técnica y estrategia.
+- **[máximas de la experiencia](../../docs/glosarios/letra-m.md):** Enseñanzas generales de la vida usadas para razonar sobre la prueba.
+- **[medida cautelar de protección](../../docs/glosarios/letra-m.md):** Medida urgente para proteger a una víctima durante el proceso.
+- **[metapericia](../../docs/glosarios/letra-m.md):** Informe que evalúa cómo se hizo otra pericia.
+- **[objeto de la prueba](../../docs/glosarios/letra-o.md):** Los hechos que hay que demostrar en un juicio.
+- **[perito de parte](../../docs/glosarios/letra-p.md):** Experto que una de las partes presenta para que informe.
+- **[presunción de inocencia](../../docs/glosarios/letra-p.md):** Toda persona debe ser tratada como inocente mientras no se pruebe su culpabilidad en un juicio con garantías.
+- **[prueba anticipada](../../docs/glosarios/letra-p.md):** Prueba que se rinde antes del juicio porque después podría no estar disponible.
+- **[prueba de cargo](../../docs/glosarios/letra-p.md):** Prueba que apoya la acusación.
+- **[prueba de descargo](../../docs/glosarios/letra-p.md):** Prueba que favorece al acusado.
+- **[prueba de referencia](../../docs/glosarios/letra-p.md):** Es cuando un testigo cuenta lo que otra persona le dijo, en vez de lo que él mismo vio o escuchó.
+- **[prueba ilícita](../../docs/glosarios/letra-p.md):** Es una prueba conseguida violando derechos fundamentales, que no puede usarse en el juicio.
+- **[prueba sobreviniente](../../docs/glosarios/letra-p.md):** Prueba sobre algo que surge o se conoce después del momento de ofrecerla.
+- **[recurso de nulidad penal](../../docs/glosarios/letra-r.md):** Es el recurso para pedir que se anule un juicio o una sentencia penal porque hubo errores graves de derecho o de procedimiento.
+- **[recurso de revisión (penal)](../../docs/glosarios/letra-r.md):** Es pedir reabrir un caso ya juzgado, cuando aparecen razones graves que muestran un error.
+- **[refrescar la memoria](../../docs/glosarios/letra-r.md):** Mostrar a quien declara lo que dijo antes para ayudarlo a recordar.
+- **[sana crítica](../../docs/glosarios/letra-s.md):** Es la forma en que los jueces valoran la prueba: usando la lógica, la experiencia y el conocimiento científico, y explicando por qué.
+- **[sentar las bases](../../docs/glosarios/letra-s.md):** Preguntas previas para mostrar al tribunal que una prueba se puede incorporar.
+- **[sentencia condenatoria y absolutoria](../../docs/glosarios/letra-s.md):** Es la sentencia que declara culpable al acusado o que lo declara inocente.
+- **[teoría del caso](../../docs/glosarios/letra-t.md):** Es la historia coherente que cada parte presenta en el juicio sobre qué pasó, apoyada en las pruebas y en la ley.
+- **[testigo de oídas](../../docs/glosarios/letra-t.md):** Es un testigo que no vio los hechos, solo escuchó que otro se los contó.
+- **[testigo experto](../../docs/glosarios/letra-t.md):** Testigo que presenció un hecho y, por sus conocimientos especiales, puede explicar mejor lo que vio.
+- **[testigo hostil](../../docs/glosarios/letra-t.md):** Testigo que responde en contra de quien lo presentó o evade sus preguntas.
+- **[veredicto](../../docs/glosarios/letra-v.md):** Es la decisión del tribunal sobre si el acusado es culpable o inocente.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 38-16. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 38-17, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 38-18. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 38-19, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
+- [Litigación](../../rutas/litigacion.md)
 - [Fiscalía](../../rutas/fiscalia.md)
-- [Criminalística y forense](../../rutas/criminalistica.md)
-- [Perito judicial](../../rutas/perito.md)
-- [Policía y análisis de investigación](../../rutas/policia-investigativa.md)
+- [Defensa penal](../../rutas/defensa-penal.md)
+- [Judicatura](../../rutas/judicatura.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

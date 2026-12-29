@@ -1,84 +1,89 @@
 {
- "de_que_trata": "El seguro es un contrato muy cotidiano y a la vez muy técnico: se paga una prima para que, si ocurre un riesgo, otra persona compense el daño. Este módulo parte por sus elementos y su clasificación y sigue con la póliza, el riesgo asegurable y la declaración del riesgo, el interés asegurable y la prima. Explica las obligaciones del asegurado, como informar con veracidad y evitar agravar el riesgo, y las del asegurador, como pagar cuando corresponde.\n\nLa segunda parte distingue los grandes grupos: seguros de daños, donde se indemniza una pérdida, y seguros de personas, donde se paga una suma por un hecho como el fallecimiento o una enfermedad. Se detiene en el seguro de responsabilidad civil, que protege al asegurado cuando causa daño a un tercero.\n\nLa tercera parte sigue el siniestro: aviso, liquidación y pago de la indemnización, con la figura de los liquidadores. También presenta a corredores, liquidadores y la supervisión de las aseguradoras, y los seguros obligatorios.\n\nTodo se ilustra con casos FICTICIOS cotidianos: un incendio en una tienda, un accidente de un vehículo, un reclamo por cobertura. Quien lo estudia aprende a leer una póliza con atención a las exclusiones y a comprender los intereses tanto de quien asegura como de quien reclama.",
- "por_que_aqui": "El módulo requiere Obligaciones y Contratos civiles. Un seguro es un contrato con reglas especiales, y para entenderlas hace falta conocer la buena fe, el riesgo, la prestación y el incumplimiento. Por eso viene después de esos módulos.\n\nSe conecta con Responsabilidad civil contractual y extracontractual, porque el seguro de responsabilidad cubre lo que esa responsabilidad genera; con Banca, mercado de valores y fintech, que comparte regulación del sector; con Transporte, marítimo, aeronáutico y espacial, por los seguros del transporte; y con Salud y con Derecho del trabajo, por los seguros de personas y los de accidentes. También se vincula con Libre competencia y protección del consumidor.\n\nSu aporte propio es que el riesgo deja de ser solo un peligro y pasa a ser lo que se compra y se vende, con reglas especiales de buena fe.",
- "antes_de_empezar": "Basta con entender qué es un contrato y una obligación. No se necesitan cálculos actuariales. Conviene traer una póliza FICTICIA o un modelo y leerlo con lápiz: marca qué cubre, qué excluye, qué debe declarar quien asegura y qué plazos tiene.\n\nUn hábito que rinde: ante cada póliza o siniestro, pregunta si el riesgo estaba cubierto, si se informó bien y si el siniestro fue avisado a tiempo. Los plazos y las reglas concretas se verifican en la norma vigente y en la Comisión para el Mercado Financiero, que supervisa a las aseguradoras.",
+ "de_que_trata": "El módulo explica cómo el Estado cobra impuestos y cómo se limita ese poder. Empieza por los principios constitucionales, la potestad tributaria y las fuentes del derecho tributario. Sigue con los conceptos de hecho gravado, obligación tributaria y sujetos, y con un tema delicado: interpretación y elusión, incluida la norma general antielusión. Describe los deberes formales del contribuyente y el rol del Servicio de Impuestos Internos.\n\nLa segunda parte recorre los impuestos principales: renta, con rentas del capital y primera categoría, rentas del trabajo y segunda categoría, impuestos finales y regímenes de tributación de la empresa; el impuesto al valor agregado, su hecho gravado, el crédito fiscal y las exportaciones; herencias y donaciones; impuestos específicos y contribuciones de bienes raíces; tributación municipal; timbres y estampillas.\n\nLa tercera parte trata del mundo internacional: residencia, fuente, establecimiento permanente, convenios para evitar la doble imposición y precios de transferencia. Cierra con infracciones y delitos tributarios y con planificación tributaria lícita.\n\nEl módulo no pretende formar contadores, sino personas que entienden cómo un impuesto nace, cómo se controla y dónde se examinan los derechos del contribuyente, usando casos FICTICIOS.",
+ "por_que_aqui": "El módulo requiere Personas y bienes y Acto jurídico, porque el hecho gravado suele ser un acto o una propiedad, y para analizarlos hay que conocer sus categorías civiles. Se ubica al inicio de la zona de finanzas del bloque.\n\nSe conecta con Litigación tributaria y aduanera, que continúa con auditorías y reclamaciones; con Sociedades y gobierno corporativo, porque el régimen tributario de la empresa influye en su estructura; con Contabilidad, finanzas y peritaje económico, que entrega los números; con Banca, mercado de valores y fintech, y con Libre competencia y protección del consumidor. También se relaciona con Derecho constitucional, por los principios de legalidad e igualdad, y con Delitos económicos, por los delitos tributarios.\n\nEs el módulo que da el vocabulario básico para comprender cualquier tema tributario y leer con criterio lo que publica el Servicio de Impuestos Internos.",
+ "antes_de_empezar": "No se necesita saber de contabilidad, aunque ayuda tener a mano las ideas de ingreso, gasto y utilidad. Los impuestos cambian con frecuencia: por eso, cada vez que una clase use una tasa o un régimen, se verifica en el sitio del Servicio de Impuestos Internos y en la norma vigente.\n\nPara cada impuesto, contesta cuatro preguntas: qué grava, quién lo paga, cómo se calcula y cómo se controla. Todos los ejemplos numéricos son FICTICIOS y simples.",
  "conceptos_clave": [
   {
-   "titulo": "Riesgo y prima",
-   "texto": "El riesgo es un evento futuro e incierto; la prima es el precio de cubrirlo. Es como un fondo común: muchas personas pagan un poco para que unas pocas, afectadas por el evento, sean compensadas."
+   "titulo": "Principio de legalidad tributaria",
+   "texto": "No hay impuesto sin ley que lo cree. La potestad de cobrar impuestos se ejerce dentro de límites constitucionales de igualdad, proporcionalidad y no confiscatoriedad."
   },
   {
-   "titulo": "Declaración del riesgo",
-   "texto": "Quien contrata debe informar con veracidad lo que influye en el riesgo. Ocultar un dato relevante, como una enfermedad previa, puede afectar la cobertura."
+   "titulo": "Hecho gravado",
+   "texto": "Es la situación que, al ocurrir, genera la obligación de pagar. Por ejemplo, vender un producto en el IVA o percibir una renta en el impuesto a la renta. Identificarlo es el primer paso de cualquier análisis."
   },
   {
-   "titulo": "Interés asegurable",
-   "texto": "Solo puede asegurarse lo que se tiene interés legítimo en proteger. Nadie puede asegurar un bien ajeno sin relación, porque se convertiría en una apuesta."
+   "titulo": "Elusión y evasión",
+   "texto": "La evasión oculta hechos para no pagar; la elusión usa formas jurídicas artificiales para reducir el impuesto. La norma antielusión permite desconocer ciertas estructuras abusivas, y distinguirla de la planificación lícita es clave."
   },
   {
-   "titulo": "Indemnización",
-   "texto": "En seguros de daños, la indemnización no puede enriquecer al asegurado: cubre la pérdida real hasta el límite del seguro. En seguros de personas, la lógica es distinta."
+   "titulo": "Crédito fiscal en el IVA",
+   "texto": "Cada empresa FICTICIA paga el IVA por sus ventas y descuenta el que pagó en sus compras. Así el impuesto grava el valor agregado en cada etapa."
   },
   {
-   "titulo": "Siniestro y liquidación",
-   "texto": "Ocurrido el evento, se avisa, se investiga, se liquida y se paga. Los liquidadores evalúan el daño con reglas y criterios técnicos; su informe puede discutirse."
+   "titulo": "Doble imposición",
+   "texto": "Cuando una renta puede ser gravada en dos países, los convenios reparten el derecho a cobrar. Residencia, fuente y establecimiento permanente son las nociones centrales."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que toda póliza cubre todo.",
-   "correccion": "Cada póliza define cobertura y exclusiones; se lee antes de contratar."
+   "error": "Creer que planificar impuestos es siempre evasión.",
+   "correccion": "La planificación lícita aprovecha opciones que la ley permite; la elusión y la evasión son otra cosa."
   },
   {
-   "error": "Pensar que no declarar un detalle nunca importa.",
-   "correccion": "La omisión o falsedad puede afectar la cobertura según su relevancia."
+   "error": "Pensar que el IVA lo paga, en definitiva, la empresa que vende.",
+   "correccion": "En general lo soporta el consumidor final; la empresa lo recauda y lo traspasa al Fisco, descontando el que pagó en sus compras."
   },
   {
-   "error": "Confundir seguro de daños con seguro de personas.",
-   "correccion": "La indemnización y el interés asegurable funcionan de modo distinto."
+   "error": "Confundir contribuciones con patentes municipales.",
+   "correccion": "Son tributos diferentes con hechos gravados y destinatarios distintos."
   },
   {
-   "error": "Asumir que el liquidador decide por sí solo el pago.",
-   "correccion": "Emite un informe; hay vías para objetarlo."
+   "error": "Suponer que una tasa vista en un resumen sigue vigente.",
+   "correccion": "Las tasas se verifican en el sitio del Servicio de Impuestos Internos."
   },
   {
-   "error": "Creer que los seguros obligatorios son iguales a los voluntarios.",
-   "correccion": "Tienen regulación y cobertura propias."
+   "error": "Ignorar los deberes formales.",
+   "correccion": "Llevar registros, emitir documentos y declarar a tiempo evita sanciones aunque no haya deuda."
   },
   {
-   "error": "Dejar pasar los plazos de aviso.",
-   "correccion": "Avisar tarde puede traer consecuencias; se verifica el plazo aplicable."
+   "error": "Creer que los convenios eliminan todo impuesto.",
+   "correccion": "Solo evitan que una misma renta se grave dos veces; no la dejan sin gravar."
   }
  ],
  "al_terminar": [
-  "Podrás explicar los elementos del contrato de seguro y clasificar los seguros.",
-  "Podrás leer una póliza FICTICIA e identificar cobertura, exclusiones y deberes.",
-  "Podrás explicar la declaración del riesgo y el interés asegurable.",
-  "Podrás distinguir seguros de daños y de personas.",
-  "Podrás describir el seguro de responsabilidad civil y su relación con la responsabilidad del asegurado.",
-  "Podrás seguir el proceso de un siniestro hasta el pago.",
-  "Podrás reconocer el papel de corredores, liquidadores y supervisores."
+  "Podrás explicar los principios constitucionales de la tributación y las fuentes del derecho tributario.",
+  "Podrás identificar el hecho gravado, el sujeto y la base en un caso FICTICIO.",
+  "Podrás explicar la diferencia entre elusión, evasión y planificación lícita.",
+  "Podrás comparar las categorías del impuesto a la renta y los regímenes de la empresa.",
+  "Podrás explicar el funcionamiento del IVA y del crédito fiscal.",
+  "Podrás describir los conceptos de residencia, fuente y establecimiento permanente.",
+  "Podrás reconocer infracciones y delitos tributarios y sus consecuencias."
  ],
- "como_estudiar": "Estudia primero el contrato y sus elementos, luego los tipos de seguros y al final el siniestro y los intermediarios. Con una póliza FICTICIA, subraya en tres colores: cobertura, exclusión y obligación. Después reconstruye un siniestro simple desde el aviso hasta el pago.\n\nEn el laboratorio adversarial recibirás una póliza FICTICIA con una exclusión poco visible y un aviso de siniestro tardío: decide qué cambia en la cobertura y qué debes comprobar en la norma vigente. Después resuelve la evaluación aplicada y la integración reconstruyendo el recorrido completo de un siniestro, y no uses una IA para decidir si algo está cubierto: nunca es fuente.",
+ "como_estudiar": "Estudia en el orden del módulo y, al final de cada impuesto, escribe una ficha con hecho gravado, sujeto, base, tasa y control. Cuando llegues al impuesto a la renta y al IVA, calcula un ejemplo FICTICIO sencillo para ver la lógica.\n\nEl laboratorio adversarial de este módulo pone ejemplos tributarios con fallas: una tasa desactualizada, un crédito fiscal mal descontado, una operación llamada «planificación» que en realidad oculta hechos. Debes explicar qué falla y qué fuente lo corrige. Desconfía de cualquier cifra que entregue una IA. Resuelve la evaluación aplicada y la integración, y verifica cada tasa y régimen en la fuente oficial.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente de las normas sobre contrato de seguro y de las aseguradoras, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente y fecha de publicación de el Código Tributario y las leyes de impuestos, para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Comisión para el Mercado Financiero",
-   "descripcion": "Supervisión de aseguradoras y corredores, y normas del sector.",
-   "url": "https://www.cmfchile.cl"
+   "nombre": "Servicio de Impuestos Internos",
+   "descripcion": "Circulares, oficios, formularios y tasas vigentes.",
+   "url": "https://www.sii.cl"
   },
   {
-   "nombre": "Servicio Nacional del Consumidor",
-   "descripcion": "Reclamos y derechos del consumidor de seguros.",
-   "url": "https://www.sernac.cl"
+   "nombre": "Servicio Nacional de Aduanas",
+   "descripcion": "Impuestos de comercio exterior.",
+   "url": "https://www.aduana.cl"
+  },
+  {
+   "nombre": "Tribunal Constitucional",
+   "descripcion": "Jurisprudencia sobre principios tributarios.",
+   "url": "https://www.tcchile.cl"
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Resoluciones sobre cobertura, exclusiones e indemnización, que se citan con tribunal, rol y fecha.",
+   "descripcion": "Sentencias de cortes que revisan asuntos tributarios, para ubicar tribunal, rol y fecha de los criterios que se comentan.",
    "url": "https://www.pjud.cl"
   }
  ]

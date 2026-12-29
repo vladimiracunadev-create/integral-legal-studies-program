@@ -46,38 +46,39 @@ El programa **no** te habilita para ejercer ni sustituye el título. Te da el ma
 
 ## 🗺️ Tu ruta en el programa
 
-**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 78 — Ética y deontología profesional](../curriculum/modulos/modulo-78.md). Hazlos primero; el resto se apoya en ellos.
+**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 82 — Ética y deontología profesional](../curriculum/modulos/modulo-82.md). Hazlos primero; el resto se apoya en ellos.
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 48 — Sociedades y gobierno corporativo**](../curriculum/modulos/modulo-48.md) (clases 48-01 a 48-26). Es tu marco de gobierno: tipos de sociedad, juntas, directorio y responsabilidad.
-   Clases clave: [48-07 · Sociedad anónima: constitución y capital](../curriculum/modulos/modulo-48.md), [48-11 · Directorio: deberes, responsabilidad y comités](../curriculum/modulos/modulo-48.md), [48-19 · Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica](../curriculum/modulos/modulo-48.md)
-2. 📚 [**Módulo 49 — Contratos comerciales y fusiones y adquisiciones**](../curriculum/modulos/modulo-49.md) (clases 49-01 a 49-29). Reúne contratos comerciales, due diligence y compraventa de empresas.
-   Clases clave: [49-01 · Teoría general del contrato mercantil](../curriculum/modulos/modulo-49.md), [49-12 · Due diligence legal](../curriculum/modulos/modulo-49.md), [49-14 · Declaraciones, garantías e indemnizaciones](../curriculum/modulos/modulo-49.md)
-3. 📚 [**Módulo 54 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-54.md) (clases 54-01 a 54-15). Te da el lenguaje contable y financiero para dialogar con gerencia y peritos.
-   Clases clave: [54-01 · Principios contables y normas de información financiera](../curriculum/modulos/modulo-54.md), [54-04 · Análisis de estados financieros e indicadores](../curriculum/modulos/modulo-54.md), [54-09 · Cálculo de daños y lucro cesante](../curriculum/modulos/modulo-54.md)
-4. 📚 [**Módulo 57 — Libre competencia y protección del consumidor**](../curriculum/modulos/modulo-57.md) (clases 57-01 a 57-21). Cubre libre competencia y consumo, dos fuentes frecuentes de riesgo regulatorio.
-   Clases clave: [57-01 · Libre competencia: bien jurídico y principios](../curriculum/modulos/modulo-57.md), [57-03 · Colusión y carteles](../curriculum/modulos/modulo-57.md), [57-10 · Contratos de adhesión y cláusulas abusivas](../curriculum/modulos/modulo-57.md)
-5. 📚 [**Módulo 63 — Propiedad intelectual e industrial**](../curriculum/modulos/modulo-63.md) (clases 63-01 a 63-31). Ordena marcas, patentes, derecho de autor y su gestión contractual.
-   Clases clave: [63-01 · Fundamentos de la propiedad intelectual e industrial](../curriculum/modulos/modulo-63.md), [63-20 · Marcas: registro, oposición y uso](../curriculum/modulos/modulo-63.md), [63-22 · Patentes de invención: requisitos y procedimiento](../curriculum/modulos/modulo-63.md)
-6. 📚 [**Módulo 78 — Ética y deontología profesional**](../curriculum/modulos/modulo-78.md) (clases 78-01 a 78-17). Es la brújula del rol: secreto, conflictos de interés y lealtad.
-   Clases clave: [78-02 · Código de Ética profesional del Colegio de Abogados](../curriculum/modulos/modulo-78.md), [78-04 · Secreto profesional y confidencialidad](../curriculum/modulos/modulo-78.md), [78-05 · Conflictos de interés](../curriculum/modulos/modulo-78.md)
-7. 📚 [**Módulo 79 — Gestión de estudio, clientes y legal operations**](../curriculum/modulos/modulo-79.md) (clases 79-01 a 79-36). Aporta gestión del área jurídica y legal operations.
-   Clases clave: [79-02 · Captación, entrevista inicial y relación con el cliente](../curriculum/modulos/modulo-79.md), [79-10 · Legal operations en el departamento jurídico de una empresa](../curriculum/modulos/modulo-79.md), [79-11 · Contratación y supervisión de abogados externos](../curriculum/modulos/modulo-79.md)
-8. 📚 [**Módulo 81 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica**](../curriculum/modulos/modulo-81.md) (clases 81-01 a 81-33). Aborda LegalTech, datos, ciberseguridad e IA aplicadas a una empresa.
-   Clases clave: [81-06 · Modelos de lenguaje en el trabajo jurídico](../curriculum/modulos/modulo-81.md), [81-07 · Alucinaciones de la IA y citas inexistentes](../curriculum/modulos/modulo-81.md), [81-13 · Ciberseguridad y protección de la información del cliente](../curriculum/modulos/modulo-81.md)
-9. 📚 [**Módulo 96 — Persuasión, retórica y comunicación jurídica**](../curriculum/modulos/modulo-96.md) (clases 96-01 a 96-26). Ayuda a explicar riesgos al directorio y a la gerencia en lenguaje claro y a negociar con partes difíciles o con asimetría de poder.
-   Clases clave: [96-09 · Explicar riesgos y alternativas al cliente en lenguaje claro](../curriculum/modulos/modulo-96.md), [96-10 · Negociación avanzada: intereses, alternativas y concesiones](../curriculum/modulos/modulo-96.md), [96-11 · Negociar con asimetría de poder y con partes difíciles](../curriculum/modulos/modulo-96.md)
+1. 📚 [**Módulo 52 — Sociedades y gobierno corporativo**](../curriculum/modulos/modulo-52.md) (clases 52-01 a 52-26). Es tu marco de gobierno: tipos de sociedad, juntas, directorio y responsabilidad.
+   Clases clave: [52-07 · Sociedad anónima: constitución y capital](../curriculum/modulos/modulo-52.md), [52-11 · Directorio: deberes, responsabilidad y comités](../curriculum/modulos/modulo-52.md), [52-19 · Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica](../curriculum/modulos/modulo-52.md)
+2. 📚 [**Módulo 53 — Contratos comerciales y fusiones y adquisiciones**](../curriculum/modulos/modulo-53.md) (clases 53-01 a 53-29). Reúne contratos comerciales, due diligence y compraventa de empresas.
+   Clases clave: [53-01 · Teoría general del contrato mercantil](../curriculum/modulos/modulo-53.md), [53-12 · Due diligence legal](../curriculum/modulos/modulo-53.md), [53-14 · Declaraciones, garantías e indemnizaciones](../curriculum/modulos/modulo-53.md)
+3. 📚 [**Módulo 58 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-58.md) (clases 58-01 a 58-15). Te da el lenguaje contable y financiero para dialogar con gerencia y peritos.
+   Clases clave: [58-01 · Principios contables y normas de información financiera](../curriculum/modulos/modulo-58.md), [58-04 · Análisis de estados financieros e indicadores](../curriculum/modulos/modulo-58.md), [58-09 · Cálculo de daños y lucro cesante](../curriculum/modulos/modulo-58.md)
+4. 📚 [**Módulo 61 — Libre competencia y protección del consumidor**](../curriculum/modulos/modulo-61.md) (clases 61-01 a 61-21). Cubre libre competencia y consumo, dos fuentes frecuentes de riesgo regulatorio.
+   Clases clave: [61-01 · Libre competencia: bien jurídico y principios](../curriculum/modulos/modulo-61.md), [61-03 · Colusión y carteles](../curriculum/modulos/modulo-61.md), [61-10 · Contratos de adhesión y cláusulas abusivas](../curriculum/modulos/modulo-61.md)
+5. 📚 [**Módulo 67 — Propiedad intelectual e industrial**](../curriculum/modulos/modulo-67.md) (clases 67-01 a 67-31). Ordena marcas, patentes, derecho de autor y su gestión contractual.
+   Clases clave: [67-01 · Fundamentos de la propiedad intelectual e industrial](../curriculum/modulos/modulo-67.md), [67-20 · Marcas: registro, oposición y uso](../curriculum/modulos/modulo-67.md), [67-22 · Patentes de invención: requisitos y procedimiento](../curriculum/modulos/modulo-67.md)
+6. 📚 [**Módulo 82 — Ética y deontología profesional**](../curriculum/modulos/modulo-82.md) (clases 82-01 a 82-17). Es la brújula del rol: secreto, conflictos de interés y lealtad.
+   Clases clave: [82-02 · Código de Ética profesional del Colegio de Abogados](../curriculum/modulos/modulo-82.md), [82-04 · Secreto profesional y confidencialidad](../curriculum/modulos/modulo-82.md), [82-05 · Conflictos de interés](../curriculum/modulos/modulo-82.md)
+7. 📚 [**Módulo 83 — Gestión de estudio, clientes y legal operations**](../curriculum/modulos/modulo-83.md) (clases 83-01 a 83-36). Aporta gestión del área jurídica y legal operations.
+   Clases clave: [83-02 · Captación, entrevista inicial y relación con el cliente](../curriculum/modulos/modulo-83.md), [83-10 · Legal operations en el departamento jurídico de una empresa](../curriculum/modulos/modulo-83.md), [83-11 · Contratación y supervisión de abogados externos](../curriculum/modulos/modulo-83.md)
+8. 📚 [**Módulo 85 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica**](../curriculum/modulos/modulo-85.md) (clases 85-01 a 85-35). Aborda LegalTech, datos, ciberseguridad e IA aplicadas a una empresa.
+   Clases clave: [85-06 · Modelos de lenguaje en el trabajo jurídico](../curriculum/modulos/modulo-85.md), [85-07 · Alucinaciones de la IA y citas inexistentes](../curriculum/modulos/modulo-85.md), [85-13 · Ciberseguridad y protección de la información del cliente](../curriculum/modulos/modulo-85.md)
+9. 📚 [**Módulo 100 — Persuasión, retórica y comunicación jurídica**](../curriculum/modulos/modulo-100.md) (clases 100-01 a 100-26). Ayuda a explicar riesgos al directorio y a la gerencia en lenguaje claro y a negociar con partes difíciles o con asimetría de poder.
+   Clases clave: [100-09 · Explicar riesgos y alternativas al cliente en lenguaje claro](../curriculum/modulos/modulo-100.md), [100-10 · Negociación avanzada: intereses, alternativas y concesiones](../curriculum/modulos/modulo-100.md), [100-11 · Negociar con asimetría de poder y con partes difíciles](../curriculum/modulos/modulo-100.md)
 
 ### Ampliación
 
-- [Módulo 17 — Transparencia, datos personales y gobierno abierto](../curriculum/modulos/modulo-17.md): datos personales y transparencia que afectan a la empresa.
-- [Módulo 19 — Acto jurídico](../curriculum/modulos/modulo-19.md): acto jurídico: validez y vicios en los contratos.
-- [Módulo 20 — Obligaciones](../curriculum/modulos/modulo-20.md): obligaciones: efectos, cumplimiento e incumplimiento.
-- [Módulo 27 — Procesal civil: teoría general y juicio ordinario](../curriculum/modulos/modulo-27.md): procesal civil, cuando un conflicto llega a tribunales.
-- [Módulo 29 — Medios alternativos: negociación, mediación y arbitraje](../curriculum/modulos/modulo-29.md): medios alternativos: negociación y arbitraje comercial.
-- [Módulo 45 — Derecho del trabajo individual](../curriculum/modulos/modulo-45.md): derecho del trabajo, presente en toda empresa.
-- [Módulo 74 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-74.md): escritura jurídica para contratos y dictámenes claros.
+- [Módulo 18 — Transparencia, datos personales y gobierno abierto](../curriculum/modulos/modulo-18.md): datos personales y transparencia que afectan a la empresa.
+- [Módulo 21 — Acto jurídico](../curriculum/modulos/modulo-21.md): acto jurídico: validez y vicios en los contratos.
+- [Módulo 22 — Obligaciones](../curriculum/modulos/modulo-22.md): obligaciones: efectos, cumplimiento e incumplimiento.
+- [Módulo 30 — Procesal civil: teoría general y juicio ordinario](../curriculum/modulos/modulo-30.md): procesal civil, cuando un conflicto llega a tribunales.
+- [Módulo 32 — Medios alternativos: negociación, mediación y arbitraje](../curriculum/modulos/modulo-32.md): medios alternativos: negociación y arbitraje comercial.
+- [Módulo 48 — Derecho del trabajo individual](../curriculum/modulos/modulo-48.md): derecho del trabajo, presente en toda empresa.
+- [Módulo 78 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-78.md): escritura jurídica para contratos y dictámenes claros.
+- [Módulo 51 — Derecho comercial: parte general y títulos de crédito](../curriculum/modulos/modulo-51.md) (complementario): La puerta del Derecho comercial: acto de comercio, comerciante, empresa, establecimiento, registro, auxiliares y títulos de crédito.
 
 ### Práctica
 
@@ -114,10 +115,10 @@ El programa no habilita, no certifica ni sustituye el título profesional o el c
 
 ## 🚀 Siguientes pasos
 
-1. Haz la base común: módulos 01, 08, 09 y 78.
-2. Estudia el módulo 48 y dibuja quién decide qué en una sociedad.
+1. Haz la base común: módulos 01, 08, 09 y 82.
+2. Estudia el módulo 52 y dibuja quién decide qué en una sociedad.
 3. Revisa una cláusula con el laboratorio 13 y el [Revisor de escritos](../agents/revisor-de-escritos.md).
-4. Usa el módulo 81 para definir reglas internas de uso de IA, con la [Declaración de uso de IA](../templates/DECLARACION_USO_IA.md).
+4. Usa el módulo 85 para definir reglas internas de uso de IA, con la [Declaración de uso de IA](../templates/DECLARACION_USO_IA.md).
 5. Verifica una norma con el [Auditor de vigencia](../agents/auditor-de-vigencia.md) y [Ficha de norma](../templates/FICHA_NORMA.md).
 6. Entrega el memorando FICTICIO y contrástalo con la rúbrica.
 

@@ -27,17 +27,17 @@
   "marco": "Constituci\u00f3n Pol\u00edtica de la Rep\u00fablica y Auto Acordado de la Corte Suprema sobre tramitaci\u00f3n del recurso de protecci\u00f3n (Chile); PENDIENTE DE VERIFICAR el detalle de la vista",
   "comparacion": "No existe equivalente exacto en EE. UU.; lo m\u00e1s cercano es una acci\u00f3n de injunction o un habeas/constitutional claim con oral argument. En otros pa\u00edses latinoamericanos se parece al amparo, la tutela colombiana o el mandado de seguran\u00e7a brasile\u00f1o, con procedimientos escritos y preferentes.",
   "modulos": [
-   11,
-   75
+   12,
+   79
   ],
   "clases": [
    {
-    "modulo": 11,
+    "modulo": 12,
     "titulo": "Procedimiento del recurso de protecci\u00f3n: admisibilidad, prueba y sentencia",
     "nueva": false
    },
    {
-    "modulo": 75,
+    "modulo": 79,
     "titulo": "Alegatos ante tribunales superiores y vista de la causa",
     "nueva": false
    }
@@ -78,17 +78,17 @@
   "marco": "Constituci\u00f3n Pol\u00edtica de la Rep\u00fablica y C\u00f3digo Procesal Penal (Chile); PENDIENTE DE VERIFICAR el procedimiento de vista",
   "comparacion": "El habeas corpus estadounidense es la figura hist\u00f3rica equivalente; en EE. UU. se litiga ante tribunales federales o estatales, con reglas propias de agotamiento de recursos. No son id\u00e9nticos.",
   "modulos": [
-   11,
-   34
+   12,
+   37
   ],
   "clases": [
    {
-    "modulo": 11,
+    "modulo": 12,
     "titulo": "Amparo constitucional y acci\u00f3n de amparo econ\u00f3mico",
     "nueva": false
    },
    {
-    "modulo": 34,
+    "modulo": 37,
     "titulo": "Acci\u00f3n de amparo ante el juez de garant\u00eda",
     "nueva": false
    }
@@ -129,17 +129,17 @@
   "marco": "Constituci\u00f3n Pol\u00edtica de la Rep\u00fablica, Ley Org\u00e1nica Constitucional del Tribunal Constitucional (Chile); PENDIENTE DE VERIFICAR reglas de alegato",
   "comparacion": "No existe equivalente exacto. En EE. UU. el oral argument ante la Corte Suprema federal es breve y gira en torno a las preguntas de los jueces; en Chile el formato de los alegatos var\u00eda seg\u00fan el tribunal (Corte de Apelaciones, Corte Suprema, Tribunal Constitucional) y sus reglas internas. La figura del amicus curiae existe en ambos sistemas, con alcance y admisi\u00f3n distintos; PENDIENTE DE VERIFICAR su regulaci\u00f3n en cada tribunal chileno.",
   "modulos": [
-   75,
-   12
+   79,
+   13
   ],
   "clases": [
    {
-    "modulo": 75,
+    "modulo": 79,
     "titulo": "Alegatos ante tribunales superiores y vista de la causa",
     "nueva": false
    },
    {
-    "modulo": 12,
+    "modulo": 13,
     "titulo": "Alegatos y audiencias de vista ante el Tribunal Constitucional",
     "nueva": true
    }
@@ -179,26 +179,26 @@
   "marco": "Constituci\u00f3n Pol\u00edtica de la Rep\u00fablica y Ley Org\u00e1nica Constitucional del Tribunal Constitucional (Chile); PENDIENTE DE VERIFICAR modalidades de audiencia",
   "comparacion": "No existe equivalente exacto en EE. UU., donde no hay un tribunal constitucional separado y el control de constitucionalidad es difuso (lo ejerce cualquier juez, con la Corte Suprema al final). Alemania, Espa\u00f1a y Colombia tienen tribunales o cortes constitucionales con vistas de formato propio, de control concentrado.",
   "modulos": [
-   12
+   13
   ],
   "clases": [
    {
-    "modulo": 12,
+    "modulo": 13,
     "titulo": "Inaplicabilidad por inconstitucionalidad",
     "nueva": false
    },
    {
-    "modulo": 12,
+    "modulo": 13,
     "titulo": "Inconstitucionalidad con efecto general",
     "nueva": false
    },
    {
-    "modulo": 12,
+    "modulo": 13,
     "titulo": "Requerimiento de parlamentarios en la tramitaci\u00f3n",
     "nueva": false
    },
    {
-    "modulo": 12,
+    "modulo": 13,
     "titulo": "Alegatos y audiencias de vista ante el Tribunal Constitucional",
     "nueva": true
    }
@@ -237,16 +237,16 @@
   "marco": "Ley de Bases de los Procedimientos Administrativos (Chile) y leyes sectoriales; PENDIENTE DE VERIFICAR audiencias espec\u00edficas",
   "comparacion": "En EE. UU. la Administrative Procedure Act regula hearings formales ante Administrative Law Judges, con caracter\u00edsticas judiciales; en Chile el procedimiento administrativo no es jurisdiccional.",
   "modulos": [
-   14
+   15
   ],
   "clases": [
    {
-    "modulo": 14,
+    "modulo": 15,
     "titulo": "Procedimiento administrativo general",
     "nueva": false
    },
    {
-    "modulo": 14,
+    "modulo": 15,
     "titulo": "Audiencias y tr\u00e1mites orales en el procedimiento administrativo",
     "nueva": true
    }
@@ -286,21 +286,21 @@
   "marco": "Normativa sectorial de cada superintendencia o servicio fiscalizador (Chile); PENDIENTE DE VERIFICAR seg\u00fan el \u00f3rgano",
   "comparacion": "En EE. UU. equivalen a inspecciones de agencias (por ejemplo OSHA o EPA) con l\u00edmites de la Cuarta Enmienda; la exigencia de orden var\u00eda seg\u00fan el sector.",
   "modulos": [
-   15
+   16
   ],
   "clases": [
    {
-    "modulo": 15,
+    "modulo": 16,
     "titulo": "Superintendencias y \u00f3rganos fiscalizadores",
     "nueva": false
    },
    {
-    "modulo": 15,
+    "modulo": 16,
     "titulo": "Procedimiento sancionatorio y garant\u00edas",
     "nueva": false
    },
    {
-    "modulo": 15,
+    "modulo": 16,
     "titulo": "Inspecciones, visitas y reuniones de fiscalizaci\u00f3n administrativa",
     "nueva": true
    }
@@ -337,16 +337,16 @@
   "marco": "Estatuto Administrativo (Chile) y estatutos especiales; PENDIENTE DE VERIFICAR plazos y tr\u00e1mites",
   "comparacion": "No hay equivalente exacto en EE. UU.; se asemeja a investigaciones internas y a procedimientos disciplinarios del servicio civil (civil service) o de inspectores generales.",
   "modulos": [
-   15
+   16
   ],
   "clases": [
    {
-    "modulo": 15,
+    "modulo": 16,
     "titulo": "Responsabilidad administrativa de funcionarios",
     "nueva": false
    },
    {
-    "modulo": 15,
+    "modulo": 16,
     "titulo": "Investigaci\u00f3n sumaria y sumario administrativo: declaraciones, cargos y descargos",
     "nueva": true
    }
@@ -385,22 +385,22 @@
   "marco": "Estatuto Administrativo y reglas de la Contralor\u00eda General de la Rep\u00fablica (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. el equivalente funcional son los procedimientos de adverse action del servicio civil federal; en Espa\u00f1a, el expediente disciplinario.",
   "modulos": [
-   14,
-   15
+   15,
+   16
   ],
   "clases": [
    {
-    "modulo": 14,
+    "modulo": 15,
     "titulo": "Funci\u00f3n p\u00fablica y estatuto administrativo",
     "nueva": false
    },
    {
-    "modulo": 15,
+    "modulo": 16,
     "titulo": "Responsabilidad administrativa de funcionarios",
     "nueva": false
    },
    {
-    "modulo": 15,
+    "modulo": 16,
     "titulo": "Investigaci\u00f3n sumaria y sumario administrativo: declaraciones, cargos y descargos",
     "nueva": true
    }
@@ -440,22 +440,22 @@
   "marco": "Estatuto Administrativo y reglamentos disciplinarios de cada instituci\u00f3n (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. se parece, en el empleo p\u00fablico, a las entrevistas Garrity (declaraciones compelidas con protecci\u00f3n frente a su uso penal) y a las Weingarten (derecho a asistencia de un representante sindical); el alcance de los derechos var\u00eda y no equivale a un juicio penal. En Chile, los colegios profesionales con tribunal de \u00e9tica solo alcanzan a sus afiliados; PENDIENTE DE VERIFICAR el alcance de su potestad disciplinaria en cada profesi\u00f3n.",
   "modulos": [
-   15,
-   78
+   16,
+   82
   ],
   "clases": [
    {
-    "modulo": 15,
+    "modulo": 16,
     "titulo": "Responsabilidad administrativa de funcionarios",
     "nueva": false
    },
    {
-    "modulo": 78,
+    "modulo": 82,
     "titulo": "Responsabilidad disciplinaria y control \u00e9tico",
     "nueva": false
    },
    {
-    "modulo": 15,
+    "modulo": 16,
     "titulo": "Investigaci\u00f3n sumaria y sumario administrativo: declaraciones, cargos y descargos",
     "nueva": true
    }
@@ -494,21 +494,21 @@
   "marco": "C\u00f3digo Tributario y ley que crea los Tribunales Tributarios y Aduaneros (Chile); PENDIENTE DE VERIFICAR modalidades de audiencia vigentes",
   "comparacion": "En EE. UU. se parece al juicio ante el United States Tax Court; en el IRS existe adem\u00e1s la instancia de Appeals con reuniones informales de conferencia previa a la litigaci\u00f3n.",
   "modulos": [
-   53
+   57
   ],
   "clases": [
    {
-    "modulo": 53,
+    "modulo": 57,
     "titulo": "Procedimiento general de reclamaciones tributarias",
     "nueva": false
    },
    {
-    "modulo": 53,
+    "modulo": 57,
     "titulo": "Prueba y sentencia en materia tributaria",
     "nueva": false
    },
    {
-    "modulo": 53,
+    "modulo": 57,
     "titulo": "Audiencias ante los Tribunales Tributarios y Aduaneros: conciliaci\u00f3n, prueba y vista",
     "nueva": true
    }
@@ -548,16 +548,16 @@
   "marco": "Ordenanza de Aduanas y ley de Tribunales Tributarios y Aduaneros (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "No hay equivalente exacto. En EE. UU., las controversias aduaneras se tramitan primero ante U.S. Customs and Border Protection (por ejemplo, protests y peticiones de alivio) y luego ante el Court of International Trade; los formatos y plazos difieren.",
   "modulos": [
-   53
+   57
   ],
   "clases": [
    {
-    "modulo": 53,
+    "modulo": 57,
     "titulo": "Infracciones aduaneras y procedimiento",
     "nueva": false
    },
    {
-    "modulo": 53,
+    "modulo": 57,
     "titulo": "Audiencias ante los Tribunales Tributarios y Aduaneros: conciliaci\u00f3n, prueba y vista",
     "nueva": true
    }
@@ -598,21 +598,21 @@
   "marco": "C\u00f3digo Tributario y Ordenanza de Aduanas (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. se parecen a los IRS summons, las auditor\u00edas (audits) y la discovery en el Tax Court; los l\u00edmites y garant\u00edas son propios del derecho federal y no equivalen a los chilenos.",
   "modulos": [
-   53
+   57
   ],
   "clases": [
    {
-    "modulo": 53,
+    "modulo": 57,
     "titulo": "Fiscalizaci\u00f3n y proceso de auditor\u00eda tributaria",
     "nueva": false
    },
    {
-    "modulo": 53,
+    "modulo": 57,
     "titulo": "Prueba y sentencia en materia tributaria",
     "nueva": false
    },
    {
-    "modulo": 53,
+    "modulo": 57,
     "titulo": "Diligencias probatorias y de fiscalizaci\u00f3n en materia tributaria y aduanera",
     "nueva": true
    }
@@ -655,16 +655,16 @@
   "marco": "Ley que crea los Tribunales Ambientales (Chile) y Ley sobre Bases Generales del Medio Ambiente; PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. no hay tribunales ambientales especializados a nivel federal (algunos estados tienen cortes o divisiones ambientales); la litigaci\u00f3n va a cortes federales y estatales y a agencias como la EPA. En otros pa\u00edses hay cortes ambientales especializadas, por ejemplo en India y Australia.",
   "modulos": [
-   58
+   62
   ],
   "clases": [
    {
-    "modulo": 58,
+    "modulo": 62,
     "titulo": "Tribunales Ambientales: competencia y procedimientos",
     "nueva": false
    },
    {
-    "modulo": 58,
+    "modulo": 62,
     "titulo": "Audiencias, alegatos y conciliaci\u00f3n ante los Tribunales Ambientales",
     "nueva": true
    }
@@ -702,16 +702,16 @@
   "marco": "Ley que crea los Tribunales Ambientales (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "Equivale funcionalmente al oral argument en revisiones judiciales de agencias en EE. UU., aunque con estructura distinta.",
   "modulos": [
-   58
+   62
   ],
   "clases": [
    {
-    "modulo": 58,
+    "modulo": 62,
     "titulo": "Tribunales Ambientales: competencia y procedimientos",
     "nueva": false
    },
    {
-    "modulo": 58,
+    "modulo": 62,
     "titulo": "Audiencias, alegatos y conciliaci\u00f3n ante los Tribunales Ambientales",
     "nueva": true
    }
@@ -749,21 +749,21 @@
   "marco": "Ley que crea los Tribunales Ambientales (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. se asemeja a los consent decrees negociados con agencias o fiscal\u00edas, aprobados por un juez; la l\u00f3gica de control del inter\u00e9s p\u00fablico es similar, pero el mecanismo es distinto.",
   "modulos": [
-   58
+   62
   ],
   "clases": [
    {
-    "modulo": 58,
+    "modulo": 62,
     "titulo": "Tribunales Ambientales: competencia y procedimientos",
     "nueva": false
    },
    {
-    "modulo": 58,
+    "modulo": 62,
     "titulo": "Responsabilidad por da\u00f1o ambiental y acci\u00f3n de reparaci\u00f3n",
     "nueva": false
    },
    {
-    "modulo": 58,
+    "modulo": 62,
     "titulo": "Audiencias, alegatos y conciliaci\u00f3n ante los Tribunales Ambientales",
     "nueva": true
    }
@@ -804,16 +804,16 @@
   "marco": "Ley de Reorganizaci\u00f3n y Liquidaci\u00f3n de Empresas y Personas (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. la reuni\u00f3n m\u00e1s cercana es el meeting of creditors, presidido por el U.S. Trustee o por un trustee y centrado en el interrogatorio del deudor, sin votar el destino del caso; en Chile la junta puede tener funciones decisorias. En Chapter 11 los acreedores votan el plan por otra v\u00eda. No son id\u00e9nticos.",
   "modulos": [
-   51
+   55
   ],
   "clases": [
    {
-    "modulo": 51,
+    "modulo": 55,
     "titulo": "Verificaci\u00f3n de cr\u00e9ditos y junta de acreedores",
     "nueva": false
    },
    {
-    "modulo": 51,
+    "modulo": 55,
     "titulo": "Audiencias y reuniones del procedimiento concursal: votaci\u00f3n y acuerdos de acreedores",
     "nueva": true
    }
@@ -854,21 +854,21 @@
   "marco": "Ley de Reorganizaci\u00f3n y Liquidaci\u00f3n de Empresas y Personas (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. se tramitan ante bankruptcy courts (Chapter 7 de liquidaci\u00f3n, Chapter 11 de reorganizaci\u00f3n, entre otros) con hearings propios; la terminolog\u00eda, los actores y los efectos difieren.",
   "modulos": [
-   51
+   55
   ],
   "clases": [
    {
-    "modulo": 51,
+    "modulo": 55,
     "titulo": "Procedimiento concursal de reorganizaci\u00f3n de la empresa deudora",
     "nueva": false
    },
    {
-    "modulo": 51,
+    "modulo": 55,
     "titulo": "Procedimiento concursal de liquidaci\u00f3n de la empresa deudora",
     "nueva": false
    },
    {
-    "modulo": 51,
+    "modulo": 55,
     "titulo": "Audiencias y reuniones del procedimiento concursal: votaci\u00f3n y acuerdos de acreedores",
     "nueva": true
    }
@@ -909,22 +909,22 @@
   "marco": "Ley sobre Lobby y Gesti\u00f3n de Intereses Particulares y normativa sectorial (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. se comparan con meetings con agencias y registros bajo leyes de lobbying; reglas federales espec\u00edficas.",
   "modulos": [
-   15,
-   17
+   16,
+   18
   ],
   "clases": [
    {
-    "modulo": 15,
+    "modulo": 16,
     "titulo": "Superintendencias y \u00f3rganos fiscalizadores",
     "nueva": false
    },
    {
-    "modulo": 17,
+    "modulo": 18,
     "titulo": "Lobby y gesti\u00f3n de intereses particulares",
     "nueva": false
    },
    {
-    "modulo": 15,
+    "modulo": 16,
     "titulo": "Reuniones con organismos reguladores: registro, transparencia y l\u00edmites",
     "nueva": true
    }
@@ -964,21 +964,21 @@
   "marco": "Constituci\u00f3n Pol\u00edtica y leyes electorales (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. los litigios electorales se llevan ante cortes federales y estatales ordinarias; la Federal Election Commission administra el financiamiento de campa\u00f1as federales. No hay un tribunal electoral separado equivalente al chileno.",
   "modulos": [
-   85
+   89
   ],
   "clases": [
    {
-    "modulo": 85,
+    "modulo": 89,
     "titulo": "Tribunal Calificador de Elecciones y tribunales electorales regionales",
     "nueva": false
    },
    {
-    "modulo": 85,
+    "modulo": 89,
     "titulo": "Reclamaciones, calificaci\u00f3n y escrutinio de elecciones",
     "nueva": false
    },
    {
-    "modulo": 85,
+    "modulo": 89,
     "titulo": "Audiencias y alegatos ante la justicia electoral",
     "nueva": true
    }
@@ -1021,16 +1021,16 @@
   "marco": "Decreto Ley de Defensa de la Libre Competencia (Chile); PENDIENTE DE VERIFICAR modalidades",
   "comparacion": "No hay equivalente exacto. En EE. UU. los casos se litigan ante cortes federales por la FTC o el DOJ (la FTC tambi\u00e9n tiene un proceso administrativo propio); en la UE intervienen la Comisi\u00f3n Europea y el Tribunal General. La estructura institucional chilena es distinta.",
   "modulos": [
-   57
+   61
   ],
   "clases": [
    {
-    "modulo": 57,
+    "modulo": 61,
     "titulo": "Fiscal\u00eda Nacional Econ\u00f3mica y Tribunal de Defensa de la Libre Competencia",
     "nueva": false
    },
    {
-    "modulo": 57,
+    "modulo": 61,
     "titulo": "Audiencia p\u00fablica y vista de la causa ante el Tribunal de Defensa de la Libre Competencia",
     "nueva": true
    }
@@ -1069,22 +1069,22 @@
   "marco": "Constituci\u00f3n, C\u00f3digo Org\u00e1nico de Tribunales y leyes org\u00e1nicas de cada tribunal (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "No hay equivalente exacto. EE. UU. tiene tribunales especializados (Tax Court, bankruptcy courts, Court of International Trade), pero dentro de una l\u00f3gica federal distinta de la chilena.",
   "modulos": [
-   13,
-   80
+   14,
+   84
   ],
   "clases": [
    {
-    "modulo": 13,
+    "modulo": 14,
     "titulo": "Poder Judicial y \u00f3rganos aut\u00f3nomos del Estado",
     "nueva": false
    },
    {
-    "modulo": 80,
+    "modulo": 84,
     "titulo": "Organizaci\u00f3n y administraci\u00f3n de los tribunales en Chile",
     "nueva": false
    },
    {
-    "modulo": 80,
+    "modulo": 84,
     "titulo": "Tribunales especiales y jurisdicciones no ordinarias: mapa procesal",
     "nueva": true
    }
@@ -1122,16 +1122,16 @@
   "marco": "Estatutos y reglamentos de cada tribunal internacional; PENDIENTE DE VERIFICAR",
   "comparacion": "No existe equivalente en los sistemas internos; las audiencias se rigen por tratados y reglas de cada corte.",
   "modulos": [
-   69
+   73
   ],
   "clases": [
    {
-    "modulo": 69,
+    "modulo": 73,
     "titulo": "Corte Internacional de Justicia y tribunales internacionales",
     "nueva": false
    },
    {
-    "modulo": 69,
+    "modulo": 73,
     "titulo": "Audiencias orales ante tribunales internacionales: fase escrita y fase oral",
     "nueva": true
    }
@@ -1171,27 +1171,27 @@
   "marco": "Convenci\u00f3n Americana sobre Derechos Humanos y tratados del sistema universal; PENDIENTE DE VERIFICAR reglamentos",
   "comparacion": "El sistema europeo (TEDH) y el africano tienen procedimientos distintos; el sistema interamericano es subsidiario al interno.",
   "modulos": [
-   67,
-   68
+   71,
+   72
   ],
   "clases": [
    {
-    "modulo": 67,
+    "modulo": 71,
     "titulo": "Comunicaciones individuales ante los comit\u00e9s",
     "nueva": false
    },
    {
-    "modulo": 68,
+    "modulo": 72,
     "titulo": "Procedimiento de petici\u00f3n individual ante la Comisi\u00f3n",
     "nueva": false
    },
    {
-    "modulo": 68,
+    "modulo": 72,
     "titulo": "Procedimiento contencioso ante la Corte",
     "nueva": false
    },
    {
-    "modulo": 68,
+    "modulo": 72,
     "titulo": "Audiencias ante la Comisi\u00f3n y la Corte Interamericanas: preparaci\u00f3n y alegato",
     "nueva": true
    }
@@ -1229,16 +1229,16 @@
   "marco": "C\u00f3digo de Quiebras federal de EE. UU. (Bankruptcy Code) y reglas federales de procedimiento de quiebras; no aplica en Chile",
   "comparacion": "No existe equivalente exacto en Chile; la junta de acreedores chilena est\u00e1 regulada por la ley concursal local y puede tener funciones decisorias distintas. No debe presentarse como figura aplicable en Chile.",
   "modulos": [
-   51
+   55
   ],
   "clases": [
    {
-    "modulo": 51,
+    "modulo": 55,
     "titulo": "Verificaci\u00f3n de cr\u00e9ditos y junta de acreedores",
     "nueva": false
    },
    {
-    "modulo": 51,
+    "modulo": 55,
     "titulo": "Audiencias y reuniones del procedimiento concursal: votaci\u00f3n y acuerdos de acreedores",
     "nueva": true
    }
@@ -1276,16 +1276,16 @@
   "marco": "C\u00f3digo de Procedimiento Civil y C\u00f3digo Procesal Penal (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "No hay un t\u00e9rmino t\u00e9cnico uniforme en EE. UU.; la pr\u00e1ctica se describe como post-judgment review o case assessment tras el veredicto. La sentencia chilena se examina seg\u00fan los plazos y causales de los recursos aplicables, distintos de los estadounidenses.",
   "modulos": [
-   84
+   88
   ],
   "clases": [
    {
-    "modulo": 84,
+    "modulo": 88,
     "titulo": "Sentencia y an\u00e1lisis de su motivaci\u00f3n",
     "nueva": false
    },
    {
-    "modulo": 84,
+    "modulo": 88,
     "titulo": "Revisi\u00f3n de la sentencia y decisi\u00f3n de recurrir con el cliente",
     "nueva": true
    }
@@ -1323,16 +1323,16 @@
   "marco": "No aplica norma espec\u00edfica; pr\u00e1ctica profesional",
   "comparacion": "En EE. UU. la expresi\u00f3n post-trial remite tambi\u00e9n a las mociones posteriores al juicio (post-trial motions), que son actuaciones procesales; en Chile esta reuni\u00f3n es solo pr\u00e1ctica interna del estudio.",
   "modulos": [
-   84
+   88
   ],
   "clases": [
    {
-    "modulo": 84,
+    "modulo": 88,
     "titulo": "Sentencia y an\u00e1lisis de su motivaci\u00f3n",
     "nueva": false
    },
    {
-    "modulo": 84,
+    "modulo": 88,
     "titulo": "Revisi\u00f3n de la sentencia y decisi\u00f3n de recurrir con el cliente",
     "nueva": true
    }
@@ -1370,22 +1370,22 @@
   "marco": "C\u00f3digo de Procedimiento Civil y C\u00f3digo Procesal Penal (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. se eval\u00faan el notice of appeal, la preservaci\u00f3n de objeciones en el juicio y el standard of review; la apelaci\u00f3n suele limitarse a errores de derecho. En Chile, la procedencia, causales y alcance dependen del recurso y de la materia (civil, penal, laboral, familia).",
   "modulos": [
-   84,
-   28
+   88,
+   31
   ],
   "clases": [
    {
-    "modulo": 84,
+    "modulo": 88,
     "titulo": "Recursos procedentes y fundamentaci\u00f3n",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Recurso de apelaci\u00f3n",
     "nueva": false
    },
    {
-    "modulo": 84,
+    "modulo": 88,
     "titulo": "Revisi\u00f3n de la sentencia y decisi\u00f3n de recurrir con el cliente",
     "nueva": true
    }
@@ -1423,17 +1423,17 @@
   "marco": "Federal Rules of Civil Procedure y Federal Rules of Criminal Procedure (EE. UU.), reglas sobre mociones posteriores al juicio",
   "comparacion": "No existe equivalente exacto en Chile. Funcionalmente se asemeja a los recursos de reposici\u00f3n o a la aclaraci\u00f3n, rectificaci\u00f3n o enmienda de la sentencia (ante el mismo tribunal) y, en lo penal, al recurso de nulidad (ante un tribunal superior); las causales y efectos son distintos.",
   "modulos": [
-   73,
-   35
+   77,
+   38
   ],
   "clases": [
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Mociones posteriores al juicio en el sistema federal estadounidense: new trial y relief from judgment",
     "nueva": true
    },
    {
-    "modulo": 35,
+    "modulo": 38,
     "titulo": "Recurso de nulidad penal: causales y requisitos de procedencia",
     "nueva": false
    }
@@ -1471,17 +1471,17 @@
   "marco": "Federal Rules of Civil Procedure y Federal Rules of Criminal Procedure (EE. UU.), reglas sobre nuevo juicio",
   "comparacion": "No existe equivalente exacto en Chile; lo m\u00e1s cercano es el recurso de nulidad penal (ante tribunal superior) y la revisi\u00f3n de sentencia firme, con causales distintas.",
   "modulos": [
-   73,
-   28
+   77,
+   31
   ],
   "clases": [
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Mociones posteriores al juicio en el sistema federal estadounidense: new trial y relief from judgment",
     "nueva": true
    },
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Recurso de revisi\u00f3n de sentencias firmes: causales y tramitaci\u00f3n",
     "nueva": false
    }
@@ -1520,17 +1520,17 @@
   "marco": "C\u00f3digo de Procedimiento Civil, C\u00f3digo Procesal Penal (Chile), Federal Rules of Appellate Procedure (EE. UU.); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. se resuelve con memorandos (briefs) y oral argument selectivo; Chile combina escrito y alegato.",
   "modulos": [
-   75,
-   73
+   79,
+   77
   ],
   "clases": [
    {
-    "modulo": 75,
+    "modulo": 79,
     "titulo": "Alegatos ante tribunales superiores y vista de la causa",
     "nueva": false
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Apelaci\u00f3n y alegato oral en tribunales federales y de Nueva York",
     "nueva": true
    }
@@ -1569,17 +1569,17 @@
   "marco": "C\u00f3digo Civil y C\u00f3digo de Procedimiento Civil (Chile), sobre transacci\u00f3n; PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. se instrumenta mediante stipulations o satisfaction of judgment; en Chile, mediante transacci\u00f3n y, cuando corresponde, su presentaci\u00f3n al tribunal. PENDIENTE DE VERIFICAR los efectos sobre recursos y ejecuci\u00f3n en cada materia.",
   "modulos": [
-   29,
-   84
+   32,
+   88
   ],
   "clases": [
    {
-    "modulo": 29,
+    "modulo": 32,
     "titulo": "Conciliaci\u00f3n judicial",
     "nueva": false
    },
    {
-    "modulo": 84,
+    "modulo": 88,
     "titulo": "Transacci\u00f3n y acuerdos posteriores a la sentencia",
     "nueva": true
    }
@@ -1617,22 +1617,22 @@
   "marco": "C\u00f3digo de Procedimiento Civil (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. incluyen discovery in aid of enforcement, garnishment y liens; las herramientas var\u00edan por estado.",
   "modulos": [
-   28,
-   84
+   31,
+   88
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Cumplimiento incidental de la sentencia",
     "nueva": false
    },
    {
-    "modulo": 84,
+    "modulo": 88,
     "titulo": "Cumplimiento de la sentencia y ejecuci\u00f3n",
     "nueva": false
    },
    {
-    "modulo": 84,
+    "modulo": 88,
     "titulo": "Plan de ejecuci\u00f3n: investigaci\u00f3n de bienes y reuni\u00f3n de estrategia de cobro",
     "nueva": true
    }
@@ -1672,16 +1672,16 @@
   "marco": "Normas procesales y penales sobre apremios y desacato, seg\u00fan la materia (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "El contempt of court estadounidense (civil y criminal) es un poder inherente m\u00e1s amplio; en Chile no existe equivalente id\u00e9ntico.",
   "modulos": [
-   28
+   31
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Apremios y desacato en la ejecuci\u00f3n: comparaci\u00f3n con el contempt estadounidense",
     "nueva": true
    }
@@ -1720,16 +1720,16 @@
   "marco": "Normativa procesal de cada caso (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. aparece como compliance monitoring en consent decrees y supervisi\u00f3n judicial (monitors); en Chile es pr\u00e1ctica profesional, salvo cuando una resoluci\u00f3n fija un mecanismo de seguimiento.",
   "modulos": [
-   84
+   88
   ],
   "clases": [
    {
-    "modulo": 84,
+    "modulo": 88,
     "titulo": "Cumplimiento de la sentencia y ejecuci\u00f3n",
     "nueva": false
    },
    {
-    "modulo": 84,
+    "modulo": 88,
     "titulo": "Revisi\u00f3n de cumplimiento de sentencias y acuerdos",
     "nueva": true
    }
@@ -1766,16 +1766,16 @@
   "marco": "C\u00f3digo de \u00c9tica profesional del Colegio de Abogados (Chile)",
   "comparacion": "En EE. UU. se formaliza con closing letter y retention policy; la regulaci\u00f3n var\u00eda por estado.",
   "modulos": [
-   79
+   83
   ],
   "clases": [
    {
-    "modulo": 79,
+    "modulo": 83,
     "titulo": "Gesti\u00f3n de casos y expedientes",
     "nueva": false
    },
    {
-    "modulo": 79,
+    "modulo": 83,
     "titulo": "Cierre del caso: informe final y devoluci\u00f3n de documentos",
     "nueva": true
    }
@@ -1812,22 +1812,22 @@
   "marco": "No aplica norma espec\u00edfica; pr\u00e1ctica profesional",
   "comparacion": "En EE. UU. se conoce como after-action review o post-mortem (t\u00e9rmino tomado del \u00e1mbito militar y de proyectos); sin diferencias jur\u00eddicas relevantes.",
   "modulos": [
-   83,
-   79
+   87,
+   83
   ],
   "clases": [
    {
-    "modulo": 83,
+    "modulo": 87,
     "titulo": "Reflexi\u00f3n cr\u00edtica sobre el desempe\u00f1o",
     "nueva": false
    },
    {
-    "modulo": 79,
+    "modulo": 83,
     "titulo": "Gesti\u00f3n del conocimiento y plantillas",
     "nueva": false
    },
    {
-    "modulo": 79,
+    "modulo": 83,
     "titulo": "Evaluaci\u00f3n retrospectiva del desempe\u00f1o y lecciones aprendidas",
     "nueva": true
    }
@@ -1863,17 +1863,17 @@
   "marco": "Normas procesales aplicables a la sentencia (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En common law se compara con case briefing y anotaci\u00f3n del holding; en Chile se hace con la motivaci\u00f3n del fallo.",
   "modulos": [
-   84,
-   35
+   88,
+   38
   ],
   "clases": [
    {
-    "modulo": 84,
+    "modulo": 88,
     "titulo": "Sentencia y an\u00e1lisis de su motivaci\u00f3n",
     "nueva": false
    },
    {
-    "modulo": 35,
+    "modulo": 38,
     "titulo": "Sentencia penal: fundamentaci\u00f3n, condena y absoluci\u00f3n",
     "nueva": false
    }
@@ -1911,31 +1911,31 @@
   "marco": "C\u00f3digo de Procedimiento Civil, C\u00f3digo Procesal Penal y C\u00f3digo del Trabajo (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. la apelaci\u00f3n se limita, por regla general, a errores de derecho y a sentencias finales (final judgment rule), con excepciones; en Chile hay mayor variedad de recursos y su procedencia depende de la materia. No hay equivalencia uno a uno entre los recursos.",
   "modulos": [
-   28
+   31
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Recurso de reposici\u00f3n",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Recurso de apelaci\u00f3n",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Recurso de casaci\u00f3n en la forma",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Recurso de casaci\u00f3n en el fondo",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Recurso de queja y de revisi\u00f3n",
     "nueva": false
    }
@@ -1974,22 +1974,22 @@
   "marco": "C\u00f3digo de Procedimiento Civil (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. el cumplimiento voluntario se documenta por satisfaction of judgment; la ejecuci\u00f3n forzada usa writs of execution.",
   "modulos": [
-   28,
-   24
+   31,
+   26
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Cumplimiento incidental de la sentencia",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer",
     "nueva": false
    },
    {
-    "modulo": 24,
+    "modulo": 26,
     "titulo": "Cumplimiento de la pensi\u00f3n de alimentos: apremios y retenci\u00f3n",
     "nueva": false
    }
@@ -2027,17 +2027,17 @@
   "marco": "C\u00f3digo de Procedimiento Civil y tratados aplicables (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. el reconocimiento de sentencias extranjeras de condena en dinero se rige, en la mayor\u00eda de los estados, por una ley uniforme estatal; el sistema difiere seg\u00fan la jurisdicci\u00f3n. No hay equivalencia exacta con el exequ\u00e1tur chileno.",
   "modulos": [
-   28,
-   70
+   31,
+   74
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Cumplimiento incidental de la sentencia",
     "nueva": false
    },
    {
-    "modulo": 70,
+    "modulo": 74,
     "titulo": "Reconocimiento y ejecuci\u00f3n de sentencias extranjeras (exequ\u00e1tur)",
     "nueva": false
    }
@@ -2074,16 +2074,16 @@
   "marco": "C\u00f3digo de Procedimiento Civil y tratados (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En la UE rigen reglamentos de reconocimiento mutuo entre Estados miembros; en EE. UU. el reconocimiento lo regula principalmente el derecho estatal. En Chile, el mecanismo para dar efecto a una resoluci\u00f3n extranjera es el exequ\u00e1tur (ver ACT-M18).",
   "modulos": [
-   70
+   74
   ],
   "clases": [
    {
-    "modulo": 70,
+    "modulo": 74,
     "titulo": "Reconocimiento y ejecuci\u00f3n de sentencias extranjeras (exequ\u00e1tur)",
     "nueva": false
    },
    {
-    "modulo": 70,
+    "modulo": 74,
     "titulo": "Exequ\u00e1tur y ejecuci\u00f3n de sentencias extranjeras: tramitaci\u00f3n y audiencia",
     "nueva": true
    }
@@ -2121,16 +2121,16 @@
   "marco": "C\u00f3digo de Procedimiento Civil (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "La figura existe con ese nombre o similar en muchos pa\u00edses de tradici\u00f3n civil (exequatur en Francia e Italia, por ejemplo), con tribunales y requisitos distintos. En EE. UU. no hay exequ\u00e1tur, sino reconocimiento judicial regido por el derecho estatal.",
   "modulos": [
-   70
+   74
   ],
   "clases": [
    {
-    "modulo": 70,
+    "modulo": 74,
     "titulo": "Reconocimiento y ejecuci\u00f3n de sentencias extranjeras (exequ\u00e1tur)",
     "nueva": false
    },
    {
-    "modulo": 70,
+    "modulo": 74,
     "titulo": "Exequ\u00e1tur y ejecuci\u00f3n de sentencias extranjeras: tramitaci\u00f3n y audiencia",
     "nueva": true
    }
@@ -2168,17 +2168,17 @@
   "marco": "Normas de conciliaci\u00f3n y mediaci\u00f3n aplicables (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. se hace por enforcement of settlement agreements; la ejecutabilidad depende del instrumento.",
   "modulos": [
-   29,
-   84
+   32,
+   88
   ],
   "clases": [
    {
-    "modulo": 29,
+    "modulo": 32,
     "titulo": "Conciliaci\u00f3n judicial",
     "nueva": false
    },
    {
-    "modulo": 84,
+    "modulo": 88,
     "titulo": "Revisi\u00f3n de cumplimiento de sentencias y acuerdos",
     "nueva": true
    }
@@ -2216,17 +2216,17 @@
   "marco": "C\u00f3digo de Procedimiento Civil (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. aplica la American rule: cada parte paga sus honorarios salvo excepciones, y se recuperan solo ciertas costs.",
   "modulos": [
-   27,
-   28
+   30,
+   31
   ],
   "clases": [
    {
-    "modulo": 27,
+    "modulo": 30,
     "titulo": "Cosa juzgada y costas",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Tasaci\u00f3n y cobro de costas procesales",
     "nueva": true
    }
@@ -2263,16 +2263,16 @@
   "marco": "C\u00f3digo de Procedimiento Civil y C\u00f3digo Civil (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. se llama calculation of judgment amount, con post-judgment interest definido por ley.",
   "modulos": [
-   28
+   31
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Juicio ejecutivo: t\u00edtulo ejecutivo y requerimiento",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Liquidaci\u00f3n de obligaciones, reajustes e intereses en la ejecuci\u00f3n",
     "nueva": true
    }
@@ -2310,22 +2310,22 @@
   "marco": "C\u00f3digo Org\u00e1nico de Tribunales (Chile) y pol\u00edticas de custodia del estudio; PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. rigen reglas estatales de retenci\u00f3n y ABA Model Rules; los plazos var\u00edan.",
   "modulos": [
-   30,
-   79
+   33,
+   83
   ],
   "clases": [
    {
-    "modulo": 30,
+    "modulo": 33,
     "titulo": "Archivero judicial y funcionarios auxiliares",
     "nueva": false
    },
    {
-    "modulo": 79,
+    "modulo": 83,
     "titulo": "Gesti\u00f3n de casos y expedientes",
     "nueva": false
    },
    {
-    "modulo": 79,
+    "modulo": 83,
     "titulo": "Archivo, custodia y conservaci\u00f3n del expediente y de la documentaci\u00f3n del cliente",
     "nueva": true
    }
@@ -2363,16 +2363,16 @@
   "marco": "No aplica norma espec\u00edfica; pr\u00e1ctica profesional",
   "comparacion": "En EE. UU. se asocia a post-matter review; no hay diferencia jur\u00eddica sustancial.",
   "modulos": [
-   79
+   83
   ],
   "clases": [
    {
-    "modulo": 79,
+    "modulo": 83,
     "titulo": "Indicadores de desempe\u00f1o y rentabilidad",
     "nueva": false
    },
    {
-    "modulo": 79,
+    "modulo": 83,
     "titulo": "Evaluaci\u00f3n retrospectiva del desempe\u00f1o y lecciones aprendidas",
     "nueva": true
    }
@@ -2408,17 +2408,17 @@
   "marco": "Ley que establece el procedimiento ante los Juzgados de Polic\u00eda Local (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "Se asemeja a las municipal courts o traffic courts de EE. UU. por tratar infracciones menores, pero la competencia chilena incluye adem\u00e1s materias de consumo y vecinales; no hay equivalencia exacta.",
   "modulos": [
-   28,
-   57
+   31,
+   61
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Juzgados de polic\u00eda local: competencia y procedimiento",
     "nueva": false
    },
    {
-    "modulo": 57,
+    "modulo": 61,
     "titulo": "Procedimiento de consumo ante los juzgados de polic\u00eda local",
     "nueva": false
    }
@@ -2458,16 +2458,16 @@
   "marco": "Ley de Responsabilidad Penal Adolescente (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. los juvenile courts son estatales (con una v\u00eda federal excepcional) y nacieron con enfoque rehabilitador, aunque algunos estados permiten juzgar a adolescentes como adultos. Las edades, los tribunales y las sanciones difieren de Chile.",
   "modulos": [
-   44
+   47
   ],
   "clases": [
    {
-    "modulo": 44,
+    "modulo": 47,
     "titulo": "Procedimiento aplicable a adolescentes infractores",
     "nueva": false
    },
    {
-    "modulo": 44,
+    "modulo": 47,
     "titulo": "Sanciones y medidas en el r\u00e9gimen penal adolescente",
     "nueva": false
    }
@@ -2506,16 +2506,16 @@
   "marco": "C\u00f3digo de Justicia Militar (Chile); PENDIENTE DE VERIFICAR competencia vigente",
   "comparacion": "En EE. UU. el courts-martial se rige por el Uniform Code of Military Justice y alcanza al personal militar; las estructuras y recursos son distintos de los chilenos.",
   "modulos": [
-   90
+   94
   ],
   "clases": [
    {
-    "modulo": 90,
+    "modulo": 94,
     "titulo": "Jurisdicci\u00f3n militar: competencia y l\u00edmites",
     "nueva": false
    },
    {
-    "modulo": 90,
+    "modulo": 94,
     "titulo": "Audiencias y diligencias ante la justicia militar y la Corte Marcial",
     "nueva": true
    }
@@ -2555,11 +2555,11 @@
   "marco": "C\u00f3digo de Arbitraje en materia de Deporte del TAD/CAS y reglas de cada federaci\u00f3n; PENDIENTE DE VERIFICAR reglas aplicables al caso",
   "comparacion": "Existen instancias de justicia deportiva nacional (tribunales de disciplina de federaciones); PENDIENTE DE VERIFICAR su estructura en Chile. El TAD es una instituci\u00f3n arbitral internacional, no un tribunal estatal.",
   "modulos": [
-   66
+   70
   ],
   "clases": [
    {
-    "modulo": 66,
+    "modulo": 70,
     "titulo": "Arbitraje deportivo y comparaci\u00f3n con el Tribunal de Arbitraje del Deporte",
     "nueva": false
    }
@@ -2594,11 +2594,11 @@
   "marco": "Ley org\u00e1nica de la Contralor\u00eda General de la Rep\u00fablica (Chile); PENDIENTE DE VERIFICAR reglas del procedimiento y de los recursos",
   "comparacion": "No hay equivalente exacto en EE. UU.; la funci\u00f3n se reparte entre auditor\u00edas del Government Accountability Office y de los inspectores generales, sin un juicio de cuentas.",
   "modulos": [
-   16
+   17
   ],
   "clases": [
    {
-    "modulo": 16,
+    "modulo": 17,
     "titulo": "Juicio de cuentas y responsabilidad por la gesti\u00f3n de fondos",
     "nueva": false
    }
@@ -2636,16 +2636,16 @@
   "marco": "Ley sobre asociaciones y participaci\u00f3n ciudadana en la gesti\u00f3n p\u00fablica (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. el notice-and-comment rulemaking es un procedimiento formal para dictar reglamentos federales, con efectos jur\u00eddicos: la agencia debe responder a los comentarios y puede ser revisada judicialmente. En Chile las consultas suelen ser menos vinculantes.",
   "modulos": [
-   17
+   18
   ],
   "clases": [
    {
-    "modulo": 17,
+    "modulo": 18,
     "titulo": "Gobierno abierto y datos abiertos",
     "nueva": false
    },
    {
-    "modulo": 17,
+    "modulo": 18,
     "titulo": "Audiencias p\u00fablicas y consulta ciudadana en la elaboraci\u00f3n de normas",
     "nueva": true
    }
@@ -2684,11 +2684,11 @@
   "marco": "Convenio sobre Pueblos Ind\u00edgenas y Tribales (OIT) y reglamento de consulta ind\u00edgena (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. se hace por tribal consultation con tribus reconocidas federalmente, de alcance y fundamento distintos; Canad\u00e1 tiene el duty to consult, de origen jurisprudencial. El consentimiento libre, previo e informado (FPIC) de la Declaraci\u00f3n de la ONU es un est\u00e1ndar relacionado pero no id\u00e9ntico a la consulta del Convenio.",
   "modulos": [
-   86
+   90
   ],
   "clases": [
    {
-    "modulo": 86,
+    "modulo": 90,
     "titulo": "Consulta previa libre e informada: contenido y procedimiento",
     "nueva": false
    }
@@ -2726,11 +2726,11 @@
   "marco": "Ley sobre Bases Generales del Medio Ambiente y su reglamento (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. NEPA exige public comment en la evaluaci\u00f3n de proyectos federales; los plazos, el alcance y la obligaci\u00f3n de responder difieren de los chilenos.",
   "modulos": [
-   58
+   62
   ],
   "clases": [
    {
-    "modulo": 58,
+    "modulo": 62,
     "titulo": "Participaci\u00f3n ciudadana y consulta ind\u00edgena en la evaluaci\u00f3n ambiental",
     "nueva": false
    }
@@ -2766,11 +2766,11 @@
   "marco": "Ley sobre Bases Generales del Medio Ambiente (Chile); PENDIENTE DE VERIFICAR composici\u00f3n y tr\u00e1mite vigentes",
   "comparacion": "Sin equivalente exacto en EE. UU.; all\u00ed la revisi\u00f3n suele ser interna de la agencia y luego judicial.",
   "modulos": [
-   58
+   62
   ],
   "clases": [
    {
-    "modulo": 58,
+    "modulo": 62,
     "titulo": "Resoluci\u00f3n de calificaci\u00f3n ambiental y sus recursos administrativos",
     "nueva": false
    }
@@ -2806,11 +2806,11 @@
   "marco": "Ley sobre Juntas de Vecinos y Organizaciones Comunitarias (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. se asemejan a las reuniones de homeowner associations o de neighborhood councils, pero estas son, en general, de origen privado o estatal y no tienen igual estatuto.",
   "modulos": [
-   89
+   93
   ],
   "clases": [
    {
-    "modulo": 89,
+    "modulo": 93,
     "titulo": "Organizaciones comunitarias, juntas de vecinos y asociaciones",
     "nueva": false
    }
@@ -2849,16 +2849,16 @@
   "marco": "Ley Org\u00e1nica Constitucional de Municipalidades (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. los town halls y las sesiones de city councils se rigen por leyes estatales de open meetings, que exigen sesiones p\u00fablicas y avisos; no equivalen exactamente a los cabildos chilenos.",
   "modulos": [
-   16
+   17
   ],
   "clases": [
    {
-    "modulo": 16,
+    "modulo": 17,
     "titulo": "Alcalde y concejo municipal",
     "nueva": false
    },
    {
-    "modulo": 16,
+    "modulo": 17,
     "titulo": "Cabildos, audiencias p\u00fablicas y sesiones del concejo municipal",
     "nueva": true
    }
@@ -2896,16 +2896,16 @@
   "marco": "Reglamentos de la C\u00e1mara y del Senado (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. los congressional hearings pueden contar con facultad de citaci\u00f3n (subpoena) y testimonios bajo juramento, con consecuencias penales por falsedad; las comisiones chilenas tienen facultades m\u00e1s acotadas.",
   "modulos": [
-   13
+   14
   ],
   "clases": [
    {
-    "modulo": 13,
+    "modulo": 14,
     "titulo": "Fiscalizaci\u00f3n parlamentaria y comisiones investigadoras",
     "nueva": false
    },
    {
-    "modulo": 13,
+    "modulo": 14,
     "titulo": "Audiencias en comisiones legislativas: exposici\u00f3n de expertos y comparecencias",
     "nueva": true
    }
@@ -2940,11 +2940,11 @@
   "marco": "Constituci\u00f3n de EE. UU. y reglas de cada c\u00e1mara",
   "comparacion": "No aplica directamente a Chile. Las comisiones especiales investigadoras de la C\u00e1mara de Diputados chilena tienen facultades m\u00e1s limitadas que las de los comit\u00e9s del Congreso de EE. UU.; PENDIENTE DE VERIFICAR su alcance exacto.",
   "modulos": [
-   73
+   77
   ],
   "clases": [
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Audiencias de supervisi\u00f3n y confirmaci\u00f3n en el Congreso de EE. UU.",
     "nueva": true
    }
@@ -2980,11 +2980,11 @@
   "marco": "R\u00e9gimen anterior (C\u00f3digo de Procedimiento Penal, causas bajo ese sistema); PENDIENTE DE VERIFICAR si y c\u00f3mo existe el careo bajo el C\u00f3digo Procesal Penal",
   "comparacion": "No hay equivalencia exacta: en EE. UU. el contraste de testigos se logra con la cross-examination y la Confrontation Clause garantiza el derecho a confrontar testigos de cargo; el careo formal no es frecuente.",
   "modulos": [
-   76
+   80
   ],
   "clases": [
    {
-    "modulo": 76,
+    "modulo": 80,
     "titulo": "Careo, reconstituci\u00f3n de hechos y diligencias de contrastaci\u00f3n de versiones",
     "nueva": true
    }
@@ -3021,17 +3021,17 @@
   "marco": "Normas de investigaci\u00f3n y de prueba del C\u00f3digo Procesal Penal (Chile); PENDIENTE DE VERIFICAR regulaci\u00f3n espec\u00edfica de la reconstituci\u00f3n",
   "comparacion": "En EE. UU. se usan reenactments, demostraciones y simulaciones, sujetos al control judicial de su admisibilidad; no hay una figura id\u00e9ntica a la chilena.",
   "modulos": [
-   76,
-   37
+   80,
+   40
   ],
   "clases": [
    {
-    "modulo": 76,
+    "modulo": 80,
     "titulo": "Careo, reconstituci\u00f3n de hechos y diligencias de contrastaci\u00f3n de versiones",
     "nueva": true
    },
    {
-    "modulo": 37,
+    "modulo": 40,
     "titulo": "Planificaci\u00f3n de la investigaci\u00f3n y coordinaci\u00f3n con el fiscal",
     "nueva": false
    }
@@ -3066,11 +3066,11 @@
   "marco": "C\u00f3digo del Trabajo (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "Sin equivalente exacto en EE. UU.; se asemeja, en su funci\u00f3n, al certiorari de la Corte Suprema federal cuando hay conflicto entre cortes, pero este es discrecional y no un recurso de parte con vista obligada.",
   "modulos": [
-   47
+   50
   ],
   "clases": [
    {
-    "modulo": 47,
+    "modulo": 50,
     "titulo": "Recurso de unificaci\u00f3n de jurisprudencia laboral",
     "nueva": false
    }
@@ -3107,17 +3107,17 @@
   "marco": "C\u00f3digo de Procedimiento Civil y C\u00f3digo Org\u00e1nico de Tribunales (Chile); PENDIENTE DE VERIFICAR reglas vigentes de la vista, dada la reforma procesal en curso",
   "comparacion": "La Corte Suprema estadounidense selecciona sus casos por certiorari y concede audiencia oral solo en una minor\u00eda; la Corte Suprema chilena conoce recursos de parte con reglas de vista propias.",
   "modulos": [
-   75,
-   28
+   79,
+   31
   ],
   "clases": [
    {
-    "modulo": 75,
+    "modulo": 79,
     "titulo": "Alegatos ante tribunales superiores y vista de la causa",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Recurso de casaci\u00f3n en el fondo",
     "nueva": false
    }
@@ -3154,16 +3154,16 @@
   "marco": "Ley sobre investigaci\u00f3n cient\u00edfica en seres humanos (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. las Institutional Review Boards (IRB) operan bajo la regulaci\u00f3n federal de protecci\u00f3n de sujetos humanos (la Common Rule) y, en investigaciones sobre f\u00e1rmacos, bajo la FDA.",
   "modulos": [
-   61
+   65
   ],
   "clases": [
    {
-    "modulo": 61,
+    "modulo": 65,
     "titulo": "Investigaci\u00f3n cient\u00edfica con seres humanos y comit\u00e9s de \u00e9tica",
     "nueva": false
    },
    {
-    "modulo": 61,
+    "modulo": 65,
     "titulo": "Comit\u00e9s de \u00e9tica y tribunales de \u00e9tica profesional en salud: sesiones y audiencias",
     "nueva": true
    }
@@ -3200,16 +3200,16 @@
   "marco": "Estatutos de cada colegio profesional (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. los m\u00e9dicos son sancionados por state medical boards y, en Nueva York, por el Office of Professional Medical Conduct; los Grievance Committees son propios de los abogados. No hay equivalencia exacta.",
   "modulos": [
-   61
+   65
   ],
   "clases": [
    {
-    "modulo": 61,
+    "modulo": 65,
     "titulo": "Responsabilidad penal y \u00e9tica profesional en salud",
     "nueva": false
    },
    {
-    "modulo": 61,
+    "modulo": 65,
     "titulo": "Comit\u00e9s de \u00e9tica y tribunales de \u00e9tica profesional en salud: sesiones y audiencias",
     "nueva": true
    }
@@ -3245,11 +3245,11 @@
   "marco": "C\u00f3digo de \u00c9tica profesional del Colegio de Abogados (Chile)",
   "comparacion": "En Nueva York existen los Attorney Grievance Committees, que dependen de las Appellate Divisions de la Corte Suprema del Estado; la sanci\u00f3n final la impone el tribunal, no un gremio.",
   "modulos": [
-   78
+   82
   ],
   "clases": [
    {
-    "modulo": 78,
+    "modulo": 82,
     "titulo": "Responsabilidad disciplinaria y control \u00e9tico",
     "nueva": false
    }
@@ -3285,11 +3285,11 @@
   "marco": "No hay un marco general \u00fanico en Chile; figuras cercanas son los acuerdos reparatorios del C\u00f3digo Procesal Penal y ciertos mecanismos del r\u00e9gimen penal adolescente; PENDIENTE DE VERIFICAR programas y normativa espec\u00edficos",
   "comparacion": "Se desarrollan, con modelos propios, en Nueva Zelanda (family group conferences en justicia juvenil), Canad\u00e1 (sentencing circles, de ra\u00edz ind\u00edgena) y otros pa\u00edses; no se debe presentar ninguno como aplicable en Chile sin fuente.",
   "modulos": [
-   40
+   43
   ],
   "clases": [
    {
-    "modulo": 40,
+    "modulo": 43,
     "titulo": "Justicia restaurativa: encuentros v\u00edctima-ofensor, c\u00edrculos y mediaci\u00f3n penal",
     "nueva": true
    }
@@ -3324,11 +3324,11 @@
   "marco": "C\u00f3digo Org\u00e1nico de Tribunales (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En Nueva York, la admisi\u00f3n al ejercicio se hace ante la Appellate Division (con revisi\u00f3n de car\u00e1cter y aptitud) y una ceremonia de admisi\u00f3n; la bar exam y los requisitos difieren de los chilenos.",
   "modulos": [
-   77
+   81
   ],
   "clases": [
    {
-    "modulo": 77,
+    "modulo": 81,
     "titulo": "La abogac\u00eda: acceso, t\u00edtulo y habilitaci\u00f3n",
     "nueva": false
    }
@@ -3364,16 +3364,16 @@
   "marco": "Convenci\u00f3n Americana y Reglamento de la Corte",
   "comparacion": "EE. UU. no ha ratificado la Convenci\u00f3n Americana y no es parte contenciosa; la Corte no tiene jurisdicci\u00f3n sobre \u00e9l.",
   "modulos": [
-   68
+   72
   ],
   "clases": [
    {
-    "modulo": 68,
+    "modulo": 72,
     "titulo": "Procedimiento contencioso ante la Corte",
     "nueva": false
    },
    {
-    "modulo": 68,
+    "modulo": 72,
     "titulo": "Audiencias ante la Comisi\u00f3n y la Corte Interamericanas: preparaci\u00f3n y alegato",
     "nueva": true
    }
@@ -3409,11 +3409,11 @@
   "marco": "Convenio Europeo de Derechos Humanos; PENDIENTE DE VERIFICAR reglas",
   "comparacion": "No aplica a Chile, que no es parte del Convenio Europeo; sirve como comparaci\u00f3n de un sistema regional de protecci\u00f3n con acceso individual directo al tribunal.",
   "modulos": [
-   67
+   71
   ],
   "clases": [
    {
-    "modulo": 67,
+    "modulo": 71,
     "titulo": "Tribunal Europeo de Derechos Humanos y otros sistemas regionales: procedimiento y audiencias",
     "nueva": true
    }
@@ -3447,16 +3447,16 @@
   "marco": "Estatuto de la Corte Internacional de Justicia",
   "comparacion": "No aplica al derecho interno; Chile ha sido parte de casos ante la Corte, de modo que sirve de ejemplo de litigaci\u00f3n interestatal.",
   "modulos": [
-   69
+   73
   ],
   "clases": [
    {
-    "modulo": 69,
+    "modulo": 73,
     "titulo": "Corte Internacional de Justicia y tribunales internacionales",
     "nueva": false
    },
    {
-    "modulo": 69,
+    "modulo": 73,
     "titulo": "Audiencias orales ante tribunales internacionales: fase escrita y fase oral",
     "nueva": true
    }
@@ -3492,16 +3492,16 @@
   "marco": "Estatuto de Roma",
   "comparacion": "Chile es parte del Estatuto de Roma, pero la CPI es complementaria de los tribunales chilenos y no sustituye el proceso interno.",
   "modulos": [
-   71
+   75
   ],
   "clases": [
    {
-    "modulo": 71,
+    "modulo": 75,
     "titulo": "Estatuto de Roma y la Corte Penal Internacional",
     "nueva": false
    },
    {
-    "modulo": 71,
+    "modulo": 75,
     "titulo": "Audiencias ante la Corte Penal Internacional: confirmaci\u00f3n de cargos, juicio y reparaciones",
     "nueva": true
    }
@@ -3538,16 +3538,16 @@
   "marco": "C\u00f3digo Procesal Penal y tratados de extradici\u00f3n aplicables (Chile); PENDIENTE DE VERIFICAR etapas y recursos",
   "comparacion": "En EE. UU. la audiencia se celebra ante un juez federal o magistrate judge, y la decisi\u00f3n final corresponde al Secretary of State; el tratado y la ley federal fijan los requisitos.",
   "modulos": [
-   71
+   75
   ],
   "clases": [
    {
-    "modulo": 71,
+    "modulo": 75,
     "titulo": "Extradici\u00f3n, asistencia penal mutua y cooperaci\u00f3n penal transnacional",
     "nueva": false
    },
    {
-    "modulo": 71,
+    "modulo": 75,
     "titulo": "Procedimiento de extradici\u00f3n: audiencia, decisi\u00f3n y entrega",
     "nueva": true
    }
@@ -3582,11 +3582,11 @@
   "marco": "Convenio de La Haya sobre apostilla",
   "comparacion": "En EE. UU. la apostilla de documentos estatales la emite la autoridad estatal (por ejemplo, el Department of State de Nueva York) y la de documentos federales, el Departamento de Estado; el Convenio solo opera entre Estados parte.",
   "modulos": [
-   70
+   74
   ],
   "clases": [
    {
-    "modulo": 70,
+    "modulo": 74,
     "titulo": "Apostilla y legalizaci\u00f3n de documentos p\u00fablicos",
     "nueva": false
    }
@@ -3621,11 +3621,11 @@
   "marco": "Convenciones interamericanas y de La Haya",
   "comparacion": "En EE. UU. el tr\u00e1mite de letters rogatory est\u00e1 regulado por ley federal y por los convenios de La Haya sobre notificaci\u00f3n (Service Convention) y sobre obtenci\u00f3n de pruebas (Evidence Convention), que operan por separado.",
   "modulos": [
-   70
+   74
   ],
   "clases": [
    {
-    "modulo": 70,
+    "modulo": 74,
     "titulo": "Exhorto internacional y cartas rogatorias",
     "nueva": false
    }
@@ -3660,11 +3660,11 @@
   "marco": "C\u00f3digo Org\u00e1nico de Tribunales (Chile)",
   "comparacion": "El notario chileno es un funcionario de tradici\u00f3n civil, con funci\u00f3n de fe p\u00fablica y de asesor\u00eda; el notary public estadounidense tiene una funci\u00f3n m\u00e1s limitada, normalmente de identificaci\u00f3n y de recibir juramentos o reconocimientos de firma.",
   "modulos": [
-   30
+   33
   ],
   "clases": [
    {
-    "modulo": 30,
+    "modulo": 33,
     "titulo": "Escrituras p\u00fablicas e instrumentos privados autorizados",
     "nueva": false
    }
@@ -3698,16 +3698,16 @@
   "marco": "C\u00f3digo Civil y Reglamento del Registro Conservatorio de Bienes Ra\u00edces (Chile)",
   "comparacion": "En EE. UU. rigen los recording statutes (de tipo race, notice o race-notice, seg\u00fan el estado), que protegen a los adquirentes que registran, y en algunos estados el sistema Torrens; funcionan distinto de la inscripci\u00f3n chilena.",
   "modulos": [
-   30
+   33
   ],
   "clases": [
    {
-    "modulo": 30,
+    "modulo": 33,
     "titulo": "Conservadores de Bienes Ra\u00edces",
     "nueva": false
    },
    {
-    "modulo": 30,
+    "modulo": 33,
     "titulo": "Registro de propiedad, hipotecas y prohibiciones",
     "nueva": false
    }
@@ -3741,17 +3741,17 @@
   "marco": "No hay una ley \u00fanica; existen programas municipales y de justicia vecinal; PENDIENTE DE VERIFICAR normativa y programas aplicables",
   "comparacion": "En EE. UU. hay community dispute resolution centers, financiados por los estados (incluido Nueva York); su funcionamiento y su valor legal difieren de los chilenos.",
   "modulos": [
-   75,
-   29
+   79,
+   32
   ],
   "clases": [
    {
-    "modulo": 75,
+    "modulo": 79,
     "titulo": "Mediaci\u00f3n comunitaria y facilitaci\u00f3n de conflictos vecinales",
     "nueva": false
    },
    {
-    "modulo": 29,
+    "modulo": 32,
     "titulo": "Justicia vecinal y soluci\u00f3n de conflictos comunitarios",
     "nueva": false
    }
@@ -3787,11 +3787,11 @@
   "marco": "C\u00f3digo de Procedimiento Civil (Chile)",
   "comparacion": "En EE. UU. la partition action puede ordenar la divisi\u00f3n en especie o la venta del bien y su reparto del producto; las reglas son estatales.",
   "modulos": [
-   28
+   31
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Juicios de partici\u00f3n",
     "nueva": false
    }
@@ -3827,16 +3827,16 @@
   "marco": "C\u00f3digo de Procedimiento Civil (Chile)",
   "comparacion": "En EE. UU. el sheriff sale o judicial sale lo conducen el sheriff, el marshal o un oficial designado por el tribunal, con reglas estatales o federales.",
   "modulos": [
-   28
+   31
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Realizaci\u00f3n de bienes embargados",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Diligencias de ejecuci\u00f3n: remate, lanzamiento, embargo y retiro de bienes",
     "nueva": true
    }
@@ -3871,16 +3871,16 @@
   "marco": "C\u00f3digo de Procedimiento Civil (Chile)",
   "comparacion": "En EE. UU. el levy lo ejecuta un sheriff o marshal en cumplimiento de un writ of execution; las reglas de bienes inembargables son estatales.",
   "modulos": [
-   28
+   31
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Embargo y bienes inembargables",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Diligencias de ejecuci\u00f3n: remate, lanzamiento, embargo y retiro de bienes",
     "nueva": true
    }
@@ -3915,16 +3915,16 @@
   "marco": "C\u00f3digo de Procedimiento Civil (Chile)",
   "comparacion": "En EE. UU. el eviction lo ejecutan marshals (en la ciudad de Nueva York) o sheriffs, tras el tr\u00e1mite de summary proceeding y el warrant correspondiente.",
   "modulos": [
-   28
+   31
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Procedimientos especiales en materia de arrendamiento",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Diligencias de ejecuci\u00f3n: remate, lanzamiento, embargo y retiro de bienes",
     "nueva": true
    }
@@ -3960,11 +3960,11 @@
   "marco": "C\u00f3digo Civil (Chile)",
   "comparacion": "En EE. UU. la execution de un will exige, por regla general, la firma del testador y dos testigos, con self-proving affidavit ante notario; los requisitos y la validez var\u00edan por estado.",
   "modulos": [
-   26
+   28
   ],
   "clases": [
    {
-    "modulo": 26,
+    "modulo": 28,
     "titulo": "Solemnidades de los testamentos",
     "nueva": false
    }
@@ -3999,11 +3999,11 @@
   "marco": "Ley de Transparencia de la funci\u00f3n p\u00fablica y de acceso a la informaci\u00f3n de la Administraci\u00f3n del Estado (Chile); PENDIENTE DE VERIFICAR procedimiento del amparo",
   "comparacion": "En EE. UU. la FOIA permite apelar internamente y luego acudir a tribunales; no hay un consejo independiente igual al chileno.",
   "modulos": [
-   17
+   18
   ],
   "clases": [
    {
-    "modulo": 17,
+    "modulo": 18,
     "titulo": "Consejo para la Transparencia",
     "nueva": false
    }
@@ -4038,11 +4038,11 @@
   "marco": "Ley de Compras P\u00fablicas (Chile)",
   "comparacion": "En EE. UU. el bid protest se tramita ante el GAO o el Court of Federal Claims, o ante la propia agencia; la l\u00f3gica y los plazos son distintos.",
   "modulos": [
-   16
+   17
   ],
   "clases": [
    {
-    "modulo": 16,
+    "modulo": 17,
     "titulo": "Tribunal de Contrataci\u00f3n P\u00fablica e impugnaci\u00f3n de licitaciones",
     "nueva": false
    }
@@ -4077,11 +4077,11 @@
   "marco": "Ley Org\u00e1nica de Municipalidades (Chile)",
   "comparacion": "No hay equivalencia exacta; en EE. UU. el control judicial de actos de gobiernos locales se hace por judicial review ante tribunales estatales, con reglas propias de cada estado.",
   "modulos": [
-   16
+   17
   ],
   "clases": [
    {
-    "modulo": 16,
+    "modulo": 17,
     "titulo": "Reclamo de ilegalidad municipal y control de los actos del municipio",
     "nueva": false
    }
@@ -4117,11 +4117,11 @@
   "marco": "C\u00f3digo del Trabajo (Chile)",
   "comparacion": "En EE. UU. la EEOC ofrece mediation en casos de discriminaci\u00f3n; el FMCS ofrece mediaci\u00f3n en conflictos colectivos, pero PENDIENTE DE VERIFICAR su situaci\u00f3n institucional vigente.",
   "modulos": [
-   47
+   50
   ],
   "clases": [
    {
-    "modulo": 47,
+    "modulo": 50,
     "titulo": "Direcci\u00f3n del Trabajo: fiscalizaci\u00f3n y multas administrativas",
     "nueva": false
    }
@@ -4156,11 +4156,11 @@
   "marco": "Ley de Protecci\u00f3n de los Derechos del Consumidor (Chile)",
   "comparacion": "En EE. UU. hay agencias estatales y federales de consumo (state attorneys general, FTC), cuya funci\u00f3n es m\u00e1s de fiscalizaci\u00f3n y litigaci\u00f3n que de mediaci\u00f3n individual.",
   "modulos": [
-   57
+   61
   ],
   "clases": [
    {
-    "modulo": 57,
+    "modulo": 61,
     "titulo": "Servicio Nacional del Consumidor y procedimientos de defensa",
     "nueva": false
    }
@@ -4195,11 +4195,11 @@
   "marco": "Ley que establece un r\u00e9gimen de garant\u00edas en salud, en lo relativo a la mediaci\u00f3n por da\u00f1os en salud, y su reglamento (Chile); PENDIENTE DE VERIFICAR detalle",
   "comparacion": "En EE. UU. hay medical malpractice screening panels o mediaci\u00f3n obligatoria en algunos estados; los requisitos difieren de los chilenos.",
   "modulos": [
-   29
+   32
   ],
   "clases": [
    {
-    "modulo": 29,
+    "modulo": 32,
     "titulo": "Mediaci\u00f3n en salud y consumo",
     "nueva": false
    }
@@ -4235,16 +4235,16 @@
   "marco": "Decreto Ley de Defensa de la Libre Competencia (Chile)",
   "comparacion": "El Leniency Program del Departamento de Justicia de EE. UU. es una figura an\u00e1loga, con sistema de marker, reglas de orden y requisitos distintos; no son id\u00e9nticos.",
   "modulos": [
-   57
+   61
   ],
   "clases": [
    {
-    "modulo": 57,
+    "modulo": 61,
     "titulo": "Colusi\u00f3n y carteles",
     "nueva": false
    },
    {
-    "modulo": 57,
+    "modulo": 61,
     "titulo": "Declaraciones y delaci\u00f3n compensada ante la Fiscal\u00eda Nacional Econ\u00f3mica",
     "nueva": true
    }
@@ -4281,11 +4281,11 @@
   "marco": "Decreto Ley sobre Libertad Condicional (Chile)",
   "comparacion": "En Nueva York la Board of Parole entrevista a los internos y decide su liberaci\u00f3n; es un \u00f3rgano administrativo, no judicial, a diferencia de la comisi\u00f3n chilena.",
   "modulos": [
-   44
+   47
   ],
   "clases": [
    {
-    "modulo": 44,
+    "modulo": 47,
     "titulo": "Libertad condicional y beneficios penitenciarios",
     "nueva": false
    }
@@ -4321,11 +4321,11 @@
   "marco": "C\u00f3digo Org\u00e1nico de Tribunales (Chile); PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. la supervisi\u00f3n penitenciaria se hace por litigaci\u00f3n (por ejemplo, consent decrees), monitores y \u00f3rganos de inspecci\u00f3n; no hay visitas judiciales rutinarias.",
   "modulos": [
-   44
+   47
   ],
   "clases": [
    {
-    "modulo": 44,
+    "modulo": 47,
     "titulo": "Visitas judiciales a establecimientos penitenciarios y control de condiciones de reclusi\u00f3n",
     "nueva": true
    }
@@ -4364,11 +4364,11 @@
   "marco": "Suspensi\u00f3n condicional del procedimiento del C\u00f3digo Procesal Penal con condici\u00f3n de tratamiento; programa de tribunales de tratamiento de drogas (Fiscal\u00eda, Defensor\u00eda, Poder Judicial y SENDA); PENDIENTE DE VERIFICAR normativa espec\u00edfica",
   "comparacion": "Las drug courts de EE. UU. son tribunales especializados con supervisi\u00f3n judicial continua y sanciones graduadas; el modelo chileno se inspir\u00f3 en ellas, pero se apoya en figuras procesales propias.",
   "modulos": [
-   44
+   47
   ],
   "clases": [
    {
-    "modulo": 44,
+    "modulo": 47,
     "titulo": "Tribunales de tratamiento de drogas y tribunales de resoluci\u00f3n de problemas",
     "nueva": true
    }
@@ -4405,11 +4405,11 @@
   "marco": "Legislaci\u00f3n sobre coroners de Inglaterra y Gales; en Nueva York, normas sobre medical examiners y coroners; PENDIENTE DE VERIFICAR detalle",
   "comparacion": "No existe coroner en Chile: la investigaci\u00f3n de muertes sospechosas la dirige el Ministerio P\u00fablico con pericias del Servicio M\u00e9dico Legal, bajo control del juez de garant\u00eda. En EE. UU. predomina el medical examiner y los coroners son de elecci\u00f3n o designaci\u00f3n local, seg\u00fan el estado.",
   "modulos": [
-   39
+   42
   ],
   "clases": [
    {
-    "modulo": 39,
+    "modulo": 42,
     "titulo": "Investigaci\u00f3n m\u00e9dico-legal de la muerte y comparaci\u00f3n con el coroner y el inquest",
     "nueva": true
    }
@@ -4444,11 +4444,11 @@
   "marco": "Administrative Procedure Act (EE. UU.)",
   "comparacion": "Sin equivalente exacto en Chile: los procedimientos administrativos no son jurisdiccionales y los sancionatorios, aunque tienen descargos, no se desarrollan ante un juez administrativo.",
   "modulos": [
-   73
+   77
   ],
   "clases": [
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Audiencias administrativas ante agencias federales estadounidenses y Administrative Law Judges",
     "nueva": true
    }
@@ -4483,17 +4483,17 @@
   "marco": "Reglas de los tribunales de Nueva York para small claims (ley de procedimiento civil estatal); en Chile, procedimientos de m\u00ednima o menor cuant\u00eda; PENDIENTE DE VERIFICAR el r\u00e9gimen vigente, dada la reforma procesal civil",
   "comparacion": "No existe equivalente exacto en Chile: se asemejan los procedimientos de m\u00ednima y menor cuant\u00eda y los juzgados de polic\u00eda local; PENDIENTE DE VERIFICAR r\u00e9gimen vigente.",
   "modulos": [
-   28,
-   73
+   31,
+   77
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 31,
     "titulo": "Procedimiento de menor cuant\u00eda y de m\u00ednima cuant\u00eda",
     "nueva": false
    },
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Juicios de menor cuant\u00eda y small claims: comparaci\u00f3n con la justicia de polic\u00eda local",
     "nueva": true
    }
@@ -4528,11 +4528,11 @@
   "marco": "Tribunals, Courts and Enforcement Act",
   "comparacion": "No hay figura \u00fanica equivalente en Chile: funciones similares se reparten entre tribunales especiales (tributarios, ambientales), recursos administrativos y cortes de apelaciones.",
   "modulos": [
-   73
+   77
   ],
   "clases": [
    {
-    "modulo": 73,
+    "modulo": 77,
     "titulo": "Tribunales administrativos y tribunales de primera instancia del Reino Unido: audiencias",
     "nueva": true
    }
@@ -4569,16 +4569,16 @@
   "marco": "Ley de Migraci\u00f3n y Extranjer\u00eda (Chile)",
   "comparacion": "Las immigration courts estadounidenses son parte del Poder Ejecutivo y no del judicial; en Chile la revisi\u00f3n judicial de la expulsi\u00f3n la hacen las cortes de apelaciones y la Corte Suprema. Los procedimientos y garant\u00edas difieren.",
   "modulos": [
-   62
+   66
   ],
   "clases": [
    {
-    "modulo": 62,
+    "modulo": 66,
     "titulo": "Derechos de personas migrantes y debido proceso en procedimientos migratorios",
     "nueva": false
    },
    {
-    "modulo": 62,
+    "modulo": 66,
     "titulo": "Audiencias y procedimientos migratorios: expulsi\u00f3n, reclamo y comparaci\u00f3n con el immigration court",
     "nueva": true
    }
@@ -4612,11 +4612,11 @@
   "marco": "C\u00f3digo Org\u00e1nico de Tribunales (Chile)",
   "comparacion": "No hay equivalente exacto en EE. UU.; all\u00ed los law clerks preparan bench memos para los jueces, pero no hay una exposici\u00f3n oral formal equivalente.",
   "modulos": [
-   77
+   81
   ],
   "clases": [
    {
-    "modulo": 77,
+    "modulo": 81,
     "titulo": "Procuradores del n\u00famero y relatores",
     "nueva": false
    }
@@ -4649,11 +4649,11 @@
   "marco": "C\u00f3digo Org\u00e1nico de Tribunales (Chile)",
   "comparacion": "En EE. UU. la Judicial Conference de los Estados Unidos fija pol\u00edticas para la administraci\u00f3n de la justicia federal; no equivale a un pleno que dicte autos acordados.",
   "modulos": [
-   77
+   81
   ],
   "clases": [
    {
-    "modulo": 77,
+    "modulo": 81,
     "titulo": "Organizaci\u00f3n y funcionamiento de las Cortes de Apelaciones y de la Corte Suprema",
     "nueva": false
    }
@@ -4690,11 +4690,11 @@
   "marco": "Ley sobre entrevistas videograbadas (Chile)",
   "comparacion": "En EE. UU. la forensic interview se hace en Child Advocacy Centers con protocolos como el del NICHD; el valor probatorio de la grabaci\u00f3n depende de cada estado.",
   "modulos": [
-   36
+   39
   ],
   "clases": [
    {
-    "modulo": 36,
+    "modulo": 39,
     "titulo": "Entrevista investigativa videograbada y declaraci\u00f3n de ni\u00f1os, ni\u00f1as y adolescentes v\u00edctimas",
     "nueva": true
    }
@@ -4728,11 +4728,11 @@
   "marco": "Ley sobre Bases Generales del Medio Ambiente (Chile)",
   "comparacion": "No hay equivalente exacto. En EE. UU., bajo NEPA, la agencia eval\u00faa y decide sin una comisi\u00f3n de votaci\u00f3n como la chilena; algunos estados tienen juntas ambientales con funciones de permisos.",
   "modulos": [
-   58
+   62
   ],
   "clases": [
    {
-    "modulo": 58,
+    "modulo": 62,
     "titulo": "Institucionalidad ambiental: Ministerio, Servicio de Evaluaci\u00f3n Ambiental y Superintendencia",
     "nueva": false
    }
@@ -4767,11 +4767,11 @@
   "marco": "Ley Org\u00e1nica de la CMF (Chile)",
   "comparacion": "En EE. UU. la SEC puede llevar el caso ante un administrative law judge o ante una corte federal, tras el aviso de Wells notice; el modelo y los recursos difieren de los chilenos.",
   "modulos": [
-   55
+   59
   ],
   "clases": [
    {
-    "modulo": 55,
+    "modulo": 59,
     "titulo": "Comisi\u00f3n para el Mercado Financiero: facultades sancionatorias",
     "nueva": false
    }
@@ -4806,11 +4806,11 @@
   "marco": "Resoluci\u00f3n del Consejo de Derechos Humanos",
   "comparacion": "Sin equivalente interno; es un mecanismo intergubernamental de revisi\u00f3n entre pares.",
   "modulos": [
-   67
+   71
   ],
   "clases": [
    {
-    "modulo": 67,
+    "modulo": 71,
     "titulo": "Consejo de Derechos Humanos y examen peri\u00f3dico universal",
     "nueva": false
    }
@@ -4845,11 +4845,11 @@
   "marco": "Tratados de DDHH",
   "comparacion": "Sin equivalente interno; los comit\u00e9s no son tribunales y sus observaciones no son vinculantes.",
   "modulos": [
-   67
+   71
   ],
   "clases": [
    {
-    "modulo": 67,
+    "modulo": 71,
     "titulo": "Informes peri\u00f3dicos de Chile y recomendaciones de los \u00f3rganos",
     "nueva": false
    }
@@ -4884,11 +4884,11 @@
   "marco": "PENDIENTE DE VERIFICAR",
   "comparacion": "La Comisi\u00f3n de la Verdad y la Reconciliaci\u00f3n de Sud\u00e1frica realiz\u00f3 audiencias p\u00fablicas, incluidas de amnist\u00eda; los modelos difieren seg\u00fan el pa\u00eds, y no deben presentarse como equivalentes a la actuaci\u00f3n chilena.",
   "modulos": [
-   71
+   75
   ],
   "clases": [
    {
-    "modulo": 71,
+    "modulo": 75,
     "titulo": "Verdad, reparaci\u00f3n y garant\u00edas de no repetici\u00f3n: comisiones y programas",
     "nueva": false
    }

@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 29 · Medios alternativos: negociación, mediación y arbitraje
+# Módulo 29 · Derecho procesal orgánico: jurisdicción, competencia y tribunales
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,198 +16,147 @@
 
 ![Módulo 29](../../assets/modulos/modulo-29.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 36 clases (33 de contenido y 3 de cierre) · Clases 29-01–29-36 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 19 clases (16 de contenido y 3 de cierre) · Clases 29-01–29-19 · Jurisdicción principal: Chile
 
 [← Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 30 →](modulo-30.md)
 
 ## 🎯 Objetivo
 
-Aplicar los mecanismos alternativos de solución de controversias.
+identificar quién puede conocer un asunto, cómo se integran los tribunales y qué deberes y límites tienen.
 
 ## 📖 De qué trata
 
-Compara las vías para resolver un conflicto sin juicio ordinario o con ayuda de un tercero: negociar, conciliar, mediar y arbitrar. Enseña los criterios para elegir la más adecuada. Se practica con casos FICTICIOS, sin importar reglas ajenas al Derecho chileno.
+El mapa del poder de juzgar: jurisdicción, competencia, clases de tribunales, integración, subrogación, auxiliares y gobierno judicial.
 
-Este módulo presenta las alternativas al juicio para resolver conflictos: negociar, conciliar, mediar o someterse a un árbitro. Parte con la diferencia entre autocomposición (las partes resuelven) y heterocomposición (un tercero decide), y con las ventajas y límites de cada vía. Estudia la conciliación judicial, la mediación familiar, civil, comercial, en salud y en consumo, y la transacción judicial y extrajudicial.
+El mapa del poder de juzgar: jurisdicción, competencia, clases de tribunales, integración, subrogación, auxiliares y gobierno judicial.
 
-Después se estudia el arbitraje: cláusula compromisoria y compromiso, nombramiento del árbitro, procedimiento arbitral, laudo y su eficacia, y el arbitraje comercial internacional. Se revisan herramientas más recientes, como el mini-trial, los procesos de información estructurada y la resolución de conflictos en línea.
+El recorrido tiene 16 clases de contenido. Empieza por «Ley procesal: efectos en el tiempo y en el espacio», sigue con «Bases de la organización de los tribunales» y «Momentos y límites de la jurisdicción», y termina en «Determinación del tribunal competente en un caso», donde todo se usa sobre un caso inventado. En cada clase se pregunta qué problema resuelve la institución, cuál es su fuente vigente, quién decide, qué puede discutir cada parte y qué no está resuelto.
 
-Una parte práctica enseña a negociar: preparar una negociación, conducir conversaciones difíciles, negociar indemnizaciones y reclamaciones por daños y cerrar acuerdos posteriores a un juicio. El módulo termina con sesiones de mediación familiar y acuerdo parental. Sirve a quien quiere resolver un conflicto con menos costo y desgaste, y a quien quiere comprender cómo funcionan estas vías.
+Ninguna fecha, plazo, cifra ni artículo se afirma en esta guía: se verifican en la fuente oficial al redactar cada clase.
 
 ![Recorrido de las clases del módulo 29](../../assets/modulos/modulo-29-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Requiere Obligaciones (para entender qué se transa) y Procesal civil (para ver qué se evita y qué se mantiene como respaldo). Sin saber cómo funciona un juicio, es difícil apreciar cuándo conviene una salida alternativa.
+Sus prerrequisitos son los módulos 01, 11: entregan el vocabulario y las instituciones que aquí se dan por conocidas. El objetivo es identificar quién puede conocer un asunto, cómo se integran los tribunales y qué deberes y límites tienen.
 
-Se relaciona con Derecho de familia (mediación familiar), con Derecho comercial y con la práctica profesional de litigación y negociación. Es un módulo puente entre el Derecho sustantivo, el procesal y las habilidades de práctica, por eso se ubica al final del bloque de Derecho privado y procesal civil.
+Prepara los módulos que lo siguen en el bloque C, que vuelven sobre estas nociones con casos más especializados, y sirve de repaso a quien se prepara para una evaluación de grado.
 
 ## 🧰 Antes de empezar
 
-No necesitas experiencia en conflictos reales. Sí requieres disposición a escuchar al otro y a separar posiciones de intereses. Practica con situaciones cotidianas FICTICIAS: un desacuerdo entre vecinos, un reclamo por un servicio, una repartición de gastos.
+Ten a mano la base oficial de normas y un cuaderno de fichas. Si una expresión de los módulos previos no te resulta clara, repásala en el glosario antes de avanzar.
 
-Ten presente que la mediación y la negociación no son atajos para evitar la ley: los acuerdos deben respetar las normas imperativas y los derechos irrenunciables. Las reglas exactas sobre efectos de acuerdos, mediación obligatoria o arbitraje se verifican en la fuente oficial al desarrollar cada clase.
+Hay dos precauciones: distinguir siempre entre lo que dice la norma vigente, lo que sostiene la doctrina y lo que han resuelto los tribunales; y anotar la fecha de consulta de todo lo que uses.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-29-01"></a>
-- **29-01 · [Autocomposición y heterocomposición 📄](../clases/29/29-01.md)** — Distingue resolver entre las propias partes de que lo resuelva un tercero. Sirve para ubicar cada mecanismo.  
-  <sub>[← 28-30](modulo-28.md#clase-28-30) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-02 →](#clase-29-02)</sub>
+- **29-01 · Ley procesal: efectos en el tiempo y en el espacio** — Cómo se aplica una norma procesal nueva a juicios en curso y dentro de qué territorio.  
+  <sub>[← 28-19](modulo-28.md#clase-28-19) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-02 →](#clase-29-02)</sub>
 <a id="clase-29-02"></a>
-- **29-02 · [Negociación colaborativa 📄](../clases/29/29-02.md)** — Presenta la negociación que busca beneficio mutuo y no solo ganar: intereses frente a posiciones, opciones de ganancia común y criterios objetivos, con ejemplos FICTICIOS.  
+- **29-02 · Bases de la organización de los tribunales** — Legalidad, independencia, inamovilidad, responsabilidad, inexcusabilidad y publicidad.  
   <sub>[← 29-01](#clase-29-01) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-03 →](#clase-29-03)</sub>
 <a id="clase-29-03"></a>
-- **29-03 · [Conciliación judicial 📄](../clases/29/29-03.md)** — Explica cómo funciona la conciliación en el juicio y qué efectos tiene lo acordado.  
+- **29-03 · Momentos y límites de la jurisdicción** — Conocer, juzgar y hacer ejecutar, y las fronteras con otros poderes y otras jurisdicciones.  
   <sub>[← 29-02](#clase-29-02) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-04 →](#clase-29-04)</sub>
 <a id="clase-29-04"></a>
-- **29-04 · [Justicia vecinal y solución de conflictos comunitarios 📄](../clases/29/29-04.md)** — Presenta cómo se resuelven conflictos entre vecinos con apoyo de la comunidad; los programas vigentes se verifican en la fuente oficial al desarrollar la clase.  
+- **29-04 · Equivalentes jurisdiccionales** — Conciliación, avenimiento, transacción y arbitraje frente a la sentencia: parecidos y diferencias.  
   <sub>[← 29-03](#clase-29-03) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-05 →](#clase-29-05)</sub>
 <a id="clase-29-05"></a>
-- **29-05 · [Mediación: principios y rol del mediador 📄](../clases/29/29-05.md)** — Explica los principios de la mediación y cómo actúa quien media. Sirve para distinguirla de la conciliación y del arbitraje.  
+- **29-05 · Clasificación de los tribunales** — Ordinarios, especiales y arbitrales, unipersonales y colegiados, de derecho y de equidad.  
   <sub>[← 29-04](#clase-29-04) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-06 →](#clase-29-06)</sub>
 <a id="clase-29-06"></a>
-- **29-06 · [Mediación familiar 📄](../clases/29/29-06.md)** — Presenta qué es la mediación familiar, en qué materias se ofrece y cómo se desarrolla en general: mediador, sesiones y acuerdo. La preparación práctica de una sesión se trabaja en la última clase del módulo.  
+- **29-06 · Juzgados de letras y tribunales especializados** — Qué conoce cada uno y cómo se distingue su ámbito antes de demandar.  
   <sub>[← 29-05](#clase-29-05) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-07 →](#clase-29-07)</sub>
 <a id="clase-29-07"></a>
-- **29-07 · [Mediación en salud y consumo 📄](../clases/29/29-07.md)** — Explica cómo funciona la mediación en conflictos de salud y de consumo y qué particularidades tiene; los sistemas vigentes se verifican en la fuente oficial al desarrollar la clase.  
+- **29-07 · Cortes de Apelaciones: integración, salas y pleno** — Cómo se forma un tribunal colegiado, cómo acuerda y cómo resuelve un empate.  
   <sub>[← 29-06](#clase-29-06) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-08 →](#clase-29-08)</sub>
 <a id="clase-29-08"></a>
-- **29-08 · [Arbitraje: concepto y clases 📄](../clases/29/29-08.md)** — Explica qué es el arbitraje, por qué se elige y sus tipos. Sirve para distinguirlo del juicio ordinario.  
+- **29-08 · Corte Suprema: integración, salas y superintendencia** — Funciones jurisdiccionales y de gobierno de la máxima instancia.  
   <sub>[← 29-07](#clase-29-07) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-09 →](#clase-29-09)</sub>
 <a id="clase-29-09"></a>
-- **29-09 · [Cláusula compromisoria y compromiso 📄](../clases/29/29-09.md)** — Distingue los acuerdos para someter un conflicto a un árbitro, antes o después de surgir. Se ilustran con cláusulas FICTICIAS.  
+- **29-09 · Reglas generales de la competencia** — Radicación, grado, extensión, prevención y ejecución, con casos para cada una.  
   <sub>[← 29-08](#clase-29-08) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-10 →](#clase-29-10)</sub>
 <a id="clase-29-10"></a>
-- **29-10 · [Árbitro de derecho, arbitrador y mixto 📄](../clases/29/29-10.md)** — Presenta las tres clases de árbitro y cómo juzgan. Se explican las consecuencias de cada una.  
+- **29-10 · Distribución de causas y turno** — Cómo se asigna una causa cuando varios tribunales son competentes.  
   <sub>[← 29-09](#clase-29-09) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-11 →](#clase-29-11)</sub>
 <a id="clase-29-11"></a>
-- **29-11 · [Procedimiento arbitral 📄](../clases/29/29-11.md)** — Explica cómo se desarrolla un arbitraje en sus trámites generales: demanda, defensa, prueba y laudo; los reglamentos se verifican en la fuente oficial al desarrollar la clase.  
+- **29-11 · Subrogación, integración y suplencia de jueces** — Quién reemplaza a un juez que no puede conocer y en qué orden.  
   <sub>[← 29-10](#clase-29-10) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-12 →](#clase-29-12)</sub>
 <a id="clase-29-12"></a>
-- **29-12 · [Recursos y cumplimiento del laudo 📄](../clases/29/29-12.md)** — Explica cómo puede revisarse un laudo y cómo se hace cumplir lo resuelto por el árbitro; las reglas se verifican en la fuente oficial al desarrollar la clase.  
+- **29-12 · Auto acordados y su control** — Normas que dictan los tribunales superiores, su alcance y cómo se cuestionan.  
   <sub>[← 29-11](#clase-29-11) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-13 →](#clase-29-13)</sub>
 <a id="clase-29-13"></a>
-- **29-13 · [Arbitraje comercial internacional 📄](../clases/29/29-13.md)** — Presenta cómo funciona el arbitraje entre partes de distintos países y qué tratados se aplican.  
+- **29-13 · Presupuestos procesales** — Condiciones para que exista un proceso válido y qué ocurre si faltan.  
   <sub>[← 29-12](#clase-29-12) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-14 →](#clase-29-14)</sub>
 <a id="clase-29-14"></a>
-- **29-14 · [Negociación directa y extrajudicial: preparación, fases y cierre 📄](../clases/29/29-14.md)** — Enseña cómo prepararse para negociar frente a frente (objetivos, límites, alternativas), las fases de la conversación y cómo cerrar un acuerdo por escrito, con un ejemplo FICTICIO.  
+- **29-14 · Gobierno judicial y jurisdicción disciplinaria** — Facultades directivas, correccionales y económicas y las propuestas de cambio en discusión.  
   <sub>[← 29-13](#clase-29-13) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-15 →](#clase-29-15)</sub>
 <a id="clase-29-15"></a>
-- **29-15 · [Transacción judicial y extrajudicial: homologación y efectos procesales 📄](../clases/29/29-15.md)** — Explica cómo un acuerdo extrajudicial se hace valer y cuándo el tribunal lo aprueba.  
+- **29-15 · Auxiliares de la administración de justicia en el proceso** — Qué hace cada auxiliar en una causa concreta y cómo responde por sus errores.  
   <sub>[← 29-14](#clase-29-14) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-16 →](#clase-29-16)</sub>
 <a id="clase-29-16"></a>
-- **29-16 · [Negociación prejudicial y precontenciosa: requerimientos, cartas y propuestas de arreglo 📄](../clases/29/29-16.md)** — Enseña a redactar un requerimiento o una propuesta de arreglo previa al juicio y cómo ese primer escrito puede abrir o cerrar la negociación, con una carta FICTICIA.  
+- **29-16 · Determinación del tribunal competente en un caso** — Ejercicio integrador: con hechos FICTICIOS, fijar tribunal, procedimiento y posibles incidentes.  
   <sub>[← 29-15](#clase-29-15) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-17 →](#clase-29-17)</sub>
 <a id="clase-29-17"></a>
-- **29-17 · [Mediación prejudicial y mediación privada: modalidades e instituciones 📄](../clases/29/29-17.md)** — Presenta las formas de mediación que se hacen antes de un juicio o de modo privado y qué instituciones las ofrecen; los servicios se verifican en la fuente oficial al desarrollar la clase.  
+- **29-17 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 29-16](#clase-29-16) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-18 →](#clase-29-18)</sub>
 <a id="clase-29-18"></a>
-- **29-18 · [Conciliación extrajudicial y conciliación en materias especiales 📄](../clases/29/29-18.md)** — Explica cómo se concilia fuera de un juicio y en materias con reglas propias; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
+- **29-18 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 29-17](#clase-29-17) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-19 →](#clase-29-19)</sub>
 <a id="clase-29-19"></a>
-- **29-19 · [Mediación comercial y negociación de disputas empresariales 📄](../clases/29/29-19.md)** — Explica cómo se aplican la mediación y la negociación a conflictos entre empresas: relaciones de largo plazo, confidencialidad y costos, con ejemplos FICTICIOS.  
-  <sub>[← 29-18](#clase-29-18) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-20 →](#clase-29-20)</sub>
-<a id="clase-29-20"></a>
-- **29-20 · [Audiencia arbitral: prueba, alegatos y laudo en la práctica 📄](../clases/29/29-20.md)** — Enseña cómo se desarrollan las audiencias de arbitraje y cómo se llega al laudo.  
-  <sub>[← 29-19](#clase-29-19) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-21 →](#clase-29-21)</sub>
-<a id="clase-29-21"></a>
-- **29-21 · [Conferencia previa al arbitraje y organización del procedimiento arbitral 📄](../clases/29/29-21.md)** — Explica cómo se preparan las partes y se organiza el procedimiento antes de partir. Sirve para evitar problemas de forma.  
-  <sub>[← 29-20](#clase-29-20) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-22 →](#clase-29-22)</sub>
-<a id="clase-29-22"></a>
-- **29-22 · [Evaluación neutral temprana y determinación por experto 📄](../clases/29/29-22.md)** — Presenta estas formas de apoyar la solución de un conflicto con una opinión neutral. Se explican sus ventajas y límites.  
-  <sub>[← 29-21](#clase-29-21) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-23 →](#clase-29-23)</sub>
-<a id="clase-29-23"></a>
-- **29-23 · [Minijuicio extrajudicial (mini-trial) y procesos de información estructurada 📄](../clases/29/29-23.md)** — Presenta este mecanismo para exponer la posición de las partes ante personas con poder de decisión. Se verifica su uso en la fuente especializada.  
-  <sub>[← 29-22](#clase-29-22) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-24 →](#clase-29-24)</sub>
-<a id="clase-29-24"></a>
-- **29-24 · [Reunión privada en la mediación (caucus) y participación de abogados 📄](../clases/29/29-24.md)** — Explica para qué se usan las reuniones privadas con cada parte (caucus) y qué papel pueden tener los abogados en una mediación, con sus ventajas y riesgos.  
-  <sub>[← 29-23](#clase-29-23) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-25 →](#clase-29-25)</sub>
-<a id="clase-29-25"></a>
-- **29-25 · [Negociación de indemnizaciones y reclamaciones por daños 📄](../clases/29/29-25.md)** — Enseña cómo se prepara y se conduce una negociación para reparar un daño: cómo calcular el perjuicio, qué prueba lo respalda y cuándo conviene transar, con casos FICTICIOS.  
-  <sub>[← 29-24](#clase-29-24) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-26 →](#clase-29-26)</sub>
-<a id="clase-29-26"></a>
-- **29-26 · [Justicia restaurativa y conferencia restaurativa 📄](../clases/29/29-26.md)** — Presenta el enfoque que busca reparar el daño y la relación entre las personas y cómo se organiza una conferencia restaurativa; los programas vigentes se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 29-25](#clase-29-25) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-27 →](#clase-29-27)</sub>
-<a id="clase-29-27"></a>
-- **29-27 · [Negociación asistida y facilitación de conversaciones difíciles 📄](../clases/29/29-27.md)** — Enseña técnicas para facilitar la comunicación cuando las partes no logran hablar por sí solas, como escuchar, reformular y reducir la tensión, con simulaciones FICTICIAS.  
-  <sub>[← 29-26](#clase-29-26) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-28 →](#clase-29-28)</sub>
-<a id="clase-29-28"></a>
-- **29-28 · [Negociación multipartita y construcción de coaliciones 📄](../clases/29/29-28.md)** — Explica cómo cambia la negociación cuando intervienen más de dos partes y cómo se forman alianzas, y qué riesgos y límites éticos tiene hacerlo.  
-  <sub>[← 29-27](#clase-29-27) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-29 →](#clase-29-29)</sub>
-<a id="clase-29-29"></a>
-- **29-29 · [Negociación posterior al juicio: cumplimiento, pagos y acuerdos de ejecución 📄](../clases/29/29-29.md)** — Enseña cómo se acuerdan pagos y formas de cumplir lo debido después de una sentencia, y cómo dejar ese acuerdo por escrito y verificable.  
-  <sub>[← 29-28](#clase-29-28) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-30 →](#clase-29-30)</sub>
-<a id="clase-29-30"></a>
-- **29-30 · [Métodos alternativos de resolución de conflictos: panorama y selección del mecanismo 📄](../clases/29/29-30.md)** — Presenta los distintos mecanismos y criterios para elegir cuál usar. Sirve como guía final del módulo.  
-  <sub>[← 29-29](#clase-29-29) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-31 →](#clase-29-31)</sub>
-<a id="clase-29-31"></a>
-- **29-31 · [Resolución de conflictos en línea (ODR): plataformas, garantías y límites 📄](../clases/29/29-31.md)** — Explica cómo se resuelven conflictos por plataformas digitales y qué garantías deben tener. Se discuten sus límites.  
-  <sub>[← 29-30](#clase-29-30) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-32 →](#clase-29-32)</sub>
-<a id="clase-29-32"></a>
-- **29-32 · [Mecanismos híbridos: Med-Arb y Arb-Med 📄](../clases/29/29-32.md)** — Presenta combinaciones de mediación y arbitraje y cuándo conviene cada una. Se estudian sus riesgos.  
-  <sub>[← 29-31](#clase-29-31) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-33 →](#clase-29-33)</sub>
-<a id="clase-29-33"></a>
-- **29-33 · [Sesiones de mediación familiar y acuerdo parental: preparación del abogado y del cliente 📄](../clases/29/29-33.md)** — Enseña a preparar una sesión de mediación familiar y a revisar un acuerdo parental sobre cuidado, relación directa y regular y alimentos, para que sea claro y cumplible. Es una clase de práctica con casos FICTICIOS, no de asesoría.  
-  <sub>[← 29-32](#clase-29-32) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-34 →](#clase-29-34)</sub>
-<a id="clase-29-34"></a>
-- **29-34 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/29/29-34.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 29-33](#clase-29-33) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-35 →](#clase-29-35)</sub>
-<a id="clase-29-35"></a>
-- **29-35 · [Evaluación aplicada 📄](../clases/29/29-35.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 29-34](#clase-29-34) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-36 →](#clase-29-36)</sub>
-<a id="clase-29-36"></a>
-- **29-36 · [Integración y control de vigencia 📄](../clases/29/29-36.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 29-35](#clase-29-35) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [30-01 →](modulo-30.md#clase-30-01)</sub>
+- **29-19 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 29-18](#clase-29-18) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [30-01 →](modulo-30.md#clase-30-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Autocomposición y heterocomposición
+### Jurisdicción
 
-En la primera, las partes resuelven por sí mismas; en la segunda, un tercero decide. Como arreglar una disputa conversando versus pedir a un juez que la zanje.
+Poder y deber de resolver conflictos con efecto de cosa juzgada. Si Berta demanda a Nelson (FICTICIOS), un tribunal debe responder.
 
-### Mediación
+### Competencia
 
-Un tercero imparcial ayuda a las partes a encontrar su propia solución, sin imponerla. Exige voluntad de dialogar y confidencialidad.
+Porción de jurisdicción que corresponde a cada tribunal.
 
-### Arbitraje
+### Grado o instancia
 
-Las partes entregan a un árbitro la decisión del conflicto, por acuerdo previo. El laudo tiene efecto obligatorio, con las vías de revisión que la ley admita.
+Indica qué tribunal revisa lo resuelto por otro.
 
-### Transacción
+### Subrogación
 
-Es el acuerdo en que las partes ponen fin a un conflicto o evitan uno futuro, haciéndose concesiones recíprocas.
+Reemplazo automático de un juez impedido según un orden legal.
 
-### Negociación basada en intereses
+### Equivalente jurisdiccional
 
-Se trabaja sobre lo que las partes realmente necesitan, no solo sobre lo que piden. Permite soluciones que beneficien a ambos.
+Forma de cerrar el conflicto sin sentencia, con efectos que la ley reconoce.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Pensar que mediar es renunciar a derechos | Se pueden proteger los derechos y aun así acordar de forma flexible. |
-| Creer que todo conflicto es mediable | Hay materias en que no procede o requiere condiciones. |
-| Confundir mediador con árbitro | El mediador facilita; el árbitro decide. |
-| Ignorar la confidencialidad | Es un elemento central de la mediación y debe cuidarse. |
-| Negociar sin prepararse | Conviene conocer los intereses, alternativas y límites antes de sentarse. |
-| Afirmar los efectos de un acuerdo sin verificar | Se confirman en la fuente oficial. |
+| Confundir jurisdicción con competencia | Todos los tribunales tienen jurisdicción; la competencia la reparte. |
+| Elegir el tribunal por cercanía | Se determina con las reglas de competencia. |
+| Tratar un auto acordado como ley | Tiene otro origen, rango y control. |
+| Olvidar la ley nueva sobre juicios en curso | Revisa siempre las disposiciones transitorias. |
+| Citar integración de salas de memoria | La composición se verifica en la fuente oficial. |
+| Mezclar incompetencia e inhabilidad del juez | Una mira al tribunal; la otra a la persona que juzga. |
 
 ## ✅ Al terminar podrás
 
-- Distinguirás autocomposición y heterocomposición y escogerás la vía adecuada.
-- Explicarás la conciliación y la mediación en distintos ámbitos.
-- Describirás la cláusula compromisoria y el procedimiento arbitral.
-- Entenderás el arbitraje comercial internacional.
-- Prepararás una negociación basada en intereses.
-- Redactarás un esquema de acuerdo de transacción o mediación.
+- Explicarás con tus palabras y con un ejemplo el tema «Bases de la organización de los tribunales».
+- Explicarás con tus palabras y con un ejemplo el tema «Momentos y límites de la jurisdicción».
+- Explicarás con tus palabras y con un ejemplo el tema «Reglas generales de la competencia».
+- Identificarás la fuente vigente y la autoridad que decide en cada materia del módulo.
+- Resolverás un caso FICTICIO señalando hechos, regla, contraargumento y duda pendiente.
+- Distinguirás norma vigente, doctrina, jurisprudencia y propuesta en discusión.
 
 ## 📚 Cómo estudiar el módulo
 
-Sigue un caso FICTICIO a lo largo del módulo: dos socios inventados disputan una deuda. Primero lo ves en juicio, luego en conciliación, en mediación, en arbitraje y en una negociación directa. Anota ventajas, costos y riesgos de cada vía.
+Haz una ficha por clase con cinco entradas: concepto, fuente, ejemplo propio, objeción y duda. Al terminar cada tres clases, une las fichas en un esquema.
 
-Practica roles con compañeros: uno hace de mediador, otros dos de partes con intereses diferentes. Luego redacta el acuerdo. Usa el laboratorio para guiones y la evaluación de cierre para comprobar que distingues las vías. Verifica normas y reglas de efecto en la fuente oficial, con fecha de consulta.
+Deja el caso final para cuando puedas explicar el esquema sin mirarlo; después compara tu solución con la fuente oficial y corrige.
 
 ## 🏛️ Fuentes del módulo
 
@@ -215,11 +164,10 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Poder Judicial de Chile](https://www.pjud.cl) | Conciliación y funcionamiento de los tribunales civiles. |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Mediación familiar y política de justicia. |
-| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Normas sobre mediación, arbitraje y transacción. |
-| [Comisión de las Naciones Unidas para el Derecho Mercantil Internacional](https://uncitral.un.org) | Material internacional sobre arbitraje comercial. |
-| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Mediación y resolución de conflictos de consumo. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Texto vigente, versiones e historia de la ley para toda norma del módulo. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Organización de tribunales, auto acordados y jurisprudencia. |
+| [Tribunal Constitucional de Chile](https://www.tcchile.cl) | Sentencias sobre la materia, citadas con rol y fecha verificados. |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Catálogo y estudios para ubicar doctrina e informes; cada documento se cita con autor y fecha. |
 
 ## 🔗 Dónde encaja
 
@@ -227,8 +175,8 @@ Este módulo pertenece al [bloque C](../bloques/C/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 20 · Obligaciones](modulo-20.md)
-- [Módulo 27 · Procesal civil: teoría general y juicio ordinario](modulo-27.md)
+- [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)
+- [Módulo 11 · Teoría de la Constitución y bases de la institucionalidad](modulo-11.md)
 
 ## 📚 Clases
 
@@ -236,160 +184,44 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 29-01 | [Autocomposición y heterocomposición](../clases/29/29-01.md) | contenido | borrador |
-| 29-02 | [Negociación colaborativa](../clases/29/29-02.md) | contenido | borrador |
-| 29-03 | [Conciliación judicial](../clases/29/29-03.md) | contenido | borrador |
-| 29-04 | [Justicia vecinal y solución de conflictos comunitarios](../clases/29/29-04.md) | contenido | borrador |
-| 29-05 | [Mediación: principios y rol del mediador](../clases/29/29-05.md) | contenido | borrador |
-| 29-06 | [Mediación familiar](../clases/29/29-06.md) | contenido | borrador |
-| 29-07 | [Mediación en salud y consumo](../clases/29/29-07.md) | contenido | borrador |
-| 29-08 | [Arbitraje: concepto y clases](../clases/29/29-08.md) | contenido | borrador |
-| 29-09 | [Cláusula compromisoria y compromiso](../clases/29/29-09.md) | contenido | borrador |
-| 29-10 | [Árbitro de derecho, arbitrador y mixto](../clases/29/29-10.md) | contenido | borrador |
-| 29-11 | [Procedimiento arbitral](../clases/29/29-11.md) | contenido | borrador |
-| 29-12 | [Recursos y cumplimiento del laudo](../clases/29/29-12.md) | contenido | borrador |
-| 29-13 | [Arbitraje comercial internacional](../clases/29/29-13.md) | contenido | borrador |
-| 29-14 | [Negociación directa y extrajudicial: preparación, fases y cierre](../clases/29/29-14.md) | contenido | borrador |
-| 29-15 | [Transacción judicial y extrajudicial: homologación y efectos procesales](../clases/29/29-15.md) | contenido | borrador |
-| 29-16 | [Negociación prejudicial y precontenciosa: requerimientos, cartas y propuestas de arreglo](../clases/29/29-16.md) | contenido | borrador |
-| 29-17 | [Mediación prejudicial y mediación privada: modalidades e instituciones](../clases/29/29-17.md) | contenido | borrador |
-| 29-18 | [Conciliación extrajudicial y conciliación en materias especiales](../clases/29/29-18.md) | contenido | borrador |
-| 29-19 | [Mediación comercial y negociación de disputas empresariales](../clases/29/29-19.md) | contenido | borrador |
-| 29-20 | [Audiencia arbitral: prueba, alegatos y laudo en la práctica](../clases/29/29-20.md) | contenido | borrador |
-| 29-21 | [Conferencia previa al arbitraje y organización del procedimiento arbitral](../clases/29/29-21.md) | contenido | borrador |
-| 29-22 | [Evaluación neutral temprana y determinación por experto](../clases/29/29-22.md) | contenido | borrador |
-| 29-23 | [Minijuicio extrajudicial (mini-trial) y procesos de información estructurada](../clases/29/29-23.md) | contenido | borrador |
-| 29-24 | [Reunión privada en la mediación (caucus) y participación de abogados](../clases/29/29-24.md) | contenido | borrador |
-| 29-25 | [Negociación de indemnizaciones y reclamaciones por daños](../clases/29/29-25.md) | contenido | borrador |
-| 29-26 | [Justicia restaurativa y conferencia restaurativa](../clases/29/29-26.md) | contenido | borrador |
-| 29-27 | [Negociación asistida y facilitación de conversaciones difíciles](../clases/29/29-27.md) | contenido | borrador |
-| 29-28 | [Negociación multipartita y construcción de coaliciones](../clases/29/29-28.md) | contenido | borrador |
-| 29-29 | [Negociación posterior al juicio: cumplimiento, pagos y acuerdos de ejecución](../clases/29/29-29.md) | contenido | borrador |
-| 29-30 | [Métodos alternativos de resolución de conflictos: panorama y selección del mecanismo](../clases/29/29-30.md) | contenido | borrador |
-| 29-31 | [Resolución de conflictos en línea (ODR): plataformas, garantías y límites](../clases/29/29-31.md) | contenido | borrador |
-| 29-32 | [Mecanismos híbridos: Med-Arb y Arb-Med](../clases/29/29-32.md) | contenido | borrador |
-| 29-33 | [Sesiones de mediación familiar y acuerdo parental: preparación del abogado y del cliente](../clases/29/29-33.md) | contenido | borrador |
-| 29-34 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/29/29-34.md) | cierre | borrador |
-| 29-35 | [Evaluación aplicada](../clases/29/29-35.md) | cierre | borrador |
-| 29-36 | [Integración y control de vigencia](../clases/29/29-36.md) | cierre | borrador |
+| 29-01 | Ley procesal: efectos en el tiempo y en el espacio | contenido | planificada |
+| 29-02 | Bases de la organización de los tribunales | contenido | planificada |
+| 29-03 | Momentos y límites de la jurisdicción | contenido | planificada |
+| 29-04 | Equivalentes jurisdiccionales | contenido | planificada |
+| 29-05 | Clasificación de los tribunales | contenido | planificada |
+| 29-06 | Juzgados de letras y tribunales especializados | contenido | planificada |
+| 29-07 | Cortes de Apelaciones: integración, salas y pleno | contenido | planificada |
+| 29-08 | Corte Suprema: integración, salas y superintendencia | contenido | planificada |
+| 29-09 | Reglas generales de la competencia | contenido | planificada |
+| 29-10 | Distribución de causas y turno | contenido | planificada |
+| 29-11 | Subrogación, integración y suplencia de jueces | contenido | planificada |
+| 29-12 | Auto acordados y su control | contenido | planificada |
+| 29-13 | Presupuestos procesales | contenido | planificada |
+| 29-14 | Gobierno judicial y jurisdicción disciplinaria | contenido | planificada |
+| 29-15 | Auxiliares de la administración de justicia en el proceso | contenido | planificada |
+| 29-16 | Determinación del tribunal competente en un caso | contenido | planificada |
+| 29-17 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 29-18 | Evaluación aplicada | cierre | planificada |
+| 29-19 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-99 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+4 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
 
-- **[aceleración](../../docs/glosarios/letra-a.md):** Si dejas de pagar, se puede cobrar de una vez todo lo que falta.
-- **[acta de mediación](../../docs/glosarios/letra-a.md):** Documento que deja constancia del resultado de la mediación.
-- **[actuario](../../docs/glosarios/letra-a.md):** Quien da fe de lo actuado en un juicio cuando no hay ministro de fe.
-- **[acuerdo de arbitraje](../../docs/glosarios/letra-a.md):** El pacto de resolver una disputa con árbitros y no con jueces.
-- **[arbitrabilidad](../../docs/glosarios/letra-a.md):** Si un asunto puede o no resolverse por árbitros.
-- **[arbitraje](../../docs/glosarios/letra-a.md):** Juicio resuelto por un árbitro y no por un juez.
-- **[arbitraje forzoso](../../docs/glosarios/letra-a.md):** Asuntos que la ley obliga a llevar ante un árbitro.
-- **[arbitraje voluntario](../../docs/glosarios/letra-a.md):** Ir a árbitro porque las partes así lo acordaron.
-- **[árbitro](../../docs/glosarios/letra-a.md):** Persona elegida para resolver un conflicto.
-- **[árbitro arbitrador](../../docs/glosarios/letra-a.md):** Árbitro que falla según su prudencia y equidad.
-- **[árbitro de derecho](../../docs/glosarios/letra-a.md):** Árbitro que falla aplicando la ley.
-- **[árbitro mixto](../../docs/glosarios/letra-a.md):** Árbitro que sigue la ley en el procedimiento y la equidad en el fondo.
-- **[Arb-Med](../../docs/glosarios/letra-a.md):** Se arbitra, se guarda la decisión y después se media.
-- **[audiencia de conciliación](../../docs/glosarios/letra-a.md):** Audiencia donde el juez propone un acuerdo.
-- **[autocomposición](../../docs/glosarios/letra-a.md):** Solución del conflicto por las propias partes.
-- **[avenimiento](../../docs/glosarios/letra-a.md):** Acuerdo al que llegan las partes para terminar un conflicto, que el tribunal aprueba.
-- **[bifurcación](../../docs/glosarios/letra-b.md):** Resolver primero una cuestión y dejar lo demás para después.
-- **[calendario procesal](../../docs/glosarios/letra-c.md):** Fechas fijadas para cada etapa del juicio o arbitraje.
-- **[carta de pago](../../docs/glosarios/letra-c.md):** Papel en que el acreedor declara que recibió el pago.
-- **[caucus](../../docs/glosarios/letra-c.md):** Reunión privada del mediador con una sola de las partes.
-- **[cita desplazada](../../docs/glosarios/letra-c.md):** Cita que existe pero no dice lo que se le atribuye. También llamada atribución errónea.
-- **[cláusula compromisoria](../../docs/glosarios/letra-c.md):** Cláusula del contrato que somete futuros conflictos a arbitraje.
-- **[cláusula escalonada](../../docs/glosarios/letra-c.md):** Pacto de intentar negociar o mediar antes de arbitrar o demandar.
-- **[cláusula patológica](../../docs/glosarios/letra-c.md):** Cláusula de arbitraje mal escrita que no permite ponerlo en marcha.
-- **[coalición](../../docs/glosarios/letra-c.md):** Algunos se juntan para pesar más frente a los demás.
-- **[coalición bloqueadora](../../docs/glosarios/letra-c.md):** Grupo que puede impedir que se decida.
-- **[coalición ganadora](../../docs/glosarios/letra-c.md):** Grupo que suma lo necesario para decidir.
-- **[compromisario](../../docs/glosarios/letra-c.md):** El árbitro a quien se le encargó el asunto.
-- **[compromiso arbitral](../../docs/glosarios/letra-c.md):** Acuerdo para someter un conflicto concreto a arbitraje.
-- **[comunicación asincrónica](../../docs/glosarios/letra-c.md):** Cada uno responde cuando puede, no al mismo tiempo.
-- **[conciliación](../../docs/glosarios/letra-c.md):** Acuerdo entre las partes propuesto con ayuda del juez.
-- **[condominio](../../docs/glosarios/letra-c.md):** Edificio o terreno con partes privadas y otras comunes a todos.
-- **[conferencia de organización](../../docs/glosarios/letra-c.md):** Primera reunión para acordar cómo se llevará el arbitraje.
-- **[conferencia restaurativa](../../docs/glosarios/letra-c.md):** Reunión preparada entre el afectado, el responsable y sus apoyos.
-- **[confidencialidad](../../docs/glosarios/letra-c.md):** Lo que se dice o conoce en el proceso no se cuenta afuera.
-- **[conflicto](../../docs/glosarios/letra-c.md):** Choque entre personas que quieren cosas que parecen incompatibles.
-- **[convenio de pago](../../docs/glosarios/letra-c.md):** Acuerdo sobre cómo y cuándo se pagará una deuda.
-- **[criterio objetivo](../../docs/glosarios/letra-c.md):** Una referencia externa que no depende de lo que quiera cada parte.
-- **[determinación por experto](../../docs/glosarios/letra-d.md):** Un especialista resuelve un punto técnico concreto.
-- **[disputa comercial](../../docs/glosarios/letra-d.md):** Conflicto que surge de un negocio entre empresas o comerciantes.
-- **[efecto erga omnes](../../docs/glosarios/letra-e.md):** Que vale para todos, no solo para quienes participaron.
-- **[escalada del conflicto](../../docs/glosarios/letra-e.md):** La pelea va subiendo de tono y se vuelve más rígida.
-- **[espera](../../docs/glosarios/letra-e.md):** Más plazo que el acreedor concede para pagar.
-- **[etapa prejudicial](../../docs/glosarios/letra-e.md):** Todo lo que pasa antes de presentar la demanda.
-- **[evaluación neutral temprana](../../docs/glosarios/letra-e.md):** Un tercero opina al inicio sobre qué tan fuerte es cada caso.
-- **[ex aequo et bono](../../docs/glosarios/letra-e.md):** Decidir según lo que parece justo, sin atarse a reglas estrictas.
-- **[exceso de confianza](../../docs/glosarios/letra-e.md):** Creer que se sabe o se acierta más de lo real.
-- **[hallazgo conjunto de hechos](../../docs/glosarios/letra-h.md):** Las partes investigan juntas lo que se discute.
-- **[heterocomposición](../../docs/glosarios/letra-h.md):** Solución del conflicto por un tercero que decide.
-- **[homologación](../../docs/glosarios/letra-h.md):** Una autoridad revisa un acuerdo y lo aprueba para darle más fuerza.
-- **[imparcialidad](../../docs/glosarios/letra-i.md):** Quien media o decide no favorece a ninguna parte.
-- **[instrucción inyectada](../../docs/glosarios/letra-i.md):** Texto escondido en un documento para manejar a una herramienta de IA.
-- **[interés colectivo](../../docs/glosarios/letra-i.md):** Lo que afecta a un grupo identificable unido por un mismo vínculo.
-- **[interfaz persuasiva](../../docs/glosarios/letra-i.md):** Pantalla diseñada para empujarte a decidir algo.
-- **[justicia restaurativa](../../docs/glosarios/letra-j.md):** Enfoque que busca reparar el daño con quienes lo sufrieron y causaron.
-- **[justicia vecinal](../../docs/glosarios/letra-j.md):** Solución de conflictos de la comunidad por medios cercanos.
-- **[Kompetenz-kompetenz](../../docs/glosarios/letra-k.md):** El árbitro puede decidir si le toca o no conocer el caso.
-- **[laudo](../../docs/glosarios/letra-l.md):** Sentencia que dicta el árbitro.
-- **[laudo arbitral](../../docs/glosarios/letra-l.md):** La decisión final que dicta un árbitro.
-- **[laudo en términos convenidos](../../docs/glosarios/letra-l.md):** El acuerdo de las partes convertido en laudo.
-- **[laudo motivado](../../docs/glosarios/letra-l.md):** Decisión arbitral que explica por qué se resolvió así.
-- **[libre administrador](../../docs/glosarios/letra-l.md):** Persona que puede disponer de sus bienes por sí sola.
-- **[litigio](../../docs/glosarios/letra-l.md):** Pelea que ya se está discutiendo ante un juez u otro que decide.
-- **[materia indisponible](../../docs/glosarios/letra-m.md):** Aquello que las partes no pueden negociar libremente.
-- **[Med-Arb](../../docs/glosarios/letra-m.md):** Primero se media y, si no hay acuerdo, se arbitra.
-- **[mediación familiar](../../docs/glosarios/letra-m.md):** Proceso en que un tercero ayuda a la familia a llegar a acuerdos.
-- **[mediación obligatoria](../../docs/glosarios/letra-m.md):** Mediación que la ley exige intentar antes de poder demandar.
-- **[mediación prejudicial](../../docs/glosarios/letra-m.md):** Intento de acordar con un tercero antes de demandar.
-- **[mediación previa familiar](../../docs/glosarios/letra-m.md):** Intento obligatorio de acuerdo antes de ir a juicio en ciertas causas de familia.
-- **[mediador](../../docs/glosarios/letra-m.md):** Tercero imparcial que ayuda a las partes a conversar.
-- **[minijuicio](../../docs/glosarios/letra-m.md):** Cada lado muestra su caso en corto a sus jefes para que negocien.
-- **[negociación](../../docs/glosarios/letra-n.md):** Conversación directa entre las partes para llegar a un acuerdo.
-- **[negociación automatizada](../../docs/glosarios/letra-n.md):** El programa cruza las ofertas sin que intervenga una persona.
-- **[negociación multipartita](../../docs/glosarios/letra-n.md):** Negociación con tres o más lados que deciden.
-- **[neutralidad](../../docs/glosarios/letra-n.md):** El tercero no impone su idea sobre cuál es el resultado correcto.
-- **[ODR (resolución de disputas en línea)](../../docs/glosarios/letra-o.md):** Arreglar conflictos por internet.
-- **[orden procesal](../../docs/glosarios/letra-o.md):** Resolución del árbitro que fija cómo sigue el procedimiento.
-- **[partidor](../../docs/glosarios/letra-p.md):** Árbitro que divide los bienes de la herencia.
-- **[pendiente declarado](../../docs/glosarios/letra-p.md):** Dato que se reconoce abiertamente como no verificado.
-- **[petición de nulidad](../../docs/glosarios/letra-p.md):** Forma de pedir que se anule un laudo internacional.
-- **[poder para transigir](../../docs/glosarios/letra-p.md):** Autorización expresa para cerrar un acuerdo en nombre de otro.
-- **[provisión de fondos](../../docs/glosarios/letra-p.md):** Plata que se adelanta para gastos y honorarios.
-- **[prueba de realidad](../../docs/glosarios/letra-p.md):** Preguntas para que alguien mire con calma sus riesgos.
-- **[punto de retiro](../../docs/glosarios/letra-p.md):** El peor acuerdo que todavía aceptarías antes de levantarte de la mesa.
-- **[reformulación](../../docs/glosarios/letra-r.md):** Repetir con otras palabras lo que alguien dijo, sin cambiar el sentido.
-- **[renuncia a objetar](../../docs/glosarios/letra-r.md):** Si no reclamas a tiempo, pierdes el derecho a hacerlo.
-- **[reparación simbólica](../../docs/glosarios/letra-r.md):** Un gesto que no es dinero pero importa al afectado, como una disculpa.
-- **[revelación del árbitro](../../docs/glosarios/letra-r.md):** El árbitro cuenta todo lo que podría hacer dudar de su imparcialidad.
-- **[sala de datos](../../docs/glosarios/letra-s.md):** Lugar ordenado y controlado donde se comparten documentos.
-- **[Sello SERNAC](../../docs/glosarios/letra-s.md):** Distintivo para contratos que cumplen ciertas exigencias del consumidor.
-- **[separabilidad de la cláusula arbitral](../../docs/glosarios/letra-s.md):** La cláusula de arbitraje sobrevive aunque se discuta el resto del contrato.
-- **[sin reconocer derecho](../../docs/glosarios/letra-s.md):** Frase para ofrecer algo sin admitir que el otro tiene razón.
-- **[tercero en discordia](../../docs/glosarios/letra-t.md):** Árbitro que desempata cuando los otros no se ponen de acuerdo.
-- **[unidad vecinal](../../docs/glosarios/letra-u.md):** El territorio en que se organiza una junta de vecinos.
-- **[valor esperado](../../docs/glosarios/letra-v.md):** Cada resultado posible pesado según qué tan probable es.
-- **[valor presente](../../docs/glosarios/letra-v.md):** Cuánto vale hoy una plata que se recibirá más adelante.
-- **[vía previa](../../docs/glosarios/letra-v.md):** Trámite que hay que cumplir antes de poder demandar.
-- **[voluntariedad](../../docs/glosarios/letra-v.md):** Nadie está obligado a seguir ni a firmar si no quiere.
-- **[zona de acuerdo](../../docs/glosarios/letra-z.md):** Margen en que lo que uno acepta y lo que acepta el otro se cruzan.
+- **[presupuestos procesales](../../docs/glosarios/letra-p.md):** Requisitos para que un proceso sea válido.
+- **[prevención](../../docs/glosarios/letra-p.md):** El primer tribunal que conoce excluye a los demás competentes.
+- **[radicación](../../docs/glosarios/letra-r.md):** Una vez fijado el tribunal, no cambia por hechos posteriores.
+- **[subrogación de jueces](../../docs/glosarios/letra-s.md):** Reemplazo de un juez que no puede conocer.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 29-34. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 29-35, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 29-17. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 29-18, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Civil](../../rutas/civil.md)
-- [Familia](../../rutas/familia.md)
-- [Árbitro y mediador](../../rutas/arbitro-mediador.md)
-- [Fiscalizador y conciliador laboral](../../rutas/inspector-del-trabajo.md)
-- [Comunicación y persuasión jurídica](../../rutas/comunicacion-persuasion.md)
+- Ninguna ruta lo incluye todavía.
 
 ## ✅ Antes de dar por estudiada una clase
 

@@ -1,89 +1,84 @@
 {
- "de_que_trata": "Este módulo explica qué es una Constitución y por qué es la norma que sostiene todas las demás. Parte con el concepto y las clases de Constitución (escrita o no, rígida o flexible, y sus contenidos típicos) y con la idea de supremacía constitucional y fuerza normativa: la Constitución no es una declaración de buenas intenciones, es una norma que obliga.\n\nDespués revisa el proceso constituyente reciente y sus lecciones, tratado con cautela y sin tomar partido, para entender qué se discutió y qué dejó como aprendizaje. Con ese contexto se entra a las bases de la institucionalidad: los principios que organizan al Estado de Chile, la dignidad de la persona y el servicio del Estado a ella, la forma de Estado unitario y la descentralización.\n\nEl módulo cierra con la nacionalidad y la ciudadanía: cómo se adquiere y se pierde, y qué derechos políticos conlleva. Le sirve a quien quiere comprender el marco general antes de estudiar derechos, tribunales o administración, y a quien debe leer una norma constitucional con rigor, sin confundir lo que dice con lo que se comenta en la prensa.",
- "por_que_aqui": "Se coloca al comienzo del bloque de Derecho público porque casi todo lo que sigue cuelga de este módulo. Necesita lo visto en Introducción al Derecho (fuentes y jerarquía) e Historia del Derecho (historia constitucional) para entender por qué la Constitución ocupa la cima.\n\nHabilita de manera directa a Derechos fundamentales y garantías constitucionales, a Justicia constitucional y Tribunal Constitucional, y a Orgánica del Estado, poderes, Congreso y proceso legislativo. Sin las bases institucionales ni la idea de supremacía, esos módulos serían un catálogo de reglas sin hilo conductor.",
- "antes_de_empezar": "No se exige conocimiento previo de política. Conviene separar con cuidado el estudio jurídico de las preferencias políticas: el módulo explica cómo funciona la institucionalidad, no qué sería mejor. Cuando se mencione el proceso constituyente reciente, se trata de forma descriptiva y con fuentes oficiales.\n\nLee las normas constitucionales en su texto vigente y anota la fecha de consulta; el módulo no las cita de memoria. Ten a mano la jerarquía de fuentes del primer módulo y un cuaderno para esquematizar quién hace qué en el Estado.",
+ "de_que_trata": "Las ideas que la Constitución da por sabidas: Estado, soberanía, legitimidad, representación, formas de Estado y regímenes de gobierno.\n\nEl recorrido tiene 12 clases de contenido. Empieza por «Política, poder y autoridad», sigue con «El Estado: origen, elementos y fines» y «Soberanía y sus límites», y termina en «Análisis de una crisis institucional», donde todo se usa sobre un caso inventado. En cada clase se pregunta qué problema resuelve la institución, cuál es su fuente vigente, quién decide, qué puede discutir cada parte y qué no está resuelto.\n\nNinguna fecha, plazo, cifra ni artículo se afirma en esta guía: se verifican en la fuente oficial al redactar cada clase.",
+ "por_que_aqui": "Sus prerrequisitos son los módulos 01, 02: entregan el vocabulario y las instituciones que aquí se dan por conocidas. El objetivo es explicar qué es el Estado, cómo se legitima y organiza el poder y qué distingue a los regímenes políticos.\n\nPrepara los módulos que lo siguen en el bloque B, que vuelven sobre estas nociones con casos más especializados, y sirve de repaso a quien se prepara para una evaluación de grado.",
+ "antes_de_empezar": "Ten a mano la base oficial de normas y un cuaderno de fichas. Si una expresión de los módulos previos no te resulta clara, repásala en el glosario antes de avanzar.\n\nHay dos precauciones: distinguir siempre entre lo que dice la norma vigente, lo que sostiene la doctrina y lo que han resuelto los tribunales; y anotar la fecha de consulta de todo lo que uses.",
  "conceptos_clave": [
   {
-   "titulo": "Supremacía constitucional",
-   "texto": "Significa que ninguna norma, ley o acto del Estado puede contradecir la Constitución. Es como la regla principal de un juego FICTICIO: todas las demás reglas deben ajustarse a ella."
+   "titulo": "Estado y gobierno",
+   "texto": "El Estado es la organización permanente; el gobierno, quien la conduce por un tiempo. Cambia el gobierno de la República FICTICIA de Arauma y el Estado sigue obligado por sus tratados."
   },
   {
-   "titulo": "Fuerza normativa",
-   "texto": "La Constitución obliga por sí misma, no depende de una ley que la desarrolle. Sus mandatos pueden invocarse y exigirse ante los tribunales según los mecanismos que ella establece."
+   "titulo": "Legitimidad",
+   "texto": "Es la razón por la que el poder se considera aceptable. No es lo mismo que legalidad: una orden puede cumplir las formas y aun así discutirse su legitimidad."
   },
   {
-   "titulo": "Bases de la institucionalidad",
-   "texto": "Son los principios iniciales del orden estatal: la dignidad de la persona, el servicio del Estado a ella, la familia como núcleo, la soberanía y la legalidad. Funcionan como cimientos para interpretar el resto."
+   "titulo": "Régimen de gobierno",
+   "texto": "Describe cómo se reparten las funciones entre quien gobierna y quien legisla, y qué pasa cuando chocan."
   },
   {
-   "titulo": "Estado unitario y descentralización",
-   "texto": "En un Estado unitario hay un solo centro de poder político, pero puede traspasar funciones a regiones y municipios. Piensa en una empresa FICTICIA con sucursales que deciden ciertas cosas, pero bajo una misma dirección."
+   "titulo": "Representación",
+   "texto": "Quien representa decide por otros con un mandato que se renueva en elecciones."
   },
   {
-   "titulo": "Nacionalidad y ciudadanía",
-   "texto": "La nacionalidad es el vínculo jurídico con el Estado; la ciudadanía es la capacidad de ejercer derechos políticos. No son lo mismo, y pueden adquirirse y perderse por causas distintas."
+   "titulo": "Frenos y contrapesos",
+   "texto": "Cada poder necesita controles externos; sin ellos la división de funciones es solo nominal."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Pensar que la Constitución es solo política",
-   "correccion": "Es una norma jurídica con fuerza obligatoria que se aplica en tribunales."
+   "error": "Confundir Estado con Gobierno",
+   "correccion": "El gobierno pasa; el Estado y sus obligaciones permanecen."
   },
   {
-   "error": "Confundir nacionalidad con ciudadanía",
-   "correccion": "La primera es el vínculo con el Estado; la segunda habilita para votar y ser elegido. Se rigen por reglas distintas."
+   "error": "Tratar una ideología como un insulto",
+   "correccion": "Primero se expone con fidelidad y después se critica."
   },
   {
-   "error": "Creer que Estado unitario es lo mismo que centralismo total",
-   "correccion": "Un Estado unitario puede descentralizar funciones y recursos; lo que mantiene es una sola soberanía."
+   "error": "Creer que un régimen se define por su nombre",
+   "correccion": "Se define por cómo funcionan sus instituciones."
   },
   {
-   "error": "Opinar sobre el proceso constituyente sin fuentes",
-   "correccion": "Debe estudiarse con documentos oficiales, no con impresiones."
+   "error": "Importar soluciones extranjeras sin contexto",
+   "correccion": "Toda comparación debe declarar diferencias de historia y de sistema."
   },
   {
-   "error": "Leer los principios como simples adornos",
-   "correccion": "Las bases de la institucionalidad orientan la interpretación del resto del texto."
+   "error": "Presentar una opinión política como conclusión jurídica",
+   "correccion": "Separa el argumento normativo de la preferencia personal."
   },
   {
-   "error": "Citar un artículo de memoria",
-   "correccion": "Se verifica en la fuente oficial vigente, con fecha de consulta."
+   "error": "Citar autores de memoria",
+   "correccion": "Cada atribución se verifica en una fuente; si no, PENDIENTE DE VERIFICAR."
   }
  ],
  "al_terminar": [
-  "Definirás Constitución y distinguirás sus clases principales.",
-  "Explicarás la supremacía constitucional y la fuerza normativa con un ejemplo.",
-  "Describirás con neutralidad el proceso constituyente reciente y qué lecciones dejó.",
-  "Identificarás las bases de la institucionalidad y su función interpretativa.",
-  "Distinguirás Estado unitario y descentralización.",
-  "Diferenciarás nacionalidad y ciudadanía y sus formas de adquisición y pérdida."
+  "Explicarás con tus palabras y con un ejemplo el tema «El Estado: origen, elementos y fines».",
+  "Explicarás con tus palabras y con un ejemplo el tema «Soberanía y sus límites».",
+  "Explicarás con tus palabras y con un ejemplo el tema «Representación política y partidos».",
+  "Identificarás la fuente vigente y la autoridad que decide en cada materia del módulo.",
+  "Resolverás un caso FICTICIO señalando hechos, regla, contraargumento y duda pendiente.",
+  "Distinguirás norma vigente, doctrina, jurisprudencia y propuesta en discusión."
  ],
- "como_estudiar": "Haz un esquema de una página con el Estado de Chile: principios, forma de Estado, poderes y nacionalidad. Complétalo clase por clase. Luego lee, en el texto vigente de la Constitución, el capítulo de bases y el de nacionalidad y ciudadanía; subraya los verbos (obliga, garantiza, reconoce) y anota su significado.\n\nPractica con dos ejercicios FICTICIOS: una ley inventada que contradice una regla básica (¿qué ocurre?) y un caso de nacionalidad de una persona imaginaria. Usa el laboratorio para repetirlos y la evaluación de cierre para comprobar que explicas la supremacía y distingues nacionalidad y ciudadanía. Verifica siempre el texto oficial en la Biblioteca del Congreso.",
+ "como_estudiar": "Haz una ficha por clase con cinco entradas: concepto, fuente, ejemplo propio, objeción y duda. Al terminar cada tres clases, une las fichas en un esquema.\n\nDeja el caso final para cuando puedas explicar el esquema sin mirarlo; después compara tu solución con la fuente oficial y corrige.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
-   "descripcion": "Texto vigente de la Constitución y de sus reformas.",
+   "descripcion": "Texto vigente, versiones e historia de la ley para toda norma del módulo.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Senado de la República",
-   "descripcion": "Información oficial del Congreso y de los procesos constitucionales.",
-   "url": "https://www.senado.cl"
-  },
-  {
-   "nombre": "Cámara de Diputadas y Diputados",
-   "descripcion": "Documentos de la Cámara sobre reformas constitucionales.",
-   "url": "https://www.camara.cl"
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Catálogo y estudios para ubicar doctrina e informes; cada documento se cita con autor y fecha.",
+   "url": "https://www.bcn.cl"
   },
   {
    "nombre": "Tribunal Constitucional de Chile",
-   "descripcion": "Jurisprudencia sobre supremacía y fuerza normativa.",
+   "descripcion": "Sentencias sobre la materia, citadas con rol y fecha verificados.",
    "url": "https://www.tcchile.cl"
   },
   {
-   "nombre": "Servicio Electoral",
-   "descripcion": "Información oficial sobre ciudadanía y derechos políticos.",
-   "url": "https://www.servel.cl"
+   "nombre": "Contraloría General de la República",
+   "descripcion": "Dictámenes e informes sobre la actuación de los órganos del Estado.",
+   "url": "https://www.contraloria.cl"
   }
  ]
 }

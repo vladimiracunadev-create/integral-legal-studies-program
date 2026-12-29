@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 78 · Ética y deontología profesional
+# Módulo 78 · Escritura jurídica y técnica legislativa
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,146 +16,161 @@
 
 ![Módulo 78](../../assets/modulos/modulo-78.svg)
 
-**Bloque H · Práctica profesional** · 17 clases (14 de contenido y 3 de cierre) · Clases 78-01–78-17 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 22 clases (19 de contenido y 3 de cierre) · Clases 78-01–78-22 · Jurisdicción principal: Chile
 
 [← Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 79 →](modulo-79.md)
 
 ## 🎯 Objetivo
 
-aplicar los principios éticos y las normas de conducta que rigen el ejercicio de la profesión jurídica.
+redactar textos jurídicos claros, precisos y bien estructurados, desde un escrito judicial hasta un proyecto de ley.
 
 ## 📖 De qué trata
 
-Estudia los deberes del abogado: probidad, lealtad, secreto, conflictos de interés, honorarios, publicidad y responsabilidad. Incluye el uso ético de la inteligencia artificial y los dilemas de la práctica.
+Enseña a escribir como se escribe en el Derecho: con claridad, orden y fundamentos. Recorre la técnica general, los distintos escritos judiciales, los contratos, los dictámenes, la redacción de leyes, la edición y el control de calidad, y el lenguaje claro.
 
-Este módulo trata de las reglas morales y profesionales que guían a quien ejerce el Derecho. Parte por la pregunta de por qué existe una ética profesional, con sus fundamentos filosóficos, y avanza al Código de Ética del Colegio de Abogados, la probidad, la lealtad y la veracidad ante el tribunal. Se detiene en dos deberes que definen la profesión: el secreto profesional y la gestión de conflictos de interés.
+Este módulo enseña a escribir como lo hacen los buenos profesionales del Derecho: con claridad, precisión y orden. Parte por las bases de la escritura jurídica, sus errores frecuentes y la estructura lógica de un texto, y sigue con la forma correcta de citar normas, sentencias y doctrina.
 
-Luego aborda temas prácticos: honorarios y transparencia, publicidad y captación de clientela, responsabilidad disciplinaria, civil y penal del abogado, y dilemas éticos de la práctica. Una parte actual estudia la ética del uso de inteligencia artificial: qué debe declararse, cómo se verifica una cita y qué responsabilidad disciplinaria o civil puede surgir por presentar contenido generado sin control, según las normas vigentes que se verifican en la fuente oficial. También se estudia el comité de ética y el régimen disciplinario interno de un estudio y el delicado límite entre el deber de callar y el deber de informar.
+Luego recorre los escritos que un abogado redacta día a día: demandas y contestaciones, escritos de trámite, recursos con su fundamentación, dictámenes y memorandos, y contratos y cláusulas. Se explica cómo se escribe una sentencia y cómo se motiva una decisión, aunque quien aprende sea abogado y no juez, porque entender la motivación mejora cualquier alegato. Se enseña lenguaje claro para documentos públicos, la técnica legislativa de un proyecto de ley y la edición y el control de calidad de un texto antes de firmarlo.
 
-El módulo no se limita a enumerar reglas: enseña a tomar decisiones ante situaciones ambiguas, con un método de análisis (hechos, deberes en tensión, alternativas, consecuencias, consulta). Quien lo termina sabe qué hacer cuando un cliente pide algo dudoso, cuando hay un conflicto de intereses o cuando una herramienta de IA arroja una cita que no existe.
+Hay clases prácticas sobre listas de verificación, uso de modelos y formularios, qué hacer cuando la norma es oscura o incompleta y cómo escribir en inglés jurídico. Quien termina el módulo debería poder redactar un escrito comprensible para un juez ocupado y un contrato comprensible para un cliente sin formación jurídica, y revisar su propio trabajo con método.
 
 ![Recorrido de las clases del módulo 78](../../assets/modulos/modulo-78-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo sigue al de profesiones jurídicas, que mostró quiénes son los actores, y precede al de gestión del estudio, que organiza el trabajo diario. Va aquí porque cada decisión de gestión, desde cobrar hasta aceptar un cliente, tiene una dimensión ética.
+Es el primer módulo del bloque de práctica profesional. Después de estudiar las materias, aquí se aprende a ponerlas por escrito. Antes de él, el bloque de comparado mostró que cada sistema tiene sus formas; aquí se aprenden las nuestras.
 
-Da por sabidos los roles de jueces, fiscales, defensores y auxiliares, y los principios generales de responsabilidad civil y penal. Se conecta con el bloque penal por los deberes de la defensa y con el de LegalTech por la ética del uso de IA.
+Da por sabidas las nociones básicas de proceso civil, de contratos y de fuentes del Derecho, porque se redacta sobre esas materias. No exige conocimientos de lingüística.
 
-Habilita los módulos de clínica jurídica y de proyecto final, donde los dilemas éticos forman parte de la evaluación, y los de persuasión y comunicación, que ponen el límite de la manipulación. Es un módulo que atraviesa toda la práctica, por eso su lugar es temprano en el bloque.
+Habilita los módulos siguientes de práctica: la oratoria, que lleva a la voz lo que aquí se escribe, la prueba, que exige escritos bien fundados, y la ética y la gestión del estudio, que usan modelos y listas de control. También sirve para los módulos de clínica jurídica y proyecto final, donde se redactarán demandas, recursos y dictámenes completos.
 
 ## 🧰 Antes de empezar
 
-No se necesita formación filosófica. Basta con la disposición a discutir casos incómodos y a aceptar que dos deberes valiosos pueden chocar. Se espera haber visto cómo funciona un estudio y cómo se relaciona un abogado con su cliente.
+Conviene tener a mano un escrito jurídico cualquiera, por ejemplo una demanda ficticia, y leerlo como lector, no como autor. Pregúntate qué entiendes y qué no. No se necesita talento literario; se necesita disciplina y revisión.
 
-Hábitos propios: ante un dilema, escribe qué deberes están en tensión (por ejemplo, confidencialidad y protección de terceros), qué opciones tienes y a quién puedes consultar. Nunca decidas solo un dilema grave si hay un comité o un colega de confianza.
+Hábitos de estudio propios: escribir primero la idea en una oración, luego el esqueleto del texto y por último el desarrollo; leer en voz alta cada párrafo; y revisar una vez más buscando solo errores de citas. Nunca se copia una cláusula o un modelo sin entender para qué sirve cada parte.
 
-Se citan los códigos y las reglas por su nombre; el contenido exacto de deberes, sanciones y procedimientos se verifica en la fuente oficial al desarrollar la clase. Los casos son FICTICIOS y sin datos personales.
+Si se trabaja con una herramienta de IA para redactar, se declara su uso y se verifica cada cita y cada norma en la fuente oficial. La IA nunca es fuente.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-78-01"></a>
-- **78-01 · Fundamentos filosóficos de la ética profesional** — Presenta las ideas filosóficas que sustentan la ética profesional y por qué importa para quien ejerce el Derecho.  
-  <sub>[← 77-25](modulo-77.md#clase-77-25) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [78-02 →](#clase-78-02)</sub>
+- **78-01 · Claridad, precisión y concisión en el lenguaje jurídico** — Explica por qué la claridad, la precisión y la brevedad son virtudes y cómo se logran con frases cortas y palabras exactas.  
+  <sub>[← 77-62](modulo-77.md#clase-77-62) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [78-02 →](#clase-78-02)</sub>
 <a id="clase-78-02"></a>
-- **78-02 · Código de Ética profesional del Colegio de Abogados** — Explica el contenido general del código de ética del colegio profesional y cómo se aplica.  
+- **78-02 · Errores frecuentes de redacción y vicios del lenguaje forense** — Presenta los vicios más comunes del estilo forense, como el exceso de fórmulas, y enseña a corregirlos.  
   <sub>[← 78-01](#clase-78-01) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [78-03 →](#clase-78-03)</sub>
 <a id="clase-78-03"></a>
-- **78-03 · Probidad, lealtad y veracidad ante el tribunal** — Describe los deberes de decir la verdad, actuar con lealtad y comportarse con honestidad ante los tribunales.  
+- **78-03 · Estructura lógica de un texto jurídico** — Enseña a ordenar un texto con introducción, desarrollo y conclusión, y a encadenar argumentos de manera lógica.  
   <sub>[← 78-02](#clase-78-02) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [78-04 →](#clase-78-04)</sub>
 <a id="clase-78-04"></a>
-- **78-04 · Secreto profesional y confidencialidad** — Explica qué se debe mantener reservado y cuáles son las excepciones. Se verifican las reglas en las fuentes oficiales.  
+- **78-04 · Citación de normas, jurisprudencia y doctrina** — Explica cómo citar normas, sentencias y libros para que el lector los encuentre, siempre desde la fuente oficial.  
   <sub>[← 78-03](#clase-78-03) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [78-05 →](#clase-78-05)</sub>
 <a id="clase-78-05"></a>
-- **78-05 · Conflictos de interés** — Enseña cómo reconocer cuando los intereses de un cliente chocan con los de otro y qué hacer.  
+- **78-05 · Redacción de demandas y contestaciones** — Enseña la estructura de los escritos con que se inicia y se responde un juicio, con casos ficticios.  
   <sub>[← 78-04](#clase-78-04) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [78-06 →](#clase-78-06)</sub>
 <a id="clase-78-06"></a>
-- **78-06 · Honorarios, transparencia y relación con el cliente** — Explica cómo informar honorarios con transparencia y cómo cuidar la relación con el cliente.  
+- **78-06 · Redacción de escritos de trámite y presentaciones breves** — Describe cómo redactar presentaciones breves durante el juicio y qué debe contener cada una.  
   <sub>[← 78-05](#clase-78-05) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [78-07 →](#clase-78-07)</sub>
 <a id="clase-78-07"></a>
-- **78-07 · Publicidad y captación de clientela** — Describe los límites éticos a la publicidad de los servicios jurídicos.  
+- **78-07 · Redacción de recursos y fundamentación de agravios** — Explica cómo se redacta un recurso y cómo se identifican y fundamentan los errores que se reclaman.  
   <sub>[← 78-06](#clase-78-06) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [78-08 →](#clase-78-08)</sub>
 <a id="clase-78-08"></a>
-- **78-08 · Responsabilidad disciplinaria y control ético** — Explica cómo se investigan y sancionan las faltas éticas del abogado y qué instancias intervienen en ese control.  
+- **78-08 · Redacción de sentencias y motivación de las decisiones** — Enseña cómo se estructura una decisión judicial y qué significa motivarla de modo comprensible.  
   <sub>[← 78-07](#clase-78-07) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [78-09 →](#clase-78-09)</sub>
 <a id="clase-78-09"></a>
-- **78-09 · Responsabilidad civil y penal del abogado** — Describe cuándo el abogado responde por errores o conductas dañinas.  
+- **78-09 · Redacción de dictámenes y memorandos jurídicos** — Explica cómo se redacta una opinión jurídica para un cliente o un superior y cuál es su estructura.  
   <sub>[← 78-08](#clase-78-08) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [78-10 →](#clase-78-10)</sub>
 <a id="clase-78-10"></a>
-- **78-10 · Dilemas éticos de la práctica y toma de decisiones** — Propone dilemas ficticios para razonar con criterio ético y justificar la decisión tomada.  
+- **78-10 · Redacción de contratos y cláusulas** — Introduce el contrato como escrito: sus partes esenciales y las cláusulas de término, con un ejemplo FICTICIO.  
   <sub>[← 78-09](#clase-78-09) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [78-11 →](#clase-78-11)</sub>
 <a id="clase-78-11"></a>
-- **78-11 · Ética del uso de inteligencia artificial en la práctica jurídica** — Explica cómo usar inteligencia artificial con responsabilidad, verificando resultados y protegiendo datos.  
+- **78-11 · Redacción de contratos: estructura, definiciones y cláusulas críticas de riesgo** — Profundiza, a diferencia de la clase introductoria, en cómo definir términos, ordenar un contrato y reconocer las cláusulas que concentran el riesgo.  
   <sub>[← 78-10](#clase-78-10) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [78-12 →](#clase-78-12)</sub>
 <a id="clase-78-12"></a>
-- **78-12 · Comité de ética profesional y régimen disciplinario interno del estudio** — Describe cómo un estudio puede crear instancias internas para resolver dudas éticas y aplicar sanciones.  
+- **78-12 · Plain language y lenguaje claro en documentos públicos** — Presenta el lenguaje claro como derecho de la ciudadanía y enseña a aplicarlo en documentos públicos.  
   <sub>[← 78-11](#clase-78-11) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [78-13 →](#clase-78-13)</sub>
 <a id="clase-78-13"></a>
-- **78-13 · Secreto profesional y deber de revelar: cuándo callar y cuándo informar** — Distingue las situaciones en que debe callarse y aquellas en que se debe informar, con ejemplos ficticios.  
+- **78-13 · Técnica legislativa: estructura de un proyecto de ley** — Explica cómo se organiza un proyecto de ley y cuáles son sus partes principales.  
   <sub>[← 78-12](#clase-78-12) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [78-14 →](#clase-78-14)</sub>
 <a id="clase-78-14"></a>
-- **78-14 · Sanciones disciplinarias y civiles por presentar contenido generado por IA sin verificar** — Explica que presentar textos generados por IA con citas no comprobadas puede acarrear responsabilidad disciplinaria o civil según las normas vigentes, que se verifican en la fuente oficial al desarrollar la clase.  
+- **78-14 · Definiciones, remisiones y coherencia normativa en la redacción de leyes** — Enseña a definir términos, usar remisiones y mantener la coherencia entre las normas de un texto.  
   <sub>[← 78-13](#clase-78-13) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [78-15 →](#clase-78-15)</sub>
 <a id="clase-78-15"></a>
-- **78-15 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **78-15 · Revisión, edición y control de calidad de textos jurídicos** — Presenta un método de revisión por etapas: fondo, estructura, estilo y verificación de citas.  
   <sub>[← 78-14](#clase-78-14) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [78-16 →](#clase-78-16)</sub>
 <a id="clase-78-16"></a>
-- **78-16 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **78-16 · Lista de control previa a firmar o presentar un documento: validez, vigencia y formalidades** — Ofrece una lista de comprobación antes de firmar o presentar un documento, que incluye fechas, firmas y autorizaciones.  
   <sub>[← 78-15](#clase-78-15) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [78-17 →](#clase-78-17)</sub>
 <a id="clase-78-17"></a>
-- **78-17 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 78-16](#clase-78-16) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [79-01 →](modulo-79.md#clase-79-01)</sub>
+- **78-17 · Modelos y formularios jurídicos: uso, adaptación y límites** — Explica cómo usar modelos sin copiarlos a ciegas y cuáles son sus límites.  
+  <sub>[← 78-16](#clase-78-16) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [78-18 →](#clase-78-18)</sub>
+<a id="clase-78-18"></a>
+- **78-18 · Redactar un escrito o dictamen cuando la norma es incompleta, oscura o contradictoria** — Enseña cómo trabajar un texto cuando la norma es incompleta, ambigua o contradictoria, y a explicar la elección de interpretación.  
+  <sub>[← 78-17](#clase-78-17) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [78-19 →](#clase-78-19)</sub>
+<a id="clase-78-19"></a>
+- **78-19 · Escritura en inglés jurídico: correspondencia, cláusulas y resúmenes para colegas y clientes extranjeros** — Presenta fórmulas y cuidados para comunicarse por escrito en inglés jurídico con colegas y clientes extranjeros.  
+  <sub>[← 78-18](#clase-78-18) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [78-20 →](#clase-78-20)</sub>
+<a id="clase-78-20"></a>
+- **78-20 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 78-19](#clase-78-19) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [78-21 →](#clase-78-21)</sub>
+<a id="clase-78-21"></a>
+- **78-21 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 78-20](#clase-78-20) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [78-22 →](#clase-78-22)</sub>
+<a id="clase-78-22"></a>
+- **78-22 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 78-21](#clase-78-21) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [79-01 →](modulo-79.md#clase-79-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Secreto profesional
+### Claridad y concisión
 
-El abogado debe guardar reserva de lo que su cliente le confía. Funciona como la confianza entre paciente y médico: sin ella nadie hablaría con franqueza.
+Un texto claro es el que se entiende a la primera lectura. Ejemplo FICTICIO: reemplazar una frase de sesenta palabras por tres frases cortas con el mismo contenido.
 
-### Conflicto de interés
+### Estructura lógica
 
-Surge cuando el abogado tiene intereses o deberes que chocan con los de su cliente. Ejemplo FICTICIO: representar a dos socios cuyos intereses se oponen.
+Todo escrito jurídico responde a un orden: hechos, derecho, petición. Es como el plano de una casa: sin él, los muros no se sostienen.
 
-### Lealtad y veracidad
+### Citación
 
-El abogado es leal al cliente, pero no puede mentir al tribunal ni presentar pruebas falsas. La lealtad tiene límites.
+Citar es decir de dónde viene cada afirmación. Una cita incompleta o inventada resta credibilidad y puede ser falta ética.
 
-### Control ético
+### Motivación
 
-Son los mecanismos disciplinarios del gremio y de los tribunales para sancionar faltas, sin perjuicio de la responsabilidad civil o penal.
+Explicar por qué se decide o se pide algo. Una decisión sin motivación no se puede revisar, y un alegato sin motivación no convence.
 
-### Ética de la inteligencia artificial
+### Técnica legislativa
 
-Usar IA no exime de responsabilidad. El abogado debe verificar toda cita, proteger los datos del cliente y declarar su uso cuando corresponda.
+Es el conjunto de reglas para redactar normas: definiciones, remisiones y coherencia. Sirve a quien redacta una ley y a quien debe interpretarla.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que el secreto profesional es absoluto. | Tiene excepciones y límites que la clase analiza, y se verifican en la fuente oficial. |
-| Pensar que cobrar sin contrato escrito no genera problemas. | La transparencia en honorarios evita conflictos y es un deber ético. |
-| Captar clientes con promesas de resultado. | La publicidad debe ser veraz y no puede prometer lo que no depende del abogado. |
-| Presentar una cita generada por IA sin verificarla. | Se comprueba en la fuente oficial; presentar citas inexistentes puede acarrear responsabilidad disciplinaria o civil según las normas vigentes (se verifica en la fuente oficial). |
-| Ignorar un conflicto de interés porque el cliente no se queja. | El conflicto debe evaluarse antes de aceptar el encargo y, si procede, informarse y manejarse. |
-| Resolver solo un dilema grave. | Se recomienda consultar con el comité ético del estudio o con el gremio. |
+| Escribir largo para parecer técnico. | La brevedad y la precisión son signos de dominio; se elimina lo que no aporta. |
+| Mezclar hechos y argumentos jurídicos. | Se separan en secciones para que el lector distinga lo que ocurrió de lo que se concluye. |
+| Copiar un modelo sin adaptarlo. | Un formulario es un punto de partida; hay que ajustarlo al caso y a la norma vigente. |
+| Citar de memoria. | Toda cita se verifica en la fuente oficial y se anota la fecha de consulta. |
+| Usar latinismos y fórmulas sin necesidad. | El lenguaje claro permite que el ciudadano entienda; se usa lo técnico solo cuando aporta precisión. |
+| Entregar el texto sin revisión. | La lista de control previa a firmar o presentar evita errores de plazo, competencia y firma. |
 
 ## ✅ Al terminar podrás
 
-- explicarás por qué existe una ética profesional y cómo se justifica
-- aplicarás los deberes de probidad, lealtad y veracidad a casos prácticos
-- distinguirás el secreto profesional de la obligación de informar en casos excepcionales
-- detectarás un conflicto de interés y propondrás cómo manejarlo
-- explicarás el régimen disciplinario, civil y penal de la abogacía
-- usarás herramientas de IA con verificación y trazabilidad
-- analizarás un dilema ético con un método ordenado
+- redactarás una demanda y una contestación con estructura clara
+- fundamentarás un recurso identificando el agravio
+- escribirás un dictamen o memorando con conclusión útil
+- redactarás cláusulas contractuales claras y completas
+- aplicarás lenguaje claro en documentos dirigidos a ciudadanos
+- revisarás un texto con una lista de control antes de presentarlo
+- resolverás una redacción cuando la norma es oscura o incompleta
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia en tres movimientos: fundamentos y código, deberes concretos (secreto, conflictos, honorarios, publicidad) y responsabilidad. Después de cada clase, resuelve un dilema FICTICIO con el método de análisis del módulo.
+Sigue el orden de los escritos: lenguaje y estructura, luego escritos judiciales, después dictámenes y contratos, y al final técnica legislativa y edición. Cada semana redacta un texto breve sobre un caso FICTICIO y pide a un compañero que lo lea y diga qué entendió.
 
-En el laboratorio adversarial toma una respuesta de IA sobre un deber ético y contrástala con la fuente oficial del gremio. La evaluación aplicada plantea un dilema con secreto profesional y riesgo para un tercero; defiende tu decisión por escrito. Mantén una lista de situaciones que te generaron duda y revísala al terminar.
+Usa la lista de control del módulo en cada ejercicio. En el laboratorio adversarial toma un escrito generado por IA y busca citas dudosas, frases vagas y errores de estructura. La evaluación aplicada pide redactar un escrito completo con fuentes verificadas. Guarda tus borradores para compararlos con la versión final y medir tu progreso.
 
 ## 🏛️ Fuentes del módulo
 
@@ -163,11 +178,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Poder Judicial](https://www.pjud.cl) | Deberes de los abogados ante los tribunales |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Regulación de la profesión |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Normas vigentes sobre ejercicio profesional |
-| [Defensoría Penal Pública](https://www.dpp.cl) | Deberes y reglas de actuación de la defensa penal; el Código de Ética del Colegio de Abogados se verifica en su portal oficial al desarrollar la clase |
-| [Colegio de Abogados de Chile](https://www.colegioabogados.cl) | Entidad gremial: punto de partida para la ética profesional (no es organismo público). |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Textos vigentes y técnica legislativa |
+| [Poder Judicial](https://www.pjud.cl) | Modelos de actuaciones y sentencias públicas |
+| [Cámara de Diputadas y Diputados](https://www.camara.cl) | Proyectos de ley y su estructura |
+| [Senado](https://www.senado.cl) | Proceso legislativo y textos en tramitación |
+| [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Forma de publicación de las normas |
 
 ## 🔗 Dónde encaja
 
@@ -175,7 +190,7 @@ Este módulo pertenece al [bloque H](../bloques/H/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 77 · Profesiones jurídicas y auxiliares de la justicia](modulo-77.md)
+Ninguno.
 
 ## 📚 Clases
 
@@ -183,59 +198,90 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 78-01 | Fundamentos filosóficos de la ética profesional | contenido | planificada |
-| 78-02 | Código de Ética profesional del Colegio de Abogados | contenido | planificada |
-| 78-03 | Probidad, lealtad y veracidad ante el tribunal | contenido | planificada |
-| 78-04 | Secreto profesional y confidencialidad | contenido | planificada |
-| 78-05 | Conflictos de interés | contenido | planificada |
-| 78-06 | Honorarios, transparencia y relación con el cliente | contenido | planificada |
-| 78-07 | Publicidad y captación de clientela | contenido | planificada |
-| 78-08 | Responsabilidad disciplinaria y control ético | contenido | planificada |
-| 78-09 | Responsabilidad civil y penal del abogado | contenido | planificada |
-| 78-10 | Dilemas éticos de la práctica y toma de decisiones | contenido | planificada |
-| 78-11 | Ética del uso de inteligencia artificial en la práctica jurídica | contenido | planificada |
-| 78-12 | Comité de ética profesional y régimen disciplinario interno del estudio | contenido | planificada |
-| 78-13 | Secreto profesional y deber de revelar: cuándo callar y cuándo informar | contenido | planificada |
-| 78-14 | Sanciones disciplinarias y civiles por presentar contenido generado por IA sin verificar | contenido | planificada |
-| 78-15 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 78-16 | Evaluación aplicada | cierre | planificada |
-| 78-17 | Integración y control de vigencia | cierre | planificada |
+| 78-01 | Claridad, precisión y concisión en el lenguaje jurídico | contenido | planificada |
+| 78-02 | Errores frecuentes de redacción y vicios del lenguaje forense | contenido | planificada |
+| 78-03 | Estructura lógica de un texto jurídico | contenido | planificada |
+| 78-04 | Citación de normas, jurisprudencia y doctrina | contenido | planificada |
+| 78-05 | Redacción de demandas y contestaciones | contenido | planificada |
+| 78-06 | Redacción de escritos de trámite y presentaciones breves | contenido | planificada |
+| 78-07 | Redacción de recursos y fundamentación de agravios | contenido | planificada |
+| 78-08 | Redacción de sentencias y motivación de las decisiones | contenido | planificada |
+| 78-09 | Redacción de dictámenes y memorandos jurídicos | contenido | planificada |
+| 78-10 | Redacción de contratos y cláusulas | contenido | planificada |
+| 78-11 | Redacción de contratos: estructura, definiciones y cláusulas críticas de riesgo | contenido | planificada |
+| 78-12 | Plain language y lenguaje claro en documentos públicos | contenido | planificada |
+| 78-13 | Técnica legislativa: estructura de un proyecto de ley | contenido | planificada |
+| 78-14 | Definiciones, remisiones y coherencia normativa en la redacción de leyes | contenido | planificada |
+| 78-15 | Revisión, edición y control de calidad de textos jurídicos | contenido | planificada |
+| 78-16 | Lista de control previa a firmar o presentar un documento: validez, vigencia y formalidades | contenido | planificada |
+| 78-17 | Modelos y formularios jurídicos: uso, adaptación y límites | contenido | planificada |
+| 78-18 | Redactar un escrito o dictamen cuando la norma es incompleta, oscura o contradictoria | contenido | planificada |
+| 78-19 | Escritura en inglés jurídico: correspondencia, cláusulas y resúmenes para colegas y clientes extranjeros | contenido | planificada |
+| 78-20 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 78-21 | Evaluación aplicada | cierre | planificada |
+| 78-22 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-19 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
+42 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
 
-- **[abogado](../../docs/glosarios/letra-a.md):** Profesional del Derecho habilitado para asesorar y representar a otros en asuntos legales.
-- **[captación de clientes](../../docs/glosarios/letra-c.md):** Forma de conseguir nuevos clientes, que tiene límites éticos.
-- **[conflicto de interés](../../docs/glosarios/letra-c.md):** Situación en que un abogado no puede ayudar a una persona porque sus intereses chocan con los de otra a quien también representa o ayudó.
-- **[deber de información al cliente](../../docs/glosarios/letra-d.md):** Obligación de explicar al cliente cómo va su caso, sus riesgos y costos.
-- **[deber de reserva](../../docs/glosarios/letra-d.md):** Obligación de no revelar lo que el cliente cuenta, salvo excepciones.
-- **[deber de veracidad](../../docs/glosarios/letra-d.md):** Obligación de no mentir ni engañar al tribunal.
-- **[dilema ético](../../docs/glosarios/letra-d.md):** Situación donde dos deberes chocan y hay que decidir con criterio.
-- **[ética profesional](../../docs/glosarios/letra-e.md):** Conjunto de reglas y valores que guían cómo debe actuar un abogado.
-- **[honorarios](../../docs/glosarios/letra-h.md):** Pago que recibe un abogado por sus servicios.
-- **[inteligencia artificial](../../docs/glosarios/letra-i.md):** Programas que hacen tareas que normalmente requieren inteligencia humana, como leer textos.
-- **[manipulación](../../docs/glosarios/letra-m.md):** Influir en alguien engañándolo o aprovechándose de sus debilidades.
-- **[marketing jurídico](../../docs/glosarios/letra-m.md):** Forma de dar a conocer los servicios de un abogado respetando límites éticos.
-- **[negligencia profesional](../../docs/glosarios/letra-n.md):** Falta de cuidado de un profesional que causa un daño, como perder un plazo.
-- **[pacto de cuota litis](../../docs/glosarios/letra-p.md):** Acuerdo en que el abogado cobra solo un porcentaje de lo que se gane en el juicio.
-- **[responsabilidad civil del abogado](../../docs/glosarios/letra-r.md):** Obligación de indemnizar al cliente si el abogado causa un daño por negligencia.
-- **[responsabilidad disciplinaria](../../docs/glosarios/letra-r.md):** Sanción profesional que puede recibir un abogado por faltar a sus deberes éticos.
-- **[secreto profesional](../../docs/glosarios/letra-s.md):** Deber del abogado de no revelar lo que su cliente le confía.
-- **[trabajo pro bono](../../docs/glosarios/letra-t.md):** Trabajo jurídico voluntario y gratuito que realiza un abogado por interés público.
-- **[verificación humana](../../docs/glosarios/letra-v.md):** Revisión que hace una persona de lo que produjo una IA antes de usarlo.
+- **[anteproyecto de ley](../../docs/glosarios/letra-a.md):** Borrador de una ley antes de presentarlo formalmente.
+- **[citación](../../docs/glosarios/letra-c.md):** Indicar con precisión de dónde viene una norma, una sentencia o una idea.
+- **[cláusula contractual](../../docs/glosarios/letra-c.md):** Cada una de las reglas o acuerdos escritos dentro de un contrato.
+- **[cláusula de divisibilidad](../../docs/glosarios/letra-c.md):** Si una parte del contrato no vale, el resto sigue.
+- **[cláusula de integridad](../../docs/glosarios/letra-c.md):** El contrato escrito reemplaza las conversaciones previas.
+- **[cláusula de solución de controversias](../../docs/glosarios/letra-c.md):** Dice cómo y ante quién se resolverán los conflictos.
+- **[conector lógico](../../docs/glosarios/letra-c.md):** Palabra que une ideas mostrando causa, contraste o consecuencia.
+- **[control de calidad del texto jurídico](../../docs/glosarios/letra-c.md):** Revisión final de un escrito para corregir errores, citas y claridad antes de presentarlo.
+- **[control de cambios](../../docs/glosarios/letra-c.md):** Función que muestra lo agregado o borrado en un borrador.
+- **[control de versiones del documento](../../docs/glosarios/letra-c.md):** Saber cuál es el borrador vigente y qué cambió.
+- **[correo de envío profesional](../../docs/glosarios/letra-c.md):** Mensaje breve y claro que acompaña un documento.
+- **[cuadro de coherencia de peticiones](../../docs/glosarios/letra-c.md):** Tabla que comprueba que cada petición tenga hechos y derecho que la apoyen.
+- **[definiciones contractuales](../../docs/glosarios/letra-d.md):** Parte del contrato donde se explica qué significan las palabras importantes que se usarán después.
+- **[dictamen jurídico](../../docs/glosarios/letra-d.md):** Opinión escrita de un abogado que responde una consulta legal y recomienda qué hacer.
+- **[escrito de trámite](../../docs/glosarios/letra-e.md):** Escrito breve que pide o informa algo simple dentro de un juicio ya iniciado, como pedir copias o fijar domicilio.
+- **[estructura lógica del escrito](../../docs/glosarios/letra-e.md):** Orden con que se presenta un escrito: qué se afirma, por qué y qué se pide.
+- **[fundamentación de agravios](../../docs/glosarios/letra-f.md):** Explicación que da quien recurre sobre qué le perjudica de la resolución y por qué está equivocada.
+- **[fundamentos de derecho](../../docs/glosarios/letra-f.md):** Las normas y razones jurídicas que apoyan lo que se pide.
+- **[individualización de las partes](../../docs/glosarios/letra-i.md):** Identificar con claridad quién pide y contra quién.
+- **[interpretación contra el redactor](../../docs/glosarios/letra-i.md):** Si la cláusula es oscura, puede entenderse en contra de quien la redactó.
+- **[lectura en frío](../../docs/glosarios/letra-l.md):** Releer el texto después de una pausa, como si fuera ajeno.
+- **[lenguaje claro](../../docs/glosarios/letra-l.md):** Escribir los documentos jurídicos de forma que cualquier persona los entienda.
+- **[memorando jurídico](../../docs/glosarios/letra-m.md):** Nota interna que resume un problema legal, las normas y los riesgos para que otro abogado decida.
+- **[metadatos del archivo](../../docs/glosarios/letra-m.md):** Datos ocultos de un documento, como autor o versiones anteriores.
+- **[minuta de técnica legislativa](../../docs/glosarios/letra-m.md):** Documento que explica y revisa cómo está redactado un proyecto.
+- **[motivación de la sentencia](../../docs/glosarios/letra-m.md):** Las razones que el juez explica por escrito para justificar su decisión, de modo que las partes entiendan por qué se resolvió así.
+- **[norma modificatoria](../../docs/glosarios/letra-n.md):** Regla que cambia el texto de otra.
+- **[nota al pie](../../docs/glosarios/letra-n.md):** Texto breve al final de la página para fuentes o aclaraciones.
+- **[otrosí](../../docs/glosarios/letra-o.md):** Petición adicional que se agrega después de la principal en un escrito.
+- **[párrafo de una sola idea](../../docs/glosarios/letra-p.md):** Cada párrafo trata un punto y lo desarrolla.
+- **[petición subsidiaria](../../docs/glosarios/letra-p.md):** Lo que se pide por si no se acoge lo principal.
+- **[petitorio](../../docs/glosarios/letra-p.md):** La parte final donde se pide concretamente lo que se quiere.
+- **[redacción en orden de importancia](../../docs/glosarios/letra-r.md):** Poner primero lo principal y después los detalles.
+- **[referencia circular](../../docs/glosarios/letra-r.md):** Dos partes que se remiten una a otra sin resolver nada.
+- **[relato de hechos](../../docs/glosarios/letra-r.md):** La parte del escrito que cuenta lo sucedido de forma ordenada.
+- **[remisión interna](../../docs/glosarios/letra-r.md):** Decir «véase la cláusula tal» dentro del mismo texto.
+- **[remisión normativa](../../docs/glosarios/letra-r.md):** Cuando una norma dice que, para algo, hay que aplicar otra norma.
+- **[suma del escrito](../../docs/glosarios/letra-s.md):** Resumen en la parte superior que dice qué se pide.
+- **[técnica legislativa](../../docs/glosarios/letra-t.md):** Conjunto de reglas para redactar leyes de forma clara, ordenada y coherente.
+- **[término definido](../../docs/glosarios/letra-t.md):** Palabra que el documento define y luego usa siempre igual.
+- **[uniformidad terminológica](../../docs/glosarios/letra-u.md):** Usar la misma palabra para la misma cosa en todo el texto.
+- **[vicios del lenguaje forense](../../docs/glosarios/letra-v.md):** Defectos comunes al escribir en Derecho, como frases enredadas, palabras innecesarias o expresiones antiguas.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 78-15. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 78-16, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 78-20. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 78-21, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Gestión judicial y de estudios](../../rutas/gestion-judicial.md)
-- [Árbitro y mediador](../../rutas/arbitro-mediador.md)
-- [Abogado interno de empresa](../../rutas/abogado-in-house.md)
+- [Litigación](../../rutas/litigacion.md)
+- [Judicatura](../../rutas/judicatura.md)
+- [Académico](../../rutas/academico.md)
+- [Asesor legislativo](../../rutas/asesor-legislativo.md)
+- [Juez de policía local](../../rutas/juez-policia-local.md)
+- [Comunicación y persuasión jurídica](../../rutas/comunicacion-persuasion.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

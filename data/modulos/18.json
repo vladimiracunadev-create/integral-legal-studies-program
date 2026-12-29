@@ -1,89 +1,84 @@
 {
- "de_que_trata": "Este módulo abre el Derecho civil con dos preguntas básicas: quién es sujeto de derechos y qué cosas pueden ser objeto de ellos. Parte con el Código Civil chileno, su estructura y su espíritu, y con el comienzo de la existencia de la persona natural, desde el nacimiento (existencia legal) hasta la muerte, con las reglas de protección de quien está por nacer.\n\nDespués recorre los atributos de la personalidad: nombre, domicilio, estado civil, nacionalidad, capacidad y patrimonio, y la distinción entre capacidad de goce y de ejercicio, con sus incapacidades absolutas y relativas. Una sección se dedica a las personas jurídicas, en particular corporaciones y fundaciones y su régimen de constitución y funcionamiento.\n\nLa segunda parte trata de los bienes: corporales e incorporales, muebles e inmuebles, y las demás clasificaciones, y del patrimonio con sus características. Es el módulo que da el vocabulario al resto del Derecho privado: casi todo contrato, herencia o juicio civil supone saber de quién se habla y sobre qué cosa recae.",
- "por_que_aqui": "Es el primer módulo del bloque de Derecho privado y se apoya en Introducción al Derecho (fuentes y jerarquía) e Historia del Derecho (tradición romano-civil y codificación). Allí se explica de dónde viene el Código Civil, aquí se empieza a usarlo.\n\nHabilita casi todo lo que sigue: Acto jurídico, Obligaciones, Contratos, Derechos reales, Familia y Sucesiones suponen que ya sabes qué es una persona, una incapacidad, un bien y un patrimonio. Por eso es el primero del bloque, antes de las demás materias civiles.",
- "antes_de_empezar": "No necesitas experiencia previa. Conviene tener a mano una copia actualizada del Código Civil en la fuente oficial, para ver su orden y estilo, aunque no se te pedirá memorizar artículos. Aprende a leer el índice como un mapa.\n\nHaz el hábito de separar tres cosas que se confunden: la persona (quién), el bien (sobre qué) y el patrimonio (el conjunto). Los ejemplos son FICTICIOS y las normas se verifican en la fuente oficial vigente con fecha de consulta, en lugar de repetirlas de memoria.",
+ "de_que_trata": "Este módulo estudia las reglas sobre información: quién puede saber qué del Estado y quién puede saber qué de las personas. Parte con el principio de transparencia y publicidad de los actos de la Administración, con las formas de transparencia activa y de acceso a la información por solicitud, y con sus excepciones. Presenta luego el Consejo para la Transparencia y su rol como garante.\n\nLa segunda mitad se ocupa de los datos personales: qué son, qué derechos tiene su titular (acceso, rectificación, supresión, oposición) y qué deberes tienen quienes tratan datos, incluyendo la agencia especializada y el régimen de sanciones, que se verifica en la fuente oficial al desarrollar la clase. Más adelante revisa el lobby y la gestión de intereses particulares, y el gobierno digital.\n\nEl módulo equilibra dos valores que a veces tiran en sentidos opuestos: la publicidad de lo público y la privacidad de lo personal. Sirve a funcionarios, empresas que tratan datos, periodistas y cualquier persona que quiera pedir o proteger información.",
+ "por_que_aqui": "Requiere Derechos fundamentales (vida privada, libertad de información) y Derecho administrativo general (procedimiento y deber de motivar). Ambos dan el marco constitucional y administrativo en que se inserta la transparencia.\n\nPrepara a los módulos de Derecho digital, de protección de datos en la empresa y de cumplimiento normativo, donde el tratamiento de datos es una obligación diaria. En este tramo del bloque de Derecho público cierra la parte de «relación entre el ciudadano y la información del Estado».",
+ "antes_de_empezar": "No se necesita saber de tecnología, pero sí tener una noción de cómo circulan los datos hoy: formularios, aplicaciones, cámaras, bases de datos. Pregúntate, ante cada ejemplo, quién guarda tus datos y con qué fin.\n\nMantén una distinción desde el comienzo: información pública no es lo mismo que información personal, y ambas pueden coincidir en un mismo documento. Los ejemplos son FICTICIOS y evitan datos reales; los plazos y requisitos se verifican en la fuente oficial al desarrollar cada clase.",
  "conceptos_clave": [
   {
-   "titulo": "Persona natural y persona jurídica",
-   "texto": "La natural es el ser humano; la jurídica es una organización a la que el Derecho reconoce como sujeto propio, como una fundación o una corporación. Una asociación FICTICIA de vecinos puede tener derechos y deudas distintas de las de sus miembros."
+   "titulo": "Transparencia activa",
+   "texto": "Es el deber de los órganos públicos de publicar por iniciativa propia cierta información. Como un cartel FICTICIO en la entrada de una oficina: muestra datos básicos sin que nadie lo pida."
   },
   {
-   "titulo": "Capacidad de goce y de ejercicio",
-   "texto": "La primera es poder ser titular de derechos; la segunda, poder ejercerlos por sí mismo. Un niño tiene capacidad de goce pero necesita un representante para ejercer ciertos actos."
+   "titulo": "Derecho de acceso a la información",
+   "texto": "Permite a cualquier persona solicitar información en poder del Estado. La respuesta puede negarse solo por causas fijadas por ley y con fundamento."
   },
   {
-   "titulo": "Atributos de la personalidad",
-   "texto": "Son rasgos jurídicos inseparables de la persona: nombre, domicilio, estado civil, nacionalidad, capacidad y patrimonio. Permiten identificarla e imputarle derechos y deberes."
+   "titulo": "Dato personal",
+   "texto": "Es toda información que identifica o permite identificar a una persona. Su tratamiento exige fundamento legal o consentimiento y respeto de los derechos del titular."
   },
   {
-   "titulo": "Clasificación de los bienes",
-   "texto": "Se agrupan en corporales e incorporales, muebles e inmuebles y otras categorías. La clasificación importa porque cada tipo tiene reglas distintas de transferencia, prueba y protección."
+   "titulo": "Derechos del titular",
+   "texto": "Quien es titular de los datos puede acceder a ellos, corregirlos, pedir que se supriman y oponerse a ciertos usos, dentro de los límites de la ley."
   },
   {
-   "titulo": "Patrimonio",
-   "texto": "Es el conjunto de derechos y obligaciones apreciables en dinero de una persona. Funciona como una bolsa que responde por sus deudas."
+   "titulo": "Lobby y gestión de intereses",
+   "texto": "Regula las reuniones de personas con autoridades para influir en decisiones, exigiendo registro y publicidad. Busca que la influencia sea visible."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Confundir capacidad con personalidad",
-   "correccion": "Toda persona tiene personalidad; la capacidad de ejercicio puede estar limitada."
+   "error": "Pensar que todo lo público es de acceso inmediato",
+   "correccion": "Hay excepciones previstas por la ley, que deben invocarse con fundamento."
   },
   {
-   "error": "Pensar que un incapaz no puede tener derechos",
-   "correccion": "Los tiene, pero actúa mediante representante o autorización según el caso."
+   "error": "Creer que los datos personales no son regulables si ya son accesibles",
+   "correccion": "El hecho de que un dato circule no lo hace de libre uso."
   },
   {
-   "error": "Creer que las personas jurídicas son lo mismo que sus miembros",
-   "correccion": "Tienen patrimonio y responsabilidad propios."
+   "error": "Confundir privacidad con secreto absoluto",
+   "correccion": "La privacidad admite excepciones por interés general o por ley."
   },
   {
-   "error": "Clasificar bienes solo por su apariencia",
-   "correccion": "La clasificación depende de la naturaleza y de la ley, no solo de si algo se ve o se toca."
+   "error": "Olvidar el consentimiento",
+   "correccion": "Muchos tratamientos requieren una base legal o consentimiento informado."
   },
   {
-   "error": "Confundir patrimonio con bienes",
-   "correccion": "El patrimonio incluye también las deudas y obligaciones."
+   "error": "Hacer lobby sin registro",
+   "correccion": "Las reuniones deben registrarse según la norma vigente."
   },
   {
-   "error": "Citar un artículo del Código sin revisar su versión actual",
-   "correccion": "Se verifica en la fuente oficial con fecha de consulta."
+   "error": "Citar el plazo de respuesta de memoria",
+   "correccion": "Se verifica en la fuente oficial vigente."
   }
  ],
  "al_terminar": [
-  "Explicarás la estructura y finalidad del Código Civil chileno.",
-  "Determinarás cuándo empieza y termina la existencia de la persona natural.",
-  "Distinguirás atributos de la personalidad y capacidad de goce y de ejercicio.",
-  "Clasificarás un caso de incapacidad como absoluta o relativa.",
-  "Explicarás qué son las corporaciones y fundaciones y cómo se constituyen.",
-  "Clasificarás bienes y aplicarás la noción de patrimonio a un caso ficticio."
+  "Explicarás el principio de transparencia y sus excepciones.",
+  "Redactarás una solicitud de acceso a la información con elementos mínimos.",
+  "Distinguirás transparencia activa y pasiva.",
+  "Reconocerás datos personales y los derechos de su titular.",
+  "Describirás el papel de la agencia de protección de datos y sus sanciones, según la fuente oficial.",
+  "Entenderás cómo se registra el lobby y qué es el gobierno digital."
  ],
- "como_estudiar": "Haz un cuadro con las clases de incapacidad y quién actúa por cada incapaz. Luego arma un segundo cuadro con la clasificación de bienes y un ejemplo FICTICIO de cada tipo (un reloj, una deuda por cobrar, un terreno).\n\nResuelve ejercicios cortos: «Una niña inventada hereda un bien; ¿quién la representa?», «Una fundación imaginaria compra un inmueble; ¿qué se necesita?». En el laboratorio repetirás estos casos con corrección guiada, y la evaluación de cierre comprobará que distingues persona, bien y patrimonio. Para cualquier cita de norma, usa la Biblioteca del Congreso y anota la fecha.",
+ "como_estudiar": "Prepara dos ejercicios paralelos: una solicitud ficticia de información a un organismo imaginario, y una solicitud ficticia de un titular a una empresa para acceder a sus datos. Compara qué cambia entre ambas: destinatario, fundamento, plazos y excepciones.\n\nDespués revisa en la web oficial del Consejo para la Transparencia cómo funcionan los portales de transparencia activa y anota qué categorías de información se publican. Usa el laboratorio para casos de «¿es información pública o dato personal?» y la evaluación de cierre para comprobar que explicas ambos derechos. Verifica las normas con fecha de consulta.",
  "fuentes": [
   {
+   "nombre": "Consejo para la Transparencia",
+   "descripcion": "Transparencia activa, solicitudes y amparo del derecho de acceso.",
+   "url": "https://www.consejotransparencia.cl"
+  },
+  {
    "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
-   "descripcion": "Código Civil y normas conexas con texto actualizado.",
+   "descripcion": "Textos oficiales sobre transparencia y datos personales; el organismo competente en protección de datos se verifica en la fuente oficial.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Servicio de Registro Civil e Identificación",
-   "descripcion": "Registro de estado civil e inscripción de personas.",
-   "url": "https://www.registrocivil.cl"
+   "nombre": "Contraloría General de la República",
+   "descripcion": "Fiscalización y dictámenes sobre la actuación de los organismos públicos, contexto del acceso a la información.",
+   "url": "https://www.contraloria.cl"
   },
   {
-   "nombre": "Ministerio de Justicia y Derechos Humanos",
-   "descripcion": "Información institucional sobre personas jurídicas sin fines de lucro.",
-   "url": "https://www.minjusticia.gob.cl"
-  },
-  {
-   "nombre": "Poder Judicial de Chile",
-   "descripcion": "Tribunales civiles y sentencias sobre personas, capacidad y bienes.",
-   "url": "https://www.pjud.cl"
-  },
-  {
-   "nombre": "Diario Oficial",
-   "descripcion": "Publicación oficial de normas civiles.",
-   "url": "https://www.diariooficial.interior.gob.cl"
+   "nombre": "Senado de la República",
+   "descripcion": "Información institucional sobre proyectos que afectan estas materias.",
+   "url": "https://www.senado.cl"
   }
  ]
 }

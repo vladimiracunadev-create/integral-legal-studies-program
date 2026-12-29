@@ -3,9 +3,9 @@
 
 # Bloque H · Práctica profesional
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -15,7 +15,7 @@
 <!-- cabecera:fin -->
 > Destrezas, ética, gestión, tecnología y casos integrados que convierten el conocimiento jurídico en ejercicio profesional competente.
 
-## 74 · Escritura jurídica y técnica legislativa
+## 78 · Escritura jurídica y técnica legislativa
 Objetivo: redactar textos jurídicos claros, precisos y bien estructurados, desde un escrito judicial hasta un proyecto de ley.
 Prerrequisitos: ninguno
 - Claridad, precisión y concisión en el lenguaje jurídico
@@ -38,9 +38,9 @@ Prerrequisitos: ninguno
 - Redactar un escrito o dictamen cuando la norma es incompleta, oscura o contradictoria
 - Escritura en inglés jurídico: correspondencia, cláusulas y resúmenes para colegas y clientes extranjeros
 
-## 75 · Oratoria, alegatos e interrogatorios
+## 79 · Oratoria, alegatos e interrogatorios
 Objetivo: desarrollar la expresión oral jurídica para alegar, interrogar y persuadir ante un tribunal.
-Prerrequisitos: 74
+Prerrequisitos: 78
 - Fundamentos de la oratoria forense
 - Voz, lenguaje corporal y presencia en la audiencia
 - Preparación de la audiencia y teoría del caso oral
@@ -62,9 +62,9 @@ Prerrequisitos: 74
 - Ayudas visuales y exhibición de prueba en la audiencia: preparación, uso y objeciones
 - Lenguaje claro oral en la audiencia: explicar actuaciones a víctimas, testigos e imputados sin formación jurídica
 
-## 76 · Teoría y estrategia de la prueba
+## 80 · Teoría y estrategia de la prueba
 Objetivo: comprender cómo se acredita un hecho y diseñar la estrategia probatoria de un caso.
-Prerrequisitos: 27, 34
+Prerrequisitos: 30, 37
 - Concepto y función de la prueba en el proceso
 - Objeto de la prueba y hechos controvertidos
 - Carga de la prueba y su distribución
@@ -91,7 +91,7 @@ Prerrequisitos: 27, 34
 - Líneas de tiempo y mapas de actores en la preparación del caso
 - Careo, reconstitución de hechos y diligencias de contrastación de versiones
 
-## 77 · Profesiones jurídicas y auxiliares de la justicia
+## 81 · Profesiones jurídicas y auxiliares de la justicia
 Objetivo: conocer las profesiones jurídicas y los auxiliares que participan en el sistema de justicia chileno.
 Prerrequisitos: ninguno
 - La abogacía: acceso, título y habilitación
@@ -116,10 +116,13 @@ Prerrequisitos: ninguno
 - Nombramiento, calificación y remoción de jueces y fiscales
 - Trayectorias profesionales del abogado: del egreso a la especialización y a los primeros empleos
 - Comparación de los sistemas de ingreso a los cargos de la justicia: qué se exige y cómo se selecciona
+- Práctica profesional, requisitos y juramento para obtener el título
+- La Academia Judicial y el ingreso al Poder Judicial
+- Concursos para fiscal, defensor, notario y conservador
 
-## 78 · Ética y deontología profesional
+## 82 · Ética y deontología profesional
 Objetivo: aplicar los principios éticos y las normas de conducta que rigen el ejercicio de la profesión jurídica.
-Prerrequisitos: 77
+Prerrequisitos: 81
 - Fundamentos filosóficos de la ética profesional
 - Código de Ética profesional del Colegio de Abogados
 - Probidad, lealtad y veracidad ante el tribunal
@@ -135,9 +138,9 @@ Prerrequisitos: 77
 - Secreto profesional y deber de revelar: cuándo callar y cuándo informar
 - Sanciones disciplinarias y civiles por presentar contenido generado por IA sin verificar
 
-## 79 · Gestión de estudio, clientes y legal operations
+## 83 · Gestión de estudio, clientes y legal operations
 Objetivo: organizar un estudio jurídico o un departamento legal con criterios de gestión, eficiencia y servicio.
-Prerrequisitos: 78
+Prerrequisitos: 82
 - Modelos de organización de un estudio jurídico
 - Captación, entrevista inicial y relación con el cliente
 - Cartas de encargo y definición del alcance del servicio
@@ -172,9 +175,9 @@ Prerrequisitos: 78
 - Puesta en marcha de un estudio propio: forma de organización, tributación y seguridad social del profesional independiente
 - Lugar y medios de la reunión con el cliente: privacidad, secreto profesional y reuniones por videoconferencia o con personas privadas de libertad
 
-## 80 · Administración de tribunales, diseño de cortes y Oficina Judicial Virtual
+## 84 · Administración de tribunales, diseño de cortes y Oficina Judicial Virtual
 Objetivo: entender cómo se organiza, administra y digitaliza el funcionamiento de los tribunales.
-Prerrequisitos: 77
+Prerrequisitos: 81
 - Organización y administración de los tribunales en Chile
 - Corporación Administrativa del Poder Judicial
 - Gestión de causas y flujo de trabajo del tribunal
@@ -189,9 +192,9 @@ Prerrequisitos: 77
 - Protocolo y conducta en la sala de audiencias: ubicación de los intervinientes, tratamiento y presentación personal
 - Declaración a distancia de testigos y peritos en el proceso penal: identificación, incomunicación y exhibición de prueba
 
-## 81 · LegalTech, datos, ciberseguridad e inteligencia artificial jurídica
+## 85 · LegalTech, datos, ciberseguridad e inteligencia artificial jurídica
 Objetivo: usar y evaluar críticamente la tecnología en el ejercicio del Derecho, con atención a sus riesgos y límites.
-Prerrequisitos: 74, 76
+Prerrequisitos: 78, 80
 - Panorama del LegalTech y su ecosistema
 - Automatización de documentos y flujos de trabajo
 - Bases de datos jurídicas y búsqueda de información legal
@@ -222,10 +225,12 @@ Prerrequisitos: 74, 76
 - Taller de detección de errores en textos jurídicos ficticios generados por IA
 - Responsabilidad penal y civil por daños causados por sistemas de inteligencia artificial
 - Auditoría independiente de algoritmos en la justicia: modelos y experiencias comparadas
+- Ley marco de ciberseguridad y deberes de reporte
+- La regulación chilena de la inteligencia artificial en tramitación
 
-## 82 · Casos históricos, errores judiciales y crisis
+## 86 · Casos históricos, errores judiciales y crisis
 Objetivo: aprender de casos emblemáticos, errores de justicia y crisis institucionales para mejorar la práctica.
-Prerrequisitos: 76, 78
+Prerrequisitos: 80, 82
 - Método de estudio de casos y su uso crítico
 - Causas de los errores judiciales
 - Condenas erróneas y revisión de sentencias
@@ -237,9 +242,9 @@ Prerrequisitos: 76, 78
 - Responsabilidad del Estado por error judicial
 - Lecciones de prevención y buenas prácticas
 
-## 83 · Clínica jurídica y expedientes integrales
+## 87 · Clínica jurídica y expedientes integrales
 Objetivo: resolver casos completos simulados que integran investigación, escritura, prueba y litigación.
-Prerrequisitos: 74, 75, 76
+Prerrequisitos: 78, 79, 80
 - Metodología de la clínica jurídica
 - Entrevista al cliente y levantamiento de hechos
 - Análisis del caso y calificación jurídica
@@ -277,9 +282,9 @@ Prerrequisitos: 74, 75, 76
 - Simulación de comparendo civil: conciliación y prueba testimonial
 - Simulación de audiencia de familia: alimentos y cuidado personal
 
-## 84 · Proyecto final: juicio, recursos, ejecución y actualización
+## 88 · Proyecto final: juicio, recursos, ejecución y actualización
 Objetivo: desarrollar un proyecto que recorra todo el ciclo de un conflicto, desde el juicio hasta la ejecución y la actualización normativa.
-Prerrequisitos: 83
+Prerrequisitos: 87
 - Definición del caso y plan de trabajo del proyecto
 - Fase de discusión y prueba
 - Sentencia y análisis de su motivación

@@ -3,9 +3,9 @@
 
 # 🤝 Gestión de reuniones y encuentros del abogado
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 Guía práctica para planificar, conducir y dejar registro de las reuniones de una práctica jurídica: con clientes, con la contraparte, con peritos y testigos, con el equipo, antes de una audiencia y ante terceros. Sirve a cualquier abogado, de litigio, de empresa o del sector público, y a quien se forma para serlo.
 
-> ⚠️ **Es una guía de método, no una norma.** Los **plazos, formalidades y requisitos** de cada actuación los fija la ley y se verifican en la fuente oficial vigente ([fuentes](FUENTES-OFICIALES.md)). Aquí no se fija ninguno. Los ejemplos son **FICTICIOS**. El deber de confidencialidad, los conflictos de interés y la lealtad ante el tribunal se estudian en el [módulo 78](../curriculum/modulos/modulo-78.md).
+> ⚠️ **Es una guía de método, no una norma.** Los **plazos, formalidades y requisitos** de cada actuación los fija la ley y se verifican en la fuente oficial vigente ([fuentes](FUENTES-OFICIALES.md)). Aquí no se fija ninguno. Los ejemplos son **FICTICIOS**. El deber de confidencialidad, los conflictos de interés y la lealtad ante el tribunal se estudian en el [módulo 82](../curriculum/modulos/modulo-82.md).
 
 ## 🎯 Por qué importa
 
@@ -68,7 +68,7 @@ Cualquiera que sea el tipo, siga estos cinco pasos.
 ### 3. Revisión de estrategia y toma de decisiones
 - **Objetivo:** explicar opciones y que el cliente decida con información.
 - **Agenda tipo:** situación actual; opciones con ventajas, costos y riesgos; recomendación fundada; decisión; próximos pasos.
-- **Buenas prácticas:** llevar un resumen escrito de una página; explicar con lenguaje claro ([módulo 96](../curriculum/modulos/modulo-96.md)); distinguir lo que el abogado **recomienda** de lo que el cliente **decide**.
+- **Buenas prácticas:** llevar un resumen escrito de una página; explicar con lenguaje claro ([módulo 100](../curriculum/modulos/modulo-100.md)); distinguir lo que el abogado **recomienda** de lo que el cliente **decide**.
 
 ### 4. Entrega de resultados y cierre
 - **Objetivo:** informar el resultado (favorable o no), explicar sus efectos y qué sigue, y cerrar la relación o la etapa.
@@ -83,7 +83,7 @@ Cualquiera que sea el tipo, siga estos cinco pasos.
 - **Agenda tipo:** apertura y reglas; exposición de intereses; opciones; propuesta; ajuste; cierre y redacción.
 - **Documentos:** borrador de acuerdo; poder o autorización expresa del cliente para lo que se ofrece.
 - **Errores frecuentes:** negociar sin autorización clara; improvisar concesiones; no dejar acta; acordar algo sin pensar cómo se cumple.
-- **Límites éticos:** no engañar sobre hechos; no usar información confidencial del cliente; respetar a la contraparte si no tiene abogado. Ver [módulo 29](../curriculum/modulos/modulo-29.md) y [96](../curriculum/modulos/modulo-96.md).
+- **Límites éticos:** no engañar sobre hechos; no usar información confidencial del cliente; respetar a la contraparte si no tiene abogado. Ver [módulo 32](../curriculum/modulos/modulo-32.md) y [100](../curriculum/modulos/modulo-100.md).
 
 ### 6. Mediación y otros medios alternativos
 - **Objetivo:** llegar a un acuerdo con ayuda de un tercero neutral.
@@ -101,7 +101,7 @@ Cualquiera que sea el tipo, siga estos cinco pasos.
 - **Objetivo:** definir qué debe responder el perito y entender sus hallazgos.
 - **Preparación:** formular las preguntas técnicas; entregar antecedentes completos y sin sesgar.
 - **Agenda tipo:** objeto de la pericia; metodología; limitaciones; hallazgos preliminares; preparación para exponerlos o para el contraexamen.
-- **Límite ético:** el perito no es el abogado de nadie: **no se le pide que ajuste sus conclusiones**. Ver [módulo 76](../curriculum/modulos/modulo-76.md) y [38](../curriculum/modulos/modulo-38.md).
+- **Límite ético:** el perito no es el abogado de nadie: **no se le pide que ajuste sus conclusiones**. Ver [módulo 80](../curriculum/modulos/modulo-80.md) y [41](../curriculum/modulos/modulo-41.md).
 
 ### 9. Entrevista con testigos
 - **Objetivo:** conocer lo que el testigo vio o sabe, con sus propias palabras.
@@ -121,7 +121,7 @@ Cualquiera que sea el tipo, siga estos cinco pasos.
 
 ### 12. Simulacro (ensayo de audiencia)
 - **Objetivo:** probar el alegato, los interrogatorios y los incidentes con retroalimentación.
-- **Cómo:** una persona del equipo hace de contraparte; se limita el tiempo; se registra y se corrige. Ver [módulo 75](../curriculum/modulos/modulo-75.md) y el laboratorio [21](../labs/LABORATORIOS.md).
+- **Cómo:** una persona del equipo hace de contraparte; se limita el tiempo; se registra y se corrige. Ver [módulo 79](../curriculum/modulos/modulo-79.md) y el laboratorio [21](../labs/LABORATORIOS.md).
 
 ### 13. Revisión de prueba y de plazos
 - **Objetivo:** confirmar que la prueba está completa, ordenada y disponible, y que no hay actuaciones pendientes.
@@ -142,13 +142,13 @@ Cualquiera que sea el tipo, siga estos cinco pasos.
 | **Cierre y aprendizaje** | Al terminar un caso o etapa | Lecciones y archivo | Nota de cierre |
 | **Revisión de cartera** | Mensual | Carga de trabajo, honorarios, cobranza y riesgos | Informe breve |
 
-> Para estudios y áreas jurídicas, estas reuniones forman parte de la gestión de la práctica: ver el [módulo 79](../curriculum/modulos/modulo-79.md) y la ruta [Abogado interno de empresa](../rutas/abogado-in-house.md).
+> Para estudios y áreas jurídicas, estas reuniones forman parte de la gestión de la práctica: ver el [módulo 83](../curriculum/modulos/modulo-83.md) y la ruta [Abogado interno de empresa](../rutas/abogado-in-house.md).
 
 ## 🏢 Con autoridades e instituciones
 
 - **Fiscalía, defensoría, servicios públicos y reguladores:** definir antes qué se quiere obtener (información, audiencia, decisión), llevar un resumen de una página y los antecedentes, y dejar constancia de lo hablado.
 - **Tribunales (comparecencias y audiencias):** no son «reuniones» de negociación; se rigen por las reglas del procedimiento. Verifica su formalidad en la fuente oficial.
-- **Prensa y comunicación pública:** hablar de un caso exige autorización del cliente y cuidar el secreto profesional y la reputación de las personas; ver [módulo 96](../curriculum/modulos/modulo-96.md).
+- **Prensa y comunicación pública:** hablar de un caso exige autorización del cliente y cuidar el secreto profesional y la reputación de las personas; ver [módulo 100](../curriculum/modulos/modulo-100.md).
 
 ## 💻 Reuniones a distancia
 
@@ -198,13 +198,13 @@ Use la [plantilla de acta](../templates/ACTA_DE_REUNION.md). **No incluya** en a
 
 | Tema | Módulo |
 |---|---|
-| Ética, confidencialidad y conflictos de interés | [78](../curriculum/modulos/modulo-78.md) |
-| Gestión del estudio, clientes y legal operations | [79](../curriculum/modulos/modulo-79.md) |
-| Oratoria, alegatos e interrogatorios | [75](../curriculum/modulos/modulo-75.md) |
-| Persuasión, retórica y comunicación jurídica (incluye negociación avanzada) | [96](../curriculum/modulos/modulo-96.md) |
-| Teoría y estrategia de la prueba | [76](../curriculum/modulos/modulo-76.md) |
-| Medios alternativos: negociación, mediación y arbitraje | [29](../curriculum/modulos/modulo-29.md) |
-| Clínica jurídica y expedientes integrales | [83](../curriculum/modulos/modulo-83.md) |
+| Ética, confidencialidad y conflictos de interés | [82](../curriculum/modulos/modulo-82.md) |
+| Gestión del estudio, clientes y legal operations | [83](../curriculum/modulos/modulo-83.md) |
+| Oratoria, alegatos e interrogatorios | [79](../curriculum/modulos/modulo-79.md) |
+| Persuasión, retórica y comunicación jurídica (incluye negociación avanzada) | [100](../curriculum/modulos/modulo-100.md) |
+| Teoría y estrategia de la prueba | [80](../curriculum/modulos/modulo-80.md) |
+| Medios alternativos: negociación, mediación y arbitraje | [32](../curriculum/modulos/modulo-32.md) |
+| Clínica jurídica y expedientes integrales | [87](../curriculum/modulos/modulo-87.md) |
 
 Rutas relacionadas: [Comunicación y persuasión](../rutas/comunicacion-persuasion.md) · [Litigación](../rutas/litigacion.md) · [Abogado interno](../rutas/abogado-in-house.md) · [Árbitro y mediador](../rutas/arbitro-mediador.md).
 

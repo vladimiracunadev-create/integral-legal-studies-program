@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 52 · Derecho tributario
+# Módulo 52 · Sociedades y gobierno corporativo
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -22,108 +22,108 @@
 
 ## 🎯 Objetivo
 
-Comprender el sistema tributario chileno, sus principales impuestos y las reglas de aplicación e interpretación.
+Conocer los tipos societarios, su administración y las reglas de gobierno corporativo aplicables en Chile.
 
 ## 📖 De qué trata
 
-Explica cómo el Estado cobra impuestos y cómo se controla ese poder: principios, hecho gravado, obligaciones formales, impuesto a la renta, IVA, impuestos a herencias y a bienes raíces, tributación internacional, infracciones y planificación lícita.
+Estudia las sociedades como forma de organizar una empresa: tipos, constitución, capital, accionistas, juntas, directorio, administración, transformaciones y término. Incluye el gobierno corporativo y las audiencias y reuniones societarias.
 
-El módulo explica cómo el Estado cobra impuestos y cómo se limita ese poder. Empieza por los principios constitucionales, la potestad tributaria y las fuentes del derecho tributario. Sigue con los conceptos de hecho gravado, obligación tributaria y sujetos, y con un tema delicado: interpretación y elusión, incluida la norma general antielusión. Describe los deberes formales del contribuyente y el rol del Servicio de Impuestos Internos.
+Este módulo explica cómo se organizan jurídicamente las empresas con más de una persona detrás. Empieza por el contrato de sociedad y la personalidad jurídica: qué significa que una sociedad pueda tener bienes, deudas y derechos propios, distintos de los de sus socios. Después clasifica las sociedades y recorre los tipos: colectiva, comandita, responsabilidad limitada, sociedad por acciones y empresa individual de responsabilidad limitada, junto con las empresas de menor tamaño.
 
-La segunda parte recorre los impuestos principales: renta, con rentas del capital y primera categoría, rentas del trabajo y segunda categoría, impuestos finales y regímenes de tributación de la empresa; el impuesto al valor agregado, su hecho gravado, el crédito fiscal y las exportaciones; herencias y donaciones; impuestos específicos y contribuciones de bienes raíces; tributación municipal; timbres y estampillas.
+La segunda parte se centra en la sociedad anónima: constitución, capital, abiertas y cerradas, acciones y series, junta de accionistas y quórum, directorio, comités, gerencia y derechos de minorías, incluido el derecho a retiro. Se agregan transformaciones, fusiones, divisiones, disolución y liquidación.
 
-La tercera parte trata del mundo internacional: residencia, fuente, establecimiento permanente, convenios para evitar la doble imposición y precios de transferencia. Cierra con infracciones y delitos tributarios y con planificación tributaria lícita.
+La tercera parte lleva todo a la práctica: cooperativas, grupos empresariales, empresa familiar, gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica, juntas y sesiones de directorio con sus actas, conflictos societarios y negociación de entrada y salida de socios.
 
-El módulo no pretende formar contadores, sino personas que entienden cómo un impuesto nace, cómo se controla y dónde se examinan los derechos del contribuyente, usando casos FICTICIOS.
+El lector aprende a elegir el tipo adecuado para un proyecto FICTICIO y a seguir una sociedad desde su nacimiento hasta su término.
 
 ![Recorrido de las clases del módulo 52](../../assets/modulos/modulo-52-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-El módulo requiere Personas y bienes y Acto jurídico, porque el hecho gravado suele ser un acto o una propiedad, y para analizarlos hay que conocer sus categorías civiles. Se ubica al inicio de la zona de finanzas del bloque.
+El módulo se apoya en Obligaciones y Contratos civiles, porque una sociedad nace de un contrato y vive de relaciones de obligaciones con terceros. Sin esas bases, las reglas sobre responsabilidad de los socios o sobre aportes se entienden mal.
 
-Se conecta con Litigación tributaria y aduanera, que continúa con auditorías y reclamaciones; con Sociedades y gobierno corporativo, porque el régimen tributario de la empresa influye en su estructura; con Contabilidad, finanzas y peritaje económico, que entrega los números; con Banca, mercado de valores y fintech, y con Libre competencia y protección del consumidor. También se relaciona con Derecho constitucional, por los principios de legalidad e igualdad, y con Delitos económicos, por los delitos tributarios.
+Es el módulo troncal del bloque de empresa. De él parten Contratos comerciales y fusiones y adquisiciones, que estudia lo que la sociedad contrata y las operaciones sobre ella; Startups, venture capital y emprendimiento, que aplica estas piezas a empresas jóvenes; Contabilidad, finanzas y peritaje económico y Banca, mercado de valores y fintech, que explican su información y su financiamiento. También se relaciona con Derecho colectivo del trabajo y con Delitos económicos y compliance.
 
-Es el módulo que da el vocabulario básico para comprender cualquier tema tributario y leer con criterio lo que publica el Servicio de Impuestos Internos.
+Quien comprende este módulo puede leer la estructura de cualquier empresa: preguntar qué tipo de sociedad es suele ser el primer paso para entender sus riesgos, su gobierno y sus límites de responsabilidad.
 
 ## 🧰 Antes de empezar
 
-No se necesita saber de contabilidad, aunque ayuda tener a mano las ideas de ingreso, gasto y utilidad. Los impuestos cambian con frecuencia: por eso, cada vez que una clase use una tasa o un régimen, se verifica en el sitio del Servicio de Impuestos Internos y en la norma vigente.
+Se necesita tener presente qué es un contrato y qué es una obligación, y la diferencia entre persona natural y jurídica. No hace falta saber contabilidad. Conviene manejar la idea de patrimonio como el conjunto de bienes y deudas de una persona.
 
-Para cada impuesto, contesta cuatro preguntas: qué grava, quién lo paga, cómo se calcula y cómo se controla. Todos los ejemplos numéricos son FICTICIOS y simples.
+Para cada tipo societario, completa un cuadro con quiénes son los socios, qué responsabilidad tienen, cómo se administra y cómo se sale. Las reglas exactas de capital, quórum y plazos se verifican en la norma vigente y en la Comisión para el Mercado Financiero en el caso de sociedades abiertas. Los casos son FICTICIOS.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-52-01"></a>
-- **52-01 · Principios constitucionales de la tributación** — Presenta los principios que limitan el poder de cobrar impuestos, como la legalidad y la igualdad, y qué ocurre cuando una norma los desconoce.  
-  <sub>[← 51-20](modulo-51.md#clase-51-20) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-02 →](#clase-52-02)</sub>
+- **52-01 · Contrato de sociedad y personalidad jurídica** — Explica cómo se forma una sociedad por contrato y qué significa que tenga personalidad propia, con bienes, deudas y derechos distintos de los de sus socios.  
+  <sub>[← 51-21](modulo-51.md#clase-51-21) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-02 →](#clase-52-02)</sub>
 <a id="clase-52-02"></a>
-- **52-02 · Potestad tributaria y fuentes del derecho tributario** — Explica quién puede crear impuestos y cuáles son las fuentes del Derecho tributario, desde la Constitución hasta los criterios del servicio fiscalizador.  
+- **52-02 · Clasificación de las sociedades y sus elementos** — Presenta los elementos comunes de toda sociedad y los criterios con que se clasifican, para ordenar los tipos que se estudian después.  
   <sub>[← 52-01](#clase-52-01) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-03 →](#clase-52-03)</sub>
 <a id="clase-52-03"></a>
-- **52-03 · Hecho gravado, obligación tributaria y sujetos** — Define cuándo nace un impuesto, quién lo debe y cómo se identifican los sujetos con un ejemplo ficticio.  
+- **52-03 · Sociedad colectiva y sociedad en comandita** — Describe dos formas en que los socios responden de manera más amplia, quiénes administran en cada una y qué ventajas y riesgos tienen frente a otros tipos.  
   <sub>[← 52-02](#clase-52-02) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-04 →](#clase-52-04)</sub>
 <a id="clase-52-04"></a>
-- **52-04 · Interpretación y elusión tributaria** — Enseña cómo se interpretan las normas tributarias y qué significa eludir un impuesto con formas jurídicas artificiales.  
+- **52-04 · Sociedad de responsabilidad limitada** — Explica cómo funciona esta sociedad, hasta dónde responden los socios por las deudas y para qué tipo de proyectos pequeños suele elegirse.  
   <sub>[← 52-03](#clase-52-03) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-05 →](#clase-52-05)</sub>
 <a id="clase-52-05"></a>
-- **52-05 · Norma general antielusión** — Presenta el mecanismo que permite desconocer ciertas estructuras abusivas, sus requisitos y su procedimiento; el texto vigente se consulta en la fuente oficial.  
+- **52-05 · Sociedad por acciones** — Presenta esta forma flexible de sociedad, donde los estatutos tienen amplio margen de libertad, y por qué es popular entre quienes emprenden.  
   <sub>[← 52-04](#clase-52-04) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-06 →](#clase-52-06)</sub>
 <a id="clase-52-06"></a>
-- **52-06 · Código Tributario: deberes formales del contribuyente** — Describe los deberes de los contribuyentes, como inscribirse, emitir documentos y llevar registros, y por qué se sanciona incumplirlos aunque no haya deuda.  
+- **52-06 · Empresa individual de responsabilidad limitada y empresas de menor tamaño** — Describe la empresa de una sola persona con responsabilidad limitada y los regímenes simplificados pensados para empresas de menor tamaño.  
   <sub>[← 52-05](#clase-52-05) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-07 →](#clase-52-07)</sub>
 <a id="clase-52-07"></a>
-- **52-07 · Servicio de Impuestos Internos: organización y facultades** — Explica cómo está organizado el servicio fiscalizador, qué facultades tiene y cuáles son sus límites.  
+- **52-07 · Sociedad anónima: constitución y capital** — Explica cómo se constituye una sociedad anónima, cómo se forma su capital y qué órganos la gobiernan.  
   <sub>[← 52-06](#clase-52-06) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-08 →](#clase-52-08)</sub>
 <a id="clase-52-08"></a>
-- **52-08 · Impuesto a la renta: conceptos de renta y de ingreso** — Distingue entre ingreso y renta y explica cuándo se considera que una persona ha obtenido una renta gravada.  
+- **52-08 · Sociedades anónimas abiertas y cerradas** — Distingue las sociedades anónimas abiertas de las cerradas y explica por qué las primeras, al captar ahorro del público, están más reguladas.  
   <sub>[← 52-07](#clase-52-07) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-09 →](#clase-52-09)</sub>
 <a id="clase-52-09"></a>
-- **52-09 · Rentas del capital y primera categoría** — Explica cómo tributan, en términos generales, las rentas del capital y las empresas, que se ubican en la primera categoría.  
+- **52-09 · Acciones, series y derechos de los accionistas** — Enseña qué es una acción, cómo se agrupan en series con derechos distintos y qué derechos políticos y económicos entrega a su titular.  
   <sub>[← 52-08](#clase-52-08) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-10 →](#clase-52-10)</sub>
 <a id="clase-52-10"></a>
-- **52-10 · Rentas del trabajo y segunda categoría** — Describe cómo tributan los sueldos y los honorarios en la segunda categoría y en qué se diferencian en términos generales.  
+- **52-10 · Junta de accionistas y quórum** — Explica cómo se convoca y decide la junta de accionistas y qué es el quórum, con un ejemplo ficticio de votación.  
   <sub>[← 52-09](#clase-52-09) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-11 →](#clase-52-11)</sub>
 <a id="clase-52-11"></a>
-- **52-11 · Impuestos finales: global complementario y adicional** — Presenta los impuestos que pagan las personas sobre el total de sus rentas y los que afectan a quienes residen en el extranjero.  
+- **52-11 · Directorio: deberes, responsabilidad y comités** — Describe los deberes de quienes integran el directorio, cuándo responden por sus decisiones y para qué sirven los comités.  
   <sub>[← 52-10](#clase-52-10) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-12 →](#clase-52-12)</sub>
 <a id="clase-52-12"></a>
-- **52-12 · Regímenes de tributación de la empresa** — Compara los regímenes entre los que puede elegir una empresa y qué criterios hay detrás de cada uno; las condiciones vigentes se revisan en la fuente oficial.  
+- **52-12 · Gerencia y administración de la sociedad** — Explica el papel de la gerencia y de otros administradores y cómo se delimitan sus poderes frente a los del directorio.  
   <sub>[← 52-11](#clase-52-11) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-13 →](#clase-52-13)</sub>
 <a id="clase-52-13"></a>
-- **52-13 · Impuesto al valor agregado: hecho gravado y crédito fiscal** — Explica cuándo nace el IVA y cómo el crédito fiscal permite descontar lo pagado en las compras, con un ejemplo ficticio de cadena de venta.  
+- **52-13 · Derechos de minorías y derecho a retiro** — Presenta cómo se protege a quienes tienen poca participación y en qué casos pueden retirarse de la sociedad recibiendo el valor de sus acciones.  
   <sub>[← 52-12](#clase-52-12) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-14 →](#clase-52-14)</sub>
 <a id="clase-52-14"></a>
-- **52-14 · Exportaciones y régimen de IVA** — Describe por qué ciertas exportaciones reciben un trato especial en el IVA y cómo se recupera el impuesto pagado en los insumos.  
+- **52-14 · Transformación, fusión y división de sociedades** — Explica tres formas de reorganizar una sociedad: cambiar de tipo, unirse con otra o dividirse, y cómo se cuidan los intereses de socios y acreedores.  
   <sub>[← 52-13](#clase-52-13) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-15 →](#clase-52-15)</sub>
 <a id="clase-52-15"></a>
-- **52-15 · Impuestos a las herencias y donaciones** — Presenta cómo tributan los bienes que se transmiten por causa de muerte y los que se dan en donación.  
+- **52-15 · Disolución y liquidación societaria** — Describe las causas por las que termina una sociedad y cómo se paga a los acreedores y se reparte lo que queda entre los socios.  
   <sub>[← 52-14](#clase-52-14) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-16 →](#clase-52-16)</sub>
 <a id="clase-52-16"></a>
-- **52-16 · Impuestos específicos y contribuciones de bienes raíces** — Explica los impuestos a ciertos productos y las contribuciones que gravan la propiedad de bienes raíces.  
+- **52-16 · Cooperativas y otras organizaciones de la economía social** — Presenta las cooperativas y otras organizaciones de economía social, que se rigen por principios de ayuda mutua y participación y no solo por el capital aportado.  
   <sub>[← 52-15](#clase-52-15) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-17 →](#clase-52-17)</sub>
 <a id="clase-52-17"></a>
-- **52-17 · Tributación municipal: patentes y derechos** — Describe las patentes y derechos que cobran los municipios, quién los paga y cómo se calcula lo debido en términos generales.  
+- **52-17 · Grupos empresariales y sociedades relacionadas** — Explica qué es un grupo de empresas, cuándo hay sociedades relacionadas y por qué las operaciones entre ellas exigen resguardos.  
   <sub>[← 52-16](#clase-52-16) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-18 →](#clase-52-18)</sub>
 <a id="clase-52-18"></a>
-- **52-18 · Tributación internacional y convenios para evitar la doble imposición** — Explica cómo los convenios evitan que una misma renta pague impuesto en dos países y qué reparto de derechos establecen.  
+- **52-18 · Empresa familiar: protocolo, sucesión y gobierno** — Enseña cómo una familia propietaria puede ordenar con un protocolo las reglas de gobierno, la sucesión y la salida de familiares de la empresa.  
   <sub>[← 52-17](#clase-52-17) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-19 →](#clase-52-19)</sub>
 <a id="clase-52-19"></a>
-- **52-19 · Precios de transferencia** — Presenta cómo se controla que los precios pactados entre empresas relacionadas se parezcan a los de mercado.  
+- **52-19 · Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica** — Explica qué son los programas de cumplimiento y en qué casos una empresa puede responder penalmente, para entender por qué el directorio se interesa en ellos.  
   <sub>[← 52-18](#clase-52-18) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-20 →](#clase-52-20)</sub>
 <a id="clase-52-20"></a>
-- **52-20 · Tributación internacional: residencia, fuente y establecimiento permanente** — Enseña los criterios de residencia, fuente y establecimiento permanente para decidir dónde y cómo tributa quien tiene vínculos con varios países.  
+- **52-20 · Juntas ordinarias y extraordinarias de accionistas: citación, celebración y acta** — Se centra en la parte práctica de una junta: cómo se prepara la citación, qué debe decir, cómo se celebra y cómo se redacta el acta. Complementa la clase teórica sobre juntas y quórum.  
   <sub>[← 52-19](#clase-52-19) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-21 →](#clase-52-21)</sub>
 <a id="clase-52-21"></a>
-- **52-21 · Infracciones y delitos tributarios** — Distingue las infracciones administrativas de los delitos tributarios y explica cómo se diferencian sus sanciones; el detalle se verifica en la fuente oficial.  
+- **52-21 · Sesiones del directorio y de sus comités: auditoría, riesgos y cumplimiento** — Describe cómo funcionan las sesiones del directorio y de sus comités de auditoría, riesgos y cumplimiento, y qué registros se llevan de ellas.  
   <sub>[← 52-20](#clase-52-20) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-22 →](#clase-52-22)</sub>
 <a id="clase-52-22"></a>
-- **52-22 · Planificación tributaria lícita y cumplimiento** — Explica qué decisiones son legítimas al organizar los negocios y qué prácticas de cumplimiento reducen el riesgo de sanciones.  
+- **52-22 · Conflictos societarios y de administración: vías de solución** — Presenta las vías para resolver conflictos entre socios y administradores, como la negociación, la mediación, el arbitraje y el juicio, y cuándo conviene cada una.  
   <sub>[← 52-21](#clase-52-21) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-23 →](#clase-52-23)</sub>
 <a id="clase-52-23"></a>
-- **52-23 · Impuesto de timbres y estampillas y operaciones de crédito de dinero** — Presenta el impuesto que grava ciertos documentos y operaciones de crédito de dinero y por qué se paga al emitirlos.  
+- **52-23 · Constitución de sociedades y entrada y salida de socios: negociación y acuerdos** — Enseña a analizar la entrada o salida de un socio: cómo se valora su participación, qué se negocia y cómo se redacta el acuerdo.  
   <sub>[← 52-22](#clase-52-22) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-24 →](#clase-52-24)</sub>
 <a id="clase-52-24"></a>
 - **52-24 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
@@ -137,52 +137,52 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 
 ## 💡 Conceptos clave
 
-### Principio de legalidad tributaria
+### Personalidad jurídica
 
-No hay impuesto sin ley que lo cree. La potestad de cobrar impuestos se ejerce dentro de límites constitucionales de igualdad, proporcionalidad y no confiscatoriedad.
+La sociedad es una persona distinta de sus socios. Es como una persona nueva con su propio carné: puede tener cuenta bancaria, firmar contratos y contraer deudas. Si la sociedad FICTICIA «Panadería Sur» debe dinero, la deuda es de ella y no de sus socios, salvo excepciones que el módulo estudia.
 
-### Hecho gravado
+### Responsabilidad limitada
 
-Es la situación que, al ocurrir, genera la obligación de pagar. Por ejemplo, vender un producto en el IVA o percibir una renta en el impuesto a la renta. Identificarlo es el primer paso de cualquier análisis.
+En varios tipos, los socios solo arriesgan lo que aportaron. Pero hay casos en que se responde más allá, por la forma social o por conductas ilícitas. Elegir tipo es elegir cuánto riesgo se asume.
 
-### Elusión y evasión
+### Gobierno de la sociedad anónima
 
-La evasión oculta hechos para no pagar; la elusión usa formas jurídicas artificiales para reducir el impuesto. La norma antielusión permite desconocer ciertas estructuras abusivas, y distinguirla de la planificación lícita es clave.
+La junta de accionistas decide los asuntos fundamentales, el directorio fija la estrategia y controla, y la gerencia ejecuta. Una pequeña empresa FICTICIA puede confundir estos roles; el Derecho los separa para proteger a quienes invierten.
 
-### Crédito fiscal en el IVA
+### Derechos de minorías
 
-Cada empresa FICTICIA paga el IVA por sus ventas y descuenta el que pagó en sus compras. Así el impuesto grava el valor agregado en cada etapa.
+Quienes tienen poco capital igualmente poseen derechos de información, voto y, en ciertos casos, retiro. Evitan que la mayoría decida sin límites.
 
-### Doble imposición
+### Transformación y reorganización
 
-Cuando una renta puede ser gravada en dos países, los convenios reparten el derecho a cobrar. Residencia, fuente y establecimiento permanente son las nociones centrales.
+Una sociedad puede cambiar de tipo, fusionarse o dividirse sin disolverse, con reglas para proteger a socios y acreedores.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que planificar impuestos es siempre evasión. | La planificación lícita aprovecha opciones que la ley permite; la elusión y la evasión son otra cosa. |
-| Pensar que el IVA lo paga, en definitiva, la empresa que vende. | En general lo soporta el consumidor final; la empresa lo recauda y lo traspasa al Fisco, descontando el que pagó en sus compras. |
-| Confundir contribuciones con patentes municipales. | Son tributos diferentes con hechos gravados y destinatarios distintos. |
-| Suponer que una tasa vista en un resumen sigue vigente. | Las tasas se verifican en el sitio del Servicio de Impuestos Internos. |
-| Ignorar los deberes formales. | Llevar registros, emitir documentos y declarar a tiempo evita sanciones aunque no haya deuda. |
-| Creer que los convenios eliminan todo impuesto. | Solo evitan que una misma renta se grave dos veces; no la dejan sin gravar. |
+| Creer que cualquier sociedad limita siempre la responsabilidad de sus socios. | Depende del tipo y de la conducta; hay excepciones. |
+| Confundir socio con administrador. | Un socio aporta y participa; un administrador gestiona. Pueden ser la misma persona o no. |
+| Asumir que una sociedad por acciones y una anónima son lo mismo. | Son tipos distintos, con flexibilidad y exigencias diferentes. |
+| Pensar que las actas son un formalismo. | Prueban lo acordado y condicionan la validez de las decisiones. |
+| Suponer que la empresa familiar no necesita reglas especiales. | Mezclar vínculos familiares y de negocio exige protocolos de gobierno y sucesión. |
+| Creer que el cumplimiento normativo es solo un asunto del área legal. | Involucra al directorio y a la gerencia y puede afectar la responsabilidad penal de la persona jurídica. |
 
 ## ✅ Al terminar podrás
 
-- Podrás explicar los principios constitucionales de la tributación y las fuentes del derecho tributario.
-- Podrás identificar el hecho gravado, el sujeto y la base en un caso FICTICIO.
-- Podrás explicar la diferencia entre elusión, evasión y planificación lícita.
-- Podrás comparar las categorías del impuesto a la renta y los regímenes de la empresa.
-- Podrás explicar el funcionamiento del IVA y del crédito fiscal.
-- Podrás describir los conceptos de residencia, fuente y establecimiento permanente.
-- Podrás reconocer infracciones y delitos tributarios y sus consecuencias.
+- Podrás explicar la personalidad jurídica y la responsabilidad según el tipo de sociedad.
+- Podrás comparar sociedad colectiva, comandita, responsabilidad limitada, por acciones y anónima.
+- Podrás describir el funcionamiento de la junta, el directorio y la gerencia.
+- Podrás explicar los derechos de las minorías y el derecho a retiro.
+- Podrás distinguir transformación, fusión, división, disolución y liquidación.
+- Podrás preparar la citación y el acta de una junta o sesión de directorio FICTICIA.
+- Podrás sugerir una solución a un conflicto societario con entrada o salida de socios.
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia en el orden del módulo y, al final de cada impuesto, escribe una ficha con hecho gravado, sujeto, base, tasa y control. Cuando llegues al impuesto a la renta y al IVA, calcula un ejemplo FICTICIO sencillo para ver la lógica.
+Primero estudia los tipos de sociedad, luego la sociedad anónima y su gobierno, después las transformaciones y por último las prácticas. Haz una tabla comparativa de tipos con cinco columnas: constitución, capital, responsabilidad, administración y salida. Redacta, con un caso FICTICIO, la citación y el acta de una junta.
 
-El laboratorio adversarial de este módulo pone ejemplos tributarios con fallas: una tasa desactualizada, un crédito fiscal mal descontado, una operación llamada «planificación» que en realidad oculta hechos. Debes explicar qué falla y qué fuente lo corrige. Desconfía de cualquier cifra que entregue una IA. Resuelve la evaluación aplicada y la integración, y verifica cada tasa y régimen en la fuente oficial.
+En el laboratorio adversarial aparecen estatutos y actas con trampas: un quórum mal calculado, una citación a junta con contenido incompleto, un tipo de sociedad que no calza con el proyecto. Tu tarea es hallarlas y justificar la corrección. Si una IA te resume derechos de accionistas, contrástalo con la fuente. Resuelve luego la evaluación aplicada y la integración; verifica cada requisito en la norma vigente.
 
 ## 🏛️ Fuentes del módulo
 
@@ -190,11 +190,10 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de el Código Tributario y las leyes de impuestos, para citarlas con jurisdicción, número y fecha de consulta. |
-| [Servicio de Impuestos Internos](https://www.sii.cl) | Circulares, oficios, formularios y tasas vigentes. |
-| [Servicio Nacional de Aduanas](https://www.aduana.cl) | Impuestos de comercio exterior. |
-| [Tribunal Constitucional](https://www.tcchile.cl) | Jurisprudencia sobre principios tributarios. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias de cortes que revisan asuntos tributarios, para ubicar tribunal, rol y fecha de los criterios que se comentan. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas sobre sociedades y empresas, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Comisión para el Mercado Financiero](https://www.cmfchile.cl) | Sociedades anónimas abiertas y gobierno corporativo. |
+| [Servicio de Impuestos Internos](https://www.sii.cl) | Inicio de actividades y obligaciones de las sociedades. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias sobre responsabilidad de socios y administradores, nulidad de acuerdos y conflictos societarios, con tribunal, rol y fecha. |
 
 ## 🔗 Dónde encaja
 
@@ -202,8 +201,8 @@ Este módulo pertenece al [bloque E](../bloques/E/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 18 · Personas y bienes](modulo-18.md)
-- [Módulo 19 · Acto jurídico](modulo-19.md)
+- [Módulo 22 · Obligaciones](modulo-22.md)
+- [Módulo 23 · Contratos civiles](modulo-23.md)
 
 ## 📚 Clases
 
@@ -211,101 +210,88 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 52-01 | Principios constitucionales de la tributación | contenido | planificada |
-| 52-02 | Potestad tributaria y fuentes del derecho tributario | contenido | planificada |
-| 52-03 | Hecho gravado, obligación tributaria y sujetos | contenido | planificada |
-| 52-04 | Interpretación y elusión tributaria | contenido | planificada |
-| 52-05 | Norma general antielusión | contenido | planificada |
-| 52-06 | Código Tributario: deberes formales del contribuyente | contenido | planificada |
-| 52-07 | Servicio de Impuestos Internos: organización y facultades | contenido | planificada |
-| 52-08 | Impuesto a la renta: conceptos de renta y de ingreso | contenido | planificada |
-| 52-09 | Rentas del capital y primera categoría | contenido | planificada |
-| 52-10 | Rentas del trabajo y segunda categoría | contenido | planificada |
-| 52-11 | Impuestos finales: global complementario y adicional | contenido | planificada |
-| 52-12 | Regímenes de tributación de la empresa | contenido | planificada |
-| 52-13 | Impuesto al valor agregado: hecho gravado y crédito fiscal | contenido | planificada |
-| 52-14 | Exportaciones y régimen de IVA | contenido | planificada |
-| 52-15 | Impuestos a las herencias y donaciones | contenido | planificada |
-| 52-16 | Impuestos específicos y contribuciones de bienes raíces | contenido | planificada |
-| 52-17 | Tributación municipal: patentes y derechos | contenido | planificada |
-| 52-18 | Tributación internacional y convenios para evitar la doble imposición | contenido | planificada |
-| 52-19 | Precios de transferencia | contenido | planificada |
-| 52-20 | Tributación internacional: residencia, fuente y establecimiento permanente | contenido | planificada |
-| 52-21 | Infracciones y delitos tributarios | contenido | planificada |
-| 52-22 | Planificación tributaria lícita y cumplimiento | contenido | planificada |
-| 52-23 | Impuesto de timbres y estampillas y operaciones de crédito de dinero | contenido | planificada |
+| 52-01 | Contrato de sociedad y personalidad jurídica | contenido | planificada |
+| 52-02 | Clasificación de las sociedades y sus elementos | contenido | planificada |
+| 52-03 | Sociedad colectiva y sociedad en comandita | contenido | planificada |
+| 52-04 | Sociedad de responsabilidad limitada | contenido | planificada |
+| 52-05 | Sociedad por acciones | contenido | planificada |
+| 52-06 | Empresa individual de responsabilidad limitada y empresas de menor tamaño | contenido | planificada |
+| 52-07 | Sociedad anónima: constitución y capital | contenido | planificada |
+| 52-08 | Sociedades anónimas abiertas y cerradas | contenido | planificada |
+| 52-09 | Acciones, series y derechos de los accionistas | contenido | planificada |
+| 52-10 | Junta de accionistas y quórum | contenido | planificada |
+| 52-11 | Directorio: deberes, responsabilidad y comités | contenido | planificada |
+| 52-12 | Gerencia y administración de la sociedad | contenido | planificada |
+| 52-13 | Derechos de minorías y derecho a retiro | contenido | planificada |
+| 52-14 | Transformación, fusión y división de sociedades | contenido | planificada |
+| 52-15 | Disolución y liquidación societaria | contenido | planificada |
+| 52-16 | Cooperativas y otras organizaciones de la economía social | contenido | planificada |
+| 52-17 | Grupos empresariales y sociedades relacionadas | contenido | planificada |
+| 52-18 | Empresa familiar: protocolo, sucesión y gobierno | contenido | planificada |
+| 52-19 | Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica | contenido | planificada |
+| 52-20 | Juntas ordinarias y extraordinarias de accionistas: citación, celebración y acta | contenido | planificada |
+| 52-21 | Sesiones del directorio y de sus comités: auditoría, riesgos y cumplimiento | contenido | planificada |
+| 52-22 | Conflictos societarios y de administración: vías de solución | contenido | planificada |
+| 52-23 | Constitución de sociedades y entrada y salida de socios: negociación y acuerdos | contenido | planificada |
 | 52-24 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
 | 52-25 | Evaluación aplicada | cierre | planificada |
 | 52-26 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-64 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
+51 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
 
-- **[abuso de formas jurídicas](../../docs/glosarios/letra-a.md):** Usar contratos o estructuras legales solo para pagar menos impuesto, sin una razón real de negocio.
-- **[avalúo fiscal](../../docs/glosarios/letra-a.md):** Valor que el Estado le asigna a una propiedad para calcular los impuestos que debe pagar.
-- **[base imponible](../../docs/glosarios/letra-b.md):** Monto sobre el cual se calcula el impuesto que hay que pagar.
-- **[boleta](../../docs/glosarios/letra-b.md):** Comprobante que se entrega a quien compra como consumidor final.
-- **[contabilidad tributaria](../../docs/glosarios/letra-c.md):** Registros de la empresa que sirven para calcular y justificar los impuestos que paga.
-- **[contribución de bienes raíces](../../docs/glosarios/letra-c.md):** Impuesto que se paga cada año por ser dueño de una casa, terreno u otro inmueble.
-- **[contribuyente](../../docs/glosarios/letra-c.md):** Persona o empresa que debe pagar un impuesto.
-- **[convenio para evitar la doble tributación](../../docs/glosarios/letra-c.md):** Tratado entre países para que una misma ganancia no pague impuestos dos veces.
-- **[crédito fiscal](../../docs/glosarios/letra-c.md):** Descuento del IVA ya pagado en las compras contra el IVA cobrado en las ventas.
-- **[débito fiscal](../../docs/glosarios/letra-d.md):** El IVA que cobra el vendedor a sus clientes y debe entregar al Fisco.
-- **[declaración de impuestos](../../docs/glosarios/letra-d.md):** Informe que se presenta al Servicio de Impuestos Internos con los ingresos y datos para calcular el impuesto.
-- **[derechos municipales](../../docs/glosarios/letra-d.md):** Pagos que se hacen a la municipalidad por permisos y servicios, como construir.
-- **[devolución de impuestos](../../docs/glosarios/letra-d.md):** Dinero que el Fisco regresa al contribuyente cuando pagó de más.
-- **[doble imposición](../../docs/glosarios/letra-d.md):** Que el mismo ingreso pague impuestos en dos países.
-- **[documento tributario electrónico](../../docs/glosarios/letra-d.md):** Factura, boleta u otro papel de venta emitido por medios electrónicos y reconocido por el Fisco.
-- **[elusión tributaria](../../docs/glosarios/letra-e.md):** Usar maniobras artificiosas para pagar menos impuestos sin violar directamente la ley.
-- **[establecimiento permanente](../../docs/glosarios/letra-e.md):** Presencia estable de una empresa extranjera en otro país, que justifica cobrarle impuestos allí.
-- **[evasión tributaria](../../docs/glosarios/letra-e.md):** Ocultar ingresos o engañar para no pagar impuestos.
-- **[exención tributaria](../../docs/glosarios/letra-e.md):** Caso en que la ley dice que, aunque se cumpla la situación gravada, no se paga el impuesto.
-- **[exportación](../../docs/glosarios/letra-e.md):** Venta de bienes o servicios al extranjero.
-- **[factura](../../docs/glosarios/letra-f.md):** Documento que un vendedor entrega para registrar una venta, con datos del comprador y los impuestos.
-- **[giro de impuestos](../../docs/glosarios/letra-g.md):** Cobro formal que el Fisco emite cuando determina que se debe un impuesto.
-- **[hecho gravado](../../docs/glosarios/letra-h.md):** Situación que, cuando ocurre, hace nacer la obligación de pagar un impuesto.
-- **[igualdad tributaria](../../docs/glosarios/letra-i.md):** Los impuestos deben tratar de igual forma a quienes están en la misma situación y no discriminar sin razón.
-- **[impuesto](../../docs/glosarios/letra-i.md):** Pago al Estado que no da nada a cambio en forma directa; sirve para financiar el gasto de todos.
-- **[impuesto a la herencia](../../docs/glosarios/letra-i.md):** Impuesto que se paga al recibir bienes de una persona fallecida.
-- **[impuesto a la renta](../../docs/glosarios/letra-i.md):** Impuesto que se paga por las ganancias o ingresos que se obtienen en un año.
-- **[impuesto a las donaciones](../../docs/glosarios/letra-i.md):** Impuesto por recibir bienes en vida como regalo de otra persona.
-- **[impuesto adicional](../../docs/glosarios/letra-i.md):** Impuesto que paga quien no vive ni tiene domicilio en Chile por rentas obtenidas en el país.
-- **[impuesto al valor agregado](../../docs/glosarios/letra-i.md):** Impuesto que se cobra en cada venta, sobre el valor que se agrega.
-- **[impuesto de primera categoría](../../docs/glosarios/letra-i.md):** Impuesto que pagan las empresas por las utilidades de su actividad.
-- **[impuesto de segunda categoría](../../docs/glosarios/letra-i.md):** Impuesto que pagan trabajadores dependientes y algunos profesionales sobre sus sueldos.
-- **[impuesto global complementario](../../docs/glosarios/letra-i.md):** Impuesto anual que pagan las personas por el total de sus ingresos del año.
-- **[infracción tributaria](../../docs/glosarios/letra-i.md):** Incumplimiento de una norma tributaria que puede ser sancionado con multa.
-- **[ingreso no constitutivo de renta](../../docs/glosarios/letra-i.md):** Dinero que recibes pero que la ley dice que no cuenta como ganancia para efectos de impuesto.
-- **[inicio de actividades](../../docs/glosarios/letra-i.md):** Aviso formal al Servicio de Impuestos Internos de que una persona o empresa comienza a trabajar o a vender.
-- **[intercambio de información tributaria](../../docs/glosarios/letra-i.md):** Cooperación entre autoridades de distintos países para compartir datos y controlar impuestos.
-- **[no confiscatoriedad](../../docs/glosarios/letra-n.md):** Los impuestos no pueden ser tan altos que le quiten a la persona lo que es suyo.
-- **[norma general antielusión](../../docs/glosarios/letra-n.md):** Regla que permite al Fisco desconocer operaciones hechas solo para no pagar impuestos.
-- **[obligación tributaria](../../docs/glosarios/letra-o.md):** Deber de pagar un impuesto que nace cuando se cumple lo que la ley describe.
-- **[operación renta](../../docs/glosarios/letra-o.md):** Período anual en que las personas y empresas declaran sus rentas del año anterior.
-- **[pago provisional mensual](../../docs/glosarios/letra-p.md):** Anticipo mensual de impuestos que las empresas pagan antes de la declaración anual.
-- **[paraíso tributario](../../docs/glosarios/letra-p.md):** País o territorio con impuestos muy bajos o poca transparencia usado para ocultar ingresos.
-- **[patente municipal](../../docs/glosarios/letra-p.md):** Permiso y pago anual a la municipalidad para poder operar un negocio.
-- **[planificación tributaria](../../docs/glosarios/letra-p.md):** Ordenar los negocios para pagar los impuestos que corresponde, sin artificios.
-- **[precios de transferencia](../../docs/glosarios/letra-p.md):** Precios entre empresas del mismo grupo, que deben ser similares a los del mercado.
-- **[prescripción tributaria](../../docs/glosarios/letra-p.md):** Pérdida del derecho del Fisco de cobrar o del contribuyente de pedir por el paso del tiempo.
-- **[principio de legalidad tributaria](../../docs/glosarios/letra-p.md):** Solo una ley puede crear o cambiar impuestos; ni una autoridad ni un reglamento pueden hacerlo por sí solos.
-- **[querella por delito tributario](../../docs/glosarios/letra-q.md):** Acción penal que el Fisco presenta contra quien cometió un delito de impuestos.
-- **[régimen de renta atribuida](../../docs/glosarios/letra-r.md):** Forma de tributar en que los dueños pagan impuesto por las utilidades de la empresa, se retiren o no.
-- **[régimen pro pyme](../../docs/glosarios/letra-r.md):** Forma simplificada de tributar pensada para empresas pequeñas y medianas.
-- **[remanente de crédito fiscal](../../docs/glosarios/letra-r.md):** Saldo de IVA a favor que queda cuando el IVA pagado en compras supera el cobrado en ventas.
-- **[renta](../../docs/glosarios/letra-r.md):** Ganancia o ingreso que una persona o empresa obtiene y que la ley considera sujeto a impuesto.
-- **[renta de fuente chilena](../../docs/glosarios/letra-r.md):** Ingresos que provienen de bienes o actividades en Chile y que pagan impuesto aquí.
-- **[residencia tributaria](../../docs/glosarios/letra-r.md):** Lugar donde una persona o empresa se considera vinculada para efectos de pagar impuestos.
-- **[retención de impuestos](../../docs/glosarios/letra-r.md):** Descuento que un tercero hace de un pago para enterarlo al Fisco por cuenta de otro.
-- **[rol único tributario](../../docs/glosarios/letra-r.md):** Número de identificación que usan personas y empresas para sus trámites tributarios.
-- **[simulación tributaria](../../docs/glosarios/letra-s.md):** Fingir un acto o negocio que en realidad no es el que se hizo, para pagar menos impuesto.
-- **[sociedad de inversiones](../../docs/glosarios/letra-s.md):** Empresa creada para administrar inversiones de sus socios, no para producir bienes o servicios.
-- **[sujeto activo](../../docs/glosarios/letra-s.md):** El Estado o ente público que tiene derecho a cobrar el impuesto.
-- **[sujeto pasivo](../../docs/glosarios/letra-s.md):** Quien tiene que pagar el impuesto o cumplir lo que la ley tributaria le exige.
-- **[tasa](../../docs/glosarios/letra-t.md):** Pago por un servicio concreto que el Estado presta a quien lo pide, como un trámite.
-- **[tasa impositiva](../../docs/glosarios/letra-t.md):** Porcentaje que se aplica sobre el monto gravado para saber cuánto impuesto se paga.
-- **[tributo](../../docs/glosarios/letra-t.md):** Pago obligatorio que las personas y empresas hacen al Estado para financiar los gastos públicos.
+- **[acción](../../docs/glosarios/letra-a.md):** Parte de la propiedad de una sociedad anónima.
+- **[accionista](../../docs/glosarios/letra-a.md):** Dueño de acciones de una sociedad.
+- **[accionista controlador](../../docs/glosarios/letra-a.md):** Accionista que decide en la práctica los rumbos de la sociedad.
+- **[aporte social](../../docs/glosarios/letra-a.md):** Lo que cada socio pone en la sociedad: dinero, bienes o trabajo.
+- **[capital social](../../docs/glosarios/letra-c.md):** Suma de aportes que los socios entregan a la sociedad.
+- **[comité de directores](../../docs/glosarios/letra-c.md):** Grupo de directores que revisa operaciones sensibles de la sociedad.
+- **[contrato de sociedad](../../docs/glosarios/letra-c.md):** Acuerdo entre dos o más personas para aportar bienes o trabajo y repartirse las ganancias.
+- **[cooperativa](../../docs/glosarios/letra-c.md):** Organización de personas que se unen para hacer actividades útiles a todas.
+- **[deber de diligencia](../../docs/glosarios/letra-d.md):** Obligación de administrar con el cuidado de una persona prudente.
+- **[deber de lealtad](../../docs/glosarios/letra-d.md):** Obligación de no anteponer el interés propio al de la sociedad.
+- **[derecho a retiro](../../docs/glosarios/letra-d.md):** Derecho a salirse de la sociedad recibiendo el valor de las acciones.
+- **[derecho a voto](../../docs/glosarios/letra-d.md):** Poder de los accionistas para decidir en las juntas.
+- **[director](../../docs/glosarios/letra-d.md):** Persona elegida para integrar el directorio de una sociedad anónima.
+- **[directorio](../../docs/glosarios/letra-d.md):** El grupo de personas que dirige y administra una organización.
+- **[disolución de sociedad](../../docs/glosarios/letra-d.md):** Término de la sociedad por causa legal o por acuerdo.
+- **[dividendo](../../docs/glosarios/letra-d.md):** Parte de las ganancias que se reparte a los accionistas.
+- **[división de sociedad](../../docs/glosarios/letra-d.md):** Repartir una sociedad en dos o más nuevas.
+- **[empresa filial y coligada](../../docs/glosarios/letra-e.md):** Empresas controladas por otra o con participación importante de otra.
+- **[empresa individual de responsabilidad limitada](../../docs/glosarios/letra-e.md):** Forma de que una persona tenga su negocio con patrimonio separado del personal.
+- **[empresa (laboral)](../../docs/glosarios/letra-e.md):** Conjunto de personas y medios organizados bajo una dirección para un fin, aunque tenga varios locales.
+- **[escritura de constitución](../../docs/glosarios/letra-e.md):** Documento donde se crea una sociedad.
+- **[estatutos sociales](../../docs/glosarios/letra-e.md):** Reglas internas que gobiernan la sociedad.
+- **[fusión de sociedades](../../docs/glosarios/letra-f.md):** Unión de dos empresas en una sola.
+- **[gerente](../../docs/glosarios/letra-g.md):** Persona que administra el día a día de la empresa.
+- **[gobierno corporativo](../../docs/glosarios/letra-g.md):** Reglas y prácticas con que se dirige y controla una empresa.
+- **[grupo empresarial](../../docs/glosarios/letra-g.md):** Conjunto de empresas bajo un mismo control.
+- **[junta de accionistas](../../docs/glosarios/letra-j.md):** Reunión de los dueños de acciones para tomar decisiones importantes.
+- **[junta extraordinaria de accionistas](../../docs/glosarios/letra-j.md):** Reunión especial de dueños para decidir temas importantes.
+- **[junta ordinaria de accionistas](../../docs/glosarios/letra-j.md):** Reunión anual de dueños para revisar el balance y elegir directores.
+- **[liquidación de sociedad](../../docs/glosarios/letra-l.md):** Proceso de vender bienes y pagar deudas al terminar la sociedad.
+- **[minoría](../../docs/glosarios/letra-m.md):** Socios con menos votos, que la ley protege de abusos.
+- **[modelo de prevención de delitos](../../docs/glosarios/letra-m.md):** Es el sistema que una empresa adopta para evitar que se cometan delitos dentro de ella.
+- **[objeto social](../../docs/glosarios/letra-o.md):** Actividad a la que se dedica la sociedad.
+- **[operación con partes relacionadas](../../docs/glosarios/letra-o.md):** Negocio entre la sociedad y personas ligadas a ella.
+- **[personalidad jurídica](../../docs/glosarios/letra-p.md):** La capacidad de una persona o una organización para tener derechos y deberes reconocidos por la ley.
+- **[protocolo familiar](../../docs/glosarios/letra-p.md):** Acuerdo escrito de una familia sobre cómo manejar su empresa.
+- **[razón social](../../docs/glosarios/letra-r.md):** Nombre bajo el cual actúa una sociedad.
+- **[responsabilidad penal de la persona jurídica](../../docs/glosarios/letra-r.md):** Es que una empresa u otra organización pueda ser castigada penalmente por delitos cometidos dentro de ella o en su beneficio.
+- **[series de acciones](../../docs/glosarios/letra-s.md):** Clases de acciones con derechos distintos.
+- **[sociedad anónima](../../docs/glosarios/letra-s.md):** Sociedad cuyo capital está dividido en acciones y donde los accionistas responden solo por lo que aportaron.
+- **[sociedad anónima abierta](../../docs/glosarios/letra-s.md):** Sociedad cuyas acciones se transan en el mercado de valores.
+- **[sociedad anónima cerrada](../../docs/glosarios/letra-s.md):** Sociedad cuyas acciones no se ofrecen al público.
+- **[sociedad colectiva](../../docs/glosarios/letra-s.md):** Sociedad donde los socios responden con todo su patrimonio personal.
+- **[sociedad comercial](../../docs/glosarios/letra-s.md):** Sociedad creada para actos de comercio.
+- **[sociedad de capital](../../docs/glosarios/letra-s.md):** Sociedad donde importa el dinero aportado y no quién lo aporta.
+- **[sociedad de personas](../../docs/glosarios/letra-s.md):** Sociedad donde importa quién es cada socio.
+- **[sociedad de responsabilidad limitada](../../docs/glosarios/letra-s.md):** Sociedad donde los socios arriesgan solo lo que aportaron, con pocos socios y poca formalidad.
+- **[sociedad en comandita](../../docs/glosarios/letra-s.md):** Sociedad con socios gestores y socios que solo ponen capital.
+- **[sociedad por acciones](../../docs/glosarios/letra-s.md):** Sociedad flexible creada con estatutos libres, que puede tener un solo dueño.
+- **[socio](../../docs/glosarios/letra-s.md):** Persona que forma parte de una sociedad aportando algo.
+- **[transformación de sociedad](../../docs/glosarios/letra-t.md):** Cambiar el tipo de sociedad sin que la sociedad desaparezca.
 
 ## 🧪 Práctica y cierre
 
@@ -315,8 +301,10 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Tributario](../../rutas/tributario.md)
-- [Abogado del Estado y defensa fiscal](../../rutas/abogado-del-estado.md)
+- [Corporativo y M&A](../../rutas/corporativo.md)
+- [Organizaciones sin fines de lucro](../../rutas/tercer-sector.md)
+- [Abogado interno de empresa](../../rutas/abogado-in-house.md)
+- [Liquidador, veedor y asesor concursal](../../rutas/liquidador-concursal.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

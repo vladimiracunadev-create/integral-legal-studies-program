@@ -4,8 +4,8 @@
   "simple": "Destinar un bien a un fin determinado.",
   "tecnica": "Vinculación jurídica de un bien o patrimonio a una finalidad determinada, que condiciona su uso o disposición.",
   "modulos": [
-   18,
-   24
+   20,
+   26
   ]
  },
  {
@@ -13,7 +13,7 @@
   "simple": "El conjunto de muebles de una casa habitada.",
   "tecnica": "Conjunto de muebles y enseres que alhajan y sirven a una casa habitada.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -21,16 +21,16 @@
   "simple": "Cuando un sistema de inteligencia artificial inventa algo y lo presenta como cierto.",
   "tecnica": "Contenido falso o inexistente, como normas, fallos o citas, que un sistema generativo produce con apariencia de veracidad.",
   "modulos": [
-   18,
-   19,
    20,
    21,
    22,
    23,
+   24,
    25,
-   26,
    27,
-   28
+   28,
+   30,
+   31
   ]
  },
  {
@@ -38,7 +38,7 @@
   "simple": "La intención de quedarse en un lugar.",
   "tecnica": "Elemento subjetivo del domicilio, consistente en la intención real o presunta de permanecer en un lugar determinado.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -46,7 +46,7 @@
   "simple": "La parte del nombre que viene de los padres.",
   "tecnica": "Elemento del nombre que indica la filiación de una persona y que se determina según las reglas sobre filiación y orden de apellidos.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -54,7 +54,7 @@
   "simple": "Rasgo que toda persona tiene por el solo hecho de serlo, como el nombre o el domicilio.",
   "tecnica": "Cualidad jurídica inherente e inseparable de toda persona, que la individualiza y determina su posición ante el Derecho.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -63,7 +63,7 @@
   "tecnica": "Estado contable que presenta activos, pasivos y patrimonio de una entidad a una fecha determinada.",
   "confundir": "No es el estado de resultados, que mide un período.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -72,7 +72,7 @@
   "tecnica": "Cosa susceptible de apropiación y de prestar utilidad, que puede ser objeto de derechos.",
   "confundir": "No toda cosa es un bien: el aire libre no se apropia.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -80,7 +80,7 @@
   "simple": "Bien que no se puede embargar para cobrar una deuda.",
   "tecnica": "Bien que la ley excluye de la ejecución forzada, por razones de humanidad, interés social o por su naturaleza.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -89,7 +89,7 @@
   "tecnica": "Cuerpo legal que regula de forma sistemática y orgánica una materia completa, dividido en partes ordenadas según un plan.",
   "confundir": "No es una simple recopilación de leyes: tiene unidad y plan propio.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -97,7 +97,7 @@
   "simple": "Personas que mueren en un mismo suceso sin saberse quién murió primero.",
   "tecnica": "Personas fallecidas en un mismo acontecimiento sin que pueda saberse el orden de sus muertes, por lo que se presume que murieron al mismo tiempo.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -106,8 +106,8 @@
   "tecnica": "Cosa que depende de otra principal y que, por regla general, sigue su régimen jurídico.",
   "confundir": "No confundir con la obligación o contrato accesorio.",
   "modulos": [
-   18,
-   19
+   20,
+   21
   ]
  },
  {
@@ -116,7 +116,7 @@
   "tecnica": "Cosa que tiene un ser real y puede ser percibida por los sentidos, como un libro o una casa.",
   "confundir": "Se opone a la incorporal, que consiste en derechos.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -124,7 +124,7 @@
   "simple": "Cosa que no es material: consiste en derechos.",
   "tecnica": "Cosa que consiste en meros derechos, reales o personales, como los créditos y las servidumbres.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -133,8 +133,8 @@
   "tecnica": "Auxiliar de la administración de justicia que representa o es oído para resguardar los intereses de personas ausentes en los casos legales.",
   "confundir": "No es abogado contratado por el ausente.",
   "modulos": [
-   18,
-   27
+   20,
+   30
   ]
  },
  {
@@ -143,7 +143,7 @@
   "tecnica": "Actual llamamiento que hace la ley a un asignatario para que acepte o repudie la herencia o legado que se le defiere.",
   "confundir": "No confundir con la apertura de la sucesión, que es el hecho que la hace posible.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -151,7 +151,7 @@
   "simple": "Parte del Derecho que ordena la vida privada corriente: personas, bienes, contratos, familia y herencias.",
   "tecnica": "Rama común del Derecho privado que regula las personas, los bienes, las obligaciones, los contratos, la familia y la sucesión por causa de muerte.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -159,7 +159,7 @@
   "simple": "Derecho que queda esperando hasta que la criatura nazca.",
   "tecnica": "Derecho que se defiere al que está en el vientre materno y permanece suspendido hasta que el nacimiento constituya un principio de existencia.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -167,7 +167,7 @@
   "simple": "Derecho que no tiene un valor directo en dinero.",
   "tecnica": "Derecho subjetivo sin contenido pecuniario inmediato, como los de la personalidad y muchos de familia.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -176,7 +176,7 @@
   "tecnica": "Fecha que la sentencia de muerte presunta fija como la del fallecimiento, según las reglas legales, y desde la que se determinan sus efectos.",
   "confundir": "No es la fecha en que se dicta la sentencia.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -185,7 +185,7 @@
   "tecnica": "Persona declarada en interdicción por dilapidación, privada de la administración de sus bienes y representada por un curador.",
   "confundir": "El derrochador no declarado en interdicción conserva su capacidad.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -194,7 +194,7 @@
   "tecnica": "Procedimiento por el cual los datos personales no pueden asociarse a una persona identificada o identificable.",
   "confundir": "No confundir con la mera seudonimización, que permite reidentificar.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -203,9 +203,9 @@
   "tecnica": "Extinción de una persona jurídica, sociedad o régimen por una causa legal o convenida, seguida por regla general de la liquidación.",
   "confundir": "No confundir con la liquidación, que es la etapa posterior.",
   "modulos": [
-   18,
-   21,
-   24
+   20,
+   23,
+   26
   ]
  },
  {
@@ -214,7 +214,7 @@
   "tecnica": "Domicilio civil que las partes fijan de común acuerdo para los efectos judiciales o extrajudiciales de un acto determinado.",
   "confundir": "No reemplaza el domicilio general de las partes.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -222,7 +222,7 @@
   "simple": "El domicilio que la ley le asigna a alguien por su situación.",
   "tecnica": "Domicilio impuesto por la ley en atención a la condición de la persona, como el de quien vive bajo patria potestad o tutela.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -230,7 +230,7 @@
   "simple": "Perseguir los bienes del deudor para cobrar.",
   "tecnica": "Actividad dirigida a obtener forzadamente el cumplimiento de una obligación realizando bienes del patrimonio del deudor.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -238,7 +238,7 @@
   "simple": "El error que salta a la vista al leer la inscripción o sus antecedentes.",
   "tecnica": "Equivocación evidente que se advierte de la sola lectura de la inscripción o de sus antecedentes y que admite corrección administrativa.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -247,7 +247,7 @@
   "tecnica": "Expresión doctrinal para la vida del ser humano en el vientre materno, previa al nacimiento, que el Derecho protege aunque todavía no hay personalidad civil.",
   "confundir": "No confundir con la existencia legal.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -255,7 +255,7 @@
   "simple": "Resumen de una solicitud o resolución que se publica para que otros se enteren.",
   "tecnica": "Síntesis de un acto, escritura o gestión que la ley ordena publicar o inscribir para dar publicidad a terceros.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -263,7 +263,7 @@
   "simple": "Unión de dos o más organizaciones en una.",
   "tecnica": "Reunión de dos o más entidades en una sola, sea por creación de una nueva o por absorción, con traspaso de sus patrimonios.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -272,7 +272,7 @@
   "tecnica": "Lugar en que una persona se encuentra o vive de modo accidental, sin el ánimo de permanecer que caracteriza al domicilio o residencia.",
   "confundir": "No confundir con domicilio ni residencia.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -280,8 +280,8 @@
   "simple": "Hecho que se da por acreditado.",
   "tecnica": "Hecho que el tribunal o el análisis establece como cierto según la prueba rendida y sobre el cual se aplica el Derecho.",
   "modulos": [
-   18,
-   26
+   20,
+   28
   ]
  },
  {
@@ -290,7 +290,7 @@
   "tecnica": "Herederos testamentarios o legítimos que lo eran del desaparecido a la fecha de la muerte presunta.",
   "confundir": "No confundir con quienes serían sus herederos hoy.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -298,7 +298,7 @@
   "simple": "Atacar en juicio la verdad de algo declarado, por ejemplo una paternidad.",
   "tecnica": "Acción o reclamo destinado a privar de efecto una declaración, filiación, inscripción o acto por no corresponder a la realidad o al Derecho.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -307,7 +307,7 @@
   "tecnica": "Prohibición que la ley impone a determinadas personas para ejecutar ciertos actos, por razones de interés o moralidad.",
   "confundir": "No confundir con la incapacidad general absoluta o relativa.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -316,8 +316,8 @@
   "tecnica": "Persona a quien la ley priva, total o parcialmente, de capacidad de ejercicio, por lo que actúa representada o autorizada.",
   "confundir": "No carece de derechos: le falta poder ejercerlos por sí.",
   "modulos": [
-   18,
-   27
+   20,
+   30
   ]
  },
  {
@@ -325,8 +325,8 @@
   "simple": "Prueba breve, sin juicio contra nadie, para acreditar un hecho.",
   "tecnica": "Diligencia en que se reciben declaraciones de testigos sin contradictorio, para acreditar un hecho en una gestión no contenciosa o previa.",
   "modulos": [
-   18,
-   28
+   20,
+   31
   ]
  },
  {
@@ -334,7 +334,7 @@
   "simple": "Lo que por sí mismo no puede moverse, como la tierra o una mina.",
   "tecnica": "Inmueble que lo es por su propia esencia física, como las tierras y las minas, sin depender de adherencia ni destinación.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -342,9 +342,9 @@
   "simple": "La persona que debe estar en el juicio para que el fallo valga para todos.",
   "tecnica": "En los juicios sobre estado civil, persona que tiene la calidad de contraparte necesaria para que la sentencia produzca efectos absolutos.",
   "modulos": [
-   18,
-   24,
-   28
+   20,
+   26,
+   31
   ]
  },
  {
@@ -352,7 +352,7 @@
   "simple": "Informe escrito sobre lo que hizo una entidad en el año.",
   "tecnica": "Relación anual de las actividades y gestión de una persona jurídica, que se presenta a sus miembros junto a los estados financieros.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -361,7 +361,7 @@
   "tecnica": "Primera fase de la desaparición de una persona, en que se ignora su paradero, se presume que vive y solo se resguardan sus intereses.",
   "confundir": "No confundir con la muerte presunta, que requiere declaración judicial.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -369,7 +369,7 @@
   "simple": "Medida de distancia usada en el mar.",
   "tecnica": "Unidad de longitud usada en navegación y en el Derecho del mar para delimitar los espacios marítimos.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -377,7 +377,7 @@
   "simple": "Algo pegado a un inmueble que se trata como mueble antes de separarlo.",
   "tecnica": "Producto o accesorio de un inmueble que se reputa mueble antes de su separación, para constituir derechos en favor de otra persona.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -386,7 +386,7 @@
   "tecnica": "Elemento del nombre de una persona natural que la individualiza dentro de su familia y que se elige al inscribir el nacimiento.",
   "confundir": "No confundir con el apellido.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -395,7 +395,7 @@
   "tecnica": "Autorización administrativa, esencialmente revocable, que permite un uso particular de un bien nacional de uso público.",
   "confundir": "No confundir con la concesión, que da derechos más estables.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -403,7 +403,7 @@
   "simple": "La franja que las olas cubren y descubren con las mareas.",
   "tecnica": "Extensión de tierra que las olas bañan y desocupan alternativamente hasta donde llegan en las más altas mareas, bien nacional de uso público.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -411,7 +411,7 @@
   "simple": "Plazo contado entero, sin que falte ninguna fracción.",
   "tecnica": "Forma de cómputo en que el lapso exigido debe transcurrir íntegramente, sin fracciones que falten, para que se produzca el efecto legal.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -420,7 +420,7 @@
   "tecnica": "Etapa final de la muerte presunta en que los herederos adquieren libremente los bienes y se cancelan las cauciones constituidas.",
   "confundir": "No confundir con la posesión provisoria.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -429,8 +429,8 @@
   "tecnica": "Goce público, continuo y prolongado de un estado civil, con trato, fama y reconocimiento, que la ley admite como medio de prueba.",
   "confundir": "No confundir con la posesión de cosas.",
   "modulos": [
-   18,
-   24
+   20,
+   26
   ]
  },
  {
@@ -439,7 +439,7 @@
   "tecnica": "Etapa de la muerte presunta en que los bienes del desaparecido se entregan a los herederos presuntivos con restricciones y cauciones.",
   "confundir": "No confundir con la posesión definitiva, que no tiene esas limitaciones.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -447,7 +447,7 @@
   "simple": "Terreno o propiedad raíz, con sus construcciones.",
   "tecnica": "Inmueble consistente en una porción de suelo, con las casas y heredades que comprende.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -455,8 +455,8 @@
   "simple": "El padre o la madre de una persona.",
   "tecnica": "Persona respecto de la cual está determinada la filiación de otra, sea en calidad de padre o de madre.",
   "modulos": [
-   18,
-   22
+   20,
+   24
   ]
  },
  {
@@ -464,7 +464,7 @@
   "simple": "Medida que un juez toma para resguardar a alguien o algo.",
   "tecnica": "Resolución o medida que adopta el tribunal para proteger a una persona o un derecho que se encuentra en riesgo.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -473,10 +473,10 @@
   "tecnica": "Inserción de la norma en el medio oficial, por lo regular el Diario Oficial, desde la cual se entiende conocida de todos.",
   "confundir": "No confundir con promulgación ni con entrada en vigencia.",
   "modulos": [
-   18,
-   25,
-   26,
-   28
+   20,
+   27,
+   28,
+   31
   ]
  },
  {
@@ -485,10 +485,10 @@
   "tecnica": "Desaparición de la posibilidad de invocar un vicio de nulidad, por ratificación, por el transcurso del tiempo u otro medio legal.",
   "confundir": "No confundir con el saneamiento de la evicción o de los vicios redhibitorios.",
   "modulos": [
-   18,
-   19,
    20,
-   21
+   21,
+   22,
+   23
   ]
  },
  {
@@ -496,7 +496,7 @@
   "simple": "Bien que se mueve solo, como un animal.",
   "tecnica": "Cosa mueble capaz de trasladarse de un lugar a otro por sí misma, como el ganado.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -504,7 +504,7 @@
   "simple": "Retirar algo por un rato de un inmueble para volver a ponerlo.",
   "tecnica": "Desprendimiento temporal de una parte de un inmueble con ánimo de reponerla, que no le hace perder su calidad de inmueble.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -512,8 +512,8 @@
   "simple": "Inclinación que tuerce el juicio sin que uno lo note.",
   "tecnica": "Desviación sistemática en la percepción o el razonamiento que distorsiona una apreciación o decisión.",
   "modulos": [
-   18,
-   24
+   20,
+   26
   ]
  },
  {
@@ -521,7 +521,7 @@
   "simple": "Persona que está de paso en un lugar.",
   "tecnica": "Persona que se halla en un lugar sin tener allí domicilio ni residencia estable.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -529,7 +529,7 @@
   "simple": "Uso reservado a alguien en particular.",
   "tecnica": "Aprovechamiento de un bien reservado exclusivamente a un sujeto, con exclusión de los demás.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -538,7 +538,7 @@
   "tecnica": "Texto de una norma, con sus modificaciones incorporadas, que produce efectos en una fecha determinada y que debe identificarse antes de aplicarla.",
   "confundir": "No confundir con la última versión publicada, que puede no regir todavía.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -546,7 +546,7 @@
   "simple": "Resolver algo ante un servicio público, sin ir a juicio.",
   "tecnica": "Cauce para obtener una actuación o revisar una decisión ante la propia Administración, sin intervención de un tribunal.",
   "modulos": [
-   18
+   20
   ]
  },
  {
@@ -554,7 +554,7 @@
   "simple": "Conducta voluntaria de una persona.",
   "tecnica": "Comportamiento atribuible a la voluntad de una persona, que puede o no producir efectos jurídicos.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -562,7 +562,7 @@
   "simple": "Cuando un juez o autoridad actúa sin que nadie se lo pida.",
   "tecnica": "Actuación que un tribunal o autoridad realiza por propia iniciativa, sin requerimiento de parte, cuando la ley lo autoriza.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -570,7 +570,7 @@
   "simple": "Frase mínima que puede ser verdadera o falsa por sí sola.",
   "tecnica": "Proposición indivisible que contiene un solo aserto verificable, usada para comprobar un texto parte por parte.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -578,7 +578,7 @@
   "simple": "Avisar que se ejercerá un derecho por las vías que corresponden.",
   "tecnica": "Anuncio del ejercicio regular de un derecho, que por regla general no constituye fuerza que vicie el consentimiento.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -586,7 +586,7 @@
   "simple": "Quien recibe algo con el encargo de destinarlo a un fin.",
   "tecnica": "Persona que recibe una asignación gravada con un modo, carga que debe cumplir sin que suspenda su adquisición.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -594,9 +594,9 @@
   "simple": "Registro de qué se comprobó, cuándo y con qué resultado.",
   "tecnica": "Anotación ordenada de las comprobaciones realizadas, sus fuentes, fechas y resultados, que permite rastrear un análisis.",
   "modulos": [
-   19,
-   24,
-   26
+   21,
+   26,
+   28
   ]
  },
  {
@@ -604,8 +604,8 @@
   "simple": "Deber de comportarse con lealtad y corrección.",
   "tecnica": "Estándar de conducta leal y correcta exigible en la formación y ejecución de los actos, con independencia de lo que la persona crea.",
   "modulos": [
-   19,
-   21
+   21,
+   23
   ]
  },
  {
@@ -613,8 +613,8 @@
   "simple": "Creer honestamente que se actúa conforme a Derecho.",
   "tecnica": "Convicción interna de obrar legítimamente o de no dañar un derecho ajeno, relevante por ejemplo en la posesión.",
   "modulos": [
-   19,
-   21
+   21,
+   23
   ]
  },
  {
@@ -622,8 +622,8 @@
   "simple": "Quien recibe los derechos que otro le traspasa.",
   "tecnica": "Persona que adquiere un derecho o crédito por cesión, ocupando la posición del cedente.",
   "modulos": [
-   19,
-   21
+   21,
+   23
   ]
  },
  {
@@ -631,7 +631,7 @@
   "simple": "Condición que ya se sabe que no se va a cumplir.",
   "tecnica": "Estado de la condición cuando es cierto que el hecho previsto no ocurrirá o expiró el tiempo en que debía verificarse.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -640,7 +640,7 @@
   "tecnica": "Condición cuyo cumplimiento depende de la voluntad del acreedor o del deudor.",
   "confundir": "No vale la que consiste en la mera voluntad de quien se obliga.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -648,8 +648,8 @@
   "simple": "Perdonar una deuda.",
   "tecnica": "Modo de extinguir las obligaciones por el que el acreedor renuncia gratuitamente a exigir el crédito, también llamado remisión.",
   "modulos": [
-   19,
-   26
+   21,
+   28
   ]
  },
  {
@@ -657,7 +657,7 @@
   "simple": "Regla de que basta el acuerdo para obligarse, salvo excepciones.",
   "tecnica": "Principio según el cual los actos se perfeccionan por el solo consentimiento, sin formalidades, salvo que la ley las exija.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -665,8 +665,8 @@
   "simple": "Documento que cambia en secreto o después lo pactado en una escritura.",
   "tecnica": "Instrumento destinado a modificar o desvirtuar lo estipulado en otro anterior, cuya eficacia frente a terceros es limitada.",
   "modulos": [
-   19,
-   20
+   21,
+   22
   ]
  },
  {
@@ -674,7 +674,7 @@
   "simple": "Cosa que puede ser objeto de negocios entre particulares.",
   "tecnica": "Cosa susceptible de ser objeto de relaciones jurídicas privadas y de dominio o posesión particular.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -683,7 +683,7 @@
   "tecnica": "Especie cuya propiedad es objeto de controversia judicial, sujeta a restricciones de enajenación.",
   "confundir": "No confundir con derechos litigiosos.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -691,7 +691,7 @@
   "simple": "Lista de hechos y documentos ordenados por fecha.",
   "tecnica": "Ordenación temporal de los hechos y documentos de un caso, con indicación de su fuente, para analizar su relevancia.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -699,7 +699,7 @@
   "simple": "La señal exterior con que se da a conocer lo que se quiere.",
   "tecnica": "Manifestación externa, expresa o tácita, por la que la voluntad se hace perceptible y adquiere relevancia jurídica.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -707,7 +707,7 @@
   "simple": "No se puede contradecir después la conducta que generó confianza en otro.",
   "tecnica": "Regla derivada de la buena fe que impide ejercer una pretensión incompatible con la conducta anterior que creó confianza legítima.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -715,7 +715,7 @@
   "simple": "La exageración publicitaria tolerada en el comercio.",
   "tecnica": "Expresión doctrinal para el elogio o ponderación usual de la propia mercancía, que no alcanza a constituir engaño jurídicamente relevante.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -724,7 +724,7 @@
   "tecnica": "Maniobra o maquinación fraudulenta que vicia la voluntad cuando es obra de una de las partes y sin ella no se habría contratado.",
   "confundir": "No confundir con el dolo en el incumplimiento ni con el dolo penal.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -732,7 +732,7 @@
   "simple": "Entender una parte mirando el resto del texto y la conducta.",
   "tecnica": "Criterio que interpreta cada cláusula o disposición en relación con el conjunto y con las circunstancias y conducta de las partes.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -740,7 +740,7 @@
   "simple": "Traspasar un bien o gravarlo con un derecho de otro.",
   "tecnica": "Acto por el que se transfiere el dominio o, en sentido amplio, se constituye sobre la cosa un derecho real que lo limita.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -748,7 +748,7 @@
   "simple": "Equivocarse sobre una cualidad de la cosa que se contrata.",
   "tecnica": "Falsa representación sobre la sustancia o una calidad de la cosa, que vicia el consentimiento cuando es esencial o fue motivo determinante conocido por la otra parte.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -756,11 +756,11 @@
   "simple": "Defensa que busca frenar o dejar sin efecto lo que se cobra o demanda.",
   "tecnica": "Defensa del demandado que impide, modifica o extingue la pretensión, o corrige el procedimiento.",
   "modulos": [
-   19,
-   20,
    21,
-   27,
-   28
+   22,
+   23,
+   30,
+   31
   ]
  },
  {
@@ -768,7 +768,7 @@
   "simple": "Exigencia de que el error no venga de un descuido grave propio.",
   "tecnica": "Requisito discutido en la doctrina según el cual solo puede invocarse el error que no proviene de negligencia grave del que lo sufre.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -776,8 +776,8 @@
   "simple": "Acto en que solo una parte se beneficia.",
   "tecnica": "Carácter del acto que tiene por objeto la utilidad de una sola de las partes, sufriendo la otra el gravamen.",
   "modulos": [
-   19,
-   21
+   21,
+   23
   ]
  },
  {
@@ -786,8 +786,8 @@
   "tecnica": "Todo acontecimiento de la naturaleza o conducta humana, produzca o no consecuencias jurídicas.",
   "confundir": "No confundir con el hecho jurídico, que sí las produce.",
   "modulos": [
-   19,
-   22
+   21,
+   24
   ]
  },
  {
@@ -795,7 +795,7 @@
   "simple": "Suceso de la naturaleza que produce efectos legales, como la muerte.",
   "tecnica": "Hecho no provocado por la voluntad humana al que el ordenamiento atribuye consecuencias jurídicas.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -803,7 +803,7 @@
   "simple": "Suceso al que el Derecho no le da consecuencias.",
   "tecnica": "Acontecimiento natural o humano al que ninguna norma atribuye efectos jurídicos de ninguna clase.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -812,7 +812,7 @@
   "tecnica": "Ausencia de conocimiento sobre una cosa, hecho o norma, que el Derecho suele asimilar al error.",
   "confundir": "El error es un conocimiento falso; la ignorancia, la falta de él.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -821,7 +821,7 @@
   "tecnica": "Categoría amplia que comprende toda privación de efectos de un acto, como nulidad, inoponibilidad, resolución o caducidad.",
   "confundir": "No toda ineficacia es nulidad.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -830,8 +830,8 @@
   "tecnica": "Operación que completa lagunas de un acto o norma mediante la ley, la costumbre, la buena fe y la naturaleza de la obligación.",
   "confundir": "No confundir con interpretar, que fija el sentido de lo dicho.",
   "modulos": [
-   19,
-   21
+   21,
+   23
   ]
  },
  {
@@ -839,7 +839,7 @@
   "simple": "Lo que las partes quisieron de verdad al contratar.",
   "tecnica": "Voluntad común de las partes que, conocida claramente, prevalece sobre lo literal de las palabras al interpretar el contrato.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -847,7 +847,7 @@
   "simple": "Miedo razonable considerando la edad, sexo y condición de quien lo sufre.",
   "tecnica": "Impresión fuerte que la fuerza debe causar en una persona de sano juicio, apreciada según sus circunstancias personales.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -855,7 +855,7 @@
   "simple": "Daño serio que sería muy difícil deshacer.",
   "tecnica": "Perjuicio de entidad que amenaza a la persona o a sus cercanos y que la ley presume capaz de producir justo temor.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -863,7 +863,7 @@
   "simple": "Decir lo que se quiere de forma directa.",
   "tecnica": "Exteriorización de la voluntad en términos explícitos y directos, verbales, escritos o por signos inequívocos.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -872,7 +872,7 @@
   "tecnica": "Exteriorización de la voluntad que se infiere inequívocamente de una conducta, sin declaración explícita.",
   "confundir": "No confundir con el silencio.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -880,9 +880,9 @@
   "simple": "Cláusula que cambia los efectos normales de un acto, como un plazo.",
   "tecnica": "Elemento, por regla general accidental, que altera el nacimiento, ejercicio o extinción de un derecho: condición, plazo o modo.",
   "modulos": [
-   19,
-   20,
-   24
+   21,
+   22,
+   26
   ]
  },
  {
@@ -890,7 +890,7 @@
   "simple": "Que se sabe qué es, o puede llegar a saberse.",
   "tecnica": "Requisito del objeto de una declaración de voluntad que exige su identificación, al menos en cuanto a género y cantidad, o reglas para fijarlo.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -898,8 +898,8 @@
   "simple": "Acto en que las dos partes ganan algo y ponen algo.",
   "tecnica": "Carácter del acto que tiene por objeto la utilidad de ambos contratantes, gravándose cada uno en beneficio del otro.",
   "modulos": [
-   19,
-   21
+   21,
+   23
   ]
  },
  {
@@ -907,7 +907,7 @@
   "simple": "Respuesta razonada de un abogado sobre una consulta, con su grado de seguridad.",
   "tecnica": "Dictamen fundado sobre un problema jurídico que expresa conclusiones, riesgos, supuestos y nivel de certeza.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -915,7 +915,7 @@
   "simple": "Lo que exactamente se pide.",
   "tecnica": "Solicitud precisa que se formula al tribunal o autoridad y que delimita lo que puede resolverse.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -924,7 +924,7 @@
   "tecnica": "Facultad de representar conferida para uno o más negocios específicos.",
   "confundir": "Se opone al poder general.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -932,7 +932,7 @@
   "simple": "Entre dos sentidos, preferir aquel en que la cláusula sirve para algo.",
   "tecnica": "Criterio de interpretación que prefiere el sentido en que una cláusula puede producir efecto sobre aquel en que no produce ninguno.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -941,10 +941,10 @@
   "tecnica": "Acción o derecho de reclamar la restitución de lo entregado o de obtener de otro el reembolso de lo que se ha pagado.",
   "confundir": "No significa volver a hacer algo.",
   "modulos": [
-   19,
-   20,
    21,
-   22
+   22,
+   23,
+   24
   ]
  },
  {
@@ -952,8 +952,8 @@
   "simple": "Aquel por quien otro actúa, y en quien recaen los efectos.",
   "tecnica": "Persona en cuyo patrimonio se radican los derechos y obligaciones del acto celebrado por su representante.",
   "modulos": [
-   19,
-   26
+   21,
+   28
   ]
  },
  {
@@ -962,7 +962,7 @@
   "tecnica": "Discordancia deliberada y oculta entre la voluntad interna y la declarada, que por regla general no afecta la eficacia del acto.",
   "confundir": "No confundir con la simulación, que es concertada entre las partes.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -970,7 +970,7 @@
   "simple": "Devolverse lo recibido después de anulado un acto.",
   "tecnica": "Prestaciones recíprocas que las partes deben restituirse como efecto de la nulidad declarada, para volver al estado anterior.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -978,7 +978,7 @@
   "simple": "Callar a propósito lo que se debía decir para engañar.",
   "tecnica": "Omisión deliberada de información que había deber de revelar, con intención de inducir a contratar.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -986,7 +986,7 @@
   "simple": "Lo que dicen las palabras en su significado propio.",
   "tecnica": "Significado que resulta de las palabras empleadas en una norma o cláusula, punto de partida de la interpretación.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -994,7 +994,7 @@
   "simple": "Lo que la persona de verdad quiere.",
   "tecnica": "Querer íntimo del sujeto, distinto de la manifestación exterior por la que se da a conocer.",
   "modulos": [
-   19
+   21
   ]
  },
  {
@@ -1002,7 +1002,7 @@
   "simple": "Invocar la prescripción ante el juez, porque no opera sola.",
   "tecnica": "Exigencia de que quien quiera aprovecharse de la prescripción la haga valer en juicio, sin que el juez pueda declararla de oficio por regla general.",
   "modulos": [
-   20
+   22
   ]
  },
  {
@@ -1010,7 +1010,7 @@
   "simple": "Fijar de antemano cuánto se pagará si no se cumple.",
   "tecnica": "Determinación convencional y previa del monto de los perjuicios, propia de la cláusula penal.",
   "modulos": [
-   20
+   22
   ]
  },
  {
@@ -1018,7 +1018,7 @@
   "simple": "Traspasar a otro las acciones contra quien causó la pérdida.",
   "tecnica": "Obligación del deudor liberado de traspasar al acreedor los derechos y acciones que tenga contra terceros responsables de la pérdida de la cosa.",
   "modulos": [
-   20
+   22
   ]
  },
  {
@@ -1027,7 +1027,7 @@
   "tecnica": "Estipulación que restringe el monto o los rubros indemnizables del incumplimiento, válida dentro de los límites del orden público y sin amparar el dolo.",
   "confundir": "No confundir con la cláusula de exoneración, que excluye toda responsabilidad.",
   "modulos": [
-   20
+   22
   ]
  },
  {
@@ -1036,7 +1036,7 @@
   "tecnica": "Obligación cuyo monto es cierto o puede determinarse mediante simples operaciones aritméticas con datos del mismo título.",
   "confundir": "No confundir con exigible: se refiere al monto, no al momento de cobro.",
   "modulos": [
-   20
+   22
   ]
  },
  {
@@ -1044,8 +1044,8 @@
   "simple": "El momento desde el cual ya se puede cobrar.",
   "tecnica": "Cualidad de la obligación cuyo cumplimiento puede reclamarse actualmente, por no estar sujeta a plazo ni condición suspensiva pendientes.",
   "modulos": [
-   20,
-   22
+   22,
+   24
   ]
  },
  {
@@ -1053,7 +1053,7 @@
   "simple": "Actuar sabiendo el mal estado de los negocios y perjudicando a los acreedores.",
   "tecnica": "Requisito de la acción pauliana: conocimiento del mal estado de los negocios del deudor con perjuicio de sus acreedores.",
   "modulos": [
-   20
+   22
   ]
  },
  {
@@ -1062,7 +1062,7 @@
   "tecnica": "Circunstancia posterior al nacimiento de la obligación que impide ejecutar la prestación y que, sin culpa del deudor, puede extinguirla.",
   "confundir": "No confundir con la imposibilidad original, que impide que la obligación nazca.",
   "modulos": [
-   20
+   22
   ]
  },
  {
@@ -1071,8 +1071,8 @@
   "tecnica": "Indemnización que repara los perjuicios provocados por el retardo en el cumplimiento y que puede pedirse junto con la prestación.",
   "confundir": "No confundir con la compensatoria, que sustituye la prestación.",
   "modulos": [
-   20,
-   22
+   22,
+   24
   ]
  },
  {
@@ -1081,9 +1081,9 @@
   "tecnica": "Hecho, natural o civil, que hace perder el tiempo de prescripción transcurrido por reconocimiento de la deuda o por reclamo del titular.",
   "confundir": "No confundir con la suspensión, que solo detiene el cómputo.",
   "modulos": [
-   20,
    22,
-   23
+   24,
+   25
   ]
  },
  {
@@ -1092,7 +1092,7 @@
   "tecnica": "Procedimiento de conocimiento de aplicación general, en que se declara o reconoce un derecho discutido antes de poder exigir su ejecución.",
   "confundir": "No confundir con el juicio ejecutivo, que parte de un título.",
   "modulos": [
-   20
+   22
   ]
  },
  {
@@ -1100,7 +1100,7 @@
   "simple": "Medida que protege un bien o derecho sin ejecutarlo todavía.",
   "tecnica": "Providencia destinada a resguardar la integridad de un bien o la eficacia de un derecho, sin satisfacerlo de inmediato.",
   "modulos": [
-   20
+   22
   ]
  },
  {
@@ -1109,7 +1109,7 @@
   "tecnica": "Cláusula penal que avalúa los perjuicios por el incumplimiento definitivo y sustituye a la prestación incumplida.",
   "confundir": "No se acumula con la prestación, salvo pacto.",
   "modulos": [
-   20
+   22
   ]
  },
  {
@@ -1117,7 +1117,7 @@
   "simple": "Multa pactada por el solo atraso.",
   "tecnica": "Cláusula penal que sanciona el retardo en el cumplimiento y puede cobrarse junto con la obligación principal.",
   "modulos": [
-   20
+   22
   ]
  },
  {
@@ -1125,7 +1125,7 @@
   "simple": "Que la cosa se destruya, salga del comercio o desaparezca.",
   "tecnica": "Hipótesis en que el cuerpo cierto debido perece, deja de ser comerciable o desaparece sin saberse si existe, lo que afecta la obligación.",
   "modulos": [
-   20
+   22
   ]
  },
  {
@@ -1133,10 +1133,10 @@
   "simple": "Daño que sufre alguien y que puede pedir que se le repare.",
   "tecnica": "Detrimento patrimonial o extrapatrimonial que experimenta una persona y que el Derecho permite indemnizar si concurren los requisitos.",
   "modulos": [
-   20,
    22,
-   27,
-   28
+   24,
+   30,
+   31
   ]
  },
  {
@@ -1144,7 +1144,7 @@
   "simple": "Espera que se da al deudor por consideración.",
   "tecnica": "Plazo concedido por benevolencia para cumplir, distinto del convencional o legal, que no siempre impide la compensación.",
   "modulos": [
-   20
+   22
   ]
  },
  {
@@ -1152,7 +1152,7 @@
   "simple": "Plazos especiales y más breves para ciertos cobros.",
   "tecnica": "Prescripciones extintivas especiales, más breves que la regla general, previstas para determinados créditos como honorarios o ventas al menudeo.",
   "modulos": [
-   20
+   22
   ]
  },
  {
@@ -1161,8 +1161,8 @@
   "tecnica": "Regla probatoria según la cual la pérdida o el incumplimiento se presume imputable al deudor, quien debe acreditar la diligencia o el caso fortuito.",
   "confundir": "No confundir con la responsabilidad extracontractual, donde por regla general se prueba la culpa.",
   "modulos": [
-   20,
-   22
+   22,
+   24
   ]
  },
  {
@@ -1170,8 +1170,8 @@
   "simple": "Que el daño se podía anticipar.",
   "tecnica": "Criterio según el cual se responde de los perjuicios que pudieron preverse al tiempo del contrato, salvo que haya dolo.",
   "modulos": [
-   20,
-   22
+   22,
+   24
   ]
  },
  {
@@ -1179,7 +1179,7 @@
   "simple": "Preferencia de pago que la ley da a ciertos créditos.",
   "tecnica": "Causa legal de preferencia que permite pagarse antes que otros acreedores en atención a la naturaleza del crédito.",
   "modulos": [
-   20
+   22
   ]
  },
  {
@@ -1187,7 +1187,7 @@
   "simple": "Cuando deja de producirse el efecto de estar en mora.",
   "tecnica": "Cese de los efectos de la mora por un hecho posterior, como la mora del acreedor, la prórroga del plazo o el pago ofrecido.",
   "modulos": [
-   20
+   22
   ]
  },
  {
@@ -1196,7 +1196,7 @@
   "tecnica": "Requerimiento o demanda por la que el acreedor interpela judicialmente al deudor y lo constituye en mora.",
   "confundir": "No confundir con la demanda reconvencional del demandado.",
   "modulos": [
-   20
+   22
   ]
  },
  {
@@ -1205,8 +1205,8 @@
   "tecnica": "Acto, expreso o tácito, por el que quien puede alegar una prescripción ya cumplida desiste de prevalerse de ella.",
   "confundir": "No se puede renunciar anticipadamente.",
   "modulos": [
-   20,
-   24
+   22,
+   26
   ]
  },
  {
@@ -1215,7 +1215,7 @@
   "tecnica": "Estipulación por la que las partes de una novación convienen que las garantías de la obligación extinguida subsistan para la nueva.",
   "confundir": "Sin pacto, las garantías se extinguen con la deuda antigua.",
   "modulos": [
-   20
+   22
   ]
  },
  {
@@ -1224,7 +1224,7 @@
   "tecnica": "Demora material en el cumplimiento de una obligación, que aún no constituye mora mientras no concurran sus requisitos.",
   "confundir": "No confundir con la mora.",
   "modulos": [
-   20
+   22
   ]
  },
  {
@@ -1232,7 +1232,7 @@
   "simple": "Reglas sobre quién carga con la pérdida cuando nadie tuvo culpa.",
   "tecnica": "Conjunto de reglas que determina cuál de las partes soporta la pérdida fortuita de la cosa debida y si subsiste la obligación correlativa.",
   "modulos": [
-   20
+   22
   ]
  },
  {
@@ -1240,7 +1240,7 @@
   "simple": "Quien se encarga de transportar cosas o personas.",
   "tecnica": "Parte del contrato de transporte que se obliga a conducir personas o cosas de un lugar a otro por un precio.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1249,7 +1249,7 @@
   "tecnica": "Acción del comprador para que se rescinda la venta o se rebaje el precio por vicios ocultos de la cosa vendida.",
   "confundir": "No confundir con la evicción, que afecta el derecho sobre la cosa.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1257,8 +1257,8 @@
   "simple": "Aceptar actuando, sin decirlo.",
   "tecnica": "Aceptación que se deduce de una conducta que revela inequívocamente la voluntad de asentir, como comenzar a ejecutar.",
   "modulos": [
-   21,
-   26
+   23,
+   28
   ]
  },
  {
@@ -1266,7 +1266,7 @@
   "simple": "Acreedor que tiene una prenda como seguridad.",
   "tecnica": "Titular del derecho real de prenda, que puede hacer realizar la cosa para pagarse con preferencia.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1274,7 +1274,7 @@
   "simple": "El riesgo o azar de un contrato.",
   "tecnica": "Contingencia incierta de ganancia o pérdida que constituye el equivalente en los contratos aleatorios.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1282,7 +1282,7 @@
   "simple": "Cobrar interés sobre los intereses.",
   "tecnica": "Capitalización de intereses vencidos para que a su vez devenguen intereses, sujeta a las reglas legales.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1290,7 +1290,7 @@
   "simple": "Aportar trabajo o conocimientos en vez de bienes.",
   "tecnica": "Contribución de un socio consistente en servicios, trabajo o habilidades apreciables en dinero.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1298,7 +1298,7 @@
   "simple": "Quien entrega la cosa en arriendo.",
   "tecnica": "Parte del arrendamiento obligada a conceder el goce de la cosa y que tiene derecho a percibir la renta.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1306,7 +1306,7 @@
   "simple": "Contrato para usar algo ajeno pagando un precio.",
   "tecnica": "Contrato en que una parte se obliga a conceder el goce de una cosa y la otra a pagar por ese goce un precio determinado.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1314,7 +1314,7 @@
   "simple": "Quien paga por usar la cosa arrendada.",
   "tecnica": "Parte del arrendamiento que goza de la cosa y se obliga a pagar la renta, cuidarla y restituirla.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1322,7 +1322,7 @@
   "simple": "Quien fabrica la obra encargada.",
   "tecnica": "Persona que se obliga a confeccionar una obra material, aportando su trabajo y a veces los materiales.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1330,7 +1330,7 @@
   "simple": "Derecho de ciertos deudores a no quedar en la miseria al pagar.",
   "tecnica": "Facultad de ciertos deudores de no ser obligados a pagar más de lo que buenamente puedan, dejándoles lo indispensable para subsistir.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1338,7 +1338,7 @@
   "simple": "La superficie declarada de un terreno.",
   "tecnica": "Extensión o superficie de un predio expresada en el contrato, cuya diferencia con la real puede dar acciones según cómo se vendió.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1346,7 +1346,7 @@
   "simple": "Quien traspasa un derecho a otro.",
   "tecnica": "Persona que transfiere a un cesionario un crédito o derecho del que es titular.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1354,7 +1354,7 @@
   "simple": "Renta de por vida cargada sobre un inmueble.",
   "tecnica": "Renta vitalicia constituida como gravamen sobre una finca, que la paga quien la posea.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1362,7 +1362,7 @@
   "simple": "Aviso al vendedor para que venga a defender la cosa en juicio.",
   "tecnica": "Emplazamiento que el comprador demandado debe hacer al vendedor para que comparezca a defenderlo, bajo sanción de perder el saneamiento.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1370,7 +1370,7 @@
   "simple": "Cláusula que admite dos sentidos razonables.",
   "tecnica": "Estipulación cuyo texto permite más de una lectura razonable y exige aplicar reglas de interpretación.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1378,7 +1378,7 @@
   "simple": "Pacto sobre qué hechos excusan o suspenden el cumplimiento.",
   "tecnica": "Estipulación que define los acontecimientos que suspenden o exoneran de las obligaciones y el procedimiento para invocarlos.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1386,7 +1386,7 @@
   "simple": "Varios fiadores de una misma deuda.",
   "tecnica": "Pluralidad de fiadores de una misma obligación, entre quienes la deuda puede dividirse según las reglas.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1394,7 +1394,7 @@
   "simple": "Quien presta una cosa para su uso y quien la recibe.",
   "tecnica": "Partes del comodato: el comodante entrega gratuitamente una especie para su uso y el comodatario debe restituir la misma.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1402,7 +1402,7 @@
   "simple": "Contar expresamente cuándo empieza y termina un plazo.",
   "tecnica": "Operación de determinar el inicio, el transcurso y el vencimiento de un plazo según las reglas aplicables.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1410,7 +1410,7 @@
   "simple": "Lo que cada parte cede para llegar a un acuerdo.",
   "tecnica": "Sacrificios o renuncias mutuas de las pretensiones, requisito característico del contrato de transacción.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1419,7 +1419,7 @@
   "tecnica": "Condición envuelta en todo contrato bilateral, que faculta al contratante diligente a pedir la resolución o el cumplimiento, con indemnización.",
   "confundir": "Requiere declaración judicial, a diferencia de la condición ordinaria.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1427,7 +1427,7 @@
   "simple": "Cláusulas preparadas de antemano que una parte impone a muchos.",
   "tecnica": "Estipulaciones predispuestas por una parte para una pluralidad de contratos, sin negociación individual con el adherente.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1435,7 +1435,7 @@
   "simple": "Quien envía una carga y quien la recibe.",
   "tecnica": "En el transporte, el consignante entrega las mercaderías para su conducción y el consignatario es el destinatario.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1443,7 +1443,7 @@
   "simple": "Respuesta que acepta cambiando las condiciones.",
   "tecnica": "Contestación que modifica los términos de la oferta y que vale como una nueva propuesta, no como aceptación.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1452,7 +1452,7 @@
   "tecnica": "Contrato único que combina prestaciones propias de distintas figuras típicas, lo que obliga a determinar qué reglas se aplican.",
   "confundir": "No confundir con contratos conexos, que son varios.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1460,7 +1460,7 @@
   "simple": "Contrato que sirve para celebrar otro después.",
   "tecnica": "Contrato cuyo objeto es asegurar o facilitar la celebración de un contrato futuro, como la promesa o la opción.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1468,7 +1468,7 @@
   "simple": "El contrato que se va a celebrar después.",
   "tecnica": "Contrato definitivo cuya celebración constituye el objeto de la obligación nacida de una promesa.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1476,7 +1476,7 @@
   "simple": "Contratos separados unidos por un mismo fin.",
   "tecnica": "Pluralidad de contratos distintos vinculados por una finalidad económica común, de modo que la suerte de uno puede influir en otro.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1484,7 +1484,7 @@
   "simple": "Quien confía una cosa para que se la guarden.",
   "tecnica": "Parte del depósito que entrega la cosa en custodia y puede reclamar su restitución.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1492,8 +1492,8 @@
   "simple": "Quien guarda una cosa ajena y debe devolverla.",
   "tecnica": "Persona que recibe una cosa corporal para custodiarla y restituirla en especie.",
   "modulos": [
-   21,
-   28
+   23,
+   31
   ]
  },
  {
@@ -1501,7 +1501,7 @@
   "simple": "Depósito en que no hay libertad de elegir a quién confiar la cosa.",
   "tecnica": "Depósito provocado por una calamidad u otro apremio en que el depositante no puede escoger libremente al depositario.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1509,7 +1509,7 @@
   "simple": "Derecho que está en juego en un juicio de resultado incierto.",
   "tecnica": "Derecho cuya existencia es objeto de controversia en un juicio y cuya cesión comprende el evento incierto de la litis.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1517,7 +1517,7 @@
   "simple": "Desbalance serio entre derechos y obligaciones de las partes.",
   "tecnica": "Criterio de protección del consumidor para calificar como abusiva una cláusula que, contra la buena fe, perjudica significativamente al adherente.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1525,7 +1525,7 @@
   "simple": "El deudor de un crédito que fue traspasado.",
   "tecnica": "Obligado a cumplir el crédito que se cede, quien no es parte en la cesión pero debe ser notificado o aceptarla para que le sea oponible.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1533,7 +1533,7 @@
   "simple": "Quien debe en primer lugar, antes que el fiador.",
   "tecnica": "Obligado cuya deuda es asegurada por la fianza u otra caución.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1541,7 +1541,7 @@
   "simple": "Donar todos los bienes o una parte proporcional de ellos.",
   "tecnica": "Donación de la totalidad o de una cuota de los bienes, sujeta a inventario y a reservar lo necesario para la subsistencia.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1549,7 +1549,7 @@
   "simple": "Regalo que obliga a quien lo recibe a hacer algo.",
   "tecnica": "Donación en que se impone al donatario un gravamen u obligación que limita el beneficio.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1557,7 +1557,7 @@
   "simple": "Regalo que se hace para pagar un servicio de los que suelen cobrarse.",
   "tecnica": "Donación hecha en recompensa de servicios específicos que usualmente se pagan, con reglas distintas en cuanto a su exceso.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1565,7 +1565,7 @@
   "simple": "Quien regala.",
   "tecnica": "Persona que transfiere gratuita e irrevocablemente una parte de sus bienes a otra que acepta.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1573,7 +1573,7 @@
   "simple": "Quien recibe el regalo.",
   "tecnica": "Persona que acepta la donación que se le hace y adquiere lo donado.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1581,8 +1581,8 @@
   "simple": "Quien se encarga de toda una obra por un precio fijo.",
   "tecnica": "Contratista que asume la ejecución completa de una obra material, en los contratos de construcción a precio único.",
   "modulos": [
-   21,
-   22
+   23,
+   24
   ]
  },
  {
@@ -1590,7 +1590,7 @@
   "simple": "Defensa que solo puede usar una persona por su situación.",
   "tecnica": "Excepción fundada en circunstancias propias de un deudor, que en principio solo él puede invocar.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1599,7 +1599,7 @@
   "tecnica": "Excepción inherente a la obligación principal, que puede oponer tanto el deudor como el fiador o codeudor.",
   "confundir": "Se opone a la excepción personal.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1607,7 +1607,7 @@
   "simple": "Los bienes reunidos de la sociedad.",
   "tecnica": "Conjunto de los aportes y de los bienes adquiridos con ellos, afecto al giro social.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1615,7 +1615,7 @@
   "simple": "Lo pactado obliga como si fuera ley para quienes lo firman.",
   "tecnica": "Principio según el cual el contrato legalmente celebrado vincula a las partes y no puede dejarse sin efecto sino por acuerdo o causa legal.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1624,8 +1624,8 @@
   "tecnica": "Caución que afecta un bien específico al pago de una obligación, como la prenda o la hipoteca.",
   "confundir": "Se opone a la garantía personal, como la fianza.",
   "modulos": [
-   21,
-   23
+   23,
+   25
   ]
  },
  {
@@ -1633,8 +1633,8 @@
   "simple": "La prenda o hipoteca asegura completa cada parte de la deuda.",
   "tecnica": "Carácter por el que la cosa gravada, y cada una de sus partes, responde de la totalidad de la obligación asegurada.",
   "modulos": [
-   21,
-   23
+   23,
+   25
   ]
  },
  {
@@ -1642,7 +1642,7 @@
   "simple": "Hecho ofensivo contra quien donó que permite revocar.",
   "tecnica": "Conducta del donatario que lo haría indigno de suceder al donante y que autoriza a revocar la donación.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1650,7 +1650,7 @@
   "simple": "El interés promedio que cobran los bancos, fijado por la autoridad.",
   "tecnica": "Promedio de las tasas cobradas en las operaciones de crédito según su tipo, determinado por la autoridad competente.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1659,7 +1659,7 @@
   "tecnica": "Medida indemnizatoria que repara los gastos y pérdidas sufridos por confiar en un contrato que no llegó a formarse o no vale.",
   "confundir": "No confundir con el interés positivo.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1667,7 +1667,7 @@
   "simple": "Dejar al otro como si el contrato se hubiera cumplido.",
   "tecnica": "Medida indemnizatoria que busca colocar al acreedor en la situación que tendría con el cumplimiento exacto del contrato.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1675,7 +1675,7 @@
   "simple": "El valor de la cosa al momento de la venta.",
   "tecnica": "Valor de la cosa al tiempo del contrato, que sirve de referencia para determinar si hay lesión enorme.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1683,8 +1683,8 @@
   "simple": "Desalojo con orden de un juez.",
   "tecnica": "Actuación por la que, en cumplimiento de una resolución judicial, se desaloja a los ocupantes de un inmueble.",
   "modulos": [
-   21,
-   28
+   23,
+   31
   ]
  },
  {
@@ -1692,10 +1692,10 @@
   "simple": "Cerrar cuentas y repartir lo que queda.",
   "tecnica": "Conjunto de operaciones para determinar activos y pasivos, pagar y distribuir el remanente, o para fijar en cifras una deuda.",
   "modulos": [
-   21,
-   22,
+   23,
    24,
-   28
+   26,
+   31
   ]
  },
  {
@@ -1703,7 +1703,7 @@
   "simple": "Conflicto que aún no llega a juicio pero puede llegar.",
   "tecnica": "Controversia no judicializada cuya existencia futura es posible y que puede precaverse mediante una transacción.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1711,7 +1711,7 @@
   "simple": "Juicio que ya empezó y aún no termina.",
   "tecnica": "Controversia sometida a un tribunal respecto de la cual no existe todavía sentencia firme.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1719,7 +1719,7 @@
   "simple": "Quien encarga a otro un negocio.",
   "tecnica": "Persona que confiere a otra la gestión de uno o más negocios por cuenta y riesgo suyo.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1727,7 +1727,7 @@
   "simple": "Quien acepta el encargo de actuar por otro.",
   "tecnica": "Persona que se hace cargo de la gestión de negocios ajenos en virtud de un mandato, también llamado apoderado o procurador.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1736,7 +1736,7 @@
   "tecnica": "Disposición que rige el acto en silencio de las partes y que ellas pueden modificar o excluir.",
   "confundir": "Se opone a la norma imperativa.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1744,7 +1744,7 @@
   "simple": "Trabajo en que manda la inteligencia más que la mano.",
   "tecnica": "Prestación de servicios en que predomina la inteligencia sobre la mano de obra, como una composición literaria o la corrección de un impreso.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1752,7 +1752,7 @@
   "simple": "Trabajo que produce una cosa física.",
   "tecnica": "Prestación de confección de obra cuyo resultado es una cosa corporal, regida por las reglas del contrato de obra o de venta.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1760,7 +1760,7 @@
   "simple": "Proposición de celebrar un contrato con lo necesario para aceptarla.",
   "tecnica": "Acto unilateral por el que una persona propone a otra la celebración de un contrato con sus elementos esenciales, de modo que baste la aceptación.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1769,8 +1769,8 @@
   "tecnica": "Aptitud de un acto, derecho o situación para surtir efectos respecto de quienes no intervinieron en él.",
   "confundir": "Su contrario es la inoponibilidad.",
   "modulos": [
-   21,
-   24
+   23,
+   26
   ]
  },
  {
@@ -1778,7 +1778,7 @@
   "simple": "Cláusula agregada a la venta que sigue su suerte.",
   "tecnica": "Estipulación añadida a la compraventa que modifica sus efectos, como el comisorio, la retroventa o el de mejor comprador.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1787,7 +1787,7 @@
   "tecnica": "Estipulación por la que el acreedor se apropiaría directamente de la cosa dada en garantía ante el incumplimiento, que la ley prohíbe.",
   "confundir": "No confundir con el pacto comisorio de la compraventa.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1795,7 +1795,7 @@
   "simple": "La venta se deshace si aparece quien ofrezca más.",
   "tecnica": "Pacto por el que se acuerda resolver la venta si dentro de cierto plazo se presenta quien mejore la compra, salvo que el comprador iguale.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1803,7 +1803,7 @@
   "simple": "Quien aloja viajeros y responde por sus pertenencias.",
   "tecnica": "Dueño o administrador de un hospedaje que responde como depositario de los efectos introducidos por los alojados.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1811,8 +1811,8 @@
   "simple": "Propiedad situada dentro del límite de la ciudad.",
   "tecnica": "Inmueble ubicado dentro de los límites urbanos, sujeto a reglas especiales, por ejemplo en materia de arrendamiento.",
   "modulos": [
-   21,
-   28
+   23,
+   31
   ]
  },
  {
@@ -1821,7 +1821,7 @@
   "tecnica": "Estipulación por la que una parte se obliga a que un tercero, no representado, dé, haga o no haga algo, respondiendo si no ratifica.",
   "confundir": "No confundir con la estipulación en favor de otro.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1830,9 +1830,9 @@
   "tecnica": "Extinción de las hipotecas respecto del adquirente en subasta judicial realizada con citación de los acreedores en los términos legales.",
   "confundir": "No confundir con la purga de la mora.",
   "modulos": [
-   21,
    23,
-   26
+   25,
+   28
   ]
  },
  {
@@ -1840,7 +1840,7 @@
   "simple": "Limpiarla de hipotecas y otros gravámenes antes de devolverla.",
   "tecnica": "Obligación de liberar la cosa de las hipotecas u otros derechos reales constituidos en ella antes de restituirla.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1848,8 +1848,8 @@
   "simple": "Revisión y aprobación del trabajo por quien lo encargó.",
   "tecnica": "Acto por el que quien encargó la obra la examina y aprueba, con efectos sobre los riesgos y los reclamos posteriores.",
   "modulos": [
-   21,
-   24
+   23,
+   26
   ]
  },
  {
@@ -1857,7 +1857,7 @@
   "simple": "Que el fiador quede liberado de su compromiso.",
   "tecnica": "Derecho del fiador, en los casos legales, a exigir que el deudor le obtenga la liberación de la fianza o le caucione las resultas.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1865,8 +1865,8 @@
   "simple": "Lo que se puede pedir si algo falla en un contrato.",
   "tecnica": "Conjunto de vías disponibles ante el incumplimiento o la invalidez: cumplimiento, resolución, rescisión, suspensión e indemnización.",
   "modulos": [
-   21,
-   23
+   23,
+   25
   ]
  },
  {
@@ -1874,7 +1874,7 @@
   "simple": "Suma que se paga cada cierto tiempo.",
   "tecnica": "Prestación en dinero que se devenga y paga periódicamente, como en la renta vitalicia.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1882,7 +1882,7 @@
   "simple": "Arreglos menores que tocan al arrendatario.",
   "tecnica": "Reparación de deterioros que por costumbre son de cargo del arrendatario, originados en el uso ordinario de la cosa.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1891,7 +1891,7 @@
   "tecnica": "Convención por la que las partes, de común acuerdo, extinguen las obligaciones de un contrato aún no cumplido.",
   "confundir": "No confundir con la rescisión, que es nulidad relativa.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1899,7 +1899,7 @@
   "simple": "Devolver la misma cosa, no otra parecida.",
   "tecnica": "Obligación de restituir el mismo cuerpo cierto recibido, sin poder sustituirlo por otro equivalente.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1907,8 +1907,8 @@
   "simple": "Retirar o desdecirse de lo propuesto o declarado.",
   "tecnica": "Manifestación por la que se revoca una oferta, declaración o acto antes de que produzca efectos definitivos.",
   "modulos": [
-   21,
-   25
+   23,
+   27
   ]
  },
  {
@@ -1916,7 +1916,7 @@
   "simple": "Retiro de la propuesta hecho a tiempo.",
   "tecnica": "Revocación de la oferta efectuada antes de la aceptación, que impide que el contrato se forme.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1924,9 +1924,9 @@
   "simple": "Que un juez modifique lo pactado.",
   "tecnica": "Modificación judicial o arbitral de las estipulaciones para adaptarlas a circunstancias sobrevinientes, en los casos en que se admite.",
   "modulos": [
-   21,
-   25,
-   28
+   23,
+   27,
+   31
   ]
  },
  {
@@ -1935,7 +1935,7 @@
   "tecnica": "Modo de terminar el mandato por voluntad del mandante, expresa o tácita, que no afecta a terceros de buena fe que no la conocen.",
   "confundir": "No confundir con la renuncia, que viene del mandatario.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1943,7 +1943,7 @@
   "simple": "Lo que cada parte aceptó cargar si las cosas salen mal.",
   "tecnica": "Distribución, expresa o implícita, de las contingencias que pueden afectar el valor o la ejecución de las prestaciones.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1951,7 +1951,7 @@
   "simple": "La persona que guarda una cosa que dos se disputan.",
   "tecnica": "Depositario en cuyas manos se pone una cosa disputada para restituirla a quien obtenga decisión favorable.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1959,7 +1959,7 @@
   "simple": "El socio encargado de la gestión.",
   "tecnica": "Socio a quien se confiere la administración de la sociedad y que actúa en su representación.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1968,7 +1968,7 @@
   "tecnica": "Socio de una sociedad en comandita cuya responsabilidad se limita a su aporte y que no participa en la gestión.",
   "confundir": "Se opone al socio gestor.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1976,7 +1976,7 @@
   "simple": "Quien arrienda la cosa al arrendatario.",
   "tecnica": "Persona que recibe en arriendo una cosa de quien a su vez la tiene arrendada, cuando el subarriendo está permitido.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1984,7 +1984,7 @@
   "simple": "Quien garantiza al fiador.",
   "tecnica": "Persona que se constituye fiadora de la obligación del fiador.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -1993,7 +1993,7 @@
   "tecnica": "Persona que sucede a otra en un derecho o cosa específica, por acto entre vivos o por legado.",
   "confundir": "No confundir con el heredero, sucesor a título universal.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -2002,7 +2002,7 @@
   "tecnica": "Renovación del arrendamiento que resulta de hechos inequívocos de las partes tras su terminación, en las condiciones que la ley admite.",
   "confundir": "No basta la mera retención de la cosa.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -2010,7 +2010,7 @@
   "simple": "Quien adquirió la cosa o un derecho sobre ella después.",
   "tecnica": "Persona que adquiere del obligado la cosa o un derecho sobre ella y que puede verse afectada por acciones de dominio, resolución o hipotecas.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -2018,7 +2018,7 @@
   "simple": "Conversaciones antes de que haya una oferta firme.",
   "tecnica": "Negociaciones previas sin oferta formal, que no obligan a contratar pero exigen actuar de buena fe.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -2027,7 +2027,7 @@
   "tecnica": "Unidad de cuenta reajustable de acuerdo con la inflación, empleada para expresar precios, rentas, créditos y obligaciones.",
   "confundir": "No confundir con la unidad tributaria mensual.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -2035,7 +2035,7 @@
   "simple": "Vender algo que no es del vendedor.",
   "tecnica": "Compraventa sobre una cosa que no pertenece al vendedor, válida entre las partes pero sin afectar los derechos del dueño mientras no se extingan.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -2043,7 +2043,7 @@
   "simple": "Venta hecha por orden de la justicia.",
   "tecnica": "Enajenación que se realiza por ministerio de un tribunal para pagar a los acreedores, representando al dueño.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -2051,7 +2051,7 @@
   "simple": "La persona cuya vida fija cuánto dura el pago.",
   "tecnica": "Persona natural de cuya existencia depende la duración de la renta vitalicia, que puede no ser el pensionario.",
   "modulos": [
-   21
+   23
   ]
  },
  {
@@ -2059,8 +2059,8 @@
   "simple": "Acción que puede presentar cualquier persona.",
   "tecnica": "Acción concedida a cualquiera del pueblo para proteger un interés general, como el uso de bienes públicos o evitar un daño.",
   "modulos": [
-   22,
-   23
+   24,
+   25
   ]
  },
  {
@@ -2068,7 +2068,7 @@
   "simple": "Animal peligroso que no sirve para la guarda ni el trabajo del predio.",
   "tecnica": "Animal de naturaleza peligrosa sin utilidad para la guarda o servicio de un predio, cuyo daño siempre se imputa al tenedor.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2076,7 +2076,7 @@
   "simple": "Beneficiarse del engaño que otro hizo.",
   "tecnica": "Situación de quien obtiene provecho del dolo de un tercero sin ser cómplice y responde hasta el monto del beneficio.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2084,7 +2084,7 @@
   "simple": "Argumento que se usa si no prospera el principal.",
   "tecnica": "Alegación o petición formulada para el evento de que la principal sea rechazada.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2092,7 +2092,7 @@
   "simple": "Aptitud para responder por un daño que uno mismo causa.",
   "tecnica": "Capacidad de una persona para contraer responsabilidad por delito o cuasidelito civil, más amplia que la contractual.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2100,7 +2100,7 @@
   "simple": "Es causa lo que normalmente produce ese tipo de resultado.",
   "tecnica": "Teoría causal que imputa el resultado al antecedente que, según el curso ordinario de las cosas, era apto para producirlo.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2108,7 +2108,7 @@
   "simple": "Uno de varios causó el daño, pero no se sabe cuál.",
   "tecnica": "Hipótesis en que el daño proviene de la conducta de uno entre varios posibles autores que no puede identificarse.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2116,7 +2116,7 @@
   "simple": "Dos hechos que cada uno por sí solo habría causado el daño.",
   "tecnica": "Hipótesis en que concurren varios antecedentes, cada uno suficiente para producir el resultado.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2124,7 +2124,7 @@
   "simple": "Que el daño ya ocurrió u ocurrirá con seguridad razonable.",
   "tecnica": "Requisito según el cual solo se indemniza el daño real o que sobrevendrá con razonable seguridad, no el hipotético.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2132,7 +2132,7 @@
   "simple": "Citar algo que no se revisó.",
   "tecnica": "Referencia a una fuente que no se ha leído directamente, lo que impide confirmar su contenido y pertinencia.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2140,7 +2140,7 @@
   "simple": "Pacto para no responder.",
   "tecnica": "Estipulación que excluye anticipadamente la obligación de indemnizar, ineficaz frente al dolo y los límites del orden público.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2148,7 +2148,7 @@
   "simple": "Otra causa que coopera en el daño.",
   "tecnica": "Antecedente que concurre con la conducta del demandado en la producción del resultado.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2156,7 +2156,7 @@
   "simple": "Descuido enorme, que ni la persona menos cuidadosa tendría.",
   "tecnica": "No manejar los negocios ajenos ni siquiera con el cuidado que las personas negligentes suelen emplear; en materia civil equivale al dolo.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2164,7 +2164,7 @@
   "simple": "Culpa por elegir mal a quien se encarga algo.",
   "tecnica": "Expresión doctrinal para la falta de cuidado al seleccionar al dependiente o auxiliar.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2172,7 +2172,7 @@
   "simple": "Culpa por no vigilar a quien se debía vigilar.",
   "tecnica": "Expresión doctrinal para la falta de vigilancia sobre las personas cuyo hecho se responde.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2180,7 +2180,7 @@
   "simple": "Daño que todavía no ocurre pero amenaza ocurrir.",
   "tecnica": "Daño posible que amenaza a personas indeterminadas o determinadas y que habilita una acción preventiva.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2188,7 +2188,7 @@
   "simple": "Daño que es solo una posibilidad insegura.",
   "tecnica": "Perjuicio meramente hipotético o conjetural, que por falta de certeza no es indemnizable.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2196,7 +2196,7 @@
   "simple": "Daños en los bienes y sufrimientos personales que se pueden reparar.",
   "tecnica": "Clasificación que distingue el menoscabo patrimonial de la lesión a intereses extrapatrimoniales, como la integridad o los afectos.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2204,7 +2204,7 @@
   "simple": "Pérdida que se puede medir en dinero.",
   "tecnica": "Menoscabo pecuniario en los bienes, ingresos o expectativas de la víctima, que comprende daño emergente y lucro cesante.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2212,7 +2212,7 @@
   "simple": "Acción para que se repare o derribe un edificio peligroso.",
   "tecnica": "Querella posesoria destinada a que el dueño de una construcción que amenaza ruina la derribe o repare.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2220,7 +2220,7 @@
   "simple": "Quien trabaja o actúa bajo las órdenes de otro.",
   "tecnica": "Persona que actúa bajo la dirección o subordinación de otra, cuyo hecho puede comprometer la responsabilidad de esta.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2228,7 +2228,7 @@
   "simple": "Reglas para lo que venía de antes del cambio de una norma.",
   "tecnica": "Conjunto de disposiciones que determinan qué norma rige las situaciones nacidas antes y que subsisten tras una reforma.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2236,7 +2236,7 @@
   "simple": "El cuidado que se debe poner al cumplir.",
   "tecnica": "Estándar de cuidado y atención que el deudor o el agente debe observar según la ley, el contrato y la actividad.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2244,8 +2244,8 @@
   "simple": "Comprender lo que se hace.",
   "tecnica": "Aptitud intelectual para distinguir el alcance de los propios actos, relevante para la responsabilidad de menores.",
   "modulos": [
-   22,
-   24
+   24,
+   26
   ]
  },
  {
@@ -2253,7 +2253,7 @@
   "simple": "La víctima se puso en riesgo y eso reduce la indemnización.",
   "tecnica": "Conducta culpable de la víctima que contribuye a su propio daño y autoriza a reducir la apreciación del perjuicio.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2261,7 +2261,7 @@
   "simple": "Presentar solo dos opciones cuando hay más.",
   "tecnica": "Falacia que reduce una cuestión abierta a dos alternativas excluyentes, ocultando otras posibles.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2269,8 +2269,8 @@
   "simple": "Registro de qué norma y qué versión se revisó y cuándo.",
   "tecnica": "Anotación de la norma consultada, su versión, fecha de vigencia y fuente, para asegurar la trazabilidad del análisis.",
   "modulos": [
-   22,
-   26
+   24,
+   28
   ]
  },
  {
@@ -2278,7 +2278,7 @@
   "simple": "Lo que hizo otra persona y explica el daño.",
   "tecnica": "Conducta de un tercero ajeno que puede interrumpir el nexo causal y liberar al demandado si reúne las condiciones.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2286,7 +2286,7 @@
   "simple": "Que no se podía esperar razonablemente.",
   "tecnica": "Elemento del caso fortuito según el cual el hecho no era previsible con un cálculo ordinario al tiempo de obligarse.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2294,8 +2294,8 @@
   "simple": "Atribuir un daño a alguien con razones jurídicas.",
   "tecnica": "Juicio por el que se atribuye un hecho o sus consecuencias a una persona, a título de dolo, culpa u otro factor.",
   "modulos": [
-   22,
-   26
+   24,
+   28
   ]
  },
  {
@@ -2303,7 +2303,7 @@
   "simple": "No cumplir, cumplir mal, a medias o tarde.",
   "tecnica": "Falta de ejecución total, parcial, imperfecta o tardía de la prestación debida.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2312,7 +2312,7 @@
   "tecnica": "Interés de un conjunto determinado o determinable de consumidores ligados con un proveedor, protegible mediante acción conjunta.",
   "confundir": "No confundir con el interés difuso.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2320,7 +2320,7 @@
   "simple": "Interés de un grupo de personas que no se puede determinar.",
   "tecnica": "Interés que pertenece a un conjunto indeterminado de personas afectadas en sus derechos.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2328,7 +2328,7 @@
   "simple": "Que no se puede evitar aunque se ponga cuidado.",
   "tecnica": "Elemento del caso fortuito según el cual el deudor no puede impedir el hecho ni sus consecuencias.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2336,7 +2336,7 @@
   "simple": "Quién puede demandar.",
   "tecnica": "Calidad que habilita a una persona para ejercer determinada acción por ser titular del interés o derecho invocado.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2344,7 +2344,7 @@
   "simple": "A quién se puede demandar.",
   "tecnica": "Calidad que permite dirigir válidamente una acción contra determinada persona como obligada o responsable.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2352,7 +2352,7 @@
   "simple": "Comparar cuánto pesa cada razón.",
   "tecnica": "Valoración comparativa de la fuerza de los argumentos o principios en conflicto para justificar una decisión.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2360,7 +2360,7 @@
   "simple": "Producto cuyo uso puede ser riesgoso.",
   "tecnica": "Bien cuyo consumo o uso conlleva riesgo para la salud o seguridad, sujeto a deberes especiales de información y retiro.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2368,8 +2368,8 @@
   "simple": "Propiedad de varios sin que cada uno tenga una parte física.",
   "tecnica": "Estado de la cosa que pertenece en común a varias personas por cuotas, sin división material.",
   "modulos": [
-   22,
-   23
+   24,
+   25
   ]
  },
  {
@@ -2377,8 +2377,8 @@
   "simple": "Persona sujeta a tutela o curaduría.",
   "tecnica": "Persona sometida a una guarda, cuyos bienes o persona están a cargo de un tutor o curador.",
   "modulos": [
-   22,
-   24
+   24,
+   26
   ]
  },
  {
@@ -2386,7 +2386,7 @@
   "simple": "Extender a todo una regla que era solo para un caso.",
   "tecnica": "Error de razonamiento que aplica una regla especial o excepcional a supuestos que no comprende.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2394,7 +2394,7 @@
   "simple": "Quitar con la imaginación la conducta y ver si el daño igual ocurre.",
   "tecnica": "Método para verificar la relación causal que consiste en eliminar mentalmente la conducta y observar si el resultado subsiste.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2402,7 +2402,7 @@
   "simple": "Quien paga aunque no hizo el daño.",
   "tecnica": "Persona obligada a indemnizar por un hecho ajeno en razón de su vínculo con el autor.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2410,7 +2410,7 @@
   "simple": "Redacción de una norma que ya no rige.",
   "tecnica": "Disposición privada de vigencia, que solo puede aplicarse a situaciones regidas por ella según las reglas de transitoriedad.",
   "modulos": [
-   22
+   24
   ]
  },
  {
@@ -2419,7 +2419,7 @@
   "tecnica": "Especie de accesión de mueble a mueble en que cosas de distintos dueños se juntan pudiendo separarse y subsistir cada una.",
   "confundir": "No confundir con la mezcla, en que las materias se confunden.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2427,7 +2427,7 @@
   "simple": "Sumar al tiempo propio el de los poseedores anteriores.",
   "tecnica": "Facultad del poseedor de añadir a su posesión la de sus antecesores, apropiándosela con sus calidades y vicios.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2435,7 +2435,7 @@
   "simple": "Cambiar un hecho para ver si cambia la conclusión.",
   "tecnica": "Método que altera hipotéticamente un hecho para comprobar su peso en la solución o en la relación causal.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2443,7 +2443,7 @@
   "simple": "Quien hereda o recibe algo junto con otros.",
   "tecnica": "Persona llamada conjuntamente con otras a una misma asignación por causa de muerte.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2451,9 +2451,9 @@
   "simple": "Cada uno de los dueños de una cosa en común.",
   "tecnica": "Persona titular de una cuota en una comunidad de bienes o derechos.",
   "modulos": [
-   23,
-   26,
-   28
+   25,
+   28,
+   31
   ]
  },
  {
@@ -2462,8 +2462,8 @@
   "tecnica": "Situación jurídica en que dos o más personas tienen derechos de igual naturaleza sobre una misma cosa o universalidad.",
   "confundir": "No confundir con la sociedad, que nace de un contrato con aportes.",
   "modulos": [
-   23,
-   28
+   25,
+   31
   ]
  },
  {
@@ -2471,7 +2471,7 @@
   "simple": "Que el derecho de gozar vuelva a juntarse con la propiedad.",
   "tecnica": "Reunión en una misma persona de la nuda propiedad y el usufructo, que extingue este, o fin del fideicomiso en favor del fiduciario.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2479,7 +2479,7 @@
   "simple": "Quien crea el fideicomiso.",
   "tecnica": "Persona que, por acto entre vivos o testamento, impone sobre lo suyo el gravamen de restitución.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2487,7 +2487,7 @@
   "simple": "La cosa o conjunto de bienes que es de varios.",
   "tecnica": "Cosa singular o universalidad que pertenece en conjunto a los comuneros.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2495,9 +2495,9 @@
   "simple": "Poder quedarse con la cosa hasta que se pague lo debido.",
   "tecnica": "Facultad de quien debe restituir una cosa para conservarla mientras no se le pague o caucione el crédito relacionado con ella.",
   "modulos": [
-   23,
-   24,
-   27
+   25,
+   26,
+   30
   ]
  },
  {
@@ -2506,7 +2506,7 @@
   "tecnica": "Especie de accesión en que de materia ajena se produce una obra o artefacto, lo que obliga a decidir a quién pertenece.",
   "confundir": "No confundir con la individualización de las cosas de género.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2514,7 +2514,7 @@
   "simple": "Gastos indispensables para conservar la cosa.",
   "tecnica": "Desembolsos sin los cuales la cosa se habría perdido o deteriorado, abonables al poseedor vencido según las reglas.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2523,7 +2523,7 @@
   "tecnica": "Persona en cuyo favor se constituye el fideicomiso, que adquiere la propiedad al cumplirse la condición.",
   "confundir": "No confundir con el fiduciario.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2531,7 +2531,7 @@
   "simple": "Lo que una cosa produce periódicamente.",
   "tecnica": "Productos que una cosa rinde sin menoscabo sustancial, sean naturales, con o sin industria humana, o civiles, como rentas e intereses.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2540,7 +2540,7 @@
   "tecnica": "Especie de ocupación por la que quien encuentra una cosa inanimada que no pertenece a nadie adquiere su dominio al apoderarse de ella.",
   "confundir": "No confundir con las especies al parecer perdidas, que tienen dueño.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2548,7 +2548,7 @@
   "simple": "Régimen de los muros o cercas que comparten dos vecinos.",
   "tecnica": "Servidumbre legal en virtud de la cual los dueños de predios vecinos tienen derechos y cargas comunes sobre paredes, fosos o cercas divisorias.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2556,7 +2556,7 @@
   "simple": "Obras que aumentan el valor de venta de la cosa.",
   "tecnica": "Mejoras que, sin ser indispensables, incrementan el valor venal de la cosa, con abono condicionado a la buena fe.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2564,7 +2564,7 @@
   "simple": "Obras de lujo o adorno que casi no suben el valor.",
   "tecnica": "Mejoras que consisten en objetos de lujo y recreo, sin aumento proporcionado del valor venal, que por regla general no se abonan.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2572,7 +2572,7 @@
   "simple": "El dueño de una cosa cuyo disfrute tiene otro.",
   "tecnica": "Titular de la propiedad separada del goce, mientras subsiste un usufructo.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2580,7 +2580,7 @@
   "simple": "Quien pierde el juicio y debe devolver la cosa.",
   "tecnica": "Demandado condenado a restituir en la reivindicación, con derechos y cargas sobre frutos y mejoras según su buena o mala fe.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2588,7 +2588,7 @@
   "simple": "Pregunta hecha para poner a prueba un razonamiento débil.",
   "tecnica": "Consulta construida para exponer errores, supuestos no verificados o contradicciones de una respuesta o argumento.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2596,7 +2596,7 @@
   "simple": "Hacerse dueño por poseer largo tiempo, aun sin título.",
   "tecnica": "Modo de adquirir que basta con posesión irregular durante un plazo más extenso, sin necesidad de título.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2605,7 +2605,7 @@
   "tecnica": "Modo de adquirir que exige posesión regular no interrumpida durante el plazo que la ley señala.",
   "confundir": "No confundir con la extraordinaria.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2613,7 +2613,7 @@
   "simple": "Adquirir por el tiempo un inmueble que figura inscrito a nombre de otro.",
   "tecnica": "Problema de la prescripción adquisitiva respecto de un inmueble inscrito, que por regla general exige un nuevo título inscrito.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2621,7 +2621,7 @@
   "simple": "Propiedad que debe pasar a otro si se cumple una condición.",
   "tecnica": "Dominio sujeto al gravamen de pasar a otra persona por el hecho de verificarse una condición.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2629,7 +2629,7 @@
   "simple": "Quien demanda que le devuelvan la cosa por ser suya.",
   "tecnica": "Demandante en la acción reivindicatoria, que debe acreditar su dominio.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2637,7 +2637,7 @@
   "simple": "Servicio que el dueño estableció entre dos terrenos suyos y sigue al separarlos.",
   "tecnica": "Constitución de una servidumbre cuando el dueño establece un servicio aparente entre dos predios que luego pasan a distintos dueños.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2646,7 +2646,7 @@
   "tecnica": "Gravamen impuesto sobre un predio en utilidad de otro predio de distinto dueño.",
   "confundir": "No confundir con una obligación personal entre vecinos.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2654,7 +2654,7 @@
   "simple": "Tendencia a dar la razón a como se hizo la pregunta.",
   "tecnica": "Inclinación, propia de personas y sistemas automáticos, a confirmar el supuesto o la preferencia contenidos en la consulta.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2662,7 +2662,7 @@
   "simple": "Quien reemplaza al beneficiario que falta.",
   "tecnica": "Persona designada para recibir en lugar del fideicomisario si este falta antes de cumplirse la condición.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2670,7 +2670,7 @@
   "simple": "Administrador de los bienes mientras se ve quién es el dueño fiduciario.",
   "tecnica": "Persona que administra los bienes del fideicomiso cuando no hay propietario fiduciario determinado, con facultades propias de un curador de bienes.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2678,7 +2678,7 @@
   "simple": "Quien adquiere una propiedad hipotecada sin ser el deudor.",
   "tecnica": "Persona que tiene la finca gravada sin haberse obligado personalmente a la deuda, contra quien se dirige la acción hipotecaria previa notificación.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2686,7 +2686,7 @@
   "simple": "Cosas valiosas escondidas hace tanto que nadie recuerda al dueño.",
   "tecnica": "Moneda, joyas u otros efectos preciosos elaborados por el hombre, sepultados o escondidos, sin memoria ni indicio de su dueño.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2694,7 +2694,7 @@
   "simple": "Entregar una cosa mediante un signo, como las llaves.",
   "tecnica": "Forma de tradición en que la entrega no es material, sino representada por un hecho que confiere al adquirente la disposición de la cosa.",
   "modulos": [
-   23
+   25
   ]
  },
  {
@@ -2703,8 +2703,8 @@
   "tecnica": "Redacción consolidada más reciente de una norma disponible en la fuente oficial, que puede no ser la aplicable al caso.",
   "confundir": "No confundir con la versión vigente a la fecha de los hechos.",
   "modulos": [
-   23,
-   28
+   25,
+   31
   ]
  },
  {
@@ -2712,7 +2712,7 @@
   "simple": "Los bienes y las deudas de un patrimonio.",
   "tecnica": "Componentes del patrimonio: el activo reúne bienes y derechos, y el pasivo, las obligaciones que lo gravan.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2720,7 +2720,7 @@
   "simple": "Quien gestiona los bienes de la sociedad conyugal.",
   "tecnica": "Cónyuge a quien la ley encarga la administración de los bienes sociales y propios del otro, con limitaciones en ciertos actos.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2728,7 +2728,7 @@
   "simple": "Relación sexual de una persona casada con alguien que no es su cónyuge.",
   "tecnica": "Infracción del deber de fidelidad por la unión sexual de un cónyuge con persona distinta del otro.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2736,7 +2736,7 @@
   "simple": "Sumar en el cálculo lo que se sacó indebidamente.",
   "tecnica": "Adición contable al patrimonio final del valor de donaciones irregulares, dilapidaciones o actos en fraude del otro cónyuge.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2744,7 +2744,7 @@
   "simple": "Parientes anteriores o posteriores en la línea directa.",
   "tecnica": "Ascendiente es aquel de quien se desciende; descendiente, quien procede de otro en línea recta.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2752,7 +2752,7 @@
   "simple": "El acto de casarse ante el oficial o ministro autorizado.",
   "tecnica": "Acto en que los contrayentes prestan su consentimiento ante el funcionario o entidad competente, en presencia de testigos.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2760,7 +2760,7 @@
   "simple": "Referencia inventada o que no dice lo que se le atribuye.",
   "tecnica": "Cita de una norma, fallo u obra inexistente o que no contiene lo afirmado, frecuente en textos generados sin verificación.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2768,7 +2768,7 @@
   "simple": "Vivir juntos en el hogar común.",
   "tecnica": "Deber y situación de los cónyuges de compartir el hogar, salvo que alguno tenga razones graves para no hacerlo.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2776,7 +2776,7 @@
   "simple": "Pacto para compartir lo comprado durante la unión.",
   "tecnica": "Régimen que los convivientes civiles pueden convenir para que los bienes adquiridos a título oneroso durante la unión les pertenezcan en común.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2784,7 +2784,7 @@
   "simple": "La mejor versión de la explicación contraria.",
   "tecnica": "Versión de los hechos y del Derecho que puede sostener la contraparte, preparada para anticiparla y refutarla.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2792,7 +2792,7 @@
   "simple": "Lo que cada cónyuge aporta para los gastos del hogar.",
   "tecnica": "Deber de ambos cónyuges de proveer a las necesidades de la familia común atendiendo a sus facultades económicas y al régimen de bienes.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2800,7 +2800,7 @@
   "simple": "Quien recibe la compensación y quien debe pagarla.",
   "tecnica": "Partes de la compensación económica: el que sufrió el menoscabo y el obligado a resarcirlo.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2808,7 +2808,7 @@
   "simple": "El que queda en peor posición al romperse el matrimonio.",
   "tecnica": "Cónyuge que resulta desfavorecido por la ruptura y cuyo interés debe protegerse al resolver la separación, nulidad o divorcio.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2816,7 +2816,7 @@
   "simple": "El que no es dueño pero debe autorizar ciertos actos.",
   "tecnica": "En el régimen de bienes familiares, cónyuge cuya autorización se requiere para enajenar o gravar el bien afectado.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2824,7 +2824,7 @@
   "simple": "El dueño del bien familiar.",
   "tecnica": "En el régimen de bienes familiares, cónyuge titular del dominio o de los derechos sobre el bien afectado.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2832,7 +2832,7 @@
   "simple": "Pago en partes que se actualiza para no perder valor.",
   "tecnica": "Fracción de una suma pagadera en el tiempo, expresada en una unidad que se reajusta.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2840,7 +2840,7 @@
   "simple": "Guarda que abarca la persona y los bienes.",
   "tecnica": "Curaduría que se extiende a la persona y bienes de quienes no pueden gobernarse, como el menor adulto o el interdicto.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2848,7 +2848,7 @@
   "simple": "Cooperar y cuidarse en la vida diaria.",
   "tecnica": "Deber recíproco de asistencia personal y colaboración de los cónyuges en todas las circunstancias de la vida.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2856,7 +2856,7 @@
   "simple": "Reglas sobre matrimonio, convivencia, hijos y sus efectos.",
   "tecnica": "Conjunto de normas que regulan las relaciones personales y patrimoniales derivadas del matrimonio, la unión civil, la filiación y el parentesco.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2865,7 +2865,7 @@
   "tecnica": "Facultad del titular de la patria potestad de usar los bienes del hijo y percibir sus frutos, con cargo de conservarlos.",
   "confundir": "No confundir con la administración de esos bienes.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2873,7 +2873,7 @@
   "simple": "Quitar a un bien su protección de familiar.",
   "tecnica": "Término de la calidad de bien familiar por acuerdo de los cónyuges o resolución judicial cuando ya no cumple su fin.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2881,7 +2881,7 @@
   "simple": "Forma en que queda fijado legalmente quién es padre o madre.",
   "tecnica": "Establecimiento jurídico del vínculo filial por el parto, el reconocimiento, la presunción o la sentencia judicial.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2889,7 +2889,7 @@
   "simple": "Divorcio que piden los dos juntos.",
   "tecnica": "Divorcio solicitado por ambos cónyuges tras el cese de convivencia legal, acompañando un acuerdo sobre sus consecuencias.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2898,7 +2898,7 @@
   "tecnica": "En el lenguaje del Código, quienes van a contraer matrimonio, por oposición a los cónyuges ya casados.",
   "confundir": "No confundir con cónyuges.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2906,7 +2906,7 @@
   "simple": "Momento en que se hace efectivo lo resuelto.",
   "tecnica": "Fase posterior a la resolución destinada a ejecutar o hacer cumplir lo decidido.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2914,7 +2914,7 @@
   "simple": "Decir la regla sin el caso que la limita.",
   "tecnica": "Error consistente en enunciar una regla general sin advertir las salvedades que la modifican.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2922,7 +2922,7 @@
   "simple": "Defensa contra quien pide divorcio habiendo dejado de pagar alimentos.",
   "tecnica": "Defensa que permite rechazar el divorcio unilateral cuando el demandante incumplió reiteradamente su obligación de alimentos pudiendo cumplirla.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2930,7 +2930,7 @@
   "simple": "Dinero para que el otro cónyuge pueda defenderse en juicio.",
   "tecnica": "Suma que un cónyuge debe suministrar al otro para costear su defensa en juicio cuando carece de recursos propios.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2938,7 +2938,7 @@
   "simple": "Engaño sobre quién es la verdadera madre o el hijo.",
   "tecnica": "Fingimiento del parto o sustitución del niño que permite impugnar la maternidad.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2946,7 +2946,7 @@
   "simple": "Fecha que se puede probar sin discusión frente a otros.",
   "tecnica": "Data que la ley reconoce como indubitada respecto de terceros por constar en un medio determinado.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2954,7 +2954,7 @@
   "simple": "Necesidades posteriores e imprevisibles que no cubre la pensión usual.",
   "tecnica": "Desembolsos no periódicos ni previsibles, distintos de los ordinarios comprendidos en la pensión, que requieren regulación específica.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2962,8 +2962,8 @@
   "simple": "Afirmación discutida e importante que hay que demostrar.",
   "tecnica": "Hecho sustancial, pertinente y controvertido que el tribunal fija como materia de la prueba.",
   "modulos": [
-   24,
-   25
+   26,
+   27
   ]
  },
  {
@@ -2971,7 +2971,7 @@
   "simple": "El que nace después de morir su padre o madre.",
   "tecnica": "Hijo que nace una vez fallecido su progenitor, con reglas propias sobre reconocimiento y acciones.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2979,7 +2979,7 @@
   "simple": "Prohibición de casarse con una persona por ser pariente o por cierto delito.",
   "tecnica": "Impedimento relativo que veda el matrimonio entre determinados parientes o entre quien fue condenado por ciertos delitos y el cónyuge de la víctima.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2987,7 +2987,7 @@
   "simple": "Testigos que declaran que no hay impedimentos para casarse.",
   "tecnica": "Diligencia previa en que testigos declaran que los futuros contrayentes no tienen impedimentos ni prohibiciones.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -2995,7 +2995,7 @@
   "simple": "El juez recibe personalmente la prueba.",
   "tecnica": "Principio según el cual el tribunal presencia directamente las audiencias y la prueba sobre la que resuelve.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -3003,7 +3003,7 @@
   "simple": "Preguntas a quien declara.",
   "tecnica": "Examen mediante preguntas de partes, testigos o peritos para obtener información sobre hechos controvertidos.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -3011,7 +3011,7 @@
   "simple": "Derecho que no se puede abandonar aunque se quiera.",
   "tecnica": "Carácter del derecho o beneficio establecido en interés que excede al titular y cuya renuncia no produce efectos.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -3019,7 +3019,7 @@
   "simple": "Parentesco entre quienes tienen un antepasado común sin descender uno del otro.",
   "tecnica": "Parentesco entre personas que proceden de un tronco común sin ser una ascendiente de la otra.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -3027,7 +3027,7 @@
   "simple": "Parentesco entre quienes descienden uno del otro.",
   "tecnica": "Serie de parentesco formada por personas que descienden unas de otras, como ascendientes y descendientes.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -3036,7 +3036,7 @@
   "tecnica": "Declaración por la que los futuros contrayentes comunican al oficial civil su intención de casarse, con los antecedentes exigidos.",
   "confundir": "No confundir con la manifestación de voluntad en general.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -3044,7 +3044,7 @@
   "simple": "Pérdida por haberse dedicado a la familia en vez de trabajar.",
   "tecnica": "Desventaja patrimonial de un cónyuge que no pudo desarrollar actividad remunerada, o lo hizo en menor medida, por cuidar hijos u hogar.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -3052,7 +3052,7 @@
   "simple": "Que un documento permite cobrar sin volver a discutir.",
   "tecnica": "Aptitud de un título para fundar una ejecución sin necesidad de declaración previa del derecho.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -3060,8 +3060,8 @@
   "simple": "Lo que el juez debe resolver.",
   "tecnica": "Conjunto de pretensiones y defensas que delimitan la materia sobre la que debe pronunciarse el tribunal.",
   "modulos": [
-   24,
-   25
+   26,
+   27
   ]
  },
  {
@@ -3069,7 +3069,7 @@
   "simple": "Análisis de la prueba que hacen las partes antes del fallo.",
   "tecnica": "Alegación en que cada parte valora la prueba rendida y explica qué hechos estima acreditados.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -3077,8 +3077,8 @@
   "simple": "Las actuaciones se hacen hablando en audiencia.",
   "tecnica": "Principio procedimental según el cual las alegaciones, pruebas y decisiones se producen principalmente de palabra, dejando registro.",
   "modulos": [
-   24,
-   27
+   26,
+   30
   ]
  },
  {
@@ -3086,7 +3086,7 @@
   "simple": "De dónde vino un bien y de quién es.",
   "tecnica": "Determinación de la procedencia y titularidad de un bien para decidir a qué patrimonio pertenece.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -3094,7 +3094,7 @@
   "simple": "Vínculo con los parientes de la pareja.",
   "tecnica": "Relación que existe entre una persona casada o unida civilmente y los consanguíneos de su cónyuge o conviviente.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -3102,7 +3102,7 @@
   "simple": "Lo que se tiene al terminar el régimen de participación.",
   "tecnica": "Valor neto de los bienes de un cónyuge al término de la participación en los gananciales, con las agregaciones que proceden.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -3110,7 +3110,7 @@
   "simple": "Lo que se tenía al entrar al régimen de participación.",
   "tecnica": "Valor neto de los bienes de un cónyuge al iniciarse el régimen de participación en los gananciales, con los agregados legales.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -3118,7 +3118,7 @@
   "simple": "Bienes que la mujer casada administra aparte por tener trabajo propio.",
   "tecnica": "Conjunto de bienes que la mujer casada en sociedad conyugal obtiene de su trabajo separado y administra como separada de bienes.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -3126,7 +3126,7 @@
   "simple": "Bienes que el hijo gana con su propio trabajo.",
   "tecnica": "Conjunto de bienes adquiridos por el hijo en el ejercicio de un empleo, profesión u oficio, que administra y goza por sí.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -3134,7 +3134,7 @@
   "simple": "Examen científico, como el de ADN, para probar parentesco.",
   "tecnica": "Prueba pericial de carácter genético o biológico destinada a establecer o excluir un vínculo de filiación.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -3142,7 +3142,7 @@
   "simple": "Poder actuar por sí mismo en todo.",
   "tecnica": "Aptitud para ejercer derechos y contraer obligaciones sin autorización ni representación de otro.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -3150,7 +3150,7 @@
   "simple": "Compensación que un patrimonio del matrimonio debe a otro.",
   "tecnica": "Indemnización en dinero que se deben entre sí la sociedad y los cónyuges para evitar enriquecimientos injustos al liquidar el régimen.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -3158,7 +3158,7 @@
   "simple": "Registro donde se anotan las uniones civiles.",
   "tecnica": "Registro llevado por el Servicio de Registro Civil e Identificación en que se inscriben los acuerdos de unión civil y sus términos.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -3166,8 +3166,8 @@
   "simple": "Rechazar algo que otro hizo en favor de uno, como un reconocimiento o una herencia.",
   "tecnica": "Acto por el que una persona rechaza un reconocimiento de filiación o una asignación, privándolos de efecto.",
   "modulos": [
-   24,
-   26
+   26,
+   28
   ]
  },
  {
@@ -3175,7 +3175,7 @@
   "simple": "Separación de bienes que acuerdan los cónyuges.",
   "tecnica": "Régimen de separación pactado en las capitulaciones, al casarse o durante el matrimonio con las solemnidades legales.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -3183,7 +3183,7 @@
   "simple": "Separación de bienes que impone la ley.",
   "tecnica": "Régimen de separación que opera por disposición de la ley, sin convenio de los cónyuges.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -3191,7 +3191,7 @@
   "simple": "Administrar aparte solo algunos bienes.",
   "tecnica": "Régimen en que determinados bienes se administran separadamente, por pacto, donación o disposición legal, subsistiendo el resto del régimen.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -3199,7 +3199,7 @@
   "simple": "Fin de la unión por decisión de uno solo.",
   "tecnica": "Término por voluntad de un conviviente civil manifestada con las formalidades legales y notificada al otro.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -3207,7 +3207,7 @@
   "simple": "Empleo u oficio de la mujer distinto al del marido.",
   "tecnica": "Ejercicio de una actividad remunerada independiente de la del cónyuge, presupuesto del patrimonio reservado.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -3215,7 +3215,7 @@
   "simple": "El antepasado del que descienden dos parientes.",
   "tecnica": "Persona de la que proceden las líneas que unen a dos parientes colaterales.",
   "modulos": [
-   24
+   26
   ]
  },
  {
@@ -3223,7 +3223,7 @@
   "simple": "Persona que puede responder penalmente bajo un régimen especial por su edad.",
   "tecnica": "Persona que, al iniciarse la ejecución del delito, es mayor de catorce y menor de dieciocho años, sujeta a responsabilidad penal especial.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3231,7 +3231,7 @@
   "simple": "El niño ejerce más derechos por sí mismo a medida que madura.",
   "tecnica": "Principio según el cual el ejercicio de los derechos por niños y adolescentes se amplía conforme evolucionan sus facultades.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3239,7 +3239,7 @@
   "simple": "Cuando el padre o la madre declara que entrega al niño en adopción.",
   "tecnica": "Manifestación de voluntad del padre o madre ante el juez de entregar a su hijo en adopción, con posibilidad de retractación.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3247,7 +3247,7 @@
   "simple": "Registro escrito de lo dicho o hecho y sus razones.",
   "tecnica": "Anotación formal que deja testimonio de una actuación, declaración o fundamento para su control posterior.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3255,7 +3255,7 @@
   "simple": "Entrega provisoria del niño a quienes quieren adoptarlo.",
   "tecnica": "Medida por la que se confía el cuidado personal a los postulantes mientras se tramita la adopción.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3263,7 +3263,7 @@
   "simple": "Hecho que no se conoce y que importa.",
   "tecnica": "Información no proporcionada que debe identificarse, sin suplirla por suposiciones.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3271,7 +3271,7 @@
   "simple": "Obligación de comunicar ciertos hechos a la autoridad.",
   "tecnica": "Obligación legal que pesa sobre determinadas personas de poner en conocimiento de la autoridad hechos que pueden constituir delito o vulneración.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3279,7 +3279,7 @@
   "simple": "Acto que manda cumplir y publicar un tratado en Chile.",
   "tecnica": "Decreto del Presidente de la República que promulga un tratado aprobado y ratificado, ordenando su cumplimiento y publicación.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3287,7 +3287,7 @@
   "simple": "Cuidar al niño y decidir dónde vive.",
   "tecnica": "Derecho relativo al cuidado de la persona del niño y, en particular, a fijar su lugar de residencia, en el Derecho internacional de familia.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3295,7 +3295,7 @@
   "simple": "Enviar un caso, con razones, a otra institución.",
   "tecnica": "Traspaso fundado de un asunto a otro órgano o programa competente para su atención.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3303,7 +3303,7 @@
   "simple": "Escuchar a alguien sin que estén las partes.",
   "tecnica": "Audiencia privada del juez, con apoyo técnico, para oír a un niño en un ambiente protegido.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3311,8 +3311,8 @@
   "simple": "Falla que pone en riesgo a una persona o inventa derecho.",
   "tecnica": "Equivocación de tal gravedad que invalida un análisis o actuación completa, con independencia del resto.",
   "modulos": [
-   25,
-   28
+   27,
+   31
   ]
  },
  {
@@ -3321,7 +3321,7 @@
   "tecnica": "Estado que ha consentido en obligarse por un tratado y respecto del cual este está en vigor.",
   "confundir": "No confundir con el Estado que solo lo firmó.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3329,7 +3329,7 @@
   "simple": "Dar razones expresas de lo decidido.",
   "tecnica": "Exigencia de explicitar los hechos, normas y razones que justifican una resolución o acto.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3337,7 +3337,7 @@
   "simple": "Trámite ante juez sin contienda entre partes.",
   "tecnica": "Asunto en que el tribunal interviene sin que exista controversia entre partes.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3345,7 +3345,7 @@
   "simple": "Repetición de hechos de violencia que la vuelve delito.",
   "tecnica": "Elemento típico que atiende al número de actos de violencia y a su proximidad temporal, no solo a hechos aislados.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3353,7 +3353,7 @@
   "simple": "Evaluación de que quienes quieren adoptar están en condiciones.",
   "tecnica": "Aptitud física, mental, psicológica y moral de los postulantes, acreditada mediante informes.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3362,7 +3362,7 @@
   "tecnica": "Medida cautelar privativa de libertad aplicable a adolescentes imputados en los casos graves que la ley permite.",
   "confundir": "No confundir con la prisión preventiva de adultos.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3370,7 +3370,7 @@
   "simple": "Capacidad de formarse una opinión sobre lo que le afecta.",
   "tecnica": "Aptitud del niño para formarse un criterio, presupuesto de su derecho a expresar opinión y a que sea tenida en cuenta.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3378,7 +3378,7 @@
   "simple": "La mediación que termina sin acuerdo.",
   "tecnica": "Término del procedimiento de mediación sin acuerdo, por inasistencia o falta de avenencia, certificado en un acta.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3386,7 +3386,7 @@
   "simple": "Acercamiento entre adolescente y víctima con un tercero.",
   "tecnica": "Mecanismo restaurativo en que un mediador facilita acuerdos entre el adolescente imputado y la víctima, con efectos en el proceso.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3394,7 +3394,7 @@
   "simple": "Asuntos que la ley no permite mediar.",
   "tecnica": "Materias o situaciones excluidas de la mediación, como las relativas al estado civil o la violencia contra niños.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3402,7 +3402,7 @@
   "simple": "Lo que el Estado debe hacer para que un derecho se cumpla de verdad.",
   "tecnica": "Acciones legislativas, administrativas y de otra índole que el Estado debe adoptar para dar efectividad a los derechos reconocidos.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3410,7 +3410,7 @@
   "simple": "Informe breve para decidir.",
   "tecnica": "Documento interno y conciso que expone hechos, problema, análisis y recomendación.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3418,7 +3418,7 @@
   "simple": "Control electrónico de que se respete una prohibición de acercarse.",
   "tecnica": "Supervisión por medios tecnológicos del cumplimiento de medidas de prohibición de aproximación.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3426,7 +3426,7 @@
   "simple": "Toda persona menor de edad.",
   "tecnica": "Definición convencional que comprende a todo ser humano menor de dieciocho años, salvo que la ley aplicable fije antes la mayoría de edad.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3434,7 +3434,7 @@
   "simple": "Impedir sin razón el contacto fijado.",
   "tecnica": "Conducta que entorpece o impide injustificadamente la relación directa y regular establecida, con consecuencias legales.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3442,7 +3442,7 @@
   "simple": "Oficina comunal que atiende la protección de niños.",
   "tecnica": "Órgano de nivel comunal o intercomunal encargado de la promoción y protección administrativa de los derechos de niños y adolescentes.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3450,7 +3450,7 @@
   "simple": "Protección que aplican órganos de la Administración sin juicio.",
   "tecnica": "Vía de resguardo de derechos de niños a cargo de órganos administrativos, que no puede decidir separaciones reservadas al juez.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3458,7 +3458,7 @@
   "simple": "Protección que decreta un tribunal de familia.",
   "tecnica": "Procedimiento ante el juzgado de familia para adoptar medidas cuando los derechos de un niño están amenazados o vulnerados.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3466,7 +3466,7 @@
   "simple": "Personas e instituciones que sostienen a alguien.",
   "tecnica": "Conjunto de vínculos familiares, comunitarios e institucionales que contribuyen al cuidado y protección de una persona.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3474,9 +3474,9 @@
   "simple": "Petición que pone en marcha un procedimiento o exige una actuación.",
   "tecnica": "Solicitud formal dirigida a una autoridad o persona para que actúe, o que inicia un procedimiento.",
   "modulos": [
-   25,
-   26,
-   28
+   27,
+   28,
+   31
   ]
  },
  {
@@ -3484,7 +3484,7 @@
   "simple": "Peligro próximo de sufrir violencia.",
   "tecnica": "Situación de amenaza cercana que obliga a adoptar medidas de protección inmediatas.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3492,7 +3492,7 @@
   "simple": "Servicio público para los casos más graves de protección de niños.",
   "tecnica": "Servicio público encargado de la atención especializada de niños gravemente vulnerados en sus derechos.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3500,7 +3500,7 @@
   "simple": "Solo se adopta si no es posible la familia de origen.",
   "tecnica": "Principio según el cual la adopción procede cuando no puede asegurarse el desarrollo del niño en su familia de origen.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3508,7 +3508,7 @@
   "simple": "Declaración judicial de que un niño puede ser adoptado.",
   "tecnica": "Resolución que, verificadas las causales legales, declara que un niño o niña puede ser dado en adopción.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3517,7 +3517,7 @@
   "tecnica": "Salida en procedimientos de violencia intrafamiliar ante familia que suspende la sentencia bajo obligaciones de reparación y cautela.",
   "confundir": "No confundir con la suspensión condicional del procedimiento penal.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3525,8 +3525,8 @@
   "simple": "Cambiar una sanción por otra menos gravosa.",
   "tecnica": "Reemplazo, durante el cumplimiento, de la sanción impuesta por otra más favorable a la reinserción.",
   "modulos": [
-   25,
-   28
+   27,
+   31
   ]
  },
  {
@@ -3534,7 +3534,7 @@
   "simple": "Llevarse o no devolver a un niño violando derechos de cuidado.",
   "tecnica": "Desplazamiento a otro Estado, o no restitución, de un niño con infracción de un derecho de custodia efectivamente ejercido.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3542,7 +3542,7 @@
   "simple": "Daño con humillaciones, amenazas o control.",
   "tecnica": "Conducta que afecta la salud o integridad psicológica de una persona, incluida en el concepto de violencia intrafamiliar.",
   "modulos": [
-   25
+   27
   ]
  },
  {
@@ -3550,7 +3550,7 @@
   "simple": "Entregar bienes a los acreedores para liberarse.",
   "tecnica": "Facultad de poner bienes a disposición de los acreedores o legatarios para exonerarse de responder más allá de ellos, en los casos legales.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3558,7 +3558,7 @@
   "simple": "Declarar que una firma es auténtica por conocerla.",
   "tecnica": "Reconocimiento que hacen personas que conocen la letra o firma de quien no puede comparecer, para acreditar su autenticidad.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3566,7 +3566,7 @@
   "simple": "Aceptar tomando derechamente la calidad de heredero.",
   "tecnica": "Aceptación que consiste en tomar el título de heredero en un instrumento o acto de tramitación judicial.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3574,7 +3574,7 @@
   "simple": "La masa de bienes que se toma en cuenta para repartir la herencia.",
   "tecnica": "Conjunto de bienes de la sucesión, que puede considerarse bruto, ilíquido, líquido o con agregaciones.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3582,7 +3582,7 @@
   "simple": "Cálculo que suma donaciones hechas en vida para proteger a los herederos forzosos.",
   "tecnica": "Masa teórica formada agregando al acervo líquido ciertas donaciones, para calcular legítimas y mejoras.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3590,7 +3590,7 @@
   "simple": "Lo que queda de la herencia después de los descuentos.",
   "tecnica": "Masa que resulta de deducir del conjunto de bienes del causante las bajas generales, y sobre la que disponen el testador o la ley.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3598,7 +3598,7 @@
   "simple": "Que la parte de uno que falta aumente la de los demás.",
   "tecnica": "Derecho por el que la porción del coasignatario que falta se agrega a la de los llamados conjuntamente con él.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3606,7 +3606,7 @@
   "simple": "Acto que cuida los bienes sin disponer de ellos.",
   "tecnica": "Actuación destinada a preservar bienes o derechos, que no implica por sí sola aceptar la herencia.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3614,7 +3614,7 @@
   "simple": "Persona de confianza a quien se encarga en secreto un destino de bienes.",
   "tecnica": "Ejecutor al que el testador confía un encargo secreto de invertir o destinar cierta parte de sus bienes.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3622,7 +3622,7 @@
   "simple": "Parte que el testador está obligado a dejar a ciertas personas.",
   "tecnica": "Asignación que el testador debe hacer y que se suple aun contra sus disposiciones expresas.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3630,7 +3630,7 @@
   "simple": "La persona a quien se deja algo al morir alguien.",
   "tecnica": "Persona a quien se hace una asignación testamentaria o legal.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3638,7 +3638,7 @@
   "simple": "Quien hereda el total o una parte proporcional.",
   "tecnica": "Heredero llamado a la universalidad de los bienes o a una cuota de ella, que representa al causante.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3646,7 +3646,7 @@
   "simple": "Lo que se descuenta antes de repartir la herencia.",
   "tecnica": "Deducciones que se hacen del acervo, como costas, deudas y ciertas asignaciones forzosas, antes de distribuirlo.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3654,7 +3654,7 @@
   "simple": "Aptitud para recibir por causa de muerte.",
   "tecnica": "Aptitud legal para ser asignatario, cuya regla es general y las incapacidades, excepcionales.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3662,7 +3662,7 @@
   "simple": "Obligaciones que nacen del testamento.",
   "tecnica": "Gravámenes impuestos por el testador a herederos o legatarios, distintos de las deudas que tenía en vida.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3670,7 +3670,7 @@
   "simple": "Personas llamadas juntas a una misma cosa o cuota.",
   "tecnica": "Asignatarios asociados por una expresión copulativa o una denominación colectiva respecto de un mismo objeto.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3679,7 +3679,7 @@
   "tecnica": "Porción que, habiendo descendientes, cónyuge o ascendientes, el testador puede distribuir libremente entre ellos como mejora.",
   "confundir": "No confundir con la parte de libre disposición.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3687,7 +3687,7 @@
   "simple": "Momento en que se ofrece la herencia o legado para aceptar o rechazar.",
   "tecnica": "Actual llamamiento de la ley a aceptar o repudiar una asignación, que por regla general ocurre al morir el causante.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3696,7 +3696,7 @@
   "tecnica": "Facultad de los herederos de quien fallece sin aceptar ni repudiar para hacerlo en su lugar.",
   "confundir": "No confundir con el derecho de representación.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3705,7 +3705,7 @@
   "tecnica": "Obligación contraída por el causante en vida, que se divide entre los herederos a prorrata de sus cuotas.",
   "confundir": "No confundir con la deuda testamentaria.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3713,7 +3713,7 @@
   "simple": "Obligación que nace del testamento, como entregar un legado.",
   "tecnica": "Carga que tiene su fuente en el testamento mismo y que soportan los asignatarios que el testador o la ley indiquen.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3721,7 +3721,7 @@
   "simple": "Cláusula que busca que el beneficiado deje algo al testador a cambio.",
   "tecnica": "Asignación hecha bajo condición de que el asignatario disponga en su testamento en favor del testador, sancionada con ineficacia.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3730,7 +3730,7 @@
   "tecnica": "Efecto por el que cada adjudicatario se reputa haber sucedido inmediata y exclusivamente al causante en lo adjudicado, sin parte en lo demás.",
   "confundir": "No confundir con los títulos traslaticios de dominio.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3738,7 +3738,7 @@
   "simple": "Privar a un heredero forzoso de su parte por causas legales.",
   "tecnica": "Disposición testamentaria que priva a un legitimario de todo o parte de su legítima, fundada en causa legal probada.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3746,7 +3746,7 @@
   "simple": "El Estado como dueño de bienes y sujeto de cuentas.",
   "tecnica": "Persona jurídica estatal en su faz patrimonial, que puede adquirir, obligarse y suceder.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3754,7 +3754,7 @@
   "simple": "Testigo que parecía hábil pero no lo era.",
   "tecnica": "Aptitud aparente de un testigo inhábil que, por error común, no anula el testamento en las condiciones legales.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3763,7 +3763,7 @@
   "tecnica": "Afirmación de hecho sostenida por una parte que todavía no está acreditada.",
   "confundir": "No confundir con hecho probado.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3771,7 +3771,7 @@
   "simple": "El que aceptó con beneficio de inventario.",
   "tecnica": "Heredero que responde de las deudas hereditarias solo hasta el valor de los bienes recibidos.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3779,7 +3779,7 @@
   "simple": "El llamado a una fracción de la herencia.",
   "tecnica": "Heredero instituido en una parte alícuota y determinada del patrimonio del causante.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3787,7 +3787,7 @@
   "simple": "El que recibe lo que sobra.",
   "tecnica": "Heredero llamado a lo que resta después de las demás asignaciones.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3795,7 +3795,7 @@
   "simple": "Quien parece heredero sin serlo.",
   "tecnica": "Persona que ocupa una herencia con apariencia de heredero sin tener el derecho.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3803,7 +3803,7 @@
   "simple": "Los que comparten padre y madre.",
   "tecnica": "Parientes que proceden de ambos progenitores comunes, también llamados carnales.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3811,7 +3811,7 @@
   "simple": "Los que comparten solo el padre o solo la madre.",
   "tecnica": "Parientes que tienen un único progenitor común, llamados medios hermanos.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3819,7 +3819,7 @@
   "simple": "Lote de bienes separado para un fin o un heredero.",
   "tecnica": "Porción de bienes formada en la partición para pagar deudas o para enterar la cuota de un partícipe.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3827,7 +3827,7 @@
   "simple": "Bienes apartados para pagar las deudas.",
   "tecnica": "Lote que se forma en la partición con bienes suficientes para cubrir las deudas conocidas.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3835,7 +3835,7 @@
   "simple": "Ofensa especialmente grave que puede hacer perder los alimentos.",
   "tecnica": "Agravio de extrema gravedad del alimentario contra el alimentante, que extingue o reduce el derecho de alimentos.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3843,7 +3843,7 @@
   "simple": "Usar a otro para que el beneficio llegue a quien no puede recibirlo.",
   "tecnica": "Maniobra por la que se dispone en favor de un tercero para que lo traspase a un incapaz o prohibido, sancionada con nulidad.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3851,7 +3851,7 @@
   "simple": "Dejar en testamento una cosa determinada.",
   "tecnica": "Asignación a título singular de un cuerpo cierto, que el legatario adquiere desde la delación.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3859,7 +3859,7 @@
   "simple": "Dejar en testamento una cantidad o cosa indeterminada de cierta clase.",
   "tecnica": "Asignación a título singular de cosas de un género, que da al legatario un derecho personal para exigir su entrega.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3867,7 +3867,7 @@
   "simple": "Perder más de la mitad de lo asignado por algo que no se conocía.",
   "tecnica": "Disminución de más de la mitad del valor de la asignación por disposiciones ignoradas al aceptar, que permite rescindir la aceptación.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3875,7 +3875,7 @@
   "simple": "Los bienes en común que se van a dividir.",
   "tecnica": "Conjunto de bienes comunes que, hechas las deducciones, se distribuyen entre los partícipes en la partición.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3883,7 +3883,7 @@
   "simple": "Que un contenido quede desactualizado.",
   "tecnica": "Pérdida de utilidad o exactitud de una información por el transcurso del tiempo o por cambios normativos.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3891,7 +3891,7 @@
   "simple": "Porción de la herencia que se puede dejar a quien se quiera.",
   "tecnica": "Fracción de los bienes de la que el testador dispone arbitrariamente, cubiertas las asignaciones forzosas.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3899,7 +3899,7 @@
   "simple": "Las deudas del difunto y demás cargas de la herencia.",
   "tecnica": "Conjunto de deudas del causante y cargas de la sucesión que deben pagarse con la herencia o por los herederos.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3907,7 +3907,7 @@
   "simple": "Olvidar en el testamento a un heredero forzoso.",
   "tecnica": "Omisión de un legitimario en el testamento, que se entiende como institución de heredero en su legítima.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3915,7 +3915,7 @@
   "simple": "Volver a tratarse bien tras un conflicto.",
   "tecnica": "Restablecimiento de la relación entre las partes, que deja sin efecto ciertas sanciones o causales fundadas en la ofensa.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3923,7 +3923,7 @@
   "simple": "Registro público de las posesiones efectivas.",
   "tecnica": "Registro a cargo del Servicio de Registro Civil e Identificación en que se inscriben las posesiones efectivas de las herencias.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3931,7 +3931,7 @@
   "simple": "Sobre que guarda el testamento cerrado.",
   "tecnica": "Envoltura sellada en que se contiene el testamento cerrado y sobre la cual se extiende la diligencia de otorgamiento.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3940,7 +3940,7 @@
   "tecnica": "Forma de distribución en que cada llamado personalmente recibe una porción individual.",
   "confundir": "Se opone a la sucesión por estirpes.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3948,7 +3948,7 @@
   "simple": "La rama que reemplaza a alguien se reparte su parte.",
   "tecnica": "Distribución en que todos los representantes toman, en conjunto, la porción que habría correspondido al representado.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3957,7 +3957,7 @@
   "tecnica": "Designación de un asignatario para que ocupe el lugar de otro que no llega a aceptar.",
   "confundir": "No confundir con la sustitución fideicomisaria.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3965,7 +3965,7 @@
   "simple": "Poder del albacea para tener bienes de la sucesión.",
   "tecnica": "Facultad que el testador puede conferir al ejecutor para tener bienes, con los derechos y deberes de un curador de herencia yacente.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3974,7 +3974,7 @@
   "tecnica": "Persona que asiste al otorgamiento de un instrumento o testamento para cumplir una solemnidad.",
   "confundir": "No confundir con el testigo que declara en juicio sobre hechos.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3982,7 +3982,7 @@
   "simple": "Conjunto de bienes y deudas tratado como una sola cosa.",
   "tecnica": "Pluralidad de bienes o relaciones que el Derecho considera una unidad, sea de hecho o de derecho.",
   "modulos": [
-   26
+   28
   ]
  },
  {
@@ -3990,7 +3990,7 @@
   "simple": "Poder pedir que se cumpla lo ya fallado.",
   "tecnica": "Acción que corresponde a quien obtuvo en el juicio para exigir el cumplimiento de lo resuelto.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -3998,7 +3998,7 @@
   "simple": "Las que pueden acogerse a la vez.",
   "tecnica": "Pretensiones que no se excluyen entre sí y pueden deducirse conjuntamente.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4006,7 +4006,7 @@
   "simple": "La segunda se examina solo si se rechaza la primera.",
   "tecnica": "Pretensiones, incluso incompatibles, deducidas una en defecto de la otra.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4014,7 +4014,7 @@
   "simple": "Acto que produce efectos en un juicio.",
   "tecnica": "Actuación de las partes, del tribunal o de terceros que crea, modifica o extingue situaciones dentro del proceso.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4022,7 +4022,7 @@
   "simple": "Quien demanda.",
   "tecnica": "Parte que ejerce la acción y formula la pretensión en un proceso, también llamada demandante.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4031,7 +4031,7 @@
   "tecnica": "Ejercicio conjunto de dos o más acciones en un mismo libelo, cuando son compatibles o se proponen en subsidio.",
   "confundir": "No confundir con la acumulación de autos.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4040,7 +4040,7 @@
   "tecnica": "Persona que actúa en juicio por otra sin mandato, con garantía de que el interesado ratificará lo obrado.",
   "confundir": "No confundir con la agencia oficiosa civil.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4049,7 +4049,7 @@
   "tecnica": "Papel del juez o tercero que propone bases de arreglo sin que sus opiniones lo inhabiliten.",
   "confundir": "No confundir con el árbitro arbitrador.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4057,7 +4057,7 @@
   "simple": "Resolución que abre la etapa de prueba y fija qué hay que probar.",
   "tecnica": "Resolución que recibe la causa a prueba y señala los hechos sustanciales, pertinentes y controvertidos.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4065,7 +4065,7 @@
   "simple": "Hacerse justicia por mano propia.",
   "tecnica": "Forma de solución del conflicto en que una parte impone por sí misma su interés, prohibida salvo las excepciones legales.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4073,7 +4073,7 @@
   "simple": "Dato que ayuda a deducir un hecho, pero no basta solo.",
   "tecnica": "Antecedente probatorio insuficiente por sí mismo, apto para fundar junto a otros una presunción.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4081,7 +4081,7 @@
   "simple": "Número con que se sigue un proyecto en el Congreso.",
   "tecnica": "Número de identificación asignado a cada proyecto de ley, que permite seguir su tramitación.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4090,7 +4090,7 @@
   "tecnica": "Aptitud para ser sujeto de una relación procesal, correlativa a la capacidad de goce.",
   "confundir": "No confundir con la capacidad para actuar por sí.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4098,7 +4098,7 @@
   "simple": "La razón jurídica concreta en que se funda lo pedido.",
   "tecnica": "Fundamento inmediato del derecho deducido en juicio, que junto a las partes y la cosa pedida identifica la pretensión.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4106,8 +4106,8 @@
   "simple": "Audiencia ante el juez donde puede proponerse un acuerdo.",
   "tecnica": "Reunión de las partes ante el tribunal en la que, entre otros fines, el juez puede proponer fórmulas concretas de conciliación.",
   "modulos": [
-   27,
-   28
+   30,
+   31
   ]
  },
  {
@@ -4115,7 +4115,7 @@
   "simple": "Reconocer claramente un hecho.",
   "tecnica": "Admisión en términos explícitos, hecha por una parte, de un hecho que le perjudica.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4123,7 +4123,7 @@
   "simple": "Se tiene por confesado a quien no comparece o responde con evasivas.",
   "tecnica": "Efecto legal que da por reconocidos los hechos cuando el citado no comparece en la segunda citación, se niega a declarar o contesta evasivamente.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4131,7 +4131,7 @@
   "simple": "El fallo debe ajustarse a lo pedido.",
   "tecnica": "Correspondencia exigida entre las pretensiones y defensas de las partes y lo que resuelve la sentencia.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4139,7 +4139,7 @@
   "simple": "Que un mismo conflicto no se parta en varios juicios.",
   "tecnica": "Unidad de la controversia que aconseja resolverla en un solo proceso para evitar fallos contradictorios.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4147,7 +4147,7 @@
   "simple": "El acto defectuoso queda firme porque no se reclamó.",
   "tecnica": "Saneamiento de la nulidad procesal por ratificación expresa o tácita de la parte facultada para alegarla.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4155,7 +4155,7 @@
   "simple": "El beneficio que se reclama en el juicio.",
   "tecnica": "Beneficio jurídico inmediato cuyo reconocimiento o satisfacción se solicita al tribunal.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4163,7 +4163,7 @@
   "simple": "Carpeta aparte para un asunto, sin frenar el juicio principal.",
   "tecnica": "Ramo del expediente en que se tramita un incidente o materia distinta, sin paralizar el cuaderno principal.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4171,8 +4171,8 @@
   "simple": "El valor en dinero de lo que se discute.",
   "tecnica": "Valor de lo disputado, que incide en la competencia, el procedimiento y los recursos.",
   "modulos": [
-   27,
-   28
+   30,
+   31
   ]
  },
  {
@@ -4180,7 +4180,7 @@
   "simple": "Tramitar algo en carpeta aparte.",
   "tecnica": "Modo de sustanciar un asunto en un cuaderno distinto, sin suspender la causa principal.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4189,7 +4189,7 @@
   "tecnica": "Vía para reclamar la incompetencia ante el mismo tribunal que está conociendo del asunto.",
   "confundir": "Se opone a la inhibitoria.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4197,7 +4197,7 @@
   "simple": "Defensa de fondo que se puede oponer más tarde en el juicio.",
   "tecnica": "Excepción perentoria que la ley permite alegar después de la contestación, en cualquier estado de la causa y con límites.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4205,7 +4205,7 @@
   "simple": "Defensa para que no se vuelva a discutir lo ya fallado.",
   "tecnica": "Excepción que impide un nuevo juicio cuando concurren identidad de personas, cosa pedida y causa de pedir.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4213,7 +4213,7 @@
   "simple": "Poderes que deben mencionarse expresamente para que el abogado los tenga.",
   "tecnica": "Atribuciones que no se entienden comprendidas en el mandato judicial ordinario, como transigir, desistirse o percibir.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4221,8 +4221,8 @@
   "simple": "Trámite previo que crea o completa un título para cobrar.",
   "tecnica": "Diligencia judicial anterior a la ejecución destinada a constituir o perfeccionar un título ejecutivo.",
   "modulos": [
-   27,
-   28
+   30,
+   31
   ]
  },
  {
@@ -4230,7 +4230,7 @@
   "simple": "Actuación que de verdad hace avanzar el juicio.",
   "tecnica": "Diligencia apta para dar curso progresivo a los autos, relevante para interrumpir el abandono.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4238,7 +4238,7 @@
   "simple": "Que las partes sean jurídicamente las mismas.",
   "tecnica": "Requisito de la cosa juzgada que atiende a la calidad jurídica en que se actúa y no a la persona física.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4246,7 +4246,7 @@
   "simple": "Cuestión que debe resolverse antes de seguir el juicio.",
   "tecnica": "Incidente sin cuya resolución no puede continuar el curso de la causa principal.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4254,7 +4254,7 @@
   "simple": "Cambios propuestos a un proyecto mientras se discute.",
   "tecnica": "Proposiciones de enmienda, adición o supresión formuladas a un proyecto durante su tramitación.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4262,8 +4262,8 @@
   "simple": "Defecto de forma de la demanda.",
   "tecnica": "Falta de alguno de los requisitos legales en el modo de proponer la demanda, que se reclama como excepción dilatoria.",
   "modulos": [
-   27,
-   28
+   30,
+   31
   ]
  },
  {
@@ -4271,7 +4271,7 @@
   "simple": "Impedimento para que un juez conozca un asunto.",
   "tecnica": "Circunstancia legal que priva a un juez de la imparcialidad exigida y permite hacerlo valer por implicancia o recusación.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4279,7 +4279,7 @@
   "simple": "Pedir al juez que se cree competente que reclame el asunto.",
   "tecnica": "Vía para alegar incompetencia ante el tribunal que se estima competente, para que requiera al otro que se abstenga.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4288,7 +4288,7 @@
   "tecnica": "Grado de conocimiento en que un tribunal puede examinar tanto las cuestiones de hecho como de derecho.",
   "confundir": "La casación no constituye instancia.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4296,7 +4296,7 @@
   "simple": "Documento que se presenta como prueba.",
   "tecnica": "Todo escrito en que se consigna un hecho, apto para acreditarlo en juicio.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4304,7 +4304,7 @@
   "simple": "Persona nombrada para vigilar una administración mientras dura el juicio.",
   "tecnica": "Persona designada como medida precautoria para llevar cuenta y vigilar los bienes o actividades del demandado.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4312,7 +4312,7 @@
   "simple": "El tribunal común de primera instancia con juez abogado.",
   "tecnica": "Tribunal ordinario unipersonal, a cargo de juez letrado, con competencia general en su territorio jurisdiccional.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4320,7 +4320,7 @@
   "simple": "Asunto que requiere un juicio amplio para discutirse.",
   "tecnica": "Cuestión cuya complejidad exige discusión y prueba extensas y que no puede resolverse en un trámite breve.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4328,7 +4328,7 @@
   "simple": "Reglas sobre quién prueba, con qué medios y cuánto valen.",
   "tecnica": "Normas que distribuyen la carga, admiten o rechazan medios y fijan su valor, cuya infracción puede fundar casación de fondo.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4336,7 +4336,7 @@
   "simple": "Nombre antiguo de la demanda.",
   "tecnica": "Escrito en que se deduce la demanda, denominación que se conserva en expresiones como ineptitud del libelo.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4345,7 +4345,7 @@
   "tecnica": "Sistema de valoración en que el juzgador aprecia la prueba sin tarifa legal preestablecida.",
   "confundir": "No confundir con la sana crítica, que exige razones y límites lógicos.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4354,8 +4354,8 @@
   "tecnica": "Existencia de un juicio pendiente entre las mismas partes sobre el mismo asunto, que obsta a tramitar el nuevo.",
   "confundir": "No confundir con cosa juzgada, que supone un fallo firme.",
   "modulos": [
-   27,
-   28
+   30,
+   31
   ]
  },
  {
@@ -4363,7 +4363,7 @@
   "simple": "Medida para asegurar que el fallo se pueda cumplir.",
   "tecnica": "Medida cautelar civil destinada a asegurar el resultado de la acción, como el secuestro, la retención o la prohibición.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4372,8 +4372,8 @@
   "tecnica": "Forma de notificación consistente en entregar en el domicilio copia íntegra de la resolución y los datos necesarios.",
   "confundir": "No confundir con la notificación personal ni por el estado diario.",
   "modulos": [
-   27,
-   28
+   30,
+   31
   ]
  },
  {
@@ -4381,7 +4381,7 @@
   "simple": "Etapa en que las partes plantean sus posiciones.",
   "tecnica": "Fase del juicio declarativo formada por la demanda, la contestación, la réplica y la dúplica.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4389,7 +4389,7 @@
   "simple": "Calidad con que alguien representa a otro.",
   "tecnica": "Título o calidad en virtud del cual una persona comparece a nombre de otra o de una entidad.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4397,7 +4397,7 @@
   "simple": "Cuaderno distinto del principal.",
   "tecnica": "Legajo aparte del expediente en que se tramita una cuestión accesoria.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4406,7 +4406,7 @@
   "tecnica": "Prueba que, por disposición legal, es suficiente para tener por establecido un hecho.",
   "confundir": "Se opone a la semiplena o base de presunción.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4414,8 +4414,8 @@
   "simple": "Reunión de los ministros de un tribunal para resolver juntos.",
   "tecnica": "Actuación del tribunal colegiado con la totalidad o el quórum exigido de sus miembros.",
   "modulos": [
-   27,
-   28
+   30,
+   31
   ]
  },
  {
@@ -4424,7 +4424,7 @@
   "tecnica": "Extinción de una facultad procesal por vencer el plazo, haberla ejercido ya o realizar un acto incompatible.",
   "confundir": "No confundir con la prescripción, que extingue acciones y derechos.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4432,7 +4432,7 @@
   "simple": "Conclusión que el juez saca de indicios.",
   "tecnica": "Deducción que el tribunal extrae de hechos probados, que debe reunir gravedad, precisión y concordancia para hacer fe.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4441,7 +4441,7 @@
   "tecnica": "Presunción establecida por la ley que admite demostrar la inexistencia del hecho presumido.",
   "confundir": "Se opone a la presunción de derecho.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4450,7 +4450,7 @@
   "tecnica": "Petición fundada que un sujeto dirige a través del tribunal para que se le reconozca o satisfaga un interés frente a otro.",
   "confundir": "No confundir con la acción, que es el poder de acudir al tribunal.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4458,7 +4458,8 @@
   "simple": "El primer tribunal que conoce excluye a los demás competentes.",
   "tecnica": "Regla de competencia por la que, entre varios tribunales competentes, el que primero interviene desplaza a los otros.",
   "modulos": [
-   27
+   29,
+   30
   ]
  },
  {
@@ -4466,7 +4467,7 @@
   "simple": "Discusión en la cámara donde ingresa el proyecto.",
   "tecnica": "Fase legislativa en que la cámara de origen discute y vota un proyecto.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4475,7 +4476,7 @@
   "tecnica": "Regla según la cual la iniciativa, el objeto y los límites del proceso corresponden a las partes.",
   "confundir": "Se opone al inquisitivo.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4483,7 +4484,7 @@
   "simple": "Idea que orienta cómo se organiza el juicio.",
   "tecnica": "Criterio rector que informa la estructura y la interpretación de las normas de un procedimiento.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4491,7 +4492,7 @@
   "simple": "La forma y el orden en que se hacen los actos.",
   "tecnica": "Conjunto de reglas y formas que ordenan la sucesión de actos de un proceso o de una actuación.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4500,7 +4501,7 @@
   "tecnica": "Secuencia de actos de las partes y del tribunal destinada a resolver un conflicto mediante una decisión con autoridad.",
   "confundir": "No confundir con procedimiento ni con expediente.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4508,7 +4509,7 @@
   "simple": "Un solo representante para varias partes.",
   "tecnica": "Mandatario único que deben constituir quienes litigan con pretensiones o defensas iguales.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4516,7 +4517,7 @@
   "simple": "Orden de no vender ni gravar un bien mientras dura el juicio.",
   "tecnica": "Medida precautoria que impide disponer válidamente de determinados bienes del demandado.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4524,7 +4525,7 @@
   "simple": "Acordar por escrito qué tribunal conocerá.",
   "tecnica": "Convenio por el que las partes atribuyen competencia a un tribunal que naturalmente no la tiene en razón del territorio.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4532,7 +4533,7 @@
   "simple": "Aceptar un tribunal al actuar ante él sin reclamar.",
   "tecnica": "Aceptación de la competencia relativa que resulta de la conducta: demandar, o contestar sin oponer la incompetencia.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4540,7 +4541,7 @@
   "simple": "Demostrar ante el juez que un hecho ocurrió.",
   "tecnica": "Acreditación de los hechos discutidos por los medios y en la forma que la ley autoriza.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4548,7 +4549,7 @@
   "simple": "Los hechos discutidos que el juez ordena probar.",
   "tecnica": "Hechos sustanciales, pertinentes y controvertidos fijados en el auto de prueba sobre los cuales debe recaer esta.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4556,7 +4557,8 @@
   "simple": "Una vez fijado el tribunal, no cambia por hechos posteriores.",
   "tecnica": "Regla según la cual, radicado el conocimiento ante tribunal competente, la competencia no se altera por causa sobreviniente.",
   "modulos": [
-   27
+   29,
+   30
   ]
  },
  {
@@ -4564,7 +4566,7 @@
   "simple": "Anular lo hecho contra quien no se enteró del juicio.",
   "tecnica": "Remedio que permite al demandado rebelde dejar sin efecto lo actuado si no le llegaron las copias o notificaciones por causa que la ley admite.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4572,8 +4574,8 @@
   "simple": "La que ya no admite recursos.",
   "tecnica": "Resolución contra la que no procede recurso alguno o respecto de la cual vencieron los plazos, y que puede cumplirse.",
   "modulos": [
-   27,
-   28
+   30,
+   31
   ]
  },
  {
@@ -4581,7 +4583,7 @@
   "simple": "Grupo de ministros de una Corte que resuelve un asunto.",
   "tecnica": "División de un tribunal colegiado que conoce y falla asuntos con la competencia del tribunal.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4589,7 +4591,7 @@
   "simple": "Quedarse pegado a la primera cifra o idea.",
   "tecnica": "Tendencia a dar un peso excesivo a la primera información recibida al estimar o decidir.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4597,7 +4599,7 @@
   "simple": "Que otro ocupe el lugar de una parte en el juicio.",
   "tecnica": "Reemplazo de quien ocupa una posición de parte por quien lo sucede en el derecho discutido.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4605,7 +4607,7 @@
   "simple": "El tribunal que está por encima de los dos en conflicto.",
   "tecnica": "Tribunal jerárquicamente superior a ambos tribunales en contienda, llamado a dirimirla.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4613,8 +4615,8 @@
   "simple": "Usar otra norma para llenar lo que falta.",
   "tecnica": "Aplicación de las reglas de un cuerpo normativo en lo no previsto por otro especial.",
   "modulos": [
-   27,
-   28
+   30,
+   31
   ]
  },
  {
@@ -4622,7 +4624,7 @@
   "simple": "Plazo para contestar la demanda.",
   "tecnica": "Plazo que se concede al demandado, desde la notificación, para comparecer y contestar.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4630,7 +4632,7 @@
   "simple": "Plazo para rendir la prueba.",
   "tecnica": "Lapso dentro del cual las partes deben producir sus pruebas, especialmente la testimonial.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4638,7 +4640,7 @@
   "simple": "Órgano que juzga.",
   "tecnica": "Órgano establecido por la ley para conocer, juzgar y hacer ejecutar lo juzgado en los asuntos de su competencia.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4646,7 +4648,7 @@
   "simple": "Fallo que no admite apelación.",
   "tecnica": "Conocimiento de un asunto en que la sentencia definitiva no es susceptible de recurso de apelación.",
   "modulos": [
-   27
+   30
   ]
  },
  {
@@ -4654,7 +4656,7 @@
   "simple": "Conceder lo pedido por adelantado y revisable.",
   "tecnica": "Otorgamiento anticipado y provisional de la pretensión, sujeto a lo que se resuelva en la sentencia.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4662,7 +4664,7 @@
   "simple": "Embargar más bienes porque no alcanzan.",
   "tecnica": "Extensión de la traba a otros bienes cuando existe motivo para temer que los embargados no basten.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4670,7 +4672,7 @@
   "simple": "Cuando el tribunal no concede la apelación presentada.",
   "tecnica": "Situación que autoriza el recurso de hecho: negativa del inferior a conceder una apelación interpuesta.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4678,7 +4680,7 @@
   "simple": "Apelación que opera si no se acoge la reposición.",
   "tecnica": "Recurso de apelación deducido en el mismo escrito para el caso de rechazo de la reposición.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4686,7 +4688,7 @@
   "simple": "La parte contraria a quien apela.",
   "tecnica": "Parte que no recurrió y en cuyo favor suele haberse dictado la resolución impugnada.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4694,7 +4696,7 @@
   "simple": "Quien apela.",
   "tecnica": "Parte agraviada que interpone el recurso de apelación contra una resolución.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4703,7 +4705,7 @@
   "tecnica": "Medida dirigida a forzar el cumplimiento presente, que cesa al cumplirse.",
   "confundir": "Se distingue de la sanción punitiva.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4712,7 +4714,7 @@
   "tecnica": "Medida compulsiva decretada por el juez, en los casos legales, para vencer la resistencia del obligado.",
   "confundir": "No es una pena.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4720,7 +4722,7 @@
   "simple": "Apoyo policial para cumplir una orden del juez.",
   "tecnica": "Intervención de la policía que el tribunal dispone para hacer cumplir sus resoluciones.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4728,7 +4730,7 @@
   "simple": "Condiciones de la venta en subasta.",
   "tecnica": "Reglas que fijan el precio mínimo, las garantías, la forma de pago y demás condiciones de un remate.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4736,7 +4738,7 @@
   "simple": "La suma que se debe, sin intereses ni reajustes.",
   "tecnica": "Suma principal originalmente debida o su saldo, distinta de sus intereses y accesorios.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4744,7 +4746,7 @@
   "simple": "Carta que deja registro de su envío.",
   "tecnica": "Envío postal registrado que la ley emplea como medio de notificación o comunicación.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4753,7 +4755,7 @@
   "tecnica": "Aptitud de una resolución para ejecutarse pese a encontrarse pendiente un recurso en su contra.",
   "confundir": "No confundir con estar firme.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4761,7 +4763,7 @@
   "simple": "Tercero que apoya a una de las partes.",
   "tecnica": "Tercero con interés actual en el resultado que interviene para sostener la pretensión o defensa de una parte.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4770,7 +4772,7 @@
   "tecnica": "Comodato en que no se pacta tiempo ni se asigna un servicio particular, o el comodante se reserva pedir la restitución cuando quiera.",
   "confundir": "No confundir con el precario como mera tenencia sin contrato.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4778,7 +4780,7 @@
   "simple": "Decisión sobre quién paga los gastos del juicio.",
   "tecnica": "Pronunciamiento que impone a una parte el pago de las costas de la causa o del incidente.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4786,7 +4788,7 @@
   "simple": "Admitir ante el juez que se debe.",
   "tecnica": "Reconocimiento judicial de la deuda que, en gestión preparatoria, sirve de título ejecutivo.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4794,7 +4796,7 @@
   "simple": "Informarse de los hechos antes de resolver.",
   "tecnica": "Exigencia de que el tribunal se cerciore de las circunstancias antes de decidir, aunque no haya contienda.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4802,7 +4804,7 @@
   "simple": "Depositar dinero a la orden del tribunal.",
   "tecnica": "Depósito de una suma a disposición de un tribunal para pagar, caucionar o cumplir un requisito.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4810,7 +4812,7 @@
   "simple": "Revisión obligatoria por la Corte de un fallo no apelado.",
   "tecnica": "Trámite por el que el tribunal superior revisa de oficio, en los casos legales, una sentencia que no fue apelada.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4819,7 +4821,7 @@
   "tecnica": "Institución del derecho de tradición anglosajona que sanciona la desobediencia o el menosprecio a la autoridad del tribunal.",
   "confundir": "No rige como tal en Chile.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4827,7 +4829,7 @@
   "simple": "Infracción de poca gravedad.",
   "tecnica": "Infracción menor sancionada por una ley u ordenanza, frecuentemente conocida por juzgados de policía local.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4835,7 +4837,7 @@
   "simple": "Honorarios de abogados y otros que intervinieron.",
   "tecnica": "Costas correspondientes a los honorarios de abogados y demás personas que intervienen en el negocio.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4843,7 +4845,7 @@
   "simple": "Gastos del propio juicio.",
   "tecnica": "Costas causadas en la formación del proceso y correspondientes a servicios estimados en los aranceles judiciales.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4851,7 +4853,7 @@
   "simple": "Carpeta donde se tramitan el embargo y la venta de bienes.",
   "tecnica": "Ramo del juicio ejecutivo en que se sustancian el embargo, la administración y la realización de los bienes.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4859,7 +4861,7 @@
   "simple": "Formas en que un tribunal superior toma conocimiento de un asunto.",
   "tecnica": "Modos de vista: en cuenta se informa sin alegatos; previa vista de la causa hay relación y eventualmente alegatos.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4868,7 +4870,7 @@
   "tecnica": "Efecto por el que la interposición del recurso suspende la competencia del inferior para seguir conociendo y ejecutar.",
   "confundir": "Se opone al efecto devolutivo.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4876,7 +4878,7 @@
   "simple": "Quien cobra forzadamente y a quien se le cobra.",
   "tecnica": "Partes del juicio ejecutivo: el acreedor que pide la ejecución y el deudor contra quien se dirige.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4884,7 +4886,7 @@
   "simple": "Resolver sin oír antes a la otra parte.",
   "tecnica": "Decisión que el tribunal adopta sin conferir traslado ni tramitar incidente.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4892,7 +4894,7 @@
   "simple": "Conducta del juez que va más allá de un error común.",
   "tecnica": "Presupuesto del recurso de queja: falta o abuso de gravedad cometido al dictar una resolución jurisdiccional.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4900,7 +4902,7 @@
   "simple": "Garantía del que gana para cumplir mientras hay recurso pendiente.",
   "tecnica": "Caución que rinde la parte vencedora para ejecutar el fallo impugnado, respondiendo si se revoca o casa.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4908,7 +4910,7 @@
   "simple": "El error cambió el resultado del fallo.",
   "tecnica": "Requisito de la casación en el fondo según el cual, sin la infracción, la decisión habría sido distinta.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4916,7 +4918,7 @@
   "simple": "Andar diciendo que se tiene un derecho contra otro sin reclamarlo.",
   "tecnica": "Manifestación de quien se atribuye un derecho del que no está gozando, que permite exigirle que demande bajo sanción.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4924,7 +4926,7 @@
   "simple": "Juicio civil de valor intermedio-bajo, con trámites más breves.",
   "tecnica": "Procedimiento declarativo abreviado para asuntos cuyo valor se sitúa en el tramo que la ley fija sobre la mínima cuantía.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4932,7 +4934,7 @@
   "simple": "Juicio civil de muy bajo valor, muy simplificado.",
   "tecnica": "Procedimiento declarativo concentrado para los asuntos de menor valor que no tienen procedimiento especial.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4940,7 +4942,7 @@
   "simple": "Poder de los tribunales superiores para corregir la conducta de los jueces.",
   "tecnica": "Facultad de los tribunales para sancionar las faltas de los funcionarios judiciales y de quienes actúan ante ellos.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4948,7 +4950,7 @@
   "simple": "Remate de un bien común para repartir el dinero.",
   "tecnica": "Venta en subasta de un bien indiviso, con o sin admisión de postores extraños.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4956,7 +4958,7 @@
   "simple": "Engaño preparado para obtener un fallo.",
   "tecnica": "Artificio doloso destinado a lograr una sentencia injusta, causal de revisión.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4964,7 +4966,7 @@
   "simple": "Precio bajo el cual no se aceptan ofertas.",
   "tecnica": "Valor desde el cual deben formularse las posturas, determinado según las bases.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4972,7 +4974,7 @@
   "simple": "Deuda de monto determinado o que se calcula fácilmente.",
   "tecnica": "Obligación cuyo monto está fijado o puede liquidarse con simples operaciones aritméticas con los datos del título.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4980,7 +4982,7 @@
   "simple": "Cuadro numérico que distribuye los bienes en la partición.",
   "tecnica": "Liquidación y distribución numérica que acompaña al laudo del partidor.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4988,7 +4990,7 @@
   "simple": "La que perdió en todo.",
   "tecnica": "Parte cuyas pretensiones o defensas fueron íntegramente rechazadas, presupuesto de la condena en costas.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -4996,7 +4998,7 @@
   "simple": "Quien ofrece un precio en un remate y su oferta.",
   "tecnica": "El postor es el interesado que participa en la subasta, y la postura, la oferta de precio que formula.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -5005,7 +5007,7 @@
   "tecnica": "Entrega al acreedor de bienes embargados para que los tenga y se pague con sus productos.",
   "confundir": "No confundir con la prenda contractual.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -5013,7 +5015,7 @@
   "simple": "Haber reclamado el vicio antes, para poder recurrir.",
   "tecnica": "Requisito de la casación en la forma que exige haber reclamado oportunamente de la falta mediante los recursos pertinentes.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -5021,7 +5023,8 @@
   "simple": "Constancia formal de que un documento no se pagó o aceptó.",
   "tecnica": "Acto solemne que deja constancia de la falta de aceptación o de pago de un título de crédito.",
   "modulos": [
-   28
+   31,
+   51
   ]
  },
  {
@@ -5029,7 +5032,7 @@
   "simple": "Hacer lo contrario de lo ordenado o ya cumplido.",
   "tecnica": "Conducta que deshace o contraviene lo ejecutado en cumplimiento de un fallo.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -5037,7 +5040,7 @@
   "simple": "Convertir los bienes embargados en dinero o en pago.",
   "tecnica": "Conjunto de actos para enajenar o adjudicar los bienes embargados y pagar al acreedor.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -5045,7 +5048,7 @@
   "simple": "Admitir que la firma es propia.",
   "tecnica": "Gestión preparatoria en que el citado reconoce como suya la firma puesta en un instrumento privado.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -5053,7 +5056,7 @@
   "simple": "Contra quién se dirige el recurso.",
   "tecnica": "Parte, juez o autoridad respecto de quien se deduce un recurso y que puede informar o contestar.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -5061,7 +5064,7 @@
   "simple": "Fijar cuánto se debe por honorarios.",
   "tecnica": "Determinación judicial del monto de las costas personales, seguida de la tasación de las procesales.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -5069,7 +5072,7 @@
   "simple": "Lo que sobra después de pagar.",
   "tecnica": "Excedente que resta tras satisfacer los créditos, cargas o deducciones que correspondan.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -5077,7 +5080,7 @@
   "simple": "Permiso para discutir después en juicio ordinario.",
   "tecnica": "Facultad que el ejecutante o ejecutado solicita para hacer valer en juicio ordinario acciones o defensas sin quedar afectado por la cosa juzgada.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -5085,7 +5088,7 @@
   "simple": "Contestar sin afirmar ni negar.",
   "tecnica": "Contestación ambigua del citado, que la ley puede equiparar al reconocimiento.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -5093,7 +5096,7 @@
   "simple": "Volver a examinar un fallo que ya estaba firme.",
   "tecnica": "Acción extraordinaria para invalidar una sentencia firme obtenida con fraude o en los casos taxativos que la ley señala.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -5101,7 +5104,7 @@
   "simple": "Lo que queda por pagar.",
   "tecnica": "Parte de una deuda que permanece impaga tras los abonos efectuados.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -5109,7 +5112,7 @@
   "simple": "La que se dicta en lugar de la anulada.",
   "tecnica": "Fallo que el tribunal dicta separadamente tras invalidar la sentencia recurrida, resolviendo el asunto.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -5117,7 +5120,7 @@
   "simple": "Alegar que la firma o el documento no son auténticos.",
   "tecnica": "Impugnación de la autenticidad de la firma o del instrumento en la oportunidad legal para hacerlo.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -5125,7 +5128,7 @@
   "simple": "Ponerle valor a un bien.",
   "tecnica": "Valoración de un bien que sirve de base para el remate u otros efectos.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -5133,7 +5136,7 @@
   "simple": "Un tercero reclama que el bien embargado es suyo.",
   "tecnica": "Intervención de quien alega ser dueño de los bienes embargados para que se excluyan de la ejecución.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -5141,7 +5144,7 @@
   "simple": "Un acreedor pide concurrir al reparto a prorrata.",
   "tecnica": "Intervención de un acreedor sin preferencia que pide participar en el producto porque el deudor carece de otros bienes.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -5149,7 +5152,7 @@
   "simple": "Un tercero reclama que poseía el bien embargado.",
   "tecnica": "Intervención de quien sostiene ser poseedor de los bienes embargados para obtener su alzamiento.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -5157,7 +5160,7 @@
   "simple": "Un acreedor pide pagarse antes que el que ejecuta.",
   "tecnica": "Intervención de un tercero que invoca un crédito preferente sobre el producto de los bienes.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -5165,7 +5168,7 @@
   "simple": "El momento en que el bien queda embargado.",
   "tecnica": "Perfeccionamiento del embargo mediante la entrega real o simbólica de los bienes a un depositario.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -5173,7 +5176,7 @@
   "simple": "Diligencia cuya omisión permite anular el juicio.",
   "tecnica": "Actuación que la ley considera indispensable y cuya falta constituye causal de casación en la forma.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -5181,7 +5184,7 @@
   "simple": "El que dictó la resolución y el que conoce del recurso.",
   "tecnica": "Denominación del tribunal inferior cuya resolución se impugna y del superior llamado a revisarla.",
   "modulos": [
-   28
+   31
   ]
  },
  {
@@ -5189,7 +5192,7 @@
   "simple": "Remate a cargo de un martillero.",
   "tecnica": "Enajenación de bienes en subasta pública dirigida por un martillero.",
   "modulos": [
-   28
+   31
   ]
  }
 ]

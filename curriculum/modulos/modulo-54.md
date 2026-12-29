@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 54 · Contabilidad, finanzas y peritaje económico
+# Módulo 54 · Startups, venture capital y emprendimiento
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,140 +16,128 @@
 
 ![Módulo 54](../../assets/modulos/modulo-54.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 15 clases (12 de contenido y 3 de cierre) · Clases 54-01–54-15 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 11 clases (8 de contenido y 3 de cierre) · Clases 54-01–54-11 · Jurisdicción principal: Chile
 
 [← Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 55 →](modulo-55.md)
 
 ## 🎯 Objetivo
 
-Leer información financiera y emplear herramientas económicas en la práctica jurídica y pericial.
+Aplicar el derecho societario y contractual a la creación y financiamiento de empresas de base tecnológica.
 
 ## 📖 De qué trata
 
-Entrega el lenguaje numérico que un abogado necesita: contabilidad, estados financieros, indicadores, valor del dinero en el tiempo, valoración de empresas y peritajes económicos. Se enseña desde cero, con ejemplos ficticios.
+Aplica el Derecho a las empresas en sus primeros años: elegir vehículo, pactar entre fundadores, proteger la propiedad intelectual, levantar capital, remunerar al equipo con opciones y planear una salida.
 
-Este módulo enseña el idioma de los números, pensado para quienes vienen del Derecho. La primera parte presenta la contabilidad desde cero: qué principios la rigen, cómo se lee un balance general, qué muestra un estado de resultados, qué cuenta el flujo de efectivo y cómo se compone el patrimonio. Sigue el análisis de estados financieros con indicadores, y la auditoría externa y el control interno, que son las formas de comprobar que esos estados dicen la verdad.
+Este módulo toma el Derecho de empresa y lo pone al servicio de quienes empiezan un proyecto. Una startup tiene problemas jurídicos muy concretos y muy tempranos: qué forma legal elegir, cómo repartirse el control entre fundadores, quién es dueño de lo que se crea, cómo atraer dinero sin perder el rumbo y cómo premiar al equipo. Cada clase responde una de estas preguntas con ejemplos de empresas FICTICIAS.
 
-La segunda parte trae las herramientas de la economía financiera: valor del dinero en el tiempo, valoración de empresas y activos, costo de capital y estructura de financiamiento. Son ideas que se usan a diario en negociaciones, en litigios y en operaciones de compra y venta.
+Se estudia la elección del vehículo jurídico, el pacto de socios y fundadores, la propiedad intelectual y la cesión de activos al emprendimiento. Luego el financiamiento: rondas, capital de riesgo, instrumentos como los convertibles y las acciones preferentes, la valorización y las cláusulas de protección del inversionista. Se agregan planes de opciones y compensación a equipos.
 
-La tercera parte lleva todo a la práctica pericial: cálculo de daños y lucro cesante, peritaje contable y económico, contenido y valoración de un informe pericial y detección de fraudes mediante análisis forense financiero.
+El módulo termina con las salidas: venta de la empresa, fusión, financiamiento colectivo y otras formas de cerrar el ciclo.
 
-Todo se enseña con ejemplos FICTICIOS pequeños: una panadería, una consultora, un taller. La meta no es calcular como un contador, sino entender qué dice un informe, qué preguntas hacerle a un perito y cómo detectar un supuesto débil.
+Es un módulo breve pero denso. Enseña a pensar en decisiones que parecen pequeñas en el primer año y pesan muchísimo cinco años después, como una cláusula de permanencia, una cesión de propiedad intelectual mal hecha o una ronda con derechos desbalanceados.
 
 ![Recorrido de las clases del módulo 54](../../assets/modulos/modulo-54-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-El módulo tiene un solo prerrequisito, Sociedades y gobierno corporativo, porque los estados financieros son los documentos de una sociedad y su lectura exige saber qué es el capital, una utilidad o un dividendo. Es el puente entre el Derecho de empresa y los módulos que usan números.
+Este es el módulo más corto del bloque, porque aplica lo ya estudiado. Su único prerrequisito es Sociedades y gobierno corporativo: sin conocer los tipos societarios, el pacto de socios y la emisión de acciones se vuelven abstractos.
 
-Se conecta con Derecho tributario, que parte de la renta y los ingresos; con Litigación tributaria y aduanera, donde la prueba es muchas veces contable; con Banca, mercado de valores y fintech, por el análisis de riesgo; con Insolvencia, reorganización y cobranza, por la lectura de la situación del deudor; y con Delitos económicos, por el fraude. También sirve al módulo de Estadística, probabilidad y razonamiento cuantitativo en la prueba y al de Teoría y estrategia de la prueba.
+Se ubica entre Contratos comerciales y fusiones y adquisiciones, de donde toma la lógica de negociación y de salida, y Contabilidad, finanzas y peritaje económico, que enseña a leer los números que sustentan una valorización. También se relaciona con Propiedad intelectual e industrial, para proteger activos, con Banca, mercado de valores y fintech, por el financiamiento colectivo, y con Derecho del trabajo individual, por la compensación del equipo.
 
-Dentro de su bloque aporta la base numérica que luego usan Banca, Seguros y Libre competencia, cuando se discuten riesgos, primas y precios.
+Es el módulo de síntesis del bloque: muestra cómo se combinan muchas áreas en una empresa naciente.
 
 ## 🧰 Antes de empezar
 
-No se necesita saber matemática avanzada: bastan las cuatro operaciones y porcentajes. Se recomienda tener una calculadora a mano. Si los números te intimidan, avanza lento y repite cada ejemplo FICTICIO cambiando una cifra.
+No se necesita experiencia emprendiendo ni saber de finanzas avanzadas. Conviene tener claros los conceptos de acción, capital y directorio. Los números de valorización se tratan con ejemplos sencillos.
 
-Un hábito que rinde: ante cualquier cifra, pregunta qué mide, de qué período es y quién la preparó. Las normas contables y de auditoría se consultan en las fuentes oficiales; el módulo explica su lógica, no entrega fórmulas para cualquier caso. Una IA puede equivocarse al calcular: siempre se recalcula.
+Un hábito que ayuda es preguntar, ante cada documento, quién cede control, quién asume riesgo y qué pasa si el proyecto falla o triunfa. Los requisitos de inversión y de oferta de valores se verifican en la fuente oficial, especialmente en la Comisión para el Mercado Financiero. Todos los casos son FICTICIOS.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-54-01"></a>
-- **54-01 · Principios contables y normas de información financiera** — Explica qué son las normas contables y por qué las empresas las usan para presentar su información de forma comparable.  
-  <sub>[← 53-15](modulo-53.md#clase-53-15) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-02 →](#clase-54-02)</sub>
+- **54-01 · Elección de vehículo jurídico para emprender** — Compara las formas jurídicas posibles para un emprendimiento y muestra cómo cambian la responsabilidad, la entrada de inversionistas y la administración.  
+  <sub>[← 53-29](modulo-53.md#clase-53-29) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-02 →](#clase-54-02)</sub>
 <a id="clase-54-02"></a>
-- **54-02 · Balance general y estado de resultados** — Enseña a leer los dos informes principales de una empresa: el balance, que muestra lo que tiene y debe, y el estado de resultados, que muestra lo que ganó o perdió.  
+- **54-02 · Pacto de socios y fundadores** — Explica qué debe incluir un acuerdo entre fundadores, como roles, aportes y reglas de salida, y qué ocurre si uno de ellos se retira temprano.  
   <sub>[← 54-01](#clase-54-01) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-03 →](#clase-54-03)</sub>
 <a id="clase-54-03"></a>
-- **54-03 · Flujo de efectivo y patrimonio** — Explica cómo entra y sale el dinero de la empresa y qué representa el patrimonio en sus estados financieros.  
+- **54-03 · Propiedad intelectual y cesión de activos al emprendimiento** — Enseña cómo asegurar que la empresa sea dueña de lo que crea y cómo se ceden válidamente los derechos de quien lo desarrolló antes.  
   <sub>[← 54-02](#clase-54-02) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-04 →](#clase-54-04)</sub>
 <a id="clase-54-04"></a>
-- **54-04 · Análisis de estados financieros e indicadores** — Presenta indicadores simples y cómo se interpretan sin sacar conclusiones apresuradas de una sola cifra.  
+- **54-04 · Rondas de financiamiento y capital de riesgo** — Describe cómo se estructuran las rondas de inversión, qué etapas tienen y qué papel cumple cada inversionista.  
   <sub>[← 54-03](#clase-54-03) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-05 →](#clase-54-05)</sub>
 <a id="clase-54-05"></a>
-- **54-05 · Auditoría externa y control interno** — Describe cómo una persona independiente revisa la información financiera y para qué sirve el control interno de la empresa.  
+- **54-05 · Instrumentos de inversión: convertibles y acciones preferentes** — Explica dos instrumentos usados al invertir, los convertibles y las acciones preferentes, qué derechos dan y cómo se comparan.  
   <sub>[← 54-04](#clase-54-04) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-06 →](#clase-54-06)</sub>
 <a id="clase-54-06"></a>
-- **54-06 · Valor del dinero en el tiempo** — Explica por qué una suma recibida hoy vale distinto que la misma suma recibida más adelante, con un ejemplo numérico ficticio.  
+- **54-06 · Planes de opciones y compensación a equipos** — Presenta cómo se ofrece participación futura a quienes trabajan en el proyecto y qué debe cuidarse al diseñar esos planes.  
   <sub>[← 54-05](#clase-54-05) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-07 →](#clase-54-07)</sub>
 <a id="clase-54-07"></a>
-- **54-07 · Valoración de empresas y de activos** — Presenta métodos para fijar el valor de una empresa o de un bien y qué supuestos hay detrás de cada uno.  
+- **54-07 · Valorización y cláusulas de protección del inversionista** — Explica cómo se valora una empresa joven y qué cláusulas, como las preferencias de pago, buscan proteger al inversionista.  
   <sub>[← 54-06](#clase-54-06) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-08 →](#clase-54-08)</sub>
 <a id="clase-54-08"></a>
-- **54-08 · Costo de capital y estructura de financiamiento** — Explica cuánto cuesta financiarse y cómo se combinan deuda y capital propio al decidir cómo pagar un proyecto.  
+- **54-08 · Salidas del emprendimiento y financiamiento colectivo** — Describe las formas de salir de una inversión, como la venta o la fusión, y cómo funciona el financiamiento colectivo entre muchas personas.  
   <sub>[← 54-07](#clase-54-07) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-09 →](#clase-54-09)</sub>
 <a id="clase-54-09"></a>
-- **54-09 · Cálculo de daños y lucro cesante** — Enseña cómo se calculan los daños y las ganancias dejadas de percibir en un juicio y qué datos se necesitan para hacerlo.  
+- **54-09 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 54-08](#clase-54-08) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-10 →](#clase-54-10)</sub>
 <a id="clase-54-10"></a>
-- **54-10 · Peritaje contable y económico en juicio** — Describe el rol de la persona perita en juicio y cómo se presenta su trabajo ante el tribunal.  
+- **54-10 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 54-09](#clase-54-09) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-11 →](#clase-54-11)</sub>
 <a id="clase-54-11"></a>
-- **54-11 · Informe pericial: contenido y valoración probatoria** — Explica qué debe contener un informe pericial y cómo lo valora un tribunal frente a las demás pruebas.  
-  <sub>[← 54-10](#clase-54-10) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-12 →](#clase-54-12)</sub>
-<a id="clase-54-12"></a>
-- **54-12 · Detección de fraudes y análisis forense financiero** — Presenta señales de alerta de fraude financiero y métodos para analizarlas con cuidado, sin acusar sin pruebas.  
-  <sub>[← 54-11](#clase-54-11) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-13 →](#clase-54-13)</sub>
-<a id="clase-54-13"></a>
-- **54-13 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 54-12](#clase-54-12) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-14 →](#clase-54-14)</sub>
-<a id="clase-54-14"></a>
-- **54-14 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 54-13](#clase-54-13) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-15 →](#clase-54-15)</sub>
-<a id="clase-54-15"></a>
-- **54-15 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 54-14](#clase-54-14) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [55-01 →](modulo-55.md#clase-55-01)</sub>
+- **54-11 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 54-10](#clase-54-10) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [55-01 →](modulo-55.md#clase-55-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Balance y estado de resultados
+### Elección del vehículo
 
-El balance es una foto de lo que la empresa tiene y debe en un día; el estado de resultados es una película de lo que ganó o perdió en un período. Juntos muestran si una empresa FICTICIA es sólida y si es rentable.
+No todos los emprendimientos necesitan la misma forma. Cambia la responsabilidad, la facilidad para recibir inversión y la simplicidad de la administración. Elegir mal puede obligar a transformarse después.
 
-### Flujo de efectivo
+### Pacto entre fundadores
 
-Una empresa puede tener utilidades y no tener dinero para pagar. El flujo de efectivo muestra la caja real, y por eso es clave para ver si podrá cumplir sus obligaciones.
+Es el acuerdo que reparte propiedad, funciones y salida entre quienes crean la empresa. Cláusulas como la adquisición gradual de derechos protegen al proyecto si un fundador se va temprano.
 
-### Valor del dinero en el tiempo
+### Titularidad de lo creado
 
-Un peso hoy vale más que uno mañana, porque puede invertirse. Este principio sirve para valorar empresas, calcular indemnizaciones y comparar ofertas con pagos en cuotas.
+Si un desarrollo FICTICIO fue creado por una persona antes de constituir la sociedad, la empresa solo será dueña si se cede formalmente. Sin cesión, el valor central puede quedar fuera.
 
-### Lucro cesante y daño emergente
+### Rondas e instrumentos de inversión
 
-El daño emergente es lo que se perdió; el lucro cesante es lo que se dejó de ganar. Calcular el segundo exige un supuesto razonable y evidencia, no solo una cifra.
+Una ronda es la entrega de capital a cambio de participación o de un instrumento convertible. Cada instrumento reparte distinto el riesgo y el control.
 
-### Informe pericial
+### Opciones para el equipo
 
-Un buen informe explica método, supuestos, datos y límites. Debe poder ser examinado y discutido. Un informe FICTICIO que oculta sus supuestos es fácil de cuestionar.
+Permiten a quienes trabajan en el proyecto adquirir acciones a futuro. Son incentivo y retención, pero tienen reglas contractuales, laborales y tributarias que se verifican.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que utilidad significa dinero disponible. | La utilidad es contable; el dinero disponible se ve en el flujo de efectivo. |
-| Usar un indicador aislado para concluir. | Los indicadores se leen en conjunto y comparados en el tiempo o con otras empresas. |
-| Pensar que auditoría garantiza que no hay fraude. | Reduce el riesgo, pero no lo elimina. |
-| Calcular daños sin explicar supuestos. | El tribunal valora el razonamiento, no solo el resultado. |
-| Confiar ciegamente en números de una IA. | Siempre se recalculan con datos verificables. |
-| Olvidar la tasa de descuento al valorar. | Cambiarla altera mucho el resultado; debe justificarse. |
+| Pensar que un acuerdo verbal entre amigos fundadores es suficiente. | Sin pacto escrito, los conflictos de salida o de control son difíciles de resolver. |
+| Creer que la empresa es dueña automática de todo lo que sus fundadores crearon. | Se requiere cesión o contrato que lo establezca. |
+| Aceptar cualquier cláusula de inversionista por urgencia de dinero. | Derechos de protección excesivos pueden dañar futuras rondas. |
+| Confundir un instrumento convertible con un préstamo común. | Se convierte en participación bajo ciertas condiciones; su naturaleza jurídica se verifica en el contrato. |
+| Suponer que las opciones no tienen implicancias laborales o tributarias. | Su diseño debe considerar ambos regímenes. |
+| Dejar la salida para después. | Prever cómo se vende o cierra la empresa evita conflictos cuando llega el momento. |
 
 ## ✅ Al terminar podrás
 
-- Podrás leer un balance y un estado de resultados FICTICIOS y explicar qué muestran.
-- Podrás interpretar el flujo de efectivo y el patrimonio.
-- Podrás calcular y comentar indicadores financieros básicos.
-- Podrás explicar el rol de la auditoría externa y del control interno.
-- Podrás aplicar el valor del dinero en el tiempo a un caso simple.
-- Podrás cuestionar un cálculo de daños y lucro cesante con preguntas precisas.
-- Podrás detectar señales de alerta de fraude financiero en un caso FICTICIO.
+- Podrás elegir y justificar el vehículo jurídico de un proyecto FICTICIO.
+- Podrás redactar los puntos esenciales de un pacto de fundadores.
+- Podrás explicar cómo se cede y protege la propiedad intelectual de un emprendimiento.
+- Podrás describir una ronda de financiamiento y comparar convertibles y acciones preferentes.
+- Podrás explicar planes de opciones y sus efectos.
+- Podrás analizar cláusulas de protección del inversionista y su impacto.
+- Podrás describir distintas salidas, incluyendo el financiamiento colectivo.
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia en el orden del módulo y resuelve a mano un ejemplo después de cada clase: arma un balance de una empresa FICTICIA, calcula dos indicadores y compáralos entre dos años. Para valoración y daños, repite los cálculos cambiando un supuesto y mira cómo varía el resultado.
+Haz el recorrido siguiendo la vida de una empresa FICTICIA: nacimiento, pacto, activos, primera inversión, equipo y salida. En cada etapa escribe un documento breve: acta de constitución, esquema de pacto, lista de cesiones, hoja de términos de inversión.
 
-En el laboratorio adversarial recibirás un informe pericial FICTICIO con un supuesto escondido y una suma mal hecha: tu tarea es encontrar ambas fallas y redactar las preguntas que le harías al perito. Antes de resolver la evaluación aplicada y la integración, recalcula cada cifra con calculadora, porque una IA puede equivocarse al sumar o al descontar y nunca es fuente.
+En el laboratorio adversarial encuentra los fallos de los documentos de una startup FICTICIA: cláusulas que se contradicen entre el pacto y los estatutos, una cesión de propiedad intelectual que falta, una ronda que deja a los fundadores sin control. Cuida además que una IA no genere plantillas con aire de oficial, porque nunca es fuente. Después resuelve la evaluación aplicada y la integración. Verifica los requisitos en la fuente oficial antes de citar una regla.
 
 ## 🏛️ Fuentes del módulo
 
@@ -157,10 +145,10 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas sobre contabilidad, auditoría y prueba pericial, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta. |
-| [Comisión para el Mercado Financiero](https://www.cmfchile.cl) | Información financiera que entregan las sociedades supervisadas y normas de información al mercado. |
-| [Servicio de Impuestos Internos](https://www.sii.cl) | Registros y documentos contables con efectos tributarios. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones donde los tribunales examinan peritajes e informes contables, que se citan con tribunal, rol y fecha. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas societarias y de propiedad intelectual que se usan al crear una empresa, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Comisión para el Mercado Financiero](https://www.cmfchile.cl) | Oferta de valores y financiamiento colectivo. |
+| [Instituto Nacional de Propiedad Industrial](https://www.inapi.cl) | Registro de marcas y patentes del emprendimiento. |
+| [Servicio de Impuestos Internos](https://www.sii.cl) | Inicio de actividades y tributación de empresas nuevas. |
 
 ## 🔗 Dónde encaja
 
@@ -168,7 +156,7 @@ Este módulo pertenece al [bloque E](../bloques/E/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 48 · Sociedades y gobierno corporativo](modulo-48.md)
+- [Módulo 52 · Sociedades y gobierno corporativo](modulo-52.md)
 
 ## 📚 Clases
 
@@ -176,73 +164,57 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 54-01 | Principios contables y normas de información financiera | contenido | planificada |
-| 54-02 | Balance general y estado de resultados | contenido | planificada |
-| 54-03 | Flujo de efectivo y patrimonio | contenido | planificada |
-| 54-04 | Análisis de estados financieros e indicadores | contenido | planificada |
-| 54-05 | Auditoría externa y control interno | contenido | planificada |
-| 54-06 | Valor del dinero en el tiempo | contenido | planificada |
-| 54-07 | Valoración de empresas y de activos | contenido | planificada |
-| 54-08 | Costo de capital y estructura de financiamiento | contenido | planificada |
-| 54-09 | Cálculo de daños y lucro cesante | contenido | planificada |
-| 54-10 | Peritaje contable y económico en juicio | contenido | planificada |
-| 54-11 | Informe pericial: contenido y valoración probatoria | contenido | planificada |
-| 54-12 | Detección de fraudes y análisis forense financiero | contenido | planificada |
-| 54-13 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 54-14 | Evaluación aplicada | cierre | planificada |
-| 54-15 | Integración y control de vigencia | cierre | planificada |
+| 54-01 | Elección de vehículo jurídico para emprender | contenido | planificada |
+| 54-02 | Pacto de socios y fundadores | contenido | planificada |
+| 54-03 | Propiedad intelectual y cesión de activos al emprendimiento | contenido | planificada |
+| 54-04 | Rondas de financiamiento y capital de riesgo | contenido | planificada |
+| 54-05 | Instrumentos de inversión: convertibles y acciones preferentes | contenido | planificada |
+| 54-06 | Planes de opciones y compensación a equipos | contenido | planificada |
+| 54-07 | Valorización y cláusulas de protección del inversionista | contenido | planificada |
+| 54-08 | Salidas del emprendimiento y financiamiento colectivo | contenido | planificada |
+| 54-09 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 54-10 | Evaluación aplicada | cierre | planificada |
+| 54-11 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-32 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
+25 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
 
-- **[activo](../../docs/glosarios/letra-a.md):** Todo lo que una empresa posee y tiene valor, como dinero, bienes y derechos.
-- **[amortización](../../docs/glosarios/letra-a.md):** Reducción gradual de una deuda con pagos, o reparto del costo de un bien intangible en el tiempo.
-- **[análisis forense financiero](../../docs/glosarios/letra-a.md):** Rastreo de movimientos de dinero para descubrir fraudes o pérdidas, usable como prueba.
-- **[apalancamiento financiero](../../docs/glosarios/letra-a.md):** Uso de deuda para financiar un negocio y aumentar lo que podría ganar, a costa de más riesgo.
-- **[auditoría externa](../../docs/glosarios/letra-a.md):** Revisión independiente de las cuentas de una empresa.
-- **[auditoría interna](../../docs/glosarios/letra-a.md):** Revisión que una empresa hace de sus propios procesos para detectar fallas.
-- **[balance general](../../docs/glosarios/letra-b.md):** Foto de lo que tiene y lo que debe una empresa en un momento dado.
-- **[contabilidad tributaria](../../docs/glosarios/letra-c.md):** Registros de la empresa que sirven para calcular y justificar los impuestos que paga.
-- **[control interno](../../docs/glosarios/letra-c.md):** Procedimientos de una empresa para evitar errores y fraudes y cuidar sus recursos.
-- **[costo de capital](../../docs/glosarios/letra-c.md):** Lo que le cuesta a una empresa financiarse con deuda o con aportes de sus dueños.
-- **[depreciación](../../docs/glosarios/letra-d.md):** Pérdida de valor de un bien físico por el uso o el paso del tiempo.
-- **[estado de resultados](../../docs/glosarios/letra-e.md):** Documento que muestra cuánto ganó o perdió una empresa en un período.
-- **[estados financieros](../../docs/glosarios/letra-e.md):** Informes que muestran la situación y los resultados de una empresa.
-- **[flujo de caja descontado](../../docs/glosarios/letra-f.md):** Método para valorar un negocio sumando el valor actual de lo que se espera que genere.
-- **[flujo de efectivo](../../docs/glosarios/letra-f.md):** Registro de cuánto dinero entró y salió de una empresa en un período.
-- **[fraude contable](../../docs/glosarios/letra-f.md):** Falsear los registros de una empresa para engañar sobre su situación real.
-- **[indicador financiero](../../docs/glosarios/letra-i.md):** Cifra calculada con los estados financieros para entender cómo anda una empresa.
-- **[interés compuesto](../../docs/glosarios/letra-i.md):** Interés que se calcula sobre el capital más los intereses ya acumulados.
-- **[liquidez](../../docs/glosarios/letra-l.md):** Facilidad con que una empresa puede pagar sus deudas de corto plazo.
-- **[lucro cesante](../../docs/glosarios/letra-l.md):** La ganancia que alguien dejó de recibir por culpa de un daño.
-- **[normas internacionales de información financiera](../../docs/glosarios/letra-n.md):** Reglas contables comunes que usan muchos países para que los estados financieros sean comparables.
-- **[opinión de auditoría](../../docs/glosarios/letra-o.md):** Conclusión final del auditor sobre si los estados financieros son confiables.
-- **[pasivo](../../docs/glosarios/letra-p.md):** Todas las deudas y obligaciones que una empresa debe pagar.
-- **[patrimonio contable](../../docs/glosarios/letra-p.md):** Lo que realmente le queda a los dueños de la empresa después de pagar todas sus deudas.
-- **[peritaje contable](../../docs/glosarios/letra-p.md):** Informe de un experto en contabilidad que ayuda al juez a entender cuentas y cifras.
-- **[provisión](../../docs/glosarios/letra-p.md):** Dinero que la empresa aparta en sus cuentas por una deuda probable pero aún incierta.
-- **[rastreo de fondos](../../docs/glosarios/letra-r.md):** Seguimiento del camino que sigue el dinero entre cuentas para saber de dónde viene y a dónde fue.
-- **[solvencia](../../docs/glosarios/letra-s.md):** Capacidad de una empresa para pagar todas sus deudas a largo plazo.
-- **[tasa de descuento](../../docs/glosarios/letra-t.md):** Porcentaje usado para calcular cuánto vale hoy un dinero que se recibirá en el futuro.
-- **[utilidad](../../docs/glosarios/letra-u.md):** Ganancia que queda a una empresa después de restar todos sus costos y gastos.
-- **[valor actual](../../docs/glosarios/letra-v.md):** Lo que vale hoy una suma de dinero que se recibirá más adelante.
-- **[valor del dinero en el tiempo](../../docs/glosarios/letra-v.md):** Una suma hoy vale más que la misma suma en el futuro.
+- **[acción](../../docs/glosarios/letra-a.md):** Parte de la propiedad de una sociedad anónima.
+- **[acciones preferentes](../../docs/glosarios/letra-a.md):** Acciones que dan ventajas, como cobrar primero.
+- **[capital de riesgo](../../docs/glosarios/letra-c.md):** Dinero de inversionistas que apuestan por empresas nuevas con alto potencial.
+- **[cláusula antidilución](../../docs/glosarios/letra-c.md):** Cláusula que protege al inversionista si se emiten acciones más baratas.
+- **[cliff](../../docs/glosarios/letra-c.md):** Plazo inicial en que no se obtiene nada del vesting.
+- **[derecho de acompañamiento](../../docs/glosarios/letra-d.md):** Derecho a vender junto con quien vende.
+- **[derecho de arrastre](../../docs/glosarios/letra-d.md):** Obligación de vender si la mayoría vende.
+- **[dilución](../../docs/glosarios/letra-d.md):** Pérdida de porcentaje de propiedad cuando entran nuevos socios.
+- **[due diligence](../../docs/glosarios/letra-d.md):** Revisión detallada de una empresa antes de comprarla o invertir en ella.
+- **[financiamiento colectivo](../../docs/glosarios/letra-f.md):** Reunir dinero de muchas personas para un proyecto.
+- **[inversionista ángel](../../docs/glosarios/letra-i.md):** Persona que invierte su dinero en emprendimientos tempranos.
+- **[joint venture](../../docs/glosarios/letra-j.md):** Alianza de empresas para un proyecto común.
+- **[nota convertible](../../docs/glosarios/letra-n.md):** Préstamo que luego se convierte en acciones.
+- **[opciones de acciones](../../docs/glosarios/letra-o.md):** Derecho a comprar acciones a un precio fijado.
+- **[pacto de socios](../../docs/glosarios/letra-p.md):** Acuerdo entre los socios sobre cómo se tomarán decisiones y qué pasa si alguno sale.
+- **[preferencia de liquidación](../../docs/glosarios/letra-p.md):** Prioridad del inversionista para recuperar su dinero.
+- **[ronda de inversión](../../docs/glosarios/letra-r.md):** Etapa en que una startup recibe dinero de inversionistas.
+- **[SAFE](../../docs/glosarios/letra-s.md):** Acuerdo para recibir acciones futuras a cambio de dinero hoy.
+- **[salida del emprendimiento](../../docs/glosarios/letra-s.md):** Cómo los inversionistas recuperan su inversión.
+- **[series de acciones](../../docs/glosarios/letra-s.md):** Clases de acciones con derechos distintos.
+- **[sociedad por acciones](../../docs/glosarios/letra-s.md):** Sociedad flexible creada con estatutos libres, que puede tener un solo dueño.
+- **[startup](../../docs/glosarios/letra-s.md):** Empresa joven con ideas nuevas y gran potencial de crecimiento.
+- **[term sheet](../../docs/glosarios/letra-t.md):** Resumen no vinculante de las condiciones de una inversión.
+- **[valorización de empresa](../../docs/glosarios/letra-v.md):** Cálculo de cuánto vale una empresa.
+- **[vesting](../../docs/glosarios/letra-v.md):** Obtener poco a poco el derecho a las acciones con el tiempo.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 54-13. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 54-14, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 54-09. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 54-10, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Corporativo y M&A](../../rutas/corporativo.md)
-- [Compliance y derecho penal económico](../../rutas/compliance.md)
-- [Tributario](../../rutas/tributario.md)
-- [Perito judicial](../../rutas/perito.md)
-- [Abogado interno de empresa](../../rutas/abogado-in-house.md)
-- [Liquidador, veedor y asesor concursal](../../rutas/liquidador-concursal.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

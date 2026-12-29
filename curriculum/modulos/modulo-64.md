@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 64 · Telecomunicaciones, medios, publicidad y plataformas
+# Módulo 64 · Urbanismo, construcción e inmobiliario
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,169 +16,149 @@
 
 ![Módulo 64](../../assets/modulos/modulo-64.svg)
 
-**Bloque F · Sectores regulados y especiales** · 24 clases (21 de contenido y 3 de cierre) · Clases 64-01–64-24 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 18 clases (15 de contenido y 3 de cierre) · Clases 64-01–64-18 · Jurisdicción principal: Chile
 
 [← Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 65 →](modulo-65.md)
 
 ## 🎯 Objetivo
 
-comprender la regulación de comunicaciones, contenidos y servicios digitales y sus efectos sobre derechos y consumidores.
+manejar el marco normativo de uso del suelo, edificación y negocios inmobiliarios, incluyendo la protección de compradores.
 
 ## 📖 De qué trata
 
-Trata telecomunicaciones, medios, publicidad y plataformas digitales. Equilibra libertad de expresión, honra, derechos del usuario y responsabilidad de intermediarios, incluyendo la relación entre prensa y proceso penal. Sirve para analizar conflictos de contenidos y servicios en línea y fuera de línea.
+Cubre urbanismo, construcción e inmobiliario: planificación del territorio, permisos, contratos de construcción, compraventa, condominios, arriendo, expropiación, vivienda social y patrimonio. Sirve para comprender las reglas que afectan a quien construye, compra, arrienda o administra un inmueble.
 
-El módulo estudia cómo se regulan los canales por los que circulan la voz, la imagen y los datos, y qué límites tienen los contenidos. La primera parte trata de telecomunicaciones: la ley general, la Subsecretaría, las concesiones, permisos y espectro radioeléctrico, los derechos de los usuarios, la neutralidad de red y la libre competencia en el sector.
+El módulo trata de los lugares donde vivimos y de cómo se construyen, se compran, se administran y se arriendan. Parte por la ley general de urbanismo y construcciones y su ordenanza, y por los instrumentos de planificación territorial: regional, intercomunal y comunal. Sigue con los permisos de edificación, la recepción final y la responsabilidad de la Dirección de Obras Municipales y de los distintos profesionales.
 
-La segunda parte entra a la libertad de expresión y los medios: prensa, derecho a la información, regulación de contenidos y rol del Consejo Nacional de Televisión, publicidad con sus límites y su autorregulación, derecho a la honra, rectificación y responsabilidad de los medios. Se agregan la actividad audiovisual y cinematográfica con su fomento y calificación.
+La segunda parte estudia el contrato de construcción, a suma alzada y a precios unitarios, y las garantías y responsabilidades por vicios. Luego pasa a los negocios inmobiliarios: promesa de compraventa, compraventa de inmuebles nuevos, loteo, subdivisión y urbanización.
 
-La tercera parte lleva a lo digital: comercio electrónico y contratación a distancia, responsabilidad de plataformas e intermediarios, moderación de contenidos y remoción por infracción de derechos, y regulación de servicios digitales e inteligencia artificial desde una mirada comparada. Se suma un bloque sobre prensa y proceso penal: acceso a tribunales, reserva de la investigación, secreto de las fuentes, juicios paralelos, protección de periodistas y vías judiciales urgentes contra contenido en línea.
+La tercera parte se ocupa de vivir en comunidad y de los derechos sobre el espacio: la copropiedad inmobiliaria, con su régimen de condominios y su administración, y por separado la propiedad horizontal, donde se estudian la asamblea, los gastos comunes y los litigios entre copropietarios; arrendamiento de inmuebles urbanos; expropiación y servidumbres de utilidad pública; vivienda social y subsidios; y patrimonio cultural, con la protección de Monumentos Nacionales.
 
-Los casos son FICTICIOS, como un medio que publica un rumor o una plataforma que no remueve una imagen.
-
-Una clase aplica a plataformas, criptoactivos y datos el llamado «protocolo de vacío legal»: un método de análisis para situaciones nuevas que la ley no regula con claridad. Su contenido exacto se define al desarrollar la clase; mientras tanto, el criterio es ubicar la norma más cercana, comparar con otros sistemas y declarar qué queda sin resolver.
+Se trabaja con casos FICTICIOS, como un edificio con una falla, un loteo sin urbanizar o un conflicto en una asamblea, para que cada regla tenga una cara concreta.
 
 ![Recorrido de las clases del módulo 64](../../assets/modulos/modulo-64-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Contratos civiles. Las concesiones y la regulación sectorial son derecho administrativo, y el comercio electrónico y la contratación a distancia se apoyan en la teoría del contrato.
+Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Contratos civiles. Los permisos municipales y la planificación son derecho administrativo, y la compraventa, el arriendo y la construcción son contratos con reglas propias. Por eso viene después de ambos.
 
-Se conecta con Derechos fundamentales y garantías constitucionales, que fundamentan la libertad de expresión y la honra; con Libre competencia y protección del consumidor, por la neutralidad y los derechos del usuario; con Transparencia, datos personales y gobierno abierto, y con LegalTech, datos, ciberseguridad e inteligencia artificial jurídica; con Ciberdelitos, OSINT y forensia digital, por la responsabilidad en línea; y con Proceso penal, por la relación entre prensa y reserva de la investigación. También con Propiedad intelectual e industrial, por el contenido.
+Se conecta con Derecho ambiental, porque los grandes proyectos urbanos pueden requerir evaluación; con Derechos reales, posesión y propiedad, por la copropiedad y el dominio; con Responsabilidad civil contractual y extracontractual, por los vicios de construcción; con Derecho tributario, por contribuciones; y con Seguros, por las garantías de obra. También dialoga con Derecho de familia y Sucesiones, ya que la vivienda es un patrimonio familiar clave.
 
-Al cerrarlo, quien estudia puede tomar un conflicto FICTICIO en línea o en un medio, nombrar los derechos que chocan y señalar qué vía, administrativa o judicial, corresponde primero.
+Al cerrar el módulo, quien estudia puede ubicar cualquier conflicto sobre una casa, un edificio o un terreno FICTICIO en su etapa (planificación, permiso, obra, venta, vida en comunidad) y reconocer qué organismo y qué contrato intervienen en ella.
 
 ## 🧰 Antes de empezar
 
-No se necesitan conocimientos técnicos de redes. Sí conviene tener claro el significado de la libertad de expresión como derecho que tiene límites. Es útil seguir un caso FICTICIO de una publicación polémica y preguntarse qué derechos chocan.
+Es útil recordar qué es un contrato de compraventa y qué es una responsabilidad por daños. No hace falta saber de arquitectura. Conviene hacer un croquis simple de un terreno FICTICIO con un edificio para visualizar la relación entre planificación, permiso y recepción.
 
-Para ordenar cada conflicto FICTICIO, responde cuatro preguntas: quién habla, quién resulta afectado, por qué canal se difunde y si hay una vía urgente. Las normas de plataformas e inteligencia artificial son cambiantes y se comparan entre países; se verifica cada regla en la fuente oficial. El módulo no ofrece asesoría sobre un caso real.
+Una costumbre que ayuda: pon fecha a cada papel del edificio FICTICIO (permiso, recepción, entrega, garantía) y ordénalos en una línea de tiempo, anotando quién lo emite y quién responde. Los plazos de garantía y los requisitos de permisos no se memorizan: se verifican en la norma vigente y en el sitio de la municipalidad o del ministerio correspondiente.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-64-01"></a>
-- **64-01 · Ley General de Telecomunicaciones y Subsecretaría de Telecomunicaciones** — Presenta la ley que ordena el sector de las telecomunicaciones y qué hace la Subsecretaría que lo dirige. Sirve para ubicar quién regula la telefonía, internet y la radio.  
-  <sub>[← 63-31](modulo-63.md#clase-63-31) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-02 →](#clase-64-02)</sub>
+- **64-01 · Ley General de Urbanismo y Construcciones y su ordenanza** — Explica la ley que ordena lo que se puede construir y la ordenanza que la detalla. Sirve para saber en qué texto buscar las normas sobre seguridad, altura o uso antes de tramitar una obra.  
+  <sub>[← 63-20](modulo-63.md#clase-63-20) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-02 →](#clase-64-02)</sub>
 <a id="clase-64-02"></a>
-- **64-02 · Concesiones, permisos y espectro radioeléctrico** — Explica cómo se autoriza operar una radio o una red, y por qué las frecuencias del espectro, que son limitadas, se asignan de forma ordenada.  
+- **64-02 · Instrumentos de planificación territorial: regional, intercomunal y comunal** — Compara los planes regional, intercomunal y comunal y cómo encajan, de lo general a lo local. Sirve para saber qué plan decide si un terreno admite una vivienda, un comercio o una industria.  
   <sub>[← 64-01](#clase-64-01) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-03 →](#clase-64-03)</sub>
 <a id="clase-64-03"></a>
-- **64-03 · Derechos del usuario de servicios de telecomunicaciones** — Estudia los derechos de quien contrata telefonía o internet, como recibir información y un servicio de calidad, y cómo se reclama.  
+- **64-03 · Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales** — Sigue el trámite de un edificio desde el permiso hasta la recepción final que permite habitarlo, y explica qué revisa la Dirección de Obras Municipales y cuándo responde.  
   <sub>[← 64-02](#clase-64-02) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-04 →](#clase-64-04)</sub>
 <a id="clase-64-04"></a>
-- **64-04 · Neutralidad de red y libre competencia en el sector** — Explica la idea de que el tráfico de internet se trate sin favorecer a algunos, y cómo se vincula con evitar abusos entre empresas.  
+- **64-04 · Responsabilidad de propietario, constructor, arquitecto y revisor** — Distingue quién responde si una obra falla: el dueño del proyecto, la constructora, el arquitecto o el revisor independiente. Sirve para ubicar al responsable en un caso FICTICIO de grietas en un edificio.  
   <sub>[← 64-03](#clase-64-03) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-05 →](#clase-64-05)</sub>
 <a id="clase-64-05"></a>
-- **64-05 · Libertad de expresión, prensa y derecho a la información** — Compara la libertad de decir y publicar, la labor de la prensa y el derecho de las personas a recibir información, y cuándo se limitan.  
+- **64-05 · Contrato de construcción: suma alzada y precios unitarios** — Compara el contrato a suma alzada, con un precio total fijo, y el de precios unitarios, que se paga por cantidades ejecutadas. Enseña cómo cambia el riesgo de cada parte y qué cláusulas conviene mirar.  
   <sub>[← 64-04](#clase-64-04) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-06 →](#clase-64-06)</sub>
 <a id="clase-64-06"></a>
-- **64-06 · Consejo Nacional de Televisión y regulación de contenidos** — Presenta el organismo que supervisa la televisión y cómo regula contenidos, por ejemplo para proteger a la infancia.  
+- **64-06 · Garantías y responsabilidad por vicios de construcción** — Estudia la garantía que debe dar quien construye después de entregar la obra y la responsabilidad por defectos que aparecen más tarde. Los plazos exactos se verifican en la fuente oficial.  
   <sub>[← 64-05](#clase-64-05) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-07 →](#clase-64-07)</sub>
 <a id="clase-64-07"></a>
-- **64-07 · Publicidad: límites, publicidad engañosa y autorregulación** — Estudia qué publicidad es engañosa, cuándo se puede reclamar y qué papel tienen los códigos de autorregulación de la propia industria.  
+- **64-07 · Promesa de compraventa y compraventa de inmuebles nuevos** — Distingue la promesa, que obliga a firmar el contrato más adelante, de la compraventa ya celebrada de una vivienda nueva, y explica los derechos del comprador frente a la inmobiliaria.  
   <sub>[← 64-06](#clase-64-06) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-08 →](#clase-64-08)</sub>
 <a id="clase-64-08"></a>
-- **64-08 · Derecho a la honra, rectificación y responsabilidad de medios** — Explica cuándo un medio responde por dañar la honra de alguien y cómo se pide rectificar una información.  
+- **64-08 · Loteo, subdivisión y urbanización** — Explica la diferencia entre dividir un terreno en lotes, subdividirlo y urbanizarlo con calles y servicios, y qué permiso exige cada operación.  
   <sub>[← 64-07](#clase-64-07) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-09 →](#clase-64-09)</sub>
 <a id="clase-64-09"></a>
-- **64-09 · Comercio electrónico y contratación a distancia** — Presenta cómo se compra por internet: qué información debe dar el vendedor, qué derechos tiene el comprador y cómo se reclama.  
+- **64-09 · Copropiedad inmobiliaria: régimen de condominios y administración** — Presenta el régimen de condominios: qué es propio, qué es común y cómo se administra con un comité y un administrador. Sirve para ubicar el marco general antes de estudiar sus conflictos.  
   <sub>[← 64-08](#clase-64-08) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-10 →](#clase-64-10)</sub>
 <a id="clase-64-10"></a>
-- **64-10 · Responsabilidad de plataformas e intermediarios digitales** — Estudia cuándo una red social o un buscador responde por lo que publica un tercero, y de qué depende esa responsabilidad.  
+- **64-10 · Propiedad horizontal: asamblea, gastos comunes y litigios** — Se centra en la vida diaria del edificio: cómo funciona la asamblea de copropietarios, cómo se fijan y se cobran los gastos comunes y cómo se resuelven los litigios entre vecinos. Complementa la clase anterior, que trata el régimen general.  
   <sub>[← 64-09](#clase-64-09) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-11 →](#clase-64-11)</sub>
 <a id="clase-64-11"></a>
-- **64-11 · Moderación de contenidos y remoción por infracción de derechos** — Explica cómo y por qué una plataforma retira un contenido cuando se alega infracción de derechos, y qué defensas tiene quien lo publicó.  
+- **64-11 · Arrendamiento de inmuebles urbanos** — Estudia el contrato de arriendo de viviendas y locales: qué debe pagar y cuidar cada parte, cuándo termina y cómo se reclama ante un incumplimiento.  
   <sub>[← 64-10](#clase-64-10) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-12 →](#clase-64-12)</sub>
 <a id="clase-64-12"></a>
-- **64-12 · Inteligencia artificial y regulación de servicios digitales: comparación internacional** — Compara con neutralidad cómo distintos países regulan la inteligencia artificial y los servicios digitales, sin dar por vigente lo que es solo propuesta.  
+- **64-12 · Expropiación y servidumbres de utilidad pública** — Explica cómo el Estado puede quitar una propiedad por utilidad pública pagando una indemnización, y las servidumbres que limitan un predio sin quitarlo. Sirve para ver las garantías de la persona afectada.  
   <sub>[← 64-11](#clase-64-11) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-13 →](#clase-64-13)</sub>
 <a id="clase-64-13"></a>
-- **64-13 · Cobertura de audiencias, grabación y acceso de la prensa a los tribunales** — Explica qué puede hacer la prensa dentro de un tribunal: entrar a una audiencia, grabarla o transmitirla, y cuándo el juez lo limita.  
+- **64-13 · Vivienda social, subsidios y políticas habitacionales** — Presenta qué es la vivienda social, cómo funcionan los subsidios habitacionales y qué políticas orientan el acceso. Los requisitos concretos se verifican en la fuente oficial.  
   <sub>[← 64-12](#clase-64-12) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-14 →](#clase-64-14)</sub>
 <a id="clase-64-14"></a>
-- **64-14 · Reserva de la investigación y relación con la prensa en el proceso penal** — Estudia hasta dónde llega el secreto de la investigación que lleva el fiscal y cómo se informa a la prensa sin comprometer el caso.  
+- **64-14 · Patrimonio cultural y Monumentos Nacionales: protección, declaración y fiscalización** — Explica cómo se declara un bien como monumento o patrimonio, qué protección recibe y quién fiscaliza que no se dañe. Sirve para saber qué autorización exige intervenir un edificio histórico.  
   <sub>[← 64-13](#clase-64-13) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-15 →](#clase-64-15)</sub>
 <a id="clase-64-15"></a>
-- **64-15 · Derechos de víctimas, imputados y menores frente a la exposición mediática** — Analiza cómo proteger a víctimas, imputados y menores de edad cuando la prensa difunde su identidad o su caso, y cómo se equilibra con el interés público.  
+- **64-15 · Estudio de títulos de un inmueble** — Revisar la cadena de inscripciones, gravámenes y poderes y redactar el informe.  
   <sub>[← 64-14](#clase-64-14) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-16 →](#clase-64-16)</sub>
 <a id="clase-64-16"></a>
-- **64-16 · Aplicación del protocolo de vacío legal a plataformas, criptoactivos y datos: casos** — Aplica el protocolo de la clase de vacío legal del módulo de Introducción al Derecho: comprobar el vacío, revisar las fuentes en orden y justificar la solución. Se usa con casos FICTICIO de plataformas, criptoactivos y datos.  
+- **64-16 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 64-15](#clase-64-15) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-17 →](#clase-64-17)</sub>
 <a id="clase-64-17"></a>
-- **64-17 · Juicios paralelos y presunción de inocencia: cobertura mediática de causas penales** — Estudia cómo la cobertura masiva de un caso penal puede presionar a jueces y a la opinión pública, y cómo protege la presunción de inocencia.  
+- **64-17 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 64-16](#clase-64-16) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-18 →](#clase-64-18)</sub>
 <a id="clase-64-18"></a>
-- **64-18 · Secreto de las fuentes periodísticas: alcance y límites** — Explica por qué se protege a quien entrega información a un periodista, cuándo ese secreto cede y qué ocurre si un fiscal o un juez lo pide.  
-  <sub>[← 64-17](#clase-64-17) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-19 →](#clase-64-19)</sub>
-<a id="clase-64-19"></a>
-- **64-19 · Vías judiciales urgentes contra contenido en línea: cautelares y recurso de protección frente a imágenes íntimas y difamación** — Presenta las acciones rápidas ante un tribunal para bajar contenido dañino, como la difusión de imágenes íntimas o una difamación en línea, y cuándo conviene cada una.  
-  <sub>[← 64-18](#clase-64-18) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-20 →](#clase-64-20)</sub>
-<a id="clase-64-20"></a>
-- **64-20 · Protección de periodistas en casos de corrupción: amenazas, querellas por injurias y acoso judicial (SLAPP)** — Analiza cómo se defiende un periodista que investiga corrupción frente a amenazas, querellas y demandas pensadas para silenciarlo.  
-  <sub>[← 64-19](#clase-64-19) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-21 →](#clase-64-21)</sub>
-<a id="clase-64-21"></a>
-- **64-21 · Actividad audiovisual y cinematográfica: fomento, calificación y exhibición** — Estudia cómo el Estado fomenta el cine y lo audiovisual, cómo se califican las películas según la edad del público y cómo se regula su exhibición.  
-  <sub>[← 64-20](#clase-64-20) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-22 →](#clase-64-22)</sub>
-<a id="clase-64-22"></a>
-- **64-22 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 64-21](#clase-64-21) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-23 →](#clase-64-23)</sub>
-<a id="clase-64-23"></a>
-- **64-23 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 64-22](#clase-64-22) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-24 →](#clase-64-24)</sub>
-<a id="clase-64-24"></a>
-- **64-24 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 64-23](#clase-64-23) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [65-01 →](modulo-65.md#clase-65-01)</sub>
+- **64-18 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 64-17](#clase-64-17) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [65-01 →](modulo-65.md#clase-65-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Espectro radioeléctrico
+### Planificación territorial
 
-Es un recurso limitado por el que viajan señales de radio, televisión y datos. El Estado reparte su uso mediante concesiones y permisos para evitar interferencias.
+Es el mapa de reglas que dice qué se puede construir y dónde. Se parece a un plano de ciudad con colores: cada zona admite ciertos usos.
 
-### Neutralidad de red
+### Permiso y recepción
 
-Los proveedores de internet no deberían favorecer ni bloquear contenidos de forma arbitraria. Se compara con una carretera que no distingue entre autos.
+El permiso autoriza construir; la recepción final certifica que lo construido cumple. Habitar o vender sin recepción puede traer problemas.
 
-### Libertad de expresión y honra
+### Suma alzada y precios unitarios
 
-Ambas protegen bienes valiosos y pueden chocar. Se resuelve ponderando el interés público de la información, su veracidad y el daño a la persona.
+En la suma alzada, el constructor cobra un precio total fijo por la obra; en precios unitarios, se paga por cantidad de trabajo realizado. Cambia quién asume el riesgo de mayores costos.
 
-### Juicios paralelos
+### Responsabilidad por vicios
 
-Son la cobertura mediática que condena antes del tribunal. Pueden dañar la presunción de inocencia, y el Derecho busca equilibrar información y garantías.
+Los defectos de construcción pueden dar lugar a reclamos contra distintos profesionales, dentro de plazos que se verifican. La asignación de responsabilidad depende de quién tuvo la función que falló.
 
-### Responsabilidad de plataformas
+### Copropiedad y comunidad
 
-Las plataformas alojan contenido de terceros. Se discute cuándo deben removerlo, cómo se notifica y qué responsabilidad tienen si no actúan.
+En un condominio, cada persona tiene un espacio propio y comparte espacios comunes. La asamblea decide los asuntos comunes, y los gastos comunes financian su mantención.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que la libertad de expresión no tiene límites. | Tiene límites como la honra y la protección de derechos; se ponderan en cada caso. |
-| Pensar que una plataforma nunca es responsable de lo que publican sus usuarios. | Puede serlo según cómo actúe frente a avisos y según la regulación. |
-| Confundir rectificación con indemnización. | La rectificación corrige la información; la indemnización compensa un daño. |
-| Suponer que la prensa puede acceder a toda la investigación penal. | Existe reserva de la investigación y protección de víctimas, que se equilibran con la información. |
-| Creer que el secreto de las fuentes es absoluto. | Tiene alcance y límites, que se verifican en la norma. |
-| Citar una regulación extranjera de IA como si rigiera en Chile. | Se presenta como comparación, salvo que la fuente indique otra cosa. |
+| Creer que el permiso de edificación basta para vender o habitar. | Se requiere recepción final de las obras. |
+| Confundir promesa de compraventa con compraventa. | La promesa obliga a celebrar el contrato futuro; la compraventa transfiere el derecho. |
+| Pensar que la responsabilidad de todos los profesionales es la misma. | Depende de su rol: propietario, constructor, arquitecto o revisor. |
+| Suponer que la asamblea puede decidir cualquier cosa. | Debe respetar la ley, el reglamento y los quórums. |
+| Creer que la vivienda social queda fuera del Derecho común. | Se rige por reglas especiales además del régimen general. |
+| Ignorar la protección del patrimonio cultural. | Declarar un bien como monumento impone limitaciones y deberes. |
 
 ## ✅ Al terminar podrás
 
-- Podrás explicar cómo se regulan concesiones, espectro y derechos de usuarios de telecomunicaciones.
-- Podrás explicar la neutralidad de red y su relación con la competencia.
-- Podrás ponderar libertad de expresión y honra en un caso FICTICIO.
-- Podrás explicar límites de la publicidad y mecanismos de autorregulación.
-- Podrás describir la responsabilidad de plataformas y la moderación de contenidos.
-- Podrás elegir una vía judicial urgente frente a contenido íntimo o difamatorio en línea.
-- Podrás analizar la relación entre prensa y proceso penal, incluido el secreto de las fuentes y los juicios paralelos.
+- Podrás explicar cómo se relacionan planificación territorial, permiso y recepción de obras.
+- Podrás reconocer la responsabilidad de propietario, constructor, arquitecto y revisor.
+- Podrás comparar contrato a suma alzada y a precios unitarios.
+- Podrás explicar la promesa y la compraventa de inmuebles nuevos.
+- Podrás describir el régimen de condominios y la función de la asamblea.
+- Podrás aplicar las reglas del arrendamiento urbano a un caso FICTICIO.
+- Podrás explicar la expropiación, las servidumbres y la protección del patrimonio.
 
 ## 📚 Cómo estudiar el módulo
 
-Recorre el módulo en tres partes: canales, contenidos y plataformas. Para cada conflicto, elabora una ficha con derechos en juego, vía de reclamo y organismo. Con un caso FICTICIO de una nota periodística sobre una causa penal, discute cómo equilibrar información, honra y reserva.
+Sigue la vida de un edificio FICTICIO: terreno, planificación, permiso, construcción, recepción, venta, vida en comunidad y mejoras. En cada etapa, anota quién interviene y qué responsabilidades surgen. Haz un cuadro de plazos de garantía marcándolos como pendientes de verificación.
 
-En el laboratorio adversarial presenta una regla extranjera sobre plataformas o inteligencia artificial como si rigiera en Chile y explica por qué es un error de jurisdicción; una IA que resume la responsabilidad de plataformas tampoco es fuente. Cierra con la evaluación aplicada y la integración, y verifica cada regla en el texto oficial.
+En el laboratorio adversarial ponle trampas a tu propia línea de tiempo: vende el departamento FICTICIO antes de la recepción, o culpa al revisor de un defecto que nació en la obra, y explica por qué cada paso está mal. Después resuelve la evaluación aplicada y la integración, y deja anotado, junto a cada plazo de garantía, qué fuente oficial lo fija.
 
 ## 🏛️ Fuentes del módulo
 
@@ -186,13 +166,12 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas de telecomunicaciones, medios, publicidad y comercio electrónico. Sirve para citarlas con jurisdicción, número y fecha de consulta. |
-| [Cámara de Diputadas y Diputados](https://www.camara.cl) | Proyectos de ley y debates parlamentarios sobre medios, plataformas e inteligencia artificial. |
-| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Derechos de usuarios de servicios, publicidad engañosa y comercio electrónico. |
-| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Acceso a la información pública. Quién ejerce hoy la protección de datos personales se verifica en la norma vigente, porque la institucionalidad cambia. |
-| [Fiscalía Nacional Económica](https://www.fne.gob.cl) | Libre competencia en telecomunicaciones y mercados digitales, relacionada con la neutralidad de red. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Cautelares y recursos de protección por contenido en línea, ubicados por tribunal, rol y fecha. |
-| [Subtel](https://www.subtel.gob.cl) | Regulación de telecomunicaciones: punto de partida para concesiones y servicios. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de la ley de urbanismo y construcciones, su ordenanza y las normas de condominios, arriendo y expropiación. Sirve para citarlas con jurisdicción, número y fecha de consulta. |
+| [Contraloría General de la República](https://www.contraloria.cl) | Dictámenes sobre permisos, planificación y actuación de las municipalidades y de las direcciones de obras. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias sobre vicios de construcción, copropiedad y arriendo, para ubicarlas por tribunal, rol y fecha. |
+| [Servicio de Evaluación Ambiental](https://www.sea.gob.cl) | Proyectos inmobiliarios y urbanos que ingresan a evaluación ambiental. |
+| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Derechos de quienes compran una vivienda nueva o contratan servicios inmobiliarios. |
+| [Ministerio de Vivienda y Urbanismo](https://www.minvu.cl) | Portada del ministerio de vivienda y urbanismo; punto de partida para instrumentos de planificación y construcción. |
 
 ## 🔗 Dónde encaja
 
@@ -200,9 +179,9 @@ Este módulo pertenece al [bloque F](../bloques/F/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 14 · Derecho administrativo general](modulo-14.md)
-- [Módulo 15 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-15.md)
-- [Módulo 21 · Contratos civiles](modulo-21.md)
+- [Módulo 15 · Derecho administrativo general](modulo-15.md)
+- [Módulo 16 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-16.md)
+- [Módulo 23 · Contratos civiles](modulo-23.md)
 
 ## 📚 Clases
 
@@ -210,66 +189,89 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 64-01 | Ley General de Telecomunicaciones y Subsecretaría de Telecomunicaciones | contenido | planificada |
-| 64-02 | Concesiones, permisos y espectro radioeléctrico | contenido | planificada |
-| 64-03 | Derechos del usuario de servicios de telecomunicaciones | contenido | planificada |
-| 64-04 | Neutralidad de red y libre competencia en el sector | contenido | planificada |
-| 64-05 | Libertad de expresión, prensa y derecho a la información | contenido | planificada |
-| 64-06 | Consejo Nacional de Televisión y regulación de contenidos | contenido | planificada |
-| 64-07 | Publicidad: límites, publicidad engañosa y autorregulación | contenido | planificada |
-| 64-08 | Derecho a la honra, rectificación y responsabilidad de medios | contenido | planificada |
-| 64-09 | Comercio electrónico y contratación a distancia | contenido | planificada |
-| 64-10 | Responsabilidad de plataformas e intermediarios digitales | contenido | planificada |
-| 64-11 | Moderación de contenidos y remoción por infracción de derechos | contenido | planificada |
-| 64-12 | Inteligencia artificial y regulación de servicios digitales: comparación internacional | contenido | planificada |
-| 64-13 | Cobertura de audiencias, grabación y acceso de la prensa a los tribunales | contenido | planificada |
-| 64-14 | Reserva de la investigación y relación con la prensa en el proceso penal | contenido | planificada |
-| 64-15 | Derechos de víctimas, imputados y menores frente a la exposición mediática | contenido | planificada |
-| 64-16 | Aplicación del protocolo de vacío legal a plataformas, criptoactivos y datos: casos | contenido | planificada |
-| 64-17 | Juicios paralelos y presunción de inocencia: cobertura mediática de causas penales | contenido | planificada |
-| 64-18 | Secreto de las fuentes periodísticas: alcance y límites | contenido | planificada |
-| 64-19 | Vías judiciales urgentes contra contenido en línea: cautelares y recurso de protección frente a imágenes íntimas y difamación | contenido | planificada |
-| 64-20 | Protección de periodistas en casos de corrupción: amenazas, querellas por injurias y acoso judicial (SLAPP) | contenido | planificada |
-| 64-21 | Actividad audiovisual y cinematográfica: fomento, calificación y exhibición | contenido | planificada |
-| 64-22 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 64-23 | Evaluación aplicada | cierre | planificada |
-| 64-24 | Integración y control de vigencia | cierre | planificada |
+| 64-01 | Ley General de Urbanismo y Construcciones y su ordenanza | contenido | planificada |
+| 64-02 | Instrumentos de planificación territorial: regional, intercomunal y comunal | contenido | planificada |
+| 64-03 | Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales | contenido | planificada |
+| 64-04 | Responsabilidad de propietario, constructor, arquitecto y revisor | contenido | planificada |
+| 64-05 | Contrato de construcción: suma alzada y precios unitarios | contenido | planificada |
+| 64-06 | Garantías y responsabilidad por vicios de construcción | contenido | planificada |
+| 64-07 | Promesa de compraventa y compraventa de inmuebles nuevos | contenido | planificada |
+| 64-08 | Loteo, subdivisión y urbanización | contenido | planificada |
+| 64-09 | Copropiedad inmobiliaria: régimen de condominios y administración | contenido | planificada |
+| 64-10 | Propiedad horizontal: asamblea, gastos comunes y litigios | contenido | planificada |
+| 64-11 | Arrendamiento de inmuebles urbanos | contenido | planificada |
+| 64-12 | Expropiación y servidumbres de utilidad pública | contenido | planificada |
+| 64-13 | Vivienda social, subsidios y políticas habitacionales | contenido | planificada |
+| 64-14 | Patrimonio cultural y Monumentos Nacionales: protección, declaración y fiscalización | contenido | planificada |
+| 64-15 | Estudio de títulos de un inmueble | contenido | planificada |
+| 64-16 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 64-17 | Evaluación aplicada | cierre | planificada |
+| 64-18 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-20 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
+46 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
 
-- **[autorregulación publicitaria](../../docs/glosarios/letra-a.md):** Normas éticas que se da el propio sector de la publicidad.
-- **[competencia desleal](../../docs/glosarios/letra-c.md):** Prácticas poco honestas para quitar clientes a otros comerciantes.
-- **[concesión de servicio público de telecomunicaciones](../../docs/glosarios/letra-c.md):** Autorización para ofrecer servicios como telefonía o internet al público.
-- **[contrato a distancia](../../docs/glosarios/letra-c.md):** Compra o contrato hecho por internet o teléfono sin presencia física.
-- **[derecho a la información](../../docs/glosarios/letra-d.md):** Derecho a recibir y buscar información de interés público.
-- **[derecho al olvido](../../docs/glosarios/letra-d.md):** Derecho a que información antigua sobre uno deje de aparecer en internet.
-- **[derecho de rectificación](../../docs/glosarios/letra-d.md):** Derecho a corregir en el mismo medio algo falso o agraviante.
-- **[derecho de retracto](../../docs/glosarios/letra-d.md):** Derecho a arrepentirse de una compra dentro de un plazo.
-- **[espectro radioeléctrico](../../docs/glosarios/letra-e.md):** Son las frecuencias del aire usadas por radios, televisión y telefonía móvil.
-- **[firma electrónica](../../docs/glosarios/letra-f.md):** Forma digital de firmar documentos.
-- **[intermediario digital](../../docs/glosarios/letra-i.md):** Plataforma que conecta a usuarios o aloja contenidos de terceros.
-- **[libertad de prensa](../../docs/glosarios/letra-l.md):** Libertad de los medios de comunicación para informar.
-- **[neutralidad de red](../../docs/glosarios/letra-n.md):** Es el principio de que los proveedores de internet no deben favorecer o bloquear contenidos sin justificación.
-- **[neutralidad de red (principio)](../../docs/glosarios/letra-n.md):** Principio de que los proveedores no deben discriminar contenidos en internet.
-- **[notificación y retirada](../../docs/glosarios/letra-n.md):** Aviso a una plataforma para que quite un contenido ilícito.
-- **[patrimonio cultural](../../docs/glosarios/letra-p.md):** Conjunto de bienes de valor histórico, artístico o identitario que el Estado protege.
-- **[portabilidad numérica](../../docs/glosarios/letra-p.md):** Derecho a cambiar de compañía manteniendo el mismo número de teléfono.
-- **[pregunta sugestiva](../../docs/glosarios/letra-p.md):** Pregunta que ya insinúa la respuesta esperada.
-- **[publicidad engañosa](../../docs/glosarios/letra-p.md):** Es un anuncio que induce a error sobre las características o el precio de un producto.
-- **[servicio de telecomunicaciones](../../docs/glosarios/letra-s.md):** Servicio de comunicación a distancia, como telefonía, radio o internet.
+- **[administrador de condominio](../../docs/glosarios/letra-a.md):** Persona encargada de gestionar el edificio o condominio.
+- **[altura máxima y densidad](../../docs/glosarios/letra-a.md):** Reglas que limitan qué tan alto y con cuántas viviendas se puede construir.
+- **[antejardín](../../docs/glosarios/letra-a.md):** Espacio libre entre la calle y la fachada de la casa.
+- **[anteproyecto de edificación](../../docs/glosarios/letra-a.md):** Primer diseño de una obra que se somete a revisión antes del proyecto definitivo.
+- **[arquitecto proyectista](../../docs/glosarios/letra-a.md):** Profesional que diseña los planos de una obra.
+- **[arrendamiento de inmuebles urbanos](../../docs/glosarios/letra-a.md):** Contrato para usar una casa o departamento a cambio de un pago periódico.
+- **[bien común](../../docs/glosarios/letra-b.md):** Parte de un edificio o condominio que pertenece a todos los dueños.
+- **[bienes fiscales](../../docs/glosarios/letra-b.md):** Bienes del Estado que usa la Administración y que no están a disposición de todos.
+- **[cambio de uso de suelo rural](../../docs/glosarios/letra-c.md):** Autorización para usar un terreno rural en algo que no sea agrícola.
+- **[campamento](../../docs/glosarios/letra-c.md):** Asentamiento informal de viviendas en terrenos sin autorización.
+- **[certificado de informaciones previas](../../docs/glosarios/letra-c.md):** Documento municipal que informa qué se puede construir en un terreno.
+- **[comité de administración](../../docs/glosarios/letra-c.md):** Grupo de copropietarios que supervisa al administrador del edificio.
+- **[constructor](../../docs/glosarios/letra-c.md):** Persona o empresa que ejecuta la obra de construcción.
+- **[contrato a precios unitarios](../../docs/glosarios/letra-c.md):** Contrato de obra en que se paga según la cantidad de trabajo realizado.
+- **[contrato a suma alzada](../../docs/glosarios/letra-c.md):** Contrato de construcción donde el precio total se pacta de antemano, sin importar los cambios en la cantidad exacta de obra.
+- **[copropiedad inmobiliaria](../../docs/glosarios/letra-c.md):** Régimen que regula edificios y condominios con partes comunes y partes privadas.
+- **[derecho de propiedad](../../docs/glosarios/letra-d.md):** El derecho a ser dueño de bienes y a que no se los quiten sin una causa legal y compensación.
+- **[Dirección de Obras Municipales](../../docs/glosarios/letra-d.md):** Es la oficina de la municipalidad que revisa y autoriza las construcciones.
+- **[estado de pago](../../docs/glosarios/letra-e.md):** Cobro parcial de una obra según su avance.
+- **[expropiación](../../docs/glosarios/letra-e.md):** Cuando el Estado toma una propiedad privada por razones de interés público y debe pagar una indemnización.
+- **[gastos comunes](../../docs/glosarios/letra-g.md):** Son los pagos mensuales que hacen los dueños de un edificio para mantener las áreas compartidas.
+- **[inmueble de conservación histórica](../../docs/glosarios/letra-i.md):** Construcción que se protege por su valor histórico o arquitectónico.
+- **[inspección técnica de obra](../../docs/glosarios/letra-i.md):** Revisión independiente de que la obra se construya según lo proyectado.
+- **[límite urbano](../../docs/glosarios/letra-l.md):** Línea que separa la ciudad del campo para efectos de planificación.
+- **[línea oficial](../../docs/glosarios/letra-l.md):** Límite entre el terreno privado y la calle o espacio público.
+- **[loteo](../../docs/glosarios/letra-l.md):** Es dividir un terreno en varios sitios para venderlos, con calles y servicios.
+- **[monumento nacional](../../docs/glosarios/letra-m.md):** Bien histórico, natural o arqueológico protegido por el Estado.
+- **[ocupación de suelo](../../docs/glosarios/letra-o.md):** Parte del terreno que se puede cubrir con construcción.
+- **[ordenanza ambiental municipal](../../docs/glosarios/letra-o.md):** Norma que dicta una municipalidad para proteger el ambiente en su comuna.
+- **[Ordenanza General de Urbanismo y Construcciones](../../docs/glosarios/letra-o.md):** Reglamento detallado que dice cómo se debe construir y urbanizar.
+- **[permiso de edificación](../../docs/glosarios/letra-p.md):** Es la autorización de la municipalidad para construir.
+- **[plan regulador comunal](../../docs/glosarios/letra-p.md):** El plan que define cómo se pueden usar los terrenos de una comuna.
+- **[plan regulador intercomunal](../../docs/glosarios/letra-p.md):** Plan que ordena el uso del suelo de varias comunas que forman una unidad urbana.
+- **[plan regulador metropolitano](../../docs/glosarios/letra-p.md):** Plan que ordena el territorio de una gran área urbana compuesta de varias comunas.
+- **[recepción final](../../docs/glosarios/letra-r.md):** Es la aprobación de la municipalidad que certifica que la obra terminada cumple lo autorizado.
+- **[reglamento de copropiedad](../../docs/glosarios/letra-r.md):** Reglas internas que rigen la convivencia en un edificio o condominio.
+- **[restitución del inmueble arrendado](../../docs/glosarios/letra-r.md):** Devolver la propiedad al dueño cuando termina el arriendo.
+- **[retención de garantía](../../docs/glosarios/letra-r.md):** Parte del pago que el cliente guarda para asegurar la buena calidad de la obra.
+- **[seccional](../../docs/glosarios/letra-s.md):** Plan de detalle para una zona pequeña de una comuna.
+- **[servidumbre de utilidad pública](../../docs/glosarios/letra-s.md):** Restricción que se impone a un terreno por una necesidad colectiva.
+- **[subdivisión predial](../../docs/glosarios/letra-s.md):** Dividir un terreno en terrenos más pequeños.
+- **[subsidio habitacional](../../docs/glosarios/letra-s.md):** Ayuda económica del Estado para comprar, construir o arrendar una vivienda.
+- **[urbanización](../../docs/glosarios/letra-u.md):** Obras de calles, agua, luz y alcantarillado necesarias para que un terreno sea habitable.
+- **[uso de suelo](../../docs/glosarios/letra-u.md):** Para qué actividad está permitido usar un terreno: vivienda, comercio, industria.
+- **[vicios de construcción](../../docs/glosarios/letra-v.md):** Son defectos o fallas en una obra terminada que afectan su calidad o seguridad.
+- **[vivienda social](../../docs/glosarios/letra-v.md):** Casa o departamento de bajo costo para familias con menos recursos.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 64-22. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 64-23, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 64-16. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 64-17, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Propiedad intelectual](../../rutas/propiedad-intelectual.md)
-- [LegalTech e IA](../../rutas/legaltech.md)
+- [Ambiental](../../rutas/ambiental.md)
+- [Notarial y registral](../../rutas/notarial.md)
+- [Emergencias y protección civil](../../rutas/emergencias-proteccion-civil.md)
+- [Abogado municipal](../../rutas/abogado-municipal.md)
+- [Juez de policía local](../../rutas/juez-policia-local.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

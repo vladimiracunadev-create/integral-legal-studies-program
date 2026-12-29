@@ -1,90 +1,85 @@
 {
- "de_que_trata": "Este módulo enseña a escribir como lo hacen los buenos profesionales del Derecho: con claridad, precisión y orden. Parte por las bases de la escritura jurídica, sus errores frecuentes y la estructura lógica de un texto, y sigue con la forma correcta de citar normas, sentencias y doctrina.\n\nLuego recorre los escritos que un abogado redacta día a día: demandas y contestaciones, escritos de trámite, recursos con su fundamentación, dictámenes y memorandos, y contratos y cláusulas. Se explica cómo se escribe una sentencia y cómo se motiva una decisión, aunque quien aprende sea abogado y no juez, porque entender la motivación mejora cualquier alegato. Se enseña lenguaje claro para documentos públicos, la técnica legislativa de un proyecto de ley y la edición y el control de calidad de un texto antes de firmarlo.\n\nHay clases prácticas sobre listas de verificación, uso de modelos y formularios, qué hacer cuando la norma es oscura o incompleta y cómo escribir en inglés jurídico. Quien termina el módulo debería poder redactar un escrito comprensible para un juez ocupado y un contrato comprensible para un cliente sin formación jurídica, y revisar su propio trabajo con método.",
- "por_que_aqui": "Es el primer módulo del bloque de práctica profesional. Después de estudiar las materias, aquí se aprende a ponerlas por escrito. Antes de él, el bloque de comparado mostró que cada sistema tiene sus formas; aquí se aprenden las nuestras.\n\nDa por sabidas las nociones básicas de proceso civil, de contratos y de fuentes del Derecho, porque se redacta sobre esas materias. No exige conocimientos de lingüística.\n\nHabilita los módulos siguientes de práctica: la oratoria, que lleva a la voz lo que aquí se escribe, la prueba, que exige escritos bien fundados, y la ética y la gestión del estudio, que usan modelos y listas de control. También sirve para los módulos de clínica jurídica y proyecto final, donde se redactarán demandas, recursos y dictámenes completos.",
- "antes_de_empezar": "Conviene tener a mano un escrito jurídico cualquiera, por ejemplo una demanda ficticia, y leerlo como lector, no como autor. Pregúntate qué entiendes y qué no. No se necesita talento literario; se necesita disciplina y revisión.\n\nHábitos de estudio propios: escribir primero la idea en una oración, luego el esqueleto del texto y por último el desarrollo; leer en voz alta cada párrafo; y revisar una vez más buscando solo errores de citas. Nunca se copia una cláusula o un modelo sin entender para qué sirve cada parte.\n\nSi se trabaja con una herramienta de IA para redactar, se declara su uso y se verifica cada cita y cada norma en la fuente oficial. La IA nunca es fuente.",
+ "de_que_trata": "Este módulo trata de los casos entre particulares que tocan más de un país: un contrato firmado en el extranjero, una familia con miembros en dos Estados, una sentencia dictada fuera que se quiere cumplir en Chile. Se llama derecho internacional privado y su pregunta central es doble: qué tribunal es competente y qué ley debe aplicarse.\n\nSe parte por el objeto y método de la materia, los conflictos de leyes y los puntos de conexión, que son los hilos que unen un caso con un país, como el domicilio o el lugar del contrato. Se estudia el Código de Bustamante y su aplicación en Chile, la jurisdicción internacional de los tribunales chilenos y la prueba del derecho extranjero. Enseguida se abordan las herramientas de cooperación: exhortos y cartas rogatorias, notificaciones y obtención de pruebas en el extranjero, el Convenio de La Haya, la apostilla y la legalización de documentos, y la traducción oficial.\n\nLa parte aplicada incluye el reconocimiento y ejecución de sentencias extranjeras (exequátur), la insolvencia transfronteriza, los contratos internacionales con sus cláusulas de ley y jurisdicción, la familia con elemento extranjero (sustracción de menores, alimentos, adopción, matrimonio), la transferencia internacional de datos y la litispendencia entre países. Termina con una guía de decisión para resolver, paso a paso, jurisdicción y ley aplicable.",
+ "por_que_aqui": "Viene justo después del derecho internacional público, que trata las relaciones entre Estados; aquí se estudian las relaciones entre personas con elementos extranjeros. Se apoya en lo aprendido sobre tratados y su rango en el ordenamiento chileno, porque muchas reglas de cooperación judicial vienen de convenios internacionales.\n\nDa por sabidas las nociones de competencia judicial, de proceso civil y de contrato y familia del Derecho privado. No exige dominar idiomas, aunque ayuda saber que el derecho extranjero se prueba y que los documentos pueden requerir traducción oficial.\n\nHabilita el módulo de comercio, inversión y arbitraje internacional, que usa la ley aplicable y el reconocimiento de laudos, y el módulo de práctica sobre prueba, donde reaparecen la prueba en el extranjero y la apostilla. Se estudia ahora porque su guía de decisión sirve como método para casos mixtos de cualquier rama.",
+ "antes_de_empezar": "Conviene recordar qué es un contrato, qué significa que un tribunal sea competente y cómo se notifica una demanda. No se necesita conocer otro sistema jurídico; el módulo explica cómo se prueba y se aplica el derecho extranjero.\n\nHábito clave: ante cada caso con elemento extranjero, escribe primero los hechos y sus conexiones con cada país, y recién después pregunta por tribunal y ley. Es la guía de decisión que se enseña en la clase final.\n\nOtro hábito: verificar para cada país si es parte del convenio que se invoca. Cuando una clase use un convenio, su vigencia para Chile y para el otro Estado se verifica en la fuente oficial al desarrollarla, con fecha de consulta.",
  "conceptos_clave": [
   {
-   "titulo": "Claridad y concisión",
-   "texto": "Un texto claro es el que se entiende a la primera lectura. Ejemplo FICTICIO: reemplazar una frase de sesenta palabras por tres frases cortas con el mismo contenido."
+   "titulo": "Punto de conexión",
+   "texto": "Es el dato que vincula un caso con un país, como el domicilio, el lugar de celebración del contrato o la nacionalidad. Es como el hilo que indica de qué ovillo tirar para saber qué ley aplicar."
   },
   {
-   "titulo": "Estructura lógica",
-   "texto": "Todo escrito jurídico responde a un orden: hechos, derecho, petición. Es como el plano de una casa: sin él, los muros no se sostienen."
+   "titulo": "Exequátur",
+   "texto": "Es el procedimiento para que una sentencia extranjera tenga efectos en Chile. El tribunal chileno no vuelve a juzgar el fondo, revisa requisitos legales, como el respeto del debido proceso y el orden público, que se verifican en la fuente oficial al desarrollar la clase."
   },
   {
-   "titulo": "Citación",
-   "texto": "Citar es decir de dónde viene cada afirmación. Una cita incompleta o inventada resta credibilidad y puede ser falta ética."
+   "titulo": "Apostilla",
+   "texto": "Es un sello simplificado que certifica un documento público para usarlo en otro país parte del convenio. Reemplaza la cadena larga de legalizaciones."
   },
   {
-   "titulo": "Motivación",
-   "texto": "Explicar por qué se decide o se pide algo. Una decisión sin motivación no se puede revisar, y un alegato sin motivación no convence."
+   "titulo": "Litispendencia internacional",
+   "texto": "Ocurre cuando el mismo conflicto se está juzgando en dos países a la vez. Ejemplo FICTICIO: una pareja tramita el mismo divorcio en Chile y en otro país; hay que decidir cuál tribunal sigue."
   },
   {
-   "titulo": "Técnica legislativa",
-   "texto": "Es el conjunto de reglas para redactar normas: definiciones, remisiones y coherencia. Sirve a quien redacta una ley y a quien debe interpretarla."
+   "titulo": "Orden público internacional",
+   "texto": "Es el límite que impide aplicar una ley extranjera o reconocer una sentencia si choca con principios básicos del país. Es la válvula de seguridad del sistema."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Escribir largo para parecer técnico.",
-   "correccion": "La brevedad y la precisión son signos de dominio; se elimina lo que no aporta."
+   "error": "Aplicar siempre la ley chilena por estar en un tribunal chileno.",
+   "correccion": "Las normas de conflicto pueden mandar aplicar ley extranjera; se prueba su contenido."
   },
   {
-   "error": "Mezclar hechos y argumentos jurídicos.",
-   "correccion": "Se separan en secciones para que el lector distinga lo que ocurrió de lo que se concluye."
+   "error": "Confundir competencia del tribunal con ley aplicable.",
+   "correccion": "Son dos preguntas separadas: qué juez resuelve y con qué ley."
   },
   {
-   "error": "Copiar un modelo sin adaptarlo.",
-   "correccion": "Un formulario es un punto de partida; hay que ajustarlo al caso y a la norma vigente."
+   "error": "Pedir exequátur esperando que se revise el fondo del caso.",
+   "correccion": "No se rejuzga el fondo; se controlan los requisitos que fija la ley (se verifican en la fuente oficial al desarrollar la clase)."
   },
   {
-   "error": "Citar de memoria.",
-   "correccion": "Toda cita se verifica en la fuente oficial y se anota la fecha de consulta."
+   "error": "Usar un documento extranjero sin apostilla o traducción cuando se exigen.",
+   "correccion": "Se verifica si el país es parte del convenio y si hace falta traducción oficial."
   },
   {
-   "error": "Usar latinismos y fórmulas sin necesidad.",
-   "correccion": "El lenguaje claro permite que el ciudadano entienda; se usa lo técnico solo cuando aporta precisión."
+   "error": "Dar por válida cualquier cláusula de jurisdicción en un contrato internacional.",
+   "correccion": "Las cláusulas tienen límites; la clase explica cuándo se respetan y cuándo no."
   },
   {
-   "error": "Entregar el texto sin revisión.",
-   "correccion": "La lista de control previa a firmar o presentar evita errores de plazo, competencia y firma."
+   "error": "Olvidar el interés del niño en la sustracción internacional de menores.",
+   "correccion": "El principio rector es la protección del menor y su pronta restitución con las excepciones previstas."
   }
  ],
  "al_terminar": [
-  "redactarás una demanda y una contestación con estructura clara",
-  "fundamentarás un recurso identificando el agravio",
-  "escribirás un dictamen o memorando con conclusión útil",
-  "redactarás cláusulas contractuales claras y completas",
-  "aplicarás lenguaje claro en documentos dirigidos a ciudadanos",
-  "revisarás un texto con una lista de control antes de presentarlo",
-  "resolverás una redacción cuando la norma es oscura o incompleta"
+  "distinguirás las preguntas de jurisdicción y de ley aplicable en un caso con elemento extranjero",
+  "identificarás puntos de conexión y los usarás para elegir ley",
+  "explicarás cómo se prueba el derecho extranjero ante un tribunal chileno",
+  "describirás el camino de un exhorto o carta rogatoria y de la obtención de pruebas en el extranjero",
+  "explicarás qué revisa un tribunal chileno en un exequátur",
+  "prepararás la documentación con apostilla y traducción oficial cuando corresponda",
+  "seguirás una guía de decisión paso a paso para un caso mixto"
  ],
- "como_estudiar": "Sigue el orden de los escritos: lenguaje y estructura, luego escritos judiciales, después dictámenes y contratos, y al final técnica legislativa y edición. Cada semana redacta un texto breve sobre un caso FICTICIO y pide a un compañero que lo lea y diga qué entendió.\n\nUsa la lista de control del módulo en cada ejercicio. En el laboratorio adversarial toma un escrito generado por IA y busca citas dudosas, frases vagas y errores de estructura. La evaluación aplicada pide redactar un escrito completo con fuentes verificadas. Guarda tus borradores para compararlos con la versión final y medir tu progreso.",
+ "como_estudiar": "Parte por la guía de decisión de la clase 'Guía de decisión: jurisdicción y ley aplicable' como esquema y vuelve a ella en cada clase. Estudia primero la teoría de conflictos, luego la cooperación (exhortos, pruebas, apostilla), después reconocimiento de sentencias, y por último los contratos, la familia y la insolvencia.\n\nPara cada bloque crea una situación FICTICIA con dos países y resuélvela con los pasos de la guía. En el laboratorio adversarial pide a una IA que indique la ley aplicable a un contrato y compárala con el método del módulo; busca el error. En la evaluación aplicada se resuelve un caso de exequátur con familia. Al final, lista los convenios que debes verificar por vigencia y por países parte.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Textos vigentes y técnica legislativa",
+   "descripcion": "Texto de la normativa interna y de los tratados vigentes",
    "url": "https://www.bcn.cl"
   },
   {
    "nombre": "Poder Judicial",
-   "descripcion": "Modelos de actuaciones y sentencias públicas",
+   "descripcion": "Tribunales competentes y procedimiento de exequátur",
    "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Cámara de Diputadas y Diputados",
-   "descripcion": "Proyectos de ley y su estructura",
-   "url": "https://www.camara.cl"
+   "nombre": "Ministerio de Relaciones Exteriores",
+   "descripcion": "Autoridad central y apostilla",
+   "url": "https://www.minrel.gob.cl"
   },
   {
-   "nombre": "Senado",
-   "descripcion": "Proceso legislativo y textos en tramitación",
-   "url": "https://www.senado.cl"
-  },
-  {
-   "nombre": "Diario Oficial",
-   "descripcion": "Forma de publicación de las normas",
-   "url": "https://www.diariooficial.interior.gob.cl"
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Cooperación judicial internacional",
+   "url": "https://www.minjusticia.gob.cl"
   }
  ]
 }

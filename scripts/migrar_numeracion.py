@@ -50,7 +50,7 @@ MENCION = re.compile(
     r"[Mm]ódulos?[\s\*_]+\d{1,2}(?!\d)(?:\s*(?:,|y|e|o|a|al|–|—|-)\s*(?:el |los )?\d{1,2}(?![\d]|\.\d|-\d| (?:clases|puntos|días|meses|años)))*")
 LISTA_JSON = re.compile(r'"modulos"\s*:\s*\[([\d,\s]*)\]')
 UNO_JSON = re.compile(r'"modulo"\s*:\s*"?(\d+)')
-CLAVE_BLOQUE = re.compile(r'"(\d{2})"\s*:\s*\{')
+CLAVE_BLOQUE = re.compile(r'"(\d{2,3})"\s*:\s*\{')
 NUMERO = re.compile(r"\d+")
 
 
@@ -62,15 +62,17 @@ def nueva_clase(cid: str) -> str:
     return f"{nuevo_modulo(int(cid[:2])):02d}{cid[2:]}"
 
 
-def tramos(rel: str, texto: str, clases_validas: set) -> dict:
+def tramos(rel: str, texto: str, clases_validas: set, mod=None, rangos=None, historicos=HISTORICOS, niveles=None) -> dict:
     """{(inicio, fin): nuevo} de cada número de módulo que debe subir. Un tramo se anota una sola vez."""
     out = {}
+    mod = mod or nuevo_modulo
+    rangos = rangos or RANGOS_NO_CLASE
 
     def marcar(ini, fin):
         crudo = texto[ini:fin]
         n = int(crudo)
-        if nuevo_modulo(n) != n:
-            out[(ini, fin)] = f"{nuevo_modulo(n):02d}" if len(crudo) == 2 else str(nuevo_modulo(n))
+        if mod(n) != n:
+            out[(ini, fin)] = f"{mod(n):02d}" if len(crudo) == 2 else str(mod(n))
 
     def marcar_todos(ini, fin):
         for m in NUMERO.finditer(texto, ini, fin):
@@ -79,17 +81,17 @@ def tramos(rel: str, texto: str, clases_validas: set) -> dict:
     for patron in RUTAS:
         for m in patron.finditer(texto):
             marcar(*m.span(1))
-    if rel in HISTORICOS:
+    if rel in historicos:
         return out
     for m in TEXTO_ENLACE.finditer(texto):
         marcar(*m.span(1))
-    rubrica = bool(RANGOS_NO_CLASE.search(rel))
+    rubrica = bool(rangos.search(rel))
     for m in CODIGO.finditer(texto):
         mm, nn = int(m[1]), int(m[2])
         if m[0] not in clases_validas:
             continue
         antes = texto[max(0, m.start() - 24):m.start()]
-        if re.search(r"pp\.\s*$", antes):
+        if re.search(r"pp\.\s*$", antes) or (niveles and niveles.search(antes)):
             continue
         if rubrica and mm < nn <= mm + 14 and not re.search(r"[Cc]lases?[\s\*_«(]+$", antes):
             continue

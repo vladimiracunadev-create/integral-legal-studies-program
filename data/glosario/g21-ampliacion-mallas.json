@@ -1,0 +1,74 @@
+[
+ {
+  "termino": "régimen de gobierno",
+  "simple": "Forma en que se relacionan quien gobierna y quien legisla.",
+  "tecnica": "Conjunto de reglas que distribuyen la dirección política entre Ejecutivo y Legislativo y regulan sus controles y conflictos recíprocos.",
+  "modulos": [
+   10
+  ]
+ },
+ {
+  "termino": "semipresidencialismo",
+  "simple": "Régimen con presidente electo y gobierno responsable ante el parlamento.",
+  "tecnica": "Sistema en que un presidente elegido popularmente comparte la conducción política con un gabinete que depende de la confianza parlamentaria.",
+  "modulos": [
+   10
+  ]
+ },
+ {
+  "termino": "contractualismo",
+  "simple": "Teoría que explica el poder por un pacto entre personas.",
+  "tecnica": "Familia de teorías que justifica la autoridad política mediante un acuerdo real o hipotético entre individuos libres.",
+  "modulos": [
+   10
+  ]
+ },
+ {
+  "termino": "política monetaria",
+  "simple": "Decisiones sobre dinero y tasas para cuidar la estabilidad.",
+  "tecnica": "Instrumentos con que el banco central influye en la liquidez y el costo del dinero para cumplir los objetivos que la ley le asigna.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "falla de mercado",
+  "simple": "Situación en que el mercado solo no funciona bien.",
+  "tecnica": "Circunstancia, como el monopolio natural, la externalidad o la asimetría de información, que impide una asignación eficiente sin intervención.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "subsidio",
+  "simple": "Ayuda estatal que incentiva una conducta o apoya a un grupo.",
+  "tecnica": "Transferencia o beneficio otorgado por el Estado a personas o empresas bajo condiciones predefinidas y sujeto a control.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "subrogación de jueces",
+  "simple": "Reemplazo de un juez que no puede conocer.",
+  "tecnica": "Mecanismo legal y automático que designa quién ejerce las funciones de un juez impedido o ausente, según un orden establecido.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "presupuestos procesales",
+  "simple": "Requisitos para que un proceso sea válido.",
+  "tecnica": "Condiciones de existencia y validez de la relación procesal, como tribunal, partes y conflicto, que permiten dictar una sentencia eficaz.",
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "termino": "derecho de llaves",
+  "simple": "Valor de un negocio en marcha por su clientela y ubicación.",
+  "tecnica": "Mayor valor de un establecimiento sobre sus bienes aislados, derivado de organización, clientela, prestigio y ubicación.",
+  "modulos": [
+   51
+  ]
+ }
+]

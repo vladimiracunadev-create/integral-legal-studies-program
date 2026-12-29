@@ -1,89 +1,89 @@
 {
- "de_que_trata": "Este módulo es el taller práctico del programa. Se aprende haciendo: tomar un caso desde la entrevista inicial hasta el informe final, con todas las etapas de por medio. Parte por la metodología de la clínica jurídica y sigue la secuencia natural de un expediente: entrevista al cliente, análisis y calificación jurídica, investigación de normas y jurisprudencia, estrategia procesal, expediente ficticio, redacción de la demanda o acusación, gestión de la prueba, simulación de audiencia, negociación y salida alternativa, informe al cliente y reflexión sobre el desempeño.\n\nA ello se agregan clases de simulaciones: juicio simulado completo, tribunal simulado de argumentación, deposiciones (institución del sistema estadounidense, con fines comparados), negociación, mediación y arbitraje con roles, audiencias progresivas, revisión por un equipo contrario y evaluación con rúbricas. Hay simulaciones específicas de audiencias penales (chilenas y estadounidenses), laborales, civiles y de familia, y clases de estrategia: fortaleza del caso, riesgos, defensa y acusación, reuniones de crisis y árboles de decisión.\n\nLa clínica de interés público añade litigio estratégico y trabajo con comunidades. Todo ocurre con casos FICTICIOS y sin datos personales. Quien lo termina ha pasado por el ciclo completo varias veces y puede llevar un caso con orden, evaluar sus riesgos y presentar sus decisiones con claridad.",
- "por_que_aqui": "Es el módulo de síntesis práctica del bloque. Viene después de escritura, oratoria, prueba, profesiones, ética, gestión, tribunales, tecnología y casos históricos, y los usa todos a la vez. Por eso va al final: sin esas piezas, la simulación sería solo un juego de roles.\n\nDa por sabidos los procesos civil, penal, laboral y de familia, y las técnicas de redacción y de interrogatorio. Se apoya en lo comparado: algunas simulaciones usan audiencias estadounidenses para contrastar con las chilenas.\n\nHabilita el proyecto final, donde se llevará un caso completo con juicio, recursos y ejecución, y prepara al lector para los módulos de materias especiales, que se estudian con esa mentalidad práctica. En este lugar de la ruta, el estudiante deja de aprender reglas aisladas y empieza a usarlas.",
- "antes_de_empezar": "Se espera haber leído los módulos previos del bloque de práctica, o al menos manejar sus ideas centrales. No se requiere experiencia real. Las simulaciones se hacen con roles rotativos, para que todos pasen por defensa, acusación, juez y observador.\n\nHábitos propios: documentar cada actuación en un expediente ficticio, escribir objetivos antes de cada simulación y pedir retroalimentación concreta. Se aprende más de lo que sale mal que de lo que sale bien, así que se anotan los errores sin ocultarlos.\n\nNingún caso usa personas ni expedientes reales; todos son FICTICIOS. Las reglas procesales de cada audiencia se verifican en la fuente oficial al desarrollar la clase.",
+ "de_que_trata": "Este módulo trata al estudio jurídico como una organización que hay que dirigir bien, además de saber Derecho. Recorre el ciclo completo de un cliente: la captación y la consulta inicial, la entrevista, la evaluación preliminar del caso, el control de conflictos, la carta de encargo, el presupuesto y los honorarios, la ejecución del trabajo, los informes periódicos y el cierre con la devolución de documentos.\n\nEn paralelo estudia el funcionamiento interno: modelos de organización, gestión de plazos y agenda, gestión de casos y expedientes, gestión del conocimiento y plantillas, indicadores de desempeño y rentabilidad. Se agregan las reuniones y comités que ordenan las decisiones del estudio: admisión de clientes, conflictos, reuniones de socios, asignación y supervisión de equipos, evaluación y promoción, facturación y distribución de ingresos, planificación estratégica.\n\nTambién cubre la mirada desde la empresa: legal operations, contratación y supervisión de abogados externos y marketing jurídico responsable. Termina con temas de trayectoria: empleabilidad, puesta en marcha de un estudio propio, archivo y custodia del expediente y lugar y medios de las reuniones con el cliente. El resultado es una comprensión práctica de cómo un estudio protege a sus clientes y a sí mismo y de cómo se mide su trabajo.",
+ "por_que_aqui": "Este módulo sigue a la ética profesional porque casi cada tema de gestión toca un deber ético: el cobro de honorarios, el secreto, los conflictos de interés, la captación de clientes. Viene después del mapa de profesiones, que mostró con quién se trabaja, y antes del módulo de tribunales, que describe el otro lado, el funcionamiento interno de la justicia.\n\nDa por sabido lo visto en escritura, oratoria, prueba y ética, y las nociones de contrato de servicios. No exige conocimientos contables, aunque se explican las ideas básicas de costos e ingresos.\n\nHabilita los módulos de clínica jurídica y de proyecto final, donde se gestionan casos simulados con plazos, presupuestos y reportes, y conecta con LegalTech, que aporta herramientas para agenda, expedientes y conocimiento. También entrega las bases para quien piensa trabajar en la empresa o abrir su propio estudio.",
+ "antes_de_empezar": "Es útil haber leído un contrato de prestación de servicios y haber visto una agenda de plazos. No se necesita experiencia en gestión. Se trabaja con casos FICTICIOS y modelos que se adaptan.\n\nHábitos propios del módulo: documentar cada decisión relevante (aceptación del caso, alcance, cambios de estrategia), mirar los plazos como riesgo central y calcular siempre el costo total de un encargo antes de comprometerse. Una carta de encargo clara previene la mayoría de los conflictos con clientes.\n\nSi se citan reglas sobre honorarios, publicidad o conservación de documentos, su contenido y vigencia se verifican en la fuente oficial al desarrollar la clase. Los datos del cliente y del caso nunca se comparten sin autorización.",
  "conceptos_clave": [
   {
-   "titulo": "Clínica jurídica",
-   "texto": "Es un espacio de aprendizaje en que se trabaja sobre casos con supervisión. Es como el internado de un estudiante de medicina: se aplica lo aprendido con guía."
+   "titulo": "Carta de encargo",
+   "texto": "Es el documento que fija qué se hará, qué no, por cuánto y con qué responsabilidades. Es como el plano antes de construir: evita sorpresas."
   },
   {
-   "titulo": "Expediente ficticio",
-   "texto": "Es el conjunto ordenado de escritos, pruebas y resoluciones de un caso inventado. Permite practicar sin dañar a nadie."
+   "titulo": "Control de conflictos",
+   "texto": "Es revisar, antes de aceptar un caso, si hay intereses incompatibles con otros clientes. Se registra la verificación y se decide aceptar, pedir dispensa o rechazar."
   },
   {
-   "titulo": "Rúbrica",
-   "texto": "Es una tabla que describe qué se espera en cada nivel de desempeño. Hace objetiva la evaluación de una simulación."
+   "titulo": "Gestión de plazos",
+   "texto": "Un plazo perdido puede extinguir un derecho. Se registra cada vencimiento con alertas y se asigna un responsable."
   },
   {
-   "titulo": "Revisión del equipo contrario",
-   "texto": "Un grupo ataca el caso para encontrar sus debilidades antes del juicio. Ejemplo FICTICIO: el equipo contrario muestra que una prueba clave depende de un solo testigo."
+   "titulo": "Matriz de riesgos",
+   "texto": "Es una tabla que lista riesgos jurídicos, su probabilidad, su impacto y las medidas. Ejemplo FICTICIO: una empresa evalúa qué pasa si no renueva una licencia a tiempo."
   },
   {
-   "titulo": "Árbol de decisión",
-   "texto": "Es un esquema que muestra opciones, probabilidades y costos. Ayuda a decidir si conviene conciliar, litigar o recurrir."
+   "titulo": "Legal operations",
+   "texto": "Es la gestión del departamento jurídico de una empresa como un servicio: procesos, tecnología, presupuesto y proveedores externos."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Tomar la simulación como un ejercicio de actuación.",
-   "correccion": "Se evalúa el razonamiento y la técnica, no el dramatismo."
+   "error": "Aceptar un caso sin revisar conflictos.",
+   "correccion": "El control previo evita tener que renunciar a medio proceso."
   },
   {
-   "error": "Saltarse la entrevista y empezar por la demanda.",
-   "correccion": "Sin hechos bien levantados, la calificación jurídica será débil."
+   "error": "Fijar honorarios sin explicar el alcance.",
+   "correccion": "La carta de encargo debe decir qué incluye y qué queda fuera."
   },
   {
-   "error": "Preparar solo el escrito y no la prueba.",
-   "correccion": "El caso se gana con prueba pertinente y bien incorporada."
+   "error": "Confiar en la memoria para los plazos.",
+   "correccion": "Se usa un sistema de agenda con alertas y doble control."
   },
   {
-   "error": "Negociar sin conocer la mejor y la peor alternativa.",
-   "correccion": "Se estima el resultado probable en juicio antes de negociar."
+   "error": "Medir el estudio solo por ingresos.",
+   "correccion": "Se agregan indicadores de calidad, satisfacción del cliente y carga de trabajo."
   },
   {
-   "error": "Ignorar los comentarios de los observadores.",
-   "correccion": "La retroalimentación es la parte central del aprendizaje."
+   "error": "Guardar documentos del cliente sin criterio.",
+   "correccion": "Se aplican reglas de archivo, custodia y devolución verificadas en la fuente."
   },
   {
-   "error": "Usar un caso real como material de práctica.",
-   "correccion": "Se trabaja solo con casos FICTICIOS y sin datos personales."
+   "error": "Prometer resultados en el marketing.",
+   "correccion": "La publicidad debe ser veraz y respetar las reglas éticas."
   }
  ],
  "al_terminar": [
-  "conducirás una entrevista y levantarás los hechos de un caso",
-  "calificarás jurídicamente un conflicto y elegirás la vía procesal",
-  "armarás un expediente ficticio con escritos y prueba",
-  "participarás en una audiencia simulada con rol claro",
-  "evaluarás riesgos y propondrás una salida negociada",
-  "presentarás un informe al cliente con lenguaje claro",
-  "reflexionarás sobre tu desempeño con criterios objetivos"
+  "organizarás el ciclo completo de atención de un cliente",
+  "redactarás una carta de encargo con alcance claro",
+  "verificarás conflictos de interés antes de aceptar un caso",
+  "construirás un sistema de plazos y agenda",
+  "elaborarás un presupuesto y un control de costos de un litigio",
+  "interpretarás indicadores de desempeño de un estudio",
+  "planificarás el cierre y archivo de un caso"
  ],
- "como_estudiar": "Avanza por rondas. En la primera, un caso simple de principio a fin. En la segunda, un caso más complejo con audiencia. En la tercera, una simulación de juicio con roles rotativos. Después de cada ronda, completa la rúbrica y escribe tres mejoras concretas.\n\nUsa el laboratorio adversarial para someter tu caso al equipo contrario y a una IA que intente refutarlo, verificando sus citas en la fuente. La evaluación aplicada es un mini proyecto con entrevista, escrito y simulación. Guarda todo en un portafolio, que será base del proyecto final.",
+ "como_estudiar": "Sigue el recorrido del cliente: consulta, evaluación, conflictos, encargo, presupuesto, trabajo, informes y cierre. En cada etapa, redacta o ajusta una plantilla simple (formulario de consulta, carta de encargo, lista de control).\n\nLuego estudia la gestión interna: plazos, expedientes, conocimiento, indicadores y comités. En el laboratorio adversarial revisa una carta de encargo generada por IA y busca vacíos. En la evaluación aplicada se simula la admisión de un caso FICTICIO con evaluación de riesgo y presupuesto. Termina con un plan de mejora para un estudio imaginario.",
  "fuentes": [
   {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Regulación de la profesión y servicios jurídicos",
+   "url": "https://www.minjusticia.gob.cl"
+  },
+  {
    "nombre": "Poder Judicial",
-   "descripcion": "Modelos de audiencias y estadísticas",
+   "descripcion": "Plazos y tramitación electrónica",
    "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Defensoría Penal Pública",
-   "descripcion": "Práctica de defensa y audiencias penales",
-   "url": "https://www.dpp.cl"
+   "nombre": "Servicio de Impuestos Internos",
+   "descripcion": "Tributación de la actividad profesional",
+   "url": "https://www.sii.cl"
   },
   {
-   "nombre": "Ministerio Público",
-   "descripcion": "Práctica de acusación e investigación",
-   "url": "https://www.fiscaliadechile.cl"
-  },
-  {
-   "nombre": "Dirección del Trabajo",
-   "descripcion": "Procedimientos laborales previos y conciliación",
-   "url": "https://www.dt.gob.cl"
+   "nombre": "Servicio Nacional del Consumidor",
+   "descripcion": "Información al consumidor de servicios",
+   "url": "https://www.sernac.cl"
   },
   {
    "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Textos vigentes de normas procesales",
+   "descripcion": "Normas vigentes sobre contratos y servicios",
    "url": "https://www.bcn.cl"
   }
  ]

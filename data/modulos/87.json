@@ -1,95 +1,90 @@
 {
- "de_que_trata": "Este módulo explica cómo el Derecho trata la igualdad entre mujeres y hombres, la no discriminación y la violencia de género. Parte por los conceptos de igualdad formal y sustantiva, las categorías sospechosas y la discriminación indirecta, y por la distinción entre sexo y género y cómo el Derecho construye la diferencia. Sigue con la perspectiva de género en el razonamiento judicial y con los estereotipos y sesgos que pueden afectar las decisiones.\n\nSe estudian los dos grandes tratados: la convención sobre eliminación de la discriminación contra la mujer y la Convención de Belém do Pará, con su idea de debida diligencia reforzada. Luego se recorre la violencia de género: sus tipos y ámbitos, la violencia en la pareja y las medidas de protección, el femicidio, el tratamiento penal de la violencia sexual y el acoso sexual y laboral. Aparecen los derechos sexuales y reproductivos y la diversidad sexual, la identidad de género y el reconocimiento legal.\n\nEl módulo cierra con la institucionalidad de género y las políticas públicas de igualdad. Se enseña con lenguaje preciso y respetuoso, con casos FICTICIOS, sin datos personales, y con la regla de verificar todo dato legal en la fuente oficial al desarrollar cada clase.",
- "por_que_aqui": "Este módulo sigue a los de derecho electoral y de pueblos indígenas, y comparte con ellos la preocupación por la igualdad y la participación. Retoma los tratados de derechos humanos universal e interamericano, que ya dieron los estándares sobre discriminación de la mujer y violencia, y los aplica a Chile.\n\nDa por sabidos los derechos fundamentales, el principio de igualdad y las nociones de responsabilidad penal y civil. No exige formación en estudios de género.\n\nHabilita los módulos de previsión social, donde reaparecen las brechas de género en pensiones, y de sociología jurídica, que analiza la eficacia social de las normas. También conecta con ética y con persuasión, por el cuidado en el trato con víctimas y el lenguaje claro.",
- "antes_de_empezar": "Conviene llegar con apertura y con un manejo cuidadoso del lenguaje. Algunos temas, como la violencia sexual o el femicidio, son duros; se tratan con rigor técnico y respeto, sin detalles gráficos ni casos reales.\n\nHábitos propios: distinguir siempre el hecho de la categoría jurídica; no atribuir a una persona una intención sin prueba; y usar el lenguaje que respeta la dignidad de las víctimas y de las personas con identidades diversas. Los ejemplos son FICTICIOS.\n\nLas reglas sobre medidas de protección, tipos penales y reconocimiento legal se verifican en la fuente oficial al desarrollar la clase. No se mencionan números de normas.",
+ "de_que_trata": "Este módulo es el taller práctico del programa. Se aprende haciendo: tomar un caso desde la entrevista inicial hasta el informe final, con todas las etapas de por medio. Parte por la metodología de la clínica jurídica y sigue la secuencia natural de un expediente: entrevista al cliente, análisis y calificación jurídica, investigación de normas y jurisprudencia, estrategia procesal, expediente ficticio, redacción de la demanda o acusación, gestión de la prueba, simulación de audiencia, negociación y salida alternativa, informe al cliente y reflexión sobre el desempeño.\n\nA ello se agregan clases de simulaciones: juicio simulado completo, tribunal simulado de argumentación, deposiciones (institución del sistema estadounidense, con fines comparados), negociación, mediación y arbitraje con roles, audiencias progresivas, revisión por un equipo contrario y evaluación con rúbricas. Hay simulaciones específicas de audiencias penales (chilenas y estadounidenses), laborales, civiles y de familia, y clases de estrategia: fortaleza del caso, riesgos, defensa y acusación, reuniones de crisis y árboles de decisión.\n\nLa clínica de interés público añade litigio estratégico y trabajo con comunidades. Todo ocurre con casos FICTICIOS y sin datos personales. Quien lo termina ha pasado por el ciclo completo varias veces y puede llevar un caso con orden, evaluar sus riesgos y presentar sus decisiones con claridad.",
+ "por_que_aqui": "Es el módulo de síntesis práctica del bloque. Viene después de escritura, oratoria, prueba, profesiones, ética, gestión, tribunales, tecnología y casos históricos, y los usa todos a la vez. Por eso va al final: sin esas piezas, la simulación sería solo un juego de roles.\n\nDa por sabidos los procesos civil, penal, laboral y de familia, y las técnicas de redacción y de interrogatorio. Se apoya en lo comparado: algunas simulaciones usan audiencias estadounidenses para contrastar con las chilenas.\n\nHabilita el proyecto final, donde se llevará un caso completo con juicio, recursos y ejecución, y prepara al lector para los módulos de materias especiales, que se estudian con esa mentalidad práctica. En este lugar de la ruta, el estudiante deja de aprender reglas aisladas y empieza a usarlas.",
+ "antes_de_empezar": "Se espera haber leído los módulos previos del bloque de práctica, o al menos manejar sus ideas centrales. No se requiere experiencia real. Las simulaciones se hacen con roles rotativos, para que todos pasen por defensa, acusación, juez y observador.\n\nHábitos propios: documentar cada actuación en un expediente ficticio, escribir objetivos antes de cada simulación y pedir retroalimentación concreta. Se aprende más de lo que sale mal que de lo que sale bien, así que se anotan los errores sin ocultarlos.\n\nNingún caso usa personas ni expedientes reales; todos son FICTICIOS. Las reglas procesales de cada audiencia se verifican en la fuente oficial al desarrollar la clase.",
  "conceptos_clave": [
   {
-   "titulo": "Igualdad sustantiva",
-   "texto": "No basta tratar a todos igual; a veces hay que tratar de modo distinto para corregir desventajas. Es como dar una rampa a quien no puede subir escaleras."
+   "titulo": "Clínica jurídica",
+   "texto": "Es un espacio de aprendizaje en que se trabaja sobre casos con supervisión. Es como el internado de un estudiante de medicina: se aplica lo aprendido con guía."
   },
   {
-   "titulo": "Categoría sospechosa",
-   "texto": "Es un criterio como el sexo o el origen que, si se usa para distinguir, exige una justificación muy fuerte. Ejemplo FICTICIO: una oferta de trabajo que pide un sexo sin motivo objetivo."
+   "titulo": "Expediente ficticio",
+   "texto": "Es el conjunto ordenado de escritos, pruebas y resoluciones de un caso inventado. Permite practicar sin dañar a nadie."
   },
   {
-   "titulo": "Discriminación indirecta",
-   "texto": "Ocurre cuando una regla neutral perjudica a un grupo sin razón. Se detecta por sus efectos."
+   "titulo": "Rúbrica",
+   "texto": "Es una tabla que describe qué se espera en cada nivel de desempeño. Hace objetiva la evaluación de una simulación."
   },
   {
-   "titulo": "Debida diligencia reforzada",
-   "texto": "El Estado debe prevenir, investigar y sancionar la violencia contra la mujer con especial cuidado."
+   "titulo": "Revisión del equipo contrario",
+   "texto": "Un grupo ataca el caso para encontrar sus debilidades antes del juicio. Ejemplo FICTICIO: el equipo contrario muestra que una prueba clave depende de un solo testigo."
   },
   {
-   "titulo": "Perspectiva de género",
-   "texto": "Es el método de analizar un caso preguntándose si hay estereotipos o desigualdades que afectan a las personas involucradas."
+   "titulo": "Árbol de decisión",
+   "texto": "Es un esquema que muestra opciones, probabilidades y costos. Ayuda a decidir si conviene conciliar, litigar o recurrir."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Confundir igualdad con trato idéntico.",
-   "correccion": "La igualdad sustantiva puede exigir medidas distintas."
+   "error": "Tomar la simulación como un ejercicio de actuación.",
+   "correccion": "Se evalúa el razonamiento y la técnica, no el dramatismo."
   },
   {
-   "error": "Creer que la violencia de género es solo física.",
-   "correccion": "Hay violencia psicológica, económica, sexual y simbólica, en distintos ámbitos."
+   "error": "Saltarse la entrevista y empezar por la demanda.",
+   "correccion": "Sin hechos bien levantados, la calificación jurídica será débil."
   },
   {
-   "error": "Pensar que la perspectiva de género favorece a una parte.",
-   "correccion": "Es un método de análisis que busca decidir sin estereotipos."
+   "error": "Preparar solo el escrito y no la prueba.",
+   "correccion": "El caso se gana con prueba pertinente y bien incorporada."
   },
   {
-   "error": "Mezclar acoso sexual con acoso laboral.",
-   "correccion": "Tienen elementos y consecuencias propios, aunque a veces se superponen."
+   "error": "Negociar sin conocer la mejor y la peor alternativa.",
+   "correccion": "Se estima el resultado probable en juicio antes de negociar."
   },
   {
-   "error": "Ignorar las medidas de protección en la violencia de pareja.",
-   "correccion": "Son herramientas urgentes con requisitos y procedimiento propios."
+   "error": "Ignorar los comentarios de los observadores.",
+   "correccion": "La retroalimentación es la parte central del aprendizaje."
   },
   {
-   "error": "Usar lenguaje inexacto sobre identidad de género.",
-   "correccion": "Se usan los términos jurídicos y respetuosos que la norma y la doctrina emplean."
+   "error": "Usar un caso real como material de práctica.",
+   "correccion": "Se trabaja solo con casos FICTICIOS y sin datos personales."
   }
  ],
  "al_terminar": [
-  "distinguirás igualdad formal y sustantiva y reconocerás discriminaciones directas e indirectas",
-  "aplicarás la perspectiva de género a un caso FICTICIO",
-  "explicarás los tratados sobre discriminación y violencia contra la mujer",
-  "identificarás los tipos de violencia de género y los ámbitos en que ocurren",
-  "describirás las medidas de protección y el tratamiento penal de ciertas conductas",
-  "explicarás el marco sobre acoso, derechos reproductivos y diversidad sexual",
-  "reconocerás la institucionalidad y las políticas de igualdad"
+  "conducirás una entrevista y levantarás los hechos de un caso",
+  "calificarás jurídicamente un conflicto y elegirás la vía procesal",
+  "armarás un expediente ficticio con escritos y prueba",
+  "participarás en una audiencia simulada con rol claro",
+  "evaluarás riesgos y propondrás una salida negociada",
+  "presentarás un informe al cliente con lenguaje claro",
+  "reflexionarás sobre tu desempeño con criterios objetivos"
  ],
- "como_estudiar": "Estudia en tres tramos: conceptos y sesgos, tratados y estándares, y violencia con sus respuestas jurídicas. En cada tramo, resuelve un caso FICTICIO preguntándote: ¿qué estereotipo puede aparecer, qué norma aplica y qué fuente verifico?\n\nEn el laboratorio adversarial revisa una argumentación de IA sobre discriminación y busca generalizaciones y errores. La evaluación aplicada pide analizar un caso de violencia en la pareja con medidas de protección. Al cierre, anota las normas que debes verificar por vigencia, sobre todo las que se reforman con frecuencia.",
+ "como_estudiar": "Avanza por rondas. En la primera, un caso simple de principio a fin. En la segunda, un caso más complejo con audiencia. En la tercera, una simulación de juicio con roles rotativos. Después de cada ronda, completa la rúbrica y escribe tres mejoras concretas.\n\nUsa el laboratorio adversarial para someter tu caso al equipo contrario y a una IA que intente refutarlo, verificando sus citas en la fuente. La evaluación aplicada es un mini proyecto con entrevista, escrito y simulación. Guarda todo en un portafolio, que será base del proyecto final.",
  "fuentes": [
   {
-   "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Texto vigente de normas sobre igualdad y violencia",
-   "url": "https://www.bcn.cl"
+   "nombre": "Poder Judicial",
+   "descripcion": "Modelos de audiencias y estadísticas",
+   "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos",
-   "descripcion": "Convención sobre discriminación de la mujer y comité",
-   "url": "https://www.ohchr.org"
-  },
-  {
-   "nombre": "Organización de los Estados Americanos",
-   "descripcion": "Convención de Belém do Pará y su seguimiento",
-   "url": "https://www.oas.org"
+   "nombre": "Defensoría Penal Pública",
+   "descripcion": "Práctica de defensa y audiencias penales",
+   "url": "https://www.dpp.cl"
   },
   {
    "nombre": "Ministerio Público",
-   "descripcion": "Atención a víctimas y persecución penal",
+   "descripcion": "Práctica de acusación e investigación",
    "url": "https://www.fiscaliadechile.cl"
   },
   {
-   "nombre": "Instituto Nacional de Derechos Humanos",
-   "descripcion": "Informes sobre derechos de las mujeres",
-   "url": "https://www.indh.cl"
+   "nombre": "Dirección del Trabajo",
+   "descripcion": "Procedimientos laborales previos y conciliación",
+   "url": "https://www.dt.gob.cl"
   },
   {
-   "nombre": "Ministerio de la Mujer y la Equidad de Género",
-   "descripcion": "Institucionalidad en materia de género y equidad.",
-   "url": "https://www.minmujeryeg.gob.cl"
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Textos vigentes de normas procesales",
+   "url": "https://www.bcn.cl"
   }
  ]
 }

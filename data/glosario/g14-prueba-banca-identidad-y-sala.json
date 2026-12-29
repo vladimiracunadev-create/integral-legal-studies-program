@@ -4,8 +4,8 @@
   "simple": "Hacerse pasar por otra persona para usar sus datos, cuentas o documentos, con el fin de obtener un beneficio o de perjudicarla.",
   "tecnica": "Conducta de utilizar la identidad ajena, física o digital, para engañar o defraudar. En Chile no hay un delito general con este nombre, pero existe el delito de usurpar el nombre de otro; el encuadre (usurpación de nombre, fraude informático o falsedad) depende de los hechos. La víctima puede denunciar y pedir reparar los efectos.",
   "modulos": [
-   43,
-   33
+   46,
+   36
   ]
  },
  {
@@ -13,8 +13,8 @@
   "simple": "Norma que protege los datos de las cuentas y operaciones de una persona frente a terceros.",
   "tecnica": "Regla de confidencialidad sobre depósitos y demás operaciones bancarias (el régimen distingue secreto y reserva según el tipo de operación: a verificar). Admite excepciones, como el requerimiento de la autoridad competente. Alcance y procedimiento de levantamiento: a verificar en la norma vigente.",
   "modulos": [
-   42,
-   55
+   45,
+   59
   ]
  },
  {
@@ -22,8 +22,8 @@
   "simple": "Autorización de la autoridad competente, por ejemplo un juez, para que un banco entregue datos protegidos de cuentas en una investigación.",
   "tecnica": "Resolución que permite acceder a información bancaria protegida en una investigación. Quién la ordena y bajo qué requisitos: a verificar en la norma vigente.",
   "modulos": [
-   42,
-   55
+   45,
+   59
   ]
  },
  {
@@ -31,8 +31,8 @@
   "simple": "Seguimiento del camino que sigue el dinero entre cuentas para saber de dónde viene y a dónde fue.",
   "tecnica": "Técnica de investigación que reconstruye movimientos de dinero, transferencias y cuentas intermedias, con el fin de identificar al beneficiario final y los bienes.",
   "modulos": [
-   42,
-   54
+   45,
+   58
   ]
  },
  {
@@ -40,8 +40,8 @@
   "simple": "Imágenes, videos o grabaciones que se presentan para acreditar un hecho, como el registro de una cámara de seguridad.",
   "tecnica": "Prueba consistente en imágenes, fotografías, videos o grabaciones. Para que tenga valor conviene poder acreditar su origen, su integridad y su cadena de custodia, y puede ser cuestionada por edición o manipulación.",
   "modulos": [
-   38,
-   43
+   41,
+   46
   ]
  },
  {
@@ -49,8 +49,8 @@
   "simple": "Datos que acompañan a un archivo y dicen cuándo, cómo y con qué se creó.",
   "tecnica": "Información asociada a un archivo digital, como fecha, dispositivo o ubicación. Sirve para evaluar autenticidad, pero puede ser alterada, por lo que se contrasta con otras fuentes.",
   "modulos": [
-   43,
-   38
+   46,
+   41
   ]
  },
  {
@@ -58,7 +58,7 @@
   "simple": "Método para ver cómo se relacionan personas, cuentas, teléfonos o lugares dentro de una investigación.",
   "tecnica": "Técnica que cruza datos para representar relaciones entre personas y hechos, normalmente con software. Su uso debe respetar los límites legales de obtención y tratamiento de datos.",
   "modulos": [
-   43
+   46
   ]
  },
  {
@@ -66,8 +66,8 @@
   "simple": "Obligación de cuidar bien a un animal de compañía y evitar que dañe a otros.",
   "tecnica": "Conjunto de deberes del dueño o tenedor de un animal de compañía, con infracciones y multas en caso de incumplirlos. Se distingue de la responsabilidad civil por el daño que cause el animal.",
   "modulos": [
-   58,
-   22
+   62,
+   24
   ]
  },
  {
@@ -75,8 +75,8 @@
   "simple": "Causar sufrimiento o daño innecesario a un animal.",
   "tecnica": "Conducta que constituye un delito específico, con pena de presidio y multa, y puede acarrear la inhabilidad de por vida para tener animales; según el caso también puede haber infracción administrativa.",
   "modulos": [
-   33,
-   58
+   36,
+   62
   ]
  },
  {
@@ -84,7 +84,7 @@
   "simple": "Pago que reciben algunas personas, como trabajadores o pensionados, por cada persona a su cargo.",
   "tecnica": "Prestación familiar vinculada a las cargas de un trabajador o beneficiario, con requisitos y tramos. Montos y vigencia: a verificar.",
   "modulos": [
-   88
+   92
   ]
  },
  {
@@ -92,7 +92,7 @@
   "simple": "Ayuda en dinero del Estado para familias de bajos ingresos con hijos u otras personas a cargo.",
   "tecnica": "Beneficio monetario estatal para familias que cumplen requisitos socioeconómicos. Requisitos, montos y reclamación: a verificar en la norma vigente.",
   "modulos": [
-   88
+   92
   ]
  },
  {
@@ -100,8 +100,8 @@
   "simple": "Copiar los datos de una tarjeta para usarla sin que su dueño lo sepa.",
   "tecnica": "Modalidad de fraude que consiste en copiar la información de una tarjeta de pago para realizar operaciones no autorizadas. Una ley limita la responsabilidad del usuario si avisa al emisor y reclama dentro de plazo; para la restitución se exige denuncia penal. Plazos y montos: a verificar en la norma vigente.",
   "modulos": [
-   43,
-   55
+   46,
+   59
   ]
  },
  {
@@ -109,8 +109,8 @@
   "simple": "Impedir que un testigo hable con otros testigos o se entere de lo que pasa en la audiencia antes de declarar.",
   "tecnica": "Medida para que el testigo declare con sus propios recuerdos y no influido por otros. No se confunde con la incomunicación de un detenido o imputado. En declaraciones remotas exige controles adicionales: cómo se aseguran y certifican, a verificar.",
   "modulos": [
-   80,
-   75
+   84,
+   79
   ]
  },
  {
@@ -118,7 +118,7 @@
   "simple": "Imágenes, esquemas o planos que se usan en una audiencia para explicar mejor lo que se dice.",
   "tecnica": "Material gráfico exhibido durante una intervención para facilitar la comprensión. Su uso está sujeto a las reglas de incorporación de prueba y a posibles objeciones.",
   "modulos": [
-   75
+   79
   ]
  },
  {
@@ -126,8 +126,8 @@
   "simple": "Audiencia en que uno o más participantes intervienen por videoconferencia.",
   "tecnica": "Audiencia realizada total o parcialmente por medios telemáticos. Requisitos, identificación de los intervinientes y registro: a verificar en la norma y en cada tribunal.",
   "modulos": [
-   80,
-   75
+   84,
+   79
   ]
  }
 ]

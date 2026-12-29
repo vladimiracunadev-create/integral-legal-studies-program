@@ -3,9 +3,9 @@
 
 # 🤲 Organizaciones sin fines de lucro
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -61,29 +61,29 @@ El programa **no** te habilita ni sustituye la asesoría de un abogado con títu
 
 ## 🗺️ Tu ruta en el programa
 
-**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 78 — Ética y deontología profesional](../curriculum/modulos/modulo-78.md). Hazlos primero; el resto se apoya en ellos.
+**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 82 — Ética y deontología profesional](../curriculum/modulos/modulo-82.md). Hazlos primero; el resto se apoya en ellos.
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 13 — Orgánica del Estado: poderes, Congreso y proceso legislativo**](../curriculum/modulos/modulo-13.md) (clases 13-01 a 13-24). Ubica el funcionamiento del Estado con el que estas organizaciones se relacionan.
-   Clases clave: [13-01 · Separación de funciones y órganos del Estado](../curriculum/modulos/modulo-13.md), [13-04 · Potestad reglamentaria y decretos](../curriculum/modulos/modulo-13.md), [13-11 · Ley de Presupuestos y administración financiera del Estado](../curriculum/modulos/modulo-13.md)
-2. 📚 [**Módulo 16 — Contratación pública, municipalidades, probidad y Contraloría**](../curriculum/modulos/modulo-16.md) (clases 16-01 a 16-22). Aporta probidad, contratación pública y control de fondos.
-   Clases clave: [16-12 · Principio de probidad administrativa](../curriculum/modulos/modulo-16.md), [16-14 · Conflictos de intereses y declaraciones de patrimonio](../curriculum/modulos/modulo-16.md), [16-15 · Contraloría General de la República](../curriculum/modulos/modulo-16.md)
-3. 📚 [**Módulo 18 — Personas y bienes**](../curriculum/modulos/modulo-18.md) (clases 18-01 a 18-19). Define corporaciones y fundaciones, base del rol.
-   Clases clave: [18-10 · Personas jurídicas: concepto, clases y constitución](../curriculum/modulos/modulo-18.md), [18-11 · Corporaciones y fundaciones](../curriculum/modulos/modulo-18.md), [18-08 · Capacidad de goce y capacidad de ejercicio](../curriculum/modulos/modulo-18.md)
-4. 📚 [**Módulo 48 — Sociedades y gobierno corporativo**](../curriculum/modulos/modulo-48.md) (clases 48-01 a 48-26). Cubre gobierno corporativo, cooperativas y organizaciones de la economía social.
-   Clases clave: [48-16 · Cooperativas y otras organizaciones de la economía social](../curriculum/modulos/modulo-48.md), [48-11 · Directorio: deberes, responsabilidad y comités](../curriculum/modulos/modulo-48.md), [48-19 · Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica](../curriculum/modulos/modulo-48.md)
-5. 📚 [**Módulo 89 — Fundaciones, corporaciones y organizaciones sin fines de lucro**](../curriculum/modulos/modulo-89.md) (clases 89-01 a 89-13). Es el módulo propio del rol: constitución, gobierno, donaciones y cumplimiento.
-   Clases clave: [89-02 · Constitución, estatutos y otorgamiento de personalidad jurídica](../curriculum/modulos/modulo-89.md), [89-04 · Gobierno interno: asambleas, directorio y responsabilidad de directores](../curriculum/modulos/modulo-89.md), [89-07 · Donaciones, beneficios tributarios y fines de interés público](../curriculum/modulos/modulo-89.md), [89-10 · Cumplimiento, transparencia y prevención de lavado en el tercer sector](../curriculum/modulos/modulo-89.md)
+1. 📚 [**Módulo 14 — Orgánica del Estado: poderes, Congreso y proceso legislativo**](../curriculum/modulos/modulo-14.md) (clases 14-01 a 14-25). Ubica el funcionamiento del Estado con el que estas organizaciones se relacionan.
+   Clases clave: [14-01 · Separación de funciones y órganos del Estado](../curriculum/modulos/modulo-14.md), [14-04 · Potestad reglamentaria y decretos](../curriculum/modulos/modulo-14.md), [14-11 · Ley de Presupuestos y administración financiera del Estado](../curriculum/modulos/modulo-14.md)
+2. 📚 [**Módulo 17 — Contratación pública, municipalidades, probidad y Contraloría**](../curriculum/modulos/modulo-17.md) (clases 17-01 a 17-22). Aporta probidad, contratación pública y control de fondos.
+   Clases clave: [17-12 · Principio de probidad administrativa](../curriculum/modulos/modulo-17.md), [17-14 · Conflictos de intereses y declaraciones de patrimonio](../curriculum/modulos/modulo-17.md), [17-15 · Contraloría General de la República](../curriculum/modulos/modulo-17.md)
+3. 📚 [**Módulo 20 — Personas y bienes**](../curriculum/modulos/modulo-20.md) (clases 20-01 a 20-19). Define corporaciones y fundaciones, base del rol.
+   Clases clave: [20-10 · Personas jurídicas: concepto, clases y constitución](../curriculum/modulos/modulo-20.md), [20-11 · Corporaciones y fundaciones](../curriculum/modulos/modulo-20.md), [20-08 · Capacidad de goce y capacidad de ejercicio](../curriculum/modulos/modulo-20.md)
+4. 📚 [**Módulo 52 — Sociedades y gobierno corporativo**](../curriculum/modulos/modulo-52.md) (clases 52-01 a 52-26). Cubre gobierno corporativo, cooperativas y organizaciones de la economía social.
+   Clases clave: [52-16 · Cooperativas y otras organizaciones de la economía social](../curriculum/modulos/modulo-52.md), [52-11 · Directorio: deberes, responsabilidad y comités](../curriculum/modulos/modulo-52.md), [52-19 · Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica](../curriculum/modulos/modulo-52.md)
+5. 📚 [**Módulo 93 — Fundaciones, corporaciones y organizaciones sin fines de lucro**](../curriculum/modulos/modulo-93.md) (clases 93-01 a 93-13). Es el módulo propio del rol: constitución, gobierno, donaciones y cumplimiento.
+   Clases clave: [93-02 · Constitución, estatutos y otorgamiento de personalidad jurídica](../curriculum/modulos/modulo-93.md), [93-04 · Gobierno interno: asambleas, directorio y responsabilidad de directores](../curriculum/modulos/modulo-93.md), [93-07 · Donaciones, beneficios tributarios y fines de interés público](../curriculum/modulos/modulo-93.md), [93-10 · Cumplimiento, transparencia y prevención de lavado en el tercer sector](../curriculum/modulos/modulo-93.md)
 
 ### Ampliación
 
-- [Módulo 11 — Derechos fundamentales y garantías constitucionales](../curriculum/modulos/modulo-11.md): derechos de asociación y reunión.
-- [Módulo 19 — Acto jurídico](../curriculum/modulos/modulo-19.md): acto jurídico: validez de convenios y actas.
-- [Módulo 21 — Contratos civiles](../curriculum/modulos/modulo-21.md): contratos civiles para convenios y donaciones.
-- [Módulo 45 — Derecho del trabajo individual](../curriculum/modulos/modulo-45.md): trabajo y voluntariado en las organizaciones.
-- [Módulo 17 — Transparencia, datos personales y gobierno abierto](../curriculum/modulos/modulo-17.md): transparencia y datos personales de beneficiarios.
-- [Módulo 79 — Gestión de estudio, clientes y legal operations](../curriculum/modulos/modulo-79.md): gestión de estudio y legal operations.
+- [Módulo 12 — Derechos fundamentales y garantías constitucionales](../curriculum/modulos/modulo-12.md): derechos de asociación y reunión.
+- [Módulo 21 — Acto jurídico](../curriculum/modulos/modulo-21.md): acto jurídico: validez de convenios y actas.
+- [Módulo 23 — Contratos civiles](../curriculum/modulos/modulo-23.md): contratos civiles para convenios y donaciones.
+- [Módulo 48 — Derecho del trabajo individual](../curriculum/modulos/modulo-48.md): trabajo y voluntariado en las organizaciones.
+- [Módulo 18 — Transparencia, datos personales y gobierno abierto](../curriculum/modulos/modulo-18.md): transparencia y datos personales de beneficiarios.
+- [Módulo 83 — Gestión de estudio, clientes y legal operations](../curriculum/modulos/modulo-83.md): gestión de estudio y legal operations.
 
 ### Práctica
 
@@ -116,15 +116,15 @@ El programa no habilita, no certifica ni reemplaza el título o la acreditación
 ## ❌ Mitos
 
 - **Mito: «Sin fines de lucro significa sin reglas.»** Hay régimen de constitución, gobierno y control.
-- **Mito: «Una fundación es una corporación con otro nombre.»** Son figuras distintas; estudia el módulo 18.
+- **Mito: «Una fundación es una corporación con otro nombre.»** Son figuras distintas; estudia el módulo 20.
 - **Mito: «Los directores no responden por ser voluntarios.»** Tienen deberes y pueden responder; verifica en la norma vigente.
 - **Mito: «Donar siempre da un beneficio.»** Depende de requisitos que se verifican en la fuente oficial.
 
 ## 🚀 Siguientes pasos
 
-1. Haz la base común: módulos 01, 08, 09 y 78.
-2. Estudia el módulo 89 y dibuja el ciclo de vida de una organización.
-3. Lee el módulo 18 y distingue corporación y fundación.
+1. Haz la base común: módulos 01, 08, 09 y 82.
+2. Estudia el módulo 93 y dibuja el ciclo de vida de una organización.
+3. Lee el módulo 20 y distingue corporación y fundación.
 4. Redacta estatutos FICTICIOS con el laboratorio 13.
 5. Revísalos con el [Revisor de escritos](../agents/revisor-de-escritos.md).
 6. Entrega la evidencia y contrástala con la rúbrica.

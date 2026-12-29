@@ -1,95 +1,95 @@
 {
- "de_que_trata": "Este módulo reúne cuatro áreas donde el Derecho debe cuidar que nadie quede fuera: la educación, las personas con discapacidad, las personas mayores y las personas migrantes. Comienza con el derecho a la educación y la libertad de enseñanza, la ley general y el sistema de aseguramiento de la calidad, la educación superior con su acreditación y financiamiento, la convivencia escolar, la inclusión y los derechos de estudiantes, las distintas modalidades del sistema escolar y el financiamiento.\n\nLa segunda parte aborda la discapacidad: la Convención sobre los Derechos de las Personas con Discapacidad, la ley de inclusión y la capacidad jurídica, la accesibilidad universal y la no discriminación. Distingue el estándar de la Convención, que propone reconocer la capacidad de todas las personas con los apoyos necesarios, de lo que dice hoy el derecho interno chileno, que se verifica en la fuente oficial al desarrollar la clase.\n\nLa tercera parte trata de las personas mayores: su protección jurídica, el maltrato, los cuidados y la planificación anticipada de la vejez, donde el mandato de salvaguarda se estudia señalando si es una figura vigente en Chile, de derecho comparado o de proyecto (PENDIENTE DE VERIFICAR). Y de la migración: ley de migración y extranjería, ingreso, residencia y expulsión, refugio y protección complementaria, derechos de las personas migrantes, debido proceso en procedimientos migratorios y audiencias, con una comparación con el immigration court.\n\nSe usan casos FICTICIOS como un estudiante con una barrera de acceso, una persona mayor que quiere dejar dicho quién decidirá por ella y una familia que solicita residencia.",
- "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Contratación pública, municipalidades, probidad y Contraloría, porque los derechos sociales se ejercen frente a organismos públicos y mediante procedimientos administrativos. Las superintendencias, el servicio de migraciones y los establecimientos educacionales son parte de esa organización.\n\nSe vincula con Derechos fundamentales y garantías constitucionales y con los módulos de Derechos humanos, por los estándares de igualdad y no discriminación. También con Salud, farmacia, bioética y responsabilidad médica; con Género, no discriminación y violencia contra las mujeres; con Infancia, adolescencia y violencia intrafamiliar; y con Pueblos indígenas y derecho. Con Derecho de familia y Sucesiones se cruzan la capacidad jurídica y los cuidados.\n\nAl cerrarlo, quien estudia puede tomar un derecho social, como la educación o la residencia, y seguirlo hasta el organismo, el procedimiento y el reclamo donde se hace efectivo.",
- "antes_de_empezar": "No se requiere formación en educación ni en trabajo social. Sí se pide un enfoque de derechos: hablar con respeto de las personas, evitar etiquetas y recordar que los apoyos se diseñan junto con quienes los necesitan.\n\nUna forma de ordenarse: para cada grupo, escribe tres líneas, la barrera que enfrenta, el derecho que la contrarresta y el organismo que responde. Las reglas migratorias, de educación superior y de capacidad jurídica cambian con las reformas; se verifican en la norma vigente y en los sitios oficiales de la Superintendencia de Educación y del Servicio Nacional de Migraciones. Los casos son FICTICIOS.",
+ "de_que_trata": "Este módulo explica cómo el Derecho protege el medio ambiente y cómo decide qué proyectos pueden construirse. Parte por la Constitución y el derecho a vivir en un medio ambiente libre de contaminación, y por los principios que guían la materia: prevención, precaución y quien contamina paga. Luego presenta la ley de bases del medio ambiente y la institucionalidad: el Ministerio, el Servicio de Evaluación Ambiental y la Superintendencia del Medio Ambiente.\n\nLa segunda parte sigue la vida de un proyecto. Un proyecto FICTICIO, como una planta industrial, ingresa al Sistema de Evaluación de Impacto Ambiental con una declaración o un estudio, pasa por participación ciudadana y, si corresponde, consulta indígena, y termina con una resolución de calificación ambiental y sus recursos. Se suman las normas de calidad y de emisión y los planes de prevención y de descontaminación.\n\nLa tercera parte trata de control y reparación: fiscalización y sanción, programas de cumplimiento, autodenuncia, responsabilidad por daño ambiental y acción de reparación, y los Tribunales Ambientales con sus audiencias y alegatos. Se amplía a biodiversidad, áreas protegidas, recursos forestales, cambio climático, residuos y responsabilidad extendida del productor, y, como tema vecino, a los deberes sobre mascotas y animales de compañía, que se estudian por su lógica de deber, sanción y responsabilidad civil.\n\nEl lector aprende a seguir un proyecto de principio a fin y a distinguir qué autoridad decide cada cosa.",
+ "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y responsabilidad del Estado, y Contratación pública, municipalidades, probidad y Contraloría. El Derecho ambiental es en buena parte derecho administrativo: permisos, fiscalización, sanciones y recursos contra actos de la autoridad. Sin esa base, la evaluación ambiental parece un trámite aislado.\n\nEs la puerta del Bloque F. De él dependen Aguas, minería y energía, que opera bajo el marco ambiental, y Urbanismo, construcción e inmobiliario, que comparte la lógica de permisos y planificación territorial. También se conecta con Pueblos indígenas y derecho, por la consulta indígena; con Pesca, acuicultura, recursos forestales y del mar; y con Emergencias, catástrofes y protección civil, por la gestión del riesgo.\n\nSu idea más útil para el resto del bloque es el esquema permiso previo, fiscalización, sanción y reclamo, que reaparece en cada sector.",
+ "antes_de_empezar": "Conviene recordar cómo se estructuran los actos administrativos y qué es un recurso administrativo. No se necesita formación científica: los conceptos técnicos, como contaminante o emisión, se explican al paso. Es útil dibujar la línea de tiempo de un proyecto con cada organismo que interviene.\n\nUn hábito que rinde: ante cada instrumento ambiental, anota quién lo dicta, a quién obliga y quién fiscaliza. Las normas y los umbrales concretos se verifican en los sitios oficiales del Servicio de Evaluación Ambiental y de la Superintendencia del Medio Ambiente. Los casos son FICTICIOS, sin datos de proyectos reales.",
  "conceptos_clave": [
   {
-   "titulo": "Derecho a la educación y libertad de enseñanza",
-   "texto": "Conviven dos ideas: el Estado debe asegurar educación de calidad y las familias y los establecimientos tienen libertad para elegir y ofrecer proyectos educativos. El Derecho busca el equilibrio."
+   "titulo": "Principios ambientales",
+   "texto": "Prevención actúa cuando el riesgo es conocido; precaución, cuando hay duda científica seria sobre un daño grave; contaminador pagador, cuando alguien debe asumir el costo del daño que causa. Son como tres lámparas que se encienden según lo que se sabe del riesgo."
   },
   {
-   "titulo": "Modelo social de la discapacidad",
-   "texto": "La discapacidad no está solo en la persona, sino en las barreras del entorno. Una escalera sin rampa FICTICIA es una barrera: eliminarla garantiza el ejercicio de un derecho."
+   "titulo": "Evaluación de impacto ambiental",
+   "texto": "Es el procedimiento que revisa un proyecto antes de que se ejecute. Una declaración basta si no hay efectos significativos; si los hay, se exige un estudio más profundo con medidas de mitigación, reparación o compensación."
   },
   {
-   "titulo": "Capacidad jurídica y apoyos",
-   "texto": "Según el estándar de la Convención, toda persona tiene capacidad para ejercer sus derechos y algunas necesitan apoyos para decidir; la idea es acompañar la voluntad en vez de sustituirla. Cuánto se ha acercado el derecho interno chileno a ese estándar se verifica en la fuente oficial al desarrollar la clase: aquí se distinguen siempre ambos planos."
+   "titulo": "Participación ciudadana y consulta indígena",
+   "texto": "Las comunidades pueden opinar y las observaciones deben ser consideradas. La consulta indígena es un proceso especial cuando un proyecto afecta directamente a pueblos indígenas."
   },
   {
-   "titulo": "Mandato de salvaguarda",
-   "texto": "Es el nombre que da el temario a la planificación anticipada de los cuidados: que una persona, mientras puede decidir, deje dicho quién y cómo decidirá por ella si algún día no puede. Si esta figura existe como tal en Chile, o es derecho comparado o un proyecto, queda PENDIENTE DE VERIFICAR en la fuente oficial al desarrollar la clase."
+   "titulo": "Fiscalización y programa de cumplimiento",
+   "texto": "La Superintendencia vigila el cumplimiento de las condiciones. Ante una infracción, una empresa FICTICIA puede proponer un programa de cumplimiento para corregir el problema en lugar de enfrentar de inmediato una sanción."
   },
   {
-   "titulo": "Debido proceso migratorio",
-   "texto": "Las personas migrantes tienen derecho a ser oídas, a defenderse y a reclamar decisiones. Una expulsión, por ejemplo, debe respetar garantías y puede ser revisada judicialmente."
+   "titulo": "Daño ambiental",
+   "texto": "Es la pérdida o disminución significativa del medio ambiente. Quien lo causa por culpa o dolo debe repararlo. Los Tribunales Ambientales conocen estas demandas y otras reclamaciones contra actos de la autoridad."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que la libertad de enseñanza significa ausencia de regulación.",
-   "correccion": "Los establecimientos están sujetos a estándares de calidad y supervisión."
+   "error": "Creer que todo proyecto necesita un estudio de impacto ambiental.",
+   "correccion": "Solo ciertos proyectos ingresan al sistema y la vía depende de sus efectos."
   },
   {
-   "error": "Pensar que discapacidad equivale a incapacidad jurídica.",
-   "correccion": "Según el estándar de la Convención, la regla es la capacidad, con apoyos cuando se necesitan; cuánto lo recoge el derecho interno se verifica en la fuente oficial."
+   "error": "Pensar que la Superintendencia aprueba los proyectos.",
+   "correccion": "La aprobación corresponde a la autoridad de evaluación; la Superintendencia fiscaliza y sanciona."
   },
   {
-   "error": "Confundir refugio con visa de residencia común.",
-   "correccion": "Tienen fundamentos y procedimientos distintos."
+   "error": "Confundir daño ambiental con cualquier contaminación.",
+   "correccion": "El daño ambiental tiene un concepto legal específico."
   },
   {
-   "error": "Suponer que una persona mayor pierde derechos con la edad.",
-   "correccion": "Conserva sus derechos y puede requerir protección ante abusos."
+   "error": "Suponer que la participación ciudadana es solo informativa.",
+   "correccion": "Debe responderse y puede influir en la resolución."
   },
   {
-   "error": "Creer que la expulsión no admite reclamo.",
-   "correccion": "Existen vías de reclamo y garantías de debido proceso."
+   "error": "Olvidar la dimensión climática y de residuos.",
+   "correccion": "El Derecho ambiental incluye cambio climático y responsabilidad extendida del productor."
   },
   {
-   "error": "Olvidar el financiamiento de la educación.",
-   "correccion": "Subvenciones, gratuidad y créditos condicionan el acceso y se regulan."
+   "error": "Creer que los deberes sobre mascotas son parte de la evaluación de proyectos.",
+   "correccion": "Son un tema vecino, regulado por deberes del tenedor y responsabilidad civil; se estudia en este módulo por su estructura de deber, sanción y reparación y no porque pertenezca al sistema de evaluación."
   }
  ],
  "al_terminar": [
-  "Podrás explicar el derecho a la educación y su equilibrio con la libertad de enseñanza.",
-  "Podrás describir el sistema escolar y de educación superior y los organismos de supervisión.",
-  "Podrás aplicar el modelo de derechos de la discapacidad y la accesibilidad a un caso FICTICIO.",
-  "Podrás distinguir el estándar de la Convención sobre capacidad jurídica de lo que establece el derecho interno, y explicar la planificación anticipada de los cuidados (el mandato de salvaguarda se verifica en la fuente oficial).",
-  "Podrás reconocer formas de maltrato hacia personas mayores y los canales de protección.",
-  "Podrás distinguir residencia, refugio y protección complementaria.",
-  "Podrás analizar garantías de debido proceso en un procedimiento migratorio."
+  "Podrás explicar el derecho a un medio ambiente libre de contaminación y los principios ambientales.",
+  "Podrás identificar los organismos ambientales y qué decide cada uno.",
+  "Podrás seguir un proyecto FICTICIO por el Sistema de Evaluación de Impacto Ambiental.",
+  "Podrás explicar el rol de la participación ciudadana y de la consulta indígena.",
+  "Podrás distinguir normas de calidad, normas de emisión y planes de descontaminación.",
+  "Podrás describir fiscalización, programa de cumplimiento y sanciones.",
+  "Podrás explicar la acción de reparación del daño ambiental y la competencia de los Tribunales Ambientales."
  ],
- "como_estudiar": "Estudia por grupo: educación, discapacidad, personas mayores y migración. En cada uno, completa una tabla con barrera, derecho, organismo y vía de reclamo. Con un caso FICTICIO, como una familia migrante con un hijo con discapacidad, une las tablas y descubre dónde se cruzan los regímenes.\n\nEn el laboratorio adversarial reescribe una descripción llena de lenguaje estigmatizante hacia personas con discapacidad, mayores o migrantes, y revisa una regla migratoria pensando en cuánto pudo cambiar con las reformas. Una IA puede reproducir sesgos al describir a estos grupos y no es fuente. Cierra con la evaluación aplicada y la integración, verificando cada requisito en la fuente oficial.",
+ "como_estudiar": "Estudia por etapas: marco y principios, evaluación de proyectos, normas e instrumentos, fiscalización y responsabilidad, tribunales. Para cada etapa arma un diagrama de «quién, qué decide, qué recurso existe». Con un caso FICTICIO de una planta, recorre todo el camino, desde la declaración de impacto hasta una eventual demanda.\n\nEn el laboratorio adversarial se mezclan las atribuciones: un caso FICTICIO le asigna a la Superintendencia una decisión que corresponde al organismo que evalúa, y tu tarea es corregirlo y citar la fuente oficial. Luego resuelve la evaluación aplicada y la integración recorriendo el camino completo de la planta FICTICIA, y no uses una IA para fijar umbrales o plazos: nunca es fuente.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente de las normas de educación, discapacidad, personas mayores y migración. Sirve para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente de las normas ambientales, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Superintendencia de Educación",
-   "descripcion": "Fiscaliza establecimientos de educación escolar y atiende reclamos de comunidades escolares. La educación superior (acreditación y su superintendencia) tiene otros organismos, que se verifican al desarrollar la clase.",
-   "url": "https://www.supereduc.cl"
+   "nombre": "Servicio de Evaluación Ambiental",
+   "descripcion": "Sistema de evaluación y guías de procedimiento.",
+   "url": "https://www.sea.gob.cl"
   },
   {
-   "nombre": "Servicio Nacional de Migraciones",
-   "descripcion": "Residencia, visas, refugio y procedimientos migratorios.",
-   "url": "https://serviciomigraciones.cl"
+   "nombre": "Superintendencia del Medio Ambiente",
+   "descripcion": "Fiscalización, sanciones y programas de cumplimiento.",
+   "url": "https://portal.sma.gob.cl"
   },
   {
-   "nombre": "Instituto Nacional de Derechos Humanos",
-   "descripcion": "Informes y estándares de derechos humanos sobre discapacidad, personas mayores y migrantes.",
-   "url": "https://www.indh.cl"
+   "nombre": "Consejo de Defensa del Estado",
+   "descripcion": "Representación del Estado en acciones por daño ambiental; su alcance se verifica en la fuente oficial.",
+   "url": "https://www.cde.cl"
   },
   {
-   "nombre": "Defensoría de la Niñez",
-   "descripcion": "Derechos de niños, niñas y adolescentes en la escuela y en el sistema de educación.",
-   "url": "https://www.defensorianinez.cl"
+   "nombre": "Contraloría General de la República",
+   "descripcion": "Control de legalidad de actos administrativos.",
+   "url": "https://www.contraloria.cl"
   },
   {
-   "nombre": "Ministerio de Educación",
-   "descripcion": "Portada del ministerio de educación; punto de partida para educación superior e inclusión.",
-   "url": "https://www.mineduc.cl"
+   "nombre": "Conaf",
+   "descripcion": "Bosques y áreas protegidas: dónde mirar para los temas forestales y de conservación del módulo.",
+   "url": "https://www.conaf.cl"
   }
  ]
 }

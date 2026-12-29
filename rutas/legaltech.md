@@ -3,9 +3,9 @@
 
 # 💻 LegalTech e IA
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -61,30 +61,30 @@ El programa **no** te enseña a programar ni a construir sistemas, y no sustituy
 
 ## 🗺️ Tu ruta en el programa
 
-**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 78 — Ética y deontología profesional](../curriculum/modulos/modulo-78.md). Hazlos primero; el resto se apoya en ellos.
+**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 82 — Ética y deontología profesional](../curriculum/modulos/modulo-82.md). Hazlos primero; el resto se apoya en ellos.
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 17 — Transparencia, datos personales y gobierno abierto**](../curriculum/modulos/modulo-17.md) (clases 17-01 a 17-14). Fija los límites de datos personales y de transparencia en cualquier sistema.
-   Clases clave: [17-05 · Derecho a la protección de datos personales](../curriculum/modulos/modulo-17.md), [17-06 · Principios y derechos del titular de datos](../curriculum/modulos/modulo-17.md), [17-07 · Agencia de protección de datos y sanciones](../curriculum/modulos/modulo-17.md)
-2. 📚 [**Módulo 43 — Ciberdelitos, OSINT y forensia digital**](../curriculum/modulos/modulo-43.md) (clases 43-01 a 43-24). Cubre delitos informáticos, evidencia digital y forensia: la contracara de la tecnología.
-   Clases clave: [43-02 · Normativa chilena sobre delitos informáticos](../curriculum/modulos/modulo-43.md), [43-09 · Evidencia digital y su admisibilidad](../curriculum/modulos/modulo-43.md), [43-10 · Forensia digital: adquisición y preservación](../curriculum/modulos/modulo-43.md)
-3. 📚 [**Módulo 64 — Telecomunicaciones, medios, publicidad y plataformas**](../curriculum/modulos/modulo-64.md) (clases 64-01 a 64-24). Ordena plataformas, comercio electrónico y regulación de servicios digitales.
-   Clases clave: [64-09 · Comercio electrónico y contratación a distancia](../curriculum/modulos/modulo-64.md), [64-10 · Responsabilidad de plataformas e intermediarios digitales](../curriculum/modulos/modulo-64.md), [64-12 · Inteligencia artificial y regulación de servicios digitales: comparación internacional](../curriculum/modulos/modulo-64.md)
-4. 📚 [**Módulo 80 — Administración de tribunales, diseño de cortes y Oficina Judicial Virtual**](../curriculum/modulos/modulo-80.md) (clases 80-01 a 80-16). Muestra cómo la justicia se digitaliza: tramitación, notificación y audiencias remotas.
-   Clases clave: [80-07 · Tramitación electrónica de causas](../curriculum/modulos/modulo-80.md), [80-08 · Oficina Judicial Virtual y sus funcionalidades](../curriculum/modulos/modulo-80.md), [80-10 · Audiencias remotas y justicia digital](../curriculum/modulos/modulo-80.md)
-5. 📚 [**Módulo 81 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica**](../curriculum/modulos/modulo-81.md) (clases 81-01 a 81-33). Es el módulo propio del rol: IA, alucinaciones, sesgos, ciberseguridad y blockchain.
-   Clases clave: [81-06 · Modelos de lenguaje en el trabajo jurídico](../curriculum/modulos/modulo-81.md), [81-07 · Alucinaciones de la IA y citas inexistentes](../curriculum/modulos/modulo-81.md), [81-13 · Ciberseguridad y protección de la información del cliente](../curriculum/modulos/modulo-81.md), [81-16 · Deepfakes y pruebas manipuladas](../curriculum/modulos/modulo-81.md)
+1. 📚 [**Módulo 18 — Transparencia, datos personales y gobierno abierto**](../curriculum/modulos/modulo-18.md) (clases 18-01 a 18-14). Fija los límites de datos personales y de transparencia en cualquier sistema.
+   Clases clave: [18-05 · Derecho a la protección de datos personales](../curriculum/modulos/modulo-18.md), [18-06 · Principios y derechos del titular de datos](../curriculum/modulos/modulo-18.md), [18-07 · Agencia de protección de datos y sanciones](../curriculum/modulos/modulo-18.md)
+2. 📚 [**Módulo 46 — Ciberdelitos, OSINT y forensia digital**](../curriculum/modulos/modulo-46.md) (clases 46-01 a 46-24). Cubre delitos informáticos, evidencia digital y forensia: la contracara de la tecnología.
+   Clases clave: [46-02 · Normativa chilena sobre delitos informáticos](../curriculum/modulos/modulo-46.md), [46-09 · Evidencia digital y su admisibilidad](../curriculum/modulos/modulo-46.md), [46-10 · Forensia digital: adquisición y preservación](../curriculum/modulos/modulo-46.md)
+3. 📚 [**Módulo 68 — Telecomunicaciones, medios, publicidad y plataformas**](../curriculum/modulos/modulo-68.md) (clases 68-01 a 68-24). Ordena plataformas, comercio electrónico y regulación de servicios digitales.
+   Clases clave: [68-09 · Comercio electrónico y contratación a distancia](../curriculum/modulos/modulo-68.md), [68-10 · Responsabilidad de plataformas e intermediarios digitales](../curriculum/modulos/modulo-68.md), [68-12 · Inteligencia artificial y regulación de servicios digitales: comparación internacional](../curriculum/modulos/modulo-68.md)
+4. 📚 [**Módulo 84 — Administración de tribunales, diseño de cortes y Oficina Judicial Virtual**](../curriculum/modulos/modulo-84.md) (clases 84-01 a 84-16). Muestra cómo la justicia se digitaliza: tramitación, notificación y audiencias remotas.
+   Clases clave: [84-07 · Tramitación electrónica de causas](../curriculum/modulos/modulo-84.md), [84-08 · Oficina Judicial Virtual y sus funcionalidades](../curriculum/modulos/modulo-84.md), [84-10 · Audiencias remotas y justicia digital](../curriculum/modulos/modulo-84.md)
+5. 📚 [**Módulo 85 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica**](../curriculum/modulos/modulo-85.md) (clases 85-01 a 85-35). Es el módulo propio del rol: IA, alucinaciones, sesgos, ciberseguridad y blockchain.
+   Clases clave: [85-06 · Modelos de lenguaje en el trabajo jurídico](../curriculum/modulos/modulo-85.md), [85-07 · Alucinaciones de la IA y citas inexistentes](../curriculum/modulos/modulo-85.md), [85-13 · Ciberseguridad y protección de la información del cliente](../curriculum/modulos/modulo-85.md), [85-16 · Deepfakes y pruebas manipuladas](../curriculum/modulos/modulo-85.md)
 
 ### Ampliación
 
-- [Módulo 63 — Propiedad intelectual e industrial](../curriculum/modulos/modulo-63.md): propiedad intelectual e industrial, frecuente al desarrollar software y contenidos.
-- [Módulo 54 — Contabilidad, finanzas y peritaje económico](../curriculum/modulos/modulo-54.md): contabilidad y finanzas para evaluar costos y modelos de negocio.
-- [Módulo 55 — Banca, mercado de valores y fintech](../curriculum/modulos/modulo-55.md): banca y fintech, campo de aplicación de la regulación digital.
-- [Módulo 50 — Startups, venture capital y emprendimiento](../curriculum/modulos/modulo-50.md): startups y emprendimiento, para quien arma un producto LegalTech.
-- [Módulo 76 — Teoría y estrategia de la prueba](../curriculum/modulos/modulo-76.md): teoría de la prueba: cómo entra la evidencia electrónica al proceso.
-- [Módulo 79 — Gestión de estudio, clientes y legal operations](../curriculum/modulos/modulo-79.md): gestión de estudio y legal operations, donde más se implementa tecnología.
-- [Módulo 74 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-74.md): escritura jurídica para políticas y documentos de uso.
+- [Módulo 67 — Propiedad intelectual e industrial](../curriculum/modulos/modulo-67.md): propiedad intelectual e industrial, frecuente al desarrollar software y contenidos.
+- [Módulo 58 — Contabilidad, finanzas y peritaje económico](../curriculum/modulos/modulo-58.md): contabilidad y finanzas para evaluar costos y modelos de negocio.
+- [Módulo 59 — Banca, mercado de valores y fintech](../curriculum/modulos/modulo-59.md): banca y fintech, campo de aplicación de la regulación digital.
+- [Módulo 54 — Startups, venture capital y emprendimiento](../curriculum/modulos/modulo-54.md): startups y emprendimiento, para quien arma un producto LegalTech.
+- [Módulo 80 — Teoría y estrategia de la prueba](../curriculum/modulos/modulo-80.md): teoría de la prueba: cómo entra la evidencia electrónica al proceso.
+- [Módulo 83 — Gestión de estudio, clientes y legal operations](../curriculum/modulos/modulo-83.md): gestión de estudio y legal operations, donde más se implementa tecnología.
+- [Módulo 78 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-78.md): escritura jurídica para políticas y documentos de uso.
 
 ### Práctica
 
@@ -121,8 +121,8 @@ El programa no habilita ni certifica. Si tu trabajo implica asesoría jurídica 
 
 ## 🚀 Siguientes pasos
 
-1. Haz la base común: módulos 01, 08, 09 y 78.
-2. Lee el módulo 81 y elige tres riesgos de IA para vigilar.
+1. Haz la base común: módulos 01, 08, 09 y 82.
+2. Lee el módulo 85 y elige tres riesgos de IA para vigilar.
 3. Haz el laboratorio 18 con un texto con citas inventadas.
 4. Mapea un proceso FICTICIO y marca qué automatizarías y qué no.
 5. Redacta una política de uso de IA de una página con el [Expediente](../templates/EXPEDIENTE.md) como respaldo.

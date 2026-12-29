@@ -3,9 +3,9 @@
 
 # Bloque D · Penal, investigación y ciencias forenses
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -15,7 +15,7 @@
 <!-- cabecera:fin -->
 > Del derecho penal sustantivo y procesal a la investigación criminal, las ciencias forenses y la criminalidad compleja, con foco en Chile.
 
-## 31 · Ley penal y teoría del delito
+## 34 · Ley penal y teoría del delito
 Objetivo: Comprender los principios, la estructura del delito y las formas de intervención para analizar casos penales con método.
 Prerrequisitos: ninguno
 - Función y fines del derecho penal
@@ -45,9 +45,9 @@ Prerrequisitos: ninguno
 - Delitos de omisión, de peligro y de resultado: clasificación
 - Normas penales en blanco, remisiones y completación de tipos: límites frente a la analogía
 
-## 32 · Penas y consecuencias jurídicas del delito
+## 35 · Penas y consecuencias jurídicas del delito
 Objetivo: Conocer el sistema de penas, su determinación y las demás consecuencias jurídicas del delito.
-Prerrequisitos: 31
+Prerrequisitos: 34
 - Teorías de la pena y fines de la sanción
 - Catálogo de penas en el Código Penal chileno
 - Penas privativas y restrictivas de libertad
@@ -59,9 +59,9 @@ Prerrequisitos: 31
 - Extinción de la responsabilidad penal y prescripción
 - Responsabilidad civil derivada del delito y comiso
 
-## 33 · Derecho penal especial
+## 36 · Derecho penal especial
 Objetivo: Analizar los tipos penales por bien jurídico protegido, con sus elementos, problemas y penalidad.
-Prerrequisitos: 31, 32
+Prerrequisitos: 34, 35
 - Delitos contra la vida: homicidio simple y calificado
 - Parricidio y femicidio
 - Infanticidio, aborto y su regulación
@@ -100,9 +100,9 @@ Prerrequisitos: 31, 32
 - Obstrucción y amenazas a testigos, peritos e intervinientes en el proceso penal
 - Maltrato y crueldad contra animales: tipo penal, denuncia y prueba
 
-## 34 · Proceso penal: etapas y garantías
+## 37 · Proceso penal: etapas y garantías
 Objetivo: Dominar las etapas del proceso penal chileno, sus actores y las garantías del debido proceso.
-Prerrequisitos: 31
+Prerrequisitos: 34
 - Evolución del proceso penal chileno y la reforma procesal
 - Principios del sistema acusatorio
 - Debido proceso y presunción de inocencia
@@ -136,9 +136,9 @@ Prerrequisitos: 31
 - Audiencia de debate sobre exclusión de prueba y convenciones probatorias
 - Comunicación de la sentencia y audiencia de determinación de pena en el juicio oral
 
-## 35 · Litigación penal y juicio oral
+## 38 · Litigación penal y juicio oral
 Objetivo: Desarrollar las destrezas de litigación para preparar y ejecutar un juicio oral penal.
-Prerrequisitos: 34
+Prerrequisitos: 37
 - Teoría del caso y estrategia de litigación
 - Alegato de apertura: teoría del caso en juicio penal
 - Examen directo de testigos
@@ -157,9 +157,9 @@ Prerrequisitos: 34
 - Ética de la litigación penal
 - Sentencia penal: fundamentación, condena y absolución
 
-## 36 · Ministerio Público, defensa, querellante y víctima
+## 39 · Ministerio Público, defensa, querellante y víctima
 Objetivo: Comprender el rol, las facultades y los deberes de los intervinientes del proceso penal.
-Prerrequisitos: 34
+Prerrequisitos: 37
 - Organización y autonomía del Ministerio Público
 - Rol del fiscal y principio de objetividad
 - Persecución penal y política de persecución
@@ -175,10 +175,12 @@ Prerrequisitos: 34
 - Entrevista investigativa videograbada y declaración de niños, niñas y adolescentes víctimas
 - Filtraciones y deberes éticos de fiscales y defensores frente a la prensa
 - Obligación de denunciar de los funcionarios públicos: alcance, sanción y excepciones
+- Fiscalía Supraterritorial y persecución de delitos complejos
+- Servicio Nacional de Acceso a la Justicia y Defensoría de Víctimas
 
-## 37 · Policías e investigación criminal
+## 40 · Policías e investigación criminal
 Objetivo: Conocer las facultades policiales y la metodología de investigación criminal bajo control judicial.
-Prerrequisitos: 34
+Prerrequisitos: 37
 - Carabineros y Policía de Investigaciones: organización y funciones
 - Control de identidad y sus límites
 - Actuaciones policiales autónomas y bajo instrucción
@@ -195,10 +197,12 @@ Prerrequisitos: 34
 - Violaciones de derechos humanos por agentes del Estado: investigación penal, sumario administrativo y reparación
 - Tortura y apremios ilegítimos: tipificación, investigación y prueba
 - Espacio de entrevista e interrogatorio: condiciones de la sala, registro de la declaración y presencia del defensor
+- Reglas de uso de la fuerza
+- Sistema de inteligencia del Estado y sus controles
 
-## 38 · Criminalística y cadena de custodia
+## 41 · Criminalística y cadena de custodia
 Objetivo: Aplicar los principios de la criminalística en la escena del delito y asegurar la integridad de la evidencia.
-Prerrequisitos: 37
+Prerrequisitos: 40
 - Fundamentos de la criminalística y principio de intercambio
 - Protocolo de actuación en el sitio del suceso
 - Protección y aislamiento de la escena
@@ -215,9 +219,9 @@ Prerrequisitos: 37
 - Informe pericial y valor probatorio de la evidencia
 - Prueba audiovisual: obtención lícita, autenticación y análisis pericial de imágenes y videos
 
-## 39 · Medicina legal y ciencias forenses
+## 42 · Medicina legal y ciencias forenses
 Objetivo: Comprender el aporte de la medicina legal y las ciencias forenses a la prueba pericial.
-Prerrequisitos: 37
+Prerrequisitos: 40
 - Servicio Médico Legal: organización y funciones
 - Tanatología: diagnóstico de muerte y fenómenos cadavéricos
 - Autopsia médico legal y su protocolo
@@ -234,9 +238,9 @@ Prerrequisitos: 37
 - Protocolo de Estambul y documentación de la tortura
 - Investigación médico-legal de la muerte y comparación con el coroner y el inquest
 
-## 40 · Psicología jurídica, victimología y criminología
+## 43 · Psicología jurídica, victimología y criminología
 Objetivo: Integrar los aportes de la psicología, la victimología y la criminología a la comprensión del delito.
-Prerrequisitos: 31
+Prerrequisitos: 34
 - Criminología: objeto, método y escuelas
 - Teorías explicativas del delito
 - Criminología crítica y política criminal
@@ -253,9 +257,9 @@ Prerrequisitos: 31
 - Reinserción social y desistimiento delictivo
 - Justicia restaurativa: encuentros víctima-ofensor, círculos y mediación penal
 
-## 41 · Crimen organizado y delitos complejos
+## 44 · Crimen organizado y delitos complejos
 Objetivo: Analizar las estructuras criminales y los instrumentos jurídicos para su persecución.
-Prerrequisitos: 34, 37
+Prerrequisitos: 37, 40
 - Concepto y características del crimen organizado
 - Asociación ilícita y organizaciones criminales
 - Tráfico ilícito de estupefacientes y sustancias psicotrópicas
@@ -270,9 +274,9 @@ Prerrequisitos: 34, 37
 - Convenciones internacionales contra la delincuencia organizada
 - Cooperación policial internacional: Interpol y redes de enlace policial, distinta de la asistencia judicial mutua
 
-## 42 · Delitos económicos, corrupción, lavado de activos y compliance
+## 45 · Delitos económicos, corrupción, lavado de activos y compliance
 Objetivo: Comprender los delitos económicos y los sistemas de prevención y cumplimiento en la empresa.
-Prerrequisitos: 31, 33, 34
+Prerrequisitos: 34, 36, 37
 - Concepto y bien jurídico del derecho penal económico
 - Régimen de delitos económicos en Chile
 - Delitos de la ley de sociedades anónimas y mercado de valores
@@ -305,9 +309,9 @@ Prerrequisitos: 31, 33, 34
 - Leyes anticorrupción con efecto extraterritorial: Estados Unidos y Reino Unido frente al cohecho de funcionario extranjero
 - Datos bancarios en la investigación: reserva bancaria, levantamiento judicial y rastreo de fondos
 
-## 43 · Ciberdelitos, OSINT y forensia digital
+## 46 · Ciberdelitos, OSINT y forensia digital
 Objetivo: Abordar la criminalidad informática y las técnicas de investigación y prueba digital.
-Prerrequisitos: 34, 38
+Prerrequisitos: 37, 41
 - Delincuencia informática: concepto y clasificación
 - Normativa chilena sobre delitos informáticos
 - Acceso ilícito y sabotaje informático
@@ -330,9 +334,9 @@ Prerrequisitos: 34, 38
 - Software de análisis de vínculos y cruce de datos en la investigación penal: uso, control judicial y límites de la protección de datos
 - Fraude con tarjetas y transferencias electrónicas: investigación penal y reclamo de la víctima ante el emisor, distinto del fraude informático
 
-## 44 · Responsabilidad penal adolescente y ejecución de penas
+## 47 · Responsabilidad penal adolescente y ejecución de penas
 Objetivo: Conocer el sistema penal juvenil y el régimen de cumplimiento y control de las penas.
-Prerrequisitos: 32, 34
+Prerrequisitos: 35, 37
 - Sistema de responsabilidad penal adolescente: principios
 - Procedimiento aplicable a adolescentes infractores
 - Sanciones y medidas en el régimen penal adolescente
@@ -347,6 +351,7 @@ Prerrequisitos: 32, 34
 - Audiencias de ejecución penal ante el juez de garantía: incidentes y control de la pena
 - Visitas judiciales a establecimientos penitenciarios y control de condiciones de reclusión
 - Tribunales de tratamiento de drogas y tribunales de resolución de problemas
+- Gendarmería y régimen penitenciario tras la reforma institucional
 
 <!-- pie:inicio -->
 ---

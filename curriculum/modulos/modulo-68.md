@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 68 · Derechos humanos: sistema interamericano
+# Módulo 68 · Telecomunicaciones, medios, publicidad y plataformas
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,152 +16,169 @@
 
 ![Módulo 68](../../assets/modulos/modulo-68.svg)
 
-**Bloque G · Internacional y comparado** · 19 clases (16 de contenido y 3 de cierre) · Clases 68-01–68-19 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 24 clases (21 de contenido y 3 de cierre) · Clases 68-01–68-24 · Jurisdicción principal: Chile
 
-[← Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 69 →](modulo-69.md)
+[← Módulo 67](modulo-67.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 69 →](modulo-69.md)
 
 ## 🎯 Objetivo
 
-dominar el funcionamiento de la Comisión y la Corte Interamericanas y el cumplimiento de sus decisiones en Chile.
+comprender la regulación de comunicaciones, contenidos y servicios digitales y sus efectos sobre derechos y consumidores.
 
 ## 📖 De qué trata
 
-Estudia el sistema interamericano de derechos humanos, el más cercano para Chile: la Organización de los Estados Americanos, la Convención Americana, la Comisión y la Corte. Enseña cómo se presenta una petición, qué reparaciones ordena la Corte y cómo se cumplen sus decisiones.
+Trata telecomunicaciones, medios, publicidad y plataformas digitales. Equilibra libertad de expresión, honra, derechos del usuario y responsabilidad de intermediarios, incluyendo la relación entre prensa y proceso penal. Sirve para analizar conflictos de contenidos y servicios en línea y fuera de línea.
 
-Este módulo enseña a usar el sistema interamericano de derechos humanos, el que más cerca queda de la práctica en Chile. Se parte de la Organización de los Estados Americanos y de la Declaración Americana, se estudia la Convención Americana con sus derechos y con las obligaciones de respetar y garantizar, y luego se recorren los dos órganos del sistema: la Comisión Interamericana y la Corte Interamericana.
+El módulo estudia cómo se regulan los canales por los que circulan la voz, la imagen y los datos, y qué límites tienen los contenidos. La primera parte trata de telecomunicaciones: la ley general, la Subsecretaría, las concesiones, permisos y espectro radioeléctrico, los derechos de los usuarios, la neutralidad de red y la libre competencia en el sector.
 
-La parte central sigue el camino de un caso. Primero la petición individual ante la Comisión, con sus requisitos, las medidas cautelares y las soluciones amistosas. Después, si el caso llega a la Corte, el procedimiento contencioso, la fase de reparaciones integrales y las garantías de no repetición. Aparecen además las opiniones consultivas, el control de convencionalidad, que obliga a los jueces internos a mirar la Convención, y la supervisión del cumplimiento de las sentencias.
+La segunda parte entra a la libertad de expresión y los medios: prensa, derecho a la información, regulación de contenidos y rol del Consejo Nacional de Televisión, publicidad con sus límites y su autorregulación, derecho a la honra, rectificación y responsabilidad de los medios. Se agregan la actividad audiovisual y cinematográfica con su fomento y calificación.
 
-La última parte baja a lo práctico: cómo ha cumplido el Estado de Chile las decisiones interamericanas, qué dice el sistema sobre el derecho a un medio ambiente sano y la emergencia climática, y cómo se preparan las audiencias ante la Comisión y la Corte. Quien lo termina entiende en qué momento conviene acudir al sistema, qué puede esperar del procedimiento, y sabe que sus decisiones se citan con la identificación exacta del órgano y del documento.
+La tercera parte lleva a lo digital: comercio electrónico y contratación a distancia, responsabilidad de plataformas e intermediarios, moderación de contenidos y remoción por infracción de derechos, y regulación de servicios digitales e inteligencia artificial desde una mirada comparada. Se suma un bloque sobre prensa y proceso penal: acceso a tribunales, reserva de la investigación, secreto de las fuentes, juicios paralelos, protección de periodistas y vías judiciales urgentes contra contenido en línea.
+
+Los casos son FICTICIOS, como un medio que publica un rumor o una plataforma que no remueve una imagen.
+
+Una clase aplica a plataformas, criptoactivos y datos el llamado «protocolo de vacío legal»: un método de análisis para situaciones nuevas que la ley no regula con claridad. Su contenido exacto se define al desarrollar la clase; mientras tanto, el criterio es ubicar la norma más cercana, comparar con otros sistemas y declarar qué queda sin resolver.
 
 ![Recorrido de las clases del módulo 68](../../assets/modulos/modulo-68-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo sigue al de derechos humanos en el sistema universal y lo usa como base. Allí se aprendieron las ideas de tratado, comité y dictamen; aquí se ve un sistema regional que, a diferencia del universal, tiene un tribunal propio cuyas sentencias obligan al Estado condenado. Esa diferencia explica por qué se estudia con más detalle.
+Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Contratos civiles. Las concesiones y la regulación sectorial son derecho administrativo, y el comercio electrónico y la contratación a distancia se apoyan en la teoría del contrato.
 
-Da por sabido el concepto de derechos humanos, la distinción entre obligaciones inmediatas y progresivas y las bases del Derecho constitucional chileno. Habilita el módulo de derecho internacional público, donde se profundiza la responsabilidad internacional del Estado, y los módulos de práctica que enseñan a litigar y a argumentar con jurisprudencia.
+Se conecta con Derechos fundamentales y garantías constitucionales, que fundamentan la libertad de expresión y la honra; con Libre competencia y protección del consumidor, por la neutralidad y los derechos del usuario; con Transparencia, datos personales y gobierno abierto, y con LegalTech, datos, ciberseguridad e inteligencia artificial jurídica; con Ciberdelitos, OSINT y forensia digital, por la responsabilidad en línea; y con Proceso penal, por la relación entre prensa y reserva de la investigación. También con Propiedad intelectual e industrial, por el contenido.
 
-Está antes de los módulos más técnicos del bloque porque el control de convencionalidad y las reparaciones son conceptos que los jueces y abogados chilenos ya usan a diario. Verlos pronto permite reconocerlos cuando aparezcan en otras materias, como el derecho penal internacional o el de pueblos indígenas.
+Al cerrarlo, quien estudia puede tomar un conflicto FICTICIO en línea o en un medio, nombrar los derechos que chocan y señalar qué vía, administrativa o judicial, corresponde primero.
 
 ## 🧰 Antes de empezar
 
-Se requiere saber qué es un derecho fundamental y tener una idea de cómo funciona un proceso judicial en Chile. No hace falta haber leído sentencias internacionales; el módulo enseña a leerlas con una pauta: hechos, derechos alegados, razonamiento de la Corte, orden de reparación.
+No se necesitan conocimientos técnicos de redes. Sí conviene tener claro el significado de la libertad de expresión como derecho que tiene límites. Es útil seguir un caso FICTICIO de una publicación polémica y preguntarse qué derechos chocan.
 
-Hábito propio de este módulo: distinguir siempre entre Comisión y Corte. Muchas personas dicen 'la Corte Interamericana' para todo, y eso lleva a errores sobre quién decide qué. Anota, además, la etapa del caso: petición, admisibilidad, fondo, sumisión a la Corte, reparaciones, supervisión.
-
-No se citan aquí artículos ni sentencias concretas desde la memoria. Cada vez que una clase use un caso real o una cifra, se verifica en el sitio oficial de la Corte o de la Comisión al desarrollar la clase.
+Para ordenar cada conflicto FICTICIO, responde cuatro preguntas: quién habla, quién resulta afectado, por qué canal se difunde y si hay una vía urgente. Las normas de plataformas e inteligencia artificial son cambiantes y se comparan entre países; se verifica cada regla en la fuente oficial. El módulo no ofrece asesoría sobre un caso real.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-68-01"></a>
-- **68-01 · Organización de los Estados Americanos y su sistema de protección** — Explica qué es la organización regional y cómo se organiza su sistema de protección de derechos. Sirve para ubicar a la Comisión y a la Corte dentro de ella.  
-  <sub>[← 67-19](modulo-67.md#clase-67-19) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [68-02 →](#clase-68-02)</sub>
+- **68-01 · Ley General de Telecomunicaciones y Subsecretaría de Telecomunicaciones** — Presenta la ley que ordena el sector de las telecomunicaciones y qué hace la Subsecretaría que lo dirige. Sirve para ubicar quién regula la telefonía, internet y la radio.  
+  <sub>[← 67-31](modulo-67.md#clase-67-31) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque F](../bloques/F/README.md) · [68-02 →](#clase-68-02)</sub>
 <a id="clase-68-02"></a>
-- **68-02 · Declaración Americana de los Derechos y Deberes del Hombre** — Presenta este texto previo a la Convención, qué derechos reconoce y cuál es su valor actual. Enseña cuándo se invoca.  
-  <sub>[← 68-01](#clase-68-01) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [68-03 →](#clase-68-03)</sub>
+- **68-02 · Concesiones, permisos y espectro radioeléctrico** — Explica cómo se autoriza operar una radio o una red, y por qué las frecuencias del espectro, que son limitadas, se asignan de forma ordenada.  
+  <sub>[← 68-01](#clase-68-01) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque F](../bloques/F/README.md) · [68-03 →](#clase-68-03)</sub>
 <a id="clase-68-03"></a>
-- **68-03 · Convención Americana sobre Derechos Humanos: estructura y derechos** — Explica cómo está ordenado el tratado principal del sistema, qué derechos reconoce y cómo se leen sus partes. Verifica el texto en la fuente oficial.  
-  <sub>[← 68-02](#clase-68-02) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [68-04 →](#clase-68-04)</sub>
+- **68-03 · Derechos del usuario de servicios de telecomunicaciones** — Estudia los derechos de quien contrata telefonía o internet, como recibir información y un servicio de calidad, y cómo se reclama.  
+  <sub>[← 68-02](#clase-68-02) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque F](../bloques/F/README.md) · [68-04 →](#clase-68-04)</sub>
 <a id="clase-68-04"></a>
-- **68-04 · Obligaciones de respeto y garantía** — Enseña qué significan los deberes de respetar y de garantizar los derechos, y por qué el Estado puede responder incluso por actos de particulares en ciertos casos.  
-  <sub>[← 68-03](#clase-68-03) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [68-05 →](#clase-68-05)</sub>
+- **68-04 · Neutralidad de red y libre competencia en el sector** — Explica la idea de que el tráfico de internet se trate sin favorecer a algunos, y cómo se vincula con evitar abusos entre empresas.  
+  <sub>[← 68-03](#clase-68-03) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque F](../bloques/F/README.md) · [68-05 →](#clase-68-05)</sub>
 <a id="clase-68-05"></a>
-- **68-05 · Comisión Interamericana de Derechos Humanos y sus funciones** — Describe las funciones de la Comisión, como recibir peticiones, hacer visitas y preparar informes. Sirve para saber cuándo se acude a ella.  
-  <sub>[← 68-04](#clase-68-04) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [68-06 →](#clase-68-06)</sub>
+- **68-05 · Libertad de expresión, prensa y derecho a la información** — Compara la libertad de decir y publicar, la labor de la prensa y el derecho de las personas a recibir información, y cuándo se limitan.  
+  <sub>[← 68-04](#clase-68-04) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque F](../bloques/F/README.md) · [68-06 →](#clase-68-06)</sub>
 <a id="clase-68-06"></a>
-- **68-06 · Procedimiento de petición individual ante la Comisión** — Explica los requisitos y las etapas de una petición, como agotar los recursos internos y respetar los plazos. Se verifican las reglas vigentes en la fuente oficial.  
-  <sub>[← 68-05](#clase-68-05) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [68-07 →](#clase-68-07)</sub>
+- **68-06 · Consejo Nacional de Televisión y regulación de contenidos** — Presenta el organismo que supervisa la televisión y cómo regula contenidos, por ejemplo para proteger a la infancia.  
+  <sub>[← 68-05](#clase-68-05) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque F](../bloques/F/README.md) · [68-07 →](#clase-68-07)</sub>
 <a id="clase-68-07"></a>
-- **68-07 · Medidas cautelares y soluciones amistosas** — Distingue las medidas cautelares, que buscan evitar un daño grave e irreparable, de las soluciones amistosas, que buscan un acuerdo con el Estado.  
-  <sub>[← 68-06](#clase-68-06) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [68-08 →](#clase-68-08)</sub>
+- **68-07 · Publicidad: límites, publicidad engañosa y autorregulación** — Estudia qué publicidad es engañosa, cuándo se puede reclamar y qué papel tienen los códigos de autorregulación de la propia industria.  
+  <sub>[← 68-06](#clase-68-06) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque F](../bloques/F/README.md) · [68-08 →](#clase-68-08)</sub>
 <a id="clase-68-08"></a>
-- **68-08 · Corte Interamericana de Derechos Humanos: composición y competencia** — Explica cómo está formada la Corte, quién puede acudir a ella y qué casos puede conocer. Sirve para entender su alcance.  
-  <sub>[← 68-07](#clase-68-07) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [68-09 →](#clase-68-09)</sub>
+- **68-08 · Derecho a la honra, rectificación y responsabilidad de medios** — Explica cuándo un medio responde por dañar la honra de alguien y cómo se pide rectificar una información.  
+  <sub>[← 68-07](#clase-68-07) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque F](../bloques/F/README.md) · [68-09 →](#clase-68-09)</sub>
 <a id="clase-68-09"></a>
-- **68-09 · Opiniones consultivas de la Corte Interamericana** — Enseña qué son las opiniones consultivas, quién puede pedirlas y cómo orientan la interpretación de los tratados sin ser un caso contra un Estado.  
-  <sub>[← 68-08](#clase-68-08) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [68-10 →](#clase-68-10)</sub>
+- **68-09 · Comercio electrónico y contratación a distancia** — Presenta cómo se compra por internet: qué información debe dar el vendedor, qué derechos tiene el comprador y cómo se reclama.  
+  <sub>[← 68-08](#clase-68-08) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque F](../bloques/F/README.md) · [68-10 →](#clase-68-10)</sub>
 <a id="clase-68-10"></a>
-- **68-10 · Procedimiento contencioso ante la Corte** — Describe las etapas del caso ante la Corte, desde la presentación hasta la sentencia, para saber qué se hace en cada fase.  
-  <sub>[← 68-09](#clase-68-09) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [68-11 →](#clase-68-11)</sub>
+- **68-10 · Responsabilidad de plataformas e intermediarios digitales** — Estudia cuándo una red social o un buscador responde por lo que publica un tercero, y de qué depende esa responsabilidad.  
+  <sub>[← 68-09](#clase-68-09) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque F](../bloques/F/README.md) · [68-11 →](#clase-68-11)</sub>
 <a id="clase-68-11"></a>
-- **68-11 · Reparaciones integrales y garantías de no repetición** — Explica qué incluyen las reparaciones: indemnización, rehabilitación, satisfacción y medidas para que el hecho no se repita. Muestra cómo se diseñan con la víctima.  
-  <sub>[← 68-10](#clase-68-10) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [68-12 →](#clase-68-12)</sub>
+- **68-11 · Moderación de contenidos y remoción por infracción de derechos** — Explica cómo y por qué una plataforma retira un contenido cuando se alega infracción de derechos, y qué defensas tiene quien lo publicó.  
+  <sub>[← 68-10](#clase-68-10) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque F](../bloques/F/README.md) · [68-12 →](#clase-68-12)</sub>
 <a id="clase-68-12"></a>
-- **68-12 · Control de convencionalidad** — Explica qué es revisar las normas internas a la luz de la Convención y qué deben hacer jueces y autoridades. Sirve para argumentar en la práctica.  
-  <sub>[← 68-11](#clase-68-11) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [68-13 →](#clase-68-13)</sub>
+- **68-12 · Inteligencia artificial y regulación de servicios digitales: comparación internacional** — Compara con neutralidad cómo distintos países regulan la inteligencia artificial y los servicios digitales, sin dar por vigente lo que es solo propuesta.  
+  <sub>[← 68-11](#clase-68-11) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque F](../bloques/F/README.md) · [68-13 →](#clase-68-13)</sub>
 <a id="clase-68-13"></a>
-- **68-13 · Supervisión de cumplimiento de sentencias** — Enseña cómo la Corte vigila que sus sentencias se cumplan y qué ocurre cuando un Estado no cumple.  
-  <sub>[← 68-12](#clase-68-12) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [68-14 →](#clase-68-14)</sub>
+- **68-13 · Cobertura de audiencias, grabación y acceso de la prensa a los tribunales** — Explica qué puede hacer la prensa dentro de un tribunal: entrar a una audiencia, grabarla o transmitirla, y cuándo el juez lo limita.  
+  <sub>[← 68-12](#clase-68-12) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque F](../bloques/F/README.md) · [68-14 →](#clase-68-14)</sub>
 <a id="clase-68-14"></a>
-- **68-14 · Cumplimiento de decisiones interamericanas por el Estado de Chile** — Describe cómo Chile ha de cumplir lo que decida el sistema interamericano y qué órganos internos intervienen. Se verifica en las fuentes oficiales.  
-  <sub>[← 68-13](#clase-68-13) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [68-15 →](#clase-68-15)</sub>
+- **68-14 · Reserva de la investigación y relación con la prensa en el proceso penal** — Estudia hasta dónde llega el secreto de la investigación que lleva el fiscal y cómo se informa a la prensa sin comprometer el caso.  
+  <sub>[← 68-13](#clase-68-13) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque F](../bloques/F/README.md) · [68-15 →](#clase-68-15)</sub>
 <a id="clase-68-15"></a>
-- **68-15 · Derecho a un medio ambiente sano y emergencia climática en el sistema interamericano** — Explica el derecho a un ambiente sano y su relación con el cambio climático en este sistema, y por qué es un tema creciente.  
-  <sub>[← 68-14](#clase-68-14) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [68-16 →](#clase-68-16)</sub>
+- **68-15 · Derechos de víctimas, imputados y menores frente a la exposición mediática** — Analiza cómo proteger a víctimas, imputados y menores de edad cuando la prensa difunde su identidad o su caso, y cómo se equilibra con el interés público.  
+  <sub>[← 68-14](#clase-68-14) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque F](../bloques/F/README.md) · [68-16 →](#clase-68-16)</sub>
 <a id="clase-68-16"></a>
-- **68-16 · Audiencias ante la Comisión y la Corte Interamericanas: preparación y alegato** — Enseña a preparar una audiencia ante la Comisión o la Corte: teoría del caso, orden de la exposición, pruebas y alegato. Usa casos ficticios.  
-  <sub>[← 68-15](#clase-68-15) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [68-17 →](#clase-68-17)</sub>
+- **68-16 · Aplicación del protocolo de vacío legal a plataformas, criptoactivos y datos: casos** — Aplica el protocolo de la clase de vacío legal del módulo de Introducción al Derecho: comprobar el vacío, revisar las fuentes en orden y justificar la solución. Se usa con casos FICTICIO de plataformas, criptoactivos y datos.  
+  <sub>[← 68-15](#clase-68-15) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque F](../bloques/F/README.md) · [68-17 →](#clase-68-17)</sub>
 <a id="clase-68-17"></a>
-- **68-17 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 68-16](#clase-68-16) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [68-18 →](#clase-68-18)</sub>
+- **68-17 · Juicios paralelos y presunción de inocencia: cobertura mediática de causas penales** — Estudia cómo la cobertura masiva de un caso penal puede presionar a jueces y a la opinión pública, y cómo protege la presunción de inocencia.  
+  <sub>[← 68-16](#clase-68-16) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque F](../bloques/F/README.md) · [68-18 →](#clase-68-18)</sub>
 <a id="clase-68-18"></a>
-- **68-18 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 68-17](#clase-68-17) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [68-19 →](#clase-68-19)</sub>
+- **68-18 · Secreto de las fuentes periodísticas: alcance y límites** — Explica por qué se protege a quien entrega información a un periodista, cuándo ese secreto cede y qué ocurre si un fiscal o un juez lo pide.  
+  <sub>[← 68-17](#clase-68-17) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque F](../bloques/F/README.md) · [68-19 →](#clase-68-19)</sub>
 <a id="clase-68-19"></a>
-- **68-19 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 68-18](#clase-68-18) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [69-01 →](modulo-69.md#clase-69-01)</sub>
+- **68-19 · Vías judiciales urgentes contra contenido en línea: cautelares y recurso de protección frente a imágenes íntimas y difamación** — Presenta las acciones rápidas ante un tribunal para bajar contenido dañino, como la difusión de imágenes íntimas o una difamación en línea, y cuándo conviene cada una.  
+  <sub>[← 68-18](#clase-68-18) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque F](../bloques/F/README.md) · [68-20 →](#clase-68-20)</sub>
+<a id="clase-68-20"></a>
+- **68-20 · Protección de periodistas en casos de corrupción: amenazas, querellas por injurias y acoso judicial (SLAPP)** — Analiza cómo se defiende un periodista que investiga corrupción frente a amenazas, querellas y demandas pensadas para silenciarlo.  
+  <sub>[← 68-19](#clase-68-19) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque F](../bloques/F/README.md) · [68-21 →](#clase-68-21)</sub>
+<a id="clase-68-21"></a>
+- **68-21 · Actividad audiovisual y cinematográfica: fomento, calificación y exhibición** — Estudia cómo el Estado fomenta el cine y lo audiovisual, cómo se califican las películas según la edad del público y cómo se regula su exhibición.  
+  <sub>[← 68-20](#clase-68-20) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque F](../bloques/F/README.md) · [68-22 →](#clase-68-22)</sub>
+<a id="clase-68-22"></a>
+- **68-22 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 68-21](#clase-68-21) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque F](../bloques/F/README.md) · [68-23 →](#clase-68-23)</sub>
+<a id="clase-68-23"></a>
+- **68-23 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 68-22](#clase-68-22) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque F](../bloques/F/README.md) · [68-24 →](#clase-68-24)</sub>
+<a id="clase-68-24"></a>
+- **68-24 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 68-23](#clase-68-23) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque F](../bloques/F/README.md) · [69-01 →](modulo-69.md#clase-69-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Respeto y garantía
+### Espectro radioeléctrico
 
-Respetar es no violar el derecho; garantizar es organizar el Estado para que el derecho pueda ejercerse y se investiguen las violaciones. Es como un edificio: no basta no dañarlo, hay que mantenerlo seguro.
+Es un recurso limitado por el que viajan señales de radio, televisión y datos. El Estado reparte su uso mediante concesiones y permisos para evitar interferencias.
 
-### Control de convencionalidad
+### Neutralidad de red
 
-Los jueces nacionales deben mirar la Convención y la interpretación de la Corte al aplicar el Derecho interno. Ejemplo FICTICIO: un juez revisa si una norma local se ajusta al estándar interamericano antes de aplicarla.
+Los proveedores de internet no deberían favorecer ni bloquear contenidos de forma arbitraria. Se compara con una carretera que no distingue entre autos.
 
-### Reparación integral
+### Libertad de expresión y honra
 
-No es solo una indemnización: incluye restitución, rehabilitación, satisfacción y garantías de no repetición, como cambios de práctica o de ley. Busca arreglar el daño y evitar que se repita.
+Ambas protegen bienes valiosos y pueden chocar. Se resuelve ponderando el interés público de la información, su veracidad y el daño a la persona.
 
-### Medidas cautelares
+### Juicios paralelos
 
-Son órdenes urgentes de la Comisión para evitar un daño grave e irreparable mientras se estudia un caso. Funcionan como un freno de emergencia, no como una decisión de fondo.
+Son la cobertura mediática que condena antes del tribunal. Pueden dañar la presunción de inocencia, y el Derecho busca equilibrar información y garantías.
 
-### Supervisión de cumplimiento
+### Responsabilidad de plataformas
 
-Después de la sentencia, la Corte revisa si el Estado cumplió cada medida ordenada. El caso no termina con el fallo, sino cuando se cumple.
+Las plataformas alojan contenido de terceros. Se discute cuándo deben removerlo, cómo se notifica y qué responsabilidad tienen si no actúan.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Llamar 'Corte' a todo el sistema. | La Comisión recibe peticiones y decide su admisibilidad; la Corte juzga solo los casos que le son sometidos. |
-| Pensar que cualquier persona puede demandar directamente ante la Corte. | La petición individual va a la Comisión; el acceso a la Corte sigue otro camino y requisitos distintos. |
-| Creer que reparar es solo pagar dinero. | Las reparaciones integrales incluyen medidas no económicas y garantías de no repetición. |
-| Dar por cumplida una sentencia porque se pagó la indemnización. | La supervisión mira todas las medidas ordenadas, y no se cierra hasta que el órgano lo declara. |
-| Citar una opinión consultiva como si fuera sentencia de un caso. | Las opiniones consultivas interpretan la Convención en abstracto; tienen valor interpretativo, no resuelven una controversia. |
-| Preparar una audiencia sin plan de prueba ni de tiempos. | La clase de audiencias enseña a organizar exposición, testigos y peritos dentro del tiempo fijado por el órgano. |
+| Creer que la libertad de expresión no tiene límites. | Tiene límites como la honra y la protección de derechos; se ponderan en cada caso. |
+| Pensar que una plataforma nunca es responsable de lo que publican sus usuarios. | Puede serlo según cómo actúe frente a avisos y según la regulación. |
+| Confundir rectificación con indemnización. | La rectificación corrige la información; la indemnización compensa un daño. |
+| Suponer que la prensa puede acceder a toda la investigación penal. | Existe reserva de la investigación y protección de víctimas, que se equilibran con la información. |
+| Creer que el secreto de las fuentes es absoluto. | Tiene alcance y límites, que se verifican en la norma. |
+| Citar una regulación extranjera de IA como si rigiera en Chile. | Se presenta como comparación, salvo que la fuente indique otra cosa. |
 
 ## ✅ Al terminar podrás
 
-- explicarás cómo se organiza el sistema interamericano y qué diferencia a la Comisión de la Corte
-- describirás las etapas de un caso desde la petición individual hasta la supervisión de cumplimiento
-- distinguirás medidas cautelares, soluciones amistosas, opiniones consultivas y casos contenciosos
-- explicarás las obligaciones de respeto y garantía con ejemplos
-- aplicarás la idea de control de convencionalidad a un caso FICTICIO
-- leerás una sentencia interamericana siguiendo hechos, razonamiento y reparaciones
-- prepararás un esquema de intervención para una audiencia ante la Comisión o la Corte
+- Podrás explicar cómo se regulan concesiones, espectro y derechos de usuarios de telecomunicaciones.
+- Podrás explicar la neutralidad de red y su relación con la competencia.
+- Podrás ponderar libertad de expresión y honra en un caso FICTICIO.
+- Podrás explicar límites de la publicidad y mecanismos de autorregulación.
+- Podrás describir la responsabilidad de plataformas y la moderación de contenidos.
+- Podrás elegir una vía judicial urgente frente a contenido íntimo o difamatorio en línea.
+- Podrás analizar la relación entre prensa y proceso penal, incluido el secreto de las fuentes y los juicios paralelos.
 
 ## 📚 Cómo estudiar el módulo
 
-Sigue el orden natural de un caso: primero el marco (Organización, Declaración, Convención), luego la Comisión, después la Corte y por último el cumplimiento. Dibuja una línea de tiempo con las etapas y marca en cada una quién actúa y qué resultado puede haber.
+Recorre el módulo en tres partes: canales, contenidos y plataformas. Para cada conflicto, elabora una ficha con derechos en juego, vía de reclamo y organismo. Con un caso FICTICIO de una nota periodística sobre una causa penal, discute cómo equilibrar información, honra y reserva.
 
-Elige un caso FICTICIO, por ejemplo la desaparición de una persona sin investigación seria, y arma un borrador de petición con hechos, derechos invocados y agotamiento de recursos. En el laboratorio adversarial contrasta lo que una IA diga de una sentencia con el texto oficial en el sitio de la Corte. En la evaluación aplicada decide si corresponde pedir medidas cautelares y por qué. Termina anotando qué datos del módulo debes volver a verificar.
+En el laboratorio adversarial presenta una regla extranjera sobre plataformas o inteligencia artificial como si rigiera en Chile y explica por qué es un error de jurisdicción; una IA que resume la responsabilidad de plataformas tampoco es fuente. Cierra con la evaluación aplicada y la integración, y verifica cada regla en el texto oficial.
 
 ## 🏛️ Fuentes del módulo
 
@@ -169,21 +186,23 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Corte Interamericana de Derechos Humanos](https://www.corteidh.or.cr) | Sentencias, opiniones consultivas y supervisión |
-| [Organización de los Estados Americanos](https://www.oas.org) | Comisión Interamericana y textos del sistema |
-| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Estado de los tratados y actuación del Estado de Chile |
-| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Seguimiento de estándares interamericanos en Chile |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Constitución y normas internas relacionadas |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas de telecomunicaciones, medios, publicidad y comercio electrónico. Sirve para citarlas con jurisdicción, número y fecha de consulta. |
+| [Cámara de Diputadas y Diputados](https://www.camara.cl) | Proyectos de ley y debates parlamentarios sobre medios, plataformas e inteligencia artificial. |
+| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Derechos de usuarios de servicios, publicidad engañosa y comercio electrónico. |
+| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Acceso a la información pública. Quién ejerce hoy la protección de datos personales se verifica en la norma vigente, porque la institucionalidad cambia. |
+| [Fiscalía Nacional Económica](https://www.fne.gob.cl) | Libre competencia en telecomunicaciones y mercados digitales, relacionada con la neutralidad de red. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Cautelares y recursos de protección por contenido en línea, ubicados por tribunal, rol y fecha. |
+| [Subtel](https://www.subtel.gob.cl) | Regulación de telecomunicaciones: punto de partida para concesiones y servicios. |
 
 ## 🔗 Dónde encaja
 
-Este módulo pertenece al [bloque G](../bloques/G/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+Este módulo pertenece al [bloque F](../bloques/F/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 67 · Derechos humanos: sistema universal](modulo-67.md)
-- [Módulo 10 · Teoría de la Constitución y bases de la institucionalidad](modulo-10.md)
-- [Módulo 11 · Derechos fundamentales y garantías constitucionales](modulo-11.md)
+- [Módulo 15 · Derecho administrativo general](modulo-15.md)
+- [Módulo 16 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-16.md)
+- [Módulo 23 · Contratos civiles](modulo-23.md)
 
 ## 📚 Clases
 
@@ -191,86 +210,66 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 68-01 | Organización de los Estados Americanos y su sistema de protección | contenido | planificada |
-| 68-02 | Declaración Americana de los Derechos y Deberes del Hombre | contenido | planificada |
-| 68-03 | Convención Americana sobre Derechos Humanos: estructura y derechos | contenido | planificada |
-| 68-04 | Obligaciones de respeto y garantía | contenido | planificada |
-| 68-05 | Comisión Interamericana de Derechos Humanos y sus funciones | contenido | planificada |
-| 68-06 | Procedimiento de petición individual ante la Comisión | contenido | planificada |
-| 68-07 | Medidas cautelares y soluciones amistosas | contenido | planificada |
-| 68-08 | Corte Interamericana de Derechos Humanos: composición y competencia | contenido | planificada |
-| 68-09 | Opiniones consultivas de la Corte Interamericana | contenido | planificada |
-| 68-10 | Procedimiento contencioso ante la Corte | contenido | planificada |
-| 68-11 | Reparaciones integrales y garantías de no repetición | contenido | planificada |
-| 68-12 | Control de convencionalidad | contenido | planificada |
-| 68-13 | Supervisión de cumplimiento de sentencias | contenido | planificada |
-| 68-14 | Cumplimiento de decisiones interamericanas por el Estado de Chile | contenido | planificada |
-| 68-15 | Derecho a un medio ambiente sano y emergencia climática en el sistema interamericano | contenido | planificada |
-| 68-16 | Audiencias ante la Comisión y la Corte Interamericanas: preparación y alegato | contenido | planificada |
-| 68-17 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 68-18 | Evaluación aplicada | cierre | planificada |
-| 68-19 | Integración y control de vigencia | cierre | planificada |
+| 68-01 | Ley General de Telecomunicaciones y Subsecretaría de Telecomunicaciones | contenido | planificada |
+| 68-02 | Concesiones, permisos y espectro radioeléctrico | contenido | planificada |
+| 68-03 | Derechos del usuario de servicios de telecomunicaciones | contenido | planificada |
+| 68-04 | Neutralidad de red y libre competencia en el sector | contenido | planificada |
+| 68-05 | Libertad de expresión, prensa y derecho a la información | contenido | planificada |
+| 68-06 | Consejo Nacional de Televisión y regulación de contenidos | contenido | planificada |
+| 68-07 | Publicidad: límites, publicidad engañosa y autorregulación | contenido | planificada |
+| 68-08 | Derecho a la honra, rectificación y responsabilidad de medios | contenido | planificada |
+| 68-09 | Comercio electrónico y contratación a distancia | contenido | planificada |
+| 68-10 | Responsabilidad de plataformas e intermediarios digitales | contenido | planificada |
+| 68-11 | Moderación de contenidos y remoción por infracción de derechos | contenido | planificada |
+| 68-12 | Inteligencia artificial y regulación de servicios digitales: comparación internacional | contenido | planificada |
+| 68-13 | Cobertura de audiencias, grabación y acceso de la prensa a los tribunales | contenido | planificada |
+| 68-14 | Reserva de la investigación y relación con la prensa en el proceso penal | contenido | planificada |
+| 68-15 | Derechos de víctimas, imputados y menores frente a la exposición mediática | contenido | planificada |
+| 68-16 | Aplicación del protocolo de vacío legal a plataformas, criptoactivos y datos: casos | contenido | planificada |
+| 68-17 | Juicios paralelos y presunción de inocencia: cobertura mediática de causas penales | contenido | planificada |
+| 68-18 | Secreto de las fuentes periodísticas: alcance y límites | contenido | planificada |
+| 68-19 | Vías judiciales urgentes contra contenido en línea: cautelares y recurso de protección frente a imágenes íntimas y difamación | contenido | planificada |
+| 68-20 | Protección de periodistas en casos de corrupción: amenazas, querellas por injurias y acoso judicial (SLAPP) | contenido | planificada |
+| 68-21 | Actividad audiovisual y cinematográfica: fomento, calificación y exhibición | contenido | planificada |
+| 68-22 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 68-23 | Evaluación aplicada | cierre | planificada |
+| 68-24 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-43 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque G](../../docs/glosarios/bloque-G.md).
+20 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
 
-- **[agotamiento de los recursos internos](../../docs/glosarios/letra-a.md):** Exigencia de intentar primero todos los caminos judiciales del propio país antes de acudir a una instancia internacional.
-- **[allanamiento (ante la Corte Interamericana)](../../docs/glosarios/letra-a.md):** Cuando el Estado reconoce los hechos o su responsabilidad en un caso internacional.
-- **[amicus curiae](../../docs/glosarios/letra-a.md):** Un tercero que presenta un escrito al tribunal para ayudarle con su experiencia, sin ser parte del juicio.
-- **[Carta de la Organización de los Estados Americanos](../../docs/glosarios/letra-c.md):** El tratado que creó la OEA y define cómo funciona.
-- **[Comisión Interamericana de Derechos Humanos](../../docs/glosarios/letra-c.md):** Órgano americano que recibe denuncias de violaciones de derechos humanos y puede llevar casos a la Corte.
-- **[control de convencionalidad](../../docs/glosarios/letra-c.md):** Revisar que las leyes y actos internos respeten los tratados de derechos humanos, especialmente la Convención Americana.
-- **[Convención Americana sobre Derechos Humanos](../../docs/glosarios/letra-c.md):** Tratado principal del continente americano sobre derechos humanos, también llamado Pacto de San José.
-- **[Corte Interamericana de Derechos Humanos](../../docs/glosarios/letra-c.md):** Tribunal americano que juzga si un Estado violó la Convención Americana y ordena reparaciones.
-- **[cosa juzgada internacional](../../docs/glosarios/letra-c.md):** El caso ya resuelto por un tribunal internacional no se vuelve a discutir igual.
-- **[deber de adoptar disposiciones de derecho interno](../../docs/glosarios/letra-d.md):** La obligación del Estado de cambiar sus leyes o prácticas para que los derechos se puedan cumplir.
-- **[derecho a la verdad](../../docs/glosarios/letra-d.md):** Derecho de las víctimas y de la sociedad a conocer lo que ocurrió en graves violaciones de derechos humanos.
-- **[desaparición forzada](../../docs/glosarios/letra-d.md):** Cuando agentes del Estado o personas con su apoyo privan de libertad a alguien y niegan saber dónde está.
-- **[ejecución extrajudicial](../../docs/glosarios/letra-e.md):** Matar a una persona por orden o con apoyo del Estado, sin juicio ni proceso legal.
-- **[estándar interamericano](../../docs/glosarios/letra-e.md):** Lo que la jurisprudencia de la Corte Interamericana exige a los Estados en un tema.
-- **[excepción preliminar](../../docs/glosarios/letra-e.md):** Alegación del Estado, al inicio de un caso internacional, para que no se examine el fondo.
-- **[garantías de no repetición](../../docs/glosarios/letra-g.md):** Medidas para que lo ocurrido no vuelva a pasar.
-- **[indemnización compensatoria](../../docs/glosarios/letra-i.md):** Dinero que se paga a la víctima por los daños sufridos.
-- **[informe de admisibilidad](../../docs/glosarios/letra-i.md):** Decisión de la Comisión sobre si una petición cumple los requisitos para ser examinada.
-- **[informe de fondo](../../docs/glosarios/letra-i.md):** Documento de la Comisión que decide si el Estado violó derechos y recomienda qué hacer.
-- **[ley de amnistía](../../docs/glosarios/letra-l.md):** Una ley que perdona delitos del pasado, de modo que no se castigue a sus autores.
-- **[litigio estratégico](../../docs/glosarios/letra-l.md):** Llevar un caso a tribunales para lograr cambios que beneficien a muchas personas.
-- **[medida cautelar](../../docs/glosarios/letra-m.md):** Orden urgente para evitar un daño grave e irreparable mientras se resuelve un asunto.
-- **[medidas de satisfacción](../../docs/glosarios/letra-m.md):** Reparaciones no económicas que reconocen el daño, como disculpas públicas o recordatorios.
-- **[medidas provisionales](../../docs/glosarios/letra-m.md):** Órdenes urgentes de la Corte Interamericana para evitar un daño grave e irreparable a personas.
-- **[obligación de investigar, juzgar y sancionar](../../docs/glosarios/letra-o.md):** Deber del Estado de investigar las violaciones graves y castigar a los responsables.
-- **[obligación de respeto y garantía](../../docs/glosarios/letra-o.md):** Deber del Estado de no violar los derechos y de asegurar que las personas puedan ejercerlos.
-- **[opinión consultiva](../../docs/glosarios/letra-o.md):** Respuesta de un tribunal internacional a una consulta jurídica, sin resolver un conflicto concreto.
-- **[Organización de los Estados Americanos](../../docs/glosarios/letra-o.md):** Organización regional de países del continente americano, de la cual depende el sistema interamericano de derechos humanos.
-- **[Pacto de San José](../../docs/glosarios/letra-p.md):** Otro nombre de la Convención Americana sobre Derechos Humanos.
-- **[petición individual](../../docs/glosarios/letra-p.md):** Denuncia que una persona o grupo presenta ante la Comisión Interamericana por una violación de derechos humanos.
-- **[principio de igualdad y no discriminación](../../docs/glosarios/letra-p.md):** Nadie puede ser tratado peor por razones como su origen, sexo, religión o condición, sin una razón válida.
-- **[principio pro persona](../../docs/glosarios/letra-p.md):** Cuando hay dudas sobre qué norma aplicar, se elige la que protege mejor a la persona.
-- **[prohibición de tortura y tratos crueles](../../docs/glosarios/letra-p.md):** Está prohibido torturar y dar tratos crueles o degradantes a cualquier persona, sin excepciones.
-- **[Protocolo de San Salvador](../../docs/glosarios/letra-p.md):** Tratado americano que agrega derechos económicos, sociales y culturales a la Convención Americana.
-- **[pueblos indígenas](../../docs/glosarios/letra-p.md):** Comunidades originarias que existían antes del Estado y tienen una cultura e identidad propias.
-- **[rehabilitación](../../docs/glosarios/letra-r.md):** Atención médica, psicológica o social para que las víctimas se recuperen del daño sufrido.
-- **[reparación integral](../../docs/glosarios/letra-r.md):** Conjunto de medidas para compensar y remediar el daño a una víctima, no solo con dinero.
-- **[restitución](../../docs/glosarios/letra-r.md):** Reparación que intenta devolver a la víctima a la situación en que estaba antes de la violación.
-- **[restricción legítima de derechos](../../docs/glosarios/letra-r.md):** Una limitación a un derecho que sí es aceptable porque cumple condiciones estrictas.
-- **[solución amistosa](../../docs/glosarios/letra-s.md):** Acuerdo al que llegan la víctima y el Estado, con ayuda de la Comisión, para cerrar el caso.
-- **[supervisión de cumplimiento](../../docs/glosarios/letra-s.md):** Seguimiento que hace un tribunal para comprobar que el Estado cumple lo que ordenó en su sentencia.
-- **[suspensión de garantías](../../docs/glosarios/letra-s.md):** La posibilidad, en emergencias graves, de limitar temporalmente algunos derechos, con reglas estrictas.
-- **[víctima (derechos humanos)](../../docs/glosarios/letra-v.md):** La persona cuyos derechos humanos fueron vulnerados, y a veces también sus familiares.
+- **[autorregulación publicitaria](../../docs/glosarios/letra-a.md):** Normas éticas que se da el propio sector de la publicidad.
+- **[competencia desleal](../../docs/glosarios/letra-c.md):** Prácticas poco honestas para quitar clientes a otros comerciantes.
+- **[concesión de servicio público de telecomunicaciones](../../docs/glosarios/letra-c.md):** Autorización para ofrecer servicios como telefonía o internet al público.
+- **[contrato a distancia](../../docs/glosarios/letra-c.md):** Compra o contrato hecho por internet o teléfono sin presencia física.
+- **[derecho a la información](../../docs/glosarios/letra-d.md):** Derecho a recibir y buscar información de interés público.
+- **[derecho al olvido](../../docs/glosarios/letra-d.md):** Derecho a que información antigua sobre uno deje de aparecer en internet.
+- **[derecho de rectificación](../../docs/glosarios/letra-d.md):** Derecho a corregir en el mismo medio algo falso o agraviante.
+- **[derecho de retracto](../../docs/glosarios/letra-d.md):** Derecho a arrepentirse de una compra dentro de un plazo.
+- **[espectro radioeléctrico](../../docs/glosarios/letra-e.md):** Son las frecuencias del aire usadas por radios, televisión y telefonía móvil.
+- **[firma electrónica](../../docs/glosarios/letra-f.md):** Forma digital de firmar documentos.
+- **[intermediario digital](../../docs/glosarios/letra-i.md):** Plataforma que conecta a usuarios o aloja contenidos de terceros.
+- **[libertad de prensa](../../docs/glosarios/letra-l.md):** Libertad de los medios de comunicación para informar.
+- **[neutralidad de red](../../docs/glosarios/letra-n.md):** Es el principio de que los proveedores de internet no deben favorecer o bloquear contenidos sin justificación.
+- **[neutralidad de red (principio)](../../docs/glosarios/letra-n.md):** Principio de que los proveedores no deben discriminar contenidos en internet.
+- **[notificación y retirada](../../docs/glosarios/letra-n.md):** Aviso a una plataforma para que quite un contenido ilícito.
+- **[patrimonio cultural](../../docs/glosarios/letra-p.md):** Conjunto de bienes de valor histórico, artístico o identitario que el Estado protege.
+- **[portabilidad numérica](../../docs/glosarios/letra-p.md):** Derecho a cambiar de compañía manteniendo el mismo número de teléfono.
+- **[pregunta sugestiva](../../docs/glosarios/letra-p.md):** Pregunta que ya insinúa la respuesta esperada.
+- **[publicidad engañosa](../../docs/glosarios/letra-p.md):** Es un anuncio que induce a error sobre las características o el precio de un producto.
+- **[servicio de telecomunicaciones](../../docs/glosarios/letra-s.md):** Servicio de comunicación a distancia, como telefonía, radio o internet.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 68-17. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 68-18, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 68-22. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 68-23, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Internacional y derechos humanos](../../rutas/internacional.md)
-- [Pueblos indígenas y derechos de grupos](../../rutas/pueblos-indigenas.md)
-- [Defensor de la niñez](../../rutas/defensor-ninez.md)
-- [Derechos humanos y litigio de interés público](../../rutas/derechos-humanos.md)
+- [Propiedad intelectual](../../rutas/propiedad-intelectual.md)
+- [LegalTech e IA](../../rutas/legaltech.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

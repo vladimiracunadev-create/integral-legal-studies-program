@@ -117,7 +117,7 @@
   }
  ],
  "modulos": {
-  "74": {
+  "78": {
    "resumen": "Enseña a escribir como se escribe en el Derecho: con claridad, orden y fundamentos. Recorre la técnica general, los distintos escritos judiciales, los contratos, los dictámenes, la redacción de leyes, la edición y el control de calidad, y el lenguaje claro.",
    "clases": {
     "Claridad, precisión y concisión en el lenguaje jurídico": "Explica por qué la claridad, la precisión y la brevedad son virtudes y cómo se logran con frases cortas y palabras exactas.",
@@ -141,7 +141,7 @@
     "Escritura en inglés jurídico: correspondencia, cláusulas y resúmenes para colegas y clientes extranjeros": "Presenta fórmulas y cuidados para comunicarse por escrito en inglés jurídico con colegas y clientes extranjeros."
    }
   },
-  "75": {
+  "79": {
    "resumen": "Enseña a hablar en el ámbito jurídico: voz y presencia, preparación de una audiencia, alegatos de apertura y clausura, interrogatorios de testigos y peritos, objeciones, negociación y audiencias a distancia. Incluye talleres con retroalimentación.",
    "clases": {
     "Fundamentos de la oratoria forense": "Explica qué es la oratoria forense y qué la diferencia de un discurso común.",
@@ -166,7 +166,7 @@
     "Lenguaje claro oral en la audiencia: explicar actuaciones a víctimas, testigos e imputados sin formación jurídica": "Enseña cómo explicar actuaciones a personas sin formación jurídica con palabras sencillas y trato respetuoso."
    }
   },
-  "76": {
+  "80": {
    "resumen": "Estudia cómo se demuestra un hecho ante un tribunal: qué se prueba, quién debe probar, cómo se valora la prueba y qué tipos hay. Incluye prueba ilícita, cadena de custodia, prueba electrónica, sesgos y estrategias probatorias.",
    "clases": {
     "Concepto y función de la prueba en el proceso": "Explica para qué sirve la prueba y cómo se relaciona con la decisión del juez.",
@@ -196,7 +196,7 @@
     "Careo, reconstitución de hechos y diligencias de contrastación de versiones": "Explica cómo se contrastan versiones distintas mediante careos y reconstrucciones y cuáles son sus límites."
    }
   },
-  "77": {
+  "81": {
    "resumen": "Presenta a las personas y los cargos que forman el sistema de justicia: abogados, jueces, fiscales, defensores, notarios, auxiliares y peritos. Explica cómo se llega a cada cargo, qué funciones tienen, cuáles son sus responsabilidades y cómo se controlan.",
    "clases": {
     "La abogacía: acceso, título y habilitación": "Explica cómo se obtiene el título de abogado y qué requisitos se exigen para ejercer.",
@@ -220,10 +220,13 @@
     "Ejercicio transfronterizo de la abogacía: habilitación y admisión de abogados extranjeros": "Describe qué se requiere para que un abogado extranjero ejerza en Chile y cómo ocurre lo inverso en otros países.",
     "Nombramiento, calificación y remoción de jueces y fiscales": "Explica cómo se designan y evalúan los jueces y fiscales y cuándo pueden ser removidos.",
     "Trayectorias profesionales del abogado: del egreso a la especialización y a los primeros empleos": "Describe los caminos posibles de un abogado joven, desde la práctica hasta las especialidades, y cómo planificar la carrera.",
-    "Comparación de los sistemas de ingreso a los cargos de la justicia: qué se exige y cómo se selecciona": "Compara cómo distintos cargos de la justicia seleccionan a las personas y qué consecuencias tiene cada modelo."
+    "Comparación de los sistemas de ingreso a los cargos de la justicia: qué se exige y cómo se selecciona": "Compara cómo distintos cargos de la justicia seleccionan a las personas y qué consecuencias tiene cada modelo.",
+    "Práctica profesional, requisitos y juramento para obtener el título": "El camino formal desde el egreso hasta la habilitación ante la Corte Suprema.",
+    "La Academia Judicial y el ingreso al Poder Judicial": "Postulación, programa de formación y carrera posterior.",
+    "Concursos para fiscal, defensor, notario y conservador": "Cómo se accede a cada cargo, qué se evalúa y cómo prepararse."
    }
   },
-  "78": {
+  "82": {
    "resumen": "Estudia los deberes del abogado: probidad, lealtad, secreto, conflictos de interés, honorarios, publicidad y responsabilidad. Incluye el uso ético de la inteligencia artificial y los dilemas de la práctica.",
    "clases": {
     "Fundamentos filosóficos de la ética profesional": "Presenta las ideas filosóficas que sustentan la ética profesional y por qué importa para quien ejerce el Derecho.",
@@ -242,7 +245,7 @@
     "Sanciones disciplinarias y civiles por presentar contenido generado por IA sin verificar": "Explica que presentar textos generados por IA con citas no comprobadas puede acarrear responsabilidad disciplinaria o civil según las normas vigentes, que se verifican en la fuente oficial al desarrollar la clase."
    }
   },
-  "79": {
+  "83": {
    "resumen": "Enseña a organizar un estudio jurídico y la relación con el cliente: captación, entrevista, encargo, honorarios, plazos, riesgos, conocimiento y tecnología. Cubre las reuniones clave, el cierre del caso y el desarrollo profesional.",
    "clases": {
     "Modelos de organización de un estudio jurídico": "Compara formas de organizarse, como estudio individual, sociedad de socios o departamento interno.",
@@ -280,7 +283,7 @@
     "Lugar y medios de la reunión con el cliente: privacidad, secreto profesional y reuniones por videoconferencia o con personas privadas de libertad": "Enseña cómo elegir el lugar y el medio de una reunión con el cliente protegiendo la privacidad, incluidas las videoconferencias y las visitas a personas privadas de libertad."
    }
   },
-  "80": {
+  "84": {
    "resumen": "Explica cómo funcionan los tribunales como organizaciones: administración, gestión de causas, estadísticas, diseño de salas, accesibilidad, tramitación electrónica, Oficina Judicial Virtual y audiencias remotas.",
    "clases": {
     "Organización y administración de los tribunales en Chile": "Describe cómo se organizan y administran los tribunales y quién toma las decisiones de gestión.",
@@ -298,7 +301,7 @@
     "Declaración a distancia de testigos y peritos en el proceso penal: identificación, incomunicación y exhibición de prueba": "Describe cómo se declara a distancia, cómo se asegura la identidad y la ausencia de influencias y cómo se exhibe la prueba."
    }
   },
-  "81": {
+  "85": {
    "resumen": "Aborda cómo la tecnología cambia el Derecho: herramientas jurídicas, bases de datos, datos personales, ciberseguridad, evidencia digital, inteligencia artificial, blockchain y criptoactivos. Pone énfasis en verificar resultados, resguardar datos y asumir responsabilidad por el uso.",
    "clases": {
     "Panorama del LegalTech y su ecosistema": "Ofrece un mapa de las herramientas y empresas que aplican tecnología al trabajo jurídico.",
@@ -330,10 +333,12 @@
     "Declaración de uso de IA, trazabilidad, registro de instrucciones y versiones y revisión del trabajo asistido": "Describe cómo declarar el uso de IA, qué registros llevar y cómo revisar un trabajo apoyado en ella.",
     "Taller de detección de errores en textos jurídicos ficticios generados por IA": "Propone un ejercicio con textos ficticios con errores para entrenar la revisión crítica.",
     "Responsabilidad penal y civil por daños causados por sistemas de inteligencia artificial": "Presenta los criterios para establecer quién responde cuando un sistema causa un daño.",
-    "Auditoría independiente de algoritmos en la justicia: modelos y experiencias comparadas": "Explica cómo se revisan de manera independiente los algoritmos usados en la justicia y qué experiencias existen."
+    "Auditoría independiente de algoritmos en la justicia: modelos y experiencias comparadas": "Explica cómo se revisan de manera independiente los algoritmos usados en la justicia y qué experiencias existen.",
+    "Ley marco de ciberseguridad y deberes de reporte": "Sujetos obligados, autoridad competente, incidentes y sanciones.",
+    "La regulación chilena de la inteligencia artificial en tramitación": "Contenido del proyecto, estado verificado y diferencias con una ley vigente."
    }
   },
-  "82": {
+  "86": {
    "resumen": "Usa el estudio crítico de casos para aprender de las fallas de la justicia: causas de errores, condenas erróneas, reconocimientos, pericias dudosas, crisis de confianza y reformas. Se trabaja con método y respeto, sin reproducir datos de personas reales.",
    "clases": {
     "Método de estudio de casos y su uso crítico": "Explica cómo se estudia un caso de manera crítica y cómo evitar extraer conclusiones apresuradas.",
@@ -348,7 +353,7 @@
     "Lecciones de prevención y buenas prácticas": "Sintetiza prácticas que reducen el riesgo de errores y mejoran la calidad de la justicia."
    }
   },
-  "83": {
+  "87": {
    "resumen": "Es el taller del programa: se practica con casos ficticios y roles. Recorre la entrevista al cliente, el análisis, la estrategia, la redacción, la prueba, la simulación de audiencias, la negociación y la evaluación, incluyendo juicios simulados completos y audiencias de distintos sistemas.",
    "clases": {
     "Metodología de la clínica jurídica": "Explica cómo funciona una clínica jurídica y qué se aprende al trabajar con casos simulados.",
@@ -389,7 +394,7 @@
     "Simulación de audiencia de familia: alimentos y cuidado personal": "Propone una práctica de audiencia de familia sobre alimentos y cuidado personal con casos ficticios."
    }
   },
-  "84": {
+  "88": {
    "resumen": "Reúne todo lo aprendido en un recorrido completo de un caso ficticio: definición, discusión y prueba, sentencia, recursos, cumplimiento y ejecución, con análisis ético, actualización, verificación de fuentes, presentación oral y plan de mejora profesional.",
    "clases": {
     "Definición del caso y plan de trabajo del proyecto": "Explica cómo definir el caso ficticio y organizar el trabajo del proyecto.",

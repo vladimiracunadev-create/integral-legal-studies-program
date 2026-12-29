@@ -3,9 +3,9 @@
 
 # Bloque I · Materias especiales y transversales
 
-**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
+**Integral Legal Studies Program · 100 módulos · 2.183 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.183-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-100-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -15,9 +15,9 @@
 <!-- cabecera:fin -->
 > Materias de especialización y enfoques transversales que complementan el núcleo del programa: electoral, indígena, género, previsión, sector asociativo, defensa, recursos del mar, y las miradas económica, sociológica, estadística y de emergencias.
 
-## 85 · Derecho electoral, partidos políticos y participación ciudadana
+## 89 · Derecho electoral, partidos políticos y participación ciudadana
 Objetivo: comprender el sistema electoral chileno, la organización de los partidos y los mecanismos de participación y control de la política.
-Prerrequisitos: 10, 13
+Prerrequisitos: 11, 14
 - Sufragio, padrón y principios del derecho electoral
 - Sistemas electorales y fórmulas de conversión de votos en escaños
 - Inscripción automática y voto obligatorio en el sistema chileno
@@ -34,9 +34,9 @@ Prerrequisitos: 10, 13
 - Intervencionismo electoral: intervención de funcionarios en campañas y reflejo en la probidad
 - Financiamiento irregular de campañas y vínculos entre política y corrupción
 
-## 86 · Pueblos indígenas y derecho
+## 90 · Pueblos indígenas y derecho
 Objetivo: analizar el estatuto jurídico de los pueblos indígenas en Chile y los estándares internacionales aplicables.
-Prerrequisitos: 10, 11, 67
+Prerrequisitos: 11, 12, 71
 - Reconocimiento constitucional y legal de los pueblos originarios
 - Convenio 169 de la OIT y su aplicación interna
 - Declaración de la ONU sobre derechos de los pueblos indígenas
@@ -51,9 +51,9 @@ Prerrequisitos: 10, 11, 67
 - Peritajes culturales e informes antropológicos en juicio
 - Rapa Nui: régimen jurídico especial y derechos del pueblo rapanui
 
-## 87 · Género, no discriminación y violencia contra las mujeres
+## 91 · Género, no discriminación y violencia contra las mujeres
 Objetivo: aplicar la igualdad, la no discriminación y el enfoque de género al análisis jurídico y a la solución de casos.
-Prerrequisitos: 10, 11, 67
+Prerrequisitos: 11, 12, 71
 - Igualdad formal, sustantiva y no discriminación
 - Categorías sospechosas y discriminación indirecta
 - Sexo, género y construcción jurídica de la diferencia
@@ -69,9 +69,9 @@ Prerrequisitos: 10, 11, 67
 - Diversidad sexual, identidad de género y reconocimiento legal
 - Institucionalidad de género y políticas públicas de igualdad
 
-## 88 · Previsión social y sistema de pensiones
+## 92 · Previsión social y sistema de pensiones
 Objetivo: (Materia en reforma: la vigencia de cada institución es PENDIENTE DE VERIFICAR al redactar la clase.) dominar la estructura y las prestaciones de la seguridad social chilena y su litigación.
-Prerrequisitos: 10, 45
+Prerrequisitos: 11, 48
 - Principios y fuentes del derecho de la seguridad social
 - Evolución histórica de la previsión en Chile
 - Sistema de capitalización individual y administradoras de fondos
@@ -86,10 +86,13 @@ Prerrequisitos: 10, 45
 - Reclamaciones previsionales y litigación ante tribunales
 - Cajas de compensación y crédito social: régimen y fiscalización
 - Asignación familiar y subsidio familiar: beneficiarios, requisitos, pago y reclamación
+- La reforma previsional y el Seguro Social
+- Cotización con cargo al empleador y su implementación gradual
+- Beneficios y compensaciones de la reforma de pensiones
 
-## 89 · Fundaciones, corporaciones y organizaciones sin fines de lucro
+## 93 · Fundaciones, corporaciones y organizaciones sin fines de lucro
 Objetivo: conocer el régimen de las personas jurídicas sin fines de lucro y su gestión jurídica.
-Prerrequisitos: 13, 20
+Prerrequisitos: 14, 22
 - Personas jurídicas sin fines de lucro: concepto y clasificación
 - Constitución, estatutos y otorgamiento de personalidad jurídica
 - Registro nacional de personas jurídicas sin fines de lucro
@@ -101,9 +104,9 @@ Prerrequisitos: 13, 20
 - Voluntariado y trabajo en organizaciones sociales
 - Cumplimiento, transparencia y prevención de lavado en el tercer sector
 
-## 90 · Defensa nacional, derecho militar y justicia militar
+## 94 · Defensa nacional, derecho militar y justicia militar
 Objetivo: comprender el marco jurídico de la defensa, la jurisdicción militar y sus límites constitucionales y convencionales.
-Prerrequisitos: 10, 11, 71
+Prerrequisitos: 11, 12, 75
 - Defensa nacional y Fuerzas Armadas en la Constitución
 - Subordinación al poder civil y control civil de la defensa
 - Estados de excepción constitucional y empleo de las Fuerzas Armadas
@@ -116,9 +119,9 @@ Prerrequisitos: 10, 11, 71
 - Seguridad pública, orden público y uso de la fuerza
 - Audiencias y diligencias ante la justicia militar y la Corte Marcial
 
-## 91 · Pesca, acuicultura, recursos forestales y del mar
+## 95 · Pesca, acuicultura, recursos forestales y del mar
 Objetivo: dominar el régimen jurídico de los recursos hidrobiológicos, forestales y del espacio marítimo.
-Prerrequisitos: 10, 13, 58, 59
+Prerrequisitos: 11, 14, 62, 63
 - Convención sobre el Derecho del Mar y zonas marítimas
 - Dominio y uso de los recursos hidrobiológicos
 - Autoridad pesquera y Subsecretaría de Pesca y Acuicultura
@@ -132,9 +135,9 @@ Prerrequisitos: 10, 13, 58, 59
 - Áreas protegidas, conservación y biodiversidad marina
 - Pesca ilegal y cooperación internacional
 
-## 92 · Análisis económico del Derecho y políticas públicas
+## 96 · Análisis económico del Derecho y políticas públicas
 Objetivo: usar herramientas económicas para evaluar normas, diseñar políticas y reconocer los límites del análisis.
-Prerrequisitos: 13, 20
+Prerrequisitos: 14, 22
 - Fundamentos del análisis económico del Derecho
 - Eficiencia, óptimo de Pareto y criterio de Kaldor-Hicks
 - Costos de transacción y teorema de Coase
@@ -147,10 +150,13 @@ Prerrequisitos: 13, 20
 - Evaluación de impacto regulatorio y mejora regulatoria
 - Diseño de políticas públicas y litigio estratégico
 - Límites éticos y críticas al análisis económico
+- Nociones de microeconomía para juristas
+- Nociones de macroeconomía para juristas
+- Cómo leer datos y argumentos económicos
 
-## 93 · Sociología jurídica y ciencias sociales del Derecho
+## 97 · Sociología jurídica y ciencias sociales del Derecho
 Objetivo: comprender el Derecho como fenómeno social y aplicar métodos empíricos a su estudio.
-Prerrequisitos: 01, 10
+Prerrequisitos: 01, 11
 - Derecho y sociedad: clásicos de la sociología jurídica
 - Eficacia social de la norma y brecha entre ley y práctica
 - Control social, conflicto y derecho
@@ -163,9 +169,9 @@ Prerrequisitos: 01, 10
 - Jurimetría y estudio cuantitativo de la jurisprudencia
 - Captura del Estado y clientelismo: enfoques sociológicos
 
-## 94 · Estadística, probabilidad y razonamiento cuantitativo en la prueba
+## 98 · Estadística, probabilidad y razonamiento cuantitativo en la prueba
 Objetivo: razonar correctamente con números en el proceso y evaluar críticamente la evidencia estadística y científica.
-Prerrequisitos: 76
+Prerrequisitos: 80
 - Probabilidad básica: eventos, espacio muestral y reglas
 - Probabilidad condicional e independencia
 - Teorema de Bayes aplicado a la prueba
@@ -180,9 +186,9 @@ Prerrequisitos: 76
 - Visualización crítica de datos y gráficos engañosos
 - Estadísticas oficiales y datos judiciales abiertos
 
-## 95 · Emergencias, catástrofes y protección civil
+## 99 · Emergencias, catástrofes y protección civil
 Objetivo: analizar el marco jurídico de la gestión del riesgo, la respuesta a catástrofes y la reparación posterior.
-Prerrequisitos: 10, 13, 56
+Prerrequisitos: 11, 14, 60
 - Sistema nacional de protección civil y gestión del riesgo
 - Servicio nacional de prevención y respuesta ante desastres
 - Zona de catástrofe y atribuciones extraordinarias
@@ -195,9 +201,9 @@ Prerrequisitos: 10, 13, 56
 - Desplazamiento, migración climática y protección internacional
 - Cuerpo de Bomberos: naturaleza jurídica, voluntariado y responsabilidad
 
-## 96 · Persuasión, retórica y comunicación jurídica
+## 100 · Persuasión, retórica y comunicación jurídica
 Objetivo: aprender a convencer con método, claridad y límites éticos: retórica, narrativa del caso, negociación, comunicación con el cliente y con el público, y cómo llevar un caso a instancias superiores.
-Prerrequisitos: 05, 74, 75, 78
+Prerrequisitos: 05, 78, 79, 82
 - Retórica clásica y su vigencia en el Derecho
 - Ethos, pathos y logos en el discurso jurídico
 - Auditorio y contexto: persuadir al juez, al tribunal oral, a la contraparte y al cliente

@@ -1,95 +1,95 @@
 {
- "de_que_trata": "El módulo explica cómo se financian las personas y las empresas, y cómo se vigila ese financiamiento. Parte con el sistema financiero chileno y sus reguladores, y con la supervisión de la banca. Sigue con los contratos de crédito, las tarjetas, el factoring, los créditos de consumo, la cuenta corriente, los cheques, los medios de pago y los títulos de crédito: letra de cambio, pagaré y factura. Se suman las garantías bancarias y el financiamiento estructurado.\n\nLa segunda parte entra al mercado de valores: oferta pública, emisores, intermediarios, bolsas, fondos de inversión y administración de fondos, y los mecanismos de emisión de acciones, bonos y securitización. Se estudia también la información privilegiada, la manipulación de mercado, los hechos esenciales y las facultades sancionatorias de la Comisión para el Mercado Financiero.\n\nLa tercera parte trata de tecnología y riesgos: prevención de lavado de activos y financiamiento del terrorismo, servicios financieros tecnológicos, criptoactivos con una mirada comparada, y protección de datos en finanzas abiertas.\n\nSe usan casos FICTICIOS, como un crédito a una pyme o una oferta de bonos, para que cada pieza se vea funcionar.",
- "por_que_aqui": "El módulo requiere Obligaciones, Contratos civiles, Sociedades y gobierno corporativo y Derecho tributario, porque cada operación financiera combina un contrato, una sociedad que lo celebra y un efecto tributario. Por eso se estudia con varias bases ya firmes.\n\nSe relaciona con Contabilidad, finanzas y peritaje económico, que da el lenguaje de los números; con Delitos económicos y compliance, por información privilegiada, lavado de activos y fraude; con Insolvencia, por el incumplimiento del crédito; con Libre competencia y protección del consumidor, por los créditos al consumo; y con Seguros, otro sector regulado de la economía. También mira hacia Transparencia, datos personales y gobierno abierto, por las finanzas abiertas.\n\nDentro del bloque da el panorama del dinero que se presta, se invierte y se transfiere, antes de entrar a Seguros, donde el objeto del contrato es el riesgo.",
- "antes_de_empezar": "Conviene conocer el contrato de mutuo y el pagaré en términos básicos. No hace falta saber de inversiones. Un buen hábito es ubicar siempre a tres actores: quien presta o invierte, quien recibe y quien regula.\n\nLas normas financieras cambian con frecuencia y cada reguladora publica sus criterios. Por eso, cada vez que una clase use una regla concreta, se verifica en el sitio de la Comisión para el Mercado Financiero y en la norma vigente. No se da asesoría de inversión: el módulo explica el marco jurídico, no recomienda productos.",
+ "de_que_trata": "Este módulo sigue el camino de una deuda que no se paga. Parte de una idea sencilla: el patrimonio del deudor es la garantía general de todos sus acreedores, y por eso existen preferencias para ordenar quién cobra primero. Luego sigue la cobranza extrajudicial y la prescripción de las deudas, el juicio ejecutivo, el cumplimiento de títulos, el embargo, el remate y las tercerías.\n\nCuando las deudas superan lo que una persona o empresa puede pagar, aparecen los procedimientos concursales. El módulo explica la reorganización y la liquidación de la empresa deudora, el acuerdo de reorganización judicial y extrajudicial, la verificación de créditos, la junta de acreedores, la realización de bienes, el pago, las acciones revocatorias, la responsabilidad concursal y los procedimientos para personas deudoras.\n\nSe agregan los delitos concursales, la insolvencia transfronteriza y la mirada comparada. En la parte práctica se trabajan reuniones de acreedores, audiencias de votación y la coordinación de crisis con administradores y acreedores.\n\nCon casos FICTICIOS, el lector aprende a comprender la posición de quien cobra y la de quien debe, y a distinguir cuándo corresponde reorganizar y cuándo liquidar.",
+ "por_que_aqui": "El módulo requiere Contratos civiles, Procesal civil: teoría general y juicio ordinario y Procesos especiales, recursos y ejecución. Se necesita saber cómo se incumple un contrato, cómo funciona el proceso civil y qué es un título ejecutivo. Sociedades y gobierno corporativo no es prerrequisito, pero ayuda cuando la deudora es una empresa. Por eso se ubica después de los módulos de procesal y de contratos.\n\nSe vincula con Delitos económicos y compliance, porque los delitos concursales y la insolvencia fraudulenta se estudian desde ambas orillas; con Contratos comerciales, por las garantías y el efecto del incumplimiento; con Derecho tributario, por créditos fiscales; y con Banca, mercado de valores y fintech, por los acreedores financieros.\n\nEs el módulo que enseña cómo el Derecho trata una crisis financiera, desde la deuda corriente hasta el concurso.",
+ "antes_de_empezar": "Hay que tener claro qué es una obligación, qué es un título que permite cobrar y cómo se notifica en un juicio. No se necesita contabilidad avanzada. Un buen hábito es dibujar siempre dos columnas con activos y deudas de un deudor FICTICIO, para ver qué pasa con cada acreedor.\n\nLos plazos, quórums de votación y montos mínimos se verifican en la norma vigente y en el sitio oficial correspondiente. No uses datos de personas reales: los ejemplos son inventados.",
  "conceptos_clave": [
   {
-   "titulo": "Regulador y supervisado",
-   "texto": "Cada actor financiero tiene un supervisor que fija reglas, vigila y sanciona. Entender quién regula a quién ayuda a saber ante quién reclamar."
+   "titulo": "Prenda general y preferencias",
+   "texto": "Todos los bienes del deudor responden por sus deudas, pero algunos acreedores cobran antes según la ley, como ciertos créditos laborales, fiscales o con garantía real; el orden exacto se verifica en la fuente oficial. Piensa en una fila donde algunos tienen un lugar adelantado."
   },
   {
-   "titulo": "Título de crédito",
-   "texto": "Es un documento que incorpora un derecho de cobro y circula con reglas propias. Un pagaré FICTICIO puede cobrarse por la vía ejecutiva si cumple sus requisitos."
+   "titulo": "Juicio ejecutivo",
+   "texto": "Procede cuando existe un título que lleva fuerza ejecutiva. Es más rápido que un juicio ordinario porque la deuda ya consta. La defensa del deudor se limita a excepciones previstas."
   },
   {
-   "titulo": "Oferta pública y revelación",
-   "texto": "Quien ofrece valores al público debe entregar información veraz y completa. La regla busca que quien invierte decida con conocimiento, y no por rumor."
+   "titulo": "Reorganización y liquidación",
+   "texto": "La reorganización busca salvar una empresa viable con un acuerdo con sus acreedores; la liquidación vende los bienes para pagar. Elegir bien depende de si el negocio tiene futuro."
   },
   {
-   "titulo": "Información privilegiada",
-   "texto": "Es información relevante y no pública que otorga ventaja. Usarla para operar es una infracción, y los hechos esenciales buscan que la información se conozca de modo parejo."
+   "titulo": "Junta de acreedores",
+   "texto": "Es el órgano donde los acreedores votan acuerdos. En general, el resultado obliga a todos, incluso a quienes votaron en contra, si se alcanzan las mayorías que fija la ley. Preparar la mesa y los votos es parte del trabajo."
   },
   {
-   "titulo": "Servicios financieros tecnológicos",
-   "texto": "La tecnología permite nuevos intermediarios, como plataformas de pagos o de financiamiento. Se regulan para proteger a usuarios y la estabilidad del sistema, y se comparan con regulaciones de otros países."
+   "titulo": "Acciones revocatorias",
+   "texto": "Permiten dejar sin efecto ciertos actos del deudor hechos antes de la liquidación o del inicio del procedimiento concursal que perjudican a los acreedores, como vender un bien a un familiar a precio muy bajo."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que todo producto financiero está regulado igual.",
-   "correccion": "Cada actor y producto tiene regulación propia o no la tiene; se verifica caso a caso."
+   "error": "Creer que todas las deudas se cobran con el mismo procedimiento.",
+   "correccion": "Hay cobranza extrajudicial, ejecutiva y concursal, cada una con requisitos."
   },
   {
-   "error": "Pensar que un cheque garantiza el pago.",
-   "correccion": "Puede rebotar; sus requisitos y consecuencias se regulan."
+   "error": "Pensar que prescripción borra la deuda sin más.",
+   "correccion": "La prescripción debe alegarse y tiene condiciones; se verifica en la norma."
   },
   {
-   "error": "Confundir factoring con crédito común.",
-   "correccion": "Implica ceder una factura o documento a cambio de dinero; su estructura es distinta."
+   "error": "Confundir embargo con remate.",
+   "correccion": "El embargo es la afectación del bien; el remate es su venta para pagar."
   },
   {
-   "error": "Asumir que la manipulación de mercado solo se da en grandes operaciones.",
-   "correccion": "Se evalúa por la conducta y su efecto, no solo por el tamaño."
+   "error": "Asumir que un concurso castiga siempre al deudor.",
+   "correccion": "También ofrece salidas ordenadas y protección para continuar la actividad."
   },
   {
-   "error": "Pensar que criptoactivos están fuera del Derecho.",
-   "correccion": "Hay regulación parcial y debates comparados; se estudia caso a caso."
+   "error": "Olvidar la responsabilidad de quienes administran.",
+   "correccion": "Los administradores pueden responder por actuaciones durante la crisis."
   },
   {
-   "error": "Entender el módulo como consejo de inversión.",
-   "correccion": "Es una explicación jurídica, no una recomendación personal."
+   "error": "Pasar por alto la dimensión internacional.",
+   "correccion": "Hay empresas con bienes en varios países; se estudia la insolvencia transfronteriza."
   }
  ],
  "al_terminar": [
-  "Podrás identificar los reguladores del sistema financiero y sus funciones.",
-  "Podrás explicar los contratos bancarios y de crédito más comunes con ejemplos FICTICIOS.",
-  "Podrás distinguir letra de cambio, pagaré, factura y cheque.",
-  "Podrás describir cómo funciona una oferta pública de valores y quiénes intervienen.",
-  "Podrás explicar la información privilegiada, la manipulación de mercado y los hechos esenciales.",
-  "Podrás reconocer las obligaciones de prevención de lavado de activos.",
-  "Podrás comparar enfoques regulatorios sobre servicios financieros tecnológicos y criptoactivos."
+  "Podrás explicar el derecho de prenda general y ordenar las preferencias de pago.",
+  "Podrás seguir la cobranza desde la gestión extrajudicial hasta el juicio ejecutivo.",
+  "Podrás distinguir embargo, remate y tercería.",
+  "Podrás comparar reorganización y liquidación de una empresa FICTICIA.",
+  "Podrás describir la verificación de créditos y la votación de acuerdos en la junta.",
+  "Podrás reconocer acciones revocatorias y responsabilidades concursales.",
+  "Podrás identificar delitos concursales y el tratamiento de la insolvencia transfronteriza."
  ],
- "como_estudiar": "Recorre el módulo en tres tandas: banca y créditos, mercado de valores y riesgos y tecnología. Para cada producto, haz una ficha con partes, documento, regulador y riesgo. Con un caso FICTICIO de pyme que pide un crédito y emite bonos, sigue el recorrido jurídico completo.\n\nEn el laboratorio adversarial te darán el relato FICTICIO de una pyme que pide un crédito y emite bonos, con un producto mal clasificado, por ejemplo un factoring tratado como préstamo, y una regla que ya no rige: márcalos y justifícalo con la fuente oficial. Luego resuelve la evaluación aplicada y la integración, y desconfía de las explicaciones de IA sobre criptoactivos y servicios fintech, que cambian rápido y nunca son fuente.",
+ "como_estudiar": "Sigue el curso de la deuda: cobranza, ejecución, concurso. En cada fase arma un diagrama de flujo con quién actúa, ante quién, qué se discute y cómo termina. Con un caso FICTICIO de empresa en crisis, realiza dos versiones: una de reorganización y otra de liquidación, y compara resultados.\n\nEl laboratorio adversarial de este módulo plantea crisis FICTICIAS con errores sembrados: un acreedor que cobra por la vía equivocada, una preferencia mal ordenada, un acuerdo votado sin las mayorías debidas. Debes detectarlos y explicar la consecuencia. Si una IA te explica mayorías o plazos de un concurso, contrástalo con la fuente. Resuelve luego la evaluación aplicada y la integración, y verifica en la fuente oficial cada quórum y plazo.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente de las normas bancarias, de valores y de servicios financieros, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente y fecha de publicación de las normas de cobranza y de procedimientos concursales, para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Comisión para el Mercado Financiero",
-   "descripcion": "Regulación y supervisión bancaria, de valores y de seguros.",
-   "url": "https://www.cmfchile.cl"
-  },
-  {
-   "nombre": "Unidad de Análisis Financiero",
-   "descripcion": "Prevención del lavado de activos y del financiamiento del terrorismo, distinta de la Comisión para el Mercado Financiero.",
-   "url": "https://www.uaf.cl"
-  },
-  {
-   "nombre": "Servicio Nacional del Consumidor",
-   "descripcion": "Derechos del consumidor financiero.",
-   "url": "https://www.sernac.cl"
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Tribunales civiles, juicios ejecutivos y causas concursales, para ubicar tribunal, rol y fecha de las resoluciones que se estudian.",
+   "url": "https://www.pjud.cl"
   },
   {
    "nombre": "Servicio de Impuestos Internos",
-   "descripcion": "Efectos tributarios de operaciones financieras.",
+   "descripcion": "Créditos fiscales y tributación en la insolvencia.",
    "url": "https://www.sii.cl"
   },
   {
-   "nombre": "Poder Judicial de Chile",
-   "descripcion": "Resoluciones sobre cobro de créditos, cheques y pagarés, que se citan con tribunal, rol y fecha.",
-   "url": "https://www.pjud.cl"
+   "nombre": "Tesorería General de la República",
+   "descripcion": "Cobro de obligaciones fiscales y su lugar entre los acreedores de un deudor.",
+   "url": "https://www.tgr.cl"
+  },
+  {
+   "nombre": "Comisión de las Naciones Unidas para el Derecho Mercantil Internacional",
+   "descripcion": "Textos modelo sobre insolvencia y cooperación transfronteriza, útiles para la clase de insolvencia transfronteriza y derecho comparado.",
+   "url": "https://uncitral.un.org"
+  },
+  {
+   "nombre": "Superintendencia de Insolvencia y Reemprendimiento",
+   "descripcion": "Organismo del procedimiento concursal: punto de partida para liquidación y reorganización.",
+   "url": "https://www.superir.gob.cl"
   }
  ]
 }
