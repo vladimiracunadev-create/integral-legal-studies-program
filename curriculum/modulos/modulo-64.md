@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 64 · Transporte, marítimo, aeronáutico y espacial
+# Módulo 64 · Telecomunicaciones, medios, publicidad y plataformas
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,137 +16,169 @@
 
 ![Módulo 64](../../assets/modulos/modulo-64.svg)
 
-**Bloque F · Sectores regulados y especiales** · 14 clases (11 de contenido y 3 de cierre) · Clases 64-01–64-14 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 24 clases (21 de contenido y 3 de cierre) · Clases 64-01–64-24 · Jurisdicción principal: Chile
 
 [← Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 65 →](modulo-65.md)
 
 ## 🎯 Objetivo
 
-conocer los regímenes del transporte terrestre, marítimo, aéreo y espacial y sus reglas de responsabilidad.
+comprender la regulación de comunicaciones, contenidos y servicios digitales y sus efectos sobre derechos y consumidores.
 
 ## 📖 De qué trata
 
-Recorre el Derecho del transporte en tierra, mar, aire y espacio, junto con el régimen portuario. Explica contratos, responsabilidad, seguros y autoridades. Sirve para resolver casos de accidentes, mercaderías, pasajeros y navegación.
+Trata telecomunicaciones, medios, publicidad y plataformas digitales. Equilibra libertad de expresión, honra, derechos del usuario y responsabilidad de intermediarios, incluyendo la relación entre prensa y proceso penal. Sirve para analizar conflictos de contenidos y servicios en línea y fuera de línea.
 
-El módulo recorre los medios por los que se mueven las personas y las cosas: tierra, mar, aire y espacio. Parte con el transporte terrestre: contrato de transporte de personas y mercaderías, ley de tránsito, licencias, responsabilidad por accidentes y regulación del transporte público.
+El módulo estudia cómo se regulan los canales por los que circulan la voz, la imagen y los datos, y qué límites tienen los contenidos. La primera parte trata de telecomunicaciones: la ley general, la Subsecretaría, las concesiones, permisos y espectro radioeléctrico, los derechos de los usuarios, la neutralidad de red y la libre competencia en el sector.
 
-La segunda parte entra al derecho marítimo: nave, armador y la Dirección General del Territorio Marítimo y Marina Mercante; contrato de fletamento, conocimiento de embarque, avería gruesa, abordaje, salvamento y contaminación marina; y el régimen portuario con puertos, empresas portuarias y concesiones.
+La segunda parte entra a la libertad de expresión y los medios: prensa, derecho a la información, regulación de contenidos y rol del Consejo Nacional de Televisión, publicidad con sus límites y su autorregulación, derecho a la honra, rectificación y responsabilidad de los medios. Se agregan la actividad audiovisual y cinematográfica con su fomento y calificación.
 
-La tercera parte trata del derecho aeronáutico y del espacial: Código Aeronáutico, Dirección General de Aeronáutica Civil, transporte aéreo, Convenio de Montreal y derechos del pasajero, y tratados y responsabilidad internacional en el espacio. La parte final sobre seguros del transporte y responsabilidad del porteador conecta los modos entre sí.
+La tercera parte lleva a lo digital: comercio electrónico y contratación a distancia, responsabilidad de plataformas e intermediarios, moderación de contenidos y remoción por infracción de derechos, y regulación de servicios digitales e inteligencia artificial desde una mirada comparada. Se suma un bloque sobre prensa y proceso penal: acceso a tribunales, reserva de la investigación, secreto de las fuentes, juicios paralelos, protección de periodistas y vías judiciales urgentes contra contenido en línea.
 
-El hilo común es la responsabilidad: quién responde cuando la carga se pierde, el pasajero se retrasa o hay un accidente. Se trabaja con casos FICTICIOS: un camión que entrega tarde, un buque con carga dañada, un vuelo cancelado.
+Los casos son FICTICIOS, como un medio que publica un rumor o una plataforma que no remueve una imagen.
+
+Una clase aplica a plataformas, criptoactivos y datos el llamado «protocolo de vacío legal»: un método de análisis para situaciones nuevas que la ley no regula con claridad. Su contenido exacto se define al desarrollar la clase; mientras tanto, el criterio es ubicar la norma más cercana, comparar con otros sistemas y declarar qué queda sin resolver.
 
 ![Recorrido de las clases del módulo 64](../../assets/modulos/modulo-64-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Responsabilidad civil contractual y extracontractual. Lo primero, por la intervención de autoridades de tránsito, marítimas y aeronáuticas; lo segundo, porque el centro del transporte es la responsabilidad por daños y pérdidas.
+Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Contratos civiles. Las concesiones y la regulación sectorial son derecho administrativo, y el comercio electrónico y la contratación a distancia se apoyan en la teoría del contrato.
 
-Se conecta con Seguros, que trata los seguros del transporte; con Contratos comerciales y fusiones y adquisiciones, por los contratos de transporte y logística; con Comercio internacional, inversión y arbitraje internacional, por el transporte de mercancías; con Derecho tributario y Litigación tributaria y aduanera, por el régimen aduanero de las cargas; con Derecho ambiental, por contaminación marina; y con Derecho internacional público y tratados, por el derecho espacial.
+Se conecta con Derechos fundamentales y garantías constitucionales, que fundamentan la libertad de expresión y la honra; con Libre competencia y protección del consumidor, por la neutralidad y los derechos del usuario; con Transparencia, datos personales y gobierno abierto, y con LegalTech, datos, ciberseguridad e inteligencia artificial jurídica; con Ciberdelitos, OSINT y forensia digital, por la responsabilidad en línea; y con Proceso penal, por la relación entre prensa y reserva de la investigación. También con Propiedad intelectual e industrial, por el contenido.
 
-Al cerrarlo, quien estudia puede seguir una misma carga FICTICIA por camión, buque y avión y decir en cada tramo qué contrato, qué autoridad y qué régimen de responsabilidad se aplican.
+Al cerrarlo, quien estudia puede tomar un conflicto FICTICIO en línea o en un medio, nombrar los derechos que chocan y señalar qué vía, administrativa o judicial, corresponde primero.
 
 ## 🧰 Antes de empezar
 
-No se requiere conocimiento técnico de navegación ni de aviación. Se explican los términos con ejemplos simples. Conviene tener una idea clara de qué es un contrato de transporte: alguien se obliga a trasladar personas o cosas de un lugar a otro por un precio.
+No se necesitan conocimientos técnicos de redes. Sí conviene tener claro el significado de la libertad de expresión como derecho que tiene límites. Es útil seguir un caso FICTICIO de una publicación polémica y preguntarse qué derechos chocan.
 
-Para cada modo de transporte, completa una ficha con cuatro datos: el contrato, la autoridad, quién responde y hasta dónde. Los convenios internacionales se citan por su nombre desde la fuente oficial, sin transcribir números, y los límites de responsabilidad se verifican en el texto vigente. Los casos son FICTICIOS.
+Para ordenar cada conflicto FICTICIO, responde cuatro preguntas: quién habla, quién resulta afectado, por qué canal se difunde y si hay una vía urgente. Las normas de plataformas e inteligencia artificial son cambiantes y se comparan entre países; se verifica cada regla en la fuente oficial. El módulo no ofrece asesoría sobre un caso real.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-64-01"></a>
-- **64-01 · Contrato de transporte terrestre de personas y mercaderías** — Explica el contrato por el que alguien traslada personas o cosas por tierra a cambio de un precio, y las obligaciones del porteador, como entregar a salvo y a tiempo.  
-  <sub>[← 63-24](modulo-63.md#clase-63-24) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-02 →](#clase-64-02)</sub>
+- **64-01 · Ley General de Telecomunicaciones y Subsecretaría de Telecomunicaciones** — Presenta la ley que ordena el sector de las telecomunicaciones y qué hace la Subsecretaría que lo dirige. Sirve para ubicar quién regula la telefonía, internet y la radio.  
+  <sub>[← 63-31](modulo-63.md#clase-63-31) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-02 →](#clase-64-02)</sub>
 <a id="clase-64-02"></a>
-- **64-02 · Ley de Tránsito, licencias y responsabilidad por accidentes** — Presenta las reglas del tránsito y de las licencias de conducir y cuándo quien conduce responde por un accidente.  
+- **64-02 · Concesiones, permisos y espectro radioeléctrico** — Explica cómo se autoriza operar una radio o una red, y por qué las frecuencias del espectro, que son limitadas, se asignan de forma ordenada.  
   <sub>[← 64-01](#clase-64-01) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-03 →](#clase-64-03)</sub>
 <a id="clase-64-03"></a>
-- **64-03 · Transporte público y regulación de servicios** — Estudia cómo se regulan los buses, taxis y otros servicios públicos de pasajeros, y qué derechos tiene quien los usa.  
+- **64-03 · Derechos del usuario de servicios de telecomunicaciones** — Estudia los derechos de quien contrata telefonía o internet, como recibir información y un servicio de calidad, y cómo se reclama.  
   <sub>[← 64-02](#clase-64-02) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-04 →](#clase-64-04)</sub>
 <a id="clase-64-04"></a>
-- **64-04 · Derecho marítimo: nave, armador y Dirección General del Territorio Marítimo** — Introduce las ideas básicas del derecho del mar: qué es una nave, quién la explota como armador y qué hace la autoridad marítima.  
+- **64-04 · Neutralidad de red y libre competencia en el sector** — Explica la idea de que el tráfico de internet se trate sin favorecer a algunos, y cómo se vincula con evitar abusos entre empresas.  
   <sub>[← 64-03](#clase-64-03) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-05 →](#clase-64-05)</sub>
 <a id="clase-64-05"></a>
-- **64-05 · Contrato de fletamento, conocimiento de embarque y avería gruesa** — Compara el contrato para usar un buque, el documento que acredita la carga embarcada y la avería gruesa, que reparte entre los interesados los sacrificios hechos para salvar la expedición.  
+- **64-05 · Libertad de expresión, prensa y derecho a la información** — Compara la libertad de decir y publicar, la labor de la prensa y el derecho de las personas a recibir información, y cuándo se limitan.  
   <sub>[← 64-04](#clase-64-04) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-06 →](#clase-64-06)</sub>
 <a id="clase-64-06"></a>
-- **64-06 · Abordaje, salvamento y contaminación marina** — Estudia tres hechos del mar: el choque entre naves, el rescate de una nave o de su carga y la contaminación marina, con sus responsabilidades.  
+- **64-06 · Consejo Nacional de Televisión y regulación de contenidos** — Presenta el organismo que supervisa la televisión y cómo regula contenidos, por ejemplo para proteger a la infancia.  
   <sub>[← 64-05](#clase-64-05) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-07 →](#clase-64-07)</sub>
 <a id="clase-64-07"></a>
-- **64-07 · Código Aeronáutico y Dirección General de Aeronáutica Civil** — Explica el código que ordena la aviación civil y qué organismo autoriza aeronaves, aeropuertos y personal.  
+- **64-07 · Publicidad: límites, publicidad engañosa y autorregulación** — Estudia qué publicidad es engañosa, cuándo se puede reclamar y qué papel tienen los códigos de autorregulación de la propia industria.  
   <sub>[← 64-06](#clase-64-06) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-08 →](#clase-64-08)</sub>
 <a id="clase-64-08"></a>
-- **64-08 · Transporte aéreo: Convenio de Montreal y derechos del pasajero** — Estudia el transporte aéreo de pasajeros, el convenio internacional que fija la responsabilidad por daños y retrasos y los derechos ante una cancelación. Los límites se verifican en la fuente oficial.  
+- **64-08 · Derecho a la honra, rectificación y responsabilidad de medios** — Explica cuándo un medio responde por dañar la honra de alguien y cómo se pide rectificar una información.  
   <sub>[← 64-07](#clase-64-07) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-09 →](#clase-64-09)</sub>
 <a id="clase-64-09"></a>
-- **64-09 · Seguros del transporte y responsabilidad del porteador** — Presenta los seguros que cubren daños en el transporte y cuándo responde el porteador o su aseguradora, comparando el caso terrestre, el marítimo y el aéreo.  
+- **64-09 · Comercio electrónico y contratación a distancia** — Presenta cómo se compra por internet: qué información debe dar el vendedor, qué derechos tiene el comprador y cómo se reclama.  
   <sub>[← 64-08](#clase-64-08) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-10 →](#clase-64-10)</sub>
 <a id="clase-64-10"></a>
-- **64-10 · Derecho espacial: tratados y responsabilidad internacional** — Explica los tratados que ordenan el uso del espacio y qué Estado responde internacionalmente por los objetos que lanza.  
+- **64-10 · Responsabilidad de plataformas e intermediarios digitales** — Estudia cuándo una red social o un buscador responde por lo que publica un tercero, y de qué depende esa responsabilidad.  
   <sub>[← 64-09](#clase-64-09) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-11 →](#clase-64-11)</sub>
 <a id="clase-64-11"></a>
-- **64-11 · Régimen portuario: puertos, empresas portuarias y concesiones** — Estudia cómo se organizan los puertos, qué hacen las empresas portuarias y cómo se otorgan concesiones para operarlos.  
+- **64-11 · Moderación de contenidos y remoción por infracción de derechos** — Explica cómo y por qué una plataforma retira un contenido cuando se alega infracción de derechos, y qué defensas tiene quien lo publicó.  
   <sub>[← 64-10](#clase-64-10) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-12 →](#clase-64-12)</sub>
 <a id="clase-64-12"></a>
-- **64-12 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **64-12 · Inteligencia artificial y regulación de servicios digitales: comparación internacional** — Compara con neutralidad cómo distintos países regulan la inteligencia artificial y los servicios digitales, sin dar por vigente lo que es solo propuesta.  
   <sub>[← 64-11](#clase-64-11) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-13 →](#clase-64-13)</sub>
 <a id="clase-64-13"></a>
-- **64-13 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **64-13 · Cobertura de audiencias, grabación y acceso de la prensa a los tribunales** — Explica qué puede hacer la prensa dentro de un tribunal: entrar a una audiencia, grabarla o transmitirla, y cuándo el juez lo limita.  
   <sub>[← 64-12](#clase-64-12) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-14 →](#clase-64-14)</sub>
 <a id="clase-64-14"></a>
-- **64-14 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 64-13](#clase-64-13) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [65-01 →](modulo-65.md#clase-65-01)</sub>
+- **64-14 · Reserva de la investigación y relación con la prensa en el proceso penal** — Estudia hasta dónde llega el secreto de la investigación que lleva el fiscal y cómo se informa a la prensa sin comprometer el caso.  
+  <sub>[← 64-13](#clase-64-13) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-15 →](#clase-64-15)</sub>
+<a id="clase-64-15"></a>
+- **64-15 · Derechos de víctimas, imputados y menores frente a la exposición mediática** — Analiza cómo proteger a víctimas, imputados y menores de edad cuando la prensa difunde su identidad o su caso, y cómo se equilibra con el interés público.  
+  <sub>[← 64-14](#clase-64-14) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-16 →](#clase-64-16)</sub>
+<a id="clase-64-16"></a>
+- **64-16 · Aplicación del protocolo de vacío legal a plataformas, criptoactivos y datos: casos** — Aplica el protocolo de la clase de vacío legal del módulo de Introducción al Derecho: comprobar el vacío, revisar las fuentes en orden y justificar la solución. Se usa con casos FICTICIO de plataformas, criptoactivos y datos.  
+  <sub>[← 64-15](#clase-64-15) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-17 →](#clase-64-17)</sub>
+<a id="clase-64-17"></a>
+- **64-17 · Juicios paralelos y presunción de inocencia: cobertura mediática de causas penales** — Estudia cómo la cobertura masiva de un caso penal puede presionar a jueces y a la opinión pública, y cómo protege la presunción de inocencia.  
+  <sub>[← 64-16](#clase-64-16) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-18 →](#clase-64-18)</sub>
+<a id="clase-64-18"></a>
+- **64-18 · Secreto de las fuentes periodísticas: alcance y límites** — Explica por qué se protege a quien entrega información a un periodista, cuándo ese secreto cede y qué ocurre si un fiscal o un juez lo pide.  
+  <sub>[← 64-17](#clase-64-17) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-19 →](#clase-64-19)</sub>
+<a id="clase-64-19"></a>
+- **64-19 · Vías judiciales urgentes contra contenido en línea: cautelares y recurso de protección frente a imágenes íntimas y difamación** — Presenta las acciones rápidas ante un tribunal para bajar contenido dañino, como la difusión de imágenes íntimas o una difamación en línea, y cuándo conviene cada una.  
+  <sub>[← 64-18](#clase-64-18) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-20 →](#clase-64-20)</sub>
+<a id="clase-64-20"></a>
+- **64-20 · Protección de periodistas en casos de corrupción: amenazas, querellas por injurias y acoso judicial (SLAPP)** — Analiza cómo se defiende un periodista que investiga corrupción frente a amenazas, querellas y demandas pensadas para silenciarlo.  
+  <sub>[← 64-19](#clase-64-19) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-21 →](#clase-64-21)</sub>
+<a id="clase-64-21"></a>
+- **64-21 · Actividad audiovisual y cinematográfica: fomento, calificación y exhibición** — Estudia cómo el Estado fomenta el cine y lo audiovisual, cómo se califican las películas según la edad del público y cómo se regula su exhibición.  
+  <sub>[← 64-20](#clase-64-20) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-22 →](#clase-64-22)</sub>
+<a id="clase-64-22"></a>
+- **64-22 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 64-21](#clase-64-21) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-23 →](#clase-64-23)</sub>
+<a id="clase-64-23"></a>
+- **64-23 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 64-22](#clase-64-22) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [64-24 →](#clase-64-24)</sub>
+<a id="clase-64-24"></a>
+- **64-24 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 64-23](#clase-64-23) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [65-01 →](modulo-65.md#clase-65-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Contrato de transporte
+### Espectro radioeléctrico
 
-Una persona o empresa porteadora se compromete a trasladar algo o a alguien. Responde por pérdida, daño o retraso, con reglas especiales según el modo de transporte.
+Es un recurso limitado por el que viajan señales de radio, televisión y datos. El Estado reparte su uso mediante concesiones y permisos para evitar interferencias.
 
-### Avería gruesa
+### Neutralidad de red
 
-En el mar, a veces se sacrifica parte de la carga para salvar el buque. Los daños se reparten entre los interesados. Es una idea de solidaridad marítima.
+Los proveedores de internet no deberían favorecer ni bloquear contenidos de forma arbitraria. Se compara con una carretera que no distingue entre autos.
 
-### Conocimiento de embarque
+### Libertad de expresión y honra
 
-Es el documento que acredita que una mercadería fue embarcada y permite reclamarla. Funciona a la vez como recibo, contrato y título de la carga.
+Ambas protegen bienes valiosos y pueden chocar. Se resuelve ponderando el interés público de la información, su veracidad y el daño a la persona.
 
-### Convenio de Montreal
+### Juicios paralelos
 
-Es un tratado internacional sobre el transporte aéreo que regula la responsabilidad de las aerolíneas por pasajeros, equipaje y carga. Un vuelo FICTICIO con equipaje perdido se analiza con sus reglas.
+Son la cobertura mediática que condena antes del tribunal. Pueden dañar la presunción de inocencia, y el Derecho busca equilibrar información y garantías.
 
-### Derecho espacial
+### Responsabilidad de plataformas
 
-Regula la actividad en el espacio mediante tratados. Establece responsabilidad internacional de los Estados por sus actividades y por daños causados por objetos espaciales.
+Las plataformas alojan contenido de terceros. Se discute cuándo deben removerlo, cómo se notifica y qué responsabilidad tienen si no actúan.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que el porteador responde siempre por todo. | Hay límites y exenciones según el modo y el tratado. |
-| Pensar que las reglas del transporte terrestre sirven igual para el aéreo. | Cada modo tiene su régimen. |
-| Confundir abordaje con avería gruesa. | El abordaje es una colisión entre naves; la avería gruesa es un sacrificio para salvar la expedición. |
-| Suponer que el derecho espacial es solo ciencia ficción. | Es un ámbito real con tratados y responsabilidad internacional. |
-| Olvidar el seguro del transporte. | Es clave para cubrir pérdidas y repartir riesgos. |
-| Citar el monto máximo que debe pagar el porteador sin revisar el texto vigente del convenio. | Los límites cambian con las revisiones de los tratados; se consultan en la fuente oficial antes de usarlos en un caso. |
+| Creer que la libertad de expresión no tiene límites. | Tiene límites como la honra y la protección de derechos; se ponderan en cada caso. |
+| Pensar que una plataforma nunca es responsable de lo que publican sus usuarios. | Puede serlo según cómo actúe frente a avisos y según la regulación. |
+| Confundir rectificación con indemnización. | La rectificación corrige la información; la indemnización compensa un daño. |
+| Suponer que la prensa puede acceder a toda la investigación penal. | Existe reserva de la investigación y protección de víctimas, que se equilibran con la información. |
+| Creer que el secreto de las fuentes es absoluto. | Tiene alcance y límites, que se verifican en la norma. |
+| Citar una regulación extranjera de IA como si rigiera en Chile. | Se presenta como comparación, salvo que la fuente indique otra cosa. |
 
 ## ✅ Al terminar podrás
 
-- Podrás explicar el contrato de transporte terrestre y la responsabilidad en accidentes de tránsito.
-- Podrás describir el régimen del transporte público y sus autoridades.
-- Podrás explicar nave, armador, fletamento, conocimiento de embarque y avería gruesa.
-- Podrás distinguir abordaje, salvamento y contaminación marina.
-- Podrás explicar los derechos de los pasajeros en el transporte aéreo y el rol del Convenio de Montreal.
-- Podrás describir el régimen portuario y sus concesiones.
-- Podrás explicar los principios del derecho espacial y la responsabilidad internacional.
+- Podrás explicar cómo se regulan concesiones, espectro y derechos de usuarios de telecomunicaciones.
+- Podrás explicar la neutralidad de red y su relación con la competencia.
+- Podrás ponderar libertad de expresión y honra en un caso FICTICIO.
+- Podrás explicar límites de la publicidad y mecanismos de autorregulación.
+- Podrás describir la responsabilidad de plataformas y la moderación de contenidos.
+- Podrás elegir una vía judicial urgente frente a contenido íntimo o difamatorio en línea.
+- Podrás analizar la relación entre prensa y proceso penal, incluido el secreto de las fuentes y los juicios paralelos.
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia modo por modo: tierra, mar, aire, espacio. Para cada uno, completa una ficha con contrato, autoridad, responsabilidad, seguro y límites. Con un caso FICTICIO de una mercadería que viaja en camión, buque y avión, detecta qué régimen se aplica en cada tramo.
+Recorre el módulo en tres partes: canales, contenidos y plataformas. Para cada conflicto, elabora una ficha con derechos en juego, vía de reclamo y organismo. Con un caso FICTICIO de una nota periodística sobre una causa penal, discute cómo equilibrar información, honra y reserva.
 
-En el laboratorio adversarial aplica a una pérdida de carga marítima las reglas del camión, o a un equipaje aéreo las del bus, y explica por qué cada modo tiene su régimen. Un resumen de IA sobre límites de responsabilidad no es fuente: se compara con el texto oficial del convenio. Cierra con la evaluación aplicada y la integración.
+En el laboratorio adversarial presenta una regla extranjera sobre plataformas o inteligencia artificial como si rigiera en Chile y explica por qué es un error de jurisdicción; una IA que resume la responsabilidad de plataformas tampoco es fuente. Cierra con la evaluación aplicada y la integración, y verifica cada regla en el texto oficial.
 
 ## 🏛️ Fuentes del módulo
 
@@ -154,13 +186,13 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas de tránsito, marítimas, aeronáuticas y portuarias. Sirve para citarlas con jurisdicción, número y fecha de consulta. |
-| [Ministerio de Defensa Nacional](https://www.defensa.cl) | Portal del ministerio del que dependen las autoridades marítima y aeronáutica; sus sitios propios se verifican al desarrollar la clase. |
-| [Servicio Nacional de Aduanas](https://www.aduana.cl) | Control aduanero de las cargas que entran y salen por puertos y aeropuertos. |
-| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Texto de los tratados de transporte aéreo, marítimo y espacial de que Chile es parte. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias sobre accidentes de tránsito y daños a la carga, ubicadas por tribunal, rol y fecha. |
-| [Directemar](https://www.directemar.cl) | Autoridad marítima: punto de partida para transporte marítimo. |
-| [Dirección General de Aeronáutica Civil](https://www.dgac.gob.cl) | Autoridad aeronáutica civil: punto de partida para transporte aéreo. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas de telecomunicaciones, medios, publicidad y comercio electrónico. Sirve para citarlas con jurisdicción, número y fecha de consulta. |
+| [Cámara de Diputadas y Diputados](https://www.camara.cl) | Proyectos de ley y debates parlamentarios sobre medios, plataformas e inteligencia artificial. |
+| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Derechos de usuarios de servicios, publicidad engañosa y comercio electrónico. |
+| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Acceso a la información pública. Quién ejerce hoy la protección de datos personales se verifica en la norma vigente, porque la institucionalidad cambia. |
+| [Fiscalía Nacional Económica](https://www.fne.gob.cl) | Libre competencia en telecomunicaciones y mercados digitales, relacionada con la neutralidad de red. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Cautelares y recursos de protección por contenido en línea, ubicados por tribunal, rol y fecha. |
+| [Subtel](https://www.subtel.gob.cl) | Regulación de telecomunicaciones: punto de partida para concesiones y servicios. |
 
 ## 🔗 Dónde encaja
 
@@ -168,9 +200,9 @@ Este módulo pertenece al [bloque F](../bloques/F/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 13 · Derecho administrativo general](modulo-13.md)
-- [Módulo 14 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-14.md)
-- [Módulo 21 · Responsabilidad civil contractual y extracontractual](modulo-21.md)
+- [Módulo 14 · Derecho administrativo general](modulo-14.md)
+- [Módulo 15 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-15.md)
+- [Módulo 21 · Contratos civiles](modulo-21.md)
 
 ## 📚 Clases
 
@@ -178,62 +210,66 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 64-01 | Contrato de transporte terrestre de personas y mercaderías | contenido | planificada |
-| 64-02 | Ley de Tránsito, licencias y responsabilidad por accidentes | contenido | planificada |
-| 64-03 | Transporte público y regulación de servicios | contenido | planificada |
-| 64-04 | Derecho marítimo: nave, armador y Dirección General del Territorio Marítimo | contenido | planificada |
-| 64-05 | Contrato de fletamento, conocimiento de embarque y avería gruesa | contenido | planificada |
-| 64-06 | Abordaje, salvamento y contaminación marina | contenido | planificada |
-| 64-07 | Código Aeronáutico y Dirección General de Aeronáutica Civil | contenido | planificada |
-| 64-08 | Transporte aéreo: Convenio de Montreal y derechos del pasajero | contenido | planificada |
-| 64-09 | Seguros del transporte y responsabilidad del porteador | contenido | planificada |
-| 64-10 | Derecho espacial: tratados y responsabilidad internacional | contenido | planificada |
-| 64-11 | Régimen portuario: puertos, empresas portuarias y concesiones | contenido | planificada |
-| 64-12 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 64-13 | Evaluación aplicada | cierre | planificada |
-| 64-14 | Integración y control de vigencia | cierre | planificada |
+| 64-01 | Ley General de Telecomunicaciones y Subsecretaría de Telecomunicaciones | contenido | planificada |
+| 64-02 | Concesiones, permisos y espectro radioeléctrico | contenido | planificada |
+| 64-03 | Derechos del usuario de servicios de telecomunicaciones | contenido | planificada |
+| 64-04 | Neutralidad de red y libre competencia en el sector | contenido | planificada |
+| 64-05 | Libertad de expresión, prensa y derecho a la información | contenido | planificada |
+| 64-06 | Consejo Nacional de Televisión y regulación de contenidos | contenido | planificada |
+| 64-07 | Publicidad: límites, publicidad engañosa y autorregulación | contenido | planificada |
+| 64-08 | Derecho a la honra, rectificación y responsabilidad de medios | contenido | planificada |
+| 64-09 | Comercio electrónico y contratación a distancia | contenido | planificada |
+| 64-10 | Responsabilidad de plataformas e intermediarios digitales | contenido | planificada |
+| 64-11 | Moderación de contenidos y remoción por infracción de derechos | contenido | planificada |
+| 64-12 | Inteligencia artificial y regulación de servicios digitales: comparación internacional | contenido | planificada |
+| 64-13 | Cobertura de audiencias, grabación y acceso de la prensa a los tribunales | contenido | planificada |
+| 64-14 | Reserva de la investigación y relación con la prensa en el proceso penal | contenido | planificada |
+| 64-15 | Derechos de víctimas, imputados y menores frente a la exposición mediática | contenido | planificada |
+| 64-16 | Aplicación del protocolo de vacío legal a plataformas, criptoactivos y datos: casos | contenido | planificada |
+| 64-17 | Juicios paralelos y presunción de inocencia: cobertura mediática de causas penales | contenido | planificada |
+| 64-18 | Secreto de las fuentes periodísticas: alcance y límites | contenido | planificada |
+| 64-19 | Vías judiciales urgentes contra contenido en línea: cautelares y recurso de protección frente a imágenes íntimas y difamación | contenido | planificada |
+| 64-20 | Protección de periodistas en casos de corrupción: amenazas, querellas por injurias y acoso judicial (SLAPP) | contenido | planificada |
+| 64-21 | Actividad audiovisual y cinematográfica: fomento, calificación y exhibición | contenido | planificada |
+| 64-22 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 64-23 | Evaluación aplicada | cierre | planificada |
+| 64-24 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-27 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
+20 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
 
-- **[abordaje](../../docs/glosarios/letra-a.md):** Choque entre dos barcos.
-- **[accidente de tránsito](../../docs/glosarios/letra-a.md):** Choque o hecho en que participan vehículos en la vía y hay daños.
-- **[aeronave](../../docs/glosarios/letra-a.md):** Vehículo que vuela, como avión o helicóptero.
-- **[armador](../../docs/glosarios/letra-a.md):** Persona que explota un barco con fines comerciales.
-- **[arribada forzosa](../../docs/glosarios/letra-a.md):** Llegada a un puerto distinto por una emergencia.
-- **[avería gruesa](../../docs/glosarios/letra-a.md):** Es cuando se sacrifica parte de la carga o del barco para salvar la expedición, y todos comparten la pérdida.
-- **[capitán de nave](../../docs/glosarios/letra-c.md):** Persona que manda un barco.
-- **[carta de porte](../../docs/glosarios/letra-c.md):** Documento que acredita el transporte terrestre de mercaderías.
-- **[contrato de fletamento](../../docs/glosarios/letra-c.md):** Alquiler de un barco o de espacio en él para transportar carga.
-- **[denegación de embarque](../../docs/glosarios/letra-d.md):** Cuando la aerolínea no deja subir a un pasajero que tenía pasaje.
-- **[derecho espacial](../../docs/glosarios/letra-d.md):** Reglas jurídicas sobre actividades en el espacio ultraterrestre.
-- **[Dirección General del Territorio Marítimo](../../docs/glosarios/letra-d.md):** Autoridad marítima que controla puertos, naves y costas.
-- **[infracción de tránsito](../../docs/glosarios/letra-i.md):** Falta cometida al manejar o circular.
-- **[licencia de conducir](../../docs/glosarios/letra-l.md):** Permiso para manejar vehículos.
-- **[límite de responsabilidad del porteador](../../docs/glosarios/letra-l.md):** Tope de dinero que el transportista debe pagar si hay daño a la carga.
-- **[nave](../../docs/glosarios/letra-n.md):** Barco, embarcación apta para navegar.
-- **[naviero](../../docs/glosarios/letra-n.md):** Empresario que se dedica a la navegación mercante.
-- **[permiso de circulación](../../docs/glosarios/letra-p.md):** Pago y autorización anual para usar un vehículo.
-- **[porteador](../../docs/glosarios/letra-p.md):** Quien se encarga de transportar.
-- **[retraso y cancelación de vuelo](../../docs/glosarios/letra-r.md):** Cuando el vuelo sale muy tarde o no se realiza.
-- **[revisión técnica](../../docs/glosarios/letra-r.md):** Control periódico de que un vehículo está en condiciones de circular.
-- **[salvamento marítimo](../../docs/glosarios/letra-s.md):** Rescate de un barco o carga en peligro en el mar.
-- **[seguro de transporte](../../docs/glosarios/letra-s.md):** Seguro que cubre pérdidas de mercaderías durante el viaje.
-- **[seguro obligatorio de accidentes personales](../../docs/glosarios/letra-s.md):** Seguro que cubre a las víctimas de accidentes de tránsito.
-- **[sobreventa de pasajes](../../docs/glosarios/letra-s.md):** Venta de más pasajes que asientos disponibles.
-- **[transporte aéreo](../../docs/glosarios/letra-t.md):** Es el traslado de pasajeros o carga por avión.
-- **[varadura](../../docs/glosarios/letra-v.md):** Cuando un barco queda atascado en el fondo.
+- **[autorregulación publicitaria](../../docs/glosarios/letra-a.md):** Normas éticas que se da el propio sector de la publicidad.
+- **[competencia desleal](../../docs/glosarios/letra-c.md):** Prácticas poco honestas para quitar clientes a otros comerciantes.
+- **[concesión de servicio público de telecomunicaciones](../../docs/glosarios/letra-c.md):** Autorización para ofrecer servicios como telefonía o internet al público.
+- **[contrato a distancia](../../docs/glosarios/letra-c.md):** Compra o contrato hecho por internet o teléfono sin presencia física.
+- **[derecho a la información](../../docs/glosarios/letra-d.md):** Derecho a recibir y buscar información de interés público.
+- **[derecho al olvido](../../docs/glosarios/letra-d.md):** Derecho a que información antigua sobre uno deje de aparecer en internet.
+- **[derecho de rectificación](../../docs/glosarios/letra-d.md):** Derecho a corregir en el mismo medio algo falso o agraviante.
+- **[derecho de retracto](../../docs/glosarios/letra-d.md):** Derecho a arrepentirse de una compra dentro de un plazo.
+- **[espectro radioeléctrico](../../docs/glosarios/letra-e.md):** Son las frecuencias del aire usadas por radios, televisión y telefonía móvil.
+- **[firma electrónica](../../docs/glosarios/letra-f.md):** Forma digital de firmar documentos.
+- **[intermediario digital](../../docs/glosarios/letra-i.md):** Plataforma que conecta a usuarios o aloja contenidos de terceros.
+- **[libertad de prensa](../../docs/glosarios/letra-l.md):** Libertad de los medios de comunicación para informar.
+- **[neutralidad de red](../../docs/glosarios/letra-n.md):** Es el principio de que los proveedores de internet no deben favorecer o bloquear contenidos sin justificación.
+- **[neutralidad de red (principio)](../../docs/glosarios/letra-n.md):** Principio de que los proveedores no deben discriminar contenidos en internet.
+- **[notificación y retirada](../../docs/glosarios/letra-n.md):** Aviso a una plataforma para que quite un contenido ilícito.
+- **[patrimonio cultural](../../docs/glosarios/letra-p.md):** Conjunto de bienes de valor histórico, artístico o identitario que el Estado protege.
+- **[portabilidad numérica](../../docs/glosarios/letra-p.md):** Derecho a cambiar de compañía manteniendo el mismo número de teléfono.
+- **[pregunta sugestiva](../../docs/glosarios/letra-p.md):** Pregunta que ya insinúa la respuesta esperada.
+- **[publicidad engañosa](../../docs/glosarios/letra-p.md):** Es un anuncio que induce a error sobre las características o el precio de un producto.
+- **[servicio de telecomunicaciones](../../docs/glosarios/letra-s.md):** Servicio de comunicación a distancia, como telefonía, radio o internet.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 64-12. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 64-13, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 64-22. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 64-23, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Recursos naturales, pesca y mar](../../rutas/recursos-naturales-pesca.md)
+- [Propiedad intelectual](../../rutas/propiedad-intelectual.md)
+- [LegalTech e IA](../../rutas/legaltech.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

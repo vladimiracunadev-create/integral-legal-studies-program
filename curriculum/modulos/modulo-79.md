@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 79 · Administración de tribunales, diseño de cortes y Oficina Judicial Virtual
+# Módulo 79 · Gestión de estudio, clientes y legal operations
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,143 +16,203 @@
 
 ![Módulo 79](../../assets/modulos/modulo-79.svg)
 
-**Bloque H · Práctica profesional** · 16 clases (13 de contenido y 3 de cierre) · Clases 79-01–79-16 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 36 clases (33 de contenido y 3 de cierre) · Clases 79-01–79-36 · Jurisdicción principal: Chile
 
 [← Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 80 →](modulo-80.md)
 
 ## 🎯 Objetivo
 
-entender cómo se organiza, administra y digitaliza el funcionamiento de los tribunales.
+organizar un estudio jurídico o un departamento legal con criterios de gestión, eficiencia y servicio.
 
 ## 📖 De qué trata
 
-Explica cómo funcionan los tribunales como organizaciones: administración, gestión de causas, estadísticas, diseño de salas, accesibilidad, tramitación electrónica, Oficina Judicial Virtual y audiencias remotas.
+Enseña a organizar un estudio jurídico y la relación con el cliente: captación, entrevista, encargo, honorarios, plazos, riesgos, conocimiento y tecnología. Cubre las reuniones clave, el cierre del caso y el desarrollo profesional.
 
-Este módulo mira la justicia desde adentro: cómo se organiza y se administra un tribunal, cómo se diseña el espacio en que ocurre una audiencia y cómo la tecnología cambia el modo de litigar. Parte por la organización y administración de los tribunales en Chile y por la Corporación Administrativa del Poder Judicial, y sigue con la gestión de causas, los flujos de trabajo y las estadísticas judiciales.
+Este módulo trata al estudio jurídico como una organización que hay que dirigir bien, además de saber Derecho. Recorre el ciclo completo de un cliente: la captación y la consulta inicial, la entrevista, la evaluación preliminar del caso, el control de conflictos, la carta de encargo, el presupuesto y los honorarios, la ejecución del trabajo, los informes periódicos y el cierre con la devolución de documentos.
 
-Luego se ocupa del espacio físico: diseño y arquitectura de salas y edificios judiciales, acceso a la justicia y accesibilidad. Una clase propia enseña el protocolo y la conducta en la sala: dónde se ubica cada interviniente, cómo se dirige uno al tribunal y qué se espera de cada uno. A continuación se aborda el mundo digital: tramitación electrónica, Oficina Judicial Virtual con sus funciones, notificación y firma electrónica, audiencias remotas y declaración a distancia de testigos y peritos.
+En paralelo estudia el funcionamiento interno: modelos de organización, gestión de plazos y agenda, gestión de casos y expedientes, gestión del conocimiento y plantillas, indicadores de desempeño y rentabilidad. Se agregan las reuniones y comités que ordenan las decisiones del estudio: admisión de clientes, conflictos, reuniones de socios, asignación y supervisión de equipos, evaluación y promoción, facturación y distribución de ingresos, planificación estratégica.
 
-El módulo incluye además un mapa de tribunales especiales y jurisdicciones no ordinarias. El resultado es un conocimiento práctico: saber en qué orden se mueve una causa, cómo usar la plataforma electrónica sin cometer errores de forma y cómo comportarse en una audiencia presencial o remota.
+También cubre la mirada desde la empresa: legal operations, contratación y supervisión de abogados externos y marketing jurídico responsable. Termina con temas de trayectoria: empleabilidad, puesta en marcha de un estudio propio, archivo y custodia del expediente y lugar y medios de las reuniones con el cliente. El resultado es una comprensión práctica de cómo un estudio protege a sus clientes y a sí mismo y de cómo se mide su trabajo.
 
 ![Recorrido de las clases del módulo 79](../../assets/modulos/modulo-79-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo sigue al de gestión del estudio, que mira la organización del abogado, y se sitúa antes de LegalTech, que analiza tecnologías como la inteligencia artificial. Es el eslabón entre ambos: cuenta cómo el sistema de justicia adopta la tecnología en su gestión diaria.
+Este módulo sigue a la ética profesional porque casi cada tema de gestión toca un deber ético: el cobro de honorarios, el secreto, los conflictos de interés, la captación de clientes. Viene después del mapa de profesiones, que mostró con quién se trabaja, y antes del módulo de tribunales, que describe el otro lado, el funcionamiento interno de la justicia.
 
-Da por sabidas las nociones de organización del Poder Judicial (módulo de profesiones jurídicas) y de proceso civil y penal. No exige conocimientos de informática.
+Da por sabido lo visto en escritura, oratoria, prueba y ética, y las nociones de contrato de servicios. No exige conocimientos contables, aunque se explican las ideas básicas de costos e ingresos.
 
-Habilita los módulos de tecnología, de casos históricos y errores judiciales, que miran el funcionamiento del sistema con ojo crítico, y los módulos de clínica jurídica, donde se simulan audiencias en sala y de manera remota. Se estudia aquí porque conocer el funcionamiento interno de un tribunal mejora la práctica de cualquier materia.
+Habilita los módulos de clínica jurídica y de proyecto final, donde se gestionan casos simulados con plazos, presupuestos y reportes, y conecta con LegalTech, que aporta herramientas para agenda, expedientes y conocimiento. También entrega las bases para quien piensa trabajar en la empresa o abrir su propio estudio.
 
 ## 🧰 Antes de empezar
 
-Conviene haber asistido a una audiencia o haber visto una sesión pública, para tener una idea del espacio y los roles. No se necesita saber de arquitectura ni de sistemas; se explican con lenguaje simple.
+Es útil haber leído un contrato de prestación de servicios y haber visto una agenda de plazos. No se necesita experiencia en gestión. Se trabaja con casos FICTICIOS y modelos que se adaptan.
 
-Hábitos propios: revisa siempre el estado de tu causa en la plataforma electrónica antes y después de una actuación, guarda constancia de cada notificación y de cada presentación, y prueba tu equipo antes de una audiencia remota. Los errores de forma pueden costar un plazo.
+Hábitos propios del módulo: documentar cada decisión relevante (aceptación del caso, alcance, cambios de estrategia), mirar los plazos como riesgo central y calcular siempre el costo total de un encargo antes de comprometerse. Una carta de encargo clara previene la mayoría de los conflictos con clientes.
 
-Las reglas concretas sobre notificación electrónica, firma y audiencias remotas se verifican en la fuente oficial del Poder Judicial al desarrollar cada clase. No se citan números de normas.
+Si se citan reglas sobre honorarios, publicidad o conservación de documentos, su contenido y vigencia se verifican en la fuente oficial al desarrollar la clase. Los datos del cliente y del caso nunca se comparten sin autorización.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-79-01"></a>
-- **79-01 · Organización y administración de los tribunales en Chile** — Describe cómo se organizan y administran los tribunales y quién toma las decisiones de gestión.  
-  <sub>[← 78-36](modulo-78.md#clase-78-36) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-02 →](#clase-79-02)</sub>
+- **79-01 · Modelos de organización de un estudio jurídico** — Compara formas de organizarse, como estudio individual, sociedad de socios o departamento interno.  
+  <sub>[← 78-17](modulo-78.md#clase-78-17) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-02 →](#clase-79-02)</sub>
 <a id="clase-79-02"></a>
-- **79-02 · Corporación Administrativa del Poder Judicial** — Explica qué hace el organismo administrativo del Poder Judicial y cómo se relaciona con los jueces.  
+- **79-02 · Captación, entrevista inicial y relación con el cliente** — Explica cómo recibir a un cliente, escuchar su problema y comenzar la relación profesional con confianza. Se centra en la conversación inicial, no en el control de conflictos.  
   <sub>[← 79-01](#clase-79-01) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-03 →](#clase-79-03)</sub>
 <a id="clase-79-03"></a>
-- **79-03 · Gestión de causas y flujo de trabajo del tribunal** — Presenta cómo se ordena el trabajo de un tribunal, desde el ingreso de una causa hasta su término.  
+- **79-03 · Cartas de encargo y definición del alcance del servicio** — Enseña a definir por escrito qué se hará y qué no, y a evitar malentendidos.  
   <sub>[← 79-02](#clase-79-02) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-04 →](#clase-79-04)</sub>
 <a id="clase-79-04"></a>
-- **79-04 · Estadísticas judiciales y medición del desempeño** — Explica cómo se miden los resultados de la justicia y qué cuidados hay al interpretar las cifras.  
+- **79-04 · Fijación de honorarios y modelos de cobro** — Presenta las formas de cobrar y cómo informarlas con transparencia.  
   <sub>[← 79-03](#clase-79-03) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-05 →](#clase-79-05)</sub>
 <a id="clase-79-05"></a>
-- **79-05 · Diseño y arquitectura de salas y edificios judiciales** — Describe cómo el diseño de una sala influye en el desarrollo y en la dignidad de las audiencias.  
+- **79-05 · Gestión de plazos, agenda y vencimientos** — Explica cómo llevar el control de plazos y evitar vencimientos.  
   <sub>[← 79-04](#clase-79-04) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-06 →](#clase-79-06)</sub>
 <a id="clase-79-06"></a>
-- **79-06 · Acceso a la justicia y accesibilidad física** — Explica qué se necesita para que las personas con distintas necesidades puedan usar la justicia.  
+- **79-06 · Gestión de casos y expedientes** — Enseña cómo mantener ordenados los antecedentes y el avance de cada caso.  
   <sub>[← 79-05](#clase-79-05) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-07 →](#clase-79-07)</sub>
 <a id="clase-79-07"></a>
-- **79-07 · Tramitación electrónica de causas** — Describe cómo se llevan las causas en formato electrónico y qué cambia para el trabajo del abogado.  
+- **79-07 · Control de conflictos y gestión de riesgos del estudio** — Describe cómo el estudio previene de forma permanente los conflictos y otros riesgos. Las reuniones y comités concretos se ven en otras clases del módulo.  
   <sub>[← 79-06](#clase-79-06) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-08 →](#clase-79-08)</sub>
 <a id="clase-79-08"></a>
-- **79-08 · Oficina Judicial Virtual y sus funcionalidades** — Enseña qué se puede hacer en la plataforma y cómo se organiza una presentación electrónica. Se verifica en la fuente oficial.  
+- **79-08 · Gestión del conocimiento y plantillas** — Explica cómo guardar y reutilizar el aprendizaje del estudio de manera organizada.  
   <sub>[← 79-07](#clase-79-07) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-09 →](#clase-79-09)</sub>
 <a id="clase-79-09"></a>
-- **79-09 · Notificación electrónica y firma electrónica en el proceso** — Explica cómo funcionan la notificación y la firma electrónicas y qué efectos tienen.  
+- **79-09 · Indicadores de desempeño y rentabilidad** — Enseña qué medir en un estudio y cómo interpretar esos indicadores sin perder el foco ético.  
   <sub>[← 79-08](#clase-79-08) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-10 →](#clase-79-10)</sub>
 <a id="clase-79-10"></a>
-- **79-10 · Audiencias remotas y justicia digital** — Presenta cómo se realizan audiencias por videoconferencia y qué garantías deben resguardarse.  
+- **79-10 · Legal operations en el departamento jurídico de una empresa** — Describe las funciones del área jurídica interna de una empresa y su relación con los abogados externos.  
   <sub>[← 79-09](#clase-79-09) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-11 →](#clase-79-11)</sub>
 <a id="clase-79-11"></a>
-- **79-11 · Tribunales especiales y jurisdicciones no ordinarias: mapa procesal** — Ofrece un mapa de los tribunales especiales y de los procedimientos que siguen.  
+- **79-11 · Contratación y supervisión de abogados externos** — Explica cómo elegir, instruir y supervisar a abogados externos.  
   <sub>[← 79-10](#clase-79-10) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-12 →](#clase-79-12)</sub>
 <a id="clase-79-12"></a>
-- **79-12 · Protocolo y conducta en la sala de audiencias: ubicación de los intervinientes, tratamiento y presentación personal** — Explica cómo se ubican las personas, cómo se tratan entre sí y qué conducta se espera en una audiencia.  
+- **79-12 · Marketing jurídico responsable y reputación profesional** — Presenta cómo promover el trabajo sin infringir las reglas de publicidad.  
   <sub>[← 79-11](#clase-79-11) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-13 →](#clase-79-13)</sub>
 <a id="clase-79-13"></a>
-- **79-13 · Declaración a distancia de testigos y peritos en el proceso penal: identificación, incomunicación y exhibición de prueba** — Describe cómo se declara a distancia, cómo se asegura la identidad y la ausencia de influencias y cómo se exhibe la prueba.  
+- **79-13 · Consulta jurídica inicial: preparación, estructura y cierre** — Enseña a preparar la primera consulta como una reunión con agenda: qué preguntar, cómo ordenar la información y cómo cerrar con acuerdos claros. Se distingue de la captación porque se centra en la estructura de la reunión.  
   <sub>[← 79-12](#clase-79-12) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-14 →](#clase-79-14)</sub>
 <a id="clase-79-14"></a>
-- **79-14 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **79-14 · Reunión de admisión del caso y apertura del expediente del cliente** — Describe qué se hace al aceptar un caso: documentos, datos y apertura del expediente.  
   <sub>[← 79-13](#clase-79-13) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-15 →](#clase-79-15)</sub>
 <a id="clase-79-15"></a>
-- **79-15 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **79-15 · Evaluación preliminar del caso: viabilidad, alternativas y estimación de riesgos** — Explica cómo estimar con honestidad las posibilidades del caso y los riesgos.  
   <sub>[← 79-14](#clase-79-14) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-16 →](#clase-79-16)</sub>
 <a id="clase-79-16"></a>
-- **79-16 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 79-15](#clase-79-15) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [80-01 →](modulo-80.md#clase-80-01)</sub>
+- **79-16 · Reunión de conflictos de interés: verificación, dispensas y rechazo del encargo** — Enseña a conducir la reunión en que se revisa un posible conflicto de un caso concreto, qué decisiones se toman (dispensa o rechazo) y cómo se documentan.  
+  <sub>[← 79-15](#clase-79-15) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-17 →](#clase-79-17)</sub>
+<a id="clase-79-17"></a>
+- **79-17 · Matriz de riesgos jurídicos y reunión de evaluación con el cliente** — Presenta cómo ordenar los riesgos de un asunto y conversarlos con el cliente.  
+  <sub>[← 79-16](#clase-79-16) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-18 →](#clase-79-18)</sub>
+<a id="clase-79-18"></a>
+- **79-18 · Presupuesto y control de costos de un litigio** — Explica cómo calcular y controlar los costos de un litigio y comunicarlos.  
+  <sub>[← 79-17](#clase-79-17) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-19 →](#clase-79-19)</sub>
+<a id="clase-79-19"></a>
+- **79-19 · Coordinación entre abogados, equipos interdisciplinarios y asesores externos en un caso** — Describe cómo trabajar con peritos y otros asesores sin perder el control del caso.  
+  <sub>[← 79-18](#clase-79-18) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-20 →](#clase-79-20)</sub>
+<a id="clase-79-20"></a>
+- **79-20 · Reuniones de socios y gobierno interno del estudio jurídico** — Presenta cómo se toman decisiones en un estudio y cómo se resuelven los desacuerdos entre socios.  
+  <sub>[← 79-19](#clase-79-19) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-21 →](#clase-79-21)</sub>
+<a id="clase-79-21"></a>
+- **79-21 · Comité de admisión de clientes y de conflictos de interés del estudio** — Explica cómo funciona el órgano permanente del estudio que decide la admisión de clientes y revisa conflictos de forma colectiva. Se distingue de la reunión de un caso concreto.  
+  <sub>[← 79-20](#clase-79-20) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-22 →](#clase-79-22)</sub>
+<a id="clase-79-22"></a>
+- **79-22 · Asignación de casos, coordinación y supervisión de equipos jurídicos** — Enseña cómo repartir el trabajo y supervisar para mantener la calidad.  
+  <sub>[← 79-21](#clase-79-21) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-23 →](#clase-79-23)</sub>
+<a id="clase-79-23"></a>
+- **79-23 · Evaluación del desempeño, carrera y promoción de socios** — Describe criterios de evaluación y desarrollo de la carrera dentro de un estudio.  
+  <sub>[← 79-22](#clase-79-22) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-24 →](#clase-79-24)</sub>
+<a id="clase-79-24"></a>
+- **79-24 · Facturación, cobranza y distribución de ingresos en el estudio** — Presenta cómo se cobran los servicios y cómo se reparten los ingresos.  
+  <sub>[← 79-23](#clase-79-23) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-25 →](#clase-79-25)</sub>
+<a id="clase-79-25"></a>
+- **79-25 · Planificación estratégica y captación de clientes del estudio** — Explica cómo planificar el crecimiento del estudio y buscar nuevos clientes dentro de las reglas.  
+  <sub>[← 79-24](#clase-79-24) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-26 →](#clase-79-26)</sub>
+<a id="clase-79-26"></a>
+- **79-26 · Estudios pequeños, medianos, grandes e internacionales: modelos de organización y gestión** — Compara modelos de estudios según su tamaño y alcance y sus formas de gestión.  
+  <sub>[← 79-25](#clase-79-25) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-27 →](#clase-79-27)</sub>
+<a id="clase-79-27"></a>
+- **79-27 · Cierre del caso: informe final y devolución de documentos** — Enseña cómo cerrar un caso con un informe y la devolución de documentos.  
+  <sub>[← 79-26](#clase-79-26) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-28 →](#clase-79-28)</sub>
+<a id="clase-79-28"></a>
+- **79-28 · Evaluación retrospectiva del desempeño y lecciones aprendidas** — Describe cómo revisar un caso concluido para aprender de aciertos y errores.  
+  <sub>[← 79-27](#clase-79-27) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-29 →](#clase-79-29)</sub>
+<a id="clase-79-29"></a>
+- **79-29 · Archivo, custodia y conservación del expediente y de la documentación del cliente** — Explica cómo guardar y proteger documentos del cliente. El plazo de conservación se verifica en la fuente oficial al desarrollar la clase.  
+  <sub>[← 79-28](#clase-79-28) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-30 →](#clase-79-30)</sub>
+<a id="clase-79-30"></a>
+- **79-30 · Informes periódicos al cliente y bitácora de actuaciones** — Enseña cómo informar al cliente de forma regular y registrar las actuaciones.  
+  <sub>[← 79-29](#clase-79-29) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-31 →](#clase-79-31)</sub>
+<a id="clase-79-31"></a>
+- **79-31 · Empleabilidad del abogado: currículum, entrevista y presentación profesional dentro de los límites éticos de la publicidad** — Presenta cómo preparar un currículum y una entrevista respetando las reglas sobre publicidad profesional.  
+  <sub>[← 79-30](#clase-79-30) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-32 →](#clase-79-32)</sub>
+<a id="clase-79-32"></a>
+- **79-32 · Puesta en marcha de un estudio propio: forma de organización, tributación y seguridad social del profesional independiente** — Explica cómo iniciar una práctica propia, qué forma de organización elegir y qué obligaciones tributarias y de seguridad social existen. Se verifican en las fuentes oficiales.  
+  <sub>[← 79-31](#clase-79-31) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-33 →](#clase-79-33)</sub>
+<a id="clase-79-33"></a>
+- **79-33 · Lugar y medios de la reunión con el cliente: privacidad, secreto profesional y reuniones por videoconferencia o con personas privadas de libertad** — Enseña cómo elegir el lugar y el medio de una reunión con el cliente protegiendo la privacidad, incluidas las videoconferencias y las visitas a personas privadas de libertad.  
+  <sub>[← 79-32](#clase-79-32) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-34 →](#clase-79-34)</sub>
+<a id="clase-79-34"></a>
+- **79-34 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 79-33](#clase-79-33) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-35 →](#clase-79-35)</sub>
+<a id="clase-79-35"></a>
+- **79-35 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 79-34](#clase-79-34) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-36 →](#clase-79-36)</sub>
+<a id="clase-79-36"></a>
+- **79-36 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 79-35](#clase-79-35) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [80-01 →](modulo-80.md#clase-80-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Corporación Administrativa del Poder Judicial
+### Carta de encargo
 
-Es el organismo que gestiona recursos, infraestructura y administración de los tribunales, para que los jueces se concentren en juzgar.
+Es el documento que fija qué se hará, qué no, por cuánto y con qué responsabilidades. Es como el plano antes de construir: evita sorpresas.
 
-### Tramitación electrónica
+### Control de conflictos
 
-Es llevar la causa en soporte digital: presentaciones, resoluciones y notificaciones. Reduce papel y tiempos, pero exige cuidar firmas y plazos.
+Es revisar, antes de aceptar un caso, si hay intereses incompatibles con otros clientes. Se registra la verificación y se decide aceptar, pedir dispensa o rechazar.
 
-### Oficina Judicial Virtual
+### Gestión de plazos
 
-Es la plataforma en que abogados y partes consultan y presentan escritos. Ejemplo FICTICIO: un abogado ingresa un escrito y revisa el comprobante de recepción.
+Un plazo perdido puede extinguir un derecho. Se registra cada vencimiento con alertas y se asigna un responsable.
 
-### Accesibilidad
+### Matriz de riesgos
 
-Es que cualquier persona pueda llegar, entender y participar en el proceso, con rampas, intérpretes, lenguaje claro y otros apoyos.
+Es una tabla que lista riesgos jurídicos, su probabilidad, su impacto y las medidas. Ejemplo FICTICIO: una empresa evalúa qué pasa si no renueva una licencia a tiempo.
 
-### Audiencia remota
+### Legal operations
 
-Es la audiencia hecha por videoconferencia. Plantea desafíos de identidad, prueba, publicidad y garantías.
+Es la gestión del departamento jurídico de una empresa como un servicio: procesos, tecnología, presupuesto y proveedores externos.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que la gestión del tribunal no afecta el derecho de defensa. | Un mal flujo de trabajo o una plataforma inaccesible pueden vulnerar garantías. |
-| Presentar un escrito sin revisar el comprobante electrónico. | Se verifica la recepción y se guarda constancia. |
-| Confundir notificación electrónica con aviso informal. | Tiene reglas y efectos propios que se verifican en la fuente. |
-| Pensar que una audiencia remota es menos formal. | Se mantienen las reglas de conducta, identificación y orden. |
-| Ignorar la accesibilidad al diseñar o evaluar una sala. | Es parte del acceso a la justicia, no un lujo. |
-| Usar estadísticas judiciales sin entender sus límites. | Se revisa qué mide cada indicador y cómo se construyó. |
+| Aceptar un caso sin revisar conflictos. | El control previo evita tener que renunciar a medio proceso. |
+| Fijar honorarios sin explicar el alcance. | La carta de encargo debe decir qué incluye y qué queda fuera. |
+| Confiar en la memoria para los plazos. | Se usa un sistema de agenda con alertas y doble control. |
+| Medir el estudio solo por ingresos. | Se agregan indicadores de calidad, satisfacción del cliente y carga de trabajo. |
+| Guardar documentos del cliente sin criterio. | Se aplican reglas de archivo, custodia y devolución verificadas en la fuente. |
+| Prometer resultados en el marketing. | La publicidad debe ser veraz y respetar las reglas éticas. |
 
 ## ✅ Al terminar podrás
 
-- explicarás cómo se organizan y administran los tribunales
-- interpretarás estadísticas judiciales con cuidado
-- describirás el flujo de una causa desde su ingreso hasta su cierre
-- usarás la plataforma electrónica con método y con constancias
-- aplicarás protocolo y conducta en una sala de audiencias
-- prepararás una audiencia remota o una declaración a distancia
-- reconocerás los tribunales especiales dentro del mapa procesal
+- organizarás el ciclo completo de atención de un cliente
+- redactarás una carta de encargo con alcance claro
+- verificarás conflictos de interés antes de aceptar un caso
+- construirás un sistema de plazos y agenda
+- elaborarás un presupuesto y un control de costos de un litigio
+- interpretarás indicadores de desempeño de un estudio
+- planificarás el cierre y archivo de un caso
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia primero la organización, luego la gestión de causas, después el diseño de salas y la accesibilidad, y por último lo electrónico. Dibuja un esquema de sala con los lugares de cada interviniente y otro del recorrido de una causa.
+Sigue el recorrido del cliente: consulta, evaluación, conflictos, encargo, presupuesto, trabajo, informes y cierre. En cada etapa, redacta o ajusta una plantilla simple (formulario de consulta, carta de encargo, lista de control).
 
-Para lo electrónico, haz una lista de verificación personal: qué revisar antes de presentar, qué guardar, qué confirmar. En el laboratorio adversarial detecta errores en una descripción de la plataforma hecha por IA. En la evaluación aplicada se prepara una audiencia remota FICTICIA. Cierra con la lista de reglas que debes revisar por vigencia.
+Luego estudia la gestión interna: plazos, expedientes, conocimiento, indicadores y comités. En el laboratorio adversarial revisa una carta de encargo generada por IA y busca vacíos. En la evaluación aplicada se simula la admisión de un caso FICTICIO con evaluación de riesgo y presupuesto. Termina con un plan de mejora para un estudio imaginario.
 
 ## 🏛️ Fuentes del módulo
 
@@ -160,11 +220,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Poder Judicial](https://www.pjud.cl) | Organización, estadísticas y servicios en línea |
-| [Oficina Judicial Virtual](https://oficinajudicialvirtual.pjud.cl) | Plataforma de tramitación electrónica |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas de modernización de la justicia |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Normas sobre tramitación electrónica |
-| [Defensoría Penal Pública](https://www.dpp.cl) | Audiencias y acceso a la justicia |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Regulación de la profesión y servicios jurídicos |
+| [Poder Judicial](https://www.pjud.cl) | Plazos y tramitación electrónica |
+| [Servicio de Impuestos Internos](https://www.sii.cl) | Tributación de la actividad profesional |
+| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Información al consumidor de servicios |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Normas vigentes sobre contratos y servicios |
 
 ## 🔗 Dónde encaja
 
@@ -172,7 +232,7 @@ Este módulo pertenece al [bloque H](../bloques/H/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 76 · Profesiones jurídicas y auxiliares de la justicia](modulo-76.md)
+- [Módulo 78 · Ética y deontología profesional](modulo-78.md)
 
 ## 📚 Clases
 
@@ -180,84 +240,81 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 79-01 | Organización y administración de los tribunales en Chile | contenido | planificada |
-| 79-02 | Corporación Administrativa del Poder Judicial | contenido | planificada |
-| 79-03 | Gestión de causas y flujo de trabajo del tribunal | contenido | planificada |
-| 79-04 | Estadísticas judiciales y medición del desempeño | contenido | planificada |
-| 79-05 | Diseño y arquitectura de salas y edificios judiciales | contenido | planificada |
-| 79-06 | Acceso a la justicia y accesibilidad física | contenido | planificada |
-| 79-07 | Tramitación electrónica de causas | contenido | planificada |
-| 79-08 | Oficina Judicial Virtual y sus funcionalidades | contenido | planificada |
-| 79-09 | Notificación electrónica y firma electrónica en el proceso | contenido | planificada |
-| 79-10 | Audiencias remotas y justicia digital | contenido | planificada |
-| 79-11 | Tribunales especiales y jurisdicciones no ordinarias: mapa procesal | contenido | planificada |
-| 79-12 | Protocolo y conducta en la sala de audiencias: ubicación de los intervinientes, tratamiento y presentación personal | contenido | planificada |
-| 79-13 | Declaración a distancia de testigos y peritos en el proceso penal: identificación, incomunicación y exhibición de prueba | contenido | planificada |
-| 79-14 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 79-15 | Evaluación aplicada | cierre | planificada |
-| 79-16 | Integración y control de vigencia | cierre | planificada |
+| 79-01 | Modelos de organización de un estudio jurídico | contenido | planificada |
+| 79-02 | Captación, entrevista inicial y relación con el cliente | contenido | planificada |
+| 79-03 | Cartas de encargo y definición del alcance del servicio | contenido | planificada |
+| 79-04 | Fijación de honorarios y modelos de cobro | contenido | planificada |
+| 79-05 | Gestión de plazos, agenda y vencimientos | contenido | planificada |
+| 79-06 | Gestión de casos y expedientes | contenido | planificada |
+| 79-07 | Control de conflictos y gestión de riesgos del estudio | contenido | planificada |
+| 79-08 | Gestión del conocimiento y plantillas | contenido | planificada |
+| 79-09 | Indicadores de desempeño y rentabilidad | contenido | planificada |
+| 79-10 | Legal operations en el departamento jurídico de una empresa | contenido | planificada |
+| 79-11 | Contratación y supervisión de abogados externos | contenido | planificada |
+| 79-12 | Marketing jurídico responsable y reputación profesional | contenido | planificada |
+| 79-13 | Consulta jurídica inicial: preparación, estructura y cierre | contenido | planificada |
+| 79-14 | Reunión de admisión del caso y apertura del expediente del cliente | contenido | planificada |
+| 79-15 | Evaluación preliminar del caso: viabilidad, alternativas y estimación de riesgos | contenido | planificada |
+| 79-16 | Reunión de conflictos de interés: verificación, dispensas y rechazo del encargo | contenido | planificada |
+| 79-17 | Matriz de riesgos jurídicos y reunión de evaluación con el cliente | contenido | planificada |
+| 79-18 | Presupuesto y control de costos de un litigio | contenido | planificada |
+| 79-19 | Coordinación entre abogados, equipos interdisciplinarios y asesores externos en un caso | contenido | planificada |
+| 79-20 | Reuniones de socios y gobierno interno del estudio jurídico | contenido | planificada |
+| 79-21 | Comité de admisión de clientes y de conflictos de interés del estudio | contenido | planificada |
+| 79-22 | Asignación de casos, coordinación y supervisión de equipos jurídicos | contenido | planificada |
+| 79-23 | Evaluación del desempeño, carrera y promoción de socios | contenido | planificada |
+| 79-24 | Facturación, cobranza y distribución de ingresos en el estudio | contenido | planificada |
+| 79-25 | Planificación estratégica y captación de clientes del estudio | contenido | planificada |
+| 79-26 | Estudios pequeños, medianos, grandes e internacionales: modelos de organización y gestión | contenido | planificada |
+| 79-27 | Cierre del caso: informe final y devolución de documentos | contenido | planificada |
+| 79-28 | Evaluación retrospectiva del desempeño y lecciones aprendidas | contenido | planificada |
+| 79-29 | Archivo, custodia y conservación del expediente y de la documentación del cliente | contenido | planificada |
+| 79-30 | Informes periódicos al cliente y bitácora de actuaciones | contenido | planificada |
+| 79-31 | Empleabilidad del abogado: currículum, entrevista y presentación profesional dentro de los límites éticos de la publicidad | contenido | planificada |
+| 79-32 | Puesta en marcha de un estudio propio: forma de organización, tributación y seguridad social del profesional independiente | contenido | planificada |
+| 79-33 | Lugar y medios de la reunión con el cliente: privacidad, secreto profesional y reuniones por videoconferencia o con personas privadas de libertad | contenido | planificada |
+| 79-34 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 79-35 | Evaluación aplicada | cierre | planificada |
+| 79-36 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-45 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
+23 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
 
-- **[accesibilidad judicial](../../docs/glosarios/letra-a.md):** Posibilidad de que cualquier persona entre y use los tribunales sin barreras.
-- **[administrador de tribunal](../../docs/glosarios/letra-a.md):** Profesional que organiza recursos, agenda y personal del tribunal.
-- **[agendamiento de audiencias](../../docs/glosarios/letra-a.md):** Programar fechas, salas y jueces para las audiencias.
-- **[ajuste de procedimiento](../../docs/glosarios/letra-a.md):** Cambio razonable para que una persona con discapacidad pueda participar.
-- **[audiencia fallida](../../docs/glosarios/letra-a.md):** Audiencia citada que no se puede realizar.
-- **[audiencia remota](../../docs/glosarios/letra-a.md):** Audiencia en que uno o más participantes intervienen por videoconferencia.
-- **[audiencia telemática](../../docs/glosarios/letra-a.md):** Audiencia realizada por videollamada, en que las personas participan desde distintos lugares.
-- **[autenticación del usuario](../../docs/glosarios/letra-a.md):** Comprobar que quien entra al sistema es quien dice ser.
-- **[brecha digital](../../docs/glosarios/letra-b.md):** La desventaja de quien no tiene internet, equipo o manejo digital.
-- **[caída del sistema](../../docs/glosarios/letra-c.md):** Cuando la plataforma no funciona y no se puede tramitar.
-- **[carga de trabajo judicial](../../docs/glosarios/letra-c.md):** Cantidad de causas que debe atender un tribunal.
-- **[carpeta electrónica](../../docs/glosarios/letra-c.md):** El expediente de un juicio en formato digital.
-- **[causa reservada en el sistema](../../docs/glosarios/letra-c.md):** Causa cuyos datos no puede ver cualquiera.
-- **[causas pendientes](../../docs/glosarios/letra-c.md):** Los asuntos que siguen abiertos.
-- **[comité de jueces](../../docs/glosarios/letra-c.md):** Grupo de jueces que acuerda asuntos de organización interna.
-- **[comprobante de ingreso electrónico](../../docs/glosarios/letra-c.md):** Constancia de que un escrito fue enviado y recibido.
-- **[distribución de causas](../../docs/glosarios/letra-d.md):** Forma en que se asigna cada caso al juez que lo verá.
-- **[flujo de separación de usuarios](../../docs/glosarios/letra-f.md):** Rutas distintas en el edificio para que ciertas personas no se crucen.
-- **[gobierno judicial](../../docs/glosarios/letra-g.md):** Quién decide y administra los recursos y personas de los tribunales.
-- **[grabación de audiencia](../../docs/glosarios/letra-g.md):** El registro en audio o video de lo ocurrido en la sala.
-- **[incomunicación del testigo](../../docs/glosarios/letra-i.md):** Impedir que un testigo hable con otros testigos o se entere de lo que pasa en la audiencia antes de declarar.
-- **[ingreso de causas](../../docs/glosarios/letra-i.md):** Momento en que un asunto entra al sistema del tribunal.
-- **[juez presidente](../../docs/glosarios/letra-j.md):** Juez que coordina el funcionamiento de un tribunal con varios jueces.
-- **[juzgado](../../docs/glosarios/letra-j.md):** Tribunal con un solo juez que conoce y resuelve causas.
-- **[juzgado de familia](../../docs/glosarios/letra-j.md):** Tribunal que ve asuntos de familia, como pensiones, cuidado de hijos o divorcio.
-- **[juzgado de garantía](../../docs/glosarios/letra-j.md):** Tribunal penal que controla que se respeten derechos durante la investigación.
-- **[notificación electrónica](../../docs/glosarios/letra-n.md):** Aviso oficial de una resolución enviado por correo o sistema digital.
-- **[Oficina Judicial Virtual](../../docs/glosarios/letra-o.md):** Plataforma web del Poder Judicial para seguir causas y presentar escritos por internet.
-- **[primera y segunda instancia](../../docs/glosarios/letra-p.md):** Las dos etapas en que un caso puede ser revisado: primero en el juzgado y luego en la Corte.
-- **[publicidad de las actuaciones](../../docs/glosarios/letra-p.md):** Por regla general, lo que hace un tribunal puede conocerse.
-- **[rezago judicial](../../docs/glosarios/letra-r.md):** Acumulación de causas que demoran más de lo razonable.
-- **[rol de la causa](../../docs/glosarios/letra-r.md):** El número que identifica un juicio en el tribunal.
-- **[sala de entrevista especial](../../docs/glosarios/letra-s.md):** Lugar acondicionado para que niños o víctimas declaren con menos tensión.
-- **[sala de testigos reservada](../../docs/glosarios/letra-s.md):** Espacio para que un testigo o víctima espere sin encontrarse con la otra parte.
-- **[superintendencia directiva, correccional y económica](../../docs/glosarios/letra-s.md):** Facultad de la Corte Suprema de vigilar, corregir y administrar a los tribunales.
-- **[tasa de resolución](../../docs/glosarios/letra-t.md):** Cuántas causas se cierran en relación con las que entran.
-- **[término de causas](../../docs/glosarios/letra-t.md):** Asuntos que el tribunal cierra en un período.
-- **[tiempo de tramitación](../../docs/glosarios/letra-t.md):** Cuánto demora una causa desde que entra hasta que termina.
-- **[tramitación electrónica](../../docs/glosarios/letra-t.md):** Hacer los trámites del juicio por internet, sin papel.
-- **[transparencia judicial](../../docs/glosarios/letra-t.md):** Que se pueda saber cómo funcionan y deciden los tribunales.
-- **[tribunal de primera instancia](../../docs/glosarios/letra-t.md):** Tribunal donde parte un juicio.
-- **[tribunal oral en lo penal](../../docs/glosarios/letra-t.md):** Tribunal de tres jueces que realiza el juicio oral y decide si hay condena.
-- **[unidad de administración de causas](../../docs/glosarios/letra-u.md):** El equipo que lleva el orden de las causas y sus registros.
-- **[unidad de atención de público](../../docs/glosarios/letra-u.md):** El lugar del tribunal donde se recibe y orienta a las personas.
-- **[unidad de sala](../../docs/glosarios/letra-u.md):** El equipo que asiste para que las audiencias funcionen.
+- **[abogado externo](../../docs/glosarios/letra-a.md):** Abogado independiente al que una empresa contrata para casos puntuales.
+- **[abogado interno](../../docs/glosarios/letra-a.md):** Abogado que trabaja dentro de una empresa y asesora a su organización.
+- **[agenda de vencimientos](../../docs/glosarios/letra-a.md):** Calendario de fechas límite de los casos.
+- **[alcance del servicio](../../docs/glosarios/letra-a.md):** Lo que el abogado se compromete a hacer, y lo que no.
+- **[captación de clientes](../../docs/glosarios/letra-c.md):** Forma de conseguir nuevos clientes, que tiene límites éticos.
+- **[carta de encargo](../../docs/glosarios/letra-c.md):** Documento donde el abogado y el cliente dejan escrito qué servicio se prestará y bajo qué condiciones.
+- **[conflicto de interés](../../docs/glosarios/letra-c.md):** Situación en que un abogado no puede ayudar a una persona porque sus intereses chocan con los de otra a quien también representa o ayudó.
+- **[deber de información al cliente](../../docs/glosarios/letra-d.md):** Obligación de explicar al cliente cómo va su caso, sus riesgos y costos.
+- **[entrevista inicial](../../docs/glosarios/letra-e.md):** Primera conversación con el cliente para entender su problema.
+- **[estudio jurídico](../../docs/glosarios/letra-e.md):** Oficina donde uno o más abogados prestan servicios legales.
+- **[fiscalía interna de empresa](../../docs/glosarios/letra-f.md):** Equipo legal de una empresa.
+- **[gestión de casos](../../docs/glosarios/letra-g.md):** Forma de organizar los datos, documentos y tareas de cada caso.
+- **[gestión de riesgos del estudio](../../docs/glosarios/letra-g.md):** Medidas para evitar errores y reclamos en la oficina.
+- **[gestión del conocimiento](../../docs/glosarios/letra-g.md):** Forma de guardar y compartir lo que aprende el equipo.
+- **[honorarios](../../docs/glosarios/letra-h.md):** Pago que recibe un abogado por sus servicios.
+- **[indicador de desempeño](../../docs/glosarios/letra-i.md):** Medida que muestra qué tan bien funciona el estudio.
+- **[legal operations](../../docs/glosarios/letra-l.md):** Forma de organizar y mejorar la gestión del trabajo legal, con procesos y tecnología.
+- **[marketing jurídico](../../docs/glosarios/letra-m.md):** Forma de dar a conocer los servicios de un abogado respetando límites éticos.
+- **[modelo de cobro](../../docs/glosarios/letra-m.md):** Forma en que se calculan los honorarios, por hora, tarifa fija o por resultado.
+- **[pacto de cuota litis](../../docs/glosarios/letra-p.md):** Acuerdo en que el abogado cobra solo un porcentaje de lo que se gane en el juicio.
+- **[plazo procesal](../../docs/glosarios/letra-p.md):** Tiempo que la ley da para realizar un acto en el juicio, como apelar.
+- **[retainer](../../docs/glosarios/letra-r.md):** Pago periódico que el cliente hace para tener al abogado disponible.
+- **[socio y asociado](../../docs/glosarios/letra-s.md):** El socio es dueño o copropietario del estudio; el asociado trabaja allí sin ser dueño.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 79-14. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 79-15, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 79-34. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 79-35, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Judicatura](../../rutas/judicatura.md)
-- [LegalTech e IA](../../rutas/legaltech.md)
 - [Gestión judicial y de estudios](../../rutas/gestion-judicial.md)
+- [Abogado interno de empresa](../../rutas/abogado-in-house.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

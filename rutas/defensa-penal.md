@@ -3,9 +3,9 @@
 
 # 🛡️ Defensa penal
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -64,36 +64,36 @@ Lo que el programa no puede darte: contacto con imputados reales, audiencias de 
 
 ## 🗺️ Tu ruta en el programa
 
-Todo recorrido parte de la base común: los módulos [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md) y [77](../curriculum/modulos/modulo-77.md). Después sigue el orden numérico de abajo.
+Todo recorrido parte de la base común: los módulos [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md), [09](../curriculum/modulos/modulo-09.md) y [78](../curriculum/modulos/modulo-78.md). Después sigue el orden numérico de abajo.
 
-1. 📚 [**Módulo 30 — Ley penal y teoría del delito**](../curriculum/modulos/modulo-30.md) (clases 30-01 a 30-29). Para identificar qué elementos del delito pueden no estar probados.
-   Clases clave: [30-09 · Tipicidad: elementos objetivos y subjetivos del tipo](../curriculum/modulos/modulo-30.md), [30-13 · Error de tipo y error de prohibición](../curriculum/modulos/modulo-30.md), [30-17 · Culpabilidad e imputabilidad](../curriculum/modulos/modulo-30.md), [30-21 · Autoría, coautoría y autoría mediata](../curriculum/modulos/modulo-30.md)
-2. 📚 [**Módulo 31 — Penas y consecuencias jurídicas del delito**](../curriculum/modulos/modulo-31.md) (clases 31-01 a 31-13). Para negociar y litigar la pena: determinación, penas y prescripción.
-   Clases clave: [31-01 · Teorías de la pena y fines de la sanción](../curriculum/modulos/modulo-31.md), [31-07 · Determinación judicial de la pena](../curriculum/modulos/modulo-31.md), [31-09 · Extinción de la responsabilidad penal y prescripción](../curriculum/modulos/modulo-31.md)
-3. 📚 [**Módulo 32 — Derecho penal especial**](../curriculum/modulos/modulo-32.md) (clases 32-01 a 32-40). Cubre los delitos concretos y sus calificaciones.
-   Clases clave: [32-01 · Delitos contra la vida: homicidio simple y calificado](../curriculum/modulos/modulo-32.md), [32-05 · Lesiones y su gradación](../curriculum/modulos/modulo-32.md), [32-22 · Delitos de falsedad: falsificación de instrumentos](../curriculum/modulos/modulo-32.md), [32-26 · Malversación de caudales públicos y fraude al fisco](../curriculum/modulos/modulo-32.md)
-4. 📚 [**Módulo 33 — Proceso penal: etapas y garantías**](../curriculum/modulos/modulo-33.md) (clases 33-01 a 33-35). Es el mapa del proceso y de las garantías que defiendes.
-   Clases clave: [33-05 · Sujetos procesales y sus roles](../curriculum/modulos/modulo-33.md), [33-15 · Medidas cautelares reales](../curriculum/modulos/modulo-33.md), [33-21 · Cierre de la investigación y decisiones del fiscal](../curriculum/modulos/modulo-33.md), [33-26 · Procedimiento simplificado y monitorio](../curriculum/modulos/modulo-33.md)
-5. 📚 [**Módulo 34 — Litigación penal y juicio oral**](../curriculum/modulos/modulo-34.md) (clases 34-01 a 34-20). Aquí entrenas el contraexamen, la objeción y los recursos.
-   Clases clave: [34-03 · Examen directo de testigos](../curriculum/modulos/modulo-34.md), [34-05 · Objeciones y control de la prueba](../curriculum/modulos/modulo-34.md), [34-09 · Valoración de la prueba y sana crítica](../curriculum/modulos/modulo-34.md), [34-13 · Recursos: nulidad penal y apelación](../curriculum/modulos/modulo-34.md)
-6. 📚 [**Módulo 35 — Ministerio Público, defensa, querellante y víctima**](../curriculum/modulos/modulo-35.md) (clases 35-01 a 35-18). Define tu rol frente al fiscal, el querellante y la víctima.
-   Clases clave: [35-05 · Derecho a la defensa y asistencia letrada](../curriculum/modulos/modulo-35.md), [35-07 · Querellante y su intervención en el proceso](../curriculum/modulos/modulo-35.md), [35-11 · Reparación a la víctima y acción civil](../curriculum/modulos/modulo-35.md)
-7. 📚 [**Módulo 39 — Psicología jurídica, victimología y criminología**](../curriculum/modulos/modulo-39.md) (clases 39-01 a 39-18). Ayuda a entender peritajes psicológicos, credibilidad de relatos y declaración de menores.
-   Clases clave: [39-09 · Peritajes psicológicos y psiquiátricos forenses](../curriculum/modulos/modulo-39.md), [39-11 · Credibilidad del relato y declaración de menores](../curriculum/modulos/modulo-39.md), [39-13 · Violencia intrafamiliar y violencia de género](../curriculum/modulos/modulo-39.md)
-8. 📚 [**Módulo 43 — Responsabilidad penal adolescente y ejecución de penas**](../curriculum/modulos/modulo-43.md) (clases 43-01 a 43-17). Cubre responsabilidad penal adolescente, derechos de personas privadas de libertad y ejecución de penas.
-   Clases clave: [43-01 · Sistema de responsabilidad penal adolescente: principios](../curriculum/modulos/modulo-43.md), [43-05 · Derechos de las personas privadas de libertad](../curriculum/modulos/modulo-43.md), [43-07 · Cumplimiento de penas sustitutivas y su control](../curriculum/modulos/modulo-43.md), [43-09 · Indultos y eliminación de antecedentes](../curriculum/modulos/modulo-43.md)
-9. 📚 [**Módulo 74 — Oratoria, alegatos e interrogatorios**](../curriculum/modulos/modulo-74.md) (clases 74-01 a 74-23). Oratoria, objeciones y alegato.
-   Clases clave: [74-03 · Preparación de la audiencia y teoría del caso oral](../curriculum/modulos/modulo-74.md), [74-07 · Objeciones durante el interrogatorio](../curriculum/modulos/modulo-74.md), [74-09 · Técnica del alegato de clausura](../curriculum/modulos/modulo-74.md), [74-11 · Negociación y conversación con la contraparte](../curriculum/modulos/modulo-74.md)
-10. 📚 [**Módulo 75 — Teoría y estrategia de la prueba**](../curriculum/modulos/modulo-75.md) (clases 75-01 a 75-28). Para atacar la prueba de cargo y construir la propia.
-   Clases clave: [75-04 · Sistemas de valoración: prueba legal, libre y sana crítica](../curriculum/modulos/modulo-75.md), [75-10 · Prueba pericial y valoración de informes técnicos](../curriculum/modulos/modulo-75.md), [75-13 · Cadena de custodia y conservación de la evidencia](../curriculum/modulos/modulo-75.md), [75-16 · Diseño de una estrategia probatoria a partir de la teoría del caso](../curriculum/modulos/modulo-75.md)
+1. 📚 [**Módulo 31 — Ley penal y teoría del delito**](../curriculum/modulos/modulo-31.md) (clases 31-01 a 31-29). Para identificar qué elementos del delito pueden no estar probados.
+   Clases clave: [31-09 · Tipicidad: elementos objetivos y subjetivos del tipo](../curriculum/modulos/modulo-31.md), [31-13 · Error de tipo y error de prohibición](../curriculum/modulos/modulo-31.md), [31-17 · Culpabilidad e imputabilidad](../curriculum/modulos/modulo-31.md), [31-21 · Autoría, coautoría y autoría mediata](../curriculum/modulos/modulo-31.md)
+2. 📚 [**Módulo 32 — Penas y consecuencias jurídicas del delito**](../curriculum/modulos/modulo-32.md) (clases 32-01 a 32-13). Para negociar y litigar la pena: determinación, penas y prescripción.
+   Clases clave: [32-01 · Teorías de la pena y fines de la sanción](../curriculum/modulos/modulo-32.md), [32-07 · Determinación judicial de la pena](../curriculum/modulos/modulo-32.md), [32-09 · Extinción de la responsabilidad penal y prescripción](../curriculum/modulos/modulo-32.md)
+3. 📚 [**Módulo 33 — Derecho penal especial**](../curriculum/modulos/modulo-33.md) (clases 33-01 a 33-40). Cubre los delitos concretos y sus calificaciones.
+   Clases clave: [33-01 · Delitos contra la vida: homicidio simple y calificado](../curriculum/modulos/modulo-33.md), [33-05 · Lesiones y su gradación](../curriculum/modulos/modulo-33.md), [33-22 · Delitos de falsedad: falsificación de instrumentos](../curriculum/modulos/modulo-33.md), [33-26 · Malversación de caudales públicos y fraude al fisco](../curriculum/modulos/modulo-33.md)
+4. 📚 [**Módulo 34 — Proceso penal: etapas y garantías**](../curriculum/modulos/modulo-34.md) (clases 34-01 a 34-35). Es el mapa del proceso y de las garantías que defiendes.
+   Clases clave: [34-05 · Sujetos procesales y sus roles](../curriculum/modulos/modulo-34.md), [34-15 · Medidas cautelares reales](../curriculum/modulos/modulo-34.md), [34-21 · Cierre de la investigación y decisiones del fiscal](../curriculum/modulos/modulo-34.md), [34-26 · Procedimiento simplificado y monitorio](../curriculum/modulos/modulo-34.md)
+5. 📚 [**Módulo 35 — Litigación penal y juicio oral**](../curriculum/modulos/modulo-35.md) (clases 35-01 a 35-20). Aquí entrenas el contraexamen, la objeción y los recursos.
+   Clases clave: [35-03 · Examen directo de testigos](../curriculum/modulos/modulo-35.md), [35-05 · Objeciones y control de la prueba](../curriculum/modulos/modulo-35.md), [35-09 · Valoración de la prueba y sana crítica](../curriculum/modulos/modulo-35.md), [35-13 · Recursos: nulidad penal y apelación](../curriculum/modulos/modulo-35.md)
+6. 📚 [**Módulo 36 — Ministerio Público, defensa, querellante y víctima**](../curriculum/modulos/modulo-36.md) (clases 36-01 a 36-18). Define tu rol frente al fiscal, el querellante y la víctima.
+   Clases clave: [36-05 · Derecho a la defensa y asistencia letrada](../curriculum/modulos/modulo-36.md), [36-07 · Querellante y su intervención en el proceso](../curriculum/modulos/modulo-36.md), [36-11 · Reparación a la víctima y acción civil](../curriculum/modulos/modulo-36.md)
+7. 📚 [**Módulo 40 — Psicología jurídica, victimología y criminología**](../curriculum/modulos/modulo-40.md) (clases 40-01 a 40-18). Ayuda a entender peritajes psicológicos, credibilidad de relatos y declaración de menores.
+   Clases clave: [40-09 · Peritajes psicológicos y psiquiátricos forenses](../curriculum/modulos/modulo-40.md), [40-11 · Credibilidad del relato y declaración de menores](../curriculum/modulos/modulo-40.md), [40-13 · Violencia intrafamiliar y violencia de género](../curriculum/modulos/modulo-40.md)
+8. 📚 [**Módulo 44 — Responsabilidad penal adolescente y ejecución de penas**](../curriculum/modulos/modulo-44.md) (clases 44-01 a 44-17). Cubre responsabilidad penal adolescente, derechos de personas privadas de libertad y ejecución de penas.
+   Clases clave: [44-01 · Sistema de responsabilidad penal adolescente: principios](../curriculum/modulos/modulo-44.md), [44-05 · Derechos de las personas privadas de libertad](../curriculum/modulos/modulo-44.md), [44-07 · Cumplimiento de penas sustitutivas y su control](../curriculum/modulos/modulo-44.md), [44-09 · Indultos y eliminación de antecedentes](../curriculum/modulos/modulo-44.md)
+9. 📚 [**Módulo 75 — Oratoria, alegatos e interrogatorios**](../curriculum/modulos/modulo-75.md) (clases 75-01 a 75-23). Oratoria, objeciones y alegato.
+   Clases clave: [75-03 · Preparación de la audiencia y teoría del caso oral](../curriculum/modulos/modulo-75.md), [75-07 · Objeciones durante el interrogatorio](../curriculum/modulos/modulo-75.md), [75-09 · Técnica del alegato de clausura](../curriculum/modulos/modulo-75.md), [75-11 · Negociación y conversación con la contraparte](../curriculum/modulos/modulo-75.md)
+10. 📚 [**Módulo 76 — Teoría y estrategia de la prueba**](../curriculum/modulos/modulo-76.md) (clases 76-01 a 76-28). Para atacar la prueba de cargo y construir la propia.
+   Clases clave: [76-04 · Sistemas de valoración: prueba legal, libre y sana crítica](../curriculum/modulos/modulo-76.md), [76-10 · Prueba pericial y valoración de informes técnicos](../curriculum/modulos/modulo-76.md), [76-13 · Cadena de custodia y conservación de la evidencia](../curriculum/modulos/modulo-76.md), [76-16 · Diseño de una estrategia probatoria a partir de la teoría del caso](../curriculum/modulos/modulo-76.md)
 
 ### Ampliación
 
-- 🔭 [**Módulo 36 — Policías e investigación criminal**](../curriculum/modulos/modulo-36.md): controles a las actuaciones policiales: lo que se puede impugnar.
-- 🔭 [**Módulo 37 — Criminalística y cadena de custodia**](../curriculum/modulos/modulo-37.md): cadena de custodia y evidencia: dónde suelen caer las pruebas de cargo.
-- 🔭 [**Módulo 38 — Medicina legal y ciencias forenses**](../curriculum/modulos/modulo-38.md): pericias médico-legales y su contrainterrogatorio.
-- 🔭 [**Módulo 76 — Profesiones jurídicas y auxiliares de la justicia**](../curriculum/modulos/modulo-76.md): lugar de la defensa pública en el sistema de justicia.
-- 🔭 [**Módulo 77 — Ética y deontología profesional**](../curriculum/modulos/modulo-77.md): secreto, lealtad y veracidad ante el tribunal.
+- 🔭 [**Módulo 37 — Policías e investigación criminal**](../curriculum/modulos/modulo-37.md): controles a las actuaciones policiales: lo que se puede impugnar.
+- 🔭 [**Módulo 38 — Criminalística y cadena de custodia**](../curriculum/modulos/modulo-38.md): cadena de custodia y evidencia: dónde suelen caer las pruebas de cargo.
+- 🔭 [**Módulo 39 — Medicina legal y ciencias forenses**](../curriculum/modulos/modulo-39.md): pericias médico-legales y su contrainterrogatorio.
+- 🔭 [**Módulo 77 — Profesiones jurídicas y auxiliares de la justicia**](../curriculum/modulos/modulo-77.md): lugar de la defensa pública en el sistema de justicia.
+- 🔭 [**Módulo 78 — Ética y deontología profesional**](../curriculum/modulos/modulo-78.md): secreto, lealtad y veracidad ante el tribunal.
 
 ### Práctica
 
@@ -108,7 +108,7 @@ Un informe de defensa ficticio: análisis de la carpeta fiscal, listado de vicio
 
 ## 🏛️ Acceso, habilitación y vías
 
-Ejercer la defensa penal exige habilitación profesional regulada. Hay defensa privada y defensa pública, esta última a cargo de un organismo del Estado con sus propios procesos de ingreso. No hay ruta del programa que reemplace esos trámites: verifica los requisitos vigentes en la fuente oficial, [Defensoría Penal Pública](https://www.dpp.cl) y [Poder Judicial](https://www.pjud.cl). Las clases sobre defensoría y asistencia jurídica del módulo 76 describen el panorama general. El programa no habilita ni certifica.
+Ejercer la defensa penal exige habilitación profesional regulada. Hay defensa privada y defensa pública, esta última a cargo de un organismo del Estado con sus propios procesos de ingreso. No hay ruta del programa que reemplace esos trámites: verifica los requisitos vigentes en la fuente oficial, [Defensoría Penal Pública](https://www.dpp.cl) y [Poder Judicial](https://www.pjud.cl). Las clases sobre defensoría y asistencia jurídica del módulo 77 describen el panorama general. El programa no habilita ni certifica.
 
 ## ⚖️ Límites y ética del rol
 
@@ -133,7 +133,7 @@ Ejercer la defensa penal exige habilitación profesional regulada. Hay defensa p
 2. Estudia teoría del delito y penas (30 a 32).
 3. Domina el proceso penal y la litigación (33 y 34), con foco en garantías y prueba ilícita.
 4. Ejercita contraexamen y objeciones en los laboratorios 10 y 12.
-5. Trabaja el módulo 43 si quieres conocer responsabilidad penal adolescente y ejecución de penas.
+5. Trabaja el módulo 44 si quieres conocer responsabilidad penal adolescente y ejecución de penas.
 6. Verifica en la fuente oficial los requisitos vigentes para ejercer la defensa.
 
 ---

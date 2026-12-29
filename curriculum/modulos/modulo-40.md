@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 40 · Crimen organizado y delitos complejos
+# Módulo 40 · Psicología jurídica, victimología y criminología
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,143 +16,149 @@
 
 ![Módulo 40](../../assets/modulos/modulo-40.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 16 clases (13 de contenido y 3 de cierre) · Clases 40-01–40-16 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 18 clases (15 de contenido y 3 de cierre) · Clases 40-01–40-18 · Jurisdicción principal: Chile
 
 [← Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 41 →](modulo-41.md)
 
 ## 🎯 Objetivo
 
-Analizar las estructuras criminales y los instrumentos jurídicos para su persecución.
+Integrar los aportes de la psicología, la victimología y la criminología a la comprensión del delito.
 
 ## 📖 De qué trata
 
-Estudia el crimen organizado y los delitos complejos: asociaciones criminales, tráficos, terrorismo, técnicas especiales de investigación, colaboración eficaz, protección de testigos, decomiso y cooperación internacional. Sirve para entender cómo se investigan y sancionan estructuras criminales.
+Reúne criminología, victimología y psicología jurídica: teorías sobre el delito, prevención, estadística, victimización, memoria y testimonio, peritajes psicológicos y reinserción. Sirve para comprender el delito y a las personas involucradas más allá de la norma.
 
-El crimen organizado plantea un problema para el Derecho: los delitos ya no son hechos aislados, sino parte de estructuras que se mueven entre países, ocultan dinero y reclutan personas. Este módulo empieza por el concepto y las características de esas organizaciones, y por la asociación ilícita y su tratamiento penal. Luego recorre los fenómenos más importantes: tráfico de estupefacientes, tráfico de migrantes y trata de personas, tráfico de armas, y terrorismo.
+Este módulo mira el delito desde ciencias que no son el Derecho, para entender mejor lo que el Derecho regula. Empieza por la criminología: qué estudia, con qué métodos y cuáles son sus grandes escuelas y teorías, desde las que buscan causas hasta la criminología crítica y la política criminal. Sigue con la estadística criminal y la cifra negra, que recuerda que lo registrado no es todo lo ocurrido, y con la prevención del delito y la seguridad ciudadana.
 
-La segunda parte muestra los instrumentos para enfrentarlos. Las técnicas especiales de investigación, la colaboración eficaz o delación compensada, la protección de testigos y personas en riesgo y el decomiso de bienes buscan desarticular estructuras y cortar su financiamiento. Cada herramienta se estudia con sus ventajas y sus riesgos para los derechos de las personas investigadas.
+La segunda parte se centra en las personas. La victimología estudia a las víctimas y sus tipologías; la victimización secundaria muestra cómo el propio proceso puede dañar. La psicología del testimonio y la memoria explica por qué un relato sincero puede ser inexacto, y los peritajes psicológicos y psiquiátricos muestran qué pueden aportar al juicio, incluida la imputabilidad y la salud mental.
 
-La tercera parte sube al ámbito internacional: cooperación penal y asistencia mutua, convenciones internacionales y cooperación policial a través de Interpol y redes de enlace, que se diferencia de la asistencia judicial formal. Todo con ejemplos FICTICIOS.
+La tercera parte trata temas aplicados: credibilidad del relato y declaración de menores, perfilación criminal y sus límites, violencia intrafamiliar y de género, reinserción social y desistimiento. Cierra con la justicia restaurativa, que propone encuentros, círculos y mediación como complemento al proceso penal.
 
-Quien estudia el módulo aprende a mirar un caso complejo como una red de delitos, personas, bienes y fronteras, y a elegir la herramienta jurídica adecuada para cada parte.
+El lector sale con herramientas para discutir con datos y conceptos, no solo con intuiciones.
 
 ![Recorrido de las clases del módulo 40](../../assets/modulos/modulo-40-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo viene después de Proceso penal y de Policías e investigación criminal, porque las técnicas especiales solo se entienden sabiendo el control judicial de las diligencias y las reglas de prueba. Por eso tiene esos dos prerrequisitos y es de los módulos avanzados del bloque de penal.
+El módulo se apoya en Ley penal y teoría del delito: sin saber qué es la imputabilidad o la culpabilidad, el análisis de la salud mental en el proceso no se entiende. Por eso su único prerrequisito es ese módulo y puede estudiarse junto con el módulo de Medicina legal y ciencias forenses, que también trata peritajes.
 
-Se conecta con Derecho penal especial, que ofrece los tipos básicos de droga y armas; con Delitos económicos, corrupción, lavado de activos y compliance, que sigue el dinero de la criminalidad organizada; y con Ciberdelitos, OSINT y forensia digital, que añade la dimensión digital. También se conecta con el Bloque G, donde Derecho penal internacional y derecho humanitario y Derecho internacional privado y cooperación judicial amplían la cooperación entre Estados.
+Se complementa con Ministerio Público, defensa, querellante y víctima, que trata los derechos de la víctima desde el proceso; con Responsabilidad penal adolescente y ejecución de penas, donde la reinserción es protagonista; y con Crimen organizado, que usa teorías sobre organizaciones criminales. También ayuda a Litigación penal, ya que la psicología del testimonio mejora el examen y el contraexamen.
 
-Su rasgo propio es unir tres miradas sobre un mismo caso: lo penal (qué delito hay), lo procesal (con qué herramienta se investiga) y lo internacional (cómo se obtiene prueba o bienes fuera del país).
+Su aporte propio es el de las ciencias sociales: ofrece datos y conceptos para evaluar con evidencia una ley o un programa de prevención, algo que el análisis jurídico por sí solo no hace.
 
 ## 🧰 Antes de empezar
 
-Conviene dominar el esquema del proceso penal, las medidas cautelares y la noción de prueba ilícita, porque en este tema son centrales. No se necesitan conocimientos policiales ni de inteligencia.
+No se necesita formación en psicología ni en estadística. Se explican los conceptos al paso y se trabaja con ejemplos FICTICIOS. Sí conviene estar dispuesto a cuestionar ideas del sentido común sobre quién delinque y por qué.
 
-Para cada figura (colaboración eficaz, decomiso, protección de testigos), registra qué problema resuelve, qué derecho tensiona y quién la controla. Cuando una clase hable de convenciones internacionales, ubícalas por su nombre oficial en el sitio del organismo correspondiente; no se trabaja con números de normas en este material.
+Dos prácticas ayudan: leer cada cifra preguntando qué mide y qué no mide, y evitar etiquetas sobre las personas, porque el módulo advierte contra los estereotipos. Anotar siempre la fuente de cualquier dato, preferentemente un organismo oficial como el Instituto Nacional de Estadísticas o el Ministerio Público.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-40-01"></a>
-- **40-01 · Concepto y características del crimen organizado** — Explica qué distingue a una organización criminal de un delito cometido en grupo: estructura, permanencia, finalidad económica y capacidad de ocultamiento. Sirve para entender por qué estos casos exigen herramientas especiales.  
+- **40-01 · Criminología: objeto, método y escuelas** — Explica qué estudia la criminología, con qué métodos lo hace y cuáles son sus escuelas, desde las clásicas hasta las modernas. Sirve para ubicar cada teoría en su época y entender que describe el delito como fenómeno social, no como norma.  
   <sub>[← 39-18](modulo-39.md#clase-39-18) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-02 →](#clase-40-02)</sub>
 <a id="clase-40-02"></a>
-- **40-02 · Asociación ilícita y organizaciones criminales** — Explica cuándo el solo acuerdo estable para cometer delitos constituye una figura penal propia y en qué se diferencia de la coautoría de un delito concreto. Enseña cómo se prueba la pertenencia a una organización sin presumirla.  
+- **40-02 · Teorías explicativas del delito** — Compara las grandes explicaciones del delito, como las biológicas, psicológicas y sociales, y las preguntas que cada una intenta responder. Enseña a reconocer qué evidencia apoya a cada teoría y por qué ninguna explica todos los casos.  
   <sub>[← 40-01](#clase-40-01) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-03 →](#clase-40-03)</sub>
 <a id="clase-40-03"></a>
-- **40-03 · Tráfico ilícito de estupefacientes y sustancias psicotrópicas** — Explica cómo se describe y se sanciona el tráfico de drogas, desde la producción hasta la venta, y cómo se distingue de figuras menores como el consumo o el porte. Se estudian los grados de participación y la discusión sobre la proporcionalidad de las penas, que se verifican en la fuente oficial al desarrollar la clase.  
+- **40-03 · Criminología crítica y política criminal** — Explica cómo la criminología crítica cuestiona quién define qué es delito y cómo se persigue, y cómo la política criminal convierte esos debates en decisiones públicas. Sirve para analizar con espíritu crítico una propuesta de endurecer o suavizar las penas.  
   <sub>[← 40-02](#clase-40-02) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-04 →](#clase-40-04)</sub>
 <a id="clase-40-04"></a>
-- **40-04 · Tráfico de migrantes y trata de personas** — Distingue el tráfico de migrantes, que es el traslado ilegal de personas a cambio de un beneficio, de la trata, que busca explotar a la víctima. Enseña a identificar con un caso FICTICIO si hay consentimiento, explotación o engaño, y por qué esa diferencia cambia el trato a la víctima.  
+- **40-04 · Estadística criminal y cifra negra** — Explica por qué las cifras oficiales de delitos muestran solo una parte de lo ocurrido y qué es la cifra negra. Enseña a leer una estadística y a comparar denuncias con encuestas de victimización sin sacar conclusiones apresuradas.  
   <sub>[← 40-03](#clase-40-03) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-05 →](#clase-40-05)</sub>
 <a id="clase-40-05"></a>
-- **40-05 · Tráfico de armas y delitos conexos** — Explica cómo se regulan la fabricación, la circulación y el comercio ilícito de armas y qué delitos suelen acompañarlo. Enseña a seguir la ruta de un arma desde su origen hasta su uso en otros delitos.  
+- **40-05 · Prevención del delito y seguridad ciudadana** — Compara las estrategias de prevención, como la situacional, la social y la comunitaria, y el papel de la seguridad ciudadana. Enseña a evaluar si un programa tiene evidencia de que funciona antes de darlo por bueno.  
   <sub>[← 40-04](#clase-40-04) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-06 →](#clase-40-06)</sub>
 <a id="clase-40-06"></a>
-- **40-06 · Terrorismo y su tratamiento penal** — Explica por qué el terrorismo tiene un tratamiento penal propio, qué exige para que un hecho se considere terrorista y qué discusión suscita su definición. Enseña a distinguirlo de la delincuencia común y a revisar las garantías que se mantienen.  
+- **40-06 · Victimología y tipologías de víctimas** — Explica cómo la victimología estudia a la víctima, su rol en el hecho y sus necesidades, y las clasificaciones que se han propuesto. Enseña a usar esas tipologías sin culpar a la víctima ni reducirla a una categoría.  
   <sub>[← 40-05](#clase-40-05) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-07 →](#clase-40-07)</sub>
 <a id="clase-40-07"></a>
-- **40-07 · Técnicas especiales de investigación** — Presenta herramientas como la entrega vigilada, el agente encubierto o la interceptación de comunicaciones y por qué requieren autorización y control. Enseña a verificar que cada una se aplique con los requisitos legales y a qué riesgo se expone la prueba si no se cumplen.  
+- **40-07 · Victimización secundaria** — Explica cómo el trato recibido durante la denuncia, la investigación y el juicio puede causar un daño adicional a la víctima. Enseña prácticas para evitarlo, como reducir repeticiones del relato y brindar información clara y respetuosa.  
   <sub>[← 40-06](#clase-40-06) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-08 →](#clase-40-08)</sub>
 <a id="clase-40-08"></a>
-- **40-08 · Colaboración eficaz y delación compensada** — Explica cómo una persona que participó en un delito puede obtener beneficios penales si entrega información útil para esclarecer a la organización. Con un caso FICTICIO muestra el dilema entre el interés público y la desconfianza que genera un relato interesado.  
+- **40-08 · Psicología del testimonio y memoria** — Explica cómo funciona la memoria al recordar un hecho, qué la deforma y por qué un testigo sincero puede equivocarse. Enseña a plantear preguntas que no sugieran la respuesta y a valorar un testimonio con cautela.  
   <sub>[← 40-07](#clase-40-07) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-09 →](#clase-40-09)</sub>
 <a id="clase-40-09"></a>
-- **40-09 · Protección de testigos y personas en riesgo** — Explica qué medidas existen para resguardar a testigos, víctimas y otras personas que corren peligro por colaborar con la justicia. Enseña a distinguir esas medidas de la reserva de identidad y por qué el imputado conserva su derecho a defenderse.  
+- **40-09 · Peritajes psicológicos y psiquiátricos forenses** — Explica qué puede aportar un psicólogo o un psiquiatra forense al proceso y qué preguntas puede responder. Enseña a leer esos informes distinguiendo lo que se observó de lo que se interpreta.  
   <sub>[← 40-08](#clase-40-08) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-10 →](#clase-40-10)</sub>
 <a id="clase-40-10"></a>
-- **40-10 · Decomiso de bienes y recuperación de activos** — Explica cómo se identifican, se aseguran y se pierden los bienes ligados a la actividad criminal y cómo se busca recuperarlos aunque estén en otro país. Enseña a distinguir las medidas sobre bienes durante el proceso de lo que se decide en la sentencia; la naturaleza jurídica del decomiso se verifica en la fuente oficial al desarrollar la clase.  
+- **40-10 · Imputabilidad y salud mental en el proceso penal** — Explica cómo la salud mental de una persona se relaciona con su responsabilidad penal y con las medidas que puede ordenar el tribunal. Distingue la enfermedad como diagnóstico de la imputabilidad como categoría jurídica, que decide el juez.  
   <sub>[← 40-09](#clase-40-09) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-11 →](#clase-40-11)</sub>
 <a id="clase-40-11"></a>
-- **40-11 · Cooperación penal internacional y asistencia mutua** — Explica cómo un Estado pide ayuda a otro para obtener pruebas, notificar o extraditar, y qué rol tienen los tratados y las autoridades centrales. Enseña a seguir el camino de una solicitud y por qué toma tiempo.  
+- **40-11 · Credibilidad del relato y declaración de menores** — Explica los criterios con que se evalúa si un relato es consistente y cómo se escucha a niños, niñas y adolescentes con medidas de resguardo. Enseña que ninguna técnica prueba por sí sola la verdad y que su resultado es un antecedente más.  
   <sub>[← 40-10](#clase-40-10) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-12 →](#clase-40-12)</sub>
 <a id="clase-40-12"></a>
-- **40-12 · Convenciones internacionales contra la delincuencia organizada** — Presenta los principales tratados que obligan a los Estados a tipificar delitos, cooperar y proteger a víctimas frente a la delincuencia organizada. Explica cómo se incorporan al derecho interno y por qué son una base para la cooperación.  
+- **40-12 · Perfilación criminal y sus límites** — Explica qué es una perfilación criminal, qué intenta inferir de la escena y por qué sus conclusiones son hipótesis y no pruebas. Con un ejemplo FICTICIO muestra cómo un perfil puede orientar la búsqueda y también inducir a error.  
   <sub>[← 40-11](#clase-40-11) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-13 →](#clase-40-13)</sub>
 <a id="clase-40-13"></a>
-- **40-13 · Cooperación policial internacional: Interpol y redes de enlace policial, distinta de la asistencia judicial mutua** — Explica cómo las policías de distintos países intercambian información por canales como Interpol o redes de enlace, de manera más rápida y menos formal que la asistencia judicial. Enseña a diferenciar lo que sirve para orientar una investigación de lo que sirve como prueba en un tribunal.  
+- **40-13 · Violencia intrafamiliar y violencia de género** — Examina cómo el derecho penal aborda la violencia dentro de la familia y la violencia por razón de género, y qué diferencia a una de otra. Enseña a ver el ciclo de la violencia y por qué las medidas de protección de la víctima son tan importantes como la sanción.  
   <sub>[← 40-12](#clase-40-12) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-14 →](#clase-40-14)</sub>
 <a id="clase-40-14"></a>
-- **40-14 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **40-14 · Reinserción social y desistimiento delictivo** — Explica qué factores ayudan a que una persona deje de delinquir y cómo se organiza la reinserción social tras una condena. Sirve para evaluar con evidencia qué programas apoyan ese proceso.  
   <sub>[← 40-13](#clase-40-13) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-15 →](#clase-40-15)</sub>
 <a id="clase-40-15"></a>
-- **40-15 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **40-15 · Justicia restaurativa: encuentros víctima-ofensor, círculos y mediación penal** — Compara los modelos que buscan reparar el daño mediante el diálogo entre víctima y ofensor, como los encuentros, los círculos y la mediación penal. Explica en qué casos pueden aplicarse, qué garantías necesitan y por qué no reemplazan sin más al proceso penal.  
   <sub>[← 40-14](#clase-40-14) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-16 →](#clase-40-16)</sub>
 <a id="clase-40-16"></a>
-- **40-16 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 40-15](#clase-40-15) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [41-01 →](modulo-41.md#clase-41-01)</sub>
+- **40-16 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 40-15](#clase-40-15) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-17 →](#clase-40-17)</sub>
+<a id="clase-40-17"></a>
+- **40-17 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 40-16](#clase-40-16) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [40-18 →](#clase-40-18)</sub>
+<a id="clase-40-18"></a>
+- **40-18 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 40-17](#clase-40-17) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [41-01 →](modulo-41.md#clase-41-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Estructura y no solo hecho
+### Cifra negra
 
-La organización criminal se analiza por su estructura: roles, financiamiento, continuidad. Es como estudiar una empresa ilegal: no basta mirar una venta, hay que mirar la cadena de suministro y las cuentas.
+Es la parte de los delitos que nunca se denuncia ni se registra. Imagina un iceberg: la estadística oficial muestra la punta. Una cifra baja de denuncias en un barrio FICTICIO puede significar poca delincuencia o poca confianza en denunciar.
 
-### Técnicas especiales de investigación
+### Teorías explicativas
 
-Son medidas excepcionales, como la vigilancia, la infiltración o la entrega vigilada, que se justifican por la gravedad del delito y el riesgo de que los métodos comunes fracasen. Exigen control y proporcionalidad.
+Cada escuela propone causas distintas: algo de la persona, del entorno, de las oportunidades o del poder. Ninguna lo explica todo; se usan como lentes que muestran aspectos diferentes de un mismo fenómeno.
 
-### Colaboración eficaz
+### Victimización secundaria
 
-Una persona imputada entrega información relevante a cambio de beneficios penales. Su valor depende de que la información sea verificable y de que el beneficio se otorgue con reglas claras. Plantea tensiones: puede esclarecer casos, pero también incentivar relatos interesados.
+Es el daño adicional que una víctima sufre al interactuar con el sistema: repetir su relato, ser cuestionada o esperar sin información. Buenas prácticas buscan reducirla con trato digno y con menos repeticiones.
 
-### Decomiso y recuperación de activos
+### Memoria y testimonio
 
-Busca privar a la organización de los bienes obtenidos del delito. Se acompaña de medidas para detectar, inmovilizar y devolver activos, a veces entre países; su naturaleza y requisitos se verifican en la fuente oficial al desarrollar la clase.
+Recordar no es reproducir un video: la memoria se reconstruye y puede alterarse con el tiempo o con preguntas sugestivas. Por eso un testigo sincero puede equivocarse, y por eso importa cómo se le entrevista.
 
-### Cooperación internacional
+### Justicia restaurativa
 
-Los delitos cruzan fronteras y la investigación también. Existe la asistencia judicial formal, a través de autoridades y tratados, y la cooperación policial, más ágil pero con menos valor probatorio directo.
+Propone reparar el daño y reconstruir relaciones mediante encuentros voluntarios entre víctima y ofensor. No sustituye automáticamente al proceso penal; exige voluntariedad, seguridad y supervisión.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Confundir asociación ilícita con cualquier delito cometido entre varias personas. | Exige una organización con cierta permanencia y finalidad delictiva. |
-| Pensar que la colaboración eficaz equivale a un indulto. | Los beneficios dependen de la utilidad y la veracidad de la información. |
-| Mezclar tráfico de migrantes con trata de personas. | Son figuras distintas: la trata implica explotación; el tráfico, el traslado ilegal; se distingue en cada caso. |
-| Suponer que Interpol puede detener personas por sí misma. | Es una red de cooperación; las detenciones las realizan las policías nacionales según su derecho. |
-| Dar por resuelto que el decomiso tiene una sola naturaleza jurídica | Su naturaleza y sus reglas se verifican en la fuente oficial; Penas y consecuencias jurídicas del delito lo trata en la clase de responsabilidad civil y comiso, y aquí interesa como herramienta para recuperar activos. |
-| Aplicar una técnica especial sin autorización cuando se requiere. | Puede anular la diligencia y la prueba obtenida. |
+| Creer que la criminología busca justificar el delito. | Busca comprender y orientar políticas; comprender no es excusar. |
+| Usar estadísticas sin preguntarse qué se mide. | Hay que distinguir denuncias, detenciones y encuestas de victimización. |
+| Tratar un perfil criminal como prueba. | La perfilación orienta hipótesis, pero tiene límites y no prueba autoría. |
+| Suponer que un niño o niña miente si su relato cambia. | Los cambios pueden deberse a la memoria, al trauma o a la forma de preguntar; por eso se usan entrevistas especializadas. |
+| Pensar que enfermedad mental equivale a inimputabilidad. | Se evalúa caso a caso y con peritajes; el tribunal decide. |
+| Considerar la justicia restaurativa como un trámite que se impone. | Requiere voluntad libre y condiciones de seguridad para la víctima. |
 
 ## ✅ Al terminar podrás
 
-- Podrás describir las características del crimen organizado y distinguir la asociación ilícita de otras formas de intervención.
-- Podrás diferenciar tráfico de drogas, de migrantes, de armas y trata de personas.
-- Podrás explicar qué es el terrorismo desde la perspectiva penal y qué debates plantea.
-- Podrás comparar las técnicas especiales de investigación y sus controles.
-- Podrás explicar la colaboración eficaz y los riesgos de incentivos mal diseñados.
-- Podrás explicar el decomiso y la recuperación de activos.
-- Podrás distinguir asistencia judicial formal y cooperación policial internacional.
+- Podrás comparar las principales escuelas y teorías criminológicas con ejemplos FICTICIOS.
+- Podrás interpretar estadística criminal y explicar la cifra negra.
+- Podrás describir tipologías de víctimas y medidas para reducir la victimización secundaria.
+- Podrás explicar cómo funcionan la memoria y el testimonio y qué errores son frecuentes.
+- Podrás indicar qué puede y qué no puede aportar un peritaje psicológico o psiquiátrico.
+- Podrás reconocer los límites de la perfilación criminal.
+- Podrás explicar los fundamentos de la reinserción social y de la justicia restaurativa.
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia en tres tandas: tipos de criminalidad, herramientas de persecución y cooperación internacional. Elabora una matriz con las columnas problema, herramienta, riesgo para derechos y control. Al terminar, aplica la matriz a un caso FICTICIO de red de tráfico con movimientos de dinero.
+Divide el estudio en tres bloques: criminología y datos, víctimas y testimonio, y aplicaciones como violencia, reinserción y justicia restaurativa. Tras cada bloque, escribe una página que responda: qué idea cambió mi visión y qué dato necesitaría para sostenerla.
 
-En el laboratorio adversarial busca errores como atribuir pertenencia a una organización por apariencias, confundir tráfico de migrantes con trata o creer que una red policial puede detener por sí sola. Si una IA te resume una convención internacional, ubica su texto en el sitio oficial del organismo, porque la IA nunca es fuente. Luego haz la evaluación aplicada y la integración.
+En el laboratorio adversarial busca sesgos al describir a quien delinque, al leer una cifra de denuncias como si fuera la cifra real de delitos y al presentar un perfil como si probara autoría. Si una IA redacta una descripción de «perfil de delincuente», analiza qué estereotipos introduce. Resuelve la evaluación aplicada con un caso FICTICIO que combine víctima, testigo y peritaje, y cierra con la integración. Cada dato estadístico se cita desde un organismo oficial, con fecha.
 
 ## 🏛️ Fuentes del módulo
 
@@ -160,11 +166,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Penal y leyes sobre drogas, asociación ilícita y técnicas de investigación, con texto vigente y fecha de consulta. |
-| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Unidades especializadas en crimen organizado y cooperación internacional. |
-| [Unidad de Análisis Financiero](https://www.uaf.cl) | Inteligencia financiera sobre operaciones sospechosas, útil para entender cómo se sigue el dinero de una organización criminal. |
-| [Oficina del Alto Comisionado de la ONU para los Derechos Humanos](https://www.ohchr.org) | Estándares de derechos humanos en la persecución penal. |
-| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Tratados y cooperación internacional del Estado de Chile. |
+| [Instituto Nacional de Estadísticas](https://www.ine.gob.cl) | Fuentes y metodología de encuestas y registros. |
+| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Estadísticas de denuncias y de casos. |
+| [Servicio Médico Legal](https://www.sml.gob.cl) | Peritajes psiquiátricos y psicológicos forenses. |
+| [Gendarmería de Chile](https://www.gendarmeria.gob.cl) | Reinserción social y programas de intervención. |
+| [Defensoría de la Niñez](https://www.defensorianinez.cl) | Derechos de niños, niñas y adolescentes y declaración en juicio. |
 
 ## 🔗 Dónde encaja
 
@@ -172,8 +178,7 @@ Este módulo pertenece al [bloque D](../bloques/D/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 33 · Proceso penal: etapas y garantías](modulo-33.md)
-- [Módulo 36 · Policías e investigación criminal](modulo-36.md)
+- [Módulo 31 · Ley penal y teoría del delito](modulo-31.md)
 
 ## 📚 Clases
 
@@ -181,72 +186,91 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 40-01 | Concepto y características del crimen organizado | contenido | planificada |
-| 40-02 | Asociación ilícita y organizaciones criminales | contenido | planificada |
-| 40-03 | Tráfico ilícito de estupefacientes y sustancias psicotrópicas | contenido | planificada |
-| 40-04 | Tráfico de migrantes y trata de personas | contenido | planificada |
-| 40-05 | Tráfico de armas y delitos conexos | contenido | planificada |
-| 40-06 | Terrorismo y su tratamiento penal | contenido | planificada |
-| 40-07 | Técnicas especiales de investigación | contenido | planificada |
-| 40-08 | Colaboración eficaz y delación compensada | contenido | planificada |
-| 40-09 | Protección de testigos y personas en riesgo | contenido | planificada |
-| 40-10 | Decomiso de bienes y recuperación de activos | contenido | planificada |
-| 40-11 | Cooperación penal internacional y asistencia mutua | contenido | planificada |
-| 40-12 | Convenciones internacionales contra la delincuencia organizada | contenido | planificada |
-| 40-13 | Cooperación policial internacional: Interpol y redes de enlace policial, distinta de la asistencia judicial mutua | contenido | planificada |
-| 40-14 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 40-15 | Evaluación aplicada | cierre | planificada |
-| 40-16 | Integración y control de vigencia | cierre | planificada |
+| 40-01 | Criminología: objeto, método y escuelas | contenido | planificada |
+| 40-02 | Teorías explicativas del delito | contenido | planificada |
+| 40-03 | Criminología crítica y política criminal | contenido | planificada |
+| 40-04 | Estadística criminal y cifra negra | contenido | planificada |
+| 40-05 | Prevención del delito y seguridad ciudadana | contenido | planificada |
+| 40-06 | Victimología y tipologías de víctimas | contenido | planificada |
+| 40-07 | Victimización secundaria | contenido | planificada |
+| 40-08 | Psicología del testimonio y memoria | contenido | planificada |
+| 40-09 | Peritajes psicológicos y psiquiátricos forenses | contenido | planificada |
+| 40-10 | Imputabilidad y salud mental en el proceso penal | contenido | planificada |
+| 40-11 | Credibilidad del relato y declaración de menores | contenido | planificada |
+| 40-12 | Perfilación criminal y sus límites | contenido | planificada |
+| 40-13 | Violencia intrafamiliar y violencia de género | contenido | planificada |
+| 40-14 | Reinserción social y desistimiento delictivo | contenido | planificada |
+| 40-15 | Justicia restaurativa: encuentros víctima-ofensor, círculos y mediación penal | contenido | planificada |
+| 40-16 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 40-17 | Evaluación aplicada | cierre | planificada |
+| 40-18 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-34 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+47 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
 
-- **[agente encubierto](../../docs/glosarios/letra-a.md):** Es un policía que se hace pasar por otra persona para infiltrarse en una banda criminal e investigar.
-- **[asistencia penal mutua](../../docs/glosarios/letra-a.md):** Ayuda entre países para investigar y juzgar delitos.
-- **[asociación ilícita](../../docs/glosarios/letra-a.md):** Es el acuerdo de varias personas para formar un grupo estable dedicado a cometer delitos.
-- **[banda criminal](../../docs/glosarios/letra-b.md):** Grupo que actúa en conjunto para delinquir.
-- **[blanqueo de capitales](../../docs/glosarios/letra-b.md):** Disimular el origen ilegal de dinero para hacerlo pasar como legítimo.
-- **[colaboración eficaz](../../docs/glosarios/letra-c.md):** Es cuando un imputado entrega información útil a la justicia, a cambio de una rebaja de pena.
-- **[comiso](../../docs/glosarios/letra-c.md):** Es la pérdida de los bienes o instrumentos usados en un delito o ganados con él, que pasan al Estado.
-- **[Convención de Palermo](../../docs/glosarios/letra-c.md):** Tratado internacional contra la delincuencia organizada.
-- **[cooperación policial internacional](../../docs/glosarios/letra-c.md):** Ayuda entre policías de varios países para investigar delitos.
-- **[crimen organizado](../../docs/glosarios/letra-c.md):** Es la actividad delictiva de grupos estructurados que se coordinan para cometer delitos de forma sostenida y con fines de lucro.
-- **[decomiso](../../docs/glosarios/letra-d.md):** Pérdida de bienes ligados a un delito a favor del Estado.
-- **[delación compensada](../../docs/glosarios/letra-d.md):** Rebaja de pena a quien colabora entregando información sobre otros.
-- **[entrega vigilada](../../docs/glosarios/letra-e.md):** Dejar que un envío ilegal avance bajo observación para descubrir a los responsables.
-- **[estupefacientes](../../docs/glosarios/letra-e.md):** Drogas que alteran el sistema nervioso y causan dependencia.
-- **[explotación de personas](../../docs/glosarios/letra-e.md):** Aprovecharse de alguien para obtener beneficios mediante trabajo o servicios forzados.
-- **[extradición](../../docs/glosarios/letra-e.md):** Es la entrega de una persona, que está en un país, a otro país que la busca para juzgarla o para que cumpla una condena.
-- **[incautación](../../docs/glosarios/letra-i.md):** Retención de bienes por la autoridad durante una investigación.
-- **[informante](../../docs/glosarios/letra-i.md):** Persona que entrega información reservada a la policía o fiscalía.
-- **[Interpol](../../docs/glosarios/letra-i.md):** Organización internacional que permite a las policías de distintos países intercambiar información sobre delitos.
-- **[lavado de activos](../../docs/glosarios/letra-l.md):** Es disfrazar dinero que viene de un delito para que parezca que se obtuvo legalmente.
-- **[medidas de protección a testigos](../../docs/glosarios/letra-m.md):** Resguardos para que quien declara no sea dañado.
-- **[microtráfico](../../docs/glosarios/letra-m.md):** Venta de drogas en pequeñas cantidades.
-- **[operación encubierta](../../docs/glosarios/letra-o.md):** Investigación en que un agente se infiltra para obtener información.
-- **[organización criminal](../../docs/glosarios/letra-o.md):** Grupo estable de personas que se unen para cometer delitos.
+- **[administración doble ciego del reconocimiento](../../docs/glosarios/letra-a.md):** Quien muestra las fotos tampoco sabe quién es el sospechoso.
+- **[cifra negra](../../docs/glosarios/letra-c.md):** Delitos que ocurren pero nunca llegan a conocerse.
+- **[criminología](../../docs/glosarios/letra-c.md):** Es el estudio científico del delito, de quienes lo cometen, de las víctimas y de cómo reacciona la sociedad.
+- **[desistimiento delictivo](../../docs/glosarios/letra-d.md):** Proceso por el cual alguien deja de delinquir.
+- **[efecto de anclaje](../../docs/glosarios/letra-e.md):** La primera cifra escuchada arrastra las estimaciones posteriores.
+- **[efecto de focalización en el arma](../../docs/glosarios/letra-e.md):** Un arma acapara la atención y se recuerdan peor otros detalles.
+- **[enajenación mental](../../docs/glosarios/letra-e.md):** Estado en que una persona no comprende ni controla lo que hace por grave enfermedad mental.
+- **[entrevista cognitiva](../../docs/glosarios/letra-e.md):** Forma de preguntar que ayuda a recordar sin sugerir respuestas.
+- **[entrevista investigativa](../../docs/glosarios/letra-e.md):** Conversación técnica para obtener el relato de una persona sin influir en él.
+- **[escuela clásica](../../docs/glosarios/letra-e.md):** Corriente que veía al delincuente como alguien que elige actuar y debe ser castigado con proporcionalidad.
+- **[escuela positivista](../../docs/glosarios/letra-e.md):** Corriente que busca explicar el delito por causas científicas, biológicas o sociales.
+- **[evaluación de credibilidad](../../docs/glosarios/letra-e.md):** Análisis técnico para ver si un relato es consistente y fiable.
+- **[factores de riesgo](../../docs/glosarios/letra-f.md):** Circunstancias que aumentan la probabilidad de delinquir o de ser víctima.
+- **[factores protectores](../../docs/glosarios/letra-f.md):** Condiciones que reducen la probabilidad de delinquir.
+- **[falso recuerdo](../../docs/glosarios/letra-f.md):** Recordar con convicción algo que no ocurrió así.
+- **[imputabilidad](../../docs/glosarios/letra-i.md):** Es la capacidad de una persona para entender que lo que hace es ilícito y para controlar su conducta de acuerdo con ello.
+- **[información posterior engañosa](../../docs/glosarios/letra-i.md):** Datos recibidos después del hecho que terminan alterando el recuerdo.
+- **[informe pericial](../../docs/glosarios/letra-i.md):** Documento escrito donde el perito explica su examen y conclusiones.
+- **[inimputable](../../docs/glosarios/letra-i.md):** Persona que, por su edad o por una enfermedad mental, no puede ser sancionada con pena como lo sería una persona que comprende y controla sus actos.
+- **[memoria reconstructiva](../../docs/glosarios/letra-m.md):** La memoria no graba como una cámara: se rearma al recordar.
+- **[metapericia](../../docs/glosarios/letra-m.md):** Informe que evalúa cómo se hizo otra pericia.
+- **[perfilación criminal](../../docs/glosarios/letra-p.md):** Intento de describir rasgos probables de un autor a partir del delito.
+- **[pericia psicológica](../../docs/glosarios/letra-p.md):** Es el informe de un psicólogo, pedido por la justicia, sobre el estado mental o el relato de una persona.
+- **[pericia psiquiátrica](../../docs/glosarios/letra-p.md):** Evaluación de un médico psiquiatra sobre la salud mental de una persona.
+- **[perito](../../docs/glosarios/letra-p.md):** Es un experto que, por su conocimiento especial, explica al tribunal asuntos técnicos de un caso.
 - **[política criminal](../../docs/glosarios/letra-p.md):** Decisiones del Estado sobre cómo prevenir y responder al delito.
-- **[recuperación de activos](../../docs/glosarios/letra-r.md):** Proceso de ubicar y recobrar bienes obtenidos con el delito.
-- **[técnicas especiales de investigación](../../docs/glosarios/letra-t.md):** Son métodos especiales, como infiltrarse o interceptar comunicaciones, que se usan en delitos graves y complejos.
-- **[terrorismo](../../docs/glosarios/letra-t.md):** Violencia para sembrar miedo y presionar a la sociedad o al Estado.
-- **[testigo protegido](../../docs/glosarios/letra-t.md):** Testigo cuya identidad y seguridad se resguardan.
-- **[tráfico de armas](../../docs/glosarios/letra-t.md):** Venta o traslado ilegal de armas.
-- **[tráfico de drogas](../../docs/glosarios/letra-t.md):** Producción o comercio ilegal de sustancias prohibidas.
-- **[tráfico de migrantes](../../docs/glosarios/letra-t.md):** Facilitar que personas crucen fronteras ilegalmente a cambio de dinero.
-- **[tráfico ilícito de drogas](../../docs/glosarios/letra-t.md):** Es producir, vender o transportar sustancias prohibidas sin autorización.
-- **[trata de personas](../../docs/glosarios/letra-t.md):** Es captar, trasladar, acoger o recibir a personas, aprovechándose de ellas, para someterlas a explotación sexual, trabajos forzados, servidumbre, esclavitud o extracción de órganos.
+- **[pregunta sugestiva](../../docs/glosarios/letra-p.md):** Pregunta que ya insinúa la respuesta esperada.
+- **[prevención situacional](../../docs/glosarios/letra-p.md):** Medidas que reducen la oportunidad de cometer delitos, como mejor iluminación.
+- **[prevención social del delito](../../docs/glosarios/letra-p.md):** Programas que atacan causas sociales como la exclusión o la violencia temprana.
+- **[psicología del testimonio](../../docs/glosarios/letra-p.md):** Estudio de cómo las personas recuerdan y relatan lo que vieron.
+- **[reconocimiento fotográfico](../../docs/glosarios/letra-r.md):** Identificar a una persona entre varias fotografías.
+- **[reinserción social](../../docs/glosarios/letra-r.md):** Es el proceso para que una persona que cumplió una condena pueda volver a vivir en sociedad sin delinquir.
+- **[relato libre](../../docs/glosarios/letra-r.md):** Dejar que la persona cuente lo ocurrido con sus palabras.
+- **[rueda de reconocimiento](../../docs/glosarios/letra-r.md):** Pedir al testigo que señale a la persona entre varias parecidas.
+- **[salud mental](../../docs/glosarios/letra-s.md):** Estado de bienestar psicológico de una persona.
+- **[seguridad ciudadana](../../docs/glosarios/letra-s.md):** Condición de tranquilidad frente al delito en la vida diaria.
+- **[sesgo contextual](../../docs/glosarios/letra-s.md):** Información del caso que influye en la opinión de un experto sin que lo note.
+- **[sesgo de visión de túnel](../../docs/glosarios/letra-s.md):** Aferrarse a una sola explicación y dejar de mirar las demás.
+- **[sesgo retrospectivo](../../docs/glosarios/letra-s.md):** Ver algo como previsible solo porque ya se sabe cómo terminó.
+- **[teoría de la asociación diferencial](../../docs/glosarios/letra-t.md):** Idea de que se aprende a delinquir en el trato con otras personas.
+- **[teoría del etiquetamiento](../../docs/glosarios/letra-t.md):** Idea de que ser rotulado como delincuente puede reforzar esa conducta.
+- **[víctima](../../docs/glosarios/letra-v.md):** Persona que sufre un delito o sus consecuencias.
+- **[victimización primaria](../../docs/glosarios/letra-v.md):** Daño que produce el propio delito a la víctima.
+- **[victimización secundaria](../../docs/glosarios/letra-v.md):** Es el daño extra que sufre una víctima por el trato que recibe en el sistema de justicia, además del delito.
+- **[victimología](../../docs/glosarios/letra-v.md):** Estudio de las víctimas de los delitos y de lo que viven.
+- **[violencia de género](../../docs/glosarios/letra-v.md):** Es la violencia que se ejerce contra alguien por razón de su género, principalmente contra las mujeres.
+- **[violencia intrafamiliar](../../docs/glosarios/letra-v.md):** Es la violencia, física o psicológica, que ocurre entre personas de una misma familia o que conviven.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 40-14. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 40-15, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 40-16. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 40-17, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Fiscalía](../../rutas/fiscalia.md)
-- [Policía y análisis de investigación](../../rutas/policia-investigativa.md)
+- [Defensa penal](../../rutas/defensa-penal.md)
+- [Familia](../../rutas/familia.md)
+- [Criminalística y forense](../../rutas/criminalistica.md)
+- [Género y no discriminación](../../rutas/genero-no-discriminacion.md)
+- [Abogado de víctimas y querellante](../../rutas/abogado-de-victimas.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

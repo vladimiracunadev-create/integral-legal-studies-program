@@ -1,90 +1,90 @@
 {
- "de_que_trata": "Este módulo estudia cómo el Derecho organiza la fuerza armada del Estado y la controla. Parte por la defensa nacional y las Fuerzas Armadas en la Constitución, y por una idea central: la subordinación al poder civil y el control civil de la defensa. Sigue con los estados de excepción constitucional y el empleo de las Fuerzas Armadas en ellos.\n\nSe estudia la jurisdicción militar, su competencia y sus límites, los estándares interamericanos sobre justicia militar y civiles, los delitos militares y el Código de Justicia Militar. Aparece el derecho de los conflictos armados aplicado a las fuerzas chilenas, la carrera militar, la disciplina y el régimen sancionatorio interno, y los derechos fundamentales del personal uniformado. Una clase trata la seguridad pública, el orden público y el uso de la fuerza, y la última, las audiencias y diligencias ante la justicia militar y la Corte Marcial.\n\nQuien termina el módulo entiende que el poder de las armas se ejerce con reglas, quién controla a quién, cuándo puede intervenir la justicia militar y cuándo no, y qué derechos conservan las personas que integran las Fuerzas Armadas. Todo se trata con rigor, sin casos reales y con verificación de fuente oficial.",
- "por_que_aqui": "Este módulo sigue al de organizaciones sin fines de lucro dentro del bloque de materias especiales y se apoya en los de derecho internacional público y penal internacional, que dieron el derecho humanitario y los estándares sobre justicia militar. También usa el derecho constitucional sobre estados de excepción y el derecho administrativo sobre organización del Estado.\n\nDa por sabidos el principio de legalidad, el debido proceso y la separación de poderes. No exige conocimientos militares.\n\nHabilita el módulo de emergencias y catástrofes, donde las Fuerzas Armadas intervienen en estados de excepción, y el de pesca y recursos del mar, por el papel de la autoridad marítima. Se estudia aquí por su carácter especial: es un régimen jurídico propio, con tribunales propios, que conviene entender frente al sistema común.",
- "antes_de_empezar": "Conviene recordar los conceptos de derechos fundamentales y de estado de excepción. No se necesita experiencia militar. Se estudian reglas, no tácticas, y se evita cualquier descripción operativa.\n\nHábitos propios: distinguir siempre entre defensa nacional, seguridad pública y orden público, porque cada una tiene autoridades y reglas distintas; y comprobar quién tiene competencia para cada decisión. Los casos son FICTICIOS y sin referencias a personas reales.\n\nLos textos y límites de la jurisdicción militar y de los estados de excepción cambian por reformas; se verifican en la fuente oficial al desarrollar la clase. No se citan números de normas ni sentencias de memoria.",
+ "de_que_trata": "Este módulo trata de las organizaciones que existen para un fin social y no para repartir utilidades: fundaciones, corporaciones, juntas de vecinos y asociaciones. Parte por el concepto y la clasificación de las personas jurídicas sin fines de lucro y por su constitución: estatutos, otorgamiento de personalidad jurídica e inscripción en el registro nacional de personas jurídicas sin fines de lucro.\n\nSe estudia luego su vida interna: asambleas, directorio y responsabilidad de directores. Las fundaciones se ven como patrimonio afecto a un fin, mientras las organizaciones comunitarias, juntas de vecinos y asociaciones se explican con su lógica participativa. Se explican las donaciones, los beneficios tributarios y los fines de interés público, el voluntariado y el trabajo en organizaciones sociales, y la fiscalización, la disolución y el destino de los bienes.\n\nEl módulo cierra con el cumplimiento, la transparencia y la prevención de lavado de activos en el tercer sector. El objetivo es que quien estudia el tercer sector sepa qué debe escribirse en los estatutos de una organización social, cómo deben decidir sus órganos, qué obligaciones de transparencia tiene y qué riesgos corre si maneja mal el dinero de donantes.",
+ "por_que_aqui": "Este módulo sigue al de previsión social y tiene un punto de contacto claro: ambos tratan de cómo la sociedad organiza el bienestar, uno desde el Estado y otro desde la sociedad civil. Retoma el derecho civil de personas jurídicas, el derecho tributario básico y los deberes de probidad.\n\nDa por sabidos los conceptos de persona jurídica, patrimonio y contrato, y las bases de transparencia y probidad. No exige conocimientos de contabilidad.\n\nHabilita el estudio de módulos vecinos del bloque, como el de defensa nacional y el de pesca, que tratan otras materias especiales con el mismo método de preguntar quién tiene qué derecho ante qué autoridad, y se apoya en los conocimientos de ética y gestión para entender la gobernanza. Es útil para quien trabajará en una ONG, en una fundación o en el trabajo con comunidades.",
+ "antes_de_empezar": "Se necesita saber qué es una persona jurídica y qué es un estatuto. No se requiere experiencia en el sector social. Los ejemplos son FICTICIOS: una fundación de apoyo a la lectura, una junta de vecinos que organiza un fondo de emergencia, una asociación deportiva.\n\nHábitos propios: separa siempre el patrimonio de la organización del de sus integrantes, deja por escrito las decisiones importantes y guarda los respaldos de ingresos y gastos. La transparencia protege a la organización y a sus donantes.\n\nLos requisitos exactos de constitución, registro, beneficios tributarios y plazos se verifican en la fuente oficial al desarrollar la clase. No se citan números de leyes.",
  "conceptos_clave": [
   {
-   "titulo": "Control civil",
-   "texto": "Las Fuerzas Armadas obedecen a la autoridad civil elegida. Es como un tren que sigue las vías que otros trazan: tiene fuerza, pero no decide el rumbo."
+   "titulo": "Fundación",
+   "texto": "Es un patrimonio destinado a un fin de interés general. Ejemplo FICTICIO: una fundación que financia becas con los bienes que sus fundadores le entregaron."
   },
   {
-   "titulo": "Estado de excepción",
-   "texto": "Es un régimen temporal que permite limitar ciertos derechos ante situaciones graves, con requisitos, controles y límites."
+   "titulo": "Corporación",
+   "texto": "Es una agrupación de personas con un fin común sin ánimo de lucro, que toma decisiones por sus miembros en asamblea."
   },
   {
-   "titulo": "Jurisdicción militar",
-   "texto": "Son los tribunales que juzgan delitos militares. Sus límites respecto a civiles y a violaciones de derechos humanos son un tema central."
+   "titulo": "Estatutos",
+   "texto": "Son las reglas internas de la organización: fines, órganos, atribuciones, reformas y disolución. Son su documento básico."
   },
   {
-   "titulo": "Uso de la fuerza",
-   "texto": "Es el empleo de medios coercitivos con reglas de necesidad, proporcionalidad y legalidad. Se aplica distinto en seguridad pública y en conflicto armado."
+   "titulo": "Responsabilidad de directores",
+   "texto": "Quienes dirigen la organización deben actuar con diligencia y lealtad; pueden responder si causan daño por negligencia o conflicto de interés."
   },
   {
-   "titulo": "Derechos del personal uniformado",
-   "texto": "Quienes integran las Fuerzas Armadas conservan derechos fundamentales, con las restricciones que la disciplina justifica."
+   "titulo": "Prevención de lavado de activos",
+   "texto": "Las organizaciones deben cuidar que el dinero recibido no provenga de actividades ilícitas, con registros y debida diligencia."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Pensar que la justicia militar puede juzgar cualquier delito de un militar.",
-   "correccion": "Sus límites están fijados por la ley y por estándares internacionales."
+   "error": "Creer que 'sin fines de lucro' significa 'sin ingresos'.",
+   "correccion": "Pueden generar ingresos y pagar remuneraciones; no pueden repartir utilidades."
   },
   {
-   "error": "Confundir defensa nacional con seguridad pública.",
-   "correccion": "Son funciones distintas, con autoridades y reglas propias."
+   "error": "Usar los fondos de la fundación para fines distintos del estatuto.",
+   "correccion": "El patrimonio afecto a un fin debe destinarse a él."
   },
   {
-   "error": "Creer que en estado de excepción todo está permitido.",
-   "correccion": "Hay límites, controles y derechos que no se suspenden."
+   "error": "Pensar que las juntas de vecinos y las fundaciones se rigen por las mismas reglas.",
+   "correccion": "Tienen estatutos, órganos y fiscalización distintos."
   },
   {
-   "error": "Suponer que el personal uniformado no tiene derechos.",
-   "correccion": "Tiene derechos con restricciones justificadas."
+   "error": "Olvidar las obligaciones de transparencia.",
+   "correccion": "Hay deberes de información sobre finanzas y registros que la clase explica."
   },
   {
-   "error": "Aplicar el derecho humanitario a cualquier situación de violencia.",
-   "correccion": "Se aplica a conflictos armados; otras situaciones se rigen por derechos humanos y seguridad pública."
+   "error": "Suponer que toda donación da beneficio tributario.",
+   "correccion": "Los beneficios dependen de requisitos que se verifican en la fuente."
   },
   {
-   "error": "Citar normas militares sin verificar vigencia.",
-   "correccion": "Se consulta la fuente oficial y se anota la fecha."
+   "error": "Descuidar el destino de los bienes al disolver.",
+   "correccion": "El estatuto y la ley fijan qué se hace con el patrimonio."
   }
  ],
  "al_terminar": [
-  "explicarás el papel de las Fuerzas Armadas en la Constitución",
-  "describirás el control civil de la defensa",
-  "distinguirás los estados de excepción y sus límites",
-  "delimitarás la competencia de la justicia militar",
-  "aplicarás estándares interamericanos sobre justicia militar",
-  "explicarás el régimen disciplinario y los derechos del personal uniformado",
-  "distinguirás seguridad pública, orden público y uso de la fuerza"
+  "distinguirás fundaciones, corporaciones y organizaciones comunitarias",
+  "redactarás las cláusulas esenciales de un estatuto",
+  "explicarás cómo se obtiene y se mantiene la personalidad jurídica",
+  "describirás el gobierno interno y la responsabilidad de directores",
+  "identificarás las reglas de donaciones y beneficios tributarios",
+  "reconocerás las obligaciones de fiscalización y transparencia",
+  "prevendrás riesgos de lavado de activos en una organización social"
  ],
- "como_estudiar": "Estudia primero el marco constitucional, luego los estados de excepción, después la justicia militar y por último el régimen del personal y el uso de la fuerza. Dibuja un esquema que muestre quién da órdenes a quién y quién controla a quién.\n\nResuelve casos FICTICIOS de competencia: ¿conoce la justicia militar o la ordinaria? En el laboratorio adversarial revisa una respuesta de IA sobre estándares interamericanos y verifica el caso en la fuente. La evaluación aplicada pide decidir la competencia y fundamentarla. Cierra con la lista de normas y casos a verificar.",
+ "como_estudiar": "Sigue el ciclo de vida de una organización FICTICIA: idea, estatuto, constitución, gobierno, financiamiento, fiscalización y disolución. Para cada etapa, redacta una página con los pasos y los documentos necesarios. Comparar una fundación con una junta de vecinos te ayuda a ver las diferencias.\n\nEn el laboratorio adversarial revisa un estatuto generado por IA y busca vacíos. La evaluación aplicada pide diseñar el gobierno y la política de transparencia de una organización. Al cierre, anota qué requisitos debes verificar por vigencia.",
  "fuentes": [
   {
-   "nombre": "Ministerio de Defensa Nacional",
-   "descripcion": "Organización de la defensa",
-   "url": "https://www.defensa.cl"
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Políticas y normas sobre personas jurídicas; el organismo que administra el registro se verifica en la fuente oficial",
+   "url": "https://www.minjusticia.gob.cl"
+  },
+  {
+   "nombre": "Servicio de Impuestos Internos",
+   "descripcion": "Tributación y beneficios por donaciones",
+   "url": "https://www.sii.cl"
+  },
+  {
+   "nombre": "Unidad de Análisis Financiero",
+   "descripcion": "Prevención de lavado de activos",
+   "url": "https://www.uaf.cl"
+  },
+  {
+   "nombre": "Consejo para la Transparencia",
+   "descripcion": "Transparencia y acceso a la información",
+   "url": "https://www.consejotransparencia.cl"
   },
   {
    "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Texto vigente de normas militares y constitucionales",
+   "descripcion": "Texto vigente de normas sobre personas jurídicas",
    "url": "https://www.bcn.cl"
-  },
-  {
-   "nombre": "Corte Interamericana de Derechos Humanos",
-   "descripcion": "Estándares sobre justicia militar",
-   "url": "https://www.corteidh.or.cr"
-  },
-  {
-   "nombre": "Poder Judicial",
-   "descripcion": "Competencia y funcionamiento de tribunales",
-   "url": "https://www.pjud.cl"
-  },
-  {
-   "nombre": "Instituto Nacional de Derechos Humanos",
-   "descripcion": "Derechos y uso de la fuerza",
-   "url": "https://www.indh.cl"
   }
  ]
 }

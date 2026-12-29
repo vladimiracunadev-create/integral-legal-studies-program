@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 69 · Derecho internacional privado y cooperación judicial
+# Módulo 69 · Derecho internacional público y tratados
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,164 +16,170 @@
 
 ![Módulo 69](../../assets/modulos/modulo-69.svg)
 
-**Bloque G · Internacional y comparado** · 23 clases (20 de contenido y 3 de cierre) · Clases 69-01–69-23 · Jurisdicción principal: Chile
+**Bloque G · Internacional y comparado** · 25 clases (22 de contenido y 3 de cierre) · Clases 69-01–69-25 · Jurisdicción principal: Chile
 
 [← Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 70 →](modulo-70.md)
 
 ## 🎯 Objetivo
 
-resolver conflictos de leyes y de jurisdicción y operar los mecanismos de cooperación judicial desde Chile.
+aplicar las fuentes, sujetos y reglas del derecho internacional y el régimen de tratados en el contexto chileno.
 
 ## 📖 De qué trata
 
-Estudia qué ocurre cuando un caso privado tiene elementos extranjeros: qué tribunal es competente, qué ley se aplica, cómo se prueba el derecho de otro país y cómo se cooperan los tribunales. Cubre contratos, familia, datos, insolvencia y documentos.
+Presenta el derecho internacional público: cómo se crean las normas entre Estados, quiénes son sujetos del Derecho internacional, cómo funcionan los tratados, qué es la responsabilidad del Estado y cómo se resuelven las controversias. Incluye el mar, el medio ambiente, las organizaciones internacionales y la práctica ante tribunales.
 
-Este módulo trata de los casos entre particulares que tocan más de un país: un contrato firmado en el extranjero, una familia con miembros en dos Estados, una sentencia dictada fuera que se quiere cumplir en Chile. Se llama derecho internacional privado y su pregunta central es doble: qué tribunal es competente y qué ley debe aplicarse.
+Este módulo es el mapa general del Derecho entre Estados. Responde preguntas básicas: quién puede obligarse en el plano internacional, de dónde salen las reglas y qué ocurre cuando un Estado incumple. Se parte por el concepto y la evolución del derecho internacional público, sus fuentes (tratado, costumbre y principios generales), la jerarquía de normas y las normas imperativas que ningún acuerdo puede desplazar.
 
-Se parte por el objeto y método de la materia, los conflictos de leyes y los puntos de conexión, que son los hilos que unen un caso con un país, como el domicilio o el lugar del contrato. Se estudia el Código de Bustamante y su aplicación en Chile, la jurisdicción internacional de los tribunales chilenos y la prueba del derecho extranjero. Enseguida se abordan las herramientas de cooperación: exhortos y cartas rogatorias, notificaciones y obtención de pruebas en el extranjero, el Convenio de La Haya, la apostilla y la legalización de documentos, y la traducción oficial.
+La segunda parte se centra en los tratados, que son el instrumento más usado. Se explica la Convención de Viena sobre el Derecho de los Tratados, cómo se celebran, se reservan, entran en vigor, se interpretan y terminan, y qué lugar ocupan las fuentes no vinculantes o soft law. Para Chile se estudia el procedimiento de aprobación y ratificación y el rango del tratado dentro del ordenamiento interno. Se agregan la responsabilidad internacional del Estado, las inmunidades de jurisdicción y de ejecución, la solución pacífica de controversias y el papel de la Corte Internacional de Justicia.
 
-La parte aplicada incluye el reconocimiento y ejecución de sentencias extranjeras (exequátur), la insolvencia transfronteriza, los contratos internacionales con sus cláusulas de ley y jurisdicción, la familia con elemento extranjero (sustracción de menores, alimentos, adopción, matrimonio), la transferencia internacional de datos y la litispendencia entre países. Termina con una guía de decisión para resolver, paso a paso, jurisdicción y ley aplicable.
+La tercera parte recorre espacios y temas especiales: territorio, mar y espacios internacionales, derecho del mar con sus zonas y delimitaciones, medio ambiente y cambio climático, Antártica y polos, integración regional (Mercosur, Alianza del Pacífico y UNASUR, cuya situación vigente se verifica en la fuente oficial) y organismos internacionales y su funcionariado. Cierra con la práctica de audiencias orales ante tribunales internacionales. Es una materia amplia; el módulo la ordena para que cada pieza tenga su lugar y su fuente oficial.
 
 ![Recorrido de las clases del módulo 69](../../assets/modulos/modulo-69-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Viene justo después del derecho internacional público, que trata las relaciones entre Estados; aquí se estudian las relaciones entre personas con elementos extranjeros. Se apoya en lo aprendido sobre tratados y su rango en el ordenamiento chileno, porque muchas reglas de cooperación judicial vienen de convenios internacionales.
+Este módulo viene después de los dos de derechos humanos, que ya mostraron el funcionamiento de tratados y órganos internacionales en un campo concreto. Aquí se vuelve al tronco común: las reglas generales que sostienen todos esos sistemas. Es como pasar de estudiar dos edificios a estudiar los cimientos que comparten.
 
-Da por sabidas las nociones de competencia judicial, de proceso civil y de contrato y familia del Derecho privado. No exige dominar idiomas, aunque ayuda saber que el derecho extranjero se prueba y que los documentos pueden requerir traducción oficial.
+Da por sabidos los conceptos de norma, jerarquía y Estado del Derecho constitucional, y la idea de responsabilidad del Derecho civil. No exige conocimientos previos de relaciones internacionales. Habilita los módulos siguientes del bloque: el derecho internacional privado, que se ocupa de casos entre particulares con elementos extranjeros, el derecho penal internacional y el comercio y la inversión internacionales, que usan la teoría de los tratados y de la responsabilidad del Estado.
 
-Habilita el módulo de comercio, inversión y arbitraje internacional, que usa la ley aplicable y el reconocimiento de laudos, y el módulo de práctica sobre prueba, donde reaparecen la prueba en el extranjero y la apostilla. Se estudia ahora porque su guía de decisión sirve como método para casos mixtos de cualquier rama.
+También conecta con el módulo de pesca y recursos del mar del bloque de materias especiales, que retoma el derecho del mar visto aquí, y con el de emergencias y catástrofes, donde reaparece el cambio climático.
 
 ## 🧰 Antes de empezar
 
-Conviene recordar qué es un contrato, qué significa que un tribunal sea competente y cómo se notifica una demanda. No se necesita conocer otro sistema jurídico; el módulo explica cómo se prueba y se aplica el derecho extranjero.
+Es útil saber cómo se aprueba una ley en Chile y qué hace un Presidente de la República en materia de relaciones exteriores, pero el módulo lo recuerda. No hace falta manejar idiomas extranjeros, aunque los textos originales de muchos tratados están en inglés y en francés; se trabajará con traducciones oficiales cuando existan.
 
-Hábito clave: ante cada caso con elemento extranjero, escribe primero los hechos y sus conexiones con cada país, y recién después pregunta por tribunal y ley. Es la guía de decisión que se enseña en la clase final.
+Hábitos de estudio propios: distinguir siempre entre un tratado vigente para Chile y uno solo firmado o aprobado por otros Estados; anotar para cada tratado la fecha de vigencia y la fecha de consulta; y no confundir una resolución de un organismo internacional, que a menudo es soft law, con una obligación jurídica.
 
-Otro hábito: verificar para cada país si es parte del convenio que se invoca. Cuando una clase use un convenio, su vigencia para Chile y para el otro Estado se verifica en la fuente oficial al desarrollarla, con fecha de consulta.
+Cuando una clase mencione plazos, mayorías o procedimientos internos de aprobación, se verifica en la fuente oficial al desarrollarla. No se cita ningún artículo desde la memoria.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-69-01"></a>
-- **69-01 · Objeto y método del derecho internacional privado** — Explica qué problema resuelve esta rama y con qué métodos, y en qué se diferencia del Derecho internacional público.  
-  <sub>[← 68-25](modulo-68.md#clase-68-25) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-02 →](#clase-69-02)</sub>
+- **69-01 · Concepto y evolución del derecho internacional público** — Explica qué es el Derecho internacional público, cómo ha evolucionado y en qué se diferencia del Derecho interno. Sirve para fijar las ideas de base.  
+  <sub>[← 68-19](modulo-68.md#clase-68-19) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-02 →](#clase-69-02)</sub>
 <a id="clase-69-02"></a>
-- **69-02 · Conflictos de leyes y puntos de conexión** — Enseña qué es un conflicto de leyes y cómo los puntos de conexión, como el domicilio o el lugar del contrato, orientan la ley aplicable.  
+- **69-02 · Fuentes: tratado, costumbre y principios generales** — Presenta las tres grandes fuentes, qué las distingue y cómo se prueba cada una. Enseña a identificar la fuente adecuada ante un caso.  
   <sub>[← 69-01](#clase-69-01) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-03 →](#clase-69-03)</sub>
 <a id="clase-69-03"></a>
-- **69-03 · Código de Bustamante y su aplicación en Chile** — Presenta este tratado regional, su función y su lugar frente a las reglas internas de Chile. Se verifica la fuente oficial para su vigencia y reservas.  
+- **69-03 · Jerarquía de normas y normas imperativas de derecho internacional** — Explica cómo se ordenan las normas internacionales y qué son las normas imperativas que ningún acuerdo puede desconocer.  
   <sub>[← 69-02](#clase-69-02) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-04 →](#clase-69-04)</sub>
 <a id="clase-69-04"></a>
-- **69-04 · Jurisdicción internacional y competencia de tribunales chilenos** — Explica cuándo un tribunal chileno puede conocer un caso con elementos extranjeros y qué reglas lo permiten o lo limitan.  
+- **69-04 · Sujetos del derecho internacional: Estados y organizaciones** — Describe quiénes tienen personalidad internacional y qué diferencia a un Estado de una organización. Aclara el lugar de las personas y las empresas.  
   <sub>[← 69-03](#clase-69-03) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-05 →](#clase-69-05)</sub>
 <a id="clase-69-05"></a>
-- **69-05 · Prueba y aplicación del derecho extranjero** — Enseña cómo se alega y se prueba el derecho de otro país en un proceso en Chile y cuál es el papel del tribunal.  
+- **69-05 · Convención de Viena sobre el Derecho de los Tratados** — Enseña la estructura básica de esta convención y las reglas que ordenan cómo se hacen y se aplican los tratados. Se verifica la fuente oficial.  
   <sub>[← 69-04](#clase-69-04) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-06 →](#clase-69-06)</sub>
 <a id="clase-69-06"></a>
-- **69-06 · Exhorto internacional y cartas rogatorias** — Explica qué son los exhortos y cartas rogatorias, que permiten que un tribunal pida ayuda a otro país, y cómo se tramitan.  
+- **69-06 · Celebración, reservas y entrada en vigor de tratados** — Explica cómo se pasa de la negociación a la entrada en vigor, y qué son las reservas, que ajustan el efecto de un tratado para un Estado.  
   <sub>[← 69-05](#clase-69-05) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-07 →](#clase-69-07)</sub>
 <a id="clase-69-07"></a>
-- **69-07 · Notificación y obtención de pruebas en el extranjero** — Describe cómo se notifica a una persona que está en el extranjero y qué requisitos importan; la parte probatoria se profundiza en la clase sobre el Convenio de La Haya.  
+- **69-07 · Interpretación y terminación de tratados** — Enseña las reglas de interpretación de buena fe y las causas por las que un tratado termina o se suspende. Sirve para argumentar el sentido de un texto.  
   <sub>[← 69-06](#clase-69-06) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-08 →](#clase-69-08)</sub>
 <a id="clase-69-08"></a>
-- **69-08 · Transferencia internacional de datos personales y jurisdicción digital** — Explica cómo se aplican las reglas de datos cuando se transfieren a otro país y qué tribunal conoce de conflictos en el entorno digital.  
+- **69-08 · Soft law, resoluciones y fuentes no vinculantes en la práctica** — Distingue lo que obliga de lo que solo orienta, como resoluciones y declaraciones, y explica por qué influyen en la práctica.  
   <sub>[← 69-07](#clase-69-07) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-09 →](#clase-69-09)</sub>
 <a id="clase-69-09"></a>
-- **69-09 · Reconocimiento y ejecución de sentencias extranjeras (exequátur)** — Enseña cuándo una sentencia dictada en otro país puede cumplirse en Chile y con qué requisitos legales, que se verifican en la fuente oficial al desarrollar la clase. Es la visión de conjunto del tema.  
+- **69-09 · Procedimiento de aprobación y ratificación de tratados en Chile** — Explica el camino que sigue un tratado en Chile desde su firma hasta su vigencia interna, con las instituciones que intervienen. Se verifica la fuente oficial.  
   <sub>[← 69-08](#clase-69-08) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-10 →](#clase-69-10)</sub>
 <a id="clase-69-10"></a>
-- **69-10 · Insolvencia transfronteriza y reconocimiento de procedimientos extranjeros** — Explica qué ocurre con una empresa deudora que tiene bienes en varios países y cómo se coordinan los procedimientos.  
+- **69-10 · Rango de los tratados en el ordenamiento interno chileno** — Explica qué lugar ocupan los tratados en la jerarquía normativa chilena y cómo se discute ese rango. Sirve para argumentar con prudencia.  
   <sub>[← 69-09](#clase-69-09) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-11 →](#clase-69-11)</sub>
 <a id="clase-69-11"></a>
-- **69-11 · Apostilla y legalización de documentos públicos** — Describe cómo se da validez formal a un documento público otorgado en el extranjero y qué simplifica el trámite de apostilla.  
+- **69-11 · Responsabilidad internacional del Estado** — Enseña cuándo un hecho se atribuye a un Estado, qué es un hecho ilícito y qué consecuencias tiene, como cesar y reparar.  
   <sub>[← 69-10](#clase-69-10) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-12 →](#clase-69-12)</sub>
 <a id="clase-69-12"></a>
-- **69-12 · Contratos internacionales: ley aplicable, jurisdicción y cláusulas de elección** — Enseña a redactar y negociar cláusulas de ley aplicable y de tribunal competente, y qué límites tiene la autonomía de las partes.  
+- **69-12 · Inmunidades de jurisdicción y de ejecución de Estados y agentes** — Explica por qué un Estado y sus agentes pueden no ser juzgados o ejecutados en otro país, y cuáles son las excepciones. Sirve para casos con Estados extranjeros.  
   <sub>[← 69-11](#clase-69-11) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-13 →](#clase-69-13)</sub>
 <a id="clase-69-13"></a>
-- **69-13 · Sustracción internacional de menores y cooperación familiar** — Explica cómo se protege a un niño trasladado o retenido sin autorización entre países y cómo cooperan las autoridades. Sensibiliza sobre el interés superior del niño.  
+- **69-13 · Solución pacífica de controversias internacionales** — Describe los medios pacíficos, como la negociación, la mediación, el arbitraje y la vía judicial, para resolver una controversia entre Estados.  
   <sub>[← 69-12](#clase-69-12) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-14 →](#clase-69-14)</sub>
 <a id="clase-69-14"></a>
-- **69-14 · Alimentos, adopción y matrimonio con elemento extranjero** — Presenta los problemas de pensiones alimenticias, adopciones y matrimonios cuando hay personas de distintos países.  
+- **69-14 · Corte Internacional de Justicia y tribunales internacionales** — Presenta la principal corte entre Estados y otros tribunales, su competencia y cómo se accede a ellos.  
   <sub>[← 69-13](#clase-69-13) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-15 →](#clase-69-15)</sub>
 <a id="clase-69-15"></a>
-- **69-15 · Obtención de pruebas en el extranjero: Convenio de La Haya y discovery transfronterizo** — Se centra en la prueba: compara el mecanismo de cooperación probatoria entre Estados con el sistema estadounidense de descubrimiento y explica sus tensiones.  
+- **69-15 · Territorio, mar y espacios internacionales** — Explica cómo se distribuyen y ejercen las competencias estatales sobre territorio, mar y otros espacios, como el aéreo y el ultraterrestre.  
   <sub>[← 69-14](#clase-69-14) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-16 →](#clase-69-16)</sub>
 <a id="clase-69-16"></a>
-- **69-16 · Exequátur y ejecución de sentencias extranjeras: tramitación y audiencia** — Se centra en el trámite: enseña paso a paso cómo se tramita en Chile el reconocimiento de una sentencia extranjera y qué se discute en la audiencia.  
+- **69-16 · Derecho del mar: zonas marítimas, delimitación y recursos** — Describe las zonas marítimas, cómo se delimitan entre países y qué derechos tienen los Estados sobre sus recursos. Tiene especial interés para Chile.  
   <sub>[← 69-15](#clase-69-15) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-17 →](#clase-69-17)</sub>
 <a id="clase-69-17"></a>
-- **69-17 · Guía de decisión: jurisdicción y ley aplicable en un caso con elementos extranjeros** — Ofrece un esquema de decisión para analizar un caso ficticio con elementos extranjeros: primero la jurisdicción y luego la ley aplicable.  
+- **69-17 · Derecho internacional del medio ambiente y cambio climático** — Presenta los principios y tratados sobre ambiente y clima, y cómo se pasa de compromisos políticos a obligaciones jurídicas.  
   <sub>[← 69-16](#clase-69-16) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-18 →](#clase-69-18)</sub>
 <a id="clase-69-18"></a>
-- **69-18 · Litispendencia internacional y conflictos de jurisdicción; forum non conveniens en perspectiva comparada** — Explica qué pasa cuando el mismo asunto se inicia en dos países y cómo el sistema estadounidense usa la idea de foro más conveniente.  
+- **69-18 · Antártica y espacios polares en el derecho internacional** — Explica el régimen especial de la Antártica y de las regiones polares y por qué interesa a Chile. Se verifica el texto oficial de los instrumentos.  
   <sub>[← 69-17](#clase-69-17) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-19 →](#clase-69-19)</sub>
 <a id="clase-69-19"></a>
-- **69-19 · Valor probatorio de los instrumentos otorgados en el extranjero y su traducción en Chile** — Se centra en la valoración: enseña cómo se aprecia como prueba un documento otorgado en el extranjero ya apostillado o legalizado, y cómo se traduce para un tribunal chileno.  
+- **69-19 · Organizaciones internacionales y Naciones Unidas** — Describe cómo están organizadas las Naciones Unidas y otras organizaciones, y qué tipo de decisiones pueden tomar.  
   <sub>[← 69-18](#clase-69-18) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-20 →](#clase-69-20)</sub>
 <a id="clase-69-20"></a>
-- **69-20 · Traducción oficial e intérpretes en documentos y actuaciones con elemento extranjero** — Explica quién puede hacer traducciones oficiales y cómo se usan intérpretes en audiencias y trámites, para evitar errores que afecten derechos.  
+- **69-20 · Derecho de la integración regional: Mercosur, Alianza del Pacífico y UNASUR** — Compara los esquemas de integración de la región, sus objetivos y sus diferencias. Se verifica la situación vigente en la fuente oficial.  
   <sub>[← 69-19](#clase-69-19) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-21 →](#clase-69-21)</sub>
 <a id="clase-69-21"></a>
-- **69-21 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **69-21 · Organismos internacionales especializados y funcionariado internacional** — Explica cómo funcionan los organismos especializados y qué reglas rigen a su personal. Sirve para conocer carreras en el ámbito internacional.  
   <sub>[← 69-20](#clase-69-20) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-22 →](#clase-69-22)</sub>
 <a id="clase-69-22"></a>
-- **69-22 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **69-22 · Audiencias orales ante tribunales internacionales: fase escrita y fase oral** — Enseña a preparar la fase escrita y la oral ante un tribunal internacional, con orden de los argumentos y uso de la prueba. Usa casos ficticios.  
   <sub>[← 69-21](#clase-69-21) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-23 →](#clase-69-23)</sub>
 <a id="clase-69-23"></a>
-- **69-23 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 69-22](#clase-69-22) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [70-01 →](modulo-70.md#clase-70-01)</sub>
+- **69-23 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 69-22](#clase-69-22) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-24 →](#clase-69-24)</sub>
+<a id="clase-69-24"></a>
+- **69-24 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 69-23](#clase-69-23) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [69-25 →](#clase-69-25)</sub>
+<a id="clase-69-25"></a>
+- **69-25 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 69-24](#clase-69-24) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [70-01 →](modulo-70.md#clase-70-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Punto de conexión
+### Fuentes del derecho internacional
 
-Es el dato que vincula un caso con un país, como el domicilio, el lugar de celebración del contrato o la nacionalidad. Es como el hilo que indica de qué ovillo tirar para saber qué ley aplicar.
+Son el tratado, la costumbre y los principios generales. Un tratado es como un contrato entre Estados; la costumbre es una práctica repetida que los Estados sienten como obligatoria; los principios generales rellenan vacíos.
 
-### Exequátur
+### Norma imperativa
 
-Es el procedimiento para que una sentencia extranjera tenga efectos en Chile. El tribunal chileno no vuelve a juzgar el fondo, revisa requisitos legales, como el respeto del debido proceso y el orden público, que se verifican en la fuente oficial al desarrollar la clase.
+Es una regla tan básica que ningún tratado puede pasarla por encima. Ejemplo FICTICIO: dos Estados firman un acuerdo para permitir esclavitud; ese pacto sería inválido por chocar con una norma imperativa.
 
-### Apostilla
+### Reserva a un tratado
 
-Es un sello simplificado que certifica un documento público para usarlo en otro país parte del convenio. Reemplaza la cadena larga de legalizaciones.
+Es una declaración con la que un Estado excluye o modifica el efecto de una parte del tratado para sí. Permite sumarse sin aceptar todo, pero tiene límites.
 
-### Litispendencia internacional
+### Responsabilidad internacional del Estado
 
-Ocurre cuando el mismo conflicto se está juzgando en dos países a la vez. Ejemplo FICTICIO: una pareja tramita el mismo divorcio en Chile y en otro país; hay que decidir cuál tribunal sigue.
+Cuando un Estado incumple una obligación internacional, debe cesar y reparar. Es la versión entre Estados de la responsabilidad civil.
 
-### Orden público internacional
+### Inmunidad de jurisdicción
 
-Es el límite que impide aplicar una ley extranjera o reconocer una sentencia si choca con principios básicos del país. Es la válvula de seguridad del sistema.
+Un Estado extranjero no puede ser juzgado sin más ante tribunales de otro Estado; hay excepciones. Se distingue de la inmunidad de ejecución, que protege sus bienes.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Aplicar siempre la ley chilena por estar en un tribunal chileno. | Las normas de conflicto pueden mandar aplicar ley extranjera; se prueba su contenido. |
-| Confundir competencia del tribunal con ley aplicable. | Son dos preguntas separadas: qué juez resuelve y con qué ley. |
-| Pedir exequátur esperando que se revise el fondo del caso. | No se rejuzga el fondo; se controlan los requisitos que fija la ley (se verifican en la fuente oficial al desarrollar la clase). |
-| Usar un documento extranjero sin apostilla o traducción cuando se exigen. | Se verifica si el país es parte del convenio y si hace falta traducción oficial. |
-| Dar por válida cualquier cláusula de jurisdicción en un contrato internacional. | Las cláusulas tienen límites; la clase explica cuándo se respetan y cuándo no. |
-| Olvidar el interés del niño en la sustracción internacional de menores. | El principio rector es la protección del menor y su pronta restitución con las excepciones previstas. |
+| Tratar todo documento de la ONU como norma obligatoria. | Muchas resoluciones son soft law: orientan pero no obligan por sí mismas. |
+| Pensar que firmar un tratado es lo mismo que quedar obligado. | La firma, la aprobación interna y la ratificación o adhesión son pasos distintos, y la entrada en vigor tiene su propia regla. |
+| Suponer que el rango de un tratado en Chile es igual para todos. | El rango interno depende de la materia y de la interpretación; se verifica en la fuente al desarrollar la clase. |
+| Confundir inmunidad de jurisdicción con impunidad. | Es una regla de respeto entre Estados con excepciones y mecanismos alternativos de reclamo. |
+| Creer que la Corte Internacional de Justicia puede juzgar a cualquier Estado sin su consentimiento. | Su competencia se basa en el consentimiento de los Estados; hay distintas formas de otorgarlo. |
+| Mezclar las zonas marítimas. | Mar territorial, zona económica exclusiva y alta mar tienen reglas distintas; la clase las ordena con un esquema. |
 
 ## ✅ Al terminar podrás
 
-- distinguirás las preguntas de jurisdicción y de ley aplicable en un caso con elemento extranjero
-- identificarás puntos de conexión y los usarás para elegir ley
-- explicarás cómo se prueba el derecho extranjero ante un tribunal chileno
-- describirás el camino de un exhorto o carta rogatoria y de la obtención de pruebas en el extranjero
-- explicarás qué revisa un tribunal chileno en un exequátur
-- prepararás la documentación con apostilla y traducción oficial cuando corresponda
-- seguirás una guía de decisión paso a paso para un caso mixto
+- distinguirás tratado, costumbre, principios generales y soft law, y sabrás qué fuerza tiene cada uno
+- explicarás el ciclo de vida de un tratado, desde su celebración hasta su terminación
+- describirás cómo se aprueba y se ratifica un tratado en Chile y qué lugar ocupa en el ordenamiento
+- explicarás cuándo un Estado es responsable internacionalmente y qué debe hacer
+- diferenciarás los medios pacíficos de solución de controversias y el papel de la Corte Internacional de Justicia
+- ubicarás las zonas del mar y los espacios internacionales en un mapa
+- reconocerás la estructura de las audiencias orales ante tribunales internacionales
 
 ## 📚 Cómo estudiar el módulo
 
-Parte por la guía de decisión de la clase 'Guía de decisión: jurisdicción y ley aplicable' como esquema y vuelve a ella en cada clase. Estudia primero la teoría de conflictos, luego la cooperación (exhortos, pruebas, apostilla), después reconocimiento de sentencias, y por último los contratos, la familia y la insolvencia.
+Estudia el módulo como una escalera. Primer peldaño: fuentes y sujetos. Segundo: tratados, con un esquema del ciclo de vida. Tercero: responsabilidad, inmunidades y controversias. Cuarto: espacios, mar, medio ambiente y polos. Quinto: organizaciones y práctica de audiencias.
 
-Para cada bloque crea una situación FICTICIA con dos países y resuélvela con los pasos de la guía. En el laboratorio adversarial pide a una IA que indique la ley aplicable a un contrato y compárala con el método del módulo; busca el error. En la evaluación aplicada se resuelve un caso de exequátur con familia. Al final, lista los convenios que debes verificar por vigencia y por países parte.
+Para cada peldaño prepara un cuadro de una página. Con el derecho del mar, dibuja un mapa propio de las zonas y explica en voz alta qué puede hacer un Estado costero en cada una. En el laboratorio adversarial revisa una respuesta de IA sobre un tratado y comprueba su texto y su estado de vigencia en la fuente oficial. En la evaluación aplicada se resuelve un caso FICTICIO de controversia entre dos Estados sobre un recurso del mar. Al cerrar, anota los tratados que debes revisar por vigencia.
 
 ## 🏛️ Fuentes del módulo
 
@@ -181,10 +187,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto de la normativa interna y de los tratados vigentes |
-| [Poder Judicial](https://www.pjud.cl) | Tribunales competentes y procedimiento de exequátur |
-| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Autoridad central y apostilla |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Cooperación judicial internacional |
+| [Naciones Unidas: Corte Internacional de Justicia](https://www.icj-cij.org) | Competencia, procedimiento y decisiones |
+| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Tratados de Chile y práctica de la Cancillería |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto de la Constitución y procedimiento de aprobación de tratados |
+| [Organización Mundial del Comercio](https://www.wto.org) | Ejemplo de organismo internacional especializado |
+| [Comisión de las Naciones Unidas para el Derecho Mercantil Internacional](https://uncitral.un.org) | Textos modelo y cooperación jurídica |
 
 ## 🔗 Dónde encaja
 
@@ -192,9 +199,10 @@ Este módulo pertenece al [bloque G](../bloques/G/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 03 · Filosofía y teoría del Derecho](modulo-03.md)
-- [Módulo 05 · Lenguaje jurídico, semántica y latín](modulo-05.md)
-- [Módulo 68 · Derecho internacional público y tratados](modulo-68.md)
+- [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)
+- [Módulo 02 · Historia del Derecho](modulo-02.md)
+- [Módulo 10 · Teoría de la Constitución y bases de la institucionalidad](modulo-10.md)
+- [Módulo 67 · Derechos humanos: sistema universal](modulo-67.md)
 
 ## 📚 Clases
 
@@ -202,71 +210,106 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 69-01 | Objeto y método del derecho internacional privado | contenido | planificada |
-| 69-02 | Conflictos de leyes y puntos de conexión | contenido | planificada |
-| 69-03 | Código de Bustamante y su aplicación en Chile | contenido | planificada |
-| 69-04 | Jurisdicción internacional y competencia de tribunales chilenos | contenido | planificada |
-| 69-05 | Prueba y aplicación del derecho extranjero | contenido | planificada |
-| 69-06 | Exhorto internacional y cartas rogatorias | contenido | planificada |
-| 69-07 | Notificación y obtención de pruebas en el extranjero | contenido | planificada |
-| 69-08 | Transferencia internacional de datos personales y jurisdicción digital | contenido | planificada |
-| 69-09 | Reconocimiento y ejecución de sentencias extranjeras (exequátur) | contenido | planificada |
-| 69-10 | Insolvencia transfronteriza y reconocimiento de procedimientos extranjeros | contenido | planificada |
-| 69-11 | Apostilla y legalización de documentos públicos | contenido | planificada |
-| 69-12 | Contratos internacionales: ley aplicable, jurisdicción y cláusulas de elección | contenido | planificada |
-| 69-13 | Sustracción internacional de menores y cooperación familiar | contenido | planificada |
-| 69-14 | Alimentos, adopción y matrimonio con elemento extranjero | contenido | planificada |
-| 69-15 | Obtención de pruebas en el extranjero: Convenio de La Haya y discovery transfronterizo | contenido | planificada |
-| 69-16 | Exequátur y ejecución de sentencias extranjeras: tramitación y audiencia | contenido | planificada |
-| 69-17 | Guía de decisión: jurisdicción y ley aplicable en un caso con elementos extranjeros | contenido | planificada |
-| 69-18 | Litispendencia internacional y conflictos de jurisdicción; forum non conveniens en perspectiva comparada | contenido | planificada |
-| 69-19 | Valor probatorio de los instrumentos otorgados en el extranjero y su traducción en Chile | contenido | planificada |
-| 69-20 | Traducción oficial e intérpretes en documentos y actuaciones con elemento extranjero | contenido | planificada |
-| 69-21 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 69-22 | Evaluación aplicada | cierre | planificada |
-| 69-23 | Integración y control de vigencia | cierre | planificada |
+| 69-01 | Concepto y evolución del derecho internacional público | contenido | planificada |
+| 69-02 | Fuentes: tratado, costumbre y principios generales | contenido | planificada |
+| 69-03 | Jerarquía de normas y normas imperativas de derecho internacional | contenido | planificada |
+| 69-04 | Sujetos del derecho internacional: Estados y organizaciones | contenido | planificada |
+| 69-05 | Convención de Viena sobre el Derecho de los Tratados | contenido | planificada |
+| 69-06 | Celebración, reservas y entrada en vigor de tratados | contenido | planificada |
+| 69-07 | Interpretación y terminación de tratados | contenido | planificada |
+| 69-08 | Soft law, resoluciones y fuentes no vinculantes en la práctica | contenido | planificada |
+| 69-09 | Procedimiento de aprobación y ratificación de tratados en Chile | contenido | planificada |
+| 69-10 | Rango de los tratados en el ordenamiento interno chileno | contenido | planificada |
+| 69-11 | Responsabilidad internacional del Estado | contenido | planificada |
+| 69-12 | Inmunidades de jurisdicción y de ejecución de Estados y agentes | contenido | planificada |
+| 69-13 | Solución pacífica de controversias internacionales | contenido | planificada |
+| 69-14 | Corte Internacional de Justicia y tribunales internacionales | contenido | planificada |
+| 69-15 | Territorio, mar y espacios internacionales | contenido | planificada |
+| 69-16 | Derecho del mar: zonas marítimas, delimitación y recursos | contenido | planificada |
+| 69-17 | Derecho internacional del medio ambiente y cambio climático | contenido | planificada |
+| 69-18 | Antártica y espacios polares en el derecho internacional | contenido | planificada |
+| 69-19 | Organizaciones internacionales y Naciones Unidas | contenido | planificada |
+| 69-20 | Derecho de la integración regional: Mercosur, Alianza del Pacífico y UNASUR | contenido | planificada |
+| 69-21 | Organismos internacionales especializados y funcionariado internacional | contenido | planificada |
+| 69-22 | Audiencias orales ante tribunales internacionales: fase escrita y fase oral | contenido | planificada |
+| 69-23 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 69-24 | Evaluación aplicada | cierre | planificada |
+| 69-25 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-26 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque G](../../docs/glosarios/bloque-G.md).
+59 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque G](../../docs/glosarios/bloque-G.md).
 
-- **[apostilla](../../docs/glosarios/letra-a.md):** Sello que certifica que un documento público es auténtico para usarlo en otro país.
-- **[autoridad central (cooperación judicial)](../../docs/glosarios/letra-a.md):** El organismo de cada país designado para recibir y enviar los pedidos de cooperación entre tribunales.
-- **[calificación (derecho internacional privado)](../../docs/glosarios/letra-c.md):** Decidir a qué categoría jurídica pertenece un asunto para saber qué ley le toca.
-- **[carta rogatoria](../../docs/glosarios/letra-c.md):** Una petición de un tribunal a otro, de otro país, para que realice una diligencia, como notificar o tomar declaración.
-- **[cláusula de elección de ley](../../docs/glosarios/letra-c.md):** Parte de un contrato en que las partes acuerdan qué ley regirá.
-- **[cláusula de sumisión a jurisdicción](../../docs/glosarios/letra-c.md):** Parte de un contrato en que las partes acuerdan qué tribunales resolverán sus disputas.
-- **[Código de Bustamante](../../docs/glosarios/letra-c.md):** Tratado americano antiguo con reglas para resolver conflictos entre leyes de distintos países.
-- **[competencia judicial internacional](../../docs/glosarios/letra-c.md):** La pregunta de si un tribunal de un país puede resolver un caso con elementos de otro país.
-- **[conflicto de leyes](../../docs/glosarios/letra-c.md):** Situación en que dos o más países podrían aplicar su ley a un mismo asunto.
-- **[derecho extranjero (uso en argumentación)](../../docs/glosarios/letra-d.md):** Citar leyes o fallos de otros países para apoyar un argumento, con cuidado.
-- **[derecho internacional privado](../../docs/glosarios/letra-d.md):** Rama que decide qué ley y qué tribunal se aplican cuando un caso involucra a más de un país.
-- **[exequátur](../../docs/glosarios/letra-e.md):** Trámite para que una sentencia dictada en otro país valga en Chile.
-- **[exhorto internacional](../../docs/glosarios/letra-e.md):** Solicitud de un tribunal a otro de otro país para que realice una diligencia, como notificar o tomar declaración.
+- **[adhesión](../../docs/glosarios/letra-a.md):** Cuando un Estado se une a un tratado que otros ya negociaron y firmaron.
+- **[agotamiento de los recursos internos](../../docs/glosarios/letra-a.md):** Exigencia de intentar primero todos los caminos judiciales del propio país antes de acudir a una instancia internacional.
+- **[arbitraje interestatal](../../docs/glosarios/letra-a.md):** Los Estados en disputa aceptan que un árbitro decida y respetan su decisión.
+- **[Asamblea General de las Naciones Unidas](../../docs/glosarios/letra-a.md):** El órgano de la ONU donde están representados todos los Estados miembros.
+- **[atribución de conducta al Estado](../../docs/glosarios/letra-a.md):** Reglas que determinan cuándo lo que hizo una persona se considera hecho por el Estado.
+- **[cambio climático (derecho internacional)](../../docs/glosarios/letra-c.md):** El calentamiento del planeta y las reglas internacionales para reducir sus causas y efectos.
+- **[cambio fundamental de circunstancias](../../docs/glosarios/letra-c.md):** Una situación nueva y muy distinta que, en casos muy limitados, permite terminar un tratado.
+- **[Carta de la Organización de los Estados Americanos](../../docs/glosarios/letra-c.md):** El tratado que creó la OEA y define cómo funciona.
+- **[Carta de las Naciones Unidas](../../docs/glosarios/letra-c.md):** El tratado fundacional de la ONU, que fija sus objetivos y órganos.
+- **[circunstancias que excluyen la ilicitud](../../docs/glosarios/letra-c.md):** Situaciones, como la legítima defensa o la fuerza mayor, que justifican una conducta que normalmente sería ilegal.
+- **[Consejo de Seguridad](../../docs/glosarios/letra-c.md):** El órgano de la ONU encargado de mantener la paz y la seguridad internacionales.
+- **[contramedida](../../docs/glosarios/letra-c.md):** Reacción de un Estado que responde a un acto ilegal de otro con una medida que normalmente sería ilegal.
+- **[Convención de Viena sobre el Derecho de los Tratados](../../docs/glosarios/letra-c.md):** Tratado que fija las reglas sobre cómo se hacen, interpretan y terminan los tratados.
+- **[Corte Internacional de Justicia](../../docs/glosarios/letra-c.md):** Tribunal principal de la ONU que resuelve conflictos entre países.
+- **[cosa juzgada internacional](../../docs/glosarios/letra-c.md):** El caso ya resuelto por un tribunal internacional no se vuelve a discutir igual.
+- **[costumbre internacional](../../docs/glosarios/letra-c.md):** Regla que los países siguen de manera constante porque la consideran obligatoria.
+- **[denuncia de un tratado](../../docs/glosarios/letra-d.md):** Cuando un Estado anuncia que se retira de un tratado.
+- **[depositario de un tratado](../../docs/glosarios/letra-d.md):** La entidad que guarda el texto del tratado y los documentos de los Estados que lo aceptan.
+- **[derechos esenciales que emanan de la naturaleza humana](../../docs/glosarios/letra-d.md):** Expresión de la Constitución que reconoce derechos que existen aunque no estén todos escritos en ella.
+- **[espacio ultraterrestre](../../docs/glosarios/letra-e.md):** El espacio más allá de la atmósfera, que no puede ser apropiado por ningún país.
+- **[Estado (derecho internacional)](../../docs/glosarios/letra-e.md):** Una comunidad con territorio, población y gobierno propios, reconocida como país.
+- **[excepción preliminar](../../docs/glosarios/letra-e.md):** Alegación del Estado, al inicio de un caso internacional, para que no se examine el fondo.
+- **[fuentes del derecho internacional](../../docs/glosarios/letra-f.md):** Las maneras en que nacen las reglas entre países: tratados, costumbre y principios generales.
+- **[hecho ilícito internacional](../../docs/glosarios/letra-h.md):** Una conducta de un Estado que incumple una obligación internacional.
 - **[inmunidad de ejecución](../../docs/glosarios/letra-i.md):** Protección de los bienes de un Estado extranjero frente a embargos o remates.
-- **[legalización de documentos](../../docs/glosarios/letra-l.md):** Trámite para que un documento de un país sea aceptado como auténtico en otro.
-- **[lex fori](../../docs/glosarios/letra-l.md):** La ley del país donde se tramita el juicio.
-- **[lex loci celebrationis y lex loci executionis](../../docs/glosarios/letra-l.md):** Reglas sobre la ley aplicable a un contrato: la del lugar donde se firma o la del lugar donde se cumple.
-- **[ley personal (nacionalidad y domicilio)](../../docs/glosarios/letra-l.md):** La ley que sigue a la persona, según su nacionalidad o el lugar donde vive.
-- **[orden público internacional](../../docs/glosarios/letra-o.md):** Principios básicos del país que impiden aplicar una ley o sentencia extranjera contraria a ellos.
-- **[punto de conexión](../../docs/glosarios/letra-p.md):** El dato que decide qué ley se aplica a un caso con elementos de varios países, como el domicilio o el lugar del contrato.
-- **[reciprocidad (reconocimiento de sentencias)](../../docs/glosarios/letra-r.md):** Chile reconoce los fallos de un país si ese país reconoce los fallos chilenos.
-- **[reenvío](../../docs/glosarios/letra-r.md):** Cuando la ley extranjera aplicable remite de vuelta a la ley del país del juez o a la de un tercer país.
-- **[residencia habitual](../../docs/glosarios/letra-r.md):** El lugar donde una persona, especialmente un niño, vive de manera estable.
-- **[restitución internacional de menores](../../docs/glosarios/letra-r.md):** El regreso de un niño llevado ilegalmente a otro país por uno de sus padres, al país donde vivía.
-- **[sentencia extranjera](../../docs/glosarios/letra-s.md):** Fallo dictado por un tribunal de otro país, que puede o no valer en Chile.
-- **[sustracción internacional de menores](../../docs/glosarios/letra-s.md):** Cuando un niño es llevado o retenido en otro país sin consentimiento de quien tiene su cuidado.
+- **[inmunidad de jurisdicción](../../docs/glosarios/letra-i.md):** Regla por la cual un país no puede ser juzgado por los tribunales de otro sin su consentimiento.
+- **[inmunidad diplomática](../../docs/glosarios/letra-i.md):** Protección que tienen los diplomáticos para que el país donde trabajan no los juzgue ni los detenga.
+- **[integración regional](../../docs/glosarios/letra-i.md):** Cuando varios países se unen para coordinar su economía o su política.
+- **[ius cogens](../../docs/glosarios/letra-i.md):** Normas tan fundamentales que ningún tratado puede contradecirlas.
+- **[jurisdicción de la Corte Internacional de Justicia](../../docs/glosarios/letra-j.md):** Los casos que puede resolver la Corte de La Haya, que dependen de que los Estados la acepten.
+- **[jurisprudencia y doctrina (fuentes auxiliares)](../../docs/glosarios/letra-j.md):** Fallos y opiniones de expertos que ayudan a determinar qué dice el derecho internacional.
+- **[jus cogens](../../docs/glosarios/letra-j.md):** Normas internacionales tan importantes que ningún país puede dejarlas de lado, ni siquiera por un tratado.
+- **[Naciones Unidas](../../docs/glosarios/letra-n.md):** Organización mundial de países creada para mantener la paz y promover los derechos y la cooperación.
+- **[negociación, adopción y firma del tratado](../../docs/glosarios/letra-n.md):** Las primeras etapas para hacer un tratado: conversar los términos, aprobar el texto y firmarlo.
+- **[negociación, buenos oficios, mediación y conciliación](../../docs/glosarios/letra-n.md):** Formas amistosas de resolver una disputa entre Estados, con o sin ayuda de un tercero.
+- **[norma imperativa de derecho internacional](../../docs/glosarios/letra-n.md):** Regla tan fundamental que ningún acuerdo entre países puede dejarla sin efecto.
+- **[nulidad de los tratados](../../docs/glosarios/letra-n.md):** Causas que dejan sin valor a un tratado, como el engaño o la fuerza.
+- **[obligación erga omnes](../../docs/glosarios/letra-o.md):** Obligación que un Estado debe a toda la comunidad internacional, no solo a otro país en particular.
+- **[opinión consultiva](../../docs/glosarios/letra-o.md):** Respuesta de un tribunal internacional a una consulta jurídica, sin resolver un conflicto concreto.
+- **[organización internacional](../../docs/glosarios/letra-o.md):** Una entidad creada por varios Estados para cumplir fines comunes, como la ONU.
+- **[pacta sunt servanda](../../docs/glosarios/letra-p.md):** Principio de que los acuerdos se cumplen.
+- **[principio de precaución](../../docs/glosarios/letra-p.md):** Ante un riesgo grave para el ambiente, se actúa para prevenirlo aunque falte certeza científica total.
+- **[protección diplomática](../../docs/glosarios/letra-p.md):** El Estado reclama a otro Estado en nombre de un nacional suyo perjudicado.
+- **[protocolo facultativo](../../docs/glosarios/letra-p.md):** Un tratado adicional que agrega algo a otro tratado, y que cada Estado decide si acepta o no.
+- **[ratificación](../../docs/glosarios/letra-r.md):** Acto por el cual un país confirma que quedará obligado por un tratado; normalmente sigue a la firma, aunque también puede obligarse por adhesión.
+- **[reconocimiento de Estados y gobiernos](../../docs/glosarios/letra-r.md):** Cuando un país acepta que otro es un Estado o que cierto gobierno lo representa.
+- **[reserva a un tratado](../../docs/glosarios/letra-r.md):** Declaración de un país que dice que no aceptará una parte de un tratado o la entenderá de cierto modo.
+- **[responsabilidad internacional del Estado](../../docs/glosarios/letra-r.md):** Obligación de un país de reparar cuando incumple una de sus obligaciones internacionales.
+- **[Secretaría General de las Naciones Unidas](../../docs/glosarios/letra-s.md):** El órgano administrativo de la ONU, dirigido por su Secretario General.
+- **[Sistema del Tratado Antártico](../../docs/glosarios/letra-s.md):** El conjunto de acuerdos que regulan el uso pacífico y científico de la Antártica.
+- **[soft law](../../docs/glosarios/letra-s.md):** Reglas o recomendaciones internacionales que no obligan jurídicamente, pero orientan la conducta de los países.
+- **[solución pacífica de controversias](../../docs/glosarios/letra-s.md):** Obligación de resolver los conflictos entre países sin usar la fuerza.
+- **[sujeto de derecho internacional](../../docs/glosarios/letra-s.md):** Quien puede tener derechos y deberes directamente según las reglas entre países.
+- **[territorio (derecho internacional)](../../docs/glosarios/letra-t.md):** El espacio de tierra, mar y aire sobre el que un Estado ejerce su autoridad.
+- **[tratado bilateral y multilateral](../../docs/glosarios/letra-t.md):** Un tratado entre dos Estados es bilateral; entre muchos, es multilateral.
+- **[tratado ejecutivo o acuerdo en forma simplificada](../../docs/glosarios/letra-t.md):** Acuerdo que entra en vigor sin pasar por todo el trámite de aprobación de un tratado completo.
+- **[tratado internacional](../../docs/glosarios/letra-t.md):** Acuerdo escrito entre Estados u organizaciones, regido por el derecho internacional.
+- **[Tribunal Internacional del Derecho del Mar](../../docs/glosarios/letra-t.md):** Tribunal especializado en disputas sobre el uso del mar.
+- **[zona de libre comercio y unión aduanera](../../docs/glosarios/letra-z.md):** En la zona de libre comercio los países se rebajan impuestos entre sí; en la unión aduanera, además, cobran lo mismo a terceros.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 69-21. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 69-22, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 69-23. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 69-24, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Internacional y derechos humanos](../../rutas/internacional.md)
-- [Abogado migratorio](../../rutas/abogado-migratorio.md)
+- [Derechos humanos y litigio de interés público](../../rutas/derechos-humanos.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

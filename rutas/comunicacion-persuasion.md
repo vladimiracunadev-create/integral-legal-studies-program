@@ -46,29 +46,29 @@ El programa **no** te habilita para ejercer ni sustituye la práctica supervisad
 
 ## 🗺️ Tu ruta en el programa
 
-**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 07 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-07.md), [Módulo 08 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-08.md) y [Módulo 77 — Ética y deontología profesional](../curriculum/modulos/modulo-77.md). Hazlos primero; el resto se apoya en ellos.
+**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 78 — Ética y deontología profesional](../curriculum/modulos/modulo-78.md). Hazlos primero; el resto se apoya en ellos.
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 04 — Lógica, argumentación y falacias**](../curriculum/modulos/modulo-04.md) (clases 04-01 a 04-16). Es tu estructura de razonamiento: premisas, conclusión, falacias y refutación.
-   Clases clave: [04-09 · Estructura de un argumento: premisas, conclusión y supuestos](../curriculum/modulos/modulo-04.md), [04-10 · Falacias formales y falacias informales frecuentes](../curriculum/modulos/modulo-04.md), [04-12 · Contraargumentación y refutación en el debate jurídico](../curriculum/modulos/modulo-04.md)
-2. 📚 [**Módulo 28 — Medios alternativos: negociación, mediación y arbitraje**](../curriculum/modulos/modulo-28.md) (clases 28-01 a 28-36). Ordena las vías de acuerdo: negociación, conciliación, mediación y arbitraje.
-   Clases clave: [28-01 · Autocomposición y heterocomposición](../curriculum/modulos/modulo-28.md), [28-02 · Negociación colaborativa](../curriculum/modulos/modulo-28.md), [28-05 · Mediación: principios y rol del mediador](../curriculum/modulos/modulo-28.md)
-3. 📚 [**Módulo 73 — Escritura jurídica y técnica legislativa**](../curriculum/modulos/modulo-73.md) (clases 73-01 a 73-22). Es la persuasión escrita: claridad, estructura y fundamentación de lo que pides.
-   Clases clave: [73-01 · Claridad, precisión y concisión en el lenguaje jurídico](../curriculum/modulos/modulo-73.md), [73-03 · Estructura lógica de un texto jurídico](../curriculum/modulos/modulo-73.md), [73-12 · Plain language y lenguaje claro en documentos públicos](../curriculum/modulos/modulo-73.md)
-4. 📚 [**Módulo 74 — Oratoria, alegatos e interrogatorios**](../curriculum/modulos/modulo-74.md) (clases 74-01 a 74-23). Es la persuasión oral: voz, presencia, alegatos e interrogatorio de testigos.
-   Clases clave: [74-01 · Fundamentos de la oratoria forense](../curriculum/modulos/modulo-74.md), [74-04 · Técnica del alegato de apertura](../curriculum/modulos/modulo-74.md), [74-09 · Técnica del alegato de clausura](../curriculum/modulos/modulo-74.md), [74-11 · Negociación y conversación con la contraparte](../curriculum/modulos/modulo-74.md)
-5. 📚 [**Módulo 75 — Teoría y estrategia de la prueba**](../curriculum/modulos/modulo-75.md) (clases 75-01 a 75-28). Una historia persuasiva debe sostenerse en prueba; aquí aprendes qué se puede probar y cómo.
-   Clases clave: [75-01 · Concepto y función de la prueba en el proceso](../curriculum/modulos/modulo-75.md), [75-04 · Sistemas de valoración: prueba legal, libre y sana crítica](../curriculum/modulos/modulo-75.md), [75-16 · Diseño de una estrategia probatoria a partir de la teoría del caso](../curriculum/modulos/modulo-75.md)
-6. 📚 [**Módulo 95 — Persuasión, retórica y comunicación jurídica**](../curriculum/modulos/modulo-95.md) (clases 95-01 a 95-26). Es el módulo propio del rol: retórica, narrativa, entrevista, negociación avanzada, escalamiento y límites éticos.
-   Clases clave: [95-02 · Ethos, pathos y logos en el discurso jurídico](../curriculum/modulos/modulo-95.md), [95-04 · Narrativa del caso: hechos, personajes y coherencia](../curriculum/modulos/modulo-95.md), [95-13 · Escalar un caso: recursos, instancias superiores y litigio estratégico](../curriculum/modulos/modulo-95.md), [95-16 · Límites éticos de la persuasión: veracidad, manipulación y respeto al tribunal](../curriculum/modulos/modulo-95.md)
+1. 📚 [**Módulo 05 — Lógica, argumentación y falacias**](../curriculum/modulos/modulo-05.md) (clases 05-01 a 05-16). Es tu estructura de razonamiento: premisas, conclusión, falacias y refutación.
+   Clases clave: [05-09 · Estructura de un argumento: premisas, conclusión y supuestos](../curriculum/modulos/modulo-05.md), [05-10 · Falacias formales y falacias informales frecuentes](../curriculum/modulos/modulo-05.md), [05-12 · Contraargumentación y refutación en el debate jurídico](../curriculum/modulos/modulo-05.md)
+2. 📚 [**Módulo 29 — Medios alternativos: negociación, mediación y arbitraje**](../curriculum/modulos/modulo-29.md) (clases 29-01 a 29-36). Ordena las vías de acuerdo: negociación, conciliación, mediación y arbitraje.
+   Clases clave: [29-01 · Autocomposición y heterocomposición](../curriculum/modulos/modulo-29.md), [29-02 · Negociación colaborativa](../curriculum/modulos/modulo-29.md), [29-05 · Mediación: principios y rol del mediador](../curriculum/modulos/modulo-29.md)
+3. 📚 [**Módulo 74 — Escritura jurídica y técnica legislativa**](../curriculum/modulos/modulo-74.md) (clases 74-01 a 74-22). Es la persuasión escrita: claridad, estructura y fundamentación de lo que pides.
+   Clases clave: [74-01 · Claridad, precisión y concisión en el lenguaje jurídico](../curriculum/modulos/modulo-74.md), [74-03 · Estructura lógica de un texto jurídico](../curriculum/modulos/modulo-74.md), [74-12 · Plain language y lenguaje claro en documentos públicos](../curriculum/modulos/modulo-74.md)
+4. 📚 [**Módulo 75 — Oratoria, alegatos e interrogatorios**](../curriculum/modulos/modulo-75.md) (clases 75-01 a 75-23). Es la persuasión oral: voz, presencia, alegatos e interrogatorio de testigos.
+   Clases clave: [75-01 · Fundamentos de la oratoria forense](../curriculum/modulos/modulo-75.md), [75-04 · Técnica del alegato de apertura](../curriculum/modulos/modulo-75.md), [75-09 · Técnica del alegato de clausura](../curriculum/modulos/modulo-75.md), [75-11 · Negociación y conversación con la contraparte](../curriculum/modulos/modulo-75.md)
+5. 📚 [**Módulo 76 — Teoría y estrategia de la prueba**](../curriculum/modulos/modulo-76.md) (clases 76-01 a 76-28). Una historia persuasiva debe sostenerse en prueba; aquí aprendes qué se puede probar y cómo.
+   Clases clave: [76-01 · Concepto y función de la prueba en el proceso](../curriculum/modulos/modulo-76.md), [76-04 · Sistemas de valoración: prueba legal, libre y sana crítica](../curriculum/modulos/modulo-76.md), [76-16 · Diseño de una estrategia probatoria a partir de la teoría del caso](../curriculum/modulos/modulo-76.md)
+6. 📚 [**Módulo 96 — Persuasión, retórica y comunicación jurídica**](../curriculum/modulos/modulo-96.md) (clases 96-01 a 96-26). Es el módulo propio del rol: retórica, narrativa, entrevista, negociación avanzada, escalamiento y límites éticos.
+   Clases clave: [96-02 · Ethos, pathos y logos en el discurso jurídico](../curriculum/modulos/modulo-96.md), [96-04 · Narrativa del caso: hechos, personajes y coherencia](../curriculum/modulos/modulo-96.md), [96-13 · Escalar un caso: recursos, instancias superiores y litigio estratégico](../curriculum/modulos/modulo-96.md), [96-16 · Límites éticos de la persuasión: veracidad, manipulación y respeto al tribunal](../curriculum/modulos/modulo-96.md)
 
 ### Ampliación
 
-- [Módulo 76 — Profesiones jurídicas y auxiliares de la justicia](../curriculum/modulos/modulo-76.md): para ubicar a cada actor ante quien hablas.
-- [Módulo 78 — Gestión de estudio, clientes y legal operations](../curriculum/modulos/modulo-78.md): relación con el cliente y organización del trabajo.
-- [Módulo 82 — Clínica jurídica y expedientes integrales](../curriculum/modulos/modulo-82.md): integra análisis, redacción y simulación de audiencia.
-- [Módulo 80 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica](../curriculum/modulos/modulo-80.md): uso responsable de IA para preparar textos sin delegar la verdad.
+- [Módulo 77 — Profesiones jurídicas y auxiliares de la justicia](../curriculum/modulos/modulo-77.md): para ubicar a cada actor ante quien hablas.
+- [Módulo 79 — Gestión de estudio, clientes y legal operations](../curriculum/modulos/modulo-79.md): relación con el cliente y organización del trabajo.
+- [Módulo 83 — Clínica jurídica y expedientes integrales](../curriculum/modulos/modulo-83.md): integra análisis, redacción y simulación de audiencia.
+- [Módulo 81 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica](../curriculum/modulos/modulo-81.md): uso responsable de IA para preparar textos sin delegar la verdad.
 
 ### Práctica
 
@@ -107,11 +107,11 @@ El programa no habilita, no certifica ni autoriza el ejercicio de ninguna profes
 
 ## 🚀 Siguientes pasos
 
-1. Haz la base común: módulos 01, 07, 08 y 77.
-2. Estudia el módulo 04 y desarma un argumento FICTICIO en premisas y conclusión.
-3. Lee el módulo 95 y escribe la narrativa de un caso en una página.
+1. Haz la base común: módulos 01, 08, 09 y 78.
+2. Estudia el módulo 05 y desarma un argumento FICTICIO en premisas y conclusión.
+3. Lee el módulo 96 y escribe la narrativa de un caso en una página.
 4. Redacta un alegato de apertura y pídele crítica al [Entrenador oral](../agents/entrenador-oral.md).
-5. Prepara un plan de negociación con el módulo 28 y contrástalo con el [Crítico adversarial](../agents/critico-adversarial.md).
+5. Prepara un plan de negociación con el módulo 29 y contrástalo con el [Crítico adversarial](../agents/critico-adversarial.md).
 6. Entrega el dossier y contrástalo con la rúbrica.
 
 ---

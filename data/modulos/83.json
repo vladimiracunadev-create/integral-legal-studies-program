@@ -1,85 +1,90 @@
 {
- "de_que_trata": "Este módulo es el cierre del bloque de práctica profesional: un proyecto que integra todo lo aprendido. Se lleva un caso FICTICIO completo, desde la definición del caso y el plan de trabajo hasta la discusión y la prueba, la sentencia y el análisis de su motivación, los recursos, el cumplimiento y la ejecución.\n\nSe agregan las dimensiones profesionales: análisis ético y de gestión del caso, informe de actualización normativa y jurisprudencial, verificación de fuentes con declaración del uso de IA, presentación oral del proyecto, evaluación de pares y plan de mejora. Algunas clases miran la etapa posterior a la sentencia: decidir con el cliente si se recurre, transacciones y acuerdos posteriores, plan de ejecución con investigación de bienes y control del cumplimiento de sentencias y acuerdos con hitos y recordatorios.\n\nEl módulo termina con el portafolio profesional y la planificación de la carrera jurídica. A diferencia de los demás, aquí el producto es un trabajo propio y verificable. La meta es demostrar, con un proyecto ordenado, que se sabe plantear un caso, sostenerlo con fuentes, defenderlo en audiencia, revisar su resultado y cuidar el cumplimiento.",
- "por_que_aqui": "Es el último módulo del bloque de práctica profesional, que viene del de clínica jurídica y de todos los anteriores. Si la clínica enseña las partes, el proyecto final exige armarlas en un solo producto coherente y evaluable.\n\nDa por sabido todo el recorrido: escritura, oratoria, prueba, ética, gestión, tecnología y simulaciones. Cada decisión del proyecto debe poder justificarse con lo aprendido.\n\nHabilita el paso a las materias especiales y transversales del bloque siguiente, que se estudian con la mentalidad de aplicar y de verificar. Para quien ya terminó el programa, es también el punto de partida de una práctica de actualización permanente.",
- "antes_de_empezar": "Antes de empezar, reúne el portafolio de los módulos anteriores: escritos, fichas, rúbricas y evaluaciones. Sirven como insumo. No se necesita tema nuevo; se necesita orden.\n\nHábitos propios: poner fechas intermedias de entrega, verificar cada cita al escribirla, no al final, y registrar el uso de IA desde el primer día. Pide a un compañero que revise tu proyecto con una lista de control antes de entregarlo.\n\nTodo el caso es FICTICIO y sin datos personales. Las normas citadas se verifican en la fuente oficial, con fecha de consulta, y las que no se puedan verificar se marcan como PENDIENTE DE VERIFICAR.",
+ "de_que_trata": "Este módulo es el taller práctico del programa. Se aprende haciendo: tomar un caso desde la entrevista inicial hasta el informe final, con todas las etapas de por medio. Parte por la metodología de la clínica jurídica y sigue la secuencia natural de un expediente: entrevista al cliente, análisis y calificación jurídica, investigación de normas y jurisprudencia, estrategia procesal, expediente ficticio, redacción de la demanda o acusación, gestión de la prueba, simulación de audiencia, negociación y salida alternativa, informe al cliente y reflexión sobre el desempeño.\n\nA ello se agregan clases de simulaciones: juicio simulado completo, tribunal simulado de argumentación, deposiciones (institución del sistema estadounidense, con fines comparados), negociación, mediación y arbitraje con roles, audiencias progresivas, revisión por un equipo contrario y evaluación con rúbricas. Hay simulaciones específicas de audiencias penales (chilenas y estadounidenses), laborales, civiles y de familia, y clases de estrategia: fortaleza del caso, riesgos, defensa y acusación, reuniones de crisis y árboles de decisión.\n\nLa clínica de interés público añade litigio estratégico y trabajo con comunidades. Todo ocurre con casos FICTICIOS y sin datos personales. Quien lo termina ha pasado por el ciclo completo varias veces y puede llevar un caso con orden, evaluar sus riesgos y presentar sus decisiones con claridad.",
+ "por_que_aqui": "Es el módulo de síntesis práctica del bloque. Viene después de escritura, oratoria, prueba, profesiones, ética, gestión, tribunales, tecnología y casos históricos, y los usa todos a la vez. Por eso va al final: sin esas piezas, la simulación sería solo un juego de roles.\n\nDa por sabidos los procesos civil, penal, laboral y de familia, y las técnicas de redacción y de interrogatorio. Se apoya en lo comparado: algunas simulaciones usan audiencias estadounidenses para contrastar con las chilenas.\n\nHabilita el proyecto final, donde se llevará un caso completo con juicio, recursos y ejecución, y prepara al lector para los módulos de materias especiales, que se estudian con esa mentalidad práctica. En este lugar de la ruta, el estudiante deja de aprender reglas aisladas y empieza a usarlas.",
+ "antes_de_empezar": "Se espera haber leído los módulos previos del bloque de práctica, o al menos manejar sus ideas centrales. No se requiere experiencia real. Las simulaciones se hacen con roles rotativos, para que todos pasen por defensa, acusación, juez y observador.\n\nHábitos propios: documentar cada actuación en un expediente ficticio, escribir objetivos antes de cada simulación y pedir retroalimentación concreta. Se aprende más de lo que sale mal que de lo que sale bien, así que se anotan los errores sin ocultarlos.\n\nNingún caso usa personas ni expedientes reales; todos son FICTICIOS. Las reglas procesales de cada audiencia se verifican en la fuente oficial al desarrollar la clase.",
  "conceptos_clave": [
   {
-   "titulo": "Plan de trabajo",
-   "texto": "Es el calendario con hitos y responsables del proyecto. Evita dejar todo para el final."
+   "titulo": "Clínica jurídica",
+   "texto": "Es un espacio de aprendizaje en que se trabaja sobre casos con supervisión. Es como el internado de un estudiante de medicina: se aplica lo aprendido con guía."
   },
   {
-   "titulo": "Motivación de la sentencia",
-   "texto": "Es el razonamiento por el cual el tribunal decide. Analizarla permite fundar un recurso con precisión."
+   "titulo": "Expediente ficticio",
+   "texto": "Es el conjunto ordenado de escritos, pruebas y resoluciones de un caso inventado. Permite practicar sin dañar a nadie."
   },
   {
-   "titulo": "Ejecución de la sentencia",
-   "texto": "Es la etapa en que se hace cumplir lo ordenado. Ejemplo FICTICIO: se ubican bienes del deudor y se solicitan medidas para pagar la condena."
+   "titulo": "Rúbrica",
+   "texto": "Es una tabla que describe qué se espera en cada nivel de desempeño. Hace objetiva la evaluación de una simulación."
   },
   {
-   "titulo": "Informe de actualización",
-   "texto": "Es el documento que revisa qué cambió en normas y jurisprudencia desde el inicio del caso y qué efecto tiene en la estrategia."
+   "titulo": "Revisión del equipo contrario",
+   "texto": "Un grupo ataca el caso para encontrar sus debilidades antes del juicio. Ejemplo FICTICIO: el equipo contrario muestra que una prueba clave depende de un solo testigo."
   },
   {
-   "titulo": "Portafolio profesional",
-   "texto": "Es el conjunto de trabajos que muestran tu competencia. Se acompaña de una reflexión sobre tus fortalezas y tu plan de mejora."
+   "titulo": "Árbol de decisión",
+   "texto": "Es un esquema que muestra opciones, probabilidades y costos. Ayuda a decidir si conviene conciliar, litigar o recurrir."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Armar el proyecto con casos reales.",
-   "correccion": "Se usa un caso FICTICIO; los datos personales y expedientes reales están excluidos."
+   "error": "Tomar la simulación como un ejercicio de actuación.",
+   "correccion": "Se evalúa el razonamiento y la técnica, no el dramatismo."
   },
   {
-   "error": "Dejar la verificación de fuentes para el final.",
-   "correccion": "Se verifica cada cita al incorporarla y se anota la fecha de consulta."
+   "error": "Saltarse la entrevista y empezar por la demanda.",
+   "correccion": "Sin hechos bien levantados, la calificación jurídica será débil."
   },
   {
-   "error": "Presentar un recurso sin analizar la motivación de la sentencia.",
-   "correccion": "El recurso se funda en los puntos concretos de la motivación."
+   "error": "Preparar solo el escrito y no la prueba.",
+   "correccion": "El caso se gana con prueba pertinente y bien incorporada."
   },
   {
-   "error": "Olvidar la ejecución.",
-   "correccion": "Ganar no basta si no se cumple; se planifica la ejecución desde temprano."
+   "error": "Negociar sin conocer la mejor y la peor alternativa.",
+   "correccion": "Se estima el resultado probable en juicio antes de negociar."
   },
   {
-   "error": "No declarar el uso de IA.",
-   "correccion": "El uso de IA se declara y se documenta; la IA no es fuente."
+   "error": "Ignorar los comentarios de los observadores.",
+   "correccion": "La retroalimentación es la parte central del aprendizaje."
   },
   {
-   "error": "Ignorar la evaluación de pares.",
-   "correccion": "La retroalimentación mejora el producto y forma criterio."
+   "error": "Usar un caso real como material de práctica.",
+   "correccion": "Se trabaja solo con casos FICTICIOS y sin datos personales."
   }
  ],
  "al_terminar": [
-  "definirás un caso FICTICIO completo con plan de trabajo",
-  "desarrollarás la discusión y la prueba con coherencia",
-  "analizarás una sentencia y fundarás un recurso",
-  "planificarás la ejecución y el control del cumplimiento",
-  "actualizarás normas y jurisprudencia con fuentes verificadas",
-  "presentarás el proyecto oralmente y recibirás evaluación de pares",
-  "construirás un portafolio y un plan de carrera"
+  "conducirás una entrevista y levantarás los hechos de un caso",
+  "calificarás jurídicamente un conflicto y elegirás la vía procesal",
+  "armarás un expediente ficticio con escritos y prueba",
+  "participarás en una audiencia simulada con rol claro",
+  "evaluarás riesgos y propondrás una salida negociada",
+  "presentarás un informe al cliente con lenguaje claro",
+  "reflexionarás sobre tu desempeño con criterios objetivos"
  ],
- "como_estudiar": "Divide el proyecto en seis entregas: definición y plan, discusión y prueba, sentencia, recursos, ejecución y cierre profesional. Cada una con fecha propia. Usa las rúbricas de la clínica para autoevaluarte antes de cada entrega.\n\nEn el laboratorio adversarial, somete el proyecto completo a una revisión crítica, buscando citas dudosas, saltos lógicos y errores de plazo. La evaluación aplicada es la presentación oral. Reserva tiempo para la actualización normativa y la declaración de uso de IA; son requisitos del proyecto.",
+ "como_estudiar": "Avanza por rondas. En la primera, un caso simple de principio a fin. En la segunda, un caso más complejo con audiencia. En la tercera, una simulación de juicio con roles rotativos. Después de cada ronda, completa la rúbrica y escribe tres mejoras concretas.\n\nUsa el laboratorio adversarial para someter tu caso al equipo contrario y a una IA que intente refutarlo, verificando sus citas en la fuente. La evaluación aplicada es un mini proyecto con entrevista, escrito y simulación. Guarda todo en un portafolio, que será base del proyecto final.",
  "fuentes": [
   {
    "nombre": "Poder Judicial",
-   "descripcion": "Sentencias y plataformas de tramitación",
+   "descripcion": "Modelos de audiencias y estadísticas",
    "url": "https://www.pjud.cl"
   },
   {
+   "nombre": "Defensoría Penal Pública",
+   "descripcion": "Práctica de defensa y audiencias penales",
+   "url": "https://www.dpp.cl"
+  },
+  {
+   "nombre": "Ministerio Público",
+   "descripcion": "Práctica de acusación e investigación",
+   "url": "https://www.fiscaliadechile.cl"
+  },
+  {
+   "nombre": "Dirección del Trabajo",
+   "descripcion": "Procedimientos laborales previos y conciliación",
+   "url": "https://www.dt.gob.cl"
+  },
+  {
    "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Actualización normativa",
+   "descripcion": "Textos vigentes de normas procesales",
    "url": "https://www.bcn.cl"
-  },
-  {
-   "nombre": "Diario Oficial",
-   "descripcion": "Publicación de normas nuevas",
-   "url": "https://www.diariooficial.interior.gob.cl"
-  },
-  {
-   "nombre": "Ministerio de Justicia y Derechos Humanos",
-   "descripcion": "Políticas de justicia y ejecución",
-   "url": "https://www.minjusticia.gob.cl"
   }
  ]
 }

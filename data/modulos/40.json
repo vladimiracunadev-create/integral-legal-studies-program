@@ -1,90 +1,90 @@
 {
- "de_que_trata": "El crimen organizado plantea un problema para el Derecho: los delitos ya no son hechos aislados, sino parte de estructuras que se mueven entre países, ocultan dinero y reclutan personas. Este módulo empieza por el concepto y las características de esas organizaciones, y por la asociación ilícita y su tratamiento penal. Luego recorre los fenómenos más importantes: tráfico de estupefacientes, tráfico de migrantes y trata de personas, tráfico de armas, y terrorismo.\n\nLa segunda parte muestra los instrumentos para enfrentarlos. Las técnicas especiales de investigación, la colaboración eficaz o delación compensada, la protección de testigos y personas en riesgo y el decomiso de bienes buscan desarticular estructuras y cortar su financiamiento. Cada herramienta se estudia con sus ventajas y sus riesgos para los derechos de las personas investigadas.\n\nLa tercera parte sube al ámbito internacional: cooperación penal y asistencia mutua, convenciones internacionales y cooperación policial a través de Interpol y redes de enlace, que se diferencia de la asistencia judicial formal. Todo con ejemplos FICTICIOS.\n\nQuien estudia el módulo aprende a mirar un caso complejo como una red de delitos, personas, bienes y fronteras, y a elegir la herramienta jurídica adecuada para cada parte.",
- "por_que_aqui": "Este módulo viene después de Proceso penal y de Policías e investigación criminal, porque las técnicas especiales solo se entienden sabiendo el control judicial de las diligencias y las reglas de prueba. Por eso tiene esos dos prerrequisitos y es de los módulos avanzados del bloque de penal.\n\nSe conecta con Derecho penal especial, que ofrece los tipos básicos de droga y armas; con Delitos económicos, corrupción, lavado de activos y compliance, que sigue el dinero de la criminalidad organizada; y con Ciberdelitos, OSINT y forensia digital, que añade la dimensión digital. También se conecta con el Bloque G, donde Derecho penal internacional y derecho humanitario y Derecho internacional privado y cooperación judicial amplían la cooperación entre Estados.\n\nSu rasgo propio es unir tres miradas sobre un mismo caso: lo penal (qué delito hay), lo procesal (con qué herramienta se investiga) y lo internacional (cómo se obtiene prueba o bienes fuera del país).",
- "antes_de_empezar": "Conviene dominar el esquema del proceso penal, las medidas cautelares y la noción de prueba ilícita, porque en este tema son centrales. No se necesitan conocimientos policiales ni de inteligencia.\n\nPara cada figura (colaboración eficaz, decomiso, protección de testigos), registra qué problema resuelve, qué derecho tensiona y quién la controla. Cuando una clase hable de convenciones internacionales, ubícalas por su nombre oficial en el sitio del organismo correspondiente; no se trabaja con números de normas en este material.",
+ "de_que_trata": "Este módulo mira el delito desde ciencias que no son el Derecho, para entender mejor lo que el Derecho regula. Empieza por la criminología: qué estudia, con qué métodos y cuáles son sus grandes escuelas y teorías, desde las que buscan causas hasta la criminología crítica y la política criminal. Sigue con la estadística criminal y la cifra negra, que recuerda que lo registrado no es todo lo ocurrido, y con la prevención del delito y la seguridad ciudadana.\n\nLa segunda parte se centra en las personas. La victimología estudia a las víctimas y sus tipologías; la victimización secundaria muestra cómo el propio proceso puede dañar. La psicología del testimonio y la memoria explica por qué un relato sincero puede ser inexacto, y los peritajes psicológicos y psiquiátricos muestran qué pueden aportar al juicio, incluida la imputabilidad y la salud mental.\n\nLa tercera parte trata temas aplicados: credibilidad del relato y declaración de menores, perfilación criminal y sus límites, violencia intrafamiliar y de género, reinserción social y desistimiento. Cierra con la justicia restaurativa, que propone encuentros, círculos y mediación como complemento al proceso penal.\n\nEl lector sale con herramientas para discutir con datos y conceptos, no solo con intuiciones.",
+ "por_que_aqui": "El módulo se apoya en Ley penal y teoría del delito: sin saber qué es la imputabilidad o la culpabilidad, el análisis de la salud mental en el proceso no se entiende. Por eso su único prerrequisito es ese módulo y puede estudiarse junto con el módulo de Medicina legal y ciencias forenses, que también trata peritajes.\n\nSe complementa con Ministerio Público, defensa, querellante y víctima, que trata los derechos de la víctima desde el proceso; con Responsabilidad penal adolescente y ejecución de penas, donde la reinserción es protagonista; y con Crimen organizado, que usa teorías sobre organizaciones criminales. También ayuda a Litigación penal, ya que la psicología del testimonio mejora el examen y el contraexamen.\n\nSu aporte propio es el de las ciencias sociales: ofrece datos y conceptos para evaluar con evidencia una ley o un programa de prevención, algo que el análisis jurídico por sí solo no hace.",
+ "antes_de_empezar": "No se necesita formación en psicología ni en estadística. Se explican los conceptos al paso y se trabaja con ejemplos FICTICIOS. Sí conviene estar dispuesto a cuestionar ideas del sentido común sobre quién delinque y por qué.\n\nDos prácticas ayudan: leer cada cifra preguntando qué mide y qué no mide, y evitar etiquetas sobre las personas, porque el módulo advierte contra los estereotipos. Anotar siempre la fuente de cualquier dato, preferentemente un organismo oficial como el Instituto Nacional de Estadísticas o el Ministerio Público.",
  "conceptos_clave": [
   {
-   "titulo": "Estructura y no solo hecho",
-   "texto": "La organización criminal se analiza por su estructura: roles, financiamiento, continuidad. Es como estudiar una empresa ilegal: no basta mirar una venta, hay que mirar la cadena de suministro y las cuentas."
+   "titulo": "Cifra negra",
+   "texto": "Es la parte de los delitos que nunca se denuncia ni se registra. Imagina un iceberg: la estadística oficial muestra la punta. Una cifra baja de denuncias en un barrio FICTICIO puede significar poca delincuencia o poca confianza en denunciar."
   },
   {
-   "titulo": "Técnicas especiales de investigación",
-   "texto": "Son medidas excepcionales, como la vigilancia, la infiltración o la entrega vigilada, que se justifican por la gravedad del delito y el riesgo de que los métodos comunes fracasen. Exigen control y proporcionalidad."
+   "titulo": "Teorías explicativas",
+   "texto": "Cada escuela propone causas distintas: algo de la persona, del entorno, de las oportunidades o del poder. Ninguna lo explica todo; se usan como lentes que muestran aspectos diferentes de un mismo fenómeno."
   },
   {
-   "titulo": "Colaboración eficaz",
-   "texto": "Una persona imputada entrega información relevante a cambio de beneficios penales. Su valor depende de que la información sea verificable y de que el beneficio se otorgue con reglas claras. Plantea tensiones: puede esclarecer casos, pero también incentivar relatos interesados."
+   "titulo": "Victimización secundaria",
+   "texto": "Es el daño adicional que una víctima sufre al interactuar con el sistema: repetir su relato, ser cuestionada o esperar sin información. Buenas prácticas buscan reducirla con trato digno y con menos repeticiones."
   },
   {
-   "titulo": "Decomiso y recuperación de activos",
-   "texto": "Busca privar a la organización de los bienes obtenidos del delito. Se acompaña de medidas para detectar, inmovilizar y devolver activos, a veces entre países; su naturaleza y requisitos se verifican en la fuente oficial al desarrollar la clase."
+   "titulo": "Memoria y testimonio",
+   "texto": "Recordar no es reproducir un video: la memoria se reconstruye y puede alterarse con el tiempo o con preguntas sugestivas. Por eso un testigo sincero puede equivocarse, y por eso importa cómo se le entrevista."
   },
   {
-   "titulo": "Cooperación internacional",
-   "texto": "Los delitos cruzan fronteras y la investigación también. Existe la asistencia judicial formal, a través de autoridades y tratados, y la cooperación policial, más ágil pero con menos valor probatorio directo."
+   "titulo": "Justicia restaurativa",
+   "texto": "Propone reparar el daño y reconstruir relaciones mediante encuentros voluntarios entre víctima y ofensor. No sustituye automáticamente al proceso penal; exige voluntariedad, seguridad y supervisión."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Confundir asociación ilícita con cualquier delito cometido entre varias personas.",
-   "correccion": "Exige una organización con cierta permanencia y finalidad delictiva."
+   "error": "Creer que la criminología busca justificar el delito.",
+   "correccion": "Busca comprender y orientar políticas; comprender no es excusar."
   },
   {
-   "error": "Pensar que la colaboración eficaz equivale a un indulto.",
-   "correccion": "Los beneficios dependen de la utilidad y la veracidad de la información."
+   "error": "Usar estadísticas sin preguntarse qué se mide.",
+   "correccion": "Hay que distinguir denuncias, detenciones y encuestas de victimización."
   },
   {
-   "error": "Mezclar tráfico de migrantes con trata de personas.",
-   "correccion": "Son figuras distintas: la trata implica explotación; el tráfico, el traslado ilegal; se distingue en cada caso."
+   "error": "Tratar un perfil criminal como prueba.",
+   "correccion": "La perfilación orienta hipótesis, pero tiene límites y no prueba autoría."
   },
   {
-   "error": "Suponer que Interpol puede detener personas por sí misma.",
-   "correccion": "Es una red de cooperación; las detenciones las realizan las policías nacionales según su derecho."
+   "error": "Suponer que un niño o niña miente si su relato cambia.",
+   "correccion": "Los cambios pueden deberse a la memoria, al trauma o a la forma de preguntar; por eso se usan entrevistas especializadas."
   },
   {
-   "error": "Dar por resuelto que el decomiso tiene una sola naturaleza jurídica",
-   "correccion": "Su naturaleza y sus reglas se verifican en la fuente oficial; Penas y consecuencias jurídicas del delito lo trata en la clase de responsabilidad civil y comiso, y aquí interesa como herramienta para recuperar activos."
+   "error": "Pensar que enfermedad mental equivale a inimputabilidad.",
+   "correccion": "Se evalúa caso a caso y con peritajes; el tribunal decide."
   },
   {
-   "error": "Aplicar una técnica especial sin autorización cuando se requiere.",
-   "correccion": "Puede anular la diligencia y la prueba obtenida."
+   "error": "Considerar la justicia restaurativa como un trámite que se impone.",
+   "correccion": "Requiere voluntad libre y condiciones de seguridad para la víctima."
   }
  ],
  "al_terminar": [
-  "Podrás describir las características del crimen organizado y distinguir la asociación ilícita de otras formas de intervención.",
-  "Podrás diferenciar tráfico de drogas, de migrantes, de armas y trata de personas.",
-  "Podrás explicar qué es el terrorismo desde la perspectiva penal y qué debates plantea.",
-  "Podrás comparar las técnicas especiales de investigación y sus controles.",
-  "Podrás explicar la colaboración eficaz y los riesgos de incentivos mal diseñados.",
-  "Podrás explicar el decomiso y la recuperación de activos.",
-  "Podrás distinguir asistencia judicial formal y cooperación policial internacional."
+  "Podrás comparar las principales escuelas y teorías criminológicas con ejemplos FICTICIOS.",
+  "Podrás interpretar estadística criminal y explicar la cifra negra.",
+  "Podrás describir tipologías de víctimas y medidas para reducir la victimización secundaria.",
+  "Podrás explicar cómo funcionan la memoria y el testimonio y qué errores son frecuentes.",
+  "Podrás indicar qué puede y qué no puede aportar un peritaje psicológico o psiquiátrico.",
+  "Podrás reconocer los límites de la perfilación criminal.",
+  "Podrás explicar los fundamentos de la reinserción social y de la justicia restaurativa."
  ],
- "como_estudiar": "Estudia en tres tandas: tipos de criminalidad, herramientas de persecución y cooperación internacional. Elabora una matriz con las columnas problema, herramienta, riesgo para derechos y control. Al terminar, aplica la matriz a un caso FICTICIO de red de tráfico con movimientos de dinero.\n\nEn el laboratorio adversarial busca errores como atribuir pertenencia a una organización por apariencias, confundir tráfico de migrantes con trata o creer que una red policial puede detener por sí sola. Si una IA te resume una convención internacional, ubica su texto en el sitio oficial del organismo, porque la IA nunca es fuente. Luego haz la evaluación aplicada y la integración.",
+ "como_estudiar": "Divide el estudio en tres bloques: criminología y datos, víctimas y testimonio, y aplicaciones como violencia, reinserción y justicia restaurativa. Tras cada bloque, escribe una página que responda: qué idea cambió mi visión y qué dato necesitaría para sostenerla.\n\nEn el laboratorio adversarial busca sesgos al describir a quien delinque, al leer una cifra de denuncias como si fuera la cifra real de delitos y al presentar un perfil como si probara autoría. Si una IA redacta una descripción de «perfil de delincuente», analiza qué estereotipos introduce. Resuelve la evaluación aplicada con un caso FICTICIO que combine víctima, testigo y peritaje, y cierra con la integración. Cada dato estadístico se cita desde un organismo oficial, con fecha.",
  "fuentes": [
   {
-   "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Código Penal y leyes sobre drogas, asociación ilícita y técnicas de investigación, con texto vigente y fecha de consulta.",
-   "url": "https://www.bcn.cl/leychile"
+   "nombre": "Instituto Nacional de Estadísticas",
+   "descripcion": "Fuentes y metodología de encuestas y registros.",
+   "url": "https://www.ine.gob.cl"
   },
   {
    "nombre": "Ministerio Público: Fiscalía de Chile",
-   "descripcion": "Unidades especializadas en crimen organizado y cooperación internacional.",
+   "descripcion": "Estadísticas de denuncias y de casos.",
    "url": "https://www.fiscaliadechile.cl"
   },
   {
-   "nombre": "Unidad de Análisis Financiero",
-   "descripcion": "Inteligencia financiera sobre operaciones sospechosas, útil para entender cómo se sigue el dinero de una organización criminal.",
-   "url": "https://www.uaf.cl"
+   "nombre": "Servicio Médico Legal",
+   "descripcion": "Peritajes psiquiátricos y psicológicos forenses.",
+   "url": "https://www.sml.gob.cl"
   },
   {
-   "nombre": "Oficina del Alto Comisionado de la ONU para los Derechos Humanos",
-   "descripcion": "Estándares de derechos humanos en la persecución penal.",
-   "url": "https://www.ohchr.org"
+   "nombre": "Gendarmería de Chile",
+   "descripcion": "Reinserción social y programas de intervención.",
+   "url": "https://www.gendarmeria.gob.cl"
   },
   {
-   "nombre": "Ministerio de Relaciones Exteriores",
-   "descripcion": "Tratados y cooperación internacional del Estado de Chile.",
-   "url": "https://www.minrel.gob.cl"
+   "nombre": "Defensoría de la Niñez",
+   "descripcion": "Derechos de niños, niñas y adolescentes y declaración en juicio.",
+   "url": "https://www.defensorianinez.cl"
   }
  ]
 }

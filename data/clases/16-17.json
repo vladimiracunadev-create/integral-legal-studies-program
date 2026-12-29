@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"flujo","titulo":"Del examen al juicio de cuentas","alt":"Seis pasos","pasos":[{"t":"Rendición comprobada"},{"t":"Examen"},{"t":"Reparo u observación"},{"t":"Juicio en primera instancia"},{"t":"Segunda instancia"},{"t":"Revisión en casos fijados"}]},
+{"tipo":"comparacion","titulo":"Reparo y observación","alt":"Dos resultados del examen","columnas":[{"t":"Reparo","items":["Falta de requisito o norma","Inicia juicio"]},{"t":"Observación","items":["Deficiencia no reparable","Se hace presente"]}]},
+{"tipo":"jerarquia","titulo":"Quién juzga","alt":"Instancias","niveles":[{"t":"Revisión ante tribunal de segunda instancia"},{"t":"Segunda instancia: Contralor y dos abogados"},{"t":"Primera instancia: Subcontralor"},{"t":"Examen de cuentas"}]},
+{"tipo":"mapa","titulo":"Qué se comprueba","alt":"Objeto del examen","centro":"Examen","detalle":"art. 95","ramas":[{"t":"Legalidad del ingreso"},{"t":"Legalidad del gasto"},{"t":"Veracidad y fidelidad"},{"t":"Autenticidad y cálculo"}]}
+]}

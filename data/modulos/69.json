@@ -1,85 +1,90 @@
 {
- "de_que_trata": "Este módulo trata de los casos entre particulares que tocan más de un país: un contrato firmado en el extranjero, una familia con miembros en dos Estados, una sentencia dictada fuera que se quiere cumplir en Chile. Se llama derecho internacional privado y su pregunta central es doble: qué tribunal es competente y qué ley debe aplicarse.\n\nSe parte por el objeto y método de la materia, los conflictos de leyes y los puntos de conexión, que son los hilos que unen un caso con un país, como el domicilio o el lugar del contrato. Se estudia el Código de Bustamante y su aplicación en Chile, la jurisdicción internacional de los tribunales chilenos y la prueba del derecho extranjero. Enseguida se abordan las herramientas de cooperación: exhortos y cartas rogatorias, notificaciones y obtención de pruebas en el extranjero, el Convenio de La Haya, la apostilla y la legalización de documentos, y la traducción oficial.\n\nLa parte aplicada incluye el reconocimiento y ejecución de sentencias extranjeras (exequátur), la insolvencia transfronteriza, los contratos internacionales con sus cláusulas de ley y jurisdicción, la familia con elemento extranjero (sustracción de menores, alimentos, adopción, matrimonio), la transferencia internacional de datos y la litispendencia entre países. Termina con una guía de decisión para resolver, paso a paso, jurisdicción y ley aplicable.",
- "por_que_aqui": "Viene justo después del derecho internacional público, que trata las relaciones entre Estados; aquí se estudian las relaciones entre personas con elementos extranjeros. Se apoya en lo aprendido sobre tratados y su rango en el ordenamiento chileno, porque muchas reglas de cooperación judicial vienen de convenios internacionales.\n\nDa por sabidas las nociones de competencia judicial, de proceso civil y de contrato y familia del Derecho privado. No exige dominar idiomas, aunque ayuda saber que el derecho extranjero se prueba y que los documentos pueden requerir traducción oficial.\n\nHabilita el módulo de comercio, inversión y arbitraje internacional, que usa la ley aplicable y el reconocimiento de laudos, y el módulo de práctica sobre prueba, donde reaparecen la prueba en el extranjero y la apostilla. Se estudia ahora porque su guía de decisión sirve como método para casos mixtos de cualquier rama.",
- "antes_de_empezar": "Conviene recordar qué es un contrato, qué significa que un tribunal sea competente y cómo se notifica una demanda. No se necesita conocer otro sistema jurídico; el módulo explica cómo se prueba y se aplica el derecho extranjero.\n\nHábito clave: ante cada caso con elemento extranjero, escribe primero los hechos y sus conexiones con cada país, y recién después pregunta por tribunal y ley. Es la guía de decisión que se enseña en la clase final.\n\nOtro hábito: verificar para cada país si es parte del convenio que se invoca. Cuando una clase use un convenio, su vigencia para Chile y para el otro Estado se verifica en la fuente oficial al desarrollarla, con fecha de consulta.",
+ "de_que_trata": "Este módulo es el mapa general del Derecho entre Estados. Responde preguntas básicas: quién puede obligarse en el plano internacional, de dónde salen las reglas y qué ocurre cuando un Estado incumple. Se parte por el concepto y la evolución del derecho internacional público, sus fuentes (tratado, costumbre y principios generales), la jerarquía de normas y las normas imperativas que ningún acuerdo puede desplazar.\n\nLa segunda parte se centra en los tratados, que son el instrumento más usado. Se explica la Convención de Viena sobre el Derecho de los Tratados, cómo se celebran, se reservan, entran en vigor, se interpretan y terminan, y qué lugar ocupan las fuentes no vinculantes o soft law. Para Chile se estudia el procedimiento de aprobación y ratificación y el rango del tratado dentro del ordenamiento interno. Se agregan la responsabilidad internacional del Estado, las inmunidades de jurisdicción y de ejecución, la solución pacífica de controversias y el papel de la Corte Internacional de Justicia.\n\nLa tercera parte recorre espacios y temas especiales: territorio, mar y espacios internacionales, derecho del mar con sus zonas y delimitaciones, medio ambiente y cambio climático, Antártica y polos, integración regional (Mercosur, Alianza del Pacífico y UNASUR, cuya situación vigente se verifica en la fuente oficial) y organismos internacionales y su funcionariado. Cierra con la práctica de audiencias orales ante tribunales internacionales. Es una materia amplia; el módulo la ordena para que cada pieza tenga su lugar y su fuente oficial.",
+ "por_que_aqui": "Este módulo viene después de los dos de derechos humanos, que ya mostraron el funcionamiento de tratados y órganos internacionales en un campo concreto. Aquí se vuelve al tronco común: las reglas generales que sostienen todos esos sistemas. Es como pasar de estudiar dos edificios a estudiar los cimientos que comparten.\n\nDa por sabidos los conceptos de norma, jerarquía y Estado del Derecho constitucional, y la idea de responsabilidad del Derecho civil. No exige conocimientos previos de relaciones internacionales. Habilita los módulos siguientes del bloque: el derecho internacional privado, que se ocupa de casos entre particulares con elementos extranjeros, el derecho penal internacional y el comercio y la inversión internacionales, que usan la teoría de los tratados y de la responsabilidad del Estado.\n\nTambién conecta con el módulo de pesca y recursos del mar del bloque de materias especiales, que retoma el derecho del mar visto aquí, y con el de emergencias y catástrofes, donde reaparece el cambio climático.",
+ "antes_de_empezar": "Es útil saber cómo se aprueba una ley en Chile y qué hace un Presidente de la República en materia de relaciones exteriores, pero el módulo lo recuerda. No hace falta manejar idiomas extranjeros, aunque los textos originales de muchos tratados están en inglés y en francés; se trabajará con traducciones oficiales cuando existan.\n\nHábitos de estudio propios: distinguir siempre entre un tratado vigente para Chile y uno solo firmado o aprobado por otros Estados; anotar para cada tratado la fecha de vigencia y la fecha de consulta; y no confundir una resolución de un organismo internacional, que a menudo es soft law, con una obligación jurídica.\n\nCuando una clase mencione plazos, mayorías o procedimientos internos de aprobación, se verifica en la fuente oficial al desarrollarla. No se cita ningún artículo desde la memoria.",
  "conceptos_clave": [
   {
-   "titulo": "Punto de conexión",
-   "texto": "Es el dato que vincula un caso con un país, como el domicilio, el lugar de celebración del contrato o la nacionalidad. Es como el hilo que indica de qué ovillo tirar para saber qué ley aplicar."
+   "titulo": "Fuentes del derecho internacional",
+   "texto": "Son el tratado, la costumbre y los principios generales. Un tratado es como un contrato entre Estados; la costumbre es una práctica repetida que los Estados sienten como obligatoria; los principios generales rellenan vacíos."
   },
   {
-   "titulo": "Exequátur",
-   "texto": "Es el procedimiento para que una sentencia extranjera tenga efectos en Chile. El tribunal chileno no vuelve a juzgar el fondo, revisa requisitos legales, como el respeto del debido proceso y el orden público, que se verifican en la fuente oficial al desarrollar la clase."
+   "titulo": "Norma imperativa",
+   "texto": "Es una regla tan básica que ningún tratado puede pasarla por encima. Ejemplo FICTICIO: dos Estados firman un acuerdo para permitir esclavitud; ese pacto sería inválido por chocar con una norma imperativa."
   },
   {
-   "titulo": "Apostilla",
-   "texto": "Es un sello simplificado que certifica un documento público para usarlo en otro país parte del convenio. Reemplaza la cadena larga de legalizaciones."
+   "titulo": "Reserva a un tratado",
+   "texto": "Es una declaración con la que un Estado excluye o modifica el efecto de una parte del tratado para sí. Permite sumarse sin aceptar todo, pero tiene límites."
   },
   {
-   "titulo": "Litispendencia internacional",
-   "texto": "Ocurre cuando el mismo conflicto se está juzgando en dos países a la vez. Ejemplo FICTICIO: una pareja tramita el mismo divorcio en Chile y en otro país; hay que decidir cuál tribunal sigue."
+   "titulo": "Responsabilidad internacional del Estado",
+   "texto": "Cuando un Estado incumple una obligación internacional, debe cesar y reparar. Es la versión entre Estados de la responsabilidad civil."
   },
   {
-   "titulo": "Orden público internacional",
-   "texto": "Es el límite que impide aplicar una ley extranjera o reconocer una sentencia si choca con principios básicos del país. Es la válvula de seguridad del sistema."
+   "titulo": "Inmunidad de jurisdicción",
+   "texto": "Un Estado extranjero no puede ser juzgado sin más ante tribunales de otro Estado; hay excepciones. Se distingue de la inmunidad de ejecución, que protege sus bienes."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Aplicar siempre la ley chilena por estar en un tribunal chileno.",
-   "correccion": "Las normas de conflicto pueden mandar aplicar ley extranjera; se prueba su contenido."
+   "error": "Tratar todo documento de la ONU como norma obligatoria.",
+   "correccion": "Muchas resoluciones son soft law: orientan pero no obligan por sí mismas."
   },
   {
-   "error": "Confundir competencia del tribunal con ley aplicable.",
-   "correccion": "Son dos preguntas separadas: qué juez resuelve y con qué ley."
+   "error": "Pensar que firmar un tratado es lo mismo que quedar obligado.",
+   "correccion": "La firma, la aprobación interna y la ratificación o adhesión son pasos distintos, y la entrada en vigor tiene su propia regla."
   },
   {
-   "error": "Pedir exequátur esperando que se revise el fondo del caso.",
-   "correccion": "No se rejuzga el fondo; se controlan los requisitos que fija la ley (se verifican en la fuente oficial al desarrollar la clase)."
+   "error": "Suponer que el rango de un tratado en Chile es igual para todos.",
+   "correccion": "El rango interno depende de la materia y de la interpretación; se verifica en la fuente al desarrollar la clase."
   },
   {
-   "error": "Usar un documento extranjero sin apostilla o traducción cuando se exigen.",
-   "correccion": "Se verifica si el país es parte del convenio y si hace falta traducción oficial."
+   "error": "Confundir inmunidad de jurisdicción con impunidad.",
+   "correccion": "Es una regla de respeto entre Estados con excepciones y mecanismos alternativos de reclamo."
   },
   {
-   "error": "Dar por válida cualquier cláusula de jurisdicción en un contrato internacional.",
-   "correccion": "Las cláusulas tienen límites; la clase explica cuándo se respetan y cuándo no."
+   "error": "Creer que la Corte Internacional de Justicia puede juzgar a cualquier Estado sin su consentimiento.",
+   "correccion": "Su competencia se basa en el consentimiento de los Estados; hay distintas formas de otorgarlo."
   },
   {
-   "error": "Olvidar el interés del niño en la sustracción internacional de menores.",
-   "correccion": "El principio rector es la protección del menor y su pronta restitución con las excepciones previstas."
+   "error": "Mezclar las zonas marítimas.",
+   "correccion": "Mar territorial, zona económica exclusiva y alta mar tienen reglas distintas; la clase las ordena con un esquema."
   }
  ],
  "al_terminar": [
-  "distinguirás las preguntas de jurisdicción y de ley aplicable en un caso con elemento extranjero",
-  "identificarás puntos de conexión y los usarás para elegir ley",
-  "explicarás cómo se prueba el derecho extranjero ante un tribunal chileno",
-  "describirás el camino de un exhorto o carta rogatoria y de la obtención de pruebas en el extranjero",
-  "explicarás qué revisa un tribunal chileno en un exequátur",
-  "prepararás la documentación con apostilla y traducción oficial cuando corresponda",
-  "seguirás una guía de decisión paso a paso para un caso mixto"
+  "distinguirás tratado, costumbre, principios generales y soft law, y sabrás qué fuerza tiene cada uno",
+  "explicarás el ciclo de vida de un tratado, desde su celebración hasta su terminación",
+  "describirás cómo se aprueba y se ratifica un tratado en Chile y qué lugar ocupa en el ordenamiento",
+  "explicarás cuándo un Estado es responsable internacionalmente y qué debe hacer",
+  "diferenciarás los medios pacíficos de solución de controversias y el papel de la Corte Internacional de Justicia",
+  "ubicarás las zonas del mar y los espacios internacionales en un mapa",
+  "reconocerás la estructura de las audiencias orales ante tribunales internacionales"
  ],
- "como_estudiar": "Parte por la guía de decisión de la clase 'Guía de decisión: jurisdicción y ley aplicable' como esquema y vuelve a ella en cada clase. Estudia primero la teoría de conflictos, luego la cooperación (exhortos, pruebas, apostilla), después reconocimiento de sentencias, y por último los contratos, la familia y la insolvencia.\n\nPara cada bloque crea una situación FICTICIA con dos países y resuélvela con los pasos de la guía. En el laboratorio adversarial pide a una IA que indique la ley aplicable a un contrato y compárala con el método del módulo; busca el error. En la evaluación aplicada se resuelve un caso de exequátur con familia. Al final, lista los convenios que debes verificar por vigencia y por países parte.",
+ "como_estudiar": "Estudia el módulo como una escalera. Primer peldaño: fuentes y sujetos. Segundo: tratados, con un esquema del ciclo de vida. Tercero: responsabilidad, inmunidades y controversias. Cuarto: espacios, mar, medio ambiente y polos. Quinto: organizaciones y práctica de audiencias.\n\nPara cada peldaño prepara un cuadro de una página. Con el derecho del mar, dibuja un mapa propio de las zonas y explica en voz alta qué puede hacer un Estado costero en cada una. En el laboratorio adversarial revisa una respuesta de IA sobre un tratado y comprueba su texto y su estado de vigencia en la fuente oficial. En la evaluación aplicada se resuelve un caso FICTICIO de controversia entre dos Estados sobre un recurso del mar. Al cerrar, anota los tratados que debes revisar por vigencia.",
  "fuentes": [
   {
-   "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Texto de la normativa interna y de los tratados vigentes",
-   "url": "https://www.bcn.cl"
-  },
-  {
-   "nombre": "Poder Judicial",
-   "descripcion": "Tribunales competentes y procedimiento de exequátur",
-   "url": "https://www.pjud.cl"
+   "nombre": "Naciones Unidas: Corte Internacional de Justicia",
+   "descripcion": "Competencia, procedimiento y decisiones",
+   "url": "https://www.icj-cij.org"
   },
   {
    "nombre": "Ministerio de Relaciones Exteriores",
-   "descripcion": "Autoridad central y apostilla",
+   "descripcion": "Tratados de Chile y práctica de la Cancillería",
    "url": "https://www.minrel.gob.cl"
   },
   {
-   "nombre": "Ministerio de Justicia y Derechos Humanos",
-   "descripcion": "Cooperación judicial internacional",
-   "url": "https://www.minjusticia.gob.cl"
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Texto de la Constitución y procedimiento de aprobación de tratados",
+   "url": "https://www.bcn.cl"
+  },
+  {
+   "nombre": "Organización Mundial del Comercio",
+   "descripcion": "Ejemplo de organismo internacional especializado",
+   "url": "https://www.wto.org"
+  },
+  {
+   "nombre": "Comisión de las Naciones Unidas para el Derecho Mercantil Internacional",
+   "descripcion": "Textos modelo y cooperación jurídica",
+   "url": "https://uncitral.un.org"
   }
  ]
 }

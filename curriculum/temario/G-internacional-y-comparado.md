@@ -3,9 +3,9 @@
 
 # Bloque G · Internacional y comparado
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -15,9 +15,9 @@
 <!-- cabecera:fin -->
 > Sistemas internacionales de protección de derechos, derecho de los tratados, cooperación, justicia penal internacional, comercio y comparación de tradiciones jurídicas, con Chile como punto de referencia.
 
-## 66 · Derechos humanos: sistema universal
+## 67 · Derechos humanos: sistema universal
 Objetivo: comprender los órganos y mecanismos de la Organización de las Naciones Unidas y su efecto en el ordenamiento chileno.
-Prerrequisitos: 01, 02, 09
+Prerrequisitos: 01, 02, 10
 - Concepto y fundamentos de los derechos humanos
 - Origen histórico y la Declaración Universal de Derechos Humanos
 - Pacto Internacional de Derechos Civiles y Políticos
@@ -35,9 +35,9 @@ Prerrequisitos: 01, 02, 09
 - Litigación estratégica de derechos humanos y causas de interés público
 - Tribunal Europeo de Derechos Humanos y otros sistemas regionales: procedimiento y audiencias
 
-## 67 · Derechos humanos: sistema interamericano
+## 68 · Derechos humanos: sistema interamericano
 Objetivo: dominar el funcionamiento de la Comisión y la Corte Interamericanas y el cumplimiento de sus decisiones en Chile.
-Prerrequisitos: 66, 09, 10
+Prerrequisitos: 67, 10, 11
 - Organización de los Estados Americanos y su sistema de protección
 - Declaración Americana de los Derechos y Deberes del Hombre
 - Convención Americana sobre Derechos Humanos: estructura y derechos
@@ -55,9 +55,9 @@ Prerrequisitos: 66, 09, 10
 - Derecho a un medio ambiente sano y emergencia climática en el sistema interamericano
 - Audiencias ante la Comisión y la Corte Interamericanas: preparación y alegato
 
-## 68 · Derecho internacional público y tratados
+## 69 · Derecho internacional público y tratados
 Objetivo: aplicar las fuentes, sujetos y reglas del derecho internacional y el régimen de tratados en el contexto chileno.
-Prerrequisitos: 01, 02, 09, 66
+Prerrequisitos: 01, 02, 10, 67
 - Concepto y evolución del derecho internacional público
 - Fuentes: tratado, costumbre y principios generales
 - Jerarquía de normas y normas imperativas de derecho internacional
@@ -81,9 +81,9 @@ Prerrequisitos: 01, 02, 09, 66
 - Organismos internacionales especializados y funcionariado internacional
 - Audiencias orales ante tribunales internacionales: fase escrita y fase oral
 
-## 69 · Derecho internacional privado y cooperación judicial
+## 70 · Derecho internacional privado y cooperación judicial
 Objetivo: resolver conflictos de leyes y de jurisdicción y operar los mecanismos de cooperación judicial desde Chile.
-Prerrequisitos: 03, 05, 68
+Prerrequisitos: 04, 06, 69
 - Objeto y método del derecho internacional privado
 - Conflictos de leyes y puntos de conexión
 - Código de Bustamante y su aplicación en Chile
@@ -105,9 +105,9 @@ Prerrequisitos: 03, 05, 68
 - Valor probatorio de los instrumentos otorgados en el extranjero y su traducción en Chile
 - Traducción oficial e intérpretes en documentos y actuaciones con elemento extranjero
 
-## 70 · Derecho penal internacional y derecho humanitario
+## 71 · Derecho penal internacional y derecho humanitario
 Objetivo: comprender los crímenes internacionales, la jurisdicción de la Corte Penal Internacional y las reglas del derecho humanitario.
-Prerrequisitos: 66, 68, 06
+Prerrequisitos: 67, 69, 07
 - Origen del derecho penal internacional y tribunales ad hoc
 - Estatuto de Roma y la Corte Penal Internacional
 - Genocidio y crímenes de lesa humanidad
@@ -128,9 +128,9 @@ Prerrequisitos: 66, 68, 06
 - Concurrencia de jurisdicciones penales entre Estados: ne bis in idem transnacional y cesión de jurisdicción
 - Caso práctico FICTICIO: admisibilidad ante la Corte Penal Internacional y persecución en Chile (complementariedad)
 
-## 71 · Comercio internacional, inversión y arbitraje internacional
+## 72 · Comercio internacional, inversión y arbitraje internacional
 Objetivo: analizar el marco jurídico del comercio, la inversión extranjera y los métodos de solución de controversias transnacionales.
-Prerrequisitos: 68, 69, 07
+Prerrequisitos: 69, 70, 08
 - Organización Mundial del Comercio y sus acuerdos
 - Tratados de libre comercio de Chile: panorama general
 - Aranceles, origen de las mercancías y aduanas
@@ -148,9 +148,9 @@ Prerrequisitos: 68, 69, 07
 - Arbitraje nacional e internacional: instituciones, reglas y comparación
 - Zonas francas y otros regímenes aduaneros especiales: beneficios, control y deberes de los usuarios
 
-## 72 · Derecho comparado: civil law y common law
+## 73 · Derecho comparado: civil law y common law
 Objetivo: comparar tradiciones jurídicas y usar el derecho extranjero como herramienta crítica, sin aplicarlo automáticamente.
-Prerrequisitos: 01, 02, 03
+Prerrequisitos: 01, 02, 04
 - Objeto y método del derecho comparado
 - Familias jurídicas y sus clasificaciones
 - Sistemas religiosos, consuetudinarios y mixtos en perspectiva comparada

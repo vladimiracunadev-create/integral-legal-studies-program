@@ -1,90 +1,89 @@
 {
- "de_que_trata": "Este módulo estudia el vínculo entre quien debe algo y quien puede exigirlo. Es una de las materias más importantes del Derecho civil, porque la mayoría de los conflictos privados se reduce a una obligación no cumplida. Comienza con el concepto y los elementos de la obligación, sus fuentes (contrato, cuasicontrato, delito, cuasidelito y ley) y las clasificaciones principales.\n\nRecorre luego las modalidades: obligaciones de especie y de género, solidarias, alternativas y facultativas, con condición, plazo y modo. Después se estudia cómo se prueban las obligaciones y cómo se extinguen: pago, dación en pago, novación, compensación, remisión, prescripción y pérdida de la cosa debida, entre otras.\n\nLa parte final se centra en el incumplimiento: cumplimiento forzado, derechos del acreedor, indemnización de perjuicios, y las garantías y prelación de créditos que protegen al acreedor. Incluye clases sobre cuasicontratos y enriquecimiento sin causa. Le sirve a quien debe pagar, a quien debe cobrar y a quien quiere analizar la situación de cualquiera de ellos.",
- "por_que_aqui": "Requiere Personas y bienes (quién obliga y qué se debe) y Acto jurídico (la fuente más común de obligaciones). Sin ellos no se puede entender por qué una obligación nace válida o se extingue.\n\nEs el pilar de los módulos siguientes: Contratos civiles aplica las reglas generales a cada contrato; Responsabilidad civil trata de la obligación de indemnizar; Derechos reales y Sucesiones usan nociones de obligaciones; y los módulos procesales de ejecución parten de cómo el acreedor hace valer su crédito. Por eso está en el centro del bloque de Derecho privado.",
- "antes_de_empezar": "No necesitas haber celebrado contratos. Piensa en obligaciones cotidianas: devolver un préstamo, entregar una mercancía, pagar un servicio. En cada una pregúntate quién es el acreedor, quién el deudor y qué se debe.\n\nCuida el vocabulario: «cumplir», «extinguir» y «incumplir» tienen significados técnicos. Los ejemplos son FICTICIOS y las referencias a normas se verifican en fuente oficial con fecha de consulta; el módulo explica la lógica, no reproduce artículos.",
+ "de_que_trata": "Este módulo estudia la unidad de construcción del Derecho privado: el acto jurídico. Es la manifestación de voluntad dirigida a producir efectos jurídicos, como firmar un contrato, otorgar un testamento o aceptar una herencia. Parte con el hecho jurídico y el acto jurídico, y con su clasificación (unilateral y bilateral, gratuito y oneroso, entre otras).\n\nLuego se recorren los requisitos de existencia y de validez: voluntad, objeto, causa, capacidad y, cuando corresponde, formalidades. Una parte extensa se dedica a los vicios del consentimiento (error, fuerza y dolo), a las solemnidades y a la representación, es decir, actuar en nombre de otro.\n\nLa parte final explica qué ocurre cuando falla algo: nulidad, inoponibilidad y otras sanciones de ineficacia, y cierra con los principios generales que gobiernan los actos jurídicos. Es un módulo de teoría con mucha práctica: casi todo contrato o negocio se analiza con estas piezas.",
+ "por_que_aqui": "Depende de Personas y bienes: se necesita saber quién puede celebrar un acto y qué cosas pueden ser su objeto. Apoya también lo visto en Introducción al Derecho sobre norma y relación jurídica.\n\nHabilita Obligaciones, Contratos civiles y Responsabilidad civil, porque cada contrato es un acto jurídico y su validez se examina con estas reglas. También se vincula con Familia, Sucesiones y Derecho notarial, donde las solemnidades son centrales. Por eso es el segundo módulo del bloque de Derecho privado.",
+ "antes_de_empezar": "No requiere conocimientos previos de contratos. Sí conviene tener a mano ejemplos de la vida diaria: comprar algo, arrendar, firmar una autorización. Practica separar el acto (la voluntad manifestada) de su consecuencia (el efecto jurídico).\n\nPresta atención a las palabras exactas: «existencia» y «validez» no son lo mismo, y de esa diferencia depende todo el módulo. Las referencias a normas se verifican en la fuente oficial vigente, y los ejemplos son siempre FICTICIOS.",
  "conceptos_clave": [
   {
-   "titulo": "Obligación",
-   "texto": "Es un vínculo jurídico por el que una persona debe dar, hacer o no hacer algo a favor de otra. Como una deuda entre vecinos FICTICIOS: uno debe devolver una herramienta, el otro puede exigirla."
+   "titulo": "Requisitos de existencia y de validez",
+   "texto": "La existencia es lo mínimo para que el acto exista (voluntad, objeto, causa, y a veces solemnidades). La validez exige que esos elementos estén sanos. Como una casa FICTICIA: puede existir una construcción mal hecha y no ser habitable."
   },
   {
-   "titulo": "Modalidades",
-   "texto": "Condición, plazo y modo modifican cuándo y cómo nace o se exige una obligación. Una compra con precio a un mes es un ejemplo de plazo."
+   "titulo": "Vicios del consentimiento",
+   "texto": "Son defectos de la voluntad: error, fuerza y dolo. La voluntad existe, pero está afectada, y por eso el acto puede anularse."
   },
   {
-   "titulo": "Modos de extinguir",
-   "texto": "Son las formas en que termina una obligación: pagarla, reemplazarla, compensarla, perdonarla, que se pierda la cosa o que prescriba. Cada una exige condiciones propias."
+   "titulo": "Solemnidades",
+   "texto": "Son formalidades exigidas por la ley para ciertos actos, sin las cuales el acto no existe o es nulo. Como firmar ante un funcionario o escriturar."
   },
   {
-   "titulo": "Incumplimiento e indemnización",
-   "texto": "Si el deudor no cumple, el acreedor puede exigir el cumplimiento o la reparación del daño. La indemnización exige acreditar el incumplimiento, el perjuicio y la relación entre ambos."
+   "titulo": "Representación",
+   "texto": "Es actuar en nombre de otro de modo que los efectos recaigan en el representado. Puede ser legal (por ley), voluntaria (por mandato) o judicial."
   },
   {
-   "titulo": "Garantías y prelación de créditos",
-   "texto": "Son medios para asegurar el pago y reglas que ordenan quién cobra primero si el patrimonio del deudor no alcanza para todos."
+   "titulo": "Ineficacia",
+   "texto": "Es el género de situaciones en que un acto no produce sus efectos: nulidad, inoponibilidad, resolución y otras. Cada una se diferencia por su causa y su remedio."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Pensar que toda obligación nace de un contrato",
-   "correccion": "También nacen de cuasicontratos, delitos, cuasidelitos y la ley."
+   "error": "Confundir nulidad con inexistencia",
+   "correccion": "Son sanciones distintas, con requisitos y efectos propios."
   },
   {
-   "error": "Confundir pago con cumplimiento forzado",
-   "correccion": "El pago es el cumplimiento voluntario; el forzado se logra con ayuda de los tribunales."
+   "error": "Pensar que cualquier error anula el acto",
+   "correccion": "Solo ciertos errores, con ciertas características, son vicio del consentimiento."
   },
   {
-   "error": "Creer que prescribe cualquier deuda por el solo paso del tiempo",
-   "correccion": "La prescripción debe invocarse y cumplir requisitos."
+   "error": "Creer que el dolo es siempre delito",
+   "correccion": "Como vicio civil tiene un alcance propio, distinto del penal."
   },
   {
-   "error": "Olvidar la prueba",
-   "correccion": "Quien alega una obligación o su extinción debe probarla."
+   "error": "Creer que el representante puede actuar sin límites",
+   "correccion": "El representante actúa dentro de los límites de su poder."
   },
   {
-   "error": "Mezclar solidaridad con garantía",
-   "correccion": "La solidaridad permite exigir toda la deuda a cada deudor; la garantía asegura el pago con otros bienes o personas."
+   "error": "Confundir inoponibilidad con nulidad",
+   "correccion": "El acto inoponible es válido entre las partes, pero no afecta a terceros."
   },
   {
-   "error": "Dar por conocidos plazos y montos",
-   "correccion": "Se verifican en la fuente oficial vigente."
+   "error": "Usar un ejemplo real sin fuente",
+   "correccion": "Los ejemplos del módulo son FICTICIOS; las normas se verifican en fuente oficial."
   }
  ],
  "al_terminar": [
-  "Explicarás el concepto y los elementos de una obligación.",
-  "Distinguirás obligaciones de especie y de género, solidarias, alternativas y facultativas.",
-  "Identificarás los modos de extinguir obligaciones en un caso ficticio.",
-  "Explicarás cómo se prueban las obligaciones y su extinción.",
-  "Describirás los derechos del acreedor frente al incumplimiento.",
-  "Entenderás la indemnización de perjuicios, las garantías y la prelación de créditos.",
-  "Reconocerás cuasicontratos y el enriquecimiento sin causa."
+  "Explicarás qué es un acto jurídico y lo diferenciarás de un hecho jurídico.",
+  "Aplicarás los requisitos de existencia y de validez a un caso ficticio.",
+  "Reconocerás error, fuerza y dolo y sus consecuencias.",
+  "Distinguirás solemnidades y formalidades.",
+  "Explicarás cómo funciona la representación.",
+  "Compararás nulidad, inoponibilidad y otras sanciones de ineficacia."
  ],
- "como_estudiar": "Primero domina el lenguaje con un mapa conceptual: fuentes, clasificaciones, modalidades, efectos y extinción. Luego trabaja con una obligación ficticia sencilla (un préstamo de una herramienta) y haz que atraviese todas las situaciones del módulo: que se pierda, que se pague, que se incumpla, que haya varios deudores.\n\nDedica una sesión a la prelación de créditos con un ejercicio FICTICIO: un deudor con cinco acreedores y bienes insuficientes. Usa el laboratorio para repetir los casos y la evaluación de cierre para comprobar que clasificas bien. Consulta la norma vigente en la fuente oficial con fecha de consulta antes de afirmar un plazo o requisito.",
+ "como_estudiar": "Arma una tabla con una fila por requisito y tres columnas: qué es, qué pasa si falta y un ejemplo FICTICIO. Luego resuelve ejercicios cortos: «Un contrato firmado bajo amenaza, ¿es válido?», «Un acto sin la solemnidad exigida, ¿existe?». Para cada uno, explica la sanción y por qué.\n\nDedica una sesión a las sanciones de ineficacia con un diagrama de decisión: ¿falta un requisito? ¿hay vicio? ¿hay terceros afectados? Usa el laboratorio para casos guiados y la evaluación de cierre para comprobar que distingues cada sanción. Verifica las normas en fuente oficial con fecha de consulta.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
-   "descripcion": "Código Civil y reglas de obligaciones con texto actualizado.",
+   "descripcion": "Código Civil y reglas sobre actos jurídicos con texto actualizado.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Tribunales civiles y sentencias sobre cumplimiento e indemnización.",
+   "descripcion": "Aplicación judicial de nulidad y vicios del consentimiento.",
    "url": "https://www.pjud.cl"
   },
   {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Políticas del sector justicia; las formalidades de los actos se consultan en Ley Chile.",
+   "url": "https://www.minjusticia.gob.cl"
+  },
+  {
    "nombre": "Diario Oficial",
-   "descripcion": "Publicación oficial de reformas.",
+   "descripcion": "Publicación oficial de cambios normativos.",
    "url": "https://www.diariooficial.interior.gob.cl"
   },
   {
-   "nombre": "Servicio Nacional del Consumidor",
-   "descripcion": "Derechos del consumidor y reclamos, que ilustran obligaciones en relaciones de consumo.",
-   "url": "https://www.sernac.cl"
-  },
-  {
-   "nombre": "Ministerio de Justicia y Derechos Humanos",
-   "descripcion": "Políticas del sector justicia; la regulación civil se consulta en Ley Chile.",
-   "url": "https://www.minjusticia.gob.cl"
+   "nombre": "Servicio de Registro Civil e Identificación",
+   "descripcion": "Registros relacionados con ciertos actos solemnes.",
+   "url": "https://www.registrocivil.cl"
   }
  ]
 }

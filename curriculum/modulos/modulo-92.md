@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 92 · Sociología jurídica y ciencias sociales del Derecho
+# Módulo 92 · Análisis económico del Derecho y políticas públicas
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,137 +16,140 @@
 
 ![Módulo 92](../../assets/modulos/modulo-92.svg)
 
-**Bloque I · Materias especiales y transversales** · 14 clases (11 de contenido y 3 de cierre) · Clases 92-01–92-14 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 15 clases (12 de contenido y 3 de cierre) · Clases 92-01–92-15 · Jurisdicción principal: Chile
 
 [← Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 93 →](modulo-93.md)
 
 ## 🎯 Objetivo
 
-comprender el Derecho como fenómeno social y aplicar métodos empíricos a su estudio.
+usar herramientas económicas para evaluar normas, diseñar políticas y reconocer los límites del análisis.
 
 ## 📖 De qué trata
 
-Este módulo observa el Derecho desde la sociedad. Presenta a los autores clásicos de la sociología jurídica, la brecha entre ley y práctica, el control social, el acceso a la justicia y la cultura jurídica. Luego revisa las profesiones jurídicas, los movimientos sociales y el uso estratégico del Derecho, y enseña métodos para investigar: encuestas, entrevistas, trabajo de campo y estudio cuantitativo de sentencias. Sirve para estudiar cómo funciona el Derecho en la realidad.
+Este módulo presenta la economía como herramienta para analizar normas. Explica ideas básicas como eficiencia, costos de transacción, incentivos, externalidades y derechos de propiedad, y las aplica a contratos, responsabilidad civil y delito. Luego enseña a hacer análisis costo-beneficio, evaluar regulaciones y diseñar políticas públicas, y termina con las críticas y los límites éticos. Sirve para argumentar con datos y comprender el efecto de las normas.
 
-Este módulo mira el Derecho como un hecho social. Parte por los clásicos de la sociología jurídica y por una pregunta: ¿se cumple realmente lo que dice la norma? Estudia la eficacia social de la norma y la brecha entre ley y práctica, el control social, el conflicto y el Derecho, el acceso a la justicia y sus barreras, y la cultura jurídica interna y externa.
+Este módulo enseña a pensar las normas con herramientas de la economía. No sustituye al Derecho, pero ayuda a responder una pregunta práctica: ¿qué conductas provocará esta regla y a qué costo? Parte por los fundamentos del análisis económico del Derecho y por los criterios de eficiencia, el óptimo de Pareto y el criterio de Kaldor-Hicks.
 
-Luego examina a las profesiones jurídicas desde la sociología, los movimientos sociales y el uso estratégico del Derecho. Se explican métodos de investigación empírica: cualitativos, encuestas, entrevistas y trabajo de campo en tribunales, y la jurimetría o estudio cuantitativo de la jurisprudencia. Cierra con una clase sobre captura del Estado y clientelismo.
+Se estudian después los conceptos centrales: costos de transacción y teorema de Coase, incentivos, riesgo moral y selección adversa, externalidades y bienes públicos, y derechos de propiedad y su asignación. Se aplican al contrato y a la responsabilidad civil, y al delito y la disuasión. La parte final trata de herramientas de política pública: análisis costo-beneficio, evaluación de impacto regulatorio y mejora regulatoria, y diseño de políticas públicas y litigio estratégico.
 
-El módulo enseña a no creer que una norma funciona solo porque existe. Una ley puede ser clara y no aplicarse por falta de recursos, desconfianza o costumbre. Con ejemplos FICTICIOS se aprende a diseñar una pequeña investigación, a formular preguntas y a leer críticamente un estudio. Quien lo termina entiende mejor por qué las personas acuden, o no, a los tribunales, y cómo se puede medir el funcionamiento real de la justicia.
+El módulo termina con una clase sobre límites éticos y críticas, porque la eficiencia no es el único valor del Derecho. Se usan ejemplos FICTICIOS con números sencillos y ningún dato real. Quien lo estudia aprende a leer una norma con ojos de diseñador: qué problema quiere resolver, qué incentivos crea y qué efectos no previstos puede tener.
 
 ![Recorrido de las clases del módulo 92](../../assets/modulos/modulo-92-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo sigue al de análisis económico del Derecho, y ambos se complementan: uno asume que las personas responden a incentivos, el otro observa cómo se comportan en realidad. Retoma lo visto en administración de tribunales y en profesiones jurídicas, porque las estadísticas judiciales y los roles profesionales son su materia prima.
+Este módulo viene después de pesca y recursos del mar, que ofrece buenos ejemplos de bienes comunes y de incentivos, y antes de sociología jurídica, con la que dialoga: una mira costos y beneficios, la otra mira prácticas sociales reales. Retoma los módulos de contratos, responsabilidad civil y derecho penal.
 
-Da por sabidos los conceptos de norma, proceso y acceso a la justicia. No exige formación en ciencias sociales.
+Da por sabidos los conceptos básicos de contrato, responsabilidad y sanción. No exige saber economía; se explican los términos con ejemplos.
 
-Habilita el módulo de estadística y razonamiento cuantitativo, con el que comparte métodos, y el de persuasión y comunicación jurídica, porque entender al auditorio y a la sociedad mejora la argumentación. También da base crítica para las clínicas y el litigio de interés público.
+Habilita el módulo de estadística y razonamiento cuantitativo, que da herramientas para medir efectos, y el de persuasión, donde los argumentos económicos se usan ante autoridades. También ayuda a entender el diseño de regulación en los sectores vistos en el bloque anterior.
 
 ## 🧰 Antes de empezar
 
-Conviene tener curiosidad por la diferencia entre lo que dicen las normas y lo que ocurre. No se necesita conocimiento estadístico previo; se explican las ideas básicas. Se trabaja con ejemplos FICTICIOS: una encuesta inventada, una entrevista imaginaria, una tabla de datos simulada.
+Se requiere solo aritmética básica. Los ejemplos usan cifras redondas para ver la lógica, no para predecir. Conviene tener curiosidad por preguntas como: ¿por qué se multa a quien contamina, y cuánto debe ser la multa para que no convenga contaminar?
 
-Hábitos propios: distinguir entre lo que se observa, lo que se interpreta y lo que se desea; registrar cómo se obtuvieron los datos; y desconfiar de conclusiones sin muestra o sin método. Una buena pregunta de investigación es corta y se puede responder con evidencia.
+Hábitos propios: ante cada norma, escribe el problema que resuelve, quién gana, quién pierde y qué cambia en los incentivos. Pregunta siempre qué evidencia hay de que la norma funciona; no basta que suene razonable.
 
-Si se citan datos reales, se verifican en la fuente oficial. La IA no es fuente de datos.
+Si se mencionan normas o políticas chilenas reales, sus datos se verifican en la fuente oficial al desarrollar la clase. Este módulo no presenta cifras oficiales como hechos.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-92-01"></a>
-- **92-01 · Derecho y sociedad: clásicos de la sociología jurídica** — Presenta las ideas de autores clásicos sobre la relación entre Derecho y sociedad. Sirve para tener un marco para leer fenómenos jurídicos.  
+- **92-01 · Fundamentos del análisis económico del Derecho** — Presenta qué estudia esta disciplina y cómo se puede usar para entender normas. Sirve como introducción al método.  
   <sub>[← 91-15](modulo-91.md#clase-91-15) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-02 →](#clase-92-02)</sub>
 <a id="clase-92-02"></a>
-- **92-02 · Eficacia social de la norma y brecha entre ley y práctica** — Explica por qué una norma puede existir y no cumplirse y cómo estudiarlo. Se usan ejemplos FICTICIOS.  
+- **92-02 · Eficiencia, óptimo de Pareto y criterio de Kaldor-Hicks** — Explica estas ideas con ejemplos FICTICIOS sencillos. Sirve para comparar el efecto de dos reglas posibles.  
   <sub>[← 92-01](#clase-92-01) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-03 →](#clase-92-03)</sub>
 <a id="clase-92-03"></a>
-- **92-03 · Control social, conflicto y derecho** — Examina cómo el Derecho organiza el orden social y qué papel tiene en los conflictos. Sirve para pensar más allá de la letra de la norma.  
+- **92-03 · Costos de transacción y teorema de Coase** — Explica por qué cuesta ponerse de acuerdo y cómo las reglas pueden reducir esos costos. Sirve para entender el diseño de muchas normas.  
   <sub>[← 92-02](#clase-92-02) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-04 →](#clase-92-04)</sub>
 <a id="clase-92-04"></a>
-- **92-04 · Acceso a la justicia y barreras sociales** — Identifica obstáculos económicos, geográficos y culturales para acudir a la justicia. Sirve para pensar soluciones desde la práctica.  
+- **92-04 · Incentivos, riesgo moral y selección adversa** — Presenta cómo la información desigual y los incentivos afectan las decisiones. Sirve para ver por qué se regulan seguros, contratos y mercados.  
   <sub>[← 92-03](#clase-92-03) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-05 →](#clase-92-05)</sub>
 <a id="clase-92-05"></a>
-- **92-05 · Cultura jurídica interna y externa** — Distingue la cultura de quienes trabajan en el sistema de la de quienes lo usan. Sirve para explicar diferencias de percepción.  
+- **92-05 · Externalidades y bienes públicos** — Explica cuándo una actividad afecta a terceros y qué hace el Derecho al respecto. Sirve para entender la regulación ambiental y de bienes comunes.  
   <sub>[← 92-04](#clase-92-04) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-06 →](#clase-92-06)</sub>
 <a id="clase-92-06"></a>
-- **92-06 · Sociología de las profesiones jurídicas** — Presenta cómo se organizan las profesiones jurídicas y cómo cambian. Sirve para pensar el propio oficio con mirada crítica.  
+- **92-06 · Derechos de propiedad y su asignación eficiente** — Explica cómo se reparten los derechos sobre bienes y qué efecto tiene en su uso. Sirve para analizar la propiedad desde otro ángulo.  
   <sub>[← 92-05](#clase-92-05) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-07 →](#clase-92-07)</sub>
 <a id="clase-92-07"></a>
-- **92-07 · Movimientos sociales y uso estratégico del Derecho** — Explica cómo los grupos sociales usan el Derecho para lograr cambios. Se evita tomar partido y se analizan estrategias.  
+- **92-07 · Análisis económico de contratos y responsabilidad civil** — Examina cómo se pueden evaluar reglas de contratos y de responsabilidad por sus efectos. Sirve para argumentar sobre qué regla es mejor.  
   <sub>[← 92-06](#clase-92-06) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-08 →](#clase-92-08)</sub>
 <a id="clase-92-08"></a>
-- **92-08 · Métodos cualitativos de investigación jurídica empírica** — Introduce entrevistas, observación y análisis de documentos. Sirve para investigar sin cifras.  
+- **92-08 · Análisis económico del delito y la disuasión** — Presenta cómo se explican las penas como incentivos y cuáles son sus límites. Se contrasta con otras teorías de la pena.  
   <sub>[← 92-07](#clase-92-07) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-09 →](#clase-92-09)</sub>
 <a id="clase-92-09"></a>
-- **92-09 · Encuestas, entrevistas y trabajo de campo en tribunales** — Enseña a diseñar una encuesta o una entrevista y a cuidar la ética y la reserva. Se practica con un ejemplo FICTICIO.  
+- **92-09 · Análisis costo-beneficio de normas y proyectos** — Enseña a comparar costos y beneficios de una norma o proyecto con un método ordenado. Se practica con un caso FICTICIO.  
   <sub>[← 92-08](#clase-92-08) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-10 →](#clase-92-10)</sub>
 <a id="clase-92-10"></a>
-- **92-10 · Jurimetría y estudio cuantitativo de la jurisprudencia** — Explica cómo analizar muchas sentencias con herramientas estadísticas y qué precauciones tomar. Se citan fuentes oficiales.  
+- **92-10 · Evaluación de impacto regulatorio y mejora regulatoria** — Explica cómo se evalúa el efecto de una regulación antes y después de dictarla. Sirve para entender la mejora regulatoria.  
   <sub>[← 92-09](#clase-92-09) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-11 →](#clase-92-11)</sub>
 <a id="clase-92-11"></a>
-- **92-11 · Captura del Estado y clientelismo: enfoques sociológicos** — Presenta cómo el poder económico o político puede condicionar decisiones públicas y cómo se estudia. Se analiza en abstracto, sin casos reales.  
+- **92-11 · Diseño de políticas públicas y litigio estratégico** — Enseña cómo se plantea un problema público, qué opciones hay y cómo litigar para cambiar una práctica. Se practica con ejemplos FICTICIOS.  
   <sub>[← 92-10](#clase-92-10) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-12 →](#clase-92-12)</sub>
 <a id="clase-92-12"></a>
-- **92-12 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **92-12 · Límites éticos y críticas al análisis económico** — Presenta las críticas a este enfoque y los dilemas éticos que plantea. Sirve para usarlo con cuidado y sin dogmatismo.  
   <sub>[← 92-11](#clase-92-11) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-13 →](#clase-92-13)</sub>
 <a id="clase-92-13"></a>
-- **92-13 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **92-13 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 92-12](#clase-92-12) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-14 →](#clase-92-14)</sub>
 <a id="clase-92-14"></a>
-- **92-14 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 92-13](#clase-92-13) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [93-01 →](modulo-93.md#clase-93-01)</sub>
+- **92-14 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 92-13](#clase-92-13) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-15 →](#clase-92-15)</sub>
+<a id="clase-92-15"></a>
+- **92-15 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 92-14](#clase-92-14) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [93-01 →](modulo-93.md#clase-93-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Eficacia social de la norma
+### Costos de transacción
 
-Es el grado en que una norma se cumple en la práctica. Ejemplo FICTICIO: una ley que exige entregar información, pero nadie la solicita por desconocimiento.
+Son los costos de negociar, redactar y vigilar un acuerdo. Si son muy altos, los acuerdos beneficiosos no se hacen; las reglas legales pueden bajarlos.
 
-### Brecha entre ley y práctica
+### Externalidad
 
-Es la distancia entre el texto y lo que ocurre. Se mide y se explica con factores como recursos, cultura y poder.
+Es un efecto de una actividad sobre terceros que no se paga. Ejemplo FICTICIO: una fábrica que contamina un río que usan los vecinos.
 
-### Acceso a la justicia
+### Riesgo moral
 
-Incluye barreras económicas, geográficas, culturales y de información que impiden usar el sistema.
+Es el cambio de conducta de quien se siente cubierto: si un seguro paga todo, hay menos cuidado.
 
-### Cultura jurídica
+### Disuasión
 
-Son las ideas y actitudes sobre el Derecho: interna (de los profesionales) y externa (de la ciudadanía).
+Es el efecto de una sanción que desalienta una conducta por su costo esperado, que depende de la probabilidad de ser sancionado y de la gravedad.
 
-### Jurimetría
+### Criterio de Kaldor-Hicks
 
-Es el estudio cuantitativo de decisiones judiciales para detectar patrones, con cuidado por sus límites y sesgos.
+Una medida es eficiente si quienes ganan podrían compensar a quienes pierden, aunque no lo hagan. Es una herramienta de análisis, con críticas.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Suponer que una ley cumplida en el papel se cumple en la realidad. | Se mide la práctica, no solo el texto. |
-| Generalizar a partir de dos entrevistas. | Se explica el alcance de la muestra y el método. |
-| Confundir correlación con causalidad. | Dos fenómenos pueden ocurrir juntos sin que uno cause al otro. |
-| Pensar que el acceso a la justicia es solo cuestión de dinero. | También influyen el lenguaje, la distancia, la confianza y la información. |
-| Usar datos sin conocer cómo se recogieron. | Se revisa la fuente y sus límites. |
-| Creer que la sociología jurídica critica al Derecho por principio. | Busca entenderlo y mejorarlo con evidencia. |
+| Creer que eficiente es lo mismo que justo. | La eficiencia es un criterio; la justicia incluye otros valores. |
+| Aplicar el análisis económico sin evidencia. | Los modelos se contrastan con datos y con la realidad de las instituciones. |
+| Suponer que más sanción siempre reduce el delito. | Importan la probabilidad de detección y otros factores. |
+| Ignorar a quienes pierden con una norma. | El análisis costo-beneficio debe identificar costos distribuidos. |
+| Confundir mejora regulatoria con desregulación. | Se trata de regular mejor, con evidencia y evaluación. |
+| Citar teoremas como si fueran leyes de la naturaleza. | El teorema de Coase tiene supuestos, que la clase detalla. |
 
 ## ✅ Al terminar podrás
 
-- explicarás qué estudia la sociología jurídica
-- distinguirás la eficacia social de una norma y la brecha entre ley y práctica
-- identificarás barreras de acceso a la justicia
-- reconocerás rasgos de la cultura jurídica
-- diseñarás una pregunta de investigación empírica sencilla
-- leerás de forma crítica un estudio con encuestas o jurimetría
-- analizarás el uso estratégico del Derecho por movimientos sociales
+- explicarás qué es el análisis económico del Derecho y para qué sirve
+- distinguirás los criterios de eficiencia
+- aplicarás costos de transacción y teorema de Coase a un caso
+- identificarás incentivos, riesgo moral y selección adversa
+- analizarás una norma con costo-beneficio y evaluación de impacto
+- evaluarás un diseño de política pública
+- reconocerás los límites éticos del análisis económico
 
 ## 📚 Cómo estudiar el módulo
 
-Avanza de la teoría al método. Primero, clásicos y conceptos; luego, acceso a la justicia y profesiones; finalmente, métodos. Con cada método, diseña un mini estudio FICTICIO: pregunta, muestra, instrumento y límites.
+Estudia con ejercicios numéricos simples. Para cada concepto, inventa un ejemplo FICTICIO con dos o tres actores y resuelve quién gana y quién pierde. Luego aplica los conceptos a una norma imaginaria.
 
-En el laboratorio adversarial toma un informe generado por IA con 'datos' y comprueba si las cifras existen en una fuente. La evaluación aplicada pide proponer un diseño de investigación sobre acceso a la justicia en un tribunal imaginario. Anota al cierre las fuentes oficiales de datos judiciales que usarías.
+En el laboratorio adversarial toma un argumento económico de IA y busca el supuesto oculto. La evaluación aplicada pide hacer un análisis costo-beneficio de una regla y discutir objeciones. Termina con una lista de preguntas para evaluar cualquier regulación.
 
 ## 🏛️ Fuentes del módulo
 
@@ -154,11 +157,10 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Poder Judicial](https://www.pjud.cl) | Estadísticas e información judicial |
-| [Instituto Nacional de Estadísticas](https://www.ine.gob.cl) | Datos oficiales y métodos |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas de acceso a la justicia |
-| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Acceso a información pública |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Textos normativos y estudios legislativos |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Textos de normas y análisis legislativo |
+| [Instituto Nacional de Estadísticas](https://www.ine.gob.cl) | Datos oficiales para evaluar políticas |
+| [Fiscalía Nacional Económica](https://www.fne.gob.cl) | Competencia y regulación económica |
+| [Tribunal de Defensa de la Libre Competencia](https://www.tdlc.cl) | Aplicación de criterios económicos |
 
 ## 🔗 Dónde encaja
 
@@ -166,8 +168,8 @@ Este módulo pertenece al [bloque I](../bloques/I/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)
-- [Módulo 09 · Teoría de la Constitución y bases de la institucionalidad](modulo-09.md)
+- [Módulo 13 · Orgánica del Estado: poderes, Congreso y proceso legislativo](modulo-13.md)
+- [Módulo 20 · Obligaciones](modulo-20.md)
 
 ## 📚 Clases
 
@@ -175,57 +177,54 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 92-01 | Derecho y sociedad: clásicos de la sociología jurídica | contenido | planificada |
-| 92-02 | Eficacia social de la norma y brecha entre ley y práctica | contenido | planificada |
-| 92-03 | Control social, conflicto y derecho | contenido | planificada |
-| 92-04 | Acceso a la justicia y barreras sociales | contenido | planificada |
-| 92-05 | Cultura jurídica interna y externa | contenido | planificada |
-| 92-06 | Sociología de las profesiones jurídicas | contenido | planificada |
-| 92-07 | Movimientos sociales y uso estratégico del Derecho | contenido | planificada |
-| 92-08 | Métodos cualitativos de investigación jurídica empírica | contenido | planificada |
-| 92-09 | Encuestas, entrevistas y trabajo de campo en tribunales | contenido | planificada |
-| 92-10 | Jurimetría y estudio cuantitativo de la jurisprudencia | contenido | planificada |
-| 92-11 | Captura del Estado y clientelismo: enfoques sociológicos | contenido | planificada |
-| 92-12 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 92-13 | Evaluación aplicada | cierre | planificada |
-| 92-14 | Integración y control de vigencia | cierre | planificada |
+| 92-01 | Fundamentos del análisis económico del Derecho | contenido | planificada |
+| 92-02 | Eficiencia, óptimo de Pareto y criterio de Kaldor-Hicks | contenido | planificada |
+| 92-03 | Costos de transacción y teorema de Coase | contenido | planificada |
+| 92-04 | Incentivos, riesgo moral y selección adversa | contenido | planificada |
+| 92-05 | Externalidades y bienes públicos | contenido | planificada |
+| 92-06 | Derechos de propiedad y su asignación eficiente | contenido | planificada |
+| 92-07 | Análisis económico de contratos y responsabilidad civil | contenido | planificada |
+| 92-08 | Análisis económico del delito y la disuasión | contenido | planificada |
+| 92-09 | Análisis costo-beneficio de normas y proyectos | contenido | planificada |
+| 92-10 | Evaluación de impacto regulatorio y mejora regulatoria | contenido | planificada |
+| 92-11 | Diseño de políticas públicas y litigio estratégico | contenido | planificada |
+| 92-12 | Límites éticos y críticas al análisis económico | contenido | planificada |
+| 92-13 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 92-14 | Evaluación aplicada | cierre | planificada |
+| 92-15 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-21 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
+18 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
 
-- **[acceso a la justicia](../../docs/glosarios/letra-a.md):** Posibilidad real de las personas de reclamar sus derechos ante los tribunales.
-- **[anomia](../../docs/glosarios/letra-a.md):** Situación en que las normas pierden fuerza o no se cumplen en la sociedad.
-- **[anonimización](../../docs/glosarios/letra-a.md):** Quitar datos que identifican a las personas de una base de datos.
-- **[barreras de acceso a la justicia](../../docs/glosarios/letra-b.md):** Obstáculos que impiden que alguien reclame sus derechos, como costos o distancia.
-- **[brecha entre ley y práctica](../../docs/glosarios/letra-b.md):** Diferencia entre lo que dice la norma y lo que realmente ocurre.
-- **[control social](../../docs/glosarios/letra-c.md):** Mecanismos con que la sociedad hace que las personas cumplan las normas.
-- **[cultura jurídica](../../docs/glosarios/letra-c.md):** Ideas y actitudes de la gente y de los juristas sobre el Derecho.
-- **[Durkheim](../../docs/glosarios/letra-d.md):** Sociólogo clásico que estudió cómo las normas y el derecho cohesionan a la sociedad.
-- **[eficacia de la norma](../../docs/glosarios/letra-e.md):** Que la regla realmente se cumpla en la vida diaria y no quede solo escrita.
-- **[eficacia social](../../docs/glosarios/letra-e.md):** Qué tanto la gente realmente sigue una regla en la sociedad.
-- **[encuesta](../../docs/glosarios/letra-e.md):** Cuestionario aplicado a una muestra de personas para medir opiniones o hechos.
-- **[incidencia](../../docs/glosarios/letra-i.md):** Esfuerzo organizado para influir en leyes, políticas o decisiones públicas.
-- **[investigación cualitativa](../../docs/glosarios/letra-i.md):** Estudio basado en entrevistas y observación, no en números.
-- **[investigación cuantitativa](../../docs/glosarios/letra-i.md):** Estudio basado en datos numéricos y estadísticas.
-- **[investigación empírica](../../docs/glosarios/letra-i.md):** Estudio del Derecho a partir de datos observados de la realidad.
-- **[jurimetría](../../docs/glosarios/letra-j.md):** Estudio con números y datos de cómo deciden los tribunales.
-- **[Max Weber](../../docs/glosarios/letra-m.md):** Sociólogo clásico que estudió la autoridad y el tipo de racionalidad del Derecho.
-- **[movimiento social](../../docs/glosarios/letra-m.md):** Grupo organizado que busca cambios sociales, a veces usando el Derecho.
-- **[profesiones jurídicas](../../docs/glosarios/letra-p.md):** Oficios del Derecho como la abogacía, la judicatura y el notariado.
-- **[sociología del Derecho](../../docs/glosarios/letra-s.md):** Estudia cómo funciona el Derecho dentro de la sociedad.
-- **[trabajo de campo](../../docs/glosarios/letra-t.md):** Observar y recoger datos en el lugar donde ocurre el fenómeno, como un tribunal.
+- **[análisis costo-beneficio](../../docs/glosarios/letra-a.md):** Comparar lo que cuesta una medida con lo que aporta, para decidir si conviene.
+- **[análisis económico del Derecho](../../docs/glosarios/letra-a.md):** Uso de la economía para entender cómo las normas influyen en la conducta de las personas.
+- **[asimetría de información](../../docs/glosarios/letra-a.md):** Cuando una parte sabe más que la otra en un negocio.
+- **[costos de transacción](../../docs/glosarios/letra-c.md):** Gastos de negociar, vigilar y hacer cumplir un acuerdo.
+- **[criterio de Kaldor-Hicks](../../docs/glosarios/letra-c.md):** Un cambio es bueno si quienes ganan podrían compensar a quienes pierden, aunque no lo hagan.
+- **[disuasión](../../docs/glosarios/letra-d.md):** Efecto de una sanción que hace que las personas eviten cometer una infracción.
+- **[eficiencia económica](../../docs/glosarios/letra-e.md):** Usar los recursos de la mejor manera para lograr lo máximo con lo que hay.
+- **[evaluación de impacto regulatorio](../../docs/glosarios/letra-e.md):** Análisis previo de los efectos que tendría una nueva norma.
+- **[externalidad](../../docs/glosarios/letra-e.md):** Efecto de la actividad de alguien sobre terceros que no se refleja en su precio.
+- **[fallo de mercado](../../docs/glosarios/letra-f.md):** Situación en que el mercado por sí solo no logra un resultado eficiente.
+- **[incentivo](../../docs/glosarios/letra-i.md):** Algo que empuja a las personas a actuar de cierta forma.
+- **[óptimo de Pareto](../../docs/glosarios/letra-o.md):** Situación en la que nadie puede mejorar sin que otro empeore.
+- **[política pública](../../docs/glosarios/letra-p.md):** Plan de acción del Estado para resolver un problema de la sociedad.
+- **[racionalidad económica](../../docs/glosarios/letra-r.md):** Idea de que las personas eligen lo que más les conviene según costos y beneficios.
+- **[regulación económica](../../docs/glosarios/letra-r.md):** Reglas del Estado para controlar precios, calidad o acceso en ciertos mercados.
+- **[riesgo moral](../../docs/glosarios/letra-r.md):** Cambio de conducta de quien se siente protegido de las consecuencias, por ejemplo por tener un seguro.
+- **[selección adversa](../../docs/glosarios/letra-s.md):** Que quienes más riesgo tienen sean quienes más buscan contratar, porque la otra parte no lo sabe.
+- **[teorema de Coase](../../docs/glosarios/letra-t.md):** Si negociar no cuesta nada, las partes llegan al mismo resultado eficiente sin importar a quién la ley dé el derecho.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 92-12. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 92-13, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 92-13. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 92-14, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Académico](../../rutas/academico.md)
-- [Derecho electoral y político](../../rutas/electoral-politico.md)
+- [Asesor legislativo](../../rutas/asesor-legislativo.md)
 - [Políticas públicas y análisis económico](../../rutas/politicas-publicas.md)
 
 ## ✅ Antes de dar por estudiada una clase

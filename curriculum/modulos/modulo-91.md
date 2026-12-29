@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 91 · Análisis económico del Derecho y políticas públicas
+# Módulo 91 · Pesca, acuicultura, recursos forestales y del mar
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -22,75 +22,75 @@
 
 ## 🎯 Objetivo
 
-usar herramientas económicas para evaluar normas, diseñar políticas y reconocer los límites del análisis.
+dominar el régimen jurídico de los recursos hidrobiológicos, forestales y del espacio marítimo.
 
 ## 📖 De qué trata
 
-Este módulo presenta la economía como herramienta para analizar normas. Explica ideas básicas como eficiencia, costos de transacción, incentivos, externalidades y derechos de propiedad, y las aplica a contratos, responsabilidad civil y delito. Luego enseña a hacer análisis costo-beneficio, evaluar regulaciones y diseñar políticas públicas, y termina con las críticas y los límites éticos. Sirve para argumentar con datos y comprender el efecto de las normas.
+Este módulo recorre el Derecho del mar, la pesca y los recursos naturales ligados al agua y al bosque. Explica las zonas marítimas, el régimen de recursos hidrobiológicos, la pesca industrial y artesanal, la acuicultura, las concesiones, la fiscalización, los espacios costeros de pueblos originarios y el régimen forestal. Termina con las áreas protegidas y la pesca ilegal. Sirve para comprender los derechos y deberes de pescadores, empresas y comunidades.
 
-Este módulo enseña a pensar las normas con herramientas de la economía. No sustituye al Derecho, pero ayuda a responder una pregunta práctica: ¿qué conductas provocará esta regla y a qué costo? Parte por los fundamentos del análisis económico del Derecho y por los criterios de eficiencia, el óptimo de Pareto y el criterio de Kaldor-Hicks.
+Este módulo explica las reglas sobre los recursos del mar y de los bosques. Parte por la Convención sobre el Derecho del Mar y sus zonas marítimas, y por el dominio y uso de los recursos hidrobiológicos. Presenta la autoridad pesquera y la Subsecretaría de Pesca y Acuicultura, y las formas de pesca: industrial, con cuotas y límites de captura, y artesanal, con áreas de manejo.
 
-Se estudian después los conceptos centrales: costos de transacción y teorema de Coase, incentivos, riesgo moral y selección adversa, externalidades y bienes públicos, y derechos de propiedad y su asignación. Se aplican al contrato y a la responsabilidad civil, y al delito y la disuasión. La parte final trata de herramientas de política pública: análisis costo-beneficio, evaluación de impacto regulatorio y mejora regulatoria, y diseño de políticas públicas y litigio estratégico.
+Se estudian la acuicultura y las concesiones acuícolas, la fiscalización pesquera, las infracciones y los delitos, las concesiones marítimas y el borde costero, y los espacios costeros marinos de pueblos originarios. En la segunda parte se pasa a los bosques: el régimen forestal y el manejo del bosque nativo, y las áreas protegidas, la conservación y la biodiversidad marina. Cierra con la pesca ilegal y la cooperación internacional.
 
-El módulo termina con una clase sobre límites éticos y críticas, porque la eficiencia no es el único valor del Derecho. Se usan ejemplos FICTICIOS con números sencillos y ningún dato real. Quien lo estudia aprende a leer una norma con ojos de diseñador: qué problema quiere resolver, qué incentivos crea y qué efectos no previstos puede tener.
+El módulo ordena una materia con muchos actores, desde pescadores artesanales hasta empresas salmoneras, comunidades y Estado. El objetivo es identificar quién tiene derecho a qué recurso, bajo qué título, con qué límites y ante qué autoridad se reclama. Se enseña con casos FICTICIOS y se remite a fuentes oficiales para cuotas, zonas y requisitos.
 
 ![Recorrido de las clases del módulo 91](../../assets/modulos/modulo-91-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo viene después de pesca y recursos del mar, que ofrece buenos ejemplos de bienes comunes y de incentivos, y antes de sociología jurídica, con la que dialoga: una mira costos y beneficios, la otra mira prácticas sociales reales. Retoma los módulos de contratos, responsabilidad civil y derecho penal.
+Este módulo sigue al de defensa nacional, porque la autoridad marítima y el control del borde costero tienen vínculos con él, y retoma el derecho del mar visto en derecho internacional público. También se conecta con el módulo de pueblos indígenas, por los espacios costeros marinos de pueblos originarios.
 
-Da por sabidos los conceptos básicos de contrato, responsabilidad y sanción. No exige saber economía; se explican los términos con ejemplos.
+Da por sabidos los conceptos de propiedad, bienes nacionales y concesión administrativa, y las nociones de derecho ambiental. No exige conocimientos de biología marina.
 
-Habilita el módulo de estadística y razonamiento cuantitativo, que da herramientas para medir efectos, y el de persuasión, donde los argumentos económicos se usan ante autoridades. También ayuda a entender el diseño de regulación en los sectores vistos en el bloque anterior.
+Habilita el módulo de emergencias y catástrofes, por temas de cambio climático y gestión del riesgo en el litoral, y el de análisis económico del Derecho, por los incentivos que generan las cuotas y las concesiones. Es un buen ejemplo de cómo un recurso común se administra con reglas.
 
 ## 🧰 Antes de empezar
 
-Se requiere solo aritmética básica. Los ejemplos usan cifras redondas para ver la lógica, no para predecir. Conviene tener curiosidad por preguntas como: ¿por qué se multa a quien contamina, y cuánto debe ser la multa para que no convenga contaminar?
+Se necesita una idea de lo que es una concesión y de lo que son los bienes nacionales de uso público. Se explica cada término técnico, como cuota, área de manejo o concesión acuícola, con un ejemplo FICTICIO.
 
-Hábitos propios: ante cada norma, escribe el problema que resuelve, quién gana, quién pierde y qué cambia en los incentivos. Pregunta siempre qué evidencia hay de que la norma funciona; no basta que suene razonable.
+Hábitos propios: ante cada situación, pregunta primero qué recurso es, quién puede aprovecharlo y bajo qué título, y qué autoridad lo fiscaliza. Pregunta también si el área está protegida o es de uso de una comunidad.
 
-Si se mencionan normas o políticas chilenas reales, sus datos se verifican en la fuente oficial al desarrollar la clase. Este módulo no presenta cifras oficiales como hechos.
+Las cuotas, vedas, zonas y requisitos se actualizan; se verifican en la fuente oficial al desarrollar la clase, con fecha de consulta. No se citan números de leyes.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-91-01"></a>
-- **91-01 · Fundamentos del análisis económico del Derecho** — Presenta qué estudia esta disciplina y cómo se puede usar para entender normas. Sirve como introducción al método.  
-  <sub>[← 90-15](modulo-90.md#clase-90-15) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-02 →](#clase-91-02)</sub>
+- **91-01 · Convención sobre el Derecho del Mar y zonas marítimas** — Explica cómo se divide el mar en zonas y qué derechos tiene el Estado en cada una. Sirve para ubicar la competencia sobre un hecho en el océano.  
+  <sub>[← 90-14](modulo-90.md#clase-90-14) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-02 →](#clase-91-02)</sub>
 <a id="clase-91-02"></a>
-- **91-02 · Eficiencia, óptimo de Pareto y criterio de Kaldor-Hicks** — Explica estas ideas con ejemplos FICTICIOS sencillos. Sirve para comparar el efecto de dos reglas posibles.  
+- **91-02 · Dominio y uso de los recursos hidrobiológicos** — Presenta quién es dueño de los recursos del mar y cómo se autoriza su uso. Se verifican las reglas en la fuente oficial.  
   <sub>[← 91-01](#clase-91-01) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-03 →](#clase-91-03)</sub>
 <a id="clase-91-03"></a>
-- **91-03 · Costos de transacción y teorema de Coase** — Explica por qué cuesta ponerse de acuerdo y cómo las reglas pueden reducir esos costos. Sirve para entender el diseño de muchas normas.  
+- **91-03 · Autoridad pesquera y Subsecretaría de Pesca y Acuicultura** — Describe las funciones de la autoridad pesquera y cómo se coordina con otros servicios. Sirve para saber ante quién tramitar.  
   <sub>[← 91-02](#clase-91-02) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-04 →](#clase-91-04)</sub>
 <a id="clase-91-04"></a>
-- **91-04 · Incentivos, riesgo moral y selección adversa** — Presenta cómo la información desigual y los incentivos afectan las decisiones. Sirve para ver por qué se regulan seguros, contratos y mercados.  
+- **91-04 · Pesca industrial, cuotas y límites de captura** — Explica cómo se reparten las capturas y qué controles existen. Los valores vigentes se verifican en la fuente oficial.  
   <sub>[← 91-03](#clase-91-03) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-05 →](#clase-91-05)</sub>
 <a id="clase-91-05"></a>
-- **91-05 · Externalidades y bienes públicos** — Explica cuándo una actividad afecta a terceros y qué hace el Derecho al respecto. Sirve para entender la regulación ambiental y de bienes comunes.  
+- **91-05 · Pesca artesanal y áreas de manejo** — Presenta el régimen de la pesca artesanal y de las áreas donde las organizaciones manejan recursos. Sirve para analizar casos de caletas FICTICIAS con las fuentes oficiales.  
   <sub>[← 91-04](#clase-91-04) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-06 →](#clase-91-06)</sub>
 <a id="clase-91-06"></a>
-- **91-06 · Derechos de propiedad y su asignación eficiente** — Explica cómo se reparten los derechos sobre bienes y qué efecto tiene en su uso. Sirve para analizar la propiedad desde otro ángulo.  
+- **91-06 · Acuicultura y concesiones acuícolas** — Explica qué es una concesión acuícola, cómo se solicita y qué obligaciones implica. Los requisitos se verifican en la fuente oficial.  
   <sub>[← 91-05](#clase-91-05) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-07 →](#clase-91-07)</sub>
 <a id="clase-91-07"></a>
-- **91-07 · Análisis económico de contratos y responsabilidad civil** — Examina cómo se pueden evaluar reglas de contratos y de responsabilidad por sus efectos. Sirve para argumentar sobre qué regla es mejor.  
+- **91-07 · Fiscalización pesquera, infracciones y delitos** — Distingue infracciones administrativas de delitos y presenta el rol de los fiscalizadores. Sirve para analizar defensas y denuncias en casos FICTICIOS.  
   <sub>[← 91-06](#clase-91-06) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-08 →](#clase-91-08)</sub>
 <a id="clase-91-08"></a>
-- **91-08 · Análisis económico del delito y la disuasión** — Presenta cómo se explican las penas como incentivos y cuáles son sus límites. Se contrasta con otras teorías de la pena.  
+- **91-08 · Concesiones marítimas y borde costero** — Explica cómo se autoriza el uso de la costa y el mar territorial y por qué hay conflictos de uso. Se ve un ejemplo FICTICIO.  
   <sub>[← 91-07](#clase-91-07) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-09 →](#clase-91-09)</sub>
 <a id="clase-91-09"></a>
-- **91-09 · Análisis costo-beneficio de normas y proyectos** — Enseña a comparar costos y beneficios de una norma o proyecto con un método ordenado. Se practica con un caso FICTICIO.  
+- **91-09 · Espacios costeros marinos de pueblos originarios** — Describe el régimen que protege el uso tradicional del mar por comunidades indígenas. Se verifican los detalles en la fuente oficial.  
   <sub>[← 91-08](#clase-91-08) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-10 →](#clase-91-10)</sub>
 <a id="clase-91-10"></a>
-- **91-10 · Evaluación de impacto regulatorio y mejora regulatoria** — Explica cómo se evalúa el efecto de una regulación antes y después de dictarla. Sirve para entender la mejora regulatoria.  
+- **91-10 · Régimen forestal y manejo de bosque nativo** — Presenta el régimen del bosque nativo y cómo se autoriza su manejo. Sirve para entender los deberes de propietarios y empresas.  
   <sub>[← 91-09](#clase-91-09) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-11 →](#clase-91-11)</sub>
 <a id="clase-91-11"></a>
-- **91-11 · Diseño de políticas públicas y litigio estratégico** — Enseña cómo se plantea un problema público, qué opciones hay y cómo litigar para cambiar una práctica. Se practica con ejemplos FICTICIOS.  
+- **91-11 · Áreas protegidas, conservación y biodiversidad marina** — Explica cómo se protegen áreas naturales y especies marinas y qué instrumentos se usan. Se verifica el estado de cada figura en la fuente oficial.  
   <sub>[← 91-10](#clase-91-10) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-12 →](#clase-91-12)</sub>
 <a id="clase-91-12"></a>
-- **91-12 · Límites éticos y críticas al análisis económico** — Presenta las críticas a este enfoque y los dilemas éticos que plantea. Sirve para usarlo con cuidado y sin dogmatismo.  
+- **91-12 · Pesca ilegal y cooperación internacional** — Describe la pesca ilegal y cómo cooperan los países para enfrentarla. Sirve para ver cómo el Derecho interno y el internacional se conectan.  
   <sub>[← 91-11](#clase-91-11) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [91-13 →](#clase-91-13)</sub>
 <a id="clase-91-13"></a>
 - **91-13 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
@@ -104,52 +104,52 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 
 ## 💡 Conceptos clave
 
-### Costos de transacción
+### Zonas marítimas
 
-Son los costos de negociar, redactar y vigilar un acuerdo. Si son muy altos, los acuerdos beneficiosos no se hacen; las reglas legales pueden bajarlos.
+Son franjas del mar con derechos distintos para el Estado costero. Cuanto más lejos de la costa, menos amplios son sus poderes.
 
-### Externalidad
+### Cuota de captura
 
-Es un efecto de una actividad sobre terceros que no se paga. Ejemplo FICTICIO: una fábrica que contamina un río que usan los vecinos.
+Es el límite de pesca permitido para cuidar el recurso. Ejemplo FICTICIO: se fija un máximo anual para una especie y se reparte entre quienes la pescan.
 
-### Riesgo moral
+### Área de manejo
 
-Es el cambio de conducta de quien se siente cubierto: si un seguro paga todo, hay menos cuidado.
+Es un sector en que organizaciones de pescadores artesanales administran un recurso con un plan de manejo.
 
-### Disuasión
+### Concesión acuícola
 
-Es el efecto de una sanción que desalienta una conducta por su costo esperado, que depende de la probabilidad de ser sancionado y de la gravedad.
+Es un título para usar un sector del mar o de aguas para cultivo, con obligaciones ambientales y sanitarias.
 
-### Criterio de Kaldor-Hicks
+### Pesca ilegal
 
-Una medida es eficiente si quienes ganan podrían compensar a quienes pierden, aunque no lo hagan. Es una herramienta de análisis, con críticas.
+Es pescar sin autorización, fuera de cuota o en zonas vedadas. Requiere cooperación internacional porque cruza fronteras.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que eficiente es lo mismo que justo. | La eficiencia es un criterio; la justicia incluye otros valores. |
-| Aplicar el análisis económico sin evidencia. | Los modelos se contrastan con datos y con la realidad de las instituciones. |
-| Suponer que más sanción siempre reduce el delito. | Importan la probabilidad de detección y otros factores. |
-| Ignorar a quienes pierden con una norma. | El análisis costo-beneficio debe identificar costos distribuidos. |
-| Confundir mejora regulatoria con desregulación. | Se trata de regular mejor, con evidencia y evaluación. |
-| Citar teoremas como si fueran leyes de la naturaleza. | El teorema de Coase tiene supuestos, que la clase detalla. |
+| Creer que el mar es de libre uso para pescar. | Hay títulos, cuotas, vedas y autoridades que regulan la actividad. |
+| Confundir pesca artesanal con industrial. | Tienen regímenes, límites y derechos distintos. |
+| Pensar que una concesión da propiedad del mar. | Es un título de uso, no de propiedad, sujeto a obligaciones y a caducidad; su plazo y condiciones se verifican en la fuente oficial al desarrollar la clase. |
+| Ignorar los derechos de comunidades en el borde costero. | Existen espacios costeros marinos de pueblos originarios con régimen propio. |
+| Pasar por alto la protección de bosque nativo. | El manejo forestal requiere planes y autorizaciones. |
+| Usar cuotas o zonas antiguas. | Se consultan las vigentes en la fuente oficial. |
 
 ## ✅ Al terminar podrás
 
-- explicarás qué es el análisis económico del Derecho y para qué sirve
-- distinguirás los criterios de eficiencia
-- aplicarás costos de transacción y teorema de Coase a un caso
-- identificarás incentivos, riesgo moral y selección adversa
-- analizarás una norma con costo-beneficio y evaluación de impacto
-- evaluarás un diseño de política pública
-- reconocerás los límites éticos del análisis económico
+- explicarás las zonas marítimas y el dominio de los recursos
+- distinguirás pesca industrial y artesanal
+- describirás el régimen de cuotas y áreas de manejo
+- explicarás cómo se obtiene y regula una concesión acuícola
+- reconocerás infracciones y delitos pesqueros
+- explicarás el manejo forestal y la protección del bosque nativo
+- identificarás las áreas protegidas y la cooperación contra la pesca ilegal
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia con ejercicios numéricos simples. Para cada concepto, inventa un ejemplo FICTICIO con dos o tres actores y resuelve quién gana y quién pierde. Luego aplica los conceptos a una norma imaginaria.
+Haz el módulo en dos partes: mar y bosque. En el mar, dibuja un mapa de zonas y asigna a cada una quién puede qué. En el bosque, arma un cuadro con tipos de intervención y sus requisitos.
 
-En el laboratorio adversarial toma un argumento económico de IA y busca el supuesto oculto. La evaluación aplicada pide hacer un análisis costo-beneficio de una regla y discutir objeciones. Termina con una lista de preguntas para evaluar cualquier regulación.
+Usa casos FICTICIOS de fiscalización: una embarcación fuera de cuota, un cultivo sin autorización. En el laboratorio adversarial verifica en la fuente oficial cualquier cuota o zona que una IA cite. La evaluación aplicada pide resolver un conflicto entre una concesión acuícola y una comunidad costera. Al final lista las reglas que debes revisar por vigencia.
 
 ## 🏛️ Fuentes del módulo
 
@@ -157,10 +157,12 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Textos de normas y análisis legislativo |
-| [Instituto Nacional de Estadísticas](https://www.ine.gob.cl) | Datos oficiales para evaluar políticas |
-| [Fiscalía Nacional Económica](https://www.fne.gob.cl) | Competencia y regulación económica |
-| [Tribunal de Defensa de la Libre Competencia](https://www.tdlc.cl) | Aplicación de criterios económicos |
+| [Subsecretaría de Pesca y Acuicultura](https://www.subpesca.cl) | Regulación de pesca y acuicultura |
+| [Servicio Nacional de Pesca y Acuicultura](https://www.sernapesca.cl) | Fiscalización y sanidad |
+| [Servicio de Evaluación Ambiental](https://www.sea.gob.cl) | Evaluación de proyectos con efecto ambiental |
+| [Ministerio de Defensa Nacional](https://www.defensa.cl) | Autoridad marítima y borde costero |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de normas pesqueras y forestales; la autoridad forestal y sus fuentes se verifican en su portal oficial al desarrollar las clases forestales |
+| [Conaf](https://www.conaf.cl) | Recursos forestales: punto de partida para el componente forestal del módulo. |
 
 ## 🔗 Dónde encaja
 
@@ -168,8 +170,10 @@ Este módulo pertenece al [bloque I](../bloques/I/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 12 · Orgánica del Estado: poderes, Congreso y proceso legislativo](modulo-12.md)
-- [Módulo 19 · Obligaciones](modulo-19.md)
+- [Módulo 10 · Teoría de la Constitución y bases de la institucionalidad](modulo-10.md)
+- [Módulo 13 · Orgánica del Estado: poderes, Congreso y proceso legislativo](modulo-13.md)
+- [Módulo 58 · Derecho ambiental](modulo-58.md)
+- [Módulo 59 · Aguas, minería y energía](modulo-59.md)
 
 ## 📚 Clases
 
@@ -177,44 +181,64 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 91-01 | Fundamentos del análisis económico del Derecho | contenido | planificada |
-| 91-02 | Eficiencia, óptimo de Pareto y criterio de Kaldor-Hicks | contenido | planificada |
-| 91-03 | Costos de transacción y teorema de Coase | contenido | planificada |
-| 91-04 | Incentivos, riesgo moral y selección adversa | contenido | planificada |
-| 91-05 | Externalidades y bienes públicos | contenido | planificada |
-| 91-06 | Derechos de propiedad y su asignación eficiente | contenido | planificada |
-| 91-07 | Análisis económico de contratos y responsabilidad civil | contenido | planificada |
-| 91-08 | Análisis económico del delito y la disuasión | contenido | planificada |
-| 91-09 | Análisis costo-beneficio de normas y proyectos | contenido | planificada |
-| 91-10 | Evaluación de impacto regulatorio y mejora regulatoria | contenido | planificada |
-| 91-11 | Diseño de políticas públicas y litigio estratégico | contenido | planificada |
-| 91-12 | Límites éticos y críticas al análisis económico | contenido | planificada |
+| 91-01 | Convención sobre el Derecho del Mar y zonas marítimas | contenido | planificada |
+| 91-02 | Dominio y uso de los recursos hidrobiológicos | contenido | planificada |
+| 91-03 | Autoridad pesquera y Subsecretaría de Pesca y Acuicultura | contenido | planificada |
+| 91-04 | Pesca industrial, cuotas y límites de captura | contenido | planificada |
+| 91-05 | Pesca artesanal y áreas de manejo | contenido | planificada |
+| 91-06 | Acuicultura y concesiones acuícolas | contenido | planificada |
+| 91-07 | Fiscalización pesquera, infracciones y delitos | contenido | planificada |
+| 91-08 | Concesiones marítimas y borde costero | contenido | planificada |
+| 91-09 | Espacios costeros marinos de pueblos originarios | contenido | planificada |
+| 91-10 | Régimen forestal y manejo de bosque nativo | contenido | planificada |
+| 91-11 | Áreas protegidas, conservación y biodiversidad marina | contenido | planificada |
+| 91-12 | Pesca ilegal y cooperación internacional | contenido | planificada |
 | 91-13 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
 | 91-14 | Evaluación aplicada | cierre | planificada |
 | 91-15 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-18 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
+38 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
 
-- **[análisis costo-beneficio](../../docs/glosarios/letra-a.md):** Comparar lo que cuesta una medida con lo que aporta, para decidir si conviene.
-- **[análisis económico del Derecho](../../docs/glosarios/letra-a.md):** Uso de la economía para entender cómo las normas influyen en la conducta de las personas.
-- **[asimetría de información](../../docs/glosarios/letra-a.md):** Cuando una parte sabe más que la otra en un negocio.
-- **[costos de transacción](../../docs/glosarios/letra-c.md):** Gastos de negociar, vigilar y hacer cumplir un acuerdo.
-- **[criterio de Kaldor-Hicks](../../docs/glosarios/letra-c.md):** Un cambio es bueno si quienes ganan podrían compensar a quienes pierden, aunque no lo hagan.
-- **[disuasión](../../docs/glosarios/letra-d.md):** Efecto de una sanción que hace que las personas eviten cometer una infracción.
-- **[eficiencia económica](../../docs/glosarios/letra-e.md):** Usar los recursos de la mejor manera para lograr lo máximo con lo que hay.
-- **[evaluación de impacto regulatorio](../../docs/glosarios/letra-e.md):** Análisis previo de los efectos que tendría una nueva norma.
-- **[externalidad](../../docs/glosarios/letra-e.md):** Efecto de la actividad de alguien sobre terceros que no se refleja en su precio.
-- **[fallo de mercado](../../docs/glosarios/letra-f.md):** Situación en que el mercado por sí solo no logra un resultado eficiente.
-- **[incentivo](../../docs/glosarios/letra-i.md):** Algo que empuja a las personas a actuar de cierta forma.
-- **[óptimo de Pareto](../../docs/glosarios/letra-o.md):** Situación en la que nadie puede mejorar sin que otro empeore.
-- **[política pública](../../docs/glosarios/letra-p.md):** Plan de acción del Estado para resolver un problema de la sociedad.
-- **[racionalidad económica](../../docs/glosarios/letra-r.md):** Idea de que las personas eligen lo que más les conviene según costos y beneficios.
-- **[regulación económica](../../docs/glosarios/letra-r.md):** Reglas del Estado para controlar precios, calidad o acceso en ciertos mercados.
-- **[riesgo moral](../../docs/glosarios/letra-r.md):** Cambio de conducta de quien se siente protegido de las consecuencias, por ejemplo por tener un seguro.
-- **[selección adversa](../../docs/glosarios/letra-s.md):** Que quienes más riesgo tienen sean quienes más buscan contratar, porque la otra parte no lo sabe.
-- **[teorema de Coase](../../docs/glosarios/letra-t.md):** Si negociar no cuesta nada, las partes llegan al mismo resultado eficiente sin importar a quién la ley dé el derecho.
+- **[acuicultura](../../docs/glosarios/letra-a.md):** Cultivo de peces, algas y mariscos.
+- **[alta mar](../../docs/glosarios/letra-a.md):** Mar que está fuera de la jurisdicción de cualquier Estado.
+- **[área de manejo](../../docs/glosarios/letra-a.md):** Zona de la costa que organizaciones de pescadores administran para cuidar los recursos.
+- **[área protegida](../../docs/glosarios/letra-a.md):** Es un territorio que el Estado reserva para cuidar su naturaleza, como un parque.
+- **[arte de pesca](../../docs/glosarios/letra-a.md):** Instrumento usado para pescar, como redes o anzuelos.
+- **[autorización de pesca](../../docs/glosarios/letra-a.md):** Permiso para pescar una especie en una zona.
+- **[bien nacional de uso público](../../docs/glosarios/letra-b.md):** Es un bien que pertenece a la nación y que todos pueden usar, como calles, plazas o playas.
+- **[biodiversidad](../../docs/glosarios/letra-b.md):** Es la variedad de especies de plantas, animales y ecosistemas.
+- **[borde costero](../../docs/glosarios/letra-b.md):** Franja de tierra y mar junto a la costa.
+- **[bosque nativo](../../docs/glosarios/letra-b.md):** Bosque con árboles y especies originales del país.
+- **[caleta](../../docs/glosarios/letra-c.md):** Lugar de la costa donde desembarcan pescadores artesanales.
+- **[centro de cultivo](../../docs/glosarios/letra-c.md):** Instalación donde se crían peces o mariscos.
+- **[concesión de acuicultura](../../docs/glosarios/letra-c.md):** Autorización para cultivar peces o mariscos en un lugar determinado.
+- **[concesión marítima](../../docs/glosarios/letra-c.md):** Permiso para usar la playa o el mar para actividades.
+- **[consulta indígena](../../docs/glosarios/letra-c.md):** Es el proceso por el cual se pregunta a los pueblos indígenas antes de decidir medidas que puedan afectarlos directamente.
+- **[cuota de captura](../../docs/glosarios/letra-c.md):** Cantidad máxima de pesca permitida.
+- **[Dirección General del Territorio Marítimo](../../docs/glosarios/letra-d.md):** Autoridad marítima que controla puertos, naves y costas.
+- **[espacio costero marino de pueblos originarios](../../docs/glosarios/letra-e.md):** Es una zona del mar que se destina a las comunidades indígenas para su uso tradicional.
+- **[especie en peligro de extinción](../../docs/glosarios/letra-e.md):** Animal o planta de la que quedan tan pocos ejemplares que podría desaparecer.
+- **[humedal](../../docs/glosarios/letra-h.md):** Zona con agua que sirve de refugio a muchas especies, como lagunas y pantanos.
+- **[mar territorial](../../docs/glosarios/letra-m.md):** Es la franja de mar junto a la costa sobre la que un país ejerce su soberanía.
+- **[parque nacional](../../docs/glosarios/letra-p.md):** Área protegida de gran valor natural, de uso restringido.
+- **[pesca artesanal](../../docs/glosarios/letra-p.md):** Pesca hecha por pescadores en embarcaciones pequeñas.
+- **[pesca ilegal, no declarada y no reglamentada](../../docs/glosarios/letra-p.md):** Pesca fuera de la ley o sin informar a la autoridad.
+- **[pesca industrial](../../docs/glosarios/letra-p.md):** Pesca hecha por empresas con barcos grandes.
+- **[plan de manejo forestal](../../docs/glosarios/letra-p.md):** Documento técnico que explica cómo se explotará un bosque.
+- **[plataforma continental](../../docs/glosarios/letra-p.md):** Fondo marino que se extiende desde la costa.
+- **[playa](../../docs/glosarios/letra-p.md):** Orilla del mar donde llegan las olas.
+- **[recursos hidrobiológicos](../../docs/glosarios/letra-r.md):** Seres vivos del agua que se pueden pescar o cultivar.
+- **[registro pesquero artesanal](../../docs/glosarios/letra-r.md):** Lista oficial de pescadores artesanales y sus embarcaciones.
+- **[reserva marina](../../docs/glosarios/letra-r.md):** Zona del mar protegida para conservar especies.
+- **[santuario de la naturaleza](../../docs/glosarios/letra-s.md):** Lugar protegido por su valor científico o natural.
+- **[sernapesca](../../docs/glosarios/letra-s.md):** Servicio que fiscaliza la pesca y la acuicultura.
+- **[talla mínima](../../docs/glosarios/letra-t.md):** Tamaño mínimo de un pez para poder pescarlo.
+- **[terreno de playa](../../docs/glosarios/letra-t.md):** Terreno cerca de la costa, de propiedad fiscal.
+- **[veda](../../docs/glosarios/letra-v.md):** Prohibición temporal de pescar o cazar para proteger una especie.
+- **[zona contigua](../../docs/glosarios/letra-z.md):** Franja de mar junto al mar territorial donde el Estado puede controlar algunas materias.
+- **[zona económica exclusiva](../../docs/glosarios/letra-z.md):** Es el área del mar junto a la costa donde un país tiene derecho exclusivo a los recursos.
 
 ## 🧪 Práctica y cierre
 
@@ -224,8 +248,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Asesor legislativo](../../rutas/asesor-legislativo.md)
-- [Políticas públicas y análisis económico](../../rutas/politicas-publicas.md)
+- [Ambiental](../../rutas/ambiental.md)
+- [Recursos naturales, pesca y mar](../../rutas/recursos-naturales-pesca.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

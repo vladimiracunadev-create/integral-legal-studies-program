@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 18 · Acto jurídico
+# Módulo 18 · Personas y bienes
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,144 +16,147 @@
 
 ![Módulo 18](../../assets/modulos/modulo-18.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 18 clases (15 de contenido y 3 de cierre) · Clases 18-01–18-18 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 19 clases (16 de contenido y 3 de cierre) · Clases 18-01–18-19 · Jurisdicción principal: Chile
 
 [← Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 19 →](modulo-19.md)
 
 ## 🎯 Objetivo
 
-Analizar los requisitos, vicios, efectos y extinción del acto jurídico.
+Comprender la persona natural y jurídica y la clasificación de los bienes en el Código Civil chileno.
 
 ## 📖 De qué trata
 
-Explica cómo la voluntad crea derechos: los requisitos de un acto jurídico, los vicios que lo debilitan, la representación y las sanciones cuando algo falla. Permite evaluar si un acuerdo FICTICIO es válido.
+Entrega el vocabulario básico del Derecho civil: quién es persona, qué capacidad tiene y qué cosas son bienes. Es el punto de partida para todos los módulos civiles siguientes. Los ejemplos son FICTICIOS y la regulación vigente se verifica en la fuente oficial.
 
-Este módulo estudia la unidad de construcción del Derecho privado: el acto jurídico. Es la manifestación de voluntad dirigida a producir efectos jurídicos, como firmar un contrato, otorgar un testamento o aceptar una herencia. Parte con el hecho jurídico y el acto jurídico, y con su clasificación (unilateral y bilateral, gratuito y oneroso, entre otras).
+Este módulo abre el Derecho civil con dos preguntas básicas: quién es sujeto de derechos y qué cosas pueden ser objeto de ellos. Parte con el Código Civil chileno, su estructura y su espíritu, y con el comienzo de la existencia de la persona natural, desde el nacimiento (existencia legal) hasta la muerte, con las reglas de protección de quien está por nacer.
 
-Luego se recorren los requisitos de existencia y de validez: voluntad, objeto, causa, capacidad y, cuando corresponde, formalidades. Una parte extensa se dedica a los vicios del consentimiento (error, fuerza y dolo), a las solemnidades y a la representación, es decir, actuar en nombre de otro.
+Después recorre los atributos de la personalidad: nombre, domicilio, estado civil, nacionalidad, capacidad y patrimonio, y la distinción entre capacidad de goce y de ejercicio, con sus incapacidades absolutas y relativas. Una sección se dedica a las personas jurídicas, en particular corporaciones y fundaciones y su régimen de constitución y funcionamiento.
 
-La parte final explica qué ocurre cuando falla algo: nulidad, inoponibilidad y otras sanciones de ineficacia, y cierra con los principios generales que gobiernan los actos jurídicos. Es un módulo de teoría con mucha práctica: casi todo contrato o negocio se analiza con estas piezas.
+La segunda parte trata de los bienes: corporales e incorporales, muebles e inmuebles, y las demás clasificaciones, y del patrimonio con sus características. Es el módulo que da el vocabulario al resto del Derecho privado: casi todo contrato, herencia o juicio civil supone saber de quién se habla y sobre qué cosa recae.
 
 ![Recorrido de las clases del módulo 18](../../assets/modulos/modulo-18-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Depende de Personas y bienes: se necesita saber quién puede celebrar un acto y qué cosas pueden ser su objeto. Apoya también lo visto en Introducción al Derecho sobre norma y relación jurídica.
+Es el primer módulo del bloque de Derecho privado y se apoya en Introducción al Derecho (fuentes y jerarquía) e Historia del Derecho (tradición romano-civil y codificación). Allí se explica de dónde viene el Código Civil, aquí se empieza a usarlo.
 
-Habilita Obligaciones, Contratos civiles y Responsabilidad civil, porque cada contrato es un acto jurídico y su validez se examina con estas reglas. También se vincula con Familia, Sucesiones y Derecho notarial, donde las solemnidades son centrales. Por eso es el segundo módulo del bloque de Derecho privado.
+Habilita casi todo lo que sigue: Acto jurídico, Obligaciones, Contratos, Derechos reales, Familia y Sucesiones suponen que ya sabes qué es una persona, una incapacidad, un bien y un patrimonio. Por eso es el primero del bloque, antes de las demás materias civiles.
 
 ## 🧰 Antes de empezar
 
-No requiere conocimientos previos de contratos. Sí conviene tener a mano ejemplos de la vida diaria: comprar algo, arrendar, firmar una autorización. Practica separar el acto (la voluntad manifestada) de su consecuencia (el efecto jurídico).
+No necesitas experiencia previa. Conviene tener a mano una copia actualizada del Código Civil en la fuente oficial, para ver su orden y estilo, aunque no se te pedirá memorizar artículos. Aprende a leer el índice como un mapa.
 
-Presta atención a las palabras exactas: «existencia» y «validez» no son lo mismo, y de esa diferencia depende todo el módulo. Las referencias a normas se verifican en la fuente oficial vigente, y los ejemplos son siempre FICTICIOS.
+Haz el hábito de separar tres cosas que se confunden: la persona (quién), el bien (sobre qué) y el patrimonio (el conjunto). Los ejemplos son FICTICIOS y las normas se verifican en la fuente oficial vigente con fecha de consulta, en lugar de repetirlas de memoria.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-18-01"></a>
-- **18-01 · [Hecho jurídico y acto jurídico: concepto y clasificación 📄](../clases/18/18-01.md)** — Distingue los hechos que producen efectos jurídicos de los actos hechos con intención de producirlos. Sirve para fijar el vocabulario del módulo.  
-  <sub>[← 17-19](modulo-17.md#clase-17-19) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-02 →](#clase-18-02)</sub>
+- **18-01 · [El Código Civil chileno: estructura y principios 📄](../clases/18/18-01.md)** — Presenta cómo está organizado el Código Civil y qué ideas lo inspiran. Sirve para ubicar rápidamente dónde buscar cada materia.  
+  <sub>[← 17-14](modulo-17.md#clase-17-14) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-02 →](#clase-18-02)</sub>
 <a id="clase-18-02"></a>
-- **18-02 · [Clasificación de los actos jurídicos 📄](../clases/18/18-02.md)** — Presenta las grandes formas de clasificar los actos: unilaterales y bilaterales, onerosos y gratuitos, entre vivos y por causa de muerte, entre otras.  
+- **18-02 · [Concepto de persona y personalidad jurídica 📄](../clases/18/18-02.md)** — Explica qué es una persona para el Derecho y qué significa tener personalidad jurídica. Se contrasta con ejemplos FICTICIOS de personas naturales y jurídicas.  
   <sub>[← 18-01](#clase-18-01) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-03 →](#clase-18-03)</sub>
 <a id="clase-18-03"></a>
-- **18-03 · [Requisitos de existencia y de validez 📄](../clases/18/18-03.md)** — Explica qué se necesita para que un acto nazca y qué para que sea válido. Sirve como guía para analizar cualquier acto.  
+- **18-03 · [Comienzo de la existencia de la persona natural 📄](../clases/18/18-03.md)** — Explica desde cuándo se considera que una persona existe y qué efectos tiene ese momento. Los detalles se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 18-02](#clase-18-02) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-04 →](#clase-18-04)</sub>
 <a id="clase-18-04"></a>
-- **18-04 · [La voluntad y la manifestación de voluntad 📄](../clases/18/18-04.md)** — Explica cómo se forma y se manifiesta la voluntad y cuándo el silencio vale como declaración. Sirve para reconocer cuándo hay consentimiento.  
+- **18-04 · [Fin de la existencia: muerte natural y muerte presunta 📄](../clases/18/18-04.md)** — Distingue la muerte natural de la presunta y explica sus consecuencias. Sirve para entender cuándo se abre una sucesión.  
   <sub>[← 18-03](#clase-18-03) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-05 →](#clase-18-05)</sub>
 <a id="clase-18-05"></a>
-- **18-05 · [El error como vicio del consentimiento 📄](../clases/18/18-05.md)** — Explica cuándo una equivocación afecta la validez del acto y qué tipos de error existen. Se ve con un ejemplo FICTICIO de compra.  
+- **18-05 · [Atributos de la personalidad: nombre y estado civil 📄](../clases/18/18-05.md)** — Explica qué es el nombre y el estado civil y por qué sirven para identificar a una persona.  
   <sub>[← 18-04](#clase-18-04) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-06 →](#clase-18-06)</sub>
 <a id="clase-18-06"></a>
-- **18-06 · [La fuerza como vicio del consentimiento 📄](../clases/18/18-06.md)** — Explica cuándo una presión ilegítima invalida un acto y qué requisitos tiene. Se compara con otras formas de presión permitidas.  
+- **18-06 · [Cambio de nombre y rectificación de partidas del Registro Civil 📄](../clases/18/18-06.md)** — Enseña cómo se solicita un cambio de nombre o una corrección de una inscripción. Los requisitos y las vías se verifican en la fuente oficial.  
   <sub>[← 18-05](#clase-18-05) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-07 →](#clase-18-07)</sub>
 <a id="clase-18-07"></a>
-- **18-07 · [El dolo como vicio del consentimiento 📄](../clases/18/18-07.md)** — Explica cuándo un engaño intencionado afecta la validez del acto y qué efectos produce. Se distingue del simple exagerar las bondades de algo.  
+- **18-07 · [Atributos de la personalidad: domicilio y nacionalidad 📄](../clases/18/18-07.md)** — Explica qué es el domicilio y qué es la nacionalidad y para qué sirven jurídicamente.  
   <sub>[← 18-06](#clase-18-06) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-08 →](#clase-18-08)</sub>
 <a id="clase-18-08"></a>
-- **18-08 · [Objeto lícito y causa lícita 📄](../clases/18/18-08.md)** — Explica qué cosas pueden ser objeto de un acto y cuándo la causa es contraria a las normas. Sirve para identificar actos prohibidos.  
+- **18-08 · [Capacidad de goce y capacidad de ejercicio 📄](../clases/18/18-08.md)** — Distingue tener un derecho de poder ejercerlo por sí mismo. Sirve para comprender quién puede contratar por sí y quién necesita representante.  
   <sub>[← 18-07](#clase-18-07) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-09 →](#clase-18-09)</sub>
 <a id="clase-18-09"></a>
-- **18-09 · [Solemnidades y formalidades 📄](../clases/18/18-09.md)** — Distingue las exigencias de forma que son requisito de validez de las que sirven solo de prueba. Se verifica en la fuente oficial qué actos exigen escritura.  
+- **18-09 · [Incapacidades absolutas y relativas 📄](../clases/18/18-09.md)** — Explica quiénes no pueden obrar solos o necesitan autorización y cuáles son las consecuencias.  
   <sub>[← 18-08](#clase-18-08) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-10 →](#clase-18-10)</sub>
 <a id="clase-18-10"></a>
-- **18-10 · [Modalidades: condición, plazo y modo 📄](../clases/18/18-10.md)** — Presenta las tres modalidades y cómo cambian los efectos del acto. Se ilustra con ejemplos FICTICIOS de compra con fecha o con condición.  
+- **18-10 · [Personas jurídicas: concepto, clases y constitución 📄](../clases/18/18-10.md)** — Presenta qué son las personas jurídicas, cómo se clasifican y cómo se constituyen. Sirve para distinguir una empresa de un socio.  
   <sub>[← 18-09](#clase-18-09) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-11 →](#clase-18-11)</sub>
 <a id="clase-18-11"></a>
-- **18-11 · [Representación en los actos jurídicos 📄](../clases/18/18-11.md)** — Explica cómo una persona puede actuar por otra y cuáles son los efectos. Sirve para entender mandatos, poderes y representantes legales.  
+- **18-11 · [Corporaciones y fundaciones 📄](../clases/18/18-11.md)** — Explica estas dos figuras de personas jurídicas sin fines de lucro y sus diferencias. Prepara el estudio de fundaciones, corporaciones y organizaciones sin fines de lucro del módulo sobre ese tema, en el Bloque I.  
   <sub>[← 18-10](#clase-18-10) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-12 →](#clase-18-12)</sub>
 <a id="clase-18-12"></a>
-- **18-12 · [Ineficacia: nulidad absoluta y relativa 📄](../clases/18/18-12.md)** — Presenta estas dos sanciones por defectos de validez, quién puede pedirlas y qué efectos tienen.  
+- **18-12 · [Concepto y clasificación de los bienes 📄](../clases/18/18-12.md)** — Explica cómo se clasifican las cosas y por qué la clasificación importa para su régimen. Sirve de base para propiedad y contratos.  
   <sub>[← 18-11](#clase-18-11) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-13 →](#clase-18-13)</sub>
 <a id="clase-18-13"></a>
-- **18-13 · [Inoponibilidad y otras sanciones de ineficacia 📄](../clases/18/18-13.md)** — Explica estas otras sanciones cuando un acto no produce efectos frente a terceros. Sirve para completar el mapa de la ineficacia.  
+- **18-13 · [Bienes corporales e incorporales, muebles e inmuebles 📄](../clases/18/18-13.md)** — Distingue las cosas que se pueden tocar de las que no, y las que se mueven de las que no.  
   <sub>[← 18-12](#clase-18-12) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-14 →](#clase-18-14)</sub>
 <a id="clase-18-14"></a>
-- **18-14 · [Interpretación del acto jurídico 📄](../clases/18/18-14.md)** — Enseña cómo se determina el sentido de lo que las partes quisieron. Se aplican criterios de lectura con ejemplos FICTICIOS.  
+- **18-14 · [Bienes nacionales de uso público y bienes fiscales 📄](../clases/18/18-14.md)** — Explica qué cosas son de uso de todos y cuáles pertenecen al Estado. Sirve para saber qué se puede adquirir y qué no.  
   <sub>[← 18-13](#clase-18-13) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-15 →](#clase-18-15)</sub>
 <a id="clase-18-15"></a>
-- **18-15 · [Principios generales: buena fe, abuso del derecho y fraude a la ley 📄](../clases/18/18-15.md)** — Presenta los principios que moderan el ejercicio de derechos y evitan conductas desleales. Se analiza cómo se invocan en casos concretos.  
+- **18-15 · [El patrimonio y sus características 📄](../clases/18/18-15.md)** — Presenta el patrimonio como conjunto de derechos y obligaciones de una persona y sus rasgos. Sirve para entender cómo responde una persona por sus deudas.  
   <sub>[← 18-14](#clase-18-14) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-16 →](#clase-18-16)</sub>
 <a id="clase-18-16"></a>
-- **18-16 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/18/18-16.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **18-16 · [Derechos de la personalidad: honor, imagen e intimidad 📄](../clases/18/18-16.md)** — Presenta los derechos que protegen la dignidad y la vida privada y cómo se reclaman.  
   <sub>[← 18-15](#clase-18-15) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-17 →](#clase-18-17)</sub>
 <a id="clase-18-17"></a>
-- **18-17 · [Evaluación aplicada 📄](../clases/18/18-17.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **18-17 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/18/18-17.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 18-16](#clase-18-16) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-18 →](#clase-18-18)</sub>
 <a id="clase-18-18"></a>
-- **18-18 · [Integración y control de vigencia 📄](../clases/18/18-18.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 18-17](#clase-18-17) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [19-01 →](modulo-19.md#clase-19-01)</sub>
+- **18-18 · [Evaluación aplicada 📄](../clases/18/18-18.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 18-17](#clase-18-17) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-19 →](#clase-18-19)</sub>
+<a id="clase-18-19"></a>
+- **18-19 · [Integración y control de vigencia 📄](../clases/18/18-19.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 18-18](#clase-18-18) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [19-01 →](modulo-19.md#clase-19-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Requisitos de existencia y de validez
+### Persona natural y persona jurídica
 
-La existencia es lo mínimo para que el acto exista (voluntad, objeto, causa, y a veces solemnidades). La validez exige que esos elementos estén sanos. Como una casa FICTICIA: puede existir una construcción mal hecha y no ser habitable.
+La natural es el ser humano; la jurídica es una organización a la que el Derecho reconoce como sujeto propio, como una fundación o una corporación. Una asociación FICTICIA de vecinos puede tener derechos y deudas distintas de las de sus miembros.
 
-### Vicios del consentimiento
+### Capacidad de goce y de ejercicio
 
-Son defectos de la voluntad: error, fuerza y dolo. La voluntad existe, pero está afectada, y por eso el acto puede anularse.
+La primera es poder ser titular de derechos; la segunda, poder ejercerlos por sí mismo. Un niño tiene capacidad de goce pero necesita un representante para ejercer ciertos actos.
 
-### Solemnidades
+### Atributos de la personalidad
 
-Son formalidades exigidas por la ley para ciertos actos, sin las cuales el acto no existe o es nulo. Como firmar ante un funcionario o escriturar.
+Son rasgos jurídicos inseparables de la persona: nombre, domicilio, estado civil, nacionalidad, capacidad y patrimonio. Permiten identificarla e imputarle derechos y deberes.
 
-### Representación
+### Clasificación de los bienes
 
-Es actuar en nombre de otro de modo que los efectos recaigan en el representado. Puede ser legal (por ley), voluntaria (por mandato) o judicial.
+Se agrupan en corporales e incorporales, muebles e inmuebles y otras categorías. La clasificación importa porque cada tipo tiene reglas distintas de transferencia, prueba y protección.
 
-### Ineficacia
+### Patrimonio
 
-Es el género de situaciones en que un acto no produce sus efectos: nulidad, inoponibilidad, resolución y otras. Cada una se diferencia por su causa y su remedio.
+Es el conjunto de derechos y obligaciones apreciables en dinero de una persona. Funciona como una bolsa que responde por sus deudas.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Confundir nulidad con inexistencia | Son sanciones distintas, con requisitos y efectos propios. |
-| Pensar que cualquier error anula el acto | Solo ciertos errores, con ciertas características, son vicio del consentimiento. |
-| Creer que el dolo es siempre delito | Como vicio civil tiene un alcance propio, distinto del penal. |
-| Creer que el representante puede actuar sin límites | El representante actúa dentro de los límites de su poder. |
-| Confundir inoponibilidad con nulidad | El acto inoponible es válido entre las partes, pero no afecta a terceros. |
-| Usar un ejemplo real sin fuente | Los ejemplos del módulo son FICTICIOS; las normas se verifican en fuente oficial. |
+| Confundir capacidad con personalidad | Toda persona tiene personalidad; la capacidad de ejercicio puede estar limitada. |
+| Pensar que un incapaz no puede tener derechos | Los tiene, pero actúa mediante representante o autorización según el caso. |
+| Creer que las personas jurídicas son lo mismo que sus miembros | Tienen patrimonio y responsabilidad propios. |
+| Clasificar bienes solo por su apariencia | La clasificación depende de la naturaleza y de la ley, no solo de si algo se ve o se toca. |
+| Confundir patrimonio con bienes | El patrimonio incluye también las deudas y obligaciones. |
+| Citar un artículo del Código sin revisar su versión actual | Se verifica en la fuente oficial con fecha de consulta. |
 
 ## ✅ Al terminar podrás
 
-- Explicarás qué es un acto jurídico y lo diferenciarás de un hecho jurídico.
-- Aplicarás los requisitos de existencia y de validez a un caso ficticio.
-- Reconocerás error, fuerza y dolo y sus consecuencias.
-- Distinguirás solemnidades y formalidades.
-- Explicarás cómo funciona la representación.
-- Compararás nulidad, inoponibilidad y otras sanciones de ineficacia.
+- Explicarás la estructura y finalidad del Código Civil chileno.
+- Determinarás cuándo empieza y termina la existencia de la persona natural.
+- Distinguirás atributos de la personalidad y capacidad de goce y de ejercicio.
+- Clasificarás un caso de incapacidad como absoluta o relativa.
+- Explicarás qué son las corporaciones y fundaciones y cómo se constituyen.
+- Clasificarás bienes y aplicarás la noción de patrimonio a un caso ficticio.
 
 ## 📚 Cómo estudiar el módulo
 
-Arma una tabla con una fila por requisito y tres columnas: qué es, qué pasa si falta y un ejemplo FICTICIO. Luego resuelve ejercicios cortos: «Un contrato firmado bajo amenaza, ¿es válido?», «Un acto sin la solemnidad exigida, ¿existe?». Para cada uno, explica la sanción y por qué.
+Haz un cuadro con las clases de incapacidad y quién actúa por cada incapaz. Luego arma un segundo cuadro con la clasificación de bienes y un ejemplo FICTICIO de cada tipo (un reloj, una deuda por cobrar, un terreno).
 
-Dedica una sesión a las sanciones de ineficacia con un diagrama de decisión: ¿falta un requisito? ¿hay vicio? ¿hay terceros afectados? Usa el laboratorio para casos guiados y la evaluación de cierre para comprobar que distingues cada sanción. Verifica las normas en fuente oficial con fecha de consulta.
+Resuelve ejercicios cortos: «Una niña inventada hereda un bien; ¿quién la representa?», «Una fundación imaginaria compra un inmueble; ¿qué se necesita?». En el laboratorio repetirás estos casos con corrección guiada, y la evaluación de cierre comprobará que distingues persona, bien y patrimonio. Para cualquier cita de norma, usa la Biblioteca del Congreso y anota la fecha.
 
 ## 🏛️ Fuentes del módulo
 
@@ -161,11 +164,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Civil y reglas sobre actos jurídicos con texto actualizado. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Aplicación judicial de nulidad y vicios del consentimiento. |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas del sector justicia; las formalidades de los actos se consultan en Ley Chile. |
-| [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación oficial de cambios normativos. |
-| [Servicio de Registro Civil e Identificación](https://www.registrocivil.cl) | Registros relacionados con ciertos actos solemnes. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Civil y normas conexas con texto actualizado. |
+| [Servicio de Registro Civil e Identificación](https://www.registrocivil.cl) | Registro de estado civil e inscripción de personas. |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Información institucional sobre personas jurídicas sin fines de lucro. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales civiles y sentencias sobre personas, capacidad y bienes. |
+| [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación oficial de normas civiles. |
 
 ## 🔗 Dónde encaja
 
@@ -173,7 +176,8 @@ Este módulo pertenece al [bloque C](../bloques/C/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 17 · Personas y bienes](modulo-17.md)
+- [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)
+- [Módulo 02 · Historia del Derecho](modulo-02.md)
 
 ## 📚 Clases
 
@@ -181,168 +185,183 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 18-01 | [Hecho jurídico y acto jurídico: concepto y clasificación](../clases/18/18-01.md) | contenido | borrador |
-| 18-02 | [Clasificación de los actos jurídicos](../clases/18/18-02.md) | contenido | borrador |
-| 18-03 | [Requisitos de existencia y de validez](../clases/18/18-03.md) | contenido | borrador |
-| 18-04 | [La voluntad y la manifestación de voluntad](../clases/18/18-04.md) | contenido | borrador |
-| 18-05 | [El error como vicio del consentimiento](../clases/18/18-05.md) | contenido | borrador |
-| 18-06 | [La fuerza como vicio del consentimiento](../clases/18/18-06.md) | contenido | borrador |
-| 18-07 | [El dolo como vicio del consentimiento](../clases/18/18-07.md) | contenido | borrador |
-| 18-08 | [Objeto lícito y causa lícita](../clases/18/18-08.md) | contenido | borrador |
-| 18-09 | [Solemnidades y formalidades](../clases/18/18-09.md) | contenido | borrador |
-| 18-10 | [Modalidades: condición, plazo y modo](../clases/18/18-10.md) | contenido | borrador |
-| 18-11 | [Representación en los actos jurídicos](../clases/18/18-11.md) | contenido | borrador |
-| 18-12 | [Ineficacia: nulidad absoluta y relativa](../clases/18/18-12.md) | contenido | borrador |
-| 18-13 | [Inoponibilidad y otras sanciones de ineficacia](../clases/18/18-13.md) | contenido | borrador |
-| 18-14 | [Interpretación del acto jurídico](../clases/18/18-14.md) | contenido | borrador |
-| 18-15 | [Principios generales: buena fe, abuso del derecho y fraude a la ley](../clases/18/18-15.md) | contenido | borrador |
-| 18-16 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/18/18-16.md) | cierre | borrador |
-| 18-17 | [Evaluación aplicada](../clases/18/18-17.md) | cierre | borrador |
-| 18-18 | [Integración y control de vigencia](../clases/18/18-18.md) | cierre | borrador |
+| 18-01 | [El Código Civil chileno: estructura y principios](../clases/18/18-01.md) | contenido | borrador |
+| 18-02 | [Concepto de persona y personalidad jurídica](../clases/18/18-02.md) | contenido | borrador |
+| 18-03 | [Comienzo de la existencia de la persona natural](../clases/18/18-03.md) | contenido | borrador |
+| 18-04 | [Fin de la existencia: muerte natural y muerte presunta](../clases/18/18-04.md) | contenido | borrador |
+| 18-05 | [Atributos de la personalidad: nombre y estado civil](../clases/18/18-05.md) | contenido | borrador |
+| 18-06 | [Cambio de nombre y rectificación de partidas del Registro Civil](../clases/18/18-06.md) | contenido | borrador |
+| 18-07 | [Atributos de la personalidad: domicilio y nacionalidad](../clases/18/18-07.md) | contenido | borrador |
+| 18-08 | [Capacidad de goce y capacidad de ejercicio](../clases/18/18-08.md) | contenido | borrador |
+| 18-09 | [Incapacidades absolutas y relativas](../clases/18/18-09.md) | contenido | borrador |
+| 18-10 | [Personas jurídicas: concepto, clases y constitución](../clases/18/18-10.md) | contenido | borrador |
+| 18-11 | [Corporaciones y fundaciones](../clases/18/18-11.md) | contenido | borrador |
+| 18-12 | [Concepto y clasificación de los bienes](../clases/18/18-12.md) | contenido | borrador |
+| 18-13 | [Bienes corporales e incorporales, muebles e inmuebles](../clases/18/18-13.md) | contenido | borrador |
+| 18-14 | [Bienes nacionales de uso público y bienes fiscales](../clases/18/18-14.md) | contenido | borrador |
+| 18-15 | [El patrimonio y sus características](../clases/18/18-15.md) | contenido | borrador |
+| 18-16 | [Derechos de la personalidad: honor, imagen e intimidad](../clases/18/18-16.md) | contenido | borrador |
+| 18-17 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/18/18-17.md) | cierre | borrador |
+| 18-18 | [Evaluación aplicada](../clases/18/18-18.md) | cierre | borrador |
+| 18-19 | [Integración y control de vigencia](../clases/18/18-19.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
-129 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+140 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
 
-- **[abuso del derecho](../../docs/glosarios/letra-a.md):** Usar un derecho propio con el único fin de perjudicar a otro.
-- **[acto a título gratuito](../../docs/glosarios/letra-a.md):** Es el que beneficia a una persona sin que esta pague nada a cambio, como una donación.
-- **[acto a título oneroso](../../docs/glosarios/letra-a.md):** Es el que beneficia a ambas partes, que se dan algo una a la otra, como una compraventa.
-- **[acto de administración](../../docs/glosarios/letra-a.md):** Es el que busca conservar o hacer producir los bienes, como arrendar una casa.
-- **[acto de disposición](../../docs/glosarios/letra-a.md):** Es el que cambia la propiedad de un bien, como venderlo o regalarlo.
-- **[acto entre vivos](../../docs/glosarios/letra-a.md):** Es el que produce efectos mientras las personas viven, como una compraventa.
-- **[acto humano](../../docs/glosarios/letra-a.md):** Conducta voluntaria de una persona.
-- **[acto jurídico](../../docs/glosarios/letra-a.md):** Es una decisión de una persona hecha para producir un efecto que la ley reconoce, como vender una casa.
-- **[acto jurídico bilateral](../../docs/glosarios/letra-a.md):** Es el que nace del acuerdo entre dos o más personas, como un contrato.
-- **[acto jurídico unilateral](../../docs/glosarios/letra-a.md):** Es el que nace de la voluntad de una sola persona, como un testamento.
-- **[acto por causa de muerte](../../docs/glosarios/letra-a.md):** Es el que produce efectos recién cuando la persona fallece, como un testamento.
-- **[actuación de oficio](../../docs/glosarios/letra-a.md):** Cuando un juez o autoridad actúa sin que nadie se lo pida.
-- **[afirmación atómica](../../docs/glosarios/letra-a.md):** Frase mínima que puede ser verdadera o falsa por sí sola.
-- **[agencia oficiosa](../../docs/glosarios/letra-a.md):** Cuando alguien administra los asuntos de otra persona sin que se lo hayan pedido, para evitarle un perjuicio.
+- **[activo del patrimonio](../../docs/glosarios/letra-a.md):** Son los bienes y derechos que alguien tiene a su favor.
+- **[afectación](../../docs/glosarios/letra-a.md):** Destinar un bien a un fin determinado.
+- **[ajuar](../../docs/glosarios/letra-a.md):** El conjunto de muebles de una casa habitada.
 - **[alucinación de la inteligencia artificial](../../docs/glosarios/letra-a.md):** Cuando un sistema de inteligencia artificial inventa algo y lo presenta como cierto.
-- **[amenaza legítima](../../docs/glosarios/letra-a.md):** Avisar que se ejercerá un derecho por las vías que corresponden.
-- **[asignatario modal](../../docs/glosarios/letra-a.md):** Quien recibe algo con el encargo de destinarlo a un fin.
-- **[bitácora de verificación](../../docs/glosarios/letra-b.md):** Registro de qué se comprobó, cuándo y con qué resultado.
-- **[buena fe](../../docs/glosarios/letra-b.md):** Actuar con honestidad y lealtad en los acuerdos y en el cumplimiento.
-- **[buena fe objetiva](../../docs/glosarios/letra-b.md):** Deber de comportarse con lealtad y corrección.
-- **[buena fe subjetiva](../../docs/glosarios/letra-b.md):** Creer honestamente que se actúa conforme a Derecho.
+- **[ánimo de permanencia](../../docs/glosarios/letra-a.md):** La intención de quedarse en un lugar.
+- **[apellido](../../docs/glosarios/letra-a.md):** La parte del nombre que viene de los padres.
+- **[atributo de la personalidad](../../docs/glosarios/letra-a.md):** Rasgo que toda persona tiene por el solo hecho de serlo, como el nombre o el domicilio.
+- **[balance](../../docs/glosarios/letra-b.md):** Cuadro de lo que una entidad tiene y debe en una fecha.
+- **[bien](../../docs/glosarios/letra-b.md):** Cosa que sirve y sobre la que puede haber derechos.
+- **[bien consumible](../../docs/glosarios/letra-b.md):** Es una cosa que se acaba al usarla, como la comida o el combustible.
+- **[bien corporal](../../docs/glosarios/letra-b.md):** Cosa que se puede ver y tocar, como una casa, un auto o un libro.
+- **[bien de familia](../../docs/glosarios/letra-b.md):** Es una casa que la ley protege para que no se pierda por deudas ni se venda fácilmente.
+- **[bien de uso público](../../docs/glosarios/letra-b.md):** Son los espacios que todos pueden usar, como plazas, calles y playas.
+- **[bien fiscal](../../docs/glosarios/letra-b.md):** Bien del Estado que no está abierto al uso de todos, como un edificio de un servicio público.
+- **[bien fiscal (Estado)](../../docs/glosarios/letra-b.md):** Son bienes del Estado que no usa el público en general, como edificios de oficinas.
+- **[bien fungible](../../docs/glosarios/letra-b.md):** Es una cosa intercambiable por otra igual, como el dinero o el trigo.
+- **[bien incorporal](../../docs/glosarios/letra-b.md):** Es un derecho que no se puede tocar, como un crédito o una deuda a favor.
+- **[bien inembargable](../../docs/glosarios/letra-b.md):** Bien que no se puede embargar para cobrar una deuda.
+- **[bien inmueble](../../docs/glosarios/letra-b.md):** Cosa que no se puede mover, como un terreno o una casa.
+- **[bien mueble](../../docs/glosarios/letra-b.md):** Cosa que se puede trasladar de un lugar a otro, como un vehículo o un mueble.
+- **[bien mueble por naturaleza](../../docs/glosarios/letra-b.md):** Es un objeto que se puede mover de un lugar a otro, como un auto o un celular.
+- **[bien nacional](../../docs/glosarios/letra-b.md):** Es un bien que pertenece al Estado y a toda la nación, como una calle o una playa.
+- **[bien público](../../docs/glosarios/letra-b.md):** Es lo que pertenece a la nación y sirve a toda la comunidad.
+- **[bien singular](../../docs/glosarios/letra-b.md):** Es una cosa considerada sola, como un libro o una silla.
+- **[bienes nacionales de uso público](../../docs/glosarios/letra-b.md):** Bienes del Estado que usa toda la gente, como calles, plazas y playas.
+- **[cambio de nombre](../../docs/glosarios/letra-c.md):** Es el trámite para modificar legalmente el nombre propio o los apellidos de una persona.
 - **[capacidad](../../docs/glosarios/letra-c.md):** Es la aptitud de una persona para tener derechos y para ejercerlos por sí misma.
 - **[capacidad de ejercicio](../../docs/glosarios/letra-c.md):** La posibilidad de celebrar actos y contratos por uno mismo, sin necesitar a otra persona.
-- **[capacidad para contratar](../../docs/glosarios/letra-c.md):** Es la aptitud de las partes para firmar un contrato válido por sí mismas.
-- **[causa](../../docs/glosarios/letra-c.md):** La razón que movió a alguien a obligarse, que debe ser real y lícita.
-- **[causa del acto jurídico](../../docs/glosarios/letra-c.md):** Es la razón inmediata por la que alguien se obliga, como recibir el precio al vender.
-- **[causa ilícita](../../docs/glosarios/letra-c.md):** Es cuando el motivo del negocio va contra la ley, el orden público o las buenas costumbres.
-- **[cesionario](../../docs/glosarios/letra-c.md):** Quien recibe los derechos que otro le traspasa.
-- **[condición](../../docs/glosarios/letra-c.md):** Un hecho futuro e incierto del que depende que un derecho nazca o desaparezca.
-- **[condición fallida](../../docs/glosarios/letra-c.md):** Condición que ya se sabe que no se va a cumplir.
-- **[condición potestativa](../../docs/glosarios/letra-c.md):** Condición que depende de la voluntad de una parte.
-- **[condición resolutoria](../../docs/glosarios/letra-c.md):** Es un hecho futuro e incierto que, si ocurre, hace desaparecer un derecho ya adquirido.
-- **[condición suspensiva](../../docs/glosarios/letra-c.md):** Es un hecho futuro e incierto del que depende que el derecho nazca.
-- **[condonación](../../docs/glosarios/letra-c.md):** Perdonar una deuda.
-- **[consensualismo](../../docs/glosarios/letra-c.md):** Regla de que basta el acuerdo para obligarse, salvo excepciones.
-- **[consentimiento](../../docs/glosarios/letra-c.md):** Es el acuerdo de las partes en celebrar un contrato.
-- **[contraescritura](../../docs/glosarios/letra-c.md):** Documento que cambia en secreto o después lo pactado en una escritura.
-- **[convención](../../docs/glosarios/letra-c.md):** Es un acuerdo entre personas para crear, cambiar o terminar derechos.
+- **[capacidad de goce](../../docs/glosarios/letra-c.md):** El derecho de toda persona a tener derechos y obligaciones, aunque no pueda actuar sola.
+- **[código](../../docs/glosarios/letra-c.md):** Ley extensa que reúne y ordena las reglas de toda una materia.
+- **[Código Civil](../../docs/glosarios/letra-c.md):** Es el gran libro de la ley que ordena las reglas básicas de la vida privada: personas, familia, bienes, herencias y contratos.
+- **[comurientes](../../docs/glosarios/letra-c.md):** Son personas que mueren en el mismo accidente y no se sabe quién murió primero.
+- **[conmorientes](../../docs/glosarios/letra-c.md):** Personas que mueren en un mismo suceso sin saberse quién murió primero.
+- **[corporación](../../docs/glosarios/letra-c.md):** Grupo de personas que se une de manera estable para un fin común que no es ganar dinero.
+- **[cosa](../../docs/glosarios/letra-c.md):** Es cualquier objeto o realidad que puede ser sujeto de derechos, como un auto, una casa o un crédito.
 - **[cosa accesoria](../../docs/glosarios/letra-c.md):** Cosa que acompaña y sigue la suerte de otra principal.
-- **[cosa comerciable](../../docs/glosarios/letra-c.md):** Cosa que puede ser objeto de negocios entre particulares.
-- **[cosa litigiosa](../../docs/glosarios/letra-c.md):** Cosa cuyo dueño se está discutiendo en juicio.
-- **[cronología de hechos](../../docs/glosarios/letra-c.md):** Lista de hechos y documentos ordenados por fecha.
-- **[declaración de voluntad](../../docs/glosarios/letra-d.md):** La señal exterior con que se da a conocer lo que se quiere.
+- **[cosa corporal](../../docs/glosarios/letra-c.md):** Cosa que tiene materia y se puede percibir por los sentidos.
+- **[cosa incorporal](../../docs/glosarios/letra-c.md):** Cosa que no es material: consiste en derechos.
+- **[criatura que está por nacer](../../docs/glosarios/letra-c.md):** Es el bebé aún no nacido, a quien la ley protege y le reserva sus derechos hasta que nazca.
+- **[declaración de muerte presunta](../../docs/glosarios/letra-d.md):** Es la decisión del juez que da por muerta a una persona desaparecida que no da noticias por mucho tiempo.
+- **[defensor de ausentes](../../docs/glosarios/letra-d.md):** Auxiliar de la justicia que cuida los intereses de quien no está.
+- **[delación de la asignación](../../docs/glosarios/letra-d.md):** El momento en que la ley llama a alguien a aceptar o rechazar una herencia o legado.
 - **[demente](../../docs/glosarios/letra-d.md):** Es la persona con una enfermedad mental grave que le impide manejar sus asuntos, según el término antiguo del Código.
-- **[doctrina de los actos propios](../../docs/glosarios/letra-d.md):** No se puede contradecir después la conducta que generó confianza en otro.
-- **[dolo bueno](../../docs/glosarios/letra-d.md):** La exageración publicitaria tolerada en el comercio.
-- **[dolo (civil)](../../docs/glosarios/letra-d.md):** Engaño o maniobra para que alguien celebre un acuerdo.
-- **[dolo como engaño](../../docs/glosarios/letra-d.md):** Es engañar a alguien con maniobras para que contrate.
-- **[dolo como vicio del consentimiento](../../docs/glosarios/letra-d.md):** Engaño que lleva a alguien a contratar.
-- **[dolo principal e incidental](../../docs/glosarios/letra-d.md):** Es la diferencia entre un engaño que hizo contratar y uno que solo hizo contratar peor.
-- **[elemento contextual](../../docs/glosarios/letra-e.md):** Entender una parte mirando el resto del texto y la conducta.
-- **[elementos de la esencia, de la naturaleza y accidentales](../../docs/glosarios/letra-e.md):** Son las partes de un contrato: lo imprescindible, lo que va de forma automática y lo que se agrega.
-- **[enajenación](../../docs/glosarios/letra-e.md):** Traspasar un bien o gravarlo con un derecho de otro.
-- **[error](../../docs/glosarios/letra-e.md):** Equivocarse sobre un aspecto importante al celebrar un contrato.
-- **[error accidental](../../docs/glosarios/letra-e.md):** Es un error sobre una cualidad secundaria de la cosa, que importa solo si fue lo que movió a contratar.
-- **[error de derecho](../../docs/glosarios/letra-e.md):** Es equivocarse sobre la ley, creer que algo está permitido cuando no lo está.
-- **[error de hecho](../../docs/glosarios/letra-e.md):** Es equivocarse sobre un dato real del negocio, como creer que compro un caballo y es una yegua.
-- **[error en la calidad de la cosa](../../docs/glosarios/letra-e.md):** Equivocarse sobre una cualidad de la cosa que se contrata.
-- **[error obstáculo](../../docs/glosarios/letra-e.md):** Es un error tan grande que las partes no se están entendiendo ni sobre lo básico del negocio.
-- **[error sobre la persona](../../docs/glosarios/letra-e.md):** Es equivocarse sobre quién es la otra parte, cuando esa persona era decisiva para el contrato.
-- **[error sustancial](../../docs/glosarios/letra-e.md):** Es un error sobre la calidad esencial de lo que se compra, como creer que es oro y es bronce.
-- **[excepción](../../docs/glosarios/letra-e.md):** Defensa que busca frenar o dejar sin efecto lo que se cobra o demanda.
-- **[excusabilidad del error](../../docs/glosarios/letra-e.md):** Exigencia de que el error no venga de un descuido grave propio.
-- **[formalidad de publicidad](../../docs/glosarios/letra-f.md):** Es una forma que busca que otros se enteren del acto, como inscribirlo o notificarlo.
-- **[formalidad habilitante](../../docs/glosarios/letra-f.md):** Es una autorización que permite a un incapaz actuar, como el permiso del juez.
-- **[formalidad por vía de prueba](../../docs/glosarios/letra-f.md):** Es una forma que sirve para probar el acto, pero que no lo hace nulo si falta.
-- **[fraude a la ley](../../docs/glosarios/letra-f.md):** Es usar un camino aparentemente legal para lograr algo que la ley prohíbe.
-- **[fuerza](../../docs/glosarios/letra-f.md):** Presión o amenaza grave que lleva a alguien a firmar algo que no quería.
-- **[fuerza física y moral](../../docs/glosarios/letra-f.md):** Es amenazar o presionar a alguien para que firme algo que no quería.
-- **[gratuito](../../docs/glosarios/letra-g.md):** Acto en que solo una parte se beneficia.
-- **[hecho en sentido amplio](../../docs/glosarios/letra-h.md):** Cualquier suceso que ocurre en el mundo.
-- **[hecho jurídico natural](../../docs/glosarios/letra-h.md):** Suceso de la naturaleza que produce efectos legales, como la muerte.
-- **[hecho simple o material](../../docs/glosarios/letra-h.md):** Suceso al que el Derecho no le da consecuencias.
-- **[ignorancia](../../docs/glosarios/letra-i.md):** No saber algo.
+- **[derecho a la honra](../../docs/glosarios/letra-d.md):** Es el derecho a que no se dañe la buena fama y dignidad de una persona.
+- **[derecho a la imagen](../../docs/glosarios/letra-d.md):** Es el derecho a que nadie use mi foto o mi imagen sin permiso.
+- **[derecho a la intimidad](../../docs/glosarios/letra-d.md):** Es el derecho a que se respete la vida privada de cada persona.
+- **[Derecho civil](../../docs/glosarios/letra-d.md):** Parte del Derecho que ordena la vida privada corriente: personas, bienes, contratos, familia y herencias.
+- **[derecho eventual del que está por nacer](../../docs/glosarios/letra-d.md):** Derecho que queda esperando hasta que la criatura nazca.
+- **[derecho extrapatrimonial](../../docs/glosarios/letra-d.md):** Derecho que no tiene un valor directo en dinero.
+- **[derecho personal](../../docs/glosarios/letra-d.md):** Es un derecho que se tiene contra una persona determinada, como el derecho a que me paguen una deuda.
+- **[derecho real](../../docs/glosarios/letra-d.md):** Es un derecho que se tiene directamente sobre una cosa, como ser dueño de una casa.
+- **[derechos de la personalidad](../../docs/glosarios/letra-d.md):** Derechos que protegen aspectos propios de cada persona, como su honor, su imagen y su vida privada.
+- **[día presuntivo de la muerte](../../docs/glosarios/letra-d.md):** La fecha que el juez fija como aquella en que murió un desaparecido.
+- **[disipador](../../docs/glosarios/letra-d.md):** Es quien gasta sin sentido todo su dinero y por eso un juez puede limitarle la administración de sus bienes.
+- **[disipador interdicto](../../docs/glosarios/letra-d.md):** Quien, por decisión judicial, no puede manejar sus bienes por malgastarlos.
+- **[disociación de datos](../../docs/glosarios/letra-d.md):** Tratar datos de modo que no se sepa de quién son.
+- **[disolución](../../docs/glosarios/letra-d.md):** El fin de la existencia de una sociedad u organización, o de un vínculo.
+- **[domicilio](../../docs/glosarios/letra-d.md):** El lugar donde una persona vive o donde la ley considera que está para ciertos efectos.
+- **[domicilio civil](../../docs/glosarios/letra-d.md):** Es el lugar donde una persona vive con ánimo de quedarse, y que importa para trámites y juicios.
+- **[domicilio especial o convencional](../../docs/glosarios/letra-d.md):** El domicilio que las partes pactan para un contrato.
+- **[domicilio legal](../../docs/glosarios/letra-d.md):** El domicilio que la ley le asigna a alguien por su situación.
+- **[domicilio político](../../docs/glosarios/letra-d.md):** Es el lugar de la nación o región donde alguien vive, sin importar en qué casa exacta.
+- **[ejecución sobre los bienes](../../docs/glosarios/letra-e.md):** Perseguir los bienes del deudor para cobrar.
+- **[emancipación](../../docs/glosarios/letra-e.md):** Es cuando un hijo menor sale del control legal de sus padres.
+- **[error manifiesto](../../docs/glosarios/letra-e.md):** El error que salta a la vista al leer la inscripción o sus antecedentes.
+- **[estado civil](../../docs/glosarios/letra-e.md):** La situación de una persona frente a la familia: soltera, casada, viuda, etc.
+- **[estatutos](../../docs/glosarios/letra-e.md):** Las reglas internas de una organización: su nombre, objetivos, forma de decidir y de elegir autoridades.
+- **[existencia legal de la persona](../../docs/glosarios/letra-e.md):** Es el momento desde el cual la ley reconoce a alguien como persona, al nacer.
+- **[existencia natural](../../docs/glosarios/letra-e.md):** La vida antes de nacer.
+- **[extracto](../../docs/glosarios/letra-e.md):** Resumen de una solicitud o resolución que se publica para que otros se enteren.
+- **[fines de lucro](../../docs/glosarios/letra-f.md):** Son las ganancias que una organización busca repartir entre sus integrantes.
+- **[fundación](../../docs/glosarios/letra-f.md):** Organización creada para usar un conjunto de bienes en un fin determinado, como ayudar o educar.
+- **[fusión de entidades](../../docs/glosarios/letra-f.md):** Unión de dos o más organizaciones en una.
+- **[guarda](../../docs/glosarios/letra-g.md):** Es la institución legal para proteger a una persona incapaz y manejar sus asuntos.
+- **[habitación o morada](../../docs/glosarios/letra-h.md):** Lugar donde alguien está de paso o accidentalmente.
+- **[hecho probado](../../docs/glosarios/letra-h.md):** Hecho que se da por acreditado.
+- **[herederos presuntivos](../../docs/glosarios/letra-h.md):** Quienes habrían heredado al desaparecido en la fecha que se presume que murió.
 - **[impúber](../../docs/glosarios/letra-i.md):** Es un niño menor de cierta edad, que la ley considera sin capacidad para actuar solo.
+- **[impugnación](../../docs/glosarios/letra-i.md):** Atacar en juicio la verdad de algo declarado, por ejemplo una paternidad.
 - **[incapacidad absoluta](../../docs/glosarios/letra-i.md):** Situación de quien no puede actuar jurídicamente por sí mismo bajo ningún caso y necesita siempre a un representante.
+- **[incapacidad particular](../../docs/glosarios/letra-i.md):** Prohibición de ciertos actos a ciertas personas.
 - **[incapacidad relativa](../../docs/glosarios/letra-i.md):** Situación de quien puede actuar solo con ayuda o autorización de su representante.
-- **[ineficacia](../../docs/glosarios/letra-i.md):** Que un acto no produzca efectos, del todo o frente a algunos.
-- **[inoponibilidad](../../docs/glosarios/letra-i.md):** Cuando un acto válido no puede afectar a personas ajenas a él.
-- **[integración](../../docs/glosarios/letra-i.md):** Llenar lo que el contrato o la ley no dijeron.
-- **[intención de los contratantes](../../docs/glosarios/letra-i.md):** Lo que las partes quisieron de verdad al contratar.
-- **[interpretación de los contratos](../../docs/glosarios/letra-i.md):** Es descubrir qué quisieron realmente las partes cuando el contrato es poco claro.
-- **[justo temor](../../docs/glosarios/letra-j.md):** Miedo razonable considerando la edad, sexo y condición de quien lo sufre.
-- **[lesión](../../docs/glosarios/letra-l.md):** Es el perjuicio económico que sufre quien da mucho más de lo que recibe en un negocio.
-- **[mal irreparable y grave](../../docs/glosarios/letra-m.md):** Daño serio que sería muy difícil deshacer.
-- **[manifestación de voluntad](../../docs/glosarios/letra-m.md):** Es expresar de algún modo la decisión, por palabras, por escrito o por hechos.
-- **[manifestación expresa de voluntad](../../docs/glosarios/letra-m.md):** Decir lo que se quiere de forma directa.
-- **[manifestación tácita de voluntad](../../docs/glosarios/letra-m.md):** Voluntad que se deduce de lo que alguien hace.
-- **[modalidad](../../docs/glosarios/letra-m.md):** Cláusula que cambia los efectos normales de un acto, como un plazo.
-- **[modo](../../docs/glosarios/letra-m.md):** Es una carga que se impone a quien recibe algo, como destinar una herencia a una obra.
-- **[nulidad](../../docs/glosarios/letra-n.md):** Es la sanción que deja sin efecto un acto por no cumplir lo que la ley exige para su validez.
-- **[nulidad absoluta](../../docs/glosarios/letra-n.md):** Sanción que deja sin efecto un acto por un defecto grave que interesa a toda la sociedad.
-- **[nulidad relativa](../../docs/glosarios/letra-n.md):** Sanción que permite anular un acto solo a la persona que protege, por ejemplo quien fue engañado.
-- **[objeto del acto jurídico](../../docs/glosarios/letra-o.md):** Es sobre qué recae el acuerdo: la cosa que se da o el servicio que se presta.
-- **[objeto determinado o determinable](../../docs/glosarios/letra-o.md):** Que se sabe qué es, o puede llegar a saberse.
-- **[objeto ilícito](../../docs/glosarios/letra-o.md):** Algo que la ley prohíbe contratar, como vender lo que no se puede vender.
-- **[oneroso](../../docs/glosarios/letra-o.md):** Acto en que las dos partes ganan algo y ponen algo.
-- **[opinión legal](../../docs/glosarios/letra-o.md):** Respuesta razonada de un abogado sobre una consulta, con su grado de seguridad.
+- **[incapaz](../../docs/glosarios/letra-i.md):** Persona a la que la ley no deja actuar por sí sola.
+- **[información sumaria de testigos](../../docs/glosarios/letra-i.md):** Prueba breve, sin juicio contra nadie, para acreditar un hecho.
+- **[inmueble por adherencia](../../docs/glosarios/letra-i.md):** Es un objeto que está pegado a un terreno, como un árbol o una construcción.
+- **[inmueble por destinación](../../docs/glosarios/letra-i.md):** Es un objeto móvil que se pone al servicio de un terreno de forma permanente y se considera parte de él.
+- **[inmueble por naturaleza](../../docs/glosarios/letra-i.md):** Lo que por sí mismo no puede moverse, como la tierra o una mina.
+- **[interdicción](../../docs/glosarios/letra-i.md):** Declaración judicial de que una persona no puede manejar sus bienes, por ejemplo por demencia o disipación.
+- **[legítimo contradictor](../../docs/glosarios/letra-l.md):** La persona que debe estar en el juicio para que el fallo valga para todos.
+- **[mayoría de edad](../../docs/glosarios/letra-m.md):** Es la edad desde la cual la ley considera que una persona puede actuar por sí misma en todos sus asuntos.
+- **[memoria anual](../../docs/glosarios/letra-m.md):** Informe escrito sobre lo que hizo una entidad en el año.
+- **[menor adulto](../../docs/glosarios/letra-m.md):** Es un adolescente que la ley trata distinto a un niño pequeño: puede actuar con ciertos apoyos.
+- **[mera ausencia](../../docs/glosarios/letra-m.md):** Etapa en que alguien desaparece y todavía se presume que puede estar vivo.
+- **[milla marina](../../docs/glosarios/letra-m.md):** Medida de distancia usada en el mar.
+- **[mueble por anticipación](../../docs/glosarios/letra-m.md):** Algo pegado a un inmueble que se trata como mueble antes de separarlo.
+- **[muerte natural](../../docs/glosarios/letra-m.md):** Es el fallecimiento comprobado de una persona, con el que se acaba su existencia legal.
+- **[muerte presunta](../../docs/glosarios/letra-m.md):** Cuando alguien desaparece por mucho tiempo y un juez declara que se presume que murió.
+- **[nacionalización](../../docs/glosarios/letra-n.md):** Es el proceso por el que un extranjero obtiene la nacionalidad de un país.
+- **[nombre](../../docs/glosarios/letra-n.md):** Es la palabra o palabras con que se identifica a cada persona: sus nombres y apellidos.
+- **[nombre propio](../../docs/glosarios/letra-n.md):** La parte individual del nombre, la de pila.
+- **[partida de nacimiento](../../docs/glosarios/letra-p.md):** Es el documento que prueba cuándo y de quién nació una persona.
+- **[pasivo del patrimonio](../../docs/glosarios/letra-p.md):** Son las deudas y obligaciones que alguien debe.
+- **[patrimonio](../../docs/glosarios/letra-p.md):** Todo lo que una persona tiene: bienes, derechos y también sus deudas.
+- **[permiso sobre bien público](../../docs/glosarios/letra-p.md):** Autorización precaria para usar u ocupar un espacio de todos.
+- **[persona](../../docs/glosarios/letra-p.md):** Es todo ser capaz de tener derechos y deberes: las personas naturales y las organizaciones reconocidas por la ley.
 - **[persona incapaz](../../docs/glosarios/letra-p.md):** Es quien la ley no permite que celebre contratos solo, porque necesita representante o autorización.
-- **[petición concreta](../../docs/glosarios/letra-p.md):** Lo que exactamente se pide.
-- **[plazo](../../docs/glosarios/letra-p.md):** Un momento o un período fijado para que algo comience o termine.
-- **[plazo suspensivo y extintivo](../../docs/glosarios/letra-p.md):** Es la fecha desde la cual comienza o hasta la cual dura un derecho.
-- **[poder de representación](../../docs/glosarios/letra-p.md):** Es la autorización que permite a una persona actuar a nombre de otra.
-- **[poder especial](../../docs/glosarios/letra-p.md):** Poder para actos determinados.
-- **[regla del efecto útil](../../docs/glosarios/letra-r.md):** Entre dos sentidos, preferir aquel en que la cláusula sirve para algo.
-- **[repetición de lo pagado](../../docs/glosarios/letra-r.md):** Pedir que se devuelva lo que se pagó.
-- **[representación](../../docs/glosarios/letra-r.md):** Actuar en nombre de otra persona de modo que los efectos recaigan en ella.
-- **[representación legal](../../docs/glosarios/letra-r.md):** Es la que la ley otorga a ciertas personas para actuar por quienes no pueden, como los padres respecto de sus hijos.
-- **[representación voluntaria](../../docs/glosarios/letra-r.md):** Es la que una persona entrega a otra para que actúe en su nombre, como con un poder.
-- **[representado](../../docs/glosarios/letra-r.md):** Aquel por quien otro actúa, y en quien recaen los efectos.
+- **[persona jurídica](../../docs/glosarios/letra-p.md):** Una organización, como una empresa o una fundación, que la ley trata como un sujeto propio, distinto de quienes la forman.
+- **[persona jurídica de derecho privado](../../docs/glosarios/letra-p.md):** Es una organización formada por particulares a la que la ley reconoce como si fuera una persona.
+- **[persona jurídica de derecho público](../../docs/glosarios/letra-p.md):** Es un organismo del Estado que la ley reconoce como persona con derechos y deberes propios.
+- **[persona natural](../../docs/glosarios/letra-p.md):** Todo ser humano, sin importar edad, sexo o condición.
+- **[personalidad jurídica](../../docs/glosarios/letra-p.md):** La capacidad de una persona o una organización para tener derechos y deberes reconocidos por la ley.
+- **[personería jurídica](../../docs/glosarios/letra-p.md):** Es el reconocimiento oficial de que una organización existe como persona ante la ley.
+- **[playa de mar](../../docs/glosarios/letra-p.md):** La franja que las olas cubren y descubren con las mareas.
+- **[plazo completo o cabal](../../docs/glosarios/letra-p.md):** Plazo contado entero, sin que falte ninguna fracción.
+- **[posesión definitiva](../../docs/glosarios/letra-p.md):** Entrega plena de los bienes del desaparecido, ya casi sin restricciones.
+- **[posesión notoria del estado civil](../../docs/glosarios/letra-p.md):** Vivir por años a la vista de todos como si se tuviera cierto estado.
+- **[posesión provisoria](../../docs/glosarios/letra-p.md):** Entrega condicionada de los bienes de un desaparecido a sus herederos.
+- **[predio o fundo](../../docs/glosarios/letra-p.md):** Terreno o propiedad raíz, con sus construcciones.
+- **[progenitor](../../docs/glosarios/letra-p.md):** El padre o la madre de una persona.
+- **[providencia de protección](../../docs/glosarios/letra-p.md):** Medida que un juez toma para resguardar a alguien o algo.
+- **[publicación](../../docs/glosarios/letra-p.md):** El acto de dar a conocer una norma en el Diario Oficial.
+- **[rectificación de partida](../../docs/glosarios/letra-r.md):** Es corregir un error de escritura en un documento del Registro Civil, como un nombre mal anotado.
+- **[Registro Civil](../../docs/glosarios/letra-r.md):** Es la oficina del Estado donde se anotan nacimientos, matrimonios y defunciones de las personas.
 - **[representante legal](../../docs/glosarios/letra-r.md):** Es la persona autorizada por la ley para actuar a nombre de otra o de una organización.
-- **[requisito de existencia](../../docs/glosarios/letra-r.md):** Es lo mínimo que debe tener un acto para que exista: voluntad, objeto, causa y a veces formalidades.
-- **[requisito de validez](../../docs/glosarios/letra-r.md):** Es lo que debe cumplir un acto para ser plenamente válido: capacidad, voluntad sin vicios, objeto y causa lícitos.
-- **[rescisión](../../docs/glosarios/letra-r.md):** Es el nombre antiguo de la nulidad relativa, que deja sin efecto un acto por un vicio.
-- **[reserva mental](../../docs/glosarios/letra-r.md):** Querer en secreto algo distinto de lo que se declara.
-- **[restituciones mutuas](../../docs/glosarios/letra-r.md):** Devolverse lo recibido después de anulado un acto.
-- **[reticencia dolosa](../../docs/glosarios/letra-r.md):** Callar a propósito lo que se debía decir para engañar.
-- **[saneamiento de la nulidad](../../docs/glosarios/letra-s.md):** Es corregir un acto defectuoso para que quede válido, por ejemplo por confirmación o por el paso del tiempo.
+- **[residencia](../../docs/glosarios/letra-r.md):** Es el lugar donde la persona está o vive, aunque sea de paso.
 - **[saneamiento del vicio](../../docs/glosarios/letra-s.md):** Que un defecto de un acto ya no pueda alegarse.
-- **[sentido literal](../../docs/glosarios/letra-s.md):** Lo que dicen las palabras en su significado propio.
-- **[silencio como manifestación de voluntad](../../docs/glosarios/letra-s.md):** Es el caso excepcional en que no decir nada se toma como aceptación.
-- **[simulación](../../docs/glosarios/letra-s.md):** Es fingir un acto que no es real o esconder el real tras otro aparente.
-- **[solemnidad](../../docs/glosarios/letra-s.md):** Un requisito de forma que la ley exige para que un acto valga, como una escritura pública.
-- **[solemnidad (acto)](../../docs/glosarios/letra-s.md):** Es un requisito de forma que la ley exige para que el acto exista, como una escritura pública.
+- **[semoviente](../../docs/glosarios/letra-s.md):** Bien que se mueve solo, como un animal.
+- **[separación momentánea](../../docs/glosarios/letra-s.md):** Retirar algo por un rato de un inmueble para volver a ponerlo.
+- **[sesgo](../../docs/glosarios/letra-s.md):** Inclinación que tuerce el juicio sin que uno lo note.
+- **[seudónimo](../../docs/glosarios/letra-s.md):** Es un nombre falso o artístico que alguien usa en vez del suyo, por ejemplo para publicar o actuar.
+- **[sociedad](../../docs/glosarios/letra-s.md):** Es la unión de personas que ponen dinero o trabajo en común para obtener ganancias que se reparten.
+- **[sociedad civil](../../docs/glosarios/letra-s.md):** Es una sociedad que se dedica a negocios que no son comerciales, como servicios profesionales o agrícolas.
 - **[sordo o sordomudo que no puede darse a entender](../../docs/glosarios/letra-s.md):** Es una persona sorda que no logra comunicar su voluntad y por eso la ley le exige apoyo para actuar.
-- **[temor reverencial](../../docs/glosarios/letra-t.md):** Es el miedo a desagradar a una persona a la que se respeta mucho, como un padre o un jefe.
-- **[vicio del consentimiento](../../docs/glosarios/letra-v.md):** Un defecto en la decisión de alguien al firmar, por ejemplo si fue engañado o presionado.
-- **[voluntad real o interna](../../docs/glosarios/letra-v.md):** Lo que la persona de verdad quiere.
-- **[voluntad tácita](../../docs/glosarios/letra-v.md):** Es la que se entiende por actos, sin palabras, como seguir pagando el arriendo.
+- **[título preliminar](../../docs/glosarios/letra-t.md):** Es la parte inicial del Código Civil con reglas generales sobre cómo entender y aplicar las leyes.
+- **[transeúnte](../../docs/glosarios/letra-t.md):** Persona que está de paso en un lugar.
+- **[tutor](../../docs/glosarios/letra-t.md):** Es la persona encargada del cuidado de un menor cuando faltan sus padres que lo representen.
+- **[universalidad jurídica](../../docs/glosarios/letra-u.md):** Es un conjunto de bienes y deudas que la ley trata como una sola unidad, como una herencia.
+- **[uso privativo](../../docs/glosarios/letra-u.md):** Uso reservado a alguien en particular.
+- **[versión vigente](../../docs/glosarios/letra-v.md):** La redacción de una norma que rige en la fecha que interesa.
+- **[vía administrativa](../../docs/glosarios/letra-v.md):** Resolver algo ante un servicio público, sin ir a juicio.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 18-16. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 18-17, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 18-17. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 18-18, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Civil](../../rutas/civil.md)
+- [Familia](../../rutas/familia.md)
+- [Notarial y registral](../../rutas/notarial.md)
+- [Organizaciones sin fines de lucro](../../rutas/tercer-sector.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 03 · Filosofía y teoría del Derecho
+# Módulo 03 · Derecho romano: instituciones, fundamentos y razonamiento jurídico
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,135 +16,197 @@
 
 ![Módulo 03](../../assets/modulos/modulo-03.svg)
 
-**Bloque A · Fundamentos y método** · 15 clases (12 de contenido y 3 de cierre) · Clases 03-01–03-15 · Jurisdicción principal: Chile
+**Bloque A · Fundamentos y método** · 33 clases (30 de contenido y 3 de cierre) · Clases 03-01–03-33 · Jurisdicción principal: Chile
 
 [← Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 04 →](modulo-04.md)
 
 ## 🎯 Objetivo
 
-examinar las principales concepciones sobre la naturaleza, validez y justicia del Derecho.
+comprender las instituciones del Derecho romano, leer sus fuentes y razonar casos como sus juristas, comparando con el Derecho chileno vigente sin confundirlo con él.
 
 ## 📖 De qué trata
 
-Presenta las grandes escuelas que responden qué es el Derecho y por qué obliga, desde el iusnaturalismo hasta las visiones críticas. Sirve para reconocer desde qué idea del Derecho habla un texto o un argumento.
+El Derecho romano por dentro: juristas, fuentes, personas y familia, propiedad y derechos reales, obligaciones y contratos, sucesión y proceso, resueltos con casos. Muestra qué llegó al Derecho chileno, qué cambió y qué no se aplica.
 
-Este módulo se pregunta por qué obedecemos el Derecho y cuándo una norma es justa o válida. Es el espacio donde se comparan las grandes respuestas que ha dado el pensamiento jurídico. Empieza con el iusnaturalismo, que sostiene que existen principios anteriores a la ley escrita, y con el positivismo, que separa lo que el Derecho es de lo que debería ser.
+Este módulo enseña a pensar como pensaban los juristas romanos: partir de un conflicto concreto, separar los hechos que importan, encontrar la regla y probarla cambiando un detalle. No es un segundo repaso de historia. El módulo 02 muestra en qué época estuvo Roma dentro del recorrido del Derecho chileno; este abre las instituciones por dentro y las hace funcionar con casos.
 
-Sigue con las propuestas más influyentes del siglo XX: la teoría pura de Kelsen y su pirámide de normas, el realismo jurídico, que estudia cómo funciona el Derecho en la práctica, y el neoconstitucionalismo con la discusión de Dworkin sobre reglas y principios. Más adelante revisa las teorías sobre el fundamento de los derechos humanos y la relación entre Derecho y sociedad.
+Recorre seis grupos de materias: las instituciones y el pensamiento de los juristas; las personas y la familia; las cosas y los derechos sobre ellas; los negocios, las obligaciones y los contratos; la sucesión por causa de muerte; y el proceso. En cada uno se pregunta lo mismo: qué problema resolvía la institución, cómo cambió entre un periodo y otro, qué parte llegó al Derecho chileno y qué parte no.
 
-No se trata de elegir una escuela como si fuera un equipo, sino de entender qué pregunta responde cada una y qué consecuencias tiene en un caso concreto. El módulo enseña a leer un fallo o una norma y reconocer, detrás de la argumentación, qué idea del Derecho la sostiene. Le sirve a quien necesita justificar una postura con rigor y detectar los supuestos ocultos en el discurso de otros.
+Importa porque buena parte del vocabulario y de la arquitectura del Derecho civil vigente viene de ahí, a través del Corpus Iuris Civilis, de su estudio en las universidades europeas, de la codificación moderna y del Código Civil que redactó Andrés Bello. Saber de dónde viene una institución ayuda a leerla mejor, pero no la reemplaza: en Chile el Derecho romano no se aplica como norma. Es una herramienta para comprender y argumentar.
 
 ![Recorrido de las clases del módulo 03](../../assets/modulos/modulo-03-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Está después de Introducción al Derecho y de Historia del Derecho porque la filosofía necesita ejemplos concretos y contexto: sería difícil discutir si una ley injusta es Derecho sin saber qué es una ley ni cómo se aplica. La historia, además, da el escenario en que cada escuela nació.
+Va después de Introducción al Derecho y de Historia del Derecho porque usa las dos cosas: el vocabulario de norma, fuente, persona y obligación, y el mapa de periodos en que se sitúa cada institución. Por eso sus prerrequisitos son los módulos 01 y 02 y ningún otro.
 
-Prepara los módulos siguientes de razonamiento y de derechos. Lógica, argumentación y falacias usa estas ideas para analizar razonamientos; los módulos de Teoría de la Constitución y de Derechos fundamentales retoman la distinción entre reglas y principios y el debate sobre el fundamento de los derechos. Por eso está al comienzo del bloque, pero no en el primer puesto.
+Va antes de Filosofía y teoría del Derecho, de Lógica y argumentación y de Lenguaje jurídico porque les entrega material: casos resueltos, distinciones finas y las primeras expresiones latinas, explicadas en el momento en que se necesitan. El módulo de lenguaje jurídico y latín las amplía después.
+
+Más adelante, los módulos de Personas y bienes, Acto jurídico, Obligaciones, Contratos civiles, Responsabilidad civil, Derechos reales, Familia, Sucesiones y Derecho procesal civil vuelven sobre estas figuras con el Derecho chileno vigente. Este módulo no adelanta esas clases ni es requisito obligatorio para ellas: les da profundidad.
 
 ## 🧰 Antes de empezar
 
-No se requiere haber leído filosofía. Lo que sí conviene es disposición a discutir ideas abstractas con ejemplos cotidianos. Si una clase te parece difusa, pide un caso FICTICIO: una norma injusta, una regla que nadie cumple, un conflicto entre dos principios.
+No se necesita saber latín. Cada expresión se presenta con su traducción, su sentido y un ejemplo. Sí conviene haber entendido en los módulos anteriores qué es una fuente del Derecho y en qué se diferencian el Derecho público y el privado, y tener a mano la línea de tiempo del módulo 02.
 
-Cuidado con dos hábitos: citar autores de memoria sin entender qué defendían, y creer que una escuela refuta a las demás. El método consiste en preguntar, para cada teoría, qué problema quiere resolver, qué dice sobre la validez de las normas y qué haría en un caso difícil. Las referencias exactas a obras y autores se verifican en fuentes académicas al desarrollar cada clase.
+Hay tres precauciones. Primera: Roma no es un solo momento; entre la época arcaica y Justiniano pasaron más de mil años, así que toda afirmación debe decir de qué periodo habla. Segunda: lo que dijo un jurista romano, lo que leyeron los intérpretes medievales, lo que sistematizaron los autores modernos y lo que dice hoy la ley chilena son cuatro cosas distintas. Tercera: el Derecho romano admitió la esclavitud y desigualdades profundas entre personas; se estudian para entenderlas y juzgarlas, no para repetirlas.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-03-01"></a>
-- **03-01 · [Iusnaturalismo clásico y moderno 📄](../clases/03/03-01.md)** — Presenta la idea de que existe un orden de justicia anterior a la ley y cómo se ha defendido en sus versiones clásica y moderna. Sirve para entender los debates sobre derechos humanos.  
+- **03-01 · Organización política y funciones de las instituciones jurídicas romanas** — Monarquía, República, Principado y Dominado: qué magistrados, asambleas y senado creaban o aplicaban Derecho en cada etapa. Sirve para fechar cada institución y no hablar de una sola Roma.  
   <sub>[← 02-13](modulo-02.md#clase-02-13) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-02 →](#clase-03-02)</sub>
 <a id="clase-03-02"></a>
-- **03-02 · [Positivismo jurídico: origen y tesis centrales 📄](../clases/03/03-02.md)** — Explica la tesis de que el Derecho depende de lo que las autoridades disponen, sin referirse a la moral. Sirve para entender por qué se separan «lo que es» y «lo que debería ser».  
+- **03-02 · Juristas romanos: Gayo, Ulpiano, Paulo, Papiniano y Modestino y sus aportaciones** — Quiénes fueron, en qué época escribieron, qué obras se les atribuyen y por qué su opinión llegó a pesar como fuente. Distingue al jurista del magistrado y del abogado.  
   <sub>[← 03-01](#clase-03-01) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-03 →](#clase-03-03)</sub>
 <a id="clase-03-03"></a>
-- **03-03 · [Kelsen y la teoría pura del Derecho 📄](../clases/03/03-03.md)** — Introduce la idea de un sistema de normas ordenado en niveles que se apoyan unos en otros. Enseña a leer el Derecho como estructura, sin entrar en la política.  
+- **03-03 · Lectura de fuentes: Instituciones de Gayo, Digesto y Corpus Iuris Civilis** — Cómo se cita y se lee un fragmento: libro, título, autor y obra de origen. Enseña a comparar texto latino y traducción y a advertir que los compiladores pudieron alterar pasajes.  
   <sub>[← 03-02](#clase-03-02) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-04 →](#clase-03-04)</sub>
 <a id="clase-03-04"></a>
-- **03-04 · [Hart y el concepto de Derecho como reglas 📄](../clases/03/03-04.md)** — Presenta la visión del Derecho como combinación de reglas y la práctica de quienes las aplican. Sirve para entender cómo se reconoce qué es Derecho en una sociedad.  
+- **03-04 · El método casuístico romano y la construcción del razonamiento jurídico** — Partir del caso concreto, distinguir los hechos relevantes, variar uno y ver si cambia la solución. Es el método que después se aplica en todo el módulo.  
   <sub>[← 03-03](#clase-03-03) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-05 →](#clase-03-05)</sub>
 <a id="clase-03-05"></a>
-- **03-05 · [Realismo jurídico y estudio empírico del Derecho 📄](../clases/03/03-05.md)** — Muestra cómo el realismo estudia lo que realmente hacen los jueces y los funcionarios. Sirve para ver que el Derecho también se observa en la práctica.  
+- **03-05 · Personalidad, ciudadanía, capacidad, status y capitis deminutio** — Los estados de libertad, ciudadanía y familia determinaban lo que cada persona podía hacer. Explica las tres formas de disminución de estado y compara con la capacidad chilena actual.  
   <sub>[← 03-04](#clase-03-04) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-06 →](#clase-03-06)</sub>
 <a id="clase-03-06"></a>
-- **03-06 · [El problema de la justicia en el Derecho 📄](../clases/03/03-06.md)** — Compara algunas concepciones de justicia y su relación con el Derecho. Enseña a identificar qué idea de justicia está detrás de una norma o de una decisión.  
+- **03-06 · Esclavitud, manumisión y condición jurídica en perspectiva histórica y crítica** — Cómo el Derecho romano trató a seres humanos como cosas y a la vez les reconoció ciertos efectos, y las vías para liberarlos. Se estudia sin naturalizar esa injusticia.  
   <sub>[← 03-05](#clase-03-05) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-07 →](#clase-03-07)</sub>
 <a id="clase-03-07"></a>
-- **03-07 · [Neoconstitucionalismo y la teoría de Dworkin 📄](../clases/03/03-07.md)** — Explica cómo la Constitución pasó a ser fuente directa de principios y cómo Dworkin los distingue de las reglas. Sirve para entender el razonamiento con derechos.  
+- **03-07 · Familia romana, parentesco, pater familias y patria potestad** — Agnación y cognación, poder del jefe de familia, emancipación y peculios. Muestra qué se conserva y qué se abandonó en el Derecho de familia actual.  
   <sub>[← 03-06](#clase-03-06) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-08 →](#clase-03-08)</sub>
 <a id="clase-03-08"></a>
-- **03-08 · [Principios y reglas: la teoría de Alexy 📄](../clases/03/03-08.md)** — Presenta la idea de los principios como mandatos de optimización y la ponderación de derechos. Enseña a explicar por qué un derecho cede ante otro en un caso concreto.  
+- **03-08 · Matrimonio romano, dote, efectos patrimoniales y disolución** — Requisitos del matrimonio, la affectio maritalis, el régimen de la dote y las causas de término. Contrasta con el matrimonio y los regímenes de bienes chilenos de hoy.  
   <sub>[← 03-07](#clase-03-07) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-09 →](#clase-03-09)</sub>
 <a id="clase-03-09"></a>
-- **03-09 · [Teorías del fundamento de los derechos humanos 📄](../clases/03/03-09.md)** — Compara las explicaciones sobre por qué existen los derechos humanos: naturaleza, convención, dignidad o consenso. Sirve para entender los debates sobre su fundamento.  
+- **03-09 · Tutela, curatela y administración de intereses ajenos** — Protección de impúberes, personas con discapacidad mental y pródigos, y deberes de quien administra lo ajeno. Antecede a las guardas del Derecho civil.  
   <sub>[← 03-08](#clase-03-08) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-10 →](#clase-03-10)</sub>
 <a id="clase-03-10"></a>
-- **03-10 · [Derecho y poder: perspectivas críticas 📄](../clases/03/03-10.md)** — Presenta enfoques críticos que preguntan quién se beneficia del Derecho y cómo se vincula con el poder. Enseña a leer una norma preguntando por sus efectos sociales.  
+- **03-10 · Clasificación de las cosas y formas históricas de propiedad** — Res mancipi y nec mancipi, cosas dentro y fuera del comercio, corporales e incorporales, dominio quiritario y pretorio. Base de la clasificación de los bienes.  
   <sub>[← 03-09](#clase-03-09) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-11 →](#clase-03-11)</sub>
 <a id="clase-03-11"></a>
-- **03-11 · [Derecho y sociedad: enfoque sociológico del Derecho 📄](../clases/03/03-11.md)** — Introduce el estudio del Derecho como fenómeno social y su relación con la economía, la cultura y las costumbres. Prepara el trabajo empírico de otros módulos.  
+- **03-11 · Posesión, corpus, animus, protección posesoria e interdictos** — Diferencia entre tener, poseer y ser dueño, y cómo el pretor protegía la situación de hecho. Introduce el debate moderno sobre el ánimo del poseedor.  
   <sub>[← 03-10](#clase-03-10) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-12 →](#clase-03-12)</sub>
 <a id="clase-03-12"></a>
-- **03-12 · [Eficacia, obediencia al Derecho y objeción de conciencia 📄](../clases/03/03-12.md)** — Explica por qué se cumple o no se cumple una norma y qué lugar tiene la objeción de conciencia. Se discuten ejemplos FICTICIOS sin tomar partido político.  
+- **03-12 · Modos de adquirir el dominio: mancipatio, traditio, ocupación y accesión** — Actos formales y no formales para hacerse dueño y el papel de la causa. Explica el origen de la separación entre título y modo, con sus límites.  
   <sub>[← 03-11](#clase-03-11) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-13 →](#clase-03-13)</sub>
 <a id="clase-03-13"></a>
-- **03-13 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/03/03-13.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **03-13 · Usucapión, prescripción y adquisición por el transcurso del tiempo** — Requisitos de la usucapión, la praescriptio longi temporis y su unificación. Compara con la prescripción adquisitiva y extintiva del Derecho vigente.  
   <sub>[← 03-12](#clase-03-12) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-14 →](#clase-03-14)</sub>
 <a id="clase-03-14"></a>
-- **03-14 · [Evaluación aplicada 📄](../clases/03/03-14.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **03-14 · Servidumbres, usufructo, uso, habitación y otros derechos reales** — Derechos sobre cosa ajena: qué permiten, cómo nacen y cómo terminan, con ejemplos de predios vecinos. Base de los derechos reales limitados.  
   <sub>[← 03-13](#clase-03-13) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-15 →](#clase-03-15)</sub>
 <a id="clase-03-15"></a>
-- **03-15 · [Integración y control de vigencia 📄](../clases/03/03-15.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 03-14](#clase-03-14) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [04-01 →](modulo-04.md#clase-04-01)</sub>
+- **03-15 · Prenda, hipoteca y garantías reales romanas** — De la fiducia a la prenda y la hipoteca: qué se entregaba, qué podía hacer el acreedor y qué riesgos tenía el deudor. Antecede a las cauciones actuales.  
+  <sub>[← 03-14](#clase-03-14) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-16 →](#clase-03-16)</sub>
+<a id="clase-03-16"></a>
+- **03-16 · Negocio jurídico, voluntad, formalidades y condiciones** — Actos formales y consensuales, error, dolo, miedo, condición y plazo. Advierte que la teoría general del negocio jurídico es una elaboración posterior a Roma.  
+  <sub>[← 03-15](#clase-03-15) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-17 →](#clase-03-17)</sub>
+<a id="clase-03-17"></a>
+- **03-17 · Concepto, fuentes y clasificación de las obligaciones romanas** — El vínculo entre acreedor y deudor, la evolución de las fuentes de las obligaciones y sus clases. Es el antecedente directo del libro de obligaciones del Código Civil.  
+  <sub>[← 03-16](#clase-03-16) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-18 →](#clase-03-18)</sub>
+<a id="clase-03-18"></a>
+- **03-18 · Cumplimiento, incumplimiento, responsabilidad y extinción de las obligaciones** — Pago, dolo, culpa, custodia, caso fortuito, mora, novación, compensación y remisión. Enseña a decidir quién soporta el riesgo en un caso.  
+  <sub>[← 03-17](#clase-03-17) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-19 →](#clase-03-19)</sub>
+<a id="clase-03-19"></a>
+- **03-19 · Contratos reales: mutuo, comodato, depósito y prenda** — Contratos que se perfeccionan con la entrega de la cosa: qué debe cada parte y con qué acción se reclama. Se comparan con sus equivalentes chilenos.  
+  <sub>[← 03-18](#clase-03-18) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-20 →](#clase-03-20)</sub>
+<a id="clase-03-20"></a>
+- **03-20 · Contratos consensuales: compraventa, arrendamiento, sociedad y mandato** — Contratos que nacen del acuerdo y se juzgan según la buena fe. Incluye riesgo, evicción y vicios ocultos.  
+  <sub>[← 03-19](#clase-03-19) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-21 →](#clase-03-21)</sub>
+<a id="clase-03-21"></a>
+- **03-21 · Stipulatio, contratos verbales y literales, innominados y pactos** — La promesa solemne por pregunta y respuesta, las anotaciones contables y cómo se protegieron acuerdos que no encajaban en un tipo.  
+  <sub>[← 03-20](#clase-03-20) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-22 →](#clase-03-22)</sub>
+<a id="clase-03-22"></a>
+- **03-22 · Delitos privados, cuasidelitos, cuasicontratos y responsabilidad patrimonial** — Hurto, rapiña, daño injusto e injuria, y obligaciones nacidas sin contrato. Raíz de la responsabilidad extracontractual.  
+  <sub>[← 03-21](#clase-03-21) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-23 →](#clase-03-23)</sub>
+<a id="clase-03-23"></a>
+- **03-23 · Sucesión intestada y orden sucesorio romano** — Quién heredaba cuando no había testamento y cómo pasó del parentesco agnaticio al de sangre. Se resuelve con árboles familiares FICTICIOS.  
+  <sub>[← 03-22](#clase-03-22) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-24 →](#clase-03-24)</sub>
+<a id="clase-03-24"></a>
+- **03-24 · Sucesión testamentaria: capacidad y formalidades** — Formas de testamento, quién podía otorgarlo y recibir por él, institución de heredero y sustituciones.  
+  <sub>[← 03-23](#clase-03-23) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-25 →](#clase-03-25)</sub>
+<a id="clase-03-25"></a>
+- **03-25 · Herencia, adquisición, legados y fideicomisos** — Cómo se aceptaba o repudiaba, qué pasaba con las deudas y cómo se dejaban bienes determinados. Antecede a las asignaciones a título universal y singular.  
+  <sub>[← 03-24](#clase-03-24) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-26 →](#clase-03-26)</sub>
+<a id="clase-03-26"></a>
+- **03-26 · Protección de los herederos, desheredación y controversias sucesorias** — Límites a la libertad de testar, desheredación y querella por testamento inoficioso. Sirve para entender las asignaciones forzosas actuales y sus diferencias.  
+  <sub>[← 03-25](#clase-03-25) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-27 →](#clase-03-27)</sub>
+<a id="clase-03-27"></a>
+- **03-27 · Las legis actiones y el procedimiento arcaico** — El proceso de formas rígidas y palabras solemnes, sus dos fases y por qué dio paso a otro sistema.  
+  <sub>[← 03-26](#clase-03-26) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-28 →](#clase-03-28)</sub>
+<a id="clase-03-28"></a>
+- **03-28 · El procedimiento formulario: estructura, participantes y funciones** — El pretor, el juez privado y la fórmula escrita que ordenaba el juicio, con sus partes principales. Muestra cómo se creó Derecho desde el proceso.  
+  <sub>[← 03-27](#clase-03-27) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-29 →](#clase-03-29)</sub>
+<a id="clase-03-29"></a>
+- **03-29 · La cognitio extra ordinem y la transformación del proceso romano** — El proceso dirigido por funcionarios, con sentencia y apelación. Explica qué rasgos se reconocen en el proceso escrito posterior y cuáles no.  
+  <sub>[← 03-28](#clase-03-28) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-30 →](#clase-03-30)</sub>
+<a id="clase-03-30"></a>
+- **03-30 · Acciones, excepciones y defensas: resolución integral de una controversia** — Ejercicio de cierre de contenido: elegir la acción, anticipar la excepción, probar los hechos y fundar la decisión de un caso FICTICIO.  
+  <sub>[← 03-29](#clase-03-29) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-31 →](#clase-03-31)</sub>
+<a id="clase-03-31"></a>
+- **03-31 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 03-30](#clase-03-30) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-32 →](#clase-03-32)</sub>
+<a id="clase-03-32"></a>
+- **03-32 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 03-31](#clase-03-31) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-33 →](#clase-03-33)</sub>
+<a id="clase-03-33"></a>
+- **03-33 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 03-32](#clase-03-32) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [04-01 →](modulo-04.md#clase-04-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Iusnaturalismo
+### Ius civile y ius honorarium
 
-Sostiene que hay criterios de justicia anteriores y superiores a la ley escrita. Imagina un reglamento FICTICIO que ordena algo gravemente injusto: para esta corriente, esa injusticia afecta su fuerza como Derecho.
+El primero es el Derecho propio de los ciudadanos; el segundo, el que los magistrados, sobre todo el pretor, crearon para ayudar, suplir o corregir al anterior. Ejemplo FICTICIO: Cayo compra un esclavo o un fundo sin el rito exigido; el Derecho civil no lo reconoce dueño, pero el pretor lo protege.
 
-### Positivismo y teoría pura
+### Casuística y jurisprudencia
 
-Separa el Derecho que es del Derecho que debería ser. Una norma vale porque se dictó conforme a otra superior, formando una pirámide. Es como un juego de mesa: las reglas valen porque así se acordaron, sin importar si nos gustan.
+Para los romanos, iurisprudentia era el saber de los juristas, no un conjunto de sentencias. Trabajaban con casos: «si Ticio entrega, creyendo deber, algo que no debía, ¿puede recuperarlo?». La respuesta nace de los hechos y se prueba variándolos.
 
-### Realismo jurídico
+### Persona y status
 
-Mira lo que los jueces y las personas realmente hacen. Para esta corriente, el Derecho es en gran parte lo que los tribunales terminan decidiendo, lo que lleva a estudiar la práctica y no solo el texto.
+La posición jurídica dependía de tres estados: ser libre, ser ciudadano y ocupar un lugar en la familia. Perder o cambiar alguno alteraba lo que se podía hacer. Es muy distinto del principio actual de igualdad en dignidad y derechos.
 
-### Reglas y principios
+### Actio
 
-Las reglas se aplican de modo todo o nada; los principios son mandatos que se pesan unos con otros. Piensa en un semáforo (regla) frente a la libertad de expresión (principio) que puede ceder ante el honor en cierto caso.
+Antes que decir «tengo un derecho», el romano preguntaba con qué acción podía reclamarlo ante el magistrado. Si no había acción ni excepción, la pretensión quedaba sin protección. Ayuda a entender la relación entre Derecho sustantivo y proceso.
 
-### Fundamento de los derechos humanos
+### Posesión y dominio
 
-Plantea por qué las personas tienen derechos: por su dignidad, por un acuerdo social o por su reconocimiento en tratados. La respuesta influye en cómo se protegen y se limitan.
+Poseer es tener la cosa con cierta intención; ser dueño es tener el derecho más pleno sobre ella. Alguien puede poseer sin ser dueño y ser protegido mientras se discute. La distinción sigue viva en el Derecho civil.
+
+### Recepción
+
+Es el camino por el cual textos romanos volvieron a estudiarse y aplicarse siglos después, se reinterpretaron y terminaron influyendo en los códigos. Lo recibido no es idéntico al original: cada época leyó según sus problemas.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Elegir una escuela como si fuera una opinión definitiva | Cada una responde preguntas distintas. Lo útil es saber qué aporta y qué deja sin responder. |
-| Confundir positivismo con injusticia | Separar Derecho y moral para describirlo no significa aprobar cualquier norma. Es una tesis sobre cómo identificar el Derecho. |
-| Citar nombres sin tesis | Mencionar a un autor no demuestra comprensión. Hay que poder resumir su idea central en una frase. |
-| Creer que la filosofía no sirve en la práctica | Detrás de una sentencia suele haber una teoría implícita sobre interpretar y ponderar. |
-| Mezclar reglas y principios | Se aplican de modo distinto. Un conflicto entre reglas se resuelve declarando una inválida o con una excepción; entre principios, se pondera. |
-| Afirmar contenidos de obras sin fuente | Toda atribución a un autor debe verificarse en una fuente académica; si no, marcar PENDIENTE DE VERIFICAR. |
+| Creer que el Derecho romano se aplica en Chile | No es norma vigente. Sirve como antecedente e instrumento de interpretación; la regla aplicable se busca en el Derecho chileno actual. |
+| Hablar de «los romanos» sin fecha | Cada institución cambió. Di si hablas de la época arcaica, clásica, posclásica o justinianea. |
+| Suponer que un concepto moderno ya existía tal cual | Expresiones como negocio jurídico o derecho subjetivo son sistematizaciones posteriores. Márcalo cuando las uses. |
+| Citar máximas latinas como si fueran pruebas | Muchas son posteriores a Roma o están fuera de contexto. Sin fuente identificada, se rotulan PENDIENTE DE VERIFICAR. |
+| Leer el Digesto como si cada fragmento estuviera intacto | Los compiladores seleccionaron y a veces modificaron los textos. Hay que distinguir al autor original de la compilación. |
+| Presentar la esclavitud como una simple categoría técnica | Se describe su régimen jurídico y también lo que significó para las personas sometidas. |
 
 ## ✅ Al terminar podrás
 
-- Compararás iusnaturalismo, positivismo y realismo jurídico con un mismo caso ficticio.
-- Explicarás la idea central de la teoría pura del Derecho y su estructura escalonada.
-- Distinguirás reglas de principios y dirás cómo se resuelve un conflicto en cada caso.
-- Identificarás la teoría implícita detrás de un argumento jurídico.
-- Resumirás las principales teorías sobre el fundamento de los derechos humanos.
-- Relacionarás el Derecho con su contexto social y con la efectividad de las normas.
+- Ubicarás una institución en su periodo y explicarás qué problema resolvía.
+- Leerás un fragmento de Gayo o del Digesto en traducción, identificando autor, obra y ubicación.
+- Resolverás un caso FICTICIO con razonamiento casuístico y dirás qué hecho cambiaría la solución.
+- Usarás con precisión las expresiones latinas de personas, bienes, obligaciones, sucesión y proceso.
+- Compararás una institución romana con la chilena señalando continuidades, transformaciones y diferencias.
+- Distinguirás la fuente histórica, la doctrina posterior y la norma vigente.
 
 ## 📚 Cómo estudiar el módulo
 
-Haz una tabla con una fila por escuela y cuatro columnas: pregunta que responde, tesis central, qué dice de una ley injusta y crítica principal. Complétala clase por clase, con tus palabras. Después elige un caso FICTICIO (una ordenanza de un municipio inventado que prohíbe algo razonable pero se aplica de forma desigual) y analízalo desde tres escuelas distintas.
+Lleva un cuaderno de instituciones con una ficha por cada una y siete entradas fijas: expresión latina, traducción, problema que resolvía, periodo, fuente, equivalente actual y diferencia con el Derecho chileno. Si una entrada no la puedes comprobar, escríbelo así: PENDIENTE DE VERIFICAR.
 
-Usa el laboratorio para practicar la identificación de la teoría detrás de textos breves, y la evaluación de cierre para comprobar que distingues sin apuntes entre reglas y principios y entre las escuelas. Para el contexto institucional chileno, apóyate en las fuentes oficiales del módulo y deja constancia de la fecha de consulta.
+En cada clase resuelve primero el caso sin mirar la solución: anota los hechos relevantes, la acción que ejercerías, la defensa de la contraparte y tu decisión. Luego cambia un hecho y vuelve a decidir. Para personas, familia y sucesión, dibuja árboles; para propiedad y obligaciones, esquemas con las partes y la cosa; para el proceso, una línea con las fases.
+
+Avanza por grupos y en orden, porque los contratos suponen las obligaciones y el proceso reúne todo lo anterior. Las tres clases de cierre te piden detectar errores de una herramienta de IA sobre citas y latín, resolver una evaluación aplicada y revisar qué fuentes consultaste y qué Derecho chileno vigente comparaste.
 
 ## 🏛️ Fuentes del módulo
 
@@ -152,11 +214,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Catálogo de la biblioteca para localizar obras de teoría del Derecho; la disponibilidad se verifica en la fuente oficial. |
-| [Tribunal Constitucional de Chile](https://www.tcchile.cl) | Ejemplos de razonamiento sobre principios y derechos en decisiones constitucionales. |
-| [Oficina del Alto Comisionado de la ONU para los Derechos Humanos](https://www.ohchr.org) | Textos y recursos sobre fundamento y protección de los derechos humanos. |
-| [Corte Interamericana de Derechos Humanos](https://www.corteidh.or.cr) | Decisiones interamericanas que muestran el uso de principios. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Ejemplos de aplicación práctica del Derecho en tribunales. |
+| [The Roman Law Library (Université Grenoble Alpes)](https://droitromain.univ-grenoble-alpes.fr/) | Textos latinos y traducciones de las principales fuentes romanas, incluidas las compilaciones de Justiniano. Consultada el 29-12-2026. |
+| [The Latin Library · Instituciones de Gayo](https://www.thelatinlibrary.com/gaius.html) | Texto latino de las Instituciones de Gayo para localizar pasajes; no sustituye una edición crítica. |
+| [The Latin Library · Justiniano](https://www.thelatinlibrary.com/justinian.html) | Texto latino de las Instituciones, el Digesto y el Código de Justiniano. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Texto vigente del Código Civil chileno, necesario para toda comparación con el Derecho actual. |
+| [Revista de Estudios Histórico-Jurídicos (Pontificia Universidad Católica de Valparaíso)](https://www.rehj.cl) | Revista chilena con investigación romanista y sobre la codificación; cada artículo que se use se cita con autor, año y volumen. |
 
 ## 🔗 Dónde encaja
 
@@ -173,143 +235,100 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 03-01 | [Iusnaturalismo clásico y moderno](../clases/03/03-01.md) | contenido | borrador |
-| 03-02 | [Positivismo jurídico: origen y tesis centrales](../clases/03/03-02.md) | contenido | borrador |
-| 03-03 | [Kelsen y la teoría pura del Derecho](../clases/03/03-03.md) | contenido | borrador |
-| 03-04 | [Hart y el concepto de Derecho como reglas](../clases/03/03-04.md) | contenido | borrador |
-| 03-05 | [Realismo jurídico y estudio empírico del Derecho](../clases/03/03-05.md) | contenido | borrador |
-| 03-06 | [El problema de la justicia en el Derecho](../clases/03/03-06.md) | contenido | borrador |
-| 03-07 | [Neoconstitucionalismo y la teoría de Dworkin](../clases/03/03-07.md) | contenido | borrador |
-| 03-08 | [Principios y reglas: la teoría de Alexy](../clases/03/03-08.md) | contenido | borrador |
-| 03-09 | [Teorías del fundamento de los derechos humanos](../clases/03/03-09.md) | contenido | borrador |
-| 03-10 | [Derecho y poder: perspectivas críticas](../clases/03/03-10.md) | contenido | borrador |
-| 03-11 | [Derecho y sociedad: enfoque sociológico del Derecho](../clases/03/03-11.md) | contenido | borrador |
-| 03-12 | [Eficacia, obediencia al Derecho y objeción de conciencia](../clases/03/03-12.md) | contenido | borrador |
-| 03-13 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/03/03-13.md) | cierre | borrador |
-| 03-14 | [Evaluación aplicada](../clases/03/03-14.md) | cierre | borrador |
-| 03-15 | [Integración y control de vigencia](../clases/03/03-15.md) | cierre | borrador |
+| 03-01 | Organización política y funciones de las instituciones jurídicas romanas | contenido | planificada |
+| 03-02 | Juristas romanos: Gayo, Ulpiano, Paulo, Papiniano y Modestino y sus aportaciones | contenido | planificada |
+| 03-03 | Lectura de fuentes: Instituciones de Gayo, Digesto y Corpus Iuris Civilis | contenido | planificada |
+| 03-04 | El método casuístico romano y la construcción del razonamiento jurídico | contenido | planificada |
+| 03-05 | Personalidad, ciudadanía, capacidad, status y capitis deminutio | contenido | planificada |
+| 03-06 | Esclavitud, manumisión y condición jurídica en perspectiva histórica y crítica | contenido | planificada |
+| 03-07 | Familia romana, parentesco, pater familias y patria potestad | contenido | planificada |
+| 03-08 | Matrimonio romano, dote, efectos patrimoniales y disolución | contenido | planificada |
+| 03-09 | Tutela, curatela y administración de intereses ajenos | contenido | planificada |
+| 03-10 | Clasificación de las cosas y formas históricas de propiedad | contenido | planificada |
+| 03-11 | Posesión, corpus, animus, protección posesoria e interdictos | contenido | planificada |
+| 03-12 | Modos de adquirir el dominio: mancipatio, traditio, ocupación y accesión | contenido | planificada |
+| 03-13 | Usucapión, prescripción y adquisición por el transcurso del tiempo | contenido | planificada |
+| 03-14 | Servidumbres, usufructo, uso, habitación y otros derechos reales | contenido | planificada |
+| 03-15 | Prenda, hipoteca y garantías reales romanas | contenido | planificada |
+| 03-16 | Negocio jurídico, voluntad, formalidades y condiciones | contenido | planificada |
+| 03-17 | Concepto, fuentes y clasificación de las obligaciones romanas | contenido | planificada |
+| 03-18 | Cumplimiento, incumplimiento, responsabilidad y extinción de las obligaciones | contenido | planificada |
+| 03-19 | Contratos reales: mutuo, comodato, depósito y prenda | contenido | planificada |
+| 03-20 | Contratos consensuales: compraventa, arrendamiento, sociedad y mandato | contenido | planificada |
+| 03-21 | Stipulatio, contratos verbales y literales, innominados y pactos | contenido | planificada |
+| 03-22 | Delitos privados, cuasidelitos, cuasicontratos y responsabilidad patrimonial | contenido | planificada |
+| 03-23 | Sucesión intestada y orden sucesorio romano | contenido | planificada |
+| 03-24 | Sucesión testamentaria: capacidad y formalidades | contenido | planificada |
+| 03-25 | Herencia, adquisición, legados y fideicomisos | contenido | planificada |
+| 03-26 | Protección de los herederos, desheredación y controversias sucesorias | contenido | planificada |
+| 03-27 | Las legis actiones y el procedimiento arcaico | contenido | planificada |
+| 03-28 | El procedimiento formulario: estructura, participantes y funciones | contenido | planificada |
+| 03-29 | La cognitio extra ordinem y la transformación del proceso romano | contenido | planificada |
+| 03-30 | Acciones, excepciones y defensas: resolución integral de una controversia | contenido | planificada |
+| 03-31 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 03-32 | Evaluación aplicada | cierre | planificada |
+| 03-33 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-106 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
+43 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
 
-- **[acatamiento](../../docs/glosarios/letra-a.md):** Comportarse como exige la norma, sea cual sea el motivo.
-- **[alegación](../../docs/glosarios/letra-a.md):** Lo que una parte afirma y todavía habría que probar.
-- **[apelación indebida a la autoridad](../../docs/glosarios/letra-a.md):** Dar algo por probado porque lo dijo alguien prestigioso.
-- **[campo jurídico](../../docs/glosarios/letra-c.md):** El espacio social donde se disputa quién dice el Derecho.
-- **[caso difícil](../../docs/glosarios/letra-c.md):** Un caso en que las reglas no dan una respuesta clara.
-- **[colisión de principios](../../docs/glosarios/letra-c.md):** Cuando dos principios chocan en un caso concreto.
-- **[contrato social](../../docs/glosarios/letra-c.md):** Un acuerdo, real o imaginado, que justifica la autoridad.
-- **[correlación](../../docs/glosarios/letra-c.md):** Dos cosas que varían juntas, sin que una cause la otra.
-- **[deber de obedecer el Derecho](../../docs/glosarios/letra-d.md):** La obligación moral o política de cumplir la ley por serlo.
-- **[derecho de resistencia](../../docs/glosarios/letra-d.md):** Oponerse a un poder que se considera ilegítimo.
-- **[Derecho natural](../../docs/glosarios/letra-d.md):** Principios de justicia que se consideran válidos aunque ninguna autoridad los haya dictado.
-- **[Derecho positivo](../../docs/glosarios/letra-d.md):** El Derecho puesto por autoridades o prácticas sociales.
-- **[Derecho vivo](../../docs/glosarios/letra-d.md):** Las reglas que de hecho ordenan la vida de los grupos.
-- **[desobediencia civil](../../docs/glosarios/letra-d.md):** Incumplir una ley públicamente y sin violencia para protestar contra su injusticia.
-- **[desuso](../../docs/glosarios/letra-d.md):** Cuando una norma se deja de cumplir o aplicar por mucho tiempo.
-- **[dignidad humana](../../docs/glosarios/letra-d.md):** El valor de cada persona, que impide tratarla solo como un medio.
-- **[discrecionalidad](../../docs/glosarios/letra-d.md):** Margen para elegir cuando las normas no imponen una sola solución.
-- **[disparador de actualización](../../docs/glosarios/letra-d.md):** Un suceso que obliga a volver a revisar lo concluido.
-- **[dogmática jurídica](../../docs/glosarios/letra-d.md):** El estudio que ordena e interpreta las normas vigentes para resolver casos.
-- **[efecto de irradiación](../../docs/glosarios/letra-e.md):** La Constitución influye en cómo se lee todo el resto del Derecho.
-- **[eficacia jurídica](../../docs/glosarios/letra-e.md):** Que una norma o acto se cumpla o produzca efectos.
-- **[equidad](../../docs/glosarios/letra-e.md):** La justicia aplicada a las particularidades del caso concreto.
-- **[escepticismo de las reglas](../../docs/glosarios/letra-e.md):** Dudar de que la regla determine la decisión del juez.
-- **[escepticismo de los hechos](../../docs/glosarios/letra-e.md):** Dudar de que se sepa cómo ocurrieron realmente los hechos.
-- **[escepticismo ético](../../docs/glosarios/letra-e.md):** La idea de que no se puede demostrar qué es justo.
-- **[estado de naturaleza](../../docs/glosarios/letra-e.md):** Imaginar cómo se viviría sin autoridad política.
-- **[estructura escalonada del orden jurídico](../../docs/glosarios/letra-e.md):** El Derecho ordenado en niveles donde cada uno regula cómo se crea el siguiente.
-- **[falacia del hombre de paja](../../docs/glosarios/letra-f.md):** Deformar la postura ajena para refutarla fácil.
-- **[falsa dicotomía](../../docs/glosarios/letra-f.md):** Presentar dos opciones como si fueran las únicas.
-- **[filosofía del Derecho](../../docs/glosarios/letra-f.md):** Rama que reflexiona sobre qué es el Derecho, qué lo hace justo y por qué obliga.
-- **[formalismo jurídico](../../docs/glosarios/letra-f.md):** La idea de que el juez solo aplica mecánicamente la ley.
-- **[fórmula de Radbruch](../../docs/glosarios/letra-f.md):** Una ley extremadamente injusta deja de valer como Derecho.
-- **[fuente doctrinal](../../docs/glosarios/letra-f.md):** Una obra que explica el Derecho, sin obligar.
-- **[fundamento](../../docs/glosarios/letra-f.md):** La razón que justifica algo, como un derecho o una decisión.
-- **[hecho acreditado](../../docs/glosarios/letra-h.md):** Un hecho que se da por probado.
-- **[hegemonía](../../docs/glosarios/letra-h.md):** Un dominio que funciona porque los dominados aceptan sus ideas.
-- **[ideología jurídica](../../docs/glosarios/letra-i.md):** Ideas que presentan una situación particular como natural o general.
-- **[imputación (en la teoría del Derecho)](../../docs/glosarios/letra-i.md):** El lazo que la norma pone entre una condición y su consecuencia.
-- **[indeterminación del Derecho](../../docs/glosarios/letra-i.md):** Que las normas admitan varias lecturas.
-- **[integración del Derecho](../../docs/glosarios/letra-i.md):** Llenar un vacío cuando no hay regla para un caso.
-- **[iusnaturalismo](../../docs/glosarios/letra-i.md):** Idea de que existen principios de justicia anteriores a las leyes humanas, que las leyes no deberían contradecir.
-- **[iuspositivismo normativista](../../docs/glosarios/letra-i.md):** Teoría que entiende el Derecho como un sistema de normas válidas por su origen y no por su contenido moral.
-- **[juez Hércules](../../docs/glosarios/letra-j.md):** Un juez imaginario con tiempo y saber ilimitados.
-- **[juicio de idoneidad](../../docs/glosarios/letra-j.md):** Comprobar que la medida sirve para el fin buscado.
-- **[juicio de necesidad](../../docs/glosarios/letra-j.md):** Comprobar que no hay otro medio igual de eficaz y menos dañino.
-- **[justicia](../../docs/glosarios/letra-j.md):** Dar a cada uno lo que le corresponde; valor que se espera del Derecho.
-- **[justicia correctiva](../../docs/glosarios/letra-j.md):** Reparar el desequilibrio que un daño produce entre dos personas.
-- **[justicia distributiva](../../docs/glosarios/letra-j.md):** Cómo repartir bienes y cargas entre las personas.
-- **[justicia procedimental](../../docs/glosarios/letra-j.md):** Que el camino por el que se decide sea justo.
-- **[law in books y law in action](../../docs/glosarios/letra-l.md):** La diferencia entre lo que dice la ley y lo que pasa al aplicarla.
-- **[legalidad](../../docs/glosarios/letra-l.md):** Actuar conforme a la ley y solo cuando ella lo permite.
-- **[legitimidad](../../docs/glosarios/letra-l.md):** Las razones por las que se considera justificado que alguien mande y otros obedezcan.
-- **[mandato de optimización](../../docs/glosarios/letra-m.md):** Una exigencia que se puede cumplir en mayor o menor grado.
-- **[margen de configuración](../../docs/glosarios/letra-m.md):** El espacio en que varias soluciones son constitucionalmente válidas.
-- **[neoconstitucionalismo](../../docs/glosarios/letra-n.md):** Enfoque que da gran peso a la Constitución y sus principios en todas las áreas del Derecho.
-- **[norma fundamental](../../docs/glosarios/letra-n.md):** Idea de Kelsen de una norma básica que da validez a todo el sistema jurídico.
-- **[norma social](../../docs/glosarios/letra-n.md):** Una expectativa de conducta que el grupo sostiene con aprobación o reproche.
-- **[obediencia](../../docs/glosarios/letra-o.md):** Cumplir porque la norma lo manda.
-- **[objeción contramayoritaria](../../docs/glosarios/letra-o.md):** Que jueces no elegidos anulen lo que decidieron los representantes.
-- **[objeción de conciencia](../../docs/glosarios/letra-o.md):** Negarse a cumplir una norma por razones de conciencia, asumiendo las consecuencias.
-- **[paso del ser al deber ser](../../docs/glosarios/letra-p.md):** Sacar una obligación solo de una descripción de hechos.
-- **[pendiente de verificar](../../docs/glosarios/letra-p.md):** Un dato que no se pudo comprobar y se declara así.
-- **[pluralismo normativo](../../docs/glosarios/letra-p.md):** Varios órdenes de reglas conviven en un mismo lugar.
-- **[ponderación](../../docs/glosarios/letra-p.md):** Pesar dos derechos o valores que chocan para decidir cuál debe ceder más en el caso concreto.
-- **[posición original](../../docs/glosarios/letra-p.md):** Imaginar elegir las reglas sin saber qué lugar ocuparás.
-- **[positivación](../../docs/glosarios/letra-p.md):** Convertir una exigencia moral en Derecho escrito.
-- **[positivismo excluyente](../../docs/glosarios/letra-p.md):** La validez nunca depende de argumentos morales.
-- **[positivismo incluyente](../../docs/glosarios/letra-p.md):** La moral puede ser criterio de validez si el propio sistema lo dispone.
-- **[positivismo jurídico](../../docs/glosarios/letra-p.md):** Idea de que el Derecho es lo que las autoridades competentes dictan, sin importar si es justo.
-- **[potestad](../../docs/glosarios/letra-p.md):** Un poder reconocido por el Derecho para producir efectos sobre otros sin pedirles permiso.
-- **[principio de caridad](../../docs/glosarios/letra-p.md):** Interpretar al otro en su versión más razonable antes de criticarlo.
-- **[principio jurídico](../../docs/glosarios/letra-p.md):** Mandato general y flexible que orienta cómo decidir, más amplio que una regla concreta.
-- **[punto de vista externo](../../docs/glosarios/letra-p.md):** Observar la conducta como un hecho repetido, sin adherir a la regla.
-- **[punto de vista interno](../../docs/glosarios/letra-p.md):** Mirar la regla como una razón para actuar y juzgar.
-- **[realismo jurídico](../../docs/glosarios/letra-r.md):** Corriente que dice que el Derecho es lo que los jueces y los tribunales realmente hacen.
-- **[recta razón](../../docs/glosarios/letra-r.md):** La razón que delibera correctamente sobre cómo actuar.
-- **[regla de adjudicación](../../docs/glosarios/letra-r.md):** La que dice quién decide si se infringió una regla y cómo.
-- **[regla de cambio](../../docs/glosarios/letra-r.md):** La que permite crear, modificar y derogar reglas.
-- **[regla de reconocimiento](../../docs/glosarios/letra-r.md):** Regla que usan los jueces y funcionarios para identificar qué normas son parte del Derecho.
-- **[regla (norma)](../../docs/glosarios/letra-r.md):** Norma que se cumple o no se cumple, de forma todo o nada.
-- **[regla primaria](../../docs/glosarios/letra-r.md):** La que manda o prohíbe conductas.
-- **[regla secundaria](../../docs/glosarios/letra-r.md):** Reglas sobre las reglas: cómo se reconocen, cambian y aplican.
-- **[regla social](../../docs/glosarios/letra-r.md):** Una pauta que la gente usa para exigir y criticar.
-- **[relativismo cultural](../../docs/glosarios/letra-r.md):** Los valores dependen de cada cultura.
-- **[sanción](../../docs/glosarios/letra-s.md):** La consecuencia prevista para quien incumple una norma, como una multa o una nulidad.
-- **[ser y deber ser](../../docs/glosarios/letra-s.md):** El plano de los hechos frente al plano de lo que debe hacerse.
-- **[severidad de un hallazgo](../../docs/glosarios/letra-s.md):** Cuán grave es el daño que causa un error.
-- **[sistema normativo dinámico](../../docs/glosarios/letra-s.md):** La validez depende de cómo se creó la norma.
-- **[sistema normativo estático](../../docs/glosarios/letra-s.md):** La validez se deduce del contenido de otra norma.
-- **[soberano (teoría del Derecho)](../../docs/glosarios/letra-s.md):** Quien es obedecido habitualmente y no obedece a nadie más.
-- **[sobrecorrección](../../docs/glosarios/letra-s.md):** Al corregir, afirmar lo contrario sin tener mejor respaldo.
-- **[sociología del Derecho](../../docs/glosarios/letra-s.md):** Estudia cómo funciona el Derecho dentro de la sociedad.
-- **[teoría de la voluntad de los derechos](../../docs/glosarios/letra-t.md):** Un derecho da a su titular control sobre el deber ajeno.
-- **[teoría del interés de los derechos](../../docs/glosarios/letra-t.md):** Un derecho protege un interés tan importante que impone deberes a otros.
-- **[teoría predictiva del Derecho](../../docs/glosarios/letra-t.md):** Entender el Derecho como lo que probablemente decidirán los tribunales.
-- **[teoría pura del Derecho](../../docs/glosarios/letra-t.md):** Estudiar el Derecho sin mezclar moral, política ni sociología.
-- **[tesis de la separación](../../docs/glosarios/letra-t.md):** Que algo sea Derecho no asegura que sea moralmente correcto.
-- **[tesis de las fuentes sociales](../../docs/glosarios/letra-t.md):** Que algo sea Derecho depende de hechos sociales, como quién lo dictó.
-- **[textura abierta](../../docs/glosarios/letra-t.md):** Toda regla tiene zonas dudosas donde su aplicación no es obvia.
-- **[trazabilidad](../../docs/glosarios/letra-t.md):** Poder reconstruir de dónde salió cada afirmación.
-- **[universalismo](../../docs/glosarios/letra-u.md):** Los derechos valen para todas las personas en todas partes.
-- **[utilitarismo](../../docs/glosarios/letra-u.md):** Lo justo es lo que produce el mayor bienestar total.
-- **[validez de la norma](../../docs/glosarios/letra-v.md):** Que la norma fue creada por quien podía y por el procedimiento correcto.
-- **[validez jurídica](../../docs/glosarios/letra-v.md):** Que una norma o acto fue hecho por quien podía, como debía y sin contradecir normas superiores.
-- **[versión de una norma](../../docs/glosarios/letra-v.md):** El texto de una norma tal como regía en cierto período.
-- **[vía de impugnación](../../docs/glosarios/letra-v.md):** El camino institucional para discutir una decisión.
+- **[adfectio maritalis](../../docs/glosarios/letra-a.md):** «Intención de ser cónyuges» sostenida en el tiempo.
+- **[alieni iuris](../../docs/glosarios/letra-a.md):** En Roma, quien estaba sometido a la potestad de otro.
+- **[capitis deminutio](../../docs/glosarios/letra-c.md):** «Disminución de cabeza»: cambio o pérdida de estado.
+- **[cognitio extra ordinem](../../docs/glosarios/letra-c.md):** «Conocimiento fuera del orden»: proceso ante funcionarios.
+- **[commodatum](../../docs/glosarios/letra-c.md):** «Comodato»: préstamo gratuito de una cosa para usarla.
+- **[Corpus Iuris Civilis](../../docs/glosarios/letra-c.md):** Gran recopilación de textos jurídicos romanos ordenada por el emperador Justiniano.
+- **[corpus y animus](../../docs/glosarios/letra-c.md):** La tenencia material y la intención del poseedor.
+- **[culpa](../../docs/glosarios/letra-c.md):** Es el descuido o falta de cuidado que causa un daño.
+- **[damnum iniuria datum](../../docs/glosarios/letra-d.md):** «Daño causado sin derecho».
+- **[Digesto](../../docs/glosarios/letra-d.md):** La gran selección de opiniones de juristas romanos ordenada por Justiniano.
+- **[edictum](../../docs/glosarios/letra-e.md):** «Edicto»: anuncio del magistrado sobre cómo actuaría.
+- **[emptio venditio](../../docs/glosarios/letra-e.md):** «Compraventa» como contrato consensual.
+- **[exceptio](../../docs/glosarios/letra-e.md):** «Excepción»: defensa que paraliza la acción.
+- **[fas](../../docs/glosarios/letra-f.md):** «Lo lícito ante los dioses»: el ámbito de lo religioso.
+- **[fideicommissum](../../docs/glosarios/letra-f.md):** Encargo dejado a la confianza de otro al morir.
+- **[fiducia](../../docs/glosarios/letra-f.md):** Entrega del dominio en confianza, con pacto de devolver.
+- **[formula](../../docs/glosarios/letra-f.md):** Instrucción escrita que ordenaba el juicio.
+- **[hereditas](../../docs/glosarios/letra-h.md):** «Herencia»: conjunto transmitido por la muerte.
+- **[in iure cessio](../../docs/glosarios/letra-i.md):** Cesión fingida ante el magistrado.
+- **[Instituciones de Gayo](../../docs/glosarios/letra-i.md):** Manual romano de enseñanza del siglo II.
+- **[interdictum](../../docs/glosarios/letra-i.md):** «Interdicto»: orden rápida del pretor.
+- **[iurisprudentia](../../docs/glosarios/letra-i.md):** «Saber del Derecho» de los juristas.
+- **[ius](../../docs/glosarios/letra-i.md):** «Derecho»: lo que es justo y exigible según el orden romano.
+- **[ius civile](../../docs/glosarios/letra-i.md):** El Derecho propio de los ciudadanos romanos.
+- **[ius gentium](../../docs/glosarios/letra-i.md):** Reglas romanas aplicables también a extranjeros, consideradas comunes a los pueblos.
+- **[ius honorarium](../../docs/glosarios/letra-i.md):** El Derecho creado por los magistrados romanos, en especial el pretor.
+- **[legis actio](../../docs/glosarios/letra-l.md):** «Acción de la ley»: el proceso antiguo de ritos.
+- **[mancipatio](../../docs/glosarios/letra-m.md):** Acto solemne romano para transferir ciertas cosas.
+- **[manumissio](../../docs/glosarios/letra-m.md):** «Manumisión»: acto de liberar a una persona esclavizada.
+- **[mutuum](../../docs/glosarios/letra-m.md):** «Mutuo»: préstamo de cosas que se consumen.
+- **[obligatio](../../docs/glosarios/letra-o.md):** «Obligación»: vínculo que constriñe a cumplir.
+- **[pater familias](../../docs/glosarios/letra-p.md):** Jefe de familia: quien no estaba bajo poder de otro.
+- **[patria potestas](../../docs/glosarios/letra-p.md):** «Potestad paterna» sobre los descendientes.
+- **[peculium](../../docs/glosarios/letra-p.md):** Bienes que se dejaban administrar a un hijo o esclavo.
+- **[pignus](../../docs/glosarios/letra-p.md):** «Prenda»: cosa entregada como garantía.
+- **[res mancipi](../../docs/glosarios/letra-r.md):** Cosas romanas más valiosas cuya transferencia exigía formalidades.
+- **[responsa prudentium](../../docs/glosarios/letra-r.md):** «Respuestas de los entendidos» a casos consultados.
+- **[servitus](../../docs/glosarios/letra-s.md):** «Servidumbre»: carga sobre un predio ajeno.
+- **[status](../../docs/glosarios/letra-s.md):** «Estado»: posición de la persona ante el Derecho.
+- **[stipulatio](../../docs/glosarios/letra-s.md):** Promesa solemne hecha con pregunta y respuesta.
+- **[sui iuris](../../docs/glosarios/letra-s.md):** En Roma, quien no estaba bajo la potestad de otro.
+- **[traditio](../../docs/glosarios/letra-t.md):** «Entrega» de la cosa con intención de transferir.
+- **[usucapio](../../docs/glosarios/letra-u.md):** Adquirir el dominio poseyendo durante cierto tiempo.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 03-13. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 03-14, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 03-31. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 03-32, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Fundamentos](../../rutas/fundamentos.md)
+- [Civil](../../rutas/civil.md)
 - [Académico](../../rutas/academico.md)
+- [Derecho romano y tradición civil](../../rutas/derecho-romano.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

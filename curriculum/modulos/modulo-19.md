@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 19 · Obligaciones
+# Módulo 19 · Acto jurídico
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,172 +16,144 @@
 
 ![Módulo 19](../../assets/modulos/modulo-19.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 27 clases (24 de contenido y 3 de cierre) · Clases 19-01–19-27 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 18 clases (15 de contenido y 3 de cierre) · Clases 19-01–19-18 · Jurisdicción principal: Chile
 
 [← Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 20 →](modulo-20.md)
 
 ## 🎯 Objetivo
 
-Dominar la teoría general de las obligaciones, sus efectos y modos de extinguirlas.
+Analizar los requisitos, vicios, efectos y extinción del acto jurídico.
 
 ## 📖 De qué trata
 
-Sigue la vida de una deuda: cómo nace, de qué tipos puede ser, cómo se paga o se extingue y qué puede hacer el acreedor si no se cumple. Es la base de los contratos y de la responsabilidad. Se estudia con deudas FICTICIAS y con la fuente oficial como referencia.
+Explica cómo la voluntad crea derechos: los requisitos de un acto jurídico, los vicios que lo debilitan, la representación y las sanciones cuando algo falla. Permite evaluar si un acuerdo FICTICIO es válido.
 
-Este módulo estudia el vínculo entre quien debe algo y quien puede exigirlo. Es una de las materias más importantes del Derecho civil, porque la mayoría de los conflictos privados se reduce a una obligación no cumplida. Comienza con el concepto y los elementos de la obligación, sus fuentes (contrato, cuasicontrato, delito, cuasidelito y ley) y las clasificaciones principales.
+Este módulo estudia la unidad de construcción del Derecho privado: el acto jurídico. Es la manifestación de voluntad dirigida a producir efectos jurídicos, como firmar un contrato, otorgar un testamento o aceptar una herencia. Parte con el hecho jurídico y el acto jurídico, y con su clasificación (unilateral y bilateral, gratuito y oneroso, entre otras).
 
-Recorre luego las modalidades: obligaciones de especie y de género, solidarias, alternativas y facultativas, con condición, plazo y modo. Después se estudia cómo se prueban las obligaciones y cómo se extinguen: pago, dación en pago, novación, compensación, remisión, prescripción y pérdida de la cosa debida, entre otras.
+Luego se recorren los requisitos de existencia y de validez: voluntad, objeto, causa, capacidad y, cuando corresponde, formalidades. Una parte extensa se dedica a los vicios del consentimiento (error, fuerza y dolo), a las solemnidades y a la representación, es decir, actuar en nombre de otro.
 
-La parte final se centra en el incumplimiento: cumplimiento forzado, derechos del acreedor, indemnización de perjuicios, y las garantías y prelación de créditos que protegen al acreedor. Incluye clases sobre cuasicontratos y enriquecimiento sin causa. Le sirve a quien debe pagar, a quien debe cobrar y a quien quiere analizar la situación de cualquiera de ellos.
+La parte final explica qué ocurre cuando falla algo: nulidad, inoponibilidad y otras sanciones de ineficacia, y cierra con los principios generales que gobiernan los actos jurídicos. Es un módulo de teoría con mucha práctica: casi todo contrato o negocio se analiza con estas piezas.
 
 ![Recorrido de las clases del módulo 19](../../assets/modulos/modulo-19-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Requiere Personas y bienes (quién obliga y qué se debe) y Acto jurídico (la fuente más común de obligaciones). Sin ellos no se puede entender por qué una obligación nace válida o se extingue.
+Depende de Personas y bienes: se necesita saber quién puede celebrar un acto y qué cosas pueden ser su objeto. Apoya también lo visto en Introducción al Derecho sobre norma y relación jurídica.
 
-Es el pilar de los módulos siguientes: Contratos civiles aplica las reglas generales a cada contrato; Responsabilidad civil trata de la obligación de indemnizar; Derechos reales y Sucesiones usan nociones de obligaciones; y los módulos procesales de ejecución parten de cómo el acreedor hace valer su crédito. Por eso está en el centro del bloque de Derecho privado.
+Habilita Obligaciones, Contratos civiles y Responsabilidad civil, porque cada contrato es un acto jurídico y su validez se examina con estas reglas. También se vincula con Familia, Sucesiones y Derecho notarial, donde las solemnidades son centrales. Por eso es el segundo módulo del bloque de Derecho privado.
 
 ## 🧰 Antes de empezar
 
-No necesitas haber celebrado contratos. Piensa en obligaciones cotidianas: devolver un préstamo, entregar una mercancía, pagar un servicio. En cada una pregúntate quién es el acreedor, quién el deudor y qué se debe.
+No requiere conocimientos previos de contratos. Sí conviene tener a mano ejemplos de la vida diaria: comprar algo, arrendar, firmar una autorización. Practica separar el acto (la voluntad manifestada) de su consecuencia (el efecto jurídico).
 
-Cuida el vocabulario: «cumplir», «extinguir» y «incumplir» tienen significados técnicos. Los ejemplos son FICTICIOS y las referencias a normas se verifican en fuente oficial con fecha de consulta; el módulo explica la lógica, no reproduce artículos.
+Presta atención a las palabras exactas: «existencia» y «validez» no son lo mismo, y de esa diferencia depende todo el módulo. Las referencias a normas se verifican en la fuente oficial vigente, y los ejemplos son siempre FICTICIOS.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-19-01"></a>
-- **19-01 · [Concepto y elementos de la obligación 📄](../clases/19/19-01.md)** — Explica qué es una obligación y quiénes intervienen en ella. Se ilustra con una deuda FICTICIA entre dos personas.  
-  <sub>[← 18-18](modulo-18.md#clase-18-18) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-02 →](#clase-19-02)</sub>
+- **19-01 · [Hecho jurídico y acto jurídico: concepto y clasificación 📄](../clases/19/19-01.md)** — Distingue los hechos que producen efectos jurídicos de los actos hechos con intención de producirlos. Sirve para fijar el vocabulario del módulo.  
+  <sub>[← 18-19](modulo-18.md#clase-18-19) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-02 →](#clase-19-02)</sub>
 <a id="clase-19-02"></a>
-- **19-02 · [Fuentes de las obligaciones 📄](../clases/19/19-02.md)** — Presenta de dónde nacen las obligaciones: contrato, hecho ilícito, ley y otras fuentes. Sirve para clasificar un caso desde el principio.  
+- **19-02 · [Clasificación de los actos jurídicos 📄](../clases/19/19-02.md)** — Presenta las grandes formas de clasificar los actos: unilaterales y bilaterales, onerosos y gratuitos, entre vivos y por causa de muerte, entre otras.  
   <sub>[← 19-01](#clase-19-01) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-03 →](#clase-19-03)</sub>
 <a id="clase-19-03"></a>
-- **19-03 · [Cuasicontratos: gestión de negocios ajenos y pago de lo no debido 📄](../clases/19/19-03.md)** — Explica estas figuras en que nace una obligación sin acuerdo previo. Se analizan con ejemplos FICTICIOS de ayuda a un vecino o de pagos hechos por error.  
+- **19-03 · [Requisitos de existencia y de validez 📄](../clases/19/19-03.md)** — Explica qué se necesita para que un acto nazca y qué para que sea válido. Sirve como guía para analizar cualquier acto.  
   <sub>[← 19-02](#clase-19-02) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-04 →](#clase-19-04)</sub>
 <a id="clase-19-04"></a>
-- **19-04 · [Obligaciones civiles y naturales 📄](../clases/19/19-04.md)** — Distingue la obligación que se puede exigir de la que solo permite retener lo pagado. Se explican las razones de esta diferencia.  
+- **19-04 · [La voluntad y la manifestación de voluntad 📄](../clases/19/19-04.md)** — Explica cómo se forma y se manifiesta la voluntad y cuándo el silencio vale como declaración. Sirve para reconocer cuándo hay consentimiento.  
   <sub>[← 19-03](#clase-19-03) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-05 →](#clase-19-05)</sub>
 <a id="clase-19-05"></a>
-- **19-05 · [Enriquecimiento sin causa y su acción de restitución 📄](../clases/19/19-05.md)** — Explica cuándo una persona debe devolver lo que obtuvo a costa de otra sin una causa que lo justifique. Se aclaran sus requisitos.  
+- **19-05 · [El error como vicio del consentimiento 📄](../clases/19/19-05.md)** — Explica cuándo una equivocación afecta la validez del acto y qué tipos de error existen. Se ve con un ejemplo FICTICIO de compra.  
   <sub>[← 19-04](#clase-19-04) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-06 →](#clase-19-06)</sub>
 <a id="clase-19-06"></a>
-- **19-06 · [Obligaciones de dar, hacer y no hacer 📄](../clases/19/19-06.md)** — Distingue las obligaciones según lo que se debe. Sirve para saber qué se puede exigir y cómo se cumple cada una.  
+- **19-06 · [La fuerza como vicio del consentimiento 📄](../clases/19/19-06.md)** — Explica cuándo una presión ilegítima invalida un acto y qué requisitos tiene. Se compara con otras formas de presión permitidas.  
   <sub>[← 19-05](#clase-19-05) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-07 →](#clase-19-07)</sub>
 <a id="clase-19-07"></a>
-- **19-07 · [Obligaciones de especie o cuerpo cierto y de género 📄](../clases/19/19-07.md)** — Explica la diferencia entre deber una cosa determinada y deber una cantidad de cosas de cierta clase. Sirve para entender quién soporta el riesgo.  
+- **19-07 · [El dolo como vicio del consentimiento 📄](../clases/19/19-07.md)** — Explica cuándo un engaño intencionado afecta la validez del acto y qué efectos produce. Se distingue del simple exagerar las bondades de algo.  
   <sub>[← 19-06](#clase-19-06) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-08 →](#clase-19-08)</sub>
 <a id="clase-19-08"></a>
-- **19-08 · [Obligaciones condicionales, a plazo y modales 📄](../clases/19/19-08.md)** — Explica cómo cambian los efectos de una obligación según los hechos futuros o las cargas que la afectan. Se comparan con las modalidades del acto jurídico.  
+- **19-08 · [Objeto lícito y causa lícita 📄](../clases/19/19-08.md)** — Explica qué cosas pueden ser objeto de un acto y cuándo la causa es contraria a las normas. Sirve para identificar actos prohibidos.  
   <sub>[← 19-07](#clase-19-07) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-09 →](#clase-19-09)</sub>
 <a id="clase-19-09"></a>
-- **19-09 · [Obligaciones solidarias 📄](../clases/19/19-09.md)** — Explica qué pasa cuando varias personas deben o son acreedoras de lo mismo y cada una puede exigir o ser exigida por el total.  
+- **19-09 · [Solemnidades y formalidades 📄](../clases/19/19-09.md)** — Distingue las exigencias de forma que son requisito de validez de las que sirven solo de prueba. Se verifica en la fuente oficial qué actos exigen escritura.  
   <sub>[← 19-08](#clase-19-08) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-10 →](#clase-19-10)</sub>
 <a id="clase-19-10"></a>
-- **19-10 · [Obligaciones indivisibles y divisibles 📄](../clases/19/19-10.md)** — Explica cómo se reparte una deuda entre varios deudores y cuándo no puede dividirse. Sirve para ver quién debe cuánto.  
+- **19-10 · [Modalidades: condición, plazo y modo 📄](../clases/19/19-10.md)** — Presenta las tres modalidades y cómo cambian los efectos del acto. Se ilustra con ejemplos FICTICIOS de compra con fecha o con condición.  
   <sub>[← 19-09](#clase-19-09) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-11 →](#clase-19-11)</sub>
 <a id="clase-19-11"></a>
-- **19-11 · [Obligaciones alternativas y facultativas 📄](../clases/19/19-11.md)** — Presenta estas obligaciones con pluralidad de objetos y cómo se escoge qué cumplir. Se contrastan en ejemplos FICTICIOS.  
+- **19-11 · [Representación en los actos jurídicos 📄](../clases/19/19-11.md)** — Explica cómo una persona puede actuar por otra y cuáles son los efectos. Sirve para entender mandatos, poderes y representantes legales.  
   <sub>[← 19-10](#clase-19-10) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-12 →](#clase-19-12)</sub>
 <a id="clase-19-12"></a>
-- **19-12 · [Cumplimiento voluntario: el pago 📄](../clases/19/19-12.md)** — Explica quién debe pagar, quién puede recibir, dónde, cuándo y cómo. Sirve como esquema de la forma normal de extinguir una obligación.  
+- **19-12 · [Ineficacia: nulidad absoluta y relativa 📄](../clases/19/19-12.md)** — Presenta estas dos sanciones por defectos de validez, quién puede pedirlas y qué efectos tienen.  
   <sub>[← 19-11](#clase-19-11) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-13 →](#clase-19-13)</sub>
 <a id="clase-19-13"></a>
-- **19-13 · [Prueba de las obligaciones y de su extinción 📄](../clases/19/19-13.md)** — Explica quién debe probar qué y con qué medios. Se revisan las reglas de prueba que cada materia exige, verificadas en la fuente oficial.  
+- **19-13 · [Inoponibilidad y otras sanciones de ineficacia 📄](../clases/19/19-13.md)** — Explica estas otras sanciones cuando un acto no produce efectos frente a terceros. Sirve para completar el mapa de la ineficacia.  
   <sub>[← 19-12](#clase-19-12) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-14 →](#clase-19-14)</sub>
 <a id="clase-19-14"></a>
-- **19-14 · [Pago con subrogación y pago por consignación 📄](../clases/19/19-14.md)** — Presenta estas formas especiales de pago y sus efectos para el deudor y el acreedor. Se ven situaciones FICTICIAS de pago por un tercero o de acreedor que se niega a recibir.  
+- **19-14 · [Interpretación del acto jurídico 📄](../clases/19/19-14.md)** — Enseña cómo se determina el sentido de lo que las partes quisieron. Se aplican criterios de lectura con ejemplos FICTICIOS.  
   <sub>[← 19-13](#clase-19-13) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-15 →](#clase-19-15)</sub>
 <a id="clase-19-15"></a>
-- **19-15 · [Dación en pago y novación 📄](../clases/19/19-15.md)** — Explica cómo se extingue una deuda con algo distinto de lo pactado o reemplazándola por otra. Sirve para distinguir figuras parecidas.  
+- **19-15 · [Principios generales: buena fe, abuso del derecho y fraude a la ley 📄](../clases/19/19-15.md)** — Presenta los principios que moderan el ejercicio de derechos y evitan conductas desleales. Se analiza cómo se invocan en casos concretos.  
   <sub>[← 19-14](#clase-19-14) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-16 →](#clase-19-16)</sub>
 <a id="clase-19-16"></a>
-- **19-16 · [Remisión, compensación y confusión 📄](../clases/19/19-16.md)** — Explica estas tres formas de extinguir obligaciones sin cumplirlas del todo.  
+- **19-16 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/19/19-16.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 19-15](#clase-19-15) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-17 →](#clase-19-17)</sub>
 <a id="clase-19-17"></a>
-- **19-17 · [Pérdida de la cosa debida e imposibilidad de cumplimiento 📄](../clases/19/19-17.md)** — Explica cuándo el deudor queda liberado porque la cosa se destruyó o ya no puede cumplir. Sirve para ver quién soporta el riesgo.  
+- **19-17 · [Evaluación aplicada 📄](../clases/19/19-17.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 19-16](#clase-19-16) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-18 →](#clase-19-18)</sub>
 <a id="clase-19-18"></a>
-- **19-18 · [Prescripción extintiva 📄](../clases/19/19-18.md)** — Explica cómo el paso del tiempo y la inactividad del acreedor extinguen la acción.  
-  <sub>[← 19-17](#clase-19-17) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-19 →](#clase-19-19)</sub>
-<a id="clase-19-19"></a>
-- **19-19 · [Cumplimiento forzado y derechos del acreedor 📄](../clases/19/19-19.md)** — Presenta cómo el acreedor puede exigir lo debido y qué opciones tiene. Sirve para ver el vínculo con el proceso.  
-  <sub>[← 19-18](#clase-19-18) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-20 →](#clase-19-20)</sub>
-<a id="clase-19-20"></a>
-- **19-20 · [Mora del deudor: requisitos y efectos 📄](../clases/19/19-20.md)** — Explica desde cuándo se considera retrasado al deudor y qué efectos produce. Sirve para saber cuándo se pueden exigir indemnizaciones.  
-  <sub>[← 19-19](#clase-19-19) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-21 →](#clase-19-21)</sub>
-<a id="clase-19-21"></a>
-- **19-21 · [Indemnización de perjuicios por incumplimiento 📄](../clases/19/19-21.md)** — Explica cuándo y cómo se repara el daño causado por incumplir y qué se incluye. Sirve de base para la responsabilidad contractual.  
-  <sub>[← 19-20](#clase-19-20) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-22 →](#clase-19-22)</sub>
-<a id="clase-19-22"></a>
-- **19-22 · [Cláusula penal y estipulaciones sobre la indemnización 📄](../clases/19/19-22.md)** — Explica cómo las partes pueden fijar de antemano el monto de la indemnización y qué efectos tiene. Se analiza con un ejemplo FICTICIO.  
-  <sub>[← 19-21](#clase-19-21) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-23 →](#clase-19-23)</sub>
-<a id="clase-19-23"></a>
-- **19-23 · [Garantías y prelación de créditos 📄](../clases/19/19-23.md)** — Presenta, en términos generales, los medios que aseguran el pago (el patrimonio del deudor, las garantías personales y las reales) y el orden en que se pagan los acreedores cuando los bienes no alcanzan. La prenda y la hipoteca se estudian después, como contrato y como derecho real.  
-  <sub>[← 19-22](#clase-19-22) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-24 →](#clase-19-24)</sub>
-<a id="clase-19-24"></a>
-- **19-24 · [Acción oblicua, acción pauliana y medidas conservativas del acreedor 📄](../clases/19/19-24.md)** — Explica cómo el acreedor puede proteger su crédito cuando el deudor no actúa o disminuye su patrimonio.  
-  <sub>[← 19-23](#clase-19-23) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-25 →](#clase-19-25)</sub>
-<a id="clase-19-25"></a>
-- **19-25 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/19/19-25.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 19-24](#clase-19-24) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-26 →](#clase-19-26)</sub>
-<a id="clase-19-26"></a>
-- **19-26 · [Evaluación aplicada 📄](../clases/19/19-26.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 19-25](#clase-19-25) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-27 →](#clase-19-27)</sub>
-<a id="clase-19-27"></a>
-- **19-27 · [Integración y control de vigencia 📄](../clases/19/19-27.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 19-26](#clase-19-26) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [20-01 →](modulo-20.md#clase-20-01)</sub>
+- **19-18 · [Integración y control de vigencia 📄](../clases/19/19-18.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 19-17](#clase-19-17) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [20-01 →](modulo-20.md#clase-20-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Obligación
+### Requisitos de existencia y de validez
 
-Es un vínculo jurídico por el que una persona debe dar, hacer o no hacer algo a favor de otra. Como una deuda entre vecinos FICTICIOS: uno debe devolver una herramienta, el otro puede exigirla.
+La existencia es lo mínimo para que el acto exista (voluntad, objeto, causa, y a veces solemnidades). La validez exige que esos elementos estén sanos. Como una casa FICTICIA: puede existir una construcción mal hecha y no ser habitable.
 
-### Modalidades
+### Vicios del consentimiento
 
-Condición, plazo y modo modifican cuándo y cómo nace o se exige una obligación. Una compra con precio a un mes es un ejemplo de plazo.
+Son defectos de la voluntad: error, fuerza y dolo. La voluntad existe, pero está afectada, y por eso el acto puede anularse.
 
-### Modos de extinguir
+### Solemnidades
 
-Son las formas en que termina una obligación: pagarla, reemplazarla, compensarla, perdonarla, que se pierda la cosa o que prescriba. Cada una exige condiciones propias.
+Son formalidades exigidas por la ley para ciertos actos, sin las cuales el acto no existe o es nulo. Como firmar ante un funcionario o escriturar.
 
-### Incumplimiento e indemnización
+### Representación
 
-Si el deudor no cumple, el acreedor puede exigir el cumplimiento o la reparación del daño. La indemnización exige acreditar el incumplimiento, el perjuicio y la relación entre ambos.
+Es actuar en nombre de otro de modo que los efectos recaigan en el representado. Puede ser legal (por ley), voluntaria (por mandato) o judicial.
 
-### Garantías y prelación de créditos
+### Ineficacia
 
-Son medios para asegurar el pago y reglas que ordenan quién cobra primero si el patrimonio del deudor no alcanza para todos.
+Es el género de situaciones en que un acto no produce sus efectos: nulidad, inoponibilidad, resolución y otras. Cada una se diferencia por su causa y su remedio.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Pensar que toda obligación nace de un contrato | También nacen de cuasicontratos, delitos, cuasidelitos y la ley. |
-| Confundir pago con cumplimiento forzado | El pago es el cumplimiento voluntario; el forzado se logra con ayuda de los tribunales. |
-| Creer que prescribe cualquier deuda por el solo paso del tiempo | La prescripción debe invocarse y cumplir requisitos. |
-| Olvidar la prueba | Quien alega una obligación o su extinción debe probarla. |
-| Mezclar solidaridad con garantía | La solidaridad permite exigir toda la deuda a cada deudor; la garantía asegura el pago con otros bienes o personas. |
-| Dar por conocidos plazos y montos | Se verifican en la fuente oficial vigente. |
+| Confundir nulidad con inexistencia | Son sanciones distintas, con requisitos y efectos propios. |
+| Pensar que cualquier error anula el acto | Solo ciertos errores, con ciertas características, son vicio del consentimiento. |
+| Creer que el dolo es siempre delito | Como vicio civil tiene un alcance propio, distinto del penal. |
+| Creer que el representante puede actuar sin límites | El representante actúa dentro de los límites de su poder. |
+| Confundir inoponibilidad con nulidad | El acto inoponible es válido entre las partes, pero no afecta a terceros. |
+| Usar un ejemplo real sin fuente | Los ejemplos del módulo son FICTICIOS; las normas se verifican en fuente oficial. |
 
 ## ✅ Al terminar podrás
 
-- Explicarás el concepto y los elementos de una obligación.
-- Distinguirás obligaciones de especie y de género, solidarias, alternativas y facultativas.
-- Identificarás los modos de extinguir obligaciones en un caso ficticio.
-- Explicarás cómo se prueban las obligaciones y su extinción.
-- Describirás los derechos del acreedor frente al incumplimiento.
-- Entenderás la indemnización de perjuicios, las garantías y la prelación de créditos.
-- Reconocerás cuasicontratos y el enriquecimiento sin causa.
+- Explicarás qué es un acto jurídico y lo diferenciarás de un hecho jurídico.
+- Aplicarás los requisitos de existencia y de validez a un caso ficticio.
+- Reconocerás error, fuerza y dolo y sus consecuencias.
+- Distinguirás solemnidades y formalidades.
+- Explicarás cómo funciona la representación.
+- Compararás nulidad, inoponibilidad y otras sanciones de ineficacia.
 
 ## 📚 Cómo estudiar el módulo
 
-Primero domina el lenguaje con un mapa conceptual: fuentes, clasificaciones, modalidades, efectos y extinción. Luego trabaja con una obligación ficticia sencilla (un préstamo de una herramienta) y haz que atraviese todas las situaciones del módulo: que se pierda, que se pague, que se incumpla, que haya varios deudores.
+Arma una tabla con una fila por requisito y tres columnas: qué es, qué pasa si falta y un ejemplo FICTICIO. Luego resuelve ejercicios cortos: «Un contrato firmado bajo amenaza, ¿es válido?», «Un acto sin la solemnidad exigida, ¿existe?». Para cada uno, explica la sanción y por qué.
 
-Dedica una sesión a la prelación de créditos con un ejercicio FICTICIO: un deudor con cinco acreedores y bienes insuficientes. Usa el laboratorio para repetir los casos y la evaluación de cierre para comprobar que clasificas bien. Consulta la norma vigente en la fuente oficial con fecha de consulta antes de afirmar un plazo o requisito.
+Dedica una sesión a las sanciones de ineficacia con un diagrama de decisión: ¿falta un requisito? ¿hay vicio? ¿hay terceros afectados? Usa el laboratorio para casos guiados y la evaluación de cierre para comprobar que distingues cada sanción. Verifica las normas en fuente oficial con fecha de consulta.
 
 ## 🏛️ Fuentes del módulo
 
@@ -189,11 +161,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Civil y reglas de obligaciones con texto actualizado. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales civiles y sentencias sobre cumplimiento e indemnización. |
-| [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación oficial de reformas. |
-| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Derechos del consumidor y reclamos, que ilustran obligaciones en relaciones de consumo. |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas del sector justicia; la regulación civil se consulta en Ley Chile. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Civil y reglas sobre actos jurídicos con texto actualizado. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Aplicación judicial de nulidad y vicios del consentimiento. |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas del sector justicia; las formalidades de los actos se consultan en Ley Chile. |
+| [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación oficial de cambios normativos. |
+| [Servicio de Registro Civil e Identificación](https://www.registrocivil.cl) | Registros relacionados con ciertos actos solemnes. |
 
 ## 🔗 Dónde encaja
 
@@ -201,8 +173,7 @@ Este módulo pertenece al [bloque C](../bloques/C/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 17 · Personas y bienes](modulo-17.md)
-- [Módulo 18 · Acto jurídico](modulo-18.md)
+- [Módulo 18 · Personas y bienes](modulo-18.md)
 
 ## 📚 Clases
 
@@ -210,148 +181,168 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 19-01 | [Concepto y elementos de la obligación](../clases/19/19-01.md) | contenido | borrador |
-| 19-02 | [Fuentes de las obligaciones](../clases/19/19-02.md) | contenido | borrador |
-| 19-03 | [Cuasicontratos: gestión de negocios ajenos y pago de lo no debido](../clases/19/19-03.md) | contenido | borrador |
-| 19-04 | [Obligaciones civiles y naturales](../clases/19/19-04.md) | contenido | borrador |
-| 19-05 | [Enriquecimiento sin causa y su acción de restitución](../clases/19/19-05.md) | contenido | borrador |
-| 19-06 | [Obligaciones de dar, hacer y no hacer](../clases/19/19-06.md) | contenido | borrador |
-| 19-07 | [Obligaciones de especie o cuerpo cierto y de género](../clases/19/19-07.md) | contenido | borrador |
-| 19-08 | [Obligaciones condicionales, a plazo y modales](../clases/19/19-08.md) | contenido | borrador |
-| 19-09 | [Obligaciones solidarias](../clases/19/19-09.md) | contenido | borrador |
-| 19-10 | [Obligaciones indivisibles y divisibles](../clases/19/19-10.md) | contenido | borrador |
-| 19-11 | [Obligaciones alternativas y facultativas](../clases/19/19-11.md) | contenido | borrador |
-| 19-12 | [Cumplimiento voluntario: el pago](../clases/19/19-12.md) | contenido | borrador |
-| 19-13 | [Prueba de las obligaciones y de su extinción](../clases/19/19-13.md) | contenido | borrador |
-| 19-14 | [Pago con subrogación y pago por consignación](../clases/19/19-14.md) | contenido | borrador |
-| 19-15 | [Dación en pago y novación](../clases/19/19-15.md) | contenido | borrador |
-| 19-16 | [Remisión, compensación y confusión](../clases/19/19-16.md) | contenido | borrador |
-| 19-17 | [Pérdida de la cosa debida e imposibilidad de cumplimiento](../clases/19/19-17.md) | contenido | borrador |
-| 19-18 | [Prescripción extintiva](../clases/19/19-18.md) | contenido | borrador |
-| 19-19 | [Cumplimiento forzado y derechos del acreedor](../clases/19/19-19.md) | contenido | borrador |
-| 19-20 | [Mora del deudor: requisitos y efectos](../clases/19/19-20.md) | contenido | borrador |
-| 19-21 | [Indemnización de perjuicios por incumplimiento](../clases/19/19-21.md) | contenido | borrador |
-| 19-22 | [Cláusula penal y estipulaciones sobre la indemnización](../clases/19/19-22.md) | contenido | borrador |
-| 19-23 | [Garantías y prelación de créditos](../clases/19/19-23.md) | contenido | borrador |
-| 19-24 | [Acción oblicua, acción pauliana y medidas conservativas del acreedor](../clases/19/19-24.md) | contenido | borrador |
-| 19-25 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/19/19-25.md) | cierre | borrador |
-| 19-26 | [Evaluación aplicada](../clases/19/19-26.md) | cierre | borrador |
-| 19-27 | [Integración y control de vigencia](../clases/19/19-27.md) | cierre | borrador |
+| 19-01 | [Hecho jurídico y acto jurídico: concepto y clasificación](../clases/19/19-01.md) | contenido | borrador |
+| 19-02 | [Clasificación de los actos jurídicos](../clases/19/19-02.md) | contenido | borrador |
+| 19-03 | [Requisitos de existencia y de validez](../clases/19/19-03.md) | contenido | borrador |
+| 19-04 | [La voluntad y la manifestación de voluntad](../clases/19/19-04.md) | contenido | borrador |
+| 19-05 | [El error como vicio del consentimiento](../clases/19/19-05.md) | contenido | borrador |
+| 19-06 | [La fuerza como vicio del consentimiento](../clases/19/19-06.md) | contenido | borrador |
+| 19-07 | [El dolo como vicio del consentimiento](../clases/19/19-07.md) | contenido | borrador |
+| 19-08 | [Objeto lícito y causa lícita](../clases/19/19-08.md) | contenido | borrador |
+| 19-09 | [Solemnidades y formalidades](../clases/19/19-09.md) | contenido | borrador |
+| 19-10 | [Modalidades: condición, plazo y modo](../clases/19/19-10.md) | contenido | borrador |
+| 19-11 | [Representación en los actos jurídicos](../clases/19/19-11.md) | contenido | borrador |
+| 19-12 | [Ineficacia: nulidad absoluta y relativa](../clases/19/19-12.md) | contenido | borrador |
+| 19-13 | [Inoponibilidad y otras sanciones de ineficacia](../clases/19/19-13.md) | contenido | borrador |
+| 19-14 | [Interpretación del acto jurídico](../clases/19/19-14.md) | contenido | borrador |
+| 19-15 | [Principios generales: buena fe, abuso del derecho y fraude a la ley](../clases/19/19-15.md) | contenido | borrador |
+| 19-16 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/19/19-16.md) | cierre | borrador |
+| 19-17 | [Evaluación aplicada](../clases/19/19-17.md) | cierre | borrador |
+| 19-18 | [Integración y control de vigencia](../clases/19/19-18.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
-98 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+129 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
 
-- **[acción oblicua](../../docs/glosarios/letra-a.md):** Es cuando el acreedor ejerce los derechos que su deudor no usa.
-- **[acción pauliana](../../docs/glosarios/letra-a.md):** Acción para dejar sin efecto actos con que el deudor se despoja de bienes para no pagar.
-- **[acreedor](../../docs/glosarios/letra-a.md):** La persona que tiene derecho a exigir que se le cumpla una obligación.
-- **[alegación de la prescripción](../../docs/glosarios/letra-a.md):** Invocar la prescripción ante el juez, porque no opera sola.
+- **[abuso del derecho](../../docs/glosarios/letra-a.md):** Usar un derecho propio con el único fin de perjudicar a otro.
+- **[acto a título gratuito](../../docs/glosarios/letra-a.md):** Es el que beneficia a una persona sin que esta pague nada a cambio, como una donación.
+- **[acto a título oneroso](../../docs/glosarios/letra-a.md):** Es el que beneficia a ambas partes, que se dan algo una a la otra, como una compraventa.
+- **[acto de administración](../../docs/glosarios/letra-a.md):** Es el que busca conservar o hacer producir los bienes, como arrendar una casa.
+- **[acto de disposición](../../docs/glosarios/letra-a.md):** Es el que cambia la propiedad de un bien, como venderlo o regalarlo.
+- **[acto entre vivos](../../docs/glosarios/letra-a.md):** Es el que produce efectos mientras las personas viven, como una compraventa.
+- **[acto humano](../../docs/glosarios/letra-a.md):** Conducta voluntaria de una persona.
+- **[acto jurídico](../../docs/glosarios/letra-a.md):** Es una decisión de una persona hecha para producir un efecto que la ley reconoce, como vender una casa.
+- **[acto jurídico bilateral](../../docs/glosarios/letra-a.md):** Es el que nace del acuerdo entre dos o más personas, como un contrato.
+- **[acto jurídico unilateral](../../docs/glosarios/letra-a.md):** Es el que nace de la voluntad de una sola persona, como un testamento.
+- **[acto por causa de muerte](../../docs/glosarios/letra-a.md):** Es el que produce efectos recién cuando la persona fallece, como un testamento.
+- **[actuación de oficio](../../docs/glosarios/letra-a.md):** Cuando un juez o autoridad actúa sin que nadie se lo pida.
+- **[afirmación atómica](../../docs/glosarios/letra-a.md):** Frase mínima que puede ser verdadera o falsa por sí sola.
+- **[agencia oficiosa](../../docs/glosarios/letra-a.md):** Cuando alguien administra los asuntos de otra persona sin que se lo hayan pedido, para evitarle un perjuicio.
 - **[alucinación de la inteligencia artificial](../../docs/glosarios/letra-a.md):** Cuando un sistema de inteligencia artificial inventa algo y lo presenta como cierto.
-- **[avaluación anticipada de perjuicios](../../docs/glosarios/letra-a.md):** Fijar de antemano cuánto se pagará si no se cumple.
-- **[beneficio de separación](../../docs/glosarios/letra-b.md):** Es proteger a los acreedores de una herencia para que cobren antes que los acreedores del heredero.
-- **[bien fungible](../../docs/glosarios/letra-b.md):** Es una cosa intercambiable por otra igual, como el dinero o el trigo.
-- **[caso fortuito o fuerza mayor](../../docs/glosarios/letra-c.md):** Es un hecho imprevisible e imposible de resistir, como un terremoto.
-- **[cesión de acciones al acreedor](../../docs/glosarios/letra-c.md):** Traspasar a otro las acciones contra quien causó la pérdida.
-- **[cláusula de limitación de responsabilidad](../../docs/glosarios/letra-c.md):** Pacto que pone tope a lo que se indemniza o excluye algunos daños.
-- **[cláusula penal](../../docs/glosarios/letra-c.md):** Es una multa pactada de antemano si alguien incumple el contrato.
-- **[compensación](../../docs/glosarios/letra-c.md):** Cuando dos personas se deben cosas similares y las deudas se descuentan hasta donde alcancen.
-- **[comunidad como cuasicontrato](../../docs/glosarios/letra-c.md):** Es la situación en que varios dueños comparten un bien sin haberlo pactado.
+- **[amenaza legítima](../../docs/glosarios/letra-a.md):** Avisar que se ejercerá un derecho por las vías que corresponden.
+- **[asignatario modal](../../docs/glosarios/letra-a.md):** Quien recibe algo con el encargo de destinarlo a un fin.
+- **[bitácora de verificación](../../docs/glosarios/letra-b.md):** Registro de qué se comprobó, cuándo y con qué resultado.
+- **[buena fe](../../docs/glosarios/letra-b.md):** Actuar con honestidad y lealtad en los acuerdos y en el cumplimiento.
+- **[buena fe objetiva](../../docs/glosarios/letra-b.md):** Deber de comportarse con lealtad y corrección.
+- **[buena fe subjetiva](../../docs/glosarios/letra-b.md):** Creer honestamente que se actúa conforme a Derecho.
+- **[capacidad](../../docs/glosarios/letra-c.md):** Es la aptitud de una persona para tener derechos y para ejercerlos por sí misma.
+- **[capacidad de ejercicio](../../docs/glosarios/letra-c.md):** La posibilidad de celebrar actos y contratos por uno mismo, sin necesitar a otra persona.
+- **[capacidad para contratar](../../docs/glosarios/letra-c.md):** Es la aptitud de las partes para firmar un contrato válido por sí mismas.
+- **[causa](../../docs/glosarios/letra-c.md):** La razón que movió a alguien a obligarse, que debe ser real y lícita.
+- **[causa del acto jurídico](../../docs/glosarios/letra-c.md):** Es la razón inmediata por la que alguien se obliga, como recibir el precio al vender.
+- **[causa ilícita](../../docs/glosarios/letra-c.md):** Es cuando el motivo del negocio va contra la ley, el orden público o las buenas costumbres.
+- **[cesionario](../../docs/glosarios/letra-c.md):** Quien recibe los derechos que otro le traspasa.
 - **[condición](../../docs/glosarios/letra-c.md):** Un hecho futuro e incierto del que depende que un derecho nazca o desaparezca.
+- **[condición fallida](../../docs/glosarios/letra-c.md):** Condición que ya se sabe que no se va a cumplir.
+- **[condición potestativa](../../docs/glosarios/letra-c.md):** Condición que depende de la voluntad de una parte.
 - **[condición resolutoria](../../docs/glosarios/letra-c.md):** Es un hecho futuro e incierto que, si ocurre, hace desaparecer un derecho ya adquirido.
 - **[condición suspensiva](../../docs/glosarios/letra-c.md):** Es un hecho futuro e incierto del que depende que el derecho nazca.
-- **[confusión](../../docs/glosarios/letra-c.md):** Es cuando una misma persona queda como deudora y acreedora de la misma deuda.
-- **[consignación](../../docs/glosarios/letra-c.md):** Depositar lo debido ante el tribunal cuando el acreedor se niega a recibirlo.
+- **[condonación](../../docs/glosarios/letra-c.md):** Perdonar una deuda.
+- **[consensualismo](../../docs/glosarios/letra-c.md):** Regla de que basta el acuerdo para obligarse, salvo excepciones.
+- **[consentimiento](../../docs/glosarios/letra-c.md):** Es el acuerdo de las partes en celebrar un contrato.
 - **[contraescritura](../../docs/glosarios/letra-c.md):** Documento que cambia en secreto o después lo pactado en una escritura.
-- **[cuasicontrato](../../docs/glosarios/letra-c.md):** Un hecho voluntario que, sin haber contrato, genera obligaciones, como pagar por error algo que no se debía.
-- **[cumplimiento específico](../../docs/glosarios/letra-c.md):** Es exigir exactamente lo prometido, no dinero a cambio.
-- **[cumplimiento forzado](../../docs/glosarios/letra-c.md):** Es obligar judicialmente al deudor a cumplir lo pactado.
-- **[dación en pago](../../docs/glosarios/letra-d.md):** Es cuando el acreedor acepta recibir otra cosa distinta de lo que se le debía.
-- **[derecho de prenda general](../../docs/glosarios/letra-d.md):** Es el derecho del acreedor sobre todos los bienes del deudor para cobrar su deuda.
-- **[deuda líquida](../../docs/glosarios/letra-d.md):** Deuda cuyo monto está claro o se saca con una cuenta simple.
-- **[deudor](../../docs/glosarios/letra-d.md):** Es quien debe dar, hacer o no hacer algo a otra persona.
-- **[enriquecimiento sin causa](../../docs/glosarios/letra-e.md):** Beneficiarse a costa de otro sin una razón que lo justifique.
+- **[convención](../../docs/glosarios/letra-c.md):** Es un acuerdo entre personas para crear, cambiar o terminar derechos.
+- **[cosa accesoria](../../docs/glosarios/letra-c.md):** Cosa que acompaña y sigue la suerte de otra principal.
+- **[cosa comerciable](../../docs/glosarios/letra-c.md):** Cosa que puede ser objeto de negocios entre particulares.
+- **[cosa litigiosa](../../docs/glosarios/letra-c.md):** Cosa cuyo dueño se está discutiendo en juicio.
+- **[cronología de hechos](../../docs/glosarios/letra-c.md):** Lista de hechos y documentos ordenados por fecha.
+- **[declaración de voluntad](../../docs/glosarios/letra-d.md):** La señal exterior con que se da a conocer lo que se quiere.
+- **[demente](../../docs/glosarios/letra-d.md):** Es la persona con una enfermedad mental grave que le impide manejar sus asuntos, según el término antiguo del Código.
+- **[doctrina de los actos propios](../../docs/glosarios/letra-d.md):** No se puede contradecir después la conducta que generó confianza en otro.
+- **[dolo bueno](../../docs/glosarios/letra-d.md):** La exageración publicitaria tolerada en el comercio.
+- **[dolo (civil)](../../docs/glosarios/letra-d.md):** Engaño o maniobra para que alguien celebre un acuerdo.
+- **[dolo como engaño](../../docs/glosarios/letra-d.md):** Es engañar a alguien con maniobras para que contrate.
+- **[dolo como vicio del consentimiento](../../docs/glosarios/letra-d.md):** Engaño que lleva a alguien a contratar.
+- **[dolo principal e incidental](../../docs/glosarios/letra-d.md):** Es la diferencia entre un engaño que hizo contratar y uno que solo hizo contratar peor.
+- **[elemento contextual](../../docs/glosarios/letra-e.md):** Entender una parte mirando el resto del texto y la conducta.
+- **[elementos de la esencia, de la naturaleza y accidentales](../../docs/glosarios/letra-e.md):** Son las partes de un contrato: lo imprescindible, lo que va de forma automática y lo que se agrega.
+- **[enajenación](../../docs/glosarios/letra-e.md):** Traspasar un bien o gravarlo con un derecho de otro.
+- **[error](../../docs/glosarios/letra-e.md):** Equivocarse sobre un aspecto importante al celebrar un contrato.
+- **[error accidental](../../docs/glosarios/letra-e.md):** Es un error sobre una cualidad secundaria de la cosa, que importa solo si fue lo que movió a contratar.
+- **[error de derecho](../../docs/glosarios/letra-e.md):** Es equivocarse sobre la ley, creer que algo está permitido cuando no lo está.
+- **[error de hecho](../../docs/glosarios/letra-e.md):** Es equivocarse sobre un dato real del negocio, como creer que compro un caballo y es una yegua.
+- **[error en la calidad de la cosa](../../docs/glosarios/letra-e.md):** Equivocarse sobre una cualidad de la cosa que se contrata.
+- **[error obstáculo](../../docs/glosarios/letra-e.md):** Es un error tan grande que las partes no se están entendiendo ni sobre lo básico del negocio.
+- **[error sobre la persona](../../docs/glosarios/letra-e.md):** Es equivocarse sobre quién es la otra parte, cuando esa persona era decisiva para el contrato.
+- **[error sustancial](../../docs/glosarios/letra-e.md):** Es un error sobre la calidad esencial de lo que se compra, como creer que es oro y es bronce.
 - **[excepción](../../docs/glosarios/letra-e.md):** Defensa que busca frenar o dejar sin efecto lo que se cobra o demanda.
-- **[exigibilidad](../../docs/glosarios/letra-e.md):** El momento desde el cual ya se puede cobrar.
-- **[fraude pauliano](../../docs/glosarios/letra-f.md):** Actuar sabiendo el mal estado de los negocios y perjudicando a los acreedores.
-- **[fuente de las obligaciones](../../docs/glosarios/letra-f.md):** Es el origen de una deuda: un contrato, un daño, una ley o un cuasicontrato.
-- **[garantía](../../docs/glosarios/letra-g.md):** Es algo que se da para asegurar que una deuda se pagará.
-- **[gestión de negocios ajenos](../../docs/glosarios/letra-g.md):** Es administrar sin permiso los asuntos de otro porque no puede hacerlo, y luego rendirle cuentas.
-- **[imposibilidad de cumplimiento](../../docs/glosarios/letra-i.md):** Es cuando algo ocurre que hace imposible cumplir lo debido, sin culpa del deudor.
-- **[imposibilidad sobrevenida](../../docs/glosarios/letra-i.md):** Cuando cumplir se vuelve imposible después de nacida la obligación.
-- **[indemnización de perjuicios](../../docs/glosarios/letra-i.md):** Dinero que paga quien causa un daño para compensarlo.
-- **[indemnización moratoria](../../docs/glosarios/letra-i.md):** Pago por el daño que causa el atraso.
-- **[intereses](../../docs/glosarios/letra-i.md):** Es la ganancia que produce el dinero prestado o adeudado.
-- **[interrupción de la prescripción](../../docs/glosarios/letra-i.md):** Hecho que borra el tiempo que ya había corrido.
-- **[juicio declarativo ordinario](../../docs/glosarios/letra-j.md):** Juicio donde primero se discute si el derecho existe.
-- **[medida conservativa](../../docs/glosarios/letra-m.md):** Medida que protege un bien o derecho sin ejecutarlo todavía.
+- **[excusabilidad del error](../../docs/glosarios/letra-e.md):** Exigencia de que el error no venga de un descuido grave propio.
+- **[formalidad de publicidad](../../docs/glosarios/letra-f.md):** Es una forma que busca que otros se enteren del acto, como inscribirlo o notificarlo.
+- **[formalidad habilitante](../../docs/glosarios/letra-f.md):** Es una autorización que permite a un incapaz actuar, como el permiso del juez.
+- **[formalidad por vía de prueba](../../docs/glosarios/letra-f.md):** Es una forma que sirve para probar el acto, pero que no lo hace nulo si falta.
+- **[fraude a la ley](../../docs/glosarios/letra-f.md):** Es usar un camino aparentemente legal para lograr algo que la ley prohíbe.
+- **[fuerza](../../docs/glosarios/letra-f.md):** Presión o amenaza grave que lleva a alguien a firmar algo que no quería.
+- **[fuerza física y moral](../../docs/glosarios/letra-f.md):** Es amenazar o presionar a alguien para que firme algo que no quería.
+- **[gratuito](../../docs/glosarios/letra-g.md):** Acto en que solo una parte se beneficia.
+- **[hecho en sentido amplio](../../docs/glosarios/letra-h.md):** Cualquier suceso que ocurre en el mundo.
+- **[hecho jurídico natural](../../docs/glosarios/letra-h.md):** Suceso de la naturaleza que produce efectos legales, como la muerte.
+- **[hecho simple o material](../../docs/glosarios/letra-h.md):** Suceso al que el Derecho no le da consecuencias.
+- **[ignorancia](../../docs/glosarios/letra-i.md):** No saber algo.
+- **[impúber](../../docs/glosarios/letra-i.md):** Es un niño menor de cierta edad, que la ley considera sin capacidad para actuar solo.
+- **[incapacidad absoluta](../../docs/glosarios/letra-i.md):** Situación de quien no puede actuar jurídicamente por sí mismo bajo ningún caso y necesita siempre a un representante.
+- **[incapacidad relativa](../../docs/glosarios/letra-i.md):** Situación de quien puede actuar solo con ayuda o autorización de su representante.
+- **[ineficacia](../../docs/glosarios/letra-i.md):** Que un acto no produzca efectos, del todo o frente a algunos.
+- **[inoponibilidad](../../docs/glosarios/letra-i.md):** Cuando un acto válido no puede afectar a personas ajenas a él.
+- **[integración](../../docs/glosarios/letra-i.md):** Llenar lo que el contrato o la ley no dijeron.
+- **[intención de los contratantes](../../docs/glosarios/letra-i.md):** Lo que las partes quisieron de verdad al contratar.
+- **[interpretación de los contratos](../../docs/glosarios/letra-i.md):** Es descubrir qué quisieron realmente las partes cuando el contrato es poco claro.
+- **[justo temor](../../docs/glosarios/letra-j.md):** Miedo razonable considerando la edad, sexo y condición de quien lo sufre.
+- **[lesión](../../docs/glosarios/letra-l.md):** Es el perjuicio económico que sufre quien da mucho más de lo que recibe en un negocio.
+- **[mal irreparable y grave](../../docs/glosarios/letra-m.md):** Daño serio que sería muy difícil deshacer.
+- **[manifestación de voluntad](../../docs/glosarios/letra-m.md):** Es expresar de algún modo la decisión, por palabras, por escrito o por hechos.
+- **[manifestación expresa de voluntad](../../docs/glosarios/letra-m.md):** Decir lo que se quiere de forma directa.
+- **[manifestación tácita de voluntad](../../docs/glosarios/letra-m.md):** Voluntad que se deduce de lo que alguien hace.
 - **[modalidad](../../docs/glosarios/letra-m.md):** Cláusula que cambia los efectos normales de un acto, como un plazo.
-- **[mora del acreedor](../../docs/glosarios/letra-m.md):** Es cuando el acreedor se niega sin motivo a recibir lo que se le debe.
-- **[mora del deudor](../../docs/glosarios/letra-m.md):** Es el retraso culpable en cumplir una deuda, después de haber sido requerido.
-- **[novación](../../docs/glosarios/letra-n.md):** Reemplazar una obligación por otra nueva, extinguiendo la anterior.
-- **[obligación](../../docs/glosarios/letra-o.md):** Un vínculo por el cual alguien debe dar, hacer o no hacer algo a favor de otro.
-- **[obligación a plazo](../../docs/glosarios/letra-o.md):** Es la que debe cumplirse o termina en una fecha futura.
-- **[obligación alternativa](../../docs/glosarios/letra-o.md):** Es la deuda en que se puede cumplir con una u otra cosa, pero no con ambas.
-- **[obligación civil](../../docs/glosarios/letra-o.md):** Es la deuda que el acreedor puede exigir por la vía judicial.
-- **[obligación condicional](../../docs/glosarios/letra-o.md):** Es la que nace o desaparece según ocurra o no un hecho incierto.
-- **[obligación de dar](../../docs/glosarios/letra-o.md):** Es la deuda de entregar una cosa o transferir su propiedad.
-- **[obligación de dinero](../../docs/glosarios/letra-o.md):** Es la deuda de pagar una suma de plata.
-- **[obligación de especie o cuerpo cierto](../../docs/glosarios/letra-o.md):** Es la deuda de entregar una cosa determinada e individual, como este auto en particular.
-- **[obligación de género](../../docs/glosarios/letra-o.md):** Es la deuda de entregar una cantidad de cosas de una clase, como diez sacos de trigo.
-- **[obligación de hacer](../../docs/glosarios/letra-o.md):** Es la deuda de realizar una actividad, como construir o pintar.
-- **[obligación de no hacer](../../docs/glosarios/letra-o.md):** Es la deuda de abstenerse de algo, como no competir.
-- **[obligación de sujeto múltiple](../../docs/glosarios/letra-o.md):** Es la deuda en que hay varios acreedores o varios deudores.
-- **[obligación divisible](../../docs/glosarios/letra-o.md):** Es la deuda que se puede cumplir en partes.
-- **[obligación facultativa](../../docs/glosarios/letra-o.md):** Es la deuda de una cosa, pero se puede pagar con otra si el deudor lo prefiere.
-- **[obligación indivisible](../../docs/glosarios/letra-o.md):** Es la deuda que no se puede cumplir por partes, como entregar un caballo.
-- **[obligación modal](../../docs/glosarios/letra-o.md):** Es la que impone una carga específica al beneficiado.
-- **[obligación natural](../../docs/glosarios/letra-o.md):** Deuda que no se puede exigir en juicio, pero que si se paga voluntariamente no se puede reclamar de vuelta.
-- **[obligación simplemente conjunta](../../docs/glosarios/letra-o.md):** Es la deuda donde cada deudor debe solo su parte.
-- **[obligación solidaria](../../docs/glosarios/letra-o.md):** Deuda en que cada deudor puede ser obligado a pagar el total.
-- **[pago](../../docs/glosarios/letra-p.md):** Es cumplir con lo que se debe, entregando o haciendo lo pactado.
-- **[pago de lo no debido](../../docs/glosarios/letra-p.md):** Es pagar algo por error que en realidad no se debía y poder pedir su devolución.
-- **[pago por consignación](../../docs/glosarios/letra-p.md):** Pagar una deuda depositándola en el tribunal cuando el acreedor no quiere o no puede recibirla.
-- **[pago por subrogación](../../docs/glosarios/letra-p.md):** Es cuando un tercero paga la deuda y pasa a ocupar el lugar del acreedor.
-- **[pasivo del patrimonio](../../docs/glosarios/letra-p.md):** Son las deudas y obligaciones que alguien debe.
-- **[pena compensatoria](../../docs/glosarios/letra-p.md):** Multa pactada que reemplaza lo que no se cumplió.
-- **[pena moratoria](../../docs/glosarios/letra-p.md):** Multa pactada por el solo atraso.
-- **[pérdida de la cosa debida](../../docs/glosarios/letra-p.md):** Que la cosa se destruya, salga del comercio o desaparezca.
-- **[perjuicio](../../docs/glosarios/letra-p.md):** Daño que sufre alguien y que puede pedir que se le repare.
+- **[modo](../../docs/glosarios/letra-m.md):** Es una carga que se impone a quien recibe algo, como destinar una herencia a una obra.
+- **[nulidad](../../docs/glosarios/letra-n.md):** Es la sanción que deja sin efecto un acto por no cumplir lo que la ley exige para su validez.
+- **[nulidad absoluta](../../docs/glosarios/letra-n.md):** Sanción que deja sin efecto un acto por un defecto grave que interesa a toda la sociedad.
+- **[nulidad relativa](../../docs/glosarios/letra-n.md):** Sanción que permite anular un acto solo a la persona que protege, por ejemplo quien fue engañado.
+- **[objeto del acto jurídico](../../docs/glosarios/letra-o.md):** Es sobre qué recae el acuerdo: la cosa que se da o el servicio que se presta.
+- **[objeto determinado o determinable](../../docs/glosarios/letra-o.md):** Que se sabe qué es, o puede llegar a saberse.
+- **[objeto ilícito](../../docs/glosarios/letra-o.md):** Algo que la ley prohíbe contratar, como vender lo que no se puede vender.
+- **[oneroso](../../docs/glosarios/letra-o.md):** Acto en que las dos partes ganan algo y ponen algo.
+- **[opinión legal](../../docs/glosarios/letra-o.md):** Respuesta razonada de un abogado sobre una consulta, con su grado de seguridad.
+- **[persona incapaz](../../docs/glosarios/letra-p.md):** Es quien la ley no permite que celebre contratos solo, porque necesita representante o autorización.
+- **[petición concreta](../../docs/glosarios/letra-p.md):** Lo que exactamente se pide.
 - **[plazo](../../docs/glosarios/letra-p.md):** Un momento o un período fijado para que algo comience o termine.
-- **[plazo de gracia](../../docs/glosarios/letra-p.md):** Espera que se da al deudor por consideración.
 - **[plazo suspensivo y extintivo](../../docs/glosarios/letra-p.md):** Es la fecha desde la cual comienza o hasta la cual dura un derecho.
-- **[prelación de créditos](../../docs/glosarios/letra-p.md):** Es el orden en que se pagan las deudas cuando no alcanza para todos.
-- **[prescripción de corto tiempo](../../docs/glosarios/letra-p.md):** Plazos especiales y más breves para ciertos cobros.
-- **[prescripción extintiva](../../docs/glosarios/letra-p.md):** La pérdida del derecho a reclamar por haber pasado el tiempo sin hacerlo.
-- **[prescripción liberatoria](../../docs/glosarios/letra-p.md):** Es la pérdida del derecho a cobrar una deuda por no haberla reclamado a tiempo.
-- **[prestación](../../docs/glosarios/letra-p.md):** Es lo que debe cumplir el deudor: dar, hacer o no hacer algo.
-- **[presunción de culpa contractual](../../docs/glosarios/letra-p.md):** Se presume que el incumplimiento fue culpa del deudor salvo que pruebe otra cosa.
-- **[previsibilidad del daño](../../docs/glosarios/letra-p.md):** Que el daño se podía anticipar.
-- **[privilegio](../../docs/glosarios/letra-p.md):** Preferencia de pago que la ley da a ciertos créditos.
-- **[purga de la mora](../../docs/glosarios/letra-p.md):** Cuando deja de producirse el efecto de estar en mora.
-- **[reajuste](../../docs/glosarios/letra-r.md):** Es el aumento de una deuda para mantener su valor ante la inflación.
-- **[reconvención judicial](../../docs/glosarios/letra-r.md):** Exigir el pago a través del tribunal.
-- **[remisión](../../docs/glosarios/letra-r.md):** Es el perdón de una deuda por parte del acreedor.
-- **[renuncia de la prescripción](../../docs/glosarios/letra-r.md):** Decidir no aprovechar una prescripción ya cumplida.
+- **[poder de representación](../../docs/glosarios/letra-p.md):** Es la autorización que permite a una persona actuar a nombre de otra.
+- **[poder especial](../../docs/glosarios/letra-p.md):** Poder para actos determinados.
+- **[regla del efecto útil](../../docs/glosarios/letra-r.md):** Entre dos sentidos, preferir aquel en que la cláusula sirve para algo.
 - **[repetición de lo pagado](../../docs/glosarios/letra-r.md):** Pedir que se devuelva lo que se pagó.
-- **[reserva de garantías en la novación](../../docs/glosarios/letra-r.md):** Acuerdo para que las prendas e hipotecas sigan asegurando la nueva obligación.
-- **[retardo](../../docs/glosarios/letra-r.md):** Atraso de hecho, antes de calificarlo jurídicamente.
+- **[representación](../../docs/glosarios/letra-r.md):** Actuar en nombre de otra persona de modo que los efectos recaigan en ella.
+- **[representación legal](../../docs/glosarios/letra-r.md):** Es la que la ley otorga a ciertas personas para actuar por quienes no pueden, como los padres respecto de sus hijos.
+- **[representación voluntaria](../../docs/glosarios/letra-r.md):** Es la que una persona entrega a otra para que actúe en su nombre, como con un poder.
+- **[representado](../../docs/glosarios/letra-r.md):** Aquel por quien otro actúa, y en quien recaen los efectos.
+- **[representante legal](../../docs/glosarios/letra-r.md):** Es la persona autorizada por la ley para actuar a nombre de otra o de una organización.
+- **[requisito de existencia](../../docs/glosarios/letra-r.md):** Es lo mínimo que debe tener un acto para que exista: voluntad, objeto, causa y a veces formalidades.
+- **[requisito de validez](../../docs/glosarios/letra-r.md):** Es lo que debe cumplir un acto para ser plenamente válido: capacidad, voluntad sin vicios, objeto y causa lícitos.
+- **[rescisión](../../docs/glosarios/letra-r.md):** Es el nombre antiguo de la nulidad relativa, que deja sin efecto un acto por un vicio.
+- **[reserva mental](../../docs/glosarios/letra-r.md):** Querer en secreto algo distinto de lo que se declara.
+- **[restituciones mutuas](../../docs/glosarios/letra-r.md):** Devolverse lo recibido después de anulado un acto.
+- **[reticencia dolosa](../../docs/glosarios/letra-r.md):** Callar a propósito lo que se debía decir para engañar.
+- **[saneamiento de la nulidad](../../docs/glosarios/letra-s.md):** Es corregir un acto defectuoso para que quede válido, por ejemplo por confirmación o por el paso del tiempo.
 - **[saneamiento del vicio](../../docs/glosarios/letra-s.md):** Que un defecto de un acto ya no pueda alegarse.
-- **[solidaridad activa](../../docs/glosarios/letra-s.md):** Es cuando cada acreedor puede cobrar toda la deuda.
-- **[solidaridad pasiva](../../docs/glosarios/letra-s.md):** Es cuando cada deudor responde por toda la deuda.
-- **[teoría del riesgo](../../docs/glosarios/letra-t.md):** Reglas sobre quién carga con la pérdida cuando nadie tuvo culpa.
-- **[vínculo jurídico](../../docs/glosarios/letra-v.md):** Es el lazo que obliga al deudor a cumplir y da al acreedor el derecho de exigirlo.
+- **[sentido literal](../../docs/glosarios/letra-s.md):** Lo que dicen las palabras en su significado propio.
+- **[silencio como manifestación de voluntad](../../docs/glosarios/letra-s.md):** Es el caso excepcional en que no decir nada se toma como aceptación.
+- **[simulación](../../docs/glosarios/letra-s.md):** Es fingir un acto que no es real o esconder el real tras otro aparente.
+- **[solemnidad](../../docs/glosarios/letra-s.md):** Un requisito de forma que la ley exige para que un acto valga, como una escritura pública.
+- **[solemnidad (acto)](../../docs/glosarios/letra-s.md):** Es un requisito de forma que la ley exige para que el acto exista, como una escritura pública.
+- **[sordo o sordomudo que no puede darse a entender](../../docs/glosarios/letra-s.md):** Es una persona sorda que no logra comunicar su voluntad y por eso la ley le exige apoyo para actuar.
+- **[temor reverencial](../../docs/glosarios/letra-t.md):** Es el miedo a desagradar a una persona a la que se respeta mucho, como un padre o un jefe.
+- **[vicio del consentimiento](../../docs/glosarios/letra-v.md):** Un defecto en la decisión de alguien al firmar, por ejemplo si fue engañado o presionado.
+- **[voluntad real o interna](../../docs/glosarios/letra-v.md):** Lo que la persona de verdad quiere.
+- **[voluntad tácita](../../docs/glosarios/letra-v.md):** Es la que se entiende por actos, sin palabras, como seguir pagando el arriendo.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 19-25. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 19-26, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 19-16. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 19-17, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Civil](../../rutas/civil.md)
-- [Árbitro y mediador](../../rutas/arbitro-mediador.md)
-- [Liquidador, veedor y asesor concursal](../../rutas/liquidador-concursal.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

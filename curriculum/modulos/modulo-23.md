@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 23 · Derecho de familia
+# Módulo 23 · Derechos reales, posesión y propiedad
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,183 +16,150 @@
 
 ![Módulo 23](../../assets/modulos/modulo-23.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 31 clases (28 de contenido y 3 de cierre) · Clases 23-01–23-31 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 20 clases (17 de contenido y 3 de cierre) · Clases 23-01–23-20 · Jurisdicción principal: Chile
 
 [← Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 24 →](modulo-24.md)
 
 ## 🎯 Objetivo
 
-Analizar el matrimonio, filiación, regímenes patrimoniales y el procedimiento ante tribunales de familia.
+Estudiar los derechos reales, la posesión y los modos de adquirir el dominio.
 
 ## 📖 De qué trata
 
-Reúne las reglas del Derecho de familia, desde el matrimonio y sus regímenes hasta la filiación, los alimentos y los tribunales de familia. Termina entrenando las audiencias con casos FICTICIOS. Es una materia de gran sensibilidad, estudiada solo con casos FICTICIOS y con la fuente oficial como referencia.
+Responde quién es dueño de qué y cómo se protege ese vínculo con las cosas. Recorre la posesión, la propiedad y los derechos reales, y las acciones para defenderlos. Los ejemplos son FICTICIOS y la regulación vigente se verifica en la fuente oficial.
 
-Este módulo estudia el derecho de la vida en familia: cómo se forma, qué deberes genera y cómo se reorganiza cuando termina. Parte con los principios y fuentes del Derecho de familia, y recorre el matrimonio, sus requisitos, los derechos y deberes entre cónyuges y los regímenes matrimoniales, con sus capitulaciones y pactos.
+Este módulo estudia la relación más directa entre una persona y una cosa. Parte con la distinción entre derechos reales y personales: unos recaen sobre una cosa y se pueden hacer valer frente a todos, los otros se dirigen contra una persona determinada. Sigue con la posesión: qué es poseer, la diferencia entre posesión regular e irregular y las acciones posesorias que la protegen.
 
-Luego se ocupa de la ruptura: separación judicial, nulidad y divorcio con sus causales, la compensación económica y la liquidación y partición de los bienes. Aborda también el acuerdo de unión civil, la filiación y su reclamación o impugnación, la patria potestad, el cuidado personal, la relación directa y regular, los alimentos y las guardas.
+Luego se estudia el derecho de propiedad y sus atributos (usar, gozar y disponer), y las formas de adquirirla: ocupación, accesión, tradición, sucesión y prescripción adquisitiva. Se revisan la copropiedad o comunidad (cuya naturaleza se discute: no todos la consideran un derecho real distinto de la propiedad) y los derechos reales sobre cosa ajena, como las servidumbres, el usufructo y la propiedad fiduciaria.
 
-La parte práctica explica el procedimiento ante los tribunales de familia y las audiencias típicas, desde la mediación hasta el juicio, y el cumplimiento de la pensión de alimentos. Es una materia cotidiana y sensible: se aborda con lenguaje claro, respeto y ejemplos FICTICIOS, sin datos de personas ni casos reales.
+El módulo ayuda a responder preguntas muy concretas: ¿quién es dueño?, ¿qué derechos tiene quien arrienda, usa o simplemente ocupa?, ¿qué ocurre si dos personas comparten una cosa? Es útil para quien compra, vende, hereda o tiene conflictos sobre inmuebles.
 
 ![Recorrido de las clases del módulo 23](../../assets/modulos/modulo-23-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Requiere Personas y bienes (estado civil, capacidad) y Acto jurídico (el matrimonio y los pactos son actos jurídicos con formalidades). También se beneficia de lo visto en Obligaciones, porque los alimentos y los regímenes matrimoniales generan deudas y créditos.
+Se apoya en Personas y bienes: las categorías de bienes allí vistas se usan aquí a cada paso. Requiere además nociones de Acto jurídico (la tradición es un acto) y de Obligaciones.
 
-Habilita Infancia, adolescencia y violencia intrafamiliar y Sucesiones y patrimonio, pues la herencia depende de los lazos de familia. También se vincula con Mediación y medios alternativos y con Procedimiento de familia en la práctica profesional. Por eso se ubica entre las materias civiles sustantivas más sensibles.
+Habilita Sucesiones y patrimonio, porque la herencia transmite derechos reales; el Derecho inmobiliario y notarial y registral, donde las inscripciones tienen un papel central; y los módulos de garantías y de procesos de ejecución. Por eso se ubica entre las materias civiles sustantivas, después de la teoría general y antes de Derecho de familia y Sucesiones.
 
 ## 🧰 Antes de empezar
 
-No se necesita experiencia previa. Se trata un tema que toca la vida de casi todos, por lo que conviene separar lo personal de lo técnico: este módulo explica reglas, no recomienda decisiones. Evita traer casos reales y trabaja con ejemplos FICTICIOS.
+No necesitas ser dueño de un inmueble. Piensa en situaciones sencillas: una casa heredada entre hermanos, un vecino que usa un camino, alguien que lleva años en un terreno. Cada una ilustra un tema del módulo.
 
-Anota siempre, para cada institución, qué objetivo protege (la familia, los hijos, la parte más débil). Los requisitos, plazos y montos se verifican en la fuente oficial al desarrollar cada clase. Ten presente la importancia del respeto y de la confidencialidad en el estudio de estos casos.
+Cuida el uso de las palabras: propietario, poseedor y mero tenedor no son lo mismo. Las normas y los requisitos exactos (por ejemplo, plazos de prescripción) se verifican en la fuente oficial al desarrollar cada clase. Los ejemplos son FICTICIOS.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-23-01"></a>
-- **23-01 · [Principios y fuentes del Derecho de familia 📄](../clases/23/23-01.md)** — Explica cómo el Derecho entiende la familia y qué principios la guían. Se indican las fuentes que se consultan y verifican en la fuente oficial.  
-  <sub>[← 22-20](modulo-22.md#clase-22-20) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-02 →](#clase-23-02)</sub>
+- **23-01 · [Derechos reales y derechos personales 📄](../clases/23/23-01.md)** — Distingue el poder directo sobre una cosa del derecho a exigir algo a otra persona. Sirve para clasificar derechos y entender sus efectos.  
+  <sub>[← 22-15](modulo-22.md#clase-22-15) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-02 →](#clase-23-02)</sub>
 <a id="clase-23-02"></a>
-- **23-02 · [Parentesco y sus efectos 📄](../clases/23/23-02.md)** — Explica el vínculo entre personas por sangre o por afinidad y para qué sirve.  
+- **23-02 · [La posesión: concepto, elementos y clases 📄](../clases/23/23-02.md)** — Explica qué es poseer, qué se necesita y qué tipos de posesión existen. Se ilustra con ejemplos FICTICIOS de poseedores.  
   <sub>[← 23-01](#clase-23-01) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-03 →](#clase-23-03)</sub>
 <a id="clase-23-03"></a>
-- **23-03 · [Esponsales y requisitos del matrimonio 📄](../clases/23/23-03.md)** — Explica qué son los esponsales (la promesa de matrimonio) y qué requisitos se exigen para casarse válidamente; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
+- **23-03 · [Posesión regular e irregular 📄](../clases/23/23-03.md)** — Distingue la posesión que nace de un título adecuado de la que no. Sirve para entender sus consecuencias en la prescripción.  
   <sub>[← 23-02](#clase-23-02) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-04 →](#clase-23-04)</sub>
 <a id="clase-23-04"></a>
-- **23-04 · [Celebración del matrimonio y su prueba 📄](../clases/23/23-04.md)** — Explica cómo se celebra el matrimonio y cómo se acredita. Sirve para entender qué documentos se necesitan.  
+- **23-04 · [La inscripción conservatoria y la posesión inscrita 📄](../clases/23/23-04.md)** — Explica el papel del registro de propiedad en la posesión de inmuebles. Los detalles se verifican en la fuente oficial.  
   <sub>[← 23-03](#clase-23-03) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-05 →](#clase-23-05)</sub>
 <a id="clase-23-05"></a>
-- **23-05 · [Derechos y deberes entre los cónyuges 📄](../clases/23/23-05.md)** — Presenta los deberes personales entre cónyuges, como respeto, fidelidad, socorro y ayuda mutua, y qué consecuencias tiene incumplirlos, con ejemplos FICTICIOS.  
+- **23-05 · [Acciones posesorias 📄](../clases/23/23-05.md)** — Presenta las acciones para proteger o recuperar la posesión, quién puede ejercerlas y contra qué actos; los plazos se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 23-04](#clase-23-04) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-06 →](#clase-23-06)</sub>
 <a id="clase-23-06"></a>
-- **23-06 · [Régimen de sociedad conyugal 📄](../clases/23/23-06.md)** — Explica el régimen en que se forma un patrimonio común administrado por el marido. Se verifican en la fuente oficial los cambios de la materia.  
+- **23-06 · [Precario, denuncia de obra nueva y obra ruinosa 📄](../clases/23/23-06.md)** — Explica estas figuras que protegen frente a ocupaciones, obras vecinas y construcciones en riesgo. Se ven ejemplos FICTICIOS entre vecinos.  
   <sub>[← 23-05](#clase-23-05) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-07 →](#clase-23-07)</sub>
 <a id="clase-23-07"></a>
-- **23-07 · [Patrimonio reservado de la mujer casada en sociedad conyugal 📄](../clases/23/23-07.md)** — Explica cómo se protegen los bienes obtenidos por el trabajo de la cónyuge en este régimen. Se contrasta con los demás regímenes.  
+- **23-07 · [El derecho de propiedad y sus atributos 📄](../clases/23/23-07.md)** — Explica qué facultades da el dominio y qué límites tiene. Sirve para entender qué puede hacer y qué no un dueño.  
   <sub>[← 23-06](#clase-23-06) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-08 →](#clase-23-08)</sub>
 <a id="clase-23-08"></a>
-- **23-08 · [Régimen de separación de bienes 📄](../clases/23/23-08.md)** — Explica el régimen en que cada cónyuge conserva y administra sus bienes. Se compara con los otros regímenes.  
+- **23-08 · [Modos de adquirir el dominio 📄](../clases/23/23-08.md)** — Presenta las formas en que se adquiere el dominio y cómo se clasifican. Sirve para ver cuál aplica en cada caso.  
   <sub>[← 23-07](#clase-23-07) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-09 →](#clase-23-09)</sub>
 <a id="clase-23-09"></a>
-- **23-09 · [Capitulaciones y pactos matrimoniales 📄](../clases/23/23-09.md)** — Explica los acuerdos que las personas pueden hacer antes o después de casarse sobre sus bienes. Se muestran los requisitos de forma.  
+- **23-09 · [Ocupación y accesión 📄](../clases/23/23-09.md)** — Explica cómo se adquieren cosas sin dueño y cómo una cosa se une a otra principal.  
   <sub>[← 23-08](#clase-23-08) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-10 →](#clase-23-10)</sub>
 <a id="clase-23-10"></a>
-- **23-10 · [Régimen de participación en los gananciales 📄](../clases/23/23-10.md)** — Explica el régimen en que cada cónyuge administra lo suyo y, al terminar, se compensan las ganancias de cada uno; se ilustra con un cálculo FICTICIO.  
+- **23-10 · [Tradición 📄](../clases/23/23-10.md)** — Explica cómo se transfiere el dominio tras un contrato. Sirve para distinguir el contrato de la transferencia.  
   <sub>[← 23-09](#clase-23-09) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-11 →](#clase-23-11)</sub>
 <a id="clase-23-11"></a>
-- **23-11 · [Liquidación y partición de los regímenes matrimoniales 📄](../clases/23/23-11.md)** — Presenta cómo se reparten bienes cuando termina el régimen. Se ven pasos y errores comunes.  
+- **23-11 · [Prescripción adquisitiva 📄](../clases/23/23-11.md)** — Explica cómo se adquiere el dominio por poseer una cosa durante un tiempo y qué requisitos se exigen; los plazos se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 23-10](#clase-23-10) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-12 →](#clase-23-12)</sub>
 <a id="clase-23-12"></a>
-- **23-12 · [Bienes familiares 📄](../clases/23/23-12.md)** — Explica cómo se protege la vivienda familiar y los bienes que la sirven, y qué limitaciones se imponen frente a ventas o gravámenes que haga uno solo de los cónyuges.  
+- **23-12 · [Acción reivindicatoria y prestaciones mutuas 📄](../clases/23/23-12.md)** — Explica cómo el dueño recupera lo que posee otro y qué debe devolverse. Sirve para entender frutos, mejoras y gastos.  
   <sub>[← 23-11](#clase-23-11) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-13 →](#clase-23-13)</sub>
 <a id="clase-23-13"></a>
-- **23-13 · [Separación judicial 📄](../clases/23/23-13.md)** — Explica esta forma de relajar el vínculo sin disolverlo y cuándo procede. Se compara con el divorcio.  
+- **23-13 · [Copropiedad o comunidad 📄](../clases/23/23-13.md)** — Presenta cómo se usan y administran bienes entre varios dueños. Se explica cómo se sale de la comunidad.  
   <sub>[← 23-12](#clase-23-12) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-14 →](#clase-23-14)</sub>
 <a id="clase-23-14"></a>
-- **23-14 · [Nulidad del matrimonio 📄](../clases/23/23-14.md)** — Explica cuándo y por qué un matrimonio se declara nulo. Se distingue de otras formas de término.  
+- **23-14 · [Usufructo, uso y habitación 📄](../clases/23/23-14.md)** — Presenta estos derechos de goce sobre cosa ajena, sus requisitos y su duración.  
   <sub>[← 23-13](#clase-23-13) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-15 →](#clase-23-15)</sub>
 <a id="clase-23-15"></a>
-- **23-15 · [Divorcio y sus causales 📄](../clases/23/23-15.md)** — Presenta las vías para obtener el divorcio y los requisitos de cada una; los plazos se verifican en la fuente oficial al desarrollar la clase.  
+- **23-15 · [Servidumbres y propiedad fiduciaria 📄](../clases/23/23-15.md)** — Explica las servidumbres, cargas que benefician a un predio sobre otro, y cómo se constituyen y se extinguen. Nombra la propiedad fiduciaria, cuyo funcionamiento se desarrolla en la clase de fideicomiso.  
   <sub>[← 23-14](#clase-23-14) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-16 →](#clase-23-16)</sub>
 <a id="clase-23-16"></a>
-- **23-16 · [Compensación económica 📄](../clases/23/23-16.md)** — Explica cuándo un cónyuge puede reclamar compensación por haber dejado de ganar por cuidar a la familia.  
+- **23-16 · [Derechos reales de garantía: prenda e hipoteca 📄](../clases/23/23-16.md)** — Estudia la prenda y la hipoteca como derechos reales: la preferencia y la persecución del bien que otorgan al acreedor y cómo se hacen valer frente a terceros. Su celebración como contrato está en el módulo de contratos civiles.  
   <sub>[← 23-15](#clase-23-15) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-17 →](#clase-23-17)</sub>
 <a id="clase-23-17"></a>
-- **23-17 · [Acuerdo de unión civil 📄](../clases/23/23-17.md)** — Presenta esta forma de convivencia reconocida por la ley para parejas del mismo o distinto sexo y sus efectos; los detalles se verifican en la fuente oficial al desarrollar la clase.  
+- **23-17 · [Fideicomiso y propiedad fiduciaria 📄](../clases/23/23-17.md)** — Explica el fideicomiso: un bien pasa a un propietario fiduciario con la condición de entregarse a otra persona si se cumple un hecho futuro, y qué facultades tiene cada uno mientras tanto.  
   <sub>[← 23-16](#clase-23-16) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-18 →](#clase-23-18)</sub>
 <a id="clase-23-18"></a>
-- **23-18 · [Filiación: determinación y acciones 📄](../clases/23/23-18.md)** — Explica cómo se establece el vínculo entre padres e hijos y qué acciones existen. Sirve para entender sus efectos.  
+- **23-18 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/23/23-18.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 23-17](#clase-23-17) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-19 →](#clase-23-19)</sub>
 <a id="clase-23-19"></a>
-- **23-19 · [Reclamación e impugnación de filiación: legitimación y plazos 📄](../clases/23/23-19.md)** — Explica quién puede reclamar o impugnar la filiación y dentro de qué plazos.  
+- **23-19 · [Evaluación aplicada 📄](../clases/23/23-19.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 23-18](#clase-23-18) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-20 →](#clase-23-20)</sub>
 <a id="clase-23-20"></a>
-- **23-20 · [Patria potestad y autoridad parental 📄](../clases/23/23-20.md)** — Explica el conjunto de derechos y deberes de los padres sobre los hijos. Se ven los cambios hacia una visión centrada en el niño.  
-  <sub>[← 23-19](#clase-23-19) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-21 →](#clase-23-21)</sub>
-<a id="clase-23-21"></a>
-- **23-21 · [Guardas: tutelas, curadurías e interdicción por demencia 📄](../clases/23/23-21.md)** — Presenta las figuras de protección para quienes no pueden gobernarse a sí mismos. Se estudian sus requisitos y controles.  
-  <sub>[← 23-20](#clase-23-20) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-22 →](#clase-23-22)</sub>
-<a id="clase-23-22"></a>
-- **23-22 · [Alimentos y cuidado personal 📄](../clases/23/23-22.md)** — Explica el deber de alimentar a los hijos y quién puede pedirlo, y cómo se decide con quién vive el niño (cuidado personal); los criterios de fijación se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 23-21](#clase-23-21) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-23 →](#clase-23-23)</sub>
-<a id="clase-23-23"></a>
-- **23-23 · [Cumplimiento de la pensión de alimentos: apremios y retención 📄](../clases/23/23-23.md)** — Presenta las vías para obtener el pago de la pensión de alimentos, como la retención y los apremios, y qué efectos tiene su incumplimiento; las medidas vigentes se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 23-22](#clase-23-22) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-24 →](#clase-23-24)</sub>
-<a id="clase-23-24"></a>
-- **23-24 · [Tribunales de familia y procedimiento ordinario 📄](../clases/23/23-24.md)** — Explica cómo se organiza el tribunal de familia y cómo es el procedimiento general. Se destaca el rol de las audiencias.  
-  <sub>[← 23-23](#clase-23-23) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-25 →](#clase-23-25)</sub>
-<a id="clase-23-25"></a>
-- **23-25 · [Audiencias del procedimiento ante tribunales de familia: preparatoria y de juicio 📄](../clases/23/23-25.md)** — Enseña qué se hace en la audiencia preparatoria (fijar los puntos en discusión y ofrecer prueba) y en la de juicio (rendir la prueba y alegar), con un caso FICTICIO.  
-  <sub>[← 23-24](#clase-23-24) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-26 →](#clase-23-26)</sub>
-<a id="clase-23-26"></a>
-- **23-26 · [Audiencias de alimentos, cuidado personal y relación directa y regular: preparación y práctica 📄](../clases/23/23-26.md)** — Enseña cómo se prepara la prueba y se expone la posición de cada parte en las audiencias sobre alimentos, cuidado personal y relación directa y regular, con simulaciones FICTICIAS.  
-  <sub>[← 23-25](#clase-23-25) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-27 →](#clase-23-27)</sub>
-<a id="clase-23-27"></a>
-- **23-27 · [Audiencias en divorcio, compensación económica y filiación 📄](../clases/23/23-27.md)** — Presenta cómo se desarrollan las audiencias en estas materias y qué pruebas son habituales en cada una, con casos FICTICIOS.  
-  <sub>[← 23-26](#clase-23-26) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-28 →](#clase-23-28)</sub>
-<a id="clase-23-28"></a>
-- **23-28 · [Cumplimiento de resoluciones de familia: audiencias de apremio e incumplimiento 📄](../clases/23/23-28.md)** — Explica qué ocurre cuando una parte no cumple lo resuelto, cómo se pide el apremio y qué se discute en la audiencia de incumplimiento, con un caso FICTICIO.  
-  <sub>[← 23-27](#clase-23-27) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-29 →](#clase-23-29)</sub>
-<a id="clase-23-29"></a>
-- **23-29 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/23/23-29.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 23-28](#clase-23-28) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-30 →](#clase-23-30)</sub>
-<a id="clase-23-30"></a>
-- **23-30 · [Evaluación aplicada 📄](../clases/23/23-30.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 23-29](#clase-23-29) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-31 →](#clase-23-31)</sub>
-<a id="clase-23-31"></a>
-- **23-31 · [Integración y control de vigencia 📄](../clases/23/23-31.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 23-30](#clase-23-30) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [24-01 →](modulo-24.md#clase-24-01)</sub>
+- **23-20 · [Integración y control de vigencia 📄](../clases/23/23-20.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 23-19](#clase-23-19) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [24-01 →](modulo-24.md#clase-24-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Matrimonio y régimen matrimonial
+### Derecho real y derecho personal
 
-El matrimonio es un contrato solemne que genera deberes personales y un régimen de bienes. Existen varios regímenes que organizan quién administra y cómo se reparten los bienes.
+El real se tiene sobre una cosa, como una propiedad; el personal se exige a una persona, como una deuda. El primero se puede oponer a todos; el segundo, solo al deudor.
 
-### Compensación económica
+### Posesión
 
-Es una forma de equilibrar la situación cuando un cónyuge se dedicó al cuidado de la familia y su proyecto laboral quedó postergado. Su procedencia y monto se analizan caso a caso.
+Es tener una cosa con ánimo de señor y dueño. Puede ser regular o irregular según cómo se adquirió, y tiene protección propia mediante acciones posesorias.
 
-### Filiación
+### Tradición
 
-Es el vínculo jurídico entre padres e hijos. Puede determinarse por distintos medios, y existen acciones para reclamarla o impugnarla.
+Es el modo de transferir el dominio tras un título, como una compraventa. En inmuebles se hace mediante inscripción en el registro.
 
-### Cuidado personal y relación directa y regular
+### Prescripción adquisitiva
 
-Se refieren a con quién vive un niño y cómo se mantiene el vínculo con el otro progenitor. Se decide siempre pensando en el interés superior del niño.
+Permite adquirir una cosa por poseerla durante cierto tiempo con ciertos requisitos. Es la forma en que la posesión prolongada se transforma en propiedad.
 
-### Alimentos
+### Comunidad y servidumbre
 
-Es el deber de proveer lo necesario para la subsistencia a quien tiene derecho. Hay reglas sobre quién debe, quién puede pedir y cómo se hace cumplir.
+La comunidad es la propiedad compartida entre varios; la servidumbre es una carga sobre un predio a favor de otro. Piensa en un camino FICTICIO que cruza el terreno de un vecino.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Confundir separación con divorcio | La separación no disuelve el vínculo matrimonial; el divorcio sí. |
-| Pensar que los bienes se reparten siempre por mitades | Depende del régimen matrimonial y de lo pactado. |
-| Creer que el interés del niño es una frase vacía | Es un criterio central que guía las decisiones. |
-| Olvidar la mediación previa en ciertos casos | Es una etapa obligatoria en varios asuntos. |
-| Asumir que una pensión de alimentos es fija | Puede revisarse si cambian las circunstancias. |
-| Usar casos reales como ejemplo | El módulo trabaja solo con casos FICTICIOS. |
+| Confundir posesión con tenencia | El mero tenedor reconoce dominio ajeno; el poseedor se comporta como dueño. |
+| Creer que la posesión siempre produce propiedad | Se exige tiempo y otros requisitos. |
+| Pensar que la compraventa transfiere el dominio por sí sola | Además se necesita tradición. |
+| Olvidar la inscripción en inmuebles | En ellos el registro tiene un papel central. |
+| Ignorar los derechos de los demás comuneros | En una comunidad hay reglas para el uso y la partición. |
+| Afirmar plazos sin fuente | Se verifican en la fuente oficial vigente. |
 
 ## ✅ Al terminar podrás
 
-- Explicarás los principios del Derecho de familia y sus fuentes.
-- Describirás los requisitos del matrimonio y los deberes entre cónyuges.
-- Distinguirás los regímenes matrimoniales y cómo se liquidan.
-- Diferenciarás separación, nulidad y divorcio.
-- Explicarás filiación, cuidado personal, relación directa y regular, y alimentos.
-- Seguirás el procedimiento ante tribunales de familia y sus audiencias.
+- Distinguirás derechos reales de derechos personales.
+- Diferenciarás posesión regular, irregular y mera tenencia.
+- Identificarás las acciones posesorias y cuándo se usan.
+- Explicarás los modos de adquirir el dominio.
+- Describirás la prescripción adquisitiva y sus requisitos.
+- Resolverás un caso de comunidad o servidumbre.
 
 ## 📚 Cómo estudiar el módulo
 
-Arma tres bloques de estudio: formación de la familia, ruptura, y relación con los hijos. Para cada uno, crea un caso FICTICIO con personajes inventados y lleva el mismo caso a lo largo de las clases para ver cómo cambian las reglas.
+Empieza con un mapa de relaciones entre personas y cosas: dueño, poseedor, usufructuario, comunero, arrendatario, mero tenedor. Dibuja flechas para mostrar qué derecho tiene cada uno y qué puede oponer.
 
-Haz un ejercicio de audiencias: escribe el guion de una audiencia ficticia de divorcio con compensación económica y de una de alimentos. Usa el laboratorio para ensayar estos guiones y la evaluación de cierre para comprobar que distingues los conceptos. Verifica las normas y los requisitos en fuente oficial, con fecha de consulta.
+Luego resuelve casos FICTICIOS: la herencia de una casa entre dos hermanos, un camino que cruza un terreno, un ocupante que cuida un predio por veinte años. Para cada uno determina el derecho real en juego. Usa el laboratorio para ejercicios guiados y la evaluación de cierre para comprobar que distingues las figuras. Consulta las normas en la fuente oficial.
 
 ## 🏛️ Fuentes del módulo
 
@@ -200,11 +167,10 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Civil y leyes de familia con texto actualizado. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales de familia y orientación sobre audiencias. |
-| [Servicio de Registro Civil e Identificación](https://www.registrocivil.cl) | Registro del estado civil, matrimonios y filiación. |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Servicios de mediación familiar y justicia. |
-| [Defensoría de los Derechos de la Niñez](https://www.defensorianinez.cl) | Derechos de niños, niñas y adolescentes. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Civil y reglas sobre propiedad con texto actualizado. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales civiles, acciones posesorias y reales, y fiscalización judicial de los conservadores. |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas del sector justicia; lo relativo a los conservadores de bienes raíces se verifica en la fuente oficial. |
+| [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación oficial de normas. |
 
 ## 🔗 Dónde encaja
 
@@ -212,8 +178,7 @@ Este módulo pertenece al [bloque C](../bloques/C/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 17 · Personas y bienes](modulo-17.md)
-- [Módulo 18 · Acto jurídico](modulo-18.md)
+- [Módulo 18 · Personas y bienes](modulo-18.md)
 
 ## 📚 Clases
 
@@ -221,217 +186,146 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 23-01 | [Principios y fuentes del Derecho de familia](../clases/23/23-01.md) | contenido | borrador |
-| 23-02 | [Parentesco y sus efectos](../clases/23/23-02.md) | contenido | borrador |
-| 23-03 | [Esponsales y requisitos del matrimonio](../clases/23/23-03.md) | contenido | borrador |
-| 23-04 | [Celebración del matrimonio y su prueba](../clases/23/23-04.md) | contenido | borrador |
-| 23-05 | [Derechos y deberes entre los cónyuges](../clases/23/23-05.md) | contenido | borrador |
-| 23-06 | [Régimen de sociedad conyugal](../clases/23/23-06.md) | contenido | borrador |
-| 23-07 | [Patrimonio reservado de la mujer casada en sociedad conyugal](../clases/23/23-07.md) | contenido | borrador |
-| 23-08 | [Régimen de separación de bienes](../clases/23/23-08.md) | contenido | borrador |
-| 23-09 | [Capitulaciones y pactos matrimoniales](../clases/23/23-09.md) | contenido | borrador |
-| 23-10 | [Régimen de participación en los gananciales](../clases/23/23-10.md) | contenido | borrador |
-| 23-11 | [Liquidación y partición de los regímenes matrimoniales](../clases/23/23-11.md) | contenido | borrador |
-| 23-12 | [Bienes familiares](../clases/23/23-12.md) | contenido | borrador |
-| 23-13 | [Separación judicial](../clases/23/23-13.md) | contenido | borrador |
-| 23-14 | [Nulidad del matrimonio](../clases/23/23-14.md) | contenido | borrador |
-| 23-15 | [Divorcio y sus causales](../clases/23/23-15.md) | contenido | borrador |
-| 23-16 | [Compensación económica](../clases/23/23-16.md) | contenido | borrador |
-| 23-17 | [Acuerdo de unión civil](../clases/23/23-17.md) | contenido | borrador |
-| 23-18 | [Filiación: determinación y acciones](../clases/23/23-18.md) | contenido | borrador |
-| 23-19 | [Reclamación e impugnación de filiación: legitimación y plazos](../clases/23/23-19.md) | contenido | borrador |
-| 23-20 | [Patria potestad y autoridad parental](../clases/23/23-20.md) | contenido | borrador |
-| 23-21 | [Guardas: tutelas, curadurías e interdicción por demencia](../clases/23/23-21.md) | contenido | borrador |
-| 23-22 | [Alimentos y cuidado personal](../clases/23/23-22.md) | contenido | borrador |
-| 23-23 | [Cumplimiento de la pensión de alimentos: apremios y retención](../clases/23/23-23.md) | contenido | borrador |
-| 23-24 | [Tribunales de familia y procedimiento ordinario](../clases/23/23-24.md) | contenido | borrador |
-| 23-25 | [Audiencias del procedimiento ante tribunales de familia: preparatoria y de juicio](../clases/23/23-25.md) | contenido | borrador |
-| 23-26 | [Audiencias de alimentos, cuidado personal y relación directa y regular: preparación y práctica](../clases/23/23-26.md) | contenido | borrador |
-| 23-27 | [Audiencias en divorcio, compensación económica y filiación](../clases/23/23-27.md) | contenido | borrador |
-| 23-28 | [Cumplimiento de resoluciones de familia: audiencias de apremio e incumplimiento](../clases/23/23-28.md) | contenido | borrador |
-| 23-29 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/23/23-29.md) | cierre | borrador |
-| 23-30 | [Evaluación aplicada](../clases/23/23-30.md) | cierre | borrador |
-| 23-31 | [Integración y control de vigencia](../clases/23/23-31.md) | cierre | borrador |
+| 23-01 | [Derechos reales y derechos personales](../clases/23/23-01.md) | contenido | borrador |
+| 23-02 | [La posesión: concepto, elementos y clases](../clases/23/23-02.md) | contenido | borrador |
+| 23-03 | [Posesión regular e irregular](../clases/23/23-03.md) | contenido | borrador |
+| 23-04 | [La inscripción conservatoria y la posesión inscrita](../clases/23/23-04.md) | contenido | borrador |
+| 23-05 | [Acciones posesorias](../clases/23/23-05.md) | contenido | borrador |
+| 23-06 | [Precario, denuncia de obra nueva y obra ruinosa](../clases/23/23-06.md) | contenido | borrador |
+| 23-07 | [El derecho de propiedad y sus atributos](../clases/23/23-07.md) | contenido | borrador |
+| 23-08 | [Modos de adquirir el dominio](../clases/23/23-08.md) | contenido | borrador |
+| 23-09 | [Ocupación y accesión](../clases/23/23-09.md) | contenido | borrador |
+| 23-10 | [Tradición](../clases/23/23-10.md) | contenido | borrador |
+| 23-11 | [Prescripción adquisitiva](../clases/23/23-11.md) | contenido | borrador |
+| 23-12 | [Acción reivindicatoria y prestaciones mutuas](../clases/23/23-12.md) | contenido | borrador |
+| 23-13 | [Copropiedad o comunidad](../clases/23/23-13.md) | contenido | borrador |
+| 23-14 | [Usufructo, uso y habitación](../clases/23/23-14.md) | contenido | borrador |
+| 23-15 | [Servidumbres y propiedad fiduciaria](../clases/23/23-15.md) | contenido | borrador |
+| 23-16 | [Derechos reales de garantía: prenda e hipoteca](../clases/23/23-16.md) | contenido | borrador |
+| 23-17 | [Fideicomiso y propiedad fiduciaria](../clases/23/23-17.md) | contenido | borrador |
+| 23-18 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/23/23-18.md) | cierre | borrador |
+| 23-19 | [Evaluación aplicada](../clases/23/23-19.md) | cierre | borrador |
+| 23-20 | [Integración y control de vigencia](../clases/23/23-20.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
-161 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+104 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
 
-- **[acción de impugnación de filiación](../../docs/glosarios/letra-a.md):** Demanda para dejar sin efecto una filiación ya establecida.
-- **[acción de reclamación de filiación](../../docs/glosarios/letra-a.md):** Demanda para que se declare quién es el padre o madre de una persona.
-- **[activo y pasivo](../../docs/glosarios/letra-a.md):** Los bienes y las deudas de un patrimonio.
-- **[acuerdo completo y suficiente](../../docs/glosarios/letra-a.md):** Acuerdo que regula bien todo lo importante tras la separación.
-- **[acuerdo de unión civil](../../docs/glosarios/letra-a.md):** Contrato que regula la vida en común de dos personas sin casarse.
-- **[administración de la sociedad conyugal](../../docs/glosarios/letra-a.md):** Quién maneja los bienes de la pareja en este régimen.
-- **[administrador de la sociedad conyugal](../../docs/glosarios/letra-a.md):** Quien gestiona los bienes de la sociedad conyugal.
-- **[adulterio](../../docs/glosarios/letra-a.md):** Relación sexual de una persona casada con alguien que no es su cónyuge.
-- **[afectación](../../docs/glosarios/letra-a.md):** Destinar un bien a un fin determinado.
-- **[afinidad](../../docs/glosarios/letra-a.md):** Parentesco que une a una persona con la familia de su cónyuge.
-- **[agregación imaginaria al patrimonio final](../../docs/glosarios/letra-a.md):** Sumar en el cálculo lo que se sacó indebidamente.
-- **[alimentante](../../docs/glosarios/letra-a.md):** Persona que debe pagar los alimentos.
-- **[alimentario](../../docs/glosarios/letra-a.md):** Persona que tiene derecho a recibir alimentos.
-- **[alimentos](../../docs/glosarios/letra-a.md):** Dinero o ayuda que una persona debe dar a familiares que no pueden mantenerse.
-- **[alimentos provisorios](../../docs/glosarios/letra-a.md):** Pensión transitoria mientras dura el juicio de alimentos.
-- **[apremio por no pago de alimentos](../../docs/glosarios/letra-a.md):** Medida para obligar a pagar la pensión de alimentos.
-- **[ascendiente y descendiente](../../docs/glosarios/letra-a.md):** Parientes anteriores o posteriores en la línea directa.
-- **[audiencia de juicio](../../docs/glosarios/letra-a.md):** Audiencia donde se rinde la prueba y se discute el caso.
-- **[audiencia preparatoria](../../docs/glosarios/letra-a.md):** Primera audiencia donde se ordena el juicio de familia.
-- **[autoridad parental](../../docs/glosarios/letra-a.md):** Conjunto de deberes y derechos de los padres sobre sus hijos.
-- **[bien de familia](../../docs/glosarios/letra-b.md):** Es una casa que la ley protege para que no se pierda por deudas ni se venda fácilmente.
-- **[bien familiar](../../docs/glosarios/letra-b.md):** Bien declarado por un juez como el hogar de la familia, que no puede venderse sin permiso.
-- **[bien propio](../../docs/glosarios/letra-b.md):** Bien que pertenece a uno solo de los cónyuges.
-- **[bienes familiares](../../docs/glosarios/letra-b.md):** Bienes que protegen la vivienda y el hogar de la familia.
-- **[bitácora de verificación](../../docs/glosarios/letra-b.md):** Registro de qué se comprobó, cuándo y con qué resultado.
-- **[capitulaciones matrimoniales](../../docs/glosarios/letra-c.md):** Pactos que los novios hacen sobre sus bienes antes o al casarse.
-- **[celebración del matrimonio](../../docs/glosarios/letra-c.md):** El acto de casarse ante el oficial o ministro autorizado.
-- **[cese de la convivencia](../../docs/glosarios/letra-c.md):** Que la pareja casada deje de vivir junta.
-- **[cita fantasma](../../docs/glosarios/letra-c.md):** Referencia inventada o que no dice lo que se le atribuye.
-- **[cohabitación](../../docs/glosarios/letra-c.md):** Vivir juntos en el hogar común.
-- **[compensación económica](../../docs/glosarios/letra-c.md):** Pago que un cónyuge puede exigir al otro tras terminar el matrimonio por haberse dedicado a la casa o a los hijos.
-- **[comunidad de bienes pactada en el acuerdo de unión civil](../../docs/glosarios/letra-c.md):** Pacto para compartir lo comprado durante la unión.
-- **[conciliación](../../docs/glosarios/letra-c.md):** Acuerdo entre las partes propuesto con ayuda del juez.
-- **[consanguinidad](../../docs/glosarios/letra-c.md):** Parentesco entre personas que descienden unas de otras o de un antepasado común.
-- **[consejo técnico](../../docs/glosarios/letra-c.md):** Equipo de profesionales que asesora al juez de familia.
-- **[consentimiento matrimonial](../../docs/glosarios/letra-c.md):** Voluntad libre de ambas personas de casarse.
-- **[contrateoría](../../docs/glosarios/letra-c.md):** La mejor versión de la explicación contraria.
-- **[contribución a las necesidades de la familia](../../docs/glosarios/letra-c.md):** Lo que cada cónyuge aporta para los gastos del hogar.
-- **[convivencia de hecho](../../docs/glosarios/letra-c.md):** Pareja que vive junta sin casarse ni firmar un acuerdo.
-- **[conviviente civil](../../docs/glosarios/letra-c.md):** Persona que celebró un acuerdo de unión civil.
-- **[cónyuge](../../docs/glosarios/letra-c.md):** Cada una de las personas que están casadas entre sí.
-- **[cónyuge beneficiario y cónyuge deudor de la compensación](../../docs/glosarios/letra-c.md):** Quien recibe la compensación y quien debe pagarla.
-- **[cónyuge más débil](../../docs/glosarios/letra-c.md):** El que queda en peor posición al romperse el matrimonio.
-- **[cónyuge no propietario](../../docs/glosarios/letra-c.md):** El que no es dueño pero debe autorizar ciertos actos.
-- **[cónyuge propietario](../../docs/glosarios/letra-c.md):** El dueño del bien familiar.
-- **[crédito de participación](../../docs/glosarios/letra-c.md):** Derecho a recibir parte de las ganancias del otro cónyuge.
-- **[cuidado personal](../../docs/glosarios/letra-c.md):** Quién vive con el niño y se ocupa de su día a día.
-- **[cuidado personal compartido](../../docs/glosarios/letra-c.md):** Cuando ambos padres cuidan a los hijos en forma alternada.
-- **[cuidado personal unilateral](../../docs/glosarios/letra-c.md):** Cuando solo uno de los padres cuida a los hijos y el otro los visita.
-- **[cuota reajustable](../../docs/glosarios/letra-c.md):** Pago en partes que se actualiza para no perder valor.
-- **[curador](../../docs/glosarios/letra-c.md):** Persona designada para cuidar a quien no puede administrarse por sí mismo y manejar sus asuntos.
-- **[curaduría](../../docs/glosarios/letra-c.md):** Protección legal de una persona mayor que no puede administrar sus bienes.
-- **[curaduría general](../../docs/glosarios/letra-c.md):** Guarda que abarca la persona y los bienes.
-- **[deber de ayuda mutua](../../docs/glosarios/letra-d.md):** Cooperar y cuidarse en la vida diaria.
-- **[deber de cohabitación](../../docs/glosarios/letra-d.md):** Obligación de los cónyuges de vivir juntos.
-- **[deber de fidelidad](../../docs/glosarios/letra-d.md):** Obligación de los cónyuges de ser leales entre sí.
-- **[deber de socorro](../../docs/glosarios/letra-d.md):** Obligación de los cónyuges de ayudarse en lo económico y en la vida diaria.
-- **[Derecho de familia](../../docs/glosarios/letra-d.md):** Reglas sobre matrimonio, convivencia, hijos y sus efectos.
+- **[accesión](../../docs/glosarios/letra-a.md):** Es adquirir lo que se une a lo que ya es nuestro, como el aluvión.
+- **[acción de dominio](../../docs/glosarios/letra-a.md):** Es la demanda del dueño para que se reconozca su propiedad.
+- **[acción popular](../../docs/glosarios/letra-a.md):** Acción que puede presentar cualquier persona.
+- **[acción posesoria](../../docs/glosarios/letra-a.md):** Es la acción para proteger o recuperar la posesión de un inmueble.
+- **[acción reivindicatoria](../../docs/glosarios/letra-a.md):** Demanda del dueño para recuperar una cosa que está en manos de otro.
+- **[adjunción](../../docs/glosarios/letra-a.md):** Unión de dos cosas muebles de distintos dueños que siguen distinguibles.
+- **[agregación de posesiones](../../docs/glosarios/letra-a.md):** Sumar al tiempo propio el de los poseedores anteriores.
+- **[alucinación de la inteligencia artificial](../../docs/glosarios/letra-a.md):** Cuando un sistema de inteligencia artificial inventa algo y lo presenta como cierto.
+- **[aluvión](../../docs/glosarios/letra-a.md):** Es el terreno que el río va dejando poco a poco pegado a un predio.
+- **[análisis contrafáctico](../../docs/glosarios/letra-a.md):** Cambiar un hecho para ver si cambia la conclusión.
+- **[bien consumible](../../docs/glosarios/letra-b.md):** Es una cosa que se acaba al usarla, como la comida o el combustible.
+- **[bien inmueble](../../docs/glosarios/letra-b.md):** Cosa que no se puede mover, como un terreno o una casa.
+- **[bien mueble](../../docs/glosarios/letra-b.md):** Cosa que se puede trasladar de un lugar a otro, como un vehículo o un mueble.
+- **[bien mueble por naturaleza](../../docs/glosarios/letra-b.md):** Es un objeto que se puede mover de un lugar a otro, como un auto o un celular.
+- **[bienes nacionales de uso público](../../docs/glosarios/letra-b.md):** Bienes del Estado que usa toda la gente, como calles, plazas y playas.
+- **[buena fe en la posesión](../../docs/glosarios/letra-b.md):** Es creer que se adquirió la cosa legítimamente, sin fraude.
+- **[coasignatario](../../docs/glosarios/letra-c.md):** Quien hereda o recibe algo junto con otros.
+- **[comunero](../../docs/glosarios/letra-c.md):** Cada uno de los dueños de una cosa en común.
+- **[comunidad](../../docs/glosarios/letra-c.md):** Cuando varias personas son dueñas de una misma cosa a la vez.
+- **[comunidad como cuasicontrato](../../docs/glosarios/letra-c.md):** Es la situación en que varios dueños comparten un bien sin haberlo pactado.
+- **[comunidad o indivisión](../../docs/glosarios/letra-c.md):** Situación en que varias personas son dueñas de lo mismo, sin dividirlo.
+- **[Conservador de Bienes Raíces](../../docs/glosarios/letra-c.md):** Es el funcionario y oficina donde se inscriben las propiedades y sus cambios.
+- **[consolidación](../../docs/glosarios/letra-c.md):** Que el derecho de gozar vuelva a juntarse con la propiedad.
+- **[constituyente del fideicomiso](../../docs/glosarios/letra-c.md):** Quien crea el fideicomiso.
+- **[copropietario o comunero](../../docs/glosarios/letra-c.md):** Es cada uno de los dueños de una cosa en común.
+- **[corpus y ánimo](../../docs/glosarios/letra-c.md):** Son los dos elementos de la posesión: tener la cosa y creerse dueño.
+- **[cosa común](../../docs/glosarios/letra-c.md):** La cosa o conjunto de bienes que es de varios.
+- **[denuncia de obra nueva](../../docs/glosarios/letra-d.md):** Es la acción para detener una obra que amenaza perjudicar a otro.
 - **[derecho de retención](../../docs/glosarios/letra-d.md):** Poder quedarse con la cosa hasta que se pague lo debido.
-- **[derecho legal de goce](../../docs/glosarios/letra-d.md):** Derecho de los padres a usar y aprovechar los bienes del hijo.
-- **[desafectación de bien familiar](../../docs/glosarios/letra-d.md):** Quitar a un bien su protección de familiar.
-- **[determinación de la filiación](../../docs/glosarios/letra-d.md):** Forma en que queda fijado legalmente quién es padre o madre.
-- **[discernimiento](../../docs/glosarios/letra-d.md):** Comprender lo que se hace.
-- **[disolución](../../docs/glosarios/letra-d.md):** El fin de la existencia de una sociedad u organización, o de un vínculo.
-- **[divorcio](../../docs/glosarios/letra-d.md):** Terminar legalmente un matrimonio, por acuerdo o por decisión de un juez.
-- **[divorcio de común acuerdo](../../docs/glosarios/letra-d.md):** Divorcio que piden los dos juntos.
-- **[divorcio por culpa](../../docs/glosarios/letra-d.md):** Divorcio basado en una falta grave de uno de los cónyuges.
-- **[divorcio por mutuo acuerdo](../../docs/glosarios/letra-d.md):** Divorcio pedido por ambos cónyuges de común acuerdo.
-- **[divorcio unilateral](../../docs/glosarios/letra-d.md):** Divorcio pedido por uno solo de los cónyuges.
-- **[emancipación](../../docs/glosarios/letra-e.md):** Es cuando un hijo menor sale del control legal de sus padres.
-- **[esponsales](../../docs/glosarios/letra-e.md):** Promesa de matrimonio hecha entre dos personas.
-- **[esposos](../../docs/glosarios/letra-e.md):** Quienes están comprometidos a casarse.
-- **[estado civil](../../docs/glosarios/letra-e.md):** La situación de una persona frente a la familia: soltera, casada, viuda, etc.
-- **[etapa de cumplimiento](../../docs/glosarios/letra-e.md):** Momento en que se hace efectivo lo resuelto.
-- **[excepción omitida](../../docs/glosarios/letra-e.md):** Decir la regla sin el caso que la limita.
-- **[excepción por incumplimiento de alimentos en el divorcio](../../docs/glosarios/letra-e.md):** Defensa contra quien pide divorcio habiendo dejado de pagar alimentos.
-- **[expensas para la litis](../../docs/glosarios/letra-e.md):** Dinero para que el otro cónyuge pueda defenderse en juicio.
-- **[falso parto o suplantación](../../docs/glosarios/letra-f.md):** Engaño sobre quién es la verdadera madre o el hijo.
-- **[fecha cierta](../../docs/glosarios/letra-f.md):** Fecha que se puede probar sin discusión frente a otros.
-- **[filiación](../../docs/glosarios/letra-f.md):** El vínculo jurídico que une a un hijo con su padre y su madre.
-- **[gananciales](../../docs/glosarios/letra-g.md):** Utilidades o ganancias que se obtienen durante el matrimonio.
-- **[gastos extraordinarios](../../docs/glosarios/letra-g.md):** Necesidades posteriores e imprevisibles que no cubre la pensión usual.
-- **[grado de parentesco](../../docs/glosarios/letra-g.md):** Medida de la cercanía familiar entre dos personas.
-- **[guarda](../../docs/glosarios/letra-g.md):** Es la institución legal para proteger a una persona incapaz y manejar sus asuntos.
-- **[haber propio](../../docs/glosarios/letra-h.md):** Bienes que cada cónyuge conserva como suyos dentro de la sociedad conyugal.
-- **[haber social](../../docs/glosarios/letra-h.md):** Conjunto de bienes que forman parte de la sociedad conyugal.
-- **[hecho a probar](../../docs/glosarios/letra-h.md):** Afirmación discutida e importante que hay que demostrar.
-- **[hijo matrimonial y no matrimonial](../../docs/glosarios/letra-h.md):** Distinción histórica entre hijos de parejas casadas y no casadas.
-- **[hijo póstumo](../../docs/glosarios/letra-h.md):** El que nace después de morir su padre o madre.
-- **[impedimento de parentesco o de delito](../../docs/glosarios/letra-i.md):** Prohibición de casarse con una persona por ser pariente o por cierto delito.
-- **[impedimento matrimonial](../../docs/glosarios/letra-i.md):** Circunstancia que prohíbe o invalida un matrimonio.
-- **[información de testigos en el matrimonio](../../docs/glosarios/letra-i.md):** Testigos que declaran que no hay impedimentos para casarse.
-- **[inmediación](../../docs/glosarios/letra-i.md):** El juez recibe personalmente la prueba.
-- **[interdicción](../../docs/glosarios/letra-i.md):** Declaración judicial de que una persona no puede manejar sus bienes, por ejemplo por demencia o disipación.
-- **[interrogatorio](../../docs/glosarios/letra-i.md):** Preguntas a quien declara.
-- **[irrenunciable](../../docs/glosarios/letra-i.md):** Derecho que no se puede abandonar aunque se quiera.
-- **[legítimo contradictor](../../docs/glosarios/letra-l.md):** La persona que debe estar en el juicio para que el fallo valga para todos.
-- **[línea colateral](../../docs/glosarios/letra-l.md):** Parentesco entre quienes tienen un antepasado común sin descender uno del otro.
-- **[línea recta](../../docs/glosarios/letra-l.md):** Parentesco entre quienes descienden uno del otro.
-- **[liquidación](../../docs/glosarios/letra-l.md):** Cerrar cuentas y repartir lo que queda.
-- **[liquidación de la sociedad conyugal](../../docs/glosarios/letra-l.md):** Reparto final de los bienes cuando termina la sociedad conyugal.
-- **[manifestación de matrimonio](../../docs/glosarios/letra-m.md):** Aviso al Registro Civil de que dos personas quieren casarse.
-- **[matrimonio](../../docs/glosarios/letra-m.md):** Unión legal de dos personas para vivir juntas y ayudarse.
-- **[matrimonio putativo](../../docs/glosarios/letra-m.md):** Matrimonio anulado en que se protege a quien actuó de buena fe.
-- **[mayoría de edad](../../docs/glosarios/letra-m.md):** Es la edad desde la cual la ley considera que una persona puede actuar por sí misma en todos sus asuntos.
-- **[mediación previa familiar](../../docs/glosarios/letra-m.md):** Intento obligatorio de acuerdo antes de ir a juicio en ciertas causas de familia.
-- **[menor adulto](../../docs/glosarios/letra-m.md):** Es un adolescente que la ley trata distinto a un niño pequeño: puede actuar con ciertos apoyos.
-- **[menoscabo económico](../../docs/glosarios/letra-m.md):** Pérdida por haberse dedicado a la familia en vez de trabajar.
-- **[mérito ejecutivo](../../docs/glosarios/letra-m.md):** Que un documento permite cobrar sin volver a discutir.
-- **[modalidad](../../docs/glosarios/letra-m.md):** Cláusula que cambia los efectos normales de un acto, como un plazo.
-- **[nulidad de matrimonio](../../docs/glosarios/letra-n.md):** Declarar que un matrimonio nunca fue válido.
-- **[nulidad matrimonial](../../docs/glosarios/letra-n.md):** Declaración de que un matrimonio nunca fue válido.
-- **[objeto del juicio](../../docs/glosarios/letra-o.md):** Lo que el juez debe resolver.
-- **[observaciones a la prueba](../../docs/glosarios/letra-o.md):** Análisis de la prueba que hacen las partes antes del fallo.
-- **[oficial del Registro Civil](../../docs/glosarios/letra-o.md):** Funcionario que celebra los matrimonios y los inscribe.
-- **[oponibilidad](../../docs/glosarios/letra-o.md):** Que un acto pueda hacerse valer frente a terceros.
-- **[oralidad](../../docs/glosarios/letra-o.md):** Las actuaciones se hacen hablando en audiencia.
-- **[origen y dominio de los bienes](../../docs/glosarios/letra-o.md):** De dónde vino un bien y de quién es.
-- **[parentesco](../../docs/glosarios/letra-p.md):** Lazo de familia entre personas, por sangre, por matrimonio o por adopción.
-- **[parentesco por afinidad](../../docs/glosarios/letra-p.md):** Vínculo con los parientes de la pareja.
-- **[participación en los gananciales](../../docs/glosarios/letra-p.md):** Régimen en que cada cónyuge administra lo suyo y al final se reparten ganancias.
-- **[partida de nacimiento](../../docs/glosarios/letra-p.md):** Es el documento que prueba cuándo y de quién nació una persona.
-- **[patria potestad](../../docs/glosarios/letra-p.md):** Derechos y deberes de los padres sobre los bienes de sus hijos menores.
-- **[patrimonio final](../../docs/glosarios/letra-p.md):** Lo que se tiene al terminar el régimen de participación.
-- **[patrimonio originario](../../docs/glosarios/letra-p.md):** Lo que se tenía al entrar al régimen de participación.
-- **[patrimonio reservado](../../docs/glosarios/letra-p.md):** Bienes que la mujer casada administra aparte por tener trabajo propio.
-- **[peculio profesional o industrial](../../docs/glosarios/letra-p.md):** Bienes que el hijo gana con su propio trabajo.
-- **[pericia biológica](../../docs/glosarios/letra-p.md):** Examen científico, como el de ADN, para probar parentesco.
-- **[plena capacidad](../../docs/glosarios/letra-p.md):** Poder actuar por sí mismo en todo.
-- **[posesión notoria del estado civil](../../docs/glosarios/letra-p.md):** Vivir por años a la vista de todos como si se tuviera cierto estado.
-- **[presunción de paternidad](../../docs/glosarios/letra-p.md):** Regla que supone que el hijo de una mujer casada es de su marido.
-- **[prueba pericial biológica](../../docs/glosarios/letra-p.md):** Examen de ADN usado para saber si hay parentesco.
-- **[pupilo](../../docs/glosarios/letra-p.md):** Persona sujeta a tutela o curaduría.
-- **[recompensa en la sociedad conyugal](../../docs/glosarios/letra-r.md):** Compensación que un patrimonio del matrimonio debe a otro.
-- **[reconocimiento de hijo](../../docs/glosarios/letra-r.md):** Acto por el cual un padre o madre declara que alguien es su hijo.
-- **[reconocimiento de la obra](../../docs/glosarios/letra-r.md):** Revisión y aprobación del trabajo por quien lo encargó.
-- **[reconocimiento de paternidad](../../docs/glosarios/letra-r.md):** Declarar voluntariamente que se es madre o padre de un hijo.
-- **[régimen de bienes en el matrimonio](../../docs/glosarios/letra-r.md):** Reglas sobre quién es dueño de qué y quién administra los bienes durante el matrimonio.
-- **[régimen matrimonial](../../docs/glosarios/letra-r.md):** Reglas sobre cómo se manejan los bienes de un matrimonio.
-- **[Registro Civil](../../docs/glosarios/letra-r.md):** Es la oficina del Estado donde se anotan nacimientos, matrimonios y defunciones de las personas.
-- **[registro especial de acuerdos de unión civil](../../docs/glosarios/letra-r.md):** Registro donde se anotan las uniones civiles.
-- **[registro nacional de deudores de pensión de alimentos](../../docs/glosarios/letra-r.md):** Lista pública de quienes no pagan la pensión de alimentos.
-- **[relación directa y regular](../../docs/glosarios/letra-r.md):** El derecho del niño a mantener contacto frecuente con el progenitor con quien no vive.
-- **[renuncia de la prescripción](../../docs/glosarios/letra-r.md):** Decidir no aprovechar una prescripción ya cumplida.
-- **[repudiación](../../docs/glosarios/letra-r.md):** Rechazar algo que otro hizo en favor de uno, como un reconocimiento o una herencia.
-- **[retención de pensión](../../docs/glosarios/letra-r.md):** Descuento de la pensión directamente del sueldo.
-- **[separación convencional de bienes](../../docs/glosarios/letra-s.md):** Separación de bienes que acuerdan los cónyuges.
-- **[separación de bienes](../../docs/glosarios/letra-s.md):** Régimen en que cada cónyuge maneja sus propios bienes.
-- **[separación de hecho](../../docs/glosarios/letra-s.md):** Cuando una pareja casada vive separada sin que haya sentencia.
-- **[separación judicial](../../docs/glosarios/letra-s.md):** Sentencia que permite a los cónyuges vivir separados sin disolver el matrimonio.
-- **[separación legal de bienes](../../docs/glosarios/letra-s.md):** Separación de bienes que impone la ley.
-- **[separación parcial de bienes](../../docs/glosarios/letra-s.md):** Administrar aparte solo algunos bienes.
-- **[sesgo](../../docs/glosarios/letra-s.md):** Inclinación que tuerce el juicio sin que uno lo note.
-- **[sociedad conyugal](../../docs/glosarios/letra-s.md):** Régimen en que parte de los bienes del matrimonio forma un haber común, que administra por regla general el marido; los demás bienes siguen siendo propios de cada cónyuge.
-- **[terminación unilateral del acuerdo de unión civil](../../docs/glosarios/letra-t.md):** Fin de la unión por decisión de uno solo.
-- **[trabajo separado de la mujer casada](../../docs/glosarios/letra-t.md):** Empleo u oficio de la mujer distinto al del marido.
-- **[tribunal de familia](../../docs/glosarios/letra-t.md):** Tribunal que ve los conflictos familiares.
-- **[tronco común](../../docs/glosarios/letra-t.md):** El antepasado del que descienden dos parientes.
-- **[tuición](../../docs/glosarios/letra-t.md):** Antiguo nombre del cuidado personal de los hijos.
-- **[tutela](../../docs/glosarios/letra-t.md):** Protección legal de una persona menor que no tiene padres que la representen.
-- **[tutor](../../docs/glosarios/letra-t.md):** Es la persona encargada del cuidado de un menor cuando faltan sus padres que lo representen.
+- **[derecho de uso y habitación](../../docs/glosarios/letra-d.md):** Son derechos para usar una cosa o vivir en una casa sin ser dueño.
+- **[derecho personal](../../docs/glosarios/letra-d.md):** Es un derecho que se tiene contra una persona determinada, como el derecho a que me paguen una deuda.
+- **[derecho real](../../docs/glosarios/letra-d.md):** Es un derecho que se tiene directamente sobre una cosa, como ser dueño de una casa.
+- **[derechos reales administrativos](../../docs/glosarios/letra-d.md):** Son derechos sobre bienes del Estado, como las concesiones.
+- **[dominio](../../docs/glosarios/letra-d.md):** Es el derecho de ser dueño de una cosa y usarla como se quiera dentro de la ley.
+- **[edificación y plantación en suelo ajeno](../../docs/glosarios/letra-e.md):** Es construir o plantar en terreno de otro, lo que genera reglas especiales.
+- **[especificación](../../docs/glosarios/letra-e.md):** Hacer una obra nueva con material de otro.
+- **[expensas o mejoras necesarias](../../docs/glosarios/letra-e.md):** Gastos indispensables para conservar la cosa.
+- **[fideicomisario](../../docs/glosarios/letra-f.md):** Quien recibirá la cosa si se cumple la condición.
+- **[fideicomiso](../../docs/glosarios/letra-f.md):** Es un bien que pasa a otra persona al ocurrir un hecho futuro e incierto.
+- **[frutos](../../docs/glosarios/letra-f.md):** Lo que una cosa produce periódicamente.
+- **[frutos naturales y civiles](../../docs/glosarios/letra-f.md):** Son lo que produce una cosa: cosechas o rentas.
+- **[garantía real](../../docs/glosarios/letra-g.md):** Seguridad que recae sobre una cosa determinada.
+- **[hipoteca](../../docs/glosarios/letra-h.md):** Garantía sobre un inmueble que permite al acreedor cobrar con su venta si no le pagan.
+- **[indivisibilidad de la garantía](../../docs/glosarios/letra-i.md):** La prenda o hipoteca asegura completa cada parte de la deuda.
+- **[inmueble por adherencia](../../docs/glosarios/letra-i.md):** Es un objeto que está pegado a un terreno, como un árbol o una construcción.
+- **[inmueble por destinación](../../docs/glosarios/letra-i.md):** Es un objeto móvil que se pone al servicio de un terreno de forma permanente y se considera parte de él.
+- **[inscripción conservatoria](../../docs/glosarios/letra-i.md):** Es la anotación de una propiedad o derecho en el registro del Conservador.
+- **[interrupción de la prescripción](../../docs/glosarios/letra-i.md):** Hecho que borra el tiempo que ya había corrido.
+- **[invención o hallazgo](../../docs/glosarios/letra-i.md):** Hacerse dueño de una cosa sin dueño que se encuentra.
+- **[justo título](../../docs/glosarios/letra-j.md):** Es el acto que sirve de base para ser dueño, como una compraventa válida.
+- **[medianería](../../docs/glosarios/letra-m.md):** Régimen de los muros o cercas que comparten dos vecinos.
+- **[mejoras](../../docs/glosarios/letra-m.md):** Son las obras o gastos que aumentan o conservan el valor de una cosa.
+- **[mejoras útiles](../../docs/glosarios/letra-m.md):** Obras que aumentan el valor de venta de la cosa.
+- **[mejoras voluptuarias](../../docs/glosarios/letra-m.md):** Obras de lujo o adorno que casi no suben el valor.
+- **[mera tenencia](../../docs/glosarios/letra-m.md):** Es tener una cosa reconociendo que es de otro, como un arrendatario.
+- **[modo de adquirir](../../docs/glosarios/letra-m.md):** Es la forma legal para llegar a ser dueño de algo.
+- **[nuda propiedad](../../docs/glosarios/letra-n.md):** Es la propiedad que queda al dueño cuando otro tiene el usufructo.
+- **[nudo propietario](../../docs/glosarios/letra-n.md):** El dueño de una cosa cuyo disfrute tiene otro.
+- **[ocupación](../../docs/glosarios/letra-o.md):** Es adquirir una cosa de nadie, como pescar un pez.
+- **[partición](../../docs/glosarios/letra-p.md):** Es dividir un bien común entre quienes son dueños.
+- **[poseedor vencido](../../docs/glosarios/letra-p.md):** Quien pierde el juicio y debe devolver la cosa.
+- **[posesión](../../docs/glosarios/letra-p.md):** Tener una cosa con ánimo de ser su dueño.
+- **[posesión inscrita](../../docs/glosarios/letra-p.md):** Es la posesión de un inmueble que consta en el Conservador de Bienes Raíces.
+- **[posesión irregular](../../docs/glosarios/letra-p.md):** Es la posesión a la que le falta alguno de los requisitos de la regular.
+- **[posesión regular](../../docs/glosarios/letra-p.md):** Es la posesión que se apoya en un título justo y buena fe.
+- **[precario](../../docs/glosarios/letra-p.md):** Es el uso de una cosa ajena sin contrato ni permiso del dueño.
+- **[predio dominante y sirviente](../../docs/glosarios/letra-p.md):** Son el predio que se beneficia de la servidumbre y el que la soporta.
+- **[pregunta adversarial](../../docs/glosarios/letra-p.md):** Pregunta hecha para poner a prueba un razonamiento débil.
+- **[prenda](../../docs/glosarios/letra-p.md):** Garantía sobre un bien mueble para asegurar una deuda.
+- **[prescripción adquisitiva](../../docs/glosarios/letra-p.md):** Ganar la propiedad de una cosa por poseerla durante mucho tiempo.
+- **[prescripción adquisitiva extraordinaria](../../docs/glosarios/letra-p.md):** Hacerse dueño por poseer largo tiempo, aun sin título.
+- **[prescripción adquisitiva ordinaria](../../docs/glosarios/letra-p.md):** Hacerse dueño poseyendo con título y buena fe durante el tiempo legal.
+- **[prescripción contra título inscrito](../../docs/glosarios/letra-p.md):** Adquirir por el tiempo un inmueble que figura inscrito a nombre de otro.
+- **[prescripción ordinaria y extraordinaria](../../docs/glosarios/letra-p.md):** Son dos tipos de prescripción para adquirir, con distintos requisitos.
+- **[prestaciones mutuas](../../docs/glosarios/letra-p.md):** Son las devoluciones recíprocas entre quien gana y quien pierde un juicio por la cosa.
+- **[proindiviso](../../docs/glosarios/letra-p.md):** Propiedad de varios sin que cada uno tenga una parte física.
+- **[propiedad fiduciaria](../../docs/glosarios/letra-p.md):** Propiedad que debe pasar a otro si se cumple una condición.
+- **[propietario fiduciario](../../docs/glosarios/letra-p.md):** Es quien tiene un bien por ahora, pero deberá entregarlo cuando se cumpla una condición.
+- **[purga de la hipoteca](../../docs/glosarios/letra-p.md):** La subasta judicial libera la propiedad de la hipoteca para el comprador.
+- **[querella de amparo](../../docs/glosarios/letra-q.md):** Es la acción para frenar que molesten a alguien en su posesión.
+- **[querella de restablecimiento](../../docs/glosarios/letra-q.md):** Es la acción para recuperar la posesión perdida por actos violentos.
+- **[querella de restitución](../../docs/glosarios/letra-q.md):** Es la acción para recuperar la posesión que fue arrebatada.
+- **[reivindicador](../../docs/glosarios/letra-r.md):** Quien demanda que le devuelvan la cosa por ser suya.
+- **[remedios contractuales](../../docs/glosarios/letra-r.md):** Lo que se puede pedir si algo falla en un contrato.
+- **[responsabilidad por ruina de edificio](../../docs/glosarios/letra-r.md):** Es la responsabilidad del dueño por daños de un edificio que se cae por falta de cuidado.
+- **[servidumbre](../../docs/glosarios/letra-s.md):** Es un gravamen sobre un predio en favor de otro, como un derecho de paso.
+- **[servidumbre de tránsito](../../docs/glosarios/letra-s.md):** Es el derecho de pasar por un terreno ajeno para llegar al propio.
+- **[servidumbre por destinación del padre de familia](../../docs/glosarios/letra-s.md):** Servicio que el dueño estableció entre dos terrenos suyos y sigue al separarlos.
+- **[servidumbre predial](../../docs/glosarios/letra-s.md):** Carga sobre un terreno en favor de otro de distinto dueño.
+- **[sesgo de complacencia](../../docs/glosarios/letra-s.md):** Tendencia a dar la razón a como se hizo la pregunta.
+- **[sustituto del fideicomisario](../../docs/glosarios/letra-s.md):** Quien reemplaza al beneficiario que falta.
+- **[tenedor fiduciario](../../docs/glosarios/letra-t.md):** Administrador de los bienes mientras se ve quién es el dueño fiduciario.
+- **[tercer poseedor de la finca hipotecada](../../docs/glosarios/letra-t.md):** Quien adquiere una propiedad hipotecada sin ser el deudor.
+- **[tesoro](../../docs/glosarios/letra-t.md):** Cosas valiosas escondidas hace tanto que nadie recuerda al dueño.
+- **[título](../../docs/glosarios/letra-t.md):** Es el acto que justifica adquirir el dominio, como un contrato de compraventa.
+- **[tradición](../../docs/glosarios/letra-t.md):** Entrega que transfiere el dominio de una cosa.
+- **[tradición de inmuebles](../../docs/glosarios/letra-t.md):** Es entregar un inmueble inscribiéndolo a nombre del comprador.
+- **[tradición de muebles](../../docs/glosarios/letra-t.md):** Es entregar un bien mueble de manera real o simbólica.
+- **[tradición simbólica o ficta](../../docs/glosarios/letra-t.md):** Entregar una cosa mediante un signo, como las llaves.
+- **[última versión](../../docs/glosarios/letra-u.md):** El texto actualizado más reciente que publica la fuente.
+- **[uso, goce y disposición](../../docs/glosarios/letra-u.md):** Son los poderes del dueño: usar, aprovechar y vender o regalar.
+- **[usucapión](../../docs/glosarios/letra-u.md):** Es otro nombre para adquirir un bien por haberlo poseído mucho tiempo.
+- **[usufructo](../../docs/glosarios/letra-u.md):** Derecho a usar y disfrutar una cosa ajena sin ser su dueño.
+- **[usufructuario](../../docs/glosarios/letra-u.md):** Es quien puede usar y aprovechar una cosa ajena sin ser dueño.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 23-29. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 23-30, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 23-18. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 23-19, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Judicatura](../../rutas/judicatura.md)
-- [Familia](../../rutas/familia.md)
+- [Civil](../../rutas/civil.md)
 - [Notarial y registral](../../rutas/notarial.md)
-- [Género y no discriminación](../../rutas/genero-no-discriminacion.md)
-- [Defensor de la niñez](../../rutas/defensor-ninez.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

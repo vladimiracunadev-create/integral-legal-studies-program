@@ -25,33 +25,33 @@
   "marco": "Principios generales de autonomía de la voluntad y autocomposición del derecho chileno",
   "comparacion": "En todos los sistemas es el primer recurso; en EE. UU. se habla de negociación como etapa previa a litigar. No hay diferencia estructural relevante.",
   "modulos": [
-   28,
-   74,
-   95
+   29,
+   75,
+   96
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Autocomposición y heterocomposición",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Negociación colaborativa",
     "nueva": false
    },
    {
-    "modulo": 74,
+    "modulo": 75,
     "titulo": "Negociación y conversación con la contraparte",
     "nueva": false
    },
    {
-    "modulo": 95,
+    "modulo": 96,
     "titulo": "Negociación avanzada: intereses, alternativas y concesiones",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Negociación directa y extrajudicial: preparación, fases y cierre",
     "nueva": true
    }
@@ -89,27 +89,27 @@
   "marco": "Código Civil (Chile), normas sobre contratos y transacción",
   "comparacion": "Equivalente funcional del out-of-court settlement estadounidense; en Chile su fuerza posterior depende de la forma en que se documente el acuerdo (contrato o transacción, con o sin escritura pública).",
   "modulos": [
-   28,
-   20
+   29,
+   21
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Autocomposición y heterocomposición",
     "nueva": false
    },
    {
-    "modulo": 20,
+    "modulo": 21,
     "titulo": "Contrato de transacción",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Negociación directa y extrajudicial: preparación, fases y cierre",
     "nueva": true
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Transacción judicial y extrajudicial: homologación y efectos procesales",
     "nueva": true
    }
@@ -150,17 +150,17 @@
   "marco": "Federal Rules of Civil Procedure (EE. UU.) y reglas de los tribunales estatales de Nueva York, normas sobre conferencias previas; en Chile, normas procesales de conciliación judicial",
   "comparacion": "Sin equivalente exacto en Chile: la figura funcional es el llamado a conciliación que hace el juez dentro del proceso (civil, laboral, de familia), que es un trámite de una audiencia y no una conferencia separada dedicada al acuerdo. Su regulación en materia civil está en reforma (PENDIENTE DE VERIFICAR el régimen vigente). No debe presentarse como instituto chileno.",
   "modulos": [
-   28,
-   72
+   29,
+   73
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Conciliación judicial",
     "nueva": false
    },
    {
-    "modulo": 72,
+    "modulo": 73,
     "titulo": "Conferencia de acuerdo (settlement conference) estadounidense frente a la conciliación judicial chilena",
     "nueva": true
    }
@@ -205,17 +205,17 @@
   "marco": "PENDIENTE DE VERIFICAR (normas chilenas sobre medidas prejudiciales no son lo mismo que negociación prejudicial)",
   "comparacion": "En EE. UU. incluye demand letters y a veces requisitos previos de aviso; en Chile no hay un trámite general equivalente, salvo mediaciones previas obligatorias en ciertas materias.",
   "modulos": [
-   74,
-   28
+   75,
+   29
   ],
   "clases": [
    {
-    "modulo": 74,
+    "modulo": 75,
     "titulo": "Negociación y conversación con la contraparte",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Negociación prejudicial y precontenciosa: requerimientos, cartas y propuestas de arreglo",
     "nueva": true
    }
@@ -255,16 +255,16 @@
   "marco": "Ley y reglamento de mediación (Chile), sin número; reglas de tribunales y centros de mediación en EE. UU.",
   "comparacion": "En EE. UU. la mediación es frecuente y a menudo ordenada por el tribunal; en Chile es obligatoria previa en familia y se ofrece en otras áreas. Los alcances difieren por materia.",
   "modulos": [
-   28
+   29
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Mediación: principios y rol del mediador",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Mediación prejudicial y mediación privada: modalidades e instituciones",
     "nueva": true
    }
@@ -304,21 +304,21 @@
   "marco": "PENDIENTE DE VERIFICAR (varía por materia)",
   "comparacion": "En algunos países conciliación y mediación se usan casi como sinónimos; en Chile la conciliación se asocia al juez; en España existe conciliación previa. No asumir identidad terminológica.",
   "modulos": [
-   28
+   29
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Conciliación judicial",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Mediación: principios y rol del mediador",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Conciliación extrajudicial y conciliación en materias especiales",
     "nueva": true
    }
@@ -357,17 +357,17 @@
   "marco": "Normas procesales civiles, laborales y de familia de Chile sobre conciliación (el régimen del procedimiento civil está en reforma: PENDIENTE DE VERIFICAR el vigente)",
   "comparacion": "En EE. UU. el equivalente funcional es el settlement conference o la mediación anexa al tribunal; no son idénticos al llamado a conciliación chileno.",
   "modulos": [
-   28,
-   72
+   29,
+   73
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Conciliación judicial",
     "nueva": false
    },
    {
-    "modulo": 72,
+    "modulo": 73,
     "titulo": "Conferencia de acuerdo (settlement conference) estadounidense frente a la conciliación judicial chilena",
     "nueva": true
    }
@@ -407,16 +407,16 @@
   "marco": "Reglamentos de centros de mediación y principios generales de contratación; PENDIENTE DE VERIFICAR el marco legal específico por materia",
   "comparacion": "Común en EE. UU. con proveedores privados; en Chile coexiste con la mediación del sistema público (p. ej. la familiar, con registro de mediadores) y con la que ofrecen centros privados de arbitraje y mediación.",
   "modulos": [
-   28
+   29
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Mediación: principios y rol del mediador",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Mediación prejudicial y mediación privada: modalidades e instituciones",
     "nueva": true
    }
@@ -456,22 +456,22 @@
   "marco": "Código del Trabajo (Chile) y normas de la autoridad laboral, sin números; en EE. UU., servicios federales de mediación",
   "comparacion": "En EE. UU. hay un servicio federal de mediación y conciliación para negociaciones colectivas; en Chile conviven la mediación en la autoridad laboral y la conciliación en tribunales.",
   "modulos": [
-   45,
-   28
+   46,
+   29
   ],
   "clases": [
    {
-    "modulo": 45,
+    "modulo": 46,
     "titulo": "Negociación colectiva: titulares y procedimiento reglado",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Conciliación judicial",
     "nueva": false
    },
    {
-    "modulo": 45,
+    "modulo": 46,
     "titulo": "Mediación y conciliación en conflictos laborales",
     "nueva": true
    }
@@ -511,17 +511,17 @@
   "marco": "Ley que crea los Tribunales de Familia y reglamento de mediación (Chile), sin números",
   "comparacion": "En EE. UU. la mediación familiar suele ser ordenada por el tribunal o voluntaria; en Chile es preceptiva en materias determinadas con excepciones.",
   "modulos": [
-   28,
-   24
+   29,
+   25
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Mediación familiar",
     "nueva": false
    },
    {
-    "modulo": 24,
+    "modulo": 25,
     "titulo": "Mediación familiar y derivación a redes de apoyo",
     "nueva": false
    }
@@ -562,27 +562,27 @@
   "marco": "Reglas de centros de mediación y arbitraje; en el plano internacional, instrumentos sobre mediación comercial internacional (PENDIENTE DE VERIFICAR estado de adhesión de Chile)",
   "comparacion": "Muy usada en EE. UU. y Reino Unido; en Chile, especialmente a través de centros de arbitraje y mediación.",
   "modulos": [
-   28,
-   48
+   29,
+   49
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Mediación: principios y rol del mediador",
     "nueva": false
    },
    {
-    "modulo": 48,
+    "modulo": 49,
     "titulo": "Cláusulas de resolución de conflictos y arbitraje comercial",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Mediación comercial y negociación de disputas empresariales",
     "nueva": true
    },
    {
-    "modulo": 48,
+    "modulo": 49,
     "titulo": "Cláusulas escalonadas y mecanismos contractuales de solución de controversias: negociación, mediación, arbitraje y dispute boards",
     "nueva": true
    }
@@ -623,16 +623,16 @@
   "marco": "Código Orgánico de Tribunales y Código de Procedimiento Civil (Chile), normas sobre arbitraje; reglas de centros arbitrales",
   "comparacion": "Los reglamentos internacionales permiten audiencias más flexibles que el procedimiento arbitral chileno por defecto.",
   "modulos": [
-   28
+   29
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Procedimiento arbitral",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Audiencia arbitral: prueba, alegatos y laudo en la práctica",
     "nueva": true
    }
@@ -674,21 +674,21 @@
   "marco": "Reglas de centros arbitrales; PENDIENTE DE VERIFICAR su aplicación específica en arbitraje chileno",
   "comparacion": "En arbitraje internacional se conoce como organizational meeting o preliminary hearing; en arbitraje chileno ad hoc es menos formal.",
   "modulos": [
-   28
+   29
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Procedimiento arbitral",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Arbitraje comercial internacional",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Conferencia previa al arbitraje y organización del procedimiento arbitral",
     "nueva": true
    }
@@ -727,16 +727,16 @@
   "marco": "Programas de tribunales federales y estatales de EE. UU. sobre ADR; no existe regulación general equivalente en Chile",
   "comparacion": "Sin equivalente exacto en Chile; la figura más cercana es la opinión de un perito o la propuesta del conciliador. No presentar como instituto chileno.",
   "modulos": [
-   28
+   29
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Autocomposición y heterocomposición",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Evaluación neutral temprana y determinación por experto",
     "nueva": true
    }
@@ -775,16 +775,16 @@
   "marco": "Acuerdo contractual entre las partes y reglas de centros ADR; no es una figura regulada legalmente en Chile",
   "comparacion": "No hay equivalente exacto en Chile; se emplea como proceso contractual atípico.",
   "modulos": [
-   28
+   29
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Autocomposición y heterocomposición",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Minijuicio extrajudicial (mini-trial) y procesos de información estructurada",
     "nueva": true
    }
@@ -824,16 +824,16 @@
   "marco": "Reglamento de mediación (Chile) y códigos de ética de mediadores; PENDIENTE DE VERIFICAR el detalle por institución",
   "comparacion": "En EE. UU. es una técnica estándar de la mediación; en Chile su uso y sus límites de confidencialidad dependen del reglamento y de la institución (PENDIENTE DE VERIFICAR el detalle).",
   "modulos": [
-   28
+   29
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Mediación: principios y rol del mediador",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Reunión privada en la mediación (caucus) y participación de abogados",
     "nueva": true
    }
@@ -873,16 +873,16 @@
   "marco": "Código del Trabajo (Chile), libro sobre negociación colectiva; en EE. UU., legislación federal de relaciones laborales",
   "comparacion": "En EE. UU. el marco federal y el sistema por unidad de negociación (bargaining unit) difieren del modelo chileno, que distingue negociación reglada (con procedimiento legal) de la no reglada. No trasladar reglas de uno al otro.",
   "modulos": [
-   45
+   46
   ],
   "clases": [
    {
-    "modulo": 45,
+    "modulo": 46,
     "titulo": "Negociación colectiva: titulares y procedimiento reglado",
     "nueva": false
    },
    {
-    "modulo": 45,
+    "modulo": 46,
     "titulo": "Negociación colectiva en el sector público y sus límites",
     "nueva": false
    }
@@ -923,27 +923,27 @@
   "marco": "Código Civil (Chile), responsabilidad extracontractual y contractual; normas de seguros",
   "comparacion": "En EE. UU. pesa la negociación directa con aseguradoras y sus prácticas de liquidación; en Chile la salida habitual es la transacción, y en seguros intervienen liquidadores de siniestros (PENDIENTE DE VERIFICAR el detalle de su régimen).",
   "modulos": [
-   20,
-   28
+   21,
+   29
   ],
   "clases": [
    {
-    "modulo": 20,
+    "modulo": 21,
     "titulo": "Contrato de transacción",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Negociación colaborativa",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Negociación de indemnizaciones y reclamaciones por daños",
     "nueva": true
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Transacción judicial y extrajudicial: homologación y efectos procesales",
     "nueva": true
    }
@@ -985,32 +985,32 @@
   "marco": "Código Procesal Penal (Chile) para abreviado y salidas alternativas; Federal Rules of Criminal Procedure y normas de Nueva York sobre pleas",
   "comparacion": "No existe equivalente exacto en Chile. En el procedimiento abreviado el imputado acepta los hechos y los antecedentes de la investigación y el juez controla; la pena solicitada tiene límites legales y no es una negociación libre de cargos. En el procedimiento simplificado la admisión de responsabilidad también tiene reglas propias. Las conversaciones entre fiscal y defensa existen en la práctica, pero no equivalen a un plea bargain. No presentarlo como figura chilena.",
   "modulos": [
-   33,
-   72
+   34,
+   73
   ],
   "clases": [
    {
-    "modulo": 33,
+    "modulo": 34,
     "titulo": "Procedimiento abreviado",
     "nueva": false
    },
    {
-    "modulo": 33,
+    "modulo": 34,
     "titulo": "Salidas alternativas: suspensión condicional del procedimiento",
     "nueva": false
    },
    {
-    "modulo": 33,
+    "modulo": 34,
     "titulo": "Acuerdos reparatorios",
     "nueva": false
    },
    {
-    "modulo": 33,
+    "modulo": 34,
     "titulo": "Salidas alternativas: condiciones, incumplimiento y revocación",
     "nueva": false
    },
    {
-    "modulo": 72,
+    "modulo": 73,
     "titulo": "Negociación en el proceso penal: plea bargaining estadounidense frente al procedimiento abreviado y las salidas alternativas chilenas",
     "nueva": true
    }
@@ -1054,17 +1054,17 @@
   "marco": "PENDIENTE DE VERIFICAR en Chile; en acuerdos reparatorios hay una conexión funcional parcial",
   "comparacion": "En EE. UU. y otros países hay programas formales; en Chile se vincula parcialmente con acuerdos reparatorios, sin equivaler plenamente.",
   "modulos": [
-   33,
-   28
+   34,
+   29
   ],
   "clases": [
    {
-    "modulo": 33,
+    "modulo": 34,
     "titulo": "Acuerdos reparatorios",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Justicia restaurativa y conferencia restaurativa",
     "nueva": true
    }
@@ -1105,22 +1105,22 @@
   "marco": "PENDIENTE DE VERIFICAR (principios internacionales y normas chilenas dispersas)",
   "comparacion": "Recomendaciones de organismos internacionales y legislaciones nacionales varían; en Chile aparece en acuerdos reparatorios y en justicia juvenil.",
   "modulos": [
-   33,
-   28
+   34,
+   29
   ],
   "clases": [
    {
-    "modulo": 33,
+    "modulo": 34,
     "titulo": "Acuerdos reparatorios",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Justicia vecinal y solución de conflictos comunitarios",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Justicia restaurativa y conferencia restaurativa",
     "nueva": true
    }
@@ -1158,22 +1158,22 @@
   "marco": "PENDIENTE DE VERIFICAR",
   "comparacion": "Se parece a la mediación pero con menos estructura formal; no hay régimen legal único.",
   "modulos": [
-   28,
-   74
+   29,
+   75
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Negociación colaborativa",
     "nueva": false
    },
    {
-    "modulo": 74,
+    "modulo": 75,
     "titulo": "Mediación comunitaria y facilitación de conflictos vecinales",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Negociación asistida y facilitación de conversaciones difíciles",
     "nueva": true
    }
@@ -1212,22 +1212,22 @@
   "marco": "Principios generales; PENDIENTE DE VERIFICAR por materia",
   "comparacion": "Aparece en reorganizaciones concursales, procesos de participación o consulta y litigios masivos; el marco jurídico depende de la materia y no hay figura general (PENDIENTE DE VERIFICAR por materia).",
   "modulos": [
-   95,
-   28
+   96,
+   29
   ],
   "clases": [
    {
-    "modulo": 95,
+    "modulo": 96,
     "titulo": "Negociación avanzada: intereses, alternativas y concesiones",
     "nueva": false
    },
    {
-    "modulo": 95,
+    "modulo": 96,
     "titulo": "Negociar con asimetría de poder y con partes difíciles",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Negociación multipartita y construcción de coaliciones",
     "nueva": true
    }
@@ -1268,22 +1268,22 @@
   "marco": "Derecho internacional público y privado; tratados aplicables (PENDIENTE DE VERIFICAR)",
   "comparacion": "Los estilos y los marcos legales varían entre sistemas; debe comparar sin trasladar reglas.",
   "modulos": [
-   71,
-   28
+   72,
+   29
   ],
   "clases": [
    {
-    "modulo": 71,
+    "modulo": 72,
     "titulo": "Solución de controversias entre inversionista y Estado",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Arbitraje comercial internacional",
     "nueva": false
    },
    {
-    "modulo": 71,
+    "modulo": 72,
     "titulo": "Negociación internacional y gestión de controversias entre partes de distintos países",
     "nueva": true
    }
@@ -1323,22 +1323,22 @@
   "marco": "Código Civil y Código de Comercio (Chile); derecho contractual de Nueva York cuando se elija",
   "comparacion": "Los contratos bajo ley de Nueva York o ley inglesa tienden a ser más extensos y detallados; en Chile pesan más las normas supletorias. Es una tendencia práctica, no una regla.",
   "modulos": [
-   48,
-   95
+   49,
+   96
   ],
   "clases": [
    {
-    "modulo": 48,
+    "modulo": 49,
     "titulo": "Cláusulas de resolución de conflictos y arbitraje comercial",
     "nueva": false
    },
    {
-    "modulo": 95,
+    "modulo": 96,
     "titulo": "Negociación avanzada: intereses, alternativas y concesiones",
     "nueva": false
    },
    {
-    "modulo": 48,
+    "modulo": 49,
     "titulo": "Negociación contractual: borradores, cláusulas críticas y cierre",
     "nueva": true
    }
@@ -1377,22 +1377,22 @@
   "marco": "Código de Procedimiento Civil (Chile), normas de cumplimiento de sentencias (materia en reforma: PENDIENTE DE VERIFICAR el régimen vigente)",
   "comparacion": "En EE. UU. se negocian post-trial settlements y planes de pago; en Chile estos acuerdos suelen documentarse como convenios de pago o transacciones, cuyo valor ejecutivo depende de la forma.",
   "modulos": [
-   28,
-   20
+   29,
+   21
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Recursos y cumplimiento del laudo",
     "nueva": false
    },
    {
-    "modulo": 20,
+    "modulo": 21,
     "titulo": "Contrato de transacción",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Negociación posterior al juicio: cumplimiento, pagos y acuerdos de ejecución",
     "nueva": true
    }
@@ -1432,17 +1432,17 @@
   "marco": "Código Civil (Chile), título sobre transacción; normas procesales de avenimiento",
   "comparacion": "En EE. UU. el settlement agreement puede convertirse en consent decree o consent judgment con aprobación judicial; en Chile la transacción es un contrato que, según el Código Civil, produce efecto de cosa juzgada, y su fuerza ejecutiva depende de si consta en acta de avenimiento o en instrumento con mérito ejecutivo (PENDIENTE DE VERIFICAR el detalle).",
   "modulos": [
-   20,
-   28
+   21,
+   29
   ],
   "clases": [
    {
-    "modulo": 20,
+    "modulo": 21,
     "titulo": "Contrato de transacción",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Transacción judicial y extrajudicial: homologación y efectos procesales",
     "nueva": true
    }
@@ -1484,31 +1484,31 @@
   "marco": "PENDIENTE DE VERIFICAR (marco chileno disperso)",
   "comparacion": "El ADR estadounidense está muy integrado en los tribunales; en Chile se desarrolla por áreas.",
   "modulos": [
-   28
+   29
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Autocomposición y heterocomposición",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Negociación colaborativa",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Mediación: principios y rol del mediador",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Arbitraje: concepto y clases",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Métodos alternativos de resolución de conflictos: panorama y selección del mecanismo",
     "nueva": true
    }
@@ -1550,22 +1550,22 @@
   "marco": "PENDIENTE DE VERIFICAR",
   "comparacion": "En la UE existió una plataforma de resolución en línea para consumo, cuyo cierre debe confirmarse (PENDIENTE DE VERIFICAR); en EE. UU. hay programas de tribunales y empresas; en Chile hay iniciativas parciales y audiencias por videoconferencia (PENDIENTE DE VERIFICAR su alcance).",
   "modulos": [
-   28,
-   74
+   29,
+   75
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Mediación en salud y consumo",
     "nueva": false
    },
    {
-    "modulo": 74,
+    "modulo": 75,
     "titulo": "Intervención en audiencias telemáticas",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Resolución de conflictos en línea (ODR): plataformas, garantías y límites",
     "nueva": true
    }
@@ -1603,16 +1603,16 @@
   "marco": "Acuerdo contractual de las partes; PENDIENTE DE VERIFICAR en Chile",
   "comparacion": "En Chile solo opera por acuerdo contractual de las partes; no se identifica una regulación específica general (PENDIENTE DE VERIFICAR).",
   "modulos": [
-   28
+   29
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Arbitraje: concepto y clases",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Mecanismos híbridos: Med-Arb y Arb-Med",
     "nueva": true
    }
@@ -1649,16 +1649,16 @@
   "marco": "Acuerdo contractual; PENDIENTE DE VERIFICAR",
   "comparacion": "Hay variantes en Asia y arbitraje internacional; en Chile es contractual.",
   "modulos": [
-   28
+   29
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Arbitraje: concepto y clases",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Mecanismos híbridos: Med-Arb y Arb-Med",
     "nueva": true
    }
@@ -1695,42 +1695,42 @@
   "marco": "Código Orgánico de Tribunales y Código de Procedimiento Civil (Chile), sin números",
   "comparacion": "Distinto del arbitraje comercial internacional, que tiene su propia ley.",
   "modulos": [
-   28,
-   71
+   29,
+   72
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Arbitraje: concepto y clases",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Cláusula compromisoria y compromiso",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Árbitro de derecho, arbitrador y mixto",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Procedimiento arbitral",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Recursos y cumplimiento del laudo",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Audiencia arbitral: prueba, alegatos y laudo en la práctica",
     "nueva": true
    },
    {
-    "modulo": 71,
+    "modulo": 72,
     "titulo": "Arbitraje nacional e internacional: instituciones, reglas y comparación",
     "nueva": true
    }
@@ -1771,37 +1771,37 @@
   "marco": "Ley de arbitraje comercial internacional (Chile); Convención de Nueva York; reglas institucionales",
   "comparacion": "El modelo internacional inspirado en la ley modelo es compartido por varios sistemas; no confundir con arbitraje chileno interno.",
   "modulos": [
-   28,
-   71
+   29,
+   72
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Arbitraje comercial internacional",
     "nueva": false
    },
    {
-    "modulo": 71,
+    "modulo": 72,
     "titulo": "Arbitraje comercial internacional: convenio arbitral",
     "nueva": false
    },
    {
-    "modulo": 71,
+    "modulo": 72,
     "titulo": "Ley chilena de arbitraje comercial internacional: marco general",
     "nueva": false
    },
    {
-    "modulo": 71,
+    "modulo": 72,
     "titulo": "Convención de Nueva York sobre reconocimiento de laudos",
     "nueva": false
    },
    {
-    "modulo": 71,
+    "modulo": 72,
     "titulo": "Cumplimiento y anulación de laudos arbitrales",
     "nueva": false
    },
    {
-    "modulo": 71,
+    "modulo": 72,
     "titulo": "Arbitraje nacional e internacional: instituciones, reglas y comparación",
     "nueva": true
    }
@@ -1842,16 +1842,16 @@
   "marco": "Código Civil y reglas institucionales (Chile y exterior)",
   "comparacion": "Frecuentes en contratos internacionales y de construcción; su eficacia depende de redactarlas con claridad (plazos, órgano, efecto vinculante de cada etapa). No son figura regulada de forma general en Chile (PENDIENTE DE VERIFICAR).",
   "modulos": [
-   48
+   49
   ],
   "clases": [
    {
-    "modulo": 48,
+    "modulo": 49,
     "titulo": "Cláusulas de resolución de conflictos y arbitraje comercial",
     "nueva": false
    },
    {
-    "modulo": 48,
+    "modulo": 49,
     "titulo": "Cláusulas escalonadas y mecanismos contractuales de solución de controversias: negociación, mediación, arbitraje y dispute boards",
     "nueva": true
    }
@@ -1890,17 +1890,17 @@
   "marco": "Federal Rules of Civil Procedure (EE. UU.) y normas estatales",
   "comparacion": "No existe equivalente exacto en Chile; la transacción y el avenimiento tienen otro régimen de costas.",
   "modulos": [
-   20,
-   72
+   21,
+   73
   ],
   "clases": [
    {
-    "modulo": 20,
+    "modulo": 21,
     "titulo": "Contrato de transacción",
     "nueva": false
    },
    {
-    "modulo": 72,
+    "modulo": 73,
     "titulo": "Oferta formal de transacción en el proceso civil estadounidense (offer of judgment) y figuras chilenas afines",
     "nueva": true
    }
@@ -1939,16 +1939,16 @@
   "marco": "PENDIENTE DE VERIFICAR",
   "comparacion": "Varía mucho por sector; no confundir con tribunales ni con el arbitraje. La existencia de un defensor general del pueblo en Chile es PENDIENTE DE VERIFICAR.",
   "modulos": [
-   28
+   29
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Mediación en salud y consumo",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Métodos alternativos de resolución de conflictos: panorama y selección del mecanismo",
     "nueva": true
    }
@@ -1987,17 +1987,17 @@
   "marco": "Acuerdo contractual; PENDIENTE DE VERIFICAR en Chile",
   "comparacion": "En Chile podrían ser equivalentes funcionales el peritaje contractual o el arbitraje de árbitro arbitrador, sin identidad exacta (PENDIENTE DE VERIFICAR).",
   "modulos": [
-   75,
-   28
+   76,
+   29
   ],
   "clases": [
    {
-    "modulo": 75,
+    "modulo": 76,
     "titulo": "Prueba pericial y valoración de informes técnicos",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Evaluación neutral temprana y determinación por experto",
     "nueva": true
    }
@@ -2036,16 +2036,16 @@
   "marco": "Contratos y reglas de instituciones internacionales (PENDIENTE DE VERIFICAR)",
   "comparacion": "Frecuente en contratos de infraestructura internacional.",
   "modulos": [
-   48
+   49
   ],
   "clases": [
    {
-    "modulo": 48,
+    "modulo": 49,
     "titulo": "Cláusulas de resolución de conflictos y arbitraje comercial",
     "nueva": false
    },
    {
-    "modulo": 48,
+    "modulo": 49,
     "titulo": "Cláusulas escalonadas y mecanismos contractuales de solución de controversias: negociación, mediación, arbitraje y dispute boards",
     "nueva": true
    }
@@ -2087,26 +2087,26 @@
   "marco": "Reglas de la clínica o del programa; rotulado FICTICIO",
   "comparacion": "Los mock trials en EE. UU. son una actividad muy difundida; en Chile se usa en clínicas y talleres.",
   "modulos": [
-   82
+   83
   ],
   "clases": [
    {
-    "modulo": 82,
+    "modulo": 83,
     "titulo": "Simulación de audiencia",
     "nueva": false
    },
    {
-    "modulo": 82,
+    "modulo": 83,
     "titulo": "Diseño de la estrategia procesal",
     "nueva": false
    },
    {
-    "modulo": 82,
+    "modulo": 83,
     "titulo": "Juicio simulado completo (mock trial): diseño, roles y evaluación",
     "nueva": true
    },
    {
-    "modulo": 82,
+    "modulo": 83,
     "titulo": "Diseño de casos simulados de complejidad progresiva y rotación de roles",
     "nueva": true
    }
@@ -2146,22 +2146,22 @@
   "marco": "Reglas del concurso o programa; modelo de tribunales superiores",
   "comparacion": "En EE. UU. e internacional (p. ej. concursos de derecho internacional) es tradicional; en Chile hay concursos universitarios.",
   "modulos": [
-   74,
-   82
+   75,
+   83
   ],
   "clases": [
    {
-    "modulo": 74,
+    "modulo": 75,
     "titulo": "Técnica del alegato de apertura",
     "nueva": false
    },
    {
-    "modulo": 74,
+    "modulo": 75,
     "titulo": "Técnica del alegato de clausura",
     "nueva": false
    },
    {
-    "modulo": 82,
+    "modulo": 83,
     "titulo": "Tribunal simulado de argumentación (moot court): escrito y alegato oral",
     "nueva": true
    }
@@ -2199,17 +2199,17 @@
   "marco": "Prácticas profesionales de litigación; no es institución legal",
   "comparacion": "En Chile el juicio oral penal lo resuelve un tribunal de jueces, no un jurado; se usa solo como herramienta comparada o de entrenamiento.",
   "modulos": [
-   95,
-   72
+   96,
+   73
   ],
   "clases": [
    {
-    "modulo": 95,
+    "modulo": 96,
     "titulo": "Sesgos cognitivos y emociones de quien decide",
     "nueva": false
    },
    {
-    "modulo": 72,
+    "modulo": 73,
     "titulo": "Jurado simulado y selección simulada de jurado (mock voir dire) en la tradición estadounidense",
     "nueva": true
    }
@@ -2247,22 +2247,22 @@
   "marco": "Federal Rules of Civil Procedure (EE. UU.), normas sobre deposiciones",
   "comparacion": "No existe equivalente exacto en Chile; las figuras próximas son la declaración de parte y la prueba testimonial anticipada, que no cumplen la misma función de descubrimiento (en materia civil, régimen en reforma: PENDIENTE DE VERIFICAR).",
   "modulos": [
-   74,
-   82
+   75,
+   83
   ],
   "clases": [
    {
-    "modulo": 74,
+    "modulo": 75,
     "titulo": "Examen directo del testigo",
     "nueva": false
    },
    {
-    "modulo": 74,
+    "modulo": 75,
     "titulo": "Contraexamen y técnicas de confrontación",
     "nueva": false
    },
    {
-    "modulo": 82,
+    "modulo": 83,
     "titulo": "Deposición simulada: preparación, examen y objeciones",
     "nueva": true
    }
@@ -2299,22 +2299,22 @@
   "marco": "Metodología del programa",
   "comparacion": "Muy común en formación de negociación en EE. UU. y Europa.",
   "modulos": [
-   82,
-   95
+   83,
+   96
   ],
   "clases": [
    {
-    "modulo": 82,
+    "modulo": 83,
     "titulo": "Negociación y salida alternativa del conflicto",
     "nueva": false
    },
    {
-    "modulo": 95,
+    "modulo": 96,
     "titulo": "Negociación avanzada: intereses, alternativas y concesiones",
     "nueva": false
    },
    {
-    "modulo": 82,
+    "modulo": 83,
     "titulo": "Simulaciones de negociación, mediación y arbitraje con roles",
     "nueva": true
    }
@@ -2350,17 +2350,17 @@
   "marco": "Metodología del programa",
   "comparacion": "Práctica estándar en capacitación de mediadores.",
   "modulos": [
-   28,
-   82
+   29,
+   83
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Mediación: principios y rol del mediador",
     "nueva": false
    },
    {
-    "modulo": 82,
+    "modulo": 83,
     "titulo": "Simulaciones de negociación, mediación y arbitraje con roles",
     "nueva": true
    }
@@ -2397,27 +2397,27 @@
   "marco": "Reglas del concurso o programa",
   "comparacion": "En concursos internacionales se simula arbitraje comercial o de inversión; en Chile se practica en programas universitarios y clínicas (PENDIENTE DE VERIFICAR la oferta concreta).",
   "modulos": [
-   28,
-   82
+   29,
+   83
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Procedimiento arbitral",
     "nueva": false
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Arbitraje comercial internacional",
     "nueva": false
    },
    {
-    "modulo": 82,
+    "modulo": 83,
     "titulo": "Simulaciones de negociación, mediación y arbitraje con roles",
     "nueva": true
    },
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Audiencia arbitral: prueba, alegatos y laudo en la práctica",
     "nueva": true
    }
@@ -2456,21 +2456,21 @@
   "marco": "Reglas del programa; rotulado FICTICIO",
   "comparacion": "Complemento del mock trial para audiencias específicas; en Chile sirve para practicar audiencias del proceso penal como el control de detención, la formalización de la investigación o la preparación del juicio oral, además de audiencias laborales y de familia.",
   "modulos": [
-   82
+   83
   ],
   "clases": [
    {
-    "modulo": 82,
+    "modulo": 83,
     "titulo": "Simulación de audiencia",
     "nueva": false
    },
    {
-    "modulo": 82,
+    "modulo": 83,
     "titulo": "Audiencias simuladas progresivas: de la audiencia simple al juicio completo",
     "nueva": true
    },
    {
-    "modulo": 82,
+    "modulo": 83,
     "titulo": "Diseño de casos simulados de complejidad progresiva y rotación de roles",
     "nueva": true
    }
@@ -2509,33 +2509,33 @@
   "marco": "Códigos de ética profesional del abogado (Chile) y Model Rules of Professional Conduct y normas de Nueva York (EE. UU.); PENDIENTE DE VERIFICAR el alcance exacto en Chile",
   "comparacion": "En EE. UU. la witness preparation es una práctica reconocida con límites éticos, y la contraparte puede preguntar al testigo si fue preparado y cómo. En Chile no está regulada como tal y la ética profesional impone no inducir ni presentar declaraciones falsas. Diferencia clave: informar y ordenar vs. dictar o alterar. Debe practicarse sin guiar el contenido; el entrenamiento con testigos simulados es la forma más segura de ejercitarlo.",
   "modulos": [
-   74,
    75,
-   34
+   76,
+   35
   ],
   "clases": [
    {
-    "modulo": 74,
+    "modulo": 75,
     "titulo": "Examen directo del testigo",
     "nueva": false
    },
    {
-    "modulo": 75,
+    "modulo": 76,
     "titulo": "Prueba testimonial y psicología del testimonio",
     "nueva": false
    },
    {
-    "modulo": 34,
+    "modulo": 35,
     "titulo": "Ética de la litigación penal",
     "nueva": false
    },
    {
-    "modulo": 95,
+    "modulo": 96,
     "titulo": "Límites éticos de la persuasión: veracidad, manipulación y respeto al tribunal",
     "nueva": false
    },
    {
-    "modulo": 74,
+    "modulo": 75,
     "titulo": "Preparación legítima de testigos y límites frente a la inducción o fabricación de declaraciones",
     "nueva": true
    }
@@ -2574,28 +2574,28 @@
   "marco": "Código Procesal Penal, Código de Procedimiento Civil (Chile) sobre peritos; Federal Rules of Evidence (EE. UU.) sobre expertos; PENDIENTE DE VERIFICAR",
   "comparacion": "En EE. UU. el experto suele ser contratado por una parte, con reglas de divulgación de su informe y bases; en Chile el perito puede ser propuesto por las partes o designado por el tribunal según la materia, y la independencia e imparcialidad son un deber. La preparación jamás debe orientar las conclusiones.",
   "modulos": [
+   76,
    75,
-   74,
-   34
+   35
   ],
   "clases": [
    {
-    "modulo": 75,
+    "modulo": 76,
     "titulo": "Prueba pericial y valoración de informes técnicos",
     "nueva": false
    },
    {
-    "modulo": 74,
+    "modulo": 75,
     "titulo": "Interrogatorio de peritos y contraexamen pericial",
     "nueva": false
    },
    {
-    "modulo": 34,
+    "modulo": 35,
     "titulo": "Declaración de peritos y su examen",
     "nueva": false
    },
    {
-    "modulo": 74,
+    "modulo": 75,
     "titulo": "Preparación de peritos: informe, exposición y contraexamen",
     "nueva": true
    }
@@ -2632,22 +2632,22 @@
   "marco": "Metodología de litigación oral",
   "comparacion": "Corresponde al examen directo chileno y al direct examination estadounidense.",
   "modulos": [
-   74,
-   34
+   75,
+   35
   ],
   "clases": [
    {
-    "modulo": 74,
+    "modulo": 75,
     "titulo": "Examen directo del testigo",
     "nueva": false
    },
    {
-    "modulo": 34,
+    "modulo": 35,
     "titulo": "Examen directo de testigos",
     "nueva": false
    },
    {
-    "modulo": 74,
+    "modulo": 75,
     "titulo": "Taller de interrogatorio directo y contrainterrogatorio con retroalimentación",
     "nueva": true
    }
@@ -2683,21 +2683,21 @@
   "marco": "Metodología de litigación oral",
   "comparacion": "Equivale al contraexamen chileno y a la cross-examination.",
   "modulos": [
-   74
+   75
   ],
   "clases": [
    {
-    "modulo": 74,
+    "modulo": 75,
     "titulo": "Contraexamen y técnicas de confrontación",
     "nueva": false
    },
    {
-    "modulo": 74,
+    "modulo": 75,
     "titulo": "Objeciones durante el interrogatorio",
     "nueva": false
    },
    {
-    "modulo": 74,
+    "modulo": 75,
     "titulo": "Taller de interrogatorio directo y contrainterrogatorio con retroalimentación",
     "nueva": true
    }
@@ -2732,21 +2732,21 @@
   "marco": "Metodología de litigación oral",
   "comparacion": "Corresponde a la apertura del juicio oral.",
   "modulos": [
-   74
+   75
   ],
   "clases": [
    {
-    "modulo": 74,
+    "modulo": 75,
     "titulo": "Técnica del alegato de apertura",
     "nueva": false
    },
    {
-    "modulo": 74,
+    "modulo": 75,
     "titulo": "Preparación de la audiencia y teoría del caso oral",
     "nueva": false
    },
    {
-    "modulo": 74,
+    "modulo": 75,
     "titulo": "Ensayo de alegatos de apertura y de clausura con retroalimentación",
     "nueva": true
    }
@@ -2781,16 +2781,16 @@
   "marco": "Metodología de litigación oral",
   "comparacion": "Corresponde a la clausura del juicio oral.",
   "modulos": [
-   74
+   75
   ],
   "clases": [
    {
-    "modulo": 74,
+    "modulo": 75,
     "titulo": "Técnica del alegato de clausura",
     "nueva": false
    },
    {
-    "modulo": 74,
+    "modulo": 75,
     "titulo": "Ensayo de alegatos de apertura y de clausura con retroalimentación",
     "nueva": true
    }
@@ -2828,21 +2828,21 @@
   "marco": "Prácticas profesionales; sujeto a confidencialidad y ética",
   "comparacion": "Más extendido en EE. UU. por el jurado; en Chile, sin jurado, sirve sobre todo para probar claridad y verosimilitud del relato. Exige proteger la confidencialidad del caso y los datos de los participantes.",
   "modulos": [
-   95
+   96
   ],
   "clases": [
    {
-    "modulo": 95,
+    "modulo": 96,
     "titulo": "Sesgos cognitivos y emociones de quien decide",
     "nueva": false
    },
    {
-    "modulo": 95,
+    "modulo": 96,
     "titulo": "Estructura persuasiva del escrito y del alegato",
     "nueva": false
    },
    {
-    "modulo": 95,
+    "modulo": 96,
     "titulo": "Grupos focales jurídicos y pruebas de mensaje con público lego",
     "nueva": true
    }
@@ -2879,17 +2879,17 @@
   "marco": "Federal Rules of Criminal Procedure y normas de Nueva York sobre selección del jurado",
   "comparacion": "No existe equivalente exacto en Chile, que no tiene jurado; la recusación e implicancia de jueces es una figura distinta.",
   "modulos": [
-   95,
-   72
+   96,
+   73
   ],
   "clases": [
    {
-    "modulo": 95,
+    "modulo": 96,
     "titulo": "Sesgos cognitivos y emociones de quien decide",
     "nueva": false
    },
    {
-    "modulo": 72,
+    "modulo": 73,
     "titulo": "Jurado simulado y selección simulada de jurado (mock voir dire) en la tradición estadounidense",
     "nueva": true
    }
@@ -2928,21 +2928,21 @@
   "marco": "Prácticas profesionales",
   "comparacion": "En EE. UU. se llama murder board a la práctica de someter al abogado o al candidato a preguntas duras, a menudo antes de un alegato de apelación; en Chile no es institución, se emplea de manera informal en equipos de litigación.",
   "modulos": [
-   82
+   83
   ],
   "clases": [
    {
-    "modulo": 82,
+    "modulo": 83,
     "titulo": "Diseño de la estrategia procesal",
     "nueva": false
    },
    {
-    "modulo": 82,
+    "modulo": 83,
     "titulo": "Reflexión crítica sobre el desempeño",
     "nueva": false
    },
    {
-    "modulo": 82,
+    "modulo": 83,
     "titulo": "Revisión crítica por equipo contrario (red team) del caso",
     "nueva": true
    }
@@ -2979,16 +2979,16 @@
   "marco": "Metodología del programa",
   "comparacion": "No es una institución jurídica sino una herramienta pedagógica; es habitual en clínicas y programas de litigación, sin equivalencia con actuaciones procesales.",
   "modulos": [
-   82
+   83
   ],
   "clases": [
    {
-    "modulo": 82,
+    "modulo": 83,
     "titulo": "Reflexión crítica sobre el desempeño",
     "nueva": false
    },
    {
-    "modulo": 82,
+    "modulo": 83,
     "titulo": "Evaluación objetiva de simulaciones: rúbricas, observadores y retroalimentación",
     "nueva": true
    }
@@ -3025,21 +3025,21 @@
   "marco": "Metodología del programa",
   "comparacion": "Herramienta pedagógica de la educación clínica; no es una actuación procesal ni tiene equivalente jurídico.",
   "modulos": [
-   82
+   83
   ],
   "clases": [
    {
-    "modulo": 82,
+    "modulo": 83,
     "titulo": "Metodología de la clínica jurídica",
     "nueva": false
    },
    {
-    "modulo": 82,
+    "modulo": 83,
     "titulo": "Simulación de audiencia",
     "nueva": false
    },
    {
-    "modulo": 82,
+    "modulo": 83,
     "titulo": "Diseño de casos simulados de complejidad progresiva y rotación de roles",
     "nueva": true
    }
@@ -3080,11 +3080,11 @@
   "marco": "Tratados de inversión y capítulos de inversión de tratados de libre comercio suscritos por Chile; reglas de arbitraje de la institución elegida: PENDIENTE DE VERIFICAR el tratado y las reglas aplicables a cada caso",
   "comparacion": "Es un mecanismo internacional, no una audiencia del sistema judicial chileno; no equivale a un juicio ante tribunales nacionales ni al arbitraje comercial internacional entre privados.",
   "modulos": [
-   71
+   72
   ],
   "clases": [
    {
-    "modulo": 71,
+    "modulo": 72,
     "titulo": "Solución de controversias entre inversionista y Estado",
     "nueva": false
    }
@@ -3124,11 +3124,11 @@
   "marco": "Normativa de salud y de protección del consumidor y sus organismos competentes (por ejemplo el Servicio Nacional del Consumidor): PENDIENTE DE VERIFICAR carácter obligatorio y procedimiento vigentes",
   "comparacion": "No tiene equivalente exacto en otros sistemas; muchos países conocen mecanismos sectoriales de reclamo previo, con reglas propias.",
   "modulos": [
-   28
+   29
   ],
   "clases": [
    {
-    "modulo": 28,
+    "modulo": 29,
     "titulo": "Mediación en salud y consumo",
     "nueva": false
    }
@@ -3171,11 +3171,11 @@
   "marco": "Código Civil y Código de Comercio (Chile) para los efectos de los acuerdos preliminares; PENDIENTE DE VERIFICAR su tratamiento según el caso",
   "comparacion": "En el common law estadounidense el term sheet o letter of intent es de uso muy extendido; en Chile se usa con el mismo propósito, y su fuerza obligatoria depende de lo pactado.",
   "modulos": [
-   48
+   49
   ],
   "clases": [
    {
-    "modulo": 48,
+    "modulo": 49,
     "titulo": "Reuniones de M&A: term sheet, negociación y cierre",
     "nueva": false
    }

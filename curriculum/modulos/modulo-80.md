@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 80 · LegalTech, datos, ciberseguridad e inteligencia artificial jurídica
+# Módulo 80 · Administración de tribunales, diseño de cortes y Oficina Judicial Virtual
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,194 +16,143 @@
 
 ![Módulo 80](../../assets/modulos/modulo-80.svg)
 
-**Bloque H · Práctica profesional** · 33 clases (30 de contenido y 3 de cierre) · Clases 80-01–80-33 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 16 clases (13 de contenido y 3 de cierre) · Clases 80-01–80-16 · Jurisdicción principal: Chile
 
 [← Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 81 →](modulo-81.md)
 
 ## 🎯 Objetivo
 
-usar y evaluar críticamente la tecnología en el ejercicio del Derecho, con atención a sus riesgos y límites.
+entender cómo se organiza, administra y digitaliza el funcionamiento de los tribunales.
 
 ## 📖 De qué trata
 
-Aborda cómo la tecnología cambia el Derecho: herramientas jurídicas, bases de datos, datos personales, ciberseguridad, evidencia digital, inteligencia artificial, blockchain y criptoactivos. Pone énfasis en verificar resultados, resguardar datos y asumir responsabilidad por el uso.
+Explica cómo funcionan los tribunales como organizaciones: administración, gestión de causas, estadísticas, diseño de salas, accesibilidad, tramitación electrónica, Oficina Judicial Virtual y audiencias remotas.
 
-Este módulo estudia cómo la tecnología cambia el trabajo jurídico y qué riesgos trae. Parte por el panorama del LegalTech, la automatización de documentos, las bases de datos jurídicas y la analítica de jurisprudencia, y luego se detiene en la inteligencia artificial: sus fundamentos, los modelos de lenguaje, las alucinaciones, que producen citas inexistentes, y la responsabilidad humana de verificar.
+Este módulo mira la justicia desde adentro: cómo se organiza y se administra un tribunal, cómo se diseña el espacio en que ocurre una audiencia y cómo la tecnología cambia el modo de litigar. Parte por la organización y administración de los tribunales en Chile y por la Corporación Administrativa del Poder Judicial, y sigue con la gestión de causas, los flujos de trabajo y las estadísticas judiciales.
 
-A continuación se ocupa de los efectos sociales de la IA: sesgos algorítmicos, decisiones automatizadas, regulación comparada y uso de IA por tribunales, fiscalías y policías, junto con la auditoría independiente de algoritmos. En paralelo se estudian los datos y la seguridad: protección de datos personales, flujos transfronterizos, ciberseguridad, delitos informáticos, respuesta a incidentes y comités de datos y seguridad.
+Luego se ocupa del espacio físico: diseño y arquitectura de salas y edificios judiciales, acceso a la justicia y accesibilidad. Una clase propia enseña el protocolo y la conducta en la sala: dónde se ubica cada interviniente, cómo se dirige uno al tribunal y qué se espera de cada uno. A continuación se aborda el mundo digital: tramitación electrónica, Oficina Judicial Virtual con sus funciones, notificación y firma electrónica, audiencias remotas y declaración a distancia de testigos y peritos.
 
-Una tercera parte se ocupa de la prueba digital: evidencia electrónica, deepfakes, peritaje informático y autenticidad de documentos. Se agregan blockchain, contratos inteligentes y criptoactivos. El módulo cierra con una serie práctica: tipología de errores de IA, protocolo de verificación de una respuesta, confidencialidad al usar herramientas, declaración de uso y trazabilidad, taller de detección de errores en textos FICTICIOS y responsabilidad por daños causados por sistemas de IA. Es un módulo central para el criterio profesional de hoy.
+El módulo incluye además un mapa de tribunales especiales y jurisdicciones no ordinarias. El resultado es un conocimiento práctico: saber en qué orden se mueve una causa, cómo usar la plataforma electrónica sin cometer errores de forma y cómo comportarse en una audiencia presencial o remota.
 
 ![Recorrido de las clases del módulo 80](../../assets/modulos/modulo-80-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo sigue al de administración de tribunales y Oficina Judicial Virtual, que mostró la tecnología en el sistema de justicia, y amplía el panorama hacia el trabajo del abogado y los riesgos de la IA. Precede a los módulos de casos históricos, clínica jurídica y proyecto final, donde se exigirá declarar y verificar el uso de IA.
+Este módulo sigue al de gestión del estudio, que mira la organización del abogado, y se sitúa antes de LegalTech, que analiza tecnologías como la inteligencia artificial. Es el eslabón entre ambos: cuenta cómo el sistema de justicia adopta la tecnología en su gestión diaria.
 
-Da por sabidos los deberes éticos del módulo de ética, especialmente el secreto profesional y la veracidad, y las bases de la prueba. No exige programación; se explica cada concepto técnico en términos simples.
+Da por sabidas las nociones de organización del Poder Judicial (módulo de profesiones jurídicas) y de proceso civil y penal. No exige conocimientos de informática.
 
-Es un módulo transversal: lo que aquí se aprende se aplica en todos los demás. Por eso esta ruta, y todo el programa, insiste en que la IA nunca es fuente, que su uso se declara y que todo lo que produce debe verificarse en la fuente oficial. Después de este módulo, ese hábito pasa a ser método.
+Habilita los módulos de tecnología, de casos históricos y errores judiciales, que miran el funcionamiento del sistema con ojo crítico, y los módulos de clínica jurídica, donde se simulan audiencias en sala y de manera remota. Se estudia aquí porque conocer el funcionamiento interno de un tribunal mejora la práctica de cualquier materia.
 
 ## 🧰 Antes de empezar
 
-Se necesita la voluntad de desconfiar de lo que suena bien. Conviene haber usado alguna vez un asistente de IA para comprobar en carne propia cómo puede equivocarse con total seguridad.
+Conviene haber asistido a una audiencia o haber visto una sesión pública, para tener una idea del espacio y los roles. No se necesita saber de arquitectura ni de sistemas; se explican con lenguaje simple.
 
-Hábitos propios: nunca pegar datos personales o confidenciales de clientes en una herramienta sin una política clara y autorizada; guardar el registro de instrucciones y respuestas; verificar cada norma, cada cita y cada fecha en la fuente oficial; y declarar el uso de IA en el trabajo que se entrega.
+Hábitos propios: revisa siempre el estado de tu causa en la plataforma electrónica antes y después de una actuación, guarda constancia de cada notificación y de cada presentación, y prueba tu equipo antes de una audiencia remota. Los errores de forma pueden costar un plazo.
 
-Cada regla sobre datos personales, ciberseguridad o regulación de IA se verifica en la fuente oficial al desarrollar la clase; no se cita ninguna norma desde la memoria. Los textos de práctica son FICTICIOS.
+Las reglas concretas sobre notificación electrónica, firma y audiencias remotas se verifican en la fuente oficial del Poder Judicial al desarrollar cada clase. No se citan números de normas.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-80-01"></a>
-- **80-01 · Panorama del LegalTech y su ecosistema** — Ofrece un mapa de las herramientas y empresas que aplican tecnología al trabajo jurídico.  
-  <sub>[← 79-16](modulo-79.md#clase-79-16) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-02 →](#clase-80-02)</sub>
+- **80-01 · Organización y administración de los tribunales en Chile** — Describe cómo se organizan y administran los tribunales y quién toma las decisiones de gestión.  
+  <sub>[← 79-36](modulo-79.md#clase-79-36) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-02 →](#clase-80-02)</sub>
 <a id="clase-80-02"></a>
-- **80-02 · Automatización de documentos y flujos de trabajo** — Explica cómo se automatizan documentos y tareas repetitivas y qué cuidados se necesitan.  
+- **80-02 · Corporación Administrativa del Poder Judicial** — Explica qué hace el organismo administrativo del Poder Judicial y cómo se relaciona con los jueces.  
   <sub>[← 80-01](#clase-80-01) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-03 →](#clase-80-03)</sub>
 <a id="clase-80-03"></a>
-- **80-03 · Bases de datos jurídicas y búsqueda de información legal** — Enseña cómo buscar con eficacia en bases oficiales y comerciales y cómo contrastar resultados.  
+- **80-03 · Gestión de causas y flujo de trabajo del tribunal** — Presenta cómo se ordena el trabajo de un tribunal, desde el ingreso de una causa hasta su término.  
   <sub>[← 80-02](#clase-80-02) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-04 →](#clase-80-04)</sub>
 <a id="clase-80-04"></a>
-- **80-04 · Analítica de datos y jurisprudencia cuantitativa** — Presenta cómo se analiza la jurisprudencia con datos y qué límites tiene esa información.  
+- **80-04 · Estadísticas judiciales y medición del desempeño** — Explica cómo se miden los resultados de la justicia y qué cuidados hay al interpretar las cifras.  
   <sub>[← 80-03](#clase-80-03) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-05 →](#clase-80-05)</sub>
 <a id="clase-80-05"></a>
-- **80-05 · Fundamentos de la inteligencia artificial aplicada al Derecho** — Explica en términos simples qué es la inteligencia artificial y cómo se relaciona con el Derecho.  
+- **80-05 · Diseño y arquitectura de salas y edificios judiciales** — Describe cómo el diseño de una sala influye en el desarrollo y en la dignidad de las audiencias.  
   <sub>[← 80-04](#clase-80-04) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-06 →](#clase-80-06)</sub>
 <a id="clase-80-06"></a>
-- **80-06 · Modelos de lenguaje en el trabajo jurídico** — Describe qué pueden y qué no pueden hacer estos modelos al apoyar un trabajo jurídico.  
+- **80-06 · Acceso a la justicia y accesibilidad física** — Explica qué se necesita para que las personas con distintas necesidades puedan usar la justicia.  
   <sub>[← 80-05](#clase-80-05) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-07 →](#clase-80-07)</sub>
 <a id="clase-80-07"></a>
-- **80-07 · Alucinaciones de la IA y citas inexistentes** — Explica por qué una IA puede inventar normas o sentencias y cómo detectarlo.  
+- **80-07 · Tramitación electrónica de causas** — Describe cómo se llevan las causas en formato electrónico y qué cambia para el trabajo del abogado.  
   <sub>[← 80-06](#clase-80-06) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-08 →](#clase-80-08)</sub>
 <a id="clase-80-08"></a>
-- **80-08 · Verificación humana y responsabilidad por el uso de IA** — Enseña por qué la persona que firma el trabajo sigue siendo responsable y cómo documentar la revisión.  
+- **80-08 · Oficina Judicial Virtual y sus funcionalidades** — Enseña qué se puede hacer en la plataforma y cómo se organiza una presentación electrónica. Se verifica en la fuente oficial.  
   <sub>[← 80-07](#clase-80-07) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-09 →](#clase-80-09)</sub>
 <a id="clase-80-09"></a>
-- **80-09 · Sesgos algorítmicos y decisiones automatizadas** — Explica cómo los algoritmos pueden reproducir prejuicios y qué derechos se afectan en decisiones automatizadas.  
+- **80-09 · Notificación electrónica y firma electrónica en el proceso** — Explica cómo funcionan la notificación y la firma electrónicas y qué efectos tienen.  
   <sub>[← 80-08](#clase-80-08) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-10 →](#clase-80-10)</sub>
 <a id="clase-80-10"></a>
-- **80-10 · Regulación de la inteligencia artificial en perspectiva comparada** — Compara cómo distintos países regulan la inteligencia artificial y qué enseñan sus modelos.  
+- **80-10 · Audiencias remotas y justicia digital** — Presenta cómo se realizan audiencias por videoconferencia y qué garantías deben resguardarse.  
   <sub>[← 80-09](#clase-80-09) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-11 →](#clase-80-11)</sub>
 <a id="clase-80-11"></a>
-- **80-11 · Flujos transfronterizos de datos y estándares globales de privacidad** — Describe cómo se mueven los datos entre países y qué estándares existen.  
+- **80-11 · Tribunales especiales y jurisdicciones no ordinarias: mapa procesal** — Ofrece un mapa de los tribunales especiales y de los procedimientos que siguen.  
   <sub>[← 80-10](#clase-80-10) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-12 →](#clase-80-12)</sub>
 <a id="clase-80-12"></a>
-- **80-12 · Protección de datos personales y privacidad en el estudio jurídico** — Explica los deberes del estudio como responsable de datos de sus clientes.  
+- **80-12 · Protocolo y conducta en la sala de audiencias: ubicación de los intervinientes, tratamiento y presentación personal** — Explica cómo se ubican las personas, cómo se tratan entre sí y qué conducta se espera en una audiencia.  
   <sub>[← 80-11](#clase-80-11) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-13 →](#clase-80-13)</sub>
 <a id="clase-80-13"></a>
-- **80-13 · Ciberseguridad y protección de la información del cliente** — Presenta medidas básicas para proteger la información del cliente de accesos no autorizados.  
+- **80-13 · Declaración a distancia de testigos y peritos en el proceso penal: identificación, incomunicación y exhibición de prueba** — Describe cómo se declara a distancia, cómo se asegura la identidad y la ausencia de influencias y cómo se exhibe la prueba.  
   <sub>[← 80-12](#clase-80-12) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-14 →](#clase-80-14)</sub>
 <a id="clase-80-14"></a>
-- **80-14 · Delitos informáticos y respuesta a incidentes** — Describe tipos generales de delitos informáticos y cómo se responde de forma ordenada ante un incidente.  
+- **80-14 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 80-13](#clase-80-13) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-15 →](#clase-80-15)</sub>
 <a id="clase-80-15"></a>
-- **80-15 · Evidencia digital y su preservación** — Explica cómo se preserva un dato digital para que pueda usarse como prueba.  
+- **80-15 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 80-14](#clase-80-14) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-16 →](#clase-80-16)</sub>
 <a id="clase-80-16"></a>
-- **80-16 · Deepfakes y pruebas manipuladas** — Presenta cómo se identifican contenidos falsos creados por medios digitales y cómo afectan a la prueba.  
-  <sub>[← 80-15](#clase-80-15) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-17 →](#clase-80-17)</sub>
-<a id="clase-80-17"></a>
-- **80-17 · Peritaje informático y autenticidad de documentos digitales** — Explica cómo se determina si un documento digital es auténtico y qué hace el perito informático.  
-  <sub>[← 80-16](#clase-80-16) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-18 →](#clase-80-18)</sub>
-<a id="clase-80-18"></a>
-- **80-18 · Blockchain, contratos inteligentes y su valor jurídico** — Describe qué son estos conceptos y qué valor jurídico se les reconoce.  
-  <sub>[← 80-17](#clase-80-17) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-19 →](#clase-80-19)</sub>
-<a id="clase-80-19"></a>
-- **80-19 · Criptoactivos y activos digitales ante el Derecho** — Explica qué son los activos digitales y cómo los trata el Derecho.  
-  <sub>[← 80-18](#clase-80-18) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-20 →](#clase-80-20)</sub>
-<a id="clase-80-20"></a>
-- **80-20 · Comité de protección de datos y de ciberseguridad en la empresa** — Describe cómo se organiza una instancia interna que supervisa la protección de datos y la seguridad.  
-  <sub>[← 80-19](#clase-80-19) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-21 →](#clase-80-21)</sub>
-<a id="clase-80-21"></a>
-- **80-21 · Innovación y LegalTech: comités de tecnología y adopción en el estudio** — Explica cómo un estudio decide adoptar nuevas tecnologías de manera responsable.  
-  <sub>[← 80-20](#clase-80-20) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-22 →](#clase-80-22)</sub>
-<a id="clase-80-22"></a>
-- **80-22 · Seguridad y confidencialidad de la información: políticas y comités del estudio** — Presenta políticas internas que protegen la información y las personas a cargo de supervisarlas.  
-  <sub>[← 80-21](#clase-80-21) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-23 →](#clase-80-23)</sub>
-<a id="clase-80-23"></a>
-- **80-23 · Uso de inteligencia artificial por tribunales, fiscalías y policías: garantías, transparencia y límites** — Analiza qué garantías y límites deben aplicarse cuando los organismos del sistema usan estas herramientas.  
-  <sub>[← 80-22](#clase-80-22) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-24 →](#clase-80-24)</sub>
-<a id="clase-80-24"></a>
-- **80-24 · Tipología de errores de la inteligencia artificial en el trabajo jurídico** — Presenta una clasificación de los errores típicos de la IA aplicada al Derecho y cómo reconocerlos.  
-  <sub>[← 80-23](#clase-80-23) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-25 →](#clase-80-25)</sub>
-<a id="clase-80-25"></a>
-- **80-25 · Protocolo de verificación de una respuesta de IA: normas, citas, vigencia y jurisdicción** — Enseña a comprobar una respuesta de IA en fuentes oficiales: norma, cita, vigencia y jurisdicción.  
-  <sub>[← 80-24](#clase-80-24) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-26 →](#clase-80-26)</sub>
-<a id="clase-80-26"></a>
-- **80-26 · Confidencialidad y datos del cliente al usar herramientas de inteligencia artificial** — Explica qué información del cliente no debe ingresarse en una herramienta y qué medidas tomar.  
-  <sub>[← 80-25](#clase-80-25) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-27 →](#clase-80-27)</sub>
-<a id="clase-80-27"></a>
-- **80-27 · Declaración de uso de IA, trazabilidad, registro de instrucciones y versiones y revisión del trabajo asistido** — Describe cómo declarar el uso de IA, qué registros llevar y cómo revisar un trabajo apoyado en ella.  
-  <sub>[← 80-26](#clase-80-26) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-28 →](#clase-80-28)</sub>
-<a id="clase-80-28"></a>
-- **80-28 · Taller de detección de errores en textos jurídicos ficticios generados por IA** — Propone un ejercicio con textos ficticios con errores para entrenar la revisión crítica.  
-  <sub>[← 80-27](#clase-80-27) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-29 →](#clase-80-29)</sub>
-<a id="clase-80-29"></a>
-- **80-29 · Responsabilidad penal y civil por daños causados por sistemas de inteligencia artificial** — Presenta los criterios para establecer quién responde cuando un sistema causa un daño.  
-  <sub>[← 80-28](#clase-80-28) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-30 →](#clase-80-30)</sub>
-<a id="clase-80-30"></a>
-- **80-30 · Auditoría independiente de algoritmos en la justicia: modelos y experiencias comparadas** — Explica cómo se revisan de manera independiente los algoritmos usados en la justicia y qué experiencias existen.  
-  <sub>[← 80-29](#clase-80-29) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-31 →](#clase-80-31)</sub>
-<a id="clase-80-31"></a>
-- **80-31 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 80-30](#clase-80-30) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-32 →](#clase-80-32)</sub>
-<a id="clase-80-32"></a>
-- **80-32 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 80-31](#clase-80-31) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [80-33 →](#clase-80-33)</sub>
-<a id="clase-80-33"></a>
-- **80-33 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 80-32](#clase-80-32) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [81-01 →](modulo-81.md#clase-81-01)</sub>
+- **80-16 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 80-15](#clase-80-15) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [81-01 →](modulo-81.md#clase-81-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Alucinación
+### Corporación Administrativa del Poder Judicial
 
-Es cuando un modelo de lenguaje inventa datos, normas o sentencias que parecen reales. Ejemplo FICTICIO: una IA cita una sentencia con rol y fecha plausibles que no existe.
+Es el organismo que gestiona recursos, infraestructura y administración de los tribunales, para que los jueces se concentren en juzgar.
 
-### Verificación humana
+### Tramitación electrónica
 
-Todo texto asistido por IA debe ser revisado por una persona que responde por él. Es la última barrera antes de firmar.
+Es llevar la causa en soporte digital: presentaciones, resoluciones y notificaciones. Reduce papel y tiempos, pero exige cuidar firmas y plazos.
 
-### Sesgo algorítmico
+### Oficina Judicial Virtual
 
-Es cuando un sistema reproduce prejuicios de los datos con que se entrenó y perjudica a ciertos grupos. Por eso se auditan los algoritmos usados en justicia.
+Es la plataforma en que abogados y partes consultan y presentan escritos. Ejemplo FICTICIO: un abogado ingresa un escrito y revisa el comprobante de recepción.
 
-### Cadena de preservación digital
+### Accesibilidad
 
-Es el registro de cómo se obtuvo y se conservó una evidencia electrónica para demostrar que no fue alterada.
+Es que cualquier persona pueda llegar, entender y participar en el proceso, con rampas, intérpretes, lenguaje claro y otros apoyos.
 
-### Deepfake
+### Audiencia remota
 
-Es un video, audio o imagen creados o alterados con IA que simulan ser reales. Plantea desafíos nuevos de autenticidad.
+Es la audiencia hecha por videoconferencia. Plantea desafíos de identidad, prueba, publicidad y garantías.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Usar la respuesta de una IA como fuente. | La IA nunca es fuente; se contrasta con la norma, la sentencia o la doctrina oficial. |
-| Subir documentos de clientes a una herramienta sin revisar condiciones. | Se aplica una política de confidencialidad y se evita el ingreso de datos sensibles. |
-| Creer que una cita con formato correcto es verdadera. | El formato no prueba nada; se busca en el sitio oficial. |
-| Pensar que un sistema automatizado decide con neutralidad. | Puede reproducir sesgos; se exige transparencia y revisión humana. |
-| Descuidar la ciberseguridad del estudio. | La seguridad es un deber hacia el cliente; incluye contraseñas, copias y respuesta a incidentes. |
-| Aceptar un audio o video sin analizar su autenticidad. | Se pide peritaje y se revisa su origen y su integridad. |
+| Creer que la gestión del tribunal no afecta el derecho de defensa. | Un mal flujo de trabajo o una plataforma inaccesible pueden vulnerar garantías. |
+| Presentar un escrito sin revisar el comprobante electrónico. | Se verifica la recepción y se guarda constancia. |
+| Confundir notificación electrónica con aviso informal. | Tiene reglas y efectos propios que se verifican en la fuente. |
+| Pensar que una audiencia remota es menos formal. | Se mantienen las reglas de conducta, identificación y orden. |
+| Ignorar la accesibilidad al diseñar o evaluar una sala. | Es parte del acceso a la justicia, no un lujo. |
+| Usar estadísticas judiciales sin entender sus límites. | Se revisa qué mide cada indicador y cómo se construyó. |
 
 ## ✅ Al terminar podrás
 
-- explicarás qué hacen y qué no hacen los modelos de lenguaje
-- aplicarás un protocolo de verificación a una respuesta de IA
-- detectarás las alucinaciones y las citas inexistentes
-- protegerás datos y confidencialidad al usar herramientas digitales
-- distinguirás los riesgos de sesgo y de decisiones automatizadas
-- reconocerás los desafíos de la prueba digital y los deepfakes
-- declararás y documentarás el uso de IA en tu trabajo
+- explicarás cómo se organizan y administran los tribunales
+- interpretarás estadísticas judiciales con cuidado
+- describirás el flujo de una causa desde su ingreso hasta su cierre
+- usarás la plataforma electrónica con método y con constancias
+- aplicarás protocolo y conducta en una sala de audiencias
+- prepararás una audiencia remota o una declaración a distancia
+- reconocerás los tribunales especiales dentro del mapa procesal
 
 ## 📚 Cómo estudiar el módulo
 
-Haz el módulo en tres tramos: panorama y herramientas, IA y sus riesgos, datos, seguridad y prueba digital. Mantén durante todo el módulo un cuaderno de pruebas: cada vez que uses una herramienta, anota la pregunta, la respuesta y lo que comprobaste en la fuente.
+Estudia primero la organización, luego la gestión de causas, después el diseño de salas y la accesibilidad, y por último lo electrónico. Dibuja un esquema de sala con los lugares de cada interviniente y otro del recorrido de una causa.
 
-En los talleres de detección de errores trabaja con textos FICTICIOS que contienen fallas conocidas y marca cada una. En el laboratorio adversarial intenta engañar a una IA con una pregunta capciosa y registra cómo responde. La evaluación aplicada exige entregar un texto con declaración de uso y verificación de cada cita. Cierra con tu propia política de uso responsable de IA.
+Para lo electrónico, haz una lista de verificación personal: qué revisar antes de presentar, qué guardar, qué confirmar. En el laboratorio adversarial detecta errores en una descripción de la plataforma hecha por IA. En la evaluación aplicada se prepara una audiencia remota FICTICIA. Cierra con la lista de reglas que debes revisar por vigencia.
 
 ## 🏛️ Fuentes del módulo
 
@@ -211,11 +160,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de normas sobre datos y delitos informáticos |
-| [Poder Judicial](https://www.pjud.cl) | Uso de tecnologías en la justicia |
-| [Ministerio Público](https://www.fiscaliadechile.cl) | Investigación de delitos informáticos y evidencia digital |
-| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Acceso a información pública; la autoridad vigente en protección de datos personales se verifica en su portal oficial al desarrollar la clase |
-| [Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos](https://www.ohchr.org) | Estándares sobre tecnología y derechos |
+| [Poder Judicial](https://www.pjud.cl) | Organización, estadísticas y servicios en línea |
+| [Oficina Judicial Virtual](https://oficinajudicialvirtual.pjud.cl) | Plataforma de tramitación electrónica |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas de modernización de la justicia |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Normas sobre tramitación electrónica |
+| [Defensoría Penal Pública](https://www.dpp.cl) | Audiencias y acceso a la justicia |
 
 ## 🔗 Dónde encaja
 
@@ -223,8 +172,7 @@ Este módulo pertenece al [bloque H](../bloques/H/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 73 · Escritura jurídica y técnica legislativa](modulo-73.md)
-- [Módulo 75 · Teoría y estrategia de la prueba](modulo-75.md)
+- [Módulo 77 · Profesiones jurídicas y auxiliares de la justicia](modulo-77.md)
 
 ## 📚 Clases
 
@@ -232,75 +180,84 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 80-01 | Panorama del LegalTech y su ecosistema | contenido | planificada |
-| 80-02 | Automatización de documentos y flujos de trabajo | contenido | planificada |
-| 80-03 | Bases de datos jurídicas y búsqueda de información legal | contenido | planificada |
-| 80-04 | Analítica de datos y jurisprudencia cuantitativa | contenido | planificada |
-| 80-05 | Fundamentos de la inteligencia artificial aplicada al Derecho | contenido | planificada |
-| 80-06 | Modelos de lenguaje en el trabajo jurídico | contenido | planificada |
-| 80-07 | Alucinaciones de la IA y citas inexistentes | contenido | planificada |
-| 80-08 | Verificación humana y responsabilidad por el uso de IA | contenido | planificada |
-| 80-09 | Sesgos algorítmicos y decisiones automatizadas | contenido | planificada |
-| 80-10 | Regulación de la inteligencia artificial en perspectiva comparada | contenido | planificada |
-| 80-11 | Flujos transfronterizos de datos y estándares globales de privacidad | contenido | planificada |
-| 80-12 | Protección de datos personales y privacidad en el estudio jurídico | contenido | planificada |
-| 80-13 | Ciberseguridad y protección de la información del cliente | contenido | planificada |
-| 80-14 | Delitos informáticos y respuesta a incidentes | contenido | planificada |
-| 80-15 | Evidencia digital y su preservación | contenido | planificada |
-| 80-16 | Deepfakes y pruebas manipuladas | contenido | planificada |
-| 80-17 | Peritaje informático y autenticidad de documentos digitales | contenido | planificada |
-| 80-18 | Blockchain, contratos inteligentes y su valor jurídico | contenido | planificada |
-| 80-19 | Criptoactivos y activos digitales ante el Derecho | contenido | planificada |
-| 80-20 | Comité de protección de datos y de ciberseguridad en la empresa | contenido | planificada |
-| 80-21 | Innovación y LegalTech: comités de tecnología y adopción en el estudio | contenido | planificada |
-| 80-22 | Seguridad y confidencialidad de la información: políticas y comités del estudio | contenido | planificada |
-| 80-23 | Uso de inteligencia artificial por tribunales, fiscalías y policías: garantías, transparencia y límites | contenido | planificada |
-| 80-24 | Tipología de errores de la inteligencia artificial en el trabajo jurídico | contenido | planificada |
-| 80-25 | Protocolo de verificación de una respuesta de IA: normas, citas, vigencia y jurisdicción | contenido | planificada |
-| 80-26 | Confidencialidad y datos del cliente al usar herramientas de inteligencia artificial | contenido | planificada |
-| 80-27 | Declaración de uso de IA, trazabilidad, registro de instrucciones y versiones y revisión del trabajo asistido | contenido | planificada |
-| 80-28 | Taller de detección de errores en textos jurídicos ficticios generados por IA | contenido | planificada |
-| 80-29 | Responsabilidad penal y civil por daños causados por sistemas de inteligencia artificial | contenido | planificada |
-| 80-30 | Auditoría independiente de algoritmos en la justicia: modelos y experiencias comparadas | contenido | planificada |
-| 80-31 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 80-32 | Evaluación aplicada | cierre | planificada |
-| 80-33 | Integración y control de vigencia | cierre | planificada |
+| 80-01 | Organización y administración de los tribunales en Chile | contenido | planificada |
+| 80-02 | Corporación Administrativa del Poder Judicial | contenido | planificada |
+| 80-03 | Gestión de causas y flujo de trabajo del tribunal | contenido | planificada |
+| 80-04 | Estadísticas judiciales y medición del desempeño | contenido | planificada |
+| 80-05 | Diseño y arquitectura de salas y edificios judiciales | contenido | planificada |
+| 80-06 | Acceso a la justicia y accesibilidad física | contenido | planificada |
+| 80-07 | Tramitación electrónica de causas | contenido | planificada |
+| 80-08 | Oficina Judicial Virtual y sus funcionalidades | contenido | planificada |
+| 80-09 | Notificación electrónica y firma electrónica en el proceso | contenido | planificada |
+| 80-10 | Audiencias remotas y justicia digital | contenido | planificada |
+| 80-11 | Tribunales especiales y jurisdicciones no ordinarias: mapa procesal | contenido | planificada |
+| 80-12 | Protocolo y conducta en la sala de audiencias: ubicación de los intervinientes, tratamiento y presentación personal | contenido | planificada |
+| 80-13 | Declaración a distancia de testigos y peritos en el proceso penal: identificación, incomunicación y exhibición de prueba | contenido | planificada |
+| 80-14 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 80-15 | Evaluación aplicada | cierre | planificada |
+| 80-16 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-16 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
+45 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
 
-- **[alucinación de la IA](../../docs/glosarios/letra-a.md):** Cuando una inteligencia artificial inventa con seguridad datos, citas o sentencias que no existen.
-- **[automatización de documentos](../../docs/glosarios/letra-a.md):** Crear contratos o escritos a partir de plantillas rellenando solo algunos datos.
-- **[cadena de bloques](../../docs/glosarios/letra-c.md):** Registro digital compartido y difícil de alterar.
-- **[ciberseguridad](../../docs/glosarios/letra-c.md):** Medidas para proteger sistemas y datos de ataques o filtraciones.
-- **[contrato inteligente](../../docs/glosarios/letra-c.md):** Programa que ejecuta automáticamente lo pactado cuando se cumple una condición.
-- **[declaración de uso de IA](../../docs/glosarios/letra-d.md):** Aviso que indica si se usó inteligencia artificial en un trabajo y cómo.
-- **[deepfake](../../docs/glosarios/letra-d.md):** Video, audio o imagen falsa creada con IA que parece real.
-- **[incidente de seguridad](../../docs/glosarios/letra-i.md):** Hecho que compromete la seguridad de los datos, como un hackeo o una filtración.
-- **[inteligencia artificial](../../docs/glosarios/letra-i.md):** Programas que hacen tareas que normalmente requieren inteligencia humana, como leer textos.
-- **[legal operations](../../docs/glosarios/letra-l.md):** Forma de organizar y mejorar la gestión del trabajo legal, con procesos y tecnología.
-- **[legaltech](../../docs/glosarios/letra-l.md):** Tecnología para hacer más eficiente el trabajo jurídico.
-- **[modelo de lenguaje](../../docs/glosarios/letra-m.md):** Programa que predice y genera texto a partir de grandes cantidades de datos.
-- **[protección de datos personales](../../docs/glosarios/letra-p.md):** Reglas para cuidar la información privada de las personas.
-- **[prueba electrónica](../../docs/glosarios/letra-p.md):** Prueba que consiste en información digital, como correos, mensajes, fotos o registros informáticos.
-- **[sesgo algorítmico](../../docs/glosarios/letra-s.md):** Error sistemático de un programa que perjudica a ciertos grupos.
-- **[verificación humana](../../docs/glosarios/letra-v.md):** Revisión que hace una persona de lo que produjo una IA antes de usarlo.
+- **[accesibilidad judicial](../../docs/glosarios/letra-a.md):** Posibilidad de que cualquier persona entre y use los tribunales sin barreras.
+- **[administrador de tribunal](../../docs/glosarios/letra-a.md):** Profesional que organiza recursos, agenda y personal del tribunal.
+- **[agendamiento de audiencias](../../docs/glosarios/letra-a.md):** Programar fechas, salas y jueces para las audiencias.
+- **[ajuste de procedimiento](../../docs/glosarios/letra-a.md):** Cambio razonable para que una persona con discapacidad pueda participar.
+- **[audiencia fallida](../../docs/glosarios/letra-a.md):** Audiencia citada que no se puede realizar.
+- **[audiencia remota](../../docs/glosarios/letra-a.md):** Audiencia en que uno o más participantes intervienen por videoconferencia.
+- **[audiencia telemática](../../docs/glosarios/letra-a.md):** Audiencia realizada por videollamada, en que las personas participan desde distintos lugares.
+- **[autenticación del usuario](../../docs/glosarios/letra-a.md):** Comprobar que quien entra al sistema es quien dice ser.
+- **[brecha digital](../../docs/glosarios/letra-b.md):** La desventaja de quien no tiene internet, equipo o manejo digital.
+- **[caída del sistema](../../docs/glosarios/letra-c.md):** Cuando la plataforma no funciona y no se puede tramitar.
+- **[carga de trabajo judicial](../../docs/glosarios/letra-c.md):** Cantidad de causas que debe atender un tribunal.
+- **[carpeta electrónica](../../docs/glosarios/letra-c.md):** El expediente de un juicio en formato digital.
+- **[causa reservada en el sistema](../../docs/glosarios/letra-c.md):** Causa cuyos datos no puede ver cualquiera.
+- **[causas pendientes](../../docs/glosarios/letra-c.md):** Los asuntos que siguen abiertos.
+- **[comité de jueces](../../docs/glosarios/letra-c.md):** Grupo de jueces que acuerda asuntos de organización interna.
+- **[comprobante de ingreso electrónico](../../docs/glosarios/letra-c.md):** Constancia de que un escrito fue enviado y recibido.
+- **[distribución de causas](../../docs/glosarios/letra-d.md):** Forma en que se asigna cada caso al juez que lo verá.
+- **[flujo de separación de usuarios](../../docs/glosarios/letra-f.md):** Rutas distintas en el edificio para que ciertas personas no se crucen.
+- **[gobierno judicial](../../docs/glosarios/letra-g.md):** Quién decide y administra los recursos y personas de los tribunales.
+- **[grabación de audiencia](../../docs/glosarios/letra-g.md):** El registro en audio o video de lo ocurrido en la sala.
+- **[incomunicación del testigo](../../docs/glosarios/letra-i.md):** Impedir que un testigo hable con otros testigos o se entere de lo que pasa en la audiencia antes de declarar.
+- **[ingreso de causas](../../docs/glosarios/letra-i.md):** Momento en que un asunto entra al sistema del tribunal.
+- **[juez presidente](../../docs/glosarios/letra-j.md):** Juez que coordina el funcionamiento de un tribunal con varios jueces.
+- **[juzgado](../../docs/glosarios/letra-j.md):** Tribunal con un solo juez que conoce y resuelve causas.
+- **[juzgado de familia](../../docs/glosarios/letra-j.md):** Tribunal que ve asuntos de familia, como pensiones, cuidado de hijos o divorcio.
+- **[juzgado de garantía](../../docs/glosarios/letra-j.md):** Tribunal penal que controla que se respeten derechos durante la investigación.
+- **[notificación electrónica](../../docs/glosarios/letra-n.md):** Aviso oficial de una resolución enviado por correo o sistema digital.
+- **[Oficina Judicial Virtual](../../docs/glosarios/letra-o.md):** Plataforma web del Poder Judicial para seguir causas y presentar escritos por internet.
+- **[primera y segunda instancia](../../docs/glosarios/letra-p.md):** Las dos etapas en que un caso puede ser revisado: primero en el juzgado y luego en la Corte.
+- **[publicidad de las actuaciones](../../docs/glosarios/letra-p.md):** Por regla general, lo que hace un tribunal puede conocerse.
+- **[rezago judicial](../../docs/glosarios/letra-r.md):** Acumulación de causas que demoran más de lo razonable.
+- **[rol de la causa](../../docs/glosarios/letra-r.md):** El número que identifica un juicio en el tribunal.
+- **[sala de entrevista especial](../../docs/glosarios/letra-s.md):** Lugar acondicionado para que niños o víctimas declaren con menos tensión.
+- **[sala de testigos reservada](../../docs/glosarios/letra-s.md):** Espacio para que un testigo o víctima espere sin encontrarse con la otra parte.
+- **[superintendencia directiva, correccional y económica](../../docs/glosarios/letra-s.md):** Facultad de la Corte Suprema de vigilar, corregir y administrar a los tribunales.
+- **[tasa de resolución](../../docs/glosarios/letra-t.md):** Cuántas causas se cierran en relación con las que entran.
+- **[término de causas](../../docs/glosarios/letra-t.md):** Asuntos que el tribunal cierra en un período.
+- **[tiempo de tramitación](../../docs/glosarios/letra-t.md):** Cuánto demora una causa desde que entra hasta que termina.
+- **[tramitación electrónica](../../docs/glosarios/letra-t.md):** Hacer los trámites del juicio por internet, sin papel.
+- **[transparencia judicial](../../docs/glosarios/letra-t.md):** Que se pueda saber cómo funcionan y deciden los tribunales.
+- **[tribunal de primera instancia](../../docs/glosarios/letra-t.md):** Tribunal donde parte un juicio.
+- **[tribunal oral en lo penal](../../docs/glosarios/letra-t.md):** Tribunal de tres jueces que realiza el juicio oral y decide si hay condena.
+- **[unidad de administración de causas](../../docs/glosarios/letra-u.md):** El equipo que lleva el orden de las causas y sus registros.
+- **[unidad de atención de público](../../docs/glosarios/letra-u.md):** El lugar del tribunal donde se recibe y orienta a las personas.
+- **[unidad de sala](../../docs/glosarios/letra-u.md):** El equipo que asiste para que las audiencias funcionen.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 80-31. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 80-32, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 80-14. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 80-15, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Compliance y derecho penal económico](../../rutas/compliance.md)
-- [Propiedad intelectual](../../rutas/propiedad-intelectual.md)
-- [Financiero y fintech](../../rutas/financiero.md)
+- [Judicatura](../../rutas/judicatura.md)
 - [LegalTech e IA](../../rutas/legaltech.md)
 - [Gestión judicial y de estudios](../../rutas/gestion-judicial.md)
-- [Abogado interno de empresa](../../rutas/abogado-in-house.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

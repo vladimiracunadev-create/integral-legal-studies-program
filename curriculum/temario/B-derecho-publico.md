@@ -3,9 +3,9 @@
 
 # Bloque B · Derecho público
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -15,7 +15,7 @@
 <!-- cabecera:fin -->
 > Constitución, derechos fundamentales, justicia constitucional, orgánica del Estado y Derecho administrativo chileno, con su control y su responsabilidad.
 
-## 09 · Teoría de la Constitución y bases de la institucionalidad
+## 10 · Teoría de la Constitución y bases de la institucionalidad
 Objetivo: comprender el concepto, la supremacía y la estructura de la Constitución chilena y sus bases institucionales.
 Prerrequisitos: 01, 02
 - Concepto y clases de Constitución
@@ -33,9 +33,9 @@ Prerrequisitos: 01, 02
 - Adquisición y pérdida de la nacionalidad: acción de reclamación
 - Reforma constitucional y sus límites
 
-## 10 · Derechos fundamentales y garantías constitucionales
+## 11 · Derechos fundamentales y garantías constitucionales
 Objetivo: dominar la teoría de los derechos fundamentales, sus grupos principales y sus mecanismos de protección.
-Prerrequisitos: 09
+Prerrequisitos: 10
 - Teoría general de los derechos fundamentales
 - Tratados de derechos humanos, bloque de constitucionalidad y control de convencionalidad
 - Titularidad y eficacia horizontal de los derechos
@@ -60,9 +60,9 @@ Prerrequisitos: 09
 - Estados de excepción constitucional
 - Tutela judicial efectiva y acceso a la justicia como derecho
 
-## 11 · Justicia constitucional y Tribunal Constitucional
+## 12 · Justicia constitucional y Tribunal Constitucional
 Objetivo: conocer la composición, atribuciones y procedimientos del control de constitucionalidad.
-Prerrequisitos: 09, 10
+Prerrequisitos: 10, 11
 - Modelos de control de constitucionalidad
 - Composición y estatuto del Tribunal Constitucional
 - Control preventivo obligatorio de leyes orgánicas
@@ -75,9 +75,9 @@ Prerrequisitos: 09, 10
 - Efectos de las sentencias constitucionales
 - Alegatos y audiencias de vista ante el Tribunal Constitucional
 
-## 12 · Orgánica del Estado: poderes, Congreso y proceso legislativo
+## 13 · Orgánica del Estado: poderes, Congreso y proceso legislativo
 Objetivo: entender la organización de los poderes del Estado y el proceso de formación de la ley.
-Prerrequisitos: 09
+Prerrequisitos: 10
 - Separación de funciones y órganos del Estado
 - Presidente de la República: elección y atribuciones
 - Ministros de Estado y gabinete
@@ -100,9 +100,9 @@ Prerrequisitos: 09
 - Control político de los nombramientos de alto nivel por el Senado: tribunales superiores, Fiscal Nacional y Contralor
 - Regímenes territoriales especiales: zonas extremas, territorios insulares y zonas rezagadas
 
-## 13 · Derecho administrativo general
+## 14 · Derecho administrativo general
 Objetivo: dominar los principios, la organización y los actos de la Administración del Estado.
-Prerrequisitos: 09, 12
+Prerrequisitos: 10, 13
 - Concepto y fuentes del Derecho administrativo
 - Principios de la Administración del Estado
 - Organización administrativa: centralización y descentralización
@@ -125,9 +125,9 @@ Prerrequisitos: 09, 12
 - Audiencias y trámites orales en el procedimiento administrativo
 - Vacíos normativos en el derecho público: juridicidad, competencia y límites de la analogía
 
-## 14 · Derecho administrativo sancionador y responsabilidad del Estado
+## 15 · Derecho administrativo sancionador y responsabilidad del Estado
 Objetivo: analizar la potestad sancionadora de la Administración y la responsabilidad patrimonial del Estado.
-Prerrequisitos: 13
+Prerrequisitos: 14
 - Potestad sancionadora de la Administración
 - Principios del Derecho administrativo sancionador
 - Tipicidad y legalidad de las infracciones
@@ -145,9 +145,9 @@ Prerrequisitos: 13
 - Reuniones con organismos reguladores: registro, transparencia y límites
 - Responsabilidad del Estado por la actuación del Ministerio Público: falta de servicio e indemnización
 
-## 15 · Contratación pública, municipalidades, probidad y Contraloría
+## 16 · Contratación pública, municipalidades, probidad y Contraloría
 Objetivo: conocer la contratación del Estado, el régimen municipal y los controles de probidad.
-Prerrequisitos: 13
+Prerrequisitos: 14
 - Principios de la contratación pública
 - Sistema de compras públicas y su portal
 - Licitación pública y trato directo
@@ -168,9 +168,9 @@ Prerrequisitos: 13
 - Cabildos, audiencias públicas y sesiones del concejo municipal
 - Nepotismo y uso de bienes y recursos públicos con fines particulares: probidad y control
 
-## 16 · Transparencia, datos personales y gobierno abierto
+## 17 · Transparencia, datos personales y gobierno abierto
 Objetivo: comprender los regímenes de acceso a la información pública y de protección de datos personales.
-Prerrequisitos: 10, 13
+Prerrequisitos: 11, 14
 - Principio de transparencia y publicidad
 - Transparencia activa y pasiva
 - Consejo para la Transparencia

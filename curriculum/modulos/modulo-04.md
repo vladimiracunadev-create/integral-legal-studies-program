@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 04 · Lógica, argumentación y falacias
+# Módulo 04 · Filosofía y teoría del Derecho
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,139 +16,135 @@
 
 ![Módulo 04](../../assets/modulos/modulo-04.svg)
 
-**Bloque A · Fundamentos y método** · 16 clases (13 de contenido y 3 de cierre) · Clases 04-01–04-16 · Jurisdicción principal: Chile
+**Bloque A · Fundamentos y método** · 15 clases (12 de contenido y 3 de cierre) · Clases 04-01–04-15 · Jurisdicción principal: Chile
 
 [← Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 05 →](modulo-05.md)
 
 ## 🎯 Objetivo
 
-construir y evaluar razonamientos jurídicos con rigor lógico y argumentativo.
+examinar las principales concepciones sobre la naturaleza, validez y justicia del Derecho.
 
 ## 📖 De qué trata
 
-Entrena el razonamiento: cómo se arma un argumento, cómo se aplica una norma a un hecho y cómo se detectan errores de lógica. Es la base para escribir y evaluar cualquier análisis jurídico posterior. Se practica con casos FICTICIOS.
+Presenta las grandes escuelas que responden qué es el Derecho y por qué obliga, desde el iusnaturalismo hasta las visiones críticas. Sirve para reconocer desde qué idea del Derecho habla un texto o un argumento.
 
-Este módulo enseña a razonar con orden. Quien razona bien en Derecho no solo conoce normas: sabe construir un argumento que se sostenga y detectar uno que no. El módulo parte de lo más pequeño, qué es una proposición, un término y un enunciado normativo, y de la diferencia entre decir cómo son las cosas y decir cómo deben ser.
+Este módulo se pregunta por qué obedecemos el Derecho y cuándo una norma es justa o válida. Es el espacio donde se comparan las grandes respuestas que ha dado el pensamiento jurídico. Empieza con el iusnaturalismo, que sostiene que existen principios anteriores a la ley escrita, y con el positivismo, que separa lo que el Derecho es de lo que debería ser.
 
-Luego presenta la herramienta central de la aplicación del Derecho: el silogismo jurídico y la subsunción, es decir, comprobar que un hecho concreto cabe en el supuesto de una norma. Con eso se abordan los choques entre normas (antinomias) y los criterios con que se resuelven, y se revisan los argumentos habituales del discurso jurídico: de autoridad, sistemático, teleológico y otros.
+Sigue con las propuestas más influyentes del siglo XX: la teoría pura de Kelsen y su pirámide de normas, el realismo jurídico, que estudia cómo funciona el Derecho en la práctica, y el neoconstitucionalismo con la discusión de Dworkin sobre reglas y principios. Más adelante revisa las teorías sobre el fundamento de los derechos humanos y la relación entre Derecho y sociedad.
 
-La segunda parte se dedica a la estructura de un argumento (premisas, conclusión, apoyo) y a las falacias propias del discurso jurídico y forense, esos errores que suenan convincentes pero no prueban nada. El módulo termina con un problema real de la práctica: cómo argumentar cuando la ley calla. Sirve a quien estudia Derecho y a quien debe analizar o redactar un argumento, porque convierte la intuición en método.
+No se trata de elegir una escuela como si fuera un equipo, sino de entender qué pregunta responde cada una y qué consecuencias tiene en un caso concreto. El módulo enseña a leer un fallo o una norma y reconocer, detrás de la argumentación, qué idea del Derecho la sostiene. Le sirve a quien necesita justificar una postura con rigor y detectar los supuestos ocultos en el discurso de otros.
 
 ![Recorrido de las clases del módulo 04](../../assets/modulos/modulo-04-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Se ubica tras la Introducción al Derecho, de la que toma la idea de norma, supuesto de hecho y consecuencia, y la de interpretación. También se beneficia de lo visto en Filosofía y teoría del Derecho, pero no lo exige para empezar.
+Está después de Introducción al Derecho y de Historia del Derecho porque la filosofía necesita ejemplos concretos y contexto: sería difícil discutir si una ley injusta es Derecho sin saber qué es una ley ni cómo se aplica. La historia, además, da el escenario en que cada escuela nació.
 
-Prepara de forma directa los módulos de Lenguaje jurídico, de Investigación jurídica y, más adelante, todas las áreas procesales y de práctica, donde se redactan escritos y se sostienen alegatos. Está antes de las materias sustantivas porque razonar bien es una destreza transversal: se aplica igual en civil, penal o administrativo, y conviene adquirirla antes de que los casos se vuelvan complejos.
+Prepara los módulos siguientes de razonamiento y de derechos. Lógica, argumentación y falacias usa estas ideas para analizar razonamientos; los módulos de Teoría de la Constitución y de Derechos fundamentales retoman la distinción entre reglas y principios y el debate sobre el fundamento de los derechos. Por eso está al comienzo del bloque, pero no en el primer puesto.
 
 ## 🧰 Antes de empezar
 
-No se necesita matemática ni lógica formal previa. Se necesita paciencia para descomponer frases en partes y escribir cada paso en lugar de saltar a la conclusión. Practica con textos que no son jurídicos: una nota de opinión, una publicidad, una discusión cotidiana. Es más fácil detectar una falacia ajena que la propia.
+No se requiere haber leído filosofía. Lo que sí conviene es disposición a discutir ideas abstractas con ejemplos cotidianos. Si una clase te parece difusa, pide un caso FICTICIO: una norma injusta, una regla que nadie cumple, un conflicto entre dos principios.
 
-Un hábito útil: cada vez que leas un argumento, subraya la conclusión y pregunta «¿qué premisas la sostienen y son verdaderas?». Ten presente que una conclusión puede ser cierta con un mal argumento, y que un argumento correcto puede partir de premisas falsas. Las citas de normas o fallos usadas como ejemplo se verifican en fuente oficial al desarrollar cada clase.
+Cuidado con dos hábitos: citar autores de memoria sin entender qué defendían, y creer que una escuela refuta a las demás. El método consiste en preguntar, para cada teoría, qué problema quiere resolver, qué dice sobre la validez de las normas y qué haría en un caso difícil. Las referencias exactas a obras y autores se verifican en fuentes académicas al desarrollar cada clase.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-04-01"></a>
-- **04-01 · [Proposiciones, términos y enunciados normativos 📄](../clases/04/04-01.md)** — Distingue proposiciones verdaderas o falsas de enunciados que mandan o prohíben, y enseña a identificar el tipo de frase que se tiene delante. Sirve para no mezclar descripción y mandato.  
-  <sub>[← 03-15](modulo-03.md#clase-03-15) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-02 →](#clase-04-02)</sub>
+- **04-01 · [Iusnaturalismo clásico y moderno 📄](../clases/04/04-01.md)** — Presenta la idea de que existe un orden de justicia anterior a la ley y cómo se ha defendido en sus versiones clásica y moderna. Sirve para entender los debates sobre derechos humanos.  
+  <sub>[← 03-33](modulo-03.md#clase-03-33) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-02 →](#clase-04-02)</sub>
 <a id="clase-04-02"></a>
-- **04-02 · [Razonamiento deductivo e inductivo 📄](../clases/04/04-02.md)** — Compara el razonamiento que va de lo general a lo particular con el que generaliza desde casos. Enseña a saber qué grado de seguridad ofrece cada uno.  
+- **04-02 · [Positivismo jurídico: origen y tesis centrales 📄](../clases/04/04-02.md)** — Explica la tesis de que el Derecho depende de lo que las autoridades disponen, sin referirse a la moral. Sirve para entender por qué se separan «lo que es» y «lo que debería ser».  
   <sub>[← 04-01](#clase-04-01) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-03 →](#clase-04-03)</sub>
 <a id="clase-04-03"></a>
-- **04-03 · [El silogismo jurídico y la subsunción 📄](../clases/04/04-03.md)** — Explica cómo se aplica una norma general a un caso concreto con la forma de un silogismo y cuáles son sus límites. Se practica con ejemplos FICTICIOS.  
+- **04-03 · [Kelsen y la teoría pura del Derecho 📄](../clases/04/04-03.md)** — Introduce la idea de un sistema de normas ordenado en niveles que se apoyan unos en otros. Enseña a leer el Derecho como estructura, sin entrar en la política.  
   <sub>[← 04-02](#clase-04-02) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-04 →](#clase-04-04)</sub>
 <a id="clase-04-04"></a>
-- **04-04 · [Lógica de las normas y conflictos normativos 📄](../clases/04/04-04.md)** — Presenta la lógica de los mandatos, permisos y prohibiciones y cómo se detectan contradicciones entre normas. Sirve como base para el módulo de antinomias.  
+- **04-04 · [Hart y el concepto de Derecho como reglas 📄](../clases/04/04-04.md)** — Presenta la visión del Derecho como combinación de reglas y la práctica de quienes las aplican. Sirve para entender cómo se reconoce qué es Derecho en una sociedad.  
   <sub>[← 04-03](#clase-04-03) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-05 →](#clase-04-05)</sub>
 <a id="clase-04-05"></a>
-- **04-05 · [Criterios de resolución de antinomias 📄](../clases/04/04-05.md)** — Explica los criterios clásicos para elegir qué norma aplicar cuando dos chocan: jerarquía, especialidad y temporalidad. Enseña a usarlos en un orden razonado.  
+- **04-05 · [Realismo jurídico y estudio empírico del Derecho 📄](../clases/04/04-05.md)** — Muestra cómo el realismo estudia lo que realmente hacen los jueces y los funcionarios. Sirve para ver que el Derecho también se observa en la práctica.  
   <sub>[← 04-04](#clase-04-04) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-06 →](#clase-04-06)</sub>
 <a id="clase-04-06"></a>
-- **04-06 · [Argumentos jurídicos clásicos: analogía, a contrario y a fortiori 📄](../clases/04/04-06.md)** — Enseña tres argumentos tradicionales de razonamiento jurídico, cuándo sirven y cuándo no. Sirve para entender cómo se justifica una solución cuando no hay norma expresa.  
+- **04-06 · [El problema de la justicia en el Derecho 📄](../clases/04/04-06.md)** — Compara algunas concepciones de justicia y su relación con el Derecho. Enseña a identificar qué idea de justicia está detrás de una norma o de una decisión.  
   <sub>[← 04-05](#clase-04-05) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-07 →](#clase-04-07)</sub>
 <a id="clase-04-07"></a>
-- **04-07 · [Argumento de autoridad, sistemático y teleológico 📄](../clases/04/04-07.md)** — Explica los argumentos que se apoyan en una autoridad, en el conjunto del sistema o en la finalidad de la norma. Enseña a distinguir si el apoyo es sólido o solo aparente.  
+- **04-07 · [Neoconstitucionalismo y la teoría de Dworkin 📄](../clases/04/04-07.md)** — Explica cómo la Constitución pasó a ser fuente directa de principios y cómo Dworkin los distingue de las reglas. Sirve para entender el razonamiento con derechos.  
   <sub>[← 04-06](#clase-04-06) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-08 →](#clase-04-08)</sub>
 <a id="clase-04-08"></a>
-- **04-08 · [Justificación interna y externa de la decisión 📄](../clases/04/04-08.md)** — Distingue entre que la conclusión se siga de las premisas y que las premisas sean aceptables. Sirve para revisar sentencias y escritos con criterio.  
+- **04-08 · [Principios y reglas: la teoría de Alexy 📄](../clases/04/04-08.md)** — Presenta la idea de los principios como mandatos de optimización y la ponderación de derechos. Enseña a explicar por qué un derecho cede ante otro en un caso concreto.  
   <sub>[← 04-07](#clase-04-07) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-09 →](#clase-04-09)</sub>
 <a id="clase-04-09"></a>
-- **04-09 · [Estructura de un argumento: premisas, conclusión y supuestos 📄](../clases/04/04-09.md)** — Enseña a dibujar la estructura de un argumento y a sacar a la luz los supuestos que no se dicen. Es la base para analizar textos y preparar un escrito.  
+- **04-09 · [Teorías del fundamento de los derechos humanos 📄](../clases/04/04-09.md)** — Compara las explicaciones sobre por qué existen los derechos humanos: naturaleza, convención, dignidad o consenso. Sirve para entender los debates sobre su fundamento.  
   <sub>[← 04-08](#clase-04-08) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-10 →](#clase-04-10)</sub>
 <a id="clase-04-10"></a>
-- **04-10 · [Falacias formales y falacias informales frecuentes 📄](../clases/04/04-10.md)** — Presenta falacias frecuentes y cómo reconocerlas, con ejemplos FICTICIOS de la vida cotidiana. Sirve para detectar razonamientos que parecen válidos y no lo son.  
+- **04-10 · [Derecho y poder: perspectivas críticas 📄](../clases/04/04-10.md)** — Presenta enfoques críticos que preguntan quién se beneficia del Derecho y cómo se vincula con el poder. Enseña a leer una norma preguntando por sus efectos sociales.  
   <sub>[← 04-09](#clase-04-09) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-11 →](#clase-04-11)</sub>
 <a id="clase-04-11"></a>
-- **04-11 · [Falacias propias del discurso jurídico y forense 📄](../clases/04/04-11.md)** — Muestra errores de razonamiento típicos de escritos, alegatos y debates, como apelar a la compasión o desviar el tema. Sirve para evitar caer en ellos y para señalarlos con respeto.  
+- **04-11 · [Derecho y sociedad: enfoque sociológico del Derecho 📄](../clases/04/04-11.md)** — Introduce el estudio del Derecho como fenómeno social y su relación con la economía, la cultura y las costumbres. Prepara el trabajo empírico de otros módulos.  
   <sub>[← 04-10](#clase-04-10) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-12 →](#clase-04-12)</sub>
 <a id="clase-04-12"></a>
-- **04-12 · [Contraargumentación y refutación en el debate jurídico 📄](../clases/04/04-12.md)** — Enseña a responder a un argumento ajeno atacando sus premisas o sus pasos y no a la persona. Sirve para preparar un debate o un escrito de réplica.  
+- **04-12 · [Eficacia, obediencia al Derecho y objeción de conciencia 📄](../clases/04/04-12.md)** — Explica por qué se cumple o no se cumple una norma y qué lugar tiene la objeción de conciencia. Se discuten ejemplos FICTICIOS sin tomar partido político.  
   <sub>[← 04-11](#clase-04-11) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-13 →](#clase-04-13)</sub>
 <a id="clase-04-13"></a>
-- **04-13 · [Argumentar ante una laguna: construir la regla aplicable y justificarla 📄](../clases/04/04-13.md)** — Enseña qué hacer cuando no hay norma aplicable: proponer una regla, apoyarla en las fuentes disponibles y justificarla con claridad. Se verifica el texto oficial de las normas consultadas.  
+- **04-13 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/04/04-13.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 04-12](#clase-04-12) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-14 →](#clase-04-14)</sub>
 <a id="clase-04-14"></a>
-- **04-14 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/04/04-14.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **04-14 · [Evaluación aplicada 📄](../clases/04/04-14.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 04-13](#clase-04-13) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-15 →](#clase-04-15)</sub>
 <a id="clase-04-15"></a>
-- **04-15 · [Evaluación aplicada 📄](../clases/04/04-15.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 04-14](#clase-04-14) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-16 →](#clase-04-16)</sub>
-<a id="clase-04-16"></a>
-- **04-16 · [Integración y control de vigencia 📄](../clases/04/04-16.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 04-15](#clase-04-15) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [05-01 →](modulo-05.md#clase-05-01)</sub>
+- **04-15 · [Integración y control de vigencia 📄](../clases/04/04-15.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 04-14](#clase-04-14) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [05-01 →](modulo-05.md#clase-05-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Silogismo jurídico y subsunción
+### Iusnaturalismo
 
-Es el razonamiento básico de aplicación: la norma general es la premisa mayor, el hecho concreto la menor y la consecuencia la conclusión. Ejemplo FICTICIO: «quien estaciona en zona prohibida paga multa; Ana estacionó allí; Ana paga multa». La clave está en comprobar que el hecho realmente cabe en el supuesto.
+Sostiene que hay criterios de justicia anteriores y superiores a la ley escrita. Imagina un reglamento FICTICIO que ordena algo gravemente injusto: para esta corriente, esa injusticia afecta su fuerza como Derecho.
 
-### Antinomia
+### Positivismo y teoría pura
 
-Aparece cuando dos normas ordenan cosas incompatibles para el mismo caso. Se resuelve con criterios como jerarquía, especialidad y temporalidad. Como dos carteles contradictorios en la misma puerta: hay que decidir cuál manda.
+Separa el Derecho que es del Derecho que debería ser. Una norma vale porque se dictó conforme a otra superior, formando una pirámide. Es como un juego de mesa: las reglas valen porque así se acordaron, sin importar si nos gustan.
 
-### Estructura de un argumento
+### Realismo jurídico
 
-Un argumento tiene premisas, una conclusión y a veces un respaldo o una objeción anticipada. Separar cada pieza permite revisarlas una por una y ver dónde falla.
+Mira lo que los jueces y las personas realmente hacen. Para esta corriente, el Derecho es en gran parte lo que los tribunales terminan decidiendo, lo que lleva a estudiar la práctica y no solo el texto.
 
-### Falacia
+### Reglas y principios
 
-Es un razonamiento que parece válido pero no lo es. Por ejemplo, atacar a la persona en vez de su argumento, o decir que algo es cierto porque «siempre se ha hecho así». En el foro abundan porque persuaden aunque no prueben.
+Las reglas se aplican de modo todo o nada; los principios son mandatos que se pesan unos con otros. Piensa en un semáforo (regla) frente a la libertad de expresión (principio) que puede ceder ante el honor en cierto caso.
 
-### Argumentar ante una laguna
+### Fundamento de los derechos humanos
 
-Cuando no hay norma expresa, se justifica una solución con analogía, principios generales o el sentido del sistema. Lo importante es explicar por qué ese camino es legítimo y no arbitrario.
+Plantea por qué las personas tienen derechos: por su dignidad, por un acuerdo social o por su reconocimiento en tratados. La respuesta influye en cómo se protegen y se limitan.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Confundir verdad con validez | Un argumento es válido si la conclusión se sigue de las premisas; que las premisas sean verdaderas es otra revisión. |
-| Aplicar el silogismo sin revisar el hecho | La subsunción exige probar que el hecho existió y encaja en el supuesto. Sin eso, la conclusión queda en el aire. |
-| Resolver una antinomia por gusto | Hay criterios ordenados: jerarquía, especialidad y temporalidad. Elegir sin explicar el criterio es arbitrario. |
-| Creer que el argumento de autoridad siempre es falaz | Invocar una fuente respetable es válido si es pertinente y verificable. Es falaz cuando reemplaza las razones. |
-| Atacar a la persona en vez de la tesis | Desacreditar a quien argumenta no refuta su argumento. Hay que responder a las razones. |
-| Usar la analogía sin límite | No toda materia la admite; en algunas ramas está restringida. Antes hay que comprobar que procede. |
+| Elegir una escuela como si fuera una opinión definitiva | Cada una responde preguntas distintas. Lo útil es saber qué aporta y qué deja sin responder. |
+| Confundir positivismo con injusticia | Separar Derecho y moral para describirlo no significa aprobar cualquier norma. Es una tesis sobre cómo identificar el Derecho. |
+| Citar nombres sin tesis | Mencionar a un autor no demuestra comprensión. Hay que poder resumir su idea central en una frase. |
+| Creer que la filosofía no sirve en la práctica | Detrás de una sentencia suele haber una teoría implícita sobre interpretar y ponderar. |
+| Mezclar reglas y principios | Se aplican de modo distinto. Un conflicto entre reglas se resuelve declarando una inválida o con una excepción; entre principios, se pondera. |
+| Afirmar contenidos de obras sin fuente | Toda atribución a un autor debe verificarse en una fuente académica; si no, marcar PENDIENTE DE VERIFICAR. |
 
 ## ✅ Al terminar podrás
 
-- Distinguirás enunciados descriptivos de normativos y los reconocerás en una norma.
-- Armarás un silogismo jurídico completo a partir de un caso ficticio.
-- Resolverás una antinomia aplicando el criterio adecuado y justificándolo.
-- Reconocerás argumentos de autoridad, sistemático y teleológico en un texto.
-- Descompondrás un argumento en premisas y conclusión y evaluarás cada una.
-- Detectarás las falacias forenses más habituales y propondrás cómo responderlas.
-- Construirás un argumento razonado ante una laguna.
+- Compararás iusnaturalismo, positivismo y realismo jurídico con un mismo caso ficticio.
+- Explicarás la idea central de la teoría pura del Derecho y su estructura escalonada.
+- Distinguirás reglas de principios y dirás cómo se resuelve un conflicto en cada caso.
+- Identificarás la teoría implícita detrás de un argumento jurídico.
+- Resumirás las principales teorías sobre el fundamento de los derechos humanos.
+- Relacionarás el Derecho con su contexto social y con la efectividad de las normas.
 
 ## 📚 Cómo estudiar el módulo
 
-Sigue el orden de las clases, que va de lo pequeño a lo complejo. Después de cada clase escribe tres ejemplos propios: uno jurídico FICTICIO, uno cotidiano y uno tomado de una columna de opinión.
+Haz una tabla con una fila por escuela y cuatro columnas: pregunta que responde, tesis central, qué dice de una ley injusta y crítica principal. Complétala clase por clase, con tus palabras. Después elige un caso FICTICIO (una ordenanza de un municipio inventado que prohíbe algo razonable pero se aplica de forma desigual) y analízalo desde tres escuelas distintas.
 
-Reserva una sesión completa para falacias: lleva un cuaderno de «falacias vistas» con la frase original, el tipo de falacia y una respuesta correcta. En el laboratorio practica el análisis de argumentos breves, marcando premisas y conclusión; en la evaluación de cierre comprueba que puedes explicar sin apuntes el silogismo, las antinomias y el protocolo ante una laguna. Si un ejemplo menciona una norma real, consúltala en la Biblioteca del Congreso y anota la fecha.
+Usa el laboratorio para practicar la identificación de la teoría detrás de textos breves, y la evaluación de cierre para comprobar que distingues sin apuntes entre reglas y principios y entre las escuelas. Para el contexto institucional chileno, apóyate en las fuentes oficiales del módulo y deja constancia de la fecha de consulta.
 
 ## 🏛️ Fuentes del módulo
 
@@ -156,10 +152,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Texto oficial de normas para comprobar supuestos y consecuencias. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias y decisiones como ejemplo de razonamiento aplicado. |
-| [Tribunal Constitucional de Chile](https://www.tcchile.cl) | Razonamiento sobre antinomias y supremacía de la Constitución. |
-| [Senado de la República](https://www.senado.cl) | Información del proceso legislativo y sus fundamentos. |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Catálogo de la biblioteca para localizar obras de teoría del Derecho; la disponibilidad se verifica en la fuente oficial. |
+| [Tribunal Constitucional de Chile](https://www.tcchile.cl) | Ejemplos de razonamiento sobre principios y derechos en decisiones constitucionales. |
+| [Oficina del Alto Comisionado de la ONU para los Derechos Humanos](https://www.ohchr.org) | Textos y recursos sobre fundamento y protección de los derechos humanos. |
+| [Corte Interamericana de Derechos Humanos](https://www.corteidh.or.cr) | Decisiones interamericanas que muestran el uso de principios. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Ejemplos de aplicación práctica del Derecho en tribunales. |
 
 ## 🔗 Dónde encaja
 
@@ -168,6 +165,7 @@ Este módulo pertenece al [bloque A](../bloques/A/README.md), que explica el lug
 ## 🧩 Prerrequisitos
 
 - [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)
+- [Módulo 02 · Historia del Derecho](modulo-02.md)
 
 ## 📚 Clases
 
@@ -175,174 +173,143 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 04-01 | [Proposiciones, términos y enunciados normativos](../clases/04/04-01.md) | contenido | borrador |
-| 04-02 | [Razonamiento deductivo e inductivo](../clases/04/04-02.md) | contenido | borrador |
-| 04-03 | [El silogismo jurídico y la subsunción](../clases/04/04-03.md) | contenido | borrador |
-| 04-04 | [Lógica de las normas y conflictos normativos](../clases/04/04-04.md) | contenido | borrador |
-| 04-05 | [Criterios de resolución de antinomias](../clases/04/04-05.md) | contenido | borrador |
-| 04-06 | [Argumentos jurídicos clásicos: analogía, a contrario y a fortiori](../clases/04/04-06.md) | contenido | borrador |
-| 04-07 | [Argumento de autoridad, sistemático y teleológico](../clases/04/04-07.md) | contenido | borrador |
-| 04-08 | [Justificación interna y externa de la decisión](../clases/04/04-08.md) | contenido | borrador |
-| 04-09 | [Estructura de un argumento: premisas, conclusión y supuestos](../clases/04/04-09.md) | contenido | borrador |
-| 04-10 | [Falacias formales y falacias informales frecuentes](../clases/04/04-10.md) | contenido | borrador |
-| 04-11 | [Falacias propias del discurso jurídico y forense](../clases/04/04-11.md) | contenido | borrador |
-| 04-12 | [Contraargumentación y refutación en el debate jurídico](../clases/04/04-12.md) | contenido | borrador |
-| 04-13 | [Argumentar ante una laguna: construir la regla aplicable y justificarla](../clases/04/04-13.md) | contenido | borrador |
-| 04-14 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/04/04-14.md) | cierre | borrador |
-| 04-15 | [Evaluación aplicada](../clases/04/04-15.md) | cierre | borrador |
-| 04-16 | [Integración y control de vigencia](../clases/04/04-16.md) | cierre | borrador |
+| 04-01 | [Iusnaturalismo clásico y moderno](../clases/04/04-01.md) | contenido | borrador |
+| 04-02 | [Positivismo jurídico: origen y tesis centrales](../clases/04/04-02.md) | contenido | borrador |
+| 04-03 | [Kelsen y la teoría pura del Derecho](../clases/04/04-03.md) | contenido | borrador |
+| 04-04 | [Hart y el concepto de Derecho como reglas](../clases/04/04-04.md) | contenido | borrador |
+| 04-05 | [Realismo jurídico y estudio empírico del Derecho](../clases/04/04-05.md) | contenido | borrador |
+| 04-06 | [El problema de la justicia en el Derecho](../clases/04/04-06.md) | contenido | borrador |
+| 04-07 | [Neoconstitucionalismo y la teoría de Dworkin](../clases/04/04-07.md) | contenido | borrador |
+| 04-08 | [Principios y reglas: la teoría de Alexy](../clases/04/04-08.md) | contenido | borrador |
+| 04-09 | [Teorías del fundamento de los derechos humanos](../clases/04/04-09.md) | contenido | borrador |
+| 04-10 | [Derecho y poder: perspectivas críticas](../clases/04/04-10.md) | contenido | borrador |
+| 04-11 | [Derecho y sociedad: enfoque sociológico del Derecho](../clases/04/04-11.md) | contenido | borrador |
+| 04-12 | [Eficacia, obediencia al Derecho y objeción de conciencia](../clases/04/04-12.md) | contenido | borrador |
+| 04-13 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/04/04-13.md) | cierre | borrador |
+| 04-14 | [Evaluación aplicada](../clases/04/04-14.md) | cierre | borrador |
+| 04-15 | [Integración y control de vigencia](../clases/04/04-15.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
-134 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
+106 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
 
-- **[a maiore ad minus](../../docs/glosarios/letra-a.md):** Quien puede lo más puede lo menos.
-- **[a minore ad maius](../../docs/glosarios/letra-a.md):** Si está prohibido lo menor, también lo mayor.
-- **[abducción](../../docs/glosarios/letra-a.md):** Proponer la explicación más probable de unos datos.
-- **[analogía](../../docs/glosarios/letra-a.md):** Aplicar a un caso sin regla la solución prevista para un caso parecido.
-- **[analogía iuris](../../docs/glosarios/letra-a.md):** Se apoya en un principio sacado de varias normas.
-- **[analogía jurídica](../../docs/glosarios/letra-a.md):** Aplicar a un caso no regulado la norma de un caso parecido, por la misma razón.
-- **[analogía legis](../../docs/glosarios/letra-a.md):** Se apoya en una norma concreta para resolver un caso parecido.
-- **[antinomia](../../docs/glosarios/letra-a.md):** Choque entre dos reglas que dicen cosas incompatibles sobre el mismo caso.
-- **[antinomia de segundo grado](../../docs/glosarios/letra-a.md):** Cuando los propios criterios para resolver conflictos chocan.
-- **[antinomia parcial-parcial](../../docs/glosarios/letra-a.md):** Dos normas chocan solo en parte de sus casos.
-- **[antinomia total-parcial](../../docs/glosarios/letra-a.md):** Una norma cabe entera dentro de la otra y la contradice.
-- **[antinomia total-total](../../docs/glosarios/letra-a.md):** Dos normas que chocan en todos sus casos.
-- **[argumento](../../docs/glosarios/letra-a.md):** Un conjunto de razones que apoyan una conclusión.
-- **[argumento a contrario](../../docs/glosarios/letra-a.md):** Concluir que lo que la ley no menciona queda excluido de su regla.
-- **[argumento a fortiori](../../docs/glosarios/letra-a.md):** Razonar que, si algo vale para un caso menor, con más razón vale para uno mayor.
-- **[argumento de autoridad](../../docs/glosarios/letra-a.md):** Apoyar una tesis en que la sostiene una persona o fuente respetada.
-- **[argumento de hombre de paja](../../docs/glosarios/letra-a.md):** Deformar la postura del contrario para atacarla más fácilmente.
-- **[argumento sistemático](../../docs/glosarios/letra-a.md):** Entender una parte según su relación con el conjunto.
-- **[argumento teleológico](../../docs/glosarios/letra-a.md):** Interpretar la norma según el fin que busca lograr.
-- **[autoevaluación](../../docs/glosarios/letra-a.md):** Juzgar el propio trabajo con criterios claros.
-- **[autoridad persuasiva](../../docs/glosarios/letra-a.md):** El peso de una opinión o fallo que convence, sin obligar.
-- **[autoridad vinculante](../../docs/glosarios/letra-a.md):** Aquello que debe seguirse porque el ordenamiento lo hace obligatorio.
-- **[calificador (modelo de Toulmin)](../../docs/glosarios/letra-c.md):** La expresión que indica cuán segura es la conclusión.
-- **[canon de interpretación](../../docs/glosarios/letra-c.md):** Una pauta reconocida para fijar el sentido de un texto.
-- **[carga de argumentación](../../docs/glosarios/letra-c.md):** Quien propone la lectura menos obvia debe dar más razones.
+- **[acatamiento](../../docs/glosarios/letra-a.md):** Comportarse como exige la norma, sea cual sea el motivo.
+- **[alegación](../../docs/glosarios/letra-a.md):** Lo que una parte afirma y todavía habría que probar.
+- **[apelación indebida a la autoridad](../../docs/glosarios/letra-a.md):** Dar algo por probado porque lo dijo alguien prestigioso.
+- **[campo jurídico](../../docs/glosarios/letra-c.md):** El espacio social donde se disputa quién dice el Derecho.
 - **[caso difícil](../../docs/glosarios/letra-c.md):** Un caso en que las reglas no dan una respuesta clara.
-- **[caso fácil](../../docs/glosarios/letra-c.md):** Ninguna premisa se discute seriamente.
-- **[concepto](../../docs/glosarios/letra-c.md):** La idea de los rasgos que algo debe reunir.
-- **[conclusión de un argumento](../../docs/glosarios/letra-c.md):** La afirmación que se quiere establecer.
-- **[conflicto normativo](../../docs/glosarios/letra-c.md):** Cuando dos normas ordenan cosas incompatibles para el mismo caso.
-- **[consecuente](../../docs/glosarios/letra-c.md):** La parte «entonces» de un condicional.
-- **[contexto de la ley](../../docs/glosarios/letra-c.md):** Lo que rodea a una disposición y ayuda a entenderla.
-- **[contraargumento](../../docs/glosarios/letra-c.md):** Argumento que se opone a otro para debilitarlo.
-- **[contraejemplo](../../docs/glosarios/letra-c.md):** Un caso que demuestra que una afirmación general falla.
-- **[criterio cronológico](../../docs/glosarios/letra-c.md):** Si dos normas chocan, prevalece la más reciente.
-- **[criterio de competencia](../../docs/glosarios/letra-c.md):** Cada órgano o tipo de norma tiene su materia propia.
-- **[criterio de especialidad](../../docs/glosarios/letra-c.md):** Si dos normas chocan, prevalece la más específica sobre la general.
-- **[criterio de jerarquía](../../docs/glosarios/letra-c.md):** Si dos normas chocan, prevalece la de rango superior.
-- **[criterio jerárquico](../../docs/glosarios/letra-c.md):** Gana la norma de mayor rango.
-- **[criterio temporal](../../docs/glosarios/letra-c.md):** Gana la norma más reciente.
-- **[datos (modelo de Toulmin)](../../docs/glosarios/letra-d.md):** Los hechos de partida de un argumento.
-- **[deducción](../../docs/glosarios/letra-d.md):** La conclusión se sigue necesariamente de las premisas.
-- **[derogación orgánica](../../docs/glosarios/letra-d.md):** Una ley nueva regula por completo una materia y desplaza a la antigua.
-- **[descriptor de desempeño](../../docs/glosarios/letra-d.md):** La frase que describe cómo se ve un nivel de logro.
-- **[diferencia relevante](../../docs/glosarios/letra-d.md):** Un rasgo que impide aplicar la misma razón.
+- **[colisión de principios](../../docs/glosarios/letra-c.md):** Cuando dos principios chocan en un caso concreto.
+- **[contrato social](../../docs/glosarios/letra-c.md):** Un acuerdo, real o imaginado, que justifica la autoridad.
+- **[correlación](../../docs/glosarios/letra-c.md):** Dos cosas que varían juntas, sin que una cause la otra.
+- **[deber de obedecer el Derecho](../../docs/glosarios/letra-d.md):** La obligación moral o política de cumplir la ley por serlo.
+- **[derecho de resistencia](../../docs/glosarios/letra-d.md):** Oponerse a un poder que se considera ilegítimo.
+- **[Derecho natural](../../docs/glosarios/letra-d.md):** Principios de justicia que se consideran válidos aunque ninguna autoridad los haya dictado.
+- **[Derecho positivo](../../docs/glosarios/letra-d.md):** El Derecho puesto por autoridades o prácticas sociales.
+- **[Derecho vivo](../../docs/glosarios/letra-d.md):** Las reglas que de hecho ordenan la vida de los grupos.
+- **[desobediencia civil](../../docs/glosarios/letra-d.md):** Incumplir una ley públicamente y sin violencia para protestar contra su injusticia.
+- **[desuso](../../docs/glosarios/letra-d.md):** Cuando una norma se deja de cumplir o aplicar por mucho tiempo.
+- **[dignidad humana](../../docs/glosarios/letra-d.md):** El valor de cada persona, que impide tratarla solo como un medio.
+- **[discrecionalidad](../../docs/glosarios/letra-d.md):** Margen para elegir cuando las normas no imponen una sola solución.
 - **[disparador de actualización](../../docs/glosarios/letra-d.md):** Un suceso que obliga a volver a revisar lo concluido.
-- **[distinción](../../docs/glosarios/letra-d.md):** Separar casos para que dos textos no se contradigan.
-- **[elemento lógico](../../docs/glosarios/letra-e.md):** Interpretar una ley buscando su sentido razonable y coherente con su finalidad.
-- **[encadenamiento de argumentos](../../docs/glosarios/letra-e.md):** Una conclusión intermedia sirve de razón para otra.
-- **[enunciado](../../docs/glosarios/letra-e.md):** Una oración dicha por alguien en un contexto con cierto propósito.
-- **[enunciado condicional](../../docs/glosarios/letra-e.md):** Una frase del tipo «si pasa esto, entonces aquello».
-- **[enunciado normativo](../../docs/glosarios/letra-e.md):** El que dice que algo es obligatorio, prohibido o permitido.
+- **[dogmática jurídica](../../docs/glosarios/letra-d.md):** El estudio que ordena e interpreta las normas vigentes para resolver casos.
+- **[efecto de irradiación](../../docs/glosarios/letra-e.md):** La Constitución influye en cómo se lee todo el resto del Derecho.
+- **[eficacia jurídica](../../docs/glosarios/letra-e.md):** Que una norma o acto se cumpla o produzca efectos.
 - **[equidad](../../docs/glosarios/letra-e.md):** La justicia aplicada a las particularidades del caso concreto.
-- **[excepción a una regla](../../docs/glosarios/letra-e.md):** Un caso en que la regla general no se aplica o cambia su efecto.
-- **[extensión de un concepto](../../docs/glosarios/letra-e.md):** Los casos a los que un término se aplica.
-- **[facultativo](../../docs/glosarios/letra-f.md):** Se puede hacer y también omitir.
-- **[falacia](../../docs/glosarios/letra-f.md):** Razonamiento que parece bueno pero tiene un error que lo hace engañoso.
-- **[falacia ad hominem](../../docs/glosarios/letra-f.md):** Atacar a la persona que opina en vez de responder a lo que dice.
-- **[falacia del defensor](../../docs/glosarios/letra-f.md):** Descartar una coincidencia porque muchos comparten el rasgo.
+- **[escepticismo de las reglas](../../docs/glosarios/letra-e.md):** Dudar de que la regla determine la decisión del juez.
+- **[escepticismo de los hechos](../../docs/glosarios/letra-e.md):** Dudar de que se sepa cómo ocurrieron realmente los hechos.
+- **[escepticismo ético](../../docs/glosarios/letra-e.md):** La idea de que no se puede demostrar qué es justo.
+- **[estado de naturaleza](../../docs/glosarios/letra-e.md):** Imaginar cómo se viviría sin autoridad política.
+- **[estructura escalonada del orden jurídico](../../docs/glosarios/letra-e.md):** El Derecho ordenado en niveles donde cada uno regula cómo se crea el siguiente.
 - **[falacia del hombre de paja](../../docs/glosarios/letra-f.md):** Deformar la postura ajena para refutarla fácil.
-- **[falacia en el ámbito forense](../../docs/glosarios/letra-f.md):** Un error de razonamiento típico al discutir pruebas o normas.
-- **[falacia formal](../../docs/glosarios/letra-f.md):** Error en la forma del razonamiento que hace inválida la conclusión aunque las premisas parezcan ciertas.
-- **[falacia informal](../../docs/glosarios/letra-f.md):** Error de razonamiento que depende del contenido o del contexto, no de la forma.
-- **[fecha relevante](../../docs/glosarios/letra-f.md):** El momento cuyo Derecho gobierna el hecho analizado.
-- **[gravedad de un defecto](../../docs/glosarios/letra-g.md):** Cuánto afecta un error a la conclusión.
-- **[hallazgo](../../docs/glosarios/letra-h.md):** Un defecto identificado, ubicado y explicado.
+- **[falsa dicotomía](../../docs/glosarios/letra-f.md):** Presentar dos opciones como si fueran las únicas.
+- **[filosofía del Derecho](../../docs/glosarios/letra-f.md):** Rama que reflexiona sobre qué es el Derecho, qué lo hace justo y por qué obliga.
+- **[formalismo jurídico](../../docs/glosarios/letra-f.md):** La idea de que el juez solo aplica mecánicamente la ley.
+- **[fórmula de Radbruch](../../docs/glosarios/letra-f.md):** Una ley extremadamente injusta deja de valer como Derecho.
+- **[fuente doctrinal](../../docs/glosarios/letra-f.md):** Una obra que explica el Derecho, sin obligar.
+- **[fundamento](../../docs/glosarios/letra-f.md):** La razón que justifica algo, como un derecho o una decisión.
 - **[hecho acreditado](../../docs/glosarios/letra-h.md):** Un hecho que se da por probado.
-- **[historia fidedigna de la ley](../../docs/glosarios/letra-h.md):** Los antecedentes comprobables de cómo se aprobó una ley.
-- **[inconstitucionalidad](../../docs/glosarios/letra-i.md):** La contradicción de una norma con la Constitución, que un órgano competente puede declarar.
-- **[indicador de argumento](../../docs/glosarios/letra-i.md):** Una palabra que anuncia razón o conclusión, como «porque».
-- **[inexcusabilidad](../../docs/glosarios/letra-i.md):** El juez no puede dejar de resolver porque no hay ley.
-- **[inferencia](../../docs/glosarios/letra-i.md):** Pasar de unas afirmaciones a otra que se apoya en ellas.
+- **[hegemonía](../../docs/glosarios/letra-h.md):** Un dominio que funciona porque los dominados aceptan sus ideas.
+- **[ideología jurídica](../../docs/glosarios/letra-i.md):** Ideas que presentan una situación particular como natural o general.
+- **[imputación (en la teoría del Derecho)](../../docs/glosarios/letra-i.md):** El lazo que la norma pone entre una condición y su consecuencia.
+- **[indeterminación del Derecho](../../docs/glosarios/letra-i.md):** Que las normas admitan varias lecturas.
 - **[integración del Derecho](../../docs/glosarios/letra-i.md):** Llenar un vacío cuando no hay regla para un caso.
-- **[interpretación armonizadora](../../docs/glosarios/letra-i.md):** Leer dos normas de modo que se apliquen sin chocar.
-- **[interpretación extensiva](../../docs/glosarios/letra-i.md):** Dar a una palabra de la norma un sentido más amplio.
-- **[juicio de valor](../../docs/glosarios/letra-j.md):** Calificar algo como bueno, justo o grave.
-- **[justificación de una decisión](../../docs/glosarios/letra-j.md):** Las razones que hacen aceptable lo decidido.
-- **[justificación externa](../../docs/glosarios/letra-j.md):** Que cada premisa esté fundada.
-- **[justificación interna](../../docs/glosarios/letra-j.md):** Que la conclusión se siga de las premisas usadas.
-- **[justificación interna y externa](../../docs/glosarios/letra-j.md):** Una decisión debe ser lógica por dentro y tener premisas bien fundadas por fuera.
-- **[laguna](../../docs/glosarios/letra-l.md):** Falta de regla para un caso que debería tenerla.
-- **[laguna axiológica](../../docs/glosarios/letra-l.md):** Hay regla, pero parece injusta porque ignora algo importante.
-- **[laguna jurídica](../../docs/glosarios/letra-l.md):** Situación para la que ninguna regla da una respuesta directa.
-- **[laguna normativa](../../docs/glosarios/letra-l.md):** No existe ninguna norma que resuelva el caso.
-- **[lógica deóntica](../../docs/glosarios/letra-l.md):** El estudio lógico de lo obligatorio, prohibido y permitido.
-- **[lógica jurídica](../../docs/glosarios/letra-l.md):** Reglas del buen razonamiento aplicadas al Derecho.
-- **[norma complementaria](../../docs/glosarios/letra-n.md):** La que define un término o completa el efecto de otra.
-- **[obligatorio](../../docs/glosarios/letra-o.md):** Algo que se debe hacer.
-- **[operador deóntico](../../docs/glosarios/letra-o.md):** La palabra que marca si algo se debe, no se puede o se permite.
-- **[oración](../../docs/glosarios/letra-o.md):** Una secuencia de palabras con sentido completo en un idioma.
-- **[pendiente resbaladiza](../../docs/glosarios/letra-p.md):** Sostener sin pruebas que un paso llevará inevitablemente a una cadena de males.
-- **[permiso débil](../../docs/glosarios/letra-p.md):** No hay norma que prohíba.
-- **[permiso fuerte](../../docs/glosarios/letra-p.md):** Hay una norma que autoriza expresamente.
-- **[permitido](../../docs/glosarios/letra-p.md):** Algo que no está prohibido.
-- **[pertinencia](../../docs/glosarios/letra-p.md):** Que la razón tenga que ver con lo que se quiere concluir.
-- **[petición de principio](../../docs/glosarios/letra-p.md):** Dar por probado en la premisa lo mismo que se quiere demostrar.
+- **[iusnaturalismo](../../docs/glosarios/letra-i.md):** Idea de que existen principios de justicia anteriores a las leyes humanas, que las leyes no deberían contradecir.
+- **[iuspositivismo normativista](../../docs/glosarios/letra-i.md):** Teoría que entiende el Derecho como un sistema de normas válidas por su origen y no por su contenido moral.
+- **[juez Hércules](../../docs/glosarios/letra-j.md):** Un juez imaginario con tiempo y saber ilimitados.
+- **[juicio de idoneidad](../../docs/glosarios/letra-j.md):** Comprobar que la medida sirve para el fin buscado.
+- **[juicio de necesidad](../../docs/glosarios/letra-j.md):** Comprobar que no hay otro medio igual de eficaz y menos dañino.
+- **[justicia](../../docs/glosarios/letra-j.md):** Dar a cada uno lo que le corresponde; valor que se espera del Derecho.
+- **[justicia correctiva](../../docs/glosarios/letra-j.md):** Reparar el desequilibrio que un daño produce entre dos personas.
+- **[justicia distributiva](../../docs/glosarios/letra-j.md):** Cómo repartir bienes y cargas entre las personas.
+- **[justicia procedimental](../../docs/glosarios/letra-j.md):** Que el camino por el que se decide sea justo.
+- **[law in books y law in action](../../docs/glosarios/letra-l.md):** La diferencia entre lo que dice la ley y lo que pasa al aplicarla.
+- **[legalidad](../../docs/glosarios/letra-l.md):** Actuar conforme a la ley y solo cuando ella lo permite.
+- **[legitimidad](../../docs/glosarios/letra-l.md):** Las razones por las que se considera justificado que alguien mande y otros obedezcan.
+- **[mandato de optimización](../../docs/glosarios/letra-m.md):** Una exigencia que se puede cumplir en mayor o menor grado.
+- **[margen de configuración](../../docs/glosarios/letra-m.md):** El espacio en que varias soluciones son constitucionalmente válidas.
+- **[neoconstitucionalismo](../../docs/glosarios/letra-n.md):** Enfoque que da gran peso a la Constitución y sus principios en todas las áreas del Derecho.
+- **[norma fundamental](../../docs/glosarios/letra-n.md):** Idea de Kelsen de una norma básica que da validez a todo el sistema jurídico.
+- **[norma social](../../docs/glosarios/letra-n.md):** Una expectativa de conducta que el grupo sostiene con aprobación o reproche.
+- **[obediencia](../../docs/glosarios/letra-o.md):** Cumplir porque la norma lo manda.
+- **[objeción contramayoritaria](../../docs/glosarios/letra-o.md):** Que jueces no elegidos anulen lo que decidieron los representantes.
+- **[objeción de conciencia](../../docs/glosarios/letra-o.md):** Negarse a cumplir una norma por razones de conciencia, asumiendo las consecuencias.
+- **[paso del ser al deber ser](../../docs/glosarios/letra-p.md):** Sacar una obligación solo de una descripción de hechos.
+- **[pendiente de verificar](../../docs/glosarios/letra-p.md):** Un dato que no se pudo comprobar y se declara así.
+- **[pluralismo normativo](../../docs/glosarios/letra-p.md):** Varios órdenes de reglas conviven en un mismo lugar.
 - **[ponderación](../../docs/glosarios/letra-p.md):** Pesar dos derechos o valores que chocan para decidir cuál debe ceder más en el caso concreto.
+- **[posición original](../../docs/glosarios/letra-p.md):** Imaginar elegir las reglas sin saber qué lugar ocuparás.
+- **[positivación](../../docs/glosarios/letra-p.md):** Convertir una exigencia moral en Derecho escrito.
+- **[positivismo excluyente](../../docs/glosarios/letra-p.md):** La validez nunca depende de argumentos morales.
+- **[positivismo incluyente](../../docs/glosarios/letra-p.md):** La moral puede ser criterio de validez si el propio sistema lo dispone.
+- **[positivismo jurídico](../../docs/glosarios/letra-p.md):** Idea de que el Derecho es lo que las autoridades competentes dictan, sin importar si es justo.
 - **[potestad](../../docs/glosarios/letra-p.md):** Un poder reconocido por el Derecho para producir efectos sobre otros sin pedirles permiso.
-- **[premisa](../../docs/glosarios/letra-p.md):** Afirmación de la que parte un argumento para llegar a una conclusión.
-- **[premisa fáctica](../../docs/glosarios/letra-p.md):** Lo que se afirma que ocurrió.
-- **[premisa mayor](../../docs/glosarios/letra-p.md):** La regla general de la que parte el razonamiento jurídico.
-- **[premisa menor](../../docs/glosarios/letra-p.md):** La afirmación de que en el caso ocurrió el hecho de la regla.
-- **[premisa normativa](../../docs/glosarios/letra-p.md):** La regla de la que parte el razonamiento.
-- **[premisa tácita](../../docs/glosarios/letra-p.md):** Una idea que se usa sin decirla.
-- **[premisas convergentes y conjuntas](../../docs/glosarios/letra-p.md):** Razones que solo apoyan cuando van unidas.
-- **[premisas independientes](../../docs/glosarios/letra-p.md):** Razones que apoyan cada una por sí sola.
 - **[principio de caridad](../../docs/glosarios/letra-p.md):** Interpretar al otro en su versión más razonable antes de criticarlo.
-- **[principios generales](../../docs/glosarios/letra-p.md):** Ideas rectoras que se extraen del conjunto del Derecho.
-- **[prohibido](../../docs/glosarios/letra-p.md):** Algo que se debe omitir.
-- **[proposición](../../docs/glosarios/letra-p.md):** Lo que se afirma, y puede ser verdadero o falso.
-- **[proposición normativa](../../docs/glosarios/letra-p.md):** Una afirmación sobre lo que dice una norma.
-- **[razonamiento deductivo](../../docs/glosarios/letra-r.md):** Partir de una regla general para llegar a una conclusión sobre un caso particular.
-- **[razonamiento inductivo](../../docs/glosarios/letra-r.md):** Partir de casos particulares para sacar una regla general probable.
-- **[razonamiento motivado](../../docs/glosarios/letra-r.md):** Elegir las premisas según el resultado que se desea.
-- **[redundancia normativa](../../docs/glosarios/letra-r.md):** Dos normas dicen lo mismo para el mismo caso.
-- **[refutación](../../docs/glosarios/letra-r.md):** Mostrar con razones que un argumento es incorrecto.
+- **[principio jurídico](../../docs/glosarios/letra-p.md):** Mandato general y flexible que orienta cómo decidir, más amplio que una regla concreta.
+- **[punto de vista externo](../../docs/glosarios/letra-p.md):** Observar la conducta como un hecho repetido, sin adherir a la regla.
+- **[punto de vista interno](../../docs/glosarios/letra-p.md):** Mirar la regla como una razón para actuar y juzgar.
+- **[realismo jurídico](../../docs/glosarios/letra-r.md):** Corriente que dice que el Derecho es lo que los jueces y los tribunales realmente hacen.
+- **[recta razón](../../docs/glosarios/letra-r.md):** La razón que delibera correctamente sobre cómo actuar.
+- **[regla de adjudicación](../../docs/glosarios/letra-r.md):** La que dice quién decide si se infringió una regla y cómo.
+- **[regla de cambio](../../docs/glosarios/letra-r.md):** La que permite crear, modificar y derogar reglas.
+- **[regla de reconocimiento](../../docs/glosarios/letra-r.md):** Regla que usan los jueces y funcionarios para identificar qué normas son parte del Derecho.
 - **[regla (norma)](../../docs/glosarios/letra-r.md):** Norma que se cumple o no se cumple, de forma todo o nada.
-- **[réplica y dúplica](../../docs/glosarios/letra-r.md):** La respuesta a la contestación y la respuesta a esa respuesta.
-- **[respaldo (modelo de Toulmin)](../../docs/glosarios/letra-r.md):** Lo que sostiene la garantía de un argumento.
-- **[retroalimentación](../../docs/glosarios/letra-r.md):** Información sobre qué mejorar y cómo.
-- **[revisión adversarial](../../docs/glosarios/letra-r.md):** Leer un texto buscando activamente en qué puede estar equivocado.
-- **[semejanza relevante](../../docs/glosarios/letra-s.md):** Un rasgo compartido que importa para la razón de la regla.
-- **[sesgo de confirmación](../../docs/glosarios/letra-s.md):** Tendencia a buscar solo datos que apoyan lo que ya se cree.
-- **[silogismo jurídico](../../docs/glosarios/letra-s.md):** Razonamiento en que la regla general y los hechos del caso llevan a una conclusión.
-- **[solidez de un argumento](../../docs/glosarios/letra-s.md):** Un argumento bien construido y además con premisas verdaderas.
-- **[subsunción](../../docs/glosarios/letra-s.md):** Comprobar que un hecho real encaja dentro de lo que describe la regla.
-- **[supuesto de hecho](../../docs/glosarios/letra-s.md):** La situación que la regla describe y que, si ocurre en la vida real, hace que la regla se aplique.
-- **[supuesto implícito](../../docs/glosarios/letra-s.md):** Una idea que se da por sentada para que el razonamiento funcione.
-- **[tenor literal](../../docs/glosarios/letra-t.md):** Lo que dicen las palabras de un texto.
-- **[término (lógica)](../../docs/glosarios/letra-t.md):** La palabra o expresión que nombra una clase o cosa.
-- **[término medio](../../docs/glosarios/letra-t.md):** El concepto que une las dos premisas de un silogismo.
+- **[regla primaria](../../docs/glosarios/letra-r.md):** La que manda o prohíbe conductas.
+- **[regla secundaria](../../docs/glosarios/letra-r.md):** Reglas sobre las reglas: cómo se reconocen, cambian y aplican.
+- **[regla social](../../docs/glosarios/letra-r.md):** Una pauta que la gente usa para exigir y criticar.
+- **[relativismo cultural](../../docs/glosarios/letra-r.md):** Los valores dependen de cada cultura.
+- **[sanción](../../docs/glosarios/letra-s.md):** La consecuencia prevista para quien incumple una norma, como una multa o una nulidad.
+- **[ser y deber ser](../../docs/glosarios/letra-s.md):** El plano de los hechos frente al plano de lo que debe hacerse.
+- **[severidad de un hallazgo](../../docs/glosarios/letra-s.md):** Cuán grave es el daño que causa un error.
+- **[sistema normativo dinámico](../../docs/glosarios/letra-s.md):** La validez depende de cómo se creó la norma.
+- **[sistema normativo estático](../../docs/glosarios/letra-s.md):** La validez se deduce del contenido de otra norma.
+- **[soberano (teoría del Derecho)](../../docs/glosarios/letra-s.md):** Quien es obedecido habitualmente y no obedece a nadie más.
+- **[sobrecorrección](../../docs/glosarios/letra-s.md):** Al corregir, afirmar lo contrario sin tener mejor respaldo.
+- **[sociología del Derecho](../../docs/glosarios/letra-s.md):** Estudia cómo funciona el Derecho dentro de la sociedad.
+- **[teoría de la voluntad de los derechos](../../docs/glosarios/letra-t.md):** Un derecho da a su titular control sobre el deber ajeno.
+- **[teoría del interés de los derechos](../../docs/glosarios/letra-t.md):** Un derecho protege un interés tan importante que impone deberes a otros.
+- **[teoría predictiva del Derecho](../../docs/glosarios/letra-t.md):** Entender el Derecho como lo que probablemente decidirán los tribunales.
+- **[teoría pura del Derecho](../../docs/glosarios/letra-t.md):** Estudiar el Derecho sin mezclar moral, política ni sociología.
+- **[tesis de la separación](../../docs/glosarios/letra-t.md):** Que algo sea Derecho no asegura que sea moralmente correcto.
+- **[tesis de las fuentes sociales](../../docs/glosarios/letra-t.md):** Que algo sea Derecho depende de hechos sociales, como quién lo dictó.
+- **[textura abierta](../../docs/glosarios/letra-t.md):** Toda regla tiene zonas dudosas donde su aplicación no es obvia.
 - **[trazabilidad](../../docs/glosarios/letra-t.md):** Poder reconstruir de dónde salió cada afirmación.
+- **[universalismo](../../docs/glosarios/letra-u.md):** Los derechos valen para todas las personas en todas partes.
+- **[utilitarismo](../../docs/glosarios/letra-u.md):** Lo justo es lo que produce el mayor bienestar total.
+- **[validez de la norma](../../docs/glosarios/letra-v.md):** Que la norma fue creada por quien podía y por el procedimiento correcto.
 - **[validez jurídica](../../docs/glosarios/letra-v.md):** Que una norma o acto fue hecho por quien podía, como debía y sin contradecir normas superiores.
 - **[versión de una norma](../../docs/glosarios/letra-v.md):** El texto de una norma tal como regía en cierto período.
+- **[vía de impugnación](../../docs/glosarios/letra-v.md):** El camino institucional para discutir una decisión.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 04-14. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 04-15, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 04-13. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 04-14, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Fundamentos](../../rutas/fundamentos.md)
-- [Litigación](../../rutas/litigacion.md)
 - [Académico](../../rutas/academico.md)
-- [Comunicación y persuasión jurídica](../../rutas/comunicacion-persuasion.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

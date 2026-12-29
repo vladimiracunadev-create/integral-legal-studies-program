@@ -1,83 +1,84 @@
 {
- "de_que_trata": "Este módulo trata del idioma del Derecho. Un contrato, una sentencia o una ley son textos, y los textos jurídicos tienen sus propias reglas de precisión: palabras que significan algo distinto de lo que dicen en la calle, frases largas con muchas condiciones y expresiones en latín que se heredaron y siguen en uso. Aprender ese lenguaje es el primer paso para leer y escribir con seguridad.\n\nEl módulo explica las características del lenguaje jurídico, sus defectos más comunes y cómo escribir con claridad sin perder rigor. Revisa las definiciones legales y los términos técnicos, y la diferencia entre el sentido natural de una palabra y su sentido técnico. Después dedica un tramo amplio a los brocardos y a las expresiones latinas de uso corriente, tanto las generales como las propias del Derecho civil.\n\nTermina con una introducción al inglés jurídico, útil para leer contratos internacionales y fuentes comparadas. El objetivo no es memorizar frases de adorno, sino entender su sentido, saber cuándo usarlas y cuándo es mejor una expresión simple. Le sirve a quien se enfrenta a textos jurídicos con miedo a no entenderlos o a escribir de forma confusa.",
- "por_que_aqui": "Se coloca después de Introducción al Derecho porque se apoya en sus conceptos y en la idea de que la norma se expresa en un texto. Todavía no hay materias específicas, y por eso es buen momento para detenerse en el lenguaje.\n\nEs la base de varios módulos siguientes. Lectura jurídica, memoria y estudio asume que ya sabes qué es un término técnico; Investigación jurídica, doctrina y citación requiere precisión al nombrar y definir; y toda la práctica profesional, desde redactar un escrito hasta un contrato, depende de escribir con exactitud. Por eso se ubica en el bloque de fundamentos y no más adelante.",
- "antes_de_empezar": "No necesitas saber latín ni inglés avanzado. Basta con leer en español con atención y estar dispuesto a consultar un diccionario jurídico. Ten a mano el diccionario de la lengua española y un glosario de términos legales de una fuente confiable.\n\nCuida el hábito de no «traducir» una expresión latina por lo que crees que significa: comprueba su sentido y su uso real. Evita llenar tus textos de latinismos para impresionar; la meta es la claridad. Cuando una clase cite una definición legal, el texto exacto se consulta en la fuente oficial con fecha de consulta.",
+ "de_que_trata": "Este módulo enseña a razonar con orden. Quien razona bien en Derecho no solo conoce normas: sabe construir un argumento que se sostenga y detectar uno que no. El módulo parte de lo más pequeño, qué es una proposición, un término y un enunciado normativo, y de la diferencia entre decir cómo son las cosas y decir cómo deben ser.\n\nLuego presenta la herramienta central de la aplicación del Derecho: el silogismo jurídico y la subsunción, es decir, comprobar que un hecho concreto cabe en el supuesto de una norma. Con eso se abordan los choques entre normas (antinomias) y los criterios con que se resuelven, y se revisan los argumentos habituales del discurso jurídico: de autoridad, sistemático, teleológico y otros.\n\nLa segunda parte se dedica a la estructura de un argumento (premisas, conclusión, apoyo) y a las falacias propias del discurso jurídico y forense, esos errores que suenan convincentes pero no prueban nada. El módulo termina con un problema real de la práctica: cómo argumentar cuando la ley calla. Sirve a quien estudia Derecho y a quien debe analizar o redactar un argumento, porque convierte la intuición en método.",
+ "por_que_aqui": "Se ubica tras la Introducción al Derecho, de la que toma la idea de norma, supuesto de hecho y consecuencia, y la de interpretación. También se beneficia de lo visto en Filosofía y teoría del Derecho, pero no lo exige para empezar.\n\nPrepara de forma directa los módulos de Lenguaje jurídico, de Investigación jurídica y, más adelante, todas las áreas procesales y de práctica, donde se redactan escritos y se sostienen alegatos. Está antes de las materias sustantivas porque razonar bien es una destreza transversal: se aplica igual en civil, penal o administrativo, y conviene adquirirla antes de que los casos se vuelvan complejos.",
+ "antes_de_empezar": "No se necesita matemática ni lógica formal previa. Se necesita paciencia para descomponer frases en partes y escribir cada paso en lugar de saltar a la conclusión. Practica con textos que no son jurídicos: una nota de opinión, una publicidad, una discusión cotidiana. Es más fácil detectar una falacia ajena que la propia.\n\nUn hábito útil: cada vez que leas un argumento, subraya la conclusión y pregunta «¿qué premisas la sostienen y son verdaderas?». Ten presente que una conclusión puede ser cierta con un mal argumento, y que un argumento correcto puede partir de premisas falsas. Las citas de normas o fallos usadas como ejemplo se verifican en fuente oficial al desarrollar cada clase.",
  "conceptos_clave": [
   {
-   "titulo": "Término técnico",
-   "texto": "Es una palabra con un significado preciso dentro del Derecho, a veces distinto del uso común. Por ejemplo, «dominio» no es lo mismo que «tener algo en la mano»: es el derecho de propiedad. Usar el término correcto evita malentendidos."
+   "titulo": "Silogismo jurídico y subsunción",
+   "texto": "Es el razonamiento básico de aplicación: la norma general es la premisa mayor, el hecho concreto la menor y la consecuencia la conclusión. Ejemplo FICTICIO: «quien estaciona en zona prohibida paga multa; Ana estacionó allí; Ana paga multa». La clave está en comprobar que el hecho realmente cabe en el supuesto."
   },
   {
-   "titulo": "Definición legal",
-   "texto": "Es la explicación que la propia ley da de una palabra para que se entienda igual en todo el texto. Piensa en el glosario al inicio de un manual FICTICIO: dentro de ese manual, la palabra significa lo que él dice."
+   "titulo": "Antinomia",
+   "texto": "Aparece cuando dos normas ordenan cosas incompatibles para el mismo caso. Se resuelve con criterios como jerarquía, especialidad y temporalidad. Como dos carteles contradictorios en la misma puerta: hay que decidir cuál manda."
   },
   {
-   "titulo": "Brocardo",
-   "texto": "Es una máxima breve, muchas veces en latín, que resume un principio. Sirve como atajo mental, pero nunca reemplaza el análisis de la norma aplicable."
+   "titulo": "Estructura de un argumento",
+   "texto": "Un argumento tiene premisas, una conclusión y a veces un respaldo o una objeción anticipada. Separar cada pieza permite revisarlas una por una y ver dónde falla."
   },
   {
-   "titulo": "Claridad y precisión",
-   "texto": "Escribir bien en Derecho es decir exactamente lo necesario, con frases bien ordenadas, sin ambigüedad. Una coma mal puesta puede cambiar un derecho."
+   "titulo": "Falacia",
+   "texto": "Es un razonamiento que parece válido pero no lo es. Por ejemplo, atacar a la persona en vez de su argumento, o decir que algo es cierto porque «siempre se ha hecho así». En el foro abundan porque persuaden aunque no prueben."
   },
   {
-   "titulo": "Inglés jurídico",
-   "texto": "Es el vocabulario inglés usado en contratos y documentos internacionales. Conviene saber que algunas palabras no tienen equivalente exacto en español porque nacen de otro sistema jurídico."
+   "titulo": "Argumentar ante una laguna",
+   "texto": "Cuando no hay norma expresa, se justifica una solución con analogía, principios generales o el sentido del sistema. Lo importante es explicar por qué ese camino es legítimo y no arbitrario."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Usar latinismos para sonar más serio",
-   "correccion": "El latín debe aclarar, no adornar. Si una frase simple dice lo mismo, prefiérela."
+   "error": "Confundir verdad con validez",
+   "correccion": "Un argumento es válido si la conclusión se sigue de las premisas; que las premisas sean verdaderas es otra revisión."
   },
   {
-   "error": "Dar a una palabra su sentido de la calle",
-   "correccion": "Muchos términos tienen sentido técnico. Verifica en la definición legal o en el diccionario especializado."
+   "error": "Aplicar el silogismo sin revisar el hecho",
+   "correccion": "La subsunción exige probar que el hecho existió y encaja en el supuesto. Sin eso, la conclusión queda en el aire."
   },
   {
-   "error": "Memorizar brocardos como si fueran leyes",
-   "correccion": "Son orientaciones. La solución de un caso se justifica con la norma vigente, no con una máxima."
+   "error": "Resolver una antinomia por gusto",
+   "correccion": "Hay criterios ordenados: jerarquía, especialidad y temporalidad. Elegir sin explicar el criterio es arbitrario."
   },
   {
-   "error": "Redactar frases larguísimas",
-   "correccion": "Dividir en frases cortas, con sujeto y verbo claros, no resta seriedad y evita ambigüedades."
+   "error": "Creer que el argumento de autoridad siempre es falaz",
+   "correccion": "Invocar una fuente respetable es válido si es pertinente y verificable. Es falaz cuando reemplaza las razones."
   },
   {
-   "error": "Traducir palabra por palabra del inglés",
-   "correccion": "Algunos términos nacen de otro sistema y no tienen equivalente exacto. Se explica el concepto y luego se elige la mejor traducción."
+   "error": "Atacar a la persona en vez de la tesis",
+   "correccion": "Desacreditar a quien argumenta no refuta su argumento. Hay que responder a las razones."
   },
   {
-   "error": "Citar una definición sin revisar la fuente",
-   "correccion": "Una definición legal puede cambiar. Se consulta el texto actualizado y se anota la fecha."
+   "error": "Usar la analogía sin límite",
+   "correccion": "No toda materia la admite; en algunas ramas está restringida. Antes hay que comprobar que procede."
   }
  ],
  "al_terminar": [
-  "Reconocerás las características del lenguaje jurídico y sus vicios más comunes.",
-  "Distinguirás el sentido técnico del sentido natural de una palabra.",
-  "Usarás una definición legal citando bien su fuente.",
-  "Explicarás el sentido de los brocardos y expresiones latinas de uso corriente.",
-  "Reescribirás un párrafo confuso en un texto claro y preciso.",
-  "Leerás términos básicos de inglés jurídico en un documento sencillo."
+  "Distinguirás enunciados descriptivos de normativos y los reconocerás en una norma.",
+  "Armarás un silogismo jurídico completo a partir de un caso ficticio.",
+  "Resolverás una antinomia aplicando el criterio adecuado y justificándolo.",
+  "Reconocerás argumentos de autoridad, sistemático y teleológico en un texto.",
+  "Descompondrás un argumento en premisas y conclusión y evaluarás cada una.",
+  "Detectarás las falacias forenses más habituales y propondrás cómo responderlas.",
+  "Construirás un argumento razonado ante una laguna."
  ],
- "como_estudiar": "Divide el estudio en tres sesiones: lenguaje y definiciones, latín, e inglés. En la primera, toma un párrafo FICTICIO enredado y reescríbelo en frases cortas; compáralo con una versión de un compañero. En la segunda, arma tarjetas con cada expresión latina, su sentido y un ejemplo propio, y repásalas con espaciado de días. En la tercera, lee un contrato sencillo FICTICIO en inglés y subraya los términos que no tienen equivalente exacto.\n\nUsa el laboratorio para ejercicios de reemplazo (frase confusa a frase clara) y la evaluación de cierre para comprobar que explicas con tus palabras los términos y latinismos. Para definiciones oficiales, consulta la Biblioteca del Congreso y el Poder Judicial y anota la fecha de consulta.",
+ "como_estudiar": "Sigue el orden de las clases, que va de lo pequeño a lo complejo. Después de cada clase escribe tres ejemplos propios: uno jurídico FICTICIO, uno cotidiano y uno tomado de una columna de opinión.\n\nReserva una sesión completa para falacias: lleva un cuaderno de «falacias vistas» con la frase original, el tipo de falacia y una respuesta correcta. En el laboratorio practica el análisis de argumentos breves, marcando premisas y conclusión; en la evaluación de cierre comprueba que puedes explicar sin apuntes el silogismo, las antinomias y el protocolo ante una laguna. Si un ejemplo menciona una norma real, consúltala en la Biblioteca del Congreso y anota la fecha.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
-   "descripcion": "Definiciones legales y texto oficial de las normas.",
+   "descripcion": "Texto oficial de normas para comprobar supuestos y consecuencias.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Uso del lenguaje jurídico en resoluciones y comunicados judiciales.",
+   "descripcion": "Sentencias y decisiones como ejemplo de razonamiento aplicado.",
    "url": "https://www.pjud.cl"
   },
   {
    "nombre": "Tribunal Constitucional de Chile",
-   "descripcion": "Sentencias que permiten observar cómo se redacta y se razona en una decisión de alto nivel.",
+   "descripcion": "Razonamiento sobre antinomias y supremacía de la Constitución.",
    "url": "https://www.tcchile.cl"
   },
   {
    "nombre": "Senado de la República",
-   "descripcion": "Informes y debates legislativos, útiles para observar el lenguaje con que se redactan las leyes.",
+   "descripcion": "Información del proceso legislativo y sus fundamentos.",
    "url": "https://www.senado.cl"
   }
  ]

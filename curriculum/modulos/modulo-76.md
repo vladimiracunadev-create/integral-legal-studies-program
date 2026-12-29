@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 76 · Profesiones jurídicas y auxiliares de la justicia
+# Módulo 76 · Teoría y estrategia de la prueba
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,170 +16,179 @@
 
 ![Módulo 76](../../assets/modulos/modulo-76.svg)
 
-**Bloque H · Práctica profesional** · 25 clases (22 de contenido y 3 de cierre) · Clases 76-01–76-25 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 28 clases (25 de contenido y 3 de cierre) · Clases 76-01–76-28 · Jurisdicción principal: Chile
 
 [← Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 77 →](modulo-77.md)
 
 ## 🎯 Objetivo
 
-conocer las profesiones jurídicas y los auxiliares que participan en el sistema de justicia chileno.
+comprender cómo se acredita un hecho y diseñar la estrategia probatoria de un caso.
 
 ## 📖 De qué trata
 
-Presenta a las personas y los cargos que forman el sistema de justicia: abogados, jueces, fiscales, defensores, notarios, auxiliares y peritos. Explica cómo se llega a cada cargo, qué funciones tienen, cuáles son sus responsabilidades y cómo se controlan.
+Estudia cómo se demuestra un hecho ante un tribunal: qué se prueba, quién debe probar, cómo se valora la prueba y qué tipos hay. Incluye prueba ilícita, cadena de custodia, prueba electrónica, sesgos y estrategias probatorias.
 
-Este módulo presenta a las personas y las instituciones que hacen funcionar la justicia. Parte por la abogacía: cómo se accede al título y a la habilitación, qué papel cumple el Colegio de Abogados y qué carreras puede seguir un abogado. Luego presenta a quienes deciden y acusan: jueces y su carrera judicial, fiscales y Ministerio Público, y a quienes defienden y dan asistencia: Defensoría Penal Pública, corporaciones de asistencia judicial, pro bono y acceso a la justicia.
+Este módulo explica qué es la prueba, para qué sirve y cómo se maneja bien. Empieza por el concepto y la función de la prueba, el objeto de la prueba y los hechos controvertidos, la carga de la prueba y su distribución. Luego explica cómo valoran los jueces: prueba legal, libre y sana crítica, y qué estándares de prueba se exigen en materia civil y penal.
 
-Se estudian después los auxiliares de la administración de justicia: notarios, conservadores, archiveros judiciales, receptores, procuradores del número, relatores, peritos, mediadores y árbitros. Cada figura se explica con su función, sus límites y sus responsabilidades. Se incluye una mirada a las Cortes de Apelaciones y a la Corte Suprema, y a la gestión de fiscalías, defensorías y organismos públicos.
+Se recorren los medios de prueba uno a uno: presunciones e indicios, documentos públicos y privados, testigos y psicología del testimonio, confesión y declaración de parte, peritos y valoración de informes técnicos, inspección personal del tribunal y otros medios. Aparecen luego los límites: prueba ilícita y su exclusión, cadena de custodia, prueba electrónica y su incorporación. Una parte del módulo entra en el terreno del razonamiento: sesgos cognitivos, errores de valoración y construcción de una estrategia probatoria desde la teoría del caso.
 
-La parte final combina el mapa con preguntas de fondo: cómo responden jueces, fiscales y auxiliares por su actuación, cómo se fiscaliza y se rinde cuentas, cómo se nombran, califican y remueven, cómo se ejerce la abogacía fuera de Chile y cómo se comparan los sistemas de ingreso a cargos. Quien lo termina puede explicar quién hace qué en un juicio y a quién acudir ante un problema, y planear su propia trayectoria profesional.
+La parte práctica incluye consulta con peritos, revisión crítica de informes, declaraciones escritas, exhibición de documentos, preservación de evidencia, impugnación de pruebas, gestión de evidencia física y electrónica, líneas de tiempo, mapas de actores, careos y reconstitución de hechos. El resultado es un modo ordenado de pensar un caso a partir de lo que se puede probar.
 
 ![Recorrido de las clases del módulo 76](../../assets/modulos/modulo-76-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo viene después de la oratoria y de la prueba, que mostraron qué hace el abogado en la audiencia, y antes de la ética y la gestión del estudio. Da el mapa de actores que dichos módulos suponen: la ética se refiere a deberes de abogados, jueces y auxiliares, y la gestión del estudio necesita saber con quién se interactúa.
+Este módulo sigue a la oratoria porque lo que se dice en audiencia se apoya en la prueba. Viene antes de la ética, la gestión y las clínicas, que usan la prueba como material de trabajo. Es una pieza central del bloque de práctica profesional.
 
-Da por sabidas las nociones básicas de organización del Estado y del Poder Judicial, vistas en el bloque de derecho público, y de proceso civil y penal. No exige conocimientos de gestión pública.
+Da por sabidas las nociones de proceso civil y penal, de derechos fundamentales y de debido proceso. Retoma, en clave práctica, lo visto sobre prueba en los módulos procesales y en el de derecho penal. No exige conocimientos científicos; el módulo explica qué debe preguntar un abogado a un perito.
 
-Habilita los módulos de administración de tribunales y de LegalTech, que describen cómo funciona el tribunal por dentro y cómo cambia con la tecnología, y los módulos de sociología jurídica y de casos históricos, que analizan a las profesiones y al sistema con mirada crítica. Conocer los roles evita errores prácticos, como dirigir un escrito a la persona equivocada.
+Habilita el módulo de estadística y razonamiento cuantitativo, donde la prueba científica y las probabilidades se estudian con detalle, y el de LegalTech, donde se analiza la evidencia digital y los deepfakes. También sostiene el módulo de casos históricos y errores judiciales, que muestra qué ocurre cuando la prueba se maneja mal.
 
 ## 🧰 Antes de empezar
 
-Basta con haber seguido un proceso, aunque sea de manera simulada, y conocer la diferencia entre tribunal, fiscalía y defensoría. No hace falta memorizar leyes orgánicas; se explican las funciones por su nombre y se remite a la fuente oficial para los requisitos exactos.
+Conviene recordar qué diferencia hay entre un hecho y una opinión, y entre un documento público y uno privado. No hace falta saber ciencia forense: el módulo enseña a leer un informe pericial con preguntas simples.
 
-Hábitos propios: al estudiar un cargo, responde cinco preguntas: quién lo nombra, qué hace, qué no puede hacer, cómo responde por sus actos y quién lo fiscaliza. Dibuja el cuadro de una página para cada figura.
+Hábitos propios: ante cada caso, escribe tres listas, hechos que se alegan, hechos que se pueden probar y medios con que se probarán. Revisa siempre quién tiene la carga de probar cada hecho. Y desconfía de las certezas: busca qué evidencia contradice tu hipótesis.
 
-Los requisitos de acceso, plazos de carrera, calificaciones y causales de remoción cambian con las reformas; se verifican en la fuente oficial al desarrollar la clase. Nada se cita de memoria.
+Si usas IA para ordenar una cronología, verifica cada fecha contra el documento original. La IA no es fuente de prueba. Todos los casos son FICTICIOS y sin datos personales.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-76-01"></a>
-- **76-01 · La abogacía: acceso, título y habilitación** — Explica cómo se obtiene el título de abogado y qué requisitos se exigen para ejercer.  
-  <sub>[← 75-28](modulo-75.md#clase-75-28) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-02 →](#clase-76-02)</sub>
+- **76-01 · Concepto y función de la prueba en el proceso** — Explica para qué sirve la prueba y cómo se relaciona con la decisión del juez.  
+  <sub>[← 75-23](modulo-75.md#clase-75-23) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-02 →](#clase-76-02)</sub>
 <a id="clase-76-02"></a>
-- **76-02 · Colegiatura y Colegio de Abogados en Chile** — Describe qué son los colegios profesionales y qué rol cumplen en Chile.  
+- **76-02 · Objeto de la prueba y hechos controvertidos** — Enseña a distinguir los hechos que importan al caso de los que no, y los que están en discusión.  
   <sub>[← 76-01](#clase-76-01) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-03 →](#clase-76-03)</sub>
 <a id="clase-76-03"></a>
-- **76-03 · Jueces y carrera judicial** — Presenta cómo se organiza la carrera de los jueces y las instancias de gobierno judicial.  
+- **76-03 · Carga de la prueba y su distribución** — Explica quién debe probar cada hecho en un juicio y qué ocurre con el resultado si esa parte no logra hacerlo.  
   <sub>[← 76-02](#clase-76-02) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-04 →](#clase-76-04)</sub>
 <a id="clase-76-04"></a>
-- **76-04 · Fiscales y Ministerio Público** — Explica la función de los fiscales y cómo se organiza el Ministerio Público.  
+- **76-04 · Sistemas de valoración: prueba legal, libre y sana crítica** — Compara los modos de valorar la prueba y qué libertad tiene el juez en cada uno.  
   <sub>[← 76-03](#clase-76-03) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-05 →](#clase-76-05)</sub>
 <a id="clase-76-05"></a>
-- **76-05 · Defensoría Penal Pública y asistencia jurídica gratuita** — Describe cómo se garantiza el derecho a la defensa y qué asistencia jurídica gratuita existe.  
+- **76-05 · Estándares de prueba en materia civil y penal** — Explica cuánta certeza se necesita para decidir en distintas materias.  
   <sub>[← 76-04](#clase-76-04) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-06 →](#clase-76-06)</sub>
 <a id="clase-76-06"></a>
-- **76-06 · Corporaciones de asistencia judicial, pro bono y acceso a la justicia** — Presenta los servicios de asistencia jurídica, el trabajo gratuito y cómo se facilita el acceso a la justicia.  
+- **76-06 · Presunciones, indicios y prueba indirecta** — Presenta cómo se razona a partir de hechos conocidos para concluir otros no probados directamente.  
   <sub>[← 76-05](#clase-76-05) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-07 →](#clase-76-07)</sub>
 <a id="clase-76-07"></a>
-- **76-07 · Notarios, conservadores y archiveros judiciales** — Explica qué hacen estos funcionarios y cómo se relacionan con el público.  
+- **76-07 · Prueba documental e instrumentos públicos y privados** — Explica el valor de los documentos y qué diferencia hay entre los públicos y los privados.  
   <sub>[← 76-06](#clase-76-06) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-08 →](#clase-76-08)</sub>
 <a id="clase-76-08"></a>
-- **76-08 · Receptores judiciales y funcionarios de tribunales** — Describe las funciones de estos auxiliares en la práctica de los tribunales.  
+- **76-08 · Prueba testimonial y psicología del testimonio** — Presenta cómo se prueba con testigos y qué dicen los estudios sobre la memoria y su fiabilidad.  
   <sub>[← 76-07](#clase-76-07) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-09 →](#clase-76-09)</sub>
 <a id="clase-76-09"></a>
-- **76-09 · Procuradores del número y relatores** — Explica el papel de estos cargos de apoyo a los tribunales superiores.  
+- **76-09 · Confesión y declaración de parte** — Explica el valor de las declaraciones de las partes y sus límites.  
   <sub>[← 76-08](#clase-76-08) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-10 →](#clase-76-10)</sub>
 <a id="clase-76-10"></a>
-- **76-10 · Peritos, mediadores y árbitros** — Describe cómo se designan y qué funciones cumplen peritos, mediadores y árbitros.  
+- **76-10 · Prueba pericial y valoración de informes técnicos** — Enseña qué es un informe pericial y cómo se evalúa su calidad y su método.  
   <sub>[← 76-09](#clase-76-09) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-11 →](#clase-76-11)</sub>
 <a id="clase-76-11"></a>
-- **76-11 · Abogados internos, asesores y otras carreras jurídicas** — Presenta otros caminos profesionales del abogado, como el trabajo en empresas o asesorías.  
+- **76-11 · Inspección personal del tribunal y otros medios** — Describe cuándo el tribunal puede observar directamente y otros medios de prueba.  
   <sub>[← 76-10](#clase-76-10) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-12 →](#clase-76-12)</sub>
 <a id="clase-76-12"></a>
-- **76-12 · Enseñanza del Derecho y formación jurídica continua** — Explica cómo se forma una persona en Derecho y cómo continúa su capacitación.  
+- **76-12 · Prueba ilícita y exclusión de prueba** — Explica cuándo una prueba obtenida con infracción de derechos puede excluirse y por qué.  
   <sub>[← 76-11](#clase-76-11) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-13 →](#clase-76-13)</sub>
 <a id="clase-76-13"></a>
-- **76-13 · Organización y funcionamiento de las Cortes de Apelaciones y de la Corte Suprema** — Describe cómo están organizadas las cortes superiores y cómo se distribuyen las causas.  
+- **76-13 · Cadena de custodia y conservación de la evidencia** — Enseña cómo se documenta el recorrido de una evidencia para asegurar su integridad.  
   <sub>[← 76-12](#clase-76-12) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-14 →](#clase-76-14)</sub>
 <a id="clase-76-14"></a>
-- **76-14 · Organización y gestión de fiscalías, defensorías y organismos públicos jurídicos** — Explica cómo se gestionan los organismos que persiguen, defienden y asesoran en el Estado.  
+- **76-14 · Prueba electrónica y su incorporación al proceso** — Explica cómo se presentan correos, mensajes y otros datos digitales y qué problemas de autenticidad pueden surgir.  
   <sub>[← 76-13](#clase-76-13) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-15 →](#clase-76-15)</sub>
 <a id="clase-76-15"></a>
-- **76-15 · Mapa de los actores del sistema de justicia: funciones y límites** — Ofrece un mapa de quién hace qué en el sistema de justicia y dónde terminan sus facultades.  
+- **76-15 · Sesgos cognitivos y errores en la valoración de la prueba** — Presenta los errores de pensamiento que afectan a quien valora la prueba y cómo reducirlos.  
   <sub>[← 76-14](#clase-76-14) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-16 →](#clase-76-16)</sub>
 <a id="clase-76-16"></a>
-- **76-16 · Responsabilidad civil y penal de jueces y fiscales por el ejercicio de su función** — Explica cuándo y cómo responden jueces y fiscales por faltas o delitos en el ejercicio de su cargo. Se verifican las normas en las fuentes oficiales.  
+- **76-16 · Diseño de una estrategia probatoria a partir de la teoría del caso** — Enseña a seleccionar las pruebas según la historia que se quiere demostrar.  
   <sub>[← 76-15](#clase-76-15) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-17 →](#clase-76-17)</sub>
 <a id="clase-76-17"></a>
-- **76-17 · Responsabilidad de peritos, receptores, notarios y otros auxiliares de la justicia** — Describe las reglas de responsabilidad de otros auxiliares y peritos.  
+- **76-17 · Consulta con peritos: selección, encargo, comunicaciones y límites** — Describe cómo elegir y encargar el trabajo a un perito y qué comunicaciones son adecuadas.  
   <sub>[← 76-16](#clase-76-16) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-18 →](#clase-76-18)</sub>
 <a id="clase-76-18"></a>
-- **76-18 · Fiscalización y rendición de cuentas del sistema de justicia: visitas judiciales y control disciplinario y externo** — Explica cómo se controla el actuar de la justicia y cómo se rinde cuentas a la ciudadanía.  
+- **76-18 · Revisión crítica de informes periciales y de evidencia forense** — Enseña a leer críticamente un informe pericial y a detectar sus debilidades.  
   <sub>[← 76-17](#clase-76-17) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-19 →](#clase-76-19)</sub>
 <a id="clase-76-19"></a>
-- **76-19 · Ejercicio transfronterizo de la abogacía: habilitación y admisión de abogados extranjeros** — Describe qué se requiere para que un abogado extranjero ejerza en Chile y cómo ocurre lo inverso en otros países.  
+- **76-19 · Declaraciones juradas y declaraciones escritas como material probatorio** — Explica cuándo y cómo se usan declaraciones escritas o juradas como prueba y cuáles son sus límites.  
   <sub>[← 76-18](#clase-76-18) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-20 →](#clase-76-20)</sub>
 <a id="clase-76-20"></a>
-- **76-20 · Nombramiento, calificación y remoción de jueces y fiscales** — Explica cómo se designan y evalúan los jueces y fiscales y cuándo pueden ser removidos.  
+- **76-20 · Exhibición de documentos, oficios y citación de terceros en el proceso chileno** — Presenta cómo se pide a la otra parte o a terceros que entreguen documentos o información en un juicio chileno.  
   <sub>[← 76-19](#clase-76-19) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-21 →](#clase-76-21)</sub>
 <a id="clase-76-21"></a>
-- **76-21 · Trayectorias profesionales del abogado: del egreso a la especialización y a los primeros empleos** — Describe los caminos posibles de un abogado joven, desde la práctica hasta las especialidades, y cómo planificar la carrera.  
+- **76-21 · Preservación de evidencia y deber de conservación en litigios** — Explica si existe en Chile un deber de conservar información cuando se prevé un litigio (PENDIENTE DE VERIFICAR en la fuente oficial) y lo contrasta con el legal hold del sistema estadounidense visto en derecho comparado.  
   <sub>[← 76-20](#clase-76-20) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-22 →](#clase-76-22)</sub>
 <a id="clase-76-22"></a>
-- **76-22 · Comparación de los sistemas de ingreso a los cargos de la justicia: qué se exige y cómo se selecciona** — Compara cómo distintos cargos de la justicia seleccionan a las personas y qué consecuencias tiene cada modelo.  
+- **76-22 · Impugnación de pruebas: tacha de testigos, objeción de documentos y desacreditación pericial** — Enseña cómo cuestionar la credibilidad de un testigo, un documento o un perito dentro de las reglas.  
   <sub>[← 76-21](#clase-76-21) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-23 →](#clase-76-23)</sub>
 <a id="clase-76-23"></a>
-- **76-23 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **76-23 · Gestión de evidencia física y electrónica durante el caso: inventario, registro y trazabilidad** — Describe cómo se inventaría, registra y protege la evidencia, incluida la digital, durante el caso.  
   <sub>[← 76-22](#clase-76-22) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-24 →](#clase-76-24)</sub>
 <a id="clase-76-24"></a>
-- **76-24 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **76-24 · Líneas de tiempo y mapas de actores en la preparación del caso** — Enseña a ordenar los hechos en el tiempo y a mapear a las personas que intervienen para preparar el caso.  
   <sub>[← 76-23](#clase-76-23) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-25 →](#clase-76-25)</sub>
 <a id="clase-76-25"></a>
-- **76-25 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 76-24](#clase-76-24) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [77-01 →](modulo-77.md#clase-77-01)</sub>
+- **76-25 · Careo, reconstitución de hechos y diligencias de contrastación de versiones** — Explica cómo se contrastan versiones distintas mediante careos y reconstrucciones y cuáles son sus límites.  
+  <sub>[← 76-24](#clase-76-24) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-26 →](#clase-76-26)</sub>
+<a id="clase-76-26"></a>
+- **76-26 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 76-25](#clase-76-25) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-27 →](#clase-76-27)</sub>
+<a id="clase-76-27"></a>
+- **76-27 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 76-26](#clase-76-26) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [76-28 →](#clase-76-28)</sub>
+<a id="clase-76-28"></a>
+- **76-28 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 76-27](#clase-76-27) · [⬆ Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [77-01 →](modulo-77.md#clase-77-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Habilitación profesional
+### Carga de la prueba
 
-Para ejercer la abogacía hace falta título y cumplir los requisitos que la ley establece. Es como la licencia de conducir: no basta saber, hay que estar autorizado.
+Quien afirma un hecho debe probarlo, salvo reglas especiales. Es como en un partido: quien quiere anotar debe mover el balón; el otro equipo no tiene que demostrar que no lo hizo.
 
-### Carrera judicial
+### Sana crítica
 
-Es el camino de ingreso, ascenso, calificación y remoción de los jueces. Su diseño busca independencia e imparcialidad.
+El juez valora la prueba con lógica, experiencia y conocimientos científicos, explicando por qué. Se opone a la prueba legal tasada, donde la ley fija el valor.
 
-### Auxiliares de la administración de justicia
+### Estándar de prueba
 
-Son personas que ayudan al tribunal sin ser jueces, como receptores, notarios o archiveros. Ejemplo FICTICIO: un receptor notifica una demanda y deja constancia.
+Es el grado de convicción exigido: no es lo mismo en un juicio civil que en uno penal. Ejemplo FICTICIO: para condenar penalmente se exige más certeza que para fijar una indemnización civil.
 
-### Asistencia jurídica gratuita
+### Cadena de custodia
 
-Son servicios, públicos o privados, que dan orientación y defensa a quienes no pueden pagarlas. Se relacionan con el acceso a la justicia.
+Es el registro de quién tuvo una evidencia y qué hizo con ella, desde que se halla hasta el juicio. Si se rompe, se duda de su autenticidad.
 
-### Rendición de cuentas
+### Prueba ilícita
 
-Es el conjunto de controles para que quienes ejercen funciones judiciales respondan por su actuación, mediante visitas, calificaciones y responsabilidad civil, penal o disciplinaria.
+Es la obtenida con violación de derechos fundamentales; puede ser excluida del proceso. Protege las garantías y la confianza en el sistema.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Confundir al fiscal con el juez. | El fiscal investiga y acusa; el juez decide. Sus funciones son distintas y separadas. |
-| Pensar que el Colegio de Abogados otorga el título. | El título se obtiene por vías legales; el Colegio tiene funciones gremiales y éticas, según la norma vigente. |
-| Creer que los auxiliares son personal administrativo sin responsabilidad. | Tienen deberes propios y responden civil, penal y disciplinariamente. |
-| Suponer que un juez no responde nunca por sus decisiones. | Existen responsabilidades específicas, con requisitos exigentes, que la clase explica. |
-| Mezclar los sistemas de ingreso a cargos de distintos países. | Cada sistema tiene sus propias reglas; se compara con cuidado. |
-| Olvidar que la defensa pública y la asistencia judicial son servicios distintos. | Tienen origen, organización y público distintos. |
+| Confundir los hechos con las conclusiones. | Se separa lo que ocurrió de lo que se infiere; cada inferencia necesita fundamento. |
+| Creer que más prueba siempre es mejor. | La prueba debe ser pertinente y útil; acumular medios débiles resta fuerza. |
+| Aceptar un informe pericial sin revisarlo. | Se evalúan método, supuestos, límites de error y formación del perito. |
+| Pensar que un testigo seguro es un testigo veraz. | La confianza no garantiza exactitud; la psicología del testimonio explica los fallos de memoria. |
+| Descuidar la preservación de evidencia digital. | Los datos electrónicos se alteran con facilidad; se preservan con procedimientos y registro. |
+| Dejar la estrategia probatoria para el final. | Se diseña desde la teoría del caso, antes de que los plazos aprieten. |
 
 ## ✅ Al terminar podrás
 
-- identificarás las principales profesiones jurídicas y sus funciones
-- distinguirás la tarea de jueces, fiscales y defensores
-- reconocerás a los auxiliares de la justicia y sus responsabilidades
-- explicarás cómo se organizan las Cortes de Apelaciones y la Corte Suprema en términos generales
-- describirás los mecanismos de control y rendición de cuentas del sistema
-- compararás sistemas de ingreso a la judicatura y la abogacía
-- planificarás una trayectoria profesional con información precisa
+- identificarás los hechos que hay que probar y quién debe probarlos
+- distinguirás los sistemas de valoración de la prueba
+- explicarás el estándar de prueba civil y penal
+- evaluarás un medio de prueba (documento, testigo, peritaje) con criterios claros
+- reconocerás la prueba ilícita y la importancia de la cadena de custodia
+- identificarás sesgos que distorsionan la valoración
+- diseñarás una estrategia probatoria con línea de tiempo y mapa de actores
 
 ## 📚 Cómo estudiar el módulo
 
-Empieza por la abogacía, sigue con jueces, fiscales y defensores, y luego recorre los auxiliares. Para cada figura haz una ficha con cinco preguntas: nombramiento, función, límites, responsabilidad y fiscalización. Al final tendrás un cuadro comparativo del sistema.
+Haz el módulo con un caso FICTICIO único que vas completando. En la primera parte define hechos y carga de la prueba; en la segunda elige los medios; en la tercera revisa límites (ilicitud, custodia, electrónica); en la cuarta, estrategia y gestión.
 
-Resuelve ejercicios con casos FICTICIOS: a quién acudir ante un notario que se niega a otorgar una escritura, o ante un receptor que no notificó. En el laboratorio adversarial busca errores de una respuesta de IA sobre requisitos de acceso a un cargo y verifícalos en la fuente. En la evaluación aplicada, ubica a cada actor en el recorrido de un caso. Cierra con las normas orgánicas que debes revisar por vigencia.
+Construye una línea de tiempo con fuentes y un mapa de actores con vínculos. En el laboratorio adversarial detecta en una respuesta de IA afirmaciones sobre hechos sin respaldo. La evaluación aplicada exige un plan probatorio con medios, impugnaciones previstas y riesgos. Al cierre, lista los conceptos que debas verificar por vigencia.
 
 ## 🏛️ Fuentes del módulo
 
@@ -187,11 +196,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Poder Judicial](https://www.pjud.cl) | Organización de tribunales y carrera judicial |
-| [Ministerio Público](https://www.fiscaliadechile.cl) | Fiscalía y su organización |
-| [Defensoría Penal Pública](https://www.dpp.cl) | Defensa penal pública |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Asistencia jurídica, notarios y conservadores |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Normas orgánicas vigentes |
+| [Poder Judicial](https://www.pjud.cl) | Normas de funcionamiento y jurisprudencia |
+| [Ministerio Público](https://www.fiscaliadechile.cl) | Cadena de custodia y prueba en la investigación |
+| [Servicio Médico Legal](https://www.sml.gob.cl) | Peritajes médicos y forenses |
+| [Defensoría Penal Pública](https://www.dpp.cl) | Defensa y prueba en el proceso penal |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de las reglas de prueba |
 
 ## 🔗 Dónde encaja
 
@@ -199,7 +208,8 @@ Este módulo pertenece al [bloque H](../bloques/H/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-Ninguno.
+- [Módulo 27 · Procesal civil: teoría general y juicio ordinario](modulo-27.md)
+- [Módulo 34 · Proceso penal: etapas y garantías](modulo-34.md)
 
 ## 📚 Clases
 
@@ -207,74 +217,97 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 76-01 | La abogacía: acceso, título y habilitación | contenido | planificada |
-| 76-02 | Colegiatura y Colegio de Abogados en Chile | contenido | planificada |
-| 76-03 | Jueces y carrera judicial | contenido | planificada |
-| 76-04 | Fiscales y Ministerio Público | contenido | planificada |
-| 76-05 | Defensoría Penal Pública y asistencia jurídica gratuita | contenido | planificada |
-| 76-06 | Corporaciones de asistencia judicial, pro bono y acceso a la justicia | contenido | planificada |
-| 76-07 | Notarios, conservadores y archiveros judiciales | contenido | planificada |
-| 76-08 | Receptores judiciales y funcionarios de tribunales | contenido | planificada |
-| 76-09 | Procuradores del número y relatores | contenido | planificada |
-| 76-10 | Peritos, mediadores y árbitros | contenido | planificada |
-| 76-11 | Abogados internos, asesores y otras carreras jurídicas | contenido | planificada |
-| 76-12 | Enseñanza del Derecho y formación jurídica continua | contenido | planificada |
-| 76-13 | Organización y funcionamiento de las Cortes de Apelaciones y de la Corte Suprema | contenido | planificada |
-| 76-14 | Organización y gestión de fiscalías, defensorías y organismos públicos jurídicos | contenido | planificada |
-| 76-15 | Mapa de los actores del sistema de justicia: funciones y límites | contenido | planificada |
-| 76-16 | Responsabilidad civil y penal de jueces y fiscales por el ejercicio de su función | contenido | planificada |
-| 76-17 | Responsabilidad de peritos, receptores, notarios y otros auxiliares de la justicia | contenido | planificada |
-| 76-18 | Fiscalización y rendición de cuentas del sistema de justicia: visitas judiciales y control disciplinario y externo | contenido | planificada |
-| 76-19 | Ejercicio transfronterizo de la abogacía: habilitación y admisión de abogados extranjeros | contenido | planificada |
-| 76-20 | Nombramiento, calificación y remoción de jueces y fiscales | contenido | planificada |
-| 76-21 | Trayectorias profesionales del abogado: del egreso a la especialización y a los primeros empleos | contenido | planificada |
-| 76-22 | Comparación de los sistemas de ingreso a los cargos de la justicia: qué se exige y cómo se selecciona | contenido | planificada |
-| 76-23 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 76-24 | Evaluación aplicada | cierre | planificada |
-| 76-25 | Integración y control de vigencia | cierre | planificada |
+| 76-01 | Concepto y función de la prueba en el proceso | contenido | planificada |
+| 76-02 | Objeto de la prueba y hechos controvertidos | contenido | planificada |
+| 76-03 | Carga de la prueba y su distribución | contenido | planificada |
+| 76-04 | Sistemas de valoración: prueba legal, libre y sana crítica | contenido | planificada |
+| 76-05 | Estándares de prueba en materia civil y penal | contenido | planificada |
+| 76-06 | Presunciones, indicios y prueba indirecta | contenido | planificada |
+| 76-07 | Prueba documental e instrumentos públicos y privados | contenido | planificada |
+| 76-08 | Prueba testimonial y psicología del testimonio | contenido | planificada |
+| 76-09 | Confesión y declaración de parte | contenido | planificada |
+| 76-10 | Prueba pericial y valoración de informes técnicos | contenido | planificada |
+| 76-11 | Inspección personal del tribunal y otros medios | contenido | planificada |
+| 76-12 | Prueba ilícita y exclusión de prueba | contenido | planificada |
+| 76-13 | Cadena de custodia y conservación de la evidencia | contenido | planificada |
+| 76-14 | Prueba electrónica y su incorporación al proceso | contenido | planificada |
+| 76-15 | Sesgos cognitivos y errores en la valoración de la prueba | contenido | planificada |
+| 76-16 | Diseño de una estrategia probatoria a partir de la teoría del caso | contenido | planificada |
+| 76-17 | Consulta con peritos: selección, encargo, comunicaciones y límites | contenido | planificada |
+| 76-18 | Revisión crítica de informes periciales y de evidencia forense | contenido | planificada |
+| 76-19 | Declaraciones juradas y declaraciones escritas como material probatorio | contenido | planificada |
+| 76-20 | Exhibición de documentos, oficios y citación de terceros en el proceso chileno | contenido | planificada |
+| 76-21 | Preservación de evidencia y deber de conservación en litigios | contenido | planificada |
+| 76-22 | Impugnación de pruebas: tacha de testigos, objeción de documentos y desacreditación pericial | contenido | planificada |
+| 76-23 | Gestión de evidencia física y electrónica durante el caso: inventario, registro y trazabilidad | contenido | planificada |
+| 76-24 | Líneas de tiempo y mapas de actores en la preparación del caso | contenido | planificada |
+| 76-25 | Careo, reconstitución de hechos y diligencias de contrastación de versiones | contenido | planificada |
+| 76-26 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 76-27 | Evaluación aplicada | cierre | planificada |
+| 76-28 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-26 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
+41 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
 
-- **[abogado](../../docs/glosarios/letra-a.md):** Profesional del Derecho habilitado para asesorar y representar a otros en asuntos legales.
-- **[abogado interno](../../docs/glosarios/letra-a.md):** Abogado que trabaja dentro de una empresa y asesora a su organización.
-- **[Academia Judicial](../../docs/glosarios/letra-a.md):** Institución que forma a quienes quieren ser jueces y capacita a los que ya lo son.
-- **[alta dirección pública](../../docs/glosarios/letra-a.md):** Sistema de concursos para nombrar a jefes y directivos del Estado según perfiles y evaluaciones.
-- **[asistencia jurídica gratuita](../../docs/glosarios/letra-a.md):** Ayuda legal sin costo para personas que no pueden pagar un abogado.
-- **[carrera judicial](../../docs/glosarios/letra-c.md):** Camino profesional de quienes trabajan como jueces, con ingreso, ascensos y evaluación.
-- **[Corte de Apelaciones](../../docs/glosarios/letra-c.md):** Tribunal que revisa lo resuelto por juzgados y ve ciertos recursos y acciones.
-- **[Corte Suprema](../../docs/glosarios/letra-c.md):** El tribunal más alto del país, que revisa recursos y supervigila a los demás tribunales.
-- **[escalafón judicial](../../docs/glosarios/letra-e.md):** Lista ordenada de los cargos y funcionarios del Poder Judicial, por categorías, en la que se asciende.
-- **[fiscal](../../docs/glosarios/letra-f.md):** Abogado del Ministerio Público que investiga delitos y sostiene la acusación.
-- **[inserción laboral del abogado](../../docs/glosarios/letra-i.md):** Forma en que un abogado consigue su primer trabajo o clientes.
-- **[juez](../../docs/glosarios/letra-j.md):** Persona a cargo de resolver conflictos y decidir casos aplicando la ley.
-- **[juramento de abogado](../../docs/glosarios/letra-j.md):** Promesa formal que hace quien se recibe de abogado de ejercer con honradez.
-- **[licenciado en ciencias jurídicas](../../docs/glosarios/letra-l.md):** Grado universitario en Derecho que se exige antes de pedir el título de abogado.
-- **[lista de méritos](../../docs/glosarios/letra-l.md):** Lista de funcionarios judiciales bien calificados, que sirve para ser considerados al nombrar o ascender a un cargo.
-- **[práctica profesional](../../docs/glosarios/letra-p.md):** Período de trabajo supervisado que se debe cumplir antes de recibir el título de abogado.
-- **[primera y segunda instancia](../../docs/glosarios/letra-p.md):** Las dos etapas en que un caso puede ser revisado: primero en el juzgado y luego en la Corte.
-- **[procurador](../../docs/glosarios/letra-p.md):** Persona que representa a otra ante un tribunal.
-- **[procurador del número](../../docs/glosarios/letra-p.md):** Oficial auxiliar de la justicia cuya función legal es representar a las partes en juicio. No es lo mismo que un abogado.
-- **[programa de formación judicial](../../docs/glosarios/letra-p.md):** Curso de la Academia Judicial que por regla general hay que aprobar para ser juez de letras.
-- **[prueba habilitante](../../docs/glosarios/letra-p.md):** Examen previo que algunas instituciones piden dentro de sus concursos; la Defensoría Penal Pública publica uno.
-- **[relación de la causa](../../docs/glosarios/letra-r.md):** Resumen oral o escrito del caso que hace un funcionario ante la Corte antes de los alegatos.
-- **[superintendencia directiva, correccional y económica](../../docs/glosarios/letra-s.md):** Facultad de la Corte Suprema de vigilar, corregir y administrar a los tribunales.
-- **[título de abogado](../../docs/glosarios/letra-t.md):** Habilitación para defender derechos ante los tribunales, que entrega la Corte Suprema.
-- **[trabajo pro bono](../../docs/glosarios/letra-t.md):** Trabajo jurídico voluntario y gratuito que realiza un abogado por interés público.
-- **[vista de la causa](../../docs/glosarios/letra-v.md):** Audiencia en que una Corte escucha a los abogados antes de resolver un recurso.
+- **[autenticación de la prueba](../../docs/glosarios/letra-a.md):** Demostrar que un objeto o documento es lo que se dice que es.
+- **[cadena de custodia](../../docs/glosarios/letra-c.md):** Es el registro de cada persona que tuvo una evidencia, para asegurar que no fue alterada desde que se encontró hasta el juicio.
+- **[carga de la prueba](../../docs/glosarios/letra-c.md):** Quién debe demostrar los hechos, y quien no lo logra puede perder el punto.
+- **[confesión judicial](../../docs/glosarios/letra-c.md):** Cuando una parte reconoce ante el tribunal un hecho que le perjudica.
+- **[conocimiento científicamente afianzado](../../docs/glosarios/letra-c.md):** Saber respaldado por la ciencia que el tribunal no puede contradecir al valorar la prueba.
+- **[contraperitaje](../../docs/glosarios/letra-c.md):** Segundo informe experto que revisa o rebate el primero.
+- **[convicción del juez](../../docs/glosarios/letra-c.md):** Seguridad que alcanza el juez, después de revisar la prueba, de que algo ocurrió o no.
+- **[corroboración](../../docs/glosarios/letra-c.md):** Apoyo que una prueba recibe de otra independiente.
+- **[credibilidad del testigo](../../docs/glosarios/letra-c.md):** Qué tan confiable resulta lo que cuenta una persona que declara.
+- **[efecto de anclaje](../../docs/glosarios/letra-e.md):** La primera cifra escuchada arrastra las estimaciones posteriores.
+- **[embalaje de evidencia](../../docs/glosarios/letra-e.md):** Forma de guardar y sellar un rastro para que no se dañe ni se cambie.
+- **[estándar de prueba](../../docs/glosarios/letra-e.md):** Qué tan convencido debe estar el tribunal para dar por probado algo.
+- **[estrategia probatoria](../../docs/glosarios/letra-e.md):** Plan de qué pruebas presentar y cómo, para demostrar lo que la parte necesita probar.
+- **[examen de testigos](../../docs/glosarios/letra-e.md):** Preguntas que las partes hacen a quien declara en el juicio para que cuente lo que sabe.
+- **[fuente de prueba](../../docs/glosarios/letra-f.md):** La persona o cosa que ya contiene la información antes del juicio.
+- **[hecho controvertido](../../docs/glosarios/letra-h.md):** Hecho que las partes no están de acuerdo en si ocurrió o cómo ocurrió, y que por eso debe probarse.
+- **[hecho notorio](../../docs/glosarios/letra-h.md):** Hecho tan conocido que no requiere ser probado.
+- **[hecho pertinente](../../docs/glosarios/letra-h.md):** Hecho que tiene relación directa con lo que se discute en el juicio.
+- **[libre valoración de la prueba](../../docs/glosarios/letra-l.md):** El juez evalúa la prueba según su convicción, explicando sus razones.
+- **[máximas de la experiencia](../../docs/glosarios/letra-m.md):** Enseñanzas generales de la vida usadas para razonar sobre la prueba.
+- **[medio de prueba](../../docs/glosarios/letra-m.md):** Forma permitida por la ley de demostrar ante el tribunal que algo ocurrió, como un documento o un testigo.
+- **[metapericia](../../docs/glosarios/letra-m.md):** Informe que evalúa cómo se hizo otra pericia.
+- **[objeto de la prueba](../../docs/glosarios/letra-o.md):** Los hechos que hay que demostrar en un juicio.
+- **[ofrecimiento de prueba](../../docs/glosarios/letra-o.md):** Etapa en que las partes dicen qué pruebas quieren presentar en el juicio.
+- **[peritaje estadístico](../../docs/glosarios/letra-p.md):** Opinión de un experto que usa estadística para aclarar un hecho en un juicio.
+- **[perito de parte](../../docs/glosarios/letra-p.md):** Experto que una de las partes presenta para que informe.
+- **[presunción](../../docs/glosarios/letra-p.md):** Conclusión que se saca de un hecho conocido para dar por cierto otro hecho no probado directamente.
+- **[prueba de cargo](../../docs/glosarios/letra-p.md):** Prueba que apoya la acusación.
+- **[prueba de descargo](../../docs/glosarios/letra-p.md):** Prueba que favorece al acusado.
+- **[prueba directa](../../docs/glosarios/letra-p.md):** Prueba que muestra el hecho mismo, por ejemplo un testigo que lo vio.
+- **[prueba electrónica](../../docs/glosarios/letra-p.md):** Prueba que consiste en información digital, como correos, mensajes, fotos o registros informáticos.
+- **[prueba ilícita](../../docs/glosarios/letra-p.md):** Es una prueba conseguida violando derechos fundamentales, que no puede usarse en el juicio.
+- **[prueba indiciaria](../../docs/glosarios/letra-p.md):** Prueba que no muestra el hecho, sino otros hechos que permiten concluir que probablemente ocurrió.
+- **[prueba legal o tasada](../../docs/glosarios/letra-p.md):** Sistema donde la ley dice cuánto vale cada prueba, sin dejar que el juez lo decida a su criterio.
+- **[prueba pericial](../../docs/glosarios/letra-p.md):** Informe de una persona experta que explica al tribunal aspectos técnicos que el juez no domina.
+- **[reconocimiento de personas](../../docs/glosarios/letra-r.md):** Cuando un testigo señala a alguien como autor, por ejemplo en una rueda.
+- **[sana crítica](../../docs/glosarios/letra-s.md):** Es la forma en que los jueces valoran la prueba: usando la lógica, la experiencia y el conocimiento científico, y explicando por qué.
+- **[sesgo cognitivo](../../docs/glosarios/letra-s.md):** Error mental habitual que nos hace razonar o decidir con inclinaciones sin darnos cuenta.
+- **[sesgo contextual](../../docs/glosarios/letra-s.md):** Información del caso que influye en la opinión de un experto sin que lo note.
+- **[sesgo retrospectivo](../../docs/glosarios/letra-s.md):** Ver algo como previsible solo porque ya se sabe cómo terminó.
+- **[teoría del caso](../../docs/glosarios/letra-t.md):** Es la historia coherente que cada parte presenta en el juicio sobre qué pasó, apoyada en las pruebas y en la ley.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 76-23. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 76-24, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 76-26. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 76-27, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
+- [Litigación](../../rutas/litigacion.md)
+- [Fiscalía](../../rutas/fiscalia.md)
+- [Defensa penal](../../rutas/defensa-penal.md)
 - [Judicatura](../../rutas/judicatura.md)
-- [Notarial y registral](../../rutas/notarial.md)
-- [Gestión judicial y de estudios](../../rutas/gestion-judicial.md)
+- [Criminalística y forense](../../rutas/criminalistica.md)
+- [Perito judicial](../../rutas/perito.md)
+- [Juez de policía local](../../rutas/juez-policia-local.md)
+- [Comunicación y persuasión jurídica](../../rutas/comunicacion-persuasion.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

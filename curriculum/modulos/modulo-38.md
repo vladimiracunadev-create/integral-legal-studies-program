@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 38 · Medicina legal y ciencias forenses
+# Módulo 38 · Criminalística y cadena de custodia
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -22,84 +22,84 @@
 
 ## 🎯 Objetivo
 
-Comprender el aporte de la medicina legal y las ciencias forenses a la prueba pericial.
+Aplicar los principios de la criminalística en la escena del delito y asegurar la integridad de la evidencia.
 
 ## 📖 De qué trata
 
-Presenta la medicina legal y las ciencias forenses: tanatología, autopsia, lesiones, toxicología, genética, antropología, odontología y peritajes de víctimas y detenidos. Sirve para leer con criterio un informe del Servicio Médico Legal y detectar sus límites.
+Introduce la criminalística: el sitio del suceso, la fijación y levantamiento de evidencias, la cadena de custodia y las principales pericias, como huellas, balística y documentos. Sirve para entender cómo nace una evidencia y qué valor probatorio tiene.
 
-Este módulo muestra cómo la medicina y otras ciencias contribuyen a probar o descartar hechos. Parte por el Servicio Médico Legal: qué hace, cómo se organiza y qué tipos de informes entrega. Luego recorre el trabajo con la muerte: cómo se diagnostica, qué fenómenos aparecen en el cuerpo, cómo es una autopsia y qué distingue causa de mecanismo de muerte, dos conceptos que el módulo mantiene separados para no mezclar lo médico con lo jurídico. Se suman la lesionología, que estudia lesiones y cómo se producen, y las asfixias y muertes violentas.
+Este módulo explica cómo nace una evidencia. Parte del principio de intercambio, la idea de que todo contacto deja una huella, y sigue el recorrido de un sitio del suceso FICTICIO: se llega, se protege y se aísla la escena, se observa y se fija con fotografía y plano, se buscan, levantan y embalan las evidencias y se documenta cada paso en la cadena de custodia.
 
-La segunda parte trata de ciencias que identifican y comparan: toxicología, genética forense y perfiles de ADN, bases de datos genéticas y su regulación, antropología forense y odontología. Cada una se explica con un caso FICTICIO sencillo que muestra qué pregunta responde y qué no.
+La segunda parte presenta las pericias más comunes. La dactiloscopía enseña qué es una huella y qué permite concluir. La balística forense relaciona armas, proyectiles y vainillas. La grafotecnia compara escrituras y documentos dubitados. Las huellas de calzado y las marcas de herramientas, las fibras, los pelos y otras trazas muestran cómo evidencias pequeñas pueden ser valiosas. Incendios, explosiones y accidentes de tránsito requieren además reconstrucción de origen y secuencia.
 
-La tercera parte se ocupa de personas vivas: peritaje sexológico, examen de víctimas de delitos sexuales, peritaje de lesiones, examen de detenidos, Protocolo de Estambul y documentación de la tortura. Se pone el acento en el trato respetuoso y en el registro riguroso.
+La tercera parte cierra el circuito jurídico: cómo se escribe un informe pericial, qué valor probatorio tiene y cómo se obtiene y analiza una prueba audiovisual de forma lícita. Todo está pensado para que una persona de Derecho entienda el lenguaje del perito, sepa qué preguntarle y pueda detectar cuándo una cadena de custodia tiene un hueco.
 
-El módulo cierra comparando la investigación médico-legal de la muerte en Chile con modelos como el coroner y el inquest, para ver otras formas de organizar la misma función.
+No se forma al lector como técnico de laboratorio: se le enseña a leer y cuestionar una pericia con criterio.
 
 ![Recorrido de las clases del módulo 38](../../assets/modulos/modulo-38-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-El módulo sigue a Criminalística porque ambos aportan prueba técnica: uno sobre objetos y escenas, este sobre cuerpos y sustancias. Depende de Policías e investigación criminal, que muestra cómo llega un caso al perito. Es útil haber visto el proceso penal para entender cuándo y cómo se incorpora un informe del Servicio Médico Legal.
+El módulo sigue a Policías e investigación criminal porque la criminalística es el trabajo técnico que respalda esa investigación: quien aprende primero cómo actúa la policía entiende después por qué importa la preservación de la escena. Presupone también el mapa del proceso penal, para saber dónde se discute la admisibilidad de una evidencia.
 
-Se vincula con Psicología jurídica, victimología y criminología, donde se examina la experiencia de la víctima y los peritajes psicológicos; con Crimen organizado y delitos complejos, por la identificación de restos y los perfiles genéticos; y con Derecho penal especial, porque la causa de una muerte o la gravedad de una lesión definen qué delito se discute.
+Dialoga con Medicina legal y ciencias forenses, que continúa con la evidencia biológica, y es base de Ciberdelitos, OSINT y forensia digital, que traslada la lógica de cadena de custodia al ámbito digital. Nutre además la litigación: en Litigación penal y juicio oral se examina a peritos, y para eso hay que saber qué hizo cada uno.
 
-Un punto de encuentro con los módulos de derechos humanos del Bloque G es la documentación de la tortura: aquí se aprende cómo se examina y se registra, y allá cómo se exige responsabilidad al Estado.
+El aporte que lo distingue es la mirada de quien lee una pericia sin ser perito: una evidencia sin custodia documentada pierde fuerza aunque sea científicamente sólida, y este módulo enseña a ver ese hueco.
 
 ## 🧰 Antes de empezar
 
-Se necesita muy poca biología: se explican los términos al paso. Lo importante es tolerar temas duros, como la muerte y la violencia sexual, con respeto y distancia profesional. Si una clase te resulta difícil, avanza con pausas y vuelve a ella.
+No hace falta formación científica. Basta con curiosidad por los procesos y disposición a trabajar con listas de verificación. Conviene haber estudiado la prueba ilícita en el módulo procesal y tener claro qué es un perito.
 
-Ante cualquier informe, pregúntate dos cosas: qué afirma y qué no puede afirmar. Registra por escrito los límites de cada técnica. No se usan datos reales ni imágenes de personas; los ejemplos son FICTICIOS. Los protocolos concretos se verifican en la fuente oficial al desarrollar cada clase.
+Para cada tipo de evidencia, completa una ficha con cuatro datos: cómo se encuentra, cómo se protege, qué pericia se solicita y qué puede o no concluir. No inventes protocolos: si una clase cita una guía institucional, ubícala en la fuente oficial del organismo y registra fecha de consulta. Los casos son FICTICIOS y no incluyen datos personales.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-38-01"></a>
-- **38-01 · Servicio Médico Legal: organización y funciones** — Presenta qué hace el Servicio Médico Legal, cómo se organiza y qué tipos de informes entrega a fiscales y tribunales. Sirve para saber a quién se le pide cada peritaje y qué valor tiene su respuesta.  
-  <sub>[← 37-18](modulo-37.md#clase-37-18) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-02 →](#clase-38-02)</sub>
+- **38-01 · Fundamentos de la criminalística y principio de intercambio** — Explica la idea de que todo contacto deja rastros y cómo ese principio sostiene el trabajo de la criminalística. Enseña a distinguir entre el rastro, la evidencia y la conclusión que un perito puede sacar de ella.  
+  <sub>[← 37-19](modulo-37.md#clase-37-19) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-02 →](#clase-38-02)</sub>
 <a id="clase-38-02"></a>
-- **38-02 · Tanatología: diagnóstico de muerte y fenómenos cadavéricos** — Explica cómo se constata científicamente la muerte y qué cambios aparecen en el cuerpo con el paso del tiempo. Enseña por qué esos fenómenos ayudan a estimar la hora de la muerte, pero solo con un margen de incertidumbre.  
+- **38-02 · Protocolo de actuación en el sitio del suceso** — Enseña la secuencia ordenada con que se llega a un sitio del suceso FICTICIO: quién entra primero, qué se hace antes de tocar nada y cómo se dejan registrados los pasos. Sirve para entender por qué el orden evita perder o contaminar evidencia.  
   <sub>[← 38-01](#clase-38-01) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-03 →](#clase-38-03)</sub>
 <a id="clase-38-03"></a>
-- **38-03 · Autopsia médico legal y su protocolo** — Describe las etapas de una autopsia médico legal, desde el examen externo hasta el interno y la toma de muestras. Enseña a leer el protocolo de autopsia y a entender para qué sirve cada parte del informe.  
+- **38-03 · Protección y aislamiento de la escena** — Explica cómo se delimita, se resguarda y se controla el acceso a la escena para que nadie altere lo que hay en ella. Enseña a reconocer los errores típicos, como pisar una huella o mover un objeto, y por qué pueden restar valor a la prueba.  
   <sub>[← 38-02](#clase-38-02) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-04 →](#clase-38-04)</sub>
 <a id="clase-38-04"></a>
-- **38-04 · Causas y mecanismos de muerte** — Distingue la causa de la muerte, que es la lesión o enfermedad que la origina, del mecanismo, que es el modo en que el cuerpo deja de funcionar. Con un ejemplo FICTICIO muestra por qué esa diferencia importa al leer un informe.  
+- **38-04 · Observación, fijación fotográfica y planimétrica** — Enseña a registrar la escena antes de intervenirla: fotografías generales y de detalle, croquis y planos con medidas. Compara qué aporta cada forma de registro y por qué ninguna reemplaza a las otras.  
   <sub>[← 38-03](#clase-38-03) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-05 →](#clase-38-05)</sub>
 <a id="clase-38-05"></a>
-- **38-05 · Lesionología y mecanismos de lesión** — Explica cómo se clasifican las lesiones según el objeto que las produce, como golpes, cortes o proyectiles, y qué rasgos permiten reconocer cada tipo. Enseña a describir una lesión con precisión y a inferir con cautela cómo se produjo.  
+- **38-05 · Búsqueda, levantamiento y embalaje de evidencias** — Explica cómo se decide qué buscar y en qué orden, cómo se levanta cada evidencia con la técnica adecuada y cómo se embala para que llegue intacta al laboratorio. Muestra con un ejemplo FICTICIO cómo un mal embalaje echa a perder un buen hallazgo.  
   <sub>[← 38-04](#clase-38-04) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-06 →](#clase-38-06)</sub>
 <a id="clase-38-06"></a>
-- **38-06 · Asfixias y muertes violentas** — Presenta las distintas formas de asfixia y los hallazgos que las caracterizan, junto con el examen de muertes violentas. Enseña a distinguir lo que el examen médico puede indicar de lo que depende de la investigación del lugar.  
+- **38-06 · Cadena de custodia y su documentación** — Explica qué es la cadena de custodia, quién interviene en cada eslabón y qué registros prueban que la evidencia es la misma de principio a fin. Enseña a detectar un hueco en la documentación y qué consecuencias puede tener en el juicio.  
   <sub>[← 38-05](#clase-38-05) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-07 →](#clase-38-07)</sub>
 <a id="clase-38-07"></a>
-- **38-07 · Toxicología forense** — Explica cómo se buscan y se miden sustancias, como alcohol, drogas o venenos, en muestras de una persona. Enseña a leer un resultado: qué significa una cantidad detectada y por qué no siempre prueba que la sustancia causó el hecho.  
+- **38-07 · Dactiloscopía y huellas dactilares** — Explica qué es una huella dactilar, cómo se revela y se compara con otra y qué puede y qué no puede concluir un perito a partir de ella. Enseña a no confundir una coincidencia con la identificación de una persona.  
   <sub>[← 38-06](#clase-38-06) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-08 →](#clase-38-08)</sub>
 <a id="clase-38-08"></a>
-- **38-08 · Genética forense y perfiles de ADN** — Explica cómo se obtiene un perfil genético a partir de una muestra biológica y cómo se compara con el de una persona. Enseña a interpretar una coincidencia y a distinguir una muestra bien tomada de una contaminada.  
+- **38-08 · Balística forense** — Explica cómo se relacionan armas, proyectiles y vainillas y qué comparaciones hace el perito. Enseña a distinguir lo que la balística puede establecer, como si un proyectil salió de cierta arma, de lo que no puede, como quién disparó.  
   <sub>[← 38-07](#clase-38-07) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-09 →](#clase-38-09)</sub>
 <a id="clase-38-09"></a>
-- **38-09 · Bases de datos genéticas y su regulación** — Explica para qué se almacenan perfiles genéticos, qué clases de registros existen y por qué su uso exige reglas claras sobre quién accede y cuánto se conservan. Con un ejemplo FICTICIO muestra el equilibrio entre la investigación y la privacidad; el régimen vigente se verifica en la fuente oficial al desarrollar la clase.  
+- **38-09 · Documentos dubitados y grafotecnia** — Enseña a comparar la escritura o la firma dubitada con muestras indubitadas, y a reconocer alteraciones, borrados o agregados en un documento. Aclara las limitaciones de la comparación y por qué una conclusión pericial se expresa con grados de certeza.  
   <sub>[← 38-08](#clase-38-08) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-10 →](#clase-38-10)</sub>
 <a id="clase-38-10"></a>
-- **38-10 · Antropología forense e identificación de restos** — Explica cómo se identifica a una persona a partir de huesos o restos, estimando sexo, edad, estatura y rasgos individuales. Enseña por qué es clave en hallazgos antiguos o en catástrofes con muchas víctimas.  
+- **38-10 · Huellas de calzado y marcas de herramientas** — Explica cómo se interpretan las improntas que dejan un zapato o una herramienta sobre una superficie y cómo se comparan con un objeto sospechoso. Enseña a distinguir coincidencia de clase y coincidencia individual.  
   <sub>[← 38-09](#clase-38-09) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-11 →](#clase-38-11)</sub>
 <a id="clase-38-11"></a>
-- **38-11 · Odontología forense** — Explica cómo la dentadura, que resiste al tiempo y al fuego, permite identificar a una persona comparando registros dentales. Enseña también para qué sirve en la estimación de la edad.  
+- **38-11 · Fibras, pelos y evidencias traza** — Explica qué son los materiales de transferencia mínima, como fibras, cabellos o fragmentos de vidrio y pintura, y por qué su valor depende de cómo se recogen. Enseña que suelen orientar una investigación más que probar un hecho por sí solos.  
   <sub>[← 38-10](#clase-38-10) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-12 →](#clase-38-12)</sub>
 <a id="clase-38-12"></a>
-- **38-12 · Peritaje sexológico y examen de víctimas de delitos sexuales** — Presenta cómo se examina a una víctima de un delito sexual con respeto y sin revictimizar, y qué constataciones puede hacer el perito. Enseña que la ausencia de lesiones no desmiente un relato y que el examen se hace con consentimiento y protocolos de cuidado.  
+- **38-12 · Incendios y explosiones: investigación de origen** — Explica cómo se busca el punto de origen de un incendio o una explosión a partir de patrones de daño, restos y testimonios. Enseña a diferenciar una causa accidental de una intencional y por qué esa conclusión exige cautela.  
   <sub>[← 38-11](#clase-38-11) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-13 →](#clase-38-13)</sub>
 <a id="clase-38-13"></a>
-- **38-13 · Peritaje de lesiones y examen de detenidos** — Explica cómo se constatan y describen las lesiones de una persona, incluidas las de quien ha sido detenido, y para qué sirve esa constatación. Enseña a distinguir una lesión previa de una posterior y a relacionarla con la versión de los hechos.  
+- **38-13 · Accidentes de tránsito y reconstrucción** — Enseña cómo se documenta el lugar de un choque o atropello y cómo se estima, a partir de huellas y daños, la dinámica del hecho. Muestra con un caso FICTICIO cómo la reconstrucción orienta la discusión sobre responsabilidades.  
   <sub>[← 38-12](#clase-38-12) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-14 →](#clase-38-14)</sub>
 <a id="clase-38-14"></a>
-- **38-14 · Protocolo de Estambul y documentación de la tortura** — Explica qué es el Protocolo de Estambul, la guía internacional para investigar y documentar la tortura y otros malos tratos. Enseña qué signos físicos y psicológicos se registran y por qué la documentación cuidadosa es la base de cualquier denuncia posterior.  
+- **38-14 · Informe pericial y valor probatorio de la evidencia** — Enseña a leer un informe pericial: qué método usó el perito, qué muestras analizó, qué conclusión alcanzó y con qué margen de error. Explica cómo se pondera ese informe frente a otras pruebas y qué preguntas conviene hacerle al perito.  
   <sub>[← 38-13](#clase-38-13) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-15 →](#clase-38-15)</sub>
 <a id="clase-38-15"></a>
-- **38-15 · Investigación médico-legal de la muerte y comparación con el coroner y el inquest** — Compara cómo se investiga la muerte sospechosa en un sistema con médico legista y fiscal, como el chileno, con el coroner y el inquest de otros países. Sirve para entender de dónde viene cada modelo y qué ventajas y límites tiene.  
+- **38-15 · Prueba audiovisual: obtención lícita, autenticación y análisis pericial de imágenes y videos** — Explica cómo se obtiene un video o una imagen sin vulnerar derechos, cómo se prueba que no fue alterado y qué análisis pericial permite aclarar lo que muestra. Enseña a distinguir una grabación auténtica de una editada o fuera de contexto.  
   <sub>[← 38-14](#clase-38-14) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-16 →](#clase-38-16)</sub>
 <a id="clase-38-16"></a>
 - **38-16 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
@@ -113,52 +113,52 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 
 ## 💡 Conceptos clave
 
-### Causa y mecanismo de muerte
+### Principio de intercambio
 
-La causa es la enfermedad o lesión que inicia el proceso; el mecanismo es cómo ese proceso lleva a la muerte. Una herida (causa) puede producir una hemorragia (mecanismo). Distinguirlos evita confundir lo que ocurrió con cómo ocurrió.
+Cuando dos cosas entran en contacto, se transfieren rastros mutuos. Es como pisar harina y luego caminar por la casa: el piso guarda tus pasos y tus zapatos guardan harina. En un robo FICTICIO, quien entra por una ventana puede dejar fibras y llevarse restos de pintura.
 
-### Alcance de la pericia
+### Preservar la escena
 
-Una pericia responde preguntas acotadas. Un perfil de ADN puede mostrar compatibilidad con una persona; no dice por sí solo cómo llegó ese material allí. Un informe FICTICIO sobre una lesión puede describir su mecanismo sin determinar quién la causó.
+Lo primero es proteger el sitio del suceso para que nadie altere la evidencia. Un perímetro, una bitácora de ingreso y una persona a cargo evitan contaminación. Una escena mal resguardada es una evidencia debilitada.
 
-### Bases de datos genéticas
+### Cadena de custodia
 
-Guardan perfiles para comparar y ayudar a identificar. Su uso exige reglas claras sobre quién accede, por cuánto tiempo y con qué fines, porque afectan la privacidad genética. Qué dice la norma vigente se verifica en la fuente oficial.
+Es el registro de quién tuvo la evidencia, cuándo y con qué fin, desde que se levanta hasta que llega al juicio. Si hay un vacío, la defensa puede cuestionar la autenticidad. Se parece a la firma de cada persona que recibe una encomienda importante.
 
-### Examen de personas vivas
+### Dubitado e indubitado
 
-El examen de una víctima o de una persona detenida debe respetar su dignidad y documentar con detalle. Un buen informe describe lesiones, relato y compatibilidad sin emitir juicios fuera de su competencia.
+En peritajes comparativos, el material dubitado es el de origen discutido y el indubitado es el de origen conocido. Comparar una firma dudosa con muestras auténticas ilustra esta distinción.
 
-### Protocolo de Estambul
+### Informe pericial y su valoración
 
-Es un manual internacional para documentar de manera adecuada posibles casos de tortura. Enseña a registrar el relato, el examen físico y psicológico y a evaluar si los hallazgos son consistentes con lo relatado.
+El informe debe explicar método, hallazgos y conclusiones con claridad. El tribunal lo valora con sana crítica: no es verdad automática. Un buen contraexamen pregunta por la metodología, los límites y las alternativas.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que la autopsia siempre determina quién causó la muerte. | Determina causas y mecanismos médicos; la autoría se discute con el resto de la prueba. |
-| Interpretar una compatibilidad genética como certeza total. | Se expresa en términos estadísticos y depende de la calidad de la muestra y de la cadena de custodia. |
-| Pensar que el SML y la medicina legal son sinónimos. | El Servicio Médico Legal es una institución; la medicina legal es la disciplina que también practican otros peritos. |
-| Usar lenguaje de culpabilidad en un informe médico. | El informe describe hallazgos y compatibilidad; la valoración jurídica corresponde al tribunal. |
-| Ignorar los límites de un peritaje cuando favorece a nuestra tesis. | Se exponen siempre los límites, porque el contraexamen los encontrará. |
-| Confundir investigación de muerte con atribución de responsabilidad penal. | La primera busca esclarecer qué pasó; la segunda es una decisión posterior del tribunal. |
+| Creer que una huella o un ADN prueba por sí solo la culpabilidad. | Una pericia es un elemento de prueba; se valora con el resto y con sus propios límites. |
+| Tocar o mover objetos en la escena para «ayudar» a ordenarla. | Cualquier alteración puede contaminar; se actúa según protocolo y se documenta. |
+| Pensar que la cadena de custodia es burocracia sin consecuencias. | Su ruptura puede restar valor probatorio o impedir usar la evidencia. |
+| Asumir que toda fotografía o video es prueba válida por existir. | Debe obtenerse lícitamente, autenticarse y, si corresponde, analizarse por un perito. |
+| Copiar conclusiones de una IA sobre balística o grafotecnia. | La IA no es fuente; las conclusiones periciales vienen de profesionales y de la fuente oficial. |
+| Olvidar que la reconstrucción de un accidente o de un incendio es una hipótesis fundada. | Se presenta con sus supuestos y márgenes, no como certeza absoluta. |
 
 ## ✅ Al terminar podrás
 
-- Podrás explicar qué hace el Servicio Médico Legal y qué tipos de informes entrega.
-- Podrás distinguir causa y mecanismo de muerte en un caso FICTICIO.
-- Podrás describir los pasos y los límites de una autopsia médico legal.
-- Podrás explicar qué aportan toxicología, ADN, antropología y odontología a una investigación.
-- Podrás identificar las condiciones éticas y técnicas del examen de personas vivas.
-- Podrás explicar el Protocolo de Estambul y su uso en la documentación de la tortura.
-- Podrás comparar el sistema chileno de investigación de muertes con el coroner y el inquest.
+- Podrás explicar el principio de intercambio con ejemplos FICTICIOS.
+- Podrás describir los pasos de actuación en el sitio del suceso, desde el aislamiento hasta el embalaje.
+- Podrás documentar una cadena de custodia y detectar sus vacíos.
+- Podrás explicar qué aporta cada pericia, desde dactiloscopía hasta fibras y huellas de calzado.
+- Podrás diferenciar lo que una pericia permite concluir de lo que no permite.
+- Podrás analizar un informe pericial y formular preguntas para un examen.
+- Podrás reconocer requisitos de licitud y autenticación de una prueba audiovisual.
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia primero la institución y la muerte, luego las ciencias de identificación y por último las personas vivas. Después de cada clase, escribe una línea con lo que la pericia puede afirmar y otra con lo que no puede afirmar. Al final, junta esas líneas en un cuadro comparativo.
+Recorre el módulo como si siguieras una escena de principio a fin. Primero la escena y la custodia, luego las pericias por tipo de evidencia y, al final, el informe y la prueba audiovisual. Elabora una ficha por pericia con cuatro campos: qué evidencia necesita, cómo se toma, qué concluye y qué no puede concluir.
 
-En el laboratorio adversarial trabaja con informes FICTICIOS defectuosos: una conclusión que atribuye autoría, un perfil genético presentado como certeza, un examen de persona detenida sin descripción de lesiones. Marca cada defecto y reescribe la frase con el alcance correcto. Si una IA explica una técnica forense, contrasta con la fuente oficial. Resuelve la evaluación aplicada y la integración, y verifica protocolos y regulación antes de citar.
+En el laboratorio adversarial trabaja con casos FICTICIOS que tengan fallas: una bolsa sin rotular, un acta sin hora, un video sin origen claro. Para cada uno, anota qué parte de la cadena de custodia se rompe y qué argumentaría la defensa. No tomes conclusiones de balística o grafotecnia de una IA: las conclusiones periciales vienen de peritos. Resuelve la evaluación aplicada y la integración, y verifica en la fuente oficial cualquier protocolo institucional que cites.
 
 ## 🏛️ Fuentes del módulo
 
@@ -166,11 +166,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Normas sobre peritajes, bases de datos genéticas y organización forense, con texto vigente y fecha de consulta. |
-| [Servicio Médico Legal](https://www.sml.gob.cl) | Organización, funciones e informes del organismo. |
-| [Oficina del Alto Comisionado de la ONU para los Derechos Humanos](https://www.ohchr.org) | Protocolo de Estambul y estándares sobre documentación de la tortura. |
-| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Relación entre investigación penal y peritajes médico legales. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias que valoran pericias médico-legales y genéticas, con tribunal, rol y fecha. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Procesal Penal y normas sobre prueba pericial y cadena de custodia, con texto vigente y fecha de consulta. |
+| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Instrucciones y documentos sobre actuación en el sitio del suceso y cadena de custodia. |
+| [Servicio Médico Legal](https://www.sml.gob.cl) | Peritajes y estándares técnicos del organismo forense. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias donde se discute la autenticidad o la cadena de custodia de una evidencia, con tribunal, rol y fecha. |
+| [Defensoría Penal Pública](https://www.dpp.cl) | Perspectiva de la defensa frente a la prueba pericial. |
 
 ## 🔗 Dónde encaja
 
@@ -178,7 +178,7 @@ Este módulo pertenece al [bloque D](../bloques/D/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 36 · Policías e investigación criminal](modulo-36.md)
+- [Módulo 37 · Policías e investigación criminal](modulo-37.md)
 
 ## 📚 Clases
 
@@ -186,109 +186,97 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 38-01 | Servicio Médico Legal: organización y funciones | contenido | planificada |
-| 38-02 | Tanatología: diagnóstico de muerte y fenómenos cadavéricos | contenido | planificada |
-| 38-03 | Autopsia médico legal y su protocolo | contenido | planificada |
-| 38-04 | Causas y mecanismos de muerte | contenido | planificada |
-| 38-05 | Lesionología y mecanismos de lesión | contenido | planificada |
-| 38-06 | Asfixias y muertes violentas | contenido | planificada |
-| 38-07 | Toxicología forense | contenido | planificada |
-| 38-08 | Genética forense y perfiles de ADN | contenido | planificada |
-| 38-09 | Bases de datos genéticas y su regulación | contenido | planificada |
-| 38-10 | Antropología forense e identificación de restos | contenido | planificada |
-| 38-11 | Odontología forense | contenido | planificada |
-| 38-12 | Peritaje sexológico y examen de víctimas de delitos sexuales | contenido | planificada |
-| 38-13 | Peritaje de lesiones y examen de detenidos | contenido | planificada |
-| 38-14 | Protocolo de Estambul y documentación de la tortura | contenido | planificada |
-| 38-15 | Investigación médico-legal de la muerte y comparación con el coroner y el inquest | contenido | planificada |
+| 38-01 | Fundamentos de la criminalística y principio de intercambio | contenido | planificada |
+| 38-02 | Protocolo de actuación en el sitio del suceso | contenido | planificada |
+| 38-03 | Protección y aislamiento de la escena | contenido | planificada |
+| 38-04 | Observación, fijación fotográfica y planimétrica | contenido | planificada |
+| 38-05 | Búsqueda, levantamiento y embalaje de evidencias | contenido | planificada |
+| 38-06 | Cadena de custodia y su documentación | contenido | planificada |
+| 38-07 | Dactiloscopía y huellas dactilares | contenido | planificada |
+| 38-08 | Balística forense | contenido | planificada |
+| 38-09 | Documentos dubitados y grafotecnia | contenido | planificada |
+| 38-10 | Huellas de calzado y marcas de herramientas | contenido | planificada |
+| 38-11 | Fibras, pelos y evidencias traza | contenido | planificada |
+| 38-12 | Incendios y explosiones: investigación de origen | contenido | planificada |
+| 38-13 | Accidentes de tránsito y reconstrucción | contenido | planificada |
+| 38-14 | Informe pericial y valor probatorio de la evidencia | contenido | planificada |
+| 38-15 | Prueba audiovisual: obtención lícita, autenticación y análisis pericial de imágenes y videos | contenido | planificada |
 | 38-16 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
 | 38-17 | Evaluación aplicada | cierre | planificada |
 | 38-18 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-80 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+68 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
 
 - **[acreditación de laboratorio](../../docs/glosarios/letra-a.md):** Reconocimiento formal de que un laboratorio es competente para ciertos ensayos.
-- **[ADN](../../docs/glosarios/letra-a.md):** Material genético propio de cada persona, que sirve para identificarla.
 - **[ADN de contacto](../../docs/glosarios/letra-a.md):** Rastro genético que queda al tocar algo.
-- **[ADN mitocondrial](../../docs/glosarios/letra-a.md):** Material genético heredado por vía materna, útil en muestras degradadas.
-- **[alcoholemia](../../docs/glosarios/letra-a.md):** Medición de alcohol en la sangre de una persona.
-- **[algor mortis](../../docs/glosarios/letra-a.md):** Enfriamiento del cuerpo después de la muerte.
-- **[antropología forense](../../docs/glosarios/letra-a.md):** Estudio de huesos y restos para saber quién era la persona y qué le pasó.
-- **[asfixia](../../docs/glosarios/letra-a.md):** Falta de oxígeno que puede causar la muerte.
-- **[auto acordado](../../docs/glosarios/letra-a.md):** Normas de funcionamiento que los propios tribunales superiores dictan para tramitar ciertos procesos.
-- **[autopsia](../../docs/glosarios/letra-a.md):** Es el examen médico del cuerpo de una persona fallecida para saber por qué y cómo murió.
-- **[base de datos genética](../../docs/glosarios/letra-b.md):** Registro de perfiles de ADN para compararlos en investigaciones.
-- **[cadáver](../../docs/glosarios/letra-c.md):** Cuerpo de una persona fallecida.
+- **[autenticación de la prueba](../../docs/glosarios/letra-a.md):** Demostrar que un objeto o documento es lo que se dice que es.
+- **[balística](../../docs/glosarios/letra-b.md):** Estudio de las armas de fuego, sus proyectiles y los efectos que producen.
+- **[balística comparativa](../../docs/glosarios/letra-b.md):** Comparación de proyectiles o vainas para saber si salieron de una misma arma.
+- **[cadena de custodia](../../docs/glosarios/letra-c.md):** Es el registro de cada persona que tuvo una evidencia, para asegurar que no fue alterada desde que se encontró hasta el juicio.
 - **[calibración](../../docs/glosarios/letra-c.md):** Comprobar un instrumento contra una referencia conocida.
-- **[causa de muerte](../../docs/glosarios/letra-c.md):** Lo que originó la muerte, como una enfermedad o una herida.
-- **[constatación de lesiones](../../docs/glosarios/letra-c.md):** Examen médico que deja constancia de las heridas de una persona.
+- **[características de clase](../../docs/glosarios/letra-c.md):** Rasgos que comparten muchos objetos del mismo tipo.
+- **[características individuales](../../docs/glosarios/letra-c.md):** Marcas propias de un objeto que ayudan a distinguirlo de otros iguales.
+- **[contaminación de la escena](../../docs/glosarios/letra-c.md):** Alteración de un lugar del delito que hace perder o confundir los rastros.
 - **[contramuestra](../../docs/glosarios/letra-c.md):** Porción de la muestra que se guarda para un análisis posterior.
-- **[cotejo genético](../../docs/glosarios/letra-c.md):** Comparación del ADN de una muestra con el de una persona.
+- **[contraperitaje](../../docs/glosarios/letra-c.md):** Segundo informe experto que revisa o rebate el primero.
+- **[cotejo dactilar](../../docs/glosarios/letra-c.md):** Comparación de una huella hallada con la de una persona conocida.
+- **[crestas papilares](../../docs/glosarios/letra-c.md):** Relieves de la piel de dedos, palmas y plantas que dejan huellas.
+- **[criminalística](../../docs/glosarios/letra-c.md):** Ciencia que usa métodos técnicos para estudiar los rastros de un delito y ayudar a esclarecerlo.
 - **[cromatografía](../../docs/glosarios/letra-c.md):** Técnica que separa los componentes de una mezcla para identificarlos.
-- **[cromosoma Y en análisis forense](../../docs/glosarios/letra-c.md):** Análisis del ADN que pasa de padre a hijo.
-- **[data de muerte](../../docs/glosarios/letra-d.md):** Cálculo aproximado de cuándo murió una persona.
+- **[croquis del sitio del suceso](../../docs/glosarios/letra-c.md):** Dibujo simple del lugar con la ubicación de los hallazgos.
+- **[dactiloscopía](../../docs/glosarios/letra-d.md):** Identificación de personas por sus huellas dactilares.
 - **[distancia de disparo](../../docs/glosarios/letra-d.md):** Estimación de cuán lejos estaba el arma al disparar.
-- **[electroforesis](../../docs/glosarios/letra-e.md):** Técnica que separa fragmentos de material biológico mediante electricidad.
+- **[documento dubitado](../../docs/glosarios/letra-d.md):** Documento cuya autenticidad o autoría se pone en duda.
+- **[embalaje de evidencia](../../docs/glosarios/letra-e.md):** Forma de guardar y sellar un rastro para que no se dañe ni se cambie.
 - **[ensayo de aptitud](../../docs/glosarios/letra-e.md):** Examen externo en que un laboratorio analiza muestras cuya respuesta no conoce.
-- **[entomología forense](../../docs/glosarios/letra-e.md):** Uso de los insectos hallados en un cuerpo para estimar tiempos y lugares.
-- **[equimosis](../../docs/glosarios/letra-e.md):** Moretón causado por sangre que se infiltra en los tejidos.
-- **[error aleatorio](../../docs/glosarios/letra-e.md):** Variación imprevisible entre mediciones de una misma cosa.
-- **[error sistemático](../../docs/glosarios/letra-e.md):** Desviación que empuja los resultados siempre hacia el mismo lado.
-- **[escala verbal de apoyo](../../docs/glosarios/letra-e.md):** Frases con que un perito describe cuánto respalda un hallazgo una versión frente a otra.
-- **[especificidad de una prueba](../../docs/glosarios/letra-e.md):** Capacidad de un examen para descartar lo que no está presente.
-- **[espectrometría de masas](../../docs/glosarios/letra-e.md):** Técnica que identifica sustancias según la masa de sus fragmentos.
-- **[examen sexológico](../../docs/glosarios/letra-e.md):** Examen médico a una persona que denuncia un delito sexual.
-- **[examen toxicológico de orientación](../../docs/glosarios/letra-e.md):** Primer examen que sugiere la presencia de drogas o tóxicos.
-- **[excoriación](../../docs/glosarios/letra-e.md):** Raspadura que daña la capa superficial de la piel.
-- **[fenómeno de pérdida alélica](../../docs/glosarios/letra-f.md):** Parte del perfil genético no aparece en el análisis de una muestra escasa.
-- **[fenómenos cadavéricos](../../docs/glosarios/letra-f.md):** Cambios que sufre el cuerpo tras la muerte.
-- **[genética forense](../../docs/glosarios/letra-g.md):** Uso del ADN para identificar personas en una investigación.
-- **[herida contusa](../../docs/glosarios/letra-h.md):** Rotura de la piel por un golpe.
-- **[herida cortante](../../docs/glosarios/letra-h.md):** Corte hecho por un filo.
-- **[herida punzante](../../docs/glosarios/letra-h.md):** Herida hecha por un objeto en punta.
-- **[hipótesis alternativa forense](../../docs/glosarios/letra-h.md):** La otra explicación posible del hallazgo, normalmente la que sostiene la defensa.
-- **[incertidumbre de medición](../../docs/glosarios/letra-i.md):** Margen dentro del cual puede estar el valor real de algo medido.
-- **[informe de autopsia](../../docs/glosarios/letra-i.md):** Documento donde el médico escribe lo que halló al examinar el cuerpo.
+- **[escena del crimen](../../docs/glosarios/letra-e.md):** Lugar donde ocurrió un delito y donde pueden quedar huellas útiles.
+- **[estrías y marcas de percusión](../../docs/glosarios/letra-e.md):** Señales que un arma deja en balas y vainillas.
+- **[evidencia física](../../docs/glosarios/letra-e.md):** Objeto o rastro material que puede mostrar qué pasó en un hecho.
+- **[evidencia traza](../../docs/glosarios/letra-e.md):** Rastros muy pequeños, como fibras o pelos, que pueden vincular a personas con lugares.
+- **[fijación de la escena](../../docs/glosarios/letra-f.md):** Dejar registrada la escena por fotos, planos y descripción antes de moverla.
+- **[forensia digital](../../docs/glosarios/letra-f.md):** Es el análisis técnico de aparatos y redes para recuperar y preservar datos que sirvan como prueba.
+- **[fotografía métrica](../../docs/glosarios/letra-f.md):** Foto con una escala que permite medir lo fotografiado.
+- **[grafotecnia](../../docs/glosarios/letra-g.md):** Estudio de la letra y las firmas para saber quién las hizo.
+- **[huella latente](../../docs/glosarios/letra-h.md):** Huella dactilar casi invisible que se revela con técnicas especiales.
+- **[huella patente](../../docs/glosarios/letra-h.md):** Huella que se ve a simple vista.
+- **[indicio](../../docs/glosarios/letra-i.md):** Señal o rastro que sugiere que algo ocurrió, aunque por sí solo no lo prueba.
 - **[informe pericial](../../docs/glosarios/letra-i.md):** Documento escrito donde el perito explica su examen y conclusiones.
-- **[intervalo posmortem](../../docs/glosarios/letra-i.md):** Tiempo transcurrido desde la muerte.
-- **[lesiones autoinfligidas](../../docs/glosarios/letra-l.md):** Daños que una persona se causa a sí misma.
-- **[lesiones de defensa](../../docs/glosarios/letra-l.md):** Heridas que suelen aparecer en manos y brazos al intentar protegerse.
-- **[lesiones graves](../../docs/glosarios/letra-l.md):** Lesiones de mayor entidad, que dejan secuelas o incapacidad prolongada.
+- **[levantamiento de evidencia](../../docs/glosarios/letra-l.md):** Retiro cuidadoso de un rastro del lugar para llevarlo a análisis.
 - **[levantamiento del cadáver](../../docs/glosarios/letra-l.md):** Retiro oficial del cuerpo desde el lugar del hallazgo.
-- **[livideces cadavéricas](../../docs/glosarios/letra-l.md):** Manchas que se forman donde la sangre baja tras la muerte.
-- **[manera de muerte](../../docs/glosarios/letra-m.md):** Si la muerte fue natural, accidental, suicida u homicida.
-- **[marcadores STR](../../docs/glosarios/letra-m.md):** Trozos repetidos del ADN que varían entre personas y sirven para identificar.
-- **[mecanismo de muerte](../../docs/glosarios/letra-m.md):** Forma en que el cuerpo dejó de funcionar hasta fallecer.
-- **[medicina legal](../../docs/glosarios/letra-m.md):** Rama de la medicina que ayuda a la justicia con conocimientos médicos.
-- **[mezcla de ADN](../../docs/glosarios/letra-m.md):** Muestra con material genético de más de una persona.
+- **[luminol](../../docs/glosarios/letra-l.md):** Sustancia que brilla al contacto con restos que pueden ser sangre.
+- **[metadatos](../../docs/glosarios/letra-m.md):** Datos que acompañan a un archivo y dicen cuándo, cómo y con qué se creó.
+- **[minucias dactilares](../../docs/glosarios/letra-m.md):** Pequeños detalles de las líneas de los dedos que se comparan.
 - **[muestra biológica](../../docs/glosarios/letra-m.md):** Sangre, saliva u otro fluido del cuerpo que se analiza.
 - **[muestra dubitada](../../docs/glosarios/letra-m.md):** Rastro cuyo origen se desconoce y se quiere averiguar.
 - **[muestra indubitada](../../docs/glosarios/letra-m.md):** Muestra de la que se sabe con certeza de quién o de qué viene.
 - **[muestra testigo](../../docs/glosarios/letra-m.md):** Muestra tomada de una zona sin rastro para comparar y detectar contaminación.
-- **[odontología forense](../../docs/glosarios/letra-o.md):** Identificación de personas y lesiones a partir de los dientes.
+- **[niveles de proposición](../../docs/glosarios/letra-n.md):** Distinción entre preguntar de quién es un rastro, cómo llegó allí y si hubo delito.
 - **[patrón de manchas de sangre](../../docs/glosarios/letra-p.md):** Estudio de la forma de las manchas para reconstruir cómo se produjeron.
-- **[perfil de ADN](../../docs/glosarios/letra-p.md):** Es la huella genética de una persona, que sirve para identificarla comparando muestras de sangre, saliva u otros restos.
+- **[perímetro de seguridad](../../docs/glosarios/letra-p.md):** Zona acordonada para que nadie ingrese y altere la escena.
+- **[peritaje de accidentes de tránsito](../../docs/glosarios/letra-p.md):** Estudio técnico que explica cómo ocurrió un choque o atropello.
+- **[peritaje de incendios](../../docs/glosarios/letra-p.md):** Estudio para saber dónde y cómo empezó un incendio.
 - **[perito](../../docs/glosarios/letra-p.md):** Es un experto que, por su conocimiento especial, explica al tribunal asuntos técnicos de un caso.
-- **[población de referencia](../../docs/glosarios/letra-p.md):** Grupo de personas u objetos con el que se compara un rastro para saber qué tan raro es.
-- **[Protocolo de Estambul](../../docs/glosarios/letra-p.md):** Guía internacional para investigar y documentar la tortura.
+- **[planimetría forense](../../docs/glosarios/letra-p.md):** Plano que muestra dónde estaba cada cosa en la escena.
+- **[primer respondiente](../../docs/glosarios/letra-p.md):** Primer funcionario que llega a un hecho y cuida la escena.
+- **[principio de intercambio](../../docs/glosarios/letra-p.md):** Es la idea de que cuando dos cosas entran en contacto, siempre dejan algo una en la otra, y eso puede servir de pista.
+- **[prueba audiovisual](../../docs/glosarios/letra-p.md):** Imágenes, videos o grabaciones que se presentan para acreditar un hecho, como el registro de una cámara de seguridad.
 - **[prueba de certeza](../../docs/glosarios/letra-p.md):** Examen que confirma la identidad de una sustancia o rastro.
 - **[prueba de orientación](../../docs/glosarios/letra-p.md):** Examen rápido que sugiere qué puede ser algo, sin asegurarlo.
-- **[putrefacción](../../docs/glosarios/letra-p.md):** Descomposición del cuerpo por acción de microorganismos.
-- **[razón de verosimilitud](../../docs/glosarios/letra-r.md):** Comparación entre qué tan esperable es una prueba si una versión es cierta y si lo es la otra.
-- **[reacción en cadena de la polimerasa](../../docs/glosarios/letra-r.md):** Técnica que hace muchas copias de un trozo de ADN.
-- **[repetibilidad](../../docs/glosarios/letra-r.md):** Obtener lo mismo al repetir la medición en iguales condiciones.
-- **[reproducibilidad](../../docs/glosarios/letra-r.md):** Que otra persona o laboratorio llegue a un resultado equivalente.
+- **[reconstrucción de hechos](../../docs/glosarios/letra-r.md):** Intento de reproducir cómo ocurrió un hecho a partir de las evidencias.
+- **[reconstrucción virtual de la escena](../../docs/glosarios/letra-r.md):** Modelo digital del lugar para analizar posiciones y trayectorias.
 - **[residuos de disparo](../../docs/glosarios/letra-r.md):** Partículas que pueden quedar en manos o ropa al disparar.
-- **[rigor mortis](../../docs/glosarios/letra-r.md):** Endurecimiento de los músculos que aparece después de la muerte.
-- **[sensibilidad de una prueba](../../docs/glosarios/letra-s.md):** Capacidad de un examen para detectar lo que sí está presente.
-- **[Servicio Médico Legal](../../docs/glosarios/letra-s.md):** Es el organismo público de expertos que realiza autopsias, peritajes médicos y exámenes que piden fiscales y tribunales.
-- **[tanatología](../../docs/glosarios/letra-t.md):** Estudio de la muerte y de los cambios del cuerpo después de ella.
-- **[tortura](../../docs/glosarios/letra-t.md):** Daño grave, físico o mental, causado a una persona por funcionarios para castigarla u obtener algo.
-- **[toxicología forense](../../docs/glosarios/letra-t.md):** Detección de drogas, alcohol y venenos en el cuerpo o en muestras.
+- **[revelado de huellas](../../docs/glosarios/letra-r.md):** Hacer visible una huella que no se veía.
+- **[rótulo de evidencia](../../docs/glosarios/letra-r.md):** Etiqueta que identifica cada objeto recogido.
+- **[sello de seguridad](../../docs/glosarios/letra-s.md):** Precinto que muestra si alguien abrió un embalaje.
+- **[sesgo contextual](../../docs/glosarios/letra-s.md):** Información del caso que influye en la opinión de un experto sin que lo note.
+- **[sitio del suceso](../../docs/glosarios/letra-s.md):** Es el lugar donde ocurrió un delito y donde pueden estar las pruebas, que debe protegerse sin alterarlo.
+- **[tasa de error del método](../../docs/glosarios/letra-t.md):** Cada cuánto se equivoca una técnica cuando se pone a prueba.
 - **[transferencia secundaria de ADN](../../docs/glosarios/letra-t.md):** Rastro genético que llega a un lugar a través de otra persona u objeto.
+- **[trasposición de evidencia](../../docs/glosarios/letra-t.md):** Traspaso de rastros de un objeto o persona a otro por contacto.
 - **[validación de método](../../docs/glosarios/letra-v.md):** Demostrar con pruebas que una técnica sirve para lo que se usa.
+- **[verificación ciega](../../docs/glosarios/letra-v.md):** Un segundo experto revisa sin saber qué concluyó el primero.
 
 ## 🧪 Práctica y cierre
 
@@ -299,9 +287,9 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 ## 🧭 Rutas que incluyen este módulo
 
 - [Fiscalía](../../rutas/fiscalia.md)
-- [Sanitario](../../rutas/sanitario.md)
 - [Criminalística y forense](../../rutas/criminalistica.md)
 - [Perito judicial](../../rutas/perito.md)
+- [Policía y análisis de investigación](../../rutas/policia-investigativa.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

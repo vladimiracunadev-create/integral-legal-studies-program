@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 84 · Derecho electoral, partidos políticos y participación ciudadana
+# Módulo 84 · Proyecto final: juicio, recursos, ejecución y actualización
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,149 +16,152 @@
 
 ![Módulo 84](../../assets/modulos/modulo-84.svg)
 
-**Bloque I · Materias especiales y transversales** · 18 clases (15 de contenido y 3 de cierre) · Clases 84-01–84-18 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 19 clases (16 de contenido y 3 de cierre) · Clases 84-01–84-19 · Jurisdicción principal: Chile
 
-[← Módulo 83](modulo-83.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 85 →](modulo-85.md)
+[← Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 85 →](modulo-85.md)
 
 ## 🎯 Objetivo
 
-comprender el sistema electoral chileno, la organización de los partidos y los mecanismos de participación y control de la política.
+desarrollar un proyecto que recorra todo el ciclo de un conflicto, desde el juicio hasta la ejecución y la actualización normativa.
 
 ## 📖 De qué trata
 
-Este módulo explica cómo se organizan las elecciones y la vida política regulada por el Derecho. Parte del sufragio y los sistemas electorales, sigue con los órganos que administran y juzgan las elecciones, y recorre los partidos políticos, el financiamiento de la política, la propaganda y los mecanismos de participación directa. Termina con los delitos electorales y los vínculos entre dinero y política. Sirve para entender las reglas del juego democrático y para actuar en causas electorales.
+Reúne todo lo aprendido en un recorrido completo de un caso ficticio: definición, discusión y prueba, sentencia, recursos, cumplimiento y ejecución, con análisis ético, actualización, verificación de fuentes, presentación oral y plan de mejora profesional.
 
-Este módulo explica cómo se organiza el poder por medio del voto. Parte por el sufragio, el padrón y los principios del derecho electoral, y sigue con los sistemas electorales, o fórmulas que convierten votos en escaños. Para Chile se estudia la inscripción automática y el voto obligatorio, la administración de los procesos por el Servicio Electoral y la justicia electoral: el Tribunal Calificador de Elecciones y los tribunales electorales regionales.
+Este módulo es el cierre del bloque de práctica profesional: un proyecto que integra todo lo aprendido. Se lleva un caso FICTICIO completo, desde la definición del caso y el plan de trabajo hasta la discusión y la prueba, la sentencia y el análisis de su motivación, los recursos, el cumplimiento y la ejecución.
 
-Se revisan después las reclamaciones, la calificación y el escrutinio, y el mundo de los partidos políticos: su constitución, su democracia interna y la disolución. Una parte importante trata del dinero en la política: financiamiento público y privado, control del gasto electoral, rendición de cuentas y propaganda, con la franja televisiva. Se agregan los plebiscitos, consultas y otros mecanismos de democracia directa.
+Se agregan las dimensiones profesionales: análisis ético y de gestión del caso, informe de actualización normativa y jurisprudencial, verificación de fuentes con declaración del uso de IA, presentación oral del proyecto, evaluación de pares y plan de mejora. Algunas clases miran la etapa posterior a la sentencia: decidir con el cliente si se recurre, transacciones y acuerdos posteriores, plan de ejecución con investigación de bienes y control del cumplimiento de sentencias y acuerdos con hitos y recordatorios.
 
-La última parte estudia el lado sancionador y práctico: delitos electorales, cohecho vinculado a elecciones (la denominación exacta se verifica en la fuente oficial), transparencia de campañas, intervencionismo electoral, financiamiento irregular y los vínculos entre política y corrupción, junto con las audiencias y alegatos ante la justicia electoral. Quien lo termina sabe quién organiza una elección, cómo se reclama un resultado y qué conductas son infracciones o delitos.
+El módulo termina con el portafolio profesional y la planificación de la carrera jurídica. A diferencia de los demás, aquí el producto es un trabajo propio y verificable. La meta es demostrar, con un proyecto ordenado, que se sabe plantear un caso, sostenerlo con fuentes, defenderlo en audiencia, revisar su resultado y cuidar el cumplimiento.
 
 ![Recorrido de las clases del módulo 84](../../assets/modulos/modulo-84-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo abre el bloque de materias especiales y transversales. Retoma lo visto en derecho constitucional y administrativo sobre el Estado, los derechos políticos y la organización del poder, y lo especializa en la mecánica de elecciones y partidos. Viene después de la práctica profesional porque aplica sus habilidades: reclamar, alegar y probar ante tribunales especiales.
+Es el último módulo del bloque de práctica profesional, que viene del de clínica jurídica y de todos los anteriores. Si la clínica enseña las partes, el proyecto final exige armarlas en un solo producto coherente y evaluable.
 
-Da por sabidos los principios del Derecho constitucional, la separación de poderes y el procedimiento administrativo. No exige conocimientos de ciencia política.
+Da por sabido todo el recorrido: escritura, oratoria, prueba, ética, gestión, tecnología y simulaciones. Cada decisión del proyecto debe poder justificarse con lo aprendido.
 
-Habilita el estudio de otros módulos del bloque con un punto de contacto, como el de sociología jurídica, que analiza la participación y los movimientos sociales, y el de pueblos indígenas, donde se vuelven a ver derechos de participación. También prepara para entender los temas de transparencia y probidad que cruzan todo el sector público.
+Habilita el paso a las materias especiales y transversales del bloque siguiente, que se estudian con la mentalidad de aplicar y de verificar. Para quien ya terminó el programa, es también el punto de partida de una práctica de actualización permanente.
 
 ## 🧰 Antes de empezar
 
-Basta con conocer el funcionamiento general del Estado chileno y la idea de que votar es un derecho político. No se necesita militancia ni opinión política: el módulo estudia las reglas, no a los partidos concretos.
+Antes de empezar, reúne el portafolio de los módulos anteriores: escritos, fichas, rúbricas y evaluaciones. Sirven como insumo. No se necesita tema nuevo; se necesita orden.
 
-Hábitos propios: separar siempre la norma electoral de la opinión sobre ella; revisar la fecha de cada proceso o reforma; y comprobar cualquier dato de resultados o de gasto en la fuente oficial del organismo electoral. Los casos de estudio son FICTICIOS, con partidos y candidatos inventados.
+Hábitos propios: poner fechas intermedias de entrega, verificar cada cita al escribirla, no al final, y registrar el uso de IA desde el primer día. Pide a un compañero que revise tu proyecto con una lista de control antes de entregarlo.
 
-Los plazos de reclamación, las reglas de financiamiento y los umbrales cambian con las reformas; se verifican en la fuente oficial al desarrollar cada clase. No se citan números de normas.
+Todo el caso es FICTICIO y sin datos personales. Las normas citadas se verifican en la fuente oficial, con fecha de consulta, y las que no se puedan verificar se marcan como PENDIENTE DE VERIFICAR.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-84-01"></a>
-- **84-01 · Sufragio, padrón y principios del derecho electoral** — Explica qué es el sufragio, qué es el padrón y qué principios guían el derecho electoral. Sirve para comprender las bases de cualquier elección.  
-  <sub>[← 83-19](modulo-83.md#clase-83-19) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [84-02 →](#clase-84-02)</sub>
+- **84-01 · Definición del caso y plan de trabajo del proyecto** — Explica cómo definir el caso ficticio y organizar el trabajo del proyecto.  
+  <sub>[← 83-39](modulo-83.md#clase-83-39) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque H](../bloques/H/README.md) · [84-02 →](#clase-84-02)</sub>
 <a id="clase-84-02"></a>
-- **84-02 · Sistemas electorales y fórmulas de conversión de votos en escaños** — Compara las formas de convertir votos en cargos y muestra cómo cambian los resultados con cada fórmula. Se usan ejemplos FICTICIOS con números sencillos.  
-  <sub>[← 84-01](#clase-84-01) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [84-03 →](#clase-84-03)</sub>
+- **84-02 · Fase de discusión y prueba** — Guía el desarrollo del juicio simulado en sus etapas de discusión y prueba.  
+  <sub>[← 84-01](#clase-84-01) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque H](../bloques/H/README.md) · [84-03 →](#clase-84-03)</sub>
 <a id="clase-84-03"></a>
-- **84-03 · Inscripción automática y voto obligatorio en el sistema chileno** — Describe cómo se arma el padrón y qué significa que el voto sea obligatorio. El régimen vigente se verifica en la fuente oficial al desarrollar la clase.  
-  <sub>[← 84-02](#clase-84-02) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [84-04 →](#clase-84-04)</sub>
+- **84-03 · Sentencia y análisis de su motivación** — Enseña a leer una sentencia y examinar si está bien fundada.  
+  <sub>[← 84-02](#clase-84-02) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque H](../bloques/H/README.md) · [84-04 →](#clase-84-04)</sub>
 <a id="clase-84-04"></a>
-- **84-04 · Servicio Electoral y administración de los procesos electorales** — Presenta el órgano que organiza los procesos electorales y sus funciones principales. Sirve para saber a quién acudir en cada trámite.  
-  <sub>[← 84-03](#clase-84-03) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [84-05 →](#clase-84-05)</sub>
+- **84-04 · Recursos procedentes y fundamentación** — Explica cómo decidir si recurrir, qué recursos existen y cómo argumentarlos.  
+  <sub>[← 84-03](#clase-84-03) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque H](../bloques/H/README.md) · [84-05 →](#clase-84-05)</sub>
 <a id="clase-84-05"></a>
-- **84-05 · Tribunal Calificador de Elecciones y tribunales electorales regionales** — Explica qué órganos juzgan las elecciones y cómo se reparte su competencia. Sirve para entender dónde se reclama cada tipo de conflicto.  
-  <sub>[← 84-04](#clase-84-04) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [84-06 →](#clase-84-06)</sub>
+- **84-05 · Cumplimiento de la sentencia y ejecución** — Describe cómo se cumple lo resuelto y cómo se ejecuta cuando no se cumple.  
+  <sub>[← 84-04](#clase-84-04) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque H](../bloques/H/README.md) · [84-06 →](#clase-84-06)</sub>
 <a id="clase-84-06"></a>
-- **84-06 · Reclamaciones, calificación y escrutinio de elecciones** — Enseña las etapas desde el escrutinio hasta la proclamación y cuándo y cómo se puede reclamar. Los plazos se verifican en la fuente oficial.  
-  <sub>[← 84-05](#clase-84-05) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [84-07 →](#clase-84-07)</sub>
+- **84-06 · Análisis ético y de gestión del caso** — Guía una reflexión sobre los dilemas éticos y de gestión que surgieron en el caso.  
+  <sub>[← 84-05](#clase-84-05) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque H](../bloques/H/README.md) · [84-07 →](#clase-84-07)</sub>
 <a id="clase-84-07"></a>
-- **84-07 · Constitución, democracia interna y disolución de partidos políticos** — Explica cómo nace un partido, cómo deben funcionar sus órganos internos y en qué casos puede disolverse. Sirve para entender su estatuto jurídico.  
-  <sub>[← 84-06](#clase-84-06) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [84-08 →](#clase-84-08)</sub>
+- **84-07 · Informe de actualización normativa y jurisprudencial** — Enseña a revisar cambios en normas y jurisprudencia citando fuentes oficiales.  
+  <sub>[← 84-06](#clase-84-06) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque H](../bloques/H/README.md) · [84-08 →](#clase-84-08)</sub>
 <a id="clase-84-08"></a>
-- **84-08 · Financiamiento público y privado de la política** — Distingue las fuentes de dinero de la política y los límites que se imponen. Sirve para ver por qué se regula esta materia con rigor.  
-  <sub>[← 84-07](#clase-84-07) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [84-09 →](#clase-84-09)</sub>
+- **84-08 · Verificación de fuentes y declaración del uso de IA** — Explica cómo comprobar cada fuente del proyecto final y cómo declarar el uso de IA; la técnica general se estudia en el módulo de tecnología.  
+  <sub>[← 84-07](#clase-84-07) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque H](../bloques/H/README.md) · [84-09 →](#clase-84-09)</sub>
 <a id="clase-84-09"></a>
-- **84-09 · Control del gasto electoral y rendición de cuentas** — Explica cómo se controla el gasto de las campañas y cómo se rinden cuentas. Se muestran las obligaciones de candidatos y administradores electorales.  
-  <sub>[← 84-08](#clase-84-08) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [84-10 →](#clase-84-10)</sub>
+- **84-09 · Presentación oral del proyecto** — Enseña a exponer el proyecto final con claridad, buen orden y control del tiempo, y a responder preguntas con calma.  
+  <sub>[← 84-08](#clase-84-08) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque H](../bloques/H/README.md) · [84-10 →](#clase-84-10)</sub>
 <a id="clase-84-10"></a>
-- **84-10 · Propaganda electoral y franja televisiva** — Presenta las reglas sobre propaganda en distintos medios y cómo se asigna tiempo en televisión. Los detalles se verifican en la fuente oficial.  
-  <sub>[← 84-09](#clase-84-09) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [84-11 →](#clase-84-11)</sub>
+- **84-10 · Evaluación de pares y plan de mejora profesional** — Explica cómo evaluar el trabajo de otros con respeto y proponer metas de mejora.  
+  <sub>[← 84-09](#clase-84-09) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque H](../bloques/H/README.md) · [84-11 →](#clase-84-11)</sub>
 <a id="clase-84-11"></a>
-- **84-11 · Plebiscitos, consultas y mecanismos de democracia directa** — Compara plebiscitos, consultas y otras formas de decisión directa, y cuándo proceden. Sirve para ver cómo se complementa la democracia representativa.  
-  <sub>[← 84-10](#clase-84-10) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [84-12 →](#clase-84-12)</sub>
+- **84-11 · Portafolio profesional y planificación de la carrera jurídica** — Guía la construcción de un portafolio que muestre el recorrido y planifique la carrera.  
+  <sub>[← 84-10](#clase-84-10) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque H](../bloques/H/README.md) · [84-12 →](#clase-84-12)</sub>
 <a id="clase-84-12"></a>
-- **84-12 · Delitos electorales, cohecho político y transparencia de campañas** — Explica los delitos vinculados a las elecciones y las reglas de transparencia en las campañas; la denominación y el alcance de las figuras se verifican en la fuente oficial. Se estudian las conductas, sin referir casos reales.  
-  <sub>[← 84-11](#clase-84-11) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [84-13 →](#clase-84-13)</sub>
+- **84-12 · Revisión de la sentencia y decisión de recurrir con el cliente** — Enseña a conversar con el cliente sobre la decisión de recurrir y sus riesgos.  
+  <sub>[← 84-11](#clase-84-11) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque H](../bloques/H/README.md) · [84-13 →](#clase-84-13)</sub>
 <a id="clase-84-13"></a>
-- **84-13 · Audiencias y alegatos ante la justicia electoral** — Enseña cómo se prepara y se desarrolla una audiencia ante un tribunal electoral: orden de los argumentos y uso de la prueba. Se practica con un caso FICTICIO.  
-  <sub>[← 84-12](#clase-84-12) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [84-14 →](#clase-84-14)</sub>
+- **84-13 · Transacción y acuerdos posteriores a la sentencia** — Presenta cómo se puede llegar a un acuerdo después de una sentencia y cómo documentarlo.  
+  <sub>[← 84-12](#clase-84-12) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque H](../bloques/H/README.md) · [84-14 →](#clase-84-14)</sub>
 <a id="clase-84-14"></a>
-- **84-14 · Intervencionismo electoral: intervención de funcionarios en campañas y reflejo en la probidad** — Explica por qué se limita que autoridades y funcionarios intervengan en campañas y cómo se relaciona con la probidad. Se usan ejemplos FICTICIOS.  
-  <sub>[← 84-13](#clase-84-13) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [84-15 →](#clase-84-15)</sub>
+- **84-14 · Plan de ejecución: investigación de bienes y reunión de estrategia de cobro** — Enseña a investigar bienes del deudor y a planificar el cobro.  
+  <sub>[← 84-13](#clase-84-13) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque H](../bloques/H/README.md) · [84-15 →](#clase-84-15)</sub>
 <a id="clase-84-15"></a>
-- **84-15 · Financiamiento irregular de campañas y vínculos entre política y corrupción** — Analiza cómo el aporte irregular a campañas puede conectar con corrupción y cómo se previene. Se estudian mecanismos de control, sin casos reales.  
-  <sub>[← 84-14](#clase-84-14) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [84-16 →](#clase-84-16)</sub>
+- **84-15 · Revisión de cumplimiento de sentencias y acuerdos** — Enseña a comprobar con un criterio de revisión si lo ordenado se cumplió y qué hacer ante un incumplimiento, dentro del caso FICTICIO del proyecto.  
+  <sub>[← 84-14](#clase-84-14) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque H](../bloques/H/README.md) · [84-16 →](#clase-84-16)</sub>
 <a id="clase-84-16"></a>
-- **84-16 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 84-15](#clase-84-15) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [84-17 →](#clase-84-17)</sub>
+- **84-16 · Control del cumplimiento de sentencias y acuerdos: hitos, recordatorios y responsables** — Presenta una herramienta práctica de seguimiento de hitos, plazos y responsables; no repite el análisis jurídico de la ejecución.  
+  <sub>[← 84-15](#clase-84-15) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque H](../bloques/H/README.md) · [84-17 →](#clase-84-17)</sub>
 <a id="clase-84-17"></a>
-- **84-17 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 84-16](#clase-84-16) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [84-18 →](#clase-84-18)</sub>
+- **84-17 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 84-16](#clase-84-16) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque H](../bloques/H/README.md) · [84-18 →](#clase-84-18)</sub>
 <a id="clase-84-18"></a>
-- **84-18 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 84-17](#clase-84-17) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [85-01 →](modulo-85.md#clase-85-01)</sub>
+- **84-18 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 84-17](#clase-84-17) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque H](../bloques/H/README.md) · [84-19 →](#clase-84-19)</sub>
+<a id="clase-84-19"></a>
+- **84-19 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 84-18](#clase-84-18) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque H](../bloques/H/README.md) · [85-01 →](modulo-85.md#clase-85-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Sistema electoral
+### Plan de trabajo
 
-Es la fórmula que convierte votos en cargos. Ejemplo FICTICIO: con la misma cantidad de votos, dos fórmulas distintas pueden dar un número diferente de escaños a un partido.
+Es el calendario con hitos y responsables del proyecto. Evita dejar todo para el final.
 
-### Voto obligatorio e inscripción automática
+### Motivación de la sentencia
 
-Hoy los electores quedan inscritos automáticamente y votar es un deber con ciertas excepciones. Se estudia cómo se verifica en la fuente.
+Es el razonamiento por el cual el tribunal decide. Analizarla permite fundar un recurso con precisión.
 
-### Justicia electoral
+### Ejecución de la sentencia
 
-Son los tribunales que resuelven reclamaciones y califican elecciones, separados de los tribunales comunes.
+Es la etapa en que se hace cumplir lo ordenado. Ejemplo FICTICIO: se ubican bienes del deudor y se solicitan medidas para pagar la condena.
 
-### Control del gasto electoral
+### Informe de actualización
 
-Es la vigilancia de cuánto se gasta en campaña y quién financia. Busca igualdad entre candidatos y transparencia.
+Es el documento que revisa qué cambió en normas y jurisprudencia desde el inicio del caso y qué efecto tiene en la estrategia.
 
-### Democracia directa
+### Portafolio profesional
 
-Son mecanismos en que la ciudadanía decide o se pronuncia, como plebiscitos y consultas. Complementan, no reemplazan, la representación.
+Es el conjunto de trabajos que muestran tu competencia. Se acompaña de una reflexión sobre tus fortalezas y tu plan de mejora.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Confundir el Servicio Electoral con el Tribunal Calificador de Elecciones. | El primero administra los procesos; el segundo resuelve reclamaciones y califica elecciones. |
-| Pensar que todo reclamo electoral va a los tribunales comunes. | Hay tribunales y procedimientos especiales con plazos propios. |
-| Creer que financiar una campaña es un asunto privado. | Está regulado por límites, transparencia y rendición de cuentas. |
-| Mezclar propaganda con intervencionismo. | La propaganda es regulada; el intervencionismo es uso indebido de un cargo para influir en una elección. |
-| Entender el plebiscito como una elección más. | Tiene reglas, objeto y efectos distintos. |
-| Citar resultados electorales de memoria. | Se verifican en la fuente oficial con fecha de consulta. |
+| Armar el proyecto con casos reales. | Se usa un caso FICTICIO; los datos personales y expedientes reales están excluidos. |
+| Dejar la verificación de fuentes para el final. | Se verifica cada cita al incorporarla y se anota la fecha de consulta. |
+| Presentar un recurso sin analizar la motivación de la sentencia. | El recurso se funda en los puntos concretos de la motivación. |
+| Olvidar la ejecución. | Ganar no basta si no se cumple; se planifica la ejecución desde temprano. |
+| No declarar el uso de IA. | El uso de IA se declara y se documenta; la IA no es fuente. |
+| Ignorar la evaluación de pares. | La retroalimentación mejora el producto y forma criterio. |
 
 ## ✅ Al terminar podrás
 
-- explicarás cómo se organiza el sufragio y el padrón
-- compararás sistemas electorales y su efecto en la representación
-- distinguirás la función del Servicio Electoral y de la justicia electoral
-- explicarás las reglas de partidos políticos y su democracia interna
-- analizarás las reglas de financiamiento y control del gasto
-- identificarás los delitos e infracciones electorales
-- prepararás una reclamación o un alegato ante la justicia electoral
+- definirás un caso FICTICIO completo con plan de trabajo
+- desarrollarás la discusión y la prueba con coherencia
+- analizarás una sentencia y fundarás un recurso
+- planificarás la ejecución y el control del cumplimiento
+- actualizarás normas y jurisprudencia con fuentes verificadas
+- presentarás el proyecto oralmente y recibirás evaluación de pares
+- construirás un portafolio y un plan de carrera
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia primero el voto y los sistemas, luego las instituciones (Servicio Electoral y tribunales), después partidos y financiamiento, y por último delitos, sanciones y audiencias. Haz un diagrama del ciclo de una elección, desde la convocatoria hasta la calificación.
+Divide el proyecto en seis entregas: definición y plan, discusión y prueba, sentencia, recursos, ejecución y cierre profesional. Cada una con fecha propia. Usa las rúbricas de la clínica para autoevaluarte antes de cada entrega.
 
-Ejercicio útil: aplica dos fórmulas electorales a una elección FICTICIA y compara los resultados. En el laboratorio adversarial verifica una afirmación de IA sobre el sistema vigente en la fuente oficial. La evaluación aplicada pide redactar un esquema de reclamación. Cierra anotando las reglas que debes revisar por vigencia.
+En el laboratorio adversarial, somete el proyecto completo a una revisión crítica, buscando citas dudosas, saltos lógicos y errores de plazo. La evaluación aplicada es la presentación oral. Reserva tiempo para la actualización normativa y la declaración de uso de IA; son requisitos del proyecto.
 
 ## 🏛️ Fuentes del módulo
 
@@ -166,19 +169,18 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Servicio Electoral de Chile](https://www.servel.cl) | Padrón, procesos y financiamiento electoral |
-| [Tribunal Calificador de Elecciones](https://www.tricel.cl) | Calificación y reclamaciones |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de normas electorales |
-| [Cámara de Diputadas y Diputados](https://www.camara.cl) | Tramitación de proyectos sobre materia electoral |
+| [Poder Judicial](https://www.pjud.cl) | Sentencias y plataformas de tramitación |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Actualización normativa |
+| [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación de normas nuevas |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas de justicia y ejecución |
 
 ## 🔗 Dónde encaja
 
-Este módulo pertenece al [bloque I](../bloques/I/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+Este módulo pertenece al [bloque H](../bloques/H/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 09 · Teoría de la Constitución y bases de la institucionalidad](modulo-09.md)
-- [Módulo 12 · Orgánica del Estado: poderes, Congreso y proceso legislativo](modulo-12.md)
+- [Módulo 83 · Clínica jurídica y expedientes integrales](modulo-83.md)
 
 ## 📚 Clases
 
@@ -186,79 +188,76 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 84-01 | Sufragio, padrón y principios del derecho electoral | contenido | planificada |
-| 84-02 | Sistemas electorales y fórmulas de conversión de votos en escaños | contenido | planificada |
-| 84-03 | Inscripción automática y voto obligatorio en el sistema chileno | contenido | planificada |
-| 84-04 | Servicio Electoral y administración de los procesos electorales | contenido | planificada |
-| 84-05 | Tribunal Calificador de Elecciones y tribunales electorales regionales | contenido | planificada |
-| 84-06 | Reclamaciones, calificación y escrutinio de elecciones | contenido | planificada |
-| 84-07 | Constitución, democracia interna y disolución de partidos políticos | contenido | planificada |
-| 84-08 | Financiamiento público y privado de la política | contenido | planificada |
-| 84-09 | Control del gasto electoral y rendición de cuentas | contenido | planificada |
-| 84-10 | Propaganda electoral y franja televisiva | contenido | planificada |
-| 84-11 | Plebiscitos, consultas y mecanismos de democracia directa | contenido | planificada |
-| 84-12 | Delitos electorales, cohecho político y transparencia de campañas | contenido | planificada |
-| 84-13 | Audiencias y alegatos ante la justicia electoral | contenido | planificada |
-| 84-14 | Intervencionismo electoral: intervención de funcionarios en campañas y reflejo en la probidad | contenido | planificada |
-| 84-15 | Financiamiento irregular de campañas y vínculos entre política y corrupción | contenido | planificada |
-| 84-16 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 84-17 | Evaluación aplicada | cierre | planificada |
-| 84-18 | Integración y control de vigencia | cierre | planificada |
+| 84-01 | Definición del caso y plan de trabajo del proyecto | contenido | planificada |
+| 84-02 | Fase de discusión y prueba | contenido | planificada |
+| 84-03 | Sentencia y análisis de su motivación | contenido | planificada |
+| 84-04 | Recursos procedentes y fundamentación | contenido | planificada |
+| 84-05 | Cumplimiento de la sentencia y ejecución | contenido | planificada |
+| 84-06 | Análisis ético y de gestión del caso | contenido | planificada |
+| 84-07 | Informe de actualización normativa y jurisprudencial | contenido | planificada |
+| 84-08 | Verificación de fuentes y declaración del uso de IA | contenido | planificada |
+| 84-09 | Presentación oral del proyecto | contenido | planificada |
+| 84-10 | Evaluación de pares y plan de mejora profesional | contenido | planificada |
+| 84-11 | Portafolio profesional y planificación de la carrera jurídica | contenido | planificada |
+| 84-12 | Revisión de la sentencia y decisión de recurrir con el cliente | contenido | planificada |
+| 84-13 | Transacción y acuerdos posteriores a la sentencia | contenido | planificada |
+| 84-14 | Plan de ejecución: investigación de bienes y reunión de estrategia de cobro | contenido | planificada |
+| 84-15 | Revisión de cumplimiento de sentencias y acuerdos | contenido | planificada |
+| 84-16 | Control del cumplimiento de sentencias y acuerdos: hitos, recordatorios y responsables | contenido | planificada |
+| 84-17 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 84-18 | Evaluación aplicada | cierre | planificada |
+| 84-19 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-39 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
+36 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
 
-- **[aporte reservado](../../docs/glosarios/letra-a.md):** Una donación a una campaña cuyo autor no se hace público.
-- **[calificación de elecciones](../../docs/glosarios/letra-c.md):** La revisión oficial que declara válida una elección y proclama a los electos.
-- **[candidatura independiente](../../docs/glosarios/letra-c.md):** La de una persona que se presenta sin pertenecer a un partido.
-- **[ciudadanía](../../docs/glosarios/letra-c.md):** La condición que permite votar y ser elegido para cargos públicos.
-- **[cohecho electoral](../../docs/glosarios/letra-c.md):** Comprar o vender votos u ofrecer beneficios para influir en el voto.
-- **[consulta ciudadana](../../docs/glosarios/letra-c.md):** Votación no decisiva en que se pregunta la opinión de la comunidad.
-- **[democracia interna de partidos](../../docs/glosarios/letra-d.md):** Reglas para que los partidos decidan sus autoridades y candidatos con participación de sus miembros.
-- **[derecho a sufragio](../../docs/glosarios/letra-d.md):** El derecho a votar en las elecciones y consultas.
-- **[Derecho electoral](../../docs/glosarios/letra-d.md):** La rama del derecho que regula cómo se vota y se eligen autoridades.
-- **[distrito electoral](../../docs/glosarios/letra-d.md):** La zona geográfica donde se elige a ciertos candidatos.
-- **[escrutinio](../../docs/glosarios/letra-e.md):** El conteo de los votos.
-- **[financiamiento de campañas](../../docs/glosarios/letra-f.md):** El dinero con que se pagan las campañas electorales.
-- **[franja electoral](../../docs/glosarios/letra-f.md):** Los espacios de televisión gratuitos para propaganda de las candidaturas.
-- **[iniciativa popular de ley](../../docs/glosarios/letra-i.md):** La posibilidad de que la ciudadanía proponga una ley reuniendo firmas.
-- **[inscripción automática](../../docs/glosarios/letra-i.md):** Que las personas habilitadas queden en el padrón sin hacer trámites.
-- **[lista electoral](../../docs/glosarios/letra-l.md):** El conjunto de candidatos que se presenta junto en una elección.
-- **[mesa receptora de sufragios](../../docs/glosarios/letra-m.md):** La mesa donde se vota en cada local de votación.
-- **[militante](../../docs/glosarios/letra-m.md):** Persona afiliada a un partido político.
-- **[pacto electoral](../../docs/glosarios/letra-p.md):** Acuerdo entre partidos para competir juntos en una elección.
-- **[padrón electoral](../../docs/glosarios/letra-p.md):** La lista de las personas habilitadas para votar.
-- **[partido político](../../docs/glosarios/letra-p.md):** Organización de personas que busca participar en la vida pública y llegar a cargos de elección.
-- **[pérdida de la ciudadanía](../../docs/glosarios/letra-p.md):** Que una persona deja de poder votar y ser elegida por una causa que fija la Constitución.
-- **[plebiscito](../../docs/glosarios/letra-p.md):** Votación en que la ciudadanía decide directamente sobre una propuesta.
-- **[plebiscito constitucional](../../docs/glosarios/letra-p.md):** Votación en que la ciudadanía aprueba o rechaza un texto de Constitución o una reforma importante.
-- **[propaganda electoral](../../docs/glosarios/letra-p.md):** Mensajes para convencer de votar por una opción.
-- **[reclamación electoral](../../docs/glosarios/letra-r.md):** Presentación para impugnar el resultado o el proceso de una elección.
-- **[referéndum](../../docs/glosarios/letra-r.md):** Votación para aprobar o rechazar una decisión pública importante.
-- **[responsabilidad constitucional de partidos](../../docs/glosarios/letra-r.md):** La posibilidad de sancionar a un partido que atente contra los principios democráticos básicos.
-- **[segunda vuelta](../../docs/glosarios/letra-s.md):** Votación entre los dos más votados cuando nadie obtiene la mayoría necesaria.
-- **[Servicio Electoral](../../docs/glosarios/letra-s.md):** El organismo que administra el padrón y supervisa los procesos y gastos electorales.
-- **[sistema electoral](../../docs/glosarios/letra-s.md):** La forma en que los votos se transforman en cargos en cada elección.
-- **[sistema mayoritario](../../docs/glosarios/letra-s.md):** Sistema donde gana quien obtiene más votos.
-- **[sistema proporcional](../../docs/glosarios/letra-s.md):** Sistema donde los cargos se reparten según la proporción de votos de cada lista.
-- **[sufragio](../../docs/glosarios/letra-s.md):** El derecho y acto de votar para elegir autoridades o decidir una consulta.
-- **[Tribunal Calificador de Elecciones](../../docs/glosarios/letra-t.md):** El tribunal que revisa y declara oficialmente el resultado de elecciones importantes.
-- **[tribunal electoral regional](../../docs/glosarios/letra-t.md):** El tribunal que resuelve reclamos de elecciones en una región.
-- **[vocal de mesa](../../docs/glosarios/letra-v.md):** Persona designada para atender una mesa de votación el día de la elección.
-- **[voto obligatorio](../../docs/glosarios/letra-v.md):** El deber legal de ir a votar bajo sanción.
-- **[voto voluntario](../../docs/glosarios/letra-v.md):** El sistema en que cada persona decide si va a votar.
+- **[acta de acuerdo posterior al fallo](../../docs/glosarios/letra-a.md):** Escrito donde las partes fijan cómo cumplirán o ajustarán lo decidido.
+- **[acta de inicio del proyecto](../../docs/glosarios/letra-a.md):** Documento breve que fija qué se hará, con qué alcance, quién y cómo se revisará.
+- **[actualización normativa](../../docs/glosarios/letra-a.md):** Revisión de qué cambios en leyes o fallos afectan un tema.
+- **[admisibilidad del recurso](../../docs/glosarios/letra-a.md):** Si el recurso cumple los requisitos para que el tribunal lo estudie.
+- **[alucinación de la IA](../../docs/glosarios/letra-a.md):** Cuando una inteligencia artificial inventa con seguridad datos, citas o sentencias que no existen.
+- **[análisis de la motivación](../../docs/glosarios/letra-a.md):** Revisar si la sentencia explica de verdad por qué decidió así.
+- **[bitácora del proyecto](../../docs/glosarios/letra-b.md):** Diario breve de decisiones, cambios y motivos durante el trabajo.
+- **[calendario de pagos](../../docs/glosarios/letra-c.md):** Lista de cuánto y cuándo debe pagarse según lo acordado.
+- **[ciclo del conflicto](../../docs/glosarios/letra-c.md):** El recorrido completo de un problema: desde que nace hasta que se cumple la solución.
+- **[cláusula de incumplimiento](../../docs/glosarios/letra-c.md):** Parte del acuerdo que dice qué pasa si alguien no cumple.
+- **[consentimiento informado del cliente](../../docs/glosarios/letra-c.md):** El cliente decide después de entender opciones, riesgos y costos.
+- **[costo de cobranza](../../docs/glosarios/letra-c.md):** Lo que cuesta intentar cobrar, que puede superar lo recuperable.
+- **[criterios de aceptación](../../docs/glosarios/letra-c.md):** Las condiciones que un trabajo debe cumplir para darse por bueno.
+- **[cumplimiento de la sentencia](../../docs/glosarios/letra-c.md):** Hacer efectivo lo que ordenó el tribunal.
+- **[declaración de uso de IA](../../docs/glosarios/letra-d.md):** Aviso que indica si se usó inteligencia artificial en un trabajo y cómo.
+- **[defensa oral del proyecto](../../docs/glosarios/letra-d.md):** Explicar el trabajo ante una comisión y responder sus preguntas.
+- **[entregable](../../docs/glosarios/letra-e.md):** El producto concreto que hay que presentar al terminar una etapa.
+- **[estudio de solvencia](../../docs/glosarios/letra-e.md):** Averiguar si el deudor tiene con qué pagar antes de gastar en cobrarle.
+- **[evaluación de pares](../../docs/glosarios/letra-e.md):** Revisión del trabajo de alguien hecha por compañeros.
+- **[fecha de corte de la investigación](../../docs/glosarios/letra-f.md):** El día hasta el cual se revisaron las fuentes; lo posterior puede haber cambiado.
+- **[hito del proyecto](../../docs/glosarios/letra-h.md):** Punto de control que marca que una etapa importante quedó terminada.
+- **[hoja de seguimiento del cumplimiento](../../docs/glosarios/letra-h.md):** Planilla donde se anota qué debe cumplirse, quién, cuándo y qué falta.
+- **[informe de actualización jurídica](../../docs/glosarios/letra-i.md):** Documento que avisa qué cambió en normas o fallos y cómo afecta el caso.
+- **[lecciones aprendidas](../../docs/glosarios/letra-l.md):** Lo que conviene repetir o cambiar la próxima vez.
+- **[mapa del proceso](../../docs/glosarios/letra-m.md):** Dibujo de las etapas del juicio, sus decisiones y sus salidas.
+- **[matriz de decisión de recurrir](../../docs/glosarios/letra-m.md):** Cuadro para comparar si conviene impugnar: probabilidades, costos, plazos y riesgos.
+- **[matriz de responsables](../../docs/glosarios/letra-m.md):** Cuadro que dice quién hace, quién revisa y a quién se informa cada tarea.
+- **[motivación de la sentencia](../../docs/glosarios/letra-m.md):** Las razones que el juez explica por escrito para justificar su decisión, de modo que las partes entiendan por qué se resolvió así.
+- **[plan de desarrollo profesional](../../docs/glosarios/letra-p.md):** Metas concretas para seguir aprendiendo, con pasos y fechas.
+- **[plan de trabajo](../../docs/glosarios/letra-p.md):** Calendario y pasos para llevar a cabo un proyecto.
+- **[portafolio profesional](../../docs/glosarios/letra-p.md):** Carpeta con trabajos que muestran las habilidades de quien lo presenta.
+- **[recordatorio de vencimiento](../../docs/glosarios/letra-r.md):** Aviso anticipado para que ninguna fecha se pase.
+- **[registro de verificación de fuentes](../../docs/glosarios/letra-r.md):** Tabla que muestra cada cita, dónde se comprobó y cuándo.
+- **[retroalimentación entre pares](../../docs/glosarios/letra-r.md):** Comentarios de compañeros para mejorar el trabajo de cada uno.
+- **[tabla de agravios](../../docs/glosarios/letra-t.md):** Cuadro que junta cada defecto del fallo con el perjuicio y lo que se pide.
+- **[teoría del caso](../../docs/glosarios/letra-t.md):** Es la historia coherente que cada parte presenta en el juicio sobre qué pasó, apoyada en las pruebas y en la ley.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 84-16. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 84-17, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 84-17. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 84-18, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Asesor legislativo](../../rutas/asesor-legislativo.md)
-- [Derecho electoral y político](../../rutas/electoral-politico.md)
+- [Litigación](../../rutas/litigacion.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

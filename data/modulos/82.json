@@ -1,89 +1,89 @@
 {
- "de_que_trata": "Este módulo es el taller práctico del programa. Se aprende haciendo: tomar un caso desde la entrevista inicial hasta el informe final, con todas las etapas de por medio. Parte por la metodología de la clínica jurídica y sigue la secuencia natural de un expediente: entrevista al cliente, análisis y calificación jurídica, investigación de normas y jurisprudencia, estrategia procesal, expediente ficticio, redacción de la demanda o acusación, gestión de la prueba, simulación de audiencia, negociación y salida alternativa, informe al cliente y reflexión sobre el desempeño.\n\nA ello se agregan clases de simulaciones: juicio simulado completo, tribunal simulado de argumentación, deposiciones (institución del sistema estadounidense, con fines comparados), negociación, mediación y arbitraje con roles, audiencias progresivas, revisión por un equipo contrario y evaluación con rúbricas. Hay simulaciones específicas de audiencias penales (chilenas y estadounidenses), laborales, civiles y de familia, y clases de estrategia: fortaleza del caso, riesgos, defensa y acusación, reuniones de crisis y árboles de decisión.\n\nLa clínica de interés público añade litigio estratégico y trabajo con comunidades. Todo ocurre con casos FICTICIOS y sin datos personales. Quien lo termina ha pasado por el ciclo completo varias veces y puede llevar un caso con orden, evaluar sus riesgos y presentar sus decisiones con claridad.",
- "por_que_aqui": "Es el módulo de síntesis práctica del bloque. Viene después de escritura, oratoria, prueba, profesiones, ética, gestión, tribunales, tecnología y casos históricos, y los usa todos a la vez. Por eso va al final: sin esas piezas, la simulación sería solo un juego de roles.\n\nDa por sabidos los procesos civil, penal, laboral y de familia, y las técnicas de redacción y de interrogatorio. Se apoya en lo comparado: algunas simulaciones usan audiencias estadounidenses para contrastar con las chilenas.\n\nHabilita el proyecto final, donde se llevará un caso completo con juicio, recursos y ejecución, y prepara al lector para los módulos de materias especiales, que se estudian con esa mentalidad práctica. En este lugar de la ruta, el estudiante deja de aprender reglas aisladas y empieza a usarlas.",
- "antes_de_empezar": "Se espera haber leído los módulos previos del bloque de práctica, o al menos manejar sus ideas centrales. No se requiere experiencia real. Las simulaciones se hacen con roles rotativos, para que todos pasen por defensa, acusación, juez y observador.\n\nHábitos propios: documentar cada actuación en un expediente ficticio, escribir objetivos antes de cada simulación y pedir retroalimentación concreta. Se aprende más de lo que sale mal que de lo que sale bien, así que se anotan los errores sin ocultarlos.\n\nNingún caso usa personas ni expedientes reales; todos son FICTICIOS. Las reglas procesales de cada audiencia se verifican en la fuente oficial al desarrollar la clase.",
+ "de_que_trata": "Este módulo estudia la justicia desde sus fallas. Enseña un método para analizar casos históricos de manera crítica, sin quedarse en el relato, y se pregunta por qué ocurren los errores judiciales: pruebas defectuosas, reconocimientos equivocados, confesiones falsas, ciencia dudosa, presión pública, mala defensa o sesgos de quienes deciden.\n\nSe revisan los mecanismos que permiten corregir un error, como la revisión de sentencias de condenas erróneas, y la responsabilidad del Estado por error judicial. Se estudian juicios históricos y su impacto institucional, las crisis de confianza que producen y las reformas procesales motivadas por casos emblemáticos. La idea es entender cómo un hecho aislado puede llevar a cambios profundos en las reglas.\n\nEl módulo termina con lecciones de prevención y buenas prácticas, cómo reducir errores con mejores procedimientos de reconocimiento, control de pruebas periciales, defensa efectiva y transparencia. Los casos que se usan son FICTICIOS o descritos de manera general, sin datos personales ni expedientes reales; toda referencia a hechos históricos reales se verifica en fuente oficial. Se busca formar criterio, no escandalizar: aprender de los errores para ejercer con más cuidado.",
+ "por_que_aqui": "Este módulo viene después de prueba, ética y tecnología, porque necesita sus herramientas: para entender un error judicial hay que saber qué es una prueba pericial, cómo se valora un testimonio y qué deberes tiene cada profesional. Es una mirada de síntesis y de crítica dentro del bloque de práctica profesional.\n\nDa por sabidos los conceptos de debido proceso, prueba ilícita, valoración y recursos. No exige conocimientos de historia, aunque las clases dan el contexto necesario.\n\nHabilita los módulos de clínica jurídica y proyecto final, donde se aplican las lecciones de prevención, y el módulo de estadística, que profundiza en los errores de razonamiento sobre probabilidades. También conversa con el de sociología jurídica, que estudia la confianza en las instituciones.",
+ "antes_de_empezar": "Conviene tener ánimo de análisis más que de juicio moral. Estudiar errores no significa buscar culpables, sino identificar factores que se repiten y que pueden evitarse. Se espera una actitud respetuosa hacia las personas afectadas.\n\nHábitos propios: ante cada caso, escribe una línea de tiempo y marca en qué momento pudo corregirse el error; clasifica las causas (prueba, procedimiento, decisión, defensa); y separa hechos comprobados de interpretaciones. Todo caso usado en las clases es FICTICIO o presentado en términos generales.\n\nCuando se mencione una reforma o una cifra, se verifica en la fuente oficial al desarrollar la clase; no se citan datos de memoria.",
  "conceptos_clave": [
   {
-   "titulo": "Clínica jurídica",
-   "texto": "Es un espacio de aprendizaje en que se trabaja sobre casos con supervisión. Es como el internado de un estudiante de medicina: se aplica lo aprendido con guía."
+   "titulo": "Error judicial",
+   "texto": "Es una decisión que condena o absuelve de modo equivocado por fallas de prueba, de procedimiento o de razonamiento. Ejemplo FICTICIO: se condena a una persona por un reconocimiento hecho en malas condiciones."
   },
   {
-   "titulo": "Expediente ficticio",
-   "texto": "Es el conjunto ordenado de escritos, pruebas y resoluciones de un caso inventado. Permite practicar sin dañar a nadie."
+   "titulo": "Revisión de sentencias",
+   "texto": "Es el mecanismo excepcional para reabrir una condena cuando aparecen hechos nuevos o se demuestra un error grave."
   },
   {
-   "titulo": "Rúbrica",
-   "texto": "Es una tabla que describe qué se espera en cada nivel de desempeño. Hace objetiva la evaluación de una simulación."
+   "titulo": "Confesión falsa",
+   "texto": "Es una confesión que no refleja los hechos, producto de presión, engaño o vulnerabilidad. Por eso se exigen garantías al tomar declaraciones."
   },
   {
-   "titulo": "Revisión del equipo contrario",
-   "texto": "Un grupo ataca el caso para encontrar sus debilidades antes del juicio. Ejemplo FICTICIO: el equipo contrario muestra que una prueba clave depende de un solo testigo."
+   "titulo": "Ciencia dudosa",
+   "texto": "Son métodos periciales sin base científica sólida que se presentan con falsa certeza. Se combate exigiendo validez y tasas de error."
   },
   {
-   "titulo": "Árbol de decisión",
-   "texto": "Es un esquema que muestra opciones, probabilidades y costos. Ayuda a decidir si conviene conciliar, litigar o recurrir."
+   "titulo": "Reforma motivada por un caso",
+   "texto": "Una crisis puede llevar a cambiar leyes y prácticas. El análisis pregunta si el cambio corrigió la causa del problema o solo respondió a la presión."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Tomar la simulación como un ejercicio de actuación.",
-   "correccion": "Se evalúa el razonamiento y la técnica, no el dramatismo."
+   "error": "Culpar a una sola persona de un error colectivo.",
+   "correccion": "Los errores suelen tener varias causas encadenadas."
   },
   {
-   "error": "Saltarse la entrevista y empezar por la demanda.",
-   "correccion": "Sin hechos bien levantados, la calificación jurídica será débil."
+   "error": "Creer que un buen testigo no se equivoca.",
+   "correccion": "El reconocimiento y la memoria son falibles; se exigen procedimientos que reduzcan los errores."
   },
   {
-   "error": "Preparar solo el escrito y no la prueba.",
-   "correccion": "El caso se gana con prueba pertinente y bien incorporada."
+   "error": "Aceptar una pericia por la autoridad del perito.",
+   "correccion": "Se evalúa el método, la validez y el margen de error."
   },
   {
-   "error": "Negociar sin conocer la mejor y la peor alternativa.",
-   "correccion": "Se estima el resultado probable en juicio antes de negociar."
+   "error": "Reformar solo por impulso mediático.",
+   "correccion": "Una reforma necesita diagnóstico y evaluación; la clase muestra cómo analizar su efecto."
   },
   {
-   "error": "Ignorar los comentarios de los observadores.",
-   "correccion": "La retroalimentación es la parte central del aprendizaje."
+   "error": "Confundir revisión de sentencia con una tercera instancia.",
+   "correccion": "Es un recurso excepcional con causales específicas, que se verifican en la fuente."
   },
   {
-   "error": "Usar un caso real como material de práctica.",
-   "correccion": "Se trabaja solo con casos FICTICIOS y sin datos personales."
+   "error": "Usar casos reales sin verificar fuentes oficiales.",
+   "correccion": "Se trabaja con casos FICTICIOS o con hechos verificables en sitios institucionales."
   }
  ],
  "al_terminar": [
-  "conducirás una entrevista y levantarás los hechos de un caso",
-  "calificarás jurídicamente un conflicto y elegirás la vía procesal",
-  "armarás un expediente ficticio con escritos y prueba",
-  "participarás en una audiencia simulada con rol claro",
-  "evaluarás riesgos y propondrás una salida negociada",
-  "presentarás un informe al cliente con lenguaje claro",
-  "reflexionarás sobre tu desempeño con criterios objetivos"
+  "analizarás un caso de error judicial con un método ordenado",
+  "distinguirás las causas principales de un error judicial",
+  "explicarás cómo funciona la revisión de sentencias",
+  "evaluarás críticamente la prueba pericial y los reconocimientos",
+  "reconocerás cómo los casos emblemáticos impulsan reformas",
+  "explicarás la responsabilidad del Estado por error judicial",
+  "propondrás medidas de prevención y buenas prácticas"
  ],
- "como_estudiar": "Avanza por rondas. En la primera, un caso simple de principio a fin. En la segunda, un caso más complejo con audiencia. En la tercera, una simulación de juicio con roles rotativos. Después de cada ronda, completa la rúbrica y escribe tres mejoras concretas.\n\nUsa el laboratorio adversarial para someter tu caso al equipo contrario y a una IA que intente refutarlo, verificando sus citas en la fuente. La evaluación aplicada es un mini proyecto con entrevista, escrito y simulación. Guarda todo en un portafolio, que será base del proyecto final.",
+ "como_estudiar": "Estudia el método de casos en la primera clase y aplícalo a cada una de las siguientes. Para cada caso FICTICIO haz una ficha: hechos, decisión, error, causas, medidas posibles. Al final del módulo, compara tus fichas para detectar patrones.\n\nEn el laboratorio adversarial toma una narración de IA sobre un caso histórico y verifica cada dato en fuente oficial; verás cuánto se adorna. La evaluación aplicada pide diseñar un procedimiento de prevención para un tipo de error (reconocimiento o pericia). Anota al cierre las fuentes que debas volver a consultar.",
  "fuentes": [
   {
    "nombre": "Poder Judicial",
-   "descripcion": "Modelos de audiencias y estadísticas",
+   "descripcion": "Sentencias y organización de la justicia",
    "url": "https://www.pjud.cl"
   },
   {
    "nombre": "Defensoría Penal Pública",
-   "descripcion": "Práctica de defensa y audiencias penales",
+   "descripcion": "Defensa y casos de condenas erróneas",
    "url": "https://www.dpp.cl"
   },
   {
-   "nombre": "Ministerio Público",
-   "descripcion": "Práctica de acusación e investigación",
-   "url": "https://www.fiscaliadechile.cl"
+   "nombre": "Servicio Médico Legal",
+   "descripcion": "Pericias médicas y forenses",
+   "url": "https://www.sml.gob.cl"
   },
   {
-   "nombre": "Dirección del Trabajo",
-   "descripcion": "Procedimientos laborales previos y conciliación",
-   "url": "https://www.dt.gob.cl"
+   "nombre": "Instituto Nacional de Derechos Humanos",
+   "descripcion": "Garantías de las personas en el proceso",
+   "url": "https://www.indh.cl"
   },
   {
    "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Textos vigentes de normas procesales",
+   "descripcion": "Historia de las reformas procesales",
    "url": "https://www.bcn.cl"
   }
  ]

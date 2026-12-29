@@ -1,95 +1,95 @@
 {
- "de_que_trata": "Este módulo explica cómo el Derecho protege el medio ambiente y cómo decide qué proyectos pueden construirse. Parte por la Constitución y el derecho a vivir en un medio ambiente libre de contaminación, y por los principios que guían la materia: prevención, precaución y quien contamina paga. Luego presenta la ley de bases del medio ambiente y la institucionalidad: el Ministerio, el Servicio de Evaluación Ambiental y la Superintendencia del Medio Ambiente.\n\nLa segunda parte sigue la vida de un proyecto. Un proyecto FICTICIO, como una planta industrial, ingresa al Sistema de Evaluación de Impacto Ambiental con una declaración o un estudio, pasa por participación ciudadana y, si corresponde, consulta indígena, y termina con una resolución de calificación ambiental y sus recursos. Se suman las normas de calidad y de emisión y los planes de prevención y de descontaminación.\n\nLa tercera parte trata de control y reparación: fiscalización y sanción, programas de cumplimiento, autodenuncia, responsabilidad por daño ambiental y acción de reparación, y los Tribunales Ambientales con sus audiencias y alegatos. Se amplía a biodiversidad, áreas protegidas, recursos forestales, cambio climático, residuos y responsabilidad extendida del productor, y, como tema vecino, a los deberes sobre mascotas y animales de compañía, que se estudian por su lógica de deber, sanción y responsabilidad civil.\n\nEl lector aprende a seguir un proyecto de principio a fin y a distinguir qué autoridad decide cada cosa.",
- "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y responsabilidad del Estado, y Contratación pública, municipalidades, probidad y Contraloría. El Derecho ambiental es en buena parte derecho administrativo: permisos, fiscalización, sanciones y recursos contra actos de la autoridad. Sin esa base, la evaluación ambiental parece un trámite aislado.\n\nEs la puerta del Bloque F. De él dependen Aguas, minería y energía, que opera bajo el marco ambiental, y Urbanismo, construcción e inmobiliario, que comparte la lógica de permisos y planificación territorial. También se conecta con Pueblos indígenas y derecho, por la consulta indígena; con Pesca, acuicultura, recursos forestales y del mar; y con Emergencias, catástrofes y protección civil, por la gestión del riesgo.\n\nSu idea más útil para el resto del bloque es el esquema permiso previo, fiscalización, sanción y reclamo, que reaparece en cada sector.",
- "antes_de_empezar": "Conviene recordar cómo se estructuran los actos administrativos y qué es un recurso administrativo. No se necesita formación científica: los conceptos técnicos, como contaminante o emisión, se explican al paso. Es útil dibujar la línea de tiempo de un proyecto con cada organismo que interviene.\n\nUn hábito que rinde: ante cada instrumento ambiental, anota quién lo dicta, a quién obliga y quién fiscaliza. Las normas y los umbrales concretos se verifican en los sitios oficiales del Servicio de Evaluación Ambiental y de la Superintendencia del Medio Ambiente. Los casos son FICTICIOS, sin datos de proyectos reales.",
+ "de_que_trata": "Este módulo trata de dos protecciones que cuidan el mercado desde lados distintos. La primera es la libre competencia: que las empresas compitan de manera justa para que los precios sean razonables y haya innovación. Estudia el bien jurídico y los principios, el mercado relevante y el poder de mercado, la colusión y los carteles, el abuso de posición dominante, las prácticas verticales, el control de operaciones de concentración, la Fiscalía Nacional Económica, el Tribunal de Defensa de la Libre Competencia la delación compensada y las sanciones, incluido el delito de colusión.\n\nLa segunda es la protección de las personas consumidoras. Estudia el ámbito de la ley, los derechos básicos, los contratos de adhesión, las cláusulas abusivas, la publicidad engañosa, los deberes de información, la garantía legal, el derecho de retracto, el Servicio Nacional del Consumidor, las acciones colectivas, el comercio electrónico, la protección de datos del consumidor y el procedimiento ante los juzgados de policía local.\n\nSe muestra cómo una misma conducta, como un acuerdo de precios, daña a la vez al mercado y a las personas, y cómo cada sistema ofrece vías distintas. Todo con casos FICTICIOS: un acuerdo entre farmacias inventadas, una promoción engañosa, un contrato abusivo.",
+ "por_que_aqui": "El módulo requiere Obligaciones y Derecho tributario. Obligaciones, porque el derecho del consumidor modifica reglas de las obligaciones y los contratos. Derecho tributario figura como prerrequisito del temario como apoyo para leer las operaciones económicas de las empresas; su relación con este módulo es de contexto y no de contenido. Se estudia después de los módulos de sociedades, contratos comerciales y finanzas, que muestran a las empresas que aquí son reguladas.\n\nCierra el bloque de trabajo, empresa y finanzas, y abre la puerta a los sectores regulados del bloque siguiente: Derecho ambiental, Salud, Telecomunicaciones, Transporte y otros, donde la libre competencia y los derechos del consumidor reaparecen. También se conecta con Delitos económicos, por los delitos de colusión, y con Banca, mercado de valores y fintech, por los créditos de consumo.\n\nAl terminar, tendrás las dos mitades de esta regulación del mercado: la que cuida que existan competidores y la que cuida a la persona que compra.",
+ "antes_de_empezar": "No se requiere formación económica, aunque ayudan nociones de oferta y demanda. Un buen punto de partida es pensar en tu propia experiencia como consumidor: una promoción, una garantía, una compra en línea. Con esa experiencia, los conceptos se vuelven concretos.\n\nUn hábito que rinde: ante cada conducta, pregunta qué daño produce, a quién, y qué organismo actúa. Los montos de multas, los plazos y las reglas de procedimiento se verifican en la norma vigente y en los sitios de la Fiscalía Nacional Económica y del Servicio Nacional del Consumidor. Los casos son FICTICIOS.",
  "conceptos_clave": [
   {
-   "titulo": "Principios ambientales",
-   "texto": "Prevención actúa cuando el riesgo es conocido; precaución, cuando hay duda científica seria sobre un daño grave; contaminador pagador, cuando alguien debe asumir el costo del daño que causa. Son como tres lámparas que se encienden según lo que se sabe del riesgo."
+   "titulo": "Mercado relevante",
+   "texto": "Es el espacio de productos y zonas donde compiten las empresas. Sin definirlo, no se puede decir si una empresa tiene poder. Una panadería FICTICIA de pueblo no compite con una cadena nacional del mismo modo."
   },
   {
-   "titulo": "Evaluación de impacto ambiental",
-   "texto": "Es el procedimiento que revisa un proyecto antes de que se ejecute. Una declaración basta si no hay efectos significativos; si los hay, se exige un estudio más profundo con medidas de mitigación, reparación o compensación."
+   "titulo": "Colusión",
+   "texto": "Es el acuerdo entre competidores para subir precios, repartirse mercado o coordinar ofertas. Se considera especialmente grave porque elimina la competencia que debía existir. La delación compensada incentiva que un participante lo revele."
   },
   {
-   "titulo": "Participación ciudadana y consulta indígena",
-   "texto": "Las comunidades pueden opinar y las observaciones deben ser consideradas. La consulta indígena es un proceso especial cuando un proyecto afecta directamente a pueblos indígenas."
+   "titulo": "Abuso de posición dominante",
+   "texto": "Tener una posición fuerte no es ilícito; abusar de ella, sí. Por ejemplo, cobrar precios predatorios para sacar del mercado a un rival."
   },
   {
-   "titulo": "Fiscalización y programa de cumplimiento",
-   "texto": "La Superintendencia vigila el cumplimiento de las condiciones. Ante una infracción, una empresa FICTICIA puede proponer un programa de cumplimiento para corregir el problema en lugar de enfrentar de inmediato una sanción."
+   "titulo": "Cláusula abusiva",
+   "texto": "Es una cláusula de un contrato de adhesión que genera un desequilibrio injusto contra el consumidor. Puede quedar sin efecto aunque el consumidor haya firmado."
   },
   {
-   "titulo": "Daño ambiental",
-   "texto": "Es la pérdida o disminución significativa del medio ambiente. Quien lo causa por culpa o dolo debe repararlo. Los Tribunales Ambientales conocen estas demandas y otras reclamaciones contra actos de la autoridad."
+   "titulo": "Derecho de retracto y garantía legal",
+   "texto": "El retracto permite arrepentirse de ciertas compras a distancia dentro de un plazo; la garantía legal protege frente a productos defectuosos. Ambas tienen condiciones que se verifican en la norma."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que todo proyecto necesita un estudio de impacto ambiental.",
-   "correccion": "Solo ciertos proyectos ingresan al sistema y la vía depende de sus efectos."
+   "error": "Creer que tener mucha participación en un mercado es ilícito.",
+   "correccion": "Lo ilícito es abusar de ella o coordinarse para restringir la competencia."
   },
   {
-   "error": "Pensar que la Superintendencia aprueba los proyectos.",
-   "correccion": "La aprobación corresponde a la autoridad de evaluación; la Superintendencia fiscaliza y sanciona."
+   "error": "Pensar que la publicidad exagerada siempre es legal.",
+   "correccion": "La publicidad engañosa se sanciona y exige información veraz."
   },
   {
-   "error": "Confundir daño ambiental con cualquier contaminación.",
-   "correccion": "El daño ambiental tiene un concepto legal específico."
+   "error": "Confundir consumidor con cualquier comprador.",
+   "correccion": "La ley tiene un concepto específico de consumidor y proveedor."
   },
   {
-   "error": "Suponer que la participación ciudadana es solo informativa.",
-   "correccion": "Debe responderse y puede influir en la resolución."
+   "error": "Asumir que un reclamo se resuelve igual en todos los casos.",
+   "correccion": "Hay reclamos al proveedor, mediaciones, juicio en policía local y acciones colectivas."
   },
   {
-   "error": "Olvidar la dimensión climática y de residuos.",
-   "correccion": "El Derecho ambiental incluye cambio climático y responsabilidad extendida del productor."
+   "error": "Creer que la FNE sanciona directamente.",
+   "correccion": "Investiga y presenta el caso ante el tribunal especializado, que es quien decide."
   },
   {
-   "error": "Creer que los deberes sobre mascotas son parte de la evaluación de proyectos.",
-   "correccion": "Son un tema vecino, regulado por deberes del tenedor y responsabilidad civil; se estudia en este módulo por su estructura de deber, sanción y reparación y no porque pertenezca al sistema de evaluación."
+   "error": "Olvidar los datos personales del consumidor.",
+   "correccion": "Su tratamiento comercial tiene reglas y límites."
   }
  ],
  "al_terminar": [
-  "Podrás explicar el derecho a un medio ambiente libre de contaminación y los principios ambientales.",
-  "Podrás identificar los organismos ambientales y qué decide cada uno.",
-  "Podrás seguir un proyecto FICTICIO por el Sistema de Evaluación de Impacto Ambiental.",
-  "Podrás explicar el rol de la participación ciudadana y de la consulta indígena.",
-  "Podrás distinguir normas de calidad, normas de emisión y planes de descontaminación.",
-  "Podrás describir fiscalización, programa de cumplimiento y sanciones.",
-  "Podrás explicar la acción de reparación del daño ambiental y la competencia de los Tribunales Ambientales."
+  "Podrás explicar el bien jurídico de la libre competencia y definir un mercado relevante simple.",
+  "Podrás distinguir colusión, abuso de posición dominante y prácticas verticales.",
+  "Podrás explicar el control de concentraciones y la función de la FNE y del Tribunal.",
+  "Podrás describir la delación compensada y sus incentivos.",
+  "Podrás identificar derechos del consumidor, cláusulas abusivas y publicidad engañosa.",
+  "Podrás elegir la vía de reclamo de un consumidor: proveedor, SERNAC, policía local o acción colectiva.",
+  "Podrás preparar una audiencia o declaración en estos procedimientos con un caso FICTICIO."
  ],
- "como_estudiar": "Estudia por etapas: marco y principios, evaluación de proyectos, normas e instrumentos, fiscalización y responsabilidad, tribunales. Para cada etapa arma un diagrama de «quién, qué decide, qué recurso existe». Con un caso FICTICIO de una planta, recorre todo el camino, desde la declaración de impacto hasta una eventual demanda.\n\nEn el laboratorio adversarial se mezclan las atribuciones: un caso FICTICIO le asigna a la Superintendencia una decisión que corresponde al organismo que evalúa, y tu tarea es corregirlo y citar la fuente oficial. Luego resuelve la evaluación aplicada y la integración recorriendo el camino completo de la planta FICTICIA, y no uses una IA para fijar umbrales o plazos: nunca es fuente.",
+ "como_estudiar": "Estudia primero libre competencia, luego consumo. En cada parte, arma un cuadro de conducta, daño, organismo y vía. Después aplica el cuadro a un caso FICTICIO que mezcle ambos mundos, como un acuerdo de precios en una cadena de farmacias y sus efectos sobre las personas compradoras.\n\nEn el laboratorio adversarial te darán un caso FICTICIO con dos conductas parecidas, una colusión y una promoción engañosa, para que no las mezcles: nombra para cada una el daño, el organismo y la vía. Luego resuelve la evaluación aplicada y la integración, y comprueba en la fuente oficial montos, plazos y procedimientos; no uses un resumen de IA como fuente.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente de las normas ambientales, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente de las normas de libre competencia y de protección del consumidor, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Servicio de Evaluación Ambiental",
-   "descripcion": "Sistema de evaluación y guías de procedimiento.",
-   "url": "https://www.sea.gob.cl"
+   "nombre": "Fiscalía Nacional Económica",
+   "descripcion": "Casos, guías y criterios de libre competencia.",
+   "url": "https://www.fne.gob.cl"
   },
   {
-   "nombre": "Superintendencia del Medio Ambiente",
-   "descripcion": "Fiscalización, sanciones y programas de cumplimiento.",
-   "url": "https://portal.sma.gob.cl"
+   "nombre": "Tribunal de Defensa de la Libre Competencia",
+   "descripcion": "Sentencias y audiencias del tribunal que decide los casos de libre competencia.",
+   "url": "https://www.tdlc.cl"
   },
   {
-   "nombre": "Consejo de Defensa del Estado",
-   "descripcion": "Representación del Estado en acciones por daño ambiental; su alcance se verifica en la fuente oficial.",
-   "url": "https://www.cde.cl"
+   "nombre": "Servicio Nacional del Consumidor",
+   "descripcion": "Derechos del consumidor y procedimientos de reclamo.",
+   "url": "https://www.sernac.cl"
   },
   {
-   "nombre": "Contraloría General de la República",
-   "descripcion": "Control de legalidad de actos administrativos.",
-   "url": "https://www.contraloria.cl"
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Resoluciones de juzgados de policía local y de cortes en causas de consumo, que se citan con tribunal, rol y fecha.",
+   "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Conaf",
-   "descripcion": "Bosques y áreas protegidas: dónde mirar para los temas forestales y de conservación del módulo.",
-   "url": "https://www.conaf.cl"
+   "nombre": "Consejo para la Transparencia",
+   "descripcion": "Transparencia y acceso a la información pública; qué organismo vela por los datos personales del consumidor se verifica en la fuente oficial al desarrollar la clase.",
+   "url": "https://www.consejotransparencia.cl"
   }
  ]
 }

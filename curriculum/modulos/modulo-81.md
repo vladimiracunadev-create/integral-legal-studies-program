@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 81 · Casos históricos, errores judiciales y crisis
+# Módulo 81 · LegalTech, datos, ciberseguridad e inteligencia artificial jurídica
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,134 +16,194 @@
 
 ![Módulo 81](../../assets/modulos/modulo-81.svg)
 
-**Bloque H · Práctica profesional** · 13 clases (10 de contenido y 3 de cierre) · Clases 81-01–81-13 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 33 clases (30 de contenido y 3 de cierre) · Clases 81-01–81-33 · Jurisdicción principal: Chile
 
 [← Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 82 →](modulo-82.md)
 
 ## 🎯 Objetivo
 
-aprender de casos emblemáticos, errores de justicia y crisis institucionales para mejorar la práctica.
+usar y evaluar críticamente la tecnología en el ejercicio del Derecho, con atención a sus riesgos y límites.
 
 ## 📖 De qué trata
 
-Usa el estudio crítico de casos para aprender de las fallas de la justicia: causas de errores, condenas erróneas, reconocimientos, pericias dudosas, crisis de confianza y reformas. Se trabaja con método y respeto, sin reproducir datos de personas reales.
+Aborda cómo la tecnología cambia el Derecho: herramientas jurídicas, bases de datos, datos personales, ciberseguridad, evidencia digital, inteligencia artificial, blockchain y criptoactivos. Pone énfasis en verificar resultados, resguardar datos y asumir responsabilidad por el uso.
 
-Este módulo estudia la justicia desde sus fallas. Enseña un método para analizar casos históricos de manera crítica, sin quedarse en el relato, y se pregunta por qué ocurren los errores judiciales: pruebas defectuosas, reconocimientos equivocados, confesiones falsas, ciencia dudosa, presión pública, mala defensa o sesgos de quienes deciden.
+Este módulo estudia cómo la tecnología cambia el trabajo jurídico y qué riesgos trae. Parte por el panorama del LegalTech, la automatización de documentos, las bases de datos jurídicas y la analítica de jurisprudencia, y luego se detiene en la inteligencia artificial: sus fundamentos, los modelos de lenguaje, las alucinaciones, que producen citas inexistentes, y la responsabilidad humana de verificar.
 
-Se revisan los mecanismos que permiten corregir un error, como la revisión de sentencias de condenas erróneas, y la responsabilidad del Estado por error judicial. Se estudian juicios históricos y su impacto institucional, las crisis de confianza que producen y las reformas procesales motivadas por casos emblemáticos. La idea es entender cómo un hecho aislado puede llevar a cambios profundos en las reglas.
+A continuación se ocupa de los efectos sociales de la IA: sesgos algorítmicos, decisiones automatizadas, regulación comparada y uso de IA por tribunales, fiscalías y policías, junto con la auditoría independiente de algoritmos. En paralelo se estudian los datos y la seguridad: protección de datos personales, flujos transfronterizos, ciberseguridad, delitos informáticos, respuesta a incidentes y comités de datos y seguridad.
 
-El módulo termina con lecciones de prevención y buenas prácticas, cómo reducir errores con mejores procedimientos de reconocimiento, control de pruebas periciales, defensa efectiva y transparencia. Los casos que se usan son FICTICIOS o descritos de manera general, sin datos personales ni expedientes reales; toda referencia a hechos históricos reales se verifica en fuente oficial. Se busca formar criterio, no escandalizar: aprender de los errores para ejercer con más cuidado.
+Una tercera parte se ocupa de la prueba digital: evidencia electrónica, deepfakes, peritaje informático y autenticidad de documentos. Se agregan blockchain, contratos inteligentes y criptoactivos. El módulo cierra con una serie práctica: tipología de errores de IA, protocolo de verificación de una respuesta, confidencialidad al usar herramientas, declaración de uso y trazabilidad, taller de detección de errores en textos FICTICIOS y responsabilidad por daños causados por sistemas de IA. Es un módulo central para el criterio profesional de hoy.
 
 ![Recorrido de las clases del módulo 81](../../assets/modulos/modulo-81-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo viene después de prueba, ética y tecnología, porque necesita sus herramientas: para entender un error judicial hay que saber qué es una prueba pericial, cómo se valora un testimonio y qué deberes tiene cada profesional. Es una mirada de síntesis y de crítica dentro del bloque de práctica profesional.
+Este módulo sigue al de administración de tribunales y Oficina Judicial Virtual, que mostró la tecnología en el sistema de justicia, y amplía el panorama hacia el trabajo del abogado y los riesgos de la IA. Precede a los módulos de casos históricos, clínica jurídica y proyecto final, donde se exigirá declarar y verificar el uso de IA.
 
-Da por sabidos los conceptos de debido proceso, prueba ilícita, valoración y recursos. No exige conocimientos de historia, aunque las clases dan el contexto necesario.
+Da por sabidos los deberes éticos del módulo de ética, especialmente el secreto profesional y la veracidad, y las bases de la prueba. No exige programación; se explica cada concepto técnico en términos simples.
 
-Habilita los módulos de clínica jurídica y proyecto final, donde se aplican las lecciones de prevención, y el módulo de estadística, que profundiza en los errores de razonamiento sobre probabilidades. También conversa con el de sociología jurídica, que estudia la confianza en las instituciones.
+Es un módulo transversal: lo que aquí se aprende se aplica en todos los demás. Por eso esta ruta, y todo el programa, insiste en que la IA nunca es fuente, que su uso se declara y que todo lo que produce debe verificarse en la fuente oficial. Después de este módulo, ese hábito pasa a ser método.
 
 ## 🧰 Antes de empezar
 
-Conviene tener ánimo de análisis más que de juicio moral. Estudiar errores no significa buscar culpables, sino identificar factores que se repiten y que pueden evitarse. Se espera una actitud respetuosa hacia las personas afectadas.
+Se necesita la voluntad de desconfiar de lo que suena bien. Conviene haber usado alguna vez un asistente de IA para comprobar en carne propia cómo puede equivocarse con total seguridad.
 
-Hábitos propios: ante cada caso, escribe una línea de tiempo y marca en qué momento pudo corregirse el error; clasifica las causas (prueba, procedimiento, decisión, defensa); y separa hechos comprobados de interpretaciones. Todo caso usado en las clases es FICTICIO o presentado en términos generales.
+Hábitos propios: nunca pegar datos personales o confidenciales de clientes en una herramienta sin una política clara y autorizada; guardar el registro de instrucciones y respuestas; verificar cada norma, cada cita y cada fecha en la fuente oficial; y declarar el uso de IA en el trabajo que se entrega.
 
-Cuando se mencione una reforma o una cifra, se verifica en la fuente oficial al desarrollar la clase; no se citan datos de memoria.
+Cada regla sobre datos personales, ciberseguridad o regulación de IA se verifica en la fuente oficial al desarrollar la clase; no se cita ninguna norma desde la memoria. Los textos de práctica son FICTICIOS.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-81-01"></a>
-- **81-01 · Método de estudio de casos y su uso crítico** — Explica cómo se estudia un caso de manera crítica y cómo evitar extraer conclusiones apresuradas.  
-  <sub>[← 80-33](modulo-80.md#clase-80-33) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-02 →](#clase-81-02)</sub>
+- **81-01 · Panorama del LegalTech y su ecosistema** — Ofrece un mapa de las herramientas y empresas que aplican tecnología al trabajo jurídico.  
+  <sub>[← 80-16](modulo-80.md#clase-80-16) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-02 →](#clase-81-02)</sub>
 <a id="clase-81-02"></a>
-- **81-02 · Causas de los errores judiciales** — Presenta las causas más comunes de los errores judiciales, desde fallas de prueba hasta presiones institucionales.  
+- **81-02 · Automatización de documentos y flujos de trabajo** — Explica cómo se automatizan documentos y tareas repetitivas y qué cuidados se necesitan.  
   <sub>[← 81-01](#clase-81-01) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-03 →](#clase-81-03)</sub>
 <a id="clase-81-03"></a>
-- **81-03 · Condenas erróneas y revisión de sentencias** — Explica cómo se corrige una condena equivocada y qué vías de revisión existen.  
+- **81-03 · Bases de datos jurídicas y búsqueda de información legal** — Enseña cómo buscar con eficacia en bases oficiales y comerciales y cómo contrastar resultados.  
   <sub>[← 81-02](#clase-81-02) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-04 →](#clase-81-04)</sub>
 <a id="clase-81-04"></a>
-- **81-04 · Reconocimiento de testigos y confesiones falsas** — Describe por qué la memoria falla y por qué se pueden producir confesiones falsas.  
+- **81-04 · Analítica de datos y jurisprudencia cuantitativa** — Presenta cómo se analiza la jurisprudencia con datos y qué límites tiene esa información.  
   <sub>[← 81-03](#clase-81-03) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-05 →](#clase-81-05)</sub>
 <a id="clase-81-05"></a>
-- **81-05 · Prueba pericial defectuosa y ciencia dudosa** — Explica cómo una pericia débil puede influir en una decisión y cómo prevenirlo.  
+- **81-05 · Fundamentos de la inteligencia artificial aplicada al Derecho** — Explica en términos simples qué es la inteligencia artificial y cómo se relaciona con el Derecho.  
   <sub>[← 81-04](#clase-81-04) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-06 →](#clase-81-06)</sub>
 <a id="clase-81-06"></a>
-- **81-06 · Juicios históricos y su impacto institucional** — Muestra cómo ciertos procesos marcaron a las instituciones y qué enseñan hoy.  
+- **81-06 · Modelos de lenguaje en el trabajo jurídico** — Describe qué pueden y qué no pueden hacer estos modelos al apoyar un trabajo jurídico.  
   <sub>[← 81-05](#clase-81-05) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-07 →](#clase-81-07)</sub>
 <a id="clase-81-07"></a>
-- **81-07 · Crisis de confianza en el sistema judicial** — Describe qué ocurre cuando la ciudadanía duda de sus tribunales y cómo se recupera la confianza.  
+- **81-07 · Alucinaciones de la IA y citas inexistentes** — Explica por qué una IA puede inventar normas o sentencias y cómo detectarlo.  
   <sub>[← 81-06](#clase-81-06) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-08 →](#clase-81-08)</sub>
 <a id="clase-81-08"></a>
-- **81-08 · Reformas procesales motivadas por casos emblemáticos** — Explica cómo hechos que conmovieron a la sociedad dieron lugar a cambios legales.  
+- **81-08 · Verificación humana y responsabilidad por el uso de IA** — Enseña por qué la persona que firma el trabajo sigue siendo responsable y cómo documentar la revisión.  
   <sub>[← 81-07](#clase-81-07) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-09 →](#clase-81-09)</sub>
 <a id="clase-81-09"></a>
-- **81-09 · Responsabilidad del Estado por error judicial** — Presenta los principios por los cuales el Estado puede tener que reparar un error de la justicia. Se verifican las normas en la fuente oficial.  
+- **81-09 · Sesgos algorítmicos y decisiones automatizadas** — Explica cómo los algoritmos pueden reproducir prejuicios y qué derechos se afectan en decisiones automatizadas.  
   <sub>[← 81-08](#clase-81-08) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-10 →](#clase-81-10)</sub>
 <a id="clase-81-10"></a>
-- **81-10 · Lecciones de prevención y buenas prácticas** — Sintetiza prácticas que reducen el riesgo de errores y mejoran la calidad de la justicia.  
+- **81-10 · Regulación de la inteligencia artificial en perspectiva comparada** — Compara cómo distintos países regulan la inteligencia artificial y qué enseñan sus modelos.  
   <sub>[← 81-09](#clase-81-09) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-11 →](#clase-81-11)</sub>
 <a id="clase-81-11"></a>
-- **81-11 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **81-11 · Flujos transfronterizos de datos y estándares globales de privacidad** — Describe cómo se mueven los datos entre países y qué estándares existen.  
   <sub>[← 81-10](#clase-81-10) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-12 →](#clase-81-12)</sub>
 <a id="clase-81-12"></a>
-- **81-12 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **81-12 · Protección de datos personales y privacidad en el estudio jurídico** — Explica los deberes del estudio como responsable de datos de sus clientes.  
   <sub>[← 81-11](#clase-81-11) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-13 →](#clase-81-13)</sub>
 <a id="clase-81-13"></a>
-- **81-13 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 81-12](#clase-81-12) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [82-01 →](modulo-82.md#clase-82-01)</sub>
+- **81-13 · Ciberseguridad y protección de la información del cliente** — Presenta medidas básicas para proteger la información del cliente de accesos no autorizados.  
+  <sub>[← 81-12](#clase-81-12) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-14 →](#clase-81-14)</sub>
+<a id="clase-81-14"></a>
+- **81-14 · Delitos informáticos y respuesta a incidentes** — Describe tipos generales de delitos informáticos y cómo se responde de forma ordenada ante un incidente.  
+  <sub>[← 81-13](#clase-81-13) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-15 →](#clase-81-15)</sub>
+<a id="clase-81-15"></a>
+- **81-15 · Evidencia digital y su preservación** — Explica cómo se preserva un dato digital para que pueda usarse como prueba.  
+  <sub>[← 81-14](#clase-81-14) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-16 →](#clase-81-16)</sub>
+<a id="clase-81-16"></a>
+- **81-16 · Deepfakes y pruebas manipuladas** — Presenta cómo se identifican contenidos falsos creados por medios digitales y cómo afectan a la prueba.  
+  <sub>[← 81-15](#clase-81-15) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-17 →](#clase-81-17)</sub>
+<a id="clase-81-17"></a>
+- **81-17 · Peritaje informático y autenticidad de documentos digitales** — Explica cómo se determina si un documento digital es auténtico y qué hace el perito informático.  
+  <sub>[← 81-16](#clase-81-16) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-18 →](#clase-81-18)</sub>
+<a id="clase-81-18"></a>
+- **81-18 · Blockchain, contratos inteligentes y su valor jurídico** — Describe qué son estos conceptos y qué valor jurídico se les reconoce.  
+  <sub>[← 81-17](#clase-81-17) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-19 →](#clase-81-19)</sub>
+<a id="clase-81-19"></a>
+- **81-19 · Criptoactivos y activos digitales ante el Derecho** — Explica qué son los activos digitales y cómo los trata el Derecho.  
+  <sub>[← 81-18](#clase-81-18) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-20 →](#clase-81-20)</sub>
+<a id="clase-81-20"></a>
+- **81-20 · Comité de protección de datos y de ciberseguridad en la empresa** — Describe cómo se organiza una instancia interna que supervisa la protección de datos y la seguridad.  
+  <sub>[← 81-19](#clase-81-19) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-21 →](#clase-81-21)</sub>
+<a id="clase-81-21"></a>
+- **81-21 · Innovación y LegalTech: comités de tecnología y adopción en el estudio** — Explica cómo un estudio decide adoptar nuevas tecnologías de manera responsable.  
+  <sub>[← 81-20](#clase-81-20) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-22 →](#clase-81-22)</sub>
+<a id="clase-81-22"></a>
+- **81-22 · Seguridad y confidencialidad de la información: políticas y comités del estudio** — Presenta políticas internas que protegen la información y las personas a cargo de supervisarlas.  
+  <sub>[← 81-21](#clase-81-21) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-23 →](#clase-81-23)</sub>
+<a id="clase-81-23"></a>
+- **81-23 · Uso de inteligencia artificial por tribunales, fiscalías y policías: garantías, transparencia y límites** — Analiza qué garantías y límites deben aplicarse cuando los organismos del sistema usan estas herramientas.  
+  <sub>[← 81-22](#clase-81-22) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-24 →](#clase-81-24)</sub>
+<a id="clase-81-24"></a>
+- **81-24 · Tipología de errores de la inteligencia artificial en el trabajo jurídico** — Presenta una clasificación de los errores típicos de la IA aplicada al Derecho y cómo reconocerlos.  
+  <sub>[← 81-23](#clase-81-23) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-25 →](#clase-81-25)</sub>
+<a id="clase-81-25"></a>
+- **81-25 · Protocolo de verificación de una respuesta de IA: normas, citas, vigencia y jurisdicción** — Enseña a comprobar una respuesta de IA en fuentes oficiales: norma, cita, vigencia y jurisdicción.  
+  <sub>[← 81-24](#clase-81-24) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-26 →](#clase-81-26)</sub>
+<a id="clase-81-26"></a>
+- **81-26 · Confidencialidad y datos del cliente al usar herramientas de inteligencia artificial** — Explica qué información del cliente no debe ingresarse en una herramienta y qué medidas tomar.  
+  <sub>[← 81-25](#clase-81-25) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-27 →](#clase-81-27)</sub>
+<a id="clase-81-27"></a>
+- **81-27 · Declaración de uso de IA, trazabilidad, registro de instrucciones y versiones y revisión del trabajo asistido** — Describe cómo declarar el uso de IA, qué registros llevar y cómo revisar un trabajo apoyado en ella.  
+  <sub>[← 81-26](#clase-81-26) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-28 →](#clase-81-28)</sub>
+<a id="clase-81-28"></a>
+- **81-28 · Taller de detección de errores en textos jurídicos ficticios generados por IA** — Propone un ejercicio con textos ficticios con errores para entrenar la revisión crítica.  
+  <sub>[← 81-27](#clase-81-27) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-29 →](#clase-81-29)</sub>
+<a id="clase-81-29"></a>
+- **81-29 · Responsabilidad penal y civil por daños causados por sistemas de inteligencia artificial** — Presenta los criterios para establecer quién responde cuando un sistema causa un daño.  
+  <sub>[← 81-28](#clase-81-28) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-30 →](#clase-81-30)</sub>
+<a id="clase-81-30"></a>
+- **81-30 · Auditoría independiente de algoritmos en la justicia: modelos y experiencias comparadas** — Explica cómo se revisan de manera independiente los algoritmos usados en la justicia y qué experiencias existen.  
+  <sub>[← 81-29](#clase-81-29) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-31 →](#clase-81-31)</sub>
+<a id="clase-81-31"></a>
+- **81-31 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 81-30](#clase-81-30) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-32 →](#clase-81-32)</sub>
+<a id="clase-81-32"></a>
+- **81-32 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 81-31](#clase-81-31) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-33 →](#clase-81-33)</sub>
+<a id="clase-81-33"></a>
+- **81-33 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 81-32](#clase-81-32) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [82-01 →](modulo-82.md#clase-82-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Error judicial
+### Alucinación
 
-Es una decisión que condena o absuelve de modo equivocado por fallas de prueba, de procedimiento o de razonamiento. Ejemplo FICTICIO: se condena a una persona por un reconocimiento hecho en malas condiciones.
+Es cuando un modelo de lenguaje inventa datos, normas o sentencias que parecen reales. Ejemplo FICTICIO: una IA cita una sentencia con rol y fecha plausibles que no existe.
 
-### Revisión de sentencias
+### Verificación humana
 
-Es el mecanismo excepcional para reabrir una condena cuando aparecen hechos nuevos o se demuestra un error grave.
+Todo texto asistido por IA debe ser revisado por una persona que responde por él. Es la última barrera antes de firmar.
 
-### Confesión falsa
+### Sesgo algorítmico
 
-Es una confesión que no refleja los hechos, producto de presión, engaño o vulnerabilidad. Por eso se exigen garantías al tomar declaraciones.
+Es cuando un sistema reproduce prejuicios de los datos con que se entrenó y perjudica a ciertos grupos. Por eso se auditan los algoritmos usados en justicia.
 
-### Ciencia dudosa
+### Cadena de preservación digital
 
-Son métodos periciales sin base científica sólida que se presentan con falsa certeza. Se combate exigiendo validez y tasas de error.
+Es el registro de cómo se obtuvo y se conservó una evidencia electrónica para demostrar que no fue alterada.
 
-### Reforma motivada por un caso
+### Deepfake
 
-Una crisis puede llevar a cambiar leyes y prácticas. El análisis pregunta si el cambio corrigió la causa del problema o solo respondió a la presión.
+Es un video, audio o imagen creados o alterados con IA que simulan ser reales. Plantea desafíos nuevos de autenticidad.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Culpar a una sola persona de un error colectivo. | Los errores suelen tener varias causas encadenadas. |
-| Creer que un buen testigo no se equivoca. | El reconocimiento y la memoria son falibles; se exigen procedimientos que reduzcan los errores. |
-| Aceptar una pericia por la autoridad del perito. | Se evalúa el método, la validez y el margen de error. |
-| Reformar solo por impulso mediático. | Una reforma necesita diagnóstico y evaluación; la clase muestra cómo analizar su efecto. |
-| Confundir revisión de sentencia con una tercera instancia. | Es un recurso excepcional con causales específicas, que se verifican en la fuente. |
-| Usar casos reales sin verificar fuentes oficiales. | Se trabaja con casos FICTICIOS o con hechos verificables en sitios institucionales. |
+| Usar la respuesta de una IA como fuente. | La IA nunca es fuente; se contrasta con la norma, la sentencia o la doctrina oficial. |
+| Subir documentos de clientes a una herramienta sin revisar condiciones. | Se aplica una política de confidencialidad y se evita el ingreso de datos sensibles. |
+| Creer que una cita con formato correcto es verdadera. | El formato no prueba nada; se busca en el sitio oficial. |
+| Pensar que un sistema automatizado decide con neutralidad. | Puede reproducir sesgos; se exige transparencia y revisión humana. |
+| Descuidar la ciberseguridad del estudio. | La seguridad es un deber hacia el cliente; incluye contraseñas, copias y respuesta a incidentes. |
+| Aceptar un audio o video sin analizar su autenticidad. | Se pide peritaje y se revisa su origen y su integridad. |
 
 ## ✅ Al terminar podrás
 
-- analizarás un caso de error judicial con un método ordenado
-- distinguirás las causas principales de un error judicial
-- explicarás cómo funciona la revisión de sentencias
-- evaluarás críticamente la prueba pericial y los reconocimientos
-- reconocerás cómo los casos emblemáticos impulsan reformas
-- explicarás la responsabilidad del Estado por error judicial
-- propondrás medidas de prevención y buenas prácticas
+- explicarás qué hacen y qué no hacen los modelos de lenguaje
+- aplicarás un protocolo de verificación a una respuesta de IA
+- detectarás las alucinaciones y las citas inexistentes
+- protegerás datos y confidencialidad al usar herramientas digitales
+- distinguirás los riesgos de sesgo y de decisiones automatizadas
+- reconocerás los desafíos de la prueba digital y los deepfakes
+- declararás y documentarás el uso de IA en tu trabajo
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia el método de casos en la primera clase y aplícalo a cada una de las siguientes. Para cada caso FICTICIO haz una ficha: hechos, decisión, error, causas, medidas posibles. Al final del módulo, compara tus fichas para detectar patrones.
+Haz el módulo en tres tramos: panorama y herramientas, IA y sus riesgos, datos, seguridad y prueba digital. Mantén durante todo el módulo un cuaderno de pruebas: cada vez que uses una herramienta, anota la pregunta, la respuesta y lo que comprobaste en la fuente.
 
-En el laboratorio adversarial toma una narración de IA sobre un caso histórico y verifica cada dato en fuente oficial; verás cuánto se adorna. La evaluación aplicada pide diseñar un procedimiento de prevención para un tipo de error (reconocimiento o pericia). Anota al cierre las fuentes que debas volver a consultar.
+En los talleres de detección de errores trabaja con textos FICTICIOS que contienen fallas conocidas y marca cada una. En el laboratorio adversarial intenta engañar a una IA con una pregunta capciosa y registra cómo responde. La evaluación aplicada exige entregar un texto con declaración de uso y verificación de cada cita. Cierra con tu propia política de uso responsable de IA.
 
 ## 🏛️ Fuentes del módulo
 
@@ -151,11 +211,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Poder Judicial](https://www.pjud.cl) | Sentencias y organización de la justicia |
-| [Defensoría Penal Pública](https://www.dpp.cl) | Defensa y casos de condenas erróneas |
-| [Servicio Médico Legal](https://www.sml.gob.cl) | Pericias médicas y forenses |
-| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Garantías de las personas en el proceso |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Historia de las reformas procesales |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de normas sobre datos y delitos informáticos |
+| [Poder Judicial](https://www.pjud.cl) | Uso de tecnologías en la justicia |
+| [Ministerio Público](https://www.fiscaliadechile.cl) | Investigación de delitos informáticos y evidencia digital |
+| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Acceso a información pública; la autoridad vigente en protección de datos personales se verifica en su portal oficial al desarrollar la clase |
+| [Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos](https://www.ohchr.org) | Estándares sobre tecnología y derechos |
 
 ## 🔗 Dónde encaja
 
@@ -163,8 +223,8 @@ Este módulo pertenece al [bloque H](../bloques/H/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 75 · Teoría y estrategia de la prueba](modulo-75.md)
-- [Módulo 77 · Ética y deontología profesional](modulo-77.md)
+- [Módulo 74 · Escritura jurídica y técnica legislativa](modulo-74.md)
+- [Módulo 76 · Teoría y estrategia de la prueba](modulo-76.md)
 
 ## 📚 Clases
 
@@ -172,69 +232,75 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 81-01 | Método de estudio de casos y su uso crítico | contenido | planificada |
-| 81-02 | Causas de los errores judiciales | contenido | planificada |
-| 81-03 | Condenas erróneas y revisión de sentencias | contenido | planificada |
-| 81-04 | Reconocimiento de testigos y confesiones falsas | contenido | planificada |
-| 81-05 | Prueba pericial defectuosa y ciencia dudosa | contenido | planificada |
-| 81-06 | Juicios históricos y su impacto institucional | contenido | planificada |
-| 81-07 | Crisis de confianza en el sistema judicial | contenido | planificada |
-| 81-08 | Reformas procesales motivadas por casos emblemáticos | contenido | planificada |
-| 81-09 | Responsabilidad del Estado por error judicial | contenido | planificada |
-| 81-10 | Lecciones de prevención y buenas prácticas | contenido | planificada |
-| 81-11 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 81-12 | Evaluación aplicada | cierre | planificada |
-| 81-13 | Integración y control de vigencia | cierre | planificada |
+| 81-01 | Panorama del LegalTech y su ecosistema | contenido | planificada |
+| 81-02 | Automatización de documentos y flujos de trabajo | contenido | planificada |
+| 81-03 | Bases de datos jurídicas y búsqueda de información legal | contenido | planificada |
+| 81-04 | Analítica de datos y jurisprudencia cuantitativa | contenido | planificada |
+| 81-05 | Fundamentos de la inteligencia artificial aplicada al Derecho | contenido | planificada |
+| 81-06 | Modelos de lenguaje en el trabajo jurídico | contenido | planificada |
+| 81-07 | Alucinaciones de la IA y citas inexistentes | contenido | planificada |
+| 81-08 | Verificación humana y responsabilidad por el uso de IA | contenido | planificada |
+| 81-09 | Sesgos algorítmicos y decisiones automatizadas | contenido | planificada |
+| 81-10 | Regulación de la inteligencia artificial en perspectiva comparada | contenido | planificada |
+| 81-11 | Flujos transfronterizos de datos y estándares globales de privacidad | contenido | planificada |
+| 81-12 | Protección de datos personales y privacidad en el estudio jurídico | contenido | planificada |
+| 81-13 | Ciberseguridad y protección de la información del cliente | contenido | planificada |
+| 81-14 | Delitos informáticos y respuesta a incidentes | contenido | planificada |
+| 81-15 | Evidencia digital y su preservación | contenido | planificada |
+| 81-16 | Deepfakes y pruebas manipuladas | contenido | planificada |
+| 81-17 | Peritaje informático y autenticidad de documentos digitales | contenido | planificada |
+| 81-18 | Blockchain, contratos inteligentes y su valor jurídico | contenido | planificada |
+| 81-19 | Criptoactivos y activos digitales ante el Derecho | contenido | planificada |
+| 81-20 | Comité de protección de datos y de ciberseguridad en la empresa | contenido | planificada |
+| 81-21 | Innovación y LegalTech: comités de tecnología y adopción en el estudio | contenido | planificada |
+| 81-22 | Seguridad y confidencialidad de la información: políticas y comités del estudio | contenido | planificada |
+| 81-23 | Uso de inteligencia artificial por tribunales, fiscalías y policías: garantías, transparencia y límites | contenido | planificada |
+| 81-24 | Tipología de errores de la inteligencia artificial en el trabajo jurídico | contenido | planificada |
+| 81-25 | Protocolo de verificación de una respuesta de IA: normas, citas, vigencia y jurisdicción | contenido | planificada |
+| 81-26 | Confidencialidad y datos del cliente al usar herramientas de inteligencia artificial | contenido | planificada |
+| 81-27 | Declaración de uso de IA, trazabilidad, registro de instrucciones y versiones y revisión del trabajo asistido | contenido | planificada |
+| 81-28 | Taller de detección de errores en textos jurídicos ficticios generados por IA | contenido | planificada |
+| 81-29 | Responsabilidad penal y civil por daños causados por sistemas de inteligencia artificial | contenido | planificada |
+| 81-30 | Auditoría independiente de algoritmos en la justicia: modelos y experiencias comparadas | contenido | planificada |
+| 81-31 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 81-32 | Evaluación aplicada | cierre | planificada |
+| 81-33 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-34 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
+16 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
 
-- **[administración doble ciego del reconocimiento](../../docs/glosarios/letra-a.md):** Quien muestra las fotos tampoco sabe quién es el sospechoso.
-- **[análisis de incidentes sin culpa](../../docs/glosarios/letra-a.md):** Revisar un error para aprender de él, sin partir buscando a quién castigar.
-- **[caso emblemático](../../docs/glosarios/letra-c.md):** Caso muy conocido que provocó cambios o debates en el sistema.
-- **[causa raíz](../../docs/glosarios/letra-c.md):** La razón de fondo por la que algo falló, no solo el último tropiezo.
-- **[ciencia dudosa](../../docs/glosarios/letra-c.md):** Pruebas periciales sin base científica sólida.
-- **[condena errónea](../../docs/glosarios/letra-c.md):** Condena de una persona que en realidad no cometió el delito.
-- **[confesión falsa](../../docs/glosarios/letra-c.md):** Declaración de culpa de alguien que no cometió el hecho, por presión o error.
-- **[confesión inducida](../../docs/glosarios/letra-c.md):** Admitir un hecho porque la forma del interrogatorio empuja a hacerlo.
-- **[confianza del testigo](../../docs/glosarios/letra-c.md):** La seguridad con que alguien afirma algo no garantiza que sea cierto.
-- **[contaminación de la muestra](../../docs/glosarios/letra-c.md):** Cuando a una muestra le llega material ajeno y el resultado deja de ser confiable.
-- **[contaminación del testimonio](../../docs/glosarios/letra-c.md):** Cuando lo que el testigo oye o ve después termina metido en su recuerdo.
-- **[crisis institucional](../../docs/glosarios/letra-c.md):** Momento en que una institución deja de funcionar o de ser creída como antes.
-- **[efecto de focalización en el arma](../../docs/glosarios/letra-e.md):** Un arma acapara la atención y se recuerdan peor otros detalles.
-- **[entrevista investigativa no sugestiva](../../docs/glosarios/letra-e.md):** Preguntar de forma abierta para que la persona cuente, sin ponerle palabras en la boca.
-- **[error judicial](../../docs/glosarios/letra-e.md):** Decisión de un tribunal que resulta equivocada. Solo en casos graves y declarados por la Corte Suprema, como una condena injustificada en lo penal, da derecho a indemnización del Estado.
-- **[evidencia exculpatoria](../../docs/glosarios/letra-e.md):** Antecedente que ayuda a mostrar que la persona no es responsable.
-- **[exoneración](../../docs/glosarios/letra-e.md):** Reconocer que una persona condenada o acusada no era responsable.
-- **[incentivo del testigo](../../docs/glosarios/letra-i.md):** Beneficio que puede llevar a alguien a declarar lo que conviene.
-- **[juicio paralelo](../../docs/glosarios/letra-j.md):** Cuando los medios o las redes «condenan» a alguien antes que el tribunal.
-- **[legitimidad judicial](../../docs/glosarios/letra-l.md):** La razón por la que la gente acepta las decisiones de los jueces.
-- **[memoria histórica judicial](../../docs/glosarios/letra-m.md):** Recordar cómo actuó la justicia en momentos graves para no repetir sus faltas.
-- **[método del caso](../../docs/glosarios/letra-m.md):** Aprender estudiando un asunto concreto: qué pasó, qué se decidió y qué habría podido hacerse mejor.
-- **[populismo penal](../../docs/glosarios/letra-p.md):** Responder a un caso que causa conmoción endureciendo penas sin estudiar si sirve.
-- **[reapertura del caso](../../docs/glosarios/letra-r.md):** Volver a examinar un asunto porque aparecen antecedentes nuevos.
-- **[reconocimiento de personas](../../docs/glosarios/letra-r.md):** Cuando un testigo señala a alguien como autor, por ejemplo en una rueda.
-- **[reforma reactiva](../../docs/glosarios/letra-r.md):** Cambio de reglas impulsado por un caso que causó gran impacto.
-- **[registro audiovisual del interrogatorio](../../docs/glosarios/letra-r.md):** Grabar el interrogatorio permite revisar después cómo se preguntó y qué se respondió.
-- **[responsabilidad del Estado por error judicial](../../docs/glosarios/letra-r.md):** Posibilidad de que el Estado indemnice a quien fue perjudicado por una decisión judicial errónea.
-- **[retroalimentación al testigo](../../docs/glosarios/letra-r.md):** Decirle al testigo que «acertó» y con eso inflar su seguridad.
-- **[revisión integral de condenas](../../docs/glosarios/letra-r.md):** Equipo o proceso que examina si una condena pudo ser errónea.
-- **[rueda de reconocimiento](../../docs/glosarios/letra-r.md):** Pedir al testigo que señale a la persona entre varias parecidas.
-- **[sesgo de resultado](../../docs/glosarios/letra-s.md):** Juzgar una decisión solo por cómo terminó, no por lo que se sabía al tomarla.
-- **[sesgo de visión de túnel](../../docs/glosarios/letra-s.md):** Aferrarse a una sola explicación y dejar de mirar las demás.
-- **[sobreafirmación pericial](../../docs/glosarios/letra-s.md):** Cuando el perito dice con más seguridad de lo que su método permite.
+- **[alucinación de la IA](../../docs/glosarios/letra-a.md):** Cuando una inteligencia artificial inventa con seguridad datos, citas o sentencias que no existen.
+- **[automatización de documentos](../../docs/glosarios/letra-a.md):** Crear contratos o escritos a partir de plantillas rellenando solo algunos datos.
+- **[cadena de bloques](../../docs/glosarios/letra-c.md):** Registro digital compartido y difícil de alterar.
+- **[ciberseguridad](../../docs/glosarios/letra-c.md):** Medidas para proteger sistemas y datos de ataques o filtraciones.
+- **[contrato inteligente](../../docs/glosarios/letra-c.md):** Programa que ejecuta automáticamente lo pactado cuando se cumple una condición.
+- **[declaración de uso de IA](../../docs/glosarios/letra-d.md):** Aviso que indica si se usó inteligencia artificial en un trabajo y cómo.
+- **[deepfake](../../docs/glosarios/letra-d.md):** Video, audio o imagen falsa creada con IA que parece real.
+- **[incidente de seguridad](../../docs/glosarios/letra-i.md):** Hecho que compromete la seguridad de los datos, como un hackeo o una filtración.
+- **[inteligencia artificial](../../docs/glosarios/letra-i.md):** Programas que hacen tareas que normalmente requieren inteligencia humana, como leer textos.
+- **[legal operations](../../docs/glosarios/letra-l.md):** Forma de organizar y mejorar la gestión del trabajo legal, con procesos y tecnología.
+- **[legaltech](../../docs/glosarios/letra-l.md):** Tecnología para hacer más eficiente el trabajo jurídico.
+- **[modelo de lenguaje](../../docs/glosarios/letra-m.md):** Programa que predice y genera texto a partir de grandes cantidades de datos.
+- **[protección de datos personales](../../docs/glosarios/letra-p.md):** Reglas para cuidar la información privada de las personas.
+- **[prueba electrónica](../../docs/glosarios/letra-p.md):** Prueba que consiste en información digital, como correos, mensajes, fotos o registros informáticos.
+- **[sesgo algorítmico](../../docs/glosarios/letra-s.md):** Error sistemático de un programa que perjudica a ciertos grupos.
+- **[verificación humana](../../docs/glosarios/letra-v.md):** Revisión que hace una persona de lo que produjo una IA antes de usarlo.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 81-11. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 81-12, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 81-31. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 81-32, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Judicatura](../../rutas/judicatura.md)
-- [Académico](../../rutas/academico.md)
+- [Compliance y derecho penal económico](../../rutas/compliance.md)
+- [Propiedad intelectual](../../rutas/propiedad-intelectual.md)
+- [Financiero y fintech](../../rutas/financiero.md)
+- [LegalTech e IA](../../rutas/legaltech.md)
+- [Gestión judicial y de estudios](../../rutas/gestion-judicial.md)
+- [Abogado interno de empresa](../../rutas/abogado-in-house.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

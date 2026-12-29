@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 30 · Ley penal y teoría del delito
+# Módulo 30 · Función notarial, registral y fe pública
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,178 +16,144 @@
 
 ![Módulo 30](../../assets/modulos/modulo-30.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 29 clases (26 de contenido y 3 de cierre) · Clases 30-01–30-29 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 18 clases (15 de contenido y 3 de cierre) · Clases 30-01–30-18 · Jurisdicción principal: Chile
 
-[← Módulo 29](modulo-29.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 31 →](modulo-31.md)
+[← Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 31 →](modulo-31.md)
 
 ## 🎯 Objetivo
 
-Comprender los principios, la estructura del delito y las formas de intervención para analizar casos penales con método.
+Comprender la función de notarios, conservadores y archiveros y el valor de la fe pública.
 
 ## 📖 De qué trata
 
-Presenta los fundamentos del Derecho penal: su función y límites, el principio de legalidad, la vigencia de la ley penal y la teoría del delito paso a paso, hasta la autoría, la participación y el concurso. Sirve para analizar si una conducta constituye delito y quién responde.
+Explica quiénes dan fe pública y llevan los registros que respaldan los actos jurídicos, y qué valor tiene cada documento. Incluye notarios, conservadores, Registro Civil y firma electrónica. Los ejemplos son FICTICIOS y las reglas vigentes se verifican en la fuente oficial.
 
-Este módulo es la base de todo el Derecho penal. Parte con la función y los fines del derecho penal y con el principio de legalidad y sus garantías: no hay delito ni pena sin ley previa, escrita y estricta. Se estudian la ley penal en el tiempo y en el espacio, la extradición y los límites a la facultad de castigar.
+Este módulo explica quién da fe de que un documento o un hecho es auténtico y cómo se deja constancia pública de los actos que importan. Parte con el concepto de fe pública y su fundamento, y con el notario: qué funciones cumple, cómo actúa, qué documentos otorga (escrituras públicas, instrumentos privados autorizados, protocolizaciones) y qué responsabilidad tiene.
 
-El núcleo es la teoría del delito: el concepto analítico de delito y las escuelas dogmáticas, y luego cada categoría por separado: la conducta o acción, la tipicidad (con dolo, culpa y error de tipo), la antijuridicidad y sus causas de justificación (legítima defensa, estado de necesidad), y la culpabilidad con su imputabilidad y el error de prohibición.
+Luego se estudian los distintos registros: el Conservador de Bienes Raíces con sus inscripciones de propiedad, hipotecas y prohibiciones; el Registro Civil con los estados civiles y la identificación de las personas; y otros registros públicos. Se revisa cómo la firma electrónica y los documentos digitales transforman la forma de dar fe.
 
-Se agregan temas que completan la figura: el iter criminis (de la preparación a la consumación), la autoría y participación, el concurso de delitos y de leyes, la responsabilidad penal de las personas jurídicas, los delitos de omisión, de peligro y de resultado, y las normas penales en blanco, que remiten a otra norma para completar el tipo y plantean el límite frente a la analogía. Es un módulo de lógica ordenada: sirve para analizar cualquier hecho y decidir si hay delito y quién responde. Todos los casos son FICTICIOS.
+La parte final trata de la responsabilidad y fiscalización de la función notarial, y de dos temas muy prácticos: la autenticidad, la fecha cierta y la formalidad de un documento, y la legalización y apostilla de documentos destinados al extranjero. Sirve a quien necesita que un acto tenga valor ante terceros y a quien debe revisar un documento antes de confiar en él.
 
 ![Recorrido de las clases del módulo 30](../../assets/modulos/modulo-30-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-No tiene prerrequisitos formales, aunque se beneficia de lo visto en Introducción al Derecho (legalidad, interpretación, fuentes) y en Lógica y argumentación. Abre un bloque distinto, el de Derecho penal, investigación y forense.
+Se apoya en Acto jurídico (formalidades y solemnidades) y en Derechos reales (la inscripción como tradición del dominio inmueble). Sin esas nociones, la función notarial y registral parece trámite burocrático sin causa.
 
-Es el cimiento de Penas y consecuencias jurídicas del delito, de Derecho penal especial (donde se aplican las categorías a delitos concretos) y de los módulos de procesal penal, litigación y delitos económicos. Por eso se estudia primero, antes de ver cualquier delito o proceso.
+Prepara los módulos de Derecho inmobiliario, Derecho societario y práctica notarial, y sirve de base para Documentos y prueba en el proceso, donde la fe pública es clave. Se ubica después de las materias civiles centrales porque las supone, y antes de las materias de otros bloques que usan sus resultados.
 
 ## 🧰 Antes de empezar
 
-No requiere conocimientos previos de Derecho penal. Sí exige una mente ordenada: cada categoría tiene sus preguntas, y se responde en orden. Conviene tener una plantilla de análisis a mano y completarla en cada ejercicio.
+No necesitas ir a una notaría para estudiarlo, aunque sirve observar un documento notarial FICTICIO o un certificado público. Presta atención al lenguaje: autorizar, protocolizar, inscribir, legalizar y apostillar son acciones distintas.
 
-Los casos son FICTICIOS y no describen hechos reales. Se tratan con la serenidad que exige la materia, evitando detalles sensacionalistas. Cuando un tema depende de una regla concreta, el texto vigente se verifica en la fuente oficial al desarrollar cada clase.
+Mantén una disciplina de verificación: los aranceles, requisitos y procedimientos concretos se confirman en la fuente oficial, con fecha de consulta. No uses documentos reales en tus ejercicios; trabaja con modelos inventados y sin datos personales.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-30-01"></a>
-- **30-01 · Función y fines del derecho penal** — Explica para qué existe el derecho penal y qué fines persigue, y por qué se lo considera la última herramienta del Estado. Sirve para entender por qué no todo conflicto debe terminar en una sanción penal.  
-  <sub>[← 29-18](modulo-29.md#clase-29-18) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-02 →](#clase-30-02)</sub>
+- **30-01 · [Fe pública y su fundamento 📄](../clases/30/30-01.md)** — Explica por qué el Derecho da especial valor a ciertos documentos y por qué sirven.  
+  <sub>[← 29-36](modulo-29.md#clase-29-36) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque C](../bloques/C/README.md) · [30-02 →](#clase-30-02)</sub>
 <a id="clase-30-02"></a>
-- **30-02 · Principios limitadores del ius puniendi** — Presenta los límites que debe respetar el Estado cuando castiga, como la proporcionalidad, la última ratio y la dignidad de la persona. Sirve para evaluar si una respuesta penal es excesiva.  
-  <sub>[← 30-01](#clase-30-01) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-03 →](#clase-30-03)</sub>
+- **30-02 · [El Código Orgánico de Tribunales y los auxiliares de la administración de justicia 📄](../clases/30/30-02.md)** — Presenta qué cuerpo legal organiza a los tribunales y a sus auxiliares y qué hace cada uno de ellos; los textos se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 30-01](#clase-30-01) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque C](../bloques/C/README.md) · [30-03 →](#clase-30-03)</sub>
 <a id="clase-30-03"></a>
-- **30-03 · Principio de legalidad y sus garantías** — Enseña qué exige el principio de legalidad: que la conducta y su sanción estén descritas en una ley previa, escrita y precisa. Sirve para detectar castigos que no tienen base legal.  
-  <sub>[← 30-02](#clase-30-02) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-04 →](#clase-30-04)</sub>
+- **30-03 · [Notarios: nombramiento y funciones 📄](../clases/30/30-03.md)** — Explica cómo se llega a ser notario y qué actos pueden autorizar; las reglas se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 30-02](#clase-30-02) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque C](../bloques/C/README.md) · [30-04 →](#clase-30-04)</sub>
 <a id="clase-30-04"></a>
-- **30-04 · Ley penal en el tiempo y retroactividad favorable** — Explica qué ley se aplica cuando cambia entre el hecho y el juicio, y por qué una ley posterior más favorable puede beneficiar a quien ya cometió el hecho. Sirve para resolver casos con normas que se modifican.  
-  <sub>[← 30-03](#clase-30-03) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-05 →](#clase-30-05)</sub>
+- **30-04 · [Escrituras públicas e instrumentos privados autorizados 📄](../clases/30/30-04.md)** — Distingue la escritura pública del instrumento privado autorizado por un notario y qué valor probatorio tiene cada uno.  
+  <sub>[← 30-03](#clase-30-03) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque C](../bloques/C/README.md) · [30-05 →](#clase-30-05)</sub>
 <a id="clase-30-05"></a>
-- **30-05 · Ley penal en el espacio y extradición** — Estudia hasta dónde llega la ley penal chilena cuando el hecho ocurre en parte o del todo fuera del país, y qué es la extradición entre Estados. Sirve para ubicar qué tribunal y qué país pueden actuar.  
-  <sub>[← 30-04](#clase-30-04) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-06 →](#clase-30-06)</sub>
+- **30-05 · [Protocolización y firma electrónica 📄](../clases/30/30-05.md)** — Explica qué es la protocolización de un documento y qué efecto tiene, y menciona la firma electrónica solo como idea general; sus niveles y prestadores se estudian en la clase de firma electrónica avanzada.  
+  <sub>[← 30-04](#clase-30-04) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque C](../bloques/C/README.md) · [30-06 →](#clase-30-06)</sub>
 <a id="clase-30-06"></a>
-- **30-06 · Interpretación de la ley penal y analogía** — Enseña cómo se interpreta una norma penal y por qué la analogía que perjudica a la persona está prohibida. Sirve para distinguir una interpretación válida de una ampliación indebida del delito.  
-  <sub>[← 30-05](#clase-30-05) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-07 →](#clase-30-07)</sub>
+- **30-06 · [Conservadores de Bienes Raíces 📄](../clases/30/30-06.md)** — Presenta el papel del registro de propiedad y cómo se hacen las inscripciones.  
+  <sub>[← 30-05](#clase-30-05) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque C](../bloques/C/README.md) · [30-07 →](#clase-30-07)</sub>
 <a id="clase-30-07"></a>
-- **30-07 · Concepto analítico de delito y escuelas dogmáticas** — Presenta los pasos con que se analiza un delito (conducta, tipicidad, antijuridicidad y culpabilidad) y cómo las escuelas dogmáticas los ordenan de distinta manera. Sirve para tener un método de análisis de casos.  
-  <sub>[← 30-06](#clase-30-06) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-08 →](#clase-30-08)</sub>
+- **30-07 · [Registro de propiedad, hipotecas y prohibiciones 📄](../clases/30/30-07.md)** — Explica los registros que se llevan en el conservador y qué efectos tienen. Sirve para saber qué se puede comprobar con ellos.  
+  <sub>[← 30-06](#clase-30-06) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque C](../bloques/C/README.md) · [30-08 →](#clase-30-08)</sub>
 <a id="clase-30-08"></a>
-- **30-08 · La conducta: acción, omisión y voluntad** — Explica qué conductas importan al derecho penal y por qué los pensamientos, los reflejos o la fuerza irresistible no cuentan como acción. Incluye cuándo no hacer algo equivale a una conducta penal.  
-  <sub>[← 30-07](#clase-30-07) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-09 →](#clase-30-09)</sub>
+- **30-08 · [Registro de comercio y otros registros públicos 📄](../clases/30/30-08.md)** — Presenta registros que dan publicidad a actos de empresas y otras materias.  
+  <sub>[← 30-07](#clase-30-07) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque C](../bloques/C/README.md) · [30-09 →](#clase-30-09)</sub>
 <a id="clase-30-09"></a>
-- **30-09 · Tipicidad: elementos objetivos y subjetivos del tipo** — Enseña a separar lo que el tipo penal describe (autor, acción, resultado, objeto) de lo que la persona sabía y quería. Sirve para comprobar si un hecho calza con la descripción legal.  
-  <sub>[← 30-08](#clase-30-08) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-10 →](#clase-30-10)</sub>
+- **30-09 · [Registro Civil: inscripciones de nacimiento, matrimonio y defunción 📄](../clases/30/30-09.md)** — Explica cómo se inscriben los hechos vitales y cómo se obtienen certificados.  
+  <sub>[← 30-08](#clase-30-08) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque C](../bloques/C/README.md) · [30-10 →](#clase-30-10)</sub>
 <a id="clase-30-10"></a>
-- **30-10 · Causalidad e imputación objetiva** — Estudia cuándo un resultado puede atribuirse a una conducta: primero el vínculo causal y luego el riesgo jurídicamente relevante creado. Sirve para no culpar a alguien por resultados que no le son atribuibles.  
-  <sub>[← 30-09](#clase-30-09) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-11 →](#clase-30-11)</sub>
+- **30-10 · [Archivero judicial y funcionarios auxiliares 📄](../clases/30/30-10.md)** — Presenta el rol del archivero y de otros funcionarios que asisten a los tribunales.  
+  <sub>[← 30-09](#clase-30-09) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque C](../bloques/C/README.md) · [30-11 →](#clase-30-11)</sub>
 <a id="clase-30-11"></a>
-- **30-11 · Dolo: clases y prueba** — Explica qué es actuar con dolo, es decir, conociendo y queriendo el hecho, y cuáles son sus clases. Enseña cómo se infiere desde lo que la persona hizo y dijo, porque la mente no se ve.  
-  <sub>[← 30-10](#clase-30-10) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-12 →](#clase-30-12)</sub>
+- **30-11 · [Responsabilidad y fiscalización de la función notarial 📄](../clases/30/30-11.md)** — Explica cómo se controla a los notarios y cuándo responden por sus actos; los órganos competentes se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 30-10](#clase-30-10) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque C](../bloques/C/README.md) · [30-12 →](#clase-30-12)</sub>
 <a id="clase-30-12"></a>
-- **30-12 · Culpa o imprudencia y cuasidelito** — Compara la culpa o imprudencia (infringir un deber de cuidado sin querer el daño) con el dolo, y explica el cuasidelito. Sirve para entender por qué un accidente puede ser o no punible.  
-  <sub>[← 30-11](#clase-30-11) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-13 →](#clase-30-13)</sub>
+- **30-12 · [Firma electrónica avanzada, certificación y documento electrónico 📄](../clases/30/30-12.md)** — Detalla los niveles de firma electrónica, la certificación y el valor del documento electrónico como prueba; los prestadores y las reglas vigentes se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 30-11](#clase-30-11) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque C](../bloques/C/README.md) · [30-13 →](#clase-30-13)</sub>
 <a id="clase-30-13"></a>
-- **30-13 · Error de tipo y error de prohibición** — Compara el error sobre los elementos del hecho con el error sobre si la conducta está prohibida y explica qué efecto tiene cada uno. Sirve para saber cuándo desconocer algo elimina o rebaja la responsabilidad.  
-  <sub>[← 30-12](#clase-30-12) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-14 →](#clase-30-14)</sub>
+- **30-13 · [Autenticidad, fecha cierta y formalidad de un documento jurídico: qué lo hace válido y oponible 📄](../clases/30/30-13.md)** — Explica qué hace que un documento pruebe su fecha, su origen y sus efectos frente a terceros.  
+  <sub>[← 30-12](#clase-30-12) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque C](../bloques/C/README.md) · [30-14 →](#clase-30-14)</sub>
 <a id="clase-30-14"></a>
-- **30-14 · Antijuridicidad y causas de justificación** — Explica qué significa que una conducta típica sea contraria a Derecho y cómo las causas de justificación la vuelven permitida. Sirve para entender la lógica común de todas ellas antes de verlas una por una.  
-  <sub>[← 30-13](#clase-30-13) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-15 →](#clase-30-15)</sub>
+- **30-14 · [Poderes y mandatos notariales: otorgamiento, alcance y revocación 📄](../clases/30/30-14.md)** — Explica cómo se otorga un poder ante notario, qué alcance puede darse y cómo se revoca, con ejemplos FICTICIOS.  
+  <sub>[← 30-13](#clase-30-13) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque C](../bloques/C/README.md) · [30-15 →](#clase-30-15)</sub>
 <a id="clase-30-15"></a>
-- **30-15 · Legítima defensa y estado de necesidad** — Estudia los requisitos de la legítima defensa y del estado de necesidad, y cómo se diferencian: una responde a una agresión, la otra a un peligro. Sirve para evaluar con rigor casos de reacción frente a un riesgo.  
-  <sub>[← 30-14](#clase-30-14) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-16 →](#clase-30-16)</sub>
+- **30-15 · [Legalización, apostilla y documentos destinados al extranjero 📄](../clases/30/30-15.md)** — Explica cómo se prepara un documento chileno para usarse en otro país y qué trámites de legalización o apostilla se requieren; se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 30-14](#clase-30-14) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque C](../bloques/C/README.md) · [30-16 →](#clase-30-16)</sub>
 <a id="clase-30-16"></a>
-- **30-16 · Cumplimiento de un deber y ejercicio legítimo de un derecho** — Explica cuándo obrar en cumplimiento de un deber o en ejercicio de un derecho deja de ser delito, y dónde están sus límites. Sirve para analizar, por ejemplo, la actuación de funcionarios, siempre con casos FICTICIO.  
-  <sub>[← 30-15](#clase-30-15) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-17 →](#clase-30-17)</sub>
+- **30-16 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/30/30-16.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 30-15](#clase-30-15) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque C](../bloques/C/README.md) · [30-17 →](#clase-30-17)</sub>
 <a id="clase-30-17"></a>
-- **30-17 · Culpabilidad e imputabilidad** — Enseña qué es el reproche personal al autor y qué condiciones lo hacen posible, como la capacidad de comprender y de decidir. Sirve para entender por qué algunas personas no pueden ser penadas por un hecho típico.  
-  <sub>[← 30-16](#clase-30-16) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-18 →](#clase-30-18)</sub>
+- **30-17 · [Evaluación aplicada 📄](../clases/30/30-17.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 30-16](#clase-30-16) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque C](../bloques/C/README.md) · [30-18 →](#clase-30-18)</sub>
 <a id="clase-30-18"></a>
-- **30-18 · Exigibilidad de otra conducta y causales de exculpación** — Estudia los casos en que, aunque el hecho sea típico y antijurídico, no se puede exigir a la persona otra conducta, como en ciertas situaciones de miedo insuperable. Sirve para distinguir exculpar de justificar.  
-  <sub>[← 30-17](#clase-30-17) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-19 →](#clase-30-19)</sub>
-<a id="clase-30-19"></a>
-- **30-19 · Iter criminis: tentativa y delito frustrado** — Explica las etapas de un delito desde la idea hasta su consumación, y cómo el castigo varía entre tentativa, delito frustrado y delito consumado. Sirve para saber desde cuándo interviene el derecho penal.  
-  <sub>[← 30-18](#clase-30-18) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-20 →](#clase-30-20)</sub>
-<a id="clase-30-20"></a>
-- **30-20 · Desistimiento y actos preparatorios** — Estudia cuándo los actos preparatorios no se castigan y cuándo la ley los sanciona de forma excepcional, y qué efecto tiene que la persona abandone voluntariamente el intento. Sirve para ubicar el límite de la intervención penal.  
-  <sub>[← 30-19](#clase-30-19) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-21 →](#clase-30-21)</sub>
-<a id="clase-30-21"></a>
-- **30-21 · Autoría, coautoría y autoría mediata** — Distingue a quien realiza el hecho, a quienes lo realizan juntos y a quien se vale de otra persona como instrumento. Sirve para atribuir responsabilidad principal en hechos con varias personas.  
-  <sub>[← 30-20](#clase-30-20) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-22 →](#clase-30-22)</sub>
-<a id="clase-30-22"></a>
-- **30-22 · Participación: inducción, cooperación y encubrimiento** — Estudia las formas de participar en un hecho ajeno, como inducir, cooperar o encubrir, y por qué se distinguen de la autoría. Sirve para medir el grado de responsabilidad de cada interviniente.  
-  <sub>[← 30-21](#clase-30-21) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-23 →](#clase-30-23)</sub>
-<a id="clase-30-23"></a>
-- **30-23 · Concurso de delitos y concurso aparente de leyes** — Explica qué ocurre cuando un hecho o varios hechos pueden encajar en más de una norma penal. Enseña a decidir si hay uno o varios delitos y cuántas penas se consideran, sin sancionar dos veces lo mismo.  
-  <sub>[← 30-22](#clase-30-22) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-24 →](#clase-30-24)</sub>
-<a id="clase-30-24"></a>
-- **30-24 · Responsabilidad penal de las personas jurídicas** — Presenta cuándo una empresa u otra persona jurídica puede responder penalmente y por qué delitos, con ejemplos FICTICIO. Sirve para comprender la responsabilidad de la organización y no solo la de sus integrantes; el catálogo exacto se verifica en la fuente oficial.  
-  <sub>[← 30-23](#clase-30-23) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-25 →](#clase-30-25)</sub>
-<a id="clase-30-25"></a>
-- **30-25 · Delitos de omisión, de peligro y de resultado: clasificación** — Clasifica los delitos según se castigue no hacer algo, poner en riesgo o producir un daño efectivo, y explica por qué esa clasificación cambia la prueba. Sirve para elegir las preguntas correctas al analizar un caso.  
-  <sub>[← 30-24](#clase-30-24) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-26 →](#clase-30-26)</sub>
-<a id="clase-30-26"></a>
-- **30-26 · Normas penales en blanco, remisiones y completación de tipos: límites frente a la analogía** — Estudia las normas penales que dejan parte de la descripción a otra norma de menor rango o a otra regulación, y los límites que impone la legalidad. Sirve para saber cuándo esa remisión es admisible y cuándo se acerca a la analogía prohibida.  
-  <sub>[← 30-25](#clase-30-25) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-27 →](#clase-30-27)</sub>
-<a id="clase-30-27"></a>
-- **30-27 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 30-26](#clase-30-26) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-28 →](#clase-30-28)</sub>
-<a id="clase-30-28"></a>
-- **30-28 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 30-27](#clase-30-27) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-29 →](#clase-30-29)</sub>
-<a id="clase-30-29"></a>
-- **30-29 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 30-28](#clase-30-28) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [31-01 →](modulo-31.md#clase-31-01)</sub>
+- **30-18 · [Integración y control de vigencia 📄](../clases/30/30-18.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 30-17](#clase-30-17) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque C](../bloques/C/README.md) · [31-01 →](modulo-31.md#clase-31-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Principio de legalidad
+### Fe pública
 
-No hay delito ni pena sin ley previa, escrita y estricta. Es una garantía frente al poder del Estado: nadie puede ser castigado por algo que no estaba claramente descrito antes.
+Es la presunción de que lo certificado por un funcionario autorizado es auténtico. Como el sello de una oficina FICTICIA: no prueba que el contenido sea verdadero en sí, sino que se otorgó en esa forma.
 
-### Estructura del delito
+### Escritura pública y protocolización
 
-Un hecho es delito si es típico (encaja en la descripción legal), antijurídico (no está justificado) y culpable (se puede reprochar a su autor). Es como pasar por tres puertas sucesivas.
+La escritura pública es un instrumento otorgado ante notario con ciertas formalidades. La protocolización incorpora un documento al registro del notario, dándole fecha cierta pero no cambiando su naturaleza.
 
-### Dolo y culpa
+### Inscripción registral
 
-En el dolo hay conocimiento y voluntad de realizar el hecho; en la culpa hay infracción a un deber de cuidado. Cambian el análisis y suelen cambiar la pena.
+Es la anotación de un acto en un registro público, con efectos de publicidad y, a veces, de tradición o de oponibilidad. En bienes raíces es decisiva.
 
-### Causas de justificación y de exculpación
+### Fecha cierta
 
-Las primeras (como la legítima defensa) hacen lícito el hecho; las segundas permiten no reprochar al autor. Se distinguen por su fundamento y consecuencias.
+Es la certeza de que un documento existía desde cierto día frente a terceros. Importa cuando se discute quién tiene mejor derecho.
 
-### Iter criminis
+### Legalización y apostilla
 
-Es el camino del delito: idea, preparación, tentativa y consumación. Permite saber desde cuándo hay responsabilidad y con qué grado.
+Son procedimientos para que un documento chileno tenga valor en el extranjero (y viceversa). Se diferencian por el país de destino y el tratado aplicable.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que todo hecho dañino es delito | Solo lo son los hechos que la ley tipifica. |
-| Confundir dolo con motivo | El dolo es conocimiento y voluntad del hecho; el motivo es la razón personal. |
-| Pensar que la legítima defensa es libre | Tiene requisitos estrictos y proporcionalidad. |
-| Ignorar el error | El error de tipo y de prohibición tienen efectos distintos. |
-| Confundir autor con partícipe | Hay reglas diferentes para autoría, coautoría, inducción y cooperación. |
-| Aplicar una ley penal posterior sin analizar la retroactividad | Hay reglas sobre aplicación temporal que deben revisarse en la norma vigente. |
+| Pensar que el notario garantiza que el contenido es verdadero | Da fe de lo ocurrido ante él y de la forma del documento, no de la veracidad de todo lo dicho. |
+| Confundir protocolizar con autorizar una escritura | Son actos distintos con efectos diferentes. |
+| Creer que firmar basta para transferir un inmueble | Se requiere tradición mediante inscripción. |
+| Pensar que apostilla y legalización son lo mismo | Dependen del país de destino y del tratado aplicable. |
+| Olvidar la responsabilidad del notario | Es fiscalizada y puede generar sanciones. |
+| Dar por vigentes aranceles o plazos | Se verifican en la fuente oficial. |
 
 ## ✅ Al terminar podrás
 
-- Explicarás la función del Derecho penal y el principio de legalidad.
-- Aplicarás la ley penal en el tiempo y en el espacio.
-- Analizarás un caso ficticio en tipicidad, antijuridicidad y culpabilidad.
-- Distinguirás dolo, culpa y las clases de error.
-- Identificarás causas de justificación y exculpación.
-- Distinguirás tentativa y consumación, y autoría y participación.
-- Resolverás concursos de delitos y de leyes.
+- Explicarás qué es la fe pública y su fundamento.
+- Distinguirás los instrumentos públicos y privados y los actos notariales.
+- Describirás para qué sirven el Conservador de Bienes Raíces y el Registro Civil.
+- Explicarás los efectos de la firma electrónica y los documentos digitales.
+- Reconocerás cuándo un documento tiene fecha cierta y autenticidad.
+- Prepararás un documento para su uso en el extranjero con apostilla o legalización.
 
 ## 📚 Cómo estudiar el módulo
 
-Crea una plantilla de análisis de siete preguntas: ¿hay acción?, ¿es típica?, ¿hay dolo o culpa?, ¿es antijurídica?, ¿es culpable?, ¿en qué etapa?, ¿quién responde? Aplícala en cada caso FICTICIO. Con la repetición, el análisis se vuelve natural.
+Haz un cuadro de tipos de documentos: privado, privado autorizado, protocolizado y escritura pública, con tres columnas (quién interviene, qué certifica, efecto frente a terceros). Luego recorre cada registro (inmuebles, estado civil, otros) y escribe qué se inscribe y para qué.
 
-Alterna sesiones teóricas con casos breves: una riña inventada, un accidente imaginario, una amenaza ficticia. Usa el laboratorio para ejercicios guiados, sobre todo con errores de orden (por ejemplo, discutir la culpabilidad antes de saber si el hecho es típico), y la evaluación de cierre para comprobar que sigues la secuencia del análisis. Para normas y artículos, consulta la fuente oficial con fecha de consulta; no cites de memoria.
+Practica con un caso FICTICIO: una compraventa inventada de un inmueble; define qué documento se firma, ante quién y qué se inscribe. Para extranjería, prepara un esquema de pasos de apostilla con información oficial. Usa el laboratorio para estos ejercicios y la evaluación de cierre para comprobar que distingues los actos. Verifica requisitos en fuente oficial con fecha de consulta.
 
 ## 🏛️ Fuentes del módulo
 
@@ -195,19 +161,20 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Penal y leyes penales con texto actualizado, para citar cada norma con su publicación, vigencia y fecha de consulta. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales penales y sentencias, para ver cómo se aplican la tipicidad y la culpabilidad con tribunal, rol y fecha. |
-| [Ministerio Público · Fiscalía de Chile](https://www.fiscaliadechile.cl) | Persecución penal y organización del Ministerio Público. |
-| [Defensoría Penal Pública](https://www.dpp.cl) | Defensa penal y garantías. |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Política penal e información institucional. |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Nombramientos y políticas del sector justicia relacionadas con notarías y registros; la fiscalización judicial figura en el Poder Judicial. |
+| [Servicio de Registro Civil e Identificación](https://www.registrocivil.cl) | Registros de estado civil e identificación. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Normas sobre notarios, registros y firma electrónica. |
+| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Información oficial sobre legalización y apostilla. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Fiscalización judicial de la función notarial. |
 
 ## 🔗 Dónde encaja
 
-Este módulo pertenece al [bloque D](../bloques/D/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+Este módulo pertenece al [bloque C](../bloques/C/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
 
 ## 🧩 Prerrequisitos
 
-Ninguno.
+- [Módulo 19 · Acto jurídico](modulo-19.md)
+- [Módulo 23 · Derechos reales, posesión y propiedad](modulo-23.md)
 
 ## 📚 Clases
 
@@ -215,113 +182,106 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 30-01 | Función y fines del derecho penal | contenido | planificada |
-| 30-02 | Principios limitadores del ius puniendi | contenido | planificada |
-| 30-03 | Principio de legalidad y sus garantías | contenido | planificada |
-| 30-04 | Ley penal en el tiempo y retroactividad favorable | contenido | planificada |
-| 30-05 | Ley penal en el espacio y extradición | contenido | planificada |
-| 30-06 | Interpretación de la ley penal y analogía | contenido | planificada |
-| 30-07 | Concepto analítico de delito y escuelas dogmáticas | contenido | planificada |
-| 30-08 | La conducta: acción, omisión y voluntad | contenido | planificada |
-| 30-09 | Tipicidad: elementos objetivos y subjetivos del tipo | contenido | planificada |
-| 30-10 | Causalidad e imputación objetiva | contenido | planificada |
-| 30-11 | Dolo: clases y prueba | contenido | planificada |
-| 30-12 | Culpa o imprudencia y cuasidelito | contenido | planificada |
-| 30-13 | Error de tipo y error de prohibición | contenido | planificada |
-| 30-14 | Antijuridicidad y causas de justificación | contenido | planificada |
-| 30-15 | Legítima defensa y estado de necesidad | contenido | planificada |
-| 30-16 | Cumplimiento de un deber y ejercicio legítimo de un derecho | contenido | planificada |
-| 30-17 | Culpabilidad e imputabilidad | contenido | planificada |
-| 30-18 | Exigibilidad de otra conducta y causales de exculpación | contenido | planificada |
-| 30-19 | Iter criminis: tentativa y delito frustrado | contenido | planificada |
-| 30-20 | Desistimiento y actos preparatorios | contenido | planificada |
-| 30-21 | Autoría, coautoría y autoría mediata | contenido | planificada |
-| 30-22 | Participación: inducción, cooperación y encubrimiento | contenido | planificada |
-| 30-23 | Concurso de delitos y concurso aparente de leyes | contenido | planificada |
-| 30-24 | Responsabilidad penal de las personas jurídicas | contenido | planificada |
-| 30-25 | Delitos de omisión, de peligro y de resultado: clasificación | contenido | planificada |
-| 30-26 | Normas penales en blanco, remisiones y completación de tipos: límites frente a la analogía | contenido | planificada |
-| 30-27 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 30-28 | Evaluación aplicada | cierre | planificada |
-| 30-29 | Integración y control de vigencia | cierre | planificada |
+| 30-01 | [Fe pública y su fundamento](../clases/30/30-01.md) | contenido | borrador |
+| 30-02 | [El Código Orgánico de Tribunales y los auxiliares de la administración de justicia](../clases/30/30-02.md) | contenido | borrador |
+| 30-03 | [Notarios: nombramiento y funciones](../clases/30/30-03.md) | contenido | borrador |
+| 30-04 | [Escrituras públicas e instrumentos privados autorizados](../clases/30/30-04.md) | contenido | borrador |
+| 30-05 | [Protocolización y firma electrónica](../clases/30/30-05.md) | contenido | borrador |
+| 30-06 | [Conservadores de Bienes Raíces](../clases/30/30-06.md) | contenido | borrador |
+| 30-07 | [Registro de propiedad, hipotecas y prohibiciones](../clases/30/30-07.md) | contenido | borrador |
+| 30-08 | [Registro de comercio y otros registros públicos](../clases/30/30-08.md) | contenido | borrador |
+| 30-09 | [Registro Civil: inscripciones de nacimiento, matrimonio y defunción](../clases/30/30-09.md) | contenido | borrador |
+| 30-10 | [Archivero judicial y funcionarios auxiliares](../clases/30/30-10.md) | contenido | borrador |
+| 30-11 | [Responsabilidad y fiscalización de la función notarial](../clases/30/30-11.md) | contenido | borrador |
+| 30-12 | [Firma electrónica avanzada, certificación y documento electrónico](../clases/30/30-12.md) | contenido | borrador |
+| 30-13 | [Autenticidad, fecha cierta y formalidad de un documento jurídico: qué lo hace válido y oponible](../clases/30/30-13.md) | contenido | borrador |
+| 30-14 | [Poderes y mandatos notariales: otorgamiento, alcance y revocación](../clases/30/30-14.md) | contenido | borrador |
+| 30-15 | [Legalización, apostilla y documentos destinados al extranjero](../clases/30/30-15.md) | contenido | borrador |
+| 30-16 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/30/30-16.md) | cierre | borrador |
+| 30-17 | [Evaluación aplicada](../clases/30/30-17.md) | cierre | borrador |
+| 30-18 | [Integración y control de vigencia](../clases/30/30-18.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
-60 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+67 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
 
-- **[actos preparatorios](../../docs/glosarios/letra-a.md):** Son los pasos previos, como planear o conseguir herramientas, que normalmente no se castigan.
-- **[analogía in malam partem](../../docs/glosarios/letra-a.md):** Aplicar una ley penal a un caso parecido que la ley no menciona, perjudicando al acusado. Está prohibido.
-- **[antijuridicidad](../../docs/glosarios/letra-a.md):** Es que el hecho, además de calzar con un delito, sea contrario al derecho en general, es decir, que no exista un permiso que lo autorice.
-- **[autoría](../../docs/glosarios/letra-a.md):** Autor es quien realiza el delito y tiene dominio de lo que ocurre.
-- **[autoría mediata](../../docs/glosarios/letra-a.md):** Es cuando alguien comete un delito usando a otra persona como un instrumento.
-- **[bien jurídico](../../docs/glosarios/letra-b.md):** Es lo que la ley quiere proteger al castigar un delito, como la vida, la libertad, la propiedad o la fe pública.
-- **[causa de exculpación](../../docs/glosarios/letra-c.md):** Situaciones extremas en las que el hecho sigue siendo ilícito, pero no se puede exigir a la persona que actuara de otra forma.
-- **[causa de justificación](../../docs/glosarios/letra-c.md):** Es una situación en que la ley permite hacer algo que normalmente sería delito.
-- **[circunstancia eximente](../../docs/glosarios/letra-c.md):** Es una situación que impide que el acusado sea castigado, aunque haya realizado el hecho.
-- **[coautoría](../../docs/glosarios/letra-c.md):** Son varias personas que cometen juntas el delito, repartiéndose las tareas.
-- **[cómplice](../../docs/glosarios/letra-c.md):** Es quien ayuda a cometer el delito, pero sin ser su autor principal.
-- **[concurso aparente de leyes](../../docs/glosarios/letra-c.md):** Es cuando parece que varias leyes penales se aplican, pero en realidad solo una corresponde.
-- **[concurso de delitos](../../docs/glosarios/letra-c.md):** Es cuando una misma persona comete varios delitos y la ley decide cómo se suman o se combinan las penas.
-- **[concurso ideal](../../docs/glosarios/letra-c.md):** Es cuando un solo hecho constituye dos o más delitos a la vez.
-- **[concurso real](../../docs/glosarios/letra-c.md):** Son varios hechos distintos que constituyen varios delitos, juzgados juntos.
-- **[crimen, simple delito y falta](../../docs/glosarios/letra-c.md):** Son las tres categorías de gravedad de los hechos castigados: de más grave a menos grave.
-- **[cuasidelito](../../docs/glosarios/letra-c.md):** Es un delito cometido sin intención de causar el daño, por descuido o imprudencia.
-- **[culpa o imprudencia](../../docs/glosarios/letra-c.md):** Es causar un daño sin querer, pero por descuido: no tomar el cuidado que cualquier persona prudente habría tomado.
-- **[culpabilidad](../../docs/glosarios/letra-c.md):** Es la posibilidad de reprochar personalmente a alguien lo que hizo, porque pudo comportarse de otro modo.
-- **[cumplimiento de un deber](../../docs/glosarios/letra-c.md):** Es actuar porque la ley o una orden legítima lo exige, aunque se cause un daño.
-- **[delito](../../docs/glosarios/letra-d.md):** Es una conducta que la ley castiga con una pena, realizada de forma voluntaria y culpable.
-- **[delito continuado](../../docs/glosarios/letra-d.md):** Son varias acciones parecidas, con un mismo propósito, que se tratan como un solo delito.
-- **[delito de mera actividad](../../docs/glosarios/letra-d.md):** Es un delito que se comete con realizar la conducta, sin importar un resultado posterior.
-- **[delito de peligro](../../docs/glosarios/letra-d.md):** Se castiga aunque no ocurra daño, porque la conducta crea un riesgo para algo importante.
-- **[delito de resultado](../../docs/glosarios/letra-d.md):** Es un delito que se completa cuando ocurre un daño o efecto concreto.
-- **[delito frustrado](../../docs/glosarios/letra-d.md):** Es cuando la persona hizo todo lo necesario para cometer el delito, pero el resultado no ocurrió por causas ajenas.
-- **[desistimiento](../../docs/glosarios/letra-d.md):** Es abandonar voluntariamente un delito ya iniciado, antes de que se produzca el daño, sin que nada externo lo haya impedido.
-- **[dolo directo](../../docs/glosarios/letra-d.md):** Es cuando la persona quiere el resultado y actúa para lograrlo.
-- **[dolo eventual](../../docs/glosarios/letra-d.md):** Quien actúa sabe que su conducta puede producir un daño grave y, aun así, sigue adelante aceptando que ocurra.
-- **[dolo (penal)](../../docs/glosarios/letra-d.md):** Es hacer algo sabiendo lo que se hace y queriéndolo, o aceptando que pueda ocurrir el resultado dañino.
-- **[ejercicio legítimo de un derecho](../../docs/glosarios/letra-e.md):** Es hacer algo que normalmente sería delito pero que la ley reconoce como un derecho.
-- **[encubrimiento](../../docs/glosarios/letra-e.md):** Es ayudar a alguien después de un delito, por ejemplo escondiendo a la persona o las pruebas.
-- **[error de prohibición](../../docs/glosarios/letra-e.md):** Es creer por equivocación que lo que haces está permitido por la ley.
-- **[error de tipo](../../docs/glosarios/letra-e.md):** Es equivocarse sobre un hecho importante, como creer que se toma un objeto propio cuando en realidad es ajeno.
-- **[estado de necesidad](../../docs/glosarios/letra-e.md):** Es causar un daño menor para evitar uno mayor que amenaza a alguien.
-- **[extradición](../../docs/glosarios/letra-e.md):** Es la entrega de una persona, que está en un país, a otro país que la busca para juzgarla o para que cumpla una condena.
-- **[fuerza irresistible y miedo insuperable](../../docs/glosarios/letra-f.md):** Son presiones tan fuertes que la persona no tuvo verdadera posibilidad de actuar de otro modo.
-- **[imputabilidad](../../docs/glosarios/letra-i.md):** Es la capacidad de una persona para entender que lo que hace es ilícito y para controlar su conducta de acuerdo con ello.
-- **[imputación objetiva](../../docs/glosarios/letra-i.md):** Es una forma de decidir si un resultado le puede atribuir a quien actuó, según si creó un riesgo prohibido que terminó realmente en ese resultado.
-- **[inducción](../../docs/glosarios/letra-i.md):** Es convencer a otra persona de cometer un delito que antes no pensaba cometer.
-- **[inexigibilidad de otra conducta](../../docs/glosarios/letra-i.md):** Es cuando no se puede pedir razonablemente a alguien que actúe de otro modo.
-- **[inimputable](../../docs/glosarios/letra-i.md):** Persona que, por su edad o por una enfermedad mental, no puede ser sancionada con pena como lo sería una persona que comprende y controla sus actos.
-- **[iter criminis](../../docs/glosarios/letra-i.md):** Es el recorrido de un delito desde la idea hasta que se consuma, pasando por la preparación, el inicio de la ejecución y el resultado.
-- **[ius puniendi](../../docs/glosarios/letra-i.md):** Es el poder del Estado para castigar a quien comete un delito. Ese poder tiene límites que protegen a las personas.
-- **[legítima defensa](../../docs/glosarios/letra-l.md):** Es defenderse, o defender a otro, de un ataque ilegítimo usando un medio razonable para detenerlo.
-- **[ley penal en blanco](../../docs/glosarios/letra-l.md):** Es una ley penal que prohíbe algo pero deja a otra norma el detalle de qué conducta exacta se castiga.
-- **[modelo de prevención de delitos](../../docs/glosarios/letra-m.md):** Es el sistema que una empresa adopta para evitar que se cometan delitos dentro de ella.
-- **[nexo causal](../../docs/glosarios/letra-n.md):** Es el vínculo que muestra que el resultado dañoso fue producido por la conducta del acusado.
-- **[omisión impropia](../../docs/glosarios/letra-o.md):** Es cuando alguien que tenía el deber de proteger algo no actúa y por eso ocurre un daño grave.
-- **[omisión (penal)](../../docs/glosarios/letra-o.md):** Es no hacer algo que la ley esperaba que hicieras y que podías hacer.
-- **[posición de garante](../../docs/glosarios/letra-p.md):** Es el deber especial de una persona de evitar que ocurra un daño, por su rol o por haber creado el riesgo.
-- **[principio de legalidad (penal)](../../docs/glosarios/letra-p.md):** Nadie puede ser castigado por algo que la ley no había declarado delito ni con una pena que la ley no hubiera fijado antes de que ocurriera el hecho.
-- **[principio de lesividad](../../docs/glosarios/letra-p.md):** Solo debería castigarse lo que daña o pone en peligro algo importante para la sociedad.
-- **[responsabilidad penal de la persona jurídica](../../docs/glosarios/letra-r.md):** Es que una empresa u otra organización pueda ser castigada penalmente por delitos cometidos dentro de ella o en su beneficio.
-- **[retroactividad favorable](../../docs/glosarios/letra-r.md):** Si después del hecho se dicta una ley más beneficiosa para el acusado, esa ley nueva se le aplica aunque el delito sea anterior.
-- **[sujeto activo y sujeto pasivo](../../docs/glosarios/letra-s.md):** El activo es quien comete el delito y el pasivo es quien sufre el daño directo.
-- **[tentativa](../../docs/glosarios/letra-t.md):** Es intentar cometer un delito y empezar a ejecutarlo, pero sin completarlo por razones ajenas a la voluntad.
-- **[tipicidad (penal)](../../docs/glosarios/letra-t.md):** Es que lo que alguien hizo calce exactamente con la descripción de un delito que está en la ley.
-- **[tipo penal](../../docs/glosarios/letra-t.md):** Es la descripción que hace la ley de la conducta prohibida.
-- **[última ratio](../../docs/glosarios/letra-u.md):** El castigo penal debe ser el último recurso, cuando otras soluciones no bastan.
+- **[acta notarial](../../docs/glosarios/letra-a.md):** Constancia escrita de lo que el notario vio o le consta.
+- **[anotación presuntiva](../../docs/glosarios/letra-a.md):** Ingreso provisional de un título que todavía no puede inscribirse.
+- **[archivero judicial](../../docs/glosarios/letra-a.md):** Funcionario que guarda los expedientes y documentos judiciales.
+- **[artículo transitorio](../../docs/glosarios/letra-a.md):** Regla que ordena el paso de la norma antigua a la nueva.
+- **[autoridad apostillante](../../docs/glosarios/letra-a.md):** La oficina que puede poner una apostilla.
+- **[autorización de firma](../../docs/glosarios/letra-a.md):** Verificación notarial de la firma de un documento.
+- **[auxiliar de la administración de justicia](../../docs/glosarios/letra-a.md):** Quien colabora con los tribunales sin ser juez.
+- **[cancelación de inscripción](../../docs/glosarios/letra-c.md):** Dejar sin efecto una inscripción.
+- **[certificado de dominio vigente](../../docs/glosarios/letra-c.md):** Documento que muestra quién es el dueño de un inmueble.
+- **[certificado de firma electrónica](../../docs/glosarios/letra-c.md):** Archivo que asegura de quién es una firma electrónica.
+- **[certificado de hipotecas y gravámenes](../../docs/glosarios/letra-c.md):** Documento que muestra si un inmueble tiene deudas o limitaciones.
+- **[certificado de nacimiento](../../docs/glosarios/letra-c.md):** Documento que prueba la fecha y datos del nacimiento.
+- **[cita desplazada](../../docs/glosarios/letra-c.md):** Cita que existe pero no dice lo que se le atribuye. También llamada atribución errónea.
+- **[comparecientes](../../docs/glosarios/letra-c.md):** Las personas que concurren a firmar una escritura o a una audiencia.
+- **[Conservador](../../docs/glosarios/letra-c.md):** Funcionario que lleva los registros de propiedades y otros actos.
+- **[copia autorizada](../../docs/glosarios/letra-c.md):** Copia fiel firmada por quien puede certificarla.
+- **[desglose](../../docs/glosarios/letra-d.md):** Sacar un documento del lugar donde estaba agregado.
+- **[documento electrónico](../../docs/glosarios/letra-d.md):** Documento almacenado en formato digital.
+- **[documento privado con certificación](../../docs/glosarios/letra-d.md):** Documento particular al que un funcionario agregó una constancia.
+- **[enunciativo](../../docs/glosarios/letra-e.md):** Lo que un documento menciona de paso, sin ser su objeto.
+- **[Escalafón Secundario](../../docs/glosarios/letra-e.md):** Ordenamiento de cargos auxiliares del Poder Judicial.
+- **[escritura pública](../../docs/glosarios/letra-e.md):** Documento hecho ante notario con formalidades legales.
+- **[factor de comercio](../../docs/glosarios/letra-f.md):** Empleado que maneja un negocio en nombre del comerciante.
+- **[fe pública](../../docs/glosarios/letra-f.md):** Garantía de que un documento o acto es verdadero.
+- **[fecha electrónica](../../docs/glosarios/letra-f.md):** Marca digital que muestra cuándo se hizo algo.
+- **[firma a ruego](../../docs/glosarios/letra-f.md):** Alguien firma por quien no sabe o no puede.
+- **[firma electrónica avanzada](../../docs/glosarios/letra-f.md):** Firma digital con mayor seguridad que permite acreditar quién firmó.
+- **[firma electrónica simple](../../docs/glosarios/letra-f.md):** Firma digital sin mayores garantías.
+- **[gravamen](../../docs/glosarios/letra-g.md):** Carga que pesa sobre un bien a favor de otro.
+- **[inscripción](../../docs/glosarios/letra-i.md):** Anotar oficialmente un acto en un registro.
+- **[instrumento privado](../../docs/glosarios/letra-i.md):** Documento hecho por particulares sin intervención de funcionario.
+- **[instrumento público](../../docs/glosarios/letra-i.md):** Documento autorizado por funcionario competente.
+- **[instrumento público extranjero](../../docs/glosarios/letra-i.md):** Documento oficial otorgado en otro país.
+- **[interino](../../docs/glosarios/letra-i.md):** Quien ocupa temporalmente un cargo sin titular.
+- **[legalización de firma](../../docs/glosarios/letra-l.md):** Certificación de que una firma es auténtica.
+- **[matriz](../../docs/glosarios/letra-m.md):** El original firmado que queda guardado en la notaría.
+- **[migración societaria](../../docs/glosarios/letra-m.md):** Pasar una sociedad de un sistema de registro a otro.
+- **[ministro de fe](../../docs/glosarios/letra-m.md):** Funcionario que certifica la verdad de un acto.
+- **[nota marginal](../../docs/glosarios/letra-n.md):** Anotación al margen de una escritura que la liga con algo posterior.
+- **[notario](../../docs/glosarios/letra-n.md):** Funcionario que da fe de actos y contratos.
+- **[oficial del Registro Civil](../../docs/glosarios/letra-o.md):** Funcionario que celebra los matrimonios y los inscribe.
+- **[oponibilidad de un acto](../../docs/glosarios/letra-o.md):** Poder hacer valer un acto frente a terceros. Se dice oponerlo.
+- **[partida](../../docs/glosarios/letra-p.md):** Cada asiento del Registro Civil: nacimiento, matrimonio, defunción.
+- **[pase de sepultación](../../docs/glosarios/letra-p.md):** Permiso del Registro Civil para sepultar. También llamado licencia.
+- **[pendiente declarado](../../docs/glosarios/letra-p.md):** Dato que se reconoce abiertamente como no verificado.
+- **[plena fe](../../docs/glosarios/letra-p.md):** La máxima fuerza de prueba que la ley da sobre un punto.
+- **[prestador de servicios de certificación](../../docs/glosarios/letra-p.md):** Empresa u organismo que entrega certificados de firma electrónica.
+- **[proceso afinado](../../docs/glosarios/letra-p.md):** Juicio que ya terminó.
+- **[protocolización](../../docs/glosarios/letra-p.md):** Archivar un documento en el protocolo del notario.
+- **[protocolo](../../docs/glosarios/letra-p.md):** Registro de escrituras y documentos del notario.
+- **[receptor judicial](../../docs/glosarios/letra-r.md):** Funcionario que realiza notificaciones y diligencias.
+- **[registro parcial del conservador](../../docs/glosarios/letra-r.md):** Cada libro separado del Conservador: propiedad, hipotecas, prohibiciones.
+- **[relación](../../docs/glosarios/letra-r.md):** Exposición que se hace a la corte sobre un expediente antes de decidir.
+- **[relator](../../docs/glosarios/letra-r.md):** Funcionario que expone las causas ante tribunales superiores.
+- **[reparo registral](../../docs/glosarios/letra-r.md):** Observación que impide inscribir mientras no se corrija.
+- **[repertorio](../../docs/glosarios/letra-r.md):** Libro donde se numera en orden cada documento ingresado.
+- **[repositorio digital](../../docs/glosarios/letra-r.md):** Almacén electrónico de respaldo de documentos.
+- **[salvar enmiendas](../../docs/glosarios/letra-s.md):** Dejar constancia de una corrección antes de firmar.
+- **[secretario de tribunal](../../docs/glosarios/letra-s.md):** Funcionario que da fe de actos del tribunal.
+- **[Sistema Electrónico Único de Apostillas](../../docs/glosarios/letra-s.md):** Registro central chileno de apostillas electrónicas.
+- **[subinscripción](../../docs/glosarios/letra-s.md):** Nota al margen que modifica una inscripción.
+- **[suplente](../../docs/glosarios/letra-s.md):** Quien reemplaza por un tiempo al titular ausente.
+- **[territorio jurisdiccional](../../docs/glosarios/letra-t.md):** La zona donde alguien puede ejercer su cargo.
+- **[testimonio de un documento](../../docs/glosarios/letra-t.md):** Copia o certificación de lo que consta en un documento guardado.
+- **[titular del cargo](../../docs/glosarios/letra-t.md):** Quien ocupa el cargo en propiedad.
+- **[transacción](../../docs/glosarios/letra-t.md):** Es un acuerdo en que las partes ceden algo para evitar un juicio o terminarlo.
+- **[versión consolidada](../../docs/glosarios/letra-v.md):** Texto de una norma con todos los cambios incorporados.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 30-27. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 30-28, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 30-16. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 30-17, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Fiscalía](../../rutas/fiscalia.md)
-- [Defensa penal](../../rutas/defensa-penal.md)
-- [Judicatura](../../rutas/judicatura.md)
-- [Defensa nacional y justicia militar](../../rutas/justicia-militar-defensa.md)
+- [Notarial y registral](../../rutas/notarial.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

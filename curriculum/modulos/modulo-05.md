@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 05 · Lenguaje jurídico, semántica y latín
+# Módulo 05 · Lógica, argumentación y falacias
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,126 +16,139 @@
 
 ![Módulo 05](../../assets/modulos/modulo-05.svg)
 
-**Bloque A · Fundamentos y método** · 12 clases (9 de contenido y 3 de cierre) · Clases 05-01–05-12 · Jurisdicción principal: Chile
+**Bloque A · Fundamentos y método** · 16 clases (13 de contenido y 3 de cierre) · Clases 05-01–05-16 · Jurisdicción principal: Chile
 
 [← Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 06 →](modulo-06.md)
 
 ## 🎯 Objetivo
 
-leer y redactar con precisión el lenguaje técnico del Derecho.
+construir y evaluar razonamientos jurídicos con rigor lógico y argumentativo.
 
 ## 📖 De qué trata
 
-Se ocupa de las palabras del Derecho: cómo se definen, por qué se vuelven ambiguas y cómo se redacta con precisión y claridad. Incluye latinismos de uso corriente y una introducción al inglés jurídico.
+Entrena el razonamiento: cómo se arma un argumento, cómo se aplica una norma a un hecho y cómo se detectan errores de lógica. Es la base para escribir y evaluar cualquier análisis jurídico posterior. Se practica con casos FICTICIOS.
 
-Este módulo trata del idioma del Derecho. Un contrato, una sentencia o una ley son textos, y los textos jurídicos tienen sus propias reglas de precisión: palabras que significan algo distinto de lo que dicen en la calle, frases largas con muchas condiciones y expresiones en latín que se heredaron y siguen en uso. Aprender ese lenguaje es el primer paso para leer y escribir con seguridad.
+Este módulo enseña a razonar con orden. Quien razona bien en Derecho no solo conoce normas: sabe construir un argumento que se sostenga y detectar uno que no. El módulo parte de lo más pequeño, qué es una proposición, un término y un enunciado normativo, y de la diferencia entre decir cómo son las cosas y decir cómo deben ser.
 
-El módulo explica las características del lenguaje jurídico, sus defectos más comunes y cómo escribir con claridad sin perder rigor. Revisa las definiciones legales y los términos técnicos, y la diferencia entre el sentido natural de una palabra y su sentido técnico. Después dedica un tramo amplio a los brocardos y a las expresiones latinas de uso corriente, tanto las generales como las propias del Derecho civil.
+Luego presenta la herramienta central de la aplicación del Derecho: el silogismo jurídico y la subsunción, es decir, comprobar que un hecho concreto cabe en el supuesto de una norma. Con eso se abordan los choques entre normas (antinomias) y los criterios con que se resuelven, y se revisan los argumentos habituales del discurso jurídico: de autoridad, sistemático, teleológico y otros.
 
-Termina con una introducción al inglés jurídico, útil para leer contratos internacionales y fuentes comparadas. El objetivo no es memorizar frases de adorno, sino entender su sentido, saber cuándo usarlas y cuándo es mejor una expresión simple. Le sirve a quien se enfrenta a textos jurídicos con miedo a no entenderlos o a escribir de forma confusa.
+La segunda parte se dedica a la estructura de un argumento (premisas, conclusión, apoyo) y a las falacias propias del discurso jurídico y forense, esos errores que suenan convincentes pero no prueban nada. El módulo termina con un problema real de la práctica: cómo argumentar cuando la ley calla. Sirve a quien estudia Derecho y a quien debe analizar o redactar un argumento, porque convierte la intuición en método.
 
 ![Recorrido de las clases del módulo 05](../../assets/modulos/modulo-05-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Se coloca después de Introducción al Derecho porque se apoya en sus conceptos y en la idea de que la norma se expresa en un texto. Todavía no hay materias específicas, y por eso es buen momento para detenerse en el lenguaje.
+Se ubica tras la Introducción al Derecho, de la que toma la idea de norma, supuesto de hecho y consecuencia, y la de interpretación. También se beneficia de lo visto en Filosofía y teoría del Derecho, pero no lo exige para empezar.
 
-Es la base de varios módulos siguientes. Lectura jurídica, memoria y estudio asume que ya sabes qué es un término técnico; Investigación jurídica, doctrina y citación requiere precisión al nombrar y definir; y toda la práctica profesional, desde redactar un escrito hasta un contrato, depende de escribir con exactitud. Por eso se ubica en el bloque de fundamentos y no más adelante.
+Prepara de forma directa los módulos de Lenguaje jurídico, de Investigación jurídica y, más adelante, todas las áreas procesales y de práctica, donde se redactan escritos y se sostienen alegatos. Está antes de las materias sustantivas porque razonar bien es una destreza transversal: se aplica igual en civil, penal o administrativo, y conviene adquirirla antes de que los casos se vuelvan complejos.
 
 ## 🧰 Antes de empezar
 
-No necesitas saber latín ni inglés avanzado. Basta con leer en español con atención y estar dispuesto a consultar un diccionario jurídico. Ten a mano el diccionario de la lengua española y un glosario de términos legales de una fuente confiable.
+No se necesita matemática ni lógica formal previa. Se necesita paciencia para descomponer frases en partes y escribir cada paso en lugar de saltar a la conclusión. Practica con textos que no son jurídicos: una nota de opinión, una publicidad, una discusión cotidiana. Es más fácil detectar una falacia ajena que la propia.
 
-Cuida el hábito de no «traducir» una expresión latina por lo que crees que significa: comprueba su sentido y su uso real. Evita llenar tus textos de latinismos para impresionar; la meta es la claridad. Cuando una clase cite una definición legal, el texto exacto se consulta en la fuente oficial con fecha de consulta.
+Un hábito útil: cada vez que leas un argumento, subraya la conclusión y pregunta «¿qué premisas la sostienen y son verdaderas?». Ten presente que una conclusión puede ser cierta con un mal argumento, y que un argumento correcto puede partir de premisas falsas. Las citas de normas o fallos usadas como ejemplo se verifican en fuente oficial al desarrollar cada clase.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-05-01"></a>
-- **05-01 · [Características del lenguaje jurídico 📄](../clases/05/05-01.md)** — Describe cómo suele escribirse en Derecho: términos técnicos, frases largas y fórmulas fijas. Sirve para entender por qué estos textos cuestan y cómo abordarlos.  
-  <sub>[← 04-16](modulo-04.md#clase-04-16) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-02 →](#clase-05-02)</sub>
+- **05-01 · [Proposiciones, términos y enunciados normativos 📄](../clases/05/05-01.md)** — Distingue proposiciones verdaderas o falsas de enunciados que mandan o prohíben, y enseña a identificar el tipo de frase que se tiene delante. Sirve para no mezclar descripción y mandato.  
+  <sub>[← 04-15](modulo-04.md#clase-04-15) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-02 →](#clase-05-02)</sub>
 <a id="clase-05-02"></a>
-- **05-02 · [Ambigüedad, vaguedad y textura abierta 📄](../clases/05/05-02.md)** — Explica por qué las palabras de la ley pueden tener más de un sentido o límites borrosos. Enseña a detectar el problema y a explicarlo antes de interpretarlo.  
+- **05-02 · [Razonamiento deductivo e inductivo 📄](../clases/05/05-02.md)** — Compara el razonamiento que va de lo general a lo particular con el que generaliza desde casos. Enseña a saber qué grado de seguridad ofrece cada uno.  
   <sub>[← 05-01](#clase-05-01) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-03 →](#clase-05-03)</sub>
 <a id="clase-05-03"></a>
-- **05-03 · [Definiciones legales y términos técnicos 📄](../clases/05/05-03.md)** — Enseña a diferenciar una definición que da la propia norma de una palabra usada en su sentido corriente. Sirve para no atribuir a un término un significado que no tiene.  
+- **05-03 · [El silogismo jurídico y la subsunción 📄](../clases/05/05-03.md)** — Explica cómo se aplica una norma general a un caso concreto con la forma de un silogismo y cuáles son sus límites. Se practica con ejemplos FICTICIOS.  
   <sub>[← 05-02](#clase-05-02) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-04 →](#clase-05-04)</sub>
 <a id="clase-05-04"></a>
-- **05-04 · [Claridad y precisión en la redacción jurídica 📄](../clases/05/05-04.md)** — Presenta criterios para redactar sin ambigüedades: frases breves, términos consistentes y orden lógico. Se practica con la corrección de textos FICTICIOS.  
+- **05-04 · [Lógica de las normas y conflictos normativos 📄](../clases/05/05-04.md)** — Presenta la lógica de los mandatos, permisos y prohibiciones y cómo se detectan contradicciones entre normas. Sirve como base para el módulo de antinomias.  
   <sub>[← 05-03](#clase-05-03) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-05 →](#clase-05-05)</sub>
 <a id="clase-05-05"></a>
-- **05-05 · [Brocardos y máximas latinas de uso corriente 📄](../clases/05/05-05.md)** — Explica máximas latinas de uso corriente con su sentido actual y su origen. Sirve para reconocerlas en textos y evitar usarlas fuera de lugar.  
+- **05-05 · [Criterios de resolución de antinomias 📄](../clases/05/05-05.md)** — Explica los criterios clásicos para elegir qué norma aplicar cuando dos chocan: jerarquía, especialidad y temporalidad. Enseña a usarlos en un orden razonado.  
   <sub>[← 05-04](#clase-05-04) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-06 →](#clase-05-06)</sub>
 <a id="clase-05-06"></a>
-- **05-06 · [Locuciones latinas procesales 📄](../clases/05/05-06.md)** — Presenta expresiones latinas del lenguaje procesal y su significado práctico. Sirve para leer resoluciones y escritos sin perder el hilo.  
+- **05-06 · [Argumentos jurídicos clásicos: analogía, a contrario y a fortiori 📄](../clases/05/05-06.md)** — Enseña tres argumentos tradicionales de razonamiento jurídico, cuándo sirven y cuándo no. Sirve para entender cómo se justifica una solución cuando no hay norma expresa.  
   <sub>[← 05-05](#clase-05-05) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-07 →](#clase-05-07)</sub>
 <a id="clase-05-07"></a>
-- **05-07 · [Expresiones latinas de uso en el Derecho civil 📄](../clases/05/05-07.md)** — Explica expresiones latinas propias del Derecho civil y cuándo se usan. Sirve para entender los manuales y comentarios de contratos y obligaciones.  
+- **05-07 · [Argumento de autoridad, sistemático y teleológico 📄](../clases/05/05-07.md)** — Explica los argumentos que se apoyan en una autoridad, en el conjunto del sistema o en la finalidad de la norma. Enseña a distinguir si el apoyo es sólido o solo aparente.  
   <sub>[← 05-06](#clase-05-06) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-08 →](#clase-05-08)</sub>
 <a id="clase-05-08"></a>
-- **05-08 · [Lenguaje claro y su aplicación a documentos jurídicos 📄](../clases/05/05-08.md)** — Enseña a transformar un documento oscuro en uno comprensible para cualquier persona, sin perder precisión jurídica. Se practica con ejemplos FICTICIOS.  
+- **05-08 · [Justificación interna y externa de la decisión 📄](../clases/05/05-08.md)** — Distingue entre que la conclusión se siga de las premisas y que las premisas sean aceptables. Sirve para revisar sentencias y escritos con criterio.  
   <sub>[← 05-07](#clase-05-07) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-09 →](#clase-05-09)</sub>
 <a id="clase-05-09"></a>
-- **05-09 · [Inglés jurídico: lectura de textos, términos clave y falsos amigos frente al español jurídico 📄](../clases/05/05-09.md)** — Introduce el vocabulario jurídico básico en inglés y los falsos amigos que confunden a quien lee en español. Sirve para leer fuentes extranjeras con cuidado.  
+- **05-09 · [Estructura de un argumento: premisas, conclusión y supuestos 📄](../clases/05/05-09.md)** — Enseña a dibujar la estructura de un argumento y a sacar a la luz los supuestos que no se dicen. Es la base para analizar textos y preparar un escrito.  
   <sub>[← 05-08](#clase-05-08) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-10 →](#clase-05-10)</sub>
 <a id="clase-05-10"></a>
-- **05-10 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/05/05-10.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **05-10 · [Falacias formales y falacias informales frecuentes 📄](../clases/05/05-10.md)** — Presenta falacias frecuentes y cómo reconocerlas, con ejemplos FICTICIOS de la vida cotidiana. Sirve para detectar razonamientos que parecen válidos y no lo son.  
   <sub>[← 05-09](#clase-05-09) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-11 →](#clase-05-11)</sub>
 <a id="clase-05-11"></a>
-- **05-11 · [Evaluación aplicada 📄](../clases/05/05-11.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **05-11 · [Falacias propias del discurso jurídico y forense 📄](../clases/05/05-11.md)** — Muestra errores de razonamiento típicos de escritos, alegatos y debates, como apelar a la compasión o desviar el tema. Sirve para evitar caer en ellos y para señalarlos con respeto.  
   <sub>[← 05-10](#clase-05-10) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-12 →](#clase-05-12)</sub>
 <a id="clase-05-12"></a>
-- **05-12 · [Integración y control de vigencia 📄](../clases/05/05-12.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 05-11](#clase-05-11) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [06-01 →](modulo-06.md#clase-06-01)</sub>
+- **05-12 · [Contraargumentación y refutación en el debate jurídico 📄](../clases/05/05-12.md)** — Enseña a responder a un argumento ajeno atacando sus premisas o sus pasos y no a la persona. Sirve para preparar un debate o un escrito de réplica.  
+  <sub>[← 05-11](#clase-05-11) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-13 →](#clase-05-13)</sub>
+<a id="clase-05-13"></a>
+- **05-13 · [Argumentar ante una laguna: construir la regla aplicable y justificarla 📄](../clases/05/05-13.md)** — Enseña qué hacer cuando no hay norma aplicable: proponer una regla, apoyarla en las fuentes disponibles y justificarla con claridad. Se verifica el texto oficial de las normas consultadas.  
+  <sub>[← 05-12](#clase-05-12) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-14 →](#clase-05-14)</sub>
+<a id="clase-05-14"></a>
+- **05-14 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/05/05-14.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 05-13](#clase-05-13) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-15 →](#clase-05-15)</sub>
+<a id="clase-05-15"></a>
+- **05-15 · [Evaluación aplicada 📄](../clases/05/05-15.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 05-14](#clase-05-14) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-16 →](#clase-05-16)</sub>
+<a id="clase-05-16"></a>
+- **05-16 · [Integración y control de vigencia 📄](../clases/05/05-16.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 05-15](#clase-05-15) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [06-01 →](modulo-06.md#clase-06-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Término técnico
+### Silogismo jurídico y subsunción
 
-Es una palabra con un significado preciso dentro del Derecho, a veces distinto del uso común. Por ejemplo, «dominio» no es lo mismo que «tener algo en la mano»: es el derecho de propiedad. Usar el término correcto evita malentendidos.
+Es el razonamiento básico de aplicación: la norma general es la premisa mayor, el hecho concreto la menor y la consecuencia la conclusión. Ejemplo FICTICIO: «quien estaciona en zona prohibida paga multa; Ana estacionó allí; Ana paga multa». La clave está en comprobar que el hecho realmente cabe en el supuesto.
 
-### Definición legal
+### Antinomia
 
-Es la explicación que la propia ley da de una palabra para que se entienda igual en todo el texto. Piensa en el glosario al inicio de un manual FICTICIO: dentro de ese manual, la palabra significa lo que él dice.
+Aparece cuando dos normas ordenan cosas incompatibles para el mismo caso. Se resuelve con criterios como jerarquía, especialidad y temporalidad. Como dos carteles contradictorios en la misma puerta: hay que decidir cuál manda.
 
-### Brocardo
+### Estructura de un argumento
 
-Es una máxima breve, muchas veces en latín, que resume un principio. Sirve como atajo mental, pero nunca reemplaza el análisis de la norma aplicable.
+Un argumento tiene premisas, una conclusión y a veces un respaldo o una objeción anticipada. Separar cada pieza permite revisarlas una por una y ver dónde falla.
 
-### Claridad y precisión
+### Falacia
 
-Escribir bien en Derecho es decir exactamente lo necesario, con frases bien ordenadas, sin ambigüedad. Una coma mal puesta puede cambiar un derecho.
+Es un razonamiento que parece válido pero no lo es. Por ejemplo, atacar a la persona en vez de su argumento, o decir que algo es cierto porque «siempre se ha hecho así». En el foro abundan porque persuaden aunque no prueben.
 
-### Inglés jurídico
+### Argumentar ante una laguna
 
-Es el vocabulario inglés usado en contratos y documentos internacionales. Conviene saber que algunas palabras no tienen equivalente exacto en español porque nacen de otro sistema jurídico.
+Cuando no hay norma expresa, se justifica una solución con analogía, principios generales o el sentido del sistema. Lo importante es explicar por qué ese camino es legítimo y no arbitrario.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Usar latinismos para sonar más serio | El latín debe aclarar, no adornar. Si una frase simple dice lo mismo, prefiérela. |
-| Dar a una palabra su sentido de la calle | Muchos términos tienen sentido técnico. Verifica en la definición legal o en el diccionario especializado. |
-| Memorizar brocardos como si fueran leyes | Son orientaciones. La solución de un caso se justifica con la norma vigente, no con una máxima. |
-| Redactar frases larguísimas | Dividir en frases cortas, con sujeto y verbo claros, no resta seriedad y evita ambigüedades. |
-| Traducir palabra por palabra del inglés | Algunos términos nacen de otro sistema y no tienen equivalente exacto. Se explica el concepto y luego se elige la mejor traducción. |
-| Citar una definición sin revisar la fuente | Una definición legal puede cambiar. Se consulta el texto actualizado y se anota la fecha. |
+| Confundir verdad con validez | Un argumento es válido si la conclusión se sigue de las premisas; que las premisas sean verdaderas es otra revisión. |
+| Aplicar el silogismo sin revisar el hecho | La subsunción exige probar que el hecho existió y encaja en el supuesto. Sin eso, la conclusión queda en el aire. |
+| Resolver una antinomia por gusto | Hay criterios ordenados: jerarquía, especialidad y temporalidad. Elegir sin explicar el criterio es arbitrario. |
+| Creer que el argumento de autoridad siempre es falaz | Invocar una fuente respetable es válido si es pertinente y verificable. Es falaz cuando reemplaza las razones. |
+| Atacar a la persona en vez de la tesis | Desacreditar a quien argumenta no refuta su argumento. Hay que responder a las razones. |
+| Usar la analogía sin límite | No toda materia la admite; en algunas ramas está restringida. Antes hay que comprobar que procede. |
 
 ## ✅ Al terminar podrás
 
-- Reconocerás las características del lenguaje jurídico y sus vicios más comunes.
-- Distinguirás el sentido técnico del sentido natural de una palabra.
-- Usarás una definición legal citando bien su fuente.
-- Explicarás el sentido de los brocardos y expresiones latinas de uso corriente.
-- Reescribirás un párrafo confuso en un texto claro y preciso.
-- Leerás términos básicos de inglés jurídico en un documento sencillo.
+- Distinguirás enunciados descriptivos de normativos y los reconocerás en una norma.
+- Armarás un silogismo jurídico completo a partir de un caso ficticio.
+- Resolverás una antinomia aplicando el criterio adecuado y justificándolo.
+- Reconocerás argumentos de autoridad, sistemático y teleológico en un texto.
+- Descompondrás un argumento en premisas y conclusión y evaluarás cada una.
+- Detectarás las falacias forenses más habituales y propondrás cómo responderlas.
+- Construirás un argumento razonado ante una laguna.
 
 ## 📚 Cómo estudiar el módulo
 
-Divide el estudio en tres sesiones: lenguaje y definiciones, latín, e inglés. En la primera, toma un párrafo FICTICIO enredado y reescríbelo en frases cortas; compáralo con una versión de un compañero. En la segunda, arma tarjetas con cada expresión latina, su sentido y un ejemplo propio, y repásalas con espaciado de días. En la tercera, lee un contrato sencillo FICTICIO en inglés y subraya los términos que no tienen equivalente exacto.
+Sigue el orden de las clases, que va de lo pequeño a lo complejo. Después de cada clase escribe tres ejemplos propios: uno jurídico FICTICIO, uno cotidiano y uno tomado de una columna de opinión.
 
-Usa el laboratorio para ejercicios de reemplazo (frase confusa a frase clara) y la evaluación de cierre para comprobar que explicas con tus palabras los términos y latinismos. Para definiciones oficiales, consulta la Biblioteca del Congreso y el Poder Judicial y anota la fecha de consulta.
+Reserva una sesión completa para falacias: lleva un cuaderno de «falacias vistas» con la frase original, el tipo de falacia y una respuesta correcta. En el laboratorio practica el análisis de argumentos breves, marcando premisas y conclusión; en la evaluación de cierre comprueba que puedes explicar sin apuntes el silogismo, las antinomias y el protocolo ante una laguna. Si un ejemplo menciona una norma real, consúltala en la Biblioteca del Congreso y anota la fecha.
 
 ## 🏛️ Fuentes del módulo
 
@@ -143,10 +156,10 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Definiciones legales y texto oficial de las normas. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Uso del lenguaje jurídico en resoluciones y comunicados judiciales. |
-| [Tribunal Constitucional de Chile](https://www.tcchile.cl) | Sentencias que permiten observar cómo se redacta y se razona en una decisión de alto nivel. |
-| [Senado de la República](https://www.senado.cl) | Informes y debates legislativos, útiles para observar el lenguaje con que se redactan las leyes. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Texto oficial de normas para comprobar supuestos y consecuencias. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias y decisiones como ejemplo de razonamiento aplicado. |
+| [Tribunal Constitucional de Chile](https://www.tcchile.cl) | Razonamiento sobre antinomias y supremacía de la Constitución. |
+| [Senado de la República](https://www.senado.cl) | Información del proceso legislativo y sus fundamentos. |
 
 ## 🔗 Dónde encaja
 
@@ -162,134 +175,174 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 05-01 | [Características del lenguaje jurídico](../clases/05/05-01.md) | contenido | borrador |
-| 05-02 | [Ambigüedad, vaguedad y textura abierta](../clases/05/05-02.md) | contenido | borrador |
-| 05-03 | [Definiciones legales y términos técnicos](../clases/05/05-03.md) | contenido | borrador |
-| 05-04 | [Claridad y precisión en la redacción jurídica](../clases/05/05-04.md) | contenido | borrador |
-| 05-05 | [Brocardos y máximas latinas de uso corriente](../clases/05/05-05.md) | contenido | borrador |
-| 05-06 | [Locuciones latinas procesales](../clases/05/05-06.md) | contenido | borrador |
-| 05-07 | [Expresiones latinas de uso en el Derecho civil](../clases/05/05-07.md) | contenido | borrador |
-| 05-08 | [Lenguaje claro y su aplicación a documentos jurídicos](../clases/05/05-08.md) | contenido | borrador |
-| 05-09 | [Inglés jurídico: lectura de textos, términos clave y falsos amigos frente al español jurídico](../clases/05/05-09.md) | contenido | borrador |
-| 05-10 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/05/05-10.md) | cierre | borrador |
-| 05-11 | [Evaluación aplicada](../clases/05/05-11.md) | cierre | borrador |
-| 05-12 | [Integración y control de vigencia](../clases/05/05-12.md) | cierre | borrador |
+| 05-01 | [Proposiciones, términos y enunciados normativos](../clases/05/05-01.md) | contenido | borrador |
+| 05-02 | [Razonamiento deductivo e inductivo](../clases/05/05-02.md) | contenido | borrador |
+| 05-03 | [El silogismo jurídico y la subsunción](../clases/05/05-03.md) | contenido | borrador |
+| 05-04 | [Lógica de las normas y conflictos normativos](../clases/05/05-04.md) | contenido | borrador |
+| 05-05 | [Criterios de resolución de antinomias](../clases/05/05-05.md) | contenido | borrador |
+| 05-06 | [Argumentos jurídicos clásicos: analogía, a contrario y a fortiori](../clases/05/05-06.md) | contenido | borrador |
+| 05-07 | [Argumento de autoridad, sistemático y teleológico](../clases/05/05-07.md) | contenido | borrador |
+| 05-08 | [Justificación interna y externa de la decisión](../clases/05/05-08.md) | contenido | borrador |
+| 05-09 | [Estructura de un argumento: premisas, conclusión y supuestos](../clases/05/05-09.md) | contenido | borrador |
+| 05-10 | [Falacias formales y falacias informales frecuentes](../clases/05/05-10.md) | contenido | borrador |
+| 05-11 | [Falacias propias del discurso jurídico y forense](../clases/05/05-11.md) | contenido | borrador |
+| 05-12 | [Contraargumentación y refutación en el debate jurídico](../clases/05/05-12.md) | contenido | borrador |
+| 05-13 | [Argumentar ante una laguna: construir la regla aplicable y justificarla](../clases/05/05-13.md) | contenido | borrador |
+| 05-14 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/05/05-14.md) | cierre | borrador |
+| 05-15 | [Evaluación aplicada](../clases/05/05-15.md) | cierre | borrador |
+| 05-16 | [Integración y control de vigencia](../clases/05/05-16.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
-100 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
+134 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
 
-- **[accessorium sequitur principale](../../docs/glosarios/letra-a.md):** Lo accesorio sigue la suerte de lo principal.
-- **[ambigüedad](../../docs/glosarios/letra-a.md):** Cuando una palabra o frase puede entenderse de dos o más maneras.
-- **[ambigüedad léxica](../../docs/glosarios/letra-a.md):** Duda que nace de una palabra con varios significados posibles.
-- **[ambigüedad referencial](../../docs/glosarios/letra-a.md):** Duda sobre a quién o a qué se refiere una palabra como «su», «dicho» o «el mismo».
-- **[anclaje](../../docs/glosarios/letra-a.md):** Quedarse pegado a la primera cifra o respuesta vista.
-- **[anfibología](../../docs/glosarios/letra-a.md):** Frase que puede entenderse de dos maneras por cómo está armada.
-- **[arcaísmo forense](../../docs/glosarios/letra-a.md):** Palabra o giro antiguo que se sigue usando en los escritos.
-- **[arquitectura del documento](../../docs/glosarios/letra-a.md):** La organización de un texto en títulos, secciones, tablas y remisiones.
-- **[brevedad](../../docs/glosarios/letra-b.md):** Decir lo necesario sin palabras de relleno.
-- **[brocardo](../../docs/glosarios/letra-b.md):** Frase breve, casi siempre en latín, que resume una regla del Derecho.
-- **[calco lingüístico](../../docs/glosarios/letra-c.md):** Copiar la forma de una expresión extranjera y que suene raro o engañe.
-- **[claridad](../../docs/glosarios/letra-c.md):** Facilidad con que el destinatario entiende qué dice un texto.
-- **[cláusula de escape](../../docs/glosarios/letra-c.md):** Frase vaga que permite a una parte decidir sola si cumple.
-- **[cláusula de ley aplicable](../../docs/glosarios/letra-c.md):** Parte del contrato donde se elige qué derecho lo rige.
-- **[cláusula general](../../docs/glosarios/letra-c.md):** Regla amplia que da al juez un criterio flexible.
-- **[concepto jurídico indeterminado](../../docs/glosarios/letra-c.md):** Expresión abierta, como «buena fe», que se precisa en cada caso.
-- **[consideration](../../docs/glosarios/letra-c.md):** En inglés jurídico contractual, «consideration» no suele significar «consideración»: es lo que cada parte entrega o promete a cambio, parecido a una contraprestación.
-- **[definición circular](../../docs/glosarios/letra-d.md):** La que usa la misma palabra definida para explicarla, así que no informa nada.
-- **[definición estipulativa](../../docs/glosarios/letra-d.md):** La que alguien fija para usar una palabra de cierta manera en su documento.
-- **[definición legal](../../docs/glosarios/letra-d.md):** Significado de una palabra que la propia ley establece para sus fines.
-- **[definición lexicográfica](../../docs/glosarios/letra-d.md):** La que cuenta cómo se usa una palabra, como en un diccionario.
-- **[definición por género y diferencia](../../docs/glosarios/letra-d.md):** Definir diciendo a qué clase pertenece algo y qué lo distingue dentro de ella.
-- **[definición trampa](../../docs/glosarios/letra-d.md):** Definición que cambia el sentido esperado de una palabra sin advertirlo.
-- **[definir](../../docs/glosarios/letra-d.md):** Fijar o explicar qué significa una expresión.
-- **[derecho continental](../../docs/glosarios/letra-d.md):** Tradición jurídica, a la que pertenece Chile, organizada en torno a códigos y leyes escritas.
-- **[destinatario](../../docs/glosarios/letra-d.md):** La persona para quien se escribe un texto.
+- **[a maiore ad minus](../../docs/glosarios/letra-a.md):** Quien puede lo más puede lo menos.
+- **[a minore ad maius](../../docs/glosarios/letra-a.md):** Si está prohibido lo menor, también lo mayor.
+- **[abducción](../../docs/glosarios/letra-a.md):** Proponer la explicación más probable de unos datos.
+- **[analogía](../../docs/glosarios/letra-a.md):** Aplicar a un caso sin regla la solución prevista para un caso parecido.
+- **[analogía iuris](../../docs/glosarios/letra-a.md):** Se apoya en un principio sacado de varias normas.
+- **[analogía jurídica](../../docs/glosarios/letra-a.md):** Aplicar a un caso no regulado la norma de un caso parecido, por la misma razón.
+- **[analogía legis](../../docs/glosarios/letra-a.md):** Se apoya en una norma concreta para resolver un caso parecido.
+- **[antinomia](../../docs/glosarios/letra-a.md):** Choque entre dos reglas que dicen cosas incompatibles sobre el mismo caso.
+- **[antinomia de segundo grado](../../docs/glosarios/letra-a.md):** Cuando los propios criterios para resolver conflictos chocan.
+- **[antinomia parcial-parcial](../../docs/glosarios/letra-a.md):** Dos normas chocan solo en parte de sus casos.
+- **[antinomia total-parcial](../../docs/glosarios/letra-a.md):** Una norma cabe entera dentro de la otra y la contradice.
+- **[antinomia total-total](../../docs/glosarios/letra-a.md):** Dos normas que chocan en todos sus casos.
+- **[argumento](../../docs/glosarios/letra-a.md):** Un conjunto de razones que apoyan una conclusión.
+- **[argumento a contrario](../../docs/glosarios/letra-a.md):** Concluir que lo que la ley no menciona queda excluido de su regla.
+- **[argumento a fortiori](../../docs/glosarios/letra-a.md):** Razonar que, si algo vale para un caso menor, con más razón vale para uno mayor.
+- **[argumento de autoridad](../../docs/glosarios/letra-a.md):** Apoyar una tesis en que la sostiene una persona o fuente respetada.
+- **[argumento de hombre de paja](../../docs/glosarios/letra-a.md):** Deformar la postura del contrario para atacarla más fácilmente.
+- **[argumento sistemático](../../docs/glosarios/letra-a.md):** Entender una parte según su relación con el conjunto.
+- **[argumento teleológico](../../docs/glosarios/letra-a.md):** Interpretar la norma según el fin que busca lograr.
+- **[autoevaluación](../../docs/glosarios/letra-a.md):** Juzgar el propio trabajo con criterios claros.
+- **[autoridad persuasiva](../../docs/glosarios/letra-a.md):** El peso de una opinión o fallo que convence, sin obligar.
+- **[autoridad vinculante](../../docs/glosarios/letra-a.md):** Aquello que debe seguirse porque el ordenamiento lo hace obligatorio.
+- **[calificador (modelo de Toulmin)](../../docs/glosarios/letra-c.md):** La expresión que indica cuán segura es la conclusión.
+- **[canon de interpretación](../../docs/glosarios/letra-c.md):** Una pauta reconocida para fijar el sentido de un texto.
+- **[carga de argumentación](../../docs/glosarios/letra-c.md):** Quien propone la lectura menos obvia debe dar más razones.
+- **[caso difícil](../../docs/glosarios/letra-c.md):** Un caso en que las reglas no dan una respuesta clara.
+- **[caso fácil](../../docs/glosarios/letra-c.md):** Ninguna premisa se discute seriamente.
+- **[concepto](../../docs/glosarios/letra-c.md):** La idea de los rasgos que algo debe reunir.
+- **[conclusión de un argumento](../../docs/glosarios/letra-c.md):** La afirmación que se quiere establecer.
+- **[conflicto normativo](../../docs/glosarios/letra-c.md):** Cuando dos normas ordenan cosas incompatibles para el mismo caso.
+- **[consecuente](../../docs/glosarios/letra-c.md):** La parte «entonces» de un condicional.
+- **[contexto de la ley](../../docs/glosarios/letra-c.md):** Lo que rodea a una disposición y ayuda a entenderla.
+- **[contraargumento](../../docs/glosarios/letra-c.md):** Argumento que se opone a otro para debilitarlo.
+- **[contraejemplo](../../docs/glosarios/letra-c.md):** Un caso que demuestra que una afirmación general falla.
+- **[criterio cronológico](../../docs/glosarios/letra-c.md):** Si dos normas chocan, prevalece la más reciente.
+- **[criterio de competencia](../../docs/glosarios/letra-c.md):** Cada órgano o tipo de norma tiene su materia propia.
+- **[criterio de especialidad](../../docs/glosarios/letra-c.md):** Si dos normas chocan, prevalece la más específica sobre la general.
+- **[criterio de jerarquía](../../docs/glosarios/letra-c.md):** Si dos normas chocan, prevalece la de rango superior.
+- **[criterio jerárquico](../../docs/glosarios/letra-c.md):** Gana la norma de mayor rango.
+- **[criterio temporal](../../docs/glosarios/letra-c.md):** Gana la norma más reciente.
+- **[datos (modelo de Toulmin)](../../docs/glosarios/letra-d.md):** Los hechos de partida de un argumento.
+- **[deducción](../../docs/glosarios/letra-d.md):** La conclusión se sigue necesariamente de las premisas.
+- **[derogación orgánica](../../docs/glosarios/letra-d.md):** Una ley nueva regula por completo una materia y desplaza a la antigua.
+- **[descriptor de desempeño](../../docs/glosarios/letra-d.md):** La frase que describe cómo se ve un nivel de logro.
+- **[diferencia relevante](../../docs/glosarios/letra-d.md):** Un rasgo que impide aplicar la misma razón.
 - **[disparador de actualización](../../docs/glosarios/letra-d.md):** Un suceso que obliga a volver a revisar lo concluido.
-- **[doblete jurídico (legal doublet)](../../docs/glosarios/letra-d.md):** Parejas de palabras casi iguales, típicas del inglés legal.
-- **[dura lex sed lex](../../docs/glosarios/letra-d.md):** La ley es dura, pero es la ley.
-- **[encabezado de cláusula](../../docs/glosarios/letra-e.md):** Título que orienta sobre el tema de una cláusula, sin reemplazar su lectura.
-- **[enunciado prescriptivo](../../docs/glosarios/letra-e.md):** Frase que ordena, prohíbe o permite algo, aunque no use el modo imperativo.
-- **[equivalencia funcional](../../docs/glosarios/letra-e.md):** Comparar o traducir usando la institución que cumple un papel parecido, aunque no sea idéntica.
-- **[equivalencia jurídica](../../docs/glosarios/letra-e.md):** Que la versión más clara de un texto conserve los mismos derechos, deberes, condiciones y plazos.
-- **[estipulación de significado](../../docs/glosarios/letra-e.md):** Decir en un documento qué se entenderá por una palabra.
+- **[distinción](../../docs/glosarios/letra-d.md):** Separar casos para que dos textos no se contradigan.
+- **[elemento lógico](../../docs/glosarios/letra-e.md):** Interpretar una ley buscando su sentido razonable y coherente con su finalidad.
+- **[encadenamiento de argumentos](../../docs/glosarios/letra-e.md):** Una conclusión intermedia sirve de razón para otra.
+- **[enunciado](../../docs/glosarios/letra-e.md):** Una oración dicha por alguien en un contexto con cierto propósito.
+- **[enunciado condicional](../../docs/glosarios/letra-e.md):** Una frase del tipo «si pasa esto, entonces aquello».
+- **[enunciado normativo](../../docs/glosarios/letra-e.md):** El que dice que algo es obligatorio, prohibido o permitido.
+- **[equidad](../../docs/glosarios/letra-e.md):** La justicia aplicada a las particularidades del caso concreto.
+- **[excepción a una regla](../../docs/glosarios/letra-e.md):** Un caso en que la regla general no se aplica o cambia su efecto.
 - **[extensión de un concepto](../../docs/glosarios/letra-e.md):** Los casos a los que un término se aplica.
-- **[falacia de equívoco](../../docs/glosarios/letra-f.md):** Cambiar el sentido de una palabra en medio de un razonamiento.
-- **[falsos amigos](../../docs/glosarios/letra-f.md):** Palabras de otro idioma que se parecen a una española pero significan otra cosa.
-- **[fidelidad al texto original](../../docs/glosarios/letra-f.md):** Conservar obligaciones, condiciones, excepciones y plazos al reescribir.
-- **[fórmula procesal romana](../../docs/glosarios/letra-f.md):** Un texto breve que decía al juez qué debía decidir.
-- **[gerundio de posterioridad](../../docs/glosarios/letra-g.md):** Usar un gerundio para algo que ocurrió después, lo que es incorrecto.
+- **[facultativo](../../docs/glosarios/letra-f.md):** Se puede hacer y también omitir.
+- **[falacia](../../docs/glosarios/letra-f.md):** Razonamiento que parece bueno pero tiene un error que lo hace engañoso.
+- **[falacia ad hominem](../../docs/glosarios/letra-f.md):** Atacar a la persona que opina en vez de responder a lo que dice.
+- **[falacia del defensor](../../docs/glosarios/letra-f.md):** Descartar una coincidencia porque muchos comparten el rasgo.
+- **[falacia del hombre de paja](../../docs/glosarios/letra-f.md):** Deformar la postura ajena para refutarla fácil.
+- **[falacia en el ámbito forense](../../docs/glosarios/letra-f.md):** Un error de razonamiento típico al discutir pruebas o normas.
+- **[falacia formal](../../docs/glosarios/letra-f.md):** Error en la forma del razonamiento que hace inválida la conclusión aunque las premisas parezcan ciertas.
+- **[falacia informal](../../docs/glosarios/letra-f.md):** Error de razonamiento que depende del contenido o del contexto, no de la forma.
+- **[fecha relevante](../../docs/glosarios/letra-f.md):** El momento cuyo Derecho gobierna el hecho analizado.
 - **[gravedad de un defecto](../../docs/glosarios/letra-g.md):** Cuánto afecta un error a la conclusión.
 - **[hallazgo](../../docs/glosarios/letra-h.md):** Un defecto identificado, ubicado y explicado.
-- **[ignorantia juris non excusat](../../docs/glosarios/letra-i.md):** No saber la ley no libera de cumplirla.
-- **[in solidum](../../docs/glosarios/letra-i.md):** Expresión latina para responder cada uno por el total.
-- **[indeterminación del Derecho](../../docs/glosarios/letra-i.md):** Que las normas admitan varias lecturas.
+- **[hecho acreditado](../../docs/glosarios/letra-h.md):** Un hecho que se da por probado.
+- **[historia fidedigna de la ley](../../docs/glosarios/letra-h.md):** Los antecedentes comprobables de cómo se aprobó una ley.
+- **[inconstitucionalidad](../../docs/glosarios/letra-i.md):** La contradicción de una norma con la Constitución, que un órgano competente puede declarar.
+- **[indicador de argumento](../../docs/glosarios/letra-i.md):** Una palabra que anuncia razón o conclusión, como «porque».
+- **[inexcusabilidad](../../docs/glosarios/letra-i.md):** El juez no puede dejar de resolver porque no hay ley.
+- **[inferencia](../../docs/glosarios/letra-i.md):** Pasar de unas afirmaciones a otra que se apoya en ellas.
 - **[integración del Derecho](../../docs/glosarios/letra-i.md):** Llenar un vacío cuando no hay regla para un caso.
-- **[jerarquía de información](../../docs/glosarios/letra-j.md):** Ordenar el contenido según lo que el lector necesita primero.
-- **[latinismo decorativo](../../docs/glosarios/letra-l.md):** Expresión en latín que adorna pero no agrega precisión.
-- **[lectura adversarial](../../docs/glosarios/letra-l.md):** Releer un texto buscando a propósito la interpretación que lo haría fallar.
-- **[lectura fácil](../../docs/glosarios/letra-l.md):** Texto adaptado para personas con dificultades de comprensión.
-- **[lectura rival](../../docs/glosarios/letra-l.md):** La otra interpretación defendible de un mismo texto.
-- **[legibilidad](../../docs/glosarios/letra-l.md):** Qué tan fácil es leer un texto.
-- **[lenguaje claro](../../docs/glosarios/letra-l.md):** Escribir los documentos jurídicos de forma que cualquier persona los entienda.
-- **[lenguaje inclusivo en el Derecho](../../docs/glosarios/letra-l.md):** Uso de expresiones que no excluyan a personas, especialmente por género.
-- **[lenguaje jurídico](../../docs/glosarios/letra-l.md):** Forma de hablar y escribir propia del Derecho, con términos técnicos.
-- **[lenguaje natural](../../docs/glosarios/letra-l.md):** La lengua que se aprende hablando, sin reglas fijadas de antemano por una disciplina.
-- **[lex posterior](../../docs/glosarios/letra-l.md):** La regla más nueva desplaza a la anterior del mismo nivel.
-- **[lex specialis](../../docs/glosarios/letra-l.md):** La regla especial prevalece sobre la general.
-- **[léxico](../../docs/glosarios/letra-l.md):** El conjunto de palabras propio de una lengua, una persona o un oficio.
-- **[locución latina](../../docs/glosarios/letra-l.md):** Expresión en latín que se usa en el lenguaje jurídico.
-- **[máxima](../../docs/glosarios/letra-m.md):** Frase corta que resume una orientación general.
-- **[muletilla](../../docs/glosarios/letra-m.md):** Fórmula que se repite sin agregar nada.
-- **[muletilla jurídica](../../docs/glosarios/letra-m.md):** Frase de relleno que se repite sin agregar nada.
-- **[nemo auditur](../../docs/glosarios/letra-n.md):** Nadie puede aprovecharse de su propia mala conducta para pedir algo.
-- **[nominalización](../../docs/glosarios/letra-n.md):** Convertir acciones en sustantivos, lo que vuelve pesada la frase.
-- **[nota de duda](../../docs/glosarios/letra-n.md):** Registro de lo que no se pudo comprobar y cómo se podría comprobar.
-- **[núcleo de significado](../../docs/glosarios/letra-n.md):** Los casos en que claramente se aplica una palabra o regla.
-- **[oración rectora](../../docs/glosarios/letra-o.md):** La oración que contiene la idea principal de un párrafo.
-- **[penumbra](../../docs/glosarios/letra-p.md):** Zona dudosa, donde hay razones para aplicar una regla y también para no aplicarla.
-- **[plantilla](../../docs/glosarios/letra-p.md):** Documento modelo que se reutiliza y puede quedar desactualizado.
-- **[polisemia](../../docs/glosarios/letra-p.md):** Cuando una palabra tiene más de un significado.
-- **[polisemia jurídica](../../docs/glosarios/letra-p.md):** Una misma palabra con varios sentidos según la materia.
-- **[precisión](../../docs/glosarios/letra-p.md):** Cuánto descarta un texto las lecturas que no se querían.
-- **[préstamo lingüístico](../../docs/glosarios/letra-p.md):** Usar la palabra extranjera tal cual, sin traducirla.
+- **[interpretación armonizadora](../../docs/glosarios/letra-i.md):** Leer dos normas de modo que se apliquen sin chocar.
+- **[interpretación extensiva](../../docs/glosarios/letra-i.md):** Dar a una palabra de la norma un sentido más amplio.
+- **[juicio de valor](../../docs/glosarios/letra-j.md):** Calificar algo como bueno, justo o grave.
+- **[justificación de una decisión](../../docs/glosarios/letra-j.md):** Las razones que hacen aceptable lo decidido.
+- **[justificación externa](../../docs/glosarios/letra-j.md):** Que cada premisa esté fundada.
+- **[justificación interna](../../docs/glosarios/letra-j.md):** Que la conclusión se siga de las premisas usadas.
+- **[justificación interna y externa](../../docs/glosarios/letra-j.md):** Una decisión debe ser lógica por dentro y tener premisas bien fundadas por fuera.
+- **[laguna](../../docs/glosarios/letra-l.md):** Falta de regla para un caso que debería tenerla.
+- **[laguna axiológica](../../docs/glosarios/letra-l.md):** Hay regla, pero parece injusta porque ignora algo importante.
+- **[laguna jurídica](../../docs/glosarios/letra-l.md):** Situación para la que ninguna regla da una respuesta directa.
+- **[laguna normativa](../../docs/glosarios/letra-l.md):** No existe ninguna norma que resuelva el caso.
+- **[lógica deóntica](../../docs/glosarios/letra-l.md):** El estudio lógico de lo obligatorio, prohibido y permitido.
+- **[lógica jurídica](../../docs/glosarios/letra-l.md):** Reglas del buen razonamiento aplicadas al Derecho.
+- **[norma complementaria](../../docs/glosarios/letra-n.md):** La que define un término o completa el efecto de otra.
+- **[obligatorio](../../docs/glosarios/letra-o.md):** Algo que se debe hacer.
+- **[operador deóntico](../../docs/glosarios/letra-o.md):** La palabra que marca si algo se debe, no se puede o se permite.
+- **[oración](../../docs/glosarios/letra-o.md):** Una secuencia de palabras con sentido completo en un idioma.
+- **[pendiente resbaladiza](../../docs/glosarios/letra-p.md):** Sostener sin pruebas que un paso llevará inevitablemente a una cadena de males.
+- **[permiso débil](../../docs/glosarios/letra-p.md):** No hay norma que prohíba.
+- **[permiso fuerte](../../docs/glosarios/letra-p.md):** Hay una norma que autoriza expresamente.
+- **[permitido](../../docs/glosarios/letra-p.md):** Algo que no está prohibido.
+- **[pertinencia](../../docs/glosarios/letra-p.md):** Que la razón tenga que ver con lo que se quiere concluir.
+- **[petición de principio](../../docs/glosarios/letra-p.md):** Dar por probado en la premisa lo mismo que se quiere demostrar.
+- **[ponderación](../../docs/glosarios/letra-p.md):** Pesar dos derechos o valores que chocan para decidir cuál debe ceder más en el caso concreto.
+- **[potestad](../../docs/glosarios/letra-p.md):** Un poder reconocido por el Derecho para producir efectos sobre otros sin pedirles permiso.
+- **[premisa](../../docs/glosarios/letra-p.md):** Afirmación de la que parte un argumento para llegar a una conclusión.
+- **[premisa fáctica](../../docs/glosarios/letra-p.md):** Lo que se afirma que ocurrió.
+- **[premisa mayor](../../docs/glosarios/letra-p.md):** La regla general de la que parte el razonamiento jurídico.
+- **[premisa menor](../../docs/glosarios/letra-p.md):** La afirmación de que en el caso ocurrió el hecho de la regla.
+- **[premisa normativa](../../docs/glosarios/letra-p.md):** La regla de la que parte el razonamiento.
+- **[premisa tácita](../../docs/glosarios/letra-p.md):** Una idea que se usa sin decirla.
+- **[premisas convergentes y conjuntas](../../docs/glosarios/letra-p.md):** Razones que solo apoyan cuando van unidas.
+- **[premisas independientes](../../docs/glosarios/letra-p.md):** Razones que apoyan cada una por sí sola.
+- **[principio de caridad](../../docs/glosarios/letra-p.md):** Interpretar al otro en su versión más razonable antes de criticarlo.
 - **[principios generales](../../docs/glosarios/letra-p.md):** Ideas rectoras que se extraen del conjunto del Derecho.
-- **[pro indiviso](../../docs/glosarios/letra-p.md):** Expresión latina para lo que pertenece a varios sin estar dividido en partes materiales.
-- **[propósito del documento](../../docs/glosarios/letra-p.md):** Lo que un texto busca que ocurra después de leerlo.
-- **[prueba con usuarios](../../docs/glosarios/letra-p.md):** Observar a lectores reales usando un texto para ver si lo entienden.
-- **[publicación de las normas](../../docs/glosarios/letra-p.md):** La difusión oficial que permite conocer una norma y exigirla.
-- **[redacción jurídica](../../docs/glosarios/letra-r.md):** Escritura propia de contratos, escritos y sentencias, clara y ordenada.
-- **[registro lingüístico](../../docs/glosarios/letra-r.md):** El nivel de formalidad que se elige según a quién se habla.
-- **[regla positiva](../../docs/glosarios/letra-r.md):** Regla contenida en una norma que está vigente.
-- **[retroactividad](../../docs/glosarios/letra-r.md):** Cuando una ley nueva alcanza hechos anteriores.
-- **[rúbrica](../../docs/glosarios/letra-r.md):** Una tabla de criterios y puntajes para corregir.
-- **[semántica jurídica](../../docs/glosarios/letra-s.md):** El estudio de qué significan las palabras en el Derecho.
-- **[sentido natural y obvio](../../docs/glosarios/letra-s.md):** El significado corriente que una palabra tiene para cualquiera.
-- **[sustento](../../docs/glosarios/letra-s.md):** La norma, texto o dato que respalda una afirmación.
-- **[tecnicismo](../../docs/glosarios/letra-t.md):** Palabra propia de una disciplina, con un sentido preciso.
-- **[tecnicismo jurídico (term of art)](../../docs/glosarios/letra-t.md):** Palabra con un sentido propio del oficio, distinto del corriente.
-- **[término técnico](../../docs/glosarios/letra-t.md):** Palabra cuyo significado ha sido fijado por una disciplina y puede no coincidir con el de la calle.
-- **[texto inalterable](../../docs/glosarios/letra-t.md):** Parte que debe copiarse exactamente, como una cita legal.
-- **[textura abierta](../../docs/glosarios/letra-t.md):** Toda regla tiene zonas dudosas donde su aplicación no es obvia.
-- **[traducción funcional](../../docs/glosarios/letra-t.md):** Traducir pensando en qué hace la figura, no palabra por palabra.
+- **[prohibido](../../docs/glosarios/letra-p.md):** Algo que se debe omitir.
+- **[proposición](../../docs/glosarios/letra-p.md):** Lo que se afirma, y puede ser verdadero o falso.
+- **[proposición normativa](../../docs/glosarios/letra-p.md):** Una afirmación sobre lo que dice una norma.
+- **[razonamiento deductivo](../../docs/glosarios/letra-r.md):** Partir de una regla general para llegar a una conclusión sobre un caso particular.
+- **[razonamiento inductivo](../../docs/glosarios/letra-r.md):** Partir de casos particulares para sacar una regla general probable.
+- **[razonamiento motivado](../../docs/glosarios/letra-r.md):** Elegir las premisas según el resultado que se desea.
+- **[redundancia normativa](../../docs/glosarios/letra-r.md):** Dos normas dicen lo mismo para el mismo caso.
+- **[refutación](../../docs/glosarios/letra-r.md):** Mostrar con razones que un argumento es incorrecto.
+- **[regla (norma)](../../docs/glosarios/letra-r.md):** Norma que se cumple o no se cumple, de forma todo o nada.
+- **[réplica y dúplica](../../docs/glosarios/letra-r.md):** La respuesta a la contestación y la respuesta a esa respuesta.
+- **[respaldo (modelo de Toulmin)](../../docs/glosarios/letra-r.md):** Lo que sostiene la garantía de un argumento.
+- **[retroalimentación](../../docs/glosarios/letra-r.md):** Información sobre qué mejorar y cómo.
+- **[revisión adversarial](../../docs/glosarios/letra-r.md):** Leer un texto buscando activamente en qué puede estar equivocado.
+- **[semejanza relevante](../../docs/glosarios/letra-s.md):** Un rasgo compartido que importa para la razón de la regla.
+- **[sesgo de confirmación](../../docs/glosarios/letra-s.md):** Tendencia a buscar solo datos que apoyan lo que ya se cree.
+- **[silogismo jurídico](../../docs/glosarios/letra-s.md):** Razonamiento en que la regla general y los hechos del caso llevan a una conclusión.
+- **[solidez de un argumento](../../docs/glosarios/letra-s.md):** Un argumento bien construido y además con premisas verdaderas.
+- **[subsunción](../../docs/glosarios/letra-s.md):** Comprobar que un hecho real encaja dentro de lo que describe la regla.
+- **[supuesto de hecho](../../docs/glosarios/letra-s.md):** La situación que la regla describe y que, si ocurre en la vida real, hace que la regla se aplique.
+- **[supuesto implícito](../../docs/glosarios/letra-s.md):** Una idea que se da por sentada para que el razonamiento funcione.
+- **[tenor literal](../../docs/glosarios/letra-t.md):** Lo que dicen las palabras de un texto.
+- **[término (lógica)](../../docs/glosarios/letra-t.md):** La palabra o expresión que nombra una clase o cosa.
+- **[término medio](../../docs/glosarios/letra-t.md):** El concepto que une las dos premisas de un silogismo.
 - **[trazabilidad](../../docs/glosarios/letra-t.md):** Poder reconstruir de dónde salió cada afirmación.
-- **[ubi lex non distinguit](../../docs/glosarios/letra-u.md):** Donde la ley no distingue, el intérprete tampoco debe hacerlo.
-- **[vaguedad](../../docs/glosarios/letra-v.md):** Falta de límites claros en una palabra, que deja dudosos algunos casos.
-- **[versión consultada](../../docs/glosarios/letra-v.md):** El texto concreto que se leyó, identificado por su fecha.
-- **[voz activa](../../docs/glosarios/letra-v.md):** Construcción en que el sujeto de la oración es quien hace la acción.
-- **[voz pasiva encubridora](../../docs/glosarios/letra-v.md):** Frases en que no se sabe quién hizo la acción.
-- **[voz pasiva o impersonal](../../docs/glosarios/letra-v.md):** Construcción en que quien actúa queda al final o desaparece.
+- **[validez jurídica](../../docs/glosarios/letra-v.md):** Que una norma o acto fue hecho por quien podía, como debía y sin contradecir normas superiores.
+- **[versión de una norma](../../docs/glosarios/letra-v.md):** El texto de una norma tal como regía en cierto período.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 05-10. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 05-11, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 05-14. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 05-15, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Fundamentos](../../rutas/fundamentos.md)
+- [Litigación](../../rutas/litigacion.md)
 - [Académico](../../rutas/academico.md)
+- [Comunicación y persuasión jurídica](../../rutas/comunicacion-persuasion.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

@@ -1,100 +1,100 @@
 {
- "de_que_trata": "El módulo recorre los medios por los que se mueven las personas y las cosas: tierra, mar, aire y espacio. Parte con el transporte terrestre: contrato de transporte de personas y mercaderías, ley de tránsito, licencias, responsabilidad por accidentes y regulación del transporte público.\n\nLa segunda parte entra al derecho marítimo: nave, armador y la Dirección General del Territorio Marítimo y Marina Mercante; contrato de fletamento, conocimiento de embarque, avería gruesa, abordaje, salvamento y contaminación marina; y el régimen portuario con puertos, empresas portuarias y concesiones.\n\nLa tercera parte trata del derecho aeronáutico y del espacial: Código Aeronáutico, Dirección General de Aeronáutica Civil, transporte aéreo, Convenio de Montreal y derechos del pasajero, y tratados y responsabilidad internacional en el espacio. La parte final sobre seguros del transporte y responsabilidad del porteador conecta los modos entre sí.\n\nEl hilo común es la responsabilidad: quién responde cuando la carga se pierde, el pasajero se retrasa o hay un accidente. Se trabaja con casos FICTICIOS: un camión que entrega tarde, un buque con carga dañada, un vuelo cancelado.",
- "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Responsabilidad civil contractual y extracontractual. Lo primero, por la intervención de autoridades de tránsito, marítimas y aeronáuticas; lo segundo, porque el centro del transporte es la responsabilidad por daños y pérdidas.\n\nSe conecta con Seguros, que trata los seguros del transporte; con Contratos comerciales y fusiones y adquisiciones, por los contratos de transporte y logística; con Comercio internacional, inversión y arbitraje internacional, por el transporte de mercancías; con Derecho tributario y Litigación tributaria y aduanera, por el régimen aduanero de las cargas; con Derecho ambiental, por contaminación marina; y con Derecho internacional público y tratados, por el derecho espacial.\n\nAl cerrarlo, quien estudia puede seguir una misma carga FICTICIA por camión, buque y avión y decir en cada tramo qué contrato, qué autoridad y qué régimen de responsabilidad se aplican.",
- "antes_de_empezar": "No se requiere conocimiento técnico de navegación ni de aviación. Se explican los términos con ejemplos simples. Conviene tener una idea clara de qué es un contrato de transporte: alguien se obliga a trasladar personas o cosas de un lugar a otro por un precio.\n\nPara cada modo de transporte, completa una ficha con cuatro datos: el contrato, la autoridad, quién responde y hasta dónde. Los convenios internacionales se citan por su nombre desde la fuente oficial, sin transcribir números, y los límites de responsabilidad se verifican en el texto vigente. Los casos son FICTICIOS.",
+ "de_que_trata": "El módulo estudia cómo se regulan los canales por los que circulan la voz, la imagen y los datos, y qué límites tienen los contenidos. La primera parte trata de telecomunicaciones: la ley general, la Subsecretaría, las concesiones, permisos y espectro radioeléctrico, los derechos de los usuarios, la neutralidad de red y la libre competencia en el sector.\n\nLa segunda parte entra a la libertad de expresión y los medios: prensa, derecho a la información, regulación de contenidos y rol del Consejo Nacional de Televisión, publicidad con sus límites y su autorregulación, derecho a la honra, rectificación y responsabilidad de los medios. Se agregan la actividad audiovisual y cinematográfica con su fomento y calificación.\n\nLa tercera parte lleva a lo digital: comercio electrónico y contratación a distancia, responsabilidad de plataformas e intermediarios, moderación de contenidos y remoción por infracción de derechos, y regulación de servicios digitales e inteligencia artificial desde una mirada comparada. Se suma un bloque sobre prensa y proceso penal: acceso a tribunales, reserva de la investigación, secreto de las fuentes, juicios paralelos, protección de periodistas y vías judiciales urgentes contra contenido en línea.\n\nLos casos son FICTICIOS, como un medio que publica un rumor o una plataforma que no remueve una imagen.\n\nUna clase aplica a plataformas, criptoactivos y datos el llamado «protocolo de vacío legal»: un método de análisis para situaciones nuevas que la ley no regula con claridad. Su contenido exacto se define al desarrollar la clase; mientras tanto, el criterio es ubicar la norma más cercana, comparar con otros sistemas y declarar qué queda sin resolver.",
+ "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Contratos civiles. Las concesiones y la regulación sectorial son derecho administrativo, y el comercio electrónico y la contratación a distancia se apoyan en la teoría del contrato.\n\nSe conecta con Derechos fundamentales y garantías constitucionales, que fundamentan la libertad de expresión y la honra; con Libre competencia y protección del consumidor, por la neutralidad y los derechos del usuario; con Transparencia, datos personales y gobierno abierto, y con LegalTech, datos, ciberseguridad e inteligencia artificial jurídica; con Ciberdelitos, OSINT y forensia digital, por la responsabilidad en línea; y con Proceso penal, por la relación entre prensa y reserva de la investigación. También con Propiedad intelectual e industrial, por el contenido.\n\nAl cerrarlo, quien estudia puede tomar un conflicto FICTICIO en línea o en un medio, nombrar los derechos que chocan y señalar qué vía, administrativa o judicial, corresponde primero.",
+ "antes_de_empezar": "No se necesitan conocimientos técnicos de redes. Sí conviene tener claro el significado de la libertad de expresión como derecho que tiene límites. Es útil seguir un caso FICTICIO de una publicación polémica y preguntarse qué derechos chocan.\n\nPara ordenar cada conflicto FICTICIO, responde cuatro preguntas: quién habla, quién resulta afectado, por qué canal se difunde y si hay una vía urgente. Las normas de plataformas e inteligencia artificial son cambiantes y se comparan entre países; se verifica cada regla en la fuente oficial. El módulo no ofrece asesoría sobre un caso real.",
  "conceptos_clave": [
   {
-   "titulo": "Contrato de transporte",
-   "texto": "Una persona o empresa porteadora se compromete a trasladar algo o a alguien. Responde por pérdida, daño o retraso, con reglas especiales según el modo de transporte."
+   "titulo": "Espectro radioeléctrico",
+   "texto": "Es un recurso limitado por el que viajan señales de radio, televisión y datos. El Estado reparte su uso mediante concesiones y permisos para evitar interferencias."
   },
   {
-   "titulo": "Avería gruesa",
-   "texto": "En el mar, a veces se sacrifica parte de la carga para salvar el buque. Los daños se reparten entre los interesados. Es una idea de solidaridad marítima."
+   "titulo": "Neutralidad de red",
+   "texto": "Los proveedores de internet no deberían favorecer ni bloquear contenidos de forma arbitraria. Se compara con una carretera que no distingue entre autos."
   },
   {
-   "titulo": "Conocimiento de embarque",
-   "texto": "Es el documento que acredita que una mercadería fue embarcada y permite reclamarla. Funciona a la vez como recibo, contrato y título de la carga."
+   "titulo": "Libertad de expresión y honra",
+   "texto": "Ambas protegen bienes valiosos y pueden chocar. Se resuelve ponderando el interés público de la información, su veracidad y el daño a la persona."
   },
   {
-   "titulo": "Convenio de Montreal",
-   "texto": "Es un tratado internacional sobre el transporte aéreo que regula la responsabilidad de las aerolíneas por pasajeros, equipaje y carga. Un vuelo FICTICIO con equipaje perdido se analiza con sus reglas."
+   "titulo": "Juicios paralelos",
+   "texto": "Son la cobertura mediática que condena antes del tribunal. Pueden dañar la presunción de inocencia, y el Derecho busca equilibrar información y garantías."
   },
   {
-   "titulo": "Derecho espacial",
-   "texto": "Regula la actividad en el espacio mediante tratados. Establece responsabilidad internacional de los Estados por sus actividades y por daños causados por objetos espaciales."
+   "titulo": "Responsabilidad de plataformas",
+   "texto": "Las plataformas alojan contenido de terceros. Se discute cuándo deben removerlo, cómo se notifica y qué responsabilidad tienen si no actúan."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que el porteador responde siempre por todo.",
-   "correccion": "Hay límites y exenciones según el modo y el tratado."
+   "error": "Creer que la libertad de expresión no tiene límites.",
+   "correccion": "Tiene límites como la honra y la protección de derechos; se ponderan en cada caso."
   },
   {
-   "error": "Pensar que las reglas del transporte terrestre sirven igual para el aéreo.",
-   "correccion": "Cada modo tiene su régimen."
+   "error": "Pensar que una plataforma nunca es responsable de lo que publican sus usuarios.",
+   "correccion": "Puede serlo según cómo actúe frente a avisos y según la regulación."
   },
   {
-   "error": "Confundir abordaje con avería gruesa.",
-   "correccion": "El abordaje es una colisión entre naves; la avería gruesa es un sacrificio para salvar la expedición."
+   "error": "Confundir rectificación con indemnización.",
+   "correccion": "La rectificación corrige la información; la indemnización compensa un daño."
   },
   {
-   "error": "Suponer que el derecho espacial es solo ciencia ficción.",
-   "correccion": "Es un ámbito real con tratados y responsabilidad internacional."
+   "error": "Suponer que la prensa puede acceder a toda la investigación penal.",
+   "correccion": "Existe reserva de la investigación y protección de víctimas, que se equilibran con la información."
   },
   {
-   "error": "Olvidar el seguro del transporte.",
-   "correccion": "Es clave para cubrir pérdidas y repartir riesgos."
+   "error": "Creer que el secreto de las fuentes es absoluto.",
+   "correccion": "Tiene alcance y límites, que se verifican en la norma."
   },
   {
-   "error": "Citar el monto máximo que debe pagar el porteador sin revisar el texto vigente del convenio.",
-   "correccion": "Los límites cambian con las revisiones de los tratados; se consultan en la fuente oficial antes de usarlos en un caso."
+   "error": "Citar una regulación extranjera de IA como si rigiera en Chile.",
+   "correccion": "Se presenta como comparación, salvo que la fuente indique otra cosa."
   }
  ],
  "al_terminar": [
-  "Podrás explicar el contrato de transporte terrestre y la responsabilidad en accidentes de tránsito.",
-  "Podrás describir el régimen del transporte público y sus autoridades.",
-  "Podrás explicar nave, armador, fletamento, conocimiento de embarque y avería gruesa.",
-  "Podrás distinguir abordaje, salvamento y contaminación marina.",
-  "Podrás explicar los derechos de los pasajeros en el transporte aéreo y el rol del Convenio de Montreal.",
-  "Podrás describir el régimen portuario y sus concesiones.",
-  "Podrás explicar los principios del derecho espacial y la responsabilidad internacional."
+  "Podrás explicar cómo se regulan concesiones, espectro y derechos de usuarios de telecomunicaciones.",
+  "Podrás explicar la neutralidad de red y su relación con la competencia.",
+  "Podrás ponderar libertad de expresión y honra en un caso FICTICIO.",
+  "Podrás explicar límites de la publicidad y mecanismos de autorregulación.",
+  "Podrás describir la responsabilidad de plataformas y la moderación de contenidos.",
+  "Podrás elegir una vía judicial urgente frente a contenido íntimo o difamatorio en línea.",
+  "Podrás analizar la relación entre prensa y proceso penal, incluido el secreto de las fuentes y los juicios paralelos."
  ],
- "como_estudiar": "Estudia modo por modo: tierra, mar, aire, espacio. Para cada uno, completa una ficha con contrato, autoridad, responsabilidad, seguro y límites. Con un caso FICTICIO de una mercadería que viaja en camión, buque y avión, detecta qué régimen se aplica en cada tramo.\n\nEn el laboratorio adversarial aplica a una pérdida de carga marítima las reglas del camión, o a un equipaje aéreo las del bus, y explica por qué cada modo tiene su régimen. Un resumen de IA sobre límites de responsabilidad no es fuente: se compara con el texto oficial del convenio. Cierra con la evaluación aplicada y la integración.",
+ "como_estudiar": "Recorre el módulo en tres partes: canales, contenidos y plataformas. Para cada conflicto, elabora una ficha con derechos en juego, vía de reclamo y organismo. Con un caso FICTICIO de una nota periodística sobre una causa penal, discute cómo equilibrar información, honra y reserva.\n\nEn el laboratorio adversarial presenta una regla extranjera sobre plataformas o inteligencia artificial como si rigiera en Chile y explica por qué es un error de jurisdicción; una IA que resume la responsabilidad de plataformas tampoco es fuente. Cierra con la evaluación aplicada y la integración, y verifica cada regla en el texto oficial.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente de las normas de tránsito, marítimas, aeronáuticas y portuarias. Sirve para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente de las normas de telecomunicaciones, medios, publicidad y comercio electrónico. Sirve para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Ministerio de Defensa Nacional",
-   "descripcion": "Portal del ministerio del que dependen las autoridades marítima y aeronáutica; sus sitios propios se verifican al desarrollar la clase.",
-   "url": "https://www.defensa.cl"
+   "nombre": "Cámara de Diputadas y Diputados",
+   "descripcion": "Proyectos de ley y debates parlamentarios sobre medios, plataformas e inteligencia artificial.",
+   "url": "https://www.camara.cl"
   },
   {
-   "nombre": "Servicio Nacional de Aduanas",
-   "descripcion": "Control aduanero de las cargas que entran y salen por puertos y aeropuertos.",
-   "url": "https://www.aduana.cl"
+   "nombre": "Servicio Nacional del Consumidor",
+   "descripcion": "Derechos de usuarios de servicios, publicidad engañosa y comercio electrónico.",
+   "url": "https://www.sernac.cl"
   },
   {
-   "nombre": "Ministerio de Relaciones Exteriores",
-   "descripcion": "Texto de los tratados de transporte aéreo, marítimo y espacial de que Chile es parte.",
-   "url": "https://www.minrel.gob.cl"
+   "nombre": "Consejo para la Transparencia",
+   "descripcion": "Acceso a la información pública. Quién ejerce hoy la protección de datos personales se verifica en la norma vigente, porque la institucionalidad cambia.",
+   "url": "https://www.consejotransparencia.cl"
+  },
+  {
+   "nombre": "Fiscalía Nacional Económica",
+   "descripcion": "Libre competencia en telecomunicaciones y mercados digitales, relacionada con la neutralidad de red.",
+   "url": "https://www.fne.gob.cl"
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Sentencias sobre accidentes de tránsito y daños a la carga, ubicadas por tribunal, rol y fecha.",
+   "descripcion": "Cautelares y recursos de protección por contenido en línea, ubicados por tribunal, rol y fecha.",
    "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Directemar",
-   "descripcion": "Autoridad marítima: punto de partida para transporte marítimo.",
-   "url": "https://www.directemar.cl"
-  },
-  {
-   "nombre": "Dirección General de Aeronáutica Civil",
-   "descripcion": "Autoridad aeronáutica civil: punto de partida para transporte aéreo.",
-   "url": "https://www.dgac.gob.cl"
+   "nombre": "Subtel",
+   "descripcion": "Regulación de telecomunicaciones: punto de partida para concesiones y servicios.",
+   "url": "https://www.subtel.gob.cl"
   }
  ]
 }

@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 65 · Deporte, alimentos, agricultura y turismo
+# Módulo 65 · Transporte, marítimo, aeronáutico y espacial
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,146 +16,137 @@
 
 ![Módulo 65](../../assets/modulos/modulo-65.svg)
 
-**Bloque F · Sectores regulados y especiales** · 17 clases (14 de contenido y 3 de cierre) · Clases 65-01–65-17 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 14 clases (11 de contenido y 3 de cierre) · Clases 65-01–65-14 · Jurisdicción principal: Chile
 
 [← Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 66 →](modulo-66.md)
 
 ## 🎯 Objetivo
 
-analizar regulaciones sectoriales de actividades económicas y sociales con normativa propia.
+conocer los regímenes del transporte terrestre, marítimo, aéreo y espacial y sus reglas de responsabilidad.
 
 ## 📖 De qué trata
 
-Reúne el deporte, los alimentos, la agricultura y el turismo. Explica institucionalidad, contratos propios, sanidad y etiquetado, uso de la tierra y derechos del turista. Sirve para comprender actividades económicas con fuerte regulación sanitaria y territorial. El módulo es el último del bloque y reúne temas vecinos entre sí, incluida la institucionalidad cultural.
+Recorre el Derecho del transporte en tierra, mar, aire y espacio, junto con el régimen portuario. Explica contratos, responsabilidad, seguros y autoridades. Sirve para resolver casos de accidentes, mercaderías, pasajeros y navegación.
 
-Este módulo reúne cuatro sectores económicos y sociales, más el fomento cultural, que tienen poco en común a primera vista, pero que comparten algo importante: cada uno vive bajo reglas propias, con su propia autoridad y su propio vocabulario. Se estudian el deporte, los alimentos, la agricultura y el turismo, y se aprende a reconocer, en cada uno, quién manda, qué se puede hacer y qué pasa si no se cumple.
+El módulo recorre los medios por los que se mueven las personas y las cosas: tierra, mar, aire y espacio. Parte con el transporte terrestre: contrato de transporte de personas y mercaderías, ley de tránsito, licencias, responsabilidad por accidentes y regulación del transporte público.
 
-El recorrido empieza por el deporte: la institucionalidad deportiva, el contrato de trabajo del deportista profesional, la violencia en los estadios con su régimen disciplinario y el arbitraje deportivo, que se compara con el Tribunal de Arbitraje del Deporte. Sigue con los alimentos, donde se explica el reglamento sanitario, cómo se fiscaliza y qué debe decir una etiqueta para proteger a quien compra. Luego pasa al campo: el Servicio Agrícola y Ganadero, la sanidad vegetal y animal, los contratos agrarios, la tenencia de tierras rurales, el riego y las aguas de uso agrícola, y una mirada histórica a la reforma agraria. Termina con el turismo, el contrato de hospedaje y los paquetes turísticos, y con la institucionalidad cultural y el fomento de las artes.
+La segunda parte entra al derecho marítimo: nave, armador y la Dirección General del Territorio Marítimo y Marina Mercante; contrato de fletamento, conocimiento de embarque, avería gruesa, abordaje, salvamento y contaminación marina; y el régimen portuario con puertos, empresas portuarias y concesiones.
 
-La idea que ordena todo es sencilla: antes de resolver un caso en un sector regulado, hay que preguntar primero qué organismo vigila la actividad y qué norma especial desplaza o completa a la regla general. Quien termina el módulo sabe analizar el caso FICTICIO de un club, de un productor de alimentos, de un agricultor o de una agencia de viajes sin confundir sus obligaciones con las de otro sector. El módulo no ofrece asesoría para casos reales. Las clases están planificadas y cada norma concreta se verificará en la fuente oficial al desarrollarlas.
+La tercera parte trata del derecho aeronáutico y del espacial: Código Aeronáutico, Dirección General de Aeronáutica Civil, transporte aéreo, Convenio de Montreal y derechos del pasajero, y tratados y responsabilidad internacional en el espacio. La parte final sobre seguros del transporte y responsabilidad del porteador conecta los modos entre sí.
+
+El hilo común es la responsabilidad: quién responde cuando la carga se pierde, el pasajero se retrasa o hay un accidente. Se trabaja con casos FICTICIOS: un camión que entrega tarde, un buque con carga dañada, un vuelo cancelado.
 
 ![Recorrido de las clases del módulo 65](../../assets/modulos/modulo-65-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-El módulo es el último del bloque de sectores regulados y especiales. La puerta de ese bloque es Derecho ambiental; este módulo no habilita a otros del bloque, sino que cierra el recorrido aplicando el mismo método a cinco áreas: deporte, alimentos, campo, turismo y cultura.
+Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Responsabilidad civil contractual y extracontractual. Lo primero, por la intervención de autoridades de tránsito, marítimas y aeronáuticas; lo segundo, porque el centro del transporte es la responsabilidad por daños y pérdidas.
 
-Requiere Derecho administrativo general, Derecho administrativo sancionador y Contratos civiles. De lo primero toma la idea de regulador y de fiscalización; de lo segundo, las sanciones; de lo tercero, el contrato de trabajo, de compraventa, de arrendamiento y de hospedaje que aquí se estudian con particularidades. No exige haber estudiado Derecho agrario ni deportivo antes.
+Se conecta con Seguros, que trata los seguros del transporte; con Contratos comerciales y fusiones y adquisiciones, por los contratos de transporte y logística; con Comercio internacional, inversión y arbitraje internacional, por el transporte de mercancías; con Derecho tributario y Litigación tributaria y aduanera, por el régimen aduanero de las cargas; con Derecho ambiental, por contaminación marina; y con Derecho internacional público y tratados, por el derecho espacial.
 
-Se conecta con Aguas, minería y energía, porque el riego agrícola depende del derecho de aprovechamiento de aguas; con Derecho ambiental, por el suelo y la sanidad; con Libre competencia y protección del consumidor, por el etiquetado y los paquetes turísticos; y con Salud, farmacia, bioética y responsabilidad médica, por la autoridad sanitaria que también fiscaliza alimentos. Cuando se ve cómo el Servicio Agrícola y Ganadero fiscaliza el campo y cómo la autoridad sanitaria fiscaliza los alimentos, aparece un patrón que sirve para entender cualquier otro regulador.
+Al cerrarlo, quien estudia puede seguir una misma carga FICTICIA por camión, buque y avión y decir en cada tramo qué contrato, qué autoridad y qué régimen de responsabilidad se aplican.
 
 ## 🧰 Antes de empezar
 
-Conviene llegar con una idea clara de qué es un contrato, qué es una infracción administrativa y cuál es la diferencia entre una obligación legal y una cláusula pactada. No se necesita saber nada de fútbol, de agricultura ni de hotelería: el módulo explica cada término desde cero, con ejemplos FICTICIOS.
+No se requiere conocimiento técnico de navegación ni de aviación. Se explican los términos con ejemplos simples. Conviene tener una idea clara de qué es un contrato de transporte: alguien se obliga a trasladar personas o cosas de un lugar a otro por un precio.
 
-No hace falta memorizar nombres de reglamentos ni números de normas. Lo que se pide es el hábito de preguntar tres cosas ante cada situación: quién es la autoridad del sector, qué norma especial se aplica y cuál es la consecuencia de incumplir. Ese hábito sirve en las 14 clases de contenido y en las tres de cierre.
-
-Una regla de estudio propia de este módulo: separar siempre lo que dice la norma de lo que cuenta la práctica del sector. Un club puede acostumbrar pagar de cierta manera, pero lo que vale es el contrato y la ley. Y toda regla sanitaria o agrícola cambia con frecuencia, así que se anota la fecha de consulta de cada fuente. El módulo nombra cinco áreas (deporte, alimentos, campo, turismo y cultura) y las tres clases de cierre las cruzan.
+Para cada modo de transporte, completa una ficha con cuatro datos: el contrato, la autoridad, quién responde y hasta dónde. Los convenios internacionales se citan por su nombre desde la fuente oficial, sin transcribir números, y los límites de responsabilidad se verifican en el texto vigente. Los casos son FICTICIOS.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-65-01"></a>
-- **65-01 · Ley del Deporte e institucionalidad deportiva** — Presenta la ley que fomenta el deporte y las instituciones que lo organizan, desde el ministerio hasta los clubes y las federaciones.  
-  <sub>[← 64-14](modulo-64.md#clase-64-14) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-02 →](#clase-65-02)</sub>
+- **65-01 · Contrato de transporte terrestre de personas y mercaderías** — Explica el contrato por el que alguien traslada personas o cosas por tierra a cambio de un precio, y las obligaciones del porteador, como entregar a salvo y a tiempo.  
+  <sub>[← 64-24](modulo-64.md#clase-64-24) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-02 →](#clase-65-02)</sub>
 <a id="clase-65-02"></a>
-- **65-02 · Contrato de trabajo del deportista profesional** — Explica por qué el contrato de un deportista profesional tiene reglas propias frente al contrato de trabajo común, como su duración y las cláusulas propias de la actividad.  
+- **65-02 · Ley de Tránsito, licencias y responsabilidad por accidentes** — Presenta las reglas del tránsito y de las licencias de conducir y cuándo quien conduce responde por un accidente.  
   <sub>[← 65-01](#clase-65-01) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-03 →](#clase-65-03)</sub>
 <a id="clase-65-03"></a>
-- **65-03 · Violencia en los estadios y régimen disciplinario deportivo** — Estudia cómo se previene y se sanciona la violencia en los estadios y cómo funciona la disciplina interna de clubes y federaciones.  
+- **65-03 · Transporte público y regulación de servicios** — Estudia cómo se regulan los buses, taxis y otros servicios públicos de pasajeros, y qué derechos tiene quien los usa.  
   <sub>[← 65-02](#clase-65-02) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-04 →](#clase-65-04)</sub>
 <a id="clase-65-04"></a>
-- **65-04 · Arbitraje deportivo y comparación con el Tribunal de Arbitraje del Deporte** — Explica cómo resuelven conflictos los árbitros deportivos y lo compara con el tribunal internacional de arbitraje del deporte, rotulando lo extranjero.  
+- **65-04 · Derecho marítimo: nave, armador y Dirección General del Territorio Marítimo** — Introduce las ideas básicas del derecho del mar: qué es una nave, quién la explota como armador y qué hace la autoridad marítima.  
   <sub>[← 65-03](#clase-65-03) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-05 →](#clase-65-05)</sub>
 <a id="clase-65-05"></a>
-- **65-05 · Reglamento Sanitario de los Alimentos y fiscalización** — Explica el reglamento que fija las condiciones sanitarias para producir, transportar y vender alimentos, y qué autoridad lo fiscaliza.  
+- **65-05 · Contrato de fletamento, conocimiento de embarque y avería gruesa** — Compara el contrato para usar un buque, el documento que acredita la carga embarcada y la avería gruesa, que reparte entre los interesados los sacrificios hechos para salvar la expedición.  
   <sub>[← 65-04](#clase-65-04) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-06 →](#clase-65-06)</sub>
 <a id="clase-65-06"></a>
-- **65-06 · Etiquetado de alimentos y protección del consumidor** — Estudia qué información debe llevar un alimento envasado y cómo esa regla protege al consumidor frente a engaños y riesgos.  
+- **65-06 · Abordaje, salvamento y contaminación marina** — Estudia tres hechos del mar: el choque entre naves, el rescate de una nave o de su carga y la contaminación marina, con sus responsabilidades.  
   <sub>[← 65-05](#clase-65-05) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-07 →](#clase-65-07)</sub>
 <a id="clase-65-07"></a>
-- **65-07 · Servicio Agrícola y Ganadero y sanidad vegetal y animal** — Presenta el servicio público que vigila la sanidad de plantas y animales y controla el ingreso de productos del campo.  
+- **65-07 · Código Aeronáutico y Dirección General de Aeronáutica Civil** — Explica el código que ordena la aviación civil y qué organismo autoriza aeronaves, aeropuertos y personal.  
   <sub>[← 65-06](#clase-65-06) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-08 →](#clase-65-08)</sub>
 <a id="clase-65-08"></a>
-- **65-08 · Contratos agrarios y tenencia de tierras rurales** — Compara contratos del campo, como el arriendo de predios rurales y la mediería, y explica qué formas existen de tener tierra rural.  
+- **65-08 · Transporte aéreo: Convenio de Montreal y derechos del pasajero** — Estudia el transporte aéreo de pasajeros, el convenio internacional que fija la responsabilidad por daños y retrasos y los derechos ante una cancelación. Los límites se verifican en la fuente oficial.  
   <sub>[← 65-07](#clase-65-07) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-09 →](#clase-65-09)</sub>
 <a id="clase-65-09"></a>
-- **65-09 · Turismo: Servicio Nacional de Turismo y prestadores de servicios** — Presenta el servicio que promueve el turismo y qué deben cumplir quienes prestan servicios turísticos.  
+- **65-09 · Seguros del transporte y responsabilidad del porteador** — Presenta los seguros que cubren daños en el transporte y cuándo responde el porteador o su aseguradora, comparando el caso terrestre, el marítimo y el aéreo.  
   <sub>[← 65-08](#clase-65-08) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-10 →](#clase-65-10)</sub>
 <a id="clase-65-10"></a>
-- **65-10 · Contrato de hospedaje y paquetes turísticos** — Explica el contrato de alojamiento y los paquetes que combinan transporte, hotel y excursiones, y qué derechos tiene el turista si algo no se cumple.  
+- **65-10 · Derecho espacial: tratados y responsabilidad internacional** — Explica los tratados que ordenan el uso del espacio y qué Estado responde internacionalmente por los objetos que lanza.  
   <sub>[← 65-09](#clase-65-09) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-11 →](#clase-65-11)</sub>
 <a id="clase-65-11"></a>
-- **65-11 · Derecho agrario: propiedad rural, riego y uso del suelo rural** — Se centra en la propiedad y el uso del suelo rural: cómo se divide, cómo se cambia su uso y qué límites tiene. El agua de riego se trata en otra clase del módulo.  
+- **65-11 · Régimen portuario: puertos, empresas portuarias y concesiones** — Estudia cómo se organizan los puertos, qué hacen las empresas portuarias y cómo se otorgan concesiones para operarlos.  
   <sub>[← 65-10](#clase-65-10) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-12 →](#clase-65-12)</sub>
 <a id="clase-65-12"></a>
-- **65-12 · Reforma agraria, regularización de tierras y propiedad rural en la historia chilena** — Recorre la historia de la reforma agraria chilena y de la regularización de títulos para entender por qué hoy se discute quién es dueño de ciertos campos.  
+- **65-12 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 65-11](#clase-65-11) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-13 →](#clase-65-13)</sub>
 <a id="clase-65-13"></a>
-- **65-13 · Riego y aguas de uso agrícola** — Se centra en el agua del campo: cómo se organizan las comunidades de regantes, cómo se reparte el riego y qué conflictos son comunes. Complementa la clase de derecho agrario, que trata la tierra.  
+- **65-13 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 65-12](#clase-65-12) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-14 →](#clase-65-14)</sub>
 <a id="clase-65-14"></a>
-- **65-14 · Institucionalidad cultural y fomento de las artes: financiamiento y concursos** — Presenta cómo el Estado apoya la cultura con fondos concursables, qué instituciones los administran y cómo se postula. Es un tema vecino a los demás del módulo, que se estudia por su lógica de fomento.  
-  <sub>[← 65-13](#clase-65-13) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-15 →](#clase-65-15)</sub>
-<a id="clase-65-15"></a>
-- **65-15 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 65-14](#clase-65-14) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-16 →](#clase-65-16)</sub>
-<a id="clase-65-16"></a>
-- **65-16 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 65-15](#clase-65-15) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-17 →](#clase-65-17)</sub>
-<a id="clase-65-17"></a>
-- **65-17 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 65-16](#clase-65-16) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [66-01 →](modulo-66.md#clase-66-01)</sub>
+- **65-14 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 65-13](#clase-65-13) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [66-01 →](modulo-66.md#clase-66-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Regulador sectorial
+### Contrato de transporte
 
-Es el organismo que vigila una actividad y puede inspeccionar y sancionar. Se parece al inspector que recorre una feria: no vende, pero revisa que se cumplan las reglas. En este módulo el regulador cambia según el sector, y reconocerlo es el primer paso de todo análisis.
+Una persona o empresa porteadora se compromete a trasladar algo o a alguien. Responde por pérdida, daño o retraso, con reglas especiales según el modo de transporte.
 
-### Ley especial frente a ley general
+### Avería gruesa
 
-Cuando una ley especial de un sector dice algo distinto de la ley general, como el Código Civil sobre la venta, se aplica primero la especial. Un reglamento solo desarrolla y complementa la ley: no puede dejarla sin efecto por ser más específico, por la jerarquía de las normas. Ejemplo FICTICIO: una panadería no puede alegar que las partes pactaron libremente para saltarse el etiquetado obligatorio.
+En el mar, a veces se sacrifica parte de la carga para salvar el buque. Los daños se reparten entre los interesados. Es una idea de solidaridad marítima.
 
-### Contrato con particularidades
+### Conocimiento de embarque
 
-El contrato del deportista profesional es un contrato de trabajo, pero con rasgos propios por la duración de la carrera y la competencia. Lo mismo ocurre con los contratos agrarios: son contratos comunes con reglas adicionales por la naturaleza de la tierra.
+Es el documento que acredita que una mercadería fue embarcada y permite reclamarla. Funciona a la vez como recibo, contrato y título de la carga.
 
-### Sanidad como bien protegido
+### Convenio de Montreal
 
-Tanto en alimentos como en el campo, el fin de las reglas es evitar daños a la salud de personas, animales y plantas. Por eso la fiscalización es preventiva: se actúa antes de que el daño ocurra.
+Es un tratado internacional sobre el transporte aéreo que regula la responsabilidad de las aerolíneas por pasajeros, equipaje y carga. Un vuelo FICTICIO con equipaje perdido se analiza con sus reglas.
 
-### Derechos del turista y del consumidor
+### Derecho espacial
 
-Quien contrata un paquete turístico o compra un alimento está en posición desigual frente a la empresa. La ley le entrega derechos mínimos; hasta dónde se pueden renunciar o limitar por contrato se verifica en la fuente oficial al desarrollar la clase.
+Regula la actividad en el espacio mediante tratados. Establece responsabilidad internacional de los Estados por sus actividades y por daños causados por objetos espaciales.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Aplicar solo el Código Civil a un conflicto sectorial. | Primero se busca la norma especial del sector y su regulador; el Código Civil completa lo que esa norma no regula. |
-| Creer que el arbitraje deportivo reemplaza a los tribunales en todo. | El arbitraje deportivo tiene un campo limitado y no todo conflicto es arbitrable; la clase compara con el Tribunal de Arbitraje del Deporte para ver sus límites. |
-| Pensar que la etiqueta de un alimento es solo marketing. | El etiquetado es una exigencia legal para informar y proteger la salud; omitirlo o engañar con él es infracción. |
-| Confundir propiedad rural con derecho de aguas. | La tierra y el agua se regulan por separado: el derecho de aprovechamiento de aguas es un derecho real distinto del dominio del predio, y tener un predio no da, por sí solo, derecho a regar con cualquier agua (se verifica en el Código de Aguas). |
-| Suponer que un paquete turístico se rige solo por el folleto. | El folleto obliga, pero además hay derechos mínimos legales del turista que se verifican en la norma vigente. |
-| Citar una norma sanitaria sin revisar su vigencia. | Los reglamentos sectoriales se modifican seguido; se verifica en la fuente oficial y se anota la fecha de consulta. |
+| Creer que el porteador responde siempre por todo. | Hay límites y exenciones según el modo y el tratado. |
+| Pensar que las reglas del transporte terrestre sirven igual para el aéreo. | Cada modo tiene su régimen. |
+| Confundir abordaje con avería gruesa. | El abordaje es una colisión entre naves; la avería gruesa es un sacrificio para salvar la expedición. |
+| Suponer que el derecho espacial es solo ciencia ficción. | Es un ámbito real con tratados y responsabilidad internacional. |
+| Olvidar el seguro del transporte. | Es clave para cubrir pérdidas y repartir riesgos. |
+| Citar el monto máximo que debe pagar el porteador sin revisar el texto vigente del convenio. | Los límites cambian con las revisiones de los tratados; se consultan en la fuente oficial antes de usarlos en un caso. |
 
 ## ✅ Al terminar podrás
 
-- Podrás identificar la autoridad y la norma especial que gobierna cada uno de los sectores del módulo.
-- Podrás explicar qué particularidades tiene el contrato de trabajo del deportista profesional.
-- Podrás distinguir infracciones disciplinarias deportivas de responsabilidades civiles y penales.
-- Podrás leer una etiqueta de alimentos sabiendo qué exige la regulación y qué protege.
-- Podrás diferenciar la tenencia de tierra rural, el contrato agrario y el derecho de aprovechamiento de aguas.
-- Podrás describir los derechos del turista en un contrato de hospedaje o paquete turístico.
-- Podrás ubicar los organismos culturales y los mecanismos de concurso de fomento de las artes.
+- Podrás explicar el contrato de transporte terrestre y la responsabilidad en accidentes de tránsito.
+- Podrás describir el régimen del transporte público y sus autoridades.
+- Podrás explicar nave, armador, fletamento, conocimiento de embarque y avería gruesa.
+- Podrás distinguir abordaje, salvamento y contaminación marina.
+- Podrás explicar los derechos de los pasajeros en el transporte aéreo y el rol del Convenio de Montreal.
+- Podrás describir el régimen portuario y sus concesiones.
+- Podrás explicar los principios del derecho espacial y la responsabilidad internacional.
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia en el orden del módulo, un sector a la vez: deporte, alimentos, campo, turismo y cultura. Después de cada sector, escribe una ficha de media página con el regulador, la norma especial, un derecho y una sanción. Eso te deja cinco fichas comparables al final.
+Estudia modo por modo: tierra, mar, aire, espacio. Para cada uno, completa una ficha con contrato, autoridad, responsabilidad, seguro y límites. Con un caso FICTICIO de una mercadería que viaja en camión, buque y avión, detecta qué régimen se aplica en cada tramo.
 
-Resuelve en cada clase un ejercicio breve con un caso FICTICIO: un club que no paga a un jugador, una conservera con etiquetado incompleto, un arrendatario agrícola, una agencia que cancela un paquete. En el laboratorio adversarial busca los errores de una respuesta de IA sobre el sector y compárala con la fuente oficial; la IA nunca es fuente. La evaluación aplicada pide resolver un caso que cruza dos sectores, por ejemplo un producto agrícola que se vende como alimento. Al cerrar, haz la lista de normas que debes volver a consultar por vigencia.
+En el laboratorio adversarial aplica a una pérdida de carga marítima las reglas del camión, o a un equipaje aéreo las del bus, y explica por qué cada modo tiene su régimen. Un resumen de IA sobre límites de responsabilidad no es fuente: se compara con el texto oficial del convenio. Cierra con la evaluación aplicada y la integración.
 
 ## 🏛️ Fuentes del módulo
 
@@ -163,13 +154,13 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas del deporte, los alimentos, el campo y el turismo y su historia. Sirve para citarlas con jurisdicción, número y fecha de consulta. |
-| [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación oficial de normas y reglamentos sectoriales, para comprobar su fecha de publicación. |
-| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Derechos de quien compra alimentos o contrata un paquete turístico. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias sobre contratos agrarios, hospedaje y contratos deportivos, ubicadas por tribunal, rol y fecha. |
-| [Contraloría General de la República](https://www.contraloria.cl) | Dictámenes sobre la actuación de los organismos públicos que fiscalizan estos sectores. |
-| [SAG](https://www.sag.gob.cl) | Servicio agrícola y ganadero: punto de partida para sanidad agropecuaria y alimentos. |
-| [Sernatur](https://www.sernatur.cl) | Servicio Nacional de Turismo: punto de partida para la regulación turística. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas de tránsito, marítimas, aeronáuticas y portuarias. Sirve para citarlas con jurisdicción, número y fecha de consulta. |
+| [Ministerio de Defensa Nacional](https://www.defensa.cl) | Portal del ministerio del que dependen las autoridades marítima y aeronáutica; sus sitios propios se verifican al desarrollar la clase. |
+| [Servicio Nacional de Aduanas](https://www.aduana.cl) | Control aduanero de las cargas que entran y salen por puertos y aeropuertos. |
+| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Texto de los tratados de transporte aéreo, marítimo y espacial de que Chile es parte. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias sobre accidentes de tránsito y daños a la carga, ubicadas por tribunal, rol y fecha. |
+| [Directemar](https://www.directemar.cl) | Autoridad marítima: punto de partida para transporte marítimo. |
+| [Dirección General de Aeronáutica Civil](https://www.dgac.gob.cl) | Autoridad aeronáutica civil: punto de partida para transporte aéreo. |
 
 ## 🔗 Dónde encaja
 
@@ -177,9 +168,9 @@ Este módulo pertenece al [bloque F](../bloques/F/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 13 · Derecho administrativo general](modulo-13.md)
-- [Módulo 14 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-14.md)
-- [Módulo 20 · Contratos civiles](modulo-20.md)
+- [Módulo 14 · Derecho administrativo general](modulo-14.md)
+- [Módulo 15 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-15.md)
+- [Módulo 22 · Responsabilidad civil contractual y extracontractual](modulo-22.md)
 
 ## 📚 Clases
 
@@ -187,67 +178,57 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 65-01 | Ley del Deporte e institucionalidad deportiva | contenido | planificada |
-| 65-02 | Contrato de trabajo del deportista profesional | contenido | planificada |
-| 65-03 | Violencia en los estadios y régimen disciplinario deportivo | contenido | planificada |
-| 65-04 | Arbitraje deportivo y comparación con el Tribunal de Arbitraje del Deporte | contenido | planificada |
-| 65-05 | Reglamento Sanitario de los Alimentos y fiscalización | contenido | planificada |
-| 65-06 | Etiquetado de alimentos y protección del consumidor | contenido | planificada |
-| 65-07 | Servicio Agrícola y Ganadero y sanidad vegetal y animal | contenido | planificada |
-| 65-08 | Contratos agrarios y tenencia de tierras rurales | contenido | planificada |
-| 65-09 | Turismo: Servicio Nacional de Turismo y prestadores de servicios | contenido | planificada |
-| 65-10 | Contrato de hospedaje y paquetes turísticos | contenido | planificada |
-| 65-11 | Derecho agrario: propiedad rural, riego y uso del suelo rural | contenido | planificada |
-| 65-12 | Reforma agraria, regularización de tierras y propiedad rural en la historia chilena | contenido | planificada |
-| 65-13 | Riego y aguas de uso agrícola | contenido | planificada |
-| 65-14 | Institucionalidad cultural y fomento de las artes: financiamiento y concursos | contenido | planificada |
-| 65-15 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 65-16 | Evaluación aplicada | cierre | planificada |
-| 65-17 | Integración y control de vigencia | cierre | planificada |
+| 65-01 | Contrato de transporte terrestre de personas y mercaderías | contenido | planificada |
+| 65-02 | Ley de Tránsito, licencias y responsabilidad por accidentes | contenido | planificada |
+| 65-03 | Transporte público y regulación de servicios | contenido | planificada |
+| 65-04 | Derecho marítimo: nave, armador y Dirección General del Territorio Marítimo | contenido | planificada |
+| 65-05 | Contrato de fletamento, conocimiento de embarque y avería gruesa | contenido | planificada |
+| 65-06 | Abordaje, salvamento y contaminación marina | contenido | planificada |
+| 65-07 | Código Aeronáutico y Dirección General de Aeronáutica Civil | contenido | planificada |
+| 65-08 | Transporte aéreo: Convenio de Montreal y derechos del pasajero | contenido | planificada |
+| 65-09 | Seguros del transporte y responsabilidad del porteador | contenido | planificada |
+| 65-10 | Derecho espacial: tratados y responsabilidad internacional | contenido | planificada |
+| 65-11 | Régimen portuario: puertos, empresas portuarias y concesiones | contenido | planificada |
+| 65-12 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 65-13 | Evaluación aplicada | cierre | planificada |
+| 65-14 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-34 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
+27 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
 
-- **[agencia de viajes](../../docs/glosarios/letra-a.md):** Empresa que organiza y vende viajes.
-- **[alimento](../../docs/glosarios/letra-a.md):** Producto que se come o bebe para nutrirse.
-- **[aparcería](../../docs/glosarios/letra-a.md):** Contrato agrario en que se reparte la producción entre dueño y quien trabaja la tierra.
-- **[arrendamiento de predios rústicos](../../docs/glosarios/letra-a.md):** Contrato para usar un campo a cambio de dinero.
-- **[bono de riego](../../docs/glosarios/letra-b.md):** Subsidio del Estado para obras de riego.
-- **[cambio de uso de suelo rural](../../docs/glosarios/letra-c.md):** Autorización para usar un terreno rural en algo que no sea agrícola.
-- **[cláusula de salida](../../docs/glosarios/letra-c.md):** Monto pactado para que un jugador pueda dejar un club antes del término del contrato.
-- **[club deportivo](../../docs/glosarios/letra-c.md):** Organización que agrupa a personas para practicar un deporte.
-- **[contrato de hospedaje](../../docs/glosarios/letra-c.md):** Es el acuerdo para alojarse en un hotel u otro lugar a cambio de un pago.
-- **[cuarentena agrícola](../../docs/glosarios/letra-c.md):** Aislamiento para evitar que entren o se propaguen plagas.
-- **[deportista profesional](../../docs/glosarios/letra-d.md):** Persona que vive de practicar un deporte.
-- **[dopaje](../../docs/glosarios/letra-d.md):** Uso de sustancias prohibidas para mejorar el rendimiento.
-- **[estadio seguro](../../docs/glosarios/letra-e.md):** Programa de seguridad en recintos deportivos.
-- **[etiquetado de alimentos](../../docs/glosarios/letra-e.md):** Es la información que deben llevar los envases de alimentos sobre ingredientes y nutrición.
-- **[federación deportiva](../../docs/glosarios/letra-f.md):** Organización que agrupa a clubes de un mismo deporte.
-- **[inocuidad alimentaria](../../docs/glosarios/letra-i.md):** Garantía de que un alimento no hace daño a quien lo consume.
-- **[junta de vigilancia](../../docs/glosarios/letra-j.md):** Es la organización de los usuarios de un mismo río que reparte y cuida el agua entre ellos.
-- **[mediería](../../docs/glosarios/letra-m.md):** Contrato en que dueño y trabajador de un campo reparten lo producido.
-- **[paquete turístico](../../docs/glosarios/letra-p.md):** Conjunto de servicios de viaje vendidos juntos.
-- **[plaga](../../docs/glosarios/letra-p.md):** Organismo que daña cultivos o animales.
-- **[predio rústico](../../docs/glosarios/letra-p.md):** Terreno ubicado en el campo y usado para agricultura o ganadería.
-- **[prestador de servicios turísticos](../../docs/glosarios/letra-p.md):** Persona o empresa que ofrece hospedaje, viajes o excursiones.
-- **[reforma agraria](../../docs/glosarios/letra-r.md):** Redistribución de tierras agrícolas hecha por el Estado en el siglo pasado.
-- **[riego](../../docs/glosarios/letra-r.md):** Aportar agua a los cultivos de forma artificial.
-- **[rotulación de alimentos](../../docs/glosarios/letra-r.md):** Información escrita en el envase de un alimento.
-- **[sanción deportiva](../../docs/glosarios/letra-s.md):** Castigo impuesto por incumplir normas de un deporte.
-- **[sanidad animal](../../docs/glosarios/letra-s.md):** Salud de los animales y control de enfermedades.
-- **[sanidad vegetal](../../docs/glosarios/letra-s.md):** Salud de las plantas y control de plagas.
-- **[servidumbre de acueducto](../../docs/glosarios/letra-s.md):** Derecho a hacer pasar agua por un terreno ajeno.
-- **[sobrerreserva](../../docs/glosarios/letra-s.md):** Reservar más cupos que los disponibles.
-- **[sumario sanitario](../../docs/glosarios/letra-s.md):** Investigación de la autoridad de salud ante una infracción.
-- **[transferencia de jugador](../../docs/glosarios/letra-t.md):** Traspaso de un deportista de un club a otro.
-- **[tribunal de disciplina deportivo](../../docs/glosarios/letra-t.md):** Órgano que juzga infracciones en un deporte.
-- **[zona de interés turístico](../../docs/glosarios/letra-z.md):** Territorio declarado de valor para el turismo.
+- **[abordaje](../../docs/glosarios/letra-a.md):** Choque entre dos barcos.
+- **[accidente de tránsito](../../docs/glosarios/letra-a.md):** Choque o hecho en que participan vehículos en la vía y hay daños.
+- **[aeronave](../../docs/glosarios/letra-a.md):** Vehículo que vuela, como avión o helicóptero.
+- **[armador](../../docs/glosarios/letra-a.md):** Persona que explota un barco con fines comerciales.
+- **[arribada forzosa](../../docs/glosarios/letra-a.md):** Llegada a un puerto distinto por una emergencia.
+- **[avería gruesa](../../docs/glosarios/letra-a.md):** Es cuando se sacrifica parte de la carga o del barco para salvar la expedición, y todos comparten la pérdida.
+- **[capitán de nave](../../docs/glosarios/letra-c.md):** Persona que manda un barco.
+- **[carta de porte](../../docs/glosarios/letra-c.md):** Documento que acredita el transporte terrestre de mercaderías.
+- **[contrato de fletamento](../../docs/glosarios/letra-c.md):** Alquiler de un barco o de espacio en él para transportar carga.
+- **[denegación de embarque](../../docs/glosarios/letra-d.md):** Cuando la aerolínea no deja subir a un pasajero que tenía pasaje.
+- **[derecho espacial](../../docs/glosarios/letra-d.md):** Reglas jurídicas sobre actividades en el espacio ultraterrestre.
+- **[Dirección General del Territorio Marítimo](../../docs/glosarios/letra-d.md):** Autoridad marítima que controla puertos, naves y costas.
+- **[infracción de tránsito](../../docs/glosarios/letra-i.md):** Falta cometida al manejar o circular.
+- **[licencia de conducir](../../docs/glosarios/letra-l.md):** Permiso para manejar vehículos.
+- **[límite de responsabilidad del porteador](../../docs/glosarios/letra-l.md):** Tope de dinero que el transportista debe pagar si hay daño a la carga.
+- **[nave](../../docs/glosarios/letra-n.md):** Barco, embarcación apta para navegar.
+- **[naviero](../../docs/glosarios/letra-n.md):** Empresario que se dedica a la navegación mercante.
+- **[permiso de circulación](../../docs/glosarios/letra-p.md):** Pago y autorización anual para usar un vehículo.
+- **[porteador](../../docs/glosarios/letra-p.md):** Quien se encarga de transportar.
+- **[retraso y cancelación de vuelo](../../docs/glosarios/letra-r.md):** Cuando el vuelo sale muy tarde o no se realiza.
+- **[revisión técnica](../../docs/glosarios/letra-r.md):** Control periódico de que un vehículo está en condiciones de circular.
+- **[salvamento marítimo](../../docs/glosarios/letra-s.md):** Rescate de un barco o carga en peligro en el mar.
+- **[seguro de transporte](../../docs/glosarios/letra-s.md):** Seguro que cubre pérdidas de mercaderías durante el viaje.
+- **[seguro obligatorio de accidentes personales](../../docs/glosarios/letra-s.md):** Seguro que cubre a las víctimas de accidentes de tránsito.
+- **[sobreventa de pasajes](../../docs/glosarios/letra-s.md):** Venta de más pasajes que asientos disponibles.
+- **[transporte aéreo](../../docs/glosarios/letra-t.md):** Es el traslado de pasajeros o carga por avión.
+- **[varadura](../../docs/glosarios/letra-v.md):** Cuando un barco queda atascado en el fondo.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 65-15. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 65-16, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 65-12. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 65-13, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

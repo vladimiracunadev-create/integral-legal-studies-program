@@ -1,100 +1,104 @@
 {
- "de_que_trata": "El módulo estudia cómo se regulan los canales por los que circulan la voz, la imagen y los datos, y qué límites tienen los contenidos. La primera parte trata de telecomunicaciones: la ley general, la Subsecretaría, las concesiones, permisos y espectro radioeléctrico, los derechos de los usuarios, la neutralidad de red y la libre competencia en el sector.\n\nLa segunda parte entra a la libertad de expresión y los medios: prensa, derecho a la información, regulación de contenidos y rol del Consejo Nacional de Televisión, publicidad con sus límites y su autorregulación, derecho a la honra, rectificación y responsabilidad de los medios. Se agregan la actividad audiovisual y cinematográfica con su fomento y calificación.\n\nLa tercera parte lleva a lo digital: comercio electrónico y contratación a distancia, responsabilidad de plataformas e intermediarios, moderación de contenidos y remoción por infracción de derechos, y regulación de servicios digitales e inteligencia artificial desde una mirada comparada. Se suma un bloque sobre prensa y proceso penal: acceso a tribunales, reserva de la investigación, secreto de las fuentes, juicios paralelos, protección de periodistas y vías judiciales urgentes contra contenido en línea.\n\nLos casos son FICTICIOS, como un medio que publica un rumor o una plataforma que no remueve una imagen.\n\nUna clase aplica a plataformas, criptoactivos y datos el llamado «protocolo de vacío legal»: un método de análisis para situaciones nuevas que la ley no regula con claridad. Su contenido exacto se define al desarrollar la clase; mientras tanto, el criterio es ubicar la norma más cercana, comparar con otros sistemas y declarar qué queda sin resolver.",
- "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Contratos civiles. Las concesiones y la regulación sectorial son derecho administrativo, y el comercio electrónico y la contratación a distancia se apoyan en la teoría del contrato.\n\nSe conecta con Derechos fundamentales y garantías constitucionales, que fundamentan la libertad de expresión y la honra; con Libre competencia y protección del consumidor, por la neutralidad y los derechos del usuario; con Transparencia, datos personales y gobierno abierto, y con LegalTech, datos, ciberseguridad e inteligencia artificial jurídica; con Ciberdelitos, OSINT y forensia digital, por la responsabilidad en línea; y con Proceso penal, por la relación entre prensa y reserva de la investigación. También con Propiedad intelectual e industrial, por el contenido.\n\nAl cerrarlo, quien estudia puede tomar un conflicto FICTICIO en línea o en un medio, nombrar los derechos que chocan y señalar qué vía, administrativa o judicial, corresponde primero.",
- "antes_de_empezar": "No se necesitan conocimientos técnicos de redes. Sí conviene tener claro el significado de la libertad de expresión como derecho que tiene límites. Es útil seguir un caso FICTICIO de una publicación polémica y preguntarse qué derechos chocan.\n\nPara ordenar cada conflicto FICTICIO, responde cuatro preguntas: quién habla, quién resulta afectado, por qué canal se difunde y si hay una vía urgente. Las normas de plataformas e inteligencia artificial son cambiantes y se comparan entre países; se verifica cada regla en la fuente oficial. El módulo no ofrece asesoría sobre un caso real.",
+ "de_que_trata": "Este módulo trata de proteger lo que la mente produce. Comienza con los fundamentos de la propiedad intelectual e industrial, y con su gran división: el derecho de autor y los derechos conexos, por un lado, y las marcas, patentes, diseños y otros registros industriales, por el otro. La primera parte recorre el derecho de autor: obra y autoría, derechos patrimoniales y morales, limitaciones y excepciones, gestión colectiva, contratos de cesión y licencia, derechos conexos de artistas, productores y organismos de radiodifusión, y la protección del software y de las bases de datos, con licencias abiertas.\n\nLa segunda parte estudia la propiedad industrial y el Instituto Nacional de Propiedad Industrial: registro, oposición y uso de marcas, marcas notorias y conflictos entre signos, patentes de invención, modelos de utilidad, diseños industriales, secretos comerciales, indicaciones geográficas y denominaciones de origen, obtenciones vegetales y conocimientos tradicionales.\n\nLa tercera parte trata de cómo se defienden estos derechos: infracciones, medidas cautelares, acciones civiles y penales; tratados internacionales; comparación con otros sistemas; y la gran pregunta actual de las obras y contenidos generados con inteligencia artificial.\n\nSe usan casos FICTICIOS: una canción, un logotipo, una receta, un invento.\n\nEl módulo dedica además un recorrido completo al software y a sus documentos: quién es titular de un programa, qué dice una licencia cláusula por cláusula, cómo funcionan las licencias abiertas, qué usos permite la ley sin autorización y cómo se prueba una infracción. Cierra con un taller de redacción sobre un caso FICTICIO.",
+ "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador, Contratos civiles y Responsabilidad civil. Del derecho administrativo toma la lógica de registro y de procedimientos ante un servicio público; de los contratos, la cesión y la licencia; de la responsabilidad civil, las acciones por infracción.\n\nSe conecta con Startups, venture capital y emprendimiento, donde los activos intangibles son el centro del valor; con Telecomunicaciones, medios, publicidad y plataformas, por contenidos y remoción por infracción; con Delitos económicos, por los delitos contra la propiedad intelectual e industrial; con Comercio internacional, inversión y arbitraje internacional, por tratados; con LegalTech, datos y inteligencia artificial jurídica; y con Pueblos indígenas y derecho, por los conocimientos tradicionales.\n\nAl cerrarlo, quien estudia puede decidir, ante una creación FICTICIA, si le corresponde derecho de autor, marca, patente u otro registro, y qué vía de defensa existe si alguien la copia.",
+ "antes_de_empezar": "No se necesita saber de arte ni de ingeniería. Para cada tema conviene pensar en una creación FICTICIA concreta: una melodía, una marca de panadería, un invento mecánico. Observa a qué régimen pertenece cada una.\n\nPara cada creación FICTICIA arma una tabla de cuatro columnas: titular, duración, si exige registro y usos permitidos sin autorización. Los plazos y requisitos se verifican en la norma vigente y en el sitio del Instituto Nacional de Propiedad Industrial; el organismo que lleva el registro del derecho de autor también se verifica en su sitio oficial al desarrollar la clase. El módulo no ofrece asesoría para un caso real.",
  "conceptos_clave": [
   {
-   "titulo": "Espectro radioeléctrico",
-   "texto": "Es un recurso limitado por el que viajan señales de radio, televisión y datos. El Estado reparte su uso mediante concesiones y permisos para evitar interferencias."
+   "titulo": "Obra y autoría",
+   "texto": "El derecho de autor protege la expresión original, no la idea. La protección nace con la creación, sin registro obligatorio. Dos personas pueden escribir sobre un mismo tema; lo protegido es el modo propio de expresarlo."
   },
   {
-   "titulo": "Neutralidad de red",
-   "texto": "Los proveedores de internet no deberían favorecer ni bloquear contenidos de forma arbitraria. Se compara con una carretera que no distingue entre autos."
+   "titulo": "Derechos morales y patrimoniales",
+   "texto": "Los morales ligan la obra con su autor, como el derecho a ser reconocido. Los patrimoniales permiten explotarla económicamente y pueden cederse o licenciarse."
   },
   {
-   "titulo": "Libertad de expresión y honra",
-   "texto": "Ambas protegen bienes valiosos y pueden chocar. Se resuelve ponderando el interés público de la información, su veracidad y el daño a la persona."
+   "titulo": "Marca",
+   "texto": "Es el signo que distingue productos o servicios en el mercado. Se registra, puede ser objetada si se confunde con otra y se pierde si no se usa. Una marca FICTICIA parecida a otra famosa genera conflicto."
   },
   {
-   "titulo": "Juicios paralelos",
-   "texto": "Son la cobertura mediática que condena antes del tribunal. Pueden dañar la presunción de inocencia, y el Derecho busca equilibrar información y garantías."
+   "titulo": "Patente",
+   "texto": "Protege una invención nueva, con nivel inventivo y aplicación industrial, a cambio de divulgarla. Es un monopolio temporal."
   },
   {
-   "titulo": "Responsabilidad de plataformas",
-   "texto": "Las plataformas alojan contenido de terceros. Se discute cuándo deben removerlo, cómo se notifica y qué responsabilidad tienen si no actúan."
+   "titulo": "La licencia autoriza, no vende",
+   "texto": "Licenciar un programa es permitir ciertos usos bajo condiciones; la titularidad de la obra no pasa a quien la usa salvo que se ceda. Lo que no aparece autorizado no se presume concedido. Ejemplo FICTICIO: una empresa compra una licencia para diez puestos y la instala en cuarenta."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que la libertad de expresión no tiene límites.",
-   "correccion": "Tiene límites como la honra y la protección de derechos; se ponderan en cada caso."
+   "error": "Creer que el derecho de autor protege ideas.",
+   "correccion": "Protege la forma de expresión de una idea."
   },
   {
-   "error": "Pensar que una plataforma nunca es responsable de lo que publican sus usuarios.",
-   "correccion": "Puede serlo según cómo actúe frente a avisos y según la regulación."
+   "error": "Pensar que sin registro no hay protección de autor.",
+   "correccion": "El derecho nace con la creación, aunque el registro ayuda a probar."
   },
   {
-   "error": "Confundir rectificación con indemnización.",
-   "correccion": "La rectificación corrige la información; la indemnización compensa un daño."
+   "error": "Confundir marca con nombre de empresa.",
+   "correccion": "Son figuras distintas con registros distintos."
   },
   {
-   "error": "Suponer que la prensa puede acceder a toda la investigación penal.",
-   "correccion": "Existe reserva de la investigación y protección de víctimas, que se equilibran con la información."
+   "error": "Suponer que toda copia es infracción.",
+   "correccion": "Existen limitaciones y excepciones, como la cita o ciertos usos educativos."
   },
   {
-   "error": "Creer que el secreto de las fuentes es absoluto.",
-   "correccion": "Tiene alcance y límites, que se verifican en la norma."
+   "error": "Creer que una licencia abierta significa renunciar a todo.",
+   "correccion": "Se otorgan permisos bajo condiciones que se deben cumplir."
   },
   {
-   "error": "Citar una regulación extranjera de IA como si rigiera en Chile.",
-   "correccion": "Se presenta como comparación, salvo que la fuente indique otra cosa."
+   "error": "Creer que el código publicado en internet se puede usar libremente.",
+   "correccion": "Que se pueda ver no significa que se pueda copiar o distribuir: hay que leer su licencia; sin licencia, no se presume permiso."
+  },
+  {
+   "error": "Suponer que quien paga un desarrollo siempre recibe todo sin escrito.",
+   "correccion": "La regla depende del vínculo y de lo pactado; se revisa la norma vigente y se deja la titularidad por escrito."
   }
  ],
  "al_terminar": [
-  "Podrás explicar cómo se regulan concesiones, espectro y derechos de usuarios de telecomunicaciones.",
-  "Podrás explicar la neutralidad de red y su relación con la competencia.",
-  "Podrás ponderar libertad de expresión y honra en un caso FICTICIO.",
-  "Podrás explicar límites de la publicidad y mecanismos de autorregulación.",
-  "Podrás describir la responsabilidad de plataformas y la moderación de contenidos.",
-  "Podrás elegir una vía judicial urgente frente a contenido íntimo o difamatorio en línea.",
-  "Podrás analizar la relación entre prensa y proceso penal, incluido el secreto de las fuentes y los juicios paralelos."
+  "Podrás explicar la diferencia entre propiedad intelectual y propiedad industrial.",
+  "Podrás distinguir derechos morales y patrimoniales y los contratos de cesión y licencia.",
+  "Podrás identificar una limitación al derecho de autor aplicable a un caso FICTICIO.",
+  "Podrás explicar el registro, la oposición y el uso de una marca.",
+  "Podrás describir los requisitos de una patente y la diferencia con modelo de utilidad y diseño.",
+  "Podrás reconocer secretos comerciales, indicaciones geográficas y obtenciones vegetales.",
+  "Podrás plantear las vías civiles y penales frente a una infracción y discutir las preguntas sobre obras con IA."
  ],
- "como_estudiar": "Recorre el módulo en tres partes: canales, contenidos y plataformas. Para cada conflicto, elabora una ficha con derechos en juego, vía de reclamo y organismo. Con un caso FICTICIO de una nota periodística sobre una causa penal, discute cómo equilibrar información, honra y reserva.\n\nEn el laboratorio adversarial presenta una regla extranjera sobre plataformas o inteligencia artificial como si rigiera en Chile y explica por qué es un error de jurisdicción; una IA que resume la responsabilidad de plataformas tampoco es fuente. Cierra con la evaluación aplicada y la integración, y verifica cada regla en el texto oficial.",
+ "como_estudiar": "Estudia en dos tramos: autor y conexos, y propiedad industrial. Para cada tipo de creación, completa una ficha con titular, protección, duración, registro y límites. Con una creación FICTICIA, simula el proceso de registro de una marca y su oposición.\n\nEn el laboratorio adversarial intenta registrar como marca lo que es una obra, o proteger como patente lo que es solo una idea, y explica el error. Sobre las obras generadas con IA no hay una respuesta segura que memorizar: una IA puede inventar jurisprudencia y no es fuente. Cierra con la evaluación aplicada y la integración, verificando cada plazo y requisito en la fuente oficial.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente de las normas de telecomunicaciones, medios, publicidad y comercio electrónico. Sirve para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente de las leyes de propiedad intelectual e industrial. Sirve para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Cámara de Diputadas y Diputados",
-   "descripcion": "Proyectos de ley y debates parlamentarios sobre medios, plataformas e inteligencia artificial.",
-   "url": "https://www.camara.cl"
-  },
-  {
-   "nombre": "Servicio Nacional del Consumidor",
-   "descripcion": "Derechos de usuarios de servicios, publicidad engañosa y comercio electrónico.",
-   "url": "https://www.sernac.cl"
-  },
-  {
-   "nombre": "Consejo para la Transparencia",
-   "descripcion": "Acceso a la información pública. Quién ejerce hoy la protección de datos personales se verifica en la norma vigente, porque la institucionalidad cambia.",
-   "url": "https://www.consejotransparencia.cl"
-  },
-  {
-   "nombre": "Fiscalía Nacional Económica",
-   "descripcion": "Libre competencia en telecomunicaciones y mercados digitales, relacionada con la neutralidad de red.",
-   "url": "https://www.fne.gob.cl"
+   "nombre": "Instituto Nacional de Propiedad Industrial",
+   "descripcion": "Registro de marcas y patentes, oposiciones y estado de los trámites de propiedad industrial.",
+   "url": "https://www.inapi.cl"
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Cautelares y recursos de protección por contenido en línea, ubicados por tribunal, rol y fecha.",
+   "descripcion": "Sentencias sobre infracciones de marcas, patentes y derecho de autor, ubicadas por tribunal, rol y fecha.",
    "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Subtel",
-   "descripcion": "Regulación de telecomunicaciones: punto de partida para concesiones y servicios.",
-   "url": "https://www.subtel.gob.cl"
+   "nombre": "Servicio Nacional de Aduanas",
+   "descripcion": "Control en frontera de mercancías que infringen derechos de marca o de autor.",
+   "url": "https://www.aduana.cl"
+  },
+  {
+   "nombre": "Organización Mundial de la Propiedad Intelectual",
+   "descripcion": "Tratados internacionales de propiedad intelectual e industrial, para la comparación con otros sistemas.",
+   "url": "https://www.wipo.int"
+  },
+  {
+   "nombre": "Departamento de Derechos Intelectuales",
+   "descripcion": "Registro de derechos de autor, incluidos los programas computacionales.",
+   "url": "https://www.propiedadintelectual.gob.cl"
+  },
+  {
+   "nombre": "SPDX · lista de licencias",
+   "descripcion": "Identificadores y textos de licencias de software; referencia técnica, no oficial del Estado.",
+   "url": "https://spdx.org/licenses/"
   }
  ]
 }

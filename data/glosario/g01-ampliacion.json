@@ -97,7 +97,7 @@
   "tecnica": "Norma jurídica de carácter general y obligatorio, emanada del órgano legislativo conforme al procedimiento constitucional. En Chile existen distintas clases según la materia y el quórum, y se ubica bajo la Constitución y sobre el reglamento.",
   "modulos": [
    1,
-   8
+   9
   ]
  },
  {
@@ -172,7 +172,7 @@
   "tecnica": "Cualidad de una norma de pertenecer al ordenamiento por haber sido dictada por el órgano competente, con el procedimiento debido y sin contradecir normas superiores. Se distingue de la vigencia y de la eficacia.",
   "modulos": [
    1,
-   3
+   4
   ],
   "confundir": "Validez, vigencia y eficacia son cosas distintas."
  },
@@ -198,7 +198,7 @@
   "tecnica": "Criterio interpretativo que recurre a los antecedentes de la formación de la norma y a su contexto de origen para determinar su sentido. Se vincula con la historia fidedigna de la ley.",
   "modulos": [
    1,
-   8
+   9
   ]
  },
  {
@@ -215,7 +215,7 @@
   "tecnica": "Criterio interpretativo que examina la conexión interna entre las partes de la ley y su finalidad, para dar un sentido armónico y evitar contradicciones. Es uno de los elementos que reconoce el Código Civil.",
   "modulos": [
    1,
-   4
+   5
   ]
  },
  {
@@ -233,7 +233,7 @@
   "tecnica": "Principio por el cual la ley nueva se aplica a las situaciones que ocurran desde su entrada en vigencia y a los efectos futuros de las situaciones anteriores, salvo regla transitoria. Su alcance debe verificarse en las disposiciones transitorias.",
   "modulos": [
    1,
-   8
+   9
   ]
  },
  {
@@ -258,7 +258,7 @@
   "tecnica": "Método de integración del Derecho que extiende la solución de un caso regulado a otro no previsto que presenta semejanza esencial. Tiene límites, y en materia penal está restringida por el principio de legalidad.",
   "modulos": [
    1,
-   4
+   5
   ],
   "confundir": "La analogía no es lo mismo que la interpretación extensiva."
  },
@@ -355,7 +355,8 @@
   "simple": "Gran recopilación de textos jurídicos romanos ordenada por el emperador Justiniano.",
   "tecnica": "Compilación de derecho romano mandada a elaborar por el emperador Justiniano, compuesta por el Código, el Digesto, las Instituciones y las Novelas. Fue la base del estudio medieval y de la recepción del Derecho romano.",
   "modulos": [
-   2
+   2,
+   3
   ]
  },
  {
@@ -451,7 +452,7 @@
   "simple": "Rama que reflexiona sobre qué es el Derecho, qué lo hace justo y por qué obliga.",
   "tecnica": "Disciplina que investiga la naturaleza del Derecho, sus fundamentos, su relación con la justicia y la moral, y los conceptos con que se piensa. Abarca ontología, epistemología y axiología jurídicas.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -459,7 +460,7 @@
   "simple": "Teoría que entiende el Derecho como un sistema de normas válidas por su origen y no por su contenido moral.",
   "tecnica": "Corriente del positivismo jurídico, asociada a Kelsen, que concibe el Derecho como conjunto jerarquizado de normas cuya validez depende de otra norma superior y no de su justicia.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -467,7 +468,7 @@
   "simple": "Idea de Kelsen de una norma básica que da validez a todo el sistema jurídico.",
   "tecnica": "Concepto de la teoría pura del Derecho de Kelsen: norma supuesta, no puesta, que fundamenta la validez de la Constitución y del ordenamiento. Es una hipótesis lógica y no una norma positiva.",
   "modulos": [
-   3
+   4
   ],
   "confundir": "No es la Constitución misma."
  },
@@ -476,7 +477,7 @@
   "simple": "Regla que usan los jueces y funcionarios para identificar qué normas son parte del Derecho.",
   "tecnica": "Concepto de H. L. A. Hart: regla social última que determina los criterios de validez de las demás normas de un sistema jurídico. Se manifiesta en la práctica de funcionarios.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -484,7 +485,7 @@
   "simple": "Corriente que dice que el Derecho es lo que los jueces y los tribunales realmente hacen.",
   "tecnica": "Corriente que estudia el Derecho a partir de su aplicación efectiva por tribunales y operadores, y destaca los factores sociales y psicológicos de la decisión. Tiene versiones norteamericana y escandinava.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -492,7 +493,7 @@
   "simple": "Dar a cada uno lo que le corresponde; valor que se espera del Derecho.",
   "tecnica": "Valor y criterio de evaluación de las normas y decisiones, vinculado a dar a cada uno lo suyo y a la igualdad. Se distingue entre justicia conmutativa, distributiva y legal, entre otras.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -500,7 +501,7 @@
   "simple": "Enfoque que da gran peso a la Constitución y sus principios en todas las áreas del Derecho.",
   "tecnica": "Corriente que enfatiza la fuerza normativa de la Constitución, la importancia de los principios y derechos fundamentales y la ponderación en la aplicación del Derecho por los jueces.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -508,8 +509,8 @@
   "simple": "Norma que se cumple o no se cumple, de forma todo o nada.",
   "tecnica": "Norma que establece un deber definitivo que se cumple o se incumple. Se distingue de los principios, que son mandatos de optimización en la teoría de Alexy y de Dworkin.",
   "modulos": [
-   3,
-   4
+   4,
+   5
   ],
   "confundir": "Regla y principio no son sinónimos en la teoría de los principios."
  },
@@ -518,7 +519,7 @@
   "simple": "Negarse a cumplir una norma por razones de conciencia, asumiendo las consecuencias.",
   "tecnica": "Rechazo a cumplir un deber jurídico por convicciones morales o religiosas profundas. Su reconocimiento depende del ordenamiento y se estudia en la discusión sobre obediencia al Derecho.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -526,7 +527,7 @@
   "simple": "Incumplir una ley públicamente y sin violencia para protestar contra su injusticia.",
   "tecnica": "Acto público, no violento y consciente de incumplimiento de la ley con fines de cambio político o moral, cuya justificación se discute en teoría del Derecho.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -534,8 +535,8 @@
   "simple": "Estudia cómo funciona el Derecho dentro de la sociedad.",
   "tecnica": "Disciplina que analiza el Derecho como fenómeno social, su origen, funciones, efectos y relación con la conducta de las personas, con métodos empíricos.",
   "modulos": [
-   3,
-   92
+   4,
+   93
   ]
  },
  {
@@ -543,7 +544,7 @@
   "simple": "Reglas del buen razonamiento aplicadas al Derecho.",
   "tecnica": "Disciplina que estudia la estructura formal de los razonamientos jurídicos y las condiciones de su corrección. Sus aportes se complementan con la teoría de la argumentación.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -551,7 +552,7 @@
   "simple": "Partir de una regla general para llegar a una conclusión sobre un caso particular.",
   "tecnica": "Forma de inferencia en que la conclusión se sigue necesariamente de las premisas si estas son verdaderas. Es el modelo del silogismo jurídico.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -559,8 +560,8 @@
   "simple": "Partir de casos particulares para sacar una regla general probable.",
   "tecnica": "Inferencia que generaliza a partir de observaciones y concluye con probabilidad y no con necesidad. Es relevante en la estadística, la prueba indiciaria y el análisis de jurisprudencia.",
   "modulos": [
-   4,
-   93
+   5,
+   94
   ]
  },
  {
@@ -568,7 +569,7 @@
   "simple": "Afirmación de la que parte un argumento para llegar a una conclusión.",
   "tecnica": "Proposición que sirve de punto de partida o de apoyo en un argumento. En el silogismo jurídico hay una premisa mayor normativa y una menor fáctica.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -576,7 +577,7 @@
   "simple": "Concluir que lo que la ley no menciona queda excluido de su regla.",
   "tecnica": "Argumento que, a partir de una norma que regula un supuesto, concluye que los demás supuestos no previstos tienen la consecuencia opuesta. Se opone a la analogía.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -584,7 +585,7 @@
   "simple": "Apoyar una tesis en que la sostiene una persona o fuente respetada.",
   "tecnica": "Argumento que respalda una conclusión en la opinión de una autoridad, como un tratadista o un tribunal. Es legítimo si la autoridad es pertinente, y falaz cuando se invoca sin razones.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -592,7 +593,7 @@
   "simple": "Interpretar la norma según el fin que busca lograr.",
   "tecnica": "Argumento que justifica una interpretación en el propósito o finalidad perseguida por la norma o la institución. Se vincula con la interpretación sistemática y lógica.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -600,7 +601,7 @@
   "simple": "Cuando dos normas ordenan cosas incompatibles para el mismo caso.",
   "tecnica": "Situación en que dos normas aplicables a un mismo supuesto atribuyen consecuencias incompatibles. Se resuelve con criterios como jerarquía, cronología y especialidad.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -608,7 +609,7 @@
   "simple": "Si dos normas chocan, prevalece la de rango superior.",
   "tecnica": "Criterio de solución de antinomias según el cual la norma de rango superior prevalece sobre la inferior. Corresponde al principio de jerarquía normativa.",
   "modulos": [
-   4,
+   5,
    1
   ]
  },
@@ -617,7 +618,7 @@
   "simple": "Si dos normas chocan, prevalece la más reciente.",
   "tecnica": "Criterio de solución de antinomias por el cual la norma posterior deroga o desplaza a la anterior de igual rango en lo incompatible.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -625,7 +626,7 @@
   "simple": "Si dos normas chocan, prevalece la más específica sobre la general.",
   "tecnica": "Criterio de solución de antinomias por el cual la norma especial prevalece sobre la general en el ámbito que regula.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -633,7 +634,7 @@
   "simple": "Error en la forma del razonamiento que hace inválida la conclusión aunque las premisas parezcan ciertas.",
   "tecnica": "Error de estructura lógica de un argumento, como afirmar el consecuente, que invalida la inferencia con independencia del contenido de sus premisas.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -641,7 +642,7 @@
   "simple": "Error de razonamiento que depende del contenido o del contexto, no de la forma.",
   "tecnica": "Error argumentativo vinculado a la relevancia, ambigüedad o presunción indebida, como el ataque personal, el hombre de paja o la generalización apresurada.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -649,8 +650,8 @@
   "simple": "Deformar la postura del contrario para atacarla más fácilmente.",
   "tecnica": "Falacia que consiste en distorsionar o exagerar la tesis del adversario para refutar una versión más débil que la realmente sostenida.",
   "modulos": [
-   4,
-   95
+   5,
+   96
   ]
  },
  {
@@ -658,7 +659,7 @@
   "simple": "Sostener sin pruebas que un paso llevará inevitablemente a una cadena de males.",
   "tecnica": "Falacia que afirma que una medida inicial provocará una serie de consecuencias negativas sin justificar cada eslabón de la cadena causal.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -666,7 +667,7 @@
   "simple": "Dar por probado en la premisa lo mismo que se quiere demostrar.",
   "tecnica": "Falacia en que la conclusión se presupone en las premisas, es decir, un razonamiento circular que no aporta justificación independiente.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -674,8 +675,8 @@
   "simple": "Mostrar con razones que un argumento es incorrecto.",
   "tecnica": "Operación argumentativa que cuestiona las premisas, la inferencia o la conclusión de la tesis contraria, aportando razones o pruebas en contrario.",
   "modulos": [
-   4,
-   95
+   5,
+   96
   ]
  },
  {
@@ -683,8 +684,8 @@
   "simple": "Argumento que se opone a otro para debilitarlo.",
   "tecnica": "Razón que se presenta contra una tesis o contra el argumento de otro. En la práctica forense incluye la anticipación de objeciones.",
   "modulos": [
-   4,
-   95
+   5,
+   96
   ]
  },
  {
@@ -692,7 +693,7 @@
   "simple": "Forma de hablar y escribir propia del Derecho, con términos técnicos.",
   "tecnica": "Variedad del lenguaje con vocabulario, estructuras y convenciones propias, empleada en leyes, sentencias, contratos y escritos, con rasgos de formalidad y precisión.",
   "modulos": [
-   5
+   6
   ]
  },
  {
@@ -700,7 +701,7 @@
   "simple": "Palabra propia de una disciplina, con un sentido preciso.",
   "tecnica": "Término de significado específico en el ámbito jurídico, que puede diferir de su uso común. Dominar los tecnicismos es parte de la formación jurídica.",
   "modulos": [
-   5
+   6
   ]
  },
  {
@@ -708,7 +709,7 @@
   "simple": "Significado de una palabra que la propia ley establece para sus fines.",
   "tecnica": "Definición que fija el legislador para un término, obligatoria en la aplicación de esa norma. Prevalece sobre el significado común.",
   "modulos": [
-   5
+   6
   ]
  },
  {
@@ -716,7 +717,7 @@
   "simple": "Frase breve, casi siempre en latín, que resume una regla del Derecho.",
   "tecnica": "Máxima o aforismo jurídico, generalmente en latín, que condensa un principio y se utiliza en la argumentación y la docencia.",
   "modulos": [
-   5
+   6
   ]
  },
  {
@@ -724,7 +725,7 @@
   "simple": "Expresión en latín que se usa en el lenguaje jurídico.",
   "tecnica": "Expresión de origen latino incorporada al vocabulario jurídico, como las de uso procesal o civil. Su uso debe respetar el sentido que le asigna la doctrina.",
   "modulos": [
-   5
+   6
   ]
  },
  {
@@ -732,7 +733,7 @@
   "simple": "Uso de expresiones que no excluyan a personas, especialmente por género.",
   "tecnica": "Criterios de redacción que evitan expresiones que invisibilicen a personas por género u otras condiciones, sin sacrificar la precisión técnica.",
   "modulos": [
-   5
+   6
   ]
  },
  {
@@ -740,7 +741,7 @@
   "simple": "Escritura propia de contratos, escritos y sentencias, clara y ordenada.",
   "tecnica": "Disciplina de la escritura de documentos jurídicos, que exige exactitud, orden, coherencia y adecuación al destinatario y al tipo de documento.",
   "modulos": [
-   5
+   6
   ]
  },
  {
@@ -748,7 +749,7 @@
   "simple": "Cuando una palabra tiene más de un significado.",
   "tecnica": "Propiedad de los términos que poseen varios sentidos, fuente de ambigüedad en textos jurídicos. Se resuelve por el contexto o la definición legal.",
   "modulos": [
-   5
+   6
   ],
   "confundir": "Distinta de la vaguedad, que es imprecisión de límites."
  },
@@ -757,7 +758,7 @@
   "simple": "Decisión final de un tribunal que resuelve un conflicto.",
   "tecnica": "Resolución judicial que pone fin a la instancia resolviendo el asunto controvertido. Su estructura tradicional comprende parte expositiva, considerativa y resolutiva.",
   "modulos": [
-   6
+   7
   ]
  },
  {
@@ -765,7 +766,7 @@
   "simple": "Cada razón o fundamento numerado que el juez expone en la sentencia.",
   "tecnica": "Párrafo de la parte considerativa de una sentencia en que el tribunal expone hechos y razones jurídicas que fundan su decisión.",
   "modulos": [
-   6
+   7
   ]
  },
  {
@@ -773,7 +774,7 @@
   "simple": "Parte final de la sentencia donde el tribunal dice qué decide.",
   "tecnica": "Sección de la sentencia que contiene la decisión del tribunal sobre las pretensiones, también llamada fallo o dispositivo.",
   "modulos": [
-   6
+   7
   ]
  },
  {
@@ -781,7 +782,7 @@
   "simple": "Tarjeta o resumen breve de una norma, sentencia o concepto para repasar.",
   "tecnica": "Registro sintético de una fuente o concepto, con datos de identificación, ideas centrales y fecha de consulta, que sirve de apoyo para el repaso.",
   "modulos": [
-   6
+   7
   ]
  },
  {
@@ -789,7 +790,7 @@
   "simple": "Repasar lo aprendido a intervalos crecientes para recordarlo mejor.",
   "tecnica": "Técnica de estudio basada en revisar el contenido en intervalos crecientes de tiempo para consolidar la memoria a largo plazo.",
   "modulos": [
-   6
+   7
   ]
  },
  {
@@ -797,7 +798,7 @@
   "simple": "Estudiar tratando de recordar sin mirar los apuntes.",
   "tecnica": "Técnica que consiste en evocar la información sin consultarla, por ejemplo con preguntas o casos, lo que fortalece el aprendizaje.",
   "modulos": [
-   6
+   7
   ]
  },
  {
@@ -805,7 +806,7 @@
   "simple": "Esquema que une ideas con flechas para ver cómo se relacionan.",
   "tecnica": "Representación gráfica de conceptos y relaciones entre ellos, útil para organizar instituciones jurídicas y comprender su estructura.",
   "modulos": [
-   6
+   7
   ]
  },
  {
@@ -813,7 +814,7 @@
   "simple": "Examen final con que se obtiene el grado o título universitario en Derecho.",
   "tecnica": "Prueba final de la carrera cuya modalidad depende de cada universidad. Su estructura debe consultarse en la normativa de la institución. PENDIENTE DE VERIFICAR por universidad.",
   "modulos": [
-   6
+   7
   ]
  },
  {
@@ -821,7 +822,7 @@
   "simple": "Trabajo de investigación escrito para obtener el grado en Derecho.",
   "tecnica": "Trabajo de investigación individual o grupal que algunas universidades exigen para la graduación. Su exigencia varía según el reglamento de cada institución.",
   "modulos": [
-   6
+   7
   ]
  },
  {
@@ -829,8 +830,8 @@
   "simple": "Leer evaluando argumentos, supuestos y calidad de las fuentes.",
   "tecnica": "Lectura analítica que busca identificar la tesis, premisas y evidencias de un texto y juzgar su solidez.",
   "modulos": [
-   6,
-   7
+   7,
+   8
   ]
  },
  {
@@ -838,7 +839,7 @@
   "simple": "Estudio ordenado de un problema de Derecho para llegar a una conclusión fundada.",
   "tecnica": "Actividad metódica de indagación sobre normas, doctrina, jurisprudencia o fenómenos jurídicos, con método explícito y fuentes verificables.",
   "modulos": [
-   7
+   8
   ]
  },
  {
@@ -846,7 +847,7 @@
   "simple": "Estudio de lo que dicen las normas y la doctrina sobre una institución.",
   "tecnica": "Tipo de investigación que analiza y sistematiza normas y conceptos del ordenamiento positivo, con enfoque interno al Derecho.",
   "modulos": [
-   7
+   8
   ]
  },
  {
@@ -854,8 +855,8 @@
   "simple": "Estudio del Derecho a partir de datos observados de la realidad.",
   "tecnica": "Investigación que recoge y analiza datos sobre la aplicación del Derecho, por ejemplo mediante encuestas, entrevistas o estadísticas.",
   "modulos": [
-   7,
-   92
+   8,
+   93
   ]
  },
  {
@@ -863,7 +864,7 @@
   "simple": "Respuesta provisional a la pregunta de investigación que se somete a prueba.",
   "tecnica": "Proposición tentativa formulada para guiar una investigación, que se acepta o rechaza según el análisis de las fuentes o datos.",
   "modulos": [
-   7
+   8
   ]
  },
  {
@@ -871,8 +872,8 @@
   "simple": "Documento original, como la ley o la sentencia misma.",
   "tecnica": "Fuente que contiene el texto original de la norma, sentencia u otro documento, sin interpretación de terceros.",
   "modulos": [
-   7,
-   8
+   8,
+   9
   ]
  },
  {
@@ -880,7 +881,7 @@
   "simple": "Texto que explica o comenta las fuentes originales, como un manual.",
   "tecnica": "Obra que analiza, interpreta o resume fuentes primarias, como manuales, tratados y artículos. Es una fuente de apoyo, no la norma misma.",
   "modulos": [
-   7
+   8
   ]
  },
  {
@@ -888,7 +889,7 @@
   "simple": "Resumen de lo que ya se ha escrito sobre el tema que se investiga.",
   "tecnica": "Revisión sistemática de la literatura sobre un problema, para identificar aportes existentes y vacíos de conocimiento.",
   "modulos": [
-   7
+   8
   ]
  },
  {
@@ -896,7 +897,7 @@
   "simple": "Lectura ordenada de lo escrito sobre un tema para fundar una investigación.",
   "tecnica": "Análisis de las fuentes doctrinales y académicas pertinentes a un problema, que permite situar la investigación y evitar repeticiones.",
   "modulos": [
-   7
+   8
   ]
  },
  {
@@ -904,7 +905,7 @@
   "simple": "Informe escrito que analiza un problema de Derecho con método y fuentes.",
   "tecnica": "Trabajo escrito que desarrolla un problema jurídico con estructura académica: introducción, desarrollo, conclusiones y bibliografía.",
   "modulos": [
-   7
+   8
   ]
  },
  {
@@ -912,7 +913,7 @@
   "simple": "Lista de las obras que se usaron o citaron en un trabajo.",
   "tecnica": "Listado de fuentes consultadas, presentado según un sistema de citación consistente y que permite verificarlas.",
   "modulos": [
-   7
+   8
   ]
  },
  {
@@ -920,7 +921,7 @@
   "simple": "Presentar ideas o palabras de otro como propias.",
   "tecnica": "Apropiación de la obra ajena sin atribución. Constituye falta ética y puede tener consecuencias académicas y legales.",
   "modulos": [
-   7
+   8
   ]
  },
  {
@@ -928,7 +929,7 @@
   "simple": "Expresar con tus palabras la idea de otro, citando igual la fuente.",
   "tecnica": "Reformulación del contenido de una fuente con palabras propias, que exige la cita de la fuente para evitar el plagio.",
   "modulos": [
-   7
+   8
   ]
  },
  {
@@ -936,7 +937,7 @@
   "simple": "Reproducir las palabras exactas de una fuente entre comillas y con referencia.",
   "tecnica": "Reproducción literal de un fragmento de una fuente, entrecomillada y con indicación de autor, obra y página.",
   "modulos": [
-   7
+   8
   ]
  },
  {
@@ -944,7 +945,7 @@
   "simple": "Conjunto de reglas para citar fuentes de forma uniforme.",
   "tecnica": "Normas de formato para referenciar autores, obras, normas y sentencias, como los estilos académicos y las convenciones locales.",
   "modulos": [
-   7
+   8
   ]
  },
  {
@@ -952,8 +953,8 @@
   "simple": "Elegir un grupo representativo de casos para estudiar en lugar de todos.",
   "tecnica": "Procedimiento de selección de una parte de la población para investigar, cuya calidad determina la validez de las conclusiones.",
   "modulos": [
-   7,
-   93
+   8,
+   94
   ]
  },
  {
@@ -961,7 +962,7 @@
   "simple": "Institución que mantiene la base oficial de leyes y su historia.",
   "tecnica": "Institución del Congreso Nacional que, entre otras funciones, administra la base de legislación vigente y la historia de la ley en su portal Ley Chile.",
   "modulos": [
-   8
+   9
   ]
  },
  {
@@ -969,7 +970,7 @@
   "simple": "Sitio de la Biblioteca del Congreso con las leyes de Chile y sus versiones.",
   "tecnica": "Plataforma de consulta de normas del Congreso con textos, versiones y antecedentes. Debe citarse con fecha de consulta.",
   "modulos": [
-   8
+   9
   ]
  },
  {
@@ -977,7 +978,7 @@
   "simple": "Cuando una ley nueva dice claramente que deja sin efecto a una anterior.",
   "tecnica": "Pérdida de vigencia de una norma por declaración explícita de otra posterior que la deja sin efecto.",
   "modulos": [
-   8
+   9
   ],
   "confundir": "No es lo mismo que la derogación tácita."
  },
@@ -986,7 +987,7 @@
   "simple": "Cuando una ley nueva es incompatible con una anterior y esta queda sin efecto sin decirlo.",
   "tecnica": "Pérdida de vigencia de una norma por la dictación de otra posterior de contenido incompatible, sin declaración expresa.",
   "modulos": [
-   8
+   9
   ]
  },
  {
@@ -994,7 +995,7 @@
   "simple": "Plazo entre la publicación de una ley y el momento en que empieza a regir.",
   "tecnica": "Período entre la publicación y la entrada en vigencia de una norma, cuando la propia ley así lo establece.",
   "modulos": [
-   8
+   9
   ]
  },
  {
@@ -1002,7 +1003,7 @@
   "simple": "Regla que dice cómo pasar de la ley antigua a la nueva.",
   "tecnica": "Norma que regula la transición entre regímenes y la aplicación de la ley nueva a situaciones en curso.",
   "modulos": [
-   8
+   9
   ]
  },
  {
@@ -1010,7 +1011,7 @@
   "simple": "Versión que reúne en un solo texto una ley con sus modificaciones, ordenada oficialmente.",
   "tecnica": "Texto elaborado por mandato legal que integra una ley y sus modificaciones, con numeración ordenada, a fin de facilitar su aplicación.",
   "modulos": [
-   8
+   9
   ]
  },
  {
@@ -1018,7 +1019,7 @@
   "simple": "Propuesta de ley que se discute en el Congreso antes de ser aprobada.",
   "tecnica": "Iniciativa legislativa, por mensaje del Presidente o por moción de parlamentarios, que sigue un procedimiento de tramitación en las cámaras.",
   "modulos": [
-   8
+   9
   ]
  },
  {
@@ -1026,7 +1027,7 @@
   "simple": "Proyecto de ley presentado por el Presidente de la República.",
   "tecnica": "Iniciativa legislativa del Presidente de la República, distinta de la moción parlamentaria.",
   "modulos": [
-   8
+   9
   ]
  },
  {
@@ -1034,7 +1035,7 @@
   "simple": "Proyecto de ley presentado por diputados o senadores.",
   "tecnica": "Iniciativa legislativa originada en parlamentarios, sujeta a las limitaciones de iniciativa que fija la Constitución.",
   "modulos": [
-   8
+   9
   ]
  },
  {
@@ -1042,7 +1043,7 @@
   "simple": "Acto del Presidente que declara que una ley existe y ordena publicarla.",
   "tecnica": "Acto formal por el cual el Presidente de la República ordena cumplir y publicar una norma ya aprobada.",
   "modulos": [
-   8
+   9
   ]
  },
  {
@@ -1050,7 +1051,7 @@
   "simple": "Dar a conocer la ley en el Diario Oficial para que rija.",
   "tecnica": "Acto de difusión oficial de la ley, generalmente en el Diario Oficial, que condiciona su obligatoriedad.",
   "modulos": [
-   8
+   9
   ]
  },
  {
@@ -1058,8 +1059,8 @@
   "simple": "Día en que se miró una norma, para saber qué versión se usó.",
   "tecnica": "Dato de cita que registra cuándo se revisó una fuente, esencial en normas que se modifican y en páginas web.",
   "modulos": [
-   8,
-   7
+   9,
+   8
   ]
  },
  {
@@ -1067,7 +1068,7 @@
   "simple": "Comprobar que la ley que se cita está vigente y bien transcrita.",
   "tecnica": "Procedimiento de contraste de la norma con fuente oficial, versión, vigencia y modificaciones antes de citarla.",
   "modulos": [
-   8
+   9
   ]
  },
  {
@@ -1075,7 +1076,7 @@
   "simple": "Base oficial de sentencias de tribunales de consulta pública.",
   "tecnica": "Plataformas oficiales que permiten buscar jurisprudencia. Las bases disponibles y su alcance deben verificarse en el portal institucional.",
   "modulos": [
-   8
+   9
   ]
  },
  {
@@ -1083,7 +1084,7 @@
   "simple": "Camino que sigue un proyecto desde su ingreso hasta que es ley.",
   "tecnica": "Conjunto de etapas del proceso legislativo: ingreso, comisiones, discusión en cada cámara, aprobación, y promulgación.",
   "modulos": [
-   8
+   9
   ]
  },
  {
@@ -1091,7 +1092,7 @@
   "simple": "Grupo de parlamentarios que estudia un proyecto antes de votarlo en la sala.",
   "tecnica": "Órgano interno de cada cámara que analiza los proyectos de ley, escucha invitados y emite informes.",
   "modulos": [
-   8
+   9
   ]
  },
  {
@@ -1099,7 +1100,7 @@
   "simple": "Situación en que las normas pierden fuerza o no se cumplen en la sociedad.",
   "tecnica": "Concepto sociológico asociado a Durkheim que designa la debilitación de las normas sociales y la pérdida de su capacidad de orientar la conducta.",
   "modulos": [
-   92
+   93
   ]
  },
  {
@@ -1107,7 +1108,7 @@
   "simple": "Sociólogo clásico que estudió cómo las normas y el derecho cohesionan a la sociedad.",
   "tecnica": "Autor clásico de la sociología que vinculó el tipo de derecho con la forma de solidaridad social y estudió la anomia.",
   "modulos": [
-   92
+   93
   ]
  },
  {
@@ -1115,7 +1116,7 @@
   "simple": "Sociólogo clásico que estudió la autoridad y el tipo de racionalidad del Derecho.",
   "tecnica": "Autor clásico que analizó el Derecho moderno como racional y formal y tipificó formas de dominación legítima.",
   "modulos": [
-   92
+   93
   ]
  },
  {
@@ -1123,7 +1124,7 @@
   "simple": "Mecanismos con que la sociedad hace que las personas cumplan las normas.",
   "tecnica": "Conjunto de medios formales e informales para orientar la conducta y sancionar desviaciones, entre ellos el Derecho.",
   "modulos": [
-   92
+   93
   ]
  },
  {
@@ -1131,7 +1132,7 @@
   "simple": "Diferencia entre lo que dice la norma y lo que realmente ocurre.",
   "tecnica": "Distancia observable entre la norma formal y su aplicación efectiva, objeto de estudio de la sociología jurídica.",
   "modulos": [
-   92
+   93
   ]
  },
  {
@@ -1139,7 +1140,7 @@
   "simple": "Posibilidad real de las personas de reclamar sus derechos ante los tribunales.",
   "tecnica": "Posibilidad efectiva de acudir a instituciones de justicia y obtener una solución justa, afectada por barreras económicas, geográficas, culturales y de información.",
   "modulos": [
-   92
+   93
   ]
  },
  {
@@ -1147,7 +1148,7 @@
   "simple": "Obstáculos que impiden que alguien reclame sus derechos, como costos o distancia.",
   "tecnica": "Factores económicos, geográficos, culturales, lingüísticos o institucionales que limitan el acceso real a los tribunales.",
   "modulos": [
-   92
+   93
   ]
  },
  {
@@ -1155,7 +1156,7 @@
   "simple": "Ideas y actitudes de la gente y de los juristas sobre el Derecho.",
   "tecnica": "Conjunto de valores, creencias y prácticas sobre el Derecho en una sociedad, interna cuando es de operadores y externa cuando es de la población.",
   "modulos": [
-   92
+   93
   ]
  },
  {
@@ -1163,7 +1164,7 @@
   "simple": "Grupo organizado que busca cambios sociales, a veces usando el Derecho.",
   "tecnica": "Acción colectiva organizada que busca cambios en la sociedad y que puede utilizar litigio, lobby o reformas normativas.",
   "modulos": [
-   92
+   93
   ]
  },
  {
@@ -1171,7 +1172,7 @@
   "simple": "Estudio basado en entrevistas y observación, no en números.",
   "tecnica": "Enfoque que busca comprender significados y prácticas mediante entrevistas, observación y análisis de textos.",
   "modulos": [
-   92
+   93
   ]
  },
  {
@@ -1179,8 +1180,8 @@
   "simple": "Estudio basado en datos numéricos y estadísticas.",
   "tecnica": "Enfoque que mide fenómenos mediante datos numéricos y análisis estadístico.",
   "modulos": [
-   92,
-   93
+   93,
+   94
   ]
  },
  {
@@ -1188,7 +1189,7 @@
   "simple": "Observar y recoger datos en el lugar donde ocurre el fenómeno, como un tribunal.",
   "tecnica": "Recolección directa de datos en el entorno, mediante observación, entrevistas o encuestas, en el estudio empírico del Derecho.",
   "modulos": [
-   92
+   93
   ]
  },
  {
@@ -1196,8 +1197,8 @@
   "simple": "Cuestionario aplicado a una muestra de personas para medir opiniones o hechos.",
   "tecnica": "Técnica de recolección de datos mediante preguntas estandarizadas a una muestra. Su validez depende del diseño y del muestreo.",
   "modulos": [
-   92,
-   93
+   93,
+   94
   ]
  },
  {
@@ -1205,7 +1206,7 @@
   "simple": "Oficios del Derecho como la abogacía, la judicatura y el notariado.",
   "tecnica": "Ocupaciones especializadas en el ejercicio del Derecho, objeto de estudio de la sociología de las profesiones.",
   "modulos": [
-   92
+   93
   ]
  },
  {
@@ -1213,7 +1214,7 @@
   "simple": "Medida de qué tan posible es que algo ocurra.",
   "tecnica": "Medida numérica de la posibilidad de un evento, entre cero y uno. Es base del razonamiento sobre la prueba incierta.",
   "modulos": [
-   93
+   94
   ]
  },
  {
@@ -1221,7 +1222,7 @@
   "simple": "Todos los resultados posibles de una situación incierta.",
   "tecnica": "Conjunto de todos los resultados posibles de un experimento aleatorio, sobre el que se definen eventos y probabilidades.",
   "modulos": [
-   93
+   94
   ]
  },
  {
@@ -1229,7 +1230,7 @@
   "simple": "Un resultado o grupo de resultados de interés dentro de una situación incierta.",
   "tecnica": "Subconjunto del espacio muestral al que se le asigna una probabilidad.",
   "modulos": [
-   93
+   94
   ]
  },
  {
@@ -1237,7 +1238,7 @@
   "simple": "Probabilidad de que algo ocurra sabiendo que otra cosa ya ocurrió.",
   "tecnica": "Probabilidad de un evento dado que otro ya se verificó. Es clave para interpretar la evidencia correctamente.",
   "modulos": [
-   93
+   94
   ],
   "confundir": "No es lo mismo que la probabilidad inversa."
  },
@@ -1246,7 +1247,7 @@
   "simple": "Dos hechos son independientes si saber uno no cambia la probabilidad del otro.",
   "tecnica": "Propiedad de dos eventos cuando la ocurrencia de uno no altera la probabilidad del otro. Suponerla sin fundamento es un error frecuente.",
   "modulos": [
-   93
+   94
   ]
  },
  {
@@ -1254,7 +1255,7 @@
   "simple": "Error de restar importancia a una coincidencia de evidencia alegando que otras personas también podrían coincidir.",
   "tecnica": "Error de razonamiento probabilístico que minimiza la fuerza de una evidencia comparando con el total de la población sin considerar el resto de la prueba.",
   "modulos": [
-   93
+   94
   ]
  },
  {
@@ -1262,7 +1263,7 @@
   "simple": "Resultado que dice que algo está presente cuando en realidad no.",
   "tecnica": "Resultado de una prueba que indica positivo para una condición ausente. Su frecuencia afecta el valor de la prueba.",
   "modulos": [
-   93
+   94
   ]
  },
  {
@@ -1270,7 +1271,7 @@
   "simple": "Resultado que dice que algo no está presente cuando sí lo está.",
   "tecnica": "Resultado de una prueba que indica negativo para una condición presente.",
   "modulos": [
-   93
+   94
   ]
  },
  {
@@ -1278,7 +1279,7 @@
   "simple": "Probabilidad de que otra persona al azar tenga el mismo perfil que una muestra.",
   "tecnica": "Medida estadística, usada en pericias como las de ADN, de la frecuencia con que un perfil aparece en una población de referencia.",
   "modulos": [
-   93
+   94
   ]
  },
  {
@@ -1286,7 +1287,7 @@
   "simple": "Examen del material genético para comparar muestras e identificar personas.",
   "tecnica": "Pericia biológica que compara perfiles genéticos. Su valor depende de la cadena de custodia, del laboratorio y de la interpretación estadística.",
   "modulos": [
-   93
+   94
   ]
  },
  {
@@ -1294,7 +1295,7 @@
   "simple": "Error por estudiar un grupo que no representa al total.",
   "tecnica": "Distorsión que ocurre cuando la muestra no representa a la población, y afecta las conclusiones del estudio.",
   "modulos": [
-   93
+   94
   ]
  },
  {
@@ -1302,7 +1303,7 @@
   "simple": "Factor oculto que hace parecer que dos cosas se relacionan sin que sea así.",
   "tecnica": "Variable que influye en dos fenómenos y genera una asociación aparente entre ellos, sin relación causal directa.",
   "modulos": [
-   93
+   94
   ]
  },
  {
@@ -1310,8 +1311,8 @@
   "simple": "Tendencia a buscar solo datos que apoyan lo que ya se cree.",
   "tecnica": "Sesgo cognitivo consistente en privilegiar la información que confirma una hipótesis previa y descartar la contraria.",
   "modulos": [
-   93,
-   4
+   94,
+   5
   ]
  },
  {
@@ -1319,7 +1320,7 @@
   "simple": "Gráfico que distorsiona la realidad, por ejemplo con ejes recortados.",
   "tecnica": "Representación visual que induce a error por escalas manipuladas, omisiones o comparaciones inadecuadas.",
   "modulos": [
-   93
+   94
   ]
  },
  {
@@ -1327,7 +1328,7 @@
   "simple": "Resume datos con promedios, porcentajes y gráficos.",
   "tecnica": "Rama que organiza y resume datos mediante medidas como promedio y mediana y representaciones gráficas.",
   "modulos": [
-   93
+   94
   ]
  },
  {
@@ -1335,7 +1336,7 @@
   "simple": "Valor típico que resulta de sumar datos y dividir por la cantidad.",
   "tecnica": "Medida de tendencia central. Puede ser engañosa si hay valores extremos, por lo que se complementa con la mediana.",
   "modulos": [
-   93
+   94
   ],
   "confundir": "Promedio y mediana no son lo mismo."
  },
@@ -1344,7 +1345,7 @@
   "simple": "Valor que queda en el centro al ordenar los datos de menor a mayor.",
   "tecnica": "Medida de tendencia central que divide en dos mitades los datos ordenados y es menos sensible a valores extremos.",
   "modulos": [
-   93
+   94
   ]
  },
  {
@@ -1352,7 +1353,7 @@
   "simple": "Total del grupo que se quiere estudiar.",
   "tecnica": "Conjunto completo de elementos sobre el cual se desea concluir, del cual se toma una muestra.",
   "modulos": [
-   93
+   94
   ]
  },
  {
@@ -1360,8 +1361,8 @@
   "simple": "Opinión de un experto que usa estadística para aclarar un hecho en un juicio.",
   "tecnica": "Pericia que aplica métodos estadísticos para interpretar datos relevantes en un proceso. Debe someterse a contradicción.",
   "modulos": [
-   93,
-   75
+   94,
+   76
   ]
  },
  {
@@ -1369,7 +1370,7 @@
   "simple": "Información de tribunales que se publica para que cualquiera la analice.",
   "tecnica": "Datos de causas y resoluciones puestos a disposición pública con fines de transparencia y estudio, con resguardo de datos personales.",
   "modulos": [
-   93
+   94
   ]
  },
  {
@@ -1377,8 +1378,8 @@
   "simple": "Quitar datos que identifican a las personas de una base de datos.",
   "tecnica": "Tratamiento que impide identificar a las personas titulares de la información, necesario al publicar datos judiciales.",
   "modulos": [
-   93,
-   92
+   94,
+   93
   ]
  },
  {
@@ -1386,7 +1387,7 @@
   "simple": "Fuerza con que una prueba convence al juez de un hecho.",
   "tecnica": "Peso que el tribunal asigna a un medio de prueba, según el sistema de valoración aplicable al procedimiento.",
   "modulos": [
-   93
+   94
   ]
  }
 ]

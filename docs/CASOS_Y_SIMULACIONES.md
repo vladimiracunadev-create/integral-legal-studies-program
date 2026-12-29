@@ -3,9 +3,9 @@
 
 # 🎭 Casos y simulaciones
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -63,29 +63,29 @@ Los roles **rotan** entre participantes. Quien observa y evalúa también aprend
 
 | Tema | Módulos | Actuaciones que se simulan | Estado |
 |---|---|---|---|
-| Incumplimiento contractual | [módulo 19](../curriculum/modulos/modulo-19.md), [módulo 20](../curriculum/modulos/modulo-20.md) | Reunión con cliente, carta de requerimiento, negociación, conciliación | `planificado` |
-| Despido y desvinculación | [módulo 44](../curriculum/modulos/modulo-44.md), [módulo 46](../curriculum/modulos/modulo-46.md) | Entrevista, audiencia laboral, conciliación | `planificado` |
-| Relaciones laborales informales | [módulo 44](../curriculum/modulos/modulo-44.md), [módulo 46](../curriculum/modulos/modulo-46.md) | Entrevista, prueba testimonial, audiencia | `planificado` |
-| Contratos y convenios | [módulo 20](../curriculum/modulos/modulo-20.md), [módulo 48](../curriculum/modulos/modulo-48.md) | Negociación, revisión de cláusulas, firma | `planificado` |
-| Conflictos salariales | [módulo 44](../curriculum/modulos/modulo-44.md), [módulo 45](../curriculum/modulos/modulo-45.md) | Negociación individual y colectiva, audiencia | `planificado` |
-| Cotizaciones previsionales | [módulo 46](../curriculum/modulos/modulo-46.md), [módulo 87](../curriculum/modulos/modulo-87.md) | Reunión con cliente, cobranza, audiencia | `planificado` |
-| Conflictos empresariales | [módulo 47](../curriculum/modulos/modulo-47.md), [módulo 48](../curriculum/modulos/modulo-48.md) | Reunión de directorio, negociación, mediación | `planificado` |
-| Societarios | [módulo 47](../curriculum/modulos/modulo-47.md) | Junta de accionistas, acta, conflicto entre socios | `planificado` |
-| Insolvencia | [módulo 50](../curriculum/modulos/modulo-50.md) | Reunión de acreedores, propuesta de reorganización | `planificado` |
-| Propiedad intelectual | [módulo 62](../curriculum/modulos/modulo-62.md) | Negociación de licencias, audiencia, peritaje | `planificado` |
-| Protección de datos | [módulo 16](../curriculum/modulos/modulo-16.md), [módulo 80](../curriculum/modulos/modulo-80.md) | Reunión de cumplimiento, reclamo, respuesta a la autoridad | `planificado` |
-| Ciberseguridad | [módulo 42](../curriculum/modulos/modulo-42.md), [módulo 80](../curriculum/modulos/modulo-80.md) | Reunión de crisis, preservación de evidencia, informe | `planificado` |
-| Fraude empresarial | [módulo 41](../curriculum/modulos/modulo-41.md), [módulo 40](../curriculum/modulos/modulo-40.md) | Investigación interna, entrevistas, denuncia | `planificado` |
-| Responsabilidad civil | [módulo 21](../curriculum/modulos/modulo-21.md) | Negociación, audiencia, peritaje | `planificado` |
-| Responsabilidad penal | [módulo 30](../curriculum/modulos/modulo-30.md), [módulo 33](../curriculum/modulos/modulo-33.md), [módulo 34](../curriculum/modulos/modulo-34.md) | Audiencia de control, juicio oral, interrogatorios | `planificado` |
-| Responsabilidad administrativa | [módulo 13](../curriculum/modulos/modulo-13.md), [módulo 14](../curriculum/modulos/modulo-14.md) | Descargos, audiencia ante la autoridad, reclamación | `planificado` |
-| Conflictos familiares | [módulo 23](../curriculum/modulos/modulo-23.md), [módulo 24](../curriculum/modulos/modulo-24.md) | Mediación, audiencia de familia, entrevista | `planificado` |
-| Conflictos ambientales | [módulo 57](../curriculum/modulos/modulo-57.md) | Participación, audiencia pública, reclamación | `planificado` |
-| Contratación pública | [módulo 15](../curriculum/modulos/modulo-15.md) | Reunión con la entidad, impugnación, descargos | `planificado` |
-| Litigios tecnológicos | [módulo 63](../curriculum/modulos/modulo-63.md), [módulo 80](../curriculum/modulos/modulo-80.md) | Negociación, medidas urgentes, prueba digital | `planificado` |
-| Inteligencia artificial | [módulo 80](../curriculum/modulos/modulo-80.md), [módulo 77](../curriculum/modulos/modulo-77.md) | Reunión de gobierno de datos, revisión de sesgos, responsabilidad | `planificado` |
-| Comercio internacional | [módulo 71](../curriculum/modulos/modulo-71.md), [módulo 69](../curriculum/modulos/modulo-69.md) | Negociación, arbitraje, cooperación judicial | `planificado` |
-| Derechos humanos | [módulo 66](../curriculum/modulos/modulo-66.md), [módulo 67](../curriculum/modulos/modulo-67.md) | Presentación ante un sistema de protección, audiencia | `planificado` |
+| Incumplimiento contractual | [módulo 20](../curriculum/modulos/modulo-20.md), [módulo 21](../curriculum/modulos/modulo-21.md) | Reunión con cliente, carta de requerimiento, negociación, conciliación | `planificado` |
+| Despido y desvinculación | [módulo 45](../curriculum/modulos/modulo-45.md), [módulo 47](../curriculum/modulos/modulo-47.md) | Entrevista, audiencia laboral, conciliación | `planificado` |
+| Relaciones laborales informales | [módulo 45](../curriculum/modulos/modulo-45.md), [módulo 47](../curriculum/modulos/modulo-47.md) | Entrevista, prueba testimonial, audiencia | `planificado` |
+| Contratos y convenios | [módulo 21](../curriculum/modulos/modulo-21.md), [módulo 49](../curriculum/modulos/modulo-49.md) | Negociación, revisión de cláusulas, firma | `planificado` |
+| Conflictos salariales | [módulo 45](../curriculum/modulos/modulo-45.md), [módulo 46](../curriculum/modulos/modulo-46.md) | Negociación individual y colectiva, audiencia | `planificado` |
+| Cotizaciones previsionales | [módulo 47](../curriculum/modulos/modulo-47.md), [módulo 88](../curriculum/modulos/modulo-88.md) | Reunión con cliente, cobranza, audiencia | `planificado` |
+| Conflictos empresariales | [módulo 48](../curriculum/modulos/modulo-48.md), [módulo 49](../curriculum/modulos/modulo-49.md) | Reunión de directorio, negociación, mediación | `planificado` |
+| Societarios | [módulo 48](../curriculum/modulos/modulo-48.md) | Junta de accionistas, acta, conflicto entre socios | `planificado` |
+| Insolvencia | [módulo 51](../curriculum/modulos/modulo-51.md) | Reunión de acreedores, propuesta de reorganización | `planificado` |
+| Propiedad intelectual | [módulo 63](../curriculum/modulos/modulo-63.md) | Negociación de licencias, audiencia, peritaje | `planificado` |
+| Protección de datos | [módulo 17](../curriculum/modulos/modulo-17.md), [módulo 81](../curriculum/modulos/modulo-81.md) | Reunión de cumplimiento, reclamo, respuesta a la autoridad | `planificado` |
+| Ciberseguridad | [módulo 43](../curriculum/modulos/modulo-43.md), [módulo 81](../curriculum/modulos/modulo-81.md) | Reunión de crisis, preservación de evidencia, informe | `planificado` |
+| Fraude empresarial | [módulo 42](../curriculum/modulos/modulo-42.md), [módulo 41](../curriculum/modulos/modulo-41.md) | Investigación interna, entrevistas, denuncia | `planificado` |
+| Responsabilidad civil | [módulo 22](../curriculum/modulos/modulo-22.md) | Negociación, audiencia, peritaje | `planificado` |
+| Responsabilidad penal | [módulo 31](../curriculum/modulos/modulo-31.md), [módulo 34](../curriculum/modulos/modulo-34.md), [módulo 35](../curriculum/modulos/modulo-35.md) | Audiencia de control, juicio oral, interrogatorios | `planificado` |
+| Responsabilidad administrativa | [módulo 14](../curriculum/modulos/modulo-14.md), [módulo 15](../curriculum/modulos/modulo-15.md) | Descargos, audiencia ante la autoridad, reclamación | `planificado` |
+| Conflictos familiares | [módulo 24](../curriculum/modulos/modulo-24.md), [módulo 25](../curriculum/modulos/modulo-25.md) | Mediación, audiencia de familia, entrevista | `planificado` |
+| Conflictos ambientales | [módulo 58](../curriculum/modulos/modulo-58.md) | Participación, audiencia pública, reclamación | `planificado` |
+| Contratación pública | [módulo 16](../curriculum/modulos/modulo-16.md) | Reunión con la entidad, impugnación, descargos | `planificado` |
+| Litigios tecnológicos | [módulo 64](../curriculum/modulos/modulo-64.md), [módulo 81](../curriculum/modulos/modulo-81.md) | Negociación, medidas urgentes, prueba digital | `planificado` |
+| Inteligencia artificial | [módulo 81](../curriculum/modulos/modulo-81.md), [módulo 78](../curriculum/modulos/modulo-78.md) | Reunión de gobierno de datos, revisión de sesgos, responsabilidad | `planificado` |
+| Comercio internacional | [módulo 72](../curriculum/modulos/modulo-72.md), [módulo 70](../curriculum/modulos/modulo-70.md) | Negociación, arbitraje, cooperación judicial | `planificado` |
+| Derechos humanos | [módulo 67](../curriculum/modulos/modulo-67.md), [módulo 68](../curriculum/modulos/modulo-68.md) | Presentación ante un sistema de protección, audiencia | `planificado` |
 
 ## Contenido obligatorio de cada caso
 
@@ -127,7 +127,7 @@ Se complementa con la [rúbrica del programa](../assessments/RUBRICA.md). Cada c
 | Practicar preguntas de ejemplo no relacionadas con los hechos | Ensayar respuestas guionizadas sobre los hechos |
 | Orientarle sobre su deber de veracidad | Ofrecer ventajas por declarar de cierta forma |
 
-Fabricar una declaración o presentar prueba falsa es una falta ética grave y puede constituir delito; la norma aplicable debe consultarse en fuente oficial, no se cita de memoria ([ética](ETICA.md), [módulo 77](../curriculum/modulos/modulo-77.md), [módulo 75](../curriculum/modulos/modulo-75.md)). En el laboratorio, el evaluador observa explícitamente esta frontera y la incluye en la retroalimentación.
+Fabricar una declaración o presentar prueba falsa es una falta ética grave y puede constituir delito; la norma aplicable debe consultarse en fuente oficial, no se cita de memoria ([ética](ETICA.md), [módulo 78](../curriculum/modulos/modulo-78.md), [módulo 76](../curriculum/modulos/modulo-76.md)). En el laboratorio, el evaluador observa explícitamente esta frontera y la incluye en la retroalimentación.
 
 <!-- pie:inicio -->
 ---

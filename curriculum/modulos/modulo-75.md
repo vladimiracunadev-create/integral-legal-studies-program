@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 75 · Teoría y estrategia de la prueba
+# Módulo 75 · Oratoria, alegatos e interrogatorios
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,179 +16,164 @@
 
 ![Módulo 75](../../assets/modulos/modulo-75.svg)
 
-**Bloque H · Práctica profesional** · 28 clases (25 de contenido y 3 de cierre) · Clases 75-01–75-28 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 23 clases (20 de contenido y 3 de cierre) · Clases 75-01–75-23 · Jurisdicción principal: Chile
 
 [← Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 76 →](modulo-76.md)
 
 ## 🎯 Objetivo
 
-comprender cómo se acredita un hecho y diseñar la estrategia probatoria de un caso.
+desarrollar la expresión oral jurídica para alegar, interrogar y persuadir ante un tribunal.
 
 ## 📖 De qué trata
 
-Estudia cómo se demuestra un hecho ante un tribunal: qué se prueba, quién debe probar, cómo se valora la prueba y qué tipos hay. Incluye prueba ilícita, cadena de custodia, prueba electrónica, sesgos y estrategias probatorias.
+Enseña a hablar en el ámbito jurídico: voz y presencia, preparación de una audiencia, alegatos de apertura y clausura, interrogatorios de testigos y peritos, objeciones, negociación y audiencias a distancia. Incluye talleres con retroalimentación.
 
-Este módulo explica qué es la prueba, para qué sirve y cómo se maneja bien. Empieza por el concepto y la función de la prueba, el objeto de la prueba y los hechos controvertidos, la carga de la prueba y su distribución. Luego explica cómo valoran los jueces: prueba legal, libre y sana crítica, y qué estándares de prueba se exigen en materia civil y penal.
+Este módulo enseña a hablar en una audiencia: cómo preparar la presentación, cómo usar la voz y el cuerpo, y cómo hacer preguntas a testigos y peritos sin perder el control del relato. Parte por los fundamentos de la oratoria forense y por la preparación de la audiencia a partir de una teoría del caso oral, y sigue con el alegato de apertura y el de clausura.
 
-Se recorren los medios de prueba uno a uno: presunciones e indicios, documentos públicos y privados, testigos y psicología del testimonio, confesión y declaración de parte, peritos y valoración de informes técnicos, inspección personal del tribunal y otros medios. Aparecen luego los límites: prueba ilícita y su exclusión, cadena de custodia, prueba electrónica y su incorporación. Una parte del módulo entra en el terreno del razonamiento: sesgos cognitivos, errores de valoración y construcción de una estrategia probatoria desde la teoría del caso.
+La parte técnica se ocupa del interrogatorio: el examen directo, el contraexamen y sus técnicas de confrontación, las objeciones y el interrogatorio de peritos. A eso se suman los alegatos ante tribunales superiores, la intervención en audiencias telemáticas, la negociación con la contraparte y la mediación comunitaria. Hay clases sobre la deposición (institución del sistema estadounidense, vista con fines comparados), preparación legítima de testigos y de peritos, uso de ayudas visuales y exhibición de prueba, talleres de interrogatorio con retroalimentación y ensayos de alegatos.
 
-La parte práctica incluye consulta con peritos, revisión crítica de informes, declaraciones escritas, exhibición de documentos, preservación de evidencia, impugnación de pruebas, gestión de evidencia física y electrónica, líneas de tiempo, mapas de actores, careos y reconstitución de hechos. El resultado es un modo ordenado de pensar un caso a partir de lo que se puede probar.
+Una clase especial trata el lenguaje claro oral: cómo explicar una actuación a una víctima, a un imputado o a un testigo sin jerga. El resultado esperado es una persona capaz de preparar una intervención oral breve y un alegato estructurado, conducir un examen con preguntas bien formuladas y reaccionar con calma ante una objeción, siempre dentro de los límites éticos de la profesión.
 
 ![Recorrido de las clases del módulo 75](../../assets/modulos/modulo-75-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo sigue a la oratoria porque lo que se dice en audiencia se apoya en la prueba. Viene antes de la ética, la gestión y las clínicas, que usan la prueba como material de trabajo. Es una pieza central del bloque de práctica profesional.
+Este módulo sigue a la escritura jurídica: lo que allí se aprende por escrito, aquí se lleva a la voz. Un buen alegato tiene la misma estructura que un buen escrito, pero con otro ritmo, otro cuidado del tiempo y otra relación con el público.
 
-Da por sabidas las nociones de proceso civil y penal, de derechos fundamentales y de debido proceso. Retoma, en clave práctica, lo visto sobre prueba en los módulos procesales y en el de derecho penal. No exige conocimientos científicos; el módulo explica qué debe preguntar un abogado a un perito.
+Da por sabidas las nociones de proceso, prueba testimonial y teoría del caso, que se tratan en los módulos procesales. No exige haber hablado antes en público; el módulo parte de lo básico. Se conecta con el siguiente módulo, sobre teoría y estrategia de la prueba, porque el interrogatorio es la forma de producir y controlar prueba oral.
 
-Habilita el módulo de estadística y razonamiento cuantitativo, donde la prueba científica y las probabilidades se estudian con detalle, y el de LegalTech, donde se analiza la evidencia digital y los deepfakes. También sostiene el módulo de casos históricos y errores judiciales, que muestra qué ocurre cuando la prueba se maneja mal.
+Habilita los módulos de ética, que fijan los límites de la preparación de testigos, y los de clínica jurídica, donde se simulan audiencias completas. También prepara para el módulo final de persuasión y retórica, que profundiza el estudio del auditorio, la narrativa y la presencia bajo presión.
 
 ## 🧰 Antes de empezar
 
-Conviene recordar qué diferencia hay entre un hecho y una opinión, y entre un documento público y uno privado. No hace falta saber ciencia forense: el módulo enseña a leer un informe pericial con preguntas simples.
+Conviene haber visto cómo se desarrolla una audiencia en Chile, aunque sea en una grabación pública o en un ejercicio de simulación, y tener claro qué es un testigo, un perito y una objeción. No se necesita voz especial ni experiencia en teatro.
 
-Hábitos propios: ante cada caso, escribe tres listas, hechos que se alegan, hechos que se pueden probar y medios con que se probarán. Revisa siempre quién tiene la carga de probar cada hecho. Y desconfía de las certezas: busca qué evidencia contradice tu hipótesis.
+Hábitos propios: practicar en voz alta, grabar tus intervenciones y verlas con ojo crítico, medir el tiempo con reloj y escribir las preguntas de un examen antes de hacerlas. Nunca improvises una pregunta de contraexamen sin saber la respuesta probable.
 
-Si usas IA para ordenar una cronología, verifica cada fecha contra el documento original. La IA no es fuente de prueba. Todos los casos son FICTICIOS y sin datos personales.
+Advertencia ética: preparar a un testigo es explicarle el procedimiento y ayudarlo a recordar, no ponerle palabras en la boca. La clase sobre preparación legítima de testigos fija ese límite. Los casos usados en el módulo son FICTICIOS.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-75-01"></a>
-- **75-01 · Concepto y función de la prueba en el proceso** — Explica para qué sirve la prueba y cómo se relaciona con la decisión del juez.  
-  <sub>[← 74-23](modulo-74.md#clase-74-23) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-02 →](#clase-75-02)</sub>
+- **75-01 · Fundamentos de la oratoria forense** — Explica qué es la oratoria forense y qué la diferencia de un discurso común.  
+  <sub>[← 74-22](modulo-74.md#clase-74-22) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-02 →](#clase-75-02)</sub>
 <a id="clase-75-02"></a>
-- **75-02 · Objeto de la prueba y hechos controvertidos** — Enseña a distinguir los hechos que importan al caso de los que no, y los que están en discusión.  
+- **75-02 · Voz, lenguaje corporal y presencia en la audiencia** — Enseña a cuidar la voz, la postura y la mirada para transmitir seguridad y respeto.  
   <sub>[← 75-01](#clase-75-01) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-03 →](#clase-75-03)</sub>
 <a id="clase-75-03"></a>
-- **75-03 · Carga de la prueba y su distribución** — Explica quién debe probar cada hecho en un juicio y qué ocurre con el resultado si esa parte no logra hacerlo.  
+- **75-03 · Preparación de la audiencia y teoría del caso oral** — Muestra cómo se prepara una audiencia a partir de una historia coherente y una lista de objetivos.  
   <sub>[← 75-02](#clase-75-02) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-04 →](#clase-75-04)</sub>
 <a id="clase-75-04"></a>
-- **75-04 · Sistemas de valoración: prueba legal, libre y sana crítica** — Compara los modos de valorar la prueba y qué libertad tiene el juez en cada uno.  
+- **75-04 · Técnica del alegato de apertura** — Enseña cómo abrir un juicio presentando la historia, qué prometer y qué evitar.  
   <sub>[← 75-03](#clase-75-03) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-05 →](#clase-75-05)</sub>
 <a id="clase-75-05"></a>
-- **75-05 · Estándares de prueba en materia civil y penal** — Explica cuánta certeza se necesita para decidir en distintas materias.  
+- **75-05 · Examen directo del testigo** — Explica cómo hacer preguntas abiertas y claras para que el testigo cuente su relato.  
   <sub>[← 75-04](#clase-75-04) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-06 →](#clase-75-06)</sub>
 <a id="clase-75-06"></a>
-- **75-06 · Presunciones, indicios y prueba indirecta** — Presenta cómo se razona a partir de hechos conocidos para concluir otros no probados directamente.  
+- **75-06 · Contraexamen y técnicas de confrontación** — Presenta cómo cuestionar un testimonio de forma respetuosa y eficaz, sin acosar al testigo.  
   <sub>[← 75-05](#clase-75-05) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-07 →](#clase-75-07)</sub>
 <a id="clase-75-07"></a>
-- **75-07 · Prueba documental e instrumentos públicos y privados** — Explica el valor de los documentos y qué diferencia hay entre los públicos y los privados.  
+- **75-07 · Objeciones durante el interrogatorio** — Explica qué son las objeciones, cuándo proceden y cómo se formulan con brevedad.  
   <sub>[← 75-06](#clase-75-06) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-08 →](#clase-75-08)</sub>
 <a id="clase-75-08"></a>
-- **75-08 · Prueba testimonial y psicología del testimonio** — Presenta cómo se prueba con testigos y qué dicen los estudios sobre la memoria y su fiabilidad.  
+- **75-08 · Interrogatorio de peritos y contraexamen pericial** — Enseña cómo preguntar a un perito y cómo cuestionar su informe de manera técnica.  
   <sub>[← 75-07](#clase-75-07) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-09 →](#clase-75-09)</sub>
 <a id="clase-75-09"></a>
-- **75-09 · Confesión y declaración de parte** — Explica el valor de las declaraciones de las partes y sus límites.  
+- **75-09 · Técnica del alegato de clausura** — Explica cómo cerrar el juicio resumiendo la prueba y vinculándola con la norma.  
   <sub>[← 75-08](#clase-75-08) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-10 →](#clase-75-10)</sub>
 <a id="clase-75-10"></a>
-- **75-10 · Prueba pericial y valoración de informes técnicos** — Enseña qué es un informe pericial y cómo se evalúa su calidad y su método.  
+- **75-10 · Alegatos ante tribunales superiores y vista de la causa** — Enseña cómo se alega ante una corte y cómo se prepara un alegato breve y preciso.  
   <sub>[← 75-09](#clase-75-09) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-11 →](#clase-75-11)</sub>
 <a id="clase-75-11"></a>
-- **75-11 · Inspección personal del tribunal y otros medios** — Describe cuándo el tribunal puede observar directamente y otros medios de prueba.  
+- **75-11 · Negociación y conversación con la contraparte** — Presenta cómo conversar y negociar con la contraparte de forma honesta y eficaz.  
   <sub>[← 75-10](#clase-75-10) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-12 →](#clase-75-12)</sub>
 <a id="clase-75-12"></a>
-- **75-12 · Prueba ilícita y exclusión de prueba** — Explica cuándo una prueba obtenida con infracción de derechos puede excluirse y por qué.  
+- **75-12 · Mediación comunitaria y facilitación de conflictos vecinales** — Describe cómo facilitar el diálogo en conflictos entre vecinos sin imponer soluciones.  
   <sub>[← 75-11](#clase-75-11) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-13 →](#clase-75-13)</sub>
 <a id="clase-75-13"></a>
-- **75-13 · Cadena de custodia y conservación de la evidencia** — Enseña cómo se documenta el recorrido de una evidencia para asegurar su integridad.  
+- **75-13 · Intervención en audiencias telemáticas** — Enseña buenas prácticas en audiencias por videoconferencia, desde la conexión hasta la presentación de documentos.  
   <sub>[← 75-12](#clase-75-12) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-14 →](#clase-75-14)</sub>
 <a id="clase-75-14"></a>
-- **75-14 · Prueba electrónica y su incorporación al proceso** — Explica cómo se presentan correos, mensajes y otros datos digitales y qué problemas de autenticidad pueden surgir.  
+- **75-14 · Deposición en la práctica: preparación del deponente y defensa de la deposición** — Describe, con fines comparados, cómo se prepara a una persona para declarar en una deposición (institución del sistema estadounidense, no chilena) y cómo se la defiende en esa instancia.  
   <sub>[← 75-13](#clase-75-13) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-15 →](#clase-75-15)</sub>
 <a id="clase-75-15"></a>
-- **75-15 · Sesgos cognitivos y errores en la valoración de la prueba** — Presenta los errores de pensamiento que afectan a quien valora la prueba y cómo reducirlos.  
+- **75-15 · Preparación legítima de testigos y límites frente a la inducción o fabricación de declaraciones** — Explica qué es legítimo al preparar un testigo y qué sería inducir o fabricar una declaración.  
   <sub>[← 75-14](#clase-75-14) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-16 →](#clase-75-16)</sub>
 <a id="clase-75-16"></a>
-- **75-16 · Diseño de una estrategia probatoria a partir de la teoría del caso** — Enseña a seleccionar las pruebas según la historia que se quiere demostrar.  
+- **75-16 · Preparación de peritos: informe, exposición y contraexamen** — Enseña cómo preparar a un perito para exponer su informe y responder preguntas desafiantes.  
   <sub>[← 75-15](#clase-75-15) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-17 →](#clase-75-17)</sub>
 <a id="clase-75-17"></a>
-- **75-17 · Consulta con peritos: selección, encargo, comunicaciones y límites** — Describe cómo elegir y encargar el trabajo a un perito y qué comunicaciones son adecuadas.  
+- **75-17 · Taller de interrogatorio directo y contrainterrogatorio con retroalimentación** — Propone ejercicios guiados de preguntas a un testigo, con retroalimentación sobre qué mejorar.  
   <sub>[← 75-16](#clase-75-16) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-18 →](#clase-75-18)</sub>
 <a id="clase-75-18"></a>
-- **75-18 · Revisión crítica de informes periciales y de evidencia forense** — Enseña a leer críticamente un informe pericial y a detectar sus debilidades.  
+- **75-18 · Ensayo de alegatos de apertura y de clausura con retroalimentación** — Propone ensayos de alegatos con observación de claridad, estructura y tiempo.  
   <sub>[← 75-17](#clase-75-17) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-19 →](#clase-75-19)</sub>
 <a id="clase-75-19"></a>
-- **75-19 · Declaraciones juradas y declaraciones escritas como material probatorio** — Explica cuándo y cómo se usan declaraciones escritas o juradas como prueba y cuáles son sus límites.  
+- **75-19 · Ayudas visuales y exhibición de prueba en la audiencia: preparación, uso y objeciones** — Enseña a usar imágenes, planos y documentos en la audiencia y cómo se incorporan y se objetan.  
   <sub>[← 75-18](#clase-75-18) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-20 →](#clase-75-20)</sub>
 <a id="clase-75-20"></a>
-- **75-20 · Exhibición de documentos, oficios y citación de terceros en el proceso chileno** — Presenta cómo se pide a la otra parte o a terceros que entreguen documentos o información en un juicio chileno.  
+- **75-20 · Lenguaje claro oral en la audiencia: explicar actuaciones a víctimas, testigos e imputados sin formación jurídica** — Enseña cómo explicar actuaciones a personas sin formación jurídica con palabras sencillas y trato respetuoso.  
   <sub>[← 75-19](#clase-75-19) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-21 →](#clase-75-21)</sub>
 <a id="clase-75-21"></a>
-- **75-21 · Preservación de evidencia y deber de conservación en litigios** — Explica si existe en Chile un deber de conservar información cuando se prevé un litigio (PENDIENTE DE VERIFICAR en la fuente oficial) y lo contrasta con el legal hold del sistema estadounidense visto en derecho comparado.  
+- **75-21 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 75-20](#clase-75-20) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-22 →](#clase-75-22)</sub>
 <a id="clase-75-22"></a>
-- **75-22 · Impugnación de pruebas: tacha de testigos, objeción de documentos y desacreditación pericial** — Enseña cómo cuestionar la credibilidad de un testigo, un documento o un perito dentro de las reglas.  
+- **75-22 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 75-21](#clase-75-21) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-23 →](#clase-75-23)</sub>
 <a id="clase-75-23"></a>
-- **75-23 · Gestión de evidencia física y electrónica durante el caso: inventario, registro y trazabilidad** — Describe cómo se inventaría, registra y protege la evidencia, incluida la digital, durante el caso.  
-  <sub>[← 75-22](#clase-75-22) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-24 →](#clase-75-24)</sub>
-<a id="clase-75-24"></a>
-- **75-24 · Líneas de tiempo y mapas de actores en la preparación del caso** — Enseña a ordenar los hechos en el tiempo y a mapear a las personas que intervienen para preparar el caso.  
-  <sub>[← 75-23](#clase-75-23) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-25 →](#clase-75-25)</sub>
-<a id="clase-75-25"></a>
-- **75-25 · Careo, reconstitución de hechos y diligencias de contrastación de versiones** — Explica cómo se contrastan versiones distintas mediante careos y reconstrucciones y cuáles son sus límites.  
-  <sub>[← 75-24](#clase-75-24) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-26 →](#clase-75-26)</sub>
-<a id="clase-75-26"></a>
-- **75-26 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 75-25](#clase-75-25) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-27 →](#clase-75-27)</sub>
-<a id="clase-75-27"></a>
-- **75-27 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 75-26](#clase-75-26) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [75-28 →](#clase-75-28)</sub>
-<a id="clase-75-28"></a>
-- **75-28 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 75-27](#clase-75-27) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [76-01 →](modulo-76.md#clase-76-01)</sub>
+- **75-23 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 75-22](#clase-75-22) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [76-01 →](modulo-76.md#clase-76-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Carga de la prueba
+### Teoría del caso oral
 
-Quien afirma un hecho debe probarlo, salvo reglas especiales. Es como en un partido: quien quiere anotar debe mover el balón; el otro equipo no tiene que demostrar que no lo hizo.
+Es el relato breve y coherente que sostiene tu posición, expresado de modo que un juez lo recuerde. Es la columna vertebral de todo el alegato.
 
-### Sana crítica
+### Examen directo
 
-El juez valora la prueba con lógica, experiencia y conocimientos científicos, explicando por qué. Se opone a la prueba legal tasada, donde la ley fija el valor.
+Se interroga al propio testigo con preguntas abiertas para que cuente su historia. Ejemplo FICTICIO: '¿Qué hizo usted esa mañana?' en lugar de 'Usted salió a las ocho, ¿cierto?'.
 
-### Estándar de prueba
+### Contraexamen
 
-Es el grado de convicción exigido: no es lo mismo en un juicio civil que en uno penal. Ejemplo FICTICIO: para condenar penalmente se exige más certeza que para fijar una indemnización civil.
+Se interroga al testigo de la contraparte con preguntas cerradas y breves para controlar la respuesta y mostrar contradicciones. Requiere preparación, no improvisación.
 
-### Cadena de custodia
+### Objeción
 
-Es el registro de quién tuvo una evidencia y qué hizo con ella, desde que se halla hasta el juicio. Si se rompe, se duda de su autenticidad.
+Es la intervención para impedir una pregunta o una respuesta indebida, por ejemplo sugerente o impertinente. Se hace de modo breve y fundado.
 
-### Prueba ilícita
+### Lenguaje claro oral
 
-Es la obtenida con violación de derechos fundamentales; puede ser excluida del proceso. Protege las garantías y la confianza en el sistema.
+Es explicar lo que ocurre en la audiencia sin jerga. Una persona que no entiende no puede ejercer sus derechos.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Confundir los hechos con las conclusiones. | Se separa lo que ocurrió de lo que se infiere; cada inferencia necesita fundamento. |
-| Creer que más prueba siempre es mejor. | La prueba debe ser pertinente y útil; acumular medios débiles resta fuerza. |
-| Aceptar un informe pericial sin revisarlo. | Se evalúan método, supuestos, límites de error y formación del perito. |
-| Pensar que un testigo seguro es un testigo veraz. | La confianza no garantiza exactitud; la psicología del testimonio explica los fallos de memoria. |
-| Descuidar la preservación de evidencia digital. | Los datos electrónicos se alteran con facilidad; se preservan con procedimientos y registro. |
-| Dejar la estrategia probatoria para el final. | Se diseña desde la teoría del caso, antes de que los plazos aprieten. |
+| Leer el alegato en vez de exponerlo. | Se prepara un guion con ideas ordenadas y se practica hasta poder mirar al tribunal. |
+| Hacer preguntas largas y con varias ideas. | Una pregunta, una idea; así la respuesta es clara y el registro también. |
+| Pelear con el testigo en el contraexamen. | Se controla con preguntas cerradas y se deja la confrontación para el alegato de cierre. |
+| Objetar por reflejo. | Se objeta cuando hay fundamento y relevancia, no para interrumpir. |
+| Ensayar con un testigo hasta darle las respuestas. | La preparación legítima respeta la verdad y la libertad del testigo. |
+| Olvidar la cámara en una audiencia telemática. | Se cuida el encuadre, el sonido y el orden de los documentos, y se prueba la plataforma antes. |
 
 ## ✅ Al terminar podrás
 
-- identificarás los hechos que hay que probar y quién debe probarlos
-- distinguirás los sistemas de valoración de la prueba
-- explicarás el estándar de prueba civil y penal
-- evaluarás un medio de prueba (documento, testigo, peritaje) con criterios claros
-- reconocerás la prueba ilícita y la importancia de la cadena de custodia
-- identificarás sesgos que distorsionan la valoración
-- diseñarás una estrategia probatoria con línea de tiempo y mapa de actores
+- prepararás una audiencia con una teoría del caso oral
+- construirás un alegato de apertura y uno de clausura
+- conducirás un examen directo con preguntas abiertas
+- aplicarás técnicas básicas de contraexamen
+- formularás objeciones fundadas y responderás a las que te hagan
+- prepararás a un testigo o perito dentro de los límites éticos
+- explicarás una actuación judicial en lenguaje claro a una persona sin formación jurídica
 
 ## 📚 Cómo estudiar el módulo
 
-Haz el módulo con un caso FICTICIO único que vas completando. En la primera parte define hechos y carga de la prueba; en la segunda elige los medios; en la tercera revisa límites (ilicitud, custodia, electrónica); en la cuarta, estrategia y gestión.
+Avanza en tres fases. Primera: voz, presencia y teoría del caso. Segunda: interrogatorios (directo, contraexamen, peritos, objeciones). Tercera: alegatos, audiencias telemáticas, negociación y lenguaje claro.
 
-Construye una línea de tiempo con fuentes y un mapa de actores con vínculos. En el laboratorio adversarial detecta en una respuesta de IA afirmaciones sobre hechos sin respaldo. La evaluación aplicada exige un plan probatorio con medios, impugnaciones previstas y riesgos. Al cierre, lista los conceptos que debas verificar por vigencia.
+En cada fase, graba un ejercicio de cinco minutos y evalúalo con una pauta de tres preguntas: ¿se entiende?, ¿tiene orden?, ¿respeta el tiempo? En los talleres de interrogatorio pide retroalimentación a un compañero. En el laboratorio adversarial revisa el guion de un alegato generado por IA y busca afirmaciones sin sustento. La evaluación aplicada pide ejecutar un examen y un contraexamen sobre un caso FICTICIO. Repite el ejercicio hasta poder hacerlo sin leer.
 
 ## 🏛️ Fuentes del módulo
 
@@ -196,11 +181,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Poder Judicial](https://www.pjud.cl) | Normas de funcionamiento y jurisprudencia |
-| [Ministerio Público](https://www.fiscaliadechile.cl) | Cadena de custodia y prueba en la investigación |
-| [Servicio Médico Legal](https://www.sml.gob.cl) | Peritajes médicos y forenses |
-| [Defensoría Penal Pública](https://www.dpp.cl) | Defensa y prueba en el proceso penal |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de las reglas de prueba |
+| [Poder Judicial](https://www.pjud.cl) | Audiencias, normas de funcionamiento y salas |
+| [Defensoría Penal Pública](https://www.dpp.cl) | Práctica de la defensa penal y litigación |
+| [Ministerio Público](https://www.fiscaliadechile.cl) | Práctica de la acusación y organización de fiscalías |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de las reglas procesales |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Mediación y acceso a la justicia |
 
 ## 🔗 Dónde encaja
 
@@ -208,8 +193,7 @@ Este módulo pertenece al [bloque H](../bloques/H/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 26 · Procesal civil: teoría general y juicio ordinario](modulo-26.md)
-- [Módulo 33 · Proceso penal: etapas y garantías](modulo-33.md)
+- [Módulo 74 · Escritura jurídica y técnica legislativa](modulo-74.md)
 
 ## 📚 Clases
 
@@ -217,96 +201,73 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 75-01 | Concepto y función de la prueba en el proceso | contenido | planificada |
-| 75-02 | Objeto de la prueba y hechos controvertidos | contenido | planificada |
-| 75-03 | Carga de la prueba y su distribución | contenido | planificada |
-| 75-04 | Sistemas de valoración: prueba legal, libre y sana crítica | contenido | planificada |
-| 75-05 | Estándares de prueba en materia civil y penal | contenido | planificada |
-| 75-06 | Presunciones, indicios y prueba indirecta | contenido | planificada |
-| 75-07 | Prueba documental e instrumentos públicos y privados | contenido | planificada |
-| 75-08 | Prueba testimonial y psicología del testimonio | contenido | planificada |
-| 75-09 | Confesión y declaración de parte | contenido | planificada |
-| 75-10 | Prueba pericial y valoración de informes técnicos | contenido | planificada |
-| 75-11 | Inspección personal del tribunal y otros medios | contenido | planificada |
-| 75-12 | Prueba ilícita y exclusión de prueba | contenido | planificada |
-| 75-13 | Cadena de custodia y conservación de la evidencia | contenido | planificada |
-| 75-14 | Prueba electrónica y su incorporación al proceso | contenido | planificada |
-| 75-15 | Sesgos cognitivos y errores en la valoración de la prueba | contenido | planificada |
-| 75-16 | Diseño de una estrategia probatoria a partir de la teoría del caso | contenido | planificada |
-| 75-17 | Consulta con peritos: selección, encargo, comunicaciones y límites | contenido | planificada |
-| 75-18 | Revisión crítica de informes periciales y de evidencia forense | contenido | planificada |
-| 75-19 | Declaraciones juradas y declaraciones escritas como material probatorio | contenido | planificada |
-| 75-20 | Exhibición de documentos, oficios y citación de terceros en el proceso chileno | contenido | planificada |
-| 75-21 | Preservación de evidencia y deber de conservación en litigios | contenido | planificada |
-| 75-22 | Impugnación de pruebas: tacha de testigos, objeción de documentos y desacreditación pericial | contenido | planificada |
-| 75-23 | Gestión de evidencia física y electrónica durante el caso: inventario, registro y trazabilidad | contenido | planificada |
-| 75-24 | Líneas de tiempo y mapas de actores en la preparación del caso | contenido | planificada |
-| 75-25 | Careo, reconstitución de hechos y diligencias de contrastación de versiones | contenido | planificada |
-| 75-26 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 75-27 | Evaluación aplicada | cierre | planificada |
-| 75-28 | Integración y control de vigencia | cierre | planificada |
+| 75-01 | Fundamentos de la oratoria forense | contenido | planificada |
+| 75-02 | Voz, lenguaje corporal y presencia en la audiencia | contenido | planificada |
+| 75-03 | Preparación de la audiencia y teoría del caso oral | contenido | planificada |
+| 75-04 | Técnica del alegato de apertura | contenido | planificada |
+| 75-05 | Examen directo del testigo | contenido | planificada |
+| 75-06 | Contraexamen y técnicas de confrontación | contenido | planificada |
+| 75-07 | Objeciones durante el interrogatorio | contenido | planificada |
+| 75-08 | Interrogatorio de peritos y contraexamen pericial | contenido | planificada |
+| 75-09 | Técnica del alegato de clausura | contenido | planificada |
+| 75-10 | Alegatos ante tribunales superiores y vista de la causa | contenido | planificada |
+| 75-11 | Negociación y conversación con la contraparte | contenido | planificada |
+| 75-12 | Mediación comunitaria y facilitación de conflictos vecinales | contenido | planificada |
+| 75-13 | Intervención en audiencias telemáticas | contenido | planificada |
+| 75-14 | Deposición en la práctica: preparación del deponente y defensa de la deposición | contenido | planificada |
+| 75-15 | Preparación legítima de testigos y límites frente a la inducción o fabricación de declaraciones | contenido | planificada |
+| 75-16 | Preparación de peritos: informe, exposición y contraexamen | contenido | planificada |
+| 75-17 | Taller de interrogatorio directo y contrainterrogatorio con retroalimentación | contenido | planificada |
+| 75-18 | Ensayo de alegatos de apertura y de clausura con retroalimentación | contenido | planificada |
+| 75-19 | Ayudas visuales y exhibición de prueba en la audiencia: preparación, uso y objeciones | contenido | planificada |
+| 75-20 | Lenguaje claro oral en la audiencia: explicar actuaciones a víctimas, testigos e imputados sin formación jurídica | contenido | planificada |
+| 75-21 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 75-22 | Evaluación aplicada | cierre | planificada |
+| 75-23 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-41 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
+25 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
 
-- **[autenticación de la prueba](../../docs/glosarios/letra-a.md):** Demostrar que un objeto o documento es lo que se dice que es.
-- **[cadena de custodia](../../docs/glosarios/letra-c.md):** Es el registro de cada persona que tuvo una evidencia, para asegurar que no fue alterada desde que se encontró hasta el juicio.
-- **[carga de la prueba](../../docs/glosarios/letra-c.md):** Quién debe demostrar los hechos, y quien no lo logra puede perder el punto.
-- **[confesión judicial](../../docs/glosarios/letra-c.md):** Cuando una parte reconoce ante el tribunal un hecho que le perjudica.
-- **[conocimiento científicamente afianzado](../../docs/glosarios/letra-c.md):** Saber respaldado por la ciencia que el tribunal no puede contradecir al valorar la prueba.
-- **[contraperitaje](../../docs/glosarios/letra-c.md):** Segundo informe experto que revisa o rebate el primero.
-- **[convicción del juez](../../docs/glosarios/letra-c.md):** Seguridad que alcanza el juez, después de revisar la prueba, de que algo ocurrió o no.
-- **[corroboración](../../docs/glosarios/letra-c.md):** Apoyo que una prueba recibe de otra independiente.
+- **[alegato ante tribunal superior](../../docs/glosarios/letra-a.md):** Exposición oral de los abogados ante los jueces que revisan una resolución.
+- **[alegato de clausura](../../docs/glosarios/letra-a.md):** Discurso final del abogado, que resume por qué el tribunal debe darle la razón.
+- **[audiencia remota](../../docs/glosarios/letra-a.md):** Audiencia en que uno o más participantes intervienen por videoconferencia.
+- **[audiencia telemática](../../docs/glosarios/letra-a.md):** Audiencia realizada por videollamada, en que las personas participan desde distintos lugares.
+- **[ayudas visuales](../../docs/glosarios/letra-a.md):** Imágenes, esquemas o planos que se usan en una audiencia para explicar mejor lo que se dice.
+- **[contraexamen](../../docs/glosarios/letra-c.md):** Las preguntas que el abogado de la otra parte hace al testigo para ponerlo a prueba.
 - **[credibilidad del testigo](../../docs/glosarios/letra-c.md):** Qué tan confiable resulta lo que cuenta una persona que declara.
-- **[efecto de anclaje](../../docs/glosarios/letra-e.md):** La primera cifra escuchada arrastra las estimaciones posteriores.
-- **[embalaje de evidencia](../../docs/glosarios/letra-e.md):** Forma de guardar y sellar un rastro para que no se dañe ni se cambie.
-- **[estándar de prueba](../../docs/glosarios/letra-e.md):** Qué tan convencido debe estar el tribunal para dar por probado algo.
-- **[estrategia probatoria](../../docs/glosarios/letra-e.md):** Plan de qué pruebas presentar y cómo, para demostrar lo que la parte necesita probar.
 - **[examen de testigos](../../docs/glosarios/letra-e.md):** Preguntas que las partes hacen a quien declara en el juicio para que cuente lo que sabe.
-- **[fuente de prueba](../../docs/glosarios/letra-f.md):** La persona o cosa que ya contiene la información antes del juicio.
-- **[hecho controvertido](../../docs/glosarios/letra-h.md):** Hecho que las partes no están de acuerdo en si ocurrió o cómo ocurrió, y que por eso debe probarse.
-- **[hecho notorio](../../docs/glosarios/letra-h.md):** Hecho tan conocido que no requiere ser probado.
-- **[hecho pertinente](../../docs/glosarios/letra-h.md):** Hecho que tiene relación directa con lo que se discute en el juicio.
-- **[libre valoración de la prueba](../../docs/glosarios/letra-l.md):** El juez evalúa la prueba según su convicción, explicando sus razones.
-- **[máximas de la experiencia](../../docs/glosarios/letra-m.md):** Enseñanzas generales de la vida usadas para razonar sobre la prueba.
-- **[medio de prueba](../../docs/glosarios/letra-m.md):** Forma permitida por la ley de demostrar ante el tribunal que algo ocurrió, como un documento o un testigo.
-- **[metapericia](../../docs/glosarios/letra-m.md):** Informe que evalúa cómo se hizo otra pericia.
-- **[objeto de la prueba](../../docs/glosarios/letra-o.md):** Los hechos que hay que demostrar en un juicio.
-- **[ofrecimiento de prueba](../../docs/glosarios/letra-o.md):** Etapa en que las partes dicen qué pruebas quieren presentar en el juicio.
-- **[peritaje estadístico](../../docs/glosarios/letra-p.md):** Opinión de un experto que usa estadística para aclarar un hecho en un juicio.
-- **[perito de parte](../../docs/glosarios/letra-p.md):** Experto que una de las partes presenta para que informe.
-- **[presunción](../../docs/glosarios/letra-p.md):** Conclusión que se saca de un hecho conocido para dar por cierto otro hecho no probado directamente.
-- **[prueba de cargo](../../docs/glosarios/letra-p.md):** Prueba que apoya la acusación.
-- **[prueba de descargo](../../docs/glosarios/letra-p.md):** Prueba que favorece al acusado.
-- **[prueba directa](../../docs/glosarios/letra-p.md):** Prueba que muestra el hecho mismo, por ejemplo un testigo que lo vio.
-- **[prueba electrónica](../../docs/glosarios/letra-p.md):** Prueba que consiste en información digital, como correos, mensajes, fotos o registros informáticos.
-- **[prueba ilícita](../../docs/glosarios/letra-p.md):** Es una prueba conseguida violando derechos fundamentales, que no puede usarse en el juicio.
-- **[prueba indiciaria](../../docs/glosarios/letra-p.md):** Prueba que no muestra el hecho, sino otros hechos que permiten concluir que probablemente ocurrió.
-- **[prueba legal o tasada](../../docs/glosarios/letra-p.md):** Sistema donde la ley dice cuánto vale cada prueba, sin dejar que el juez lo decida a su criterio.
-- **[prueba pericial](../../docs/glosarios/letra-p.md):** Informe de una persona experta que explica al tribunal aspectos técnicos que el juez no domina.
-- **[reconocimiento de personas](../../docs/glosarios/letra-r.md):** Cuando un testigo señala a alguien como autor, por ejemplo en una rueda.
-- **[sana crítica](../../docs/glosarios/letra-s.md):** Es la forma en que los jueces valoran la prueba: usando la lógica, la experiencia y el conocimiento científico, y explicando por qué.
-- **[sesgo cognitivo](../../docs/glosarios/letra-s.md):** Error mental habitual que nos hace razonar o decidir con inclinaciones sin darnos cuenta.
-- **[sesgo contextual](../../docs/glosarios/letra-s.md):** Información del caso que influye en la opinión de un experto sin que lo note.
-- **[sesgo retrospectivo](../../docs/glosarios/letra-s.md):** Ver algo como previsible solo porque ya se sabe cómo terminó.
+- **[examen directo](../../docs/glosarios/letra-e.md):** Es el interrogatorio con que una parte pregunta a su propio testigo para que cuente lo que sabe.
+- **[facilitación de conflictos](../../docs/glosarios/letra-f.md):** Guiar una conversación difícil para que las personas se escuchen y avancen hacia acuerdos.
+- **[impugnación de credibilidad](../../docs/glosarios/letra-i.md):** Intento de mostrar que lo que dijo un testigo no es confiable, por ejemplo porque antes dijo otra cosa.
+- **[incomunicación del testigo](../../docs/glosarios/letra-i.md):** Impedir que un testigo hable con otros testigos o se entere de lo que pasa en la audiencia antes de declarar.
+- **[mediación comunitaria](../../docs/glosarios/letra-m.md):** Ayuda de un tercero neutral para que vecinos o grupos conversen y resuelvan un conflicto cotidiano.
+- **[narrativa del caso](../../docs/glosarios/letra-n.md):** Contar los hechos de un caso como una historia coherente y clara.
+- **[negociación basada en intereses](../../docs/glosarios/letra-n.md):** Negociar atendiendo a lo que cada parte realmente necesita, no solo a lo que pide.
+- **[negociación distributiva](../../docs/glosarios/letra-n.md):** Negociación donde lo que gana una parte lo pierde la otra, como discutir solo el precio.
+- **[negociación integrativa](../../docs/glosarios/letra-n.md):** Negociación que busca soluciones que beneficien a ambas partes, descubriendo qué le importa a cada una.
+- **[objeción](../../docs/glosarios/letra-o.md):** Reclamo que hace un abogado en pleno juicio para impedir una pregunta o prueba que considera indebida.
+- **[oratoria forense](../../docs/glosarios/letra-o.md):** Arte de hablar en juicios y audiencias de manera clara, ordenada y convincente.
+- **[posición e interés](../../docs/glosarios/letra-p.md):** La posición es lo que alguien exige; el interés es la necesidad o razón que hay detrás.
+- **[pregunta abierta](../../docs/glosarios/letra-p.md):** Pregunta que deja al testigo explicar con sus propias palabras, como «¿qué ocurrió luego?».
+- **[pregunta cerrada](../../docs/glosarios/letra-p.md):** Pregunta que se responde con pocas palabras, como sí, no o un dato exacto.
+- **[relación de la causa](../../docs/glosarios/letra-r.md):** Resumen oral o escrito del caso que hace un funcionario ante la Corte antes de los alegatos.
 - **[teoría del caso](../../docs/glosarios/letra-t.md):** Es la historia coherente que cada parte presenta en el juicio sobre qué pasó, apoyada en las pruebas y en la ley.
+- **[vista de la causa](../../docs/glosarios/letra-v.md):** Audiencia en que una Corte escucha a los abogados antes de resolver un recurso.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 75-26. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 75-27, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 75-21. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 75-22, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Litigación](../../rutas/litigacion.md)
-- [Fiscalía](../../rutas/fiscalia.md)
 - [Defensa penal](../../rutas/defensa-penal.md)
-- [Judicatura](../../rutas/judicatura.md)
-- [Criminalística y forense](../../rutas/criminalistica.md)
-- [Perito judicial](../../rutas/perito.md)
-- [Juez de policía local](../../rutas/juez-policia-local.md)
+- [Árbitro y mediador](../../rutas/arbitro-mediador.md)
+- [Abogado del Estado y defensa fiscal](../../rutas/abogado-del-estado.md)
+- [Derechos humanos y litigio de interés público](../../rutas/derechos-humanos.md)
 - [Comunicación y persuasión jurídica](../../rutas/comunicacion-persuasion.md)
 
 ## ✅ Antes de dar por estudiada una clase

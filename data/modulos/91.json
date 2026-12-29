@@ -1,85 +1,95 @@
 {
- "de_que_trata": "Este módulo enseña a pensar las normas con herramientas de la economía. No sustituye al Derecho, pero ayuda a responder una pregunta práctica: ¿qué conductas provocará esta regla y a qué costo? Parte por los fundamentos del análisis económico del Derecho y por los criterios de eficiencia, el óptimo de Pareto y el criterio de Kaldor-Hicks.\n\nSe estudian después los conceptos centrales: costos de transacción y teorema de Coase, incentivos, riesgo moral y selección adversa, externalidades y bienes públicos, y derechos de propiedad y su asignación. Se aplican al contrato y a la responsabilidad civil, y al delito y la disuasión. La parte final trata de herramientas de política pública: análisis costo-beneficio, evaluación de impacto regulatorio y mejora regulatoria, y diseño de políticas públicas y litigio estratégico.\n\nEl módulo termina con una clase sobre límites éticos y críticas, porque la eficiencia no es el único valor del Derecho. Se usan ejemplos FICTICIOS con números sencillos y ningún dato real. Quien lo estudia aprende a leer una norma con ojos de diseñador: qué problema quiere resolver, qué incentivos crea y qué efectos no previstos puede tener.",
- "por_que_aqui": "Este módulo viene después de pesca y recursos del mar, que ofrece buenos ejemplos de bienes comunes y de incentivos, y antes de sociología jurídica, con la que dialoga: una mira costos y beneficios, la otra mira prácticas sociales reales. Retoma los módulos de contratos, responsabilidad civil y derecho penal.\n\nDa por sabidos los conceptos básicos de contrato, responsabilidad y sanción. No exige saber economía; se explican los términos con ejemplos.\n\nHabilita el módulo de estadística y razonamiento cuantitativo, que da herramientas para medir efectos, y el de persuasión, donde los argumentos económicos se usan ante autoridades. También ayuda a entender el diseño de regulación en los sectores vistos en el bloque anterior.",
- "antes_de_empezar": "Se requiere solo aritmética básica. Los ejemplos usan cifras redondas para ver la lógica, no para predecir. Conviene tener curiosidad por preguntas como: ¿por qué se multa a quien contamina, y cuánto debe ser la multa para que no convenga contaminar?\n\nHábitos propios: ante cada norma, escribe el problema que resuelve, quién gana, quién pierde y qué cambia en los incentivos. Pregunta siempre qué evidencia hay de que la norma funciona; no basta que suene razonable.\n\nSi se mencionan normas o políticas chilenas reales, sus datos se verifican en la fuente oficial al desarrollar la clase. Este módulo no presenta cifras oficiales como hechos.",
+ "de_que_trata": "Este módulo explica las reglas sobre los recursos del mar y de los bosques. Parte por la Convención sobre el Derecho del Mar y sus zonas marítimas, y por el dominio y uso de los recursos hidrobiológicos. Presenta la autoridad pesquera y la Subsecretaría de Pesca y Acuicultura, y las formas de pesca: industrial, con cuotas y límites de captura, y artesanal, con áreas de manejo.\n\nSe estudian la acuicultura y las concesiones acuícolas, la fiscalización pesquera, las infracciones y los delitos, las concesiones marítimas y el borde costero, y los espacios costeros marinos de pueblos originarios. En la segunda parte se pasa a los bosques: el régimen forestal y el manejo del bosque nativo, y las áreas protegidas, la conservación y la biodiversidad marina. Cierra con la pesca ilegal y la cooperación internacional.\n\nEl módulo ordena una materia con muchos actores, desde pescadores artesanales hasta empresas salmoneras, comunidades y Estado. El objetivo es identificar quién tiene derecho a qué recurso, bajo qué título, con qué límites y ante qué autoridad se reclama. Se enseña con casos FICTICIOS y se remite a fuentes oficiales para cuotas, zonas y requisitos.",
+ "por_que_aqui": "Este módulo sigue al de defensa nacional, porque la autoridad marítima y el control del borde costero tienen vínculos con él, y retoma el derecho del mar visto en derecho internacional público. También se conecta con el módulo de pueblos indígenas, por los espacios costeros marinos de pueblos originarios.\n\nDa por sabidos los conceptos de propiedad, bienes nacionales y concesión administrativa, y las nociones de derecho ambiental. No exige conocimientos de biología marina.\n\nHabilita el módulo de emergencias y catástrofes, por temas de cambio climático y gestión del riesgo en el litoral, y el de análisis económico del Derecho, por los incentivos que generan las cuotas y las concesiones. Es un buen ejemplo de cómo un recurso común se administra con reglas.",
+ "antes_de_empezar": "Se necesita una idea de lo que es una concesión y de lo que son los bienes nacionales de uso público. Se explica cada término técnico, como cuota, área de manejo o concesión acuícola, con un ejemplo FICTICIO.\n\nHábitos propios: ante cada situación, pregunta primero qué recurso es, quién puede aprovecharlo y bajo qué título, y qué autoridad lo fiscaliza. Pregunta también si el área está protegida o es de uso de una comunidad.\n\nLas cuotas, vedas, zonas y requisitos se actualizan; se verifican en la fuente oficial al desarrollar la clase, con fecha de consulta. No se citan números de leyes.",
  "conceptos_clave": [
   {
-   "titulo": "Costos de transacción",
-   "texto": "Son los costos de negociar, redactar y vigilar un acuerdo. Si son muy altos, los acuerdos beneficiosos no se hacen; las reglas legales pueden bajarlos."
+   "titulo": "Zonas marítimas",
+   "texto": "Son franjas del mar con derechos distintos para el Estado costero. Cuanto más lejos de la costa, menos amplios son sus poderes."
   },
   {
-   "titulo": "Externalidad",
-   "texto": "Es un efecto de una actividad sobre terceros que no se paga. Ejemplo FICTICIO: una fábrica que contamina un río que usan los vecinos."
+   "titulo": "Cuota de captura",
+   "texto": "Es el límite de pesca permitido para cuidar el recurso. Ejemplo FICTICIO: se fija un máximo anual para una especie y se reparte entre quienes la pescan."
   },
   {
-   "titulo": "Riesgo moral",
-   "texto": "Es el cambio de conducta de quien se siente cubierto: si un seguro paga todo, hay menos cuidado."
+   "titulo": "Área de manejo",
+   "texto": "Es un sector en que organizaciones de pescadores artesanales administran un recurso con un plan de manejo."
   },
   {
-   "titulo": "Disuasión",
-   "texto": "Es el efecto de una sanción que desalienta una conducta por su costo esperado, que depende de la probabilidad de ser sancionado y de la gravedad."
+   "titulo": "Concesión acuícola",
+   "texto": "Es un título para usar un sector del mar o de aguas para cultivo, con obligaciones ambientales y sanitarias."
   },
   {
-   "titulo": "Criterio de Kaldor-Hicks",
-   "texto": "Una medida es eficiente si quienes ganan podrían compensar a quienes pierden, aunque no lo hagan. Es una herramienta de análisis, con críticas."
+   "titulo": "Pesca ilegal",
+   "texto": "Es pescar sin autorización, fuera de cuota o en zonas vedadas. Requiere cooperación internacional porque cruza fronteras."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que eficiente es lo mismo que justo.",
-   "correccion": "La eficiencia es un criterio; la justicia incluye otros valores."
+   "error": "Creer que el mar es de libre uso para pescar.",
+   "correccion": "Hay títulos, cuotas, vedas y autoridades que regulan la actividad."
   },
   {
-   "error": "Aplicar el análisis económico sin evidencia.",
-   "correccion": "Los modelos se contrastan con datos y con la realidad de las instituciones."
+   "error": "Confundir pesca artesanal con industrial.",
+   "correccion": "Tienen regímenes, límites y derechos distintos."
   },
   {
-   "error": "Suponer que más sanción siempre reduce el delito.",
-   "correccion": "Importan la probabilidad de detección y otros factores."
+   "error": "Pensar que una concesión da propiedad del mar.",
+   "correccion": "Es un título de uso, no de propiedad, sujeto a obligaciones y a caducidad; su plazo y condiciones se verifican en la fuente oficial al desarrollar la clase."
   },
   {
-   "error": "Ignorar a quienes pierden con una norma.",
-   "correccion": "El análisis costo-beneficio debe identificar costos distribuidos."
+   "error": "Ignorar los derechos de comunidades en el borde costero.",
+   "correccion": "Existen espacios costeros marinos de pueblos originarios con régimen propio."
   },
   {
-   "error": "Confundir mejora regulatoria con desregulación.",
-   "correccion": "Se trata de regular mejor, con evidencia y evaluación."
+   "error": "Pasar por alto la protección de bosque nativo.",
+   "correccion": "El manejo forestal requiere planes y autorizaciones."
   },
   {
-   "error": "Citar teoremas como si fueran leyes de la naturaleza.",
-   "correccion": "El teorema de Coase tiene supuestos, que la clase detalla."
+   "error": "Usar cuotas o zonas antiguas.",
+   "correccion": "Se consultan las vigentes en la fuente oficial."
   }
  ],
  "al_terminar": [
-  "explicarás qué es el análisis económico del Derecho y para qué sirve",
-  "distinguirás los criterios de eficiencia",
-  "aplicarás costos de transacción y teorema de Coase a un caso",
-  "identificarás incentivos, riesgo moral y selección adversa",
-  "analizarás una norma con costo-beneficio y evaluación de impacto",
-  "evaluarás un diseño de política pública",
-  "reconocerás los límites éticos del análisis económico"
+  "explicarás las zonas marítimas y el dominio de los recursos",
+  "distinguirás pesca industrial y artesanal",
+  "describirás el régimen de cuotas y áreas de manejo",
+  "explicarás cómo se obtiene y regula una concesión acuícola",
+  "reconocerás infracciones y delitos pesqueros",
+  "explicarás el manejo forestal y la protección del bosque nativo",
+  "identificarás las áreas protegidas y la cooperación contra la pesca ilegal"
  ],
- "como_estudiar": "Estudia con ejercicios numéricos simples. Para cada concepto, inventa un ejemplo FICTICIO con dos o tres actores y resuelve quién gana y quién pierde. Luego aplica los conceptos a una norma imaginaria.\n\nEn el laboratorio adversarial toma un argumento económico de IA y busca el supuesto oculto. La evaluación aplicada pide hacer un análisis costo-beneficio de una regla y discutir objeciones. Termina con una lista de preguntas para evaluar cualquier regulación.",
+ "como_estudiar": "Haz el módulo en dos partes: mar y bosque. En el mar, dibuja un mapa de zonas y asigna a cada una quién puede qué. En el bosque, arma un cuadro con tipos de intervención y sus requisitos.\n\nUsa casos FICTICIOS de fiscalización: una embarcación fuera de cuota, un cultivo sin autorización. En el laboratorio adversarial verifica en la fuente oficial cualquier cuota o zona que una IA cite. La evaluación aplicada pide resolver un conflicto entre una concesión acuícola y una comunidad costera. Al final lista las reglas que debes revisar por vigencia.",
  "fuentes": [
   {
+   "nombre": "Subsecretaría de Pesca y Acuicultura",
+   "descripcion": "Regulación de pesca y acuicultura",
+   "url": "https://www.subpesca.cl"
+  },
+  {
+   "nombre": "Servicio Nacional de Pesca y Acuicultura",
+   "descripcion": "Fiscalización y sanidad",
+   "url": "https://www.sernapesca.cl"
+  },
+  {
+   "nombre": "Servicio de Evaluación Ambiental",
+   "descripcion": "Evaluación de proyectos con efecto ambiental",
+   "url": "https://www.sea.gob.cl"
+  },
+  {
+   "nombre": "Ministerio de Defensa Nacional",
+   "descripcion": "Autoridad marítima y borde costero",
+   "url": "https://www.defensa.cl"
+  },
+  {
    "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Textos de normas y análisis legislativo",
+   "descripcion": "Texto vigente de normas pesqueras y forestales; la autoridad forestal y sus fuentes se verifican en su portal oficial al desarrollar las clases forestales",
    "url": "https://www.bcn.cl"
   },
   {
-   "nombre": "Instituto Nacional de Estadísticas",
-   "descripcion": "Datos oficiales para evaluar políticas",
-   "url": "https://www.ine.gob.cl"
-  },
-  {
-   "nombre": "Fiscalía Nacional Económica",
-   "descripcion": "Competencia y regulación económica",
-   "url": "https://www.fne.gob.cl"
-  },
-  {
-   "nombre": "Tribunal de Defensa de la Libre Competencia",
-   "descripcion": "Aplicación de criterios económicos",
-   "url": "https://www.tdlc.cl"
+   "nombre": "Conaf",
+   "descripcion": "Recursos forestales: punto de partida para el componente forestal del módulo.",
+   "url": "https://www.conaf.cl"
   }
  ]
 }

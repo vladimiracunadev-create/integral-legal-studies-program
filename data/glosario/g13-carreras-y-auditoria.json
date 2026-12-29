@@ -4,7 +4,7 @@
   "simple": "Lista ordenada de los cargos y funcionarios del Poder Judicial, por categorías, en la que se asciende.",
   "tecnica": "Ordenamiento de los funcionarios judiciales en tres ramas: el escalafón primario (jueces, ministros, relatores y secretarios, por categorías), el secundario (por series, como notarios, conservadores, procuradores del número y receptores) y el del personal de empleados. Dentro de cada categoría se ordena por antigüedad; los cargos del primario se proveen por ternas.",
   "modulos": [
-   76
+   77
   ]
  },
  {
@@ -12,7 +12,7 @@
   "simple": "Lista de funcionarios judiciales bien calificados, que sirve para ser considerados al nombrar o ascender a un cargo.",
   "tecnica": "Resultado de la calificación anual de los funcionarios judiciales. Figurar en ella se exige para integrar ciertas ternas de nombramiento y para algunos casos de retiro o ingreso como abogado integrante. Su alcance exacto en cada cargo: a verificar.",
   "modulos": [
-   76
+   77
   ]
  },
  {
@@ -20,7 +20,7 @@
   "simple": "Oficial auxiliar de la justicia cuya función legal es representar a las partes en juicio. No es lo mismo que un abogado.",
   "tecnica": "Oficial de la administración de justicia, de la cuarta serie del escalafón secundario. Exige ejercer el derecho de sufragio, acreditar aptitud y tener al menos veinticinco años. No es abogado ni receptor. Cuánto se usa hoy: a verificar.",
   "modulos": [
-   76
+   77
   ]
  },
  {
@@ -28,7 +28,7 @@
   "simple": "Grado universitario en Derecho que se exige antes de pedir el título de abogado.",
   "tecnica": "Grado académico otorgado por una universidad; es requisito previo al título de abogado, que otorga la Corte Suprema. El grado no habilita por sí solo para ejercer.",
   "modulos": [
-   76
+   77
   ]
  },
  {
@@ -36,7 +36,7 @@
   "simple": "Habilitación para defender derechos ante los tribunales, que entrega la Corte Suprema.",
   "tecnica": "Título otorgado por la Corte Suprema en audiencia pública, tras comprobar los requisitos legales y el juramento del postulante. Es distinto del grado universitario.",
   "modulos": [
-   76
+   77
   ]
  },
  {
@@ -44,7 +44,7 @@
   "simple": "Período de trabajo supervisado que se debe cumplir antes de recibir el título de abogado.",
   "tecnica": "Práctica de seis meses cumplida en las corporaciones de asistencia judicial, acreditada por su director general. Un reglamento fija requisitos, forma y condiciones. La ley la da por cumplida a ciertos funcionarios judiciales tras años de servicio en las primeras categorías del escalafón de empleados.",
   "modulos": [
-   76
+   77
   ]
  },
  {
@@ -52,8 +52,8 @@
   "simple": "Sistema de concursos para nombrar a jefes y directivos del Estado según perfiles y evaluaciones.",
   "tecnica": "Sistema de selección de directivos públicos por concurso, con perfiles definidos y evaluaciones estandarizadas. Se aplica por remisión a notarios, conservadores y archiveros; los concursos los convoca la Dirección Nacional del Servicio Civil.",
   "modulos": [
-   76,
-   13
+   77,
+   14
   ]
  },
  {
@@ -61,7 +61,7 @@
   "simple": "Examen previo que algunas instituciones piden dentro de sus concursos; la Defensoría Penal Pública publica uno.",
   "tecnica": "Evaluación previa a un concurso de la institución convocante. La Defensoría Penal Pública publica una con temario y pauta. Requisitos, efectos y periodicidad: a verificar en las bases vigentes.",
   "modulos": [
-   76
+   77
   ]
  },
  {
@@ -69,7 +69,7 @@
   "simple": "Curso de la Academia Judicial que por regla general hay que aprobar para ser juez de letras.",
   "tecnica": "Programa de la Academia Judicial para postulantes al escalafón primario. Por regla general es requisito para ser juez de letras y para figurar en ternas de juez o secretario de juzgado de letras siendo abogado ajeno al Poder Judicial. Hay una excepción si el concurso queda sin postulantes que lo hayan aprobado.",
   "modulos": [
-   76
+   77
   ]
  },
  {
@@ -77,7 +77,7 @@
   "simple": "Conjunto de bienes de valor histórico, artístico o identitario que el Estado protege.",
   "tecnica": "Bienes materiales e inmateriales con régimen de protección legal. Incluye monumentos y su declaración, y restringe su intervención.",
   "modulos": [
-   63
+   64
   ]
  },
  {
@@ -85,7 +85,7 @@
   "simple": "Lugar autorizado para sepultar cadáveres, sujeto a normas sanitarias.",
   "tecnica": "Establecimiento de sepultación sujeto a reglas sanitarias y de funcionamiento. Qué otras autoridades intervienen, como la municipal: a verificar.",
   "modulos": [
-   60
+   61
   ]
  },
  {
@@ -93,7 +93,7 @@
   "simple": "Servicios que se contratan para velar, trasladar y sepultar o cremar a una persona fallecida.",
   "tecnica": "Prestaciones contratadas con empresas funerarias, sujetas a reglas sanitarias y de consumo.",
   "modulos": [
-   60
+   61
   ]
  },
  {
@@ -101,7 +101,7 @@
   "simple": "Nombre de la Isla de Pascua y de su pueblo originario, con un régimen legal especial para su territorio.",
   "tecnica": "Isla de Pascua, territorio insular con régimen especial, y pueblo rapanui, con derechos reconocidos por la legislación indígena. Contenido exacto del estatuto: a verificar.",
   "modulos": [
-   85
+   86
   ]
  },
  {
@@ -109,7 +109,7 @@
   "simple": "Organización internacional que permite a las policías de distintos países intercambiar información sobre delitos.",
   "tecnica": "Organización internacional de cooperación entre policías; no tiene agentes propios con poder de detener en Chile, lo que corresponde a las policías nacionales. Opera por canales formales e informales y no sustituye la cooperación judicial.",
   "modulos": [
-   40
+   41
   ]
  },
  {
@@ -117,8 +117,8 @@
   "simple": "Palabras de otro idioma que se parecen a una española pero significan otra cosa.",
   "tecnica": "Términos de apariencia similar entre dos idiomas con significado distinto, frecuentes en el inglés jurídico. Ej.: el inglés «actual» significa «real o efectivo», no «de ahora»; y «actually» significa «en realidad», no «actualmente».",
   "modulos": [
-   5,
-   72
+   6,
+   73
   ]
  },
  {
@@ -126,8 +126,8 @@
   "simple": "Situación grave de salud pública en que la autoridad puede tomar medidas excepcionales.",
   "tecnica": "Alerta o declaración que habilita medidas como cuarentenas o restricciones, sujetas a control judicial.",
   "modulos": [
-   60,
-   94
+   61,
+   95
   ]
  },
  {
@@ -135,7 +135,7 @@
   "simple": "Ayuda entre policías de varios países para investigar delitos.",
   "tecnica": "Intercambio de información y asistencia entre policías por canales formales e informales, distinta de la asistencia judicial.",
   "modulos": [
-   40
+   41
   ]
  },
  {
@@ -143,7 +143,7 @@
   "simple": "Forma en que un abogado consigue su primer trabajo o clientes.",
   "tecnica": "Tránsito de la formación al ejercicio: estudios, empresa, sector público o práctica independiente.",
   "modulos": [
-   76
+   77
   ]
  }
 ]

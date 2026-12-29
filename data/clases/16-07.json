@@ -1,6 +1,6 @@
 {"figuras":[
-{"tipo":"jerarquia","titulo":"Dónde se ubica la Agencia","alt":"Estructura","niveles":[{"t":"Ley 19.628 reformada"},{"t":"Consejo Directivo (5)"},{"t":"Agencia de Protección de Datos"},{"t":"Responsables fiscalizados"}]},
-{"tipo":"comparacion","titulo":"Topes de multa","alt":"Tres tramos","columnas":[{"t":"Leves","items":["Hasta 5.000 UTM"]},{"t":"Graves","items":["Hasta 10.000 UTM"]},{"t":"Gravísimas","items":["Hasta 20.000 UTM"]}]},
-{"tipo":"flujo","titulo":"Del reclamo a la revisión judicial","alt":"Seis pasos","pasos":[{"t":"Solicitar al responsable"},{"t":"Reclamar a la Agencia"},{"t":"Procedimiento"},{"t":"Resolución"},{"t":"Reclamación judicial"},{"t":"Cumplimiento"}]},
-{"tipo":"linea","titulo":"Antes y después","alt":"Calendario","hitos":[{"t":"Hoy: sin Agencia fiscalizando"},{"t":"Preparación"},{"t":"15-10-2027: régimen vigente"}]}
+{"tipo":"mapa","titulo":"Funciones privativas","alt":"Seis funciones privativas del artículo 3","centro":"Privativas","detalle":"art. 3 Ley 18.695","ramas":[{"t":"Plan de desarrollo"},{"t":"Plan regulador"},{"t":"Desarrollo comunitario"},{"t":"Tránsito"},{"t":"Construcción y urbanización"},{"t":"Aseo y ornato"}]},
+{"tipo":"comparacion","titulo":"Privativas y compartidas","alt":"Dos tipos de funciones","columnas":[{"t":"Privativas","items":["Art. 3","Corresponden al municipio","Ej.: aseo y ornato"]},{"t":"Compartidas","items":["Art. 4","Directas o con otros","Ej.: salud y cultura"]}]},
+{"tipo":"jerarquia","titulo":"Instrumentos normativos","alt":"Resoluciones municipales","niveles":[{"t":"Ordenanzas"},{"t":"Reglamentos municipales"},{"t":"Decretos alcaldicios"},{"t":"Instrucciones"}]},
+{"tipo":"flujo","titulo":"Cómo contratar en el municipio","alt":"Elegir el procedimiento","pasos":[{"t":"Estimar monto"},{"t":"Comparar con umbrales"},{"t":"Verificar excepciones"},{"t":"Acuerdo del concejo si procede"},{"t":"Informar al concejo"}]}
 ]}

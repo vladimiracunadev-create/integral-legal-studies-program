@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 58 · Aguas, minería y energía
+# Módulo 58 · Derecho ambiental
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,155 +16,158 @@
 
 ![Módulo 58](../../assets/modulos/modulo-58.svg)
 
-**Bloque F · Sectores regulados y especiales** · 20 clases (17 de contenido y 3 de cierre) · Clases 58-01–58-20 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 21 clases (18 de contenido y 3 de cierre) · Clases 58-01–58-21 · Jurisdicción principal: Chile
 
 [← Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 59 →](modulo-59.md)
 
 ## 🎯 Objetivo
 
-dominar el régimen de los recursos naturales de uso económico y su relación con propiedad, concesiones y regulación sectorial.
+comprender el sistema chileno de protección ambiental, su institucionalidad, instrumentos de gestión y mecanismos de reparación y sanción.
 
 ## 📖 De qué trata
 
-Estudia los recursos naturales y su explotación: aguas, minería y energía. Explica quién es dueño de qué, cómo se otorgan derechos, qué organismos regulan y cómo se resuelven conflictos. Sirve para analizar proyectos de infraestructura, minería y energía con una mirada jurídica completa.
+Recorre el Derecho ambiental chileno: el derecho a un medio ambiente libre de contaminación, los principios, la evaluación de proyectos, la participación ciudadana, la fiscalización, la responsabilidad por daño y los tribunales ambientales. Sirve para entender cómo se aprueba, vigila y sanciona una actividad que puede afectar el entorno.
 
-El módulo estudia recursos naturales que tienen valor económico y que el Estado regula con cuidado: el agua, los minerales y la energía. Comienza con la idea de bienes nacionales de uso público y el dominio del Estado sobre los recursos. Luego estudia el agua: dominio público, derechos de aprovechamiento, su constitución, tramitación y regularización, las organizaciones de usuarios, la Dirección General de Aguas, los conflictos por extracción y caudales ecológicos, y los servicios sanitarios.
+Este módulo explica cómo el Derecho protege el medio ambiente y cómo decide qué proyectos pueden construirse. Parte por la Constitución y el derecho a vivir en un medio ambiente libre de contaminación, y por los principios que guían la materia: prevención, precaución y quien contamina paga. Luego presenta la ley de bases del medio ambiente y la institucionalidad: el Ministerio, el Servicio de Evaluación Ambiental y la Superintendencia del Medio Ambiente.
 
-La segunda parte aborda la minería: concesión minera, pertenencia, amparo, dominio minero, exploración y explotación, contratos mineros, pequeña minería y seguridad, cierre de faenas y pasivos ambientales, y el debate regulatorio sobre litio y minerales estratégicos.
+La segunda parte sigue la vida de un proyecto. Un proyecto FICTICIO, como una planta industrial, ingresa al Sistema de Evaluación de Impacto Ambiental con una declaración o un estudio, pasa por participación ciudadana y, si corresponde, consulta indígena, y termina con una resolución de calificación ambiental y sus recursos. Se suman las normas de calidad y de emisión y los planes de prevención y de descontaminación.
 
-La tercera parte trata de energía: régimen eléctrico con generación, transmisión y distribución; hidrocarburos; el Coordinador Eléctrico Nacional y la Comisión Nacional de Energía; energías renovables, servidumbres y contratos de suministro; y energía nuclear con su régimen de seguridad radiológica.
+La tercera parte trata de control y reparación: fiscalización y sanción, programas de cumplimiento, autodenuncia, responsabilidad por daño ambiental y acción de reparación, y los Tribunales Ambientales con sus audiencias y alegatos. Se amplía a biodiversidad, áreas protegidas, recursos forestales, cambio climático, residuos y responsabilidad extendida del productor, y, como tema vecino, a los deberes sobre mascotas y animales de compañía, que se estudian por su lógica de deber, sanción y responsabilidad civil.
 
-En todos los casos hay una pregunta común: quién es dueño, quién puede usar y bajo qué condiciones. Se responde con ejemplos FICTICIOS de un proyecto agrícola, minero o solar.
+El lector aprende a seguir un proyecto de principio a fin y a distinguir qué autoridad decide cada cosa.
 
 ![Recorrido de las clases del módulo 58](../../assets/modulos/modulo-58-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Derecho ambiental. Se ubica después del marco ambiental porque cada actividad que aquí se estudia, como explotar una mina o instalar una central, debe pasar por los controles ambientales. Las concesiones y permisos son actos administrativos, por eso se parte desde la base administrativa.
+Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y responsabilidad del Estado, y Contratación pública, municipalidades, probidad y Contraloría. El Derecho ambiental es en buena parte derecho administrativo: permisos, fiscalización, sanciones y recursos contra actos de la autoridad. Sin esa base, la evaluación ambiental parece un trámite aislado.
 
-Es complemento de Urbanismo, construcción e inmobiliario, que regula el territorio; de Pesca, acuicultura, recursos forestales y del mar, que trata otros recursos; y de Pueblos indígenas y derecho, porque muchos proyectos afectan tierras y aguas indígenas. También se conecta con Derecho tributario por regalías y patentes, y con Libre competencia por el mercado eléctrico.
+Es la puerta del Bloque F. De él dependen Aguas, minería y energía, que opera bajo el marco ambiental, y Urbanismo, construcción e inmobiliario, que comparte la lógica de permisos y planificación territorial. También se conecta con Pueblos indígenas y derecho, por la consulta indígena; con Pesca, acuicultura, recursos forestales y del mar; y con Emergencias, catástrofes y protección civil, por la gestión del riesgo.
 
-Su aporte propio es una pregunta que se repite en cada recurso: quién es dueño, quién otorga el derecho y bajo qué condiciones se pierde.
+Su idea más útil para el resto del bloque es el esquema permiso previo, fiscalización, sanción y reclamo, que reaparece en cada sector.
 
 ## 🧰 Antes de empezar
 
-Hay que tener claro qué es un bien de dominio público y qué es una concesión. No se necesitan conocimientos de hidrología, geología ni ingeniería eléctrica. Los términos se explican con ejemplos FICTICIOS, como un vecino que tiene derecho a sacar una cantidad de agua de un canal compartido.
+Conviene recordar cómo se estructuran los actos administrativos y qué es un recurso administrativo. No se necesita formación científica: los conceptos técnicos, como contaminante o emisión, se explican al paso. Es útil dibujar la línea de tiempo de un proyecto con cada organismo que interviene.
 
-Un hábito que rinde: ante cada recurso, responde quién es el dueño, quién otorga derechos, cómo se pierden y quién fiscaliza. El régimen de aguas y de minería ha tenido reformas, por lo que cada regla concreta se verifica en la norma vigente. Los casos son FICTICIOS.
+Un hábito que rinde: ante cada instrumento ambiental, anota quién lo dicta, a quién obliga y quién fiscaliza. Las normas y los umbrales concretos se verifican en los sitios oficiales del Servicio de Evaluación Ambiental y de la Superintendencia del Medio Ambiente. Los casos son FICTICIOS, sin datos de proyectos reales.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-58-01"></a>
-- **58-01 · Bienes nacionales de uso público y dominio del Estado sobre recursos naturales** — Enseña qué son los bienes nacionales de uso público y qué significa que el Estado tenga dominio sobre ciertos recursos, como el agua o los minerales. Es la base para entender por qué los particulares reciben derechos de uso o de explotación y no la propiedad del recurso.  
+- **58-01 · Constitución y derecho a vivir en un medio ambiente libre de contaminación** — Explica cómo la Constitución reconoce el derecho a vivir en un medio ambiente libre de contaminación y qué deber le impone al Estado de tutelarlo. Enseña también qué vía judicial permite reclamarlo, que se verifica en la fuente oficial.  
   <sub>[← 57-21](modulo-57.md#clase-57-21) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-02 →](#clase-58-02)</sub>
 <a id="clase-58-02"></a>
-- **58-02 · Código de Aguas: dominio público y derechos de aprovechamiento** — Explica que el agua es un bien nacional de uso público y qué es el derecho de aprovechamiento: un derecho para usarla, que se estudia como derecho real. Su alcance, su duración y su término se verifican en el Código vigente.  
+- **58-02 · Principios del derecho ambiental: prevención, precaución y contaminador pagador** — Compara tres ideas guía: prevenir un daño que ya se conoce, actuar con cautela ante un riesgo grave aunque falte certeza científica, y hacer que pague quien contamina. Se practican con un caso FICTICIO de una planta que descarga residuos.  
   <sub>[← 58-01](#clase-58-01) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-03 →](#clase-58-03)</sub>
 <a id="clase-58-03"></a>
-- **58-03 · Constitución, tramitación y regularización de derechos de aguas** — Sigue el camino de un derecho de aguas, desde su solicitud hasta su registro, y cómo se regulariza un uso antiguo que no tiene título. Enseña a revisar un título y a detectar sus fallas más comunes.  
+- **58-03 · Ley sobre Bases Generales del Medio Ambiente: estructura y conceptos** — Presenta la ley marco ambiental como un mapa: qué define, qué instrumentos crea y cómo se ordenan. Sirve para saber en qué parte buscar cada tema antes de pasar a las clases siguientes.  
   <sub>[← 58-02](#clase-58-02) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-04 →](#clase-58-04)</sub>
 <a id="clase-58-04"></a>
-- **58-04 · Organizaciones de usuarios y Dirección General de Aguas** — Presenta las comunidades y juntas de usuarios que reparten el agua y el organismo estatal que administra el recurso y lleva su información. Sirve para saber ante quién se pide un derecho y ante quién se reclama un reparto.  
+- **58-04 · Institucionalidad ambiental: Ministerio, Servicio de Evaluación Ambiental y Superintendencia** — Reparte las tareas entre quien diseña la política ambiental, quien evalúa los proyectos y quien fiscaliza y sanciona. Sirve para saber ante qué organismo se presenta un proyecto y ante cuál se denuncia un incumplimiento.  
   <sub>[← 58-03](#clase-58-03) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-05 →](#clase-58-05)</sub>
 <a id="clase-58-05"></a>
-- **58-05 · Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso** — Analiza conflictos entre quien extrae agua, quien necesita que el río conserve un caudal mínimo y quien tiene un uso prioritario, como el consumo humano. Se trabaja con un caso FICTICIO de un valle con poca agua.  
+- **58-05 · Sistema de Evaluación de Impacto Ambiental: proyectos y actividades sometidos** — Enseña a decidir si un proyecto debe pasar por la evaluación ambiental, revisando su tipo y su tamaño. Los listados y los umbrales exactos se verifican en la fuente oficial.  
   <sub>[← 58-04](#clase-58-04) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-06 →](#clase-58-06)</sub>
 <a id="clase-58-06"></a>
-- **58-06 · Servicios sanitarios: agua potable y alcantarillado regulados** — Explica cómo se regulan el agua potable y el alcantarillado como servicios públicos: quién los presta, qué derechos tiene la persona usuaria y ante quién reclama. Se distingue de los derechos de aprovechamiento del agua.  
+- **58-06 · Declaración y Estudio de Impacto Ambiental: contenido y diferencias** — Compara la declaración, que basta cuando no hay efectos significativos, con el estudio, que se exige cuando sí los hay y debe proponer medidas. Sirve para entender qué contiene cada documento y por qué la revisión es más profunda en uno que en otro.  
   <sub>[← 58-05](#clase-58-05) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-07 →](#clase-58-07)</sub>
 <a id="clase-58-07"></a>
-- **58-07 · Concesión minera: constitución de la pertenencia y amparo** — Enseña cómo se obtiene una concesión minera, qué significa que la pertenencia quede constituida y qué debe hacer su titular para mantenerla amparada. Sirve para entender por qué una concesión se puede perder.  
+- **58-07 · Participación ciudadana y consulta indígena en la evaluación ambiental** — Explica cómo la comunidad puede informarse y presentar observaciones a un proyecto, y en qué se distingue esa participación de la consulta indígena, que es un proceso propio. Enseña a ver qué ocurre con las observaciones recibidas.  
   <sub>[← 58-06](#clase-58-06) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-08 →](#clase-58-08)</sub>
 <a id="clase-58-08"></a>
-- **58-08 · Código de Minería y dominio minero** — Presenta el código del sector y la idea de dominio minero: el Estado conserva el dominio de los minerales y el particular obtiene el derecho a explorarlos y explotarlos. Aclara la diferencia entre ser dueño del suelo y tener una concesión.  
+- **58-08 · Resolución de calificación ambiental y sus recursos administrativos** — Explica la decisión que aprueba o rechaza un proyecto y las condiciones que le impone. Enseña quién puede reclamar contra ella y qué recursos administrativos existen antes de llegar a un tribunal.  
   <sub>[← 58-07](#clase-58-07) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-09 →](#clase-58-09)</sub>
 <a id="clase-58-09"></a>
-- **58-09 · Exploración y explotación minera y contratos mineros** — Recorre las etapas de una operación minera, de la búsqueda de yacimientos a la extracción, y los contratos habituales entre quien tiene la concesión y quien la trabaja. Enseña qué suelen pactar las partes en cada etapa.  
+- **58-09 · Normas de calidad y de emisión** — Distingue la norma de calidad, que fija cuánto contaminante tolera el aire, el agua o el suelo, de la de emisión, que limita lo que puede liberar una fuente. Sirve para saber a quién obliga cada una y cómo se mide.  
   <sub>[← 58-08](#clase-58-08) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-10 →](#clase-58-10)</sub>
 <a id="clase-58-10"></a>
-- **58-10 · Pequeña minería y seguridad minera** — Explica qué distingue a la pequeña minería de la grande y qué reglas de seguridad protegen a quienes trabajan en faenas, con la autoridad que las fiscaliza. Sirve para ver cómo cambia la carga regulatoria según el tamaño.  
+- **58-10 · Planes de prevención y de descontaminación** — Explica cuándo una zona con contaminación, o en riesgo de tenerla, recibe un plan de prevención o de descontaminación, y qué medidas puede imponer a las actividades del lugar. Sirve para anticipar las obligaciones locales de una empresa.  
   <sub>[← 58-09](#clase-58-09) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-11 →](#clase-58-11)</sub>
 <a id="clase-58-11"></a>
-- **58-11 · Cierre de faenas mineras y pasivos ambientales** — Enseña qué debe hacer una empresa al terminar una faena, cómo se asegura que el cierre se cumpla y quién responde por el daño que queda. Las reglas vigentes se verifican en la fuente oficial.  
+- **58-11 · Fiscalización y sanción por la Superintendencia del Medio Ambiente** — Explica cómo inspecciona y sanciona la Superintendencia, desde la fiscalización hasta la sanción, y qué derechos tiene la empresa fiscalizada para defenderse. Sirve para seguir un procedimiento sancionatorio paso a paso.  
   <sub>[← 58-10](#clase-58-10) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-12 →](#clase-58-12)</sub>
 <a id="clase-58-12"></a>
-- **58-12 · Litio y minerales estratégicos en la discusión regulatoria** — Presenta, sin tomar partido, las distintas posiciones sobre quién debe explotar el litio y los minerales considerados estratégicos. Enseña a separar lo que está vigente de lo que es solo propuesta política.  
+- **58-12 · Programas de cumplimiento y autodenuncia** — Enseña cómo una empresa puede proponer un plan para corregir la infracción, o denunciarse a sí misma, y qué cambia frente a una sanción directa. Sirve para comparar la salida cooperativa con el castigo.  
   <sub>[← 58-11](#clase-58-11) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-13 →](#clase-58-13)</sub>
 <a id="clase-58-13"></a>
-- **58-13 · Régimen eléctrico: generación, transmisión y distribución** — Describe las tres etapas del sistema eléctrico: producir la energía, transportarla por líneas de alta tensión y llevarla a hogares y empresas. Sirve para saber qué reglas y qué actores corresponden a cada etapa.  
+- **58-13 · Responsabilidad por daño ambiental y acción de reparación** — Explica qué es el daño ambiental en sentido jurídico, quién puede pedir que se repare y en qué consiste esa reparación. Se distingue de una indemnización común porque busca restablecer el entorno dañado.  
   <sub>[← 58-12](#clase-58-12) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-14 →](#clase-58-14)</sub>
 <a id="clase-58-14"></a>
-- **58-14 · Hidrocarburos: exploración, combustibles y distribución** — Explica cómo se busca y se produce petróleo y gas, y cómo se regula la distribución de combustibles hasta el consumidor. Enseña qué autoridades intervienen en cada tramo.  
+- **58-14 · Tribunales Ambientales: competencia y procedimientos** — Describe qué materias resuelven los Tribunales Ambientales, cómo se presenta un reclamo o una demanda y qué pasos sigue el procedimiento. Sirve para elegir el tribunal correcto y entender los plazos que se verifican en la fuente oficial.  
   <sub>[← 58-13](#clase-58-13) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-15 →](#clase-58-15)</sub>
 <a id="clase-58-15"></a>
-- **58-15 · Coordinador Eléctrico Nacional y Comisión Nacional de Energía** — Distingue el organismo que coordina la operación del sistema eléctrico día a día de aquel que define normas y precios del sector. Sirve para saber a quién acudir según el problema.  
+- **58-15 · Protección de la biodiversidad, áreas protegidas y recursos forestales** — Presenta cómo se protegen las especies, los ecosistemas, las áreas protegidas y los bosques, y qué permisos exige intervenirlos. Sirve para ver qué se necesita antes de usar un terreno con valor natural.  
   <sub>[← 58-14](#clase-58-14) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-16 →](#clase-58-16)</sub>
 <a id="clase-58-16"></a>
-- **58-16 · Energías renovables, servidumbres eléctricas y contratos de suministro** — Estudia cómo se desarrollan proyectos de energía solar, eólica y otras renovables, qué servidumbres necesitan para pasar líneas por terrenos ajenos y cómo se pactan los contratos de suministro.  
+- **58-16 · Cambio climático, residuos y responsabilidad extendida del productor** — Introduce tres temas del sector: las reglas ante el cambio climático, el manejo de los residuos y la responsabilidad del productor por los residuos de lo que vende. Sirve para ver cómo el deber ambiental llega a toda la vida útil de un producto; la normativa vigente se verifica en la fuente oficial.  
   <sub>[← 58-15](#clase-58-15) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-17 →](#clase-58-17)</sub>
 <a id="clase-58-17"></a>
-- **58-17 · Energía nuclear: régimen jurídico, seguridad radiológica y autoridades competentes** — Explica quién autoriza y vigila las instalaciones y los materiales nucleares y radiactivos y qué reglas de seguridad radiológica se aplican. Cada dato se verifica en la fuente oficial.  
+- **58-17 · Audiencias, alegatos y conciliación ante los Tribunales Ambientales** — Entrena la intervención oral en una audiencia ambiental: ordenar la prueba, preparar el alegato y proponer una conciliación. Se practica con un caso FICTICIO de reclamo contra una resolución.  
   <sub>[← 58-16](#clase-58-16) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-18 →](#clase-58-18)</sub>
 <a id="clase-58-18"></a>
-- **58-18 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **58-18 · Tenencia responsable de mascotas y animales de compañía: deberes del tenedor, infracciones y multas, y responsabilidad civil por el daño del animal** — Explica qué deberes tiene quien cuida un animal de compañía, qué infracciones y multas se prevén y cuándo debe indemnizar el daño que el animal causa. Es un tema vecino al ambiental, que se estudia aquí por su estructura de deber, sanción y responsabilidad civil.  
   <sub>[← 58-17](#clase-58-17) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-19 →](#clase-58-19)</sub>
 <a id="clase-58-19"></a>
-- **58-19 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **58-19 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 58-18](#clase-58-18) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-20 →](#clase-58-20)</sub>
 <a id="clase-58-20"></a>
-- **58-20 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 58-19](#clase-58-19) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [59-01 →](modulo-59.md#clase-59-01)</sub>
+- **58-20 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 58-19](#clase-58-19) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-21 →](#clase-58-21)</sub>
+<a id="clase-58-21"></a>
+- **58-21 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 58-20](#clase-58-20) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [59-01 →](modulo-59.md#clase-59-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Dominio público y derecho de aprovechamiento
+### Principios ambientales
 
-El agua es un bien nacional de uso público, pero una persona puede tener un derecho de aprovechamiento para usarla. Ese derecho se estudia como derecho real, protegido por el ordenamiento: no se es dueño del río, sino titular de un derecho sobre su uso, cuyo alcance, duración y causales de término se verifican en el Código de Aguas vigente.
+Prevención actúa cuando el riesgo es conocido; precaución, cuando hay duda científica seria sobre un daño grave; contaminador pagador, cuando alguien debe asumir el costo del daño que causa. Son como tres lámparas que se encienden según lo que se sabe del riesgo.
 
-### Concesión minera
+### Evaluación de impacto ambiental
 
-El Estado conserva el dominio de los minerales, pero otorga a particulares el derecho exclusivo de explorarlos o explotarlos. Para mantenerlo existen obligaciones, como el pago de patentes.
+Es el procedimiento que revisa un proyecto antes de que se ejecute. Una declaración basta si no hay efectos significativos; si los hay, se exige un estudio más profundo con medidas de mitigación, reparación o compensación.
 
-### Cierre de faenas y pasivos ambientales
+### Participación ciudadana y consulta indígena
 
-Una mina debe prever su cierre. Los pasivos son daños que quedan después de la actividad; planificar su manejo evita que los pague la comunidad.
+Las comunidades pueden opinar y las observaciones deben ser consideradas. La consulta indígena es un proceso especial cuando un proyecto afecta directamente a pueblos indígenas.
 
-### Sistema eléctrico
+### Fiscalización y programa de cumplimiento
 
-Se divide en generar, transportar y distribuir electricidad, cada etapa con reglas propias. Coordinar el sistema permite que el suministro llegue sin cortes.
+La Superintendencia vigila el cumplimiento de las condiciones. Ante una infracción, una empresa FICTICIA puede proponer un programa de cumplimiento para corregir el problema en lugar de enfrentar de inmediato una sanción.
 
-### Servidumbres
+### Daño ambiental
 
-Son derechos para pasar líneas, cañerías o caminos por terrenos ajenos. Permiten que los proyectos se conecten, pero exigen compensación y procedimiento.
+Es la pérdida o disminución significativa del medio ambiente. Quien lo causa por culpa o dolo debe repararlo. Los Tribunales Ambientales conocen estas demandas y otras reclamaciones contra actos de la autoridad.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que tener un derecho de agua es ser dueño del agua. | Se tiene un derecho de aprovechamiento, de naturaleza real, sobre el uso del agua en las condiciones del título; el agua misma sigue siendo un bien nacional de uso público. |
-| Pensar que una concesión minera es propiedad plena del mineral. | Es un derecho con su régimen propio, y el dominio del Estado persiste. |
-| Suponer que un proyecto energético no pasa por evaluación ambiental. | Puede requerirla según sus características. |
-| Confundir regulación sanitaria con derechos de agua. | Los servicios sanitarios son un servicio público regulado, distinto de los derechos de aprovechamiento de aguas. |
-| Creer que el litio está regulado como cualquier mineral. | Hay un debate regulatorio y regímenes especiales; se verifica en la fuente. |
-| Olvidar los pasivos al cierre. | La responsabilidad no termina con el cese de la actividad. |
+| Creer que todo proyecto necesita un estudio de impacto ambiental. | Solo ciertos proyectos ingresan al sistema y la vía depende de sus efectos. |
+| Pensar que la Superintendencia aprueba los proyectos. | La aprobación corresponde a la autoridad de evaluación; la Superintendencia fiscaliza y sanciona. |
+| Confundir daño ambiental con cualquier contaminación. | El daño ambiental tiene un concepto legal específico. |
+| Suponer que la participación ciudadana es solo informativa. | Debe responderse y puede influir en la resolución. |
+| Olvidar la dimensión climática y de residuos. | El Derecho ambiental incluye cambio climático y responsabilidad extendida del productor. |
+| Creer que los deberes sobre mascotas son parte de la evaluación de proyectos. | Son un tema vecino, regulado por deberes del tenedor y responsabilidad civil; se estudia en este módulo por su estructura de deber, sanción y reparación y no porque pertenezca al sistema de evaluación. |
 
 ## ✅ Al terminar podrás
 
-- Podrás explicar el dominio del Estado sobre los recursos naturales y la categoría de bienes nacionales de uso público.
-- Podrás describir cómo se constituye y regulariza un derecho de aguas y cómo se organiza su gestión.
-- Podrás analizar un conflicto FICTICIO por extracción y caudal ecológico.
-- Podrás explicar la concesión minera y sus obligaciones.
-- Podrás reconocer las responsabilidades de cierre de faenas.
-- Podrás describir el régimen eléctrico y los roles de sus organismos.
-- Podrás distinguir los regímenes de hidrocarburos, energías renovables y energía nuclear.
+- Podrás explicar el derecho a un medio ambiente libre de contaminación y los principios ambientales.
+- Podrás identificar los organismos ambientales y qué decide cada uno.
+- Podrás seguir un proyecto FICTICIO por el Sistema de Evaluación de Impacto Ambiental.
+- Podrás explicar el rol de la participación ciudadana y de la consulta indígena.
+- Podrás distinguir normas de calidad, normas de emisión y planes de descontaminación.
+- Podrás describir fiscalización, programa de cumplimiento y sanciones.
+- Podrás explicar la acción de reparación del daño ambiental y la competencia de los Tribunales Ambientales.
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia por recurso: agua, minería, energía. Para cada uno, completa una ficha con dominio, título, organismo, obligaciones y causas de término. Con un caso FICTICIO de un proyecto minero con uso de agua y energía, une las fichas y detecta conflictos.
+Estudia por etapas: marco y principios, evaluación de proyectos, normas e instrumentos, fiscalización y responsabilidad, tribunales. Para cada etapa arma un diagrama de «quién, qué decide, qué recurso existe». Con un caso FICTICIO de una planta, recorre todo el camino, desde la declaración de impacto hasta una eventual demanda.
 
-En el laboratorio adversarial recibirás un caso FICTICIO donde un título de aguas se trata como propiedad del agua y una concesión minera como dueña del mineral: corrige ambas ideas y revisa si alguna reforma cambia el resultado. Luego resuelve la evaluación aplicada y la integración uniendo tus fichas de agua, minería y energía, sin apoyarte en una IA como fuente.
+En el laboratorio adversarial se mezclan las atribuciones: un caso FICTICIO le asigna a la Superintendencia una decisión que corresponde al organismo que evalúa, y tu tarea es corregirlo y citar la fuente oficial. Luego resuelve la evaluación aplicada y la integración recorriendo el camino completo de la planta FICTICIA, y no uses una IA para fijar umbrales o plazos: nunca es fuente.
 
 ## 🏛️ Fuentes del módulo
 
@@ -172,12 +175,12 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de los códigos de aguas y de minería y de las normas eléctricas, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta. |
-| [Servicio de Evaluación Ambiental](https://www.sea.gob.cl) | Evaluación de proyectos mineros, energéticos y de uso de agua. |
-| [Superintendencia del Medio Ambiente](https://portal.sma.gob.cl) | Fiscalización ambiental de actividades extractivas. |
-| [Contraloría General de la República](https://www.contraloria.cl) | Control de actos de la autoridad en materia de recursos. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones sobre derechos de agua, concesiones y servidumbres, que se citan con tribunal, rol y fecha. |
-| [Dirección General de Aguas](https://dga.mop.gob.cl) | Organismo que administra la información sobre aguas; para el módulo sirve de punto de partida para derechos de aprovechamiento. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas ambientales, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta. |
+| [Servicio de Evaluación Ambiental](https://www.sea.gob.cl) | Sistema de evaluación y guías de procedimiento. |
+| [Superintendencia del Medio Ambiente](https://portal.sma.gob.cl) | Fiscalización, sanciones y programas de cumplimiento. |
+| [Consejo de Defensa del Estado](https://www.cde.cl) | Representación del Estado en acciones por daño ambiental; su alcance se verifica en la fuente oficial. |
+| [Contraloría General de la República](https://www.contraloria.cl) | Control de legalidad de actos administrativos. |
+| [Conaf](https://www.conaf.cl) | Bosques y áreas protegidas: dónde mirar para los temas forestales y de conservación del módulo. |
 
 ## 🔗 Dónde encaja
 
@@ -185,9 +188,9 @@ Este módulo pertenece al [bloque F](../bloques/F/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 13 · Derecho administrativo general](modulo-13.md)
-- [Módulo 14 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-14.md)
-- [Módulo 57 · Derecho ambiental](modulo-57.md)
+- [Módulo 14 · Derecho administrativo general](modulo-14.md)
+- [Módulo 15 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-15.md)
+- [Módulo 16 · Contratación pública, municipalidades, probidad y Contraloría](modulo-16.md)
 
 ## 📚 Clases
 
@@ -195,99 +198,102 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 58-01 | Bienes nacionales de uso público y dominio del Estado sobre recursos naturales | contenido | planificada |
-| 58-02 | Código de Aguas: dominio público y derechos de aprovechamiento | contenido | planificada |
-| 58-03 | Constitución, tramitación y regularización de derechos de aguas | contenido | planificada |
-| 58-04 | Organizaciones de usuarios y Dirección General de Aguas | contenido | planificada |
-| 58-05 | Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso | contenido | planificada |
-| 58-06 | Servicios sanitarios: agua potable y alcantarillado regulados | contenido | planificada |
-| 58-07 | Concesión minera: constitución de la pertenencia y amparo | contenido | planificada |
-| 58-08 | Código de Minería y dominio minero | contenido | planificada |
-| 58-09 | Exploración y explotación minera y contratos mineros | contenido | planificada |
-| 58-10 | Pequeña minería y seguridad minera | contenido | planificada |
-| 58-11 | Cierre de faenas mineras y pasivos ambientales | contenido | planificada |
-| 58-12 | Litio y minerales estratégicos en la discusión regulatoria | contenido | planificada |
-| 58-13 | Régimen eléctrico: generación, transmisión y distribución | contenido | planificada |
-| 58-14 | Hidrocarburos: exploración, combustibles y distribución | contenido | planificada |
-| 58-15 | Coordinador Eléctrico Nacional y Comisión Nacional de Energía | contenido | planificada |
-| 58-16 | Energías renovables, servidumbres eléctricas y contratos de suministro | contenido | planificada |
-| 58-17 | Energía nuclear: régimen jurídico, seguridad radiológica y autoridades competentes | contenido | planificada |
-| 58-18 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 58-19 | Evaluación aplicada | cierre | planificada |
-| 58-20 | Integración y control de vigencia | cierre | planificada |
+| 58-01 | Constitución y derecho a vivir en un medio ambiente libre de contaminación | contenido | planificada |
+| 58-02 | Principios del derecho ambiental: prevención, precaución y contaminador pagador | contenido | planificada |
+| 58-03 | Ley sobre Bases Generales del Medio Ambiente: estructura y conceptos | contenido | planificada |
+| 58-04 | Institucionalidad ambiental: Ministerio, Servicio de Evaluación Ambiental y Superintendencia | contenido | planificada |
+| 58-05 | Sistema de Evaluación de Impacto Ambiental: proyectos y actividades sometidos | contenido | planificada |
+| 58-06 | Declaración y Estudio de Impacto Ambiental: contenido y diferencias | contenido | planificada |
+| 58-07 | Participación ciudadana y consulta indígena en la evaluación ambiental | contenido | planificada |
+| 58-08 | Resolución de calificación ambiental y sus recursos administrativos | contenido | planificada |
+| 58-09 | Normas de calidad y de emisión | contenido | planificada |
+| 58-10 | Planes de prevención y de descontaminación | contenido | planificada |
+| 58-11 | Fiscalización y sanción por la Superintendencia del Medio Ambiente | contenido | planificada |
+| 58-12 | Programas de cumplimiento y autodenuncia | contenido | planificada |
+| 58-13 | Responsabilidad por daño ambiental y acción de reparación | contenido | planificada |
+| 58-14 | Tribunales Ambientales: competencia y procedimientos | contenido | planificada |
+| 58-15 | Protección de la biodiversidad, áreas protegidas y recursos forestales | contenido | planificada |
+| 58-16 | Cambio climático, residuos y responsabilidad extendida del productor | contenido | planificada |
+| 58-17 | Audiencias, alegatos y conciliación ante los Tribunales Ambientales | contenido | planificada |
+| 58-18 | Tenencia responsable de mascotas y animales de compañía: deberes del tenedor, infracciones y multas, y responsabilidad civil por el daño del animal | contenido | planificada |
+| 58-19 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 58-20 | Evaluación aplicada | cierre | planificada |
+| 58-21 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-63 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
+65 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
 
-- **[aguas subterráneas](../../docs/glosarios/letra-a.md):** Aguas que están bajo la tierra y se sacan con pozos.
-- **[aguas superficiales](../../docs/glosarios/letra-a.md):** Aguas que corren o están sobre la tierra, como ríos y lagos.
-- **[amparo minero](../../docs/glosarios/letra-a.md):** Es el pago o actividad que debe cumplir el dueño de una concesión para no perderla.
-- **[asociación de canalistas](../../docs/glosarios/letra-a.md):** Agrupación de regantes que usan un mismo canal.
-- **[bien nacional de uso público](../../docs/glosarios/letra-b.md):** Es un bien que pertenece a la nación y que todos pueden usar, como calles, plazas o playas.
-- **[catastro público de aguas](../../docs/glosarios/letra-c.md):** Base de datos oficial con información de las aguas y sus derechos.
-- **[cauce](../../docs/glosarios/letra-c.md):** El lugar por donde corre un río o arroyo.
-- **[caudal ecológico](../../docs/glosarios/letra-c.md):** Es la cantidad mínima de agua que debe quedar en un río para que su ecosistema siga vivo.
-- **[cierre de faenas mineras](../../docs/glosarios/letra-c.md):** Es el conjunto de tareas para dejar un lugar seguro y estable cuando una mina termina de operar.
-- **[cliente libre](../../docs/glosarios/letra-c.md):** Consumidor grande que negocia directamente el precio de su electricidad.
-- **[cliente regulado](../../docs/glosarios/letra-c.md):** Consumidor de electricidad que paga una tarifa fijada por la autoridad.
-- **[combustible líquido](../../docs/glosarios/letra-c.md):** Producto como bencina o diésel que se usa para mover motores.
-- **[comunidad de aguas](../../docs/glosarios/letra-c.md):** Grupo de personas que comparten un mismo canal o fuente de agua.
-- **[concesión de exploración](../../docs/glosarios/letra-c.md):** Permiso para buscar minerales en un terreno.
-- **[concesión de explotación](../../docs/glosarios/letra-c.md):** Permiso para extraer y aprovechar los minerales descubiertos.
-- **[concesión eléctrica](../../docs/glosarios/letra-c.md):** Autorización del Estado para instalar y operar líneas u obras eléctricas.
-- **[concesión minera](../../docs/glosarios/letra-c.md):** Es la autorización que da el Estado a una persona para explorar o explotar minerales en un lugar determinado.
-- **[concesión sanitaria](../../docs/glosarios/letra-c.md):** Autorización para que una empresa preste agua potable o alcantarillado en un territorio.
-- **[contrato de opción minero](../../docs/glosarios/letra-c.md):** Acuerdo por el cual una persona se reserva el derecho de comprar una concesión minera dentro de un plazo.
-- **[contrato de suministro eléctrico](../../docs/glosarios/letra-c.md):** Acuerdo por el que una empresa se obliga a entregar electricidad a un cliente.
-- **[contrato especial de operación petrolera](../../docs/glosarios/letra-c.md):** Acuerdo entre el Estado y una empresa para explorar o explotar petróleo.
-- **[cuenca hidrográfica](../../docs/glosarios/letra-c.md):** Territorio cuyas aguas desembocan en un mismo río, lago o mar.
-- **[demanda de mensura](../../docs/glosarios/letra-d.md):** Solicitud para medir y fijar los límites exactos de una concesión minera.
-- **[derecho de aprovechamiento consuntivo](../../docs/glosarios/letra-d.md):** Derecho a usar el agua gastándola, sin devolverla a su cauce.
-- **[derecho de aprovechamiento de aguas](../../docs/glosarios/letra-d.md):** Es el derecho a usar una cantidad de agua de ríos, lagos o napas, sin ser dueño del agua misma.
-- **[derecho de aprovechamiento de ejercicio eventual](../../docs/glosarios/letra-d.md):** Derecho a usar agua solo cuando sobra después de atender a los demás.
-- **[derecho de aprovechamiento de ejercicio permanente](../../docs/glosarios/letra-d.md):** Derecho a usar agua de manera continua, todo el año.
-- **[derecho de aprovechamiento no consuntivo](../../docs/glosarios/letra-d.md):** Derecho a usar el agua y devolverla, como en una central hidroeléctrica.
-- **[Dirección General de Aguas](../../docs/glosarios/letra-d.md):** Es el servicio público que administra y vigila el uso de las aguas del país.
-- **[distribución eléctrica](../../docs/glosarios/letra-d.md):** Entrega de la electricidad a hogares, comercios e industrias.
-- **[dominio minero](../../docs/glosarios/letra-d.md):** Es la idea de que el Estado es dueño de las minas y puede entregar derechos para trabajarlas.
-- **[empresa de servicios sanitarios](../../docs/glosarios/letra-e.md):** Compañía que entrega agua potable y recoge aguas servidas.
-- **[estudio de impacto en la red eléctrica](../../docs/glosarios/letra-e.md):** Análisis que ve cómo afectará un nuevo proyecto de energía al sistema.
-- **[generación eléctrica](../../docs/glosarios/letra-g.md):** Producción de electricidad en centrales, solares, eólicas, hidráulicas u otras.
+- **[acción de reparación ambiental](../../docs/glosarios/letra-a.md):** Es la demanda para exigir que se restaure el ambiente dañado.
+- **[adenda ambiental](../../docs/glosarios/letra-a.md):** Documento donde el titular responde las dudas y observaciones que le hacen los organismos durante la evaluación.
+- **[área de influencia](../../docs/glosarios/letra-a.md):** Es el territorio que puede verse afectado por un proyecto, aunque quede fuera del terreno donde se construye.
+- **[área protegida](../../docs/glosarios/letra-a.md):** Es un territorio que el Estado reserva para cuidar su naturaleza, como un parque.
+- **[autodenuncia](../../docs/glosarios/letra-a.md):** Es cuando la propia empresa avisa a la autoridad que cometió una infracción ambiental.
+- **[biodiversidad](../../docs/glosarios/letra-b.md):** Es la variedad de especies de plantas, animales y ecosistemas.
+- **[consulta indígena](../../docs/glosarios/letra-c.md):** Es el proceso por el cual se pregunta a los pueblos indígenas antes de decidir medidas que puedan afectarlos directamente.
+- **[contaminador pagador](../../docs/glosarios/letra-c.md):** Quien contamina o daña el ambiente debe hacerse cargo del costo de evitarlo o repararlo.
+- **[daño ambiental](../../docs/glosarios/letra-d.md):** Es una pérdida o deterioro importante del ambiente o de alguno de sus componentes.
+- **[declaración de impacto ambiental](../../docs/glosarios/letra-d.md):** Documento más simple que presenta una empresa para mostrar que su proyecto no causa efectos ambientales graves.
+- **[ecosistema](../../docs/glosarios/letra-e.md):** Conjunto de seres vivos y el lugar donde viven y se relacionan entre sí.
+- **[especie en peligro de extinción](../../docs/glosarios/letra-e.md):** Animal o planta de la que quedan tan pocos ejemplares que podría desaparecer.
+- **[estándar de remediación ambiental](../../docs/glosarios/letra-e.md):** Nivel de limpieza que se exige a un sitio contaminado para considerarlo reparado.
+- **[estudio de impacto ambiental](../../docs/glosarios/letra-e.md):** Informe detallado y completo que se exige a proyectos que pueden afectar de forma importante el ambiente o a las personas.
+- **[evaluación ambiental con condiciones](../../docs/glosarios/letra-e.md):** Aprobación de un proyecto, pero obligándolo a cumplir exigencias específicas.
+- **[evaluación ambiental estratégica](../../docs/glosarios/letra-e.md):** Análisis ambiental que se hace a una política o plan del Estado antes de aprobarlo, no a un proyecto concreto.
+- **[evaluación de riesgo ambiental](../../docs/glosarios/letra-e.md):** Estudio que calcula qué tan probable y grave puede ser un daño al ambiente.
 - **[glaciar](../../docs/glosarios/letra-g.md):** Gran masa de hielo en las montañas o zonas frías, que guarda agua dulce.
-- **[hidrocarburo](../../docs/glosarios/letra-h.md):** Combustible natural como el petróleo y el gas.
-- **[juicio de oposición minero](../../docs/glosarios/letra-j.md):** Pleito para impugnar una solicitud minera que afecta derechos propios.
-- **[junta de vigilancia](../../docs/glosarios/letra-j.md):** Es la organización de los usuarios de un mismo río que reparte y cuida el agua entre ellos.
-- **[junta de vigilancia (cuenca)](../../docs/glosarios/letra-j.md):** Organización que reparte el agua entre usuarios de un río o sección de él.
-- **[litio](../../docs/glosarios/letra-l.md):** Metal liviano usado en baterías, que genera debate sobre quién debe explotarlo.
-- **[manifestación minera](../../docs/glosarios/letra-m.md):** Aviso que hace quien descubre un mineral para iniciar el trámite de su concesión.
-- **[merced de agua](../../docs/glosarios/letra-m.md):** Antiguo nombre de los permisos para usar agua dados antes del código vigente.
-- **[mina](../../docs/glosarios/letra-m.md):** Lugar de donde se extraen minerales.
-- **[net billing](../../docs/glosarios/letra-n.md):** Sistema para que un hogar con paneles solares venda a la red la energía que le sobra.
-- **[pasivo ambiental minero](../../docs/glosarios/letra-p.md):** Es el daño o riesgo que una mina abandonada deja en el ambiente.
-- **[patente minera](../../docs/glosarios/letra-p.md):** Pago anual que debe hacer el dueño de una concesión para mantenerla.
-- **[pequeña minería](../../docs/glosarios/letra-p.md):** Es la minería hecha por productores de menor tamaño, con apoyo especial del Estado.
-- **[pertenencia minera](../../docs/glosarios/letra-p.md):** Es el terreno concreto sobre el que se tiene el derecho a explotar una mina.
-- **[regalía minera](../../docs/glosarios/letra-r.md):** Pago adicional que una empresa minera hace al Estado por explotar recursos que pertenecen a todos.
-- **[registro de propiedad de aguas](../../docs/glosarios/letra-r.md):** Libro público donde se anotan los derechos de agua y sus traspasos.
-- **[regularización de derechos de agua](../../docs/glosarios/letra-r.md):** Trámite para formalizar el uso de agua que se venía haciendo sin papeles al día.
+- **[humedal](../../docs/glosarios/letra-h.md):** Zona con agua que sirve de refugio a muchas especies, como lagunas y pantanos.
+- **[impacto ambiental](../../docs/glosarios/letra-i.md):** Cambio en el ambiente provocado por una obra o actividad humana.
+- **[incendio forestal](../../docs/glosarios/letra-i.md):** Fuego que se propaga en bosques o campos.
+- **[ingreso al sistema de evaluación](../../docs/glosarios/letra-i.md):** Momento en que el titular presenta formalmente su proyecto para que sea revisado ambientalmente.
+- **[instrumento de gestión ambiental](../../docs/glosarios/letra-i.md):** Herramienta que usa el Estado para proteger el ambiente: normas, planes, evaluaciones, educación.
+- **[justicia ambiental](../../docs/glosarios/letra-j.md):** Idea de que los beneficios y los daños ambientales deben repartirse de manera justa entre las personas.
+- **[línea de base](../../docs/glosarios/letra-l.md):** Es la fotografía del estado del ambiente en una zona antes de que un proyecto se instale.
+- **[litigio climático](../../docs/glosarios/letra-l.md):** Juicio para exigir acciones frente al cambio climático.
+- **[maltrato animal](../../docs/glosarios/letra-m.md):** Causar sufrimiento o daño innecesario a un animal.
+- **[medidas de mitigación, reparación y compensación](../../docs/glosarios/letra-m.md):** Acciones que el proyecto debe hacer para reducir, arreglar o compensar el daño ambiental que causará.
+- **[medio ambiente libre de contaminación](../../docs/glosarios/letra-m.md):** Es el derecho de toda persona a vivir en un entorno limpio, que la Constitución protege.
+- **[mitigación del cambio climático](../../docs/glosarios/letra-m.md):** Acciones para reducir emisiones que causan el cambio climático.
+- **[monumento nacional](../../docs/glosarios/letra-m.md):** Bien histórico, natural o arqueológico protegido por el Estado.
+- **[norma de calidad ambiental](../../docs/glosarios/letra-n.md):** Es un límite que fija cuánta contaminación puede haber en el aire, el agua o el suelo para proteger a las personas.
+- **[norma de emisión](../../docs/glosarios/letra-n.md):** Es el límite de contaminantes que puede liberar una fuente, como una chimenea o una planta.
+- **[ordenanza ambiental municipal](../../docs/glosarios/letra-o.md):** Norma que dicta una municipalidad para proteger el ambiente en su comuna.
+- **[organismos con competencia ambiental](../../docs/glosarios/letra-o.md):** Servicios públicos que revisan un proyecto según su materia: agua, patrimonio, salud, suelo, etc.
+- **[parque nacional](../../docs/glosarios/letra-p.md):** Área protegida de gran valor natural, de uso restringido.
+- **[participación ciudadana ambiental](../../docs/glosarios/letra-p.md):** Es la posibilidad de que vecinos y organizaciones opinen y hagan observaciones durante la evaluación de un proyecto.
+- **[patrimonio ambiental](../../docs/glosarios/letra-p.md):** Los recursos naturales y culturales de un lugar que se consideran valiosos de proteger.
+- **[permiso ambiental sectorial](../../docs/glosarios/letra-p.md):** Autorización de un servicio específico que el proyecto necesita además de la aprobación ambiental.
+- **[pertinencia de ingreso](../../docs/glosarios/letra-p.md):** Consulta previa para saber si un proyecto o su modificación necesita pasar por evaluación ambiental.
+- **[plan de manejo forestal](../../docs/glosarios/letra-p.md):** Documento técnico que explica cómo se explotará un bosque.
+- **[plan de seguimiento ambiental](../../docs/glosarios/letra-p.md):** Controles que el titular debe hacer durante la vida del proyecto para ver si cumple lo prometido.
+- **[principio precautorio](../../docs/glosarios/letra-p.md):** Si hay una duda seria sobre si una actividad puede dañar gravemente el ambiente, se actúa con cautela aunque no haya certeza científica.
+- **[principio preventivo](../../docs/glosarios/letra-p.md):** Es la idea de que conviene evitar el daño al ambiente antes de que ocurra, cuando ya se conocen sus riesgos.
+- **[procedimiento sancionatorio ambiental](../../docs/glosarios/letra-p.md):** Proceso administrativo en que se investiga si una empresa incumplió y se decide su castigo.
+- **[programa de cumplimiento](../../docs/glosarios/letra-p.md):** Es un plan que presenta una empresa infractora para corregir sus incumplimientos y evitar una sanción.
+- **[reciclaje](../../docs/glosarios/letra-r.md):** Convertir desechos en materiales para volver a usarlos.
+- **[reclamación ambiental](../../docs/glosarios/letra-r.md):** Reclamo ante un tribunal especializado contra actos de la autoridad ambiental.
 - **[relave](../../docs/glosarios/letra-r.md):** Residuo líquido o pastoso que queda tras procesar el mineral.
-- **[riego](../../docs/glosarios/letra-r.md):** Aportar agua a los cultivos de forma artificial.
-- **[sentencia constitutiva de concesión minera](../../docs/glosarios/letra-s.md):** Resolución del juez que crea la concesión minera.
-- **[sequía](../../docs/glosarios/letra-s.md):** Período largo con mucha menos agua de la normal.
-- **[servicio sanitario](../../docs/glosarios/letra-s.md):** Es el servicio de agua potable, alcantarillado y tratamiento de aguas servidas.
-- **[servidumbre de acueducto](../../docs/glosarios/letra-s.md):** Derecho a hacer pasar agua por un terreno ajeno.
-- **[servidumbre eléctrica](../../docs/glosarios/letra-s.md):** Derecho a pasar líneas o instalar torres eléctricas en terrenos ajenos.
-- **[servidumbre minera](../../docs/glosarios/letra-s.md):** Es el derecho a usar terrenos vecinos para poder trabajar una mina.
-- **[sustancia concesible](../../docs/glosarios/letra-s.md):** Mineral que cualquier persona puede pedir permiso para explotar.
-- **[tarifa de servicios sanitarios](../../docs/glosarios/letra-t.md):** Precio regulado que se cobra por el agua potable y alcantarillado.
-- **[transmisión eléctrica](../../docs/glosarios/letra-t.md):** Transporte de electricidad en alta tensión desde las centrales hacia las ciudades.
-- **[zona de escasez hídrica](../../docs/glosarios/letra-z.md):** Territorio donde se declara que falta agua y se permiten medidas especiales.
+- **[residuo](../../docs/glosarios/letra-r.md):** Lo que se desecha después de usar algo.
+- **[resolución de calificación ambiental](../../docs/glosarios/letra-r.md):** Es la decisión oficial que aprueba o rechaza un proyecto desde el punto de vista ambiental.
+- **[responsabilidad extendida del productor](../../docs/glosarios/letra-r.md):** Obliga a fabricantes e importadores a hacerse cargo de los residuos que generan sus productos cuando se descartan.
+- **[revisión de la resolución de calificación](../../docs/glosarios/letra-r.md):** Posibilidad de que la autoridad modifique una aprobación ambiental si cambian las circunstancias previstas.
+- **[sanción administrativa ambiental](../../docs/glosarios/letra-s.md):** Castigo que impone la Superintendencia a quien incumple una exigencia ambiental.
+- **[santuario de la naturaleza](../../docs/glosarios/letra-s.md):** Lugar protegido por su valor científico o natural.
+- **[Servicio de Evaluación Ambiental](../../docs/glosarios/letra-s.md):** Es el organismo público que revisa los proyectos para decidir si pueden hacerse y bajo qué condiciones ambientales.
+- **[Sistema de Evaluación de Impacto Ambiental](../../docs/glosarios/letra-s.md):** Es el trámite en que se revisan los efectos ambientales de un proyecto antes de que pueda ejecutarse.
+- **[Superintendencia del Medio Ambiente](../../docs/glosarios/letra-s.md):** Es el organismo que vigila que las empresas cumplan sus compromisos ambientales y las sanciona si no lo hacen.
+- **[tenencia responsable](../../docs/glosarios/letra-t.md):** Obligación de cuidar bien a un animal de compañía y evitar que dañe a otros.
+- **[titular del proyecto](../../docs/glosarios/letra-t.md):** Persona o empresa que quiere realizar una obra o actividad y que debe pedir los permisos ambientales.
+- **[tribunal ambiental](../../docs/glosarios/letra-t.md):** Es un tribunal especializado que resuelve conflictos ambientales.
+- **[zona de interés turístico](../../docs/glosarios/letra-z.md):** Territorio declarado de valor para el turismo.
+- **[zona de sacrificio](../../docs/glosarios/letra-z.md):** Territorio donde se concentran muchas industrias contaminantes y la población sufre sus efectos.
+- **[zona latente](../../docs/glosarios/letra-z.md):** Es un territorio donde la contaminación está cerca del límite pero todavía no lo supera.
+- **[zona saturada](../../docs/glosarios/letra-z.md):** Lugar donde la contaminación supera lo permitido por la norma de calidad ambiental.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 58-18. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 58-19, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 58-19. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 58-20, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
@@ -295,6 +301,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - [Ambiental](../../rutas/ambiental.md)
 - [Pueblos indígenas y derechos de grupos](../../rutas/pueblos-indigenas.md)
 - [Recursos naturales, pesca y mar](../../rutas/recursos-naturales-pesca.md)
+- [Abogado de superintendencias y reguladores](../../rutas/regulador-sectorial.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

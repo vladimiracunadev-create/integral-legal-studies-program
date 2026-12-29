@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 82 · Clínica jurídica y expedientes integrales
+# Módulo 82 · Casos históricos, errores judiciales y crisis
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,212 +16,134 @@
 
 ![Módulo 82](../../assets/modulos/modulo-82.svg)
 
-**Bloque H · Práctica profesional** · 39 clases (36 de contenido y 3 de cierre) · Clases 82-01–82-39 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 13 clases (10 de contenido y 3 de cierre) · Clases 82-01–82-13 · Jurisdicción principal: Chile
 
 [← Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 83 →](modulo-83.md)
 
 ## 🎯 Objetivo
 
-resolver casos completos simulados que integran investigación, escritura, prueba y litigación.
+aprender de casos emblemáticos, errores de justicia y crisis institucionales para mejorar la práctica.
 
 ## 📖 De qué trata
 
-Es el taller del programa: se practica con casos ficticios y roles. Recorre la entrevista al cliente, el análisis, la estrategia, la redacción, la prueba, la simulación de audiencias, la negociación y la evaluación, incluyendo juicios simulados completos y audiencias de distintos sistemas.
+Usa el estudio crítico de casos para aprender de las fallas de la justicia: causas de errores, condenas erróneas, reconocimientos, pericias dudosas, crisis de confianza y reformas. Se trabaja con método y respeto, sin reproducir datos de personas reales.
 
-Este módulo es el taller práctico del programa. Se aprende haciendo: tomar un caso desde la entrevista inicial hasta el informe final, con todas las etapas de por medio. Parte por la metodología de la clínica jurídica y sigue la secuencia natural de un expediente: entrevista al cliente, análisis y calificación jurídica, investigación de normas y jurisprudencia, estrategia procesal, expediente ficticio, redacción de la demanda o acusación, gestión de la prueba, simulación de audiencia, negociación y salida alternativa, informe al cliente y reflexión sobre el desempeño.
+Este módulo estudia la justicia desde sus fallas. Enseña un método para analizar casos históricos de manera crítica, sin quedarse en el relato, y se pregunta por qué ocurren los errores judiciales: pruebas defectuosas, reconocimientos equivocados, confesiones falsas, ciencia dudosa, presión pública, mala defensa o sesgos de quienes deciden.
 
-A ello se agregan clases de simulaciones: juicio simulado completo, tribunal simulado de argumentación, deposiciones (institución del sistema estadounidense, con fines comparados), negociación, mediación y arbitraje con roles, audiencias progresivas, revisión por un equipo contrario y evaluación con rúbricas. Hay simulaciones específicas de audiencias penales (chilenas y estadounidenses), laborales, civiles y de familia, y clases de estrategia: fortaleza del caso, riesgos, defensa y acusación, reuniones de crisis y árboles de decisión.
+Se revisan los mecanismos que permiten corregir un error, como la revisión de sentencias de condenas erróneas, y la responsabilidad del Estado por error judicial. Se estudian juicios históricos y su impacto institucional, las crisis de confianza que producen y las reformas procesales motivadas por casos emblemáticos. La idea es entender cómo un hecho aislado puede llevar a cambios profundos en las reglas.
 
-La clínica de interés público añade litigio estratégico y trabajo con comunidades. Todo ocurre con casos FICTICIOS y sin datos personales. Quien lo termina ha pasado por el ciclo completo varias veces y puede llevar un caso con orden, evaluar sus riesgos y presentar sus decisiones con claridad.
+El módulo termina con lecciones de prevención y buenas prácticas, cómo reducir errores con mejores procedimientos de reconocimiento, control de pruebas periciales, defensa efectiva y transparencia. Los casos que se usan son FICTICIOS o descritos de manera general, sin datos personales ni expedientes reales; toda referencia a hechos históricos reales se verifica en fuente oficial. Se busca formar criterio, no escandalizar: aprender de los errores para ejercer con más cuidado.
 
 ![Recorrido de las clases del módulo 82](../../assets/modulos/modulo-82-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Es el módulo de síntesis práctica del bloque. Viene después de escritura, oratoria, prueba, profesiones, ética, gestión, tribunales, tecnología y casos históricos, y los usa todos a la vez. Por eso va al final: sin esas piezas, la simulación sería solo un juego de roles.
+Este módulo viene después de prueba, ética y tecnología, porque necesita sus herramientas: para entender un error judicial hay que saber qué es una prueba pericial, cómo se valora un testimonio y qué deberes tiene cada profesional. Es una mirada de síntesis y de crítica dentro del bloque de práctica profesional.
 
-Da por sabidos los procesos civil, penal, laboral y de familia, y las técnicas de redacción y de interrogatorio. Se apoya en lo comparado: algunas simulaciones usan audiencias estadounidenses para contrastar con las chilenas.
+Da por sabidos los conceptos de debido proceso, prueba ilícita, valoración y recursos. No exige conocimientos de historia, aunque las clases dan el contexto necesario.
 
-Habilita el proyecto final, donde se llevará un caso completo con juicio, recursos y ejecución, y prepara al lector para los módulos de materias especiales, que se estudian con esa mentalidad práctica. En este lugar de la ruta, el estudiante deja de aprender reglas aisladas y empieza a usarlas.
+Habilita los módulos de clínica jurídica y proyecto final, donde se aplican las lecciones de prevención, y el módulo de estadística, que profundiza en los errores de razonamiento sobre probabilidades. También conversa con el de sociología jurídica, que estudia la confianza en las instituciones.
 
 ## 🧰 Antes de empezar
 
-Se espera haber leído los módulos previos del bloque de práctica, o al menos manejar sus ideas centrales. No se requiere experiencia real. Las simulaciones se hacen con roles rotativos, para que todos pasen por defensa, acusación, juez y observador.
+Conviene tener ánimo de análisis más que de juicio moral. Estudiar errores no significa buscar culpables, sino identificar factores que se repiten y que pueden evitarse. Se espera una actitud respetuosa hacia las personas afectadas.
 
-Hábitos propios: documentar cada actuación en un expediente ficticio, escribir objetivos antes de cada simulación y pedir retroalimentación concreta. Se aprende más de lo que sale mal que de lo que sale bien, así que se anotan los errores sin ocultarlos.
+Hábitos propios: ante cada caso, escribe una línea de tiempo y marca en qué momento pudo corregirse el error; clasifica las causas (prueba, procedimiento, decisión, defensa); y separa hechos comprobados de interpretaciones. Todo caso usado en las clases es FICTICIO o presentado en términos generales.
 
-Ningún caso usa personas ni expedientes reales; todos son FICTICIOS. Las reglas procesales de cada audiencia se verifican en la fuente oficial al desarrollar la clase.
+Cuando se mencione una reforma o una cifra, se verifica en la fuente oficial al desarrollar la clase; no se citan datos de memoria.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-82-01"></a>
-- **82-01 · Metodología de la clínica jurídica** — Explica cómo funciona una clínica jurídica y qué se aprende al trabajar con casos simulados.  
-  <sub>[← 81-13](modulo-81.md#clase-81-13) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-02 →](#clase-82-02)</sub>
+- **82-01 · Método de estudio de casos y su uso crítico** — Explica cómo se estudia un caso de manera crítica y cómo evitar extraer conclusiones apresuradas.  
+  <sub>[← 81-33](modulo-81.md#clase-81-33) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-02 →](#clase-82-02)</sub>
 <a id="clase-82-02"></a>
-- **82-02 · Entrevista al cliente y levantamiento de hechos** — Enseña a conversar con un cliente ficticio, ordenar los hechos y detectar lo importante. Es la práctica con casos ficticios de lo que el módulo de gestión del estudio explica como relación con el cliente.  
+- **82-02 · Causas de los errores judiciales** — Presenta las causas más comunes de los errores judiciales, desde fallas de prueba hasta presiones institucionales.  
   <sub>[← 82-01](#clase-82-01) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-03 →](#clase-82-03)</sub>
 <a id="clase-82-03"></a>
-- **82-03 · Análisis del caso y calificación jurídica** — Explica cómo transformar hechos en categorías jurídicas y escoger una calificación adecuada.  
+- **82-03 · Condenas erróneas y revisión de sentencias** — Explica cómo se corrige una condena equivocada y qué vías de revisión existen.  
   <sub>[← 82-02](#clase-82-02) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-04 →](#clase-82-04)</sub>
 <a id="clase-82-04"></a>
-- **82-04 · Investigación de normas y jurisprudencia aplicable** — Enseña a buscar normas y sentencias en fuentes oficiales y a registrar lo hallado.  
+- **82-04 · Reconocimiento de testigos y confesiones falsas** — Describe por qué la memoria falla y por qué se pueden producir confesiones falsas.  
   <sub>[← 82-03](#clase-82-03) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-05 →](#clase-82-05)</sub>
 <a id="clase-82-05"></a>
-- **82-05 · Diseño de la estrategia procesal** — Muestra cómo fijar objetivos, elegir vías y planificar las etapas del caso.  
+- **82-05 · Prueba pericial defectuosa y ciencia dudosa** — Explica cómo una pericia débil puede influir en una decisión y cómo prevenirlo.  
   <sub>[← 82-04](#clase-82-04) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-06 →](#clase-82-06)</sub>
 <a id="clase-82-06"></a>
-- **82-06 · Elaboración del expediente ficticio** — Enseña a armar un expediente simulado completo con sus documentos.  
+- **82-06 · Juicios históricos y su impacto institucional** — Muestra cómo ciertos procesos marcaron a las instituciones y qué enseñan hoy.  
   <sub>[← 82-05](#clase-82-05) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-07 →](#clase-82-07)</sub>
 <a id="clase-82-07"></a>
-- **82-07 · Redacción de la demanda o acusación del caso** — Guía la redacción del escrito inicial con base en los hechos y la norma.  
+- **82-07 · Crisis de confianza en el sistema judicial** — Describe qué ocurre cuando la ciudadanía duda de sus tribunales y cómo se recupera la confianza.  
   <sub>[← 82-06](#clase-82-06) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-08 →](#clase-82-08)</sub>
 <a id="clase-82-08"></a>
-- **82-08 · Gestión de la prueba del caso** — Enseña a seleccionar, ordenar y presentar las pruebas de un caso simulado.  
+- **82-08 · Reformas procesales motivadas por casos emblemáticos** — Explica cómo hechos que conmovieron a la sociedad dieron lugar a cambios legales.  
   <sub>[← 82-07](#clase-82-07) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-09 →](#clase-82-09)</sub>
 <a id="clase-82-09"></a>
-- **82-09 · Simulación de audiencia** — Propone un ensayo de audiencia con roles y retroalimentación.  
+- **82-09 · Responsabilidad del Estado por error judicial** — Presenta los principios por los cuales el Estado puede tener que reparar un error de la justicia. Se verifican las normas en la fuente oficial.  
   <sub>[← 82-08](#clase-82-08) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-10 →](#clase-82-10)</sub>
 <a id="clase-82-10"></a>
-- **82-10 · Negociación y salida alternativa del conflicto** — Explica cómo buscar un acuerdo o una salida distinta al juicio y cómo documentarla.  
+- **82-10 · Lecciones de prevención y buenas prácticas** — Sintetiza prácticas que reducen el riesgo de errores y mejoran la calidad de la justicia.  
   <sub>[← 82-09](#clase-82-09) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-11 →](#clase-82-11)</sub>
 <a id="clase-82-11"></a>
-- **82-11 · Informe al cliente y evaluación de riesgos** — Enseña cómo informar al cliente sobre opciones, probabilidades y riesgos.  
+- **82-11 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 82-10](#clase-82-10) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-12 →](#clase-82-12)</sub>
 <a id="clase-82-12"></a>
-- **82-12 · Reflexión crítica sobre el desempeño** — Guía un ejercicio de autoevaluación para identificar logros y mejoras.  
+- **82-12 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 82-11](#clase-82-11) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-13 →](#clase-82-13)</sub>
 <a id="clase-82-13"></a>
-- **82-13 · Clínica de interés público: litigio estratégico y trabajo con comunidades** — Presenta cómo se trabaja con comunidades y casos de impacto colectivo, con respeto y límites.  
-  <sub>[← 82-12](#clase-82-12) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-14 →](#clase-82-14)</sub>
-<a id="clase-82-14"></a>
-- **82-14 · Investigación de hechos: plan de trabajo y reunión de fact-finding** — Enseña cómo planificar la búsqueda de hechos y conducir una reunión para reunirlos.  
-  <sub>[← 82-13](#clase-82-13) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-15 →](#clase-82-15)</sub>
-<a id="clase-82-15"></a>
-- **82-15 · Entrevista a testigos en la preparación del caso: contacto, registro y límites éticos** — Explica cómo contactar y entrevistar a testigos dentro de los límites éticos y cómo registrar lo dicho.  
-  <sub>[← 82-14](#clase-82-14) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-16 →](#clase-82-16)</sub>
-<a id="clase-82-16"></a>
-- **82-16 · Revisión documental sistemática: índices, cronologías y hallazgos** — Enseña a ordenar documentos con índices, cronologías y conclusiones.  
-  <sub>[← 82-15](#clase-82-15) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-17 →](#clase-82-17)</sub>
-<a id="clase-82-17"></a>
-- **82-17 · Simulación de conferencia previa y de deposición** — Propone una práctica con roles de reuniones previas y declaraciones fuera de la sala, instituciones del sistema estadounidense con fines comparados.  
-  <sub>[← 82-16](#clase-82-16) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-18 →](#clase-82-18)</sub>
-<a id="clase-82-18"></a>
-- **82-18 · Juicio simulado completo (mock trial): diseño, roles y evaluación** — Guía el diseño, la ejecución y la evaluación de un juicio simulado de principio a fin.  
-  <sub>[← 82-17](#clase-82-17) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-19 →](#clase-82-19)</sub>
-<a id="clase-82-19"></a>
-- **82-19 · Diseño de casos simulados de complejidad progresiva y rotación de roles** — Explica cómo construir casos de dificultad creciente y cómo rotar los roles.  
-  <sub>[← 82-18](#clase-82-18) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-20 →](#clase-82-20)</sub>
-<a id="clase-82-20"></a>
-- **82-20 · Tribunal simulado de argumentación (moot court): escrito y alegato oral** — Enseña a preparar un escrito y a presentar un alegato en un torneo simulado.  
-  <sub>[← 82-19](#clase-82-19) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-21 →](#clase-82-21)</sub>
-<a id="clase-82-21"></a>
-- **82-21 · Deposición simulada: preparación, examen y objeciones** — Propone una práctica de declaración simulada, institución del sistema estadounidense con fines comparados, con preparación, preguntas y objeciones.  
-  <sub>[← 82-20](#clase-82-20) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-22 →](#clase-82-22)</sub>
-<a id="clase-82-22"></a>
-- **82-22 · Simulaciones de negociación, mediación y arbitraje con roles** — Guía ejercicios de negociación, mediación y arbitraje con roles diferenciados.  
-  <sub>[← 82-21](#clase-82-21) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-23 →](#clase-82-23)</sub>
-<a id="clase-82-23"></a>
-- **82-23 · Audiencias simuladas progresivas: de la audiencia simple al juicio completo** — Presenta una secuencia de audiencias simuladas desde las más simples a las más complejas.  
-  <sub>[← 82-22](#clase-82-22) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-24 →](#clase-82-24)</sub>
-<a id="clase-82-24"></a>
-- **82-24 · Revisión crítica por equipo contrario (red team) del caso** — Explica cómo un equipo revisa críticamente el caso desde el punto de vista contrario.  
-  <sub>[← 82-23](#clase-82-23) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-25 →](#clase-82-25)</sub>
-<a id="clase-82-25"></a>
-- **82-25 · Evaluación objetiva de simulaciones: rúbricas, observadores y retroalimentación** — Enseña cómo evaluar una simulación con rúbricas, observadores y retroalimentación útil.  
-  <sub>[← 82-24](#clase-82-24) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-26 →](#clase-82-26)</sub>
-<a id="clase-82-26"></a>
-- **82-26 · Reuniones de estrategia del caso y de litigación: objetivos, teoría y plan de trabajo** — Guía reuniones para fijar objetivos, teoría del caso y plan de trabajo.  
-  <sub>[← 82-25](#clase-82-25) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-27 →](#clase-82-27)</sub>
-<a id="clase-82-27"></a>
-- **82-27 · Estrategia de defensa y de acusación: decisiones clave y límites legítimos** — Presenta decisiones estratégicas de defensa y acusación y sus límites éticos.  
-  <sub>[← 82-26](#clase-82-26) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-28 →](#clase-82-28)</sub>
-<a id="clase-82-28"></a>
-- **82-28 · Evaluación de la fortaleza del caso y análisis de riesgos procesales** — Enseña a estimar las fortalezas del caso y los riesgos de proceso.  
-  <sub>[← 82-27](#clase-82-27) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-29 →](#clase-82-29)</sub>
-<a id="clase-82-29"></a>
-- **82-29 · Revisión de precedentes y de escritos antes de su presentación** — Explica cómo revisar escritos y antecedentes antes de presentarlos.  
-  <sub>[← 82-28](#clase-82-28) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-30 →](#clase-82-30)</sub>
-<a id="clase-82-30"></a>
-- **82-30 · Reunión de crisis jurídica y decisión con el cliente sobre el curso del caso** — Propone una reunión de decisión con un cliente ficticio ante una situación jurídica grave.  
-  <sub>[← 82-29](#clase-82-29) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-31 →](#clase-82-31)</sub>
-<a id="clase-82-31"></a>
-- **82-31 · Matrices y árboles de decisión y análisis de costos y beneficios en la litigación** — Presenta herramientas gráficas para comparar opciones y calcular costos y beneficios.  
-  <sub>[← 82-30](#clase-82-30) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-32 →](#clase-82-32)</sub>
-<a id="clase-82-32"></a>
-- **82-32 · Simulación de audiencias penales estadounidenses: arraignment, fianza y voir dire** — Propone una práctica comparada de audiencias penales estadounidenses con roles y objetivos.  
-  <sub>[← 82-31](#clase-82-31) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-33 →](#clase-82-33)</sub>
-<a id="clase-82-33"></a>
-- **82-33 · Simulación de audiencias penales chilenas: control de detención y formalización** — Propone una práctica de audiencias penales chilenas, centrada en control de detención y formalización.  
-  <sub>[← 82-32](#clase-82-32) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-34 →](#clase-82-34)</sub>
-<a id="clase-82-34"></a>
-- **82-34 · Simulación de audiencia laboral: preparatoria, conciliación y juicio** — Propone una práctica de audiencia laboral con sus etapas principales.  
-  <sub>[← 82-33](#clase-82-33) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-35 →](#clase-82-35)</sub>
-<a id="clase-82-35"></a>
-- **82-35 · Simulación de comparendo civil: conciliación y prueba testimonial** — Propone una práctica de audiencia civil con conciliación y prueba de testigos.  
-  <sub>[← 82-34](#clase-82-34) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-36 →](#clase-82-36)</sub>
-<a id="clase-82-36"></a>
-- **82-36 · Simulación de audiencia de familia: alimentos y cuidado personal** — Propone una práctica de audiencia de familia sobre alimentos y cuidado personal con casos ficticios.  
-  <sub>[← 82-35](#clase-82-35) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-37 →](#clase-82-37)</sub>
-<a id="clase-82-37"></a>
-- **82-37 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 82-36](#clase-82-36) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-38 →](#clase-82-38)</sub>
-<a id="clase-82-38"></a>
-- **82-38 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 82-37](#clase-82-37) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-39 →](#clase-82-39)</sub>
-<a id="clase-82-39"></a>
-- **82-39 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 82-38](#clase-82-38) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [83-01 →](modulo-83.md#clase-83-01)</sub>
+- **82-13 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 82-12](#clase-82-12) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [83-01 →](modulo-83.md#clase-83-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Clínica jurídica
+### Error judicial
 
-Es un espacio de aprendizaje en que se trabaja sobre casos con supervisión. Es como el internado de un estudiante de medicina: se aplica lo aprendido con guía.
+Es una decisión que condena o absuelve de modo equivocado por fallas de prueba, de procedimiento o de razonamiento. Ejemplo FICTICIO: se condena a una persona por un reconocimiento hecho en malas condiciones.
 
-### Expediente ficticio
+### Revisión de sentencias
 
-Es el conjunto ordenado de escritos, pruebas y resoluciones de un caso inventado. Permite practicar sin dañar a nadie.
+Es el mecanismo excepcional para reabrir una condena cuando aparecen hechos nuevos o se demuestra un error grave.
 
-### Rúbrica
+### Confesión falsa
 
-Es una tabla que describe qué se espera en cada nivel de desempeño. Hace objetiva la evaluación de una simulación.
+Es una confesión que no refleja los hechos, producto de presión, engaño o vulnerabilidad. Por eso se exigen garantías al tomar declaraciones.
 
-### Revisión del equipo contrario
+### Ciencia dudosa
 
-Un grupo ataca el caso para encontrar sus debilidades antes del juicio. Ejemplo FICTICIO: el equipo contrario muestra que una prueba clave depende de un solo testigo.
+Son métodos periciales sin base científica sólida que se presentan con falsa certeza. Se combate exigiendo validez y tasas de error.
 
-### Árbol de decisión
+### Reforma motivada por un caso
 
-Es un esquema que muestra opciones, probabilidades y costos. Ayuda a decidir si conviene conciliar, litigar o recurrir.
+Una crisis puede llevar a cambiar leyes y prácticas. El análisis pregunta si el cambio corrigió la causa del problema o solo respondió a la presión.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Tomar la simulación como un ejercicio de actuación. | Se evalúa el razonamiento y la técnica, no el dramatismo. |
-| Saltarse la entrevista y empezar por la demanda. | Sin hechos bien levantados, la calificación jurídica será débil. |
-| Preparar solo el escrito y no la prueba. | El caso se gana con prueba pertinente y bien incorporada. |
-| Negociar sin conocer la mejor y la peor alternativa. | Se estima el resultado probable en juicio antes de negociar. |
-| Ignorar los comentarios de los observadores. | La retroalimentación es la parte central del aprendizaje. |
-| Usar un caso real como material de práctica. | Se trabaja solo con casos FICTICIOS y sin datos personales. |
+| Culpar a una sola persona de un error colectivo. | Los errores suelen tener varias causas encadenadas. |
+| Creer que un buen testigo no se equivoca. | El reconocimiento y la memoria son falibles; se exigen procedimientos que reduzcan los errores. |
+| Aceptar una pericia por la autoridad del perito. | Se evalúa el método, la validez y el margen de error. |
+| Reformar solo por impulso mediático. | Una reforma necesita diagnóstico y evaluación; la clase muestra cómo analizar su efecto. |
+| Confundir revisión de sentencia con una tercera instancia. | Es un recurso excepcional con causales específicas, que se verifican en la fuente. |
+| Usar casos reales sin verificar fuentes oficiales. | Se trabaja con casos FICTICIOS o con hechos verificables en sitios institucionales. |
 
 ## ✅ Al terminar podrás
 
-- conducirás una entrevista y levantarás los hechos de un caso
-- calificarás jurídicamente un conflicto y elegirás la vía procesal
-- armarás un expediente ficticio con escritos y prueba
-- participarás en una audiencia simulada con rol claro
-- evaluarás riesgos y propondrás una salida negociada
-- presentarás un informe al cliente con lenguaje claro
-- reflexionarás sobre tu desempeño con criterios objetivos
+- analizarás un caso de error judicial con un método ordenado
+- distinguirás las causas principales de un error judicial
+- explicarás cómo funciona la revisión de sentencias
+- evaluarás críticamente la prueba pericial y los reconocimientos
+- reconocerás cómo los casos emblemáticos impulsan reformas
+- explicarás la responsabilidad del Estado por error judicial
+- propondrás medidas de prevención y buenas prácticas
 
 ## 📚 Cómo estudiar el módulo
 
-Avanza por rondas. En la primera, un caso simple de principio a fin. En la segunda, un caso más complejo con audiencia. En la tercera, una simulación de juicio con roles rotativos. Después de cada ronda, completa la rúbrica y escribe tres mejoras concretas.
+Estudia el método de casos en la primera clase y aplícalo a cada una de las siguientes. Para cada caso FICTICIO haz una ficha: hechos, decisión, error, causas, medidas posibles. Al final del módulo, compara tus fichas para detectar patrones.
 
-Usa el laboratorio adversarial para someter tu caso al equipo contrario y a una IA que intente refutarlo, verificando sus citas en la fuente. La evaluación aplicada es un mini proyecto con entrevista, escrito y simulación. Guarda todo en un portafolio, que será base del proyecto final.
+En el laboratorio adversarial toma una narración de IA sobre un caso histórico y verifica cada dato en fuente oficial; verás cuánto se adorna. La evaluación aplicada pide diseñar un procedimiento de prevención para un tipo de error (reconocimiento o pericia). Anota al cierre las fuentes que debas volver a consultar.
 
 ## 🏛️ Fuentes del módulo
 
@@ -229,11 +151,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Poder Judicial](https://www.pjud.cl) | Modelos de audiencias y estadísticas |
-| [Defensoría Penal Pública](https://www.dpp.cl) | Práctica de defensa y audiencias penales |
-| [Ministerio Público](https://www.fiscaliadechile.cl) | Práctica de acusación e investigación |
-| [Dirección del Trabajo](https://www.dt.gob.cl) | Procedimientos laborales previos y conciliación |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Textos vigentes de normas procesales |
+| [Poder Judicial](https://www.pjud.cl) | Sentencias y organización de la justicia |
+| [Defensoría Penal Pública](https://www.dpp.cl) | Defensa y casos de condenas erróneas |
+| [Servicio Médico Legal](https://www.sml.gob.cl) | Pericias médicas y forenses |
+| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Garantías de las personas en el proceso |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Historia de las reformas procesales |
 
 ## 🔗 Dónde encaja
 
@@ -241,9 +163,8 @@ Este módulo pertenece al [bloque H](../bloques/H/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 73 · Escritura jurídica y técnica legislativa](modulo-73.md)
-- [Módulo 74 · Oratoria, alegatos e interrogatorios](modulo-74.md)
-- [Módulo 75 · Teoría y estrategia de la prueba](modulo-75.md)
+- [Módulo 76 · Teoría y estrategia de la prueba](modulo-76.md)
+- [Módulo 78 · Ética y deontología profesional](modulo-78.md)
 
 ## 📚 Clases
 
@@ -251,100 +172,69 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 82-01 | Metodología de la clínica jurídica | contenido | planificada |
-| 82-02 | Entrevista al cliente y levantamiento de hechos | contenido | planificada |
-| 82-03 | Análisis del caso y calificación jurídica | contenido | planificada |
-| 82-04 | Investigación de normas y jurisprudencia aplicable | contenido | planificada |
-| 82-05 | Diseño de la estrategia procesal | contenido | planificada |
-| 82-06 | Elaboración del expediente ficticio | contenido | planificada |
-| 82-07 | Redacción de la demanda o acusación del caso | contenido | planificada |
-| 82-08 | Gestión de la prueba del caso | contenido | planificada |
-| 82-09 | Simulación de audiencia | contenido | planificada |
-| 82-10 | Negociación y salida alternativa del conflicto | contenido | planificada |
-| 82-11 | Informe al cliente y evaluación de riesgos | contenido | planificada |
-| 82-12 | Reflexión crítica sobre el desempeño | contenido | planificada |
-| 82-13 | Clínica de interés público: litigio estratégico y trabajo con comunidades | contenido | planificada |
-| 82-14 | Investigación de hechos: plan de trabajo y reunión de fact-finding | contenido | planificada |
-| 82-15 | Entrevista a testigos en la preparación del caso: contacto, registro y límites éticos | contenido | planificada |
-| 82-16 | Revisión documental sistemática: índices, cronologías y hallazgos | contenido | planificada |
-| 82-17 | Simulación de conferencia previa y de deposición | contenido | planificada |
-| 82-18 | Juicio simulado completo (mock trial): diseño, roles y evaluación | contenido | planificada |
-| 82-19 | Diseño de casos simulados de complejidad progresiva y rotación de roles | contenido | planificada |
-| 82-20 | Tribunal simulado de argumentación (moot court): escrito y alegato oral | contenido | planificada |
-| 82-21 | Deposición simulada: preparación, examen y objeciones | contenido | planificada |
-| 82-22 | Simulaciones de negociación, mediación y arbitraje con roles | contenido | planificada |
-| 82-23 | Audiencias simuladas progresivas: de la audiencia simple al juicio completo | contenido | planificada |
-| 82-24 | Revisión crítica por equipo contrario (red team) del caso | contenido | planificada |
-| 82-25 | Evaluación objetiva de simulaciones: rúbricas, observadores y retroalimentación | contenido | planificada |
-| 82-26 | Reuniones de estrategia del caso y de litigación: objetivos, teoría y plan de trabajo | contenido | planificada |
-| 82-27 | Estrategia de defensa y de acusación: decisiones clave y límites legítimos | contenido | planificada |
-| 82-28 | Evaluación de la fortaleza del caso y análisis de riesgos procesales | contenido | planificada |
-| 82-29 | Revisión de precedentes y de escritos antes de su presentación | contenido | planificada |
-| 82-30 | Reunión de crisis jurídica y decisión con el cliente sobre el curso del caso | contenido | planificada |
-| 82-31 | Matrices y árboles de decisión y análisis de costos y beneficios en la litigación | contenido | planificada |
-| 82-32 | Simulación de audiencias penales estadounidenses: arraignment, fianza y voir dire | contenido | planificada |
-| 82-33 | Simulación de audiencias penales chilenas: control de detención y formalización | contenido | planificada |
-| 82-34 | Simulación de audiencia laboral: preparatoria, conciliación y juicio | contenido | planificada |
-| 82-35 | Simulación de comparendo civil: conciliación y prueba testimonial | contenido | planificada |
-| 82-36 | Simulación de audiencia de familia: alimentos y cuidado personal | contenido | planificada |
-| 82-37 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 82-38 | Evaluación aplicada | cierre | planificada |
-| 82-39 | Integración y control de vigencia | cierre | planificada |
+| 82-01 | Método de estudio de casos y su uso crítico | contenido | planificada |
+| 82-02 | Causas de los errores judiciales | contenido | planificada |
+| 82-03 | Condenas erróneas y revisión de sentencias | contenido | planificada |
+| 82-04 | Reconocimiento de testigos y confesiones falsas | contenido | planificada |
+| 82-05 | Prueba pericial defectuosa y ciencia dudosa | contenido | planificada |
+| 82-06 | Juicios históricos y su impacto institucional | contenido | planificada |
+| 82-07 | Crisis de confianza en el sistema judicial | contenido | planificada |
+| 82-08 | Reformas procesales motivadas por casos emblemáticos | contenido | planificada |
+| 82-09 | Responsabilidad del Estado por error judicial | contenido | planificada |
+| 82-10 | Lecciones de prevención y buenas prácticas | contenido | planificada |
+| 82-11 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 82-12 | Evaluación aplicada | cierre | planificada |
+| 82-13 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-39 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
+34 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
 
-- **[aprendizaje experiencial](../../docs/glosarios/letra-a.md):** Aprender haciendo y luego pensando en lo que se hizo.
-- **[árbol de decisión](../../docs/glosarios/letra-a.md):** Diagrama de opciones y consecuencias posibles para decidir mejor.
-- **[calificación jurídica](../../docs/glosarios/letra-c.md):** Decidir qué figura legal corresponde a los hechos de un caso.
-- **[carpeta del caso ficticio](../../docs/glosarios/letra-c.md):** El conjunto ordenado de antecedentes inventados para practicar.
-- **[clínica de interés público](../../docs/glosarios/letra-c.md):** Proyecto donde estudiantes ayudan a causas que benefician a comunidades.
-- **[clínica jurídica](../../docs/glosarios/letra-c.md):** Espacio de aprendizaje donde estudiantes trabajan casos reales o simulados bajo supervisión.
-- **[conferencia de preparación del juicio](../../docs/glosarios/letra-c.md):** Reunión previa para ordenar qué se discute y qué prueba se presentará.
-- **[conflicto de interés en la clínica](../../docs/glosarios/letra-c.md):** Cuando atender a alguien choca con deberes hacia otro o con intereses propios.
-- **[cronología del caso](../../docs/glosarios/letra-c.md):** Los hechos ordenados por fecha para ver qué pasó primero.
-- **[derivación del caso](../../docs/glosarios/letra-d.md):** Enviar a la persona a quien sí puede atender su problema.
-- **[dificultad progresiva](../../docs/glosarios/letra-d.md):** Empezar con casos simples y subir poco a poco.
-- **[encargo profesional simulado](../../docs/glosarios/letra-e.md):** Definir qué pide el cliente ficticio y hasta dónde llega el servicio.
-- **[equipo adversarial](../../docs/glosarios/letra-e.md):** Grupo que ataca tu propio caso para encontrar sus puntos débiles antes que la contraparte.
-- **[escucha activa](../../docs/glosarios/letra-e.md):** Atender de verdad: preguntar, resumir y confirmar lo entendido.
-- **[estrategia probatoria](../../docs/glosarios/letra-e.md):** Plan de qué pruebas presentar y cómo, para demostrar lo que la parte necesita probar.
-- **[evaluación de riesgos del caso](../../docs/glosarios/letra-e.md):** Cálculo de qué puede salir bien o mal en un caso.
-- **[expediente ficticio](../../docs/glosarios/letra-e.md):** Carpeta de práctica con un caso inventado para ejercitar el trabajo del abogado.
-- **[guion de simulación](../../docs/glosarios/letra-g.md):** Documento con los hechos, roles y reglas de un ejercicio.
-- **[hoja de hechos](../../docs/glosarios/letra-h.md):** Resumen ordenado de lo que pasó, con su fuente y lo que aún falta.
-- **[índice de documentos](../../docs/glosarios/letra-i.md):** Lista numerada de papeles y archivos del caso para encontrarlos rápido.
-- **[informe al cliente](../../docs/glosarios/letra-i.md):** Explicación escrita u oral al cliente sobre el estado y riesgos de su caso.
-- **[litigio de alto impacto](../../docs/glosarios/letra-l.md):** Caso elegido para producir un cambio más allá de las partes.
-- **[litigio estratégico](../../docs/glosarios/letra-l.md):** Llevar un caso a tribunales para lograr cambios que beneficien a muchas personas.
-- **[matriz de hechos y pruebas](../../docs/glosarios/letra-m.md):** Cuadro que une cada hecho con la prueba que lo demuestra.
-- **[mejor alternativa a un acuerdo negociado](../../docs/glosarios/letra-m.md):** La mejor opción que tienes si la negociación fracasa.
-- **[memorando de análisis del caso](../../docs/glosarios/letra-m.md):** Informe interno que resume hechos, derecho, riesgos y camino recomendado.
-- **[observador de la simulación](../../docs/glosarios/letra-o.md):** Participante que no actúa: mira, anota y comenta.
-- **[ofrecimiento de prueba](../../docs/glosarios/letra-o.md):** Etapa en que las partes dicen qué pruebas quieren presentar en el juicio.
-- **[pregunta de embudo](../../docs/glosarios/letra-p.md):** Partir con preguntas amplias y luego ir a los detalles.
-- **[preparación de testigos](../../docs/glosarios/letra-p.md):** Explicar al testigo cómo será la audiencia, sin decirle qué contar.
-- **[punto débil del caso](../../docs/glosarios/letra-p.md):** El aspecto donde la propia posición es más fácil de atacar.
-- **[retroalimentación formativa](../../docs/glosarios/letra-r.md):** Comentarios concretos dados a tiempo para mejorar, no solo para poner nota.
-- **[rol asignado](../../docs/glosarios/letra-r.md):** El papel que cada uno representa en la simulación.
-- **[rotación de roles](../../docs/glosarios/letra-r.md):** Turnarse para hacer de demandante, demandado, testigo o juez.
-- **[rúbrica de evaluación](../../docs/glosarios/letra-r.md):** Tabla con los criterios y niveles para calificar un desempeño.
-- **[sesión de cierre reflexivo](../../docs/glosarios/letra-s.md):** Conversación después del ejercicio sobre qué salió bien y qué cambiar.
-- **[simulación de audiencia](../../docs/glosarios/letra-s.md):** Práctica en que estudiantes actúan una audiencia como si fuera real.
-- **[supervisión clínica](../../docs/glosarios/letra-s.md):** Un abogado o docente con experiencia revisa y orienta lo que hace el estudiante.
-- **[tribunal simulado](../../docs/glosarios/letra-t.md):** Personas que hacen de jueces en un ejercicio y resuelven o comentan.
+- **[administración doble ciego del reconocimiento](../../docs/glosarios/letra-a.md):** Quien muestra las fotos tampoco sabe quién es el sospechoso.
+- **[análisis de incidentes sin culpa](../../docs/glosarios/letra-a.md):** Revisar un error para aprender de él, sin partir buscando a quién castigar.
+- **[caso emblemático](../../docs/glosarios/letra-c.md):** Caso muy conocido que provocó cambios o debates en el sistema.
+- **[causa raíz](../../docs/glosarios/letra-c.md):** La razón de fondo por la que algo falló, no solo el último tropiezo.
+- **[ciencia dudosa](../../docs/glosarios/letra-c.md):** Pruebas periciales sin base científica sólida.
+- **[condena errónea](../../docs/glosarios/letra-c.md):** Condena de una persona que en realidad no cometió el delito.
+- **[confesión falsa](../../docs/glosarios/letra-c.md):** Declaración de culpa de alguien que no cometió el hecho, por presión o error.
+- **[confesión inducida](../../docs/glosarios/letra-c.md):** Admitir un hecho porque la forma del interrogatorio empuja a hacerlo.
+- **[confianza del testigo](../../docs/glosarios/letra-c.md):** La seguridad con que alguien afirma algo no garantiza que sea cierto.
+- **[contaminación de la muestra](../../docs/glosarios/letra-c.md):** Cuando a una muestra le llega material ajeno y el resultado deja de ser confiable.
+- **[contaminación del testimonio](../../docs/glosarios/letra-c.md):** Cuando lo que el testigo oye o ve después termina metido en su recuerdo.
+- **[crisis institucional](../../docs/glosarios/letra-c.md):** Momento en que una institución deja de funcionar o de ser creída como antes.
+- **[efecto de focalización en el arma](../../docs/glosarios/letra-e.md):** Un arma acapara la atención y se recuerdan peor otros detalles.
+- **[entrevista investigativa no sugestiva](../../docs/glosarios/letra-e.md):** Preguntar de forma abierta para que la persona cuente, sin ponerle palabras en la boca.
+- **[error judicial](../../docs/glosarios/letra-e.md):** Decisión de un tribunal que resulta equivocada. Solo en casos graves y declarados por la Corte Suprema, como una condena injustificada en lo penal, da derecho a indemnización del Estado.
+- **[evidencia exculpatoria](../../docs/glosarios/letra-e.md):** Antecedente que ayuda a mostrar que la persona no es responsable.
+- **[exoneración](../../docs/glosarios/letra-e.md):** Reconocer que una persona condenada o acusada no era responsable.
+- **[incentivo del testigo](../../docs/glosarios/letra-i.md):** Beneficio que puede llevar a alguien a declarar lo que conviene.
+- **[juicio paralelo](../../docs/glosarios/letra-j.md):** Cuando los medios o las redes «condenan» a alguien antes que el tribunal.
+- **[legitimidad judicial](../../docs/glosarios/letra-l.md):** La razón por la que la gente acepta las decisiones de los jueces.
+- **[memoria histórica judicial](../../docs/glosarios/letra-m.md):** Recordar cómo actuó la justicia en momentos graves para no repetir sus faltas.
+- **[método del caso](../../docs/glosarios/letra-m.md):** Aprender estudiando un asunto concreto: qué pasó, qué se decidió y qué habría podido hacerse mejor.
+- **[populismo penal](../../docs/glosarios/letra-p.md):** Responder a un caso que causa conmoción endureciendo penas sin estudiar si sirve.
+- **[reapertura del caso](../../docs/glosarios/letra-r.md):** Volver a examinar un asunto porque aparecen antecedentes nuevos.
+- **[reconocimiento de personas](../../docs/glosarios/letra-r.md):** Cuando un testigo señala a alguien como autor, por ejemplo en una rueda.
+- **[reforma reactiva](../../docs/glosarios/letra-r.md):** Cambio de reglas impulsado por un caso que causó gran impacto.
+- **[registro audiovisual del interrogatorio](../../docs/glosarios/letra-r.md):** Grabar el interrogatorio permite revisar después cómo se preguntó y qué se respondió.
+- **[responsabilidad del Estado por error judicial](../../docs/glosarios/letra-r.md):** Posibilidad de que el Estado indemnice a quien fue perjudicado por una decisión judicial errónea.
+- **[retroalimentación al testigo](../../docs/glosarios/letra-r.md):** Decirle al testigo que «acertó» y con eso inflar su seguridad.
+- **[revisión integral de condenas](../../docs/glosarios/letra-r.md):** Equipo o proceso que examina si una condena pudo ser errónea.
+- **[rueda de reconocimiento](../../docs/glosarios/letra-r.md):** Pedir al testigo que señale a la persona entre varias parecidas.
+- **[sesgo de resultado](../../docs/glosarios/letra-s.md):** Juzgar una decisión solo por cómo terminó, no por lo que se sabía al tomarla.
+- **[sesgo de visión de túnel](../../docs/glosarios/letra-s.md):** Aferrarse a una sola explicación y dejar de mirar las demás.
+- **[sobreafirmación pericial](../../docs/glosarios/letra-s.md):** Cuando el perito dice con más seguridad de lo que su método permite.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 82-37. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 82-38, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 82-11. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 82-12, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Litigación](../../rutas/litigacion.md)
-- [Derechos humanos y litigio de interés público](../../rutas/derechos-humanos.md)
+- [Judicatura](../../rutas/judicatura.md)
+- [Académico](../../rutas/academico.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

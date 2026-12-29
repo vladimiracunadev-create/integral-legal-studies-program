@@ -1,0 +1,286 @@
+[
+ {
+  "termino": "ius",
+  "simple": "«Derecho»: lo que es justo y exigible según el orden romano.",
+  "tecnica": "Conjunto de reglas y posiciones reconocidas jurídicamente en Roma, distinguido progresivamente del fas o esfera religiosa.",
+  "modulos": [
+   3
+  ]
+ },
+ {
+  "termino": "fas",
+  "simple": "«Lo lícito ante los dioses»: el ámbito de lo religioso.",
+  "tecnica": "Esfera de lo permitido por la religión romana, que en la época arcaica aparece estrechamente unida al Derecho de los pontífices.",
+  "modulos": [
+   3
+  ],
+  "confundir": "No equivale a la moral actual."
+ },
+ {
+  "termino": "iurisprudentia",
+  "simple": "«Saber del Derecho» de los juristas.",
+  "tecnica": "Actividad de los juristas romanos que respondían consultas, asesoraban y escribían, desarrollando reglas a partir de casos, con auge en la época clásica.",
+  "modulos": [
+   3
+  ],
+  "confundir": "Hoy «jurisprudencia» alude a las decisiones de los tribunales."
+ },
+ {
+  "termino": "responsa prudentium",
+  "simple": "«Respuestas de los entendidos» a casos consultados.",
+  "tecnica": "Dictámenes de juristas sobre casos concretos, que en el Principado adquirieron en ciertos casos un peso reconocido como fuente del Derecho.",
+  "modulos": [
+   3
+  ],
+  "confundir": "La doctrina chilena actual no obliga al juez."
+ },
+ {
+  "termino": "edictum",
+  "simple": "«Edicto»: anuncio del magistrado sobre cómo actuaría.",
+  "tecnica": "Proclama con que un magistrado, en especial el pretor, informaba las acciones y remedios que concedería durante su cargo; se consolidó bajo Adriano.",
+  "modulos": [
+   3
+  ]
+ },
+ {
+  "termino": "Instituciones de Gayo",
+  "simple": "Manual romano de enseñanza del siglo II.",
+  "tecnica": "Obra elemental del jurista Gayo, conocida sobre todo por un palimpsesto de Verona, que ordena la materia en personas, cosas y acciones.",
+  "modulos": [
+   3
+  ]
+ },
+ {
+  "termino": "status",
+  "simple": "«Estado»: posición de la persona ante el Derecho.",
+  "tecnica": "Condición determinada por la libertad, la ciudadanía y la posición familiar, de la que dependía la capacidad jurídica de cada individuo en Roma.",
+  "modulos": [
+   3
+  ],
+  "confundir": "Hoy las personas son iguales en dignidad y derechos."
+ },
+ {
+  "termino": "capitis deminutio",
+  "simple": "«Disminución de cabeza»: cambio o pérdida de estado.",
+  "tecnica": "Alteración del estado de una persona por pérdida de la libertad, de la ciudadanía o de su posición familiar, con efectos sobre su capacidad y sus vínculos.",
+  "modulos": [
+   3
+  ],
+  "confundir": "No existe en el Derecho chileno."
+ },
+ {
+  "termino": "pater familias",
+  "simple": "Jefe de familia: quien no estaba bajo poder de otro.",
+  "tecnica": "Varón ciudadano sui iuris titular de la potestad sobre su grupo familiar y de su patrimonio, con poderes que se fueron limitando con el tiempo.",
+  "modulos": [
+   3
+  ],
+  "confundir": "No equivale al padre actual, cuya función se ejerce en interés del hijo."
+ },
+ {
+  "termino": "patria potestas",
+  "simple": "«Potestad paterna» sobre los descendientes.",
+  "tecnica": "Poder del pater familias sobre sus descendientes, de amplio contenido personal y patrimonial en la época arcaica y progresivamente restringido.",
+  "modulos": [
+   3
+  ],
+  "confundir": "La patria potestad chilena actual es otra institución."
+ },
+ {
+  "termino": "manumissio",
+  "simple": "«Manumisión»: acto de liberar a una persona esclavizada.",
+  "tecnica": "Liberación de un esclavo por su dueño mediante formas reconocidas, que lo convertía en liberto, con deberes residuales hacia quien lo liberó.",
+  "modulos": [
+   3
+  ],
+  "confundir": "La esclavitud está prohibida en Chile."
+ },
+ {
+  "termino": "peculium",
+  "simple": "Bienes que se dejaban administrar a un hijo o esclavo.",
+  "tecnica": "Patrimonio separado que el titular de la potestad permitía administrar a un sometido, del que podían derivarse responsabilidades limitadas hacia terceros.",
+  "modulos": [
+   3
+  ],
+  "confundir": "El peculio profesional del Código Civil es una figura distinta."
+ },
+ {
+  "termino": "adfectio maritalis",
+  "simple": "«Intención de ser cónyuges» sostenida en el tiempo.",
+  "tecnica": "Voluntad continua de tratarse como marido y mujer que, junto con la convivencia socialmente reconocida, caracterizaba el matrimonio romano.",
+  "modulos": [
+   3
+  ],
+  "confundir": "En Chile el matrimonio es un acto solemne."
+ },
+ {
+  "termino": "in iure cessio",
+  "simple": "Cesión fingida ante el magistrado.",
+  "tecnica": "Modo de transmitir derechos mediante un proceso aparente en que el adquirente reclamaba la cosa y el enajenante no se oponía ante el magistrado.",
+  "modulos": [
+   3
+  ]
+ },
+ {
+  "termino": "traditio",
+  "simple": "«Entrega» de la cosa con intención de transferir.",
+  "tecnica": "Entrega de una cosa apoyada en una justa causa, que transmitía el dominio de las res nec mancipi y que en el derecho justinianeo se generalizó.",
+  "modulos": [
+   3
+  ],
+  "confundir": "La tradición chilena tiene reglas propias, y para inmuebles exige inscripción."
+ },
+ {
+  "termino": "usucapio",
+  "simple": "Adquirir el dominio poseyendo durante cierto tiempo.",
+  "tecnica": "Modo civil de adquisición por posesión continuada con requisitos como cosa apta, justo título y buena fe, desarrollado desde las Doce Tablas.",
+  "modulos": [
+   3
+  ],
+  "confundir": "Los plazos y requisitos chilenos son otros."
+ },
+ {
+  "termino": "interdictum",
+  "simple": "«Interdicto»: orden rápida del pretor.",
+  "tecnica": "Mandato o prohibición del magistrado para proteger una situación, en especial la posesión, sin decidir todavía quién tenía el derecho de fondo.",
+  "modulos": [
+   3
+  ],
+  "confundir": "Los interdictos posesorios chilenos se regulan hoy por la ley."
+ },
+ {
+  "termino": "corpus y animus",
+  "simple": "La tenencia material y la intención del poseedor.",
+  "tecnica": "Elementos con que la doctrina explica la posesión a partir de las fuentes romanas, objeto de un célebre debate moderno entre Savigny e Ihering.",
+  "modulos": [
+   3
+  ],
+  "confundir": "La fórmula teórica es posterior a Roma."
+ },
+ {
+  "termino": "servitus",
+  "simple": "«Servidumbre»: carga sobre un predio ajeno.",
+  "tecnica": "Derecho real que permitía usar o impedir algo en un fundo en beneficio de otro, como pasar o conducir agua, con tipos rústicos y urbanos.",
+  "modulos": [
+   3
+  ]
+ },
+ {
+  "termino": "fiducia",
+  "simple": "Entrega del dominio en confianza, con pacto de devolver.",
+  "tecnica": "Transferencia formal de la propiedad como garantía o custodia, acompañada de un pacto de restitución, anterior a la prenda y la hipoteca en la práctica romana.",
+  "modulos": [
+   3
+  ],
+  "confundir": "No es el fideicomiso chileno."
+ },
+ {
+  "termino": "pignus",
+  "simple": "«Prenda»: cosa entregada como garantía.",
+  "tecnica": "Garantía real en que se entregaba la posesión de una cosa al acreedor, quien debía restituirla una vez satisfecha la deuda.",
+  "modulos": [
+   3
+  ]
+ },
+ {
+  "termino": "stipulatio",
+  "simple": "Promesa solemne hecha con pregunta y respuesta.",
+  "tecnica": "Contrato verbal en que una parte preguntaba si la otra prometía y esta respondía afirmativamente, de enorme flexibilidad para crear obligaciones.",
+  "modulos": [
+   3
+  ],
+  "confundir": "Hoy rige como regla la consensualidad."
+ },
+ {
+  "termino": "mutuum",
+  "simple": "«Mutuo»: préstamo de cosas que se consumen.",
+  "tecnica": "Contrato real por el cual se entregaban cosas fungibles para que el receptor devolviera otro tanto del mismo género y calidad.",
+  "modulos": [
+   3
+  ]
+ },
+ {
+  "termino": "commodatum",
+  "simple": "«Comodato»: préstamo gratuito de una cosa para usarla.",
+  "tecnica": "Contrato real en que se entregaba una cosa para un uso determinado y gratuito, con obligación de restituir la misma cosa.",
+  "modulos": [
+   3
+  ]
+ },
+ {
+  "termino": "emptio venditio",
+  "simple": "«Compraventa» como contrato consensual.",
+  "tecnica": "Contrato que se perfeccionaba con el acuerdo sobre cosa y precio y generaba obligaciones, sin transferir por sí mismo el dominio.",
+  "modulos": [
+   3
+  ]
+ },
+ {
+  "termino": "damnum iniuria datum",
+  "simple": "«Daño causado sin derecho».",
+  "tecnica": "Ilícito civil regulado por la lex Aquilia, base histórica de la responsabilidad por daños a bienes ajenos, ampliado por la interpretación y el pretor.",
+  "modulos": [
+   3
+  ],
+  "confundir": "La responsabilidad extracontractual chilena es general."
+ },
+ {
+  "termino": "obligatio",
+  "simple": "«Obligación»: vínculo que constriñe a cumplir.",
+  "tecnica": "Vínculo jurídico por el cual una persona queda constreñida a dar, hacer o prestar algo en favor de otra, según la definición recogida por las Instituciones de Justiniano.",
+  "modulos": [
+   3
+  ]
+ },
+ {
+  "termino": "hereditas",
+  "simple": "«Herencia»: conjunto transmitido por la muerte.",
+  "tecnica": "Totalidad de las posiciones transmisibles de una persona fallecida, en la que el heredero sucedía también en las deudas según el derecho civil.",
+  "modulos": [
+   3
+  ]
+ },
+ {
+  "termino": "fideicommissum",
+  "simple": "Encargo dejado a la confianza de otro al morir.",
+  "tecnica": "Disposición por la cual el causante rogaba a alguien entregar bienes a un tercero, inicialmente sin forma ni fuerza civil y luego protegida.",
+  "modulos": [
+   3
+  ],
+  "confundir": "El fideicomiso chileno tiene regulación propia."
+ },
+ {
+  "termino": "legis actio",
+  "simple": "«Acción de la ley»: el proceso antiguo de ritos.",
+  "tecnica": "Sistema procesal arcaico de formas orales rígidas, en que un error en las palabras podía hacer perder el juicio.",
+  "modulos": [
+   3
+  ]
+ },
+ {
+  "termino": "formula",
+  "simple": "Instrucción escrita que ordenaba el juicio.",
+  "tecnica": "Texto redactado ante el pretor que designaba al juez y fijaba la pretensión, las defensas y la condena posible, propio del procedimiento formulario.",
+  "modulos": [
+   3
+  ],
+  "confundir": "No es la demanda actual."
+ },
+ {
+  "termino": "exceptio",
+  "simple": "«Excepción»: defensa que paraliza la acción.",
+  "tecnica": "Cláusula que el demandado pedía incluir para que, aun siendo cierta la pretensión, no se le condenara si concurría un hecho que lo justificaba.",
+  "modulos": [
+   3
+  ],
+  "confundir": "Las excepciones chilenas tienen otro régimen procesal."
+ },
+ {
+  "termino": "cognitio extra ordinem",
+  "simple": "«Conocimiento fuera del orden»: proceso ante funcionarios.",
+  "tecnica": "Procedimiento en que un magistrado o funcionario dirigía todo el juicio y dictaba sentencia, con apelación, generalizado en el Dominado.",
+  "modulos": [
+   3
+  ]
+ }
+]

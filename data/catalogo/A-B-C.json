@@ -25,22 +25,22 @@
     "marco": "Normas de ética profesional del Colegio de Abogados de Chile y reglas generales de secreto profesional",
     "comparacion": "En EE. UU. la initial consultation suele ser gratuita o de tarifa fija y las reglas de ética estatales (p. ej. ABA Model Rules) protegen la confidencialidad desde la consulta, aunque no se contrate. En Chile no existe regulación procesal especial; es una actuación extraprocesal regida por la ética profesional.",
     "modulos": [
-      78,
-      95
+      79,
+      96
     ],
     "clases": [
       {
-        "modulo": 78,
+        "modulo": 79,
         "titulo": "Consulta jurídica inicial: preparación, estructura y cierre",
         "nueva": true
       },
       {
-        "modulo": 78,
+        "modulo": 79,
         "titulo": "Captación, entrevista inicial y relación con el cliente",
         "nueva": false
       },
       {
-        "modulo": 95,
+        "modulo": 96,
         "titulo": "Entrevista inicial con el cliente: escucha, preguntas y expectativas",
         "nueva": false
       }
@@ -79,23 +79,23 @@
     "marco": "Ética profesional y práctica clínica del Derecho",
     "comparacion": "Equivalente funcional directo en EE. UU. (client interview); en Chile se trabaja como técnica de práctica sin norma procesal propia.",
     "modulos": [
-      82,
-      95,
-      78
+      83,
+      96,
+      79
     ],
     "clases": [
       {
-        "modulo": 82,
+        "modulo": 83,
         "titulo": "Entrevista al cliente y levantamiento de hechos",
         "nueva": false
       },
       {
-        "modulo": 95,
+        "modulo": 96,
         "titulo": "Entrevista inicial con el cliente: escucha, preguntas y expectativas",
         "nueva": false
       },
       {
-        "modulo": 78,
+        "modulo": 79,
         "titulo": "Captación, entrevista inicial y relación con el cliente",
         "nueva": false
       }
@@ -134,21 +134,21 @@
     "marco": "Gestión de estudios jurídicos y ética profesional",
     "comparacion": "Intake es término de práctica estadounidense (también en clínicas jurídicas); en Chile se denomina de modo informal «apertura de ficha» o «ingreso del cliente». No hay regulación procesal.",
     "modulos": [
-      78
+      79
     ],
     "clases": [
       {
-        "modulo": 78,
+        "modulo": 79,
         "titulo": "Reunión de admisión del caso y apertura del expediente del cliente",
         "nueva": true
       },
       {
-        "modulo": 78,
+        "modulo": 79,
         "titulo": "Captación, entrevista inicial y relación con el cliente",
         "nueva": false
       },
       {
-        "modulo": 78,
+        "modulo": 79,
         "titulo": "Control de conflictos y gestión de riesgos del estudio",
         "nueva": false
       }
@@ -188,22 +188,22 @@
     "marco": "Práctica profesional; no es una actuación regulada",
     "comparacion": "Early case assessment es práctica corriente en litigación estadounidense; en Chile es un análisis interno del estudio sin denominación formal.",
     "modulos": [
-      78,
-      82
+      79,
+      83
     ],
     "clases": [
       {
-        "modulo": 78,
+        "modulo": 79,
         "titulo": "Evaluación preliminar del caso: viabilidad, alternativas y estimación de riesgos",
         "nueva": true
       },
       {
-        "modulo": 82,
+        "modulo": 83,
         "titulo": "Análisis del caso y calificación jurídica",
         "nueva": false
       },
       {
-        "modulo": 82,
+        "modulo": 83,
         "titulo": "Informe al cliente y evaluación de riesgos",
         "nueva": false
       }
@@ -243,22 +243,22 @@
     "marco": "Práctica profesional; límites de la ética y de la prueba lícita",
     "comparacion": "La investigación privada de la defensa existe en ambos sistemas. En Chile, en materia penal, la defensa puede realizar diligencias propias dentro de los límites legales (PENDIENTE DE VERIFICAR su alcance exacto); en materia civil se trata de gestión interna del abogado.",
     "modulos": [
-      82,
-      75
+      83,
+      76
     ],
     "clases": [
       {
-        "modulo": 82,
+        "modulo": 83,
         "titulo": "Investigación de hechos: plan de trabajo y reunión de fact-finding",
         "nueva": true
       },
       {
-        "modulo": 82,
+        "modulo": 83,
         "titulo": "Gestión de la prueba del caso",
         "nueva": false
       },
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Diseño de una estrategia probatoria a partir de la teoría del caso",
         "nueva": false
       }
@@ -299,23 +299,23 @@
     "marco": "Ética profesional y reglas de la prueba testimonial",
     "comparacion": "En EE. UU. la entrevista extrajudicial es habitual y su memorándum puede ser work product; la deposición, en cambio, es declaración bajo juramento dentro del discovery. En Chile no existe equivalente exacto de la deposición; la declaración de testigos ocurre en audiencia.",
     "modulos": [
-      82,
-      75,
-      36
+      83,
+      76,
+      37
     ],
     "clases": [
       {
-        "modulo": 82,
+        "modulo": 83,
         "titulo": "Entrevista a testigos en la preparación del caso: contacto, registro y límites éticos",
         "nueva": true
       },
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Prueba testimonial y psicología del testimonio",
         "nueva": false
       },
       {
-        "modulo": 36,
+        "modulo": 37,
         "titulo": "Técnicas de entrevista e interrogatorio",
         "nueva": false
       }
@@ -355,22 +355,22 @@
     "marco": "Reglas de prueba pericial",
     "comparacion": "En EE. UU. se distingue entre consulting expert (no testifica, con protección de confidencialidad) y testifying expert. En Chile la figura funcional es el consultor técnico o perito de parte; la protección de confidencialidad equivalente es PENDIENTE DE VERIFICAR.",
     "modulos": [
-      75,
-      76
+      76,
+      77
     ],
     "clases": [
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Consulta con peritos: selección, encargo, comunicaciones y límites",
         "nueva": true
       },
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Prueba pericial y valoración de informes técnicos",
         "nueva": false
       },
       {
-        "modulo": 76,
+        "modulo": 77,
         "titulo": "Peritos, mediadores y árbitros",
         "nueva": false
       }
@@ -411,23 +411,23 @@
     "marco": "Práctica profesional",
     "comparacion": "Document review es fase central de la litigación estadounidense (sobre todo en discovery); en Chile se hace como análisis interno sin estructura procesal.",
     "modulos": [
-      82,
-      75,
-      78
+      83,
+      76,
+      79
     ],
     "clases": [
       {
-        "modulo": 82,
+        "modulo": 83,
         "titulo": "Revisión documental sistemática: índices, cronologías y hallazgos",
         "nueva": true
       },
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Prueba documental e instrumentos públicos y privados",
         "nueva": false
       },
       {
-        "modulo": 78,
+        "modulo": 79,
         "titulo": "Gestión de casos y expedientes",
         "nueva": false
       }
@@ -468,23 +468,23 @@
     "marco": "Práctica de derecho corporativo; PENDIENTE DE VERIFICAR normativa sectorial aplicable",
     "comparacion": "Concepto de origen anglosajón difundido internacionalmente; en Chile no existe un procedimiento legal general. No confundir con la debida diligencia en derechos humanos o con la diligencia procesal.",
     "modulos": [
-      48,
-      41,
-      66
+      49,
+      42,
+      67
     ],
     "clases": [
       {
-        "modulo": 48,
+        "modulo": 49,
         "titulo": "Debida diligencia en operaciones corporativas: alcance, data room y reunión de hallazgos",
         "nueva": true
       },
       {
-        "modulo": 41,
+        "modulo": 42,
         "titulo": "Investigación interna y debida diligencia",
         "nueva": false
       },
       {
-        "modulo": 66,
+        "modulo": 67,
         "titulo": "Empresas y derechos humanos: principios rectores y debida diligencia",
         "nueva": false
       }
@@ -524,22 +524,22 @@
     "marco": "Código de Ética Profesional del Colegio de Abogados de Chile",
     "comparacion": "Equivalente funcional en EE. UU.: el conflicts check, regido por las reglas de ética profesional de cada estado (p. ej. ABA Model Rules como modelo). En Chile la fuente es ética y estatutaria (Código de Ética del Colegio de Abogados); el alcance obligatorio para abogados no colegiados es PENDIENTE DE VERIFICAR.",
     "modulos": [
-      78,
-      77
+      79,
+      78
     ],
     "clases": [
       {
-        "modulo": 78,
+        "modulo": 79,
         "titulo": "Reunión de conflictos de interés: verificación, dispensas y rechazo del encargo",
         "nueva": true
       },
       {
-        "modulo": 78,
+        "modulo": 79,
         "titulo": "Control de conflictos y gestión de riesgos del estudio",
         "nueva": false
       },
       {
-        "modulo": 77,
+        "modulo": 78,
         "titulo": "Conflictos de interés",
         "nueva": false
       }
@@ -579,23 +579,23 @@
     "marco": "Práctica profesional; marcos de gestión de riesgos",
     "comparacion": "Concepto transversal; no es actuación procesal en ningún sistema.",
     "modulos": [
-      78,
-      82,
-      95
+      79,
+      83,
+      96
     ],
     "clases": [
       {
-        "modulo": 78,
+        "modulo": 79,
         "titulo": "Matriz de riesgos jurídicos y reunión de evaluación con el cliente",
         "nueva": true
       },
       {
-        "modulo": 82,
+        "modulo": 83,
         "titulo": "Informe al cliente y evaluación de riesgos",
         "nueva": false
       },
       {
-        "modulo": 95,
+        "modulo": 96,
         "titulo": "Explicar riesgos y alternativas al cliente en lenguaje claro",
         "nueva": false
       }
@@ -631,22 +631,22 @@
     "marco": "Normas del Tribunal Supremo del Estado de Nueva York y reglas uniformes de los tribunales de primera instancia",
     "comparacion": "No existe equivalente exacto en Chile. Funcionalmente se acerca a la audiencia preparatoria de los procedimientos reformados (laboral, de familia), y en el proceso penal a la audiencia de preparación del juicio oral; el régimen vigente del procedimiento civil está en reforma (PENDIENTE DE VERIFICAR). En el sistema federal estadounidense la figura semejante es la scheduling conference.",
     "modulos": [
-      72,
-      26
+      73,
+      27
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status",
         "nueva": true
       },
       {
-        "modulo": 26,
+        "modulo": 27,
         "titulo": "Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba",
         "nueva": true
       },
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Audiencias preparatorias en sistemas europeos y latinoamericanos: audiencia previa, audiencia preliminar y saneamiento",
         "nueva": true
       }
@@ -684,23 +684,23 @@
     "marco": "Federal Rules of Civil Procedure (EE. UU.), regla sobre conferencias previas; reglas estatales",
     "comparacion": "Semejantes en Chile: la audiencia preparatoria (procedimientos laboral y de familia), la audiencia de preparación del juicio oral (penal) y el llamado a conciliación en materia civil (PENDIENTE DE VERIFICAR su configuración actual por la reforma procesal civil). Ninguna es idéntica: en Chile esas audiencias fijan la prueba a rendir bajo reglas legales distintas y no hay una conferencia de gestión negociada con el juez.",
     "modulos": [
-      72,
-      26,
-      33
+      73,
+      27,
+      34
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status",
         "nueva": true
       },
       {
-        "modulo": 26,
+        "modulo": 27,
         "titulo": "Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba",
         "nueva": true
       },
       {
-        "modulo": 33,
+        "modulo": 34,
         "titulo": "Acusación y audiencia de preparación del juicio oral",
         "nueva": false
       }
@@ -738,23 +738,23 @@
     "marco": "Federal Rules of Civil Procedure (EE. UU.), regla sobre conferencias previas",
     "comparacion": "Sin equivalente exacto en Chile. En lo penal, la audiencia de preparación del juicio oral cumple funciones semejantes (depuración de prueba, convenciones probatorias); en lo laboral, la audiencia preparatoria.",
     "modulos": [
-      72,
-      33,
-      46
+      73,
+      34,
+      47
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Final pretrial conference y orden previa al juicio en Estados Unidos",
         "nueva": true
       },
       {
-        "modulo": 33,
+        "modulo": 34,
         "titulo": "Acusación y audiencia de preparación del juicio oral",
         "nueva": false
       },
       {
-        "modulo": 46,
+        "modulo": 47,
         "titulo": "Audiencias preparatoria y de juicio en el procedimiento laboral",
         "nueva": true
       }
@@ -791,21 +791,21 @@
     "marco": "Federal Rules of Civil Procedure (EE. UU.); reglas locales; Civil Procedure Rules (Reino Unido), PENDIENTE DE VERIFICAR regla específica",
     "comparacion": "En Chile no hay una conferencia de gestión del caso equivalente; el rol activo del juez en las audiencias de los procedimientos reformados es lo más cercano (PENDIENTE DE VERIFICAR el régimen civil, en reforma). En el Reino Unido la case management conference es similar.",
     "modulos": [
-      72
+      73
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Case management y litigación compleja en tribunales estadounidenses",
         "nueva": true
       },
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status",
         "nueva": true
       },
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Audiencias preparatorias en sistemas europeos y latinoamericanos: audiencia previa, audiencia preliminar y saneamiento",
         "nueva": true
       }
@@ -842,17 +842,17 @@
     "marco": "Federal Rules of Civil Procedure (EE. UU.), regla sobre conferencias previas y órdenes de programación",
     "comparacion": "No existe equivalente exacto en Chile; los plazos son legales y no se negocian con el juez como calendario global. Semejante: fijación de fechas en la audiencia preparatoria.",
     "modulos": [
-      72,
-      26
+      73,
+      27
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status",
         "nueva": true
       },
       {
-        "modulo": 26,
+        "modulo": 27,
         "titulo": "Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba",
         "nueva": true
       }
@@ -889,16 +889,16 @@
     "marco": "Reglas procesales civiles estadounidenses y locales del tribunal; PENDIENTE DE VERIFICAR regla específica",
     "comparacion": "Sin equivalente exacto en Chile; existen audiencias de revisión de medidas cautelares (penal) y de seguimiento de medidas en materia de familia, pero con otra finalidad y no como informe general de avance.",
     "modulos": [
-      72
+      73
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status",
         "nueva": true
       },
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Case management y litigación compleja en tribunales estadounidenses",
         "nueva": true
       }
@@ -933,16 +933,16 @@
     "marco": "Reglas uniformes de los tribunales estatales de Nueva York; PENDIENTE DE VERIFICAR texto específico",
     "comparacion": "No existe equivalente exacto en Chile. Lo más cercano son las audiencias de verificación o revisión de medidas en sede penal y de familia, con finalidad distinta; el cumplimiento de resoluciones civiles sigue reglas propias (PENDIENTE DE VERIFICAR).",
     "modulos": [
-      72
+      73
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Conferencias de cumplimiento y supervisión de órdenes judiciales en perspectiva comparada",
         "nueva": true
       },
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status",
         "nueva": true
       }
@@ -979,22 +979,22 @@
     "marco": "Federal Rules of Civil Procedure (EE. UU.), reglas sobre planificación del descubrimiento",
     "comparacion": "No hay equivalente en Chile porque no existe discovery; lo más cercano son las medidas prejudiciales probatorias y la exhibición de documentos.",
     "modulos": [
-      72,
-      26
+      73,
+      27
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Meet and confer y conferencias de descubrimiento en Estados Unidos",
         "nueva": true
       },
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Discovery en el proceso civil estadounidense: alcance, proporcionalidad y etapas",
         "nueva": true
       },
       {
-        "modulo": 26,
+        "modulo": 27,
         "titulo": "Medidas prejudiciales y cautelares",
         "nueva": false
       }
@@ -1031,17 +1031,17 @@
     "marco": "Federal Rules of Civil Procedure (EE. UU.) y reglas locales de tribunales",
     "comparacion": "Sin equivalente exacto en Chile; se parece funcionalmente a la negociación directa o a la conciliación, que no son exigencia general previa a un incidente (PENDIENTE DE VERIFICAR excepciones sectoriales).",
     "modulos": [
-      72,
-      74
+      73,
+      75
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Meet and confer y conferencias de descubrimiento en Estados Unidos",
         "nueva": true
       },
       {
-        "modulo": 74,
+        "modulo": 75,
         "titulo": "Negociación y conversación con la contraparte",
         "nueva": false
       }
@@ -1078,22 +1078,22 @@
     "marco": "Federal Rules of Civil Procedure (EE. UU.), disposiciones sobre información electrónica",
     "comparacion": "No hay equivalente en Chile; la prueba electrónica se incorpora conforme a reglas procesales ordinarias.",
     "modulos": [
-      72,
-      75
+      73,
+      76
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "E-Discovery en Estados Unidos: información almacenada electrónicamente, fuentes y protocolos",
         "nueva": true
       },
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Meet and confer y conferencias de descubrimiento en Estados Unidos",
         "nueva": true
       },
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Prueba electrónica y su incorporación al proceso",
         "nueva": false
       }
@@ -1132,23 +1132,23 @@
     "marco": "Reglas procesales y de evidencia estadounidenses",
     "comparacion": "En Chile el equivalente funcional son las audiencias en que se rinde prueba para resolver un incidente o una medida cautelar y, en lo penal, las audiencias de control (p. ej. cautelares) donde puede producirse prueba limitada. No hay una figura única con ese nombre.",
     "modulos": [
-      72,
-      33,
-      26
+      73,
+      34,
+      27
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Audiencias probatorias en Estados Unidos: evidentiary y suppression hearings",
         "nueva": true
       },
       {
-        "modulo": 33,
+        "modulo": 34,
         "titulo": "Exclusión de prueba y prueba ilícita",
         "nueva": false
       },
       {
-        "modulo": 26,
+        "modulo": 27,
         "titulo": "Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba",
         "nueva": true
       }
@@ -1185,22 +1185,22 @@
     "marco": "Constitución de los Estados Unidos (garantías de las enmiendas pertinentes) y reglas procesales penales",
     "comparacion": "En Chile hay equivalencia funcional: en la audiencia de preparación del juicio oral se resuelve la exclusión de prueba obtenida con vulneración de garantías fundamentales. Las reglas de fondo y los efectos difieren de los de la regla de exclusión estadounidense.",
     "modulos": [
-      72,
-      33
+      73,
+      34
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Audiencias probatorias en Estados Unidos: evidentiary y suppression hearings",
         "nueva": true
       },
       {
-        "modulo": 33,
+        "modulo": 34,
         "titulo": "Exclusión de prueba y prueba ilícita",
         "nueva": false
       },
       {
-        "modulo": 33,
+        "modulo": 34,
         "titulo": "Acusación y audiencia de preparación del juicio oral",
         "nueva": false
       }
@@ -1238,17 +1238,17 @@
     "marco": "Reglas procesales civiles estadounidenses",
     "comparacion": "En Chile los incidentes y peticiones se resuelven a menudo por escrito o en audiencia de incidente; no hay figura idéntica.",
     "modulos": [
-      72,
-      26
+      73,
+      27
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Audiencias de mociones en Estados Unidos: motion hearing, summary judgment y jurisdictional hearing",
         "nueva": true
       },
       {
-        "modulo": 26,
+        "modulo": 27,
         "titulo": "Excepciones dilatorias y perentorias",
         "nueva": false
       }
@@ -1285,23 +1285,23 @@
     "marco": "Federal Rules of Civil Procedure (EE. UU.), regla sobre injunctions",
     "comparacion": "Equivalente funcional en Chile: las medidas cautelares y precautorias (incluidas las prejudiciales); el estándar de fondo y su tramitación no son idénticos.",
     "modulos": [
-      72,
-      26,
-      33
+      73,
+      27,
+      34
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Medidas cautelares en Estados Unidos: temporary restraining order y preliminary injunction",
         "nueva": true
       },
       {
-        "modulo": 26,
+        "modulo": 27,
         "titulo": "Medidas prejudiciales y cautelares",
         "nueva": false
       },
       {
-        "modulo": 33,
+        "modulo": 34,
         "titulo": "Medidas cautelares reales",
         "nueva": false
       }
@@ -1338,22 +1338,22 @@
     "marco": "Reglas procesales estadounidenses sobre jurisdicción",
     "comparacion": "En Chile la competencia se discute mediante excepciones dilatorias y contiendas de competencia, sin una audiencia especial uniforme; el régimen del procedimiento civil está en reforma (PENDIENTE DE VERIFICAR).",
     "modulos": [
-      72,
-      26
+      73,
+      27
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Audiencias de mociones en Estados Unidos: motion hearing, summary judgment y jurisdictional hearing",
         "nueva": true
       },
       {
-        "modulo": 26,
+        "modulo": 27,
         "titulo": "Prórroga de competencia e incompetencia",
         "nueva": false
       },
       {
-        "modulo": 26,
+        "modulo": 27,
         "titulo": "Excepciones dilatorias y perentorias",
         "nueva": false
       }
@@ -1389,17 +1389,17 @@
     "marco": "Federal Rules of Civil Procedure (EE. UU.), regla sobre juicio sumario",
     "comparacion": "No existe equivalente exacto en Chile; el 'juicio sumario' chileno es un procedimiento distinto. Funcionalmente, algunas excepciones perentorias o procedimientos abreviados pueden terminar un caso sin etapa probatoria completa (PENDIENTE DE VERIFICAR el régimen vigente por la reforma procesal civil).",
     "modulos": [
-      72,
-      26
+      73,
+      27
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Audiencias de mociones en Estados Unidos: motion hearing, summary judgment y jurisdictional hearing",
         "nueva": true
       },
       {
-        "modulo": 26,
+        "modulo": 27,
         "titulo": "Excepciones dilatorias y perentorias",
         "nueva": false
       }
@@ -1435,22 +1435,22 @@
     "marco": "Reglas de evidencia y práctica federal",
     "comparacion": "En Chile se asemeja a la depuración de prueba en la audiencia de preparación del juicio oral (penal) o preparatoria.",
     "modulos": [
-      72,
-      33
+      73,
+      34
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Mociones in limine y audiencias Daubert",
         "nueva": true
       },
       {
-        "modulo": 33,
+        "modulo": 34,
         "titulo": "Exclusión de prueba y prueba ilícita",
         "nueva": false
       },
       {
-        "modulo": 33,
+        "modulo": 34,
         "titulo": "Acusación y audiencia de preparación del juicio oral",
         "nueva": false
       }
@@ -1488,23 +1488,23 @@
     "marco": "Federal Rules of Evidence (EE. UU.), regla sobre peritos; criterio jurisprudencial Daubert",
     "comparacion": "En Chile no hay filtro idéntico: los peritajes se admiten y valoran con sana crítica, y puede cuestionarse en la preparación del juicio.",
     "modulos": [
-      72,
-      75,
-      34
+      73,
+      76,
+      35
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Mociones in limine y audiencias Daubert",
         "nueva": true
       },
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Prueba pericial y valoración de informes técnicos",
         "nueva": false
       },
       {
-        "modulo": 34,
+        "modulo": 35,
         "titulo": "Declaración de peritos y su examen",
         "nueva": false
       }
@@ -1540,17 +1540,17 @@
     "marco": "Reglas procesales y práctica de los tribunales",
     "comparacion": "En Chile la figura funcional más cercana son las convenciones probatorias del proceso penal (que no son una conferencia) y los acuerdos de las partes en audiencia; no hay equivalente exacto.",
     "modulos": [
-      72,
-      33
+      73,
+      34
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Estipulaciones y conferencias de acuerdo procesal en perspectiva comparada",
         "nueva": true
       },
       {
-        "modulo": 33,
+        "modulo": 34,
         "titulo": "Acusación y audiencia de preparación del juicio oral",
         "nueva": false
       }
@@ -1587,11 +1587,11 @@
     "marco": "Manual for Complex Litigation y reglas federales; PENDIENTE DE VERIFICAR otras fuentes",
     "comparacion": "En Chile no hay equivalente exacto; las acciones colectivas y de consumo siguen reglas propias, y la coordinación de causas múltiples (MDL) es una institución federal estadounidense.",
     "modulos": [
-      72
+      73
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Case management y litigación compleja en tribunales estadounidenses",
         "nueva": true
       }
@@ -1629,23 +1629,23 @@
     "marco": "Federal Rules of Civil Procedure (EE. UU.), reglas sobre deposiciones; ley procesal civil de Nueva York",
     "comparacion": "No existe equivalente exacto en Chile. Lo más próximo son la prueba testimonial rendida en audiencia y la absolución de posiciones (declaración de parte); en Chile no se toman declaraciones previas bajo juramento por los abogados con ese sistema.",
     "modulos": [
-      72,
-      74,
-      75
+      73,
+      75,
+      76
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Deposiciones en Estados Unidos: testigos, peritos, representantes corporativos y parte contraria",
         "nueva": true
       },
       {
-        "modulo": 74,
+        "modulo": 75,
         "titulo": "Deposición en la práctica: preparación del deponente y defensa de la deposición",
         "nueva": true
       },
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Prueba testimonial y psicología del testimonio",
         "nueva": false
       }
@@ -1682,23 +1682,23 @@
     "marco": "Federal Rules of Civil Procedure (EE. UU.)",
     "comparacion": "No existe equivalente exacto; en Chile el testigo declara en audiencia ante el tribunal y las partes lo interrogan conforme al procedimiento aplicable.",
     "modulos": [
-      72,
-      74,
-      34
+      73,
+      75,
+      35
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Deposiciones en Estados Unidos: testigos, peritos, representantes corporativos y parte contraria",
         "nueva": true
       },
       {
-        "modulo": 74,
+        "modulo": 75,
         "titulo": "Examen directo del testigo",
         "nueva": false
       },
       {
-        "modulo": 34,
+        "modulo": 35,
         "titulo": "Examen directo de testigos",
         "nueva": false
       }
@@ -1735,23 +1735,23 @@
     "marco": "Federal Rules of Civil Procedure (EE. UU.)",
     "comparacion": "Sin equivalente exacto en Chile; el perito expone en audiencia y es interrogado y contrainterrogado en ella.",
     "modulos": [
-      72,
-      74,
-      34
+      73,
+      75,
+      35
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Deposiciones en Estados Unidos: testigos, peritos, representantes corporativos y parte contraria",
         "nueva": true
       },
       {
-        "modulo": 74,
+        "modulo": 75,
         "titulo": "Interrogatorio de peritos y contraexamen pericial",
         "nueva": false
       },
       {
-        "modulo": 34,
+        "modulo": 35,
         "titulo": "Declaración de peritos y su examen",
         "nueva": false
       }
@@ -1790,17 +1790,17 @@
     "marco": "Federal Rules of Civil Procedure (EE. UU.), regla sobre deposición de organizaciones",
     "comparacion": "En Chile existe la absolución de posiciones a través del representante de la persona jurídica, con alcance y finalidad distintos; no hay equivalente exacto.",
     "modulos": [
-      72,
-      75
+      73,
+      76
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Deposiciones en Estados Unidos: testigos, peritos, representantes corporativos y parte contraria",
         "nueva": true
       },
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Confesión y declaración de parte",
         "nueva": false
       }
@@ -1837,17 +1837,17 @@
     "marco": "Federal Rules of Civil Procedure (EE. UU.)",
     "comparacion": "En Chile la figura funcional es la absolución de posiciones o declaración de parte, rendida en audiencia; no hay equivalencia exacta.",
     "modulos": [
-      72,
-      75
+      73,
+      76
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Deposiciones en Estados Unidos: testigos, peritos, representantes corporativos y parte contraria",
         "nueva": true
       },
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Confesión y declaración de parte",
         "nueva": false
       }
@@ -1885,17 +1885,17 @@
     "marco": "Ética profesional; normas procesales penales para actuaciones policiales",
     "comparacion": "La entrevista del abogado no es declaración judicial en ningún sistema; la entrevista y toma de declaración por la policía en Chile están sujetas al Código Procesal Penal.",
     "modulos": [
-      82,
-      36
+      83,
+      37
     ],
     "clases": [
       {
-        "modulo": 82,
+        "modulo": 83,
         "titulo": "Entrevista a testigos en la preparación del caso: contacto, registro y límites éticos",
         "nueva": true
       },
       {
-        "modulo": 36,
+        "modulo": 37,
         "titulo": "Técnicas de entrevista e interrogatorio",
         "nueva": false
       }
@@ -1931,17 +1931,17 @@
     "marco": "Práctica probatoria",
     "comparacion": "Práctica común a los sistemas procesales; no es una actuación regulada como tal.",
     "modulos": [
-      82,
-      75
+      83,
+      76
     ],
     "clases": [
       {
-        "modulo": 82,
+        "modulo": 83,
         "titulo": "Gestión de la prueba del caso",
         "nueva": false
       },
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Diseño de una estrategia probatoria a partir de la teoría del caso",
         "nueva": false
       }
@@ -1978,23 +1978,23 @@
     "marco": "Reglas generales de prueba; legislación chilena sobre delitos informáticos y prueba electrónica (PENDIENTE DE VERIFICAR texto aplicable)",
     "comparacion": "Las reglas de autenticación y admisibilidad de la prueba electrónica en EE. UU. difieren de las chilenas.",
     "modulos": [
-      75,
-      80,
-      42
+      76,
+      81,
+      43
     ],
     "clases": [
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Prueba electrónica y su incorporación al proceso",
         "nueva": false
       },
       {
-        "modulo": 80,
+        "modulo": 81,
         "titulo": "Evidencia digital y su preservación",
         "nueva": false
       },
       {
-        "modulo": 42,
+        "modulo": 43,
         "titulo": "Evidencia digital y su admisibilidad",
         "nueva": false
       }
@@ -2031,22 +2031,22 @@
     "marco": "Normativa de ciencias forenses del Servicio Médico Legal y Ministerio Público; PENDIENTE DE VERIFICAR",
     "comparacion": "En EE. UU. el filtro de admisibilidad pericial es más formal (Daubert/Frye); en Chile se valora el peritaje con sana crítica (PENDIENTE DE VERIFICAR matices por materia).",
     "modulos": [
-      75,
-      37
+      76,
+      38
     ],
     "clases": [
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Revisión crítica de informes periciales y de evidencia forense",
         "nueva": true
       },
       {
-        "modulo": 37,
+        "modulo": 38,
         "titulo": "Informe pericial y valor probatorio de la evidencia",
         "nueva": false
       },
       {
-        "modulo": 37,
+        "modulo": 38,
         "titulo": "Búsqueda, levantamiento y embalaje de evidencias",
         "nueva": false
       }
@@ -2084,17 +2084,17 @@
     "marco": "Código Procesal Penal (Chile) e instrucciones del Ministerio Público; PENDIENTE DE VERIFICAR detalle",
     "comparacion": "La cadena de custodia es un concepto presente en todos los sistemas; su regulación y consecuencias procesales varían.",
     "modulos": [
-      75,
-      37
+      76,
+      38
     ],
     "clases": [
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Cadena de custodia y conservación de la evidencia",
         "nueva": false
       },
       {
-        "modulo": 37,
+        "modulo": 38,
         "titulo": "Cadena de custodia y su documentación",
         "nueva": false
       }
@@ -2133,17 +2133,17 @@
     "marco": "Federal Rules of Civil Procedure y de evidencia (EE. UU.); secreto profesional (Chile)",
     "comparacion": "En Chile existe el secreto profesional, pero el privilegio abogado-cliente y el work product anglosajón tienen contornos distintos; no hay discovery general que lo requiera.",
     "modulos": [
-      72,
-      77
+      73,
+      78
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Privilegio abogado-cliente, work product y protección de información confidencial en el discovery",
         "nueva": true
       },
       {
-        "modulo": 77,
+        "modulo": 78,
         "titulo": "Secreto profesional y confidencialidad",
         "nueva": false
       }
@@ -2180,16 +2180,16 @@
     "marco": "Normas procesales sobre prueba pericial",
     "comparacion": "Práctica común a los sistemas; las reglas de prueba pericial varían.",
     "modulos": [
-      75
+      76
     ],
     "clases": [
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Revisión crítica de informes periciales y de evidencia forense",
         "nueva": true
       },
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Prueba pericial y valoración de informes técnicos",
         "nueva": false
       }
@@ -2229,23 +2229,23 @@
     "marco": "Federal Rules of Civil Procedure (EE. UU.); Código de Procedimiento Civil (Chile)",
     "comparacion": "En Chile existe la inspección personal del tribunal; en EE. UU. es una solicitud entre partes en el discovery. No son equivalentes.",
     "modulos": [
-      72,
-      75,
-      26
+      73,
+      76,
+      27
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Inspección de bienes y lugares en el discovery estadounidense",
         "nueva": true
       },
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Inspección personal del tribunal y otros medios",
         "nueva": false
       },
       {
-        "modulo": 26,
+        "modulo": 27,
         "titulo": "Presunciones, inspección personal e informe de peritos",
         "nueva": false
       }
@@ -2283,17 +2283,17 @@
     "marco": "Federal Rules of Civil Procedure (EE. UU.)",
     "comparacion": "No existe en Chile; se acercan las medidas prejudiciales probatorias y la exhibición de documentos, de alcance mucho más limitado.",
     "modulos": [
-      72,
-      26
+      73,
+      27
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Discovery en el proceso civil estadounidense: alcance, proporcionalidad y etapas",
         "nueva": true
       },
       {
-        "modulo": 26,
+        "modulo": 27,
         "titulo": "Medidas prejudiciales y cautelares",
         "nueva": false
       }
@@ -2331,22 +2331,22 @@
     "marco": "Federal Rules of Civil Procedure (EE. UU.)",
     "comparacion": "No existe como tal en Chile; la prueba electrónica sigue las reglas generales de prueba.",
     "modulos": [
-      72,
-      75
+      73,
+      76
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "E-Discovery en Estados Unidos: información almacenada electrónicamente, fuentes y protocolos",
         "nueva": true
       },
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Legal hold y litigation hold: deber de preservación en Estados Unidos",
         "nueva": true
       },
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Prueba electrónica y su incorporación al proceso",
         "nueva": false
       }
@@ -2386,22 +2386,22 @@
     "marco": "Reglas procesales de cada jurisdicción",
     "comparacion": "En Chile existen declaraciones juradas ante notario, con valor probatorio según el procedimiento; PENDIENTE DE VERIFICAR su peso en cada materia.",
     "modulos": [
-      75,
-      72
+      76,
+      73
     ],
     "clases": [
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Declaraciones juradas y declaraciones escritas como material probatorio",
         "nueva": true
       },
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Prueba documental e instrumentos públicos y privados",
         "nueva": false
       },
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Reglas de evidencia estadounidenses: relevancia, hearsay, autenticación y exclusión",
         "nueva": true
       }
@@ -2437,16 +2437,16 @@
     "marco": "Federal Rules of Civil Procedure (EE. UU.)",
     "comparacion": "Sin equivalente exacto en Chile; funcionalmente se acercan la absolución de posiciones y los oficios, con otra mecánica.",
     "modulos": [
-      72
+      73
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Interrogatorios escritos, solicitudes de producción y solicitudes de admisión de hechos",
         "nueva": true
       },
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Discovery en el proceso civil estadounidense: alcance, proporcionalidad y etapas",
         "nueva": true
       }
@@ -2483,17 +2483,17 @@
     "marco": "Federal Rules of Civil Procedure (EE. UU.)",
     "comparacion": "En Chile la exhibición de documentos es una institución distinta, de alcance más acotado.",
     "modulos": [
-      72,
-      75
+      73,
+      76
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Interrogatorios escritos, solicitudes de producción y solicitudes de admisión de hechos",
         "nueva": true
       },
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Exhibición de documentos, oficios y citación de terceros en el proceso chileno",
         "nueva": true
       }
@@ -2529,17 +2529,17 @@
     "marco": "Federal Rules of Civil Procedure (EE. UU.)",
     "comparacion": "Funcionalmente semejante a la confesión y a las convenciones probatorias, sin equivalencia exacta.",
     "modulos": [
-      72,
-      75
+      73,
+      76
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Interrogatorios escritos, solicitudes de producción y solicitudes de admisión de hechos",
         "nueva": true
       },
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Confesión y declaración de parte",
         "nueva": false
       }
@@ -2577,23 +2577,23 @@
     "marco": "Código de Procedimiento Civil (Chile) y Federal Rules of Civil Procedure (EE. UU.)",
     "comparacion": "Existe en ambos sistemas (exhibición de documentos en Chile), con alcance y presupuestos distintos.",
     "modulos": [
-      75,
-      72,
-      26
+      76,
+      73,
+      27
     ],
     "clases": [
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Exhibición de documentos, oficios y citación de terceros en el proceso chileno",
         "nueva": true
       },
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Interrogatorios escritos, solicitudes de producción y solicitudes de admisión de hechos",
         "nueva": true
       },
       {
-        "modulo": 26,
+        "modulo": 27,
         "titulo": "Prueba instrumental, testimonial y confesional",
         "nueva": false
       }
@@ -2633,17 +2633,17 @@
     "marco": "Reglas procesales de cada jurisdicción",
     "comparacion": "En Chile, la citación de testigos y los oficios cumplen funciones semejantes, sin equivalencia exacta.",
     "modulos": [
-      72,
-      75
+      73,
+      76
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Subpoenas y citaciones a terceros en el discovery estadounidense",
         "nueva": true
       },
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Exhibición de documentos, oficios y citación de terceros en el proceso chileno",
         "nueva": true
       }
@@ -2681,17 +2681,17 @@
     "marco": "Normas procesales; PENDIENTE DE VERIFICAR regulación chilena específica",
     "comparacion": "En EE. UU. la omisión genera sanciones (spoliation). En Chile hay deberes de conservación en el proceso penal; un deber civil general equivalente es PENDIENTE DE VERIFICAR.",
     "modulos": [
-      75,
-      72
+      76,
+      73
     ],
     "clases": [
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Preservación de evidencia y deber de conservación en litigios",
         "nueva": true
       },
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Legal hold y litigation hold: deber de preservación en Estados Unidos",
         "nueva": true
       }
@@ -2729,17 +2729,17 @@
     "marco": "Federal Rules of Civil Procedure y jurisprudencia",
     "comparacion": "No existe un deber equivalente identificado en Chile; PENDIENTE DE VERIFICAR.",
     "modulos": [
-      72,
-      75
+      73,
+      76
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Legal hold y litigation hold: deber de preservación en Estados Unidos",
         "nueva": true
       },
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Preservación de evidencia y deber de conservación en litigios",
         "nueva": true
       }
@@ -2776,22 +2776,22 @@
     "marco": "Reglas de evidencia",
     "comparacion": "Cada sistema tiene reglas distintas: en Chile el proceso penal prevé la exclusión de prueba ilícita, impertinente o sobreabundante en la preparación del juicio; en lo civil rige el régimen general (PENDIENTE DE VERIFICAR por la reforma procesal civil).",
     "modulos": [
-      72,
-      33
+      73,
+      34
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Reglas de evidencia estadounidenses: relevancia, hearsay, autenticación y exclusión",
         "nueva": true
       },
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Mociones in limine y audiencias Daubert",
         "nueva": true
       },
       {
-        "modulo": 33,
+        "modulo": 34,
         "titulo": "Exclusión de prueba y prueba ilícita",
         "nueva": false
       }
@@ -2829,23 +2829,23 @@
     "marco": "Código de Procedimiento Civil y Código Procesal Penal (Chile)",
     "comparacion": "En EE. UU. se usan las objeciones durante la prueba; en Chile existen mecanismos como la tacha de testigos en materia civil y las objeciones en juicio oral penal. Cada sistema tiene reglas distintas.",
     "modulos": [
-      75,
-      34,
-      74
+      76,
+      35,
+      75
     ],
     "clases": [
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Impugnación de pruebas: tacha de testigos, objeción de documentos y desacreditación pericial",
         "nueva": true
       },
       {
-        "modulo": 34,
+        "modulo": 35,
         "titulo": "Objeciones y control de la prueba",
         "nueva": false
       },
       {
-        "modulo": 74,
+        "modulo": 75,
         "titulo": "Objeciones durante el interrogatorio",
         "nueva": false
       }
@@ -2883,22 +2883,22 @@
     "marco": "Normas de criminalística y custodia",
     "comparacion": "Práctica común a los sistemas; la regulación detallada varía y en Chile depende en lo penal de protocolos institucionales (PENDIENTE DE VERIFICAR).",
     "modulos": [
-      75,
-      37
+      76,
+      38
     ],
     "clases": [
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Gestión de evidencia física y electrónica durante el caso: inventario, registro y trazabilidad",
         "nueva": true
       },
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Cadena de custodia y conservación de la evidencia",
         "nueva": false
       },
       {
-        "modulo": 37,
+        "modulo": 38,
         "titulo": "Búsqueda, levantamiento y embalaje de evidencias",
         "nueva": false
       }
@@ -2935,23 +2935,23 @@
     "marco": "Normas de forense digital",
     "comparacion": "Práctica común a los sistemas; las normas técnicas y procesales aplicables varían (PENDIENTE DE VERIFICAR en Chile).",
     "modulos": [
-      75,
-      42,
-      80
+      76,
+      43,
+      81
     ],
     "clases": [
       {
-        "modulo": 75,
+        "modulo": 76,
         "titulo": "Gestión de evidencia física y electrónica durante el caso: inventario, registro y trazabilidad",
         "nueva": true
       },
       {
-        "modulo": 42,
+        "modulo": 43,
         "titulo": "Forensia digital: adquisición y preservación",
         "nueva": false
       },
       {
-        "modulo": 80,
+        "modulo": 81,
         "titulo": "Evidencia digital y su preservación",
         "nueva": false
       }
@@ -2989,23 +2989,23 @@
     "marco": "Reglas probatorias; legislación chilena sobre firma electrónica",
     "comparacion": "En EE. UU. la autenticación es requisito de admisibilidad; en Chile se vincula con la fuerza probatoria de instrumentos y con la regulación de firma electrónica, con régimen distinto.",
     "modulos": [
-      80,
-      29,
-      37
+      81,
+      30,
+      38
     ],
     "clases": [
       {
-        "modulo": 80,
+        "modulo": 81,
         "titulo": "Peritaje informático y autenticidad de documentos digitales",
         "nueva": false
       },
       {
-        "modulo": 29,
+        "modulo": 30,
         "titulo": "Firma electrónica avanzada, certificación y documento electrónico",
         "nueva": false
       },
       {
-        "modulo": 37,
+        "modulo": 38,
         "titulo": "Documentos dubitados y grafotecnia",
         "nueva": false
       }
@@ -3042,21 +3042,21 @@
     "marco": "Ética profesional",
     "comparacion": "Existen límites éticos en ambos sistemas; el alcance permitido de la preparación de testigos en Chile es PENDIENTE DE VERIFICAR.",
     "modulos": [
-      74
+      75
     ],
     "clases": [
       {
-        "modulo": 74,
+        "modulo": 75,
         "titulo": "Examen directo del testigo",
         "nueva": false
       },
       {
-        "modulo": 74,
+        "modulo": 75,
         "titulo": "Preparación de la audiencia y teoría del caso oral",
         "nueva": false
       },
       {
-        "modulo": 74,
+        "modulo": 75,
         "titulo": "Deposición en la práctica: preparación del deponente y defensa de la deposición",
         "nueva": true
       }
@@ -3093,16 +3093,16 @@
     "marco": "Federal Rules of Civil Procedure",
     "comparacion": "Sin equivalente exacto en Chile; la reserva de ciertas actuaciones se regula por otras vías (PENDIENTE DE VERIFICAR).",
     "modulos": [
-      72
+      73
     ],
     "clases": [
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Privilegio abogado-cliente, work product y protección de información confidencial en el discovery",
         "nueva": true
       },
       {
-        "modulo": 72,
+        "modulo": 73,
         "titulo": "Discovery en el proceso civil estadounidense: alcance, proporcionalidad y etapas",
         "nueva": true
       }
@@ -3139,17 +3139,17 @@
     "marco": "Práctica",
     "comparacion": "Práctica de preparación del litigante estadounidense; en Chile no existe la deposición, aunque se preparan audiencias de modo análogo.",
     "modulos": [
-      82,
-      74
+      83,
+      75
     ],
     "clases": [
       {
-        "modulo": 82,
+        "modulo": 83,
         "titulo": "Simulación de conferencia previa y de deposición",
         "nueva": true
       },
       {
-        "modulo": 74,
+        "modulo": 75,
         "titulo": "Deposición en la práctica: preparación del deponente y defensa de la deposición",
         "nueva": true
       }
@@ -3186,16 +3186,16 @@
     "marco": "Convenio de La Haya sobre obtención de pruebas en el extranjero en materia civil o comercial (1970); otros tratados y exhortos; PENDIENTE DE VERIFICAR situación de Chile",
     "comparacion": "Chile: PENDIENTE DE VERIFICAR su participación y la vía aplicable.",
     "modulos": [
-      69
+      70
     ],
     "clases": [
       {
-        "modulo": 69,
+        "modulo": 70,
         "titulo": "Obtención de pruebas en el extranjero: Convenio de La Haya y discovery transfronterizo",
         "nueva": true
       },
       {
-        "modulo": 69,
+        "modulo": 70,
         "titulo": "Notificación y obtención de pruebas en el extranjero",
         "nueva": false
       }

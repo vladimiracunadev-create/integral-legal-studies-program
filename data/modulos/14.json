@@ -1,89 +1,90 @@
 {
- "de_que_trata": "Este módulo trata de dos caras de la misma moneda: cómo castiga la Administración y cómo responde el Estado cuando causa daño. Parte con la potestad sancionadora de la Administración y los límites que la rodean: legalidad, tipicidad, proporcionalidad, derecho a defensa y presunción de inocencia, que se trasladan, con matices, desde el Derecho penal.\n\nLuego estudia las superintendencias y los órganos fiscalizadores, que son quienes aplican buena parte de las sanciones administrativas, y cómo se tramitan sus procedimientos. Una parte importante se dedica a las inspecciones, visitas y reuniones de fiscalización, y a las reuniones con organismos reguladores, que se ven desde la práctica y la conducta correcta del fiscalizado.\n\nLa segunda mitad analiza la responsabilidad del Estado: por actividad ilícita, por actividad lícita que produce un sacrificio especial, y la responsabilidad administrativa de los funcionarios. Sirve a quien estudia cómo se fiscaliza a las empresas reguladas, a quien trabaja en un servicio público y a quien reclama un daño causado por el Estado.",
- "por_que_aqui": "Parte de Derecho administrativo general, del que toma el acto administrativo, el procedimiento y el control judicial. Sin eso no se entiende qué es una sanción administrativa ni cómo se impugna.\n\nEs el paso previo a materias reguladas (sectores financieros, ambiente, consumo, competencia) del bloque de sectores regulados, y se conecta con Derecho penal, de donde provienen los principios que aquí se adaptan. También da herramientas para el módulo de Contratación pública y Contraloría, donde las responsabilidades de funcionarios son frecuentes.",
- "antes_de_empezar": "No hace falta experiencia en fiscalización. Conviene tener claros dos conceptos de módulos anteriores: legalidad y debido proceso. Piensa en sanciones administrativas como multas, clausuras o amonestaciones, y en cómo se justifican.\n\nPara las clases prácticas sobre inspecciones y reuniones, el módulo enseña conductas ordenadas y respetuosas con la ley, nunca tácticas para ocultar información. Los ejemplos son FICTICIOS, y las normas concretas y los plazos se verifican en fuente oficial al desarrollar cada clase.",
+ "de_que_trata": "Este módulo estudia cómo actúa la Administración del Estado y qué reglas la limitan cuando se relaciona con las personas. Empieza con el concepto y las fuentes del Derecho administrativo y con la organización administrativa: ministerios, servicios públicos, descentralización y desconcentración, y la actividad empresarial del Estado.\n\nEl núcleo del módulo es el acto administrativo: qué es, qué elementos tiene, cuándo es válido, y cómo se tramita el procedimiento administrativo general, con sus plazos, notificaciones y recursos internos. Se estudia luego cuándo y cómo la Administración puede dejar sin efecto sus actos, por invalidación o revocación, y de qué manera los tribunales controlan lo que hace, en el llamado contencioso administrativo.\n\nLa segunda mitad cubre la función pública y el estatuto administrativo, los servicios públicos y las concesiones, y la expropiación y las limitaciones por utilidad pública. Cierra con un tema práctico: qué hacer ante un vacío normativo en el derecho público, donde la lógica no es la misma que en el privado. Sirve a quien trabaja con o contra la Administración.",
+ "por_que_aqui": "Requiere Teoría de la Constitución y Orgánica del Estado: sin saber quién tiene qué competencia y con qué límites, el estudio del acto administrativo se queda sin base. La idea de legalidad, fundamental aquí, nace en esos módulos.\n\nHabilita Derecho administrativo sancionador y responsabilidad del Estado, Contratación pública, municipalidades, probidad y Contraloría, y Transparencia, datos personales y gobierno abierto. Es el módulo que todos esos tres necesitan como vocabulario común, y por eso se ubica antes en el bloque de Derecho público.",
+ "antes_de_empezar": "No necesitas haber trabajado en el Estado. Sí te ayudará leer con ojo de ciudadano: cualquier trámite (un permiso, una patente, una beca) es un acto administrativo en potencia. Guarda ejemplos cotidianos para ilustrar cada concepto.\n\nRecuerda que en derecho público la regla de partida es inversa a la de los particulares: la Administración solo puede hacer lo que la ley le autoriza. Los textos exactos, plazos y órganos se verifican en la fuente oficial al desarrollar cada clase, y los ejemplos son FICTICIOS.",
  "conceptos_clave": [
   {
-   "titulo": "Potestad sancionadora",
-   "texto": "Es la facultad de la Administración de imponer sanciones por infracciones a normas que fiscaliza. Como un árbitro FICTICIO que sanciona faltas, pero solo las previstas en el reglamento y con derecho a defensa."
+   "titulo": "Principio de legalidad",
+   "texto": "La Administración solo actúa si una norma la habilita y dentro de lo que la norma permite. Es como un funcionario FICTICIO con un manual: lo que el manual no autoriza, no puede hacerlo."
   },
   {
-   "titulo": "Tipicidad en lo administrativo",
-   "texto": "La conducta sancionable debe estar descrita en la norma con suficiente claridad. Se aplica con más flexibilidad que en lo penal, pero no desaparece."
+   "titulo": "Acto administrativo",
+   "texto": "Es la decisión formal de un órgano de la Administración que produce efectos jurídicos, como otorgar un permiso o aplicar una sanción. Tiene elementos que deben cumplirse para ser válido."
   },
   {
-   "titulo": "Proporcionalidad",
-   "texto": "La sanción debe guardar relación con la gravedad de la infracción y las circunstancias del caso. Una multa desproporcionada puede impugnarse."
+   "titulo": "Procedimiento administrativo",
+   "texto": "Es la secuencia ordenada de pasos con que la Administración llega a una decisión, con derecho a ser oído, a aportar antecedentes y a recibir una resolución fundada."
   },
   {
-   "titulo": "Responsabilidad extracontractual del Estado",
-   "texto": "Es la obligación de reparar daños que causa la actividad del Estado fuera de un contrato. Exige analizar el hecho, el daño y la relación causal con el órgano."
+   "titulo": "Invalidación y revocación",
+   "texto": "La invalidación deja sin efecto un acto ilegal; la revocación retira uno válido por razones de oportunidad. Se parecen en el resultado, pero se fundan en motivos distintos."
   },
   {
-   "titulo": "Sacrificio especial",
-   "texto": "Aun cuando el Estado actúe de forma lícita, puede deber una reparación si un particular soporta una carga que los demás no soportan. Es una idea de igualdad ante las cargas públicas."
+   "titulo": "Contencioso administrativo",
+   "texto": "Es el control judicial de la actuación de la Administración: permite pedir a un tribunal que revise y, si procede, anule un acto o repare un daño."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Pensar que la sanción administrativa no exige defensa",
-   "correccion": "Se rige por garantías de debido proceso, que se adaptan al ámbito administrativo."
+   "error": "Aplicar a la Administración la lógica privada",
+   "correccion": "Un particular puede hacer lo no prohibido; la Administración solo lo que se le autoriza."
   },
   {
-   "error": "Confundir sanción administrativa con pena",
-   "correccion": "Tienen órganos, procedimientos y fines distintos, aunque comparten principios."
+   "error": "Creer que cualquier decisión estatal es acto administrativo",
+   "correccion": "Hay actos de otra naturaleza; se examina qué órgano actúa y con qué efectos."
   },
   {
-   "error": "Creer que el Estado nunca responde si actúa conforme a la ley",
-   "correccion": "Puede deber reparación por sacrificios especiales y por daños de su actividad."
+   "error": "Confundir invalidación y revocación",
+   "correccion": "La primera corrige una ilegalidad; la segunda retira un acto legal por razones de mérito."
   },
   {
-   "error": "Pensar que la responsabilidad del funcionario y la del Estado son lo mismo",
-   "correccion": "Son regímenes distintos que pueden coexistir."
+   "error": "Olvidar los recursos internos",
+   "correccion": "Antes o junto a la vía judicial suelen existir reclamaciones administrativas con plazos propios; se verifican en la fuente oficial."
   },
   {
-   "error": "Recibir una fiscalización sin preparación",
-   "correccion": "Conviene saber qué se puede pedir, qué debe entregarse y cómo registrar lo que ocurre."
+   "error": "Pensar que el silencio de la ley autoriza",
+   "correccion": "En derecho público el silencio no habilita; hay que buscar una norma de competencia."
   },
   {
-   "error": "Impugnar fuera de plazo",
-   "correccion": "Los plazos son breves; se verifican en la fuente oficial al preparar el caso."
+   "error": "Equiparar servicio público con empresa privada",
+   "correccion": "El servicio público tiene fines, controles y regímenes distintos."
   }
  ],
  "al_terminar": [
-  "Explicarás los límites de la potestad sancionadora de la Administración.",
-  "Analizarás la tipicidad y proporcionalidad de una sanción administrativa ficticia.",
-  "Identificarás las funciones de las superintendencias y órganos fiscalizadores.",
-  "Distinguirás la responsabilidad del Estado por actividad ilícita y por actividad lícita.",
-  "Diferenciarás responsabilidad del Estado y responsabilidad de funcionarios.",
-  "Prepararás con orden una visita de fiscalización o una reunión con un regulador."
+  "Explicarás el principio de legalidad y la distinción entre derecho público y privado en la actuación estatal.",
+  "Describirás la organización administrativa y sus formas de descentralización.",
+  "Identificarás los elementos de un acto administrativo y cuándo es inválido.",
+  "Seguirás un procedimiento administrativo y sus recursos en un caso ficticio.",
+  "Distinguirás invalidación, revocación y los medios de impugnación.",
+  "Reconocerás cuándo procede expropiación o limitación por utilidad pública.",
+  "Aplicarás un criterio ordenado ante un vacío normativo en derecho público."
  ],
- "como_estudiar": "Haz una tabla comparando sanción penal y sanción administrativa en cinco puntos: órgano, principios, procedimiento, finalidad y recursos. Luego trabaja con un caso FICTICIO: una empresa inventada recibe una fiscalización. Escribe qué documentos debe tener ordenados, qué derecho tiene, cómo se levanta un acta y qué recursos hay.\n\nEn el tramo de responsabilidad, analiza dos casos ficticios (uno de daño por falta de servicio y otro de sacrificio especial) con la secuencia hecho-daño-causalidad. En el laboratorio repetirás estos ejercicios; con la evaluación de cierre comprobarás que puedes distinguir ambos tipos de responsabilidad. Verifica las normas en fuente oficial con fecha de consulta.",
+ "como_estudiar": "Toma un trámite cotidiano FICTICIO (un permiso para instalar un puesto, por ejemplo) y síguelo clase por clase: ¿quién es el órgano? ¿qué acto emite? ¿qué procedimiento se sigue? ¿cómo se impugna? Al finalizar tendrás un mapa del módulo hecho con tu propio caso.\n\nUsa el laboratorio para ejercicios de calificación (¿es acto, es reglamento, es mera comunicación?) y la evaluación de cierre para comprobar que distingues invalidación y revocación y sabes explicar las vías de control. Para consultar normas, parte siempre de la Biblioteca del Congreso y de la Contraloría; anota fecha de consulta y verifica los plazos antes de afirmarlos.",
  "fuentes": [
   {
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Texto oficial de las normas de organización y procedimiento administrativo.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
    "nombre": "Contraloría General de la República",
-   "descripcion": "Control de legalidad y responsabilidad administrativa.",
+   "descripcion": "Dictámenes y control de legalidad de la Administración.",
    "url": "https://www.contraloria.cl"
   },
   {
    "nombre": "Consejo de Defensa del Estado",
-   "descripcion": "Representación y defensa del Estado en demandas de responsabilidad.",
+   "descripcion": "Defensa del Estado en juicios y su criterio institucional.",
    "url": "https://www.cde.cl"
   },
   {
-   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
-   "descripcion": "Normas oficiales sobre procedimiento sancionador.",
-   "url": "https://www.bcn.cl/leychile"
-  },
-  {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Tribunales que revisan sanciones y responsabilidad del Estado.",
+   "descripcion": "Tribunales que controlan la actuación administrativa.",
    "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Comisión para el Mercado Financiero",
-   "descripcion": "Ejemplo de órgano fiscalizador con procedimiento sancionatorio público.",
-   "url": "https://www.cmfchile.cl"
+   "nombre": "Diario Oficial",
+   "descripcion": "Publicación oficial de decretos y resoluciones.",
+   "url": "https://www.diariooficial.interior.gob.cl"
   }
  ]
 }

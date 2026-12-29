@@ -3,9 +3,9 @@
 
 # 📖 Diccionario · letra J
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -27,49 +27,49 @@
 Manifestación de quien se atribuye un derecho del que no está gozando, que permite exigirle que demande bajo sanción.
 
 - **En simple:** Andar diciendo que se tiene un derecho contra otro sin reclamarlo.
-- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### jefe de Estado y jefe de gobierno
 
 Roles distintos que en los sistemas parlamentarios suelen separarse. En el régimen presidencial chileno se reúnen en el Presidente de la República.
 
 - **En simple:** El primero representa al país y el segundo dirige la acción de gobierno; en Chile ambos roles los cumple el Presidente.
-- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
 
 ### jefe de la defensa nacional
 
 Autoridad designada en estados de excepción para conducir fuerzas en el territorio, con atribuciones fijadas por ley.
 
 - **En simple:** Autoridad militar a cargo de un territorio en un estado de excepción.
-- **Módulos:** [89](../../curriculum/modulos/modulo-89.md)
+- **Módulos:** [90](../../curriculum/modulos/modulo-90.md)
 
 ### jefe superior de servicio
 
 Funcionario que ejerce la dirección superior de un servicio, con las facultades de organización y administración que la ley le asigna, y responde de su gestión.
 
 - **En simple:** Máxima autoridad de un servicio público.
-- **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
 
 ### jerarquía administrativa
 
 Estructura de subordinación en que el superior imparte instrucciones, controla y puede revisar los actos del inferior, con deber de obediencia dentro de los límites legales.
 
 - **En simple:** La relación en que los funcionarios superiores dirigen y controlan a los inferiores.
-- **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
 
 ### jerarquía de información
 
 Disposición del contenido de modo que las conclusiones, deberes y plazos relevantes precedan a los detalles de apoyo.
 
 - **En simple:** Ordenar el contenido según lo que el lector necesita primero.
-- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
 ### jerarquía de las normas
 
 Ordenación escalonada de las fuentes del derecho en que las normas inferiores deben conformarse a las superiores, con la Constitución en la cúspide, seguida de las leyes, los reglamentos y los actos administrativos.
 
 - **En simple:** El orden de importancia de las normas: si dos chocan, gana la de rango superior.
-- **Módulos:** [09](../../curriculum/modulos/modulo-09.md), [12](../../curriculum/modulos/modulo-12.md)
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [13](../../curriculum/modulos/modulo-13.md)
 
 ### jerarquía normativa
 
@@ -83,112 +83,112 @@ Estructura escalonada del ordenamiento por la cual las normas inferiores deben c
 Acuerdo, de estructura variable, para realizar un negocio conjunto mediante sociedad o contrato.
 
 - **En simple:** Alianza de empresas para un proyecto común.
-- **Módulos:** [48](../../curriculum/modulos/modulo-48.md), [49](../../curriculum/modulos/modulo-49.md)
+- **Módulos:** [49](../../curriculum/modulos/modulo-49.md), [50](../../curriculum/modulos/modulo-50.md)
 
 ### jornada de trabajo
 
 Tiempo durante el cual el trabajador debe prestar efectivamente sus servicios o permanecer a disposición del empleador sin realizar labores por causas que no le sean imputables. El Código del Trabajo fija límites máximos para la jornada ordinaria.
 
 - **En simple:** Las horas que cada día o semana la persona debe dedicar a su trabajo.
-- **Módulos:** [44](../../curriculum/modulos/modulo-44.md)
+- **Módulos:** [45](../../curriculum/modulos/modulo-45.md)
 
 ### jornada parcial
 
 Jornada pactada que no excede de una proporción de la máxima legal, que genera derechos proporcionales y reglas especiales de remuneración y horas.
 
 - **En simple:** Jornada de trabajo más corta que la completa.
-- **Módulos:** [44](../../curriculum/modulos/modulo-44.md)
+- **Módulos:** [45](../../curriculum/modulos/modulo-45.md)
 
 ### jornada pasiva
 
 Tiempo que el trabajador permanece a disposición del empleador sin prestar labores efectivas, regulado en ciertos transportes; no se computa como jornada ordinaria.
 
 - **En simple:** Tiempo que se está a disposición sin trabajar activamente, como en traslados.
-- **Módulos:** [44](../../curriculum/modulos/modulo-44.md)
+- **Módulos:** [45](../../curriculum/modulos/modulo-45.md)
 
 ### juez
 
 Titular de un tribunal con potestad de resolver conflictos de relevancia jurídica con efecto vinculante, sujeto a imparcialidad, independencia y a la ley.
 
 - **En simple:** Persona a cargo de resolver conflictos y decidir casos aplicando la ley.
-- **Módulos:** [76](../../curriculum/modulos/modulo-76.md)
+- **Módulos:** [77](../../curriculum/modulos/modulo-77.md)
 
 ### juez de garantía
 
 Juez que en el proceso penal chileno controla la legalidad de la investigación, resuelve sobre medidas cautelares y diligencias que afectan derechos, y dirige las audiencias previas al juicio oral. No es el mismo que juzga en el juicio.
 
 - **En simple:** Es el juez que cuida que se respeten los derechos de las personas durante la investigación de un delito.
-- **Módulos:** [33](../../curriculum/modulos/modulo-33.md), [43](../../curriculum/modulos/modulo-43.md)
+- **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [44](../../curriculum/modulos/modulo-44.md)
 
 ### juez Hércules
 
 Modelo ideal con que Dworkin ilustra cómo debería buscarse la mejor respuesta coherente con los principios del Derecho.
 
 - **En simple:** Un juez imaginario con tiempo y saber ilimitados.
-- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
 ### juez imparcial
 
 Garantía de que quien juzga carezca de interés, vínculo o predisposición que comprometa su neutralidad.
 
 - **En simple:** Juez sin interés ni prejuicio en el caso.
-- **Módulos:** [10](../../curriculum/modulos/modulo-10.md)
+- **Módulos:** [11](../../curriculum/modulos/modulo-11.md)
 
 ### juez natural
 
 Garantía de que el órgano que juzga debe estar previamente establecido por la ley y su competencia determinada antes del hecho, lo que prohíbe comisiones especiales o tribunales ad hoc.
 
 - **En simple:** El derecho a ser juzgado por el tribunal que la ley fijó antes, no por uno creado para el caso.
-- **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [33](../../curriculum/modulos/modulo-33.md)
+- **Módulos:** [11](../../curriculum/modulos/modulo-11.md), [34](../../curriculum/modulos/modulo-34.md)
 
 ### juez presidente
 
 Magistrado que ejerce funciones de dirección y coordinación del tribunal, sin intervenir en las decisiones jurisdiccionales de sus pares.
 
 - **En simple:** Juez que coordina el funcionamiento de un tribunal con varios jueces.
-- **Módulos:** [79](../../curriculum/modulos/modulo-79.md)
+- **Módulos:** [80](../../curriculum/modulos/modulo-80.md)
 
 ### juicio de arrendamiento
 
 Procedimiento destinado a resolver conflictos de arrendamiento, como el término del contrato, el pago de rentas o la restitución.
 
 - **En simple:** Juicio por problemas de un contrato de arriendo.
-- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### juicio de cuentas
 
 Procedimiento ante la Contraloría para establecer la responsabilidad de quienes tienen a su cargo bienes o fondos del Estado por pérdidas o faltas.
 
 - **En simple:** El juicio donde se revisa si quien administró fondos públicos los manejó bien.
-- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+- **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
 
 ### juicio de hacienda
 
 Procedimiento especial en que el Fisco es demandado o demandante, sujeto a reglas particulares.
 
 - **En simple:** Juicio en que el Fisco es parte.
-- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### juicio de idoneidad
 
 Subprincipio de la proporcionalidad que exige que la medida sea apta para contribuir a un fin legítimo.
 
 - **En simple:** Comprobar que la medida sirve para el fin buscado.
-- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
 ### juicio de menor cuantía
 
 Procedimiento declarativo abreviado para asuntos cuyo valor se sitúa en el tramo que la ley fija sobre la mínima cuantía.
 
 - **En simple:** Juicio civil de valor intermedio-bajo, con trámites más breves.
-- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### juicio de mínima cuantía
 
 Procedimiento declarativo concentrado para los asuntos de menor valor que no tienen procedimiento especial.
 
 - **En simple:** Juicio civil de muy bajo valor, muy simplificado.
-- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### juicio de necesidad
 
@@ -196,14 +196,14 @@ Subprincipio de la proporcionalidad que exige elegir la medida menos lesiva entr
 
 - **En simple:** Comprobar que no hay otro medio igual de eficaz y menos dañino.
 - **No confundir con:** Con el estado de necesidad.
-- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
 ### juicio de oposición minero
 
 Contienda en que un tercero se opone a la constitución de una concesión por afectar derechos anteriores o por defectos del procedimiento.
 
 - **En simple:** Pleito para impugnar una solicitud minera que afecta derechos propios.
-- **Módulos:** [58](../../curriculum/modulos/modulo-58.md)
+- **Módulos:** [59](../../curriculum/modulos/modulo-59.md)
 
 ### juicio de residencia
 
@@ -218,7 +218,7 @@ Afirmación que atribuye valor o disvalor y cuya justificación exige explicitar
 
 - **En simple:** Calificar algo como bueno, justo o grave.
 - **No confundir con:** Con el juicio de hecho.
-- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
 ### juicio declarativo ordinario
 
@@ -226,28 +226,28 @@ Procedimiento de conocimiento de aplicación general, en que se declara o recono
 
 - **En simple:** Juicio donde primero se discute si el derecho existe.
 - **No confundir con:** No confundir con el juicio ejecutivo, que parte de un título.
-- **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
 
 ### juicio ejecutivo
 
 Procedimiento destinado a obtener el cumplimiento forzado de una obligación que consta en un título ejecutivo, mediante el requerimiento de pago y el embargo de bienes del deudor.
 
 - **En simple:** Juicio rápido para cobrar una deuda que consta en un documento con fuerza.
-- **Módulos:** [50](../../curriculum/modulos/modulo-50.md)
+- **Módulos:** [51](../../curriculum/modulos/modulo-51.md)
 
 ### juicio oral
 
 Etapa central del proceso penal, oral y pública, donde las partes presentan y debaten la prueba ante el tribunal. Se rige por inmediación, contradicción y concentración.
 
 - **En simple:** Es la audiencia pública donde se presentan las pruebas ante los jueces y se decide si el acusado es culpable.
-- **Módulos:** [33](../../curriculum/modulos/modulo-33.md), [34](../../curriculum/modulos/modulo-34.md)
+- **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [35](../../curriculum/modulos/modulo-35.md)
 
 ### juicio paralelo
 
 Valoración pública de un asunto pendiente, construida por medios o redes, que puede afectar la presunción de inocencia, la imparcialidad y la memoria de los testigos.
 
 - **En simple:** Cuando los medios o las redes «condenan» a alguien antes que el tribunal.
-- **Módulos:** [81](../../curriculum/modulos/modulo-81.md)
+- **Módulos:** [82](../../curriculum/modulos/modulo-82.md)
 
 ### juicio político
 
@@ -255,42 +255,42 @@ Procedimiento en que una cámara formula la acusación y otra la resuelve, por c
 
 - **En simple:** Proceso en que el parlamento acusa y juzga a una alta autoridad para sacarla del cargo.
 - **No confundir con:** Juicio penal: no impone por sí una pena.
-- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
 
 ### juicio propio del niño
 
 Aptitud del niño para formarse un criterio, presupuesto de su derecho a expresar opinión y a que sea tenida en cuenta.
 
 - **En simple:** Capacidad de formarse una opinión sobre lo que le afecta.
-- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
 
 ### junta de accionistas
 
 Órgano supremo de la sociedad anónima donde los accionistas deliberan y adoptan acuerdos sobre las materias de su competencia, conforme a los quórums de constitución y de votación que establece la ley y los estatutos.
 
 - **En simple:** Reunión de los dueños de acciones para tomar decisiones importantes.
-- **Módulos:** [47](../../curriculum/modulos/modulo-47.md)
+- **Módulos:** [48](../../curriculum/modulos/modulo-48.md)
 
 ### junta de acreedores
 
 Asamblea de acreedores que adopta decisiones, como aprobar un acuerdo.
 
 - **En simple:** Reunión de acreedores para decidir sobre el concurso.
-- **Módulos:** [50](../../curriculum/modulos/modulo-50.md)
+- **Módulos:** [51](../../curriculum/modulos/modulo-51.md)
 
 ### junta de vecinos
 
 Organización comunitaria territorial que representa a los vecinos de una unidad vecinal.
 
 - **En simple:** Organización de los vecinos de una comunidad.
-- **Módulos:** [88](../../curriculum/modulos/modulo-88.md)
+- **Módulos:** [89](../../curriculum/modulos/modulo-89.md)
 
 ### junta de vigilancia
 
 Organización de usuarios de aguas superficiales que administra y distribuye las aguas de una misma corriente natural entre quienes tienen derechos de aprovechamiento sobre ella.
 
 - **En simple:** Es la organización de los usuarios de un mismo río que reparte y cuida el agua entre ellos.
-- **Módulos:** [58](../../curriculum/modulos/modulo-58.md), [65](../../curriculum/modulos/modulo-65.md)
+- **Módulos:** [59](../../curriculum/modulos/modulo-59.md), [66](../../curriculum/modulos/modulo-66.md)
 
 ### junta de vigilancia (cuenca)
 
@@ -298,42 +298,42 @@ Organización de usuarios que administra y distribuye las aguas de una cuenca o 
 
 - **En simple:** Organización que reparte el agua entre usuarios de un río o sección de él.
 - **No confundir con:** No confundir con la junta de vecinos.
-- **Módulos:** [58](../../curriculum/modulos/modulo-58.md)
+- **Módulos:** [59](../../curriculum/modulos/modulo-59.md)
 
 ### junta extraordinaria de accionistas
 
 Junta convocada en cualquier tiempo para materias propias de la competencia reservada, como modificaciones estatutarias.
 
 - **En simple:** Reunión especial de dueños para decidir temas importantes.
-- **Módulos:** [47](../../curriculum/modulos/modulo-47.md)
+- **Módulos:** [48](../../curriculum/modulos/modulo-48.md)
 
 ### junta ordinaria de accionistas
 
 Junta que se celebra en la época del año que señalan los estatutos para aprobar estados financieros y elegir directorio.
 
 - **En simple:** Reunión anual de dueños para revisar el balance y elegir directores.
-- **Módulos:** [47](../../curriculum/modulos/modulo-47.md)
+- **Módulos:** [48](../../curriculum/modulos/modulo-48.md)
 
 ### jurado y juez profesional
 
 Variable de organización judicial comparada: en ciertos sistemas, principalmente de common law, ciudadanos integran un jurado que determina los hechos; en otros, los jueces profesionales deciden hechos y derecho.
 
 - **En simple:** En algunos países un grupo de ciudadanos decide los hechos; en otros, lo hace un juez profesional.
-- **Módulos:** [72](../../curriculum/modulos/modulo-72.md)
+- **Módulos:** [73](../../curriculum/modulos/modulo-73.md)
 
 ### juramento de abogado
 
 Acto solemne ante la Corte Suprema mediante el cual la persona que cumple los requisitos legales se recibe de abogado. Verificar el procedimiento vigente.
 
 - **En simple:** Promesa formal que hace quien se recibe de abogado de ejercer con honradez.
-- **Módulos:** [76](../../curriculum/modulos/modulo-76.md)
+- **Módulos:** [77](../../curriculum/modulos/modulo-77.md)
 
 ### jurimetría
 
 Aplicación de métodos cuantitativos y estadísticos al estudio de decisiones judiciales y fenómenos jurídicos, para detectar patrones, tendencias y regularidades. Su uso exige rigor metodológico y cautela al extrapolar resultados a casos individuales.
 
 - **En simple:** Estudio con números y datos de cómo deciden los tribunales.
-- **Módulos:** [92](../../curriculum/modulos/modulo-92.md), [93](../../curriculum/modulos/modulo-93.md)
+- **Módulos:** [93](../../curriculum/modulos/modulo-93.md), [94](../../curriculum/modulos/modulo-94.md)
 
 ### jurisconsulto
 
@@ -355,35 +355,35 @@ Juristas cuya actividad de respuesta a consultas, asistencia y escritura doctrin
 Potestad pública que corresponde a los tribunales para conocer, resolver y hacer cumplir lo juzgado en los asuntos que la ley les atribuye.
 
 - **En simple:** Poder de los tribunales para resolver conflictos.
-- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
 ### jurisdicción de la Corte Internacional de Justicia
 
 Competencia basada en el consentimiento de los Estados, expresado por compromiso especial, cláusula en un tratado o declaración de aceptación de su jurisdicción obligatoria. También emite opiniones consultivas.
 
 - **En simple:** Los casos que puede resolver la Corte de La Haya, que dependen de que los Estados la acepten.
-- **Módulos:** [68](../../curriculum/modulos/modulo-68.md)
+- **Módulos:** [69](../../curriculum/modulos/modulo-69.md)
 
 ### jurisdicción disciplinaria
 
 Facultad de los tribunales para sancionar las faltas de los funcionarios judiciales y de quienes actúan ante ellos.
 
 - **En simple:** Poder de los tribunales superiores para corregir la conducta de los jueces.
-- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### jurisdicción universal
 
 Principio que habilita a un Estado a investigar y sancionar crímenes de interés de toda la comunidad internacional, con independencia del lugar, la nacionalidad del autor o de las víctimas.
 
 - **En simple:** Posibilidad de que un país juzgue ciertos crímenes gravísimos aunque no ocurrieran ahí ni los cometieran sus nacionales.
-- **Módulos:** [70](../../curriculum/modulos/modulo-70.md)
+- **Módulos:** [71](../../curriculum/modulos/modulo-71.md)
 
 ### jurisprudencia
 
 Conjunto de decisiones de los tribunales que interpretan y aplican el Derecho. En Chile, por regla general, no obliga formalmente en casos futuros, pero tiene gran valor persuasivo.
 
 - **En simple:** Lo que los tribunales han resuelto antes y que sirve para entender cómo se aplica una regla.
-- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [07](../../curriculum/modulos/modulo-07.md), [08](../../curriculum/modulos/modulo-08.md)
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md), [08](../../curriculum/modulos/modulo-08.md), [09](../../curriculum/modulos/modulo-09.md)
 
 ### jurisprudencia administrativa
 
@@ -391,49 +391,49 @@ Conjunto de interpretaciones contenidas en los dictámenes de los órganos admin
 
 - **En simple:** Criterios que fijan los dictámenes de la Contraloría y otros órganos.
 - **No confundir con:** Jurisprudencia judicial.
-- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+- **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
 
 ### jurisprudencia (civil law)
 
 En los sistemas romano-germánicos, las decisiones reiteradas de los tribunales, que orientan la interpretación de la ley, aunque en general no obligan formalmente a otros jueces.
 
 - **En simple:** El conjunto de fallos de los tribunales que ayudan a interpretar la ley.
-- **Módulos:** [72](../../curriculum/modulos/modulo-72.md)
+- **Módulos:** [73](../../curriculum/modulos/modulo-73.md)
 
 ### jurisprudencia y doctrina (fuentes auxiliares)
 
 Medios auxiliares para determinar las reglas del derecho internacional: las decisiones judiciales y las enseñanzas de los publicistas más calificados. No crean obligaciones por sí mismos.
 
 - **En simple:** Fallos y opiniones de expertos que ayudan a determinar qué dice el derecho internacional.
-- **Módulos:** [68](../../curriculum/modulos/modulo-68.md)
+- **Módulos:** [69](../../curriculum/modulos/modulo-69.md)
 
 ### jus cogens
 
 Normas imperativas del derecho internacional general, aceptadas por la comunidad internacional como inderogables, que solo pueden modificarse por otra norma de la misma naturaleza y que anulan los tratados que las contradigan.
 
 - **En simple:** Normas internacionales tan importantes que ningún país puede dejarlas de lado, ni siquiera por un tratado.
-- **Módulos:** [68](../../curriculum/modulos/modulo-68.md)
+- **Módulos:** [69](../../curriculum/modulos/modulo-69.md)
 
 ### justicia
 
 Valor y criterio de evaluación de las normas y decisiones, vinculado a dar a cada uno lo suyo y a la igualdad. Se distingue entre justicia conmutativa, distributiva y legal, entre otras.
 
 - **En simple:** Dar a cada uno lo que le corresponde; valor que se espera del Derecho.
-- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
 ### justicia ambiental
 
 Enfoque que reclama distribución equitativa de cargas y beneficios ambientales, participación efectiva y acceso a la justicia, especialmente para comunidades vulnerables; no es una categoría legal autónoma sino un criterio interpretativo y de política pública.
 
 - **En simple:** Idea de que los beneficios y los daños ambientales deben repartirse de manera justa entre las personas.
-- **Módulos:** [57](../../curriculum/modulos/modulo-57.md)
+- **Módulos:** [58](../../curriculum/modulos/modulo-58.md)
 
 ### justicia correctiva
 
 Especie de justicia que restablece la situación entre las partes afectada por un ilícito o un intercambio desigual.
 
 - **En simple:** Reparar el desequilibrio que un daño produce entre dos personas.
-- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
 ### justicia distributiva
 
@@ -441,21 +441,21 @@ Especie de justicia que regula la asignación de beneficios y cargas según un c
 
 - **En simple:** Cómo repartir bienes y cargas entre las personas.
 - **No confundir con:** Con la justicia correctiva.
-- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
 ### justicia militar
 
 Jurisdicción especial que conoce de delitos de naturaleza militar y de infracciones de la disciplina militar. Su competencia respecto de civiles y menores de edad fue limitada por ley (PENDIENTE DE VERIFICAR la norma vigente) y responde además a estándares constitucionales e interamericanos.
 
 - **En simple:** El sistema de tribunales y reglas especial para delitos propios de las Fuerzas Armadas.
-- **Módulos:** [89](../../curriculum/modulos/modulo-89.md)
+- **Módulos:** [90](../../curriculum/modulos/modulo-90.md)
 
 ### justicia procedimental
 
 Valoración de la corrección de una decisión según las garantías, imparcialidad y reglas del procedimiento que la produce.
 
 - **En simple:** Que el camino por el que se decide sea justo.
-- **Módulos:** [03](../../curriculum/modulos/modulo-03.md)
+- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
 
 ### justicia restaurativa
 
@@ -463,21 +463,21 @@ Enfoque que aborda el daño o delito involucrando a afectados, responsables y co
 
 - **En simple:** Enfoque que busca reparar el daño con quienes lo sufrieron y causaron.
 - **No confundir con:** justicia retributiva, centrada en el castigo.
-- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
 
 ### justicia transicional
 
 Conjunto de mecanismos judiciales y no judiciales, como juicios, comisiones de verdad, reparaciones y reformas, para abordar violaciones masivas de derechos humanos tras un conflicto o régimen autoritario.
 
 - **En simple:** Medidas para enfrentar violaciones masivas del pasado y ayudar a pasar de una dictadura o conflicto a la democracia.
-- **Módulos:** [70](../../curriculum/modulos/modulo-70.md)
+- **Módulos:** [71](../../curriculum/modulos/modulo-71.md)
 
 ### justicia vecinal
 
 Mecanismos locales e informales para resolver conflictos vecinales o comunitarios.
 
 - **En simple:** Solución de conflictos de la comunidad por medios cercanos.
-- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
 
 ### justificación de una decisión
 
@@ -485,14 +485,14 @@ Exposición de razones normativas y fácticas que sustentan la corrección de un
 
 - **En simple:** Las razones que hacen aceptable lo decidido.
 - **No confundir con:** Con la explicación causal de por qué se decidió.
-- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
 ### justificación externa
 
 Exigencia de dar razones para aceptar las premisas normativas y fácticas de una decisión.
 
 - **En simple:** Que cada premisa esté fundada.
-- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
 ### justificación interna
 
@@ -500,77 +500,77 @@ Exigencia de que la decisión derive lógicamente de las premisas normativas y f
 
 - **En simple:** Que la conclusión se siga de las premisas usadas.
 - **No confundir con:** Con la justificación externa.
-- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
 ### justificación interna y externa
 
 La interna verifica que la conclusión se siga lógicamente de las premisas. La externa examina si las premisas, normativas y fácticas, son correctas y están fundadas. Ambas componen la motivación de una decisión.
 
 - **En simple:** Una decisión debe ser lógica por dentro y tener premisas bien fundadas por fuera.
-- **Módulos:** [04](../../curriculum/modulos/modulo-04.md)
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
 ### justo precio
 
 Valor de la cosa al tiempo del contrato, que sirve de referencia para determinar si hay lesión enorme.
 
 - **En simple:** El valor de la cosa al momento de la venta.
-- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+- **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
 
 ### justo temor
 
 Impresión fuerte que la fuerza debe causar en una persona de sano juicio, apreciada según sus circunstancias personales.
 
 - **En simple:** Miedo razonable considerando la edad, sexo y condición de quien lo sufre.
-- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+- **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
 
 ### justo título
 
 Hecho o acto jurídico que por su naturaleza sirve para transferir el dominio.
 
 - **En simple:** Es el acto que sirve de base para ser dueño, como una compraventa válida.
-- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
 ### juzgado
 
 Tribunal unipersonal de primera instancia, organizado por materia, como civil, de familia, laboral o de garantía.
 
 - **En simple:** Tribunal con un solo juez que conoce y resuelve causas.
-- **Módulos:** [79](../../curriculum/modulos/modulo-79.md)
+- **Módulos:** [80](../../curriculum/modulos/modulo-80.md)
 
 ### juzgado de familia
 
 Tribunal especializado en materias familiares, con procedimiento oral y apoyo de consejeros técnicos.
 
 - **En simple:** Tribunal que ve asuntos de familia, como pensiones, cuidado de hijos o divorcio.
-- **Módulos:** [79](../../curriculum/modulos/modulo-79.md)
+- **Módulos:** [80](../../curriculum/modulos/modulo-80.md)
 
 ### juzgado de garantía
 
 Tribunal que resguarda las garantías del imputado en la etapa de investigación y decide medidas cautelares, entre otras funciones.
 
 - **En simple:** Tribunal penal que controla que se respeten derechos durante la investigación.
-- **Módulos:** [79](../../curriculum/modulos/modulo-79.md)
+- **Módulos:** [80](../../curriculum/modulos/modulo-80.md)
 
 ### juzgado de letras
 
 Tribunal ordinario unipersonal, a cargo de juez letrado, con competencia general en su territorio jurisdiccional.
 
 - **En simple:** El tribunal común de primera instancia con juez abogado.
-- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
 
 ### Juzgado de Letras del Trabajo
 
 Tribunal de primera instancia con competencia en materias laborales y de seguridad social, que conoce los procedimientos del Código del Trabajo.
 
 - **En simple:** Tribunal que resuelve conflictos entre trabajadores y empleadores.
-- **Módulos:** [46](../../curriculum/modulos/modulo-46.md)
+- **Módulos:** [47](../../curriculum/modulos/modulo-47.md)
 
 ### juzgado de policía local
 
 Tribunal con competencia sobre infracciones menores, faltas de tránsito y asuntos de consumo, conforme a su ley orgánica y a la ley de consumidores.
 
 - **En simple:** Tribunal local que conoce infracciones menores y los reclamos de consumidores.
-- **Módulos:** [56](../../curriculum/modulos/modulo-56.md)
+- **Módulos:** [57](../../curriculum/modulos/modulo-57.md)
 
 <!-- pie:inicio -->
 ---

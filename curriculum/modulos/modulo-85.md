@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 85 · Pueblos indígenas y derecho
+# Módulo 85 · Derecho electoral, partidos políticos y participación ciudadana
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,143 +16,149 @@
 
 ![Módulo 85](../../assets/modulos/modulo-85.svg)
 
-**Bloque I · Materias especiales y transversales** · 16 clases (13 de contenido y 3 de cierre) · Clases 85-01–85-16 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 18 clases (15 de contenido y 3 de cierre) · Clases 85-01–85-18 · Jurisdicción principal: Chile
 
 [← Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 86 →](modulo-86.md)
 
 ## 🎯 Objetivo
 
-analizar el estatuto jurídico de los pueblos indígenas en Chile y los estándares internacionales aplicables.
+comprender el sistema electoral chileno, la organización de los partidos y los mecanismos de participación y control de la política.
 
 ## 📖 De qué trata
 
-Este módulo estudia el Derecho de los pueblos indígenas. Parte del reconocimiento legal y, si corresponde, constitucional (estado vigente por verificar en la fuente oficial) y de los instrumentos internacionales, sigue con la institucionalidad, las tierras, las aguas y la consulta previa, y examina el derecho propio, el pluralismo jurídico y la interculturalidad en la justicia. Termina con el régimen especial de Rapa Nui. Sirve para trabajar con comunidades de forma respetuosa y técnicamente informada.
+Este módulo explica cómo se organizan las elecciones y la vida política regulada por el Derecho. Parte del sufragio y los sistemas electorales, sigue con los órganos que administran y juzgan las elecciones, y recorre los partidos políticos, el financiamiento de la política, la propaganda y los mecanismos de participación directa. Termina con los delitos electorales y los vínculos entre dinero y política. Sirve para entender las reglas del juego democrático y para actuar en causas electorales.
 
-Este módulo estudia cómo el Derecho reconoce y protege a los pueblos indígenas. Parte por el reconocimiento legal de los pueblos originarios y, si corresponde, su reconocimiento constitucional (el estado vigente se verifica en la fuente oficial al desarrollar la clase), el convenio de la Organización Internacional del Trabajo sobre pueblos indígenas, la declaración de las Naciones Unidas y la jurisprudencia interamericana, que dan el marco de derechos.
+Este módulo explica cómo se organiza el poder por medio del voto. Parte por el sufragio, el padrón y los principios del derecho electoral, y sigue con los sistemas electorales, o fórmulas que convierten votos en escaños. Para Chile se estudia la inscripción automática y el voto obligatorio, la administración de los procesos por el Servicio Electoral y la justicia electoral: el Tribunal Calificador de Elecciones y los tribunales electorales regionales.
 
-Luego baja a la institucionalidad en Chile, con la Corporación Nacional de Desarrollo Indígena, las tierras indígenas, las comunidades y su protección registral, y las aguas y territorios. Se detiene en un derecho central: la consulta previa, libre e informada, con su contenido y procedimiento. Se estudian el derecho propio y la costumbre indígena como fuente, el pluralismo jurídico y la jurisdicción indígena en perspectiva comparada, la interculturalidad en la justicia penal y de familia y los peritajes culturales e informes antropológicos.
+Se revisan después las reclamaciones, la calificación y el escrutinio, y el mundo de los partidos políticos: su constitución, su democracia interna y la disolución. Una parte importante trata del dinero en la política: financiamiento público y privado, control del gasto electoral, rendición de cuentas y propaganda, con la franja televisiva. Se agregan los plebiscitos, consultas y otros mecanismos de democracia directa.
 
-Una clase final trata el régimen jurídico especial de Rapa Nui y los derechos del pueblo rapanui. El objetivo es entender que no se trata solo de un grupo con derechos individuales, sino de pueblos con derechos colectivos sobre su cultura, su territorio y su forma de decidir. Se evita el lenguaje condescendiente y se cita siempre fuente oficial.
+La última parte estudia el lado sancionador y práctico: delitos electorales, cohecho vinculado a elecciones (la denominación exacta se verifica en la fuente oficial), transparencia de campañas, intervencionismo electoral, financiamiento irregular y los vínculos entre política y corrupción, junto con las audiencias y alegatos ante la justicia electoral. Quien lo termina sabe quién organiza una elección, cómo se reclama un resultado y qué conductas son infracciones o delitos.
 
 ![Recorrido de las clases del módulo 85](../../assets/modulos/modulo-85-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo viene después del de derecho electoral, del que retoma la participación política, y entronca con los módulos de derechos humanos del sistema universal y del interamericano, que dieron los estándares sobre pueblos indígenas. Es un caso en que los tratados internacionales cambian la práctica interna.
+Este módulo abre el bloque de materias especiales y transversales. Retoma lo visto en derecho constitucional y administrativo sobre el Estado, los derechos políticos y la organización del poder, y lo especializa en la mecánica de elecciones y partidos. Viene después de la práctica profesional porque aplica sus habilidades: reclamar, alegar y probar ante tribunales especiales.
 
-Da por sabidos los principios constitucionales, la propiedad, la organización del Estado y las nociones de debido proceso. No exige conocimientos de antropología.
+Da por sabidos los principios del Derecho constitucional, la separación de poderes y el procedimiento administrativo. No exige conocimientos de ciencia política.
 
-Habilita el estudio de módulos vecinos como el de pesca y recursos del mar, por los espacios costeros marinos de pueblos originarios, el de género y no discriminación, y el de sociología jurídica. Se coloca aquí para que las ideas de interculturalidad y de derechos colectivos se vean con herramientas ya adquiridas.
+Habilita el estudio de otros módulos del bloque con un punto de contacto, como el de sociología jurídica, que analiza la participación y los movimientos sociales, y el de pueblos indígenas, donde se vuelven a ver derechos de participación. También prepara para entender los temas de transparencia y probidad que cruzan todo el sector público.
 
 ## 🧰 Antes de empezar
 
-Conviene tener una idea de qué son los derechos colectivos frente a los individuales, y del funcionamiento de un registro de propiedad. No se necesita conocer culturas particulares; el módulo trabaja con ejemplos FICTICIOS y remite a las fuentes oficiales.
+Basta con conocer el funcionamiento general del Estado chileno y la idea de que votar es un derecho político. No se necesita militancia ni opinión política: el módulo estudia las reglas, no a los partidos concretos.
 
-Hábitos propios: no generalizar sobre «los indígenas» como si fueran uno; cada pueblo tiene historia, lengua e instituciones propias. Usa las denominaciones oficiales y respeta las formas en que cada pueblo se nombra.
+Hábitos propios: separar siempre la norma electoral de la opinión sobre ella; revisar la fecha de cada proceso o reforma; y comprobar cualquier dato de resultados o de gasto en la fuente oficial del organismo electoral. Los casos de estudio son FICTICIOS, con partidos y candidatos inventados.
 
-Todo dato sobre reconocimiento, tierras, aguas o consulta se verifica en la fuente oficial al desarrollar la clase. No se cita norma por número ni se afirman hechos que no se puedan comprobar.
+Los plazos de reclamación, las reglas de financiamiento y los umbrales cambian con las reformas; se verifican en la fuente oficial al desarrollar cada clase. No se citan números de normas.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-85-01"></a>
-- **85-01 · Reconocimiento constitucional y legal de los pueblos originarios** — Explica cómo se reconoce a los pueblos originarios en las normas chilenas y qué efectos tiene ese reconocimiento. Se verifica el estado vigente en la fuente oficial.  
-  <sub>[← 84-18](modulo-84.md#clase-84-18) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-02 →](#clase-85-02)</sub>
+- **85-01 · Sufragio, padrón y principios del derecho electoral** — Explica qué es el sufragio, qué es el padrón y qué principios guían el derecho electoral. Sirve para comprender las bases de cualquier elección.  
+  <sub>[← 84-19](modulo-84.md#clase-84-19) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-02 →](#clase-85-02)</sub>
 <a id="clase-85-02"></a>
-- **85-02 · Convenio 169 de la OIT y su aplicación interna** — Presenta este tratado internacional, qué reconoce y cómo se aplica dentro del país. Sirve para entender la base de la consulta y de otros derechos.  
+- **85-02 · Sistemas electorales y fórmulas de conversión de votos en escaños** — Compara las formas de convertir votos en cargos y muestra cómo cambian los resultados con cada fórmula. Se usan ejemplos FICTICIOS con números sencillos.  
   <sub>[← 85-01](#clase-85-01) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-03 →](#clase-85-03)</sub>
 <a id="clase-85-03"></a>
-- **85-03 · Declaración de la ONU sobre derechos de los pueblos indígenas** — Explica el contenido de esta declaración y su valor como orientación internacional. Sirve para comparar derechos reconocidos con la práctica nacional.  
+- **85-03 · Inscripción automática y voto obligatorio en el sistema chileno** — Describe cómo se arma el padrón y qué significa que el voto sea obligatorio. El régimen vigente se verifica en la fuente oficial al desarrollar la clase.  
   <sub>[← 85-02](#clase-85-02) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-04 →](#clase-85-04)</sub>
 <a id="clase-85-04"></a>
-- **85-04 · Jurisprudencia interamericana sobre pueblos indígenas y tribales** — Presenta cómo la Corte y la Comisión interamericanas han tratado los derechos de pueblos indígenas y tribales. Se citan casos solo desde fuentes oficiales.  
+- **85-04 · Servicio Electoral y administración de los procesos electorales** — Presenta el órgano que organiza los procesos electorales y sus funciones principales. Sirve para saber a quién acudir en cada trámite.  
   <sub>[← 85-03](#clase-85-03) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-05 →](#clase-85-05)</sub>
 <a id="clase-85-05"></a>
-- **85-05 · Institucionalidad indígena y la Corporación Nacional de Desarrollo Indígena** — Describe qué órganos del Estado se ocupan de los asuntos indígenas y qué hace la Corporación. Sirve para saber ante quién acudir.  
+- **85-05 · Tribunal Calificador de Elecciones y tribunales electorales regionales** — Explica qué órganos juzgan las elecciones y cómo se reparte su competencia. Sirve para entender dónde se reclama cada tipo de conflicto.  
   <sub>[← 85-04](#clase-85-04) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-06 →](#clase-85-06)</sub>
 <a id="clase-85-06"></a>
-- **85-06 · Tierras indígenas, comunidades y su protección registral** — Explica cómo se protegen las tierras indígenas y qué papel tienen los registros. Sirve para entender los límites a su venta y su uso.  
+- **85-06 · Reclamaciones, calificación y escrutinio de elecciones** — Enseña las etapas desde el escrutinio hasta la proclamación y cuándo y cómo se puede reclamar. Los plazos se verifican en la fuente oficial.  
   <sub>[← 85-05](#clase-85-05) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-07 →](#clase-85-07)</sub>
 <a id="clase-85-07"></a>
-- **85-07 · Aguas indígenas y territorios en el derecho chileno** — Presenta la relación entre aguas y territorios indígenas en el derecho chileno y los conflictos más comunes. Los detalles se verifican en la fuente oficial.  
+- **85-07 · Constitución, democracia interna y disolución de partidos políticos** — Explica cómo nace un partido, cómo deben funcionar sus órganos internos y en qué casos puede disolverse. Sirve para entender su estatuto jurídico.  
   <sub>[← 85-06](#clase-85-06) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-08 →](#clase-85-08)</sub>
 <a id="clase-85-08"></a>
-- **85-08 · Consulta previa libre e informada: contenido y procedimiento** — Explica en qué consiste el deber de consultar, quiénes participan y cómo se organiza el proceso. Sirve para evaluar si una consulta cumplió su finalidad.  
+- **85-08 · Financiamiento público y privado de la política** — Distingue las fuentes de dinero de la política y los límites que se imponen. Sirve para ver por qué se regula esta materia con rigor.  
   <sub>[← 85-07](#clase-85-07) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-09 →](#clase-85-09)</sub>
 <a id="clase-85-09"></a>
-- **85-09 · Derecho propio y costumbre indígena como fuente** — Examina cuándo la costumbre indígena es reconocida por el Derecho estatal y cómo se prueba. Sirve para argumentar en casos concretos.  
+- **85-09 · Control del gasto electoral y rendición de cuentas** — Explica cómo se controla el gasto de las campañas y cómo se rinden cuentas. Se muestran las obligaciones de candidatos y administradores electorales.  
   <sub>[← 85-08](#clase-85-08) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-10 →](#clase-85-10)</sub>
 <a id="clase-85-10"></a>
-- **85-10 · Pluralismo jurídico y jurisdicción indígena comparada** — Compara cómo otros países reconocen sistemas propios de justicia indígena. Sirve para ver alternativas y los debates que generan.  
+- **85-10 · Propaganda electoral y franja televisiva** — Presenta las reglas sobre propaganda en distintos medios y cómo se asigna tiempo en televisión. Los detalles se verifican en la fuente oficial.  
   <sub>[← 85-09](#clase-85-09) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-11 →](#clase-85-11)</sub>
 <a id="clase-85-11"></a>
-- **85-11 · Interculturalidad en justicia penal y familiar indígena** — Explica cómo tomar en cuenta la cultura de una persona indígena en procesos penales y de familia. Se estudian garantías y precauciones.  
+- **85-11 · Plebiscitos, consultas y mecanismos de democracia directa** — Compara plebiscitos, consultas y otras formas de decisión directa, y cuándo proceden. Sirve para ver cómo se complementa la democracia representativa.  
   <sub>[← 85-10](#clase-85-10) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-12 →](#clase-85-12)</sub>
 <a id="clase-85-12"></a>
-- **85-12 · Peritajes culturales e informes antropológicos en juicio** — Enseña qué son estos informes, quién los elabora y cómo se usan como prueba. Se enfatiza la evaluación crítica y respetuosa.  
+- **85-12 · Delitos electorales, cohecho político y transparencia de campañas** — Explica los delitos vinculados a las elecciones y las reglas de transparencia en las campañas; la denominación y el alcance de las figuras se verifican en la fuente oficial. Se estudian las conductas, sin referir casos reales.  
   <sub>[← 85-11](#clase-85-11) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-13 →](#clase-85-13)</sub>
 <a id="clase-85-13"></a>
-- **85-13 · Rapa Nui: régimen jurídico especial y derechos del pueblo rapanui** — Describe el régimen especial de la isla y los derechos de su pueblo. Los detalles se verifican en fuentes oficiales al desarrollar la clase.  
+- **85-13 · Audiencias y alegatos ante la justicia electoral** — Enseña cómo se prepara y se desarrolla una audiencia ante un tribunal electoral: orden de los argumentos y uso de la prueba. Se practica con un caso FICTICIO.  
   <sub>[← 85-12](#clase-85-12) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-14 →](#clase-85-14)</sub>
 <a id="clase-85-14"></a>
-- **85-14 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **85-14 · Intervencionismo electoral: intervención de funcionarios en campañas y reflejo en la probidad** — Explica por qué se limita que autoridades y funcionarios intervengan en campañas y cómo se relaciona con la probidad. Se usan ejemplos FICTICIOS.  
   <sub>[← 85-13](#clase-85-13) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-15 →](#clase-85-15)</sub>
 <a id="clase-85-15"></a>
-- **85-15 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **85-15 · Financiamiento irregular de campañas y vínculos entre política y corrupción** — Analiza cómo el aporte irregular a campañas puede conectar con corrupción y cómo se previene. Se estudian mecanismos de control, sin casos reales.  
   <sub>[← 85-14](#clase-85-14) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-16 →](#clase-85-16)</sub>
 <a id="clase-85-16"></a>
-- **85-16 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 85-15](#clase-85-15) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [86-01 →](modulo-86.md#clase-86-01)</sub>
+- **85-16 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 85-15](#clase-85-15) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-17 →](#clase-85-17)</sub>
+<a id="clase-85-17"></a>
+- **85-17 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 85-16](#clase-85-16) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-18 →](#clase-85-18)</sub>
+<a id="clase-85-18"></a>
+- **85-18 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 85-17](#clase-85-17) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [86-01 →](modulo-86.md#clase-86-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Derechos colectivos
+### Sistema electoral
 
-Son derechos que pertenecen al pueblo como grupo, por ejemplo sobre su cultura o su territorio. No se reducen a la suma de derechos individuales.
+Es la fórmula que convierte votos en cargos. Ejemplo FICTICIO: con la misma cantidad de votos, dos fórmulas distintas pueden dar un número diferente de escaños a un partido.
 
-### Consulta previa, libre e informada
+### Voto obligatorio e inscripción automática
 
-Es el deber del Estado de consultar a los pueblos antes de adoptar medidas que los afecten directamente. Ejemplo FICTICIO: antes de un proyecto en un territorio, se abre un proceso de diálogo de buena fe.
+Hoy los electores quedan inscritos automáticamente y votar es un deber con ciertas excepciones. Se estudia cómo se verifica en la fuente.
 
-### Pluralismo jurídico
+### Justicia electoral
 
-Es la coexistencia de más de un orden normativo en un territorio, por ejemplo el derecho estatal y el derecho propio de un pueblo.
+Son los tribunales que resuelven reclamaciones y califican elecciones, separados de los tribunales comunes.
 
-### Peritaje cultural
+### Control del gasto electoral
 
-Es un informe que explica al tribunal prácticas y significados de una cultura para entender una conducta o un conflicto.
+Es la vigilancia de cuánto se gasta en campaña y quién financia. Busca igualdad entre candidatos y transparencia.
 
-### Régimen especial de Rapa Nui
+### Democracia directa
 
-Es un estatuto propio para el territorio y el pueblo rapanui, con reglas particulares sobre tierras, migración y gobierno.
+Son mecanismos en que la ciudadanía decide o se pronuncia, como plebiscitos y consultas. Complementan, no reemplazan, la representación.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Tratar a los pueblos indígenas como un solo grupo homogéneo. | Cada pueblo tiene instituciones y derechos propios. |
-| Creer que la consulta es solo informar. | Debe ser de buena fe, con la finalidad de llegar a acuerdo o consentimiento, según el caso. |
-| Pensar que la costumbre indígena siempre prevalece sobre la ley estatal. | Se estudia en qué casos se reconoce y con qué límites. |
-| Confundir la protección registral con la propiedad común. | Hay reglas especiales de inscripción y de uso de tierras indígenas. |
-| Aplicar normas de derecho penal sin considerar la interculturalidad. | Se evalúan aspectos culturales y peritajes. |
-| Citar jurisprudencia interamericana sin comprobar el caso. | Se identifica el caso en la fuente oficial de la Corte. |
+| Confundir el Servicio Electoral con el Tribunal Calificador de Elecciones. | El primero administra los procesos; el segundo resuelve reclamaciones y califica elecciones. |
+| Pensar que todo reclamo electoral va a los tribunales comunes. | Hay tribunales y procedimientos especiales con plazos propios. |
+| Creer que financiar una campaña es un asunto privado. | Está regulado por límites, transparencia y rendición de cuentas. |
+| Mezclar propaganda con intervencionismo. | La propaganda es regulada; el intervencionismo es uso indebido de un cargo para influir en una elección. |
+| Entender el plebiscito como una elección más. | Tiene reglas, objeto y efectos distintos. |
+| Citar resultados electorales de memoria. | Se verifican en la fuente oficial con fecha de consulta. |
 
 ## ✅ Al terminar podrás
 
-- explicarás cómo se reconocen los pueblos originarios en el Derecho chileno y verificarás su estado vigente en la fuente oficial
-- aplicarás los estándares del convenio de la Organización Internacional del Trabajo y de la declaración de la ONU
-- distinguirás tierras, aguas y territorios en el régimen indígena
-- describirás el procedimiento de consulta previa y sus requisitos
-- reconocerás el valor del derecho propio y de los peritajes culturales
-- entenderás el régimen especial de Rapa Nui
-- argumentarás con respeto y con fuentes verificadas
+- explicarás cómo se organiza el sufragio y el padrón
+- compararás sistemas electorales y su efecto en la representación
+- distinguirás la función del Servicio Electoral y de la justicia electoral
+- explicarás las reglas de partidos políticos y su democracia interna
+- analizarás las reglas de financiamiento y control del gasto
+- identificarás los delitos e infracciones electorales
+- prepararás una reclamación o un alegato ante la justicia electoral
 
 ## 📚 Cómo estudiar el módulo
 
-Empieza por el marco nacional e internacional, sigue con tierras y aguas, y luego con consulta, derecho propio y justicia intercultural. Arma un mapa conceptual que relacione derechos colectivos, instituciones y procedimientos.
+Estudia primero el voto y los sistemas, luego las instituciones (Servicio Electoral y tribunales), después partidos y financiamiento, y por último delitos, sanciones y audiencias. Haz un diagrama del ciclo de una elección, desde la convocatoria hasta la calificación.
 
-En un caso FICTICIO de conflicto por tierras, escribe una lista de preguntas para saber qué normas y qué fuentes consultar. En el laboratorio adversarial revisa una respuesta de IA sobre la consulta previa y contrástala con la fuente. La evaluación aplicada pide diseñar un esquema de consulta respetuoso. Al cierre, anota qué normas debes verificar por vigencia.
+Ejercicio útil: aplica dos fórmulas electorales a una elección FICTICIA y compara los resultados. En el laboratorio adversarial verifica una afirmación de IA sobre el sistema vigente en la fuente oficial. La evaluación aplicada pide redactar un esquema de reclamación. Cierra anotando las reglas que debes revisar por vigencia.
 
 ## 🏛️ Fuentes del módulo
 
@@ -160,11 +166,10 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Corporación Nacional de Desarrollo Indígena](https://www.conadi.gob.cl) | Institucionalidad, tierras y aguas indígenas |
-| [Corte Interamericana de Derechos Humanos](https://www.corteidh.or.cr) | Jurisprudencia sobre pueblos indígenas |
-| [Organización Internacional del Trabajo](https://normlex.ilo.org) | Normas internacionales sobre pueblos indígenas |
-| [Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos](https://www.ohchr.org) | Declaración de la ONU y mecanismos |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Textos vigentes de normas sobre pueblos indígenas |
+| [Servicio Electoral de Chile](https://www.servel.cl) | Padrón, procesos y financiamiento electoral |
+| [Tribunal Calificador de Elecciones](https://www.tricel.cl) | Calificación y reclamaciones |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de normas electorales |
+| [Cámara de Diputadas y Diputados](https://www.camara.cl) | Tramitación de proyectos sobre materia electoral |
 
 ## 🔗 Dónde encaja
 
@@ -172,9 +177,8 @@ Este módulo pertenece al [bloque I](../bloques/I/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 09 · Teoría de la Constitución y bases de la institucionalidad](modulo-09.md)
-- [Módulo 10 · Derechos fundamentales y garantías constitucionales](modulo-10.md)
-- [Módulo 66 · Derechos humanos: sistema universal](modulo-66.md)
+- [Módulo 10 · Teoría de la Constitución y bases de la institucionalidad](modulo-10.md)
+- [Módulo 13 · Orgánica del Estado: poderes, Congreso y proceso legislativo](modulo-13.md)
 
 ## 📚 Clases
 
@@ -182,64 +186,79 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 85-01 | Reconocimiento constitucional y legal de los pueblos originarios | contenido | planificada |
-| 85-02 | Convenio 169 de la OIT y su aplicación interna | contenido | planificada |
-| 85-03 | Declaración de la ONU sobre derechos de los pueblos indígenas | contenido | planificada |
-| 85-04 | Jurisprudencia interamericana sobre pueblos indígenas y tribales | contenido | planificada |
-| 85-05 | Institucionalidad indígena y la Corporación Nacional de Desarrollo Indígena | contenido | planificada |
-| 85-06 | Tierras indígenas, comunidades y su protección registral | contenido | planificada |
-| 85-07 | Aguas indígenas y territorios en el derecho chileno | contenido | planificada |
-| 85-08 | Consulta previa libre e informada: contenido y procedimiento | contenido | planificada |
-| 85-09 | Derecho propio y costumbre indígena como fuente | contenido | planificada |
-| 85-10 | Pluralismo jurídico y jurisdicción indígena comparada | contenido | planificada |
-| 85-11 | Interculturalidad en justicia penal y familiar indígena | contenido | planificada |
-| 85-12 | Peritajes culturales e informes antropológicos en juicio | contenido | planificada |
-| 85-13 | Rapa Nui: régimen jurídico especial y derechos del pueblo rapanui | contenido | planificada |
-| 85-14 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 85-15 | Evaluación aplicada | cierre | planificada |
-| 85-16 | Integración y control de vigencia | cierre | planificada |
+| 85-01 | Sufragio, padrón y principios del derecho electoral | contenido | planificada |
+| 85-02 | Sistemas electorales y fórmulas de conversión de votos en escaños | contenido | planificada |
+| 85-03 | Inscripción automática y voto obligatorio en el sistema chileno | contenido | planificada |
+| 85-04 | Servicio Electoral y administración de los procesos electorales | contenido | planificada |
+| 85-05 | Tribunal Calificador de Elecciones y tribunales electorales regionales | contenido | planificada |
+| 85-06 | Reclamaciones, calificación y escrutinio de elecciones | contenido | planificada |
+| 85-07 | Constitución, democracia interna y disolución de partidos políticos | contenido | planificada |
+| 85-08 | Financiamiento público y privado de la política | contenido | planificada |
+| 85-09 | Control del gasto electoral y rendición de cuentas | contenido | planificada |
+| 85-10 | Propaganda electoral y franja televisiva | contenido | planificada |
+| 85-11 | Plebiscitos, consultas y mecanismos de democracia directa | contenido | planificada |
+| 85-12 | Delitos electorales, cohecho político y transparencia de campañas | contenido | planificada |
+| 85-13 | Audiencias y alegatos ante la justicia electoral | contenido | planificada |
+| 85-14 | Intervencionismo electoral: intervención de funcionarios en campañas y reflejo en la probidad | contenido | planificada |
+| 85-15 | Financiamiento irregular de campañas y vínculos entre política y corrupción | contenido | planificada |
+| 85-16 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 85-17 | Evaluación aplicada | cierre | planificada |
+| 85-18 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-27 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
+39 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
 
-- **[asociación indígena](../../docs/glosarios/letra-a.md):** Organización de personas indígenas con fines comunes.
-- **[autodeterminación](../../docs/glosarios/letra-a.md):** Derecho de los pueblos a decidir su propio desarrollo.
-- **[autonomía indígena](../../docs/glosarios/letra-a.md):** Capacidad de un pueblo para gobernarse en sus asuntos internos.
-- **[buena fe en la consulta](../../docs/glosarios/letra-b.md):** Que el Estado consulte con ánimo real de llegar a acuerdo.
-- **[calidad indígena](../../docs/glosarios/letra-c.md):** Condición de ser reconocido legalmente como indígena.
-- **[comunidad indígena](../../docs/glosarios/letra-c.md):** Grupo de personas del mismo pueblo que se organiza formalmente.
-- **[consentimiento libre, previo e informado](../../docs/glosarios/letra-c.md):** Acuerdo de un pueblo antes de una decisión que lo afecta gravemente.
-- **[consulta previa indígena](../../docs/glosarios/letra-c.md):** Derecho de los pueblos indígenas a ser consultados antes de medidas que los puedan afectar.
-- **[Convenio 169 de la OIT](../../docs/glosarios/letra-c.md):** Tratado internacional que reconoce derechos de pueblos indígenas, como la consulta sobre decisiones que los afectan.
-- **[Corporación Nacional de Desarrollo Indígena](../../docs/glosarios/letra-c.md):** Organismo del Estado encargado de políticas para pueblos indígenas.
-- **[Corte Interamericana de Derechos Humanos (pueblos indígenas)](../../docs/glosarios/letra-c.md):** Tribunal regional que ha fallado sobre derechos de pueblos indígenas.
-- **[costumbre indígena como atenuante](../../docs/glosarios/letra-c.md):** Consideración de la cultura de la persona al juzgar delitos.
-- **[derecho consuetudinario indígena](../../docs/glosarios/letra-d.md):** Costumbres y normas propias de los pueblos indígenas.
-- **[Fondo de Tierras y Aguas Indígenas](../../docs/glosarios/letra-f.md):** Mecanismo para comprar o regularizar tierras y aguas para indígenas.
-- **[intérprete intercultural](../../docs/glosarios/letra-i.md):** Persona que traduce la lengua y la cultura en un proceso.
-- **[medida administrativa susceptible de afectar directamente](../../docs/glosarios/letra-m.md):** Decisión del Estado que puede cambiar la vida de un pueblo y exige consulta.
-- **[peritaje antropológico](../../docs/glosarios/letra-p.md):** Informe de un experto que explica la cultura de una persona indígena ante un tribunal.
-- **[peritaje cultural](../../docs/glosarios/letra-p.md):** Informe experto sobre prácticas culturales relevantes en un caso.
-- **[pluralismo jurídico](../../docs/glosarios/letra-p.md):** Existencia de varios sistemas de normas en un mismo territorio.
-- **[propiedad comunal indígena](../../docs/glosarios/letra-p.md):** Propiedad de la tierra que pertenece a toda la comunidad.
-- **[pueblo indígena](../../docs/glosarios/letra-p.md):** Pueblo originario con cultura e historia propias que existía antes del Estado.
-- **[pueblo tribal](../../docs/glosarios/letra-p.md):** Pueblo con identidad cultural propia no necesariamente originario.
-- **[Rapa Nui](../../docs/glosarios/letra-r.md):** Nombre de la Isla de Pascua y de su pueblo originario, con un régimen legal especial para su territorio.
-- **[reconocimiento constitucional de pueblos indígenas](../../docs/glosarios/letra-r.md):** Mención en la Constitución de que existen y tienen derechos.
-- **[territorio indígena](../../docs/glosarios/letra-t.md):** Espacio ocupado y utilizado por un pueblo indígena.
-- **[tierra indígena](../../docs/glosarios/letra-t.md):** Tierras que la ley protege por ser de personas o comunidades indígenas.
-- **[título de merced](../../docs/glosarios/letra-t.md):** Documento histórico que reconoció tierras a comunidades mapuche.
+- **[aporte reservado](../../docs/glosarios/letra-a.md):** Una donación a una campaña cuyo autor no se hace público.
+- **[calificación de elecciones](../../docs/glosarios/letra-c.md):** La revisión oficial que declara válida una elección y proclama a los electos.
+- **[candidatura independiente](../../docs/glosarios/letra-c.md):** La de una persona que se presenta sin pertenecer a un partido.
+- **[ciudadanía](../../docs/glosarios/letra-c.md):** La condición que permite votar y ser elegido para cargos públicos.
+- **[cohecho electoral](../../docs/glosarios/letra-c.md):** Comprar o vender votos u ofrecer beneficios para influir en el voto.
+- **[consulta ciudadana](../../docs/glosarios/letra-c.md):** Votación no decisiva en que se pregunta la opinión de la comunidad.
+- **[democracia interna de partidos](../../docs/glosarios/letra-d.md):** Reglas para que los partidos decidan sus autoridades y candidatos con participación de sus miembros.
+- **[derecho a sufragio](../../docs/glosarios/letra-d.md):** El derecho a votar en las elecciones y consultas.
+- **[Derecho electoral](../../docs/glosarios/letra-d.md):** La rama del derecho que regula cómo se vota y se eligen autoridades.
+- **[distrito electoral](../../docs/glosarios/letra-d.md):** La zona geográfica donde se elige a ciertos candidatos.
+- **[escrutinio](../../docs/glosarios/letra-e.md):** El conteo de los votos.
+- **[financiamiento de campañas](../../docs/glosarios/letra-f.md):** El dinero con que se pagan las campañas electorales.
+- **[franja electoral](../../docs/glosarios/letra-f.md):** Los espacios de televisión gratuitos para propaganda de las candidaturas.
+- **[iniciativa popular de ley](../../docs/glosarios/letra-i.md):** La posibilidad de que la ciudadanía proponga una ley reuniendo firmas.
+- **[inscripción automática](../../docs/glosarios/letra-i.md):** Que las personas habilitadas queden en el padrón sin hacer trámites.
+- **[lista electoral](../../docs/glosarios/letra-l.md):** El conjunto de candidatos que se presenta junto en una elección.
+- **[mesa receptora de sufragios](../../docs/glosarios/letra-m.md):** La mesa donde se vota en cada local de votación.
+- **[militante](../../docs/glosarios/letra-m.md):** Persona afiliada a un partido político.
+- **[pacto electoral](../../docs/glosarios/letra-p.md):** Acuerdo entre partidos para competir juntos en una elección.
+- **[padrón electoral](../../docs/glosarios/letra-p.md):** La lista de las personas habilitadas para votar.
+- **[partido político](../../docs/glosarios/letra-p.md):** Organización de personas que busca participar en la vida pública y llegar a cargos de elección.
+- **[pérdida de la ciudadanía](../../docs/glosarios/letra-p.md):** Que una persona deja de poder votar y ser elegida por una causa que fija la Constitución.
+- **[plebiscito](../../docs/glosarios/letra-p.md):** Votación en que la ciudadanía decide directamente sobre una propuesta.
+- **[plebiscito constitucional](../../docs/glosarios/letra-p.md):** Votación en que la ciudadanía aprueba o rechaza un texto de Constitución o una reforma importante.
+- **[propaganda electoral](../../docs/glosarios/letra-p.md):** Mensajes para convencer de votar por una opción.
+- **[reclamación electoral](../../docs/glosarios/letra-r.md):** Presentación para impugnar el resultado o el proceso de una elección.
+- **[referéndum](../../docs/glosarios/letra-r.md):** Votación para aprobar o rechazar una decisión pública importante.
+- **[responsabilidad constitucional de partidos](../../docs/glosarios/letra-r.md):** La posibilidad de sancionar a un partido que atente contra los principios democráticos básicos.
+- **[segunda vuelta](../../docs/glosarios/letra-s.md):** Votación entre los dos más votados cuando nadie obtiene la mayoría necesaria.
+- **[Servicio Electoral](../../docs/glosarios/letra-s.md):** El organismo que administra el padrón y supervisa los procesos y gastos electorales.
+- **[sistema electoral](../../docs/glosarios/letra-s.md):** La forma en que los votos se transforman en cargos en cada elección.
+- **[sistema mayoritario](../../docs/glosarios/letra-s.md):** Sistema donde gana quien obtiene más votos.
+- **[sistema proporcional](../../docs/glosarios/letra-s.md):** Sistema donde los cargos se reparten según la proporción de votos de cada lista.
+- **[sufragio](../../docs/glosarios/letra-s.md):** El derecho y acto de votar para elegir autoridades o decidir una consulta.
+- **[Tribunal Calificador de Elecciones](../../docs/glosarios/letra-t.md):** El tribunal que revisa y declara oficialmente el resultado de elecciones importantes.
+- **[tribunal electoral regional](../../docs/glosarios/letra-t.md):** El tribunal que resuelve reclamos de elecciones en una región.
+- **[vocal de mesa](../../docs/glosarios/letra-v.md):** Persona designada para atender una mesa de votación el día de la elección.
+- **[voto obligatorio](../../docs/glosarios/letra-v.md):** El deber legal de ir a votar bajo sanción.
+- **[voto voluntario](../../docs/glosarios/letra-v.md):** El sistema en que cada persona decide si va a votar.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 85-14. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 85-15, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 85-16. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 85-17, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Pueblos indígenas y derechos de grupos](../../rutas/pueblos-indigenas.md)
+- [Asesor legislativo](../../rutas/asesor-legislativo.md)
+- [Derecho electoral y político](../../rutas/electoral-politico.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

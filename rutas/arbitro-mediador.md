@@ -3,9 +3,9 @@
 
 # 🤝 Árbitro y mediador
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -64,30 +64,30 @@ El programa **no** te da práctica con partes reales en conflicto, ni la acredit
 
 ## 🗺️ Tu ruta en el programa
 
-**Base común:** todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 07 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-07.md), [Módulo 08 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-08.md), [Módulo 77 — Ética y deontología profesional](../curriculum/modulos/modulo-77.md).
+**Base común:** todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md), [Módulo 78 — Ética y deontología profesional](../curriculum/modulos/modulo-78.md).
 
-1. 📚 [**Módulo 19 — Obligaciones**](../curriculum/modulos/modulo-19.md) (clases 19-01 a 19-27). Casi todo conflicto que arbitras o medias parte de una obligación incumplida o discutida.
-   Clases clave: [19-01 · Concepto y elementos de la obligación](../curriculum/modulos/modulo-19.md), [19-19 · Cumplimiento forzado y derechos del acreedor](../curriculum/modulos/modulo-19.md), [19-21 · Indemnización de perjuicios por incumplimiento](../curriculum/modulos/modulo-19.md)
-2. 📚 [**Módulo 20 — Contratos civiles**](../curriculum/modulos/modulo-20.md) (clases 20-01 a 20-30). Los contratos son el terreno habitual del arbitraje y de la transacción.
-   Clases clave: [20-03 · Principios: autonomía de la voluntad y fuerza obligatoria](../curriculum/modulos/modulo-20.md), [20-09 · Resolución por incumplimiento y excepción de contrato no cumplido](../curriculum/modulos/modulo-20.md), [20-23 · Contrato de transacción](../curriculum/modulos/modulo-20.md)
-3. 📚 [**Módulo 28 — Medios alternativos: negociación, mediación y arbitraje**](../curriculum/modulos/modulo-28.md) (clases 28-01 a 28-36). Es el módulo central: negociación, mediación, conciliación y procedimiento arbitral.
-   Clases clave: [28-05 · Mediación: principios y rol del mediador](../curriculum/modulos/modulo-28.md), [28-09 · Cláusula compromisoria y compromiso](../curriculum/modulos/modulo-28.md), [28-10 · Árbitro de derecho, arbitrador y mixto](../curriculum/modulos/modulo-28.md), [28-11 · Procedimiento arbitral](../curriculum/modulos/modulo-28.md)
-4. 📚 [**Módulo 48 — Contratos comerciales y fusiones y adquisiciones**](../curriculum/modulos/modulo-48.md) (clases 48-01 a 48-29). Los contratos comerciales suelen traer cláusulas arbitrales; aprende a leerlas y a medir su alcance.
-   Clases clave: [48-09 · Cláusulas de resolución de conflictos y arbitraje comercial](../curriculum/modulos/modulo-48.md), [48-10 · Operaciones de M&A: etapas y estructuración](../curriculum/modulos/modulo-48.md)
-5. 📚 [**Módulo 71 — Comercio internacional, inversión y arbitraje internacional**](../curriculum/modulos/modulo-71.md) (clases 71-01 a 71-19). Aporta el arbitraje internacional, el reconocimiento de laudos y su anulación.
-   Clases clave: [71-09 · Arbitraje comercial internacional: convenio arbitral](../curriculum/modulos/modulo-71.md), [71-11 · Convención de Nueva York sobre reconocimiento de laudos](../curriculum/modulos/modulo-71.md), [71-12 · Cumplimiento y anulación de laudos arbitrales](../curriculum/modulos/modulo-71.md)
-6. 📚 [**Módulo 74 — Oratoria, alegatos e interrogatorios**](../curriculum/modulos/modulo-74.md) (clases 74-01 a 74-23). Oratoria y negociación: conducir audiencias y conversar con las partes.
-   Clases clave: [74-03 · Preparación de la audiencia y teoría del caso oral](../curriculum/modulos/modulo-74.md), [74-11 · Negociación y conversación con la contraparte](../curriculum/modulos/modulo-74.md)
-7. 📚 [**Módulo 77 — Ética y deontología profesional**](../curriculum/modulos/modulo-77.md) (clases 77-01 a 77-17). Independencia, confidencialidad y conflictos de interés son la base de tu credibilidad.
-   Clases clave: [77-04 · Secreto profesional y confidencialidad](../curriculum/modulos/modulo-77.md), [77-05 · Conflictos de interés](../curriculum/modulos/modulo-77.md), [77-10 · Dilemas éticos de la práctica y toma de decisiones](../curriculum/modulos/modulo-77.md)
+1. 📚 [**Módulo 20 — Obligaciones**](../curriculum/modulos/modulo-20.md) (clases 20-01 a 20-27). Casi todo conflicto que arbitras o medias parte de una obligación incumplida o discutida.
+   Clases clave: [20-01 · Concepto y elementos de la obligación](../curriculum/modulos/modulo-20.md), [20-19 · Cumplimiento forzado y derechos del acreedor](../curriculum/modulos/modulo-20.md), [20-21 · Indemnización de perjuicios por incumplimiento](../curriculum/modulos/modulo-20.md)
+2. 📚 [**Módulo 21 — Contratos civiles**](../curriculum/modulos/modulo-21.md) (clases 21-01 a 21-30). Los contratos son el terreno habitual del arbitraje y de la transacción.
+   Clases clave: [21-03 · Principios: autonomía de la voluntad y fuerza obligatoria](../curriculum/modulos/modulo-21.md), [21-09 · Resolución por incumplimiento y excepción de contrato no cumplido](../curriculum/modulos/modulo-21.md), [21-23 · Contrato de transacción](../curriculum/modulos/modulo-21.md)
+3. 📚 [**Módulo 29 — Medios alternativos: negociación, mediación y arbitraje**](../curriculum/modulos/modulo-29.md) (clases 29-01 a 29-36). Es el módulo central: negociación, mediación, conciliación y procedimiento arbitral.
+   Clases clave: [29-05 · Mediación: principios y rol del mediador](../curriculum/modulos/modulo-29.md), [29-09 · Cláusula compromisoria y compromiso](../curriculum/modulos/modulo-29.md), [29-10 · Árbitro de derecho, arbitrador y mixto](../curriculum/modulos/modulo-29.md), [29-11 · Procedimiento arbitral](../curriculum/modulos/modulo-29.md)
+4. 📚 [**Módulo 49 — Contratos comerciales y fusiones y adquisiciones**](../curriculum/modulos/modulo-49.md) (clases 49-01 a 49-29). Los contratos comerciales suelen traer cláusulas arbitrales; aprende a leerlas y a medir su alcance.
+   Clases clave: [49-09 · Cláusulas de resolución de conflictos y arbitraje comercial](../curriculum/modulos/modulo-49.md), [49-10 · Operaciones de M&A: etapas y estructuración](../curriculum/modulos/modulo-49.md)
+5. 📚 [**Módulo 72 — Comercio internacional, inversión y arbitraje internacional**](../curriculum/modulos/modulo-72.md) (clases 72-01 a 72-19). Aporta el arbitraje internacional, el reconocimiento de laudos y su anulación.
+   Clases clave: [72-09 · Arbitraje comercial internacional: convenio arbitral](../curriculum/modulos/modulo-72.md), [72-11 · Convención de Nueva York sobre reconocimiento de laudos](../curriculum/modulos/modulo-72.md), [72-12 · Cumplimiento y anulación de laudos arbitrales](../curriculum/modulos/modulo-72.md)
+6. 📚 [**Módulo 75 — Oratoria, alegatos e interrogatorios**](../curriculum/modulos/modulo-75.md) (clases 75-01 a 75-23). Oratoria y negociación: conducir audiencias y conversar con las partes.
+   Clases clave: [75-03 · Preparación de la audiencia y teoría del caso oral](../curriculum/modulos/modulo-75.md), [75-11 · Negociación y conversación con la contraparte](../curriculum/modulos/modulo-75.md)
+7. 📚 [**Módulo 78 — Ética y deontología profesional**](../curriculum/modulos/modulo-78.md) (clases 78-01 a 78-17). Independencia, confidencialidad y conflictos de interés son la base de tu credibilidad.
+   Clases clave: [78-04 · Secreto profesional y confidencialidad](../curriculum/modulos/modulo-78.md), [78-05 · Conflictos de interés](../curriculum/modulos/modulo-78.md), [78-10 · Dilemas éticos de la práctica y toma de decisiones](../curriculum/modulos/modulo-78.md)
 
 ### Ampliación
 
-- [Módulo 23 — Derecho de familia](../curriculum/modulos/modulo-23.md): Derecho de familia: contexto de la mediación familiar.
-- [Módulo 26 — Procesal civil: teoría general y juicio ordinario](../curriculum/modulos/modulo-26.md): Procesal civil: comparar el proceso ordinario con el arbitral.
-- [Módulo 27 — Procesos especiales, recursos y ejecución](../curriculum/modulos/modulo-27.md): Recursos y ejecución: qué ocurre con lo resuelto.
-- [Módulo 75 — Teoría y estrategia de la prueba](../curriculum/modulos/modulo-75.md): Prueba: cómo valorar lo que las partes presentan.
-- [Módulo 39 — Psicología jurídica, victimología y criminología](../curriculum/modulos/modulo-39.md): Psicología jurídica: dinámicas de conflicto y comunicación.
+- [Módulo 24 — Derecho de familia](../curriculum/modulos/modulo-24.md): Derecho de familia: contexto de la mediación familiar.
+- [Módulo 27 — Procesal civil: teoría general y juicio ordinario](../curriculum/modulos/modulo-27.md): Procesal civil: comparar el proceso ordinario con el arbitral.
+- [Módulo 28 — Procesos especiales, recursos y ejecución](../curriculum/modulos/modulo-28.md): Recursos y ejecución: qué ocurre con lo resuelto.
+- [Módulo 76 — Teoría y estrategia de la prueba](../curriculum/modulos/modulo-76.md): Prueba: cómo valorar lo que las partes presentan.
+- [Módulo 40 — Psicología jurídica, victimología y criminología](../curriculum/modulos/modulo-40.md): Psicología jurídica: dinámicas de conflicto y comunicación.
 
 ### Práctica
 
@@ -124,11 +124,11 @@ El programa no habilita ni certifica a nadie como árbitro o mediador.
 
 ## 🚀 Siguientes pasos
 
-1. Cursa los módulos 01, 07, 08 y 77.
-2. Estudia el módulo 28 completo y haz los laboratorios 7 y 8.
+1. Cursa los módulos 01, 08, 09 y 78.
+2. Estudia el módulo 29 completo y haz los laboratorios 7 y 8.
 3. Lee una cláusula compromisoria ficticia y explica su alcance.
 4. Redacta tu laudo breve y pásalo por la rúbrica.
-5. Revisa el módulo 71 si te interesa el arbitraje internacional.
+5. Revisa el módulo 72 si te interesa el arbitraje internacional.
 6. Consulta en la fuente oficial los requisitos vigentes de la vía que elijas.
 
 ---

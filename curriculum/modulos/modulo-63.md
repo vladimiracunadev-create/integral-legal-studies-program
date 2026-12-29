@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 63 · Telecomunicaciones, medios, publicidad y plataformas
+# Módulo 63 · Propiedad intelectual e industrial
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,169 +16,191 @@
 
 ![Módulo 63](../../assets/modulos/modulo-63.svg)
 
-**Bloque F · Sectores regulados y especiales** · 24 clases (21 de contenido y 3 de cierre) · Clases 63-01–63-24 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 31 clases (28 de contenido y 3 de cierre) · Clases 63-01–63-31 · Jurisdicción principal: Chile
 
 [← Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 64 →](modulo-64.md)
 
 ## 🎯 Objetivo
 
-comprender la regulación de comunicaciones, contenidos y servicios digitales y sus efectos sobre derechos y consumidores.
+dominar los regímenes de derecho de autor, marcas, patentes y otras creaciones, con sus procedimientos y su protección.
 
 ## 📖 De qué trata
 
-Trata telecomunicaciones, medios, publicidad y plataformas digitales. Equilibra libertad de expresión, honra, derechos del usuario y responsabilidad de intermediarios, incluyendo la relación entre prensa y proceso penal. Sirve para analizar conflictos de contenidos y servicios en línea y fuera de línea.
+Estudia la propiedad intelectual (derecho de autor y conexos) y la industrial (marcas, patentes, diseños, secretos). Explica quién protege, cómo se registra, qué limita el derecho y cómo se defiende. Sirve para proteger y negociar creaciones y signos distintivos, incluso frente a la inteligencia artificial.
 
-El módulo estudia cómo se regulan los canales por los que circulan la voz, la imagen y los datos, y qué límites tienen los contenidos. La primera parte trata de telecomunicaciones: la ley general, la Subsecretaría, las concesiones, permisos y espectro radioeléctrico, los derechos de los usuarios, la neutralidad de red y la libre competencia en el sector.
+Este módulo trata de proteger lo que la mente produce. Comienza con los fundamentos de la propiedad intelectual e industrial, y con su gran división: el derecho de autor y los derechos conexos, por un lado, y las marcas, patentes, diseños y otros registros industriales, por el otro. La primera parte recorre el derecho de autor: obra y autoría, derechos patrimoniales y morales, limitaciones y excepciones, gestión colectiva, contratos de cesión y licencia, derechos conexos de artistas, productores y organismos de radiodifusión, y la protección del software y de las bases de datos, con licencias abiertas.
 
-La segunda parte entra a la libertad de expresión y los medios: prensa, derecho a la información, regulación de contenidos y rol del Consejo Nacional de Televisión, publicidad con sus límites y su autorregulación, derecho a la honra, rectificación y responsabilidad de los medios. Se agregan la actividad audiovisual y cinematográfica con su fomento y calificación.
+La segunda parte estudia la propiedad industrial y el Instituto Nacional de Propiedad Industrial: registro, oposición y uso de marcas, marcas notorias y conflictos entre signos, patentes de invención, modelos de utilidad, diseños industriales, secretos comerciales, indicaciones geográficas y denominaciones de origen, obtenciones vegetales y conocimientos tradicionales.
 
-La tercera parte lleva a lo digital: comercio electrónico y contratación a distancia, responsabilidad de plataformas e intermediarios, moderación de contenidos y remoción por infracción de derechos, y regulación de servicios digitales e inteligencia artificial desde una mirada comparada. Se suma un bloque sobre prensa y proceso penal: acceso a tribunales, reserva de la investigación, secreto de las fuentes, juicios paralelos, protección de periodistas y vías judiciales urgentes contra contenido en línea.
+La tercera parte trata de cómo se defienden estos derechos: infracciones, medidas cautelares, acciones civiles y penales; tratados internacionales; comparación con otros sistemas; y la gran pregunta actual de las obras y contenidos generados con inteligencia artificial.
 
-Los casos son FICTICIOS, como un medio que publica un rumor o una plataforma que no remueve una imagen.
+Se usan casos FICTICIOS: una canción, un logotipo, una receta, un invento.
 
-Una clase aplica a plataformas, criptoactivos y datos el llamado «protocolo de vacío legal»: un método de análisis para situaciones nuevas que la ley no regula con claridad. Su contenido exacto se define al desarrollar la clase; mientras tanto, el criterio es ubicar la norma más cercana, comparar con otros sistemas y declarar qué queda sin resolver.
+El módulo dedica además un recorrido completo al software y a sus documentos: quién es titular de un programa, qué dice una licencia cláusula por cláusula, cómo funcionan las licencias abiertas, qué usos permite la ley sin autorización y cómo se prueba una infracción. Cierra con un taller de redacción sobre un caso FICTICIO.
 
 ![Recorrido de las clases del módulo 63](../../assets/modulos/modulo-63-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Contratos civiles. Las concesiones y la regulación sectorial son derecho administrativo, y el comercio electrónico y la contratación a distancia se apoyan en la teoría del contrato.
+Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador, Contratos civiles y Responsabilidad civil. Del derecho administrativo toma la lógica de registro y de procedimientos ante un servicio público; de los contratos, la cesión y la licencia; de la responsabilidad civil, las acciones por infracción.
 
-Se conecta con Derechos fundamentales y garantías constitucionales, que fundamentan la libertad de expresión y la honra; con Libre competencia y protección del consumidor, por la neutralidad y los derechos del usuario; con Transparencia, datos personales y gobierno abierto, y con LegalTech, datos, ciberseguridad e inteligencia artificial jurídica; con Ciberdelitos, OSINT y forensia digital, por la responsabilidad en línea; y con Proceso penal, por la relación entre prensa y reserva de la investigación. También con Propiedad intelectual e industrial, por el contenido.
+Se conecta con Startups, venture capital y emprendimiento, donde los activos intangibles son el centro del valor; con Telecomunicaciones, medios, publicidad y plataformas, por contenidos y remoción por infracción; con Delitos económicos, por los delitos contra la propiedad intelectual e industrial; con Comercio internacional, inversión y arbitraje internacional, por tratados; con LegalTech, datos y inteligencia artificial jurídica; y con Pueblos indígenas y derecho, por los conocimientos tradicionales.
 
-Al cerrarlo, quien estudia puede tomar un conflicto FICTICIO en línea o en un medio, nombrar los derechos que chocan y señalar qué vía, administrativa o judicial, corresponde primero.
+Al cerrarlo, quien estudia puede decidir, ante una creación FICTICIA, si le corresponde derecho de autor, marca, patente u otro registro, y qué vía de defensa existe si alguien la copia.
 
 ## 🧰 Antes de empezar
 
-No se necesitan conocimientos técnicos de redes. Sí conviene tener claro el significado de la libertad de expresión como derecho que tiene límites. Es útil seguir un caso FICTICIO de una publicación polémica y preguntarse qué derechos chocan.
+No se necesita saber de arte ni de ingeniería. Para cada tema conviene pensar en una creación FICTICIA concreta: una melodía, una marca de panadería, un invento mecánico. Observa a qué régimen pertenece cada una.
 
-Para ordenar cada conflicto FICTICIO, responde cuatro preguntas: quién habla, quién resulta afectado, por qué canal se difunde y si hay una vía urgente. Las normas de plataformas e inteligencia artificial son cambiantes y se comparan entre países; se verifica cada regla en la fuente oficial. El módulo no ofrece asesoría sobre un caso real.
+Para cada creación FICTICIA arma una tabla de cuatro columnas: titular, duración, si exige registro y usos permitidos sin autorización. Los plazos y requisitos se verifican en la norma vigente y en el sitio del Instituto Nacional de Propiedad Industrial; el organismo que lleva el registro del derecho de autor también se verifica en su sitio oficial al desarrollar la clase. El módulo no ofrece asesoría para un caso real.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-63-01"></a>
-- **63-01 · Ley General de Telecomunicaciones y Subsecretaría de Telecomunicaciones** — Presenta la ley que ordena el sector de las telecomunicaciones y qué hace la Subsecretaría que lo dirige. Sirve para ubicar quién regula la telefonía, internet y la radio.  
-  <sub>[← 62-31](modulo-62.md#clase-62-31) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-02 →](#clase-63-02)</sub>
+- **63-01 · Fundamentos de la propiedad intelectual e industrial** — Distingue el derecho de autor de la propiedad industrial: qué protege cada uno, cómo nacen y por qué una misma creación puede tocar ambos.  
+  <sub>[← 62-18](modulo-62.md#clase-62-18) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-02 →](#clase-63-02)</sub>
 <a id="clase-63-02"></a>
-- **63-02 · Concesiones, permisos y espectro radioeléctrico** — Explica cómo se autoriza operar una radio o una red, y por qué las frecuencias del espectro, que son limitadas, se asignan de forma ordenada.  
+- **63-02 · Ley de propiedad intelectual: obra y autoría** — Explica qué es una obra protegida, quién es su autor y qué ocurre cuando hay varios autores.  
   <sub>[← 63-01](#clase-63-01) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-03 →](#clase-63-03)</sub>
 <a id="clase-63-03"></a>
-- **63-03 · Derechos del usuario de servicios de telecomunicaciones** — Estudia los derechos de quien contrata telefonía o internet, como recibir información y un servicio de calidad, y cómo se reclama.  
+- **63-03 · Derechos patrimoniales y morales del autor** — Distingue los derechos que permiten explotar económicamente una obra de los derechos personales del autor, como ser reconocido, y cuáles pueden transferirse.  
   <sub>[← 63-02](#clase-63-02) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-04 →](#clase-63-04)</sub>
 <a id="clase-63-04"></a>
-- **63-04 · Neutralidad de red y libre competencia en el sector** — Explica la idea de que el tráfico de internet se trate sin favorecer a algunos, y cómo se vincula con evitar abusos entre empresas.  
+- **63-04 · Limitaciones y excepciones al derecho de autor** — Explica en qué casos se puede usar una obra sin permiso, como la cita, la enseñanza o la información, y dónde están los límites.  
   <sub>[← 63-03](#clase-63-03) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-05 →](#clase-63-05)</sub>
 <a id="clase-63-05"></a>
-- **63-05 · Libertad de expresión, prensa y derecho a la información** — Compara la libertad de decir y publicar, la labor de la prensa y el derecho de las personas a recibir información, y cuándo se limitan.  
+- **63-05 · Gestión colectiva y contratos de cesión y licencia** — Enseña cómo las sociedades de gestión cobran en nombre de muchos autores y cómo se redacta una cesión o una licencia, con la diferencia entre ceder y licenciar.  
   <sub>[← 63-04](#clase-63-04) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-06 →](#clase-63-06)</sub>
 <a id="clase-63-06"></a>
-- **63-06 · Consejo Nacional de Televisión y regulación de contenidos** — Presenta el organismo que supervisa la televisión y cómo regula contenidos, por ejemplo para proteger a la infancia.  
+- **63-06 · Derechos conexos de artistas, productores y organismos de radiodifusión** — Presenta los derechos de quienes interpretan, graban o transmiten una obra, que son distintos de los del autor.  
   <sub>[← 63-05](#clase-63-05) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-07 →](#clase-63-07)</sub>
 <a id="clase-63-07"></a>
-- **63-07 · Publicidad: límites, publicidad engañosa y autorregulación** — Estudia qué publicidad es engañosa, cuándo se puede reclamar y qué papel tienen los códigos de autorregulación de la propia industria.  
+- **63-07 · Protección del software y de las bases de datos en el derecho de autor** — Explica que el programa computacional se protege como obra, incluidos el código fuente, el código objeto, la documentación preparatoria y los manuales, y distingue esa protección de la que recibe una base de datos.  
   <sub>[← 63-06](#clase-63-06) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-08 →](#clase-63-08)</sub>
 <a id="clase-63-08"></a>
-- **63-08 · Derecho a la honra, rectificación y responsabilidad de medios** — Explica cuándo un medio responde por dañar la honra de alguien y cómo se pide rectificar una información.  
+- **63-08 · Titularidad del software: creación por trabajadores, por encargo y por contratistas** — Compara a quién pertenece el programa según quién lo creó y bajo qué vínculo, y enseña por qué conviene dejar por escrito cualquier estipulación distinta de la regla legal.  
   <sub>[← 63-07](#clase-63-07) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-09 →](#clase-63-09)</sub>
 <a id="clase-63-09"></a>
-- **63-09 · Comercio electrónico y contratación a distancia** — Presenta cómo se compra por internet: qué información debe dar el vendedor, qué derechos tiene el comprador y cómo se reclama.  
+- **63-09 · Licencia de software como documento legal: estructura y cláusulas** — Recorre las partes de una licencia: partes, programa, derechos concedidos, plazo, territorio, remuneración, límites, garantías, responsabilidad y término, y qué pasa con lo que no se autoriza.  
   <sub>[← 63-08](#clase-63-08) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-10 →](#clase-63-10)</sub>
 <a id="clase-63-10"></a>
-- **63-10 · Responsabilidad de plataformas e intermediarios digitales** — Estudia cuándo una red social o un buscador responde por lo que publica un tercero, y de qué depende esa responsabilidad.  
+- **63-10 · Licencias propietarias y contratos de usuario final: aceptación en línea y cláusulas abusivas** — Analiza los contratos que se aceptan con un clic, qué prueba queda de la aceptación y cómo se cruzan con la protección del consumidor y los contratos de adhesión.  
   <sub>[← 63-09](#clase-63-09) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-11 →](#clase-63-11)</sub>
 <a id="clase-63-11"></a>
-- **63-11 · Moderación de contenidos y remoción por infracción de derechos** — Explica cómo y por qué una plataforma retira un contenido cuando se alega infracción de derechos, y qué defensas tiene quien lo publicó.  
+- **63-11 · Software libre y de código abierto: licencias permisivas y copyleft** — Compara las familias de licencias abiertas, qué obliga cada una a conservar o publicar al redistribuir y por qué que el código sea visible no significa que no tenga condiciones.  
   <sub>[← 63-10](#clase-63-10) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-12 →](#clase-63-12)</sub>
 <a id="clase-63-12"></a>
-- **63-12 · Inteligencia artificial y regulación de servicios digitales: comparación internacional** — Compara con neutralidad cómo distintos países regulan la inteligencia artificial y los servicios digitales, sin dar por vigente lo que es solo propuesta.  
+- **63-12 · Compatibilidad de licencias y revisión de componentes de terceros en un proyecto** — Enseña a inventariar las dependencias de un proyecto, leer sus licencias, detectar combinaciones incompatibles y dejar un registro que se pueda auditar.  
   <sub>[← 63-11](#clase-63-11) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-13 →](#clase-63-13)</sub>
 <a id="clase-63-13"></a>
-- **63-13 · Cobertura de audiencias, grabación y acceso de la prensa a los tribunales** — Explica qué puede hacer la prensa dentro de un tribunal: entrar a una audiencia, grabarla o transmitirla, y cuándo el juez lo limita.  
+- **63-13 · Contratos de desarrollo, software como servicio y depósito de código fuente** — Explica qué regula un contrato de desarrollo, uno de servicio en línea y un depósito de código fuente: entregables, propiedad, niveles de servicio, datos, continuidad y salida.  
   <sub>[← 63-12](#clase-63-12) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-14 →](#clase-63-14)</sub>
 <a id="clase-63-14"></a>
-- **63-14 · Reserva de la investigación y relación con la prensa en el proceso penal** — Estudia hasta dónde llega el secreto de la investigación que lleva el fiscal y cómo se informa a la prensa sin comprometer el caso.  
+- **63-14 · Usos del programa permitidos sin autorización: respaldo, ingeniería inversa y pruebas de seguridad** — Estudia las excepciones legales para quien tiene una copia legítima, sus finalidades y sus límites, y por qué no autorizan a comercializar un programa similar.  
   <sub>[← 63-13](#clase-63-13) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-15 →](#clase-63-15)</sub>
 <a id="clase-63-15"></a>
-- **63-15 · Derechos de víctimas, imputados y menores frente a la exposición mediática** — Analiza cómo proteger a víctimas, imputados y menores de edad cuando la prensa difunde su identidad o su caso, y cómo se equilibra con el interés público.  
+- **63-15 · Infracciones de licencia de software: prueba pericial, medidas y vías civiles y penales** — Revisa cómo se acredita un uso no autorizado, qué aporta el peritaje informático, qué medidas pueden pedirse y cómo se distinguen la vía contractual, la civil y la penal.  
   <sub>[← 63-14](#clase-63-14) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-16 →](#clase-63-16)</sub>
 <a id="clase-63-16"></a>
-- **63-16 · Aplicación del protocolo de vacío legal a plataformas, criptoactivos y datos: casos** — Aplica el protocolo de la clase de vacío legal del módulo de Introducción al Derecho: comprobar el vacío, revisar las fuentes en orden y justificar la solución. Se usa con casos FICTICIO de plataformas, criptoactivos y datos.  
+- **63-16 · Registro del programa computacional y documentos que se acompañan** — Enseña para qué sirve inscribir un programa en el registro de derechos de autor, qué no prueba la inscripción y qué documentos conviene tener ordenados.  
   <sub>[← 63-15](#clase-63-15) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-17 →](#clase-63-17)</sub>
 <a id="clase-63-17"></a>
-- **63-17 · Juicios paralelos y presunción de inocencia: cobertura mediática de causas penales** — Estudia cómo la cobertura masiva de un caso penal puede presionar a jueces y a la opinión pública, y cómo protege la presunción de inocencia.  
+- **63-17 · Crear una licencia propia: texto, identificador, versión y presentación a SPDX y a la Open Source Initiative** — Explica qué antecedentes se preparan para proponer una licencia propia, en qué se diferencian la lista de identificadores de SPDX y la aprobación de la Open Source Initiative, y por qué ninguna equivale a registrar derechos ni a validar el texto ante la ley chilena.  
   <sub>[← 63-16](#clase-63-16) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-18 →](#clase-63-18)</sub>
 <a id="clase-63-18"></a>
-- **63-18 · Secreto de las fuentes periodísticas: alcance y límites** — Explica por qué se protege a quien entrega información a un periodista, cuándo ese secreto cede y qué ocurre si un fiscal o un juez lo pide.  
+- **63-18 · Taller: redactar y revisar una licencia de software a partir de un caso FICTICIO** — Se redacta y revisa una licencia para un caso inventado, se buscan vacíos y cláusulas contradictorias y se deja constancia de lo que queda por verificar en la fuente oficial.  
   <sub>[← 63-17](#clase-63-17) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-19 →](#clase-63-19)</sub>
 <a id="clase-63-19"></a>
-- **63-19 · Vías judiciales urgentes contra contenido en línea: cautelares y recurso de protección frente a imágenes íntimas y difamación** — Presenta las acciones rápidas ante un tribunal para bajar contenido dañino, como la difusión de imágenes íntimas o una difamación en línea, y cuándo conviene cada una.  
+- **63-19 · Ley de propiedad industrial y el INAPI** — Presenta el sistema de propiedad industrial, el organismo que registra y revisa las solicitudes y los pasos generales de un registro.  
   <sub>[← 63-18](#clase-63-18) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-20 →](#clase-63-20)</sub>
 <a id="clase-63-20"></a>
-- **63-20 · Protección de periodistas en casos de corrupción: amenazas, querellas por injurias y acoso judicial (SLAPP)** — Analiza cómo se defiende un periodista que investiga corrupción frente a amenazas, querellas y demandas pensadas para silenciarlo.  
+- **63-20 · Marcas: registro, oposición y uso** — Explica el recorrido de una marca: cómo se solicita, cómo un tercero puede oponerse y por qué usarla en el mercado ayuda a conservarla. Los plazos se verifican en la fuente oficial.  
   <sub>[← 63-19](#clase-63-19) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-21 →](#clase-63-21)</sub>
 <a id="clase-63-21"></a>
-- **63-21 · Actividad audiovisual y cinematográfica: fomento, calificación y exhibición** — Estudia cómo el Estado fomenta el cine y lo audiovisual, cómo se califican las películas según la edad del público y cómo se regula su exhibición.  
+- **63-21 · Marcas notorias y conflictos entre signos** — Estudia cuándo una marca es muy conocida y recibe una protección ampliada, y cómo se resuelve el choque entre dos signos que se parecen, con ejemplos FICTICIO.  
   <sub>[← 63-20](#clase-63-20) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-22 →](#clase-63-22)</sub>
 <a id="clase-63-22"></a>
-- **63-22 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **63-22 · Patentes de invención: requisitos y procedimiento** — Enseña qué debe cumplir una invención para poder patentarse, como ser nueva, y cómo se tramita la solicitud.  
   <sub>[← 63-21](#clase-63-21) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-23 →](#clase-63-23)</sub>
 <a id="clase-63-23"></a>
-- **63-23 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **63-23 · Modelos de utilidad, diseños industriales y secretos comerciales** — Compara tres protecciones distintas: el modelo de utilidad, para mejoras de un objeto; el diseño industrial, para su apariencia; y el secreto comercial, que protege información no divulgada.  
   <sub>[← 63-22](#clase-63-22) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-24 →](#clase-63-24)</sub>
 <a id="clase-63-24"></a>
-- **63-24 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 63-23](#clase-63-23) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [64-01 →](modulo-64.md#clase-64-01)</sub>
+- **63-24 · Indicaciones geográficas y denominaciones de origen** — Explica cómo el nombre de un lugar puede proteger productos ligados a ese origen, como un vino o un queso FICTICIOS, y qué diferencia hay entre indicación geográfica y denominación de origen.  
+  <sub>[← 63-23](#clase-63-23) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-25 →](#clase-63-25)</sub>
+<a id="clase-63-25"></a>
+- **63-25 · Obtenciones vegetales y conocimientos tradicionales** — Presenta cómo se protege a quien crea una nueva variedad vegetal y cómo se reconoce el saber de comunidades sobre plantas, medicina o artesanía.  
+  <sub>[← 63-24](#clase-63-24) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-26 →](#clase-63-26)</sub>
+<a id="clase-63-26"></a>
+- **63-26 · Infracciones, medidas cautelares y acciones civiles y penales** — Estudia qué se puede hacer cuando alguien copia o usa sin permiso: medidas urgentes, demanda de indemnización y la vía penal cuando corresponde.  
+  <sub>[← 63-25](#clase-63-25) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-27 →](#clase-63-27)</sub>
+<a id="clase-63-27"></a>
+- **63-27 · Tratados internacionales y comparación con otros sistemas** — Compara cómo los tratados internacionales ordenan la protección entre países y cómo la resuelven otros sistemas, rotulando siempre lo extranjero.  
+  <sub>[← 63-26](#clase-63-26) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-28 →](#clase-63-28)</sub>
+<a id="clase-63-28"></a>
+- **63-28 · Obras y contenidos generados con inteligencia artificial: autoría, titularidad y datos de entrenamiento** — Analiza quién es autor y titular de lo que genera una inteligencia artificial y presenta los debates sobre los datos de entrenamiento, sin dar por resuelto lo que sigue en discusión.  
+  <sub>[← 63-27](#clase-63-27) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-29 →](#clase-63-29)</sub>
+<a id="clase-63-29"></a>
+- **63-29 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 63-28](#clase-63-28) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-30 →](#clase-63-30)</sub>
+<a id="clase-63-30"></a>
+- **63-30 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 63-29](#clase-63-29) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-31 →](#clase-63-31)</sub>
+<a id="clase-63-31"></a>
+- **63-31 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 63-30](#clase-63-30) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [64-01 →](modulo-64.md#clase-64-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Espectro radioeléctrico
+### Obra y autoría
 
-Es un recurso limitado por el que viajan señales de radio, televisión y datos. El Estado reparte su uso mediante concesiones y permisos para evitar interferencias.
+El derecho de autor protege la expresión original, no la idea. La protección nace con la creación, sin registro obligatorio. Dos personas pueden escribir sobre un mismo tema; lo protegido es el modo propio de expresarlo.
 
-### Neutralidad de red
+### Derechos morales y patrimoniales
 
-Los proveedores de internet no deberían favorecer ni bloquear contenidos de forma arbitraria. Se compara con una carretera que no distingue entre autos.
+Los morales ligan la obra con su autor, como el derecho a ser reconocido. Los patrimoniales permiten explotarla económicamente y pueden cederse o licenciarse.
 
-### Libertad de expresión y honra
+### Marca
 
-Ambas protegen bienes valiosos y pueden chocar. Se resuelve ponderando el interés público de la información, su veracidad y el daño a la persona.
+Es el signo que distingue productos o servicios en el mercado. Se registra, puede ser objetada si se confunde con otra y se pierde si no se usa. Una marca FICTICIA parecida a otra famosa genera conflicto.
 
-### Juicios paralelos
+### Patente
 
-Son la cobertura mediática que condena antes del tribunal. Pueden dañar la presunción de inocencia, y el Derecho busca equilibrar información y garantías.
+Protege una invención nueva, con nivel inventivo y aplicación industrial, a cambio de divulgarla. Es un monopolio temporal.
 
-### Responsabilidad de plataformas
+### La licencia autoriza, no vende
 
-Las plataformas alojan contenido de terceros. Se discute cuándo deben removerlo, cómo se notifica y qué responsabilidad tienen si no actúan.
+Licenciar un programa es permitir ciertos usos bajo condiciones; la titularidad de la obra no pasa a quien la usa salvo que se ceda. Lo que no aparece autorizado no se presume concedido. Ejemplo FICTICIO: una empresa compra una licencia para diez puestos y la instala en cuarenta.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que la libertad de expresión no tiene límites. | Tiene límites como la honra y la protección de derechos; se ponderan en cada caso. |
-| Pensar que una plataforma nunca es responsable de lo que publican sus usuarios. | Puede serlo según cómo actúe frente a avisos y según la regulación. |
-| Confundir rectificación con indemnización. | La rectificación corrige la información; la indemnización compensa un daño. |
-| Suponer que la prensa puede acceder a toda la investigación penal. | Existe reserva de la investigación y protección de víctimas, que se equilibran con la información. |
-| Creer que el secreto de las fuentes es absoluto. | Tiene alcance y límites, que se verifican en la norma. |
-| Citar una regulación extranjera de IA como si rigiera en Chile. | Se presenta como comparación, salvo que la fuente indique otra cosa. |
+| Creer que el derecho de autor protege ideas. | Protege la forma de expresión de una idea. |
+| Pensar que sin registro no hay protección de autor. | El derecho nace con la creación, aunque el registro ayuda a probar. |
+| Confundir marca con nombre de empresa. | Son figuras distintas con registros distintos. |
+| Suponer que toda copia es infracción. | Existen limitaciones y excepciones, como la cita o ciertos usos educativos. |
+| Creer que una licencia abierta significa renunciar a todo. | Se otorgan permisos bajo condiciones que se deben cumplir. |
+| Creer que el código publicado en internet se puede usar libremente. | Que se pueda ver no significa que se pueda copiar o distribuir: hay que leer su licencia; sin licencia, no se presume permiso. |
+| Suponer que quien paga un desarrollo siempre recibe todo sin escrito. | La regla depende del vínculo y de lo pactado; se revisa la norma vigente y se deja la titularidad por escrito. |
 
 ## ✅ Al terminar podrás
 
-- Podrás explicar cómo se regulan concesiones, espectro y derechos de usuarios de telecomunicaciones.
-- Podrás explicar la neutralidad de red y su relación con la competencia.
-- Podrás ponderar libertad de expresión y honra en un caso FICTICIO.
-- Podrás explicar límites de la publicidad y mecanismos de autorregulación.
-- Podrás describir la responsabilidad de plataformas y la moderación de contenidos.
-- Podrás elegir una vía judicial urgente frente a contenido íntimo o difamatorio en línea.
-- Podrás analizar la relación entre prensa y proceso penal, incluido el secreto de las fuentes y los juicios paralelos.
+- Podrás explicar la diferencia entre propiedad intelectual y propiedad industrial.
+- Podrás distinguir derechos morales y patrimoniales y los contratos de cesión y licencia.
+- Podrás identificar una limitación al derecho de autor aplicable a un caso FICTICIO.
+- Podrás explicar el registro, la oposición y el uso de una marca.
+- Podrás describir los requisitos de una patente y la diferencia con modelo de utilidad y diseño.
+- Podrás reconocer secretos comerciales, indicaciones geográficas y obtenciones vegetales.
+- Podrás plantear las vías civiles y penales frente a una infracción y discutir las preguntas sobre obras con IA.
 
 ## 📚 Cómo estudiar el módulo
 
-Recorre el módulo en tres partes: canales, contenidos y plataformas. Para cada conflicto, elabora una ficha con derechos en juego, vía de reclamo y organismo. Con un caso FICTICIO de una nota periodística sobre una causa penal, discute cómo equilibrar información, honra y reserva.
+Estudia en dos tramos: autor y conexos, y propiedad industrial. Para cada tipo de creación, completa una ficha con titular, protección, duración, registro y límites. Con una creación FICTICIA, simula el proceso de registro de una marca y su oposición.
 
-En el laboratorio adversarial presenta una regla extranjera sobre plataformas o inteligencia artificial como si rigiera en Chile y explica por qué es un error de jurisdicción; una IA que resume la responsabilidad de plataformas tampoco es fuente. Cierra con la evaluación aplicada y la integración, y verifica cada regla en el texto oficial.
+En el laboratorio adversarial intenta registrar como marca lo que es una obra, o proteger como patente lo que es solo una idea, y explica el error. Sobre las obras generadas con IA no hay una respuesta segura que memorizar: una IA puede inventar jurisprudencia y no es fuente. Cierra con la evaluación aplicada y la integración, verificando cada plazo y requisito en la fuente oficial.
 
 ## 🏛️ Fuentes del módulo
 
@@ -186,13 +208,13 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas de telecomunicaciones, medios, publicidad y comercio electrónico. Sirve para citarlas con jurisdicción, número y fecha de consulta. |
-| [Cámara de Diputadas y Diputados](https://www.camara.cl) | Proyectos de ley y debates parlamentarios sobre medios, plataformas e inteligencia artificial. |
-| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Derechos de usuarios de servicios, publicidad engañosa y comercio electrónico. |
-| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Acceso a la información pública. Quién ejerce hoy la protección de datos personales se verifica en la norma vigente, porque la institucionalidad cambia. |
-| [Fiscalía Nacional Económica](https://www.fne.gob.cl) | Libre competencia en telecomunicaciones y mercados digitales, relacionada con la neutralidad de red. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Cautelares y recursos de protección por contenido en línea, ubicados por tribunal, rol y fecha. |
-| [Subtel](https://www.subtel.gob.cl) | Regulación de telecomunicaciones: punto de partida para concesiones y servicios. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las leyes de propiedad intelectual e industrial. Sirve para citarlas con jurisdicción, número y fecha de consulta. |
+| [Instituto Nacional de Propiedad Industrial](https://www.inapi.cl) | Registro de marcas y patentes, oposiciones y estado de los trámites de propiedad industrial. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias sobre infracciones de marcas, patentes y derecho de autor, ubicadas por tribunal, rol y fecha. |
+| [Servicio Nacional de Aduanas](https://www.aduana.cl) | Control en frontera de mercancías que infringen derechos de marca o de autor. |
+| [Organización Mundial de la Propiedad Intelectual](https://www.wipo.int) | Tratados internacionales de propiedad intelectual e industrial, para la comparación con otros sistemas. |
+| [Departamento de Derechos Intelectuales](https://www.propiedadintelectual.gob.cl) | Registro de derechos de autor, incluidos los programas computacionales. |
+| [SPDX · lista de licencias](https://spdx.org/licenses/) | Identificadores y textos de licencias de software; referencia técnica, no oficial del Estado. |
 
 ## 🔗 Dónde encaja
 
@@ -200,9 +222,10 @@ Este módulo pertenece al [bloque F](../bloques/F/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 13 · Derecho administrativo general](modulo-13.md)
-- [Módulo 14 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-14.md)
-- [Módulo 20 · Contratos civiles](modulo-20.md)
+- [Módulo 14 · Derecho administrativo general](modulo-14.md)
+- [Módulo 15 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-15.md)
+- [Módulo 21 · Contratos civiles](modulo-21.md)
+- [Módulo 22 · Responsabilidad civil contractual y extracontractual](modulo-22.md)
 
 ## 📚 Clases
 
@@ -210,66 +233,99 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 63-01 | Ley General de Telecomunicaciones y Subsecretaría de Telecomunicaciones | contenido | planificada |
-| 63-02 | Concesiones, permisos y espectro radioeléctrico | contenido | planificada |
-| 63-03 | Derechos del usuario de servicios de telecomunicaciones | contenido | planificada |
-| 63-04 | Neutralidad de red y libre competencia en el sector | contenido | planificada |
-| 63-05 | Libertad de expresión, prensa y derecho a la información | contenido | planificada |
-| 63-06 | Consejo Nacional de Televisión y regulación de contenidos | contenido | planificada |
-| 63-07 | Publicidad: límites, publicidad engañosa y autorregulación | contenido | planificada |
-| 63-08 | Derecho a la honra, rectificación y responsabilidad de medios | contenido | planificada |
-| 63-09 | Comercio electrónico y contratación a distancia | contenido | planificada |
-| 63-10 | Responsabilidad de plataformas e intermediarios digitales | contenido | planificada |
-| 63-11 | Moderación de contenidos y remoción por infracción de derechos | contenido | planificada |
-| 63-12 | Inteligencia artificial y regulación de servicios digitales: comparación internacional | contenido | planificada |
-| 63-13 | Cobertura de audiencias, grabación y acceso de la prensa a los tribunales | contenido | planificada |
-| 63-14 | Reserva de la investigación y relación con la prensa en el proceso penal | contenido | planificada |
-| 63-15 | Derechos de víctimas, imputados y menores frente a la exposición mediática | contenido | planificada |
-| 63-16 | Aplicación del protocolo de vacío legal a plataformas, criptoactivos y datos: casos | contenido | planificada |
-| 63-17 | Juicios paralelos y presunción de inocencia: cobertura mediática de causas penales | contenido | planificada |
-| 63-18 | Secreto de las fuentes periodísticas: alcance y límites | contenido | planificada |
-| 63-19 | Vías judiciales urgentes contra contenido en línea: cautelares y recurso de protección frente a imágenes íntimas y difamación | contenido | planificada |
-| 63-20 | Protección de periodistas en casos de corrupción: amenazas, querellas por injurias y acoso judicial (SLAPP) | contenido | planificada |
-| 63-21 | Actividad audiovisual y cinematográfica: fomento, calificación y exhibición | contenido | planificada |
-| 63-22 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 63-23 | Evaluación aplicada | cierre | planificada |
-| 63-24 | Integración y control de vigencia | cierre | planificada |
+| 63-01 | Fundamentos de la propiedad intelectual e industrial | contenido | planificada |
+| 63-02 | Ley de propiedad intelectual: obra y autoría | contenido | planificada |
+| 63-03 | Derechos patrimoniales y morales del autor | contenido | planificada |
+| 63-04 | Limitaciones y excepciones al derecho de autor | contenido | planificada |
+| 63-05 | Gestión colectiva y contratos de cesión y licencia | contenido | planificada |
+| 63-06 | Derechos conexos de artistas, productores y organismos de radiodifusión | contenido | planificada |
+| 63-07 | Protección del software y de las bases de datos en el derecho de autor | contenido | planificada |
+| 63-08 | Titularidad del software: creación por trabajadores, por encargo y por contratistas | contenido | planificada |
+| 63-09 | Licencia de software como documento legal: estructura y cláusulas | contenido | planificada |
+| 63-10 | Licencias propietarias y contratos de usuario final: aceptación en línea y cláusulas abusivas | contenido | planificada |
+| 63-11 | Software libre y de código abierto: licencias permisivas y copyleft | contenido | planificada |
+| 63-12 | Compatibilidad de licencias y revisión de componentes de terceros en un proyecto | contenido | planificada |
+| 63-13 | Contratos de desarrollo, software como servicio y depósito de código fuente | contenido | planificada |
+| 63-14 | Usos del programa permitidos sin autorización: respaldo, ingeniería inversa y pruebas de seguridad | contenido | planificada |
+| 63-15 | Infracciones de licencia de software: prueba pericial, medidas y vías civiles y penales | contenido | planificada |
+| 63-16 | Registro del programa computacional y documentos que se acompañan | contenido | planificada |
+| 63-17 | Crear una licencia propia: texto, identificador, versión y presentación a SPDX y a la Open Source Initiative | contenido | planificada |
+| 63-18 | Taller: redactar y revisar una licencia de software a partir de un caso FICTICIO | contenido | planificada |
+| 63-19 | Ley de propiedad industrial y el INAPI | contenido | planificada |
+| 63-20 | Marcas: registro, oposición y uso | contenido | planificada |
+| 63-21 | Marcas notorias y conflictos entre signos | contenido | planificada |
+| 63-22 | Patentes de invención: requisitos y procedimiento | contenido | planificada |
+| 63-23 | Modelos de utilidad, diseños industriales y secretos comerciales | contenido | planificada |
+| 63-24 | Indicaciones geográficas y denominaciones de origen | contenido | planificada |
+| 63-25 | Obtenciones vegetales y conocimientos tradicionales | contenido | planificada |
+| 63-26 | Infracciones, medidas cautelares y acciones civiles y penales | contenido | planificada |
+| 63-27 | Tratados internacionales y comparación con otros sistemas | contenido | planificada |
+| 63-28 | Obras y contenidos generados con inteligencia artificial: autoría, titularidad y datos de entrenamiento | contenido | planificada |
+| 63-29 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 63-30 | Evaluación aplicada | cierre | planificada |
+| 63-31 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-20 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
+46 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
 
-- **[autorregulación publicitaria](../../docs/glosarios/letra-a.md):** Normas éticas que se da el propio sector de la publicidad.
+- **[acuerdo de contribución](../../docs/glosarios/letra-a.md):** Documento con el que alguien aporta código a un proyecto.
+- **[acuerdo de licencia de usuario final](../../docs/glosarios/letra-a.md):** El contrato que se acepta para usar un programa.
+- **[acuerdo de nivel de servicio](../../docs/glosarios/letra-a.md):** La promesa de disponibilidad y atención de un servicio.
+- **[autor](../../docs/glosarios/letra-a.md):** Persona que crea una obra.
+- **[caducidad de marca](../../docs/glosarios/letra-c.md):** Pérdida del registro de una marca.
+- **[cesión de derechos de autor](../../docs/glosarios/letra-c.md):** Traspaso de derechos económicos sobre una obra.
+- **[cita legítima](../../docs/glosarios/letra-c.md):** Uso de un fragmento de una obra ajena indicando el autor, dentro de lo permitido.
+- **[código fuente](../../docs/glosarios/letra-c.md):** El texto del programa que las personas pueden leer y modificar.
+- **[código objeto](../../docs/glosarios/letra-c.md):** La versión del programa que entiende la máquina.
+- **[compatibilidad de licencias](../../docs/glosarios/letra-c.md):** Si dos licencias permiten combinar su código.
 - **[competencia desleal](../../docs/glosarios/letra-c.md):** Prácticas poco honestas para quitar clientes a otros comerciantes.
-- **[concesión de servicio público de telecomunicaciones](../../docs/glosarios/letra-c.md):** Autorización para ofrecer servicios como telefonía o internet al público.
-- **[contrato a distancia](../../docs/glosarios/letra-c.md):** Compra o contrato hecho por internet o teléfono sin presencia física.
-- **[derecho a la información](../../docs/glosarios/letra-d.md):** Derecho a recibir y buscar información de interés público.
-- **[derecho al olvido](../../docs/glosarios/letra-d.md):** Derecho a que información antigua sobre uno deje de aparecer en internet.
-- **[derecho de rectificación](../../docs/glosarios/letra-d.md):** Derecho a corregir en el mismo medio algo falso o agraviante.
-- **[derecho de retracto](../../docs/glosarios/letra-d.md):** Derecho a arrepentirse de una compra dentro de un plazo.
-- **[espectro radioeléctrico](../../docs/glosarios/letra-e.md):** Son las frecuencias del aire usadas por radios, televisión y telefonía móvil.
-- **[firma electrónica](../../docs/glosarios/letra-f.md):** Forma digital de firmar documentos.
-- **[intermediario digital](../../docs/glosarios/letra-i.md):** Plataforma que conecta a usuarios o aloja contenidos de terceros.
-- **[libertad de prensa](../../docs/glosarios/letra-l.md):** Libertad de los medios de comunicación para informar.
-- **[neutralidad de red](../../docs/glosarios/letra-n.md):** Es el principio de que los proveedores de internet no deben favorecer o bloquear contenidos sin justificación.
-- **[neutralidad de red (principio)](../../docs/glosarios/letra-n.md):** Principio de que los proveedores no deben discriminar contenidos en internet.
-- **[notificación y retirada](../../docs/glosarios/letra-n.md):** Aviso a una plataforma para que quite un contenido ilícito.
-- **[patrimonio cultural](../../docs/glosarios/letra-p.md):** Conjunto de bienes de valor histórico, artístico o identitario que el Estado protege.
-- **[portabilidad numérica](../../docs/glosarios/letra-p.md):** Derecho a cambiar de compañía manteniendo el mismo número de teléfono.
-- **[pregunta sugestiva](../../docs/glosarios/letra-p.md):** Pregunta que ya insinúa la respuesta esperada.
-- **[publicidad engañosa](../../docs/glosarios/letra-p.md):** Es un anuncio que induce a error sobre las características o el precio de un producto.
-- **[servicio de telecomunicaciones](../../docs/glosarios/letra-s.md):** Servicio de comunicación a distancia, como telefonía, radio o internet.
+- **[copyleft](../../docs/glosarios/letra-c.md):** Condición que obliga a compartir las obras derivadas con la misma libertad.
+- **[denominación de origen](../../docs/glosarios/letra-d.md):** Nombre de un lugar que vincula la calidad de un producto con ese territorio.
+- **[depósito de código fuente](../../docs/glosarios/letra-d.md):** Guardar el código con un tercero por si el proveedor falla.
+- **[derecho moral del autor](../../docs/glosarios/letra-d.md):** Derecho a que se reconozca la autoría y se respete la obra.
+- **[derecho patrimonial del autor](../../docs/glosarios/letra-d.md):** Es el derecho del autor a ganar dinero con su obra y autorizar su uso.
+- **[derechos conexos](../../docs/glosarios/letra-d.md):** Derechos de artistas, productores y emisoras sobre sus interpretaciones o emisiones.
+- **[diseño industrial](../../docs/glosarios/letra-d.md):** Protección de la apariencia externa de un producto.
+- **[dominio público (propiedad intelectual)](../../docs/glosarios/letra-d.md):** Obras que ya pueden usarse libremente porque terminaron los derechos económicos.
+- **[falsificación de marcas](../../docs/glosarios/letra-f.md):** Imitar o copiar una marca para vender productos como si fueran del titular.
+- **[indicación geográfica](../../docs/glosarios/letra-i.md):** Nombre que identifica un producto por el lugar de donde viene.
+- **[ingeniería inversa de programas](../../docs/glosarios/letra-i.md):** Estudiar un programa para entender cómo funciona.
+- **[inventario de componentes de software](../../docs/glosarios/letra-i.md):** Lista de las piezas de terceros que usa un programa.
+- **[licencia Creative Commons](../../docs/glosarios/letra-l.md):** Permiso estándar que da el autor para usar su obra bajo ciertas condiciones.
+- **[licencia de software libre](../../docs/glosarios/letra-l.md):** Permiso que deja usar, copiar y modificar un programa.
+- **[licencia de uso](../../docs/glosarios/letra-l.md):** Es un permiso para usar una obra o invento bajo ciertas condiciones, sin transferir su propiedad.
+- **[licencia permisiva](../../docs/glosarios/letra-l.md):** Licencia abierta con pocas exigencias al redistribuir.
+- **[marca comercial](../../docs/glosarios/letra-m.md):** Signo que distingue los productos o servicios de una empresa.
+- **[marca notoria](../../docs/glosarios/letra-m.md):** Es una marca tan conocida que merece protección especial, incluso en rubros distintos.
+- **[modelo de utilidad](../../docs/glosarios/letra-m.md):** Protección para una mejora práctica a un objeto ya conocido.
+- **[nulidad de marca](../../docs/glosarios/letra-n.md):** Anulación de un registro que no debió concederse.
+- **[obra](../../docs/glosarios/letra-o.md):** Creación intelectual original, como un libro, canción o pintura.
+- **[obra colectiva](../../docs/glosarios/letra-o.md):** Obra hecha por varias personas bajo la dirección de una sola.
+- **[obra derivada](../../docs/glosarios/letra-o.md):** Obra que se basa en otra anterior, como una traducción o adaptación.
+- **[obra en colaboración](../../docs/glosarios/letra-o.md):** Obra creada entre varios autores en conjunto.
+- **[obtención vegetal](../../docs/glosarios/letra-o.md):** Variedad nueva de planta que su creador puede proteger.
+- **[oposición de marca](../../docs/glosarios/letra-o.md):** Reclamo contra el registro de una marca por parte de un tercero.
+- **[patente de invención](../../docs/glosarios/letra-p.md):** Derecho exclusivo temporal sobre una invención.
+- **[programa computacional](../../docs/glosarios/letra-p.md):** El software: las instrucciones que hacen funcionar un equipo, con su documentación.
+- **[registro de marca](../../docs/glosarios/letra-r.md):** Inscripción que da derecho exclusivo a usar una marca.
+- **[registro de propiedad intelectual](../../docs/glosarios/letra-r.md):** Anotación oficial de una obra que sirve como prueba de autoría.
+- **[secreto empresarial](../../docs/glosarios/letra-s.md):** Información confidencial valiosa que una empresa protege.
+- **[sociedad de gestión colectiva](../../docs/glosarios/letra-s.md):** Organización que cobra y reparte pagos por el uso de obras.
+- **[software](../../docs/glosarios/letra-s.md):** Programas de computador.
+- **[software como servicio](../../docs/glosarios/letra-s.md):** Usar un programa por internet sin instalarlo.
+- **[uso justo](../../docs/glosarios/letra-u.md):** Uso permitido de obras sin pagar, en casos limitados.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 63-22. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 63-23, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 63-29. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 63-30, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Propiedad intelectual](../../rutas/propiedad-intelectual.md)
-- [LegalTech e IA](../../rutas/legaltech.md)
+- [Abogado interno de empresa](../../rutas/abogado-in-house.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

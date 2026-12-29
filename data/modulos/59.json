@@ -1,95 +1,95 @@
 {
- "de_que_trata": "El módulo trata de los lugares donde vivimos y de cómo se construyen, se compran, se administran y se arriendan. Parte por la ley general de urbanismo y construcciones y su ordenanza, y por los instrumentos de planificación territorial: regional, intercomunal y comunal. Sigue con los permisos de edificación, la recepción final y la responsabilidad de la Dirección de Obras Municipales y de los distintos profesionales.\n\nLa segunda parte estudia el contrato de construcción, a suma alzada y a precios unitarios, y las garantías y responsabilidades por vicios. Luego pasa a los negocios inmobiliarios: promesa de compraventa, compraventa de inmuebles nuevos, loteo, subdivisión y urbanización.\n\nLa tercera parte se ocupa de vivir en comunidad y de los derechos sobre el espacio: la copropiedad inmobiliaria, con su régimen de condominios y su administración, y por separado la propiedad horizontal, donde se estudian la asamblea, los gastos comunes y los litigios entre copropietarios; arrendamiento de inmuebles urbanos; expropiación y servidumbres de utilidad pública; vivienda social y subsidios; y patrimonio cultural, con la protección de Monumentos Nacionales.\n\nSe trabaja con casos FICTICIOS, como un edificio con una falla, un loteo sin urbanizar o un conflicto en una asamblea, para que cada regla tenga una cara concreta.",
- "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Contratos civiles. Los permisos municipales y la planificación son derecho administrativo, y la compraventa, el arriendo y la construcción son contratos con reglas propias. Por eso viene después de ambos.\n\nSe conecta con Derecho ambiental, porque los grandes proyectos urbanos pueden requerir evaluación; con Derechos reales, posesión y propiedad, por la copropiedad y el dominio; con Responsabilidad civil contractual y extracontractual, por los vicios de construcción; con Derecho tributario, por contribuciones; y con Seguros, por las garantías de obra. También dialoga con Derecho de familia y Sucesiones, ya que la vivienda es un patrimonio familiar clave.\n\nAl cerrar el módulo, quien estudia puede ubicar cualquier conflicto sobre una casa, un edificio o un terreno FICTICIO en su etapa (planificación, permiso, obra, venta, vida en comunidad) y reconocer qué organismo y qué contrato intervienen en ella.",
- "antes_de_empezar": "Es útil recordar qué es un contrato de compraventa y qué es una responsabilidad por daños. No hace falta saber de arquitectura. Conviene hacer un croquis simple de un terreno FICTICIO con un edificio para visualizar la relación entre planificación, permiso y recepción.\n\nUna costumbre que ayuda: pon fecha a cada papel del edificio FICTICIO (permiso, recepción, entrega, garantía) y ordénalos en una línea de tiempo, anotando quién lo emite y quién responde. Los plazos de garantía y los requisitos de permisos no se memorizan: se verifican en la norma vigente y en el sitio de la municipalidad o del ministerio correspondiente.",
+ "de_que_trata": "El módulo estudia recursos naturales que tienen valor económico y que el Estado regula con cuidado: el agua, los minerales y la energía. Comienza con la idea de bienes nacionales de uso público y el dominio del Estado sobre los recursos. Luego estudia el agua: dominio público, derechos de aprovechamiento, su constitución, tramitación y regularización, las organizaciones de usuarios, la Dirección General de Aguas, los conflictos por extracción y caudales ecológicos, y los servicios sanitarios.\n\nLa segunda parte aborda la minería: concesión minera, pertenencia, amparo, dominio minero, exploración y explotación, contratos mineros, pequeña minería y seguridad, cierre de faenas y pasivos ambientales, y el debate regulatorio sobre litio y minerales estratégicos.\n\nLa tercera parte trata de energía: régimen eléctrico con generación, transmisión y distribución; hidrocarburos; el Coordinador Eléctrico Nacional y la Comisión Nacional de Energía; energías renovables, servidumbres y contratos de suministro; y energía nuclear con su régimen de seguridad radiológica.\n\nEn todos los casos hay una pregunta común: quién es dueño, quién puede usar y bajo qué condiciones. Se responde con ejemplos FICTICIOS de un proyecto agrícola, minero o solar.",
+ "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Derecho ambiental. Se ubica después del marco ambiental porque cada actividad que aquí se estudia, como explotar una mina o instalar una central, debe pasar por los controles ambientales. Las concesiones y permisos son actos administrativos, por eso se parte desde la base administrativa.\n\nEs complemento de Urbanismo, construcción e inmobiliario, que regula el territorio; de Pesca, acuicultura, recursos forestales y del mar, que trata otros recursos; y de Pueblos indígenas y derecho, porque muchos proyectos afectan tierras y aguas indígenas. También se conecta con Derecho tributario por regalías y patentes, y con Libre competencia por el mercado eléctrico.\n\nSu aporte propio es una pregunta que se repite en cada recurso: quién es dueño, quién otorga el derecho y bajo qué condiciones se pierde.",
+ "antes_de_empezar": "Hay que tener claro qué es un bien de dominio público y qué es una concesión. No se necesitan conocimientos de hidrología, geología ni ingeniería eléctrica. Los términos se explican con ejemplos FICTICIOS, como un vecino que tiene derecho a sacar una cantidad de agua de un canal compartido.\n\nUn hábito que rinde: ante cada recurso, responde quién es el dueño, quién otorga derechos, cómo se pierden y quién fiscaliza. El régimen de aguas y de minería ha tenido reformas, por lo que cada regla concreta se verifica en la norma vigente. Los casos son FICTICIOS.",
  "conceptos_clave": [
   {
-   "titulo": "Planificación territorial",
-   "texto": "Es el mapa de reglas que dice qué se puede construir y dónde. Se parece a un plano de ciudad con colores: cada zona admite ciertos usos."
+   "titulo": "Dominio público y derecho de aprovechamiento",
+   "texto": "El agua es un bien nacional de uso público, pero una persona puede tener un derecho de aprovechamiento para usarla. Ese derecho se estudia como derecho real, protegido por el ordenamiento: no se es dueño del río, sino titular de un derecho sobre su uso, cuyo alcance, duración y causales de término se verifican en el Código de Aguas vigente."
   },
   {
-   "titulo": "Permiso y recepción",
-   "texto": "El permiso autoriza construir; la recepción final certifica que lo construido cumple. Habitar o vender sin recepción puede traer problemas."
+   "titulo": "Concesión minera",
+   "texto": "El Estado conserva el dominio de los minerales, pero otorga a particulares el derecho exclusivo de explorarlos o explotarlos. Para mantenerlo existen obligaciones, como el pago de patentes."
   },
   {
-   "titulo": "Suma alzada y precios unitarios",
-   "texto": "En la suma alzada, el constructor cobra un precio total fijo por la obra; en precios unitarios, se paga por cantidad de trabajo realizado. Cambia quién asume el riesgo de mayores costos."
+   "titulo": "Cierre de faenas y pasivos ambientales",
+   "texto": "Una mina debe prever su cierre. Los pasivos son daños que quedan después de la actividad; planificar su manejo evita que los pague la comunidad."
   },
   {
-   "titulo": "Responsabilidad por vicios",
-   "texto": "Los defectos de construcción pueden dar lugar a reclamos contra distintos profesionales, dentro de plazos que se verifican. La asignación de responsabilidad depende de quién tuvo la función que falló."
+   "titulo": "Sistema eléctrico",
+   "texto": "Se divide en generar, transportar y distribuir electricidad, cada etapa con reglas propias. Coordinar el sistema permite que el suministro llegue sin cortes."
   },
   {
-   "titulo": "Copropiedad y comunidad",
-   "texto": "En un condominio, cada persona tiene un espacio propio y comparte espacios comunes. La asamblea decide los asuntos comunes, y los gastos comunes financian su mantención."
+   "titulo": "Servidumbres",
+   "texto": "Son derechos para pasar líneas, cañerías o caminos por terrenos ajenos. Permiten que los proyectos se conecten, pero exigen compensación y procedimiento."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que el permiso de edificación basta para vender o habitar.",
-   "correccion": "Se requiere recepción final de las obras."
+   "error": "Creer que tener un derecho de agua es ser dueño del agua.",
+   "correccion": "Se tiene un derecho de aprovechamiento, de naturaleza real, sobre el uso del agua en las condiciones del título; el agua misma sigue siendo un bien nacional de uso público."
   },
   {
-   "error": "Confundir promesa de compraventa con compraventa.",
-   "correccion": "La promesa obliga a celebrar el contrato futuro; la compraventa transfiere el derecho."
+   "error": "Pensar que una concesión minera es propiedad plena del mineral.",
+   "correccion": "Es un derecho con su régimen propio, y el dominio del Estado persiste."
   },
   {
-   "error": "Pensar que la responsabilidad de todos los profesionales es la misma.",
-   "correccion": "Depende de su rol: propietario, constructor, arquitecto o revisor."
+   "error": "Suponer que un proyecto energético no pasa por evaluación ambiental.",
+   "correccion": "Puede requerirla según sus características."
   },
   {
-   "error": "Suponer que la asamblea puede decidir cualquier cosa.",
-   "correccion": "Debe respetar la ley, el reglamento y los quórums."
+   "error": "Confundir regulación sanitaria con derechos de agua.",
+   "correccion": "Los servicios sanitarios son un servicio público regulado, distinto de los derechos de aprovechamiento de aguas."
   },
   {
-   "error": "Creer que la vivienda social queda fuera del Derecho común.",
-   "correccion": "Se rige por reglas especiales además del régimen general."
+   "error": "Creer que el litio está regulado como cualquier mineral.",
+   "correccion": "Hay un debate regulatorio y regímenes especiales; se verifica en la fuente."
   },
   {
-   "error": "Ignorar la protección del patrimonio cultural.",
-   "correccion": "Declarar un bien como monumento impone limitaciones y deberes."
+   "error": "Olvidar los pasivos al cierre.",
+   "correccion": "La responsabilidad no termina con el cese de la actividad."
   }
  ],
  "al_terminar": [
-  "Podrás explicar cómo se relacionan planificación territorial, permiso y recepción de obras.",
-  "Podrás reconocer la responsabilidad de propietario, constructor, arquitecto y revisor.",
-  "Podrás comparar contrato a suma alzada y a precios unitarios.",
-  "Podrás explicar la promesa y la compraventa de inmuebles nuevos.",
-  "Podrás describir el régimen de condominios y la función de la asamblea.",
-  "Podrás aplicar las reglas del arrendamiento urbano a un caso FICTICIO.",
-  "Podrás explicar la expropiación, las servidumbres y la protección del patrimonio."
+  "Podrás explicar el dominio del Estado sobre los recursos naturales y la categoría de bienes nacionales de uso público.",
+  "Podrás describir cómo se constituye y regulariza un derecho de aguas y cómo se organiza su gestión.",
+  "Podrás analizar un conflicto FICTICIO por extracción y caudal ecológico.",
+  "Podrás explicar la concesión minera y sus obligaciones.",
+  "Podrás reconocer las responsabilidades de cierre de faenas.",
+  "Podrás describir el régimen eléctrico y los roles de sus organismos.",
+  "Podrás distinguir los regímenes de hidrocarburos, energías renovables y energía nuclear."
  ],
- "como_estudiar": "Sigue la vida de un edificio FICTICIO: terreno, planificación, permiso, construcción, recepción, venta, vida en comunidad y mejoras. En cada etapa, anota quién interviene y qué responsabilidades surgen. Haz un cuadro de plazos de garantía marcándolos como pendientes de verificación.\n\nEn el laboratorio adversarial ponle trampas a tu propia línea de tiempo: vende el departamento FICTICIO antes de la recepción, o culpa al revisor de un defecto que nació en la obra, y explica por qué cada paso está mal. Después resuelve la evaluación aplicada y la integración, y deja anotado, junto a cada plazo de garantía, qué fuente oficial lo fija.",
+ "como_estudiar": "Estudia por recurso: agua, minería, energía. Para cada uno, completa una ficha con dominio, título, organismo, obligaciones y causas de término. Con un caso FICTICIO de un proyecto minero con uso de agua y energía, une las fichas y detecta conflictos.\n\nEn el laboratorio adversarial recibirás un caso FICTICIO donde un título de aguas se trata como propiedad del agua y una concesión minera como dueña del mineral: corrige ambas ideas y revisa si alguna reforma cambia el resultado. Luego resuelve la evaluación aplicada y la integración uniendo tus fichas de agua, minería y energía, sin apoyarte en una IA como fuente.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente de la ley de urbanismo y construcciones, su ordenanza y las normas de condominios, arriendo y expropiación. Sirve para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente de los códigos de aguas y de minería y de las normas eléctricas, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
+   "nombre": "Servicio de Evaluación Ambiental",
+   "descripcion": "Evaluación de proyectos mineros, energéticos y de uso de agua.",
+   "url": "https://www.sea.gob.cl"
+  },
+  {
+   "nombre": "Superintendencia del Medio Ambiente",
+   "descripcion": "Fiscalización ambiental de actividades extractivas.",
+   "url": "https://portal.sma.gob.cl"
+  },
+  {
    "nombre": "Contraloría General de la República",
-   "descripcion": "Dictámenes sobre permisos, planificación y actuación de las municipalidades y de las direcciones de obras.",
+   "descripcion": "Control de actos de la autoridad en materia de recursos.",
    "url": "https://www.contraloria.cl"
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Sentencias sobre vicios de construcción, copropiedad y arriendo, para ubicarlas por tribunal, rol y fecha.",
+   "descripcion": "Resoluciones sobre derechos de agua, concesiones y servidumbres, que se citan con tribunal, rol y fecha.",
    "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Servicio de Evaluación Ambiental",
-   "descripcion": "Proyectos inmobiliarios y urbanos que ingresan a evaluación ambiental.",
-   "url": "https://www.sea.gob.cl"
-  },
-  {
-   "nombre": "Servicio Nacional del Consumidor",
-   "descripcion": "Derechos de quienes compran una vivienda nueva o contratan servicios inmobiliarios.",
-   "url": "https://www.sernac.cl"
-  },
-  {
-   "nombre": "Ministerio de Vivienda y Urbanismo",
-   "descripcion": "Portada del ministerio de vivienda y urbanismo; punto de partida para instrumentos de planificación y construcción.",
-   "url": "https://www.minvu.cl"
+   "nombre": "Dirección General de Aguas",
+   "descripcion": "Organismo que administra la información sobre aguas; para el módulo sirve de punto de partida para derechos de aprovechamiento.",
+   "url": "https://dga.mop.gob.cl"
   }
  ]
 }

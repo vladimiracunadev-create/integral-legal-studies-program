@@ -1,90 +1,90 @@
 {
- "de_que_trata": "Este módulo trata de las reglas morales y profesionales que guían a quien ejerce el Derecho. Parte por la pregunta de por qué existe una ética profesional, con sus fundamentos filosóficos, y avanza al Código de Ética del Colegio de Abogados, la probidad, la lealtad y la veracidad ante el tribunal. Se detiene en dos deberes que definen la profesión: el secreto profesional y la gestión de conflictos de interés.\n\nLuego aborda temas prácticos: honorarios y transparencia, publicidad y captación de clientela, responsabilidad disciplinaria, civil y penal del abogado, y dilemas éticos de la práctica. Una parte actual estudia la ética del uso de inteligencia artificial: qué debe declararse, cómo se verifica una cita y qué responsabilidad disciplinaria o civil puede surgir por presentar contenido generado sin control, según las normas vigentes que se verifican en la fuente oficial. También se estudia el comité de ética y el régimen disciplinario interno de un estudio y el delicado límite entre el deber de callar y el deber de informar.\n\nEl módulo no se limita a enumerar reglas: enseña a tomar decisiones ante situaciones ambiguas, con un método de análisis (hechos, deberes en tensión, alternativas, consecuencias, consulta). Quien lo termina sabe qué hacer cuando un cliente pide algo dudoso, cuando hay un conflicto de intereses o cuando una herramienta de IA arroja una cita que no existe.",
- "por_que_aqui": "Este módulo sigue al de profesiones jurídicas, que mostró quiénes son los actores, y precede al de gestión del estudio, que organiza el trabajo diario. Va aquí porque cada decisión de gestión, desde cobrar hasta aceptar un cliente, tiene una dimensión ética.\n\nDa por sabidos los roles de jueces, fiscales, defensores y auxiliares, y los principios generales de responsabilidad civil y penal. Se conecta con el bloque penal por los deberes de la defensa y con el de LegalTech por la ética del uso de IA.\n\nHabilita los módulos de clínica jurídica y de proyecto final, donde los dilemas éticos forman parte de la evaluación, y los de persuasión y comunicación, que ponen el límite de la manipulación. Es un módulo que atraviesa toda la práctica, por eso su lugar es temprano en el bloque.",
- "antes_de_empezar": "No se necesita formación filosófica. Basta con la disposición a discutir casos incómodos y a aceptar que dos deberes valiosos pueden chocar. Se espera haber visto cómo funciona un estudio y cómo se relaciona un abogado con su cliente.\n\nHábitos propios: ante un dilema, escribe qué deberes están en tensión (por ejemplo, confidencialidad y protección de terceros), qué opciones tienes y a quién puedes consultar. Nunca decidas solo un dilema grave si hay un comité o un colega de confianza.\n\nSe citan los códigos y las reglas por su nombre; el contenido exacto de deberes, sanciones y procedimientos se verifica en la fuente oficial al desarrollar la clase. Los casos son FICTICIOS y sin datos personales.",
+ "de_que_trata": "Este módulo presenta a las personas y las instituciones que hacen funcionar la justicia. Parte por la abogacía: cómo se accede al título y a la habilitación, qué papel cumple el Colegio de Abogados y qué carreras puede seguir un abogado. Luego presenta a quienes deciden y acusan: jueces y su carrera judicial, fiscales y Ministerio Público, y a quienes defienden y dan asistencia: Defensoría Penal Pública, corporaciones de asistencia judicial, pro bono y acceso a la justicia.\n\nSe estudian después los auxiliares de la administración de justicia: notarios, conservadores, archiveros judiciales, receptores, procuradores del número, relatores, peritos, mediadores y árbitros. Cada figura se explica con su función, sus límites y sus responsabilidades. Se incluye una mirada a las Cortes de Apelaciones y a la Corte Suprema, y a la gestión de fiscalías, defensorías y organismos públicos.\n\nLa parte final combina el mapa con preguntas de fondo: cómo responden jueces, fiscales y auxiliares por su actuación, cómo se fiscaliza y se rinde cuentas, cómo se nombran, califican y remueven, cómo se ejerce la abogacía fuera de Chile y cómo se comparan los sistemas de ingreso a cargos. Quien lo termina puede explicar quién hace qué en un juicio y a quién acudir ante un problema, y planear su propia trayectoria profesional.",
+ "por_que_aqui": "Este módulo viene después de la oratoria y de la prueba, que mostraron qué hace el abogado en la audiencia, y antes de la ética y la gestión del estudio. Da el mapa de actores que dichos módulos suponen: la ética se refiere a deberes de abogados, jueces y auxiliares, y la gestión del estudio necesita saber con quién se interactúa.\n\nDa por sabidas las nociones básicas de organización del Estado y del Poder Judicial, vistas en el bloque de derecho público, y de proceso civil y penal. No exige conocimientos de gestión pública.\n\nHabilita los módulos de administración de tribunales y de LegalTech, que describen cómo funciona el tribunal por dentro y cómo cambia con la tecnología, y los módulos de sociología jurídica y de casos históricos, que analizan a las profesiones y al sistema con mirada crítica. Conocer los roles evita errores prácticos, como dirigir un escrito a la persona equivocada.",
+ "antes_de_empezar": "Basta con haber seguido un proceso, aunque sea de manera simulada, y conocer la diferencia entre tribunal, fiscalía y defensoría. No hace falta memorizar leyes orgánicas; se explican las funciones por su nombre y se remite a la fuente oficial para los requisitos exactos.\n\nHábitos propios: al estudiar un cargo, responde cinco preguntas: quién lo nombra, qué hace, qué no puede hacer, cómo responde por sus actos y quién lo fiscaliza. Dibuja el cuadro de una página para cada figura.\n\nLos requisitos de acceso, plazos de carrera, calificaciones y causales de remoción cambian con las reformas; se verifican en la fuente oficial al desarrollar la clase. Nada se cita de memoria.",
  "conceptos_clave": [
   {
-   "titulo": "Secreto profesional",
-   "texto": "El abogado debe guardar reserva de lo que su cliente le confía. Funciona como la confianza entre paciente y médico: sin ella nadie hablaría con franqueza."
+   "titulo": "Habilitación profesional",
+   "texto": "Para ejercer la abogacía hace falta título y cumplir los requisitos que la ley establece. Es como la licencia de conducir: no basta saber, hay que estar autorizado."
   },
   {
-   "titulo": "Conflicto de interés",
-   "texto": "Surge cuando el abogado tiene intereses o deberes que chocan con los de su cliente. Ejemplo FICTICIO: representar a dos socios cuyos intereses se oponen."
+   "titulo": "Carrera judicial",
+   "texto": "Es el camino de ingreso, ascenso, calificación y remoción de los jueces. Su diseño busca independencia e imparcialidad."
   },
   {
-   "titulo": "Lealtad y veracidad",
-   "texto": "El abogado es leal al cliente, pero no puede mentir al tribunal ni presentar pruebas falsas. La lealtad tiene límites."
+   "titulo": "Auxiliares de la administración de justicia",
+   "texto": "Son personas que ayudan al tribunal sin ser jueces, como receptores, notarios o archiveros. Ejemplo FICTICIO: un receptor notifica una demanda y deja constancia."
   },
   {
-   "titulo": "Control ético",
-   "texto": "Son los mecanismos disciplinarios del gremio y de los tribunales para sancionar faltas, sin perjuicio de la responsabilidad civil o penal."
+   "titulo": "Asistencia jurídica gratuita",
+   "texto": "Son servicios, públicos o privados, que dan orientación y defensa a quienes no pueden pagarlas. Se relacionan con el acceso a la justicia."
   },
   {
-   "titulo": "Ética de la inteligencia artificial",
-   "texto": "Usar IA no exime de responsabilidad. El abogado debe verificar toda cita, proteger los datos del cliente y declarar su uso cuando corresponda."
+   "titulo": "Rendición de cuentas",
+   "texto": "Es el conjunto de controles para que quienes ejercen funciones judiciales respondan por su actuación, mediante visitas, calificaciones y responsabilidad civil, penal o disciplinaria."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que el secreto profesional es absoluto.",
-   "correccion": "Tiene excepciones y límites que la clase analiza, y se verifican en la fuente oficial."
+   "error": "Confundir al fiscal con el juez.",
+   "correccion": "El fiscal investiga y acusa; el juez decide. Sus funciones son distintas y separadas."
   },
   {
-   "error": "Pensar que cobrar sin contrato escrito no genera problemas.",
-   "correccion": "La transparencia en honorarios evita conflictos y es un deber ético."
+   "error": "Pensar que el Colegio de Abogados otorga el título.",
+   "correccion": "El título se obtiene por vías legales; el Colegio tiene funciones gremiales y éticas, según la norma vigente."
   },
   {
-   "error": "Captar clientes con promesas de resultado.",
-   "correccion": "La publicidad debe ser veraz y no puede prometer lo que no depende del abogado."
+   "error": "Creer que los auxiliares son personal administrativo sin responsabilidad.",
+   "correccion": "Tienen deberes propios y responden civil, penal y disciplinariamente."
   },
   {
-   "error": "Presentar una cita generada por IA sin verificarla.",
-   "correccion": "Se comprueba en la fuente oficial; presentar citas inexistentes puede acarrear responsabilidad disciplinaria o civil según las normas vigentes (se verifica en la fuente oficial)."
+   "error": "Suponer que un juez no responde nunca por sus decisiones.",
+   "correccion": "Existen responsabilidades específicas, con requisitos exigentes, que la clase explica."
   },
   {
-   "error": "Ignorar un conflicto de interés porque el cliente no se queja.",
-   "correccion": "El conflicto debe evaluarse antes de aceptar el encargo y, si procede, informarse y manejarse."
+   "error": "Mezclar los sistemas de ingreso a cargos de distintos países.",
+   "correccion": "Cada sistema tiene sus propias reglas; se compara con cuidado."
   },
   {
-   "error": "Resolver solo un dilema grave.",
-   "correccion": "Se recomienda consultar con el comité ético del estudio o con el gremio."
+   "error": "Olvidar que la defensa pública y la asistencia judicial son servicios distintos.",
+   "correccion": "Tienen origen, organización y público distintos."
   }
  ],
  "al_terminar": [
-  "explicarás por qué existe una ética profesional y cómo se justifica",
-  "aplicarás los deberes de probidad, lealtad y veracidad a casos prácticos",
-  "distinguirás el secreto profesional de la obligación de informar en casos excepcionales",
-  "detectarás un conflicto de interés y propondrás cómo manejarlo",
-  "explicarás el régimen disciplinario, civil y penal de la abogacía",
-  "usarás herramientas de IA con verificación y trazabilidad",
-  "analizarás un dilema ético con un método ordenado"
+  "identificarás las principales profesiones jurídicas y sus funciones",
+  "distinguirás la tarea de jueces, fiscales y defensores",
+  "reconocerás a los auxiliares de la justicia y sus responsabilidades",
+  "explicarás cómo se organizan las Cortes de Apelaciones y la Corte Suprema en términos generales",
+  "describirás los mecanismos de control y rendición de cuentas del sistema",
+  "compararás sistemas de ingreso a la judicatura y la abogacía",
+  "planificarás una trayectoria profesional con información precisa"
  ],
- "como_estudiar": "Estudia en tres movimientos: fundamentos y código, deberes concretos (secreto, conflictos, honorarios, publicidad) y responsabilidad. Después de cada clase, resuelve un dilema FICTICIO con el método de análisis del módulo.\n\nEn el laboratorio adversarial toma una respuesta de IA sobre un deber ético y contrástala con la fuente oficial del gremio. La evaluación aplicada plantea un dilema con secreto profesional y riesgo para un tercero; defiende tu decisión por escrito. Mantén una lista de situaciones que te generaron duda y revísala al terminar.",
+ "como_estudiar": "Empieza por la abogacía, sigue con jueces, fiscales y defensores, y luego recorre los auxiliares. Para cada figura haz una ficha con cinco preguntas: nombramiento, función, límites, responsabilidad y fiscalización. Al final tendrás un cuadro comparativo del sistema.\n\nResuelve ejercicios con casos FICTICIOS: a quién acudir ante un notario que se niega a otorgar una escritura, o ante un receptor que no notificó. En el laboratorio adversarial busca errores de una respuesta de IA sobre requisitos de acceso a un cargo y verifícalos en la fuente. En la evaluación aplicada, ubica a cada actor en el recorrido de un caso. Cierra con las normas orgánicas que debes revisar por vigencia.",
  "fuentes": [
   {
    "nombre": "Poder Judicial",
-   "descripcion": "Deberes de los abogados ante los tribunales",
+   "descripcion": "Organización de tribunales y carrera judicial",
    "url": "https://www.pjud.cl"
   },
   {
+   "nombre": "Ministerio Público",
+   "descripcion": "Fiscalía y su organización",
+   "url": "https://www.fiscaliadechile.cl"
+  },
+  {
+   "nombre": "Defensoría Penal Pública",
+   "descripcion": "Defensa penal pública",
+   "url": "https://www.dpp.cl"
+  },
+  {
    "nombre": "Ministerio de Justicia y Derechos Humanos",
-   "descripcion": "Regulación de la profesión",
+   "descripcion": "Asistencia jurídica, notarios y conservadores",
    "url": "https://www.minjusticia.gob.cl"
   },
   {
    "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Normas vigentes sobre ejercicio profesional",
+   "descripcion": "Normas orgánicas vigentes",
    "url": "https://www.bcn.cl"
-  },
-  {
-   "nombre": "Defensoría Penal Pública",
-   "descripcion": "Deberes y reglas de actuación de la defensa penal; el Código de Ética del Colegio de Abogados se verifica en su portal oficial al desarrollar la clase",
-   "url": "https://www.dpp.cl"
-  },
-  {
-   "nombre": "Colegio de Abogados de Chile",
-   "descripcion": "Entidad gremial: punto de partida para la ética profesional (no es organismo público).",
-   "url": "https://www.colegioabogados.cl"
   }
  ]
 }

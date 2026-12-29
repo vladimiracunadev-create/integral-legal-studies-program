@@ -3,9 +3,9 @@
 
 # 🎖️ Defensa nacional y justicia militar
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -61,30 +61,30 @@ El programa **no** te habilita para integrar ninguna institución ni ejercer en 
 
 ## 🗺️ Tu ruta en el programa
 
-**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 07 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-07.md), [Módulo 08 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-08.md) y [Módulo 77 — Ética y deontología profesional](../curriculum/modulos/modulo-77.md). Hazlos primero; el resto se apoya en ellos.
+**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 78 — Ética y deontología profesional](../curriculum/modulos/modulo-78.md). Hazlos primero; el resto se apoya en ellos.
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 09 — Teoría de la Constitución y bases de la institucionalidad**](../curriculum/modulos/modulo-09.md) (clases 09-01 a 09-17). Es el marco constitucional: Estado de Derecho y juridicidad.
-   Clases clave: [09-10 · Estado de Derecho y principio de juridicidad](../curriculum/modulos/modulo-09.md), [09-03 · Supremacía constitucional y fuerza normativa](../curriculum/modulos/modulo-09.md), [09-07 · Bases de la institucionalidad](../curriculum/modulos/modulo-09.md)
-2. 📚 [**Módulo 10 — Derechos fundamentales y garantías constitucionales**](../curriculum/modulos/modulo-10.md) (clases 10-01 a 10-26). Incluye estados de excepción, debido proceso y libertad personal.
-   Clases clave: [10-22 · Estados de excepción constitucional](../curriculum/modulos/modulo-10.md), [10-07 · Libertad personal y seguridad individual](../curriculum/modulos/modulo-10.md), [10-08 · Debido proceso y garantías penales constitucionales](../curriculum/modulos/modulo-10.md)
-3. 📚 [**Módulo 11 — Justicia constitucional y Tribunal Constitucional**](../curriculum/modulos/modulo-11.md) (clases 11-01 a 11-14). Aporta el control de constitucionalidad y sus efectos.
-   Clases clave: [11-01 · Modelos de control de constitucionalidad](../curriculum/modulos/modulo-11.md), [11-05 · Inaplicabilidad por inconstitucionalidad](../curriculum/modulos/modulo-11.md), [11-10 · Efectos de las sentencias constitucionales](../curriculum/modulos/modulo-11.md)
-4. 📚 [**Módulo 30 — Ley penal y teoría del delito**](../curriculum/modulos/modulo-30.md) (clases 30-01 a 30-29). Es la base penal: legalidad, tipicidad y culpabilidad.
-   Clases clave: [30-03 · Principio de legalidad y sus garantías](../curriculum/modulos/modulo-30.md), [30-09 · Tipicidad: elementos objetivos y subjetivos del tipo](../curriculum/modulos/modulo-30.md), [30-17 · Culpabilidad e imputabilidad](../curriculum/modulos/modulo-30.md)
-5. 📚 [**Módulo 70 — Derecho penal internacional y derecho humanitario**](../curriculum/modulos/modulo-70.md) (clases 70-01 a 70-22). Cubre derecho penal internacional y derecho humanitario.
-   Clases clave: [70-02 · Estatuto de Roma y la Corte Penal Internacional](../curriculum/modulos/modulo-70.md), [70-05 · Responsabilidad penal individual y del superior](../curriculum/modulos/modulo-70.md), [70-09 · Convenios de Ginebra y protocolos adicionales](../curriculum/modulos/modulo-70.md), [70-10 · Principios del derecho internacional humanitario](../curriculum/modulos/modulo-70.md)
-6. 📚 [**Módulo 89 — Defensa nacional, derecho militar y justicia militar**](../curriculum/modulos/modulo-89.md) (clases 89-01 a 89-14). Es el módulo propio del rol: defensa, jurisdicción militar y control civil.
-   Clases clave: [89-02 · Subordinación al poder civil y control civil de la defensa](../curriculum/modulos/modulo-89.md), [89-04 · Jurisdicción militar: competencia y límites](../curriculum/modulos/modulo-89.md), [89-05 · Estándares interamericanos sobre justicia militar y civiles](../curriculum/modulos/modulo-89.md), [89-06 · Delitos militares y Código de Justicia Militar](../curriculum/modulos/modulo-89.md)
+1. 📚 [**Módulo 10 — Teoría de la Constitución y bases de la institucionalidad**](../curriculum/modulos/modulo-10.md) (clases 10-01 a 10-17). Es el marco constitucional: Estado de Derecho y juridicidad.
+   Clases clave: [10-10 · Estado de Derecho y principio de juridicidad](../curriculum/modulos/modulo-10.md), [10-03 · Supremacía constitucional y fuerza normativa](../curriculum/modulos/modulo-10.md), [10-07 · Bases de la institucionalidad](../curriculum/modulos/modulo-10.md)
+2. 📚 [**Módulo 11 — Derechos fundamentales y garantías constitucionales**](../curriculum/modulos/modulo-11.md) (clases 11-01 a 11-26). Incluye estados de excepción, debido proceso y libertad personal.
+   Clases clave: [11-22 · Estados de excepción constitucional](../curriculum/modulos/modulo-11.md), [11-07 · Libertad personal y seguridad individual](../curriculum/modulos/modulo-11.md), [11-08 · Debido proceso y garantías penales constitucionales](../curriculum/modulos/modulo-11.md)
+3. 📚 [**Módulo 12 — Justicia constitucional y Tribunal Constitucional**](../curriculum/modulos/modulo-12.md) (clases 12-01 a 12-14). Aporta el control de constitucionalidad y sus efectos.
+   Clases clave: [12-01 · Modelos de control de constitucionalidad](../curriculum/modulos/modulo-12.md), [12-05 · Inaplicabilidad por inconstitucionalidad](../curriculum/modulos/modulo-12.md), [12-10 · Efectos de las sentencias constitucionales](../curriculum/modulos/modulo-12.md)
+4. 📚 [**Módulo 31 — Ley penal y teoría del delito**](../curriculum/modulos/modulo-31.md) (clases 31-01 a 31-29). Es la base penal: legalidad, tipicidad y culpabilidad.
+   Clases clave: [31-03 · Principio de legalidad y sus garantías](../curriculum/modulos/modulo-31.md), [31-09 · Tipicidad: elementos objetivos y subjetivos del tipo](../curriculum/modulos/modulo-31.md), [31-17 · Culpabilidad e imputabilidad](../curriculum/modulos/modulo-31.md)
+5. 📚 [**Módulo 71 — Derecho penal internacional y derecho humanitario**](../curriculum/modulos/modulo-71.md) (clases 71-01 a 71-22). Cubre derecho penal internacional y derecho humanitario.
+   Clases clave: [71-02 · Estatuto de Roma y la Corte Penal Internacional](../curriculum/modulos/modulo-71.md), [71-05 · Responsabilidad penal individual y del superior](../curriculum/modulos/modulo-71.md), [71-09 · Convenios de Ginebra y protocolos adicionales](../curriculum/modulos/modulo-71.md), [71-10 · Principios del derecho internacional humanitario](../curriculum/modulos/modulo-71.md)
+6. 📚 [**Módulo 90 — Defensa nacional, derecho militar y justicia militar**](../curriculum/modulos/modulo-90.md) (clases 90-01 a 90-14). Es el módulo propio del rol: defensa, jurisdicción militar y control civil.
+   Clases clave: [90-02 · Subordinación al poder civil y control civil de la defensa](../curriculum/modulos/modulo-90.md), [90-04 · Jurisdicción militar: competencia y límites](../curriculum/modulos/modulo-90.md), [90-05 · Estándares interamericanos sobre justicia militar y civiles](../curriculum/modulos/modulo-90.md), [90-06 · Delitos militares y Código de Justicia Militar](../curriculum/modulos/modulo-90.md)
 
 ### Ampliación
 
-- [Módulo 12 — Orgánica del Estado: poderes, Congreso y proceso legislativo](../curriculum/modulos/modulo-12.md): orgánica del Estado: Ejecutivo y fiscalización.
-- [Módulo 66 — Derechos humanos: sistema universal](../curriculum/modulos/modulo-66.md): derechos humanos en el sistema universal.
-- [Módulo 67 — Derechos humanos: sistema interamericano](../curriculum/modulos/modulo-67.md): estándares interamericanos sobre justicia militar.
-- [Módulo 73 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-73.md): escritura jurídica para informes.
-- [Módulo 75 — Teoría y estrategia de la prueba](../curriculum/modulos/modulo-75.md): litigación y prueba en sede penal.
+- [Módulo 13 — Orgánica del Estado: poderes, Congreso y proceso legislativo](../curriculum/modulos/modulo-13.md): orgánica del Estado: Ejecutivo y fiscalización.
+- [Módulo 67 — Derechos humanos: sistema universal](../curriculum/modulos/modulo-67.md): derechos humanos en el sistema universal.
+- [Módulo 68 — Derechos humanos: sistema interamericano](../curriculum/modulos/modulo-68.md): estándares interamericanos sobre justicia militar.
+- [Módulo 74 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-74.md): escritura jurídica para informes.
+- [Módulo 76 — Teoría y estrategia de la prueba](../curriculum/modulos/modulo-76.md): litigación y prueba en sede penal.
 
 ### Práctica
 
@@ -116,17 +116,17 @@ El programa no habilita, no certifica ni reemplaza el título o la acreditación
 
 ## ❌ Mitos
 
-- **Mito: «La justicia militar juzga todo lo que haga un uniformado.»** Tiene competencia limitada; estudia el módulo 89.
+- **Mito: «La justicia militar juzga todo lo que haga un uniformado.»** Tiene competencia limitada; estudia el módulo 90.
 - **Mito: «Un estado de excepción suspende los derechos.»** Hay límites y controles; verifica en la norma vigente.
 - **Mito: «El derecho humanitario solo importa en guerras ajenas.»** Tiene reglas y aplicaciones propias que conviene conocer.
 - **Mito: «Obedecer una orden elimina toda responsabilidad.»** Hay estándares sobre responsabilidad individual y del superior.
 
 ## 🚀 Siguientes pasos
 
-1. Haz la base común: módulos 01, 07, 08 y 77.
-2. Estudia el módulo 89 y distingue jurisdicción militar y ordinaria.
-3. Lee el módulo 70 y resume los principios del derecho humanitario.
-4. Revisa el módulo 10 sobre estados de excepción.
+1. Haz la base común: módulos 01, 08, 09 y 78.
+2. Estudia el módulo 90 y distingue jurisdicción militar y ordinaria.
+3. Lee el módulo 71 y resume los principios del derecho humanitario.
+4. Revisa el módulo 11 sobre estados de excepción.
 5. Verifica una norma con el [Auditor de vigencia](../agents/auditor-de-vigencia.md).
 6. Entrega la evidencia y contrástala con la rúbrica.
 

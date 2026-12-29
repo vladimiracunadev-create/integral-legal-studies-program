@@ -1,95 +1,90 @@
 {
- "de_que_trata": "Este módulo explica las reglas sobre los recursos del mar y de los bosques. Parte por la Convención sobre el Derecho del Mar y sus zonas marítimas, y por el dominio y uso de los recursos hidrobiológicos. Presenta la autoridad pesquera y la Subsecretaría de Pesca y Acuicultura, y las formas de pesca: industrial, con cuotas y límites de captura, y artesanal, con áreas de manejo.\n\nSe estudian la acuicultura y las concesiones acuícolas, la fiscalización pesquera, las infracciones y los delitos, las concesiones marítimas y el borde costero, y los espacios costeros marinos de pueblos originarios. En la segunda parte se pasa a los bosques: el régimen forestal y el manejo del bosque nativo, y las áreas protegidas, la conservación y la biodiversidad marina. Cierra con la pesca ilegal y la cooperación internacional.\n\nEl módulo ordena una materia con muchos actores, desde pescadores artesanales hasta empresas salmoneras, comunidades y Estado. El objetivo es identificar quién tiene derecho a qué recurso, bajo qué título, con qué límites y ante qué autoridad se reclama. Se enseña con casos FICTICIOS y se remite a fuentes oficiales para cuotas, zonas y requisitos.",
- "por_que_aqui": "Este módulo sigue al de defensa nacional, porque la autoridad marítima y el control del borde costero tienen vínculos con él, y retoma el derecho del mar visto en derecho internacional público. También se conecta con el módulo de pueblos indígenas, por los espacios costeros marinos de pueblos originarios.\n\nDa por sabidos los conceptos de propiedad, bienes nacionales y concesión administrativa, y las nociones de derecho ambiental. No exige conocimientos de biología marina.\n\nHabilita el módulo de emergencias y catástrofes, por temas de cambio climático y gestión del riesgo en el litoral, y el de análisis económico del Derecho, por los incentivos que generan las cuotas y las concesiones. Es un buen ejemplo de cómo un recurso común se administra con reglas.",
- "antes_de_empezar": "Se necesita una idea de lo que es una concesión y de lo que son los bienes nacionales de uso público. Se explica cada término técnico, como cuota, área de manejo o concesión acuícola, con un ejemplo FICTICIO.\n\nHábitos propios: ante cada situación, pregunta primero qué recurso es, quién puede aprovecharlo y bajo qué título, y qué autoridad lo fiscaliza. Pregunta también si el área está protegida o es de uso de una comunidad.\n\nLas cuotas, vedas, zonas y requisitos se actualizan; se verifican en la fuente oficial al desarrollar la clase, con fecha de consulta. No se citan números de leyes.",
+ "de_que_trata": "Este módulo estudia cómo el Derecho organiza la fuerza armada del Estado y la controla. Parte por la defensa nacional y las Fuerzas Armadas en la Constitución, y por una idea central: la subordinación al poder civil y el control civil de la defensa. Sigue con los estados de excepción constitucional y el empleo de las Fuerzas Armadas en ellos.\n\nSe estudia la jurisdicción militar, su competencia y sus límites, los estándares interamericanos sobre justicia militar y civiles, los delitos militares y el Código de Justicia Militar. Aparece el derecho de los conflictos armados aplicado a las fuerzas chilenas, la carrera militar, la disciplina y el régimen sancionatorio interno, y los derechos fundamentales del personal uniformado. Una clase trata la seguridad pública, el orden público y el uso de la fuerza, y la última, las audiencias y diligencias ante la justicia militar y la Corte Marcial.\n\nQuien termina el módulo entiende que el poder de las armas se ejerce con reglas, quién controla a quién, cuándo puede intervenir la justicia militar y cuándo no, y qué derechos conservan las personas que integran las Fuerzas Armadas. Todo se trata con rigor, sin casos reales y con verificación de fuente oficial.",
+ "por_que_aqui": "Este módulo sigue al de organizaciones sin fines de lucro dentro del bloque de materias especiales y se apoya en los de derecho internacional público y penal internacional, que dieron el derecho humanitario y los estándares sobre justicia militar. También usa el derecho constitucional sobre estados de excepción y el derecho administrativo sobre organización del Estado.\n\nDa por sabidos el principio de legalidad, el debido proceso y la separación de poderes. No exige conocimientos militares.\n\nHabilita el módulo de emergencias y catástrofes, donde las Fuerzas Armadas intervienen en estados de excepción, y el de pesca y recursos del mar, por el papel de la autoridad marítima. Se estudia aquí por su carácter especial: es un régimen jurídico propio, con tribunales propios, que conviene entender frente al sistema común.",
+ "antes_de_empezar": "Conviene recordar los conceptos de derechos fundamentales y de estado de excepción. No se necesita experiencia militar. Se estudian reglas, no tácticas, y se evita cualquier descripción operativa.\n\nHábitos propios: distinguir siempre entre defensa nacional, seguridad pública y orden público, porque cada una tiene autoridades y reglas distintas; y comprobar quién tiene competencia para cada decisión. Los casos son FICTICIOS y sin referencias a personas reales.\n\nLos textos y límites de la jurisdicción militar y de los estados de excepción cambian por reformas; se verifican en la fuente oficial al desarrollar la clase. No se citan números de normas ni sentencias de memoria.",
  "conceptos_clave": [
   {
-   "titulo": "Zonas marítimas",
-   "texto": "Son franjas del mar con derechos distintos para el Estado costero. Cuanto más lejos de la costa, menos amplios son sus poderes."
+   "titulo": "Control civil",
+   "texto": "Las Fuerzas Armadas obedecen a la autoridad civil elegida. Es como un tren que sigue las vías que otros trazan: tiene fuerza, pero no decide el rumbo."
   },
   {
-   "titulo": "Cuota de captura",
-   "texto": "Es el límite de pesca permitido para cuidar el recurso. Ejemplo FICTICIO: se fija un máximo anual para una especie y se reparte entre quienes la pescan."
+   "titulo": "Estado de excepción",
+   "texto": "Es un régimen temporal que permite limitar ciertos derechos ante situaciones graves, con requisitos, controles y límites."
   },
   {
-   "titulo": "Área de manejo",
-   "texto": "Es un sector en que organizaciones de pescadores artesanales administran un recurso con un plan de manejo."
+   "titulo": "Jurisdicción militar",
+   "texto": "Son los tribunales que juzgan delitos militares. Sus límites respecto a civiles y a violaciones de derechos humanos son un tema central."
   },
   {
-   "titulo": "Concesión acuícola",
-   "texto": "Es un título para usar un sector del mar o de aguas para cultivo, con obligaciones ambientales y sanitarias."
+   "titulo": "Uso de la fuerza",
+   "texto": "Es el empleo de medios coercitivos con reglas de necesidad, proporcionalidad y legalidad. Se aplica distinto en seguridad pública y en conflicto armado."
   },
   {
-   "titulo": "Pesca ilegal",
-   "texto": "Es pescar sin autorización, fuera de cuota o en zonas vedadas. Requiere cooperación internacional porque cruza fronteras."
+   "titulo": "Derechos del personal uniformado",
+   "texto": "Quienes integran las Fuerzas Armadas conservan derechos fundamentales, con las restricciones que la disciplina justifica."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que el mar es de libre uso para pescar.",
-   "correccion": "Hay títulos, cuotas, vedas y autoridades que regulan la actividad."
+   "error": "Pensar que la justicia militar puede juzgar cualquier delito de un militar.",
+   "correccion": "Sus límites están fijados por la ley y por estándares internacionales."
   },
   {
-   "error": "Confundir pesca artesanal con industrial.",
-   "correccion": "Tienen regímenes, límites y derechos distintos."
+   "error": "Confundir defensa nacional con seguridad pública.",
+   "correccion": "Son funciones distintas, con autoridades y reglas propias."
   },
   {
-   "error": "Pensar que una concesión da propiedad del mar.",
-   "correccion": "Es un título de uso, no de propiedad, sujeto a obligaciones y a caducidad; su plazo y condiciones se verifican en la fuente oficial al desarrollar la clase."
+   "error": "Creer que en estado de excepción todo está permitido.",
+   "correccion": "Hay límites, controles y derechos que no se suspenden."
   },
   {
-   "error": "Ignorar los derechos de comunidades en el borde costero.",
-   "correccion": "Existen espacios costeros marinos de pueblos originarios con régimen propio."
+   "error": "Suponer que el personal uniformado no tiene derechos.",
+   "correccion": "Tiene derechos con restricciones justificadas."
   },
   {
-   "error": "Pasar por alto la protección de bosque nativo.",
-   "correccion": "El manejo forestal requiere planes y autorizaciones."
+   "error": "Aplicar el derecho humanitario a cualquier situación de violencia.",
+   "correccion": "Se aplica a conflictos armados; otras situaciones se rigen por derechos humanos y seguridad pública."
   },
   {
-   "error": "Usar cuotas o zonas antiguas.",
-   "correccion": "Se consultan las vigentes en la fuente oficial."
+   "error": "Citar normas militares sin verificar vigencia.",
+   "correccion": "Se consulta la fuente oficial y se anota la fecha."
   }
  ],
  "al_terminar": [
-  "explicarás las zonas marítimas y el dominio de los recursos",
-  "distinguirás pesca industrial y artesanal",
-  "describirás el régimen de cuotas y áreas de manejo",
-  "explicarás cómo se obtiene y regula una concesión acuícola",
-  "reconocerás infracciones y delitos pesqueros",
-  "explicarás el manejo forestal y la protección del bosque nativo",
-  "identificarás las áreas protegidas y la cooperación contra la pesca ilegal"
+  "explicarás el papel de las Fuerzas Armadas en la Constitución",
+  "describirás el control civil de la defensa",
+  "distinguirás los estados de excepción y sus límites",
+  "delimitarás la competencia de la justicia militar",
+  "aplicarás estándares interamericanos sobre justicia militar",
+  "explicarás el régimen disciplinario y los derechos del personal uniformado",
+  "distinguirás seguridad pública, orden público y uso de la fuerza"
  ],
- "como_estudiar": "Haz el módulo en dos partes: mar y bosque. En el mar, dibuja un mapa de zonas y asigna a cada una quién puede qué. En el bosque, arma un cuadro con tipos de intervención y sus requisitos.\n\nUsa casos FICTICIOS de fiscalización: una embarcación fuera de cuota, un cultivo sin autorización. En el laboratorio adversarial verifica en la fuente oficial cualquier cuota o zona que una IA cite. La evaluación aplicada pide resolver un conflicto entre una concesión acuícola y una comunidad costera. Al final lista las reglas que debes revisar por vigencia.",
+ "como_estudiar": "Estudia primero el marco constitucional, luego los estados de excepción, después la justicia militar y por último el régimen del personal y el uso de la fuerza. Dibuja un esquema que muestre quién da órdenes a quién y quién controla a quién.\n\nResuelve casos FICTICIOS de competencia: ¿conoce la justicia militar o la ordinaria? En el laboratorio adversarial revisa una respuesta de IA sobre estándares interamericanos y verifica el caso en la fuente. La evaluación aplicada pide decidir la competencia y fundamentarla. Cierra con la lista de normas y casos a verificar.",
  "fuentes": [
   {
-   "nombre": "Subsecretaría de Pesca y Acuicultura",
-   "descripcion": "Regulación de pesca y acuicultura",
-   "url": "https://www.subpesca.cl"
-  },
-  {
-   "nombre": "Servicio Nacional de Pesca y Acuicultura",
-   "descripcion": "Fiscalización y sanidad",
-   "url": "https://www.sernapesca.cl"
-  },
-  {
-   "nombre": "Servicio de Evaluación Ambiental",
-   "descripcion": "Evaluación de proyectos con efecto ambiental",
-   "url": "https://www.sea.gob.cl"
-  },
-  {
    "nombre": "Ministerio de Defensa Nacional",
-   "descripcion": "Autoridad marítima y borde costero",
+   "descripcion": "Organización de la defensa",
    "url": "https://www.defensa.cl"
   },
   {
    "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Texto vigente de normas pesqueras y forestales; la autoridad forestal y sus fuentes se verifican en su portal oficial al desarrollar las clases forestales",
+   "descripcion": "Texto vigente de normas militares y constitucionales",
    "url": "https://www.bcn.cl"
   },
   {
-   "nombre": "Conaf",
-   "descripcion": "Recursos forestales: punto de partida para el componente forestal del módulo.",
-   "url": "https://www.conaf.cl"
+   "nombre": "Corte Interamericana de Derechos Humanos",
+   "descripcion": "Estándares sobre justicia militar",
+   "url": "https://www.corteidh.or.cr"
+  },
+  {
+   "nombre": "Poder Judicial",
+   "descripcion": "Competencia y funcionamiento de tribunales",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Instituto Nacional de Derechos Humanos",
+   "descripcion": "Derechos y uso de la fuerza",
+   "url": "https://www.indh.cl"
   }
  ]
 }

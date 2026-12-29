@@ -3,9 +3,9 @@
 
 # 📖 Diccionario · letra Q
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -27,56 +27,56 @@
 Conducta que deshace o contraviene lo ejecutado en cumplimiento de un fallo.
 
 - **En simple:** Hacer lo contrario de lo ordenado o ya cumplido.
-- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
 
 ### querella
 
 Acto procesal por el cual el ofendido u otra persona habilitada ejerce la acción penal, solicitando investigar y sancionar un delito e incorporándose al proceso como querellante, con derecho a intervenir y recurrir.
 
 - **En simple:** Es presentar un escrito ante el tribunal para acusar a alguien de un delito y actuar como parte en el proceso.
-- **Módulos:** [33](../../curriculum/modulos/modulo-33.md), [35](../../curriculum/modulos/modulo-35.md)
+- **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [36](../../curriculum/modulos/modulo-36.md)
 
 ### querella de amparo
 
 Acción posesoria destinada a proteger al poseedor frente a perturbaciones o embarazos de su posesión.
 
 - **En simple:** Es la acción para frenar que molesten a alguien en su posesión.
-- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
 ### querella de restablecimiento
 
 Acción posesoria especial para restablecer la posesión perdida por violencia.
 
 - **En simple:** Es la acción para recuperar la posesión perdida por actos violentos.
-- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
 ### querella de restitución
 
 Acción posesoria que busca recuperar la posesión de un inmueble de la que fue despojado el poseedor.
 
 - **En simple:** Es la acción para recuperar la posesión que fue arrebatada.
-- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
 
 ### querella por delito tributario
 
 Acción penal que, en delitos tributarios, normalmente se inicia previa decisión de la administración tributaria. Sus condiciones se rigen por el Código Tributario.
 
 - **En simple:** Acción penal que el Fisco presenta contra quien cometió un delito de impuestos.
-- **Módulos:** [51](../../curriculum/modulos/modulo-51.md), [52](../../curriculum/modulos/modulo-52.md)
+- **Módulos:** [52](../../curriculum/modulos/modulo-52.md), [53](../../curriculum/modulos/modulo-53.md)
 
 ### querellante particular
 
 Víctima o persona facultada que ejerce la acción penal mediante querella y participa del proceso como interviniente, con facultades propias frente al fiscal.
 
 - **En simple:** Es la víctima que decide participar activamente en el juicio, con sus propios abogados.
-- **Módulos:** [35](../../curriculum/modulos/modulo-35.md)
+- **Módulos:** [36](../../curriculum/modulos/modulo-36.md)
 
 ### quiebra
 
 Estado de insolvencia sometido a procedimiento concursal para liquidar bienes y pagar a los acreedores.
 
 - **En simple:** Situación de una empresa que no puede pagar sus deudas y entra a un procedimiento concursal.
-- **Módulos:** [41](../../curriculum/modulos/modulo-41.md)
+- **Módulos:** [42](../../curriculum/modulos/modulo-42.md)
 
 ### quina
 
@@ -84,21 +84,21 @@ Nómina de cinco candidatos que un órgano propone a otro para que designe a uno
 
 - **En simple:** Lista de cinco nombres de la que se elige a una persona para un cargo.
 - **No confundir con:** Terna, que contiene tres nombres.
-- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
 
 ### quórum
 
 Número mínimo de miembros presentes o votos requeridos para que una reunión o acuerdo sea válido.
 
 - **En simple:** Número mínimo de asistentes para decidir.
-- **Módulos:** [88](../../curriculum/modulos/modulo-88.md)
+- **Módulos:** [89](../../curriculum/modulos/modulo-89.md)
 
 ### quórum calificado
 
 Mayoría reforzada de parlamentarios en ejercicio exigida por la Constitución para aprobar determinadas materias. Su cifra exacta depende de la norma vigente y se verifica en el texto constitucional.
 
 - **En simple:** Mayoría especial que exige más votos que la simple para aprobar ciertas leyes.
-- **Módulos:** [09](../../curriculum/modulos/modulo-09.md), [12](../../curriculum/modulos/modulo-12.md)
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [13](../../curriculum/modulos/modulo-13.md)
 
 ### quórum para sesionar
 
@@ -106,7 +106,7 @@ Asistencia mínima que la norma exige para que un órgano colegiado pueda consti
 
 - **En simple:** Número mínimo de miembros presentes para que una reunión pueda abrirse y acordar.
 - **No confundir con:** Quórum de aprobación: son los votos favorables necesarios para acordar.
-- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+- **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
 
 <!-- pie:inicio -->
 ---

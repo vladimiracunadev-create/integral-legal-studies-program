@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 90 · Pesca, acuicultura, recursos forestales y del mar
+# Módulo 90 · Defensa nacional, derecho militar y justicia militar
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,140 +16,137 @@
 
 ![Módulo 90](../../assets/modulos/modulo-90.svg)
 
-**Bloque I · Materias especiales y transversales** · 15 clases (12 de contenido y 3 de cierre) · Clases 90-01–90-15 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 14 clases (11 de contenido y 3 de cierre) · Clases 90-01–90-14 · Jurisdicción principal: Chile
 
 [← Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 91 →](modulo-91.md)
 
 ## 🎯 Objetivo
 
-dominar el régimen jurídico de los recursos hidrobiológicos, forestales y del espacio marítimo.
+comprender el marco jurídico de la defensa, la jurisdicción militar y sus límites constitucionales y convencionales.
 
 ## 📖 De qué trata
 
-Este módulo recorre el Derecho del mar, la pesca y los recursos naturales ligados al agua y al bosque. Explica las zonas marítimas, el régimen de recursos hidrobiológicos, la pesca industrial y artesanal, la acuicultura, las concesiones, la fiscalización, los espacios costeros de pueblos originarios y el régimen forestal. Termina con las áreas protegidas y la pesca ilegal. Sirve para comprender los derechos y deberes de pescadores, empresas y comunidades.
+Este módulo trata de la defensa nacional y del Derecho militar. Presenta el papel de las Fuerzas Armadas en la Constitución, la subordinación al poder civil, los estados de excepción y la justicia militar, con los estándares internacionales sobre su competencia. Revisa los delitos militares, el derecho de los conflictos armados, la disciplina, los derechos del personal uniformado y el uso de la fuerza. Sirve para entender un ámbito con reglas propias y límites claros.
 
-Este módulo explica las reglas sobre los recursos del mar y de los bosques. Parte por la Convención sobre el Derecho del Mar y sus zonas marítimas, y por el dominio y uso de los recursos hidrobiológicos. Presenta la autoridad pesquera y la Subsecretaría de Pesca y Acuicultura, y las formas de pesca: industrial, con cuotas y límites de captura, y artesanal, con áreas de manejo.
+Este módulo estudia cómo el Derecho organiza la fuerza armada del Estado y la controla. Parte por la defensa nacional y las Fuerzas Armadas en la Constitución, y por una idea central: la subordinación al poder civil y el control civil de la defensa. Sigue con los estados de excepción constitucional y el empleo de las Fuerzas Armadas en ellos.
 
-Se estudian la acuicultura y las concesiones acuícolas, la fiscalización pesquera, las infracciones y los delitos, las concesiones marítimas y el borde costero, y los espacios costeros marinos de pueblos originarios. En la segunda parte se pasa a los bosques: el régimen forestal y el manejo del bosque nativo, y las áreas protegidas, la conservación y la biodiversidad marina. Cierra con la pesca ilegal y la cooperación internacional.
+Se estudia la jurisdicción militar, su competencia y sus límites, los estándares interamericanos sobre justicia militar y civiles, los delitos militares y el Código de Justicia Militar. Aparece el derecho de los conflictos armados aplicado a las fuerzas chilenas, la carrera militar, la disciplina y el régimen sancionatorio interno, y los derechos fundamentales del personal uniformado. Una clase trata la seguridad pública, el orden público y el uso de la fuerza, y la última, las audiencias y diligencias ante la justicia militar y la Corte Marcial.
 
-El módulo ordena una materia con muchos actores, desde pescadores artesanales hasta empresas salmoneras, comunidades y Estado. El objetivo es identificar quién tiene derecho a qué recurso, bajo qué título, con qué límites y ante qué autoridad se reclama. Se enseña con casos FICTICIOS y se remite a fuentes oficiales para cuotas, zonas y requisitos.
+Quien termina el módulo entiende que el poder de las armas se ejerce con reglas, quién controla a quién, cuándo puede intervenir la justicia militar y cuándo no, y qué derechos conservan las personas que integran las Fuerzas Armadas. Todo se trata con rigor, sin casos reales y con verificación de fuente oficial.
 
 ![Recorrido de las clases del módulo 90](../../assets/modulos/modulo-90-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo sigue al de defensa nacional, porque la autoridad marítima y el control del borde costero tienen vínculos con él, y retoma el derecho del mar visto en derecho internacional público. También se conecta con el módulo de pueblos indígenas, por los espacios costeros marinos de pueblos originarios.
+Este módulo sigue al de organizaciones sin fines de lucro dentro del bloque de materias especiales y se apoya en los de derecho internacional público y penal internacional, que dieron el derecho humanitario y los estándares sobre justicia militar. También usa el derecho constitucional sobre estados de excepción y el derecho administrativo sobre organización del Estado.
 
-Da por sabidos los conceptos de propiedad, bienes nacionales y concesión administrativa, y las nociones de derecho ambiental. No exige conocimientos de biología marina.
+Da por sabidos el principio de legalidad, el debido proceso y la separación de poderes. No exige conocimientos militares.
 
-Habilita el módulo de emergencias y catástrofes, por temas de cambio climático y gestión del riesgo en el litoral, y el de análisis económico del Derecho, por los incentivos que generan las cuotas y las concesiones. Es un buen ejemplo de cómo un recurso común se administra con reglas.
+Habilita el módulo de emergencias y catástrofes, donde las Fuerzas Armadas intervienen en estados de excepción, y el de pesca y recursos del mar, por el papel de la autoridad marítima. Se estudia aquí por su carácter especial: es un régimen jurídico propio, con tribunales propios, que conviene entender frente al sistema común.
 
 ## 🧰 Antes de empezar
 
-Se necesita una idea de lo que es una concesión y de lo que son los bienes nacionales de uso público. Se explica cada término técnico, como cuota, área de manejo o concesión acuícola, con un ejemplo FICTICIO.
+Conviene recordar los conceptos de derechos fundamentales y de estado de excepción. No se necesita experiencia militar. Se estudian reglas, no tácticas, y se evita cualquier descripción operativa.
 
-Hábitos propios: ante cada situación, pregunta primero qué recurso es, quién puede aprovecharlo y bajo qué título, y qué autoridad lo fiscaliza. Pregunta también si el área está protegida o es de uso de una comunidad.
+Hábitos propios: distinguir siempre entre defensa nacional, seguridad pública y orden público, porque cada una tiene autoridades y reglas distintas; y comprobar quién tiene competencia para cada decisión. Los casos son FICTICIOS y sin referencias a personas reales.
 
-Las cuotas, vedas, zonas y requisitos se actualizan; se verifican en la fuente oficial al desarrollar la clase, con fecha de consulta. No se citan números de leyes.
+Los textos y límites de la jurisdicción militar y de los estados de excepción cambian por reformas; se verifican en la fuente oficial al desarrollar la clase. No se citan números de normas ni sentencias de memoria.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-90-01"></a>
-- **90-01 · Convención sobre el Derecho del Mar y zonas marítimas** — Explica cómo se divide el mar en zonas y qué derechos tiene el Estado en cada una. Sirve para ubicar la competencia sobre un hecho en el océano.  
-  <sub>[← 89-14](modulo-89.md#clase-89-14) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [90-02 →](#clase-90-02)</sub>
+- **90-01 · Defensa nacional y Fuerzas Armadas en la Constitución** — Explica qué dice la Constitución sobre la defensa y las Fuerzas Armadas. Sirve para ubicar sus funciones y límites.  
+  <sub>[← 89-13](modulo-89.md#clase-89-13) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [90-02 →](#clase-90-02)</sub>
 <a id="clase-90-02"></a>
-- **90-02 · Dominio y uso de los recursos hidrobiológicos** — Presenta quién es dueño de los recursos del mar y cómo se autoriza su uso. Se verifican las reglas en la fuente oficial.  
+- **90-02 · Subordinación al poder civil y control civil de la defensa** — Presenta cómo la autoridad civil conduce la defensa y por qué esto importa para la democracia. Sirve para comprender los controles.  
   <sub>[← 90-01](#clase-90-01) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [90-03 →](#clase-90-03)</sub>
 <a id="clase-90-03"></a>
-- **90-03 · Autoridad pesquera y Subsecretaría de Pesca y Acuicultura** — Describe las funciones de la autoridad pesquera y cómo se coordina con otros servicios. Sirve para saber ante quién tramitar.  
+- **90-03 · Estados de excepción constitucional y empleo de las Fuerzas Armadas** — Explica cuándo y cómo se declaran estos estados y qué pueden hacer las fuerzas durante ellos. Los requisitos se verifican en la fuente oficial.  
   <sub>[← 90-02](#clase-90-02) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [90-04 →](#clase-90-04)</sub>
 <a id="clase-90-04"></a>
-- **90-04 · Pesca industrial, cuotas y límites de captura** — Explica cómo se reparten las capturas y qué controles existen. Los valores vigentes se verifican en la fuente oficial.  
+- **90-04 · Jurisdicción militar: competencia y límites** — Describe qué asuntos conoce la justicia militar y cuáles quedan fuera. Sirve para identificar qué tribunal corresponde.  
   <sub>[← 90-03](#clase-90-03) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [90-05 →](#clase-90-05)</sub>
 <a id="clase-90-05"></a>
-- **90-05 · Pesca artesanal y áreas de manejo** — Presenta el régimen de la pesca artesanal y de las áreas donde las organizaciones manejan recursos. Sirve para analizar casos de caletas FICTICIAS con las fuentes oficiales.  
+- **90-05 · Estándares interamericanos sobre justicia militar y civiles** — Presenta lo que los tribunales internacionales han dicho sobre juzgar a civiles en la justicia militar. Se citan solo fuentes oficiales.  
   <sub>[← 90-04](#clase-90-04) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [90-06 →](#clase-90-06)</sub>
 <a id="clase-90-06"></a>
-- **90-06 · Acuicultura y concesiones acuícolas** — Explica qué es una concesión acuícola, cómo se solicita y qué obligaciones implica. Los requisitos se verifican en la fuente oficial.  
+- **90-06 · Delitos militares y Código de Justicia Militar** — Explica qué conductas se consideran delitos militares y cómo se diferencian de los comunes. Se estudia sin referirse a casos reales.  
   <sub>[← 90-05](#clase-90-05) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [90-07 →](#clase-90-07)</sub>
 <a id="clase-90-07"></a>
-- **90-07 · Fiscalización pesquera, infracciones y delitos** — Distingue infracciones administrativas de delitos y presenta el rol de los fiscalizadores. Sirve para analizar defensas y denuncias en casos FICTICIOS.  
+- **90-07 · Derecho de los conflictos armados aplicado a las fuerzas chilenas** — Presenta las reglas del derecho internacional humanitario y cómo obligan a las fuerzas chilenas. Sirve para entender los límites en un conflicto.  
   <sub>[← 90-06](#clase-90-06) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [90-08 →](#clase-90-08)</sub>
 <a id="clase-90-08"></a>
-- **90-08 · Concesiones marítimas y borde costero** — Explica cómo se autoriza el uso de la costa y el mar territorial y por qué hay conflictos de uso. Se ve un ejemplo FICTICIO.  
+- **90-08 · Carrera militar, disciplina y régimen sancionatorio interno** — Describe cómo se organiza la carrera militar y qué sanciones internas existen. Sirve para entender la disciplina y los recursos del personal.  
   <sub>[← 90-07](#clase-90-07) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [90-09 →](#clase-90-09)</sub>
 <a id="clase-90-09"></a>
-- **90-09 · Espacios costeros marinos de pueblos originarios** — Describe el régimen que protege el uso tradicional del mar por comunidades indígenas. Se verifican los detalles en la fuente oficial.  
+- **90-09 · Derechos fundamentales del personal uniformado** — Explica qué derechos conserva quien viste uniforme y cuáles se restringen. Sirve para evaluar reclamos y defensas.  
   <sub>[← 90-08](#clase-90-08) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [90-10 →](#clase-90-10)</sub>
 <a id="clase-90-10"></a>
-- **90-10 · Régimen forestal y manejo de bosque nativo** — Presenta el régimen del bosque nativo y cómo se autoriza su manejo. Sirve para entender los deberes de propietarios y empresas.  
+- **90-10 · Seguridad pública, orden público y uso de la fuerza** — Distingue la defensa nacional de la seguridad pública y explica los principios de necesidad y proporcionalidad. Se analiza con ejemplos FICTICIOS.  
   <sub>[← 90-09](#clase-90-09) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [90-11 →](#clase-90-11)</sub>
 <a id="clase-90-11"></a>
-- **90-11 · Áreas protegidas, conservación y biodiversidad marina** — Explica cómo se protegen áreas naturales y especies marinas y qué instrumentos se usan. Se verifica el estado de cada figura en la fuente oficial.  
+- **90-11 · Audiencias y diligencias ante la justicia militar y la Corte Marcial** — Explica cómo se desarrollan las audiencias en la justicia militar y ante la Corte Marcial. Se practica con un caso FICTICIO.  
   <sub>[← 90-10](#clase-90-10) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [90-12 →](#clase-90-12)</sub>
 <a id="clase-90-12"></a>
-- **90-12 · Pesca ilegal y cooperación internacional** — Describe la pesca ilegal y cómo cooperan los países para enfrentarla. Sirve para ver cómo el Derecho interno y el internacional se conectan.  
+- **90-12 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 90-11](#clase-90-11) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [90-13 →](#clase-90-13)</sub>
 <a id="clase-90-13"></a>
-- **90-13 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **90-13 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 90-12](#clase-90-12) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [90-14 →](#clase-90-14)</sub>
 <a id="clase-90-14"></a>
-- **90-14 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 90-13](#clase-90-13) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [90-15 →](#clase-90-15)</sub>
-<a id="clase-90-15"></a>
-- **90-15 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 90-14](#clase-90-14) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [91-01 →](modulo-91.md#clase-91-01)</sub>
+- **90-14 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 90-13](#clase-90-13) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [91-01 →](modulo-91.md#clase-91-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Zonas marítimas
+### Control civil
 
-Son franjas del mar con derechos distintos para el Estado costero. Cuanto más lejos de la costa, menos amplios son sus poderes.
+Las Fuerzas Armadas obedecen a la autoridad civil elegida. Es como un tren que sigue las vías que otros trazan: tiene fuerza, pero no decide el rumbo.
 
-### Cuota de captura
+### Estado de excepción
 
-Es el límite de pesca permitido para cuidar el recurso. Ejemplo FICTICIO: se fija un máximo anual para una especie y se reparte entre quienes la pescan.
+Es un régimen temporal que permite limitar ciertos derechos ante situaciones graves, con requisitos, controles y límites.
 
-### Área de manejo
+### Jurisdicción militar
 
-Es un sector en que organizaciones de pescadores artesanales administran un recurso con un plan de manejo.
+Son los tribunales que juzgan delitos militares. Sus límites respecto a civiles y a violaciones de derechos humanos son un tema central.
 
-### Concesión acuícola
+### Uso de la fuerza
 
-Es un título para usar un sector del mar o de aguas para cultivo, con obligaciones ambientales y sanitarias.
+Es el empleo de medios coercitivos con reglas de necesidad, proporcionalidad y legalidad. Se aplica distinto en seguridad pública y en conflicto armado.
 
-### Pesca ilegal
+### Derechos del personal uniformado
 
-Es pescar sin autorización, fuera de cuota o en zonas vedadas. Requiere cooperación internacional porque cruza fronteras.
+Quienes integran las Fuerzas Armadas conservan derechos fundamentales, con las restricciones que la disciplina justifica.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que el mar es de libre uso para pescar. | Hay títulos, cuotas, vedas y autoridades que regulan la actividad. |
-| Confundir pesca artesanal con industrial. | Tienen regímenes, límites y derechos distintos. |
-| Pensar que una concesión da propiedad del mar. | Es un título de uso, no de propiedad, sujeto a obligaciones y a caducidad; su plazo y condiciones se verifican en la fuente oficial al desarrollar la clase. |
-| Ignorar los derechos de comunidades en el borde costero. | Existen espacios costeros marinos de pueblos originarios con régimen propio. |
-| Pasar por alto la protección de bosque nativo. | El manejo forestal requiere planes y autorizaciones. |
-| Usar cuotas o zonas antiguas. | Se consultan las vigentes en la fuente oficial. |
+| Pensar que la justicia militar puede juzgar cualquier delito de un militar. | Sus límites están fijados por la ley y por estándares internacionales. |
+| Confundir defensa nacional con seguridad pública. | Son funciones distintas, con autoridades y reglas propias. |
+| Creer que en estado de excepción todo está permitido. | Hay límites, controles y derechos que no se suspenden. |
+| Suponer que el personal uniformado no tiene derechos. | Tiene derechos con restricciones justificadas. |
+| Aplicar el derecho humanitario a cualquier situación de violencia. | Se aplica a conflictos armados; otras situaciones se rigen por derechos humanos y seguridad pública. |
+| Citar normas militares sin verificar vigencia. | Se consulta la fuente oficial y se anota la fecha. |
 
 ## ✅ Al terminar podrás
 
-- explicarás las zonas marítimas y el dominio de los recursos
-- distinguirás pesca industrial y artesanal
-- describirás el régimen de cuotas y áreas de manejo
-- explicarás cómo se obtiene y regula una concesión acuícola
-- reconocerás infracciones y delitos pesqueros
-- explicarás el manejo forestal y la protección del bosque nativo
-- identificarás las áreas protegidas y la cooperación contra la pesca ilegal
+- explicarás el papel de las Fuerzas Armadas en la Constitución
+- describirás el control civil de la defensa
+- distinguirás los estados de excepción y sus límites
+- delimitarás la competencia de la justicia militar
+- aplicarás estándares interamericanos sobre justicia militar
+- explicarás el régimen disciplinario y los derechos del personal uniformado
+- distinguirás seguridad pública, orden público y uso de la fuerza
 
 ## 📚 Cómo estudiar el módulo
 
-Haz el módulo en dos partes: mar y bosque. En el mar, dibuja un mapa de zonas y asigna a cada una quién puede qué. En el bosque, arma un cuadro con tipos de intervención y sus requisitos.
+Estudia primero el marco constitucional, luego los estados de excepción, después la justicia militar y por último el régimen del personal y el uso de la fuerza. Dibuja un esquema que muestre quién da órdenes a quién y quién controla a quién.
 
-Usa casos FICTICIOS de fiscalización: una embarcación fuera de cuota, un cultivo sin autorización. En el laboratorio adversarial verifica en la fuente oficial cualquier cuota o zona que una IA cite. La evaluación aplicada pide resolver un conflicto entre una concesión acuícola y una comunidad costera. Al final lista las reglas que debes revisar por vigencia.
+Resuelve casos FICTICIOS de competencia: ¿conoce la justicia militar o la ordinaria? En el laboratorio adversarial revisa una respuesta de IA sobre estándares interamericanos y verifica el caso en la fuente. La evaluación aplicada pide decidir la competencia y fundamentarla. Cierra con la lista de normas y casos a verificar.
 
 ## 🏛️ Fuentes del módulo
 
@@ -157,12 +154,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Subsecretaría de Pesca y Acuicultura](https://www.subpesca.cl) | Regulación de pesca y acuicultura |
-| [Servicio Nacional de Pesca y Acuicultura](https://www.sernapesca.cl) | Fiscalización y sanidad |
-| [Servicio de Evaluación Ambiental](https://www.sea.gob.cl) | Evaluación de proyectos con efecto ambiental |
-| [Ministerio de Defensa Nacional](https://www.defensa.cl) | Autoridad marítima y borde costero |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de normas pesqueras y forestales; la autoridad forestal y sus fuentes se verifican en su portal oficial al desarrollar las clases forestales |
-| [Conaf](https://www.conaf.cl) | Recursos forestales: punto de partida para el componente forestal del módulo. |
+| [Ministerio de Defensa Nacional](https://www.defensa.cl) | Organización de la defensa |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de normas militares y constitucionales |
+| [Corte Interamericana de Derechos Humanos](https://www.corteidh.or.cr) | Estándares sobre justicia militar |
+| [Poder Judicial](https://www.pjud.cl) | Competencia y funcionamiento de tribunales |
+| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Derechos y uso de la fuerza |
 
 ## 🔗 Dónde encaja
 
@@ -170,10 +166,9 @@ Este módulo pertenece al [bloque I](../bloques/I/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 09 · Teoría de la Constitución y bases de la institucionalidad](modulo-09.md)
-- [Módulo 12 · Orgánica del Estado: poderes, Congreso y proceso legislativo](modulo-12.md)
-- [Módulo 57 · Derecho ambiental](modulo-57.md)
-- [Módulo 58 · Aguas, minería y energía](modulo-58.md)
+- [Módulo 10 · Teoría de la Constitución y bases de la institucionalidad](modulo-10.md)
+- [Módulo 11 · Derechos fundamentales y garantías constitucionales](modulo-11.md)
+- [Módulo 71 · Derecho penal internacional y derecho humanitario](modulo-71.md)
 
 ## 📚 Clases
 
@@ -181,75 +176,71 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 90-01 | Convención sobre el Derecho del Mar y zonas marítimas | contenido | planificada |
-| 90-02 | Dominio y uso de los recursos hidrobiológicos | contenido | planificada |
-| 90-03 | Autoridad pesquera y Subsecretaría de Pesca y Acuicultura | contenido | planificada |
-| 90-04 | Pesca industrial, cuotas y límites de captura | contenido | planificada |
-| 90-05 | Pesca artesanal y áreas de manejo | contenido | planificada |
-| 90-06 | Acuicultura y concesiones acuícolas | contenido | planificada |
-| 90-07 | Fiscalización pesquera, infracciones y delitos | contenido | planificada |
-| 90-08 | Concesiones marítimas y borde costero | contenido | planificada |
-| 90-09 | Espacios costeros marinos de pueblos originarios | contenido | planificada |
-| 90-10 | Régimen forestal y manejo de bosque nativo | contenido | planificada |
-| 90-11 | Áreas protegidas, conservación y biodiversidad marina | contenido | planificada |
-| 90-12 | Pesca ilegal y cooperación internacional | contenido | planificada |
-| 90-13 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 90-14 | Evaluación aplicada | cierre | planificada |
-| 90-15 | Integración y control de vigencia | cierre | planificada |
+| 90-01 | Defensa nacional y Fuerzas Armadas en la Constitución | contenido | planificada |
+| 90-02 | Subordinación al poder civil y control civil de la defensa | contenido | planificada |
+| 90-03 | Estados de excepción constitucional y empleo de las Fuerzas Armadas | contenido | planificada |
+| 90-04 | Jurisdicción militar: competencia y límites | contenido | planificada |
+| 90-05 | Estándares interamericanos sobre justicia militar y civiles | contenido | planificada |
+| 90-06 | Delitos militares y Código de Justicia Militar | contenido | planificada |
+| 90-07 | Derecho de los conflictos armados aplicado a las fuerzas chilenas | contenido | planificada |
+| 90-08 | Carrera militar, disciplina y régimen sancionatorio interno | contenido | planificada |
+| 90-09 | Derechos fundamentales del personal uniformado | contenido | planificada |
+| 90-10 | Seguridad pública, orden público y uso de la fuerza | contenido | planificada |
+| 90-11 | Audiencias y diligencias ante la justicia militar y la Corte Marcial | contenido | planificada |
+| 90-12 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 90-13 | Evaluación aplicada | cierre | planificada |
+| 90-14 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-38 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
+36 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
 
-- **[acuicultura](../../docs/glosarios/letra-a.md):** Cultivo de peces, algas y mariscos.
-- **[alta mar](../../docs/glosarios/letra-a.md):** Mar que está fuera de la jurisdicción de cualquier Estado.
-- **[área de manejo](../../docs/glosarios/letra-a.md):** Zona de la costa que organizaciones de pescadores administran para cuidar los recursos.
-- **[área protegida](../../docs/glosarios/letra-a.md):** Es un territorio que el Estado reserva para cuidar su naturaleza, como un parque.
-- **[arte de pesca](../../docs/glosarios/letra-a.md):** Instrumento usado para pescar, como redes o anzuelos.
-- **[autorización de pesca](../../docs/glosarios/letra-a.md):** Permiso para pescar una especie en una zona.
-- **[bien nacional de uso público](../../docs/glosarios/letra-b.md):** Es un bien que pertenece a la nación y que todos pueden usar, como calles, plazas o playas.
-- **[biodiversidad](../../docs/glosarios/letra-b.md):** Es la variedad de especies de plantas, animales y ecosistemas.
-- **[borde costero](../../docs/glosarios/letra-b.md):** Franja de tierra y mar junto a la costa.
-- **[bosque nativo](../../docs/glosarios/letra-b.md):** Bosque con árboles y especies originales del país.
-- **[caleta](../../docs/glosarios/letra-c.md):** Lugar de la costa donde desembarcan pescadores artesanales.
-- **[centro de cultivo](../../docs/glosarios/letra-c.md):** Instalación donde se crían peces o mariscos.
-- **[concesión de acuicultura](../../docs/glosarios/letra-c.md):** Autorización para cultivar peces o mariscos en un lugar determinado.
-- **[concesión marítima](../../docs/glosarios/letra-c.md):** Permiso para usar la playa o el mar para actividades.
-- **[consulta indígena](../../docs/glosarios/letra-c.md):** Es el proceso por el cual se pregunta a los pueblos indígenas antes de decidir medidas que puedan afectarlos directamente.
-- **[cuota de captura](../../docs/glosarios/letra-c.md):** Cantidad máxima de pesca permitida.
-- **[Dirección General del Territorio Marítimo](../../docs/glosarios/letra-d.md):** Autoridad marítima que controla puertos, naves y costas.
-- **[espacio costero marino de pueblos originarios](../../docs/glosarios/letra-e.md):** Es una zona del mar que se destina a las comunidades indígenas para su uso tradicional.
-- **[especie en peligro de extinción](../../docs/glosarios/letra-e.md):** Animal o planta de la que quedan tan pocos ejemplares que podría desaparecer.
-- **[humedal](../../docs/glosarios/letra-h.md):** Zona con agua que sirve de refugio a muchas especies, como lagunas y pantanos.
-- **[mar territorial](../../docs/glosarios/letra-m.md):** Es la franja de mar junto a la costa sobre la que un país ejerce su soberanía.
-- **[parque nacional](../../docs/glosarios/letra-p.md):** Área protegida de gran valor natural, de uso restringido.
-- **[pesca artesanal](../../docs/glosarios/letra-p.md):** Pesca hecha por pescadores en embarcaciones pequeñas.
-- **[pesca ilegal, no declarada y no reglamentada](../../docs/glosarios/letra-p.md):** Pesca fuera de la ley o sin informar a la autoridad.
-- **[pesca industrial](../../docs/glosarios/letra-p.md):** Pesca hecha por empresas con barcos grandes.
-- **[plan de manejo forestal](../../docs/glosarios/letra-p.md):** Documento técnico que explica cómo se explotará un bosque.
-- **[plataforma continental](../../docs/glosarios/letra-p.md):** Fondo marino que se extiende desde la costa.
-- **[playa](../../docs/glosarios/letra-p.md):** Orilla del mar donde llegan las olas.
-- **[recursos hidrobiológicos](../../docs/glosarios/letra-r.md):** Seres vivos del agua que se pueden pescar o cultivar.
-- **[registro pesquero artesanal](../../docs/glosarios/letra-r.md):** Lista oficial de pescadores artesanales y sus embarcaciones.
-- **[reserva marina](../../docs/glosarios/letra-r.md):** Zona del mar protegida para conservar especies.
-- **[santuario de la naturaleza](../../docs/glosarios/letra-s.md):** Lugar protegido por su valor científico o natural.
-- **[sernapesca](../../docs/glosarios/letra-s.md):** Servicio que fiscaliza la pesca y la acuicultura.
-- **[talla mínima](../../docs/glosarios/letra-t.md):** Tamaño mínimo de un pez para poder pescarlo.
-- **[terreno de playa](../../docs/glosarios/letra-t.md):** Terreno cerca de la costa, de propiedad fiscal.
-- **[veda](../../docs/glosarios/letra-v.md):** Prohibición temporal de pescar o cazar para proteger una especie.
-- **[zona contigua](../../docs/glosarios/letra-z.md):** Franja de mar junto al mar territorial donde el Estado puede controlar algunas materias.
-- **[zona económica exclusiva](../../docs/glosarios/letra-z.md):** Es el área del mar junto a la costa donde un país tiene derecho exclusivo a los recursos.
+- **[abandono de servicio](../../docs/glosarios/letra-a.md):** Dejar el puesto o servicio sin autorización.
+- **[conducción de la defensa](../../docs/glosarios/letra-c.md):** Quién dirige las fuerzas: autoridades civiles elegidas.
+- **[conscripción](../../docs/glosarios/letra-c.md):** Servicio militar obligatorio.
+- **[consumidor](../../docs/glosarios/letra-c.md):** Es quien compra o usa productos o servicios como destinatario final.
+- **[contratación electrónica](../../docs/glosarios/letra-c.md):** Son contratos celebrados por internet o medios digitales.
+- **[control de orden público](../../docs/glosarios/letra-c.md):** Medidas para mantener la paz y seguridad en la calle.
+- **[Corte Marcial](../../docs/glosarios/letra-c.md):** Tribunal de apelación de la justicia militar.
+- **[dado de baja](../../docs/glosarios/letra-d.md):** Término del servicio de un militar o policía.
+- **[delito militar](../../docs/glosarios/letra-d.md):** Delito que afecta bienes o deberes propios de la función militar.
+- **[derecho de los conflictos armados](../../docs/glosarios/letra-d.md):** Reglas que limitan cómo se hace la guerra.
+- **[Derecho internacional humanitario](../../docs/glosarios/letra-d.md):** Reglas que limitan la violencia en la guerra y protegen a civiles y heridos.
+- **[deserción](../../docs/glosarios/letra-d.md):** Ausentarse sin permiso por un tiempo prolongado y sin intención de volver.
+- **[desobediencia militar](../../docs/glosarios/letra-d.md):** No cumplir una orden de un superior.
+- **[estado de asamblea](../../docs/glosarios/letra-e.md):** Régimen de excepción para tiempos de guerra exterior.
+- **[estado de catástrofe](../../docs/glosarios/letra-e.md):** Régimen de excepción que se declara ante una calamidad pública, como un terremoto.
+- **[estado de emergencia](../../docs/glosarios/letra-e.md):** Régimen de excepción ante grave alteración del orden público o daño a la seguridad de la nación.
+- **[estado de excepción](../../docs/glosarios/letra-e.md):** Régimen especial que permite al gobierno restringir ciertos derechos ante una emergencia grave.
+- **[estado de sitio](../../docs/glosarios/letra-e.md):** Régimen de excepción para casos de guerra interna o conmoción grave.
+- **[Estado Mayor Conjunto](../../docs/glosarios/letra-e.md):** Organismo que asesora en la planificación militar.
+- **[estados de excepción constitucional](../../docs/glosarios/letra-e.md):** Situaciones graves, como guerra o catástrofe, en que la Constitución permite restringir temporalmente algunos derechos.
+- **[fiscalía militar](../../docs/glosarios/letra-f.md):** Órgano que investiga delitos militares.
+- **[Fuerzas Armadas](../../docs/glosarios/letra-f.md):** Instituciones militares del Estado: Ejército, Armada y Fuerza Aérea.
+- **[Fuerzas de Orden y Seguridad Pública](../../docs/glosarios/letra-f.md):** Carabineros y Policía de Investigaciones.
+- **[jefe de la defensa nacional](../../docs/glosarios/letra-j.md):** Autoridad militar a cargo de un territorio en un estado de excepción.
+- **[justicia militar](../../docs/glosarios/letra-j.md):** El sistema de tribunales y reglas especial para delitos propios de las Fuerzas Armadas.
+- **[Ministerio de Defensa Nacional](../../docs/glosarios/letra-m.md):** Ministerio civil a cargo de la política de defensa.
+- **[no deliberación militar](../../docs/glosarios/letra-n.md):** Los militares no pueden opinar políticamente como institución.
+- **[obediencia debida](../../docs/glosarios/letra-o.md):** Cumplir órdenes del superior, con límites.
+- **[proveedor](../../docs/glosarios/letra-p.md):** Es quien vende productos o presta servicios de manera habitual.
+- **[reservista](../../docs/glosarios/letra-r.md):** Persona que ya cumplió servicio y puede ser llamada.
+- **[seguridad nacional](../../docs/glosarios/letra-s.md):** Protección del Estado frente a amenazas graves.
+- **[sumario administrativo militar](../../docs/glosarios/letra-s.md):** Investigación interna de faltas disciplinarias.
+- **[tiempo de paz y tiempo de guerra](../../docs/glosarios/letra-t.md):** Dos situaciones distintas en que cambian las reglas militares.
+- **[toque de queda](../../docs/glosarios/letra-t.md):** Prohibición de circular en ciertas horas.
+- **[tribunal militar](../../docs/glosarios/letra-t.md):** Tribunal que juzga delitos y faltas militares.
+- **[uso de la fuerza](../../docs/glosarios/letra-u.md):** Empleo de medios coercitivos por agentes del Estado, con límites.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 90-13. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 90-14, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 90-12. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 90-13, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Ambiental](../../rutas/ambiental.md)
-- [Recursos naturales, pesca y mar](../../rutas/recursos-naturales-pesca.md)
+- [Defensa nacional y justicia militar](../../rutas/justicia-militar-defensa.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

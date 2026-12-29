@@ -1,85 +1,95 @@
 {
- "de_que_trata": "Este módulo enseña el idioma de los números, pensado para quienes vienen del Derecho. La primera parte presenta la contabilidad desde cero: qué principios la rigen, cómo se lee un balance general, qué muestra un estado de resultados, qué cuenta el flujo de efectivo y cómo se compone el patrimonio. Sigue el análisis de estados financieros con indicadores, y la auditoría externa y el control interno, que son las formas de comprobar que esos estados dicen la verdad.\n\nLa segunda parte trae las herramientas de la economía financiera: valor del dinero en el tiempo, valoración de empresas y activos, costo de capital y estructura de financiamiento. Son ideas que se usan a diario en negociaciones, en litigios y en operaciones de compra y venta.\n\nLa tercera parte lleva todo a la práctica pericial: cálculo de daños y lucro cesante, peritaje contable y económico, contenido y valoración de un informe pericial y detección de fraudes mediante análisis forense financiero.\n\nTodo se enseña con ejemplos FICTICIOS pequeños: una panadería, una consultora, un taller. La meta no es calcular como un contador, sino entender qué dice un informe, qué preguntas hacerle a un perito y cómo detectar un supuesto débil.",
- "por_que_aqui": "El módulo tiene un solo prerrequisito, Sociedades y gobierno corporativo, porque los estados financieros son los documentos de una sociedad y su lectura exige saber qué es el capital, una utilidad o un dividendo. Es el puente entre el Derecho de empresa y los módulos que usan números.\n\nSe conecta con Derecho tributario, que parte de la renta y los ingresos; con Litigación tributaria y aduanera, donde la prueba es muchas veces contable; con Banca, mercado de valores y fintech, por el análisis de riesgo; con Insolvencia, reorganización y cobranza, por la lectura de la situación del deudor; y con Delitos económicos, por el fraude. También sirve al módulo de Estadística, probabilidad y razonamiento cuantitativo en la prueba y al de Teoría y estrategia de la prueba.\n\nDentro de su bloque aporta la base numérica que luego usan Banca, Seguros y Libre competencia, cuando se discuten riesgos, primas y precios.",
- "antes_de_empezar": "No se necesita saber matemática avanzada: bastan las cuatro operaciones y porcentajes. Se recomienda tener una calculadora a mano. Si los números te intimidan, avanza lento y repite cada ejemplo FICTICIO cambiando una cifra.\n\nUn hábito que rinde: ante cualquier cifra, pregunta qué mide, de qué período es y quién la preparó. Las normas contables y de auditoría se consultan en las fuentes oficiales; el módulo explica su lógica, no entrega fórmulas para cualquier caso. Una IA puede equivocarse al calcular: siempre se recalcula.",
+ "de_que_trata": "Este módulo trata de las discusiones entre el contribuyente y el Estado. Empieza por la auditoría: cómo se fiscaliza, qué derechos tiene la persona o empresa fiscalizada y cómo se prepara. Sigue con el procedimiento general de reclamaciones, la competencia de los Tribunales Tributarios y Aduaneros, la prueba y la sentencia, los recursos y el cobro ejecutivo de obligaciones tributarias.\n\nLa segunda parte entra al derecho aduanero: potestad aduanera, régimen de importación, valoración, clasificación y origen de las mercancías, infracciones y procedimiento. Se estudia cómo una disputa por el valor o la clasificación de un producto FICTICIO se discute ante la autoridad.\n\nLa tercera parte se dedica a la práctica: audiencias de conciliación, prueba y vista; diligencias probatorias y de fiscalización; acciones constitucionales para defender al contribuyente. El módulo no repite los impuestos, sino que enseña a analizar y a cuestionar decisiones sobre ellos.\n\nEl lector aprende a leer una liquidación, a reclamarla en tiempo y forma y a preparar una audiencia con documentos y peritos.",
+ "por_que_aqui": "Este módulo requiere Procesal civil y Derecho tributario. Del primero toma las reglas de proceso, de prueba y de recursos; del segundo, los impuestos que se discuten. Por eso viene después de ambos y cierra el recorrido tributario del bloque.\n\nSe conecta con Contabilidad, finanzas y peritaje económico, que aporta la lectura de balances y los informes periciales útiles en reclamaciones; con Delitos económicos y compliance, por los delitos tributarios y aduaneros; con Comercio internacional, inversión y arbitraje internacional, en el área aduanera; y con Derecho administrativo sancionador, porque las infracciones aduaneras y tributarias son sanciones administrativas.\n\nEs el módulo de litigio de la ruta tributaria: transforma el conocimiento teórico en un análisis con plazos y prueba.",
+ "antes_de_empezar": "Conviene recordar los conceptos de demanda, contestación, prueba y recurso del proceso civil. No hace falta conocer aduanas. Tener a mano un ejemplo FICTICIO de liquidación o de infracción ayuda a seguir cada etapa.\n\nUn recurso práctico es llevar un calendario FICTICIO de plazos para cada etapa del reclamo y recordar que los plazos reales se verifican en la norma vigente: en materia tributaria un plazo vencido puede cerrar la puerta. Las tasas y criterios se consultan en el sitio del Servicio de Impuestos Internos y de Aduanas.",
  "conceptos_clave": [
   {
-   "titulo": "Balance y estado de resultados",
-   "texto": "El balance es una foto de lo que la empresa tiene y debe en un día; el estado de resultados es una película de lo que ganó o perdió en un período. Juntos muestran si una empresa FICTICIA es sólida y si es rentable."
+   "titulo": "Fiscalización y derecho a defensa",
+   "texto": "La auditoría es una facultad de control con límites. El contribuyente puede aportar antecedentes y debe conocer lo que se le imputa antes de que se liquide un impuesto."
   },
   {
-   "titulo": "Flujo de efectivo",
-   "texto": "Una empresa puede tener utilidades y no tener dinero para pagar. El flujo de efectivo muestra la caja real, y por eso es clave para ver si podrá cumplir sus obligaciones."
+   "titulo": "Reclamación tributaria",
+   "texto": "Es el procedimiento ante los tribunales especializados para impugnar una liquidación o una resolución. Tiene plazos fatales: una buena defensa tardía es una defensa perdida."
   },
   {
-   "titulo": "Valor del dinero en el tiempo",
-   "texto": "Un peso hoy vale más que uno mañana, porque puede invertirse. Este principio sirve para valorar empresas, calcular indemnizaciones y comparar ofertas con pagos en cuotas."
+   "titulo": "Prueba en materia tributaria",
+   "texto": "Contratos, facturas, registros contables y peritajes sostienen la posición del contribuyente. La coherencia documental pesa más que un buen discurso."
   },
   {
-   "titulo": "Lucro cesante y daño emergente",
-   "texto": "El daño emergente es lo que se perdió; el lucro cesante es lo que se dejó de ganar. Calcular el segundo exige un supuesto razonable y evidencia, no solo una cifra."
+   "titulo": "Valoración, clasificación y origen aduaneros",
+   "texto": "Son los tres pilares de la discusión aduanera: cuánto vale la mercancía, en qué categoría se clasifica y de dónde proviene. Un cambio en cualquiera altera el impuesto a pagar."
   },
   {
-   "titulo": "Informe pericial",
-   "texto": "Un buen informe explica método, supuestos, datos y límites. Debe poder ser examinado y discutido. Un informe FICTICIO que oculta sus supuestos es fácil de cuestionar."
+   "titulo": "Defensa constitucional",
+   "texto": "Cuando existe una vulneración clara de derechos, hay acciones constitucionales como vía complementaria, sujetas a sus propios requisitos."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que utilidad significa dinero disponible.",
-   "correccion": "La utilidad es contable; el dinero disponible se ve en el flujo de efectivo."
+   "error": "Creer que se puede reclamar sin límite de tiempo.",
+   "correccion": "Los plazos son estrictos y se verifican en la norma vigente."
   },
   {
-   "error": "Usar un indicador aislado para concluir.",
-   "correccion": "Los indicadores se leen en conjunto y comparados en el tiempo o con otras empresas."
+   "error": "Confundir reclamación con recurso.",
+   "correccion": "La reclamación abre el juicio ante el tribunal tributario; los recursos impugnan sus resoluciones."
   },
   {
-   "error": "Pensar que auditoría garantiza que no hay fraude.",
-   "correccion": "Reduce el riesgo, pero no lo elimina."
+   "error": "Pensar que una factura sola prueba la operación.",
+   "correccion": "Se acompañan documentos y se explica la realidad económica."
   },
   {
-   "error": "Calcular daños sin explicar supuestos.",
-   "correccion": "El tribunal valora el razonamiento, no solo el resultado."
+   "error": "Asumir que las infracciones aduaneras siguen el mismo procedimiento que las tributarias.",
+   "correccion": "Tienen reglas propias."
   },
   {
-   "error": "Confiar ciegamente en números de una IA.",
-   "correccion": "Siempre se recalculan con datos verificables."
+   "error": "Dar por segura una interpretación administrativa sin comprobar su vigencia.",
+   "correccion": "Los criterios se consultan en el sitio oficial."
   },
   {
-   "error": "Olvidar la tasa de descuento al valorar.",
-   "correccion": "Cambiarla altera mucho el resultado; debe justificarse."
+   "error": "Descuidar el cobro ejecutivo.",
+   "correccion": "Una deuda firme puede cobrarse con embargo y otras medidas; la defensa debe prever esa etapa."
   }
  ],
  "al_terminar": [
-  "Podrás leer un balance y un estado de resultados FICTICIOS y explicar qué muestran.",
-  "Podrás interpretar el flujo de efectivo y el patrimonio.",
-  "Podrás calcular y comentar indicadores financieros básicos.",
-  "Podrás explicar el rol de la auditoría externa y del control interno.",
-  "Podrás aplicar el valor del dinero en el tiempo a un caso simple.",
-  "Podrás cuestionar un cálculo de daños y lucro cesante con preguntas precisas.",
-  "Podrás detectar señales de alerta de fraude financiero en un caso FICTICIO."
+  "Podrás explicar cómo se desarrolla una auditoría tributaria y qué derechos tiene el fiscalizado.",
+  "Podrás elegir y plantear una reclamación ante los tribunales tributarios y aduaneros.",
+  "Podrás organizar la prueba de un caso FICTICIO de liquidación.",
+  "Podrás describir los recursos y el cobro ejecutivo.",
+  "Podrás explicar los pilares del derecho aduanero: valoración, clasificación y origen.",
+  "Podrás preparar una audiencia de conciliación, prueba y vista.",
+  "Podrás identificar cuándo corresponde una acción constitucional."
  ],
- "como_estudiar": "Estudia en el orden del módulo y resuelve a mano un ejemplo después de cada clase: arma un balance de una empresa FICTICIA, calcula dos indicadores y compáralos entre dos años. Para valoración y daños, repite los cálculos cambiando un supuesto y mira cómo varía el resultado.\n\nEn el laboratorio adversarial recibirás un informe pericial FICTICIO con un supuesto escondido y una suma mal hecha: tu tarea es encontrar ambas fallas y redactar las preguntas que le harías al perito. Antes de resolver la evaluación aplicada y la integración, recalcula cada cifra con calculadora, porque una IA puede equivocarse al sumar o al descontar y nunca es fuente.",
+ "como_estudiar": "Estudia por línea de tiempo: fiscalización, reclamo, prueba, sentencia, recursos, cobro. Luego haz el mismo recorrido con aduanas. Para cada etapa arma un cuadro de plazos, documentos y riesgos, con el aviso de que los plazos reales se verifican.\n\nEn el laboratorio adversarial analiza expedientes FICTICIOS con errores sembrados: un reclamo fuera de plazo, una prueba incompleta, una infracción aduanera tramitada como si fuera tributaria. Contrasta con la fuente los criterios administrativos que te resuma una IA. Resuelve la evaluación aplicada y la integración con un caso FICTICIO de importación.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente de las normas sobre contabilidad, auditoría y prueba pericial, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente y fecha de publicación de el Código Tributario, la normativa aduanera y las normas de procedimiento, para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Comisión para el Mercado Financiero",
-   "descripcion": "Información financiera que entregan las sociedades supervisadas y normas de información al mercado.",
-   "url": "https://www.cmfchile.cl"
-  },
-  {
    "nombre": "Servicio de Impuestos Internos",
-   "descripcion": "Registros y documentos contables con efectos tributarios.",
+   "descripcion": "Circulares, procedimientos de fiscalización y cobro.",
    "url": "https://www.sii.cl"
   },
   {
+   "nombre": "Servicio Nacional de Aduanas",
+   "descripcion": "Régimen de importación, valoración y clasificación.",
+   "url": "https://www.aduana.cl"
+  },
+  {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Resoluciones donde los tribunales examinan peritajes e informes contables, que se citan con tribunal, rol y fecha.",
+   "descripcion": "Sentencias que resuelven reclamaciones y recursos tributarios, para ubicar tribunal, rol y fecha de los casos que se estudian.",
    "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Tesorería General de la República",
+   "descripcion": "Cobro de deudas tributarias y convenios de pago, para la clase de cobro ejecutivo.",
+   "url": "https://www.tgr.cl"
+  },
+  {
+   "nombre": "Tribunal Constitucional",
+   "descripcion": "Decisiones sobre acciones constitucionales, para la clase de defensa del contribuyente.",
+   "url": "https://www.tcchile.cl"
   }
  ]
 }

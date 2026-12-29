@@ -1,90 +1,90 @@
 {
- "de_que_trata": "Este módulo enseña a usar el sistema interamericano de derechos humanos, el que más cerca queda de la práctica en Chile. Se parte de la Organización de los Estados Americanos y de la Declaración Americana, se estudia la Convención Americana con sus derechos y con las obligaciones de respetar y garantizar, y luego se recorren los dos órganos del sistema: la Comisión Interamericana y la Corte Interamericana.\n\nLa parte central sigue el camino de un caso. Primero la petición individual ante la Comisión, con sus requisitos, las medidas cautelares y las soluciones amistosas. Después, si el caso llega a la Corte, el procedimiento contencioso, la fase de reparaciones integrales y las garantías de no repetición. Aparecen además las opiniones consultivas, el control de convencionalidad, que obliga a los jueces internos a mirar la Convención, y la supervisión del cumplimiento de las sentencias.\n\nLa última parte baja a lo práctico: cómo ha cumplido el Estado de Chile las decisiones interamericanas, qué dice el sistema sobre el derecho a un medio ambiente sano y la emergencia climática, y cómo se preparan las audiencias ante la Comisión y la Corte. Quien lo termina entiende en qué momento conviene acudir al sistema, qué puede esperar del procedimiento, y sabe que sus decisiones se citan con la identificación exacta del órgano y del documento.",
- "por_que_aqui": "Este módulo sigue al de derechos humanos en el sistema universal y lo usa como base. Allí se aprendieron las ideas de tratado, comité y dictamen; aquí se ve un sistema regional que, a diferencia del universal, tiene un tribunal propio cuyas sentencias obligan al Estado condenado. Esa diferencia explica por qué se estudia con más detalle.\n\nDa por sabido el concepto de derechos humanos, la distinción entre obligaciones inmediatas y progresivas y las bases del Derecho constitucional chileno. Habilita el módulo de derecho internacional público, donde se profundiza la responsabilidad internacional del Estado, y los módulos de práctica que enseñan a litigar y a argumentar con jurisprudencia.\n\nEstá antes de los módulos más técnicos del bloque porque el control de convencionalidad y las reparaciones son conceptos que los jueces y abogados chilenos ya usan a diario. Verlos pronto permite reconocerlos cuando aparezcan en otras materias, como el derecho penal internacional o el de pueblos indígenas.",
- "antes_de_empezar": "Se requiere saber qué es un derecho fundamental y tener una idea de cómo funciona un proceso judicial en Chile. No hace falta haber leído sentencias internacionales; el módulo enseña a leerlas con una pauta: hechos, derechos alegados, razonamiento de la Corte, orden de reparación.\n\nHábito propio de este módulo: distinguir siempre entre Comisión y Corte. Muchas personas dicen 'la Corte Interamericana' para todo, y eso lleva a errores sobre quién decide qué. Anota, además, la etapa del caso: petición, admisibilidad, fondo, sumisión a la Corte, reparaciones, supervisión.\n\nNo se citan aquí artículos ni sentencias concretas desde la memoria. Cada vez que una clase use un caso real o una cifra, se verifica en el sitio oficial de la Corte o de la Comisión al desarrollar la clase.",
+ "de_que_trata": "Este módulo explica cómo el mundo protege los derechos humanos a través de las Naciones Unidas. Parte por la pregunta más básica, qué son los derechos humanos y por qué se dicen universales, y avanza hacia las herramientas concretas: los grandes pactos, las convenciones sobre temas específicos, los comités que vigilan su cumplimiento y los caminos que tiene una persona para denunciar una violación.\n\nPrimero se estudia el origen histórico, desde la Declaración Universal posterior a la Segunda Guerra Mundial, y los dos pactos que la desarrollaron: uno de derechos civiles y políticos y otro de derechos económicos, sociales y culturales. Luego se comparan las convenciones sobre tortura, discriminación racial, mujer, niñez, migrantes, refugiados, apátridas y personas con discapacidad. La segunda parte pasa a los mecanismos: los comités de tratados, sus observaciones generales, las comunicaciones individuales, el Consejo de Derechos Humanos con su examen periódico universal, y los relatores especiales.\n\nLa tercera parte baja a la práctica chilena: cómo se incorporan los tratados al Derecho interno, cómo lee un abogado los informes periódicos de Chile y las recomendaciones recibidas, qué dicen los principios sobre empresas y derechos humanos y cómo funciona la litigación estratégica de interés público. Una clase final compara con el sistema europeo y otros regionales. Quien termina sabe a qué órgano acudir, con qué efecto y con qué límites, sin confundir una recomendación con una sentencia.",
+ "por_que_aqui": "Este módulo inaugura el bloque internacional y comparado. Antes que el sistema interamericano, que se estudia en el módulo siguiente, conviene conocer el sistema universal, porque es el marco general en el que los regionales se ubican y del que toman muchos conceptos. Aquí se aprende el vocabulario común: tratado, comité, observación general, examen periódico, dictamen.\n\nDa por sabidas las nociones de Derecho constitucional sobre derechos fundamentales y la idea de jerarquía de normas. No supone haber estudiado Derecho internacional público, aunque el módulo sobre derecho internacional público y tratados, que viene después, profundiza lo que aquí solo se usa: cómo se celebra, se interpreta y se termina un tratado.\n\nHabilita tres cosas: leer con criterio el sistema interamericano, entender cómo Chile responde ante organismos internacionales, y preparar causas de interés público en las que se combinan vías internas e internacionales. Por eso va primero: sin el mapa universal, los sistemas regionales parecen piezas sueltas.",
+ "antes_de_empezar": "Conviene saber qué es un derecho fundamental y cómo se protege dentro de un país, por ejemplo mediante acciones constitucionales. No se necesita dominar historia ni inglés, aunque muchos documentos de la ONU están también en español en sus sitios oficiales.\n\nEl hábito más útil en este módulo es distinguir con cuidado el tipo de acto internacional que se está leyendo: un tratado obliga, una observación general interpreta, una recomendación orienta, un dictamen individual tiene un valor propio que se discute. Anota siempre de qué clase de documento se trata antes de citarlo.\n\nOtro hábito: nunca atribuyas a un tratado lo que no dice. Cada vez que una clase mencione una regla de incorporación en Chile o el estado de ratificación de un tratado, se verifica en la fuente oficial al desarrollar la clase, con fecha de consulta.",
  "conceptos_clave": [
   {
-   "titulo": "Respeto y garantía",
-   "texto": "Respetar es no violar el derecho; garantizar es organizar el Estado para que el derecho pueda ejercerse y se investiguen las violaciones. Es como un edificio: no basta no dañarlo, hay que mantenerlo seguro."
+   "titulo": "Universalidad",
+   "texto": "Los derechos humanos se atribuyen a toda persona por ser persona, no por pertenecer a un país. Es como la regla de que a todo paciente se le debe atender con dignidad sin importar de dónde venga: la regla no depende de la nacionalidad."
   },
   {
-   "titulo": "Control de convencionalidad",
-   "texto": "Los jueces nacionales deben mirar la Convención y la interpretación de la Corte al aplicar el Derecho interno. Ejemplo FICTICIO: un juez revisa si una norma local se ajusta al estándar interamericano antes de aplicarla."
+   "titulo": "Obligaciones inmediatas y progresivas",
+   "texto": "Algunos derechos exigen cumplimiento inmediato, como no torturar; otros, como la vivienda, se logran de modo gradual con el máximo de recursos disponibles. Distinguirlos evita decir que el Estado 'incumplió' por no haber logrado todo de golpe."
   },
   {
-   "titulo": "Reparación integral",
-   "texto": "No es solo una indemnización: incluye restitución, rehabilitación, satisfacción y garantías de no repetición, como cambios de práctica o de ley. Busca arreglar el daño y evitar que se repita."
+   "titulo": "Comités y observaciones generales",
+   "texto": "Cada gran tratado tiene un comité de personas expertas que vigila su cumplimiento y publica interpretaciones. Su peso es persuasivo e interpretativo; se citan con prudencia, indicando qué comité y qué documento."
   },
   {
-   "titulo": "Medidas cautelares",
-   "texto": "Son órdenes urgentes de la Comisión para evitar un daño grave e irreparable mientras se estudia un caso. Funcionan como un freno de emergencia, no como una decisión de fondo."
+   "titulo": "Comunicación individual",
+   "texto": "Es la denuncia de una persona ante un comité por una violación, tras agotar los recursos internos, cuando el Estado aceptó ese mecanismo. Ejemplo FICTICIO: una persona sin respuesta de los tribunales de su país acude al comité del tratado correspondiente."
   },
   {
-   "titulo": "Supervisión de cumplimiento",
-   "texto": "Después de la sentencia, la Corte revisa si el Estado cumplió cada medida ordenada. El caso no termina con el fallo, sino cuando se cumple."
+   "titulo": "Examen periódico universal",
+   "texto": "Es una revisión en que los Estados evalúan entre sí la situación de derechos humanos de cada país. Funciona como una auditoría entre pares: produce recomendaciones, no sentencias."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Llamar 'Corte' a todo el sistema.",
-   "correccion": "La Comisión recibe peticiones y decide su admisibilidad; la Corte juzga solo los casos que le son sometidos."
+   "error": "Tratar toda recomendación internacional como si fuera una sentencia obligatoria.",
+   "correccion": "Se distingue entre tratado, dictamen, observación general y recomendación; cada uno tiene un valor distinto y se cita como tal."
   },
   {
-   "error": "Pensar que cualquier persona puede demandar directamente ante la Corte.",
-   "correccion": "La petición individual va a la Comisión; el acceso a la Corte sigue otro camino y requisitos distintos."
+   "error": "Creer que todos los derechos humanos se exigen igual y al mismo tiempo.",
+   "correccion": "Hay obligaciones inmediatas y obligaciones de cumplimiento progresivo; hay que identificar cuál es la que se invoca."
   },
   {
-   "error": "Creer que reparar es solo pagar dinero.",
-   "correccion": "Las reparaciones integrales incluyen medidas no económicas y garantías de no repetición."
+   "error": "Confundir el sistema universal con el interamericano.",
+   "correccion": "Son sistemas distintos, con órganos distintos; el universal es de la ONU y el interamericano de la OEA, y se estudia en otro módulo."
   },
   {
-   "error": "Dar por cumplida una sentencia porque se pagó la indemnización.",
-   "correccion": "La supervisión mira todas las medidas ordenadas, y no se cierra hasta que el órgano lo declara."
+   "error": "Olvidar el agotamiento de los recursos internos.",
+   "correccion": "Para acudir a un comité se exigen requisitos, entre ellos haber intentado las vías internas; la clase enseña a revisarlos antes."
   },
   {
-   "error": "Citar una opinión consultiva como si fuera sentencia de un caso.",
-   "correccion": "Las opiniones consultivas interpretan la Convención en abstracto; tienen valor interpretativo, no resuelven una controversia."
+   "error": "Afirmar que Chile obedece un tratado sin revisar cómo se incorporó.",
+   "correccion": "Se verifica el procedimiento de incorporación y la vigencia en la fuente oficial al desarrollar la clase."
   },
   {
-   "error": "Preparar una audiencia sin plan de prueba ni de tiempos.",
-   "correccion": "La clase de audiencias enseña a organizar exposición, testigos y peritos dentro del tiempo fijado por el órgano."
+   "error": "Usar la litigación estratégica como si fuera cualquier demanda.",
+   "correccion": "Busca cambiar una situación general; exige elegir bien el caso, los aliados y respetar los límites éticos y los intereses de la persona afectada."
   }
  ],
  "al_terminar": [
-  "explicarás cómo se organiza el sistema interamericano y qué diferencia a la Comisión de la Corte",
-  "describirás las etapas de un caso desde la petición individual hasta la supervisión de cumplimiento",
-  "distinguirás medidas cautelares, soluciones amistosas, opiniones consultivas y casos contenciosos",
-  "explicarás las obligaciones de respeto y garantía con ejemplos",
-  "aplicarás la idea de control de convencionalidad a un caso FICTICIO",
-  "leerás una sentencia interamericana siguiendo hechos, razonamiento y reparaciones",
-  "prepararás un esquema de intervención para una audiencia ante la Comisión o la Corte"
+  "explicarás qué son los derechos humanos y por qué se dicen universales",
+  "distinguirás los dos grandes pactos y las convenciones temáticas, y elegirás el tratado aplicable a un caso",
+  "diferenciarás el valor de un tratado, una observación general, un dictamen y una recomendación",
+  "describirás cómo una persona presenta una comunicación individual ante un comité y qué efecto tiene",
+  "leerás los informes de Chile y las recomendaciones recibidas con sentido crítico",
+  "explicarás cómo se incorporan los tratados de derechos humanos al Derecho chileno",
+  "reconocerás los límites y las posibilidades de la litigación estratégica de interés público"
  ],
- "como_estudiar": "Sigue el orden natural de un caso: primero el marco (Organización, Declaración, Convención), luego la Comisión, después la Corte y por último el cumplimiento. Dibuja una línea de tiempo con las etapas y marca en cada una quién actúa y qué resultado puede haber.\n\nElige un caso FICTICIO, por ejemplo la desaparición de una persona sin investigación seria, y arma un borrador de petición con hechos, derechos invocados y agotamiento de recursos. En el laboratorio adversarial contrasta lo que una IA diga de una sentencia con el texto oficial en el sitio de la Corte. En la evaluación aplicada decide si corresponde pedir medidas cautelares y por qué. Termina anotando qué datos del módulo debes volver a verificar.",
+ "como_estudiar": "Haz el módulo en tres vueltas. Primera: fundamentos, historia y pactos, con un cuadro que compare derechos civiles y derechos sociales. Segunda: convenciones temáticas, comités y mecanismos de denuncia, con una tabla que diga quién vigila qué y qué efecto tiene su decisión. Tercera: Chile, empresas, litigación estratégica y sistemas regionales.\n\nPara cada clase redacta un caso FICTICIO de cinco líneas y decide qué tratado y qué órgano corresponden. En el laboratorio adversarial pide a una IA que cite una observación general y comprueba si existe en el sitio oficial; si no aparece, descártala. La evaluación aplicada propone una situación con migrantes o con una empresa: justifica la vía elegida. Cierra con la lista de documentos que debes revisar por vigencia.",
  "fuentes": [
   {
-   "nombre": "Corte Interamericana de Derechos Humanos",
-   "descripcion": "Sentencias, opiniones consultivas y supervisión",
-   "url": "https://www.corteidh.or.cr"
-  },
-  {
-   "nombre": "Organización de los Estados Americanos",
-   "descripcion": "Comisión Interamericana y textos del sistema",
-   "url": "https://www.oas.org"
+   "nombre": "Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos",
+   "descripcion": "Tratados, comités, examen periódico y relatores",
+   "url": "https://www.ohchr.org"
   },
   {
    "nombre": "Ministerio de Relaciones Exteriores",
-   "descripcion": "Estado de los tratados y actuación del Estado de Chile",
+   "descripcion": "Estado de los tratados ratificados por Chile",
    "url": "https://www.minrel.gob.cl"
   },
   {
    "nombre": "Instituto Nacional de Derechos Humanos",
-   "descripcion": "Seguimiento de estándares interamericanos en Chile",
+   "descripcion": "Informes y seguimiento de recomendaciones en Chile",
    "url": "https://www.indh.cl"
   },
   {
    "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Constitución y normas internas relacionadas",
+   "descripcion": "Texto de la Constitución y de los tratados vigentes",
    "url": "https://www.bcn.cl"
+  },
+  {
+   "nombre": "Organización de los Estados Americanos",
+   "descripcion": "Contraste con el sistema regional",
+   "url": "https://www.oas.org"
   }
  ]
 }

@@ -4,59 +4,59 @@
  "codigos": [
   [
    "Código Civil",
-   "17–23, 25"
+   "18–24, 26"
   ],
   [
    "Código Penal",
-   "30–32"
+   "31–33"
   ],
   [
    "Código del Trabajo",
-   "44–46"
+   "45–47"
   ],
   [
    "Código de Comercio",
-   "47–48, 55, 64"
+   "48–49, 56, 65"
   ],
   [
    "Código Tributario",
-   "51–52"
+   "52–53"
   ],
   [
    "Código de Procedimiento Civil",
-   "26–27"
+   "27–28"
   ],
   [
    "Código Procesal Penal",
-   "33–36"
+   "34–37"
   ],
   [
    "Código Orgánico de Tribunales",
-   "12, 26, 29, 35, 76, 79"
+   "13, 27, 30, 36, 77, 80"
   ],
   [
    "Código de Aguas",
-   "58, 65, 85"
+   "59, 66, 86"
   ],
   [
    "Código de Minería",
-   "58"
+   "59"
   ],
   [
    "Código Aeronáutico",
-   "64"
+   "65"
   ],
   [
    "Código Sanitario",
-   "60, 65"
+   "61, 66"
   ],
   [
    "Código de Justicia Militar",
-   "89"
+   "90"
   ],
   [
    "Código de Derecho Internacional Privado (Bustamante)",
-   "69"
+   "70"
   ],
   [
    "Código de Procedimiento Penal (derogado)",
@@ -66,139 +66,139 @@
  "temas": [
   [
    "Incendios y emergencias de la naturaleza",
-   "94, 90"
+   "95, 91"
   ],
   [
    "COVID-19, alertas sanitarias y estados de excepción",
-   "94, 60"
+   "95, 61"
   ],
   [
    "Mujer, género y diversidad sexual",
-   "86"
+   "87"
   ],
   [
    "Protección a la maternidad",
-   "44"
+   "45"
   ],
   [
    "Regionalización y zonas extremas",
-   "12"
+   "13"
   ],
   [
    "Antártica chilena",
-   "68"
+   "69"
   ],
   [
    "Transformación digital del Estado (gobierno digital, IA, datos, firma electrónica, ciberseguridad)",
-   "16, 29, 42, 80"
+   "17, 30, 43, 81"
   ],
   [
    "Actividad financiera (valores, seguros, crédito, banca)",
-   "54, 55"
+   "55, 56"
   ],
   [
    "Adulto mayor",
-   "61"
+   "62"
   ],
   [
    "Bomberos",
-   "94"
+   "95"
   ],
   [
    "Cultura (artistas, fomento, patrimonio, audiovisual)",
-   "44, 59, 62, 63, 65"
+   "45, 60, 63, 64, 66"
   ],
   [
    "Delincuencia (régimen penitenciario, armas, reforma procesal penal)",
-   "32, 33, 36, 43"
+   "33, 34, 37, 44"
   ],
   [
    "Discapacidad y accesibilidad universal",
-   "61"
+   "62"
   ],
   [
    "Educación (superior, escolar, técnico-profesional, especial)",
-   "61"
+   "62"
   ],
   [
    "Elecciones y financiamiento electoral",
-   "84"
-  ],
-  [
-   "Empresas y PYMES",
-   "47, 49"
-  ],
-  [
-   "Energía (nuclear, renovable, institucionalidad)",
-   "58"
-  ],
-  [
-   "Extranjeros en Chile",
-   "61"
-  ],
-  [
-   "Familia (matrimonio, mediación, justicia de familia, VIF, adopción, alimentos)",
-   "23, 24, 28"
-  ],
-  [
-   "Fuerzas Armadas y de Orden y Seguridad",
-   "36, 89"
-  ],
-  [
-   "Gobierno y Estado (probidad, municipalidades, acceso a la información, empresas del Estado)",
-   "13, 14, 15, 16"
-  ],
-  [
-   "Aduanas",
-   "41, 52, 71"
-  ],
-  [
-   "Impuestos",
-   "51"
-  ],
-  [
-   "Infancia",
-   "24, 43, 66"
-  ],
-  [
-   "Legislación laboral y seguridad social",
-   "44, 45, 46, 87"
-  ],
-  [
-   "Medio ambiente (residuos, bosques, borde costero, animales, cambio climático)",
-   "32, 57, 90"
-  ],
-  [
-   "Pesca y acuicultura",
-   "90"
-  ],
-  [
-   "Pueblos originarios (consulta previa, CONADI, Rapa Nui)",
    "85"
   ],
   [
-   "Salud (mediación, GES, trasplantes, medicamentos, tabaco y adicciones)",
-   "28, 60"
+   "Empresas y PYMES",
+   "48, 50"
   ],
   [
-   "Servicios básicos (agua potable, gas, electricidad)",
-   "58"
-  ],
-  [
-   "Transportes (terrestre, marítimo, aéreo, puertos)",
-   "64"
-  ],
-  [
-   "Tratados de derechos humanos",
-   "66, 67"
-  ],
-  [
-   "Vivienda, construcciones y urbanismo",
+   "Energía (nuclear, renovable, institucionalidad)",
    "59"
   ],
   [
+   "Extranjeros en Chile",
+   "62"
+  ],
+  [
+   "Familia (matrimonio, mediación, justicia de familia, VIF, adopción, alimentos)",
+   "24, 25, 29"
+  ],
+  [
+   "Fuerzas Armadas y de Orden y Seguridad",
+   "37, 90"
+  ],
+  [
+   "Gobierno y Estado (probidad, municipalidades, acceso a la información, empresas del Estado)",
+   "14, 15, 16, 17"
+  ],
+  [
+   "Aduanas",
+   "42, 53, 72"
+  ],
+  [
+   "Impuestos",
+   "52"
+  ],
+  [
+   "Infancia",
+   "25, 44, 67"
+  ],
+  [
+   "Legislación laboral y seguridad social",
+   "45, 46, 47, 88"
+  ],
+  [
+   "Medio ambiente (residuos, bosques, borde costero, animales, cambio climático)",
+   "33, 58, 91"
+  ],
+  [
+   "Pesca y acuicultura",
+   "91"
+  ],
+  [
+   "Pueblos originarios (consulta previa, CONADI, Rapa Nui)",
+   "86"
+  ],
+  [
+   "Salud (mediación, GES, trasplantes, medicamentos, tabaco y adicciones)",
+   "29, 61"
+  ],
+  [
+   "Servicios básicos (agua potable, gas, electricidad)",
+   "59"
+  ],
+  [
+   "Transportes (terrestre, marítimo, aéreo, puertos)",
+   "65"
+  ],
+  [
+   "Tratados de derechos humanos",
+   "67, 68"
+  ],
+  [
+   "Vivienda, construcciones y urbanismo",
+   "60"
+  ],
+  [
    "Zonas francas",
-   "71"
+   "72"
   ],
   [
    "Reajuste del sector público; feriados y días nacionales",
@@ -207,67 +207,67 @@
  ],
  "brechas": [
   [
-   "5, 73",
+   "6, 74",
    "Inglés jurídico: lectura y escritura"
   ],
   [
-   "12",
+   "13",
    "Regímenes territoriales especiales: zonas extremas, territorio insular y zonas rezagadas"
   ],
   [
-   "16",
+   "17",
    "Gobierno digital y transformación digital del Estado"
   ],
   [
-   "40",
+   "41",
    "Cooperación policial internacional: Interpol y canales informales"
   ],
   [
-   "58",
+   "59",
    "Energía nuclear"
   ],
   [
-   "60",
+   "61",
    "Código Sanitario y sumario sanitario; emergencias y alertas sanitarias; tabaco, alcohol y adicciones; medicinas complementarias; cementerios y servicios funerarios"
   ],
   [
-   "61",
+   "62",
    "Educación parvularia, técnico-profesional y especial; financiamiento de la educación"
   ],
   [
-   "63",
+   "64",
    "Patrimonio cultural y monumentos; fomento de las artes; actividad audiovisual; artistas y trabajadores de la cultura"
   ],
   [
-   "64",
+   "65",
    "Régimen portuario"
   ],
   [
-   "71",
+   "72",
    "Zonas francas y regímenes especiales de comercio"
   ],
   [
-   "76",
+   "77",
    "Mapa de las carreras jurídicas; ingreso a judicatura, fiscalía, defensoría, notarías y conservadurías; inserción laboral del abogado"
   ],
   [
-   "78",
+   "79",
    "Currículum y marca profesional; abrir un estudio propio"
   ],
   [
-   "85",
+   "86",
    "Rapa Nui"
   ],
   [
-   "87",
+   "88",
    "Cajas de compensación y crédito social"
   ],
   [
-   "57, 32",
+   "58, 33",
    "Protección y tenencia responsable de animales; maltrato y crueldad contra animales"
   ],
   [
-   "87",
+   "88",
    "Prestaciones familiares y subsidios monetarios del Estado"
   ]
  ]

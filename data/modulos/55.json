@@ -1,84 +1,94 @@
 {
- "de_que_trata": "El seguro es un contrato muy cotidiano y a la vez muy técnico: se paga una prima para que, si ocurre un riesgo, otra persona compense el daño. Este módulo parte por sus elementos y su clasificación y sigue con la póliza, el riesgo asegurable y la declaración del riesgo, el interés asegurable y la prima. Explica las obligaciones del asegurado, como informar con veracidad y evitar agravar el riesgo, y las del asegurador, como pagar cuando corresponde.\n\nLa segunda parte distingue los grandes grupos: seguros de daños, donde se indemniza una pérdida, y seguros de personas, donde se paga una suma por un hecho como el fallecimiento o una enfermedad. Se detiene en el seguro de responsabilidad civil, que protege al asegurado cuando causa daño a un tercero.\n\nLa tercera parte sigue el siniestro: aviso, liquidación y pago de la indemnización, con la figura de los liquidadores. También presenta a corredores, liquidadores y la supervisión de las aseguradoras, y los seguros obligatorios.\n\nTodo se ilustra con casos FICTICIOS cotidianos: un incendio en una tienda, un accidente de un vehículo, un reclamo por cobertura. Quien lo estudia aprende a leer una póliza con atención a las exclusiones y a comprender los intereses tanto de quien asegura como de quien reclama.",
- "por_que_aqui": "El módulo requiere Obligaciones y Contratos civiles. Un seguro es un contrato con reglas especiales, y para entenderlas hace falta conocer la buena fe, el riesgo, la prestación y el incumplimiento. Por eso viene después de esos módulos.\n\nSe conecta con Responsabilidad civil contractual y extracontractual, porque el seguro de responsabilidad cubre lo que esa responsabilidad genera; con Banca, mercado de valores y fintech, que comparte regulación del sector; con Transporte, marítimo, aeronáutico y espacial, por los seguros del transporte; y con Salud y con Derecho del trabajo, por los seguros de personas y los de accidentes. También se vincula con Libre competencia y protección del consumidor.\n\nSu aporte propio es que el riesgo deja de ser solo un peligro y pasa a ser lo que se compra y se vende, con reglas especiales de buena fe.",
- "antes_de_empezar": "Basta con entender qué es un contrato y una obligación. No se necesitan cálculos actuariales. Conviene traer una póliza FICTICIA o un modelo y leerlo con lápiz: marca qué cubre, qué excluye, qué debe declarar quien asegura y qué plazos tiene.\n\nUn hábito que rinde: ante cada póliza o siniestro, pregunta si el riesgo estaba cubierto, si se informó bien y si el siniestro fue avisado a tiempo. Los plazos y las reglas concretas se verifican en la norma vigente y en la Comisión para el Mercado Financiero, que supervisa a las aseguradoras.",
+ "de_que_trata": "El módulo explica cómo se financian las personas y las empresas, y cómo se vigila ese financiamiento. Parte con el sistema financiero chileno y sus reguladores, y con la supervisión de la banca. Sigue con los contratos de crédito, las tarjetas, el factoring, los créditos de consumo, la cuenta corriente, los cheques, los medios de pago y los títulos de crédito: letra de cambio, pagaré y factura. Se suman las garantías bancarias y el financiamiento estructurado.\n\nLa segunda parte entra al mercado de valores: oferta pública, emisores, intermediarios, bolsas, fondos de inversión y administración de fondos, y los mecanismos de emisión de acciones, bonos y securitización. Se estudia también la información privilegiada, la manipulación de mercado, los hechos esenciales y las facultades sancionatorias de la Comisión para el Mercado Financiero.\n\nLa tercera parte trata de tecnología y riesgos: prevención de lavado de activos y financiamiento del terrorismo, servicios financieros tecnológicos, criptoactivos con una mirada comparada, y protección de datos en finanzas abiertas.\n\nSe usan casos FICTICIOS, como un crédito a una pyme o una oferta de bonos, para que cada pieza se vea funcionar.",
+ "por_que_aqui": "El módulo requiere Obligaciones, Contratos civiles, Sociedades y gobierno corporativo y Derecho tributario, porque cada operación financiera combina un contrato, una sociedad que lo celebra y un efecto tributario. Por eso se estudia con varias bases ya firmes.\n\nSe relaciona con Contabilidad, finanzas y peritaje económico, que da el lenguaje de los números; con Delitos económicos y compliance, por información privilegiada, lavado de activos y fraude; con Insolvencia, por el incumplimiento del crédito; con Libre competencia y protección del consumidor, por los créditos al consumo; y con Seguros, otro sector regulado de la economía. También mira hacia Transparencia, datos personales y gobierno abierto, por las finanzas abiertas.\n\nDentro del bloque da el panorama del dinero que se presta, se invierte y se transfiere, antes de entrar a Seguros, donde el objeto del contrato es el riesgo.",
+ "antes_de_empezar": "Conviene conocer el contrato de mutuo y el pagaré en términos básicos. No hace falta saber de inversiones. Un buen hábito es ubicar siempre a tres actores: quien presta o invierte, quien recibe y quien regula.\n\nLas normas financieras cambian con frecuencia y cada reguladora publica sus criterios. Por eso, cada vez que una clase use una regla concreta, se verifica en el sitio de la Comisión para el Mercado Financiero y en la norma vigente. No se da asesoría de inversión: el módulo explica el marco jurídico, no recomienda productos.",
  "conceptos_clave": [
   {
-   "titulo": "Riesgo y prima",
-   "texto": "El riesgo es un evento futuro e incierto; la prima es el precio de cubrirlo. Es como un fondo común: muchas personas pagan un poco para que unas pocas, afectadas por el evento, sean compensadas."
+   "titulo": "Regulador y supervisado",
+   "texto": "Cada actor financiero tiene un supervisor que fija reglas, vigila y sanciona. Entender quién regula a quién ayuda a saber ante quién reclamar."
   },
   {
-   "titulo": "Declaración del riesgo",
-   "texto": "Quien contrata debe informar con veracidad lo que influye en el riesgo. Ocultar un dato relevante, como una enfermedad previa, puede afectar la cobertura."
+   "titulo": "Título de crédito",
+   "texto": "Es un documento que incorpora un derecho de cobro y circula con reglas propias. Un pagaré FICTICIO puede cobrarse por la vía ejecutiva si cumple sus requisitos."
   },
   {
-   "titulo": "Interés asegurable",
-   "texto": "Solo puede asegurarse lo que se tiene interés legítimo en proteger. Nadie puede asegurar un bien ajeno sin relación, porque se convertiría en una apuesta."
+   "titulo": "Oferta pública y revelación",
+   "texto": "Quien ofrece valores al público debe entregar información veraz y completa. La regla busca que quien invierte decida con conocimiento, y no por rumor."
   },
   {
-   "titulo": "Indemnización",
-   "texto": "En seguros de daños, la indemnización no puede enriquecer al asegurado: cubre la pérdida real hasta el límite del seguro. En seguros de personas, la lógica es distinta."
+   "titulo": "Información privilegiada",
+   "texto": "Es información relevante y no pública que otorga ventaja. Usarla para operar es una infracción, y los hechos esenciales buscan que la información se conozca de modo parejo."
   },
   {
-   "titulo": "Siniestro y liquidación",
-   "texto": "Ocurrido el evento, se avisa, se investiga, se liquida y se paga. Los liquidadores evalúan el daño con reglas y criterios técnicos; su informe puede discutirse."
+   "titulo": "Servicios financieros tecnológicos",
+   "texto": "La tecnología permite nuevos intermediarios, como plataformas de pagos o de financiamiento. Se regulan para proteger a usuarios y la estabilidad del sistema, y se comparan con regulaciones de otros países."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que toda póliza cubre todo.",
-   "correccion": "Cada póliza define cobertura y exclusiones; se lee antes de contratar."
+   "error": "Creer que todo producto financiero está regulado igual.",
+   "correccion": "Cada actor y producto tiene regulación propia o no la tiene; se verifica caso a caso."
   },
   {
-   "error": "Pensar que no declarar un detalle nunca importa.",
-   "correccion": "La omisión o falsedad puede afectar la cobertura según su relevancia."
+   "error": "Pensar que un cheque garantiza el pago.",
+   "correccion": "Puede rebotar; sus requisitos y consecuencias se regulan."
   },
   {
-   "error": "Confundir seguro de daños con seguro de personas.",
-   "correccion": "La indemnización y el interés asegurable funcionan de modo distinto."
+   "error": "Confundir factoring con crédito común.",
+   "correccion": "Implica ceder una factura o documento a cambio de dinero; su estructura es distinta."
   },
   {
-   "error": "Asumir que el liquidador decide por sí solo el pago.",
-   "correccion": "Emite un informe; hay vías para objetarlo."
+   "error": "Asumir que la manipulación de mercado solo se da en grandes operaciones.",
+   "correccion": "Se evalúa por la conducta y su efecto, no solo por el tamaño."
   },
   {
-   "error": "Creer que los seguros obligatorios son iguales a los voluntarios.",
-   "correccion": "Tienen regulación y cobertura propias."
+   "error": "Pensar que criptoactivos están fuera del Derecho.",
+   "correccion": "Hay regulación parcial y debates comparados; se estudia caso a caso."
   },
   {
-   "error": "Dejar pasar los plazos de aviso.",
-   "correccion": "Avisar tarde puede traer consecuencias; se verifica el plazo aplicable."
+   "error": "Entender el módulo como consejo de inversión.",
+   "correccion": "Es una explicación jurídica, no una recomendación personal."
   }
  ],
  "al_terminar": [
-  "Podrás explicar los elementos del contrato de seguro y clasificar los seguros.",
-  "Podrás leer una póliza FICTICIA e identificar cobertura, exclusiones y deberes.",
-  "Podrás explicar la declaración del riesgo y el interés asegurable.",
-  "Podrás distinguir seguros de daños y de personas.",
-  "Podrás describir el seguro de responsabilidad civil y su relación con la responsabilidad del asegurado.",
-  "Podrás seguir el proceso de un siniestro hasta el pago.",
-  "Podrás reconocer el papel de corredores, liquidadores y supervisores."
+  "Podrás identificar los reguladores del sistema financiero y sus funciones.",
+  "Podrás explicar los contratos bancarios y de crédito más comunes con ejemplos FICTICIOS.",
+  "Podrás distinguir letra de cambio, pagaré, factura y cheque.",
+  "Podrás describir cómo funciona una oferta pública de valores y quiénes intervienen.",
+  "Podrás explicar la información privilegiada, la manipulación de mercado y los hechos esenciales.",
+  "Podrás reconocer las obligaciones de prevención de lavado de activos.",
+  "Podrás comparar enfoques regulatorios sobre servicios financieros tecnológicos y criptoactivos."
  ],
- "como_estudiar": "Estudia primero el contrato y sus elementos, luego los tipos de seguros y al final el siniestro y los intermediarios. Con una póliza FICTICIA, subraya en tres colores: cobertura, exclusión y obligación. Después reconstruye un siniestro simple desde el aviso hasta el pago.\n\nEn el laboratorio adversarial recibirás una póliza FICTICIA con una exclusión poco visible y un aviso de siniestro tardío: decide qué cambia en la cobertura y qué debes comprobar en la norma vigente. Después resuelve la evaluación aplicada y la integración reconstruyendo el recorrido completo de un siniestro, y no uses una IA para decidir si algo está cubierto: nunca es fuente.",
+ "como_estudiar": "Recorre el módulo en tres tandas: banca y créditos, mercado de valores y riesgos y tecnología. Para cada producto, haz una ficha con partes, documento, regulador y riesgo. Con un caso FICTICIO de pyme que pide un crédito y emite bonos, sigue el recorrido jurídico completo.\n\nEn el laboratorio adversarial te darán el relato FICTICIO de una pyme que pide un crédito y emite bonos, con un producto mal clasificado, por ejemplo un factoring tratado como préstamo, y una regla que ya no rige: márcalos y justifícalo con la fuente oficial. Luego resuelve la evaluación aplicada y la integración, y desconfía de las explicaciones de IA sobre criptoactivos y servicios fintech, que cambian rápido y nunca son fuente.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente de las normas sobre contrato de seguro y de las aseguradoras, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente de las normas bancarias, de valores y de servicios financieros, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
    "nombre": "Comisión para el Mercado Financiero",
-   "descripcion": "Supervisión de aseguradoras y corredores, y normas del sector.",
+   "descripcion": "Regulación y supervisión bancaria, de valores y de seguros.",
    "url": "https://www.cmfchile.cl"
   },
   {
+   "nombre": "Unidad de Análisis Financiero",
+   "descripcion": "Prevención del lavado de activos y del financiamiento del terrorismo, distinta de la Comisión para el Mercado Financiero.",
+   "url": "https://www.uaf.cl"
+  },
+  {
    "nombre": "Servicio Nacional del Consumidor",
-   "descripcion": "Reclamos y derechos del consumidor de seguros.",
+   "descripcion": "Derechos del consumidor financiero.",
    "url": "https://www.sernac.cl"
   },
   {
+   "nombre": "Servicio de Impuestos Internos",
+   "descripcion": "Efectos tributarios de operaciones financieras.",
+   "url": "https://www.sii.cl"
+  },
+  {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Resoluciones sobre cobertura, exclusiones e indemnización, que se citan con tribunal, rol y fecha.",
+   "descripcion": "Resoluciones sobre cobro de créditos, cheques y pagarés, que se citan con tribunal, rol y fecha.",
    "url": "https://www.pjud.cl"
   }
  ]

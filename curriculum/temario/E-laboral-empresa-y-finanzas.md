@@ -3,9 +3,9 @@
 
 # Bloque E · Laboral, empresa y finanzas
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -15,9 +15,9 @@
 <!-- cabecera:fin -->
 > Relaciones laborales, organización de la empresa, financiamiento, tributación, mercados y competencia.
 
-## 44 · Derecho del trabajo individual
+## 45 · Derecho del trabajo individual
 Objetivo: Comprender la relación individual de trabajo, sus modalidades, su terminación y los derechos del trabajador en Chile.
-Prerrequisitos: 17, 18
+Prerrequisitos: 18, 19
 - Principios del derecho del trabajo y fuentes laborales
 - Código del Trabajo: ámbito de aplicación y exclusiones
 - Concepto de trabajador y empleador
@@ -48,9 +48,9 @@ Prerrequisitos: 17, 18
 - Procedimiento de investigación de la Ley Karin: denuncia, entrevistas y resolución
 - Trabajadores de las artes y la cultura: régimen laboral y previsional
 
-## 45 · Derecho colectivo del trabajo
+## 46 · Derecho colectivo del trabajo
 Objetivo: Analizar la organización sindical, la negociación colectiva y la huelga en el sistema chileno.
-Prerrequisitos: 44
+Prerrequisitos: 45
 - Libertad sindical y estándares de la OIT
 - Organizaciones sindicales: constitución y tipos
 - Fuero sindical y protección de dirigentes
@@ -66,9 +66,9 @@ Prerrequisitos: 44
 - Reuniones de negociación colectiva: preparación, mesa y cierre del instrumento colectivo
 - Asambleas y reuniones sindicales: convocatoria, quórum y acta
 
-## 46 · Proceso laboral, seguridad social y riesgos del trabajo
-Objetivo: (La previsión social se profundiza en el módulo 87.) Dominar los procedimientos judiciales laborales y los sistemas de seguridad social y de accidentes del trabajo.
-Prerrequisitos: 26, 44
+## 47 · Proceso laboral, seguridad social y riesgos del trabajo
+Objetivo: (La previsión social se profundiza en el módulo 88.) Dominar los procedimientos judiciales laborales y los sistemas de seguridad social y de accidentes del trabajo.
+Prerrequisitos: 27, 45
 - Justicia laboral: tribunales y principios del proceso
 - Procedimiento de aplicación general
 - Procedimiento monitorio
@@ -93,9 +93,9 @@ Prerrequisitos: 26, 44
 - Cobro de cotizaciones previsionales: gestión extrajudicial y audiencias de cobranza
 - Procedimiento de tutela laboral en la práctica: indicios, audiencias y medidas cautelares
 
-## 47 · Sociedades y gobierno corporativo
+## 48 · Sociedades y gobierno corporativo
 Objetivo: Conocer los tipos societarios, su administración y las reglas de gobierno corporativo aplicables en Chile.
-Prerrequisitos: 19, 20
+Prerrequisitos: 20, 21
 - Contrato de sociedad y personalidad jurídica
 - Clasificación de las sociedades y sus elementos
 - Sociedad colectiva y sociedad en comandita
@@ -120,9 +120,9 @@ Prerrequisitos: 19, 20
 - Conflictos societarios y de administración: vías de solución
 - Constitución de sociedades y entrada y salida de socios: negociación y acuerdos
 
-## 48 · Contratos comerciales y fusiones y adquisiciones
+## 49 · Contratos comerciales y fusiones y adquisiciones
 Objetivo: Estructurar contratos mercantiles y operaciones de adquisición y reorganización empresarial.
-Prerrequisitos: 19, 47
+Prerrequisitos: 20, 48
 - Teoría general del contrato mercantil
 - Compraventa mercantil y suministro
 - Mandato y comisión mercantil
@@ -150,9 +150,9 @@ Prerrequisitos: 19, 47
 - Licitaciones privadas y procesos competitivos de contratación
 - Contratación comercial nacional e internacional: negociación con proveedores y clientes
 
-## 49 · Startups, venture capital y emprendimiento
+## 50 · Startups, venture capital y emprendimiento
 Objetivo: Aplicar el derecho societario y contractual a la creación y financiamiento de empresas de base tecnológica.
-Prerrequisitos: 47
+Prerrequisitos: 48
 - Elección de vehículo jurídico para emprender
 - Pacto de socios y fundadores
 - Propiedad intelectual y cesión de activos al emprendimiento
@@ -162,9 +162,9 @@ Prerrequisitos: 47
 - Valorización y cláusulas de protección del inversionista
 - Salidas del emprendimiento y financiamiento colectivo
 
-## 50 · Insolvencia, reorganización y cobranza
+## 51 · Insolvencia, reorganización y cobranza
 Objetivo: Manejar los procedimientos concursales y las herramientas de cobranza y recuperación de créditos.
-Prerrequisitos: 20, 26, 27
+Prerrequisitos: 21, 27, 28
 - Derecho de prenda general y preferencias de créditos
 - Cobranza extrajudicial y prescripción de deudas
 - Juicio ejecutivo y cumplimiento de títulos
@@ -183,9 +183,9 @@ Prerrequisitos: 20, 26, 27
 - Insolvencia y liquidación empresarial: coordinación de crisis con administradores y acreedores
 - Audiencias y reuniones del procedimiento concursal: votación y acuerdos de acreedores
 
-## 51 · Derecho tributario
+## 52 · Derecho tributario
 Objetivo: Comprender el sistema tributario chileno, sus principales impuestos y las reglas de aplicación e interpretación.
-Prerrequisitos: 17, 18
+Prerrequisitos: 18, 19
 - Principios constitucionales de la tributación
 - Potestad tributaria y fuentes del derecho tributario
 - Hecho gravado, obligación tributaria y sujetos
@@ -210,9 +210,9 @@ Prerrequisitos: 17, 18
 - Planificación tributaria lícita y cumplimiento
 - Impuesto de timbres y estampillas y operaciones de crédito de dinero
 
-## 52 · Litigación tributaria y aduanera
+## 53 · Litigación tributaria y aduanera
 Objetivo: Dominar los procedimientos de reclamación y defensa en materia tributaria y aduanera.
-Prerrequisitos: 26, 51
+Prerrequisitos: 27, 52
 - Fiscalización y proceso de auditoría tributaria
 - Procedimiento general de reclamaciones tributarias
 - Tribunales Tributarios y Aduaneros: competencia
@@ -226,9 +226,9 @@ Prerrequisitos: 26, 51
 - Audiencias ante los Tribunales Tributarios y Aduaneros: conciliación, prueba y vista
 - Diligencias probatorias y de fiscalización en materia tributaria y aduanera
 
-## 53 · Contabilidad, finanzas y peritaje económico
+## 54 · Contabilidad, finanzas y peritaje económico
 Objetivo: Leer información financiera y emplear herramientas económicas en la práctica jurídica y pericial.
-Prerrequisitos: 47
+Prerrequisitos: 48
 - Principios contables y normas de información financiera
 - Balance general y estado de resultados
 - Flujo de efectivo y patrimonio
@@ -242,9 +242,9 @@ Prerrequisitos: 47
 - Informe pericial: contenido y valoración probatoria
 - Detección de fraudes y análisis forense financiero
 
-## 54 · Banca, mercado de valores y fintech
+## 55 · Banca, mercado de valores y fintech
 Objetivo: Comprender la regulación bancaria, bursátil y de servicios financieros tecnológicos en Chile.
-Prerrequisitos: 19, 20, 47, 51
+Prerrequisitos: 20, 21, 48, 52
 - Sistema financiero chileno y sus reguladores
 - Ley General de Bancos y supervisión bancaria
 - Operaciones de crédito de dinero y contratos bancarios
@@ -264,9 +264,9 @@ Prerrequisitos: 19, 20, 47, 51
 - Protección de datos y finanzas abiertas
 - Hechos esenciales y deber de revelación en el mercado de valores: reserva y omisión de información
 
-## 55 · Seguros
+## 56 · Seguros
 Objetivo: Analizar el contrato de seguro, su regulación y los conflictos que genera.
-Prerrequisitos: 19, 20
+Prerrequisitos: 20, 21
 - Contrato de seguro: elementos y clasificación
 - Póliza, riesgo asegurable y declaración del riesgo
 - Interés asegurable y prima
@@ -277,9 +277,9 @@ Prerrequisitos: 19, 20
 - Corredores, liquidadores y supervisión de aseguradoras
 - Seguros obligatorios y liquidadores de siniestros
 
-## 56 · Libre competencia y protección del consumidor
+## 57 · Libre competencia y protección del consumidor
 Objetivo: Conocer la defensa de la libre competencia y los derechos de los consumidores en Chile.
-Prerrequisitos: 19, 51
+Prerrequisitos: 20, 52
 - Libre competencia: bien jurídico y principios
 - Mercado relevante y poder de mercado
 - Colusión y carteles

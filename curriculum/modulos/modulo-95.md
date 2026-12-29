@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 95 · Persuasión, retórica y comunicación jurídica
+# Módulo 95 · Emergencias, catástrofes y protección civil
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,173 +16,137 @@
 
 ![Módulo 95](../../assets/modulos/modulo-95.svg)
 
-**Bloque I · Materias especiales y transversales** · 26 clases (23 de contenido y 3 de cierre) · Clases 95-01–95-26 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 14 clases (11 de contenido y 3 de cierre) · Clases 95-01–95-14 · Jurisdicción principal: Chile
 
-[← Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · último módulo ⛔
+[← Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 96 →](modulo-96.md)
 
 ## 🎯 Objetivo
 
-aprender a convencer con método, claridad y límites éticos: retórica, narrativa del caso, negociación, comunicación con el cliente y con el público, y cómo llevar un caso a instancias superiores.
+analizar el marco jurídico de la gestión del riesgo, la respuesta a catástrofes y la reparación posterior.
 
 ## 📖 De qué trata
 
-Este módulo enseña a comunicar con eficacia y ética. Parte de la retórica clásica y de la manera de persuadir según el auditorio, y sigue con la narrativa del caso, el escrito y el alegato, el manejo de nervios y la relación con el cliente. Incluye negociación avanzada, comunicación pública, litigio estratégico, sesgos cognitivos, límites éticos y herramientas de preparación como los grupos focales. Termina con la gestión de crisis y la vocería institucional. Sirve para transformar un buen análisis en un mensaje claro.
+Este módulo trata de cómo el Derecho enfrenta las emergencias y los desastres. Presenta el sistema de protección civil y el servicio encargado de la gestión del riesgo, las zonas de catástrofe y los estados de excepción, y las responsabilidades del Estado y de privados. Revisa los seguros, la reconstrucción, el cambio climático y la migración climática, y termina con el régimen de los bomberos. Sirve para actuar con claridad antes, durante y después de una emergencia.
 
-Este módulo cierra el programa con el arte de convencer sin engañar. Parte por la retórica clásica y su vigencia en el Derecho y por los tres modos de persuasión: ethos, pathos y logos. Estudia al auditorio y el contexto: no se persuade igual a un juez, a un tribunal oral o a la contraparte. Sigue con la narrativa del caso, la estructura persuasiva de un escrito y de un alegato, y la persuasión escrita.
+Este módulo estudia cómo el Derecho enfrenta los desastres. Parte por el sistema nacional de protección civil y la gestión del riesgo, y por el servicio nacional de prevención y respuesta ante desastres. Explica qué es una zona de catástrofe, qué atribuciones extraordinarias permite y cuáles son los límites del estado de excepción por catástrofe.
 
-Luego abarca la presencia bajo presión, la entrevista inicial y la explicación de riesgos al cliente, la negociación avanzada y la negociación con asimetría de poder. Aparecen la comunicación pública y los medios, el escalamiento de un caso, la incidencia y el trabajo con comunidades y legisladores, los sesgos y emociones de quien decide y los límites éticos de la persuasión.
+Se estudian después las responsabilidades: la del Estado por omisión en emergencias y la de los privados en incendios y desastres. Siguen los mecanismos de reparación: seguros catastróficos, reconstrucción, propiedad y ordenamiento territorial. Una parte aborda el cambio climático: adaptación, litigio climático, desplazamiento, migración climática y protección internacional. La última clase trata del Cuerpo de Bomberos: su naturaleza jurídica, el voluntariado y su responsabilidad.
 
-Una serie práctica incluye grupos focales jurídicos, lluvia de ideas y planificación de escenarios, revisión de las vulnerabilidades propias, respuesta a imprevistos, gestión de crisis reputacional, vocería institucional y conducta en redes sociales. El módulo une todo el programa: se persuade mejor cuando se tiene razón, se conocen los hechos y se respetan límites éticos.
+El módulo enseña a pensar en tres tiempos: antes (prevención y planificación), durante (respuesta y atribuciones extraordinarias) y después (reparación y reconstrucción). Con casos FICTICIOS se practica la pregunta central: quién debía hacer qué, con qué poderes y con qué límites. Quien lo termina entiende cómo se protegen los derechos de las personas cuando todo parece urgente.
 
 ![Recorrido de las clases del módulo 95](../../assets/modulos/modulo-95-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Es el último módulo del programa. Sintetiza escritura, oratoria, prueba, ética y gestión en una competencia común: comunicar. Viene después de todos porque persuadir sin contenido es manipular, y el contenido se adquiere en los módulos anteriores.
+Este módulo sigue al de estadística, porque la gestión del riesgo es en buena parte una cuestión de probabilidades, y retoma el derecho de defensa y estados de excepción, y el de pesca y recursos, por los efectos de desastres en el litoral. Usa responsabilidad civil y del Estado, seguros y derecho administrativo.
 
-Da por sabidos los deberes de veracidad y probidad, la teoría del caso y las técnicas de redacción y de audiencia. Se apoya en estadística y sociología para entender al auditorio, y en emergencias para la comunicación en crisis.
+Da por sabidos los conceptos de responsabilidad extracontractual, estado de excepción y propiedad. No exige conocimientos técnicos de ingeniería o geología.
 
-No habilita un módulo siguiente, sino la práctica. Es un buen punto para volver al principio de la ruta con otra mirada: cómo se vería cada materia estudiada si hubiera que explicarla a un cliente, a un tribunal o a la prensa.
+Habilita el módulo final de persuasión y comunicación, que trata de la comunicación en crisis, y conecta con derechos humanos por el desplazamiento climático. Es de los módulos más integradores del bloque porque exige combinar casi todas las ramas: administrativo, civil, penal, seguros, territorial e internacional.
 
 ## 🧰 Antes de empezar
 
-Conviene llegar con los hábitos de los módulos de escritura y oratoria. No hace falta carisma natural: se enseña técnica. Se trabaja con casos FICTICIOS y ejercicios por parejas.
+Conviene recordar cómo se prueba la responsabilidad del Estado y cuáles son los requisitos de un estado de excepción. No se necesitan conocimientos científicos. Se trabaja con escenarios FICTICIOS: un incendio forestal, un sismo, un aluvión.
 
-Hábitos propios: antes de persuadir, define qué quieres que la audiencia piense, sienta o haga; investiga quién es y qué le importa; y revisa que tu mensaje sea veraz. Pregunta: ¿diría esto si estuviera frente a la otra parte y al tribunal?
+Hábitos propios: para cada emergencia, haz tres columnas, antes, durante y después, y anota las obligaciones de cada actor. Distingue siempre entre la autoridad que declara, la que coordina y la que ejecuta.
 
-La regla ética es central: la persuasión legítima apela a razones y emociones verdaderas; la manipulación engaña o explota debilidades. Las reglas sobre publicidad, secreto y declaraciones públicas se verifican en la fuente oficial al desarrollar la clase.
+Las atribuciones concretas, los plazos y las reglas de seguros y reconstrucción se verifican en la fuente oficial al desarrollar cada clase. No se citan números de normas ni cifras de desastres reales.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-95-01"></a>
-- **95-01 · Retórica clásica y su vigencia en el Derecho** — Presenta las ideas de la retórica antigua y su uso actual. Sirve para estructurar un discurso desde cero.  
-  <sub>[← 94-14](modulo-94.md#clase-94-14) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [95-02 →](#clase-95-02)</sub>
+- **95-01 · Sistema nacional de protección civil y gestión del riesgo** — Explica cómo se organiza el país para prevenir y enfrentar desastres. Sirve para ubicar funciones y coordinaciones.  
+  <sub>[← 94-16](modulo-94.md#clase-94-16) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [95-02 →](#clase-95-02)</sub>
 <a id="clase-95-02"></a>
-- **95-02 · Ethos, pathos y logos en el discurso jurídico** — Explica los tres modos clásicos de persuadir: credibilidad, emoción y razón. Se analizan con ejemplos FICTICIOS.  
+- **95-02 · Servicio nacional de prevención y respuesta ante desastres** — Describe las funciones del servicio y cómo se relaciona con otros organismos. Los detalles se verifican en la fuente oficial.  
   <sub>[← 95-01](#clase-95-01) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [95-03 →](#clase-95-03)</sub>
 <a id="clase-95-03"></a>
-- **95-03 · Auditorio y contexto: persuadir al juez, al tribunal oral, a la contraparte y al cliente** — Enseña a adaptar un mensaje a quien lo escucha. Sirve para no decir lo mismo a un juez y a un cliente.  
+- **95-03 · Zona de catástrofe y atribuciones extraordinarias** — Explica qué cambia cuando se declara una zona de catástrofe y qué atribuciones se otorgan. Los alcances exactos se verifican en la fuente oficial.  
   <sub>[← 95-02](#clase-95-02) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [95-04 →](#clase-95-04)</sub>
 <a id="clase-95-04"></a>
-- **95-04 · Narrativa del caso: hechos, personajes y coherencia** — Explica cómo ordenar los hechos para que el relato sea claro y creíble. Se practica con un caso FICTICIO.  
+- **95-04 · Estado de excepción por catástrofe y sus límites** — Presenta los límites constitucionales y el control de estas medidas. Sirve para evaluar si una restricción de derechos fue proporcional.  
   <sub>[← 95-03](#clase-95-03) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [95-05 →](#clase-95-05)</sub>
 <a id="clase-95-05"></a>
-- **95-05 · Estructura persuasiva del escrito y del alegato** — Presenta la estructura de un escrito y de un alegato, de la apertura al petitorio. Sirve para dar orden y fuerza a la presentación.  
+- **95-05 · Responsabilidad del Estado por omisión en emergencias** — Explica cuándo puede responder el Estado por no actuar ante un riesgo. Se estudia con ejemplos FICTICIOS y criterios generales.  
   <sub>[← 95-04](#clase-95-04) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [95-06 →](#clase-95-06)</sub>
 <a id="clase-95-06"></a>
-- **95-06 · Persuasión escrita: claridad, énfasis y economía del lenguaje** — Enseña a escribir con frases breves, énfasis bien puesto y sin relleno. Se practica con la reescritura de un párrafo FICTICIO.  
+- **95-06 · Responsabilidad de privados en incendios y desastres** — Analiza cuándo particulares pueden responder por daños en estos eventos. Se estudian requisitos y prueba.  
   <sub>[← 95-05](#clase-95-05) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [95-07 →](#clase-95-07)</sub>
 <a id="clase-95-07"></a>
-- **95-07 · Presencia bajo presión: nervios, tiempo e imprevistos en audiencia** — Presenta técnicas para respirar, ordenar ideas y adaptarse si algo sale mal. Sirve para audiencias reales con mayor calma.  
+- **95-07 · Seguros catastróficos y mecanismos de reparación** — Presenta qué cubren los seguros ante desastres y qué otros mecanismos existen. Sirve para comprender qué opciones existen para personas afectadas.  
   <sub>[← 95-06](#clase-95-06) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [95-08 →](#clase-95-08)</sub>
 <a id="clase-95-08"></a>
-- **95-08 · Entrevista inicial con el cliente: escucha, preguntas y expectativas** — Enseña a escuchar, preguntar y fijar expectativas realistas en la primera reunión, como ejercicio de comunicación persuasiva distinto de la admisión del cliente que se ve en la gestión del estudio. Se practica con simulaciones FICTICIAS.  
+- **95-08 · Reconstrucción, propiedad y ordenamiento territorial** — Explica cómo se maneja la propiedad y el territorio tras un desastre y qué reglas se aplican. Se verifican en la fuente oficial.  
   <sub>[← 95-07](#clase-95-07) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [95-09 →](#clase-95-09)</sub>
 <a id="clase-95-09"></a>
-- **95-09 · Explicar riesgos y alternativas al cliente en lenguaje claro** — Explica cómo exponer riesgos y opciones sin tecnicismos y sin prometer resultados. Sirve para que el cliente decida informado.  
+- **95-09 · Cambio climático, adaptación y litigio climático** — Presenta el cambio climático como problema jurídico y las vías de litigio. Se citan solo fuentes oficiales.  
   <sub>[← 95-08](#clase-95-08) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [95-10 →](#clase-95-10)</sub>
 <a id="clase-95-10"></a>
-- **95-10 · Negociación avanzada: intereses, alternativas y concesiones** — Presenta cómo preparar una negociación identificando intereses y alternativas. Sirve para negociar sin perder de vista el objetivo.  
+- **95-10 · Desplazamiento, migración climática y protección internacional** — Explica la situación de personas que se desplazan por causas climáticas y qué protección existe. Se analiza el vacío de los tratados.  
   <sub>[← 95-09](#clase-95-09) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [95-11 →](#clase-95-11)</sub>
 <a id="clase-95-11"></a>
-- **95-11 · Negociar con asimetría de poder y con partes difíciles** — Enseña estrategias cuando una parte tiene más poder o actúa con dureza. Se estudian límites éticos y legales.  
+- **95-11 · Cuerpo de Bomberos: naturaleza jurídica, voluntariado y responsabilidad** — Describe el estatuto de los bomberos, su carácter voluntario y qué responsabilidades se les atribuyen. Se verifica en la fuente oficial.  
   <sub>[← 95-10](#clase-95-10) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [95-12 →](#clase-95-12)</sub>
 <a id="clase-95-12"></a>
-- **95-12 · Comunicación pública y medios: hablar de un caso sin comprometerlo** — Explica cómo informar sobre un caso sin afectar a las partes ni el proceso. Sirve para evitar errores frente a la prensa.  
+- **95-12 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 95-11](#clase-95-11) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [95-13 →](#clase-95-13)</sub>
 <a id="clase-95-13"></a>
-- **95-13 · Escalar un caso: recursos, instancias superiores y litigio estratégico** — Presenta las opciones de recurrir a instancias superiores y la lógica del litigio estratégico. Se verifican las reglas procesales en la fuente oficial.  
+- **95-13 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 95-12](#clase-95-12) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [95-14 →](#clase-95-14)</sub>
 <a id="clase-95-14"></a>
-- **95-14 · Incidencia, campañas y trabajo con comunidades y legisladores** — Explica cómo se trabaja con comunidades y legisladores para impulsar cambios. Se enfatiza el respeto y la transparencia.  
-  <sub>[← 95-13](#clase-95-13) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [95-15 →](#clase-95-15)</sub>
-<a id="clase-95-15"></a>
-- **95-15 · Sesgos cognitivos y emociones de quien decide** — Presenta sesgos frecuentes y cómo influyen en quien decide. Sirve para anticipar objeciones y cuidar el propio juicio.  
-  <sub>[← 95-14](#clase-95-14) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [95-16 →](#clase-95-16)</sub>
-<a id="clase-95-16"></a>
-- **95-16 · Límites éticos de la persuasión: veracidad, manipulación y respeto al tribunal** — Explica por qué no se puede engañar al tribunal ni manipular al cliente y dónde está la frontera. Se verifican los deberes en la fuente oficial.  
-  <sub>[← 95-15](#clase-95-15) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [95-17 →](#clase-95-17)</sub>
-<a id="clase-95-17"></a>
-- **95-17 · Grupos focales jurídicos y pruebas de mensaje con público lego** — Enseña a probar un mensaje con personas legas antes de usarlo. Se advierte sobre la confidencialidad de los casos.  
-  <sub>[← 95-16](#clase-95-16) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [95-18 →](#clase-95-18)</sub>
-<a id="clase-95-18"></a>
-- **95-18 · Lluvia de ideas jurídica y planificación de escenarios** — Presenta técnicas para generar ideas y anticipar escenarios posibles, antes de fijar los argumentos. Sirve para preparar un caso sin quedarse en una sola línea.  
-  <sub>[← 95-17](#clase-95-17) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [95-19 →](#clase-95-19)</sub>
-<a id="clase-95-19"></a>
-- **95-19 · Revisión de los argumentos de la contraparte y de las vulnerabilidades propias** — Enseña a examinar con ojo crítico el planteamiento ajeno y el propio para hallar vacíos, una vez formulados. Sirve para llegar mejor preparado a una audiencia.  
-  <sub>[← 95-18](#clase-95-18) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [95-20 →](#clase-95-20)</sub>
-<a id="clase-95-20"></a>
-- **95-20 · Preparación de argumentos y respuesta a escenarios inesperados** — Explica cómo ensayar la presentación final de los argumentos y cómo reaccionar a un giro inesperado en la audiencia. Se practica con simulaciones FICTICIAS.  
-  <sub>[← 95-19](#clase-95-19) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [95-21 →](#clase-95-21)</sub>
-<a id="clase-95-21"></a>
-- **95-21 · Gestión de crisis reputacional y comunicación corporativa** — Presenta cómo responder ante un hecho que daña la imagen de una organización. Se destaca la coordinación con asesores jurídicos y la veracidad.  
-  <sub>[← 95-20](#clase-95-20) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [95-22 →](#clase-95-22)</sub>
-<a id="clase-95-22"></a>
-- **95-22 · Vocería institucional de fiscalías, defensorías y tribunales: qué se informa y qué no** — Explica qué información pueden entregar los voceros de estas instituciones y qué debe quedar reservada. Se verifican las reglas en la fuente oficial.  
-  <sub>[← 95-21](#clase-95-21) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [95-23 →](#clase-95-23)</sub>
-<a id="clase-95-23"></a>
-- **95-23 · Redes sociales y causas en curso: conducta del abogado y del cliente** — Presenta la prudencia al hablar de causas en redes sociales y los riesgos para el cliente y el proceso. Se analizan ejemplos FICTICIOS.  
-  <sub>[← 95-22](#clase-95-22) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [95-24 →](#clase-95-24)</sub>
-<a id="clase-95-24"></a>
-- **95-24 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 95-23](#clase-95-23) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [95-25 →](#clase-95-25)</sub>
-<a id="clase-95-25"></a>
-- **95-25 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 95-24](#clase-95-24) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [95-26 →](#clase-95-26)</sub>
-<a id="clase-95-26"></a>
-- **95-26 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 95-25](#clase-95-25) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · última clase ⛔</sub>
+- **95-14 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 95-13](#clase-95-13) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [96-01 →](modulo-96.md#clase-96-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Ethos, pathos y logos
+### Gestión del riesgo
 
-Son tres modos de persuadir: credibilidad de quien habla, emoción del auditorio y razonamiento lógico. Un buen alegato combina los tres.
+Es el conjunto de acciones para reducir la probabilidad y el efecto de un desastre. Es como el mantenimiento de un puente: se hace antes de que falle.
 
-### Narrativa del caso
+### Zona de catástrofe
 
-Es contar los hechos como una historia coherente, con personajes y secuencia, sin exagerar. Ejemplo FICTICIO: un contrato incumplido relatado en orden cronológico claro.
+Es un territorio declarado en situación de desastre, con reglas especiales para actuar rápido.
 
-### Negociación por intereses
+### Responsabilidad por omisión
 
-Se busca lo que las partes necesitan y no solo lo que piden, y se evalúan alternativas si no hay acuerdo.
+El Estado puede responder si no hizo lo que debía para prevenir o responder. Ejemplo FICTICIO: una alerta que no se emite a tiempo pese a datos disponibles.
 
-### Asimetría de poder
+### Seguro catastrófico
 
-Ocurre cuando una parte tiene más recursos o información. Exige estrategias para equilibrar sin recurrir a engaños.
+Es la cobertura frente a eventos como sismos o inundaciones, que reparte el riesgo entre muchas personas.
 
-### Límite ético
+### Litigio climático
 
-Persuadir es legítimo; manipular, mentir o presionar indebidamente no lo es. La veracidad y el respeto al otro son el límite.
+Son causas que usan el Derecho para exigir acciones frente al cambio climático, contra Estados o empresas.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que persuadir es manipular. | Persuadir con razones verdaderas es parte legítima de la profesión. |
-| Hablar de un caso en medios sin pensar en el proceso. | Se evalúan el secreto, la presunción de inocencia y el efecto en el cliente. |
-| Negociar sin conocer la alternativa. | Se define el mejor y el peor resultado fuera de la mesa. |
-| Usar emociones sin base en los hechos. | Las emociones se apoyan en hechos verdaderos. |
-| Responder a una crisis con improvisación. | Se preparan escenarios, mensajes y responsables. |
-| Publicar sobre una causa en redes sin criterio. | La conducta en redes tiene límites éticos y de reserva. |
+| Pensar que en una catástrofe el Estado puede todo. | Las atribuciones extraordinarias tienen requisitos, control y límites. |
+| Creer que la responsabilidad del Estado es automática. | Se exige un análisis de la falta de servicio y su relación con el daño. |
+| Ignorar a los privados. | Empresas y particulares también responden por incendios y daños. |
+| Confundir bomberos voluntarios con servicio público estatal. | Su naturaleza jurídica es particular; la clase la explica. |
+| Considerar la reconstrucción solo como obra física. | Involucra propiedad, ordenamiento y participación de las personas afectadas. |
+| Hablar de migración climática sin distinguir las categorías. | La protección internacional depende de reglas que se verifican en la fuente. |
 
 ## ✅ Al terminar podrás
 
-- estructurarás un mensaje persuasivo según el auditorio
-- construirás una narrativa de caso coherente y veraz
-- explicarás riesgos y alternativas al cliente con claridad
-- negociarás con método, incluso con asimetría de poder
-- comunicarás con medios sin comprometer el caso
-- reconocerás sesgos y emociones de quien decide
-- aplicarás límites éticos a la persuasión
+- describirás el sistema de protección civil y la gestión del riesgo
+- explicarás qué permite y qué limita una zona de catástrofe
+- distinguirás la responsabilidad del Estado y de los privados
+- entenderás los seguros catastróficos y la reparación
+- describirás reglas de reconstrucción y ordenamiento territorial
+- explicarás el litigio climático y la protección ante el desplazamiento
+- reconocerás el estatus jurídico del Cuerpo de Bomberos
 
 ## 📚 Cómo estudiar el módulo
 
-Haz el módulo en tres vueltas: mensaje, audiencias y situaciones difíciles. Para cada vuelta, graba o escribe un ejercicio de cinco minutos y evalúalo con una pauta de claridad, veracidad y respeto. Ensaya con compañeros y pide retroalimentación.
+Estudia en tres tiempos: prevención, respuesta y reparación. Para cada tiempo, arma una tabla con actores, obligaciones y controles. Aplica la tabla a un caso FICTICIO de incendio forestal.
 
-En el laboratorio adversarial somete un discurso generado por IA a una revisión crítica: busca exageraciones y datos sin fuente. La evaluación aplicada pide preparar una intervención ante un tribunal y una comunicación pública sobre el mismo caso. Cierra revisando tu propio portafolio y planificando cómo seguir aprendiendo.
+En el laboratorio adversarial verifica en la fuente oficial lo que una IA dice sobre atribuciones de emergencia. La evaluación aplicada pide analizar la responsabilidad en una emergencia con varios actores. Cierra anotando las normas que debes revisar por vigencia.
 
 ## 🏛️ Fuentes del módulo
 
@@ -190,10 +154,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Poder Judicial](https://www.pjud.cl) | Comunicación institucional y audiencias |
-| [Ministerio Público](https://www.fiscaliadechile.cl) | Vocería y comunicación de la persecución penal |
-| [Defensoría Penal Pública](https://www.dpp.cl) | Comunicación de la defensa |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Normas vigentes y tramitación de proyectos de ley |
+| [Servicio Nacional de Prevención y Respuesta ante Desastres](https://www.senapred.cl) | Sistema de gestión del riesgo |
+| [Contraloría General de la República](https://www.contraloria.cl) | Control de actos en emergencia |
+| [Consejo de Defensa del Estado](https://www.cde.cl) | Defensa de intereses del Estado en juicios |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de normas de emergencia |
+| [Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos](https://www.ohchr.org) | Derechos humanos y cambio climático |
 
 ## 🔗 Dónde encaja
 
@@ -201,10 +166,9 @@ Este módulo pertenece al [bloque I](../bloques/I/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 04 · Lógica, argumentación y falacias](modulo-04.md)
-- [Módulo 73 · Escritura jurídica y técnica legislativa](modulo-73.md)
-- [Módulo 74 · Oratoria, alegatos e interrogatorios](modulo-74.md)
-- [Módulo 77 · Ética y deontología profesional](modulo-77.md)
+- [Módulo 10 · Teoría de la Constitución y bases de la institucionalidad](modulo-10.md)
+- [Módulo 13 · Orgánica del Estado: poderes, Congreso y proceso legislativo](modulo-13.md)
+- [Módulo 56 · Seguros](modulo-56.md)
 
 ## 📚 Clases
 
@@ -212,79 +176,61 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 95-01 | Retórica clásica y su vigencia en el Derecho | contenido | planificada |
-| 95-02 | Ethos, pathos y logos en el discurso jurídico | contenido | planificada |
-| 95-03 | Auditorio y contexto: persuadir al juez, al tribunal oral, a la contraparte y al cliente | contenido | planificada |
-| 95-04 | Narrativa del caso: hechos, personajes y coherencia | contenido | planificada |
-| 95-05 | Estructura persuasiva del escrito y del alegato | contenido | planificada |
-| 95-06 | Persuasión escrita: claridad, énfasis y economía del lenguaje | contenido | planificada |
-| 95-07 | Presencia bajo presión: nervios, tiempo e imprevistos en audiencia | contenido | planificada |
-| 95-08 | Entrevista inicial con el cliente: escucha, preguntas y expectativas | contenido | planificada |
-| 95-09 | Explicar riesgos y alternativas al cliente en lenguaje claro | contenido | planificada |
-| 95-10 | Negociación avanzada: intereses, alternativas y concesiones | contenido | planificada |
-| 95-11 | Negociar con asimetría de poder y con partes difíciles | contenido | planificada |
-| 95-12 | Comunicación pública y medios: hablar de un caso sin comprometerlo | contenido | planificada |
-| 95-13 | Escalar un caso: recursos, instancias superiores y litigio estratégico | contenido | planificada |
-| 95-14 | Incidencia, campañas y trabajo con comunidades y legisladores | contenido | planificada |
-| 95-15 | Sesgos cognitivos y emociones de quien decide | contenido | planificada |
-| 95-16 | Límites éticos de la persuasión: veracidad, manipulación y respeto al tribunal | contenido | planificada |
-| 95-17 | Grupos focales jurídicos y pruebas de mensaje con público lego | contenido | planificada |
-| 95-18 | Lluvia de ideas jurídica y planificación de escenarios | contenido | planificada |
-| 95-19 | Revisión de los argumentos de la contraparte y de las vulnerabilidades propias | contenido | planificada |
-| 95-20 | Preparación de argumentos y respuesta a escenarios inesperados | contenido | planificada |
-| 95-21 | Gestión de crisis reputacional y comunicación corporativa | contenido | planificada |
-| 95-22 | Vocería institucional de fiscalías, defensorías y tribunales: qué se informa y qué no | contenido | planificada |
-| 95-23 | Redes sociales y causas en curso: conducta del abogado y del cliente | contenido | planificada |
-| 95-24 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 95-25 | Evaluación aplicada | cierre | planificada |
-| 95-26 | Integración y control de vigencia | cierre | planificada |
+| 95-01 | Sistema nacional de protección civil y gestión del riesgo | contenido | planificada |
+| 95-02 | Servicio nacional de prevención y respuesta ante desastres | contenido | planificada |
+| 95-03 | Zona de catástrofe y atribuciones extraordinarias | contenido | planificada |
+| 95-04 | Estado de excepción por catástrofe y sus límites | contenido | planificada |
+| 95-05 | Responsabilidad del Estado por omisión en emergencias | contenido | planificada |
+| 95-06 | Responsabilidad de privados en incendios y desastres | contenido | planificada |
+| 95-07 | Seguros catastróficos y mecanismos de reparación | contenido | planificada |
+| 95-08 | Reconstrucción, propiedad y ordenamiento territorial | contenido | planificada |
+| 95-09 | Cambio climático, adaptación y litigio climático | contenido | planificada |
+| 95-10 | Desplazamiento, migración climática y protección internacional | contenido | planificada |
+| 95-11 | Cuerpo de Bomberos: naturaleza jurídica, voluntariado y responsabilidad | contenido | planificada |
+| 95-12 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 95-13 | Evaluación aplicada | cierre | planificada |
+| 95-14 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-29 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
+25 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
 
-- **[alegato ante tribunal superior](../../docs/glosarios/letra-a.md):** Exposición oral de los abogados ante los jueces que revisan una resolución.
-- **[alegato de clausura](../../docs/glosarios/letra-a.md):** Discurso final del abogado, que resume por qué el tribunal debe darle la razón.
-- **[argumento de hombre de paja](../../docs/glosarios/letra-a.md):** Deformar la postura del contrario para atacarla más fácilmente.
-- **[auditorio](../../docs/glosarios/letra-a.md):** Personas a quienes se dirige un discurso.
-- **[concesión](../../docs/glosarios/letra-c.md):** Ceder algo en una negociación a cambio de otra cosa.
-- **[contraargumento](../../docs/glosarios/letra-c.md):** Argumento que se opone a otro para debilitarlo.
-- **[entrevista inicial](../../docs/glosarios/letra-e.md):** Primera conversación con el cliente para entender su problema.
-- **[ethos, pathos y logos](../../docs/glosarios/letra-e.md):** Tres formas de convencer: con credibilidad, con emoción y con razones.
-- **[exordio](../../docs/glosarios/letra-e.md):** Introducción de un discurso que capta la atención.
-- **[falacia ad hominem](../../docs/glosarios/letra-f.md):** Atacar a la persona que opina en vez de responder a lo que dice.
-- **[incidencia](../../docs/glosarios/letra-i.md):** Esfuerzo organizado para influir en leyes, políticas o decisiones públicas.
-- **[informe al cliente](../../docs/glosarios/letra-i.md):** Explicación escrita u oral al cliente sobre el estado y riesgos de su caso.
-- **[intereses y alternativas](../../docs/glosarios/letra-i.md):** Lo que importa a cada parte y lo que haría si no hay acuerdo.
-- **[litigio de alto impacto](../../docs/glosarios/letra-l.md):** Caso elegido para producir un cambio más allá de las partes.
-- **[manipulación](../../docs/glosarios/letra-m.md):** Influir en alguien engañándolo o aprovechándose de sus debilidades.
-- **[mejor alternativa a un acuerdo negociado](../../docs/glosarios/letra-m.md):** La mejor opción que tienes si la negociación fracasa.
-- **[narrativa del caso](../../docs/glosarios/letra-n.md):** Contar los hechos de un caso como una historia coherente y clara.
-- **[negociación basada en intereses](../../docs/glosarios/letra-n.md):** Negociar atendiendo a lo que cada parte realmente necesita, no solo a lo que pide.
-- **[negociación distributiva](../../docs/glosarios/letra-n.md):** Negociación donde lo que gana una parte lo pierde la otra, como discutir solo el precio.
-- **[negociación integrativa](../../docs/glosarios/letra-n.md):** Negociación que busca soluciones que beneficien a ambas partes, descubriendo qué le importa a cada una.
-- **[oratoria forense](../../docs/glosarios/letra-o.md):** Arte de hablar en juicios y audiencias de manera clara, ordenada y convincente.
-- **[peroración](../../docs/glosarios/letra-p.md):** Cierre de un discurso que resume y apela a la decisión.
-- **[posición e interés](../../docs/glosarios/letra-p.md):** La posición es lo que alguien exige; el interés es la necesidad o razón que hay detrás.
-- **[refutación](../../docs/glosarios/letra-r.md):** Mostrar con razones que un argumento es incorrecto.
-- **[refutación de argumentos](../../docs/glosarios/letra-r.md):** Responder punto por punto a lo que sostiene la parte contraria.
-- **[retórica](../../docs/glosarios/letra-r.md):** Arte de hablar o escribir para convencer.
-- **[retórica forense](../../docs/glosarios/letra-r.md):** Arte de persuadir en el ámbito judicial.
-- **[sesgo cognitivo](../../docs/glosarios/letra-s.md):** Error mental habitual que nos hace razonar o decidir con inclinaciones sin darnos cuenta.
-- **[vocería pública](../../docs/glosarios/letra-v.md):** Hablar a la prensa o al público sobre un caso con cuidado.
+- **[adaptación al cambio climático](../../docs/glosarios/letra-a.md):** Ajustes para reducir daños del cambio climático.
+- **[alerta temprana](../../docs/glosarios/letra-a.md):** Aviso anticipado para que la población se proteja.
+- **[amenaza natural](../../docs/glosarios/letra-a.md):** Fenómeno como un terremoto o inundación que puede causar daño.
+- **[bombero voluntario](../../docs/glosarios/letra-b.md):** Persona que combate incendios y atiende emergencias sin sueldo.
+- **[Cuerpo de Bomberos](../../docs/glosarios/letra-c.md):** Institución voluntaria que combate incendios y atiende emergencias.
+- **[daño por caso fortuito](../../docs/glosarios/letra-d.md):** Daño inevitable por un hecho imprevisto, que puede eximir de responsabilidad.
+- **[desastre](../../docs/glosarios/letra-d.md):** Daño muy grande causado por un fenómeno natural o humano.
+- **[desplazado ambiental](../../docs/glosarios/letra-d.md):** Persona que debe dejar su hogar por causas ambientales.
+- **[emergencia](../../docs/glosarios/letra-e.md):** Situación grave y repentina que exige actuar rápido.
+- **[emergencia sanitaria](../../docs/glosarios/letra-e.md):** Situación grave de salud pública en que la autoridad puede tomar medidas excepcionales.
+- **[estados de excepción constitucional](../../docs/glosarios/letra-e.md):** Situaciones graves, como guerra o catástrofe, en que la Constitución permite restringir temporalmente algunos derechos.
+- **[evacuación](../../docs/glosarios/letra-e.md):** Salida ordenada de personas de una zona peligrosa.
+- **[fuerza mayor](../../docs/glosarios/letra-f.md):** Hecho imprevisible que no se puede resistir, como un terremoto.
+- **[gestión del riesgo de desastres](../../docs/glosarios/letra-g.md):** Forma de prevenir y reducir daños por catástrofes.
+- **[incendio forestal](../../docs/glosarios/letra-i.md):** Fuego que se propaga en bosques o campos.
+- **[litigio climático](../../docs/glosarios/letra-l.md):** Juicio para exigir acciones frente al cambio climático.
+- **[mitigación del cambio climático](../../docs/glosarios/letra-m.md):** Acciones para reducir emisiones que causan el cambio climático.
+- **[plan de emergencia](../../docs/glosarios/letra-p.md):** Documento que dice qué hacer ante una emergencia.
+- **[protección civil](../../docs/glosarios/letra-p.md):** Sistema para proteger a las personas y bienes ante desastres.
+- **[reconstrucción](../../docs/glosarios/letra-r.md):** Reparación y levantamiento de lo destruido por un desastre.
+- **[seguro catastrófico](../../docs/glosarios/letra-s.md):** Seguro que cubre terremoto, tsunami y otras catástrofes.
+- **[seguro contra incendio](../../docs/glosarios/letra-s.md):** Seguro que cubre daños por fuego.
+- **[Servicio Nacional de Prevención y Respuesta ante Desastres](../../docs/glosarios/letra-s.md):** Servicio público que coordina el manejo de emergencias.
+- **[vulnerabilidad](../../docs/glosarios/letra-v.md):** Condición que hace más probable sufrir daño por un desastre.
+- **[zona de catástrofe](../../docs/glosarios/letra-z.md):** Área declarada afectada por un desastre.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 95-24. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 95-25, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 95-12. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 95-13, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Litigación](../../rutas/litigacion.md)
-- [Judicatura](../../rutas/judicatura.md)
-- [Abogado interno de empresa](../../rutas/abogado-in-house.md)
-- [Comunicación y persuasión jurídica](../../rutas/comunicacion-persuasion.md)
+- [Ambiental](../../rutas/ambiental.md)
+- [Emergencias y protección civil](../../rutas/emergencias-proteccion-civil.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

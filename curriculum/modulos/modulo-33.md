@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 33 · Proceso penal: etapas y garantías
+# Módulo 33 · Derecho penal especial
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,200 +16,211 @@
 
 ![Módulo 33](../../assets/modulos/modulo-33.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 35 clases (32 de contenido y 3 de cierre) · Clases 33-01–33-35 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 40 clases (37 de contenido y 3 de cierre) · Clases 33-01–33-40 · Jurisdicción principal: Chile
 
 [← Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 34 →](modulo-34.md)
 
 ## 🎯 Objetivo
 
-Dominar las etapas del proceso penal chileno, sus actores y las garantías del debido proceso.
+Analizar los tipos penales por bien jurídico protegido, con sus elementos, problemas y penalidad.
 
 ## 📖 De qué trata
 
-Estudia las etapas del proceso penal, desde la denuncia hasta el juicio oral y los procedimientos especiales. Cubre cautelares, salidas alternativas, prueba ilícita y el mapa de audiencias. Sirve para saber en qué etapa está un caso y qué garantías protegen a cada persona.
+Recorre los delitos en particular: contra la vida, la libertad, la integridad sexual, el honor, el patrimonio, la fe pública, la función pública, la seguridad y la administración de justicia. Sirve para identificar qué figura aplica a un hecho y qué la distingue de otras parecidas.
 
-Este módulo recorre el proceso penal chileno como un camino con estaciones. Parte con una pregunta de historia: por qué el país cambió un sistema escrito y reservado por uno acusatorio, con audiencias orales y públicas, y qué ganó la persona imputada con ese cambio. También distingue las clases de acción penal: pública, privada y la figura «mixta» que menciona el título de la clase, cuya existencia y alcance se confirman en la fuente oficial al desarrollarla. Desde ahí presenta los principios del sistema acusatorio, el debido proceso, la presunción de inocencia, la competencia del juez de garantía y los sujetos que intervienen, para que el lector sepa quién es quién antes de seguir el expediente.
+Este módulo aplica la teoría del delito a los delitos concretos que más aparecen en la práctica. Recorre los bienes jurídicos protegidos por orden: la vida (homicidios, infanticidio, aborto), la integridad corporal (lesiones), la libertad (amenazas, coacciones, secuestro), la libertad e indemnidad sexual, el honor, y la propiedad (robo, hurto, estafa, apropiación indebida, receptación, abigeato). Los daños y el incendio comparten clase, pero protegen intereses distintos: la propiedad ajena, en un caso, y la seguridad de personas y bienes frente al fuego, en el otro; la clase explica cómo separarlos y se verifica en la fuente oficial.
 
-La segunda parte sigue el orden real de un caso FICTICIO. Se inicia con una denuncia o una querella, se investiga, se formaliza, se discuten medidas cautelares como la prisión preventiva y sus alternativas, se controla la detención y se ofrecen salidas como la suspensión condicional o los acuerdos reparatorios. Luego viene el cierre de la investigación, la acusación, la preparación del juicio oral, la exclusión de prueba ilícita y el juicio mismo.
+Luego pasa a los delitos contra la fe pública y el orden público, los delitos de funcionarios (cohecho, tráfico de influencias, negociación incompatible, enriquecimiento ilícito), los de tránsito y conducción bajo la influencia del alcohol, y los que afectan la seguridad del Estado y el terrorismo. Cierra con delitos contra la administración de justicia, como el falso testimonio, la denuncia calumniosa y el quebrantamiento de condena, y con el maltrato a animales.
 
-La tercera parte muestra que no todo caso termina en un juicio oral largo: el procedimiento simplificado, el monitorio, el abreviado, el de acción penal privada y los juzgados de policía local son carriles distintos, cada uno con su propio ritmo. La clase que menciona la justicia vecinal se desarrolla verificando en la fuente oficial qué existe hoy en vigor y qué es todavía proyecto, sin darlo por establecido. El módulo cierra con un mapa de todas las audiencias y su secuencia, para ubicar en qué etapa está un caso y qué garantías protegen a cada persona en ese momento.
-
-Para quien estudia, el provecho es doble. Puede leer una causa penal sin perderse y puede detectar dónde una actuación se aparta del camino previsto. Las clases están planificadas: explican y comparan, y cada regla concreta se verifica en la fuente oficial al desarrollar la clase.
+El módulo enseña a identificar, para cada delito, el bien jurídico, el verbo rector, los elementos del tipo, las formas agravadas o atenuadas y las diferencias con delitos parecidos. Los casos son FICTICIOS. Las penas y artículos exactos se verifican en la fuente oficial vigente.
 
 ![Recorrido de las clases del módulo 33](../../assets/modulos/modulo-33-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo es la puerta del proceso penal y su único prerrequisito es Ley penal y teoría del delito. Sin saber qué es un delito y qué garantías limitan al Estado, las etapas del proceso se memorizan sin entenderse. Por eso queda después de ese módulo y antes de todo lo que es práctica procesal.
+Requiere los dos módulos anteriores del bloque penal: Ley penal y teoría del delito (las categorías de análisis) y Penas y consecuencias jurídicas (qué ocurre tras la condena). Aquí se usan ambos.
 
-Dialoga con los módulos siguientes del bloque. Litigación penal y juicio oral toma las audiencias que aquí se describen y enseña a intervenir en ellas. Ministerio Público, defensa, querellante y víctima profundiza a los sujetos que aquí solo se presentan. Policías e investigación criminal explica cómo se produce la prueba que luego se discute en la audiencia de exclusión. Crimen organizado y Responsabilidad penal adolescente y ejecución de penas también parten de las etapas que este módulo ordena.
-
-También es el punto donde las garantías estudiadas en los módulos de derecho público, como el derecho a defensa, el plazo razonable, el juez imparcial y el control judicial de la libertad, se vuelven pasos concretos de un procedimiento.
+Prepara Procesal penal y Litigación penal, donde se debe probar cada elemento del tipo, y los módulos de delitos económicos, de la empresa y de funcionarios públicos, que profundizan algunos de los delitos aquí presentados. Por eso se ubica al cierre del tramo de fundamentos penales y antes de la investigación y el proceso.
 
 ## 🧰 Antes de empezar
 
-Conviene llegar con claridad sobre tres ideas del módulo anterior de teoría del delito: tipicidad, culpabilidad y la diferencia entre delito y pena. No se necesita saber litigar ni haber pisado un tribunal, y tampoco hace falta memorizar plazos: en este módulo se aprende el orden de las etapas y la lógica de cada una.
+Es un módulo extenso, con muchos delitos. No intentes memorizarlos todos de una vez: estudia por familias de bienes jurídicos y compara los parecidos (robo y hurto, estafa y fraude, lesiones y homicidio frustrado).
 
-Un hábito útil es dibujar la línea del tiempo de un caso FICTICIO a medida que avanzas: denuncia, investigación, formalización, cautelares, cierre, acusación, juicio. Cada vez que aparezca una audiencia nueva, ubícala en esa línea y anota quién pide qué y quién decide. Cuando una clase dependa de una regla exacta de plazo o de requisito, anótala como pendiente y verifícala en la fuente oficial antes de usarla.
+Mantén un tono sobrio. Algunos temas (delitos sexuales, violencia, aborto) son sensibles y se tratan con rigor técnico y respeto. Los ejemplos son FICTICIOS y sin detalles gráficos. Las descripciones típicas y las penas se verifican en la fuente oficial con fecha de consulta, nunca de memoria.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-33-01"></a>
-- **33-01 · Evolución del proceso penal chileno y la reforma procesal** — Recorre cómo se pasó de un proceso escrito y reservado a uno oral y público, y qué problemas buscó resolver esa reforma. Sirve para entender por qué las reglas actuales son como son.  
-  <sub>[← 32-40](modulo-32.md#clase-32-40) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-02 →](#clase-33-02)</sub>
+- **33-01 · Delitos contra la vida: homicidio simple y calificado** — Estudia el homicidio simple y las formas calificadas, y qué circunstancias hacen más grave quitar la vida a otra persona. Sirve para distinguir el homicidio de otros delitos contra la vida.  
+  <sub>[← 32-13](modulo-32.md#clase-32-13) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-02 →](#clase-33-02)</sub>
 <a id="clase-33-02"></a>
-- **33-02 · Principios del sistema acusatorio** — Presenta las ideas que organizan el proceso penal acusatorio, como separar a quien investiga de quien juzga, la oralidad y la contradicción. Sirve para comprender por qué cada actor tiene un rol distinto.  
+- **33-02 · Parricidio y femicidio** — Explica por qué el parricidio y el femicidio se tratan aparte del homicidio, según la relación entre autor y víctima y el contexto. Sirve para identificar los elementos que los diferencian.  
   <sub>[← 33-01](#clase-33-01) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-03 →](#clase-33-03)</sub>
 <a id="clase-33-03"></a>
-- **33-03 · Debido proceso y presunción de inocencia** — Explica qué protege el debido proceso en el proceso penal y qué significa tratar a una persona como inocente mientras no haya sentencia. Sirve para evaluar si una actuación respeta las garantías.  
+- **33-03 · Infanticidio, aborto y su regulación** — Presenta con enfoque técnico y neutral cómo el Derecho penal trata el infanticidio y el aborto, y qué debate jurídico rodea esta materia. Sirve para comprender su regulación sin tomar posición ideológica.  
   <sub>[← 33-02](#clase-33-02) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-04 →](#clase-33-04)</sub>
 <a id="clase-33-04"></a>
-- **33-04 · Competencia penal y jueces de garantía** — Estudia qué tribunales conocen un caso penal y qué hace el juez de garantía, que vela por los derechos de las personas durante la investigación. Sirve para saber ante quién se plantea cada petición.  
+- **33-04 · Auxilio al suicidio y homicidio en riña** — Estudia dos figuras de muerte con particularidades: ayudar a que otra persona se quite la vida y causar la muerte en una riña. Sirve para ver cómo cambia la responsabilidad cuando intervienen varias personas.  
   <sub>[← 33-03](#clase-33-03) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-05 →](#clase-33-05)</sub>
 <a id="clase-33-05"></a>
-- **33-05 · Sujetos procesales y sus roles** — Presenta quiénes intervienen en el proceso (fiscal, imputado, defensor, víctima, querellante, tribunal) y qué papel cumple cada uno. Sirve para identificar con quién se debe actuar en cada etapa.  
+- **33-05 · Lesiones y su gradación** — Explica cómo el Derecho gradúa las lesiones según la gravedad del daño y la secuela, y por qué la lesión leve se trata distinto de la grave. Sirve para clasificar un caso de lesiones con un informe médico.  
   <sub>[← 33-04](#clase-33-04) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-06 →](#clase-33-06)</sub>
 <a id="clase-33-06"></a>
-- **33-06 · Acción penal pública, privada y mixta** — Compara las clases de acción penal según quién puede ejercerla (el Ministerio Público, la víctima o ambos, según el delito) y qué efecto tiene cada una. La denominación exacta, incluida la «mixta» del título, se verifica en la fuente oficial al desarrollar la clase.  
+- **33-06 · Delitos contra la libertad: secuestro y sustracción de menores** — Presenta los delitos que afectan la libertad de movimiento, como el secuestro y la sustracción de menores, y qué los diferencia de una simple retención. Sirve para identificar cuándo hay privación ilegítima de libertad.  
   <sub>[← 33-05](#clase-33-05) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-07 →](#clase-33-07)</sub>
 <a id="clase-33-07"></a>
-- **33-07 · Inicio del procedimiento: denuncia y querella** — Explica cómo llega un hecho al sistema, por denuncia de cualquier persona o por querella de quien quiere ser parte. Sirve para entender qué cambia entre avisar de un delito y litigar como querellante.  
+- **33-07 · Amenazas y coacciones** — Compara amenazar con un mal y obligar a otro a hacer o no hacer algo, y explica qué hace punible cada conducta. Sirve para separar la discusión acalorada del delito.  
   <sub>[← 33-06](#clase-33-06) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-08 →](#clase-33-08)</sub>
 <a id="clase-33-08"></a>
-- **33-08 · Investigación formalizada y desformalizada** — Compara una investigación que ya se comunicó al imputado con la que todavía se lleva sin comunicarlo, y qué consecuencias tiene para su defensa. Sirve para saber en qué momento se conocen los antecedentes.  
+- **33-08 · Delitos contra la integridad de niños, niñas y adolescentes** — Explica por qué niños, niñas y adolescentes tienen una protección reforzada frente a agresiones y abandonos, y qué conductas la ley sanciona de manera especial. Sirve para reconocer las figuras que los protegen.  
   <sub>[← 33-07](#clase-33-07) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-09 →](#clase-33-09)</sub>
 <a id="clase-33-09"></a>
-- **33-09 · Principio de oportunidad y facultad de no investigar** — Estudia cuándo el fiscal puede decidir no seguir una investigación y qué controles existen sobre esa decisión. Sirve para entender por qué no todo hecho denunciado llega a juicio.  
+- **33-09 · Delitos contra la libertad e indemnidad sexual** — Presenta qué se protege con los delitos sexuales, que son la libertad de decidir y la indemnidad de quienes no pueden consentir, con enfoque técnico y respetuoso. Sirve para entender la estructura común antes de ver cada figura.  
   <sub>[← 33-08](#clase-33-08) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-10 →](#clase-33-10)</sub>
 <a id="clase-33-10"></a>
-- **33-10 · Formalización de la investigación** — Explica el acto en que el fiscal comunica al imputado, ante el juez, que lo investiga por un delito, y qué efectos produce. Sirve para distinguir formalizar de acusar y de condenar.  
+- **33-10 · Violación, abuso sexual y estupro: tipos y prueba** — Estudia violación, abuso sexual y estupro, cómo se diferencian según la edad y la forma de la conducta, y cómo se prueba el hecho, con enfoque estrictamente jurídico. Sirve para entender las dificultades de la prueba en estos delitos.  
   <sub>[← 33-09](#clase-33-09) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-11 →](#clase-33-11)</sub>
 <a id="clase-33-11"></a>
-- **33-11 · Medidas cautelares personales** — Presenta qué son las medidas que limitan la libertad de la persona durante el proceso, para qué se usan y qué las justifica. Sirve para entender por qué deben ser excepcionales y proporcionales.  
+- **33-11 · Acoso sexual, exhibicionismo y otros delitos sexuales menores** — Explica figuras sexuales de menor gravedad, como el acoso, el exhibicionismo y otras conductas, y en qué se diferencian de los delitos mayores. Sirve para ubicar el límite entre una falta, un delito y una infracción laboral.  
   <sub>[← 33-10](#clase-33-10) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-12 →](#clase-33-12)</sub>
 <a id="clase-33-12"></a>
-- **33-12 · Medidas cautelares personales distintas de la prisión preventiva** — Estudia las cautelares menos gravosas que la cárcel, como el arresto domiciliario o la firma periódica. Sirve para ver que la prisión preventiva no es la única opción del tribunal.  
+- **33-12 · Delitos contra la inviolabilidad del domicilio y la intimidad** — Estudia las conductas que invaden el hogar o la vida privada, como entrar sin permiso o apropiarse de comunicaciones ajenas. Sirve para entender cómo el Derecho protege el espacio íntimo de las personas.  
   <sub>[← 33-11](#clase-33-11) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-13 →](#clase-33-13)</sub>
 <a id="clase-33-13"></a>
-- **33-13 · Prisión preventiva y sus requisitos** — Explica qué debe demostrar el fiscal para que el juez ordene que una persona espere el juicio en prisión. Sirve para analizar si una petición de prisión preventiva cumple los requisitos.  
+- **33-13 · Delitos contra el honor: injuria y calumnia** — Compara atribuir un hecho falso y delictivo a otra persona con ofenderla en su honra, y explica cómo la libertad de expresión limita estos delitos. Sirve para distinguir crítica legítima de ofensa punible.  
   <sub>[← 33-12](#clase-33-12) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-14 →](#clase-33-14)</sub>
 <a id="clase-33-14"></a>
-- **33-14 · Audiencia de revisión, sustitución y apelación de cautelares** — Estudia cómo se pide que una cautelar se cambie, termine o se revise cuando cambian las circunstancias, y cómo se reclama una decisión ante un tribunal superior. Sirve para entender que estas decisiones no son definitivas.  
+- **33-14 · Hurto y robo con fuerza** — Distingue tomar una cosa sin fuerza de tomarla venciendo una protección, como una cerradura, y qué elementos separan hurto de robo con fuerza. Sirve para calificar correctamente delitos de apropiación.  
   <sub>[← 33-13](#clase-33-13) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-15 →](#clase-33-15)</sub>
 <a id="clase-33-15"></a>
-- **33-15 · Medidas cautelares reales** — Presenta las medidas que recaen sobre bienes, como inmovilizar o asegurar objetos o dinero, para evitar que se pierdan. Sirve para distinguirlas de las medidas que afectan a la persona.  
+- **33-15 · Robo en lugar habitado, no habitado y por sorpresa** — Compara cómo cambia el robo según el lugar donde ocurre y la forma de sustracción, y por qué la ley considera más grave entrar a una casa habitada. Sirve para identificar el tipo de robo en un caso FICTICIO.  
   <sub>[← 33-14](#clase-33-14) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-16 →](#clase-33-16)</sub>
 <a id="clase-33-16"></a>
-- **33-16 · Detención y control de detención** — Explica cuándo se puede detener a una persona y cómo el juez controla que la detención haya sido legal. Sirve para identificar los derechos de quien es detenido; los plazos se verifican en la fuente oficial.  
+- **33-16 · Robo con violencia o intimidación** — Explica por qué el uso de violencia o intimidación hace del robo un delito más grave y qué distingue ambas formas de presión. Sirve para entender la mayor pena y la protección de las personas, además del patrimonio.  
   <sub>[← 33-15](#clase-33-15) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-17 →](#clase-33-17)</sub>
 <a id="clase-33-17"></a>
-- **33-17 · Acción de amparo ante el juez de garantía** — Estudia la acción con que una persona detenida o amenazada en su libertad pide al juez que revise la legalidad de su situación. Sirve para conocer una herramienta rápida de defensa de la libertad.  
+- **33-17 · Receptación y abigeato** — Estudia dos delitos con contexto propio: quien recibe o guarda cosas de origen delictivo y quien sustrae ganado. Sirve para ver cómo la ley protege el patrimonio más allá del robo y el hurto.  
   <sub>[← 33-16](#clase-33-16) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-18 →](#clase-33-18)</sub>
 <a id="clase-33-18"></a>
-- **33-18 · Salidas alternativas: suspensión condicional del procedimiento** — Explica cómo un caso puede terminar sin juicio cuando la persona cumple condiciones durante un tiempo. Sirve para entender qué gana el imputado y qué se compromete a hacer.  
+- **33-18 · Usurpación y delitos contra la propiedad inmueble** — Presenta cómo el Derecho penal protege la propiedad de los inmuebles frente a ocupaciones o alteraciones de límites. Sirve para distinguir un conflicto civil de posesión de un delito.  
   <sub>[← 33-17](#clase-33-17) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-19 →](#clase-33-19)</sub>
 <a id="clase-33-19"></a>
-- **33-19 · Acuerdos reparatorios** — Presenta los acuerdos entre imputado y víctima para reparar el daño y terminar el caso, y en qué clase de delitos caben. Sirve para entender una salida que depende de la voluntad de la víctima.  
+- **33-19 · Estafa y otros engaños** — Explica cuándo el engaño que lleva a una persona a entregar bienes es delito, y por qué un simple incumplimiento de un contrato no lo es. Sirve para separar el fraude de la deuda impaga.  
   <sub>[← 33-18](#clase-33-18) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-20 →](#clase-33-20)</sub>
 <a id="clase-33-20"></a>
-- **33-20 · Salidas alternativas: condiciones, incumplimiento y revocación** — Estudia qué ocurre si la persona no cumple las condiciones de una salida alternativa y cómo se revoca. Sirve para comprender que estas salidas tienen consecuencias si se incumplen.  
+- **33-20 · Apropiación indebida y administración desleal** — Compara quedarse con lo que se recibió para devolver o administrar con perjudicar el patrimonio ajeno que se tenía a cargo. Sirve para distinguir delitos que parten de una confianza previa.  
   <sub>[← 33-19](#clase-33-19) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-21 →](#clase-33-21)</sub>
 <a id="clase-33-21"></a>
-- **33-21 · Cierre de la investigación y decisiones del fiscal** — Explica qué decisiones puede tomar el fiscal al terminar de investigar: acusar, pedir sobreseimiento o no perseverar. Sirve para ver el punto en que se define si hay juicio.  
+- **33-21 · Daños e incendio** — Distingue destruir o deteriorar bienes ajenos de provocar un incendio, que pone en riesgo a las personas y no solo al patrimonio. La clase explica por qué se estudian juntos y en qué se diferencian sus bienes jurídicos.  
   <sub>[← 33-20](#clase-33-20) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-22 →](#clase-33-22)</sub>
 <a id="clase-33-22"></a>
-- **33-22 · Sobreseimiento y su impugnación** — Presenta cuándo el tribunal pone fin al proceso sin condena por razones jurídicas y cómo se puede reclamar esa decisión. Sirve para distinguir el sobreseimiento de la absolución.  
+- **33-22 · Delitos de falsedad: falsificación de instrumentos** — Estudia cómo se sanciona falsificar o usar documentos falsos, y por qué importa tanto la confianza en lo que un documento acredita. Sirve para distinguir instrumentos públicos de privados.  
   <sub>[← 33-21](#clase-33-21) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-23 →](#clase-33-23)</sub>
 <a id="clase-33-23"></a>
-- **33-23 · Acusación y audiencia de preparación del juicio oral** — Estudia el escrito que fija lo que se acusa y la audiencia en que se ordena la prueba que irá a juicio. Sirve para entender por qué el juicio se prepara antes de comenzar.  
+- **33-23 · Delitos contra la fe pública y el orden público** — Presenta los delitos que dañan la confianza general en monedas, sellos, documentos y el orden en el espacio público. Sirve para ubicar figuras que no tienen una víctima individual evidente.  
   <sub>[← 33-22](#clase-33-22) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-24 →](#clase-33-24)</sub>
 <a id="clase-33-24"></a>
-- **33-24 · Exclusión de prueba y prueba ilícita** — Explica cuándo el juez debe dejar fuera una prueba por haberse obtenido con violación de garantías y qué efecto tiene esa exclusión en el caso. Sirve para evaluar la validez de una prueba.  
+- **33-24 · Delitos de la función pública cometidos por funcionarios** — Estudia delitos que solo pueden cometer quienes ejercen un cargo público, como abusar del cargo o incumplir deberes funcionarios. Sirve para entender por qué la calidad de funcionario cambia la responsabilidad.  
   <sub>[← 33-23](#clase-33-23) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-25 →](#clase-33-25)</sub>
 <a id="clase-33-25"></a>
-- **33-25 · Audiencia de juicio oral: desarrollo y reglas de dirección** — Describe el orden de las actuaciones del juicio oral y cómo el tribunal lo dirige, para que cada parte pueda hablar y probar. Sirve para seguir lo que ocurre en la sala, de la apertura al veredicto.  
+- **33-25 · Cohecho y soborno** — Explica el cohecho y el soborno desde ambos lados del acuerdo: el funcionario que recibe y quien ofrece. Sirve para identificar cuándo un beneficio entregado a un funcionario pasa a ser delito.  
   <sub>[← 33-24](#clase-33-24) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-26 →](#clase-33-26)</sub>
 <a id="clase-33-26"></a>
-- **33-26 · Procedimiento simplificado y monitorio** — Compara los procedimientos más breves para delitos de menor gravedad, que reducen etapas, con el juicio ordinario. Sirve para saber en qué casos el proceso es más rápido y qué se sacrifica.  
+- **33-26 · Malversación de caudales públicos y fraude al fisco** — Presenta cómo se sanciona a quien usa para otros fines el dinero público a su cargo o perjudica al fisco en un acto. Sirve para entender la protección del patrimonio del Estado.  
   <sub>[← 33-25](#clase-33-25) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-27 →](#clase-33-27)</sub>
 <a id="clase-33-27"></a>
-- **33-27 · Juzgados de policía local y justicia vecinal** — Presenta los juzgados de policía local, que conocen infracciones menores, y deja para verificar en la fuente oficial qué existe hoy como justicia vecinal y si es un procedimiento penal o solo un proyecto. Sirve para no confundir estos tribunales con el proceso penal general.  
+- **33-27 · Tráfico de influencias, negociación incompatible y enriquecimiento ilícito** — Estudia tres conductas de la función pública que ponen en riesgo la imparcialidad: usar influencias, favorecer un interés propio en un negocio y aumentar el patrimonio sin explicación. Sirve para distinguir sus elementos con casos FICTICIO.  
   <sub>[← 33-26](#clase-33-26) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-28 →](#clase-33-28)</sub>
 <a id="clase-33-28"></a>
-- **33-28 · Procedimiento abreviado** — Explica el procedimiento en que el imputado acepta los hechos y acuerda con el fiscal que se discuta solo la pena, sin juicio oral. Sirve para entender qué renuncia y qué obtiene a cambio.  
+- **33-28 · Delitos en materia de tráfico de drogas** — Explica desde lo jurídico cómo se estructuran los delitos de drogas, qué verbos penales abarcan y cómo se gradúa la sanción. Sirve para entender la regulación sin ninguna orientación operativa.  
   <sub>[← 33-27](#clase-33-27) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-29 →](#clase-33-29)</sub>
 <a id="clase-33-29"></a>
-- **33-29 · Procedimiento por delito de acción penal privada** — Estudia el procedimiento de los delitos en que solo la víctima puede acusar, por lo que ella debe llevar el caso sin fiscal. Sirve para ver cómo cambia el rol de las partes.  
+- **33-29 · Delitos de tránsito y conducción bajo la influencia del alcohol** — Presenta los delitos de tránsito, en especial manejar bajo los efectos del alcohol, y cuándo una infracción pasa a ser delito. Sirve para distinguir una falta de un delito con consecuencias penales.  
   <sub>[← 33-28](#clase-33-28) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-30 →](#clase-33-30)</sub>
 <a id="clase-33-30"></a>
-- **33-30 · Mapa de las audiencias del proceso penal chileno y su secuencia** — Entrega una visión ordenada de todas las audiencias del proceso, de la primera a la última, y de cuál sigue a cuál. Sirve para ubicar en qué punto está un caso y qué se discute.  
+- **33-30 · Control de armas y delitos de porte y tenencia** — Estudia cómo se controlan las armas y qué conductas de tener o portar se castigan sin necesidad de dañar a nadie. Sirve para entender los delitos de peligro abstracto como ejemplo de adelantamiento de la protección.  
   <sub>[← 33-29](#clase-33-29) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-31 →](#clase-33-31)</sub>
 <a id="clase-33-31"></a>
-- **33-31 · Audiencia de debate sobre exclusión de prueba y convenciones probatorias** — Prepara para la audiencia en que se discute qué pruebas quedan fuera y qué hechos las partes dan por acordados. Sirve para entender cómo se acota el juicio y se ahorra prueba.  
+- **33-31 · Delitos contra la seguridad del Estado y terrorismo** — Explica con enfoque jurídico qué protegen los delitos contra el orden del Estado y qué caracteriza al terrorismo como figura, sin detallar métodos. Sirve para ver cómo estos tipos se limitan por las garantías del debido proceso.  
   <sub>[← 33-30](#clase-33-30) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-32 →](#clase-33-32)</sub>
 <a id="clase-33-32"></a>
-- **33-32 · Comunicación de la sentencia y audiencia de determinación de pena en el juicio oral** — Explica cómo se comunica la decisión del tribunal y por qué la pena se discute en una audiencia separada. Sirve para seguir el cierre del juicio oral.  
+- **33-32 · Ocultamiento, destrucción y alteración de pruebas: figuras penales aplicables y encubrimiento** — Estudia desde su sanción qué conductas penales se asocian a esconder o alterar pruebas y a ayudar a un autor después del hecho, sin explicar cómo se hacen. Sirve para entender cómo protege el Derecho la investigación.  
   <sub>[← 33-31](#clase-33-31) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-33 →](#clase-33-33)</sub>
 <a id="clase-33-33"></a>
-- **33-33 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **33-33 · Falso testimonio y presentación de documentos o pruebas falsas** — Explica cómo se castiga mentir ante un tribunal y presentar documentos o pruebas falsas. Sirve para comprender por qué la verdad procesal está protegida penalmente.  
   <sub>[← 33-32](#clase-33-32) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-34 →](#clase-33-34)</sub>
 <a id="clase-33-34"></a>
-- **33-34 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **33-34 · Prevaricación y abusos de empleados públicos contra particulares: figuras y límites** — Estudia los delitos de jueces y funcionarios que tuercen una decisión o abusan de su poder frente a particulares, y los límites de cada figura. Sirve para distinguir una resolución equivocada de una conducta delictiva.  
   <sub>[← 33-33](#clase-33-33) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-35 →](#clase-33-35)</sub>
 <a id="clase-33-35"></a>
-- **33-35 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 33-34](#clase-33-34) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [34-01 →](modulo-34.md#clase-34-01)</sub>
+- **33-35 · Denuncia calumniosa, simulación de delito y quebrantamiento de condena y de medidas cautelares** — Presenta cuatro delitos contra la administración de justicia: acusar con falsedad, inventar un delito, y no cumplir una condena o una medida cautelar. Sirve para ver cómo se protegen las decisiones del sistema penal.  
+  <sub>[← 33-34](#clase-33-34) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-36 →](#clase-33-36)</sub>
+<a id="clase-33-36"></a>
+- **33-36 · Obstrucción y amenazas a testigos, peritos e intervinientes en el proceso penal** — Explica cómo se sanciona a quien intimida o presiona a quienes declaran o intervienen en un proceso. Sirve para entender por qué estas conductas se castigan de manera específica además de las medidas de protección.  
+  <sub>[← 33-35](#clase-33-35) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-37 →](#clase-33-37)</sub>
+<a id="clase-33-37"></a>
+- **33-37 · Maltrato y crueldad contra animales: tipo penal, denuncia y prueba** — Estudia el maltrato y la crueldad hacia animales como delito, cómo se hace una denuncia y qué se necesita para probarlo. Sirve para ver cómo el Derecho ha ampliado la protección más allá de las personas.  
+  <sub>[← 33-36](#clase-33-36) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-38 →](#clase-33-38)</sub>
+<a id="clase-33-38"></a>
+- **33-38 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 33-37](#clase-33-37) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-39 →](#clase-33-39)</sub>
+<a id="clase-33-39"></a>
+- **33-39 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 33-38](#clase-33-38) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [33-40 →](#clase-33-40)</sub>
+<a id="clase-33-40"></a>
+- **33-40 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 33-39](#clase-33-39) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [34-01 →](modulo-34.md#clase-34-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Garantía frente al poder de persecución
+### Bien jurídico
 
-Imagina que el Estado es un vigilante con linterna: puede iluminar a una persona sospechosa, pero solo si un juez independiente lo autoriza y solo hasta donde sea necesario. El debido proceso y la presunción de inocencia son las reglas de esa linterna. En un caso FICTICIO, una fiscal pide ingresar a una bodega: sin control del juez de garantía, la diligencia puede terminar anulada.
+Es el interés que la ley penal protege: la vida, la libertad, la propiedad, la fe pública. Conocerlo ayuda a entender para qué existe cada delito y cómo interpretarlo.
 
-### Etapas con un juez que controla
+### Tipo penal y verbo rector
 
-El proceso se divide en investigación, etapa intermedia y juicio oral, y cada una tiene un juez distinto o una función distinta. El juez de garantía cuida los derechos mientras se investiga; el tribunal de juicio oral decide si hay condena. Separar roles evita que quien conoció todos los antecedentes de la investigación sea también quien decide la culpabilidad.
+El tipo describe la conducta prohibida y el verbo rector (matar, apropiarse, falsificar) identifica la acción central. Es como la ficha de identidad de un delito: si faltan sus rasgos esenciales, la conducta no encaja en ese tipo.
 
-### Medidas cautelares: excepción y no castigo
+### Delitos parecidos
 
-Una medida cautelar no es una pena anticipada. La prisión preventiva busca asegurar que el proceso pueda seguir, y por eso exige fundamentos y revisión periódica. Piensa en una persona FICTICIA imputada por un robo: el juez evalúa primero medidas menos gravosas, como firma periódica o arresto domiciliario, antes de pensar en la cárcel.
+Muchos delitos se distinguen por detalles: el modo, el lugar o la finalidad. Compararlos evita confusiones, por ejemplo entre robo y hurto o entre estafa y apropiación indebida.
 
-### Salidas alternativas y procedimientos especiales
+### Delitos de funcionarios
 
-No todo caso necesita un juicio largo. Una suspensión condicional con condiciones, un acuerdo reparatorio entre víctima e imputado o un procedimiento abreviado son caminos más cortos que exigen consentimiento informado y control del juez. Lo importante es entender qué se cede y qué se gana en cada uno.
+Son los cometidos por quienes ejercen una función pública o contra la administración. Protegen la probidad y la confianza en el Estado.
 
-### Prueba ilícita
+### Delitos contra la administración de justicia
 
-La prueba obtenida con vulneración de garantías puede quedar excluida en la audiencia de preparación del juicio. Es la forma en que el proceso castiga el atajo: una evidencia FICTICIA hallada tras un registro sin autorización no sirve de base para condenar, aunque parezca contundente.
+Protegen el funcionamiento del sistema: falso testimonio, denuncia calumniosa y quebrantamiento. Su sanción busca preservar la verdad en el proceso.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que formalizar es lo mismo que acusar o condenar. | La formalización solo comunica al imputado que se investiga un hecho; la acusación llega al cerrar la investigación y la condena solo al final del juicio. |
-| Pensar que la prisión preventiva es una pena adelantada. | Es una medida cautelar excepcional, con requisitos propios y revisión; la pena solo la impone la sentencia. |
-| Tratar a todas las audiencias como si fueran el juicio oral. | Cada audiencia tiene un objetivo acotado: control de detención, formalización, cautelares, preparación del juicio. Confundirlas lleva a pedir en una lo que solo corresponde en otra. |
-| Suponer que una salida alternativa borra la responsabilidad de modo automático. | Exige condiciones, plazo y cumplimiento; si se incumple, puede revocarse y el caso continúa. |
-| Memorizar un plazo de una medida o de una salida alternativa sin ubicarla en su etapa | Primero se entiende para qué sirve cada audiencia; el plazo o requisito exacto se verifica después en la norma vigente, con fecha de consulta. |
-| Pensar que la víctima no interviene en nada si no se querella. | La víctima tiene derechos propios aunque no sea querellante; se estudian en el módulo de intervinientes. |
+| Estudiar delitos como una lista aislada | Se entienden mejor agrupándolos por bien jurídico y comparándolos. |
+| Confundir robo con hurto | Se diferencian por el medio empleado y otros elementos del tipo. |
+| Elegir el delito por la gravedad del daño y no por los elementos del tipo | Un perjuicio grande no basta: se califica por el verbo rector, el bien jurídico y los demás elementos; y las penas se consultan en la fuente oficial, no se deducen de la intuición. |
+| Ignorar las agravantes especiales | Muchos delitos las tienen y cambian la pena. |
+| Creer que cualquier engaño es estafa | Se requieren los elementos del tipo, no basta con una mentira. |
+| Tratar con ligereza los temas sensibles | Se aborda con rigor y sin detalles gráficos, con casos FICTICIOS. |
 
 ## ✅ Al terminar podrás
 
-- Podrás ordenar las etapas del proceso penal desde la denuncia hasta la sentencia y ubicar en cuál está un caso FICTICIO.
-- Podrás explicar qué protegen el debido proceso y la presunción de inocencia en cada audiencia.
-- Podrás distinguir las medidas cautelares personales y reales y explicar por qué la prisión preventiva es excepcional.
-- Podrás comparar suspensión condicional, acuerdo reparatorio y procedimiento abreviado y decir qué exige cada uno.
-- Podrás explicar cuándo y por qué se excluye una prueba ilícita.
-- Podrás elegir el procedimiento adecuado: ordinario, simplificado, monitorio, abreviado, de acción privada o de policía local.
-- Podrás leer el mapa de audiencias y decir qué se resuelve en cada una.
+- Identificarás el bien jurídico y los elementos de cada delito estudiado.
+- Distinguirás delitos parecidos por sus elementos diferenciadores.
+- Analizarás un caso ficticio y elegirás la figura penal aplicable.
+- Reconocerás delitos contra la libertad, la propiedad y la fe pública.
+- Comprenderás los delitos de funcionarios y contra la administración de justicia.
+- Explicarás las agravantes y atenuantes específicas de ciertos delitos.
+- Sabrás dónde verificar el texto vigente de cada delito.
 
 ## 📚 Cómo estudiar el módulo
 
-Haz el módulo en tres vueltas. La primera, hasta la formalización, para tener el esqueleto del caso. La segunda, medidas cautelares, detención y salidas alternativas, que es donde más se discute la libertad de las personas. La tercera, acusación, exclusión de prueba, juicio y procedimientos especiales. Al terminar cada vuelta, redacta en media página la historia de un caso FICTICIO que recorra esas estaciones.
+Arma fichas de delito con cinco campos: bien jurídico, verbo rector, elementos, diferencia con el más parecido y agravantes. Hazlas por familias: vida, integridad, libertad, sexualidad, honor, propiedad, fe pública, funcionarios y administración de justicia.
 
-En el laboratorio adversarial busca los errores típicos de este módulo: pedir en una audiencia lo que solo corresponde en otra, tratar una cautelar como pena o dar por terminada la responsabilidad apenas se ofrece una salida alternativa. Si una IA te resume las audiencias, contrasta su orden con el mapa del módulo, porque la IA nunca es fuente. Resuelve después la evaluación aplicada y la integración de cierre, y revisa en la fuente oficial lo que dejaste marcado como pendiente, incluida la clase sobre justicia vecinal.
+Resuelve casos FICTICIOS breves de calificación: «¿robo o hurto?», «¿estafa o incumplimiento de contrato?», «¿lesiones o amenazas?». Usa el laboratorio para esos ejercicios y la evaluación de cierre para comprobar que distingues los delitos. Para el texto vigente, consulta la fuente oficial y anota la fecha de consulta.
 
 ## 🏛️ Fuentes del módulo
 
@@ -217,11 +228,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Procesal Penal y normas sobre juzgados de policía local, con texto vigente y fecha de publicación, para citarlos con fecha de consulta. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Información de los juzgados de garantía y de las audiencias, y sentencias ubicables por tribunal, rol y fecha. |
-| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Organización de la persecución penal y sus unidades. |
-| [Defensoría Penal Pública](https://www.dpp.cl) | Defensa técnica y materiales sobre el sistema acusatorio. |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas del sistema de justicia penal. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Penal y leyes penales especiales con texto actualizado. |
+| [Ministerio Público · Fiscalía de Chile](https://www.fiscaliadechile.cl) | Persecución penal y estadística oficial. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias de tribunales penales, para ver cómo se califican los delitos parecidos, con tribunal, rol y fecha. |
+| [Defensoría Penal Pública](https://www.dpp.cl) | Defensa penal y garantías. |
+| [Servicio Médico Legal](https://www.sml.gob.cl) | Peritajes médico-legales ligados a ciertos delitos. |
 
 ## 🔗 Dónde encaja
 
@@ -229,7 +240,8 @@ Este módulo pertenece al [bloque D](../bloques/D/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 30 · Ley penal y teoría del delito](modulo-30.md)
+- [Módulo 31 · Ley penal y teoría del delito](modulo-31.md)
+- [Módulo 32 · Penas y consecuencias jurídicas del delito](modulo-32.md)
 
 ## 📚 Clases
 
@@ -237,116 +249,111 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 33-01 | Evolución del proceso penal chileno y la reforma procesal | contenido | planificada |
-| 33-02 | Principios del sistema acusatorio | contenido | planificada |
-| 33-03 | Debido proceso y presunción de inocencia | contenido | planificada |
-| 33-04 | Competencia penal y jueces de garantía | contenido | planificada |
-| 33-05 | Sujetos procesales y sus roles | contenido | planificada |
-| 33-06 | Acción penal pública, privada y mixta | contenido | planificada |
-| 33-07 | Inicio del procedimiento: denuncia y querella | contenido | planificada |
-| 33-08 | Investigación formalizada y desformalizada | contenido | planificada |
-| 33-09 | Principio de oportunidad y facultad de no investigar | contenido | planificada |
-| 33-10 | Formalización de la investigación | contenido | planificada |
-| 33-11 | Medidas cautelares personales | contenido | planificada |
-| 33-12 | Medidas cautelares personales distintas de la prisión preventiva | contenido | planificada |
-| 33-13 | Prisión preventiva y sus requisitos | contenido | planificada |
-| 33-14 | Audiencia de revisión, sustitución y apelación de cautelares | contenido | planificada |
-| 33-15 | Medidas cautelares reales | contenido | planificada |
-| 33-16 | Detención y control de detención | contenido | planificada |
-| 33-17 | Acción de amparo ante el juez de garantía | contenido | planificada |
-| 33-18 | Salidas alternativas: suspensión condicional del procedimiento | contenido | planificada |
-| 33-19 | Acuerdos reparatorios | contenido | planificada |
-| 33-20 | Salidas alternativas: condiciones, incumplimiento y revocación | contenido | planificada |
-| 33-21 | Cierre de la investigación y decisiones del fiscal | contenido | planificada |
-| 33-22 | Sobreseimiento y su impugnación | contenido | planificada |
-| 33-23 | Acusación y audiencia de preparación del juicio oral | contenido | planificada |
-| 33-24 | Exclusión de prueba y prueba ilícita | contenido | planificada |
-| 33-25 | Audiencia de juicio oral: desarrollo y reglas de dirección | contenido | planificada |
-| 33-26 | Procedimiento simplificado y monitorio | contenido | planificada |
-| 33-27 | Juzgados de policía local y justicia vecinal | contenido | planificada |
-| 33-28 | Procedimiento abreviado | contenido | planificada |
-| 33-29 | Procedimiento por delito de acción penal privada | contenido | planificada |
-| 33-30 | Mapa de las audiencias del proceso penal chileno y su secuencia | contenido | planificada |
-| 33-31 | Audiencia de debate sobre exclusión de prueba y convenciones probatorias | contenido | planificada |
-| 33-32 | Comunicación de la sentencia y audiencia de determinación de pena en el juicio oral | contenido | planificada |
-| 33-33 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 33-34 | Evaluación aplicada | cierre | planificada |
-| 33-35 | Integración y control de vigencia | cierre | planificada |
+| 33-01 | Delitos contra la vida: homicidio simple y calificado | contenido | planificada |
+| 33-02 | Parricidio y femicidio | contenido | planificada |
+| 33-03 | Infanticidio, aborto y su regulación | contenido | planificada |
+| 33-04 | Auxilio al suicidio y homicidio en riña | contenido | planificada |
+| 33-05 | Lesiones y su gradación | contenido | planificada |
+| 33-06 | Delitos contra la libertad: secuestro y sustracción de menores | contenido | planificada |
+| 33-07 | Amenazas y coacciones | contenido | planificada |
+| 33-08 | Delitos contra la integridad de niños, niñas y adolescentes | contenido | planificada |
+| 33-09 | Delitos contra la libertad e indemnidad sexual | contenido | planificada |
+| 33-10 | Violación, abuso sexual y estupro: tipos y prueba | contenido | planificada |
+| 33-11 | Acoso sexual, exhibicionismo y otros delitos sexuales menores | contenido | planificada |
+| 33-12 | Delitos contra la inviolabilidad del domicilio y la intimidad | contenido | planificada |
+| 33-13 | Delitos contra el honor: injuria y calumnia | contenido | planificada |
+| 33-14 | Hurto y robo con fuerza | contenido | planificada |
+| 33-15 | Robo en lugar habitado, no habitado y por sorpresa | contenido | planificada |
+| 33-16 | Robo con violencia o intimidación | contenido | planificada |
+| 33-17 | Receptación y abigeato | contenido | planificada |
+| 33-18 | Usurpación y delitos contra la propiedad inmueble | contenido | planificada |
+| 33-19 | Estafa y otros engaños | contenido | planificada |
+| 33-20 | Apropiación indebida y administración desleal | contenido | planificada |
+| 33-21 | Daños e incendio | contenido | planificada |
+| 33-22 | Delitos de falsedad: falsificación de instrumentos | contenido | planificada |
+| 33-23 | Delitos contra la fe pública y el orden público | contenido | planificada |
+| 33-24 | Delitos de la función pública cometidos por funcionarios | contenido | planificada |
+| 33-25 | Cohecho y soborno | contenido | planificada |
+| 33-26 | Malversación de caudales públicos y fraude al fisco | contenido | planificada |
+| 33-27 | Tráfico de influencias, negociación incompatible y enriquecimiento ilícito | contenido | planificada |
+| 33-28 | Delitos en materia de tráfico de drogas | contenido | planificada |
+| 33-29 | Delitos de tránsito y conducción bajo la influencia del alcohol | contenido | planificada |
+| 33-30 | Control de armas y delitos de porte y tenencia | contenido | planificada |
+| 33-31 | Delitos contra la seguridad del Estado y terrorismo | contenido | planificada |
+| 33-32 | Ocultamiento, destrucción y alteración de pruebas: figuras penales aplicables y encubrimiento | contenido | planificada |
+| 33-33 | Falso testimonio y presentación de documentos o pruebas falsas | contenido | planificada |
+| 33-34 | Prevaricación y abusos de empleados públicos contra particulares: figuras y límites | contenido | planificada |
+| 33-35 | Denuncia calumniosa, simulación de delito y quebrantamiento de condena y de medidas cautelares | contenido | planificada |
+| 33-36 | Obstrucción y amenazas a testigos, peritos e intervinientes en el proceso penal | contenido | planificada |
+| 33-37 | Maltrato y crueldad contra animales: tipo penal, denuncia y prueba | contenido | planificada |
+| 33-38 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 33-39 | Evaluación aplicada | cierre | planificada |
+| 33-40 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-54 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+49 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
 
-- **[abono de tiempo](../../docs/glosarios/letra-a.md):** Es descontar de la condena el tiempo que la persona ya estuvo detenida o en prisión preventiva.
-- **[acción penal previa instancia particular](../../docs/glosarios/letra-a.md):** Es cuando el Estado puede investigar solo si antes la víctima lo denuncia.
-- **[acción penal privada](../../docs/glosarios/letra-a.md):** Es la acción para delitos que solo se persiguen si la víctima presenta una querella.
-- **[acción penal pública](../../docs/glosarios/letra-a.md):** Es la acción para perseguir delitos que el Estado investiga por sí mismo, sin que lo pida la víctima.
-- **[acuerdo reparatorio](../../docs/glosarios/letra-a.md):** Es un trato entre quien cometió ciertos delitos, como algunos patrimoniales o lesiones menos graves, y la víctima: se repara el daño, el juez lo aprueba y el caso termina.
-- **[acusación](../../docs/glosarios/letra-a.md):** Es el documento donde la fiscalía dice qué delito atribuye al imputado y qué pruebas presentará.
-- **[amparo ante el juez de garantía](../../docs/glosarios/letra-a.md):** Es pedir al juez que revise si una detención o una privación de libertad es legal.
-- **[apelación (penal)](../../docs/glosarios/letra-a.md):** Es pedir a un tribunal superior que revise una resolución que se considera injusta o equivocada.
-- **[archivo provisional](../../docs/glosarios/letra-a.md):** Es cuando la fiscalía deja el caso guardado porque no hay datos para seguir investigando.
-- **[arraigo](../../docs/glosarios/letra-a.md):** Es la prohibición de salir del país o de la ciudad mientras dura la causa.
-- **[arresto domiciliario](../../docs/glosarios/letra-a.md):** Es permanecer en la casa, como medida cautelar mientras dura el proceso.
-- **[audiencia de control de detención](../../docs/glosarios/letra-a.md):** Es la audiencia en que un juez revisa si la detención fue legal.
-- **[audiencia de formalización](../../docs/glosarios/letra-a.md):** Es la audiencia donde el fiscal informa al imputado, ante el juez, que se le investiga por un delito.
-- **[audiencia de preparación del juicio oral](../../docs/glosarios/letra-a.md):** Es la audiencia en que se define qué pruebas se usarán en el juicio.
-- **[auto de apertura del juicio oral](../../docs/glosarios/letra-a.md):** Es la resolución que fija qué se va a juzgar y con qué pruebas.
-- **[carpeta investigativa](../../docs/glosarios/letra-c.md):** Es el archivo donde la fiscalía guarda todo lo que se investiga en un caso penal.
-- **[comunicación de no perseverar](../../docs/glosarios/letra-c.md):** Es cuando la fiscalía informa que no seguirá con el proceso porque no tiene pruebas suficientes.
-- **[Conservador de Bienes Raíces](../../docs/glosarios/letra-c.md):** Es el funcionario y oficina donde se inscriben las propiedades y sus cambios.
-- **[convención probatoria](../../docs/glosarios/letra-c.md):** Acuerdo de las partes para dar por probado un hecho y no discutirlo.
-- **[crimen, simple delito y falta](../../docs/glosarios/letra-c.md):** Son las tres categorías de gravedad de los hechos castigados: de más grave a menos grave.
-- **[debido proceso](../../docs/glosarios/letra-d.md):** Es el derecho a un juicio justo, con un juez imparcial, derecho a defenderse y reglas conocidas de antemano.
-- **[denuncia](../../docs/glosarios/letra-d.md):** Es avisar a la policía o a la fiscalía que ocurrió un delito.
-- **[derecho a guardar silencio](../../docs/glosarios/letra-d.md):** Es el derecho a no declarar si no se quiere, y que eso no pueda usarse en contra.
-- **[detención](../../docs/glosarios/letra-d.md):** Es privar de libertad a alguien por un corto tiempo para ponerlo ante un juez.
-- **[exclusión de prueba](../../docs/glosarios/letra-e.md):** Es la decisión del juez de dejar fuera una prueba que no puede usarse en el juicio.
-- **[facultad de no investigar](../../docs/glosarios/letra-f.md):** Es la decisión de la fiscalía de no investigar porque los hechos no constituyen delito.
-- **[flagrancia](../../docs/glosarios/letra-f.md):** Es la situación en que el delito se está cometiendo o acaba de cometerse y se sorprende a quien lo hace.
-- **[formalización de la investigación](../../docs/glosarios/letra-f.md):** Es cuando el fiscal le comunica oficialmente a una persona, ante el juez, que la está investigando por un delito.
-- **[garantías penales constitucionales](../../docs/glosarios/letra-g.md):** Reglas básicas que protegen a quien es investigado o acusado de un delito, como la presunción de inocencia.
-- **[imputado](../../docs/glosarios/letra-i.md):** Es la persona a la que se investiga o acusa de un delito, antes de ser condenada.
-- **[intervinientes](../../docs/glosarios/letra-i.md):** Son quienes participan en el proceso penal con derechos, como fiscal, imputado, defensor y víctima.
-- **[investigación desformalizada](../../docs/glosarios/letra-i.md):** Es la etapa de investigación antes de que la persona sea informada formalmente de que se le investiga.
-- **[juez de garantía](../../docs/glosarios/letra-j.md):** Es el juez que cuida que se respeten los derechos de las personas durante la investigación de un delito.
-- **[juez natural](../../docs/glosarios/letra-j.md):** El derecho a ser juzgado por el tribunal que la ley fijó antes, no por uno creado para el caso.
-- **[juicio oral](../../docs/glosarios/letra-j.md):** Es la audiencia pública donde se presentan las pruebas ante los jueces y se decide si el acusado es culpable.
-- **[medida cautelar personal](../../docs/glosarios/letra-m.md):** Es una medida que limita la libertad de una persona durante el proceso, como la prisión preventiva o prohibir acercarse a alguien.
-- **[medida cautelar real](../../docs/glosarios/letra-m.md):** Es la medida que protege bienes, como prohibir vender una propiedad, mientras dura el juicio.
-- **[medidas cautelares personales](../../docs/glosarios/letra-m.md):** Medidas que limitan la libertad de una persona investigada mientras dura el proceso penal, como la prisión preventiva o el arresto domiciliario.
-- **[presunción de inocencia](../../docs/glosarios/letra-p.md):** Toda persona debe ser tratada como inocente mientras no se pruebe su culpabilidad en un juicio con garantías.
-- **[principio acusatorio](../../docs/glosarios/letra-p.md):** El juez que decide no es quien investiga ni quien acusa: la acusación la presenta otro y el juez resuelve imparcialmente.
-- **[principio de oportunidad](../../docs/glosarios/letra-p.md):** Es la facultad de la fiscalía de no perseguir un caso cuando es de poca gravedad.
-- **[prisión preventiva](../../docs/glosarios/letra-p.md):** Es mantener presa a una persona mientras se investiga o se la juzga, antes de que haya sentencia.
-- **[procedimiento abreviado](../../docs/glosarios/letra-p.md):** Es un juicio más corto en el que el acusado acepta los hechos y una pena menor, sin juicio oral completo.
-- **[procedimiento simplificado](../../docs/glosarios/letra-p.md):** Es una forma rápida de juzgar delitos menores y faltas.
-- **[prueba anticipada](../../docs/glosarios/letra-p.md):** Prueba que se rinde antes del juicio porque después podría no estar disponible.
-- **[prueba ilícita](../../docs/glosarios/letra-p.md):** Es una prueba conseguida violando derechos fundamentales, que no puede usarse en el juicio.
-- **[prueba sobreviniente](../../docs/glosarios/letra-p.md):** Prueba sobre algo que surge o se conoce después del momento de ofrecerla.
-- **[querella](../../docs/glosarios/letra-q.md):** Es presentar un escrito ante el tribunal para acusar a alguien de un delito y actuar como parte en el proceso.
-- **[salida alternativa](../../docs/glosarios/letra-s.md):** Es una forma de terminar un caso penal sin llegar a un juicio completo.
-- **[sobreseimiento](../../docs/glosarios/letra-s.md):** Es la decisión del juez de terminar un proceso penal sin condena, porque no hay mérito para seguir.
-- **[sobreseimiento definitivo](../../docs/glosarios/letra-s.md):** Es una decisión que cierra para siempre un caso penal.
-- **[sobreseimiento temporal](../../docs/glosarios/letra-s.md):** Es una decisión que suspende un caso penal por un tiempo, hasta que aparezcan nuevos antecedentes.
-- **[suspensión condicional del procedimiento](../../docs/glosarios/letra-s.md):** Es un acuerdo por el cual el caso se detiene y se cierra si la persona cumple ciertas condiciones durante un tiempo.
-- **[tribunal de juicio oral en lo penal](../../docs/glosarios/letra-t.md):** Es el tribunal formado por tres jueces que dicta sentencia en los juicios orales.
+- **[abigeato](../../docs/glosarios/letra-a.md):** Es el robo de animales de campo, como vacas, caballos u ovejas.
+- **[aborto](../../docs/glosarios/letra-a.md):** Es la interrupción del embarazo, regulada de forma especial por la ley penal.
+- **[abuso sexual](../../docs/glosarios/letra-a.md):** Son actos sexuales sin consentimiento que no llegan a ser una violación.
+- **[acoso sexual](../../docs/glosarios/letra-a.md):** Es el requerimiento sexual no deseado hecho por alguien, en especial en el trabajo, que perjudica a quien lo recibe.
+- **[administración desleal](../../docs/glosarios/letra-a.md):** Es perjudicar a quien confió su patrimonio a otra persona, porque quien lo administra abusa de su cargo.
+- **[amenazas](../../docs/glosarios/letra-a.md):** Es anunciar a alguien que se le hará un mal, para asustarlo o presionarlo.
+- **[apropiación indebida](../../docs/glosarios/letra-a.md):** Es quedarse con algo que se recibió con obligación de devolverlo o entregarlo.
+- **[asociación ilícita](../../docs/glosarios/letra-a.md):** Es el acuerdo de varias personas para formar un grupo estable dedicado a cometer delitos.
+- **[auxilio al suicidio](../../docs/glosarios/letra-a.md):** Es ayudar a otra persona a quitarse la vida, lo que la ley castiga.
+- **[bien jurídico](../../docs/glosarios/letra-b.md):** Es lo que la ley quiere proteger al castigar un delito, como la vida, la libertad, la propiedad o la fe pública.
+- **[calumnia](../../docs/glosarios/letra-c.md):** Es acusar falsamente a alguien de haber cometido un delito.
+- **[coacción](../../docs/glosarios/letra-c.md):** Es obligar a alguien, con violencia o amenaza, a hacer o dejar de hacer algo.
+- **[cohecho](../../docs/glosarios/letra-c.md):** Es ofrecer, pedir o recibir dinero u otro beneficio indebido para que un funcionario haga o deje de hacer algo propio de su cargo.
+- **[conducción en estado de ebriedad](../../docs/glosarios/letra-c.md):** Es manejar un vehículo con alcohol en el cuerpo en niveles que la ley castiga.
+- **[daños](../../docs/glosarios/letra-d.md):** Es destruir o estropear una cosa que pertenece a otra persona.
+- **[delito](../../docs/glosarios/letra-d.md):** Es una conducta que la ley castiga con una pena, realizada de forma voluntaria y culpable.
+- **[delito de peligro](../../docs/glosarios/letra-d.md):** Se castiga aunque no ocurra daño, porque la conducta crea un riesgo para algo importante.
+- **[enriquecimiento ilícito](../../docs/glosarios/letra-e.md):** Es tener un patrimonio que no se puede explicar con los ingresos legales de un funcionario.
+- **[estafa](../../docs/glosarios/letra-e.md):** Es engañar a alguien para que entregue dinero u otra cosa, causándole un perjuicio.
+- **[estupro](../../docs/glosarios/letra-e.md):** Es el acto sexual con una persona menor, que no es violación, pero en que hay engaño o abuso de confianza.
+- **[exhibicionismo](../../docs/glosarios/letra-e.md):** Es mostrar los genitales o realizar actos sexuales ante otros, sin su consentimiento.
+- **[falsificación de instrumento público](../../docs/glosarios/letra-f.md):** Es hacer o alterar un documento oficial para que parezca verdadero.
+- **[femicidio](../../docs/glosarios/letra-f.md):** Es matar a una mujer por el hecho de ser mujer, o matar a quien es o ha sido su cónyuge, conviviente o pareja, en los casos que la ley señala.
+- **[femicidio íntimo](../../docs/glosarios/letra-f.md):** Muerte de una mujer a manos de su pareja o expareja.
+- **[homicidio calificado](../../docs/glosarios/letra-h.md):** Es matar a otra persona con circunstancias especialmente graves, como actuar a traición, por premio o con ensañamiento.
+- **[homicidio en riña](../../docs/glosarios/letra-h.md):** Es una muerte ocurrida en una pelea entre varias personas, sin que se sepa quién la causó.
+- **[homicidio simple](../../docs/glosarios/letra-h.md):** Es matar a otra persona sin que concurran las circunstancias que lo hacen más grave.
+- **[hurto](../../docs/glosarios/letra-h.md):** Es llevarse algo que es de otra persona, sin su permiso, sin usar fuerza ni amenazas.
+- **[incendio](../../docs/glosarios/letra-i.md):** Es provocar fuego en un lugar poniendo en peligro a las personas o los bienes.
+- **[indemnidad sexual](../../docs/glosarios/letra-i.md):** Es el derecho de niños y personas que no pueden consentir a no ser expuestos a conductas sexuales, para proteger su desarrollo.
+- **[infanticidio](../../docs/glosarios/letra-i.md):** Es el delito de matar a un recién nacido dentro de un tiempo cercano al parto.
+- **[injuria](../../docs/glosarios/letra-i.md):** Es decir o hacer algo que daña el honor o la reputación de otra persona.
+- **[lesiones](../../docs/glosarios/letra-l.md):** Son los daños al cuerpo o la salud de una persona causados por otra.
+- **[lesiones graves](../../docs/glosarios/letra-l.md):** Lesiones de mayor entidad, que dejan secuelas o incapacidad prolongada.
+- **[maltrato animal](../../docs/glosarios/letra-m.md):** Causar sufrimiento o daño innecesario a un animal.
+- **[malversación de caudales públicos](../../docs/glosarios/letra-m.md):** Es usar para fines distintos, o apropiarse, el dinero público que un funcionario administra.
+- **[parricidio](../../docs/glosarios/letra-p.md):** Es matar a un familiar cercano, como el padre, la madre, el hijo o la pareja, según lo describe la ley.
+- **[porte ilegal de arma](../../docs/glosarios/letra-p.md):** Es llevar consigo un arma sin tener autorización de la ley.
+- **[receptación](../../docs/glosarios/letra-r.md):** Es comprar, guardar o vender cosas que se sabe, o se debía saber, que eran robadas.
+- **[robo con fuerza](../../docs/glosarios/letra-r.md):** Es apropiarse de cosas ajenas entrando o rompiendo algo para llegar a ellas.
+- **[robo con intimidación](../../docs/glosarios/letra-r.md):** Es quitar algo ajeno amenazando a la víctima o usando la fuerza sobre ella.
+- **[robo en lugar habitado](../../docs/glosarios/letra-r.md):** Es entrar a una casa donde vive gente y llevarse cosas.
+- **[robo por sorpresa](../../docs/glosarios/letra-r.md):** Es quitar una cosa de las manos o del cuerpo de alguien de forma rápida e inesperada.
+- **[sustracción de menores](../../docs/glosarios/letra-s.md):** Es llevarse a un niño o niña de su casa o de quien lo cuida, sin autorización.
+- **[tráfico ilícito de drogas](../../docs/glosarios/letra-t.md):** Es producir, vender o transportar sustancias prohibidas sin autorización.
+- **[usurpación](../../docs/glosarios/letra-u.md):** Es ocupar un terreno o una propiedad ajena sin derecho para ello.
+- **[usurpación de identidad](../../docs/glosarios/letra-u.md):** Hacerse pasar por otra persona para usar sus datos, cuentas o documentos, con el fin de obtener un beneficio o de perjudicarla.
+- **[violación](../../docs/glosarios/letra-v.md):** Es el acto sexual sin consentimiento, con fuerza, amenaza o aprovechando la indefensión de la víctima.
+- **[violación de morada](../../docs/glosarios/letra-v.md):** Es entrar a la casa de otra persona sin su permiso y contra su voluntad.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 33-33. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 33-34, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 33-38. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 33-39, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Litigación](../../rutas/litigacion.md)
 - [Fiscalía](../../rutas/fiscalia.md)
 - [Defensa penal](../../rutas/defensa-penal.md)
-- [Judicatura](../../rutas/judicatura.md)
-- [Perito judicial](../../rutas/perito.md)
-- [Policía y análisis de investigación](../../rutas/policia-investigativa.md)
-- [Abogado de víctimas y querellante](../../rutas/abogado-de-victimas.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

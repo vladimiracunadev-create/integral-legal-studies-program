@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 51 · Derecho tributario
+# Módulo 51 · Insolvencia, reorganización y cobranza
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,173 +16,155 @@
 
 ![Módulo 51](../../assets/modulos/modulo-51.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 26 clases (23 de contenido y 3 de cierre) · Clases 51-01–51-26 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 20 clases (17 de contenido y 3 de cierre) · Clases 51-01–51-20 · Jurisdicción principal: Chile
 
 [← Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 52 →](modulo-52.md)
 
 ## 🎯 Objetivo
 
-Comprender el sistema tributario chileno, sus principales impuestos y las reglas de aplicación e interpretación.
+Manejar los procedimientos concursales y las herramientas de cobranza y recuperación de créditos.
 
 ## 📖 De qué trata
 
-Explica cómo el Estado cobra impuestos y cómo se controla ese poder: principios, hecho gravado, obligaciones formales, impuesto a la renta, IVA, impuestos a herencias y a bienes raíces, tributación internacional, infracciones y planificación lícita.
+Sigue el camino de una deuda impaga: cobranza, juicio ejecutivo, embargo y remate, y los procedimientos concursales para reorganizar o liquidar a una empresa o persona. Incluye la defensa de acreedores y deudores, las responsabilidades y los delitos asociados.
 
-El módulo explica cómo el Estado cobra impuestos y cómo se limita ese poder. Empieza por los principios constitucionales, la potestad tributaria y las fuentes del derecho tributario. Sigue con los conceptos de hecho gravado, obligación tributaria y sujetos, y con un tema delicado: interpretación y elusión, incluida la norma general antielusión. Describe los deberes formales del contribuyente y el rol del Servicio de Impuestos Internos.
+Este módulo sigue el camino de una deuda que no se paga. Parte de una idea sencilla: el patrimonio del deudor es la garantía general de todos sus acreedores, y por eso existen preferencias para ordenar quién cobra primero. Luego sigue la cobranza extrajudicial y la prescripción de las deudas, el juicio ejecutivo, el cumplimiento de títulos, el embargo, el remate y las tercerías.
 
-La segunda parte recorre los impuestos principales: renta, con rentas del capital y primera categoría, rentas del trabajo y segunda categoría, impuestos finales y regímenes de tributación de la empresa; el impuesto al valor agregado, su hecho gravado, el crédito fiscal y las exportaciones; herencias y donaciones; impuestos específicos y contribuciones de bienes raíces; tributación municipal; timbres y estampillas.
+Cuando las deudas superan lo que una persona o empresa puede pagar, aparecen los procedimientos concursales. El módulo explica la reorganización y la liquidación de la empresa deudora, el acuerdo de reorganización judicial y extrajudicial, la verificación de créditos, la junta de acreedores, la realización de bienes, el pago, las acciones revocatorias, la responsabilidad concursal y los procedimientos para personas deudoras.
 
-La tercera parte trata del mundo internacional: residencia, fuente, establecimiento permanente, convenios para evitar la doble imposición y precios de transferencia. Cierra con infracciones y delitos tributarios y con planificación tributaria lícita.
+Se agregan los delitos concursales, la insolvencia transfronteriza y la mirada comparada. En la parte práctica se trabajan reuniones de acreedores, audiencias de votación y la coordinación de crisis con administradores y acreedores.
 
-El módulo no pretende formar contadores, sino personas que entienden cómo un impuesto nace, cómo se controla y dónde se examinan los derechos del contribuyente, usando casos FICTICIOS.
+Con casos FICTICIOS, el lector aprende a comprender la posición de quien cobra y la de quien debe, y a distinguir cuándo corresponde reorganizar y cuándo liquidar.
 
 ![Recorrido de las clases del módulo 51](../../assets/modulos/modulo-51-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-El módulo requiere Personas y bienes y Acto jurídico, porque el hecho gravado suele ser un acto o una propiedad, y para analizarlos hay que conocer sus categorías civiles. Se ubica al inicio de la zona de finanzas del bloque.
+El módulo requiere Contratos civiles, Procesal civil: teoría general y juicio ordinario y Procesos especiales, recursos y ejecución. Se necesita saber cómo se incumple un contrato, cómo funciona el proceso civil y qué es un título ejecutivo. Sociedades y gobierno corporativo no es prerrequisito, pero ayuda cuando la deudora es una empresa. Por eso se ubica después de los módulos de procesal y de contratos.
 
-Se conecta con Litigación tributaria y aduanera, que continúa con auditorías y reclamaciones; con Sociedades y gobierno corporativo, porque el régimen tributario de la empresa influye en su estructura; con Contabilidad, finanzas y peritaje económico, que entrega los números; con Banca, mercado de valores y fintech, y con Libre competencia y protección del consumidor. También se relaciona con Derecho constitucional, por los principios de legalidad e igualdad, y con Delitos económicos, por los delitos tributarios.
+Se vincula con Delitos económicos y compliance, porque los delitos concursales y la insolvencia fraudulenta se estudian desde ambas orillas; con Contratos comerciales, por las garantías y el efecto del incumplimiento; con Derecho tributario, por créditos fiscales; y con Banca, mercado de valores y fintech, por los acreedores financieros.
 
-Es el módulo que da el vocabulario básico para comprender cualquier tema tributario y leer con criterio lo que publica el Servicio de Impuestos Internos.
+Es el módulo que enseña cómo el Derecho trata una crisis financiera, desde la deuda corriente hasta el concurso.
 
 ## 🧰 Antes de empezar
 
-No se necesita saber de contabilidad, aunque ayuda tener a mano las ideas de ingreso, gasto y utilidad. Los impuestos cambian con frecuencia: por eso, cada vez que una clase use una tasa o un régimen, se verifica en el sitio del Servicio de Impuestos Internos y en la norma vigente.
+Hay que tener claro qué es una obligación, qué es un título que permite cobrar y cómo se notifica en un juicio. No se necesita contabilidad avanzada. Un buen hábito es dibujar siempre dos columnas con activos y deudas de un deudor FICTICIO, para ver qué pasa con cada acreedor.
 
-Para cada impuesto, contesta cuatro preguntas: qué grava, quién lo paga, cómo se calcula y cómo se controla. Todos los ejemplos numéricos son FICTICIOS y simples.
+Los plazos, quórums de votación y montos mínimos se verifican en la norma vigente y en el sitio oficial correspondiente. No uses datos de personas reales: los ejemplos son inventados.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-51-01"></a>
-- **51-01 · Principios constitucionales de la tributación** — Presenta los principios que limitan el poder de cobrar impuestos, como la legalidad y la igualdad, y qué ocurre cuando una norma los desconoce.  
-  <sub>[← 50-20](modulo-50.md#clase-50-20) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [51-02 →](#clase-51-02)</sub>
+- **51-01 · Derecho de prenda general y preferencias de créditos** — Explica que los bienes del deudor responden por todas sus deudas y cómo se ordena el pago cuando hay varios acreedores con preferencias distintas.  
+  <sub>[← 50-11](modulo-50.md#clase-50-11) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [51-02 →](#clase-51-02)</sub>
 <a id="clase-51-02"></a>
-- **51-02 · Potestad tributaria y fuentes del derecho tributario** — Explica quién puede crear impuestos y cuáles son las fuentes del Derecho tributario, desde la Constitución hasta los criterios del servicio fiscalizador.  
+- **51-02 · Cobranza extrajudicial y prescripción de deudas** — Enseña cómo se cobra sin juicio, qué conductas de cobro son lícitas y cómo opera la prescripción de la deuda.  
   <sub>[← 51-01](#clase-51-01) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [51-03 →](#clase-51-03)</sub>
 <a id="clase-51-03"></a>
-- **51-03 · Hecho gravado, obligación tributaria y sujetos** — Define cuándo nace un impuesto, quién lo debe y cómo se identifican los sujetos con un ejemplo ficticio.  
+- **51-03 · Juicio ejecutivo y cumplimiento de títulos** — Describe cómo se demanda ejecutivamente, qué títulos lo permiten y por qué la defensa del deudor está limitada a ciertas excepciones.  
   <sub>[← 51-02](#clase-51-02) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [51-04 →](#clase-51-04)</sub>
 <a id="clase-51-04"></a>
-- **51-04 · Interpretación y elusión tributaria** — Enseña cómo se interpretan las normas tributarias y qué significa eludir un impuesto con formas jurídicas artificiales.  
+- **51-04 · Embargo, remate y tercerías** — Explica cómo se embargan bienes, cómo se rematan para pagar y cuándo una persona ajena a la deuda puede reclamar derechos sobre ellos.  
   <sub>[← 51-03](#clase-51-03) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [51-05 →](#clase-51-05)</sub>
 <a id="clase-51-05"></a>
-- **51-05 · Norma general antielusión** — Presenta el mecanismo que permite desconocer ciertas estructuras abusivas, sus requisitos y su procedimiento; el texto vigente se consulta en la fuente oficial.  
+- **51-05 · Ley de reorganización y liquidación de empresas y personas** — Presenta el marco general de los procedimientos concursales y a quiénes se aplica; el texto vigente se consulta en la fuente oficial.  
   <sub>[← 51-04](#clase-51-04) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [51-06 →](#clase-51-06)</sub>
 <a id="clase-51-06"></a>
-- **51-06 · Código Tributario: deberes formales del contribuyente** — Describe los deberes de los contribuyentes, como inscribirse, emitir documentos y llevar registros, y por qué se sanciona incumplirlos aunque no haya deuda.  
+- **51-06 · Procedimiento concursal de reorganización de la empresa deudora** — Describe cómo una empresa en problemas puede buscar con sus acreedores un acuerdo para seguir funcionando.  
   <sub>[← 51-05](#clase-51-05) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [51-07 →](#clase-51-07)</sub>
 <a id="clase-51-07"></a>
-- **51-07 · Servicio de Impuestos Internos: organización y facultades** — Explica cómo está organizado el servicio fiscalizador, qué facultades tiene y cuáles son sus límites.  
+- **51-07 · Acuerdo de reorganización judicial y extrajudicial** — Compara el acuerdo judicial con el extrajudicial, qué exige cada uno y qué ventajas ofrece.  
   <sub>[← 51-06](#clase-51-06) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [51-08 →](#clase-51-08)</sub>
 <a id="clase-51-08"></a>
-- **51-08 · Impuesto a la renta: conceptos de renta y de ingreso** — Distingue entre ingreso y renta y explica cuándo se considera que una persona ha obtenido una renta gravada.  
+- **51-08 · Procedimiento concursal de liquidación de la empresa deudora** — Explica cómo se liquida una empresa y qué efectos tiene sobre los contratos y sobre los trabajadores.  
   <sub>[← 51-07](#clase-51-07) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [51-09 →](#clase-51-09)</sub>
 <a id="clase-51-09"></a>
-- **51-09 · Rentas del capital y primera categoría** — Explica cómo tributan, en términos generales, las rentas del capital y las empresas, que se ubican en la primera categoría.  
+- **51-09 · Verificación de créditos y junta de acreedores** — Enseña cómo los acreedores acreditan lo que se les debe y cómo funciona la junta en que se decide.  
   <sub>[← 51-08](#clase-51-08) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [51-10 →](#clase-51-10)</sub>
 <a id="clase-51-10"></a>
-- **51-10 · Rentas del trabajo y segunda categoría** — Describe cómo tributan los sueldos y los honorarios en la segunda categoría y en qué se diferencian en términos generales.  
+- **51-10 · Realización de bienes y pago a los acreedores** — Describe cómo se venden los bienes del deudor y cómo se reparte lo obtenido según el orden que corresponde.  
   <sub>[← 51-09](#clase-51-09) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [51-11 →](#clase-51-11)</sub>
 <a id="clase-51-11"></a>
-- **51-11 · Impuestos finales: global complementario y adicional** — Presenta los impuestos que pagan las personas sobre el total de sus rentas y los que afectan a quienes residen en el extranjero.  
+- **51-11 · Acciones revocatorias y responsabilidad concursal** — Explica cuándo se pueden dejar sin efecto ciertos actos del deudor anteriores al concurso y quién puede ser responsable por ellos.  
   <sub>[← 51-10](#clase-51-10) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [51-12 →](#clase-51-12)</sub>
 <a id="clase-51-12"></a>
-- **51-12 · Regímenes de tributación de la empresa** — Compara los regímenes entre los que puede elegir una empresa y qué criterios hay detrás de cada uno; las condiciones vigentes se revisan en la fuente oficial.  
+- **51-12 · Procedimientos para personas deudoras** — Presenta las vías de ayuda a personas con sobreendeudamiento, distintas de las de una empresa, y qué buscan lograr.  
   <sub>[← 51-11](#clase-51-11) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [51-13 →](#clase-51-13)</sub>
 <a id="clase-51-13"></a>
-- **51-13 · Impuesto al valor agregado: hecho gravado y crédito fiscal** — Explica cuándo nace el IVA y cómo el crédito fiscal permite descontar lo pagado en las compras, con un ejemplo ficticio de cadena de venta.  
+- **51-13 · Delitos concursales** — Describe los delitos que pueden asociarse a la insolvencia, como ocultar bienes, y por qué se sancionan.  
   <sub>[← 51-12](#clase-51-12) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [51-14 →](#clase-51-14)</sub>
 <a id="clase-51-14"></a>
-- **51-14 · Exportaciones y régimen de IVA** — Describe por qué ciertas exportaciones reciben un trato especial en el IVA y cómo se recupera el impuesto pagado en los insumos.  
+- **51-14 · Insolvencia transfronteriza y derecho comparado** — Presenta qué ocurre cuando un deudor tiene bienes o acreedores en varios países y cómo se compara el tratamiento con el de otros sistemas.  
   <sub>[← 51-13](#clase-51-13) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [51-15 →](#clase-51-15)</sub>
 <a id="clase-51-15"></a>
-- **51-15 · Impuestos a las herencias y donaciones** — Presenta cómo tributan los bienes que se transmiten por causa de muerte y los que se dan en donación.  
+- **51-15 · Reuniones de acreedores y negociación de acuerdos de reorganización** — Enseña a preparar una reunión con acreedores y a plantear las propuestas de un acuerdo de reorganización. Se trata de la estrategia de negociación, no de la votación formal.  
   <sub>[← 51-14](#clase-51-14) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [51-16 →](#clase-51-16)</sub>
 <a id="clase-51-16"></a>
-- **51-16 · Impuestos específicos y contribuciones de bienes raíces** — Explica los impuestos a ciertos productos y las contribuciones que gravan la propiedad de bienes raíces.  
+- **51-16 · Insolvencia y liquidación empresarial: coordinación de crisis con administradores y acreedores** — Explica cómo se coordina la crisis de una empresa entre sus administradores y sus acreedores antes y durante la liquidación.  
   <sub>[← 51-15](#clase-51-15) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [51-17 →](#clase-51-17)</sub>
 <a id="clase-51-17"></a>
-- **51-17 · Tributación municipal: patentes y derechos** — Describe las patentes y derechos que cobran los municipios, quién los paga y cómo se calcula lo debido en términos generales.  
+- **51-17 · Audiencias y reuniones del procedimiento concursal: votación y acuerdos de acreedores** — Detalla cómo se desarrollan las audiencias y reuniones formales del concurso, con foco en la votación y en cómo se registran los acuerdos.  
   <sub>[← 51-16](#clase-51-16) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [51-18 →](#clase-51-18)</sub>
 <a id="clase-51-18"></a>
-- **51-18 · Tributación internacional y convenios para evitar la doble imposición** — Explica cómo los convenios evitan que una misma renta pague impuesto en dos países y qué reparto de derechos establecen.  
+- **51-18 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 51-17](#clase-51-17) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [51-19 →](#clase-51-19)</sub>
 <a id="clase-51-19"></a>
-- **51-19 · Precios de transferencia** — Presenta cómo se controla que los precios pactados entre empresas relacionadas se parezcan a los de mercado.  
+- **51-19 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 51-18](#clase-51-18) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [51-20 →](#clase-51-20)</sub>
 <a id="clase-51-20"></a>
-- **51-20 · Tributación internacional: residencia, fuente y establecimiento permanente** — Enseña los criterios de residencia, fuente y establecimiento permanente para decidir dónde y cómo tributa quien tiene vínculos con varios países.  
-  <sub>[← 51-19](#clase-51-19) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [51-21 →](#clase-51-21)</sub>
-<a id="clase-51-21"></a>
-- **51-21 · Infracciones y delitos tributarios** — Distingue las infracciones administrativas de los delitos tributarios y explica cómo se diferencian sus sanciones; el detalle se verifica en la fuente oficial.  
-  <sub>[← 51-20](#clase-51-20) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [51-22 →](#clase-51-22)</sub>
-<a id="clase-51-22"></a>
-- **51-22 · Planificación tributaria lícita y cumplimiento** — Explica qué decisiones son legítimas al organizar los negocios y qué prácticas de cumplimiento reducen el riesgo de sanciones.  
-  <sub>[← 51-21](#clase-51-21) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [51-23 →](#clase-51-23)</sub>
-<a id="clase-51-23"></a>
-- **51-23 · Impuesto de timbres y estampillas y operaciones de crédito de dinero** — Presenta el impuesto que grava ciertos documentos y operaciones de crédito de dinero y por qué se paga al emitirlos.  
-  <sub>[← 51-22](#clase-51-22) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [51-24 →](#clase-51-24)</sub>
-<a id="clase-51-24"></a>
-- **51-24 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 51-23](#clase-51-23) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [51-25 →](#clase-51-25)</sub>
-<a id="clase-51-25"></a>
-- **51-25 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 51-24](#clase-51-24) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [51-26 →](#clase-51-26)</sub>
-<a id="clase-51-26"></a>
-- **51-26 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 51-25](#clase-51-25) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [52-01 →](modulo-52.md#clase-52-01)</sub>
+- **51-20 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 51-19](#clase-51-19) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [52-01 →](modulo-52.md#clase-52-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Principio de legalidad tributaria
+### Prenda general y preferencias
 
-No hay impuesto sin ley que lo cree. La potestad de cobrar impuestos se ejerce dentro de límites constitucionales de igualdad, proporcionalidad y no confiscatoriedad.
+Todos los bienes del deudor responden por sus deudas, pero algunos acreedores cobran antes según la ley, como ciertos créditos laborales, fiscales o con garantía real; el orden exacto se verifica en la fuente oficial. Piensa en una fila donde algunos tienen un lugar adelantado.
 
-### Hecho gravado
+### Juicio ejecutivo
 
-Es la situación que, al ocurrir, genera la obligación de pagar. Por ejemplo, vender un producto en el IVA o percibir una renta en el impuesto a la renta. Identificarlo es el primer paso de cualquier análisis.
+Procede cuando existe un título que lleva fuerza ejecutiva. Es más rápido que un juicio ordinario porque la deuda ya consta. La defensa del deudor se limita a excepciones previstas.
 
-### Elusión y evasión
+### Reorganización y liquidación
 
-La evasión oculta hechos para no pagar; la elusión usa formas jurídicas artificiales para reducir el impuesto. La norma antielusión permite desconocer ciertas estructuras abusivas, y distinguirla de la planificación lícita es clave.
+La reorganización busca salvar una empresa viable con un acuerdo con sus acreedores; la liquidación vende los bienes para pagar. Elegir bien depende de si el negocio tiene futuro.
 
-### Crédito fiscal en el IVA
+### Junta de acreedores
 
-Cada empresa FICTICIA paga el IVA por sus ventas y descuenta el que pagó en sus compras. Así el impuesto grava el valor agregado en cada etapa.
+Es el órgano donde los acreedores votan acuerdos. En general, el resultado obliga a todos, incluso a quienes votaron en contra, si se alcanzan las mayorías que fija la ley. Preparar la mesa y los votos es parte del trabajo.
 
-### Doble imposición
+### Acciones revocatorias
 
-Cuando una renta puede ser gravada en dos países, los convenios reparten el derecho a cobrar. Residencia, fuente y establecimiento permanente son las nociones centrales.
+Permiten dejar sin efecto ciertos actos del deudor hechos antes de la liquidación o del inicio del procedimiento concursal que perjudican a los acreedores, como vender un bien a un familiar a precio muy bajo.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que planificar impuestos es siempre evasión. | La planificación lícita aprovecha opciones que la ley permite; la elusión y la evasión son otra cosa. |
-| Pensar que el IVA lo paga, en definitiva, la empresa que vende. | En general lo soporta el consumidor final; la empresa lo recauda y lo traspasa al Fisco, descontando el que pagó en sus compras. |
-| Confundir contribuciones con patentes municipales. | Son tributos diferentes con hechos gravados y destinatarios distintos. |
-| Suponer que una tasa vista en un resumen sigue vigente. | Las tasas se verifican en el sitio del Servicio de Impuestos Internos. |
-| Ignorar los deberes formales. | Llevar registros, emitir documentos y declarar a tiempo evita sanciones aunque no haya deuda. |
-| Creer que los convenios eliminan todo impuesto. | Solo evitan que una misma renta se grave dos veces; no la dejan sin gravar. |
+| Creer que todas las deudas se cobran con el mismo procedimiento. | Hay cobranza extrajudicial, ejecutiva y concursal, cada una con requisitos. |
+| Pensar que prescripción borra la deuda sin más. | La prescripción debe alegarse y tiene condiciones; se verifica en la norma. |
+| Confundir embargo con remate. | El embargo es la afectación del bien; el remate es su venta para pagar. |
+| Asumir que un concurso castiga siempre al deudor. | También ofrece salidas ordenadas y protección para continuar la actividad. |
+| Olvidar la responsabilidad de quienes administran. | Los administradores pueden responder por actuaciones durante la crisis. |
+| Pasar por alto la dimensión internacional. | Hay empresas con bienes en varios países; se estudia la insolvencia transfronteriza. |
 
 ## ✅ Al terminar podrás
 
-- Podrás explicar los principios constitucionales de la tributación y las fuentes del derecho tributario.
-- Podrás identificar el hecho gravado, el sujeto y la base en un caso FICTICIO.
-- Podrás explicar la diferencia entre elusión, evasión y planificación lícita.
-- Podrás comparar las categorías del impuesto a la renta y los regímenes de la empresa.
-- Podrás explicar el funcionamiento del IVA y del crédito fiscal.
-- Podrás describir los conceptos de residencia, fuente y establecimiento permanente.
-- Podrás reconocer infracciones y delitos tributarios y sus consecuencias.
+- Podrás explicar el derecho de prenda general y ordenar las preferencias de pago.
+- Podrás seguir la cobranza desde la gestión extrajudicial hasta el juicio ejecutivo.
+- Podrás distinguir embargo, remate y tercería.
+- Podrás comparar reorganización y liquidación de una empresa FICTICIA.
+- Podrás describir la verificación de créditos y la votación de acuerdos en la junta.
+- Podrás reconocer acciones revocatorias y responsabilidades concursales.
+- Podrás identificar delitos concursales y el tratamiento de la insolvencia transfronteriza.
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia en el orden del módulo y, al final de cada impuesto, escribe una ficha con hecho gravado, sujeto, base, tasa y control. Cuando llegues al impuesto a la renta y al IVA, calcula un ejemplo FICTICIO sencillo para ver la lógica.
+Sigue el curso de la deuda: cobranza, ejecución, concurso. En cada fase arma un diagrama de flujo con quién actúa, ante quién, qué se discute y cómo termina. Con un caso FICTICIO de empresa en crisis, realiza dos versiones: una de reorganización y otra de liquidación, y compara resultados.
 
-El laboratorio adversarial de este módulo pone ejemplos tributarios con fallas: una tasa desactualizada, un crédito fiscal mal descontado, una operación llamada «planificación» que en realidad oculta hechos. Debes explicar qué falla y qué fuente lo corrige. Desconfía de cualquier cifra que entregue una IA. Resuelve la evaluación aplicada y la integración, y verifica cada tasa y régimen en la fuente oficial.
+El laboratorio adversarial de este módulo plantea crisis FICTICIAS con errores sembrados: un acreedor que cobra por la vía equivocada, una preferencia mal ordenada, un acuerdo votado sin las mayorías debidas. Debes detectarlos y explicar la consecuencia. Si una IA te explica mayorías o plazos de un concurso, contrástalo con la fuente. Resuelve luego la evaluación aplicada y la integración, y verifica en la fuente oficial cada quórum y plazo.
 
 ## 🏛️ Fuentes del módulo
 
@@ -190,11 +172,12 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de el Código Tributario y las leyes de impuestos, para citarlas con jurisdicción, número y fecha de consulta. |
-| [Servicio de Impuestos Internos](https://www.sii.cl) | Circulares, oficios, formularios y tasas vigentes. |
-| [Servicio Nacional de Aduanas](https://www.aduana.cl) | Impuestos de comercio exterior. |
-| [Tribunal Constitucional](https://www.tcchile.cl) | Jurisprudencia sobre principios tributarios. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias de cortes que revisan asuntos tributarios, para ubicar tribunal, rol y fecha de los criterios que se comentan. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas de cobranza y de procedimientos concursales, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales civiles, juicios ejecutivos y causas concursales, para ubicar tribunal, rol y fecha de las resoluciones que se estudian. |
+| [Servicio de Impuestos Internos](https://www.sii.cl) | Créditos fiscales y tributación en la insolvencia. |
+| [Tesorería General de la República](https://www.tgr.cl) | Cobro de obligaciones fiscales y su lugar entre los acreedores de un deudor. |
+| [Comisión de las Naciones Unidas para el Derecho Mercantil Internacional](https://uncitral.un.org) | Textos modelo sobre insolvencia y cooperación transfronteriza, útiles para la clase de insolvencia transfronteriza y derecho comparado. |
+| [Superintendencia de Insolvencia y Reemprendimiento](https://www.superir.gob.cl) | Organismo del procedimiento concursal: punto de partida para liquidación y reorganización. |
 
 ## 🔗 Dónde encaja
 
@@ -202,8 +185,9 @@ Este módulo pertenece al [bloque E](../bloques/E/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 17 · Personas y bienes](modulo-17.md)
-- [Módulo 18 · Acto jurídico](modulo-18.md)
+- [Módulo 21 · Contratos civiles](modulo-21.md)
+- [Módulo 27 · Procesal civil: teoría general y juicio ordinario](modulo-27.md)
+- [Módulo 28 · Procesos especiales, recursos y ejecución](modulo-28.md)
 
 ## 📚 Clases
 
@@ -211,112 +195,68 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 51-01 | Principios constitucionales de la tributación | contenido | planificada |
-| 51-02 | Potestad tributaria y fuentes del derecho tributario | contenido | planificada |
-| 51-03 | Hecho gravado, obligación tributaria y sujetos | contenido | planificada |
-| 51-04 | Interpretación y elusión tributaria | contenido | planificada |
-| 51-05 | Norma general antielusión | contenido | planificada |
-| 51-06 | Código Tributario: deberes formales del contribuyente | contenido | planificada |
-| 51-07 | Servicio de Impuestos Internos: organización y facultades | contenido | planificada |
-| 51-08 | Impuesto a la renta: conceptos de renta y de ingreso | contenido | planificada |
-| 51-09 | Rentas del capital y primera categoría | contenido | planificada |
-| 51-10 | Rentas del trabajo y segunda categoría | contenido | planificada |
-| 51-11 | Impuestos finales: global complementario y adicional | contenido | planificada |
-| 51-12 | Regímenes de tributación de la empresa | contenido | planificada |
-| 51-13 | Impuesto al valor agregado: hecho gravado y crédito fiscal | contenido | planificada |
-| 51-14 | Exportaciones y régimen de IVA | contenido | planificada |
-| 51-15 | Impuestos a las herencias y donaciones | contenido | planificada |
-| 51-16 | Impuestos específicos y contribuciones de bienes raíces | contenido | planificada |
-| 51-17 | Tributación municipal: patentes y derechos | contenido | planificada |
-| 51-18 | Tributación internacional y convenios para evitar la doble imposición | contenido | planificada |
-| 51-19 | Precios de transferencia | contenido | planificada |
-| 51-20 | Tributación internacional: residencia, fuente y establecimiento permanente | contenido | planificada |
-| 51-21 | Infracciones y delitos tributarios | contenido | planificada |
-| 51-22 | Planificación tributaria lícita y cumplimiento | contenido | planificada |
-| 51-23 | Impuesto de timbres y estampillas y operaciones de crédito de dinero | contenido | planificada |
-| 51-24 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 51-25 | Evaluación aplicada | cierre | planificada |
-| 51-26 | Integración y control de vigencia | cierre | planificada |
+| 51-01 | Derecho de prenda general y preferencias de créditos | contenido | planificada |
+| 51-02 | Cobranza extrajudicial y prescripción de deudas | contenido | planificada |
+| 51-03 | Juicio ejecutivo y cumplimiento de títulos | contenido | planificada |
+| 51-04 | Embargo, remate y tercerías | contenido | planificada |
+| 51-05 | Ley de reorganización y liquidación de empresas y personas | contenido | planificada |
+| 51-06 | Procedimiento concursal de reorganización de la empresa deudora | contenido | planificada |
+| 51-07 | Acuerdo de reorganización judicial y extrajudicial | contenido | planificada |
+| 51-08 | Procedimiento concursal de liquidación de la empresa deudora | contenido | planificada |
+| 51-09 | Verificación de créditos y junta de acreedores | contenido | planificada |
+| 51-10 | Realización de bienes y pago a los acreedores | contenido | planificada |
+| 51-11 | Acciones revocatorias y responsabilidad concursal | contenido | planificada |
+| 51-12 | Procedimientos para personas deudoras | contenido | planificada |
+| 51-13 | Delitos concursales | contenido | planificada |
+| 51-14 | Insolvencia transfronteriza y derecho comparado | contenido | planificada |
+| 51-15 | Reuniones de acreedores y negociación de acuerdos de reorganización | contenido | planificada |
+| 51-16 | Insolvencia y liquidación empresarial: coordinación de crisis con administradores y acreedores | contenido | planificada |
+| 51-17 | Audiencias y reuniones del procedimiento concursal: votación y acuerdos de acreedores | contenido | planificada |
+| 51-18 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 51-19 | Evaluación aplicada | cierre | planificada |
+| 51-20 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-64 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
+25 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
 
-- **[abuso de formas jurídicas](../../docs/glosarios/letra-a.md):** Usar contratos o estructuras legales solo para pagar menos impuesto, sin una razón real de negocio.
-- **[avalúo fiscal](../../docs/glosarios/letra-a.md):** Valor que el Estado le asigna a una propiedad para calcular los impuestos que debe pagar.
-- **[base imponible](../../docs/glosarios/letra-b.md):** Monto sobre el cual se calcula el impuesto que hay que pagar.
-- **[boleta](../../docs/glosarios/letra-b.md):** Comprobante que se entrega a quien compra como consumidor final.
-- **[contabilidad tributaria](../../docs/glosarios/letra-c.md):** Registros de la empresa que sirven para calcular y justificar los impuestos que paga.
-- **[contribución de bienes raíces](../../docs/glosarios/letra-c.md):** Impuesto que se paga cada año por ser dueño de una casa, terreno u otro inmueble.
-- **[contribuyente](../../docs/glosarios/letra-c.md):** Persona o empresa que debe pagar un impuesto.
-- **[convenio para evitar la doble tributación](../../docs/glosarios/letra-c.md):** Tratado entre países para que una misma ganancia no pague impuestos dos veces.
-- **[crédito fiscal](../../docs/glosarios/letra-c.md):** Descuento del IVA ya pagado en las compras contra el IVA cobrado en las ventas.
-- **[débito fiscal](../../docs/glosarios/letra-d.md):** El IVA que cobra el vendedor a sus clientes y debe entregar al Fisco.
-- **[declaración de impuestos](../../docs/glosarios/letra-d.md):** Informe que se presenta al Servicio de Impuestos Internos con los ingresos y datos para calcular el impuesto.
-- **[derechos municipales](../../docs/glosarios/letra-d.md):** Pagos que se hacen a la municipalidad por permisos y servicios, como construir.
-- **[devolución de impuestos](../../docs/glosarios/letra-d.md):** Dinero que el Fisco regresa al contribuyente cuando pagó de más.
-- **[doble imposición](../../docs/glosarios/letra-d.md):** Que el mismo ingreso pague impuestos en dos países.
-- **[documento tributario electrónico](../../docs/glosarios/letra-d.md):** Factura, boleta u otro papel de venta emitido por medios electrónicos y reconocido por el Fisco.
-- **[elusión tributaria](../../docs/glosarios/letra-e.md):** Usar maniobras artificiosas para pagar menos impuestos sin violar directamente la ley.
-- **[establecimiento permanente](../../docs/glosarios/letra-e.md):** Presencia estable de una empresa extranjera en otro país, que justifica cobrarle impuestos allí.
-- **[evasión tributaria](../../docs/glosarios/letra-e.md):** Ocultar ingresos o engañar para no pagar impuestos.
-- **[exención tributaria](../../docs/glosarios/letra-e.md):** Caso en que la ley dice que, aunque se cumpla la situación gravada, no se paga el impuesto.
-- **[exportación](../../docs/glosarios/letra-e.md):** Venta de bienes o servicios al extranjero.
-- **[factura](../../docs/glosarios/letra-f.md):** Documento que un vendedor entrega para registrar una venta, con datos del comprador y los impuestos.
-- **[giro de impuestos](../../docs/glosarios/letra-g.md):** Cobro formal que el Fisco emite cuando determina que se debe un impuesto.
-- **[hecho gravado](../../docs/glosarios/letra-h.md):** Situación que, cuando ocurre, hace nacer la obligación de pagar un impuesto.
-- **[igualdad tributaria](../../docs/glosarios/letra-i.md):** Los impuestos deben tratar de igual forma a quienes están en la misma situación y no discriminar sin razón.
-- **[impuesto](../../docs/glosarios/letra-i.md):** Pago al Estado que no da nada a cambio en forma directa; sirve para financiar el gasto de todos.
-- **[impuesto a la herencia](../../docs/glosarios/letra-i.md):** Impuesto que se paga al recibir bienes de una persona fallecida.
-- **[impuesto a la renta](../../docs/glosarios/letra-i.md):** Impuesto que se paga por las ganancias o ingresos que se obtienen en un año.
-- **[impuesto a las donaciones](../../docs/glosarios/letra-i.md):** Impuesto por recibir bienes en vida como regalo de otra persona.
-- **[impuesto adicional](../../docs/glosarios/letra-i.md):** Impuesto que paga quien no vive ni tiene domicilio en Chile por rentas obtenidas en el país.
-- **[impuesto al valor agregado](../../docs/glosarios/letra-i.md):** Impuesto que se cobra en cada venta, sobre el valor que se agrega.
-- **[impuesto de primera categoría](../../docs/glosarios/letra-i.md):** Impuesto que pagan las empresas por las utilidades de su actividad.
-- **[impuesto de segunda categoría](../../docs/glosarios/letra-i.md):** Impuesto que pagan trabajadores dependientes y algunos profesionales sobre sus sueldos.
-- **[impuesto global complementario](../../docs/glosarios/letra-i.md):** Impuesto anual que pagan las personas por el total de sus ingresos del año.
-- **[infracción tributaria](../../docs/glosarios/letra-i.md):** Incumplimiento de una norma tributaria que puede ser sancionado con multa.
-- **[ingreso no constitutivo de renta](../../docs/glosarios/letra-i.md):** Dinero que recibes pero que la ley dice que no cuenta como ganancia para efectos de impuesto.
-- **[inicio de actividades](../../docs/glosarios/letra-i.md):** Aviso formal al Servicio de Impuestos Internos de que una persona o empresa comienza a trabajar o a vender.
-- **[intercambio de información tributaria](../../docs/glosarios/letra-i.md):** Cooperación entre autoridades de distintos países para compartir datos y controlar impuestos.
-- **[no confiscatoriedad](../../docs/glosarios/letra-n.md):** Los impuestos no pueden ser tan altos que le quiten a la persona lo que es suyo.
-- **[norma general antielusión](../../docs/glosarios/letra-n.md):** Regla que permite al Fisco desconocer operaciones hechas solo para no pagar impuestos.
-- **[obligación tributaria](../../docs/glosarios/letra-o.md):** Deber de pagar un impuesto que nace cuando se cumple lo que la ley describe.
-- **[operación renta](../../docs/glosarios/letra-o.md):** Período anual en que las personas y empresas declaran sus rentas del año anterior.
-- **[pago provisional mensual](../../docs/glosarios/letra-p.md):** Anticipo mensual de impuestos que las empresas pagan antes de la declaración anual.
-- **[paraíso tributario](../../docs/glosarios/letra-p.md):** País o territorio con impuestos muy bajos o poca transparencia usado para ocultar ingresos.
-- **[patente municipal](../../docs/glosarios/letra-p.md):** Permiso y pago anual a la municipalidad para poder operar un negocio.
-- **[planificación tributaria](../../docs/glosarios/letra-p.md):** Ordenar los negocios para pagar los impuestos que corresponde, sin artificios.
-- **[precios de transferencia](../../docs/glosarios/letra-p.md):** Precios entre empresas del mismo grupo, que deben ser similares a los del mercado.
-- **[prescripción tributaria](../../docs/glosarios/letra-p.md):** Pérdida del derecho del Fisco de cobrar o del contribuyente de pedir por el paso del tiempo.
-- **[principio de legalidad tributaria](../../docs/glosarios/letra-p.md):** Solo una ley puede crear o cambiar impuestos; ni una autoridad ni un reglamento pueden hacerlo por sí solos.
-- **[querella por delito tributario](../../docs/glosarios/letra-q.md):** Acción penal que el Fisco presenta contra quien cometió un delito de impuestos.
-- **[régimen de renta atribuida](../../docs/glosarios/letra-r.md):** Forma de tributar en que los dueños pagan impuesto por las utilidades de la empresa, se retiren o no.
-- **[régimen pro pyme](../../docs/glosarios/letra-r.md):** Forma simplificada de tributar pensada para empresas pequeñas y medianas.
-- **[remanente de crédito fiscal](../../docs/glosarios/letra-r.md):** Saldo de IVA a favor que queda cuando el IVA pagado en compras supera el cobrado en ventas.
-- **[renta](../../docs/glosarios/letra-r.md):** Ganancia o ingreso que una persona o empresa obtiene y que la ley considera sujeto a impuesto.
-- **[renta de fuente chilena](../../docs/glosarios/letra-r.md):** Ingresos que provienen de bienes o actividades en Chile y que pagan impuesto aquí.
-- **[residencia tributaria](../../docs/glosarios/letra-r.md):** Lugar donde una persona o empresa se considera vinculada para efectos de pagar impuestos.
-- **[retención de impuestos](../../docs/glosarios/letra-r.md):** Descuento que un tercero hace de un pago para enterarlo al Fisco por cuenta de otro.
-- **[rol único tributario](../../docs/glosarios/letra-r.md):** Número de identificación que usan personas y empresas para sus trámites tributarios.
-- **[simulación tributaria](../../docs/glosarios/letra-s.md):** Fingir un acto o negocio que en realidad no es el que se hizo, para pagar menos impuesto.
-- **[sociedad de inversiones](../../docs/glosarios/letra-s.md):** Empresa creada para administrar inversiones de sus socios, no para producir bienes o servicios.
-- **[sujeto activo](../../docs/glosarios/letra-s.md):** El Estado o ente público que tiene derecho a cobrar el impuesto.
-- **[sujeto pasivo](../../docs/glosarios/letra-s.md):** Quien tiene que pagar el impuesto o cumplir lo que la ley tributaria le exige.
-- **[tasa](../../docs/glosarios/letra-t.md):** Pago por un servicio concreto que el Estado presta a quien lo pide, como un trámite.
-- **[tasa impositiva](../../docs/glosarios/letra-t.md):** Porcentaje que se aplica sobre el monto gravado para saber cuánto impuesto se paga.
-- **[tributo](../../docs/glosarios/letra-t.md):** Pago obligatorio que las personas y empresas hacen al Estado para financiar los gastos públicos.
+- **[acción revocatoria concursal](../../docs/glosarios/letra-a.md):** Demanda para anular actos del deudor que dejaron sin bienes a los acreedores.
+- **[acuerdo de reorganización](../../docs/glosarios/letra-a.md):** Pacto entre deudor y acreedores para pagar de otra forma.
+- **[cobranza extrajudicial](../../docs/glosarios/letra-c.md):** Cobro de deudas sin ir a tribunales.
+- **[cobranza judicial](../../docs/glosarios/letra-c.md):** Cobro de una deuda mediante tribunales.
+- **[crédito privilegiado](../../docs/glosarios/letra-c.md):** Deuda que se paga antes que otras.
+- **[crédito valista](../../docs/glosarios/letra-c.md):** Deuda sin garantía ni privilegio.
+- **[delito concursal](../../docs/glosarios/letra-d.md):** Delito cometido en el contexto de una insolvencia.
+- **[fianza y aval](../../docs/glosarios/letra-f.md):** Garantía en que un tercero se obliga a pagar si el deudor no cumple.
+- **[formalidad por vía de prueba](../../docs/glosarios/letra-f.md):** Es una forma que sirve para probar el acto, pero que no lo hace nulo si falta.
+- **[insolvencia transfronteriza](../../docs/glosarios/letra-i.md):** Concurso con bienes o acreedores en varios países.
+- **[juicio ejecutivo](../../docs/glosarios/letra-j.md):** Juicio rápido para cobrar una deuda que consta en un documento con fuerza.
+- **[junta de acreedores](../../docs/glosarios/letra-j.md):** Reunión de acreedores para decidir sobre el concurso.
+- **[liquidación concursal](../../docs/glosarios/letra-l.md):** Venta de los bienes de un deudor para pagar a sus acreedores.
+- **[liquidador](../../docs/glosarios/letra-l.md):** Persona que vende los bienes del deudor en una liquidación.
+- **[oposición a la ejecución](../../docs/glosarios/letra-o.md):** Defensa del deudor contra el cobro.
+- **[persona deudora](../../docs/glosarios/letra-p.md):** Persona natural en situación de sobreendeudamiento.
+- **[preferencia de créditos](../../docs/glosarios/letra-p.md):** Orden en que se pagan las deudas cuando no alcanza para todos.
+- **[prenda general de los acreedores](../../docs/glosarios/letra-p.md):** Todos los bienes del deudor sirven para pagar sus deudas.
+- **[prenda sin desplazamiento](../../docs/glosarios/letra-p.md):** Garantía sobre un bien que el deudor sigue usando.
+- **[prescripción de la deuda](../../docs/glosarios/letra-p.md):** Pérdida del derecho a cobrar por el paso del tiempo.
+- **[renegociación de deudas](../../docs/glosarios/letra-r.md):** Nuevo acuerdo de pago para una persona endeudada.
+- **[reorganización de empresa deudora](../../docs/glosarios/letra-r.md):** Procedimiento para que una empresa en problemas llegue a acuerdo con sus acreedores y siga funcionando.
+- **[Superintendencia de Insolvencia y Reemprendimiento](../../docs/glosarios/letra-s.md):** Organismo que supervisa procesos de insolvencia.
+- **[veedor](../../docs/glosarios/letra-v.md):** Persona que supervisa el proceso de reorganización.
+- **[verificación de créditos](../../docs/glosarios/letra-v.md):** Acreditar ante el proceso la deuda que se tiene contra el deudor.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 51-24. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 51-25, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 51-18. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 51-19, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Tributario](../../rutas/tributario.md)
+- [Corporativo y M&A](../../rutas/corporativo.md)
 - [Abogado del Estado y defensa fiscal](../../rutas/abogado-del-estado.md)
+- [Liquidador, veedor y asesor concursal](../../rutas/liquidador-concursal.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

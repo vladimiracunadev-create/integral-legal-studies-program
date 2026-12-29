@@ -1,90 +1,90 @@
 {
- "de_que_trata": "Este módulo estudia cómo la tecnología cambia el trabajo jurídico y qué riesgos trae. Parte por el panorama del LegalTech, la automatización de documentos, las bases de datos jurídicas y la analítica de jurisprudencia, y luego se detiene en la inteligencia artificial: sus fundamentos, los modelos de lenguaje, las alucinaciones, que producen citas inexistentes, y la responsabilidad humana de verificar.\n\nA continuación se ocupa de los efectos sociales de la IA: sesgos algorítmicos, decisiones automatizadas, regulación comparada y uso de IA por tribunales, fiscalías y policías, junto con la auditoría independiente de algoritmos. En paralelo se estudian los datos y la seguridad: protección de datos personales, flujos transfronterizos, ciberseguridad, delitos informáticos, respuesta a incidentes y comités de datos y seguridad.\n\nUna tercera parte se ocupa de la prueba digital: evidencia electrónica, deepfakes, peritaje informático y autenticidad de documentos. Se agregan blockchain, contratos inteligentes y criptoactivos. El módulo cierra con una serie práctica: tipología de errores de IA, protocolo de verificación de una respuesta, confidencialidad al usar herramientas, declaración de uso y trazabilidad, taller de detección de errores en textos FICTICIOS y responsabilidad por daños causados por sistemas de IA. Es un módulo central para el criterio profesional de hoy.",
- "por_que_aqui": "Este módulo sigue al de administración de tribunales y Oficina Judicial Virtual, que mostró la tecnología en el sistema de justicia, y amplía el panorama hacia el trabajo del abogado y los riesgos de la IA. Precede a los módulos de casos históricos, clínica jurídica y proyecto final, donde se exigirá declarar y verificar el uso de IA.\n\nDa por sabidos los deberes éticos del módulo de ética, especialmente el secreto profesional y la veracidad, y las bases de la prueba. No exige programación; se explica cada concepto técnico en términos simples.\n\nEs un módulo transversal: lo que aquí se aprende se aplica en todos los demás. Por eso esta ruta, y todo el programa, insiste en que la IA nunca es fuente, que su uso se declara y que todo lo que produce debe verificarse en la fuente oficial. Después de este módulo, ese hábito pasa a ser método.",
- "antes_de_empezar": "Se necesita la voluntad de desconfiar de lo que suena bien. Conviene haber usado alguna vez un asistente de IA para comprobar en carne propia cómo puede equivocarse con total seguridad.\n\nHábitos propios: nunca pegar datos personales o confidenciales de clientes en una herramienta sin una política clara y autorizada; guardar el registro de instrucciones y respuestas; verificar cada norma, cada cita y cada fecha en la fuente oficial; y declarar el uso de IA en el trabajo que se entrega.\n\nCada regla sobre datos personales, ciberseguridad o regulación de IA se verifica en la fuente oficial al desarrollar la clase; no se cita ninguna norma desde la memoria. Los textos de práctica son FICTICIOS.",
+ "de_que_trata": "Este módulo mira la justicia desde adentro: cómo se organiza y se administra un tribunal, cómo se diseña el espacio en que ocurre una audiencia y cómo la tecnología cambia el modo de litigar. Parte por la organización y administración de los tribunales en Chile y por la Corporación Administrativa del Poder Judicial, y sigue con la gestión de causas, los flujos de trabajo y las estadísticas judiciales.\n\nLuego se ocupa del espacio físico: diseño y arquitectura de salas y edificios judiciales, acceso a la justicia y accesibilidad. Una clase propia enseña el protocolo y la conducta en la sala: dónde se ubica cada interviniente, cómo se dirige uno al tribunal y qué se espera de cada uno. A continuación se aborda el mundo digital: tramitación electrónica, Oficina Judicial Virtual con sus funciones, notificación y firma electrónica, audiencias remotas y declaración a distancia de testigos y peritos.\n\nEl módulo incluye además un mapa de tribunales especiales y jurisdicciones no ordinarias. El resultado es un conocimiento práctico: saber en qué orden se mueve una causa, cómo usar la plataforma electrónica sin cometer errores de forma y cómo comportarse en una audiencia presencial o remota.",
+ "por_que_aqui": "Este módulo sigue al de gestión del estudio, que mira la organización del abogado, y se sitúa antes de LegalTech, que analiza tecnologías como la inteligencia artificial. Es el eslabón entre ambos: cuenta cómo el sistema de justicia adopta la tecnología en su gestión diaria.\n\nDa por sabidas las nociones de organización del Poder Judicial (módulo de profesiones jurídicas) y de proceso civil y penal. No exige conocimientos de informática.\n\nHabilita los módulos de tecnología, de casos históricos y errores judiciales, que miran el funcionamiento del sistema con ojo crítico, y los módulos de clínica jurídica, donde se simulan audiencias en sala y de manera remota. Se estudia aquí porque conocer el funcionamiento interno de un tribunal mejora la práctica de cualquier materia.",
+ "antes_de_empezar": "Conviene haber asistido a una audiencia o haber visto una sesión pública, para tener una idea del espacio y los roles. No se necesita saber de arquitectura ni de sistemas; se explican con lenguaje simple.\n\nHábitos propios: revisa siempre el estado de tu causa en la plataforma electrónica antes y después de una actuación, guarda constancia de cada notificación y de cada presentación, y prueba tu equipo antes de una audiencia remota. Los errores de forma pueden costar un plazo.\n\nLas reglas concretas sobre notificación electrónica, firma y audiencias remotas se verifican en la fuente oficial del Poder Judicial al desarrollar cada clase. No se citan números de normas.",
  "conceptos_clave": [
   {
-   "titulo": "Alucinación",
-   "texto": "Es cuando un modelo de lenguaje inventa datos, normas o sentencias que parecen reales. Ejemplo FICTICIO: una IA cita una sentencia con rol y fecha plausibles que no existe."
+   "titulo": "Corporación Administrativa del Poder Judicial",
+   "texto": "Es el organismo que gestiona recursos, infraestructura y administración de los tribunales, para que los jueces se concentren en juzgar."
   },
   {
-   "titulo": "Verificación humana",
-   "texto": "Todo texto asistido por IA debe ser revisado por una persona que responde por él. Es la última barrera antes de firmar."
+   "titulo": "Tramitación electrónica",
+   "texto": "Es llevar la causa en soporte digital: presentaciones, resoluciones y notificaciones. Reduce papel y tiempos, pero exige cuidar firmas y plazos."
   },
   {
-   "titulo": "Sesgo algorítmico",
-   "texto": "Es cuando un sistema reproduce prejuicios de los datos con que se entrenó y perjudica a ciertos grupos. Por eso se auditan los algoritmos usados en justicia."
+   "titulo": "Oficina Judicial Virtual",
+   "texto": "Es la plataforma en que abogados y partes consultan y presentan escritos. Ejemplo FICTICIO: un abogado ingresa un escrito y revisa el comprobante de recepción."
   },
   {
-   "titulo": "Cadena de preservación digital",
-   "texto": "Es el registro de cómo se obtuvo y se conservó una evidencia electrónica para demostrar que no fue alterada."
+   "titulo": "Accesibilidad",
+   "texto": "Es que cualquier persona pueda llegar, entender y participar en el proceso, con rampas, intérpretes, lenguaje claro y otros apoyos."
   },
   {
-   "titulo": "Deepfake",
-   "texto": "Es un video, audio o imagen creados o alterados con IA que simulan ser reales. Plantea desafíos nuevos de autenticidad."
+   "titulo": "Audiencia remota",
+   "texto": "Es la audiencia hecha por videoconferencia. Plantea desafíos de identidad, prueba, publicidad y garantías."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Usar la respuesta de una IA como fuente.",
-   "correccion": "La IA nunca es fuente; se contrasta con la norma, la sentencia o la doctrina oficial."
+   "error": "Creer que la gestión del tribunal no afecta el derecho de defensa.",
+   "correccion": "Un mal flujo de trabajo o una plataforma inaccesible pueden vulnerar garantías."
   },
   {
-   "error": "Subir documentos de clientes a una herramienta sin revisar condiciones.",
-   "correccion": "Se aplica una política de confidencialidad y se evita el ingreso de datos sensibles."
+   "error": "Presentar un escrito sin revisar el comprobante electrónico.",
+   "correccion": "Se verifica la recepción y se guarda constancia."
   },
   {
-   "error": "Creer que una cita con formato correcto es verdadera.",
-   "correccion": "El formato no prueba nada; se busca en el sitio oficial."
+   "error": "Confundir notificación electrónica con aviso informal.",
+   "correccion": "Tiene reglas y efectos propios que se verifican en la fuente."
   },
   {
-   "error": "Pensar que un sistema automatizado decide con neutralidad.",
-   "correccion": "Puede reproducir sesgos; se exige transparencia y revisión humana."
+   "error": "Pensar que una audiencia remota es menos formal.",
+   "correccion": "Se mantienen las reglas de conducta, identificación y orden."
   },
   {
-   "error": "Descuidar la ciberseguridad del estudio.",
-   "correccion": "La seguridad es un deber hacia el cliente; incluye contraseñas, copias y respuesta a incidentes."
+   "error": "Ignorar la accesibilidad al diseñar o evaluar una sala.",
+   "correccion": "Es parte del acceso a la justicia, no un lujo."
   },
   {
-   "error": "Aceptar un audio o video sin analizar su autenticidad.",
-   "correccion": "Se pide peritaje y se revisa su origen y su integridad."
+   "error": "Usar estadísticas judiciales sin entender sus límites.",
+   "correccion": "Se revisa qué mide cada indicador y cómo se construyó."
   }
  ],
  "al_terminar": [
-  "explicarás qué hacen y qué no hacen los modelos de lenguaje",
-  "aplicarás un protocolo de verificación a una respuesta de IA",
-  "detectarás las alucinaciones y las citas inexistentes",
-  "protegerás datos y confidencialidad al usar herramientas digitales",
-  "distinguirás los riesgos de sesgo y de decisiones automatizadas",
-  "reconocerás los desafíos de la prueba digital y los deepfakes",
-  "declararás y documentarás el uso de IA en tu trabajo"
+  "explicarás cómo se organizan y administran los tribunales",
+  "interpretarás estadísticas judiciales con cuidado",
+  "describirás el flujo de una causa desde su ingreso hasta su cierre",
+  "usarás la plataforma electrónica con método y con constancias",
+  "aplicarás protocolo y conducta en una sala de audiencias",
+  "prepararás una audiencia remota o una declaración a distancia",
+  "reconocerás los tribunales especiales dentro del mapa procesal"
  ],
- "como_estudiar": "Haz el módulo en tres tramos: panorama y herramientas, IA y sus riesgos, datos, seguridad y prueba digital. Mantén durante todo el módulo un cuaderno de pruebas: cada vez que uses una herramienta, anota la pregunta, la respuesta y lo que comprobaste en la fuente.\n\nEn los talleres de detección de errores trabaja con textos FICTICIOS que contienen fallas conocidas y marca cada una. En el laboratorio adversarial intenta engañar a una IA con una pregunta capciosa y registra cómo responde. La evaluación aplicada exige entregar un texto con declaración de uso y verificación de cada cita. Cierra con tu propia política de uso responsable de IA.",
+ "como_estudiar": "Estudia primero la organización, luego la gestión de causas, después el diseño de salas y la accesibilidad, y por último lo electrónico. Dibuja un esquema de sala con los lugares de cada interviniente y otro del recorrido de una causa.\n\nPara lo electrónico, haz una lista de verificación personal: qué revisar antes de presentar, qué guardar, qué confirmar. En el laboratorio adversarial detecta errores en una descripción de la plataforma hecha por IA. En la evaluación aplicada se prepara una audiencia remota FICTICIA. Cierra con la lista de reglas que debes revisar por vigencia.",
  "fuentes": [
   {
-   "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Texto vigente de normas sobre datos y delitos informáticos",
-   "url": "https://www.bcn.cl"
-  },
-  {
    "nombre": "Poder Judicial",
-   "descripcion": "Uso de tecnologías en la justicia",
+   "descripcion": "Organización, estadísticas y servicios en línea",
    "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Ministerio Público",
-   "descripcion": "Investigación de delitos informáticos y evidencia digital",
-   "url": "https://www.fiscaliadechile.cl"
+   "nombre": "Oficina Judicial Virtual",
+   "descripcion": "Plataforma de tramitación electrónica",
+   "url": "https://oficinajudicialvirtual.pjud.cl"
   },
   {
-   "nombre": "Consejo para la Transparencia",
-   "descripcion": "Acceso a información pública; la autoridad vigente en protección de datos personales se verifica en su portal oficial al desarrollar la clase",
-   "url": "https://www.consejotransparencia.cl"
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Políticas de modernización de la justicia",
+   "url": "https://www.minjusticia.gob.cl"
   },
   {
-   "nombre": "Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos",
-   "descripcion": "Estándares sobre tecnología y derechos",
-   "url": "https://www.ohchr.org"
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Normas sobre tramitación electrónica",
+   "url": "https://www.bcn.cl"
+  },
+  {
+   "nombre": "Defensoría Penal Pública",
+   "descripcion": "Audiencias y acceso a la justicia",
+   "url": "https://www.dpp.cl"
   }
  ]
 }

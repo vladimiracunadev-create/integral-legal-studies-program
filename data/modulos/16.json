@@ -1,84 +1,89 @@
 {
- "de_que_trata": "Este módulo estudia las reglas sobre información: quién puede saber qué del Estado y quién puede saber qué de las personas. Parte con el principio de transparencia y publicidad de los actos de la Administración, con las formas de transparencia activa y de acceso a la información por solicitud, y con sus excepciones. Presenta luego el Consejo para la Transparencia y su rol como garante.\n\nLa segunda mitad se ocupa de los datos personales: qué son, qué derechos tiene su titular (acceso, rectificación, supresión, oposición) y qué deberes tienen quienes tratan datos, incluyendo la agencia especializada y el régimen de sanciones, que se verifica en la fuente oficial al desarrollar la clase. Más adelante revisa el lobby y la gestión de intereses particulares, y el gobierno digital.\n\nEl módulo equilibra dos valores que a veces tiran en sentidos opuestos: la publicidad de lo público y la privacidad de lo personal. Sirve a funcionarios, empresas que tratan datos, periodistas y cualquier persona que quiera pedir o proteger información.",
- "por_que_aqui": "Requiere Derechos fundamentales (vida privada, libertad de información) y Derecho administrativo general (procedimiento y deber de motivar). Ambos dan el marco constitucional y administrativo en que se inserta la transparencia.\n\nPrepara a los módulos de Derecho digital, de protección de datos en la empresa y de cumplimiento normativo, donde el tratamiento de datos es una obligación diaria. En este tramo del bloque de Derecho público cierra la parte de «relación entre el ciudadano y la información del Estado».",
- "antes_de_empezar": "No se necesita saber de tecnología, pero sí tener una noción de cómo circulan los datos hoy: formularios, aplicaciones, cámaras, bases de datos. Pregúntate, ante cada ejemplo, quién guarda tus datos y con qué fin.\n\nMantén una distinción desde el comienzo: información pública no es lo mismo que información personal, y ambas pueden coincidir en un mismo documento. Los ejemplos son FICTICIOS y evitan datos reales; los plazos y requisitos se verifican en la fuente oficial al desarrollar cada clase.",
+ "de_que_trata": "Este módulo reúne cuatro piezas que organizan el uso del poder y del dinero público: la contratación pública, las municipalidades, la probidad y la Contraloría. Comienza con los principios de la contratación pública (transparencia, competencia, igualdad de los oferentes), luego estudia la licitación pública y el trato directo como formas de elegir a quien contrata con el Estado, y sigue con la ejecución y el término de los contratos administrativos.\n\nEl tramo municipal explica qué es una municipalidad, qué funciones tiene y cómo se controlan sus actos, incluido el reclamo de ilegalidad municipal, y cómo se otorgan patentes, derechos y permisos locales. A continuación entra en la probidad: inhabilidades e incompatibilidades, nepotismo, y el uso de bienes y recursos públicos con fines particulares.\n\nCierra con el control: la Contraloría General de la República y el juicio de cuentas, es decir, cómo se examina y se responde por la gestión de fondos. Sirve tanto a quien postula como proveedor del Estado, como a quien trabaja en un municipio o servicio y quiere actuar dentro de la ley.",
+ "por_que_aqui": "Requiere Derecho administrativo general, que da el vocabulario de acto, procedimiento y control. También se relaciona con Orgánica del Estado, porque el presupuesto y la hacienda pública son su contexto.\n\nEs el módulo donde se aplica en concreto la idea de legalidad y control, y prepara a quienes seguirán con Transparencia y datos personales, con Derecho penal económico y de funcionarios públicos (delitos de cohecho y fraude), y con las áreas de compliance. Por eso se ubica después de lo administrativo general y antes de los sectores regulados.",
+ "antes_de_empezar": "No necesitas saber de licitaciones. Tampoco es un módulo contable: se enfoca en reglas jurídicas, no en cálculos. Mira con atención los verbos que emplea cada norma (podrá, deberá, no podrá), porque marcan lo obligatorio, lo permitido y lo prohibido.\n\nCuida la ética desde el principio: se estudia la probidad para cumplirla, y los ejemplos son siempre FICTICIOS, sin referencias a casos o personas reales. Los textos exactos, montos y plazos se verifican en la fuente oficial al desarrollar cada clase.",
  "conceptos_clave": [
   {
-   "titulo": "Transparencia activa",
-   "texto": "Es el deber de los órganos públicos de publicar por iniciativa propia cierta información. Como un cartel FICTICIO en la entrada de una oficina: muestra datos básicos sin que nadie lo pida."
+   "titulo": "Licitación pública",
+   "texto": "Es el procedimiento en que el Estado invita a competir a los interesados y elige la mejor oferta con criterios conocidos de antemano. Imagina un concurso FICTICIO con bases públicas: todos compiten con las mismas reglas."
   },
   {
-   "titulo": "Derecho de acceso a la información",
-   "texto": "Permite a cualquier persona solicitar información en poder del Estado. La respuesta puede negarse solo por causas fijadas por ley y con fundamento."
+   "titulo": "Trato directo",
+   "texto": "Es una excepción: el Estado contrata sin licitar, solo en casos que la norma permite y que deben justificarse. No es un atajo para evitar competir."
   },
   {
-   "titulo": "Dato personal",
-   "texto": "Es toda información que identifica o permite identificar a una persona. Su tratamiento exige fundamento legal o consentimiento y respeto de los derechos del titular."
+   "titulo": "Probidad administrativa",
+   "texto": "Es conducir la función pública con honestidad y preferencia por el interés general sobre el particular. Incluye evitar conflictos de interés."
   },
   {
-   "titulo": "Derechos del titular",
-   "texto": "Quien es titular de los datos puede acceder a ellos, corregirlos, pedir que se supriman y oponerse a ciertos usos, dentro de los límites de la ley."
+   "titulo": "Municipalidad",
+   "texto": "Es el órgano local que administra la comuna y presta servicios a la comunidad. Tiene funciones propias, patrimonio y controles específicos."
   },
   {
-   "titulo": "Lobby y gestión de intereses",
-   "texto": "Regula las reuniones de personas con autoridades para influir en decisiones, exigiendo registro y publicidad. Busca que la influencia sea visible."
+   "titulo": "Contraloría y juicio de cuentas",
+   "texto": "La Contraloría controla la legalidad de los actos y examina la gestión de fondos públicos. El juicio de cuentas busca determinar responsabilidades por pérdidas o mal uso."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Pensar que todo lo público es de acceso inmediato",
-   "correccion": "Hay excepciones previstas por la ley, que deben invocarse con fundamento."
+   "error": "Pensar que la licitación es solo papeleo",
+   "correccion": "Es una garantía de igualdad y de buen uso de recursos públicos."
   },
   {
-   "error": "Creer que los datos personales no son regulables si ya son accesibles",
-   "correccion": "El hecho de que un dato circule no lo hace de libre uso."
+   "error": "Usar el trato directo por comodidad",
+   "correccion": "Solo procede en los casos que la norma autoriza, con fundamento escrito."
   },
   {
-   "error": "Confundir privacidad con secreto absoluto",
-   "correccion": "La privacidad admite excepciones por interés general o por ley."
+   "error": "Creer que el municipio es completamente autónomo",
+   "correccion": "Está sujeto a la ley y al control de la Contraloría y de los tribunales."
   },
   {
-   "error": "Olvidar el consentimiento",
-   "correccion": "Muchos tratamientos requieren una base legal o consentimiento informado."
+   "error": "Confundir probidad con no cometer delitos",
+   "correccion": "La probidad exige más: evitar conflictos de interés y actuar con imparcialidad."
   },
   {
-   "error": "Hacer lobby sin registro",
-   "correccion": "Las reuniones deben registrarse según la norma vigente."
+   "error": "Dar por segura la vigencia de un monto o umbral",
+   "correccion": "Los montos y umbrales se verifican en la fuente oficial vigente."
   },
   {
-   "error": "Citar el plazo de respuesta de memoria",
-   "correccion": "Se verifica en la fuente oficial vigente."
+   "error": "Ignorar el plazo del reclamo de ilegalidad",
+   "correccion": "Los plazos son breves y se verifican al preparar el caso."
   }
  ],
  "al_terminar": [
-  "Explicarás el principio de transparencia y sus excepciones.",
-  "Redactarás una solicitud de acceso a la información con elementos mínimos.",
-  "Distinguirás transparencia activa y pasiva.",
-  "Reconocerás datos personales y los derechos de su titular.",
-  "Describirás el papel de la agencia de protección de datos y sus sanciones, según la fuente oficial.",
-  "Entenderás cómo se registra el lobby y qué es el gobierno digital."
+  "Explicarás los principios de la contratación pública y por qué importan.",
+  "Distinguirás licitación pública, licitación privada y trato directo.",
+  "Seguirás el ciclo de un contrato administrativo desde su adjudicación hasta su término.",
+  "Describirás las funciones de la municipalidad y la vía para reclamar sus actos.",
+  "Reconocerás inhabilidades, incompatibilidades y conflictos de interés en un caso ficticio.",
+  "Explicarás el rol de la Contraloría y del juicio de cuentas."
  ],
- "como_estudiar": "Prepara dos ejercicios paralelos: una solicitud ficticia de información a un organismo imaginario, y una solicitud ficticia de un titular a una empresa para acceder a sus datos. Compara qué cambia entre ambas: destinatario, fundamento, plazos y excepciones.\n\nDespués revisa en la web oficial del Consejo para la Transparencia cómo funcionan los portales de transparencia activa y anota qué categorías de información se publican. Usa el laboratorio para casos de «¿es información pública o dato personal?» y la evaluación de cierre para comprobar que explicas ambos derechos. Verifica las normas con fecha de consulta.",
+ "como_estudiar": "Haz un esquema del ciclo de contratación: necesidad, bases, publicación, ofertas, evaluación, adjudicación, contrato, ejecución, término. Luego avanza por las clases agregando a cada etapa los riesgos y los controles.\n\nPara probidad, practica con una lista de situaciones FICTICIAS (un funcionario inventado que contrata a un pariente, otro que usa un vehículo fiscal para un viaje personal) y decide en cada una qué norma se afectaría y qué control actuaría. En el laboratorio verás ejemplos guiados, y la evaluación de cierre comprueba que distingues licitación, trato directo y probidad. Consulta siempre las fuentes oficiales y anota la fecha de consulta.",
  "fuentes": [
   {
-   "nombre": "Consejo para la Transparencia",
-   "descripcion": "Transparencia activa, solicitudes y amparo del derecho de acceso.",
-   "url": "https://www.consejotransparencia.cl"
-  },
-  {
-   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
-   "descripcion": "Textos oficiales sobre transparencia y datos personales; el organismo competente en protección de datos se verifica en la fuente oficial.",
-   "url": "https://www.bcn.cl/leychile"
-  },
-  {
    "nombre": "Contraloría General de la República",
-   "descripcion": "Fiscalización y dictámenes sobre la actuación de los organismos públicos, contexto del acceso a la información.",
+   "descripcion": "Dictámenes, control y juicio de cuentas.",
    "url": "https://www.contraloria.cl"
   },
   {
-   "nombre": "Senado de la República",
-   "descripcion": "Información institucional sobre proyectos que afectan estas materias.",
-   "url": "https://www.senado.cl"
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Normas oficiales de contratación y municipalidades.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Consejo para la Transparencia",
+   "descripcion": "Transparencia activa y acceso a la información sobre la gestión de los organismos públicos, incluida su contratación; el portal de compras públicas se verifica en la fuente oficial.",
+   "url": "https://www.consejotransparencia.cl"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Tribunales que conocen reclamos municipales.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Diario Oficial",
+   "descripcion": "Publicación oficial de normas y decretos que afectan la contratación y los municipios.",
+   "url": "https://www.diariooficial.interior.gob.cl"
   }
  ]
 }

@@ -1,90 +1,90 @@
 {
- "de_que_trata": "Este módulo enseña a hablar en una audiencia: cómo preparar la presentación, cómo usar la voz y el cuerpo, y cómo hacer preguntas a testigos y peritos sin perder el control del relato. Parte por los fundamentos de la oratoria forense y por la preparación de la audiencia a partir de una teoría del caso oral, y sigue con el alegato de apertura y el de clausura.\n\nLa parte técnica se ocupa del interrogatorio: el examen directo, el contraexamen y sus técnicas de confrontación, las objeciones y el interrogatorio de peritos. A eso se suman los alegatos ante tribunales superiores, la intervención en audiencias telemáticas, la negociación con la contraparte y la mediación comunitaria. Hay clases sobre la deposición (institución del sistema estadounidense, vista con fines comparados), preparación legítima de testigos y de peritos, uso de ayudas visuales y exhibición de prueba, talleres de interrogatorio con retroalimentación y ensayos de alegatos.\n\nUna clase especial trata el lenguaje claro oral: cómo explicar una actuación a una víctima, a un imputado o a un testigo sin jerga. El resultado esperado es una persona capaz de preparar una intervención oral breve y un alegato estructurado, conducir un examen con preguntas bien formuladas y reaccionar con calma ante una objeción, siempre dentro de los límites éticos de la profesión.",
- "por_que_aqui": "Este módulo sigue a la escritura jurídica: lo que allí se aprende por escrito, aquí se lleva a la voz. Un buen alegato tiene la misma estructura que un buen escrito, pero con otro ritmo, otro cuidado del tiempo y otra relación con el público.\n\nDa por sabidas las nociones de proceso, prueba testimonial y teoría del caso, que se tratan en los módulos procesales. No exige haber hablado antes en público; el módulo parte de lo básico. Se conecta con el siguiente módulo, sobre teoría y estrategia de la prueba, porque el interrogatorio es la forma de producir y controlar prueba oral.\n\nHabilita los módulos de ética, que fijan los límites de la preparación de testigos, y los de clínica jurídica, donde se simulan audiencias completas. También prepara para el módulo final de persuasión y retórica, que profundiza el estudio del auditorio, la narrativa y la presencia bajo presión.",
- "antes_de_empezar": "Conviene haber visto cómo se desarrolla una audiencia en Chile, aunque sea en una grabación pública o en un ejercicio de simulación, y tener claro qué es un testigo, un perito y una objeción. No se necesita voz especial ni experiencia en teatro.\n\nHábitos propios: practicar en voz alta, grabar tus intervenciones y verlas con ojo crítico, medir el tiempo con reloj y escribir las preguntas de un examen antes de hacerlas. Nunca improvises una pregunta de contraexamen sin saber la respuesta probable.\n\nAdvertencia ética: preparar a un testigo es explicarle el procedimiento y ayudarlo a recordar, no ponerle palabras en la boca. La clase sobre preparación legítima de testigos fija ese límite. Los casos usados en el módulo son FICTICIOS.",
+ "de_que_trata": "Este módulo enseña a escribir como lo hacen los buenos profesionales del Derecho: con claridad, precisión y orden. Parte por las bases de la escritura jurídica, sus errores frecuentes y la estructura lógica de un texto, y sigue con la forma correcta de citar normas, sentencias y doctrina.\n\nLuego recorre los escritos que un abogado redacta día a día: demandas y contestaciones, escritos de trámite, recursos con su fundamentación, dictámenes y memorandos, y contratos y cláusulas. Se explica cómo se escribe una sentencia y cómo se motiva una decisión, aunque quien aprende sea abogado y no juez, porque entender la motivación mejora cualquier alegato. Se enseña lenguaje claro para documentos públicos, la técnica legislativa de un proyecto de ley y la edición y el control de calidad de un texto antes de firmarlo.\n\nHay clases prácticas sobre listas de verificación, uso de modelos y formularios, qué hacer cuando la norma es oscura o incompleta y cómo escribir en inglés jurídico. Quien termina el módulo debería poder redactar un escrito comprensible para un juez ocupado y un contrato comprensible para un cliente sin formación jurídica, y revisar su propio trabajo con método.",
+ "por_que_aqui": "Es el primer módulo del bloque de práctica profesional. Después de estudiar las materias, aquí se aprende a ponerlas por escrito. Antes de él, el bloque de comparado mostró que cada sistema tiene sus formas; aquí se aprenden las nuestras.\n\nDa por sabidas las nociones básicas de proceso civil, de contratos y de fuentes del Derecho, porque se redacta sobre esas materias. No exige conocimientos de lingüística.\n\nHabilita los módulos siguientes de práctica: la oratoria, que lleva a la voz lo que aquí se escribe, la prueba, que exige escritos bien fundados, y la ética y la gestión del estudio, que usan modelos y listas de control. También sirve para los módulos de clínica jurídica y proyecto final, donde se redactarán demandas, recursos y dictámenes completos.",
+ "antes_de_empezar": "Conviene tener a mano un escrito jurídico cualquiera, por ejemplo una demanda ficticia, y leerlo como lector, no como autor. Pregúntate qué entiendes y qué no. No se necesita talento literario; se necesita disciplina y revisión.\n\nHábitos de estudio propios: escribir primero la idea en una oración, luego el esqueleto del texto y por último el desarrollo; leer en voz alta cada párrafo; y revisar una vez más buscando solo errores de citas. Nunca se copia una cláusula o un modelo sin entender para qué sirve cada parte.\n\nSi se trabaja con una herramienta de IA para redactar, se declara su uso y se verifica cada cita y cada norma en la fuente oficial. La IA nunca es fuente.",
  "conceptos_clave": [
   {
-   "titulo": "Teoría del caso oral",
-   "texto": "Es el relato breve y coherente que sostiene tu posición, expresado de modo que un juez lo recuerde. Es la columna vertebral de todo el alegato."
+   "titulo": "Claridad y concisión",
+   "texto": "Un texto claro es el que se entiende a la primera lectura. Ejemplo FICTICIO: reemplazar una frase de sesenta palabras por tres frases cortas con el mismo contenido."
   },
   {
-   "titulo": "Examen directo",
-   "texto": "Se interroga al propio testigo con preguntas abiertas para que cuente su historia. Ejemplo FICTICIO: '¿Qué hizo usted esa mañana?' en lugar de 'Usted salió a las ocho, ¿cierto?'."
+   "titulo": "Estructura lógica",
+   "texto": "Todo escrito jurídico responde a un orden: hechos, derecho, petición. Es como el plano de una casa: sin él, los muros no se sostienen."
   },
   {
-   "titulo": "Contraexamen",
-   "texto": "Se interroga al testigo de la contraparte con preguntas cerradas y breves para controlar la respuesta y mostrar contradicciones. Requiere preparación, no improvisación."
+   "titulo": "Citación",
+   "texto": "Citar es decir de dónde viene cada afirmación. Una cita incompleta o inventada resta credibilidad y puede ser falta ética."
   },
   {
-   "titulo": "Objeción",
-   "texto": "Es la intervención para impedir una pregunta o una respuesta indebida, por ejemplo sugerente o impertinente. Se hace de modo breve y fundado."
+   "titulo": "Motivación",
+   "texto": "Explicar por qué se decide o se pide algo. Una decisión sin motivación no se puede revisar, y un alegato sin motivación no convence."
   },
   {
-   "titulo": "Lenguaje claro oral",
-   "texto": "Es explicar lo que ocurre en la audiencia sin jerga. Una persona que no entiende no puede ejercer sus derechos."
+   "titulo": "Técnica legislativa",
+   "texto": "Es el conjunto de reglas para redactar normas: definiciones, remisiones y coherencia. Sirve a quien redacta una ley y a quien debe interpretarla."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Leer el alegato en vez de exponerlo.",
-   "correccion": "Se prepara un guion con ideas ordenadas y se practica hasta poder mirar al tribunal."
+   "error": "Escribir largo para parecer técnico.",
+   "correccion": "La brevedad y la precisión son signos de dominio; se elimina lo que no aporta."
   },
   {
-   "error": "Hacer preguntas largas y con varias ideas.",
-   "correccion": "Una pregunta, una idea; así la respuesta es clara y el registro también."
+   "error": "Mezclar hechos y argumentos jurídicos.",
+   "correccion": "Se separan en secciones para que el lector distinga lo que ocurrió de lo que se concluye."
   },
   {
-   "error": "Pelear con el testigo en el contraexamen.",
-   "correccion": "Se controla con preguntas cerradas y se deja la confrontación para el alegato de cierre."
+   "error": "Copiar un modelo sin adaptarlo.",
+   "correccion": "Un formulario es un punto de partida; hay que ajustarlo al caso y a la norma vigente."
   },
   {
-   "error": "Objetar por reflejo.",
-   "correccion": "Se objeta cuando hay fundamento y relevancia, no para interrumpir."
+   "error": "Citar de memoria.",
+   "correccion": "Toda cita se verifica en la fuente oficial y se anota la fecha de consulta."
   },
   {
-   "error": "Ensayar con un testigo hasta darle las respuestas.",
-   "correccion": "La preparación legítima respeta la verdad y la libertad del testigo."
+   "error": "Usar latinismos y fórmulas sin necesidad.",
+   "correccion": "El lenguaje claro permite que el ciudadano entienda; se usa lo técnico solo cuando aporta precisión."
   },
   {
-   "error": "Olvidar la cámara en una audiencia telemática.",
-   "correccion": "Se cuida el encuadre, el sonido y el orden de los documentos, y se prueba la plataforma antes."
+   "error": "Entregar el texto sin revisión.",
+   "correccion": "La lista de control previa a firmar o presentar evita errores de plazo, competencia y firma."
   }
  ],
  "al_terminar": [
-  "prepararás una audiencia con una teoría del caso oral",
-  "construirás un alegato de apertura y uno de clausura",
-  "conducirás un examen directo con preguntas abiertas",
-  "aplicarás técnicas básicas de contraexamen",
-  "formularás objeciones fundadas y responderás a las que te hagan",
-  "prepararás a un testigo o perito dentro de los límites éticos",
-  "explicarás una actuación judicial en lenguaje claro a una persona sin formación jurídica"
+  "redactarás una demanda y una contestación con estructura clara",
+  "fundamentarás un recurso identificando el agravio",
+  "escribirás un dictamen o memorando con conclusión útil",
+  "redactarás cláusulas contractuales claras y completas",
+  "aplicarás lenguaje claro en documentos dirigidos a ciudadanos",
+  "revisarás un texto con una lista de control antes de presentarlo",
+  "resolverás una redacción cuando la norma es oscura o incompleta"
  ],
- "como_estudiar": "Avanza en tres fases. Primera: voz, presencia y teoría del caso. Segunda: interrogatorios (directo, contraexamen, peritos, objeciones). Tercera: alegatos, audiencias telemáticas, negociación y lenguaje claro.\n\nEn cada fase, graba un ejercicio de cinco minutos y evalúalo con una pauta de tres preguntas: ¿se entiende?, ¿tiene orden?, ¿respeta el tiempo? En los talleres de interrogatorio pide retroalimentación a un compañero. En el laboratorio adversarial revisa el guion de un alegato generado por IA y busca afirmaciones sin sustento. La evaluación aplicada pide ejecutar un examen y un contraexamen sobre un caso FICTICIO. Repite el ejercicio hasta poder hacerlo sin leer.",
+ "como_estudiar": "Sigue el orden de los escritos: lenguaje y estructura, luego escritos judiciales, después dictámenes y contratos, y al final técnica legislativa y edición. Cada semana redacta un texto breve sobre un caso FICTICIO y pide a un compañero que lo lea y diga qué entendió.\n\nUsa la lista de control del módulo en cada ejercicio. En el laboratorio adversarial toma un escrito generado por IA y busca citas dudosas, frases vagas y errores de estructura. La evaluación aplicada pide redactar un escrito completo con fuentes verificadas. Guarda tus borradores para compararlos con la versión final y medir tu progreso.",
  "fuentes": [
   {
-   "nombre": "Poder Judicial",
-   "descripcion": "Audiencias, normas de funcionamiento y salas",
-   "url": "https://www.pjud.cl"
-  },
-  {
-   "nombre": "Defensoría Penal Pública",
-   "descripcion": "Práctica de la defensa penal y litigación",
-   "url": "https://www.dpp.cl"
-  },
-  {
-   "nombre": "Ministerio Público",
-   "descripcion": "Práctica de la acusación y organización de fiscalías",
-   "url": "https://www.fiscaliadechile.cl"
-  },
-  {
    "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Texto vigente de las reglas procesales",
+   "descripcion": "Textos vigentes y técnica legislativa",
    "url": "https://www.bcn.cl"
   },
   {
-   "nombre": "Ministerio de Justicia y Derechos Humanos",
-   "descripcion": "Mediación y acceso a la justicia",
-   "url": "https://www.minjusticia.gob.cl"
+   "nombre": "Poder Judicial",
+   "descripcion": "Modelos de actuaciones y sentencias públicas",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Cámara de Diputadas y Diputados",
+   "descripcion": "Proyectos de ley y su estructura",
+   "url": "https://www.camara.cl"
+  },
+  {
+   "nombre": "Senado",
+   "descripcion": "Proceso legislativo y textos en tramitación",
+   "url": "https://www.senado.cl"
+  },
+  {
+   "nombre": "Diario Oficial",
+   "descripcion": "Forma de publicación de las normas",
+   "url": "https://www.diariooficial.interior.gob.cl"
   }
  ]
 }

@@ -1,89 +1,89 @@
 {
- "de_que_trata": "Este módulo enseña a pensar con números cuando se discute la prueba. Parte por la probabilidad básica, con eventos, espacio muestral y reglas, y sigue con la probabilidad condicional y la independencia. El eje es el teorema de Bayes aplicado a la prueba: cómo debe cambiar una creencia cuando aparece nueva evidencia, y por qué las tasas base importan.\n\nA partir de ahí se estudian errores de razonamiento muy frecuentes: la falacia del fiscal y la de la defensa, y otras falacias probabilísticas. Luego se pasa a la prueba científica: evidencia de ADN y probabilidad de coincidencia, estadística forense de huellas, balística y cotejos, y valor probatorio de las pruebas científicas. La última parte trata de leer datos: estudios, muestreo y sesgos de selección, correlación y causalidad, variables de confusión, visualización crítica de gráficos engañosos, estadísticas oficiales y datos judiciales abiertos.\n\nLos ejemplos usan números inventados y casos FICTICIOS. El objetivo no es calcular como estadístico, sino evitar que se confunda una probabilidad con otra, y entender el alcance real de un informe pericial. Quien lo termina puede preguntar al perito lo que importa y detectar un gráfico o una cifra que engañan.",
- "por_que_aqui": "Este módulo sigue al de sociología jurídica, con el que comparte métodos, y se apoya en el de teoría y estrategia de la prueba, que enseñó qué es una prueba y cómo se valora. Aquí se agrega el lenguaje cuantitativo con que se discuten pericias de ADN, huellas y estadísticas.\n\nDa por sabidas las nociones de prueba pericial, estándar de prueba y sesgos cognitivos. Exige aritmética básica y la voluntad de leer ejemplos con calma.\n\nHabilita el módulo de emergencias y de persuasión, que en parte usan cifras, y retoma, con herramientas numéricas, lo visto sobre pericias dudosas en el módulo de casos históricos, errores judiciales y crisis. Por su carácter transversal, entrega un conjunto de herramientas que se pueden usar en cualquier materia que se apoye en datos.",
- "antes_de_empezar": "No se necesita saber estadística. Basta con aritmética y paciencia. Los ejemplos se hacen con tablas de frecuencias, por ejemplo 'de cada mil personas', que es la forma más clara de entender un cálculo probabilístico.\n\nHábitos propios: escribe siempre la pregunta exacta antes de calcular, por ejemplo, '¿cuál es la probabilidad de que sea culpable dado que coincide?' y no '¿cuál es la probabilidad de que coincida?'. Dibuja la tabla de frecuencias. Revisa qué datos faltan.\n\nTodas las cifras de ejemplo son FICTICIAS. Cuando se mencionen estadísticas oficiales reales, se verifican en la fuente. La IA puede equivocarse en cálculos; se verifica a mano.",
+ "de_que_trata": "Este módulo mira el Derecho como un hecho social. Parte por los clásicos de la sociología jurídica y por una pregunta: ¿se cumple realmente lo que dice la norma? Estudia la eficacia social de la norma y la brecha entre ley y práctica, el control social, el conflicto y el Derecho, el acceso a la justicia y sus barreras, y la cultura jurídica interna y externa.\n\nLuego examina a las profesiones jurídicas desde la sociología, los movimientos sociales y el uso estratégico del Derecho. Se explican métodos de investigación empírica: cualitativos, encuestas, entrevistas y trabajo de campo en tribunales, y la jurimetría o estudio cuantitativo de la jurisprudencia. Cierra con una clase sobre captura del Estado y clientelismo.\n\nEl módulo enseña a no creer que una norma funciona solo porque existe. Una ley puede ser clara y no aplicarse por falta de recursos, desconfianza o costumbre. Con ejemplos FICTICIOS se aprende a diseñar una pequeña investigación, a formular preguntas y a leer críticamente un estudio. Quien lo termina entiende mejor por qué las personas acuden, o no, a los tribunales, y cómo se puede medir el funcionamiento real de la justicia.",
+ "por_que_aqui": "Este módulo sigue al de análisis económico del Derecho, y ambos se complementan: uno asume que las personas responden a incentivos, el otro observa cómo se comportan en realidad. Retoma lo visto en administración de tribunales y en profesiones jurídicas, porque las estadísticas judiciales y los roles profesionales son su materia prima.\n\nDa por sabidos los conceptos de norma, proceso y acceso a la justicia. No exige formación en ciencias sociales.\n\nHabilita el módulo de estadística y razonamiento cuantitativo, con el que comparte métodos, y el de persuasión y comunicación jurídica, porque entender al auditorio y a la sociedad mejora la argumentación. También da base crítica para las clínicas y el litigio de interés público.",
+ "antes_de_empezar": "Conviene tener curiosidad por la diferencia entre lo que dicen las normas y lo que ocurre. No se necesita conocimiento estadístico previo; se explican las ideas básicas. Se trabaja con ejemplos FICTICIOS: una encuesta inventada, una entrevista imaginaria, una tabla de datos simulada.\n\nHábitos propios: distinguir entre lo que se observa, lo que se interpreta y lo que se desea; registrar cómo se obtuvieron los datos; y desconfiar de conclusiones sin muestra o sin método. Una buena pregunta de investigación es corta y se puede responder con evidencia.\n\nSi se citan datos reales, se verifican en la fuente oficial. La IA no es fuente de datos.",
  "conceptos_clave": [
   {
-   "titulo": "Probabilidad condicional",
-   "texto": "Es la probabilidad de un evento sabiendo que ocurrió otro. Ejemplo FICTICIO: la probabilidad de que una prueba dé positivo si la persona tiene la condición, no es la misma que la de tener la condición si la prueba da positivo."
+   "titulo": "Eficacia social de la norma",
+   "texto": "Es el grado en que una norma se cumple en la práctica. Ejemplo FICTICIO: una ley que exige entregar información, pero nadie la solicita por desconocimiento."
   },
   {
-   "titulo": "Tasa base",
-   "texto": "Es la frecuencia del fenómeno en la población. Ignorarla lleva a sobrestimar la fuerza de un indicio."
+   "titulo": "Brecha entre ley y práctica",
+   "texto": "Es la distancia entre el texto y lo que ocurre. Se mide y se explica con factores como recursos, cultura y poder."
   },
   {
-   "titulo": "Falacia del fiscal",
-   "texto": "Es confundir la probabilidad de la coincidencia con la probabilidad de culpabilidad. Es un error de lógica que puede distorsionar un juicio."
+   "titulo": "Acceso a la justicia",
+   "texto": "Incluye barreras económicas, geográficas, culturales y de información que impiden usar el sistema."
   },
   {
-   "titulo": "Sesgo de selección",
-   "texto": "Ocurre cuando los datos no representan a la población, por cómo se eligieron."
+   "titulo": "Cultura jurídica",
+   "texto": "Son las ideas y actitudes sobre el Derecho: interna (de los profesionales) y externa (de la ciudadanía)."
   },
   {
-   "titulo": "Variable de confusión",
-   "texto": "Es un factor que afecta a dos fenómenos y crea la apariencia de una relación entre ellos."
+   "titulo": "Jurimetría",
+   "texto": "Es el estudio cuantitativo de decisiones judiciales para detectar patrones, con cuidado por sus límites y sesgos."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Confundir la probabilidad de la evidencia con la probabilidad de la hipótesis.",
-   "correccion": "Son preguntas distintas; el teorema de Bayes las conecta."
+   "error": "Suponer que una ley cumplida en el papel se cumple en la realidad.",
+   "correccion": "Se mide la práctica, no solo el texto."
   },
   {
-   "error": "Olvidar la tasa base.",
-   "correccion": "Una prueba muy precisa en una población con pocos casos igual produce muchos falsos positivos."
+   "error": "Generalizar a partir de dos entrevistas.",
+   "correccion": "Se explica el alcance de la muestra y el método."
   },
   {
-   "error": "Interpretar 'una en un millón' como certeza.",
-   "correccion": "Se considera cuántas personas podrían coincidir y cómo se obtuvo la cifra."
+   "error": "Confundir correlación con causalidad.",
+   "correccion": "Dos fenómenos pueden ocurrir juntos sin que uno cause al otro."
   },
   {
-   "error": "Concluir causalidad a partir de correlación.",
-   "correccion": "Se buscan variables de confusión y diseños que permitan inferir causa."
+   "error": "Pensar que el acceso a la justicia es solo cuestión de dinero.",
+   "correccion": "También influyen el lenguaje, la distancia, la confianza y la información."
   },
   {
-   "error": "Aceptar un gráfico sin mirar los ejes.",
-   "correccion": "Un eje truncado o una escala engañosa distorsiona la lectura."
+   "error": "Usar datos sin conocer cómo se recogieron.",
+   "correccion": "Se revisa la fuente y sus límites."
   },
   {
-   "error": "Creer que una prueba científica es infalible.",
-   "correccion": "Tienen error, límites y dependen del método y del perito."
+   "error": "Creer que la sociología jurídica critica al Derecho por principio.",
+   "correccion": "Busca entenderlo y mejorarlo con evidencia."
   }
  ],
  "al_terminar": [
-  "calcularás probabilidades simples con tablas de frecuencias",
-  "aplicarás el teorema de Bayes a un ejemplo de prueba",
-  "identificarás la falacia del fiscal y la de la defensa",
-  "interpretarás una coincidencia de ADN y sus límites",
-  "evaluarás el valor probatorio de una prueba científica",
-  "reconocerás sesgos de muestreo y de confusión",
-  "leerás gráficos y estadísticas oficiales con ojo crítico"
+  "explicarás qué estudia la sociología jurídica",
+  "distinguirás la eficacia social de una norma y la brecha entre ley y práctica",
+  "identificarás barreras de acceso a la justicia",
+  "reconocerás rasgos de la cultura jurídica",
+  "diseñarás una pregunta de investigación empírica sencilla",
+  "leerás de forma crítica un estudio con encuestas o jurimetría",
+  "analizarás el uso estratégico del Derecho por movimientos sociales"
  ],
- "como_estudiar": "Haz el módulo con lápiz y papel. Para cada concepto, resuelve dos ejercicios con tablas de frecuencias naturales, 'sobre mil casos'. Primero entiende con números pequeños y luego pasa a porcentajes.\n\nEn el laboratorio adversarial, pide a una IA un cálculo bayesiano y verifícalo a mano; anota si falla. La evaluación aplicada plantea un caso FICTICIO con ADN y pide al estudiante explicar a un juez qué significa la cifra. Cierra con una lista de preguntas para cualquier perito.",
+ "como_estudiar": "Avanza de la teoría al método. Primero, clásicos y conceptos; luego, acceso a la justicia y profesiones; finalmente, métodos. Con cada método, diseña un mini estudio FICTICIO: pregunta, muestra, instrumento y límites.\n\nEn el laboratorio adversarial toma un informe generado por IA con 'datos' y comprueba si las cifras existen en una fuente. La evaluación aplicada pide proponer un diseño de investigación sobre acceso a la justicia en un tribunal imaginario. Anota al cierre las fuentes oficiales de datos judiciales que usarías.",
  "fuentes": [
   {
-   "nombre": "Instituto Nacional de Estadísticas",
-   "descripcion": "Estadísticas oficiales y métodos",
-   "url": "https://www.ine.gob.cl"
-  },
-  {
-   "nombre": "Servicio Médico Legal",
-   "descripcion": "Peritajes de ADN y ciencias forenses",
-   "url": "https://www.sml.gob.cl"
-  },
-  {
    "nombre": "Poder Judicial",
-   "descripcion": "Datos judiciales abiertos",
+   "descripcion": "Estadísticas e información judicial",
    "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Ministerio Público",
-   "descripcion": "Información de investigación penal",
-   "url": "https://www.fiscaliadechile.cl"
+   "nombre": "Instituto Nacional de Estadísticas",
+   "descripcion": "Datos oficiales y métodos",
+   "url": "https://www.ine.gob.cl"
+  },
+  {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Políticas de acceso a la justicia",
+   "url": "https://www.minjusticia.gob.cl"
+  },
+  {
+   "nombre": "Consejo para la Transparencia",
+   "descripcion": "Acceso a información pública",
+   "url": "https://www.consejotransparencia.cl"
   },
   {
    "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Textos normativos sobre prueba",
+   "descripcion": "Textos normativos y estudios legislativos",
    "url": "https://www.bcn.cl"
   }
  ]

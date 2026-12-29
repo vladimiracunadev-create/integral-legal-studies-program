@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 45 · Derecho colectivo del trabajo
+# Módulo 45 · Derecho del trabajo individual
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,146 +16,191 @@
 
 ![Módulo 45](../../assets/modulos/modulo-45.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 17 clases (14 de contenido y 3 de cierre) · Clases 45-01–45-17 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 32 clases (29 de contenido y 3 de cierre) · Clases 45-01–45-32 · Jurisdicción principal: Chile
 
 [← Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 46 →](modulo-46.md)
 
 ## 🎯 Objetivo
 
-Analizar la organización sindical, la negociación colectiva y la huelga en el sistema chileno.
+Comprender la relación individual de trabajo, sus modalidades, su terminación y los derechos del trabajador en Chile.
 
 ## 📖 De qué trata
 
-Estudia el trabajo en conjunto: sindicatos, negociación colectiva y huelga. Explica cómo se forman las organizaciones, qué protección tienen sus dirigentes, cómo se negocia un contrato colectivo y cómo se resuelven los conflictos mediante la mediación y la conciliación.
+Estudia la relación entre quien trabaja y quien contrata: quién es trabajador y empleador, cómo se forma y se cumple el contrato, la jornada, las remuneraciones, la protección de grupos específicos y cómo termina la relación. Incluye temas actuales, como las plataformas digitales, el teletrabajo, el acoso y las investigaciones internas.
 
-Si el módulo anterior mira a una persona que trabaja, este mira a las personas que se organizan para trabajar mejor. Empieza por la libertad sindical y los estándares de la Organización Internacional del Trabajo, que son el piso común de todo sistema. Luego recorre las organizaciones sindicales: cómo se constituyen, qué tipos existen, cómo funcionan sus asambleas y qué protección tienen sus dirigentes mediante el fuero. Se explican también las prácticas antisindicales y desleales, que son las conductas con que se debilita a un sindicato.
+El Derecho del trabajo individual estudia la relación entre quien trabaja y quien contrata. El módulo empieza por lo básico: los principios que lo inspiran, las fuentes y el ámbito de aplicación del Código del Trabajo, y los conceptos de trabajador y empleador. A partir de ahí aparecen las preguntas difíciles de la actualidad: cuándo hay subordinación, qué es la primacía de la realidad, qué ocurre con los honorarios, el trabajo en plataformas digitales y el teletrabajo.
 
-La segunda parte estudia la negociación colectiva: quiénes pueden negociar, cómo es el procedimiento reglado, qué contenido tiene un instrumento colectivo y qué efectos produce. Se incluyen los servicios mínimos y equipos de emergencia, y la huelga, con su concepto, efectos y reemplazo.
+La segunda parte recorre la vida del contrato: formación, contenido, escrituración y modalidades de plazo fijo, indefinido o por obra; contratos especiales, trabajo de niños, niñas y adolescentes y de personas con discapacidad; jornada, descansos y horas extraordinarias; remuneraciones, gratificaciones, feriado y permisos; y protección de la maternidad y la parentalidad.
 
-La tercera parte trata de cómo se resuelven los conflictos: mediación y conciliación, negociación con organizaciones sindicales y reuniones de negociación, desde la preparación hasta el cierre del instrumento. Se agrega el sector público y sus límites, y una mirada comparada del diálogo social.
+La tercera parte trata de situaciones complejas: subcontratación y responsabilidad del mandante, derechos fundamentales del trabajador, acoso laboral y sexual y violencia en el trabajo, con sus procedimientos de investigación. Cierra con la terminación del contrato: causales, finiquito, despido por necesidades de la empresa (decisión del empleador por razones del funcionamiento de la empresa), autodespido (decisión de la persona trabajadora cuando el empleador incumple gravemente sus obligaciones), despido injustificado y tutela, y con el análisis de cómo se prepara una reunión de desvinculación.
 
-Con ejemplos FICTICIOS de empresas y sindicatos, el módulo enseña a preparar una mesa, entender las posiciones de ambas partes y redactar acuerdos que se puedan cumplir.
+Todo se explica con casos FICTICIOS, para entender cada derecho desde las dos orillas de la relación.
 
 ![Recorrido de las clases del módulo 45](../../assets/modulos/modulo-45-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-El módulo viene después de Derecho del trabajo individual porque el derecho colectivo parte de lo que el contrato individual no puede resolver solo: la desigualdad de poder entre trabajador y empleador. Presupone ideas de contrato, jornada y remuneración y de término de la relación, que se usan como contenido de la negociación.
+Este módulo depende de Personas y bienes y de Acto jurídico, que dan las nociones de persona, capacidad, voluntad y contrato. Sin ellas, el contrato de trabajo parecería un tema aislado, cuando en realidad es un contrato con reglas especiales que protegen a una de las partes.
 
-Habilita a Proceso laboral, seguridad social y riesgos del trabajo, donde se tramitan prácticas antisindicales y tutela. Se conecta con Medios alternativos: negociación, mediación y arbitraje, que ofrece herramientas generales que aquí se aplican al conflicto laboral. También se vincula con Previsión social y con Derecho de la empresa, porque lo que se negocia afecta costos y organización.
+Se ubica al comienzo del bloque de trabajo, empresa y finanzas porque casi todo lo demás lo toca: Derecho colectivo del trabajo parte de la relación individual; Proceso laboral, seguridad social y riesgos del trabajo estudia cómo se defienden estos derechos y cómo se protege al trabajador; Sociedades y gobierno corporativo trata del empleador cuando es una empresa; y Derecho tributario se cruza con las remuneraciones.
 
-Es el módulo que une el derecho colectivo con la práctica de la negociación: permite comprender las posiciones del sindicato y de la empresa y preparar una mesa como ejercicio de estudio.
+En la ruta laboral es el módulo base: sin él, ninguno de los siguientes se entiende bien.
 
 ## 🧰 Antes de empezar
 
-No se requiere haber participado en un sindicato ni haber negociado. Sí conviene tener claro el contrato individual y la noción de orden público laboral. Un hábito útil es leer cada situación desde ambas partes: qué quiere el sindicato, qué quiere la empresa y qué permite la ley.
+No se necesita experiencia laboral, aunque ayuda haber visto un contrato de trabajo FICTICIO. Conviene recordar que el Derecho laboral tiene normas de orden público, es decir, derechos que no se pueden renunciar por contrato. Eso explica por qué el contenido real de la relación pesa más que el nombre del documento.
 
-Los plazos, quórums y porcentajes exactos se verifican siempre en la norma vigente y en la Dirección del Trabajo. En el módulo se enseña la lógica, no se transcriben cifras. Los casos son FICTICIOS, sin datos personales.
+Para estudiar este módulo, antes de cada tema escribe en una línea qué derecho mínimo de la persona trabajadora está en juego y qué obligación recae sobre el empleador. Los plazos y montos se verifican siempre en la norma vigente y en la Dirección del Trabajo.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-45-01"></a>
-- **45-01 · Libertad sindical y estándares de la OIT** — Explica qué es la libertad sindical, qué estándares internacionales de la OIT la respaldan y por qué son la base de todo el derecho colectivo.  
-  <sub>[← 44-32](modulo-44.md#clase-44-32) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-02 →](#clase-45-02)</sub>
+- **45-01 · Principios del derecho del trabajo y fuentes laborales** — Explica por qué el Derecho laboral protege a la parte más débil del contrato y qué ideas, como los derechos irrenunciables, lo distinguen del Derecho civil. Sirve para entender el sentido de todas las reglas siguientes.  
+  <sub>[← 44-17](modulo-44.md#clase-44-17) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-02 →](#clase-45-02)</sub>
 <a id="clase-45-02"></a>
-- **45-02 · Organizaciones sindicales: constitución y tipos** — Describe cómo se constituye un sindicato, qué tipos existen y qué funciones cumple cada uno en la empresa y fuera de ella.  
+- **45-02 · Código del Trabajo: ámbito de aplicación y exclusiones** — Delimita a qué personas y actividades se aplica el Código del Trabajo y cuáles quedan bajo otros regímenes. Sirve para saber, ante un caso ficticio, qué estatuto corresponde antes de analizarlo.  
   <sub>[← 45-01](#clase-45-01) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-03 →](#clase-45-03)</sub>
 <a id="clase-45-03"></a>
-- **45-03 · Fuero sindical y protección de dirigentes** — Explica por qué ciertos dirigentes y trabajadores tienen protección especial frente al despido y cuáles son los límites de esa protección.  
+- **45-03 · Concepto de trabajador y empleador** — Define con ejemplos ficticios quién es trabajador y quién es empleador y cómo se reconocen en los hechos, más allá de lo que digan los papeles.  
   <sub>[← 45-02](#clase-45-02) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-04 →](#clase-45-04)</sub>
 <a id="clase-45-04"></a>
-- **45-04 · Prácticas antisindicales y desleales** — Enseña qué conductas del empleador o de otras personas atentan contra la libertad sindical o la buena fe de la negociación y cómo se denuncian.  
+- **45-04 · Subordinación, dependencia y primacía de la realidad** — Enseña los indicios con que se reconoce una relación laboral, como horario, instrucciones y control, y por qué importa más lo que ocurre que lo que dice el contrato.  
   <sub>[← 45-03](#clase-45-03) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-05 →](#clase-45-05)</sub>
 <a id="clase-45-05"></a>
-- **45-05 · Negociación colectiva: titulares y procedimiento reglado** — Presenta las reglas de la negociación colectiva reglada: quiénes pueden negociar, qué etapas tiene y qué ocurre si una parte se salta una de ellas.  
+- **45-05 · Trabajadores a honorarios y presunción de laboralidad** — Explica cuándo el trabajo prestado a honorarios puede ser en realidad laboral y qué presunciones ayudan a reconocerlo, con casos ficticios de falsos independientes.  
   <sub>[← 45-04](#clase-45-04) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-06 →](#clase-45-06)</sub>
 <a id="clase-45-06"></a>
-- **45-06 · Instrumento colectivo: contenido y efectos** — Explica qué contiene un contrato o convenio colectivo, a quiénes alcanza, cuánto dura y en qué se diferencia de un acuerdo individual.  
+- **45-06 · Trabajo en plataformas digitales de servicios** — Presenta los problemas laborales del trabajo por aplicaciones, como la libertad de elegir turnos frente al control por algoritmo, y cómo se analizan para decidir si hay relación laboral.  
   <sub>[← 45-05](#clase-45-05) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-07 →](#clase-45-07)</sub>
 <a id="clase-45-07"></a>
-- **45-07 · Servicios mínimos y equipos de emergencia** — Describe qué son los servicios mínimos y los equipos de emergencia durante una huelga y por qué existen para proteger bienes y servicios esenciales.  
+- **45-07 · Teletrabajo y trabajo a distancia: derechos y desconexión** — Describe los derechos y deberes cuando se trabaja fuera de la oficina, incluido el derecho a desconectarse, y qué acuerdos deben constar por escrito.  
   <sub>[← 45-06](#clase-45-06) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-08 →](#clase-45-08)</sub>
 <a id="clase-45-08"></a>
-- **45-08 · Huelga: concepto, efectos y reemplazo** — Explica qué es la huelga, qué efectos tiene sobre los contratos y qué reglas existen sobre el reemplazo de trabajadores durante ella.  
+- **45-08 · Contrato de trabajo: formación, contenido y escrituración** — Explica cómo nace el contrato, qué debe contener y por qué se exige escrituración, y qué consecuencias tiene para el empleador no escriturar a tiempo.  
   <sub>[← 45-07](#clase-45-07) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-09 →](#clase-45-09)</sub>
 <a id="clase-45-09"></a>
-- **45-09 · Negociación colectiva en el sector público y sus límites** — Enseña por qué el sector público negocia de manera distinta, qué límites impone el presupuesto y qué vías se usan en lugar de la negociación reglada.  
+- **45-09 · Modalidades contractuales: plazo fijo, indefinido y por obra o faena** — Compara el contrato a plazo, el indefinido y el de obra o faena, y muestra cómo cada uno afecta la estabilidad del empleo y el término de la relación.  
   <sub>[← 45-08](#clase-45-08) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-10 →](#clase-45-10)</sub>
 <a id="clase-45-10"></a>
-- **45-10 · Derecho colectivo comparado y diálogo social** — Presenta cómo otros países organizan el diálogo entre trabajadores, empleadores y Estado, para contrastar modelos con el chileno.  
+- **45-10 · Contratos especiales: trabajadores agrícolas, de casa particular y artistas** — Muestra por qué ciertos oficios, como el trabajo agrícola, el de casa particular y el artístico, tienen reglas propias y qué las justifica.  
   <sub>[← 45-09](#clase-45-09) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-11 →](#clase-45-11)</sub>
 <a id="clase-45-11"></a>
-- **45-11 · Mediación y conciliación en conflictos laborales** — Describe las vías de acuerdo que buscan evitar el conflicto abierto y el papel de quien facilita o propone bases de arreglo.  
+- **45-11 · Trabajo de niños, niñas y adolescentes y personas con discapacidad** — Explica las reglas especiales de protección para personas menores de edad y para personas con discapacidad en el trabajo, y por qué la ley limita lo que se puede pactar.  
   <sub>[← 45-10](#clase-45-10) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-12 →](#clase-45-12)</sub>
 <a id="clase-45-12"></a>
-- **45-12 · Negociación con organizaciones sindicales: preparación, mesa y acuerdos** — Enseña a preparar una negociación con un sindicato: definir objetivos, reunir información, estudiar la posición de la otra parte y registrar los acuerdos.  
+- **45-12 · Jornada de trabajo, descansos y horas extraordinarias** — Enseña cómo se organiza la jornada ordinaria, qué descansos corresponden y cómo se reconocen y pagan las horas extraordinarias en un caso ficticio.  
   <sub>[← 45-11](#clase-45-11) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-13 →](#clase-45-13)</sub>
 <a id="clase-45-13"></a>
-- **45-13 · Reuniones de negociación colectiva: preparación, mesa y cierre del instrumento colectivo** — Se enfoca en la conducción de las sesiones: orden de las propuestas, manejo de los tiempos y cierre del instrumento colectivo. Se distingue de la clase anterior, que trata la preparación estratégica.  
+- **45-13 · Sistemas excepcionales de jornada y trabajo por turnos** — Describe las jornadas distintas de la común, como los turnos y los ciclos de trabajo y descanso, y qué controles de autorización y registro se aplican.  
   <sub>[← 45-12](#clase-45-12) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-14 →](#clase-45-14)</sub>
 <a id="clase-45-14"></a>
-- **45-14 · Asambleas y reuniones sindicales: convocatoria, quórum y acta** — Explica cómo se convoca una asamblea sindical, qué quórum se requiere para decidir y cómo se levanta un acta que respalde lo acordado.  
+- **45-14 · Remuneraciones: concepto, protección y descuentos** — Explica qué cuenta como remuneración, cómo la ley la protege y qué descuentos son válidos, para revisar una liquidación de sueldo ficticia.  
   <sub>[← 45-13](#clase-45-13) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-15 →](#clase-45-15)</sub>
 <a id="clase-45-15"></a>
-- **45-15 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **45-15 · Gratificaciones, feriado anual y permisos** — Presenta tres beneficios distintos, la gratificación, el feriado anual y los permisos, y qué diferencia a cada uno en origen, cálculo y forma de solicitarlo.  
   <sub>[← 45-14](#clase-45-14) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-16 →](#clase-45-16)</sub>
 <a id="clase-45-16"></a>
-- **45-16 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **45-16 · Protección de la maternidad y la parentalidad** — Explica los resguardos laborales ligados a la maternidad, la paternidad y el cuidado, como el fuero, los permisos y los beneficios, y a quiénes alcanzan.  
   <sub>[← 45-15](#clase-45-15) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-17 →](#clase-45-17)</sub>
 <a id="clase-45-17"></a>
-- **45-17 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 45-16](#clase-45-16) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [46-01 →](modulo-46.md#clase-46-01)</sub>
+- **45-17 · Subcontratación, suministro de trabajadores y responsabilidad del mandante** — Describe cómo funciona la contratación por medio de terceros, cuándo hay subcontratación y cuándo suministro de trabajadores, y qué cuidados debe tener la empresa que encarga la obra.  
+  <sub>[← 45-16](#clase-45-16) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-18 →](#clase-45-18)</sub>
+<a id="clase-45-18"></a>
+- **45-18 · Responsabilidad solidaria y subsidiaria del mandante: casos de litigio** — Estudia con casos ficticios en qué situaciones el dueño de la obra responde por los trabajadores del contratista, y cómo se plantea y se discute esa responsabilidad en un juicio.  
+  <sub>[← 45-17](#clase-45-17) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-19 →](#clase-45-19)</sub>
+<a id="clase-45-19"></a>
+- **45-19 · Derechos fundamentales del trabajador en la empresa** — Explica qué derechos de toda persona, como la intimidad, la honra y la no discriminación, siguen vigentes dentro de la empresa y cómo limitan el poder del empleador.  
+  <sub>[← 45-18](#clase-45-18) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-20 →](#clase-45-20)</sub>
+<a id="clase-45-20"></a>
+- **45-20 · Ley Karin: acoso laboral, sexual y violencia en el trabajo** — Presenta el marco general que previene y sanciona el acoso laboral, el acoso sexual y la violencia en el trabajo, y qué deberes de prevención recaen sobre la empresa.  
+  <sub>[← 45-19](#clase-45-19) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-21 →](#clase-45-21)</sub>
+<a id="clase-45-21"></a>
+- **45-21 · Terminación del contrato: causales y finiquito** — Enseña cuáles son las causas por las que puede terminar un contrato, cómo debe comunicarse el término y qué contenido y firma exige el finiquito.  
+  <sub>[← 45-20](#clase-45-20) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-22 →](#clase-45-22)</sub>
+<a id="clase-45-22"></a>
+- **45-22 · Despido por necesidades de la empresa y autodespido** — Distingue dos formas de terminar el contrato que se confunden: el despido por razones de funcionamiento de la empresa, decidido por el empleador, y el autodespido, decidido por la persona trabajadora ante un incumplimiento grave.  
+  <sub>[← 45-21](#clase-45-21) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-23 →](#clase-45-23)</sub>
+<a id="clase-45-23"></a>
+- **45-23 · Despido injustificado, indemnizaciones y tutela laboral** — Explica cuándo un despido se considera injustificado, qué indemnizaciones se asocian y en qué casos se puede pedir tutela de derechos fundamentales.  
+  <sub>[← 45-22](#clase-45-22) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-24 →](#clase-45-24)</sub>
+<a id="clase-45-24"></a>
+- **45-24 · Investigación de acoso laboral: plan, entrevistas e informe** — Enseña cómo se planifica una investigación por acoso, cómo se entrevista a las personas con respeto y reserva, y cómo se estructura un informe con fundamentos. El foco es el método de investigación.  
+  <sub>[← 45-23](#clase-45-23) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-25 →](#clase-45-25)</sub>
+<a id="clase-45-25"></a>
+- **45-25 · Reunión de desvinculación laboral: preparación, comunicación y finiquito** — Prepara la reunión en que se comunica una desvinculación: qué se dice, con qué tono, qué documentos se entregan y cómo se resguardan los derechos de la persona.  
+  <sub>[← 45-24](#clase-45-24) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-26 →](#clase-45-26)</sub>
+<a id="clase-45-26"></a>
+- **45-26 · Negociación de desvinculaciones: reunión, finiquito e indemnizaciones** — Enseña a conducir una negociación de salida, cuáles son los límites legales de lo que puede pactarse y por qué el consentimiento debe ser libre e informado.  
+  <sub>[← 45-25](#clase-45-25) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-27 →](#clase-45-27)</sub>
+<a id="clase-45-27"></a>
+- **45-27 · Investigación interna en la empresa: entrevistas, medidas de resguardo e informe** — Explica cómo se hace una investigación interna general, que puede nacer de cualquier irregularidad y no solo de acoso: entrevistas, medidas de resguardo, reserva y contenido del informe.  
+  <sub>[← 45-26](#clase-45-26) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-28 →](#clase-45-28)</sub>
+<a id="clase-45-28"></a>
+- **45-28 · Procedimiento de investigación de la Ley Karin: denuncia, entrevistas y resolución** — Detalla las etapas que sigue una denuncia de acoso o violencia dentro del procedimiento propio de ese marco: recepción, medidas de resguardo, entrevistas y resolución. Se distingue de la clase de método y de la investigación interna general.  
+  <sub>[← 45-27](#clase-45-27) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-29 →](#clase-45-29)</sub>
+<a id="clase-45-29"></a>
+- **45-29 · Trabajadores de las artes y la cultura: régimen laboral y previsional** — Describe las particularidades laborales y previsionales de quienes trabajan en las artes y la cultura, como la intermitencia de los encargos, y por qué requieren reglas propias.  
+  <sub>[← 45-28](#clase-45-28) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-30 →](#clase-45-30)</sub>
+<a id="clase-45-30"></a>
+- **45-30 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 45-29](#clase-45-29) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-31 →](#clase-45-31)</sub>
+<a id="clase-45-31"></a>
+- **45-31 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 45-30](#clase-45-30) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-32 →](#clase-45-32)</sub>
+<a id="clase-45-32"></a>
+- **45-32 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 45-31](#clase-45-31) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [46-01 →](modulo-46.md#clase-46-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Libertad sindical
+### Primacía de la realidad
 
-Es el derecho a organizarse sin permiso previo y sin represalias. Se parece al derecho de reunión, pero aplicado al mundo del trabajo: nadie debería temer perder su empleo por formar un sindicato.
+Importa lo que ocurre, no el nombre del contrato. Si una persona FICTICIA trabaja con horario fijo y recibe órdenes, pero firma como prestadora de servicios, la realidad puede mostrar una relación laboral.
 
-### Fuero y práctica antisindical
+### Subordinación y dependencia
 
-El fuero protege a ciertos dirigentes frente al despido; la práctica antisindical sanciona conductas que dañan la organización. En un caso FICTICIO, trasladar sin razón a quien preside el sindicato podría examinarse bajo estas figuras.
+Es el elemento que distingue el trabajo dependiente del independiente: dirección, supervisión y sujeción a instrucciones. Los modelos nuevos, como plataformas, obligan a revisar cómo se manifiesta.
 
-### Negociación colectiva reglada
+### Derechos irrenunciables
 
-Es un procedimiento con etapas, plazos y documentos, que busca un instrumento colectivo. Sirve como mapa: si una parte se salta una etapa, el resultado puede ser impugnado.
+Ciertos derechos mínimos no pueden pactarse a la baja. Una cláusula FICTICIA que renuncia a feriado o a cotizaciones no tiene efecto.
 
-### Huelga y servicios mínimos
+### Subcontratación
 
-La huelga es un derecho con efectos sobre el contrato y con reglas, como los servicios mínimos para proteger bienes y servicios esenciales. Se explica con ejemplos de empresas FICTICIAS que operan servicios críticos.
+Una empresa mandante contrata a otra para ejecutar trabajos con trabajadores de esta. El Derecho establece responsabilidades del mandante para proteger a esos trabajadores.
 
-### Diálogo social
+### Acoso y violencia laboral
 
-Es la participación organizada de trabajadores, empleadores y Estado para decidir políticas laborales. Ofrece una alternativa a la confrontación: se discute en mesas formales antes del conflicto.
+Se regula con deberes de prevención, procedimiento de denuncia e investigación. Un buen procedimiento resguarda a la persona denunciante y garantiza defensa a la denunciada.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que negociar colectivamente solo significa pedir aumentos. | También se negocian condiciones, beneficios, jornada y procedimientos. |
-| Pensar que el fuero protege a cualquier trabajador de cualquier despido. | Protege a las personas que la norma indica y dentro de ciertas condiciones. |
-| Confundir mediación con conciliación. | En la mediación una persona facilita el diálogo para que las partes construyan su propio acuerdo; en la conciliación quien conduce puede proponer bases de arreglo. Si cada vía es voluntaria o si la ley o el tribunal exigen intentarla en cierta instancia se verifica en la fuente oficial. |
-| Suponer que el empleador puede reemplazar a huelguistas sin límite. | Existen reglas sobre reemplazo y sus consecuencias. |
-| Asumir que el sector público negocia igual que el privado. | Tiene límites propios, porque se vincula con presupuesto y funciones públicas. |
-| Ignorar el acta de una asamblea. | La convocatoria, el quórum y el acta determinan la validez de lo que se decida. |
+| Creer que si el contrato dice «honorarios» no hay relación laboral. | Se analiza la realidad de la prestación; si hay subordinación, puede haber relación laboral. |
+| Pensar que el finiquito siempre cierra todo reclamo. | Debe cumplir requisitos y reservas; un finiquito mal firmado puede no tener el efecto esperado. |
+| Confundir despido por necesidades de la empresa con despido por bajo desempeño de la persona. | Son figuras distintas, con requisitos y efectos propios: la primera responde a razones del funcionamiento de la empresa y no al rendimiento individual. Los requisitos de cada causal se verifican en la norma vigente. |
+| Suponer que el teletrabajo elimina el derecho a descanso. | Existen reglas de jornada y desconexión que se verifican en la norma. |
+| Creer que el mandante nunca responde por trabajadores de un contratista. | Puede responder solidaria o subsidiariamente según el caso. |
+| Asumir que la investigación de acoso es una formalidad. | Requiere plan, entrevistas, resguardo e informe con fundamentos. |
 
 ## ✅ Al terminar podrás
 
-- Podrás explicar la libertad sindical y los estándares de la OIT.
-- Podrás describir cómo se constituye un sindicato y qué protección tienen sus dirigentes.
-- Podrás reconocer prácticas antisindicales y desleales en casos FICTICIOS.
-- Podrás seguir el procedimiento de negociación colectiva reglada y el contenido del instrumento colectivo.
-- Podrás explicar la huelga, los servicios mínimos y las reglas de reemplazo.
-- Podrás distinguir mediación y conciliación y preparar una mesa de negociación.
-- Podrás redactar el acta de una asamblea con convocatoria y quórum.
+- Podrás explicar los principios del Derecho laboral y el ámbito de aplicación del Código del Trabajo.
+- Podrás aplicar subordinación y primacía de la realidad a casos FICTICIOS, incluidos honorarios y plataformas.
+- Podrás reconocer los contenidos y las modalidades del contrato de trabajo.
+- Podrás distinguir jornada, descansos y remuneraciones y sus protecciones.
+- Podrás explicar la responsabilidad del mandante en la subcontratación.
+- Podrás describir el procedimiento de investigación de acoso laboral y sexual.
+- Podrás analizar las causales de término, el finiquito y las vías ante un despido injustificado.
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia primero sindicatos, luego negociación, huelga y por último solución de conflictos. Para cada tema, arma una tabla «actor, derecho, límite, vía de reclamo». Cuando llegues a las clases de reuniones, practica con un caso FICTICIO: prepara posiciones de la empresa y del sindicato, y escribe un acta de acuerdos.
+Hazlo en cuatro etapas: quién es trabajador y empleador, vida del contrato, situaciones especiales y término. En cada etapa, elabora una ficha con requisitos, derechos y obligaciones, y una pregunta de caso FICTICIO. Resuelve al menos un caso por etapa antes de seguir.
 
-El laboratorio adversarial de este módulo pone a prueba tu neutralidad: debes defender primero la posición del sindicato y luego la de la empresa sobre un mismo hecho, y señalar qué etapa, plazo o prueba le falta a cada una. Si pides a una IA un resumen del procedimiento reglado, tómalo como borrador y contrástalo con la fuente. Resuelve la evaluación aplicada y la integración, y verifica en la fuente oficial cada quórum, plazo o porcentaje antes de usarlo.
+El laboratorio adversarial de este módulo presenta documentos con fallas escondidas: un contrato a honorarios que oculta subordinación, un finiquito sin reservas, una carta de despido con la causal equivocada. Tu tarea es encontrarlas y explicar por qué fallan. Si una IA te resume causales de término, úsala solo para ordenar ideas y contrasta cada causal con la fuente oficial. Cierra con la evaluación aplicada y la integración, y revisa en la Dirección del Trabajo cada plazo y monto que hayas usado.
 
 ## 🏛️ Fuentes del módulo
 
@@ -163,10 +208,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas sobre organizaciones sindicales y negociación colectiva, para citarlas con jurisdicción, número y fecha de consulta. |
-| [Dirección del Trabajo](https://www.dt.gob.cl) | Registro de organizaciones sindicales, dictámenes y mediación. |
-| [Organización Internacional del Trabajo: NORMLEX](https://normlex.ilo.org) | Convenios y comentarios sobre libertad sindical y negociación colectiva. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias sobre prácticas antisindicales, tutela y huelga, para ubicar tribunal, rol y fecha de las decisiones que se comentan. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de los códigos y las leyes laborales con sus modificaciones, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Dirección del Trabajo](https://www.dt.gob.cl) | Dictámenes, orientaciones y fiscalización laboral. |
+| [Organización Internacional del Trabajo: NORMLEX](https://normlex.ilo.org) | Convenios y estándares internacionales del trabajo. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias de los tribunales laborales y de la Corte Suprema para ubicar, con tribunal, rol y fecha, cómo se resuelven casos de honorarios, tutela y despidos. |
+| [Superintendencia de Seguridad Social](https://www.suseso.cl) | Licencias, accidentes y protección social. |
 
 ## 🔗 Dónde encaja
 
@@ -174,7 +220,8 @@ Este módulo pertenece al [bloque E](../bloques/E/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 44 · Derecho del trabajo individual](modulo-44.md)
+- [Módulo 18 · Personas y bienes](modulo-18.md)
+- [Módulo 19 · Acto jurídico](modulo-19.md)
 
 ## 📚 Clases
 
@@ -182,82 +229,146 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 45-01 | Libertad sindical y estándares de la OIT | contenido | planificada |
-| 45-02 | Organizaciones sindicales: constitución y tipos | contenido | planificada |
-| 45-03 | Fuero sindical y protección de dirigentes | contenido | planificada |
-| 45-04 | Prácticas antisindicales y desleales | contenido | planificada |
-| 45-05 | Negociación colectiva: titulares y procedimiento reglado | contenido | planificada |
-| 45-06 | Instrumento colectivo: contenido y efectos | contenido | planificada |
-| 45-07 | Servicios mínimos y equipos de emergencia | contenido | planificada |
-| 45-08 | Huelga: concepto, efectos y reemplazo | contenido | planificada |
-| 45-09 | Negociación colectiva en el sector público y sus límites | contenido | planificada |
-| 45-10 | Derecho colectivo comparado y diálogo social | contenido | planificada |
-| 45-11 | Mediación y conciliación en conflictos laborales | contenido | planificada |
-| 45-12 | Negociación con organizaciones sindicales: preparación, mesa y acuerdos | contenido | planificada |
-| 45-13 | Reuniones de negociación colectiva: preparación, mesa y cierre del instrumento colectivo | contenido | planificada |
-| 45-14 | Asambleas y reuniones sindicales: convocatoria, quórum y acta | contenido | planificada |
-| 45-15 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 45-16 | Evaluación aplicada | cierre | planificada |
-| 45-17 | Integración y control de vigencia | cierre | planificada |
+| 45-01 | Principios del derecho del trabajo y fuentes laborales | contenido | planificada |
+| 45-02 | Código del Trabajo: ámbito de aplicación y exclusiones | contenido | planificada |
+| 45-03 | Concepto de trabajador y empleador | contenido | planificada |
+| 45-04 | Subordinación, dependencia y primacía de la realidad | contenido | planificada |
+| 45-05 | Trabajadores a honorarios y presunción de laboralidad | contenido | planificada |
+| 45-06 | Trabajo en plataformas digitales de servicios | contenido | planificada |
+| 45-07 | Teletrabajo y trabajo a distancia: derechos y desconexión | contenido | planificada |
+| 45-08 | Contrato de trabajo: formación, contenido y escrituración | contenido | planificada |
+| 45-09 | Modalidades contractuales: plazo fijo, indefinido y por obra o faena | contenido | planificada |
+| 45-10 | Contratos especiales: trabajadores agrícolas, de casa particular y artistas | contenido | planificada |
+| 45-11 | Trabajo de niños, niñas y adolescentes y personas con discapacidad | contenido | planificada |
+| 45-12 | Jornada de trabajo, descansos y horas extraordinarias | contenido | planificada |
+| 45-13 | Sistemas excepcionales de jornada y trabajo por turnos | contenido | planificada |
+| 45-14 | Remuneraciones: concepto, protección y descuentos | contenido | planificada |
+| 45-15 | Gratificaciones, feriado anual y permisos | contenido | planificada |
+| 45-16 | Protección de la maternidad y la parentalidad | contenido | planificada |
+| 45-17 | Subcontratación, suministro de trabajadores y responsabilidad del mandante | contenido | planificada |
+| 45-18 | Responsabilidad solidaria y subsidiaria del mandante: casos de litigio | contenido | planificada |
+| 45-19 | Derechos fundamentales del trabajador en la empresa | contenido | planificada |
+| 45-20 | Ley Karin: acoso laboral, sexual y violencia en el trabajo | contenido | planificada |
+| 45-21 | Terminación del contrato: causales y finiquito | contenido | planificada |
+| 45-22 | Despido por necesidades de la empresa y autodespido | contenido | planificada |
+| 45-23 | Despido injustificado, indemnizaciones y tutela laboral | contenido | planificada |
+| 45-24 | Investigación de acoso laboral: plan, entrevistas e informe | contenido | planificada |
+| 45-25 | Reunión de desvinculación laboral: preparación, comunicación y finiquito | contenido | planificada |
+| 45-26 | Negociación de desvinculaciones: reunión, finiquito e indemnizaciones | contenido | planificada |
+| 45-27 | Investigación interna en la empresa: entrevistas, medidas de resguardo e informe | contenido | planificada |
+| 45-28 | Procedimiento de investigación de la Ley Karin: denuncia, entrevistas y resolución | contenido | planificada |
+| 45-29 | Trabajadores de las artes y la cultura: régimen laboral y previsional | contenido | planificada |
+| 45-30 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 45-31 | Evaluación aplicada | cierre | planificada |
+| 45-32 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-44 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
+91 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
 
-- **[adecuaciones necesarias](../../docs/glosarios/letra-a.md):** Ajustes que debe hacer la empresa para mantener servicios esenciales durante la huelga.
-- **[afiliación sindical](../../docs/glosarios/letra-a.md):** Hacerse miembro de un sindicato.
-- **[arbitraje laboral](../../docs/glosarios/letra-a.md):** Decisión de un árbitro que resuelve el conflicto colectivo.
-- **[bien de uso público](../../docs/glosarios/letra-b.md):** Son los espacios que todos pueden usar, como plazas, calles y playas.
-- **[bien fiscal (Estado)](../../docs/glosarios/letra-b.md):** Son bienes del Estado que no usa el público en general, como edificios de oficinas.
-- **[bien nacional](../../docs/glosarios/letra-b.md):** Es un bien que pertenece al Estado y a toda la nación, como una calle o una playa.
-- **[bien público](../../docs/glosarios/letra-b.md):** Es lo que pertenece a la nación y sirve a toda la comunidad.
-- **[contrato colectivo](../../docs/glosarios/letra-c.md):** Contrato que fija las condiciones de trabajo de un grupo de trabajadores.
-- **[convenio colectivo](../../docs/glosarios/letra-c.md):** Acuerdo entre empleador y trabajadores fuera de la negociación reglada.
-- **[cuota sindical](../../docs/glosarios/letra-c.md):** Aporte que pagan los socios para sostener el sindicato.
-- **[derecho a la honra](../../docs/glosarios/letra-d.md):** Es el derecho a que no se dañe la buena fama y dignidad de una persona.
-- **[derecho a la intimidad](../../docs/glosarios/letra-d.md):** Es el derecho a que se respete la vida privada de cada persona.
-- **[derechos reales administrativos](../../docs/glosarios/letra-d.md):** Son derechos sobre bienes del Estado, como las concesiones.
+- **[acoso laboral](../../docs/glosarios/letra-a.md):** Maltrato repetido en el trabajo que humilla o daña a la persona.
+- **[acoso laboral (procedimiento de denuncia)](../../docs/glosarios/letra-a.md):** Camino interno o administrativo para denunciar maltrato en el trabajo.
+- **[acoso sexual](../../docs/glosarios/letra-a.md):** Es el requerimiento sexual no deseado hecho por alguien, en especial en el trabajo, que perjudica a quien lo recibe.
+- **[ajenidad](../../docs/glosarios/letra-a.md):** Trabajar para otro, que se queda con los frutos y asume los riesgos del negocio.
+- **[anexo de contrato](../../docs/glosarios/letra-a.md):** Documento firmado después que cambia algo del contrato de trabajo.
+- **[asignación](../../docs/glosarios/letra-a.md):** Pago adicional por un gasto o condición, como movilización o colación.
+- **[autodespido](../../docs/glosarios/letra-a.md):** Cuando el trabajador se va porque el empleador lo incumplió gravemente y reclama como si lo hubieran despedido.
+- **[caducidad del contrato](../../docs/glosarios/letra-c.md):** Pérdida del contrato por una falta grave del trabajador.
+- **[carta de despido](../../docs/glosarios/letra-c.md):** Documento que informa al trabajador por qué se le despide.
+- **[causal de término del contrato](../../docs/glosarios/letra-c.md):** Razón que la ley permite para terminar un contrato de trabajo.
+- **[cláusula del contrato de trabajo](../../docs/glosarios/letra-c.md):** Cada punto que se acuerda en el contrato: sueldo, horario, lugar y tareas.
+- **[Código del Trabajo](../../docs/glosarios/letra-c.md):** Ley que reúne las reglas principales sobre contratos de trabajo, jornada, sueldos y despidos.
+- **[comisión](../../docs/glosarios/letra-c.md):** Pago que depende del resultado de las ventas realizadas.
+- **[contratista](../../docs/glosarios/letra-c.md):** Empresa que se obliga a hacer un trabajo para otra, con sus propios trabajadores.
+- **[contrato a honorarios](../../docs/glosarios/letra-c.md):** Acuerdo para prestar un servicio pagando por boleta, sin ser empleado.
+- **[contrato a plazo fijo](../../docs/glosarios/letra-c.md):** Contrato de trabajo que termina en una fecha acordada.
+- **[contrato de trabajo](../../docs/glosarios/letra-c.md):** Acuerdo por el cual una persona trabaja para otra bajo sus órdenes y recibe un pago.
+- **[contrato de trabajo (elementos)](../../docs/glosarios/letra-c.md):** Lo que debe haber para que exista un contrato de trabajo: servicio, pago y dependencia.
+- **[contrato indefinido](../../docs/glosarios/letra-c.md):** Contrato de trabajo sin fecha de término.
+- **[contrato por obra o faena](../../docs/glosarios/letra-c.md):** Contrato que dura lo que dura una tarea o proyecto concreto.
+- **[control de asistencia](../../docs/glosarios/letra-c.md):** Sistema donde se anota la hora de entrada y salida del trabajador.
+- **[deber de protección del empleador](../../docs/glosarios/letra-d.md):** Obligación de cuidar la vida y salud de quienes trabajan.
+- **[derecho a desconexión](../../docs/glosarios/letra-d.md):** Derecho a no contestar mensajes ni llamadas del trabajo durante el descanso.
+- **[derecho a información y retención](../../docs/glosarios/letra-d.md):** Facultad de la empresa principal de exigir antecedentes y retener pagos para cumplir obligaciones laborales.
+- **[derecho de reunión y de no discriminación laboral](../../docs/glosarios/letra-d.md):** Garantía de que en el trabajo no se discrimine por motivos prohibidos.
+- **[derechos fundamentales del trabajador](../../docs/glosarios/letra-d.md):** Derechos de toda persona, como la intimidad o la honra, que también rigen dentro de la empresa.
 - **[desafuero](../../docs/glosarios/letra-d.md):** Autorización judicial para despedir a quien tiene fuero.
-- **[diálogo social](../../docs/glosarios/letra-d.md):** Conversación organizada entre trabajadores, empresas y Estado.
-- **[dirigente sindical](../../docs/glosarios/letra-d.md):** Trabajador elegido para representar al sindicato.
-- **[estatutos sindicales](../../docs/glosarios/letra-e.md):** Reglas internas del sindicato.
-- **[extensión de beneficios](../../docs/glosarios/letra-e.md):** Dar a otros trabajadores los beneficios logrados en la negociación.
-- **[fallo arbitral](../../docs/glosarios/letra-f.md):** Decisión del árbitro en un conflicto colectivo.
-- **[federación y confederación](../../docs/glosarios/letra-f.md):** Agrupaciones de sindicatos de distintos niveles.
-- **[fuero sindical](../../docs/glosarios/letra-f.md):** Protección que impide despedir a dirigentes sindicales sin permiso de un juez.
-- **[huelga](../../docs/glosarios/letra-h.md):** Suspensión colectiva del trabajo para presionar en una negociación.
-- **[instrumento colectivo](../../docs/glosarios/letra-i.md):** Acuerdo escrito que resulta de la negociación entre trabajadores y empleador.
-- **[libertad sindical](../../docs/glosarios/letra-l.md):** Derecho a formar sindicatos y a participar en ellos sin represalias.
-- **[mediación laboral](../../docs/glosarios/letra-m.md):** Intervención de un tercero para ayudar a llegar a acuerdo en la negociación.
-- **[negociación colectiva](../../docs/glosarios/letra-n.md):** Conversación formal entre trabajadores organizados y empleador para acordar condiciones de trabajo.
-- **[negociación colectiva no reglada](../../docs/glosarios/letra-n.md):** Negociación sin las etapas formales que fija la ley.
-- **[negociación colectiva reglada](../../docs/glosarios/letra-n.md):** Negociación con etapas y plazos que fija la ley.
-- **[Organización Internacional del Trabajo](../../docs/glosarios/letra-o.md):** Organismo internacional que fija estándares laborales y de libertad sindical.
-- **[persona jurídica de derecho público](../../docs/glosarios/letra-p.md):** Es un organismo del Estado que la ley reconoce como persona con derechos y deberes propios.
-- **[piso de la negociación](../../docs/glosarios/letra-p.md):** Beneficios mínimos que el nuevo contrato colectivo debe mantener.
-- **[práctica antisindical](../../docs/glosarios/letra-p.md):** Acto del empleador que perjudica o frena la actividad del sindicato.
-- **[práctica desleal en la negociación](../../docs/glosarios/letra-p.md):** Conducta de mala fe de las partes durante la negociación colectiva.
-- **[proyecto de contrato colectivo](../../docs/glosarios/letra-p.md):** Propuesta que presenta el sindicato al empleador para negociar.
-- **[reemplazo en huelga](../../docs/glosarios/letra-r.md):** Contratar a otras personas para hacer las tareas de quienes están en huelga.
-- **[respuesta del empleador](../../docs/glosarios/letra-r.md):** Contestación formal a la propuesta de los trabajadores.
-- **[servicios mínimos](../../docs/glosarios/letra-s.md):** Trabajos que deben seguir funcionando durante una huelga para evitar daños graves.
-- **[sindicato](../../docs/glosarios/letra-s.md):** Organización de trabajadores para defender sus intereses ante el empleador.
-- **[sindicato de empresa](../../docs/glosarios/letra-s.md):** Sindicato formado por trabajadores de una misma empresa.
-- **[sindicato de trabajadores independientes](../../docs/glosarios/letra-s.md):** Sindicato de personas que trabajan por cuenta propia.
-- **[sindicato de trabajadores transitorios](../../docs/glosarios/letra-s.md):** Sindicato de quienes trabajan por temporadas o por obra.
-- **[sindicato interempresa](../../docs/glosarios/letra-s.md):** Sindicato que reúne trabajadores de distintas empresas.
-- **[última oferta](../../docs/glosarios/letra-u.md):** Propuesta final del empleador antes de la huelga.
-- **[votación de huelga](../../docs/glosarios/letra-v.md):** Votación de los trabajadores para decidir si paran o aceptan.
+- **[descanso semanal](../../docs/glosarios/letra-d.md):** Días libres a la semana en que no se debe trabajar.
+- **[descuento legal](../../docs/glosarios/letra-d.md):** Monto que se rebaja del sueldo porque la ley lo exige, como cotizaciones.
+- **[despido disciplinario](../../docs/glosarios/letra-d.md):** Despido que se funda en faltas o incumplimientos del trabajador.
+- **[despido injustificado](../../docs/glosarios/letra-d.md):** Despido que el juez considera sin causa suficiente.
+- **[despido por necesidades de la empresa](../../docs/glosarios/letra-d.md):** Término del contrato por razones económicas u organizacionales, no por culpa del trabajador.
+- **[empleador](../../docs/glosarios/letra-e.md):** Persona o empresa que contrata a un trabajador y le paga por su trabajo.
+- **[empresa de servicios transitorios](../../docs/glosarios/letra-e.md):** Empresa que pone trabajadores a disposición de otra por tiempo limitado.
+- **[empresa (laboral)](../../docs/glosarios/letra-e.md):** Conjunto de personas y medios organizados bajo una dirección para un fin, aunque tenga varios locales.
+- **[empresa principal](../../docs/glosarios/letra-e.md):** La empresa que contrata a otra para que haga parte de su trabajo.
+- **[escrituración del contrato](../../docs/glosarios/letra-e.md):** Dejar el contrato de trabajo por escrito y firmado dentro del plazo legal.
+- **[feriado anual](../../docs/glosarios/letra-f.md):** Vacaciones pagadas del trabajador.
+- **[finiquito](../../docs/glosarios/letra-f.md):** Documento que cierra la relación laboral y deja constancia de lo pagado.
+- **[fuentes del derecho del trabajo](../../docs/glosarios/letra-f.md):** Los lugares de donde salen las reglas laborales: la ley, los contratos, los acuerdos y la costumbre.
+- **[fuero maternal](../../docs/glosarios/letra-f.md):** Protección que impide despedir a una trabajadora durante el embarazo y un tiempo después del parto sin autorización de un juez.
+- **[gratificación](../../docs/glosarios/letra-g.md):** Parte de las utilidades o pago adicional que reciben los trabajadores.
+- **[horas extraordinarias](../../docs/glosarios/letra-h.md):** Horas trabajadas por sobre la jornada pactada, que se pagan con recargo.
+- **[inclusión laboral de personas con discapacidad](../../docs/glosarios/letra-i.md):** Reglas para que las personas con discapacidad puedan trabajar en igualdad.
+- **[indemnización por años de servicio](../../docs/glosarios/letra-i.md):** Pago que recibe el trabajador por el tiempo trabajado cuando lo despiden sin causa.
+- **[indemnización sustitutiva del aviso previo](../../docs/glosarios/letra-i.md):** Dinero que se paga cuando no se avisó con anticipación el despido.
+- **[indicios de laboralidad](../../docs/glosarios/letra-i.md):** Señales de la vida real que muestran que alguien en verdad trabaja como empleado.
+- **[ingreso mínimo](../../docs/glosarios/letra-i.md):** Monto mínimo que la ley permite pagar por una jornada completa.
+- **[irrenunciabilidad de derechos laborales](../../docs/glosarios/letra-i.md):** El trabajador no puede renunciar por adelantado a los derechos mínimos que la ley le da mientras dura el contrato.
+- **[ius variandi](../../docs/glosarios/letra-i.md):** Facultad del empleador de cambiar algunas condiciones del trabajo, dentro de límites legales.
+- **[jornada de trabajo](../../docs/glosarios/letra-j.md):** Las horas que cada día o semana la persona debe dedicar a su trabajo.
+- **[jornada parcial](../../docs/glosarios/letra-j.md):** Jornada de trabajo más corta que la completa.
+- **[jornada pasiva](../../docs/glosarios/letra-j.md):** Tiempo que se está a disposición sin trabajar activamente, como en traslados.
+- **[ley de protección al empleo](../../docs/glosarios/letra-l.md):** Reglas que permiten suspender o reducir jornada en crisis, manteniendo el vínculo.
+- **[liquidación de sueldo](../../docs/glosarios/letra-l.md):** Documento que muestra qué se pagó y qué se descontó en el mes.
+- **[mutuo acuerdo de las partes](../../docs/glosarios/letra-m.md):** Terminar el contrato porque ambas partes lo deciden.
+- **[norma más favorable](../../docs/glosarios/letra-n.md):** Si dos reglas se aplican al mismo caso, se usa la que más beneficia al trabajador.
+- **[nulidad del despido](../../docs/glosarios/letra-n.md):** Sanción que obliga a pagar sueldos si no se pagaron las cotizaciones al despedir.
+- **[pacto de horas extraordinarias](../../docs/glosarios/letra-p.md):** Acuerdo escrito para trabajar horas extra cuando haya necesidad de la empresa.
+- **[permiso laboral](../../docs/glosarios/letra-p.md):** Autorización para ausentarse del trabajo por un motivo legal, como nacimiento o fallecimiento.
+- **[permiso postnatal parental](../../docs/glosarios/letra-p.md):** Tiempo adicional de descanso tras el parto, que puede usar la madre o el padre.
+- **[prenatal y postnatal](../../docs/glosarios/letra-p.md):** Descansos pagados de la madre antes y después del parto.
+- **[presunción de laboralidad](../../docs/glosarios/letra-p.md):** Si alguien trabaja bajo las órdenes de otro, se supone que es trabajador, aunque haya firmado otro tipo de contrato.
+- **[primacía de la realidad](../../docs/glosarios/letra-p.md):** Importa lo que de verdad ocurre en el trabajo, no lo que diga el papel firmado.
+- **[principio de continuidad laboral](../../docs/glosarios/letra-p.md):** La idea de que, en lo posible, el contrato de trabajo debe mantenerse en el tiempo.
+- **[principio protector](../../docs/glosarios/letra-p.md):** El Derecho del Trabajo busca equilibrar la relación porque el trabajador suele tener menos poder que su empleador.
+- **[recargo legal de la indemnización](../../docs/glosarios/letra-r.md):** Aumento del pago cuando el despido se declara injustificado.
+- **[reglamento interno](../../docs/glosarios/letra-r.md):** Documento con las reglas de orden, higiene y seguridad de la empresa.
+- **[remuneración](../../docs/glosarios/letra-r.md):** Todo lo que el trabajador recibe de su empleador a cambio de su trabajo.
+- **[renuncia del trabajador](../../docs/glosarios/letra-r.md):** Decisión del propio trabajador de terminar su contrato.
+- **[responsabilidad solidaria](../../docs/glosarios/letra-r.md):** Todos los responsables pueden ser cobrados por la deuda completa.
+- **[responsabilidad subsidiaria](../../docs/glosarios/letra-r.md):** Se cobra a un segundo responsable solo si el primero no paga.
+- **[sala cuna](../../docs/glosarios/letra-s.md):** Servicio de cuidado de hijos pequeños que ciertas empresas deben ofrecer o pagar.
+- **[sistema excepcional de jornada](../../docs/glosarios/letra-s.md):** Forma especial de organizar los horarios, por ejemplo en faenas aisladas, que requiere autorización.
+- **[subcontratación](../../docs/glosarios/letra-s.md):** Cuando una empresa encarga parte de su trabajo a otra, que usa a sus propios trabajadores.
+- **[subordinación o dependencia](../../docs/glosarios/letra-s.md):** Cuando una persona trabaja bajo las órdenes y la supervisión de otra, que le indica cómo, cuándo y dónde hacer su labor.
+- **[sueldo base](../../docs/glosarios/letra-s.md):** Pago fijo mensual que recibe el trabajador, sin extras.
+- **[suministro de trabajadores](../../docs/glosarios/letra-s.md):** Una empresa pone a disposición de otra a personas que trabajan para ella.
+- **[teletrabajo](../../docs/glosarios/letra-t.md):** Trabajar para la empresa desde la casa u otro lugar, usando medios tecnológicos.
+- **[trabajador](../../docs/glosarios/letra-t.md):** Persona que presta servicios a otra, bajo su dirección, a cambio de un pago.
+- **[trabajador a honorarios](../../docs/glosarios/letra-t.md):** Persona que presta servicios y emite boletas, sin ser empleada formal de quien la contrata.
+- **[trabajador agrícola](../../docs/glosarios/letra-t.md):** Persona que trabaja en el campo, en cultivos y labores de temporada.
+- **[trabajador artista y de espectáculos](../../docs/glosarios/letra-t.md):** Quien trabaja en actividades artísticas, como actores, músicos o técnicos de escena.
+- **[trabajador de casa particular](../../docs/glosarios/letra-t.md):** Persona que hace aseo y cuidados en un hogar a cambio de un pago.
+- **[trabajador independiente](../../docs/glosarios/letra-t.md):** Quien trabaja por cuenta propia, sin jefe ni horario impuesto.
+- **[trabajo en plataformas digitales](../../docs/glosarios/letra-t.md):** Trabajo que se organiza y paga a través de una aplicación, como el reparto o el transporte.
+- **[trabajo infantil](../../docs/glosarios/letra-t.md):** Trabajo realizado por menores de edad que la ley prohíbe o limita.
+- **[turno](../../docs/glosarios/letra-t.md):** Horario rotativo en que se reparte el trabajo en varios equipos.
+- **[tutela laboral](../../docs/glosarios/letra-t.md):** Protección especial que permite al trabajador reclamar cuando la empresa vulnera sus derechos fundamentales.
+- **[vacaciones](../../docs/glosarios/letra-v.md):** Descanso pagado al que tiene derecho quien trabaja después de un tiempo de trabajo.
+- **[violencia en el trabajo](../../docs/glosarios/letra-v.md):** Agresiones o maltrato, físico o verbal, dentro del ámbito laboral.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 45-15. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 45-16, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 45-30. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 45-31, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
+- [Judicatura](../../rutas/judicatura.md)
 - [Laboral](../../rutas/laboral.md)
+- [Género y no discriminación](../../rutas/genero-no-discriminacion.md)
 - [Previsión social y pensiones](../../rutas/previsional.md)
 - [Fiscalizador y conciliador laboral](../../rutas/inspector-del-trabajo.md)
 

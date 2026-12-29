@@ -3,9 +3,9 @@
 
 # ✅ Normas verificadas en la fuente oficial
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -20,7 +20,7 @@ Registro de las normas cuyo texto se leyó en la Biblioteca del Congreso Naciona
 |---|---|---|
 | Código Orgánico de Tribunales (Chile; Ley 7421; publicado el 9 de julio de 1943) | Requisitos de abogado y de los cargos judiciales | [Carreras jurídicas](CARRERAS_JURIDICAS.md) |
 | Código Penal (Chile; publicado el 12 de noviembre de 1874), art. 214 | Existe el delito de **usurpar el nombre de otro**, con pena de presidio menor en su grado mínimo, sin perjuicio de la pena por el daño causado | Clases de suplantación de identidad; término «usurpación de identidad» |
-| Código Penal, arts. 291 bis y 291 ter | Existe un tipo penal propio de **maltrato o crueldad con animales**, con presidio y multa, más la inhabilidad perpetua para tener animales según el caso; el 291 ter define el acto de maltrato | Clase del módulo 32; término «maltrato animal» |
+| Código Penal, arts. 291 bis y 291 ter | Existe un tipo penal propio de **maltrato o crueldad con animales**, con presidio y multa, más la inhabilidad perpetua para tener animales según el caso; el 291 ter define el acto de maltrato | Clase del módulo 33; término «maltrato animal» |
 | Código Penal, art. 247 | Sanciona al empleado público que descubre secretos de un particular y a quienes, **ejerciendo profesiones que requieren título, revelan los secretos que se les confiaron** | Reuniones con el cliente; secreto profesional |
 | Código Penal, art. 231 | Sanciona al **abogado** que, con abuso malicioso de su oficio, perjudica a su cliente o descubre sus secretos | Reuniones con el cliente; ética del abogado |
 | Ley 20.009 (Chile; limita la responsabilidad de los usuarios de tarjetas por operaciones no autorizadas), con las modificaciones de las leyes 21.234 (D.O. 29 de mayo de 2020) y 21.673 (D.O. 30 de mayo de 2024) | Cubre **extravío, hurto, robo o fraude** de tarjetas de crédito, débito y de pago, **y los fraudes en transacciones electrónicas** (transferencias, portales web y otros medios). El usuario debe avisar al emisor, que debe bloquear el medio de pago; el reclamo y la cancelación o restitución tienen plazos, y para restituir se exige una denuncia penal | Clase de fraude con tarjetas y transferencias electrónicas; término «clonación de tarjeta» |

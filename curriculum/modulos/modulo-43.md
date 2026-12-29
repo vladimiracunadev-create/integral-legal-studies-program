@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 43 · Responsabilidad penal adolescente y ejecución de penas
+# Módulo 43 · Ciberdelitos, OSINT y forensia digital
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,146 +16,167 @@
 
 ![Módulo 43](../../assets/modulos/modulo-43.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 17 clases (14 de contenido y 3 de cierre) · Clases 43-01–43-17 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 24 clases (21 de contenido y 3 de cierre) · Clases 43-01–43-24 · Jurisdicción principal: Chile
 
 [← Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 44 →](modulo-44.md)
 
 ## 🎯 Objetivo
 
-Conocer el sistema penal juvenil y el régimen de cumplimiento y control de las penas.
+Abordar la criminalidad informática y las técnicas de investigación y prueba digital.
 
 ## 📖 De qué trata
 
-Recorre la responsabilidad penal adolescente, el sistema penitenciario y la ejecución de las penas: derechos de las personas privadas de libertad, beneficios, control judicial y estándares internacionales. Sirve para conocer cómo se cumplen las condenas y qué garantías subsisten.
+Estudia los ciberdelitos, la evidencia digital y las fuentes abiertas: tipos penales informáticos, forensia, admisibilidad de la prueba electrónica, cooperación internacional y límites de protección de datos. Sirve para entender cómo se investigan delitos en el entorno digital.
 
-El módulo sigue el recorrido de una condena, y de una responsabilidad penal, hasta que se cumple. Se divide en dos mundos. El primero es la justicia penal de adolescentes: sus principios, el procedimiento aplicable, las sanciones y las medidas, y la finalidad de integración social que la distingue del sistema de adultos. El segundo es la ejecución de las penas: el sistema penitenciario y Gendarmería de Chile, los derechos de las personas privadas de libertad, la libertad condicional, los beneficios y las penas sustitutivas.
+Este módulo lleva el Derecho penal y la prueba al entorno digital. Parte con el concepto y la clasificación de la delincuencia informática, la normativa chilena y los delitos más conocidos: acceso ilícito, sabotaje, fraude informático, suplantación de identidad, interceptación, espionaje, ransomware, extorsión digital y delitos sexuales en línea. Se suman figuras actuales, como los delitos con inteligencia artificial, la difusión no consentida de imágenes íntimas y el hostigamiento en línea.
 
-La segunda parte se ocupa del control: el juez de garantía vigila la ejecución, hay audiencias de ejecución penal, se realizan visitas judiciales a establecimientos y existen vías para reclamar condiciones inadecuadas. También se estudian los indultos, la eliminación de antecedentes y los tribunales de tratamiento de drogas y de resolución de problemas, que ofrecen una alternativa ligada a tratamiento.
+La segunda parte se centra en la prueba. Explica qué es evidencia digital, cuándo es admisible, cómo se adquiere y se preserva y qué se analiza en dispositivos móviles y redes. Presenta el OSINT, es decir, investigación en fuentes abiertas, con su metodología y, sobre todo, con sus límites éticos y legales.
 
-La tercera parte incorpora estándares internacionales sobre privación de libertad y una clase sobre el régimen jurídico de la seguridad privada y la vigilancia, que se estudia aquí como un régimen de fiscalización distinto del de las policías y del sistema penitenciario.
+La tercera parte trata de cooperación y garantías: el Convenio de Budapest, la conservación de datos de tráfico, los requerimientos a plataformas extranjeras, las redes de cooperación 24/7, la protección de datos personales y el uso de software de análisis de vínculos. Cierra con el fraude con tarjetas y transferencias, que se distingue del fraude informático.
 
-El lector aprende que la condena no termina el Derecho: sigue un régimen de derechos, deberes y control. Todo se ilustra con casos FICTICIOS.
+Quien estudia el módulo aprende a analizar un caso digital FICTICIO sin confundir tecnología con derecho, y sin sacrificar garantías por velocidad.
 
 ![Recorrido de las clases del módulo 43](../../assets/modulos/modulo-43-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-El módulo viene después de Penas y consecuencias jurídicas del delito, donde se estudian las penas y sus fines, y de Proceso penal: etapas y garantías, porque la ejecución es la última etapa del camino procesal. Presupone saber qué es una pena sustitutiva y quién es el juez de garantía.
+El módulo requiere Proceso penal, para saber cómo se autoriza una diligencia, y Criminalística y cadena de custodia, porque la evidencia digital sigue la misma lógica de preservación aunque cambie el soporte. Por eso viene después de ambos y se ubica en la parte final del bloque penal.
 
-Se conecta con Psicología jurídica, victimología y criminología en su parte de reinserción, y con los módulos de derechos humanos del Bloque G (Derechos humanos: sistema universal y sistema interamericano), porque las condiciones de reclusión son un tema central de ese campo. También dialoga con Infancia, adolescencia y violencia intrafamiliar, del bloque de derecho privado, en lo relativo a la protección de niños, niñas y adolescentes.
+Se vincula con Delitos económicos y compliance, donde aparecen fraudes y lavado con medios digitales; con Crimen organizado, por las plataformas y criptoactivos; con Transparencia, datos personales y gobierno abierto (Bloque B), donde se estudian los principios de protección de datos que aquí se aplican a la investigación penal, y con LegalTech, datos, ciberseguridad e inteligencia artificial jurídica (Bloque H), que desarrolla la dimensión técnica y de IA. También dialoga con Telecomunicaciones, medios y plataformas, que trata la responsabilidad de intermediarios.
 
-Es el único módulo del bloque que sigue a la persona después de la sentencia: su aporte es mostrar que cumplir una pena sigue siendo una relación jurídica con derechos, plazos y control, y no un espacio sin Derecho.
+Su rasgo propio es que obliga a pensar a la vez en tres planos: la técnica (cómo se obtiene el dato), la ley (con qué autorización) y la ética (hasta dónde se puede mirar).
 
 ## 🧰 Antes de empezar
 
-No se requiere experiencia penitenciaria. Sí conviene tener claro el catálogo de penas y la diferencia entre pena privativa de libertad y pena sustitutiva, estudiada en el módulo de penas. Se recomienda un tono respetuoso: se habla de personas privadas de libertad, no de etiquetas.
+No necesitas ser programador. Se explican los conceptos técnicos con ejemplos sencillos, como entender una copia forense como la fotocopia certificada de un documento. Sí se requiere cuidado: no pruebes técnicas de intrusión en sistemas reales ni uses datos de otras personas. Todos los casos son FICTICIOS.
 
-Para cada beneficio, completa una ficha con quién lo solicita, quién lo decide, qué requisitos tiene y cómo se revoca; los detalles se verifican en la fuente oficial. Todos los ejemplos son FICTICIOS.
+Ante cada fuente digital que proponga una clase, verifica tres cosas: si hay autorización, si se afectó la intimidad y si se puede autenticar. Verifica el alcance de la normativa de datos y de los tratados en las fuentes oficiales.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-43-01"></a>
-- **43-01 · Sistema de responsabilidad penal adolescente: principios** — Explica los principios que guían la justicia penal de adolescentes, como la finalidad de integración social, la privación de libertad como último recurso y las garantías adicionales. Enseña en qué se diferencia del sistema de adultos.  
-  <sub>[← 42-24](modulo-42.md#clase-42-24) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-02 →](#clase-43-02)</sub>
+- **43-01 · Delincuencia informática: concepto y clasificación** — Define la delincuencia informática, distingue los delitos cometidos contra sistemas de los cometidos mediante sistemas y ofrece criterios para clasificarlos. Sirve para ordenar los tipos que se estudian después.  
+  <sub>[← 42-34](modulo-42.md#clase-42-34) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-02 →](#clase-43-02)</sub>
 <a id="clase-43-02"></a>
-- **43-02 · Procedimiento aplicable a adolescentes infractores** — Explica qué cambia cuando quien está siendo investigado es un adolescente: instituciones especializadas, plazos y salidas alternativas. Enseña a seguir el camino de un caso FICTICIO desde la denuncia hasta la sentencia.  
+- **43-02 · Normativa chilena sobre delitos informáticos** — Presenta cómo la ley chilena describe los delitos informáticos y qué conductas cubre, como el acceso o el daño a datos. Enseña a identificar qué figura aplica a un hecho FICTICIO; el detalle vigente se verifica en la fuente oficial al desarrollar la clase.  
   <sub>[← 43-01](#clase-43-01) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-03 →](#clase-43-03)</sub>
 <a id="clase-43-03"></a>
-- **43-03 · Sanciones y medidas en el régimen penal adolescente** — Compara las sanciones que pueden imponerse a adolescentes, como las que se cumplen en libertad y las que implican internación, y las medidas que apoyan su reintegración. Enseña a ver por qué la sanción se orienta a la integración y no solo al castigo.  
+- **43-03 · Acceso ilícito y sabotaje informático** — Explica cuándo entrar a un sistema sin permiso es delito y cuándo el daño o bloqueo de un sistema se considera sabotaje. Enseña a distinguir la curiosidad de una prueba de seguridad autorizada.  
   <sub>[← 43-02](#clase-43-02) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-04 →](#clase-43-04)</sub>
 <a id="clase-43-04"></a>
-- **43-04 · Sistema penitenciario y Gendarmería de Chile** — Presenta cómo está organizada la institución que custodia a las personas condenadas y a quienes esperan juicio presos. Enseña qué funciones cumple, qué tipos de recintos existen y cómo se controla su actuación.  
+- **43-04 · Fraude informático y suplantación de identidad** — Explica cómo se engaña a una persona o se manipula un sistema para obtener un beneficio, y cuándo hacerse pasar por otro constituye una figura propia. Enseña a distinguir el fraude informático del engaño común hecho por medios digitales.  
   <sub>[← 43-03](#clase-43-03) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-05 →](#clase-43-05)</sub>
 <a id="clase-43-05"></a>
-- **43-05 · Derechos de las personas privadas de libertad** — Explica qué derechos conserva una persona que está presa, como la salud, la integridad, la defensa y la comunicación con su familia, y qué restricciones sí se justifican. Enseña a reconocer una condición de reclusión que vulnera esos derechos.  
+- **43-05 · Interceptación y espionaje informático** — Explica cómo la captación indebida de comunicaciones o datos puede constituir delito y qué distingue interceptar de acceder a información guardada. Enseña a reconocer qué protege cada figura y cuándo una autoridad puede hacerlo con autorización.  
   <sub>[← 43-04](#clase-43-04) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-06 →](#clase-43-06)</sub>
 <a id="clase-43-06"></a>
-- **43-06 · Libertad condicional y beneficios penitenciarios** — Explica cómo una persona condenada puede, cumplidos ciertos requisitos, salir antes en libertad vigilada o acceder a permisos de salida. Enseña a distinguir un beneficio, que se gana, de un derecho, y quién decide cada caso; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
+- **43-06 · Ransomware y extorsión digital** — Explica cómo un programa que bloquea datos para exigir un pago se relaciona con las figuras de extorsión y daño informático. Enseña a ordenar la respuesta: contener, preservar evidencia y denunciar, sin aconsejar pagar.  
   <sub>[← 43-05](#clase-43-05) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-07 →](#clase-43-07)</sub>
 <a id="clase-43-07"></a>
-- **43-07 · Cumplimiento de penas sustitutivas y su control** — Explica cómo funcionan las penas que se cumplen fuera de la cárcel y quién supervisa que se respeten sus condiciones. Enseña qué ocurre si la persona incumple y cómo se discute el quebrantamiento.  
+- **43-07 · Delitos sexuales en línea y material de explotación sexual infantil** — Explica con enfoque de protección cómo se tratan penalmente la captación de menores en línea y el material de explotación sexual infantil. Enseña a las instituciones a resguardar a la víctima y a preservar evidencia sin reproducir ni difundir el material.  
   <sub>[← 43-06](#clase-43-06) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-08 →](#clase-43-08)</sub>
 <a id="clase-43-08"></a>
-- **43-08 · Juez de garantía y control de la ejecución** — Presenta cómo el juez de garantía vigila la ejecución de las condenas y resuelve las solicitudes de la persona condenada. Enseña por qué la condena no termina el control del tribunal sobre cómo se cumple.  
+- **43-08 · Convenio de Budapest sobre ciberdelincuencia** — Presenta el tratado internacional que armoniza los delitos informáticos y facilita la cooperación entre países para obtener prueba electrónica. Enseña a ubicar qué obligaciones crea y cómo se relaciona con la normativa chilena.  
   <sub>[← 43-07](#clase-43-07) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-09 →](#clase-43-09)</sub>
 <a id="clase-43-09"></a>
-- **43-09 · Indultos y eliminación de antecedentes** — Explica qué es el indulto y cuándo se eliminan los antecedentes penales, y por qué ambas figuras son distintas de la libertad condicional. Enseña a distinguir lo que borra el registro de lo que solo reduce o suspende la pena.  
+- **43-09 · Evidencia digital y su admisibilidad** — Explica cuándo un dato digital, como un mensaje o un registro, puede usarse como prueba y qué se exige para considerarlo auténtico. Enseña a reconocer errores que ponen en duda su validez, como no documentar cómo se obtuvo.  
   <sub>[← 43-08](#clase-43-08) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-10 →](#clase-43-10)</sub>
 <a id="clase-43-10"></a>
-- **43-10 · Estándares internacionales sobre privación de libertad** — Explica qué reglas internacionales fijan estándares mínimos para tratar a quienes están privados de libertad, como las referidas a espacio, alimentación y trato. Enseña a usarlas como parámetro para evaluar una situación de reclusión.  
+- **43-10 · Forensia digital: adquisición y preservación** — Explica cómo se copia y se resguarda la información de un equipo sin alterarla, con métodos que permiten verificar que la copia es idéntica. Enseña por qué trabajar sobre una copia protege el original.  
   <sub>[← 43-09](#clase-43-09) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-11 →](#clase-43-11)</sub>
 <a id="clase-43-11"></a>
-- **43-11 · Seguridad privada y vigilancia: régimen jurídico** — Presenta cómo se regulan los servicios de guardias y de vigilancia privada, que son un tema vecino de la justicia penal, y qué diferencia hay entre su rol y el de las policías. Enseña a ubicar sus límites de actuación; el régimen vigente se verifica en la fuente oficial al desarrollar la clase.  
+- **43-11 · Análisis forense de dispositivos móviles y redes** — Explica qué información se puede obtener de teléfonos y de tráfico de red, como mensajes, ubicaciones o conexiones, y qué límites técnicos y legales tiene. Enseña a leer un informe de análisis distinguiendo datos de conclusiones.  
   <sub>[← 43-10](#clase-43-10) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-12 →](#clase-43-12)</sub>
 <a id="clase-43-12"></a>
-- **43-12 · Audiencias de ejecución penal ante el juez de garantía: incidentes y control de la pena** — Enseña cómo se prepara y se desarrolla una audiencia en que se discuten incidentes de la ejecución, como un beneficio o el cómputo de la pena. Sirve para practicar con un caso FICTICIO la presentación de una solicitud ante el juez.  
+- **43-12 · OSINT: fuentes abiertas y metodología** — Explica qué es la investigación en fuentes abiertas, cómo se planifican las búsquedas y cómo se documentan los hallazgos. Enseña a evaluar la fiabilidad de una fuente antes de usarla.  
   <sub>[← 43-11](#clase-43-11) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-13 →](#clase-43-13)</sub>
 <a id="clase-43-13"></a>
-- **43-13 · Visitas judiciales a establecimientos penitenciarios y control de condiciones de reclusión** — Explica cómo un juez puede visitar un recinto y qué revisa en él, como instalaciones, higiene y trato. Enseña a usar los hallazgos para mejorar condiciones o resolver un reclamo.  
+- **43-13 · Ética, límites y legalidad de la investigación en fuentes abiertas** — Explica por qué una información pública no siempre puede usarse sin límites y cuándo la recopilación pasa a vulnerar la privacidad. Enseña a distinguir una búsqueda legítima de la vigilancia o el engaño para obtener acceso.  
   <sub>[← 43-12](#clase-43-12) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-14 →](#clase-43-14)</sub>
 <a id="clase-43-14"></a>
-- **43-14 · Tribunales de tratamiento de drogas y tribunales de resolución de problemas** — Presenta los programas judiciales que ofrecen tratamiento en lugar de condena a personas cuyo delito se vincula con el consumo de drogas u otros problemas, con seguimiento del juez. Enseña a evaluar para quién resultan adecuados y qué compromisos exigen.  
+- **43-14 · Protección de datos personales en la investigación penal** — Explica qué reglas se aplican cuando una investigación penal recoge, usa o conserva datos de las personas. Enseña a pensar en la finalidad, la proporcionalidad y el control; el régimen vigente se verifica en la fuente oficial al desarrollar la clase.  
   <sub>[← 43-13](#clase-43-13) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-15 →](#clase-43-15)</sub>
 <a id="clase-43-15"></a>
-- **43-15 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **43-15 · Delitos cometidos con inteligencia artificial: cómo se aplican los tipos vigentes (suplantación, deepfakes y fraude)** — Explica cómo conductas como suplantar identidad con voz o imagen falsas o estafar con apoyo de herramientas automatizadas se analizan con las figuras penales que ya existen. Enseña a revisar si el hecho calza con un tipo vigente antes de hablar de un vacío.  
   <sub>[← 43-14](#clase-43-14) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-16 →](#clase-43-16)</sub>
 <a id="clase-43-16"></a>
-- **43-16 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **43-16 · Violencia y acoso digital: difusión no consentida de imágenes íntimas y hostigamiento en línea** — Explica qué es la difusión de imágenes íntimas sin consentimiento y el hostigamiento reiterado en línea, y cómo se protege a la víctima. Enseña a preservar evidencia, pedir la retirada de contenidos y distinguirlo de la crítica o la broma.  
   <sub>[← 43-15](#clase-43-15) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-17 →](#clase-43-17)</sub>
 <a id="clase-43-17"></a>
-- **43-17 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 43-16](#clase-43-16) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [44-01 →](modulo-44.md#clase-44-01)</sub>
+- **43-17 · Uso de inteligencia artificial para vulnerar sistemas: responsabilidad del proveedor y del usuario (caso práctico FICTICIO)** — Analiza, con un caso FICTICIO, quién responde cuando una herramienta de inteligencia artificial se usa para vulnerar sistemas: la persona que la usó, quien la ofreció o ambos. Enseña a ordenar el análisis por conocimiento, intención y control, sin dar por resuelta la responsabilidad del proveedor.  
+  <sub>[← 43-16](#clase-43-16) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-18 →](#clase-43-18)</sub>
+<a id="clase-43-18"></a>
+- **43-18 · Conservación de datos de tráfico y requerimientos a plataformas extranjeras para identificar autores** — Explica qué datos de tráfico guardan los proveedores, por cuánto tiempo y cómo se piden a empresas con sede en otro país para identificar a un autor. Enseña por qué conviene pedir la conservación con rapidez, antes de que los datos se borren.  
+  <sub>[← 43-17](#clase-43-17) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-19 →](#clase-43-19)</sub>
+<a id="clase-43-19"></a>
+- **43-19 · Cooperación penal internacional formal e informal para la prueba electrónica: redes 24/7 y asistencia mutua** — Compara los canales formales, como la asistencia mutua, con los informales, como las redes de contacto permanente, para conseguir prueba electrónica en otro país. Enseña a elegir según la urgencia y a cuidar que lo obtenido pueda usarse luego como prueba.  
+  <sub>[← 43-18](#clase-43-18) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-20 →](#clase-43-20)</sub>
+<a id="clase-43-20"></a>
+- **43-20 · Software de análisis de vínculos y cruce de datos en la investigación penal: uso, control judicial y límites de la protección de datos** — Explica cómo se cruzan registros para ver relaciones entre personas o cuentas y qué control tiene el juez sobre esa técnica. Enseña a revisar si el uso del programa es proporcional y qué reglas de protección de datos se aplican.  
+  <sub>[← 43-19](#clase-43-19) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-21 →](#clase-43-21)</sub>
+<a id="clase-43-21"></a>
+- **43-21 · Fraude con tarjetas y transferencias electrónicas: investigación penal y reclamo de la víctima ante el emisor, distinto del fraude informático** — Distingue el fraude con tarjetas y transferencias, que suele investigarse con el banco y la fiscalía, del fraude informático en sentido estricto. Explica cómo se presenta el reclamo ante el emisor y qué relación tiene con la denuncia penal.  
+  <sub>[← 43-20](#clase-43-20) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-22 →](#clase-43-22)</sub>
+<a id="clase-43-22"></a>
+- **43-22 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 43-21](#clase-43-21) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-23 →](#clase-43-23)</sub>
+<a id="clase-43-23"></a>
+- **43-23 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 43-22](#clase-43-22) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-24 →](#clase-43-24)</sub>
+<a id="clase-43-24"></a>
+- **43-24 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 43-23](#clase-43-23) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [44-01 →](modulo-44.md#clase-44-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Principio de integración social en adolescentes
+### Evidencia digital frágil
 
-El sistema de adolescentes busca responsabilizar y reintegrar, con sanciones proporcionales y programas. En un caso FICTICIO, un joven que comete un robo enfrenta una medida con acompañamiento educativo, distinta a la que recibiría un adulto.
+Los datos digitales se copian y se alteran con facilidad, por eso se preservan con copias verificables y registro de cada paso. Es como un papel que se borra al tocarlo: se trabaja sobre una copia y se guarda el original.
 
-### Derechos que subsisten en la prisión
+### Autenticidad e integridad
 
-Estar privado de libertad no suprime todos los derechos. Salud, comunicación, defensa y trato digno siguen vigentes, y la autoridad debe justificar toda restricción.
+Un archivo vale como prueba si se puede demostrar de dónde viene y que no cambió. Los métodos de verificación ayudan a afirmarlo. Una captura de pantalla FICTICIA sin contexto es débil; una copia con registro es más sólida.
 
-### Control judicial de la ejecución
+### OSINT y límites
 
-El juez de garantía puede revisar incidentes de la ejecución: beneficios, traslados, sanciones disciplinarias. Es una garantía de que la pena se cumple dentro de la ley.
+Recoger información pública no es lo mismo que invadir la intimidad. Que algo sea accesible no significa que su uso sea libre: importan la finalidad, la protección de datos y la legalidad de la fuente.
 
-### Pena sustitutiva
+### Fraude informático y fraude con tarjetas
 
-Es una alternativa a la cárcel, como libertad vigilada o reclusión parcial, sujeta a condiciones. Si se incumple, puede revocarse y se cumple la pena original.
+Hackear un sistema y engañar a una persona para que transfiera dinero son hechos distintos, con tipos penales y reclamos diferentes, incluyendo el reclamo ante el emisor de la tarjeta.
 
-### Tribunales de tratamiento de drogas
+### Cooperación internacional digital
 
-Combinan supervisión judicial con tratamiento para personas con consumo problemático. El incentivo es completar el programa; el fracaso tiene consecuencias.
+Los datos están en servidores en otros países. Para obtenerlos se usan convenios, redes de contacto 24/7 y requerimientos a plataformas, con plazos y requisitos que hay que verificar.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Pensar que un adolescente infractor no recibe sanciones. | Recibe sanciones, pero con finalidad educativa y límites específicos. |
-| Creer que la libertad condicional se concede automáticamente. | Exige requisitos y una decisión del órgano competente. |
-| Suponer que las personas privadas de libertad no tienen derechos. | Conservan todos los derechos no afectados por la condena. |
-| Confundir indulto con eliminación de antecedentes. | El indulto afecta la pena; la eliminación de antecedentes afecta los registros. |
-| Pensar que la seguridad privada es una policía. | Es un régimen distinto, con límites y fiscalización específicos. |
-| Citar estándares internacionales sin verificar su texto. | Se consultan en el sitio oficial del organismo antes de citarlos. |
+| Creer que todo lo que se ve en línea puede usarse en un proceso. | Debe obtenerse lícitamente y autenticarse; la finalidad y la protección de datos importan. |
+| Pensar que una captura de pantalla es prueba suficiente. | Suele requerir verificación de origen, contexto y, a veces, pericia. |
+| Confundir suplantación de identidad con acceso ilícito. | Son conductas distintas con tipos distintos. |
+| Suponer que la IA elimina la responsabilidad humana. | La responsabilidad del proveedor y del usuario se analiza con los tipos vigentes. |
+| Creer que el software de análisis de vínculos no necesita control. | Su uso implica tratamiento de datos y afecta derechos; requiere control judicial y límites. |
+| Considerar que la cooperación informal reemplaza la asistencia mutua. | Puede ser útil como primer paso, pero no siempre vale como prueba. |
 
 ## ✅ Al terminar podrás
 
-- Podrás explicar los principios del sistema penal adolescente y compararlo con el de adultos.
-- Podrás describir las sanciones y medidas aplicables a adolescentes.
-- Podrás explicar la estructura del sistema penitenciario y los derechos de las personas privadas de libertad.
-- Podrás distinguir libertad condicional, beneficios y penas sustitutivas.
-- Podrás describir el control judicial de la ejecución y las audiencias ante el juez de garantía.
-- Podrás reconocer estándares internacionales sobre privación de libertad.
-- Podrás explicar qué son los tribunales de tratamiento de drogas y el régimen de seguridad privada.
+- Podrás clasificar un delito informático y asociarlo con una figura penal vigente.
+- Podrás explicar cómo se preserva y se autentica una evidencia digital.
+- Podrás describir qué se analiza en un dispositivo móvil y en una red.
+- Podrás aplicar OSINT con reglas éticas y legales a un caso FICTICIO.
+- Podrás explicar cómo funciona el Convenio de Budapest y las redes de cooperación.
+- Podrás distinguir fraude informático, fraude con tarjetas y suplantación de identidad.
+- Podrás evaluar el uso de software de análisis de vínculos desde la protección de datos.
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia primero adolescentes, luego el sistema penitenciario y por último el control judicial y los estándares. Con un caso FICTICIO de condena, dibuja la línea de tiempo: sentencia, ingreso, beneficios, incidentes, término. En cada hito anota quién decide y con qué control.
+Empieza por los tipos penales, sigue con la prueba digital y termina con cooperación y garantías. Después de cada clase, construye una tabla de «qué dato, dónde está, quién lo controla, cómo se obtiene lícitamente». Practica con un caso FICTICIO de ransomware o de suplantación y reconstruye su investigación paso a paso.
 
-En el laboratorio adversarial revisa los sesgos al hablar de reinserción (suponer que quien delinquió una vez volverá a hacerlo) y los errores sobre beneficios: darlos por automáticos o confundir indulto con eliminación de antecedentes. Si una IA te explica un beneficio penitenciario, contrasta cada requisito con la fuente oficial. Luego realiza la evaluación aplicada y la integración.
+En el laboratorio adversarial detecta errores de preservación (trabajar sobre el original, copias sin verificación), capturas de pantalla sin contexto y búsquedas OSINT que invaden la intimidad. Recuerda que la IA nunca es fuente: si genera o analiza una imagen, se trata como hipótesis hasta que un perito la autentique. Luego resuelve la evaluación aplicada y la integración, y comprueba en la fuente oficial los instrumentos internacionales citados.
 
 ## 🏛️ Fuentes del módulo
 
@@ -163,12 +184,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Normas sobre justicia penal adolescente, penas sustitutivas y ejecución penal, con texto vigente y fecha de consulta. |
-| [Gendarmería de Chile](https://www.gendarmeria.gob.cl) | Régimen penitenciario y programas de reinserción. |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas penitenciarias y de justicia juvenil. |
-| [Defensoría Penal Pública](https://www.dpp.cl) | Defensa en ejecución de penas y justicia adolescente. |
-| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Visitas y estudios sobre condiciones de reclusión. |
-| [Oficina del Alto Comisionado de la ONU para los Derechos Humanos](https://www.ohchr.org) | Estándares sobre privación de libertad. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Normas sobre delitos informáticos, prueba digital y datos personales, con texto vigente y fecha de consulta. |
+| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Unidades de cibercrimen y cooperación internacional. |
+| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Acceso a la información pública y transparencia; la reforma de la protección de datos personales se verifica en la fuente oficial al desarrollar la clase. |
+| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Tratados internacionales y cooperación. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones sobre prueba electrónica y delitos informáticos, con tribunal, rol y fecha. |
 
 ## 🔗 Dónde encaja
 
@@ -176,8 +196,8 @@ Este módulo pertenece al [bloque D](../bloques/D/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 31 · Penas y consecuencias jurídicas del delito](modulo-31.md)
-- [Módulo 33 · Proceso penal: etapas y garantías](modulo-33.md)
+- [Módulo 34 · Proceso penal: etapas y garantías](modulo-34.md)
+- [Módulo 38 · Criminalística y cadena de custodia](modulo-38.md)
 
 ## 📚 Clases
 
@@ -185,67 +205,85 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 43-01 | Sistema de responsabilidad penal adolescente: principios | contenido | planificada |
-| 43-02 | Procedimiento aplicable a adolescentes infractores | contenido | planificada |
-| 43-03 | Sanciones y medidas en el régimen penal adolescente | contenido | planificada |
-| 43-04 | Sistema penitenciario y Gendarmería de Chile | contenido | planificada |
-| 43-05 | Derechos de las personas privadas de libertad | contenido | planificada |
-| 43-06 | Libertad condicional y beneficios penitenciarios | contenido | planificada |
-| 43-07 | Cumplimiento de penas sustitutivas y su control | contenido | planificada |
-| 43-08 | Juez de garantía y control de la ejecución | contenido | planificada |
-| 43-09 | Indultos y eliminación de antecedentes | contenido | planificada |
-| 43-10 | Estándares internacionales sobre privación de libertad | contenido | planificada |
-| 43-11 | Seguridad privada y vigilancia: régimen jurídico | contenido | planificada |
-| 43-12 | Audiencias de ejecución penal ante el juez de garantía: incidentes y control de la pena | contenido | planificada |
-| 43-13 | Visitas judiciales a establecimientos penitenciarios y control de condiciones de reclusión | contenido | planificada |
-| 43-14 | Tribunales de tratamiento de drogas y tribunales de resolución de problemas | contenido | planificada |
-| 43-15 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 43-16 | Evaluación aplicada | cierre | planificada |
-| 43-17 | Integración y control de vigencia | cierre | planificada |
+| 43-01 | Delincuencia informática: concepto y clasificación | contenido | planificada |
+| 43-02 | Normativa chilena sobre delitos informáticos | contenido | planificada |
+| 43-03 | Acceso ilícito y sabotaje informático | contenido | planificada |
+| 43-04 | Fraude informático y suplantación de identidad | contenido | planificada |
+| 43-05 | Interceptación y espionaje informático | contenido | planificada |
+| 43-06 | Ransomware y extorsión digital | contenido | planificada |
+| 43-07 | Delitos sexuales en línea y material de explotación sexual infantil | contenido | planificada |
+| 43-08 | Convenio de Budapest sobre ciberdelincuencia | contenido | planificada |
+| 43-09 | Evidencia digital y su admisibilidad | contenido | planificada |
+| 43-10 | Forensia digital: adquisición y preservación | contenido | planificada |
+| 43-11 | Análisis forense de dispositivos móviles y redes | contenido | planificada |
+| 43-12 | OSINT: fuentes abiertas y metodología | contenido | planificada |
+| 43-13 | Ética, límites y legalidad de la investigación en fuentes abiertas | contenido | planificada |
+| 43-14 | Protección de datos personales en la investigación penal | contenido | planificada |
+| 43-15 | Delitos cometidos con inteligencia artificial: cómo se aplican los tipos vigentes (suplantación, deepfakes y fraude) | contenido | planificada |
+| 43-16 | Violencia y acoso digital: difusión no consentida de imágenes íntimas y hostigamiento en línea | contenido | planificada |
+| 43-17 | Uso de inteligencia artificial para vulnerar sistemas: responsabilidad del proveedor y del usuario (caso práctico FICTICIO) | contenido | planificada |
+| 43-18 | Conservación de datos de tráfico y requerimientos a plataformas extranjeras para identificar autores | contenido | planificada |
+| 43-19 | Cooperación penal internacional formal e informal para la prueba electrónica: redes 24/7 y asistencia mutua | contenido | planificada |
+| 43-20 | Software de análisis de vínculos y cruce de datos en la investigación penal: uso, control judicial y límites de la protección de datos | contenido | planificada |
+| 43-21 | Fraude con tarjetas y transferencias electrónicas: investigación penal y reclamo de la víctima ante el emisor, distinto del fraude informático | contenido | planificada |
+| 43-22 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 43-23 | Evaluación aplicada | cierre | planificada |
+| 43-24 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-26 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+35 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
 
-- **[adolescente infractor](../../docs/glosarios/letra-a.md):** Joven que cometió un delito y es juzgado por un sistema especial.
-- **[beneficio intrapenitenciario](../../docs/glosarios/letra-b.md):** Permiso o ventaja que se obtiene en la cárcel por buen comportamiento.
-- **[conmutación de pena](../../docs/glosarios/letra-c.md):** Reemplazo de una pena por otra menos gravosa.
-- **[desistimiento delictivo](../../docs/glosarios/letra-d.md):** Proceso por el cual alguien deja de delinquir.
-- **[eliminación de antecedentes](../../docs/glosarios/letra-e.md):** Borrar el registro de condena una vez cumplida la pena.
-- **[factores de riesgo](../../docs/glosarios/letra-f.md):** Circunstancias que aumentan la probabilidad de delinquir o de ser víctima.
-- **[Gendarmería de Chile](../../docs/glosarios/letra-g.md):** Es la institución que vigila y administra las cárceles y controla a quienes cumplen penas.
-- **[guardia de seguridad](../../docs/glosarios/letra-g.md):** Persona que vigila un lugar contratada por privados.
-- **[indulto particular](../../docs/glosarios/letra-i.md):** Perdón de la pena a una persona concreta.
-- **[internación en régimen cerrado](../../docs/glosarios/letra-i.md):** Privación de libertad del adolescente en un centro.
-- **[juez de garantía](../../docs/glosarios/letra-j.md):** Es el juez que cuida que se respeten los derechos de las personas durante la investigación de un delito.
-- **[libertad asistida](../../docs/glosarios/letra-l.md):** Sanción en que el joven vive en comunidad con apoyo y control.
-- **[libertad condicional](../../docs/glosarios/letra-l.md):** Salida anticipada de la cárcel con condiciones.
-- **[libertad vigilada](../../docs/glosarios/letra-l.md):** Es cumplir la pena en libertad, pero con control y obligaciones impuestas por un delegado.
-- **[pena privativa de libertad](../../docs/glosarios/letra-p.md):** Castigo que consiste en encierro.
-- **[pena sustitutiva](../../docs/glosarios/letra-p.md):** Es una pena que reemplaza la cárcel, como cumplir en libertad con controles o hacer trabajos para la comunidad.
-- **[régimen penitenciario](../../docs/glosarios/letra-r.md):** Reglas de vida y trato en las cárceles.
-- **[Reglas Mandela](../../docs/glosarios/letra-r.md):** Reglas internacionales sobre trato digno a las personas presas.
-- **[reinserción social](../../docs/glosarios/letra-r.md):** Es el proceso para que una persona que cumplió una condena pueda volver a vivir en sociedad sin delinquir.
-- **[remisión condicional de la pena](../../docs/glosarios/letra-r.md):** Es no cumplir la pena en la cárcel si se cumplen ciertas condiciones durante un tiempo.
-- **[responsabilidad penal adolescente](../../docs/glosarios/letra-r.md):** Es el sistema especial para juzgar y sancionar a adolescentes que cometen delitos, pensado para su edad.
-- **[sanción penal adolescente](../../docs/glosarios/letra-s.md):** Consecuencia del delito para un joven, enfocada en su reinserción.
-- **[seguridad ciudadana](../../docs/glosarios/letra-s.md):** Condición de tranquilidad frente al delito en la vida diaria.
-- **[seguridad privada](../../docs/glosarios/letra-s.md):** Servicios de vigilancia ofrecidos por empresas particulares.
-- **[Servicio Nacional de Menores](../../docs/glosarios/letra-s.md):** Institución que atiende a jóvenes en protección y justicia penal.
-- **[tortura](../../docs/glosarios/letra-t.md):** Daño grave, físico o mental, causado a una persona por funcionarios para castigarla u obtener algo.
+- **[acceso ilícito](../../docs/glosarios/letra-a.md):** Entrar a un sistema sin permiso.
+- **[adquisición forense](../../docs/glosarios/letra-a.md):** Copiar un dispositivo de manera controlada para analizarlo sin alterarlo.
+- **[análisis de vínculos](../../docs/glosarios/letra-a.md):** Método para ver cómo se relacionan personas, cuentas, teléfonos o lugares dentro de una investigación.
+- **[bloqueador de escritura](../../docs/glosarios/letra-b.md):** Aparato que impide modificar un disco mientras se copia.
+- **[ciberdelito](../../docs/glosarios/letra-c.md):** Delito cometido usando computadores o redes.
+- **[cifrado](../../docs/glosarios/letra-c.md):** Transformar información para que solo la lea quien tiene la clave.
+- **[clonación de tarjeta](../../docs/glosarios/letra-c.md):** Copiar los datos de una tarjeta para usarla sin que su dueño lo sepa.
+- **[Convenio de Budapest](../../docs/glosarios/letra-c.md):** Tratado internacional sobre ciberdelincuencia.
+- **[copia bit a bit](../../docs/glosarios/letra-c.md):** Réplica completa de un soporte, incluidas las zonas que parecen vacías.
+- **[dato informático](../../docs/glosarios/letra-d.md):** Información digital almacenada o transmitida por un sistema.
+- **[datos de tráfico](../../docs/glosarios/letra-d.md):** Información sobre una comunicación, sin incluir lo que se dijo.
+- **[delito informático](../../docs/glosarios/letra-d.md):** Es un delito que se comete usando sistemas informáticos o que atenta contra ellos o contra los datos.
+- **[evidencia digital](../../docs/glosarios/letra-e.md):** Es la información guardada en computadores, teléfonos o redes que sirve como prueba en un juicio.
+- **[forensia digital](../../docs/glosarios/letra-f.md):** Es el análisis técnico de aparatos y redes para recuperar y preservar datos que sirvan como prueba.
+- **[fuente abierta](../../docs/glosarios/letra-f.md):** Información accesible al público sin permisos especiales.
+- **[grooming](../../docs/glosarios/letra-g.md):** Engaño de un adulto a un menor por internet con fines sexuales.
+- **[hash](../../docs/glosarios/letra-h.md):** Huella matemática que permite verificar que un archivo no cambió.
+- **[imagen forense](../../docs/glosarios/letra-i.md):** Copia exacta de un dispositivo digital para analizarla sin alterar el original.
+- **[ingeniería social](../../docs/glosarios/letra-i.md):** Engañar a una persona para que entregue datos o permita un acceso.
+- **[interceptación de comunicaciones](../../docs/glosarios/letra-i.md):** Es la autorización de un juez para que la policía escuche o capte las comunicaciones de una persona en una investigación.
+- **[malware](../../docs/glosarios/letra-m.md):** Programa malicioso que daña o espía.
+- **[marca de tiempo](../../docs/glosarios/letra-m.md):** Fecha y hora que un sistema asocia a un archivo o evento.
+- **[material de explotación sexual infantil](../../docs/glosarios/letra-m.md):** Imágenes de abuso de menores, cuya posesión y difusión son delito.
+- **[memoria volátil](../../docs/glosarios/letra-m.md):** Información que se pierde al apagar el equipo.
+- **[metadatos](../../docs/glosarios/letra-m.md):** Datos que acompañan a un archivo y dicen cuándo, cómo y con qué se creó.
+- **[OSINT](../../docs/glosarios/letra-o.md):** Es obtener información útil investigando solo fuentes públicas, como sitios web y redes sociales.
+- **[phishing](../../docs/glosarios/letra-p.md):** Engaño por correo o mensaje para robar claves o dinero.
+- **[prueba audiovisual](../../docs/glosarios/letra-p.md):** Imágenes, videos o grabaciones que se presentan para acreditar un hecho, como el registro de una cámara de seguridad.
+- **[prueba digital](../../docs/glosarios/letra-p.md):** Información electrónica usada para probar hechos.
+- **[ransomware](../../docs/glosarios/letra-r.md):** Programa que bloquea datos y exige pago para liberarlos.
+- **[registros de actividad (logs)](../../docs/glosarios/letra-r.md):** Anotaciones automáticas de lo que ocurre en un sistema.
+- **[sabotaje informático](../../docs/glosarios/letra-s.md):** Dañar o inutilizar un sistema o sus datos.
+- **[sistema informático](../../docs/glosarios/letra-s.md):** Equipos y programas que procesan datos.
+- **[suplantación de identidad](../../docs/glosarios/letra-s.md):** Hacerse pasar por otra persona.
+- **[usurpación de identidad](../../docs/glosarios/letra-u.md):** Hacerse pasar por otra persona para usar sus datos, cuentas o documentos, con el fin de obtener un beneficio o de perjudicarla.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 43-15. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 43-16, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 43-22. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 43-23, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Fiscalía](../../rutas/fiscalia.md)
-- [Defensa penal](../../rutas/defensa-penal.md)
-- [Familia](../../rutas/familia.md)
-- [Defensor de la niñez](../../rutas/defensor-ninez.md)
+- [Compliance y derecho penal económico](../../rutas/compliance.md)
+- [Criminalística y forense](../../rutas/criminalistica.md)
+- [LegalTech e IA](../../rutas/legaltech.md)
+- [Perito judicial](../../rutas/perito.md)
+- [Policía y análisis de investigación](../../rutas/policia-investigativa.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

@@ -117,7 +117,7 @@
   }
  ],
  "modulos": {
-  "44": {
+  "45": {
    "resumen": "Estudia la relación entre quien trabaja y quien contrata: quién es trabajador y empleador, cómo se forma y se cumple el contrato, la jornada, las remuneraciones, la protección de grupos específicos y cómo termina la relación. Incluye temas actuales, como las plataformas digitales, el teletrabajo, el acoso y las investigaciones internas.",
    "clases": {
     "Principios del derecho del trabajo y fuentes laborales": "Explica por qué el Derecho laboral protege a la parte más débil del contrato y qué ideas, como los derechos irrenunciables, lo distinguen del Derecho civil. Sirve para entender el sentido de todas las reglas siguientes.",
@@ -151,7 +151,7 @@
     "Trabajadores de las artes y la cultura: régimen laboral y previsional": "Describe las particularidades laborales y previsionales de quienes trabajan en las artes y la cultura, como la intermitencia de los encargos, y por qué requieren reglas propias."
    }
   },
-  "45": {
+  "46": {
    "resumen": "Estudia el trabajo en conjunto: sindicatos, negociación colectiva y huelga. Explica cómo se forman las organizaciones, qué protección tienen sus dirigentes, cómo se negocia un contrato colectivo y cómo se resuelven los conflictos mediante la mediación y la conciliación.",
    "clases": {
     "Libertad sindical y estándares de la OIT": "Explica qué es la libertad sindical, qué estándares internacionales de la OIT la respaldan y por qué son la base de todo el derecho colectivo.",
@@ -170,7 +170,7 @@
     "Asambleas y reuniones sindicales: convocatoria, quórum y acta": "Explica cómo se convoca una asamblea sindical, qué quórum se requiere para decidir y cómo se levanta un acta que respalde lo acordado."
    }
   },
-  "46": {
+  "47": {
    "resumen": "Recorre cómo se resuelven los conflictos laborales ante los tribunales y la Inspección del Trabajo, y cómo funciona la seguridad social: pensiones, cesantía, salud y accidentes del trabajo. Incluye las audiencias y diligencias propias de cada procedimiento.",
    "clases": {
     "Justicia laboral: tribunales y principios del proceso": "Presenta los tribunales laborales y los principios que guían el proceso, como la oralidad, la inmediación y la concentración, para entender cómo se organiza un juicio.",
@@ -198,7 +198,7 @@
     "Procedimiento de tutela laboral en la práctica: indicios, audiencias y medidas cautelares": "Aplica el procedimiento de tutela a un caso ficticio: cómo se reúnen indicios, qué se discute en las audiencias y cuándo se piden medidas cautelares."
    }
   },
-  "47": {
+  "48": {
    "resumen": "Estudia las sociedades como forma de organizar una empresa: tipos, constitución, capital, accionistas, juntas, directorio, administración, transformaciones y término. Incluye el gobierno corporativo y las audiencias y reuniones societarias.",
    "clases": {
     "Contrato de sociedad y personalidad jurídica": "Explica cómo se forma una sociedad por contrato y qué significa que tenga personalidad propia, con bienes, deudas y derechos distintos de los de sus socios.",
@@ -226,7 +226,7 @@
     "Constitución de sociedades y entrada y salida de socios: negociación y acuerdos": "Enseña a analizar la entrada o salida de un socio: cómo se valora su participación, qué se negocia y cómo se redacta el acuerdo."
    }
   },
-  "48": {
+  "49": {
    "resumen": "Estudia los contratos con los que funcionan las empresas y las operaciones de compra y fusión. Recorre desde la teoría del contrato mercantil hasta la debida diligencia, las garantías, la negociación y el cierre de una operación.",
    "clases": {
     "Teoría general del contrato mercantil": "Explica en qué se diferencia el contrato mercantil del civil, por ejemplo en la rapidez y la costumbre comercial, y qué principios lo guían.",
@@ -257,7 +257,7 @@
     "Contratación comercial nacional e internacional: negociación con proveedores y clientes": "Enseña lo que cambia al negociar con proveedores y clientes en el extranjero, como el idioma, la ley aplicable y el cobro, y cómo prevenir conflictos."
    }
   },
-  "49": {
+  "50": {
    "resumen": "Aplica el Derecho a las empresas en sus primeros años: elegir vehículo, pactar entre fundadores, proteger la propiedad intelectual, levantar capital, remunerar al equipo con opciones y planear una salida.",
    "clases": {
     "Elección de vehículo jurídico para emprender": "Compara las formas jurídicas posibles para un emprendimiento y muestra cómo cambian la responsabilidad, la entrada de inversionistas y la administración.",
@@ -270,7 +270,7 @@
     "Salidas del emprendimiento y financiamiento colectivo": "Describe las formas de salir de una inversión, como la venta o la fusión, y cómo funciona el financiamiento colectivo entre muchas personas."
    }
   },
-  "50": {
+  "51": {
    "resumen": "Sigue el camino de una deuda impaga: cobranza, juicio ejecutivo, embargo y remate, y los procedimientos concursales para reorganizar o liquidar a una empresa o persona. Incluye la defensa de acreedores y deudores, las responsabilidades y los delitos asociados.",
    "clases": {
     "Derecho de prenda general y preferencias de créditos": "Explica que los bienes del deudor responden por todas sus deudas y cómo se ordena el pago cuando hay varios acreedores con preferencias distintas.",
@@ -292,7 +292,7 @@
     "Audiencias y reuniones del procedimiento concursal: votación y acuerdos de acreedores": "Detalla cómo se desarrollan las audiencias y reuniones formales del concurso, con foco en la votación y en cómo se registran los acuerdos."
    }
   },
-  "51": {
+  "52": {
    "resumen": "Explica cómo el Estado cobra impuestos y cómo se controla ese poder: principios, hecho gravado, obligaciones formales, impuesto a la renta, IVA, impuestos a herencias y a bienes raíces, tributación internacional, infracciones y planificación lícita.",
    "clases": {
     "Principios constitucionales de la tributación": "Presenta los principios que limitan el poder de cobrar impuestos, como la legalidad y la igualdad, y qué ocurre cuando una norma los desconoce.",
@@ -320,7 +320,7 @@
     "Impuesto de timbres y estampillas y operaciones de crédito de dinero": "Presenta el impuesto que grava ciertos documentos y operaciones de crédito de dinero y por qué se paga al emitirlos."
    }
   },
-  "52": {
+  "53": {
    "resumen": "Estudia cómo se discuten los conflictos entre el Estado y el contribuyente: auditorías, reclamaciones, tribunales tributarios y aduaneros, prueba, recursos y cobro. Incluye derecho aduanero y las audiencias y diligencias propias.",
    "clases": {
     "Fiscalización y proceso de auditoría tributaria": "Explica cómo se desarrolla una auditoría, qué antecedentes se piden y qué derechos tiene la persona fiscalizada.",
@@ -337,7 +337,7 @@
     "Diligencias probatorias y de fiscalización en materia tributaria y aduanera": "Describe cómo se llevan a cabo las diligencias de prueba y de fiscalización cuando se discute un asunto tributario o aduanero."
    }
   },
-  "53": {
+  "54": {
    "resumen": "Entrega el lenguaje numérico que un abogado necesita: contabilidad, estados financieros, indicadores, valor del dinero en el tiempo, valoración de empresas y peritajes económicos. Se enseña desde cero, con ejemplos ficticios.",
    "clases": {
     "Principios contables y normas de información financiera": "Explica qué son las normas contables y por qué las empresas las usan para presentar su información de forma comparable.",
@@ -354,7 +354,7 @@
     "Detección de fraudes y análisis forense financiero": "Presenta señales de alerta de fraude financiero y métodos para analizarlas con cuidado, sin acusar sin pruebas."
    }
   },
-  "54": {
+  "55": {
    "resumen": "Estudia cómo se financian las personas y las empresas y cómo se regula el sistema financiero: bancos, créditos, tarjetas, títulos de crédito, mercado de valores, fondos, información privilegiada, prevención del lavado de activos y tecnología financiera.",
    "clases": {
     "Sistema financiero chileno y sus reguladores": "Presenta los actores del sistema financiero, como bancos, aseguradoras y bolsas, y qué autoridad supervisa a cada uno.",
@@ -377,7 +377,7 @@
     "Hechos esenciales y deber de revelación en el mercado de valores: reserva y omisión de información": "Enseña qué hechos debe informar una empresa que cotiza en bolsa y en qué casos puede reservar temporalmente una información."
    }
   },
-  "55": {
+  "56": {
    "resumen": "Presenta el seguro como contrato que traslada un riesgo: elementos, póliza, interés, prima, deberes de las partes, tipos de seguros, siniestro e indemnización, y el papel de los intermediarios y de los supervisores.",
    "clases": {
     "Contrato de seguro: elementos y clasificación": "Explica qué es un seguro, qué elementos lo componen y cómo se clasifican los distintos tipos.",
@@ -391,7 +391,7 @@
     "Seguros obligatorios y liquidadores de siniestros": "Explica qué seguros la ley exige, a quiénes se exige y cómo se resuelven los siniestros que los activan."
    }
   },
-  "56": {
+  "57": {
    "resumen": "Estudia las reglas que protegen el funcionamiento justo del mercado y a las personas consumidoras: libre competencia, colusión, abuso de posición dominante, control de fusiones, derechos del consumidor, cláusulas abusivas y publicidad, con las audiencias y procedimientos propios.",
    "clases": {
     "Libre competencia: bien jurídico y principios": "Explica qué protege la libre competencia y qué principios guían su aplicación.",

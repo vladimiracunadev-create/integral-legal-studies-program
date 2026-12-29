@@ -1,89 +1,84 @@
 {
- "de_que_trata": "Este módulo es una guía práctica para encontrar el Derecho chileno vigente y comprobar que lo que lees es lo que rige hoy. Se parte de la Biblioteca del Congreso Nacional y de Ley Chile, la base oficial de normas, y de cómo se organiza para buscar por tema, número o fecha.\n\nLuego explica lo que a menudo confunde: el texto actualizado frente al texto original, las versiones sucesivas de una misma norma y por qué siempre hay que anotar la fecha de consulta. Se estudian las disposiciones transitorias y la vigencia diferida, esas reglas que dicen desde cuándo y para quién rige un cambio, y que explican por qué una ley publicada no siempre se aplica de inmediato.\n\nDespués se enseña a leer la historia fidedigna del establecimiento de la ley, es decir, los mensajes, informes y debates que ayudan a interpretarla, y se revisan la Oficina Judicial Virtual y las bases de jurisprudencia oficiales. El módulo le sirve a cualquiera que deba afirmar que una norma «está vigente»: aprende a comprobarlo en vez de suponerlo.",
- "por_que_aqui": "Viene después de Investigación jurídica, doctrina y citación, porque aplica sus principios a las fuentes chilenas concretas, y de Introducción al Derecho, de donde toma la idea de vigencia. Es el módulo que traduce el método en gestos prácticos: abrir una base, buscar, comparar versiones y citar con fecha.\n\nCierra el bloque de fundamentos y deja lista la mano para los demás: cuando un módulo posterior hable de una norma, sabrás dónde comprobar su texto actual, su historia y sus modificaciones. Por eso se ubica al final del bloque A, antes de entrar a las ramas del Derecho.",
- "antes_de_empezar": "No hace falta experiencia con bases de datos. Sí conviene tener conexión a internet y la costumbre de abrir la fuente oficial antes de afirmar algo. Ten claro que una página no oficial puede estar desactualizada, y que un resumen no reemplaza el texto.\n\nHabitúate a escribir siempre, junto a una norma, su jurisdicción, su fecha de publicación, su estado de vigencia y la fecha en que la consultaste. Las normas concretas que se mencionen en las clases se verifican en la fuente oficial al desarrollarlas; este módulo no enumera textos, enseña a encontrarlos.",
+ "de_que_trata": "Este módulo enseña a investigar en Derecho: encontrar lo que dicen las fuentes, ordenarlo y presentarlo con honestidad. Parte por distinguir qué es la investigación jurídica y sus tipos: dogmática, que analiza normas y doctrina; empírica, que observa cómo funciona el Derecho en la práctica; y comparada, que contrasta soluciones de distintos países.\n\nLuego recorre las herramientas: cómo buscar doctrina en bibliotecas y bases académicas, cómo usar el derecho comparado como método y no como mero adorno, y cómo construir un marco normativo y doctrinal que sostenga una tesis, una memoria o un informe. Una parte importante se dedica a citar: cómo referenciar normas, sentencias y doctrina de manera que otra persona pueda verificarlas.\n\nEl módulo termina con la ética de la investigación: qué es plagio, cómo atribuir ideas ajenas y por qué la IA nunca puede ser una fuente. Sirve a quien redacta una memoria, un informe de práctica, un artículo o un dictamen, y a quien simplemente quiere dejar de dar vueltas ante la pregunta «¿por dónde empiezo?».",
+ "por_que_aqui": "Requiere lo visto en Introducción al Derecho, Lenguaje jurídico y Lectura jurídica, memoria y estudio. Sin saber qué es una fuente, sin manejar el vocabulario y sin leer con método, investigar se vuelve acumular papeles.\n\nHabilita directamente a Fuentes chilenas, vigencia e historia de la ley, que baja a la práctica concreta de las bases oficiales, y a los módulos de práctica profesional y de materias especiales, donde casi cada trabajo exige un marco fundado y citado. Por eso se coloca al final del tramo metodológico del bloque, después de adquirir lenguaje y lectura.",
+ "antes_de_empezar": "Antes de empezar, define una pregunta que quieras responder, aunque sea sencilla: sin pregunta, la investigación no tiene rumbo. No necesitas acceso a bases de pago; las fuentes oficiales y las bibliotecas universitarias bastan para el módulo.\n\nAdopta desde el comienzo el hábito de registrar, junto a cada dato, de dónde salió y cuándo lo consultaste. Es más fácil hacerlo al instante que reconstruirlo meses después. Recuerda la regla del programa: nada se afirma sin fuente verificable, y lo que no pueda comprobarse se marca como PENDIENTE DE VERIFICAR.",
  "conceptos_clave": [
   {
-   "titulo": "Texto actualizado",
-   "texto": "Es la versión de una norma que incorpora todas sus modificaciones hasta una fecha. Es como la última edición de un manual FICTICIO que ya incluye sus fe de erratas y agregados."
+   "titulo": "Pregunta de investigación",
+   "texto": "Es la duda concreta que guía todo el trabajo. «¿Cómo se regula X?» es más útil que «Quiero estudiar X». Una buena pregunta delimita materia, época y jurisdicción."
   },
   {
-   "titulo": "Fecha de consulta",
-   "texto": "Es el día en que verificaste la norma. Como el Derecho cambia, el mismo texto puede ser distinto mañana; anotar la fecha protege tu afirmación."
+   "titulo": "Marco normativo y doctrinal",
+   "texto": "Es el conjunto ordenado de normas y de literatura especializada sobre el que se apoya un trabajo. Funciona como los cimientos de una casa FICTICIA: si están mal, todo lo que se construya encima se tambalea."
   },
   {
-   "titulo": "Vigencia diferida y normas transitorias",
-   "texto": "Algunas reglas empiezan a regir más tarde o por etapas. Las disposiciones transitorias explican cómo se pasa del régimen antiguo al nuevo. Imagina una nueva norma de un edificio FICTICIO que parte en un año: antes, rige la anterior."
+   "titulo": "Derecho comparado como método",
+   "texto": "Consiste en contrastar soluciones de distintos ordenamientos para entender mejor la propia. Exige comparar funciones, no solo nombres, y no copiar una institución sin ver su contexto."
   },
   {
-   "titulo": "Historia fidedigna",
-   "texto": "Es el conjunto de documentos del proceso legislativo (mensaje, informes, debates) que sirve para entender qué quiso resolver la ley. Es una ayuda para interpretar, no una fuente que obligue."
+   "titulo": "Citación verificable",
+   "texto": "Citar bien es dar los datos suficientes para que otro encuentre la misma fuente: norma con su vigencia, sentencia con tribunal, rol y fecha, doctrina con autor y edición."
   },
   {
-   "titulo": "Bases oficiales de jurisprudencia",
-   "texto": "Son los sistemas del Poder Judicial y de otros organismos donde se consultan resoluciones y causas. Se usan para citar con tribunal, rol y fecha."
+   "titulo": "Atribución y plagio",
+   "texto": "Usar ideas o palabras ajenas sin decirlo es plagio, aunque se parafraseen. Atribuir bien es parte de la honestidad y de la calidad del trabajo."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Fiarse de un resumen o blog",
-   "correccion": "Pueden estar desactualizados o incompletos. Verifica en la base oficial."
+   "error": "Empezar a buscar sin pregunta",
+   "correccion": "Se acumulan datos sin dirección. Formula primero una pregunta acotada."
   },
   {
-   "error": "Citar la norma sin fecha de consulta",
-   "correccion": "Sin fecha no se sabe qué versión se leyó. Siempre se anota."
+   "error": "Citar solo lo que respalda mi tesis",
+   "correccion": "La investigación seria incluye las posturas contrarias y explica por qué se descartan."
   },
   {
-   "error": "Confundir publicación con entrada en vigencia",
-   "correccion": "Una norma puede publicarse un día y regir otro. Revisa las disposiciones transitorias."
+   "error": "Copiar un artículo de Wikipedia como fuente",
+   "correccion": "No es fuente jurídica. Sirve como orientación inicial, pero se verifica en la fuente oficial o académica."
   },
   {
-   "error": "Usar el texto original sin ver modificaciones",
-   "correccion": "El original puede estar derogado o cambiado. Usa el texto actualizado."
+   "error": "Comparar países sin contexto",
+   "correccion": "Una regla extranjera cumple una función dentro de su sistema. Compararla sola engaña."
   },
   {
-   "error": "Creer que la historia de la ley obliga",
-   "correccion": "Es un medio de interpretación; lo que obliga es la norma."
+   "error": "Parafrasear sin citar",
+   "correccion": "Es plagio igualmente. Toda idea ajena se atribuye."
   },
   {
-   "error": "Dar por sabido un número o artículo de memoria",
-   "correccion": "Se verifica en la fuente oficial al desarrollar la clase."
+   "error": "Usar la IA como fuente",
+   "correccion": "La IA nunca es fuente. Si se usó como apoyo, debe declararse y todo dato se verifica en fuente oficial."
   }
  ],
  "al_terminar": [
-  "Buscarás una norma en Ley Chile por tema y por fecha.",
-  "Distinguirás texto original, texto actualizado y versiones de una norma.",
-  "Registrarás una norma con jurisdicción, publicación, vigencia y fecha de consulta.",
-  "Entenderás cómo se aplican las disposiciones transitorias y la vigencia diferida.",
-  "Ubicarás la historia fidedigna de una ley y la usarás para interpretar.",
-  "Consultarás jurisprudencia en bases oficiales y la citarás con tribunal, rol y fecha."
+  "Formularás una pregunta de investigación jurídica acotada.",
+  "Distinguirás la investigación dogmática, empírica y comparada y elegirás la adecuada.",
+  "Buscarás doctrina en fuentes confiables y registrarás cada hallazgo.",
+  "Construirás un marco normativo y doctrinal ordenado.",
+  "Citarás normas, sentencias y doctrina de modo que otro pueda verificarlas.",
+  "Reconocerás el plagio y aplicarás reglas claras de atribución y de uso de la IA."
  ],
- "como_estudiar": "Estudia con la fuente abierta. En cada clase, repite el procedimiento sobre un caso FICTICIO: elige un tema (por ejemplo, una actividad cotidiana), busca qué norma podría aplicarse, verifica su estado y anota la ficha completa. Compara el texto original con el actualizado para ver qué cambió.\n\nHaz un ejercicio especial con vigencia diferida: busca una norma que tenga disposiciones transitorias y explica con tus palabras desde cuándo rige. En el laboratorio verás casos guiados de consulta y en la evaluación de cierre se comprueba que sabes anotar una norma con todos sus datos. Recuerda: nada se afirma sin fuente verificada, y lo dudoso se marca PENDIENTE DE VERIFICAR.",
+ "como_estudiar": "Trabaja con un mini proyecto durante todo el módulo: elige un tema sencillo y FICTICIO (por ejemplo, cómo se regula en abstracto una actividad cotidiana) y avanza por etapas: pregunta, búsqueda, marco, citas y cierre. Al final de cada clase actualiza una ficha de fuentes con autor, título, fecha y fecha de consulta.\n\nUsa el laboratorio para ejercitar la construcción de citas a partir de datos dados y la evaluación de cierre para comprobar que sabes distinguir tipos de investigación y reconocer plagio. Para las normas, parte siempre de la Biblioteca del Congreso; para sentencias, del Poder Judicial; y deja registrado el día en que consultaste.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
-   "descripcion": "Ley Chile: texto actualizado, versiones e historia de la ley.",
+   "descripcion": "Normas oficiales con texto actualizado e historia.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Diario Oficial",
-   "descripcion": "Publicación oficial de las normas, que fija su fecha de publicación.",
-   "url": "https://www.diariooficial.interior.gob.cl"
-  },
-  {
-   "nombre": "Oficina Judicial Virtual",
-   "descripcion": "Consulta de causas y resoluciones del Poder Judicial.",
-   "url": "https://oficinajudicialvirtual.pjud.cl"
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Catálogo y servicios de biblioteca para buscar doctrina; la disponibilidad se verifica en la fuente oficial.",
+   "url": "https://www.bcn.cl"
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Bases oficiales de jurisprudencia y comunicados.",
+   "descripcion": "Jurisprudencia oficial y publicaciones del Poder Judicial.",
    "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Cámara de Diputadas y Diputados",
-   "descripcion": "Tramitación y documentos de los proyectos de ley.",
-   "url": "https://www.camara.cl"
+   "nombre": "Tribunal Constitucional de Chile",
+   "descripcion": "Jurisprudencia constitucional para citar y contrastar.",
+   "url": "https://www.tcchile.cl"
   }
  ]
 }

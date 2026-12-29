@@ -3,9 +3,9 @@
 
 # 🖋️ Notarial y registral
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -61,34 +61,35 @@ El programa **no** te autoriza a ejercer ninguna de estas funciones ni sustituye
 
 ## 🗺️ Tu ruta en el programa
 
-**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 07 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-07.md), [Módulo 08 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-08.md) y [Módulo 77 — Ética y deontología profesional](../curriculum/modulos/modulo-77.md). Hazlos primero; el resto se apoya en ellos.
+**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 78 — Ética y deontología profesional](../curriculum/modulos/modulo-78.md). Hazlos primero; el resto se apoya en ellos.
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 08 — Fuentes chilenas, vigencia e historia de la ley**](../curriculum/modulos/modulo-08.md) (clases 08-01 a 08-13). Es tu método de verificación: vigencia, versiones, derogaciones y fecha de consulta.
-   Clases clave: [08-03 · Texto actualizado, versiones y fecha de consulta](../curriculum/modulos/modulo-08.md), [08-04 · Modificación, derogación expresa y derogación tácita](../curriculum/modulos/modulo-08.md), [08-10 · Verificación de una norma antes de citarla](../curriculum/modulos/modulo-08.md)
-2. 📚 [**Módulo 17 — Personas y bienes**](../curriculum/modulos/modulo-17.md) (clases 17-01 a 17-19). Define quién puede actuar y sobre qué: capacidad, personas jurídicas y bienes.
-   Clases clave: [17-08 · Capacidad de goce y capacidad de ejercicio](../curriculum/modulos/modulo-17.md), [17-10 · Personas jurídicas: concepto, clases y constitución](../curriculum/modulos/modulo-17.md), [17-13 · Bienes corporales e incorporales, muebles e inmuebles](../curriculum/modulos/modulo-17.md)
-3. 📚 [**Módulo 22 — Derechos reales, posesión y propiedad**](../curriculum/modulos/modulo-22.md) (clases 22-01 a 22-20). Es el centro de lo registral: posesión inscrita, tradición y modos de adquirir.
-   Clases clave: [22-04 · La inscripción conservatoria y la posesión inscrita](../curriculum/modulos/modulo-22.md), [22-10 · Tradición](../curriculum/modulos/modulo-22.md), [22-11 · Prescripción adquisitiva](../curriculum/modulos/modulo-22.md)
-4. 📚 [**Módulo 25 — Sucesiones y patrimonio**](../curriculum/modulos/modulo-25.md) (clases 25-01 a 25-19). Aborda herencias, testamentos y posesión efectiva, trabajo diario en el ámbito notarial.
-   Clases clave: [25-05 · Solemnidades de los testamentos](../curriculum/modulos/modulo-25.md), [25-09 · Legítimas, mejoras y cuarta de libre disposición](../curriculum/modulos/modulo-25.md), [25-16 · Posesión efectiva y pago de las deudas hereditarias](../curriculum/modulos/modulo-25.md)
-5. 📚 [**Módulo 29 — Función notarial, registral y fe pública**](../curriculum/modulos/modulo-29.md) (clases 29-01 a 29-18). Es el módulo propio del rol: fe pública, instrumentos, registros y responsabilidad.
-   Clases clave: [29-01 · Fe pública y su fundamento](../curriculum/modulos/modulo-29.md), [29-04 · Escrituras públicas e instrumentos privados autorizados](../curriculum/modulos/modulo-29.md), [29-06 · Conservadores de Bienes Raíces](../curriculum/modulos/modulo-29.md)
-6. 📚 [**Módulo 59 — Urbanismo, construcción e inmobiliario**](../curriculum/modulos/modulo-59.md) (clases 59-01 a 59-17). Ordena el entorno del inmueble: permisos, copropiedad y compraventa.
-   Clases clave: [59-01 · Ley General de Urbanismo y Construcciones y su ordenanza](../curriculum/modulos/modulo-59.md), [59-07 · Promesa de compraventa y compraventa de inmuebles nuevos](../curriculum/modulos/modulo-59.md), [59-09 · Copropiedad inmobiliaria: régimen de condominios y administración](../curriculum/modulos/modulo-59.md)
-7. 📚 [**Módulo 76 — Profesiones jurídicas y auxiliares de la justicia**](../curriculum/modulos/modulo-76.md) (clases 76-01 a 76-25). Ubica a notarios, conservadores y archiveros dentro de las profesiones jurídicas.
-   Clases clave: [76-01 · La abogacía: acceso, título y habilitación](../curriculum/modulos/modulo-76.md), [76-07 · Notarios, conservadores y archiveros judiciales](../curriculum/modulos/modulo-76.md), [76-11 · Abogados internos, asesores y otras carreras jurídicas](../curriculum/modulos/modulo-76.md)
+1. 📚 [**Módulo 09 — Fuentes chilenas, vigencia e historia de la ley**](../curriculum/modulos/modulo-09.md) (clases 09-01 a 09-13). Es tu método de verificación: vigencia, versiones, derogaciones y fecha de consulta.
+   Clases clave: [09-03 · Texto actualizado, versiones y fecha de consulta](../curriculum/modulos/modulo-09.md), [09-04 · Modificación, derogación expresa y derogación tácita](../curriculum/modulos/modulo-09.md), [09-10 · Verificación de una norma antes de citarla](../curriculum/modulos/modulo-09.md)
+2. 📚 [**Módulo 18 — Personas y bienes**](../curriculum/modulos/modulo-18.md) (clases 18-01 a 18-19). Define quién puede actuar y sobre qué: capacidad, personas jurídicas y bienes.
+   Clases clave: [18-08 · Capacidad de goce y capacidad de ejercicio](../curriculum/modulos/modulo-18.md), [18-10 · Personas jurídicas: concepto, clases y constitución](../curriculum/modulos/modulo-18.md), [18-13 · Bienes corporales e incorporales, muebles e inmuebles](../curriculum/modulos/modulo-18.md)
+3. 📚 [**Módulo 23 — Derechos reales, posesión y propiedad**](../curriculum/modulos/modulo-23.md) (clases 23-01 a 23-20). Es el centro de lo registral: posesión inscrita, tradición y modos de adquirir.
+   Clases clave: [23-04 · La inscripción conservatoria y la posesión inscrita](../curriculum/modulos/modulo-23.md), [23-10 · Tradición](../curriculum/modulos/modulo-23.md), [23-11 · Prescripción adquisitiva](../curriculum/modulos/modulo-23.md)
+4. 📚 [**Módulo 26 — Sucesiones y patrimonio**](../curriculum/modulos/modulo-26.md) (clases 26-01 a 26-19). Aborda herencias, testamentos y posesión efectiva, trabajo diario en el ámbito notarial.
+   Clases clave: [26-05 · Solemnidades de los testamentos](../curriculum/modulos/modulo-26.md), [26-09 · Legítimas, mejoras y cuarta de libre disposición](../curriculum/modulos/modulo-26.md), [26-16 · Posesión efectiva y pago de las deudas hereditarias](../curriculum/modulos/modulo-26.md)
+5. 📚 [**Módulo 30 — Función notarial, registral y fe pública**](../curriculum/modulos/modulo-30.md) (clases 30-01 a 30-18). Es el módulo propio del rol: fe pública, instrumentos, registros y responsabilidad.
+   Clases clave: [30-01 · Fe pública y su fundamento](../curriculum/modulos/modulo-30.md), [30-04 · Escrituras públicas e instrumentos privados autorizados](../curriculum/modulos/modulo-30.md), [30-06 · Conservadores de Bienes Raíces](../curriculum/modulos/modulo-30.md)
+6. 📚 [**Módulo 60 — Urbanismo, construcción e inmobiliario**](../curriculum/modulos/modulo-60.md) (clases 60-01 a 60-17). Ordena el entorno del inmueble: permisos, copropiedad y compraventa.
+   Clases clave: [60-01 · Ley General de Urbanismo y Construcciones y su ordenanza](../curriculum/modulos/modulo-60.md), [60-07 · Promesa de compraventa y compraventa de inmuebles nuevos](../curriculum/modulos/modulo-60.md), [60-09 · Copropiedad inmobiliaria: régimen de condominios y administración](../curriculum/modulos/modulo-60.md)
+7. 📚 [**Módulo 77 — Profesiones jurídicas y auxiliares de la justicia**](../curriculum/modulos/modulo-77.md) (clases 77-01 a 77-25). Ubica a notarios, conservadores y archiveros dentro de las profesiones jurídicas.
+   Clases clave: [77-01 · La abogacía: acceso, título y habilitación](../curriculum/modulos/modulo-77.md), [77-07 · Notarios, conservadores y archiveros judiciales](../curriculum/modulos/modulo-77.md), [77-11 · Abogados internos, asesores y otras carreras jurídicas](../curriculum/modulos/modulo-77.md)
 
 ### Ampliación
 
-- [Módulo 18 — Acto jurídico](../curriculum/modulos/modulo-18.md): acto jurídico: forma, validez y vicios de lo que se autoriza.
-- [Módulo 19 — Obligaciones](../curriculum/modulos/modulo-19.md): obligaciones: efectos y extinción de lo que se otorga.
-- [Módulo 20 — Contratos civiles](../curriculum/modulos/modulo-20.md): contratos civiles, base de la mayoría de las escrituras.
-- [Módulo 23 — Derecho de familia](../curriculum/modulos/modulo-23.md): familia: régimen patrimonial y capacidad de los otorgantes.
-- [Módulo 16 — Transparencia, datos personales y gobierno abierto](../curriculum/modulos/modulo-16.md): datos personales y reserva de lo que custodias.
-- [Módulo 78 — Gestión de estudio, clientes y legal operations](../curriculum/modulos/modulo-78.md): gestión de estudio y legal operations para organizar la oficina.
-- [Módulo 73 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-73.md): escritura jurídica para redactar con claridad.
+- [Módulo 19 — Acto jurídico](../curriculum/modulos/modulo-19.md): acto jurídico: forma, validez y vicios de lo que se autoriza.
+- [Módulo 20 — Obligaciones](../curriculum/modulos/modulo-20.md): obligaciones: efectos y extinción de lo que se otorga.
+- [Módulo 21 — Contratos civiles](../curriculum/modulos/modulo-21.md): contratos civiles, base de la mayoría de las escrituras.
+- [Módulo 24 — Derecho de familia](../curriculum/modulos/modulo-24.md): familia: régimen patrimonial y capacidad de los otorgantes.
+- [Módulo 17 — Transparencia, datos personales y gobierno abierto](../curriculum/modulos/modulo-17.md): datos personales y reserva de lo que custodias.
+- [Módulo 79 — Gestión de estudio, clientes y legal operations](../curriculum/modulos/modulo-79.md): gestión de estudio y legal operations para organizar la oficina.
+- [Módulo 74 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-74.md): escritura jurídica para redactar con claridad.
+- [Módulo 03 — Derecho romano](../curriculum/modulos/modulo-03.md) (complementario): origen de la tradición, la posesión, los derechos reales y las formas testamentarias.
 
 ### Práctica
 
@@ -125,9 +126,9 @@ El programa no habilita, no certifica ni autoriza ninguna función de fe públic
 
 ## 🚀 Siguientes pasos
 
-1. Haz la base común: módulos 01, 07, 08 y 77.
-2. Estudia el módulo 29 y dibuja quién hace qué: notario, conservador y archivero.
-3. Lee el módulo 22 y arma la cadena de inscripciones de un inmueble FICTICIO.
+1. Haz la base común: módulos 01, 08, 09 y 78.
+2. Estudia el módulo 30 y dibuja quién hace qué: notario, conservador y archivero.
+3. Lee el módulo 23 y arma la cadena de inscripciones de un inmueble FICTICIO.
 4. Redacta una cláusula con el laboratorio 13 y revísala con el [Revisor de escritos](../agents/revisor-de-escritos.md).
 5. Verifica una norma de punta a punta con el [Auditor de vigencia](../agents/auditor-de-vigencia.md) y [Ficha de norma](../templates/FICHA_NORMA.md).
 6. Entrega el estudio de títulos y contrástalo con la rúbrica.

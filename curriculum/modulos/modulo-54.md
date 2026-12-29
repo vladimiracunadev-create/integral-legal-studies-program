@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 54 · Banca, mercado de valores y fintech
+# Módulo 54 · Contabilidad, finanzas y peritaje económico
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,158 +16,140 @@
 
 ![Módulo 54](../../assets/modulos/modulo-54.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 21 clases (18 de contenido y 3 de cierre) · Clases 54-01–54-21 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 15 clases (12 de contenido y 3 de cierre) · Clases 54-01–54-15 · Jurisdicción principal: Chile
 
 [← Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 55 →](modulo-55.md)
 
 ## 🎯 Objetivo
 
-Comprender la regulación bancaria, bursátil y de servicios financieros tecnológicos en Chile.
+Leer información financiera y emplear herramientas económicas en la práctica jurídica y pericial.
 
 ## 📖 De qué trata
 
-Estudia cómo se financian las personas y las empresas y cómo se regula el sistema financiero: bancos, créditos, tarjetas, títulos de crédito, mercado de valores, fondos, información privilegiada, prevención del lavado de activos y tecnología financiera.
+Entrega el lenguaje numérico que un abogado necesita: contabilidad, estados financieros, indicadores, valor del dinero en el tiempo, valoración de empresas y peritajes económicos. Se enseña desde cero, con ejemplos ficticios.
 
-El módulo explica cómo se financian las personas y las empresas, y cómo se vigila ese financiamiento. Parte con el sistema financiero chileno y sus reguladores, y con la supervisión de la banca. Sigue con los contratos de crédito, las tarjetas, el factoring, los créditos de consumo, la cuenta corriente, los cheques, los medios de pago y los títulos de crédito: letra de cambio, pagaré y factura. Se suman las garantías bancarias y el financiamiento estructurado.
+Este módulo enseña el idioma de los números, pensado para quienes vienen del Derecho. La primera parte presenta la contabilidad desde cero: qué principios la rigen, cómo se lee un balance general, qué muestra un estado de resultados, qué cuenta el flujo de efectivo y cómo se compone el patrimonio. Sigue el análisis de estados financieros con indicadores, y la auditoría externa y el control interno, que son las formas de comprobar que esos estados dicen la verdad.
 
-La segunda parte entra al mercado de valores: oferta pública, emisores, intermediarios, bolsas, fondos de inversión y administración de fondos, y los mecanismos de emisión de acciones, bonos y securitización. Se estudia también la información privilegiada, la manipulación de mercado, los hechos esenciales y las facultades sancionatorias de la Comisión para el Mercado Financiero.
+La segunda parte trae las herramientas de la economía financiera: valor del dinero en el tiempo, valoración de empresas y activos, costo de capital y estructura de financiamiento. Son ideas que se usan a diario en negociaciones, en litigios y en operaciones de compra y venta.
 
-La tercera parte trata de tecnología y riesgos: prevención de lavado de activos y financiamiento del terrorismo, servicios financieros tecnológicos, criptoactivos con una mirada comparada, y protección de datos en finanzas abiertas.
+La tercera parte lleva todo a la práctica pericial: cálculo de daños y lucro cesante, peritaje contable y económico, contenido y valoración de un informe pericial y detección de fraudes mediante análisis forense financiero.
 
-Se usan casos FICTICIOS, como un crédito a una pyme o una oferta de bonos, para que cada pieza se vea funcionar.
+Todo se enseña con ejemplos FICTICIOS pequeños: una panadería, una consultora, un taller. La meta no es calcular como un contador, sino entender qué dice un informe, qué preguntas hacerle a un perito y cómo detectar un supuesto débil.
 
 ![Recorrido de las clases del módulo 54](../../assets/modulos/modulo-54-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-El módulo requiere Obligaciones, Contratos civiles, Sociedades y gobierno corporativo y Derecho tributario, porque cada operación financiera combina un contrato, una sociedad que lo celebra y un efecto tributario. Por eso se estudia con varias bases ya firmes.
+El módulo tiene un solo prerrequisito, Sociedades y gobierno corporativo, porque los estados financieros son los documentos de una sociedad y su lectura exige saber qué es el capital, una utilidad o un dividendo. Es el puente entre el Derecho de empresa y los módulos que usan números.
 
-Se relaciona con Contabilidad, finanzas y peritaje económico, que da el lenguaje de los números; con Delitos económicos y compliance, por información privilegiada, lavado de activos y fraude; con Insolvencia, por el incumplimiento del crédito; con Libre competencia y protección del consumidor, por los créditos al consumo; y con Seguros, otro sector regulado de la economía. También mira hacia Transparencia, datos personales y gobierno abierto, por las finanzas abiertas.
+Se conecta con Derecho tributario, que parte de la renta y los ingresos; con Litigación tributaria y aduanera, donde la prueba es muchas veces contable; con Banca, mercado de valores y fintech, por el análisis de riesgo; con Insolvencia, reorganización y cobranza, por la lectura de la situación del deudor; y con Delitos económicos, por el fraude. También sirve al módulo de Estadística, probabilidad y razonamiento cuantitativo en la prueba y al de Teoría y estrategia de la prueba.
 
-Dentro del bloque da el panorama del dinero que se presta, se invierte y se transfiere, antes de entrar a Seguros, donde el objeto del contrato es el riesgo.
+Dentro de su bloque aporta la base numérica que luego usan Banca, Seguros y Libre competencia, cuando se discuten riesgos, primas y precios.
 
 ## 🧰 Antes de empezar
 
-Conviene conocer el contrato de mutuo y el pagaré en términos básicos. No hace falta saber de inversiones. Un buen hábito es ubicar siempre a tres actores: quien presta o invierte, quien recibe y quien regula.
+No se necesita saber matemática avanzada: bastan las cuatro operaciones y porcentajes. Se recomienda tener una calculadora a mano. Si los números te intimidan, avanza lento y repite cada ejemplo FICTICIO cambiando una cifra.
 
-Las normas financieras cambian con frecuencia y cada reguladora publica sus criterios. Por eso, cada vez que una clase use una regla concreta, se verifica en el sitio de la Comisión para el Mercado Financiero y en la norma vigente. No se da asesoría de inversión: el módulo explica el marco jurídico, no recomienda productos.
+Un hábito que rinde: ante cualquier cifra, pregunta qué mide, de qué período es y quién la preparó. Las normas contables y de auditoría se consultan en las fuentes oficiales; el módulo explica su lógica, no entrega fórmulas para cualquier caso. Una IA puede equivocarse al calcular: siempre se recalcula.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-54-01"></a>
-- **54-01 · Sistema financiero chileno y sus reguladores** — Presenta los actores del sistema financiero, como bancos, aseguradoras y bolsas, y qué autoridad supervisa a cada uno.  
+- **54-01 · Principios contables y normas de información financiera** — Explica qué son las normas contables y por qué las empresas las usan para presentar su información de forma comparable.  
   <sub>[← 53-15](modulo-53.md#clase-53-15) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-02 →](#clase-54-02)</sub>
 <a id="clase-54-02"></a>
-- **54-02 · Ley General de Bancos y supervisión bancaria** — Explica cómo se supervisa a los bancos y qué cubre la normativa general bancaria; el texto vigente se consulta en la fuente oficial.  
+- **54-02 · Balance general y estado de resultados** — Enseña a leer los dos informes principales de una empresa: el balance, que muestra lo que tiene y debe, y el estado de resultados, que muestra lo que ganó o perdió.  
   <sub>[← 54-01](#clase-54-01) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-03 →](#clase-54-03)</sub>
 <a id="clase-54-03"></a>
-- **54-03 · Operaciones de crédito de dinero y contratos bancarios** — Describe contratos como el crédito de dinero y las reglas sobre intereses, plazos y cobro.  
+- **54-03 · Flujo de efectivo y patrimonio** — Explica cómo entra y sale el dinero de la empresa y qué representa el patrimonio en sus estados financieros.  
   <sub>[← 54-02](#clase-54-02) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-04 →](#clase-54-04)</sub>
 <a id="clase-54-04"></a>
-- **54-04 · Tarjetas de crédito, factoring y créditos al consumo** — Explica tres formas de crédito muy usadas, la tarjeta, el factoring y el crédito de consumo, y los riesgos que presenta cada una para quien las usa.  
+- **54-04 · Análisis de estados financieros e indicadores** — Presenta indicadores simples y cómo se interpretan sin sacar conclusiones apresuradas de una sola cifra.  
   <sub>[← 54-03](#clase-54-03) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-05 →](#clase-54-05)</sub>
 <a id="clase-54-05"></a>
-- **54-05 · Cuenta corriente, cheques y medios de pago** — Describe cómo se usan la cuenta corriente y el cheque y cómo funcionan los medios de pago más modernos.  
+- **54-05 · Auditoría externa y control interno** — Describe cómo una persona independiente revisa la información financiera y para qué sirve el control interno de la empresa.  
   <sub>[← 54-04](#clase-54-04) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-06 →](#clase-54-06)</sub>
 <a id="clase-54-06"></a>
-- **54-06 · Títulos de crédito: letra de cambio, pagaré y factura** — Explica qué es la letra de cambio, el pagaré y la factura como títulos de crédito, y qué requisitos deben cumplir para servir al cobro de una deuda.  
+- **54-06 · Valor del dinero en el tiempo** — Explica por qué una suma recibida hoy vale distinto que la misma suma recibida más adelante, con un ejemplo numérico ficticio.  
   <sub>[← 54-05](#clase-54-05) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-07 →](#clase-54-07)</sub>
 <a id="clase-54-07"></a>
-- **54-07 · Garantías bancarias y financiamiento estructurado** — Presenta las garantías que otorgan los bancos y los financiamientos en que participan varios acreedores a la vez.  
+- **54-07 · Valoración de empresas y de activos** — Presenta métodos para fijar el valor de una empresa o de un bien y qué supuestos hay detrás de cada uno.  
   <sub>[← 54-06](#clase-54-06) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-08 →](#clase-54-08)</sub>
 <a id="clase-54-08"></a>
-- **54-08 · Mercado de valores: oferta pública y emisores** — Explica qué significa ofrecer valores al público y qué obligaciones de información tienen quienes los emiten.  
+- **54-08 · Costo de capital y estructura de financiamiento** — Explica cuánto cuesta financiarse y cómo se combinan deuda y capital propio al decidir cómo pagar un proyecto.  
   <sub>[← 54-07](#clase-54-07) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-09 →](#clase-54-09)</sub>
 <a id="clase-54-09"></a>
-- **54-09 · Intermediarios de valores y bolsas** — Describe el rol de corredores, agentes y bolsas en la compra y venta de valores y cómo se supervisa su actividad.  
+- **54-09 · Cálculo de daños y lucro cesante** — Enseña cómo se calculan los daños y las ganancias dejadas de percibir en un juicio y qué datos se necesitan para hacerlo.  
   <sub>[← 54-08](#clase-54-08) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-10 →](#clase-54-10)</sub>
 <a id="clase-54-10"></a>
-- **54-10 · Fondos de inversión y administración de fondos** — Presenta cómo funcionan los fondos de inversión y quiénes los administran en nombre de los aportantes.  
+- **54-10 · Peritaje contable y económico en juicio** — Describe el rol de la persona perita en juicio y cómo se presenta su trabajo ante el tribunal.  
   <sub>[← 54-09](#clase-54-09) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-11 →](#clase-54-11)</sub>
 <a id="clase-54-11"></a>
-- **54-11 · Mercado de capitales: emisión de acciones, bonos y securitización** — Explica cómo una empresa obtiene recursos emitiendo acciones o bonos y qué es titulizar un conjunto de derechos de cobro.  
+- **54-11 · Informe pericial: contenido y valoración probatoria** — Explica qué debe contener un informe pericial y cómo lo valora un tribunal frente a las demás pruebas.  
   <sub>[← 54-10](#clase-54-10) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-12 →](#clase-54-12)</sub>
 <a id="clase-54-12"></a>
-- **54-12 · Información privilegiada y manipulación de mercado** — Define qué es información privilegiada y cuándo resulta ilícito usarla o manipular precios en el mercado.  
+- **54-12 · Detección de fraudes y análisis forense financiero** — Presenta señales de alerta de fraude financiero y métodos para analizarlas con cuidado, sin acusar sin pruebas.  
   <sub>[← 54-11](#clase-54-11) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-13 →](#clase-54-13)</sub>
 <a id="clase-54-13"></a>
-- **54-13 · Comisión para el Mercado Financiero: facultades sancionatorias** — Describe las facultades con que el organismo supervisor investiga y sanciona infracciones en el mercado financiero.  
+- **54-13 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 54-12](#clase-54-12) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-14 →](#clase-54-14)</sub>
 <a id="clase-54-14"></a>
-- **54-14 · Prevención de lavado de activos y financiamiento del terrorismo** — Explica cómo el sistema detecta operaciones sospechosas, a quién deben reportarlas los sujetos obligados y qué papel cumple la unidad de análisis financiero.  
+- **54-14 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 54-13](#clase-54-13) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-15 →](#clase-54-15)</sub>
 <a id="clase-54-15"></a>
-- **54-15 · Ley Fintec y servicios financieros tecnológicos** — Presenta el marco que regula los servicios financieros que usan tecnología, como las plataformas de financiamiento; su estado actual se consulta en la fuente oficial.  
-  <sub>[← 54-14](#clase-54-14) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-16 →](#clase-54-16)</sub>
-<a id="clase-54-16"></a>
-- **54-16 · Criptoactivos y regulación comparada** — Compara cómo distintos países regulan los activos digitales, sin afirmar un régimen único.  
-  <sub>[← 54-15](#clase-54-15) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-17 →](#clase-54-17)</sub>
-<a id="clase-54-17"></a>
-- **54-17 · Protección de datos y finanzas abiertas** — Explica cómo se comparten datos financieros con el consentimiento de la persona y qué resguardos se requieren.  
-  <sub>[← 54-16](#clase-54-16) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-18 →](#clase-54-18)</sub>
-<a id="clase-54-18"></a>
-- **54-18 · Hechos esenciales y deber de revelación en el mercado de valores: reserva y omisión de información** — Enseña qué hechos debe informar una empresa que cotiza en bolsa y en qué casos puede reservar temporalmente una información.  
-  <sub>[← 54-17](#clase-54-17) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-19 →](#clase-54-19)</sub>
-<a id="clase-54-19"></a>
-- **54-19 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 54-18](#clase-54-18) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-20 →](#clase-54-20)</sub>
-<a id="clase-54-20"></a>
-- **54-20 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 54-19](#clase-54-19) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-21 →](#clase-54-21)</sub>
-<a id="clase-54-21"></a>
-- **54-21 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 54-20](#clase-54-20) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [55-01 →](modulo-55.md#clase-55-01)</sub>
+- **54-15 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 54-14](#clase-54-14) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [55-01 →](modulo-55.md#clase-55-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Regulador y supervisado
+### Balance y estado de resultados
 
-Cada actor financiero tiene un supervisor que fija reglas, vigila y sanciona. Entender quién regula a quién ayuda a saber ante quién reclamar.
+El balance es una foto de lo que la empresa tiene y debe en un día; el estado de resultados es una película de lo que ganó o perdió en un período. Juntos muestran si una empresa FICTICIA es sólida y si es rentable.
 
-### Título de crédito
+### Flujo de efectivo
 
-Es un documento que incorpora un derecho de cobro y circula con reglas propias. Un pagaré FICTICIO puede cobrarse por la vía ejecutiva si cumple sus requisitos.
+Una empresa puede tener utilidades y no tener dinero para pagar. El flujo de efectivo muestra la caja real, y por eso es clave para ver si podrá cumplir sus obligaciones.
 
-### Oferta pública y revelación
+### Valor del dinero en el tiempo
 
-Quien ofrece valores al público debe entregar información veraz y completa. La regla busca que quien invierte decida con conocimiento, y no por rumor.
+Un peso hoy vale más que uno mañana, porque puede invertirse. Este principio sirve para valorar empresas, calcular indemnizaciones y comparar ofertas con pagos en cuotas.
 
-### Información privilegiada
+### Lucro cesante y daño emergente
 
-Es información relevante y no pública que otorga ventaja. Usarla para operar es una infracción, y los hechos esenciales buscan que la información se conozca de modo parejo.
+El daño emergente es lo que se perdió; el lucro cesante es lo que se dejó de ganar. Calcular el segundo exige un supuesto razonable y evidencia, no solo una cifra.
 
-### Servicios financieros tecnológicos
+### Informe pericial
 
-La tecnología permite nuevos intermediarios, como plataformas de pagos o de financiamiento. Se regulan para proteger a usuarios y la estabilidad del sistema, y se comparan con regulaciones de otros países.
+Un buen informe explica método, supuestos, datos y límites. Debe poder ser examinado y discutido. Un informe FICTICIO que oculta sus supuestos es fácil de cuestionar.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que todo producto financiero está regulado igual. | Cada actor y producto tiene regulación propia o no la tiene; se verifica caso a caso. |
-| Pensar que un cheque garantiza el pago. | Puede rebotar; sus requisitos y consecuencias se regulan. |
-| Confundir factoring con crédito común. | Implica ceder una factura o documento a cambio de dinero; su estructura es distinta. |
-| Asumir que la manipulación de mercado solo se da en grandes operaciones. | Se evalúa por la conducta y su efecto, no solo por el tamaño. |
-| Pensar que criptoactivos están fuera del Derecho. | Hay regulación parcial y debates comparados; se estudia caso a caso. |
-| Entender el módulo como consejo de inversión. | Es una explicación jurídica, no una recomendación personal. |
+| Creer que utilidad significa dinero disponible. | La utilidad es contable; el dinero disponible se ve en el flujo de efectivo. |
+| Usar un indicador aislado para concluir. | Los indicadores se leen en conjunto y comparados en el tiempo o con otras empresas. |
+| Pensar que auditoría garantiza que no hay fraude. | Reduce el riesgo, pero no lo elimina. |
+| Calcular daños sin explicar supuestos. | El tribunal valora el razonamiento, no solo el resultado. |
+| Confiar ciegamente en números de una IA. | Siempre se recalculan con datos verificables. |
+| Olvidar la tasa de descuento al valorar. | Cambiarla altera mucho el resultado; debe justificarse. |
 
 ## ✅ Al terminar podrás
 
-- Podrás identificar los reguladores del sistema financiero y sus funciones.
-- Podrás explicar los contratos bancarios y de crédito más comunes con ejemplos FICTICIOS.
-- Podrás distinguir letra de cambio, pagaré, factura y cheque.
-- Podrás describir cómo funciona una oferta pública de valores y quiénes intervienen.
-- Podrás explicar la información privilegiada, la manipulación de mercado y los hechos esenciales.
-- Podrás reconocer las obligaciones de prevención de lavado de activos.
-- Podrás comparar enfoques regulatorios sobre servicios financieros tecnológicos y criptoactivos.
+- Podrás leer un balance y un estado de resultados FICTICIOS y explicar qué muestran.
+- Podrás interpretar el flujo de efectivo y el patrimonio.
+- Podrás calcular y comentar indicadores financieros básicos.
+- Podrás explicar el rol de la auditoría externa y del control interno.
+- Podrás aplicar el valor del dinero en el tiempo a un caso simple.
+- Podrás cuestionar un cálculo de daños y lucro cesante con preguntas precisas.
+- Podrás detectar señales de alerta de fraude financiero en un caso FICTICIO.
 
 ## 📚 Cómo estudiar el módulo
 
-Recorre el módulo en tres tandas: banca y créditos, mercado de valores y riesgos y tecnología. Para cada producto, haz una ficha con partes, documento, regulador y riesgo. Con un caso FICTICIO de pyme que pide un crédito y emite bonos, sigue el recorrido jurídico completo.
+Estudia en el orden del módulo y resuelve a mano un ejemplo después de cada clase: arma un balance de una empresa FICTICIA, calcula dos indicadores y compáralos entre dos años. Para valoración y daños, repite los cálculos cambiando un supuesto y mira cómo varía el resultado.
 
-En el laboratorio adversarial te darán el relato FICTICIO de una pyme que pide un crédito y emite bonos, con un producto mal clasificado, por ejemplo un factoring tratado como préstamo, y una regla que ya no rige: márcalos y justifícalo con la fuente oficial. Luego resuelve la evaluación aplicada y la integración, y desconfía de las explicaciones de IA sobre criptoactivos y servicios fintech, que cambian rápido y nunca son fuente.
+En el laboratorio adversarial recibirás un informe pericial FICTICIO con un supuesto escondido y una suma mal hecha: tu tarea es encontrar ambas fallas y redactar las preguntas que le harías al perito. Antes de resolver la evaluación aplicada y la integración, recalcula cada cifra con calculadora, porque una IA puede equivocarse al sumar o al descontar y nunca es fuente.
 
 ## 🏛️ Fuentes del módulo
 
@@ -175,12 +157,10 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas bancarias, de valores y de servicios financieros, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta. |
-| [Comisión para el Mercado Financiero](https://www.cmfchile.cl) | Regulación y supervisión bancaria, de valores y de seguros. |
-| [Unidad de Análisis Financiero](https://www.uaf.cl) | Prevención del lavado de activos y del financiamiento del terrorismo, distinta de la Comisión para el Mercado Financiero. |
-| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Derechos del consumidor financiero. |
-| [Servicio de Impuestos Internos](https://www.sii.cl) | Efectos tributarios de operaciones financieras. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones sobre cobro de créditos, cheques y pagarés, que se citan con tribunal, rol y fecha. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas sobre contabilidad, auditoría y prueba pericial, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta. |
+| [Comisión para el Mercado Financiero](https://www.cmfchile.cl) | Información financiera que entregan las sociedades supervisadas y normas de información al mercado. |
+| [Servicio de Impuestos Internos](https://www.sii.cl) | Registros y documentos contables con efectos tributarios. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones donde los tribunales examinan peritajes e informes contables, que se citan con tribunal, rol y fecha. |
 
 ## 🔗 Dónde encaja
 
@@ -188,10 +168,7 @@ Este módulo pertenece al [bloque E](../bloques/E/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 19 · Obligaciones](modulo-19.md)
-- [Módulo 20 · Contratos civiles](modulo-20.md)
-- [Módulo 47 · Sociedades y gobierno corporativo](modulo-47.md)
-- [Módulo 51 · Derecho tributario](modulo-51.md)
+- [Módulo 48 · Sociedades y gobierno corporativo](modulo-48.md)
 
 ## 📚 Clases
 
@@ -199,83 +176,73 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 54-01 | Sistema financiero chileno y sus reguladores | contenido | planificada |
-| 54-02 | Ley General de Bancos y supervisión bancaria | contenido | planificada |
-| 54-03 | Operaciones de crédito de dinero y contratos bancarios | contenido | planificada |
-| 54-04 | Tarjetas de crédito, factoring y créditos al consumo | contenido | planificada |
-| 54-05 | Cuenta corriente, cheques y medios de pago | contenido | planificada |
-| 54-06 | Títulos de crédito: letra de cambio, pagaré y factura | contenido | planificada |
-| 54-07 | Garantías bancarias y financiamiento estructurado | contenido | planificada |
-| 54-08 | Mercado de valores: oferta pública y emisores | contenido | planificada |
-| 54-09 | Intermediarios de valores y bolsas | contenido | planificada |
-| 54-10 | Fondos de inversión y administración de fondos | contenido | planificada |
-| 54-11 | Mercado de capitales: emisión de acciones, bonos y securitización | contenido | planificada |
-| 54-12 | Información privilegiada y manipulación de mercado | contenido | planificada |
-| 54-13 | Comisión para el Mercado Financiero: facultades sancionatorias | contenido | planificada |
-| 54-14 | Prevención de lavado de activos y financiamiento del terrorismo | contenido | planificada |
-| 54-15 | Ley Fintec y servicios financieros tecnológicos | contenido | planificada |
-| 54-16 | Criptoactivos y regulación comparada | contenido | planificada |
-| 54-17 | Protección de datos y finanzas abiertas | contenido | planificada |
-| 54-18 | Hechos esenciales y deber de revelación en el mercado de valores: reserva y omisión de información | contenido | planificada |
-| 54-19 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 54-20 | Evaluación aplicada | cierre | planificada |
-| 54-21 | Integración y control de vigencia | cierre | planificada |
+| 54-01 | Principios contables y normas de información financiera | contenido | planificada |
+| 54-02 | Balance general y estado de resultados | contenido | planificada |
+| 54-03 | Flujo de efectivo y patrimonio | contenido | planificada |
+| 54-04 | Análisis de estados financieros e indicadores | contenido | planificada |
+| 54-05 | Auditoría externa y control interno | contenido | planificada |
+| 54-06 | Valor del dinero en el tiempo | contenido | planificada |
+| 54-07 | Valoración de empresas y de activos | contenido | planificada |
+| 54-08 | Costo de capital y estructura de financiamiento | contenido | planificada |
+| 54-09 | Cálculo de daños y lucro cesante | contenido | planificada |
+| 54-10 | Peritaje contable y económico en juicio | contenido | planificada |
+| 54-11 | Informe pericial: contenido y valoración probatoria | contenido | planificada |
+| 54-12 | Detección de fraudes y análisis forense financiero | contenido | planificada |
+| 54-13 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 54-14 | Evaluación aplicada | cierre | planificada |
+| 54-15 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-38 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
+32 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
 
+- **[activo](../../docs/glosarios/letra-a.md):** Todo lo que una empresa posee y tiene valor, como dinero, bienes y derechos.
 - **[amortización](../../docs/glosarios/letra-a.md):** Reducción gradual de una deuda con pagos, o reparto del costo de un bien intangible en el tiempo.
-- **[aval](../../docs/glosarios/letra-a.md):** Garantía personal que una persona da para responder del pago de un pagaré o letra.
-- **[boleta de garantía](../../docs/glosarios/letra-b.md):** Documento bancario que asegura que se cumplirá un contrato o una oferta.
-- **[bolsa de valores](../../docs/glosarios/letra-b.md):** Mercado organizado donde se compran y venden acciones y otros valores.
-- **[bono](../../docs/glosarios/letra-b.md):** Documento por el cual una empresa o el Estado se compromete a devolver un dinero con intereses.
-- **[cesión de créditos](../../docs/glosarios/letra-c.md):** Traspaso de un derecho de cobro de una persona a otra.
-- **[cheque](../../docs/glosarios/letra-c.md):** Orden escrita para que el banco pague una suma de dinero de la cuenta de quien lo firma.
-- **[clonación de tarjeta](../../docs/glosarios/letra-c.md):** Copiar los datos de una tarjeta para usarla sin que su dueño lo sepa.
-- **[Comisión para el Mercado Financiero](../../docs/glosarios/letra-c.md):** Organismo del Estado que supervisa bancos, bolsa y seguros.
-- **[corredor de bolsa](../../docs/glosarios/letra-c.md):** Profesional o empresa que compra y vende valores por encargo de otros.
-- **[costo total del crédito](../../docs/glosarios/letra-c.md):** Valor total que cuesta un préstamo, sumando intereses y otros cargos.
-- **[crédito de consumo](../../docs/glosarios/letra-c.md):** Préstamo que una persona pide para gastos personales, no para su negocio.
-- **[criptoactivo](../../docs/glosarios/letra-c.md):** Activo digital que se transfiere en redes electrónicas, como las criptomonedas.
-- **[cuenta corriente](../../docs/glosarios/letra-c.md):** Cuenta bancaria desde la que se puede girar dinero con cheques y otros medios.
-- **[depósito a plazo](../../docs/glosarios/letra-d.md):** Dinero que se deja en el banco por un tiempo fijo a cambio de intereses.
-- **[encaje bancario](../../docs/glosarios/letra-e.md):** Parte del dinero de los clientes que el banco debe mantener guardado como reserva.
-- **[endoso](../../docs/glosarios/letra-e.md):** Firma al reverso de un título para pasarlo a otra persona.
-- **[factoring](../../docs/glosarios/letra-f.md):** Venta de facturas por cobrar a una empresa financiera para obtener dinero antes.
-- **[factura](../../docs/glosarios/letra-f.md):** Documento que un vendedor entrega para registrar una venta, con datos del comprador y los impuestos.
-- **[finanzas abiertas](../../docs/glosarios/letra-f.md):** Sistema donde los clientes pueden compartir sus datos financieros con otras empresas con su permiso.
-- **[fondo mutuo](../../docs/glosarios/letra-f.md):** Dinero de muchas personas juntado y administrado por una empresa para invertirlo.
-- **[garantía bancaria](../../docs/glosarios/letra-g.md):** Compromiso del banco de pagar si su cliente no cumple una obligación.
-- **[información privilegiada](../../docs/glosarios/letra-i.md):** Datos importantes y no públicos que dan ventaja al comprar o vender valores.
+- **[análisis forense financiero](../../docs/glosarios/letra-a.md):** Rastreo de movimientos de dinero para descubrir fraudes o pérdidas, usable como prueba.
+- **[apalancamiento financiero](../../docs/glosarios/letra-a.md):** Uso de deuda para financiar un negocio y aumentar lo que podría ganar, a costa de más riesgo.
+- **[auditoría externa](../../docs/glosarios/letra-a.md):** Revisión independiente de las cuentas de una empresa.
+- **[auditoría interna](../../docs/glosarios/letra-a.md):** Revisión que una empresa hace de sus propios procesos para detectar fallas.
+- **[balance general](../../docs/glosarios/letra-b.md):** Foto de lo que tiene y lo que debe una empresa en un momento dado.
+- **[contabilidad tributaria](../../docs/glosarios/letra-c.md):** Registros de la empresa que sirven para calcular y justificar los impuestos que paga.
+- **[control interno](../../docs/glosarios/letra-c.md):** Procedimientos de una empresa para evitar errores y fraudes y cuidar sus recursos.
+- **[costo de capital](../../docs/glosarios/letra-c.md):** Lo que le cuesta a una empresa financiarse con deuda o con aportes de sus dueños.
+- **[depreciación](../../docs/glosarios/letra-d.md):** Pérdida de valor de un bien físico por el uso o el paso del tiempo.
+- **[estado de resultados](../../docs/glosarios/letra-e.md):** Documento que muestra cuánto ganó o perdió una empresa en un período.
+- **[estados financieros](../../docs/glosarios/letra-e.md):** Informes que muestran la situación y los resultados de una empresa.
+- **[flujo de caja descontado](../../docs/glosarios/letra-f.md):** Método para valorar un negocio sumando el valor actual de lo que se espera que genere.
+- **[flujo de efectivo](../../docs/glosarios/letra-f.md):** Registro de cuánto dinero entró y salió de una empresa en un período.
+- **[fraude contable](../../docs/glosarios/letra-f.md):** Falsear los registros de una empresa para engañar sobre su situación real.
+- **[indicador financiero](../../docs/glosarios/letra-i.md):** Cifra calculada con los estados financieros para entender cómo anda una empresa.
 - **[interés compuesto](../../docs/glosarios/letra-i.md):** Interés que se calcula sobre el capital más los intereses ya acumulados.
-- **[interés convencional](../../docs/glosarios/letra-i.md):** Interés acordado libremente entre quien presta y quien recibe el préstamo, dentro de lo que la ley permite.
-- **[interés máximo convencional](../../docs/glosarios/letra-i.md):** Tope que la ley fija a los intereses que se pueden cobrar.
-- **[letra de cambio](../../docs/glosarios/letra-l.md):** Documento en que alguien ordena a otro pagar una suma a un tercero en una fecha.
-- **[levantamiento de la reserva bancaria](../../docs/glosarios/letra-l.md):** Autorización de la autoridad competente, por ejemplo un juez, para que un banco entregue datos protegidos de cuentas en una investigación.
-- **[oferta pública de valores](../../docs/glosarios/letra-o.md):** Invitar al público en general a comprar acciones, bonos u otros valores.
-- **[pagaré](../../docs/glosarios/letra-p.md):** Documento en que una persona promete pagar una suma a otra en una fecha.
-- **[protesto de cheque](../../docs/glosarios/letra-p.md):** Constancia de que un cheque no fue pagado por el banco.
-- **[reserva bancaria](../../docs/glosarios/letra-r.md):** Norma que protege los datos de las cuentas y operaciones de una persona frente a terceros.
-- **[securitización](../../docs/glosarios/letra-s.md):** Convertir deudas por cobrar en títulos que se pueden vender a inversionistas.
+- **[liquidez](../../docs/glosarios/letra-l.md):** Facilidad con que una empresa puede pagar sus deudas de corto plazo.
+- **[lucro cesante](../../docs/glosarios/letra-l.md):** La ganancia que alguien dejó de recibir por culpa de un daño.
+- **[normas internacionales de información financiera](../../docs/glosarios/letra-n.md):** Reglas contables comunes que usan muchos países para que los estados financieros sean comparables.
+- **[opinión de auditoría](../../docs/glosarios/letra-o.md):** Conclusión final del auditor sobre si los estados financieros son confiables.
+- **[pasivo](../../docs/glosarios/letra-p.md):** Todas las deudas y obligaciones que una empresa debe pagar.
+- **[patrimonio contable](../../docs/glosarios/letra-p.md):** Lo que realmente le queda a los dueños de la empresa después de pagar todas sus deudas.
+- **[peritaje contable](../../docs/glosarios/letra-p.md):** Informe de un experto en contabilidad que ayuda al juez a entender cuentas y cifras.
+- **[provisión](../../docs/glosarios/letra-p.md):** Dinero que la empresa aparta en sus cuentas por una deuda probable pero aún incierta.
+- **[rastreo de fondos](../../docs/glosarios/letra-r.md):** Seguimiento del camino que sigue el dinero entre cuentas para saber de dónde viene y a dónde fue.
 - **[solvencia](../../docs/glosarios/letra-s.md):** Capacidad de una empresa para pagar todas sus deudas a largo plazo.
-- **[sujeto obligado](../../docs/glosarios/letra-s.md):** Persona o empresa a la que la ley le exige informar y controlar sus operaciones para prevenir delitos financieros.
-- **[tarjeta de crédito](../../docs/glosarios/letra-t.md):** Tarjeta que permite comprar hoy y pagar después, con un límite de crédito.
-- **[usura](../../docs/glosarios/letra-u.md):** Cobrar intereses que superan lo que la ley permite.
-- **[valores](../../docs/glosarios/letra-v.md):** Documentos o derechos negociables, como acciones y bonos, que representan inversión.
+- **[tasa de descuento](../../docs/glosarios/letra-t.md):** Porcentaje usado para calcular cuánto vale hoy un dinero que se recibirá en el futuro.
+- **[utilidad](../../docs/glosarios/letra-u.md):** Ganancia que queda a una empresa después de restar todos sus costos y gastos.
+- **[valor actual](../../docs/glosarios/letra-v.md):** Lo que vale hoy una suma de dinero que se recibirá más adelante.
+- **[valor del dinero en el tiempo](../../docs/glosarios/letra-v.md):** Una suma hoy vale más que la misma suma en el futuro.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 54-19. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 54-20, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 54-13. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 54-14, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Corporativo y M&A](../../rutas/corporativo.md)
 - [Compliance y derecho penal económico](../../rutas/compliance.md)
-- [Financiero y fintech](../../rutas/financiero.md)
-- [Abogado de superintendencias y reguladores](../../rutas/regulador-sectorial.md)
+- [Tributario](../../rutas/tributario.md)
+- [Perito judicial](../../rutas/perito.md)
+- [Abogado interno de empresa](../../rutas/abogado-in-house.md)
+- [Liquidador, veedor y asesor concursal](../../rutas/liquidador-concursal.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

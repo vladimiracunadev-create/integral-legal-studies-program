@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 86 · Género, no discriminación y violencia contra las mujeres
+# Módulo 86 · Pueblos indígenas y derecho
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,146 +16,143 @@
 
 ![Módulo 86](../../assets/modulos/modulo-86.svg)
 
-**Bloque I · Materias especiales y transversales** · 17 clases (14 de contenido y 3 de cierre) · Clases 86-01–86-17 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 16 clases (13 de contenido y 3 de cierre) · Clases 86-01–86-16 · Jurisdicción principal: Chile
 
 [← Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 87 →](modulo-87.md)
 
 ## 🎯 Objetivo
 
-aplicar la igualdad, la no discriminación y el enfoque de género al análisis jurídico y a la solución de casos.
+analizar el estatuto jurídico de los pueblos indígenas en Chile y los estándares internacionales aplicables.
 
 ## 📖 De qué trata
 
-Este módulo trata de la igualdad y la no discriminación, con énfasis en la violencia contra las mujeres. Parte de las ideas de igualdad y categorías sospechosas, sigue con la perspectiva de género y los estereotipos en la decisión judicial, revisa los tratados internacionales relevantes y recorre los tipos de violencia, el acoso, los derechos sexuales y reproductivos y la diversidad sexual. Termina con la institucionalidad de género. Sirve para analizar casos con rigor y sin prejuicios.
+Este módulo estudia el Derecho de los pueblos indígenas. Parte del reconocimiento legal y, si corresponde, constitucional (estado vigente por verificar en la fuente oficial) y de los instrumentos internacionales, sigue con la institucionalidad, las tierras, las aguas y la consulta previa, y examina el derecho propio, el pluralismo jurídico y la interculturalidad en la justicia. Termina con el régimen especial de Rapa Nui. Sirve para trabajar con comunidades de forma respetuosa y técnicamente informada.
 
-Este módulo explica cómo el Derecho trata la igualdad entre mujeres y hombres, la no discriminación y la violencia de género. Parte por los conceptos de igualdad formal y sustantiva, las categorías sospechosas y la discriminación indirecta, y por la distinción entre sexo y género y cómo el Derecho construye la diferencia. Sigue con la perspectiva de género en el razonamiento judicial y con los estereotipos y sesgos que pueden afectar las decisiones.
+Este módulo estudia cómo el Derecho reconoce y protege a los pueblos indígenas. Parte por el reconocimiento legal de los pueblos originarios y, si corresponde, su reconocimiento constitucional (el estado vigente se verifica en la fuente oficial al desarrollar la clase), el convenio de la Organización Internacional del Trabajo sobre pueblos indígenas, la declaración de las Naciones Unidas y la jurisprudencia interamericana, que dan el marco de derechos.
 
-Se estudian los dos grandes tratados: la convención sobre eliminación de la discriminación contra la mujer y la Convención de Belém do Pará, con su idea de debida diligencia reforzada. Luego se recorre la violencia de género: sus tipos y ámbitos, la violencia en la pareja y las medidas de protección, el femicidio, el tratamiento penal de la violencia sexual y el acoso sexual y laboral. Aparecen los derechos sexuales y reproductivos y la diversidad sexual, la identidad de género y el reconocimiento legal.
+Luego baja a la institucionalidad en Chile, con la Corporación Nacional de Desarrollo Indígena, las tierras indígenas, las comunidades y su protección registral, y las aguas y territorios. Se detiene en un derecho central: la consulta previa, libre e informada, con su contenido y procedimiento. Se estudian el derecho propio y la costumbre indígena como fuente, el pluralismo jurídico y la jurisdicción indígena en perspectiva comparada, la interculturalidad en la justicia penal y de familia y los peritajes culturales e informes antropológicos.
 
-El módulo cierra con la institucionalidad de género y las políticas públicas de igualdad. Se enseña con lenguaje preciso y respetuoso, con casos FICTICIOS, sin datos personales, y con la regla de verificar todo dato legal en la fuente oficial al desarrollar cada clase.
+Una clase final trata el régimen jurídico especial de Rapa Nui y los derechos del pueblo rapanui. El objetivo es entender que no se trata solo de un grupo con derechos individuales, sino de pueblos con derechos colectivos sobre su cultura, su territorio y su forma de decidir. Se evita el lenguaje condescendiente y se cita siempre fuente oficial.
 
 ![Recorrido de las clases del módulo 86](../../assets/modulos/modulo-86-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo sigue a los de derecho electoral y de pueblos indígenas, y comparte con ellos la preocupación por la igualdad y la participación. Retoma los tratados de derechos humanos universal e interamericano, que ya dieron los estándares sobre discriminación de la mujer y violencia, y los aplica a Chile.
+Este módulo viene después del de derecho electoral, del que retoma la participación política, y entronca con los módulos de derechos humanos del sistema universal y del interamericano, que dieron los estándares sobre pueblos indígenas. Es un caso en que los tratados internacionales cambian la práctica interna.
 
-Da por sabidos los derechos fundamentales, el principio de igualdad y las nociones de responsabilidad penal y civil. No exige formación en estudios de género.
+Da por sabidos los principios constitucionales, la propiedad, la organización del Estado y las nociones de debido proceso. No exige conocimientos de antropología.
 
-Habilita los módulos de previsión social, donde reaparecen las brechas de género en pensiones, y de sociología jurídica, que analiza la eficacia social de las normas. También conecta con ética y con persuasión, por el cuidado en el trato con víctimas y el lenguaje claro.
+Habilita el estudio de módulos vecinos como el de pesca y recursos del mar, por los espacios costeros marinos de pueblos originarios, el de género y no discriminación, y el de sociología jurídica. Se coloca aquí para que las ideas de interculturalidad y de derechos colectivos se vean con herramientas ya adquiridas.
 
 ## 🧰 Antes de empezar
 
-Conviene llegar con apertura y con un manejo cuidadoso del lenguaje. Algunos temas, como la violencia sexual o el femicidio, son duros; se tratan con rigor técnico y respeto, sin detalles gráficos ni casos reales.
+Conviene tener una idea de qué son los derechos colectivos frente a los individuales, y del funcionamiento de un registro de propiedad. No se necesita conocer culturas particulares; el módulo trabaja con ejemplos FICTICIOS y remite a las fuentes oficiales.
 
-Hábitos propios: distinguir siempre el hecho de la categoría jurídica; no atribuir a una persona una intención sin prueba; y usar el lenguaje que respeta la dignidad de las víctimas y de las personas con identidades diversas. Los ejemplos son FICTICIOS.
+Hábitos propios: no generalizar sobre «los indígenas» como si fueran uno; cada pueblo tiene historia, lengua e instituciones propias. Usa las denominaciones oficiales y respeta las formas en que cada pueblo se nombra.
 
-Las reglas sobre medidas de protección, tipos penales y reconocimiento legal se verifican en la fuente oficial al desarrollar la clase. No se mencionan números de normas.
+Todo dato sobre reconocimiento, tierras, aguas o consulta se verifica en la fuente oficial al desarrollar la clase. No se cita norma por número ni se afirman hechos que no se puedan comprobar.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-86-01"></a>
-- **86-01 · Igualdad formal, sustantiva y no discriminación** — Distingue la igualdad ante la ley de la igualdad real y explica qué es discriminar. Sirve para reconocer cuándo una diferencia de trato es justificada.  
-  <sub>[← 85-16](modulo-85.md#clase-85-16) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-02 →](#clase-86-02)</sub>
+- **86-01 · Reconocimiento constitucional y legal de los pueblos originarios** — Explica cómo se reconoce a los pueblos originarios en las normas chilenas y qué efectos tiene ese reconocimiento. Se verifica el estado vigente en la fuente oficial.  
+  <sub>[← 85-18](modulo-85.md#clase-85-18) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-02 →](#clase-86-02)</sub>
 <a id="clase-86-02"></a>
-- **86-02 · Categorías sospechosas y discriminación indirecta** — Explica qué rasgos obligan a un examen más estricto y qué es la discriminación que no se nota en el texto de la norma. Se ven ejemplos FICTICIOS.  
+- **86-02 · Convenio 169 de la OIT y su aplicación interna** — Presenta este tratado internacional, qué reconoce y cómo se aplica dentro del país. Sirve para entender la base de la consulta y de otros derechos.  
   <sub>[← 86-01](#clase-86-01) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-03 →](#clase-86-03)</sub>
 <a id="clase-86-03"></a>
-- **86-03 · Sexo, género y construcción jurídica de la diferencia** — Aclara los términos sexo y género y cómo los usa el Derecho. Sirve para leer normas y sentencias con un vocabulario preciso.  
+- **86-03 · Declaración de la ONU sobre derechos de los pueblos indígenas** — Explica el contenido de esta declaración y su valor como orientación internacional. Sirve para comparar derechos reconocidos con la práctica nacional.  
   <sub>[← 86-02](#clase-86-02) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-04 →](#clase-86-04)</sub>
 <a id="clase-86-04"></a>
-- **86-04 · Perspectiva de género en el razonamiento judicial** — Enseña a revisar un caso preguntando si hay desigualdades o prejuicios que afectan los hechos o la decisión. Se practica con casos FICTICIOS.  
+- **86-04 · Jurisprudencia interamericana sobre pueblos indígenas y tribales** — Presenta cómo la Corte y la Comisión interamericanas han tratado los derechos de pueblos indígenas y tribales. Se citan casos solo desde fuentes oficiales.  
   <sub>[← 86-03](#clase-86-03) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-05 →](#clase-86-05)</sub>
 <a id="clase-86-05"></a>
-- **86-05 · Estereotipos de género y sesgos en la decisión judicial** — Explica qué es un estereotipo, cómo sesga una decisión y cómo detectarlo en una resolución. Sirve para escribir y argumentar con más cuidado.  
+- **86-05 · Institucionalidad indígena y la Corporación Nacional de Desarrollo Indígena** — Describe qué órganos del Estado se ocupan de los asuntos indígenas y qué hace la Corporación. Sirve para saber ante quién acudir.  
   <sub>[← 86-04](#clase-86-04) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-06 →](#clase-86-06)</sub>
 <a id="clase-86-06"></a>
-- **86-06 · Convención sobre eliminación de la discriminación contra la mujer** — Presenta este tratado internacional y sus obligaciones para los Estados. Sirve para entender la base de muchas políticas de igualdad.  
+- **86-06 · Tierras indígenas, comunidades y su protección registral** — Explica cómo se protegen las tierras indígenas y qué papel tienen los registros. Sirve para entender los límites a su venta y su uso.  
   <sub>[← 86-05](#clase-86-05) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-07 →](#clase-86-07)</sub>
 <a id="clase-86-07"></a>
-- **86-07 · Convención de Belém do Pará y debida diligencia reforzada** — Explica este tratado regional y qué significa actuar con debida diligencia reforzada frente a la violencia. Se verifica el texto en la fuente oficial.  
+- **86-07 · Aguas indígenas y territorios en el derecho chileno** — Presenta la relación entre aguas y territorios indígenas en el derecho chileno y los conflictos más comunes. Los detalles se verifican en la fuente oficial.  
   <sub>[← 86-06](#clase-86-06) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-08 →](#clase-86-08)</sub>
 <a id="clase-86-08"></a>
-- **86-08 · Violencia de género: tipos y ámbitos de manifestación** — Distingue las formas de violencia de género y los ámbitos donde se manifiestan. Sirve para identificar el problema jurídico de cada caso.  
+- **86-08 · Consulta previa libre e informada: contenido y procedimiento** — Explica en qué consiste el deber de consultar, quiénes participan y cómo se organiza el proceso. Sirve para evaluar si una consulta cumplió su finalidad.  
   <sub>[← 86-07](#clase-86-07) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-09 →](#clase-86-09)</sub>
 <a id="clase-86-09"></a>
-- **86-09 · Violencia en el ámbito de la pareja y medidas de protección** — Explica qué medidas protegen a una persona en riesgo dentro de una relación de pareja y cómo se tramitan. Los plazos se verifican en la fuente oficial.  
+- **86-09 · Derecho propio y costumbre indígena como fuente** — Examina cuándo la costumbre indígena es reconocida por el Derecho estatal y cómo se prueba. Sirve para argumentar en casos concretos.  
   <sub>[← 86-08](#clase-86-08) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-10 →](#clase-86-10)</sub>
 <a id="clase-86-10"></a>
-- **86-10 · Femicidio y tratamiento penal de la violencia sexual** — Presenta cómo el Derecho penal trata estas conductas y qué principios guían su aplicación. Se estudian los tipos penales sin referir casos reales.  
+- **86-10 · Pluralismo jurídico y jurisdicción indígena comparada** — Compara cómo otros países reconocen sistemas propios de justicia indígena. Sirve para ver alternativas y los debates que generan.  
   <sub>[← 86-09](#clase-86-09) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-11 →](#clase-86-11)</sub>
 <a id="clase-86-11"></a>
-- **86-11 · Acoso sexual y acoso laboral en el trabajo** — Distingue estas conductas, sus consecuencias y los deberes del empleador. Se analizan ejemplos FICTICIOS y las vías de reclamo.  
+- **86-11 · Interculturalidad en justicia penal y familiar indígena** — Explica cómo tomar en cuenta la cultura de una persona indígena en procesos penales y de familia. Se estudian garantías y precauciones.  
   <sub>[← 86-10](#clase-86-10) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-12 →](#clase-86-12)</sub>
 <a id="clase-86-12"></a>
-- **86-12 · Derechos sexuales y reproductivos en el derecho chileno** — Explica el marco jurídico vigente sobre estos derechos y los debates asociados. Se contrasta con fuentes oficiales y se evita tomar partido.  
+- **86-12 · Peritajes culturales e informes antropológicos en juicio** — Enseña qué son estos informes, quién los elabora y cómo se usan como prueba. Se enfatiza la evaluación crítica y respetuosa.  
   <sub>[← 86-11](#clase-86-11) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-13 →](#clase-86-13)</sub>
 <a id="clase-86-13"></a>
-- **86-13 · Diversidad sexual, identidad de género y reconocimiento legal** — Describe cómo reconoce el Derecho la diversidad sexual y de identidad de género y qué trámites existen. Los requisitos se verifican en la fuente oficial.  
+- **86-13 · Rapa Nui: régimen jurídico especial y derechos del pueblo rapanui** — Describe el régimen especial de la isla y los derechos de su pueblo. Los detalles se verifican en fuentes oficiales al desarrollar la clase.  
   <sub>[← 86-12](#clase-86-12) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-14 →](#clase-86-14)</sub>
 <a id="clase-86-14"></a>
-- **86-14 · Institucionalidad de género y políticas públicas de igualdad** — Presenta los órganos y programas que impulsan la igualdad y cómo se evalúan. Sirve para conocer qué instituciones existen; sus competencias se verifican en su portal oficial al desarrollar la clase.  
+- **86-14 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 86-13](#clase-86-13) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-15 →](#clase-86-15)</sub>
 <a id="clase-86-15"></a>
-- **86-15 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **86-15 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 86-14](#clase-86-14) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-16 →](#clase-86-16)</sub>
 <a id="clase-86-16"></a>
-- **86-16 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 86-15](#clase-86-15) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [86-17 →](#clase-86-17)</sub>
-<a id="clase-86-17"></a>
-- **86-17 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 86-16](#clase-86-16) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [87-01 →](modulo-87.md#clase-87-01)</sub>
+- **86-16 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 86-15](#clase-86-15) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [87-01 →](modulo-87.md#clase-87-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Igualdad sustantiva
+### Derechos colectivos
 
-No basta tratar a todos igual; a veces hay que tratar de modo distinto para corregir desventajas. Es como dar una rampa a quien no puede subir escaleras.
+Son derechos que pertenecen al pueblo como grupo, por ejemplo sobre su cultura o su territorio. No se reducen a la suma de derechos individuales.
 
-### Categoría sospechosa
+### Consulta previa, libre e informada
 
-Es un criterio como el sexo o el origen que, si se usa para distinguir, exige una justificación muy fuerte. Ejemplo FICTICIO: una oferta de trabajo que pide un sexo sin motivo objetivo.
+Es el deber del Estado de consultar a los pueblos antes de adoptar medidas que los afecten directamente. Ejemplo FICTICIO: antes de un proyecto en un territorio, se abre un proceso de diálogo de buena fe.
 
-### Discriminación indirecta
+### Pluralismo jurídico
 
-Ocurre cuando una regla neutral perjudica a un grupo sin razón. Se detecta por sus efectos.
+Es la coexistencia de más de un orden normativo en un territorio, por ejemplo el derecho estatal y el derecho propio de un pueblo.
 
-### Debida diligencia reforzada
+### Peritaje cultural
 
-El Estado debe prevenir, investigar y sancionar la violencia contra la mujer con especial cuidado.
+Es un informe que explica al tribunal prácticas y significados de una cultura para entender una conducta o un conflicto.
 
-### Perspectiva de género
+### Régimen especial de Rapa Nui
 
-Es el método de analizar un caso preguntándose si hay estereotipos o desigualdades que afectan a las personas involucradas.
+Es un estatuto propio para el territorio y el pueblo rapanui, con reglas particulares sobre tierras, migración y gobierno.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Confundir igualdad con trato idéntico. | La igualdad sustantiva puede exigir medidas distintas. |
-| Creer que la violencia de género es solo física. | Hay violencia psicológica, económica, sexual y simbólica, en distintos ámbitos. |
-| Pensar que la perspectiva de género favorece a una parte. | Es un método de análisis que busca decidir sin estereotipos. |
-| Mezclar acoso sexual con acoso laboral. | Tienen elementos y consecuencias propios, aunque a veces se superponen. |
-| Ignorar las medidas de protección en la violencia de pareja. | Son herramientas urgentes con requisitos y procedimiento propios. |
-| Usar lenguaje inexacto sobre identidad de género. | Se usan los términos jurídicos y respetuosos que la norma y la doctrina emplean. |
+| Tratar a los pueblos indígenas como un solo grupo homogéneo. | Cada pueblo tiene instituciones y derechos propios. |
+| Creer que la consulta es solo informar. | Debe ser de buena fe, con la finalidad de llegar a acuerdo o consentimiento, según el caso. |
+| Pensar que la costumbre indígena siempre prevalece sobre la ley estatal. | Se estudia en qué casos se reconoce y con qué límites. |
+| Confundir la protección registral con la propiedad común. | Hay reglas especiales de inscripción y de uso de tierras indígenas. |
+| Aplicar normas de derecho penal sin considerar la interculturalidad. | Se evalúan aspectos culturales y peritajes. |
+| Citar jurisprudencia interamericana sin comprobar el caso. | Se identifica el caso en la fuente oficial de la Corte. |
 
 ## ✅ Al terminar podrás
 
-- distinguirás igualdad formal y sustantiva y reconocerás discriminaciones directas e indirectas
-- aplicarás la perspectiva de género a un caso FICTICIO
-- explicarás los tratados sobre discriminación y violencia contra la mujer
-- identificarás los tipos de violencia de género y los ámbitos en que ocurren
-- describirás las medidas de protección y el tratamiento penal de ciertas conductas
-- explicarás el marco sobre acoso, derechos reproductivos y diversidad sexual
-- reconocerás la institucionalidad y las políticas de igualdad
+- explicarás cómo se reconocen los pueblos originarios en el Derecho chileno y verificarás su estado vigente en la fuente oficial
+- aplicarás los estándares del convenio de la Organización Internacional del Trabajo y de la declaración de la ONU
+- distinguirás tierras, aguas y territorios en el régimen indígena
+- describirás el procedimiento de consulta previa y sus requisitos
+- reconocerás el valor del derecho propio y de los peritajes culturales
+- entenderás el régimen especial de Rapa Nui
+- argumentarás con respeto y con fuentes verificadas
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia en tres tramos: conceptos y sesgos, tratados y estándares, y violencia con sus respuestas jurídicas. En cada tramo, resuelve un caso FICTICIO preguntándote: ¿qué estereotipo puede aparecer, qué norma aplica y qué fuente verifico?
+Empieza por el marco nacional e internacional, sigue con tierras y aguas, y luego con consulta, derecho propio y justicia intercultural. Arma un mapa conceptual que relacione derechos colectivos, instituciones y procedimientos.
 
-En el laboratorio adversarial revisa una argumentación de IA sobre discriminación y busca generalizaciones y errores. La evaluación aplicada pide analizar un caso de violencia en la pareja con medidas de protección. Al cierre, anota las normas que debes verificar por vigencia, sobre todo las que se reforman con frecuencia.
+En un caso FICTICIO de conflicto por tierras, escribe una lista de preguntas para saber qué normas y qué fuentes consultar. En el laboratorio adversarial revisa una respuesta de IA sobre la consulta previa y contrástala con la fuente. La evaluación aplicada pide diseñar un esquema de consulta respetuoso. Al cierre, anota qué normas debes verificar por vigencia.
 
 ## 🏛️ Fuentes del módulo
 
@@ -163,12 +160,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de normas sobre igualdad y violencia |
-| [Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos](https://www.ohchr.org) | Convención sobre discriminación de la mujer y comité |
-| [Organización de los Estados Americanos](https://www.oas.org) | Convención de Belém do Pará y su seguimiento |
-| [Ministerio Público](https://www.fiscaliadechile.cl) | Atención a víctimas y persecución penal |
-| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Informes sobre derechos de las mujeres |
-| [Ministerio de la Mujer y la Equidad de Género](https://www.minmujeryeg.gob.cl) | Institucionalidad en materia de género y equidad. |
+| [Corporación Nacional de Desarrollo Indígena](https://www.conadi.gob.cl) | Institucionalidad, tierras y aguas indígenas |
+| [Corte Interamericana de Derechos Humanos](https://www.corteidh.or.cr) | Jurisprudencia sobre pueblos indígenas |
+| [Organización Internacional del Trabajo](https://normlex.ilo.org) | Normas internacionales sobre pueblos indígenas |
+| [Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos](https://www.ohchr.org) | Declaración de la ONU y mecanismos |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Textos vigentes de normas sobre pueblos indígenas |
 
 ## 🔗 Dónde encaja
 
@@ -176,9 +172,9 @@ Este módulo pertenece al [bloque I](../bloques/I/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 09 · Teoría de la Constitución y bases de la institucionalidad](modulo-09.md)
-- [Módulo 10 · Derechos fundamentales y garantías constitucionales](modulo-10.md)
-- [Módulo 66 · Derechos humanos: sistema universal](modulo-66.md)
+- [Módulo 10 · Teoría de la Constitución y bases de la institucionalidad](modulo-10.md)
+- [Módulo 11 · Derechos fundamentales y garantías constitucionales](modulo-11.md)
+- [Módulo 67 · Derechos humanos: sistema universal](modulo-67.md)
 
 ## 📚 Clases
 
@@ -186,76 +182,64 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 86-01 | Igualdad formal, sustantiva y no discriminación | contenido | planificada |
-| 86-02 | Categorías sospechosas y discriminación indirecta | contenido | planificada |
-| 86-03 | Sexo, género y construcción jurídica de la diferencia | contenido | planificada |
-| 86-04 | Perspectiva de género en el razonamiento judicial | contenido | planificada |
-| 86-05 | Estereotipos de género y sesgos en la decisión judicial | contenido | planificada |
-| 86-06 | Convención sobre eliminación de la discriminación contra la mujer | contenido | planificada |
-| 86-07 | Convención de Belém do Pará y debida diligencia reforzada | contenido | planificada |
-| 86-08 | Violencia de género: tipos y ámbitos de manifestación | contenido | planificada |
-| 86-09 | Violencia en el ámbito de la pareja y medidas de protección | contenido | planificada |
-| 86-10 | Femicidio y tratamiento penal de la violencia sexual | contenido | planificada |
-| 86-11 | Acoso sexual y acoso laboral en el trabajo | contenido | planificada |
-| 86-12 | Derechos sexuales y reproductivos en el derecho chileno | contenido | planificada |
-| 86-13 | Diversidad sexual, identidad de género y reconocimiento legal | contenido | planificada |
-| 86-14 | Institucionalidad de género y políticas públicas de igualdad | contenido | planificada |
-| 86-15 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 86-16 | Evaluación aplicada | cierre | planificada |
-| 86-17 | Integración y control de vigencia | cierre | planificada |
+| 86-01 | Reconocimiento constitucional y legal de los pueblos originarios | contenido | planificada |
+| 86-02 | Convenio 169 de la OIT y su aplicación interna | contenido | planificada |
+| 86-03 | Declaración de la ONU sobre derechos de los pueblos indígenas | contenido | planificada |
+| 86-04 | Jurisprudencia interamericana sobre pueblos indígenas y tribales | contenido | planificada |
+| 86-05 | Institucionalidad indígena y la Corporación Nacional de Desarrollo Indígena | contenido | planificada |
+| 86-06 | Tierras indígenas, comunidades y su protección registral | contenido | planificada |
+| 86-07 | Aguas indígenas y territorios en el derecho chileno | contenido | planificada |
+| 86-08 | Consulta previa libre e informada: contenido y procedimiento | contenido | planificada |
+| 86-09 | Derecho propio y costumbre indígena como fuente | contenido | planificada |
+| 86-10 | Pluralismo jurídico y jurisdicción indígena comparada | contenido | planificada |
+| 86-11 | Interculturalidad en justicia penal y familiar indígena | contenido | planificada |
+| 86-12 | Peritajes culturales e informes antropológicos en juicio | contenido | planificada |
+| 86-13 | Rapa Nui: régimen jurídico especial y derechos del pueblo rapanui | contenido | planificada |
+| 86-14 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 86-15 | Evaluación aplicada | cierre | planificada |
+| 86-16 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-35 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
+27 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
 
-- **[acción afirmativa](../../docs/glosarios/letra-a.md):** Medida temporal para corregir desigualdades históricas.
-- **[acoso sexual](../../docs/glosarios/letra-a.md):** Es el requerimiento sexual no deseado hecho por alguien, en especial en el trabajo, que perjudica a quien lo recibe.
-- **[brecha de género](../../docs/glosarios/letra-b.md):** Diferencia entre hombres y mujeres en acceso a recursos u oportunidades.
-- **[cambio de sexo registral](../../docs/glosarios/letra-c.md):** Modificar el nombre y sexo en el registro civil.
-- **[categoría sospechosa](../../docs/glosarios/letra-c.md):** Característica, como el sexo, cuyo uso para distinguir se mira con mucha desconfianza.
-- **[CEDAW](../../docs/glosarios/letra-c.md):** Convención internacional contra la discriminación hacia las mujeres.
-- **[Convención de Belém do Pará](../../docs/glosarios/letra-c.md):** Tratado americano contra la violencia hacia las mujeres.
-- **[debida diligencia reforzada](../../docs/glosarios/letra-d.md):** Es el deber del Estado de investigar con especial cuidado y rapidez la violencia contra las mujeres.
-- **[derechos reproductivos](../../docs/glosarios/letra-d.md):** Derecho a decidir sobre tener o no hijos.
-- **[derechos sexuales](../../docs/glosarios/letra-d.md):** Derecho a vivir la sexualidad libremente y con seguridad.
-- **[discriminación arbitraria](../../docs/glosarios/letra-d.md):** Es tratar peor a una persona sin justificación razonable por su sexo, origen, edad u otra característica.
-- **[discriminación directa](../../docs/glosarios/letra-d.md):** Trato desigual explícito por una característica.
-- **[discriminación indirecta](../../docs/glosarios/letra-d.md):** Regla neutra en apariencia que perjudica a un grupo.
-- **[estereotipo de género](../../docs/glosarios/letra-e.md):** Es una idea fija sobre cómo deben ser o comportarse las mujeres y los hombres, que puede llevar a trato injusto.
-- **[femicidio](../../docs/glosarios/letra-f.md):** Es matar a una mujer por el hecho de ser mujer, o matar a quien es o ha sido su cónyuge, conviviente o pareja, en los casos que la ley señala.
-- **[femicidio íntimo](../../docs/glosarios/letra-f.md):** Muerte de una mujer a manos de su pareja o expareja.
-- **[género](../../docs/glosarios/letra-g.md):** Roles y características que la sociedad asigna a hombres y mujeres.
-- **[identidad de género](../../docs/glosarios/letra-i.md):** Vivencia interna de cada persona sobre su género.
-- **[igualdad formal](../../docs/glosarios/letra-i.md):** Que la ley trate igual a todas las personas.
-- **[igualdad sustantiva](../../docs/glosarios/letra-i.md):** Igualdad real en resultados, no solo en el texto de la ley.
-- **[interseccionalidad](../../docs/glosarios/letra-i.md):** Es reconocer que varias condiciones, como ser mujer, indígena y pobre, se suman y generan discriminaciones distintas.
-- **[medida cautelar de protección](../../docs/glosarios/letra-m.md):** Medida urgente para proteger a una víctima durante el proceso.
-- **[orientación sexual](../../docs/glosarios/letra-o.md):** Atracción afectiva y sexual hacia otras personas.
-- **[perspectiva de género](../../docs/glosarios/letra-p.md):** Es mirar un caso considerando que hombres y mujeres suelen estar en posiciones desiguales, para no repetir prejuicios.
-- **[sesgo de género](../../docs/glosarios/letra-s.md):** Prejuicio que afecta decisiones por el género de las personas.
-- **[sexo](../../docs/glosarios/letra-s.md):** Características biológicas que distinguen a hombres y mujeres.
-- **[transversalización de género](../../docs/glosarios/letra-t.md):** Incorporar el enfoque de género en toda política pública.
-- **[víctima](../../docs/glosarios/letra-v.md):** Persona que sufre un delito o sus consecuencias.
-- **[victimización secundaria](../../docs/glosarios/letra-v.md):** Es el daño extra que sufre una víctima por el trato que recibe en el sistema de justicia, además del delito.
-- **[violencia de género](../../docs/glosarios/letra-v.md):** Es la violencia que se ejerce contra alguien por razón de su género, principalmente contra las mujeres.
-- **[violencia económica](../../docs/glosarios/letra-v.md):** Control del dinero para dominar a otra persona.
-- **[violencia en el pololeo](../../docs/glosarios/letra-v.md):** Maltrato dentro de relaciones de pareja sin convivencia.
-- **[violencia intrafamiliar](../../docs/glosarios/letra-v.md):** Es la violencia, física o psicológica, que ocurre entre personas de una misma familia o que conviven.
-- **[violencia psicológica](../../docs/glosarios/letra-v.md):** Maltrato que daña la mente o la autoestima.
-- **[violencia sexual](../../docs/glosarios/letra-v.md):** Cualquier acto sexual impuesto sin consentimiento.
+- **[asociación indígena](../../docs/glosarios/letra-a.md):** Organización de personas indígenas con fines comunes.
+- **[autodeterminación](../../docs/glosarios/letra-a.md):** Derecho de los pueblos a decidir su propio desarrollo.
+- **[autonomía indígena](../../docs/glosarios/letra-a.md):** Capacidad de un pueblo para gobernarse en sus asuntos internos.
+- **[buena fe en la consulta](../../docs/glosarios/letra-b.md):** Que el Estado consulte con ánimo real de llegar a acuerdo.
+- **[calidad indígena](../../docs/glosarios/letra-c.md):** Condición de ser reconocido legalmente como indígena.
+- **[comunidad indígena](../../docs/glosarios/letra-c.md):** Grupo de personas del mismo pueblo que se organiza formalmente.
+- **[consentimiento libre, previo e informado](../../docs/glosarios/letra-c.md):** Acuerdo de un pueblo antes de una decisión que lo afecta gravemente.
+- **[consulta previa indígena](../../docs/glosarios/letra-c.md):** Derecho de los pueblos indígenas a ser consultados antes de medidas que los puedan afectar.
+- **[Convenio 169 de la OIT](../../docs/glosarios/letra-c.md):** Tratado internacional que reconoce derechos de pueblos indígenas, como la consulta sobre decisiones que los afectan.
+- **[Corporación Nacional de Desarrollo Indígena](../../docs/glosarios/letra-c.md):** Organismo del Estado encargado de políticas para pueblos indígenas.
+- **[Corte Interamericana de Derechos Humanos (pueblos indígenas)](../../docs/glosarios/letra-c.md):** Tribunal regional que ha fallado sobre derechos de pueblos indígenas.
+- **[costumbre indígena como atenuante](../../docs/glosarios/letra-c.md):** Consideración de la cultura de la persona al juzgar delitos.
+- **[derecho consuetudinario indígena](../../docs/glosarios/letra-d.md):** Costumbres y normas propias de los pueblos indígenas.
+- **[Fondo de Tierras y Aguas Indígenas](../../docs/glosarios/letra-f.md):** Mecanismo para comprar o regularizar tierras y aguas para indígenas.
+- **[intérprete intercultural](../../docs/glosarios/letra-i.md):** Persona que traduce la lengua y la cultura en un proceso.
+- **[medida administrativa susceptible de afectar directamente](../../docs/glosarios/letra-m.md):** Decisión del Estado que puede cambiar la vida de un pueblo y exige consulta.
+- **[peritaje antropológico](../../docs/glosarios/letra-p.md):** Informe de un experto que explica la cultura de una persona indígena ante un tribunal.
+- **[peritaje cultural](../../docs/glosarios/letra-p.md):** Informe experto sobre prácticas culturales relevantes en un caso.
+- **[pluralismo jurídico](../../docs/glosarios/letra-p.md):** Existencia de varios sistemas de normas en un mismo territorio.
+- **[propiedad comunal indígena](../../docs/glosarios/letra-p.md):** Propiedad de la tierra que pertenece a toda la comunidad.
+- **[pueblo indígena](../../docs/glosarios/letra-p.md):** Pueblo originario con cultura e historia propias que existía antes del Estado.
+- **[pueblo tribal](../../docs/glosarios/letra-p.md):** Pueblo con identidad cultural propia no necesariamente originario.
+- **[Rapa Nui](../../docs/glosarios/letra-r.md):** Nombre de la Isla de Pascua y de su pueblo originario, con un régimen legal especial para su territorio.
+- **[reconocimiento constitucional de pueblos indígenas](../../docs/glosarios/letra-r.md):** Mención en la Constitución de que existen y tienen derechos.
+- **[territorio indígena](../../docs/glosarios/letra-t.md):** Espacio ocupado y utilizado por un pueblo indígena.
+- **[tierra indígena](../../docs/glosarios/letra-t.md):** Tierras que la ley protege por ser de personas o comunidades indígenas.
+- **[título de merced](../../docs/glosarios/letra-t.md):** Documento histórico que reconoció tierras a comunidades mapuche.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 86-15. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 86-16, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 86-14. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 86-15, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Judicatura](../../rutas/judicatura.md)
-- [Familia](../../rutas/familia.md)
-- [Género y no discriminación](../../rutas/genero-no-discriminacion.md)
-- [Abogado de víctimas y querellante](../../rutas/abogado-de-victimas.md)
+- [Pueblos indígenas y derechos de grupos](../../rutas/pueblos-indigenas.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

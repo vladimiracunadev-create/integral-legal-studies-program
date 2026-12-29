@@ -1,83 +1,83 @@
 {
- "de_que_trata": "Este módulo trata de cómo estudiar Derecho sin ahogarse. Quien empieza se encuentra con textos largos, densos y llenos de referencias, y no siempre sabe por dónde atacarlos. Aquí se enseña a leerlos con método: cómo se estructura un texto jurídico, qué buscar en cada parte y cómo reconocer lo esencial de lo accesorio.\n\nUna clase se dedica especialmente a leer una sentencia, ese texto que cuenta un conflicto, lo que pidió cada parte y cómo lo resolvió el tribunal. Luego se pasa a técnicas de estudio: anotar de forma activa, subrayar con criterio, tomar notas, armar fichas jurídicas y usar técnicas de memoria aplicadas a normas y conceptos, siempre con comprensión previa.\n\nEl módulo cierra mirando adelante: cómo preparar el examen de grado, la memoria y los concursos de ingreso, que exigen organizar un estudio largo. Le sirve a estudiantes de pregrado, personas que se preparan para un concurso y profesionales que retoman el estudio. No promete atajos, pero sí un método que ahorra tiempo y reduce el estrés.",
- "por_que_aqui": "Viene después de Introducción al Derecho, porque necesitas saber qué es una norma y una sentencia para leerlas con provecho. Se apoya también en el módulo de Lenguaje jurídico: la lectura se facilita cuando ya manejas los términos básicos.\n\nHabilita a Investigación jurídica, doctrina y citación, que exige leer mucho y bien, y a todas las materias posteriores, donde la cantidad de lectura aumenta. Está pronto en el bloque porque las técnicas de estudio rinden más cuanto antes se adquieren; aprenderlas en el módulo 6 evita acumular malos hábitos durante años.",
- "antes_de_empezar": "No se necesita ninguna técnica previa; basta tener un cuaderno o archivo digital y un lugar tranquilo. Lo más importante es la regularidad: sesiones cortas y frecuentes rinden más que maratones la víspera.\n\nPrepárate para probar métodos y quedarte con los que te sirvan; no todas las técnicas funcionan igual para todos. Evita copiar texto sin procesarlo: lo que no puedes explicar con tus palabras aún no lo sabes. Cuando uses una sentencia o norma de ejemplo, la clase se apoya en casos FICTICIOS y remite a la fuente oficial para los textos reales.",
+ "de_que_trata": "Este módulo trata del idioma del Derecho. Un contrato, una sentencia o una ley son textos, y los textos jurídicos tienen sus propias reglas de precisión: palabras que significan algo distinto de lo que dicen en la calle, frases largas con muchas condiciones y expresiones en latín que se heredaron y siguen en uso. Aprender ese lenguaje es el primer paso para leer y escribir con seguridad.\n\nEl módulo explica las características del lenguaje jurídico, sus defectos más comunes y cómo escribir con claridad sin perder rigor. Revisa las definiciones legales y los términos técnicos, y la diferencia entre el sentido natural de una palabra y su sentido técnico. Después dedica un tramo amplio a los brocardos y a las expresiones latinas de uso corriente, tanto las generales como las propias del Derecho civil.\n\nTermina con una introducción al inglés jurídico, útil para leer contratos internacionales y fuentes comparadas. El objetivo no es memorizar frases de adorno, sino entender su sentido, saber cuándo usarlas y cuándo es mejor una expresión simple. Le sirve a quien se enfrenta a textos jurídicos con miedo a no entenderlos o a escribir de forma confusa.",
+ "por_que_aqui": "Se coloca después de Introducción al Derecho porque se apoya en sus conceptos y en la idea de que la norma se expresa en un texto. Todavía no hay materias específicas, y por eso es buen momento para detenerse en el lenguaje.\n\nEs la base de varios módulos siguientes. Lectura jurídica, memoria y estudio asume que ya sabes qué es un término técnico; Investigación jurídica, doctrina y citación requiere precisión al nombrar y definir; y toda la práctica profesional, desde redactar un escrito hasta un contrato, depende de escribir con exactitud. Por eso se ubica en el bloque de fundamentos y no más adelante.",
+ "antes_de_empezar": "No necesitas saber latín ni inglés avanzado. Basta con leer en español con atención y estar dispuesto a consultar un diccionario jurídico. Ten a mano el diccionario de la lengua española y un glosario de términos legales de una fuente confiable.\n\nCuida el hábito de no «traducir» una expresión latina por lo que crees que significa: comprueba su sentido y su uso real. Evita llenar tus textos de latinismos para impresionar; la meta es la claridad. Cuando una clase cite una definición legal, el texto exacto se consulta en la fuente oficial con fecha de consulta.",
  "conceptos_clave": [
   {
-   "titulo": "Lectura por capas",
-   "texto": "Se lee primero el texto completo de forma rápida para captar el tema, luego con más detalle para entender cada parte y al final se revisa lo marcado. Es como mirar un edificio desde la calle antes de recorrer cada piso."
+   "titulo": "Término técnico",
+   "texto": "Es una palabra con un significado preciso dentro del Derecho, a veces distinto del uso común. Por ejemplo, «dominio» no es lo mismo que «tener algo en la mano»: es el derecho de propiedad. Usar el término correcto evita malentendidos."
   },
   {
-   "titulo": "Anatomía de una sentencia",
-   "texto": "Una sentencia suele tener una parte expositiva (qué ocurrió y qué se pide), una considerativa (los razonamientos) y una resolutiva (lo que se decide). Leerla así ayuda a no perderse."
+   "titulo": "Definición legal",
+   "texto": "Es la explicación que la propia ley da de una palabra para que se entienda igual en todo el texto. Piensa en el glosario al inicio de un manual FICTICIO: dentro de ese manual, la palabra significa lo que él dice."
   },
   {
-   "titulo": "Anotación activa",
-   "texto": "Consiste en dialogar con el texto: poner preguntas al margen, resumir cada párrafo en una línea y marcar solo lo esencial. Subrayarlo todo equivale a no subrayar nada."
+   "titulo": "Brocardo",
+   "texto": "Es una máxima breve, muchas veces en latín, que resume un principio. Sirve como atajo mental, pero nunca reemplaza el análisis de la norma aplicable."
   },
   {
-   "titulo": "Ficha jurídica",
-   "texto": "Es una tarjeta con el concepto, su fuente, un ejemplo y una duda. Sirve para repasar y para armar luego tu propio mapa de la materia."
+   "titulo": "Claridad y precisión",
+   "texto": "Escribir bien en Derecho es decir exactamente lo necesario, con frases bien ordenadas, sin ambigüedad. Una coma mal puesta puede cambiar un derecho."
   },
   {
-   "titulo": "Repaso espaciado",
-   "texto": "Memorizar mejor no es repetir más horas seguidas, sino repasar en intervalos crecientes. Así las normas y conceptos se fijan con comprensión."
+   "titulo": "Inglés jurídico",
+   "texto": "Es el vocabulario inglés usado en contratos y documentos internacionales. Conviene saber que algunas palabras no tienen equivalente exacto en español porque nacen de otro sistema jurídico."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Subrayar todo el texto",
-   "correccion": "Lo importante se pierde. Subraya solo ideas centrales y escribe al margen con tus palabras."
+   "error": "Usar latinismos para sonar más serio",
+   "correccion": "El latín debe aclarar, no adornar. Si una frase simple dice lo mismo, prefiérela."
   },
   {
-   "error": "Leer una sentencia solo por la decisión",
-   "correccion": "La decisión sin los razonamientos no enseña. Lo valioso está en cómo se llegó a ella."
+   "error": "Dar a una palabra su sentido de la calle",
+   "correccion": "Muchos términos tienen sentido técnico. Verifica en la definición legal o en el diccionario especializado."
   },
   {
-   "error": "Memorizar sin entender",
-   "correccion": "Lo que se memoriza sin comprender se olvida pronto y no sirve para aplicar. Primero comprende, luego fija."
+   "error": "Memorizar brocardos como si fueran leyes",
+   "correccion": "Son orientaciones. La solución de un caso se justifica con la norma vigente, no con una máxima."
   },
   {
-   "error": "Dejar todo para la víspera",
-   "correccion": "El estudio concentrado rinde poco. Planifica repasos distribuidos desde el comienzo."
+   "error": "Redactar frases larguísimas",
+   "correccion": "Dividir en frases cortas, con sujeto y verbo claros, no resta seriedad y evita ambigüedades."
   },
   {
-   "error": "Copiar apuntes ajenos sin revisarlos",
-   "correccion": "Pueden tener errores. Hay que contrastarlos con la fuente oficial."
+   "error": "Traducir palabra por palabra del inglés",
+   "correccion": "Algunos términos nacen de otro sistema y no tienen equivalente exacto. Se explica el concepto y luego se elige la mejor traducción."
   },
   {
-   "error": "Preparar el examen de grado al final",
-   "correccion": "Empieza antes: ordena temas, simula preguntas y revisa tus puntos débiles con tiempo."
+   "error": "Citar una definición sin revisar la fuente",
+   "correccion": "Una definición legal puede cambiar. Se consulta el texto actualizado y se anota la fecha."
   }
  ],
  "al_terminar": [
-  "Identificarás las partes de un texto jurídico y de una sentencia y qué buscar en cada una.",
-  "Aplicarás la lectura por capas a un texto largo.",
-  "Tomarás notas y fichas propias que sirvan para repasar.",
-  "Usarás técnicas de memoria sin dejar de comprender.",
-  "Armarás un plan de estudio con repasos espaciados.",
-  "Prepararás un cronograma realista para el examen de grado, la memoria o un concurso."
+  "Reconocerás las características del lenguaje jurídico y sus vicios más comunes.",
+  "Distinguirás el sentido técnico del sentido natural de una palabra.",
+  "Usarás una definición legal citando bien su fuente.",
+  "Explicarás el sentido de los brocardos y expresiones latinas de uso corriente.",
+  "Reescribirás un párrafo confuso en un texto claro y preciso.",
+  "Leerás términos básicos de inglés jurídico en un documento sencillo."
  ],
- "como_estudiar": "Aplica cada técnica a un material real: lee con el método de capas una sentencia FICTICIA breve que te entregue el laboratorio, anota con preguntas al margen y arma tres fichas. Al día siguiente repasa solo con las fichas; a los tres días, de nuevo; a la semana, otra vez. Registra qué recordaste y qué no.\n\nEn la última parte del módulo diseña tu propio cronograma hacia el examen de grado o la memoria, con metas semanales. Usa la evaluación de cierre para comprobar que puedes explicar cada técnica y cuándo conviene. Si trabajas con textos oficiales, descárgalos de la Biblioteca del Congreso o del Poder Judicial y anota la fecha de consulta en cada ficha.",
+ "como_estudiar": "Divide el estudio en tres sesiones: lenguaje y definiciones, latín, e inglés. En la primera, toma un párrafo FICTICIO enredado y reescríbelo en frases cortas; compáralo con una versión de un compañero. En la segunda, arma tarjetas con cada expresión latina, su sentido y un ejemplo propio, y repásalas con espaciado de días. En la tercera, lee un contrato sencillo FICTICIO en inglés y subraya los términos que no tienen equivalente exacto.\n\nUsa el laboratorio para ejercicios de reemplazo (frase confusa a frase clara) y la evaluación de cierre para comprobar que explicas con tus palabras los términos y latinismos. Para definiciones oficiales, consulta la Biblioteca del Congreso y el Poder Judicial y anota la fecha de consulta.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
-   "descripcion": "Texto oficial de normas para practicar la lectura jurídica.",
+   "descripcion": "Definiciones legales y texto oficial de las normas.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Sentencias y comunicados para practicar la lectura de fallos.",
+   "descripcion": "Uso del lenguaje jurídico en resoluciones y comunicados judiciales.",
    "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Oficina Judicial Virtual",
-   "descripcion": "Consulta de causas, útil para entender la estructura de las resoluciones.",
-   "url": "https://oficinajudicialvirtual.pjud.cl"
+   "nombre": "Tribunal Constitucional de Chile",
+   "descripcion": "Sentencias que permiten observar cómo se redacta y se razona en una decisión de alto nivel.",
+   "url": "https://www.tcchile.cl"
   },
   {
    "nombre": "Senado de la República",
-   "descripcion": "Información oficial sobre el proceso legislativo, útil para ubicar el contexto de las normas.",
+   "descripcion": "Informes y debates legislativos, útiles para observar el lenguaje con que se redactan las leyes.",
    "url": "https://www.senado.cl"
   }
  ]

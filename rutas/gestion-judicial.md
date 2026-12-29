@@ -3,9 +3,9 @@
 
 # 🗂️ Gestión judicial y de estudios
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -64,25 +64,25 @@ El programa **no** te da experiencia operando un tribunal o un estudio real, ni 
 
 ## 🗺️ Tu ruta en el programa
 
-**Base común:** todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 07 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-07.md), [Módulo 08 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-08.md), [Módulo 77 — Ética y deontología profesional](../curriculum/modulos/modulo-77.md).
+**Base común:** todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md), [Módulo 78 — Ética y deontología profesional](../curriculum/modulos/modulo-78.md).
 
-1. 📚 [**Módulo 76 — Profesiones jurídicas y auxiliares de la justicia**](../curriculum/modulos/modulo-76.md) (clases 76-01 a 76-25). Te sitúa entre las profesiones y auxiliares de la justicia: saber quién actúa, con qué función y con qué límites.
-   Clases clave: [76-08 · Receptores judiciales y funcionarios de tribunales](../curriculum/modulos/modulo-76.md), [76-07 · Notarios, conservadores y archiveros judiciales](../curriculum/modulos/modulo-76.md), [76-10 · Peritos, mediadores y árbitros](../curriculum/modulos/modulo-76.md)
-2. 📚 [**Módulo 77 — Ética y deontología profesional**](../curriculum/modulos/modulo-77.md) (clases 77-01 a 77-17). Es el marco de secreto, conflictos de interés y honorarios que tu estudio o tribunal debe respetar a diario.
-   Clases clave: [77-04 · Secreto profesional y confidencialidad](../curriculum/modulos/modulo-77.md), [77-05 · Conflictos de interés](../curriculum/modulos/modulo-77.md), [77-06 · Honorarios, transparencia y relación con el cliente](../curriculum/modulos/modulo-77.md)
-3. 📚 [**Módulo 78 — Gestión de estudio, clientes y legal operations**](../curriculum/modulos/modulo-78.md) (clases 78-01 a 78-36). Es el módulo más cercano a tu trabajo si gestionas un estudio o un área jurídica: organización, plazos, riesgos y conocimiento.
-   Clases clave: [78-03 · Cartas de encargo y definición del alcance del servicio](../curriculum/modulos/modulo-78.md), [78-05 · Gestión de plazos, agenda y vencimientos](../curriculum/modulos/modulo-78.md), [78-07 · Control de conflictos y gestión de riesgos del estudio](../curriculum/modulos/modulo-78.md)
-4. 📚 [**Módulo 79 — Administración de tribunales, diseño de cortes y Oficina Judicial Virtual**](../curriculum/modulos/modulo-79.md) (clases 79-01 a 79-16). Cubre la administración de tribunales, la tramitación electrónica y las audiencias remotas.
-   Clases clave: [79-01 · Organización y administración de los tribunales en Chile](../curriculum/modulos/modulo-79.md), [79-03 · Gestión de causas y flujo de trabajo del tribunal](../curriculum/modulos/modulo-79.md), [79-07 · Tramitación electrónica de causas](../curriculum/modulos/modulo-79.md), [79-08 · Oficina Judicial Virtual y sus funcionalidades](../curriculum/modulos/modulo-79.md)
-5. 📚 [**Módulo 80 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica**](../curriculum/modulos/modulo-80.md) (clases 80-01 a 80-33). Aporta tecnología, protección de datos y uso responsable de IA en la operación diaria.
-   Clases clave: [80-02 · Automatización de documentos y flujos de trabajo](../curriculum/modulos/modulo-80.md), [80-12 · Protección de datos personales y privacidad en el estudio jurídico](../curriculum/modulos/modulo-80.md), [80-13 · Ciberseguridad y protección de la información del cliente](../curriculum/modulos/modulo-80.md), [80-08 · Verificación humana y responsabilidad por el uso de IA](../curriculum/modulos/modulo-80.md)
+1. 📚 [**Módulo 77 — Profesiones jurídicas y auxiliares de la justicia**](../curriculum/modulos/modulo-77.md) (clases 77-01 a 77-25). Te sitúa entre las profesiones y auxiliares de la justicia: saber quién actúa, con qué función y con qué límites.
+   Clases clave: [77-08 · Receptores judiciales y funcionarios de tribunales](../curriculum/modulos/modulo-77.md), [77-07 · Notarios, conservadores y archiveros judiciales](../curriculum/modulos/modulo-77.md), [77-10 · Peritos, mediadores y árbitros](../curriculum/modulos/modulo-77.md)
+2. 📚 [**Módulo 78 — Ética y deontología profesional**](../curriculum/modulos/modulo-78.md) (clases 78-01 a 78-17). Es el marco de secreto, conflictos de interés y honorarios que tu estudio o tribunal debe respetar a diario.
+   Clases clave: [78-04 · Secreto profesional y confidencialidad](../curriculum/modulos/modulo-78.md), [78-05 · Conflictos de interés](../curriculum/modulos/modulo-78.md), [78-06 · Honorarios, transparencia y relación con el cliente](../curriculum/modulos/modulo-78.md)
+3. 📚 [**Módulo 79 — Gestión de estudio, clientes y legal operations**](../curriculum/modulos/modulo-79.md) (clases 79-01 a 79-36). Es el módulo más cercano a tu trabajo si gestionas un estudio o un área jurídica: organización, plazos, riesgos y conocimiento.
+   Clases clave: [79-03 · Cartas de encargo y definición del alcance del servicio](../curriculum/modulos/modulo-79.md), [79-05 · Gestión de plazos, agenda y vencimientos](../curriculum/modulos/modulo-79.md), [79-07 · Control de conflictos y gestión de riesgos del estudio](../curriculum/modulos/modulo-79.md)
+4. 📚 [**Módulo 80 — Administración de tribunales, diseño de cortes y Oficina Judicial Virtual**](../curriculum/modulos/modulo-80.md) (clases 80-01 a 80-16). Cubre la administración de tribunales, la tramitación electrónica y las audiencias remotas.
+   Clases clave: [80-01 · Organización y administración de los tribunales en Chile](../curriculum/modulos/modulo-80.md), [80-03 · Gestión de causas y flujo de trabajo del tribunal](../curriculum/modulos/modulo-80.md), [80-07 · Tramitación electrónica de causas](../curriculum/modulos/modulo-80.md), [80-08 · Oficina Judicial Virtual y sus funcionalidades](../curriculum/modulos/modulo-80.md)
+5. 📚 [**Módulo 81 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica**](../curriculum/modulos/modulo-81.md) (clases 81-01 a 81-33). Aporta tecnología, protección de datos y uso responsable de IA en la operación diaria.
+   Clases clave: [81-02 · Automatización de documentos y flujos de trabajo](../curriculum/modulos/modulo-81.md), [81-12 · Protección de datos personales y privacidad en el estudio jurídico](../curriculum/modulos/modulo-81.md), [81-13 · Ciberseguridad y protección de la información del cliente](../curriculum/modulos/modulo-81.md), [81-08 · Verificación humana y responsabilidad por el uso de IA](../curriculum/modulos/modulo-81.md)
 
 ### Ampliación
 
-- [Módulo 26 — Procesal civil: teoría general y juicio ordinario](../curriculum/modulos/modulo-26.md): Procesal civil: entender los plazos y etapas que gestionas.
-- [Módulo 29 — Función notarial, registral y fe pública](../curriculum/modulos/modulo-29.md): Función notarial, registral y fe pública, útil para trámites y certificaciones.
-- [Módulo 16 — Transparencia, datos personales y gobierno abierto](../curriculum/modulos/modulo-16.md): Transparencia y datos personales: acceso a información y reserva.
-- [Módulo 82 — Clínica jurídica y expedientes integrales](../curriculum/modulos/modulo-82.md): Clínica jurídica: expedientes integrales para practicar la gestión.
+- [Módulo 27 — Procesal civil: teoría general y juicio ordinario](../curriculum/modulos/modulo-27.md): Procesal civil: entender los plazos y etapas que gestionas.
+- [Módulo 30 — Función notarial, registral y fe pública](../curriculum/modulos/modulo-30.md): Función notarial, registral y fe pública, útil para trámites y certificaciones.
+- [Módulo 17 — Transparencia, datos personales y gobierno abierto](../curriculum/modulos/modulo-17.md): Transparencia y datos personales: acceso a información y reserva.
+- [Módulo 83 — Clínica jurídica y expedientes integrales](../curriculum/modulos/modulo-83.md): Clínica jurídica: expedientes integrales para practicar la gestión.
 
 ### Práctica
 
@@ -120,8 +120,8 @@ El programa no habilita, no certifica y no te coloca en ningún cargo; es materi
 ## 🚀 Siguientes pasos
 
 1. Lee la [Guía del estudiante](../docs/GUIA_DEL_ESTUDIANTE.md) y fija tu calendario de estudio.
-2. Cursa los módulos 01, 07, 08 y 77 en ese orden.
-3. Estudia los módulos 79 y 78 con la plantilla de expediente al lado.
+2. Cursa los módulos 01, 08, 09 y 78 en ese orden.
+3. Estudia los módulos 80 y 79 con la plantilla de expediente al lado.
 4. Haz el laboratorio 5 y luego el 19; anota qué falló.
 5. Elabora tu manual de gestión y evalúalo con la rúbrica.
 6. Consulta los requisitos vigentes del cargo que te interesa en la fuente oficial y planifica el siguiente paso.

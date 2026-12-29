@@ -117,7 +117,7 @@
   }
  ],
  "modulos": {
-  "66": {
+  "67": {
    "resumen": "Recorre el sistema de protección de derechos humanos de las Naciones Unidas: sus principales tratados, los comités que los vigilan, los mecanismos de denuncia y la forma en que Chile los incorpora y rinde cuentas. Sirve para saber a qué órgano acudir y con qué efecto, y cómo se usa este sistema en causas de interés público.",
    "clases": {
     "Concepto y fundamentos de los derechos humanos": "Explica en lenguaje simple qué son los derechos humanos, en qué se fundan y por qué se dicen universales. Sirve de base para todo el módulo.",
@@ -138,7 +138,7 @@
     "Tribunal Europeo de Derechos Humanos y otros sistemas regionales: procedimiento y audiencias": "Compara con el sistema europeo y otros sistemas regionales, y enseña cómo se prepara un caso y una audiencia ante un tribunal regional de derechos humanos."
    }
   },
-  "67": {
+  "68": {
    "resumen": "Estudia el sistema interamericano de derechos humanos, el más cercano para Chile: la Organización de los Estados Americanos, la Convención Americana, la Comisión y la Corte. Enseña cómo se presenta una petición, qué reparaciones ordena la Corte y cómo se cumplen sus decisiones.",
    "clases": {
     "Organización de los Estados Americanos y su sistema de protección": "Explica qué es la organización regional y cómo se organiza su sistema de protección de derechos. Sirve para ubicar a la Comisión y a la Corte dentro de ella.",
@@ -159,7 +159,7 @@
     "Audiencias ante la Comisión y la Corte Interamericanas: preparación y alegato": "Enseña a preparar una audiencia ante la Comisión o la Corte: teoría del caso, orden de la exposición, pruebas y alegato. Usa casos ficticios."
    }
   },
-  "68": {
+  "69": {
    "resumen": "Presenta el derecho internacional público: cómo se crean las normas entre Estados, quiénes son sujetos del Derecho internacional, cómo funcionan los tratados, qué es la responsabilidad del Estado y cómo se resuelven las controversias. Incluye el mar, el medio ambiente, las organizaciones internacionales y la práctica ante tribunales.",
    "clases": {
     "Concepto y evolución del derecho internacional público": "Explica qué es el Derecho internacional público, cómo ha evolucionado y en qué se diferencia del Derecho interno. Sirve para fijar las ideas de base.",
@@ -186,7 +186,7 @@
     "Audiencias orales ante tribunales internacionales: fase escrita y fase oral": "Enseña a preparar la fase escrita y la oral ante un tribunal internacional, con orden de los argumentos y uso de la prueba. Usa casos ficticios."
    }
   },
-  "69": {
+  "70": {
    "resumen": "Estudia qué ocurre cuando un caso privado tiene elementos extranjeros: qué tribunal es competente, qué ley se aplica, cómo se prueba el derecho de otro país y cómo se cooperan los tribunales. Cubre contratos, familia, datos, insolvencia y documentos.",
    "clases": {
     "Objeto y método del derecho internacional privado": "Explica qué problema resuelve esta rama y con qué métodos, y en qué se diferencia del Derecho internacional público.",
@@ -211,7 +211,7 @@
     "Traducción oficial e intérpretes en documentos y actuaciones con elemento extranjero": "Explica quién puede hacer traducciones oficiales y cómo se usan intérpretes en audiencias y trámites, para evitar errores que afecten derechos."
    }
   },
-  "70": {
+  "71": {
    "resumen": "Estudia los crímenes que preocupan a toda la humanidad y las reglas que limitan la guerra: Corte Penal Internacional, genocidio, lesa humanidad, crímenes de guerra, extradición, Convenios de Ginebra y justicia transicional en Chile. Sirve para entender cuándo y cómo se persigue a las personas más allá de las fronteras.",
    "clases": {
     "Origen del derecho penal internacional y tribunales ad hoc": "Cuenta cómo nació la justicia penal internacional y cómo funcionaron los tribunales creados para casos específicos.",
@@ -235,7 +235,7 @@
     "Caso práctico FICTICIO: admisibilidad ante la Corte Penal Internacional y persecución en Chile (complementariedad)": "Propone un caso inventado para analizar si la Corte puede intervenir o si debe perseguir Chile, aplicando la idea de complementariedad."
    }
   },
-  "71": {
+  "72": {
    "resumen": "Presenta el comercio entre países, la protección de las inversiones y el arbitraje como forma de resolver conflictos. Cubre la Organización Mundial del Comercio, tratados de libre comercio, aduanas, compraventa internacional, medios de pago y laudos arbitrales, con ejemplos ficticios.",
    "clases": {
     "Organización Mundial del Comercio y sus acuerdos": "Explica qué hace esta organización, sus principios básicos y cómo se resuelven diferencias entre países.",
@@ -256,7 +256,7 @@
     "Zonas francas y otros regímenes aduaneros especiales: beneficios, control y deberes de los usuarios": "Explica qué son estos regímenes especiales, qué beneficios dan y qué obligaciones y controles tienen los usuarios."
    }
   },
-  "72": {
+  "73": {
    "resumen": "Compara distintos sistemas jurídicos para entender el propio con distancia. Parte de las familias jurídicas, el civil law y el common law, y recorre en detalle las audiencias, el discovery y el proceso penal de Estados Unidos, así como la organización judicial de varios países. Es un módulo de estudio comparado, no un manual para ejercer fuera de Chile.",
    "clases": {
     "Objeto y método del derecho comparado": "Explica qué es comparar sistemas jurídicos, para qué sirve y cuáles son los cuidados del método, como evitar traducir mal las instituciones.",

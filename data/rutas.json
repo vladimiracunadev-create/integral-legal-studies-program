@@ -11,7 +11,8 @@
    5,
    6,
    7,
-   8
+   8,
+   9
   ],
   "emoji": "🧱"
  },
@@ -21,19 +22,19 @@
   "para": "Quien quiere representar y litigar con método",
   "modulos": [
    1,
-   4,
-   7,
+   5,
    8,
-   26,
+   9,
    27,
-   33,
+   28,
    34,
-   73,
+   35,
    74,
    75,
-   82,
+   76,
    83,
-   95
+   84,
+   96
   ],
   "emoji": "⚔️"
  },
@@ -42,7 +43,6 @@
   "nombre": "Fiscalía",
   "para": "Quien quiere dirigir la investigación y sostener la acusación",
   "modulos": [
-   30,
    31,
    32,
    33,
@@ -56,7 +56,8 @@
    41,
    42,
    43,
-   75
+   44,
+   76
   ],
   "emoji": "🏛️"
  },
@@ -65,16 +66,16 @@
   "nombre": "Defensa penal",
   "para": "Quien quiere defender con garantías y teoría del caso",
   "modulos": [
-   30,
    31,
    32,
    33,
    34,
    35,
-   39,
-   43,
-   74,
-   75
+   36,
+   40,
+   44,
+   75,
+   76
   ],
   "emoji": "🛡️"
  },
@@ -83,24 +84,24 @@
   "nombre": "Judicatura",
   "para": "Quien se prepara para decidir y fundamentar",
   "modulos": [
-   9,
    10,
    11,
-   23,
-   26,
+   12,
+   24,
    27,
-   30,
-   33,
+   28,
+   31,
    34,
-   44,
-   73,
-   75,
+   35,
+   45,
+   74,
    76,
-   79,
-   81,
-   86,
-   93,
-   95
+   77,
+   80,
+   82,
+   87,
+   94,
+   96
   ],
   "emoji": "⚖️"
  },
@@ -109,15 +110,16 @@
   "nombre": "Civil",
   "para": "Quien trabaja personas, bienes, contratos, responsabilidad y ejecución",
   "modulos": [
-   17,
+   3,
    18,
    19,
    20,
    21,
    22,
-   26,
+   23,
    27,
-   28
+   28,
+   29
   ],
   "emoji": "📘"
  },
@@ -126,16 +128,16 @@
   "nombre": "Familia",
   "para": "Quien trabaja familia, infancia, violencia intrafamiliar y sucesiones",
   "modulos": [
-   17,
-   23,
+   18,
    24,
    25,
    26,
    27,
    28,
-   39,
-   43,
-   86
+   29,
+   40,
+   44,
+   87
   ],
   "emoji": "👪"
  },
@@ -144,11 +146,11 @@
   "nombre": "Laboral",
   "para": "Quien trabaja relaciones laborales, proceso y seguridad social",
   "modulos": [
-   44,
    45,
    46,
-   61,
-   87
+   47,
+   62,
+   88
   ],
   "emoji": "👷"
  },
@@ -157,13 +159,13 @@
   "nombre": "Corporativo y M&A",
   "para": "Quien asesora empresas, sociedades y operaciones",
   "modulos": [
-   47,
    48,
    49,
    50,
-   53,
+   51,
    54,
-   56
+   55,
+   57
   ],
   "emoji": "💼"
  },
@@ -172,11 +174,11 @@
   "nombre": "Compliance y derecho penal económico",
   "para": "Quien previene y responde a delitos económicos y corrupción",
   "modulos": [
-   41,
    42,
-   53,
+   43,
    54,
-   80
+   55,
+   81
   ],
   "emoji": "✅"
  },
@@ -185,9 +187,9 @@
   "nombre": "Tributario",
   "para": "Quien trabaja derecho tributario y su litigación",
   "modulos": [
-   51,
    52,
-   53
+   53,
+   54
   ],
   "emoji": "🧾"
  },
@@ -196,11 +198,11 @@
   "nombre": "Administrativo",
   "para": "Quien trabaja Administración, sanciones y contratación pública",
   "modulos": [
-   12,
    13,
    14,
    15,
-   16
+   16,
+   17
   ],
   "emoji": "🏢"
  },
@@ -209,13 +211,13 @@
   "nombre": "Ambiental",
   "para": "Quien trabaja ambiente, aguas, minería, energía y urbanismo",
   "modulos": [
-   13,
    14,
-   57,
+   15,
    58,
    59,
-   90,
-   94
+   60,
+   91,
+   95
   ],
   "emoji": "🌿"
  },
@@ -224,9 +226,9 @@
   "nombre": "Sanitario",
   "para": "Quien trabaja salud, bioética y responsabilidad médica",
   "modulos": [
-   38,
-   60,
-   61
+   39,
+   61,
+   62
   ],
   "emoji": "🩺"
  },
@@ -235,9 +237,9 @@
   "nombre": "Propiedad intelectual",
   "para": "Quien trabaja marcas, patentes, autoría y medios",
   "modulos": [
-   62,
    63,
-   80
+   64,
+   81
   ],
   "emoji": "💡"
  },
@@ -246,11 +248,11 @@
   "nombre": "Financiero y fintech",
   "para": "Quien trabaja banca, valores, seguros, competencia y consumo",
   "modulos": [
-   41,
-   54,
+   42,
    55,
    56,
-   80
+   57,
+   81
   ],
   "emoji": "🏦"
  },
@@ -259,13 +261,13 @@
   "nombre": "Internacional y derechos humanos",
   "para": "Quien trabaja sistemas internacionales, tratados y comparado",
   "modulos": [
-   66,
    67,
    68,
    69,
    70,
    71,
-   72
+   72,
+   73
   ],
   "emoji": "🌎"
  },
@@ -274,13 +276,13 @@
   "nombre": "Criminalística y forense",
   "para": "Quien trabaja investigación, evidencia, peritajes y ciencias forenses",
   "modulos": [
-   36,
    37,
    38,
    39,
-   42,
-   75,
-   93
+   40,
+   43,
+   76,
+   94
   ],
   "emoji": "🔬"
  },
@@ -295,10 +297,11 @@
    5,
    6,
    7,
-   72,
+   8,
    73,
-   81,
-   92
+   74,
+   82,
+   93
   ],
   "emoji": "🎓"
  },
@@ -307,14 +310,14 @@
   "nombre": "Notarial y registral",
   "para": "Quien trabaja notarías, conservadores y fe pública",
   "modulos": [
-   8,
-   17,
-   22,
+   9,
+   18,
    23,
-   25,
-   29,
-   59,
-   76
+   24,
+   26,
+   30,
+   60,
+   77
   ],
   "emoji": "🖋️"
  },
@@ -323,11 +326,11 @@
   "nombre": "LegalTech e IA",
   "para": "Quien diseña o evalúa tecnología jurídica",
   "modulos": [
-   16,
-   42,
-   63,
-   79,
-   80
+   17,
+   43,
+   64,
+   80,
+   81
   ],
   "emoji": "💻"
  },
@@ -336,11 +339,11 @@
   "nombre": "Gestión judicial y de estudios",
   "para": "Quien administra tribunales, estudios y servicios jurídicos",
   "modulos": [
-   76,
    77,
    78,
    79,
-   80
+   80,
+   81
   ],
   "emoji": "🗂️"
  },
@@ -349,13 +352,13 @@
   "nombre": "Árbitro y mediador",
   "para": "Quien resuelve o facilita la solución de conflictos fuera del juicio ordinario",
   "modulos": [
-   19,
    20,
-   28,
-   48,
-   71,
-   74,
-   77
+   21,
+   29,
+   49,
+   72,
+   75,
+   78
   ],
   "emoji": "🤝"
  },
@@ -364,13 +367,13 @@
   "nombre": "Perito judicial",
   "para": "Quien aporta conocimiento técnico especializado al proceso",
   "modulos": [
-   33,
-   37,
+   34,
    38,
-   42,
-   53,
-   75,
-   93
+   39,
+   43,
+   54,
+   76,
+   94
   ],
   "emoji": "🔍"
  },
@@ -379,12 +382,12 @@
   "nombre": "Policía y análisis de investigación",
   "para": "Quien participa en la investigación penal bajo dirección del Ministerio Público",
   "modulos": [
-   33,
-   35,
+   34,
    36,
    37,
-   40,
-   42
+   38,
+   41,
+   43
   ],
   "emoji": "🚓"
  },
@@ -393,14 +396,14 @@
   "nombre": "Asesor legislativo",
   "para": "Quien analiza, redacta y evalúa proyectos de ley y normativa",
   "modulos": [
-   8,
    9,
-   12,
+   10,
    13,
-   16,
-   73,
-   84,
-   91
+   14,
+   17,
+   74,
+   85,
+   92
   ],
   "emoji": "📜"
  },
@@ -409,12 +412,12 @@
   "nombre": "Derecho electoral y político",
   "para": "quien trabaja elecciones, partidos, financiamiento político y participación ciudadana",
   "modulos": [
-   9,
    10,
    11,
    12,
-   84,
-   92
+   13,
+   85,
+   93
   ],
   "emoji": "🗳️"
  },
@@ -423,13 +426,13 @@
   "nombre": "Pueblos indígenas y derechos de grupos",
   "para": "quien trabaja derechos indígenas, consulta, tierras y pluralismo jurídico",
   "modulos": [
-   9,
    10,
-   57,
+   11,
    58,
-   66,
+   59,
    67,
-   85
+   68,
+   86
   ],
   "emoji": "🪶"
  },
@@ -438,13 +441,13 @@
   "nombre": "Género y no discriminación",
   "para": "quien trabaja igualdad, violencia contra las mujeres y perspectiva de género en la decisión judicial",
   "modulos": [
-   10,
-   23,
+   11,
    24,
-   39,
-   44,
-   66,
-   86
+   25,
+   40,
+   45,
+   67,
+   87
   ],
   "emoji": "🟣"
  },
@@ -453,11 +456,11 @@
   "nombre": "Previsión social y pensiones",
   "para": "quien trabaja pensiones, seguridad social y litigación previsional",
   "modulos": [
-   44,
    45,
    46,
-   61,
-   87
+   47,
+   62,
+   88
   ],
   "emoji": "🧓"
  },
@@ -466,11 +469,11 @@
   "nombre": "Organizaciones sin fines de lucro",
   "para": "quien asesora fundaciones, corporaciones y organizaciones de la sociedad civil",
   "modulos": [
-   12,
-   15,
-   17,
-   47,
-   88
+   13,
+   16,
+   18,
+   48,
+   89
   ],
   "emoji": "🤲"
  },
@@ -479,12 +482,12 @@
   "nombre": "Defensa nacional y justicia militar",
   "para": "quien trabaja en defensa, seguridad pública y jurisdicción militar",
   "modulos": [
-   9,
    10,
    11,
-   30,
-   70,
-   89
+   12,
+   31,
+   71,
+   90
   ],
   "emoji": "🎖️"
  },
@@ -493,12 +496,12 @@
   "nombre": "Recursos naturales, pesca y mar",
   "para": "quien trabaja pesca, acuicultura, recursos forestales y del mar",
   "modulos": [
-   13,
-   57,
+   14,
    58,
-   64,
+   59,
    65,
-   90
+   66,
+   91
   ],
   "emoji": "🐟"
  },
@@ -507,13 +510,13 @@
   "nombre": "Políticas públicas y análisis económico",
   "para": "quien diseña, evalúa o litiga políticas públicas con datos y análisis económico",
   "modulos": [
-   12,
    13,
-   15,
-   56,
-   91,
+   14,
+   16,
+   57,
    92,
-   93
+   93,
+   94
   ],
   "emoji": "📊"
  },
@@ -522,12 +525,12 @@
   "nombre": "Emergencias y protección civil",
   "para": "quien trabaja catástrofes, estados de excepción, reparación y reconstrucción",
   "modulos": [
-   12,
    13,
-   21,
-   55,
-   59,
-   94
+   14,
+   22,
+   56,
+   60,
+   95
   ],
   "emoji": "🚨"
  },
@@ -536,12 +539,12 @@
   "nombre": "Abogado municipal",
   "para": "quien asesora a municipalidades, concejos y alcaldías en juicios, sumarios y contratación",
   "modulos": [
-   12,
    13,
    14,
    15,
    16,
-   59
+   17,
+   60
   ],
   "emoji": "🏘️"
  },
@@ -550,16 +553,16 @@
   "nombre": "Abogado del Estado y defensa fiscal",
   "para": "quien defiende al Fisco y a órganos públicos en juicios",
   "modulos": [
-   13,
    14,
    15,
-   21,
-   26,
+   16,
+   22,
    27,
-   50,
+   28,
    51,
    52,
-   74
+   53,
+   75
   ],
   "emoji": "🏛️"
  },
@@ -568,13 +571,13 @@
   "nombre": "Defensor de la niñez",
   "para": "quien protege a niñas, niños y adolescentes ante la Administración y los tribunales",
   "modulos": [
-   10,
-   23,
+   11,
    24,
-   43,
-   61,
-   66,
-   67
+   25,
+   44,
+   62,
+   67,
+   68
   ],
   "emoji": "🧒"
  },
@@ -583,14 +586,14 @@
   "nombre": "Juez de policía local",
   "para": "quien resuelve infracciones de tránsito, consumo y contravenciones municipales",
   "modulos": [
-   13,
    14,
    15,
-   26,
-   56,
-   59,
-   73,
-   75
+   16,
+   27,
+   57,
+   60,
+   74,
+   76
   ],
   "emoji": "🚦"
  },
@@ -599,13 +602,13 @@
   "nombre": "Fiscalizador y conciliador laboral",
   "para": "quien fiscaliza el cumplimiento laboral y media en la Dirección del Trabajo",
   "modulos": [
-   13,
    14,
-   28,
-   44,
+   15,
+   29,
    45,
    46,
-   61
+   47,
+   62
   ],
   "emoji": "📋"
  },
@@ -614,15 +617,15 @@
   "nombre": "Abogado interno de empresa",
   "para": "quien dirige el área jurídica de una empresa y coordina abogados externos",
   "modulos": [
-   47,
    48,
-   53,
-   56,
-   62,
-   77,
+   49,
+   54,
+   57,
+   63,
    78,
-   80,
-   95
+   79,
+   81,
+   96
   ],
   "emoji": "🏢"
  },
@@ -631,15 +634,15 @@
   "nombre": "Derechos humanos y litigio de interés público",
   "para": "quien litiga causas de derechos y de interés general ante tribunales nacionales e internacionales",
   "modulos": [
-   9,
    10,
    11,
-   66,
+   12,
    67,
    68,
-   70,
-   74,
-   82
+   69,
+   71,
+   75,
+   83
   ],
   "emoji": "✊"
  },
@@ -648,11 +651,11 @@
   "nombre": "Abogado migratorio",
   "para": "quien asesora a personas migrantes y refugiadas en residencia, expulsión y asilo",
   "modulos": [
-   10,
-   13,
-   61,
-   66,
-   69
+   11,
+   14,
+   62,
+   67,
+   70
   ],
   "emoji": "🧳"
  },
@@ -661,12 +664,12 @@
   "nombre": "Abogado de víctimas y querellante",
   "para": "quien representa a víctimas de delitos y participa como querellante en el proceso penal",
   "modulos": [
-   10,
-   24,
-   33,
-   35,
-   39,
-   86
+   11,
+   25,
+   34,
+   36,
+   40,
+   87
   ],
   "emoji": "🕊️"
  },
@@ -675,12 +678,12 @@
   "nombre": "Liquidador, veedor y asesor concursal",
   "para": "quien actúa en procedimientos de insolvencia, reorganización y liquidación de empresas y personas",
   "modulos": [
-   19,
-   26,
+   20,
    27,
-   47,
-   50,
-   53
+   28,
+   48,
+   51,
+   54
   ],
   "emoji": "⚓"
  },
@@ -689,12 +692,12 @@
   "nombre": "Abogado de superintendencias y reguladores",
   "para": "quien trabaja en organismos fiscalizadores y reguladores de sectores económicos",
   "modulos": [
-   13,
    14,
-   54,
+   15,
    55,
    56,
-   57
+   57,
+   58
   ],
   "emoji": "🔎"
  },
@@ -703,13 +706,27 @@
   "nombre": "Comunicación y persuasión jurídica",
   "para": "quien quiere convencer con método: hablar, escribir, negociar y llevar un caso a instancias superiores",
   "modulos": [
-   4,
-   28,
-   73,
+   5,
+   29,
    74,
    75,
-   95
+   76,
+   96
   ],
   "emoji": "🗣️"
+ },
+ {
+  "id": "derecho-romano",
+  "nombre": "Derecho romano y tradición civil",
+  "para": "quien quiere especializarse en Derecho romano, sus fuentes y su paso al Derecho civil",
+  "modulos": [
+   1,
+   2,
+   3,
+   6,
+   8,
+   73
+  ],
+  "emoji": "🏺"
  }
 ]

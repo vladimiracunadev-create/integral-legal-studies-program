@@ -1,89 +1,89 @@
 {
- "de_que_trata": "Este módulo reúne cuatro piezas que organizan el uso del poder y del dinero público: la contratación pública, las municipalidades, la probidad y la Contraloría. Comienza con los principios de la contratación pública (transparencia, competencia, igualdad de los oferentes), luego estudia la licitación pública y el trato directo como formas de elegir a quien contrata con el Estado, y sigue con la ejecución y el término de los contratos administrativos.\n\nEl tramo municipal explica qué es una municipalidad, qué funciones tiene y cómo se controlan sus actos, incluido el reclamo de ilegalidad municipal, y cómo se otorgan patentes, derechos y permisos locales. A continuación entra en la probidad: inhabilidades e incompatibilidades, nepotismo, y el uso de bienes y recursos públicos con fines particulares.\n\nCierra con el control: la Contraloría General de la República y el juicio de cuentas, es decir, cómo se examina y se responde por la gestión de fondos. Sirve tanto a quien postula como proveedor del Estado, como a quien trabaja en un municipio o servicio y quiere actuar dentro de la ley.",
- "por_que_aqui": "Requiere Derecho administrativo general, que da el vocabulario de acto, procedimiento y control. También se relaciona con Orgánica del Estado, porque el presupuesto y la hacienda pública son su contexto.\n\nEs el módulo donde se aplica en concreto la idea de legalidad y control, y prepara a quienes seguirán con Transparencia y datos personales, con Derecho penal económico y de funcionarios públicos (delitos de cohecho y fraude), y con las áreas de compliance. Por eso se ubica después de lo administrativo general y antes de los sectores regulados.",
- "antes_de_empezar": "No necesitas saber de licitaciones. Tampoco es un módulo contable: se enfoca en reglas jurídicas, no en cálculos. Mira con atención los verbos que emplea cada norma (podrá, deberá, no podrá), porque marcan lo obligatorio, lo permitido y lo prohibido.\n\nCuida la ética desde el principio: se estudia la probidad para cumplirla, y los ejemplos son siempre FICTICIOS, sin referencias a casos o personas reales. Los textos exactos, montos y plazos se verifican en la fuente oficial al desarrollar cada clase.",
+ "de_que_trata": "Este módulo trata de dos caras de la misma moneda: cómo castiga la Administración y cómo responde el Estado cuando causa daño. Parte con la potestad sancionadora de la Administración y los límites que la rodean: legalidad, tipicidad, proporcionalidad, derecho a defensa y presunción de inocencia, que se trasladan, con matices, desde el Derecho penal.\n\nLuego estudia las superintendencias y los órganos fiscalizadores, que son quienes aplican buena parte de las sanciones administrativas, y cómo se tramitan sus procedimientos. Una parte importante se dedica a las inspecciones, visitas y reuniones de fiscalización, y a las reuniones con organismos reguladores, que se ven desde la práctica y la conducta correcta del fiscalizado.\n\nLa segunda mitad analiza la responsabilidad del Estado: por actividad ilícita, por actividad lícita que produce un sacrificio especial, y la responsabilidad administrativa de los funcionarios. Sirve a quien estudia cómo se fiscaliza a las empresas reguladas, a quien trabaja en un servicio público y a quien reclama un daño causado por el Estado.",
+ "por_que_aqui": "Parte de Derecho administrativo general, del que toma el acto administrativo, el procedimiento y el control judicial. Sin eso no se entiende qué es una sanción administrativa ni cómo se impugna.\n\nEs el paso previo a materias reguladas (sectores financieros, ambiente, consumo, competencia) del bloque de sectores regulados, y se conecta con Derecho penal, de donde provienen los principios que aquí se adaptan. También da herramientas para el módulo de Contratación pública y Contraloría, donde las responsabilidades de funcionarios son frecuentes.",
+ "antes_de_empezar": "No hace falta experiencia en fiscalización. Conviene tener claros dos conceptos de módulos anteriores: legalidad y debido proceso. Piensa en sanciones administrativas como multas, clausuras o amonestaciones, y en cómo se justifican.\n\nPara las clases prácticas sobre inspecciones y reuniones, el módulo enseña conductas ordenadas y respetuosas con la ley, nunca tácticas para ocultar información. Los ejemplos son FICTICIOS, y las normas concretas y los plazos se verifican en fuente oficial al desarrollar cada clase.",
  "conceptos_clave": [
   {
-   "titulo": "Licitación pública",
-   "texto": "Es el procedimiento en que el Estado invita a competir a los interesados y elige la mejor oferta con criterios conocidos de antemano. Imagina un concurso FICTICIO con bases públicas: todos compiten con las mismas reglas."
+   "titulo": "Potestad sancionadora",
+   "texto": "Es la facultad de la Administración de imponer sanciones por infracciones a normas que fiscaliza. Como un árbitro FICTICIO que sanciona faltas, pero solo las previstas en el reglamento y con derecho a defensa."
   },
   {
-   "titulo": "Trato directo",
-   "texto": "Es una excepción: el Estado contrata sin licitar, solo en casos que la norma permite y que deben justificarse. No es un atajo para evitar competir."
+   "titulo": "Tipicidad en lo administrativo",
+   "texto": "La conducta sancionable debe estar descrita en la norma con suficiente claridad. Se aplica con más flexibilidad que en lo penal, pero no desaparece."
   },
   {
-   "titulo": "Probidad administrativa",
-   "texto": "Es conducir la función pública con honestidad y preferencia por el interés general sobre el particular. Incluye evitar conflictos de interés."
+   "titulo": "Proporcionalidad",
+   "texto": "La sanción debe guardar relación con la gravedad de la infracción y las circunstancias del caso. Una multa desproporcionada puede impugnarse."
   },
   {
-   "titulo": "Municipalidad",
-   "texto": "Es el órgano local que administra la comuna y presta servicios a la comunidad. Tiene funciones propias, patrimonio y controles específicos."
+   "titulo": "Responsabilidad extracontractual del Estado",
+   "texto": "Es la obligación de reparar daños que causa la actividad del Estado fuera de un contrato. Exige analizar el hecho, el daño y la relación causal con el órgano."
   },
   {
-   "titulo": "Contraloría y juicio de cuentas",
-   "texto": "La Contraloría controla la legalidad de los actos y examina la gestión de fondos públicos. El juicio de cuentas busca determinar responsabilidades por pérdidas o mal uso."
+   "titulo": "Sacrificio especial",
+   "texto": "Aun cuando el Estado actúe de forma lícita, puede deber una reparación si un particular soporta una carga que los demás no soportan. Es una idea de igualdad ante las cargas públicas."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Pensar que la licitación es solo papeleo",
-   "correccion": "Es una garantía de igualdad y de buen uso de recursos públicos."
+   "error": "Pensar que la sanción administrativa no exige defensa",
+   "correccion": "Se rige por garantías de debido proceso, que se adaptan al ámbito administrativo."
   },
   {
-   "error": "Usar el trato directo por comodidad",
-   "correccion": "Solo procede en los casos que la norma autoriza, con fundamento escrito."
+   "error": "Confundir sanción administrativa con pena",
+   "correccion": "Tienen órganos, procedimientos y fines distintos, aunque comparten principios."
   },
   {
-   "error": "Creer que el municipio es completamente autónomo",
-   "correccion": "Está sujeto a la ley y al control de la Contraloría y de los tribunales."
+   "error": "Creer que el Estado nunca responde si actúa conforme a la ley",
+   "correccion": "Puede deber reparación por sacrificios especiales y por daños de su actividad."
   },
   {
-   "error": "Confundir probidad con no cometer delitos",
-   "correccion": "La probidad exige más: evitar conflictos de interés y actuar con imparcialidad."
+   "error": "Pensar que la responsabilidad del funcionario y la del Estado son lo mismo",
+   "correccion": "Son regímenes distintos que pueden coexistir."
   },
   {
-   "error": "Dar por segura la vigencia de un monto o umbral",
-   "correccion": "Los montos y umbrales se verifican en la fuente oficial vigente."
+   "error": "Recibir una fiscalización sin preparación",
+   "correccion": "Conviene saber qué se puede pedir, qué debe entregarse y cómo registrar lo que ocurre."
   },
   {
-   "error": "Ignorar el plazo del reclamo de ilegalidad",
-   "correccion": "Los plazos son breves y se verifican al preparar el caso."
+   "error": "Impugnar fuera de plazo",
+   "correccion": "Los plazos son breves; se verifican en la fuente oficial al preparar el caso."
   }
  ],
  "al_terminar": [
-  "Explicarás los principios de la contratación pública y por qué importan.",
-  "Distinguirás licitación pública, licitación privada y trato directo.",
-  "Seguirás el ciclo de un contrato administrativo desde su adjudicación hasta su término.",
-  "Describirás las funciones de la municipalidad y la vía para reclamar sus actos.",
-  "Reconocerás inhabilidades, incompatibilidades y conflictos de interés en un caso ficticio.",
-  "Explicarás el rol de la Contraloría y del juicio de cuentas."
+  "Explicarás los límites de la potestad sancionadora de la Administración.",
+  "Analizarás la tipicidad y proporcionalidad de una sanción administrativa ficticia.",
+  "Identificarás las funciones de las superintendencias y órganos fiscalizadores.",
+  "Distinguirás la responsabilidad del Estado por actividad ilícita y por actividad lícita.",
+  "Diferenciarás responsabilidad del Estado y responsabilidad de funcionarios.",
+  "Prepararás con orden una visita de fiscalización o una reunión con un regulador."
  ],
- "como_estudiar": "Haz un esquema del ciclo de contratación: necesidad, bases, publicación, ofertas, evaluación, adjudicación, contrato, ejecución, término. Luego avanza por las clases agregando a cada etapa los riesgos y los controles.\n\nPara probidad, practica con una lista de situaciones FICTICIAS (un funcionario inventado que contrata a un pariente, otro que usa un vehículo fiscal para un viaje personal) y decide en cada una qué norma se afectaría y qué control actuaría. En el laboratorio verás ejemplos guiados, y la evaluación de cierre comprueba que distingues licitación, trato directo y probidad. Consulta siempre las fuentes oficiales y anota la fecha de consulta.",
+ "como_estudiar": "Haz una tabla comparando sanción penal y sanción administrativa en cinco puntos: órgano, principios, procedimiento, finalidad y recursos. Luego trabaja con un caso FICTICIO: una empresa inventada recibe una fiscalización. Escribe qué documentos debe tener ordenados, qué derecho tiene, cómo se levanta un acta y qué recursos hay.\n\nEn el tramo de responsabilidad, analiza dos casos ficticios (uno de daño por falta de servicio y otro de sacrificio especial) con la secuencia hecho-daño-causalidad. En el laboratorio repetirás estos ejercicios; con la evaluación de cierre comprobarás que puedes distinguir ambos tipos de responsabilidad. Verifica las normas en fuente oficial con fecha de consulta.",
  "fuentes": [
   {
    "nombre": "Contraloría General de la República",
-   "descripcion": "Dictámenes, control y juicio de cuentas.",
+   "descripcion": "Control de legalidad y responsabilidad administrativa.",
    "url": "https://www.contraloria.cl"
   },
   {
+   "nombre": "Consejo de Defensa del Estado",
+   "descripcion": "Representación y defensa del Estado en demandas de responsabilidad.",
+   "url": "https://www.cde.cl"
+  },
+  {
    "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
-   "descripcion": "Normas oficiales de contratación y municipalidades.",
+   "descripcion": "Normas oficiales sobre procedimiento sancionador.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Consejo para la Transparencia",
-   "descripcion": "Transparencia activa y acceso a la información sobre la gestión de los organismos públicos, incluida su contratación; el portal de compras públicas se verifica en la fuente oficial.",
-   "url": "https://www.consejotransparencia.cl"
-  },
-  {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Tribunales que conocen reclamos municipales.",
+   "descripcion": "Tribunales que revisan sanciones y responsabilidad del Estado.",
    "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Diario Oficial",
-   "descripcion": "Publicación oficial de normas y decretos que afectan la contratación y los municipios.",
-   "url": "https://www.diariooficial.interior.gob.cl"
+   "nombre": "Comisión para el Mercado Financiero",
+   "descripcion": "Ejemplo de órgano fiscalizador con procedimiento sancionatorio público.",
+   "url": "https://www.cmfchile.cl"
   }
  ]
 }

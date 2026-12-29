@@ -3,9 +3,9 @@
 
 # 👷 Laboral
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -60,25 +60,25 @@ El programa te da la estructura y los casos ficticios. **No** te da experiencia 
 
 ## 🗺️ Tu ruta en el programa
 
-Base común: todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md) y [77](../curriculum/modulos/modulo-77.md) (pensamiento jurídico, investigación y citación, fuentes chilenas y vigencia, ética profesional). Luego, en orden numérico:
+Base común: todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md), [09](../curriculum/modulos/modulo-09.md) y [78](../curriculum/modulos/modulo-78.md) (pensamiento jurídico, investigación y citación, fuentes chilenas y vigencia, ética profesional). Luego, en orden numérico:
 
-1. 📚 [**Módulo 44 — Derecho del trabajo individual**](../curriculum/modulos/modulo-44.md) (clases 44-01 a 44-32). Es el núcleo individual: subordinación, contratos, subcontratación y despido.
-   Clases clave: [44-04 · Subordinación, dependencia y primacía de la realidad](../curriculum/modulos/modulo-44.md), [44-17 · Subcontratación, suministro de trabajadores y responsabilidad del mandante](../curriculum/modulos/modulo-44.md), [44-23 · Despido injustificado, indemnizaciones y tutela laboral](../curriculum/modulos/modulo-44.md)
-1. 📚 [**Módulo 45 — Derecho colectivo del trabajo**](../curriculum/modulos/modulo-45.md) (clases 45-01 a 45-17). Derechos colectivos y estándares de la OIT.
-   Clases clave: [45-01 · Libertad sindical y estándares de la OIT](../curriculum/modulos/modulo-45.md), [45-03 · Fuero sindical y protección de dirigentes](../curriculum/modulos/modulo-45.md), [45-05 · Negociación colectiva: titulares y procedimiento reglado](../curriculum/modulos/modulo-45.md)
-1. 📚 [**Módulo 46 — Proceso laboral, seguridad social y riesgos del trabajo**](../curriculum/modulos/modulo-46.md) (clases 46-01 a 46-26). Proceso laboral, cobranza y seguridad social: cómo se hace efectivo el derecho.
-   Clases clave: [46-03 · Procedimiento monitorio](../curriculum/modulos/modulo-46.md), [46-05 · Prueba en el proceso laboral](../curriculum/modulos/modulo-46.md), [46-13 · Accidentes del trabajo y enfermedades profesionales](../curriculum/modulos/modulo-46.md)
-1. 📚 [**Módulo 61 — Educación, discapacidad, personas mayores y migración**](../curriculum/modulos/modulo-61.md) (clases 61-01 a 61-18). Discapacidad, personas mayores y migración: grupos con protección especial en el trabajo.
-   Clases clave: [61-05 · Convención sobre los Derechos de las Personas con Discapacidad](../curriculum/modulos/modulo-61.md), [61-07 · Accesibilidad universal y no discriminación](../curriculum/modulos/modulo-61.md), [61-09 · Maltrato, cuidados y mandato de salvaguarda en la vejez](../curriculum/modulos/modulo-61.md)
-1. 📚 [**Módulo 87 — Previsión social y sistema de pensiones**](../curriculum/modulos/modulo-87.md) (clases 87-01 a 87-17). Cubre pensiones, salud previsional, cesantía y reclamaciones previsionales que acompañan la relación laboral.
-   Clases clave: [87-03 · Sistema de capitalización individual y administradoras de fondos](../curriculum/modulos/modulo-87.md), [87-05 · Pensión de vejez: requisitos, modalidades y retiro programado](../curriculum/modulos/modulo-87.md), [87-12 · Reclamaciones previsionales y litigación ante tribunales](../curriculum/modulos/modulo-87.md)
+1. 📚 [**Módulo 45 — Derecho del trabajo individual**](../curriculum/modulos/modulo-45.md) (clases 45-01 a 45-32). Es el núcleo individual: subordinación, contratos, subcontratación y despido.
+   Clases clave: [45-04 · Subordinación, dependencia y primacía de la realidad](../curriculum/modulos/modulo-45.md), [45-17 · Subcontratación, suministro de trabajadores y responsabilidad del mandante](../curriculum/modulos/modulo-45.md), [45-23 · Despido injustificado, indemnizaciones y tutela laboral](../curriculum/modulos/modulo-45.md)
+1. 📚 [**Módulo 46 — Derecho colectivo del trabajo**](../curriculum/modulos/modulo-46.md) (clases 46-01 a 46-17). Derechos colectivos y estándares de la OIT.
+   Clases clave: [46-01 · Libertad sindical y estándares de la OIT](../curriculum/modulos/modulo-46.md), [46-03 · Fuero sindical y protección de dirigentes](../curriculum/modulos/modulo-46.md), [46-05 · Negociación colectiva: titulares y procedimiento reglado](../curriculum/modulos/modulo-46.md)
+1. 📚 [**Módulo 47 — Proceso laboral, seguridad social y riesgos del trabajo**](../curriculum/modulos/modulo-47.md) (clases 47-01 a 47-26). Proceso laboral, cobranza y seguridad social: cómo se hace efectivo el derecho.
+   Clases clave: [47-03 · Procedimiento monitorio](../curriculum/modulos/modulo-47.md), [47-05 · Prueba en el proceso laboral](../curriculum/modulos/modulo-47.md), [47-13 · Accidentes del trabajo y enfermedades profesionales](../curriculum/modulos/modulo-47.md)
+1. 📚 [**Módulo 62 — Educación, discapacidad, personas mayores y migración**](../curriculum/modulos/modulo-62.md) (clases 62-01 a 62-18). Discapacidad, personas mayores y migración: grupos con protección especial en el trabajo.
+   Clases clave: [62-05 · Convención sobre los Derechos de las Personas con Discapacidad](../curriculum/modulos/modulo-62.md), [62-07 · Accesibilidad universal y no discriminación](../curriculum/modulos/modulo-62.md), [62-09 · Maltrato, cuidados y mandato de salvaguarda en la vejez](../curriculum/modulos/modulo-62.md)
+1. 📚 [**Módulo 88 — Previsión social y sistema de pensiones**](../curriculum/modulos/modulo-88.md) (clases 88-01 a 88-17). Cubre pensiones, salud previsional, cesantía y reclamaciones previsionales que acompañan la relación laboral.
+   Clases clave: [88-03 · Sistema de capitalización individual y administradoras de fondos](../curriculum/modulos/modulo-88.md), [88-05 · Pensión de vejez: requisitos, modalidades y retiro programado](../curriculum/modulos/modulo-88.md), [88-12 · Reclamaciones previsionales y litigación ante tribunales](../curriculum/modulos/modulo-88.md)
 
 ### Ampliación
 
-- [Módulo 10 — Derechos fundamentales y garantías constitucionales](../curriculum/modulos/modulo-10.md): derechos fundamentales en la empresa.
-- [Módulo 26 — Procesal civil: teoría general y juicio ordinario](../curriculum/modulos/modulo-26.md): base del proceso civil que el laboral adapta.
-- [Módulo 75 — Teoría y estrategia de la prueba](../curriculum/modulos/modulo-75.md): estrategia de la prueba en juicio laboral.
-- [Módulo 74 — Oratoria, alegatos e interrogatorios](../curriculum/modulos/modulo-74.md): oralidad en audiencias.
+- [Módulo 11 — Derechos fundamentales y garantías constitucionales](../curriculum/modulos/modulo-11.md): derechos fundamentales en la empresa.
+- [Módulo 27 — Procesal civil: teoría general y juicio ordinario](../curriculum/modulos/modulo-27.md): base del proceso civil que el laboral adapta.
+- [Módulo 76 — Teoría y estrategia de la prueba](../curriculum/modulos/modulo-76.md): estrategia de la prueba en juicio laboral.
+- [Módulo 75 — Oratoria, alegatos e interrogatorios](../curriculum/modulos/modulo-75.md): oralidad en audiencias.
 
 ### Práctica
 
@@ -118,8 +118,8 @@ Hay vías en estudios, áreas de personas de empresas, sindicatos y organismos p
 
 ## 🚀 Siguientes pasos
 
-1. Completa la base común: módulos 01, 07, 08 y 77.
-2. Estudia el módulo 44 con el Código del Trabajo vigente al lado.
+1. Completa la base común: módulos 01, 08, 09 y 78.
+2. Estudia el módulo 45 con el Código del Trabajo vigente al lado.
 3. Practica el cómputo de plazos con casos ficticios.
 4. Elabora una ficha de sentencia sobre un fallo laboral verificado.
 5. Haz el Laboratorio 6 y revisa tu ficha con la rúbrica.

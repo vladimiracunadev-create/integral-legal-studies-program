@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 77 · Ética y deontología profesional
+# Módulo 77 · Profesiones jurídicas y auxiliares de la justicia
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,146 +16,170 @@
 
 ![Módulo 77](../../assets/modulos/modulo-77.svg)
 
-**Bloque H · Práctica profesional** · 17 clases (14 de contenido y 3 de cierre) · Clases 77-01–77-17 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 25 clases (22 de contenido y 3 de cierre) · Clases 77-01–77-25 · Jurisdicción principal: Chile
 
 [← Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 78 →](modulo-78.md)
 
 ## 🎯 Objetivo
 
-aplicar los principios éticos y las normas de conducta que rigen el ejercicio de la profesión jurídica.
+conocer las profesiones jurídicas y los auxiliares que participan en el sistema de justicia chileno.
 
 ## 📖 De qué trata
 
-Estudia los deberes del abogado: probidad, lealtad, secreto, conflictos de interés, honorarios, publicidad y responsabilidad. Incluye el uso ético de la inteligencia artificial y los dilemas de la práctica.
+Presenta a las personas y los cargos que forman el sistema de justicia: abogados, jueces, fiscales, defensores, notarios, auxiliares y peritos. Explica cómo se llega a cada cargo, qué funciones tienen, cuáles son sus responsabilidades y cómo se controlan.
 
-Este módulo trata de las reglas morales y profesionales que guían a quien ejerce el Derecho. Parte por la pregunta de por qué existe una ética profesional, con sus fundamentos filosóficos, y avanza al Código de Ética del Colegio de Abogados, la probidad, la lealtad y la veracidad ante el tribunal. Se detiene en dos deberes que definen la profesión: el secreto profesional y la gestión de conflictos de interés.
+Este módulo presenta a las personas y las instituciones que hacen funcionar la justicia. Parte por la abogacía: cómo se accede al título y a la habilitación, qué papel cumple el Colegio de Abogados y qué carreras puede seguir un abogado. Luego presenta a quienes deciden y acusan: jueces y su carrera judicial, fiscales y Ministerio Público, y a quienes defienden y dan asistencia: Defensoría Penal Pública, corporaciones de asistencia judicial, pro bono y acceso a la justicia.
 
-Luego aborda temas prácticos: honorarios y transparencia, publicidad y captación de clientela, responsabilidad disciplinaria, civil y penal del abogado, y dilemas éticos de la práctica. Una parte actual estudia la ética del uso de inteligencia artificial: qué debe declararse, cómo se verifica una cita y qué responsabilidad disciplinaria o civil puede surgir por presentar contenido generado sin control, según las normas vigentes que se verifican en la fuente oficial. También se estudia el comité de ética y el régimen disciplinario interno de un estudio y el delicado límite entre el deber de callar y el deber de informar.
+Se estudian después los auxiliares de la administración de justicia: notarios, conservadores, archiveros judiciales, receptores, procuradores del número, relatores, peritos, mediadores y árbitros. Cada figura se explica con su función, sus límites y sus responsabilidades. Se incluye una mirada a las Cortes de Apelaciones y a la Corte Suprema, y a la gestión de fiscalías, defensorías y organismos públicos.
 
-El módulo no se limita a enumerar reglas: enseña a tomar decisiones ante situaciones ambiguas, con un método de análisis (hechos, deberes en tensión, alternativas, consecuencias, consulta). Quien lo termina sabe qué hacer cuando un cliente pide algo dudoso, cuando hay un conflicto de intereses o cuando una herramienta de IA arroja una cita que no existe.
+La parte final combina el mapa con preguntas de fondo: cómo responden jueces, fiscales y auxiliares por su actuación, cómo se fiscaliza y se rinde cuentas, cómo se nombran, califican y remueven, cómo se ejerce la abogacía fuera de Chile y cómo se comparan los sistemas de ingreso a cargos. Quien lo termina puede explicar quién hace qué en un juicio y a quién acudir ante un problema, y planear su propia trayectoria profesional.
 
 ![Recorrido de las clases del módulo 77](../../assets/modulos/modulo-77-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo sigue al de profesiones jurídicas, que mostró quiénes son los actores, y precede al de gestión del estudio, que organiza el trabajo diario. Va aquí porque cada decisión de gestión, desde cobrar hasta aceptar un cliente, tiene una dimensión ética.
+Este módulo viene después de la oratoria y de la prueba, que mostraron qué hace el abogado en la audiencia, y antes de la ética y la gestión del estudio. Da el mapa de actores que dichos módulos suponen: la ética se refiere a deberes de abogados, jueces y auxiliares, y la gestión del estudio necesita saber con quién se interactúa.
 
-Da por sabidos los roles de jueces, fiscales, defensores y auxiliares, y los principios generales de responsabilidad civil y penal. Se conecta con el bloque penal por los deberes de la defensa y con el de LegalTech por la ética del uso de IA.
+Da por sabidas las nociones básicas de organización del Estado y del Poder Judicial, vistas en el bloque de derecho público, y de proceso civil y penal. No exige conocimientos de gestión pública.
 
-Habilita los módulos de clínica jurídica y de proyecto final, donde los dilemas éticos forman parte de la evaluación, y los de persuasión y comunicación, que ponen el límite de la manipulación. Es un módulo que atraviesa toda la práctica, por eso su lugar es temprano en el bloque.
+Habilita los módulos de administración de tribunales y de LegalTech, que describen cómo funciona el tribunal por dentro y cómo cambia con la tecnología, y los módulos de sociología jurídica y de casos históricos, que analizan a las profesiones y al sistema con mirada crítica. Conocer los roles evita errores prácticos, como dirigir un escrito a la persona equivocada.
 
 ## 🧰 Antes de empezar
 
-No se necesita formación filosófica. Basta con la disposición a discutir casos incómodos y a aceptar que dos deberes valiosos pueden chocar. Se espera haber visto cómo funciona un estudio y cómo se relaciona un abogado con su cliente.
+Basta con haber seguido un proceso, aunque sea de manera simulada, y conocer la diferencia entre tribunal, fiscalía y defensoría. No hace falta memorizar leyes orgánicas; se explican las funciones por su nombre y se remite a la fuente oficial para los requisitos exactos.
 
-Hábitos propios: ante un dilema, escribe qué deberes están en tensión (por ejemplo, confidencialidad y protección de terceros), qué opciones tienes y a quién puedes consultar. Nunca decidas solo un dilema grave si hay un comité o un colega de confianza.
+Hábitos propios: al estudiar un cargo, responde cinco preguntas: quién lo nombra, qué hace, qué no puede hacer, cómo responde por sus actos y quién lo fiscaliza. Dibuja el cuadro de una página para cada figura.
 
-Se citan los códigos y las reglas por su nombre; el contenido exacto de deberes, sanciones y procedimientos se verifica en la fuente oficial al desarrollar la clase. Los casos son FICTICIOS y sin datos personales.
+Los requisitos de acceso, plazos de carrera, calificaciones y causales de remoción cambian con las reformas; se verifican en la fuente oficial al desarrollar la clase. Nada se cita de memoria.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-77-01"></a>
-- **77-01 · Fundamentos filosóficos de la ética profesional** — Presenta las ideas filosóficas que sustentan la ética profesional y por qué importa para quien ejerce el Derecho.  
-  <sub>[← 76-25](modulo-76.md#clase-76-25) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-02 →](#clase-77-02)</sub>
+- **77-01 · La abogacía: acceso, título y habilitación** — Explica cómo se obtiene el título de abogado y qué requisitos se exigen para ejercer.  
+  <sub>[← 76-28](modulo-76.md#clase-76-28) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-02 →](#clase-77-02)</sub>
 <a id="clase-77-02"></a>
-- **77-02 · Código de Ética profesional del Colegio de Abogados** — Explica el contenido general del código de ética del colegio profesional y cómo se aplica.  
+- **77-02 · Colegiatura y Colegio de Abogados en Chile** — Describe qué son los colegios profesionales y qué rol cumplen en Chile.  
   <sub>[← 77-01](#clase-77-01) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-03 →](#clase-77-03)</sub>
 <a id="clase-77-03"></a>
-- **77-03 · Probidad, lealtad y veracidad ante el tribunal** — Describe los deberes de decir la verdad, actuar con lealtad y comportarse con honestidad ante los tribunales.  
+- **77-03 · Jueces y carrera judicial** — Presenta cómo se organiza la carrera de los jueces y las instancias de gobierno judicial.  
   <sub>[← 77-02](#clase-77-02) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-04 →](#clase-77-04)</sub>
 <a id="clase-77-04"></a>
-- **77-04 · Secreto profesional y confidencialidad** — Explica qué se debe mantener reservado y cuáles son las excepciones. Se verifican las reglas en las fuentes oficiales.  
+- **77-04 · Fiscales y Ministerio Público** — Explica la función de los fiscales y cómo se organiza el Ministerio Público.  
   <sub>[← 77-03](#clase-77-03) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-05 →](#clase-77-05)</sub>
 <a id="clase-77-05"></a>
-- **77-05 · Conflictos de interés** — Enseña cómo reconocer cuando los intereses de un cliente chocan con los de otro y qué hacer.  
+- **77-05 · Defensoría Penal Pública y asistencia jurídica gratuita** — Describe cómo se garantiza el derecho a la defensa y qué asistencia jurídica gratuita existe.  
   <sub>[← 77-04](#clase-77-04) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-06 →](#clase-77-06)</sub>
 <a id="clase-77-06"></a>
-- **77-06 · Honorarios, transparencia y relación con el cliente** — Explica cómo informar honorarios con transparencia y cómo cuidar la relación con el cliente.  
+- **77-06 · Corporaciones de asistencia judicial, pro bono y acceso a la justicia** — Presenta los servicios de asistencia jurídica, el trabajo gratuito y cómo se facilita el acceso a la justicia.  
   <sub>[← 77-05](#clase-77-05) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-07 →](#clase-77-07)</sub>
 <a id="clase-77-07"></a>
-- **77-07 · Publicidad y captación de clientela** — Describe los límites éticos a la publicidad de los servicios jurídicos.  
+- **77-07 · Notarios, conservadores y archiveros judiciales** — Explica qué hacen estos funcionarios y cómo se relacionan con el público.  
   <sub>[← 77-06](#clase-77-06) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-08 →](#clase-77-08)</sub>
 <a id="clase-77-08"></a>
-- **77-08 · Responsabilidad disciplinaria y control ético** — Explica cómo se investigan y sancionan las faltas éticas del abogado y qué instancias intervienen en ese control.  
+- **77-08 · Receptores judiciales y funcionarios de tribunales** — Describe las funciones de estos auxiliares en la práctica de los tribunales.  
   <sub>[← 77-07](#clase-77-07) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-09 →](#clase-77-09)</sub>
 <a id="clase-77-09"></a>
-- **77-09 · Responsabilidad civil y penal del abogado** — Describe cuándo el abogado responde por errores o conductas dañinas.  
+- **77-09 · Procuradores del número y relatores** — Explica el papel de estos cargos de apoyo a los tribunales superiores.  
   <sub>[← 77-08](#clase-77-08) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-10 →](#clase-77-10)</sub>
 <a id="clase-77-10"></a>
-- **77-10 · Dilemas éticos de la práctica y toma de decisiones** — Propone dilemas ficticios para razonar con criterio ético y justificar la decisión tomada.  
+- **77-10 · Peritos, mediadores y árbitros** — Describe cómo se designan y qué funciones cumplen peritos, mediadores y árbitros.  
   <sub>[← 77-09](#clase-77-09) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-11 →](#clase-77-11)</sub>
 <a id="clase-77-11"></a>
-- **77-11 · Ética del uso de inteligencia artificial en la práctica jurídica** — Explica cómo usar inteligencia artificial con responsabilidad, verificando resultados y protegiendo datos.  
+- **77-11 · Abogados internos, asesores y otras carreras jurídicas** — Presenta otros caminos profesionales del abogado, como el trabajo en empresas o asesorías.  
   <sub>[← 77-10](#clase-77-10) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-12 →](#clase-77-12)</sub>
 <a id="clase-77-12"></a>
-- **77-12 · Comité de ética profesional y régimen disciplinario interno del estudio** — Describe cómo un estudio puede crear instancias internas para resolver dudas éticas y aplicar sanciones.  
+- **77-12 · Enseñanza del Derecho y formación jurídica continua** — Explica cómo se forma una persona en Derecho y cómo continúa su capacitación.  
   <sub>[← 77-11](#clase-77-11) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-13 →](#clase-77-13)</sub>
 <a id="clase-77-13"></a>
-- **77-13 · Secreto profesional y deber de revelar: cuándo callar y cuándo informar** — Distingue las situaciones en que debe callarse y aquellas en que se debe informar, con ejemplos ficticios.  
+- **77-13 · Organización y funcionamiento de las Cortes de Apelaciones y de la Corte Suprema** — Describe cómo están organizadas las cortes superiores y cómo se distribuyen las causas.  
   <sub>[← 77-12](#clase-77-12) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-14 →](#clase-77-14)</sub>
 <a id="clase-77-14"></a>
-- **77-14 · Sanciones disciplinarias y civiles por presentar contenido generado por IA sin verificar** — Explica que presentar textos generados por IA con citas no comprobadas puede acarrear responsabilidad disciplinaria o civil según las normas vigentes, que se verifican en la fuente oficial al desarrollar la clase.  
+- **77-14 · Organización y gestión de fiscalías, defensorías y organismos públicos jurídicos** — Explica cómo se gestionan los organismos que persiguen, defienden y asesoran en el Estado.  
   <sub>[← 77-13](#clase-77-13) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-15 →](#clase-77-15)</sub>
 <a id="clase-77-15"></a>
-- **77-15 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **77-15 · Mapa de los actores del sistema de justicia: funciones y límites** — Ofrece un mapa de quién hace qué en el sistema de justicia y dónde terminan sus facultades.  
   <sub>[← 77-14](#clase-77-14) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-16 →](#clase-77-16)</sub>
 <a id="clase-77-16"></a>
-- **77-16 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **77-16 · Responsabilidad civil y penal de jueces y fiscales por el ejercicio de su función** — Explica cuándo y cómo responden jueces y fiscales por faltas o delitos en el ejercicio de su cargo. Se verifican las normas en las fuentes oficiales.  
   <sub>[← 77-15](#clase-77-15) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-17 →](#clase-77-17)</sub>
 <a id="clase-77-17"></a>
-- **77-17 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 77-16](#clase-77-16) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [78-01 →](modulo-78.md#clase-78-01)</sub>
+- **77-17 · Responsabilidad de peritos, receptores, notarios y otros auxiliares de la justicia** — Describe las reglas de responsabilidad de otros auxiliares y peritos.  
+  <sub>[← 77-16](#clase-77-16) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-18 →](#clase-77-18)</sub>
+<a id="clase-77-18"></a>
+- **77-18 · Fiscalización y rendición de cuentas del sistema de justicia: visitas judiciales y control disciplinario y externo** — Explica cómo se controla el actuar de la justicia y cómo se rinde cuentas a la ciudadanía.  
+  <sub>[← 77-17](#clase-77-17) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-19 →](#clase-77-19)</sub>
+<a id="clase-77-19"></a>
+- **77-19 · Ejercicio transfronterizo de la abogacía: habilitación y admisión de abogados extranjeros** — Describe qué se requiere para que un abogado extranjero ejerza en Chile y cómo ocurre lo inverso en otros países.  
+  <sub>[← 77-18](#clase-77-18) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-20 →](#clase-77-20)</sub>
+<a id="clase-77-20"></a>
+- **77-20 · Nombramiento, calificación y remoción de jueces y fiscales** — Explica cómo se designan y evalúan los jueces y fiscales y cuándo pueden ser removidos.  
+  <sub>[← 77-19](#clase-77-19) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-21 →](#clase-77-21)</sub>
+<a id="clase-77-21"></a>
+- **77-21 · Trayectorias profesionales del abogado: del egreso a la especialización y a los primeros empleos** — Describe los caminos posibles de un abogado joven, desde la práctica hasta las especialidades, y cómo planificar la carrera.  
+  <sub>[← 77-20](#clase-77-20) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-22 →](#clase-77-22)</sub>
+<a id="clase-77-22"></a>
+- **77-22 · Comparación de los sistemas de ingreso a los cargos de la justicia: qué se exige y cómo se selecciona** — Compara cómo distintos cargos de la justicia seleccionan a las personas y qué consecuencias tiene cada modelo.  
+  <sub>[← 77-21](#clase-77-21) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-23 →](#clase-77-23)</sub>
+<a id="clase-77-23"></a>
+- **77-23 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 77-22](#clase-77-22) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-24 →](#clase-77-24)</sub>
+<a id="clase-77-24"></a>
+- **77-24 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 77-23](#clase-77-23) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-25 →](#clase-77-25)</sub>
+<a id="clase-77-25"></a>
+- **77-25 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 77-24](#clase-77-24) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [78-01 →](modulo-78.md#clase-78-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Secreto profesional
+### Habilitación profesional
 
-El abogado debe guardar reserva de lo que su cliente le confía. Funciona como la confianza entre paciente y médico: sin ella nadie hablaría con franqueza.
+Para ejercer la abogacía hace falta título y cumplir los requisitos que la ley establece. Es como la licencia de conducir: no basta saber, hay que estar autorizado.
 
-### Conflicto de interés
+### Carrera judicial
 
-Surge cuando el abogado tiene intereses o deberes que chocan con los de su cliente. Ejemplo FICTICIO: representar a dos socios cuyos intereses se oponen.
+Es el camino de ingreso, ascenso, calificación y remoción de los jueces. Su diseño busca independencia e imparcialidad.
 
-### Lealtad y veracidad
+### Auxiliares de la administración de justicia
 
-El abogado es leal al cliente, pero no puede mentir al tribunal ni presentar pruebas falsas. La lealtad tiene límites.
+Son personas que ayudan al tribunal sin ser jueces, como receptores, notarios o archiveros. Ejemplo FICTICIO: un receptor notifica una demanda y deja constancia.
 
-### Control ético
+### Asistencia jurídica gratuita
 
-Son los mecanismos disciplinarios del gremio y de los tribunales para sancionar faltas, sin perjuicio de la responsabilidad civil o penal.
+Son servicios, públicos o privados, que dan orientación y defensa a quienes no pueden pagarlas. Se relacionan con el acceso a la justicia.
 
-### Ética de la inteligencia artificial
+### Rendición de cuentas
 
-Usar IA no exime de responsabilidad. El abogado debe verificar toda cita, proteger los datos del cliente y declarar su uso cuando corresponda.
+Es el conjunto de controles para que quienes ejercen funciones judiciales respondan por su actuación, mediante visitas, calificaciones y responsabilidad civil, penal o disciplinaria.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que el secreto profesional es absoluto. | Tiene excepciones y límites que la clase analiza, y se verifican en la fuente oficial. |
-| Pensar que cobrar sin contrato escrito no genera problemas. | La transparencia en honorarios evita conflictos y es un deber ético. |
-| Captar clientes con promesas de resultado. | La publicidad debe ser veraz y no puede prometer lo que no depende del abogado. |
-| Presentar una cita generada por IA sin verificarla. | Se comprueba en la fuente oficial; presentar citas inexistentes puede acarrear responsabilidad disciplinaria o civil según las normas vigentes (se verifica en la fuente oficial). |
-| Ignorar un conflicto de interés porque el cliente no se queja. | El conflicto debe evaluarse antes de aceptar el encargo y, si procede, informarse y manejarse. |
-| Resolver solo un dilema grave. | Se recomienda consultar con el comité ético del estudio o con el gremio. |
+| Confundir al fiscal con el juez. | El fiscal investiga y acusa; el juez decide. Sus funciones son distintas y separadas. |
+| Pensar que el Colegio de Abogados otorga el título. | El título se obtiene por vías legales; el Colegio tiene funciones gremiales y éticas, según la norma vigente. |
+| Creer que los auxiliares son personal administrativo sin responsabilidad. | Tienen deberes propios y responden civil, penal y disciplinariamente. |
+| Suponer que un juez no responde nunca por sus decisiones. | Existen responsabilidades específicas, con requisitos exigentes, que la clase explica. |
+| Mezclar los sistemas de ingreso a cargos de distintos países. | Cada sistema tiene sus propias reglas; se compara con cuidado. |
+| Olvidar que la defensa pública y la asistencia judicial son servicios distintos. | Tienen origen, organización y público distintos. |
 
 ## ✅ Al terminar podrás
 
-- explicarás por qué existe una ética profesional y cómo se justifica
-- aplicarás los deberes de probidad, lealtad y veracidad a casos prácticos
-- distinguirás el secreto profesional de la obligación de informar en casos excepcionales
-- detectarás un conflicto de interés y propondrás cómo manejarlo
-- explicarás el régimen disciplinario, civil y penal de la abogacía
-- usarás herramientas de IA con verificación y trazabilidad
-- analizarás un dilema ético con un método ordenado
+- identificarás las principales profesiones jurídicas y sus funciones
+- distinguirás la tarea de jueces, fiscales y defensores
+- reconocerás a los auxiliares de la justicia y sus responsabilidades
+- explicarás cómo se organizan las Cortes de Apelaciones y la Corte Suprema en términos generales
+- describirás los mecanismos de control y rendición de cuentas del sistema
+- compararás sistemas de ingreso a la judicatura y la abogacía
+- planificarás una trayectoria profesional con información precisa
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia en tres movimientos: fundamentos y código, deberes concretos (secreto, conflictos, honorarios, publicidad) y responsabilidad. Después de cada clase, resuelve un dilema FICTICIO con el método de análisis del módulo.
+Empieza por la abogacía, sigue con jueces, fiscales y defensores, y luego recorre los auxiliares. Para cada figura haz una ficha con cinco preguntas: nombramiento, función, límites, responsabilidad y fiscalización. Al final tendrás un cuadro comparativo del sistema.
 
-En el laboratorio adversarial toma una respuesta de IA sobre un deber ético y contrástala con la fuente oficial del gremio. La evaluación aplicada plantea un dilema con secreto profesional y riesgo para un tercero; defiende tu decisión por escrito. Mantén una lista de situaciones que te generaron duda y revísala al terminar.
+Resuelve ejercicios con casos FICTICIOS: a quién acudir ante un notario que se niega a otorgar una escritura, o ante un receptor que no notificó. En el laboratorio adversarial busca errores de una respuesta de IA sobre requisitos de acceso a un cargo y verifícalos en la fuente. En la evaluación aplicada, ubica a cada actor en el recorrido de un caso. Cierra con las normas orgánicas que debes revisar por vigencia.
 
 ## 🏛️ Fuentes del módulo
 
@@ -163,11 +187,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Poder Judicial](https://www.pjud.cl) | Deberes de los abogados ante los tribunales |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Regulación de la profesión |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Normas vigentes sobre ejercicio profesional |
-| [Defensoría Penal Pública](https://www.dpp.cl) | Deberes y reglas de actuación de la defensa penal; el Código de Ética del Colegio de Abogados se verifica en su portal oficial al desarrollar la clase |
-| [Colegio de Abogados de Chile](https://www.colegioabogados.cl) | Entidad gremial: punto de partida para la ética profesional (no es organismo público). |
+| [Poder Judicial](https://www.pjud.cl) | Organización de tribunales y carrera judicial |
+| [Ministerio Público](https://www.fiscaliadechile.cl) | Fiscalía y su organización |
+| [Defensoría Penal Pública](https://www.dpp.cl) | Defensa penal pública |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Asistencia jurídica, notarios y conservadores |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Normas orgánicas vigentes |
 
 ## 🔗 Dónde encaja
 
@@ -175,7 +199,7 @@ Este módulo pertenece al [bloque H](../bloques/H/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 76 · Profesiones jurídicas y auxiliares de la justicia](modulo-76.md)
+Ninguno.
 
 ## 📚 Clases
 
@@ -183,59 +207,74 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 77-01 | Fundamentos filosóficos de la ética profesional | contenido | planificada |
-| 77-02 | Código de Ética profesional del Colegio de Abogados | contenido | planificada |
-| 77-03 | Probidad, lealtad y veracidad ante el tribunal | contenido | planificada |
-| 77-04 | Secreto profesional y confidencialidad | contenido | planificada |
-| 77-05 | Conflictos de interés | contenido | planificada |
-| 77-06 | Honorarios, transparencia y relación con el cliente | contenido | planificada |
-| 77-07 | Publicidad y captación de clientela | contenido | planificada |
-| 77-08 | Responsabilidad disciplinaria y control ético | contenido | planificada |
-| 77-09 | Responsabilidad civil y penal del abogado | contenido | planificada |
-| 77-10 | Dilemas éticos de la práctica y toma de decisiones | contenido | planificada |
-| 77-11 | Ética del uso de inteligencia artificial en la práctica jurídica | contenido | planificada |
-| 77-12 | Comité de ética profesional y régimen disciplinario interno del estudio | contenido | planificada |
-| 77-13 | Secreto profesional y deber de revelar: cuándo callar y cuándo informar | contenido | planificada |
-| 77-14 | Sanciones disciplinarias y civiles por presentar contenido generado por IA sin verificar | contenido | planificada |
-| 77-15 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 77-16 | Evaluación aplicada | cierre | planificada |
-| 77-17 | Integración y control de vigencia | cierre | planificada |
+| 77-01 | La abogacía: acceso, título y habilitación | contenido | planificada |
+| 77-02 | Colegiatura y Colegio de Abogados en Chile | contenido | planificada |
+| 77-03 | Jueces y carrera judicial | contenido | planificada |
+| 77-04 | Fiscales y Ministerio Público | contenido | planificada |
+| 77-05 | Defensoría Penal Pública y asistencia jurídica gratuita | contenido | planificada |
+| 77-06 | Corporaciones de asistencia judicial, pro bono y acceso a la justicia | contenido | planificada |
+| 77-07 | Notarios, conservadores y archiveros judiciales | contenido | planificada |
+| 77-08 | Receptores judiciales y funcionarios de tribunales | contenido | planificada |
+| 77-09 | Procuradores del número y relatores | contenido | planificada |
+| 77-10 | Peritos, mediadores y árbitros | contenido | planificada |
+| 77-11 | Abogados internos, asesores y otras carreras jurídicas | contenido | planificada |
+| 77-12 | Enseñanza del Derecho y formación jurídica continua | contenido | planificada |
+| 77-13 | Organización y funcionamiento de las Cortes de Apelaciones y de la Corte Suprema | contenido | planificada |
+| 77-14 | Organización y gestión de fiscalías, defensorías y organismos públicos jurídicos | contenido | planificada |
+| 77-15 | Mapa de los actores del sistema de justicia: funciones y límites | contenido | planificada |
+| 77-16 | Responsabilidad civil y penal de jueces y fiscales por el ejercicio de su función | contenido | planificada |
+| 77-17 | Responsabilidad de peritos, receptores, notarios y otros auxiliares de la justicia | contenido | planificada |
+| 77-18 | Fiscalización y rendición de cuentas del sistema de justicia: visitas judiciales y control disciplinario y externo | contenido | planificada |
+| 77-19 | Ejercicio transfronterizo de la abogacía: habilitación y admisión de abogados extranjeros | contenido | planificada |
+| 77-20 | Nombramiento, calificación y remoción de jueces y fiscales | contenido | planificada |
+| 77-21 | Trayectorias profesionales del abogado: del egreso a la especialización y a los primeros empleos | contenido | planificada |
+| 77-22 | Comparación de los sistemas de ingreso a los cargos de la justicia: qué se exige y cómo se selecciona | contenido | planificada |
+| 77-23 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 77-24 | Evaluación aplicada | cierre | planificada |
+| 77-25 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-19 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
+26 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
 
 - **[abogado](../../docs/glosarios/letra-a.md):** Profesional del Derecho habilitado para asesorar y representar a otros en asuntos legales.
-- **[captación de clientes](../../docs/glosarios/letra-c.md):** Forma de conseguir nuevos clientes, que tiene límites éticos.
-- **[conflicto de interés](../../docs/glosarios/letra-c.md):** Situación en que un abogado no puede ayudar a una persona porque sus intereses chocan con los de otra a quien también representa o ayudó.
-- **[deber de información al cliente](../../docs/glosarios/letra-d.md):** Obligación de explicar al cliente cómo va su caso, sus riesgos y costos.
-- **[deber de reserva](../../docs/glosarios/letra-d.md):** Obligación de no revelar lo que el cliente cuenta, salvo excepciones.
-- **[deber de veracidad](../../docs/glosarios/letra-d.md):** Obligación de no mentir ni engañar al tribunal.
-- **[dilema ético](../../docs/glosarios/letra-d.md):** Situación donde dos deberes chocan y hay que decidir con criterio.
-- **[ética profesional](../../docs/glosarios/letra-e.md):** Conjunto de reglas y valores que guían cómo debe actuar un abogado.
-- **[honorarios](../../docs/glosarios/letra-h.md):** Pago que recibe un abogado por sus servicios.
-- **[inteligencia artificial](../../docs/glosarios/letra-i.md):** Programas que hacen tareas que normalmente requieren inteligencia humana, como leer textos.
-- **[manipulación](../../docs/glosarios/letra-m.md):** Influir en alguien engañándolo o aprovechándose de sus debilidades.
-- **[marketing jurídico](../../docs/glosarios/letra-m.md):** Forma de dar a conocer los servicios de un abogado respetando límites éticos.
-- **[negligencia profesional](../../docs/glosarios/letra-n.md):** Falta de cuidado de un profesional que causa un daño, como perder un plazo.
-- **[pacto de cuota litis](../../docs/glosarios/letra-p.md):** Acuerdo en que el abogado cobra solo un porcentaje de lo que se gane en el juicio.
-- **[responsabilidad civil del abogado](../../docs/glosarios/letra-r.md):** Obligación de indemnizar al cliente si el abogado causa un daño por negligencia.
-- **[responsabilidad disciplinaria](../../docs/glosarios/letra-r.md):** Sanción profesional que puede recibir un abogado por faltar a sus deberes éticos.
-- **[secreto profesional](../../docs/glosarios/letra-s.md):** Deber del abogado de no revelar lo que su cliente le confía.
+- **[abogado interno](../../docs/glosarios/letra-a.md):** Abogado que trabaja dentro de una empresa y asesora a su organización.
+- **[Academia Judicial](../../docs/glosarios/letra-a.md):** Institución que forma a quienes quieren ser jueces y capacita a los que ya lo son.
+- **[alta dirección pública](../../docs/glosarios/letra-a.md):** Sistema de concursos para nombrar a jefes y directivos del Estado según perfiles y evaluaciones.
+- **[asistencia jurídica gratuita](../../docs/glosarios/letra-a.md):** Ayuda legal sin costo para personas que no pueden pagar un abogado.
+- **[carrera judicial](../../docs/glosarios/letra-c.md):** Camino profesional de quienes trabajan como jueces, con ingreso, ascensos y evaluación.
+- **[Corte de Apelaciones](../../docs/glosarios/letra-c.md):** Tribunal que revisa lo resuelto por juzgados y ve ciertos recursos y acciones.
+- **[Corte Suprema](../../docs/glosarios/letra-c.md):** El tribunal más alto del país, que revisa recursos y supervigila a los demás tribunales.
+- **[escalafón judicial](../../docs/glosarios/letra-e.md):** Lista ordenada de los cargos y funcionarios del Poder Judicial, por categorías, en la que se asciende.
+- **[fiscal](../../docs/glosarios/letra-f.md):** Abogado del Ministerio Público que investiga delitos y sostiene la acusación.
+- **[inserción laboral del abogado](../../docs/glosarios/letra-i.md):** Forma en que un abogado consigue su primer trabajo o clientes.
+- **[juez](../../docs/glosarios/letra-j.md):** Persona a cargo de resolver conflictos y decidir casos aplicando la ley.
+- **[juramento de abogado](../../docs/glosarios/letra-j.md):** Promesa formal que hace quien se recibe de abogado de ejercer con honradez.
+- **[licenciado en ciencias jurídicas](../../docs/glosarios/letra-l.md):** Grado universitario en Derecho que se exige antes de pedir el título de abogado.
+- **[lista de méritos](../../docs/glosarios/letra-l.md):** Lista de funcionarios judiciales bien calificados, que sirve para ser considerados al nombrar o ascender a un cargo.
+- **[práctica profesional](../../docs/glosarios/letra-p.md):** Período de trabajo supervisado que se debe cumplir antes de recibir el título de abogado.
+- **[primera y segunda instancia](../../docs/glosarios/letra-p.md):** Las dos etapas en que un caso puede ser revisado: primero en el juzgado y luego en la Corte.
+- **[procurador](../../docs/glosarios/letra-p.md):** Persona que representa a otra ante un tribunal.
+- **[procurador del número](../../docs/glosarios/letra-p.md):** Oficial auxiliar de la justicia cuya función legal es representar a las partes en juicio. No es lo mismo que un abogado.
+- **[programa de formación judicial](../../docs/glosarios/letra-p.md):** Curso de la Academia Judicial que por regla general hay que aprobar para ser juez de letras.
+- **[prueba habilitante](../../docs/glosarios/letra-p.md):** Examen previo que algunas instituciones piden dentro de sus concursos; la Defensoría Penal Pública publica uno.
+- **[relación de la causa](../../docs/glosarios/letra-r.md):** Resumen oral o escrito del caso que hace un funcionario ante la Corte antes de los alegatos.
+- **[superintendencia directiva, correccional y económica](../../docs/glosarios/letra-s.md):** Facultad de la Corte Suprema de vigilar, corregir y administrar a los tribunales.
+- **[título de abogado](../../docs/glosarios/letra-t.md):** Habilitación para defender derechos ante los tribunales, que entrega la Corte Suprema.
 - **[trabajo pro bono](../../docs/glosarios/letra-t.md):** Trabajo jurídico voluntario y gratuito que realiza un abogado por interés público.
-- **[verificación humana](../../docs/glosarios/letra-v.md):** Revisión que hace una persona de lo que produjo una IA antes de usarlo.
+- **[vista de la causa](../../docs/glosarios/letra-v.md):** Audiencia en que una Corte escucha a los abogados antes de resolver un recurso.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 77-15. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 77-16, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 77-23. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 77-24, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
+- [Judicatura](../../rutas/judicatura.md)
+- [Notarial y registral](../../rutas/notarial.md)
 - [Gestión judicial y de estudios](../../rutas/gestion-judicial.md)
-- [Árbitro y mediador](../../rutas/arbitro-mediador.md)
-- [Abogado interno de empresa](../../rutas/abogado-in-house.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

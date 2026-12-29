@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 37 · Criminalística y cadena de custodia
+# Módulo 37 · Policías e investigación criminal
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,149 +16,152 @@
 
 ![Módulo 37](../../assets/modulos/modulo-37.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 18 clases (15 de contenido y 3 de cierre) · Clases 37-01–37-18 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 19 clases (16 de contenido y 3 de cierre) · Clases 37-01–37-19 · Jurisdicción principal: Chile
 
 [← Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 38 →](modulo-38.md)
 
 ## 🎯 Objetivo
 
-Aplicar los principios de la criminalística en la escena del delito y asegurar la integridad de la evidencia.
+Conocer las facultades policiales y la metodología de investigación criminal bajo control judicial.
 
 ## 📖 De qué trata
 
-Introduce la criminalística: el sitio del suceso, la fijación y levantamiento de evidencias, la cadena de custodia y las principales pericias, como huellas, balística y documentos. Sirve para entender cómo nace una evidencia y qué valor probatorio tiene.
+Estudia el trabajo de Carabineros y de la Policía de Investigaciones y cómo se conduce una investigación: controles, registros, interceptaciones, técnicas de entrevista y control de legalidad. Incluye responsabilidad policial y derechos humanos. Sirve para distinguir diligencias válidas de las que pueden anularse.
 
-Este módulo explica cómo nace una evidencia. Parte del principio de intercambio, la idea de que todo contacto deja una huella, y sigue el recorrido de un sitio del suceso FICTICIO: se llega, se protege y se aísla la escena, se observa y se fija con fotografía y plano, se buscan, levantan y embalan las evidencias y se documenta cada paso en la cadena de custodia.
+Antes de llegar a un tribunal, casi toda causa penal pasa por manos de la policía. Este módulo estudia a Carabineros y a la Policía de Investigaciones: cómo se organizan, qué pueden hacer por su cuenta y qué solo pueden hacer con instrucciones de la fiscalía o con autorización de un juez. El hilo conductor es simple: cada diligencia tiene un límite, y ese límite protege derechos.
 
-La segunda parte presenta las pericias más comunes. La dactiloscopía enseña qué es una huella y qué permite concluir. La balística forense relaciona armas, proyectiles y vainillas. La grafotecnia compara escrituras y documentos dubitados. Las huellas de calzado y las marcas de herramientas, las fibras, los pelos y otras trazas muestran cómo evidencias pequeñas pueden ser valiosas. Incendios, explosiones y accidentes de tránsito requieren además reconstrucción de origen y secuencia.
+La primera parte recorre las diligencias que se ven en la calle y en los domicilios: control de identidad, registro, incautación, entrada y registro en lugares cerrados. Luego pasa a técnicas más intrusivas, como la interceptación de comunicaciones, el agente encubierto, la entrega vigilada y el uso de informantes, donde la autorización judicial y el control posterior son esenciales.
 
-La tercera parte cierra el circuito jurídico: cómo se escribe un informe pericial, qué valor probatorio tiene y cómo se obtiene y analiza una prueba audiovisual de forma lícita. Todo está pensado para que una persona de Derecho entienda el lenguaje del perito, sepa qué preguntarle y pueda detectar cuándo una cadena de custodia tiene un hueco.
+La segunda parte baja a la metodología de investigación: entrevista e interrogatorio, análisis criminal, hipótesis, planificación y coordinación con el fiscal. Se explica cómo se conduce una investigación sin caer en sesgos de confirmación y cómo se registra lo hecho.
 
-No se forma al lector como técnico de laboratorio: se le enseña a leer y cuestionar una pericia con criterio.
+La tercera parte trata de responsabilidad: control de legalidad, uso de la fuerza, control interno y externo, violaciones de derechos humanos, tortura y apremios ilegítimos, y condiciones de la sala de entrevista. Todo con ejemplos FICTICIOS.
 
 ![Recorrido de las clases del módulo 37](../../assets/modulos/modulo-37-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-El módulo sigue a Policías e investigación criminal porque la criminalística es el trabajo técnico que respalda esa investigación: quien aprende primero cómo actúa la policía entiende después por qué importa la preservación de la escena. Presupone también el mapa del proceso penal, para saber dónde se discute la admisibilidad de una evidencia.
+El módulo se ubica después de Proceso penal: etapas y garantías porque presupone el mapa del procedimiento: sin saber qué es el control de detención o la audiencia de exclusión de prueba, no se entiende por qué un registro mal hecho puede costar una causa. Es el primero del bloque dedicado a la investigación.
 
-Dialoga con Medicina legal y ciencias forenses, que continúa con la evidencia biológica, y es base de Ciberdelitos, OSINT y forensia digital, que traslada la lógica de cadena de custodia al ámbito digital. Nutre además la litigación: en Litigación penal y juicio oral se examina a peritos, y para eso hay que saber qué hizo cada uno.
+Habilita a Criminalística y cadena de custodia, que se ocupa de la evidencia que las policías encuentran en el sitio del suceso; a Medicina legal y ciencias forenses; y a Crimen organizado y delitos complejos, donde las técnicas especiales son protagonistas. Se prolonga en Ciberdelitos, OSINT y forensia digital, que traslada estas ideas al mundo digital, y se vincula con Derecho penal especial porque la investigación se orienta por el tipo penal que se persigue.
 
-El aporte que lo distingue es la mirada de quien lee una pericia sin ser perito: una evidencia sin custodia documentada pierde fuerza aunque sea científicamente sólida, y este módulo enseña a ver ese hueco.
+Su lugar propio es de bisagra entre las garantías y el uso de la fuerza: es donde el estudio de los derechos del detenido se encuentra con el control del poder de las policías, y por eso mira también los módulos de derechos humanos del Bloque G.
 
 ## 🧰 Antes de empezar
 
-No hace falta formación científica. Basta con curiosidad por los procesos y disposición a trabajar con listas de verificación. Conviene haber estudiado la prueba ilícita en el módulo procesal y tener claro qué es un perito.
+Conviene conocer el esquema del proceso penal y tener una idea de la diferencia entre actuaciones autónomas de la policía y actuaciones bajo instrucción. No se requiere formación policial ni conocimientos técnicos de criminalística.
 
-Para cada tipo de evidencia, completa una ficha con cuatro datos: cómo se encuentra, cómo se protege, qué pericia se solicita y qué puede o no concluir. No inventes protocolos: si una clase cita una guía institucional, ubícala en la fuente oficial del organismo y registra fecha de consulta. Los casos son FICTICIOS y no incluyen datos personales.
+Para estudiar cada diligencia, formula tres preguntas: quién la ordena, qué derecho afecta y cómo se controla después. Si alguna queda sin respuesta, esa clase todavía no está comprendida. Cuando una clase mencione un requisito específico, como el contenido de una autorización, anótalo como pendiente de verificación en la fuente oficial. No se necesitan datos personales de nadie: los casos son FICTICIOS.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-37-01"></a>
-- **37-01 · Fundamentos de la criminalística y principio de intercambio** — Explica la idea de que todo contacto deja rastros y cómo ese principio sostiene el trabajo de la criminalística. Enseña a distinguir entre el rastro, la evidencia y la conclusión que un perito puede sacar de ella.  
-  <sub>[← 36-19](modulo-36.md#clase-36-19) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [37-02 →](#clase-37-02)</sub>
+- **37-01 · Carabineros y Policía de Investigaciones: organización y funciones** — Presenta cómo se organizan las dos policías, qué funciones tiene cada una y cómo se reparten el trabajo con el Ministerio Público. Sirve para saber a qué institución corresponde cada actuación.  
+  <sub>[← 36-18](modulo-36.md#clase-36-18) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [37-02 →](#clase-37-02)</sub>
 <a id="clase-37-02"></a>
-- **37-02 · Protocolo de actuación en el sitio del suceso** — Enseña la secuencia ordenada con que se llega a un sitio del suceso FICTICIO: quién entra primero, qué se hace antes de tocar nada y cómo se dejan registrados los pasos. Sirve para entender por qué el orden evita perder o contaminar evidencia.  
+- **37-02 · Control de identidad y sus límites** — Explica cuándo una policía puede pedir a una persona que se identifique y cuáles son los límites a esa facultad. Sirve para distinguir un control legítimo de un abuso, con un caso FICTICIO.  
   <sub>[← 37-01](#clase-37-01) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [37-03 →](#clase-37-03)</sub>
 <a id="clase-37-03"></a>
-- **37-03 · Protección y aislamiento de la escena** — Explica cómo se delimita, se resguarda y se controla el acceso a la escena para que nadie altere lo que hay en ella. Enseña a reconocer los errores típicos, como pisar una huella o mover un objeto, y por qué pueden restar valor a la prueba.  
+- **37-03 · Actuaciones policiales autónomas y bajo instrucción** — Distingue lo que las policías pueden hacer por iniciativa propia, por ejemplo en casos urgentes, de lo que hacen solo cuando el fiscal lo ordena. Sirve para comprender de quién depende cada diligencia.  
   <sub>[← 37-02](#clase-37-02) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [37-04 →](#clase-37-04)</sub>
 <a id="clase-37-04"></a>
-- **37-04 · Observación, fijación fotográfica y planimétrica** — Enseña a registrar la escena antes de intervenirla: fotografías generales y de detalle, croquis y planos con medidas. Compara qué aporta cada forma de registro y por qué ninguna reemplaza a las otras.  
+- **37-04 · Registro, incautación e instrucciones generales** — Estudia cómo se registran lugares o personas y cómo se retienen objetos relacionados con el delito, y qué reglas generales ordenan estas actuaciones. Sirve para evaluar si la evidencia se obtuvo de forma válida.  
   <sub>[← 37-03](#clase-37-03) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [37-05 →](#clase-37-05)</sub>
 <a id="clase-37-05"></a>
-- **37-05 · Búsqueda, levantamiento y embalaje de evidencias** — Explica cómo se decide qué buscar y en qué orden, cómo se levanta cada evidencia con la técnica adecuada y cómo se embala para que llegue intacta al laboratorio. Muestra con un ejemplo FICTICIO cómo un mal embalaje echa a perder un buen hallazgo.  
+- **37-05 · Entrada y registro en lugares cerrados** — Explica qué exige entrar a un domicilio u otro lugar cerrado, cuándo basta el consentimiento y cuándo se necesita autorización. Sirve para entender cómo se equilibra la investigación con la inviolabilidad del hogar.  
   <sub>[← 37-04](#clase-37-04) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [37-06 →](#clase-37-06)</sub>
 <a id="clase-37-06"></a>
-- **37-06 · Cadena de custodia y su documentación** — Explica qué es la cadena de custodia, quién interviene en cada eslabón y qué registros prueban que la evidencia es la misma de principio a fin. Enseña a detectar un hueco en la documentación y qué consecuencias puede tener en el juicio.  
+- **37-06 · Interceptación de comunicaciones y autorización judicial** — Presenta por qué intervenir las comunicaciones de una persona requiere una decisión previa del juez y qué requisitos debe cumplir. Sirve para ver cómo se protege la privacidad aun en una investigación.  
   <sub>[← 37-05](#clase-37-05) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [37-07 →](#clase-37-07)</sub>
 <a id="clase-37-07"></a>
-- **37-07 · Dactiloscopía y huellas dactilares** — Explica qué es una huella dactilar, cómo se revela y se compara con otra y qué puede y qué no puede concluir un perito a partir de ella. Enseña a no confundir una coincidencia con la identificación de una persona.  
+- **37-07 · Agente encubierto y entrega vigilada** — Estudia dos técnicas especiales de investigación en las que el Estado actúa de forma reservada, y qué controles y límites tienen. Sirve para comprender por qué requieren autorización y no pueden provocar el delito.  
   <sub>[← 37-06](#clase-37-06) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [37-08 →](#clase-37-08)</sub>
 <a id="clase-37-08"></a>
-- **37-08 · Balística forense** — Explica cómo se relacionan armas, proyectiles y vainillas y qué comparaciones hace el perito. Enseña a distinguir lo que la balística puede establecer, como si un proyectil salió de cierta arma, de lo que no puede, como quién disparó.  
+- **37-08 · Informantes y fuentes de información** — Explica qué papel tienen las personas que entregan datos a la policía, y cuánto valor tiene y cuál no esa información. Sirve para distinguir un dato de inteligencia de una prueba para el juicio.  
   <sub>[← 37-07](#clase-37-07) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [37-09 →](#clase-37-09)</sub>
 <a id="clase-37-09"></a>
-- **37-09 · Documentos dubitados y grafotecnia** — Enseña a comparar la escritura o la firma dubitada con muestras indubitadas, y a reconocer alteraciones, borrados o agregados en un documento. Aclara las limitaciones de la comparación y por qué una conclusión pericial se expresa con grados de certeza.  
+- **37-09 · Técnicas de entrevista e interrogatorio** — Presenta cómo se conversa con testigos y sospechosos y por qué ciertas prácticas están prohibidas. Sirve para entender los derechos de quien declara y por qué importa cómo se obtiene la declaración.  
   <sub>[← 37-08](#clase-37-08) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [37-10 →](#clase-37-10)</sub>
 <a id="clase-37-10"></a>
-- **37-10 · Huellas de calzado y marcas de herramientas** — Explica cómo se interpretan las improntas que dejan un zapato o una herramienta sobre una superficie y cómo se comparan con un objeto sospechoso. Enseña a distinguir coincidencia de clase y coincidencia individual.  
+- **37-10 · Análisis criminal y hipótesis de investigación** — Introduce cómo se ordenan datos de varios hechos para encontrar patrones y cómo se formulan hipótesis que luego se comprueban. Sirve para distinguir una hipótesis de una conclusión.  
   <sub>[← 37-09](#clase-37-09) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [37-11 →](#clase-37-11)</sub>
 <a id="clase-37-11"></a>
-- **37-11 · Fibras, pelos y evidencias traza** — Explica qué son los materiales de transferencia mínima, como fibras, cabellos o fragmentos de vidrio y pintura, y por qué su valor depende de cómo se recogen. Enseña que suelen orientar una investigación más que probar un hecho por sí solos.  
+- **37-11 · Planificación de la investigación y coordinación con el fiscal** — Explica cómo se define qué diligencias hacer, en qué orden, y cómo se mantiene a la fiscalía informada de lo que se encuentra. Sirve para ver que la investigación es dirigida por el fiscal y ejecutada por las policías.  
   <sub>[← 37-10](#clase-37-10) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [37-12 →](#clase-37-12)</sub>
 <a id="clase-37-12"></a>
-- **37-12 · Incendios y explosiones: investigación de origen** — Explica cómo se busca el punto de origen de un incendio o una explosión a partir de patrones de daño, restos y testimonios. Enseña a diferenciar una causa accidental de una intencional y por qué esa conclusión exige cautela.  
+- **37-12 · Control de legalidad de las diligencias policiales** — Estudia cómo el juez y las partes revisan si una diligencia respetó las reglas y qué ocurre si no lo hizo. Sirve para evaluar si la evidencia obtenida puede o no usarse en juicio.  
   <sub>[← 37-11](#clase-37-11) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [37-13 →](#clase-37-13)</sub>
 <a id="clase-37-13"></a>
-- **37-13 · Accidentes de tránsito y reconstrucción** — Enseña cómo se documenta el lugar de un choque o atropello y cómo se estima, a partir de huellas y daños, la dinámica del hecho. Muestra con un caso FICTICIO cómo la reconstrucción orienta la discusión sobre responsabilidades.  
+- **37-13 · Responsabilidad de las policías: uso de la fuerza, control interno y control externo** — Analiza cuándo la policía puede usar la fuerza, bajo qué criterios, y quién controla esas actuaciones dentro y fuera de la institución. Sirve para distinguir un uso legítimo de uno que genera responsabilidad.  
   <sub>[← 37-12](#clase-37-12) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [37-14 →](#clase-37-14)</sub>
 <a id="clase-37-14"></a>
-- **37-14 · Informe pericial y valor probatorio de la evidencia** — Enseña a leer un informe pericial: qué método usó el perito, qué muestras analizó, qué conclusión alcanzó y con qué margen de error. Explica cómo se pondera ese informe frente a otras pruebas y qué preguntas conviene hacerle al perito.  
+- **37-14 · Violaciones de derechos humanos por agentes del Estado: investigación penal, sumario administrativo y reparación** — Estudia los caminos para responder a una violación de derechos humanos cometida por agentes del Estado: la persecución penal, la sanción administrativa y la reparación. Sirve para ver qué consecuencias se acumulan.  
   <sub>[← 37-13](#clase-37-13) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [37-15 →](#clase-37-15)</sub>
 <a id="clase-37-15"></a>
-- **37-15 · Prueba audiovisual: obtención lícita, autenticación y análisis pericial de imágenes y videos** — Explica cómo se obtiene un video o una imagen sin vulnerar derechos, cómo se prueba que no fue alterado y qué análisis pericial permite aclarar lo que muestra. Enseña a distinguir una grabación auténtica de una editada o fuera de contexto.  
+- **37-15 · Tortura y apremios ilegítimos: tipificación, investigación y prueba** — Explica cómo se define la tortura, qué es un apremio ilegítimo y cómo se investiga y se prueba. Sirve para entender por qué una declaración obtenida así carece de valor y qué responsabilidad conlleva.  
   <sub>[← 37-14](#clase-37-14) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [37-16 →](#clase-37-16)</sub>
 <a id="clase-37-16"></a>
-- **37-16 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **37-16 · Espacio de entrevista e interrogatorio: condiciones de la sala, registro de la declaración y presencia del defensor** — Estudia las condiciones que deben darse al interrogar: un lugar adecuado, el registro fiel de lo dicho y la presencia del defensor cuando corresponde. Sirve para evaluar si una declaración puede considerarse voluntaria y confiable.  
   <sub>[← 37-15](#clase-37-15) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [37-17 →](#clase-37-17)</sub>
 <a id="clase-37-17"></a>
-- **37-17 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **37-17 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 37-16](#clase-37-16) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [37-18 →](#clase-37-18)</sub>
 <a id="clase-37-18"></a>
-- **37-18 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 37-17](#clase-37-17) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [38-01 →](modulo-38.md#clase-38-01)</sub>
+- **37-18 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 37-17](#clase-37-17) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [37-19 →](#clase-37-19)</sub>
+<a id="clase-37-19"></a>
+- **37-19 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 37-18](#clase-37-18) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [38-01 →](modulo-38.md#clase-38-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Principio de intercambio
+### Autónomo, bajo instrucción o con autorización judicial
 
-Cuando dos cosas entran en contacto, se transfieren rastros mutuos. Es como pisar harina y luego caminar por la casa: el piso guarda tus pasos y tus zapatos guardan harina. En un robo FICTICIO, quien entra por una ventana puede dejar fibras y llevarse restos de pintura.
+Las diligencias se ordenan en tres niveles. Algunas la policía puede hacerlas por sí misma, otras requieren instrucción del fiscal y otras exigen la autorización de un juez de garantía. Es como una puerta con tres cerraduras: cuanto más intrusiva la medida, más llaves hacen falta.
 
-### Preservar la escena
+### Control de identidad y sus límites
 
-Lo primero es proteger el sitio del suceso para que nadie altere la evidencia. Un perímetro, una bitácora de ingreso y una persona a cargo evitan contaminación. Una escena mal resguardada es una evidencia debilitada.
+Pedir a una persona que se identifique afecta su libertad personal. Por eso el módulo explica cuándo procede y cuáles son los límites. En un caso FICTICIO, una patrulla que detiene a alguien solo por su aspecto choca con las garantías.
 
-### Cadena de custodia
+### Técnicas especiales de investigación
 
-Es el registro de quién tuvo la evidencia, cuándo y con qué fin, desde que se levanta hasta que llega al juicio. Si hay un vacío, la defensa puede cuestionar la autenticidad. Se parece a la firma de cada persona que recibe una encomienda importante.
+Agente encubierto, entrega vigilada, interceptación y uso de informantes sirven para casos graves, pero invaden la intimidad y por eso se someten a control judicial y a reglas estrictas. La regla es excepcionalidad, proporcionalidad y registro.
 
-### Dubitado e indubitado
+### Hipótesis y sesgo de confirmación
 
-En peritajes comparativos, el material dubitado es el de origen discutido y el indubitado es el de origen conocido. Comparar una firma dudosa con muestras auténticas ilustra esta distinción.
+Una buena investigación formula hipótesis alternativas y busca refutarlas. El sesgo de confirmación ocurre cuando solo se buscan datos que apoyan la primera idea. Analizar un caso FICTICIO con varias hipótesis ayuda a evitarlo.
 
-### Informe pericial y su valoración
+### Control de legalidad y responsabilidad
 
-El informe debe explicar método, hallazgos y conclusiones con claridad. El tribunal lo valora con sana crítica: no es verdad automática. Un buen contraexamen pregunta por la metodología, los límites y las alternativas.
+Si una diligencia vulnera derechos, el proceso puede excluir la prueba obtenida y el funcionario puede enfrentar responsabilidad administrativa o penal. Entre los casos más graves están la tortura y los apremios ilegítimos, que tienen un tratamiento específico.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que una huella o un ADN prueba por sí solo la culpabilidad. | Una pericia es un elemento de prueba; se valora con el resto y con sus propios límites. |
-| Tocar o mover objetos en la escena para «ayudar» a ordenarla. | Cualquier alteración puede contaminar; se actúa según protocolo y se documenta. |
-| Pensar que la cadena de custodia es burocracia sin consecuencias. | Su ruptura puede restar valor probatorio o impedir usar la evidencia. |
-| Asumir que toda fotografía o video es prueba válida por existir. | Debe obtenerse lícitamente, autenticarse y, si corresponde, analizarse por un perito. |
-| Copiar conclusiones de una IA sobre balística o grafotecnia. | La IA no es fuente; las conclusiones periciales vienen de profesionales y de la fuente oficial. |
-| Olvidar que la reconstrucción de un accidente o de un incendio es una hipótesis fundada. | Se presenta con sus supuestos y márgenes, no como certeza absoluta. |
+| Creer que la policía puede registrar cualquier lugar si sospecha de un delito. | Los registros en lugares cerrados exigen reglas específicas y, según el caso, autorización judicial. |
+| Pensar que una confesión obtenida en una sala de interrogatorio siempre vale. | Su valor depende de que se hayan respetado el derecho a defensa, el silencio y las condiciones de la sala. |
+| Confundir informante con agente encubierto. | Son figuras distintas, con regímenes y controles diferentes. |
+| Suponer que la fiscalía no dirige la investigación policial. | La policía actúa bajo la dirección del Ministerio Público, salvo actuaciones autónomas legalmente previstas. |
+| Tratar un protocolo o una instrucción interna de una policía como si fuera una ley | Un protocolo orienta la actuación, pero su valor y su jerarquía se verifican en la fuente oficial de la institución, con fecha y vigencia. |
+| Considerar el uso de la fuerza como un tema solo operativo. | Es un tema jurídico y de derechos humanos, con control interno y externo. |
 
 ## ✅ Al terminar podrás
 
-- Podrás explicar el principio de intercambio con ejemplos FICTICIOS.
-- Podrás describir los pasos de actuación en el sitio del suceso, desde el aislamiento hasta el embalaje.
-- Podrás documentar una cadena de custodia y detectar sus vacíos.
-- Podrás explicar qué aporta cada pericia, desde dactiloscopía hasta fibras y huellas de calzado.
-- Podrás diferenciar lo que una pericia permite concluir de lo que no permite.
-- Podrás analizar un informe pericial y formular preguntas para un examen.
-- Podrás reconocer requisitos de licitud y autenticación de una prueba audiovisual.
+- Podrás distinguir las actuaciones policiales autónomas, bajo instrucción y con autorización judicial.
+- Podrás explicar los límites del control de identidad y del registro de lugares cerrados en un caso FICTICIO.
+- Podrás describir las técnicas especiales de investigación y sus controles.
+- Podrás plantear hipótesis alternativas y reconocer el sesgo de confirmación en una investigación.
+- Podrás evaluar si una diligencia policial cumple con el control de legalidad.
+- Podrás identificar los mecanismos de responsabilidad por uso de la fuerza, tortura y apremios ilegítimos.
+- Podrás describir las condiciones adecuadas de una sala de entrevista y el registro de la declaración.
 
 ## 📚 Cómo estudiar el módulo
 
-Recorre el módulo como si siguieras una escena de principio a fin. Primero la escena y la custodia, luego las pericias por tipo de evidencia y, al final, el informe y la prueba audiovisual. Elabora una ficha por pericia con cuatro campos: qué evidencia necesita, cómo se toma, qué concluye y qué no puede concluir.
+Ordena el estudio así: primero las instituciones, luego las diligencias en la calle y en lugares cerrados, después las técnicas especiales, a continuación la metodología de la investigación y, por último, la responsabilidad. Para cada diligencia, completa una ficha con quién ordena, qué derecho afecta, qué control existe y qué pasa si se hace mal.
 
-En el laboratorio adversarial trabaja con casos FICTICIOS que tengan fallas: una bolsa sin rotular, un acta sin hora, un video sin origen claro. Para cada uno, anota qué parte de la cadena de custodia se rompe y qué argumentaría la defensa. No tomes conclusiones de balística o grafotecnia de una IA: las conclusiones periciales vienen de peritos. Resuelve la evaluación aplicada y la integración, y verifica en la fuente oficial cualquier protocolo institucional que cites.
+En el laboratorio adversarial analiza casos FICTICIOS con diligencias dudosas: un control de identidad sin motivo, un registro sin autorización, una declaración tomada sin defensor. Para cada uno, decide qué prueba podría quedar excluida. Si una IA resume una técnica especial, verifica que no omita la autorización judicial. Luego resuelve la evaluación aplicada y la integración, y comprueba en la fuente oficial las reglas concretas que anotaste como pendientes.
 
 ## 🏛️ Fuentes del módulo
 
@@ -166,11 +169,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Procesal Penal y normas sobre prueba pericial y cadena de custodia, con texto vigente y fecha de consulta. |
-| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Instrucciones y documentos sobre actuación en el sitio del suceso y cadena de custodia. |
-| [Servicio Médico Legal](https://www.sml.gob.cl) | Peritajes y estándares técnicos del organismo forense. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias donde se discute la autenticidad o la cadena de custodia de una evidencia, con tribunal, rol y fecha. |
-| [Defensoría Penal Pública](https://www.dpp.cl) | Perspectiva de la defensa frente a la prueba pericial. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Procesal Penal y normas orgánicas de las policías, con texto vigente y fecha de consulta. |
+| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Instrucciones y criterios de la fiscalía sobre investigación y coordinación con policías. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones sobre control de detención, exclusión de prueba y legalidad de diligencias, con tribunal, rol y fecha. |
+| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Informes y estándares sobre uso de la fuerza, tortura y derechos de las personas detenidas. |
+| [Oficina del Alto Comisionado de la ONU para los Derechos Humanos](https://www.ohchr.org) | Estándares internacionales sobre tortura y uso de la fuerza. |
 
 ## 🔗 Dónde encaja
 
@@ -178,7 +181,7 @@ Este módulo pertenece al [bloque D](../bloques/D/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 36 · Policías e investigación criminal](modulo-36.md)
+- [Módulo 34 · Proceso penal: etapas y garantías](modulo-34.md)
 
 ## 📚 Clases
 
@@ -186,109 +189,67 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 37-01 | Fundamentos de la criminalística y principio de intercambio | contenido | planificada |
-| 37-02 | Protocolo de actuación en el sitio del suceso | contenido | planificada |
-| 37-03 | Protección y aislamiento de la escena | contenido | planificada |
-| 37-04 | Observación, fijación fotográfica y planimétrica | contenido | planificada |
-| 37-05 | Búsqueda, levantamiento y embalaje de evidencias | contenido | planificada |
-| 37-06 | Cadena de custodia y su documentación | contenido | planificada |
-| 37-07 | Dactiloscopía y huellas dactilares | contenido | planificada |
-| 37-08 | Balística forense | contenido | planificada |
-| 37-09 | Documentos dubitados y grafotecnia | contenido | planificada |
-| 37-10 | Huellas de calzado y marcas de herramientas | contenido | planificada |
-| 37-11 | Fibras, pelos y evidencias traza | contenido | planificada |
-| 37-12 | Incendios y explosiones: investigación de origen | contenido | planificada |
-| 37-13 | Accidentes de tránsito y reconstrucción | contenido | planificada |
-| 37-14 | Informe pericial y valor probatorio de la evidencia | contenido | planificada |
-| 37-15 | Prueba audiovisual: obtención lícita, autenticación y análisis pericial de imágenes y videos | contenido | planificada |
-| 37-16 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 37-17 | Evaluación aplicada | cierre | planificada |
-| 37-18 | Integración y control de vigencia | cierre | planificada |
+| 37-01 | Carabineros y Policía de Investigaciones: organización y funciones | contenido | planificada |
+| 37-02 | Control de identidad y sus límites | contenido | planificada |
+| 37-03 | Actuaciones policiales autónomas y bajo instrucción | contenido | planificada |
+| 37-04 | Registro, incautación e instrucciones generales | contenido | planificada |
+| 37-05 | Entrada y registro en lugares cerrados | contenido | planificada |
+| 37-06 | Interceptación de comunicaciones y autorización judicial | contenido | planificada |
+| 37-07 | Agente encubierto y entrega vigilada | contenido | planificada |
+| 37-08 | Informantes y fuentes de información | contenido | planificada |
+| 37-09 | Técnicas de entrevista e interrogatorio | contenido | planificada |
+| 37-10 | Análisis criminal y hipótesis de investigación | contenido | planificada |
+| 37-11 | Planificación de la investigación y coordinación con el fiscal | contenido | planificada |
+| 37-12 | Control de legalidad de las diligencias policiales | contenido | planificada |
+| 37-13 | Responsabilidad de las policías: uso de la fuerza, control interno y control externo | contenido | planificada |
+| 37-14 | Violaciones de derechos humanos por agentes del Estado: investigación penal, sumario administrativo y reparación | contenido | planificada |
+| 37-15 | Tortura y apremios ilegítimos: tipificación, investigación y prueba | contenido | planificada |
+| 37-16 | Espacio de entrevista e interrogatorio: condiciones de la sala, registro de la declaración y presencia del defensor | contenido | planificada |
+| 37-17 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 37-18 | Evaluación aplicada | cierre | planificada |
+| 37-19 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-68 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+26 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
 
-- **[acreditación de laboratorio](../../docs/glosarios/letra-a.md):** Reconocimiento formal de que un laboratorio es competente para ciertos ensayos.
-- **[ADN de contacto](../../docs/glosarios/letra-a.md):** Rastro genético que queda al tocar algo.
-- **[autenticación de la prueba](../../docs/glosarios/letra-a.md):** Demostrar que un objeto o documento es lo que se dice que es.
-- **[balística](../../docs/glosarios/letra-b.md):** Estudio de las armas de fuego, sus proyectiles y los efectos que producen.
-- **[balística comparativa](../../docs/glosarios/letra-b.md):** Comparación de proyectiles o vainas para saber si salieron de una misma arma.
-- **[cadena de custodia](../../docs/glosarios/letra-c.md):** Es el registro de cada persona que tuvo una evidencia, para asegurar que no fue alterada desde que se encontró hasta el juicio.
-- **[calibración](../../docs/glosarios/letra-c.md):** Comprobar un instrumento contra una referencia conocida.
-- **[características de clase](../../docs/glosarios/letra-c.md):** Rasgos que comparten muchos objetos del mismo tipo.
-- **[características individuales](../../docs/glosarios/letra-c.md):** Marcas propias de un objeto que ayudan a distinguirlo de otros iguales.
-- **[contaminación de la escena](../../docs/glosarios/letra-c.md):** Alteración de un lugar del delito que hace perder o confundir los rastros.
-- **[contramuestra](../../docs/glosarios/letra-c.md):** Porción de la muestra que se guarda para un análisis posterior.
-- **[contraperitaje](../../docs/glosarios/letra-c.md):** Segundo informe experto que revisa o rebate el primero.
-- **[cotejo dactilar](../../docs/glosarios/letra-c.md):** Comparación de una huella hallada con la de una persona conocida.
-- **[crestas papilares](../../docs/glosarios/letra-c.md):** Relieves de la piel de dedos, palmas y plantas que dejan huellas.
-- **[criminalística](../../docs/glosarios/letra-c.md):** Ciencia que usa métodos técnicos para estudiar los rastros de un delito y ayudar a esclarecerlo.
-- **[cromatografía](../../docs/glosarios/letra-c.md):** Técnica que separa los componentes de una mezcla para identificarlos.
-- **[croquis del sitio del suceso](../../docs/glosarios/letra-c.md):** Dibujo simple del lugar con la ubicación de los hallazgos.
-- **[dactiloscopía](../../docs/glosarios/letra-d.md):** Identificación de personas por sus huellas dactilares.
-- **[distancia de disparo](../../docs/glosarios/letra-d.md):** Estimación de cuán lejos estaba el arma al disparar.
-- **[documento dubitado](../../docs/glosarios/letra-d.md):** Documento cuya autenticidad o autoría se pone en duda.
-- **[embalaje de evidencia](../../docs/glosarios/letra-e.md):** Forma de guardar y sellar un rastro para que no se dañe ni se cambie.
-- **[ensayo de aptitud](../../docs/glosarios/letra-e.md):** Examen externo en que un laboratorio analiza muestras cuya respuesta no conoce.
-- **[escena del crimen](../../docs/glosarios/letra-e.md):** Lugar donde ocurrió un delito y donde pueden quedar huellas útiles.
-- **[estrías y marcas de percusión](../../docs/glosarios/letra-e.md):** Señales que un arma deja en balas y vainillas.
-- **[evidencia física](../../docs/glosarios/letra-e.md):** Objeto o rastro material que puede mostrar qué pasó en un hecho.
-- **[evidencia traza](../../docs/glosarios/letra-e.md):** Rastros muy pequeños, como fibras o pelos, que pueden vincular a personas con lugares.
-- **[fijación de la escena](../../docs/glosarios/letra-f.md):** Dejar registrada la escena por fotos, planos y descripción antes de moverla.
-- **[forensia digital](../../docs/glosarios/letra-f.md):** Es el análisis técnico de aparatos y redes para recuperar y preservar datos que sirvan como prueba.
-- **[fotografía métrica](../../docs/glosarios/letra-f.md):** Foto con una escala que permite medir lo fotografiado.
-- **[grafotecnia](../../docs/glosarios/letra-g.md):** Estudio de la letra y las firmas para saber quién las hizo.
-- **[huella latente](../../docs/glosarios/letra-h.md):** Huella dactilar casi invisible que se revela con técnicas especiales.
-- **[huella patente](../../docs/glosarios/letra-h.md):** Huella que se ve a simple vista.
-- **[indicio](../../docs/glosarios/letra-i.md):** Señal o rastro que sugiere que algo ocurrió, aunque por sí solo no lo prueba.
-- **[informe pericial](../../docs/glosarios/letra-i.md):** Documento escrito donde el perito explica su examen y conclusiones.
-- **[levantamiento de evidencia](../../docs/glosarios/letra-l.md):** Retiro cuidadoso de un rastro del lugar para llevarlo a análisis.
-- **[levantamiento del cadáver](../../docs/glosarios/letra-l.md):** Retiro oficial del cuerpo desde el lugar del hallazgo.
-- **[luminol](../../docs/glosarios/letra-l.md):** Sustancia que brilla al contacto con restos que pueden ser sangre.
-- **[metadatos](../../docs/glosarios/letra-m.md):** Datos que acompañan a un archivo y dicen cuándo, cómo y con qué se creó.
-- **[minucias dactilares](../../docs/glosarios/letra-m.md):** Pequeños detalles de las líneas de los dedos que se comparan.
-- **[muestra biológica](../../docs/glosarios/letra-m.md):** Sangre, saliva u otro fluido del cuerpo que se analiza.
-- **[muestra dubitada](../../docs/glosarios/letra-m.md):** Rastro cuyo origen se desconoce y se quiere averiguar.
-- **[muestra indubitada](../../docs/glosarios/letra-m.md):** Muestra de la que se sabe con certeza de quién o de qué viene.
-- **[muestra testigo](../../docs/glosarios/letra-m.md):** Muestra tomada de una zona sin rastro para comparar y detectar contaminación.
-- **[niveles de proposición](../../docs/glosarios/letra-n.md):** Distinción entre preguntar de quién es un rastro, cómo llegó allí y si hubo delito.
-- **[patrón de manchas de sangre](../../docs/glosarios/letra-p.md):** Estudio de la forma de las manchas para reconstruir cómo se produjeron.
-- **[perímetro de seguridad](../../docs/glosarios/letra-p.md):** Zona acordonada para que nadie ingrese y altere la escena.
-- **[peritaje de accidentes de tránsito](../../docs/glosarios/letra-p.md):** Estudio técnico que explica cómo ocurrió un choque o atropello.
-- **[peritaje de incendios](../../docs/glosarios/letra-p.md):** Estudio para saber dónde y cómo empezó un incendio.
-- **[perito](../../docs/glosarios/letra-p.md):** Es un experto que, por su conocimiento especial, explica al tribunal asuntos técnicos de un caso.
-- **[planimetría forense](../../docs/glosarios/letra-p.md):** Plano que muestra dónde estaba cada cosa en la escena.
-- **[primer respondiente](../../docs/glosarios/letra-p.md):** Primer funcionario que llega a un hecho y cuida la escena.
-- **[principio de intercambio](../../docs/glosarios/letra-p.md):** Es la idea de que cuando dos cosas entran en contacto, siempre dejan algo una en la otra, y eso puede servir de pista.
-- **[prueba audiovisual](../../docs/glosarios/letra-p.md):** Imágenes, videos o grabaciones que se presentan para acreditar un hecho, como el registro de una cámara de seguridad.
-- **[prueba de certeza](../../docs/glosarios/letra-p.md):** Examen que confirma la identidad de una sustancia o rastro.
-- **[prueba de orientación](../../docs/glosarios/letra-p.md):** Examen rápido que sugiere qué puede ser algo, sin asegurarlo.
-- **[reconstrucción de hechos](../../docs/glosarios/letra-r.md):** Intento de reproducir cómo ocurrió un hecho a partir de las evidencias.
-- **[reconstrucción virtual de la escena](../../docs/glosarios/letra-r.md):** Modelo digital del lugar para analizar posiciones y trayectorias.
-- **[residuos de disparo](../../docs/glosarios/letra-r.md):** Partículas que pueden quedar en manos o ropa al disparar.
-- **[revelado de huellas](../../docs/glosarios/letra-r.md):** Hacer visible una huella que no se veía.
-- **[rótulo de evidencia](../../docs/glosarios/letra-r.md):** Etiqueta que identifica cada objeto recogido.
-- **[sello de seguridad](../../docs/glosarios/letra-s.md):** Precinto que muestra si alguien abrió un embalaje.
-- **[sesgo contextual](../../docs/glosarios/letra-s.md):** Información del caso que influye en la opinión de un experto sin que lo note.
-- **[sitio del suceso](../../docs/glosarios/letra-s.md):** Es el lugar donde ocurrió un delito y donde pueden estar las pruebas, que debe protegerse sin alterarlo.
-- **[tasa de error del método](../../docs/glosarios/letra-t.md):** Cada cuánto se equivoca una técnica cuando se pone a prueba.
-- **[transferencia secundaria de ADN](../../docs/glosarios/letra-t.md):** Rastro genético que llega a un lugar a través de otra persona u objeto.
-- **[trasposición de evidencia](../../docs/glosarios/letra-t.md):** Traspaso de rastros de un objeto o persona a otro por contacto.
-- **[validación de método](../../docs/glosarios/letra-v.md):** Demostrar con pruebas que una técnica sirve para lo que se usa.
-- **[verificación ciega](../../docs/glosarios/letra-v.md):** Un segundo experto revisa sin saber qué concluyó el primero.
+- **[administración doble ciego del reconocimiento](../../docs/glosarios/letra-a.md):** Quien muestra las fotos tampoco sabe quién es el sospechoso.
+- **[agente encubierto](../../docs/glosarios/letra-a.md):** Es un policía que se hace pasar por otra persona para infiltrarse en una banda criminal e investigar.
+- **[amparo ante el juez de garantía](../../docs/glosarios/letra-a.md):** Es pedir al juez que revise si una detención o una privación de libertad es legal.
+- **[análisis criminal](../../docs/glosarios/letra-a.md):** Es el estudio de datos de delitos para entender patrones y ayudar a investigar.
+- **[audiencia de control de detención](../../docs/glosarios/letra-a.md):** Es la audiencia en que un juez revisa si la detención fue legal.
+- **[Carabineros de Chile](../../docs/glosarios/letra-c.md):** Es la policía uniformada que mantiene el orden público y la seguridad.
+- **[control de identidad](../../docs/glosarios/letra-c.md):** Es cuando la policía pide a una persona que se identifique, en casos permitidos por la ley.
+- **[detención](../../docs/glosarios/letra-d.md):** Es privar de libertad a alguien por un corto tiempo para ponerlo ante un juez.
+- **[entrada y registro](../../docs/glosarios/letra-e.md):** Es cuando la policía entra a un lugar cerrado, como una casa, para buscar pruebas.
+- **[entrega vigilada](../../docs/glosarios/letra-e.md):** Dejar que un envío ilegal avance bajo observación para descubrir a los responsables.
+- **[entrevista cognitiva](../../docs/glosarios/letra-e.md):** Forma de preguntar que ayuda a recordar sin sugerir respuestas.
+- **[flagrancia](../../docs/glosarios/letra-f.md):** Es la situación en que el delito se está cometiendo o acaba de cometerse y se sorprende a quien lo hace.
+- **[hipótesis de investigación](../../docs/glosarios/letra-h.md):** Es la explicación provisional que se maneja sobre cómo ocurrió un delito, para guiar las diligencias.
+- **[información posterior engañosa](../../docs/glosarios/letra-i.md):** Datos recibidos después del hecho que terminan alterando el recuerdo.
+- **[interceptación de comunicaciones](../../docs/glosarios/letra-i.md):** Es la autorización de un juez para que la policía escuche o capte las comunicaciones de una persona en una investigación.
+- **[interrogatorio policial](../../docs/glosarios/letra-i.md):** Es cuando la policía pregunta a un imputado sobre los hechos, con sus derechos garantizados.
+- **[operación encubierta](../../docs/glosarios/letra-o.md):** Investigación en que un agente se infiltra para obtener información.
+- **[orden de detención](../../docs/glosarios/letra-o.md):** Es el mandato de un juez para detener a una persona.
+- **[orden de investigar](../../docs/glosarios/letra-o.md):** Es la instrucción del fiscal a la policía para que haga ciertas diligencias.
+- **[parte policial](../../docs/glosarios/letra-p.md):** Es el informe escrito que la policía hace sobre lo que ocurrió y lo que hizo.
+- **[Policía de Investigaciones](../../docs/glosarios/letra-p.md):** Es la policía civil que investiga los delitos y ayuda a la fiscalía.
+- **[reconocimiento fotográfico](../../docs/glosarios/letra-r.md):** Identificar a una persona entre varias fotografías.
+- **[relato libre](../../docs/glosarios/letra-r.md):** Dejar que la persona cuente lo ocurrido con sus palabras.
+- **[rueda de reconocimiento](../../docs/glosarios/letra-r.md):** Pedir al testigo que señale a la persona entre varias parecidas.
+- **[sesgo de visión de túnel](../../docs/glosarios/letra-s.md):** Aferrarse a una sola explicación y dejar de mirar las demás.
+- **[técnicas especiales de investigación](../../docs/glosarios/letra-t.md):** Son métodos especiales, como infiltrarse o interceptar comunicaciones, que se usan en delitos graves y complejos.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 37-16. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 37-17, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 37-17. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 37-18, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Fiscalía](../../rutas/fiscalia.md)
 - [Criminalística y forense](../../rutas/criminalistica.md)
-- [Perito judicial](../../rutas/perito.md)
 - [Policía y análisis de investigación](../../rutas/policia-investigativa.md)
 
 ## ✅ Antes de dar por estudiada una clase

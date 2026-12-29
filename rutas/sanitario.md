@@ -3,9 +3,9 @@
 
 # 🩺 Sanitario
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -65,23 +65,23 @@ El programa **no** te da formación clínica, trato con pacientes y familias en 
 
 ## 🗺️ Tu ruta en el programa
 
-Todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md) y [77](../curriculum/modulos/modulo-77.md): base del Derecho, investigación y citación, fuentes chilenas con control de vigencia, y ética profesional. Sin ellos, lo demás se apoya en arena.
+Todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md), [09](../curriculum/modulos/modulo-09.md) y [78](../curriculum/modulos/modulo-78.md): base del Derecho, investigación y citación, fuentes chilenas con control de vigencia, y ética profesional. Sin ellos, lo demás se apoya en arena.
 
-1. 📚 [**Módulo 38 — Medicina legal y ciencias forenses**](../curriculum/modulos/modulo-38.md) (clases 38-01 a 38-18). Para entender cómo se prueba una causa de muerte o una lesión y cómo se cuestiona una pericia.
-   Clases clave: [38-01 · Servicio Médico Legal: organización y funciones](../curriculum/modulos/modulo-38.md), [38-04 · Causas y mecanismos de muerte](../curriculum/modulos/modulo-38.md), [38-05 · Lesionología y mecanismos de lesión](../curriculum/modulos/modulo-38.md)
-2. 📚 [**Módulo 60 — Salud, farmacia, bioética y responsabilidad médica**](../curriculum/modulos/modulo-60.md) (clases 60-01 a 60-23). Es el centro del rol: sistema de salud, derechos del paciente y responsabilidad.
-   Clases clave: [60-05 · Ley de derechos y deberes de las personas en atención de salud](../curriculum/modulos/modulo-60.md), [60-06 · Consentimiento informado y ficha clínica](../curriculum/modulos/modulo-60.md), [60-07 · Responsabilidad civil médica y falta de servicio sanitario](../curriculum/modulos/modulo-60.md), [60-14 · Bioética: inicio y final de la vida en el debate jurídico](../curriculum/modulos/modulo-60.md)
-3. 📚 [**Módulo 61 — Educación, discapacidad, personas mayores y migración**](../curriculum/modulos/modulo-61.md) (clases 61-01 a 61-18). Para trabajar con grupos que requieren protección reforzada y su acceso a cuidados.
-   Clases clave: [61-06 · Ley de inclusión social de personas con discapacidad y capacidad jurídica](../curriculum/modulos/modulo-61.md), [61-08 · Protección jurídica de las personas mayores](../curriculum/modulos/modulo-61.md), [61-12 · Derechos de personas migrantes y debido proceso en procedimientos migratorios](../curriculum/modulos/modulo-61.md)
+1. 📚 [**Módulo 39 — Medicina legal y ciencias forenses**](../curriculum/modulos/modulo-39.md) (clases 39-01 a 39-18). Para entender cómo se prueba una causa de muerte o una lesión y cómo se cuestiona una pericia.
+   Clases clave: [39-01 · Servicio Médico Legal: organización y funciones](../curriculum/modulos/modulo-39.md), [39-04 · Causas y mecanismos de muerte](../curriculum/modulos/modulo-39.md), [39-05 · Lesionología y mecanismos de lesión](../curriculum/modulos/modulo-39.md)
+2. 📚 [**Módulo 61 — Salud, farmacia, bioética y responsabilidad médica**](../curriculum/modulos/modulo-61.md) (clases 61-01 a 61-23). Es el centro del rol: sistema de salud, derechos del paciente y responsabilidad.
+   Clases clave: [61-05 · Ley de derechos y deberes de las personas en atención de salud](../curriculum/modulos/modulo-61.md), [61-06 · Consentimiento informado y ficha clínica](../curriculum/modulos/modulo-61.md), [61-07 · Responsabilidad civil médica y falta de servicio sanitario](../curriculum/modulos/modulo-61.md), [61-14 · Bioética: inicio y final de la vida en el debate jurídico](../curriculum/modulos/modulo-61.md)
+3. 📚 [**Módulo 62 — Educación, discapacidad, personas mayores y migración**](../curriculum/modulos/modulo-62.md) (clases 62-01 a 62-18). Para trabajar con grupos que requieren protección reforzada y su acceso a cuidados.
+   Clases clave: [62-06 · Ley de inclusión social de personas con discapacidad y capacidad jurídica](../curriculum/modulos/modulo-62.md), [62-08 · Protección jurídica de las personas mayores](../curriculum/modulos/modulo-62.md), [62-12 · Derechos de personas migrantes y debido proceso en procedimientos migratorios](../curriculum/modulos/modulo-62.md)
 
 ### Ampliación
 
-- [Módulo 21 — Responsabilidad civil contractual y extracontractual](../curriculum/modulos/modulo-21.md): base de toda demanda por daños.
-- [Módulo 14 — Derecho administrativo sancionador y responsabilidad del Estado](../curriculum/modulos/modulo-14.md): falta de servicio en hospitales públicos.
-- [Módulo 10 — Derechos fundamentales](../curriculum/modulos/modulo-10.md): vida, integridad y autonomía.
-- [Módulo 75 — Teoría y estrategia de la prueba](../curriculum/modulos/modulo-75.md): prueba pericial y ficha clínica.
-- [Módulo 39 — Psicología jurídica, victimología y criminología](../curriculum/modulos/modulo-39.md): salud mental y víctimas.
-- [Módulo 56 — Libre competencia y protección del consumidor](../curriculum/modulos/modulo-56.md): contratos de adhesión en salud privada.
+- [Módulo 22 — Responsabilidad civil contractual y extracontractual](../curriculum/modulos/modulo-22.md): base de toda demanda por daños.
+- [Módulo 15 — Derecho administrativo sancionador y responsabilidad del Estado](../curriculum/modulos/modulo-15.md): falta de servicio en hospitales públicos.
+- [Módulo 11 — Derechos fundamentales](../curriculum/modulos/modulo-11.md): vida, integridad y autonomía.
+- [Módulo 76 — Teoría y estrategia de la prueba](../curriculum/modulos/modulo-76.md): prueba pericial y ficha clínica.
+- [Módulo 40 — Psicología jurídica, victimología y criminología](../curriculum/modulos/modulo-40.md): salud mental y víctimas.
+- [Módulo 57 — Libre competencia y protección del consumidor](../curriculum/modulos/modulo-57.md): contratos de adhesión en salud privada.
 
 ### Práctica
 
@@ -103,7 +103,7 @@ El rol se ejerce desde estudios, clínicas, aseguradoras, servicios públicos, o
 ## ⚖️ Límites y ética del rol
 
 - No haces diagnósticos ni recomendaciones clínicas: derivas a profesionales de la salud.
-- Conflictos de interés: representar a prestador y paciente en el mismo asunto, o a una aseguradora y su afiliado. Ver [módulo 77](../curriculum/modulos/modulo-77.md).
+- Conflictos de interés: representar a prestador y paciente en el mismo asunto, o a una aseguradora y su afiliado. Ver [módulo 78](../curriculum/modulos/modulo-78.md).
 - Secreto: los datos de salud son especialmente sensibles; no los pegues en herramientas externas ni en tu IA.
 - IA: nunca es fuente y puede inventar protocolos y normas sanitarias. Lee [IA jurídica](../docs/IA_JURIDICA.md) y declara su uso con la [plantilla](../templates/DECLARACION_USO_IA.md).
 - Sesgos a vigilar: culpar al médico por un mal resultado, o presumir que todo error es negligencia.
@@ -118,11 +118,11 @@ El rol se ejerce desde estudios, clínicas, aseguradoras, servicios públicos, o
 
 ## 🚀 Siguientes pasos
 
-1. Completa la base común (módulos 01, 07, 08 y 77).
-2. Estudia el módulo 60 y construye un mapa de derechos y deberes del paciente con sus fuentes.
-3. Lee el módulo 38 y practica el laboratorio 12 (Peritos) con un informe ficticio.
+1. Completa la base común (módulos 01, 08, 09 y 78).
+2. Estudia el módulo 61 y construye un mapa de derechos y deberes del paciente con sus fuentes.
+3. Lee el módulo 39 y practica el laboratorio 12 (Peritos) con un informe ficticio.
 4. Redacta, para un caso inventado, un análisis de consentimiento informado.
-5. Revisa el módulo 77 y escribe cómo manejarías un conflicto de interés en un caso de salud.
+5. Revisa el módulo 78 y escribe cómo manejarías un conflicto de interés en un caso de salud.
 6. Entrega la evidencia de aprendizaje y revisa tu trabajo con la rúbrica.
 
 ---

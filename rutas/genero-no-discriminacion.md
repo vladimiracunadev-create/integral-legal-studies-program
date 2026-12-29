@@ -3,9 +3,9 @@
 
 # 🟣 Género y no discriminación
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -61,32 +61,32 @@ El programa **no** te habilita para ejercer ni reemplaza la intervención de equ
 
 ## 🗺️ Tu ruta en el programa
 
-**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 07 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-07.md), [Módulo 08 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-08.md) y [Módulo 77 — Ética y deontología profesional](../curriculum/modulos/modulo-77.md). Hazlos primero; el resto se apoya en ellos.
+**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 78 — Ética y deontología profesional](../curriculum/modulos/modulo-78.md). Hazlos primero; el resto se apoya en ellos.
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 10 — Derechos fundamentales y garantías constitucionales**](../curriculum/modulos/modulo-10.md) (clases 10-01 a 10-26). Fundamenta la igualdad y no discriminación como derechos.
-   Clases clave: [10-05 · Igualdad ante la ley y no discriminación](../curriculum/modulos/modulo-10.md), [10-06 · Derecho a la vida y a la integridad](../curriculum/modulos/modulo-10.md), [10-23 · Tutela judicial efectiva y acceso a la justicia como derecho](../curriculum/modulos/modulo-10.md)
-2. 📚 [**Módulo 23 — Derecho de familia**](../curriculum/modulos/modulo-23.md) (clases 23-01 a 23-31). Aporta el régimen familiar, filiación, alimentos y compensación.
-   Clases clave: [23-16 · Compensación económica](../curriculum/modulos/modulo-23.md), [23-22 · Alimentos y cuidado personal](../curriculum/modulos/modulo-23.md), [23-24 · Tribunales de familia y procedimiento ordinario](../curriculum/modulos/modulo-23.md)
-3. 📚 [**Módulo 24 — Infancia, adolescencia y violencia intrafamiliar**](../curriculum/modulos/modulo-24.md) (clases 24-01 a 24-19). Cubre infancia y violencia intrafamiliar, con medidas de protección.
-   Clases clave: [24-09 · Violencia intrafamiliar: concepto y sujetos](../curriculum/modulos/modulo-24.md), [24-10 · Procedimiento y medidas cautelares en violencia intrafamiliar](../curriculum/modulos/modulo-24.md), [24-11 · Delitos de violencia en el ámbito familiar](../curriculum/modulos/modulo-24.md)
-4. 📚 [**Módulo 39 — Psicología jurídica, victimología y criminología**](../curriculum/modulos/modulo-39.md) (clases 39-01 a 39-18). Aporta victimología, victimización secundaria y violencia de género.
-   Clases clave: [39-07 · Victimización secundaria](../curriculum/modulos/modulo-39.md), [39-11 · Credibilidad del relato y declaración de menores](../curriculum/modulos/modulo-39.md), [39-13 · Violencia intrafamiliar y violencia de género](../curriculum/modulos/modulo-39.md)
-5. 📚 [**Módulo 44 — Derecho del trabajo individual**](../curriculum/modulos/modulo-44.md) (clases 44-01 a 44-32). Incluye protección de la maternidad y acoso laboral.
-   Clases clave: [44-16 · Protección de la maternidad y la parentalidad](../curriculum/modulos/modulo-44.md), [44-19 · Derechos fundamentales del trabajador en la empresa](../curriculum/modulos/modulo-44.md), [44-20 · Ley Karin: acoso laboral, sexual y violencia en el trabajo](../curriculum/modulos/modulo-44.md)
-6. 📚 [**Módulo 66 — Derechos humanos: sistema universal**](../curriculum/modulos/modulo-66.md) (clases 66-01 a 66-19). Da los estándares universales sobre no discriminación de la mujer.
-   Clases clave: [66-05 · Convenciones temáticas: tortura, discriminación racial, mujer, niñez](../curriculum/modulos/modulo-66.md), [66-08 · Comités de tratados y observaciones generales](../curriculum/modulos/modulo-66.md), [66-09 · Comunicaciones individuales ante los comités](../curriculum/modulos/modulo-66.md)
-7. 📚 [**Módulo 86 — Género, no discriminación y violencia contra las mujeres**](../curriculum/modulos/modulo-86.md) (clases 86-01 a 86-17). Es el módulo propio del rol: estereotipos, debida diligencia y violencia de género.
-   Clases clave: [86-04 · Perspectiva de género en el razonamiento judicial](../curriculum/modulos/modulo-86.md), [86-05 · Estereotipos de género y sesgos en la decisión judicial](../curriculum/modulos/modulo-86.md), [86-07 · Convención de Belém do Pará y debida diligencia reforzada](../curriculum/modulos/modulo-86.md), [86-10 · Femicidio y tratamiento penal de la violencia sexual](../curriculum/modulos/modulo-86.md)
+1. 📚 [**Módulo 11 — Derechos fundamentales y garantías constitucionales**](../curriculum/modulos/modulo-11.md) (clases 11-01 a 11-26). Fundamenta la igualdad y no discriminación como derechos.
+   Clases clave: [11-05 · Igualdad ante la ley y no discriminación](../curriculum/modulos/modulo-11.md), [11-06 · Derecho a la vida y a la integridad](../curriculum/modulos/modulo-11.md), [11-23 · Tutela judicial efectiva y acceso a la justicia como derecho](../curriculum/modulos/modulo-11.md)
+2. 📚 [**Módulo 24 — Derecho de familia**](../curriculum/modulos/modulo-24.md) (clases 24-01 a 24-31). Aporta el régimen familiar, filiación, alimentos y compensación.
+   Clases clave: [24-16 · Compensación económica](../curriculum/modulos/modulo-24.md), [24-22 · Alimentos y cuidado personal](../curriculum/modulos/modulo-24.md), [24-24 · Tribunales de familia y procedimiento ordinario](../curriculum/modulos/modulo-24.md)
+3. 📚 [**Módulo 25 — Infancia, adolescencia y violencia intrafamiliar**](../curriculum/modulos/modulo-25.md) (clases 25-01 a 25-19). Cubre infancia y violencia intrafamiliar, con medidas de protección.
+   Clases clave: [25-09 · Violencia intrafamiliar: concepto y sujetos](../curriculum/modulos/modulo-25.md), [25-10 · Procedimiento y medidas cautelares en violencia intrafamiliar](../curriculum/modulos/modulo-25.md), [25-11 · Delitos de violencia en el ámbito familiar](../curriculum/modulos/modulo-25.md)
+4. 📚 [**Módulo 40 — Psicología jurídica, victimología y criminología**](../curriculum/modulos/modulo-40.md) (clases 40-01 a 40-18). Aporta victimología, victimización secundaria y violencia de género.
+   Clases clave: [40-07 · Victimización secundaria](../curriculum/modulos/modulo-40.md), [40-11 · Credibilidad del relato y declaración de menores](../curriculum/modulos/modulo-40.md), [40-13 · Violencia intrafamiliar y violencia de género](../curriculum/modulos/modulo-40.md)
+5. 📚 [**Módulo 45 — Derecho del trabajo individual**](../curriculum/modulos/modulo-45.md) (clases 45-01 a 45-32). Incluye protección de la maternidad y acoso laboral.
+   Clases clave: [45-16 · Protección de la maternidad y la parentalidad](../curriculum/modulos/modulo-45.md), [45-19 · Derechos fundamentales del trabajador en la empresa](../curriculum/modulos/modulo-45.md), [45-20 · Ley Karin: acoso laboral, sexual y violencia en el trabajo](../curriculum/modulos/modulo-45.md)
+6. 📚 [**Módulo 67 — Derechos humanos: sistema universal**](../curriculum/modulos/modulo-67.md) (clases 67-01 a 67-19). Da los estándares universales sobre no discriminación de la mujer.
+   Clases clave: [67-05 · Convenciones temáticas: tortura, discriminación racial, mujer, niñez](../curriculum/modulos/modulo-67.md), [67-08 · Comités de tratados y observaciones generales](../curriculum/modulos/modulo-67.md), [67-09 · Comunicaciones individuales ante los comités](../curriculum/modulos/modulo-67.md)
+7. 📚 [**Módulo 87 — Género, no discriminación y violencia contra las mujeres**](../curriculum/modulos/modulo-87.md) (clases 87-01 a 87-17). Es el módulo propio del rol: estereotipos, debida diligencia y violencia de género.
+   Clases clave: [87-04 · Perspectiva de género en el razonamiento judicial](../curriculum/modulos/modulo-87.md), [87-05 · Estereotipos de género y sesgos en la decisión judicial](../curriculum/modulos/modulo-87.md), [87-07 · Convención de Belém do Pará y debida diligencia reforzada](../curriculum/modulos/modulo-87.md), [87-10 · Femicidio y tratamiento penal de la violencia sexual](../curriculum/modulos/modulo-87.md)
 
 ### Ampliación
 
-- [Módulo 67 — Derechos humanos: sistema interamericano](../curriculum/modulos/modulo-67.md): estándares interamericanos y debida diligencia reforzada.
-- [Módulo 30 — Ley penal y teoría del delito](../curriculum/modulos/modulo-30.md): teoría del delito aplicada a delitos de violencia.
-- [Módulo 61 — Educación, discapacidad, personas mayores y migración](../curriculum/modulos/modulo-61.md): discapacidad, personas mayores y migración, con enfoque interseccional.
-- [Módulo 75 — Teoría y estrategia de la prueba](../curriculum/modulos/modulo-75.md): técnicas de litigación y prueba.
-- [Módulo 76 — Profesiones jurídicas y auxiliares de la justicia](../curriculum/modulos/modulo-76.md): profesiones jurídicas y su rol en el acceso a la justicia.
+- [Módulo 68 — Derechos humanos: sistema interamericano](../curriculum/modulos/modulo-68.md): estándares interamericanos y debida diligencia reforzada.
+- [Módulo 31 — Ley penal y teoría del delito](../curriculum/modulos/modulo-31.md): teoría del delito aplicada a delitos de violencia.
+- [Módulo 62 — Educación, discapacidad, personas mayores y migración](../curriculum/modulos/modulo-62.md): discapacidad, personas mayores y migración, con enfoque interseccional.
+- [Módulo 76 — Teoría y estrategia de la prueba](../curriculum/modulos/modulo-76.md): técnicas de litigación y prueba.
+- [Módulo 77 — Profesiones jurídicas y auxiliares de la justicia](../curriculum/modulos/modulo-77.md): profesiones jurídicas y su rol en el acceso a la justicia.
 
 ### Práctica
 
@@ -119,15 +119,15 @@ El programa no habilita, no certifica ni reemplaza el título o la acreditación
 ## ❌ Mitos
 
 - **Mito: «La perspectiva de género favorece a una parte.»** Es un método para decidir sin sesgos.
-- **Mito: «Discriminar exige intención.»** Existe la discriminación indirecta; estudia el módulo 86.
+- **Mito: «Discriminar exige intención.»** Existe la discriminación indirecta; estudia el módulo 87.
 - **Mito: «La violencia ocurre solo en pareja.»** Hay distintos ámbitos y manifestaciones.
 - **Mito: «La víctima siempre debe denunciar para recibir apoyo.»** Hay distintas vías y medidas; verifícalas en la norma vigente.
 
 ## 🚀 Siguientes pasos
 
-1. Haz la base común: módulos 01, 07, 08 y 77.
-2. Estudia el módulo 86 y arma un mapa de estereotipos frecuentes.
-3. Lee el módulo 24 y distingue medidas de protección.
+1. Haz la base común: módulos 01, 08, 09 y 78.
+2. Estudia el módulo 87 y arma un mapa de estereotipos frecuentes.
+3. Lee el módulo 25 y distingue medidas de protección.
 4. Practica el laboratorio 6 con un caso FICTICIO.
 5. Revisa tu análisis con el [Crítico adversarial](../agents/critico-adversarial.md).
 6. Entrega la evidencia y contrástala con la rúbrica.

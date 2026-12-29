@@ -45,32 +45,32 @@ El programa **no** te prepara para operar en terreno ni te habilita para un carg
 
 ## 🗺️ Tu ruta en el programa
 
-**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 07 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-07.md), [Módulo 08 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-08.md) y [Módulo 77 — Ética y deontología profesional](../curriculum/modulos/modulo-77.md). Hazlos primero; el resto se apoya en ellos.
+**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 78 — Ética y deontología profesional](../curriculum/modulos/modulo-78.md). Hazlos primero; el resto se apoya en ellos.
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 12 — Orgánica del Estado: poderes, Congreso y proceso legislativo**](../curriculum/modulos/modulo-12.md) (clases 12-01 a 12-24). Explica quién decide en el Estado y con qué atribuciones.
-   Clases clave: [12-01 · Separación de funciones y órganos del Estado](../curriculum/modulos/modulo-12.md), [12-04 · Potestad reglamentaria y decretos](../curriculum/modulos/modulo-12.md), [12-11 · Ley de Presupuestos y administración financiera del Estado](../curriculum/modulos/modulo-12.md)
-2. 📚 [**Módulo 13 — Derecho administrativo general**](../curriculum/modulos/modulo-13.md) (clases 13-01 a 13-24). Es tu base administrativa: actos, potestades y control de las medidas.
-   Clases clave: [13-06 · Potestades administrativas y discrecionalidad](../curriculum/modulos/modulo-13.md), [13-07 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-13.md), [13-13 · Contencioso administrativo y control judicial](../curriculum/modulos/modulo-13.md)
-3. 📚 [**Módulo 21 — Responsabilidad civil contractual y extracontractual**](../curriculum/modulos/modulo-21.md) (clases 21-01 a 21-15). Aporta las reglas de responsabilidad civil aplicables a siniestros y daños.
-   Clases clave: [21-04 · Responsabilidad extracontractual: delito y cuasidelito civil](../curriculum/modulos/modulo-21.md), [21-05 · Elementos: hecho, culpa o dolo, daño y causalidad](../curriculum/modulos/modulo-21.md), [21-08 · Responsabilidad por el hecho ajeno](../curriculum/modulos/modulo-21.md)
-4. 📚 [**Módulo 55 — Seguros**](../curriculum/modulos/modulo-55.md) (clases 55-01 a 55-12). Explica el contrato de seguro, el siniestro y la indemnización.
-   Clases clave: [55-01 · Contrato de seguro: elementos y clasificación](../curriculum/modulos/modulo-55.md), [55-07 · Siniestro, liquidación y pago de indemnización](../curriculum/modulos/modulo-55.md), [55-08 · Corredores, liquidadores y supervisión de aseguradoras](../curriculum/modulos/modulo-55.md)
-5. 📚 [**Módulo 59 — Urbanismo, construcción e inmobiliario**](../curriculum/modulos/modulo-59.md) (clases 59-01 a 59-17). Cubre urbanismo, construcción y vivienda, centrales para reconstruir.
-   Clases clave: [59-02 · Instrumentos de planificación territorial: regional, intercomunal y comunal](../curriculum/modulos/modulo-59.md), [59-03 · Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales](../curriculum/modulos/modulo-59.md), [59-13 · Vivienda social, subsidios y políticas habitacionales](../curriculum/modulos/modulo-59.md)
-6. 📚 [**Módulo 94 — Emergencias, catástrofes y protección civil**](../curriculum/modulos/modulo-94.md) (clases 94-01 a 94-14). Es el módulo propio del rol: protección civil, catástrofes, responsabilidad y reconstrucción.
-   Clases clave: [94-01 · Sistema nacional de protección civil y gestión del riesgo](../curriculum/modulos/modulo-94.md), [94-04 · Estado de excepción por catástrofe y sus límites](../curriculum/modulos/modulo-94.md), [94-05 · Responsabilidad del Estado por omisión en emergencias](../curriculum/modulos/modulo-94.md), [94-07 · Seguros catastróficos y mecanismos de reparación](../curriculum/modulos/modulo-94.md)
+1. 📚 [**Módulo 13 — Orgánica del Estado: poderes, Congreso y proceso legislativo**](../curriculum/modulos/modulo-13.md) (clases 13-01 a 13-24). Explica quién decide en el Estado y con qué atribuciones.
+   Clases clave: [13-01 · Separación de funciones y órganos del Estado](../curriculum/modulos/modulo-13.md), [13-04 · Potestad reglamentaria y decretos](../curriculum/modulos/modulo-13.md), [13-11 · Ley de Presupuestos y administración financiera del Estado](../curriculum/modulos/modulo-13.md)
+2. 📚 [**Módulo 14 — Derecho administrativo general**](../curriculum/modulos/modulo-14.md) (clases 14-01 a 14-24). Es tu base administrativa: actos, potestades y control de las medidas.
+   Clases clave: [14-06 · Potestades administrativas y discrecionalidad](../curriculum/modulos/modulo-14.md), [14-07 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-14.md), [14-13 · Contencioso administrativo y control judicial](../curriculum/modulos/modulo-14.md)
+3. 📚 [**Módulo 22 — Responsabilidad civil contractual y extracontractual**](../curriculum/modulos/modulo-22.md) (clases 22-01 a 22-15). Aporta las reglas de responsabilidad civil aplicables a siniestros y daños.
+   Clases clave: [22-04 · Responsabilidad extracontractual: delito y cuasidelito civil](../curriculum/modulos/modulo-22.md), [22-05 · Elementos: hecho, culpa o dolo, daño y causalidad](../curriculum/modulos/modulo-22.md), [22-08 · Responsabilidad por el hecho ajeno](../curriculum/modulos/modulo-22.md)
+4. 📚 [**Módulo 56 — Seguros**](../curriculum/modulos/modulo-56.md) (clases 56-01 a 56-12). Explica el contrato de seguro, el siniestro y la indemnización.
+   Clases clave: [56-01 · Contrato de seguro: elementos y clasificación](../curriculum/modulos/modulo-56.md), [56-07 · Siniestro, liquidación y pago de indemnización](../curriculum/modulos/modulo-56.md), [56-08 · Corredores, liquidadores y supervisión de aseguradoras](../curriculum/modulos/modulo-56.md)
+5. 📚 [**Módulo 60 — Urbanismo, construcción e inmobiliario**](../curriculum/modulos/modulo-60.md) (clases 60-01 a 60-17). Cubre urbanismo, construcción y vivienda, centrales para reconstruir.
+   Clases clave: [60-02 · Instrumentos de planificación territorial: regional, intercomunal y comunal](../curriculum/modulos/modulo-60.md), [60-03 · Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales](../curriculum/modulos/modulo-60.md), [60-13 · Vivienda social, subsidios y políticas habitacionales](../curriculum/modulos/modulo-60.md)
+6. 📚 [**Módulo 95 — Emergencias, catástrofes y protección civil**](../curriculum/modulos/modulo-95.md) (clases 95-01 a 95-14). Es el módulo propio del rol: protección civil, catástrofes, responsabilidad y reconstrucción.
+   Clases clave: [95-01 · Sistema nacional de protección civil y gestión del riesgo](../curriculum/modulos/modulo-95.md), [95-04 · Estado de excepción por catástrofe y sus límites](../curriculum/modulos/modulo-95.md), [95-05 · Responsabilidad del Estado por omisión en emergencias](../curriculum/modulos/modulo-95.md), [95-07 · Seguros catastróficos y mecanismos de reparación](../curriculum/modulos/modulo-95.md)
 
 ### Ampliación
 
-- [Módulo 10 — Derechos fundamentales y garantías constitucionales](../curriculum/modulos/modulo-10.md): derechos fundamentales, estados de excepción y debido proceso.
-- [Módulo 14 — Derecho administrativo sancionador y responsabilidad del Estado](../curriculum/modulos/modulo-14.md): responsabilidad del Estado y sanciones.
-- [Módulo 15 — Contratación pública, municipalidades, probidad y Contraloría](../curriculum/modulos/modulo-15.md): contratación pública y control de la Contraloría.
-- [Módulo 57 — Derecho ambiental](../curriculum/modulos/modulo-57.md): derecho ambiental, daño y cambio climático.
-- [Módulo 58 — Aguas, minería y energía](../curriculum/modulos/modulo-58.md): aguas, minería y energía como recursos y riesgos.
-- [Módulo 61 — Educación, discapacidad, personas mayores y migración](../curriculum/modulos/modulo-61.md): migración y protección de personas desplazadas.
-- [Módulo 66 — Derechos humanos: sistema universal](../curriculum/modulos/modulo-66.md): derechos humanos universales en contextos de crisis.
+- [Módulo 11 — Derechos fundamentales y garantías constitucionales](../curriculum/modulos/modulo-11.md): derechos fundamentales, estados de excepción y debido proceso.
+- [Módulo 15 — Derecho administrativo sancionador y responsabilidad del Estado](../curriculum/modulos/modulo-15.md): responsabilidad del Estado y sanciones.
+- [Módulo 16 — Contratación pública, municipalidades, probidad y Contraloría](../curriculum/modulos/modulo-16.md): contratación pública y control de la Contraloría.
+- [Módulo 58 — Derecho ambiental](../curriculum/modulos/modulo-58.md): derecho ambiental, daño y cambio climático.
+- [Módulo 59 — Aguas, minería y energía](../curriculum/modulos/modulo-59.md): aguas, minería y energía como recursos y riesgos.
+- [Módulo 62 — Educación, discapacidad, personas mayores y migración](../curriculum/modulos/modulo-62.md): migración y protección de personas desplazadas.
+- [Módulo 67 — Derechos humanos: sistema universal](../curriculum/modulos/modulo-67.md): derechos humanos universales en contextos de crisis.
 
 ### Práctica
 
@@ -107,10 +107,10 @@ El programa no habilita, no certifica ni reemplaza el título ni el proceso de a
 
 ## 🚀 Siguientes pasos
 
-1. Haz la base común: módulos 01, 07, 08 y 77.
-2. Estudia el módulo 94 y dibuja las etapas de una emergencia con sus autoridades.
-3. Lee el módulo 10 y repasa los estados de excepción.
-4. Revisa el módulo 55 y analiza una póliza FICTICIA.
+1. Haz la base común: módulos 01, 08, 09 y 78.
+2. Estudia el módulo 95 y dibuja las etapas de una emergencia con sus autoridades.
+3. Lee el módulo 11 y repasa los estados de excepción.
+4. Revisa el módulo 56 y analiza una póliza FICTICIA.
 5. Verifica una norma con el [Auditor de vigencia](../agents/auditor-de-vigencia.md) y [Ficha de norma](../templates/FICHA_NORMA.md).
 6. Entrega el informe y contrástalo con la rúbrica.
 

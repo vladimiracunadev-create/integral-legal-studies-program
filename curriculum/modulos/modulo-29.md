@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 29 · Función notarial, registral y fe pública
+# Módulo 29 · Medios alternativos: negociación, mediación y arbitraje
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,144 +16,198 @@
 
 ![Módulo 29](../../assets/modulos/modulo-29.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 18 clases (15 de contenido y 3 de cierre) · Clases 29-01–29-18 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 36 clases (33 de contenido y 3 de cierre) · Clases 29-01–29-36 · Jurisdicción principal: Chile
 
 [← Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 30 →](modulo-30.md)
 
 ## 🎯 Objetivo
 
-Comprender la función de notarios, conservadores y archiveros y el valor de la fe pública.
+Aplicar los mecanismos alternativos de solución de controversias.
 
 ## 📖 De qué trata
 
-Explica quiénes dan fe pública y llevan los registros que respaldan los actos jurídicos, y qué valor tiene cada documento. Incluye notarios, conservadores, Registro Civil y firma electrónica. Los ejemplos son FICTICIOS y las reglas vigentes se verifican en la fuente oficial.
+Compara las vías para resolver un conflicto sin juicio ordinario o con ayuda de un tercero: negociar, conciliar, mediar y arbitrar. Enseña los criterios para elegir la más adecuada. Se practica con casos FICTICIOS, sin importar reglas ajenas al Derecho chileno.
 
-Este módulo explica quién da fe de que un documento o un hecho es auténtico y cómo se deja constancia pública de los actos que importan. Parte con el concepto de fe pública y su fundamento, y con el notario: qué funciones cumple, cómo actúa, qué documentos otorga (escrituras públicas, instrumentos privados autorizados, protocolizaciones) y qué responsabilidad tiene.
+Este módulo presenta las alternativas al juicio para resolver conflictos: negociar, conciliar, mediar o someterse a un árbitro. Parte con la diferencia entre autocomposición (las partes resuelven) y heterocomposición (un tercero decide), y con las ventajas y límites de cada vía. Estudia la conciliación judicial, la mediación familiar, civil, comercial, en salud y en consumo, y la transacción judicial y extrajudicial.
 
-Luego se estudian los distintos registros: el Conservador de Bienes Raíces con sus inscripciones de propiedad, hipotecas y prohibiciones; el Registro Civil con los estados civiles y la identificación de las personas; y otros registros públicos. Se revisa cómo la firma electrónica y los documentos digitales transforman la forma de dar fe.
+Después se estudia el arbitraje: cláusula compromisoria y compromiso, nombramiento del árbitro, procedimiento arbitral, laudo y su eficacia, y el arbitraje comercial internacional. Se revisan herramientas más recientes, como el mini-trial, los procesos de información estructurada y la resolución de conflictos en línea.
 
-La parte final trata de la responsabilidad y fiscalización de la función notarial, y de dos temas muy prácticos: la autenticidad, la fecha cierta y la formalidad de un documento, y la legalización y apostilla de documentos destinados al extranjero. Sirve a quien necesita que un acto tenga valor ante terceros y a quien debe revisar un documento antes de confiar en él.
+Una parte práctica enseña a negociar: preparar una negociación, conducir conversaciones difíciles, negociar indemnizaciones y reclamaciones por daños y cerrar acuerdos posteriores a un juicio. El módulo termina con sesiones de mediación familiar y acuerdo parental. Sirve a quien quiere resolver un conflicto con menos costo y desgaste, y a quien quiere comprender cómo funcionan estas vías.
 
 ![Recorrido de las clases del módulo 29](../../assets/modulos/modulo-29-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Se apoya en Acto jurídico (formalidades y solemnidades) y en Derechos reales (la inscripción como tradición del dominio inmueble). Sin esas nociones, la función notarial y registral parece trámite burocrático sin causa.
+Requiere Obligaciones (para entender qué se transa) y Procesal civil (para ver qué se evita y qué se mantiene como respaldo). Sin saber cómo funciona un juicio, es difícil apreciar cuándo conviene una salida alternativa.
 
-Prepara los módulos de Derecho inmobiliario, Derecho societario y práctica notarial, y sirve de base para Documentos y prueba en el proceso, donde la fe pública es clave. Se ubica después de las materias civiles centrales porque las supone, y antes de las materias de otros bloques que usan sus resultados.
+Se relaciona con Derecho de familia (mediación familiar), con Derecho comercial y con la práctica profesional de litigación y negociación. Es un módulo puente entre el Derecho sustantivo, el procesal y las habilidades de práctica, por eso se ubica al final del bloque de Derecho privado y procesal civil.
 
 ## 🧰 Antes de empezar
 
-No necesitas ir a una notaría para estudiarlo, aunque sirve observar un documento notarial FICTICIO o un certificado público. Presta atención al lenguaje: autorizar, protocolizar, inscribir, legalizar y apostillar son acciones distintas.
+No necesitas experiencia en conflictos reales. Sí requieres disposición a escuchar al otro y a separar posiciones de intereses. Practica con situaciones cotidianas FICTICIAS: un desacuerdo entre vecinos, un reclamo por un servicio, una repartición de gastos.
 
-Mantén una disciplina de verificación: los aranceles, requisitos y procedimientos concretos se confirman en la fuente oficial, con fecha de consulta. No uses documentos reales en tus ejercicios; trabaja con modelos inventados y sin datos personales.
+Ten presente que la mediación y la negociación no son atajos para evitar la ley: los acuerdos deben respetar las normas imperativas y los derechos irrenunciables. Las reglas exactas sobre efectos de acuerdos, mediación obligatoria o arbitraje se verifican en la fuente oficial al desarrollar cada clase.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-29-01"></a>
-- **29-01 · [Fe pública y su fundamento 📄](../clases/29/29-01.md)** — Explica por qué el Derecho da especial valor a ciertos documentos y por qué sirven.  
-  <sub>[← 28-36](modulo-28.md#clase-28-36) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-02 →](#clase-29-02)</sub>
+- **29-01 · [Autocomposición y heterocomposición 📄](../clases/29/29-01.md)** — Distingue resolver entre las propias partes de que lo resuelva un tercero. Sirve para ubicar cada mecanismo.  
+  <sub>[← 28-30](modulo-28.md#clase-28-30) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-02 →](#clase-29-02)</sub>
 <a id="clase-29-02"></a>
-- **29-02 · [El Código Orgánico de Tribunales y los auxiliares de la administración de justicia 📄](../clases/29/29-02.md)** — Presenta qué cuerpo legal organiza a los tribunales y a sus auxiliares y qué hace cada uno de ellos; los textos se verifican en la fuente oficial al desarrollar la clase.  
+- **29-02 · [Negociación colaborativa 📄](../clases/29/29-02.md)** — Presenta la negociación que busca beneficio mutuo y no solo ganar: intereses frente a posiciones, opciones de ganancia común y criterios objetivos, con ejemplos FICTICIOS.  
   <sub>[← 29-01](#clase-29-01) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-03 →](#clase-29-03)</sub>
 <a id="clase-29-03"></a>
-- **29-03 · [Notarios: nombramiento y funciones 📄](../clases/29/29-03.md)** — Explica cómo se llega a ser notario y qué actos pueden autorizar; las reglas se verifican en la fuente oficial al desarrollar la clase.  
+- **29-03 · [Conciliación judicial 📄](../clases/29/29-03.md)** — Explica cómo funciona la conciliación en el juicio y qué efectos tiene lo acordado.  
   <sub>[← 29-02](#clase-29-02) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-04 →](#clase-29-04)</sub>
 <a id="clase-29-04"></a>
-- **29-04 · [Escrituras públicas e instrumentos privados autorizados 📄](../clases/29/29-04.md)** — Distingue la escritura pública del instrumento privado autorizado por un notario y qué valor probatorio tiene cada uno.  
+- **29-04 · [Justicia vecinal y solución de conflictos comunitarios 📄](../clases/29/29-04.md)** — Presenta cómo se resuelven conflictos entre vecinos con apoyo de la comunidad; los programas vigentes se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 29-03](#clase-29-03) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-05 →](#clase-29-05)</sub>
 <a id="clase-29-05"></a>
-- **29-05 · [Protocolización y firma electrónica 📄](../clases/29/29-05.md)** — Explica qué es la protocolización de un documento y qué efecto tiene, y menciona la firma electrónica solo como idea general; sus niveles y prestadores se estudian en la clase de firma electrónica avanzada.  
+- **29-05 · [Mediación: principios y rol del mediador 📄](../clases/29/29-05.md)** — Explica los principios de la mediación y cómo actúa quien media. Sirve para distinguirla de la conciliación y del arbitraje.  
   <sub>[← 29-04](#clase-29-04) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-06 →](#clase-29-06)</sub>
 <a id="clase-29-06"></a>
-- **29-06 · [Conservadores de Bienes Raíces 📄](../clases/29/29-06.md)** — Presenta el papel del registro de propiedad y cómo se hacen las inscripciones.  
+- **29-06 · [Mediación familiar 📄](../clases/29/29-06.md)** — Presenta qué es la mediación familiar, en qué materias se ofrece y cómo se desarrolla en general: mediador, sesiones y acuerdo. La preparación práctica de una sesión se trabaja en la última clase del módulo.  
   <sub>[← 29-05](#clase-29-05) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-07 →](#clase-29-07)</sub>
 <a id="clase-29-07"></a>
-- **29-07 · [Registro de propiedad, hipotecas y prohibiciones 📄](../clases/29/29-07.md)** — Explica los registros que se llevan en el conservador y qué efectos tienen. Sirve para saber qué se puede comprobar con ellos.  
+- **29-07 · [Mediación en salud y consumo 📄](../clases/29/29-07.md)** — Explica cómo funciona la mediación en conflictos de salud y de consumo y qué particularidades tiene; los sistemas vigentes se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 29-06](#clase-29-06) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-08 →](#clase-29-08)</sub>
 <a id="clase-29-08"></a>
-- **29-08 · [Registro de comercio y otros registros públicos 📄](../clases/29/29-08.md)** — Presenta registros que dan publicidad a actos de empresas y otras materias.  
+- **29-08 · [Arbitraje: concepto y clases 📄](../clases/29/29-08.md)** — Explica qué es el arbitraje, por qué se elige y sus tipos. Sirve para distinguirlo del juicio ordinario.  
   <sub>[← 29-07](#clase-29-07) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-09 →](#clase-29-09)</sub>
 <a id="clase-29-09"></a>
-- **29-09 · [Registro Civil: inscripciones de nacimiento, matrimonio y defunción 📄](../clases/29/29-09.md)** — Explica cómo se inscriben los hechos vitales y cómo se obtienen certificados.  
+- **29-09 · [Cláusula compromisoria y compromiso 📄](../clases/29/29-09.md)** — Distingue los acuerdos para someter un conflicto a un árbitro, antes o después de surgir. Se ilustran con cláusulas FICTICIAS.  
   <sub>[← 29-08](#clase-29-08) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-10 →](#clase-29-10)</sub>
 <a id="clase-29-10"></a>
-- **29-10 · [Archivero judicial y funcionarios auxiliares 📄](../clases/29/29-10.md)** — Presenta el rol del archivero y de otros funcionarios que asisten a los tribunales.  
+- **29-10 · [Árbitro de derecho, arbitrador y mixto 📄](../clases/29/29-10.md)** — Presenta las tres clases de árbitro y cómo juzgan. Se explican las consecuencias de cada una.  
   <sub>[← 29-09](#clase-29-09) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-11 →](#clase-29-11)</sub>
 <a id="clase-29-11"></a>
-- **29-11 · [Responsabilidad y fiscalización de la función notarial 📄](../clases/29/29-11.md)** — Explica cómo se controla a los notarios y cuándo responden por sus actos; los órganos competentes se verifican en la fuente oficial al desarrollar la clase.  
+- **29-11 · [Procedimiento arbitral 📄](../clases/29/29-11.md)** — Explica cómo se desarrolla un arbitraje en sus trámites generales: demanda, defensa, prueba y laudo; los reglamentos se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 29-10](#clase-29-10) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-12 →](#clase-29-12)</sub>
 <a id="clase-29-12"></a>
-- **29-12 · [Firma electrónica avanzada, certificación y documento electrónico 📄](../clases/29/29-12.md)** — Detalla los niveles de firma electrónica, la certificación y el valor del documento electrónico como prueba; los prestadores y las reglas vigentes se verifican en la fuente oficial al desarrollar la clase.  
+- **29-12 · [Recursos y cumplimiento del laudo 📄](../clases/29/29-12.md)** — Explica cómo puede revisarse un laudo y cómo se hace cumplir lo resuelto por el árbitro; las reglas se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 29-11](#clase-29-11) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-13 →](#clase-29-13)</sub>
 <a id="clase-29-13"></a>
-- **29-13 · [Autenticidad, fecha cierta y formalidad de un documento jurídico: qué lo hace válido y oponible 📄](../clases/29/29-13.md)** — Explica qué hace que un documento pruebe su fecha, su origen y sus efectos frente a terceros.  
+- **29-13 · [Arbitraje comercial internacional 📄](../clases/29/29-13.md)** — Presenta cómo funciona el arbitraje entre partes de distintos países y qué tratados se aplican.  
   <sub>[← 29-12](#clase-29-12) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-14 →](#clase-29-14)</sub>
 <a id="clase-29-14"></a>
-- **29-14 · [Poderes y mandatos notariales: otorgamiento, alcance y revocación 📄](../clases/29/29-14.md)** — Explica cómo se otorga un poder ante notario, qué alcance puede darse y cómo se revoca, con ejemplos FICTICIOS.  
+- **29-14 · [Negociación directa y extrajudicial: preparación, fases y cierre 📄](../clases/29/29-14.md)** — Enseña cómo prepararse para negociar frente a frente (objetivos, límites, alternativas), las fases de la conversación y cómo cerrar un acuerdo por escrito, con un ejemplo FICTICIO.  
   <sub>[← 29-13](#clase-29-13) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-15 →](#clase-29-15)</sub>
 <a id="clase-29-15"></a>
-- **29-15 · [Legalización, apostilla y documentos destinados al extranjero 📄](../clases/29/29-15.md)** — Explica cómo se prepara un documento chileno para usarse en otro país y qué trámites de legalización o apostilla se requieren; se verifican en la fuente oficial al desarrollar la clase.  
+- **29-15 · [Transacción judicial y extrajudicial: homologación y efectos procesales 📄](../clases/29/29-15.md)** — Explica cómo un acuerdo extrajudicial se hace valer y cuándo el tribunal lo aprueba.  
   <sub>[← 29-14](#clase-29-14) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-16 →](#clase-29-16)</sub>
 <a id="clase-29-16"></a>
-- **29-16 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/29/29-16.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **29-16 · [Negociación prejudicial y precontenciosa: requerimientos, cartas y propuestas de arreglo 📄](../clases/29/29-16.md)** — Enseña a redactar un requerimiento o una propuesta de arreglo previa al juicio y cómo ese primer escrito puede abrir o cerrar la negociación, con una carta FICTICIA.  
   <sub>[← 29-15](#clase-29-15) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-17 →](#clase-29-17)</sub>
 <a id="clase-29-17"></a>
-- **29-17 · [Evaluación aplicada 📄](../clases/29/29-17.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **29-17 · [Mediación prejudicial y mediación privada: modalidades e instituciones 📄](../clases/29/29-17.md)** — Presenta las formas de mediación que se hacen antes de un juicio o de modo privado y qué instituciones las ofrecen; los servicios se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 29-16](#clase-29-16) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-18 →](#clase-29-18)</sub>
 <a id="clase-29-18"></a>
-- **29-18 · [Integración y control de vigencia 📄](../clases/29/29-18.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 29-17](#clase-29-17) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [30-01 →](modulo-30.md#clase-30-01)</sub>
+- **29-18 · [Conciliación extrajudicial y conciliación en materias especiales 📄](../clases/29/29-18.md)** — Explica cómo se concilia fuera de un juicio y en materias con reglas propias; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 29-17](#clase-29-17) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-19 →](#clase-29-19)</sub>
+<a id="clase-29-19"></a>
+- **29-19 · [Mediación comercial y negociación de disputas empresariales 📄](../clases/29/29-19.md)** — Explica cómo se aplican la mediación y la negociación a conflictos entre empresas: relaciones de largo plazo, confidencialidad y costos, con ejemplos FICTICIOS.  
+  <sub>[← 29-18](#clase-29-18) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-20 →](#clase-29-20)</sub>
+<a id="clase-29-20"></a>
+- **29-20 · [Audiencia arbitral: prueba, alegatos y laudo en la práctica 📄](../clases/29/29-20.md)** — Enseña cómo se desarrollan las audiencias de arbitraje y cómo se llega al laudo.  
+  <sub>[← 29-19](#clase-29-19) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-21 →](#clase-29-21)</sub>
+<a id="clase-29-21"></a>
+- **29-21 · [Conferencia previa al arbitraje y organización del procedimiento arbitral 📄](../clases/29/29-21.md)** — Explica cómo se preparan las partes y se organiza el procedimiento antes de partir. Sirve para evitar problemas de forma.  
+  <sub>[← 29-20](#clase-29-20) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-22 →](#clase-29-22)</sub>
+<a id="clase-29-22"></a>
+- **29-22 · [Evaluación neutral temprana y determinación por experto 📄](../clases/29/29-22.md)** — Presenta estas formas de apoyar la solución de un conflicto con una opinión neutral. Se explican sus ventajas y límites.  
+  <sub>[← 29-21](#clase-29-21) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-23 →](#clase-29-23)</sub>
+<a id="clase-29-23"></a>
+- **29-23 · [Minijuicio extrajudicial (mini-trial) y procesos de información estructurada 📄](../clases/29/29-23.md)** — Presenta este mecanismo para exponer la posición de las partes ante personas con poder de decisión. Se verifica su uso en la fuente especializada.  
+  <sub>[← 29-22](#clase-29-22) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-24 →](#clase-29-24)</sub>
+<a id="clase-29-24"></a>
+- **29-24 · [Reunión privada en la mediación (caucus) y participación de abogados 📄](../clases/29/29-24.md)** — Explica para qué se usan las reuniones privadas con cada parte (caucus) y qué papel pueden tener los abogados en una mediación, con sus ventajas y riesgos.  
+  <sub>[← 29-23](#clase-29-23) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-25 →](#clase-29-25)</sub>
+<a id="clase-29-25"></a>
+- **29-25 · [Negociación de indemnizaciones y reclamaciones por daños 📄](../clases/29/29-25.md)** — Enseña cómo se prepara y se conduce una negociación para reparar un daño: cómo calcular el perjuicio, qué prueba lo respalda y cuándo conviene transar, con casos FICTICIOS.  
+  <sub>[← 29-24](#clase-29-24) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-26 →](#clase-29-26)</sub>
+<a id="clase-29-26"></a>
+- **29-26 · [Justicia restaurativa y conferencia restaurativa 📄](../clases/29/29-26.md)** — Presenta el enfoque que busca reparar el daño y la relación entre las personas y cómo se organiza una conferencia restaurativa; los programas vigentes se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 29-25](#clase-29-25) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-27 →](#clase-29-27)</sub>
+<a id="clase-29-27"></a>
+- **29-27 · [Negociación asistida y facilitación de conversaciones difíciles 📄](../clases/29/29-27.md)** — Enseña técnicas para facilitar la comunicación cuando las partes no logran hablar por sí solas, como escuchar, reformular y reducir la tensión, con simulaciones FICTICIAS.  
+  <sub>[← 29-26](#clase-29-26) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-28 →](#clase-29-28)</sub>
+<a id="clase-29-28"></a>
+- **29-28 · [Negociación multipartita y construcción de coaliciones 📄](../clases/29/29-28.md)** — Explica cómo cambia la negociación cuando intervienen más de dos partes y cómo se forman alianzas, y qué riesgos y límites éticos tiene hacerlo.  
+  <sub>[← 29-27](#clase-29-27) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-29 →](#clase-29-29)</sub>
+<a id="clase-29-29"></a>
+- **29-29 · [Negociación posterior al juicio: cumplimiento, pagos y acuerdos de ejecución 📄](../clases/29/29-29.md)** — Enseña cómo se acuerdan pagos y formas de cumplir lo debido después de una sentencia, y cómo dejar ese acuerdo por escrito y verificable.  
+  <sub>[← 29-28](#clase-29-28) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-30 →](#clase-29-30)</sub>
+<a id="clase-29-30"></a>
+- **29-30 · [Métodos alternativos de resolución de conflictos: panorama y selección del mecanismo 📄](../clases/29/29-30.md)** — Presenta los distintos mecanismos y criterios para elegir cuál usar. Sirve como guía final del módulo.  
+  <sub>[← 29-29](#clase-29-29) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-31 →](#clase-29-31)</sub>
+<a id="clase-29-31"></a>
+- **29-31 · [Resolución de conflictos en línea (ODR): plataformas, garantías y límites 📄](../clases/29/29-31.md)** — Explica cómo se resuelven conflictos por plataformas digitales y qué garantías deben tener. Se discuten sus límites.  
+  <sub>[← 29-30](#clase-29-30) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-32 →](#clase-29-32)</sub>
+<a id="clase-29-32"></a>
+- **29-32 · [Mecanismos híbridos: Med-Arb y Arb-Med 📄](../clases/29/29-32.md)** — Presenta combinaciones de mediación y arbitraje y cuándo conviene cada una. Se estudian sus riesgos.  
+  <sub>[← 29-31](#clase-29-31) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-33 →](#clase-29-33)</sub>
+<a id="clase-29-33"></a>
+- **29-33 · [Sesiones de mediación familiar y acuerdo parental: preparación del abogado y del cliente 📄](../clases/29/29-33.md)** — Enseña a preparar una sesión de mediación familiar y a revisar un acuerdo parental sobre cuidado, relación directa y regular y alimentos, para que sea claro y cumplible. Es una clase de práctica con casos FICTICIOS, no de asesoría.  
+  <sub>[← 29-32](#clase-29-32) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-34 →](#clase-29-34)</sub>
+<a id="clase-29-34"></a>
+- **29-34 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/29/29-34.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 29-33](#clase-29-33) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-35 →](#clase-29-35)</sub>
+<a id="clase-29-35"></a>
+- **29-35 · [Evaluación aplicada 📄](../clases/29/29-35.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 29-34](#clase-29-34) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-36 →](#clase-29-36)</sub>
+<a id="clase-29-36"></a>
+- **29-36 · [Integración y control de vigencia 📄](../clases/29/29-36.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 29-35](#clase-29-35) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [30-01 →](modulo-30.md#clase-30-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Fe pública
+### Autocomposición y heterocomposición
 
-Es la presunción de que lo certificado por un funcionario autorizado es auténtico. Como el sello de una oficina FICTICIA: no prueba que el contenido sea verdadero en sí, sino que se otorgó en esa forma.
+En la primera, las partes resuelven por sí mismas; en la segunda, un tercero decide. Como arreglar una disputa conversando versus pedir a un juez que la zanje.
 
-### Escritura pública y protocolización
+### Mediación
 
-La escritura pública es un instrumento otorgado ante notario con ciertas formalidades. La protocolización incorpora un documento al registro del notario, dándole fecha cierta pero no cambiando su naturaleza.
+Un tercero imparcial ayuda a las partes a encontrar su propia solución, sin imponerla. Exige voluntad de dialogar y confidencialidad.
 
-### Inscripción registral
+### Arbitraje
 
-Es la anotación de un acto en un registro público, con efectos de publicidad y, a veces, de tradición o de oponibilidad. En bienes raíces es decisiva.
+Las partes entregan a un árbitro la decisión del conflicto, por acuerdo previo. El laudo tiene efecto obligatorio, con las vías de revisión que la ley admita.
 
-### Fecha cierta
+### Transacción
 
-Es la certeza de que un documento existía desde cierto día frente a terceros. Importa cuando se discute quién tiene mejor derecho.
+Es el acuerdo en que las partes ponen fin a un conflicto o evitan uno futuro, haciéndose concesiones recíprocas.
 
-### Legalización y apostilla
+### Negociación basada en intereses
 
-Son procedimientos para que un documento chileno tenga valor en el extranjero (y viceversa). Se diferencian por el país de destino y el tratado aplicable.
+Se trabaja sobre lo que las partes realmente necesitan, no solo sobre lo que piden. Permite soluciones que beneficien a ambos.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Pensar que el notario garantiza que el contenido es verdadero | Da fe de lo ocurrido ante él y de la forma del documento, no de la veracidad de todo lo dicho. |
-| Confundir protocolizar con autorizar una escritura | Son actos distintos con efectos diferentes. |
-| Creer que firmar basta para transferir un inmueble | Se requiere tradición mediante inscripción. |
-| Pensar que apostilla y legalización son lo mismo | Dependen del país de destino y del tratado aplicable. |
-| Olvidar la responsabilidad del notario | Es fiscalizada y puede generar sanciones. |
-| Dar por vigentes aranceles o plazos | Se verifican en la fuente oficial. |
+| Pensar que mediar es renunciar a derechos | Se pueden proteger los derechos y aun así acordar de forma flexible. |
+| Creer que todo conflicto es mediable | Hay materias en que no procede o requiere condiciones. |
+| Confundir mediador con árbitro | El mediador facilita; el árbitro decide. |
+| Ignorar la confidencialidad | Es un elemento central de la mediación y debe cuidarse. |
+| Negociar sin prepararse | Conviene conocer los intereses, alternativas y límites antes de sentarse. |
+| Afirmar los efectos de un acuerdo sin verificar | Se confirman en la fuente oficial. |
 
 ## ✅ Al terminar podrás
 
-- Explicarás qué es la fe pública y su fundamento.
-- Distinguirás los instrumentos públicos y privados y los actos notariales.
-- Describirás para qué sirven el Conservador de Bienes Raíces y el Registro Civil.
-- Explicarás los efectos de la firma electrónica y los documentos digitales.
-- Reconocerás cuándo un documento tiene fecha cierta y autenticidad.
-- Prepararás un documento para su uso en el extranjero con apostilla o legalización.
+- Distinguirás autocomposición y heterocomposición y escogerás la vía adecuada.
+- Explicarás la conciliación y la mediación en distintos ámbitos.
+- Describirás la cláusula compromisoria y el procedimiento arbitral.
+- Entenderás el arbitraje comercial internacional.
+- Prepararás una negociación basada en intereses.
+- Redactarás un esquema de acuerdo de transacción o mediación.
 
 ## 📚 Cómo estudiar el módulo
 
-Haz un cuadro de tipos de documentos: privado, privado autorizado, protocolizado y escritura pública, con tres columnas (quién interviene, qué certifica, efecto frente a terceros). Luego recorre cada registro (inmuebles, estado civil, otros) y escribe qué se inscribe y para qué.
+Sigue un caso FICTICIO a lo largo del módulo: dos socios inventados disputan una deuda. Primero lo ves en juicio, luego en conciliación, en mediación, en arbitraje y en una negociación directa. Anota ventajas, costos y riesgos de cada vía.
 
-Practica con un caso FICTICIO: una compraventa inventada de un inmueble; define qué documento se firma, ante quién y qué se inscribe. Para extranjería, prepara un esquema de pasos de apostilla con información oficial. Usa el laboratorio para estos ejercicios y la evaluación de cierre para comprobar que distingues los actos. Verifica requisitos en fuente oficial con fecha de consulta.
+Practica roles con compañeros: uno hace de mediador, otros dos de partes con intereses diferentes. Luego redacta el acuerdo. Usa el laboratorio para guiones y la evaluación de cierre para comprobar que distingues las vías. Verifica normas y reglas de efecto en la fuente oficial, con fecha de consulta.
 
 ## 🏛️ Fuentes del módulo
 
@@ -161,11 +215,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Nombramientos y políticas del sector justicia relacionadas con notarías y registros; la fiscalización judicial figura en el Poder Judicial. |
-| [Servicio de Registro Civil e Identificación](https://www.registrocivil.cl) | Registros de estado civil e identificación. |
-| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Normas sobre notarios, registros y firma electrónica. |
-| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Información oficial sobre legalización y apostilla. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Fiscalización judicial de la función notarial. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Conciliación y funcionamiento de los tribunales civiles. |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Mediación familiar y política de justicia. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Normas sobre mediación, arbitraje y transacción. |
+| [Comisión de las Naciones Unidas para el Derecho Mercantil Internacional](https://uncitral.un.org) | Material internacional sobre arbitraje comercial. |
+| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Mediación y resolución de conflictos de consumo. |
 
 ## 🔗 Dónde encaja
 
@@ -173,8 +227,8 @@ Este módulo pertenece al [bloque C](../bloques/C/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 18 · Acto jurídico](modulo-18.md)
-- [Módulo 22 · Derechos reales, posesión y propiedad](modulo-22.md)
+- [Módulo 20 · Obligaciones](modulo-20.md)
+- [Módulo 27 · Procesal civil: teoría general y juicio ordinario](modulo-27.md)
 
 ## 📚 Clases
 
@@ -182,106 +236,160 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 29-01 | [Fe pública y su fundamento](../clases/29/29-01.md) | contenido | borrador |
-| 29-02 | [El Código Orgánico de Tribunales y los auxiliares de la administración de justicia](../clases/29/29-02.md) | contenido | borrador |
-| 29-03 | [Notarios: nombramiento y funciones](../clases/29/29-03.md) | contenido | borrador |
-| 29-04 | [Escrituras públicas e instrumentos privados autorizados](../clases/29/29-04.md) | contenido | borrador |
-| 29-05 | [Protocolización y firma electrónica](../clases/29/29-05.md) | contenido | borrador |
-| 29-06 | [Conservadores de Bienes Raíces](../clases/29/29-06.md) | contenido | borrador |
-| 29-07 | [Registro de propiedad, hipotecas y prohibiciones](../clases/29/29-07.md) | contenido | borrador |
-| 29-08 | [Registro de comercio y otros registros públicos](../clases/29/29-08.md) | contenido | borrador |
-| 29-09 | [Registro Civil: inscripciones de nacimiento, matrimonio y defunción](../clases/29/29-09.md) | contenido | borrador |
-| 29-10 | [Archivero judicial y funcionarios auxiliares](../clases/29/29-10.md) | contenido | borrador |
-| 29-11 | [Responsabilidad y fiscalización de la función notarial](../clases/29/29-11.md) | contenido | borrador |
-| 29-12 | [Firma electrónica avanzada, certificación y documento electrónico](../clases/29/29-12.md) | contenido | borrador |
-| 29-13 | [Autenticidad, fecha cierta y formalidad de un documento jurídico: qué lo hace válido y oponible](../clases/29/29-13.md) | contenido | borrador |
-| 29-14 | [Poderes y mandatos notariales: otorgamiento, alcance y revocación](../clases/29/29-14.md) | contenido | borrador |
-| 29-15 | [Legalización, apostilla y documentos destinados al extranjero](../clases/29/29-15.md) | contenido | borrador |
-| 29-16 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/29/29-16.md) | cierre | borrador |
-| 29-17 | [Evaluación aplicada](../clases/29/29-17.md) | cierre | borrador |
-| 29-18 | [Integración y control de vigencia](../clases/29/29-18.md) | cierre | borrador |
+| 29-01 | [Autocomposición y heterocomposición](../clases/29/29-01.md) | contenido | borrador |
+| 29-02 | [Negociación colaborativa](../clases/29/29-02.md) | contenido | borrador |
+| 29-03 | [Conciliación judicial](../clases/29/29-03.md) | contenido | borrador |
+| 29-04 | [Justicia vecinal y solución de conflictos comunitarios](../clases/29/29-04.md) | contenido | borrador |
+| 29-05 | [Mediación: principios y rol del mediador](../clases/29/29-05.md) | contenido | borrador |
+| 29-06 | [Mediación familiar](../clases/29/29-06.md) | contenido | borrador |
+| 29-07 | [Mediación en salud y consumo](../clases/29/29-07.md) | contenido | borrador |
+| 29-08 | [Arbitraje: concepto y clases](../clases/29/29-08.md) | contenido | borrador |
+| 29-09 | [Cláusula compromisoria y compromiso](../clases/29/29-09.md) | contenido | borrador |
+| 29-10 | [Árbitro de derecho, arbitrador y mixto](../clases/29/29-10.md) | contenido | borrador |
+| 29-11 | [Procedimiento arbitral](../clases/29/29-11.md) | contenido | borrador |
+| 29-12 | [Recursos y cumplimiento del laudo](../clases/29/29-12.md) | contenido | borrador |
+| 29-13 | [Arbitraje comercial internacional](../clases/29/29-13.md) | contenido | borrador |
+| 29-14 | [Negociación directa y extrajudicial: preparación, fases y cierre](../clases/29/29-14.md) | contenido | borrador |
+| 29-15 | [Transacción judicial y extrajudicial: homologación y efectos procesales](../clases/29/29-15.md) | contenido | borrador |
+| 29-16 | [Negociación prejudicial y precontenciosa: requerimientos, cartas y propuestas de arreglo](../clases/29/29-16.md) | contenido | borrador |
+| 29-17 | [Mediación prejudicial y mediación privada: modalidades e instituciones](../clases/29/29-17.md) | contenido | borrador |
+| 29-18 | [Conciliación extrajudicial y conciliación en materias especiales](../clases/29/29-18.md) | contenido | borrador |
+| 29-19 | [Mediación comercial y negociación de disputas empresariales](../clases/29/29-19.md) | contenido | borrador |
+| 29-20 | [Audiencia arbitral: prueba, alegatos y laudo en la práctica](../clases/29/29-20.md) | contenido | borrador |
+| 29-21 | [Conferencia previa al arbitraje y organización del procedimiento arbitral](../clases/29/29-21.md) | contenido | borrador |
+| 29-22 | [Evaluación neutral temprana y determinación por experto](../clases/29/29-22.md) | contenido | borrador |
+| 29-23 | [Minijuicio extrajudicial (mini-trial) y procesos de información estructurada](../clases/29/29-23.md) | contenido | borrador |
+| 29-24 | [Reunión privada en la mediación (caucus) y participación de abogados](../clases/29/29-24.md) | contenido | borrador |
+| 29-25 | [Negociación de indemnizaciones y reclamaciones por daños](../clases/29/29-25.md) | contenido | borrador |
+| 29-26 | [Justicia restaurativa y conferencia restaurativa](../clases/29/29-26.md) | contenido | borrador |
+| 29-27 | [Negociación asistida y facilitación de conversaciones difíciles](../clases/29/29-27.md) | contenido | borrador |
+| 29-28 | [Negociación multipartita y construcción de coaliciones](../clases/29/29-28.md) | contenido | borrador |
+| 29-29 | [Negociación posterior al juicio: cumplimiento, pagos y acuerdos de ejecución](../clases/29/29-29.md) | contenido | borrador |
+| 29-30 | [Métodos alternativos de resolución de conflictos: panorama y selección del mecanismo](../clases/29/29-30.md) | contenido | borrador |
+| 29-31 | [Resolución de conflictos en línea (ODR): plataformas, garantías y límites](../clases/29/29-31.md) | contenido | borrador |
+| 29-32 | [Mecanismos híbridos: Med-Arb y Arb-Med](../clases/29/29-32.md) | contenido | borrador |
+| 29-33 | [Sesiones de mediación familiar y acuerdo parental: preparación del abogado y del cliente](../clases/29/29-33.md) | contenido | borrador |
+| 29-34 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/29/29-34.md) | cierre | borrador |
+| 29-35 | [Evaluación aplicada](../clases/29/29-35.md) | cierre | borrador |
+| 29-36 | [Integración y control de vigencia](../clases/29/29-36.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
-67 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+99 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
 
-- **[acta notarial](../../docs/glosarios/letra-a.md):** Constancia escrita de lo que el notario vio o le consta.
-- **[anotación presuntiva](../../docs/glosarios/letra-a.md):** Ingreso provisional de un título que todavía no puede inscribirse.
-- **[archivero judicial](../../docs/glosarios/letra-a.md):** Funcionario que guarda los expedientes y documentos judiciales.
-- **[artículo transitorio](../../docs/glosarios/letra-a.md):** Regla que ordena el paso de la norma antigua a la nueva.
-- **[autoridad apostillante](../../docs/glosarios/letra-a.md):** La oficina que puede poner una apostilla.
-- **[autorización de firma](../../docs/glosarios/letra-a.md):** Verificación notarial de la firma de un documento.
-- **[auxiliar de la administración de justicia](../../docs/glosarios/letra-a.md):** Quien colabora con los tribunales sin ser juez.
-- **[cancelación de inscripción](../../docs/glosarios/letra-c.md):** Dejar sin efecto una inscripción.
-- **[certificado de dominio vigente](../../docs/glosarios/letra-c.md):** Documento que muestra quién es el dueño de un inmueble.
-- **[certificado de firma electrónica](../../docs/glosarios/letra-c.md):** Archivo que asegura de quién es una firma electrónica.
-- **[certificado de hipotecas y gravámenes](../../docs/glosarios/letra-c.md):** Documento que muestra si un inmueble tiene deudas o limitaciones.
-- **[certificado de nacimiento](../../docs/glosarios/letra-c.md):** Documento que prueba la fecha y datos del nacimiento.
+- **[aceleración](../../docs/glosarios/letra-a.md):** Si dejas de pagar, se puede cobrar de una vez todo lo que falta.
+- **[acta de mediación](../../docs/glosarios/letra-a.md):** Documento que deja constancia del resultado de la mediación.
+- **[actuario](../../docs/glosarios/letra-a.md):** Quien da fe de lo actuado en un juicio cuando no hay ministro de fe.
+- **[acuerdo de arbitraje](../../docs/glosarios/letra-a.md):** El pacto de resolver una disputa con árbitros y no con jueces.
+- **[arbitrabilidad](../../docs/glosarios/letra-a.md):** Si un asunto puede o no resolverse por árbitros.
+- **[arbitraje](../../docs/glosarios/letra-a.md):** Juicio resuelto por un árbitro y no por un juez.
+- **[arbitraje forzoso](../../docs/glosarios/letra-a.md):** Asuntos que la ley obliga a llevar ante un árbitro.
+- **[arbitraje voluntario](../../docs/glosarios/letra-a.md):** Ir a árbitro porque las partes así lo acordaron.
+- **[árbitro](../../docs/glosarios/letra-a.md):** Persona elegida para resolver un conflicto.
+- **[árbitro arbitrador](../../docs/glosarios/letra-a.md):** Árbitro que falla según su prudencia y equidad.
+- **[árbitro de derecho](../../docs/glosarios/letra-a.md):** Árbitro que falla aplicando la ley.
+- **[árbitro mixto](../../docs/glosarios/letra-a.md):** Árbitro que sigue la ley en el procedimiento y la equidad en el fondo.
+- **[Arb-Med](../../docs/glosarios/letra-a.md):** Se arbitra, se guarda la decisión y después se media.
+- **[audiencia de conciliación](../../docs/glosarios/letra-a.md):** Audiencia donde el juez propone un acuerdo.
+- **[autocomposición](../../docs/glosarios/letra-a.md):** Solución del conflicto por las propias partes.
+- **[avenimiento](../../docs/glosarios/letra-a.md):** Acuerdo al que llegan las partes para terminar un conflicto, que el tribunal aprueba.
+- **[bifurcación](../../docs/glosarios/letra-b.md):** Resolver primero una cuestión y dejar lo demás para después.
+- **[calendario procesal](../../docs/glosarios/letra-c.md):** Fechas fijadas para cada etapa del juicio o arbitraje.
+- **[carta de pago](../../docs/glosarios/letra-c.md):** Papel en que el acreedor declara que recibió el pago.
+- **[caucus](../../docs/glosarios/letra-c.md):** Reunión privada del mediador con una sola de las partes.
 - **[cita desplazada](../../docs/glosarios/letra-c.md):** Cita que existe pero no dice lo que se le atribuye. También llamada atribución errónea.
-- **[comparecientes](../../docs/glosarios/letra-c.md):** Las personas que concurren a firmar una escritura o a una audiencia.
-- **[Conservador](../../docs/glosarios/letra-c.md):** Funcionario que lleva los registros de propiedades y otros actos.
-- **[copia autorizada](../../docs/glosarios/letra-c.md):** Copia fiel firmada por quien puede certificarla.
-- **[desglose](../../docs/glosarios/letra-d.md):** Sacar un documento del lugar donde estaba agregado.
-- **[documento electrónico](../../docs/glosarios/letra-d.md):** Documento almacenado en formato digital.
-- **[documento privado con certificación](../../docs/glosarios/letra-d.md):** Documento particular al que un funcionario agregó una constancia.
-- **[enunciativo](../../docs/glosarios/letra-e.md):** Lo que un documento menciona de paso, sin ser su objeto.
-- **[Escalafón Secundario](../../docs/glosarios/letra-e.md):** Ordenamiento de cargos auxiliares del Poder Judicial.
-- **[escritura pública](../../docs/glosarios/letra-e.md):** Documento hecho ante notario con formalidades legales.
-- **[factor de comercio](../../docs/glosarios/letra-f.md):** Empleado que maneja un negocio en nombre del comerciante.
-- **[fe pública](../../docs/glosarios/letra-f.md):** Garantía de que un documento o acto es verdadero.
-- **[fecha electrónica](../../docs/glosarios/letra-f.md):** Marca digital que muestra cuándo se hizo algo.
-- **[firma a ruego](../../docs/glosarios/letra-f.md):** Alguien firma por quien no sabe o no puede.
-- **[firma electrónica avanzada](../../docs/glosarios/letra-f.md):** Firma digital con mayor seguridad que permite acreditar quién firmó.
-- **[firma electrónica simple](../../docs/glosarios/letra-f.md):** Firma digital sin mayores garantías.
-- **[gravamen](../../docs/glosarios/letra-g.md):** Carga que pesa sobre un bien a favor de otro.
-- **[inscripción](../../docs/glosarios/letra-i.md):** Anotar oficialmente un acto en un registro.
-- **[instrumento privado](../../docs/glosarios/letra-i.md):** Documento hecho por particulares sin intervención de funcionario.
-- **[instrumento público](../../docs/glosarios/letra-i.md):** Documento autorizado por funcionario competente.
-- **[instrumento público extranjero](../../docs/glosarios/letra-i.md):** Documento oficial otorgado en otro país.
-- **[interino](../../docs/glosarios/letra-i.md):** Quien ocupa temporalmente un cargo sin titular.
-- **[legalización de firma](../../docs/glosarios/letra-l.md):** Certificación de que una firma es auténtica.
-- **[matriz](../../docs/glosarios/letra-m.md):** El original firmado que queda guardado en la notaría.
-- **[migración societaria](../../docs/glosarios/letra-m.md):** Pasar una sociedad de un sistema de registro a otro.
-- **[ministro de fe](../../docs/glosarios/letra-m.md):** Funcionario que certifica la verdad de un acto.
-- **[nota marginal](../../docs/glosarios/letra-n.md):** Anotación al margen de una escritura que la liga con algo posterior.
-- **[notario](../../docs/glosarios/letra-n.md):** Funcionario que da fe de actos y contratos.
-- **[oficial del Registro Civil](../../docs/glosarios/letra-o.md):** Funcionario que celebra los matrimonios y los inscribe.
-- **[oponibilidad de un acto](../../docs/glosarios/letra-o.md):** Poder hacer valer un acto frente a terceros. Se dice oponerlo.
-- **[partida](../../docs/glosarios/letra-p.md):** Cada asiento del Registro Civil: nacimiento, matrimonio, defunción.
-- **[pase de sepultación](../../docs/glosarios/letra-p.md):** Permiso del Registro Civil para sepultar. También llamado licencia.
+- **[cláusula compromisoria](../../docs/glosarios/letra-c.md):** Cláusula del contrato que somete futuros conflictos a arbitraje.
+- **[cláusula escalonada](../../docs/glosarios/letra-c.md):** Pacto de intentar negociar o mediar antes de arbitrar o demandar.
+- **[cláusula patológica](../../docs/glosarios/letra-c.md):** Cláusula de arbitraje mal escrita que no permite ponerlo en marcha.
+- **[coalición](../../docs/glosarios/letra-c.md):** Algunos se juntan para pesar más frente a los demás.
+- **[coalición bloqueadora](../../docs/glosarios/letra-c.md):** Grupo que puede impedir que se decida.
+- **[coalición ganadora](../../docs/glosarios/letra-c.md):** Grupo que suma lo necesario para decidir.
+- **[compromisario](../../docs/glosarios/letra-c.md):** El árbitro a quien se le encargó el asunto.
+- **[compromiso arbitral](../../docs/glosarios/letra-c.md):** Acuerdo para someter un conflicto concreto a arbitraje.
+- **[comunicación asincrónica](../../docs/glosarios/letra-c.md):** Cada uno responde cuando puede, no al mismo tiempo.
+- **[conciliación](../../docs/glosarios/letra-c.md):** Acuerdo entre las partes propuesto con ayuda del juez.
+- **[condominio](../../docs/glosarios/letra-c.md):** Edificio o terreno con partes privadas y otras comunes a todos.
+- **[conferencia de organización](../../docs/glosarios/letra-c.md):** Primera reunión para acordar cómo se llevará el arbitraje.
+- **[conferencia restaurativa](../../docs/glosarios/letra-c.md):** Reunión preparada entre el afectado, el responsable y sus apoyos.
+- **[confidencialidad](../../docs/glosarios/letra-c.md):** Lo que se dice o conoce en el proceso no se cuenta afuera.
+- **[conflicto](../../docs/glosarios/letra-c.md):** Choque entre personas que quieren cosas que parecen incompatibles.
+- **[convenio de pago](../../docs/glosarios/letra-c.md):** Acuerdo sobre cómo y cuándo se pagará una deuda.
+- **[criterio objetivo](../../docs/glosarios/letra-c.md):** Una referencia externa que no depende de lo que quiera cada parte.
+- **[determinación por experto](../../docs/glosarios/letra-d.md):** Un especialista resuelve un punto técnico concreto.
+- **[disputa comercial](../../docs/glosarios/letra-d.md):** Conflicto que surge de un negocio entre empresas o comerciantes.
+- **[efecto erga omnes](../../docs/glosarios/letra-e.md):** Que vale para todos, no solo para quienes participaron.
+- **[escalada del conflicto](../../docs/glosarios/letra-e.md):** La pelea va subiendo de tono y se vuelve más rígida.
+- **[espera](../../docs/glosarios/letra-e.md):** Más plazo que el acreedor concede para pagar.
+- **[etapa prejudicial](../../docs/glosarios/letra-e.md):** Todo lo que pasa antes de presentar la demanda.
+- **[evaluación neutral temprana](../../docs/glosarios/letra-e.md):** Un tercero opina al inicio sobre qué tan fuerte es cada caso.
+- **[ex aequo et bono](../../docs/glosarios/letra-e.md):** Decidir según lo que parece justo, sin atarse a reglas estrictas.
+- **[exceso de confianza](../../docs/glosarios/letra-e.md):** Creer que se sabe o se acierta más de lo real.
+- **[hallazgo conjunto de hechos](../../docs/glosarios/letra-h.md):** Las partes investigan juntas lo que se discute.
+- **[heterocomposición](../../docs/glosarios/letra-h.md):** Solución del conflicto por un tercero que decide.
+- **[homologación](../../docs/glosarios/letra-h.md):** Una autoridad revisa un acuerdo y lo aprueba para darle más fuerza.
+- **[imparcialidad](../../docs/glosarios/letra-i.md):** Quien media o decide no favorece a ninguna parte.
+- **[instrucción inyectada](../../docs/glosarios/letra-i.md):** Texto escondido en un documento para manejar a una herramienta de IA.
+- **[interés colectivo](../../docs/glosarios/letra-i.md):** Lo que afecta a un grupo identificable unido por un mismo vínculo.
+- **[interfaz persuasiva](../../docs/glosarios/letra-i.md):** Pantalla diseñada para empujarte a decidir algo.
+- **[justicia restaurativa](../../docs/glosarios/letra-j.md):** Enfoque que busca reparar el daño con quienes lo sufrieron y causaron.
+- **[justicia vecinal](../../docs/glosarios/letra-j.md):** Solución de conflictos de la comunidad por medios cercanos.
+- **[Kompetenz-kompetenz](../../docs/glosarios/letra-k.md):** El árbitro puede decidir si le toca o no conocer el caso.
+- **[laudo](../../docs/glosarios/letra-l.md):** Sentencia que dicta el árbitro.
+- **[laudo arbitral](../../docs/glosarios/letra-l.md):** La decisión final que dicta un árbitro.
+- **[laudo en términos convenidos](../../docs/glosarios/letra-l.md):** El acuerdo de las partes convertido en laudo.
+- **[laudo motivado](../../docs/glosarios/letra-l.md):** Decisión arbitral que explica por qué se resolvió así.
+- **[libre administrador](../../docs/glosarios/letra-l.md):** Persona que puede disponer de sus bienes por sí sola.
+- **[litigio](../../docs/glosarios/letra-l.md):** Pelea que ya se está discutiendo ante un juez u otro que decide.
+- **[materia indisponible](../../docs/glosarios/letra-m.md):** Aquello que las partes no pueden negociar libremente.
+- **[Med-Arb](../../docs/glosarios/letra-m.md):** Primero se media y, si no hay acuerdo, se arbitra.
+- **[mediación familiar](../../docs/glosarios/letra-m.md):** Proceso en que un tercero ayuda a la familia a llegar a acuerdos.
+- **[mediación obligatoria](../../docs/glosarios/letra-m.md):** Mediación que la ley exige intentar antes de poder demandar.
+- **[mediación prejudicial](../../docs/glosarios/letra-m.md):** Intento de acordar con un tercero antes de demandar.
+- **[mediación previa familiar](../../docs/glosarios/letra-m.md):** Intento obligatorio de acuerdo antes de ir a juicio en ciertas causas de familia.
+- **[mediador](../../docs/glosarios/letra-m.md):** Tercero imparcial que ayuda a las partes a conversar.
+- **[minijuicio](../../docs/glosarios/letra-m.md):** Cada lado muestra su caso en corto a sus jefes para que negocien.
+- **[negociación](../../docs/glosarios/letra-n.md):** Conversación directa entre las partes para llegar a un acuerdo.
+- **[negociación automatizada](../../docs/glosarios/letra-n.md):** El programa cruza las ofertas sin que intervenga una persona.
+- **[negociación multipartita](../../docs/glosarios/letra-n.md):** Negociación con tres o más lados que deciden.
+- **[neutralidad](../../docs/glosarios/letra-n.md):** El tercero no impone su idea sobre cuál es el resultado correcto.
+- **[ODR (resolución de disputas en línea)](../../docs/glosarios/letra-o.md):** Arreglar conflictos por internet.
+- **[orden procesal](../../docs/glosarios/letra-o.md):** Resolución del árbitro que fija cómo sigue el procedimiento.
+- **[partidor](../../docs/glosarios/letra-p.md):** Árbitro que divide los bienes de la herencia.
 - **[pendiente declarado](../../docs/glosarios/letra-p.md):** Dato que se reconoce abiertamente como no verificado.
-- **[plena fe](../../docs/glosarios/letra-p.md):** La máxima fuerza de prueba que la ley da sobre un punto.
-- **[prestador de servicios de certificación](../../docs/glosarios/letra-p.md):** Empresa u organismo que entrega certificados de firma electrónica.
-- **[proceso afinado](../../docs/glosarios/letra-p.md):** Juicio que ya terminó.
-- **[protocolización](../../docs/glosarios/letra-p.md):** Archivar un documento en el protocolo del notario.
-- **[protocolo](../../docs/glosarios/letra-p.md):** Registro de escrituras y documentos del notario.
-- **[receptor judicial](../../docs/glosarios/letra-r.md):** Funcionario que realiza notificaciones y diligencias.
-- **[registro parcial del conservador](../../docs/glosarios/letra-r.md):** Cada libro separado del Conservador: propiedad, hipotecas, prohibiciones.
-- **[relación](../../docs/glosarios/letra-r.md):** Exposición que se hace a la corte sobre un expediente antes de decidir.
-- **[relator](../../docs/glosarios/letra-r.md):** Funcionario que expone las causas ante tribunales superiores.
-- **[reparo registral](../../docs/glosarios/letra-r.md):** Observación que impide inscribir mientras no se corrija.
-- **[repertorio](../../docs/glosarios/letra-r.md):** Libro donde se numera en orden cada documento ingresado.
-- **[repositorio digital](../../docs/glosarios/letra-r.md):** Almacén electrónico de respaldo de documentos.
-- **[salvar enmiendas](../../docs/glosarios/letra-s.md):** Dejar constancia de una corrección antes de firmar.
-- **[secretario de tribunal](../../docs/glosarios/letra-s.md):** Funcionario que da fe de actos del tribunal.
-- **[Sistema Electrónico Único de Apostillas](../../docs/glosarios/letra-s.md):** Registro central chileno de apostillas electrónicas.
-- **[subinscripción](../../docs/glosarios/letra-s.md):** Nota al margen que modifica una inscripción.
-- **[suplente](../../docs/glosarios/letra-s.md):** Quien reemplaza por un tiempo al titular ausente.
-- **[territorio jurisdiccional](../../docs/glosarios/letra-t.md):** La zona donde alguien puede ejercer su cargo.
-- **[testimonio de un documento](../../docs/glosarios/letra-t.md):** Copia o certificación de lo que consta en un documento guardado.
-- **[titular del cargo](../../docs/glosarios/letra-t.md):** Quien ocupa el cargo en propiedad.
-- **[transacción](../../docs/glosarios/letra-t.md):** Es un acuerdo en que las partes ceden algo para evitar un juicio o terminarlo.
-- **[versión consolidada](../../docs/glosarios/letra-v.md):** Texto de una norma con todos los cambios incorporados.
+- **[petición de nulidad](../../docs/glosarios/letra-p.md):** Forma de pedir que se anule un laudo internacional.
+- **[poder para transigir](../../docs/glosarios/letra-p.md):** Autorización expresa para cerrar un acuerdo en nombre de otro.
+- **[provisión de fondos](../../docs/glosarios/letra-p.md):** Plata que se adelanta para gastos y honorarios.
+- **[prueba de realidad](../../docs/glosarios/letra-p.md):** Preguntas para que alguien mire con calma sus riesgos.
+- **[punto de retiro](../../docs/glosarios/letra-p.md):** El peor acuerdo que todavía aceptarías antes de levantarte de la mesa.
+- **[reformulación](../../docs/glosarios/letra-r.md):** Repetir con otras palabras lo que alguien dijo, sin cambiar el sentido.
+- **[renuncia a objetar](../../docs/glosarios/letra-r.md):** Si no reclamas a tiempo, pierdes el derecho a hacerlo.
+- **[reparación simbólica](../../docs/glosarios/letra-r.md):** Un gesto que no es dinero pero importa al afectado, como una disculpa.
+- **[revelación del árbitro](../../docs/glosarios/letra-r.md):** El árbitro cuenta todo lo que podría hacer dudar de su imparcialidad.
+- **[sala de datos](../../docs/glosarios/letra-s.md):** Lugar ordenado y controlado donde se comparten documentos.
+- **[Sello SERNAC](../../docs/glosarios/letra-s.md):** Distintivo para contratos que cumplen ciertas exigencias del consumidor.
+- **[separabilidad de la cláusula arbitral](../../docs/glosarios/letra-s.md):** La cláusula de arbitraje sobrevive aunque se discuta el resto del contrato.
+- **[sin reconocer derecho](../../docs/glosarios/letra-s.md):** Frase para ofrecer algo sin admitir que el otro tiene razón.
+- **[tercero en discordia](../../docs/glosarios/letra-t.md):** Árbitro que desempata cuando los otros no se ponen de acuerdo.
+- **[unidad vecinal](../../docs/glosarios/letra-u.md):** El territorio en que se organiza una junta de vecinos.
+- **[valor esperado](../../docs/glosarios/letra-v.md):** Cada resultado posible pesado según qué tan probable es.
+- **[valor presente](../../docs/glosarios/letra-v.md):** Cuánto vale hoy una plata que se recibirá más adelante.
+- **[vía previa](../../docs/glosarios/letra-v.md):** Trámite que hay que cumplir antes de poder demandar.
+- **[voluntariedad](../../docs/glosarios/letra-v.md):** Nadie está obligado a seguir ni a firmar si no quiere.
+- **[zona de acuerdo](../../docs/glosarios/letra-z.md):** Margen en que lo que uno acepta y lo que acepta el otro se cruzan.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 29-16. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 29-17, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 29-34. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 29-35, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Notarial y registral](../../rutas/notarial.md)
+- [Civil](../../rutas/civil.md)
+- [Familia](../../rutas/familia.md)
+- [Árbitro y mediador](../../rutas/arbitro-mediador.md)
+- [Fiscalizador y conciliador laboral](../../rutas/inspector-del-trabajo.md)
+- [Comunicación y persuasión jurídica](../../rutas/comunicacion-persuasion.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

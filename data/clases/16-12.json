@@ -1,6 +1,6 @@
 {"figuras":[
-{"tipo":"flujo","titulo":"Protocolo contra la respuesta falsa","alt":"Seis pasos","pasos":[{"t":"Aislar la afirmación"},{"t":"Buscar la norma"},{"t":"Comprobar vigencia"},{"t":"Leer el texto"},{"t":"Separar lo pendiente"},{"t":"Corregir y registrar"}]},
-{"tipo":"mapa","titulo":"Seis trampas del módulo","alt":"Trampas","centro":"Trampas","detalle":"a detectar","ramas":[{"t":"Ley futura como vigente"},{"t":"Plazo inventado"},{"t":"Causal inexistente"},{"t":"Fallo ficticio"},{"t":"Órgano aún sin actuar"},{"t":"Confundir figuras"}]},
-{"tipo":"comparacion","titulo":"Respuesta fluida y respuesta verificable","alt":"Contraste","columnas":[{"t":"Fluida","items":["Segura","Sin fuente"]},{"t":"Verificable","items":["Norma y versión","Pendientes declarados"]}]},
-{"tipo":"jerarquia","titulo":"Qué pesa más","alt":"Orden de fuentes","niveles":[{"t":"Texto oficial vigente"},{"t":"Decisión identificada con rol"},{"t":"Doctrina citable"},{"t":"Respuesta de IA: ningún peso"}]}
+{"tipo":"jerarquia","titulo":"Fuentes del principio de probidad","alt":"Desde la Constitución hasta las reglas internas","niveles":[{"t":"Constitución, art. 8"},{"t":"Ley 18.575, arts. 52 a 62"},{"t":"Ley 20.880"},{"t":"Reglamentos y códigos de conducta"}]},
+{"tipo":"mapa","titulo":"Qué exige la probidad","alt":"Exigencias del artículo 1 de la Ley 20.880","centro":"Probidad","detalle":"art. 1 Ley 20.880","ramas":[{"t":"Conducta intachable"},{"t":"Desempeño honesto y leal"},{"t":"Interés general"},{"t":"Sin conflicto de intereses"}]},
+{"tipo":"comparacion","titulo":"Probidad, legalidad y eficiencia","alt":"Tres exigencias distintas","columnas":[{"t":"Legalidad","items":["¿Está permitido?","Norma y competencia"]},{"t":"Probidad","items":["¿Sirvió al interés general?","Sin provecho propio"]},{"t":"Eficiencia","items":["¿Se usó bien el recurso?","Resultado y costo"]}]},
+{"tipo":"flujo","titulo":"Ante una duda de probidad","alt":"Cinco pasos","pasos":[{"t":"Describir el hecho"},{"t":"Identificar el interés"},{"t":"Buscar la norma"},{"t":"Declarar y abstenerse"},{"t":"Registrar o denunciar"}]}
 ]}

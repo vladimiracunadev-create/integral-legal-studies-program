@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 26 · Procesal civil: teoría general y juicio ordinario
+# Módulo 26 · Sucesiones y patrimonio
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,187 +16,148 @@
 
 ![Módulo 26](../../assets/modulos/modulo-26.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 32 clases (29 de contenido y 3 de cierre) · Clases 26-01–26-32 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 19 clases (16 de contenido y 3 de cierre) · Clases 26-01–26-19 · Jurisdicción principal: Chile
 
 [← Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 27 →](modulo-27.md)
 
 ## 🎯 Objetivo
 
-Dominar la jurisdicción, la acción y el desarrollo del juicio ordinario civil.
+Comprender la sucesión por causa de muerte y la transmisión del patrimonio.
 
 ## 📖 De qué trata
 
-Muestra cómo se hace valer un derecho ante un tribunal civil, etapa por etapa, desde la demanda hasta la sentencia. Incluye las audiencias, la prueba y el estado de la reforma procesal. Los casos son FICTICIOS y las reglas procesales vigentes se verifican en la fuente oficial.
+Explica qué ocurre con los bienes de una persona al morir: quién hereda, cuánto y por qué vía. Va desde el testamento hasta la partición y la posesión efectiva. Se estudia con familias FICTICIAS y con la fuente oficial como referencia.
 
-Este módulo explica cómo funciona un juicio civil de principio a fin. Parte con la teoría general del proceso: jurisdicción, acción, competencia y organización de los tribunales civiles, con la capacidad procesal y la representación en juicio. Sigue con los actos procesales, plazos y notificaciones, que son el pulso de cualquier procedimiento.
+Este módulo explica qué ocurre con el patrimonio de una persona cuando muere. Parte con el concepto de sucesión por causa de muerte, la apertura de la sucesión, la delación de las asignaciones y las reglas sobre capacidad e indignidad para suceder. Distingue la sucesión testada, la intestada y la mixta.
 
-El núcleo es el juicio ordinario: demanda, emplazamiento, contestación, réplica y dúplica, conciliación, prueba y sentencia. Con él se estudian los incidentes, la nulidad procesal y el abandono del procedimiento, y de manera destacada la prueba: medios, carga, valoración, presunciones, inspección personal e informe de peritos.
+Luego se estudian los testamentos: sus clases y solemnidades, junto con las asignaciones condicionales, a plazo y modales. Una parte central trata de las asignaciones forzosas, es decir, lo que la ley protege aunque haya testamento: los alimentos forzosos, las legítimas y la cuarta de mejoras, junto con la cuarta de libre disposición, que es la parte de la que el testador dispone libremente, además del derecho de representación y de acrecimiento.
 
-Luego aborda las medidas prejudiciales y cautelares, la cosa juzgada y las costas, la acumulación de autos y de acciones, y cierra con clases prácticas sobre comparendos y audiencias, diligencias prejudiciales y gestiones preparatorias, y con el manejo de lagunas procesales y supletoriedad entre procedimientos. Es el módulo que traduce los derechos sustantivos en acciones concretas ante un tribunal.
+La parte final aborda la vida posterior a la muerte: la aceptación o repudiación de la herencia, la acción de petición de herencia, los albaceas, la partición de bienes y la comunidad hereditaria, y cierra con la posesión efectiva y el pago de las deudas. La donación entre vivos se estudia en el módulo de contratos civiles. Le sirve a quien hereda, a quien quiere ordenar su patrimonio y a quien quiere comprender estos momentos delicados de una familia. Los ejemplos son FICTICIOS.
 
 ![Recorrido de las clases del módulo 26](../../assets/modulos/modulo-26-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Requiere Personas y bienes, Acto jurídico y Obligaciones: el proceso civil existe para hacer valer los derechos que esas materias definen. Sin saber qué es una obligación, cuesta entender qué se demanda y qué se prueba.
+Requiere Personas y bienes, Obligaciones, Derechos reales y Derecho de familia. Sin saber qué es un patrimonio, cómo se transmiten los derechos reales y quién es pariente de quién, la sucesión resulta incomprensible.
 
-Habilita Procesos especiales, recursos y ejecución, que continúa con otros procedimientos y con las vías de impugnación; Medios alternativos de solución de conflictos, que presentan salidas al juicio; y todos los módulos de litigación en la práctica profesional. Por eso aparece después de la teoría civil y antes de los procedimientos especiales.
+Es la culminación del Derecho civil sustantivo: reúne casi todo lo anterior en una sola institución. Habilita la planificación patrimonial en la práctica profesional, los procedimientos de partición y los trámites notariales y registrales vinculados a herencias. Por eso se ubica al final de las materias civiles sustantivas.
 
 ## 🧰 Antes de empezar
 
-No necesitas haber pisado un tribunal. Piensa un juicio como una conversación ordenada por reglas: alguien pide algo, el otro responde, ambos prueban y el juez decide. Ten claro que en este módulo se estudian reglas del proceso, no estrategias para ganar a cualquier costo.
+No necesitas haber vivido una herencia. Sí ayuda tener claro quién es pariente de quién y qué es un patrimonio. Es útil dibujar un árbol genealógico FICTICIO para cada ejercicio.
 
-Anota siempre en tu esquema los plazos y las notificaciones como parte esencial: un buen derecho puede perderse por un plazo mal contado. Las normas exactas y los plazos se verifican en la fuente oficial vigente al desarrollar cada clase. Todos los casos son FICTICIOS.
+Cuida el tono: se trata de un tema sensible que involucra duelo y conflictos familiares. Los ejemplos serán inventados y neutros. Las reglas exactas (porcentajes de legítimas, plazos de aceptación, requisitos de testamentos) se verifican en la fuente oficial al desarrollar cada clase, no se afirman de memoria.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-26-01"></a>
-- **26-01 · [Jurisdicción: concepto, características y límites 📄](../clases/26/26-01.md)** — Explica qué es la facultad de resolver conflictos y sus límites. Sirve para distinguir el rol del juez del de otras autoridades.  
+- **26-01 · [Concepto de sucesión por causa de muerte 📄](../clases/26/26-01.md)** — Explica cómo los bienes de una persona pasan a otras al morir. Sirve para ubicar la materia dentro del derecho civil.  
   <sub>[← 25-19](modulo-25.md#clase-25-19) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-02 →](#clase-26-02)</sub>
 <a id="clase-26-02"></a>
-- **26-02 · [Acción, pretensión y proceso 📄](../clases/26/26-02.md)** — Distingue el derecho a pedir justicia, lo que se pide y el procedimiento. Se ilustra con una demanda FICTICIA.  
+- **26-02 · [Apertura de la sucesión y delación de la herencia 📄](../clases/26/26-02.md)** — Explica cuándo se abre la sucesión y cuándo se ofrece la herencia a los herederos.  
   <sub>[← 26-01](#clase-26-01) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-03 →](#clase-26-03)</sub>
 <a id="clase-26-03"></a>
-- **26-03 · [Organización de los tribunales civiles 📄](../clases/26/26-03.md)** — Presenta los tribunales que conocen asuntos civiles y cómo se relacionan entre sí; su estructura se verifica en la fuente oficial al desarrollar la clase.  
+- **26-03 · [Capacidad e indignidad para suceder 📄](../clases/26/26-03.md)** — Explica quiénes pueden heredar y quiénes pierden ese derecho por su conducta.  
   <sub>[← 26-02](#clase-26-02) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-04 →](#clase-26-04)</sub>
 <a id="clase-26-04"></a>
-- **26-04 · [Competencia absoluta y relativa 📄](../clases/26/26-04.md)** — Explica cómo se determina qué tribunal debe conocer un caso, por materia y cuantía (absoluta) y por territorio (relativa); los criterios se verifican en la fuente oficial al desarrollar la clase.  
+- **26-04 · [Sucesión testada: el testamento y sus clases 📄](../clases/26/26-04.md)** — Presenta el acto por el cual una persona dispone de sus bienes para después de su muerte y sus tipos. Sirve para entender sus límites.  
   <sub>[← 26-03](#clase-26-03) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-05 →](#clase-26-05)</sub>
 <a id="clase-26-05"></a>
-- **26-05 · [Prórroga de competencia e incompetencia 📄](../clases/26/26-05.md)** — Explica cuándo las partes pueden acordar el tribunal y qué ocurre si uno no es competente.  
+- **26-05 · [Solemnidades de los testamentos 📄](../clases/26/26-05.md)** — Explica qué formas se exigen para que un testamento valga y qué sucede si faltan.  
   <sub>[← 26-04](#clase-26-04) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-06 →](#clase-26-06)</sub>
 <a id="clase-26-06"></a>
-- **26-06 · [Las partes y el patrocinio 📄](../clases/26/26-06.md)** — Presenta quiénes intervienen en el proceso y por qué se exige un abogado patrocinante; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
+- **26-06 · [Asignaciones testamentarias: herencias y legados 📄](../clases/26/26-06.md)** — Distingue la herencia (cuota del patrimonio) del legado (cosa determinada) y explica quiénes responden por las deudas de cada una, con ejemplos FICTICIOS.  
   <sub>[← 26-05](#clase-26-05) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-07 →](#clase-26-07)</sub>
 <a id="clase-26-07"></a>
-- **26-07 · [Capacidad procesal y representación en juicio 📄](../clases/26/26-07.md)** — Explica quién puede actuar en juicio por sí y quién necesita representante, y cómo se acredita la representación, con ejemplos FICTICIOS.  
+- **26-07 · [Asignaciones condicionales y modales 📄](../clases/26/26-07.md)** — Explica cómo se pueden sujetar las asignaciones a hechos futuros o cargas. Se compara con las modalidades del acto jurídico.  
   <sub>[← 26-06](#clase-26-06) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-08 →](#clase-26-08)</sub>
 <a id="clase-26-08"></a>
-- **26-08 · [Principios formativos del procedimiento 📄](../clases/26/26-08.md)** — Presenta los principios que ordenan el procedimiento y qué consecuencias tienen. Sirve para interpretar las reglas procesales.  
+- **26-08 · [Sucesión intestada y órdenes de sucesión 📄](../clases/26/26-08.md)** — Presenta cómo se reparte la herencia cuando no hay testamento válido y quiénes la reciben primero.  
   <sub>[← 26-07](#clase-26-07) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-09 →](#clase-26-09)</sub>
 <a id="clase-26-09"></a>
-- **26-09 · [Actos procesales, plazos y notificaciones 📄](../clases/26/26-09.md)** — Explica cómo se cuentan los plazos y cómo se avisa a las partes de las resoluciones.  
+- **26-09 · [Legítimas, mejoras y cuarta de libre disposición 📄](../clases/26/26-09.md)** — Explica la parte de la herencia que la ley protege (alimentos forzosos, legítimas y cuarta de mejoras) y la que el testador puede asignar libremente (cuarta de libre disposición), con cálculos FICTICIOS.  
   <sub>[← 26-08](#clase-26-08) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-10 →](#clase-26-10)</sub>
 <a id="clase-26-10"></a>
-- **26-10 · [Demanda y requisitos 📄](../clases/26/26-10.md)** — Explica qué debe contener la demanda y cómo se presenta. Se revisa una demanda FICTICIA.  
+- **26-10 · [Desheredamiento y acción de reforma del testamento 📄](../clases/26/26-10.md)** — Explica cuándo se puede excluir a un heredero y cómo reclamar si se vulneran los derechos de los herederos.  
   <sub>[← 26-09](#clase-26-09) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-11 →](#clase-26-11)</sub>
 <a id="clase-26-11"></a>
-- **26-11 · [Emplazamiento y contestación de la demanda 📄](../clases/26/26-11.md)** — Explica cómo se notifica la demanda al demandado y cómo responde. Se muestran los efectos de no contestar.  
+- **26-11 · [Derecho de representación y de acrecimiento 📄](../clases/26/26-11.md)** — Presenta cómo los descendientes ocupan el lugar de quien no puede heredar, por ejemplo porque murió antes, y qué es el acrecimiento entre coasignatarios; se usan esquemas FICTICIOS y se verifican las reglas en la fuente oficial al desarrollar la clase.  
   <sub>[← 26-10](#clase-26-10) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-12 →](#clase-26-12)</sub>
 <a id="clase-26-12"></a>
-- **26-12 · [Excepciones dilatorias y perentorias 📄](../clases/26/26-12.md)** — Distingue estas defensas por su objeto y por el momento en que se plantean.  
+- **26-12 · [Aceptación y repudiación de la herencia 📄](../clases/26/26-12.md)** — Explica cómo se acepta o se rechaza una herencia y qué efectos produce cada decisión.  
   <sub>[← 26-11](#clase-26-11) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-13 →](#clase-26-13)</sub>
 <a id="clase-26-13"></a>
-- **26-13 · [Incidentes, nulidad procesal y abandono del procedimiento 📄](../clases/26/26-13.md)** — Presenta cómo se resuelven cuestiones accesorias, se declaran nulidades y se termina un proceso por inactividad.  
+- **26-13 · [Acción de petición de herencia y albaceas 📄](../clases/26/26-13.md)** — Presenta cómo el heredero reclama la herencia y el rol de quien ejecuta el testamento. Sirve para entender estas acciones.  
   <sub>[← 26-12](#clase-26-12) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-14 →](#clase-26-14)</sub>
 <a id="clase-26-14"></a>
-- **26-14 · [Réplica, dúplica y conciliación 📄](../clases/26/26-14.md)** — Explica los escritos que siguen a la contestación y cómo se intenta un acuerdo en el juicio. Sirve para ver las etapas siguientes.  
+- **26-14 · [Beneficio de inventario 📄](../clases/26/26-14.md)** — Explica cómo limitar la responsabilidad por las deudas del causante. Se compara con aceptar sin esa protección.  
   <sub>[← 26-13](#clase-26-13) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-15 →](#clase-26-15)</sub>
 <a id="clase-26-15"></a>
-- **26-15 · [Prueba: carga y medios de prueba 📄](../clases/26/26-15.md)** — Explica quién debe probar qué (carga de la prueba) y cuáles son los medios de prueba que admite la ley; la regulación vigente se verifica en la fuente oficial al desarrollar la clase.  
+- **26-15 · [Partición de bienes y comunidad hereditaria 📄](../clases/26/26-15.md)** — Explica cómo se divide la herencia entre los herederos y qué reglas se aplican.  
   <sub>[← 26-14](#clase-26-14) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-16 →](#clase-26-16)</sub>
 <a id="clase-26-16"></a>
-- **26-16 · [Prueba instrumental, testimonial y confesional 📄](../clases/26/26-16.md)** — Presenta estos tres medios de prueba, cómo se ofrecen y cómo se practican, con ejemplos FICTICIOS.  
+- **26-16 · [Posesión efectiva y pago de las deudas hereditarias 📄](../clases/26/26-16.md)** — Presenta el trámite para reconocer a los herederos y cómo se pagan las deudas.  
   <sub>[← 26-15](#clase-26-15) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-17 →](#clase-26-17)</sub>
 <a id="clase-26-17"></a>
-- **26-17 · [Presunciones, inspección personal e informe de peritos 📄](../clases/26/26-17.md)** — Presenta las presunciones, la inspección del tribunal y el informe de peritos, y cómo se valoran como medios de prueba.  
+- **26-17 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/26/26-17.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 26-16](#clase-26-16) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-18 →](#clase-26-18)</sub>
 <a id="clase-26-18"></a>
-- **26-18 · [Apreciación de la prueba 📄](../clases/26/26-18.md)** — Explica cómo el juez evalúa la prueba y qué sistemas existen. Sirve para ver cómo se estructura un argumento sobre los hechos.  
+- **26-18 · [Evaluación aplicada 📄](../clases/26/26-18.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 26-17](#clase-26-17) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-19 →](#clase-26-19)</sub>
 <a id="clase-26-19"></a>
-- **26-19 · [Medidas prejudiciales y cautelares 📄](../clases/26/26-19.md)** — Presenta medidas para asegurar un derecho antes o durante el juicio. Se explican sus requisitos y su control.  
-  <sub>[← 26-18](#clase-26-18) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-20 →](#clase-26-20)</sub>
-<a id="clase-26-20"></a>
-- **26-20 · [La sentencia: requisitos y clases 📄](../clases/26/26-20.md)** — Explica el contenido de la sentencia y las formas en que puede terminar el juicio. Se revisa una sentencia FICTICIA.  
-  <sub>[← 26-19](#clase-26-19) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-21 →](#clase-26-21)</sub>
-<a id="clase-26-21"></a>
-- **26-21 · [Cosa juzgada y costas 📄](../clases/26/26-21.md)** — Explica cuándo una sentencia ya no puede discutirse y quién paga los gastos.  
-  <sub>[← 26-20](#clase-26-20) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-22 →](#clase-26-22)</sub>
-<a id="clase-26-22"></a>
-- **26-22 · [Implicancias y recusaciones de los jueces 📄](../clases/26/26-22.md)** — Presenta las causas por las que un juez no puede conocer un caso y cómo se piden.  
-  <sub>[← 26-21](#clase-26-21) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-23 →](#clase-26-23)</sub>
-<a id="clase-26-23"></a>
-- **26-23 · [Acumulación de autos y de acciones 📄](../clases/26/26-23.md)** — Explica cómo reunir varios procesos o varias demandas para resolverlos juntos.  
-  <sub>[← 26-22](#clase-26-22) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-24 →](#clase-26-24)</sub>
-<a id="clase-26-24"></a>
-- **26-24 · [Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba 📄](../clases/26/26-24.md)** — Enseña a preparar y conducir los comparendos en que se intenta la conciliación y se rinde la prueba, con un caso FICTICIO.  
-  <sub>[← 26-23](#clase-26-23) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-25 →](#clase-26-25)</sub>
-<a id="clase-26-25"></a>
-- **26-25 · [Comparendos y audiencias del procedimiento civil: conciliación, contestación y prueba 📄](../clases/26/26-25.md)** — Compara cómo se ordenan las actuaciones según la etapa (contestación, conciliación y prueba) y qué consecuencias puede tener no comparecer o no probar a tiempo; las reglas exactas se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 26-24](#clase-26-24) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-26 →](#clase-26-26)</sub>
-<a id="clase-26-26"></a>
-- **26-26 · [Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos 📄](../clases/26/26-26.md)** — Presenta cómo se practican la absolución de posiciones, la declaración de testigos y la exhibición de documentos, y qué efectos pueden tener, con ejemplos FICTICIOS.  
-  <sub>[← 26-25](#clase-26-25) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-27 →](#clase-26-27)</sub>
-<a id="clase-26-27"></a>
-- **26-27 · [Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución 📄](../clases/26/26-27.md)** — Explica las actuaciones que se piden antes del juicio, como solicitar una diligencia, citar a la contraparte y rendir caución; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 26-26](#clase-26-26) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-28 →](#clase-26-28)</sub>
-<a id="clase-26-28"></a>
-- **26-28 · [Reforma procesal civil y su efecto en las audiencias: estado de la reforma 📄](../clases/26/26-28.md)** — Explica el estado de la reforma de la justicia civil y cómo podría cambiar el proceso.  
-  <sub>[← 26-27](#clase-26-27) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-29 →](#clase-26-29)</sub>
-<a id="clase-26-29"></a>
-- **26-29 · [Lagunas procesales y supletoriedad entre procedimientos 📄](../clases/26/26-29.md)** — Explica qué se hace cuando el procedimiento no regula un asunto y qué normas se aplican por supletoriedad. Sirve para razonar con fundamento.  
-  <sub>[← 26-28](#clase-26-28) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-30 →](#clase-26-30)</sub>
-<a id="clase-26-30"></a>
-- **26-30 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/26/26-30.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 26-29](#clase-26-29) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-31 →](#clase-26-31)</sub>
-<a id="clase-26-31"></a>
-- **26-31 · [Evaluación aplicada 📄](../clases/26/26-31.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 26-30](#clase-26-30) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-32 →](#clase-26-32)</sub>
-<a id="clase-26-32"></a>
-- **26-32 · [Integración y control de vigencia 📄](../clases/26/26-32.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 26-31](#clase-26-31) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [27-01 →](modulo-27.md#clase-27-01)</sub>
+- **26-19 · [Integración y control de vigencia 📄](../clases/26/26-19.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 26-18](#clase-26-18) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [27-01 →](modulo-27.md#clase-27-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Jurisdicción y competencia
+### Apertura y delación
 
-La jurisdicción es el poder de resolver conflictos; la competencia determina qué tribunal concreto debe conocer cada asunto. Es como un edificio FICTICIO con muchos mostradores: cada uno atiende ciertos trámites.
+La sucesión se abre con la muerte; la delación es el ofrecimiento de la herencia a quienes la ley o el testamento llaman. Es como la llegada de un paquete: puede aceptarse o rechazarse.
 
-### Acción y pretensión
+### Sucesión testada e intestada
 
-La acción es el derecho de acudir al tribunal; la pretensión es lo que concretamente se pide. Para que una demanda prospere, debe tener fundamento y ser presentada en el momento y ante el tribunal correctos.
+En la testada se sigue la voluntad del testador, dentro de ciertos límites. En la intestada, se aplican las reglas legales de parentesco.
 
-### Plazos y notificaciones
+### Asignaciones forzosas
 
-Son los tiempos y las formas en que las partes toman conocimiento de lo que ocurre en el juicio. Su incumplimiento puede producir pérdida de derechos o nulidad.
+Son porciones que la ley protege aunque haya testamento, como las legítimas. Limitan la libertad de testar para proteger a ciertos familiares.
 
-### Carga de la prueba
+### Partición y comunidad hereditaria
 
-Quien alega un hecho debe probarlo. La ley establece medios de prueba y reglas de valoración.
+Mientras no se reparte la herencia, los herederos son comuneros de los bienes. La partición pone fin a esa comunidad y asigna bienes concretos a cada uno.
 
-### Cosa juzgada
+### Aceptación y repudiación
 
-Es el efecto de una sentencia firme que impide volver a discutir lo mismo entre las mismas partes. Aporta certeza y cierra el conflicto.
+El heredero decide si acepta o no la herencia, con consecuencias sobre las deudas del causante. Es una decisión delicada que debe tomarse con información.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que el juicio civil comienza con una audiencia | En el procedimiento civil que se estudia aquí se inicia con la demanda escrita y su notificación; antes hay requisitos previos. Si la reforma procesal cambia esto, se verifica en la fuente oficial. |
-| Contar mal los plazos | Hay reglas de cómputo; se verifican en fuente oficial. |
-| Pensar que toda prueba vale igual | Hay medios de prueba con reglas de admisión y valoración. |
-| Ignorar las medidas cautelares | Pueden ser decisivas para asegurar el resultado del juicio. |
-| Confundir nulidad procesal con apelación | Son remedios distintos con requisitos propios. |
-| Olvidar las costas | El juicio puede implicar condena al pago de costas. |
+| Creer que el testamento permite repartir todo libremente | Existen asignaciones forzosas que limitan esa libertad. |
+| Pensar que heredar siempre es beneficioso | La herencia incluye deudas; la aceptación tiene efectos que deben analizarse. |
+| Confundir albacea con heredero | El albacea ejecuta la voluntad del testador; no necesariamente hereda. |
+| Pensar que la partición es automática | Debe hacerse con ciertas formas y puede ser judicial o extrajudicial. |
+| Ignorar los trámites registrales | Los inmuebles heredados requieren inscripciones; se verifican los pasos en fuente oficial. |
+| Afirmar porcentajes sin verificar | Se confirman en la fuente oficial vigente. |
 
 ## ✅ Al terminar podrás
 
-- Explicarás jurisdicción, acción y competencia.
-- Seguirás las etapas del juicio ordinario desde la demanda hasta la sentencia.
-- Identificarás actos procesales, plazos y notificaciones correctas.
-- Distinguirás los medios de prueba y su valoración.
-- Reconocerás cuándo pedir medidas prejudiciales o cautelares.
-- Explicarás cosa juzgada, costas y acumulación.
-- Resolverás lagunas procesales usando la supletoriedad.
+- Explicarás la apertura y delación de la sucesión.
+- Distinguirás sucesión testada, intestada y mixta.
+- Reconocerás las solemnidades de un testamento y sus riesgos.
+- Identificarás las asignaciones forzosas y su efecto sobre la libertad de testar.
+- Explicarás la aceptación y repudiación de la herencia y su alcance.
+- Seguirás el proceso de partición de una herencia ficticia.
+- Entenderás acciones como la petición de herencia y el rol del albacea.
 
 ## 📚 Cómo estudiar el módulo
 
-Haz una línea de tiempo del juicio ordinario con los actos de cada parte y del tribunal. Colócale plazos de forma genérica, sin cifras: verifícalos en la fuente oficial. Luego simula un juicio FICTICIO de cobro de una deuda inventada con roles claros: demandante, demandado y juez.
+Dibuja un árbol familiar FICTICIO y úsalo en todos los ejercicios: un causante inventado con cónyuge, dos hijos y un hermano. Aplica primero la sucesión intestada, luego agrega un testamento y comprueba qué límites impone la ley.
 
-Redacta, a modo de ejercicio, el esquema de una demanda y de una contestación con sus partes (identificación, hechos, derecho, petitorio). Usa el laboratorio para la práctica y la evaluación de cierre para comprobar que ordenas bien las etapas. Todo texto legal citado se consulta en la fuente oficial con fecha de consulta.
+Practica con un esquema de partición: bienes, deudas, herederos, cuotas, adjudicaciones. Usa el laboratorio para repetirlo y la evaluación de cierre para comprobar que distingues clases de asignaciones y acciones. En cada caso, verifica las normas en la fuente oficial con fecha de consulta; el módulo enseña la lógica, no reemplaza el texto vigente.
 
 ## 🏛️ Fuentes del módulo
 
@@ -204,11 +165,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Poder Judicial de Chile](https://www.pjud.cl) | Organización y funcionamiento de los tribunales civiles. |
-| [Oficina Judicial Virtual](https://oficinajudicialvirtual.pjud.cl) | Consulta y tramitación de causas civiles. |
-| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Normas procesales con texto actualizado. |
-| [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación oficial de cambios procesales. |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Acceso a la justicia y políticas del sector justicia; el estado de la reforma procesal civil se verifica en la fuente oficial. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Civil y normas sobre sucesión con texto actualizado. |
+| [Servicio de Registro Civil e Identificación](https://www.registrocivil.cl) | Registro de defunciones y de testamentos en su caso. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales y procedimientos de partición. |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas del sector justicia; las reglas de sucesión se consultan en Ley Chile. |
+| [Servicio de Impuestos Internos](https://www.sii.cl) | Información oficial sobre impuestos asociados a herencias y donaciones. |
 
 ## 🔗 Dónde encaja
 
@@ -216,9 +177,10 @@ Este módulo pertenece al [bloque C](../bloques/C/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 17 · Personas y bienes](modulo-17.md)
-- [Módulo 18 · Acto jurídico](modulo-18.md)
-- [Módulo 19 · Obligaciones](modulo-19.md)
+- [Módulo 18 · Personas y bienes](modulo-18.md)
+- [Módulo 20 · Obligaciones](modulo-20.md)
+- [Módulo 23 · Derechos reales, posesión y propiedad](modulo-23.md)
+- [Módulo 24 · Derecho de familia](modulo-24.md)
 
 ## 📚 Clases
 
@@ -226,211 +188,171 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 26-01 | [Jurisdicción: concepto, características y límites](../clases/26/26-01.md) | contenido | borrador |
-| 26-02 | [Acción, pretensión y proceso](../clases/26/26-02.md) | contenido | borrador |
-| 26-03 | [Organización de los tribunales civiles](../clases/26/26-03.md) | contenido | borrador |
-| 26-04 | [Competencia absoluta y relativa](../clases/26/26-04.md) | contenido | borrador |
-| 26-05 | [Prórroga de competencia e incompetencia](../clases/26/26-05.md) | contenido | borrador |
-| 26-06 | [Las partes y el patrocinio](../clases/26/26-06.md) | contenido | borrador |
-| 26-07 | [Capacidad procesal y representación en juicio](../clases/26/26-07.md) | contenido | borrador |
-| 26-08 | [Principios formativos del procedimiento](../clases/26/26-08.md) | contenido | borrador |
-| 26-09 | [Actos procesales, plazos y notificaciones](../clases/26/26-09.md) | contenido | borrador |
-| 26-10 | [Demanda y requisitos](../clases/26/26-10.md) | contenido | borrador |
-| 26-11 | [Emplazamiento y contestación de la demanda](../clases/26/26-11.md) | contenido | borrador |
-| 26-12 | [Excepciones dilatorias y perentorias](../clases/26/26-12.md) | contenido | borrador |
-| 26-13 | [Incidentes, nulidad procesal y abandono del procedimiento](../clases/26/26-13.md) | contenido | borrador |
-| 26-14 | [Réplica, dúplica y conciliación](../clases/26/26-14.md) | contenido | borrador |
-| 26-15 | [Prueba: carga y medios de prueba](../clases/26/26-15.md) | contenido | borrador |
-| 26-16 | [Prueba instrumental, testimonial y confesional](../clases/26/26-16.md) | contenido | borrador |
-| 26-17 | [Presunciones, inspección personal e informe de peritos](../clases/26/26-17.md) | contenido | borrador |
-| 26-18 | [Apreciación de la prueba](../clases/26/26-18.md) | contenido | borrador |
-| 26-19 | [Medidas prejudiciales y cautelares](../clases/26/26-19.md) | contenido | borrador |
-| 26-20 | [La sentencia: requisitos y clases](../clases/26/26-20.md) | contenido | borrador |
-| 26-21 | [Cosa juzgada y costas](../clases/26/26-21.md) | contenido | borrador |
-| 26-22 | [Implicancias y recusaciones de los jueces](../clases/26/26-22.md) | contenido | borrador |
-| 26-23 | [Acumulación de autos y de acciones](../clases/26/26-23.md) | contenido | borrador |
-| 26-24 | [Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba](../clases/26/26-24.md) | contenido | borrador |
-| 26-25 | [Comparendos y audiencias del procedimiento civil: conciliación, contestación y prueba](../clases/26/26-25.md) | contenido | borrador |
-| 26-26 | [Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos](../clases/26/26-26.md) | contenido | borrador |
-| 26-27 | [Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución](../clases/26/26-27.md) | contenido | borrador |
-| 26-28 | [Reforma procesal civil y su efecto en las audiencias: estado de la reforma](../clases/26/26-28.md) | contenido | borrador |
-| 26-29 | [Lagunas procesales y supletoriedad entre procedimientos](../clases/26/26-29.md) | contenido | borrador |
-| 26-30 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/26/26-30.md) | cierre | borrador |
-| 26-31 | [Evaluación aplicada](../clases/26/26-31.md) | cierre | borrador |
-| 26-32 | [Integración y control de vigencia](../clases/26/26-32.md) | cierre | borrador |
+| 26-01 | [Concepto de sucesión por causa de muerte](../clases/26/26-01.md) | contenido | borrador |
+| 26-02 | [Apertura de la sucesión y delación de la herencia](../clases/26/26-02.md) | contenido | borrador |
+| 26-03 | [Capacidad e indignidad para suceder](../clases/26/26-03.md) | contenido | borrador |
+| 26-04 | [Sucesión testada: el testamento y sus clases](../clases/26/26-04.md) | contenido | borrador |
+| 26-05 | [Solemnidades de los testamentos](../clases/26/26-05.md) | contenido | borrador |
+| 26-06 | [Asignaciones testamentarias: herencias y legados](../clases/26/26-06.md) | contenido | borrador |
+| 26-07 | [Asignaciones condicionales y modales](../clases/26/26-07.md) | contenido | borrador |
+| 26-08 | [Sucesión intestada y órdenes de sucesión](../clases/26/26-08.md) | contenido | borrador |
+| 26-09 | [Legítimas, mejoras y cuarta de libre disposición](../clases/26/26-09.md) | contenido | borrador |
+| 26-10 | [Desheredamiento y acción de reforma del testamento](../clases/26/26-10.md) | contenido | borrador |
+| 26-11 | [Derecho de representación y de acrecimiento](../clases/26/26-11.md) | contenido | borrador |
+| 26-12 | [Aceptación y repudiación de la herencia](../clases/26/26-12.md) | contenido | borrador |
+| 26-13 | [Acción de petición de herencia y albaceas](../clases/26/26-13.md) | contenido | borrador |
+| 26-14 | [Beneficio de inventario](../clases/26/26-14.md) | contenido | borrador |
+| 26-15 | [Partición de bienes y comunidad hereditaria](../clases/26/26-15.md) | contenido | borrador |
+| 26-16 | [Posesión efectiva y pago de las deudas hereditarias](../clases/26/26-16.md) | contenido | borrador |
+| 26-17 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/26/26-17.md) | cierre | borrador |
+| 26-18 | [Evaluación aplicada](../clases/26/26-18.md) | cierre | borrador |
+| 26-19 | [Integración y control de vigencia](../clases/26/26-19.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
-152 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+130 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
 
-- **[abandono del procedimiento](../../docs/glosarios/letra-a.md):** Fin del juicio por falta de actividad de las partes.
-- **[absolución de posiciones](../../docs/glosarios/letra-a.md):** Interrogatorio que una parte hace a otra.
-- **[acción de cosa juzgada](../../docs/glosarios/letra-a.md):** Poder pedir que se cumpla lo ya fallado.
-- **[acciones compatibles](../../docs/glosarios/letra-a.md):** Las que pueden acogerse a la vez.
-- **[acciones subsidiarias](../../docs/glosarios/letra-a.md):** La segunda se examina solo si se rechaza la primera.
-- **[acto de administración](../../docs/glosarios/letra-a.md):** Es el que busca conservar o hacer producir los bienes, como arrendar una casa.
-- **[acto de disposición](../../docs/glosarios/letra-a.md):** Es el que cambia la propiedad de un bien, como venderlo o regalarlo.
-- **[acto procesal](../../docs/glosarios/letra-a.md):** Acto que produce efectos en un juicio.
-- **[actor](../../docs/glosarios/letra-a.md):** Quien demanda.
-- **[acumulación de acciones](../../docs/glosarios/letra-a.md):** Reunir varias peticiones en una sola demanda.
-- **[acumulación de autos](../../docs/glosarios/letra-a.md):** Reunir varios juicios en uno solo.
-- **[agente oficioso procesal](../../docs/glosarios/letra-a.md):** Quien comparece por otro sin poder, para que este no sufra un perjuicio.
+- **[abandono de bienes](../../docs/glosarios/letra-a.md):** Entregar bienes a los acreedores para liberarse.
+- **[abono de firmas](../../docs/glosarios/letra-a.md):** Declarar que una firma es auténtica por conocerla.
+- **[acción de petición de herencia](../../docs/glosarios/letra-a.md):** Demanda para que se reconozca a un heredero y se le entreguen los bienes.
+- **[acción de reforma del testamento](../../docs/glosarios/letra-a.md):** Demanda para corregir un testamento que perjudica la legítima.
+- **[aceptación de la herencia](../../docs/glosarios/letra-a.md):** Decisión de recibir la herencia.
+- **[aceptación expresa de herencia](../../docs/glosarios/letra-a.md):** Aceptar tomando derechamente la calidad de heredero.
+- **[aceptación tácita](../../docs/glosarios/letra-a.md):** Aceptar actuando, sin decirlo.
+- **[acervo](../../docs/glosarios/letra-a.md):** La masa de bienes que se toma en cuenta para repartir la herencia.
+- **[acervo imaginario](../../docs/glosarios/letra-a.md):** Cálculo que suma donaciones hechas en vida para proteger a los herederos forzosos.
+- **[acervo líquido](../../docs/glosarios/letra-a.md):** Lo que queda de la herencia después de los descuentos.
+- **[acrecimiento](../../docs/glosarios/letra-a.md):** Que la parte de uno que falta aumente la de los demás.
+- **[acto conservativo](../../docs/glosarios/letra-a.md):** Acto que cuida los bienes sin disponer de ellos.
+- **[acto jurídico unilateral](../../docs/glosarios/letra-a.md):** Es el que nace de la voluntad de una sola persona, como un testamento.
+- **[acto por causa de muerte](../../docs/glosarios/letra-a.md):** Es el que produce efectos recién cuando la persona fallece, como un testamento.
+- **[albacea](../../docs/glosarios/letra-a.md):** Persona encargada de cumplir lo que dice el testamento.
+- **[albacea fiduciario](../../docs/glosarios/letra-a.md):** Persona de confianza a quien se encarga en secreto un destino de bienes.
 - **[alucinación de la inteligencia artificial](../../docs/glosarios/letra-a.md):** Cuando un sistema de inteligencia artificial inventa algo y lo presenta como cierto.
-- **[amigable componedor](../../docs/glosarios/letra-a.md):** Quien busca el acuerdo con libertad para proponer soluciones.
-- **[apreciación de la prueba](../../docs/glosarios/letra-a.md):** Cómo el juez valora las pruebas.
-- **[audiencia de conciliación](../../docs/glosarios/letra-a.md):** Audiencia donde el juez propone un acuerdo.
-- **[audiencia de juicio](../../docs/glosarios/letra-a.md):** Audiencia donde se rinde la prueba y se discute el caso.
-- **[audiencia preparatoria](../../docs/glosarios/letra-a.md):** Primera audiencia donde se ordena el juicio de familia.
-- **[auto de prueba](../../docs/glosarios/letra-a.md):** Resolución que abre la etapa de prueba y fija qué hay que probar.
-- **[autotutela](../../docs/glosarios/letra-a.md):** Hacerse justicia por mano propia.
-- **[base de presunción judicial](../../docs/glosarios/letra-b.md):** Dato que ayuda a deducir un hecho, pero no basta solo.
-- **[boletín de un proyecto de ley](../../docs/glosarios/letra-b.md):** Número con que se sigue un proyecto en el Congreso.
-- **[capacidad para ser parte](../../docs/glosarios/letra-c.md):** Aptitud para figurar en un juicio como demandante o demandado.
-- **[capacidad procesal](../../docs/glosarios/letra-c.md):** Aptitud de una persona para actuar por sí misma en un juicio.
-- **[causa de pedir](../../docs/glosarios/letra-c.md):** La razón jurídica concreta en que se funda lo pedido.
-- **[comparendo y bases de arreglo](../../docs/glosarios/letra-c.md):** Audiencia ante el juez donde puede proponerse un acuerdo.
-- **[competencia](../../docs/glosarios/letra-c.md):** Facultad de un tribunal para conocer un asunto concreto.
-- **[competencia absoluta](../../docs/glosarios/letra-c.md):** Que el tribunal sea apto por la naturaleza del asunto.
-- **[competencia relativa](../../docs/glosarios/letra-c.md):** Que el tribunal sea el correspondiente por el territorio.
-- **[conciliación](../../docs/glosarios/letra-c.md):** Acuerdo entre las partes propuesto con ayuda del juez.
-- **[confesión](../../docs/glosarios/letra-c.md):** Reconocimiento de un hecho por la propia parte.
-- **[confesión expresa](../../docs/glosarios/letra-c.md):** Reconocer claramente un hecho.
-- **[confesión ficta, tácita o presunta](../../docs/glosarios/letra-c.md):** Se tiene por confesado a quien no comparece o responde con evasivas.
-- **[congruencia](../../docs/glosarios/letra-c.md):** El fallo debe ajustarse a lo pedido.
-- **[contestación de la demanda](../../docs/glosarios/letra-c.md):** Respuesta del demandado a la demanda.
-- **[continencia de la causa](../../docs/glosarios/letra-c.md):** Que un mismo conflicto no se parta en varios juicios.
-- **[convalidación del acto procesal](../../docs/glosarios/letra-c.md):** El acto defectuoso queda firme porque no se reclamó.
-- **[cosa juzgada](../../docs/glosarios/letra-c.md):** Efecto de una sentencia firme que impide volver a discutir lo resuelto.
-- **[cosa pedida](../../docs/glosarios/letra-c.md):** El beneficio que se reclama en el juicio.
-- **[costas](../../docs/glosarios/letra-c.md):** Gastos del juicio que paga quien pierde.
-- **[cuaderno separado](../../docs/glosarios/letra-c.md):** Carpeta aparte para un asunto, sin frenar el juicio principal.
-- **[cuantía](../../docs/glosarios/letra-c.md):** El valor en dinero de lo que se discute.
-- **[cuerda separada](../../docs/glosarios/letra-c.md):** Tramitar algo en carpeta aparte.
-- **[declinatoria](../../docs/glosarios/letra-d.md):** Pedir al juez que conoce que se declare incompetente.
-- **[defensor de ausentes](../../docs/glosarios/letra-d.md):** Auxiliar de la justicia que cuida los intereses de quien no está.
-- **[demanda](../../docs/glosarios/letra-d.md):** Escrito con que se inicia un juicio.
-- **[demandado](../../docs/glosarios/letra-d.md):** Persona a quien se demanda.
-- **[demandante](../../docs/glosarios/letra-d.md):** Persona que presenta la demanda.
-- **[derecho de retención](../../docs/glosarios/letra-d.md):** Poder quedarse con la cosa hasta que se pague lo debido.
-- **[domicilio](../../docs/glosarios/letra-d.md):** El lugar donde una persona vive o donde la ley considera que está para ciertos efectos.
-- **[domicilio civil](../../docs/glosarios/letra-d.md):** Es el lugar donde una persona vive con ánimo de quedarse, y que importa para trámites y juicios.
-- **[dúplica](../../docs/glosarios/letra-d.md):** Respuesta del demandado a la réplica.
-- **[emplazamiento](../../docs/glosarios/letra-e.md):** Llamado formal al demandado para que se defienda.
-- **[excepción](../../docs/glosarios/letra-e.md):** Defensa que busca frenar o dejar sin efecto lo que se cobra o demanda.
-- **[excepción anómala](../../docs/glosarios/letra-e.md):** Defensa de fondo que se puede oponer más tarde en el juicio.
-- **[excepción de cosa juzgada](../../docs/glosarios/letra-e.md):** Defensa para que no se vuelva a discutir lo ya fallado.
-- **[excepción dilatoria](../../docs/glosarios/letra-e.md):** Defensa que corrige o retrasa el juicio sin discutir el fondo.
-- **[excepción perentoria](../../docs/glosarios/letra-e.md):** Defensa que busca terminar el derecho reclamado.
-- **[facultades especiales del mandato judicial](../../docs/glosarios/letra-f.md):** Poderes que deben mencionarse expresamente para que el abogado los tenga.
-- **[fuero](../../docs/glosarios/letra-f.md):** Privilegio de ser juzgado por un tribunal especial por la calidad de la persona.
-- **[gestión preparatoria](../../docs/glosarios/letra-g.md):** Trámite previo que crea o completa un título para cobrar.
-- **[gestión útil](../../docs/glosarios/letra-g.md):** Actuación que de verdad hace avanzar el juicio.
-- **[identidad legal de personas](../../docs/glosarios/letra-i.md):** Que las partes sean jurídicamente las mismas.
-- **[implicancia](../../docs/glosarios/letra-i.md):** Causa que impide a un juez conocer un asunto.
-- **[incapaz](../../docs/glosarios/letra-i.md):** Persona a la que la ley no deja actuar por sí sola.
-- **[incidente](../../docs/glosarios/letra-i.md):** Cuestión secundaria que surge dentro del juicio.
-- **[incidente de previo y especial pronunciamiento](../../docs/glosarios/letra-i.md):** Cuestión que debe resolverse antes de seguir el juicio.
-- **[incompetencia](../../docs/glosarios/letra-i.md):** Falta de facultad del tribunal para conocer un asunto.
-- **[indicaciones](../../docs/glosarios/letra-i.md):** Cambios propuestos a un proyecto mientras se discute.
-- **[ineptitud del libelo](../../docs/glosarios/letra-i.md):** Defecto de forma de la demanda.
-- **[informe de peritos](../../docs/glosarios/letra-i.md):** Opinión técnica de un especialista.
-- **[inhabilidad del juez](../../docs/glosarios/letra-i.md):** Impedimento para que un juez conozca un asunto.
-- **[inhibitoria](../../docs/glosarios/letra-i.md):** Pedir al juez que se cree competente que reclame el asunto.
-- **[inspección personal del tribunal](../../docs/glosarios/letra-i.md):** Visita del juez para ver directamente el asunto.
-- **[instancia](../../docs/glosarios/letra-i.md):** Cada nivel en que se pueden revisar los hechos y el derecho.
-- **[instrumento](../../docs/glosarios/letra-i.md):** Documento que se presenta como prueba.
-- **[interventor judicial](../../docs/glosarios/letra-i.md):** Persona nombrada para vigilar una administración mientras dura el juicio.
-- **[jurisdicción](../../docs/glosarios/letra-j.md):** Poder de los tribunales para resolver conflictos.
-- **[juzgado de letras](../../docs/glosarios/letra-j.md):** El tribunal común de primera instancia con juez abogado.
-- **[lato conocimiento](../../docs/glosarios/letra-l.md):** Asunto que requiere un juicio amplio para discutirse.
-- **[leyes reguladoras de la prueba](../../docs/glosarios/letra-l.md):** Reglas sobre quién prueba, con qué medios y cuánto valen.
-- **[libelo](../../docs/glosarios/letra-l.md):** Nombre antiguo de la demanda.
-- **[libre convicción](../../docs/glosarios/letra-l.md):** El juez se convence sin reglas previas de valor.
-- **[litisconsorcio](../../docs/glosarios/letra-l.md):** Varias personas como demandantes o demandados en un mismo juicio.
-- **[litispendencia](../../docs/glosarios/letra-l.md):** Ya hay otro juicio pendiente sobre lo mismo.
-- **[mandante y mandatario](../../docs/glosarios/letra-m.md):** Son quien encarga un negocio y quien lo realiza a su nombre.
-- **[mandato judicial](../../docs/glosarios/letra-m.md):** Poder para que alguien represente a la parte en el juicio.
-- **[medida precautoria](../../docs/glosarios/letra-m.md):** Medida para asegurar que el fallo se pueda cumplir.
-- **[medida prejudicial](../../docs/glosarios/letra-m.md):** Medida que se pide antes de demandar.
-- **[medidas prejudiciales](../../docs/glosarios/letra-m.md):** Pasos que se piden antes de demandar para asegurar pruebas o bienes, como pedir que alguien declare o que un documento se exhiba.
-- **[medios de prueba](../../docs/glosarios/letra-m.md):** Formas permitidas de probar un hecho.
-- **[notificación](../../docs/glosarios/letra-n.md):** Comunicación oficial de una resolución.
-- **[notificación por cédula](../../docs/glosarios/letra-n.md):** Aviso de una resolución con un documento dejado en el domicilio.
-- **[nulidad procesal](../../docs/glosarios/letra-n.md):** Declaración de que un acto del juicio es inválido por vicios de forma.
-- **[oralidad](../../docs/glosarios/letra-o.md):** Las actuaciones se hacen hablando en audiencia.
-- **[parte](../../docs/glosarios/letra-p.md):** Persona que participa en el juicio.
-- **[patrocinio](../../docs/glosarios/letra-p.md):** Representación de la parte por un abogado.
-- **[período de discusión](../../docs/glosarios/letra-p.md):** Etapa en que las partes plantean sus posiciones.
-- **[perjuicio](../../docs/glosarios/letra-p.md):** Daño que sufre alguien y que puede pedir que se le repare.
-- **[personería](../../docs/glosarios/letra-p.md):** Calidad con que alguien representa a otro.
-- **[pieza separada](../../docs/glosarios/letra-p.md):** Cuaderno distinto del principal.
-- **[plena prueba](../../docs/glosarios/letra-p.md):** Prueba que basta por sí sola.
-- **[pleno](../../docs/glosarios/letra-p.md):** Reunión de los ministros de un tribunal para resolver juntos.
-- **[poder](../../docs/glosarios/letra-p.md):** Es el documento que autoriza a alguien a actuar por otro.
-- **[poder de representación](../../docs/glosarios/letra-p.md):** Es la autorización que permite a una persona actuar a nombre de otra.
-- **[preclusión](../../docs/glosarios/letra-p.md):** Perder una oportunidad procesal por no usarla a tiempo.
-- **[presunción judicial](../../docs/glosarios/letra-p.md):** Conclusión que el juez saca de indicios.
-- **[presunción legal](../../docs/glosarios/letra-p.md):** Antecedente que la ley da por cierto salvo prueba en contrario.
-- **[pretensión](../../docs/glosarios/letra-p.md):** Lo que concretamente se pide contra alguien.
-- **[prevención](../../docs/glosarios/letra-p.md):** El primer tribunal que conoce excluye a los demás competentes.
-- **[primer trámite constitucional](../../docs/glosarios/letra-p.md):** Discusión en la cámara donde ingresa el proyecto.
-- **[principio dispositivo](../../docs/glosarios/letra-p.md):** Las partes inician el juicio y fijan lo que se discute.
-- **[principio formativo del procedimiento](../../docs/glosarios/letra-p.md):** Idea que orienta cómo se organiza el juicio.
-- **[procedimiento](../../docs/glosarios/letra-p.md):** La forma y el orden en que se hacen los actos.
-- **[procedimiento ordinario](../../docs/glosarios/letra-p.md):** Tramitación general de los juicios civiles.
-- **[proceso](../../docs/glosarios/letra-p.md):** Conjunto de actos ordenados hasta que se decide un conflicto.
-- **[procurador común](../../docs/glosarios/letra-p.md):** Un solo representante para varias partes.
-- **[prohibición de celebrar actos y contratos](../../docs/glosarios/letra-p.md):** Orden de no vender ni gravar un bien mientras dura el juicio.
-- **[prórroga de la competencia](../../docs/glosarios/letra-p.md):** Acuerdo de las partes para que un tribunal vea su caso.
-- **[prórroga expresa de competencia](../../docs/glosarios/letra-p.md):** Acordar por escrito qué tribunal conocerá.
-- **[prórroga tácita de competencia](../../docs/glosarios/letra-p.md):** Aceptar un tribunal al actuar ante él sin reclamar.
-- **[prueba](../../docs/glosarios/letra-p.md):** Demostrar ante el juez que un hecho ocurrió.
-- **[prueba documental](../../docs/glosarios/letra-p.md):** Prueba por medio de documentos.
-- **[prueba testimonial](../../docs/glosarios/letra-p.md):** Prueba por declaración de testigos.
-- **[puntos de prueba](../../docs/glosarios/letra-p.md):** Los hechos discutidos que el juez ordena probar.
-- **[radicación](../../docs/glosarios/letra-r.md):** Una vez fijado el tribunal, no cambia por hechos posteriores.
-- **[rebeldía](../../docs/glosarios/letra-r.md):** No comparecer a una parte que fue notificada.
-- **[receptor judicial](../../docs/glosarios/letra-r.md):** Funcionario que realiza notificaciones y diligencias.
-- **[reconvención](../../docs/glosarios/letra-r.md):** Demanda del demandado contra el demandante en el mismo juicio.
-- **[recusación](../../docs/glosarios/letra-r.md):** Petición para apartar a un juez por falta de imparcialidad.
-- **[réplica](../../docs/glosarios/letra-r.md):** Respuesta del demandante a la contestación.
-- **[representación](../../docs/glosarios/letra-r.md):** Actuar en nombre de otra persona de modo que los efectos recaigan en ella.
-- **[representación voluntaria](../../docs/glosarios/letra-r.md):** Es la que una persona entrega a otra para que actúe en su nombre, como con un poder.
-- **[representante legal](../../docs/glosarios/letra-r.md):** Es la persona autorizada por la ley para actuar a nombre de otra o de una organización.
-- **[rescisión de lo obrado al rebelde](../../docs/glosarios/letra-r.md):** Anular lo hecho contra quien no se enteró del juicio.
-- **[resolución firme o ejecutoriada](../../docs/glosarios/letra-r.md):** La que ya no admite recursos.
-- **[sala](../../docs/glosarios/letra-s.md):** Grupo de ministros de una Corte que resuelve un asunto.
-- **[sentencia definitiva](../../docs/glosarios/letra-s.md):** Fallo que pone fin a la cuestión principal del juicio.
-- **[sentencia firme o ejecutoriada](../../docs/glosarios/letra-s.md):** Fallo que ya no puede ser impugnado.
-- **[sentencia interlocutoria](../../docs/glosarios/letra-s.md):** Fallo que resuelve un incidente que afecta derechos procesales.
-- **[sesgo de anclaje](../../docs/glosarios/letra-s.md):** Quedarse pegado a la primera cifra o idea.
-- **[sucesión procesal](../../docs/glosarios/letra-s.md):** Que otro ocupe el lugar de una parte en el juicio.
-- **[superior común](../../docs/glosarios/letra-s.md):** El tribunal que está por encima de los dos en conflicto.
-- **[supletoriedad](../../docs/glosarios/letra-s.md):** Usar otra norma para llenar lo que falta.
-- **[tacha de testigos](../../docs/glosarios/letra-t.md):** Cuestionamiento de la credibilidad de un testigo.
-- **[término de emplazamiento](../../docs/glosarios/letra-t.md):** Plazo para contestar la demanda.
-- **[término probatorio](../../docs/glosarios/letra-t.md):** Plazo para rendir la prueba.
-- **[testigo](../../docs/glosarios/letra-t.md):** Persona que declara sobre lo que conoce de un hecho.
-- **[tipos de audiencia](../../docs/glosarios/letra-t.md):** Distintos encuentros orales ante el juez.
-- **[transacción](../../docs/glosarios/letra-t.md):** Es un acuerdo en que las partes ceden algo para evitar un juicio o terminarlo.
-- **[tribunal](../../docs/glosarios/letra-t.md):** Órgano que juzga.
-- **[única instancia](../../docs/glosarios/letra-u.md):** Fallo que no admite apelación.
+- **[apertura de la sucesión](../../docs/glosarios/letra-a.md):** Momento en que se abre el derecho a heredar.
+- **[asignación condicional](../../docs/glosarios/letra-a.md):** Herencia o legado sujeto a que ocurra un hecho futuro.
+- **[asignación forzosa](../../docs/glosarios/letra-a.md):** Parte que el testador está obligado a dejar a ciertas personas.
+- **[asignación modal](../../docs/glosarios/letra-a.md):** Herencia o legado que obliga a hacer algo con lo recibido.
+- **[asignación testamentaria](../../docs/glosarios/letra-a.md):** Lo que el testamento deja a alguien.
+- **[asignatario](../../docs/glosarios/letra-a.md):** Persona llamada a recibir algo en una sucesión.
+- **[asignatario o sucesor por causa de muerte](../../docs/glosarios/letra-a.md):** La persona a quien se deja algo al morir alguien.
+- **[asignatario universal](../../docs/glosarios/letra-a.md):** Quien hereda el total o una parte proporcional.
+- **[bajas generales de la herencia](../../docs/glosarios/letra-b.md):** Lo que se descuenta antes de repartir la herencia.
+- **[beneficio de inventario](../../docs/glosarios/letra-b.md):** Forma de heredar que limita la responsabilidad de las deudas al valor de lo recibido.
+- **[beneficio de separación](../../docs/glosarios/letra-b.md):** Es proteger a los acreedores de una herencia para que cobren antes que los acreedores del heredero.
+- **[bitácora de verificación](../../docs/glosarios/letra-b.md):** Registro de qué se comprobó, cuándo y con qué resultado.
+- **[capacidad para suceder](../../docs/glosarios/letra-c.md):** Aptitud para recibir por causa de muerte.
+- **[cargas testamentarias](../../docs/glosarios/letra-c.md):** Obligaciones que nacen del testamento.
+- **[causante](../../docs/glosarios/letra-c.md):** Persona fallecida cuyos bienes se heredan.
+- **[coasignatarios conjuntos](../../docs/glosarios/letra-c.md):** Personas llamadas juntas a una misma cosa o cuota.
+- **[comunero](../../docs/glosarios/letra-c.md):** Cada uno de los dueños de una cosa en común.
+- **[comunidad](../../docs/glosarios/letra-c.md):** Cuando varias personas son dueñas de una misma cosa a la vez.
+- **[comunidad hereditaria](../../docs/glosarios/letra-c.md):** Bienes de la herencia que pertenecen a todos los herederos mientras no se dividan.
+- **[comurientes](../../docs/glosarios/letra-c.md):** Son personas que mueren en el mismo accidente y no se sabe quién murió primero.
+- **[condonación](../../docs/glosarios/letra-c.md):** Perdonar una deuda.
+- **[conviviente civil](../../docs/glosarios/letra-c.md):** Persona que celebró un acuerdo de unión civil.
+- **[cónyuge](../../docs/glosarios/letra-c.md):** Cada una de las personas que están casadas entre sí.
+- **[cuarta de libre disposición](../../docs/glosarios/letra-c.md):** Porción de los bienes que el testador puede dejar a quien quiera.
+- **[cuarta de mejoras](../../docs/glosarios/letra-c.md):** Parte de la herencia para favorecer a ciertos herederos forzosos.
+- **[declaración de muerte presunta](../../docs/glosarios/letra-d.md):** Es la decisión del juez que da por muerta a una persona desaparecida que no da noticias por mucho tiempo.
+- **[delación de la herencia](../../docs/glosarios/letra-d.md):** Ofrecimiento legal de la herencia a quienes pueden recibirla.
+- **[delación de las asignaciones](../../docs/glosarios/letra-d.md):** Momento en que se ofrece la herencia o legado para aceptar o rechazar.
+- **[derecho de acrecimiento](../../docs/glosarios/letra-d.md):** Parte del que no hereda se suma a los demás.
+- **[derecho de representación](../../docs/glosarios/letra-d.md):** Los hijos ocupan el lugar de su padre fallecido para heredar.
+- **[derecho de transmisión](../../docs/glosarios/letra-d.md):** Pasar a los herederos el derecho de aceptar o rechazar que no se alcanzó a ejercer.
+- **[desheredamiento](../../docs/glosarios/letra-d.md):** Privar de la herencia a un hijo por una causa legal.
+- **[deuda hereditaria](../../docs/glosarios/letra-d.md):** Deuda que el difunto ya tenía.
+- **[deuda testamentaria](../../docs/glosarios/letra-d.md):** Obligación que nace del testamento, como entregar un legado.
+- **[disposición captatoria](../../docs/glosarios/letra-d.md):** Cláusula que busca que el beneficiado deje algo al testador a cambio.
+- **[donación](../../docs/glosarios/letra-d.md):** Es regalar un bien en vida sin recibir nada a cambio.
+- **[efecto declarativo de la partición](../../docs/glosarios/letra-e.md):** Se entiende que cada uno recibió su parte directamente del difunto.
+- **[exheredación o desheredamiento](../../docs/glosarios/letra-e.md):** Privar a un heredero forzoso de su parte por causas legales.
+- **[ficha de vigencia](../../docs/glosarios/letra-f.md):** Registro de qué norma y qué versión se revisó y cuándo.
+- **[fideicomiso](../../docs/glosarios/letra-f.md):** Es un bien que pasa a otra persona al ocurrir un hecho futuro e incierto.
+- **[Fisco](../../docs/glosarios/letra-f.md):** El Estado como dueño de bienes y sujeto de cuentas.
+- **[grado de parentesco](../../docs/glosarios/letra-g.md):** Medida de la cercanía familiar entre dos personas.
+- **[habilidad putativa del testigo](../../docs/glosarios/letra-h.md):** Testigo que parecía hábil pero no lo era.
+- **[hecho alegado](../../docs/glosarios/letra-h.md):** Dato que alguien afirma y aún no prueba.
+- **[hecho probado](../../docs/glosarios/letra-h.md):** Hecho que se da por acreditado.
+- **[heredero](../../docs/glosarios/letra-h.md):** Persona que recibe todo o parte de los bienes de un fallecido.
+- **[heredero beneficiario](../../docs/glosarios/letra-h.md):** El que aceptó con beneficio de inventario.
+- **[heredero de cuota](../../docs/glosarios/letra-h.md):** El llamado a una fracción de la herencia.
+- **[heredero del remanente](../../docs/glosarios/letra-h.md):** El que recibe lo que sobra.
+- **[heredero putativo](../../docs/glosarios/letra-h.md):** Quien parece heredero sin serlo.
+- **[herencia](../../docs/glosarios/letra-h.md):** Conjunto de bienes y deudas que deja una persona al morir.
+- **[herencia yacente](../../docs/glosarios/letra-h.md):** Herencia que aún no ha sido aceptada.
+- **[hermanos de doble conjunción](../../docs/glosarios/letra-h.md):** Los que comparten padre y madre.
+- **[hermanos de simple conjunción](../../docs/glosarios/letra-h.md):** Los que comparten solo el padre o solo la madre.
+- **[hijuela](../../docs/glosarios/letra-h.md):** Lote de bienes separado para un fin o un heredero.
+- **[hijuela de deudas](../../docs/glosarios/letra-h.md):** Bienes apartados para pagar las deudas.
+- **[impuesto a la herencia](../../docs/glosarios/letra-i.md):** Impuesto que se paga al recibir bienes de una persona fallecida.
+- **[imputación](../../docs/glosarios/letra-i.md):** Atribuir un daño a alguien con razones jurídicas.
+- **[incapacidad para suceder](../../docs/glosarios/letra-i.md):** Imposibilidad legal de heredar.
+- **[indignidad para suceder](../../docs/glosarios/letra-i.md):** Impedimento para heredar a quien cometió faltas graves contra el difunto.
+- **[injuria atroz](../../docs/glosarios/letra-i.md):** Ofensa especialmente grave que puede hacer perder los alimentos.
+- **[interposición de persona](../../docs/glosarios/letra-i.md):** Usar a otro para que el beneficio llegue a quien no puede recibirlo.
+- **[inventario solemne](../../docs/glosarios/letra-i.md):** Lista oficial de los bienes de la herencia.
+- **[legado](../../docs/glosarios/letra-l.md):** Un bien concreto que una persona deja en su testamento a alguien.
+- **[legado de especie](../../docs/glosarios/letra-l.md):** Dejar en testamento una cosa determinada.
+- **[legado de género](../../docs/glosarios/letra-l.md):** Dejar en testamento una cantidad o cosa indeterminada de cierta clase.
+- **[legatario](../../docs/glosarios/letra-l.md):** Persona a quien se deja un bien determinado en el testamento.
+- **[legítima](../../docs/glosarios/letra-l.md):** La parte de la herencia que la ley reserva a ciertos familiares.
+- **[legítima rigorosa y efectiva](../../docs/glosarios/letra-l.md):** Dos formas de calcular la parte reservada de la herencia.
+- **[legitimario](../../docs/glosarios/letra-l.md):** Heredero que la ley protege con una parte reservada.
+- **[lesión grave en la herencia](../../docs/glosarios/letra-l.md):** Perder más de la mitad de lo asignado por algo que no se conocía.
+- **[masa hereditaria](../../docs/glosarios/letra-m.md):** Conjunto de bienes del fallecido que se reparte.
+- **[masa partible](../../docs/glosarios/letra-m.md):** Los bienes en común que se van a dividir.
+- **[modo](../../docs/glosarios/letra-m.md):** Es una carga que se impone a quien recibe algo, como destinar una herencia a una obra.
+- **[muerte natural](../../docs/glosarios/letra-m.md):** Es el fallecimiento comprobado de una persona, con el que se acaba su existencia legal.
+- **[muerte presunta](../../docs/glosarios/letra-m.md):** Cuando alguien desaparece por mucho tiempo y un juez declara que se presume que murió.
+- **[obsolescencia de un contenido](../../docs/glosarios/letra-o.md):** Que un contenido quede desactualizado.
+- **[órdenes de sucesión](../../docs/glosarios/letra-o.md):** Orden de parientes llamados a heredar por ley.
+- **[pago de las deudas hereditarias](../../docs/glosarios/letra-p.md):** Quién y cómo se pagan las deudas del difunto.
+- **[parte de libre disposición](../../docs/glosarios/letra-p.md):** Porción de la herencia que se puede dejar a quien se quiera.
+- **[partición](../../docs/glosarios/letra-p.md):** Es dividir un bien común entre quienes son dueños.
+- **[partición de bienes](../../docs/glosarios/letra-p.md):** División de lo que pertenece a varios dueños.
+- **[partidor](../../docs/glosarios/letra-p.md):** Árbitro que divide los bienes de la herencia.
+- **[pasivo hereditario](../../docs/glosarios/letra-p.md):** Las deudas del difunto y demás cargas de la herencia.
+- **[patrimonio](../../docs/glosarios/letra-p.md):** Todo lo que una persona tiene: bienes, derechos y también sus deudas.
+- **[posesión efectiva](../../docs/glosarios/letra-p.md):** Trámite que reconoce legalmente a los herederos de alguien fallecido.
+- **[posesión efectiva de la herencia](../../docs/glosarios/letra-p.md):** Resolución que reconoce a los herederos como tales.
+- **[preterición](../../docs/glosarios/letra-p.md):** Olvidar en el testamento a un heredero forzoso.
+- **[publicación](../../docs/glosarios/letra-p.md):** El acto de dar a conocer una norma en el Diario Oficial.
+- **[purga de la hipoteca](../../docs/glosarios/letra-p.md):** La subasta judicial libera la propiedad de la hipoteca para el comprador.
+- **[reconciliación](../../docs/glosarios/letra-r.md):** Volver a tratarse bien tras un conflicto.
+- **[Registro Nacional de Posesiones Efectivas](../../docs/glosarios/letra-r.md):** Registro público de las posesiones efectivas.
+- **[representado](../../docs/glosarios/letra-r.md):** Aquel por quien otro actúa, y en quien recaen los efectos.
+- **[repudiación](../../docs/glosarios/letra-r.md):** Rechazar algo que otro hizo en favor de uno, como un reconocimiento o una herencia.
+- **[repudiación de la herencia](../../docs/glosarios/letra-r.md):** Decisión de no recibir la herencia.
+- **[requerimiento](../../docs/glosarios/letra-r.md):** Petición que pone en marcha un procedimiento o exige una actuación.
+- **[sobrescrito o cubierta del testamento cerrado](../../docs/glosarios/letra-s.md):** Sobre que guarda el testamento cerrado.
+- **[solemnidades del testamento](../../docs/glosarios/letra-s.md):** Formalidades que el testamento debe cumplir para ser válido.
+- **[sucesión intestada](../../docs/glosarios/letra-s.md):** Herencia que se reparte por ley porque no hay testamento.
+- **[sucesión por cabezas](../../docs/glosarios/letra-s.md):** Cada heredero por derecho propio cuenta como uno.
+- **[sucesión por causa de muerte](../../docs/glosarios/letra-s.md):** Traspaso de los bienes de una persona cuando fallece.
+- **[sucesión por estirpes](../../docs/glosarios/letra-s.md):** La rama que reemplaza a alguien se reparte su parte.
+- **[sustitución vulgar](../../docs/glosarios/letra-s.md):** Nombrar un reemplazante por si el primero falta.
+- **[tenencia de bienes del albacea](../../docs/glosarios/letra-t.md):** Poder del albacea para tener bienes de la sucesión.
+- **[testador](../../docs/glosarios/letra-t.md):** Persona que hace un testamento.
+- **[testamento](../../docs/glosarios/letra-t.md):** Documento donde una persona decide qué pasa con sus bienes después de su muerte.
+- **[testamento abierto](../../docs/glosarios/letra-t.md):** Testamento cuyo contenido conocen los testigos.
+- **[testamento cerrado](../../docs/glosarios/letra-t.md):** Testamento escrito y sellado que no se lee al otorgarlo.
+- **[testamento menos solemne o privilegiado](../../docs/glosarios/letra-t.md):** Testamento con menos requisitos, para casos especiales.
+- **[testamento solemne](../../docs/glosarios/letra-t.md):** Testamento hecho con las formalidades que exige la ley.
+- **[testigo instrumental](../../docs/glosarios/letra-t.md):** Testigo que presencia el acto como requisito de validez.
+- **[universalidad](../../docs/glosarios/letra-u.md):** Conjunto de bienes y deudas tratado como una sola cosa.
+- **[universalidad jurídica](../../docs/glosarios/letra-u.md):** Es un conjunto de bienes y deudas que la ley trata como una sola unidad, como una herencia.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 26-30. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 26-31, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 26-17. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 26-18, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Litigación](../../rutas/litigacion.md)
-- [Judicatura](../../rutas/judicatura.md)
-- [Civil](../../rutas/civil.md)
 - [Familia](../../rutas/familia.md)
-- [Abogado del Estado y defensa fiscal](../../rutas/abogado-del-estado.md)
-- [Juez de policía local](../../rutas/juez-policia-local.md)
-- [Liquidador, veedor y asesor concursal](../../rutas/liquidador-concursal.md)
+- [Notarial y registral](../../rutas/notarial.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

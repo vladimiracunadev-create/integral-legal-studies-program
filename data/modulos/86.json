@@ -1,95 +1,90 @@
 {
- "de_que_trata": "Este módulo explica cómo el Derecho trata la igualdad entre mujeres y hombres, la no discriminación y la violencia de género. Parte por los conceptos de igualdad formal y sustantiva, las categorías sospechosas y la discriminación indirecta, y por la distinción entre sexo y género y cómo el Derecho construye la diferencia. Sigue con la perspectiva de género en el razonamiento judicial y con los estereotipos y sesgos que pueden afectar las decisiones.\n\nSe estudian los dos grandes tratados: la convención sobre eliminación de la discriminación contra la mujer y la Convención de Belém do Pará, con su idea de debida diligencia reforzada. Luego se recorre la violencia de género: sus tipos y ámbitos, la violencia en la pareja y las medidas de protección, el femicidio, el tratamiento penal de la violencia sexual y el acoso sexual y laboral. Aparecen los derechos sexuales y reproductivos y la diversidad sexual, la identidad de género y el reconocimiento legal.\n\nEl módulo cierra con la institucionalidad de género y las políticas públicas de igualdad. Se enseña con lenguaje preciso y respetuoso, con casos FICTICIOS, sin datos personales, y con la regla de verificar todo dato legal en la fuente oficial al desarrollar cada clase.",
- "por_que_aqui": "Este módulo sigue a los de derecho electoral y de pueblos indígenas, y comparte con ellos la preocupación por la igualdad y la participación. Retoma los tratados de derechos humanos universal e interamericano, que ya dieron los estándares sobre discriminación de la mujer y violencia, y los aplica a Chile.\n\nDa por sabidos los derechos fundamentales, el principio de igualdad y las nociones de responsabilidad penal y civil. No exige formación en estudios de género.\n\nHabilita los módulos de previsión social, donde reaparecen las brechas de género en pensiones, y de sociología jurídica, que analiza la eficacia social de las normas. También conecta con ética y con persuasión, por el cuidado en el trato con víctimas y el lenguaje claro.",
- "antes_de_empezar": "Conviene llegar con apertura y con un manejo cuidadoso del lenguaje. Algunos temas, como la violencia sexual o el femicidio, son duros; se tratan con rigor técnico y respeto, sin detalles gráficos ni casos reales.\n\nHábitos propios: distinguir siempre el hecho de la categoría jurídica; no atribuir a una persona una intención sin prueba; y usar el lenguaje que respeta la dignidad de las víctimas y de las personas con identidades diversas. Los ejemplos son FICTICIOS.\n\nLas reglas sobre medidas de protección, tipos penales y reconocimiento legal se verifican en la fuente oficial al desarrollar la clase. No se mencionan números de normas.",
+ "de_que_trata": "Este módulo estudia cómo el Derecho reconoce y protege a los pueblos indígenas. Parte por el reconocimiento legal de los pueblos originarios y, si corresponde, su reconocimiento constitucional (el estado vigente se verifica en la fuente oficial al desarrollar la clase), el convenio de la Organización Internacional del Trabajo sobre pueblos indígenas, la declaración de las Naciones Unidas y la jurisprudencia interamericana, que dan el marco de derechos.\n\nLuego baja a la institucionalidad en Chile, con la Corporación Nacional de Desarrollo Indígena, las tierras indígenas, las comunidades y su protección registral, y las aguas y territorios. Se detiene en un derecho central: la consulta previa, libre e informada, con su contenido y procedimiento. Se estudian el derecho propio y la costumbre indígena como fuente, el pluralismo jurídico y la jurisdicción indígena en perspectiva comparada, la interculturalidad en la justicia penal y de familia y los peritajes culturales e informes antropológicos.\n\nUna clase final trata el régimen jurídico especial de Rapa Nui y los derechos del pueblo rapanui. El objetivo es entender que no se trata solo de un grupo con derechos individuales, sino de pueblos con derechos colectivos sobre su cultura, su territorio y su forma de decidir. Se evita el lenguaje condescendiente y se cita siempre fuente oficial.",
+ "por_que_aqui": "Este módulo viene después del de derecho electoral, del que retoma la participación política, y entronca con los módulos de derechos humanos del sistema universal y del interamericano, que dieron los estándares sobre pueblos indígenas. Es un caso en que los tratados internacionales cambian la práctica interna.\n\nDa por sabidos los principios constitucionales, la propiedad, la organización del Estado y las nociones de debido proceso. No exige conocimientos de antropología.\n\nHabilita el estudio de módulos vecinos como el de pesca y recursos del mar, por los espacios costeros marinos de pueblos originarios, el de género y no discriminación, y el de sociología jurídica. Se coloca aquí para que las ideas de interculturalidad y de derechos colectivos se vean con herramientas ya adquiridas.",
+ "antes_de_empezar": "Conviene tener una idea de qué son los derechos colectivos frente a los individuales, y del funcionamiento de un registro de propiedad. No se necesita conocer culturas particulares; el módulo trabaja con ejemplos FICTICIOS y remite a las fuentes oficiales.\n\nHábitos propios: no generalizar sobre «los indígenas» como si fueran uno; cada pueblo tiene historia, lengua e instituciones propias. Usa las denominaciones oficiales y respeta las formas en que cada pueblo se nombra.\n\nTodo dato sobre reconocimiento, tierras, aguas o consulta se verifica en la fuente oficial al desarrollar la clase. No se cita norma por número ni se afirman hechos que no se puedan comprobar.",
  "conceptos_clave": [
   {
-   "titulo": "Igualdad sustantiva",
-   "texto": "No basta tratar a todos igual; a veces hay que tratar de modo distinto para corregir desventajas. Es como dar una rampa a quien no puede subir escaleras."
+   "titulo": "Derechos colectivos",
+   "texto": "Son derechos que pertenecen al pueblo como grupo, por ejemplo sobre su cultura o su territorio. No se reducen a la suma de derechos individuales."
   },
   {
-   "titulo": "Categoría sospechosa",
-   "texto": "Es un criterio como el sexo o el origen que, si se usa para distinguir, exige una justificación muy fuerte. Ejemplo FICTICIO: una oferta de trabajo que pide un sexo sin motivo objetivo."
+   "titulo": "Consulta previa, libre e informada",
+   "texto": "Es el deber del Estado de consultar a los pueblos antes de adoptar medidas que los afecten directamente. Ejemplo FICTICIO: antes de un proyecto en un territorio, se abre un proceso de diálogo de buena fe."
   },
   {
-   "titulo": "Discriminación indirecta",
-   "texto": "Ocurre cuando una regla neutral perjudica a un grupo sin razón. Se detecta por sus efectos."
+   "titulo": "Pluralismo jurídico",
+   "texto": "Es la coexistencia de más de un orden normativo en un territorio, por ejemplo el derecho estatal y el derecho propio de un pueblo."
   },
   {
-   "titulo": "Debida diligencia reforzada",
-   "texto": "El Estado debe prevenir, investigar y sancionar la violencia contra la mujer con especial cuidado."
+   "titulo": "Peritaje cultural",
+   "texto": "Es un informe que explica al tribunal prácticas y significados de una cultura para entender una conducta o un conflicto."
   },
   {
-   "titulo": "Perspectiva de género",
-   "texto": "Es el método de analizar un caso preguntándose si hay estereotipos o desigualdades que afectan a las personas involucradas."
+   "titulo": "Régimen especial de Rapa Nui",
+   "texto": "Es un estatuto propio para el territorio y el pueblo rapanui, con reglas particulares sobre tierras, migración y gobierno."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Confundir igualdad con trato idéntico.",
-   "correccion": "La igualdad sustantiva puede exigir medidas distintas."
+   "error": "Tratar a los pueblos indígenas como un solo grupo homogéneo.",
+   "correccion": "Cada pueblo tiene instituciones y derechos propios."
   },
   {
-   "error": "Creer que la violencia de género es solo física.",
-   "correccion": "Hay violencia psicológica, económica, sexual y simbólica, en distintos ámbitos."
+   "error": "Creer que la consulta es solo informar.",
+   "correccion": "Debe ser de buena fe, con la finalidad de llegar a acuerdo o consentimiento, según el caso."
   },
   {
-   "error": "Pensar que la perspectiva de género favorece a una parte.",
-   "correccion": "Es un método de análisis que busca decidir sin estereotipos."
+   "error": "Pensar que la costumbre indígena siempre prevalece sobre la ley estatal.",
+   "correccion": "Se estudia en qué casos se reconoce y con qué límites."
   },
   {
-   "error": "Mezclar acoso sexual con acoso laboral.",
-   "correccion": "Tienen elementos y consecuencias propios, aunque a veces se superponen."
+   "error": "Confundir la protección registral con la propiedad común.",
+   "correccion": "Hay reglas especiales de inscripción y de uso de tierras indígenas."
   },
   {
-   "error": "Ignorar las medidas de protección en la violencia de pareja.",
-   "correccion": "Son herramientas urgentes con requisitos y procedimiento propios."
+   "error": "Aplicar normas de derecho penal sin considerar la interculturalidad.",
+   "correccion": "Se evalúan aspectos culturales y peritajes."
   },
   {
-   "error": "Usar lenguaje inexacto sobre identidad de género.",
-   "correccion": "Se usan los términos jurídicos y respetuosos que la norma y la doctrina emplean."
+   "error": "Citar jurisprudencia interamericana sin comprobar el caso.",
+   "correccion": "Se identifica el caso en la fuente oficial de la Corte."
   }
  ],
  "al_terminar": [
-  "distinguirás igualdad formal y sustantiva y reconocerás discriminaciones directas e indirectas",
-  "aplicarás la perspectiva de género a un caso FICTICIO",
-  "explicarás los tratados sobre discriminación y violencia contra la mujer",
-  "identificarás los tipos de violencia de género y los ámbitos en que ocurren",
-  "describirás las medidas de protección y el tratamiento penal de ciertas conductas",
-  "explicarás el marco sobre acoso, derechos reproductivos y diversidad sexual",
-  "reconocerás la institucionalidad y las políticas de igualdad"
+  "explicarás cómo se reconocen los pueblos originarios en el Derecho chileno y verificarás su estado vigente en la fuente oficial",
+  "aplicarás los estándares del convenio de la Organización Internacional del Trabajo y de la declaración de la ONU",
+  "distinguirás tierras, aguas y territorios en el régimen indígena",
+  "describirás el procedimiento de consulta previa y sus requisitos",
+  "reconocerás el valor del derecho propio y de los peritajes culturales",
+  "entenderás el régimen especial de Rapa Nui",
+  "argumentarás con respeto y con fuentes verificadas"
  ],
- "como_estudiar": "Estudia en tres tramos: conceptos y sesgos, tratados y estándares, y violencia con sus respuestas jurídicas. En cada tramo, resuelve un caso FICTICIO preguntándote: ¿qué estereotipo puede aparecer, qué norma aplica y qué fuente verifico?\n\nEn el laboratorio adversarial revisa una argumentación de IA sobre discriminación y busca generalizaciones y errores. La evaluación aplicada pide analizar un caso de violencia en la pareja con medidas de protección. Al cierre, anota las normas que debes verificar por vigencia, sobre todo las que se reforman con frecuencia.",
+ "como_estudiar": "Empieza por el marco nacional e internacional, sigue con tierras y aguas, y luego con consulta, derecho propio y justicia intercultural. Arma un mapa conceptual que relacione derechos colectivos, instituciones y procedimientos.\n\nEn un caso FICTICIO de conflicto por tierras, escribe una lista de preguntas para saber qué normas y qué fuentes consultar. En el laboratorio adversarial revisa una respuesta de IA sobre la consulta previa y contrástala con la fuente. La evaluación aplicada pide diseñar un esquema de consulta respetuoso. Al cierre, anota qué normas debes verificar por vigencia.",
  "fuentes": [
   {
-   "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Texto vigente de normas sobre igualdad y violencia",
-   "url": "https://www.bcn.cl"
+   "nombre": "Corporación Nacional de Desarrollo Indígena",
+   "descripcion": "Institucionalidad, tierras y aguas indígenas",
+   "url": "https://www.conadi.gob.cl"
+  },
+  {
+   "nombre": "Corte Interamericana de Derechos Humanos",
+   "descripcion": "Jurisprudencia sobre pueblos indígenas",
+   "url": "https://www.corteidh.or.cr"
+  },
+  {
+   "nombre": "Organización Internacional del Trabajo",
+   "descripcion": "Normas internacionales sobre pueblos indígenas",
+   "url": "https://normlex.ilo.org"
   },
   {
    "nombre": "Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos",
-   "descripcion": "Convención sobre discriminación de la mujer y comité",
+   "descripcion": "Declaración de la ONU y mecanismos",
    "url": "https://www.ohchr.org"
   },
   {
-   "nombre": "Organización de los Estados Americanos",
-   "descripcion": "Convención de Belém do Pará y su seguimiento",
-   "url": "https://www.oas.org"
-  },
-  {
-   "nombre": "Ministerio Público",
-   "descripcion": "Atención a víctimas y persecución penal",
-   "url": "https://www.fiscaliadechile.cl"
-  },
-  {
-   "nombre": "Instituto Nacional de Derechos Humanos",
-   "descripcion": "Informes sobre derechos de las mujeres",
-   "url": "https://www.indh.cl"
-  },
-  {
-   "nombre": "Ministerio de la Mujer y la Equidad de Género",
-   "descripcion": "Institucionalidad en materia de género y equidad.",
-   "url": "https://www.minmujeryeg.gob.cl"
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Textos vigentes de normas sobre pueblos indígenas",
+   "url": "https://www.bcn.cl"
   }
  ]
 }

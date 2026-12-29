@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 22 · Derechos reales, posesión y propiedad
+# Módulo 22 · Responsabilidad civil contractual y extracontractual
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,150 +16,135 @@
 
 ![Módulo 22](../../assets/modulos/modulo-22.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 20 clases (17 de contenido y 3 de cierre) · Clases 22-01–22-20 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 15 clases (12 de contenido y 3 de cierre) · Clases 22-01–22-15 · Jurisdicción principal: Chile
 
 [← Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 23 →](modulo-23.md)
 
 ## 🎯 Objetivo
 
-Estudiar los derechos reales, la posesión y los modos de adquirir el dominio.
+Distinguir y aplicar los estatutos de responsabilidad civil y sus reglas de indemnización.
 
 ## 📖 De qué trata
 
-Responde quién es dueño de qué y cómo se protege ese vínculo con las cosas. Recorre la posesión, la propiedad y los derechos reales, y las acciones para defenderlos. Los ejemplos son FICTICIOS y la regulación vigente se verifica en la fuente oficial.
+Aborda cuándo el Derecho obliga a reparar un daño. Enseña a verificar, paso a paso, si concurren los elementos de la responsabilidad y qué defensas existen. Se estudia con casos FICTICIOS y con la fuente oficial como referencia.
 
-Este módulo estudia la relación más directa entre una persona y una cosa. Parte con la distinción entre derechos reales y personales: unos recaen sobre una cosa y se pueden hacer valer frente a todos, los otros se dirigen contra una persona determinada. Sigue con la posesión: qué es poseer, la diferencia entre posesión regular e irregular y las acciones posesorias que la protegen.
+Este módulo estudia cuándo una persona debe reparar el daño que causó. Parte con los fundamentos de la responsabilidad civil y distingue dos grandes vías: la contractual, que nace del incumplimiento de un contrato, y la extracontractual, que nace de un daño causado fuera de cualquier contrato, por ejemplo en un accidente.
 
-Luego se estudia el derecho de propiedad y sus atributos (usar, gozar y disponer), y las formas de adquirirla: ocupación, accesión, tradición, sucesión y prescripción adquisitiva. Se revisan la copropiedad o comunidad (cuya naturaleza se discute: no todos la consideran un derecho real distinto de la propiedad) y los derechos reales sobre cosa ajena, como las servidumbres, el usufructo y la propiedad fiduciaria.
+Para cada vía se estudian los elementos que deben concurrir: la conducta (incumplimiento, culpa o dolo), el daño y la relación de causalidad que une ambos. Se revisan las distintas clases de daño (patrimonial y moral), la forma de probarlos y cómo se calcula la indemnización, y se analizan supuestos especiales como la responsabilidad por el hecho de las cosas, de los animales y por el hecho ajeno.
 
-El módulo ayuda a responder preguntas muy concretas: ¿quién es dueño?, ¿qué derechos tiene quien arrienda, usa o simplemente ocupa?, ¿qué ocurre si dos personas comparten una cosa? Es útil para quien compra, vende, hereda o tiene conflictos sobre inmuebles.
+El módulo termina con las causales de exoneración y eximentes: fuerza mayor, hecho de un tercero, culpa de la víctima y otras. Le sirve a quien debe responder por un daño, a quien lo sufrió y a quien quiere analizar el caso de cualquiera de ellos, y conecta con casi todas las ramas, pues el deber de reparar aparece en todos lados.
 
 ![Recorrido de las clases del módulo 22](../../assets/modulos/modulo-22-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Se apoya en Personas y bienes: las categorías de bienes allí vistas se usan aquí a cada paso. Requiere además nociones de Acto jurídico (la tradición es un acto) y de Obligaciones.
+Requiere Acto jurídico, Obligaciones y Contratos civiles. La responsabilidad contractual presupone un contrato y su incumplimiento, y la indemnización de perjuicios ya se introdujo en Obligaciones. Aquí se profundiza y se separa la vía extracontractual.
 
-Habilita Sucesiones y patrimonio, porque la herencia transmite derechos reales; el Derecho inmobiliario y notarial y registral, donde las inscripciones tienen un papel central; y los módulos de garantías y de procesos de ejecución. Por eso se ubica entre las materias civiles sustantivas, después de la teoría general y antes de Derecho de familia y Sucesiones.
+Prepara Derecho de seguros, responsabilidad médica, de consumo, ambiental y laboral, donde el deber de reparar se especializa. También es la base para el módulo procesal civil, porque la acción indemnizatoria es una de las más comunes. Por eso va al final del tramo de teoría civil.
 
 ## 🧰 Antes de empezar
 
-No necesitas ser dueño de un inmueble. Piensa en situaciones sencillas: una casa heredada entre hermanos, un vecino que usa un camino, alguien que lleva años en un terreno. Cada una ilustra un tema del módulo.
+No se necesita conocer fallos. Se parte de ejemplos sencillos: un choque entre autos, una tubería rota que mojó el departamento vecino, un servicio mal prestado. Para cada ejemplo ficticio, pregunta quién causó el daño, qué daño hubo y cómo se conectan.
 
-Cuida el uso de las palabras: propietario, poseedor y mero tenedor no son lo mismo. Las normas y los requisitos exactos (por ejemplo, plazos de prescripción) se verifican en la fuente oficial al desarrollar cada clase. Los ejemplos son FICTICIOS.
+Ten claro que no todo daño da derecho a indemnización: es necesario probar los elementos. Las normas, los plazos de prescripción y los criterios de cálculo se verifican en la fuente oficial al desarrollar cada clase, y los casos son siempre FICTICIOS.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-22-01"></a>
-- **22-01 · [Derechos reales y derechos personales 📄](../clases/22/22-01.md)** — Distingue el poder directo sobre una cosa del derecho a exigir algo a otra persona. Sirve para clasificar derechos y entender sus efectos.  
-  <sub>[← 21-15](modulo-21.md#clase-21-15) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-02 →](#clase-22-02)</sub>
+- **22-01 · [Fundamentos de la responsabilidad civil 📄](../clases/22/22-01.md)** — Explica por qué el Derecho exige reparar ciertos daños y cuáles son sus funciones. Sirve para entender las dos grandes vías de responsabilidad.  
+  <sub>[← 21-30](modulo-21.md#clase-21-30) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-02 →](#clase-22-02)</sub>
 <a id="clase-22-02"></a>
-- **22-02 · [La posesión: concepto, elementos y clases 📄](../clases/22/22-02.md)** — Explica qué es poseer, qué se necesita y qué tipos de posesión existen. Se ilustra con ejemplos FICTICIOS de poseedores.  
+- **22-02 · [Responsabilidad contractual: requisitos 📄](../clases/22/22-02.md)** — Presenta los requisitos para responder por incumplir un contrato. Se contrasta con la responsabilidad fuera de él.  
   <sub>[← 22-01](#clase-22-01) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-03 →](#clase-22-03)</sub>
 <a id="clase-22-03"></a>
-- **22-03 · [Posesión regular e irregular 📄](../clases/22/22-03.md)** — Distingue la posesión que nace de un título adecuado de la que no. Sirve para entender sus consecuencias en la prescripción.  
+- **22-03 · [Incumplimiento, culpa y dolo contractual 📄](../clases/22/22-03.md)** — Explica cuándo el incumplimiento es imputable al deudor y qué grados de cuidado se exigen.  
   <sub>[← 22-02](#clase-22-02) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-04 →](#clase-22-04)</sub>
 <a id="clase-22-04"></a>
-- **22-04 · [La inscripción conservatoria y la posesión inscrita 📄](../clases/22/22-04.md)** — Explica el papel del registro de propiedad en la posesión de inmuebles. Los detalles se verifican en la fuente oficial.  
+- **22-04 · [Responsabilidad extracontractual: delito y cuasidelito civil 📄](../clases/22/22-04.md)** — Presenta la responsabilidad por daños sin relación contractual, cuando hay intención o descuido. Sirve para analizar accidentes y daños entre desconocidos.  
   <sub>[← 22-03](#clase-22-03) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-05 →](#clase-22-05)</sub>
 <a id="clase-22-05"></a>
-- **22-05 · [Acciones posesorias 📄](../clases/22/22-05.md)** — Presenta las acciones para proteger o recuperar la posesión, quién puede ejercerlas y contra qué actos; los plazos se verifican en la fuente oficial al desarrollar la clase.  
+- **22-05 · [Elementos: hecho, culpa o dolo, daño y causalidad 📄](../clases/22/22-05.md)** — Explica cada elemento y cómo se prueba. Se aplica a un caso FICTICIO paso a paso.  
   <sub>[← 22-04](#clase-22-04) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-06 →](#clase-22-06)</sub>
 <a id="clase-22-06"></a>
-- **22-06 · [Precario, denuncia de obra nueva y obra ruinosa 📄](../clases/22/22-06.md)** — Explica estas figuras que protegen frente a ocupaciones, obras vecinas y construcciones en riesgo. Se ven ejemplos FICTICIOS entre vecinos.  
+- **22-06 · [El daño: patrimonial y moral 📄](../clases/22/22-06.md)** — Distingue el daño económico del que afecta bienes personales y cómo se acredita cada uno. Se estudia la reparación con criterios verificables.  
   <sub>[← 22-05](#clase-22-05) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-07 →](#clase-22-07)</sub>
 <a id="clase-22-07"></a>
-- **22-07 · [El derecho de propiedad y sus atributos 📄](../clases/22/22-07.md)** — Explica qué facultades da el dominio y qué límites tiene. Sirve para entender qué puede hacer y qué no un dueño.  
+- **22-07 · [Relación de causalidad 📄](../clases/22/22-07.md)** — Explica cómo se vincula el hecho con el daño y qué pasa con las causas múltiples. Sirve para decidir qué daños se atribuyen a quién.  
   <sub>[← 22-06](#clase-22-06) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-08 →](#clase-22-08)</sub>
 <a id="clase-22-08"></a>
-- **22-08 · [Modos de adquirir el dominio 📄](../clases/22/22-08.md)** — Presenta las formas en que se adquiere el dominio y cómo se clasifican. Sirve para ver cuál aplica en cada caso.  
+- **22-08 · [Responsabilidad por el hecho ajeno 📄](../clases/22/22-08.md)** — Presenta cuándo se responde por quienes están bajo cuidado o dependencia. Se estudian ejemplos FICTICIOS de padres, empleadores y establecimientos.  
   <sub>[← 22-07](#clase-22-07) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-09 →](#clase-22-09)</sub>
 <a id="clase-22-09"></a>
-- **22-09 · [Ocupación y accesión 📄](../clases/22/22-09.md)** — Explica cómo se adquieren cosas sin dueño y cómo una cosa se une a otra principal.  
+- **22-09 · [Responsabilidad por el hecho de las cosas y de los animales 📄](../clases/22/22-09.md)** — Explica quién responde cuando una cosa o un animal causan daños y por qué. Se ven ejemplos FICTICIOS de caídas y mascotas.  
   <sub>[← 22-08](#clase-22-08) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-10 →](#clase-22-10)</sub>
 <a id="clase-22-10"></a>
-- **22-10 · [Tradición 📄](../clases/22/22-10.md)** — Explica cómo se transfiere el dominio tras un contrato. Sirve para distinguir el contrato de la transferencia.  
+- **22-10 · [Responsabilidad por daños en materia de consumo y productos 📄](../clases/22/22-10.md)** — Presenta cuándo los fabricantes y proveedores responden por daños y el papel del régimen de consumo.  
   <sub>[← 22-09](#clase-22-09) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-11 →](#clase-22-11)</sub>
 <a id="clase-22-11"></a>
-- **22-11 · [Prescripción adquisitiva 📄](../clases/22/22-11.md)** — Explica cómo se adquiere el dominio por poseer una cosa durante un tiempo y qué requisitos se exigen; los plazos se verifican en la fuente oficial al desarrollar la clase.  
+- **22-11 · [Causales de exoneración y eximentes 📄](../clases/22/22-11.md)** — Explica qué circunstancias liberan o reducen la responsabilidad y cómo se alegan. Sirve para preparar defensas.  
   <sub>[← 22-10](#clase-22-10) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-12 →](#clase-22-12)</sub>
 <a id="clase-22-12"></a>
-- **22-12 · [Acción reivindicatoria y prestaciones mutuas 📄](../clases/22/22-12.md)** — Explica cómo el dueño recupera lo que posee otro y qué debe devolverse. Sirve para entender frutos, mejoras y gastos.  
+- **22-12 · [Acción indemnizatoria, prescripción y avaluación del daño 📄](../clases/22/22-12.md)** — Enseña cómo se reclama, en qué plazo prescribe y cómo se cuantifica el daño.  
   <sub>[← 22-11](#clase-22-11) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-13 →](#clase-22-13)</sub>
 <a id="clase-22-13"></a>
-- **22-13 · [Copropiedad o comunidad 📄](../clases/22/22-13.md)** — Presenta cómo se usan y administran bienes entre varios dueños. Se explica cómo se sale de la comunidad.  
+- **22-13 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/22/22-13.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 22-12](#clase-22-12) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-14 →](#clase-22-14)</sub>
 <a id="clase-22-14"></a>
-- **22-14 · [Usufructo, uso y habitación 📄](../clases/22/22-14.md)** — Presenta estos derechos de goce sobre cosa ajena, sus requisitos y su duración.  
+- **22-14 · [Evaluación aplicada 📄](../clases/22/22-14.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 22-13](#clase-22-13) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-15 →](#clase-22-15)</sub>
 <a id="clase-22-15"></a>
-- **22-15 · [Servidumbres y propiedad fiduciaria 📄](../clases/22/22-15.md)** — Explica las servidumbres, cargas que benefician a un predio sobre otro, y cómo se constituyen y se extinguen. Nombra la propiedad fiduciaria, cuyo funcionamiento se desarrolla en la clase de fideicomiso.  
-  <sub>[← 22-14](#clase-22-14) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-16 →](#clase-22-16)</sub>
-<a id="clase-22-16"></a>
-- **22-16 · [Derechos reales de garantía: prenda e hipoteca 📄](../clases/22/22-16.md)** — Estudia la prenda y la hipoteca como derechos reales: la preferencia y la persecución del bien que otorgan al acreedor y cómo se hacen valer frente a terceros. Su celebración como contrato está en el módulo de contratos civiles.  
-  <sub>[← 22-15](#clase-22-15) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-17 →](#clase-22-17)</sub>
-<a id="clase-22-17"></a>
-- **22-17 · [Fideicomiso y propiedad fiduciaria 📄](../clases/22/22-17.md)** — Explica el fideicomiso: un bien pasa a un propietario fiduciario con la condición de entregarse a otra persona si se cumple un hecho futuro, y qué facultades tiene cada uno mientras tanto.  
-  <sub>[← 22-16](#clase-22-16) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-18 →](#clase-22-18)</sub>
-<a id="clase-22-18"></a>
-- **22-18 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/22/22-18.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 22-17](#clase-22-17) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-19 →](#clase-22-19)</sub>
-<a id="clase-22-19"></a>
-- **22-19 · [Evaluación aplicada 📄](../clases/22/22-19.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 22-18](#clase-22-18) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-20 →](#clase-22-20)</sub>
-<a id="clase-22-20"></a>
-- **22-20 · [Integración y control de vigencia 📄](../clases/22/22-20.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 22-19](#clase-22-19) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [23-01 →](modulo-23.md#clase-23-01)</sub>
+- **22-15 · [Integración y control de vigencia 📄](../clases/22/22-15.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 22-14](#clase-22-14) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [23-01 →](modulo-23.md#clase-23-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Derecho real y derecho personal
+### Responsabilidad contractual y extracontractual
 
-El real se tiene sobre una cosa, como una propiedad; el personal se exige a una persona, como una deuda. El primero se puede oponer a todos; el segundo, solo al deudor.
+La contractual nace de un contrato incumplido; la extracontractual, de un daño causado sin contrato previo. Los requisitos y plazos pueden diferir.
 
-### Posesión
+### Culpa y dolo
 
-Es tener una cosa con ánimo de señor y dueño. Puede ser regular o irregular según cómo se adquirió, y tiene protección propia mediante acciones posesorias.
+La culpa es descuido o falta de diligencia; el dolo es la intención de dañar. Cambian la extensión de la indemnización y la forma de analizar el caso.
 
-### Tradición
+### Daño
 
-Es el modo de transferir el dominio tras un título, como una compraventa. En inmuebles se hace mediante inscripción en el registro.
+Es el menoscabo sufrido en el patrimonio o en la persona. Puede ser material o moral y debe probarse. Sin daño no hay indemnización.
 
-### Prescripción adquisitiva
+### Relación de causalidad
 
-Permite adquirir una cosa por poseerla durante cierto tiempo con ciertos requisitos. Es la forma en que la posesión prolongada se transforma en propiedad.
+Es el vínculo entre la conducta y el daño. No basta con que haya ocurrido algo malo después de un hecho: el hecho debe ser causa del daño.
 
-### Comunidad y servidumbre
+### Eximentes
 
-La comunidad es la propiedad compartida entre varios; la servidumbre es una carga sobre un predio a favor de otro. Piensa en un camino FICTICIO que cruza el terreno de un vecino.
+Son circunstancias que liberan de responsabilidad, como la fuerza mayor o el hecho de un tercero. Es como un paraguas FICTICIO: no impide que llueva, pero evita mojarse en ciertos casos.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Confundir posesión con tenencia | El mero tenedor reconoce dominio ajeno; el poseedor se comporta como dueño. |
-| Creer que la posesión siempre produce propiedad | Se exige tiempo y otros requisitos. |
-| Pensar que la compraventa transfiere el dominio por sí sola | Además se necesita tradición. |
-| Olvidar la inscripción en inmuebles | En ellos el registro tiene un papel central. |
-| Ignorar los derechos de los demás comuneros | En una comunidad hay reglas para el uso y la partición. |
-| Afirmar plazos sin fuente | Se verifican en la fuente oficial vigente. |
+| Creer que todo daño se indemniza | Se exige probar conducta, daño y causalidad. |
+| Mezclar la vía contractual y la extracontractual | Tienen requisitos distintos; si se puede elegir entre ellas o acumularlas es un punto que la doctrina discute y se verifica en la fuente oficial. |
+| Pensar que el daño moral no necesita prueba | Debe fundamentarse, aunque su prueba tiene particularidades. |
+| Ignorar la causa | Si la causa del daño es otra, la responsabilidad se descarta o se reduce. |
+| Olvidar la culpa de la víctima | Puede reducir la indemnización. |
+| Citar plazos sin verificar | Los plazos de prescripción se verifican en fuente oficial. |
 
 ## ✅ Al terminar podrás
 
-- Distinguirás derechos reales de derechos personales.
-- Diferenciarás posesión regular, irregular y mera tenencia.
-- Identificarás las acciones posesorias y cuándo se usan.
-- Explicarás los modos de adquirir el dominio.
-- Describirás la prescripción adquisitiva y sus requisitos.
-- Resolverás un caso de comunidad o servidumbre.
+- Distinguirás responsabilidad contractual y extracontractual.
+- Analizarás los elementos de la responsabilidad en un caso ficticio.
+- Explicarás qué son culpa, dolo y causalidad.
+- Identificarás clases de daño y su prueba.
+- Reconocerás supuestos especiales: cosas, animales y hecho ajeno.
+- Aplicarás eximentes y causales de exoneración.
 
 ## 📚 Cómo estudiar el módulo
 
-Empieza con un mapa de relaciones entre personas y cosas: dueño, poseedor, usufructuario, comunero, arrendatario, mero tenedor. Dibuja flechas para mostrar qué derecho tiene cada uno y qué puede oponer.
+Estudia con un mismo caso FICTICIO que evoluciona: una persona inventada deja un objeto mal asegurado y alguien resulta dañado. Cada clase agrega una dimensión: ¿hay contrato? ¿hay culpa? ¿hay daño? ¿hay causa? ¿hay eximentes?
 
-Luego resuelve casos FICTICIOS: la herencia de una casa entre dos hermanos, un camino que cruza un terreno, un ocupante que cuida un predio por veinte años. Para cada uno determina el derecho real en juego. Usa el laboratorio para ejercicios guiados y la evaluación de cierre para comprobar que distingues las figuras. Consulta las normas en la fuente oficial.
+Arma una plantilla de análisis con cinco preguntas (conducta, daño, causalidad, eximentes, prescripción) y úsala en cada ejercicio. Practica con el laboratorio y comprueba con la evaluación de cierre que distingues ambos regímenes. Verifica normas y plazos en fuente oficial, con fecha de consulta.
 
 ## 🏛️ Fuentes del módulo
 
@@ -167,10 +152,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Civil y reglas sobre propiedad con texto actualizado. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales civiles, acciones posesorias y reales, y fiscalización judicial de los conservadores. |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas del sector justicia; lo relativo a los conservadores de bienes raíces se verifica en la fuente oficial. |
-| [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación oficial de normas. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Civil y leyes especiales sobre reparación de daños. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales civiles y sentencias sobre responsabilidad. |
+| [Consejo de Defensa del Estado](https://www.cde.cl) | Defensa del Estado en demandas por daños. |
+| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Reparación de daños en relaciones de consumo. |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas del sector justicia; las reglas de responsabilidad se consultan en Ley Chile. |
 
 ## 🔗 Dónde encaja
 
@@ -178,7 +164,9 @@ Este módulo pertenece al [bloque C](../bloques/C/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 17 · Personas y bienes](modulo-17.md)
+- [Módulo 19 · Acto jurídico](modulo-19.md)
+- [Módulo 20 · Obligaciones](modulo-20.md)
+- [Módulo 21 · Contratos civiles](modulo-21.md)
 
 ## 📚 Clases
 
@@ -186,146 +174,130 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 22-01 | [Derechos reales y derechos personales](../clases/22/22-01.md) | contenido | borrador |
-| 22-02 | [La posesión: concepto, elementos y clases](../clases/22/22-02.md) | contenido | borrador |
-| 22-03 | [Posesión regular e irregular](../clases/22/22-03.md) | contenido | borrador |
-| 22-04 | [La inscripción conservatoria y la posesión inscrita](../clases/22/22-04.md) | contenido | borrador |
-| 22-05 | [Acciones posesorias](../clases/22/22-05.md) | contenido | borrador |
-| 22-06 | [Precario, denuncia de obra nueva y obra ruinosa](../clases/22/22-06.md) | contenido | borrador |
-| 22-07 | [El derecho de propiedad y sus atributos](../clases/22/22-07.md) | contenido | borrador |
-| 22-08 | [Modos de adquirir el dominio](../clases/22/22-08.md) | contenido | borrador |
-| 22-09 | [Ocupación y accesión](../clases/22/22-09.md) | contenido | borrador |
-| 22-10 | [Tradición](../clases/22/22-10.md) | contenido | borrador |
-| 22-11 | [Prescripción adquisitiva](../clases/22/22-11.md) | contenido | borrador |
-| 22-12 | [Acción reivindicatoria y prestaciones mutuas](../clases/22/22-12.md) | contenido | borrador |
-| 22-13 | [Copropiedad o comunidad](../clases/22/22-13.md) | contenido | borrador |
-| 22-14 | [Usufructo, uso y habitación](../clases/22/22-14.md) | contenido | borrador |
-| 22-15 | [Servidumbres y propiedad fiduciaria](../clases/22/22-15.md) | contenido | borrador |
-| 22-16 | [Derechos reales de garantía: prenda e hipoteca](../clases/22/22-16.md) | contenido | borrador |
-| 22-17 | [Fideicomiso y propiedad fiduciaria](../clases/22/22-17.md) | contenido | borrador |
-| 22-18 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/22/22-18.md) | cierre | borrador |
-| 22-19 | [Evaluación aplicada](../clases/22/22-19.md) | cierre | borrador |
-| 22-20 | [Integración y control de vigencia](../clases/22/22-20.md) | cierre | borrador |
+| 22-01 | [Fundamentos de la responsabilidad civil](../clases/22/22-01.md) | contenido | borrador |
+| 22-02 | [Responsabilidad contractual: requisitos](../clases/22/22-02.md) | contenido | borrador |
+| 22-03 | [Incumplimiento, culpa y dolo contractual](../clases/22/22-03.md) | contenido | borrador |
+| 22-04 | [Responsabilidad extracontractual: delito y cuasidelito civil](../clases/22/22-04.md) | contenido | borrador |
+| 22-05 | [Elementos: hecho, culpa o dolo, daño y causalidad](../clases/22/22-05.md) | contenido | borrador |
+| 22-06 | [El daño: patrimonial y moral](../clases/22/22-06.md) | contenido | borrador |
+| 22-07 | [Relación de causalidad](../clases/22/22-07.md) | contenido | borrador |
+| 22-08 | [Responsabilidad por el hecho ajeno](../clases/22/22-08.md) | contenido | borrador |
+| 22-09 | [Responsabilidad por el hecho de las cosas y de los animales](../clases/22/22-09.md) | contenido | borrador |
+| 22-10 | [Responsabilidad por daños en materia de consumo y productos](../clases/22/22-10.md) | contenido | borrador |
+| 22-11 | [Causales de exoneración y eximentes](../clases/22/22-11.md) | contenido | borrador |
+| 22-12 | [Acción indemnizatoria, prescripción y avaluación del daño](../clases/22/22-12.md) | contenido | borrador |
+| 22-13 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/22/22-13.md) | cierre | borrador |
+| 22-14 | [Evaluación aplicada](../clases/22/22-14.md) | cierre | borrador |
+| 22-15 | [Integración y control de vigencia](../clases/22/22-15.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
-104 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+92 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
 
-- **[accesión](../../docs/glosarios/letra-a.md):** Es adquirir lo que se une a lo que ya es nuestro, como el aluvión.
-- **[acción de dominio](../../docs/glosarios/letra-a.md):** Es la demanda del dueño para que se reconozca su propiedad.
+- **[abuso del derecho](../../docs/glosarios/letra-a.md):** Usar un derecho propio con el único fin de perjudicar a otro.
+- **[acción indemnizatoria](../../docs/glosarios/letra-a.md):** Es la demanda para exigir que se pague por el daño sufrido.
 - **[acción popular](../../docs/glosarios/letra-a.md):** Acción que puede presentar cualquier persona.
-- **[acción posesoria](../../docs/glosarios/letra-a.md):** Es la acción para proteger o recuperar la posesión de un inmueble.
-- **[acción reivindicatoria](../../docs/glosarios/letra-a.md):** Demanda del dueño para recuperar una cosa que está en manos de otro.
-- **[adjunción](../../docs/glosarios/letra-a.md):** Unión de dos cosas muebles de distintos dueños que siguen distinguibles.
-- **[agregación de posesiones](../../docs/glosarios/letra-a.md):** Sumar al tiempo propio el de los poseedores anteriores.
 - **[alucinación de la inteligencia artificial](../../docs/glosarios/letra-a.md):** Cuando un sistema de inteligencia artificial inventa algo y lo presenta como cierto.
-- **[aluvión](../../docs/glosarios/letra-a.md):** Es el terreno que el río va dejando poco a poco pegado a un predio.
-- **[análisis contrafáctico](../../docs/glosarios/letra-a.md):** Cambiar un hecho para ver si cambia la conclusión.
-- **[bien consumible](../../docs/glosarios/letra-b.md):** Es una cosa que se acaba al usarla, como la comida o el combustible.
-- **[bien inmueble](../../docs/glosarios/letra-b.md):** Cosa que no se puede mover, como un terreno o una casa.
-- **[bien mueble](../../docs/glosarios/letra-b.md):** Cosa que se puede trasladar de un lugar a otro, como un vehículo o un mueble.
-- **[bien mueble por naturaleza](../../docs/glosarios/letra-b.md):** Es un objeto que se puede mover de un lugar a otro, como un auto o un celular.
-- **[bienes nacionales de uso público](../../docs/glosarios/letra-b.md):** Bienes del Estado que usa toda la gente, como calles, plazas y playas.
-- **[buena fe en la posesión](../../docs/glosarios/letra-b.md):** Es creer que se adquirió la cosa legítimamente, sin fraude.
-- **[coasignatario](../../docs/glosarios/letra-c.md):** Quien hereda o recibe algo junto con otros.
-- **[comunero](../../docs/glosarios/letra-c.md):** Cada uno de los dueños de una cosa en común.
-- **[comunidad](../../docs/glosarios/letra-c.md):** Cuando varias personas son dueñas de una misma cosa a la vez.
-- **[comunidad como cuasicontrato](../../docs/glosarios/letra-c.md):** Es la situación en que varios dueños comparten un bien sin haberlo pactado.
-- **[comunidad o indivisión](../../docs/glosarios/letra-c.md):** Situación en que varias personas son dueñas de lo mismo, sin dividirlo.
-- **[Conservador de Bienes Raíces](../../docs/glosarios/letra-c.md):** Es el funcionario y oficina donde se inscriben las propiedades y sus cambios.
-- **[consolidación](../../docs/glosarios/letra-c.md):** Que el derecho de gozar vuelva a juntarse con la propiedad.
-- **[constituyente del fideicomiso](../../docs/glosarios/letra-c.md):** Quien crea el fideicomiso.
-- **[copropietario o comunero](../../docs/glosarios/letra-c.md):** Es cada uno de los dueños de una cosa en común.
-- **[corpus y ánimo](../../docs/glosarios/letra-c.md):** Son los dos elementos de la posesión: tener la cosa y creerse dueño.
-- **[cosa común](../../docs/glosarios/letra-c.md):** La cosa o conjunto de bienes que es de varios.
-- **[denuncia de obra nueva](../../docs/glosarios/letra-d.md):** Es la acción para detener una obra que amenaza perjudicar a otro.
-- **[derecho de retención](../../docs/glosarios/letra-d.md):** Poder quedarse con la cosa hasta que se pague lo debido.
-- **[derecho de uso y habitación](../../docs/glosarios/letra-d.md):** Son derechos para usar una cosa o vivir en una casa sin ser dueño.
-- **[derecho personal](../../docs/glosarios/letra-d.md):** Es un derecho que se tiene contra una persona determinada, como el derecho a que me paguen una deuda.
-- **[derecho real](../../docs/glosarios/letra-d.md):** Es un derecho que se tiene directamente sobre una cosa, como ser dueño de una casa.
-- **[derechos reales administrativos](../../docs/glosarios/letra-d.md):** Son derechos sobre bienes del Estado, como las concesiones.
-- **[dominio](../../docs/glosarios/letra-d.md):** Es el derecho de ser dueño de una cosa y usarla como se quiera dentro de la ley.
-- **[edificación y plantación en suelo ajeno](../../docs/glosarios/letra-e.md):** Es construir o plantar en terreno de otro, lo que genera reglas especiales.
-- **[especificación](../../docs/glosarios/letra-e.md):** Hacer una obra nueva con material de otro.
-- **[expensas o mejoras necesarias](../../docs/glosarios/letra-e.md):** Gastos indispensables para conservar la cosa.
-- **[fideicomisario](../../docs/glosarios/letra-f.md):** Quien recibirá la cosa si se cumple la condición.
-- **[fideicomiso](../../docs/glosarios/letra-f.md):** Es un bien que pasa a otra persona al ocurrir un hecho futuro e incierto.
-- **[frutos](../../docs/glosarios/letra-f.md):** Lo que una cosa produce periódicamente.
-- **[frutos naturales y civiles](../../docs/glosarios/letra-f.md):** Son lo que produce una cosa: cosechas o rentas.
-- **[garantía real](../../docs/glosarios/letra-g.md):** Seguridad que recae sobre una cosa determinada.
-- **[hipoteca](../../docs/glosarios/letra-h.md):** Garantía sobre un inmueble que permite al acreedor cobrar con su venta si no le pagan.
-- **[indivisibilidad de la garantía](../../docs/glosarios/letra-i.md):** La prenda o hipoteca asegura completa cada parte de la deuda.
-- **[inmueble por adherencia](../../docs/glosarios/letra-i.md):** Es un objeto que está pegado a un terreno, como un árbol o una construcción.
-- **[inmueble por destinación](../../docs/glosarios/letra-i.md):** Es un objeto móvil que se pone al servicio de un terreno de forma permanente y se considera parte de él.
-- **[inscripción conservatoria](../../docs/glosarios/letra-i.md):** Es la anotación de una propiedad o derecho en el registro del Conservador.
+- **[animal fiero](../../docs/glosarios/letra-a.md):** Animal peligroso que no sirve para la guarda ni el trabajo del predio.
+- **[aprovechamiento del dolo ajeno](../../docs/glosarios/letra-a.md):** Beneficiarse del engaño que otro hizo.
+- **[argumento subsidiario](../../docs/glosarios/letra-a.md):** Argumento que se usa si no prospera el principal.
+- **[avaluación del daño](../../docs/glosarios/letra-a.md):** Es calcular cuánto vale el daño para fijar la indemnización.
+- **[capacidad delictual](../../docs/glosarios/letra-c.md):** Aptitud para responder por un daño que uno mismo causa.
+- **[caso fortuito o fuerza mayor](../../docs/glosarios/letra-c.md):** Es un hecho imprevisible e imposible de resistir, como un terremoto.
+- **[causalidad](../../docs/glosarios/letra-c.md):** Es el vínculo entre el hecho y el daño: que el daño se deba realmente al hecho.
+- **[causalidad adecuada](../../docs/glosarios/letra-c.md):** Es causa lo que normalmente produce ese tipo de resultado.
+- **[causalidad alternativa](../../docs/glosarios/letra-c.md):** Uno de varios causó el daño, pero no se sabe cuál.
+- **[causas acumulativas](../../docs/glosarios/letra-c.md):** Dos hechos que cada uno por sí solo habría causado el daño.
+- **[certeza del daño](../../docs/glosarios/letra-c.md):** Que el daño ya ocurrió u ocurrirá con seguridad razonable.
+- **[cita sin lectura](../../docs/glosarios/letra-c.md):** Citar algo que no se revisó.
+- **[cláusula de exoneración de responsabilidad](../../docs/glosarios/letra-c.md):** Pacto para no responder.
+- **[concausa](../../docs/glosarios/letra-c.md):** Otra causa que coopera en el daño.
+- **[cuasidelito civil](../../docs/glosarios/letra-c.md):** Es un hecho ilícito por descuido que daña a otro y obliga a reparar.
+- **[culpa](../../docs/glosarios/letra-c.md):** Es el descuido o falta de cuidado que causa un daño.
+- **[culpa de la víctima](../../docs/glosarios/letra-c.md):** Es cuando la propia víctima contribuyó al daño y por eso se rebaja lo que recibe.
+- **[culpa grave, leve y levísima](../../docs/glosarios/letra-c.md):** Son los grados de descuido que la ley distingue, de mayor a menor.
+- **[culpa grave o lata](../../docs/glosarios/letra-c.md):** Descuido enorme, que ni la persona menos cuidadosa tendría.
+- **[culpa in eligendo](../../docs/glosarios/letra-c.md):** Culpa por elegir mal a quien se encarga algo.
+- **[culpa in vigilando](../../docs/glosarios/letra-c.md):** Culpa por no vigilar a quien se debía vigilar.
+- **[culpa infraccional](../../docs/glosarios/letra-c.md):** Es el descuido que consiste en violar una norma de seguridad.
+- **[daño](../../docs/glosarios/letra-d.md):** Es el perjuicio o menoscabo que sufre una persona en su patrimonio o persona.
+- **[daño contingente](../../docs/glosarios/letra-d.md):** Daño que todavía no ocurre pero amenaza ocurrir.
+- **[daño directo](../../docs/glosarios/letra-d.md):** Es el daño que es consecuencia inmediata y necesaria del hecho.
+- **[daño emergente](../../docs/glosarios/letra-d.md):** Es lo que se pierde o gasta realmente por culpa de otro, como reparar un auto.
+- **[daño eventual](../../docs/glosarios/letra-d.md):** Daño que es solo una posibilidad insegura.
+- **[daño material y moral](../../docs/glosarios/letra-d.md):** Daños en los bienes y sufrimientos personales que se pueden reparar.
+- **[daño moral](../../docs/glosarios/letra-d.md):** Sufrimiento o afectación emocional causada por un hecho ilícito.
+- **[daño patrimonial](../../docs/glosarios/letra-d.md):** Pérdida que se puede medir en dinero.
+- **[daño por repercusión](../../docs/glosarios/letra-d.md):** Es el daño que sufre una persona por el daño causado a otra.
+- **[daño previsto e imprevisto](../../docs/glosarios/letra-d.md):** Es la diferencia entre el daño que se podía anticipar y el que no.
+- **[delito civil](../../docs/glosarios/letra-d.md):** Es un hecho ilícito hecho con la intención de dañar, que obliga a reparar.
+- **[denuncia de obra ruinosa](../../docs/glosarios/letra-d.md):** Acción para que se repare o derribe un edificio peligroso.
+- **[dependiente](../../docs/glosarios/letra-d.md):** Quien trabaja o actúa bajo las órdenes de otro.
+- **[derecho transitorio](../../docs/glosarios/letra-d.md):** Reglas para lo que venía de antes del cambio de una norma.
+- **[diligencia exigible](../../docs/glosarios/letra-d.md):** El cuidado que se debe poner al cumplir.
+- **[discernimiento](../../docs/glosarios/letra-d.md):** Comprender lo que se hace.
+- **[dolo (civil)](../../docs/glosarios/letra-d.md):** Engaño o maniobra para que alguien celebre un acuerdo.
+- **[empresario de una obra](../../docs/glosarios/letra-e.md):** Quien se encarga de toda una obra por un precio fijo.
+- **[exigibilidad](../../docs/glosarios/letra-e.md):** El momento desde el cual ya se puede cobrar.
+- **[eximente de responsabilidad](../../docs/glosarios/letra-e.md):** Es una circunstancia que libera a alguien de pagar por el daño.
+- **[exposición imprudente al daño](../../docs/glosarios/letra-e.md):** La víctima se puso en riesgo y eso reduce la indemnización.
+- **[falso binario](../../docs/glosarios/letra-f.md):** Presentar solo dos opciones cuando hay más.
+- **[ficha de vigencia](../../docs/glosarios/letra-f.md):** Registro de qué norma y qué versión se revisó y cuándo.
+- **[hecho de un tercero](../../docs/glosarios/letra-h.md):** Lo que hizo otra persona y explica el daño.
+- **[hecho en sentido amplio](../../docs/glosarios/letra-h.md):** Cualquier suceso que ocurre en el mundo.
+- **[imprevisibilidad](../../docs/glosarios/letra-i.md):** Que no se podía esperar razonablemente.
+- **[imputación](../../docs/glosarios/letra-i.md):** Atribuir un daño a alguien con razones jurídicas.
+- **[incumplimiento](../../docs/glosarios/letra-i.md):** No cumplir, cumplir mal, a medias o tarde.
+- **[indemnización de perjuicios](../../docs/glosarios/letra-i.md):** Dinero que paga quien causa un daño para compensarlo.
+- **[indemnización moratoria](../../docs/glosarios/letra-i.md):** Pago por el daño que causa el atraso.
+- **[interés colectivo de los consumidores](../../docs/glosarios/letra-i.md):** Interés común de un grupo de consumidores identificable.
+- **[interés difuso](../../docs/glosarios/letra-i.md):** Interés de un grupo de personas que no se puede determinar.
 - **[interrupción de la prescripción](../../docs/glosarios/letra-i.md):** Hecho que borra el tiempo que ya había corrido.
-- **[invención o hallazgo](../../docs/glosarios/letra-i.md):** Hacerse dueño de una cosa sin dueño que se encuentra.
-- **[justo título](../../docs/glosarios/letra-j.md):** Es el acto que sirve de base para ser dueño, como una compraventa válida.
-- **[medianería](../../docs/glosarios/letra-m.md):** Régimen de los muros o cercas que comparten dos vecinos.
-- **[mejoras](../../docs/glosarios/letra-m.md):** Son las obras o gastos que aumentan o conservan el valor de una cosa.
-- **[mejoras útiles](../../docs/glosarios/letra-m.md):** Obras que aumentan el valor de venta de la cosa.
-- **[mejoras voluptuarias](../../docs/glosarios/letra-m.md):** Obras de lujo o adorno que casi no suben el valor.
-- **[mera tenencia](../../docs/glosarios/letra-m.md):** Es tener una cosa reconociendo que es de otro, como un arrendatario.
-- **[modo de adquirir](../../docs/glosarios/letra-m.md):** Es la forma legal para llegar a ser dueño de algo.
-- **[nuda propiedad](../../docs/glosarios/letra-n.md):** Es la propiedad que queda al dueño cuando otro tiene el usufructo.
-- **[nudo propietario](../../docs/glosarios/letra-n.md):** El dueño de una cosa cuyo disfrute tiene otro.
-- **[ocupación](../../docs/glosarios/letra-o.md):** Es adquirir una cosa de nadie, como pescar un pez.
-- **[partición](../../docs/glosarios/letra-p.md):** Es dividir un bien común entre quienes son dueños.
-- **[poseedor vencido](../../docs/glosarios/letra-p.md):** Quien pierde el juicio y debe devolver la cosa.
-- **[posesión](../../docs/glosarios/letra-p.md):** Tener una cosa con ánimo de ser su dueño.
-- **[posesión inscrita](../../docs/glosarios/letra-p.md):** Es la posesión de un inmueble que consta en el Conservador de Bienes Raíces.
-- **[posesión irregular](../../docs/glosarios/letra-p.md):** Es la posesión a la que le falta alguno de los requisitos de la regular.
-- **[posesión regular](../../docs/glosarios/letra-p.md):** Es la posesión que se apoya en un título justo y buena fe.
-- **[precario](../../docs/glosarios/letra-p.md):** Es el uso de una cosa ajena sin contrato ni permiso del dueño.
-- **[predio dominante y sirviente](../../docs/glosarios/letra-p.md):** Son el predio que se beneficia de la servidumbre y el que la soporta.
-- **[pregunta adversarial](../../docs/glosarios/letra-p.md):** Pregunta hecha para poner a prueba un razonamiento débil.
-- **[prenda](../../docs/glosarios/letra-p.md):** Garantía sobre un bien mueble para asegurar una deuda.
-- **[prescripción adquisitiva](../../docs/glosarios/letra-p.md):** Ganar la propiedad de una cosa por poseerla durante mucho tiempo.
-- **[prescripción adquisitiva extraordinaria](../../docs/glosarios/letra-p.md):** Hacerse dueño por poseer largo tiempo, aun sin título.
-- **[prescripción adquisitiva ordinaria](../../docs/glosarios/letra-p.md):** Hacerse dueño poseyendo con título y buena fe durante el tiempo legal.
-- **[prescripción contra título inscrito](../../docs/glosarios/letra-p.md):** Adquirir por el tiempo un inmueble que figura inscrito a nombre de otro.
-- **[prescripción ordinaria y extraordinaria](../../docs/glosarios/letra-p.md):** Son dos tipos de prescripción para adquirir, con distintos requisitos.
-- **[prestaciones mutuas](../../docs/glosarios/letra-p.md):** Son las devoluciones recíprocas entre quien gana y quien pierde un juicio por la cosa.
+- **[irresistibilidad](../../docs/glosarios/letra-i.md):** Que no se puede evitar aunque se ponga cuidado.
+- **[legitimación activa](../../docs/glosarios/letra-l.md):** Quién puede demandar.
+- **[legitimación pasiva](../../docs/glosarios/letra-l.md):** A quién se puede demandar.
+- **[liquidación](../../docs/glosarios/letra-l.md):** Cerrar cuentas y repartir lo que queda.
+- **[lucro cesante](../../docs/glosarios/letra-l.md):** La ganancia que alguien dejó de recibir por culpa de un daño.
+- **[mora del deudor](../../docs/glosarios/letra-m.md):** Es el retraso culpable en cumplir una deuda, después de haber sido requerido.
+- **[perjuicio](../../docs/glosarios/letra-p.md):** Daño que sufre alguien y que puede pedir que se le repare.
+- **[ponderación de argumentos](../../docs/glosarios/letra-p.md):** Comparar cuánto pesa cada razón.
+- **[prescripción extintiva](../../docs/glosarios/letra-p.md):** La pérdida del derecho a reclamar por haber pasado el tiempo sin hacerlo.
+- **[presunción de culpa contractual](../../docs/glosarios/letra-p.md):** Se presume que el incumplimiento fue culpa del deudor salvo que pruebe otra cosa.
+- **[previsibilidad del daño](../../docs/glosarios/letra-p.md):** Que el daño se podía anticipar.
+- **[producto peligroso](../../docs/glosarios/letra-p.md):** Producto cuyo uso puede ser riesgoso.
+- **[progenitor](../../docs/glosarios/letra-p.md):** El padre o la madre de una persona.
 - **[proindiviso](../../docs/glosarios/letra-p.md):** Propiedad de varios sin que cada uno tenga una parte física.
-- **[propiedad fiduciaria](../../docs/glosarios/letra-p.md):** Propiedad que debe pasar a otro si se cumple una condición.
-- **[propietario fiduciario](../../docs/glosarios/letra-p.md):** Es quien tiene un bien por ahora, pero deberá entregarlo cuando se cumpla una condición.
-- **[purga de la hipoteca](../../docs/glosarios/letra-p.md):** La subasta judicial libera la propiedad de la hipoteca para el comprador.
-- **[querella de amparo](../../docs/glosarios/letra-q.md):** Es la acción para frenar que molesten a alguien en su posesión.
-- **[querella de restablecimiento](../../docs/glosarios/letra-q.md):** Es la acción para recuperar la posesión perdida por actos violentos.
-- **[querella de restitución](../../docs/glosarios/letra-q.md):** Es la acción para recuperar la posesión que fue arrebatada.
-- **[reivindicador](../../docs/glosarios/letra-r.md):** Quien demanda que le devuelvan la cosa por ser suya.
-- **[remedios contractuales](../../docs/glosarios/letra-r.md):** Lo que se puede pedir si algo falla en un contrato.
+- **[pupilo](../../docs/glosarios/letra-p.md):** Persona sujeta a tutela o curaduría.
+- **[reparación en naturaleza](../../docs/glosarios/letra-r.md):** Es reparar el daño devolviendo las cosas a su estado anterior, no con dinero.
+- **[repetición de lo pagado](../../docs/glosarios/letra-r.md):** Pedir que se devuelva lo que se pagó.
+- **[responsabilidad civil](../../docs/glosarios/letra-r.md):** La obligación de reparar el daño que se causa a otra persona.
+- **[responsabilidad contractual](../../docs/glosarios/letra-r.md):** Es la obligación de reparar el daño por incumplir un contrato.
+- **[responsabilidad del empleador](../../docs/glosarios/letra-r.md):** Es la responsabilidad de quien contrata por los daños que causa su trabajador.
+- **[responsabilidad del hecho de los animales](../../docs/glosarios/letra-r.md):** Es la responsabilidad del dueño por los daños que causa su animal.
+- **[responsabilidad extracontractual](../../docs/glosarios/letra-r.md):** Deber de reparar un daño causado a alguien con quien no había contrato.
+- **[responsabilidad por el hecho ajeno](../../docs/glosarios/letra-r.md):** Es responder por daños causados por otra persona bajo nuestro cuidado, como un hijo.
+- **[responsabilidad por hecho propio](../../docs/glosarios/letra-r.md):** Es responder de los daños que uno mismo causa.
 - **[responsabilidad por ruina de edificio](../../docs/glosarios/letra-r.md):** Es la responsabilidad del dueño por daños de un edificio que se cae por falta de cuidado.
-- **[servidumbre](../../docs/glosarios/letra-s.md):** Es un gravamen sobre un predio en favor de otro, como un derecho de paso.
-- **[servidumbre de tránsito](../../docs/glosarios/letra-s.md):** Es el derecho de pasar por un terreno ajeno para llegar al propio.
-- **[servidumbre por destinación del padre de familia](../../docs/glosarios/letra-s.md):** Servicio que el dueño estableció entre dos terrenos suyos y sigue al separarlos.
-- **[servidumbre predial](../../docs/glosarios/letra-s.md):** Carga sobre un terreno en favor de otro de distinto dueño.
-- **[sesgo de complacencia](../../docs/glosarios/letra-s.md):** Tendencia a dar la razón a como se hizo la pregunta.
-- **[sustituto del fideicomisario](../../docs/glosarios/letra-s.md):** Quien reemplaza al beneficiario que falta.
-- **[tenedor fiduciario](../../docs/glosarios/letra-t.md):** Administrador de los bienes mientras se ve quién es el dueño fiduciario.
-- **[tercer poseedor de la finca hipotecada](../../docs/glosarios/letra-t.md):** Quien adquiere una propiedad hipotecada sin ser el deudor.
-- **[tesoro](../../docs/glosarios/letra-t.md):** Cosas valiosas escondidas hace tanto que nadie recuerda al dueño.
-- **[título](../../docs/glosarios/letra-t.md):** Es el acto que justifica adquirir el dominio, como un contrato de compraventa.
-- **[tradición](../../docs/glosarios/letra-t.md):** Entrega que transfiere el dominio de una cosa.
-- **[tradición de inmuebles](../../docs/glosarios/letra-t.md):** Es entregar un inmueble inscribiéndolo a nombre del comprador.
-- **[tradición de muebles](../../docs/glosarios/letra-t.md):** Es entregar un bien mueble de manera real o simbólica.
-- **[tradición simbólica o ficta](../../docs/glosarios/letra-t.md):** Entregar una cosa mediante un signo, como las llaves.
-- **[última versión](../../docs/glosarios/letra-u.md):** El texto actualizado más reciente que publica la fuente.
-- **[uso, goce y disposición](../../docs/glosarios/letra-u.md):** Son los poderes del dueño: usar, aprovechar y vender o regalar.
-- **[usucapión](../../docs/glosarios/letra-u.md):** Es otro nombre para adquirir un bien por haberlo poseído mucho tiempo.
-- **[usufructo](../../docs/glosarios/letra-u.md):** Derecho a usar y disfrutar una cosa ajena sin ser su dueño.
-- **[usufructuario](../../docs/glosarios/letra-u.md):** Es quien puede usar y aprovechar una cosa ajena sin ser dueño.
+- **[responsabilidad precontractual](../../docs/glosarios/letra-r.md):** Es la responsabilidad por romper negociaciones de mala fe antes de firmar un contrato.
+- **[seguro de responsabilidad civil](../../docs/glosarios/letra-s.md):** Seguro que paga lo que el asegurado deba a otro por un daño que le causó.
+- **[sobregeneralización](../../docs/glosarios/letra-s.md):** Extender a todo una regla que era solo para un caso.
+- **[solidaridad en la responsabilidad](../../docs/glosarios/letra-s.md):** Es cuando varios que causaron un daño responden todos por el total.
+- **[supresión mental hipotética](../../docs/glosarios/letra-s.md):** Quitar con la imaginación la conducta y ver si el daño igual ocurre.
+- **[tenencia responsable](../../docs/glosarios/letra-t.md):** Obligación de cuidar bien a un animal de compañía y evitar que dañe a otros.
+- **[tercero civilmente responsable](../../docs/glosarios/letra-t.md):** Quien paga aunque no hizo el daño.
+- **[texto derogado](../../docs/glosarios/letra-t.md):** Redacción de una norma que ya no rige.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 22-18. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 22-19, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 22-13. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 22-14, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Civil](../../rutas/civil.md)
-- [Notarial y registral](../../rutas/notarial.md)
+- [Emergencias y protección civil](../../rutas/emergencias-proteccion-civil.md)
+- [Abogado del Estado y defensa fiscal](../../rutas/abogado-del-estado.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

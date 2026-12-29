@@ -1,90 +1,90 @@
 {
- "de_que_trata": "Este módulo trata al estudio jurídico como una organización que hay que dirigir bien, además de saber Derecho. Recorre el ciclo completo de un cliente: la captación y la consulta inicial, la entrevista, la evaluación preliminar del caso, el control de conflictos, la carta de encargo, el presupuesto y los honorarios, la ejecución del trabajo, los informes periódicos y el cierre con la devolución de documentos.\n\nEn paralelo estudia el funcionamiento interno: modelos de organización, gestión de plazos y agenda, gestión de casos y expedientes, gestión del conocimiento y plantillas, indicadores de desempeño y rentabilidad. Se agregan las reuniones y comités que ordenan las decisiones del estudio: admisión de clientes, conflictos, reuniones de socios, asignación y supervisión de equipos, evaluación y promoción, facturación y distribución de ingresos, planificación estratégica.\n\nTambién cubre la mirada desde la empresa: legal operations, contratación y supervisión de abogados externos y marketing jurídico responsable. Termina con temas de trayectoria: empleabilidad, puesta en marcha de un estudio propio, archivo y custodia del expediente y lugar y medios de las reuniones con el cliente. El resultado es una comprensión práctica de cómo un estudio protege a sus clientes y a sí mismo y de cómo se mide su trabajo.",
- "por_que_aqui": "Este módulo sigue a la ética profesional porque casi cada tema de gestión toca un deber ético: el cobro de honorarios, el secreto, los conflictos de interés, la captación de clientes. Viene después del mapa de profesiones, que mostró con quién se trabaja, y antes del módulo de tribunales, que describe el otro lado, el funcionamiento interno de la justicia.\n\nDa por sabido lo visto en escritura, oratoria, prueba y ética, y las nociones de contrato de servicios. No exige conocimientos contables, aunque se explican las ideas básicas de costos e ingresos.\n\nHabilita los módulos de clínica jurídica y de proyecto final, donde se gestionan casos simulados con plazos, presupuestos y reportes, y conecta con LegalTech, que aporta herramientas para agenda, expedientes y conocimiento. También entrega las bases para quien piensa trabajar en la empresa o abrir su propio estudio.",
- "antes_de_empezar": "Es útil haber leído un contrato de prestación de servicios y haber visto una agenda de plazos. No se necesita experiencia en gestión. Se trabaja con casos FICTICIOS y modelos que se adaptan.\n\nHábitos propios del módulo: documentar cada decisión relevante (aceptación del caso, alcance, cambios de estrategia), mirar los plazos como riesgo central y calcular siempre el costo total de un encargo antes de comprometerse. Una carta de encargo clara previene la mayoría de los conflictos con clientes.\n\nSi se citan reglas sobre honorarios, publicidad o conservación de documentos, su contenido y vigencia se verifican en la fuente oficial al desarrollar la clase. Los datos del cliente y del caso nunca se comparten sin autorización.",
+ "de_que_trata": "Este módulo trata de las reglas morales y profesionales que guían a quien ejerce el Derecho. Parte por la pregunta de por qué existe una ética profesional, con sus fundamentos filosóficos, y avanza al Código de Ética del Colegio de Abogados, la probidad, la lealtad y la veracidad ante el tribunal. Se detiene en dos deberes que definen la profesión: el secreto profesional y la gestión de conflictos de interés.\n\nLuego aborda temas prácticos: honorarios y transparencia, publicidad y captación de clientela, responsabilidad disciplinaria, civil y penal del abogado, y dilemas éticos de la práctica. Una parte actual estudia la ética del uso de inteligencia artificial: qué debe declararse, cómo se verifica una cita y qué responsabilidad disciplinaria o civil puede surgir por presentar contenido generado sin control, según las normas vigentes que se verifican en la fuente oficial. También se estudia el comité de ética y el régimen disciplinario interno de un estudio y el delicado límite entre el deber de callar y el deber de informar.\n\nEl módulo no se limita a enumerar reglas: enseña a tomar decisiones ante situaciones ambiguas, con un método de análisis (hechos, deberes en tensión, alternativas, consecuencias, consulta). Quien lo termina sabe qué hacer cuando un cliente pide algo dudoso, cuando hay un conflicto de intereses o cuando una herramienta de IA arroja una cita que no existe.",
+ "por_que_aqui": "Este módulo sigue al de profesiones jurídicas, que mostró quiénes son los actores, y precede al de gestión del estudio, que organiza el trabajo diario. Va aquí porque cada decisión de gestión, desde cobrar hasta aceptar un cliente, tiene una dimensión ética.\n\nDa por sabidos los roles de jueces, fiscales, defensores y auxiliares, y los principios generales de responsabilidad civil y penal. Se conecta con el bloque penal por los deberes de la defensa y con el de LegalTech por la ética del uso de IA.\n\nHabilita los módulos de clínica jurídica y de proyecto final, donde los dilemas éticos forman parte de la evaluación, y los de persuasión y comunicación, que ponen el límite de la manipulación. Es un módulo que atraviesa toda la práctica, por eso su lugar es temprano en el bloque.",
+ "antes_de_empezar": "No se necesita formación filosófica. Basta con la disposición a discutir casos incómodos y a aceptar que dos deberes valiosos pueden chocar. Se espera haber visto cómo funciona un estudio y cómo se relaciona un abogado con su cliente.\n\nHábitos propios: ante un dilema, escribe qué deberes están en tensión (por ejemplo, confidencialidad y protección de terceros), qué opciones tienes y a quién puedes consultar. Nunca decidas solo un dilema grave si hay un comité o un colega de confianza.\n\nSe citan los códigos y las reglas por su nombre; el contenido exacto de deberes, sanciones y procedimientos se verifica en la fuente oficial al desarrollar la clase. Los casos son FICTICIOS y sin datos personales.",
  "conceptos_clave": [
   {
-   "titulo": "Carta de encargo",
-   "texto": "Es el documento que fija qué se hará, qué no, por cuánto y con qué responsabilidades. Es como el plano antes de construir: evita sorpresas."
+   "titulo": "Secreto profesional",
+   "texto": "El abogado debe guardar reserva de lo que su cliente le confía. Funciona como la confianza entre paciente y médico: sin ella nadie hablaría con franqueza."
   },
   {
-   "titulo": "Control de conflictos",
-   "texto": "Es revisar, antes de aceptar un caso, si hay intereses incompatibles con otros clientes. Se registra la verificación y se decide aceptar, pedir dispensa o rechazar."
+   "titulo": "Conflicto de interés",
+   "texto": "Surge cuando el abogado tiene intereses o deberes que chocan con los de su cliente. Ejemplo FICTICIO: representar a dos socios cuyos intereses se oponen."
   },
   {
-   "titulo": "Gestión de plazos",
-   "texto": "Un plazo perdido puede extinguir un derecho. Se registra cada vencimiento con alertas y se asigna un responsable."
+   "titulo": "Lealtad y veracidad",
+   "texto": "El abogado es leal al cliente, pero no puede mentir al tribunal ni presentar pruebas falsas. La lealtad tiene límites."
   },
   {
-   "titulo": "Matriz de riesgos",
-   "texto": "Es una tabla que lista riesgos jurídicos, su probabilidad, su impacto y las medidas. Ejemplo FICTICIO: una empresa evalúa qué pasa si no renueva una licencia a tiempo."
+   "titulo": "Control ético",
+   "texto": "Son los mecanismos disciplinarios del gremio y de los tribunales para sancionar faltas, sin perjuicio de la responsabilidad civil o penal."
   },
   {
-   "titulo": "Legal operations",
-   "texto": "Es la gestión del departamento jurídico de una empresa como un servicio: procesos, tecnología, presupuesto y proveedores externos."
+   "titulo": "Ética de la inteligencia artificial",
+   "texto": "Usar IA no exime de responsabilidad. El abogado debe verificar toda cita, proteger los datos del cliente y declarar su uso cuando corresponda."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Aceptar un caso sin revisar conflictos.",
-   "correccion": "El control previo evita tener que renunciar a medio proceso."
+   "error": "Creer que el secreto profesional es absoluto.",
+   "correccion": "Tiene excepciones y límites que la clase analiza, y se verifican en la fuente oficial."
   },
   {
-   "error": "Fijar honorarios sin explicar el alcance.",
-   "correccion": "La carta de encargo debe decir qué incluye y qué queda fuera."
+   "error": "Pensar que cobrar sin contrato escrito no genera problemas.",
+   "correccion": "La transparencia en honorarios evita conflictos y es un deber ético."
   },
   {
-   "error": "Confiar en la memoria para los plazos.",
-   "correccion": "Se usa un sistema de agenda con alertas y doble control."
+   "error": "Captar clientes con promesas de resultado.",
+   "correccion": "La publicidad debe ser veraz y no puede prometer lo que no depende del abogado."
   },
   {
-   "error": "Medir el estudio solo por ingresos.",
-   "correccion": "Se agregan indicadores de calidad, satisfacción del cliente y carga de trabajo."
+   "error": "Presentar una cita generada por IA sin verificarla.",
+   "correccion": "Se comprueba en la fuente oficial; presentar citas inexistentes puede acarrear responsabilidad disciplinaria o civil según las normas vigentes (se verifica en la fuente oficial)."
   },
   {
-   "error": "Guardar documentos del cliente sin criterio.",
-   "correccion": "Se aplican reglas de archivo, custodia y devolución verificadas en la fuente."
+   "error": "Ignorar un conflicto de interés porque el cliente no se queja.",
+   "correccion": "El conflicto debe evaluarse antes de aceptar el encargo y, si procede, informarse y manejarse."
   },
   {
-   "error": "Prometer resultados en el marketing.",
-   "correccion": "La publicidad debe ser veraz y respetar las reglas éticas."
+   "error": "Resolver solo un dilema grave.",
+   "correccion": "Se recomienda consultar con el comité ético del estudio o con el gremio."
   }
  ],
  "al_terminar": [
-  "organizarás el ciclo completo de atención de un cliente",
-  "redactarás una carta de encargo con alcance claro",
-  "verificarás conflictos de interés antes de aceptar un caso",
-  "construirás un sistema de plazos y agenda",
-  "elaborarás un presupuesto y un control de costos de un litigio",
-  "interpretarás indicadores de desempeño de un estudio",
-  "planificarás el cierre y archivo de un caso"
+  "explicarás por qué existe una ética profesional y cómo se justifica",
+  "aplicarás los deberes de probidad, lealtad y veracidad a casos prácticos",
+  "distinguirás el secreto profesional de la obligación de informar en casos excepcionales",
+  "detectarás un conflicto de interés y propondrás cómo manejarlo",
+  "explicarás el régimen disciplinario, civil y penal de la abogacía",
+  "usarás herramientas de IA con verificación y trazabilidad",
+  "analizarás un dilema ético con un método ordenado"
  ],
- "como_estudiar": "Sigue el recorrido del cliente: consulta, evaluación, conflictos, encargo, presupuesto, trabajo, informes y cierre. En cada etapa, redacta o ajusta una plantilla simple (formulario de consulta, carta de encargo, lista de control).\n\nLuego estudia la gestión interna: plazos, expedientes, conocimiento, indicadores y comités. En el laboratorio adversarial revisa una carta de encargo generada por IA y busca vacíos. En la evaluación aplicada se simula la admisión de un caso FICTICIO con evaluación de riesgo y presupuesto. Termina con un plan de mejora para un estudio imaginario.",
+ "como_estudiar": "Estudia en tres movimientos: fundamentos y código, deberes concretos (secreto, conflictos, honorarios, publicidad) y responsabilidad. Después de cada clase, resuelve un dilema FICTICIO con el método de análisis del módulo.\n\nEn el laboratorio adversarial toma una respuesta de IA sobre un deber ético y contrástala con la fuente oficial del gremio. La evaluación aplicada plantea un dilema con secreto profesional y riesgo para un tercero; defiende tu decisión por escrito. Mantén una lista de situaciones que te generaron duda y revísala al terminar.",
  "fuentes": [
   {
-   "nombre": "Ministerio de Justicia y Derechos Humanos",
-   "descripcion": "Regulación de la profesión y servicios jurídicos",
-   "url": "https://www.minjusticia.gob.cl"
-  },
-  {
    "nombre": "Poder Judicial",
-   "descripcion": "Plazos y tramitación electrónica",
+   "descripcion": "Deberes de los abogados ante los tribunales",
    "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Servicio de Impuestos Internos",
-   "descripcion": "Tributación de la actividad profesional",
-   "url": "https://www.sii.cl"
-  },
-  {
-   "nombre": "Servicio Nacional del Consumidor",
-   "descripcion": "Información al consumidor de servicios",
-   "url": "https://www.sernac.cl"
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Regulación de la profesión",
+   "url": "https://www.minjusticia.gob.cl"
   },
   {
    "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Normas vigentes sobre contratos y servicios",
+   "descripcion": "Normas vigentes sobre ejercicio profesional",
    "url": "https://www.bcn.cl"
+  },
+  {
+   "nombre": "Defensoría Penal Pública",
+   "descripcion": "Deberes y reglas de actuación de la defensa penal; el Código de Ética del Colegio de Abogados se verifica en su portal oficial al desarrollar la clase",
+   "url": "https://www.dpp.cl"
+  },
+  {
+   "nombre": "Colegio de Abogados de Chile",
+   "descripcion": "Entidad gremial: punto de partida para la ética profesional (no es organismo público).",
+   "url": "https://www.colegioabogados.cl"
   }
  ]
 }

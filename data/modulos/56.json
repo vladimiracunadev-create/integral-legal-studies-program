@@ -1,95 +1,85 @@
 {
- "de_que_trata": "Este módulo trata de dos protecciones que cuidan el mercado desde lados distintos. La primera es la libre competencia: que las empresas compitan de manera justa para que los precios sean razonables y haya innovación. Estudia el bien jurídico y los principios, el mercado relevante y el poder de mercado, la colusión y los carteles, el abuso de posición dominante, las prácticas verticales, el control de operaciones de concentración, la Fiscalía Nacional Económica, el Tribunal de Defensa de la Libre Competencia la delación compensada y las sanciones, incluido el delito de colusión.\n\nLa segunda es la protección de las personas consumidoras. Estudia el ámbito de la ley, los derechos básicos, los contratos de adhesión, las cláusulas abusivas, la publicidad engañosa, los deberes de información, la garantía legal, el derecho de retracto, el Servicio Nacional del Consumidor, las acciones colectivas, el comercio electrónico, la protección de datos del consumidor y el procedimiento ante los juzgados de policía local.\n\nSe muestra cómo una misma conducta, como un acuerdo de precios, daña a la vez al mercado y a las personas, y cómo cada sistema ofrece vías distintas. Todo con casos FICTICIOS: un acuerdo entre farmacias inventadas, una promoción engañosa, un contrato abusivo.",
- "por_que_aqui": "El módulo requiere Obligaciones y Derecho tributario. Obligaciones, porque el derecho del consumidor modifica reglas de las obligaciones y los contratos. Derecho tributario figura como prerrequisito del temario como apoyo para leer las operaciones económicas de las empresas; su relación con este módulo es de contexto y no de contenido. Se estudia después de los módulos de sociedades, contratos comerciales y finanzas, que muestran a las empresas que aquí son reguladas.\n\nCierra el bloque de trabajo, empresa y finanzas, y abre la puerta a los sectores regulados del bloque siguiente: Derecho ambiental, Salud, Telecomunicaciones, Transporte y otros, donde la libre competencia y los derechos del consumidor reaparecen. También se conecta con Delitos económicos, por los delitos de colusión, y con Banca, mercado de valores y fintech, por los créditos de consumo.\n\nAl terminar, tendrás las dos mitades de esta regulación del mercado: la que cuida que existan competidores y la que cuida a la persona que compra.",
- "antes_de_empezar": "No se requiere formación económica, aunque ayudan nociones de oferta y demanda. Un buen punto de partida es pensar en tu propia experiencia como consumidor: una promoción, una garantía, una compra en línea. Con esa experiencia, los conceptos se vuelven concretos.\n\nUn hábito que rinde: ante cada conducta, pregunta qué daño produce, a quién, y qué organismo actúa. Los montos de multas, los plazos y las reglas de procedimiento se verifican en la norma vigente y en los sitios de la Fiscalía Nacional Económica y del Servicio Nacional del Consumidor. Los casos son FICTICIOS.",
+ "de_que_trata": "El seguro es un contrato muy cotidiano y a la vez muy técnico: se paga una prima para que, si ocurre un riesgo, otra persona compense el daño. Este módulo parte por sus elementos y su clasificación y sigue con la póliza, el riesgo asegurable y la declaración del riesgo, el interés asegurable y la prima. Explica las obligaciones del asegurado, como informar con veracidad y evitar agravar el riesgo, y las del asegurador, como pagar cuando corresponde.\n\nLa segunda parte distingue los grandes grupos: seguros de daños, donde se indemniza una pérdida, y seguros de personas, donde se paga una suma por un hecho como el fallecimiento o una enfermedad. Se detiene en el seguro de responsabilidad civil, que protege al asegurado cuando causa daño a un tercero.\n\nLa tercera parte sigue el siniestro: aviso, liquidación y pago de la indemnización, con la figura de los liquidadores. También presenta a corredores, liquidadores y la supervisión de las aseguradoras, y los seguros obligatorios.\n\nTodo se ilustra con casos FICTICIOS cotidianos: un incendio en una tienda, un accidente de un vehículo, un reclamo por cobertura. Quien lo estudia aprende a leer una póliza con atención a las exclusiones y a comprender los intereses tanto de quien asegura como de quien reclama.",
+ "por_que_aqui": "El módulo requiere Obligaciones y Contratos civiles. Un seguro es un contrato con reglas especiales, y para entenderlas hace falta conocer la buena fe, el riesgo, la prestación y el incumplimiento. Por eso viene después de esos módulos.\n\nSe conecta con Responsabilidad civil contractual y extracontractual, porque el seguro de responsabilidad cubre lo que esa responsabilidad genera; con Banca, mercado de valores y fintech, que comparte regulación del sector; con Transporte, marítimo, aeronáutico y espacial, por los seguros del transporte; y con Salud y con Derecho del trabajo, por los seguros de personas y los de accidentes. También se vincula con Libre competencia y protección del consumidor.\n\nSu aporte propio es que el riesgo deja de ser solo un peligro y pasa a ser lo que se compra y se vende, con reglas especiales de buena fe.",
+ "antes_de_empezar": "Basta con entender qué es un contrato y una obligación. No se necesitan cálculos actuariales. Conviene traer una póliza FICTICIA o un modelo y leerlo con lápiz: marca qué cubre, qué excluye, qué debe declarar quien asegura y qué plazos tiene.\n\nUn hábito que rinde: ante cada póliza o siniestro, pregunta si el riesgo estaba cubierto, si se informó bien y si el siniestro fue avisado a tiempo. Los plazos y las reglas concretas se verifican en la norma vigente y en la Comisión para el Mercado Financiero, que supervisa a las aseguradoras.",
  "conceptos_clave": [
   {
-   "titulo": "Mercado relevante",
-   "texto": "Es el espacio de productos y zonas donde compiten las empresas. Sin definirlo, no se puede decir si una empresa tiene poder. Una panadería FICTICIA de pueblo no compite con una cadena nacional del mismo modo."
+   "titulo": "Riesgo y prima",
+   "texto": "El riesgo es un evento futuro e incierto; la prima es el precio de cubrirlo. Es como un fondo común: muchas personas pagan un poco para que unas pocas, afectadas por el evento, sean compensadas."
   },
   {
-   "titulo": "Colusión",
-   "texto": "Es el acuerdo entre competidores para subir precios, repartirse mercado o coordinar ofertas. Se considera especialmente grave porque elimina la competencia que debía existir. La delación compensada incentiva que un participante lo revele."
+   "titulo": "Declaración del riesgo",
+   "texto": "Quien contrata debe informar con veracidad lo que influye en el riesgo. Ocultar un dato relevante, como una enfermedad previa, puede afectar la cobertura."
   },
   {
-   "titulo": "Abuso de posición dominante",
-   "texto": "Tener una posición fuerte no es ilícito; abusar de ella, sí. Por ejemplo, cobrar precios predatorios para sacar del mercado a un rival."
+   "titulo": "Interés asegurable",
+   "texto": "Solo puede asegurarse lo que se tiene interés legítimo en proteger. Nadie puede asegurar un bien ajeno sin relación, porque se convertiría en una apuesta."
   },
   {
-   "titulo": "Cláusula abusiva",
-   "texto": "Es una cláusula de un contrato de adhesión que genera un desequilibrio injusto contra el consumidor. Puede quedar sin efecto aunque el consumidor haya firmado."
+   "titulo": "Indemnización",
+   "texto": "En seguros de daños, la indemnización no puede enriquecer al asegurado: cubre la pérdida real hasta el límite del seguro. En seguros de personas, la lógica es distinta."
   },
   {
-   "titulo": "Derecho de retracto y garantía legal",
-   "texto": "El retracto permite arrepentirse de ciertas compras a distancia dentro de un plazo; la garantía legal protege frente a productos defectuosos. Ambas tienen condiciones que se verifican en la norma."
+   "titulo": "Siniestro y liquidación",
+   "texto": "Ocurrido el evento, se avisa, se investiga, se liquida y se paga. Los liquidadores evalúan el daño con reglas y criterios técnicos; su informe puede discutirse."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que tener mucha participación en un mercado es ilícito.",
-   "correccion": "Lo ilícito es abusar de ella o coordinarse para restringir la competencia."
+   "error": "Creer que toda póliza cubre todo.",
+   "correccion": "Cada póliza define cobertura y exclusiones; se lee antes de contratar."
   },
   {
-   "error": "Pensar que la publicidad exagerada siempre es legal.",
-   "correccion": "La publicidad engañosa se sanciona y exige información veraz."
+   "error": "Pensar que no declarar un detalle nunca importa.",
+   "correccion": "La omisión o falsedad puede afectar la cobertura según su relevancia."
   },
   {
-   "error": "Confundir consumidor con cualquier comprador.",
-   "correccion": "La ley tiene un concepto específico de consumidor y proveedor."
+   "error": "Confundir seguro de daños con seguro de personas.",
+   "correccion": "La indemnización y el interés asegurable funcionan de modo distinto."
   },
   {
-   "error": "Asumir que un reclamo se resuelve igual en todos los casos.",
-   "correccion": "Hay reclamos al proveedor, mediaciones, juicio en policía local y acciones colectivas."
+   "error": "Asumir que el liquidador decide por sí solo el pago.",
+   "correccion": "Emite un informe; hay vías para objetarlo."
   },
   {
-   "error": "Creer que la FNE sanciona directamente.",
-   "correccion": "Investiga y presenta el caso ante el tribunal especializado, que es quien decide."
+   "error": "Creer que los seguros obligatorios son iguales a los voluntarios.",
+   "correccion": "Tienen regulación y cobertura propias."
   },
   {
-   "error": "Olvidar los datos personales del consumidor.",
-   "correccion": "Su tratamiento comercial tiene reglas y límites."
+   "error": "Dejar pasar los plazos de aviso.",
+   "correccion": "Avisar tarde puede traer consecuencias; se verifica el plazo aplicable."
   }
  ],
  "al_terminar": [
-  "Podrás explicar el bien jurídico de la libre competencia y definir un mercado relevante simple.",
-  "Podrás distinguir colusión, abuso de posición dominante y prácticas verticales.",
-  "Podrás explicar el control de concentraciones y la función de la FNE y del Tribunal.",
-  "Podrás describir la delación compensada y sus incentivos.",
-  "Podrás identificar derechos del consumidor, cláusulas abusivas y publicidad engañosa.",
-  "Podrás elegir la vía de reclamo de un consumidor: proveedor, SERNAC, policía local o acción colectiva.",
-  "Podrás preparar una audiencia o declaración en estos procedimientos con un caso FICTICIO."
+  "Podrás explicar los elementos del contrato de seguro y clasificar los seguros.",
+  "Podrás leer una póliza FICTICIA e identificar cobertura, exclusiones y deberes.",
+  "Podrás explicar la declaración del riesgo y el interés asegurable.",
+  "Podrás distinguir seguros de daños y de personas.",
+  "Podrás describir el seguro de responsabilidad civil y su relación con la responsabilidad del asegurado.",
+  "Podrás seguir el proceso de un siniestro hasta el pago.",
+  "Podrás reconocer el papel de corredores, liquidadores y supervisores."
  ],
- "como_estudiar": "Estudia primero libre competencia, luego consumo. En cada parte, arma un cuadro de conducta, daño, organismo y vía. Después aplica el cuadro a un caso FICTICIO que mezcle ambos mundos, como un acuerdo de precios en una cadena de farmacias y sus efectos sobre las personas compradoras.\n\nEn el laboratorio adversarial te darán un caso FICTICIO con dos conductas parecidas, una colusión y una promoción engañosa, para que no las mezcles: nombra para cada una el daño, el organismo y la vía. Luego resuelve la evaluación aplicada y la integración, y comprueba en la fuente oficial montos, plazos y procedimientos; no uses un resumen de IA como fuente.",
+ "como_estudiar": "Estudia primero el contrato y sus elementos, luego los tipos de seguros y al final el siniestro y los intermediarios. Con una póliza FICTICIA, subraya en tres colores: cobertura, exclusión y obligación. Después reconstruye un siniestro simple desde el aviso hasta el pago.\n\nEn el laboratorio adversarial recibirás una póliza FICTICIA con una exclusión poco visible y un aviso de siniestro tardío: decide qué cambia en la cobertura y qué debes comprobar en la norma vigente. Después resuelve la evaluación aplicada y la integración reconstruyendo el recorrido completo de un siniestro, y no uses una IA para decidir si algo está cubierto: nunca es fuente.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente de las normas de libre competencia y de protección del consumidor, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente de las normas sobre contrato de seguro y de las aseguradoras, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Fiscalía Nacional Económica",
-   "descripcion": "Casos, guías y criterios de libre competencia.",
-   "url": "https://www.fne.gob.cl"
-  },
-  {
-   "nombre": "Tribunal de Defensa de la Libre Competencia",
-   "descripcion": "Sentencias y audiencias del tribunal que decide los casos de libre competencia.",
-   "url": "https://www.tdlc.cl"
+   "nombre": "Comisión para el Mercado Financiero",
+   "descripcion": "Supervisión de aseguradoras y corredores, y normas del sector.",
+   "url": "https://www.cmfchile.cl"
   },
   {
    "nombre": "Servicio Nacional del Consumidor",
-   "descripcion": "Derechos del consumidor y procedimientos de reclamo.",
+   "descripcion": "Reclamos y derechos del consumidor de seguros.",
    "url": "https://www.sernac.cl"
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Resoluciones de juzgados de policía local y de cortes en causas de consumo, que se citan con tribunal, rol y fecha.",
+   "descripcion": "Resoluciones sobre cobertura, exclusiones e indemnización, que se citan con tribunal, rol y fecha.",
    "url": "https://www.pjud.cl"
-  },
-  {
-   "nombre": "Consejo para la Transparencia",
-   "descripcion": "Transparencia y acceso a la información pública; qué organismo vela por los datos personales del consumidor se verifica en la fuente oficial al desarrollar la clase.",
-   "url": "https://www.consejotransparencia.cl"
   }
  ]
 }

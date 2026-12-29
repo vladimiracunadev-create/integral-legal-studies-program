@@ -1,85 +1,90 @@
 {
- "de_que_trata": "Este módulo cierra el programa con el arte de convencer sin engañar. Parte por la retórica clásica y su vigencia en el Derecho y por los tres modos de persuasión: ethos, pathos y logos. Estudia al auditorio y el contexto: no se persuade igual a un juez, a un tribunal oral o a la contraparte. Sigue con la narrativa del caso, la estructura persuasiva de un escrito y de un alegato, y la persuasión escrita.\n\nLuego abarca la presencia bajo presión, la entrevista inicial y la explicación de riesgos al cliente, la negociación avanzada y la negociación con asimetría de poder. Aparecen la comunicación pública y los medios, el escalamiento de un caso, la incidencia y el trabajo con comunidades y legisladores, los sesgos y emociones de quien decide y los límites éticos de la persuasión.\n\nUna serie práctica incluye grupos focales jurídicos, lluvia de ideas y planificación de escenarios, revisión de las vulnerabilidades propias, respuesta a imprevistos, gestión de crisis reputacional, vocería institucional y conducta en redes sociales. El módulo une todo el programa: se persuade mejor cuando se tiene razón, se conocen los hechos y se respetan límites éticos.",
- "por_que_aqui": "Es el último módulo del programa. Sintetiza escritura, oratoria, prueba, ética y gestión en una competencia común: comunicar. Viene después de todos porque persuadir sin contenido es manipular, y el contenido se adquiere en los módulos anteriores.\n\nDa por sabidos los deberes de veracidad y probidad, la teoría del caso y las técnicas de redacción y de audiencia. Se apoya en estadística y sociología para entender al auditorio, y en emergencias para la comunicación en crisis.\n\nNo habilita un módulo siguiente, sino la práctica. Es un buen punto para volver al principio de la ruta con otra mirada: cómo se vería cada materia estudiada si hubiera que explicarla a un cliente, a un tribunal o a la prensa.",
- "antes_de_empezar": "Conviene llegar con los hábitos de los módulos de escritura y oratoria. No hace falta carisma natural: se enseña técnica. Se trabaja con casos FICTICIOS y ejercicios por parejas.\n\nHábitos propios: antes de persuadir, define qué quieres que la audiencia piense, sienta o haga; investiga quién es y qué le importa; y revisa que tu mensaje sea veraz. Pregunta: ¿diría esto si estuviera frente a la otra parte y al tribunal?\n\nLa regla ética es central: la persuasión legítima apela a razones y emociones verdaderas; la manipulación engaña o explota debilidades. Las reglas sobre publicidad, secreto y declaraciones públicas se verifican en la fuente oficial al desarrollar la clase.",
+ "de_que_trata": "Este módulo estudia cómo el Derecho enfrenta los desastres. Parte por el sistema nacional de protección civil y la gestión del riesgo, y por el servicio nacional de prevención y respuesta ante desastres. Explica qué es una zona de catástrofe, qué atribuciones extraordinarias permite y cuáles son los límites del estado de excepción por catástrofe.\n\nSe estudian después las responsabilidades: la del Estado por omisión en emergencias y la de los privados en incendios y desastres. Siguen los mecanismos de reparación: seguros catastróficos, reconstrucción, propiedad y ordenamiento territorial. Una parte aborda el cambio climático: adaptación, litigio climático, desplazamiento, migración climática y protección internacional. La última clase trata del Cuerpo de Bomberos: su naturaleza jurídica, el voluntariado y su responsabilidad.\n\nEl módulo enseña a pensar en tres tiempos: antes (prevención y planificación), durante (respuesta y atribuciones extraordinarias) y después (reparación y reconstrucción). Con casos FICTICIOS se practica la pregunta central: quién debía hacer qué, con qué poderes y con qué límites. Quien lo termina entiende cómo se protegen los derechos de las personas cuando todo parece urgente.",
+ "por_que_aqui": "Este módulo sigue al de estadística, porque la gestión del riesgo es en buena parte una cuestión de probabilidades, y retoma el derecho de defensa y estados de excepción, y el de pesca y recursos, por los efectos de desastres en el litoral. Usa responsabilidad civil y del Estado, seguros y derecho administrativo.\n\nDa por sabidos los conceptos de responsabilidad extracontractual, estado de excepción y propiedad. No exige conocimientos técnicos de ingeniería o geología.\n\nHabilita el módulo final de persuasión y comunicación, que trata de la comunicación en crisis, y conecta con derechos humanos por el desplazamiento climático. Es de los módulos más integradores del bloque porque exige combinar casi todas las ramas: administrativo, civil, penal, seguros, territorial e internacional.",
+ "antes_de_empezar": "Conviene recordar cómo se prueba la responsabilidad del Estado y cuáles son los requisitos de un estado de excepción. No se necesitan conocimientos científicos. Se trabaja con escenarios FICTICIOS: un incendio forestal, un sismo, un aluvión.\n\nHábitos propios: para cada emergencia, haz tres columnas, antes, durante y después, y anota las obligaciones de cada actor. Distingue siempre entre la autoridad que declara, la que coordina y la que ejecuta.\n\nLas atribuciones concretas, los plazos y las reglas de seguros y reconstrucción se verifican en la fuente oficial al desarrollar cada clase. No se citan números de normas ni cifras de desastres reales.",
  "conceptos_clave": [
   {
-   "titulo": "Ethos, pathos y logos",
-   "texto": "Son tres modos de persuadir: credibilidad de quien habla, emoción del auditorio y razonamiento lógico. Un buen alegato combina los tres."
+   "titulo": "Gestión del riesgo",
+   "texto": "Es el conjunto de acciones para reducir la probabilidad y el efecto de un desastre. Es como el mantenimiento de un puente: se hace antes de que falle."
   },
   {
-   "titulo": "Narrativa del caso",
-   "texto": "Es contar los hechos como una historia coherente, con personajes y secuencia, sin exagerar. Ejemplo FICTICIO: un contrato incumplido relatado en orden cronológico claro."
+   "titulo": "Zona de catástrofe",
+   "texto": "Es un territorio declarado en situación de desastre, con reglas especiales para actuar rápido."
   },
   {
-   "titulo": "Negociación por intereses",
-   "texto": "Se busca lo que las partes necesitan y no solo lo que piden, y se evalúan alternativas si no hay acuerdo."
+   "titulo": "Responsabilidad por omisión",
+   "texto": "El Estado puede responder si no hizo lo que debía para prevenir o responder. Ejemplo FICTICIO: una alerta que no se emite a tiempo pese a datos disponibles."
   },
   {
-   "titulo": "Asimetría de poder",
-   "texto": "Ocurre cuando una parte tiene más recursos o información. Exige estrategias para equilibrar sin recurrir a engaños."
+   "titulo": "Seguro catastrófico",
+   "texto": "Es la cobertura frente a eventos como sismos o inundaciones, que reparte el riesgo entre muchas personas."
   },
   {
-   "titulo": "Límite ético",
-   "texto": "Persuadir es legítimo; manipular, mentir o presionar indebidamente no lo es. La veracidad y el respeto al otro son el límite."
+   "titulo": "Litigio climático",
+   "texto": "Son causas que usan el Derecho para exigir acciones frente al cambio climático, contra Estados o empresas."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que persuadir es manipular.",
-   "correccion": "Persuadir con razones verdaderas es parte legítima de la profesión."
+   "error": "Pensar que en una catástrofe el Estado puede todo.",
+   "correccion": "Las atribuciones extraordinarias tienen requisitos, control y límites."
   },
   {
-   "error": "Hablar de un caso en medios sin pensar en el proceso.",
-   "correccion": "Se evalúan el secreto, la presunción de inocencia y el efecto en el cliente."
+   "error": "Creer que la responsabilidad del Estado es automática.",
+   "correccion": "Se exige un análisis de la falta de servicio y su relación con el daño."
   },
   {
-   "error": "Negociar sin conocer la alternativa.",
-   "correccion": "Se define el mejor y el peor resultado fuera de la mesa."
+   "error": "Ignorar a los privados.",
+   "correccion": "Empresas y particulares también responden por incendios y daños."
   },
   {
-   "error": "Usar emociones sin base en los hechos.",
-   "correccion": "Las emociones se apoyan en hechos verdaderos."
+   "error": "Confundir bomberos voluntarios con servicio público estatal.",
+   "correccion": "Su naturaleza jurídica es particular; la clase la explica."
   },
   {
-   "error": "Responder a una crisis con improvisación.",
-   "correccion": "Se preparan escenarios, mensajes y responsables."
+   "error": "Considerar la reconstrucción solo como obra física.",
+   "correccion": "Involucra propiedad, ordenamiento y participación de las personas afectadas."
   },
   {
-   "error": "Publicar sobre una causa en redes sin criterio.",
-   "correccion": "La conducta en redes tiene límites éticos y de reserva."
+   "error": "Hablar de migración climática sin distinguir las categorías.",
+   "correccion": "La protección internacional depende de reglas que se verifican en la fuente."
   }
  ],
  "al_terminar": [
-  "estructurarás un mensaje persuasivo según el auditorio",
-  "construirás una narrativa de caso coherente y veraz",
-  "explicarás riesgos y alternativas al cliente con claridad",
-  "negociarás con método, incluso con asimetría de poder",
-  "comunicarás con medios sin comprometer el caso",
-  "reconocerás sesgos y emociones de quien decide",
-  "aplicarás límites éticos a la persuasión"
+  "describirás el sistema de protección civil y la gestión del riesgo",
+  "explicarás qué permite y qué limita una zona de catástrofe",
+  "distinguirás la responsabilidad del Estado y de los privados",
+  "entenderás los seguros catastróficos y la reparación",
+  "describirás reglas de reconstrucción y ordenamiento territorial",
+  "explicarás el litigio climático y la protección ante el desplazamiento",
+  "reconocerás el estatus jurídico del Cuerpo de Bomberos"
  ],
- "como_estudiar": "Haz el módulo en tres vueltas: mensaje, audiencias y situaciones difíciles. Para cada vuelta, graba o escribe un ejercicio de cinco minutos y evalúalo con una pauta de claridad, veracidad y respeto. Ensaya con compañeros y pide retroalimentación.\n\nEn el laboratorio adversarial somete un discurso generado por IA a una revisión crítica: busca exageraciones y datos sin fuente. La evaluación aplicada pide preparar una intervención ante un tribunal y una comunicación pública sobre el mismo caso. Cierra revisando tu propio portafolio y planificando cómo seguir aprendiendo.",
+ "como_estudiar": "Estudia en tres tiempos: prevención, respuesta y reparación. Para cada tiempo, arma una tabla con actores, obligaciones y controles. Aplica la tabla a un caso FICTICIO de incendio forestal.\n\nEn el laboratorio adversarial verifica en la fuente oficial lo que una IA dice sobre atribuciones de emergencia. La evaluación aplicada pide analizar la responsabilidad en una emergencia con varios actores. Cierra anotando las normas que debes revisar por vigencia.",
  "fuentes": [
   {
-   "nombre": "Poder Judicial",
-   "descripcion": "Comunicación institucional y audiencias",
-   "url": "https://www.pjud.cl"
+   "nombre": "Servicio Nacional de Prevención y Respuesta ante Desastres",
+   "descripcion": "Sistema de gestión del riesgo",
+   "url": "https://www.senapred.cl"
   },
   {
-   "nombre": "Ministerio Público",
-   "descripcion": "Vocería y comunicación de la persecución penal",
-   "url": "https://www.fiscaliadechile.cl"
+   "nombre": "Contraloría General de la República",
+   "descripcion": "Control de actos en emergencia",
+   "url": "https://www.contraloria.cl"
   },
   {
-   "nombre": "Defensoría Penal Pública",
-   "descripcion": "Comunicación de la defensa",
-   "url": "https://www.dpp.cl"
+   "nombre": "Consejo de Defensa del Estado",
+   "descripcion": "Defensa de intereses del Estado en juicios",
+   "url": "https://www.cde.cl"
   },
   {
    "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Normas vigentes y tramitación de proyectos de ley",
+   "descripcion": "Texto vigente de normas de emergencia",
    "url": "https://www.bcn.cl"
+  },
+  {
+   "nombre": "Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos",
+   "descripcion": "Derechos humanos y cambio climático",
+   "url": "https://www.ohchr.org"
   }
  ]
 }

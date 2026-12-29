@@ -46,34 +46,34 @@ El programa **no** te nombra ni te habilita como juez. Te da el marco administra
 
 ## 🗺️ Tu ruta en el programa
 
-**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 07 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-07.md), [Módulo 08 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-08.md) y [Módulo 77 — Ética y deontología profesional](../curriculum/modulos/modulo-77.md). Hazlos primero; el resto se apoya en ellos.
+**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 78 — Ética y deontología profesional](../curriculum/modulos/modulo-78.md). Hazlos primero; el resto se apoya en ellos.
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 13 — Derecho administrativo general**](../curriculum/modulos/modulo-13.md) (clases 13-01 a 13-24). Es el piso del cargo: acto administrativo, procedimiento, recursos y control judicial.
-   Clases clave: [13-06 · Potestades administrativas y discrecionalidad](../curriculum/modulos/modulo-13.md), [13-07 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-13.md), [13-13 · Contencioso administrativo y control judicial](../curriculum/modulos/modulo-13.md)
-2. 📚 [**Módulo 14 — Derecho administrativo sancionador y responsabilidad del Estado**](../curriculum/modulos/modulo-14.md) (clases 14-01 a 14-19). Centro de tu función sancionadora: tipicidad, procedimiento y garantías.
-   Clases clave: [14-02 · Principios del Derecho administrativo sancionador](../curriculum/modulos/modulo-14.md), [14-03 · Tipicidad y legalidad de las infracciones](../curriculum/modulos/modulo-14.md), [14-04 · Procedimiento sancionatorio y garantías](../curriculum/modulos/modulo-14.md)
-3. 📚 [**Módulo 15 — Contratación pública, municipalidades, probidad y Contraloría**](../curriculum/modulos/modulo-15.md) (clases 15-01 a 15-22). Explica municipalidades, ordenanzas, patentes y permisos que sustentan muchas infracciones.
-   Clases clave: [15-07 · Municipalidades: organización y atribuciones](../curriculum/modulos/modulo-15.md), [15-09 · Reclamo de ilegalidad municipal y control de los actos del municipio](../curriculum/modulos/modulo-15.md), [15-11 · Patentes, derechos y permisos municipales](../curriculum/modulos/modulo-15.md)
-4. 📚 [**Módulo 26 — Procesal civil: teoría general y juicio ordinario**](../curriculum/modulos/modulo-26.md) (clases 26-01 a 26-32). Entrega el proceso: competencia, actos procesales, prueba y sentencia.
-   Clases clave: [26-04 · Competencia absoluta y relativa](../curriculum/modulos/modulo-26.md), [26-09 · Actos procesales, plazos y notificaciones](../curriculum/modulos/modulo-26.md), [26-20 · La sentencia: requisitos y clases](../curriculum/modulos/modulo-26.md)
-5. 📚 [**Módulo 56 — Libre competencia y protección del consumidor**](../curriculum/modulos/modulo-56.md) (clases 56-01 a 56-21). Cubre la protección del consumidor, parte relevante de tu competencia.
-   Clases clave: [56-09 · Ley de Protección de los Derechos del Consumidor: ámbito y derechos](../curriculum/modulos/modulo-56.md), [56-10 · Contratos de adhesión y cláusulas abusivas](../curriculum/modulos/modulo-56.md), [56-13 · Servicio Nacional del Consumidor y procedimientos de defensa](../curriculum/modulos/modulo-56.md)
-6. 📚 [**Módulo 59 — Urbanismo, construcción e inmobiliario**](../curriculum/modulos/modulo-59.md) (clases 59-01 a 59-17). Ordena urbanismo y construcción, fuente de infracciones locales.
-   Clases clave: [59-01 · Ley General de Urbanismo y Construcciones y su ordenanza](../curriculum/modulos/modulo-59.md), [59-03 · Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales](../curriculum/modulos/modulo-59.md), [59-09 · Copropiedad inmobiliaria: régimen de condominios y administración](../curriculum/modulos/modulo-59.md)
-7. 📚 [**Módulo 73 — Escritura jurídica y técnica legislativa**](../curriculum/modulos/modulo-73.md) (clases 73-01 a 73-22). Escritura de sentencias: claridad, motivación y lenguaje llano.
-   Clases clave: [73-01 · Claridad, precisión y concisión en el lenguaje jurídico](../curriculum/modulos/modulo-73.md), [73-08 · Redacción de sentencias y motivación de las decisiones](../curriculum/modulos/modulo-73.md), [73-12 · Plain language y lenguaje claro en documentos públicos](../curriculum/modulos/modulo-73.md)
-8. 📚 [**Módulo 75 — Teoría y estrategia de la prueba**](../curriculum/modulos/modulo-75.md) (clases 75-01 a 75-28). Es tu método de decisión: valoración, estándar y sesgos al apreciar la prueba.
-   Clases clave: [75-04 · Sistemas de valoración: prueba legal, libre y sana crítica](../curriculum/modulos/modulo-75.md), [75-05 · Estándares de prueba en materia civil y penal](../curriculum/modulos/modulo-75.md), [75-15 · Sesgos cognitivos y errores en la valoración de la prueba](../curriculum/modulos/modulo-75.md)
+1. 📚 [**Módulo 14 — Derecho administrativo general**](../curriculum/modulos/modulo-14.md) (clases 14-01 a 14-24). Es el piso del cargo: acto administrativo, procedimiento, recursos y control judicial.
+   Clases clave: [14-06 · Potestades administrativas y discrecionalidad](../curriculum/modulos/modulo-14.md), [14-07 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-14.md), [14-13 · Contencioso administrativo y control judicial](../curriculum/modulos/modulo-14.md)
+2. 📚 [**Módulo 15 — Derecho administrativo sancionador y responsabilidad del Estado**](../curriculum/modulos/modulo-15.md) (clases 15-01 a 15-19). Centro de tu función sancionadora: tipicidad, procedimiento y garantías.
+   Clases clave: [15-02 · Principios del Derecho administrativo sancionador](../curriculum/modulos/modulo-15.md), [15-03 · Tipicidad y legalidad de las infracciones](../curriculum/modulos/modulo-15.md), [15-04 · Procedimiento sancionatorio y garantías](../curriculum/modulos/modulo-15.md)
+3. 📚 [**Módulo 16 — Contratación pública, municipalidades, probidad y Contraloría**](../curriculum/modulos/modulo-16.md) (clases 16-01 a 16-22). Explica municipalidades, ordenanzas, patentes y permisos que sustentan muchas infracciones.
+   Clases clave: [16-07 · Municipalidades: organización y atribuciones](../curriculum/modulos/modulo-16.md), [16-09 · Reclamo de ilegalidad municipal y control de los actos del municipio](../curriculum/modulos/modulo-16.md), [16-11 · Patentes, derechos y permisos municipales](../curriculum/modulos/modulo-16.md)
+4. 📚 [**Módulo 27 — Procesal civil: teoría general y juicio ordinario**](../curriculum/modulos/modulo-27.md) (clases 27-01 a 27-32). Entrega el proceso: competencia, actos procesales, prueba y sentencia.
+   Clases clave: [27-04 · Competencia absoluta y relativa](../curriculum/modulos/modulo-27.md), [27-09 · Actos procesales, plazos y notificaciones](../curriculum/modulos/modulo-27.md), [27-20 · La sentencia: requisitos y clases](../curriculum/modulos/modulo-27.md)
+5. 📚 [**Módulo 57 — Libre competencia y protección del consumidor**](../curriculum/modulos/modulo-57.md) (clases 57-01 a 57-21). Cubre la protección del consumidor, parte relevante de tu competencia.
+   Clases clave: [57-09 · Ley de Protección de los Derechos del Consumidor: ámbito y derechos](../curriculum/modulos/modulo-57.md), [57-10 · Contratos de adhesión y cláusulas abusivas](../curriculum/modulos/modulo-57.md), [57-13 · Servicio Nacional del Consumidor y procedimientos de defensa](../curriculum/modulos/modulo-57.md)
+6. 📚 [**Módulo 60 — Urbanismo, construcción e inmobiliario**](../curriculum/modulos/modulo-60.md) (clases 60-01 a 60-17). Ordena urbanismo y construcción, fuente de infracciones locales.
+   Clases clave: [60-01 · Ley General de Urbanismo y Construcciones y su ordenanza](../curriculum/modulos/modulo-60.md), [60-03 · Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales](../curriculum/modulos/modulo-60.md), [60-09 · Copropiedad inmobiliaria: régimen de condominios y administración](../curriculum/modulos/modulo-60.md)
+7. 📚 [**Módulo 74 — Escritura jurídica y técnica legislativa**](../curriculum/modulos/modulo-74.md) (clases 74-01 a 74-22). Escritura de sentencias: claridad, motivación y lenguaje llano.
+   Clases clave: [74-01 · Claridad, precisión y concisión en el lenguaje jurídico](../curriculum/modulos/modulo-74.md), [74-08 · Redacción de sentencias y motivación de las decisiones](../curriculum/modulos/modulo-74.md), [74-12 · Plain language y lenguaje claro en documentos públicos](../curriculum/modulos/modulo-74.md)
+8. 📚 [**Módulo 76 — Teoría y estrategia de la prueba**](../curriculum/modulos/modulo-76.md) (clases 76-01 a 76-28). Es tu método de decisión: valoración, estándar y sesgos al apreciar la prueba.
+   Clases clave: [76-04 · Sistemas de valoración: prueba legal, libre y sana crítica](../curriculum/modulos/modulo-76.md), [76-05 · Estándares de prueba en materia civil y penal](../curriculum/modulos/modulo-76.md), [76-15 · Sesgos cognitivos y errores en la valoración de la prueba](../curriculum/modulos/modulo-76.md)
 
 ### Ampliación
 
-- [Módulo 16 — Transparencia, datos personales y gobierno abierto](../curriculum/modulos/modulo-16.md): datos personales y publicidad de lo que resuelves.
-- [Módulo 18 — Acto jurídico](../curriculum/modulos/modulo-18.md): acto jurídico, para los conflictos contractuales menores.
-- [Módulo 28 — Medios alternativos: negociación, mediación y arbitraje](../curriculum/modulos/modulo-28.md): medios alternativos: conciliación y acuerdos.
-- [Módulo 76 — Profesiones jurídicas y auxiliares de la justicia](../curriculum/modulos/modulo-76.md): profesiones jurídicas y auxiliares de la justicia.
-- [Módulo 74 — Oratoria, alegatos e interrogatorios](../curriculum/modulos/modulo-74.md): oratoria: conducir audiencias con orden y claridad.
+- [Módulo 17 — Transparencia, datos personales y gobierno abierto](../curriculum/modulos/modulo-17.md): datos personales y publicidad de lo que resuelves.
+- [Módulo 19 — Acto jurídico](../curriculum/modulos/modulo-19.md): acto jurídico, para los conflictos contractuales menores.
+- [Módulo 29 — Medios alternativos: negociación, mediación y arbitraje](../curriculum/modulos/modulo-29.md): medios alternativos: conciliación y acuerdos.
+- [Módulo 77 — Profesiones jurídicas y auxiliares de la justicia](../curriculum/modulos/modulo-77.md): profesiones jurídicas y auxiliares de la justicia.
+- [Módulo 75 — Oratoria, alegatos e interrogatorios](../curriculum/modulos/modulo-75.md): oratoria: conducir audiencias con orden y claridad.
 
 ### Práctica
 
@@ -110,9 +110,9 @@ El programa no habilita, no certifica ni sustituye el título profesional o el c
 
 ## 🚀 Siguientes pasos
 
-1. Haz la base común: módulos 01, 07, 08 y 77.
-2. Estudia el módulo 14 y arma un esquema de tipicidad y garantías.
-3. Lee el módulo 75 y ejercita la valoración de prueba con un caso FICTICIO.
+1. Haz la base común: módulos 01, 08, 09 y 78.
+2. Estudia el módulo 15 y arma un esquema de tipicidad y garantías.
+3. Lee el módulo 76 y ejercita la valoración de prueba con un caso FICTICIO.
 4. Redacta una sentencia breve con el laboratorio 4 y revísala con el [Revisor de escritos](../agents/revisor-de-escritos.md).
 5. Verifica una ordenanza con el [Auditor de vigencia](../agents/auditor-de-vigencia.md) y [Ficha de norma](../templates/FICHA_NORMA.md).
 6. Entrega la sentencia FICTICIA y contrástala con la rúbrica.

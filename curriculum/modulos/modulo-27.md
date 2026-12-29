@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 27 · Procesos especiales, recursos y ejecución
+# Módulo 27 · Procesal civil: teoría general y juicio ordinario
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,180 +16,187 @@
 
 ![Módulo 27](../../assets/modulos/modulo-27.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 30 clases (27 de contenido y 3 de cierre) · Clases 27-01–27-30 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 32 clases (29 de contenido y 3 de cierre) · Clases 27-01–27-32 · Jurisdicción principal: Chile
 
 [← Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 28 →](modulo-28.md)
 
 ## 🎯 Objetivo
 
-Conocer los procedimientos especiales, los recursos procesales y la ejecución civil.
+Dominar la jurisdicción, la acción y el desarrollo del juicio ordinario civil.
 
 ## 📖 De qué trata
 
-Completa el proceso civil con lo que ocurre después de la sentencia o fuera del juicio ordinario: procedimientos especiales, recursos y cobro forzado de una deuda. Se estudia con casos FICTICIOS y con la fuente oficial como referencia.
+Muestra cómo se hace valer un derecho ante un tribunal civil, etapa por etapa, desde la demanda hasta la sentencia. Incluye las audiencias, la prueba y el estado de la reforma procesal. Los casos son FICTICIOS y las reglas procesales vigentes se verifican en la fuente oficial.
 
-Este módulo completa el recorrido del proceso civil con los procedimientos que no siguen el juicio ordinario, las vías para revisar una sentencia y la ejecución forzada. Empieza con el procedimiento sumario y otros procedimientos especiales (incluidos los juzgados de policía local), con los juicios de partición y con asuntos no contenciosos.
+Este módulo explica cómo funciona un juicio civil de principio a fin. Parte con la teoría general del proceso: jurisdicción, acción, competencia y organización de los tribunales civiles, con la capacidad procesal y la representación en juicio. Sigue con los actos procesales, plazos y notificaciones, que son el pulso de cualquier procedimiento.
 
-Luego se estudian los recursos: apelación, casación en la forma y en el fondo, recurso de hecho y revisión, con sus requisitos, plazos y efectos. Una parte importante se dedica al juicio ejecutivo: título ejecutivo, requerimiento, embargo, excepciones del ejecutado y cumplimiento incidental de la sentencia. Se ve cómo se realizan los bienes embargados, el remate judicial, la tasación y el cobro de costas.
+El núcleo es el juicio ordinario: demanda, emplazamiento, contestación, réplica y dúplica, conciliación, prueba y sentencia. Con él se estudian los incidentes, la nulidad procesal y el abandono del procedimiento, y de manera destacada la prueba: medios, carga, valoración, presunciones, inspección personal e informe de peritos.
 
-El módulo enseña qué hacer cuando el deudor no paga y cuál es el camino judicial para exigirlo, y también cómo el deudor puede defenderse. Le sirve a quien quiere comprender cómo se cobra una deuda y cómo se defiende quien es ejecutado, y a quien estudia el proceso civil. Todos los casos son FICTICIOS.
+Luego aborda las medidas prejudiciales y cautelares, la cosa juzgada y las costas, la acumulación de autos y de acciones, y cierra con clases prácticas sobre comparendos y audiencias, diligencias prejudiciales y gestiones preparatorias, y con el manejo de lagunas procesales y supletoriedad entre procedimientos. Es el módulo que traduce los derechos sustantivos en acciones concretas ante un tribunal.
 
 ![Recorrido de las clases del módulo 27](../../assets/modulos/modulo-27-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Continúa directamente a Procesal civil: teoría general y juicio ordinario, de donde toma plazos, notificaciones, prueba y cosa juzgada. Sin eso, la ejecución parece un conjunto de trámites sueltos.
+Requiere Personas y bienes, Acto jurídico y Obligaciones: el proceso civil existe para hacer valer los derechos que esas materias definen. Sin saber qué es una obligación, cuesta entender qué se demanda y qué se prueba.
 
-También se apoya en Obligaciones, porque el juicio ejecutivo parte de un crédito; en Derechos reales, por el embargo y la realización de bienes; y habilita a Medios alternativos y a las materias de insolvencia y de práctica profesional. Es el cierre del bloque procesal civil y el paso previo a las materias de insolvencia y de práctica.
+Habilita Procesos especiales, recursos y ejecución, que continúa con otros procedimientos y con las vías de impugnación; Medios alternativos de solución de conflictos, que presentan salidas al juicio; y todos los módulos de litigación en la práctica profesional. Por eso aparece después de la teoría civil y antes de los procedimientos especiales.
 
 ## 🧰 Antes de empezar
 
-Conviene dominar antes los conceptos de demanda, notificación y prueba. En este módulo los plazos son críticos, y errar uno puede tener consecuencias graves; se verifican siempre en la fuente oficial vigente.
+No necesitas haber pisado un tribunal. Piensa un juicio como una conversación ordenada por reglas: alguien pide algo, el otro responde, ambos prueban y el juez decide. Ten claro que en este módulo se estudian reglas del proceso, no estrategias para ganar a cualquier costo.
 
-Piensa el módulo como una pregunta práctica: «si alguien no paga lo que debe, ¿qué hago y en qué orden?». Tendrás que mantener una mirada doble: la del acreedor y la del deudor, porque cada trámite tiene su defensa. Los ejemplos son FICTICIOS.
+Anota siempre en tu esquema los plazos y las notificaciones como parte esencial: un buen derecho puede perderse por un plazo mal contado. Las normas exactas y los plazos se verifican en la fuente oficial vigente al desarrollar cada clase. Todos los casos son FICTICIOS.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-27-01"></a>
-- **27-01 · [Procedimiento sumario 📄](../clases/27/27-01.md)** — Explica cuándo se usa este procedimiento más breve que el ordinario y cómo se tramita; las reglas vigentes se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 26-32](modulo-26.md#clase-26-32) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-02 →](#clase-27-02)</sub>
+- **27-01 · [Jurisdicción: concepto, características y límites 📄](../clases/27/27-01.md)** — Explica qué es la facultad de resolver conflictos y sus límites. Sirve para distinguir el rol del juez del de otras autoridades.  
+  <sub>[← 26-19](modulo-26.md#clase-26-19) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-02 →](#clase-27-02)</sub>
 <a id="clase-27-02"></a>
-- **27-02 · [Procedimiento de menor cuantía y de mínima cuantía 📄](../clases/27/27-02.md)** — Presenta los procedimientos para asuntos de menor monto y cómo se diferencian.  
+- **27-02 · [Acción, pretensión y proceso 📄](../clases/27/27-02.md)** — Distingue el derecho a pedir justicia, lo que se pide y el procedimiento. Se ilustra con una demanda FICTICIA.  
   <sub>[← 27-01](#clase-27-01) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-03 →](#clase-27-03)</sub>
 <a id="clase-27-03"></a>
-- **27-03 · [Juzgados de policía local: competencia y procedimiento 📄](../clases/27/27-03.md)** — Explica qué asuntos conocen estos juzgados y cómo funciona su procedimiento.  
+- **27-03 · [Organización de los tribunales civiles 📄](../clases/27/27-03.md)** — Presenta los tribunales que conocen asuntos civiles y cómo se relacionan entre sí; su estructura se verifica en la fuente oficial al desarrollar la clase.  
   <sub>[← 27-02](#clase-27-02) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-04 →](#clase-27-04)</sub>
 <a id="clase-27-04"></a>
-- **27-04 · [Procedimientos especiales en materia de arrendamiento 📄](../clases/27/27-04.md)** — Presenta los procedimientos para reclamar por contratos de arrendamiento. Sirve para saber qué vía usar.  
+- **27-04 · [Competencia absoluta y relativa 📄](../clases/27/27-04.md)** — Explica cómo se determina qué tribunal debe conocer un caso, por materia y cuantía (absoluta) y por territorio (relativa); los criterios se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 27-03](#clase-27-03) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-05 →](#clase-27-05)</sub>
 <a id="clase-27-05"></a>
-- **27-05 · [Juicios de partición 📄](../clases/27/27-05.md)** — Explica cómo se dividen los bienes comunes por vía judicial. Se ilustra con una partición FICTICIA.  
+- **27-05 · [Prórroga de competencia e incompetencia 📄](../clases/27/27-05.md)** — Explica cuándo las partes pueden acordar el tribunal y qué ocurre si uno no es competente.  
   <sub>[← 27-04](#clase-27-04) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-06 →](#clase-27-06)</sub>
 <a id="clase-27-06"></a>
-- **27-06 · [Procedimientos no contenciosos o actos judiciales no contenciosos 📄](../clases/27/27-06.md)** — Presenta los trámites en que no hay conflicto entre partes y el juez interviene a petición de una persona.  
+- **27-06 · [Las partes y el patrocinio 📄](../clases/27/27-06.md)** — Presenta quiénes intervienen en el proceso y por qué se exige un abogado patrocinante; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 27-05](#clase-27-05) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-07 →](#clase-27-07)</sub>
 <a id="clase-27-07"></a>
-- **27-07 · [Procedimientos especiales: interdictos, jactancia, juicio de cuentas y juicio de hacienda 📄](../clases/27/27-07.md)** — Presenta estas figuras especiales y para qué sirve cada una; su vigencia se verifica en la fuente oficial al desarrollar la clase.  
+- **27-07 · [Capacidad procesal y representación en juicio 📄](../clases/27/27-07.md)** — Explica quién puede actuar en juicio por sí y quién necesita representante, y cómo se acredita la representación, con ejemplos FICTICIOS.  
   <sub>[← 27-06](#clase-27-06) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-08 →](#clase-27-08)</sub>
 <a id="clase-27-08"></a>
-- **27-08 · [Recurso de reposición 📄](../clases/27/27-08.md)** — Explica qué resoluciones puede pedirse reconsiderar al mismo juez y en qué plazo.  
+- **27-08 · [Principios formativos del procedimiento 📄](../clases/27/27-08.md)** — Presenta los principios que ordenan el procedimiento y qué consecuencias tienen. Sirve para interpretar las reglas procesales.  
   <sub>[← 27-07](#clase-27-07) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-09 →](#clase-27-09)</sub>
 <a id="clase-27-09"></a>
-- **27-09 · [Recurso de apelación 📄](../clases/27/27-09.md)** — Explica cómo se pide revisión a un tribunal superior y qué se puede discutir.  
+- **27-09 · [Actos procesales, plazos y notificaciones 📄](../clases/27/27-09.md)** — Explica cómo se cuentan los plazos y cómo se avisa a las partes de las resoluciones.  
   <sub>[← 27-08](#clase-27-08) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-10 →](#clase-27-10)</sub>
 <a id="clase-27-10"></a>
-- **27-10 · [Recurso de casación en la forma 📄](../clases/27/27-10.md)** — Presenta los vicios de forma que permiten anular una sentencia. Sirve para entender los límites de este recurso.  
+- **27-10 · [Demanda y requisitos 📄](../clases/27/27-10.md)** — Explica qué debe contener la demanda y cómo se presenta. Se revisa una demanda FICTICIA.  
   <sub>[← 27-09](#clase-27-09) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-11 →](#clase-27-11)</sub>
 <a id="clase-27-11"></a>
-- **27-11 · [Recurso de casación en el fondo 📄](../clases/27/27-11.md)** — Presenta cómo se impugna una sentencia por error de derecho. Se explican su finalidad y sus requisitos.  
+- **27-11 · [Emplazamiento y contestación de la demanda 📄](../clases/27/27-11.md)** — Explica cómo se notifica la demanda al demandado y cómo responde. Se muestran los efectos de no contestar.  
   <sub>[← 27-10](#clase-27-10) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-12 →](#clase-27-12)</sub>
 <a id="clase-27-12"></a>
-- **27-12 · [Recurso de queja y de revisión 📄](../clases/27/27-12.md)** — Explica el recurso de queja, que se dirige contra faltas o abusos graves de los jueces, y nombra el de revisión solo como idea general; el de revisión se estudia con detalle en su propia clase.  
+- **27-12 · [Excepciones dilatorias y perentorias 📄](../clases/27/27-12.md)** — Distingue estas defensas por su objeto y por el momento en que se plantean.  
   <sub>[← 27-11](#clase-27-11) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-13 →](#clase-27-13)</sub>
 <a id="clase-27-13"></a>
-- **27-13 · [Juicio ejecutivo: título ejecutivo y requerimiento 📄](../clases/27/27-13.md)** — Explica qué es un título que permite cobrar y cómo se inicia el cobro. Se ve un ejemplo FICTICIO.  
+- **27-13 · [Incidentes, nulidad procesal y abandono del procedimiento 📄](../clases/27/27-13.md)** — Presenta cómo se resuelven cuestiones accesorias, se declaran nulidades y se termina un proceso por inactividad.  
   <sub>[← 27-12](#clase-27-12) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-14 →](#clase-27-14)</sub>
 <a id="clase-27-14"></a>
-- **27-14 · [Preparación de la vía ejecutiva y medidas prejudiciales ejecutivas 📄](../clases/27/27-14.md)** — Presenta trámites previos para preparar un cobro ejecutivo y asegurar bienes.  
+- **27-14 · [Réplica, dúplica y conciliación 📄](../clases/27/27-14.md)** — Explica los escritos que siguen a la contestación y cómo se intenta un acuerdo en el juicio. Sirve para ver las etapas siguientes.  
   <sub>[← 27-13](#clase-27-13) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-15 →](#clase-27-15)</sub>
 <a id="clase-27-15"></a>
-- **27-15 · [Excepciones del juicio ejecutivo 📄](../clases/27/27-15.md)** — Presenta las defensas con que puede oponerse el deudor ejecutado y el plazo para hacerlo; se verifican en la fuente oficial al desarrollar la clase.  
+- **27-15 · [Prueba: carga y medios de prueba 📄](../clases/27/27-15.md)** — Explica quién debe probar qué (carga de la prueba) y cuáles son los medios de prueba que admite la ley; la regulación vigente se verifica en la fuente oficial al desarrollar la clase.  
   <sub>[← 27-14](#clase-27-14) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-16 →](#clase-27-16)</sub>
 <a id="clase-27-16"></a>
-- **27-16 · [Embargo y bienes inembargables 📄](../clases/27/27-16.md)** — Explica cómo se afectan bienes del deudor para asegurar el pago y cuáles la ley no permite embargar, con ejemplos FICTICIOS.  
+- **27-16 · [Prueba instrumental, testimonial y confesional 📄](../clases/27/27-16.md)** — Presenta estos tres medios de prueba, cómo se ofrecen y cómo se practican, con ejemplos FICTICIOS.  
   <sub>[← 27-15](#clase-27-15) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-17 →](#clase-27-17)</sub>
 <a id="clase-27-17"></a>
-- **27-17 · [Realización de bienes embargados 📄](../clases/27/27-17.md)** — Presenta las formas generales de convertir en dinero los bienes embargados y quiénes intervienen, antes de entrar al detalle de la subasta.  
+- **27-17 · [Presunciones, inspección personal e informe de peritos 📄](../clases/27/27-17.md)** — Presenta las presunciones, la inspección del tribunal y el informe de peritos, y cómo se valoran como medios de prueba.  
   <sub>[← 27-16](#clase-27-16) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-18 →](#clase-27-18)</sub>
 <a id="clase-27-18"></a>
-- **27-18 · [Tercerías 📄](../clases/27/27-18.md)** — Explica cómo un tercero ajeno a la deuda reclama derechos sobre los bienes embargados y qué tipos de tercería existen; se verifican en la fuente oficial al desarrollar la clase.  
+- **27-18 · [Apreciación de la prueba 📄](../clases/27/27-18.md)** — Explica cómo el juez evalúa la prueba y qué sistemas existen. Sirve para ver cómo se estructura un argumento sobre los hechos.  
   <sub>[← 27-17](#clase-27-17) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-19 →](#clase-27-19)</sub>
 <a id="clase-27-19"></a>
-- **27-19 · [Cumplimiento incidental de la sentencia 📄](../clases/27/27-19.md)** — Explica cómo se hace cumplir una sentencia civil dentro del mismo proceso. Sirve para ver el paso del fallo a su cumplimiento.  
+- **27-19 · [Medidas prejudiciales y cautelares 📄](../clases/27/27-19.md)** — Presenta medidas para asegurar un derecho antes o durante el juicio. Se explican sus requisitos y su control.  
   <sub>[← 27-18](#clase-27-18) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-20 →](#clase-27-20)</sub>
 <a id="clase-27-20"></a>
-- **27-20 · [Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer 📄](../clases/27/27-20.md)** — Presenta las medidas con que se exige cumplir obligaciones que no consisten en pagar dinero y qué puede pedir el acreedor si el deudor no cumple.  
+- **27-20 · [La sentencia: requisitos y clases 📄](../clases/27/27-20.md)** — Explica el contenido de la sentencia y las formas en que puede terminar el juicio. Se revisa una sentencia FICTICIA.  
   <sub>[← 27-19](#clase-27-19) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-21 →](#clase-27-21)</sub>
 <a id="clase-27-21"></a>
-- **27-21 · [Recurso de hecho 📄](../clases/27/27-21.md)** — Explica este recurso para el caso en que el tribunal niega otro recurso que la parte considera procedente; las reglas se verifican en la fuente oficial al desarrollar la clase.  
+- **27-21 · [Cosa juzgada y costas 📄](../clases/27/27-21.md)** — Explica cuándo una sentencia ya no puede discutirse y quién paga los gastos.  
   <sub>[← 27-20](#clase-27-20) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-22 →](#clase-27-22)</sub>
 <a id="clase-27-22"></a>
-- **27-22 · [Recurso de revisión de sentencias firmes: causales y tramitación 📄](../clases/27/27-22.md)** — Estudia en detalle cuándo puede pedirse revisar una sentencia ya firme, qué causales lo permiten y cómo se tramita; las causales exactas se verifican en la fuente oficial al desarrollar la clase.  
+- **27-22 · [Implicancias y recusaciones de los jueces 📄](../clases/27/27-22.md)** — Presenta las causas por las que un juez no puede conocer un caso y cómo se piden.  
   <sub>[← 27-21](#clase-27-21) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-23 →](#clase-27-23)</sub>
 <a id="clase-27-23"></a>
-- **27-23 · [Remate judicial: bases, subasta y adjudicación como actuación procesal 📄](../clases/27/27-23.md)** — Se centra en la subasta como actuación procesal: elaboración de las bases, publicidad, desarrollo del remate y adjudicación, con un ejemplo FICTICIO.  
+- **27-23 · [Acumulación de autos y de acciones 📄](../clases/27/27-23.md)** — Explica cómo reunir varios procesos o varias demandas para resolverlos juntos.  
   <sub>[← 27-22](#clase-27-22) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-24 →](#clase-27-24)</sub>
 <a id="clase-27-24"></a>
-- **27-24 · [Apremios y desacato en la ejecución: comparación con el contempt estadounidense 📄](../clases/27/27-24.md)** — Compara cómo se sanciona el incumplimiento de una orden judicial en Chile con el desacato (contempt) del sistema estadounidense, aclarando que la comparación no importa reglas ajenas al Derecho chileno.  
+- **27-24 · [Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba 📄](../clases/27/27-24.md)** — Enseña a preparar y conducir los comparendos en que se intenta la conciliación y se rinde la prueba, con un caso FICTICIO.  
   <sub>[← 27-23](#clase-27-23) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-25 →](#clase-27-25)</sub>
 <a id="clase-27-25"></a>
-- **27-25 · [Tasación y cobro de costas procesales 📄](../clases/27/27-25.md)** — Explica cómo se determinan y se cobran los gastos del proceso; los criterios se verifican en la fuente oficial al desarrollar la clase.  
+- **27-25 · [Comparendos y audiencias del procedimiento civil: conciliación, contestación y prueba 📄](../clases/27/27-25.md)** — Compara cómo se ordenan las actuaciones según la etapa (contestación, conciliación y prueba) y qué consecuencias puede tener no comparecer o no probar a tiempo; las reglas exactas se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 27-24](#clase-27-24) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-26 →](#clase-27-26)</sub>
 <a id="clase-27-26"></a>
-- **27-26 · [Liquidación de obligaciones, reajustes e intereses en la ejecución 📄](../clases/27/27-26.md)** — Explica cómo se calculan las deudas al momento de cobrar. Se hace un cálculo FICTICIO simple.  
+- **27-26 · [Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos 📄](../clases/27/27-26.md)** — Presenta cómo se practican la absolución de posiciones, la declaración de testigos y la exhibición de documentos, y qué efectos pueden tener, con ejemplos FICTICIOS.  
   <sub>[← 27-25](#clase-27-25) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-27 →](#clase-27-27)</sub>
 <a id="clase-27-27"></a>
-- **27-27 · [Diligencias de ejecución: remate, lanzamiento, embargo y retiro de bienes 📄](../clases/27/27-27.md)** — Enseña las actuaciones materiales de la ejecución (embargo, retiro de bienes, lanzamiento) y quiénes intervienen en cada una, con un caso FICTICIO; el remate tiene su propia clase.  
+- **27-27 · [Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución 📄](../clases/27/27-27.md)** — Explica las actuaciones que se piden antes del juicio, como solicitar una diligencia, citar a la contraparte y rendir caución; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 27-26](#clase-27-26) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-28 →](#clase-27-28)</sub>
 <a id="clase-27-28"></a>
-- **27-28 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/27/27-28.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **27-28 · [Reforma procesal civil y su efecto en las audiencias: estado de la reforma 📄](../clases/27/27-28.md)** — Explica el estado de la reforma de la justicia civil y cómo podría cambiar el proceso.  
   <sub>[← 27-27](#clase-27-27) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-29 →](#clase-27-29)</sub>
 <a id="clase-27-29"></a>
-- **27-29 · [Evaluación aplicada 📄](../clases/27/27-29.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **27-29 · [Lagunas procesales y supletoriedad entre procedimientos 📄](../clases/27/27-29.md)** — Explica qué se hace cuando el procedimiento no regula un asunto y qué normas se aplican por supletoriedad. Sirve para razonar con fundamento.  
   <sub>[← 27-28](#clase-27-28) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-30 →](#clase-27-30)</sub>
 <a id="clase-27-30"></a>
-- **27-30 · [Integración y control de vigencia 📄](../clases/27/27-30.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 27-29](#clase-27-29) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [28-01 →](modulo-28.md#clase-28-01)</sub>
+- **27-30 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/27/27-30.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 27-29](#clase-27-29) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-31 →](#clase-27-31)</sub>
+<a id="clase-27-31"></a>
+- **27-31 · [Evaluación aplicada 📄](../clases/27/27-31.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 27-30](#clase-27-30) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-32 →](#clase-27-32)</sub>
+<a id="clase-27-32"></a>
+- **27-32 · [Integración y control de vigencia 📄](../clases/27/27-32.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 27-31](#clase-27-31) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [28-01 →](modulo-28.md#clase-28-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Título ejecutivo
+### Jurisdicción y competencia
 
-Es un documento al que la ley da fuerza para exigir el pago sin pasar por un juicio largo. Como un pagaré FICTICIO: si cumple los requisitos, abre la vía rápida.
+La jurisdicción es el poder de resolver conflictos; la competencia determina qué tribunal concreto debe conocer cada asunto. Es como un edificio FICTICIO con muchos mostradores: cada uno atiende ciertos trámites.
 
-### Embargo
+### Acción y pretensión
 
-Es la medida por la cual ciertos bienes del deudor quedan afectos al pago de la deuda. No es sinónimo de perder el bien, sino de asegurarlo para su eventual realización.
+La acción es el derecho de acudir al tribunal; la pretensión es lo que concretamente se pide. Para que una demanda prospere, debe tener fundamento y ser presentada en el momento y ante el tribunal correctos.
 
-### Excepciones del ejecutado
+### Plazos y notificaciones
 
-Son las defensas que el deudor puede oponer en el juicio ejecutivo. Tienen causas y plazos limitados.
+Son los tiempos y las formas en que las partes toman conocimiento de lo que ocurre en el juicio. Su incumplimiento puede producir pérdida de derechos o nulidad.
 
-### Recursos
+### Carga de la prueba
 
-Son los medios para pedir que se revise una resolución: apelación, casación y otros. Cada uno tiene objetivos, requisitos y plazos propios.
+Quien alega un hecho debe probarlo. La ley establece medios de prueba y reglas de valoración.
 
-### Remate
+### Cosa juzgada
 
-Es la venta pública y forzada de bienes embargados para pagar la deuda. Tiene reglas de publicidad, postura y adjudicación.
+Es el efecto de una sentencia firme que impide volver a discutir lo mismo entre las mismas partes. Aporta certeza y cierra el conflicto.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que cualquier papel es título ejecutivo | Solo lo son los que la ley señala y que cumplen requisitos. |
-| Apelar fuera de plazo | Los plazos de los recursos son breves y se verifican en la fuente oficial. |
-| Confundir casación con apelación | Tienen causales y finalidades distintas. |
-| Olvidar las excepciones del deudor | Quien ejecuta debe prever las defensas posibles. |
-| Pensar que el embargo extingue la deuda | Solo asegura bienes; la deuda se paga con el producto de su realización. |
-| Pensar que el remate es informal | Tiene reglas estrictas de publicidad y de procedimiento. |
+| Creer que el juicio civil comienza con una audiencia | En el procedimiento civil que se estudia aquí se inicia con la demanda escrita y su notificación; antes hay requisitos previos. Si la reforma procesal cambia esto, se verifica en la fuente oficial. |
+| Contar mal los plazos | Hay reglas de cómputo; se verifican en fuente oficial. |
+| Pensar que toda prueba vale igual | Hay medios de prueba con reglas de admisión y valoración. |
+| Ignorar las medidas cautelares | Pueden ser decisivas para asegurar el resultado del juicio. |
+| Confundir nulidad procesal con apelación | Son remedios distintos con requisitos propios. |
+| Olvidar las costas | El juicio puede implicar condena al pago de costas. |
 
 ## ✅ Al terminar podrás
 
-- Distinguirás el procedimiento ordinario de los procedimientos especiales.
-- Explicarás los recursos principales y su finalidad.
-- Seguirás las etapas de un juicio ejecutivo ficticio.
-- Reconocerás las excepciones que puede oponer el ejecutado.
-- Describirás cómo se embarga y se realiza un bien.
-- Entenderás el cumplimiento de sentencias y el cobro de costas.
+- Explicarás jurisdicción, acción y competencia.
+- Seguirás las etapas del juicio ordinario desde la demanda hasta la sentencia.
+- Identificarás actos procesales, plazos y notificaciones correctas.
+- Distinguirás los medios de prueba y su valoración.
+- Reconocerás cuándo pedir medidas prejudiciales o cautelares.
+- Explicarás cosa juzgada, costas y acumulación.
+- Resolverás lagunas procesales usando la supletoriedad.
 
 ## 📚 Cómo estudiar el módulo
 
-Haz dos esquemas: uno de recursos (cuál, contra qué resolución, ante quién, plazo en la fuente oficial) y otro del juicio ejecutivo (título, requerimiento, embargo, excepciones, remate, pago). Hazlos desde el punto de vista del acreedor y luego desde el del deudor.
+Haz una línea de tiempo del juicio ordinario con los actos de cada parte y del tribunal. Colócale plazos de forma genérica, sin cifras: verifícalos en la fuente oficial. Luego simula un juicio FICTICIO de cobro de una deuda inventada con roles claros: demandante, demandado y juez.
 
-Con un pagaré FICTICIO, recorre todo el camino de cobro. Luego plantea tres excepciones posibles y analiza cómo se contestarían. Usa el laboratorio para reproducir estos pasos y la evaluación de cierre para comprobar que distingues recursos y etapas. Verifica los textos y los plazos en la fuente oficial, con fecha de consulta.
+Redacta, a modo de ejercicio, el esquema de una demanda y de una contestación con sus partes (identificación, hechos, derecho, petitorio). Usa el laboratorio para la práctica y la evaluación de cierre para comprobar que ordenas bien las etapas. Todo texto legal citado se consulta en la fuente oficial con fecha de consulta.
 
 ## 🏛️ Fuentes del módulo
 
@@ -197,10 +204,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Poder Judicial de Chile](https://www.pjud.cl) | Organización de tribunales civiles y de policía local. |
-| [Oficina Judicial Virtual](https://oficinajudicialvirtual.pjud.cl) | Tramitación electrónica de causas. |
-| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Normas procesales y de ejecución con texto actualizado. |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas del sector justicia; las reglas de ejecución se consultan en Ley Chile. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Organización y funcionamiento de los tribunales civiles. |
+| [Oficina Judicial Virtual](https://oficinajudicialvirtual.pjud.cl) | Consulta y tramitación de causas civiles. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Normas procesales con texto actualizado. |
+| [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación oficial de cambios procesales. |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Acceso a la justicia y políticas del sector justicia; el estado de la reforma procesal civil se verifica en la fuente oficial. |
 
 ## 🔗 Dónde encaja
 
@@ -208,7 +216,9 @@ Este módulo pertenece al [bloque C](../bloques/C/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 26 · Procesal civil: teoría general y juicio ordinario](modulo-26.md)
+- [Módulo 18 · Personas y bienes](modulo-18.md)
+- [Módulo 19 · Acto jurídico](modulo-19.md)
+- [Módulo 20 · Obligaciones](modulo-20.md)
 
 ## 📚 Clases
 
@@ -216,171 +226,200 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 27-01 | [Procedimiento sumario](../clases/27/27-01.md) | contenido | borrador |
-| 27-02 | [Procedimiento de menor cuantía y de mínima cuantía](../clases/27/27-02.md) | contenido | borrador |
-| 27-03 | [Juzgados de policía local: competencia y procedimiento](../clases/27/27-03.md) | contenido | borrador |
-| 27-04 | [Procedimientos especiales en materia de arrendamiento](../clases/27/27-04.md) | contenido | borrador |
-| 27-05 | [Juicios de partición](../clases/27/27-05.md) | contenido | borrador |
-| 27-06 | [Procedimientos no contenciosos o actos judiciales no contenciosos](../clases/27/27-06.md) | contenido | borrador |
-| 27-07 | [Procedimientos especiales: interdictos, jactancia, juicio de cuentas y juicio de hacienda](../clases/27/27-07.md) | contenido | borrador |
-| 27-08 | [Recurso de reposición](../clases/27/27-08.md) | contenido | borrador |
-| 27-09 | [Recurso de apelación](../clases/27/27-09.md) | contenido | borrador |
-| 27-10 | [Recurso de casación en la forma](../clases/27/27-10.md) | contenido | borrador |
-| 27-11 | [Recurso de casación en el fondo](../clases/27/27-11.md) | contenido | borrador |
-| 27-12 | [Recurso de queja y de revisión](../clases/27/27-12.md) | contenido | borrador |
-| 27-13 | [Juicio ejecutivo: título ejecutivo y requerimiento](../clases/27/27-13.md) | contenido | borrador |
-| 27-14 | [Preparación de la vía ejecutiva y medidas prejudiciales ejecutivas](../clases/27/27-14.md) | contenido | borrador |
-| 27-15 | [Excepciones del juicio ejecutivo](../clases/27/27-15.md) | contenido | borrador |
-| 27-16 | [Embargo y bienes inembargables](../clases/27/27-16.md) | contenido | borrador |
-| 27-17 | [Realización de bienes embargados](../clases/27/27-17.md) | contenido | borrador |
-| 27-18 | [Tercerías](../clases/27/27-18.md) | contenido | borrador |
-| 27-19 | [Cumplimiento incidental de la sentencia](../clases/27/27-19.md) | contenido | borrador |
-| 27-20 | [Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer](../clases/27/27-20.md) | contenido | borrador |
-| 27-21 | [Recurso de hecho](../clases/27/27-21.md) | contenido | borrador |
-| 27-22 | [Recurso de revisión de sentencias firmes: causales y tramitación](../clases/27/27-22.md) | contenido | borrador |
-| 27-23 | [Remate judicial: bases, subasta y adjudicación como actuación procesal](../clases/27/27-23.md) | contenido | borrador |
-| 27-24 | [Apremios y desacato en la ejecución: comparación con el contempt estadounidense](../clases/27/27-24.md) | contenido | borrador |
-| 27-25 | [Tasación y cobro de costas procesales](../clases/27/27-25.md) | contenido | borrador |
-| 27-26 | [Liquidación de obligaciones, reajustes e intereses en la ejecución](../clases/27/27-26.md) | contenido | borrador |
-| 27-27 | [Diligencias de ejecución: remate, lanzamiento, embargo y retiro de bienes](../clases/27/27-27.md) | contenido | borrador |
-| 27-28 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/27/27-28.md) | cierre | borrador |
-| 27-29 | [Evaluación aplicada](../clases/27/27-29.md) | cierre | borrador |
-| 27-30 | [Integración y control de vigencia](../clases/27/27-30.md) | cierre | borrador |
+| 27-01 | [Jurisdicción: concepto, características y límites](../clases/27/27-01.md) | contenido | borrador |
+| 27-02 | [Acción, pretensión y proceso](../clases/27/27-02.md) | contenido | borrador |
+| 27-03 | [Organización de los tribunales civiles](../clases/27/27-03.md) | contenido | borrador |
+| 27-04 | [Competencia absoluta y relativa](../clases/27/27-04.md) | contenido | borrador |
+| 27-05 | [Prórroga de competencia e incompetencia](../clases/27/27-05.md) | contenido | borrador |
+| 27-06 | [Las partes y el patrocinio](../clases/27/27-06.md) | contenido | borrador |
+| 27-07 | [Capacidad procesal y representación en juicio](../clases/27/27-07.md) | contenido | borrador |
+| 27-08 | [Principios formativos del procedimiento](../clases/27/27-08.md) | contenido | borrador |
+| 27-09 | [Actos procesales, plazos y notificaciones](../clases/27/27-09.md) | contenido | borrador |
+| 27-10 | [Demanda y requisitos](../clases/27/27-10.md) | contenido | borrador |
+| 27-11 | [Emplazamiento y contestación de la demanda](../clases/27/27-11.md) | contenido | borrador |
+| 27-12 | [Excepciones dilatorias y perentorias](../clases/27/27-12.md) | contenido | borrador |
+| 27-13 | [Incidentes, nulidad procesal y abandono del procedimiento](../clases/27/27-13.md) | contenido | borrador |
+| 27-14 | [Réplica, dúplica y conciliación](../clases/27/27-14.md) | contenido | borrador |
+| 27-15 | [Prueba: carga y medios de prueba](../clases/27/27-15.md) | contenido | borrador |
+| 27-16 | [Prueba instrumental, testimonial y confesional](../clases/27/27-16.md) | contenido | borrador |
+| 27-17 | [Presunciones, inspección personal e informe de peritos](../clases/27/27-17.md) | contenido | borrador |
+| 27-18 | [Apreciación de la prueba](../clases/27/27-18.md) | contenido | borrador |
+| 27-19 | [Medidas prejudiciales y cautelares](../clases/27/27-19.md) | contenido | borrador |
+| 27-20 | [La sentencia: requisitos y clases](../clases/27/27-20.md) | contenido | borrador |
+| 27-21 | [Cosa juzgada y costas](../clases/27/27-21.md) | contenido | borrador |
+| 27-22 | [Implicancias y recusaciones de los jueces](../clases/27/27-22.md) | contenido | borrador |
+| 27-23 | [Acumulación de autos y de acciones](../clases/27/27-23.md) | contenido | borrador |
+| 27-24 | [Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba](../clases/27/27-24.md) | contenido | borrador |
+| 27-25 | [Comparendos y audiencias del procedimiento civil: conciliación, contestación y prueba](../clases/27/27-25.md) | contenido | borrador |
+| 27-26 | [Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos](../clases/27/27-26.md) | contenido | borrador |
+| 27-27 | [Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución](../clases/27/27-27.md) | contenido | borrador |
+| 27-28 | [Reforma procesal civil y su efecto en las audiencias: estado de la reforma](../clases/27/27-28.md) | contenido | borrador |
+| 27-29 | [Lagunas procesales y supletoriedad entre procedimientos](../clases/27/27-29.md) | contenido | borrador |
+| 27-30 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/27/27-30.md) | cierre | borrador |
+| 27-31 | [Evaluación aplicada](../clases/27/27-31.md) | cierre | borrador |
+| 27-32 | [Integración y control de vigencia](../clases/27/27-32.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
-125 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+152 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
 
-- **[accederse provisionalmente](../../docs/glosarios/letra-a.md):** Conceder lo pedido por adelantado y revisable.
-- **[actos judiciales no contenciosos](../../docs/glosarios/letra-a.md):** Gestiones ante el juez en que no hay conflicto.
+- **[abandono del procedimiento](../../docs/glosarios/letra-a.md):** Fin del juicio por falta de actividad de las partes.
+- **[absolución de posiciones](../../docs/glosarios/letra-a.md):** Interrogatorio que una parte hace a otra.
+- **[acción de cosa juzgada](../../docs/glosarios/letra-a.md):** Poder pedir que se cumpla lo ya fallado.
+- **[acciones compatibles](../../docs/glosarios/letra-a.md):** Las que pueden acogerse a la vez.
+- **[acciones subsidiarias](../../docs/glosarios/letra-a.md):** La segunda se examina solo si se rechaza la primera.
+- **[acto de administración](../../docs/glosarios/letra-a.md):** Es el que busca conservar o hacer producir los bienes, como arrendar una casa.
+- **[acto de disposición](../../docs/glosarios/letra-a.md):** Es el que cambia la propiedad de un bien, como venderlo o regalarlo.
+- **[acto procesal](../../docs/glosarios/letra-a.md):** Acto que produce efectos en un juicio.
+- **[actor](../../docs/glosarios/letra-a.md):** Quien demanda.
+- **[acumulación de acciones](../../docs/glosarios/letra-a.md):** Reunir varias peticiones en una sola demanda.
+- **[acumulación de autos](../../docs/glosarios/letra-a.md):** Reunir varios juicios en uno solo.
+- **[agente oficioso procesal](../../docs/glosarios/letra-a.md):** Quien comparece por otro sin poder, para que este no sufra un perjuicio.
 - **[alucinación de la inteligencia artificial](../../docs/glosarios/letra-a.md):** Cuando un sistema de inteligencia artificial inventa algo y lo presenta como cierto.
-- **[ampliación del embargo](../../docs/glosarios/letra-a.md):** Embargar más bienes porque no alcanzan.
-- **[apelación (civil)](../../docs/glosarios/letra-a.md):** Pedir a un tribunal superior que revise un fallo.
-- **[apelación denegada](../../docs/glosarios/letra-a.md):** Cuando el tribunal no concede la apelación presentada.
-- **[apelación subsidiaria](../../docs/glosarios/letra-a.md):** Apelación que opera si no se acoge la reposición.
-- **[apelado](../../docs/glosarios/letra-a.md):** La parte contraria a quien apela.
-- **[apelante](../../docs/glosarios/letra-a.md):** Quien apela.
-- **[apremio coercitivo](../../docs/glosarios/letra-a.md):** Medida para doblegar una resistencia actual.
-- **[arresto como apremio](../../docs/glosarios/letra-a.md):** Privación breve de libertad para forzar el cumplimiento.
-- **[auxilio de la fuerza pública](../../docs/glosarios/letra-a.md):** Apoyo policial para cumplir una orden del juez.
-- **[bases del remate](../../docs/glosarios/letra-b.md):** Condiciones de la venta en subasta.
-- **[bienes inembargables](../../docs/glosarios/letra-b.md):** Bienes que la ley no permite retener por deudas.
-- **[capital](../../docs/glosarios/letra-c.md):** La suma que se debe, sin intereses ni reajustes.
-- **[carta certificada](../../docs/glosarios/letra-c.md):** Carta que deja registro de su envío.
-- **[casación](../../docs/glosarios/letra-c.md):** Recurso para anular sentencias que infringen la ley o el procedimiento.
-- **[casación en el fondo](../../docs/glosarios/letra-c.md):** Recurso contra una sentencia que aplicó mal la ley.
-- **[casación en la forma](../../docs/glosarios/letra-c.md):** Recurso que anula una sentencia por vicios del procedimiento.
-- **[causar ejecutoria](../../docs/glosarios/letra-c.md):** Poder cumplirse aunque haya recursos pendientes.
-- **[coadyuvante](../../docs/glosarios/letra-c.md):** Tercero que apoya a una de las partes.
-- **[comodato precario](../../docs/glosarios/letra-c.md):** Préstamo que el dueño puede pedir de vuelta en cualquier momento.
+- **[amigable componedor](../../docs/glosarios/letra-a.md):** Quien busca el acuerdo con libertad para proponer soluciones.
+- **[apreciación de la prueba](../../docs/glosarios/letra-a.md):** Cómo el juez valora las pruebas.
+- **[audiencia de conciliación](../../docs/glosarios/letra-a.md):** Audiencia donde el juez propone un acuerdo.
+- **[audiencia de juicio](../../docs/glosarios/letra-a.md):** Audiencia donde se rinde la prueba y se discute el caso.
+- **[audiencia preparatoria](../../docs/glosarios/letra-a.md):** Primera audiencia donde se ordena el juicio de familia.
+- **[auto de prueba](../../docs/glosarios/letra-a.md):** Resolución que abre la etapa de prueba y fija qué hay que probar.
+- **[autotutela](../../docs/glosarios/letra-a.md):** Hacerse justicia por mano propia.
+- **[base de presunción judicial](../../docs/glosarios/letra-b.md):** Dato que ayuda a deducir un hecho, pero no basta solo.
+- **[boletín de un proyecto de ley](../../docs/glosarios/letra-b.md):** Número con que se sigue un proyecto en el Congreso.
+- **[capacidad para ser parte](../../docs/glosarios/letra-c.md):** Aptitud para figurar en un juicio como demandante o demandado.
+- **[capacidad procesal](../../docs/glosarios/letra-c.md):** Aptitud de una persona para actuar por sí misma en un juicio.
+- **[causa de pedir](../../docs/glosarios/letra-c.md):** La razón jurídica concreta en que se funda lo pedido.
 - **[comparendo y bases de arreglo](../../docs/glosarios/letra-c.md):** Audiencia ante el juez donde puede proponerse un acuerdo.
-- **[comunero](../../docs/glosarios/letra-c.md):** Cada uno de los dueños de una cosa en común.
-- **[comunidad o indivisión](../../docs/glosarios/letra-c.md):** Situación en que varias personas son dueñas de lo mismo, sin dividirlo.
-- **[condena en costas](../../docs/glosarios/letra-c.md):** Decisión sobre quién paga los gastos del juicio.
-- **[confesión de deuda](../../docs/glosarios/letra-c.md):** Admitir ante el juez que se debe.
-- **[conocimiento de causa](../../docs/glosarios/letra-c.md):** Informarse de los hechos antes de resolver.
-- **[consignación judicial](../../docs/glosarios/letra-c.md):** Depositar dinero a la orden del tribunal.
-- **[consulta de la sentencia](../../docs/glosarios/letra-c.md):** Revisión obligatoria por la Corte de un fallo no apelado.
-- **[contempt](../../docs/glosarios/letra-c.md):** Figura anglosajona que sanciona desobedecer o faltar el respeto al tribunal.
-- **[contravención o falta](../../docs/glosarios/letra-c.md):** Infracción de poca gravedad.
-- **[costas personales](../../docs/glosarios/letra-c.md):** Honorarios de abogados y otros que intervinieron.
-- **[costas procesales](../../docs/glosarios/letra-c.md):** Gastos del propio juicio.
-- **[cuaderno de apremio](../../docs/glosarios/letra-c.md):** Carpeta donde se tramitan el embargo y la venta de bienes.
+- **[competencia](../../docs/glosarios/letra-c.md):** Facultad de un tribunal para conocer un asunto concreto.
+- **[competencia absoluta](../../docs/glosarios/letra-c.md):** Que el tribunal sea apto por la naturaleza del asunto.
+- **[competencia relativa](../../docs/glosarios/letra-c.md):** Que el tribunal sea el correspondiente por el territorio.
+- **[conciliación](../../docs/glosarios/letra-c.md):** Acuerdo entre las partes propuesto con ayuda del juez.
+- **[confesión](../../docs/glosarios/letra-c.md):** Reconocimiento de un hecho por la propia parte.
+- **[confesión expresa](../../docs/glosarios/letra-c.md):** Reconocer claramente un hecho.
+- **[confesión ficta, tácita o presunta](../../docs/glosarios/letra-c.md):** Se tiene por confesado a quien no comparece o responde con evasivas.
+- **[congruencia](../../docs/glosarios/letra-c.md):** El fallo debe ajustarse a lo pedido.
+- **[contestación de la demanda](../../docs/glosarios/letra-c.md):** Respuesta del demandado a la demanda.
+- **[continencia de la causa](../../docs/glosarios/letra-c.md):** Que un mismo conflicto no se parta en varios juicios.
+- **[convalidación del acto procesal](../../docs/glosarios/letra-c.md):** El acto defectuoso queda firme porque no se reclamó.
+- **[cosa juzgada](../../docs/glosarios/letra-c.md):** Efecto de una sentencia firme que impide volver a discutir lo resuelto.
+- **[cosa pedida](../../docs/glosarios/letra-c.md):** El beneficio que se reclama en el juicio.
+- **[costas](../../docs/glosarios/letra-c.md):** Gastos del juicio que paga quien pierde.
+- **[cuaderno separado](../../docs/glosarios/letra-c.md):** Carpeta aparte para un asunto, sin frenar el juicio principal.
 - **[cuantía](../../docs/glosarios/letra-c.md):** El valor en dinero de lo que se discute.
-- **[cuenta o relación](../../docs/glosarios/letra-c.md):** Formas en que un tribunal superior toma conocimiento de un asunto.
-- **[cumplimiento incidental](../../docs/glosarios/letra-c.md):** Hacer cumplir la sentencia dentro del mismo juicio.
-- **[depositario](../../docs/glosarios/letra-d.md):** Quien guarda una cosa ajena y debe devolverla.
-- **[depositario judicial](../../docs/glosarios/letra-d.md):** Persona que guarda los bienes embargados.
-- **[efecto suspensivo de la apelación](../../docs/glosarios/letra-e.md):** La apelación frena al juez que dictó la resolución.
-- **[ejecutante y ejecutado](../../docs/glosarios/letra-e.md):** Quien cobra forzadamente y a quien se le cobra.
-- **[embargo](../../docs/glosarios/letra-e.md):** Retención de bienes del deudor para pagar la deuda.
-- **[error crítico](../../docs/glosarios/letra-e.md):** Falla que pone en riesgo a una persona o inventa derecho.
+- **[cuerda separada](../../docs/glosarios/letra-c.md):** Tramitar algo en carpeta aparte.
+- **[declinatoria](../../docs/glosarios/letra-d.md):** Pedir al juez que conoce que se declare incompetente.
+- **[defensor de ausentes](../../docs/glosarios/letra-d.md):** Auxiliar de la justicia que cuida los intereses de quien no está.
+- **[demanda](../../docs/glosarios/letra-d.md):** Escrito con que se inicia un juicio.
+- **[demandado](../../docs/glosarios/letra-d.md):** Persona a quien se demanda.
+- **[demandante](../../docs/glosarios/letra-d.md):** Persona que presenta la demanda.
+- **[derecho de retención](../../docs/glosarios/letra-d.md):** Poder quedarse con la cosa hasta que se pague lo debido.
+- **[domicilio](../../docs/glosarios/letra-d.md):** El lugar donde una persona vive o donde la ley considera que está para ciertos efectos.
+- **[domicilio civil](../../docs/glosarios/letra-d.md):** Es el lugar donde una persona vive con ánimo de quedarse, y que importa para trámites y juicios.
+- **[dúplica](../../docs/glosarios/letra-d.md):** Respuesta del demandado a la réplica.
+- **[emplazamiento](../../docs/glosarios/letra-e.md):** Llamado formal al demandado para que se defienda.
 - **[excepción](../../docs/glosarios/letra-e.md):** Defensa que busca frenar o dejar sin efecto lo que se cobra o demanda.
-- **[excepciones del juicio ejecutivo](../../docs/glosarios/letra-e.md):** Defensas posibles para el deudor en el juicio ejecutivo.
-- **[fallar de plano](../../docs/glosarios/letra-f.md):** Resolver sin oír antes a la otra parte.
-- **[falta o abuso grave](../../docs/glosarios/letra-f.md):** Conducta del juez que va más allá de un error común.
-- **[fianza de resultas](../../docs/glosarios/letra-f.md):** Garantía del que gana para cumplir mientras hay recurso pendiente.
+- **[excepción anómala](../../docs/glosarios/letra-e.md):** Defensa de fondo que se puede oponer más tarde en el juicio.
+- **[excepción de cosa juzgada](../../docs/glosarios/letra-e.md):** Defensa para que no se vuelva a discutir lo ya fallado.
+- **[excepción dilatoria](../../docs/glosarios/letra-e.md):** Defensa que corrige o retrasa el juicio sin discutir el fondo.
+- **[excepción perentoria](../../docs/glosarios/letra-e.md):** Defensa que busca terminar el derecho reclamado.
+- **[facultades especiales del mandato judicial](../../docs/glosarios/letra-f.md):** Poderes que deben mencionarse expresamente para que el abogado los tenga.
+- **[fuero](../../docs/glosarios/letra-f.md):** Privilegio de ser juzgado por un tribunal especial por la calidad de la persona.
 - **[gestión preparatoria](../../docs/glosarios/letra-g.md):** Trámite previo que crea o completa un título para cobrar.
+- **[gestión útil](../../docs/glosarios/letra-g.md):** Actuación que de verdad hace avanzar el juicio.
+- **[identidad legal de personas](../../docs/glosarios/letra-i.md):** Que las partes sean jurídicamente las mismas.
+- **[implicancia](../../docs/glosarios/letra-i.md):** Causa que impide a un juez conocer un asunto.
+- **[incapaz](../../docs/glosarios/letra-i.md):** Persona a la que la ley no deja actuar por sí sola.
+- **[incidente](../../docs/glosarios/letra-i.md):** Cuestión secundaria que surge dentro del juicio.
+- **[incidente de previo y especial pronunciamiento](../../docs/glosarios/letra-i.md):** Cuestión que debe resolverse antes de seguir el juicio.
+- **[incompetencia](../../docs/glosarios/letra-i.md):** Falta de facultad del tribunal para conocer un asunto.
+- **[indicaciones](../../docs/glosarios/letra-i.md):** Cambios propuestos a un proyecto mientras se discute.
 - **[ineptitud del libelo](../../docs/glosarios/letra-i.md):** Defecto de forma de la demanda.
-- **[influencia sustancial en lo dispositivo](../../docs/glosarios/letra-i.md):** El error cambió el resultado del fallo.
-- **[información sumaria de testigos](../../docs/glosarios/letra-i.md):** Prueba breve, sin juicio contra nadie, para acreditar un hecho.
-- **[interdicto posesorio](../../docs/glosarios/letra-i.md):** Acción rápida para proteger la posesión de un inmueble.
-- **[jactancia](../../docs/glosarios/letra-j.md):** Andar diciendo que se tiene un derecho contra otro sin reclamarlo.
-- **[juicio de arrendamiento](../../docs/glosarios/letra-j.md):** Juicio por problemas de un contrato de arriendo.
-- **[juicio de hacienda](../../docs/glosarios/letra-j.md):** Juicio en que el Fisco es parte.
-- **[juicio de menor cuantía](../../docs/glosarios/letra-j.md):** Juicio civil de valor intermedio-bajo, con trámites más breves.
-- **[juicio de mínima cuantía](../../docs/glosarios/letra-j.md):** Juicio civil de muy bajo valor, muy simplificado.
-- **[jurisdicción disciplinaria](../../docs/glosarios/letra-j.md):** Poder de los tribunales superiores para corregir la conducta de los jueces.
-- **[lanzamiento](../../docs/glosarios/letra-l.md):** Desalojo con orden de un juez.
-- **[legítimo contradictor](../../docs/glosarios/letra-l.md):** La persona que debe estar en el juicio para que el fallo valga para todos.
-- **[licitación en la partición](../../docs/glosarios/letra-l.md):** Remate de un bien común para repartir el dinero.
-- **[liquidación](../../docs/glosarios/letra-l.md):** Cerrar cuentas y repartir lo que queda.
+- **[informe de peritos](../../docs/glosarios/letra-i.md):** Opinión técnica de un especialista.
+- **[inhabilidad del juez](../../docs/glosarios/letra-i.md):** Impedimento para que un juez conozca un asunto.
+- **[inhibitoria](../../docs/glosarios/letra-i.md):** Pedir al juez que se cree competente que reclame el asunto.
+- **[inspección personal del tribunal](../../docs/glosarios/letra-i.md):** Visita del juez para ver directamente el asunto.
+- **[instancia](../../docs/glosarios/letra-i.md):** Cada nivel en que se pueden revisar los hechos y el derecho.
+- **[instrumento](../../docs/glosarios/letra-i.md):** Documento que se presenta como prueba.
+- **[interventor judicial](../../docs/glosarios/letra-i.md):** Persona nombrada para vigilar una administración mientras dura el juicio.
+- **[jurisdicción](../../docs/glosarios/letra-j.md):** Poder de los tribunales para resolver conflictos.
+- **[juzgado de letras](../../docs/glosarios/letra-j.md):** El tribunal común de primera instancia con juez abogado.
+- **[lato conocimiento](../../docs/glosarios/letra-l.md):** Asunto que requiere un juicio amplio para discutirse.
+- **[leyes reguladoras de la prueba](../../docs/glosarios/letra-l.md):** Reglas sobre quién prueba, con qué medios y cuánto valen.
+- **[libelo](../../docs/glosarios/letra-l.md):** Nombre antiguo de la demanda.
+- **[libre convicción](../../docs/glosarios/letra-l.md):** El juez se convence sin reglas previas de valor.
+- **[litisconsorcio](../../docs/glosarios/letra-l.md):** Varias personas como demandantes o demandados en un mismo juicio.
 - **[litispendencia](../../docs/glosarios/letra-l.md):** Ya hay otro juicio pendiente sobre lo mismo.
-- **[mandamiento de ejecución y embargo](../../docs/glosarios/letra-m.md):** Orden del tribunal de requerir de pago y embargar.
-- **[maquinación fraudulenta](../../docs/glosarios/letra-m.md):** Engaño preparado para obtener un fallo.
+- **[mandante y mandatario](../../docs/glosarios/letra-m.md):** Son quien encarga un negocio y quien lo realiza a su nombre.
+- **[mandato judicial](../../docs/glosarios/letra-m.md):** Poder para que alguien represente a la parte en el juicio.
+- **[medida precautoria](../../docs/glosarios/letra-m.md):** Medida para asegurar que el fallo se pueda cumplir.
+- **[medida prejudicial](../../docs/glosarios/letra-m.md):** Medida que se pide antes de demandar.
 - **[medidas prejudiciales](../../docs/glosarios/letra-m.md):** Pasos que se piden antes de demandar para asegurar pruebas o bienes, como pedir que alguien declare o que un documento se exhiba.
-- **[mínimo del remate](../../docs/glosarios/letra-m.md):** Precio bajo el cual no se aceptan ofertas.
+- **[medios de prueba](../../docs/glosarios/letra-m.md):** Formas permitidas de probar un hecho.
+- **[notificación](../../docs/glosarios/letra-n.md):** Comunicación oficial de una resolución.
 - **[notificación por cédula](../../docs/glosarios/letra-n.md):** Aviso de una resolución con un documento dejado en el domicilio.
-- **[obligación líquida](../../docs/glosarios/letra-o.md):** Deuda de monto determinado o que se calcula fácilmente.
-- **[ordenata](../../docs/glosarios/letra-o.md):** Cuadro numérico que distribuye los bienes en la partición.
-- **[parte totalmente vencida](../../docs/glosarios/letra-p.md):** La que perdió en todo.
-- **[partición de bienes](../../docs/glosarios/letra-p.md):** División de lo que pertenece a varios dueños.
-- **[partidor](../../docs/glosarios/letra-p.md):** Árbitro que divide los bienes de la herencia.
+- **[nulidad procesal](../../docs/glosarios/letra-n.md):** Declaración de que un acto del juicio es inválido por vicios de forma.
+- **[oralidad](../../docs/glosarios/letra-o.md):** Las actuaciones se hacen hablando en audiencia.
+- **[parte](../../docs/glosarios/letra-p.md):** Persona que participa en el juicio.
+- **[patrocinio](../../docs/glosarios/letra-p.md):** Representación de la parte por un abogado.
+- **[período de discusión](../../docs/glosarios/letra-p.md):** Etapa en que las partes plantean sus posiciones.
 - **[perjuicio](../../docs/glosarios/letra-p.md):** Daño que sufre alguien y que puede pedir que se le repare.
+- **[personería](../../docs/glosarios/letra-p.md):** Calidad con que alguien representa a otro.
+- **[pieza separada](../../docs/glosarios/letra-p.md):** Cuaderno distinto del principal.
+- **[plena prueba](../../docs/glosarios/letra-p.md):** Prueba que basta por sí sola.
 - **[pleno](../../docs/glosarios/letra-p.md):** Reunión de los ministros de un tribunal para resolver juntos.
-- **[postor y postura](../../docs/glosarios/letra-p.md):** Quien ofrece un precio en un remate y su oferta.
-- **[predio urbano](../../docs/glosarios/letra-p.md):** Propiedad situada dentro del límite de la ciudad.
-- **[prenda pretoria](../../docs/glosarios/letra-p.md):** Entregar bienes al acreedor para que se pague con sus frutos.
-- **[preparación del recurso de casación](../../docs/glosarios/letra-p.md):** Haber reclamado el vicio antes, para poder recurrir.
+- **[poder](../../docs/glosarios/letra-p.md):** Es el documento que autoriza a alguien a actuar por otro.
+- **[poder de representación](../../docs/glosarios/letra-p.md):** Es la autorización que permite a una persona actuar a nombre de otra.
+- **[preclusión](../../docs/glosarios/letra-p.md):** Perder una oportunidad procesal por no usarla a tiempo.
+- **[presunción judicial](../../docs/glosarios/letra-p.md):** Conclusión que el juez saca de indicios.
+- **[presunción legal](../../docs/glosarios/letra-p.md):** Antecedente que la ley da por cierto salvo prueba en contrario.
+- **[pretensión](../../docs/glosarios/letra-p.md):** Lo que concretamente se pide contra alguien.
+- **[prevención](../../docs/glosarios/letra-p.md):** El primer tribunal que conoce excluye a los demás competentes.
+- **[primer trámite constitucional](../../docs/glosarios/letra-p.md):** Discusión en la cámara donde ingresa el proyecto.
+- **[principio dispositivo](../../docs/glosarios/letra-p.md):** Las partes inician el juicio y fijan lo que se discute.
+- **[principio formativo del procedimiento](../../docs/glosarios/letra-p.md):** Idea que orienta cómo se organiza el juicio.
+- **[procedimiento](../../docs/glosarios/letra-p.md):** La forma y el orden en que se hacen los actos.
 - **[procedimiento ordinario](../../docs/glosarios/letra-p.md):** Tramitación general de los juicios civiles.
-- **[procedimiento sumario](../../docs/glosarios/letra-p.md):** Tramitación más rápida de ciertos juicios civiles.
-- **[protesto](../../docs/glosarios/letra-p.md):** Constancia formal de que un documento no se pagó o aceptó.
-- **[publicación](../../docs/glosarios/letra-p.md):** El acto de dar a conocer una norma en el Diario Oficial.
-- **[quebrantamiento de una sentencia](../../docs/glosarios/letra-q.md):** Hacer lo contrario de lo ordenado o ya cumplido.
-- **[realización de bienes](../../docs/glosarios/letra-r.md):** Convertir los bienes embargados en dinero o en pago.
-- **[reconocimiento de firma](../../docs/glosarios/letra-r.md):** Admitir que la firma es propia.
-- **[recurrido](../../docs/glosarios/letra-r.md):** Contra quién se dirige el recurso.
-- **[recurso](../../docs/glosarios/letra-r.md):** Medio para pedir que se revise una resolución.
-- **[recurso de hecho](../../docs/glosarios/letra-r.md):** Reclamo cuando el tribunal rechaza una apelación indebidamente.
-- **[recurso de queja](../../docs/glosarios/letra-r.md):** Reclamo por faltas graves de un juez al dictar una resolución.
-- **[recurso de revisión](../../docs/glosarios/letra-r.md):** Recurso para anular una sentencia firme por causas excepcionales.
-- **[regulación de costas](../../docs/glosarios/letra-r.md):** Fijar cuánto se debe por honorarios.
-- **[remanente](../../docs/glosarios/letra-r.md):** Lo que sobra después de pagar.
-- **[remate](../../docs/glosarios/letra-r.md):** Venta pública de bienes embargados.
-- **[requerimiento](../../docs/glosarios/letra-r.md):** Petición que pone en marcha un procedimiento o exige una actuación.
-- **[requerimiento de pago](../../docs/glosarios/letra-r.md):** Orden formal al deudor para que pague.
-- **[reserva de acciones o excepciones](../../docs/glosarios/letra-r.md):** Permiso para discutir después en juicio ordinario.
+- **[proceso](../../docs/glosarios/letra-p.md):** Conjunto de actos ordenados hasta que se decide un conflicto.
+- **[procurador común](../../docs/glosarios/letra-p.md):** Un solo representante para varias partes.
+- **[prohibición de celebrar actos y contratos](../../docs/glosarios/letra-p.md):** Orden de no vender ni gravar un bien mientras dura el juicio.
+- **[prórroga de la competencia](../../docs/glosarios/letra-p.md):** Acuerdo de las partes para que un tribunal vea su caso.
+- **[prórroga expresa de competencia](../../docs/glosarios/letra-p.md):** Acordar por escrito qué tribunal conocerá.
+- **[prórroga tácita de competencia](../../docs/glosarios/letra-p.md):** Aceptar un tribunal al actuar ante él sin reclamar.
+- **[prueba](../../docs/glosarios/letra-p.md):** Demostrar ante el juez que un hecho ocurrió.
+- **[prueba documental](../../docs/glosarios/letra-p.md):** Prueba por medio de documentos.
+- **[prueba testimonial](../../docs/glosarios/letra-p.md):** Prueba por declaración de testigos.
+- **[puntos de prueba](../../docs/glosarios/letra-p.md):** Los hechos discutidos que el juez ordena probar.
+- **[radicación](../../docs/glosarios/letra-r.md):** Una vez fijado el tribunal, no cambia por hechos posteriores.
+- **[rebeldía](../../docs/glosarios/letra-r.md):** No comparecer a una parte que fue notificada.
+- **[receptor judicial](../../docs/glosarios/letra-r.md):** Funcionario que realiza notificaciones y diligencias.
+- **[reconvención](../../docs/glosarios/letra-r.md):** Demanda del demandado contra el demandante en el mismo juicio.
+- **[recusación](../../docs/glosarios/letra-r.md):** Petición para apartar a un juez por falta de imparcialidad.
+- **[réplica](../../docs/glosarios/letra-r.md):** Respuesta del demandante a la contestación.
+- **[representación](../../docs/glosarios/letra-r.md):** Actuar en nombre de otra persona de modo que los efectos recaigan en ella.
+- **[representación voluntaria](../../docs/glosarios/letra-r.md):** Es la que una persona entrega a otra para que actúe en su nombre, como con un poder.
+- **[representante legal](../../docs/glosarios/letra-r.md):** Es la persona autorizada por la ley para actuar a nombre de otra o de una organización.
+- **[rescisión de lo obrado al rebelde](../../docs/glosarios/letra-r.md):** Anular lo hecho contra quien no se enteró del juicio.
 - **[resolución firme o ejecutoriada](../../docs/glosarios/letra-r.md):** La que ya no admite recursos.
-- **[responsabilidad del empleador](../../docs/glosarios/letra-r.md):** Es la responsabilidad de quien contrata por los daños que causa su trabajador.
-- **[respuesta evasiva](../../docs/glosarios/letra-r.md):** Contestar sin afirmar ni negar.
-- **[revisión de sentencia firme](../../docs/glosarios/letra-r.md):** Volver a examinar un fallo que ya estaba firme.
-- **[revisión del contrato](../../docs/glosarios/letra-r.md):** Que un juez modifique lo pactado.
-- **[saldo insoluto](../../docs/glosarios/letra-s.md):** Lo que queda por pagar.
-- **[sentencia de reemplazo](../../docs/glosarios/letra-s.md):** La que se dicta en lugar de la anulada.
+- **[sala](../../docs/glosarios/letra-s.md):** Grupo de ministros de una Corte que resuelve un asunto.
 - **[sentencia definitiva](../../docs/glosarios/letra-s.md):** Fallo que pone fin a la cuestión principal del juicio.
 - **[sentencia firme o ejecutoriada](../../docs/glosarios/letra-s.md):** Fallo que ya no puede ser impugnado.
+- **[sentencia interlocutoria](../../docs/glosarios/letra-s.md):** Fallo que resuelve un incidente que afecta derechos procesales.
+- **[sesgo de anclaje](../../docs/glosarios/letra-s.md):** Quedarse pegado a la primera cifra o idea.
+- **[sucesión procesal](../../docs/glosarios/letra-s.md):** Que otro ocupe el lugar de una parte en el juicio.
+- **[superior común](../../docs/glosarios/letra-s.md):** El tribunal que está por encima de los dos en conflicto.
 - **[supletoriedad](../../docs/glosarios/letra-s.md):** Usar otra norma para llenar lo que falta.
-- **[sustitución de sanción](../../docs/glosarios/letra-s.md):** Cambiar una sanción por otra menos gravosa.
-- **[tacha de falsedad](../../docs/glosarios/letra-t.md):** Alegar que la firma o el documento no son auténticos.
-- **[tasación](../../docs/glosarios/letra-t.md):** Ponerle valor a un bien.
-- **[tercería](../../docs/glosarios/letra-t.md):** Intervención de un tercero en un juicio para defender su derecho.
-- **[tercería de dominio](../../docs/glosarios/letra-t.md):** Un tercero reclama que el bien embargado es suyo.
-- **[tercería de pago](../../docs/glosarios/letra-t.md):** Un acreedor pide concurrir al reparto a prorrata.
-- **[tercería de posesión](../../docs/glosarios/letra-t.md):** Un tercero reclama que poseía el bien embargado.
-- **[tercería de prelación](../../docs/glosarios/letra-t.md):** Un acreedor pide pagarse antes que el que ejecuta.
+- **[tacha de testigos](../../docs/glosarios/letra-t.md):** Cuestionamiento de la credibilidad de un testigo.
+- **[término de emplazamiento](../../docs/glosarios/letra-t.md):** Plazo para contestar la demanda.
+- **[término probatorio](../../docs/glosarios/letra-t.md):** Plazo para rendir la prueba.
+- **[testigo](../../docs/glosarios/letra-t.md):** Persona que declara sobre lo que conoce de un hecho.
 - **[tipos de audiencia](../../docs/glosarios/letra-t.md):** Distintos encuentros orales ante el juez.
-- **[título ejecutivo](../../docs/glosarios/letra-t.md):** Documento que permite cobrar judicialmente de forma directa.
-- **[traba del embargo](../../docs/glosarios/letra-t.md):** El momento en que el bien queda embargado.
-- **[trámite esencial](../../docs/glosarios/letra-t.md):** Diligencia cuya omisión permite anular el juicio.
-- **[tribunal a quo y ad quem](../../docs/glosarios/letra-t.md):** El que dictó la resolución y el que conoce del recurso.
-- **[tribunal de alzada](../../docs/glosarios/letra-t.md):** Tribunal superior que conoce una apelación.
-- **[última versión](../../docs/glosarios/letra-u.md):** El texto actualizado más reciente que publica la fuente.
-- **[venta al martillo](../../docs/glosarios/letra-v.md):** Remate a cargo de un martillero.
+- **[transacción](../../docs/glosarios/letra-t.md):** Es un acuerdo en que las partes ceden algo para evitar un juicio o terminarlo.
+- **[tribunal](../../docs/glosarios/letra-t.md):** Órgano que juzga.
+- **[única instancia](../../docs/glosarios/letra-u.md):** Fallo que no admite apelación.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 27-28. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 27-29, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 27-30. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 27-31, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
@@ -390,6 +429,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - [Civil](../../rutas/civil.md)
 - [Familia](../../rutas/familia.md)
 - [Abogado del Estado y defensa fiscal](../../rutas/abogado-del-estado.md)
+- [Juez de policía local](../../rutas/juez-policia-local.md)
 - [Liquidador, veedor y asesor concursal](../../rutas/liquidador-concursal.md)
 
 ## ✅ Antes de dar por estudiada una clase

@@ -46,30 +46,30 @@ El programa **no** te habilita para ejercer ni sustituye la práctica con person
 
 ## 🗺️ Tu ruta en el programa
 
-**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 07 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-07.md), [Módulo 08 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-08.md) y [Módulo 77 — Ética y deontología profesional](../curriculum/modulos/modulo-77.md). Hazlos primero; el resto se apoya en ellos.
+**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 78 — Ética y deontología profesional](../curriculum/modulos/modulo-78.md). Hazlos primero; el resto se apoya en ellos.
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 10 — Derechos fundamentales y garantías constitucionales**](../curriculum/modulos/modulo-10.md) (clases 10-01 a 10-26). Aporta el piso de derechos fundamentales y las acciones de tutela.
-   Clases clave: [10-01 · Teoría general de los derechos fundamentales](../curriculum/modulos/modulo-10.md), [10-05 · Igualdad ante la ley y no discriminación](../curriculum/modulos/modulo-10.md), [10-19 · Recurso de protección](../curriculum/modulos/modulo-10.md)
-2. 📚 [**Módulo 13 — Derecho administrativo general**](../curriculum/modulos/modulo-13.md) (clases 13-01 a 13-24). Es tu herramienta central: acto administrativo, procedimiento y recursos.
-   Clases clave: [13-07 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-13.md), [13-09 · Procedimiento administrativo general](../curriculum/modulos/modulo-13.md), [13-12 · Recursos administrativos](../curriculum/modulos/modulo-13.md)
-3. 📚 [**Módulo 61 — Educación, discapacidad, personas mayores y migración**](../curriculum/modulos/modulo-61.md) (clases 61-01 a 61-18). Contiene la ley de migración, el refugio y el debido proceso migratorio.
-   Clases clave: [61-10 · Ley de migración y extranjería: ingreso, residencia y expulsión](../curriculum/modulos/modulo-61.md), [61-11 · Refugio y protección complementaria](../curriculum/modulos/modulo-61.md), [61-12 · Derechos de personas migrantes y debido proceso en procedimientos migratorios](../curriculum/modulos/modulo-61.md)
-4. 📚 [**Módulo 66 — Derechos humanos: sistema universal**](../curriculum/modulos/modulo-66.md) (clases 66-01 a 66-19). Explica la protección internacional de migrantes, refugiados y apátridas.
-   Clases clave: [66-06 · Protección internacional de personas migrantes, refugiadas y apátridas](../curriculum/modulos/modulo-66.md), [66-08 · Comités de tratados y observaciones generales](../curriculum/modulos/modulo-66.md), [66-09 · Comunicaciones individuales ante los comités](../curriculum/modulos/modulo-66.md)
-5. 📚 [**Módulo 69 — Derecho internacional privado y cooperación judicial**](../curriculum/modulos/modulo-69.md) (clases 69-01 a 69-23). Trata documentos extranjeros, apostilla y cooperación judicial.
-   Clases clave: [69-01 · Objeto y método del derecho internacional privado](../curriculum/modulos/modulo-69.md), [69-06 · Exhorto internacional y cartas rogatorias](../curriculum/modulos/modulo-69.md), [69-11 · Apostilla y legalización de documentos públicos](../curriculum/modulos/modulo-69.md)
+1. 📚 [**Módulo 11 — Derechos fundamentales y garantías constitucionales**](../curriculum/modulos/modulo-11.md) (clases 11-01 a 11-26). Aporta el piso de derechos fundamentales y las acciones de tutela.
+   Clases clave: [11-01 · Teoría general de los derechos fundamentales](../curriculum/modulos/modulo-11.md), [11-05 · Igualdad ante la ley y no discriminación](../curriculum/modulos/modulo-11.md), [11-19 · Recurso de protección](../curriculum/modulos/modulo-11.md)
+2. 📚 [**Módulo 14 — Derecho administrativo general**](../curriculum/modulos/modulo-14.md) (clases 14-01 a 14-24). Es tu herramienta central: acto administrativo, procedimiento y recursos.
+   Clases clave: [14-07 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-14.md), [14-09 · Procedimiento administrativo general](../curriculum/modulos/modulo-14.md), [14-12 · Recursos administrativos](../curriculum/modulos/modulo-14.md)
+3. 📚 [**Módulo 62 — Educación, discapacidad, personas mayores y migración**](../curriculum/modulos/modulo-62.md) (clases 62-01 a 62-18). Contiene la ley de migración, el refugio y el debido proceso migratorio.
+   Clases clave: [62-10 · Ley de migración y extranjería: ingreso, residencia y expulsión](../curriculum/modulos/modulo-62.md), [62-11 · Refugio y protección complementaria](../curriculum/modulos/modulo-62.md), [62-12 · Derechos de personas migrantes y debido proceso en procedimientos migratorios](../curriculum/modulos/modulo-62.md)
+4. 📚 [**Módulo 67 — Derechos humanos: sistema universal**](../curriculum/modulos/modulo-67.md) (clases 67-01 a 67-19). Explica la protección internacional de migrantes, refugiados y apátridas.
+   Clases clave: [67-06 · Protección internacional de personas migrantes, refugiadas y apátridas](../curriculum/modulos/modulo-67.md), [67-08 · Comités de tratados y observaciones generales](../curriculum/modulos/modulo-67.md), [67-09 · Comunicaciones individuales ante los comités](../curriculum/modulos/modulo-67.md)
+5. 📚 [**Módulo 70 — Derecho internacional privado y cooperación judicial**](../curriculum/modulos/modulo-70.md) (clases 70-01 a 70-23). Trata documentos extranjeros, apostilla y cooperación judicial.
+   Clases clave: [70-01 · Objeto y método del derecho internacional privado](../curriculum/modulos/modulo-70.md), [70-06 · Exhorto internacional y cartas rogatorias](../curriculum/modulos/modulo-70.md), [70-11 · Apostilla y legalización de documentos públicos](../curriculum/modulos/modulo-70.md)
 
 ### Ampliación
 
-- [Módulo 09 — Teoría de la Constitución y bases de la institucionalidad](../curriculum/modulos/modulo-09.md): nacionalidad y ciudadanía: adquisición y pérdida.
-- [Módulo 14 — Derecho administrativo sancionador y responsabilidad del Estado](../curriculum/modulos/modulo-14.md): derecho sancionador y responsabilidad del Estado.
-- [Módulo 23 — Derecho de familia](../curriculum/modulos/modulo-23.md): familia: reunificación, filiación y vínculos.
-- [Módulo 44 — Derecho del trabajo individual](../curriculum/modulos/modulo-44.md): derecho del trabajo de personas migrantes.
-- [Módulo 67 — Derechos humanos: sistema interamericano](../curriculum/modulos/modulo-67.md): sistema interamericano de derechos humanos.
-- [Módulo 75 — Teoría y estrategia de la prueba](../curriculum/modulos/modulo-75.md): teoría de la prueba: acreditar hechos y vínculos.
-- [Módulo 73 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-73.md): escritura jurídica para solicitudes y recursos claros.
+- [Módulo 10 — Teoría de la Constitución y bases de la institucionalidad](../curriculum/modulos/modulo-10.md): nacionalidad y ciudadanía: adquisición y pérdida.
+- [Módulo 15 — Derecho administrativo sancionador y responsabilidad del Estado](../curriculum/modulos/modulo-15.md): derecho sancionador y responsabilidad del Estado.
+- [Módulo 24 — Derecho de familia](../curriculum/modulos/modulo-24.md): familia: reunificación, filiación y vínculos.
+- [Módulo 45 — Derecho del trabajo individual](../curriculum/modulos/modulo-45.md): derecho del trabajo de personas migrantes.
+- [Módulo 68 — Derechos humanos: sistema interamericano](../curriculum/modulos/modulo-68.md): sistema interamericano de derechos humanos.
+- [Módulo 76 — Teoría y estrategia de la prueba](../curriculum/modulos/modulo-76.md): teoría de la prueba: acreditar hechos y vínculos.
+- [Módulo 74 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-74.md): escritura jurídica para solicitudes y recursos claros.
 
 ### Práctica
 
@@ -106,9 +106,9 @@ El programa no habilita, no certifica ni sustituye el título profesional o el c
 
 ## 🚀 Siguientes pasos
 
-1. Haz la base común: módulos 01, 07, 08 y 77.
-2. Estudia el módulo 61 y arma un esquema de tipos de permiso y de recurso.
-3. Lee el módulo 66 y ubica la protección internacional aplicable.
+1. Haz la base común: módulos 01, 08, 09 y 78.
+2. Estudia el módulo 62 y arma un esquema de tipos de permiso y de recurso.
+3. Lee el módulo 67 y ubica la protección internacional aplicable.
 4. Practica una entrevista con el laboratorio 6, con una persona FICTICIA.
 5. Verifica una norma con el [Auditor de vigencia](../agents/auditor-de-vigencia.md) y [Ficha de norma](../templates/FICHA_NORMA.md).
 6. Entrega el expediente FICTICIO y contrástalo con la rúbrica.

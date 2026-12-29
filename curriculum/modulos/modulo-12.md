@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 12 · Orgánica del Estado: poderes, Congreso y proceso legislativo
+# Módulo 12 · Justicia constitucional y Tribunal Constitucional
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,163 +16,132 @@
 
 ![Módulo 12](../../assets/modulos/modulo-12.svg)
 
-**Bloque B · Derecho público** · 24 clases (21 de contenido y 3 de cierre) · Clases 12-01–12-24 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 14 clases (11 de contenido y 3 de cierre) · Clases 12-01–12-14 · Jurisdicción principal: Chile
 
 [← Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 13 →](modulo-13.md)
 
 ## 🎯 Objetivo
 
-entender la organización de los poderes del Estado y el proceso de formación de la ley.
+conocer la composición, atribuciones y procedimientos del control de constitucionalidad.
 
 ## 📖 De qué trata
 
-Muestra el reparto del poder en el Estado chileno y el camino que sigue una ley hasta ser norma. También revisa los controles políticos y el gobierno regional. Todo el módulo se apoya en ejemplos FICTICIOS y en el texto oficial vigente.
+Responde a la pregunta de quién vigila que las leyes y los actos del Estado respeten la Constitución. Compara los modelos de control y los procedimientos del Tribunal Constitucional. Se trabaja con ejemplos FICTICIOS y con la fuente oficial como referencia.
 
-Este módulo explica cómo está organizado el poder del Estado chileno y cómo se hace una ley. Empieza con la separación de funciones y los órganos del Estado: quién gobierna, quién legisla y quién juzga. Sigue con el Presidente, los ministros de Estado y el gabinete, y con el Congreso Nacional: su composición, su funcionamiento y las atribuciones exclusivas de la Cámara de Diputadas y Diputados y del Senado.
+Este módulo estudia cómo se controla que las normas y los actos del Estado respeten la Constitución, y cómo funciona el Tribunal Constitucional. Parte con los modelos de control de constitucionalidad: concentrado o difuso, preventivo o posterior, abstracto o concreto. Con ese mapa se entiende por qué existen distintos mecanismos.
 
-Luego se detiene en las materias de ley y la jerarquía de las leyes, el proceso legislativo paso a paso y la Ley de Presupuestos con la administración financiera del Estado. Después revisa mecanismos de control político y de responsabilidad: la acusación constitucional, que es la forma chilena de lo que en el Derecho comparado se llama juicio político, y la responsabilidad de ministros y de los magistrados.
+Luego recorre las herramientas más importantes: el control preventivo obligatorio de ciertas leyes, la inaplicabilidad por inconstitucionalidad cuando una norma, en un caso concreto, vulneraría la Constitución, y el control de decretos y reglamentos. También se estudia la forma en que el sistema chileno trata a los partidos políticos y la responsabilidad constitucional por ciertas conductas.
 
-También recorre el gobierno y la administración regional y los regímenes territoriales especiales. Es un módulo amplio que sirve para entender quién puede hacer qué, con qué límites y cómo se responde por los abusos. Todo se explica con ejemplos FICTICIOS y remite a la fuente oficial para los textos vigentes.
+El módulo termina con una clase práctica: alegatos y audiencias de vista ante el Tribunal Constitucional, para ver cómo se presenta un caso ante este tribunal. Le sirve a quien debe entender cuándo y cómo se puede cuestionar una norma por ser contraria a la Constitución, y qué efectos tiene la decisión.
 
 ![Recorrido de las clases del módulo 12](../../assets/modulos/modulo-12-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Se apoya en Teoría de la Constitución, de donde viene la idea de órganos y competencias. Conviene haber estudiado Derechos fundamentales y Justicia constitucional, que muestran los límites a estos poderes.
+Se apoya en Teoría de la Constitución (supremacía) y en Derechos fundamentales (qué se protege). Sin esas ideas, el control de constitucionalidad parece un mecanismo técnico sin sentido.
 
-Habilita Derecho administrativo general, que parte de la organización del Ejecutivo y de la idea de legalidad, y los módulos de contratación pública, municipalidades y control, donde se aplican las reglas presupuestarias y de responsabilidad. También sirve para quienes estudian políticas públicas, el trabajo legislativo o los reclamos contra el Estado.
+Habilita Orgánica del Estado, porque el proceso legislativo incluye puntos de control, y los módulos de Derecho administrativo, donde los decretos y reglamentos son los actos controlables. También sirve de base para los procesos de litigación, donde puede plantearse una inaplicabilidad. Por eso se ubica en el centro del bloque de Derecho público.
 
 ## 🧰 Antes de empezar
 
-No se necesita experiencia política. Se requiere distinguir lo jurídico (competencias, procedimientos, límites) de lo político (opiniones, estrategias). El módulo se enfoca en lo primero y describe las instituciones tal como la ley las organiza.
+No necesitas conocimiento previo de procesos constitucionales, pero sí claridad sobre jerarquía normativa y sobre qué derechos están en juego en un caso. Practica pensar en términos de «norma, caso, tribunal».
 
-Ten un esquema simple a mano con los tres poderes y sus relaciones. Cuando se mencionen procedimientos de acusación, de tramitación de leyes o regímenes territoriales, el texto exacto y los plazos se verifican en la fuente oficial al desarrollar cada clase.
+Cuida el vocabulario: inaplicar no es derogar, y un control preventivo no es lo mismo que uno posterior. Los requisitos, plazos y efectos exactos se verifican en la fuente oficial al desarrollar cada clase; aquí aprenderás la lógica general. Para los ejemplos se usan casos FICTICIOS sin referencias a causas reales.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-12-01"></a>
-- **12-01 · [Separación de funciones y órganos del Estado 📄](../clases/12/12-01.md)** — Explica cómo se reparten las funciones de gobernar, legislar y juzgar y qué es un órgano del Estado.  
-  <sub>[← 11-14](modulo-11.md#clase-11-14) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-02 →](#clase-12-02)</sub>
+- **12-01 · [Modelos de control de constitucionalidad 📄](../clases/12/12-01.md)** — Compara los modelos de control de constitucionalidad en el mundo y ubica el sistema chileno dentro de ellos.  
+  <sub>[← 11-26](modulo-11.md#clase-11-26) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-02 →](#clase-12-02)</sub>
 <a id="clase-12-02"></a>
-- **12-02 · [Presidente de la República: elección y atribuciones 📄](../clases/12/12-02.md)** — Estudia cómo se elige al Presidente y cuáles son sus atribuciones como jefe de Estado y de Gobierno.  
+- **12-02 · [Composición y estatuto del Tribunal Constitucional 📄](../clases/12/12-02.md)** — Explica cómo está integrado el Tribunal Constitucional y qué reglas protegen la independencia de sus miembros.  
   <sub>[← 12-01](#clase-12-01) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-03 →](#clase-12-03)</sub>
 <a id="clase-12-03"></a>
-- **12-03 · [Ministros de Estado y gabinete 📄](../clases/12/12-03.md)** — Explica qué son los ministros, cómo se organiza el gabinete y qué responsabilidades asumen.  
+- **12-03 · [Control preventivo obligatorio de leyes orgánicas 📄](../clases/12/12-03.md)** — Estudia el control preventivo obligatorio de ciertas leyes y por qué se revisan antes de que entren en vigencia.  
   <sub>[← 12-02](#clase-12-02) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-04 →](#clase-12-04)</sub>
 <a id="clase-12-04"></a>
-- **12-04 · [Potestad reglamentaria y decretos 📄](../clases/12/12-04.md)** — Enseña la potestad reglamentaria y cómo se dictan decretos, con la diferencia entre ley y reglamento.  
+- **12-04 · [Requerimiento de parlamentarios en la tramitación 📄](../clases/12/12-04.md)** — Enseña cuándo y cómo un grupo de parlamentarios puede acudir al Tribunal durante la tramitación de un proyecto.  
   <sub>[← 12-03](#clase-12-03) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-05 →](#clase-12-05)</sub>
 <a id="clase-12-05"></a>
-- **12-05 · [Composición y funcionamiento del Congreso Nacional 📄](../clases/12/12-05.md)** — Describe cómo se compone el Congreso Nacional y cómo funcionan sus dos cámaras, comisiones y sesiones.  
+- **12-05 · [Inaplicabilidad por inconstitucionalidad 📄](../clases/12/12-05.md)** — Explica la inaplicabilidad, que permite pedir que una norma no se aplique en un caso concreto, con sus requisitos y utilidad práctica.  
   <sub>[← 12-04](#clase-12-04) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-06 →](#clase-12-06)</sub>
 <a id="clase-12-06"></a>
-- **12-06 · [Estatuto parlamentario: inviolabilidad y fuero 📄](../clases/12/12-06.md)** — Estudia las garantías parlamentarias como la inviolabilidad y el fuero, y por qué existen y qué límites tienen.  
+- **12-06 · [Inconstitucionalidad con efecto general 📄](../clases/12/12-06.md)** — Presenta la declaración de inconstitucionalidad con efecto general y cuándo una norma deja de existir para todos.  
   <sub>[← 12-05](#clase-12-05) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-07 →](#clase-12-07)</sub>
 <a id="clase-12-07"></a>
-- **12-07 · [Atribuciones exclusivas de la Cámara y del Senado 📄](../clases/12/12-07.md)** — Compara las atribuciones exclusivas de la Cámara de Diputadas y Diputados y las del Senado.  
+- **12-07 · [Control de decretos y reglamentos 📄](../clases/12/12-07.md)** — Enseña el control de decretos y reglamentos dictados por el Ejecutivo y qué órganos intervienen en él.  
   <sub>[← 12-06](#clase-12-06) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-08 →](#clase-12-08)</sub>
 <a id="clase-12-08"></a>
-- **12-08 · [Fiscalización parlamentaria y comisiones investigadoras 📄](../clases/12/12-08.md)** — Explica la fiscalización parlamentaria y el funcionamiento de las comisiones investigadoras, y qué pueden y qué no pueden hacer.  
+- **12-08 · [Conflictos de competencia y contiendas 📄](../clases/12/12-08.md)** — Explica los conflictos de competencia entre órganos del Estado y cómo se resuelven, con ejemplos FICTICIOS.  
   <sub>[← 12-07](#clase-12-07) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-09 →](#clase-12-09)</sub>
 <a id="clase-12-09"></a>
-- **12-09 · [Materias de ley y jerarquía de las leyes 📄](../clases/12/12-09.md)** — Enseña qué materias deben regularse por ley y cómo se ordenan los distintos tipos de leyes por jerarquía.  
+- **12-09 · [Partidos políticos y responsabilidad constitucional 📄](../clases/12/12-09.md)** — Estudia el control sobre partidos políticos y las formas de responsabilidad constitucional que puede conocer el Tribunal.  
   <sub>[← 12-08](#clase-12-08) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-10 →](#clase-12-10)</sub>
 <a id="clase-12-10"></a>
-- **12-10 · [Iniciativa, tramitación y urgencias legislativas 📄](../clases/12/12-10.md)** — Recorre el camino de un proyecto: quién puede presentarlo, cómo se tramita y qué significan las urgencias.  
+- **12-10 · [Efectos de las sentencias constitucionales 📄](../clases/12/12-10.md)** — Analiza qué efectos tienen las sentencias constitucionales, desde cuándo rigen y a quiénes alcanzan.  
   <sub>[← 12-09](#clase-12-09) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-11 →](#clase-12-11)</sub>
 <a id="clase-12-11"></a>
-- **12-11 · [Ley de Presupuestos y administración financiera del Estado 📄](../clases/12/12-11.md)** — Explica cómo se prepara y aprueba la ley de presupuestos y cómo se administran los recursos del Estado.  
+- **12-11 · [Alegatos y audiencias de vista ante el Tribunal Constitucional 📄](../clases/12/12-11.md)** — Prepara para presentarse ante el Tribunal: cómo se estructura un alegato y cómo se desarrolla una audiencia de vista.  
   <sub>[← 12-10](#clase-12-10) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-12 →](#clase-12-12)</sub>
 <a id="clase-12-12"></a>
-- **12-12 · [Veto y promulgación de la ley 📄](../clases/12/12-12.md)** — Estudia el veto presidencial y la promulgación, y cómo termina el camino de una ley.  
+- **12-12 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/12/12-12.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 12-11](#clase-12-11) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-13 →](#clase-12-13)</sub>
 <a id="clase-12-13"></a>
-- **12-13 · [Acusación constitucional 📄](../clases/12/12-13.md)** — Explica la acusación constitucional, a quién se dirige, qué trámite sigue y qué consecuencias puede tener.  
+- **12-13 · [Evaluación aplicada 📄](../clases/12/12-13.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 12-12](#clase-12-12) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-14 →](#clase-12-14)</sub>
 <a id="clase-12-14"></a>
-- **12-14 · [Poder Judicial y órganos autónomos del Estado 📄](../clases/12/12-14.md)** — Presenta el Poder Judicial y los órganos autónomos del Estado, y explica por qué se les protege de la influencia política.  
-  <sub>[← 12-13](#clase-12-13) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-15 →](#clase-12-15)</sub>
-<a id="clase-12-15"></a>
-- **12-15 · [Gobierno y administración regional 📄](../clases/12/12-15.md)** — Describe el gobierno y la administración regional, y cómo se reparten las tareas entre las autoridades regionales.  
-  <sub>[← 12-14](#clase-12-14) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-16 →](#clase-12-16)</sub>
-<a id="clase-12-16"></a>
-- **12-16 · [Audiencias en comisiones legislativas: exposición de expertos y comparecencias 📄](../clases/12/12-16.md)** — Enseña a exponer ante comisiones legislativas y a comparecer ante ellas, con cuidado en el lenguaje y en el uso de las fuentes.  
-  <sub>[← 12-15](#clase-12-15) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-17 →](#clase-12-17)</sub>
-<a id="clase-12-17"></a>
-- **12-17 · [Responsabilidad de los magistrados: acusación constitucional y otras vías de remoción 📄](../clases/12/12-17.md)** — Compara las vías de remoción de magistrados, incluida la acusación constitucional, y las garantías de la independencia judicial.  
-  <sub>[← 12-16](#clase-12-16) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-18 →](#clase-12-18)</sub>
-<a id="clase-12-18"></a>
-- **12-18 · [Abuso de atribuciones de autoridades del Ejecutivo y del Congreso: controles y responsabilidades 📄](../clases/12/12-18.md)** — Explica qué es el abuso de atribuciones, qué controles existen y qué responsabilidades puede acarrear para autoridades.  
-  <sub>[← 12-17](#clase-12-17) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-19 →](#clase-12-19)</sub>
-<a id="clase-12-19"></a>
-- **12-19 · [Juicio político y responsabilidad política de ministros: modelos comparados y contraste con la acusación constitucional 📄](../clases/12/12-19.md)** — Compara modelos de juicio político con la acusación constitucional chilena para entender semejanzas y diferencias.  
-  <sub>[← 12-18](#clase-12-18) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-20 →](#clase-12-20)</sub>
-<a id="clase-12-20"></a>
-- **12-20 · [Control político de los nombramientos de alto nivel por el Senado: tribunales superiores, Fiscal Nacional y Contralor 📄](../clases/12/12-20.md)** — Estudia el rol del Senado en los nombramientos de alto nivel y cómo ese control equilibra el poder del Presidente.  
-  <sub>[← 12-19](#clase-12-19) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-21 →](#clase-12-21)</sub>
-<a id="clase-12-21"></a>
-- **12-21 · [Regímenes territoriales especiales: zonas extremas, territorios insulares y zonas rezagadas 📄](../clases/12/12-21.md)** — Revisa los regímenes especiales para zonas extremas, insulares y rezagadas y por qué se justifica un trato territorial distinto.  
-  <sub>[← 12-20](#clase-12-20) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-22 →](#clase-12-22)</sub>
-<a id="clase-12-22"></a>
-- **12-22 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/12/12-22.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 12-21](#clase-12-21) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-23 →](#clase-12-23)</sub>
-<a id="clase-12-23"></a>
-- **12-23 · [Evaluación aplicada 📄](../clases/12/12-23.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 12-22](#clase-12-22) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-24 →](#clase-12-24)</sub>
-<a id="clase-12-24"></a>
-- **12-24 · [Integración y control de vigencia 📄](../clases/12/12-24.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 12-23](#clase-12-23) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [13-01 →](modulo-13.md#clase-13-01)</sub>
+- **12-14 · [Integración y control de vigencia 📄](../clases/12/12-14.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 12-13](#clase-12-13) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [13-01 →](modulo-13.md#clase-13-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Separación de funciones
+### Control de constitucionalidad
 
-El poder se reparte entre quienes hacen las leyes, las aplican y resuelven conflictos para evitar abusos. Es como una casa FICTICIA donde quien cocina, quien sirve y quien revisa la cuenta no es la misma persona.
+Es la revisión de que una norma o acto respete la Constitución. Funciona como un inspector que, antes o después, comprueba que la regla inferior encaja con la superior.
 
-### Proceso legislativo
+### Control preventivo
 
-Es el camino que sigue un proyecto desde su ingreso hasta su publicación: iniciativa, discusión en cada cámara, votación, eventual veto y promulgación. Conocer sus etapas permite ubicar dónde incide cada actor.
+Se hace antes de que la norma entre en vigencia. En ciertos casos es obligatorio y actúa como un filtro previo para la ley que se aprobó.
 
-### Materias de ley
+### Inaplicabilidad por inconstitucionalidad
 
-No todo se regula por ley: la Constitución reserva ciertos temas a la ley y deja otros a la potestad reglamentaria. Saber qué va dónde evita invadir competencias.
+Permite pedir que una norma no se aplique en un caso concreto porque en ese caso produciría un resultado contrario a la Constitución. La norma no desaparece, simplemente no se aplica en ese asunto.
 
-### Ley de Presupuestos
+### Control de decretos y reglamentos
 
-Es la ley que fija los ingresos y gastos públicos de cada año. Muestra cómo se financia el Estado y limita lo que cada organismo puede gastar.
+Examina si las normas dictadas por el Ejecutivo respetan la Constitución; el control de su legalidad se hace por otras vías, que se verifican en la fuente oficial al desarrollar la clase. Es un contrapeso al poder reglamentario.
 
-### Control político y responsabilidad
+### Alegato ante el tribunal
 
-Son los instrumentos con que un poder fiscaliza a otro, como la acusación constitucional (que en el Derecho comparado se conoce como juicio político) y las demás formas de fiscalización que prevé la Constitución; cuáles son y cómo se llaman se verifica en la fuente oficial al desarrollar la clase. Se diferencian de la responsabilidad penal o civil, que se tramita en tribunales.
+Es la exposición oral de los argumentos de cada parte. Se prepara con una estructura clara: norma, caso, infracción y petición concreta.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Confundir ley con decreto | La ley la dicta el legislador por un procedimiento propio; el decreto lo dicta el Ejecutivo. Tienen rangos distintos. |
-| Pensar que el Congreso solo hace leyes | También fiscaliza y ejerce otras funciones, como las atribuciones exclusivas de cada cámara. |
-| Mezclar responsabilidad política con penal | Son sistemas distintos con consecuencias, órganos y procedimientos diferentes. |
-| Creer que el presupuesto es un trámite menor | Condiciona qué programas pueden funcionar; su discusión es central. |
-| Olvidar el nivel regional | El Estado se organiza también en regiones y territorios con reglas especiales. |
-| Describir etapas sin verificar la norma | Los trámites y plazos se verifican en la fuente oficial vigente. |
+| Confundir inaplicar con derogar | La inaplicabilidad vale para un caso; la derogación elimina la norma. Son efectos distintos. |
+| Pensar que todo litigante puede ir directo al Tribunal Constitucional | Los accesos están regulados y se verifican en la fuente oficial. |
+| Creer que el control preventivo reemplaza al posterior | Son mecanismos distintos y se complementan. |
+| Ignorar el contexto del caso concreto | La inaplicabilidad exige mostrar cómo la norma, aplicada al caso, produce el resultado inconstitucional. |
+| Preparar el alegato como un discurso general | Debe ser breve, ordenado y con peticiones precisas. |
+| Citar sentencias sin tribunal, rol ni fecha | Toda cita debe ser verificable. |
 
 ## ✅ Al terminar podrás
 
-- Explicarás la separación de funciones y los órganos del Estado chileno.
-- Describirás la composición y atribuciones del Congreso y de cada cámara.
-- Recorrerás las etapas del proceso legislativo con un ejemplo ficticio.
-- Distinguirás materias de ley y de reglamento.
-- Comprenderás la Ley de Presupuestos y la administración financiera.
-- Explicarás la acusación constitucional como versión chilena del juicio político comparado y distinguirás la responsabilidad de los magistrados.
-- Ubicarás el gobierno regional y los regímenes territoriales especiales.
+- Distinguirás los principales modelos de control de constitucionalidad.
+- Explicarás qué normas pasan por control preventivo y para qué sirve.
+- Plantearás, con un caso ficticio, una inaplicabilidad con sus fundamentos.
+- Ubicarás el control de decretos y reglamentos dentro del sistema.
+- Explicarás cómo se trata la responsabilidad constitucional de partidos y autoridades.
+- Prepararás la estructura de un alegato ante un tribunal constitucional.
 
 ## 📚 Cómo estudiar el módulo
 
-Empieza con un dibujo del Estado a mano: tres poderes, órganos principales y flechas de control. Luego avanza por las clases agregando detalles. Para el proceso legislativo, sigue en la fuente oficial un proyecto cualquiera ya tramitado y marca cada etapa con su fecha; con eso verás el recorrido real sin repetir casos concretos.
+Sigue el orden de las clases y elabora una tabla de mecanismos con cinco columnas: quién lo activa, ante quién, cuándo, qué efecto produce y para qué sirve. Complétala con tus palabras; los datos finos se verifican en la fuente oficial.
 
-Haz un ejercicio de competencias con casos FICTICIOS: «¿Esto lo regula la ley o un reglamento?», «¿Quién puede iniciar este proyecto?». Usa el laboratorio para estos casos y la evaluación de cierre para comprobar que distingues los mecanismos de responsabilidad. Verifica siempre en la fuente oficial los textos y la fecha de consulta.
+Luego practica con un caso FICTICIO: imagina una norma municipal inventada que limita un derecho de forma desproporcionada y decide qué mecanismo corresponde. Prepara, para el último tramo, un esquema de alegato de cinco minutos y ensáyalo en voz alta. Usa el laboratorio para repetir estos ejercicios y la evaluación de cierre para comprobar que distingues los mecanismos sin apuntes.
 
 ## 🏛️ Fuentes del módulo
 
@@ -180,11 +149,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Senado de la República](https://www.senado.cl) | Funcionamiento, comisiones y tramitación en el Senado. |
-| [Cámara de Diputadas y Diputados](https://www.camara.cl) | Funcionamiento y tramitación en la Cámara de Diputadas y Diputados. |
-| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Textos oficiales y proceso legislativo con su historia. |
-| [Contraloría General de la República](https://www.contraloria.cl) | Control de legalidad y fiscalización de la administración. |
-| [Tribunal Constitucional de Chile](https://www.tcchile.cl) | Control de constitucionalidad en el proceso legislativo. |
+| [Tribunal Constitucional de Chile](https://www.tcchile.cl) | Jurisprudencia, procedimiento y funcionamiento del tribunal. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Texto oficial de la Constitución y de las leyes que organizan el control. |
+| [Senado de la República](https://www.senado.cl) | Proceso legislativo y sus puntos de control. |
+| [Cámara de Diputadas y Diputados](https://www.camara.cl) | Documentos de tramitación de proyectos y reformas. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales ordinarios, donde puede plantearse en un caso concreto una cuestión que luego llega al Tribunal Constitucional. |
 
 ## 🔗 Dónde encaja
 
@@ -192,7 +161,8 @@ Este módulo pertenece al [bloque B](../bloques/B/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 09 · Teoría de la Constitución y bases de la institucionalidad](modulo-09.md)
+- [Módulo 10 · Teoría de la Constitución y bases de la institucionalidad](modulo-10.md)
+- [Módulo 11 · Derechos fundamentales y garantías constitucionales](modulo-11.md)
 
 ## 📚 Clases
 
@@ -200,163 +170,93 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 12-01 | [Separación de funciones y órganos del Estado](../clases/12/12-01.md) | contenido | borrador |
-| 12-02 | [Presidente de la República: elección y atribuciones](../clases/12/12-02.md) | contenido | borrador |
-| 12-03 | [Ministros de Estado y gabinete](../clases/12/12-03.md) | contenido | borrador |
-| 12-04 | [Potestad reglamentaria y decretos](../clases/12/12-04.md) | contenido | borrador |
-| 12-05 | [Composición y funcionamiento del Congreso Nacional](../clases/12/12-05.md) | contenido | borrador |
-| 12-06 | [Estatuto parlamentario: inviolabilidad y fuero](../clases/12/12-06.md) | contenido | borrador |
-| 12-07 | [Atribuciones exclusivas de la Cámara y del Senado](../clases/12/12-07.md) | contenido | borrador |
-| 12-08 | [Fiscalización parlamentaria y comisiones investigadoras](../clases/12/12-08.md) | contenido | borrador |
-| 12-09 | [Materias de ley y jerarquía de las leyes](../clases/12/12-09.md) | contenido | borrador |
-| 12-10 | [Iniciativa, tramitación y urgencias legislativas](../clases/12/12-10.md) | contenido | borrador |
-| 12-11 | [Ley de Presupuestos y administración financiera del Estado](../clases/12/12-11.md) | contenido | borrador |
-| 12-12 | [Veto y promulgación de la ley](../clases/12/12-12.md) | contenido | borrador |
-| 12-13 | [Acusación constitucional](../clases/12/12-13.md) | contenido | borrador |
-| 12-14 | [Poder Judicial y órganos autónomos del Estado](../clases/12/12-14.md) | contenido | borrador |
-| 12-15 | [Gobierno y administración regional](../clases/12/12-15.md) | contenido | borrador |
-| 12-16 | [Audiencias en comisiones legislativas: exposición de expertos y comparecencias](../clases/12/12-16.md) | contenido | borrador |
-| 12-17 | [Responsabilidad de los magistrados: acusación constitucional y otras vías de remoción](../clases/12/12-17.md) | contenido | borrador |
-| 12-18 | [Abuso de atribuciones de autoridades del Ejecutivo y del Congreso: controles y responsabilidades](../clases/12/12-18.md) | contenido | borrador |
-| 12-19 | [Juicio político y responsabilidad política de ministros: modelos comparados y contraste con la acusación constitucional](../clases/12/12-19.md) | contenido | borrador |
-| 12-20 | [Control político de los nombramientos de alto nivel por el Senado: tribunales superiores, Fiscal Nacional y Contralor](../clases/12/12-20.md) | contenido | borrador |
-| 12-21 | [Regímenes territoriales especiales: zonas extremas, territorios insulares y zonas rezagadas](../clases/12/12-21.md) | contenido | borrador |
-| 12-22 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/12/12-22.md) | cierre | borrador |
-| 12-23 | [Evaluación aplicada](../clases/12/12-23.md) | cierre | borrador |
-| 12-24 | [Integración y control de vigencia](../clases/12/12-24.md) | cierre | borrador |
+| 12-01 | [Modelos de control de constitucionalidad](../clases/12/12-01.md) | contenido | borrador |
+| 12-02 | [Composición y estatuto del Tribunal Constitucional](../clases/12/12-02.md) | contenido | borrador |
+| 12-03 | [Control preventivo obligatorio de leyes orgánicas](../clases/12/12-03.md) | contenido | borrador |
+| 12-04 | [Requerimiento de parlamentarios en la tramitación](../clases/12/12-04.md) | contenido | borrador |
+| 12-05 | [Inaplicabilidad por inconstitucionalidad](../clases/12/12-05.md) | contenido | borrador |
+| 12-06 | [Inconstitucionalidad con efecto general](../clases/12/12-06.md) | contenido | borrador |
+| 12-07 | [Control de decretos y reglamentos](../clases/12/12-07.md) | contenido | borrador |
+| 12-08 | [Conflictos de competencia y contiendas](../clases/12/12-08.md) | contenido | borrador |
+| 12-09 | [Partidos políticos y responsabilidad constitucional](../clases/12/12-09.md) | contenido | borrador |
+| 12-10 | [Efectos de las sentencias constitucionales](../clases/12/12-10.md) | contenido | borrador |
+| 12-11 | [Alegatos y audiencias de vista ante el Tribunal Constitucional](../clases/12/12-11.md) | contenido | borrador |
+| 12-12 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/12/12-12.md) | cierre | borrador |
+| 12-13 | [Evaluación aplicada](../clases/12/12-13.md) | cierre | borrador |
+| 12-14 | [Integración y control de vigencia](../clases/12/12-14.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
-112 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
+55 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
 
-- **[acusación constitucional](../../docs/glosarios/letra-a.md):** Juicio político en el Congreso contra altas autoridades por infracciones graves a sus deberes.
-- **[administración financiera del Estado](../../docs/glosarios/letra-a.md):** Procesos con que el Estado obtiene recursos y los usa para cumplir sus objetivos.
+- **[acción pública de inconstitucionalidad](../../docs/glosarios/letra-a.md):** Reclamo que cualquier persona puede presentar para pedir que una norma ya declarada inaplicable salga del ordenamiento.
+- **[admisibilidad](../../docs/glosarios/letra-a.md):** Control previo de requisitos formales antes de revisar el fondo.
 - **[anclaje](../../docs/glosarios/letra-a.md):** Quedarse pegado a la primera cifra o respuesta vista.
-- **[apreciar como jurado](../../docs/glosarios/letra-a.md):** Valorar los hechos en conciencia, con mayor libertad que la prueba legal.
-- **[Banco Central](../../docs/glosarios/letra-b.md):** El banco autónomo que cuida la estabilidad de los precios y del sistema de pagos.
-- **[bicameralismo](../../docs/glosarios/letra-b.md):** Sistema en que el Congreso tiene dos cámaras que revisan las leyes.
-- **[boletín legislativo](../../docs/glosarios/letra-b.md):** Número que identifica un proyecto en el Congreso.
-- **[buen comportamiento](../../docs/glosarios/letra-b.md):** Condición para que los jueces permanezcan en su cargo.
-- **[Cámara de Diputados](../../docs/glosarios/letra-c.md):** La cámara del Congreso cuyos miembros son elegidos por distritos y que fiscaliza al gobierno.
+- **[apreciación en conciencia](../../docs/glosarios/letra-a.md):** Forma de valorar las pruebas en que el juzgador se convence con libertad, pero debe explicar sus razones.
 - **[cámara de origen](../../docs/glosarios/letra-c.md):** La cámara donde ingresa el proyecto.
-- **[cámara revisora](../../docs/glosarios/letra-c.md):** La segunda cámara que examina el proyecto.
-- **[cargo de exclusiva confianza](../../docs/glosarios/letra-c.md):** Cargo que dura mientras la autoridad que nombró mantenga su confianza en quien lo ocupa.
-- **[circunscripción senatorial](../../docs/glosarios/letra-c.md):** Territorio electoral en que se eligen senadores.
-- **[comisión investigadora](../../docs/glosarios/letra-c.md):** Grupo de diputados que investiga hechos del Gobierno para fiscalizarlo.
-- **[comisión mixta](../../docs/glosarios/letra-c.md):** Grupo de diputados y senadores que busca acuerdo cuando las dos cámaras discrepan sobre un proyecto.
-- **[comité parlamentario](../../docs/glosarios/letra-c.md):** Grupo en que se organizan los parlamentarios para coordinar su trabajo en la Cámara o el Senado.
-- **[compromiso presupuestario](../../docs/glosarios/letra-c.md):** Decisión que reserva parte del presupuesto para una obligación que habrá que pagar.
-- **[Consejo de Seguridad Nacional](../../docs/glosarios/letra-c.md):** Organismo que asesora al Presidente en materias de seguridad.
-- **[consejo regional](../../docs/glosarios/letra-c.md):** El órgano que fiscaliza y toma decisiones sobre los asuntos de la región.
+- **[confirmación selectiva](../../docs/glosarios/letra-c.md):** Buscar solo lo que apoya la propia idea.
 - **[contienda de competencia](../../docs/glosarios/letra-c.md):** Disputa sobre qué autoridad debe resolver un asunto.
-- **[cuenta pública](../../docs/glosarios/letra-c.md):** El discurso anual del Presidente al Congreso sobre el estado del país.
-- **[cuestión previa](../../docs/glosarios/letra-c.md):** Alegación que debe resolverse antes de entrar al fondo del asunto.
-- **[decreto con fuerza de ley](../../docs/glosarios/letra-d.md):** Norma dictada por el Presidente con autorización del Congreso, que tiene el mismo rango que una ley.
-- **[decreto supremo](../../docs/glosarios/letra-d.md):** Orden escrita del Presidente o de un ministro que da una instrucción sobre un asunto de gobierno.
-- **[defensa oral](../../docs/glosarios/letra-d.md):** Explicar un trabajo sin apuntes y responder preguntas.
-- **[delegado presidencial](../../docs/glosarios/letra-d.md):** Representante del Presidente en una región o provincia.
-- **[discusión general](../../docs/glosarios/letra-d.md):** Primera revisión de un proyecto de ley, sobre su idea de legislar.
-- **[discusión particular](../../docs/glosarios/letra-d.md):** Revisión artículo por artículo de un proyecto de ley ya aprobado en general.
+- **[control abstracto y concreto](../../docs/glosarios/letra-c.md):** El abstracto examina una norma en general; el concreto, cómo se aplicaría en un caso real.
+- **[control concentrado](../../docs/glosarios/letra-c.md):** Sistema donde un solo tribunal especial revisa la constitucionalidad de las leyes.
+- **[control de constitucionalidad](../../docs/glosarios/letra-c.md):** Revisar si una ley o acto respeta la Constitución, y dejarlo sin efecto si no lo hace.
+- **[control difuso](../../docs/glosarios/letra-c.md):** Sistema donde cualquier juez puede decidir no aplicar una norma por ser inconstitucional.
+- **[control obligatorio](../../docs/glosarios/letra-c.md):** Revisión de ciertas normas que debe hacerse aunque nadie la pida.
+- **[control posterior](../../docs/glosarios/letra-c.md):** Revisión de una norma que ya está vigente para saber si respeta la Constitución.
+- **[control preventivo obligatorio](../../docs/glosarios/letra-c.md):** Revisión previa que el Tribunal Constitucional hace de ciertas leyes antes de que entren en vigencia.
+- **[control preventivo y represivo](../../docs/glosarios/letra-c.md):** El primero revisa una norma antes de que entre en vigor; el segundo, cuando ya rige.
+- **[control previo](../../docs/glosarios/letra-c.md):** Revisión de si una norma respeta la Constitución antes de que empiece a regir.
+- **[cosa juzgada constitucional](../../docs/glosarios/letra-c.md):** Que lo resuelto por el tribunal constitucional ya no puede discutirse otra vez en los mismos términos.
+- **[cuestión de constitucionalidad](../../docs/glosarios/letra-c.md):** La duda u objeción concreta de que una norma choca con la Constitución.
+- **[cumplimiento de la decisión](../../docs/glosarios/letra-c.md):** Que lo resuelto se ejecute.
 - **[disparador de actualización](../../docs/glosarios/letra-d.md):** Un suceso que obliga a volver a revisar lo concluido.
-- **[egreso](../../docs/glosarios/letra-e.md):** Pago que efectivamente sale de la caja.
-- **[ejercicio presupuestario](../../docs/glosarios/letra-e.md):** El año para el que rige un presupuesto.
-- **[exceso reglamentario](../../docs/glosarios/letra-e.md):** Cuando un reglamento va más allá de lo que la ley le permitía regular.
-- **[ficha de verificación](../../docs/glosarios/letra-f.md):** Registro escrito de los controles hechos sobre un dato.
-- **[firma ministerial](../../docs/glosarios/letra-f.md):** Firma del ministro que debe acompañar ciertos actos del Presidente para que se obedezcan.
-- **[firma por orden del Presidente](../../docs/glosarios/letra-f.md):** Fórmula con que un ministro firma solo un decreto, cuando la ley lo autoriza.
-- **[Fondo Nacional de Desarrollo Regional](../../docs/glosarios/letra-f.md):** Fondo de inversión pública que se reparte entre las regiones.
-- **[formación de causa](../../docs/glosarios/letra-f.md):** Decisión de que hay motivo para procesar a una autoridad protegida por fuero.
-- **[freno y contrapeso](../../docs/glosarios/letra-f.md):** Herramientas con que un poder del Estado limita o revisa a otro para evitar abusos.
-- **[fuero parlamentario](../../docs/glosarios/letra-f.md):** Protección que impide procesar a un diputado o senador sin un trámite previo ante los tribunales.
-- **[gabinete ministerial](../../docs/glosarios/letra-g.md):** Nombre que se da al conjunto de los ministros de un gobierno.
-- **[gobernador regional](../../docs/glosarios/letra-g.md):** La autoridad elegida por voto popular que dirige el gobierno de la región.
-- **[gobierno regional](../../docs/glosarios/letra-g.md):** El gobierno de una región, formado por el gobernador y el consejo regional.
-- **[ideas matrices](../../docs/glosarios/letra-i.md):** El tema central de un proyecto de ley, que fija hasta dónde pueden llegar los cambios.
+- **[efecto jurídico](../../docs/glosarios/letra-e.md):** Lo que se sigue si se cumplen las condiciones de una regla.
+- **[fuente oficial](../../docs/glosarios/letra-f.md):** La que el ordenamiento o el órgano competente publica como propia.
+- **[fundamento](../../docs/glosarios/letra-f.md):** La razón que justifica algo, como un derecho o una decisión.
+- **[gestión pendiente](../../docs/glosarios/letra-g.md):** Un juicio o trámite judicial todavía abierto, necesario para pedir que no se aplique una ley en él.
+- **[gravedad de un defecto](../../docs/glosarios/letra-g.md):** Cuánto afecta un error a la conclusión.
+- **[inaplicabilidad por inconstitucionalidad](../../docs/glosarios/letra-i.md):** Pedir que no se use una ley en un caso concreto porque en ese caso viola la Constitución.
 - **[incompatibilidad de normas](../../docs/glosarios/letra-i.md):** Que dos reglas no puedan aplicarse al mismo caso sin contradecirse.
-- **[indicación parlamentaria](../../docs/glosarios/letra-i.md):** Propuesta de agregar, cambiar o quitar parte de un proyecto.
-- **[inexcusabilidad](../../docs/glosarios/letra-i.md):** El juez no puede dejar de resolver porque no hay ley.
-- **[informe en derecho y técnico](../../docs/glosarios/letra-i.md):** Documento que responde una consulta para que alguien decida.
-- **[iniciativa exclusiva](../../docs/glosarios/letra-i.md):** Materias de ley que solo el Presidente puede proponer.
-- **[iniciativa popular de ley](../../docs/glosarios/letra-i.md):** La posibilidad de que la ciudadanía proponga una ley reuniendo firmas.
+- **[inconstitucionalidad](../../docs/glosarios/letra-i.md):** La contradicción de una norma con la Constitución, que un órgano competente puede declarar.
+- **[inconstitucionalidad con efecto general](../../docs/glosarios/letra-i.md):** La declaración de que una ley viola la Constitución y por eso desaparece para todos.
 - **[insistencia del Congreso](../../docs/glosarios/letra-i.md):** Nueva aprobación de las Cámaras frente a una objeción, con mayoría reforzada.
-- **[instrucción administrativa](../../docs/glosarios/letra-i.md):** Una orden interna de un jefe sobre cómo deben actuar los funcionarios.
-- **[interpelación](../../docs/glosarios/letra-i.md):** Cuando la Cámara cita a un ministro a responder preguntas sobre su gestión.
-- **[investidura regular](../../docs/glosarios/letra-i.md):** Haber llegado al cargo conforme a las reglas.
-- **[inviolabilidad parlamentaria](../../docs/glosarios/letra-i.md):** Los parlamentarios no pueden ser perseguidos por lo que opinan o votan en el ejercicio de su cargo.
-- **[jefe de Estado y jefe de gobierno](../../docs/glosarios/letra-j.md):** El primero representa al país y el segundo dirige la acción de gobierno; en Chile ambos roles los cumple el Presidente.
-- **[jerarquía de las normas](../../docs/glosarios/letra-j.md):** El orden de importancia de las normas: si dos chocan, gana la de rango superior.
-- **[juicio político](../../docs/glosarios/letra-j.md):** Proceso en que el parlamento acusa y juzga a una alta autoridad para sacarla del cargo.
-- **[ley común](../../docs/glosarios/letra-l.md):** La ley ordinaria, que se aprueba con la regla general de votación.
-- **[Ley de Presupuestos](../../docs/glosarios/letra-l.md):** La ley anual que fija cuánto puede gastar el Estado y en qué.
+- **[interpretación constitucional](../../docs/glosarios/letra-i.md):** Los métodos para entender qué significa una norma de la Constitución, que suele ser más abierta que una ley.
+- **[legitimado](../../docs/glosarios/letra-l.md):** La persona u órgano que el derecho autoriza para presentar una acción o petición.
 - **[ley interpretativa](../../docs/glosarios/letra-l.md):** Una ley que aclara qué quiso decir otra.
 - **[ley interpretativa constitucional](../../docs/glosarios/letra-l.md):** Ley que aclara el sentido de un artículo de la Constitución.
 - **[ley orgánica constitucional](../../docs/glosarios/letra-l.md):** Una ley sobre materias que la Constitución exige regular con mayoría reforzada, como los tribunales o los partidos.
-- **[materia de ley](../../docs/glosarios/letra-m.md):** Asunto que la Constitución manda regular por ley y no por otra norma.
-- **[mayoría absoluta](../../docs/glosarios/letra-m.md):** Más de la mitad del total que sirve de base para contar.
-- **[mayoría relativa](../../docs/glosarios/letra-m.md):** La opción que junta más votos, aunque no llegue a la mitad.
-- **[mensaje y moción](../../docs/glosarios/letra-m.md):** El mensaje es un proyecto de ley que presenta el Presidente; la moción, uno que presentan parlamentarios.
-- **[miembros en ejercicio](../../docs/glosarios/letra-m.md):** Integrantes que en ese momento ocupan efectivamente su cargo y pueden actuar.
-- **[ministro de Estado](../../docs/glosarios/letra-m.md):** Colaborador directo del Presidente que dirige un ministerio.
-- **[notable abandono de deberes](../../docs/glosarios/letra-n.md):** Incumplimiento muy grave de las obligaciones del cargo, que permite remover a ciertas autoridades.
-- **[objeto de la relación jurídica](../../docs/glosarios/letra-o.md):** La cosa, servicio o abstención sobre lo que recae el vínculo.
-- **[órgano autónomo](../../docs/glosarios/letra-o.md):** Órgano del Estado que hace su trabajo sin depender del Gobierno.
 - **[pendiente de verificar](../../docs/glosarios/letra-p.md):** Un dato que no se pudo comprobar y se declara así.
-- **[potestad](../../docs/glosarios/letra-p.md):** Un poder reconocido por el Derecho para producir efectos sobre otros sin pedirles permiso.
-- **[potestad reglamentaria](../../docs/glosarios/letra-p.md):** La facultad del Presidente de dictar normas para ejecutar las leyes, de rango inferior a ellas.
+- **[pluralismo](../../docs/glosarios/letra-p.md):** Diversidad de voces y posiciones.
 - **[potestad reglamentaria autónoma](../../docs/glosarios/letra-p.md):** Poder del Presidente para dictar reglamentos sobre materias que no están reservadas a la ley.
-- **[potestad reglamentaria de ejecución](../../docs/glosarios/letra-p.md):** Poder de dictar reglamentos que detallan cómo se aplica una ley.
-- **[Presidente de la República (atribuciones)](../../docs/glosarios/letra-p.md):** Las facultades que le da la Constitución al Presidente, como gobernar, nombrar ministros y proponer leyes.
-- **[prevaricación](../../docs/glosarios/letra-p.md):** Falta grave de un juez u otro funcionario que actúa a sabiendas, o con negligencia inexcusable, contra el derecho.
-- **[promulgación y publicación de la ley](../../docs/glosarios/letra-p.md):** La orden del Presidente de que una ley rige y su difusión oficial en el Diario Oficial.
-- **[proposición](../../docs/glosarios/letra-p.md):** Lo que se afirma, y puede ser verdadero o falso.
-- **[proyecto de acuerdo](../../docs/glosarios/letra-p.md):** Una petición de la Cámara al Presidente, que no obliga pero expresa su postura.
+- **[precepto legal](../../docs/glosarios/letra-p.md):** Una disposición concreta contenida en una ley.
 - **[publicación de las normas](../../docs/glosarios/letra-p.md):** La difusión oficial que permite conocer una norma y exigirla.
-- **[quina](../../docs/glosarios/letra-q.md):** Lista de cinco nombres de la que se elige a una persona para un cargo.
-- **[quórum calificado](../../docs/glosarios/letra-q.md):** Mayoría especial que exige más votos que la simple para aprobar ciertas leyes.
-- **[quórum para sesionar](../../docs/glosarios/letra-q.md):** Número mínimo de miembros presentes para que una reunión pueda abrirse y acordar.
-- **[régimen presidencial](../../docs/glosarios/letra-r.md):** Sistema donde el Presidente es a la vez jefe de Estado y de gobierno y no depende de la confianza del Congreso para seguir en el cargo.
-- **[reserva de ley](../../docs/glosarios/letra-r.md):** Que ciertos temas, como limitar derechos, solo puede decidirlos el legislador y no una autoridad por decreto.
-- **[responsabilidad política](../../docs/glosarios/letra-r.md):** Deber de responder ante el Parlamento o la ciudadanía por cómo se gobierna.
+- **[recurso de inaplicabilidad](../../docs/glosarios/letra-r.md):** Reclamo para que no se aplique una norma legal inconstitucional en un caso concreto en trámite.
+- **[reforma](../../docs/glosarios/letra-r.md):** Cambio formal de un texto siguiendo el procedimiento previsto.
+- **[requerimiento parlamentario](../../docs/glosarios/letra-r.md):** Petición que hacen parlamentarios al Tribunal Constitucional cuando creen que un proyecto de ley viola la Constitución.
+- **[responsabilidad constitucional de partidos](../../docs/glosarios/letra-r.md):** La posibilidad de sancionar a un partido que atente contra los principios democráticos básicos.
+- **[retroactividad](../../docs/glosarios/letra-r.md):** Cuando una ley nueva alcanza hechos anteriores.
 - **[rúbrica](../../docs/glosarios/letra-r.md):** Una tabla de criterios y puntajes para corregir.
 - **[sala de una cámara](../../docs/glosarios/letra-s.md):** La reunión de la cámara completa.
-- **[sanción](../../docs/glosarios/letra-s.md):** La consecuencia prevista para quien incumple una norma, como una multa o una nulidad.
-- **[sanción tácita](../../docs/glosarios/letra-s.md):** Se entiende que el Presidente aprueba un proyecto porque dejó pasar el plazo sin objetarlo.
-- **[sector público](../../docs/glosarios/letra-s.md):** Conjunto de órganos y entidades estatales que abarca una norma, sobre todo para el presupuesto.
-- **[Senado](../../docs/glosarios/letra-s.md):** La cámara del Congreso cuyos miembros representan a las regiones y que decide las acusaciones constitucionales.
-- **[separación de funciones](../../docs/glosarios/letra-s.md):** El poder se reparte entre distintos órganos para que ninguno concentre todo y se controlen entre sí.
-- **[subrogación del Presidente](../../docs/glosarios/letra-s.md):** Quién reemplaza al Presidente cuando no puede ejercer su cargo.
-- **[subsecretaría](../../docs/glosarios/letra-s.md):** Órgano de un ministerio dirigido por un subsecretario.
-- **[subsecretario](../../docs/glosarios/letra-s.md):** Autoridad que sigue al ministro en un ministerio y lo subroga.
-- **[supuesto implícito](../../docs/glosarios/letra-s.md):** Una idea que se da por sentada para que el razonamiento funcione.
+- **[sentencia interpretativa](../../docs/glosarios/letra-s.md):** Fallo que dice qué sentido de una norma es compatible con la Constitución.
+- **[subsanar](../../docs/glosarios/letra-s.md):** Arreglar un defecto u omisión para que algo pueda seguir adelante o ser válido.
+- **[supremacía constitucional](../../docs/glosarios/letra-s.md):** Principio según el cual la Constitución está por encima de todas las demás normas, y ninguna ley u orden puede contradecirla.
 - **[suspensión](../../docs/glosarios/letra-s.md):** Interrupción temporal de un derecho, plazo, acto o procedimiento.
-- **[terna](../../docs/glosarios/letra-t.md):** Lista de tres nombres de la que se elige a una persona para un cargo.
-- **[territorio especial](../../docs/glosarios/letra-t.md):** Territorio que la Constitución somete a un régimen de gobierno propio por sus particularidades.
-- **[texto consolidado](../../docs/glosarios/letra-t.md):** Versión de una norma que ya incorpora los cambios posteriores hasta una fecha.
-- **[transferencia de competencias](../../docs/glosarios/letra-t.md):** Traspaso de funciones desde ministerios o servicios a los gobiernos regionales.
-- **[tratado](../../docs/glosarios/letra-t.md):** Un acuerdo entre Estados u organizaciones que los obliga.
-- **[urgencia legislativa](../../docs/glosarios/letra-u.md):** Una orden del gobierno al Congreso para que despache un proyecto dentro de un plazo más corto.
-- **[veto presidencial](../../docs/glosarios/letra-v.md):** El Presidente devuelve una ley aprobada al Congreso con observaciones antes de promulgarla.
-- **[Vicepresidente de la República](../../docs/glosarios/letra-v.md):** Persona que reemplaza temporalmente al Presidente cuando este no puede ejercer.
-- **[vigencia diferida](../../docs/glosarios/letra-v.md):** La norma ya está publicada pero empieza a regir más adelante.
-- **[voto de censura](../../docs/glosarios/letra-v.md):** Votación con la que un parlamento retira su apoyo a un gobierno o ministro y lo obliga a salir.
-- **[voto de censura constructivo](../../docs/glosarios/letra-v.md):** Censura que exige elegir en la misma votación a quien reemplazará al gobierno.
-- **[voto en blanco o nulo](../../docs/glosarios/letra-v.md):** Voto que no expresa una preferencia válida por ninguna opción.
+- **[Tribunal Constitucional](../../docs/glosarios/letra-t.md):** El tribunal que revisa si leyes y otros actos respetan la Constitución.
+- **[Tribunal Constitucional (composición)](../../docs/glosarios/letra-t.md):** El tribunal que revisa si las leyes respetan la Constitución. Lo integran ministros designados por distintos órganos.
+- **[versión de una norma](../../docs/glosarios/letra-v.md):** El texto de una norma tal como regía en cierto período.
+- **[vía de impugnación](../../docs/glosarios/letra-v.md):** El camino institucional para discutir una decisión.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 12-22. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 12-23, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 12-12. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 12-13, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Administrativo](../../rutas/administrativo.md)
-- [Asesor legislativo](../../rutas/asesor-legislativo.md)
+- [Judicatura](../../rutas/judicatura.md)
 - [Derecho electoral y político](../../rutas/electoral-politico.md)
-- [Organizaciones sin fines de lucro](../../rutas/tercer-sector.md)
-- [Políticas públicas y análisis económico](../../rutas/politicas-publicas.md)
-- [Emergencias y protección civil](../../rutas/emergencias-proteccion-civil.md)
-- [Abogado municipal](../../rutas/abogado-municipal.md)
+- [Defensa nacional y justicia militar](../../rutas/justicia-militar-defensa.md)
+- [Derechos humanos y litigio de interés público](../../rutas/derechos-humanos.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

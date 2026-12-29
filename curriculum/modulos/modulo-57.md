@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 57 · Derecho ambiental
+# Módulo 57 · Libre competencia y protección del consumidor
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,158 +16,156 @@
 
 ![Módulo 57](../../assets/modulos/modulo-57.svg)
 
-**Bloque F · Sectores regulados y especiales** · 21 clases (18 de contenido y 3 de cierre) · Clases 57-01–57-21 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 21 clases (18 de contenido y 3 de cierre) · Clases 57-01–57-21 · Jurisdicción principal: Chile
 
-[← Módulo 56](modulo-56.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 58 →](modulo-58.md)
+[← Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 58 →](modulo-58.md)
 
 ## 🎯 Objetivo
 
-comprender el sistema chileno de protección ambiental, su institucionalidad, instrumentos de gestión y mecanismos de reparación y sanción.
+Conocer la defensa de la libre competencia y los derechos de los consumidores en Chile.
 
 ## 📖 De qué trata
 
-Recorre el Derecho ambiental chileno: el derecho a un medio ambiente libre de contaminación, los principios, la evaluación de proyectos, la participación ciudadana, la fiscalización, la responsabilidad por daño y los tribunales ambientales. Sirve para entender cómo se aprueba, vigila y sanciona una actividad que puede afectar el entorno.
+Estudia las reglas que protegen el funcionamiento justo del mercado y a las personas consumidoras: libre competencia, colusión, abuso de posición dominante, control de fusiones, derechos del consumidor, cláusulas abusivas y publicidad, con las audiencias y procedimientos propios.
 
-Este módulo explica cómo el Derecho protege el medio ambiente y cómo decide qué proyectos pueden construirse. Parte por la Constitución y el derecho a vivir en un medio ambiente libre de contaminación, y por los principios que guían la materia: prevención, precaución y quien contamina paga. Luego presenta la ley de bases del medio ambiente y la institucionalidad: el Ministerio, el Servicio de Evaluación Ambiental y la Superintendencia del Medio Ambiente.
+Este módulo trata de dos protecciones que cuidan el mercado desde lados distintos. La primera es la libre competencia: que las empresas compitan de manera justa para que los precios sean razonables y haya innovación. Estudia el bien jurídico y los principios, el mercado relevante y el poder de mercado, la colusión y los carteles, el abuso de posición dominante, las prácticas verticales, el control de operaciones de concentración, la Fiscalía Nacional Económica, el Tribunal de Defensa de la Libre Competencia la delación compensada y las sanciones, incluido el delito de colusión.
 
-La segunda parte sigue la vida de un proyecto. Un proyecto FICTICIO, como una planta industrial, ingresa al Sistema de Evaluación de Impacto Ambiental con una declaración o un estudio, pasa por participación ciudadana y, si corresponde, consulta indígena, y termina con una resolución de calificación ambiental y sus recursos. Se suman las normas de calidad y de emisión y los planes de prevención y de descontaminación.
+La segunda es la protección de las personas consumidoras. Estudia el ámbito de la ley, los derechos básicos, los contratos de adhesión, las cláusulas abusivas, la publicidad engañosa, los deberes de información, la garantía legal, el derecho de retracto, el Servicio Nacional del Consumidor, las acciones colectivas, el comercio electrónico, la protección de datos del consumidor y el procedimiento ante los juzgados de policía local.
 
-La tercera parte trata de control y reparación: fiscalización y sanción, programas de cumplimiento, autodenuncia, responsabilidad por daño ambiental y acción de reparación, y los Tribunales Ambientales con sus audiencias y alegatos. Se amplía a biodiversidad, áreas protegidas, recursos forestales, cambio climático, residuos y responsabilidad extendida del productor, y, como tema vecino, a los deberes sobre mascotas y animales de compañía, que se estudian por su lógica de deber, sanción y responsabilidad civil.
-
-El lector aprende a seguir un proyecto de principio a fin y a distinguir qué autoridad decide cada cosa.
+Se muestra cómo una misma conducta, como un acuerdo de precios, daña a la vez al mercado y a las personas, y cómo cada sistema ofrece vías distintas. Todo con casos FICTICIOS: un acuerdo entre farmacias inventadas, una promoción engañosa, un contrato abusivo.
 
 ![Recorrido de las clases del módulo 57](../../assets/modulos/modulo-57-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y responsabilidad del Estado, y Contratación pública, municipalidades, probidad y Contraloría. El Derecho ambiental es en buena parte derecho administrativo: permisos, fiscalización, sanciones y recursos contra actos de la autoridad. Sin esa base, la evaluación ambiental parece un trámite aislado.
+El módulo requiere Obligaciones y Derecho tributario. Obligaciones, porque el derecho del consumidor modifica reglas de las obligaciones y los contratos. Derecho tributario figura como prerrequisito del temario como apoyo para leer las operaciones económicas de las empresas; su relación con este módulo es de contexto y no de contenido. Se estudia después de los módulos de sociedades, contratos comerciales y finanzas, que muestran a las empresas que aquí son reguladas.
 
-Es la puerta del Bloque F. De él dependen Aguas, minería y energía, que opera bajo el marco ambiental, y Urbanismo, construcción e inmobiliario, que comparte la lógica de permisos y planificación territorial. También se conecta con Pueblos indígenas y derecho, por la consulta indígena; con Pesca, acuicultura, recursos forestales y del mar; y con Emergencias, catástrofes y protección civil, por la gestión del riesgo.
+Cierra el bloque de trabajo, empresa y finanzas, y abre la puerta a los sectores regulados del bloque siguiente: Derecho ambiental, Salud, Telecomunicaciones, Transporte y otros, donde la libre competencia y los derechos del consumidor reaparecen. También se conecta con Delitos económicos, por los delitos de colusión, y con Banca, mercado de valores y fintech, por los créditos de consumo.
 
-Su idea más útil para el resto del bloque es el esquema permiso previo, fiscalización, sanción y reclamo, que reaparece en cada sector.
+Al terminar, tendrás las dos mitades de esta regulación del mercado: la que cuida que existan competidores y la que cuida a la persona que compra.
 
 ## 🧰 Antes de empezar
 
-Conviene recordar cómo se estructuran los actos administrativos y qué es un recurso administrativo. No se necesita formación científica: los conceptos técnicos, como contaminante o emisión, se explican al paso. Es útil dibujar la línea de tiempo de un proyecto con cada organismo que interviene.
+No se requiere formación económica, aunque ayudan nociones de oferta y demanda. Un buen punto de partida es pensar en tu propia experiencia como consumidor: una promoción, una garantía, una compra en línea. Con esa experiencia, los conceptos se vuelven concretos.
 
-Un hábito que rinde: ante cada instrumento ambiental, anota quién lo dicta, a quién obliga y quién fiscaliza. Las normas y los umbrales concretos se verifican en los sitios oficiales del Servicio de Evaluación Ambiental y de la Superintendencia del Medio Ambiente. Los casos son FICTICIOS, sin datos de proyectos reales.
+Un hábito que rinde: ante cada conducta, pregunta qué daño produce, a quién, y qué organismo actúa. Los montos de multas, los plazos y las reglas de procedimiento se verifican en la norma vigente y en los sitios de la Fiscalía Nacional Económica y del Servicio Nacional del Consumidor. Los casos son FICTICIOS.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-57-01"></a>
-- **57-01 · Constitución y derecho a vivir en un medio ambiente libre de contaminación** — Explica cómo la Constitución reconoce el derecho a vivir en un medio ambiente libre de contaminación y qué deber le impone al Estado de tutelarlo. Enseña también qué vía judicial permite reclamarlo, que se verifica en la fuente oficial.  
-  <sub>[← 56-21](modulo-56.md#clase-56-21) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [57-02 →](#clase-57-02)</sub>
+- **57-01 · Libre competencia: bien jurídico y principios** — Explica qué protege la libre competencia y qué principios guían su aplicación.  
+  <sub>[← 56-12](modulo-56.md#clase-56-12) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque E](../bloques/E/README.md) · [57-02 →](#clase-57-02)</sub>
 <a id="clase-57-02"></a>
-- **57-02 · Principios del derecho ambiental: prevención, precaución y contaminador pagador** — Compara tres ideas guía: prevenir un daño que ya se conoce, actuar con cautela ante un riesgo grave aunque falte certeza científica, y hacer que pague quien contamina. Se practican con un caso FICTICIO de una planta que descarga residuos.  
-  <sub>[← 57-01](#clase-57-01) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [57-03 →](#clase-57-03)</sub>
+- **57-02 · Mercado relevante y poder de mercado** — Presenta cómo se define el mercado en que compiten las empresas y qué significa tener poder en él.  
+  <sub>[← 57-01](#clase-57-01) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque E](../bloques/E/README.md) · [57-03 →](#clase-57-03)</sub>
 <a id="clase-57-03"></a>
-- **57-03 · Ley sobre Bases Generales del Medio Ambiente: estructura y conceptos** — Presenta la ley marco ambiental como un mapa: qué define, qué instrumentos crea y cómo se ordenan. Sirve para saber en qué parte buscar cada tema antes de pasar a las clases siguientes.  
-  <sub>[← 57-02](#clase-57-02) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [57-04 →](#clase-57-04)</sub>
+- **57-03 · Colusión y carteles** — Describe los acuerdos entre competidores que dañan el mercado, como repartirse clientes o fijar precios, y por qué se sancionan.  
+  <sub>[← 57-02](#clase-57-02) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque E](../bloques/E/README.md) · [57-04 →](#clase-57-04)</sub>
 <a id="clase-57-04"></a>
-- **57-04 · Institucionalidad ambiental: Ministerio, Servicio de Evaluación Ambiental y Superintendencia** — Reparte las tareas entre quien diseña la política ambiental, quien evalúa los proyectos y quien fiscaliza y sanciona. Sirve para saber ante qué organismo se presenta un proyecto y ante cuál se denuncia un incumplimiento.  
-  <sub>[← 57-03](#clase-57-03) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [57-05 →](#clase-57-05)</sub>
+- **57-04 · Abuso de posición dominante** — Explica cuándo una empresa con gran poder abusa de él y cómo se prueba esa conducta.  
+  <sub>[← 57-03](#clase-57-03) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque E](../bloques/E/README.md) · [57-05 →](#clase-57-05)</sub>
 <a id="clase-57-05"></a>
-- **57-05 · Sistema de Evaluación de Impacto Ambiental: proyectos y actividades sometidos** — Enseña a decidir si un proyecto debe pasar por la evaluación ambiental, revisando su tipo y su tamaño. Los listados y los umbrales exactos se verifican en la fuente oficial.  
-  <sub>[← 57-04](#clase-57-04) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [57-06 →](#clase-57-06)</sub>
+- **57-05 · Prácticas verticales y restricciones** — Presenta los acuerdos entre empresas de distintos niveles de la cadena y cuándo pueden preocupar a la autoridad.  
+  <sub>[← 57-04](#clase-57-04) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque E](../bloques/E/README.md) · [57-06 →](#clase-57-06)</sub>
 <a id="clase-57-06"></a>
-- **57-06 · Declaración y Estudio de Impacto Ambiental: contenido y diferencias** — Compara la declaración, que basta cuando no hay efectos significativos, con el estudio, que se exige cuando sí los hay y debe proponer medidas. Sirve para entender qué contiene cada documento y por qué la revisión es más profunda en uno que en otro.  
-  <sub>[← 57-05](#clase-57-05) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [57-07 →](#clase-57-07)</sub>
+- **57-06 · Control de operaciones de concentración** — Explica por qué se revisan ciertas fusiones y adquisiciones y qué consecuencias puede tener esa revisión.  
+  <sub>[← 57-05](#clase-57-05) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque E](../bloques/E/README.md) · [57-07 →](#clase-57-07)</sub>
 <a id="clase-57-07"></a>
-- **57-07 · Participación ciudadana y consulta indígena en la evaluación ambiental** — Explica cómo la comunidad puede informarse y presentar observaciones a un proyecto, y en qué se distingue esa participación de la consulta indígena, que es un proceso propio. Enseña a ver qué ocurre con las observaciones recibidas.  
-  <sub>[← 57-06](#clase-57-06) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [57-08 →](#clase-57-08)</sub>
+- **57-07 · Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia** — Describe cómo se reparten el trabajo la autoridad que investiga y el tribunal especializado que resuelve.  
+  <sub>[← 57-06](#clase-57-06) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque E](../bloques/E/README.md) · [57-08 →](#clase-57-08)</sub>
 <a id="clase-57-08"></a>
-- **57-08 · Resolución de calificación ambiental y sus recursos administrativos** — Explica la decisión que aprueba o rechaza un proyecto y las condiciones que le impone. Enseña quién puede reclamar contra ella y qué recursos administrativos existen antes de llegar a un tribunal.  
-  <sub>[← 57-07](#clase-57-07) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [57-09 →](#clase-57-09)</sub>
+- **57-08 · Delitos y sanciones por colusión** — Presenta las consecuencias penales y económicas de la colusión; las sanciones concretas se consultan en la fuente oficial.  
+  <sub>[← 57-07](#clase-57-07) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque E](../bloques/E/README.md) · [57-09 →](#clase-57-09)</sub>
 <a id="clase-57-09"></a>
-- **57-09 · Normas de calidad y de emisión** — Distingue la norma de calidad, que fija cuánto contaminante tolera el aire, el agua o el suelo, de la de emisión, que limita lo que puede liberar una fuente. Sirve para saber a quién obliga cada una y cómo se mide.  
-  <sub>[← 57-08](#clase-57-08) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [57-10 →](#clase-57-10)</sub>
+- **57-09 · Ley de Protección de los Derechos del Consumidor: ámbito y derechos** — Explica a quién protege la ley de consumidores y qué derechos básicos entrega.  
+  <sub>[← 57-08](#clase-57-08) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque E](../bloques/E/README.md) · [57-10 →](#clase-57-10)</sub>
 <a id="clase-57-10"></a>
-- **57-10 · Planes de prevención y de descontaminación** — Explica cuándo una zona con contaminación, o en riesgo de tenerla, recibe un plan de prevención o de descontaminación, y qué medidas puede imponer a las actividades del lugar. Sirve para anticipar las obligaciones locales de una empresa.  
-  <sub>[← 57-09](#clase-57-09) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [57-11 →](#clase-57-11)</sub>
+- **57-10 · Contratos de adhesión y cláusulas abusivas** — Enseña cuándo una cláusula de un contrato redactado por el proveedor deja al consumidor en desventaja injusta.  
+  <sub>[← 57-09](#clase-57-09) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque E](../bloques/E/README.md) · [57-11 →](#clase-57-11)</sub>
 <a id="clase-57-11"></a>
-- **57-11 · Fiscalización y sanción por la Superintendencia del Medio Ambiente** — Explica cómo inspecciona y sanciona la Superintendencia, desde la fiscalización hasta la sanción, y qué derechos tiene la empresa fiscalizada para defenderse. Sirve para seguir un procedimiento sancionatorio paso a paso.  
-  <sub>[← 57-10](#clase-57-10) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [57-12 →](#clase-57-12)</sub>
+- **57-11 · Publicidad engañosa y deberes de información** — Describe qué es la publicidad engañosa y qué información deben dar los proveedores sobre el producto o el precio.  
+  <sub>[← 57-10](#clase-57-10) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque E](../bloques/E/README.md) · [57-12 →](#clase-57-12)</sub>
 <a id="clase-57-12"></a>
-- **57-12 · Programas de cumplimiento y autodenuncia** — Enseña cómo una empresa puede proponer un plan para corregir la infracción, o denunciarse a sí misma, y qué cambia frente a una sanción directa. Sirve para comparar la salida cooperativa con el castigo.  
-  <sub>[← 57-11](#clase-57-11) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [57-13 →](#clase-57-13)</sub>
+- **57-12 · Garantía legal y derecho de retracto** — Presenta dos derechos del consumidor, la garantía por productos defectuosos y el retracto o arrepentimiento en ciertas compras.  
+  <sub>[← 57-11](#clase-57-11) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque E](../bloques/E/README.md) · [57-13 →](#clase-57-13)</sub>
 <a id="clase-57-13"></a>
-- **57-13 · Responsabilidad por daño ambiental y acción de reparación** — Explica qué es el daño ambiental en sentido jurídico, quién puede pedir que se repare y en qué consiste esa reparación. Se distingue de una indemnización común porque busca restablecer el entorno dañado.  
-  <sub>[← 57-12](#clase-57-12) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [57-14 →](#clase-57-14)</sub>
+- **57-13 · Servicio Nacional del Consumidor y procedimientos de defensa** — Explica cómo actúa el servicio de consumo y qué vías tiene una persona afectada para reclamar.  
+  <sub>[← 57-12](#clase-57-12) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque E](../bloques/E/README.md) · [57-14 →](#clase-57-14)</sub>
 <a id="clase-57-14"></a>
-- **57-14 · Tribunales Ambientales: competencia y procedimientos** — Describe qué materias resuelven los Tribunales Ambientales, cómo se presenta un reclamo o una demanda y qué pasos sigue el procedimiento. Sirve para elegir el tribunal correcto y entender los plazos que se verifican en la fuente oficial.  
-  <sub>[← 57-13](#clase-57-13) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [57-15 →](#clase-57-15)</sub>
+- **57-14 · Acciones colectivas y comercio electrónico** — Describe cómo se reclama en grupo y qué particularidades tiene el comercio por internet.  
+  <sub>[← 57-13](#clase-57-13) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque E](../bloques/E/README.md) · [57-15 →](#clase-57-15)</sub>
 <a id="clase-57-15"></a>
-- **57-15 · Protección de la biodiversidad, áreas protegidas y recursos forestales** — Presenta cómo se protegen las especies, los ecosistemas, las áreas protegidas y los bosques, y qué permisos exige intervenirlos. Sirve para ver qué se necesita antes de usar un terreno con valor natural.  
-  <sub>[← 57-14](#clase-57-14) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [57-16 →](#clase-57-16)</sub>
+- **57-15 · Protección de datos del consumidor y tratamiento comercial** — Explica cómo se tratan los datos de las personas consumidoras y qué límites tiene su uso comercial.  
+  <sub>[← 57-14](#clase-57-14) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque E](../bloques/E/README.md) · [57-16 →](#clase-57-16)</sub>
 <a id="clase-57-16"></a>
-- **57-16 · Cambio climático, residuos y responsabilidad extendida del productor** — Introduce tres temas del sector: las reglas ante el cambio climático, el manejo de los residuos y la responsabilidad del productor por los residuos de lo que vende. Sirve para ver cómo el deber ambiental llega a toda la vida útil de un producto; la normativa vigente se verifica en la fuente oficial.  
-  <sub>[← 57-15](#clase-57-15) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [57-17 →](#clase-57-17)</sub>
+- **57-16 · Procedimiento de consumo ante los juzgados de policía local** — Detalla cómo se desarrolla un reclamo de consumo ante el juzgado de policía local, desde la denuncia hasta la sentencia.  
+  <sub>[← 57-15](#clase-57-15) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque E](../bloques/E/README.md) · [57-17 →](#clase-57-17)</sub>
 <a id="clase-57-17"></a>
-- **57-17 · Audiencias, alegatos y conciliación ante los Tribunales Ambientales** — Entrena la intervención oral en una audiencia ambiental: ordenar la prueba, preparar el alegato y proponer una conciliación. Se practica con un caso FICTICIO de reclamo contra una resolución.  
-  <sub>[← 57-16](#clase-57-16) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [57-18 →](#clase-57-18)</sub>
+- **57-17 · Audiencia pública y vista de la causa ante el Tribunal de Defensa de la Libre Competencia** — Describe qué ocurre en la audiencia pública y en la vista de la causa ante el tribunal de competencia.  
+  <sub>[← 57-16](#clase-57-16) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque E](../bloques/E/README.md) · [57-18 →](#clase-57-18)</sub>
 <a id="clase-57-18"></a>
-- **57-18 · Tenencia responsable de mascotas y animales de compañía: deberes del tenedor, infracciones y multas, y responsabilidad civil por el daño del animal** — Explica qué deberes tiene quien cuida un animal de compañía, qué infracciones y multas se prevén y cuándo debe indemnizar el daño que el animal causa. Es un tema vecino al ambiental, que se estudia aquí por su estructura de deber, sanción y responsabilidad civil.  
-  <sub>[← 57-17](#clase-57-17) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [57-19 →](#clase-57-19)</sub>
+- **57-18 · Declaraciones y delación compensada ante la Fiscalía Nacional Económica** — Explica cómo se presta declaración ante la Fiscalía Nacional Económica y qué es la delación compensada para quien coopera.  
+  <sub>[← 57-17](#clase-57-17) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque E](../bloques/E/README.md) · [57-19 →](#clase-57-19)</sub>
 <a id="clase-57-19"></a>
 - **57-19 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 57-18](#clase-57-18) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [57-20 →](#clase-57-20)</sub>
+  <sub>[← 57-18](#clase-57-18) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque E](../bloques/E/README.md) · [57-20 →](#clase-57-20)</sub>
 <a id="clase-57-20"></a>
 - **57-20 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 57-19](#clase-57-19) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [57-21 →](#clase-57-21)</sub>
+  <sub>[← 57-19](#clase-57-19) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque E](../bloques/E/README.md) · [57-21 →](#clase-57-21)</sub>
 <a id="clase-57-21"></a>
 - **57-21 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 57-20](#clase-57-20) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [58-01 →](modulo-58.md#clase-58-01)</sub>
+  <sub>[← 57-20](#clase-57-20) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque E](../bloques/E/README.md) · [58-01 →](modulo-58.md#clase-58-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Principios ambientales
+### Mercado relevante
 
-Prevención actúa cuando el riesgo es conocido; precaución, cuando hay duda científica seria sobre un daño grave; contaminador pagador, cuando alguien debe asumir el costo del daño que causa. Son como tres lámparas que se encienden según lo que se sabe del riesgo.
+Es el espacio de productos y zonas donde compiten las empresas. Sin definirlo, no se puede decir si una empresa tiene poder. Una panadería FICTICIA de pueblo no compite con una cadena nacional del mismo modo.
 
-### Evaluación de impacto ambiental
+### Colusión
 
-Es el procedimiento que revisa un proyecto antes de que se ejecute. Una declaración basta si no hay efectos significativos; si los hay, se exige un estudio más profundo con medidas de mitigación, reparación o compensación.
+Es el acuerdo entre competidores para subir precios, repartirse mercado o coordinar ofertas. Se considera especialmente grave porque elimina la competencia que debía existir. La delación compensada incentiva que un participante lo revele.
 
-### Participación ciudadana y consulta indígena
+### Abuso de posición dominante
 
-Las comunidades pueden opinar y las observaciones deben ser consideradas. La consulta indígena es un proceso especial cuando un proyecto afecta directamente a pueblos indígenas.
+Tener una posición fuerte no es ilícito; abusar de ella, sí. Por ejemplo, cobrar precios predatorios para sacar del mercado a un rival.
 
-### Fiscalización y programa de cumplimiento
+### Cláusula abusiva
 
-La Superintendencia vigila el cumplimiento de las condiciones. Ante una infracción, una empresa FICTICIA puede proponer un programa de cumplimiento para corregir el problema en lugar de enfrentar de inmediato una sanción.
+Es una cláusula de un contrato de adhesión que genera un desequilibrio injusto contra el consumidor. Puede quedar sin efecto aunque el consumidor haya firmado.
 
-### Daño ambiental
+### Derecho de retracto y garantía legal
 
-Es la pérdida o disminución significativa del medio ambiente. Quien lo causa por culpa o dolo debe repararlo. Los Tribunales Ambientales conocen estas demandas y otras reclamaciones contra actos de la autoridad.
+El retracto permite arrepentirse de ciertas compras a distancia dentro de un plazo; la garantía legal protege frente a productos defectuosos. Ambas tienen condiciones que se verifican en la norma.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que todo proyecto necesita un estudio de impacto ambiental. | Solo ciertos proyectos ingresan al sistema y la vía depende de sus efectos. |
-| Pensar que la Superintendencia aprueba los proyectos. | La aprobación corresponde a la autoridad de evaluación; la Superintendencia fiscaliza y sanciona. |
-| Confundir daño ambiental con cualquier contaminación. | El daño ambiental tiene un concepto legal específico. |
-| Suponer que la participación ciudadana es solo informativa. | Debe responderse y puede influir en la resolución. |
-| Olvidar la dimensión climática y de residuos. | El Derecho ambiental incluye cambio climático y responsabilidad extendida del productor. |
-| Creer que los deberes sobre mascotas son parte de la evaluación de proyectos. | Son un tema vecino, regulado por deberes del tenedor y responsabilidad civil; se estudia en este módulo por su estructura de deber, sanción y reparación y no porque pertenezca al sistema de evaluación. |
+| Creer que tener mucha participación en un mercado es ilícito. | Lo ilícito es abusar de ella o coordinarse para restringir la competencia. |
+| Pensar que la publicidad exagerada siempre es legal. | La publicidad engañosa se sanciona y exige información veraz. |
+| Confundir consumidor con cualquier comprador. | La ley tiene un concepto específico de consumidor y proveedor. |
+| Asumir que un reclamo se resuelve igual en todos los casos. | Hay reclamos al proveedor, mediaciones, juicio en policía local y acciones colectivas. |
+| Creer que la FNE sanciona directamente. | Investiga y presenta el caso ante el tribunal especializado, que es quien decide. |
+| Olvidar los datos personales del consumidor. | Su tratamiento comercial tiene reglas y límites. |
 
 ## ✅ Al terminar podrás
 
-- Podrás explicar el derecho a un medio ambiente libre de contaminación y los principios ambientales.
-- Podrás identificar los organismos ambientales y qué decide cada uno.
-- Podrás seguir un proyecto FICTICIO por el Sistema de Evaluación de Impacto Ambiental.
-- Podrás explicar el rol de la participación ciudadana y de la consulta indígena.
-- Podrás distinguir normas de calidad, normas de emisión y planes de descontaminación.
-- Podrás describir fiscalización, programa de cumplimiento y sanciones.
-- Podrás explicar la acción de reparación del daño ambiental y la competencia de los Tribunales Ambientales.
+- Podrás explicar el bien jurídico de la libre competencia y definir un mercado relevante simple.
+- Podrás distinguir colusión, abuso de posición dominante y prácticas verticales.
+- Podrás explicar el control de concentraciones y la función de la FNE y del Tribunal.
+- Podrás describir la delación compensada y sus incentivos.
+- Podrás identificar derechos del consumidor, cláusulas abusivas y publicidad engañosa.
+- Podrás elegir la vía de reclamo de un consumidor: proveedor, SERNAC, policía local o acción colectiva.
+- Podrás preparar una audiencia o declaración en estos procedimientos con un caso FICTICIO.
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia por etapas: marco y principios, evaluación de proyectos, normas e instrumentos, fiscalización y responsabilidad, tribunales. Para cada etapa arma un diagrama de «quién, qué decide, qué recurso existe». Con un caso FICTICIO de una planta, recorre todo el camino, desde la declaración de impacto hasta una eventual demanda.
+Estudia primero libre competencia, luego consumo. En cada parte, arma un cuadro de conducta, daño, organismo y vía. Después aplica el cuadro a un caso FICTICIO que mezcle ambos mundos, como un acuerdo de precios en una cadena de farmacias y sus efectos sobre las personas compradoras.
 
-En el laboratorio adversarial se mezclan las atribuciones: un caso FICTICIO le asigna a la Superintendencia una decisión que corresponde al organismo que evalúa, y tu tarea es corregirlo y citar la fuente oficial. Luego resuelve la evaluación aplicada y la integración recorriendo el camino completo de la planta FICTICIA, y no uses una IA para fijar umbrales o plazos: nunca es fuente.
+En el laboratorio adversarial te darán un caso FICTICIO con dos conductas parecidas, una colusión y una promoción engañosa, para que no las mezcles: nombra para cada una el daño, el organismo y la vía. Luego resuelve la evaluación aplicada y la integración, y comprueba en la fuente oficial montos, plazos y procedimientos; no uses un resumen de IA como fuente.
 
 ## 🏛️ Fuentes del módulo
 
@@ -175,22 +173,21 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas ambientales, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta. |
-| [Servicio de Evaluación Ambiental](https://www.sea.gob.cl) | Sistema de evaluación y guías de procedimiento. |
-| [Superintendencia del Medio Ambiente](https://portal.sma.gob.cl) | Fiscalización, sanciones y programas de cumplimiento. |
-| [Consejo de Defensa del Estado](https://www.cde.cl) | Representación del Estado en acciones por daño ambiental; su alcance se verifica en la fuente oficial. |
-| [Contraloría General de la República](https://www.contraloria.cl) | Control de legalidad de actos administrativos. |
-| [Conaf](https://www.conaf.cl) | Bosques y áreas protegidas: dónde mirar para los temas forestales y de conservación del módulo. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas de libre competencia y de protección del consumidor, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta. |
+| [Fiscalía Nacional Económica](https://www.fne.gob.cl) | Casos, guías y criterios de libre competencia. |
+| [Tribunal de Defensa de la Libre Competencia](https://www.tdlc.cl) | Sentencias y audiencias del tribunal que decide los casos de libre competencia. |
+| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Derechos del consumidor y procedimientos de reclamo. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones de juzgados de policía local y de cortes en causas de consumo, que se citan con tribunal, rol y fecha. |
+| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Transparencia y acceso a la información pública; qué organismo vela por los datos personales del consumidor se verifica en la fuente oficial al desarrollar la clase. |
 
 ## 🔗 Dónde encaja
 
-Este módulo pertenece al [bloque F](../bloques/F/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+Este módulo pertenece al [bloque E](../bloques/E/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 13 · Derecho administrativo general](modulo-13.md)
-- [Módulo 14 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-14.md)
-- [Módulo 15 · Contratación pública, municipalidades, probidad y Contraloría](modulo-15.md)
+- [Módulo 20 · Obligaciones](modulo-20.md)
+- [Módulo 52 · Derecho tributario](modulo-52.md)
 
 ## 📚 Clases
 
@@ -198,97 +195,57 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 57-01 | Constitución y derecho a vivir en un medio ambiente libre de contaminación | contenido | planificada |
-| 57-02 | Principios del derecho ambiental: prevención, precaución y contaminador pagador | contenido | planificada |
-| 57-03 | Ley sobre Bases Generales del Medio Ambiente: estructura y conceptos | contenido | planificada |
-| 57-04 | Institucionalidad ambiental: Ministerio, Servicio de Evaluación Ambiental y Superintendencia | contenido | planificada |
-| 57-05 | Sistema de Evaluación de Impacto Ambiental: proyectos y actividades sometidos | contenido | planificada |
-| 57-06 | Declaración y Estudio de Impacto Ambiental: contenido y diferencias | contenido | planificada |
-| 57-07 | Participación ciudadana y consulta indígena en la evaluación ambiental | contenido | planificada |
-| 57-08 | Resolución de calificación ambiental y sus recursos administrativos | contenido | planificada |
-| 57-09 | Normas de calidad y de emisión | contenido | planificada |
-| 57-10 | Planes de prevención y de descontaminación | contenido | planificada |
-| 57-11 | Fiscalización y sanción por la Superintendencia del Medio Ambiente | contenido | planificada |
-| 57-12 | Programas de cumplimiento y autodenuncia | contenido | planificada |
-| 57-13 | Responsabilidad por daño ambiental y acción de reparación | contenido | planificada |
-| 57-14 | Tribunales Ambientales: competencia y procedimientos | contenido | planificada |
-| 57-15 | Protección de la biodiversidad, áreas protegidas y recursos forestales | contenido | planificada |
-| 57-16 | Cambio climático, residuos y responsabilidad extendida del productor | contenido | planificada |
-| 57-17 | Audiencias, alegatos y conciliación ante los Tribunales Ambientales | contenido | planificada |
-| 57-18 | Tenencia responsable de mascotas y animales de compañía: deberes del tenedor, infracciones y multas, y responsabilidad civil por el daño del animal | contenido | planificada |
+| 57-01 | Libre competencia: bien jurídico y principios | contenido | planificada |
+| 57-02 | Mercado relevante y poder de mercado | contenido | planificada |
+| 57-03 | Colusión y carteles | contenido | planificada |
+| 57-04 | Abuso de posición dominante | contenido | planificada |
+| 57-05 | Prácticas verticales y restricciones | contenido | planificada |
+| 57-06 | Control de operaciones de concentración | contenido | planificada |
+| 57-07 | Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia | contenido | planificada |
+| 57-08 | Delitos y sanciones por colusión | contenido | planificada |
+| 57-09 | Ley de Protección de los Derechos del Consumidor: ámbito y derechos | contenido | planificada |
+| 57-10 | Contratos de adhesión y cláusulas abusivas | contenido | planificada |
+| 57-11 | Publicidad engañosa y deberes de información | contenido | planificada |
+| 57-12 | Garantía legal y derecho de retracto | contenido | planificada |
+| 57-13 | Servicio Nacional del Consumidor y procedimientos de defensa | contenido | planificada |
+| 57-14 | Acciones colectivas y comercio electrónico | contenido | planificada |
+| 57-15 | Protección de datos del consumidor y tratamiento comercial | contenido | planificada |
+| 57-16 | Procedimiento de consumo ante los juzgados de policía local | contenido | planificada |
+| 57-17 | Audiencia pública y vista de la causa ante el Tribunal de Defensa de la Libre Competencia | contenido | planificada |
+| 57-18 | Declaraciones y delación compensada ante la Fiscalía Nacional Económica | contenido | planificada |
 | 57-19 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
 | 57-20 | Evaluación aplicada | cierre | planificada |
 | 57-21 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-65 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
+25 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
 
-- **[acción de reparación ambiental](../../docs/glosarios/letra-a.md):** Es la demanda para exigir que se restaure el ambiente dañado.
-- **[adenda ambiental](../../docs/glosarios/letra-a.md):** Documento donde el titular responde las dudas y observaciones que le hacen los organismos durante la evaluación.
-- **[área de influencia](../../docs/glosarios/letra-a.md):** Es el territorio que puede verse afectado por un proyecto, aunque quede fuera del terreno donde se construye.
-- **[área protegida](../../docs/glosarios/letra-a.md):** Es un territorio que el Estado reserva para cuidar su naturaleza, como un parque.
-- **[autodenuncia](../../docs/glosarios/letra-a.md):** Es cuando la propia empresa avisa a la autoridad que cometió una infracción ambiental.
-- **[biodiversidad](../../docs/glosarios/letra-b.md):** Es la variedad de especies de plantas, animales y ecosistemas.
-- **[consulta indígena](../../docs/glosarios/letra-c.md):** Es el proceso por el cual se pregunta a los pueblos indígenas antes de decidir medidas que puedan afectarlos directamente.
-- **[contaminador pagador](../../docs/glosarios/letra-c.md):** Quien contamina o daña el ambiente debe hacerse cargo del costo de evitarlo o repararlo.
-- **[daño ambiental](../../docs/glosarios/letra-d.md):** Es una pérdida o deterioro importante del ambiente o de alguno de sus componentes.
-- **[declaración de impacto ambiental](../../docs/glosarios/letra-d.md):** Documento más simple que presenta una empresa para mostrar que su proyecto no causa efectos ambientales graves.
-- **[ecosistema](../../docs/glosarios/letra-e.md):** Conjunto de seres vivos y el lugar donde viven y se relacionan entre sí.
-- **[especie en peligro de extinción](../../docs/glosarios/letra-e.md):** Animal o planta de la que quedan tan pocos ejemplares que podría desaparecer.
-- **[estándar de remediación ambiental](../../docs/glosarios/letra-e.md):** Nivel de limpieza que se exige a un sitio contaminado para considerarlo reparado.
-- **[estudio de impacto ambiental](../../docs/glosarios/letra-e.md):** Informe detallado y completo que se exige a proyectos que pueden afectar de forma importante el ambiente o a las personas.
-- **[evaluación ambiental con condiciones](../../docs/glosarios/letra-e.md):** Aprobación de un proyecto, pero obligándolo a cumplir exigencias específicas.
-- **[evaluación ambiental estratégica](../../docs/glosarios/letra-e.md):** Análisis ambiental que se hace a una política o plan del Estado antes de aprobarlo, no a un proyecto concreto.
-- **[evaluación de riesgo ambiental](../../docs/glosarios/letra-e.md):** Estudio que calcula qué tan probable y grave puede ser un daño al ambiente.
-- **[glaciar](../../docs/glosarios/letra-g.md):** Gran masa de hielo en las montañas o zonas frías, que guarda agua dulce.
-- **[humedal](../../docs/glosarios/letra-h.md):** Zona con agua que sirve de refugio a muchas especies, como lagunas y pantanos.
-- **[impacto ambiental](../../docs/glosarios/letra-i.md):** Cambio en el ambiente provocado por una obra o actividad humana.
-- **[incendio forestal](../../docs/glosarios/letra-i.md):** Fuego que se propaga en bosques o campos.
-- **[ingreso al sistema de evaluación](../../docs/glosarios/letra-i.md):** Momento en que el titular presenta formalmente su proyecto para que sea revisado ambientalmente.
-- **[instrumento de gestión ambiental](../../docs/glosarios/letra-i.md):** Herramienta que usa el Estado para proteger el ambiente: normas, planes, evaluaciones, educación.
-- **[justicia ambiental](../../docs/glosarios/letra-j.md):** Idea de que los beneficios y los daños ambientales deben repartirse de manera justa entre las personas.
-- **[línea de base](../../docs/glosarios/letra-l.md):** Es la fotografía del estado del ambiente en una zona antes de que un proyecto se instale.
-- **[litigio climático](../../docs/glosarios/letra-l.md):** Juicio para exigir acciones frente al cambio climático.
-- **[maltrato animal](../../docs/glosarios/letra-m.md):** Causar sufrimiento o daño innecesario a un animal.
-- **[medidas de mitigación, reparación y compensación](../../docs/glosarios/letra-m.md):** Acciones que el proyecto debe hacer para reducir, arreglar o compensar el daño ambiental que causará.
-- **[medio ambiente libre de contaminación](../../docs/glosarios/letra-m.md):** Es el derecho de toda persona a vivir en un entorno limpio, que la Constitución protege.
-- **[mitigación del cambio climático](../../docs/glosarios/letra-m.md):** Acciones para reducir emisiones que causan el cambio climático.
-- **[monumento nacional](../../docs/glosarios/letra-m.md):** Bien histórico, natural o arqueológico protegido por el Estado.
-- **[norma de calidad ambiental](../../docs/glosarios/letra-n.md):** Es un límite que fija cuánta contaminación puede haber en el aire, el agua o el suelo para proteger a las personas.
-- **[norma de emisión](../../docs/glosarios/letra-n.md):** Es el límite de contaminantes que puede liberar una fuente, como una chimenea o una planta.
-- **[ordenanza ambiental municipal](../../docs/glosarios/letra-o.md):** Norma que dicta una municipalidad para proteger el ambiente en su comuna.
-- **[organismos con competencia ambiental](../../docs/glosarios/letra-o.md):** Servicios públicos que revisan un proyecto según su materia: agua, patrimonio, salud, suelo, etc.
-- **[parque nacional](../../docs/glosarios/letra-p.md):** Área protegida de gran valor natural, de uso restringido.
-- **[participación ciudadana ambiental](../../docs/glosarios/letra-p.md):** Es la posibilidad de que vecinos y organizaciones opinen y hagan observaciones durante la evaluación de un proyecto.
-- **[patrimonio ambiental](../../docs/glosarios/letra-p.md):** Los recursos naturales y culturales de un lugar que se consideran valiosos de proteger.
-- **[permiso ambiental sectorial](../../docs/glosarios/letra-p.md):** Autorización de un servicio específico que el proyecto necesita además de la aprobación ambiental.
-- **[pertinencia de ingreso](../../docs/glosarios/letra-p.md):** Consulta previa para saber si un proyecto o su modificación necesita pasar por evaluación ambiental.
-- **[plan de manejo forestal](../../docs/glosarios/letra-p.md):** Documento técnico que explica cómo se explotará un bosque.
-- **[plan de seguimiento ambiental](../../docs/glosarios/letra-p.md):** Controles que el titular debe hacer durante la vida del proyecto para ver si cumple lo prometido.
-- **[principio precautorio](../../docs/glosarios/letra-p.md):** Si hay una duda seria sobre si una actividad puede dañar gravemente el ambiente, se actúa con cautela aunque no haya certeza científica.
-- **[principio preventivo](../../docs/glosarios/letra-p.md):** Es la idea de que conviene evitar el daño al ambiente antes de que ocurra, cuando ya se conocen sus riesgos.
-- **[procedimiento sancionatorio ambiental](../../docs/glosarios/letra-p.md):** Proceso administrativo en que se investiga si una empresa incumplió y se decide su castigo.
-- **[programa de cumplimiento](../../docs/glosarios/letra-p.md):** Es un plan que presenta una empresa infractora para corregir sus incumplimientos y evitar una sanción.
-- **[reciclaje](../../docs/glosarios/letra-r.md):** Convertir desechos en materiales para volver a usarlos.
-- **[reclamación ambiental](../../docs/glosarios/letra-r.md):** Reclamo ante un tribunal especializado contra actos de la autoridad ambiental.
-- **[relave](../../docs/glosarios/letra-r.md):** Residuo líquido o pastoso que queda tras procesar el mineral.
-- **[residuo](../../docs/glosarios/letra-r.md):** Lo que se desecha después de usar algo.
-- **[resolución de calificación ambiental](../../docs/glosarios/letra-r.md):** Es la decisión oficial que aprueba o rechaza un proyecto desde el punto de vista ambiental.
-- **[responsabilidad extendida del productor](../../docs/glosarios/letra-r.md):** Obliga a fabricantes e importadores a hacerse cargo de los residuos que generan sus productos cuando se descartan.
-- **[revisión de la resolución de calificación](../../docs/glosarios/letra-r.md):** Posibilidad de que la autoridad modifique una aprobación ambiental si cambian las circunstancias previstas.
-- **[sanción administrativa ambiental](../../docs/glosarios/letra-s.md):** Castigo que impone la Superintendencia a quien incumple una exigencia ambiental.
-- **[santuario de la naturaleza](../../docs/glosarios/letra-s.md):** Lugar protegido por su valor científico o natural.
-- **[Servicio de Evaluación Ambiental](../../docs/glosarios/letra-s.md):** Es el organismo público que revisa los proyectos para decidir si pueden hacerse y bajo qué condiciones ambientales.
-- **[Sistema de Evaluación de Impacto Ambiental](../../docs/glosarios/letra-s.md):** Es el trámite en que se revisan los efectos ambientales de un proyecto antes de que pueda ejecutarse.
-- **[Superintendencia del Medio Ambiente](../../docs/glosarios/letra-s.md):** Es el organismo que vigila que las empresas cumplan sus compromisos ambientales y las sanciona si no lo hacen.
-- **[tenencia responsable](../../docs/glosarios/letra-t.md):** Obligación de cuidar bien a un animal de compañía y evitar que dañe a otros.
-- **[titular del proyecto](../../docs/glosarios/letra-t.md):** Persona o empresa que quiere realizar una obra o actividad y que debe pedir los permisos ambientales.
-- **[tribunal ambiental](../../docs/glosarios/letra-t.md):** Es un tribunal especializado que resuelve conflictos ambientales.
-- **[zona de interés turístico](../../docs/glosarios/letra-z.md):** Territorio declarado de valor para el turismo.
-- **[zona de sacrificio](../../docs/glosarios/letra-z.md):** Territorio donde se concentran muchas industrias contaminantes y la población sufre sus efectos.
-- **[zona latente](../../docs/glosarios/letra-z.md):** Es un territorio donde la contaminación está cerca del límite pero todavía no lo supera.
-- **[zona saturada](../../docs/glosarios/letra-z.md):** Lugar donde la contaminación supera lo permitido por la norma de calidad ambiental.
+- **[abuso de posición dominante](../../docs/glosarios/letra-a.md):** Que una empresa muy poderosa use su fuerza para perjudicar a competidores.
+- **[acción colectiva de consumo](../../docs/glosarios/letra-a.md):** Demanda que defiende los intereses de muchos consumidores afectados por una misma situación.
+- **[asimetría de información](../../docs/glosarios/letra-a.md):** Cuando una parte sabe más que la otra en un negocio.
+- **[barrera de entrada](../../docs/glosarios/letra-b.md):** Obstáculo que dificulta que nuevas empresas ingresen a un mercado.
+- **[cartel](../../docs/glosarios/letra-c.md):** Acuerdo entre empresas competidoras para no competir, como fijar precios.
+- **[cláusula abusiva](../../docs/glosarios/letra-c.md):** Cláusula injusta puesta por la empresa que daña al consumidor.
+- **[colusión](../../docs/glosarios/letra-c.md):** Acuerdo secreto entre competidores para no competir.
+- **[comercio electrónico](../../docs/glosarios/letra-c.md):** Compra y venta de bienes o servicios por internet.
+- **[contrato de adhesión](../../docs/glosarios/letra-c.md):** Contrato con cláusulas fijadas por una parte, que la otra solo acepta o rechaza.
+- **[costo total del crédito](../../docs/glosarios/letra-c.md):** Valor total que cuesta un préstamo, sumando intereses y otros cargos.
+- **[crédito de consumo](../../docs/glosarios/letra-c.md):** Préstamo que una persona pide para gastos personales, no para su negocio.
+- **[derecho a un medio ambiente libre de contaminación](../../docs/glosarios/letra-d.md):** El derecho a vivir en un entorno limpio y sano.
+- **[Fiscalía Nacional Económica](../../docs/glosarios/letra-f.md):** Organismo que investiga y acusa atentados contra la libre competencia.
+- **[garantía legal del consumidor](../../docs/glosarios/letra-g.md):** Derecho a reparación, cambio o devolución cuando un producto nuevo viene defectuoso.
+- **[integración horizontal](../../docs/glosarios/letra-i.md):** Unión de empresas que compiten en el mismo mercado.
+- **[integración vertical](../../docs/glosarios/letra-i.md):** Unión de empresas de distintos niveles de la cadena, como proveedor y distribuidor.
+- **[juzgado de policía local](../../docs/glosarios/letra-j.md):** Tribunal local que conoce infracciones menores y los reclamos de consumidores.
+- **[libre competencia](../../docs/glosarios/letra-l.md):** Que las empresas compitan sin trampas, en beneficio de los consumidores.
+- **[mercado relevante](../../docs/glosarios/letra-m.md):** Ámbito de productos y zona geográfica donde compiten las empresas.
+- **[posición dominante](../../docs/glosarios/letra-p.md):** Situación de una empresa tan fuerte que puede actuar sin depender de sus competidores.
+- **[regulación económica](../../docs/glosarios/letra-r.md):** Reglas del Estado para controlar precios, calidad o acceso en ciertos mercados.
+- **[retracto](../../docs/glosarios/letra-r.md):** Derecho de arrepentirse de una compra dentro de un plazo y devolver el producto.
+- **[Servicio Nacional del Consumidor](../../docs/glosarios/letra-s.md):** Organismo del Estado que defiende los derechos de quienes compran o usan servicios.
+- **[tarjeta de crédito](../../docs/glosarios/letra-t.md):** Tarjeta que permite comprar hoy y pagar después, con un límite de crédito.
+- **[Tribunal de Defensa de la Libre Competencia](../../docs/glosarios/letra-t.md):** Tribunal especial que decide casos de prácticas que dañan la competencia.
 
 ## 🧪 Práctica y cierre
 
@@ -298,9 +255,11 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Ambiental](../../rutas/ambiental.md)
-- [Pueblos indígenas y derechos de grupos](../../rutas/pueblos-indigenas.md)
-- [Recursos naturales, pesca y mar](../../rutas/recursos-naturales-pesca.md)
+- [Corporativo y M&A](../../rutas/corporativo.md)
+- [Financiero y fintech](../../rutas/financiero.md)
+- [Políticas públicas y análisis económico](../../rutas/politicas-publicas.md)
+- [Juez de policía local](../../rutas/juez-policia-local.md)
+- [Abogado interno de empresa](../../rutas/abogado-in-house.md)
 - [Abogado de superintendencias y reguladores](../../rutas/regulador-sectorial.md)
 
 ## ✅ Antes de dar por estudiada una clase

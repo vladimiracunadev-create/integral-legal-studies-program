@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 83 · Proyecto final: juicio, recursos, ejecución y actualización
+# Módulo 83 · Clínica jurídica y expedientes integrales
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,152 +16,212 @@
 
 ![Módulo 83](../../assets/modulos/modulo-83.svg)
 
-**Bloque H · Práctica profesional** · 19 clases (16 de contenido y 3 de cierre) · Clases 83-01–83-19 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 39 clases (36 de contenido y 3 de cierre) · Clases 83-01–83-39 · Jurisdicción principal: Chile
 
 [← Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 84 →](modulo-84.md)
 
 ## 🎯 Objetivo
 
-desarrollar un proyecto que recorra todo el ciclo de un conflicto, desde el juicio hasta la ejecución y la actualización normativa.
+resolver casos completos simulados que integran investigación, escritura, prueba y litigación.
 
 ## 📖 De qué trata
 
-Reúne todo lo aprendido en un recorrido completo de un caso ficticio: definición, discusión y prueba, sentencia, recursos, cumplimiento y ejecución, con análisis ético, actualización, verificación de fuentes, presentación oral y plan de mejora profesional.
+Es el taller del programa: se practica con casos ficticios y roles. Recorre la entrevista al cliente, el análisis, la estrategia, la redacción, la prueba, la simulación de audiencias, la negociación y la evaluación, incluyendo juicios simulados completos y audiencias de distintos sistemas.
 
-Este módulo es el cierre del bloque de práctica profesional: un proyecto que integra todo lo aprendido. Se lleva un caso FICTICIO completo, desde la definición del caso y el plan de trabajo hasta la discusión y la prueba, la sentencia y el análisis de su motivación, los recursos, el cumplimiento y la ejecución.
+Este módulo es el taller práctico del programa. Se aprende haciendo: tomar un caso desde la entrevista inicial hasta el informe final, con todas las etapas de por medio. Parte por la metodología de la clínica jurídica y sigue la secuencia natural de un expediente: entrevista al cliente, análisis y calificación jurídica, investigación de normas y jurisprudencia, estrategia procesal, expediente ficticio, redacción de la demanda o acusación, gestión de la prueba, simulación de audiencia, negociación y salida alternativa, informe al cliente y reflexión sobre el desempeño.
 
-Se agregan las dimensiones profesionales: análisis ético y de gestión del caso, informe de actualización normativa y jurisprudencial, verificación de fuentes con declaración del uso de IA, presentación oral del proyecto, evaluación de pares y plan de mejora. Algunas clases miran la etapa posterior a la sentencia: decidir con el cliente si se recurre, transacciones y acuerdos posteriores, plan de ejecución con investigación de bienes y control del cumplimiento de sentencias y acuerdos con hitos y recordatorios.
+A ello se agregan clases de simulaciones: juicio simulado completo, tribunal simulado de argumentación, deposiciones (institución del sistema estadounidense, con fines comparados), negociación, mediación y arbitraje con roles, audiencias progresivas, revisión por un equipo contrario y evaluación con rúbricas. Hay simulaciones específicas de audiencias penales (chilenas y estadounidenses), laborales, civiles y de familia, y clases de estrategia: fortaleza del caso, riesgos, defensa y acusación, reuniones de crisis y árboles de decisión.
 
-El módulo termina con el portafolio profesional y la planificación de la carrera jurídica. A diferencia de los demás, aquí el producto es un trabajo propio y verificable. La meta es demostrar, con un proyecto ordenado, que se sabe plantear un caso, sostenerlo con fuentes, defenderlo en audiencia, revisar su resultado y cuidar el cumplimiento.
+La clínica de interés público añade litigio estratégico y trabajo con comunidades. Todo ocurre con casos FICTICIOS y sin datos personales. Quien lo termina ha pasado por el ciclo completo varias veces y puede llevar un caso con orden, evaluar sus riesgos y presentar sus decisiones con claridad.
 
 ![Recorrido de las clases del módulo 83](../../assets/modulos/modulo-83-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Es el último módulo del bloque de práctica profesional, que viene del de clínica jurídica y de todos los anteriores. Si la clínica enseña las partes, el proyecto final exige armarlas en un solo producto coherente y evaluable.
+Es el módulo de síntesis práctica del bloque. Viene después de escritura, oratoria, prueba, profesiones, ética, gestión, tribunales, tecnología y casos históricos, y los usa todos a la vez. Por eso va al final: sin esas piezas, la simulación sería solo un juego de roles.
 
-Da por sabido todo el recorrido: escritura, oratoria, prueba, ética, gestión, tecnología y simulaciones. Cada decisión del proyecto debe poder justificarse con lo aprendido.
+Da por sabidos los procesos civil, penal, laboral y de familia, y las técnicas de redacción y de interrogatorio. Se apoya en lo comparado: algunas simulaciones usan audiencias estadounidenses para contrastar con las chilenas.
 
-Habilita el paso a las materias especiales y transversales del bloque siguiente, que se estudian con la mentalidad de aplicar y de verificar. Para quien ya terminó el programa, es también el punto de partida de una práctica de actualización permanente.
+Habilita el proyecto final, donde se llevará un caso completo con juicio, recursos y ejecución, y prepara al lector para los módulos de materias especiales, que se estudian con esa mentalidad práctica. En este lugar de la ruta, el estudiante deja de aprender reglas aisladas y empieza a usarlas.
 
 ## 🧰 Antes de empezar
 
-Antes de empezar, reúne el portafolio de los módulos anteriores: escritos, fichas, rúbricas y evaluaciones. Sirven como insumo. No se necesita tema nuevo; se necesita orden.
+Se espera haber leído los módulos previos del bloque de práctica, o al menos manejar sus ideas centrales. No se requiere experiencia real. Las simulaciones se hacen con roles rotativos, para que todos pasen por defensa, acusación, juez y observador.
 
-Hábitos propios: poner fechas intermedias de entrega, verificar cada cita al escribirla, no al final, y registrar el uso de IA desde el primer día. Pide a un compañero que revise tu proyecto con una lista de control antes de entregarlo.
+Hábitos propios: documentar cada actuación en un expediente ficticio, escribir objetivos antes de cada simulación y pedir retroalimentación concreta. Se aprende más de lo que sale mal que de lo que sale bien, así que se anotan los errores sin ocultarlos.
 
-Todo el caso es FICTICIO y sin datos personales. Las normas citadas se verifican en la fuente oficial, con fecha de consulta, y las que no se puedan verificar se marcan como PENDIENTE DE VERIFICAR.
+Ningún caso usa personas ni expedientes reales; todos son FICTICIOS. Las reglas procesales de cada audiencia se verifican en la fuente oficial al desarrollar la clase.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-83-01"></a>
-- **83-01 · Definición del caso y plan de trabajo del proyecto** — Explica cómo definir el caso ficticio y organizar el trabajo del proyecto.  
-  <sub>[← 82-39](modulo-82.md#clase-82-39) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-02 →](#clase-83-02)</sub>
+- **83-01 · Metodología de la clínica jurídica** — Explica cómo funciona una clínica jurídica y qué se aprende al trabajar con casos simulados.  
+  <sub>[← 82-13](modulo-82.md#clase-82-13) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-02 →](#clase-83-02)</sub>
 <a id="clase-83-02"></a>
-- **83-02 · Fase de discusión y prueba** — Guía el desarrollo del juicio simulado en sus etapas de discusión y prueba.  
+- **83-02 · Entrevista al cliente y levantamiento de hechos** — Enseña a conversar con un cliente ficticio, ordenar los hechos y detectar lo importante. Es la práctica con casos ficticios de lo que el módulo de gestión del estudio explica como relación con el cliente.  
   <sub>[← 83-01](#clase-83-01) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-03 →](#clase-83-03)</sub>
 <a id="clase-83-03"></a>
-- **83-03 · Sentencia y análisis de su motivación** — Enseña a leer una sentencia y examinar si está bien fundada.  
+- **83-03 · Análisis del caso y calificación jurídica** — Explica cómo transformar hechos en categorías jurídicas y escoger una calificación adecuada.  
   <sub>[← 83-02](#clase-83-02) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-04 →](#clase-83-04)</sub>
 <a id="clase-83-04"></a>
-- **83-04 · Recursos procedentes y fundamentación** — Explica cómo decidir si recurrir, qué recursos existen y cómo argumentarlos.  
+- **83-04 · Investigación de normas y jurisprudencia aplicable** — Enseña a buscar normas y sentencias en fuentes oficiales y a registrar lo hallado.  
   <sub>[← 83-03](#clase-83-03) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-05 →](#clase-83-05)</sub>
 <a id="clase-83-05"></a>
-- **83-05 · Cumplimiento de la sentencia y ejecución** — Describe cómo se cumple lo resuelto y cómo se ejecuta cuando no se cumple.  
+- **83-05 · Diseño de la estrategia procesal** — Muestra cómo fijar objetivos, elegir vías y planificar las etapas del caso.  
   <sub>[← 83-04](#clase-83-04) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-06 →](#clase-83-06)</sub>
 <a id="clase-83-06"></a>
-- **83-06 · Análisis ético y de gestión del caso** — Guía una reflexión sobre los dilemas éticos y de gestión que surgieron en el caso.  
+- **83-06 · Elaboración del expediente ficticio** — Enseña a armar un expediente simulado completo con sus documentos.  
   <sub>[← 83-05](#clase-83-05) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-07 →](#clase-83-07)</sub>
 <a id="clase-83-07"></a>
-- **83-07 · Informe de actualización normativa y jurisprudencial** — Enseña a revisar cambios en normas y jurisprudencia citando fuentes oficiales.  
+- **83-07 · Redacción de la demanda o acusación del caso** — Guía la redacción del escrito inicial con base en los hechos y la norma.  
   <sub>[← 83-06](#clase-83-06) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-08 →](#clase-83-08)</sub>
 <a id="clase-83-08"></a>
-- **83-08 · Verificación de fuentes y declaración del uso de IA** — Explica cómo comprobar cada fuente del proyecto final y cómo declarar el uso de IA; la técnica general se estudia en el módulo de tecnología.  
+- **83-08 · Gestión de la prueba del caso** — Enseña a seleccionar, ordenar y presentar las pruebas de un caso simulado.  
   <sub>[← 83-07](#clase-83-07) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-09 →](#clase-83-09)</sub>
 <a id="clase-83-09"></a>
-- **83-09 · Presentación oral del proyecto** — Enseña a exponer el proyecto final con claridad, buen orden y control del tiempo, y a responder preguntas con calma.  
+- **83-09 · Simulación de audiencia** — Propone un ensayo de audiencia con roles y retroalimentación.  
   <sub>[← 83-08](#clase-83-08) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-10 →](#clase-83-10)</sub>
 <a id="clase-83-10"></a>
-- **83-10 · Evaluación de pares y plan de mejora profesional** — Explica cómo evaluar el trabajo de otros con respeto y proponer metas de mejora.  
+- **83-10 · Negociación y salida alternativa del conflicto** — Explica cómo buscar un acuerdo o una salida distinta al juicio y cómo documentarla.  
   <sub>[← 83-09](#clase-83-09) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-11 →](#clase-83-11)</sub>
 <a id="clase-83-11"></a>
-- **83-11 · Portafolio profesional y planificación de la carrera jurídica** — Guía la construcción de un portafolio que muestre el recorrido y planifique la carrera.  
+- **83-11 · Informe al cliente y evaluación de riesgos** — Enseña cómo informar al cliente sobre opciones, probabilidades y riesgos.  
   <sub>[← 83-10](#clase-83-10) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-12 →](#clase-83-12)</sub>
 <a id="clase-83-12"></a>
-- **83-12 · Revisión de la sentencia y decisión de recurrir con el cliente** — Enseña a conversar con el cliente sobre la decisión de recurrir y sus riesgos.  
+- **83-12 · Reflexión crítica sobre el desempeño** — Guía un ejercicio de autoevaluación para identificar logros y mejoras.  
   <sub>[← 83-11](#clase-83-11) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-13 →](#clase-83-13)</sub>
 <a id="clase-83-13"></a>
-- **83-13 · Transacción y acuerdos posteriores a la sentencia** — Presenta cómo se puede llegar a un acuerdo después de una sentencia y cómo documentarlo.  
+- **83-13 · Clínica de interés público: litigio estratégico y trabajo con comunidades** — Presenta cómo se trabaja con comunidades y casos de impacto colectivo, con respeto y límites.  
   <sub>[← 83-12](#clase-83-12) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-14 →](#clase-83-14)</sub>
 <a id="clase-83-14"></a>
-- **83-14 · Plan de ejecución: investigación de bienes y reunión de estrategia de cobro** — Enseña a investigar bienes del deudor y a planificar el cobro.  
+- **83-14 · Investigación de hechos: plan de trabajo y reunión de fact-finding** — Enseña cómo planificar la búsqueda de hechos y conducir una reunión para reunirlos.  
   <sub>[← 83-13](#clase-83-13) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-15 →](#clase-83-15)</sub>
 <a id="clase-83-15"></a>
-- **83-15 · Revisión de cumplimiento de sentencias y acuerdos** — Enseña a comprobar con un criterio de revisión si lo ordenado se cumplió y qué hacer ante un incumplimiento, dentro del caso FICTICIO del proyecto.  
+- **83-15 · Entrevista a testigos en la preparación del caso: contacto, registro y límites éticos** — Explica cómo contactar y entrevistar a testigos dentro de los límites éticos y cómo registrar lo dicho.  
   <sub>[← 83-14](#clase-83-14) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-16 →](#clase-83-16)</sub>
 <a id="clase-83-16"></a>
-- **83-16 · Control del cumplimiento de sentencias y acuerdos: hitos, recordatorios y responsables** — Presenta una herramienta práctica de seguimiento de hitos, plazos y responsables; no repite el análisis jurídico de la ejecución.  
+- **83-16 · Revisión documental sistemática: índices, cronologías y hallazgos** — Enseña a ordenar documentos con índices, cronologías y conclusiones.  
   <sub>[← 83-15](#clase-83-15) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-17 →](#clase-83-17)</sub>
 <a id="clase-83-17"></a>
-- **83-17 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **83-17 · Simulación de conferencia previa y de deposición** — Propone una práctica con roles de reuniones previas y declaraciones fuera de la sala, instituciones del sistema estadounidense con fines comparados.  
   <sub>[← 83-16](#clase-83-16) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-18 →](#clase-83-18)</sub>
 <a id="clase-83-18"></a>
-- **83-18 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **83-18 · Juicio simulado completo (mock trial): diseño, roles y evaluación** — Guía el diseño, la ejecución y la evaluación de un juicio simulado de principio a fin.  
   <sub>[← 83-17](#clase-83-17) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-19 →](#clase-83-19)</sub>
 <a id="clase-83-19"></a>
-- **83-19 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 83-18](#clase-83-18) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [84-01 →](modulo-84.md#clase-84-01)</sub>
+- **83-19 · Diseño de casos simulados de complejidad progresiva y rotación de roles** — Explica cómo construir casos de dificultad creciente y cómo rotar los roles.  
+  <sub>[← 83-18](#clase-83-18) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-20 →](#clase-83-20)</sub>
+<a id="clase-83-20"></a>
+- **83-20 · Tribunal simulado de argumentación (moot court): escrito y alegato oral** — Enseña a preparar un escrito y a presentar un alegato en un torneo simulado.  
+  <sub>[← 83-19](#clase-83-19) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-21 →](#clase-83-21)</sub>
+<a id="clase-83-21"></a>
+- **83-21 · Deposición simulada: preparación, examen y objeciones** — Propone una práctica de declaración simulada, institución del sistema estadounidense con fines comparados, con preparación, preguntas y objeciones.  
+  <sub>[← 83-20](#clase-83-20) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-22 →](#clase-83-22)</sub>
+<a id="clase-83-22"></a>
+- **83-22 · Simulaciones de negociación, mediación y arbitraje con roles** — Guía ejercicios de negociación, mediación y arbitraje con roles diferenciados.  
+  <sub>[← 83-21](#clase-83-21) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-23 →](#clase-83-23)</sub>
+<a id="clase-83-23"></a>
+- **83-23 · Audiencias simuladas progresivas: de la audiencia simple al juicio completo** — Presenta una secuencia de audiencias simuladas desde las más simples a las más complejas.  
+  <sub>[← 83-22](#clase-83-22) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-24 →](#clase-83-24)</sub>
+<a id="clase-83-24"></a>
+- **83-24 · Revisión crítica por equipo contrario (red team) del caso** — Explica cómo un equipo revisa críticamente el caso desde el punto de vista contrario.  
+  <sub>[← 83-23](#clase-83-23) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-25 →](#clase-83-25)</sub>
+<a id="clase-83-25"></a>
+- **83-25 · Evaluación objetiva de simulaciones: rúbricas, observadores y retroalimentación** — Enseña cómo evaluar una simulación con rúbricas, observadores y retroalimentación útil.  
+  <sub>[← 83-24](#clase-83-24) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-26 →](#clase-83-26)</sub>
+<a id="clase-83-26"></a>
+- **83-26 · Reuniones de estrategia del caso y de litigación: objetivos, teoría y plan de trabajo** — Guía reuniones para fijar objetivos, teoría del caso y plan de trabajo.  
+  <sub>[← 83-25](#clase-83-25) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-27 →](#clase-83-27)</sub>
+<a id="clase-83-27"></a>
+- **83-27 · Estrategia de defensa y de acusación: decisiones clave y límites legítimos** — Presenta decisiones estratégicas de defensa y acusación y sus límites éticos.  
+  <sub>[← 83-26](#clase-83-26) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-28 →](#clase-83-28)</sub>
+<a id="clase-83-28"></a>
+- **83-28 · Evaluación de la fortaleza del caso y análisis de riesgos procesales** — Enseña a estimar las fortalezas del caso y los riesgos de proceso.  
+  <sub>[← 83-27](#clase-83-27) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-29 →](#clase-83-29)</sub>
+<a id="clase-83-29"></a>
+- **83-29 · Revisión de precedentes y de escritos antes de su presentación** — Explica cómo revisar escritos y antecedentes antes de presentarlos.  
+  <sub>[← 83-28](#clase-83-28) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-30 →](#clase-83-30)</sub>
+<a id="clase-83-30"></a>
+- **83-30 · Reunión de crisis jurídica y decisión con el cliente sobre el curso del caso** — Propone una reunión de decisión con un cliente ficticio ante una situación jurídica grave.  
+  <sub>[← 83-29](#clase-83-29) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-31 →](#clase-83-31)</sub>
+<a id="clase-83-31"></a>
+- **83-31 · Matrices y árboles de decisión y análisis de costos y beneficios en la litigación** — Presenta herramientas gráficas para comparar opciones y calcular costos y beneficios.  
+  <sub>[← 83-30](#clase-83-30) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-32 →](#clase-83-32)</sub>
+<a id="clase-83-32"></a>
+- **83-32 · Simulación de audiencias penales estadounidenses: arraignment, fianza y voir dire** — Propone una práctica comparada de audiencias penales estadounidenses con roles y objetivos.  
+  <sub>[← 83-31](#clase-83-31) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-33 →](#clase-83-33)</sub>
+<a id="clase-83-33"></a>
+- **83-33 · Simulación de audiencias penales chilenas: control de detención y formalización** — Propone una práctica de audiencias penales chilenas, centrada en control de detención y formalización.  
+  <sub>[← 83-32](#clase-83-32) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-34 →](#clase-83-34)</sub>
+<a id="clase-83-34"></a>
+- **83-34 · Simulación de audiencia laboral: preparatoria, conciliación y juicio** — Propone una práctica de audiencia laboral con sus etapas principales.  
+  <sub>[← 83-33](#clase-83-33) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-35 →](#clase-83-35)</sub>
+<a id="clase-83-35"></a>
+- **83-35 · Simulación de comparendo civil: conciliación y prueba testimonial** — Propone una práctica de audiencia civil con conciliación y prueba de testigos.  
+  <sub>[← 83-34](#clase-83-34) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-36 →](#clase-83-36)</sub>
+<a id="clase-83-36"></a>
+- **83-36 · Simulación de audiencia de familia: alimentos y cuidado personal** — Propone una práctica de audiencia de familia sobre alimentos y cuidado personal con casos ficticios.  
+  <sub>[← 83-35](#clase-83-35) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-37 →](#clase-83-37)</sub>
+<a id="clase-83-37"></a>
+- **83-37 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 83-36](#clase-83-36) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-38 →](#clase-83-38)</sub>
+<a id="clase-83-38"></a>
+- **83-38 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 83-37](#clase-83-37) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [83-39 →](#clase-83-39)</sub>
+<a id="clase-83-39"></a>
+- **83-39 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 83-38](#clase-83-38) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [84-01 →](modulo-84.md#clase-84-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Plan de trabajo
+### Clínica jurídica
 
-Es el calendario con hitos y responsables del proyecto. Evita dejar todo para el final.
+Es un espacio de aprendizaje en que se trabaja sobre casos con supervisión. Es como el internado de un estudiante de medicina: se aplica lo aprendido con guía.
 
-### Motivación de la sentencia
+### Expediente ficticio
 
-Es el razonamiento por el cual el tribunal decide. Analizarla permite fundar un recurso con precisión.
+Es el conjunto ordenado de escritos, pruebas y resoluciones de un caso inventado. Permite practicar sin dañar a nadie.
 
-### Ejecución de la sentencia
+### Rúbrica
 
-Es la etapa en que se hace cumplir lo ordenado. Ejemplo FICTICIO: se ubican bienes del deudor y se solicitan medidas para pagar la condena.
+Es una tabla que describe qué se espera en cada nivel de desempeño. Hace objetiva la evaluación de una simulación.
 
-### Informe de actualización
+### Revisión del equipo contrario
 
-Es el documento que revisa qué cambió en normas y jurisprudencia desde el inicio del caso y qué efecto tiene en la estrategia.
+Un grupo ataca el caso para encontrar sus debilidades antes del juicio. Ejemplo FICTICIO: el equipo contrario muestra que una prueba clave depende de un solo testigo.
 
-### Portafolio profesional
+### Árbol de decisión
 
-Es el conjunto de trabajos que muestran tu competencia. Se acompaña de una reflexión sobre tus fortalezas y tu plan de mejora.
+Es un esquema que muestra opciones, probabilidades y costos. Ayuda a decidir si conviene conciliar, litigar o recurrir.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Armar el proyecto con casos reales. | Se usa un caso FICTICIO; los datos personales y expedientes reales están excluidos. |
-| Dejar la verificación de fuentes para el final. | Se verifica cada cita al incorporarla y se anota la fecha de consulta. |
-| Presentar un recurso sin analizar la motivación de la sentencia. | El recurso se funda en los puntos concretos de la motivación. |
-| Olvidar la ejecución. | Ganar no basta si no se cumple; se planifica la ejecución desde temprano. |
-| No declarar el uso de IA. | El uso de IA se declara y se documenta; la IA no es fuente. |
-| Ignorar la evaluación de pares. | La retroalimentación mejora el producto y forma criterio. |
+| Tomar la simulación como un ejercicio de actuación. | Se evalúa el razonamiento y la técnica, no el dramatismo. |
+| Saltarse la entrevista y empezar por la demanda. | Sin hechos bien levantados, la calificación jurídica será débil. |
+| Preparar solo el escrito y no la prueba. | El caso se gana con prueba pertinente y bien incorporada. |
+| Negociar sin conocer la mejor y la peor alternativa. | Se estima el resultado probable en juicio antes de negociar. |
+| Ignorar los comentarios de los observadores. | La retroalimentación es la parte central del aprendizaje. |
+| Usar un caso real como material de práctica. | Se trabaja solo con casos FICTICIOS y sin datos personales. |
 
 ## ✅ Al terminar podrás
 
-- definirás un caso FICTICIO completo con plan de trabajo
-- desarrollarás la discusión y la prueba con coherencia
-- analizarás una sentencia y fundarás un recurso
-- planificarás la ejecución y el control del cumplimiento
-- actualizarás normas y jurisprudencia con fuentes verificadas
-- presentarás el proyecto oralmente y recibirás evaluación de pares
-- construirás un portafolio y un plan de carrera
+- conducirás una entrevista y levantarás los hechos de un caso
+- calificarás jurídicamente un conflicto y elegirás la vía procesal
+- armarás un expediente ficticio con escritos y prueba
+- participarás en una audiencia simulada con rol claro
+- evaluarás riesgos y propondrás una salida negociada
+- presentarás un informe al cliente con lenguaje claro
+- reflexionarás sobre tu desempeño con criterios objetivos
 
 ## 📚 Cómo estudiar el módulo
 
-Divide el proyecto en seis entregas: definición y plan, discusión y prueba, sentencia, recursos, ejecución y cierre profesional. Cada una con fecha propia. Usa las rúbricas de la clínica para autoevaluarte antes de cada entrega.
+Avanza por rondas. En la primera, un caso simple de principio a fin. En la segunda, un caso más complejo con audiencia. En la tercera, una simulación de juicio con roles rotativos. Después de cada ronda, completa la rúbrica y escribe tres mejoras concretas.
 
-En el laboratorio adversarial, somete el proyecto completo a una revisión crítica, buscando citas dudosas, saltos lógicos y errores de plazo. La evaluación aplicada es la presentación oral. Reserva tiempo para la actualización normativa y la declaración de uso de IA; son requisitos del proyecto.
+Usa el laboratorio adversarial para someter tu caso al equipo contrario y a una IA que intente refutarlo, verificando sus citas en la fuente. La evaluación aplicada es un mini proyecto con entrevista, escrito y simulación. Guarda todo en un portafolio, que será base del proyecto final.
 
 ## 🏛️ Fuentes del módulo
 
@@ -169,10 +229,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Poder Judicial](https://www.pjud.cl) | Sentencias y plataformas de tramitación |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Actualización normativa |
-| [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación de normas nuevas |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas de justicia y ejecución |
+| [Poder Judicial](https://www.pjud.cl) | Modelos de audiencias y estadísticas |
+| [Defensoría Penal Pública](https://www.dpp.cl) | Práctica de defensa y audiencias penales |
+| [Ministerio Público](https://www.fiscaliadechile.cl) | Práctica de acusación e investigación |
+| [Dirección del Trabajo](https://www.dt.gob.cl) | Procedimientos laborales previos y conciliación |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Textos vigentes de normas procesales |
 
 ## 🔗 Dónde encaja
 
@@ -180,7 +241,9 @@ Este módulo pertenece al [bloque H](../bloques/H/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 82 · Clínica jurídica y expedientes integrales](modulo-82.md)
+- [Módulo 74 · Escritura jurídica y técnica legislativa](modulo-74.md)
+- [Módulo 75 · Oratoria, alegatos e interrogatorios](modulo-75.md)
+- [Módulo 76 · Teoría y estrategia de la prueba](modulo-76.md)
 
 ## 📚 Clases
 
@@ -188,76 +251,100 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 83-01 | Definición del caso y plan de trabajo del proyecto | contenido | planificada |
-| 83-02 | Fase de discusión y prueba | contenido | planificada |
-| 83-03 | Sentencia y análisis de su motivación | contenido | planificada |
-| 83-04 | Recursos procedentes y fundamentación | contenido | planificada |
-| 83-05 | Cumplimiento de la sentencia y ejecución | contenido | planificada |
-| 83-06 | Análisis ético y de gestión del caso | contenido | planificada |
-| 83-07 | Informe de actualización normativa y jurisprudencial | contenido | planificada |
-| 83-08 | Verificación de fuentes y declaración del uso de IA | contenido | planificada |
-| 83-09 | Presentación oral del proyecto | contenido | planificada |
-| 83-10 | Evaluación de pares y plan de mejora profesional | contenido | planificada |
-| 83-11 | Portafolio profesional y planificación de la carrera jurídica | contenido | planificada |
-| 83-12 | Revisión de la sentencia y decisión de recurrir con el cliente | contenido | planificada |
-| 83-13 | Transacción y acuerdos posteriores a la sentencia | contenido | planificada |
-| 83-14 | Plan de ejecución: investigación de bienes y reunión de estrategia de cobro | contenido | planificada |
-| 83-15 | Revisión de cumplimiento de sentencias y acuerdos | contenido | planificada |
-| 83-16 | Control del cumplimiento de sentencias y acuerdos: hitos, recordatorios y responsables | contenido | planificada |
-| 83-17 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 83-18 | Evaluación aplicada | cierre | planificada |
-| 83-19 | Integración y control de vigencia | cierre | planificada |
+| 83-01 | Metodología de la clínica jurídica | contenido | planificada |
+| 83-02 | Entrevista al cliente y levantamiento de hechos | contenido | planificada |
+| 83-03 | Análisis del caso y calificación jurídica | contenido | planificada |
+| 83-04 | Investigación de normas y jurisprudencia aplicable | contenido | planificada |
+| 83-05 | Diseño de la estrategia procesal | contenido | planificada |
+| 83-06 | Elaboración del expediente ficticio | contenido | planificada |
+| 83-07 | Redacción de la demanda o acusación del caso | contenido | planificada |
+| 83-08 | Gestión de la prueba del caso | contenido | planificada |
+| 83-09 | Simulación de audiencia | contenido | planificada |
+| 83-10 | Negociación y salida alternativa del conflicto | contenido | planificada |
+| 83-11 | Informe al cliente y evaluación de riesgos | contenido | planificada |
+| 83-12 | Reflexión crítica sobre el desempeño | contenido | planificada |
+| 83-13 | Clínica de interés público: litigio estratégico y trabajo con comunidades | contenido | planificada |
+| 83-14 | Investigación de hechos: plan de trabajo y reunión de fact-finding | contenido | planificada |
+| 83-15 | Entrevista a testigos en la preparación del caso: contacto, registro y límites éticos | contenido | planificada |
+| 83-16 | Revisión documental sistemática: índices, cronologías y hallazgos | contenido | planificada |
+| 83-17 | Simulación de conferencia previa y de deposición | contenido | planificada |
+| 83-18 | Juicio simulado completo (mock trial): diseño, roles y evaluación | contenido | planificada |
+| 83-19 | Diseño de casos simulados de complejidad progresiva y rotación de roles | contenido | planificada |
+| 83-20 | Tribunal simulado de argumentación (moot court): escrito y alegato oral | contenido | planificada |
+| 83-21 | Deposición simulada: preparación, examen y objeciones | contenido | planificada |
+| 83-22 | Simulaciones de negociación, mediación y arbitraje con roles | contenido | planificada |
+| 83-23 | Audiencias simuladas progresivas: de la audiencia simple al juicio completo | contenido | planificada |
+| 83-24 | Revisión crítica por equipo contrario (red team) del caso | contenido | planificada |
+| 83-25 | Evaluación objetiva de simulaciones: rúbricas, observadores y retroalimentación | contenido | planificada |
+| 83-26 | Reuniones de estrategia del caso y de litigación: objetivos, teoría y plan de trabajo | contenido | planificada |
+| 83-27 | Estrategia de defensa y de acusación: decisiones clave y límites legítimos | contenido | planificada |
+| 83-28 | Evaluación de la fortaleza del caso y análisis de riesgos procesales | contenido | planificada |
+| 83-29 | Revisión de precedentes y de escritos antes de su presentación | contenido | planificada |
+| 83-30 | Reunión de crisis jurídica y decisión con el cliente sobre el curso del caso | contenido | planificada |
+| 83-31 | Matrices y árboles de decisión y análisis de costos y beneficios en la litigación | contenido | planificada |
+| 83-32 | Simulación de audiencias penales estadounidenses: arraignment, fianza y voir dire | contenido | planificada |
+| 83-33 | Simulación de audiencias penales chilenas: control de detención y formalización | contenido | planificada |
+| 83-34 | Simulación de audiencia laboral: preparatoria, conciliación y juicio | contenido | planificada |
+| 83-35 | Simulación de comparendo civil: conciliación y prueba testimonial | contenido | planificada |
+| 83-36 | Simulación de audiencia de familia: alimentos y cuidado personal | contenido | planificada |
+| 83-37 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 83-38 | Evaluación aplicada | cierre | planificada |
+| 83-39 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-36 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
+39 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
 
-- **[acta de acuerdo posterior al fallo](../../docs/glosarios/letra-a.md):** Escrito donde las partes fijan cómo cumplirán o ajustarán lo decidido.
-- **[acta de inicio del proyecto](../../docs/glosarios/letra-a.md):** Documento breve que fija qué se hará, con qué alcance, quién y cómo se revisará.
-- **[actualización normativa](../../docs/glosarios/letra-a.md):** Revisión de qué cambios en leyes o fallos afectan un tema.
-- **[admisibilidad del recurso](../../docs/glosarios/letra-a.md):** Si el recurso cumple los requisitos para que el tribunal lo estudie.
-- **[alucinación de la IA](../../docs/glosarios/letra-a.md):** Cuando una inteligencia artificial inventa con seguridad datos, citas o sentencias que no existen.
-- **[análisis de la motivación](../../docs/glosarios/letra-a.md):** Revisar si la sentencia explica de verdad por qué decidió así.
-- **[bitácora del proyecto](../../docs/glosarios/letra-b.md):** Diario breve de decisiones, cambios y motivos durante el trabajo.
-- **[calendario de pagos](../../docs/glosarios/letra-c.md):** Lista de cuánto y cuándo debe pagarse según lo acordado.
-- **[ciclo del conflicto](../../docs/glosarios/letra-c.md):** El recorrido completo de un problema: desde que nace hasta que se cumple la solución.
-- **[cláusula de incumplimiento](../../docs/glosarios/letra-c.md):** Parte del acuerdo que dice qué pasa si alguien no cumple.
-- **[consentimiento informado del cliente](../../docs/glosarios/letra-c.md):** El cliente decide después de entender opciones, riesgos y costos.
-- **[costo de cobranza](../../docs/glosarios/letra-c.md):** Lo que cuesta intentar cobrar, que puede superar lo recuperable.
-- **[criterios de aceptación](../../docs/glosarios/letra-c.md):** Las condiciones que un trabajo debe cumplir para darse por bueno.
-- **[cumplimiento de la sentencia](../../docs/glosarios/letra-c.md):** Hacer efectivo lo que ordenó el tribunal.
-- **[declaración de uso de IA](../../docs/glosarios/letra-d.md):** Aviso que indica si se usó inteligencia artificial en un trabajo y cómo.
-- **[defensa oral del proyecto](../../docs/glosarios/letra-d.md):** Explicar el trabajo ante una comisión y responder sus preguntas.
-- **[entregable](../../docs/glosarios/letra-e.md):** El producto concreto que hay que presentar al terminar una etapa.
-- **[estudio de solvencia](../../docs/glosarios/letra-e.md):** Averiguar si el deudor tiene con qué pagar antes de gastar en cobrarle.
-- **[evaluación de pares](../../docs/glosarios/letra-e.md):** Revisión del trabajo de alguien hecha por compañeros.
-- **[fecha de corte de la investigación](../../docs/glosarios/letra-f.md):** El día hasta el cual se revisaron las fuentes; lo posterior puede haber cambiado.
-- **[hito del proyecto](../../docs/glosarios/letra-h.md):** Punto de control que marca que una etapa importante quedó terminada.
-- **[hoja de seguimiento del cumplimiento](../../docs/glosarios/letra-h.md):** Planilla donde se anota qué debe cumplirse, quién, cuándo y qué falta.
-- **[informe de actualización jurídica](../../docs/glosarios/letra-i.md):** Documento que avisa qué cambió en normas o fallos y cómo afecta el caso.
-- **[lecciones aprendidas](../../docs/glosarios/letra-l.md):** Lo que conviene repetir o cambiar la próxima vez.
-- **[mapa del proceso](../../docs/glosarios/letra-m.md):** Dibujo de las etapas del juicio, sus decisiones y sus salidas.
-- **[matriz de decisión de recurrir](../../docs/glosarios/letra-m.md):** Cuadro para comparar si conviene impugnar: probabilidades, costos, plazos y riesgos.
-- **[matriz de responsables](../../docs/glosarios/letra-m.md):** Cuadro que dice quién hace, quién revisa y a quién se informa cada tarea.
-- **[motivación de la sentencia](../../docs/glosarios/letra-m.md):** Las razones que el juez explica por escrito para justificar su decisión, de modo que las partes entiendan por qué se resolvió así.
-- **[plan de desarrollo profesional](../../docs/glosarios/letra-p.md):** Metas concretas para seguir aprendiendo, con pasos y fechas.
-- **[plan de trabajo](../../docs/glosarios/letra-p.md):** Calendario y pasos para llevar a cabo un proyecto.
-- **[portafolio profesional](../../docs/glosarios/letra-p.md):** Carpeta con trabajos que muestran las habilidades de quien lo presenta.
-- **[recordatorio de vencimiento](../../docs/glosarios/letra-r.md):** Aviso anticipado para que ninguna fecha se pase.
-- **[registro de verificación de fuentes](../../docs/glosarios/letra-r.md):** Tabla que muestra cada cita, dónde se comprobó y cuándo.
-- **[retroalimentación entre pares](../../docs/glosarios/letra-r.md):** Comentarios de compañeros para mejorar el trabajo de cada uno.
-- **[tabla de agravios](../../docs/glosarios/letra-t.md):** Cuadro que junta cada defecto del fallo con el perjuicio y lo que se pide.
-- **[teoría del caso](../../docs/glosarios/letra-t.md):** Es la historia coherente que cada parte presenta en el juicio sobre qué pasó, apoyada en las pruebas y en la ley.
+- **[aprendizaje experiencial](../../docs/glosarios/letra-a.md):** Aprender haciendo y luego pensando en lo que se hizo.
+- **[árbol de decisión](../../docs/glosarios/letra-a.md):** Diagrama de opciones y consecuencias posibles para decidir mejor.
+- **[calificación jurídica](../../docs/glosarios/letra-c.md):** Decidir qué figura legal corresponde a los hechos de un caso.
+- **[carpeta del caso ficticio](../../docs/glosarios/letra-c.md):** El conjunto ordenado de antecedentes inventados para practicar.
+- **[clínica de interés público](../../docs/glosarios/letra-c.md):** Proyecto donde estudiantes ayudan a causas que benefician a comunidades.
+- **[clínica jurídica](../../docs/glosarios/letra-c.md):** Espacio de aprendizaje donde estudiantes trabajan casos reales o simulados bajo supervisión.
+- **[conferencia de preparación del juicio](../../docs/glosarios/letra-c.md):** Reunión previa para ordenar qué se discute y qué prueba se presentará.
+- **[conflicto de interés en la clínica](../../docs/glosarios/letra-c.md):** Cuando atender a alguien choca con deberes hacia otro o con intereses propios.
+- **[cronología del caso](../../docs/glosarios/letra-c.md):** Los hechos ordenados por fecha para ver qué pasó primero.
+- **[derivación del caso](../../docs/glosarios/letra-d.md):** Enviar a la persona a quien sí puede atender su problema.
+- **[dificultad progresiva](../../docs/glosarios/letra-d.md):** Empezar con casos simples y subir poco a poco.
+- **[encargo profesional simulado](../../docs/glosarios/letra-e.md):** Definir qué pide el cliente ficticio y hasta dónde llega el servicio.
+- **[equipo adversarial](../../docs/glosarios/letra-e.md):** Grupo que ataca tu propio caso para encontrar sus puntos débiles antes que la contraparte.
+- **[escucha activa](../../docs/glosarios/letra-e.md):** Atender de verdad: preguntar, resumir y confirmar lo entendido.
+- **[estrategia probatoria](../../docs/glosarios/letra-e.md):** Plan de qué pruebas presentar y cómo, para demostrar lo que la parte necesita probar.
+- **[evaluación de riesgos del caso](../../docs/glosarios/letra-e.md):** Cálculo de qué puede salir bien o mal en un caso.
+- **[expediente ficticio](../../docs/glosarios/letra-e.md):** Carpeta de práctica con un caso inventado para ejercitar el trabajo del abogado.
+- **[guion de simulación](../../docs/glosarios/letra-g.md):** Documento con los hechos, roles y reglas de un ejercicio.
+- **[hoja de hechos](../../docs/glosarios/letra-h.md):** Resumen ordenado de lo que pasó, con su fuente y lo que aún falta.
+- **[índice de documentos](../../docs/glosarios/letra-i.md):** Lista numerada de papeles y archivos del caso para encontrarlos rápido.
+- **[informe al cliente](../../docs/glosarios/letra-i.md):** Explicación escrita u oral al cliente sobre el estado y riesgos de su caso.
+- **[litigio de alto impacto](../../docs/glosarios/letra-l.md):** Caso elegido para producir un cambio más allá de las partes.
+- **[litigio estratégico](../../docs/glosarios/letra-l.md):** Llevar un caso a tribunales para lograr cambios que beneficien a muchas personas.
+- **[matriz de hechos y pruebas](../../docs/glosarios/letra-m.md):** Cuadro que une cada hecho con la prueba que lo demuestra.
+- **[mejor alternativa a un acuerdo negociado](../../docs/glosarios/letra-m.md):** La mejor opción que tienes si la negociación fracasa.
+- **[memorando de análisis del caso](../../docs/glosarios/letra-m.md):** Informe interno que resume hechos, derecho, riesgos y camino recomendado.
+- **[observador de la simulación](../../docs/glosarios/letra-o.md):** Participante que no actúa: mira, anota y comenta.
+- **[ofrecimiento de prueba](../../docs/glosarios/letra-o.md):** Etapa en que las partes dicen qué pruebas quieren presentar en el juicio.
+- **[pregunta de embudo](../../docs/glosarios/letra-p.md):** Partir con preguntas amplias y luego ir a los detalles.
+- **[preparación de testigos](../../docs/glosarios/letra-p.md):** Explicar al testigo cómo será la audiencia, sin decirle qué contar.
+- **[punto débil del caso](../../docs/glosarios/letra-p.md):** El aspecto donde la propia posición es más fácil de atacar.
+- **[retroalimentación formativa](../../docs/glosarios/letra-r.md):** Comentarios concretos dados a tiempo para mejorar, no solo para poner nota.
+- **[rol asignado](../../docs/glosarios/letra-r.md):** El papel que cada uno representa en la simulación.
+- **[rotación de roles](../../docs/glosarios/letra-r.md):** Turnarse para hacer de demandante, demandado, testigo o juez.
+- **[rúbrica de evaluación](../../docs/glosarios/letra-r.md):** Tabla con los criterios y niveles para calificar un desempeño.
+- **[sesión de cierre reflexivo](../../docs/glosarios/letra-s.md):** Conversación después del ejercicio sobre qué salió bien y qué cambiar.
+- **[simulación de audiencia](../../docs/glosarios/letra-s.md):** Práctica en que estudiantes actúan una audiencia como si fuera real.
+- **[supervisión clínica](../../docs/glosarios/letra-s.md):** Un abogado o docente con experiencia revisa y orienta lo que hace el estudiante.
+- **[tribunal simulado](../../docs/glosarios/letra-t.md):** Personas que hacen de jueces en un ejercicio y resuelven o comentan.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 83-17. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 83-18, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 83-37. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 83-38, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Litigación](../../rutas/litigacion.md)
+- [Derechos humanos y litigio de interés público](../../rutas/derechos-humanos.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

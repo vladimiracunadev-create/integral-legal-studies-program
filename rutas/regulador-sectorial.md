@@ -3,9 +3,9 @@
 
 # 🔎 Abogado de superintendencias y reguladores
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -61,33 +61,33 @@ El programa **no** te habilita para trabajar en ningún organismo ni sustituye l
 
 ## 🗺️ Tu ruta en el programa
 
-**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 07 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-07.md), [Módulo 08 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-08.md) y [Módulo 77 — Ética y deontología profesional](../curriculum/modulos/modulo-77.md). Hazlos primero; el resto se apoya en ellos.
+**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 78 — Ética y deontología profesional](../curriculum/modulos/modulo-78.md). Hazlos primero; el resto se apoya en ellos.
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 13 — Derecho administrativo general**](../curriculum/modulos/modulo-13.md) (clases 13-01 a 13-24). Es la base de todo regulador: potestades, acto, procedimiento y control.
-   Clases clave: [13-06 · Potestades administrativas y discrecionalidad](../curriculum/modulos/modulo-13.md), [13-07 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-13.md), [13-09 · Procedimiento administrativo general](../curriculum/modulos/modulo-13.md), [13-18 · Servicios públicos regulados: tarifas, concesionarias y derechos del usuario](../curriculum/modulos/modulo-13.md)
-2. 📚 [**Módulo 14 — Derecho administrativo sancionador y responsabilidad del Estado**](../curriculum/modulos/modulo-14.md) (clases 14-01 a 14-19). Es el módulo propio del rol: potestad sancionadora, garantías y órganos fiscalizadores.
-   Clases clave: [14-01 · Potestad sancionadora de la Administración](../curriculum/modulos/modulo-14.md), [14-03 · Tipicidad y legalidad de las infracciones](../curriculum/modulos/modulo-14.md), [14-04 · Procedimiento sancionatorio y garantías](../curriculum/modulos/modulo-14.md), [14-05 · Superintendencias y órganos fiscalizadores](../curriculum/modulos/modulo-14.md)
-3. 📚 [**Módulo 54 — Banca, mercado de valores y fintech**](../curriculum/modulos/modulo-54.md) (clases 54-01 a 54-21). Ubica a los reguladores del sistema financiero y sus facultades.
-   Clases clave: [54-01 · Sistema financiero chileno y sus reguladores](../curriculum/modulos/modulo-54.md), [54-13 · Comisión para el Mercado Financiero: facultades sancionatorias](../curriculum/modulos/modulo-54.md), [54-14 · Prevención de lavado de activos y financiamiento del terrorismo](../curriculum/modulos/modulo-54.md)
-4. 📚 [**Módulo 55 — Seguros**](../curriculum/modulos/modulo-55.md) (clases 55-01 a 55-12). Explica el contrato de seguro y la supervisión del sector.
-   Clases clave: [55-01 · Contrato de seguro: elementos y clasificación](../curriculum/modulos/modulo-55.md), [55-07 · Siniestro, liquidación y pago de indemnización](../curriculum/modulos/modulo-55.md), [55-08 · Corredores, liquidadores y supervisión de aseguradoras](../curriculum/modulos/modulo-55.md)
-5. 📚 [**Módulo 56 — Libre competencia y protección del consumidor**](../curriculum/modulos/modulo-56.md) (clases 56-01 a 56-21). Cubre competencia y consumo: dos formas de regular mercados.
-   Clases clave: [56-01 · Libre competencia: bien jurídico y principios](../curriculum/modulos/modulo-56.md), [56-07 · Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia](../curriculum/modulos/modulo-56.md), [56-10 · Contratos de adhesión y cláusulas abusivas](../curriculum/modulos/modulo-56.md), [56-13 · Servicio Nacional del Consumidor y procedimientos de defensa](../curriculum/modulos/modulo-56.md)
-6. 📚 [**Módulo 57 — Derecho ambiental**](../curriculum/modulos/modulo-57.md) (clases 57-01 a 57-21). Muestra un sistema completo de evaluación, fiscalización y sanción.
-   Clases clave: [57-04 · Institucionalidad ambiental: Ministerio, Servicio de Evaluación Ambiental y Superintendencia](../curriculum/modulos/modulo-57.md), [57-11 · Fiscalización y sanción por la Superintendencia del Medio Ambiente](../curriculum/modulos/modulo-57.md), [57-12 · Programas de cumplimiento y autodenuncia](../curriculum/modulos/modulo-57.md)
+1. 📚 [**Módulo 14 — Derecho administrativo general**](../curriculum/modulos/modulo-14.md) (clases 14-01 a 14-24). Es la base de todo regulador: potestades, acto, procedimiento y control.
+   Clases clave: [14-06 · Potestades administrativas y discrecionalidad](../curriculum/modulos/modulo-14.md), [14-07 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-14.md), [14-09 · Procedimiento administrativo general](../curriculum/modulos/modulo-14.md), [14-18 · Servicios públicos regulados: tarifas, concesionarias y derechos del usuario](../curriculum/modulos/modulo-14.md)
+2. 📚 [**Módulo 15 — Derecho administrativo sancionador y responsabilidad del Estado**](../curriculum/modulos/modulo-15.md) (clases 15-01 a 15-19). Es el módulo propio del rol: potestad sancionadora, garantías y órganos fiscalizadores.
+   Clases clave: [15-01 · Potestad sancionadora de la Administración](../curriculum/modulos/modulo-15.md), [15-03 · Tipicidad y legalidad de las infracciones](../curriculum/modulos/modulo-15.md), [15-04 · Procedimiento sancionatorio y garantías](../curriculum/modulos/modulo-15.md), [15-05 · Superintendencias y órganos fiscalizadores](../curriculum/modulos/modulo-15.md)
+3. 📚 [**Módulo 55 — Banca, mercado de valores y fintech**](../curriculum/modulos/modulo-55.md) (clases 55-01 a 55-21). Ubica a los reguladores del sistema financiero y sus facultades.
+   Clases clave: [55-01 · Sistema financiero chileno y sus reguladores](../curriculum/modulos/modulo-55.md), [55-13 · Comisión para el Mercado Financiero: facultades sancionatorias](../curriculum/modulos/modulo-55.md), [55-14 · Prevención de lavado de activos y financiamiento del terrorismo](../curriculum/modulos/modulo-55.md)
+4. 📚 [**Módulo 56 — Seguros**](../curriculum/modulos/modulo-56.md) (clases 56-01 a 56-12). Explica el contrato de seguro y la supervisión del sector.
+   Clases clave: [56-01 · Contrato de seguro: elementos y clasificación](../curriculum/modulos/modulo-56.md), [56-07 · Siniestro, liquidación y pago de indemnización](../curriculum/modulos/modulo-56.md), [56-08 · Corredores, liquidadores y supervisión de aseguradoras](../curriculum/modulos/modulo-56.md)
+5. 📚 [**Módulo 57 — Libre competencia y protección del consumidor**](../curriculum/modulos/modulo-57.md) (clases 57-01 a 57-21). Cubre competencia y consumo: dos formas de regular mercados.
+   Clases clave: [57-01 · Libre competencia: bien jurídico y principios](../curriculum/modulos/modulo-57.md), [57-07 · Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia](../curriculum/modulos/modulo-57.md), [57-10 · Contratos de adhesión y cláusulas abusivas](../curriculum/modulos/modulo-57.md), [57-13 · Servicio Nacional del Consumidor y procedimientos de defensa](../curriculum/modulos/modulo-57.md)
+6. 📚 [**Módulo 58 — Derecho ambiental**](../curriculum/modulos/modulo-58.md) (clases 58-01 a 58-21). Muestra un sistema completo de evaluación, fiscalización y sanción.
+   Clases clave: [58-04 · Institucionalidad ambiental: Ministerio, Servicio de Evaluación Ambiental y Superintendencia](../curriculum/modulos/modulo-58.md), [58-11 · Fiscalización y sanción por la Superintendencia del Medio Ambiente](../curriculum/modulos/modulo-58.md), [58-12 · Programas de cumplimiento y autodenuncia](../curriculum/modulos/modulo-58.md)
 
 ### Ampliación
 
-- [Módulo 11 — Justicia constitucional y Tribunal Constitucional](../curriculum/modulos/modulo-11.md): justicia constitucional, límite de toda potestad.
-- [Módulo 12 — Orgánica del Estado: poderes, Congreso y proceso legislativo](../curriculum/modulos/modulo-12.md): orgánica del Estado y proceso legislativo.
-- [Módulo 15 — Contratación pública, municipalidades, probidad y Contraloría](../curriculum/modulos/modulo-15.md): contratación pública, probidad y Contraloría.
-- [Módulo 16 — Transparencia, datos personales y gobierno abierto](../curriculum/modulos/modulo-16.md): transparencia y datos personales.
-- [Módulo 58 — Aguas, minería y energía](../curriculum/modulos/modulo-58.md): aguas, minería y energía, sectores con regulación propia.
-- [Módulo 60 — Salud, farmacia, bioética y responsabilidad médica](../curriculum/modulos/modulo-60.md): salud y farmacia, otro ámbito fiscalizado.
-- [Módulo 51 — Derecho tributario](../curriculum/modulos/modulo-51.md): derecho tributario, administración y fiscalización.
-- [Módulo 73 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-73.md): escritura jurídica, para motivar actos.
+- [Módulo 12 — Justicia constitucional y Tribunal Constitucional](../curriculum/modulos/modulo-12.md): justicia constitucional, límite de toda potestad.
+- [Módulo 13 — Orgánica del Estado: poderes, Congreso y proceso legislativo](../curriculum/modulos/modulo-13.md): orgánica del Estado y proceso legislativo.
+- [Módulo 16 — Contratación pública, municipalidades, probidad y Contraloría](../curriculum/modulos/modulo-16.md): contratación pública, probidad y Contraloría.
+- [Módulo 17 — Transparencia, datos personales y gobierno abierto](../curriculum/modulos/modulo-17.md): transparencia y datos personales.
+- [Módulo 59 — Aguas, minería y energía](../curriculum/modulos/modulo-59.md): aguas, minería y energía, sectores con regulación propia.
+- [Módulo 61 — Salud, farmacia, bioética y responsabilidad médica](../curriculum/modulos/modulo-61.md): salud y farmacia, otro ámbito fiscalizado.
+- [Módulo 52 — Derecho tributario](../curriculum/modulos/modulo-52.md): derecho tributario, administración y fiscalización.
+- [Módulo 74 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-74.md): escritura jurídica, para motivar actos.
 
 ### Práctica
 
@@ -110,7 +110,7 @@ El programa no habilita, no certifica ni autoriza ninguna función pública. Tam
 
 - Legalidad: solo puedes ejercer las potestades que la ley te otorga, del modo que ella dispone.
 - Garantías: toda persona investigada tiene derecho a defensa y a una decisión motivada.
-- Independencia: evita captura por el sector regulado y conflictos de interés; revisa el módulo 77.
+- Independencia: evita captura por el sector regulado y conflictos de interés; revisa el módulo 78.
 - Reserva: la información obtenida al fiscalizar no es para uso propio.
 - IA: nunca es fuente. Declárala con la [Declaración de uso de IA](../templates/DECLARACION_USO_IA.md) y revisa [IA jurídica](../docs/IA_JURIDICA.md).
 - Sesgos: no sancionar por apariencia ni por el tamaño de la empresa; verifica los hechos.
@@ -125,10 +125,10 @@ El programa no habilita, no certifica ni autoriza ninguna función pública. Tam
 
 ## 🚀 Siguientes pasos
 
-1. Haz la base común: módulos 01, 07, 08 y 77.
-2. Estudia el módulo 14 y dibuja las etapas de un procedimiento sancionatorio.
-3. Lee el módulo 13 y distingue potestad, acto y procedimiento con un ejemplo FICTICIO.
-4. Elige un sector (módulos 54 a 57) y compara cómo se fiscaliza y se sanciona.
+1. Haz la base común: módulos 01, 08, 09 y 78.
+2. Estudia el módulo 15 y dibuja las etapas de un procedimiento sancionatorio.
+3. Lee el módulo 14 y distingue potestad, acto y procedimiento con un ejemplo FICTICIO.
+4. Elige un sector (módulos 55 a 58) y compara cómo se fiscaliza y se sanciona.
 5. Verifica una norma de punta a punta con el [Auditor de vigencia](../agents/auditor-de-vigencia.md) y [Ficha de norma](../templates/FICHA_NORMA.md).
 6. Entrega el informe de procedimiento y contrástalo con la rúbrica.
 

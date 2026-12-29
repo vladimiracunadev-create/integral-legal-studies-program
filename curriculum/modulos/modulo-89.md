@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 89 · Defensa nacional, derecho militar y justicia militar
+# Módulo 89 · Fundaciones, corporaciones y organizaciones sin fines de lucro
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,137 +16,134 @@
 
 ![Módulo 89](../../assets/modulos/modulo-89.svg)
 
-**Bloque I · Materias especiales y transversales** · 14 clases (11 de contenido y 3 de cierre) · Clases 89-01–89-14 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 13 clases (10 de contenido y 3 de cierre) · Clases 89-01–89-13 · Jurisdicción principal: Chile
 
 [← Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 90 →](modulo-90.md)
 
 ## 🎯 Objetivo
 
-comprender el marco jurídico de la defensa, la jurisdicción militar y sus límites constitucionales y convencionales.
+conocer el régimen de las personas jurídicas sin fines de lucro y su gestión jurídica.
 
 ## 📖 De qué trata
 
-Este módulo trata de la defensa nacional y del Derecho militar. Presenta el papel de las Fuerzas Armadas en la Constitución, la subordinación al poder civil, los estados de excepción y la justicia militar, con los estándares internacionales sobre su competencia. Revisa los delitos militares, el derecho de los conflictos armados, la disciplina, los derechos del personal uniformado y el uso de la fuerza. Sirve para entender un ámbito con reglas propias y límites claros.
+Este módulo estudia las organizaciones que no buscan repartir ganancias: corporaciones, fundaciones, juntas de vecinos y otras. Explica cómo se constituyen, se registran y se gobiernan, cómo se financian y qué beneficios pueden recibir, y cómo se fiscalizan y se disuelven. Termina con el voluntariado y con las obligaciones de transparencia y prevención de lavado de activos. Sirve para comprender cómo funcionan las organizaciones sociales y qué deben cumplir.
 
-Este módulo estudia cómo el Derecho organiza la fuerza armada del Estado y la controla. Parte por la defensa nacional y las Fuerzas Armadas en la Constitución, y por una idea central: la subordinación al poder civil y el control civil de la defensa. Sigue con los estados de excepción constitucional y el empleo de las Fuerzas Armadas en ellos.
+Este módulo trata de las organizaciones que existen para un fin social y no para repartir utilidades: fundaciones, corporaciones, juntas de vecinos y asociaciones. Parte por el concepto y la clasificación de las personas jurídicas sin fines de lucro y por su constitución: estatutos, otorgamiento de personalidad jurídica e inscripción en el registro nacional de personas jurídicas sin fines de lucro.
 
-Se estudia la jurisdicción militar, su competencia y sus límites, los estándares interamericanos sobre justicia militar y civiles, los delitos militares y el Código de Justicia Militar. Aparece el derecho de los conflictos armados aplicado a las fuerzas chilenas, la carrera militar, la disciplina y el régimen sancionatorio interno, y los derechos fundamentales del personal uniformado. Una clase trata la seguridad pública, el orden público y el uso de la fuerza, y la última, las audiencias y diligencias ante la justicia militar y la Corte Marcial.
+Se estudia luego su vida interna: asambleas, directorio y responsabilidad de directores. Las fundaciones se ven como patrimonio afecto a un fin, mientras las organizaciones comunitarias, juntas de vecinos y asociaciones se explican con su lógica participativa. Se explican las donaciones, los beneficios tributarios y los fines de interés público, el voluntariado y el trabajo en organizaciones sociales, y la fiscalización, la disolución y el destino de los bienes.
 
-Quien termina el módulo entiende que el poder de las armas se ejerce con reglas, quién controla a quién, cuándo puede intervenir la justicia militar y cuándo no, y qué derechos conservan las personas que integran las Fuerzas Armadas. Todo se trata con rigor, sin casos reales y con verificación de fuente oficial.
+El módulo cierra con el cumplimiento, la transparencia y la prevención de lavado de activos en el tercer sector. El objetivo es que quien estudia el tercer sector sepa qué debe escribirse en los estatutos de una organización social, cómo deben decidir sus órganos, qué obligaciones de transparencia tiene y qué riesgos corre si maneja mal el dinero de donantes.
 
 ![Recorrido de las clases del módulo 89](../../assets/modulos/modulo-89-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo sigue al de organizaciones sin fines de lucro dentro del bloque de materias especiales y se apoya en los de derecho internacional público y penal internacional, que dieron el derecho humanitario y los estándares sobre justicia militar. También usa el derecho constitucional sobre estados de excepción y el derecho administrativo sobre organización del Estado.
+Este módulo sigue al de previsión social y tiene un punto de contacto claro: ambos tratan de cómo la sociedad organiza el bienestar, uno desde el Estado y otro desde la sociedad civil. Retoma el derecho civil de personas jurídicas, el derecho tributario básico y los deberes de probidad.
 
-Da por sabidos el principio de legalidad, el debido proceso y la separación de poderes. No exige conocimientos militares.
+Da por sabidos los conceptos de persona jurídica, patrimonio y contrato, y las bases de transparencia y probidad. No exige conocimientos de contabilidad.
 
-Habilita el módulo de emergencias y catástrofes, donde las Fuerzas Armadas intervienen en estados de excepción, y el de pesca y recursos del mar, por el papel de la autoridad marítima. Se estudia aquí por su carácter especial: es un régimen jurídico propio, con tribunales propios, que conviene entender frente al sistema común.
+Habilita el estudio de módulos vecinos del bloque, como el de defensa nacional y el de pesca, que tratan otras materias especiales con el mismo método de preguntar quién tiene qué derecho ante qué autoridad, y se apoya en los conocimientos de ética y gestión para entender la gobernanza. Es útil para quien trabajará en una ONG, en una fundación o en el trabajo con comunidades.
 
 ## 🧰 Antes de empezar
 
-Conviene recordar los conceptos de derechos fundamentales y de estado de excepción. No se necesita experiencia militar. Se estudian reglas, no tácticas, y se evita cualquier descripción operativa.
+Se necesita saber qué es una persona jurídica y qué es un estatuto. No se requiere experiencia en el sector social. Los ejemplos son FICTICIOS: una fundación de apoyo a la lectura, una junta de vecinos que organiza un fondo de emergencia, una asociación deportiva.
 
-Hábitos propios: distinguir siempre entre defensa nacional, seguridad pública y orden público, porque cada una tiene autoridades y reglas distintas; y comprobar quién tiene competencia para cada decisión. Los casos son FICTICIOS y sin referencias a personas reales.
+Hábitos propios: separa siempre el patrimonio de la organización del de sus integrantes, deja por escrito las decisiones importantes y guarda los respaldos de ingresos y gastos. La transparencia protege a la organización y a sus donantes.
 
-Los textos y límites de la jurisdicción militar y de los estados de excepción cambian por reformas; se verifican en la fuente oficial al desarrollar la clase. No se citan números de normas ni sentencias de memoria.
+Los requisitos exactos de constitución, registro, beneficios tributarios y plazos se verifican en la fuente oficial al desarrollar la clase. No se citan números de leyes.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-89-01"></a>
-- **89-01 · Defensa nacional y Fuerzas Armadas en la Constitución** — Explica qué dice la Constitución sobre la defensa y las Fuerzas Armadas. Sirve para ubicar sus funciones y límites.  
-  <sub>[← 88-13](modulo-88.md#clase-88-13) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-02 →](#clase-89-02)</sub>
+- **89-01 · Personas jurídicas sin fines de lucro: concepto y clasificación** — Distingue las clases de personas jurídicas sin fines de lucro y sus rasgos comunes. Sirve para elegir la figura que mejor calza con un proyecto.  
+  <sub>[← 88-17](modulo-88.md#clase-88-17) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-02 →](#clase-89-02)</sub>
 <a id="clase-89-02"></a>
-- **89-02 · Subordinación al poder civil y control civil de la defensa** — Presenta cómo la autoridad civil conduce la defensa y por qué esto importa para la democracia. Sirve para comprender los controles.  
+- **89-02 · Constitución, estatutos y otorgamiento de personalidad jurídica** — Explica cómo se redactan los estatutos y cómo se obtiene personalidad jurídica. Los requisitos y plazos se verifican en la fuente oficial.  
   <sub>[← 89-01](#clase-89-01) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-03 →](#clase-89-03)</sub>
 <a id="clase-89-03"></a>
-- **89-03 · Estados de excepción constitucional y empleo de las Fuerzas Armadas** — Explica cuándo y cómo se declaran estos estados y qué pueden hacer las fuerzas durante ellos. Los requisitos se verifican en la fuente oficial.  
+- **89-03 · Registro nacional de personas jurídicas sin fines de lucro** — Describe para qué sirve el registro y qué datos contiene. Sirve para comprobar la existencia y el estado de una organización.  
   <sub>[← 89-02](#clase-89-02) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-04 →](#clase-89-04)</sub>
 <a id="clase-89-04"></a>
-- **89-04 · Jurisdicción militar: competencia y límites** — Describe qué asuntos conoce la justicia militar y cuáles quedan fuera. Sirve para identificar qué tribunal corresponde.  
+- **89-04 · Gobierno interno: asambleas, directorio y responsabilidad de directores** — Explica cómo se toman las decisiones internas y qué responsabilidad tienen quienes dirigen. Se usan ejemplos FICTICIOS.  
   <sub>[← 89-03](#clase-89-03) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-05 →](#clase-89-05)</sub>
 <a id="clase-89-05"></a>
-- **89-05 · Estándares interamericanos sobre justicia militar y civiles** — Presenta lo que los tribunales internacionales han dicho sobre juzgar a civiles en la justicia militar. Se citan solo fuentes oficiales.  
+- **89-05 · Fundaciones: patrimonio afecto a un fin** — Presenta la fundación como un patrimonio destinado a un fin y cómo se administra. Sirve para distinguirla de la corporación.  
   <sub>[← 89-04](#clase-89-04) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-06 →](#clase-89-06)</sub>
 <a id="clase-89-06"></a>
-- **89-06 · Delitos militares y Código de Justicia Militar** — Explica qué conductas se consideran delitos militares y cómo se diferencian de los comunes. Se estudia sin referirse a casos reales.  
+- **89-06 · Organizaciones comunitarias, juntas de vecinos y asociaciones** — Describe estas organizaciones y su regulación propia. Sirve para comprender la vida diaria de estas organizaciones.  
   <sub>[← 89-05](#clase-89-05) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-07 →](#clase-89-07)</sub>
 <a id="clase-89-07"></a>
-- **89-07 · Derecho de los conflictos armados aplicado a las fuerzas chilenas** — Presenta las reglas del derecho internacional humanitario y cómo obligan a las fuerzas chilenas. Sirve para entender los límites en un conflicto.  
+- **89-07 · Donaciones, beneficios tributarios y fines de interés público** — Explica cómo se financian estas organizaciones y qué beneficios existen para quienes aportan. Los detalles tributarios se verifican en la fuente oficial.  
   <sub>[← 89-06](#clase-89-06) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-08 →](#clase-89-08)</sub>
 <a id="clase-89-08"></a>
-- **89-08 · Carrera militar, disciplina y régimen sancionatorio interno** — Describe cómo se organiza la carrera militar y qué sanciones internas existen. Sirve para entender la disciplina y los recursos del personal.  
+- **89-08 · Fiscalización, disolución y destino de los bienes** — Describe quién controla a las organizaciones, cuándo se disuelven y qué ocurre con sus bienes. Sirve para planificar con anticipación.  
   <sub>[← 89-07](#clase-89-07) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-09 →](#clase-89-09)</sub>
 <a id="clase-89-09"></a>
-- **89-09 · Derechos fundamentales del personal uniformado** — Explica qué derechos conserva quien viste uniforme y cuáles se restringen. Sirve para evaluar reclamos y defensas.  
+- **89-09 · Voluntariado y trabajo en organizaciones sociales** — Explica el régimen del trabajo voluntario y sus diferencias con el trabajo remunerado. Sirve para evitar confusiones y conflictos.  
   <sub>[← 89-08](#clase-89-08) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-10 →](#clase-89-10)</sub>
 <a id="clase-89-10"></a>
-- **89-10 · Seguridad pública, orden público y uso de la fuerza** — Distingue la defensa nacional de la seguridad pública y explica los principios de necesidad y proporcionalidad. Se analiza con ejemplos FICTICIOS.  
+- **89-10 · Cumplimiento, transparencia y prevención de lavado en el tercer sector** — Presenta las obligaciones de información y de prevención de lavado de activos. Se explican las buenas prácticas para organizaciones pequeñas.  
   <sub>[← 89-09](#clase-89-09) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-11 →](#clase-89-11)</sub>
 <a id="clase-89-11"></a>
-- **89-11 · Audiencias y diligencias ante la justicia militar y la Corte Marcial** — Explica cómo se desarrollan las audiencias en la justicia militar y ante la Corte Marcial. Se practica con un caso FICTICIO.  
+- **89-11 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 89-10](#clase-89-10) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-12 →](#clase-89-12)</sub>
 <a id="clase-89-12"></a>
-- **89-12 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **89-12 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 89-11](#clase-89-11) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-13 →](#clase-89-13)</sub>
 <a id="clase-89-13"></a>
-- **89-13 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 89-12](#clase-89-12) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-14 →](#clase-89-14)</sub>
-<a id="clase-89-14"></a>
-- **89-14 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 89-13](#clase-89-13) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [90-01 →](modulo-90.md#clase-90-01)</sub>
+- **89-13 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 89-12](#clase-89-12) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [90-01 →](modulo-90.md#clase-90-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Control civil
+### Fundación
 
-Las Fuerzas Armadas obedecen a la autoridad civil elegida. Es como un tren que sigue las vías que otros trazan: tiene fuerza, pero no decide el rumbo.
+Es un patrimonio destinado a un fin de interés general. Ejemplo FICTICIO: una fundación que financia becas con los bienes que sus fundadores le entregaron.
 
-### Estado de excepción
+### Corporación
 
-Es un régimen temporal que permite limitar ciertos derechos ante situaciones graves, con requisitos, controles y límites.
+Es una agrupación de personas con un fin común sin ánimo de lucro, que toma decisiones por sus miembros en asamblea.
 
-### Jurisdicción militar
+### Estatutos
 
-Son los tribunales que juzgan delitos militares. Sus límites respecto a civiles y a violaciones de derechos humanos son un tema central.
+Son las reglas internas de la organización: fines, órganos, atribuciones, reformas y disolución. Son su documento básico.
 
-### Uso de la fuerza
+### Responsabilidad de directores
 
-Es el empleo de medios coercitivos con reglas de necesidad, proporcionalidad y legalidad. Se aplica distinto en seguridad pública y en conflicto armado.
+Quienes dirigen la organización deben actuar con diligencia y lealtad; pueden responder si causan daño por negligencia o conflicto de interés.
 
-### Derechos del personal uniformado
+### Prevención de lavado de activos
 
-Quienes integran las Fuerzas Armadas conservan derechos fundamentales, con las restricciones que la disciplina justifica.
+Las organizaciones deben cuidar que el dinero recibido no provenga de actividades ilícitas, con registros y debida diligencia.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Pensar que la justicia militar puede juzgar cualquier delito de un militar. | Sus límites están fijados por la ley y por estándares internacionales. |
-| Confundir defensa nacional con seguridad pública. | Son funciones distintas, con autoridades y reglas propias. |
-| Creer que en estado de excepción todo está permitido. | Hay límites, controles y derechos que no se suspenden. |
-| Suponer que el personal uniformado no tiene derechos. | Tiene derechos con restricciones justificadas. |
-| Aplicar el derecho humanitario a cualquier situación de violencia. | Se aplica a conflictos armados; otras situaciones se rigen por derechos humanos y seguridad pública. |
-| Citar normas militares sin verificar vigencia. | Se consulta la fuente oficial y se anota la fecha. |
+| Creer que 'sin fines de lucro' significa 'sin ingresos'. | Pueden generar ingresos y pagar remuneraciones; no pueden repartir utilidades. |
+| Usar los fondos de la fundación para fines distintos del estatuto. | El patrimonio afecto a un fin debe destinarse a él. |
+| Pensar que las juntas de vecinos y las fundaciones se rigen por las mismas reglas. | Tienen estatutos, órganos y fiscalización distintos. |
+| Olvidar las obligaciones de transparencia. | Hay deberes de información sobre finanzas y registros que la clase explica. |
+| Suponer que toda donación da beneficio tributario. | Los beneficios dependen de requisitos que se verifican en la fuente. |
+| Descuidar el destino de los bienes al disolver. | El estatuto y la ley fijan qué se hace con el patrimonio. |
 
 ## ✅ Al terminar podrás
 
-- explicarás el papel de las Fuerzas Armadas en la Constitución
-- describirás el control civil de la defensa
-- distinguirás los estados de excepción y sus límites
-- delimitarás la competencia de la justicia militar
-- aplicarás estándares interamericanos sobre justicia militar
-- explicarás el régimen disciplinario y los derechos del personal uniformado
-- distinguirás seguridad pública, orden público y uso de la fuerza
+- distinguirás fundaciones, corporaciones y organizaciones comunitarias
+- redactarás las cláusulas esenciales de un estatuto
+- explicarás cómo se obtiene y se mantiene la personalidad jurídica
+- describirás el gobierno interno y la responsabilidad de directores
+- identificarás las reglas de donaciones y beneficios tributarios
+- reconocerás las obligaciones de fiscalización y transparencia
+- prevendrás riesgos de lavado de activos en una organización social
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia primero el marco constitucional, luego los estados de excepción, después la justicia militar y por último el régimen del personal y el uso de la fuerza. Dibuja un esquema que muestre quién da órdenes a quién y quién controla a quién.
+Sigue el ciclo de vida de una organización FICTICIA: idea, estatuto, constitución, gobierno, financiamiento, fiscalización y disolución. Para cada etapa, redacta una página con los pasos y los documentos necesarios. Comparar una fundación con una junta de vecinos te ayuda a ver las diferencias.
 
-Resuelve casos FICTICIOS de competencia: ¿conoce la justicia militar o la ordinaria? En el laboratorio adversarial revisa una respuesta de IA sobre estándares interamericanos y verifica el caso en la fuente. La evaluación aplicada pide decidir la competencia y fundamentarla. Cierra con la lista de normas y casos a verificar.
+En el laboratorio adversarial revisa un estatuto generado por IA y busca vacíos. La evaluación aplicada pide diseñar el gobierno y la política de transparencia de una organización. Al cierre, anota qué requisitos debes verificar por vigencia.
 
 ## 🏛️ Fuentes del módulo
 
@@ -154,11 +151,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Ministerio de Defensa Nacional](https://www.defensa.cl) | Organización de la defensa |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de normas militares y constitucionales |
-| [Corte Interamericana de Derechos Humanos](https://www.corteidh.or.cr) | Estándares sobre justicia militar |
-| [Poder Judicial](https://www.pjud.cl) | Competencia y funcionamiento de tribunales |
-| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Derechos y uso de la fuerza |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas y normas sobre personas jurídicas; el organismo que administra el registro se verifica en la fuente oficial |
+| [Servicio de Impuestos Internos](https://www.sii.cl) | Tributación y beneficios por donaciones |
+| [Unidad de Análisis Financiero](https://www.uaf.cl) | Prevención de lavado de activos |
+| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Transparencia y acceso a la información |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de normas sobre personas jurídicas |
 
 ## 🔗 Dónde encaja
 
@@ -166,9 +163,8 @@ Este módulo pertenece al [bloque I](../bloques/I/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 09 · Teoría de la Constitución y bases de la institucionalidad](modulo-09.md)
-- [Módulo 10 · Derechos fundamentales y garantías constitucionales](modulo-10.md)
-- [Módulo 70 · Derecho penal internacional y derecho humanitario](modulo-70.md)
+- [Módulo 13 · Orgánica del Estado: poderes, Congreso y proceso legislativo](modulo-13.md)
+- [Módulo 20 · Obligaciones](modulo-20.md)
 
 ## 📚 Clases
 
@@ -176,71 +172,68 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 89-01 | Defensa nacional y Fuerzas Armadas en la Constitución | contenido | planificada |
-| 89-02 | Subordinación al poder civil y control civil de la defensa | contenido | planificada |
-| 89-03 | Estados de excepción constitucional y empleo de las Fuerzas Armadas | contenido | planificada |
-| 89-04 | Jurisdicción militar: competencia y límites | contenido | planificada |
-| 89-05 | Estándares interamericanos sobre justicia militar y civiles | contenido | planificada |
-| 89-06 | Delitos militares y Código de Justicia Militar | contenido | planificada |
-| 89-07 | Derecho de los conflictos armados aplicado a las fuerzas chilenas | contenido | planificada |
-| 89-08 | Carrera militar, disciplina y régimen sancionatorio interno | contenido | planificada |
-| 89-09 | Derechos fundamentales del personal uniformado | contenido | planificada |
-| 89-10 | Seguridad pública, orden público y uso de la fuerza | contenido | planificada |
-| 89-11 | Audiencias y diligencias ante la justicia militar y la Corte Marcial | contenido | planificada |
-| 89-12 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 89-13 | Evaluación aplicada | cierre | planificada |
-| 89-14 | Integración y control de vigencia | cierre | planificada |
+| 89-01 | Personas jurídicas sin fines de lucro: concepto y clasificación | contenido | planificada |
+| 89-02 | Constitución, estatutos y otorgamiento de personalidad jurídica | contenido | planificada |
+| 89-03 | Registro nacional de personas jurídicas sin fines de lucro | contenido | planificada |
+| 89-04 | Gobierno interno: asambleas, directorio y responsabilidad de directores | contenido | planificada |
+| 89-05 | Fundaciones: patrimonio afecto a un fin | contenido | planificada |
+| 89-06 | Organizaciones comunitarias, juntas de vecinos y asociaciones | contenido | planificada |
+| 89-07 | Donaciones, beneficios tributarios y fines de interés público | contenido | planificada |
+| 89-08 | Fiscalización, disolución y destino de los bienes | contenido | planificada |
+| 89-09 | Voluntariado y trabajo en organizaciones sociales | contenido | planificada |
+| 89-10 | Cumplimiento, transparencia y prevención de lavado en el tercer sector | contenido | planificada |
+| 89-11 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 89-12 | Evaluación aplicada | cierre | planificada |
+| 89-13 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-36 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
+34 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
 
-- **[abandono de servicio](../../docs/glosarios/letra-a.md):** Dejar el puesto o servicio sin autorización.
-- **[conducción de la defensa](../../docs/glosarios/letra-c.md):** Quién dirige las fuerzas: autoridades civiles elegidas.
-- **[conscripción](../../docs/glosarios/letra-c.md):** Servicio militar obligatorio.
-- **[consumidor](../../docs/glosarios/letra-c.md):** Es quien compra o usa productos o servicios como destinatario final.
-- **[contratación electrónica](../../docs/glosarios/letra-c.md):** Son contratos celebrados por internet o medios digitales.
-- **[control de orden público](../../docs/glosarios/letra-c.md):** Medidas para mantener la paz y seguridad en la calle.
-- **[Corte Marcial](../../docs/glosarios/letra-c.md):** Tribunal de apelación de la justicia militar.
-- **[dado de baja](../../docs/glosarios/letra-d.md):** Término del servicio de un militar o policía.
-- **[delito militar](../../docs/glosarios/letra-d.md):** Delito que afecta bienes o deberes propios de la función militar.
-- **[derecho de los conflictos armados](../../docs/glosarios/letra-d.md):** Reglas que limitan cómo se hace la guerra.
-- **[Derecho internacional humanitario](../../docs/glosarios/letra-d.md):** Reglas que limitan la violencia en la guerra y protegen a civiles y heridos.
-- **[deserción](../../docs/glosarios/letra-d.md):** Ausentarse sin permiso por un tiempo prolongado y sin intención de volver.
-- **[desobediencia militar](../../docs/glosarios/letra-d.md):** No cumplir una orden de un superior.
-- **[estado de asamblea](../../docs/glosarios/letra-e.md):** Régimen de excepción para tiempos de guerra exterior.
-- **[estado de catástrofe](../../docs/glosarios/letra-e.md):** Régimen de excepción que se declara ante una calamidad pública, como un terremoto.
-- **[estado de emergencia](../../docs/glosarios/letra-e.md):** Régimen de excepción ante grave alteración del orden público o daño a la seguridad de la nación.
-- **[estado de excepción](../../docs/glosarios/letra-e.md):** Régimen especial que permite al gobierno restringir ciertos derechos ante una emergencia grave.
-- **[estado de sitio](../../docs/glosarios/letra-e.md):** Régimen de excepción para casos de guerra interna o conmoción grave.
-- **[Estado Mayor Conjunto](../../docs/glosarios/letra-e.md):** Organismo que asesora en la planificación militar.
-- **[estados de excepción constitucional](../../docs/glosarios/letra-e.md):** Situaciones graves, como guerra o catástrofe, en que la Constitución permite restringir temporalmente algunos derechos.
-- **[fiscalía militar](../../docs/glosarios/letra-f.md):** Órgano que investiga delitos militares.
-- **[Fuerzas Armadas](../../docs/glosarios/letra-f.md):** Instituciones militares del Estado: Ejército, Armada y Fuerza Aérea.
-- **[Fuerzas de Orden y Seguridad Pública](../../docs/glosarios/letra-f.md):** Carabineros y Policía de Investigaciones.
-- **[jefe de la defensa nacional](../../docs/glosarios/letra-j.md):** Autoridad militar a cargo de un territorio en un estado de excepción.
-- **[justicia militar](../../docs/glosarios/letra-j.md):** El sistema de tribunales y reglas especial para delitos propios de las Fuerzas Armadas.
-- **[Ministerio de Defensa Nacional](../../docs/glosarios/letra-m.md):** Ministerio civil a cargo de la política de defensa.
-- **[no deliberación militar](../../docs/glosarios/letra-n.md):** Los militares no pueden opinar políticamente como institución.
-- **[obediencia debida](../../docs/glosarios/letra-o.md):** Cumplir órdenes del superior, con límites.
-- **[proveedor](../../docs/glosarios/letra-p.md):** Es quien vende productos o presta servicios de manera habitual.
-- **[reservista](../../docs/glosarios/letra-r.md):** Persona que ya cumplió servicio y puede ser llamada.
-- **[seguridad nacional](../../docs/glosarios/letra-s.md):** Protección del Estado frente a amenazas graves.
-- **[sumario administrativo militar](../../docs/glosarios/letra-s.md):** Investigación interna de faltas disciplinarias.
-- **[tiempo de paz y tiempo de guerra](../../docs/glosarios/letra-t.md):** Dos situaciones distintas en que cambian las reglas militares.
-- **[toque de queda](../../docs/glosarios/letra-t.md):** Prohibición de circular en ciertas horas.
-- **[tribunal militar](../../docs/glosarios/letra-t.md):** Tribunal que juzga delitos y faltas militares.
-- **[uso de la fuerza](../../docs/glosarios/letra-u.md):** Empleo de medios coercitivos por agentes del Estado, con límites.
+- **[acta de asamblea](../../docs/glosarios/letra-a.md):** Documento que deja constancia de lo ocurrido en una reunión.
+- **[asamblea](../../docs/glosarios/letra-a.md):** Reunión de los socios de una organización para tomar las decisiones importantes.
+- **[asamblea general](../../docs/glosarios/letra-a.md):** Reunión de todos los socios.
+- **[asamblea ordinaria y extraordinaria](../../docs/glosarios/letra-a.md):** Reuniones periódicas y reuniones especiales de los socios.
+- **[asociación](../../docs/glosarios/letra-a.md):** Grupo de personas que se une para un fin común.
+- **[beneficio tributario](../../docs/glosarios/letra-b.md):** Ventaja en impuestos por una actividad.
+- **[corporación](../../docs/glosarios/letra-c.md):** Grupo de personas que se une de manera estable para un fin común que no es ganar dinero.
+- **[destino de los bienes](../../docs/glosarios/letra-d.md):** Qué ocurre con los bienes al disolverse la organización.
+- **[directorio](../../docs/glosarios/letra-d.md):** El grupo de personas que dirige y administra una organización.
+- **[disolución de la corporación](../../docs/glosarios/letra-d.md):** Término legal de la existencia de una organización.
+- **[disolución de persona jurídica](../../docs/glosarios/letra-d.md):** El término legal de una organización, tras el cual debe decidirse qué ocurre con sus bienes.
+- **[donación con fines de interés público](../../docs/glosarios/letra-d.md):** Aporte a una causa de beneficio social.
+- **[estatutos](../../docs/glosarios/letra-e.md):** Las reglas internas de una organización: su nombre, objetivos, forma de decidir y de elegir autoridades.
+- **[fines de lucro](../../docs/glosarios/letra-f.md):** Son las ganancias que una organización busca repartir entre sus integrantes.
+- **[fundación](../../docs/glosarios/letra-f.md):** Organización creada para usar un conjunto de bienes en un fin determinado, como ayudar o educar.
+- **[fundador](../../docs/glosarios/letra-f.md):** Persona que crea una fundación.
+- **[junta de vecinos](../../docs/glosarios/letra-j.md):** Organización de los vecinos de una comunidad.
+- **[organización comunitaria](../../docs/glosarios/letra-o.md):** Grupo de vecinos organizado para atender asuntos del barrio o de la comunidad, como una junta de vecinos.
+- **[organización funcional](../../docs/glosarios/letra-o.md):** Organización comunitaria por un fin específico.
+- **[patrimonio afecto a un fin](../../docs/glosarios/letra-p.md):** Conjunto de bienes dedicado a un objetivo.
+- **[persona jurídica](../../docs/glosarios/letra-p.md):** Una organización, como una empresa o una fundación, que la ley trata como un sujeto propio, distinto de quienes la forman.
+- **[persona jurídica de derecho privado](../../docs/glosarios/letra-p.md):** Es una organización formada por particulares a la que la ley reconoce como si fuera una persona.
+- **[persona jurídica sin fines de lucro](../../docs/glosarios/letra-p.md):** Organización formal que no reparte ganancias entre sus miembros.
+- **[personalidad jurídica](../../docs/glosarios/letra-p.md):** La capacidad de una persona o una organización para tener derechos y deberes reconocidos por la ley.
+- **[personería jurídica](../../docs/glosarios/letra-p.md):** Es el reconocimiento oficial de que una organización existe como persona ante la ley.
+- **[prevención de lavado de activos en el tercer sector](../../docs/glosarios/letra-p.md):** Evitar que las organizaciones se usen para encubrir dinero ilícito.
+- **[quórum](../../docs/glosarios/letra-q.md):** Número mínimo de asistentes para decidir.
+- **[registro de personas jurídicas sin fines de lucro](../../docs/glosarios/letra-r.md):** Registro público de estas organizaciones.
+- **[sociedad](../../docs/glosarios/letra-s.md):** Es la unión de personas que ponen dinero o trabajo en común para obtener ganancias que se reparten.
+- **[sociedad civil](../../docs/glosarios/letra-s.md):** Es una sociedad que se dedica a negocios que no son comerciales, como servicios profesionales o agrícolas.
+- **[socio o asociado](../../docs/glosarios/letra-s.md):** Integrante de una asociación.
+- **[transparencia de las organizaciones](../../docs/glosarios/letra-t.md):** Deber de informar sobre cómo se usan los recursos.
+- **[voluntariado](../../docs/glosarios/letra-v.md):** Trabajo que alguien hace por decisión propia, sin pago, para ayudar a otros.
+- **[voluntario](../../docs/glosarios/letra-v.md):** Persona que colabora sin recibir remuneración.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 89-12. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 89-13, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 89-11. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 89-12, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Defensa nacional y justicia militar](../../rutas/justicia-militar-defensa.md)
+- [Organizaciones sin fines de lucro](../../rutas/tercer-sector.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

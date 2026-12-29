@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 25 · Sucesiones y patrimonio
+# Módulo 25 · Infancia, adolescencia y violencia intrafamiliar
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -22,83 +22,83 @@
 
 ## 🎯 Objetivo
 
-Comprender la sucesión por causa de muerte y la transmisión del patrimonio.
+Conocer la protección de niños y adolescentes y el tratamiento de la violencia intrafamiliar.
 
 ## 📖 De qué trata
 
-Explica qué ocurre con los bienes de una persona al morir: quién hereda, cuánto y por qué vía. Va desde el testamento hasta la partición y la posesión efectiva. Se estudia con familias FICTICIAS y con la fuente oficial como referencia.
+Se centra en los niños, niñas y adolescentes y en la violencia dentro de la familia. Combina principios, instituciones de protección y audiencias, con especial cuidado por la materia. Los casos son FICTICIOS y las reglas vigentes se verifican en la fuente oficial.
 
-Este módulo explica qué ocurre con el patrimonio de una persona cuando muere. Parte con el concepto de sucesión por causa de muerte, la apertura de la sucesión, la delación de las asignaciones y las reglas sobre capacidad e indignidad para suceder. Distingue la sucesión testada, la intestada y la mixta.
+Este módulo se centra en la protección de niños, niñas y adolescentes y en la respuesta del Derecho a la violencia en la familia. Parte con la Convención sobre los Derechos del Niño y con el principio del interés superior, y con el sistema de protección de la niñez en Chile: quién actúa, con qué medidas y cómo se coordinan los organismos.
 
-Luego se estudian los testamentos: sus clases y solemnidades, junto con las asignaciones condicionales, a plazo y modales. Una parte central trata de las asignaciones forzosas, es decir, lo que la ley protege aunque haya testamento: los alimentos forzosos, las legítimas y la cuarta de mejoras, junto con la cuarta de libre disposición, que es la parte de la que el testador dispone libremente, además del derecho de representación y de acrecimiento.
+Estudia luego la adopción, la sustracción internacional de menores y las reglas sobre el cuidado y la participación de los niños en los procesos. Dedica un tramo importante a la violencia intrafamiliar: qué es, qué medidas de protección existen, cómo se tramitan las denuncias y cómo se relaciona con los delitos de violencia en el ámbito familiar.
 
-La parte final aborda la vida posterior a la muerte: la aceptación o repudiación de la herencia, la acción de petición de herencia, los albaceas, la partición de bienes y la comunidad hereditaria, y cierra con la posesión efectiva y el pago de las deudas. La donación entre vivos se estudia en el módulo de contratos civiles. Le sirve a quien hereda, a quien quiere ordenar su patrimonio y a quien quiere comprender estos momentos delicados de una familia. Los ejemplos son FICTICIOS.
+El módulo incluye clases prácticas sobre audiencias de medidas de protección, revisión de medidas cautelares y audiencias de violencia intrafamiliar. Es un tema delicado: se aborda con ejemplos FICTICIOS, sin datos personales, y con foco en la protección y en el respeto a la dignidad de las personas.
 
 ![Recorrido de las clases del módulo 25](../../assets/modulos/modulo-25-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Requiere Personas y bienes, Obligaciones, Derechos reales y Derecho de familia. Sin saber qué es un patrimonio, cómo se transmiten los derechos reales y quién es pariente de quién, la sucesión resulta incomprensible.
+Parte de Derecho de familia, de donde toma la filiación, el cuidado personal y la competencia de los tribunales de familia. Sin esas bases, las medidas de protección resultan inexplicables.
 
-Es la culminación del Derecho civil sustantivo: reúne casi todo lo anterior en una sola institución. Habilita la planificación patrimonial en la práctica profesional, los procedimientos de partición y los trámites notariales y registrales vinculados a herencias. Por eso se ubica al final de las materias civiles sustantivas.
+Se vincula con Derechos fundamentales (dignidad, integridad), con Derecho penal (delitos en el ámbito familiar) y con Derecho internacional de los derechos humanos, por la Convención. Habilita las rutas de práctica sobre familia, niñez y violencia, y por eso se ubica inmediatamente después de Derecho de familia.
 
 ## 🧰 Antes de empezar
 
-No necesitas haber vivido una herencia. Sí ayuda tener claro quién es pariente de quién y qué es un patrimonio. Es útil dibujar un árbol genealógico FICTICIO para cada ejercicio.
+Es un módulo que puede resultar emocionalmente difícil. Estudia con calma, haz pausas y no dudes en buscar apoyo si un tema te toca de cerca. Todos los ejemplos son FICTICIOS y no describen casos reales.
 
-Cuida el tono: se trata de un tema sensible que involucra duelo y conflictos familiares. Los ejemplos serán inventados y neutros. Las reglas exactas (porcentajes de legítimas, plazos de aceptación, requisitos de testamentos) se verifican en la fuente oficial al desarrollar cada clase, no se afirman de memoria.
+Ten claro que el módulo explica el sistema de protección, no sustituye la intervención de profesionales. Si alguien está en riesgo real, debe acudir a las instituciones competentes. Los plazos, órganos y procedimientos exactos se verifican en la fuente oficial al desarrollar cada clase.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-25-01"></a>
-- **25-01 · [Concepto de sucesión por causa de muerte 📄](../clases/25/25-01.md)** — Explica cómo los bienes de una persona pasan a otras al morir. Sirve para ubicar la materia dentro del derecho civil.  
-  <sub>[← 24-19](modulo-24.md#clase-24-19) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-02 →](#clase-25-02)</sub>
+- **25-01 · [Convención sobre los Derechos del Niño 📄](../clases/25/25-01.md)** — Presenta este tratado y sus principios centrales. Sirve para entender la base de las normas nacionales sobre infancia.  
+  <sub>[← 24-31](modulo-24.md#clase-24-31) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-02 →](#clase-25-02)</sub>
 <a id="clase-25-02"></a>
-- **25-02 · [Apertura de la sucesión y delación de la herencia 📄](../clases/25/25-02.md)** — Explica cuándo se abre la sucesión y cuándo se ofrece la herencia a los herederos.  
+- **25-02 · [Interés superior del niño y derecho a ser oído 📄](../clases/25/25-02.md)** — Explica cómo este principio debe orientar toda decisión que afecte a un niño y cómo se escucha su opinión según su edad y madurez, con ejemplos FICTICIOS.  
   <sub>[← 25-01](#clase-25-01) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-03 →](#clase-25-03)</sub>
 <a id="clase-25-03"></a>
-- **25-03 · [Capacidad e indignidad para suceder 📄](../clases/25/25-03.md)** — Explica quiénes pueden heredar y quiénes pierden ese derecho por su conducta.  
+- **25-03 · [Sistema de protección de la niñez en Chile 📄](../clases/25/25-03.md)** — Describe qué instituciones forman el sistema de protección de la niñez y cómo se coordinan; las funciones de cada una se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 25-02](#clase-25-02) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-04 →](#clase-25-04)</sub>
 <a id="clase-25-04"></a>
-- **25-04 · [Sucesión testada: el testamento y sus clases 📄](../clases/25/25-04.md)** — Presenta el acto por el cual una persona dispone de sus bienes para después de su muerte y sus tipos. Sirve para entender sus límites.  
+- **25-04 · [Medidas de protección judiciales 📄](../clases/25/25-04.md)** — Presenta las medidas que un tribunal puede adoptar para proteger a un niño y cómo se revisan.  
   <sub>[← 25-03](#clase-25-03) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-05 →](#clase-25-05)</sub>
 <a id="clase-25-05"></a>
-- **25-05 · [Solemnidades de los testamentos 📄](../clases/25/25-05.md)** — Explica qué formas se exigen para que un testamento valga y qué sucede si faltan.  
+- **25-05 · [Adopción 📄](../clases/25/25-05.md)** — Explica cuándo un niño puede adoptarse y cómo es el procedimiento general. Sirve para ver los pasos y los roles.  
   <sub>[← 25-04](#clase-25-04) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-06 →](#clase-25-06)</sub>
 <a id="clase-25-06"></a>
-- **25-06 · [Asignaciones testamentarias: herencias y legados 📄](../clases/25/25-06.md)** — Distingue la herencia (cuota del patrimonio) del legado (cosa determinada) y explica quiénes responden por las deudas de cada una, con ejemplos FICTICIOS.  
+- **25-06 · [Relación directa y regular con los hijos 📄](../clases/25/25-06.md)** — Explica cómo se mantiene el vínculo entre un niño y el padre o madre con quien no vive. Se ven acuerdos y resoluciones.  
   <sub>[← 25-05](#clase-25-05) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-07 →](#clase-25-07)</sub>
 <a id="clase-25-07"></a>
-- **25-07 · [Asignaciones condicionales y modales 📄](../clases/25/25-07.md)** — Explica cómo se pueden sujetar las asignaciones a hechos futuros o cargas. Se compara con las modalidades del acto jurídico.  
+- **25-07 · [Sustracción internacional de menores 📄](../clases/25/25-07.md)** — Presenta el traslado ilícito de niños entre países y los mecanismos para restituirlos.  
   <sub>[← 25-06](#clase-25-06) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-08 →](#clase-25-08)</sub>
 <a id="clase-25-08"></a>
-- **25-08 · [Sucesión intestada y órdenes de sucesión 📄](../clases/25/25-08.md)** — Presenta cómo se reparte la herencia cuando no hay testamento válido y quiénes la reciben primero.  
+- **25-08 · [Responsabilidad penal adolescente 📄](../clases/25/25-08.md)** — Explica cómo responden penalmente las personas menores de edad y qué sanciones y garantías existen.  
   <sub>[← 25-07](#clase-25-07) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-09 →](#clase-25-09)</sub>
 <a id="clase-25-09"></a>
-- **25-09 · [Legítimas, mejoras y cuarta de libre disposición 📄](../clases/25/25-09.md)** — Explica la parte de la herencia que la ley protege (alimentos forzosos, legítimas y cuarta de mejoras) y la que el testador puede asignar libremente (cuarta de libre disposición), con cálculos FICTICIOS.  
+- **25-09 · [Violencia intrafamiliar: concepto y sujetos 📄](../clases/25/25-09.md)** — Presenta qué se entiende por violencia intrafamiliar y quiénes pueden ser sujetos. Sirve para entender sus tipos.  
   <sub>[← 25-08](#clase-25-08) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-10 →](#clase-25-10)</sub>
 <a id="clase-25-10"></a>
-- **25-10 · [Desheredamiento y acción de reforma del testamento 📄](../clases/25/25-10.md)** — Explica cuándo se puede excluir a un heredero y cómo reclamar si se vulneran los derechos de los herederos.  
+- **25-10 · [Procedimiento y medidas cautelares en violencia intrafamiliar 📄](../clases/25/25-10.md)** — Explica cómo se tramitan las denuncias y qué medidas protegen a la víctima.  
   <sub>[← 25-09](#clase-25-09) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-11 →](#clase-25-11)</sub>
 <a id="clase-25-11"></a>
-- **25-11 · [Derecho de representación y de acrecimiento 📄](../clases/25/25-11.md)** — Presenta cómo los descendientes ocupan el lugar de quien no puede heredar, por ejemplo porque murió antes, y qué es el acrecimiento entre coasignatarios; se usan esquemas FICTICIOS y se verifican las reglas en la fuente oficial al desarrollar la clase.  
+- **25-11 · [Delitos de violencia en el ámbito familiar 📄](../clases/25/25-11.md)** — Presenta las conductas que pueden constituir delito en el hogar y sus sanciones. Se estudian sin referir casos reales.  
   <sub>[← 25-10](#clase-25-10) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-12 →](#clase-25-12)</sub>
 <a id="clase-25-12"></a>
-- **25-12 · [Aceptación y repudiación de la herencia 📄](../clases/25/25-12.md)** — Explica cómo se acepta o se rechaza una herencia y qué efectos produce cada decisión.  
+- **25-12 · [Mediación familiar y derivación a redes de apoyo 📄](../clases/25/25-12.md)** — Explica en qué casos la mediación familiar no corresponde, por ejemplo cuando hay violencia, y cómo se deriva a servicios de apoyo. Se distingue de la mediación estudiada en el módulo de mecanismos alternativos.  
   <sub>[← 25-11](#clase-25-11) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-13 →](#clase-25-13)</sub>
 <a id="clase-25-13"></a>
-- **25-13 · [Acción de petición de herencia y albaceas 📄](../clases/25/25-13.md)** — Presenta cómo el heredero reclama la herencia y el rol de quien ejecuta el testamento. Sirve para entender estas acciones.  
+- **25-13 · [Audiencia de medidas de protección y revisión de medidas cautelares en familia 📄](../clases/25/25-13.md)** — Enseña cómo se prepara la audiencia en que se decide proteger a un niño y cómo se revisa después la medida, con un caso FICTICIO.  
   <sub>[← 25-12](#clase-25-12) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-14 →](#clase-25-14)</sub>
 <a id="clase-25-14"></a>
-- **25-14 · [Beneficio de inventario 📄](../clases/25/25-14.md)** — Explica cómo limitar la responsabilidad por las deudas del causante. Se compara con aceptar sin esa protección.  
+- **25-14 · [Audiencias en los procedimientos de adopción 📄](../clases/25/25-14.md)** — Explica el rol de cada participante en las audiencias de adopción y qué se examina en ellas, con un caso FICTICIO.  
   <sub>[← 25-13](#clase-25-13) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-15 →](#clase-25-15)</sub>
 <a id="clase-25-15"></a>
-- **25-15 · [Partición de bienes y comunidad hereditaria 📄](../clases/25/25-15.md)** — Explica cómo se divide la herencia entre los herederos y qué reglas se aplican.  
+- **25-15 · [Audiencias de violencia intrafamiliar: cautelares y juicio 📄](../clases/25/25-15.md)** — Enseña qué se decide en la audiencia en que se piden medidas cautelares y en la de juicio por violencia intrafamiliar, con un caso FICTICIO.  
   <sub>[← 25-14](#clase-25-14) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-16 →](#clase-25-16)</sub>
 <a id="clase-25-16"></a>
-- **25-16 · [Posesión efectiva y pago de las deudas hereditarias 📄](../clases/25/25-16.md)** — Presenta el trámite para reconocer a los herederos y cómo se pagan las deudas.  
+- **25-16 · [Entrevista reservada y escucha de niños, niñas y adolescentes en el proceso 📄](../clases/25/25-16.md)** — Explica cómo se escucha a un niño con respeto y reserva y cuáles son los riesgos de hacerlo mal.  
   <sub>[← 25-15](#clase-25-15) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [25-17 →](#clase-25-17)</sub>
 <a id="clase-25-17"></a>
 - **25-17 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/25/25-17.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
@@ -112,52 +112,51 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 
 ## 💡 Conceptos clave
 
-### Apertura y delación
+### Interés superior del niño
 
-La sucesión se abre con la muerte; la delación es el ofrecimiento de la herencia a quienes la ley o el testamento llaman. Es como la llegada de un paquete: puede aceptarse o rechazarse.
+Es el criterio que guía las decisiones sobre niños: se busca su bienestar y el ejercicio de sus derechos, tomando en cuenta su opinión según su edad y madurez.
 
-### Sucesión testada e intestada
+### Sistema de protección
 
-En la testada se sigue la voluntad del testador, dentro de ciertos límites. En la intestada, se aplican las reglas legales de parentesco.
+Es el conjunto de órganos, programas y medidas que actúan para prevenir y reparar la vulneración de derechos de la niñez. Funciona como una red con varias puertas de entrada.
 
-### Asignaciones forzosas
+### Medidas de protección
 
-Son porciones que la ley protege aunque haya testamento, como las legítimas. Limitan la libertad de testar para proteger a ciertos familiares.
+Son decisiones judiciales o administrativas destinadas a resguardar a un niño o a una persona en riesgo. Pueden ser provisorias y deben revisarse periódicamente.
 
-### Partición y comunidad hereditaria
+### Violencia intrafamiliar
 
-Mientras no se reparte la herencia, los herederos son comuneros de los bienes. La partición pone fin a esa comunidad y asigna bienes concretos a cada uno.
+Son los maltratos físicos o psicológicos entre personas ligadas por parentesco o convivencia. Genera medidas de protección y, en ciertos casos, responsabilidad penal.
 
-### Aceptación y repudiación
+### Adopción
 
-El heredero decide si acepta o no la herencia, con consecuencias sobre las deudas del causante. Es una decisión delicada que debe tomarse con información.
+Es una forma de crear un vínculo de filiación con intervención de la autoridad, bajo reglas estrictas centradas en el interés del niño.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que el testamento permite repartir todo libremente | Existen asignaciones forzosas que limitan esa libertad. |
-| Pensar que heredar siempre es beneficioso | La herencia incluye deudas; la aceptación tiene efectos que deben analizarse. |
-| Confundir albacea con heredero | El albacea ejecuta la voluntad del testador; no necesariamente hereda. |
-| Pensar que la partición es automática | Debe hacerse con ciertas formas y puede ser judicial o extrajudicial. |
-| Ignorar los trámites registrales | Los inmuebles heredados requieren inscripciones; se verifican los pasos en fuente oficial. |
-| Afirmar porcentajes sin verificar | Se confirman en la fuente oficial vigente. |
+| Pensar que la violencia intrafamiliar es un asunto privado | Es un problema que el Estado debe prevenir y sancionar. |
+| Confundir medida de protección con castigo | Su finalidad es proteger, no sancionar. |
+| Creer que escuchar al niño es opcional | Se debe considerar su opinión según su edad y madurez. |
+| Mezclar vías civil y penal sin distinguir | Pueden coexistir con objetivos y reglas distintos. |
+| Asumir que una medida cautelar es definitiva | Se revisa y puede modificarse. |
+| Usar ejemplos reales | El módulo trabaja solo con casos FICTICIOS. |
 
 ## ✅ Al terminar podrás
 
-- Explicarás la apertura y delación de la sucesión.
-- Distinguirás sucesión testada, intestada y mixta.
-- Reconocerás las solemnidades de un testamento y sus riesgos.
-- Identificarás las asignaciones forzosas y su efecto sobre la libertad de testar.
-- Explicarás la aceptación y repudiación de la herencia y su alcance.
-- Seguirás el proceso de partición de una herencia ficticia.
-- Entenderás acciones como la petición de herencia y el rol del albacea.
+- Explicarás el principio del interés superior del niño y la Convención.
+- Describirás el sistema de protección de la niñez y sus principales actores.
+- Distinguirás los tipos de medidas de protección.
+- Explicarás los requisitos y efectos de la adopción.
+- Reconocerás la violencia intrafamiliar y las vías de protección y sanción.
+- Comprenderás cómo se desarrollan las audiencias de protección y de violencia intrafamiliar.
 
 ## 📚 Cómo estudiar el módulo
 
-Dibuja un árbol familiar FICTICIO y úsalo en todos los ejercicios: un causante inventado con cónyuge, dos hijos y un hermano. Aplica primero la sucesión intestada, luego agrega un testamento y comprueba qué límites impone la ley.
+Haz un mapa de la red de protección con los actores principales y a quién acudir en cada situación. Luego desarrolla un caso FICTICIO: un niño inventado en situación de riesgo. Sigue qué pasos se activan, qué medidas se piden y cómo se revisan.
 
-Practica con un esquema de partición: bienes, deudas, herederos, cuotas, adjudicaciones. Usa el laboratorio para repetirlo y la evaluación de cierre para comprobar que distingues clases de asignaciones y acciones. En cada caso, verifica las normas en la fuente oficial con fecha de consulta; el módulo enseña la lógica, no reemplaza el texto vigente.
+Para violencia intrafamiliar, compara las vías de protección (medidas en tribunal de familia) y de sanción (delito). En el laboratorio practicarás la preparación de audiencias, y en la evaluación de cierre comprobarás que distingues los conceptos. Si necesitas consultar normas, hazlo en fuente oficial con fecha de consulta.
 
 ## 🏛️ Fuentes del módulo
 
@@ -165,11 +164,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Civil y normas sobre sucesión con texto actualizado. |
-| [Servicio de Registro Civil e Identificación](https://www.registrocivil.cl) | Registro de defunciones y de testamentos en su caso. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales y procedimientos de partición. |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas del sector justicia; las reglas de sucesión se consultan en Ley Chile. |
-| [Servicio de Impuestos Internos](https://www.sii.cl) | Información oficial sobre impuestos asociados a herencias y donaciones. |
+| [Defensoría de los Derechos de la Niñez](https://www.defensorianinez.cl) | Función de la defensoría y derechos de la niñez. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Normas oficiales sobre protección de la niñez y violencia. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales de familia y audiencias. |
+| [Oficina del Alto Comisionado de la ONU para los Derechos Humanos](https://www.ohchr.org) | Convención sobre los Derechos del Niño y estándares internacionales. |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Servicios y programas de justicia relacionados con familia y niñez. |
 
 ## 🔗 Dónde encaja
 
@@ -177,10 +176,7 @@ Este módulo pertenece al [bloque C](../bloques/C/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 17 · Personas y bienes](modulo-17.md)
-- [Módulo 19 · Obligaciones](modulo-19.md)
-- [Módulo 22 · Derechos reales, posesión y propiedad](modulo-22.md)
-- [Módulo 23 · Derecho de familia](modulo-23.md)
+- [Módulo 24 · Derecho de familia](modulo-24.md)
 
 ## 📚 Clases
 
@@ -188,160 +184,102 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 25-01 | [Concepto de sucesión por causa de muerte](../clases/25/25-01.md) | contenido | borrador |
-| 25-02 | [Apertura de la sucesión y delación de la herencia](../clases/25/25-02.md) | contenido | borrador |
-| 25-03 | [Capacidad e indignidad para suceder](../clases/25/25-03.md) | contenido | borrador |
-| 25-04 | [Sucesión testada: el testamento y sus clases](../clases/25/25-04.md) | contenido | borrador |
-| 25-05 | [Solemnidades de los testamentos](../clases/25/25-05.md) | contenido | borrador |
-| 25-06 | [Asignaciones testamentarias: herencias y legados](../clases/25/25-06.md) | contenido | borrador |
-| 25-07 | [Asignaciones condicionales y modales](../clases/25/25-07.md) | contenido | borrador |
-| 25-08 | [Sucesión intestada y órdenes de sucesión](../clases/25/25-08.md) | contenido | borrador |
-| 25-09 | [Legítimas, mejoras y cuarta de libre disposición](../clases/25/25-09.md) | contenido | borrador |
-| 25-10 | [Desheredamiento y acción de reforma del testamento](../clases/25/25-10.md) | contenido | borrador |
-| 25-11 | [Derecho de representación y de acrecimiento](../clases/25/25-11.md) | contenido | borrador |
-| 25-12 | [Aceptación y repudiación de la herencia](../clases/25/25-12.md) | contenido | borrador |
-| 25-13 | [Acción de petición de herencia y albaceas](../clases/25/25-13.md) | contenido | borrador |
-| 25-14 | [Beneficio de inventario](../clases/25/25-14.md) | contenido | borrador |
-| 25-15 | [Partición de bienes y comunidad hereditaria](../clases/25/25-15.md) | contenido | borrador |
-| 25-16 | [Posesión efectiva y pago de las deudas hereditarias](../clases/25/25-16.md) | contenido | borrador |
+| 25-01 | [Convención sobre los Derechos del Niño](../clases/25/25-01.md) | contenido | borrador |
+| 25-02 | [Interés superior del niño y derecho a ser oído](../clases/25/25-02.md) | contenido | borrador |
+| 25-03 | [Sistema de protección de la niñez en Chile](../clases/25/25-03.md) | contenido | borrador |
+| 25-04 | [Medidas de protección judiciales](../clases/25/25-04.md) | contenido | borrador |
+| 25-05 | [Adopción](../clases/25/25-05.md) | contenido | borrador |
+| 25-06 | [Relación directa y regular con los hijos](../clases/25/25-06.md) | contenido | borrador |
+| 25-07 | [Sustracción internacional de menores](../clases/25/25-07.md) | contenido | borrador |
+| 25-08 | [Responsabilidad penal adolescente](../clases/25/25-08.md) | contenido | borrador |
+| 25-09 | [Violencia intrafamiliar: concepto y sujetos](../clases/25/25-09.md) | contenido | borrador |
+| 25-10 | [Procedimiento y medidas cautelares en violencia intrafamiliar](../clases/25/25-10.md) | contenido | borrador |
+| 25-11 | [Delitos de violencia en el ámbito familiar](../clases/25/25-11.md) | contenido | borrador |
+| 25-12 | [Mediación familiar y derivación a redes de apoyo](../clases/25/25-12.md) | contenido | borrador |
+| 25-13 | [Audiencia de medidas de protección y revisión de medidas cautelares en familia](../clases/25/25-13.md) | contenido | borrador |
+| 25-14 | [Audiencias en los procedimientos de adopción](../clases/25/25-14.md) | contenido | borrador |
+| 25-15 | [Audiencias de violencia intrafamiliar: cautelares y juicio](../clases/25/25-15.md) | contenido | borrador |
+| 25-16 | [Entrevista reservada y escucha de niños, niñas y adolescentes en el proceso](../clases/25/25-16.md) | contenido | borrador |
 | 25-17 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/25/25-17.md) | cierre | borrador |
 | 25-18 | [Evaluación aplicada](../clases/25/25-18.md) | cierre | borrador |
 | 25-19 | [Integración y control de vigencia](../clases/25/25-19.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
-130 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+72 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
 
-- **[abandono de bienes](../../docs/glosarios/letra-a.md):** Entregar bienes a los acreedores para liberarse.
-- **[abono de firmas](../../docs/glosarios/letra-a.md):** Declarar que una firma es auténtica por conocerla.
-- **[acción de petición de herencia](../../docs/glosarios/letra-a.md):** Demanda para que se reconozca a un heredero y se le entreguen los bienes.
-- **[acción de reforma del testamento](../../docs/glosarios/letra-a.md):** Demanda para corregir un testamento que perjudica la legítima.
-- **[aceptación de la herencia](../../docs/glosarios/letra-a.md):** Decisión de recibir la herencia.
-- **[aceptación expresa de herencia](../../docs/glosarios/letra-a.md):** Aceptar tomando derechamente la calidad de heredero.
-- **[aceptación tácita](../../docs/glosarios/letra-a.md):** Aceptar actuando, sin decirlo.
-- **[acervo](../../docs/glosarios/letra-a.md):** La masa de bienes que se toma en cuenta para repartir la herencia.
-- **[acervo imaginario](../../docs/glosarios/letra-a.md):** Cálculo que suma donaciones hechas en vida para proteger a los herederos forzosos.
-- **[acervo líquido](../../docs/glosarios/letra-a.md):** Lo que queda de la herencia después de los descuentos.
-- **[acrecimiento](../../docs/glosarios/letra-a.md):** Que la parte de uno que falta aumente la de los demás.
-- **[acto conservativo](../../docs/glosarios/letra-a.md):** Acto que cuida los bienes sin disponer de ellos.
-- **[acto jurídico unilateral](../../docs/glosarios/letra-a.md):** Es el que nace de la voluntad de una sola persona, como un testamento.
-- **[acto por causa de muerte](../../docs/glosarios/letra-a.md):** Es el que produce efectos recién cuando la persona fallece, como un testamento.
-- **[albacea](../../docs/glosarios/letra-a.md):** Persona encargada de cumplir lo que dice el testamento.
-- **[albacea fiduciario](../../docs/glosarios/letra-a.md):** Persona de confianza a quien se encarga en secreto un destino de bienes.
+- **[adolescente para la ley penal juvenil](../../docs/glosarios/letra-a.md):** Persona que puede responder penalmente bajo un régimen especial por su edad.
+- **[adopción](../../docs/glosarios/letra-a.md):** Proceso legal por el cual una persona pasa a ser hijo de quienes no son sus padres biológicos.
+- **[adopción internacional](../../docs/glosarios/letra-a.md):** Adopción en que los adoptantes viven en otro país.
+- **[adoptabilidad](../../docs/glosarios/letra-a.md):** Que un niño pueda ser adoptado por ciertas razones legales.
 - **[alucinación de la inteligencia artificial](../../docs/glosarios/letra-a.md):** Cuando un sistema de inteligencia artificial inventa algo y lo presenta como cierto.
-- **[apertura de la sucesión](../../docs/glosarios/letra-a.md):** Momento en que se abre el derecho a heredar.
-- **[asignación condicional](../../docs/glosarios/letra-a.md):** Herencia o legado sujeto a que ocurra un hecho futuro.
-- **[asignación forzosa](../../docs/glosarios/letra-a.md):** Parte que el testador está obligado a dejar a ciertas personas.
-- **[asignación modal](../../docs/glosarios/letra-a.md):** Herencia o legado que obliga a hacer algo con lo recibido.
-- **[asignación testamentaria](../../docs/glosarios/letra-a.md):** Lo que el testamento deja a alguien.
-- **[asignatario](../../docs/glosarios/letra-a.md):** Persona llamada a recibir algo en una sucesión.
-- **[asignatario o sucesor por causa de muerte](../../docs/glosarios/letra-a.md):** La persona a quien se deja algo al morir alguien.
-- **[asignatario universal](../../docs/glosarios/letra-a.md):** Quien hereda el total o una parte proporcional.
-- **[bajas generales de la herencia](../../docs/glosarios/letra-b.md):** Lo que se descuenta antes de repartir la herencia.
-- **[beneficio de inventario](../../docs/glosarios/letra-b.md):** Forma de heredar que limita la responsabilidad de las deudas al valor de lo recibido.
-- **[beneficio de separación](../../docs/glosarios/letra-b.md):** Es proteger a los acreedores de una herencia para que cobren antes que los acreedores del heredero.
-- **[bitácora de verificación](../../docs/glosarios/letra-b.md):** Registro de qué se comprobó, cuándo y con qué resultado.
-- **[capacidad para suceder](../../docs/glosarios/letra-c.md):** Aptitud para recibir por causa de muerte.
-- **[cargas testamentarias](../../docs/glosarios/letra-c.md):** Obligaciones que nacen del testamento.
-- **[causante](../../docs/glosarios/letra-c.md):** Persona fallecida cuyos bienes se heredan.
-- **[coasignatarios conjuntos](../../docs/glosarios/letra-c.md):** Personas llamadas juntas a una misma cosa o cuota.
-- **[comunero](../../docs/glosarios/letra-c.md):** Cada uno de los dueños de una cosa en común.
-- **[comunidad](../../docs/glosarios/letra-c.md):** Cuando varias personas son dueñas de una misma cosa a la vez.
-- **[comunidad hereditaria](../../docs/glosarios/letra-c.md):** Bienes de la herencia que pertenecen a todos los herederos mientras no se dividan.
-- **[comurientes](../../docs/glosarios/letra-c.md):** Son personas que mueren en el mismo accidente y no se sabe quién murió primero.
-- **[condonación](../../docs/glosarios/letra-c.md):** Perdonar una deuda.
-- **[conviviente civil](../../docs/glosarios/letra-c.md):** Persona que celebró un acuerdo de unión civil.
-- **[cónyuge](../../docs/glosarios/letra-c.md):** Cada una de las personas que están casadas entre sí.
-- **[cuarta de libre disposición](../../docs/glosarios/letra-c.md):** Porción de los bienes que el testador puede dejar a quien quiera.
-- **[cuarta de mejoras](../../docs/glosarios/letra-c.md):** Parte de la herencia para favorecer a ciertos herederos forzosos.
-- **[declaración de muerte presunta](../../docs/glosarios/letra-d.md):** Es la decisión del juez que da por muerta a una persona desaparecida que no da noticias por mucho tiempo.
-- **[delación de la herencia](../../docs/glosarios/letra-d.md):** Ofrecimiento legal de la herencia a quienes pueden recibirla.
-- **[delación de las asignaciones](../../docs/glosarios/letra-d.md):** Momento en que se ofrece la herencia o legado para aceptar o rechazar.
-- **[derecho de acrecimiento](../../docs/glosarios/letra-d.md):** Parte del que no hereda se suma a los demás.
-- **[derecho de representación](../../docs/glosarios/letra-d.md):** Los hijos ocupan el lugar de su padre fallecido para heredar.
-- **[derecho de transmisión](../../docs/glosarios/letra-d.md):** Pasar a los herederos el derecho de aceptar o rechazar que no se alcanzó a ejercer.
-- **[desheredamiento](../../docs/glosarios/letra-d.md):** Privar de la herencia a un hijo por una causa legal.
-- **[deuda hereditaria](../../docs/glosarios/letra-d.md):** Deuda que el difunto ya tenía.
-- **[deuda testamentaria](../../docs/glosarios/letra-d.md):** Obligación que nace del testamento, como entregar un legado.
-- **[disposición captatoria](../../docs/glosarios/letra-d.md):** Cláusula que busca que el beneficiado deje algo al testador a cambio.
-- **[donación](../../docs/glosarios/letra-d.md):** Es regalar un bien en vida sin recibir nada a cambio.
-- **[efecto declarativo de la partición](../../docs/glosarios/letra-e.md):** Se entiende que cada uno recibió su parte directamente del difunto.
-- **[exheredación o desheredamiento](../../docs/glosarios/letra-e.md):** Privar a un heredero forzoso de su parte por causas legales.
-- **[ficha de vigencia](../../docs/glosarios/letra-f.md):** Registro de qué norma y qué versión se revisó y cuándo.
-- **[fideicomiso](../../docs/glosarios/letra-f.md):** Es un bien que pasa a otra persona al ocurrir un hecho futuro e incierto.
-- **[Fisco](../../docs/glosarios/letra-f.md):** El Estado como dueño de bienes y sujeto de cuentas.
-- **[grado de parentesco](../../docs/glosarios/letra-g.md):** Medida de la cercanía familiar entre dos personas.
-- **[habilidad putativa del testigo](../../docs/glosarios/letra-h.md):** Testigo que parecía hábil pero no lo era.
-- **[hecho alegado](../../docs/glosarios/letra-h.md):** Dato que alguien afirma y aún no prueba.
-- **[hecho probado](../../docs/glosarios/letra-h.md):** Hecho que se da por acreditado.
-- **[heredero](../../docs/glosarios/letra-h.md):** Persona que recibe todo o parte de los bienes de un fallecido.
-- **[heredero beneficiario](../../docs/glosarios/letra-h.md):** El que aceptó con beneficio de inventario.
-- **[heredero de cuota](../../docs/glosarios/letra-h.md):** El llamado a una fracción de la herencia.
-- **[heredero del remanente](../../docs/glosarios/letra-h.md):** El que recibe lo que sobra.
-- **[heredero putativo](../../docs/glosarios/letra-h.md):** Quien parece heredero sin serlo.
-- **[herencia](../../docs/glosarios/letra-h.md):** Conjunto de bienes y deudas que deja una persona al morir.
-- **[herencia yacente](../../docs/glosarios/letra-h.md):** Herencia que aún no ha sido aceptada.
-- **[hermanos de doble conjunción](../../docs/glosarios/letra-h.md):** Los que comparten padre y madre.
-- **[hermanos de simple conjunción](../../docs/glosarios/letra-h.md):** Los que comparten solo el padre o solo la madre.
-- **[hijuela](../../docs/glosarios/letra-h.md):** Lote de bienes separado para un fin o un heredero.
-- **[hijuela de deudas](../../docs/glosarios/letra-h.md):** Bienes apartados para pagar las deudas.
-- **[impuesto a la herencia](../../docs/glosarios/letra-i.md):** Impuesto que se paga al recibir bienes de una persona fallecida.
-- **[imputación](../../docs/glosarios/letra-i.md):** Atribuir un daño a alguien con razones jurídicas.
-- **[incapacidad para suceder](../../docs/glosarios/letra-i.md):** Imposibilidad legal de heredar.
-- **[indignidad para suceder](../../docs/glosarios/letra-i.md):** Impedimento para heredar a quien cometió faltas graves contra el difunto.
-- **[injuria atroz](../../docs/glosarios/letra-i.md):** Ofensa especialmente grave que puede hacer perder los alimentos.
-- **[interposición de persona](../../docs/glosarios/letra-i.md):** Usar a otro para que el beneficio llegue a quien no puede recibirlo.
-- **[inventario solemne](../../docs/glosarios/letra-i.md):** Lista oficial de los bienes de la herencia.
-- **[legado](../../docs/glosarios/letra-l.md):** Un bien concreto que una persona deja en su testamento a alguien.
-- **[legado de especie](../../docs/glosarios/letra-l.md):** Dejar en testamento una cosa determinada.
-- **[legado de género](../../docs/glosarios/letra-l.md):** Dejar en testamento una cantidad o cosa indeterminada de cierta clase.
-- **[legatario](../../docs/glosarios/letra-l.md):** Persona a quien se deja un bien determinado en el testamento.
-- **[legítima](../../docs/glosarios/letra-l.md):** La parte de la herencia que la ley reserva a ciertos familiares.
-- **[legítima rigorosa y efectiva](../../docs/glosarios/letra-l.md):** Dos formas de calcular la parte reservada de la herencia.
-- **[legitimario](../../docs/glosarios/letra-l.md):** Heredero que la ley protege con una parte reservada.
-- **[lesión grave en la herencia](../../docs/glosarios/letra-l.md):** Perder más de la mitad de lo asignado por algo que no se conocía.
-- **[masa hereditaria](../../docs/glosarios/letra-m.md):** Conjunto de bienes del fallecido que se reparte.
-- **[masa partible](../../docs/glosarios/letra-m.md):** Los bienes en común que se van a dividir.
-- **[modo](../../docs/glosarios/letra-m.md):** Es una carga que se impone a quien recibe algo, como destinar una herencia a una obra.
-- **[muerte natural](../../docs/glosarios/letra-m.md):** Es el fallecimiento comprobado de una persona, con el que se acaba su existencia legal.
-- **[muerte presunta](../../docs/glosarios/letra-m.md):** Cuando alguien desaparece por mucho tiempo y un juez declara que se presume que murió.
-- **[obsolescencia de un contenido](../../docs/glosarios/letra-o.md):** Que un contenido quede desactualizado.
-- **[órdenes de sucesión](../../docs/glosarios/letra-o.md):** Orden de parientes llamados a heredar por ley.
-- **[pago de las deudas hereditarias](../../docs/glosarios/letra-p.md):** Quién y cómo se pagan las deudas del difunto.
-- **[parte de libre disposición](../../docs/glosarios/letra-p.md):** Porción de la herencia que se puede dejar a quien se quiera.
-- **[partición](../../docs/glosarios/letra-p.md):** Es dividir un bien común entre quienes son dueños.
-- **[partición de bienes](../../docs/glosarios/letra-p.md):** División de lo que pertenece a varios dueños.
-- **[partidor](../../docs/glosarios/letra-p.md):** Árbitro que divide los bienes de la herencia.
-- **[pasivo hereditario](../../docs/glosarios/letra-p.md):** Las deudas del difunto y demás cargas de la herencia.
-- **[patrimonio](../../docs/glosarios/letra-p.md):** Todo lo que una persona tiene: bienes, derechos y también sus deudas.
-- **[posesión efectiva](../../docs/glosarios/letra-p.md):** Trámite que reconoce legalmente a los herederos de alguien fallecido.
-- **[posesión efectiva de la herencia](../../docs/glosarios/letra-p.md):** Resolución que reconoce a los herederos como tales.
-- **[preterición](../../docs/glosarios/letra-p.md):** Olvidar en el testamento a un heredero forzoso.
+- **[autonomía progresiva](../../docs/glosarios/letra-a.md):** El niño ejerce más derechos por sí mismo a medida que madura.
+- **[autoridad parental](../../docs/glosarios/letra-a.md):** Conjunto de deberes y derechos de los padres sobre sus hijos.
+- **[avenimiento](../../docs/glosarios/letra-a.md):** Acuerdo al que llegan las partes para terminar un conflicto, que el tribunal aprueba.
+- **[cesión voluntaria en adopción](../../docs/glosarios/letra-c.md):** Cuando el padre o la madre declara que entrega al niño en adopción.
+- **[consejo técnico](../../docs/glosarios/letra-c.md):** Equipo de profesionales que asesora al juez de familia.
+- **[constancia](../../docs/glosarios/letra-c.md):** Registro escrito de lo dicho o hecho y sus razones.
+- **[Convenio de La Haya sobre sustracción de menores](../../docs/glosarios/letra-c.md):** Tratado para devolver rápido a los niños llevados ilegalmente a otro país.
+- **[cuidado alternativo](../../docs/glosarios/letra-c.md):** Que un niño viva en otro lugar cuando no puede estar con su familia.
+- **[cuidado personal](../../docs/glosarios/letra-c.md):** Quién vive con el niño y se ocupa de su día a día.
+- **[cuidado personal compartido](../../docs/glosarios/letra-c.md):** Cuando ambos padres cuidan a los hijos en forma alternada.
+- **[cuidado personal preadoptivo](../../docs/glosarios/letra-c.md):** Entrega provisoria del niño a quienes quieren adoptarlo.
+- **[cuidado personal unilateral](../../docs/glosarios/letra-c.md):** Cuando solo uno de los padres cuida a los hijos y el otro los visita.
+- **[dato ausente](../../docs/glosarios/letra-d.md):** Hecho que no se conoce y que importa.
+- **[deber de denuncia](../../docs/glosarios/letra-d.md):** Obligación de comunicar ciertos hechos a la autoridad.
+- **[decreto promulgatorio de tratado](../../docs/glosarios/letra-d.md):** Acto que manda cumplir y publicar un tratado en Chile.
+- **[derecho a ser oído](../../docs/glosarios/letra-d.md):** Derecho del niño a dar su opinión en lo que le afecta.
+- **[derecho de custodia o tuición](../../docs/glosarios/letra-d.md):** Cuidar al niño y decidir dónde vive.
+- **[derivación](../../docs/glosarios/letra-d.md):** Enviar un caso, con razones, a otra institución.
+- **[entrevista reservada](../../docs/glosarios/letra-e.md):** Escuchar a alguien sin que estén las partes.
+- **[error crítico](../../docs/glosarios/letra-e.md):** Falla que pone en riesgo a una persona o inventa derecho.
+- **[Estado Parte](../../docs/glosarios/letra-e.md):** Estado que quedó obligado por un tratado.
+- **[familia de acogida](../../docs/glosarios/letra-f.md):** Familia que cuida temporalmente a un niño ajeno.
+- **[fundamentación de la decisión](../../docs/glosarios/letra-f.md):** Dar razones expresas de lo decidido.
+- **[gestión no contenciosa](../../docs/glosarios/letra-g.md):** Trámite ante juez sin contienda entre partes.
+- **[habitualidad en el maltrato](../../docs/glosarios/letra-h.md):** Repetición de hechos de violencia que la vuelve delito.
+- **[hecho a probar](../../docs/glosarios/letra-h.md):** Afirmación discutida e importante que hay que demostrar.
+- **[idoneidad para adoptar](../../docs/glosarios/letra-i.md):** Evaluación de que quienes quieren adoptar están en condiciones.
+- **[inimputabilidad por edad](../../docs/glosarios/letra-i.md):** Menores de cierta edad no pueden ser penalmente responsables.
+- **[interés superior del niño](../../docs/glosarios/letra-i.md):** Principio de que lo mejor para el niño debe guiar toda decisión.
+- **[internación provisoria](../../docs/glosarios/letra-i.md):** Encierro cautelar de un adolescente mientras dura el proceso.
+- **[juicio propio del niño](../../docs/glosarios/letra-j.md):** Capacidad de formarse una opinión sobre lo que le afecta.
+- **[mediación familiar](../../docs/glosarios/letra-m.md):** Proceso en que un tercero ayuda a la familia a llegar a acuerdos.
+- **[mediación frustrada](../../docs/glosarios/letra-m.md):** La mediación que termina sin acuerdo.
+- **[mediación penal juvenil](../../docs/glosarios/letra-m.md):** Acercamiento entre adolescente y víctima con un tercero.
+- **[mediación previa familiar](../../docs/glosarios/letra-m.md):** Intento obligatorio de acuerdo antes de ir a juicio en ciertas causas de familia.
+- **[mediación prohibida](../../docs/glosarios/letra-m.md):** Asuntos que la ley no permite mediar.
+- **[medida cautelar de protección a la víctima](../../docs/glosarios/letra-m.md):** Orden del tribunal para proteger a quien denuncia violencia.
+- **[medida de protección](../../docs/glosarios/letra-m.md):** Decisión del juez para resguardar a un niño en riesgo.
+- **[medidas apropiadas](../../docs/glosarios/letra-m.md):** Lo que el Estado debe hacer para que un derecho se cumpla de verdad.
+- **[memorando](../../docs/glosarios/letra-m.md):** Informe breve para decidir.
+- **[monitoreo telemático](../../docs/glosarios/letra-m.md):** Control electrónico de que se respete una prohibición de acercarse.
+- **[niño, niña y adolescente](../../docs/glosarios/letra-n.md):** Persona que aún no es adulta.
+- **[niño según la Convención](../../docs/glosarios/letra-n.md):** Toda persona menor de edad.
+- **[objeto del juicio](../../docs/glosarios/letra-o.md):** Lo que el juez debe resolver.
+- **[obstaculización del régimen de visitas](../../docs/glosarios/letra-o.md):** Impedir sin razón el contacto fijado.
+- **[Oficina Local de la Niñez](../../docs/glosarios/letra-o.md):** Oficina comunal que atiende la protección de niños.
+- **[protección administrativa de la niñez](../../docs/glosarios/letra-p.md):** Protección que aplican órganos de la Administración sin juicio.
+- **[protección judicial de la niñez](../../docs/glosarios/letra-p.md):** Protección que decreta un tribunal de familia.
 - **[publicación](../../docs/glosarios/letra-p.md):** El acto de dar a conocer una norma en el Diario Oficial.
-- **[purga de la hipoteca](../../docs/glosarios/letra-p.md):** La subasta judicial libera la propiedad de la hipoteca para el comprador.
-- **[reconciliación](../../docs/glosarios/letra-r.md):** Volver a tratarse bien tras un conflicto.
-- **[Registro Nacional de Posesiones Efectivas](../../docs/glosarios/letra-r.md):** Registro público de las posesiones efectivas.
-- **[representado](../../docs/glosarios/letra-r.md):** Aquel por quien otro actúa, y en quien recaen los efectos.
-- **[repudiación](../../docs/glosarios/letra-r.md):** Rechazar algo que otro hizo en favor de uno, como un reconocimiento o una herencia.
-- **[repudiación de la herencia](../../docs/glosarios/letra-r.md):** Decisión de no recibir la herencia.
+- **[reconocimiento de paternidad](../../docs/glosarios/letra-r.md):** Declarar voluntariamente que se es madre o padre de un hijo.
+- **[red de apoyo](../../docs/glosarios/letra-r.md):** Personas e instituciones que sostienen a alguien.
+- **[relación directa y regular](../../docs/glosarios/letra-r.md):** El derecho del niño a mantener contacto frecuente con el progenitor con quien no vive.
 - **[requerimiento](../../docs/glosarios/letra-r.md):** Petición que pone en marcha un procedimiento o exige una actuación.
-- **[sobrescrito o cubierta del testamento cerrado](../../docs/glosarios/letra-s.md):** Sobre que guarda el testamento cerrado.
-- **[solemnidades del testamento](../../docs/glosarios/letra-s.md):** Formalidades que el testamento debe cumplir para ser válido.
-- **[sucesión intestada](../../docs/glosarios/letra-s.md):** Herencia que se reparte por ley porque no hay testamento.
-- **[sucesión por cabezas](../../docs/glosarios/letra-s.md):** Cada heredero por derecho propio cuenta como uno.
-- **[sucesión por causa de muerte](../../docs/glosarios/letra-s.md):** Traspaso de los bienes de una persona cuando fallece.
-- **[sucesión por estirpes](../../docs/glosarios/letra-s.md):** La rama que reemplaza a alguien se reparte su parte.
-- **[sustitución vulgar](../../docs/glosarios/letra-s.md):** Nombrar un reemplazante por si el primero falta.
-- **[tenencia de bienes del albacea](../../docs/glosarios/letra-t.md):** Poder del albacea para tener bienes de la sucesión.
-- **[testador](../../docs/glosarios/letra-t.md):** Persona que hace un testamento.
-- **[testamento](../../docs/glosarios/letra-t.md):** Documento donde una persona decide qué pasa con sus bienes después de su muerte.
-- **[testamento abierto](../../docs/glosarios/letra-t.md):** Testamento cuyo contenido conocen los testigos.
-- **[testamento cerrado](../../docs/glosarios/letra-t.md):** Testamento escrito y sellado que no se lee al otorgarlo.
-- **[testamento menos solemne o privilegiado](../../docs/glosarios/letra-t.md):** Testamento con menos requisitos, para casos especiales.
-- **[testamento solemne](../../docs/glosarios/letra-t.md):** Testamento hecho con las formalidades que exige la ley.
-- **[testigo instrumental](../../docs/glosarios/letra-t.md):** Testigo que presencia el acto como requisito de validez.
-- **[universalidad](../../docs/glosarios/letra-u.md):** Conjunto de bienes y deudas tratado como una sola cosa.
-- **[universalidad jurídica](../../docs/glosarios/letra-u.md):** Es un conjunto de bienes y deudas que la ley trata como una sola unidad, como una herencia.
+- **[retractación](../../docs/glosarios/letra-r.md):** Retirar o desdecirse de lo propuesto o declarado.
+- **[revisión del contrato](../../docs/glosarios/letra-r.md):** Que un juez modifique lo pactado.
+- **[riesgo inminente](../../docs/glosarios/letra-r.md):** Peligro próximo de sufrir violencia.
+- **[Servicio de Protección Especializada](../../docs/glosarios/letra-s.md):** Servicio público para los casos más graves de protección de niños.
+- **[sistema de garantías de derechos de la niñez](../../docs/glosarios/letra-s.md):** Red de instituciones que protegen los derechos de los niños.
+- **[subsidiariedad de la adopción](../../docs/glosarios/letra-s.md):** Solo se adopta si no es posible la familia de origen.
+- **[susceptibilidad de adopción](../../docs/glosarios/letra-s.md):** Declaración judicial de que un niño puede ser adoptado.
+- **[suspensión condicional de la dictación de sentencia](../../docs/glosarios/letra-s.md):** Se posterga el fallo si el denunciado cumple condiciones.
+- **[sustitución de sanción](../../docs/glosarios/letra-s.md):** Cambiar una sanción por otra menos gravosa.
+- **[traslado o retención ilícita de niños](../../docs/glosarios/letra-t.md):** Llevarse o no devolver a un niño violando derechos de cuidado.
+- **[tribunal de familia](../../docs/glosarios/letra-t.md):** Tribunal que ve los conflictos familiares.
+- **[violencia intrafamiliar](../../docs/glosarios/letra-v.md):** Es la violencia, física o psicológica, que ocurre entre personas de una misma familia o que conviven.
+- **[violencia psíquica](../../docs/glosarios/letra-v.md):** Daño con humillaciones, amenazas o control.
+- **[vulneración de derechos](../../docs/glosarios/letra-v.md):** Situación en que se daña o se pone en riesgo a un niño.
 
 ## 🧪 Práctica y cierre
 
@@ -352,7 +290,9 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 ## 🧭 Rutas que incluyen este módulo
 
 - [Familia](../../rutas/familia.md)
-- [Notarial y registral](../../rutas/notarial.md)
+- [Género y no discriminación](../../rutas/genero-no-discriminacion.md)
+- [Defensor de la niñez](../../rutas/defensor-ninez.md)
+- [Abogado de víctimas y querellante](../../rutas/abogado-de-victimas.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

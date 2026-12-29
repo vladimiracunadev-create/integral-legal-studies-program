@@ -34,8 +34,8 @@
   "confundir": "Con la coerción, que es la posibilidad de imponerla por la fuerza legítima.",
   "modulos": [
    1,
-   3,
-   12
+   4,
+   13
   ]
  },
  {
@@ -52,7 +52,7 @@
   "tecnica": "Conjunto de normas organizado mediante relaciones de jerarquía, competencia y tiempo, que fija cómo se crean, modifican y aplican.",
   "modulos": [
    1,
-   7
+   8
   ]
  },
  {
@@ -62,8 +62,8 @@
   "confundir": "Con la validez, que se mide con criterios del propio ordenamiento.",
   "modulos": [
    1,
-   3,
-   9
+   4,
+   10
   ]
  },
  {
@@ -106,8 +106,8 @@
   "confundir": "Con la autonomía de la voluntad, referida a la libertad para contratar.",
   "modulos": [
    1,
-   9,
-   16
+   10,
+   17
   ]
  },
  {
@@ -134,11 +134,11 @@
   "confundir": "Con el derecho subjetivo, que se ejerce en interés propio.",
   "modulos": [
    1,
-   3,
    4,
-   12,
+   5,
    13,
-   14
+   14,
+   15
   ]
  },
  {
@@ -147,7 +147,7 @@
   "tecnica": "Concepto jurídico que designa el interés de la colectividad y que sirve para justificar y limitar el ejercicio de potestades.",
   "modulos": [
    1,
-   15
+   16
   ]
  },
  {
@@ -157,7 +157,7 @@
   "confundir": "Con una institución en sentido de organismo o entidad.",
   "modulos": [
    1,
-   6
+   7
   ]
  },
  {
@@ -166,7 +166,7 @@
   "tecnica": "Norma que se dirige a una clase de sujetos o de casos, sin individualizarlos, y se aplica cada vez que concurre su supuesto.",
   "modulos": [
    1,
-   8
+   9
   ]
  },
  {
@@ -184,7 +184,7 @@
   "tecnica": "Ley que disciplina una materia o actividad determinada y se aplica con preferencia al régimen común en lo que regula.",
   "modulos": [
    1,
-   7
+   8
   ]
  },
  {
@@ -245,12 +245,12 @@
   "confundir": "Con la promulgación, que es el acto que declara la existencia de la ley y ordena cumplirla.",
   "modulos": [
    1,
-   5,
    6,
    7,
    8,
-   11,
-   12
+   9,
+   12,
+   13
   ]
  },
  {
@@ -270,7 +270,7 @@
   "modulos": [
    1,
    2,
-   4
+   5
   ]
  },
  {
@@ -279,7 +279,7 @@
   "tecnica": "Fuerza obligatoria que el ordenamiento atribuye a una norma o decisión, de modo que el aplicador no puede apartarse sin fundamento jurídico.",
   "confundir": "Con la autoridad persuasiva.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -306,9 +306,9 @@
   "confundir": "Con el reglamento, que obliga también a terceros.",
   "modulos": [
    1,
-   12,
    13,
-   14
+   14,
+   15
   ]
  },
  {
@@ -327,9 +327,9 @@
   "confundir": "Con la inaplicabilidad, limitada a una gestión concreta.",
   "modulos": [
    1,
-   4,
-   11,
-   14
+   5,
+   12,
+   15
   ]
  },
  {
@@ -338,7 +338,7 @@
   "tecnica": "Asunto en tramitación ante un tribunal en el cual el precepto impugnado puede aplicarse y resultar decisivo.",
   "modulos": [
    1,
-   11
+   12
   ]
  },
  {
@@ -347,7 +347,7 @@
   "tecnica": "Enunciado o parte de un texto con rango de ley que puede identificarse e impugnarse o aplicarse de manera separada.",
   "modulos": [
    1,
-   11
+   12
   ]
  },
  {
@@ -357,8 +357,8 @@
   "confundir": "Con declarar inconstitucional la norma.",
   "modulos": [
    1,
-   9,
-   10
+   10,
+   11
   ]
  },
  {
@@ -421,9 +421,9 @@
   "confundir": "Con la excepción procesal, que es una defensa del demandado.",
   "modulos": [
    1,
-   4,
-   6,
-   16
+   5,
+   7,
+   17
   ]
  },
  {
@@ -442,9 +442,9 @@
   "confundir": "Con la eficacia, que es su cumplimiento real.",
   "modulos": [
    1,
-   3,
    4,
-   9
+   5,
+   10
   ]
  },
  {
@@ -454,8 +454,8 @@
   "confundir": "Con la validez.",
   "modulos": [
    1,
-   3,
-   13
+   4,
+   14
   ]
  },
  {
@@ -464,11 +464,11 @@
   "tecnica": "Situación en que el propio ordenamiento posterga el momento desde el cual una norma obliga respecto de su publicación.",
   "modulos": [
    1,
-   7,
    8,
-   12,
-   14,
-   16
+   9,
+   13,
+   15,
+   17
   ]
  },
  {
@@ -477,7 +477,7 @@
   "tecnica": "Pérdida de vigencia de una parte de un cuerpo normativo, que subsiste en lo restante.",
   "modulos": [
    1,
-   8
+   9
   ]
  },
  {
@@ -487,9 +487,9 @@
   "modulos": [
    1,
    2,
-   4,
-   6,
-   8
+   5,
+   7,
+   9
   ]
  },
  {
@@ -498,7 +498,7 @@
   "tecnica": "Finalidad y orientación de un texto legal, reconstruida desde su contexto e historia, que auxilia en la interpretación de pasajes oscuros.",
   "modulos": [
    1,
-   8
+   9
   ]
  },
  {
@@ -508,7 +508,7 @@
   "confundir": "Con la interpretación judicial.",
   "modulos": [
    1,
-   9
+   10
   ]
  },
  {
@@ -526,9 +526,9 @@
   "confundir": "Con el efecto inmediato, que rige hacia el futuro.",
   "modulos": [
    1,
-   5,
-   8,
-   11
+   6,
+   9,
+   12
   ]
  },
  {
@@ -537,8 +537,8 @@
   "tecnica": "Aplicación de una norma derogada a hechos o relaciones que nacieron durante su vigencia.",
   "modulos": [
    1,
-   8,
-   14
+   9,
+   15
   ]
  },
  {
@@ -558,9 +558,9 @@
   "modulos": [
    1,
    2,
-   8,
-   11,
-   12
+   9,
+   12,
+   13
   ]
  },
  {
@@ -594,7 +594,7 @@
   "tecnica": "Relación o estado jurídico iniciado bajo una norma anterior cuyos efectos se prolongan bajo la nueva, lo que plantea qué regla la rige.",
   "modulos": [
    1,
-   8
+   9
   ]
  },
  {
@@ -646,9 +646,9 @@
   "tecnica": "Acuerdo internacional celebrado por sujetos de derecho internacional y regido por este, que genera derechos y obligaciones.",
   "modulos": [
    1,
-   7,
-   10,
-   12
+   8,
+   11,
+   13
   ]
  },
  {
@@ -659,16 +659,16 @@
   "modulos": [
    1,
    2,
-   3,
    4,
    5,
-   7,
+   6,
    8,
    9,
    10,
-   13,
+   11,
    14,
-   15
+   15,
+   16
   ]
  },
  {
@@ -678,8 +678,8 @@
   "confundir": "Con el silencio deliberado, en que se optó por no regular.",
   "modulos": [
    1,
-   4,
-   6
+   5,
+   7
   ]
  },
  {
@@ -689,7 +689,7 @@
   "confundir": "Con la laguna axiológica.",
   "modulos": [
    1,
-   4
+   5
   ]
  },
  {
@@ -699,7 +699,7 @@
   "confundir": "Con la laguna normativa; su carácter de laguna es discutido.",
   "modulos": [
    1,
-   4
+   5
   ]
  },
  {
@@ -708,8 +708,8 @@
   "tecnica": "Criterios de carácter amplio que inspiran el ordenamiento y sirven para interpretarlo e integrar sus vacíos.",
   "modulos": [
    1,
-   4,
-   5
+   5,
+   6
   ]
  },
  {
@@ -718,8 +718,8 @@
   "tecnica": "Criterio de ajuste de la regla o de decisión según las circunstancias particulares, en los casos en que el ordenamiento lo admite.",
   "modulos": [
    1,
-   3,
-   4
+   4,
+   5
   ]
  },
  {
@@ -746,8 +746,8 @@
   "tecnica": "Principio según el cual el tribunal, requerido dentro de su competencia, debe decidir aun cuando falte ley que resuelva el asunto.",
   "modulos": [
    1,
-   4,
-   12
+   5,
+   13
   ]
  },
  {
@@ -756,7 +756,7 @@
   "tecnica": "Prestación, bien o conducta sobre la que recaen los derechos y deberes de una relación jurídica.",
   "modulos": [
    1,
-   12
+   13
   ]
  },
  {
@@ -783,8 +783,8 @@
   "tecnica": "Acceso a una función pública mediante el nombramiento o elección válidos y vigentes, requisito de validez de los actos del órgano.",
   "modulos": [
    1,
-   9,
-   12
+   10,
+   13
   ]
  },
  {
@@ -794,10 +794,10 @@
   "confundir": "Con la discrecionalidad, que es un margen legítimo que exige motivos.",
   "modulos": [
    1,
-   9,
    10,
-   13,
-   14
+   11,
+   14,
+   15
   ]
  },
  {
@@ -806,9 +806,9 @@
   "tecnica": "Exposición de los fundamentos fácticos y jurídicos que sustentan un acto o sentencia y permiten controlarlo.",
   "modulos": [
    1,
-   9,
-   13,
-   14
+   10,
+   14,
+   15
   ]
  },
  {
@@ -844,8 +844,8 @@
   "modulos": [
    1,
    2,
-   4,
-   8
+   5,
+   9
   ]
  },
  {
@@ -855,7 +855,7 @@
   "modulos": [
    1,
    2,
-   4
+   5
   ]
  },
  {
@@ -865,7 +865,7 @@
   "modulos": [
    1,
    2,
-   3
+   4
   ]
  },
  {
@@ -874,11 +874,11 @@
   "tecnica": "Sesgo por el cual una primera información condiciona indebidamente las estimaciones o juicios posteriores.",
   "modulos": [
    1,
-   5,
-   9,
+   6,
    10,
    11,
-   12
+   12,
+   13
   ]
  },
  {
@@ -887,7 +887,7 @@
   "tecnica": "Inclinación a aceptar afirmaciones por el prestigio de su emisor sin examinar sus razones o fuentes.",
   "modulos": [
    1,
-   9
+   10
   ]
  },
  {
@@ -897,7 +897,7 @@
   "modulos": [
    1,
    2,
-   3
+   4
   ]
  },
  {
@@ -907,17 +907,17 @@
   "modulos": [
    1,
    2,
-   3,
    4,
    5,
    6,
    7,
-   9,
+   8,
    10,
-   13,
+   11,
    14,
    15,
-   16
+   16,
+   17
   ]
  },
  {
@@ -934,7 +934,7 @@
   "tecnica": "Formulación precisa de la cuestión de derecho o de hecho que un análisis o una decisión deben resolver.",
   "modulos": [
    1,
-   9
+   10
   ]
  },
  {
@@ -952,15 +952,15 @@
   "modulos": [
    1,
    2,
-   5,
-   9,
+   6,
    10,
    11,
    12,
    13,
    14,
    15,
-   16
+   16,
+   17
   ]
  },
  {
@@ -978,17 +978,17 @@
   "modulos": [
    1,
    2,
-   3,
    4,
-   6,
+   5,
    7,
    8,
    9,
    10,
    11,
-   13,
-   15,
-   16
+   12,
+   14,
+   16,
+   17
   ]
  },
  {
@@ -997,7 +997,7 @@
   "tecnica": "Disposición que regula la aplicación de una reforma a situaciones pendientes o difiere su vigencia durante el cambio de régimen.",
   "modulos": [
    1,
-   7
+   8
   ]
  },
  {
@@ -1006,7 +1006,7 @@
   "tecnica": "Momento del suceso relevante, que determina normalmente la versión de las normas aplicable y el cómputo de plazos.",
   "modulos": [
    1,
-   15
+   16
   ]
  },
  {
@@ -1016,18 +1016,18 @@
   "modulos": [
    1,
    2,
-   3,
    4,
    5,
    6,
    7,
    8,
-   10,
+   9,
    11,
    12,
    13,
    14,
-   16
+   15,
+   17
   ]
  },
  {
@@ -1094,7 +1094,8 @@
   "simple": "En Roma, quien no estaba bajo la potestad de otro.",
   "tecnica": "Condición romana de la persona no sometida a potestad ajena, con capacidad para ser titular de un patrimonio.",
   "modulos": [
-   2
+   2,
+   3
   ]
  },
  {
@@ -1102,7 +1103,8 @@
   "simple": "En Roma, quien estaba sometido a la potestad de otro.",
   "tecnica": "Condición romana de la persona sujeta a la potestad de un tercero, como el hijo de familia.",
   "modulos": [
-   2
+   2,
+   3
   ]
  },
  {
@@ -1112,7 +1114,7 @@
   "confundir": "Con las fórmulas de estilo de los escritos.",
   "modulos": [
    2,
-   5
+   6
   ]
  },
  {
@@ -1146,7 +1148,7 @@
   "tecnica": "Proceso por el que un ordenamiento o doctrina ajena se incorpora total o parcialmente a otra comunidad jurídica.",
   "modulos": [
    2,
-   15
+   16
   ]
  },
  {
@@ -1171,7 +1173,7 @@
   "tecnica": "Anotación interlineal o marginal con que los juristas medievales explicaban el sentido de un texto de autoridad.",
   "modulos": [
    2,
-   6
+   7
   ]
  },
  {
@@ -1212,7 +1214,7 @@
   "tecnica": "Técnica argumentativa que delimita supuestos diferentes para armonizar textos o apartar un precedente.",
   "modulos": [
    2,
-   4
+   5
   ]
  },
  {
@@ -1263,7 +1265,7 @@
   "confundir": "Con el fondo del asunto.",
   "modulos": [
    2,
-   9
+   10
   ]
  },
  {
@@ -1304,7 +1306,7 @@
   "tecnica": "Cuerpo de disposiciones generales dictado por una autoridad para regular una materia, actividad u organización.",
   "modulos": [
    2,
-   15
+   16
   ]
  },
  {
@@ -1331,7 +1333,7 @@
   "tecnica": "Corporación municipal de las ciudades hispanoamericanas, con funciones de gobierno local y justicia.",
   "modulos": [
    2,
-   15
+   16
   ]
  },
  {
@@ -1383,7 +1385,7 @@
   "confundir": "Con el numeral o la letra.",
   "modulos": [
    2,
-   6
+   7
   ]
  },
  {
@@ -1393,7 +1395,7 @@
   "confundir": "Con el reglamento administrativo.",
   "modulos": [
    2,
-   9
+   10
   ]
  },
  {
@@ -1402,7 +1404,7 @@
   "tecnica": "Sistema de gobierno en que el jefe del Estado y del gobierno se elige separadamente y no depende de la confianza parlamentaria.",
   "modulos": [
    2,
-   9
+   10
   ]
  },
  {
@@ -1412,7 +1414,7 @@
   "confundir": "Con el presidencialismo.",
   "modulos": [
    2,
-   9
+   10
   ]
  },
  {
@@ -1438,7 +1440,7 @@
   "tecnica": "Atribución de un órgano, habitualmente el Ejecutivo, para observar o rechazar un proyecto aprobado por el legislativo.",
   "modulos": [
    2,
-   9
+   10
   ]
  },
  {
@@ -1455,7 +1457,7 @@
   "tecnica": "Error de método histórico que proyecta categorías, palabras o valores de un tiempo sobre otro.",
   "modulos": [
    2,
-   8
+   9
   ]
  },
  {
@@ -1488,8 +1490,7 @@
   "tecnica": "Marca de método que identifica una afirmación sin fuente confirmada, para que no se use como establecida.",
   "modulos": [
    2,
-   3,
-   7,
+   4,
    8,
    9,
    10,
@@ -1498,7 +1499,8 @@
    13,
    14,
    15,
-   16
+   16,
+   17
   ]
  },
  {
@@ -1507,8 +1509,8 @@
   "tecnica": "Verificación de la vigencia, modificaciones y ámbito temporal de una norma antes de aplicarla o citarla.",
   "modulos": [
    2,
-   8,
-   15
+   9,
+   16
   ]
  },
  {
@@ -1542,7 +1544,7 @@
   "tecnica": "Conjunto de principios que, según el iusnaturalismo, rigen la conducta por razón o naturaleza y sirven de criterio al derecho positivo.",
   "confundir": "Con las leyes de la naturaleza física.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1551,7 +1553,7 @@
   "tecnica": "Conjunto de normas creadas y reconocidas por hechos sociales o actos de autoridad en una comunidad determinada.",
   "confundir": "Positivo no significa bueno ni favorable.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1560,7 +1562,7 @@
   "tecnica": "Noción clásica según la cual la razón bien ejercida descubre lo debido, base de varias teorías del derecho natural.",
   "confundir": "Con la opinión personal de cada uno.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1569,7 +1571,7 @@
   "tecnica": "Hipótesis de la filosofía política que describe la condición previa al Estado para justificar o criticar su autoridad.",
   "confundir": "Con un relato histórico.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1577,7 +1579,7 @@
   "simple": "Un acuerdo, real o imaginado, que justifica la autoridad.",
   "tecnica": "Teoría que fundamenta la obligación política en un pacto, efectivo o hipotético, entre los miembros de la comunidad.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1585,7 +1587,7 @@
   "simple": "Una ley extremadamente injusta deja de valer como Derecho.",
   "tecnica": "Tesis según la cual el derecho positivo prevalece salvo que su injusticia sea insoportable, caso en que carece de carácter jurídico.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1593,7 +1595,7 @@
   "simple": "Que algo sea Derecho depende de hechos sociales, como quién lo dictó.",
   "tecnica": "Tesis positivista según la cual la existencia y contenido del Derecho se determinan por hechos sociales y no por su valor moral.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1602,7 +1604,7 @@
   "tecnica": "Tesis positivista que niega una conexión necesaria entre la validez jurídica y la corrección moral.",
   "confundir": "No niega que existan relaciones contingentes entre Derecho y moral.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1611,7 +1613,7 @@
   "tecnica": "En la teoría imperativa, persona o cuerpo a quien se obedece habitualmente y que no presta tal obediencia a un superior.",
   "confundir": "Con la soberanía como atributo del Estado.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1620,7 +1622,7 @@
   "tecnica": "Posición que concibe el Derecho como un sistema completo y la decisión como deducción sin valoración del aplicador.",
   "confundir": "Con el positivismo, que muchas veces lo rechaza.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1629,7 +1631,7 @@
   "tecnica": "Espacio de elección entre alternativas jurídicamente admisibles, sujeto a razones y límites.",
   "confundir": "Con la arbitrariedad.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1638,7 +1640,7 @@
   "tecnica": "Variante del positivismo que admite que la regla de reconocimiento incorpore criterios morales de validez.",
   "confundir": "Con el positivismo excluyente.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1647,7 +1649,7 @@
   "tecnica": "Variante del positivismo según la cual la identificación del Derecho depende solo de fuentes sociales, sin juicios morales.",
   "confundir": "Con el positivismo incluyente.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1655,7 +1657,7 @@
   "simple": "Estudiar el Derecho sin mezclar moral, política ni sociología.",
   "tecnica": "Teoría de Kelsen que describe el Derecho como sistema de normas, depurado de elementos valorativos y fácticos.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1663,7 +1665,7 @@
   "simple": "El plano de los hechos frente al plano de lo que debe hacerse.",
   "tecnica": "Distinción entre enunciados sobre lo que ocurre y enunciados sobre lo que es debido, que no se derivan unos de otros sin premisa normativa.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1672,8 +1674,8 @@
   "tecnica": "Relación normativa, distinta de la causalidad, que atribuye una consecuencia debida a la verificación de un supuesto.",
   "confundir": "Con la imputación penal de un hecho a una persona.",
   "modulos": [
-   3,
-   14
+   4,
+   15
   ]
  },
  {
@@ -1681,7 +1683,7 @@
   "simple": "El Derecho ordenado en niveles donde cada uno regula cómo se crea el siguiente.",
   "tecnica": "Concepción según la cual cada norma deriva su validez de otra superior que regula su creación, hasta una norma fundamental.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1690,7 +1692,7 @@
   "tecnica": "Sistema en que una norma pertenece por haber sido producida por el órgano y procedimiento previstos por otra superior.",
   "confundir": "Con el sistema estático.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1698,7 +1700,7 @@
   "simple": "La validez se deduce del contenido de otra norma.",
   "tecnica": "Sistema en que las normas pertenecen porque su contenido se deriva lógicamente de una norma superior.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1707,7 +1709,7 @@
   "tecnica": "Práctica de conducta acompañada de una actitud crítica reflexiva de quienes la siguen y la exigen a otros.",
   "confundir": "Con el mero hábito.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1716,7 +1718,7 @@
   "tecnica": "Actitud de quien acepta una regla como criterio de conducta y de crítica, según la teoría de Hart.",
   "confundir": "Con el punto de vista externo.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1724,7 +1726,7 @@
   "simple": "Observar la conducta como un hecho repetido, sin adherir a la regla.",
   "tecnica": "Perspectiva del observador que describe regularidades de comportamiento sin asumir la regla como razón para actuar.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1733,7 +1735,7 @@
   "tecnica": "Regla que impone deberes o prohibiciones a las personas, según la distinción de Hart.",
   "confundir": "Con la regla secundaria, que trata sobre las propias reglas.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1741,7 +1743,7 @@
   "simple": "Reglas sobre las reglas: cómo se reconocen, cambian y aplican.",
   "tecnica": "Regla que confiere potestades o fija criterios para identificar, modificar y aplicar las reglas primarias.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1749,7 +1751,7 @@
   "simple": "La que permite crear, modificar y derogar reglas.",
   "tecnica": "Regla secundaria que confiere potestad para introducir o eliminar normas y fija el procedimiento.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1758,7 +1760,7 @@
   "tecnica": "Regla secundaria que confiere competencia para determinar con autoridad si se ha infringido una norma y establece el procedimiento.",
   "confundir": "Con la adjudicación de bienes o contratos.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1766,7 +1768,7 @@
   "simple": "La diferencia entre lo que dice la ley y lo que pasa al aplicarla.",
   "tecnica": "Distinción asociada a Pound entre el derecho declarado en los textos y el que opera efectivamente en la práctica.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1774,8 +1776,8 @@
   "simple": "Entender el Derecho como lo que probablemente decidirán los tribunales.",
   "tecnica": "Concepción realista que entiende las afirmaciones jurídicas como pronósticos sobre la decisión de los órganos aplicadores.",
   "modulos": [
-   3,
-   6
+   4,
+   7
   ]
  },
  {
@@ -1783,7 +1785,7 @@
   "simple": "Dudar de que la regla determine la decisión del juez.",
   "tecnica": "Corriente realista según la cual las reglas no determinan los fallos y los jueces las eligen o reconstruyen después.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1791,7 +1793,7 @@
   "simple": "Dudar de que se sepa cómo ocurrieron realmente los hechos.",
   "tecnica": "Postura realista que subraya que la fijación de los hechos en juicio es incierta por la prueba y la percepción.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1800,7 +1802,7 @@
   "tecnica": "Asociación estadística entre variables, que por sí sola no demuestra una relación causal.",
   "confundir": "Con la causalidad.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1809,9 +1811,9 @@
   "tecnica": "Principio por el que los poderes públicos deben ajustar su actuación a las normas que les atribuyen competencia y fijan límites.",
   "confundir": "Con la legitimidad.",
   "modulos": [
-   3,
-   9,
-   14
+   4,
+   10,
+   15
   ]
  },
  {
@@ -1820,7 +1822,7 @@
   "tecnica": "Especie de justicia que regula la asignación de beneficios y cargas según un criterio de merecimiento, necesidad o igualdad.",
   "confundir": "Con la justicia correctiva.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1828,7 +1830,7 @@
   "simple": "Reparar el desequilibrio que un daño produce entre dos personas.",
   "tecnica": "Especie de justicia que restablece la situación entre las partes afectada por un ilícito o un intercambio desigual.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1836,7 +1838,7 @@
   "simple": "Que el camino por el que se decide sea justo.",
   "tecnica": "Valoración de la corrección de una decisión según las garantías, imparcialidad y reglas del procedimiento que la produce.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1844,7 +1846,7 @@
   "simple": "Lo justo es lo que produce el mayor bienestar total.",
   "tecnica": "Doctrina ética que juzga acciones e instituciones por la suma de utilidad o bienestar que producen.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1852,7 +1854,7 @@
   "simple": "Imaginar elegir las reglas sin saber qué lugar ocuparás.",
   "tecnica": "Situación hipotética de Rawls en que se escogen principios de justicia tras un velo de ignorancia.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1860,7 +1862,7 @@
   "simple": "La idea de que no se puede demostrar qué es justo.",
   "tecnica": "Postura según la cual los juicios de valor no son verificables ni demostrables como verdaderos.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1868,8 +1870,8 @@
   "simple": "Un caso en que las reglas no dan una respuesta clara.",
   "tecnica": "Caso cuya solución no se desprende sin discusión de las normas por vaguedad, laguna, antinomia o conflicto de principios.",
   "modulos": [
-   3,
-   4
+   4,
+   5
   ]
  },
  {
@@ -1877,7 +1879,7 @@
   "simple": "Un juez imaginario con tiempo y saber ilimitados.",
   "tecnica": "Modelo ideal con que Dworkin ilustra cómo debería buscarse la mejor respuesta coherente con los principios del Derecho.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1885,7 +1887,7 @@
   "simple": "La Constitución influye en cómo se lee todo el resto del Derecho.",
   "tecnica": "Efecto de los derechos y valores constitucionales sobre la interpretación de las normas de todas las ramas.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1893,7 +1895,7 @@
   "simple": "Que jueces no elegidos anulen lo que decidieron los representantes.",
   "tecnica": "Problema de legitimidad que plantea que un órgano no electo pueda invalidar decisiones de la mayoría democrática.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1901,7 +1903,7 @@
   "simple": "Una exigencia que se puede cumplir en mayor o menor grado.",
   "tecnica": "Concepción de Alexy según la cual los principios ordenan realizar algo en la mayor medida posible según las posibilidades fácticas y jurídicas.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1910,7 +1912,7 @@
   "tecnica": "Conflicto en que dos principios aplicables conducen a soluciones incompatibles y debe ponderarse cuál prevalece en el caso.",
   "confundir": "Con el conflicto de reglas.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1918,7 +1920,7 @@
   "simple": "Comprobar que la medida sirve para el fin buscado.",
   "tecnica": "Subprincipio de la proporcionalidad que exige que la medida sea apta para contribuir a un fin legítimo.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1927,7 +1929,7 @@
   "tecnica": "Subprincipio de la proporcionalidad que exige elegir la medida menos lesiva entre las igualmente idóneas.",
   "confundir": "Con el estado de necesidad.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1935,7 +1937,7 @@
   "simple": "El espacio en que varias soluciones son constitucionalmente válidas.",
   "tecnica": "Ámbito de libertad del legislador para elegir entre alternativas compatibles con la Constitución.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1943,8 +1945,8 @@
   "simple": "El valor de cada persona, que impide tratarla solo como un medio.",
   "tecnica": "Valor intrínseco atribuido a toda persona, fundamento de los derechos y límite del poder.",
   "modulos": [
-   3,
-   9
+   4,
+   10
   ]
  },
  {
@@ -1953,7 +1955,7 @@
   "tecnica": "Concepción según la cual tener un derecho es ser beneficiario de deberes justificados por la protección de un interés propio.",
   "confundir": "Con la teoría de la voluntad.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1961,7 +1963,7 @@
   "simple": "Un derecho da a su titular control sobre el deber ajeno.",
   "tecnica": "Concepción según la cual tener un derecho es poder exigir o renunciar al cumplimiento del deber correlativo.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1970,7 +1972,7 @@
   "tecnica": "Posición según la cual existen principios o derechos válidos con independencia de la cultura o el país.",
   "confundir": "Con el relativismo cultural.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1978,7 +1980,7 @@
   "simple": "Los valores dependen de cada cultura.",
   "tecnica": "Posición según la cual la validez de los juicios morales depende del contexto cultural en que se emiten.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1986,7 +1988,7 @@
   "simple": "Convertir una exigencia moral en Derecho escrito.",
   "tecnica": "Incorporación de un valor o pretensión moral al ordenamiento mediante normas jurídicas.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -1994,7 +1996,7 @@
   "simple": "Ideas que presentan una situación particular como natural o general.",
   "tecnica": "En la crítica jurídica, conjunto de representaciones que justifica relaciones de poder mostrándolas como neutrales o necesarias.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -2002,7 +2004,7 @@
   "simple": "Un dominio que funciona porque los dominados aceptan sus ideas.",
   "tecnica": "Concepto asociado a Gramsci sobre la dirección de una sociedad mediante el consenso cultural además de la coacción.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -2010,8 +2012,8 @@
   "simple": "Que las normas admitan varias lecturas.",
   "tecnica": "Situación en que el texto y las reglas no fijan una única solución por vaguedad, ambigüedad o conflictos.",
   "modulos": [
-   3,
-   5
+   4,
+   6
   ]
  },
  {
@@ -2019,7 +2021,7 @@
   "simple": "El espacio social donde se disputa quién dice el Derecho.",
   "tecnica": "Concepto de Bourdieu sobre el ámbito de competencia entre agentes por el monopolio de decir qué es el Derecho.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -2027,7 +2029,7 @@
   "simple": "El estudio que ordena e interpreta las normas vigentes para resolver casos.",
   "tecnica": "Disciplina que sistematiza e interpreta el derecho positivo de un ordenamiento y construye conceptos para su aplicación.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -2035,7 +2037,7 @@
   "simple": "Una expectativa de conducta que el grupo sostiene con aprobación o reproche.",
   "tecnica": "Pauta de conducta compartida y respaldada por sanciones informales, sin necesidad de estar en una fuente jurídica.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -2044,7 +2046,7 @@
   "tecnica": "Coexistencia en un espacio social de sistemas normativos distintos que pueden superponerse o entrar en conflicto.",
   "confundir": "Con el pluralismo jurídico, referido a órdenes reputados jurídicos.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -2052,7 +2054,7 @@
   "simple": "Las reglas que de hecho ordenan la vida de los grupos.",
   "tecnica": "Expresión de Ehrlich para las normas efectivamente observadas en la vida social, más allá de las escritas.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -2061,7 +2063,7 @@
   "tecnica": "Conducta conforme a una norma motivada por reconocerla como razón para actuar.",
   "confundir": "Con el acatamiento por cualquier motivo.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -2069,7 +2071,7 @@
   "simple": "Comportarse como exige la norma, sea cual sea el motivo.",
   "tecnica": "Conformidad externa de la conducta con lo que una norma dispone, con independencia de la adhesión del sujeto.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -2078,7 +2080,7 @@
   "tecnica": "Problema de filosofía jurídica sobre si existe una razón general para cumplir las normas por el solo hecho de ser Derecho.",
   "confundir": "Con la obediencia debida.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -2087,7 +2089,7 @@
   "tecnica": "Falta prolongada de aplicación u observancia de una norma, que por regla general no la deroga.",
   "confundir": "Con la derogación.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -2096,7 +2098,7 @@
   "tecnica": "Doctrina sobre la facultad de oponerse a una autoridad o norma tiránica o ilegítima, con distintos límites según cada autor.",
   "confundir": "Con la desobediencia civil, pacífica y pública.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -2104,8 +2106,8 @@
   "simple": "Deformar la postura ajena para refutarla fácil.",
   "tecnica": "Falacia que sustituye la tesis del adversario por una versión debilitada y combate esta.",
   "modulos": [
-   3,
-   4
+   4,
+   5
   ]
  },
  {
@@ -2113,7 +2115,7 @@
   "simple": "Presentar dos opciones como si fueran las únicas.",
   "tecnica": "Falacia que reduce indebidamente las alternativas a dos, excluyendo otras posibles.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -2122,7 +2124,7 @@
   "tecnica": "Falacia que sustituye las razones o pruebas por el prestigio de quien afirma, sobre todo fuera de su competencia.",
   "confundir": "Con la cita pertinente de una autoridad competente.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -2130,7 +2132,7 @@
   "simple": "Sacar una obligación solo de una descripción de hechos.",
   "tecnica": "Error que deriva una conclusión normativa de premisas puramente descriptivas, sin premisa valorativa o normativa.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -2138,8 +2140,8 @@
   "simple": "Interpretar al otro en su versión más razonable antes de criticarlo.",
   "tecnica": "Regla de argumentación que exige reconstruir la posición ajena en el sentido más sólido que sus palabras permitan.",
   "modulos": [
-   3,
-   4
+   4,
+   5
   ]
  },
  {
@@ -2148,8 +2150,8 @@
   "tecnica": "Enunciado sobre lo ocurrido que el decisor tiene por establecido según la prueba y los criterios de valoración aplicables.",
   "confundir": "Con la mera alegación.",
   "modulos": [
-   3,
-   4
+   4,
+   5
   ]
  },
  {
@@ -2158,8 +2160,8 @@
   "tecnica": "Afirmación de hecho o de derecho que una parte sostiene ante quien decide.",
   "confundir": "Con el alegato oral.",
   "modulos": [
-   3,
-   13
+   4,
+   14
   ]
  },
  {
@@ -2167,11 +2169,11 @@
   "simple": "El camino institucional para discutir una decisión.",
   "tecnica": "Recurso, reclamo o procedimiento por el que puede pedirse la revisión de un acto o decisión.",
   "modulos": [
-   3,
-   10,
+   4,
    11,
-   13,
-   15
+   12,
+   14,
+   16
   ]
  },
  {
@@ -2179,7 +2181,7 @@
   "simple": "Una obra que explica el Derecho, sin obligar.",
   "tecnica": "Trabajo académico que interpreta o teoriza sobre normas e instituciones y tiene valor persuasivo.",
   "modulos": [
-   3
+   4
   ]
  },
  {
@@ -2188,7 +2190,7 @@
   "tecnica": "Unidad lingüística con la que puede afirmarse, preguntarse u ordenarse, según el contexto de uso.",
   "confundir": "Con la proposición.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2197,9 +2199,9 @@
   "tecnica": "Contenido de un enunciado declarativo susceptible de ser verdadero o falso, distinto de las palabras que lo expresan.",
   "confundir": "Con la oración.",
   "modulos": [
-   4,
-   6,
-   12
+   5,
+   7,
+   13
   ]
  },
  {
@@ -2207,7 +2209,7 @@
   "simple": "Una oración dicha por alguien en un contexto con cierto propósito.",
   "tecnica": "Emisión concreta de una oración por un hablante en un contexto, que determina qué se afirma, ordena o pregunta.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2215,7 +2217,7 @@
   "simple": "El que dice que algo es obligatorio, prohibido o permitido.",
   "tecnica": "Enunciado que califica deónticamente una conducta y no se comprueba observando los hechos.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2224,7 +2226,7 @@
   "tecnica": "Enunciado descriptivo, verdadero o falso, acerca de la existencia o contenido de una norma.",
   "confundir": "Con la norma misma, que no es verdadera ni falsa.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2233,7 +2235,7 @@
   "tecnica": "Afirmación que atribuye valor o disvalor y cuya justificación exige explicitar criterios.",
   "confundir": "Con el juicio de hecho.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2242,7 +2244,7 @@
   "tecnica": "En lógica, expresión que designa un objeto o clase y ocupa un lugar en una proposición o silogismo.",
   "confundir": "Con el plazo.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2251,8 +2253,8 @@
   "tecnica": "Representación intelectual del conjunto de notas que definen una clase, también llamado intensión.",
   "confundir": "Con la extensión, que son los casos a que se aplica.",
   "modulos": [
-   4,
-   6
+   5,
+   7
   ]
  },
  {
@@ -2260,8 +2262,8 @@
   "simple": "Los casos a los que un término se aplica.",
   "tecnica": "Conjunto de objetos o situaciones comprendidos bajo un concepto, que varía al cambiar sus notas.",
   "modulos": [
-   4,
-   5
+   5,
+   6
   ]
  },
  {
@@ -2269,7 +2271,7 @@
   "simple": "La palabra que marca si algo se debe, no se puede o se permite.",
   "tecnica": "Expresión que califica una conducta como obligatoria, prohibida o permitida, explícita o implícita en el verbo.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2277,7 +2279,7 @@
   "simple": "Pasar de unas afirmaciones a otra que se apoya en ellas.",
   "tecnica": "Operación por la que se obtiene una conclusión a partir de premisas que la justifican con mayor o menor fuerza.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2285,7 +2287,7 @@
   "simple": "La afirmación que se quiere establecer.",
   "tecnica": "Enunciado cuya aceptación se pretende justificar mediante las premisas de un argumento.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2294,7 +2296,7 @@
   "tecnica": "Razonamiento en que, si las premisas son verdaderas, la conclusión no puede ser falsa.",
   "confundir": "Con la verdad de las premisas, que la deducción no garantiza.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2303,7 +2305,7 @@
   "tecnica": "Propiedad del argumento deductivo que es válido y cuyas premisas son efectivamente verdaderas.",
   "confundir": "Con la validez lógica.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2311,7 +2313,7 @@
   "simple": "Proponer la explicación más probable de unos datos.",
   "tecnica": "Razonamiento que infiere una hipótesis explicativa a partir de los hechos observados, sujeta a contraste.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2319,9 +2321,9 @@
   "simple": "Un caso que demuestra que una afirmación general falla.",
   "tecnica": "Caso que satisface las premisas o condiciones de una generalización y contradice su conclusión.",
   "modulos": [
-   4,
-   14,
-   15
+   5,
+   15,
+   16
   ]
  },
  {
@@ -2329,7 +2331,7 @@
   "simple": "La regla general de la que parte el razonamiento jurídico.",
   "tecnica": "En el silogismo jurídico, enunciado normativo que asocia un supuesto con una consecuencia.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2337,7 +2339,7 @@
   "simple": "La afirmación de que en el caso ocurrió el hecho de la regla.",
   "tecnica": "En el silogismo jurídico, enunciado que subsume los hechos probados en el supuesto de la norma.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2345,7 +2347,7 @@
   "simple": "La que define un término o completa el efecto de otra.",
   "tecnica": "Disposición que precisa el significado, ámbito o consecuencias de otra y se integra con ella para formar la regla aplicable.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2353,7 +2355,7 @@
   "simple": "El estudio lógico de lo obligatorio, prohibido y permitido.",
   "tecnica": "Rama de la lógica que analiza las relaciones entre obligación, prohibición y permiso.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2361,7 +2363,7 @@
   "simple": "Algo que se debe hacer.",
   "tecnica": "Calificación deóntica de una conducta cuya omisión infringe la norma.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2369,7 +2371,7 @@
   "simple": "Algo que se debe omitir.",
   "tecnica": "Calificación deóntica de una conducta cuya realización infringe la norma; equivale a la obligación de no hacerla.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2377,7 +2379,7 @@
   "simple": "Algo que no está prohibido.",
   "tecnica": "Calificación deóntica de una conducta que puede realizarse sin infringir la norma, expresa o implícitamente.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2385,7 +2387,7 @@
   "simple": "Se puede hacer y también omitir.",
   "tecnica": "Calificación de una conducta que no es obligatoria ni está prohibida.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2394,7 +2396,7 @@
   "tecnica": "Permiso que resulta de una norma que faculta o autoriza la conducta.",
   "confundir": "Con el permiso débil.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2402,7 +2404,7 @@
   "simple": "No hay norma que prohíba.",
   "tecnica": "Situación de una conducta permitida solo porque el sistema no contiene una norma que la prohíba.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2410,7 +2412,7 @@
   "simple": "Dos normas que chocan en todos sus casos.",
   "tecnica": "Conflicto entre normas con igual ámbito de aplicación y consecuencias incompatibles, de modo que nunca pueden aplicarse ambas.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2418,7 +2420,7 @@
   "simple": "Una norma cabe entera dentro de la otra y la contradice.",
   "tecnica": "Conflicto en que el ámbito de una norma está incluido en el de otra con consecuencia incompatible, a menudo regla y excepción.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2426,7 +2428,7 @@
   "simple": "Dos normas chocan solo en parte de sus casos.",
   "tecnica": "Conflicto entre normas cuyos ámbitos se cruzan parcialmente y resultan incompatibles en la zona común.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2435,7 +2437,7 @@
   "tecnica": "Superposición de disposiciones que atribuyen igual consecuencia al mismo supuesto, sin conflicto entre ellas.",
   "confundir": "Con la antinomia.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2443,7 +2445,7 @@
   "simple": "Gana la norma de mayor rango.",
   "tecnica": "Criterio de solución de antinomias que da preferencia a la norma superior sobre la inferior.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2452,7 +2454,7 @@
   "tecnica": "Criterio de solución de antinomias que prefiere la norma posterior entre normas comparables.",
   "confundir": "Con el criterio jerárquico.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2460,7 +2462,7 @@
   "simple": "Cada órgano o tipo de norma tiene su materia propia.",
   "tecnica": "Criterio que resuelve un conflicto según cuál fuente u órgano está habilitado para regular la materia.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2469,7 +2471,7 @@
   "tecnica": "Pérdida de vigencia que se entiende producida cuando una ley posterior regula íntegramente la materia de la anterior.",
   "confundir": "Categoría doctrinal con límites.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2477,7 +2479,7 @@
   "simple": "Cuando los propios criterios para resolver conflictos chocan.",
   "tecnica": "Conflicto entre los criterios de jerarquía, especialidad y temporalidad al resolver una antinomia.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2485,7 +2487,7 @@
   "simple": "Leer dos normas de modo que se apliquen sin chocar.",
   "tecnica": "Criterio que busca un sentido compatible de disposiciones aparentemente contradictorias sin contrariar su texto claro.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2493,7 +2495,7 @@
   "simple": "Se apoya en una norma concreta para resolver un caso parecido.",
   "tecnica": "Analogía que extiende la solución de una disposición determinada a un caso no regulado con igual razón.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2501,7 +2503,7 @@
   "simple": "Se apoya en un principio sacado de varias normas.",
   "tecnica": "Analogía que extrae de un conjunto de disposiciones un principio y lo aplica al caso no regulado.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2509,7 +2511,7 @@
   "simple": "Un rasgo compartido que importa para la razón de la regla.",
   "tecnica": "Coincidencia entre dos casos que se relaciona con el fundamento de la norma y justifica tratarlos igual.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2517,7 +2519,7 @@
   "simple": "Un rasgo que impide aplicar la misma razón.",
   "tecnica": "Característica distintiva entre casos que hace inaplicable el fundamento de la regla o del precedente.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2525,7 +2527,7 @@
   "simple": "Quien puede lo más puede lo menos.",
   "tecnica": "Especie de argumento a fortiori que extiende un permiso o facultad a lo comprendido como menor.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2533,7 +2535,7 @@
   "simple": "Si está prohibido lo menor, también lo mayor.",
   "tecnica": "Especie de argumento a fortiori que extiende una prohibición a una conducta de mayor gravedad del mismo tipo.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2542,7 +2544,7 @@
   "tecnica": "Interpretación que atribuye al texto un alcance mayor que el aparente, dentro de sus sentidos posibles.",
   "confundir": "Con la analogía, que aplica la regla a un caso no comprendido.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2550,7 +2552,7 @@
   "simple": "Un conjunto de razones que apoyan una conclusión.",
   "tecnica": "Conjunto de enunciados en que unos, las premisas, pretenden justificar otro, la conclusión.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2558,7 +2560,7 @@
   "simple": "Una pauta reconocida para fijar el sentido de un texto.",
   "tecnica": "Criterio admitido, como el gramatical, sistemático, histórico o teleológico, para atribuir significado a una norma.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2566,7 +2568,7 @@
   "simple": "Entender una parte según su relación con el conjunto.",
   "tecnica": "Argumento interpretativo que fija el sentido de una disposición a partir de su ubicación y coherencia con el resto.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2574,7 +2576,7 @@
   "simple": "Lo que rodea a una disposición y ayuda a entenderla.",
   "tecnica": "Conjunto de disposiciones, títulos y estructura del cuerpo legal que ilustra el sentido de cada parte.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2583,7 +2585,7 @@
   "tecnica": "Exigencia de justificar que recae sobre quien se aparta de la interpretación evidente, de un precedente o de la regla general.",
   "confundir": "Con la carga de la prueba.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2592,7 +2594,7 @@
   "tecnica": "Exposición de razones normativas y fácticas que sustentan la corrección de una decisión.",
   "confundir": "Con la explicación causal de por qué se decidió.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2601,7 +2603,7 @@
   "tecnica": "Exigencia de que la decisión derive lógicamente de las premisas normativas y fácticas declaradas.",
   "confundir": "Con la justificación externa.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2609,7 +2611,7 @@
   "simple": "Que cada premisa esté fundada.",
   "tecnica": "Exigencia de dar razones para aceptar las premisas normativas y fácticas de una decisión.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2617,7 +2619,7 @@
   "simple": "La regla de la que parte el razonamiento.",
   "tecnica": "Enunciado que expresa la norma aplicada en un argumento jurídico.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2625,7 +2627,7 @@
   "simple": "Lo que se afirma que ocurrió.",
   "tecnica": "Enunciado sobre los hechos del caso que se usa como premisa y requiere respaldo probatorio.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2633,7 +2635,7 @@
   "simple": "Una idea que se usa sin decirla.",
   "tecnica": "Premisa necesaria para la validez de un argumento que no se formula expresamente.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2641,7 +2643,7 @@
   "simple": "Ninguna premisa se discute seriamente.",
   "tecnica": "Caso cuya solución se sigue de normas claras y hechos no controvertidos.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2650,7 +2652,7 @@
   "tecnica": "Expresión lingüística que señala la función de premisa o conclusión de un enunciado.",
   "confundir": "Con los indicadores de desempeño.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2659,11 +2661,11 @@
   "tecnica": "Premisa no expresada de la que depende la fuerza de un apoyo o conclusión.",
   "confundir": "Con el supuesto de hecho de una norma.",
   "modulos": [
-   4,
-   7,
-   12,
-   14,
-   15
+   5,
+   8,
+   13,
+   15,
+   16
   ]
  },
  {
@@ -2672,7 +2674,7 @@
   "tecnica": "Estructura en que varias premisas justifican la conclusión solo consideradas en conjunto.",
   "confundir": "Con las premisas independientes.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2680,7 +2682,7 @@
   "simple": "Razones que apoyan cada una por sí sola.",
   "tecnica": "Estructura en que cada premisa ofrece apoyo propio a la conclusión, aunque se retiren las demás.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2688,7 +2690,7 @@
   "simple": "Una conclusión intermedia sirve de razón para otra.",
   "tecnica": "Estructura en que la conclusión de un argumento funciona como premisa del siguiente.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2696,7 +2698,7 @@
   "simple": "Lo que sostiene la garantía de un argumento.",
   "tecnica": "Fundamento que apoya la garantía que permite pasar de los datos a la pretensión.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2704,7 +2706,7 @@
   "simple": "La expresión que indica cuán segura es la conclusión.",
   "tecnica": "Elemento que modula la fuerza de la pretensión, como probablemente o salvo que, en el modelo de Toulmin.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2713,7 +2715,7 @@
   "tecnica": "Información que se ofrece como base de la pretensión en el modelo de Toulmin.",
   "confundir": "Con los datos informáticos o personales.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2722,7 +2724,7 @@
   "tecnica": "Proposición que afirma que, dado el antecedente, se sigue el consecuente.",
   "confundir": "Con la obligación condicional.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2730,7 +2732,7 @@
   "simple": "La parte «entonces» de un condicional.",
   "tecnica": "Segunda parte de un enunciado condicional, que se afirma para el caso de cumplirse el antecedente.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2738,7 +2740,7 @@
   "simple": "El concepto que une las dos premisas de un silogismo.",
   "tecnica": "Término que aparece en ambas premisas y no en la conclusión, y que permite enlazarlas.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2746,7 +2748,7 @@
   "simple": "Que la razón tenga que ver con lo que se quiere concluir.",
   "tecnica": "Relación de relevancia entre una premisa o prueba y la conclusión que pretende apoyar.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2754,7 +2756,7 @@
   "simple": "Un error de razonamiento típico al discutir pruebas o normas.",
   "tecnica": "Patrón de argumentación defectuoso que se presenta al valorar pruebas o aplicar normas en un proceso.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2763,7 +2765,7 @@
   "tecnica": "Error probatorio que resta todo valor a una coincidencia porque otras personas también la presentan.",
   "confundir": "Con la falacia del fiscal.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2771,7 +2773,7 @@
   "simple": "Elegir las premisas según el resultado que se desea.",
   "tecnica": "Sesgo por el que se buscan y valoran razones para sostener una conclusión ya preferida.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2779,7 +2781,7 @@
   "simple": "La respuesta a la contestación y la respuesta a esa respuesta.",
   "tecnica": "Escritos o intervenciones sucesivas en que el actor responde a la contestación y el demandado a la réplica.",
   "modulos": [
-   4
+   5
   ]
  },
  {
@@ -2787,10 +2789,10 @@
   "simple": "Un defecto identificado, ubicado y explicado.",
   "tecnica": "Resultado documentado de una revisión o auditoría que señala un problema, su ubicación, sus razones y su gravedad.",
   "modulos": [
-   4,
    5,
-   7,
-   13
+   6,
+   8,
+   14
   ]
  },
  {
@@ -2798,12 +2800,12 @@
   "simple": "Cuánto afecta un error a la conclusión.",
   "tecnica": "Medida de la incidencia de un defecto en la validez o utilidad de un trabajo.",
   "modulos": [
-   4,
    5,
    6,
-   10,
+   7,
    11,
-   14
+   12,
+   15
   ]
  },
  {
@@ -2811,9 +2813,9 @@
   "simple": "La frase que describe cómo se ve un nivel de logro.",
   "tecnica": "Enunciado de una rúbrica que especifica las características observables de un nivel de desempeño.",
   "modulos": [
-   4,
-   6,
-   7
+   5,
+   7,
+   8
   ]
  },
  {
@@ -2830,9 +2832,9 @@
   "tecnica": "Valoración del desempeño propio según criterios explícitos para identificar mejoras.",
   "modulos": [
    2,
-   4,
-   6,
-   14
+   5,
+   7,
+   15
   ]
  },
  {
@@ -2841,9 +2843,9 @@
   "tecnica": "Información específica sobre un desempeño que se entrega a su autor para orientar la mejora.",
   "modulos": [
    2,
-   4,
-   6,
-   15
+   5,
+   7,
+   16
   ]
  },
  {
@@ -2851,11 +2853,11 @@
   "simple": "La razón que justifica algo, como un derecho o una decisión.",
   "tecnica": "Razón o conjunto de razones en que se sostiene una norma, derecho, pretensión o decisión.",
   "modulos": [
-   3,
-   11,
-   13,
-   15,
-   16
+   4,
+   12,
+   14,
+   16,
+   17
   ]
  },
  {
@@ -2863,7 +2865,7 @@
   "simple": "El momento cuyo Derecho gobierna el hecho analizado.",
   "tecnica": "Momento elegido según las reglas de aplicación temporal para determinar las normas que rigen un caso.",
   "modulos": [
-   4
+   5
   ]
  }
 ]

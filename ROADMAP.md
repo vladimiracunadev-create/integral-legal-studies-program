@@ -3,9 +3,9 @@
 
 # 🗺️ Roadmap
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](LICENSE-CONTENT.md)
 
 [🏠 Inicio](README.md) · [📋 Clases](curriculum/INDEX.md) · [🧭 Rutas por rol](rutas/README.md) · [📖 Docs](docs/README.md) · [🏛️ Fuentes](docs/FUENTES-OFICIALES.md) · [❓ FAQ](docs/PREGUNTAS_FRECUENTES.md)
 
@@ -27,7 +27,7 @@ Integral Legal Studies Program tiene hoy el **temario completo** (bloques, módu
 | `verificada` | Cumple los 26 puntos del [contrato](docs/ESTANDAR_CLASE_PROFUNDA.md) y sus fuentes se revisaron |
 | `vigente` | Verificada y con fecha de última actualización dentro de su ciclo |
 
-Hoy las 596 clases de los bloques [A](curriculum/bloques/A/README.md), [B](curriculum/bloques/B/README.md) y [C](curriculum/bloques/C/README.md) están en `borrador` (redactadas con apoyo de IA, sin revisión experta); las demás están `planificadas`.
+Hoy las 596 clases de los bloques [A](curriculum/bloques/A/README.md), [B](curriculum/bloques/B/README.md) y [C](curriculum/bloques/C/README.md) están en `borrador` (redactadas con apoyo de IA, sin revisión experta); las demás están `planificadas`, incluidas las 33 del [módulo 03, Derecho romano](curriculum/modulos/modulo-03.md), que son las siguientes en redactarse.
 
 ## Cómo evoluciona el temario
 

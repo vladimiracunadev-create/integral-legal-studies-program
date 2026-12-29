@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 08 · Fuentes chilenas, vigencia e historia de la ley
+# Módulo 08 · Investigación jurídica, doctrina y citación
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,129 +16,135 @@
 
 ![Módulo 08](../../assets/modulos/modulo-08.svg)
 
-**Bloque A · Fundamentos y método** · 13 clases (10 de contenido y 3 de cierre) · Clases 08-01–08-13 · Jurisdicción principal: Chile
+**Bloque A · Fundamentos y método** · 15 clases (12 de contenido y 3 de cierre) · Clases 08-01–08-15 · Jurisdicción principal: Chile
 
 [← Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 09 →](modulo-09.md)
 
 ## 🎯 Objetivo
 
-localizar y verificar normas, su vigencia y su historia en fuentes oficiales chilenas.
+investigar, contrastar y citar fuentes jurídicas con método y honestidad intelectual.
 
 ## 📖 De qué trata
 
-Es el módulo de las fuentes oficiales: dónde se comprueba que una norma está vigente, cómo se cita con fecha y versión y cómo se sigue su historia. Termina con una lista de verificación para usar antes de afirmar algo.
+Enseña a investigar un problema jurídico de principio a fin: formular la pregunta, buscar y evaluar fuentes, citar bien y presentar el resultado en un informe. Incluye el uso responsable de la inteligencia artificial.
 
-Este módulo es una guía práctica para encontrar el Derecho chileno vigente y comprobar que lo que lees es lo que rige hoy. Se parte de la Biblioteca del Congreso Nacional y de Ley Chile, la base oficial de normas, y de cómo se organiza para buscar por tema, número o fecha.
+Este módulo enseña a investigar en Derecho: encontrar lo que dicen las fuentes, ordenarlo y presentarlo con honestidad. Parte por distinguir qué es la investigación jurídica y sus tipos: dogmática, que analiza normas y doctrina; empírica, que observa cómo funciona el Derecho en la práctica; y comparada, que contrasta soluciones de distintos países.
 
-Luego explica lo que a menudo confunde: el texto actualizado frente al texto original, las versiones sucesivas de una misma norma y por qué siempre hay que anotar la fecha de consulta. Se estudian las disposiciones transitorias y la vigencia diferida, esas reglas que dicen desde cuándo y para quién rige un cambio, y que explican por qué una ley publicada no siempre se aplica de inmediato.
+Luego recorre las herramientas: cómo buscar doctrina en bibliotecas y bases académicas, cómo usar el derecho comparado como método y no como mero adorno, y cómo construir un marco normativo y doctrinal que sostenga una tesis, una memoria o un informe. Una parte importante se dedica a citar: cómo referenciar normas, sentencias y doctrina de manera que otra persona pueda verificarlas.
 
-Después se enseña a leer la historia fidedigna del establecimiento de la ley, es decir, los mensajes, informes y debates que ayudan a interpretarla, y se revisan la Oficina Judicial Virtual y las bases de jurisprudencia oficiales. El módulo le sirve a cualquiera que deba afirmar que una norma «está vigente»: aprende a comprobarlo en vez de suponerlo.
+El módulo termina con la ética de la investigación: qué es plagio, cómo atribuir ideas ajenas y por qué la IA nunca puede ser una fuente. Sirve a quien redacta una memoria, un informe de práctica, un artículo o un dictamen, y a quien simplemente quiere dejar de dar vueltas ante la pregunta «¿por dónde empiezo?».
 
 ![Recorrido de las clases del módulo 08](../../assets/modulos/modulo-08-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Viene después de Investigación jurídica, doctrina y citación, porque aplica sus principios a las fuentes chilenas concretas, y de Introducción al Derecho, de donde toma la idea de vigencia. Es el módulo que traduce el método en gestos prácticos: abrir una base, buscar, comparar versiones y citar con fecha.
+Requiere lo visto en Introducción al Derecho, Lenguaje jurídico y Lectura jurídica, memoria y estudio. Sin saber qué es una fuente, sin manejar el vocabulario y sin leer con método, investigar se vuelve acumular papeles.
 
-Cierra el bloque de fundamentos y deja lista la mano para los demás: cuando un módulo posterior hable de una norma, sabrás dónde comprobar su texto actual, su historia y sus modificaciones. Por eso se ubica al final del bloque A, antes de entrar a las ramas del Derecho.
+Habilita directamente a Fuentes chilenas, vigencia e historia de la ley, que baja a la práctica concreta de las bases oficiales, y a los módulos de práctica profesional y de materias especiales, donde casi cada trabajo exige un marco fundado y citado. Por eso se coloca al final del tramo metodológico del bloque, después de adquirir lenguaje y lectura.
 
 ## 🧰 Antes de empezar
 
-No hace falta experiencia con bases de datos. Sí conviene tener conexión a internet y la costumbre de abrir la fuente oficial antes de afirmar algo. Ten claro que una página no oficial puede estar desactualizada, y que un resumen no reemplaza el texto.
+Antes de empezar, define una pregunta que quieras responder, aunque sea sencilla: sin pregunta, la investigación no tiene rumbo. No necesitas acceso a bases de pago; las fuentes oficiales y las bibliotecas universitarias bastan para el módulo.
 
-Habitúate a escribir siempre, junto a una norma, su jurisdicción, su fecha de publicación, su estado de vigencia y la fecha en que la consultaste. Las normas concretas que se mencionen en las clases se verifican en la fuente oficial al desarrollarlas; este módulo no enumera textos, enseña a encontrarlos.
+Adopta desde el comienzo el hábito de registrar, junto a cada dato, de dónde salió y cuándo lo consultaste. Es más fácil hacerlo al instante que reconstruirlo meses después. Recuerda la regla del programa: nada se afirma sin fuente verificable, y lo que no pueda comprobarse se marca como PENDIENTE DE VERIFICAR.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-08-01"></a>
-- **08-01 · [La Biblioteca del Congreso Nacional y la Ley Chile 📄](../clases/08/08-01.md)** — Explica qué ofrece cada servicio y cómo se busca una norma en la base oficial. Sirve para acceder a la fuente y no a una copia.  
-  <sub>[← 07-15](modulo-07.md#clase-07-15) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-02 →](#clase-08-02)</sub>
+- **08-01 · [Qué es la investigación jurídica y sus tipos 📄](../clases/08/08-01.md)** — Presenta qué significa investigar en Derecho y distingue la investigación dogmática, la empírica y la comparada. Sirve para elegir el tipo de trabajo que se necesita.  
+  <sub>[← 07-14](modulo-07.md#clase-07-14) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-02 →](#clase-08-02)</sub>
 <a id="clase-08-02"></a>
-- **08-02 · [El Diario Oficial como medio de publicación 📄](../clases/08/08-02.md)** — Explica qué es la publicación oficial y por qué importa la fecha. Sirve para saber desde cuándo una norma existe.  
+- **08-02 · [Formulación del problema y de la pregunta de investigación 📄](../clases/08/08-02.md)** — Enseña a pasar de un tema amplio a una pregunta concreta que se pueda responder. Sirve para que el trabajo tenga foco y un camino claro.  
   <sub>[← 08-01](#clase-08-01) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-03 →](#clase-08-03)</sub>
 <a id="clase-08-03"></a>
-- **08-03 · [Texto actualizado, versiones y fecha de consulta 📄](../clases/08/08-03.md)** — Enseña a distinguir el texto original del actualizado, a leer las versiones y a anotar la fecha de consulta. Es un hábito básico de todo trabajo serio.  
+- **08-03 · [Búsqueda de doctrina: libros, revistas y tesis 📄](../clases/08/08-03.md)** — Explica cómo buscar libros, artículos y tesis en bibliotecas y repositorios y cómo anotar lo encontrado. Sirve para armar una bibliografía ordenada.  
   <sub>[← 08-02](#clase-08-02) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-04 →](#clase-08-04)</sub>
 <a id="clase-08-04"></a>
-- **08-04 · [Modificación, derogación expresa y derogación tácita 📄](../clases/08/08-04.md)** — Distingue las formas en que una norma deja de regir total o parcialmente. Sirve para no aplicar reglas que ya no están en vigor.  
+- **08-04 · [Evaluación de la calidad de una fuente 📄](../clases/08/08-04.md)** — Enseña a juzgar una fuente por su autor, su fecha, su método y su revisión. Sirve para distinguir material confiable de uno dudoso.  
   <sub>[← 08-03](#clase-08-03) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-05 →](#clase-08-05)</sub>
 <a id="clase-08-05"></a>
-- **08-05 · [Disposiciones transitorias y vigencia diferida 📄](../clases/08/08-05.md)** — Explica por qué algunas normas rigen de inmediato y otras se aplican después o por etapas. Sirve para saber qué regla corresponde a una fecha concreta.  
+- **08-05 · [Derecho comparado como método de investigación 📄](../clases/08/08-05.md)** — Introduce la comparación con otros ordenamientos como método y sus precauciones. Sirve para entender mejor una institución propia mirando cómo otros la resuelven.  
   <sub>[← 08-04](#clase-08-04) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-06 →](#clase-08-06)</sub>
 <a id="clase-08-06"></a>
-- **08-06 · [Textos refundidos, coordinados y sistematizados 📄](../clases/08/08-06.md)** — Distingue estas tres clases de textos que reúnen normas y cuándo tienen valor oficial. Se verifica en la fuente de cada caso.  
+- **08-06 · [Jurisprudencia como objeto de análisis 📄](../clases/08/08-06.md)** — Enseña a leer sentencias como material de estudio: patrones, criterios y cambios. Se citan siempre con tribunal, rol y fecha, verificados en la fuente oficial.  
   <sub>[← 08-05](#clase-08-05) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-07 →](#clase-08-07)</sub>
 <a id="clase-08-07"></a>
-- **08-07 · [Historia fidedigna del establecimiento de la ley 📄](../clases/08/08-07.md)** — Explica qué es y cómo se reúne el material para entender qué quiso hacer el legislador. Sirve para sustentar una interpretación histórica.  
+- **08-07 · [Construcción de un marco normativo y doctrinal 📄](../clases/08/08-07.md)** — Enseña a reunir las normas y los autores que rodean un problema y a ordenarlos. Sirve para tener una base sólida antes de escribir.  
   <sub>[← 08-06](#clase-08-06) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-08 →](#clase-08-08)</sub>
 <a id="clase-08-08"></a>
-- **08-08 · [Tramitación legislativa y sus documentos 📄](../clases/08/08-08.md)** — Describe las etapas de un proyecto de ley y los documentos que se generan. Sirve para encontrar informes, debates e indicaciones.  
+- **08-08 · [Redacción de un informe o memoria jurídica 📄](../clases/08/08-08.md)** — Muestra la estructura de un informe o memoria: problema, método, análisis y conclusiones. Sirve para organizar un trabajo largo en partes manejables.  
   <sub>[← 08-07](#clase-08-07) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-09 →](#clase-08-09)</sub>
 <a id="clase-08-09"></a>
-- **08-09 · [Oficina Judicial Virtual y bases de jurisprudencia oficiales 📄](../clases/08/08-09.md)** — Muestra cómo buscar causas y sentencias en las plataformas oficiales y qué se puede ver. Sirve para ubicar jurisprudencia con rol, tribunal y fecha.  
+- **08-09 · [Citación de normas, sentencias y doctrina 📄](../clases/08/08-09.md)** — Enseña a citar con precisión leyes, fallos y obras. Sirve para que otra persona pueda ubicar lo mismo que tú encontraste.  
   <sub>[← 08-08](#clase-08-08) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-10 →](#clase-08-10)</sub>
 <a id="clase-08-10"></a>
-- **08-10 · [Verificación de una norma antes de citarla 📄](../clases/08/08-10.md)** — Entrega una lista de comprobación: fuente, versión, fecha, vigencia y modificaciones. Sirve para cerrar cada trabajo con una verificación ordenada.  
+- **08-10 · [Sistemas y estilos de citación académica 📄](../clases/08/08-10.md)** — Compara estilos de citación y cómo mantener el mismo en todo el trabajo. Sirve para evitar mezclas e inconsistencias.  
   <sub>[← 08-09](#clase-08-09) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-11 →](#clase-08-11)</sub>
 <a id="clase-08-11"></a>
-- **08-11 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/08/08-11.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **08-11 · [Plagio, atribución y ética de la investigación 📄](../clases/08/08-11.md)** — Explica qué es el plagio, cómo atribuir ideas ajenas y por qué importa la honestidad intelectual. Sirve para evitar problemas académicos y éticos.  
   <sub>[← 08-10](#clase-08-10) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-12 →](#clase-08-12)</sub>
 <a id="clase-08-12"></a>
-- **08-12 · [Evaluación aplicada 📄](../clases/08/08-12.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **08-12 · [Uso responsable de la inteligencia artificial en la investigación 📄](../clases/08/08-12.md)** — Explica en qué sirven y en qué no las herramientas de IA al investigar. Nunca son fuente; todo se verifica en el texto oficial y se declara su uso.  
   <sub>[← 08-11](#clase-08-11) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-13 →](#clase-08-13)</sub>
 <a id="clase-08-13"></a>
-- **08-13 · [Integración y control de vigencia 📄](../clases/08/08-13.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 08-12](#clase-08-12) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [09-01 →](modulo-09.md#clase-09-01)</sub>
+- **08-13 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/08/08-13.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 08-12](#clase-08-12) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-14 →](#clase-08-14)</sub>
+<a id="clase-08-14"></a>
+- **08-14 · [Evaluación aplicada 📄](../clases/08/08-14.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 08-13](#clase-08-13) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-15 →](#clase-08-15)</sub>
+<a id="clase-08-15"></a>
+- **08-15 · [Integración y control de vigencia 📄](../clases/08/08-15.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 08-14](#clase-08-14) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [09-01 →](modulo-09.md#clase-09-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Texto actualizado
+### Pregunta de investigación
 
-Es la versión de una norma que incorpora todas sus modificaciones hasta una fecha. Es como la última edición de un manual FICTICIO que ya incluye sus fe de erratas y agregados.
+Es la duda concreta que guía todo el trabajo. «¿Cómo se regula X?» es más útil que «Quiero estudiar X». Una buena pregunta delimita materia, época y jurisdicción.
 
-### Fecha de consulta
+### Marco normativo y doctrinal
 
-Es el día en que verificaste la norma. Como el Derecho cambia, el mismo texto puede ser distinto mañana; anotar la fecha protege tu afirmación.
+Es el conjunto ordenado de normas y de literatura especializada sobre el que se apoya un trabajo. Funciona como los cimientos de una casa FICTICIA: si están mal, todo lo que se construya encima se tambalea.
 
-### Vigencia diferida y normas transitorias
+### Derecho comparado como método
 
-Algunas reglas empiezan a regir más tarde o por etapas. Las disposiciones transitorias explican cómo se pasa del régimen antiguo al nuevo. Imagina una nueva norma de un edificio FICTICIO que parte en un año: antes, rige la anterior.
+Consiste en contrastar soluciones de distintos ordenamientos para entender mejor la propia. Exige comparar funciones, no solo nombres, y no copiar una institución sin ver su contexto.
 
-### Historia fidedigna
+### Citación verificable
 
-Es el conjunto de documentos del proceso legislativo (mensaje, informes, debates) que sirve para entender qué quiso resolver la ley. Es una ayuda para interpretar, no una fuente que obligue.
+Citar bien es dar los datos suficientes para que otro encuentre la misma fuente: norma con su vigencia, sentencia con tribunal, rol y fecha, doctrina con autor y edición.
 
-### Bases oficiales de jurisprudencia
+### Atribución y plagio
 
-Son los sistemas del Poder Judicial y de otros organismos donde se consultan resoluciones y causas. Se usan para citar con tribunal, rol y fecha.
+Usar ideas o palabras ajenas sin decirlo es plagio, aunque se parafraseen. Atribuir bien es parte de la honestidad y de la calidad del trabajo.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Fiarse de un resumen o blog | Pueden estar desactualizados o incompletos. Verifica en la base oficial. |
-| Citar la norma sin fecha de consulta | Sin fecha no se sabe qué versión se leyó. Siempre se anota. |
-| Confundir publicación con entrada en vigencia | Una norma puede publicarse un día y regir otro. Revisa las disposiciones transitorias. |
-| Usar el texto original sin ver modificaciones | El original puede estar derogado o cambiado. Usa el texto actualizado. |
-| Creer que la historia de la ley obliga | Es un medio de interpretación; lo que obliga es la norma. |
-| Dar por sabido un número o artículo de memoria | Se verifica en la fuente oficial al desarrollar la clase. |
+| Empezar a buscar sin pregunta | Se acumulan datos sin dirección. Formula primero una pregunta acotada. |
+| Citar solo lo que respalda mi tesis | La investigación seria incluye las posturas contrarias y explica por qué se descartan. |
+| Copiar un artículo de Wikipedia como fuente | No es fuente jurídica. Sirve como orientación inicial, pero se verifica en la fuente oficial o académica. |
+| Comparar países sin contexto | Una regla extranjera cumple una función dentro de su sistema. Compararla sola engaña. |
+| Parafrasear sin citar | Es plagio igualmente. Toda idea ajena se atribuye. |
+| Usar la IA como fuente | La IA nunca es fuente. Si se usó como apoyo, debe declararse y todo dato se verifica en fuente oficial. |
 
 ## ✅ Al terminar podrás
 
-- Buscarás una norma en Ley Chile por tema y por fecha.
-- Distinguirás texto original, texto actualizado y versiones de una norma.
-- Registrarás una norma con jurisdicción, publicación, vigencia y fecha de consulta.
-- Entenderás cómo se aplican las disposiciones transitorias y la vigencia diferida.
-- Ubicarás la historia fidedigna de una ley y la usarás para interpretar.
-- Consultarás jurisprudencia en bases oficiales y la citarás con tribunal, rol y fecha.
+- Formularás una pregunta de investigación jurídica acotada.
+- Distinguirás la investigación dogmática, empírica y comparada y elegirás la adecuada.
+- Buscarás doctrina en fuentes confiables y registrarás cada hallazgo.
+- Construirás un marco normativo y doctrinal ordenado.
+- Citarás normas, sentencias y doctrina de modo que otro pueda verificarlas.
+- Reconocerás el plagio y aplicarás reglas claras de atribución y de uso de la IA.
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia con la fuente abierta. En cada clase, repite el procedimiento sobre un caso FICTICIO: elige un tema (por ejemplo, una actividad cotidiana), busca qué norma podría aplicarse, verifica su estado y anota la ficha completa. Compara el texto original con el actualizado para ver qué cambió.
+Trabaja con un mini proyecto durante todo el módulo: elige un tema sencillo y FICTICIO (por ejemplo, cómo se regula en abstracto una actividad cotidiana) y avanza por etapas: pregunta, búsqueda, marco, citas y cierre. Al final de cada clase actualiza una ficha de fuentes con autor, título, fecha y fecha de consulta.
 
-Haz un ejercicio especial con vigencia diferida: busca una norma que tenga disposiciones transitorias y explica con tus palabras desde cuándo rige. En el laboratorio verás casos guiados de consulta y en la evaluación de cierre se comprueba que sabes anotar una norma con todos sus datos. Recuerda: nada se afirma sin fuente verificada, y lo dudoso se marca PENDIENTE DE VERIFICAR.
+Usa el laboratorio para ejercitar la construcción de citas a partir de datos dados y la evaluación de cierre para comprobar que sabes distinguir tipos de investigación y reconocer plagio. Para las normas, parte siempre de la Biblioteca del Congreso; para sentencias, del Poder Judicial; y deja registrado el día en que consultaste.
 
 ## 🏛️ Fuentes del módulo
 
@@ -146,11 +152,10 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Ley Chile: texto actualizado, versiones e historia de la ley. |
-| [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación oficial de las normas, que fija su fecha de publicación. |
-| [Oficina Judicial Virtual](https://oficinajudicialvirtual.pjud.cl) | Consulta de causas y resoluciones del Poder Judicial. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Bases oficiales de jurisprudencia y comunicados. |
-| [Cámara de Diputadas y Diputados](https://www.camara.cl) | Tramitación y documentos de los proyectos de ley. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Normas oficiales con texto actualizado e historia. |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Catálogo y servicios de biblioteca para buscar doctrina; la disponibilidad se verifica en la fuente oficial. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Jurisprudencia oficial y publicaciones del Poder Judicial. |
+| [Tribunal Constitucional de Chile](https://www.tcchile.cl) | Jurisprudencia constitucional para citar y contrastar. |
 
 ## 🔗 Dónde encaja
 
@@ -159,7 +164,8 @@ Este módulo pertenece al [bloque A](../bloques/A/README.md), que explica el lug
 ## 🧩 Prerrequisitos
 
 - [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)
-- [Módulo 07 · Investigación jurídica, doctrina y citación](modulo-07.md)
+- [Módulo 06 · Lenguaje jurídico, semántica y latín](modulo-06.md)
+- [Módulo 07 · Lectura jurídica, memoria y estudio](modulo-07.md)
 
 ## 📚 Clases
 
@@ -167,127 +173,147 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 08-01 | [La Biblioteca del Congreso Nacional y la Ley Chile](../clases/08/08-01.md) | contenido | borrador |
-| 08-02 | [El Diario Oficial como medio de publicación](../clases/08/08-02.md) | contenido | borrador |
-| 08-03 | [Texto actualizado, versiones y fecha de consulta](../clases/08/08-03.md) | contenido | borrador |
-| 08-04 | [Modificación, derogación expresa y derogación tácita](../clases/08/08-04.md) | contenido | borrador |
-| 08-05 | [Disposiciones transitorias y vigencia diferida](../clases/08/08-05.md) | contenido | borrador |
-| 08-06 | [Textos refundidos, coordinados y sistematizados](../clases/08/08-06.md) | contenido | borrador |
-| 08-07 | [Historia fidedigna del establecimiento de la ley](../clases/08/08-07.md) | contenido | borrador |
-| 08-08 | [Tramitación legislativa y sus documentos](../clases/08/08-08.md) | contenido | borrador |
-| 08-09 | [Oficina Judicial Virtual y bases de jurisprudencia oficiales](../clases/08/08-09.md) | contenido | borrador |
-| 08-10 | [Verificación de una norma antes de citarla](../clases/08/08-10.md) | contenido | borrador |
-| 08-11 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/08/08-11.md) | cierre | borrador |
-| 08-12 | [Evaluación aplicada](../clases/08/08-12.md) | cierre | borrador |
-| 08-13 | [Integración y control de vigencia](../clases/08/08-13.md) | cierre | borrador |
+| 08-01 | [Qué es la investigación jurídica y sus tipos](../clases/08/08-01.md) | contenido | borrador |
+| 08-02 | [Formulación del problema y de la pregunta de investigación](../clases/08/08-02.md) | contenido | borrador |
+| 08-03 | [Búsqueda de doctrina: libros, revistas y tesis](../clases/08/08-03.md) | contenido | borrador |
+| 08-04 | [Evaluación de la calidad de una fuente](../clases/08/08-04.md) | contenido | borrador |
+| 08-05 | [Derecho comparado como método de investigación](../clases/08/08-05.md) | contenido | borrador |
+| 08-06 | [Jurisprudencia como objeto de análisis](../clases/08/08-06.md) | contenido | borrador |
+| 08-07 | [Construcción de un marco normativo y doctrinal](../clases/08/08-07.md) | contenido | borrador |
+| 08-08 | [Redacción de un informe o memoria jurídica](../clases/08/08-08.md) | contenido | borrador |
+| 08-09 | [Citación de normas, sentencias y doctrina](../clases/08/08-09.md) | contenido | borrador |
+| 08-10 | [Sistemas y estilos de citación académica](../clases/08/08-10.md) | contenido | borrador |
+| 08-11 | [Plagio, atribución y ética de la investigación](../clases/08/08-11.md) | contenido | borrador |
+| 08-12 | [Uso responsable de la inteligencia artificial en la investigación](../clases/08/08-12.md) | contenido | borrador |
+| 08-13 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/08/08-13.md) | cierre | borrador |
+| 08-14 | [Evaluación aplicada](../clases/08/08-14.md) | cierre | borrador |
+| 08-15 | [Integración y control de vigencia](../clases/08/08-15.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
-90 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
+108 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
 
-- **[afirmación dependiente](../../docs/glosarios/letra-a.md):** Frase que dejaría de ser cierta si cambia la norma.
-- **[anacronismo](../../docs/glosarios/letra-a.md):** Atribuir a una época ideas o instituciones de otra.
-- **[aprobación de un proyecto de ley](../../docs/glosarios/letra-a.md):** El acuerdo de las cámaras sobre un proyecto.
-- **[Banco de sentencias](../../docs/glosarios/letra-b.md):** Base oficial de sentencias de tribunales de consulta pública.
-- **[Biblioteca del Congreso Nacional](../../docs/glosarios/letra-b.md):** Institución que mantiene la base oficial de leyes y su historia.
-- **[boletín legislativo](../../docs/glosarios/letra-b.md):** Número que identifica un proyecto en el Congreso.
-- **[buscador de jurisprudencia](../../docs/glosarios/letra-b.md):** Herramienta para hallar fallos según criterios.
-- **[caducidad de una verificación](../../docs/glosarios/letra-c.md):** Momento desde el cual ya no conviene confiar en una comprobación antigua.
-- **[cámara de origen](../../docs/glosarios/letra-c.md):** La cámara donde ingresa el proyecto.
-- **[cámara revisora](../../docs/glosarios/letra-c.md):** La segunda cámara que examina el proyecto.
-- **[cita recortada o fuera de contexto](../../docs/glosarios/letra-c.md):** Fragmento verdadero que, separado del resto, parece decir algo que el texto no dice.
+- **[alucinación de la IA](../../docs/glosarios/letra-a.md):** Cuando una inteligencia artificial inventa con seguridad datos, citas o sentencias que no existen.
+- **[ámbito de aplicación](../../docs/glosarios/letra-a.md):** A quiénes, a qué hechos, dónde y desde cuándo se aplica una norma.
+- **[anexo](../../docs/glosarios/letra-a.md):** Material de apoyo que no interrumpe el texto principal.
+- **[artículo de revista](../../docs/glosarios/letra-a.md):** Estudio breve publicado en una publicación periódica.
+- **[autoplagio](../../docs/glosarios/letra-a.md):** Reutilizar trabajo propio anterior sin avisarlo, como si fuera nuevo.
+- **[autoría ficticia](../../docs/glosarios/letra-a.md):** Figurar como autor de lo que otro escribió, o permitirlo.
+- **[autoridad aparente](../../docs/glosarios/letra-a.md):** Algo que parece respaldado pero no lo está.
+- **[autoridad normativa](../../docs/glosarios/letra-a.md):** Capacidad de un texto de obligar.
+- **[base de datos académica](../../docs/glosarios/letra-b.md):** Colección organizada que permite buscar publicaciones.
+- **[bibliografía](../../docs/glosarios/letra-b.md):** Lista de las obras que se usaron o citaron en un trabajo.
+- **[calidad de una fuente](../../docs/glosarios/letra-c.md):** Qué tan confiable es una fuente para cierto uso.
+- **[catálogo de biblioteca](../../docs/glosarios/letra-c.md):** Registro de lo que una biblioteca tiene.
+- **[cita de segunda mano](../../docs/glosarios/letra-c.md):** La que se toma de quien cita a otro, sin ver el original.
+- **[cita textual](../../docs/glosarios/letra-c.md):** Reproducir las palabras exactas de una fuente entre comillas y con referencia.
 - **[citación](../../docs/glosarios/letra-c.md):** Indicar con precisión de dónde viene una norma, una sentencia o una idea.
-- **[comisión legislativa](../../docs/glosarios/letra-c.md):** Grupo de parlamentarios que estudia un proyecto antes de votarlo en la sala.
-- **[compilación privada de normas](../../docs/glosarios/letra-c.md):** Reunión de normas hecha por una editorial, institución o persona.
-- **[concordancia normativa](../../docs/glosarios/letra-c.md):** Indicación de otra disposición relacionada con la que se lee.
-- **[contraprueba de una conclusión](../../docs/glosarios/letra-c.md):** Buscar datos para derribar la propia conclusión.
-- **[control de vigencia](../../docs/glosarios/letra-c.md):** Comprobar si un texto rige, en qué versión y desde cuándo.
-- **[coordinar un texto legal](../../docs/glosarios/letra-c.md):** Ajustar referencias y nombres para que el texto no se contradiga.
-- **[correlación de artículos](../../docs/glosarios/letra-c.md):** Tabla que une la numeración antigua con la nueva.
-- **[derogación](../../docs/glosarios/letra-d.md):** Dejar sin efecto una regla ya existente, ya sea por otra ley nueva o por incompatibilidad.
-- **[derogación expresa](../../docs/glosarios/letra-d.md):** Cuando una ley nueva dice claramente que deja sin efecto a una anterior.
-- **[derogación parcial](../../docs/glosarios/letra-d.md):** Deja sin efecto solo una parte de una norma.
-- **[derogación tácita](../../docs/glosarios/letra-d.md):** Cuando una ley nueva es incompatible con una anterior y esta queda sin efecto sin decirlo.
-- **[derogación total y parcial](../../docs/glosarios/letra-d.md):** Dejar sin efecto toda una norma anterior o solo una parte.
-- **[Diario Oficial](../../docs/glosarios/letra-d.md):** Publicación oficial donde se hacen públicas las leyes y otras normas para que empiecen a regir.
+- **[complacencia de la inteligencia artificial](../../docs/glosarios/letra-c.md):** Tendencia de una respuesta a dar la razón a quien pregunta.
+- **[conclusión proporcionada](../../docs/glosarios/letra-c.md):** La que afirma exactamente lo que el análisis permite.
+- **[conocimiento común](../../docs/glosarios/letra-c.md):** Dato ampliamente sabido y no discutido en el campo.
+- **[contaminación de materiales](../../docs/glosarios/letra-c.md):** Que un error se copie a las fichas, mapas o resúmenes hechos a partir de él.
+- **[contexto de una norma extranjera](../../docs/glosarios/letra-c.md):** Las instituciones, prácticas, costos y cultura que rodean una regla.
+- **[criterio de comparación](../../docs/glosarios/letra-c.md):** Aspecto que se examina en todos los casos comparados.
+- **[cuestión por resolver](../../docs/glosarios/letra-c.md):** Cada pregunta jurídica que hay que contestar.
+- **[cursiva](../../docs/glosarios/letra-c.md):** Letra inclinada usada para ciertos títulos o voces.
+- **[defensa oral](../../docs/glosarios/letra-d.md):** Explicar un trabajo sin apuntes y responder preguntas.
+- **[delimitación](../../docs/glosarios/letra-d.md):** Las fronteras de materia, tiempo, lugar y sujetos de un estudio.
+- **[derecho comparado](../../docs/glosarios/letra-d.md):** Estudio de cómo distintos países regulan un mismo problema, para entender y mejorar el derecho.
+- **[descriptor de desempeño](../../docs/glosarios/letra-d.md):** La frase que describe cómo se ve un nivel de logro.
 - **[disparador de actualización](../../docs/glosarios/letra-d.md):** Un suceso que obliga a volver a revisar lo concluido.
-- **[disposición permanente](../../docs/glosarios/letra-d.md):** La que regula la materia de modo estable.
-- **[disposición transitoria](../../docs/glosarios/letra-d.md):** Regla que dice cómo pasar de la ley antigua a la nueva.
-- **[efecto inmediato de la ley](../../docs/glosarios/letra-e.md):** Que una ley nueva rige desde que entra en vigencia para situaciones futuras y en curso.
-- **[elemento histórico](../../docs/glosarios/letra-e.md):** Interpretar una ley según las discusiones y circunstancias de cuando se creó.
-- **[encabezado de cláusula](../../docs/glosarios/letra-e.md):** Título que orienta sobre el tema de una cláusula, sin reemplazar su lectura.
-- **[espíritu de la ley](../../docs/glosarios/letra-e.md):** El propósito o intención general que anima una ley.
-- **[expediente](../../docs/glosarios/letra-e.md):** Conjunto ordenado de escritos y actuaciones de un asunto.
+- **[doctrina](../../docs/glosarios/letra-d.md):** Opiniones y estudios de los juristas sobre cómo entender y aplicar el Derecho.
+- **[encargo](../../docs/glosarios/letra-e.md):** La solicitud tal como llega, muchas veces imprecisa.
+- **[equivalencia funcional](../../docs/glosarios/letra-e.md):** Comparar o traducir usando la institución que cumple un papel parecido, aunque no sea idéntica.
+- **[error sembrado](../../docs/glosarios/letra-e.md):** Falla puesta a propósito en un material para que se la encuentre.
+- **[estado de la cuestión](../../docs/glosarios/letra-e.md):** Lo que ya se ha dicho e investigado sobre un problema.
+- **[estado del arte](../../docs/glosarios/letra-e.md):** Resumen de lo que ya se ha escrito sobre el tema que se investiga.
+- **[estilo de citación](../../docs/glosarios/letra-e.md):** Conjunto de reglas para presentar citas y referencias.
 - **[falsabilidad](../../docs/glosarios/letra-f.md):** Que se pueda señalar qué hallazgo desmentiría una afirmación.
+- **[falso equivalente](../../docs/glosarios/letra-f.md):** Dos instituciones con nombre parecido que cumplen funciones distintas, o al revés.
 - **[fecha de consulta](../../docs/glosarios/letra-f.md):** Día en que se miró una norma, para saber qué versión se usó.
-- **[fecha de los hechos](../../docs/glosarios/letra-f.md):** El momento de la conducta, contrato o situación que se analiza.
-- **[ficha de verificación](../../docs/glosarios/letra-f.md):** Registro escrito de los controles hechos sobre un dato.
-- **[fuente oficial](../../docs/glosarios/letra-f.md):** La que el ordenamiento o el órgano competente publica como propia.
+- **[fecha de corte](../../docs/glosarios/letra-f.md):** Último día hasta el que se investigó o se reunieron datos.
+- **[ficha jurídica](../../docs/glosarios/letra-f.md):** Registro breve y de estructura fija sobre una sola unidad: concepto, norma, fallo o fuente.
+- **[fuente de información](../../docs/glosarios/letra-f.md):** El lugar de donde sale un dato y que permite comprobarlo.
+- **[fuente de referencia](../../docs/glosarios/letra-f.md):** La que orienta, como diccionarios, enciclopedias e índices.
 - **[fuente primaria](../../docs/glosarios/letra-f.md):** Documento original, como la ley o la sentencia misma.
-- **[historia de la ley](../../docs/glosarios/letra-h.md):** Documentos de la tramitación de una ley que ayudan a entender qué quiso decir el legislador.
-- **[historia fidedigna de la ley](../../docs/glosarios/letra-h.md):** Los antecedentes comprobables de cómo se aprobó una ley.
-- **[incompatibilidad de normas](../../docs/glosarios/letra-i.md):** Que dos reglas no puedan aplicarse al mismo caso sin contradecirse.
-- **[indicación parlamentaria](../../docs/glosarios/letra-i.md):** Propuesta de agregar, cambiar o quitar parte de un proyecto.
-- **[informe de comisión](../../docs/glosarios/letra-i.md):** Relato y conclusiones del grupo de parlamentarios que estudió un proyecto.
-- **[iniciativa de ley](../../docs/glosarios/letra-i.md):** El acto que pone en marcha un proyecto de ley.
-- **[injerto en una cita](../../docs/glosarios/letra-i.md):** Palabras ajenas agregadas dentro de una cita.
+- **[fuente secundaria](../../docs/glosarios/letra-f.md):** Texto que explica o comenta las fuentes originales, como un manual.
+- **[gestor de referencias](../../docs/glosarios/letra-g.md):** Programa que ordena los datos de las fuentes y da formato a las citas.
+- **[hallazgo](../../docs/glosarios/letra-h.md):** Un defecto identificado, ubicado y explicado.
+- **[hipótesis](../../docs/glosarios/letra-h.md):** Respuesta provisional a la pregunta de investigación que se somete a prueba.
+- **[hoja de estilo](../../docs/glosarios/letra-h.md):** Resumen propio de las decisiones de formato de un trabajo.
+- **[informe en derecho y técnico](../../docs/glosarios/letra-i.md):** Documento que responde una consulta para que alguien decida.
+- **[instrucción o prompt](../../docs/glosarios/letra-i.md):** Lo que se escribe para pedir algo a una herramienta de inteligencia artificial.
 - **[integración del Derecho](../../docs/glosarios/letra-i.md):** Llenar un vacío cuando no hay regla para un caso.
-- **[inventario](../../docs/glosarios/letra-i.md):** Lista completa de lo que hay que estudiar, entregar o revisar.
+- **[inteligencia artificial generativa](../../docs/glosarios/letra-i.md):** Programa que produce texto, imágenes u otro contenido a partir de una instrucción.
+- **[investigación dogmática](../../docs/glosarios/letra-i.md):** Estudio de lo que dicen las normas y la doctrina sobre una institución.
+- **[investigación empírica](../../docs/glosarios/letra-i.md):** Estudio del Derecho a partir de datos observados de la realidad.
+- **[investigación histórica del derecho](../../docs/glosarios/letra-i.md):** Estudio de cómo nació y cambió una regla.
+- **[investigación jurídica](../../docs/glosarios/letra-i.md):** Estudio ordenado de un problema de Derecho para llegar a una conclusión fundada.
 - **[jurisprudencia](../../docs/glosarios/letra-j.md):** Lo que los tribunales han resuelto antes y que sirve para entender cómo se aplica una regla.
-- **[Ley Chile](../../docs/glosarios/letra-l.md):** Sitio de la Biblioteca del Congreso con las leyes de Chile y sus versiones.
-- **[ley (fuente formal)](../../docs/glosarios/letra-l.md):** Norma general y obligatoria dictada por el órgano competente siguiendo el procedimiento que fija la Constitución.
-- **[ley interpretativa](../../docs/glosarios/letra-l.md):** Una ley que aclara qué quiso decir otra.
+- **[lectura crítica](../../docs/glosarios/letra-l.md):** Leer evaluando argumentos, supuestos y calidad de las fuentes.
+- **[lectura lateral](../../docs/glosarios/letra-l.md):** Abrir otras páginas para evaluar la que se está leyendo.
+- **[ley especial](../../docs/glosarios/letra-l.md):** Una ley que regula una materia concreta fuera del código.
+- **[línea jurisprudencial](../../docs/glosarios/letra-l.md):** Serie de decisiones sobre un mismo problema que muestra un criterio y su evolución.
+- **[lista de referencias](../../docs/glosarios/letra-l.md):** Las fuentes que efectivamente se citan.
+- **[localizador o pinpoint](../../docs/glosarios/letra-l.md):** El lugar exacto de la fuente, como la página o el considerando.
+- **[manual](../../docs/glosarios/letra-m.md):** Libro de estudio que recorre toda una materia.
+- **[manual de estilo](../../docs/glosarios/letra-m.md):** Publicación que fija un estilo de redacción o de citas.
+- **[marco doctrinal](../../docs/glosarios/letra-m.md):** Las posiciones de los autores sobre las cuestiones discutidas, puestas en orden.
 - **[marco normativo](../../docs/glosarios/letra-m.md):** Conjunto de normas que regulan el tema que se estudia.
-- **[mensaje](../../docs/glosarios/letra-m.md):** Proyecto de ley presentado por el Presidente de la República.
-- **[moción parlamentaria](../../docs/glosarios/letra-m.md):** Proyecto de ley presentado por diputados o senadores.
-- **[norma general](../../docs/glosarios/letra-n.md):** Una regla pensada para muchos casos o personas.
-- **[nota de origen](../../docs/glosarios/letra-n.md):** Anotación que indica de qué norma proviene una frase o un precepto.
-- **[Oficina Judicial Virtual](../../docs/glosarios/letra-o.md):** Plataforma web del Poder Judicial para seguir causas y presentar escritos por internet.
+- **[memoria jurídica](../../docs/glosarios/letra-m.md):** Informe escrito que analiza un problema de Derecho con método y fuentes.
+- **[mención abreviada](../../docs/glosarios/letra-m.md):** Forma corta para citas repetidas.
+- **[método de investigación](../../docs/glosarios/letra-m.md):** Camino declarado para llegar a la respuesta.
+- **[monografía](../../docs/glosarios/letra-m.md):** Libro dedicado a un problema acotado.
+- **[muestreo](../../docs/glosarios/letra-m.md):** Elegir un grupo representativo de casos para estudiar en lugar de todos.
+- **[norma internacional](../../docs/glosarios/letra-n.md):** Regla que obliga a Estados en virtud de fuentes internacionales.
+- **[norma transitoria](../../docs/glosarios/letra-n.md):** La regla que ordena el paso de un régimen antiguo a uno nuevo.
+- **[obiter dicta](../../docs/glosarios/letra-o.md):** Comentarios que un juez hace de pasada en una sentencia, sin que sean la razón de su decisión.
+- **[objetivo de investigación](../../docs/glosarios/letra-o.md):** Lo que se hará, dicho con un verbo que se pueda comprobar.
+- **[operador de búsqueda](../../docs/glosarios/letra-o.md):** Signo o palabra que combina términos en una búsqueda.
+- **[ordenamiento jurídico](../../docs/glosarios/letra-o.md):** El conjunto de normas de un país, relacionadas entre sí.
+- **[paráfrasis](../../docs/glosarios/letra-p.md):** Expresar con tus palabras la idea de otro, citando igual la fuente.
 - **[pendiente de verificar](../../docs/glosarios/letra-p.md):** Un dato que no se pudo comprobar y se declara así.
-- **[presunción de conocimiento de la ley](../../docs/glosarios/letra-p.md):** Regla por la que la ley publicada se entiende conocida de todos.
-- **[promulgación](../../docs/glosarios/letra-p.md):** Acto del Presidente que declara que una ley existe y ordena publicarla.
-- **[proyecto de ley](../../docs/glosarios/letra-p.md):** Propuesta de ley que se discute en el Congreso antes de ser aprobada.
-- **[publicación de la ley](../../docs/glosarios/letra-p.md):** Dar a conocer la ley en el Diario Oficial para que rija.
+- **[plagio](../../docs/glosarios/letra-p.md):** Presentar ideas o palabras de otro como propias.
+- **[pregunta auxiliar](../../docs/glosarios/letra-p.md):** Pregunta menor que hay que resolver para contestar la principal.
+- **[pregunta cargada](../../docs/glosarios/letra-p.md):** La que da por probado lo que habría que probar.
+- **[pregunta de investigación](../../docs/glosarios/letra-p.md):** Pregunta concreta que un estudio jurídico busca responder.
+- **[premisa escondida](../../docs/glosarios/letra-p.md):** Afirmación que se da por cierta sin decirlo.
+- **[prueba adversarial](../../docs/glosarios/letra-p.md):** Intento deliberado de hacer fallar un trabajo para mejorarlo.
 - **[publicación de las normas](../../docs/glosarios/letra-p.md):** La difusión oficial que permite conocer una norma y exigirla.
-- **[refundir](../../docs/glosarios/letra-r.md):** Reunir en un solo texto una norma y sus modificaciones.
-- **[régimen antiguo](../../docs/glosarios/letra-r.md):** Las reglas que una norma nueva reemplaza.
-- **[registro de vigencia](../../docs/glosarios/letra-r.md):** Tabla actualizada con el estado y fecha de cada norma usada.
-- **[reserva de información](../../docs/glosarios/letra-r.md):** Restricción de acceso para proteger personas o asuntos.
-- **[resolución](../../docs/glosarios/letra-r.md):** Decisión escrita de un juez o de una autoridad.
-- **[retroactividad](../../docs/glosarios/letra-r.md):** Cuando una ley nueva alcanza hechos anteriores.
-- **[sala de una cámara](../../docs/glosarios/letra-s.md):** La reunión de la cámara completa.
-- **[sistematizar normas](../../docs/glosarios/letra-s.md):** Ordenar las reglas por materias, títulos y párrafos.
-- **[situación jurídica en curso](../../docs/glosarios/letra-s.md):** Una relación que nació antes de un cambio legal y sigue produciendo efectos.
-- **[técnica legislativa](../../docs/glosarios/letra-t.md):** Conjunto de reglas para redactar leyes de forma clara, ordenada y coherente.
-- **[tenor literal](../../docs/glosarios/letra-t.md):** Lo que dicen las palabras de un texto.
-- **[texto original de una norma](../../docs/glosarios/letra-t.md):** El publicado cuando la norma nació o cuando se fijó ese cuerpo.
-- **[texto refundido](../../docs/glosarios/letra-t.md):** Versión que reúne en un solo texto una ley con sus modificaciones, ordenada oficialmente.
-- **[tipo de norma](../../docs/glosarios/letra-t.md):** La clase a la que pertenece una norma, como ley, decreto o reglamento.
-- **[tramitación legislativa](../../docs/glosarios/letra-t.md):** Camino que sigue un proyecto desde su ingreso hasta que es ley.
-- **[trazabilidad de cambios](../../docs/glosarios/letra-t.md):** Dejar constancia de qué decía antes un texto y por qué cambió.
-- **[ultraactividad](../../docs/glosarios/letra-u.md):** La ley ya derogada sigue rigiendo ciertos casos antiguos.
-- **[vacancia legal](../../docs/glosarios/letra-v.md):** Plazo entre la publicación de una ley y el momento en que empieza a regir.
+- **[ratio decidendi](../../docs/glosarios/letra-r.md):** Razón central que explica por qué un tribunal decidió como lo hizo.
+- **[recomendación](../../docs/glosarios/letra-r.md):** Curso de acción que se propone.
+- **[referencia bibliográfica](../../docs/glosarios/letra-r.md):** Los datos completos que permiten encontrar una fuente.
+- **[registro de búsqueda](../../docs/glosarios/letra-r.md):** Tabla con qué se buscó, dónde, cuándo y qué se hizo con cada resultado.
+- **[registro de uso de inteligencia artificial](../../docs/glosarios/letra-r.md):** Bitácora con las instrucciones, respuestas y revisiones.
+- **[repositorio institucional](../../docs/glosarios/letra-r.md):** Archivo digital de trabajos de una institución.
+- **[respuesta breve](../../docs/glosarios/letra-r.md):** Resumen inicial con la conclusión y lo esencial.
+- **[retractación o fe de erratas](../../docs/glosarios/letra-r.md):** Aviso de que algo publicado se retira o se corrige.
+- **[revisión de literatura](../../docs/glosarios/letra-r.md):** Lectura ordenada de lo escrito sobre un tema para fundar una investigación.
+- **[salto lógico](../../docs/glosarios/letra-s.md):** Pasar a una conclusión sin el paso intermedio necesario.
+- **[sistema de citación](../../docs/glosarios/letra-s.md):** Conjunto de reglas para citar fuentes de forma uniforme.
+- **[supuesto implícito](../../docs/glosarios/letra-s.md):** Una idea que se da por sentada para que el razonamiento funcione.
+- **[tesis](../../docs/glosarios/letra-t.md):** La respuesta que el autor defiende.
+- **[tesis o memoria de título](../../docs/glosarios/letra-t.md):** Trabajo escrito de investigación que algunos programas exigen para obtener un grado o título.
+- **[tratado](../../docs/glosarios/letra-t.md):** Un acuerdo entre Estados u organizaciones que los obliga.
+- **[trazabilidad](../../docs/glosarios/letra-t.md):** Poder reconstruir de dónde salió cada afirmación.
+- **[ultractividad](../../docs/glosarios/letra-u.md):** Que una regla antigua se siga aplicando a situaciones nacidas bajo ella.
 - **[verificación](../../docs/glosarios/letra-v.md):** Comprobar una afirmación en una fuente independiente que pueda probarla.
-- **[verificación de la norma](../../docs/glosarios/letra-v.md):** Comprobar que la ley que se cita está vigente y bien transcrita.
 - **[versión de una norma](../../docs/glosarios/letra-v.md):** El texto de una norma tal como regía en cierto período.
-- **[versiones de una norma](../../docs/glosarios/letra-v.md):** Las distintas redacciones que ha tenido: la actualizada, la última y la que regía en cierta fecha.
-- **[vigencia](../../docs/glosarios/letra-v.md):** Tiempo durante el cual una regla existe y se puede aplicar.
+- **[viabilidad](../../docs/glosarios/letra-v.md):** Posibilidad real de responder con los medios disponibles.
 - **[vigencia diferida](../../docs/glosarios/letra-v.md):** La norma ya está publicada pero empieza a regir más adelante.
-- **[vigencia inmediata, gradual y condicionada](../../docs/glosarios/letra-v.md):** Formas de empezar a regir: desde la publicación, por etapas, o cuando ocurra un hecho.
-- **[voluntad del legislador](../../docs/glosarios/letra-v.md):** Idea sobre lo que quisieron quienes hicieron la ley.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 08-11. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 08-12, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 08-13. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 08-14, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Fundamentos](../../rutas/fundamentos.md)
 - [Litigación](../../rutas/litigacion.md)
-- [Notarial y registral](../../rutas/notarial.md)
-- [Asesor legislativo](../../rutas/asesor-legislativo.md)
+- [Académico](../../rutas/academico.md)
+- [Derecho romano y tradición civil](../../rutas/derecho-romano.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

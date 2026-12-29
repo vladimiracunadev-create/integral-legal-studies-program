@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 60 · Salud, farmacia, bioética y responsabilidad médica
+# Módulo 60 · Urbanismo, construcción e inmobiliario
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,164 +16,146 @@
 
 ![Módulo 60](../../assets/modulos/modulo-60.svg)
 
-**Bloque F · Sectores regulados y especiales** · 23 clases (20 de contenido y 3 de cierre) · Clases 60-01–60-23 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 17 clases (14 de contenido y 3 de cierre) · Clases 60-01–60-17 · Jurisdicción principal: Chile
 
 [← Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 61 →](modulo-61.md)
 
 ## 🎯 Objetivo
 
-analizar el sistema de salud chileno, los derechos de los pacientes y la responsabilidad de los prestadores.
+manejar el marco normativo de uso del suelo, edificación y negocios inmobiliarios, incluyendo la protección de compradores.
 
 ## 📖 De qué trata
 
-Estudia el Derecho de la salud: sistema público y privado, derechos de los pacientes, responsabilidad médica, medicamentos, investigación, trasplantes, salud mental, bioética y régimen sanitario. Sirve para entender qué se puede exigir al sistema de salud y cuándo hay responsabilidad.
+Cubre urbanismo, construcción e inmobiliario: planificación del territorio, permisos, contratos de construcción, compraventa, condominios, arriendo, expropiación, vivienda social y patrimonio. Sirve para comprender las reglas que afectan a quien construye, compra, arrienda o administra un inmueble.
 
-El Derecho de la salud responde a una pregunta clara: qué puede esperar una persona del sistema de salud y qué puede exigir cuando algo sale mal. El módulo parte del derecho a la salud en la Constitución y de cómo conviven el sistema público y el privado. Estudia al Ministerio de Salud, la Superintendencia, el Fondo Nacional de Salud, las instituciones de salud previsional y el contrato de salud, las garantías explícitas y la protección financiera.
+El módulo trata de los lugares donde vivimos y de cómo se construyen, se compran, se administran y se arriendan. Parte por la ley general de urbanismo y construcciones y su ordenanza, y por los instrumentos de planificación territorial: regional, intercomunal y comunal. Sigue con los permisos de edificación, la recepción final y la responsabilidad de la Dirección de Obras Municipales y de los distintos profesionales.
 
-La segunda parte trata de la relación entre pacientes y profesionales: derechos y deberes de las personas en atención de salud, consentimiento informado, ficha clínica, responsabilidad civil médica y falta de servicio sanitario, y responsabilidad penal y ética.
+La segunda parte estudia el contrato de construcción, a suma alzada y a precios unitarios, y las garantías y responsabilidades por vicios. Luego pasa a los negocios inmobiliarios: promesa de compraventa, compraventa de inmuebles nuevos, loteo, subdivisión y urbanización.
 
-La tercera parte abre áreas especializadas: medicamentos, registro sanitario, farmacovigilancia y farmacias; investigación con seres humanos y comités de ética; donación y trasplante; salud mental e internación involuntaria; bioética del inicio y del final de la vida. Se suman el Código Sanitario, el sumario sanitario, las emergencias y cuarentenas, la regulación del tabaco y del alcohol, las medicinas complementarias y el régimen de cadáveres y cementerios.
+La tercera parte se ocupa de vivir en comunidad y de los derechos sobre el espacio: la copropiedad inmobiliaria, con su régimen de condominios y su administración, y por separado la propiedad horizontal, donde se estudian la asamblea, los gastos comunes y los litigios entre copropietarios; arrendamiento de inmuebles urbanos; expropiación y servidumbres de utilidad pública; vivienda social y subsidios; y patrimonio cultural, con la protección de Monumentos Nacionales.
 
-Se trabaja con casos FICTICIOS, como un procedimiento sin consentimiento o una reacción adversa a un fármaco.
+Se trabaja con casos FICTICIOS, como un edificio con una falla, un loteo sin urbanizar o un conflicto en una asamblea, para que cada regla tenga una cara concreta.
 
 ![Recorrido de las clases del módulo 60](../../assets/modulos/modulo-60-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-El módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Ley penal y teoría del delito. Lo primero porque el sistema de salud es una organización pública con atribuciones y sanciones; lo segundo, por la responsabilidad penal en salud. La responsabilidad civil se apoya en el módulo de Responsabilidad civil.
+Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Contratos civiles. Los permisos municipales y la planificación son derecho administrativo, y la compraventa, el arriendo y la construcción son contratos con reglas propias. Por eso viene después de ambos.
 
-Se conecta con Medicina legal y ciencias forenses, que comparte la mirada médico-jurídica; con Seguros, por los seguros de salud y de responsabilidad; con Educación, discapacidad, personas mayores y migración, por la protección de grupos; con Derecho de familia, por decisiones sobre menores; y con Derechos humanos, por el derecho a la salud y la bioética. También con Emergencias, catástrofes y protección civil.
+Se conecta con Derecho ambiental, porque los grandes proyectos urbanos pueden requerir evaluación; con Derechos reales, posesión y propiedad, por la copropiedad y el dominio; con Responsabilidad civil contractual y extracontractual, por los vicios de construcción; con Derecho tributario, por contribuciones; y con Seguros, por las garantías de obra. También dialoga con Derecho de familia y Sucesiones, ya que la vivienda es un patrimonio familiar clave.
 
-Al terminarlo, quien estudia puede seguir un mismo hecho FICTICIO (una atención con daño) por tres caminos a la vez: el reclamo administrativo, la responsabilidad civil o por falta de servicio y la responsabilidad ética y penal, y ver dónde se cruzan.
+Al cerrar el módulo, quien estudia puede ubicar cualquier conflicto sobre una casa, un edificio o un terreno FICTICIO en su etapa (planificación, permiso, obra, venta, vida en comunidad) y reconocer qué organismo y qué contrato intervienen en ella.
 
 ## 🧰 Antes de empezar
 
-No se requiere formación en salud. Se explican los términos con ejemplos cotidianos. Es importante abordar con respeto los temas sensibles, como el final de la vida, la salud mental y los cadáveres. Si algo es difícil, avanza con pausas.
+Es útil recordar qué es un contrato de compraventa y qué es una responsabilidad por daños. No hace falta saber de arquitectura. Conviene hacer un croquis simple de un terreno FICTICIO con un edificio para visualizar la relación entre planificación, permiso y recepción.
 
-Al leer cada caso FICTICIO de atención de salud, separa tres planos: qué ocurrió en la consulta, qué debía hacerse y quién responde según el prestador sea público o privado. Las normas sanitarias se actualizan; cada regla concreta se verifica en la norma vigente y en el sitio del Ministerio de Salud y de la Superintendencia de Salud.
+Una costumbre que ayuda: pon fecha a cada papel del edificio FICTICIO (permiso, recepción, entrega, garantía) y ordénalos en una línea de tiempo, anotando quién lo emite y quién responde. Los plazos de garantía y los requisitos de permisos no se memorizan: se verifican en la norma vigente y en el sitio de la municipalidad o del ministerio correspondiente.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-60-01"></a>
-- **60-01 · Derecho a la salud en la Constitución y sistema público y privado** — Explica cómo la Constitución reconoce el derecho a la salud y cómo conviven un sistema público y uno privado, y qué puede exigir la persona en cada uno. Sirve de mapa para el resto del módulo.  
-  <sub>[← 59-17](modulo-59.md#clase-59-17) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-02 →](#clase-60-02)</sub>
+- **60-01 · Ley General de Urbanismo y Construcciones y su ordenanza** — Explica la ley que ordena lo que se puede construir y la ordenanza que la detalla. Sirve para saber en qué texto buscar las normas sobre seguridad, altura o uso antes de tramitar una obra.  
+  <sub>[← 59-20](modulo-59.md#clase-59-20) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-02 →](#clase-60-02)</sub>
 <a id="clase-60-02"></a>
-- **60-02 · Ministerio de Salud, Superintendencia de Salud y Fonasa** — Distingue tres instituciones: la que define las políticas de salud, la que fiscaliza a prestadores y aseguradoras, y el fondo que financia la atención del sistema público. Sirve para saber ante quién reclamar.  
+- **60-02 · Instrumentos de planificación territorial: regional, intercomunal y comunal** — Compara los planes regional, intercomunal y comunal y cómo encajan, de lo general a lo local. Sirve para saber qué plan decide si un terreno admite una vivienda, un comercio o una industria.  
   <sub>[← 60-01](#clase-60-01) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-03 →](#clase-60-03)</sub>
 <a id="clase-60-03"></a>
-- **60-03 · Isapres y contrato de salud previsional** — Explica el contrato entre una persona y su aseguradora privada de salud: qué cubre, cómo puede cambiar su precio y cómo se reclama. Se estudia con un plan FICTICIO.  
+- **60-03 · Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales** — Sigue el trámite de un edificio desde el permiso hasta la recepción final que permite habitarlo, y explica qué revisa la Dirección de Obras Municipales y cuándo responde.  
   <sub>[← 60-02](#clase-60-02) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-04 →](#clase-60-04)</sub>
 <a id="clase-60-04"></a>
-- **60-04 · Garantías explícitas en salud y protección financiera** — Enseña qué problemas de salud tienen una cobertura asegurada y cómo se limita el gasto que debe asumir la persona. Cada cobertura se verifica en la fuente oficial.  
+- **60-04 · Responsabilidad de propietario, constructor, arquitecto y revisor** — Distingue quién responde si una obra falla: el dueño del proyecto, la constructora, el arquitecto o el revisor independiente. Sirve para ubicar al responsable en un caso FICTICIO de grietas en un edificio.  
   <sub>[← 60-03](#clase-60-03) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-05 →](#clase-60-05)</sub>
 <a id="clase-60-05"></a>
-- **60-05 · Ley de derechos y deberes de las personas en atención de salud** — Presenta los derechos y deberes de quien se atiende, como recibir información, trato digno y reserva de sus datos, y cómo exigirlos.  
+- **60-05 · Contrato de construcción: suma alzada y precios unitarios** — Compara el contrato a suma alzada, con un precio total fijo, y el de precios unitarios, que se paga por cantidades ejecutadas. Enseña cómo cambia el riesgo de cada parte y qué cláusulas conviene mirar.  
   <sub>[← 60-04](#clase-60-04) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-06 →](#clase-60-06)</sub>
 <a id="clase-60-06"></a>
-- **60-06 · Consentimiento informado y ficha clínica** — Explica la autorización informada que da el paciente antes de un tratamiento y el registro clínico donde queda su historia, con quién puede acceder a él. Sirve para ver cómo se prueba lo ocurrido en una atención.  
+- **60-06 · Garantías y responsabilidad por vicios de construcción** — Estudia la garantía que debe dar quien construye después de entregar la obra y la responsabilidad por defectos que aparecen más tarde. Los plazos exactos se verifican en la fuente oficial.  
   <sub>[← 60-05](#clase-60-05) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-07 →](#clase-60-07)</sub>
 <a id="clase-60-07"></a>
-- **60-07 · Responsabilidad civil médica y falta de servicio sanitario** — Estudia cuándo un médico o un establecimiento debe indemnizar, qué es la falta de servicio en la atención pública y cómo se prueba el daño. Se trabaja con casos FICTICIO.  
+- **60-07 · Promesa de compraventa y compraventa de inmuebles nuevos** — Distingue la promesa, que obliga a firmar el contrato más adelante, de la compraventa ya celebrada de una vivienda nueva, y explica los derechos del comprador frente a la inmobiliaria.  
   <sub>[← 60-06](#clase-60-06) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-08 →](#clase-60-08)</sub>
 <a id="clase-60-08"></a>
-- **60-08 · Responsabilidad penal y ética profesional en salud** — Revisa cuándo un error clínico puede ser delito y cómo se relaciona con el reproche ético de los colegios profesionales. Distingue ambos caminos y sus consecuencias.  
+- **60-08 · Loteo, subdivisión y urbanización** — Explica la diferencia entre dividir un terreno en lotes, subdividirlo y urbanizarlo con calles y servicios, y qué permiso exige cada operación.  
   <sub>[← 60-07](#clase-60-07) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-09 →](#clase-60-09)</sub>
 <a id="clase-60-09"></a>
-- **60-09 · Medicamentos, registro sanitario y fármacovigilancia** — Explica cómo un medicamento obtiene permiso para venderse y cómo se vigilan sus efectos adversos después. Sirve para ver quién responde ante un fármaco inseguro.  
+- **60-09 · Copropiedad inmobiliaria: régimen de condominios y administración** — Presenta el régimen de condominios: qué es propio, qué es común y cómo se administra con un comité y un administrador. Sirve para ubicar el marco general antes de estudiar sus conflictos.  
   <sub>[← 60-08](#clase-60-08) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-10 →](#clase-60-10)</sub>
 <a id="clase-60-10"></a>
-- **60-10 · Farmacias y regulación de la venta de medicamentos** — Estudia qué debe cumplir una farmacia, desde su personal hasta la venta de medicamentos con receta, y qué fiscaliza la autoridad.  
+- **60-10 · Propiedad horizontal: asamblea, gastos comunes y litigios** — Se centra en la vida diaria del edificio: cómo funciona la asamblea de copropietarios, cómo se fijan y se cobran los gastos comunes y cómo se resuelven los litigios entre vecinos. Complementa la clase anterior, que trata el régimen general.  
   <sub>[← 60-09](#clase-60-09) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-11 →](#clase-60-11)</sub>
 <a id="clase-60-11"></a>
-- **60-11 · Investigación científica con seres humanos y comités de ética** — Explica qué exige investigar con personas: consentimiento, protección frente al riesgo y revisión previa de un comité de ética. Sirve para ver quién autoriza un estudio.  
+- **60-11 · Arrendamiento de inmuebles urbanos** — Estudia el contrato de arriendo de viviendas y locales: qué debe pagar y cuidar cada parte, cuándo termina y cómo se reclama ante un incumplimiento.  
   <sub>[← 60-10](#clase-60-10) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-12 →](#clase-60-12)</sub>
 <a id="clase-60-12"></a>
-- **60-12 · Donación y trasplante de órganos** — Presenta cómo se regula donar y recibir órganos, con ideas como el consentimiento y la prohibición de lucrar con ellos. Los detalles se verifican en la fuente oficial.  
+- **60-12 · Expropiación y servidumbres de utilidad pública** — Explica cómo el Estado puede quitar una propiedad por utilidad pública pagando una indemnización, y las servidumbres que limitan un predio sin quitarlo. Sirve para ver las garantías de la persona afectada.  
   <sub>[← 60-11](#clase-60-11) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-13 →](#clase-60-13)</sub>
 <a id="clase-60-13"></a>
-- **60-13 · Salud mental e internación involuntaria** — Estudia las situaciones en que una persona con un problema de salud mental es internada sin su voluntad y qué controles médicos y judiciales la protegen.  
+- **60-13 · Vivienda social, subsidios y políticas habitacionales** — Presenta qué es la vivienda social, cómo funcionan los subsidios habitacionales y qué políticas orientan el acceso. Los requisitos concretos se verifican en la fuente oficial.  
   <sub>[← 60-12](#clase-60-12) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-14 →](#clase-60-14)</sub>
 <a id="clase-60-14"></a>
-- **60-14 · Bioética: inicio y final de la vida en el debate jurídico** — Presenta, sin tomar partido, los debates jurídicos sobre cuándo empieza la vida protegida y cómo se decide sobre el final de la vida.  
+- **60-14 · Patrimonio cultural y Monumentos Nacionales: protección, declaración y fiscalización** — Explica cómo se declara un bien como monumento o patrimonio, qué protección recibe y quién fiscaliza que no se dañe. Sirve para saber qué autorización exige intervenir un edificio histórico.  
   <sub>[← 60-13](#clase-60-13) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-15 →](#clase-60-15)</sub>
 <a id="clase-60-15"></a>
-- **60-15 · Comités de ética y tribunales de ética profesional en salud: sesiones y audiencias** — Entrena la participación en sesiones y audiencias de estos órganos: preparar los antecedentes, declarar y defender una posición ordenada. Se practica con un caso FICTICIO.  
+- **60-15 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 60-14](#clase-60-14) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-16 →](#clase-60-16)</sub>
 <a id="clase-60-16"></a>
-- **60-16 · Código Sanitario y autoridad sanitaria: atribuciones, fiscalización y sumario sanitario** — Explica la ley que ordena el sector sanitario, las facultades de la autoridad sanitaria para inspeccionar y cómo es el sumario sanitario que puede terminar en una sanción.  
+- **60-16 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 60-15](#clase-60-15) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-17 →](#clase-60-17)</sub>
 <a id="clase-60-17"></a>
-- **60-17 · Alertas y emergencias sanitarias: facultades de la autoridad sanitaria, cuarentenas y su control, frente a los estados de excepción** — Estudia qué puede ordenar la autoridad sanitaria en una emergencia, como una cuarentena, qué controles tiene y cómo se distingue de los estados de excepción constitucional.  
-  <sub>[← 60-16](#clase-60-16) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-18 →](#clase-60-18)</sub>
-<a id="clase-60-18"></a>
-- **60-18 · Regulación sanitaria del tabaco y del alcohol; prevención y tratamiento de las adicciones** — Revisa cómo se limitan el consumo y la publicidad del tabaco y del alcohol, y qué se hace para prevenir y tratar las adicciones.  
-  <sub>[← 60-17](#clase-60-17) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-19 →](#clase-60-19)</sub>
-<a id="clase-60-19"></a>
-- **60-19 · Medicinas complementarias: qué está regulado, quién puede ejercerlas y límites de la publicidad** — Explica qué terapias complementarias están reguladas, quién puede ejercerlas legalmente y qué límites tiene anunciarlas.  
-  <sub>[← 60-18](#clase-60-18) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-20 →](#clase-60-20)</sub>
-<a id="clase-60-20"></a>
-- **60-20 · Cadáver, cementerios y servicios funerarios: régimen sanitario y derechos de los deudos** — Estudia el trato legal del cadáver, el funcionamiento de cementerios y servicios funerarios y los derechos de la familia en el duelo.  
-  <sub>[← 60-19](#clase-60-19) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-21 →](#clase-60-21)</sub>
-<a id="clase-60-21"></a>
-- **60-21 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 60-20](#clase-60-20) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-22 →](#clase-60-22)</sub>
-<a id="clase-60-22"></a>
-- **60-22 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 60-21](#clase-60-21) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [60-23 →](#clase-60-23)</sub>
-<a id="clase-60-23"></a>
-- **60-23 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 60-22](#clase-60-22) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [61-01 →](modulo-61.md#clase-61-01)</sub>
+- **60-17 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 60-16](#clase-60-16) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [61-01 →](modulo-61.md#clase-61-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Derecho a la salud y acceso
+### Planificación territorial
 
-No es lo mismo tener derecho a la salud que recibir cualquier prestación. El sistema reconoce garantías explícitas para ciertos problemas de salud, con acceso, oportunidad, calidad y protección financiera.
+Es el mapa de reglas que dice qué se puede construir y dónde. Se parece a un plano de ciudad con colores: cada zona admite ciertos usos.
 
-### Consentimiento informado
+### Permiso y recepción
 
-La persona decide sobre su cuerpo con información suficiente. Para un procedimiento FICTICIO, el equipo debe explicar riesgos, alternativas y beneficios; firmar un papel sin explicar no basta.
+El permiso autoriza construir; la recepción final certifica que lo construido cumple. Habitar o vender sin recepción puede traer problemas.
 
-### Falta de servicio y responsabilidad médica
+### Suma alzada y precios unitarios
 
-Cuando el daño ocurre en un servicio público, se habla de falta de servicio; en un servicio privado, de responsabilidad civil por culpa. Las vías de reclamo y los plazos de cada régimen se verifican en la fuente oficial al desarrollar la clase.
+En la suma alzada, el constructor cobra un precio total fijo por la obra; en precios unitarios, se paga por cantidad de trabajo realizado. Cambia quién asume el riesgo de mayores costos.
 
-### Farmacovigilancia
+### Responsabilidad por vicios
 
-Es el seguimiento de los efectos de los medicamentos una vez en el mercado. Permite detectar reacciones adversas que no se vieron en los ensayos.
+Los defectos de construcción pueden dar lugar a reclamos contra distintos profesionales, dentro de plazos que se verifican. La asignación de responsabilidad depende de quién tuvo la función que falló.
 
-### Autoridad sanitaria
+### Copropiedad y comunidad
 
-Puede fiscalizar, sancionar y, en una emergencia, ordenar medidas como cuarentenas. Sus facultades son distintas de las de un estado de excepción y se controlan judicialmente.
+En un condominio, cada persona tiene un espacio propio y comparte espacios comunes. La asamblea decide los asuntos comunes, y los gastos comunes financian su mantención.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que el consentimiento informado es solo una firma. | Es un proceso de información y decisión; el documento es su constancia. |
-| Pensar que toda complicación médica es mala praxis. | Hay riesgos propios del tratamiento; la responsabilidad requiere falta de diligencia. |
-| Confundir isapre con Fonasa. | Son sistemas distintos con reglas de contrato, financiamiento y garantías diferentes. |
-| Creer que las medicinas complementarias no tienen regulación. | Hay reglas sobre quién las ejerce y sobre su publicidad. |
-| Suponer que una internación involuntaria es una decisión libre del hospital. | Requiere control y garantías. |
-| Olvidar el derecho a acceder a la ficha clínica. | Tiene reglas de acceso y de reserva. |
+| Creer que el permiso de edificación basta para vender o habitar. | Se requiere recepción final de las obras. |
+| Confundir promesa de compraventa con compraventa. | La promesa obliga a celebrar el contrato futuro; la compraventa transfiere el derecho. |
+| Pensar que la responsabilidad de todos los profesionales es la misma. | Depende de su rol: propietario, constructor, arquitecto o revisor. |
+| Suponer que la asamblea puede decidir cualquier cosa. | Debe respetar la ley, el reglamento y los quórums. |
+| Creer que la vivienda social queda fuera del Derecho común. | Se rige por reglas especiales además del régimen general. |
+| Ignorar la protección del patrimonio cultural. | Declarar un bien como monumento impone limitaciones y deberes. |
 
 ## ✅ Al terminar podrás
 
-- Podrás explicar el derecho a la salud y cómo se organizan el sistema público y el privado.
-- Podrás distinguir las funciones del Ministerio, la Superintendencia y Fonasa.
-- Podrás explicar los derechos del paciente, el consentimiento informado y la ficha clínica.
-- Podrás distinguir responsabilidad civil médica y falta de servicio sanitario.
-- Podrás reconocer la regulación de medicamentos, farmacias e investigación con personas.
-- Podrás describir los marcos de trasplantes, salud mental y debates de bioética.
-- Podrás explicar las atribuciones de la autoridad sanitaria en fiscalización y emergencias.
+- Podrás explicar cómo se relacionan planificación territorial, permiso y recepción de obras.
+- Podrás reconocer la responsabilidad de propietario, constructor, arquitecto y revisor.
+- Podrás comparar contrato a suma alzada y a precios unitarios.
+- Podrás explicar la promesa y la compraventa de inmuebles nuevos.
+- Podrás describir el régimen de condominios y la función de la asamblea.
+- Podrás aplicar las reglas del arrendamiento urbano a un caso FICTICIO.
+- Podrás explicar la expropiación, las servidumbres y la protección del patrimonio.
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia primero el sistema, luego la relación con pacientes, después las áreas especiales y por último la autoridad sanitaria. Para cada tema, arma una ficha con derecho, deber, responsable y vía de reclamo. Con un caso FICTICIO de una atención con daño, recorre las posibles responsabilidades.
+Sigue la vida de un edificio FICTICIO: terreno, planificación, permiso, construcción, recepción, venta, vida en comunidad y mejoras. En cada etapa, anota quién interviene y qué responsabilidades surgen. Haz un cuadro de plazos de garantía marcándolos como pendientes de verificación.
 
-En el laboratorio adversarial prueba las confusiones típicas de este módulo: tratar a Fonasa y a las isapres como si fueran lo mismo, o llamar mala praxis a cualquier mal resultado. Recuerda que una IA no es fuente sobre tratamientos ni sobre derechos del paciente, y contrasta con el texto oficial cualquier afirmación suya. Cierra con la evaluación aplicada y la integración.
+En el laboratorio adversarial ponle trampas a tu propia línea de tiempo: vende el departamento FICTICIO antes de la recepción, o culpa al revisor de un defecto que nació en la obra, y explica por qué cada paso está mal. Después resuelve la evaluación aplicada y la integración, y deja anotado, junto a cada plazo de garantía, qué fuente oficial lo fija.
 
 ## 🏛️ Fuentes del módulo
 
@@ -181,12 +163,12 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Sanitario, normas sobre derechos del paciente, medicamentos y trasplantes en su texto vigente. Sirve para citarlas con jurisdicción, número y fecha de consulta. |
-| [Superintendencia de Salud](https://www.supersalud.gob.cl) | Contratos de salud previsional, garantías explícitas y reclamos de usuarios contra isapres y prestadores. |
-| [Servicio Médico Legal](https://www.sml.gob.cl) | Peritajes médico-legales y de salud mental que pueden ordenarse en casos de responsabilidad médica. |
-| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Estándares de derechos humanos sobre el derecho a la salud y la situación de grupos vulnerables. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Fallos sobre responsabilidad médica y falta de servicio sanitario, identificados por tribunal, rol y fecha. |
-| [Ministerio de Salud](https://www.minsal.cl) | Portada del ministerio de salud; punto de partida para regulación sanitaria, farmacia y bioética. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de la ley de urbanismo y construcciones, su ordenanza y las normas de condominios, arriendo y expropiación. Sirve para citarlas con jurisdicción, número y fecha de consulta. |
+| [Contraloría General de la República](https://www.contraloria.cl) | Dictámenes sobre permisos, planificación y actuación de las municipalidades y de las direcciones de obras. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias sobre vicios de construcción, copropiedad y arriendo, para ubicarlas por tribunal, rol y fecha. |
+| [Servicio de Evaluación Ambiental](https://www.sea.gob.cl) | Proyectos inmobiliarios y urbanos que ingresan a evaluación ambiental. |
+| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Derechos de quienes compran una vivienda nueva o contratan servicios inmobiliarios. |
+| [Ministerio de Vivienda y Urbanismo](https://www.minvu.cl) | Portada del ministerio de vivienda y urbanismo; punto de partida para instrumentos de planificación y construcción. |
 
 ## 🔗 Dónde encaja
 
@@ -194,9 +176,9 @@ Este módulo pertenece al [bloque F](../bloques/F/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 13 · Derecho administrativo general](modulo-13.md)
-- [Módulo 14 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-14.md)
-- [Módulo 30 · Ley penal y teoría del delito](modulo-30.md)
+- [Módulo 14 · Derecho administrativo general](modulo-14.md)
+- [Módulo 15 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-15.md)
+- [Módulo 21 · Contratos civiles](modulo-21.md)
 
 ## 📚 Clases
 
@@ -204,80 +186,88 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 60-01 | Derecho a la salud en la Constitución y sistema público y privado | contenido | planificada |
-| 60-02 | Ministerio de Salud, Superintendencia de Salud y Fonasa | contenido | planificada |
-| 60-03 | Isapres y contrato de salud previsional | contenido | planificada |
-| 60-04 | Garantías explícitas en salud y protección financiera | contenido | planificada |
-| 60-05 | Ley de derechos y deberes de las personas en atención de salud | contenido | planificada |
-| 60-06 | Consentimiento informado y ficha clínica | contenido | planificada |
-| 60-07 | Responsabilidad civil médica y falta de servicio sanitario | contenido | planificada |
-| 60-08 | Responsabilidad penal y ética profesional en salud | contenido | planificada |
-| 60-09 | Medicamentos, registro sanitario y fármacovigilancia | contenido | planificada |
-| 60-10 | Farmacias y regulación de la venta de medicamentos | contenido | planificada |
-| 60-11 | Investigación científica con seres humanos y comités de ética | contenido | planificada |
-| 60-12 | Donación y trasplante de órganos | contenido | planificada |
-| 60-13 | Salud mental e internación involuntaria | contenido | planificada |
-| 60-14 | Bioética: inicio y final de la vida en el debate jurídico | contenido | planificada |
-| 60-15 | Comités de ética y tribunales de ética profesional en salud: sesiones y audiencias | contenido | planificada |
-| 60-16 | Código Sanitario y autoridad sanitaria: atribuciones, fiscalización y sumario sanitario | contenido | planificada |
-| 60-17 | Alertas y emergencias sanitarias: facultades de la autoridad sanitaria, cuarentenas y su control, frente a los estados de excepción | contenido | planificada |
-| 60-18 | Regulación sanitaria del tabaco y del alcohol; prevención y tratamiento de las adicciones | contenido | planificada |
-| 60-19 | Medicinas complementarias: qué está regulado, quién puede ejercerlas y límites de la publicidad | contenido | planificada |
-| 60-20 | Cadáver, cementerios y servicios funerarios: régimen sanitario y derechos de los deudos | contenido | planificada |
-| 60-21 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 60-22 | Evaluación aplicada | cierre | planificada |
-| 60-23 | Integración y control de vigencia | cierre | planificada |
+| 60-01 | Ley General de Urbanismo y Construcciones y su ordenanza | contenido | planificada |
+| 60-02 | Instrumentos de planificación territorial: regional, intercomunal y comunal | contenido | planificada |
+| 60-03 | Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales | contenido | planificada |
+| 60-04 | Responsabilidad de propietario, constructor, arquitecto y revisor | contenido | planificada |
+| 60-05 | Contrato de construcción: suma alzada y precios unitarios | contenido | planificada |
+| 60-06 | Garantías y responsabilidad por vicios de construcción | contenido | planificada |
+| 60-07 | Promesa de compraventa y compraventa de inmuebles nuevos | contenido | planificada |
+| 60-08 | Loteo, subdivisión y urbanización | contenido | planificada |
+| 60-09 | Copropiedad inmobiliaria: régimen de condominios y administración | contenido | planificada |
+| 60-10 | Propiedad horizontal: asamblea, gastos comunes y litigios | contenido | planificada |
+| 60-11 | Arrendamiento de inmuebles urbanos | contenido | planificada |
+| 60-12 | Expropiación y servidumbres de utilidad pública | contenido | planificada |
+| 60-13 | Vivienda social, subsidios y políticas habitacionales | contenido | planificada |
+| 60-14 | Patrimonio cultural y Monumentos Nacionales: protección, declaración y fiscalización | contenido | planificada |
+| 60-15 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 60-16 | Evaluación aplicada | cierre | planificada |
+| 60-17 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-36 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
+46 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
 
-- **[acreditación de prestadores](../../docs/glosarios/letra-a.md):** Certificación de que un centro de salud cumple estándares de calidad.
-- **[alta médica](../../docs/glosarios/letra-a.md):** Autorización del médico para que el paciente deje el hospital.
-- **[autorización sanitaria](../../docs/glosarios/letra-a.md):** Permiso que da la autoridad de salud para funcionar a locales y establecimientos.
-- **[cementerio](../../docs/glosarios/letra-c.md):** Lugar autorizado para sepultar cadáveres, sujeto a normas sanitarias.
-- **[comité ético científico](../../docs/glosarios/letra-c.md):** Grupo que revisa si una investigación con personas es ética.
-- **[consentimiento informado](../../docs/glosarios/letra-c.md):** Es la autorización que da un paciente luego de que le explican en qué consiste un tratamiento y sus riesgos.
-- **[cotización de salud](../../docs/glosarios/letra-c.md):** Parte del sueldo que se destina a financiar la salud del trabajador.
-- **[cuidados paliativos](../../docs/glosarios/letra-c.md):** Atención para aliviar el dolor y mejorar la calidad de vida de enfermos graves.
-- **[directriz anticipada](../../docs/glosarios/letra-d.md):** Instrucciones que alguien deja para su tratamiento si no puede decidir después.
-- **[donante de órganos](../../docs/glosarios/letra-d.md):** Persona que permite que sus órganos se usen para salvar a otros.
-- **[emergencia sanitaria](../../docs/glosarios/letra-e.md):** Situación grave de salud pública en que la autoridad puede tomar medidas excepcionales.
-- **[ensayo clínico](../../docs/glosarios/letra-e.md):** Estudio con personas para ver si un tratamiento funciona y es seguro.
-- **[eutanasia](../../docs/glosarios/letra-e.md):** Poner fin a la vida de una persona enferma para evitar su sufrimiento.
-- **[falta de servicio sanitario](../../docs/glosarios/letra-f.md):** Es cuando un hospital público atiende mal o tarde, y por eso causa un daño a un paciente.
-- **[farmacovigilancia](../../docs/glosarios/letra-f.md):** Vigilancia de los efectos no deseados de los medicamentos.
-- **[ficha clínica](../../docs/glosarios/letra-f.md):** Es el registro donde se anotan los datos de salud y tratamientos de un paciente.
-- **[Fonasa](../../docs/glosarios/letra-f.md):** Es el seguro público de salud en Chile.
-- **[garantías explícitas en salud](../../docs/glosarios/letra-g.md):** Es un conjunto de enfermedades con acceso, plazos y costos garantizados por ley.
-- **[historia clínica](../../docs/glosarios/letra-h.md):** Registro de la atención y evolución de un paciente.
-- **[internación involuntaria](../../docs/glosarios/letra-i.md):** Hospitalización psiquiátrica que se hace sin que la persona la acepte.
-- **[interrupción del embarazo](../../docs/glosarios/letra-i.md):** Término voluntario de un embarazo en las situaciones que la ley permite.
-- **[Isapre](../../docs/glosarios/letra-i.md):** Es una empresa privada de salud donde las personas pueden afiliarse y pagar su plan.
-- **[lex artis](../../docs/glosarios/letra-l.md):** Reglas y buenas prácticas de una profesión, como la medicina.
-- **[muerte encefálica](../../docs/glosarios/letra-m.md):** Pérdida total y definitiva de funciones del cerebro.
-- **[negligencia médica](../../docs/glosarios/letra-n.md):** Error o descuido grave de un profesional de la salud que daña al paciente.
-- **[obligación de medios](../../docs/glosarios/letra-o.md):** Compromiso de hacer lo posible, sin garantizar un resultado.
-- **[prestador de salud](../../docs/glosarios/letra-p.md):** Hospital, clínica, consultorio o profesional que entrega atención médica.
-- **[receta médica](../../docs/glosarios/letra-r.md):** Documento donde el médico indica un medicamento.
-- **[registro sanitario](../../docs/glosarios/letra-r.md):** Autorización para vender un medicamento o alimento.
-- **[secreto profesional médico](../../docs/glosarios/letra-s.md):** Deber del médico de no revelar lo que sabe de su paciente.
-- **[seguro de salud](../../docs/glosarios/letra-s.md):** Sistema que cubre parte de los gastos médicos de una persona.
-- **[servicios funerarios](../../docs/glosarios/letra-s.md):** Servicios que se contratan para velar, trasladar y sepultar o cremar a una persona fallecida.
-- **[sumario sanitario](../../docs/glosarios/letra-s.md):** Investigación de la autoridad de salud ante una infracción.
-- **[Superintendencia de Salud](../../docs/glosarios/letra-s.md):** Es el organismo que supervisa a las isapres, al Fonasa y a los prestadores de salud.
-- **[trasplante](../../docs/glosarios/letra-t.md):** Cirugía en que un órgano sano reemplaza a uno enfermo.
-- **[urgencia vital](../../docs/glosarios/letra-u.md):** Situación en que una persona puede morir o quedar con grave daño si no la atienden de inmediato.
+- **[administrador de condominio](../../docs/glosarios/letra-a.md):** Persona encargada de gestionar el edificio o condominio.
+- **[altura máxima y densidad](../../docs/glosarios/letra-a.md):** Reglas que limitan qué tan alto y con cuántas viviendas se puede construir.
+- **[antejardín](../../docs/glosarios/letra-a.md):** Espacio libre entre la calle y la fachada de la casa.
+- **[anteproyecto de edificación](../../docs/glosarios/letra-a.md):** Primer diseño de una obra que se somete a revisión antes del proyecto definitivo.
+- **[arquitecto proyectista](../../docs/glosarios/letra-a.md):** Profesional que diseña los planos de una obra.
+- **[arrendamiento de inmuebles urbanos](../../docs/glosarios/letra-a.md):** Contrato para usar una casa o departamento a cambio de un pago periódico.
+- **[bien común](../../docs/glosarios/letra-b.md):** Parte de un edificio o condominio que pertenece a todos los dueños.
+- **[bienes fiscales](../../docs/glosarios/letra-b.md):** Bienes del Estado que usa la Administración y que no están a disposición de todos.
+- **[cambio de uso de suelo rural](../../docs/glosarios/letra-c.md):** Autorización para usar un terreno rural en algo que no sea agrícola.
+- **[campamento](../../docs/glosarios/letra-c.md):** Asentamiento informal de viviendas en terrenos sin autorización.
+- **[certificado de informaciones previas](../../docs/glosarios/letra-c.md):** Documento municipal que informa qué se puede construir en un terreno.
+- **[comité de administración](../../docs/glosarios/letra-c.md):** Grupo de copropietarios que supervisa al administrador del edificio.
+- **[constructor](../../docs/glosarios/letra-c.md):** Persona o empresa que ejecuta la obra de construcción.
+- **[contrato a precios unitarios](../../docs/glosarios/letra-c.md):** Contrato de obra en que se paga según la cantidad de trabajo realizado.
+- **[contrato a suma alzada](../../docs/glosarios/letra-c.md):** Contrato de construcción donde el precio total se pacta de antemano, sin importar los cambios en la cantidad exacta de obra.
+- **[copropiedad inmobiliaria](../../docs/glosarios/letra-c.md):** Régimen que regula edificios y condominios con partes comunes y partes privadas.
+- **[derecho de propiedad](../../docs/glosarios/letra-d.md):** El derecho a ser dueño de bienes y a que no se los quiten sin una causa legal y compensación.
+- **[Dirección de Obras Municipales](../../docs/glosarios/letra-d.md):** Es la oficina de la municipalidad que revisa y autoriza las construcciones.
+- **[estado de pago](../../docs/glosarios/letra-e.md):** Cobro parcial de una obra según su avance.
+- **[expropiación](../../docs/glosarios/letra-e.md):** Cuando el Estado toma una propiedad privada por razones de interés público y debe pagar una indemnización.
+- **[gastos comunes](../../docs/glosarios/letra-g.md):** Son los pagos mensuales que hacen los dueños de un edificio para mantener las áreas compartidas.
+- **[inmueble de conservación histórica](../../docs/glosarios/letra-i.md):** Construcción que se protege por su valor histórico o arquitectónico.
+- **[inspección técnica de obra](../../docs/glosarios/letra-i.md):** Revisión independiente de que la obra se construya según lo proyectado.
+- **[límite urbano](../../docs/glosarios/letra-l.md):** Línea que separa la ciudad del campo para efectos de planificación.
+- **[línea oficial](../../docs/glosarios/letra-l.md):** Límite entre el terreno privado y la calle o espacio público.
+- **[loteo](../../docs/glosarios/letra-l.md):** Es dividir un terreno en varios sitios para venderlos, con calles y servicios.
+- **[monumento nacional](../../docs/glosarios/letra-m.md):** Bien histórico, natural o arqueológico protegido por el Estado.
+- **[ocupación de suelo](../../docs/glosarios/letra-o.md):** Parte del terreno que se puede cubrir con construcción.
+- **[ordenanza ambiental municipal](../../docs/glosarios/letra-o.md):** Norma que dicta una municipalidad para proteger el ambiente en su comuna.
+- **[Ordenanza General de Urbanismo y Construcciones](../../docs/glosarios/letra-o.md):** Reglamento detallado que dice cómo se debe construir y urbanizar.
+- **[permiso de edificación](../../docs/glosarios/letra-p.md):** Es la autorización de la municipalidad para construir.
+- **[plan regulador comunal](../../docs/glosarios/letra-p.md):** El plan que define cómo se pueden usar los terrenos de una comuna.
+- **[plan regulador intercomunal](../../docs/glosarios/letra-p.md):** Plan que ordena el uso del suelo de varias comunas que forman una unidad urbana.
+- **[plan regulador metropolitano](../../docs/glosarios/letra-p.md):** Plan que ordena el territorio de una gran área urbana compuesta de varias comunas.
+- **[recepción final](../../docs/glosarios/letra-r.md):** Es la aprobación de la municipalidad que certifica que la obra terminada cumple lo autorizado.
+- **[reglamento de copropiedad](../../docs/glosarios/letra-r.md):** Reglas internas que rigen la convivencia en un edificio o condominio.
+- **[restitución del inmueble arrendado](../../docs/glosarios/letra-r.md):** Devolver la propiedad al dueño cuando termina el arriendo.
+- **[retención de garantía](../../docs/glosarios/letra-r.md):** Parte del pago que el cliente guarda para asegurar la buena calidad de la obra.
+- **[seccional](../../docs/glosarios/letra-s.md):** Plan de detalle para una zona pequeña de una comuna.
+- **[servidumbre de utilidad pública](../../docs/glosarios/letra-s.md):** Restricción que se impone a un terreno por una necesidad colectiva.
+- **[subdivisión predial](../../docs/glosarios/letra-s.md):** Dividir un terreno en terrenos más pequeños.
+- **[subsidio habitacional](../../docs/glosarios/letra-s.md):** Ayuda económica del Estado para comprar, construir o arrendar una vivienda.
+- **[urbanización](../../docs/glosarios/letra-u.md):** Obras de calles, agua, luz y alcantarillado necesarias para que un terreno sea habitable.
+- **[uso de suelo](../../docs/glosarios/letra-u.md):** Para qué actividad está permitido usar un terreno: vivienda, comercio, industria.
+- **[vicios de construcción](../../docs/glosarios/letra-v.md):** Son defectos o fallas en una obra terminada que afectan su calidad o seguridad.
+- **[vivienda social](../../docs/glosarios/letra-v.md):** Casa o departamento de bajo costo para familias con menos recursos.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 60-21. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 60-22, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 60-15. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 60-16, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Sanitario](../../rutas/sanitario.md)
+- [Ambiental](../../rutas/ambiental.md)
+- [Notarial y registral](../../rutas/notarial.md)
+- [Emergencias y protección civil](../../rutas/emergencias-proteccion-civil.md)
+- [Abogado municipal](../../rutas/abogado-municipal.md)
+- [Juez de policía local](../../rutas/juez-policia-local.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

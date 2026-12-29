@@ -1,6 +1,6 @@
 {"figuras":[
-{"tipo":"flujo","titulo":"Cómo resolver la evaluación","alt":"Seis pasos","pasos":[{"t":"Fechar el caso"},{"t":"Separar preguntas"},{"t":"Ubicar norma"},{"t":"Aplicar a hechos"},{"t":"Declarar pendientes"},{"t":"Revisar"}]},
-{"tipo":"mapa","titulo":"Competencias evaluadas","alt":"Seis","centro":"Evaluación","detalle":"módulo 16","ramas":[{"t":"Transparencia"},{"t":"Reserva"},{"t":"Datos"},{"t":"Lobby"},{"t":"Participación"},{"t":"Trámite digital"}]},
-{"tipo":"comparacion","titulo":"Respuesta suficiente y destacada","alt":"Niveles","columnas":[{"t":"Suficiente","items":["Norma correcta","Conclusión"]},{"t":"Destacada","items":["Vigencia","Alternativas","Límites"]}]},
-{"tipo":"linea","titulo":"Línea de tiempo del caso","alt":"Hitos","hitos":[{"t":"Solicitud"},{"t":"Respuesta"},{"t":"Reclamo"},{"t":"2027: nuevo régimen"}]}
+{"tipo":"comparacion","titulo":"Inhabilidad e incompatibilidad","alt":"Dos figuras distintas","columnas":[{"t":"Inhabilidad","items":["Impide ingresar o seguir","Persona o situación","Ej.: parentesco o contratos"]},{"t":"Incompatibilidad","items":["Dos actividades no conviven","Elegir o cesar una","Ej.: horario o materias propias"]}]},
+{"tipo":"mapa","titulo":"Inhabilidades de ingreso","alt":"Tres causales del artículo 54","centro":"No ingresan","detalle":"art. 54","ramas":[{"t":"Contratos de 200 UTM o más"},{"t":"Litigios pendientes"},{"t":"Parentesco con jefaturas"},{"t":"Condena por crimen o simple delito"}]},
+{"tipo":"flujo","titulo":"Si la inhabilidad aparece después","alt":"Pasos del artículo 64","pasos":[{"t":"Configuración de la causal"},{"t":"Declarar al superior en 10 días"},{"t":"Presentar renuncia"},{"t":"Excepción: traslado del subalterno"},{"t":"Incumplimiento: destitución"}]},
+{"tipo":"linea","titulo":"Plazos y efectos","alt":"Hitos de inhabilidades","hitos":[{"t":"Declaración jurada al postular"},{"t":"10 días si sobreviene"},{"t":"6 meses tras cesar en fiscalizadora"}]}
 ]}

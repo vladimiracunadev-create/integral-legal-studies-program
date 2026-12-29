@@ -1,95 +1,95 @@
 {
- "de_que_trata": "El módulo estudia recursos naturales que tienen valor económico y que el Estado regula con cuidado: el agua, los minerales y la energía. Comienza con la idea de bienes nacionales de uso público y el dominio del Estado sobre los recursos. Luego estudia el agua: dominio público, derechos de aprovechamiento, su constitución, tramitación y regularización, las organizaciones de usuarios, la Dirección General de Aguas, los conflictos por extracción y caudales ecológicos, y los servicios sanitarios.\n\nLa segunda parte aborda la minería: concesión minera, pertenencia, amparo, dominio minero, exploración y explotación, contratos mineros, pequeña minería y seguridad, cierre de faenas y pasivos ambientales, y el debate regulatorio sobre litio y minerales estratégicos.\n\nLa tercera parte trata de energía: régimen eléctrico con generación, transmisión y distribución; hidrocarburos; el Coordinador Eléctrico Nacional y la Comisión Nacional de Energía; energías renovables, servidumbres y contratos de suministro; y energía nuclear con su régimen de seguridad radiológica.\n\nEn todos los casos hay una pregunta común: quién es dueño, quién puede usar y bajo qué condiciones. Se responde con ejemplos FICTICIOS de un proyecto agrícola, minero o solar.",
- "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Derecho ambiental. Se ubica después del marco ambiental porque cada actividad que aquí se estudia, como explotar una mina o instalar una central, debe pasar por los controles ambientales. Las concesiones y permisos son actos administrativos, por eso se parte desde la base administrativa.\n\nEs complemento de Urbanismo, construcción e inmobiliario, que regula el territorio; de Pesca, acuicultura, recursos forestales y del mar, que trata otros recursos; y de Pueblos indígenas y derecho, porque muchos proyectos afectan tierras y aguas indígenas. También se conecta con Derecho tributario por regalías y patentes, y con Libre competencia por el mercado eléctrico.\n\nSu aporte propio es una pregunta que se repite en cada recurso: quién es dueño, quién otorga el derecho y bajo qué condiciones se pierde.",
- "antes_de_empezar": "Hay que tener claro qué es un bien de dominio público y qué es una concesión. No se necesitan conocimientos de hidrología, geología ni ingeniería eléctrica. Los términos se explican con ejemplos FICTICIOS, como un vecino que tiene derecho a sacar una cantidad de agua de un canal compartido.\n\nUn hábito que rinde: ante cada recurso, responde quién es el dueño, quién otorga derechos, cómo se pierden y quién fiscaliza. El régimen de aguas y de minería ha tenido reformas, por lo que cada regla concreta se verifica en la norma vigente. Los casos son FICTICIOS.",
+ "de_que_trata": "Este módulo explica cómo el Derecho protege el medio ambiente y cómo decide qué proyectos pueden construirse. Parte por la Constitución y el derecho a vivir en un medio ambiente libre de contaminación, y por los principios que guían la materia: prevención, precaución y quien contamina paga. Luego presenta la ley de bases del medio ambiente y la institucionalidad: el Ministerio, el Servicio de Evaluación Ambiental y la Superintendencia del Medio Ambiente.\n\nLa segunda parte sigue la vida de un proyecto. Un proyecto FICTICIO, como una planta industrial, ingresa al Sistema de Evaluación de Impacto Ambiental con una declaración o un estudio, pasa por participación ciudadana y, si corresponde, consulta indígena, y termina con una resolución de calificación ambiental y sus recursos. Se suman las normas de calidad y de emisión y los planes de prevención y de descontaminación.\n\nLa tercera parte trata de control y reparación: fiscalización y sanción, programas de cumplimiento, autodenuncia, responsabilidad por daño ambiental y acción de reparación, y los Tribunales Ambientales con sus audiencias y alegatos. Se amplía a biodiversidad, áreas protegidas, recursos forestales, cambio climático, residuos y responsabilidad extendida del productor, y, como tema vecino, a los deberes sobre mascotas y animales de compañía, que se estudian por su lógica de deber, sanción y responsabilidad civil.\n\nEl lector aprende a seguir un proyecto de principio a fin y a distinguir qué autoridad decide cada cosa.",
+ "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y responsabilidad del Estado, y Contratación pública, municipalidades, probidad y Contraloría. El Derecho ambiental es en buena parte derecho administrativo: permisos, fiscalización, sanciones y recursos contra actos de la autoridad. Sin esa base, la evaluación ambiental parece un trámite aislado.\n\nEs la puerta del Bloque F. De él dependen Aguas, minería y energía, que opera bajo el marco ambiental, y Urbanismo, construcción e inmobiliario, que comparte la lógica de permisos y planificación territorial. También se conecta con Pueblos indígenas y derecho, por la consulta indígena; con Pesca, acuicultura, recursos forestales y del mar; y con Emergencias, catástrofes y protección civil, por la gestión del riesgo.\n\nSu idea más útil para el resto del bloque es el esquema permiso previo, fiscalización, sanción y reclamo, que reaparece en cada sector.",
+ "antes_de_empezar": "Conviene recordar cómo se estructuran los actos administrativos y qué es un recurso administrativo. No se necesita formación científica: los conceptos técnicos, como contaminante o emisión, se explican al paso. Es útil dibujar la línea de tiempo de un proyecto con cada organismo que interviene.\n\nUn hábito que rinde: ante cada instrumento ambiental, anota quién lo dicta, a quién obliga y quién fiscaliza. Las normas y los umbrales concretos se verifican en los sitios oficiales del Servicio de Evaluación Ambiental y de la Superintendencia del Medio Ambiente. Los casos son FICTICIOS, sin datos de proyectos reales.",
  "conceptos_clave": [
   {
-   "titulo": "Dominio público y derecho de aprovechamiento",
-   "texto": "El agua es un bien nacional de uso público, pero una persona puede tener un derecho de aprovechamiento para usarla. Ese derecho se estudia como derecho real, protegido por el ordenamiento: no se es dueño del río, sino titular de un derecho sobre su uso, cuyo alcance, duración y causales de término se verifican en el Código de Aguas vigente."
+   "titulo": "Principios ambientales",
+   "texto": "Prevención actúa cuando el riesgo es conocido; precaución, cuando hay duda científica seria sobre un daño grave; contaminador pagador, cuando alguien debe asumir el costo del daño que causa. Son como tres lámparas que se encienden según lo que se sabe del riesgo."
   },
   {
-   "titulo": "Concesión minera",
-   "texto": "El Estado conserva el dominio de los minerales, pero otorga a particulares el derecho exclusivo de explorarlos o explotarlos. Para mantenerlo existen obligaciones, como el pago de patentes."
+   "titulo": "Evaluación de impacto ambiental",
+   "texto": "Es el procedimiento que revisa un proyecto antes de que se ejecute. Una declaración basta si no hay efectos significativos; si los hay, se exige un estudio más profundo con medidas de mitigación, reparación o compensación."
   },
   {
-   "titulo": "Cierre de faenas y pasivos ambientales",
-   "texto": "Una mina debe prever su cierre. Los pasivos son daños que quedan después de la actividad; planificar su manejo evita que los pague la comunidad."
+   "titulo": "Participación ciudadana y consulta indígena",
+   "texto": "Las comunidades pueden opinar y las observaciones deben ser consideradas. La consulta indígena es un proceso especial cuando un proyecto afecta directamente a pueblos indígenas."
   },
   {
-   "titulo": "Sistema eléctrico",
-   "texto": "Se divide en generar, transportar y distribuir electricidad, cada etapa con reglas propias. Coordinar el sistema permite que el suministro llegue sin cortes."
+   "titulo": "Fiscalización y programa de cumplimiento",
+   "texto": "La Superintendencia vigila el cumplimiento de las condiciones. Ante una infracción, una empresa FICTICIA puede proponer un programa de cumplimiento para corregir el problema en lugar de enfrentar de inmediato una sanción."
   },
   {
-   "titulo": "Servidumbres",
-   "texto": "Son derechos para pasar líneas, cañerías o caminos por terrenos ajenos. Permiten que los proyectos se conecten, pero exigen compensación y procedimiento."
+   "titulo": "Daño ambiental",
+   "texto": "Es la pérdida o disminución significativa del medio ambiente. Quien lo causa por culpa o dolo debe repararlo. Los Tribunales Ambientales conocen estas demandas y otras reclamaciones contra actos de la autoridad."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que tener un derecho de agua es ser dueño del agua.",
-   "correccion": "Se tiene un derecho de aprovechamiento, de naturaleza real, sobre el uso del agua en las condiciones del título; el agua misma sigue siendo un bien nacional de uso público."
+   "error": "Creer que todo proyecto necesita un estudio de impacto ambiental.",
+   "correccion": "Solo ciertos proyectos ingresan al sistema y la vía depende de sus efectos."
   },
   {
-   "error": "Pensar que una concesión minera es propiedad plena del mineral.",
-   "correccion": "Es un derecho con su régimen propio, y el dominio del Estado persiste."
+   "error": "Pensar que la Superintendencia aprueba los proyectos.",
+   "correccion": "La aprobación corresponde a la autoridad de evaluación; la Superintendencia fiscaliza y sanciona."
   },
   {
-   "error": "Suponer que un proyecto energético no pasa por evaluación ambiental.",
-   "correccion": "Puede requerirla según sus características."
+   "error": "Confundir daño ambiental con cualquier contaminación.",
+   "correccion": "El daño ambiental tiene un concepto legal específico."
   },
   {
-   "error": "Confundir regulación sanitaria con derechos de agua.",
-   "correccion": "Los servicios sanitarios son un servicio público regulado, distinto de los derechos de aprovechamiento de aguas."
+   "error": "Suponer que la participación ciudadana es solo informativa.",
+   "correccion": "Debe responderse y puede influir en la resolución."
   },
   {
-   "error": "Creer que el litio está regulado como cualquier mineral.",
-   "correccion": "Hay un debate regulatorio y regímenes especiales; se verifica en la fuente."
+   "error": "Olvidar la dimensión climática y de residuos.",
+   "correccion": "El Derecho ambiental incluye cambio climático y responsabilidad extendida del productor."
   },
   {
-   "error": "Olvidar los pasivos al cierre.",
-   "correccion": "La responsabilidad no termina con el cese de la actividad."
+   "error": "Creer que los deberes sobre mascotas son parte de la evaluación de proyectos.",
+   "correccion": "Son un tema vecino, regulado por deberes del tenedor y responsabilidad civil; se estudia en este módulo por su estructura de deber, sanción y reparación y no porque pertenezca al sistema de evaluación."
   }
  ],
  "al_terminar": [
-  "Podrás explicar el dominio del Estado sobre los recursos naturales y la categoría de bienes nacionales de uso público.",
-  "Podrás describir cómo se constituye y regulariza un derecho de aguas y cómo se organiza su gestión.",
-  "Podrás analizar un conflicto FICTICIO por extracción y caudal ecológico.",
-  "Podrás explicar la concesión minera y sus obligaciones.",
-  "Podrás reconocer las responsabilidades de cierre de faenas.",
-  "Podrás describir el régimen eléctrico y los roles de sus organismos.",
-  "Podrás distinguir los regímenes de hidrocarburos, energías renovables y energía nuclear."
+  "Podrás explicar el derecho a un medio ambiente libre de contaminación y los principios ambientales.",
+  "Podrás identificar los organismos ambientales y qué decide cada uno.",
+  "Podrás seguir un proyecto FICTICIO por el Sistema de Evaluación de Impacto Ambiental.",
+  "Podrás explicar el rol de la participación ciudadana y de la consulta indígena.",
+  "Podrás distinguir normas de calidad, normas de emisión y planes de descontaminación.",
+  "Podrás describir fiscalización, programa de cumplimiento y sanciones.",
+  "Podrás explicar la acción de reparación del daño ambiental y la competencia de los Tribunales Ambientales."
  ],
- "como_estudiar": "Estudia por recurso: agua, minería, energía. Para cada uno, completa una ficha con dominio, título, organismo, obligaciones y causas de término. Con un caso FICTICIO de un proyecto minero con uso de agua y energía, une las fichas y detecta conflictos.\n\nEn el laboratorio adversarial recibirás un caso FICTICIO donde un título de aguas se trata como propiedad del agua y una concesión minera como dueña del mineral: corrige ambas ideas y revisa si alguna reforma cambia el resultado. Luego resuelve la evaluación aplicada y la integración uniendo tus fichas de agua, minería y energía, sin apoyarte en una IA como fuente.",
+ "como_estudiar": "Estudia por etapas: marco y principios, evaluación de proyectos, normas e instrumentos, fiscalización y responsabilidad, tribunales. Para cada etapa arma un diagrama de «quién, qué decide, qué recurso existe». Con un caso FICTICIO de una planta, recorre todo el camino, desde la declaración de impacto hasta una eventual demanda.\n\nEn el laboratorio adversarial se mezclan las atribuciones: un caso FICTICIO le asigna a la Superintendencia una decisión que corresponde al organismo que evalúa, y tu tarea es corregirlo y citar la fuente oficial. Luego resuelve la evaluación aplicada y la integración recorriendo el camino completo de la planta FICTICIA, y no uses una IA para fijar umbrales o plazos: nunca es fuente.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente de los códigos de aguas y de minería y de las normas eléctricas, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente de las normas ambientales, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
    "nombre": "Servicio de Evaluación Ambiental",
-   "descripcion": "Evaluación de proyectos mineros, energéticos y de uso de agua.",
+   "descripcion": "Sistema de evaluación y guías de procedimiento.",
    "url": "https://www.sea.gob.cl"
   },
   {
    "nombre": "Superintendencia del Medio Ambiente",
-   "descripcion": "Fiscalización ambiental de actividades extractivas.",
+   "descripcion": "Fiscalización, sanciones y programas de cumplimiento.",
    "url": "https://portal.sma.gob.cl"
   },
   {
+   "nombre": "Consejo de Defensa del Estado",
+   "descripcion": "Representación del Estado en acciones por daño ambiental; su alcance se verifica en la fuente oficial.",
+   "url": "https://www.cde.cl"
+  },
+  {
    "nombre": "Contraloría General de la República",
-   "descripcion": "Control de actos de la autoridad en materia de recursos.",
+   "descripcion": "Control de legalidad de actos administrativos.",
    "url": "https://www.contraloria.cl"
   },
   {
-   "nombre": "Poder Judicial de Chile",
-   "descripcion": "Resoluciones sobre derechos de agua, concesiones y servidumbres, que se citan con tribunal, rol y fecha.",
-   "url": "https://www.pjud.cl"
-  },
-  {
-   "nombre": "Dirección General de Aguas",
-   "descripcion": "Organismo que administra la información sobre aguas; para el módulo sirve de punto de partida para derechos de aprovechamiento.",
-   "url": "https://dga.mop.gob.cl"
+   "nombre": "Conaf",
+   "descripcion": "Bosques y áreas protegidas: dónde mirar para los temas forestales y de conservación del módulo.",
+   "url": "https://www.conaf.cl"
   }
  ]
 }

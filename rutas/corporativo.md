@@ -3,9 +3,9 @@
 
 # 💼 Corporativo y M&A
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -59,29 +59,29 @@ El programa te da método y casos ficticios, pero **no** la experiencia de negoc
 
 ## 🗺️ Tu ruta en el programa
 
-Base común: todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md) y [77](../curriculum/modulos/modulo-77.md) (pensamiento jurídico, investigación y citación, fuentes chilenas y vigencia, ética profesional). Luego, en orden numérico:
+Base común: todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md), [09](../curriculum/modulos/modulo-09.md) y [78](../curriculum/modulos/modulo-78.md) (pensamiento jurídico, investigación y citación, fuentes chilenas y vigencia, ética profesional). Luego, en orden numérico:
 
-1. 📚 [**Módulo 47 — Sociedades y gobierno corporativo**](../curriculum/modulos/modulo-47.md) (clases 47-01 a 47-26). Es el marco societario: tipos de sociedad, directorio y gobierno.
-   Clases clave: [47-08 · Sociedades anónimas abiertas y cerradas](../curriculum/modulos/modulo-47.md), [47-11 · Directorio: deberes, responsabilidad y comités](../curriculum/modulos/modulo-47.md), [47-19 · Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica](../curriculum/modulos/modulo-47.md)
-1. 📚 [**Módulo 48 — Contratos comerciales y fusiones y adquisiciones**](../curriculum/modulos/modulo-48.md) (clases 48-01 a 48-29). Contratos mercantiles y operaciones de M&A de principio a fin.
-   Clases clave: [48-10 · Operaciones de M&A: etapas y estructuración](../curriculum/modulos/modulo-48.md), [48-13 · Contrato de compraventa de acciones o de activos](../curriculum/modulos/modulo-48.md), [48-16 · Integración posterior y cierre de la operación](../curriculum/modulos/modulo-48.md)
-1. 📚 [**Módulo 49 — Startups, venture capital y emprendimiento**](../curriculum/modulos/modulo-49.md) (clases 49-01 a 49-11). Emprendimiento y financiamiento de riesgo, útil para clientes de crecimiento.
-   Clases clave: [49-02 · Pacto de socios y fundadores](../curriculum/modulos/modulo-49.md), [49-04 · Rondas de financiamiento y capital de riesgo](../curriculum/modulos/modulo-49.md), [49-07 · Valorización y cláusulas de protección del inversionista](../curriculum/modulos/modulo-49.md)
-1. 📚 [**Módulo 50 — Insolvencia, reorganización y cobranza**](../curriculum/modulos/modulo-50.md) (clases 50-01 a 50-20). Cobranza y reorganización: qué pasa cuando la empresa no puede pagar.
-   Clases clave: [50-03 · Juicio ejecutivo y cumplimiento de títulos](../curriculum/modulos/modulo-50.md), [50-07 · Acuerdo de reorganización judicial y extrajudicial](../curriculum/modulos/modulo-50.md), [50-09 · Verificación de créditos y junta de acreedores](../curriculum/modulos/modulo-50.md)
-1. 📚 [**Módulo 53 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-53.md) (clases 53-01 a 53-15). Lenguaje contable y pericial para dialogar con finanzas y auditoría.
-   Clases clave: [53-05 · Auditoría externa y control interno](../curriculum/modulos/modulo-53.md), [53-07 · Valoración de empresas y de activos](../curriculum/modulos/modulo-53.md), [53-11 · Informe pericial: contenido y valoración probatoria](../curriculum/modulos/modulo-53.md)
-1. 📚 [**Módulo 54 — Banca, mercado de valores y fintech**](../curriculum/modulos/modulo-54.md) (clases 54-01 a 54-21). Banca y mercado de valores: reguladores, información privilegiada y prevención.
-   Clases clave: [54-01 · Sistema financiero chileno y sus reguladores](../curriculum/modulos/modulo-54.md), [54-12 · Información privilegiada y manipulación de mercado](../curriculum/modulos/modulo-54.md), [54-14 · Prevención de lavado de activos y financiamiento del terrorismo](../curriculum/modulos/modulo-54.md)
-1. 📚 [**Módulo 56 — Libre competencia y protección del consumidor**](../curriculum/modulos/modulo-56.md) (clases 56-01 a 56-21). Libre competencia y consumidor, que condicionan muchas operaciones.
-   Clases clave: [56-03 · Colusión y carteles](../curriculum/modulos/modulo-56.md), [56-07 · Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia](../curriculum/modulos/modulo-56.md), [56-09 · Ley de Protección de los Derechos del Consumidor: ámbito y derechos](../curriculum/modulos/modulo-56.md)
+1. 📚 [**Módulo 48 — Sociedades y gobierno corporativo**](../curriculum/modulos/modulo-48.md) (clases 48-01 a 48-26). Es el marco societario: tipos de sociedad, directorio y gobierno.
+   Clases clave: [48-08 · Sociedades anónimas abiertas y cerradas](../curriculum/modulos/modulo-48.md), [48-11 · Directorio: deberes, responsabilidad y comités](../curriculum/modulos/modulo-48.md), [48-19 · Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica](../curriculum/modulos/modulo-48.md)
+1. 📚 [**Módulo 49 — Contratos comerciales y fusiones y adquisiciones**](../curriculum/modulos/modulo-49.md) (clases 49-01 a 49-29). Contratos mercantiles y operaciones de M&A de principio a fin.
+   Clases clave: [49-10 · Operaciones de M&A: etapas y estructuración](../curriculum/modulos/modulo-49.md), [49-13 · Contrato de compraventa de acciones o de activos](../curriculum/modulos/modulo-49.md), [49-16 · Integración posterior y cierre de la operación](../curriculum/modulos/modulo-49.md)
+1. 📚 [**Módulo 50 — Startups, venture capital y emprendimiento**](../curriculum/modulos/modulo-50.md) (clases 50-01 a 50-11). Emprendimiento y financiamiento de riesgo, útil para clientes de crecimiento.
+   Clases clave: [50-02 · Pacto de socios y fundadores](../curriculum/modulos/modulo-50.md), [50-04 · Rondas de financiamiento y capital de riesgo](../curriculum/modulos/modulo-50.md), [50-07 · Valorización y cláusulas de protección del inversionista](../curriculum/modulos/modulo-50.md)
+1. 📚 [**Módulo 51 — Insolvencia, reorganización y cobranza**](../curriculum/modulos/modulo-51.md) (clases 51-01 a 51-20). Cobranza y reorganización: qué pasa cuando la empresa no puede pagar.
+   Clases clave: [51-03 · Juicio ejecutivo y cumplimiento de títulos](../curriculum/modulos/modulo-51.md), [51-07 · Acuerdo de reorganización judicial y extrajudicial](../curriculum/modulos/modulo-51.md), [51-09 · Verificación de créditos y junta de acreedores](../curriculum/modulos/modulo-51.md)
+1. 📚 [**Módulo 54 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-54.md) (clases 54-01 a 54-15). Lenguaje contable y pericial para dialogar con finanzas y auditoría.
+   Clases clave: [54-05 · Auditoría externa y control interno](../curriculum/modulos/modulo-54.md), [54-07 · Valoración de empresas y de activos](../curriculum/modulos/modulo-54.md), [54-11 · Informe pericial: contenido y valoración probatoria](../curriculum/modulos/modulo-54.md)
+1. 📚 [**Módulo 55 — Banca, mercado de valores y fintech**](../curriculum/modulos/modulo-55.md) (clases 55-01 a 55-21). Banca y mercado de valores: reguladores, información privilegiada y prevención.
+   Clases clave: [55-01 · Sistema financiero chileno y sus reguladores](../curriculum/modulos/modulo-55.md), [55-12 · Información privilegiada y manipulación de mercado](../curriculum/modulos/modulo-55.md), [55-14 · Prevención de lavado de activos y financiamiento del terrorismo](../curriculum/modulos/modulo-55.md)
+1. 📚 [**Módulo 57 — Libre competencia y protección del consumidor**](../curriculum/modulos/modulo-57.md) (clases 57-01 a 57-21). Libre competencia y consumidor, que condicionan muchas operaciones.
+   Clases clave: [57-03 · Colusión y carteles](../curriculum/modulos/modulo-57.md), [57-07 · Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia](../curriculum/modulos/modulo-57.md), [57-09 · Ley de Protección de los Derechos del Consumidor: ámbito y derechos](../curriculum/modulos/modulo-57.md)
 
 ### Ampliación
 
-- [Módulo 20 — Contratos civiles](../curriculum/modulos/modulo-20.md): contratos civiles de base para el trabajo comercial.
-- [Módulo 62 — Propiedad intelectual e industrial](../curriculum/modulos/modulo-62.md): propiedad intelectual como activo de la empresa.
-- [Módulo 71 — Comercio internacional, inversión y arbitraje internacional](../curriculum/modulos/modulo-71.md): comercio e inversión internacional.
-- [Módulo 55 — Seguros](../curriculum/modulos/modulo-55.md): seguros como técnica de transferencia de riesgo.
+- [Módulo 21 — Contratos civiles](../curriculum/modulos/modulo-21.md): contratos civiles de base para el trabajo comercial.
+- [Módulo 63 — Propiedad intelectual e industrial](../curriculum/modulos/modulo-63.md): propiedad intelectual como activo de la empresa.
+- [Módulo 72 — Comercio internacional, inversión y arbitraje internacional](../curriculum/modulos/modulo-72.md): comercio e inversión internacional.
+- [Módulo 56 — Seguros](../curriculum/modulos/modulo-56.md): seguros como técnica de transferencia de riesgo.
 
 ### Práctica
 
@@ -121,11 +121,11 @@ Las vías habituales son estudios corporativos, áreas legales de empresas y ase
 
 ## 🚀 Siguientes pasos
 
-1. Completa la base común: módulos 01, 07, 08 y 77.
+1. Completa la base común: módulos 01, 08, 09 y 78.
 2. Estudia 47 y 48 antes de especializarte.
 3. Haz la due diligence del Laboratorio 15 y revisa tu matriz con la rúbrica.
 4. Lee un fallo comercial verificado y registra una ficha de sentencia.
-5. Aprende lo básico de contabilidad en el módulo 53.
+5. Aprende lo básico de contabilidad en el módulo 54.
 6. Verifica los requisitos vigentes de habilitación y busca práctica supervisada.
 
 ---

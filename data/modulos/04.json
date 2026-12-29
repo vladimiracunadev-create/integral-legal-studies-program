@@ -1,85 +1,89 @@
 {
- "de_que_trata": "Este módulo enseña a razonar con orden. Quien razona bien en Derecho no solo conoce normas: sabe construir un argumento que se sostenga y detectar uno que no. El módulo parte de lo más pequeño, qué es una proposición, un término y un enunciado normativo, y de la diferencia entre decir cómo son las cosas y decir cómo deben ser.\n\nLuego presenta la herramienta central de la aplicación del Derecho: el silogismo jurídico y la subsunción, es decir, comprobar que un hecho concreto cabe en el supuesto de una norma. Con eso se abordan los choques entre normas (antinomias) y los criterios con que se resuelven, y se revisan los argumentos habituales del discurso jurídico: de autoridad, sistemático, teleológico y otros.\n\nLa segunda parte se dedica a la estructura de un argumento (premisas, conclusión, apoyo) y a las falacias propias del discurso jurídico y forense, esos errores que suenan convincentes pero no prueban nada. El módulo termina con un problema real de la práctica: cómo argumentar cuando la ley calla. Sirve a quien estudia Derecho y a quien debe analizar o redactar un argumento, porque convierte la intuición en método.",
- "por_que_aqui": "Se ubica tras la Introducción al Derecho, de la que toma la idea de norma, supuesto de hecho y consecuencia, y la de interpretación. También se beneficia de lo visto en Filosofía y teoría del Derecho, pero no lo exige para empezar.\n\nPrepara de forma directa los módulos de Lenguaje jurídico, de Investigación jurídica y, más adelante, todas las áreas procesales y de práctica, donde se redactan escritos y se sostienen alegatos. Está antes de las materias sustantivas porque razonar bien es una destreza transversal: se aplica igual en civil, penal o administrativo, y conviene adquirirla antes de que los casos se vuelvan complejos.",
- "antes_de_empezar": "No se necesita matemática ni lógica formal previa. Se necesita paciencia para descomponer frases en partes y escribir cada paso en lugar de saltar a la conclusión. Practica con textos que no son jurídicos: una nota de opinión, una publicidad, una discusión cotidiana. Es más fácil detectar una falacia ajena que la propia.\n\nUn hábito útil: cada vez que leas un argumento, subraya la conclusión y pregunta «¿qué premisas la sostienen y son verdaderas?». Ten presente que una conclusión puede ser cierta con un mal argumento, y que un argumento correcto puede partir de premisas falsas. Las citas de normas o fallos usadas como ejemplo se verifican en fuente oficial al desarrollar cada clase.",
+ "de_que_trata": "Este módulo se pregunta por qué obedecemos el Derecho y cuándo una norma es justa o válida. Es el espacio donde se comparan las grandes respuestas que ha dado el pensamiento jurídico. Empieza con el iusnaturalismo, que sostiene que existen principios anteriores a la ley escrita, y con el positivismo, que separa lo que el Derecho es de lo que debería ser.\n\nSigue con las propuestas más influyentes del siglo XX: la teoría pura de Kelsen y su pirámide de normas, el realismo jurídico, que estudia cómo funciona el Derecho en la práctica, y el neoconstitucionalismo con la discusión de Dworkin sobre reglas y principios. Más adelante revisa las teorías sobre el fundamento de los derechos humanos y la relación entre Derecho y sociedad.\n\nNo se trata de elegir una escuela como si fuera un equipo, sino de entender qué pregunta responde cada una y qué consecuencias tiene en un caso concreto. El módulo enseña a leer un fallo o una norma y reconocer, detrás de la argumentación, qué idea del Derecho la sostiene. Le sirve a quien necesita justificar una postura con rigor y detectar los supuestos ocultos en el discurso de otros.",
+ "por_que_aqui": "Está después de Introducción al Derecho y de Historia del Derecho porque la filosofía necesita ejemplos concretos y contexto: sería difícil discutir si una ley injusta es Derecho sin saber qué es una ley ni cómo se aplica. La historia, además, da el escenario en que cada escuela nació.\n\nPrepara los módulos siguientes de razonamiento y de derechos. Lógica, argumentación y falacias usa estas ideas para analizar razonamientos; los módulos de Teoría de la Constitución y de Derechos fundamentales retoman la distinción entre reglas y principios y el debate sobre el fundamento de los derechos. Por eso está al comienzo del bloque, pero no en el primer puesto.",
+ "antes_de_empezar": "No se requiere haber leído filosofía. Lo que sí conviene es disposición a discutir ideas abstractas con ejemplos cotidianos. Si una clase te parece difusa, pide un caso FICTICIO: una norma injusta, una regla que nadie cumple, un conflicto entre dos principios.\n\nCuidado con dos hábitos: citar autores de memoria sin entender qué defendían, y creer que una escuela refuta a las demás. El método consiste en preguntar, para cada teoría, qué problema quiere resolver, qué dice sobre la validez de las normas y qué haría en un caso difícil. Las referencias exactas a obras y autores se verifican en fuentes académicas al desarrollar cada clase.",
  "conceptos_clave": [
   {
-   "titulo": "Silogismo jurídico y subsunción",
-   "texto": "Es el razonamiento básico de aplicación: la norma general es la premisa mayor, el hecho concreto la menor y la consecuencia la conclusión. Ejemplo FICTICIO: «quien estaciona en zona prohibida paga multa; Ana estacionó allí; Ana paga multa». La clave está en comprobar que el hecho realmente cabe en el supuesto."
+   "titulo": "Iusnaturalismo",
+   "texto": "Sostiene que hay criterios de justicia anteriores y superiores a la ley escrita. Imagina un reglamento FICTICIO que ordena algo gravemente injusto: para esta corriente, esa injusticia afecta su fuerza como Derecho."
   },
   {
-   "titulo": "Antinomia",
-   "texto": "Aparece cuando dos normas ordenan cosas incompatibles para el mismo caso. Se resuelve con criterios como jerarquía, especialidad y temporalidad. Como dos carteles contradictorios en la misma puerta: hay que decidir cuál manda."
+   "titulo": "Positivismo y teoría pura",
+   "texto": "Separa el Derecho que es del Derecho que debería ser. Una norma vale porque se dictó conforme a otra superior, formando una pirámide. Es como un juego de mesa: las reglas valen porque así se acordaron, sin importar si nos gustan."
   },
   {
-   "titulo": "Estructura de un argumento",
-   "texto": "Un argumento tiene premisas, una conclusión y a veces un respaldo o una objeción anticipada. Separar cada pieza permite revisarlas una por una y ver dónde falla."
+   "titulo": "Realismo jurídico",
+   "texto": "Mira lo que los jueces y las personas realmente hacen. Para esta corriente, el Derecho es en gran parte lo que los tribunales terminan decidiendo, lo que lleva a estudiar la práctica y no solo el texto."
   },
   {
-   "titulo": "Falacia",
-   "texto": "Es un razonamiento que parece válido pero no lo es. Por ejemplo, atacar a la persona en vez de su argumento, o decir que algo es cierto porque «siempre se ha hecho así». En el foro abundan porque persuaden aunque no prueben."
+   "titulo": "Reglas y principios",
+   "texto": "Las reglas se aplican de modo todo o nada; los principios son mandatos que se pesan unos con otros. Piensa en un semáforo (regla) frente a la libertad de expresión (principio) que puede ceder ante el honor en cierto caso."
   },
   {
-   "titulo": "Argumentar ante una laguna",
-   "texto": "Cuando no hay norma expresa, se justifica una solución con analogía, principios generales o el sentido del sistema. Lo importante es explicar por qué ese camino es legítimo y no arbitrario."
+   "titulo": "Fundamento de los derechos humanos",
+   "texto": "Plantea por qué las personas tienen derechos: por su dignidad, por un acuerdo social o por su reconocimiento en tratados. La respuesta influye en cómo se protegen y se limitan."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Confundir verdad con validez",
-   "correccion": "Un argumento es válido si la conclusión se sigue de las premisas; que las premisas sean verdaderas es otra revisión."
+   "error": "Elegir una escuela como si fuera una opinión definitiva",
+   "correccion": "Cada una responde preguntas distintas. Lo útil es saber qué aporta y qué deja sin responder."
   },
   {
-   "error": "Aplicar el silogismo sin revisar el hecho",
-   "correccion": "La subsunción exige probar que el hecho existió y encaja en el supuesto. Sin eso, la conclusión queda en el aire."
+   "error": "Confundir positivismo con injusticia",
+   "correccion": "Separar Derecho y moral para describirlo no significa aprobar cualquier norma. Es una tesis sobre cómo identificar el Derecho."
   },
   {
-   "error": "Resolver una antinomia por gusto",
-   "correccion": "Hay criterios ordenados: jerarquía, especialidad y temporalidad. Elegir sin explicar el criterio es arbitrario."
+   "error": "Citar nombres sin tesis",
+   "correccion": "Mencionar a un autor no demuestra comprensión. Hay que poder resumir su idea central en una frase."
   },
   {
-   "error": "Creer que el argumento de autoridad siempre es falaz",
-   "correccion": "Invocar una fuente respetable es válido si es pertinente y verificable. Es falaz cuando reemplaza las razones."
+   "error": "Creer que la filosofía no sirve en la práctica",
+   "correccion": "Detrás de una sentencia suele haber una teoría implícita sobre interpretar y ponderar."
   },
   {
-   "error": "Atacar a la persona en vez de la tesis",
-   "correccion": "Desacreditar a quien argumenta no refuta su argumento. Hay que responder a las razones."
+   "error": "Mezclar reglas y principios",
+   "correccion": "Se aplican de modo distinto. Un conflicto entre reglas se resuelve declarando una inválida o con una excepción; entre principios, se pondera."
   },
   {
-   "error": "Usar la analogía sin límite",
-   "correccion": "No toda materia la admite; en algunas ramas está restringida. Antes hay que comprobar que procede."
+   "error": "Afirmar contenidos de obras sin fuente",
+   "correccion": "Toda atribución a un autor debe verificarse en una fuente académica; si no, marcar PENDIENTE DE VERIFICAR."
   }
  ],
  "al_terminar": [
-  "Distinguirás enunciados descriptivos de normativos y los reconocerás en una norma.",
-  "Armarás un silogismo jurídico completo a partir de un caso ficticio.",
-  "Resolverás una antinomia aplicando el criterio adecuado y justificándolo.",
-  "Reconocerás argumentos de autoridad, sistemático y teleológico en un texto.",
-  "Descompondrás un argumento en premisas y conclusión y evaluarás cada una.",
-  "Detectarás las falacias forenses más habituales y propondrás cómo responderlas.",
-  "Construirás un argumento razonado ante una laguna."
+  "Compararás iusnaturalismo, positivismo y realismo jurídico con un mismo caso ficticio.",
+  "Explicarás la idea central de la teoría pura del Derecho y su estructura escalonada.",
+  "Distinguirás reglas de principios y dirás cómo se resuelve un conflicto en cada caso.",
+  "Identificarás la teoría implícita detrás de un argumento jurídico.",
+  "Resumirás las principales teorías sobre el fundamento de los derechos humanos.",
+  "Relacionarás el Derecho con su contexto social y con la efectividad de las normas."
  ],
- "como_estudiar": "Sigue el orden de las clases, que va de lo pequeño a lo complejo. Después de cada clase escribe tres ejemplos propios: uno jurídico FICTICIO, uno cotidiano y uno tomado de una columna de opinión.\n\nReserva una sesión completa para falacias: lleva un cuaderno de «falacias vistas» con la frase original, el tipo de falacia y una respuesta correcta. En el laboratorio practica el análisis de argumentos breves, marcando premisas y conclusión; en la evaluación de cierre comprueba que puedes explicar sin apuntes el silogismo, las antinomias y el protocolo ante una laguna. Si un ejemplo menciona una norma real, consúltala en la Biblioteca del Congreso y anota la fecha.",
+ "como_estudiar": "Haz una tabla con una fila por escuela y cuatro columnas: pregunta que responde, tesis central, qué dice de una ley injusta y crítica principal. Complétala clase por clase, con tus palabras. Después elige un caso FICTICIO (una ordenanza de un municipio inventado que prohíbe algo razonable pero se aplica de forma desigual) y analízalo desde tres escuelas distintas.\n\nUsa el laboratorio para practicar la identificación de la teoría detrás de textos breves, y la evaluación de cierre para comprobar que distingues sin apuntes entre reglas y principios y entre las escuelas. Para el contexto institucional chileno, apóyate en las fuentes oficiales del módulo y deja constancia de la fecha de consulta.",
  "fuentes": [
   {
-   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
-   "descripcion": "Texto oficial de normas para comprobar supuestos y consecuencias.",
-   "url": "https://www.bcn.cl/leychile"
-  },
-  {
-   "nombre": "Poder Judicial de Chile",
-   "descripcion": "Sentencias y decisiones como ejemplo de razonamiento aplicado.",
-   "url": "https://www.pjud.cl"
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Catálogo de la biblioteca para localizar obras de teoría del Derecho; la disponibilidad se verifica en la fuente oficial.",
+   "url": "https://www.bcn.cl"
   },
   {
    "nombre": "Tribunal Constitucional de Chile",
-   "descripcion": "Razonamiento sobre antinomias y supremacía de la Constitución.",
+   "descripcion": "Ejemplos de razonamiento sobre principios y derechos en decisiones constitucionales.",
    "url": "https://www.tcchile.cl"
   },
   {
-   "nombre": "Senado de la República",
-   "descripcion": "Información del proceso legislativo y sus fundamentos.",
-   "url": "https://www.senado.cl"
+   "nombre": "Oficina del Alto Comisionado de la ONU para los Derechos Humanos",
+   "descripcion": "Textos y recursos sobre fundamento y protección de los derechos humanos.",
+   "url": "https://www.ohchr.org"
+  },
+  {
+   "nombre": "Corte Interamericana de Derechos Humanos",
+   "descripcion": "Decisiones interamericanas que muestran el uso de principios.",
+   "url": "https://www.corteidh.or.cr"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Ejemplos de aplicación práctica del Derecho en tribunales.",
+   "url": "https://www.pjud.cl"
   }
  ]
 }

@@ -1,89 +1,93 @@
 {
- "de_que_trata": "Este módulo se pregunta por qué obedecemos el Derecho y cuándo una norma es justa o válida. Es el espacio donde se comparan las grandes respuestas que ha dado el pensamiento jurídico. Empieza con el iusnaturalismo, que sostiene que existen principios anteriores a la ley escrita, y con el positivismo, que separa lo que el Derecho es de lo que debería ser.\n\nSigue con las propuestas más influyentes del siglo XX: la teoría pura de Kelsen y su pirámide de normas, el realismo jurídico, que estudia cómo funciona el Derecho en la práctica, y el neoconstitucionalismo con la discusión de Dworkin sobre reglas y principios. Más adelante revisa las teorías sobre el fundamento de los derechos humanos y la relación entre Derecho y sociedad.\n\nNo se trata de elegir una escuela como si fuera un equipo, sino de entender qué pregunta responde cada una y qué consecuencias tiene en un caso concreto. El módulo enseña a leer un fallo o una norma y reconocer, detrás de la argumentación, qué idea del Derecho la sostiene. Le sirve a quien necesita justificar una postura con rigor y detectar los supuestos ocultos en el discurso de otros.",
- "por_que_aqui": "Está después de Introducción al Derecho y de Historia del Derecho porque la filosofía necesita ejemplos concretos y contexto: sería difícil discutir si una ley injusta es Derecho sin saber qué es una ley ni cómo se aplica. La historia, además, da el escenario en que cada escuela nació.\n\nPrepara los módulos siguientes de razonamiento y de derechos. Lógica, argumentación y falacias usa estas ideas para analizar razonamientos; los módulos de Teoría de la Constitución y de Derechos fundamentales retoman la distinción entre reglas y principios y el debate sobre el fundamento de los derechos. Por eso está al comienzo del bloque, pero no en el primer puesto.",
- "antes_de_empezar": "No se requiere haber leído filosofía. Lo que sí conviene es disposición a discutir ideas abstractas con ejemplos cotidianos. Si una clase te parece difusa, pide un caso FICTICIO: una norma injusta, una regla que nadie cumple, un conflicto entre dos principios.\n\nCuidado con dos hábitos: citar autores de memoria sin entender qué defendían, y creer que una escuela refuta a las demás. El método consiste en preguntar, para cada teoría, qué problema quiere resolver, qué dice sobre la validez de las normas y qué haría en un caso difícil. Las referencias exactas a obras y autores se verifican en fuentes académicas al desarrollar cada clase.",
+ "de_que_trata": "Este módulo enseña a pensar como pensaban los juristas romanos: partir de un conflicto concreto, separar los hechos que importan, encontrar la regla y probarla cambiando un detalle. No es un segundo repaso de historia. El módulo 02 muestra en qué época estuvo Roma dentro del recorrido del Derecho chileno; este abre las instituciones por dentro y las hace funcionar con casos.\n\nRecorre seis grupos de materias: las instituciones y el pensamiento de los juristas; las personas y la familia; las cosas y los derechos sobre ellas; los negocios, las obligaciones y los contratos; la sucesión por causa de muerte; y el proceso. En cada uno se pregunta lo mismo: qué problema resolvía la institución, cómo cambió entre un periodo y otro, qué parte llegó al Derecho chileno y qué parte no.\n\nImporta porque buena parte del vocabulario y de la arquitectura del Derecho civil vigente viene de ahí, a través del Corpus Iuris Civilis, de su estudio en las universidades europeas, de la codificación moderna y del Código Civil que redactó Andrés Bello. Saber de dónde viene una institución ayuda a leerla mejor, pero no la reemplaza: en Chile el Derecho romano no se aplica como norma. Es una herramienta para comprender y argumentar.",
+ "por_que_aqui": "Va después de Introducción al Derecho y de Historia del Derecho porque usa las dos cosas: el vocabulario de norma, fuente, persona y obligación, y el mapa de periodos en que se sitúa cada institución. Por eso sus prerrequisitos son los módulos 01 y 02 y ningún otro.\n\nVa antes de Filosofía y teoría del Derecho, de Lógica y argumentación y de Lenguaje jurídico porque les entrega material: casos resueltos, distinciones finas y las primeras expresiones latinas, explicadas en el momento en que se necesitan. El módulo de lenguaje jurídico y latín las amplía después.\n\nMás adelante, los módulos de Personas y bienes, Acto jurídico, Obligaciones, Contratos civiles, Responsabilidad civil, Derechos reales, Familia, Sucesiones y Derecho procesal civil vuelven sobre estas figuras con el Derecho chileno vigente. Este módulo no adelanta esas clases ni es requisito obligatorio para ellas: les da profundidad.",
+ "antes_de_empezar": "No se necesita saber latín. Cada expresión se presenta con su traducción, su sentido y un ejemplo. Sí conviene haber entendido en los módulos anteriores qué es una fuente del Derecho y en qué se diferencian el Derecho público y el privado, y tener a mano la línea de tiempo del módulo 02.\n\nHay tres precauciones. Primera: Roma no es un solo momento; entre la época arcaica y Justiniano pasaron más de mil años, así que toda afirmación debe decir de qué periodo habla. Segunda: lo que dijo un jurista romano, lo que leyeron los intérpretes medievales, lo que sistematizaron los autores modernos y lo que dice hoy la ley chilena son cuatro cosas distintas. Tercera: el Derecho romano admitió la esclavitud y desigualdades profundas entre personas; se estudian para entenderlas y juzgarlas, no para repetirlas.",
  "conceptos_clave": [
   {
-   "titulo": "Iusnaturalismo",
-   "texto": "Sostiene que hay criterios de justicia anteriores y superiores a la ley escrita. Imagina un reglamento FICTICIO que ordena algo gravemente injusto: para esta corriente, esa injusticia afecta su fuerza como Derecho."
+   "titulo": "Ius civile y ius honorarium",
+   "texto": "El primero es el Derecho propio de los ciudadanos; el segundo, el que los magistrados, sobre todo el pretor, crearon para ayudar, suplir o corregir al anterior. Ejemplo FICTICIO: Cayo compra un esclavo o un fundo sin el rito exigido; el Derecho civil no lo reconoce dueño, pero el pretor lo protege."
   },
   {
-   "titulo": "Positivismo y teoría pura",
-   "texto": "Separa el Derecho que es del Derecho que debería ser. Una norma vale porque se dictó conforme a otra superior, formando una pirámide. Es como un juego de mesa: las reglas valen porque así se acordaron, sin importar si nos gustan."
+   "titulo": "Casuística y jurisprudencia",
+   "texto": "Para los romanos, iurisprudentia era el saber de los juristas, no un conjunto de sentencias. Trabajaban con casos: «si Ticio entrega, creyendo deber, algo que no debía, ¿puede recuperarlo?». La respuesta nace de los hechos y se prueba variándolos."
   },
   {
-   "titulo": "Realismo jurídico",
-   "texto": "Mira lo que los jueces y las personas realmente hacen. Para esta corriente, el Derecho es en gran parte lo que los tribunales terminan decidiendo, lo que lleva a estudiar la práctica y no solo el texto."
+   "titulo": "Persona y status",
+   "texto": "La posición jurídica dependía de tres estados: ser libre, ser ciudadano y ocupar un lugar en la familia. Perder o cambiar alguno alteraba lo que se podía hacer. Es muy distinto del principio actual de igualdad en dignidad y derechos."
   },
   {
-   "titulo": "Reglas y principios",
-   "texto": "Las reglas se aplican de modo todo o nada; los principios son mandatos que se pesan unos con otros. Piensa en un semáforo (regla) frente a la libertad de expresión (principio) que puede ceder ante el honor en cierto caso."
+   "titulo": "Actio",
+   "texto": "Antes que decir «tengo un derecho», el romano preguntaba con qué acción podía reclamarlo ante el magistrado. Si no había acción ni excepción, la pretensión quedaba sin protección. Ayuda a entender la relación entre Derecho sustantivo y proceso."
   },
   {
-   "titulo": "Fundamento de los derechos humanos",
-   "texto": "Plantea por qué las personas tienen derechos: por su dignidad, por un acuerdo social o por su reconocimiento en tratados. La respuesta influye en cómo se protegen y se limitan."
+   "titulo": "Posesión y dominio",
+   "texto": "Poseer es tener la cosa con cierta intención; ser dueño es tener el derecho más pleno sobre ella. Alguien puede poseer sin ser dueño y ser protegido mientras se discute. La distinción sigue viva en el Derecho civil."
+  },
+  {
+   "titulo": "Recepción",
+   "texto": "Es el camino por el cual textos romanos volvieron a estudiarse y aplicarse siglos después, se reinterpretaron y terminaron influyendo en los códigos. Lo recibido no es idéntico al original: cada época leyó según sus problemas."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Elegir una escuela como si fuera una opinión definitiva",
-   "correccion": "Cada una responde preguntas distintas. Lo útil es saber qué aporta y qué deja sin responder."
+   "error": "Creer que el Derecho romano se aplica en Chile",
+   "correccion": "No es norma vigente. Sirve como antecedente e instrumento de interpretación; la regla aplicable se busca en el Derecho chileno actual."
   },
   {
-   "error": "Confundir positivismo con injusticia",
-   "correccion": "Separar Derecho y moral para describirlo no significa aprobar cualquier norma. Es una tesis sobre cómo identificar el Derecho."
+   "error": "Hablar de «los romanos» sin fecha",
+   "correccion": "Cada institución cambió. Di si hablas de la época arcaica, clásica, posclásica o justinianea."
   },
   {
-   "error": "Citar nombres sin tesis",
-   "correccion": "Mencionar a un autor no demuestra comprensión. Hay que poder resumir su idea central en una frase."
+   "error": "Suponer que un concepto moderno ya existía tal cual",
+   "correccion": "Expresiones como negocio jurídico o derecho subjetivo son sistematizaciones posteriores. Márcalo cuando las uses."
   },
   {
-   "error": "Creer que la filosofía no sirve en la práctica",
-   "correccion": "Detrás de una sentencia suele haber una teoría implícita sobre interpretar y ponderar."
+   "error": "Citar máximas latinas como si fueran pruebas",
+   "correccion": "Muchas son posteriores a Roma o están fuera de contexto. Sin fuente identificada, se rotulan PENDIENTE DE VERIFICAR."
   },
   {
-   "error": "Mezclar reglas y principios",
-   "correccion": "Se aplican de modo distinto. Un conflicto entre reglas se resuelve declarando una inválida o con una excepción; entre principios, se pondera."
+   "error": "Leer el Digesto como si cada fragmento estuviera intacto",
+   "correccion": "Los compiladores seleccionaron y a veces modificaron los textos. Hay que distinguir al autor original de la compilación."
   },
   {
-   "error": "Afirmar contenidos de obras sin fuente",
-   "correccion": "Toda atribución a un autor debe verificarse en una fuente académica; si no, marcar PENDIENTE DE VERIFICAR."
+   "error": "Presentar la esclavitud como una simple categoría técnica",
+   "correccion": "Se describe su régimen jurídico y también lo que significó para las personas sometidas."
   }
  ],
  "al_terminar": [
-  "Compararás iusnaturalismo, positivismo y realismo jurídico con un mismo caso ficticio.",
-  "Explicarás la idea central de la teoría pura del Derecho y su estructura escalonada.",
-  "Distinguirás reglas de principios y dirás cómo se resuelve un conflicto en cada caso.",
-  "Identificarás la teoría implícita detrás de un argumento jurídico.",
-  "Resumirás las principales teorías sobre el fundamento de los derechos humanos.",
-  "Relacionarás el Derecho con su contexto social y con la efectividad de las normas."
+  "Ubicarás una institución en su periodo y explicarás qué problema resolvía.",
+  "Leerás un fragmento de Gayo o del Digesto en traducción, identificando autor, obra y ubicación.",
+  "Resolverás un caso FICTICIO con razonamiento casuístico y dirás qué hecho cambiaría la solución.",
+  "Usarás con precisión las expresiones latinas de personas, bienes, obligaciones, sucesión y proceso.",
+  "Compararás una institución romana con la chilena señalando continuidades, transformaciones y diferencias.",
+  "Distinguirás la fuente histórica, la doctrina posterior y la norma vigente."
  ],
- "como_estudiar": "Haz una tabla con una fila por escuela y cuatro columnas: pregunta que responde, tesis central, qué dice de una ley injusta y crítica principal. Complétala clase por clase, con tus palabras. Después elige un caso FICTICIO (una ordenanza de un municipio inventado que prohíbe algo razonable pero se aplica de forma desigual) y analízalo desde tres escuelas distintas.\n\nUsa el laboratorio para practicar la identificación de la teoría detrás de textos breves, y la evaluación de cierre para comprobar que distingues sin apuntes entre reglas y principios y entre las escuelas. Para el contexto institucional chileno, apóyate en las fuentes oficiales del módulo y deja constancia de la fecha de consulta.",
+ "como_estudiar": "Lleva un cuaderno de instituciones con una ficha por cada una y siete entradas fijas: expresión latina, traducción, problema que resolvía, periodo, fuente, equivalente actual y diferencia con el Derecho chileno. Si una entrada no la puedes comprobar, escríbelo así: PENDIENTE DE VERIFICAR.\n\nEn cada clase resuelve primero el caso sin mirar la solución: anota los hechos relevantes, la acción que ejercerías, la defensa de la contraparte y tu decisión. Luego cambia un hecho y vuelve a decidir. Para personas, familia y sucesión, dibuja árboles; para propiedad y obligaciones, esquemas con las partes y la cosa; para el proceso, una línea con las fases.\n\nAvanza por grupos y en orden, porque los contratos suponen las obligaciones y el proceso reúne todo lo anterior. Las tres clases de cierre te piden detectar errores de una herramienta de IA sobre citas y latín, resolver una evaluación aplicada y revisar qué fuentes consultaste y qué Derecho chileno vigente comparaste.",
  "fuentes": [
   {
-   "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Catálogo de la biblioteca para localizar obras de teoría del Derecho; la disponibilidad se verifica en la fuente oficial.",
-   "url": "https://www.bcn.cl"
+   "nombre": "The Roman Law Library (Université Grenoble Alpes)",
+   "descripcion": "Textos latinos y traducciones de las principales fuentes romanas, incluidas las compilaciones de Justiniano. Consultada el 29-12-2026.",
+   "url": "https://droitromain.univ-grenoble-alpes.fr/"
   },
   {
-   "nombre": "Tribunal Constitucional de Chile",
-   "descripcion": "Ejemplos de razonamiento sobre principios y derechos en decisiones constitucionales.",
-   "url": "https://www.tcchile.cl"
+   "nombre": "The Latin Library · Instituciones de Gayo",
+   "descripcion": "Texto latino de las Instituciones de Gayo para localizar pasajes; no sustituye una edición crítica.",
+   "url": "https://www.thelatinlibrary.com/gaius.html"
   },
   {
-   "nombre": "Oficina del Alto Comisionado de la ONU para los Derechos Humanos",
-   "descripcion": "Textos y recursos sobre fundamento y protección de los derechos humanos.",
-   "url": "https://www.ohchr.org"
+   "nombre": "The Latin Library · Justiniano",
+   "descripcion": "Texto latino de las Instituciones, el Digesto y el Código de Justiniano.",
+   "url": "https://www.thelatinlibrary.com/justinian.html"
   },
   {
-   "nombre": "Corte Interamericana de Derechos Humanos",
-   "descripcion": "Decisiones interamericanas que muestran el uso de principios.",
-   "url": "https://www.corteidh.or.cr"
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Texto vigente del Código Civil chileno, necesario para toda comparación con el Derecho actual.",
+   "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Poder Judicial de Chile",
-   "descripcion": "Ejemplos de aplicación práctica del Derecho en tribunales.",
-   "url": "https://www.pjud.cl"
+   "nombre": "Revista de Estudios Histórico-Jurídicos (Pontificia Universidad Católica de Valparaíso)",
+   "descripcion": "Revista chilena con investigación romanista y sobre la codificación; cada artículo que se use se cita con autor, año y volumen.",
+   "url": "https://www.rehj.cl"
   }
  ]
 }

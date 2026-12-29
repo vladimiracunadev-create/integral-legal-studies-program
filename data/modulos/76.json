@@ -1,89 +1,89 @@
 {
- "de_que_trata": "Este módulo presenta a las personas y las instituciones que hacen funcionar la justicia. Parte por la abogacía: cómo se accede al título y a la habilitación, qué papel cumple el Colegio de Abogados y qué carreras puede seguir un abogado. Luego presenta a quienes deciden y acusan: jueces y su carrera judicial, fiscales y Ministerio Público, y a quienes defienden y dan asistencia: Defensoría Penal Pública, corporaciones de asistencia judicial, pro bono y acceso a la justicia.\n\nSe estudian después los auxiliares de la administración de justicia: notarios, conservadores, archiveros judiciales, receptores, procuradores del número, relatores, peritos, mediadores y árbitros. Cada figura se explica con su función, sus límites y sus responsabilidades. Se incluye una mirada a las Cortes de Apelaciones y a la Corte Suprema, y a la gestión de fiscalías, defensorías y organismos públicos.\n\nLa parte final combina el mapa con preguntas de fondo: cómo responden jueces, fiscales y auxiliares por su actuación, cómo se fiscaliza y se rinde cuentas, cómo se nombran, califican y remueven, cómo se ejerce la abogacía fuera de Chile y cómo se comparan los sistemas de ingreso a cargos. Quien lo termina puede explicar quién hace qué en un juicio y a quién acudir ante un problema, y planear su propia trayectoria profesional.",
- "por_que_aqui": "Este módulo viene después de la oratoria y de la prueba, que mostraron qué hace el abogado en la audiencia, y antes de la ética y la gestión del estudio. Da el mapa de actores que dichos módulos suponen: la ética se refiere a deberes de abogados, jueces y auxiliares, y la gestión del estudio necesita saber con quién se interactúa.\n\nDa por sabidas las nociones básicas de organización del Estado y del Poder Judicial, vistas en el bloque de derecho público, y de proceso civil y penal. No exige conocimientos de gestión pública.\n\nHabilita los módulos de administración de tribunales y de LegalTech, que describen cómo funciona el tribunal por dentro y cómo cambia con la tecnología, y los módulos de sociología jurídica y de casos históricos, que analizan a las profesiones y al sistema con mirada crítica. Conocer los roles evita errores prácticos, como dirigir un escrito a la persona equivocada.",
- "antes_de_empezar": "Basta con haber seguido un proceso, aunque sea de manera simulada, y conocer la diferencia entre tribunal, fiscalía y defensoría. No hace falta memorizar leyes orgánicas; se explican las funciones por su nombre y se remite a la fuente oficial para los requisitos exactos.\n\nHábitos propios: al estudiar un cargo, responde cinco preguntas: quién lo nombra, qué hace, qué no puede hacer, cómo responde por sus actos y quién lo fiscaliza. Dibuja el cuadro de una página para cada figura.\n\nLos requisitos de acceso, plazos de carrera, calificaciones y causales de remoción cambian con las reformas; se verifican en la fuente oficial al desarrollar la clase. Nada se cita de memoria.",
+ "de_que_trata": "Este módulo explica qué es la prueba, para qué sirve y cómo se maneja bien. Empieza por el concepto y la función de la prueba, el objeto de la prueba y los hechos controvertidos, la carga de la prueba y su distribución. Luego explica cómo valoran los jueces: prueba legal, libre y sana crítica, y qué estándares de prueba se exigen en materia civil y penal.\n\nSe recorren los medios de prueba uno a uno: presunciones e indicios, documentos públicos y privados, testigos y psicología del testimonio, confesión y declaración de parte, peritos y valoración de informes técnicos, inspección personal del tribunal y otros medios. Aparecen luego los límites: prueba ilícita y su exclusión, cadena de custodia, prueba electrónica y su incorporación. Una parte del módulo entra en el terreno del razonamiento: sesgos cognitivos, errores de valoración y construcción de una estrategia probatoria desde la teoría del caso.\n\nLa parte práctica incluye consulta con peritos, revisión crítica de informes, declaraciones escritas, exhibición de documentos, preservación de evidencia, impugnación de pruebas, gestión de evidencia física y electrónica, líneas de tiempo, mapas de actores, careos y reconstitución de hechos. El resultado es un modo ordenado de pensar un caso a partir de lo que se puede probar.",
+ "por_que_aqui": "Este módulo sigue a la oratoria porque lo que se dice en audiencia se apoya en la prueba. Viene antes de la ética, la gestión y las clínicas, que usan la prueba como material de trabajo. Es una pieza central del bloque de práctica profesional.\n\nDa por sabidas las nociones de proceso civil y penal, de derechos fundamentales y de debido proceso. Retoma, en clave práctica, lo visto sobre prueba en los módulos procesales y en el de derecho penal. No exige conocimientos científicos; el módulo explica qué debe preguntar un abogado a un perito.\n\nHabilita el módulo de estadística y razonamiento cuantitativo, donde la prueba científica y las probabilidades se estudian con detalle, y el de LegalTech, donde se analiza la evidencia digital y los deepfakes. También sostiene el módulo de casos históricos y errores judiciales, que muestra qué ocurre cuando la prueba se maneja mal.",
+ "antes_de_empezar": "Conviene recordar qué diferencia hay entre un hecho y una opinión, y entre un documento público y uno privado. No hace falta saber ciencia forense: el módulo enseña a leer un informe pericial con preguntas simples.\n\nHábitos propios: ante cada caso, escribe tres listas, hechos que se alegan, hechos que se pueden probar y medios con que se probarán. Revisa siempre quién tiene la carga de probar cada hecho. Y desconfía de las certezas: busca qué evidencia contradice tu hipótesis.\n\nSi usas IA para ordenar una cronología, verifica cada fecha contra el documento original. La IA no es fuente de prueba. Todos los casos son FICTICIOS y sin datos personales.",
  "conceptos_clave": [
   {
-   "titulo": "Habilitación profesional",
-   "texto": "Para ejercer la abogacía hace falta título y cumplir los requisitos que la ley establece. Es como la licencia de conducir: no basta saber, hay que estar autorizado."
+   "titulo": "Carga de la prueba",
+   "texto": "Quien afirma un hecho debe probarlo, salvo reglas especiales. Es como en un partido: quien quiere anotar debe mover el balón; el otro equipo no tiene que demostrar que no lo hizo."
   },
   {
-   "titulo": "Carrera judicial",
-   "texto": "Es el camino de ingreso, ascenso, calificación y remoción de los jueces. Su diseño busca independencia e imparcialidad."
+   "titulo": "Sana crítica",
+   "texto": "El juez valora la prueba con lógica, experiencia y conocimientos científicos, explicando por qué. Se opone a la prueba legal tasada, donde la ley fija el valor."
   },
   {
-   "titulo": "Auxiliares de la administración de justicia",
-   "texto": "Son personas que ayudan al tribunal sin ser jueces, como receptores, notarios o archiveros. Ejemplo FICTICIO: un receptor notifica una demanda y deja constancia."
+   "titulo": "Estándar de prueba",
+   "texto": "Es el grado de convicción exigido: no es lo mismo en un juicio civil que en uno penal. Ejemplo FICTICIO: para condenar penalmente se exige más certeza que para fijar una indemnización civil."
   },
   {
-   "titulo": "Asistencia jurídica gratuita",
-   "texto": "Son servicios, públicos o privados, que dan orientación y defensa a quienes no pueden pagarlas. Se relacionan con el acceso a la justicia."
+   "titulo": "Cadena de custodia",
+   "texto": "Es el registro de quién tuvo una evidencia y qué hizo con ella, desde que se halla hasta el juicio. Si se rompe, se duda de su autenticidad."
   },
   {
-   "titulo": "Rendición de cuentas",
-   "texto": "Es el conjunto de controles para que quienes ejercen funciones judiciales respondan por su actuación, mediante visitas, calificaciones y responsabilidad civil, penal o disciplinaria."
+   "titulo": "Prueba ilícita",
+   "texto": "Es la obtenida con violación de derechos fundamentales; puede ser excluida del proceso. Protege las garantías y la confianza en el sistema."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Confundir al fiscal con el juez.",
-   "correccion": "El fiscal investiga y acusa; el juez decide. Sus funciones son distintas y separadas."
+   "error": "Confundir los hechos con las conclusiones.",
+   "correccion": "Se separa lo que ocurrió de lo que se infiere; cada inferencia necesita fundamento."
   },
   {
-   "error": "Pensar que el Colegio de Abogados otorga el título.",
-   "correccion": "El título se obtiene por vías legales; el Colegio tiene funciones gremiales y éticas, según la norma vigente."
+   "error": "Creer que más prueba siempre es mejor.",
+   "correccion": "La prueba debe ser pertinente y útil; acumular medios débiles resta fuerza."
   },
   {
-   "error": "Creer que los auxiliares son personal administrativo sin responsabilidad.",
-   "correccion": "Tienen deberes propios y responden civil, penal y disciplinariamente."
+   "error": "Aceptar un informe pericial sin revisarlo.",
+   "correccion": "Se evalúan método, supuestos, límites de error y formación del perito."
   },
   {
-   "error": "Suponer que un juez no responde nunca por sus decisiones.",
-   "correccion": "Existen responsabilidades específicas, con requisitos exigentes, que la clase explica."
+   "error": "Pensar que un testigo seguro es un testigo veraz.",
+   "correccion": "La confianza no garantiza exactitud; la psicología del testimonio explica los fallos de memoria."
   },
   {
-   "error": "Mezclar los sistemas de ingreso a cargos de distintos países.",
-   "correccion": "Cada sistema tiene sus propias reglas; se compara con cuidado."
+   "error": "Descuidar la preservación de evidencia digital.",
+   "correccion": "Los datos electrónicos se alteran con facilidad; se preservan con procedimientos y registro."
   },
   {
-   "error": "Olvidar que la defensa pública y la asistencia judicial son servicios distintos.",
-   "correccion": "Tienen origen, organización y público distintos."
+   "error": "Dejar la estrategia probatoria para el final.",
+   "correccion": "Se diseña desde la teoría del caso, antes de que los plazos aprieten."
   }
  ],
  "al_terminar": [
-  "identificarás las principales profesiones jurídicas y sus funciones",
-  "distinguirás la tarea de jueces, fiscales y defensores",
-  "reconocerás a los auxiliares de la justicia y sus responsabilidades",
-  "explicarás cómo se organizan las Cortes de Apelaciones y la Corte Suprema en términos generales",
-  "describirás los mecanismos de control y rendición de cuentas del sistema",
-  "compararás sistemas de ingreso a la judicatura y la abogacía",
-  "planificarás una trayectoria profesional con información precisa"
+  "identificarás los hechos que hay que probar y quién debe probarlos",
+  "distinguirás los sistemas de valoración de la prueba",
+  "explicarás el estándar de prueba civil y penal",
+  "evaluarás un medio de prueba (documento, testigo, peritaje) con criterios claros",
+  "reconocerás la prueba ilícita y la importancia de la cadena de custodia",
+  "identificarás sesgos que distorsionan la valoración",
+  "diseñarás una estrategia probatoria con línea de tiempo y mapa de actores"
  ],
- "como_estudiar": "Empieza por la abogacía, sigue con jueces, fiscales y defensores, y luego recorre los auxiliares. Para cada figura haz una ficha con cinco preguntas: nombramiento, función, límites, responsabilidad y fiscalización. Al final tendrás un cuadro comparativo del sistema.\n\nResuelve ejercicios con casos FICTICIOS: a quién acudir ante un notario que se niega a otorgar una escritura, o ante un receptor que no notificó. En el laboratorio adversarial busca errores de una respuesta de IA sobre requisitos de acceso a un cargo y verifícalos en la fuente. En la evaluación aplicada, ubica a cada actor en el recorrido de un caso. Cierra con las normas orgánicas que debes revisar por vigencia.",
+ "como_estudiar": "Haz el módulo con un caso FICTICIO único que vas completando. En la primera parte define hechos y carga de la prueba; en la segunda elige los medios; en la tercera revisa límites (ilicitud, custodia, electrónica); en la cuarta, estrategia y gestión.\n\nConstruye una línea de tiempo con fuentes y un mapa de actores con vínculos. En el laboratorio adversarial detecta en una respuesta de IA afirmaciones sobre hechos sin respaldo. La evaluación aplicada exige un plan probatorio con medios, impugnaciones previstas y riesgos. Al cierre, lista los conceptos que debas verificar por vigencia.",
  "fuentes": [
   {
    "nombre": "Poder Judicial",
-   "descripcion": "Organización de tribunales y carrera judicial",
+   "descripcion": "Normas de funcionamiento y jurisprudencia",
    "url": "https://www.pjud.cl"
   },
   {
    "nombre": "Ministerio Público",
-   "descripcion": "Fiscalía y su organización",
+   "descripcion": "Cadena de custodia y prueba en la investigación",
    "url": "https://www.fiscaliadechile.cl"
   },
   {
+   "nombre": "Servicio Médico Legal",
+   "descripcion": "Peritajes médicos y forenses",
+   "url": "https://www.sml.gob.cl"
+  },
+  {
    "nombre": "Defensoría Penal Pública",
-   "descripcion": "Defensa penal pública",
+   "descripcion": "Defensa y prueba en el proceso penal",
    "url": "https://www.dpp.cl"
   },
   {
-   "nombre": "Ministerio de Justicia y Derechos Humanos",
-   "descripcion": "Asistencia jurídica, notarios y conservadores",
-   "url": "https://www.minjusticia.gob.cl"
-  },
-  {
    "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Normas orgánicas vigentes",
+   "descripcion": "Texto vigente de las reglas de prueba",
    "url": "https://www.bcn.cl"
   }
  ]

@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 36 · Policías e investigación criminal
+# Módulo 36 · Ministerio Público, defensa, querellante y víctima
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,152 +16,149 @@
 
 ![Módulo 36](../../assets/modulos/modulo-36.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 19 clases (16 de contenido y 3 de cierre) · Clases 36-01–36-19 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 18 clases (15 de contenido y 3 de cierre) · Clases 36-01–36-18 · Jurisdicción principal: Chile
 
 [← Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 37 →](modulo-37.md)
 
 ## 🎯 Objetivo
 
-Conocer las facultades policiales y la metodología de investigación criminal bajo control judicial.
+Comprender el rol, las facultades y los deberes de los intervinientes del proceso penal.
 
 ## 📖 De qué trata
 
-Estudia el trabajo de Carabineros y de la Policía de Investigaciones y cómo se conduce una investigación: controles, registros, interceptaciones, técnicas de entrevista y control de legalidad. Incluye responsabilidad policial y derechos humanos. Sirve para distinguir diligencias válidas de las que pueden anularse.
+Explica los roles y derechos de quienes intervienen en el proceso: Ministerio Público, defensa, querellante y víctima, junto con las medidas de protección y los deberes éticos. Sirve para comprender las responsabilidades y límites de cada interviniente.
 
-Antes de llegar a un tribunal, casi toda causa penal pasa por manos de la policía. Este módulo estudia a Carabineros y a la Policía de Investigaciones: cómo se organizan, qué pueden hacer por su cuenta y qué solo pueden hacer con instrucciones de la fiscalía o con autorización de un juez. El hilo conductor es simple: cada diligencia tiene un límite, y ese límite protege derechos.
+Un proceso penal funciona porque varias personas e instituciones hacen su parte. Este módulo las estudia una por una. Comienza con el Ministerio Público: cómo está organizado, qué significa su autonomía, qué es el principio de objetividad y por qué la fiscalía debe investigar también lo que favorece a la persona imputada. Sigue con la política de persecución penal, que explica cómo se priorizan casos cuando los recursos son limitados.
 
-La primera parte recorre las diligencias que se ven en la calle y en los domicilios: control de identidad, registro, incautación, entrada y registro en lugares cerrados. Luego pasa a técnicas más intrusivas, como la interceptación de comunicaciones, el agente encubierto, la entrega vigilada y el uso de informantes, donde la autorización judicial y el control posterior son esenciales.
+Luego pasa a la defensa. Explica la Defensoría Penal Pública, la defensa técnica, el derecho a ser asistido por un abogado desde el primer momento y los deberes de quien defiende en forma privada, entre ellos la lealtad con su cliente y la honestidad con el tribunal.
 
-La segunda parte baja a la metodología de investigación: entrevista e interrogatorio, análisis criminal, hipótesis, planificación y coordinación con el fiscal. Se explica cómo se conduce una investigación sin caer en sesgos de confirmación y cómo se registra lo hecho.
+La tercera parte se dedica a la víctima y al querellante: sus derechos, las unidades que las atienden, las medidas de protección para víctimas y testigos y la reparación, incluida la acción civil. Se incluye la entrevista investigativa videograbada y la declaración de niños, niñas y adolescentes, que exige cuidados particulares.
 
-La tercera parte trata de responsabilidad: control de legalidad, uso de la fuerza, control interno y externo, violaciones de derechos humanos, tortura y apremios ilegítimos, y condiciones de la sala de entrevista. Todo con ejemplos FICTICIOS.
+El módulo termina con responsabilidad: control disciplinario, filtraciones, trato con la prensa y obligación de denunciar de los funcionarios públicos. Todo se explica con casos FICTICIOS, para que cada rol se entienda desde sus deberes y no solo desde sus poderes.
 
 ![Recorrido de las clases del módulo 36](../../assets/modulos/modulo-36-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-El módulo se ubica después de Proceso penal: etapas y garantías porque presupone el mapa del procedimiento: sin saber qué es el control de detención o la audiencia de exclusión de prueba, no se entiende por qué un registro mal hecho puede costar una causa. Es el primero del bloque dedicado a la investigación.
+Este módulo viene después de Proceso penal: etapas y garantías porque aquel presenta a los sujetos de forma breve y este los desarrolla. Si no se conocen las etapas, los roles parecen una lista de cargos; con las etapas claras, se ve que cada interviniente actúa en momentos precisos.
 
-Habilita a Criminalística y cadena de custodia, que se ocupa de la evidencia que las policías encuentran en el sitio del suceso; a Medicina legal y ciencias forenses; y a Crimen organizado y delitos complejos, donde las técnicas especiales son protagonistas. Se prolonga en Ciberdelitos, OSINT y forensia digital, que traslada estas ideas al mundo digital, y se vincula con Derecho penal especial porque la investigación se orienta por el tipo penal que se persigue.
+Se complementa con Litigación penal y juicio oral: allí se aprende a intervenir en audiencias y aquí a entender desde qué función se interviene y con qué límites. Se vincula con Policías e investigación criminal, donde se analiza la relación entre fiscal y policía, y con Psicología jurídica, victimología y criminología, que ofrece otra mirada sobre la experiencia de la víctima.
 
-Su lugar propio es de bisagra entre las garantías y el uso de la fuerza: es donde el estudio de los derechos del detenido se encuentra con el control del poder de las policías, y por eso mira también los módulos de derechos humanos del Bloque G.
+Su aporte propio es la ética de cada rol: quien termina el módulo sabe qué le está prohibido a un fiscal, a un defensor y a un querellante aunque la estrategia lo tiente, y qué deberes de reserva y de denuncia pesan sobre ellos.
 
 ## 🧰 Antes de empezar
 
-Conviene conocer el esquema del proceso penal y tener una idea de la diferencia entre actuaciones autónomas de la policía y actuaciones bajo instrucción. No se requiere formación policial ni conocimientos técnicos de criminalística.
+Se recomienda tener clara la estructura del proceso penal y la diferencia entre investigación, etapa intermedia y juicio. No se necesitan conocimientos de psicología para las clases sobre niños, niñas y adolescentes: se enseña el marco jurídico y los cuidados, no técnicas clínicas.
 
-Para estudiar cada diligencia, formula tres preguntas: quién la ordena, qué derecho afecta y cómo se controla después. Si alguna queda sin respuesta, esa clase todavía no está comprendida. Cuando una clase mencione un requisito específico, como el contenido de una autorización, anótalo como pendiente de verificación en la fuente oficial. No se necesitan datos personales de nadie: los casos son FICTICIOS.
+Un buen hábito es estudiar cada rol con tres preguntas: qué puede hacer, qué debe hacer y qué no puede hacer. Anótalas para cada interviniente en un cuadro. Y al leer sobre prensa y filtraciones, recuerda que los límites éticos se verifican en las normas y códigos vigentes de cada institución.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-36-01"></a>
-- **36-01 · Carabineros y Policía de Investigaciones: organización y funciones** — Presenta cómo se organizan las dos policías, qué funciones tiene cada una y cómo se reparten el trabajo con el Ministerio Público. Sirve para saber a qué institución corresponde cada actuación.  
-  <sub>[← 35-18](modulo-35.md#clase-35-18) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-02 →](#clase-36-02)</sub>
+- **36-01 · Organización y autonomía del Ministerio Público** — Explica cómo está organizado el Ministerio Público y por qué es un organismo autónomo, distinto del Poder Judicial y del Gobierno. Sirve para entender de quién depende cada decisión de investigar.  
+  <sub>[← 35-20](modulo-35.md#clase-35-20) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-02 →](#clase-36-02)</sub>
 <a id="clase-36-02"></a>
-- **36-02 · Control de identidad y sus límites** — Explica cuándo una policía puede pedir a una persona que se identifique y cuáles son los límites a esa facultad. Sirve para distinguir un control legítimo de un abuso, con un caso FICTICIO.  
+- **36-02 · Rol del fiscal y principio de objetividad** — Presenta el deber del fiscal de investigar tanto lo que perjudica como lo que favorece al imputado. Sirve para comprender por qué el fiscal no es solo un acusador.  
   <sub>[← 36-01](#clase-36-01) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-03 →](#clase-36-03)</sub>
 <a id="clase-36-03"></a>
-- **36-03 · Actuaciones policiales autónomas y bajo instrucción** — Distingue lo que las policías pueden hacer por iniciativa propia, por ejemplo en casos urgentes, de lo que hacen solo cuando el fiscal lo ordena. Sirve para comprender de quién depende cada diligencia.  
+- **36-03 · Persecución penal y política de persecución** — Estudia cómo el Ministerio Público define qué casos priorizar y con qué criterios. Sirve para entender por qué algunas investigaciones avanzan primero y qué control tienen esas decisiones.  
   <sub>[← 36-02](#clase-36-02) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-04 →](#clase-36-04)</sub>
 <a id="clase-36-04"></a>
-- **36-04 · Registro, incautación e instrucciones generales** — Estudia cómo se registran lugares o personas y cómo se retienen objetos relacionados con el delito, y qué reglas generales ordenan estas actuaciones. Sirve para evaluar si la evidencia se obtuvo de forma válida.  
+- **36-04 · Defensoría Penal Pública y defensa técnica** — Explica cómo funciona la defensa penal pública y qué significa que el Estado asegure un abogado a quien no puede pagarlo. Sirve para comprender cómo se hace efectivo el derecho de defensa.  
   <sub>[← 36-03](#clase-36-03) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-05 →](#clase-36-05)</sub>
 <a id="clase-36-05"></a>
-- **36-05 · Entrada y registro en lugares cerrados** — Explica qué exige entrar a un domicilio u otro lugar cerrado, cuándo basta el consentimiento y cuándo se necesita autorización. Sirve para entender cómo se equilibra la investigación con la inviolabilidad del hogar.  
+- **36-05 · Derecho a la defensa y asistencia letrada** — Presenta el derecho de toda persona imputada a ser defendida por un abogado desde el inicio del proceso. Sirve para identificar cuándo una actuación sin defensor puede ser cuestionada.  
   <sub>[← 36-04](#clase-36-04) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-06 →](#clase-36-06)</sub>
 <a id="clase-36-06"></a>
-- **36-06 · Interceptación de comunicaciones y autorización judicial** — Presenta por qué intervenir las comunicaciones de una persona requiere una decisión previa del juez y qué requisitos debe cumplir. Sirve para ver cómo se protege la privacidad aun en una investigación.  
+- **36-06 · Defensa privada y deberes del abogado defensor** — Estudia los deberes del abogado particular que defiende en materia penal, como la lealtad y la reserva. Sirve para entender qué se le puede pedir y qué no a quien defiende.  
   <sub>[← 36-05](#clase-36-05) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-07 →](#clase-36-07)</sub>
 <a id="clase-36-07"></a>
-- **36-07 · Agente encubierto y entrega vigilada** — Estudia dos técnicas especiales de investigación en las que el Estado actúa de forma reservada, y qué controles y límites tienen. Sirve para comprender por qué requieren autorización y no pueden provocar el delito.  
+- **36-07 · Querellante y su intervención en el proceso** — Explica cuándo la víctima u otra persona puede constituirse en parte activa del proceso y qué puede hacer como querellante. Sirve para ver cómo se interviene más allá de ser solo denunciante.  
   <sub>[← 36-06](#clase-36-06) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-08 →](#clase-36-08)</sub>
 <a id="clase-36-08"></a>
-- **36-08 · Informantes y fuentes de información** — Explica qué papel tienen las personas que entregan datos a la policía, y cuánto valor tiene y cuál no esa información. Sirve para distinguir un dato de inteligencia de una prueba para el juicio.  
+- **36-08 · Derechos de la víctima en el proceso penal** — Presenta los derechos de la víctima, como ser informada, protegida y oída. Sirve para entender qué le corresponde a la víctima aunque no sea querellante.  
   <sub>[← 36-07](#clase-36-07) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-09 →](#clase-36-09)</sub>
 <a id="clase-36-09"></a>
-- **36-09 · Técnicas de entrevista e interrogatorio** — Presenta cómo se conversa con testigos y sospechosos y por qué ciertas prácticas están prohibidas. Sirve para entender los derechos de quien declara y por qué importa cómo se obtiene la declaración.  
+- **36-09 · Unidades de atención a víctimas y testigos** — Describe qué servicios ofrece el sistema para acompañar a víctimas y testigos y cómo se solicita su ayuda. Sirve para saber a quién acudir para recibir apoyo y orientación.  
   <sub>[← 36-08](#clase-36-08) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-10 →](#clase-36-10)</sub>
 <a id="clase-36-10"></a>
-- **36-10 · Análisis criminal y hipótesis de investigación** — Introduce cómo se ordenan datos de varios hechos para encontrar patrones y cómo se formulan hipótesis que luego se comprueban. Sirve para distinguir una hipótesis de una conclusión.  
+- **36-10 · Medidas de protección de víctimas y testigos** — Estudia qué medidas puede ordenar el sistema para resguardar a quienes participan en un caso, y cuándo proceden. Sirve para comprender cómo se protege a las personas que temen represalias.  
   <sub>[← 36-09](#clase-36-09) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-11 →](#clase-36-11)</sub>
 <a id="clase-36-11"></a>
-- **36-11 · Planificación de la investigación y coordinación con el fiscal** — Explica cómo se define qué diligencias hacer, en qué orden, y cómo se mantiene a la fiscalía informada de lo que se encuentra. Sirve para ver que la investigación es dirigida por el fiscal y ejecutada por las policías.  
+- **36-11 · Reparación a la víctima y acción civil** — Explica cómo la víctima puede pedir que se repare el daño que sufrió, dentro del proceso penal o en uno civil aparte. Sirve para ver la diferencia entre sancionar al autor y compensar a la víctima.  
   <sub>[← 36-10](#clase-36-10) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-12 →](#clase-36-12)</sub>
 <a id="clase-36-12"></a>
-- **36-12 · Control de legalidad de las diligencias policiales** — Estudia cómo el juez y las partes revisan si una diligencia respetó las reglas y qué ocurre si no lo hizo. Sirve para evaluar si la evidencia obtenida puede o no usarse en juicio.  
+- **36-12 · Control disciplinario y responsabilidad de los intervinientes** — Presenta cómo se revisa la conducta de fiscales y abogados cuando incumplen sus deberes, y qué consecuencias pueden tener. Sirve para entender los controles sobre quienes intervienen en el proceso.  
   <sub>[← 36-11](#clase-36-11) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-13 →](#clase-36-13)</sub>
 <a id="clase-36-13"></a>
-- **36-13 · Responsabilidad de las policías: uso de la fuerza, control interno y control externo** — Analiza cuándo la policía puede usar la fuerza, bajo qué criterios, y quién controla esas actuaciones dentro y fuera de la institución. Sirve para distinguir un uso legítimo de uno que genera responsabilidad.  
+- **36-13 · Entrevista investigativa videograbada y declaración de niños, niñas y adolescentes víctimas** — Estudia cómo se toma declaración a niños, niñas y adolescentes con una sola entrevista grabada y personal capacitado. Sirve para entender cómo se equilibra la prueba con evitar que la víctima reviva lo ocurrido.  
   <sub>[← 36-12](#clase-36-12) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-14 →](#clase-36-14)</sub>
 <a id="clase-36-14"></a>
-- **36-14 · Violaciones de derechos humanos por agentes del Estado: investigación penal, sumario administrativo y reparación** — Estudia los caminos para responder a una violación de derechos humanos cometida por agentes del Estado: la persecución penal, la sanción administrativa y la reparación. Sirve para ver qué consecuencias se acumulan.  
+- **36-14 · Filtraciones y deberes éticos de fiscales y defensores frente a la prensa** — Explica los límites que tienen fiscales y defensores al hablar de un caso con la prensa, para no afectar la investigación ni los derechos de las partes. Sirve para ver por qué la reserva y la presunción de inocencia obligan a la prudencia.  
   <sub>[← 36-13](#clase-36-13) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-15 →](#clase-36-15)</sub>
 <a id="clase-36-15"></a>
-- **36-15 · Tortura y apremios ilegítimos: tipificación, investigación y prueba** — Explica cómo se define la tortura, qué es un apremio ilegítimo y cómo se investiga y se prueba. Sirve para entender por qué una declaración obtenida así carece de valor y qué responsabilidad conlleva.  
+- **36-15 · Obligación de denunciar de los funcionarios públicos: alcance, sanción y excepciones** — Estudia a quiénes obliga la norma de denunciar un delito que conocen por su cargo, qué sanción trae no hacerlo y qué excepciones existen. Sirve para saber cuándo un funcionario debe avisar a la justicia.  
   <sub>[← 36-14](#clase-36-14) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-16 →](#clase-36-16)</sub>
 <a id="clase-36-16"></a>
-- **36-16 · Espacio de entrevista e interrogatorio: condiciones de la sala, registro de la declaración y presencia del defensor** — Estudia las condiciones que deben darse al interrogar: un lugar adecuado, el registro fiel de lo dicho y la presencia del defensor cuando corresponde. Sirve para evaluar si una declaración puede considerarse voluntaria y confiable.  
+- **36-16 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 36-15](#clase-36-15) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-17 →](#clase-36-17)</sub>
 <a id="clase-36-17"></a>
-- **36-17 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **36-17 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 36-16](#clase-36-16) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-18 →](#clase-36-18)</sub>
 <a id="clase-36-18"></a>
-- **36-18 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 36-17](#clase-36-17) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [36-19 →](#clase-36-19)</sub>
-<a id="clase-36-19"></a>
-- **36-19 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 36-18](#clase-36-18) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [37-01 →](modulo-37.md#clase-37-01)</sub>
+- **36-18 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 36-17](#clase-36-17) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [37-01 →](modulo-37.md#clase-37-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Autónomo, bajo instrucción o con autorización judicial
+### Autonomía y objetividad del fiscal
 
-Las diligencias se ordenan en tres niveles. Algunas la policía puede hacerlas por sí misma, otras requieren instrucción del fiscal y otras exigen la autorización de un juez de garantía. Es como una puerta con tres cerraduras: cuanto más intrusiva la medida, más llaves hacen falta.
+La fiscalía no es una parte que solo busca condenar. Es una institución autónoma que dirige la investigación y debe considerar también las circunstancias que favorecen al imputado. Piensa en una fiscal FICTICIA que encuentra una grabación que apoya la coartada del imputado: su deber es incorporarla, no esconderla.
 
-### Control de identidad y sus límites
+### Defensa técnica
 
-Pedir a una persona que se identifique afecta su libertad personal. Por eso el módulo explica cuándo procede y cuáles son los límites. En un caso FICTICIO, una patrulla que detiene a alguien solo por su aspecto choca con las garantías.
+Toda persona imputada tiene derecho a un abogado desde el inicio del procedimiento. No es una formalidad: sin defensor, una declaración o una diligencia puede perder valor. La defensa pública y la privada comparten los mismos deberes de diligencia y lealtad.
 
-### Técnicas especiales de investigación
+### Víctima y querellante
 
-Agente encubierto, entrega vigilada, interceptación y uso de informantes sirven para casos graves, pero invaden la intimidad y por eso se someten a control judicial y a reglas estrictas. La regla es excepcionalidad, proporcionalidad y registro.
+La víctima tiene derechos aunque no se querelle: ser informada, ser protegida y ser oída en ciertas decisiones. El querellante, además, es parte del proceso y puede aportar prueba. Son figuras distintas: una persona puede ser víctima sin ser querellante.
 
-### Hipótesis y sesgo de confirmación
+### Protección de víctimas y testigos
 
-Una buena investigación formula hipótesis alternativas y busca refutarlas. El sesgo de confirmación ocurre cuando solo se buscan datos que apoyan la primera idea. Analizar un caso FICTICIO con varias hipótesis ayuda a evitarlo.
+Existen medidas para evitar represalias y reducir el daño del proceso. Un testigo FICTICIO que teme a la persona imputada puede pedir resguardo; la medida concreta se verifica en la norma vigente y la decide la autoridad competente.
 
-### Control de legalidad y responsabilidad
+### Deberes éticos frente a la prensa
 
-Si una diligencia vulnera derechos, el proceso puede excluir la prueba obtenida y el funcionario puede enfrentar responsabilidad administrativa o penal. Entre los casos más graves están la tortura y los apremios ilegítimos, que tienen un tratamiento específico.
+Fiscales y defensores no deben filtrar antecedentes de la investigación ni usar los medios para presionar. La presunción de inocencia y la protección de víctimas sirven de freno. Se trata de equilibrio entre información pública y reserva de la investigación.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que la policía puede registrar cualquier lugar si sospecha de un delito. | Los registros en lugares cerrados exigen reglas específicas y, según el caso, autorización judicial. |
-| Pensar que una confesión obtenida en una sala de interrogatorio siempre vale. | Su valor depende de que se hayan respetado el derecho a defensa, el silencio y las condiciones de la sala. |
-| Confundir informante con agente encubierto. | Son figuras distintas, con regímenes y controles diferentes. |
-| Suponer que la fiscalía no dirige la investigación policial. | La policía actúa bajo la dirección del Ministerio Público, salvo actuaciones autónomas legalmente previstas. |
-| Tratar un protocolo o una instrucción interna de una policía como si fuera una ley | Un protocolo orienta la actuación, pero su valor y su jerarquía se verifican en la fuente oficial de la institución, con fecha y vigencia. |
-| Considerar el uso de la fuerza como un tema solo operativo. | Es un tema jurídico y de derechos humanos, con control interno y externo. |
+| Pensar que el fiscal solo representa a la víctima. | El fiscal actúa en nombre del interés público y de la persecución penal, con deber de objetividad; la víctima tiene sus propios derechos. |
+| Creer que la defensa pública es de menor calidad que la privada por definición. | Ambas tienen los mismos deberes técnicos y éticos; la diferencia está en quién la presta, no en su exigencia. |
+| Confundir víctima con querellante. | La víctima tiene derechos por serlo; el querellante es quien decidió ejercer la acción como parte. |
+| Suponer que toda declaración de un niño, niña o adolescente se toma como la de un adulto. | Se aplican reglas especiales para evitar la victimización secundaria; se estudian en la clase correspondiente. |
+| Citar un deber ético de fiscales o defensores como si fuera el mismo para todos los roles | Cada interviniente tiene deberes distintos (objetividad, lealtad, reserva); se ubican en las normas y códigos vigentes de cada institución al desarrollar la clase. |
+| Olvidar que los funcionarios públicos pueden tener obligación de denunciar. | Existen deberes de denuncia con alcance y excepciones; se verifican en la norma vigente al desarrollar la clase. |
 
 ## ✅ Al terminar podrás
 
-- Podrás distinguir las actuaciones policiales autónomas, bajo instrucción y con autorización judicial.
-- Podrás explicar los límites del control de identidad y del registro de lugares cerrados en un caso FICTICIO.
-- Podrás describir las técnicas especiales de investigación y sus controles.
-- Podrás plantear hipótesis alternativas y reconocer el sesgo de confirmación en una investigación.
-- Podrás evaluar si una diligencia policial cumple con el control de legalidad.
-- Podrás identificar los mecanismos de responsabilidad por uso de la fuerza, tortura y apremios ilegítimos.
-- Podrás describir las condiciones adecuadas de una sala de entrevista y el registro de la declaración.
+- Podrás explicar cómo se organiza el Ministerio Público y qué implica su autonomía y su deber de objetividad.
+- Podrás distinguir la defensa pública de la privada y enumerar los deberes del abogado defensor.
+- Podrás describir los derechos de la víctima y las diferencias con el querellante.
+- Podrás identificar medidas de protección y de reparación disponibles en un caso FICTICIO.
+- Podrás explicar por qué la entrevista a niños, niñas y adolescentes exige un procedimiento especial.
+- Podrás reconocer los límites éticos al hablar con la prensa y los mecanismos de control disciplinario.
+- Podrás ubicar el deber de denuncia de funcionarios públicos y sus excepciones.
 
 ## 📚 Cómo estudiar el módulo
 
-Ordena el estudio así: primero las instituciones, luego las diligencias en la calle y en lugares cerrados, después las técnicas especiales, a continuación la metodología de la investigación y, por último, la responsabilidad. Para cada diligencia, completa una ficha con quién ordena, qué derecho afecta, qué control existe y qué pasa si se hace mal.
+Sigue el orden: fiscalía, defensa, víctima y querellante, y por último responsabilidad. Para cada rol arma una ficha con tres columnas: facultades, deberes y límites. Contrasta las fichas al terminar el módulo para ver dónde se cruzan los roles, por ejemplo entre fiscal y víctima, o entre defensor y cliente.
 
-En el laboratorio adversarial analiza casos FICTICIOS con diligencias dudosas: un control de identidad sin motivo, un registro sin autorización, una declaración tomada sin defensor. Para cada uno, decide qué prueba podría quedar excluida. Si una IA resume una técnica especial, verifica que no omita la autorización judicial. Luego resuelve la evaluación aplicada y la integración, y comprueba en la fuente oficial las reglas concretas que anotaste como pendientes.
+En el laboratorio adversarial revisa un caso FICTICIO donde varios intervinientes actúan a la vez y detecta quién se excede de su rol: un fiscal que filtra a la prensa, un defensor que oculta una prueba falsa, una víctima que cree que debe querellarse para ser protegida. Si una IA te resume derechos de la víctima, comprueba que no omita la diferencia con el querellante. Cierra con la evaluación aplicada y la integración, y marca como pendiente toda regla que debas verificar en la fuente oficial.
 
 ## 🏛️ Fuentes del módulo
 
@@ -169,11 +166,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Procesal Penal y normas orgánicas de las policías, con texto vigente y fecha de consulta. |
-| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Instrucciones y criterios de la fiscalía sobre investigación y coordinación con policías. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones sobre control de detención, exclusión de prueba y legalidad de diligencias, con tribunal, rol y fecha. |
-| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Informes y estándares sobre uso de la fuerza, tortura y derechos de las personas detenidas. |
-| [Oficina del Alto Comisionado de la ONU para los Derechos Humanos](https://www.ohchr.org) | Estándares internacionales sobre tortura y uso de la fuerza. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Procesal Penal y normas orgánicas del Ministerio Público y la Defensoría, con texto vigente y fecha de consulta. |
+| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Organización, política de persecución y unidades de atención a víctimas y testigos. |
+| [Defensoría Penal Pública](https://www.dpp.cl) | Defensa pública, estándares de actuación y derechos de las personas imputadas. |
+| [Defensoría de la Niñez](https://www.defensorianinez.cl) | Derechos de niños, niñas y adolescentes en procesos judiciales. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones que muestran cómo los tribunales resuelven querellas, protección de víctimas y deberes de los intervinientes. |
 
 ## 🔗 Dónde encaja
 
@@ -181,7 +178,7 @@ Este módulo pertenece al [bloque D](../bloques/D/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 33 · Proceso penal: etapas y garantías](modulo-33.md)
+- [Módulo 34 · Proceso penal: etapas y garantías](modulo-34.md)
 
 ## 📚 Clases
 
@@ -189,68 +186,60 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 36-01 | Carabineros y Policía de Investigaciones: organización y funciones | contenido | planificada |
-| 36-02 | Control de identidad y sus límites | contenido | planificada |
-| 36-03 | Actuaciones policiales autónomas y bajo instrucción | contenido | planificada |
-| 36-04 | Registro, incautación e instrucciones generales | contenido | planificada |
-| 36-05 | Entrada y registro en lugares cerrados | contenido | planificada |
-| 36-06 | Interceptación de comunicaciones y autorización judicial | contenido | planificada |
-| 36-07 | Agente encubierto y entrega vigilada | contenido | planificada |
-| 36-08 | Informantes y fuentes de información | contenido | planificada |
-| 36-09 | Técnicas de entrevista e interrogatorio | contenido | planificada |
-| 36-10 | Análisis criminal y hipótesis de investigación | contenido | planificada |
-| 36-11 | Planificación de la investigación y coordinación con el fiscal | contenido | planificada |
-| 36-12 | Control de legalidad de las diligencias policiales | contenido | planificada |
-| 36-13 | Responsabilidad de las policías: uso de la fuerza, control interno y control externo | contenido | planificada |
-| 36-14 | Violaciones de derechos humanos por agentes del Estado: investigación penal, sumario administrativo y reparación | contenido | planificada |
-| 36-15 | Tortura y apremios ilegítimos: tipificación, investigación y prueba | contenido | planificada |
-| 36-16 | Espacio de entrevista e interrogatorio: condiciones de la sala, registro de la declaración y presencia del defensor | contenido | planificada |
-| 36-17 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 36-18 | Evaluación aplicada | cierre | planificada |
-| 36-19 | Integración y control de vigencia | cierre | planificada |
+| 36-01 | Organización y autonomía del Ministerio Público | contenido | planificada |
+| 36-02 | Rol del fiscal y principio de objetividad | contenido | planificada |
+| 36-03 | Persecución penal y política de persecución | contenido | planificada |
+| 36-04 | Defensoría Penal Pública y defensa técnica | contenido | planificada |
+| 36-05 | Derecho a la defensa y asistencia letrada | contenido | planificada |
+| 36-06 | Defensa privada y deberes del abogado defensor | contenido | planificada |
+| 36-07 | Querellante y su intervención en el proceso | contenido | planificada |
+| 36-08 | Derechos de la víctima en el proceso penal | contenido | planificada |
+| 36-09 | Unidades de atención a víctimas y testigos | contenido | planificada |
+| 36-10 | Medidas de protección de víctimas y testigos | contenido | planificada |
+| 36-11 | Reparación a la víctima y acción civil | contenido | planificada |
+| 36-12 | Control disciplinario y responsabilidad de los intervinientes | contenido | planificada |
+| 36-13 | Entrevista investigativa videograbada y declaración de niños, niñas y adolescentes víctimas | contenido | planificada |
+| 36-14 | Filtraciones y deberes éticos de fiscales y defensores frente a la prensa | contenido | planificada |
+| 36-15 | Obligación de denunciar de los funcionarios públicos: alcance, sanción y excepciones | contenido | planificada |
+| 36-16 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 36-17 | Evaluación aplicada | cierre | planificada |
+| 36-18 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-26 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+18 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
 
-- **[administración doble ciego del reconocimiento](../../docs/glosarios/letra-a.md):** Quien muestra las fotos tampoco sabe quién es el sospechoso.
-- **[agente encubierto](../../docs/glosarios/letra-a.md):** Es un policía que se hace pasar por otra persona para infiltrarse en una banda criminal e investigar.
-- **[amparo ante el juez de garantía](../../docs/glosarios/letra-a.md):** Es pedir al juez que revise si una detención o una privación de libertad es legal.
-- **[análisis criminal](../../docs/glosarios/letra-a.md):** Es el estudio de datos de delitos para entender patrones y ayudar a investigar.
-- **[audiencia de control de detención](../../docs/glosarios/letra-a.md):** Es la audiencia en que un juez revisa si la detención fue legal.
-- **[Carabineros de Chile](../../docs/glosarios/letra-c.md):** Es la policía uniformada que mantiene el orden público y la seguridad.
-- **[control de identidad](../../docs/glosarios/letra-c.md):** Es cuando la policía pide a una persona que se identifique, en casos permitidos por la ley.
-- **[detención](../../docs/glosarios/letra-d.md):** Es privar de libertad a alguien por un corto tiempo para ponerlo ante un juez.
-- **[entrada y registro](../../docs/glosarios/letra-e.md):** Es cuando la policía entra a un lugar cerrado, como una casa, para buscar pruebas.
-- **[entrega vigilada](../../docs/glosarios/letra-e.md):** Dejar que un envío ilegal avance bajo observación para descubrir a los responsables.
-- **[entrevista cognitiva](../../docs/glosarios/letra-e.md):** Forma de preguntar que ayuda a recordar sin sugerir respuestas.
-- **[flagrancia](../../docs/glosarios/letra-f.md):** Es la situación en que el delito se está cometiendo o acaba de cometerse y se sorprende a quien lo hace.
-- **[hipótesis de investigación](../../docs/glosarios/letra-h.md):** Es la explicación provisional que se maneja sobre cómo ocurrió un delito, para guiar las diligencias.
-- **[información posterior engañosa](../../docs/glosarios/letra-i.md):** Datos recibidos después del hecho que terminan alterando el recuerdo.
-- **[interceptación de comunicaciones](../../docs/glosarios/letra-i.md):** Es la autorización de un juez para que la policía escuche o capte las comunicaciones de una persona en una investigación.
-- **[interrogatorio policial](../../docs/glosarios/letra-i.md):** Es cuando la policía pregunta a un imputado sobre los hechos, con sus derechos garantizados.
-- **[operación encubierta](../../docs/glosarios/letra-o.md):** Investigación en que un agente se infiltra para obtener información.
-- **[orden de detención](../../docs/glosarios/letra-o.md):** Es el mandato de un juez para detener a una persona.
-- **[orden de investigar](../../docs/glosarios/letra-o.md):** Es la instrucción del fiscal a la policía para que haga ciertas diligencias.
-- **[parte policial](../../docs/glosarios/letra-p.md):** Es el informe escrito que la policía hace sobre lo que ocurrió y lo que hizo.
-- **[Policía de Investigaciones](../../docs/glosarios/letra-p.md):** Es la policía civil que investiga los delitos y ayuda a la fiscalía.
-- **[reconocimiento fotográfico](../../docs/glosarios/letra-r.md):** Identificar a una persona entre varias fotografías.
-- **[relato libre](../../docs/glosarios/letra-r.md):** Dejar que la persona cuente lo ocurrido con sus palabras.
-- **[rueda de reconocimiento](../../docs/glosarios/letra-r.md):** Pedir al testigo que señale a la persona entre varias parecidas.
-- **[sesgo de visión de túnel](../../docs/glosarios/letra-s.md):** Aferrarse a una sola explicación y dejar de mirar las demás.
-- **[técnicas especiales de investigación](../../docs/glosarios/letra-t.md):** Son métodos especiales, como infiltrarse o interceptar comunicaciones, que se usan en delitos graves y complejos.
+- **[abogado defensor](../../docs/glosarios/letra-a.md):** Es el abogado que representa y protege los derechos de quien es investigado.
+- **[acción civil en el proceso penal](../../docs/glosarios/letra-a.md):** Es la demanda para exigir una indemnización por el daño causado por el delito, presentada dentro del juicio penal.
+- **[defensa técnica](../../docs/glosarios/letra-d.md):** Es el derecho a ser defendido por un abogado durante todo el proceso penal.
+- **[defensor penal público](../../docs/glosarios/letra-d.md):** Es el abogado del Estado que defiende gratuitamente a quienes no tienen defensor.
+- **[Defensoría Penal Pública](../../docs/glosarios/letra-d.md):** Es el servicio del Estado que ofrece defensa gratuita a quienes no pueden pagar un abogado en un proceso penal.
+- **[denuncia](../../docs/glosarios/letra-d.md):** Es avisar a la policía o a la fiscalía que ocurrió un delito.
+- **[derecho a guardar silencio](../../docs/glosarios/letra-d.md):** Es el derecho a no declarar si no se quiere, y que eso no pueda usarse en contra.
+- **[fiscal del Ministerio Público](../../docs/glosarios/letra-f.md):** Es el abogado del Estado que dirige la investigación de los delitos y acusa en el juicio.
+- **[Fiscal Nacional](../../docs/glosarios/letra-f.md):** Es la autoridad máxima del Ministerio Público en el país.
+- **[fiscalía regional](../../docs/glosarios/letra-f.md):** Es la oficina de la fiscalía que dirige las investigaciones en una región.
+- **[intervinientes](../../docs/glosarios/letra-i.md):** Son quienes participan en el proceso penal con derechos, como fiscal, imputado, defensor y víctima.
+- **[Ministerio Público](../../docs/glosarios/letra-m.md):** Es el organismo del Estado que investiga los delitos y acusa a los responsables ante los tribunales.
+- **[política de persecución penal](../../docs/glosarios/letra-p.md):** Son los criterios que fija la fiscalía para decidir en qué casos concentrar sus recursos.
+- **[principio de objetividad](../../docs/glosarios/letra-p.md):** Es el deber del fiscal de investigar con imparcialidad, buscando tanto lo que incrimina como lo que favorece al acusado.
+- **[prueba de descargo](../../docs/glosarios/letra-p.md):** Prueba que favorece al acusado.
+- **[querella](../../docs/glosarios/letra-q.md):** Es presentar un escrito ante el tribunal para acusar a alguien de un delito y actuar como parte en el proceso.
+- **[querellante particular](../../docs/glosarios/letra-q.md):** Es la víctima que decide participar activamente en el juicio, con sus propios abogados.
+- **[victimización secundaria](../../docs/glosarios/letra-v.md):** Es el daño extra que sufre una víctima por el trato que recibe en el sistema de justicia, además del delito.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 36-17. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 36-18, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 36-16. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 36-17, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Fiscalía](../../rutas/fiscalia.md)
-- [Criminalística y forense](../../rutas/criminalistica.md)
+- [Defensa penal](../../rutas/defensa-penal.md)
 - [Policía y análisis de investigación](../../rutas/policia-investigativa.md)
+- [Abogado de víctimas y querellante](../../rutas/abogado-de-victimas.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

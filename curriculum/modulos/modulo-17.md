@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 17 · Personas y bienes
+# Módulo 17 · Transparencia, datos personales y gobierno abierto
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,147 +16,132 @@
 
 ![Módulo 17](../../assets/modulos/modulo-17.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 19 clases (16 de contenido y 3 de cierre) · Clases 17-01–17-19 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 14 clases (11 de contenido y 3 de cierre) · Clases 17-01–17-14 · Jurisdicción principal: Chile
 
-[← Módulo 16](modulo-16.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 18 →](modulo-18.md)
+[← Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 18 →](modulo-18.md)
 
 ## 🎯 Objetivo
 
-Comprender la persona natural y jurídica y la clasificación de los bienes en el Código Civil chileno.
+comprender los regímenes de acceso a la información pública y de protección de datos personales.
 
 ## 📖 De qué trata
 
-Entrega el vocabulario básico del Derecho civil: quién es persona, qué capacidad tiene y qué cosas son bienes. Es el punto de partida para todos los módulos civiles siguientes. Los ejemplos son FICTICIOS y la regulación vigente se verifica en la fuente oficial.
+Trata dos derechos que se tensionan: conocer lo que hace el Estado y proteger los datos de las personas. Enseña a distinguir cuándo corresponde publicar y cuándo reservar. Se estudia con ejemplos FICTICIOS y con el apoyo de la fuente oficial.
 
-Este módulo abre el Derecho civil con dos preguntas básicas: quién es sujeto de derechos y qué cosas pueden ser objeto de ellos. Parte con el Código Civil chileno, su estructura y su espíritu, y con el comienzo de la existencia de la persona natural, desde el nacimiento (existencia legal) hasta la muerte, con las reglas de protección de quien está por nacer.
+Este módulo estudia las reglas sobre información: quién puede saber qué del Estado y quién puede saber qué de las personas. Parte con el principio de transparencia y publicidad de los actos de la Administración, con las formas de transparencia activa y de acceso a la información por solicitud, y con sus excepciones. Presenta luego el Consejo para la Transparencia y su rol como garante.
 
-Después recorre los atributos de la personalidad: nombre, domicilio, estado civil, nacionalidad, capacidad y patrimonio, y la distinción entre capacidad de goce y de ejercicio, con sus incapacidades absolutas y relativas. Una sección se dedica a las personas jurídicas, en particular corporaciones y fundaciones y su régimen de constitución y funcionamiento.
+La segunda mitad se ocupa de los datos personales: qué son, qué derechos tiene su titular (acceso, rectificación, supresión, oposición) y qué deberes tienen quienes tratan datos, incluyendo la agencia especializada y el régimen de sanciones, que se verifica en la fuente oficial al desarrollar la clase. Más adelante revisa el lobby y la gestión de intereses particulares, y el gobierno digital.
 
-La segunda parte trata de los bienes: corporales e incorporales, muebles e inmuebles, y las demás clasificaciones, y del patrimonio con sus características. Es el módulo que da el vocabulario al resto del Derecho privado: casi todo contrato, herencia o juicio civil supone saber de quién se habla y sobre qué cosa recae.
+El módulo equilibra dos valores que a veces tiran en sentidos opuestos: la publicidad de lo público y la privacidad de lo personal. Sirve a funcionarios, empresas que tratan datos, periodistas y cualquier persona que quiera pedir o proteger información.
 
 ![Recorrido de las clases del módulo 17](../../assets/modulos/modulo-17-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Es el primer módulo del bloque de Derecho privado y se apoya en Introducción al Derecho (fuentes y jerarquía) e Historia del Derecho (tradición romano-civil y codificación). Allí se explica de dónde viene el Código Civil, aquí se empieza a usarlo.
+Requiere Derechos fundamentales (vida privada, libertad de información) y Derecho administrativo general (procedimiento y deber de motivar). Ambos dan el marco constitucional y administrativo en que se inserta la transparencia.
 
-Habilita casi todo lo que sigue: Acto jurídico, Obligaciones, Contratos, Derechos reales, Familia y Sucesiones suponen que ya sabes qué es una persona, una incapacidad, un bien y un patrimonio. Por eso es el primero del bloque, antes de las demás materias civiles.
+Prepara a los módulos de Derecho digital, de protección de datos en la empresa y de cumplimiento normativo, donde el tratamiento de datos es una obligación diaria. En este tramo del bloque de Derecho público cierra la parte de «relación entre el ciudadano y la información del Estado».
 
 ## 🧰 Antes de empezar
 
-No necesitas experiencia previa. Conviene tener a mano una copia actualizada del Código Civil en la fuente oficial, para ver su orden y estilo, aunque no se te pedirá memorizar artículos. Aprende a leer el índice como un mapa.
+No se necesita saber de tecnología, pero sí tener una noción de cómo circulan los datos hoy: formularios, aplicaciones, cámaras, bases de datos. Pregúntate, ante cada ejemplo, quién guarda tus datos y con qué fin.
 
-Haz el hábito de separar tres cosas que se confunden: la persona (quién), el bien (sobre qué) y el patrimonio (el conjunto). Los ejemplos son FICTICIOS y las normas se verifican en la fuente oficial vigente con fecha de consulta, en lugar de repetirlas de memoria.
+Mantén una distinción desde el comienzo: información pública no es lo mismo que información personal, y ambas pueden coincidir en un mismo documento. Los ejemplos son FICTICIOS y evitan datos reales; los plazos y requisitos se verifican en la fuente oficial al desarrollar cada clase.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-17-01"></a>
-- **17-01 · [El Código Civil chileno: estructura y principios 📄](../clases/17/17-01.md)** — Presenta cómo está organizado el Código Civil y qué ideas lo inspiran. Sirve para ubicar rápidamente dónde buscar cada materia.  
-  <sub>[← 16-14](modulo-16.md#clase-16-14) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-02 →](#clase-17-02)</sub>
+- **17-01 · [Principio de transparencia y publicidad 📄](../clases/17/17-01.md)** — Explica el principio de transparencia y publicidad de los actos del Estado y su fundamento.  
+  <sub>[← 16-22](modulo-16.md#clase-16-22) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque B](../bloques/B/README.md) · [17-02 →](#clase-17-02)</sub>
 <a id="clase-17-02"></a>
-- **17-02 · [Concepto de persona y personalidad jurídica 📄](../clases/17/17-02.md)** — Explica qué es una persona para el Derecho y qué significa tener personalidad jurídica. Se contrasta con ejemplos FICTICIOS de personas naturales y jurídicas.  
-  <sub>[← 17-01](#clase-17-01) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-03 →](#clase-17-03)</sub>
+- **17-02 · [Transparencia activa y pasiva 📄](../clases/17/17-02.md)** — Compara la transparencia activa, que publica el órgano, con la pasiva, que responde a solicitudes de las personas.  
+  <sub>[← 17-01](#clase-17-01) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque B](../bloques/B/README.md) · [17-03 →](#clase-17-03)</sub>
 <a id="clase-17-03"></a>
-- **17-03 · [Comienzo de la existencia de la persona natural 📄](../clases/17/17-03.md)** — Explica desde cuándo se considera que una persona existe y qué efectos tiene ese momento. Los detalles se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 17-02](#clase-17-02) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-04 →](#clase-17-04)</sub>
+- **17-03 · [Consejo para la Transparencia 📄](../clases/17/17-03.md)** — Presenta el Consejo para la Transparencia, sus funciones y cómo se reclama ante él.  
+  <sub>[← 17-02](#clase-17-02) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque B](../bloques/B/README.md) · [17-04 →](#clase-17-04)</sub>
 <a id="clase-17-04"></a>
-- **17-04 · [Fin de la existencia: muerte natural y muerte presunta 📄](../clases/17/17-04.md)** — Distingue la muerte natural de la presunta y explica sus consecuencias. Sirve para entender cuándo se abre una sucesión.  
-  <sub>[← 17-03](#clase-17-03) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-05 →](#clase-17-05)</sub>
+- **17-04 · [Causales de reserva y secreto 📄](../clases/17/17-04.md)** — Estudia las causales de reserva y secreto y cómo se equilibra la publicidad con otros derechos.  
+  <sub>[← 17-03](#clase-17-03) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque B](../bloques/B/README.md) · [17-05 →](#clase-17-05)</sub>
 <a id="clase-17-05"></a>
-- **17-05 · [Atributos de la personalidad: nombre y estado civil 📄](../clases/17/17-05.md)** — Explica qué es el nombre y el estado civil y por qué sirven para identificar a una persona.  
-  <sub>[← 17-04](#clase-17-04) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-06 →](#clase-17-06)</sub>
+- **17-05 · [Derecho a la protección de datos personales 📄](../clases/17/17-05.md)** — Introduce el derecho a la protección de datos personales y por qué ha ganado importancia.  
+  <sub>[← 17-04](#clase-17-04) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque B](../bloques/B/README.md) · [17-06 →](#clase-17-06)</sub>
 <a id="clase-17-06"></a>
-- **17-06 · [Cambio de nombre y rectificación de partidas del Registro Civil 📄](../clases/17/17-06.md)** — Enseña cómo se solicita un cambio de nombre o una corrección de una inscripción. Los requisitos y las vías se verifican en la fuente oficial.  
-  <sub>[← 17-05](#clase-17-05) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-07 →](#clase-17-07)</sub>
+- **17-06 · [Principios y derechos del titular de datos 📄](../clases/17/17-06.md)** — Explica los principios y los derechos de quien es titular de sus datos y cómo ejercerlos.  
+  <sub>[← 17-05](#clase-17-05) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque B](../bloques/B/README.md) · [17-07 →](#clase-17-07)</sub>
 <a id="clase-17-07"></a>
-- **17-07 · [Atributos de la personalidad: domicilio y nacionalidad 📄](../clases/17/17-07.md)** — Explica qué es el domicilio y qué es la nacionalidad y para qué sirven jurídicamente.  
-  <sub>[← 17-06](#clase-17-06) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-08 →](#clase-17-08)</sub>
+- **17-07 · [Agencia de protección de datos y sanciones 📄](../clases/17/17-07.md)** — Describe la agencia de protección de datos, sus facultades y el régimen de sanciones, verificando lo vigente en la fuente oficial.  
+  <sub>[← 17-06](#clase-17-06) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque B](../bloques/B/README.md) · [17-08 →](#clase-17-08)</sub>
 <a id="clase-17-08"></a>
-- **17-08 · [Capacidad de goce y capacidad de ejercicio 📄](../clases/17/17-08.md)** — Distingue tener un derecho de poder ejercerlo por sí mismo. Sirve para comprender quién puede contratar por sí y quién necesita representante.  
-  <sub>[← 17-07](#clase-17-07) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-09 →](#clase-17-09)</sub>
+- **17-08 · [Gobierno abierto y datos abiertos 📄](../clases/17/17-08.md)** — Presenta el gobierno abierto y los datos abiertos, y cómo usarlos para controlar y participar.  
+  <sub>[← 17-07](#clase-17-07) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque B](../bloques/B/README.md) · [17-09 →](#clase-17-09)</sub>
 <a id="clase-17-09"></a>
-- **17-09 · [Incapacidades absolutas y relativas 📄](../clases/17/17-09.md)** — Explica quiénes no pueden obrar solos o necesitan autorización y cuáles son las consecuencias.  
-  <sub>[← 17-08](#clase-17-08) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-10 →](#clase-17-10)</sub>
+- **17-09 · [Lobby y gestión de intereses particulares 📄](../clases/17/17-09.md)** — Explica el lobby y la gestión de intereses particulares, con sus registros y obligaciones de las autoridades.  
+  <sub>[← 17-08](#clase-17-08) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque B](../bloques/B/README.md) · [17-10 →](#clase-17-10)</sub>
 <a id="clase-17-10"></a>
-- **17-10 · [Personas jurídicas: concepto, clases y constitución 📄](../clases/17/17-10.md)** — Presenta qué son las personas jurídicas, cómo se clasifican y cómo se constituyen. Sirve para distinguir una empresa de un socio.  
-  <sub>[← 17-09](#clase-17-09) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-11 →](#clase-17-11)</sub>
+- **17-10 · [Audiencias públicas y consulta ciudadana en la elaboración de normas 📄](../clases/17/17-10.md)** — Enseña la participación en audiencias públicas y consultas ciudadanas durante la creación de normas.  
+  <sub>[← 17-09](#clase-17-09) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque B](../bloques/B/README.md) · [17-11 →](#clase-17-11)</sub>
 <a id="clase-17-11"></a>
-- **17-11 · [Corporaciones y fundaciones 📄](../clases/17/17-11.md)** — Explica estas dos figuras de personas jurídicas sin fines de lucro y sus diferencias. Prepara el estudio de fundaciones, corporaciones y organizaciones sin fines de lucro del módulo sobre ese tema, en el Bloque I.  
-  <sub>[← 17-10](#clase-17-10) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-12 →](#clase-17-12)</sub>
+- **17-11 · [Gobierno digital: identidad digital, interoperabilidad y procedimiento administrativo electrónico 📄](../clases/17/17-11.md)** — Estudia el gobierno digital, la identidad digital, la interoperabilidad y el procedimiento administrativo electrónico.  
+  <sub>[← 17-10](#clase-17-10) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque B](../bloques/B/README.md) · [17-12 →](#clase-17-12)</sub>
 <a id="clase-17-12"></a>
-- **17-12 · [Concepto y clasificación de los bienes 📄](../clases/17/17-12.md)** — Explica cómo se clasifican las cosas y por qué la clasificación importa para su régimen. Sirve de base para propiedad y contratos.  
-  <sub>[← 17-11](#clase-17-11) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-13 →](#clase-17-13)</sub>
+- **17-12 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/17/17-12.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 17-11](#clase-17-11) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque B](../bloques/B/README.md) · [17-13 →](#clase-17-13)</sub>
 <a id="clase-17-13"></a>
-- **17-13 · [Bienes corporales e incorporales, muebles e inmuebles 📄](../clases/17/17-13.md)** — Distingue las cosas que se pueden tocar de las que no, y las que se mueven de las que no.  
-  <sub>[← 17-12](#clase-17-12) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-14 →](#clase-17-14)</sub>
+- **17-13 · [Evaluación aplicada 📄](../clases/17/17-13.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 17-12](#clase-17-12) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque B](../bloques/B/README.md) · [17-14 →](#clase-17-14)</sub>
 <a id="clase-17-14"></a>
-- **17-14 · [Bienes nacionales de uso público y bienes fiscales 📄](../clases/17/17-14.md)** — Explica qué cosas son de uso de todos y cuáles pertenecen al Estado. Sirve para saber qué se puede adquirir y qué no.  
-  <sub>[← 17-13](#clase-17-13) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-15 →](#clase-17-15)</sub>
-<a id="clase-17-15"></a>
-- **17-15 · [El patrimonio y sus características 📄](../clases/17/17-15.md)** — Presenta el patrimonio como conjunto de derechos y obligaciones de una persona y sus rasgos. Sirve para entender cómo responde una persona por sus deudas.  
-  <sub>[← 17-14](#clase-17-14) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-16 →](#clase-17-16)</sub>
-<a id="clase-17-16"></a>
-- **17-16 · [Derechos de la personalidad: honor, imagen e intimidad 📄](../clases/17/17-16.md)** — Presenta los derechos que protegen la dignidad y la vida privada y cómo se reclaman.  
-  <sub>[← 17-15](#clase-17-15) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-17 →](#clase-17-17)</sub>
-<a id="clase-17-17"></a>
-- **17-17 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/17/17-17.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 17-16](#clase-17-16) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-18 →](#clase-17-18)</sub>
-<a id="clase-17-18"></a>
-- **17-18 · [Evaluación aplicada 📄](../clases/17/17-18.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 17-17](#clase-17-17) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-19 →](#clase-17-19)</sub>
-<a id="clase-17-19"></a>
-- **17-19 · [Integración y control de vigencia 📄](../clases/17/17-19.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 17-18](#clase-17-18) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [18-01 →](modulo-18.md#clase-18-01)</sub>
+- **17-14 · [Integración y control de vigencia 📄](../clases/17/17-14.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 17-13](#clase-17-13) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque B](../bloques/B/README.md) · [18-01 →](modulo-18.md#clase-18-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Persona natural y persona jurídica
+### Transparencia activa
 
-La natural es el ser humano; la jurídica es una organización a la que el Derecho reconoce como sujeto propio, como una fundación o una corporación. Una asociación FICTICIA de vecinos puede tener derechos y deudas distintas de las de sus miembros.
+Es el deber de los órganos públicos de publicar por iniciativa propia cierta información. Como un cartel FICTICIO en la entrada de una oficina: muestra datos básicos sin que nadie lo pida.
 
-### Capacidad de goce y de ejercicio
+### Derecho de acceso a la información
 
-La primera es poder ser titular de derechos; la segunda, poder ejercerlos por sí mismo. Un niño tiene capacidad de goce pero necesita un representante para ejercer ciertos actos.
+Permite a cualquier persona solicitar información en poder del Estado. La respuesta puede negarse solo por causas fijadas por ley y con fundamento.
 
-### Atributos de la personalidad
+### Dato personal
 
-Son rasgos jurídicos inseparables de la persona: nombre, domicilio, estado civil, nacionalidad, capacidad y patrimonio. Permiten identificarla e imputarle derechos y deberes.
+Es toda información que identifica o permite identificar a una persona. Su tratamiento exige fundamento legal o consentimiento y respeto de los derechos del titular.
 
-### Clasificación de los bienes
+### Derechos del titular
 
-Se agrupan en corporales e incorporales, muebles e inmuebles y otras categorías. La clasificación importa porque cada tipo tiene reglas distintas de transferencia, prueba y protección.
+Quien es titular de los datos puede acceder a ellos, corregirlos, pedir que se supriman y oponerse a ciertos usos, dentro de los límites de la ley.
 
-### Patrimonio
+### Lobby y gestión de intereses
 
-Es el conjunto de derechos y obligaciones apreciables en dinero de una persona. Funciona como una bolsa que responde por sus deudas.
+Regula las reuniones de personas con autoridades para influir en decisiones, exigiendo registro y publicidad. Busca que la influencia sea visible.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Confundir capacidad con personalidad | Toda persona tiene personalidad; la capacidad de ejercicio puede estar limitada. |
-| Pensar que un incapaz no puede tener derechos | Los tiene, pero actúa mediante representante o autorización según el caso. |
-| Creer que las personas jurídicas son lo mismo que sus miembros | Tienen patrimonio y responsabilidad propios. |
-| Clasificar bienes solo por su apariencia | La clasificación depende de la naturaleza y de la ley, no solo de si algo se ve o se toca. |
-| Confundir patrimonio con bienes | El patrimonio incluye también las deudas y obligaciones. |
-| Citar un artículo del Código sin revisar su versión actual | Se verifica en la fuente oficial con fecha de consulta. |
+| Pensar que todo lo público es de acceso inmediato | Hay excepciones previstas por la ley, que deben invocarse con fundamento. |
+| Creer que los datos personales no son regulables si ya son accesibles | El hecho de que un dato circule no lo hace de libre uso. |
+| Confundir privacidad con secreto absoluto | La privacidad admite excepciones por interés general o por ley. |
+| Olvidar el consentimiento | Muchos tratamientos requieren una base legal o consentimiento informado. |
+| Hacer lobby sin registro | Las reuniones deben registrarse según la norma vigente. |
+| Citar el plazo de respuesta de memoria | Se verifica en la fuente oficial vigente. |
 
 ## ✅ Al terminar podrás
 
-- Explicarás la estructura y finalidad del Código Civil chileno.
-- Determinarás cuándo empieza y termina la existencia de la persona natural.
-- Distinguirás atributos de la personalidad y capacidad de goce y de ejercicio.
-- Clasificarás un caso de incapacidad como absoluta o relativa.
-- Explicarás qué son las corporaciones y fundaciones y cómo se constituyen.
-- Clasificarás bienes y aplicarás la noción de patrimonio a un caso ficticio.
+- Explicarás el principio de transparencia y sus excepciones.
+- Redactarás una solicitud de acceso a la información con elementos mínimos.
+- Distinguirás transparencia activa y pasiva.
+- Reconocerás datos personales y los derechos de su titular.
+- Describirás el papel de la agencia de protección de datos y sus sanciones, según la fuente oficial.
+- Entenderás cómo se registra el lobby y qué es el gobierno digital.
 
 ## 📚 Cómo estudiar el módulo
 
-Haz un cuadro con las clases de incapacidad y quién actúa por cada incapaz. Luego arma un segundo cuadro con la clasificación de bienes y un ejemplo FICTICIO de cada tipo (un reloj, una deuda por cobrar, un terreno).
+Prepara dos ejercicios paralelos: una solicitud ficticia de información a un organismo imaginario, y una solicitud ficticia de un titular a una empresa para acceder a sus datos. Compara qué cambia entre ambas: destinatario, fundamento, plazos y excepciones.
 
-Resuelve ejercicios cortos: «Una niña inventada hereda un bien; ¿quién la representa?», «Una fundación imaginaria compra un inmueble; ¿qué se necesita?». En el laboratorio repetirás estos casos con corrección guiada, y la evaluación de cierre comprobará que distingues persona, bien y patrimonio. Para cualquier cita de norma, usa la Biblioteca del Congreso y anota la fecha.
+Después revisa en la web oficial del Consejo para la Transparencia cómo funcionan los portales de transparencia activa y anota qué categorías de información se publican. Usa el laboratorio para casos de «¿es información pública o dato personal?» y la evaluación de cierre para comprobar que explicas ambos derechos. Verifica las normas con fecha de consulta.
 
 ## 🏛️ Fuentes del módulo
 
@@ -164,20 +149,19 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Civil y normas conexas con texto actualizado. |
-| [Servicio de Registro Civil e Identificación](https://www.registrocivil.cl) | Registro de estado civil e inscripción de personas. |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Información institucional sobre personas jurídicas sin fines de lucro. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales civiles y sentencias sobre personas, capacidad y bienes. |
-| [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación oficial de normas civiles. |
+| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Transparencia activa, solicitudes y amparo del derecho de acceso. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Textos oficiales sobre transparencia y datos personales; el organismo competente en protección de datos se verifica en la fuente oficial. |
+| [Contraloría General de la República](https://www.contraloria.cl) | Fiscalización y dictámenes sobre la actuación de los organismos públicos, contexto del acceso a la información. |
+| [Senado de la República](https://www.senado.cl) | Información institucional sobre proyectos que afectan estas materias. |
 
 ## 🔗 Dónde encaja
 
-Este módulo pertenece al [bloque C](../bloques/C/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+Este módulo pertenece al [bloque B](../bloques/B/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)
-- [Módulo 02 · Historia del Derecho](modulo-02.md)
+- [Módulo 11 · Derechos fundamentales y garantías constitucionales](modulo-11.md)
+- [Módulo 14 · Derecho administrativo general](modulo-14.md)
 
 ## 📚 Clases
 
@@ -185,183 +169,115 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 17-01 | [El Código Civil chileno: estructura y principios](../clases/17/17-01.md) | contenido | borrador |
-| 17-02 | [Concepto de persona y personalidad jurídica](../clases/17/17-02.md) | contenido | borrador |
-| 17-03 | [Comienzo de la existencia de la persona natural](../clases/17/17-03.md) | contenido | borrador |
-| 17-04 | [Fin de la existencia: muerte natural y muerte presunta](../clases/17/17-04.md) | contenido | borrador |
-| 17-05 | [Atributos de la personalidad: nombre y estado civil](../clases/17/17-05.md) | contenido | borrador |
-| 17-06 | [Cambio de nombre y rectificación de partidas del Registro Civil](../clases/17/17-06.md) | contenido | borrador |
-| 17-07 | [Atributos de la personalidad: domicilio y nacionalidad](../clases/17/17-07.md) | contenido | borrador |
-| 17-08 | [Capacidad de goce y capacidad de ejercicio](../clases/17/17-08.md) | contenido | borrador |
-| 17-09 | [Incapacidades absolutas y relativas](../clases/17/17-09.md) | contenido | borrador |
-| 17-10 | [Personas jurídicas: concepto, clases y constitución](../clases/17/17-10.md) | contenido | borrador |
-| 17-11 | [Corporaciones y fundaciones](../clases/17/17-11.md) | contenido | borrador |
-| 17-12 | [Concepto y clasificación de los bienes](../clases/17/17-12.md) | contenido | borrador |
-| 17-13 | [Bienes corporales e incorporales, muebles e inmuebles](../clases/17/17-13.md) | contenido | borrador |
-| 17-14 | [Bienes nacionales de uso público y bienes fiscales](../clases/17/17-14.md) | contenido | borrador |
-| 17-15 | [El patrimonio y sus características](../clases/17/17-15.md) | contenido | borrador |
-| 17-16 | [Derechos de la personalidad: honor, imagen e intimidad](../clases/17/17-16.md) | contenido | borrador |
-| 17-17 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/17/17-17.md) | cierre | borrador |
-| 17-18 | [Evaluación aplicada](../clases/17/17-18.md) | cierre | borrador |
-| 17-19 | [Integración y control de vigencia](../clases/17/17-19.md) | cierre | borrador |
+| 17-01 | [Principio de transparencia y publicidad](../clases/17/17-01.md) | contenido | borrador |
+| 17-02 | [Transparencia activa y pasiva](../clases/17/17-02.md) | contenido | borrador |
+| 17-03 | [Consejo para la Transparencia](../clases/17/17-03.md) | contenido | borrador |
+| 17-04 | [Causales de reserva y secreto](../clases/17/17-04.md) | contenido | borrador |
+| 17-05 | [Derecho a la protección de datos personales](../clases/17/17-05.md) | contenido | borrador |
+| 17-06 | [Principios y derechos del titular de datos](../clases/17/17-06.md) | contenido | borrador |
+| 17-07 | [Agencia de protección de datos y sanciones](../clases/17/17-07.md) | contenido | borrador |
+| 17-08 | [Gobierno abierto y datos abiertos](../clases/17/17-08.md) | contenido | borrador |
+| 17-09 | [Lobby y gestión de intereses particulares](../clases/17/17-09.md) | contenido | borrador |
+| 17-10 | [Audiencias públicas y consulta ciudadana en la elaboración de normas](../clases/17/17-10.md) | contenido | borrador |
+| 17-11 | [Gobierno digital: identidad digital, interoperabilidad y procedimiento administrativo electrónico](../clases/17/17-11.md) | contenido | borrador |
+| 17-12 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/17/17-12.md) | cierre | borrador |
+| 17-13 | [Evaluación aplicada](../clases/17/17-13.md) | cierre | borrador |
+| 17-14 | [Integración y control de vigencia](../clases/17/17-14.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
-140 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+77 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
 
-- **[activo del patrimonio](../../docs/glosarios/letra-a.md):** Son los bienes y derechos que alguien tiene a su favor.
-- **[afectación](../../docs/glosarios/letra-a.md):** Destinar un bien a un fin determinado.
-- **[ajuar](../../docs/glosarios/letra-a.md):** El conjunto de muebles de una casa habitada.
-- **[alucinación de la inteligencia artificial](../../docs/glosarios/letra-a.md):** Cuando un sistema de inteligencia artificial inventa algo y lo presenta como cierto.
-- **[ánimo de permanencia](../../docs/glosarios/letra-a.md):** La intención de quedarse en un lugar.
-- **[apellido](../../docs/glosarios/letra-a.md):** La parte del nombre que viene de los padres.
-- **[atributo de la personalidad](../../docs/glosarios/letra-a.md):** Rasgo que toda persona tiene por el solo hecho de serlo, como el nombre o el domicilio.
-- **[balance](../../docs/glosarios/letra-b.md):** Cuadro de lo que una entidad tiene y debe en una fecha.
-- **[bien](../../docs/glosarios/letra-b.md):** Cosa que sirve y sobre la que puede haber derechos.
-- **[bien consumible](../../docs/glosarios/letra-b.md):** Es una cosa que se acaba al usarla, como la comida o el combustible.
-- **[bien corporal](../../docs/glosarios/letra-b.md):** Cosa que se puede ver y tocar, como una casa, un auto o un libro.
-- **[bien de familia](../../docs/glosarios/letra-b.md):** Es una casa que la ley protege para que no se pierda por deudas ni se venda fácilmente.
-- **[bien de uso público](../../docs/glosarios/letra-b.md):** Son los espacios que todos pueden usar, como plazas, calles y playas.
-- **[bien fiscal](../../docs/glosarios/letra-b.md):** Bien del Estado que no está abierto al uso de todos, como un edificio de un servicio público.
-- **[bien fiscal (Estado)](../../docs/glosarios/letra-b.md):** Son bienes del Estado que no usa el público en general, como edificios de oficinas.
-- **[bien fungible](../../docs/glosarios/letra-b.md):** Es una cosa intercambiable por otra igual, como el dinero o el trigo.
-- **[bien incorporal](../../docs/glosarios/letra-b.md):** Es un derecho que no se puede tocar, como un crédito o una deuda a favor.
-- **[bien inembargable](../../docs/glosarios/letra-b.md):** Bien que no se puede embargar para cobrar una deuda.
-- **[bien inmueble](../../docs/glosarios/letra-b.md):** Cosa que no se puede mover, como un terreno o una casa.
-- **[bien mueble](../../docs/glosarios/letra-b.md):** Cosa que se puede trasladar de un lugar a otro, como un vehículo o un mueble.
-- **[bien mueble por naturaleza](../../docs/glosarios/letra-b.md):** Es un objeto que se puede mover de un lugar a otro, como un auto o un celular.
-- **[bien nacional](../../docs/glosarios/letra-b.md):** Es un bien que pertenece al Estado y a toda la nación, como una calle o una playa.
-- **[bien público](../../docs/glosarios/letra-b.md):** Es lo que pertenece a la nación y sirve a toda la comunidad.
-- **[bien singular](../../docs/glosarios/letra-b.md):** Es una cosa considerada sola, como un libro o una silla.
-- **[bienes nacionales de uso público](../../docs/glosarios/letra-b.md):** Bienes del Estado que usa toda la gente, como calles, plazas y playas.
-- **[cambio de nombre](../../docs/glosarios/letra-c.md):** Es el trámite para modificar legalmente el nombre propio o los apellidos de una persona.
-- **[capacidad](../../docs/glosarios/letra-c.md):** Es la aptitud de una persona para tener derechos y para ejercerlos por sí misma.
-- **[capacidad de ejercicio](../../docs/glosarios/letra-c.md):** La posibilidad de celebrar actos y contratos por uno mismo, sin necesitar a otra persona.
-- **[capacidad de goce](../../docs/glosarios/letra-c.md):** El derecho de toda persona a tener derechos y obligaciones, aunque no pueda actuar sola.
-- **[código](../../docs/glosarios/letra-c.md):** Ley extensa que reúne y ordena las reglas de toda una materia.
-- **[Código Civil](../../docs/glosarios/letra-c.md):** Es el gran libro de la ley que ordena las reglas básicas de la vida privada: personas, familia, bienes, herencias y contratos.
-- **[comurientes](../../docs/glosarios/letra-c.md):** Son personas que mueren en el mismo accidente y no se sabe quién murió primero.
-- **[conmorientes](../../docs/glosarios/letra-c.md):** Personas que mueren en un mismo suceso sin saberse quién murió primero.
-- **[corporación](../../docs/glosarios/letra-c.md):** Grupo de personas que se une de manera estable para un fin común que no es ganar dinero.
-- **[cosa](../../docs/glosarios/letra-c.md):** Es cualquier objeto o realidad que puede ser sujeto de derechos, como un auto, una casa o un crédito.
-- **[cosa accesoria](../../docs/glosarios/letra-c.md):** Cosa que acompaña y sigue la suerte de otra principal.
-- **[cosa corporal](../../docs/glosarios/letra-c.md):** Cosa que tiene materia y se puede percibir por los sentidos.
-- **[cosa incorporal](../../docs/glosarios/letra-c.md):** Cosa que no es material: consiste en derechos.
-- **[criatura que está por nacer](../../docs/glosarios/letra-c.md):** Es el bebé aún no nacido, a quien la ley protege y le reserva sus derechos hasta que nazca.
-- **[declaración de muerte presunta](../../docs/glosarios/letra-d.md):** Es la decisión del juez que da por muerta a una persona desaparecida que no da noticias por mucho tiempo.
-- **[defensor de ausentes](../../docs/glosarios/letra-d.md):** Auxiliar de la justicia que cuida los intereses de quien no está.
-- **[delación de la asignación](../../docs/glosarios/letra-d.md):** El momento en que la ley llama a alguien a aceptar o rechazar una herencia o legado.
-- **[demente](../../docs/glosarios/letra-d.md):** Es la persona con una enfermedad mental grave que le impide manejar sus asuntos, según el término antiguo del Código.
-- **[derecho a la honra](../../docs/glosarios/letra-d.md):** Es el derecho a que no se dañe la buena fama y dignidad de una persona.
-- **[derecho a la imagen](../../docs/glosarios/letra-d.md):** Es el derecho a que nadie use mi foto o mi imagen sin permiso.
-- **[derecho a la intimidad](../../docs/glosarios/letra-d.md):** Es el derecho a que se respete la vida privada de cada persona.
-- **[Derecho civil](../../docs/glosarios/letra-d.md):** Parte del Derecho que ordena la vida privada corriente: personas, bienes, contratos, familia y herencias.
-- **[derecho eventual del que está por nacer](../../docs/glosarios/letra-d.md):** Derecho que queda esperando hasta que la criatura nazca.
-- **[derecho extrapatrimonial](../../docs/glosarios/letra-d.md):** Derecho que no tiene un valor directo en dinero.
-- **[derecho personal](../../docs/glosarios/letra-d.md):** Es un derecho que se tiene contra una persona determinada, como el derecho a que me paguen una deuda.
-- **[derecho real](../../docs/glosarios/letra-d.md):** Es un derecho que se tiene directamente sobre una cosa, como ser dueño de una casa.
-- **[derechos de la personalidad](../../docs/glosarios/letra-d.md):** Derechos que protegen aspectos propios de cada persona, como su honor, su imagen y su vida privada.
-- **[día presuntivo de la muerte](../../docs/glosarios/letra-d.md):** La fecha que el juez fija como aquella en que murió un desaparecido.
-- **[disipador](../../docs/glosarios/letra-d.md):** Es quien gasta sin sentido todo su dinero y por eso un juez puede limitarle la administración de sus bienes.
-- **[disipador interdicto](../../docs/glosarios/letra-d.md):** Quien, por decisión judicial, no puede manejar sus bienes por malgastarlos.
-- **[disociación de datos](../../docs/glosarios/letra-d.md):** Tratar datos de modo que no se sepa de quién son.
-- **[disolución](../../docs/glosarios/letra-d.md):** El fin de la existencia de una sociedad u organización, o de un vínculo.
-- **[domicilio](../../docs/glosarios/letra-d.md):** El lugar donde una persona vive o donde la ley considera que está para ciertos efectos.
-- **[domicilio civil](../../docs/glosarios/letra-d.md):** Es el lugar donde una persona vive con ánimo de quedarse, y que importa para trámites y juicios.
-- **[domicilio especial o convencional](../../docs/glosarios/letra-d.md):** El domicilio que las partes pactan para un contrato.
-- **[domicilio legal](../../docs/glosarios/letra-d.md):** El domicilio que la ley le asigna a alguien por su situación.
-- **[domicilio político](../../docs/glosarios/letra-d.md):** Es el lugar de la nación o región donde alguien vive, sin importar en qué casa exacta.
-- **[ejecución sobre los bienes](../../docs/glosarios/letra-e.md):** Perseguir los bienes del deudor para cobrar.
-- **[emancipación](../../docs/glosarios/letra-e.md):** Es cuando un hijo menor sale del control legal de sus padres.
-- **[error manifiesto](../../docs/glosarios/letra-e.md):** El error que salta a la vista al leer la inscripción o sus antecedentes.
-- **[estado civil](../../docs/glosarios/letra-e.md):** La situación de una persona frente a la familia: soltera, casada, viuda, etc.
-- **[estatutos](../../docs/glosarios/letra-e.md):** Las reglas internas de una organización: su nombre, objetivos, forma de decidir y de elegir autoridades.
-- **[existencia legal de la persona](../../docs/glosarios/letra-e.md):** Es el momento desde el cual la ley reconoce a alguien como persona, al nacer.
-- **[existencia natural](../../docs/glosarios/letra-e.md):** La vida antes de nacer.
-- **[extracto](../../docs/glosarios/letra-e.md):** Resumen de una solicitud o resolución que se publica para que otros se enteren.
-- **[fines de lucro](../../docs/glosarios/letra-f.md):** Son las ganancias que una organización busca repartir entre sus integrantes.
-- **[fundación](../../docs/glosarios/letra-f.md):** Organización creada para usar un conjunto de bienes en un fin determinado, como ayudar o educar.
-- **[fusión de entidades](../../docs/glosarios/letra-f.md):** Unión de dos o más organizaciones en una.
-- **[guarda](../../docs/glosarios/letra-g.md):** Es la institución legal para proteger a una persona incapaz y manejar sus asuntos.
-- **[habitación o morada](../../docs/glosarios/letra-h.md):** Lugar donde alguien está de paso o accidentalmente.
-- **[hecho probado](../../docs/glosarios/letra-h.md):** Hecho que se da por acreditado.
-- **[herederos presuntivos](../../docs/glosarios/letra-h.md):** Quienes habrían heredado al desaparecido en la fecha que se presume que murió.
-- **[impúber](../../docs/glosarios/letra-i.md):** Es un niño menor de cierta edad, que la ley considera sin capacidad para actuar solo.
-- **[impugnación](../../docs/glosarios/letra-i.md):** Atacar en juicio la verdad de algo declarado, por ejemplo una paternidad.
-- **[incapacidad absoluta](../../docs/glosarios/letra-i.md):** Situación de quien no puede actuar jurídicamente por sí mismo bajo ningún caso y necesita siempre a un representante.
-- **[incapacidad particular](../../docs/glosarios/letra-i.md):** Prohibición de ciertos actos a ciertas personas.
-- **[incapacidad relativa](../../docs/glosarios/letra-i.md):** Situación de quien puede actuar solo con ayuda o autorización de su representante.
-- **[incapaz](../../docs/glosarios/letra-i.md):** Persona a la que la ley no deja actuar por sí sola.
-- **[información sumaria de testigos](../../docs/glosarios/letra-i.md):** Prueba breve, sin juicio contra nadie, para acreditar un hecho.
-- **[inmueble por adherencia](../../docs/glosarios/letra-i.md):** Es un objeto que está pegado a un terreno, como un árbol o una construcción.
-- **[inmueble por destinación](../../docs/glosarios/letra-i.md):** Es un objeto móvil que se pone al servicio de un terreno de forma permanente y se considera parte de él.
-- **[inmueble por naturaleza](../../docs/glosarios/letra-i.md):** Lo que por sí mismo no puede moverse, como la tierra o una mina.
-- **[interdicción](../../docs/glosarios/letra-i.md):** Declaración judicial de que una persona no puede manejar sus bienes, por ejemplo por demencia o disipación.
-- **[legítimo contradictor](../../docs/glosarios/letra-l.md):** La persona que debe estar en el juicio para que el fallo valga para todos.
-- **[mayoría de edad](../../docs/glosarios/letra-m.md):** Es la edad desde la cual la ley considera que una persona puede actuar por sí misma en todos sus asuntos.
-- **[memoria anual](../../docs/glosarios/letra-m.md):** Informe escrito sobre lo que hizo una entidad en el año.
-- **[menor adulto](../../docs/glosarios/letra-m.md):** Es un adolescente que la ley trata distinto a un niño pequeño: puede actuar con ciertos apoyos.
-- **[mera ausencia](../../docs/glosarios/letra-m.md):** Etapa en que alguien desaparece y todavía se presume que puede estar vivo.
-- **[milla marina](../../docs/glosarios/letra-m.md):** Medida de distancia usada en el mar.
-- **[mueble por anticipación](../../docs/glosarios/letra-m.md):** Algo pegado a un inmueble que se trata como mueble antes de separarlo.
-- **[muerte natural](../../docs/glosarios/letra-m.md):** Es el fallecimiento comprobado de una persona, con el que se acaba su existencia legal.
-- **[muerte presunta](../../docs/glosarios/letra-m.md):** Cuando alguien desaparece por mucho tiempo y un juez declara que se presume que murió.
-- **[nacionalización](../../docs/glosarios/letra-n.md):** Es el proceso por el que un extranjero obtiene la nacionalidad de un país.
-- **[nombre](../../docs/glosarios/letra-n.md):** Es la palabra o palabras con que se identifica a cada persona: sus nombres y apellidos.
-- **[nombre propio](../../docs/glosarios/letra-n.md):** La parte individual del nombre, la de pila.
-- **[partida de nacimiento](../../docs/glosarios/letra-p.md):** Es el documento que prueba cuándo y de quién nació una persona.
-- **[pasivo del patrimonio](../../docs/glosarios/letra-p.md):** Son las deudas y obligaciones que alguien debe.
-- **[patrimonio](../../docs/glosarios/letra-p.md):** Todo lo que una persona tiene: bienes, derechos y también sus deudas.
-- **[permiso sobre bien público](../../docs/glosarios/letra-p.md):** Autorización precaria para usar u ocupar un espacio de todos.
-- **[persona](../../docs/glosarios/letra-p.md):** Es todo ser capaz de tener derechos y deberes: las personas naturales y las organizaciones reconocidas por la ley.
-- **[persona incapaz](../../docs/glosarios/letra-p.md):** Es quien la ley no permite que celebre contratos solo, porque necesita representante o autorización.
-- **[persona jurídica](../../docs/glosarios/letra-p.md):** Una organización, como una empresa o una fundación, que la ley trata como un sujeto propio, distinto de quienes la forman.
-- **[persona jurídica de derecho privado](../../docs/glosarios/letra-p.md):** Es una organización formada por particulares a la que la ley reconoce como si fuera una persona.
-- **[persona jurídica de derecho público](../../docs/glosarios/letra-p.md):** Es un organismo del Estado que la ley reconoce como persona con derechos y deberes propios.
-- **[persona natural](../../docs/glosarios/letra-p.md):** Todo ser humano, sin importar edad, sexo o condición.
-- **[personalidad jurídica](../../docs/glosarios/letra-p.md):** La capacidad de una persona o una organización para tener derechos y deberes reconocidos por la ley.
-- **[personería jurídica](../../docs/glosarios/letra-p.md):** Es el reconocimiento oficial de que una organización existe como persona ante la ley.
-- **[playa de mar](../../docs/glosarios/letra-p.md):** La franja que las olas cubren y descubren con las mareas.
-- **[plazo completo o cabal](../../docs/glosarios/letra-p.md):** Plazo contado entero, sin que falte ninguna fracción.
-- **[posesión definitiva](../../docs/glosarios/letra-p.md):** Entrega plena de los bienes del desaparecido, ya casi sin restricciones.
-- **[posesión notoria del estado civil](../../docs/glosarios/letra-p.md):** Vivir por años a la vista de todos como si se tuviera cierto estado.
-- **[posesión provisoria](../../docs/glosarios/letra-p.md):** Entrega condicionada de los bienes de un desaparecido a sus herederos.
-- **[predio o fundo](../../docs/glosarios/letra-p.md):** Terreno o propiedad raíz, con sus construcciones.
-- **[progenitor](../../docs/glosarios/letra-p.md):** El padre o la madre de una persona.
-- **[providencia de protección](../../docs/glosarios/letra-p.md):** Medida que un juez toma para resguardar a alguien o algo.
-- **[publicación](../../docs/glosarios/letra-p.md):** El acto de dar a conocer una norma en el Diario Oficial.
-- **[rectificación de partida](../../docs/glosarios/letra-r.md):** Es corregir un error de escritura en un documento del Registro Civil, como un nombre mal anotado.
-- **[Registro Civil](../../docs/glosarios/letra-r.md):** Es la oficina del Estado donde se anotan nacimientos, matrimonios y defunciones de las personas.
-- **[representante legal](../../docs/glosarios/letra-r.md):** Es la persona autorizada por la ley para actuar a nombre de otra o de una organización.
-- **[residencia](../../docs/glosarios/letra-r.md):** Es el lugar donde la persona está o vive, aunque sea de paso.
-- **[saneamiento del vicio](../../docs/glosarios/letra-s.md):** Que un defecto de un acto ya no pueda alegarse.
-- **[semoviente](../../docs/glosarios/letra-s.md):** Bien que se mueve solo, como un animal.
-- **[separación momentánea](../../docs/glosarios/letra-s.md):** Retirar algo por un rato de un inmueble para volver a ponerlo.
-- **[sesgo](../../docs/glosarios/letra-s.md):** Inclinación que tuerce el juicio sin que uno lo note.
-- **[seudónimo](../../docs/glosarios/letra-s.md):** Es un nombre falso o artístico que alguien usa en vez del suyo, por ejemplo para publicar o actuar.
-- **[sociedad](../../docs/glosarios/letra-s.md):** Es la unión de personas que ponen dinero o trabajo en común para obtener ganancias que se reparten.
-- **[sociedad civil](../../docs/glosarios/letra-s.md):** Es una sociedad que se dedica a negocios que no son comerciales, como servicios profesionales o agrícolas.
-- **[sordo o sordomudo que no puede darse a entender](../../docs/glosarios/letra-s.md):** Es una persona sorda que no logra comunicar su voluntad y por eso la ley le exige apoyo para actuar.
-- **[título preliminar](../../docs/glosarios/letra-t.md):** Es la parte inicial del Código Civil con reglas generales sobre cómo entender y aplicar las leyes.
-- **[transeúnte](../../docs/glosarios/letra-t.md):** Persona que está de paso en un lugar.
-- **[tutor](../../docs/glosarios/letra-t.md):** Es la persona encargada del cuidado de un menor cuando faltan sus padres que lo representen.
-- **[universalidad jurídica](../../docs/glosarios/letra-u.md):** Es un conjunto de bienes y deudas que la ley trata como una sola unidad, como una herencia.
-- **[uso privativo](../../docs/glosarios/letra-u.md):** Uso reservado a alguien en particular.
-- **[versión vigente](../../docs/glosarios/letra-v.md):** La redacción de una norma que rige en la fecha que interesa.
-- **[vía administrativa](../../docs/glosarios/letra-v.md):** Resolver algo ante un servicio público, sin ir a juicio.
+- **[acceso a la justicia y a las prestaciones](../../docs/glosarios/letra-a.md):** Poder llegar y ser efectivamente atendido.
+- **[afectación de un derecho](../../docs/glosarios/letra-a.md):** Privar, perturbar o amenazar su ejercicio.
+- **[Agencia de Protección de Datos Personales](../../docs/glosarios/letra-a.md):** Órgano chileno creado para supervigilar el uso de datos personales.
+- **[amparo del derecho de acceso a la información](../../docs/glosarios/letra-a.md):** Reclamo ante el Consejo para la Transparencia cuando te niegan información.
+- **[autonomía](../../docs/glosarios/letra-a.md):** La capacidad de darse reglas a sí mismo.
+- **[bloqueo de datos](../../docs/glosarios/letra-b.md):** Dejar de usar un dato por un tiempo, sin borrarlo.
+- **[brecha de seguridad de datos](../../docs/glosarios/letra-b.md):** Cuando se filtran, pierden o roban datos personales.
+- **[calidad de una fuente](../../docs/glosarios/letra-c.md):** Qué tan confiable es una fuente para cierto uso.
+- **[cancelación de datos](../../docs/glosarios/letra-c.md):** Borrar datos personales cuando corresponde.
+- **[causales de reserva](../../docs/glosarios/letra-c.md):** Razones legales por las que el Estado puede negarse a entregar cierta información.
+- **[consejo de la sociedad civil](../../docs/glosarios/letra-c.md):** Instancia en que organizaciones ciudadanas opinan ante un órgano público.
+- **[Consejo para la Transparencia](../../docs/glosarios/letra-c.md):** El organismo que vela por el acceso a la información pública y resuelve reclamos.
+- **[consentimiento del titular](../../docs/glosarios/letra-c.md):** El permiso libre e informado de la persona para usar sus datos.
+- **[costo directo de reproducción](../../docs/glosarios/letra-c.md):** Lo que cuesta copiar o entregar la información, y nada más.
+- **[dato sensible](../../docs/glosarios/letra-d.md):** Información personal delicada, como la salud o las creencias, con protección reforzada.
+- **[datos abiertos](../../docs/glosarios/letra-d.md):** Información pública publicada para que cualquiera pueda reutilizarla.
+- **[datos personales](../../docs/glosarios/letra-d.md):** Información que identifica o permite identificar a una persona, como nombre, RUT o dirección.
+- **[datos sensibles](../../docs/glosarios/letra-d.md):** Información muy íntima, como salud o creencias, que exige protección reforzada.
+- **[declaración de intereses y patrimonio](../../docs/glosarios/letra-d.md):** Documento donde una autoridad informa sus bienes y relaciones para prevenir conflictos.
+- **[derecho de acceso a la información pública](../../docs/glosarios/letra-d.md):** El derecho de pedir información a los organismos del Estado.
+- **[derecho de oposición al tratamiento](../../docs/glosarios/letra-d.md):** Derecho a negarse a que se usen los datos propios en ciertos casos.
+- **[derechos ARCO](../../docs/glosarios/letra-d.md):** Los derechos de acceder a tus datos, corregirlos, cancelarlos y oponerte a su uso.
+- **[disparador de actualización](../../docs/glosarios/letra-d.md):** Un suceso que obliga a volver a revisar lo concluido.
+- **[domicilio digital único](../../docs/glosarios/letra-d.md):** Dirección electrónica oficial donde el Estado envía las notificaciones a una persona.
+- **[excepción a una regla](../../docs/glosarios/letra-e.md):** Un caso en que la regla general no se aplica o cambia su efecto.
+- **[expediente electrónico](../../docs/glosarios/letra-e.md):** Registro digital completo y ordenado de un procedimiento.
+- **[formato abierto](../../docs/glosarios/letra-f.md):** Formato de archivo que puede leer una máquina sin depender de un programa de pago o cerrado.
+- **[fuente de licitud](../../docs/glosarios/letra-f.md):** La razón legal que permite usar datos personales.
+- **[fundamento](../../docs/glosarios/letra-f.md):** La razón que justifica algo, como un derecho o una decisión.
+- **[gestión de interés particular](../../docs/glosarios/letra-g.md):** Hablar con una autoridad para favorecer un interés privado, aunque no se cobre por ello.
+- **[gobierno abierto](../../docs/glosarios/letra-g.md):** Forma de gobernar con información pública, participación ciudadana y rendición de cuentas.
+- **[habeas data](../../docs/glosarios/letra-h.md):** El derecho a conocer, corregir y borrar tus datos personales.
+- **[identidad digital](../../docs/glosarios/letra-i.md):** Forma de acreditar quién es uno al hacer trámites en línea.
+- **[instrucción general](../../docs/glosarios/letra-i.md):** Regla que dicta un órgano para aplicar de manera uniforme la ley que supervisa.
+- **[interés legítimo](../../docs/glosarios/letra-i.md):** Razón válida de quien usa los datos que, en ciertos casos, permite hacerlo sin pedir consentimiento.
+- **[interoperabilidad](../../docs/glosarios/letra-i.md):** Capacidad de distintos sistemas para intercambiar información y usarla.
+- **[libertad de información](../../docs/glosarios/letra-l.md):** El derecho a buscar, recibir y difundir información y noticias.
+- **[licencia de uso de datos](../../docs/glosarios/letra-l.md):** Condiciones que dicen qué se puede hacer con un conjunto de datos.
+- **[lobbista](../../docs/glosarios/letra-l.md):** Persona que cobra por influir en decisiones de autoridades a favor de un interés.
+- **[lobby](../../docs/glosarios/letra-l.md):** La actividad de influir en decisiones públicas, que debe registrarse.
+- **[oposición de terceros](../../docs/glosarios/letra-o.md):** Cuando una persona que aparece en la información pedida se opone a que se entregue.
+- **[órgano obligado](../../docs/glosarios/letra-o.md):** Institución que debe cumplir las reglas de transparencia u otro deber legal.
+- **[participación ciudadana](../../docs/glosarios/letra-p.md):** La posibilidad de que las personas opinen e incidan en decisiones públicas.
+- **[pendiente de verificar](../../docs/glosarios/letra-p.md):** Un dato que no se pudo comprobar y se declara así.
+- **[plantilla](../../docs/glosarios/letra-p.md):** Documento modelo que se reutiliza y puede quedar desactualizado.
+- **[plazo de reserva](../../docs/glosarios/letra-p.md):** Tiempo durante el cual una información se mantiene reservada o secreta.
+- **[portabilidad de datos](../../docs/glosarios/letra-p.md):** Derecho a recibir los datos propios o hacer que se trasladen a otro proveedor.
+- **[principio de divisibilidad](../../docs/glosarios/letra-p.md):** Si un documento tiene partes públicas y reservadas, se entregan las públicas y se tachan las otras.
+- **[principio de máxima divulgación](../../docs/glosarios/letra-p.md):** Entregar la información en los términos más amplios, excluyendo solo lo exceptuado.
+- **[principio de publicidad](../../docs/glosarios/letra-p.md):** Que los actos del Estado deben ser públicos y se pueden conocer.
+- **[privilegio deliberativo](../../docs/glosarios/letra-p.md):** Posibilidad de reservar antecedentes mientras la autoridad todavía no decide.
+- **[prórroga](../../docs/glosarios/letra-p.md):** Extensión de un plazo o de la vigencia de una medida.
+- **[registro público](../../docs/glosarios/letra-r.md):** Constancia oficial abierta a consulta, como la de personas detenidas.
+- **[rendición de cuentas](../../docs/glosarios/letra-r.md):** Informar y probar cómo se usaron los recursos recibidos.
+- **[reserva de información](../../docs/glosarios/letra-r.md):** Restricción de acceso para proteger personas o asuntos.
+- **[responsable de datos](../../docs/glosarios/letra-r.md):** La persona o empresa que decide cómo y para qué se usan los datos.
+- **[reutilización de la información](../../docs/glosarios/letra-r.md):** Uso de información pública por terceros para nuevos fines.
+- **[rúbrica](../../docs/glosarios/letra-r.md):** Una tabla de criterios y puntajes para corregir.
+- **[secreto o reserva legal](../../docs/glosarios/letra-s.md):** Información que solo se puede mantener reservada si una ley lo establece.
+- **[sesgo de automatización](../../docs/glosarios/letra-s.md):** Creerle a una máquina solo porque lo dice la máquina.
+- **[solicitud de acceso a la información](../../docs/glosarios/letra-s.md):** El pedido formal que presentas para obtener información de un organismo público.
+- **[subsanar](../../docs/glosarios/letra-s.md):** Arreglar un defecto u omisión para que algo pueda seguir adelante o ser válido.
+- **[sujeto pasivo de lobby](../../docs/glosarios/letra-s.md):** La autoridad con quien se reúnen quienes hacen lobby y cuya agenda debe ser pública.
+- **[supresión de datos](../../docs/glosarios/letra-s.md):** Eliminar datos personales cuando la ley lo permite.
+- **[suspensión](../../docs/glosarios/letra-s.md):** Interrupción temporal de un derecho, plazo, acto o procedimiento.
+- **[tercero afectado](../../docs/glosarios/letra-t.md):** Persona distinta de quien pide la información, cuyos derechos podrían verse afectados.
+- **[titular de datos](../../docs/glosarios/letra-t.md):** La persona a quien pertenecen los datos personales.
+- **[titular de un derecho](../../docs/glosarios/letra-t.md):** Quien puede invocar un derecho.
+- **[trámite de consulta judicial](../../docs/glosarios/letra-t.md):** Revisión por el tribunal superior aunque nadie apele.
+- **[transparencia](../../docs/glosarios/letra-t.md):** Que la información del Estado esté abierta y accesible para controlar a las autoridades.
+- **[transparencia activa](../../docs/glosarios/letra-t.md):** Obligación del Estado de publicar en línea, sin que se lo pidan, información sobre su gestión.
+- **[transparencia pasiva](../../docs/glosarios/letra-t.md):** El derecho de cualquier persona a pedir información al Estado y obtener respuesta.
+- **[tratamiento de datos](../../docs/glosarios/letra-t.md):** Cualquier uso que se haga de datos personales, como guardarlos o compartirlos.
+- **[trazabilidad](../../docs/glosarios/letra-t.md):** Poder reconstruir de dónde salió cada afirmación.
+- **[verificación](../../docs/glosarios/letra-v.md):** Comprobar una afirmación en una fuente independiente que pueda probarla.
+- **[versión de una norma](../../docs/glosarios/letra-v.md):** El texto de una norma tal como regía en cierto período.
+- **[vigencia diferida](../../docs/glosarios/letra-v.md):** La norma ya está publicada pero empieza a regir más adelante.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 17-17. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 17-18, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 17-12. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 17-13, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Civil](../../rutas/civil.md)
-- [Familia](../../rutas/familia.md)
-- [Notarial y registral](../../rutas/notarial.md)
-- [Organizaciones sin fines de lucro](../../rutas/tercer-sector.md)
+- [Administrativo](../../rutas/administrativo.md)
+- [LegalTech e IA](../../rutas/legaltech.md)
+- [Asesor legislativo](../../rutas/asesor-legislativo.md)
+- [Abogado municipal](../../rutas/abogado-municipal.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 56 · Libre competencia y protección del consumidor
+# Módulo 56 · Seguros
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,156 +16,131 @@
 
 ![Módulo 56](../../assets/modulos/modulo-56.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 21 clases (18 de contenido y 3 de cierre) · Clases 56-01–56-21 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 12 clases (9 de contenido y 3 de cierre) · Clases 56-01–56-12 · Jurisdicción principal: Chile
 
 [← Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 57 →](modulo-57.md)
 
 ## 🎯 Objetivo
 
-Conocer la defensa de la libre competencia y los derechos de los consumidores en Chile.
+Analizar el contrato de seguro, su regulación y los conflictos que genera.
 
 ## 📖 De qué trata
 
-Estudia las reglas que protegen el funcionamiento justo del mercado y a las personas consumidoras: libre competencia, colusión, abuso de posición dominante, control de fusiones, derechos del consumidor, cláusulas abusivas y publicidad, con las audiencias y procedimientos propios.
+Presenta el seguro como contrato que traslada un riesgo: elementos, póliza, interés, prima, deberes de las partes, tipos de seguros, siniestro e indemnización, y el papel de los intermediarios y de los supervisores.
 
-Este módulo trata de dos protecciones que cuidan el mercado desde lados distintos. La primera es la libre competencia: que las empresas compitan de manera justa para que los precios sean razonables y haya innovación. Estudia el bien jurídico y los principios, el mercado relevante y el poder de mercado, la colusión y los carteles, el abuso de posición dominante, las prácticas verticales, el control de operaciones de concentración, la Fiscalía Nacional Económica, el Tribunal de Defensa de la Libre Competencia la delación compensada y las sanciones, incluido el delito de colusión.
+El seguro es un contrato muy cotidiano y a la vez muy técnico: se paga una prima para que, si ocurre un riesgo, otra persona compense el daño. Este módulo parte por sus elementos y su clasificación y sigue con la póliza, el riesgo asegurable y la declaración del riesgo, el interés asegurable y la prima. Explica las obligaciones del asegurado, como informar con veracidad y evitar agravar el riesgo, y las del asegurador, como pagar cuando corresponde.
 
-La segunda es la protección de las personas consumidoras. Estudia el ámbito de la ley, los derechos básicos, los contratos de adhesión, las cláusulas abusivas, la publicidad engañosa, los deberes de información, la garantía legal, el derecho de retracto, el Servicio Nacional del Consumidor, las acciones colectivas, el comercio electrónico, la protección de datos del consumidor y el procedimiento ante los juzgados de policía local.
+La segunda parte distingue los grandes grupos: seguros de daños, donde se indemniza una pérdida, y seguros de personas, donde se paga una suma por un hecho como el fallecimiento o una enfermedad. Se detiene en el seguro de responsabilidad civil, que protege al asegurado cuando causa daño a un tercero.
 
-Se muestra cómo una misma conducta, como un acuerdo de precios, daña a la vez al mercado y a las personas, y cómo cada sistema ofrece vías distintas. Todo con casos FICTICIOS: un acuerdo entre farmacias inventadas, una promoción engañosa, un contrato abusivo.
+La tercera parte sigue el siniestro: aviso, liquidación y pago de la indemnización, con la figura de los liquidadores. También presenta a corredores, liquidadores y la supervisión de las aseguradoras, y los seguros obligatorios.
+
+Todo se ilustra con casos FICTICIOS cotidianos: un incendio en una tienda, un accidente de un vehículo, un reclamo por cobertura. Quien lo estudia aprende a leer una póliza con atención a las exclusiones y a comprender los intereses tanto de quien asegura como de quien reclama.
 
 ![Recorrido de las clases del módulo 56](../../assets/modulos/modulo-56-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-El módulo requiere Obligaciones y Derecho tributario. Obligaciones, porque el derecho del consumidor modifica reglas de las obligaciones y los contratos. Derecho tributario figura como prerrequisito del temario como apoyo para leer las operaciones económicas de las empresas; su relación con este módulo es de contexto y no de contenido. Se estudia después de los módulos de sociedades, contratos comerciales y finanzas, que muestran a las empresas que aquí son reguladas.
+El módulo requiere Obligaciones y Contratos civiles. Un seguro es un contrato con reglas especiales, y para entenderlas hace falta conocer la buena fe, el riesgo, la prestación y el incumplimiento. Por eso viene después de esos módulos.
 
-Cierra el bloque de trabajo, empresa y finanzas, y abre la puerta a los sectores regulados del bloque siguiente: Derecho ambiental, Salud, Telecomunicaciones, Transporte y otros, donde la libre competencia y los derechos del consumidor reaparecen. También se conecta con Delitos económicos, por los delitos de colusión, y con Banca, mercado de valores y fintech, por los créditos de consumo.
+Se conecta con Responsabilidad civil contractual y extracontractual, porque el seguro de responsabilidad cubre lo que esa responsabilidad genera; con Banca, mercado de valores y fintech, que comparte regulación del sector; con Transporte, marítimo, aeronáutico y espacial, por los seguros del transporte; y con Salud y con Derecho del trabajo, por los seguros de personas y los de accidentes. También se vincula con Libre competencia y protección del consumidor.
 
-Al terminar, tendrás las dos mitades de esta regulación del mercado: la que cuida que existan competidores y la que cuida a la persona que compra.
+Su aporte propio es que el riesgo deja de ser solo un peligro y pasa a ser lo que se compra y se vende, con reglas especiales de buena fe.
 
 ## 🧰 Antes de empezar
 
-No se requiere formación económica, aunque ayudan nociones de oferta y demanda. Un buen punto de partida es pensar en tu propia experiencia como consumidor: una promoción, una garantía, una compra en línea. Con esa experiencia, los conceptos se vuelven concretos.
+Basta con entender qué es un contrato y una obligación. No se necesitan cálculos actuariales. Conviene traer una póliza FICTICIA o un modelo y leerlo con lápiz: marca qué cubre, qué excluye, qué debe declarar quien asegura y qué plazos tiene.
 
-Un hábito que rinde: ante cada conducta, pregunta qué daño produce, a quién, y qué organismo actúa. Los montos de multas, los plazos y las reglas de procedimiento se verifican en la norma vigente y en los sitios de la Fiscalía Nacional Económica y del Servicio Nacional del Consumidor. Los casos son FICTICIOS.
+Un hábito que rinde: ante cada póliza o siniestro, pregunta si el riesgo estaba cubierto, si se informó bien y si el siniestro fue avisado a tiempo. Los plazos y las reglas concretas se verifican en la norma vigente y en la Comisión para el Mercado Financiero, que supervisa a las aseguradoras.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-56-01"></a>
-- **56-01 · Libre competencia: bien jurídico y principios** — Explica qué protege la libre competencia y qué principios guían su aplicación.  
-  <sub>[← 55-12](modulo-55.md#clase-55-12) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-02 →](#clase-56-02)</sub>
+- **56-01 · Contrato de seguro: elementos y clasificación** — Explica qué es un seguro, qué elementos lo componen y cómo se clasifican los distintos tipos.  
+  <sub>[← 55-21](modulo-55.md#clase-55-21) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-02 →](#clase-56-02)</sub>
 <a id="clase-56-02"></a>
-- **56-02 · Mercado relevante y poder de mercado** — Presenta cómo se define el mercado en que compiten las empresas y qué significa tener poder en él.  
+- **56-02 · Póliza, riesgo asegurable y declaración del riesgo** — Describe qué contiene la póliza, qué riesgos pueden asegurarse y por qué una declaración inexacta del riesgo puede afectar la cobertura.  
   <sub>[← 56-01](#clase-56-01) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-03 →](#clase-56-03)</sub>
 <a id="clase-56-03"></a>
-- **56-03 · Colusión y carteles** — Describe los acuerdos entre competidores que dañan el mercado, como repartirse clientes o fijar precios, y por qué se sancionan.  
+- **56-03 · Interés asegurable y prima** — Explica por qué quien contrata un seguro debe tener interés en el bien o la persona asegurada y qué es la prima que paga a cambio.  
   <sub>[← 56-02](#clase-56-02) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-04 →](#clase-56-04)</sub>
 <a id="clase-56-04"></a>
-- **56-04 · Abuso de posición dominante** — Explica cuándo una empresa con gran poder abusa de él y cómo se prueba esa conducta.  
+- **56-04 · Obligaciones del asegurado y del asegurador** — Describe los deberes de cada parte, como informar el riesgo, pagar la prima y pagar la indemnización cuando corresponde.  
   <sub>[← 56-03](#clase-56-03) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-05 →](#clase-56-05)</sub>
 <a id="clase-56-05"></a>
-- **56-05 · Prácticas verticales y restricciones** — Presenta los acuerdos entre empresas de distintos niveles de la cadena y cuándo pueden preocupar a la autoridad.  
+- **56-05 · Seguros de daños y seguros de personas** — Distingue los seguros que cubren bienes de los que cubren a las personas y qué cambia en la indemnización.  
   <sub>[← 56-04](#clase-56-04) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-06 →](#clase-56-06)</sub>
 <a id="clase-56-06"></a>
-- **56-06 · Control de operaciones de concentración** — Explica por qué se revisan ciertas fusiones y adquisiciones y qué consecuencias puede tener esa revisión.  
+- **56-06 · Seguro de responsabilidad civil** — Explica cómo un seguro puede cubrir los daños que el asegurado cause a terceros y qué límites y exclusiones suelen existir.  
   <sub>[← 56-05](#clase-56-05) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-07 →](#clase-56-07)</sub>
 <a id="clase-56-07"></a>
-- **56-07 · Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia** — Describe cómo se reparten el trabajo la autoridad que investiga y el tribunal especializado que resuelve.  
+- **56-07 · Siniestro, liquidación y pago de indemnización** — Enseña cómo se avisa un siniestro, cómo se liquida el daño y cómo se paga la indemnización.  
   <sub>[← 56-06](#clase-56-06) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-08 →](#clase-56-08)</sub>
 <a id="clase-56-08"></a>
-- **56-08 · Delitos y sanciones por colusión** — Presenta las consecuencias penales y económicas de la colusión; las sanciones concretas se consultan en la fuente oficial.  
+- **56-08 · Corredores, liquidadores y supervisión de aseguradoras** — Presenta el papel de los corredores de seguros, de los liquidadores y de la autoridad que vigila a las aseguradoras, para saber a quién acudir en cada etapa.  
   <sub>[← 56-07](#clase-56-07) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-09 →](#clase-56-09)</sub>
 <a id="clase-56-09"></a>
-- **56-09 · Ley de Protección de los Derechos del Consumidor: ámbito y derechos** — Explica a quién protege la ley de consumidores y qué derechos básicos entrega.  
+- **56-09 · Seguros obligatorios y liquidadores de siniestros** — Explica qué seguros la ley exige, a quiénes se exige y cómo se resuelven los siniestros que los activan.  
   <sub>[← 56-08](#clase-56-08) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-10 →](#clase-56-10)</sub>
 <a id="clase-56-10"></a>
-- **56-10 · Contratos de adhesión y cláusulas abusivas** — Enseña cuándo una cláusula de un contrato redactado por el proveedor deja al consumidor en desventaja injusta.  
+- **56-10 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 56-09](#clase-56-09) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-11 →](#clase-56-11)</sub>
 <a id="clase-56-11"></a>
-- **56-11 · Publicidad engañosa y deberes de información** — Describe qué es la publicidad engañosa y qué información deben dar los proveedores sobre el producto o el precio.  
+- **56-11 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 56-10](#clase-56-10) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-12 →](#clase-56-12)</sub>
 <a id="clase-56-12"></a>
-- **56-12 · Garantía legal y derecho de retracto** — Presenta dos derechos del consumidor, la garantía por productos defectuosos y el retracto o arrepentimiento en ciertas compras.  
-  <sub>[← 56-11](#clase-56-11) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-13 →](#clase-56-13)</sub>
-<a id="clase-56-13"></a>
-- **56-13 · Servicio Nacional del Consumidor y procedimientos de defensa** — Explica cómo actúa el servicio de consumo y qué vías tiene una persona afectada para reclamar.  
-  <sub>[← 56-12](#clase-56-12) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-14 →](#clase-56-14)</sub>
-<a id="clase-56-14"></a>
-- **56-14 · Acciones colectivas y comercio electrónico** — Describe cómo se reclama en grupo y qué particularidades tiene el comercio por internet.  
-  <sub>[← 56-13](#clase-56-13) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-15 →](#clase-56-15)</sub>
-<a id="clase-56-15"></a>
-- **56-15 · Protección de datos del consumidor y tratamiento comercial** — Explica cómo se tratan los datos de las personas consumidoras y qué límites tiene su uso comercial.  
-  <sub>[← 56-14](#clase-56-14) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-16 →](#clase-56-16)</sub>
-<a id="clase-56-16"></a>
-- **56-16 · Procedimiento de consumo ante los juzgados de policía local** — Detalla cómo se desarrolla un reclamo de consumo ante el juzgado de policía local, desde la denuncia hasta la sentencia.  
-  <sub>[← 56-15](#clase-56-15) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-17 →](#clase-56-17)</sub>
-<a id="clase-56-17"></a>
-- **56-17 · Audiencia pública y vista de la causa ante el Tribunal de Defensa de la Libre Competencia** — Describe qué ocurre en la audiencia pública y en la vista de la causa ante el tribunal de competencia.  
-  <sub>[← 56-16](#clase-56-16) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-18 →](#clase-56-18)</sub>
-<a id="clase-56-18"></a>
-- **56-18 · Declaraciones y delación compensada ante la Fiscalía Nacional Económica** — Explica cómo se presta declaración ante la Fiscalía Nacional Económica y qué es la delación compensada para quien coopera.  
-  <sub>[← 56-17](#clase-56-17) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-19 →](#clase-56-19)</sub>
-<a id="clase-56-19"></a>
-- **56-19 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 56-18](#clase-56-18) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-20 →](#clase-56-20)</sub>
-<a id="clase-56-20"></a>
-- **56-20 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 56-19](#clase-56-19) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-21 →](#clase-56-21)</sub>
-<a id="clase-56-21"></a>
-- **56-21 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 56-20](#clase-56-20) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [57-01 →](modulo-57.md#clase-57-01)</sub>
+- **56-12 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 56-11](#clase-56-11) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [57-01 →](modulo-57.md#clase-57-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Mercado relevante
+### Riesgo y prima
 
-Es el espacio de productos y zonas donde compiten las empresas. Sin definirlo, no se puede decir si una empresa tiene poder. Una panadería FICTICIA de pueblo no compite con una cadena nacional del mismo modo.
+El riesgo es un evento futuro e incierto; la prima es el precio de cubrirlo. Es como un fondo común: muchas personas pagan un poco para que unas pocas, afectadas por el evento, sean compensadas.
 
-### Colusión
+### Declaración del riesgo
 
-Es el acuerdo entre competidores para subir precios, repartirse mercado o coordinar ofertas. Se considera especialmente grave porque elimina la competencia que debía existir. La delación compensada incentiva que un participante lo revele.
+Quien contrata debe informar con veracidad lo que influye en el riesgo. Ocultar un dato relevante, como una enfermedad previa, puede afectar la cobertura.
 
-### Abuso de posición dominante
+### Interés asegurable
 
-Tener una posición fuerte no es ilícito; abusar de ella, sí. Por ejemplo, cobrar precios predatorios para sacar del mercado a un rival.
+Solo puede asegurarse lo que se tiene interés legítimo en proteger. Nadie puede asegurar un bien ajeno sin relación, porque se convertiría en una apuesta.
 
-### Cláusula abusiva
+### Indemnización
 
-Es una cláusula de un contrato de adhesión que genera un desequilibrio injusto contra el consumidor. Puede quedar sin efecto aunque el consumidor haya firmado.
+En seguros de daños, la indemnización no puede enriquecer al asegurado: cubre la pérdida real hasta el límite del seguro. En seguros de personas, la lógica es distinta.
 
-### Derecho de retracto y garantía legal
+### Siniestro y liquidación
 
-El retracto permite arrepentirse de ciertas compras a distancia dentro de un plazo; la garantía legal protege frente a productos defectuosos. Ambas tienen condiciones que se verifican en la norma.
+Ocurrido el evento, se avisa, se investiga, se liquida y se paga. Los liquidadores evalúan el daño con reglas y criterios técnicos; su informe puede discutirse.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que tener mucha participación en un mercado es ilícito. | Lo ilícito es abusar de ella o coordinarse para restringir la competencia. |
-| Pensar que la publicidad exagerada siempre es legal. | La publicidad engañosa se sanciona y exige información veraz. |
-| Confundir consumidor con cualquier comprador. | La ley tiene un concepto específico de consumidor y proveedor. |
-| Asumir que un reclamo se resuelve igual en todos los casos. | Hay reclamos al proveedor, mediaciones, juicio en policía local y acciones colectivas. |
-| Creer que la FNE sanciona directamente. | Investiga y presenta el caso ante el tribunal especializado, que es quien decide. |
-| Olvidar los datos personales del consumidor. | Su tratamiento comercial tiene reglas y límites. |
+| Creer que toda póliza cubre todo. | Cada póliza define cobertura y exclusiones; se lee antes de contratar. |
+| Pensar que no declarar un detalle nunca importa. | La omisión o falsedad puede afectar la cobertura según su relevancia. |
+| Confundir seguro de daños con seguro de personas. | La indemnización y el interés asegurable funcionan de modo distinto. |
+| Asumir que el liquidador decide por sí solo el pago. | Emite un informe; hay vías para objetarlo. |
+| Creer que los seguros obligatorios son iguales a los voluntarios. | Tienen regulación y cobertura propias. |
+| Dejar pasar los plazos de aviso. | Avisar tarde puede traer consecuencias; se verifica el plazo aplicable. |
 
 ## ✅ Al terminar podrás
 
-- Podrás explicar el bien jurídico de la libre competencia y definir un mercado relevante simple.
-- Podrás distinguir colusión, abuso de posición dominante y prácticas verticales.
-- Podrás explicar el control de concentraciones y la función de la FNE y del Tribunal.
-- Podrás describir la delación compensada y sus incentivos.
-- Podrás identificar derechos del consumidor, cláusulas abusivas y publicidad engañosa.
-- Podrás elegir la vía de reclamo de un consumidor: proveedor, SERNAC, policía local o acción colectiva.
-- Podrás preparar una audiencia o declaración en estos procedimientos con un caso FICTICIO.
+- Podrás explicar los elementos del contrato de seguro y clasificar los seguros.
+- Podrás leer una póliza FICTICIA e identificar cobertura, exclusiones y deberes.
+- Podrás explicar la declaración del riesgo y el interés asegurable.
+- Podrás distinguir seguros de daños y de personas.
+- Podrás describir el seguro de responsabilidad civil y su relación con la responsabilidad del asegurado.
+- Podrás seguir el proceso de un siniestro hasta el pago.
+- Podrás reconocer el papel de corredores, liquidadores y supervisores.
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia primero libre competencia, luego consumo. En cada parte, arma un cuadro de conducta, daño, organismo y vía. Después aplica el cuadro a un caso FICTICIO que mezcle ambos mundos, como un acuerdo de precios en una cadena de farmacias y sus efectos sobre las personas compradoras.
+Estudia primero el contrato y sus elementos, luego los tipos de seguros y al final el siniestro y los intermediarios. Con una póliza FICTICIA, subraya en tres colores: cobertura, exclusión y obligación. Después reconstruye un siniestro simple desde el aviso hasta el pago.
 
-En el laboratorio adversarial te darán un caso FICTICIO con dos conductas parecidas, una colusión y una promoción engañosa, para que no las mezcles: nombra para cada una el daño, el organismo y la vía. Luego resuelve la evaluación aplicada y la integración, y comprueba en la fuente oficial montos, plazos y procedimientos; no uses un resumen de IA como fuente.
+En el laboratorio adversarial recibirás una póliza FICTICIA con una exclusión poco visible y un aviso de siniestro tardío: decide qué cambia en la cobertura y qué debes comprobar en la norma vigente. Después resuelve la evaluación aplicada y la integración reconstruyendo el recorrido completo de un siniestro, y no uses una IA para decidir si algo está cubierto: nunca es fuente.
 
 ## 🏛️ Fuentes del módulo
 
@@ -173,12 +148,10 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas de libre competencia y de protección del consumidor, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta. |
-| [Fiscalía Nacional Económica](https://www.fne.gob.cl) | Casos, guías y criterios de libre competencia. |
-| [Tribunal de Defensa de la Libre Competencia](https://www.tdlc.cl) | Sentencias y audiencias del tribunal que decide los casos de libre competencia. |
-| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Derechos del consumidor y procedimientos de reclamo. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones de juzgados de policía local y de cortes en causas de consumo, que se citan con tribunal, rol y fecha. |
-| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Transparencia y acceso a la información pública; qué organismo vela por los datos personales del consumidor se verifica en la fuente oficial al desarrollar la clase. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas sobre contrato de seguro y de las aseguradoras, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta. |
+| [Comisión para el Mercado Financiero](https://www.cmfchile.cl) | Supervisión de aseguradoras y corredores, y normas del sector. |
+| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Reclamos y derechos del consumidor de seguros. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones sobre cobertura, exclusiones e indemnización, que se citan con tribunal, rol y fecha. |
 
 ## 🔗 Dónde encaja
 
@@ -186,8 +159,8 @@ Este módulo pertenece al [bloque E](../bloques/E/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 19 · Obligaciones](modulo-19.md)
-- [Módulo 51 · Derecho tributario](modulo-51.md)
+- [Módulo 20 · Obligaciones](modulo-20.md)
+- [Módulo 21 · Contratos civiles](modulo-21.md)
 
 ## 📚 Clases
 
@@ -195,71 +168,62 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 56-01 | Libre competencia: bien jurídico y principios | contenido | planificada |
-| 56-02 | Mercado relevante y poder de mercado | contenido | planificada |
-| 56-03 | Colusión y carteles | contenido | planificada |
-| 56-04 | Abuso de posición dominante | contenido | planificada |
-| 56-05 | Prácticas verticales y restricciones | contenido | planificada |
-| 56-06 | Control de operaciones de concentración | contenido | planificada |
-| 56-07 | Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia | contenido | planificada |
-| 56-08 | Delitos y sanciones por colusión | contenido | planificada |
-| 56-09 | Ley de Protección de los Derechos del Consumidor: ámbito y derechos | contenido | planificada |
-| 56-10 | Contratos de adhesión y cláusulas abusivas | contenido | planificada |
-| 56-11 | Publicidad engañosa y deberes de información | contenido | planificada |
-| 56-12 | Garantía legal y derecho de retracto | contenido | planificada |
-| 56-13 | Servicio Nacional del Consumidor y procedimientos de defensa | contenido | planificada |
-| 56-14 | Acciones colectivas y comercio electrónico | contenido | planificada |
-| 56-15 | Protección de datos del consumidor y tratamiento comercial | contenido | planificada |
-| 56-16 | Procedimiento de consumo ante los juzgados de policía local | contenido | planificada |
-| 56-17 | Audiencia pública y vista de la causa ante el Tribunal de Defensa de la Libre Competencia | contenido | planificada |
-| 56-18 | Declaraciones y delación compensada ante la Fiscalía Nacional Económica | contenido | planificada |
-| 56-19 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 56-20 | Evaluación aplicada | cierre | planificada |
-| 56-21 | Integración y control de vigencia | cierre | planificada |
+| 56-01 | Contrato de seguro: elementos y clasificación | contenido | planificada |
+| 56-02 | Póliza, riesgo asegurable y declaración del riesgo | contenido | planificada |
+| 56-03 | Interés asegurable y prima | contenido | planificada |
+| 56-04 | Obligaciones del asegurado y del asegurador | contenido | planificada |
+| 56-05 | Seguros de daños y seguros de personas | contenido | planificada |
+| 56-06 | Seguro de responsabilidad civil | contenido | planificada |
+| 56-07 | Siniestro, liquidación y pago de indemnización | contenido | planificada |
+| 56-08 | Corredores, liquidadores y supervisión de aseguradoras | contenido | planificada |
+| 56-09 | Seguros obligatorios y liquidadores de siniestros | contenido | planificada |
+| 56-10 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 56-11 | Evaluación aplicada | cierre | planificada |
+| 56-12 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-25 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
+28 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
 
-- **[abuso de posición dominante](../../docs/glosarios/letra-a.md):** Que una empresa muy poderosa use su fuerza para perjudicar a competidores.
-- **[acción colectiva de consumo](../../docs/glosarios/letra-a.md):** Demanda que defiende los intereses de muchos consumidores afectados por una misma situación.
-- **[asimetría de información](../../docs/glosarios/letra-a.md):** Cuando una parte sabe más que la otra en un negocio.
-- **[barrera de entrada](../../docs/glosarios/letra-b.md):** Obstáculo que dificulta que nuevas empresas ingresen a un mercado.
-- **[cartel](../../docs/glosarios/letra-c.md):** Acuerdo entre empresas competidoras para no competir, como fijar precios.
-- **[cláusula abusiva](../../docs/glosarios/letra-c.md):** Cláusula injusta puesta por la empresa que daña al consumidor.
-- **[colusión](../../docs/glosarios/letra-c.md):** Acuerdo secreto entre competidores para no competir.
-- **[comercio electrónico](../../docs/glosarios/letra-c.md):** Compra y venta de bienes o servicios por internet.
-- **[contrato de adhesión](../../docs/glosarios/letra-c.md):** Contrato con cláusulas fijadas por una parte, que la otra solo acepta o rechaza.
-- **[costo total del crédito](../../docs/glosarios/letra-c.md):** Valor total que cuesta un préstamo, sumando intereses y otros cargos.
-- **[crédito de consumo](../../docs/glosarios/letra-c.md):** Préstamo que una persona pide para gastos personales, no para su negocio.
-- **[derecho a un medio ambiente libre de contaminación](../../docs/glosarios/letra-d.md):** El derecho a vivir en un entorno limpio y sano.
-- **[Fiscalía Nacional Económica](../../docs/glosarios/letra-f.md):** Organismo que investiga y acusa atentados contra la libre competencia.
-- **[garantía legal del consumidor](../../docs/glosarios/letra-g.md):** Derecho a reparación, cambio o devolución cuando un producto nuevo viene defectuoso.
-- **[integración horizontal](../../docs/glosarios/letra-i.md):** Unión de empresas que compiten en el mismo mercado.
-- **[integración vertical](../../docs/glosarios/letra-i.md):** Unión de empresas de distintos niveles de la cadena, como proveedor y distribuidor.
-- **[juzgado de policía local](../../docs/glosarios/letra-j.md):** Tribunal local que conoce infracciones menores y los reclamos de consumidores.
-- **[libre competencia](../../docs/glosarios/letra-l.md):** Que las empresas compitan sin trampas, en beneficio de los consumidores.
-- **[mercado relevante](../../docs/glosarios/letra-m.md):** Ámbito de productos y zona geográfica donde compiten las empresas.
-- **[posición dominante](../../docs/glosarios/letra-p.md):** Situación de una empresa tan fuerte que puede actuar sin depender de sus competidores.
-- **[regulación económica](../../docs/glosarios/letra-r.md):** Reglas del Estado para controlar precios, calidad o acceso en ciertos mercados.
-- **[retracto](../../docs/glosarios/letra-r.md):** Derecho de arrepentirse de una compra dentro de un plazo y devolver el producto.
-- **[Servicio Nacional del Consumidor](../../docs/glosarios/letra-s.md):** Organismo del Estado que defiende los derechos de quienes compran o usan servicios.
-- **[tarjeta de crédito](../../docs/glosarios/letra-t.md):** Tarjeta que permite comprar hoy y pagar después, con un límite de crédito.
-- **[Tribunal de Defensa de la Libre Competencia](../../docs/glosarios/letra-t.md):** Tribunal especial que decide casos de prácticas que dañan la competencia.
+- **[asegurado](../../docs/glosarios/letra-a.md):** Persona cuyo bien, vida o responsabilidad está protegida por el seguro.
+- **[asegurador](../../docs/glosarios/letra-a.md):** Empresa que se compromete a pagar si ocurre el evento cubierto por el seguro.
+- **[beneficiario de seguro](../../docs/glosarios/letra-b.md):** Persona que recibe el dinero del seguro cuando ocurre el evento.
+- **[Comisión para el Mercado Financiero](../../docs/glosarios/letra-c.md):** Organismo del Estado que supervisa bancos, bolsa y seguros.
+- **[contratante de seguro](../../docs/glosarios/letra-c.md):** Persona que firma el seguro y paga la prima.
+- **[contrato de seguro](../../docs/glosarios/letra-c.md):** Acuerdo donde, a cambio de una prima, una aseguradora asume un riesgo.
+- **[corredor de seguros](../../docs/glosarios/letra-c.md):** Intermediario que asesora y ayuda a contratar seguros.
+- **[declaración del riesgo](../../docs/glosarios/letra-d.md):** Información que el asegurado entrega al asegurador sobre lo que quiere asegurar.
+- **[deducible](../../docs/glosarios/letra-d.md):** Parte del daño que debe pagar el asegurado de su bolsillo antes de que el seguro pague.
+- **[exclusión de cobertura](../../docs/glosarios/letra-e.md):** Situaciones que el seguro no cubre, aunque ocurran.
+- **[indemnización de seguro](../../docs/glosarios/letra-i.md):** Pago que hace el asegurador por la pérdida cubierta.
+- **[infraseguro](../../docs/glosarios/letra-i.md):** Cuando se asegura un bien por menos de lo que vale y el seguro paga proporcionalmente menos.
+- **[interés asegurable](../../docs/glosarios/letra-i.md):** Relación económica con lo asegurado, de modo que si ocurre algo uno pierde algo.
+- **[liquidador de siniestros](../../docs/glosarios/letra-l.md):** Experto que evalúa el daño y propone el monto que debe pagar el seguro.
+- **[póliza](../../docs/glosarios/letra-p.md):** Documento que contiene las condiciones del seguro contratado.
+- **[prima](../../docs/glosarios/letra-p.md):** Precio que se paga por tener un seguro.
+- **[renta vitalicia](../../docs/glosarios/letra-r.md):** Pensión pagada por una aseguradora de por vida a cambio del ahorro del afiliado.
+- **[riesgo asegurable](../../docs/glosarios/letra-r.md):** Posible evento incierto y no deseado que un seguro puede cubrir.
+- **[riesgo moral](../../docs/glosarios/letra-r.md):** Cambio de conducta de quien se siente protegido de las consecuencias, por ejemplo por tener un seguro.
+- **[seguro de daños](../../docs/glosarios/letra-s.md):** Seguro que cubre pérdidas en bienes o en el patrimonio del asegurado.
+- **[seguro de responsabilidad civil](../../docs/glosarios/letra-s.md):** Seguro que paga lo que el asegurado deba a otro por un daño que le causó.
+- **[seguro de vida](../../docs/glosarios/letra-s.md):** Seguro que paga a los beneficiarios cuando fallece el asegurado.
+- **[seguro obligatorio](../../docs/glosarios/letra-s.md):** Seguro que la ley exige tener, como el de vehículos.
+- **[selección adversa](../../docs/glosarios/letra-s.md):** Que quienes más riesgo tienen sean quienes más buscan contratar, porque la otra parte no lo sabe.
+- **[siniestro](../../docs/glosarios/letra-s.md):** Hecho que activa la cobertura del seguro, como un incendio o accidente.
+- **[sobreseguro](../../docs/glosarios/letra-s.md):** Asegurar algo por más de su valor real, lo que no da derecho a cobrar de más.
+- **[subrogación del asegurador](../../docs/glosarios/letra-s.md):** El asegurador que pagó puede cobrar al responsable del daño lo que pagó.
+- **[suma asegurada](../../docs/glosarios/letra-s.md):** Máximo que el seguro pagará por el siniestro.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 56-19. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 56-20, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 56-10. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 56-11, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Corporativo y M&A](../../rutas/corporativo.md)
 - [Financiero y fintech](../../rutas/financiero.md)
-- [Políticas públicas y análisis económico](../../rutas/politicas-publicas.md)
-- [Juez de policía local](../../rutas/juez-policia-local.md)
-- [Abogado interno de empresa](../../rutas/abogado-in-house.md)
+- [Emergencias y protección civil](../../rutas/emergencias-proteccion-civil.md)
 - [Abogado de superintendencias y reguladores](../../rutas/regulador-sectorial.md)
 
 ## ✅ Antes de dar por estudiada una clase

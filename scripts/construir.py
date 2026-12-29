@@ -119,7 +119,7 @@ def escribir(ruta: Path, texto: str):
 
 
 GRUPOS = [
-    ("🧱 Base y academia", ["fundamentos", "academico", "comunicacion-persuasion"]),
+    ("🧱 Base y academia", ["fundamentos", "academico", "derecho-romano", "comunicacion-persuasion"]),
     ("⚔️ Proceso y justicia penal", ["litigacion", "fiscalia", "defensa-penal", "abogado-de-victimas", "judicatura", "policia-investigativa", "perito", "criminalistica"]),
     ("📘 Privado, familia y fe pública", ["civil", "familia", "notarial", "arbitro-mediador"]),
     ("💼 Empresa, trabajo y finanzas", ["laboral", "corporativo", "compliance", "tributario", "financiero", "propiedad-intelectual", "abogado-in-house", "inspector-del-trabajo", "previsional", "tercer-sector", "liquidador-concursal"]),
@@ -151,8 +151,8 @@ def rutas_indice(mods):
     out = ["# 🧭 Rutas sugeridas por rol", "",
            "El programa es amplio y **no todas las clases son para todos a la vez**. Estas rutas ordenan el recorrido según el rol al que apuntas: "
            "qué módulos hacer, en qué orden, qué clases mirar primero, con qué laboratorios practicar y qué evidencia entregar. "
-           "Todas parten de una **base común**: módulos [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md), "
-           "[08](../curriculum/modulos/modulo-08.md) y [77](../curriculum/modulos/modulo-77.md).", "",
+           "Todas parten de una **base común**: módulos [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md), "
+           "[09](../curriculum/modulos/modulo-09.md) y [78](../curriculum/modulos/modulo-78.md).", "",
            "> Leyenda: 📚 módulo · 🔑 clases clave · 🧪 laboratorio · 🎯 evidencia de aprendizaje · 🏛️ acceso y habilitación.", ">",
            "> ⚖️ Una ruta es una guía de lectura, **no un título ni una habilitación**. Los requisitos para ejercer un rol los fija la ley y se verifican en la fuente oficial.", "",
            "## 🗂️ Elige tu rol", "", lista_rutas(""), "",

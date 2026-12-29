@@ -1,0 +1,5 @@
+{"figuras":[
+{"tipo":"flujo","titulo":"De la controversia a la prueba","alt":"Cuatro pasos para preparar la prueba de una audiencia","pasos":[{"t":"Hecho discutido","d":"Solo lo que sigue controvertido"},{"t":"Carga","d":"Quién pierde si no se prueba"},{"t":"Medio","d":"Documento, testigo o perito"},{"t":"Respuesta contraria","d":"Qué opondrá la otra parte"}]},
+{"tipo":"linea","titulo":"De la audiencia al cumplimiento","alt":"Línea con cinco momentos desde la preparación hasta la ejecución","hitos":[{"t":"Semanas antes","d":"Asistencia judicial para testigos renuentes"},{"t":"Audiencia","d":"Ministro de fe, prueba e incidentes"},{"t":"Alegatos","d":"Puntos decisivos"},{"t":"Laudo","d":"Requisitos y notificación"},{"t":"Después","d":"Corrección, recursos o ejecución"}]},
+{"tipo":"jerarquia","titulo":"Orden de un alegato final","alt":"Niveles desde la petición hasta lo que el laudo debe declarar","niveles":[{"t":"Lo que se pide","d":"Cifra y forma"},{"t":"Puntos decisivos","d":"Dos o tres"},{"t":"Regla y prueba","d":"Con ubicación exacta"},{"t":"Mejor objeción contraria","d":"Y su respuesta"},{"t":"Decisión propuesta","d":"Lo que el laudo puede escribir"}]}
+]}

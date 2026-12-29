@@ -3,9 +3,9 @@
 
 # 📝 Cambios
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](LICENSE-CONTENT.md)
 
 [🏠 Inicio](README.md) · [📋 Clases](curriculum/INDEX.md) · [🧭 Rutas por rol](rutas/README.md) · [📖 Docs](docs/README.md) · [🏛️ Fuentes](docs/FUENTES-OFICIALES.md) · [❓ FAQ](docs/PREGUNTAS_FRECUENTES.md)
 
@@ -18,12 +18,21 @@
 
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y el versionado es [SemVer](https://semver.org/lang/es/).
 
+## [Sin publicar] — 2026-12-29
+
+### Agregado
+- **Módulo 03 · Derecho romano** (bloque A): 30 clases de contenido y 3 de cierre, en estado `planificada`, con guía de módulo, guía en el bloque, ruta «Derecho romano y tradición civil», 33 términos latinos al glosario y [matriz de cobertura](docs/COBERTURA_DERECHO_ROMANO.md).
+- Script reproducible de renumeración (`scripts/migrar_numeracion.py`), con simulación, y [manifiesto de equivalencias](data/migraciones/2026-12-29-insercion-modulo-03.json) de las 2.026 clases anteriores.
+
+### Cambiado
+- **Numeración:** los antiguos módulos 03 a 95 son ahora 04 a 96; el número de clase dentro del módulo no cambia. Las entradas anteriores de este registro usan la numeración antigua y sus enlaces apuntan al mismo contenido en su ubicación nueva. Ver el [informe de migración](docs/MIGRACION_MODULO_03.md).
+
 ## [0.2.0] — 2026-12-18
 
 ### Agregado
-- **Clases redactadas del bloque A**: [módulo 01](curriculum/modulos/modulo-01.md) (24), [módulo 02](curriculum/modulos/modulo-02.md) (13), [módulo 03](curriculum/modulos/modulo-03.md) (15), [módulo 04](curriculum/modulos/modulo-04.md) (16), [módulo 05](curriculum/modulos/modulo-05.md) (12), [módulo 06](curriculum/modulos/modulo-06.md) (14), [módulo 07](curriculum/modulos/modulo-07.md) (15), [módulo 08](curriculum/modulos/modulo-08.md) (13), de al menos 5.000 palabras con figuras SVG y navegación. Son borradores hechos con apoyo de IA, sin revisión experta; la jurisprudencia queda como `PENDIENTE DE VERIFICAR`.
-- **Clases redactadas del bloque B**: [módulo 09](curriculum/modulos/modulo-09.md) (17), [módulo 10](curriculum/modulos/modulo-10.md) (26), [módulo 11](curriculum/modulos/modulo-11.md) (14), [módulo 12](curriculum/modulos/modulo-12.md) (24), [módulo 13](curriculum/modulos/modulo-13.md) (24), [módulo 14](curriculum/modulos/modulo-14.md) (19), [módulo 15](curriculum/modulos/modulo-15.md) (22), [módulo 16](curriculum/modulos/modulo-16.md) (14), de al menos 5.000 palabras con figuras SVG y navegación. Son borradores hechos con apoyo de IA, sin revisión experta; la jurisprudencia queda como `PENDIENTE DE VERIFICAR`.
-- **Clases redactadas del bloque C**: [módulo 17](curriculum/modulos/modulo-17.md) (19), [módulo 18](curriculum/modulos/modulo-18.md) (18), [módulo 19](curriculum/modulos/modulo-19.md) (27), [módulo 20](curriculum/modulos/modulo-20.md) (30), [módulo 21](curriculum/modulos/modulo-21.md) (15), [módulo 22](curriculum/modulos/modulo-22.md) (20), [módulo 23](curriculum/modulos/modulo-23.md) (31), [módulo 24](curriculum/modulos/modulo-24.md) (19), [módulo 25](curriculum/modulos/modulo-25.md) (19), [módulo 26](curriculum/modulos/modulo-26.md) (32), [módulo 27](curriculum/modulos/modulo-27.md) (30), [módulo 28](curriculum/modulos/modulo-28.md) (36), [módulo 29](curriculum/modulos/modulo-29.md) (18), de al menos 5.000 palabras con figuras SVG y navegación. Son borradores hechos con apoyo de IA, sin revisión experta; la jurisprudencia queda como `PENDIENTE DE VERIFICAR`.
+- **Clases redactadas del bloque A**: [módulo 01](curriculum/modulos/modulo-01.md) (24), [módulo 02](curriculum/modulos/modulo-02.md) (13), [módulo 03](curriculum/modulos/modulo-04.md) (15), [módulo 04](curriculum/modulos/modulo-05.md) (16), [módulo 05](curriculum/modulos/modulo-06.md) (12), [módulo 06](curriculum/modulos/modulo-07.md) (14), [módulo 07](curriculum/modulos/modulo-08.md) (15), [módulo 08](curriculum/modulos/modulo-09.md) (13), de al menos 5.000 palabras con figuras SVG y navegación. Son borradores hechos con apoyo de IA, sin revisión experta; la jurisprudencia queda como `PENDIENTE DE VERIFICAR`.
+- **Clases redactadas del bloque B**: [módulo 09](curriculum/modulos/modulo-10.md) (17), [módulo 10](curriculum/modulos/modulo-11.md) (26), [módulo 11](curriculum/modulos/modulo-12.md) (14), [módulo 12](curriculum/modulos/modulo-13.md) (24), [módulo 13](curriculum/modulos/modulo-14.md) (24), [módulo 14](curriculum/modulos/modulo-15.md) (19), [módulo 15](curriculum/modulos/modulo-16.md) (22), [módulo 16](curriculum/modulos/modulo-17.md) (14), de al menos 5.000 palabras con figuras SVG y navegación. Son borradores hechos con apoyo de IA, sin revisión experta; la jurisprudencia queda como `PENDIENTE DE VERIFICAR`.
+- **Clases redactadas del bloque C**: [módulo 17](curriculum/modulos/modulo-18.md) (19), [módulo 18](curriculum/modulos/modulo-19.md) (18), [módulo 19](curriculum/modulos/modulo-20.md) (27), [módulo 20](curriculum/modulos/modulo-21.md) (30), [módulo 21](curriculum/modulos/modulo-22.md) (15), [módulo 22](curriculum/modulos/modulo-23.md) (20), [módulo 23](curriculum/modulos/modulo-24.md) (31), [módulo 24](curriculum/modulos/modulo-25.md) (19), [módulo 25](curriculum/modulos/modulo-26.md) (19), [módulo 26](curriculum/modulos/modulo-27.md) (32), [módulo 27](curriculum/modulos/modulo-28.md) (30), [módulo 28](curriculum/modulos/modulo-29.md) (36), [módulo 29](curriculum/modulos/modulo-30.md) (18), de al menos 5.000 palabras con figuras SVG y navegación. Son borradores hechos con apoyo de IA, sin revisión experta; la jurisprudencia queda como `PENDIENTE DE VERIFICAR`.
 - **Glosarios al día con los bloques A y B:** 843 términos tomados de las 282 clases; suman 4.129 términos y 590 expresiones. Definiciones redactadas con apoyo de IA, sin contraste con fuente oficial ni revisión experta.
 - **Glosarios al día con el bloque C:** 743 términos tomados de sus 314 clases; suman 4.872 términos y 590 expresiones. Definiciones redactadas con apoyo de IA, sin contraste con fuente oficial ni revisión experta.
 

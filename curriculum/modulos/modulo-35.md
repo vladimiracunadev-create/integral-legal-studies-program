@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 35 · Ministerio Público, defensa, querellante y víctima
+# Módulo 35 · Litigación penal y juicio oral
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,149 +16,155 @@
 
 ![Módulo 35](../../assets/modulos/modulo-35.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 18 clases (15 de contenido y 3 de cierre) · Clases 35-01–35-18 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 20 clases (17 de contenido y 3 de cierre) · Clases 35-01–35-20 · Jurisdicción principal: Chile
 
 [← Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 36 →](modulo-36.md)
 
 ## 🎯 Objetivo
 
-Comprender el rol, las facultades y los deberes de los intervinientes del proceso penal.
+Desarrollar las destrezas de litigación para preparar y ejecutar un juicio oral penal.
 
 ## 📖 De qué trata
 
-Explica los roles y derechos de quienes intervienen en el proceso: Ministerio Público, defensa, querellante y víctima, junto con las medidas de protección y los deberes éticos. Sirve para comprender las responsabilidades y límites de cada interviniente.
+Enseña la litigación penal: teoría del caso, alegatos, exámenes y contraexámenes, objeciones, prueba pericial, valoración y recursos. Termina con la ética de la litigación. Sirve para desarrollar habilidades prácticas de intervención en audiencias y juicio.
 
-Un proceso penal funciona porque varias personas e instituciones hacen su parte. Este módulo las estudia una por una. Comienza con el Ministerio Público: cómo está organizado, qué significa su autonomía, qué es el principio de objetividad y por qué la fiscalía debe investigar también lo que favorece a la persona imputada. Sigue con la política de persecución penal, que explica cómo se priorizan casos cuando los recursos son limitados.
+Aquí el proceso penal deja de ser un mapa y se convierte en oficio. El módulo enseña a litigar: a preparar un caso con una teoría clara, a presentarla en el alegato de apertura, a producir prueba con examen directo, a someter la del adversario con contraexamen y a controlar todo con objeciones. Cada técnica se explica con un ejemplo FICTICIO corto, para ver qué pregunta sirve y cuál perjudica.
 
-Luego pasa a la defensa. Explica la Defensoría Penal Pública, la defensa técnica, el derecho a ser asistido por un abogado desde el primer momento y los deberes de quien defiende en forma privada, entre ellos la lealtad con su cliente y la honestidad con el tribunal.
+La segunda parte trata de la prueba como material de convicción: documentos y objetos, peritos, testigos de oídas y valoración con sana crítica. Se explica por qué el tribunal debe superar el estándar de la duda razonable para condenar y cómo se argumenta en el alegato de clausura que la prueba alcanzó, o no, ese estándar.
 
-La tercera parte se dedica a la víctima y al querellante: sus derechos, las unidades que las atienden, las medidas de protección para víctimas y testigos y la reparación, incluida la acción civil. Se incluye la entrevista investigativa videograbada y la declaración de niños, niñas y adolescentes, que exige cuidados particulares.
+La tercera parte sigue lo que ocurre después: veredicto, sentencia, determinación de pena, recurso de nulidad, apelación y recursos extraordinarios. Se estudia cómo se fundamenta una sentencia que condena y una que absuelve, y qué errores son reclamables. Tres clases recorren los recursos con enfoque distinto: una visión general de la nulidad frente a la apelación, las causales y los requisitos del recurso de nulidad, y su tramitación junto con los recursos extraordinarios.
 
-El módulo termina con responsabilidad: control disciplinario, filtraciones, trato con la prensa y obligación de denunciar de los funcionarios públicos. Todo se explica con casos FICTICIOS, para que cada rol se entienda desde sus deberes y no solo desde sus poderes.
+El módulo cierra con la ética de la litigación: lo que un abogado no puede hacer aunque ayude a ganar. Quien lo estudia sale con una mirada práctica de la audiencia y con una disciplina de trabajo: investigar, ordenar, anticipar y respetar límites.
 
 ![Recorrido de las clases del módulo 35](../../assets/modulos/modulo-35-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo viene después de Proceso penal: etapas y garantías porque aquel presenta a los sujetos de forma breve y este los desarrolla. Si no se conocen las etapas, los roles parecen una lista de cargos; con las etapas claras, se ve que cada interviniente actúa en momentos precisos.
+Este módulo depende de Proceso penal: etapas y garantías. Sin saber en qué audiencia se está y qué se puede pedir en ella, las técnicas de litigación se quedan en frases sueltas. Por eso ocupa el segundo lugar de la secuencia procesal, justo cuando ya se conoce el mapa y falta aprender a moverse dentro de él.
 
-Se complementa con Litigación penal y juicio oral: allí se aprende a intervenir en audiencias y aquí a entender desde qué función se interviene y con qué límites. Se vincula con Policías e investigación criminal, donde se analiza la relación entre fiscal y policía, y con Psicología jurídica, victimología y criminología, que ofrece otra mirada sobre la experiencia de la víctima.
+Dialoga con Ministerio Público, defensa, querellante y víctima, donde se ve cómo cada interviniente usa estas destrezas desde su rol. También se conecta con Criminalística y con Medicina legal, porque el examen de peritos solo se entiende si se conoce cómo nace la evidencia, y con Ciberdelitos, por la prueba digital.
 
-Su aporte propio es la ética de cada rol: quien termina el módulo sabe qué le está prohibido a un fiscal, a un defensor y a un querellante aunque la estrategia lo tiente, y qué deberes de reserva y de denuncia pesan sobre ellos.
+Es el módulo del bloque donde la teoría se convierte en ejercicio oral: ensayar preguntas, objeciones y alegatos sobre casos FICTICIOS antes de tener que hacerlo ante un tribunal, que es una etapa posterior de formación práctica.
 
 ## 🧰 Antes de empezar
 
-Se recomienda tener clara la estructura del proceso penal y la diferencia entre investigación, etapa intermedia y juicio. No se necesitan conocimientos de psicología para las clases sobre niños, niñas y adolescentes: se enseña el marco jurídico y los cuidados, no técnicas clínicas.
+No hace falta experiencia en tribunales ni una voz de orador. Sí conviene tener a mano el mapa de audiencias del módulo anterior y haber entendido qué es la prueba ilícita y cuándo se discute. Tampoco se necesita saber de psicología del testimonio, que se verá en otro módulo del bloque.
 
-Un buen hábito es estudiar cada rol con tres preguntas: qué puede hacer, qué debe hacer y qué no puede hacer. Anótalas para cada interviniente en un cuadro. Y al leer sobre prensa y filtraciones, recuerda que los límites éticos se verifican en las normas y códigos vigentes de cada institución.
+Los hábitos que más ayudan son tres. Escribir cada pregunta de práctica en forma breve y abierta o cerrada según el objetivo. Grabarte, aunque sea en audio, leyendo un alegato FICTICIO, para escuchar el ritmo. Y leer sentencias solo desde sitios oficiales, anotando siempre tribunal, rol y fecha; no se cita un fallo sin esos tres datos.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-35-01"></a>
-- **35-01 · Organización y autonomía del Ministerio Público** — Explica cómo está organizado el Ministerio Público y por qué es un organismo autónomo, distinto del Poder Judicial y del Gobierno. Sirve para entender de quién depende cada decisión de investigar.  
-  <sub>[← 34-20](modulo-34.md#clase-34-20) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-02 →](#clase-35-02)</sub>
+- **35-01 · Teoría del caso y estrategia de litigación** — Enseña a construir una versión de los hechos que sea coherente con la prueba y con el Derecho, y a ordenar el trabajo para presentarla. Se practica con un caso FICTICIO para que la estrategia nazca de la teoría.  
+  <sub>[← 34-35](modulo-34.md#clase-34-35) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-02 →](#clase-35-02)</sub>
 <a id="clase-35-02"></a>
-- **35-02 · Rol del fiscal y principio de objetividad** — Presenta el deber del fiscal de investigar tanto lo que perjudica como lo que favorece al imputado. Sirve para comprender por qué el fiscal no es solo un acusador.  
+- **35-02 · Alegato de apertura: teoría del caso en juicio penal** — Explica cómo se prepara y se presenta la primera intervención ante el tribunal, que anuncia lo que se probará sin argumentar en exceso. Sirve para que el tribunal entienda la teoría del caso desde el inicio.  
   <sub>[← 35-01](#clase-35-01) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-03 →](#clase-35-03)</sub>
 <a id="clase-35-03"></a>
-- **35-03 · Persecución penal y política de persecución** — Estudia cómo el Ministerio Público define qué casos priorizar y con qué criterios. Sirve para entender por qué algunas investigaciones avanzan primero y qué control tienen esas decisiones.  
+- **35-03 · Examen directo de testigos** — Enseña a interrogar a los testigos propios con preguntas abiertas que dejen hablar al testigo, sin inducir sus respuestas. Sirve para acreditar los hechos de la teoría del caso de manera creíble.  
   <sub>[← 35-02](#clase-35-02) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-04 →](#clase-35-04)</sub>
 <a id="clase-35-04"></a>
-- **35-04 · Defensoría Penal Pública y defensa técnica** — Explica cómo funciona la defensa penal pública y qué significa que el Estado asegure un abogado a quien no puede pagarlo. Sirve para comprender cómo se hace efectivo el derecho de defensa.  
+- **35-04 · Contraexamen y técnicas de refutación** — Presenta cómo se interroga al testigo de la otra parte, con preguntas cerradas, para poner a prueba su versión. Sirve para detectar contradicciones y límites de su conocimiento.  
   <sub>[← 35-03](#clase-35-03) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-05 →](#clase-35-05)</sub>
 <a id="clase-35-05"></a>
-- **35-05 · Derecho a la defensa y asistencia letrada** — Presenta el derecho de toda persona imputada a ser defendida por un abogado desde el inicio del proceso. Sirve para identificar cuándo una actuación sin defensor puede ser cuestionada.  
+- **35-05 · Objeciones y control de la prueba** — Explica cuándo y cómo se objeta una pregunta o una prueba, y por qué el tribunal debe resolver. Sirve para impedir que ingrese información que las reglas no permiten.  
   <sub>[← 35-04](#clase-35-04) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-06 →](#clase-35-06)</sub>
 <a id="clase-35-06"></a>
-- **35-06 · Defensa privada y deberes del abogado defensor** — Estudia los deberes del abogado particular que defiende en materia penal, como la lealtad y la reserva. Sirve para entender qué se le puede pedir y qué no a quien defiende.  
+- **35-06 · Incorporación de prueba documental y material** — Estudia cómo se presentan al juicio documentos y objetos para que el tribunal pueda valorarlos y de dónde deben provenir. Sirve para evitar que una prueba valiosa se pierda por una incorporación defectuosa.  
   <sub>[← 35-05](#clase-35-05) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-07 →](#clase-35-07)</sub>
 <a id="clase-35-07"></a>
-- **35-07 · Querellante y su intervención en el proceso** — Explica cuándo la víctima u otra persona puede constituirse en parte activa del proceso y qué puede hacer como querellante. Sirve para ver cómo se interviene más allá de ser solo denunciante.  
+- **35-07 · Declaración de peritos y su examen** — Enseña cómo se acredita la experiencia de un perito y cómo se pregunta por su método y conclusiones. Sirve para entender un informe técnico y saber qué cuestionar.  
   <sub>[← 35-06](#clase-35-06) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-08 →](#clase-35-08)</sub>
 <a id="clase-35-08"></a>
-- **35-08 · Derechos de la víctima en el proceso penal** — Presenta los derechos de la víctima, como ser informada, protegida y oída. Sirve para entender qué le corresponde a la víctima aunque no sea querellante.  
+- **35-08 · Prueba de referencia y testigo de oídas** — Explica por qué lo que alguien oyó contar a otra persona tiene límites como prueba. Sirve para evaluar cuánto peso puede tener un testimonio de segunda mano.  
   <sub>[← 35-07](#clase-35-07) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-09 →](#clase-35-09)</sub>
 <a id="clase-35-09"></a>
-- **35-09 · Unidades de atención a víctimas y testigos** — Describe qué servicios ofrece el sistema para acompañar a víctimas y testigos y cómo se solicita su ayuda. Sirve para saber a quién acudir para recibir apoyo y orientación.  
+- **35-09 · Valoración de la prueba y sana crítica** — Estudia cómo el tribunal razona sobre la prueba sin reglas tasadas, usando lógica, ciencia y experiencia, y por qué debe explicar su razonamiento. Sirve para analizar si una sentencia está bien fundamentada.  
   <sub>[← 35-08](#clase-35-08) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-10 →](#clase-35-10)</sub>
 <a id="clase-35-10"></a>
-- **35-10 · Medidas de protección de víctimas y testigos** — Estudia qué medidas puede ordenar el sistema para resguardar a quienes participan en un caso, y cuándo proceden. Sirve para comprender cómo se protege a las personas que temen represalias.  
+- **35-10 · Estándar de convicción más allá de toda duda razonable** — Explica qué exige el estándar con que se puede condenar y por qué la duda razonable favorece a la persona acusada. Sirve para distinguir una duda razonable de una simple especulación.  
   <sub>[← 35-09](#clase-35-09) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-11 →](#clase-35-11)</sub>
 <a id="clase-35-11"></a>
-- **35-11 · Reparación a la víctima y acción civil** — Explica cómo la víctima puede pedir que se repare el daño que sufrió, dentro del proceso penal o en uno civil aparte. Sirve para ver la diferencia entre sancionar al autor y compensar a la víctima.  
+- **35-11 · Alegato de clausura: valoración de la prueba en juicio penal** — Enseña cómo se cierra el juicio, uniendo la prueba rendida con la teoría del caso, sin agregar hechos nuevos. Sirve para presentar al tribunal el análisis final de lo ocurrido en la audiencia.  
   <sub>[← 35-10](#clase-35-10) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-12 →](#clase-35-12)</sub>
 <a id="clase-35-12"></a>
-- **35-12 · Control disciplinario y responsabilidad de los intervinientes** — Presenta cómo se revisa la conducta de fiscales y abogados cuando incumplen sus deberes, y qué consecuencias pueden tener. Sirve para entender los controles sobre quienes intervienen en el proceso.  
+- **35-12 · Veredicto, sentencia y determinación de pena** — Presenta cómo el tribunal comunica su decisión, de qué partes se compone la sentencia y cómo se fija la pena si hay condena. Sirve para seguir la secuencia de decisiones al final del juicio.  
   <sub>[← 35-11](#clase-35-11) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-13 →](#clase-35-13)</sub>
 <a id="clase-35-13"></a>
-- **35-13 · Entrevista investigativa videograbada y declaración de niños, niñas y adolescentes víctimas** — Estudia cómo se toma declaración a niños, niñas y adolescentes con una sola entrevista grabada y personal capacitado. Sirve para entender cómo se equilibra la prueba con evitar que la víctima reviva lo ocurrido.  
+- **35-13 · Recursos: nulidad penal y apelación** — Compara las dos vías de revisión de decisiones penales, la nulidad y la apelación, y para qué decisiones sirve cada una. Sirve para saber a qué tribunal acudir cuando se reclama una resolución.  
   <sub>[← 35-12](#clase-35-12) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-14 →](#clase-35-14)</sub>
 <a id="clase-35-14"></a>
-- **35-14 · Filtraciones y deberes éticos de fiscales y defensores frente a la prensa** — Explica los límites que tienen fiscales y defensores al hablar de un caso con la prensa, para no afectar la investigación ni los derechos de las partes. Sirve para ver por qué la reserva y la presunción de inocencia obligan a la prudencia.  
+- **35-14 · Recurso de nulidad penal: causales y requisitos de procedencia** — Explica por qué el recurso de nulidad solo procede por ciertas causales y qué debe cumplir el escrito. Sirve para distinguir un vicio grave de un simple desacuerdo con la sentencia.  
   <sub>[← 35-13](#clase-35-13) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-15 →](#clase-35-15)</sub>
 <a id="clase-35-15"></a>
-- **35-15 · Obligación de denunciar de los funcionarios públicos: alcance, sanción y excepciones** — Estudia a quiénes obliga la norma de denunciar un delito que conocen por su cargo, qué sanción trae no hacerlo y qué excepciones existen. Sirve para saber cuándo un funcionario debe avisar a la justicia.  
+- **35-15 · Tramitación del recurso de nulidad y recursos extraordinarios en lo penal** — Describe cómo avanza el recurso de nulidad ante el tribunal superior y qué otros recursos excepcionales existen. Sirve para conocer los pasos y plazos, que se verifican en la fuente oficial.  
   <sub>[← 35-14](#clase-35-14) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-16 →](#clase-35-16)</sub>
 <a id="clase-35-16"></a>
-- **35-16 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **35-16 · Ética de la litigación penal** — Revisa los deberes del abogado en el juicio penal, como no engañar al tribunal ni presentar pruebas falsas, y dónde termina la estrategia legítima. Sirve para actuar con lealtad hacia la persona representada y hacia el sistema.  
   <sub>[← 35-15](#clase-35-15) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-17 →](#clase-35-17)</sub>
 <a id="clase-35-17"></a>
-- **35-17 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **35-17 · Sentencia penal: fundamentación, condena y absolución** — Estudia cómo el tribunal expone los hechos que da por probados y las razones de su decisión, tanto al condenar como al absolver. Sirve para leer una sentencia con ojo crítico.  
   <sub>[← 35-16](#clase-35-16) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-18 →](#clase-35-18)</sub>
 <a id="clase-35-18"></a>
-- **35-18 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 35-17](#clase-35-17) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [36-01 →](modulo-36.md#clase-36-01)</sub>
+- **35-18 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 35-17](#clase-35-17) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-19 →](#clase-35-19)</sub>
+<a id="clase-35-19"></a>
+- **35-19 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 35-18](#clase-35-18) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [35-20 →](#clase-35-20)</sub>
+<a id="clase-35-20"></a>
+- **35-20 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 35-19](#clase-35-19) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [36-01 →](modulo-36.md#clase-36-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Autonomía y objetividad del fiscal
+### Teoría del caso
 
-La fiscalía no es una parte que solo busca condenar. Es una institución autónoma que dirige la investigación y debe considerar también las circunstancias que favorecen al imputado. Piensa en una fiscal FICTICIA que encuentra una grabación que apoya la coartada del imputado: su deber es incorporarla, no esconderla.
+Es la historia corta, coherente y apoyada en prueba que cada parte propone al tribunal. Como un mapa que se dibuja antes de empezar el viaje: si no sabes adónde vas, tus preguntas serán un paseo. En un caso FICTICIO de hurto, la teoría de la defensa podría ser que la persona imputada estaba en otro lugar; todo examen se mide contra esa idea.
 
-### Defensa técnica
+### Examen directo y contraexamen
 
-Toda persona imputada tiene derecho a un abogado desde el inicio del procedimiento. No es una formalidad: sin defensor, una declaración o una diligencia puede perder valor. La defensa pública y la privada comparten los mismos deberes de diligencia y lealtad.
+En el directo, el abogado ayuda a su testigo a contar su relato, con preguntas abiertas y sin sugerir respuestas. En el contraexamen, en cambio, se controla al testigo con preguntas cerradas para exhibir contradicciones o límites de su conocimiento. Son dos herramientas con objetivos opuestos.
 
-### Víctima y querellante
+### Objeción
 
-La víctima tiene derechos aunque no se querelle: ser informada, ser protegida y ser oída en ciertas decisiones. El querellante, además, es parte del proceso y puede aportar prueba. Son figuras distintas: una persona puede ser víctima sin ser querellante.
+Es el reclamo oportuno ante una pregunta o actuación que infringe una regla probatoria. No sirve para interrumpir por capricho: debe indicarse el motivo y hacerse a tiempo. Por ejemplo, una pregunta que sugiere la respuesta a un testigo propio puede objetarse.
 
-### Protección de víctimas y testigos
+### Sana crítica y duda razonable
 
-Existen medidas para evitar represalias y reducir el daño del proceso. Un testigo FICTICIO que teme a la persona imputada puede pedir resguardo; la medida concreta se verifica en la norma vigente y la decide la autoridad competente.
+El tribunal valora la prueba con sana crítica: lógica, máximas de la experiencia y conocimientos científicamente afianzados. Y para condenar debe llegar a una convicción más allá de toda duda razonable. Si queda una duda fundada, corresponde absolver.
 
-### Deberes éticos frente a la prensa
+### Recurso de nulidad
 
-Fiscales y defensores no deben filtrar antecedentes de la investigación ni usar los medios para presionar. La presunción de inocencia y la protección de víctimas sirven de freno. Se trata de equilibrio entre información pública y reserva de la investigación.
+Es un recurso excepcional para anular un juicio o una sentencia por vicios de procedimiento o errores de derecho señalados como causales. No es una segunda instancia donde se vuelve a valorar toda la prueba; por eso la técnica de redacción del recurso importa.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Pensar que el fiscal solo representa a la víctima. | El fiscal actúa en nombre del interés público y de la persecución penal, con deber de objetividad; la víctima tiene sus propios derechos. |
-| Creer que la defensa pública es de menor calidad que la privada por definición. | Ambas tienen los mismos deberes técnicos y éticos; la diferencia está en quién la presta, no en su exigencia. |
-| Confundir víctima con querellante. | La víctima tiene derechos por serlo; el querellante es quien decidió ejercer la acción como parte. |
-| Suponer que toda declaración de un niño, niña o adolescente se toma como la de un adulto. | Se aplican reglas especiales para evitar la victimización secundaria; se estudian en la clase correspondiente. |
-| Citar un deber ético de fiscales o defensores como si fuera el mismo para todos los roles | Cada interviniente tiene deberes distintos (objetividad, lealtad, reserva); se ubican en las normas y códigos vigentes de cada institución al desarrollar la clase. |
-| Olvidar que los funcionarios públicos pueden tener obligación de denunciar. | Existen deberes de denuncia con alcance y excepciones; se verifican en la norma vigente al desarrollar la clase. |
+| Preguntar al testigo propio con preguntas sugestivas. | Se pregunta abierto para que el testigo cuente su relato; las preguntas cerradas están reservadas, en general, para el contraexamen. |
+| Preparar el caso solo con la prueba favorable. | Una buena teoría del caso anticipa la prueba del adversario y las preguntas difíciles; ignorarlas debilita el alegato. |
+| Usar el alegato de clausura para volver a contar la historia entera. | Se vincula la prueba rendida con los elementos del caso y se argumenta sobre valoración y duda; no se repite el relato. |
+| Pensar que el recurso de nulidad permite revisar toda la prueba otra vez. | Solo procede por causales específicas; los fundamentos deben ajustarse a ellas. |
+| Citar sentencias sin tribunal, rol y fecha, o sacadas de resúmenes de IA. | Toda sentencia se cita con esos datos, tomada de una fuente oficial; la IA nunca es fuente. |
+| Creer que la ética de la litigación es un tema opcional. | Es una condición de ejercicio: define qué puede decirse al tribunal, cómo se trata a un testigo y qué se hace con una prueba falsa. |
 
 ## ✅ Al terminar podrás
 
-- Podrás explicar cómo se organiza el Ministerio Público y qué implica su autonomía y su deber de objetividad.
-- Podrás distinguir la defensa pública de la privada y enumerar los deberes del abogado defensor.
-- Podrás describir los derechos de la víctima y las diferencias con el querellante.
-- Podrás identificar medidas de protección y de reparación disponibles en un caso FICTICIO.
-- Podrás explicar por qué la entrevista a niños, niñas y adolescentes exige un procedimiento especial.
-- Podrás reconocer los límites éticos al hablar con la prensa y los mecanismos de control disciplinario.
-- Podrás ubicar el deber de denuncia de funcionarios públicos y sus excepciones.
+- Podrás armar una teoría del caso breve y sostenerla con hechos, prueba y derecho para un caso FICTICIO.
+- Podrás redactar un alegato de apertura y uno de clausura con estructura clara.
+- Podrás formular un examen directo y un contraexamen con preguntas adecuadas a cada objetivo.
+- Podrás reconocer cuándo corresponde objetar y cómo fundamentarlo.
+- Podrás explicar cómo se incorpora y se valora la prueba documental, pericial y de referencia.
+- Podrás distinguir el recurso de nulidad de la apelación y esbozar sus causales y requisitos.
+- Podrás identificar los límites éticos de la litigación frente a un testigo, un perito o un juez.
 
 ## 📚 Cómo estudiar el módulo
 
-Sigue el orden: fiscalía, defensa, víctima y querellante, y por último responsabilidad. Para cada rol arma una ficha con tres columnas: facultades, deberes y límites. Contrasta las fichas al terminar el módulo para ver dónde se cruzan los roles, por ejemplo entre fiscal y víctima, o entre defensor y cliente.
+Estudia en el orden del módulo y practica en voz alta. Después de cada clase de técnica, escribe cinco preguntas FICTICIAS para un testigo y evalúalas: ¿es abierta o cerrada?, ¿busca un hecho o una opinión?, ¿cabe una objeción? Al llegar a los alegatos, redacta uno de apertura y uno de clausura para el mismo caso y compáralos para ver qué cambió entre ambos.
 
-En el laboratorio adversarial revisa un caso FICTICIO donde varios intervinientes actúan a la vez y detecta quién se excede de su rol: un fiscal que filtra a la prensa, un defensor que oculta una prueba falsa, una víctima que cree que debe querellarse para ser protegida. Si una IA te resume derechos de la víctima, comprueba que no omita la diferencia con el querellante. Cierra con la evaluación aplicada y la integración, y marca como pendiente toda regla que debas verificar en la fuente oficial.
+En el laboratorio adversarial busca las trampas propias de la litigación: preguntas sugestivas al testigo propio, una objeción sin motivo y un alegato de clausura que repite el relato en lugar de valorar la prueba. Si una IA te propone preguntas o resume una sentencia, trátalo como borrador sin valor de fuente. Después resuelve la evaluación aplicada y la integración, y antes de cerrar verifica en la fuente oficial cada regla de procedimiento que hayas citado, sobre todo las causales del recurso de nulidad.
 
 ## 🏛️ Fuentes del módulo
 
@@ -166,11 +172,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Procesal Penal y normas orgánicas del Ministerio Público y la Defensoría, con texto vigente y fecha de consulta. |
-| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Organización, política de persecución y unidades de atención a víctimas y testigos. |
-| [Defensoría Penal Pública](https://www.dpp.cl) | Defensa pública, estándares de actuación y derechos de las personas imputadas. |
-| [Defensoría de la Niñez](https://www.defensorianinez.cl) | Derechos de niños, niñas y adolescentes en procesos judiciales. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones que muestran cómo los tribunales resuelven querellas, protección de víctimas y deberes de los intervinientes. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Procesal Penal y normas sobre prueba y recursos, con texto vigente, para citar con su publicación y fecha de consulta. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias penales y de recursos de nulidad, para leer fundamentaciones con tribunal, rol y fecha. |
+| [Defensoría Penal Pública](https://www.dpp.cl) | Material sobre defensa y litigación en el sistema acusatorio. |
+| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Perspectiva de la persecución penal y de la litigación del fiscal. |
+| [Corte Interamericana de Derechos Humanos](https://www.corteidh.or.cr) | Estándares sobre debido proceso y presunción de inocencia. |
 
 ## 🔗 Dónde encaja
 
@@ -178,7 +184,7 @@ Este módulo pertenece al [bloque D](../bloques/D/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 33 · Proceso penal: etapas y garantías](modulo-33.md)
+- [Módulo 34 · Proceso penal: etapas y garantías](modulo-34.md)
 
 ## 📚 Clases
 
@@ -186,60 +192,86 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 35-01 | Organización y autonomía del Ministerio Público | contenido | planificada |
-| 35-02 | Rol del fiscal y principio de objetividad | contenido | planificada |
-| 35-03 | Persecución penal y política de persecución | contenido | planificada |
-| 35-04 | Defensoría Penal Pública y defensa técnica | contenido | planificada |
-| 35-05 | Derecho a la defensa y asistencia letrada | contenido | planificada |
-| 35-06 | Defensa privada y deberes del abogado defensor | contenido | planificada |
-| 35-07 | Querellante y su intervención en el proceso | contenido | planificada |
-| 35-08 | Derechos de la víctima en el proceso penal | contenido | planificada |
-| 35-09 | Unidades de atención a víctimas y testigos | contenido | planificada |
-| 35-10 | Medidas de protección de víctimas y testigos | contenido | planificada |
-| 35-11 | Reparación a la víctima y acción civil | contenido | planificada |
-| 35-12 | Control disciplinario y responsabilidad de los intervinientes | contenido | planificada |
-| 35-13 | Entrevista investigativa videograbada y declaración de niños, niñas y adolescentes víctimas | contenido | planificada |
-| 35-14 | Filtraciones y deberes éticos de fiscales y defensores frente a la prensa | contenido | planificada |
-| 35-15 | Obligación de denunciar de los funcionarios públicos: alcance, sanción y excepciones | contenido | planificada |
-| 35-16 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 35-17 | Evaluación aplicada | cierre | planificada |
-| 35-18 | Integración y control de vigencia | cierre | planificada |
+| 35-01 | Teoría del caso y estrategia de litigación | contenido | planificada |
+| 35-02 | Alegato de apertura: teoría del caso en juicio penal | contenido | planificada |
+| 35-03 | Examen directo de testigos | contenido | planificada |
+| 35-04 | Contraexamen y técnicas de refutación | contenido | planificada |
+| 35-05 | Objeciones y control de la prueba | contenido | planificada |
+| 35-06 | Incorporación de prueba documental y material | contenido | planificada |
+| 35-07 | Declaración de peritos y su examen | contenido | planificada |
+| 35-08 | Prueba de referencia y testigo de oídas | contenido | planificada |
+| 35-09 | Valoración de la prueba y sana crítica | contenido | planificada |
+| 35-10 | Estándar de convicción más allá de toda duda razonable | contenido | planificada |
+| 35-11 | Alegato de clausura: valoración de la prueba en juicio penal | contenido | planificada |
+| 35-12 | Veredicto, sentencia y determinación de pena | contenido | planificada |
+| 35-13 | Recursos: nulidad penal y apelación | contenido | planificada |
+| 35-14 | Recurso de nulidad penal: causales y requisitos de procedencia | contenido | planificada |
+| 35-15 | Tramitación del recurso de nulidad y recursos extraordinarios en lo penal | contenido | planificada |
+| 35-16 | Ética de la litigación penal | contenido | planificada |
+| 35-17 | Sentencia penal: fundamentación, condena y absolución | contenido | planificada |
+| 35-18 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 35-19 | Evaluación aplicada | cierre | planificada |
+| 35-20 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-18 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+42 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
 
-- **[abogado defensor](../../docs/glosarios/letra-a.md):** Es el abogado que representa y protege los derechos de quien es investigado.
-- **[acción civil en el proceso penal](../../docs/glosarios/letra-a.md):** Es la demanda para exigir una indemnización por el daño causado por el delito, presentada dentro del juicio penal.
-- **[defensa técnica](../../docs/glosarios/letra-d.md):** Es el derecho a ser defendido por un abogado durante todo el proceso penal.
-- **[defensor penal público](../../docs/glosarios/letra-d.md):** Es el abogado del Estado que defiende gratuitamente a quienes no tienen defensor.
-- **[Defensoría Penal Pública](../../docs/glosarios/letra-d.md):** Es el servicio del Estado que ofrece defensa gratuita a quienes no pueden pagar un abogado en un proceso penal.
-- **[denuncia](../../docs/glosarios/letra-d.md):** Es avisar a la policía o a la fiscalía que ocurrió un delito.
-- **[derecho a guardar silencio](../../docs/glosarios/letra-d.md):** Es el derecho a no declarar si no se quiere, y que eso no pueda usarse en contra.
-- **[fiscal del Ministerio Público](../../docs/glosarios/letra-f.md):** Es el abogado del Estado que dirige la investigación de los delitos y acusa en el juicio.
-- **[Fiscal Nacional](../../docs/glosarios/letra-f.md):** Es la autoridad máxima del Ministerio Público en el país.
-- **[fiscalía regional](../../docs/glosarios/letra-f.md):** Es la oficina de la fiscalía que dirige las investigaciones en una región.
-- **[intervinientes](../../docs/glosarios/letra-i.md):** Son quienes participan en el proceso penal con derechos, como fiscal, imputado, defensor y víctima.
-- **[Ministerio Público](../../docs/glosarios/letra-m.md):** Es el organismo del Estado que investiga los delitos y acusa a los responsables ante los tribunales.
-- **[política de persecución penal](../../docs/glosarios/letra-p.md):** Son los criterios que fija la fiscalía para decidir en qué casos concentrar sus recursos.
-- **[principio de objetividad](../../docs/glosarios/letra-p.md):** Es el deber del fiscal de investigar con imparcialidad, buscando tanto lo que incrimina como lo que favorece al acusado.
+- **[acreditación del perito](../../docs/glosarios/letra-a.md):** Preguntas para mostrar que el experto sabe de lo que habla.
+- **[acusación](../../docs/glosarios/letra-a.md):** Es el documento donde la fiscalía dice qué delito atribuye al imputado y qué pruebas presentará.
+- **[alegato de apertura](../../docs/glosarios/letra-a.md):** Es el discurso inicial del abogado donde explica al tribunal qué probará.
+- **[apelación (penal)](../../docs/glosarios/letra-a.md):** Es pedir a un tribunal superior que revise una resolución que se considera injusta o equivocada.
+- **[autenticación de la prueba](../../docs/glosarios/letra-a.md):** Demostrar que un objeto o documento es lo que se dice que es.
+- **[carga de la prueba (penal)](../../docs/glosarios/letra-c.md):** Es la obligación de la fiscalía de demostrar la culpabilidad, no del acusado de probar su inocencia.
+- **[cohecho electoral](../../docs/glosarios/letra-c.md):** Comprar o vender votos u ofrecer beneficios para influir en el voto.
+- **[conocimiento científicamente afianzado](../../docs/glosarios/letra-c.md):** Saber respaldado por la ciencia que el tribunal no puede contradecir al valorar la prueba.
+- **[contraperitaje](../../docs/glosarios/letra-c.md):** Segundo informe experto que revisa o rebate el primero.
+- **[convención probatoria](../../docs/glosarios/letra-c.md):** Acuerdo de las partes para dar por probado un hecho y no discutirlo.
+- **[corroboración](../../docs/glosarios/letra-c.md):** Apoyo que una prueba recibe de otra independiente.
+- **[duda razonable](../../docs/glosarios/letra-d.md):** Es el nivel de seguridad que se exige para condenar: si queda una duda seria sobre la culpabilidad, se debe absolver.
+- **[evidenciar contradicción](../../docs/glosarios/letra-e.md):** Mostrar que el testigo había dicho algo distinto antes.
+- **[examen directo](../../docs/glosarios/letra-e.md):** Es el interrogatorio con que una parte pregunta a su propio testigo para que cuente lo que sabe.
+- **[exclusión de prueba](../../docs/glosarios/letra-e.md):** Es la decisión del juez de dejar fuera una prueba que no puede usarse en el juicio.
+- **[fuente de prueba](../../docs/glosarios/letra-f.md):** La persona o cosa que ya contiene la información antes del juicio.
+- **[hecho notorio](../../docs/glosarios/letra-h.md):** Hecho tan conocido que no requiere ser probado.
+- **[juicio oral](../../docs/glosarios/letra-j.md):** Es la audiencia pública donde se presentan las pruebas ante los jueces y se decide si el acusado es culpable.
+- **[litigación](../../docs/glosarios/letra-l.md):** Es el trabajo del abogado para presentar un caso ante un tribunal con técnica y estrategia.
+- **[máximas de la experiencia](../../docs/glosarios/letra-m.md):** Enseñanzas generales de la vida usadas para razonar sobre la prueba.
+- **[medida cautelar de protección](../../docs/glosarios/letra-m.md):** Medida urgente para proteger a una víctima durante el proceso.
+- **[metapericia](../../docs/glosarios/letra-m.md):** Informe que evalúa cómo se hizo otra pericia.
+- **[objeto de la prueba](../../docs/glosarios/letra-o.md):** Los hechos que hay que demostrar en un juicio.
+- **[perito de parte](../../docs/glosarios/letra-p.md):** Experto que una de las partes presenta para que informe.
+- **[presunción de inocencia](../../docs/glosarios/letra-p.md):** Toda persona debe ser tratada como inocente mientras no se pruebe su culpabilidad en un juicio con garantías.
+- **[prueba anticipada](../../docs/glosarios/letra-p.md):** Prueba que se rinde antes del juicio porque después podría no estar disponible.
+- **[prueba de cargo](../../docs/glosarios/letra-p.md):** Prueba que apoya la acusación.
 - **[prueba de descargo](../../docs/glosarios/letra-p.md):** Prueba que favorece al acusado.
-- **[querella](../../docs/glosarios/letra-q.md):** Es presentar un escrito ante el tribunal para acusar a alguien de un delito y actuar como parte en el proceso.
-- **[querellante particular](../../docs/glosarios/letra-q.md):** Es la víctima que decide participar activamente en el juicio, con sus propios abogados.
-- **[victimización secundaria](../../docs/glosarios/letra-v.md):** Es el daño extra que sufre una víctima por el trato que recibe en el sistema de justicia, además del delito.
+- **[prueba de referencia](../../docs/glosarios/letra-p.md):** Es cuando un testigo cuenta lo que otra persona le dijo, en vez de lo que él mismo vio o escuchó.
+- **[prueba ilícita](../../docs/glosarios/letra-p.md):** Es una prueba conseguida violando derechos fundamentales, que no puede usarse en el juicio.
+- **[prueba sobreviniente](../../docs/glosarios/letra-p.md):** Prueba sobre algo que surge o se conoce después del momento de ofrecerla.
+- **[recurso de nulidad penal](../../docs/glosarios/letra-r.md):** Es el recurso para pedir que se anule un juicio o una sentencia penal porque hubo errores graves de derecho o de procedimiento.
+- **[recurso de revisión (penal)](../../docs/glosarios/letra-r.md):** Es pedir reabrir un caso ya juzgado, cuando aparecen razones graves que muestran un error.
+- **[refrescar la memoria](../../docs/glosarios/letra-r.md):** Mostrar a quien declara lo que dijo antes para ayudarlo a recordar.
+- **[sana crítica](../../docs/glosarios/letra-s.md):** Es la forma en que los jueces valoran la prueba: usando la lógica, la experiencia y el conocimiento científico, y explicando por qué.
+- **[sentar las bases](../../docs/glosarios/letra-s.md):** Preguntas previas para mostrar al tribunal que una prueba se puede incorporar.
+- **[sentencia condenatoria y absolutoria](../../docs/glosarios/letra-s.md):** Es la sentencia que declara culpable al acusado o que lo declara inocente.
+- **[teoría del caso](../../docs/glosarios/letra-t.md):** Es la historia coherente que cada parte presenta en el juicio sobre qué pasó, apoyada en las pruebas y en la ley.
+- **[testigo de oídas](../../docs/glosarios/letra-t.md):** Es un testigo que no vio los hechos, solo escuchó que otro se los contó.
+- **[testigo experto](../../docs/glosarios/letra-t.md):** Testigo que presenció un hecho y, por sus conocimientos especiales, puede explicar mejor lo que vio.
+- **[testigo hostil](../../docs/glosarios/letra-t.md):** Testigo que responde en contra de quien lo presentó o evade sus preguntas.
+- **[veredicto](../../docs/glosarios/letra-v.md):** Es la decisión del tribunal sobre si el acusado es culpable o inocente.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 35-16. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 35-17, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 35-18. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 35-19, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
+- [Litigación](../../rutas/litigacion.md)
 - [Fiscalía](../../rutas/fiscalia.md)
 - [Defensa penal](../../rutas/defensa-penal.md)
-- [Policía y análisis de investigación](../../rutas/policia-investigativa.md)
-- [Abogado de víctimas y querellante](../../rutas/abogado-de-victimas.md)
+- [Judicatura](../../rutas/judicatura.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

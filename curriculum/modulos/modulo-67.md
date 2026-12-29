@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 67 · Derechos humanos: sistema interamericano
+# Módulo 67 · Derechos humanos: sistema universal
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -22,87 +22,87 @@
 
 ## 🎯 Objetivo
 
-dominar el funcionamiento de la Comisión y la Corte Interamericanas y el cumplimiento de sus decisiones en Chile.
+comprender los órganos y mecanismos de la Organización de las Naciones Unidas y su efecto en el ordenamiento chileno.
 
 ## 📖 De qué trata
 
-Estudia el sistema interamericano de derechos humanos, el más cercano para Chile: la Organización de los Estados Americanos, la Convención Americana, la Comisión y la Corte. Enseña cómo se presenta una petición, qué reparaciones ordena la Corte y cómo se cumplen sus decisiones.
+Recorre el sistema de protección de derechos humanos de las Naciones Unidas: sus principales tratados, los comités que los vigilan, los mecanismos de denuncia y la forma en que Chile los incorpora y rinde cuentas. Sirve para saber a qué órgano acudir y con qué efecto, y cómo se usa este sistema en causas de interés público.
 
-Este módulo enseña a usar el sistema interamericano de derechos humanos, el que más cerca queda de la práctica en Chile. Se parte de la Organización de los Estados Americanos y de la Declaración Americana, se estudia la Convención Americana con sus derechos y con las obligaciones de respetar y garantizar, y luego se recorren los dos órganos del sistema: la Comisión Interamericana y la Corte Interamericana.
+Este módulo explica cómo el mundo protege los derechos humanos a través de las Naciones Unidas. Parte por la pregunta más básica, qué son los derechos humanos y por qué se dicen universales, y avanza hacia las herramientas concretas: los grandes pactos, las convenciones sobre temas específicos, los comités que vigilan su cumplimiento y los caminos que tiene una persona para denunciar una violación.
 
-La parte central sigue el camino de un caso. Primero la petición individual ante la Comisión, con sus requisitos, las medidas cautelares y las soluciones amistosas. Después, si el caso llega a la Corte, el procedimiento contencioso, la fase de reparaciones integrales y las garantías de no repetición. Aparecen además las opiniones consultivas, el control de convencionalidad, que obliga a los jueces internos a mirar la Convención, y la supervisión del cumplimiento de las sentencias.
+Primero se estudia el origen histórico, desde la Declaración Universal posterior a la Segunda Guerra Mundial, y los dos pactos que la desarrollaron: uno de derechos civiles y políticos y otro de derechos económicos, sociales y culturales. Luego se comparan las convenciones sobre tortura, discriminación racial, mujer, niñez, migrantes, refugiados, apátridas y personas con discapacidad. La segunda parte pasa a los mecanismos: los comités de tratados, sus observaciones generales, las comunicaciones individuales, el Consejo de Derechos Humanos con su examen periódico universal, y los relatores especiales.
 
-La última parte baja a lo práctico: cómo ha cumplido el Estado de Chile las decisiones interamericanas, qué dice el sistema sobre el derecho a un medio ambiente sano y la emergencia climática, y cómo se preparan las audiencias ante la Comisión y la Corte. Quien lo termina entiende en qué momento conviene acudir al sistema, qué puede esperar del procedimiento, y sabe que sus decisiones se citan con la identificación exacta del órgano y del documento.
+La tercera parte baja a la práctica chilena: cómo se incorporan los tratados al Derecho interno, cómo lee un abogado los informes periódicos de Chile y las recomendaciones recibidas, qué dicen los principios sobre empresas y derechos humanos y cómo funciona la litigación estratégica de interés público. Una clase final compara con el sistema europeo y otros regionales. Quien termina sabe a qué órgano acudir, con qué efecto y con qué límites, sin confundir una recomendación con una sentencia.
 
 ![Recorrido de las clases del módulo 67](../../assets/modulos/modulo-67-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo sigue al de derechos humanos en el sistema universal y lo usa como base. Allí se aprendieron las ideas de tratado, comité y dictamen; aquí se ve un sistema regional que, a diferencia del universal, tiene un tribunal propio cuyas sentencias obligan al Estado condenado. Esa diferencia explica por qué se estudia con más detalle.
+Este módulo inaugura el bloque internacional y comparado. Antes que el sistema interamericano, que se estudia en el módulo siguiente, conviene conocer el sistema universal, porque es el marco general en el que los regionales se ubican y del que toman muchos conceptos. Aquí se aprende el vocabulario común: tratado, comité, observación general, examen periódico, dictamen.
 
-Da por sabido el concepto de derechos humanos, la distinción entre obligaciones inmediatas y progresivas y las bases del Derecho constitucional chileno. Habilita el módulo de derecho internacional público, donde se profundiza la responsabilidad internacional del Estado, y los módulos de práctica que enseñan a litigar y a argumentar con jurisprudencia.
+Da por sabidas las nociones de Derecho constitucional sobre derechos fundamentales y la idea de jerarquía de normas. No supone haber estudiado Derecho internacional público, aunque el módulo sobre derecho internacional público y tratados, que viene después, profundiza lo que aquí solo se usa: cómo se celebra, se interpreta y se termina un tratado.
 
-Está antes de los módulos más técnicos del bloque porque el control de convencionalidad y las reparaciones son conceptos que los jueces y abogados chilenos ya usan a diario. Verlos pronto permite reconocerlos cuando aparezcan en otras materias, como el derecho penal internacional o el de pueblos indígenas.
+Habilita tres cosas: leer con criterio el sistema interamericano, entender cómo Chile responde ante organismos internacionales, y preparar causas de interés público en las que se combinan vías internas e internacionales. Por eso va primero: sin el mapa universal, los sistemas regionales parecen piezas sueltas.
 
 ## 🧰 Antes de empezar
 
-Se requiere saber qué es un derecho fundamental y tener una idea de cómo funciona un proceso judicial en Chile. No hace falta haber leído sentencias internacionales; el módulo enseña a leerlas con una pauta: hechos, derechos alegados, razonamiento de la Corte, orden de reparación.
+Conviene saber qué es un derecho fundamental y cómo se protege dentro de un país, por ejemplo mediante acciones constitucionales. No se necesita dominar historia ni inglés, aunque muchos documentos de la ONU están también en español en sus sitios oficiales.
 
-Hábito propio de este módulo: distinguir siempre entre Comisión y Corte. Muchas personas dicen 'la Corte Interamericana' para todo, y eso lleva a errores sobre quién decide qué. Anota, además, la etapa del caso: petición, admisibilidad, fondo, sumisión a la Corte, reparaciones, supervisión.
+El hábito más útil en este módulo es distinguir con cuidado el tipo de acto internacional que se está leyendo: un tratado obliga, una observación general interpreta, una recomendación orienta, un dictamen individual tiene un valor propio que se discute. Anota siempre de qué clase de documento se trata antes de citarlo.
 
-No se citan aquí artículos ni sentencias concretas desde la memoria. Cada vez que una clase use un caso real o una cifra, se verifica en el sitio oficial de la Corte o de la Comisión al desarrollar la clase.
+Otro hábito: nunca atribuyas a un tratado lo que no dice. Cada vez que una clase mencione una regla de incorporación en Chile o el estado de ratificación de un tratado, se verifica en la fuente oficial al desarrollar la clase, con fecha de consulta.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-67-01"></a>
-- **67-01 · Organización de los Estados Americanos y su sistema de protección** — Explica qué es la organización regional y cómo se organiza su sistema de protección de derechos. Sirve para ubicar a la Comisión y a la Corte dentro de ella.  
-  <sub>[← 66-19](modulo-66.md#clase-66-19) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [67-02 →](#clase-67-02)</sub>
+- **67-01 · Concepto y fundamentos de los derechos humanos** — Explica en lenguaje simple qué son los derechos humanos, en qué se fundan y por qué se dicen universales. Sirve de base para todo el módulo.  
+  <sub>[← 66-17](modulo-66.md#clase-66-17) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [67-02 →](#clase-67-02)</sub>
 <a id="clase-67-02"></a>
-- **67-02 · Declaración Americana de los Derechos y Deberes del Hombre** — Presenta este texto previo a la Convención, qué derechos reconoce y cuál es su valor actual. Enseña cuándo se invoca.  
+- **67-02 · Origen histórico y la Declaración Universal de Derechos Humanos** — Cuenta cómo surgió el sistema de derechos humanos tras la Segunda Guerra Mundial y qué significó la Declaración Universal, para entender su valor y sus límites.  
   <sub>[← 67-01](#clase-67-01) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [67-03 →](#clase-67-03)</sub>
 <a id="clase-67-03"></a>
-- **67-03 · Convención Americana sobre Derechos Humanos: estructura y derechos** — Explica cómo está ordenado el tratado principal del sistema, qué derechos reconoce y cómo se leen sus partes. Verifica el texto en la fuente oficial.  
+- **67-03 · Pacto Internacional de Derechos Civiles y Políticos** — Explica qué derechos de libertad y participación protege este pacto y cómo se vigila su cumplimiento. Sirve para identificar qué derecho se invoca en un caso.  
   <sub>[← 67-02](#clase-67-02) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [67-04 →](#clase-67-04)</sub>
 <a id="clase-67-04"></a>
-- **67-04 · Obligaciones de respeto y garantía** — Enseña qué significan los deberes de respetar y de garantizar los derechos, y por qué el Estado puede responder incluso por actos de particulares en ciertos casos.  
+- **67-04 · Pacto Internacional de Derechos Económicos, Sociales y Culturales** — Describe los derechos a la salud, la educación, el trabajo y la vivienda en este pacto y su cumplimiento progresivo. Enseña a distinguir obligaciones inmediatas de graduales.  
   <sub>[← 67-03](#clase-67-03) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [67-05 →](#clase-67-05)</sub>
 <a id="clase-67-05"></a>
-- **67-05 · Comisión Interamericana de Derechos Humanos y sus funciones** — Describe las funciones de la Comisión, como recibir peticiones, hacer visitas y preparar informes. Sirve para saber cuándo se acude a ella.  
+- **67-05 · Convenciones temáticas: tortura, discriminación racial, mujer, niñez** — Compara las convenciones especializadas contra la tortura, la discriminación racial, la discriminación de la mujer y por los derechos de la niñez. Sirve para elegir el tratado que corresponde.  
   <sub>[← 67-04](#clase-67-04) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [67-06 →](#clase-67-06)</sub>
 <a id="clase-67-06"></a>
-- **67-06 · Procedimiento de petición individual ante la Comisión** — Explica los requisitos y las etapas de una petición, como agotar los recursos internos y respetar los plazos. Se verifican las reglas vigentes en la fuente oficial.  
+- **67-06 · Protección internacional de personas migrantes, refugiadas y apátridas** — Explica qué protección internacional tienen quienes migran, piden refugio o carecen de nacionalidad, y cómo se diferencian esas categorías. Es base para casos con personas extranjeras.  
   <sub>[← 67-05](#clase-67-05) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [67-07 →](#clase-67-07)</sub>
 <a id="clase-67-07"></a>
-- **67-07 · Medidas cautelares y soluciones amistosas** — Distingue las medidas cautelares, que buscan evitar un daño grave e irreparable, de las soluciones amistosas, que buscan un acuerdo con el Estado.  
+- **67-07 · Convención sobre los Derechos de las Personas con Discapacidad: sistema universal** — Presenta cómo este tratado cambió la forma de entender la discapacidad, pasando de la caridad a los derechos, y qué ajustes exige a los Estados.  
   <sub>[← 67-06](#clase-67-06) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [67-08 →](#clase-67-08)</sub>
 <a id="clase-67-08"></a>
-- **67-08 · Corte Interamericana de Derechos Humanos: composición y competencia** — Explica cómo está formada la Corte, quién puede acudir a ella y qué casos puede conocer. Sirve para entender su alcance.  
+- **67-08 · Comités de tratados y observaciones generales** — Explica qué son los comités que vigilan cada tratado y qué valor tienen sus observaciones generales, que interpretan los derechos. Sirve para citarlas con prudencia.  
   <sub>[← 67-07](#clase-67-07) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [67-09 →](#clase-67-09)</sub>
 <a id="clase-67-09"></a>
-- **67-09 · Opiniones consultivas de la Corte Interamericana** — Enseña qué son las opiniones consultivas, quién puede pedirlas y cómo orientan la interpretación de los tratados sin ser un caso contra un Estado.  
+- **67-09 · Comunicaciones individuales ante los comités** — Enseña cómo una persona puede denunciar ante un comité la violación de un derecho, qué requisitos exige y qué efecto tiene su dictamen.  
   <sub>[← 67-08](#clase-67-08) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [67-10 →](#clase-67-10)</sub>
 <a id="clase-67-10"></a>
-- **67-10 · Procedimiento contencioso ante la Corte** — Describe las etapas del caso ante la Corte, desde la presentación hasta la sentencia, para saber qué se hace en cada fase.  
+- **67-10 · Consejo de Derechos Humanos y examen periódico universal** — Describe el Consejo de Derechos Humanos y el examen periódico, en que cada Estado es revisado por los demás. Sirve para entender la presión política internacional.  
   <sub>[← 67-09](#clase-67-09) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [67-11 →](#clase-67-11)</sub>
 <a id="clase-67-11"></a>
-- **67-11 · Reparaciones integrales y garantías de no repetición** — Explica qué incluyen las reparaciones: indemnización, rehabilitación, satisfacción y medidas para que el hecho no se repita. Muestra cómo se diseñan con la víctima.  
+- **67-11 · Procedimientos especiales y relatores temáticos** — Explica quiénes son los relatores y los expertos independientes, qué informes producen y cómo se usan para documentar problemas de derechos humanos.  
   <sub>[← 67-10](#clase-67-10) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [67-12 →](#clase-67-12)</sub>
 <a id="clase-67-12"></a>
-- **67-12 · Control de convencionalidad** — Explica qué es revisar las normas internas a la luz de la Convención y qué deben hacer jueces y autoridades. Sirve para argumentar en la práctica.  
+- **67-12 · Empresas y derechos humanos: principios rectores y debida diligencia** — Presenta los estándares que piden a las empresas respetar los derechos humanos y hacer una evaluación de riesgos. Enseña a distinguir deberes de las empresas de deberes del Estado.  
   <sub>[← 67-11](#clase-67-11) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [67-13 →](#clase-67-13)</sub>
 <a id="clase-67-13"></a>
-- **67-13 · Supervisión de cumplimiento de sentencias** — Enseña cómo la Corte vigila que sus sentencias se cumplan y qué ocurre cuando un Estado no cumple.  
+- **67-13 · Incorporación de tratados de derechos humanos en Chile** — Explica por qué y cómo los tratados de derechos humanos se incorporan al Derecho chileno y qué dice la Constitución sobre ellos. Se verifica en la fuente oficial al desarrollar la clase.  
   <sub>[← 67-12](#clase-67-12) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [67-14 →](#clase-67-14)</sub>
 <a id="clase-67-14"></a>
-- **67-14 · Cumplimiento de decisiones interamericanas por el Estado de Chile** — Describe cómo Chile ha de cumplir lo que decida el sistema interamericano y qué órganos internos intervienen. Se verifica en las fuentes oficiales.  
+- **67-14 · Informes periódicos de Chile y recomendaciones de los órganos** — Enseña a leer los informes que Chile presenta y las recomendaciones que recibe de los órganos internacionales, y cómo se usan en la práctica profesional.  
   <sub>[← 67-13](#clase-67-13) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [67-15 →](#clase-67-15)</sub>
 <a id="clase-67-15"></a>
-- **67-15 · Derecho a un medio ambiente sano y emergencia climática en el sistema interamericano** — Explica el derecho a un ambiente sano y su relación con el cambio climático en este sistema, y por qué es un tema creciente.  
+- **67-15 · Litigación estratégica de derechos humanos y causas de interés público** — Explica qué es litigar estratégicamente para cambiar una situación general y no solo un caso, y cómo se eligen casos, aliados y vías. Incluye límites éticos.  
   <sub>[← 67-14](#clase-67-14) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [67-16 →](#clase-67-16)</sub>
 <a id="clase-67-16"></a>
-- **67-16 · Audiencias ante la Comisión y la Corte Interamericanas: preparación y alegato** — Enseña a preparar una audiencia ante la Comisión o la Corte: teoría del caso, orden de la exposición, pruebas y alegato. Usa casos ficticios.  
+- **67-16 · Tribunal Europeo de Derechos Humanos y otros sistemas regionales: procedimiento y audiencias** — Compara con el sistema europeo y otros sistemas regionales, y enseña cómo se prepara un caso y una audiencia ante un tribunal regional de derechos humanos.  
   <sub>[← 67-15](#clase-67-15) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [67-17 →](#clase-67-17)</sub>
 <a id="clase-67-17"></a>
 - **67-17 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
@@ -116,52 +116,52 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 
 ## 💡 Conceptos clave
 
-### Respeto y garantía
+### Universalidad
 
-Respetar es no violar el derecho; garantizar es organizar el Estado para que el derecho pueda ejercerse y se investiguen las violaciones. Es como un edificio: no basta no dañarlo, hay que mantenerlo seguro.
+Los derechos humanos se atribuyen a toda persona por ser persona, no por pertenecer a un país. Es como la regla de que a todo paciente se le debe atender con dignidad sin importar de dónde venga: la regla no depende de la nacionalidad.
 
-### Control de convencionalidad
+### Obligaciones inmediatas y progresivas
 
-Los jueces nacionales deben mirar la Convención y la interpretación de la Corte al aplicar el Derecho interno. Ejemplo FICTICIO: un juez revisa si una norma local se ajusta al estándar interamericano antes de aplicarla.
+Algunos derechos exigen cumplimiento inmediato, como no torturar; otros, como la vivienda, se logran de modo gradual con el máximo de recursos disponibles. Distinguirlos evita decir que el Estado 'incumplió' por no haber logrado todo de golpe.
 
-### Reparación integral
+### Comités y observaciones generales
 
-No es solo una indemnización: incluye restitución, rehabilitación, satisfacción y garantías de no repetición, como cambios de práctica o de ley. Busca arreglar el daño y evitar que se repita.
+Cada gran tratado tiene un comité de personas expertas que vigila su cumplimiento y publica interpretaciones. Su peso es persuasivo e interpretativo; se citan con prudencia, indicando qué comité y qué documento.
 
-### Medidas cautelares
+### Comunicación individual
 
-Son órdenes urgentes de la Comisión para evitar un daño grave e irreparable mientras se estudia un caso. Funcionan como un freno de emergencia, no como una decisión de fondo.
+Es la denuncia de una persona ante un comité por una violación, tras agotar los recursos internos, cuando el Estado aceptó ese mecanismo. Ejemplo FICTICIO: una persona sin respuesta de los tribunales de su país acude al comité del tratado correspondiente.
 
-### Supervisión de cumplimiento
+### Examen periódico universal
 
-Después de la sentencia, la Corte revisa si el Estado cumplió cada medida ordenada. El caso no termina con el fallo, sino cuando se cumple.
+Es una revisión en que los Estados evalúan entre sí la situación de derechos humanos de cada país. Funciona como una auditoría entre pares: produce recomendaciones, no sentencias.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Llamar 'Corte' a todo el sistema. | La Comisión recibe peticiones y decide su admisibilidad; la Corte juzga solo los casos que le son sometidos. |
-| Pensar que cualquier persona puede demandar directamente ante la Corte. | La petición individual va a la Comisión; el acceso a la Corte sigue otro camino y requisitos distintos. |
-| Creer que reparar es solo pagar dinero. | Las reparaciones integrales incluyen medidas no económicas y garantías de no repetición. |
-| Dar por cumplida una sentencia porque se pagó la indemnización. | La supervisión mira todas las medidas ordenadas, y no se cierra hasta que el órgano lo declara. |
-| Citar una opinión consultiva como si fuera sentencia de un caso. | Las opiniones consultivas interpretan la Convención en abstracto; tienen valor interpretativo, no resuelven una controversia. |
-| Preparar una audiencia sin plan de prueba ni de tiempos. | La clase de audiencias enseña a organizar exposición, testigos y peritos dentro del tiempo fijado por el órgano. |
+| Tratar toda recomendación internacional como si fuera una sentencia obligatoria. | Se distingue entre tratado, dictamen, observación general y recomendación; cada uno tiene un valor distinto y se cita como tal. |
+| Creer que todos los derechos humanos se exigen igual y al mismo tiempo. | Hay obligaciones inmediatas y obligaciones de cumplimiento progresivo; hay que identificar cuál es la que se invoca. |
+| Confundir el sistema universal con el interamericano. | Son sistemas distintos, con órganos distintos; el universal es de la ONU y el interamericano de la OEA, y se estudia en otro módulo. |
+| Olvidar el agotamiento de los recursos internos. | Para acudir a un comité se exigen requisitos, entre ellos haber intentado las vías internas; la clase enseña a revisarlos antes. |
+| Afirmar que Chile obedece un tratado sin revisar cómo se incorporó. | Se verifica el procedimiento de incorporación y la vigencia en la fuente oficial al desarrollar la clase. |
+| Usar la litigación estratégica como si fuera cualquier demanda. | Busca cambiar una situación general; exige elegir bien el caso, los aliados y respetar los límites éticos y los intereses de la persona afectada. |
 
 ## ✅ Al terminar podrás
 
-- explicarás cómo se organiza el sistema interamericano y qué diferencia a la Comisión de la Corte
-- describirás las etapas de un caso desde la petición individual hasta la supervisión de cumplimiento
-- distinguirás medidas cautelares, soluciones amistosas, opiniones consultivas y casos contenciosos
-- explicarás las obligaciones de respeto y garantía con ejemplos
-- aplicarás la idea de control de convencionalidad a un caso FICTICIO
-- leerás una sentencia interamericana siguiendo hechos, razonamiento y reparaciones
-- prepararás un esquema de intervención para una audiencia ante la Comisión o la Corte
+- explicarás qué son los derechos humanos y por qué se dicen universales
+- distinguirás los dos grandes pactos y las convenciones temáticas, y elegirás el tratado aplicable a un caso
+- diferenciarás el valor de un tratado, una observación general, un dictamen y una recomendación
+- describirás cómo una persona presenta una comunicación individual ante un comité y qué efecto tiene
+- leerás los informes de Chile y las recomendaciones recibidas con sentido crítico
+- explicarás cómo se incorporan los tratados de derechos humanos al Derecho chileno
+- reconocerás los límites y las posibilidades de la litigación estratégica de interés público
 
 ## 📚 Cómo estudiar el módulo
 
-Sigue el orden natural de un caso: primero el marco (Organización, Declaración, Convención), luego la Comisión, después la Corte y por último el cumplimiento. Dibuja una línea de tiempo con las etapas y marca en cada una quién actúa y qué resultado puede haber.
+Haz el módulo en tres vueltas. Primera: fundamentos, historia y pactos, con un cuadro que compare derechos civiles y derechos sociales. Segunda: convenciones temáticas, comités y mecanismos de denuncia, con una tabla que diga quién vigila qué y qué efecto tiene su decisión. Tercera: Chile, empresas, litigación estratégica y sistemas regionales.
 
-Elige un caso FICTICIO, por ejemplo la desaparición de una persona sin investigación seria, y arma un borrador de petición con hechos, derechos invocados y agotamiento de recursos. En el laboratorio adversarial contrasta lo que una IA diga de una sentencia con el texto oficial en el sitio de la Corte. En la evaluación aplicada decide si corresponde pedir medidas cautelares y por qué. Termina anotando qué datos del módulo debes volver a verificar.
+Para cada clase redacta un caso FICTICIO de cinco líneas y decide qué tratado y qué órgano corresponden. En el laboratorio adversarial pide a una IA que cite una observación general y comprueba si existe en el sitio oficial; si no aparece, descártala. La evaluación aplicada propone una situación con migrantes o con una empresa: justifica la vía elegida. Cierra con la lista de documentos que debes revisar por vigencia.
 
 ## 🏛️ Fuentes del módulo
 
@@ -169,11 +169,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Corte Interamericana de Derechos Humanos](https://www.corteidh.or.cr) | Sentencias, opiniones consultivas y supervisión |
-| [Organización de los Estados Americanos](https://www.oas.org) | Comisión Interamericana y textos del sistema |
-| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Estado de los tratados y actuación del Estado de Chile |
-| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Seguimiento de estándares interamericanos en Chile |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Constitución y normas internas relacionadas |
+| [Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos](https://www.ohchr.org) | Tratados, comités, examen periódico y relatores |
+| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Estado de los tratados ratificados por Chile |
+| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Informes y seguimiento de recomendaciones en Chile |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto de la Constitución y de los tratados vigentes |
+| [Organización de los Estados Americanos](https://www.oas.org) | Contraste con el sistema regional |
 
 ## 🔗 Dónde encaja
 
@@ -181,9 +181,9 @@ Este módulo pertenece al [bloque G](../bloques/G/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 66 · Derechos humanos: sistema universal](modulo-66.md)
-- [Módulo 09 · Teoría de la Constitución y bases de la institucionalidad](modulo-09.md)
-- [Módulo 10 · Derechos fundamentales y garantías constitucionales](modulo-10.md)
+- [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)
+- [Módulo 02 · Historia del Derecho](modulo-02.md)
+- [Módulo 10 · Teoría de la Constitución y bases de la institucionalidad](modulo-10.md)
 
 ## 📚 Clases
 
@@ -191,72 +191,75 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 67-01 | Organización de los Estados Americanos y su sistema de protección | contenido | planificada |
-| 67-02 | Declaración Americana de los Derechos y Deberes del Hombre | contenido | planificada |
-| 67-03 | Convención Americana sobre Derechos Humanos: estructura y derechos | contenido | planificada |
-| 67-04 | Obligaciones de respeto y garantía | contenido | planificada |
-| 67-05 | Comisión Interamericana de Derechos Humanos y sus funciones | contenido | planificada |
-| 67-06 | Procedimiento de petición individual ante la Comisión | contenido | planificada |
-| 67-07 | Medidas cautelares y soluciones amistosas | contenido | planificada |
-| 67-08 | Corte Interamericana de Derechos Humanos: composición y competencia | contenido | planificada |
-| 67-09 | Opiniones consultivas de la Corte Interamericana | contenido | planificada |
-| 67-10 | Procedimiento contencioso ante la Corte | contenido | planificada |
-| 67-11 | Reparaciones integrales y garantías de no repetición | contenido | planificada |
-| 67-12 | Control de convencionalidad | contenido | planificada |
-| 67-13 | Supervisión de cumplimiento de sentencias | contenido | planificada |
-| 67-14 | Cumplimiento de decisiones interamericanas por el Estado de Chile | contenido | planificada |
-| 67-15 | Derecho a un medio ambiente sano y emergencia climática en el sistema interamericano | contenido | planificada |
-| 67-16 | Audiencias ante la Comisión y la Corte Interamericanas: preparación y alegato | contenido | planificada |
+| 67-01 | Concepto y fundamentos de los derechos humanos | contenido | planificada |
+| 67-02 | Origen histórico y la Declaración Universal de Derechos Humanos | contenido | planificada |
+| 67-03 | Pacto Internacional de Derechos Civiles y Políticos | contenido | planificada |
+| 67-04 | Pacto Internacional de Derechos Económicos, Sociales y Culturales | contenido | planificada |
+| 67-05 | Convenciones temáticas: tortura, discriminación racial, mujer, niñez | contenido | planificada |
+| 67-06 | Protección internacional de personas migrantes, refugiadas y apátridas | contenido | planificada |
+| 67-07 | Convención sobre los Derechos de las Personas con Discapacidad: sistema universal | contenido | planificada |
+| 67-08 | Comités de tratados y observaciones generales | contenido | planificada |
+| 67-09 | Comunicaciones individuales ante los comités | contenido | planificada |
+| 67-10 | Consejo de Derechos Humanos y examen periódico universal | contenido | planificada |
+| 67-11 | Procedimientos especiales y relatores temáticos | contenido | planificada |
+| 67-12 | Empresas y derechos humanos: principios rectores y debida diligencia | contenido | planificada |
+| 67-13 | Incorporación de tratados de derechos humanos en Chile | contenido | planificada |
+| 67-14 | Informes periódicos de Chile y recomendaciones de los órganos | contenido | planificada |
+| 67-15 | Litigación estratégica de derechos humanos y causas de interés público | contenido | planificada |
+| 67-16 | Tribunal Europeo de Derechos Humanos y otros sistemas regionales: procedimiento y audiencias | contenido | planificada |
 | 67-17 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
 | 67-18 | Evaluación aplicada | cierre | planificada |
 | 67-19 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-43 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque G](../../docs/glosarios/bloque-G.md).
+46 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque G](../../docs/glosarios/bloque-G.md).
 
+- **[acceso a remedio](../../docs/glosarios/letra-a.md):** El derecho de las víctimas de abusos de empresas a obtener una solución real: reclamo, sanción o reparación.
 - **[agotamiento de los recursos internos](../../docs/glosarios/letra-a.md):** Exigencia de intentar primero todos los caminos judiciales del propio país antes de acudir a una instancia internacional.
-- **[allanamiento (ante la Corte Interamericana)](../../docs/glosarios/letra-a.md):** Cuando el Estado reconoce los hechos o su responsabilidad en un caso internacional.
+- **[ajuste razonable](../../docs/glosarios/letra-a.md):** Un cambio concreto y posible que se hace para que una persona con discapacidad pueda ejercer sus derechos en igualdad.
+- **[Alto Comisionado de las Naciones Unidas para los Derechos Humanos](../../docs/glosarios/letra-a.md):** El funcionario de la ONU y su oficina que se ocupan de promover y vigilar los derechos humanos.
 - **[amicus curiae](../../docs/glosarios/letra-a.md):** Un tercero que presenta un escrito al tribunal para ayudarle con su experiencia, sin ser parte del juicio.
-- **[Carta de la Organización de los Estados Americanos](../../docs/glosarios/letra-c.md):** El tratado que creó la OEA y define cómo funciona.
-- **[Comisión Interamericana de Derechos Humanos](../../docs/glosarios/letra-c.md):** Órgano americano que recibe denuncias de violaciones de derechos humanos y puede llevar casos a la Corte.
-- **[control de convencionalidad](../../docs/glosarios/letra-c.md):** Revisar que las leyes y actos internos respeten los tratados de derechos humanos, especialmente la Convención Americana.
-- **[Convención Americana sobre Derechos Humanos](../../docs/glosarios/letra-c.md):** Tratado principal del continente americano sobre derechos humanos, también llamado Pacto de San José.
-- **[Corte Interamericana de Derechos Humanos](../../docs/glosarios/letra-c.md):** Tribunal americano que juzga si un Estado violó la Convención Americana y ordena reparaciones.
-- **[cosa juzgada internacional](../../docs/glosarios/letra-c.md):** El caso ya resuelto por un tribunal internacional no se vuelve a discutir igual.
-- **[deber de adoptar disposiciones de derecho interno](../../docs/glosarios/letra-d.md):** La obligación del Estado de cambiar sus leyes o prácticas para que los derechos se puedan cumplir.
-- **[derecho a la verdad](../../docs/glosarios/letra-d.md):** Derecho de las víctimas y de la sociedad a conocer lo que ocurrió en graves violaciones de derechos humanos.
-- **[desaparición forzada](../../docs/glosarios/letra-d.md):** Cuando agentes del Estado o personas con su apoyo privan de libertad a alguien y niegan saber dónde está.
-- **[ejecución extrajudicial](../../docs/glosarios/letra-e.md):** Matar a una persona por orden o con apoyo del Estado, sin juicio ni proceso legal.
-- **[estándar interamericano](../../docs/glosarios/letra-e.md):** Lo que la jurisprudencia de la Corte Interamericana exige a los Estados en un tema.
-- **[excepción preliminar](../../docs/glosarios/letra-e.md):** Alegación del Estado, al inicio de un caso internacional, para que no se examine el fondo.
-- **[garantías de no repetición](../../docs/glosarios/letra-g.md):** Medidas para que lo ocurrido no vuelva a pasar.
-- **[indemnización compensatoria](../../docs/glosarios/letra-i.md):** Dinero que se paga a la víctima por los daños sufridos.
-- **[informe de admisibilidad](../../docs/glosarios/letra-i.md):** Decisión de la Comisión sobre si una petición cumple los requisitos para ser examinada.
-- **[informe de fondo](../../docs/glosarios/letra-i.md):** Documento de la Comisión que decide si el Estado violó derechos y recomienda qué hacer.
-- **[ley de amnistía](../../docs/glosarios/letra-l.md):** Una ley que perdona delitos del pasado, de modo que no se castigue a sus autores.
+- **[apátrida](../../docs/glosarios/letra-a.md):** Persona a la que ningún país reconoce como nacional.
+- **[capacidad jurídica (derechos humanos)](../../docs/glosarios/letra-c.md):** El reconocimiento de que toda persona, también con discapacidad, puede decidir y actuar en el derecho.
+- **[Carta de las Naciones Unidas](../../docs/glosarios/letra-c.md):** El tratado fundacional de la ONU, que fija sus objetivos y órganos.
+- **[Carta Internacional de Derechos Humanos](../../docs/glosarios/letra-c.md):** El conjunto de los textos básicos de la ONU sobre derechos humanos.
+- **[comité de tratados](../../docs/glosarios/letra-c.md):** Grupo de personas expertas que vigila si los países cumplen un tratado de derechos humanos.
+- **[comunicación individual](../../docs/glosarios/letra-c.md):** Reclamo que una persona presenta ante un comité internacional cuando dice que su país violó sus derechos.
+- **[Consejo de Derechos Humanos](../../docs/glosarios/letra-c.md):** El órgano de la ONU formado por Estados que vigila la situación de los derechos humanos en el mundo.
+- **[debida diligencia empresarial](../../docs/glosarios/letra-d.md):** Revisar con cuidado si la actividad de una empresa puede dañar derechos de otros y actuar para evitarlo.
+- **[debida diligencia en derechos humanos](../../docs/glosarios/letra-d.md):** Revisar con anticipación si la actividad de una empresa puede dañar derechos, y actuar para evitarlo.
+- **[Declaración Universal de Derechos Humanos](../../docs/glosarios/letra-d.md):** Documento de las Naciones Unidas que enumera los derechos de todas las personas; es una guía moral y política muy influyente.
+- **[derechos de tercera generación](../../docs/glosarios/letra-d.md):** Derechos que se reconocen a las personas y grupos en conjunto, como vivir en un ambiente sano o a la paz.
+- **[derechos esenciales que emanan de la naturaleza humana](../../docs/glosarios/letra-d.md):** Expresión de la Constitución que reconoce derechos que existen aunque no estén todos escritos en ella.
+- **[derechos humanos](../../docs/glosarios/letra-d.md):** Derechos básicos que toda persona tiene por ser persona, sin que nadie se los tenga que conceder.
+- **[dictamen de comité](../../docs/glosarios/letra-d.md):** La decisión de un comité de la ONU sobre una queja individual.
+- **[discapacidad (enfoque de derechos)](../../docs/glosarios/letra-d.md):** Hoy se entiende que la discapacidad nace de las barreras que pone la sociedad, no solo de la condición de la persona.
+- **[discriminación contra la mujer](../../docs/glosarios/letra-d.md):** Cualquier trato que perjudique a las mujeres por ser mujeres y les impida ejercer sus derechos.
+- **[discriminación racial](../../docs/glosarios/letra-d.md):** Tratar peor a alguien por su raza, color, linaje u origen.
+- **[examen periódico universal](../../docs/glosarios/letra-e.md):** Revisión que hace el Consejo de Derechos Humanos de la ONU sobre cómo cada país cumple sus compromisos, por turnos.
+- **[indivisibilidad e interdependencia de los derechos](../../docs/glosarios/letra-i.md):** Los derechos humanos forman un conjunto: no se puede proteger bien unos si se dejan de lado los otros.
+- **[informe periódico](../../docs/glosarios/letra-i.md):** Un reporte que cada Estado entrega cada cierto tiempo para contar cómo cumple un tratado.
+- **[interés público (litigación)](../../docs/glosarios/letra-i.md):** Casos que se llevan a tribunales no solo por una persona, sino por un problema que afecta a muchas.
 - **[litigio estratégico](../../docs/glosarios/letra-l.md):** Llevar un caso a tribunales para lograr cambios que beneficien a muchas personas.
-- **[medida cautelar](../../docs/glosarios/letra-m.md):** Orden urgente para evitar un daño grave e irreparable mientras se resuelve un asunto.
-- **[medidas de satisfacción](../../docs/glosarios/letra-m.md):** Reparaciones no económicas que reconocen el daño, como disculpas públicas o recordatorios.
-- **[medidas provisionales](../../docs/glosarios/letra-m.md):** Órdenes urgentes de la Corte Interamericana para evitar un daño grave e irreparable a personas.
-- **[obligación de investigar, juzgar y sancionar](../../docs/glosarios/letra-o.md):** Deber del Estado de investigar las violaciones graves y castigar a los responsables.
-- **[obligación de respeto y garantía](../../docs/glosarios/letra-o.md):** Deber del Estado de no violar los derechos y de asegurar que las personas puedan ejercerlos.
-- **[opinión consultiva](../../docs/glosarios/letra-o.md):** Respuesta de un tribunal internacional a una consulta jurídica, sin resolver un conflicto concreto.
-- **[Organización de los Estados Americanos](../../docs/glosarios/letra-o.md):** Organización regional de países del continente americano, de la cual depende el sistema interamericano de derechos humanos.
-- **[Pacto de San José](../../docs/glosarios/letra-p.md):** Otro nombre de la Convención Americana sobre Derechos Humanos.
-- **[petición individual](../../docs/glosarios/letra-p.md):** Denuncia que una persona o grupo presenta ante la Comisión Interamericana por una violación de derechos humanos.
+- **[observación general](../../docs/glosarios/letra-o.md):** Un texto en que un comité de expertos explica cómo entiende un derecho de un tratado.
+- **[observaciones finales](../../docs/glosarios/letra-o.md):** Las conclusiones y recomendaciones que un comité da a un Estado después de revisar su informe.
+- **[Pacto Internacional de Derechos Civiles y Políticos](../../docs/glosarios/letra-p.md):** Tratado que protege libertades como la vida, la expresión, el debido proceso y la participación política.
+- **[Pacto Internacional de Derechos Económicos, Sociales y Culturales](../../docs/glosarios/letra-p.md):** Tratado que protege derechos como la salud, la educación, el trabajo y la seguridad social.
+- **[plan nacional de empresas y derechos humanos](../../docs/glosarios/letra-p.md):** Un documento del Estado que fija cómo exigirá a las empresas respetar derechos humanos.
 - **[principio de igualdad y no discriminación](../../docs/glosarios/letra-p.md):** Nadie puede ser tratado peor por razones como su origen, sexo, religión o condición, sin una razón válida.
+- **[principio de no devolución](../../docs/glosarios/letra-p.md):** Prohíbe enviar a una persona de vuelta a un país donde corre peligro de persecución o tortura.
 - **[principio pro persona](../../docs/glosarios/letra-p.md):** Cuando hay dudas sobre qué norma aplicar, se elige la que protege mejor a la persona.
-- **[prohibición de tortura y tratos crueles](../../docs/glosarios/letra-p.md):** Está prohibido torturar y dar tratos crueles o degradantes a cualquier persona, sin excepciones.
-- **[Protocolo de San Salvador](../../docs/glosarios/letra-p.md):** Tratado americano que agrega derechos económicos, sociales y culturales a la Convención Americana.
-- **[pueblos indígenas](../../docs/glosarios/letra-p.md):** Comunidades originarias que existían antes del Estado y tienen una cultura e identidad propias.
-- **[rehabilitación](../../docs/glosarios/letra-r.md):** Atención médica, psicológica o social para que las víctimas se recuperen del daño sufrido.
-- **[reparación integral](../../docs/glosarios/letra-r.md):** Conjunto de medidas para compensar y remediar el daño a una víctima, no solo con dinero.
-- **[restitución](../../docs/glosarios/letra-r.md):** Reparación que intenta devolver a la víctima a la situación en que estaba antes de la violación.
+- **[principios rectores sobre empresas y derechos humanos](../../docs/glosarios/letra-p.md):** Reglas de la ONU que dicen que las empresas también deben evitar dañar los derechos de las personas.
+- **[procedimientos especiales](../../docs/glosarios/letra-p.md):** Expertos de la ONU encargados de vigilar un tema o un país de derechos humanos y de informar sobre él.
+- **[progresividad y no regresividad](../../docs/glosarios/letra-p.md):** Los derechos deben ir mejorando con el tiempo, y el Estado no puede quitar sin buenas razones lo que ya se logró.
+- **[protocolo facultativo](../../docs/glosarios/letra-p.md):** Un tratado adicional que agrega algo a otro tratado, y que cada Estado decide si acepta o no.
+- **[refugiado](../../docs/glosarios/letra-r.md):** Persona que huyó de su país por un temor fundado de ser perseguida y no puede volver.
+- **[relator especial](../../docs/glosarios/letra-r.md):** Un experto independiente de la ONU que estudia un tema o un país en derechos humanos y publica informes.
 - **[restricción legítima de derechos](../../docs/glosarios/letra-r.md):** Una limitación a un derecho que sí es aceptable porque cumple condiciones estrictas.
-- **[solución amistosa](../../docs/glosarios/letra-s.md):** Acuerdo al que llegan la víctima y el Estado, con ayuda de la Comisión, para cerrar el caso.
-- **[supervisión de cumplimiento](../../docs/glosarios/letra-s.md):** Seguimiento que hace un tribunal para comprobar que el Estado cumple lo que ordenó en su sentencia.
-- **[suspensión de garantías](../../docs/glosarios/letra-s.md):** La posibilidad, en emergencias graves, de limitar temporalmente algunos derechos, con reglas estrictas.
+- **[soft law](../../docs/glosarios/letra-s.md):** Reglas o recomendaciones internacionales que no obligan jurídicamente, pero orientan la conducta de los países.
+- **[trabajador migrante](../../docs/glosarios/letra-t.md):** Persona que viaja a otro país para trabajar o que trabaja en un país que no es el suyo.
+- **[universalidad de los derechos humanos](../../docs/glosarios/letra-u.md):** La idea de que todas las personas tienen derechos humanos, sin importar dónde nacieron o quiénes son.
 - **[víctima (derechos humanos)](../../docs/glosarios/letra-v.md):** La persona cuyos derechos humanos fueron vulnerados, y a veces también sus familiares.
 
 ## 🧪 Práctica y cierre
@@ -269,8 +272,10 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 - [Internacional y derechos humanos](../../rutas/internacional.md)
 - [Pueblos indígenas y derechos de grupos](../../rutas/pueblos-indigenas.md)
+- [Género y no discriminación](../../rutas/genero-no-discriminacion.md)
 - [Defensor de la niñez](../../rutas/defensor-ninez.md)
 - [Derechos humanos y litigio de interés público](../../rutas/derechos-humanos.md)
+- [Abogado migratorio](../../rutas/abogado-migratorio.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

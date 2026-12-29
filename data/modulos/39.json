@@ -1,90 +1,90 @@
 {
- "de_que_trata": "Este módulo mira el delito desde ciencias que no son el Derecho, para entender mejor lo que el Derecho regula. Empieza por la criminología: qué estudia, con qué métodos y cuáles son sus grandes escuelas y teorías, desde las que buscan causas hasta la criminología crítica y la política criminal. Sigue con la estadística criminal y la cifra negra, que recuerda que lo registrado no es todo lo ocurrido, y con la prevención del delito y la seguridad ciudadana.\n\nLa segunda parte se centra en las personas. La victimología estudia a las víctimas y sus tipologías; la victimización secundaria muestra cómo el propio proceso puede dañar. La psicología del testimonio y la memoria explica por qué un relato sincero puede ser inexacto, y los peritajes psicológicos y psiquiátricos muestran qué pueden aportar al juicio, incluida la imputabilidad y la salud mental.\n\nLa tercera parte trata temas aplicados: credibilidad del relato y declaración de menores, perfilación criminal y sus límites, violencia intrafamiliar y de género, reinserción social y desistimiento. Cierra con la justicia restaurativa, que propone encuentros, círculos y mediación como complemento al proceso penal.\n\nEl lector sale con herramientas para discutir con datos y conceptos, no solo con intuiciones.",
- "por_que_aqui": "El módulo se apoya en Ley penal y teoría del delito: sin saber qué es la imputabilidad o la culpabilidad, el análisis de la salud mental en el proceso no se entiende. Por eso su único prerrequisito es ese módulo y puede estudiarse junto con el módulo de Medicina legal y ciencias forenses, que también trata peritajes.\n\nSe complementa con Ministerio Público, defensa, querellante y víctima, que trata los derechos de la víctima desde el proceso; con Responsabilidad penal adolescente y ejecución de penas, donde la reinserción es protagonista; y con Crimen organizado, que usa teorías sobre organizaciones criminales. También ayuda a Litigación penal, ya que la psicología del testimonio mejora el examen y el contraexamen.\n\nSu aporte propio es el de las ciencias sociales: ofrece datos y conceptos para evaluar con evidencia una ley o un programa de prevención, algo que el análisis jurídico por sí solo no hace.",
- "antes_de_empezar": "No se necesita formación en psicología ni en estadística. Se explican los conceptos al paso y se trabaja con ejemplos FICTICIOS. Sí conviene estar dispuesto a cuestionar ideas del sentido común sobre quién delinque y por qué.\n\nDos prácticas ayudan: leer cada cifra preguntando qué mide y qué no mide, y evitar etiquetas sobre las personas, porque el módulo advierte contra los estereotipos. Anotar siempre la fuente de cualquier dato, preferentemente un organismo oficial como el Instituto Nacional de Estadísticas o el Ministerio Público.",
+ "de_que_trata": "Este módulo muestra cómo la medicina y otras ciencias contribuyen a probar o descartar hechos. Parte por el Servicio Médico Legal: qué hace, cómo se organiza y qué tipos de informes entrega. Luego recorre el trabajo con la muerte: cómo se diagnostica, qué fenómenos aparecen en el cuerpo, cómo es una autopsia y qué distingue causa de mecanismo de muerte, dos conceptos que el módulo mantiene separados para no mezclar lo médico con lo jurídico. Se suman la lesionología, que estudia lesiones y cómo se producen, y las asfixias y muertes violentas.\n\nLa segunda parte trata de ciencias que identifican y comparan: toxicología, genética forense y perfiles de ADN, bases de datos genéticas y su regulación, antropología forense y odontología. Cada una se explica con un caso FICTICIO sencillo que muestra qué pregunta responde y qué no.\n\nLa tercera parte se ocupa de personas vivas: peritaje sexológico, examen de víctimas de delitos sexuales, peritaje de lesiones, examen de detenidos, Protocolo de Estambul y documentación de la tortura. Se pone el acento en el trato respetuoso y en el registro riguroso.\n\nEl módulo cierra comparando la investigación médico-legal de la muerte en Chile con modelos como el coroner y el inquest, para ver otras formas de organizar la misma función.",
+ "por_que_aqui": "El módulo sigue a Criminalística porque ambos aportan prueba técnica: uno sobre objetos y escenas, este sobre cuerpos y sustancias. Depende de Policías e investigación criminal, que muestra cómo llega un caso al perito. Es útil haber visto el proceso penal para entender cuándo y cómo se incorpora un informe del Servicio Médico Legal.\n\nSe vincula con Psicología jurídica, victimología y criminología, donde se examina la experiencia de la víctima y los peritajes psicológicos; con Crimen organizado y delitos complejos, por la identificación de restos y los perfiles genéticos; y con Derecho penal especial, porque la causa de una muerte o la gravedad de una lesión definen qué delito se discute.\n\nUn punto de encuentro con los módulos de derechos humanos del Bloque G es la documentación de la tortura: aquí se aprende cómo se examina y se registra, y allá cómo se exige responsabilidad al Estado.",
+ "antes_de_empezar": "Se necesita muy poca biología: se explican los términos al paso. Lo importante es tolerar temas duros, como la muerte y la violencia sexual, con respeto y distancia profesional. Si una clase te resulta difícil, avanza con pausas y vuelve a ella.\n\nAnte cualquier informe, pregúntate dos cosas: qué afirma y qué no puede afirmar. Registra por escrito los límites de cada técnica. No se usan datos reales ni imágenes de personas; los ejemplos son FICTICIOS. Los protocolos concretos se verifican en la fuente oficial al desarrollar cada clase.",
  "conceptos_clave": [
   {
-   "titulo": "Cifra negra",
-   "texto": "Es la parte de los delitos que nunca se denuncia ni se registra. Imagina un iceberg: la estadística oficial muestra la punta. Una cifra baja de denuncias en un barrio FICTICIO puede significar poca delincuencia o poca confianza en denunciar."
+   "titulo": "Causa y mecanismo de muerte",
+   "texto": "La causa es la enfermedad o lesión que inicia el proceso; el mecanismo es cómo ese proceso lleva a la muerte. Una herida (causa) puede producir una hemorragia (mecanismo). Distinguirlos evita confundir lo que ocurrió con cómo ocurrió."
   },
   {
-   "titulo": "Teorías explicativas",
-   "texto": "Cada escuela propone causas distintas: algo de la persona, del entorno, de las oportunidades o del poder. Ninguna lo explica todo; se usan como lentes que muestran aspectos diferentes de un mismo fenómeno."
+   "titulo": "Alcance de la pericia",
+   "texto": "Una pericia responde preguntas acotadas. Un perfil de ADN puede mostrar compatibilidad con una persona; no dice por sí solo cómo llegó ese material allí. Un informe FICTICIO sobre una lesión puede describir su mecanismo sin determinar quién la causó."
   },
   {
-   "titulo": "Victimización secundaria",
-   "texto": "Es el daño adicional que una víctima sufre al interactuar con el sistema: repetir su relato, ser cuestionada o esperar sin información. Buenas prácticas buscan reducirla con trato digno y con menos repeticiones."
+   "titulo": "Bases de datos genéticas",
+   "texto": "Guardan perfiles para comparar y ayudar a identificar. Su uso exige reglas claras sobre quién accede, por cuánto tiempo y con qué fines, porque afectan la privacidad genética. Qué dice la norma vigente se verifica en la fuente oficial."
   },
   {
-   "titulo": "Memoria y testimonio",
-   "texto": "Recordar no es reproducir un video: la memoria se reconstruye y puede alterarse con el tiempo o con preguntas sugestivas. Por eso un testigo sincero puede equivocarse, y por eso importa cómo se le entrevista."
+   "titulo": "Examen de personas vivas",
+   "texto": "El examen de una víctima o de una persona detenida debe respetar su dignidad y documentar con detalle. Un buen informe describe lesiones, relato y compatibilidad sin emitir juicios fuera de su competencia."
   },
   {
-   "titulo": "Justicia restaurativa",
-   "texto": "Propone reparar el daño y reconstruir relaciones mediante encuentros voluntarios entre víctima y ofensor. No sustituye automáticamente al proceso penal; exige voluntariedad, seguridad y supervisión."
+   "titulo": "Protocolo de Estambul",
+   "texto": "Es un manual internacional para documentar de manera adecuada posibles casos de tortura. Enseña a registrar el relato, el examen físico y psicológico y a evaluar si los hallazgos son consistentes con lo relatado."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que la criminología busca justificar el delito.",
-   "correccion": "Busca comprender y orientar políticas; comprender no es excusar."
+   "error": "Creer que la autopsia siempre determina quién causó la muerte.",
+   "correccion": "Determina causas y mecanismos médicos; la autoría se discute con el resto de la prueba."
   },
   {
-   "error": "Usar estadísticas sin preguntarse qué se mide.",
-   "correccion": "Hay que distinguir denuncias, detenciones y encuestas de victimización."
+   "error": "Interpretar una compatibilidad genética como certeza total.",
+   "correccion": "Se expresa en términos estadísticos y depende de la calidad de la muestra y de la cadena de custodia."
   },
   {
-   "error": "Tratar un perfil criminal como prueba.",
-   "correccion": "La perfilación orienta hipótesis, pero tiene límites y no prueba autoría."
+   "error": "Pensar que el SML y la medicina legal son sinónimos.",
+   "correccion": "El Servicio Médico Legal es una institución; la medicina legal es la disciplina que también practican otros peritos."
   },
   {
-   "error": "Suponer que un niño o niña miente si su relato cambia.",
-   "correccion": "Los cambios pueden deberse a la memoria, al trauma o a la forma de preguntar; por eso se usan entrevistas especializadas."
+   "error": "Usar lenguaje de culpabilidad en un informe médico.",
+   "correccion": "El informe describe hallazgos y compatibilidad; la valoración jurídica corresponde al tribunal."
   },
   {
-   "error": "Pensar que enfermedad mental equivale a inimputabilidad.",
-   "correccion": "Se evalúa caso a caso y con peritajes; el tribunal decide."
+   "error": "Ignorar los límites de un peritaje cuando favorece a nuestra tesis.",
+   "correccion": "Se exponen siempre los límites, porque el contraexamen los encontrará."
   },
   {
-   "error": "Considerar la justicia restaurativa como un trámite que se impone.",
-   "correccion": "Requiere voluntad libre y condiciones de seguridad para la víctima."
+   "error": "Confundir investigación de muerte con atribución de responsabilidad penal.",
+   "correccion": "La primera busca esclarecer qué pasó; la segunda es una decisión posterior del tribunal."
   }
  ],
  "al_terminar": [
-  "Podrás comparar las principales escuelas y teorías criminológicas con ejemplos FICTICIOS.",
-  "Podrás interpretar estadística criminal y explicar la cifra negra.",
-  "Podrás describir tipologías de víctimas y medidas para reducir la victimización secundaria.",
-  "Podrás explicar cómo funcionan la memoria y el testimonio y qué errores son frecuentes.",
-  "Podrás indicar qué puede y qué no puede aportar un peritaje psicológico o psiquiátrico.",
-  "Podrás reconocer los límites de la perfilación criminal.",
-  "Podrás explicar los fundamentos de la reinserción social y de la justicia restaurativa."
+  "Podrás explicar qué hace el Servicio Médico Legal y qué tipos de informes entrega.",
+  "Podrás distinguir causa y mecanismo de muerte en un caso FICTICIO.",
+  "Podrás describir los pasos y los límites de una autopsia médico legal.",
+  "Podrás explicar qué aportan toxicología, ADN, antropología y odontología a una investigación.",
+  "Podrás identificar las condiciones éticas y técnicas del examen de personas vivas.",
+  "Podrás explicar el Protocolo de Estambul y su uso en la documentación de la tortura.",
+  "Podrás comparar el sistema chileno de investigación de muertes con el coroner y el inquest."
  ],
- "como_estudiar": "Divide el estudio en tres bloques: criminología y datos, víctimas y testimonio, y aplicaciones como violencia, reinserción y justicia restaurativa. Tras cada bloque, escribe una página que responda: qué idea cambió mi visión y qué dato necesitaría para sostenerla.\n\nEn el laboratorio adversarial busca sesgos al describir a quien delinque, al leer una cifra de denuncias como si fuera la cifra real de delitos y al presentar un perfil como si probara autoría. Si una IA redacta una descripción de «perfil de delincuente», analiza qué estereotipos introduce. Resuelve la evaluación aplicada con un caso FICTICIO que combine víctima, testigo y peritaje, y cierra con la integración. Cada dato estadístico se cita desde un organismo oficial, con fecha.",
+ "como_estudiar": "Estudia primero la institución y la muerte, luego las ciencias de identificación y por último las personas vivas. Después de cada clase, escribe una línea con lo que la pericia puede afirmar y otra con lo que no puede afirmar. Al final, junta esas líneas en un cuadro comparativo.\n\nEn el laboratorio adversarial trabaja con informes FICTICIOS defectuosos: una conclusión que atribuye autoría, un perfil genético presentado como certeza, un examen de persona detenida sin descripción de lesiones. Marca cada defecto y reescribe la frase con el alcance correcto. Si una IA explica una técnica forense, contrasta con la fuente oficial. Resuelve la evaluación aplicada y la integración, y verifica protocolos y regulación antes de citar.",
  "fuentes": [
   {
-   "nombre": "Instituto Nacional de Estadísticas",
-   "descripcion": "Fuentes y metodología de encuestas y registros.",
-   "url": "https://www.ine.gob.cl"
-  },
-  {
-   "nombre": "Ministerio Público: Fiscalía de Chile",
-   "descripcion": "Estadísticas de denuncias y de casos.",
-   "url": "https://www.fiscaliadechile.cl"
+   "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
+   "descripcion": "Normas sobre peritajes, bases de datos genéticas y organización forense, con texto vigente y fecha de consulta.",
+   "url": "https://www.bcn.cl/leychile"
   },
   {
    "nombre": "Servicio Médico Legal",
-   "descripcion": "Peritajes psiquiátricos y psicológicos forenses.",
+   "descripcion": "Organización, funciones e informes del organismo.",
    "url": "https://www.sml.gob.cl"
   },
   {
-   "nombre": "Gendarmería de Chile",
-   "descripcion": "Reinserción social y programas de intervención.",
-   "url": "https://www.gendarmeria.gob.cl"
+   "nombre": "Oficina del Alto Comisionado de la ONU para los Derechos Humanos",
+   "descripcion": "Protocolo de Estambul y estándares sobre documentación de la tortura.",
+   "url": "https://www.ohchr.org"
   },
   {
-   "nombre": "Defensoría de la Niñez",
-   "descripcion": "Derechos de niños, niñas y adolescentes y declaración en juicio.",
-   "url": "https://www.defensorianinez.cl"
+   "nombre": "Ministerio Público: Fiscalía de Chile",
+   "descripcion": "Relación entre investigación penal y peritajes médico legales.",
+   "url": "https://www.fiscaliadechile.cl"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Sentencias que valoran pericias médico-legales y genéticas, con tribunal, rol y fecha.",
+   "url": "https://www.pjud.cl"
   }
  ]
 }

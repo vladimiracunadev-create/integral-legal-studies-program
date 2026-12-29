@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 39 · Psicología jurídica, victimología y criminología
+# Módulo 39 · Medicina legal y ciencias forenses
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -22,84 +22,84 @@
 
 ## 🎯 Objetivo
 
-Integrar los aportes de la psicología, la victimología y la criminología a la comprensión del delito.
+Comprender el aporte de la medicina legal y las ciencias forenses a la prueba pericial.
 
 ## 📖 De qué trata
 
-Reúne criminología, victimología y psicología jurídica: teorías sobre el delito, prevención, estadística, victimización, memoria y testimonio, peritajes psicológicos y reinserción. Sirve para comprender el delito y a las personas involucradas más allá de la norma.
+Presenta la medicina legal y las ciencias forenses: tanatología, autopsia, lesiones, toxicología, genética, antropología, odontología y peritajes de víctimas y detenidos. Sirve para leer con criterio un informe del Servicio Médico Legal y detectar sus límites.
 
-Este módulo mira el delito desde ciencias que no son el Derecho, para entender mejor lo que el Derecho regula. Empieza por la criminología: qué estudia, con qué métodos y cuáles son sus grandes escuelas y teorías, desde las que buscan causas hasta la criminología crítica y la política criminal. Sigue con la estadística criminal y la cifra negra, que recuerda que lo registrado no es todo lo ocurrido, y con la prevención del delito y la seguridad ciudadana.
+Este módulo muestra cómo la medicina y otras ciencias contribuyen a probar o descartar hechos. Parte por el Servicio Médico Legal: qué hace, cómo se organiza y qué tipos de informes entrega. Luego recorre el trabajo con la muerte: cómo se diagnostica, qué fenómenos aparecen en el cuerpo, cómo es una autopsia y qué distingue causa de mecanismo de muerte, dos conceptos que el módulo mantiene separados para no mezclar lo médico con lo jurídico. Se suman la lesionología, que estudia lesiones y cómo se producen, y las asfixias y muertes violentas.
 
-La segunda parte se centra en las personas. La victimología estudia a las víctimas y sus tipologías; la victimización secundaria muestra cómo el propio proceso puede dañar. La psicología del testimonio y la memoria explica por qué un relato sincero puede ser inexacto, y los peritajes psicológicos y psiquiátricos muestran qué pueden aportar al juicio, incluida la imputabilidad y la salud mental.
+La segunda parte trata de ciencias que identifican y comparan: toxicología, genética forense y perfiles de ADN, bases de datos genéticas y su regulación, antropología forense y odontología. Cada una se explica con un caso FICTICIO sencillo que muestra qué pregunta responde y qué no.
 
-La tercera parte trata temas aplicados: credibilidad del relato y declaración de menores, perfilación criminal y sus límites, violencia intrafamiliar y de género, reinserción social y desistimiento. Cierra con la justicia restaurativa, que propone encuentros, círculos y mediación como complemento al proceso penal.
+La tercera parte se ocupa de personas vivas: peritaje sexológico, examen de víctimas de delitos sexuales, peritaje de lesiones, examen de detenidos, Protocolo de Estambul y documentación de la tortura. Se pone el acento en el trato respetuoso y en el registro riguroso.
 
-El lector sale con herramientas para discutir con datos y conceptos, no solo con intuiciones.
+El módulo cierra comparando la investigación médico-legal de la muerte en Chile con modelos como el coroner y el inquest, para ver otras formas de organizar la misma función.
 
 ![Recorrido de las clases del módulo 39](../../assets/modulos/modulo-39-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-El módulo se apoya en Ley penal y teoría del delito: sin saber qué es la imputabilidad o la culpabilidad, el análisis de la salud mental en el proceso no se entiende. Por eso su único prerrequisito es ese módulo y puede estudiarse junto con el módulo de Medicina legal y ciencias forenses, que también trata peritajes.
+El módulo sigue a Criminalística porque ambos aportan prueba técnica: uno sobre objetos y escenas, este sobre cuerpos y sustancias. Depende de Policías e investigación criminal, que muestra cómo llega un caso al perito. Es útil haber visto el proceso penal para entender cuándo y cómo se incorpora un informe del Servicio Médico Legal.
 
-Se complementa con Ministerio Público, defensa, querellante y víctima, que trata los derechos de la víctima desde el proceso; con Responsabilidad penal adolescente y ejecución de penas, donde la reinserción es protagonista; y con Crimen organizado, que usa teorías sobre organizaciones criminales. También ayuda a Litigación penal, ya que la psicología del testimonio mejora el examen y el contraexamen.
+Se vincula con Psicología jurídica, victimología y criminología, donde se examina la experiencia de la víctima y los peritajes psicológicos; con Crimen organizado y delitos complejos, por la identificación de restos y los perfiles genéticos; y con Derecho penal especial, porque la causa de una muerte o la gravedad de una lesión definen qué delito se discute.
 
-Su aporte propio es el de las ciencias sociales: ofrece datos y conceptos para evaluar con evidencia una ley o un programa de prevención, algo que el análisis jurídico por sí solo no hace.
+Un punto de encuentro con los módulos de derechos humanos del Bloque G es la documentación de la tortura: aquí se aprende cómo se examina y se registra, y allá cómo se exige responsabilidad al Estado.
 
 ## 🧰 Antes de empezar
 
-No se necesita formación en psicología ni en estadística. Se explican los conceptos al paso y se trabaja con ejemplos FICTICIOS. Sí conviene estar dispuesto a cuestionar ideas del sentido común sobre quién delinque y por qué.
+Se necesita muy poca biología: se explican los términos al paso. Lo importante es tolerar temas duros, como la muerte y la violencia sexual, con respeto y distancia profesional. Si una clase te resulta difícil, avanza con pausas y vuelve a ella.
 
-Dos prácticas ayudan: leer cada cifra preguntando qué mide y qué no mide, y evitar etiquetas sobre las personas, porque el módulo advierte contra los estereotipos. Anotar siempre la fuente de cualquier dato, preferentemente un organismo oficial como el Instituto Nacional de Estadísticas o el Ministerio Público.
+Ante cualquier informe, pregúntate dos cosas: qué afirma y qué no puede afirmar. Registra por escrito los límites de cada técnica. No se usan datos reales ni imágenes de personas; los ejemplos son FICTICIOS. Los protocolos concretos se verifican en la fuente oficial al desarrollar cada clase.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-39-01"></a>
-- **39-01 · Criminología: objeto, método y escuelas** — Explica qué estudia la criminología, con qué métodos lo hace y cuáles son sus escuelas, desde las clásicas hasta las modernas. Sirve para ubicar cada teoría en su época y entender que describe el delito como fenómeno social, no como norma.  
+- **39-01 · Servicio Médico Legal: organización y funciones** — Presenta qué hace el Servicio Médico Legal, cómo se organiza y qué tipos de informes entrega a fiscales y tribunales. Sirve para saber a quién se le pide cada peritaje y qué valor tiene su respuesta.  
   <sub>[← 38-18](modulo-38.md#clase-38-18) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-02 →](#clase-39-02)</sub>
 <a id="clase-39-02"></a>
-- **39-02 · Teorías explicativas del delito** — Compara las grandes explicaciones del delito, como las biológicas, psicológicas y sociales, y las preguntas que cada una intenta responder. Enseña a reconocer qué evidencia apoya a cada teoría y por qué ninguna explica todos los casos.  
+- **39-02 · Tanatología: diagnóstico de muerte y fenómenos cadavéricos** — Explica cómo se constata científicamente la muerte y qué cambios aparecen en el cuerpo con el paso del tiempo. Enseña por qué esos fenómenos ayudan a estimar la hora de la muerte, pero solo con un margen de incertidumbre.  
   <sub>[← 39-01](#clase-39-01) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-03 →](#clase-39-03)</sub>
 <a id="clase-39-03"></a>
-- **39-03 · Criminología crítica y política criminal** — Explica cómo la criminología crítica cuestiona quién define qué es delito y cómo se persigue, y cómo la política criminal convierte esos debates en decisiones públicas. Sirve para analizar con espíritu crítico una propuesta de endurecer o suavizar las penas.  
+- **39-03 · Autopsia médico legal y su protocolo** — Describe las etapas de una autopsia médico legal, desde el examen externo hasta el interno y la toma de muestras. Enseña a leer el protocolo de autopsia y a entender para qué sirve cada parte del informe.  
   <sub>[← 39-02](#clase-39-02) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-04 →](#clase-39-04)</sub>
 <a id="clase-39-04"></a>
-- **39-04 · Estadística criminal y cifra negra** — Explica por qué las cifras oficiales de delitos muestran solo una parte de lo ocurrido y qué es la cifra negra. Enseña a leer una estadística y a comparar denuncias con encuestas de victimización sin sacar conclusiones apresuradas.  
+- **39-04 · Causas y mecanismos de muerte** — Distingue la causa de la muerte, que es la lesión o enfermedad que la origina, del mecanismo, que es el modo en que el cuerpo deja de funcionar. Con un ejemplo FICTICIO muestra por qué esa diferencia importa al leer un informe.  
   <sub>[← 39-03](#clase-39-03) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-05 →](#clase-39-05)</sub>
 <a id="clase-39-05"></a>
-- **39-05 · Prevención del delito y seguridad ciudadana** — Compara las estrategias de prevención, como la situacional, la social y la comunitaria, y el papel de la seguridad ciudadana. Enseña a evaluar si un programa tiene evidencia de que funciona antes de darlo por bueno.  
+- **39-05 · Lesionología y mecanismos de lesión** — Explica cómo se clasifican las lesiones según el objeto que las produce, como golpes, cortes o proyectiles, y qué rasgos permiten reconocer cada tipo. Enseña a describir una lesión con precisión y a inferir con cautela cómo se produjo.  
   <sub>[← 39-04](#clase-39-04) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-06 →](#clase-39-06)</sub>
 <a id="clase-39-06"></a>
-- **39-06 · Victimología y tipologías de víctimas** — Explica cómo la victimología estudia a la víctima, su rol en el hecho y sus necesidades, y las clasificaciones que se han propuesto. Enseña a usar esas tipologías sin culpar a la víctima ni reducirla a una categoría.  
+- **39-06 · Asfixias y muertes violentas** — Presenta las distintas formas de asfixia y los hallazgos que las caracterizan, junto con el examen de muertes violentas. Enseña a distinguir lo que el examen médico puede indicar de lo que depende de la investigación del lugar.  
   <sub>[← 39-05](#clase-39-05) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-07 →](#clase-39-07)</sub>
 <a id="clase-39-07"></a>
-- **39-07 · Victimización secundaria** — Explica cómo el trato recibido durante la denuncia, la investigación y el juicio puede causar un daño adicional a la víctima. Enseña prácticas para evitarlo, como reducir repeticiones del relato y brindar información clara y respetuosa.  
+- **39-07 · Toxicología forense** — Explica cómo se buscan y se miden sustancias, como alcohol, drogas o venenos, en muestras de una persona. Enseña a leer un resultado: qué significa una cantidad detectada y por qué no siempre prueba que la sustancia causó el hecho.  
   <sub>[← 39-06](#clase-39-06) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-08 →](#clase-39-08)</sub>
 <a id="clase-39-08"></a>
-- **39-08 · Psicología del testimonio y memoria** — Explica cómo funciona la memoria al recordar un hecho, qué la deforma y por qué un testigo sincero puede equivocarse. Enseña a plantear preguntas que no sugieran la respuesta y a valorar un testimonio con cautela.  
+- **39-08 · Genética forense y perfiles de ADN** — Explica cómo se obtiene un perfil genético a partir de una muestra biológica y cómo se compara con el de una persona. Enseña a interpretar una coincidencia y a distinguir una muestra bien tomada de una contaminada.  
   <sub>[← 39-07](#clase-39-07) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-09 →](#clase-39-09)</sub>
 <a id="clase-39-09"></a>
-- **39-09 · Peritajes psicológicos y psiquiátricos forenses** — Explica qué puede aportar un psicólogo o un psiquiatra forense al proceso y qué preguntas puede responder. Enseña a leer esos informes distinguiendo lo que se observó de lo que se interpreta.  
+- **39-09 · Bases de datos genéticas y su regulación** — Explica para qué se almacenan perfiles genéticos, qué clases de registros existen y por qué su uso exige reglas claras sobre quién accede y cuánto se conservan. Con un ejemplo FICTICIO muestra el equilibrio entre la investigación y la privacidad; el régimen vigente se verifica en la fuente oficial al desarrollar la clase.  
   <sub>[← 39-08](#clase-39-08) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-10 →](#clase-39-10)</sub>
 <a id="clase-39-10"></a>
-- **39-10 · Imputabilidad y salud mental en el proceso penal** — Explica cómo la salud mental de una persona se relaciona con su responsabilidad penal y con las medidas que puede ordenar el tribunal. Distingue la enfermedad como diagnóstico de la imputabilidad como categoría jurídica, que decide el juez.  
+- **39-10 · Antropología forense e identificación de restos** — Explica cómo se identifica a una persona a partir de huesos o restos, estimando sexo, edad, estatura y rasgos individuales. Enseña por qué es clave en hallazgos antiguos o en catástrofes con muchas víctimas.  
   <sub>[← 39-09](#clase-39-09) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-11 →](#clase-39-11)</sub>
 <a id="clase-39-11"></a>
-- **39-11 · Credibilidad del relato y declaración de menores** — Explica los criterios con que se evalúa si un relato es consistente y cómo se escucha a niños, niñas y adolescentes con medidas de resguardo. Enseña que ninguna técnica prueba por sí sola la verdad y que su resultado es un antecedente más.  
+- **39-11 · Odontología forense** — Explica cómo la dentadura, que resiste al tiempo y al fuego, permite identificar a una persona comparando registros dentales. Enseña también para qué sirve en la estimación de la edad.  
   <sub>[← 39-10](#clase-39-10) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-12 →](#clase-39-12)</sub>
 <a id="clase-39-12"></a>
-- **39-12 · Perfilación criminal y sus límites** — Explica qué es una perfilación criminal, qué intenta inferir de la escena y por qué sus conclusiones son hipótesis y no pruebas. Con un ejemplo FICTICIO muestra cómo un perfil puede orientar la búsqueda y también inducir a error.  
+- **39-12 · Peritaje sexológico y examen de víctimas de delitos sexuales** — Presenta cómo se examina a una víctima de un delito sexual con respeto y sin revictimizar, y qué constataciones puede hacer el perito. Enseña que la ausencia de lesiones no desmiente un relato y que el examen se hace con consentimiento y protocolos de cuidado.  
   <sub>[← 39-11](#clase-39-11) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-13 →](#clase-39-13)</sub>
 <a id="clase-39-13"></a>
-- **39-13 · Violencia intrafamiliar y violencia de género** — Examina cómo el derecho penal aborda la violencia dentro de la familia y la violencia por razón de género, y qué diferencia a una de otra. Enseña a ver el ciclo de la violencia y por qué las medidas de protección de la víctima son tan importantes como la sanción.  
+- **39-13 · Peritaje de lesiones y examen de detenidos** — Explica cómo se constatan y describen las lesiones de una persona, incluidas las de quien ha sido detenido, y para qué sirve esa constatación. Enseña a distinguir una lesión previa de una posterior y a relacionarla con la versión de los hechos.  
   <sub>[← 39-12](#clase-39-12) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-14 →](#clase-39-14)</sub>
 <a id="clase-39-14"></a>
-- **39-14 · Reinserción social y desistimiento delictivo** — Explica qué factores ayudan a que una persona deje de delinquir y cómo se organiza la reinserción social tras una condena. Sirve para evaluar con evidencia qué programas apoyan ese proceso.  
+- **39-14 · Protocolo de Estambul y documentación de la tortura** — Explica qué es el Protocolo de Estambul, la guía internacional para investigar y documentar la tortura y otros malos tratos. Enseña qué signos físicos y psicológicos se registran y por qué la documentación cuidadosa es la base de cualquier denuncia posterior.  
   <sub>[← 39-13](#clase-39-13) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-15 →](#clase-39-15)</sub>
 <a id="clase-39-15"></a>
-- **39-15 · Justicia restaurativa: encuentros víctima-ofensor, círculos y mediación penal** — Compara los modelos que buscan reparar el daño mediante el diálogo entre víctima y ofensor, como los encuentros, los círculos y la mediación penal. Explica en qué casos pueden aplicarse, qué garantías necesitan y por qué no reemplazan sin más al proceso penal.  
+- **39-15 · Investigación médico-legal de la muerte y comparación con el coroner y el inquest** — Compara cómo se investiga la muerte sospechosa en un sistema con médico legista y fiscal, como el chileno, con el coroner y el inquest de otros países. Sirve para entender de dónde viene cada modelo y qué ventajas y límites tiene.  
   <sub>[← 39-14](#clase-39-14) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-16 →](#clase-39-16)</sub>
 <a id="clase-39-16"></a>
 - **39-16 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
@@ -113,52 +113,52 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 
 ## 💡 Conceptos clave
 
-### Cifra negra
+### Causa y mecanismo de muerte
 
-Es la parte de los delitos que nunca se denuncia ni se registra. Imagina un iceberg: la estadística oficial muestra la punta. Una cifra baja de denuncias en un barrio FICTICIO puede significar poca delincuencia o poca confianza en denunciar.
+La causa es la enfermedad o lesión que inicia el proceso; el mecanismo es cómo ese proceso lleva a la muerte. Una herida (causa) puede producir una hemorragia (mecanismo). Distinguirlos evita confundir lo que ocurrió con cómo ocurrió.
 
-### Teorías explicativas
+### Alcance de la pericia
 
-Cada escuela propone causas distintas: algo de la persona, del entorno, de las oportunidades o del poder. Ninguna lo explica todo; se usan como lentes que muestran aspectos diferentes de un mismo fenómeno.
+Una pericia responde preguntas acotadas. Un perfil de ADN puede mostrar compatibilidad con una persona; no dice por sí solo cómo llegó ese material allí. Un informe FICTICIO sobre una lesión puede describir su mecanismo sin determinar quién la causó.
 
-### Victimización secundaria
+### Bases de datos genéticas
 
-Es el daño adicional que una víctima sufre al interactuar con el sistema: repetir su relato, ser cuestionada o esperar sin información. Buenas prácticas buscan reducirla con trato digno y con menos repeticiones.
+Guardan perfiles para comparar y ayudar a identificar. Su uso exige reglas claras sobre quién accede, por cuánto tiempo y con qué fines, porque afectan la privacidad genética. Qué dice la norma vigente se verifica en la fuente oficial.
 
-### Memoria y testimonio
+### Examen de personas vivas
 
-Recordar no es reproducir un video: la memoria se reconstruye y puede alterarse con el tiempo o con preguntas sugestivas. Por eso un testigo sincero puede equivocarse, y por eso importa cómo se le entrevista.
+El examen de una víctima o de una persona detenida debe respetar su dignidad y documentar con detalle. Un buen informe describe lesiones, relato y compatibilidad sin emitir juicios fuera de su competencia.
 
-### Justicia restaurativa
+### Protocolo de Estambul
 
-Propone reparar el daño y reconstruir relaciones mediante encuentros voluntarios entre víctima y ofensor. No sustituye automáticamente al proceso penal; exige voluntariedad, seguridad y supervisión.
+Es un manual internacional para documentar de manera adecuada posibles casos de tortura. Enseña a registrar el relato, el examen físico y psicológico y a evaluar si los hallazgos son consistentes con lo relatado.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que la criminología busca justificar el delito. | Busca comprender y orientar políticas; comprender no es excusar. |
-| Usar estadísticas sin preguntarse qué se mide. | Hay que distinguir denuncias, detenciones y encuestas de victimización. |
-| Tratar un perfil criminal como prueba. | La perfilación orienta hipótesis, pero tiene límites y no prueba autoría. |
-| Suponer que un niño o niña miente si su relato cambia. | Los cambios pueden deberse a la memoria, al trauma o a la forma de preguntar; por eso se usan entrevistas especializadas. |
-| Pensar que enfermedad mental equivale a inimputabilidad. | Se evalúa caso a caso y con peritajes; el tribunal decide. |
-| Considerar la justicia restaurativa como un trámite que se impone. | Requiere voluntad libre y condiciones de seguridad para la víctima. |
+| Creer que la autopsia siempre determina quién causó la muerte. | Determina causas y mecanismos médicos; la autoría se discute con el resto de la prueba. |
+| Interpretar una compatibilidad genética como certeza total. | Se expresa en términos estadísticos y depende de la calidad de la muestra y de la cadena de custodia. |
+| Pensar que el SML y la medicina legal son sinónimos. | El Servicio Médico Legal es una institución; la medicina legal es la disciplina que también practican otros peritos. |
+| Usar lenguaje de culpabilidad en un informe médico. | El informe describe hallazgos y compatibilidad; la valoración jurídica corresponde al tribunal. |
+| Ignorar los límites de un peritaje cuando favorece a nuestra tesis. | Se exponen siempre los límites, porque el contraexamen los encontrará. |
+| Confundir investigación de muerte con atribución de responsabilidad penal. | La primera busca esclarecer qué pasó; la segunda es una decisión posterior del tribunal. |
 
 ## ✅ Al terminar podrás
 
-- Podrás comparar las principales escuelas y teorías criminológicas con ejemplos FICTICIOS.
-- Podrás interpretar estadística criminal y explicar la cifra negra.
-- Podrás describir tipologías de víctimas y medidas para reducir la victimización secundaria.
-- Podrás explicar cómo funcionan la memoria y el testimonio y qué errores son frecuentes.
-- Podrás indicar qué puede y qué no puede aportar un peritaje psicológico o psiquiátrico.
-- Podrás reconocer los límites de la perfilación criminal.
-- Podrás explicar los fundamentos de la reinserción social y de la justicia restaurativa.
+- Podrás explicar qué hace el Servicio Médico Legal y qué tipos de informes entrega.
+- Podrás distinguir causa y mecanismo de muerte en un caso FICTICIO.
+- Podrás describir los pasos y los límites de una autopsia médico legal.
+- Podrás explicar qué aportan toxicología, ADN, antropología y odontología a una investigación.
+- Podrás identificar las condiciones éticas y técnicas del examen de personas vivas.
+- Podrás explicar el Protocolo de Estambul y su uso en la documentación de la tortura.
+- Podrás comparar el sistema chileno de investigación de muertes con el coroner y el inquest.
 
 ## 📚 Cómo estudiar el módulo
 
-Divide el estudio en tres bloques: criminología y datos, víctimas y testimonio, y aplicaciones como violencia, reinserción y justicia restaurativa. Tras cada bloque, escribe una página que responda: qué idea cambió mi visión y qué dato necesitaría para sostenerla.
+Estudia primero la institución y la muerte, luego las ciencias de identificación y por último las personas vivas. Después de cada clase, escribe una línea con lo que la pericia puede afirmar y otra con lo que no puede afirmar. Al final, junta esas líneas en un cuadro comparativo.
 
-En el laboratorio adversarial busca sesgos al describir a quien delinque, al leer una cifra de denuncias como si fuera la cifra real de delitos y al presentar un perfil como si probara autoría. Si una IA redacta una descripción de «perfil de delincuente», analiza qué estereotipos introduce. Resuelve la evaluación aplicada con un caso FICTICIO que combine víctima, testigo y peritaje, y cierra con la integración. Cada dato estadístico se cita desde un organismo oficial, con fecha.
+En el laboratorio adversarial trabaja con informes FICTICIOS defectuosos: una conclusión que atribuye autoría, un perfil genético presentado como certeza, un examen de persona detenida sin descripción de lesiones. Marca cada defecto y reescribe la frase con el alcance correcto. Si una IA explica una técnica forense, contrasta con la fuente oficial. Resuelve la evaluación aplicada y la integración, y verifica protocolos y regulación antes de citar.
 
 ## 🏛️ Fuentes del módulo
 
@@ -166,11 +166,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Instituto Nacional de Estadísticas](https://www.ine.gob.cl) | Fuentes y metodología de encuestas y registros. |
-| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Estadísticas de denuncias y de casos. |
-| [Servicio Médico Legal](https://www.sml.gob.cl) | Peritajes psiquiátricos y psicológicos forenses. |
-| [Gendarmería de Chile](https://www.gendarmeria.gob.cl) | Reinserción social y programas de intervención. |
-| [Defensoría de la Niñez](https://www.defensorianinez.cl) | Derechos de niños, niñas y adolescentes y declaración en juicio. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Normas sobre peritajes, bases de datos genéticas y organización forense, con texto vigente y fecha de consulta. |
+| [Servicio Médico Legal](https://www.sml.gob.cl) | Organización, funciones e informes del organismo. |
+| [Oficina del Alto Comisionado de la ONU para los Derechos Humanos](https://www.ohchr.org) | Protocolo de Estambul y estándares sobre documentación de la tortura. |
+| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Relación entre investigación penal y peritajes médico legales. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias que valoran pericias médico-legales y genéticas, con tribunal, rol y fecha. |
 
 ## 🔗 Dónde encaja
 
@@ -178,7 +178,7 @@ Este módulo pertenece al [bloque D](../bloques/D/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 30 · Ley penal y teoría del delito](modulo-30.md)
+- [Módulo 37 · Policías e investigación criminal](modulo-37.md)
 
 ## 📚 Clases
 
@@ -186,76 +186,109 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 39-01 | Criminología: objeto, método y escuelas | contenido | planificada |
-| 39-02 | Teorías explicativas del delito | contenido | planificada |
-| 39-03 | Criminología crítica y política criminal | contenido | planificada |
-| 39-04 | Estadística criminal y cifra negra | contenido | planificada |
-| 39-05 | Prevención del delito y seguridad ciudadana | contenido | planificada |
-| 39-06 | Victimología y tipologías de víctimas | contenido | planificada |
-| 39-07 | Victimización secundaria | contenido | planificada |
-| 39-08 | Psicología del testimonio y memoria | contenido | planificada |
-| 39-09 | Peritajes psicológicos y psiquiátricos forenses | contenido | planificada |
-| 39-10 | Imputabilidad y salud mental en el proceso penal | contenido | planificada |
-| 39-11 | Credibilidad del relato y declaración de menores | contenido | planificada |
-| 39-12 | Perfilación criminal y sus límites | contenido | planificada |
-| 39-13 | Violencia intrafamiliar y violencia de género | contenido | planificada |
-| 39-14 | Reinserción social y desistimiento delictivo | contenido | planificada |
-| 39-15 | Justicia restaurativa: encuentros víctima-ofensor, círculos y mediación penal | contenido | planificada |
+| 39-01 | Servicio Médico Legal: organización y funciones | contenido | planificada |
+| 39-02 | Tanatología: diagnóstico de muerte y fenómenos cadavéricos | contenido | planificada |
+| 39-03 | Autopsia médico legal y su protocolo | contenido | planificada |
+| 39-04 | Causas y mecanismos de muerte | contenido | planificada |
+| 39-05 | Lesionología y mecanismos de lesión | contenido | planificada |
+| 39-06 | Asfixias y muertes violentas | contenido | planificada |
+| 39-07 | Toxicología forense | contenido | planificada |
+| 39-08 | Genética forense y perfiles de ADN | contenido | planificada |
+| 39-09 | Bases de datos genéticas y su regulación | contenido | planificada |
+| 39-10 | Antropología forense e identificación de restos | contenido | planificada |
+| 39-11 | Odontología forense | contenido | planificada |
+| 39-12 | Peritaje sexológico y examen de víctimas de delitos sexuales | contenido | planificada |
+| 39-13 | Peritaje de lesiones y examen de detenidos | contenido | planificada |
+| 39-14 | Protocolo de Estambul y documentación de la tortura | contenido | planificada |
+| 39-15 | Investigación médico-legal de la muerte y comparación con el coroner y el inquest | contenido | planificada |
 | 39-16 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
 | 39-17 | Evaluación aplicada | cierre | planificada |
 | 39-18 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-47 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+80 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
 
-- **[administración doble ciego del reconocimiento](../../docs/glosarios/letra-a.md):** Quien muestra las fotos tampoco sabe quién es el sospechoso.
-- **[cifra negra](../../docs/glosarios/letra-c.md):** Delitos que ocurren pero nunca llegan a conocerse.
-- **[criminología](../../docs/glosarios/letra-c.md):** Es el estudio científico del delito, de quienes lo cometen, de las víctimas y de cómo reacciona la sociedad.
-- **[desistimiento delictivo](../../docs/glosarios/letra-d.md):** Proceso por el cual alguien deja de delinquir.
-- **[efecto de anclaje](../../docs/glosarios/letra-e.md):** La primera cifra escuchada arrastra las estimaciones posteriores.
-- **[efecto de focalización en el arma](../../docs/glosarios/letra-e.md):** Un arma acapara la atención y se recuerdan peor otros detalles.
-- **[enajenación mental](../../docs/glosarios/letra-e.md):** Estado en que una persona no comprende ni controla lo que hace por grave enfermedad mental.
-- **[entrevista cognitiva](../../docs/glosarios/letra-e.md):** Forma de preguntar que ayuda a recordar sin sugerir respuestas.
-- **[entrevista investigativa](../../docs/glosarios/letra-e.md):** Conversación técnica para obtener el relato de una persona sin influir en él.
-- **[escuela clásica](../../docs/glosarios/letra-e.md):** Corriente que veía al delincuente como alguien que elige actuar y debe ser castigado con proporcionalidad.
-- **[escuela positivista](../../docs/glosarios/letra-e.md):** Corriente que busca explicar el delito por causas científicas, biológicas o sociales.
-- **[evaluación de credibilidad](../../docs/glosarios/letra-e.md):** Análisis técnico para ver si un relato es consistente y fiable.
-- **[factores de riesgo](../../docs/glosarios/letra-f.md):** Circunstancias que aumentan la probabilidad de delinquir o de ser víctima.
-- **[factores protectores](../../docs/glosarios/letra-f.md):** Condiciones que reducen la probabilidad de delinquir.
-- **[falso recuerdo](../../docs/glosarios/letra-f.md):** Recordar con convicción algo que no ocurrió así.
-- **[imputabilidad](../../docs/glosarios/letra-i.md):** Es la capacidad de una persona para entender que lo que hace es ilícito y para controlar su conducta de acuerdo con ello.
-- **[información posterior engañosa](../../docs/glosarios/letra-i.md):** Datos recibidos después del hecho que terminan alterando el recuerdo.
+- **[acreditación de laboratorio](../../docs/glosarios/letra-a.md):** Reconocimiento formal de que un laboratorio es competente para ciertos ensayos.
+- **[ADN](../../docs/glosarios/letra-a.md):** Material genético propio de cada persona, que sirve para identificarla.
+- **[ADN de contacto](../../docs/glosarios/letra-a.md):** Rastro genético que queda al tocar algo.
+- **[ADN mitocondrial](../../docs/glosarios/letra-a.md):** Material genético heredado por vía materna, útil en muestras degradadas.
+- **[alcoholemia](../../docs/glosarios/letra-a.md):** Medición de alcohol en la sangre de una persona.
+- **[algor mortis](../../docs/glosarios/letra-a.md):** Enfriamiento del cuerpo después de la muerte.
+- **[antropología forense](../../docs/glosarios/letra-a.md):** Estudio de huesos y restos para saber quién era la persona y qué le pasó.
+- **[asfixia](../../docs/glosarios/letra-a.md):** Falta de oxígeno que puede causar la muerte.
+- **[auto acordado](../../docs/glosarios/letra-a.md):** Normas de funcionamiento que los propios tribunales superiores dictan para tramitar ciertos procesos.
+- **[autopsia](../../docs/glosarios/letra-a.md):** Es el examen médico del cuerpo de una persona fallecida para saber por qué y cómo murió.
+- **[base de datos genética](../../docs/glosarios/letra-b.md):** Registro de perfiles de ADN para compararlos en investigaciones.
+- **[cadáver](../../docs/glosarios/letra-c.md):** Cuerpo de una persona fallecida.
+- **[calibración](../../docs/glosarios/letra-c.md):** Comprobar un instrumento contra una referencia conocida.
+- **[causa de muerte](../../docs/glosarios/letra-c.md):** Lo que originó la muerte, como una enfermedad o una herida.
+- **[constatación de lesiones](../../docs/glosarios/letra-c.md):** Examen médico que deja constancia de las heridas de una persona.
+- **[contramuestra](../../docs/glosarios/letra-c.md):** Porción de la muestra que se guarda para un análisis posterior.
+- **[cotejo genético](../../docs/glosarios/letra-c.md):** Comparación del ADN de una muestra con el de una persona.
+- **[cromatografía](../../docs/glosarios/letra-c.md):** Técnica que separa los componentes de una mezcla para identificarlos.
+- **[cromosoma Y en análisis forense](../../docs/glosarios/letra-c.md):** Análisis del ADN que pasa de padre a hijo.
+- **[data de muerte](../../docs/glosarios/letra-d.md):** Cálculo aproximado de cuándo murió una persona.
+- **[distancia de disparo](../../docs/glosarios/letra-d.md):** Estimación de cuán lejos estaba el arma al disparar.
+- **[electroforesis](../../docs/glosarios/letra-e.md):** Técnica que separa fragmentos de material biológico mediante electricidad.
+- **[ensayo de aptitud](../../docs/glosarios/letra-e.md):** Examen externo en que un laboratorio analiza muestras cuya respuesta no conoce.
+- **[entomología forense](../../docs/glosarios/letra-e.md):** Uso de los insectos hallados en un cuerpo para estimar tiempos y lugares.
+- **[equimosis](../../docs/glosarios/letra-e.md):** Moretón causado por sangre que se infiltra en los tejidos.
+- **[error aleatorio](../../docs/glosarios/letra-e.md):** Variación imprevisible entre mediciones de una misma cosa.
+- **[error sistemático](../../docs/glosarios/letra-e.md):** Desviación que empuja los resultados siempre hacia el mismo lado.
+- **[escala verbal de apoyo](../../docs/glosarios/letra-e.md):** Frases con que un perito describe cuánto respalda un hallazgo una versión frente a otra.
+- **[especificidad de una prueba](../../docs/glosarios/letra-e.md):** Capacidad de un examen para descartar lo que no está presente.
+- **[espectrometría de masas](../../docs/glosarios/letra-e.md):** Técnica que identifica sustancias según la masa de sus fragmentos.
+- **[examen sexológico](../../docs/glosarios/letra-e.md):** Examen médico a una persona que denuncia un delito sexual.
+- **[examen toxicológico de orientación](../../docs/glosarios/letra-e.md):** Primer examen que sugiere la presencia de drogas o tóxicos.
+- **[excoriación](../../docs/glosarios/letra-e.md):** Raspadura que daña la capa superficial de la piel.
+- **[fenómeno de pérdida alélica](../../docs/glosarios/letra-f.md):** Parte del perfil genético no aparece en el análisis de una muestra escasa.
+- **[fenómenos cadavéricos](../../docs/glosarios/letra-f.md):** Cambios que sufre el cuerpo tras la muerte.
+- **[genética forense](../../docs/glosarios/letra-g.md):** Uso del ADN para identificar personas en una investigación.
+- **[herida contusa](../../docs/glosarios/letra-h.md):** Rotura de la piel por un golpe.
+- **[herida cortante](../../docs/glosarios/letra-h.md):** Corte hecho por un filo.
+- **[herida punzante](../../docs/glosarios/letra-h.md):** Herida hecha por un objeto en punta.
+- **[hipótesis alternativa forense](../../docs/glosarios/letra-h.md):** La otra explicación posible del hallazgo, normalmente la que sostiene la defensa.
+- **[incertidumbre de medición](../../docs/glosarios/letra-i.md):** Margen dentro del cual puede estar el valor real de algo medido.
+- **[informe de autopsia](../../docs/glosarios/letra-i.md):** Documento donde el médico escribe lo que halló al examinar el cuerpo.
 - **[informe pericial](../../docs/glosarios/letra-i.md):** Documento escrito donde el perito explica su examen y conclusiones.
-- **[inimputable](../../docs/glosarios/letra-i.md):** Persona que, por su edad o por una enfermedad mental, no puede ser sancionada con pena como lo sería una persona que comprende y controla sus actos.
-- **[memoria reconstructiva](../../docs/glosarios/letra-m.md):** La memoria no graba como una cámara: se rearma al recordar.
-- **[metapericia](../../docs/glosarios/letra-m.md):** Informe que evalúa cómo se hizo otra pericia.
-- **[perfilación criminal](../../docs/glosarios/letra-p.md):** Intento de describir rasgos probables de un autor a partir del delito.
-- **[pericia psicológica](../../docs/glosarios/letra-p.md):** Es el informe de un psicólogo, pedido por la justicia, sobre el estado mental o el relato de una persona.
-- **[pericia psiquiátrica](../../docs/glosarios/letra-p.md):** Evaluación de un médico psiquiatra sobre la salud mental de una persona.
+- **[intervalo posmortem](../../docs/glosarios/letra-i.md):** Tiempo transcurrido desde la muerte.
+- **[lesiones autoinfligidas](../../docs/glosarios/letra-l.md):** Daños que una persona se causa a sí misma.
+- **[lesiones de defensa](../../docs/glosarios/letra-l.md):** Heridas que suelen aparecer en manos y brazos al intentar protegerse.
+- **[lesiones graves](../../docs/glosarios/letra-l.md):** Lesiones de mayor entidad, que dejan secuelas o incapacidad prolongada.
+- **[levantamiento del cadáver](../../docs/glosarios/letra-l.md):** Retiro oficial del cuerpo desde el lugar del hallazgo.
+- **[livideces cadavéricas](../../docs/glosarios/letra-l.md):** Manchas que se forman donde la sangre baja tras la muerte.
+- **[manera de muerte](../../docs/glosarios/letra-m.md):** Si la muerte fue natural, accidental, suicida u homicida.
+- **[marcadores STR](../../docs/glosarios/letra-m.md):** Trozos repetidos del ADN que varían entre personas y sirven para identificar.
+- **[mecanismo de muerte](../../docs/glosarios/letra-m.md):** Forma en que el cuerpo dejó de funcionar hasta fallecer.
+- **[medicina legal](../../docs/glosarios/letra-m.md):** Rama de la medicina que ayuda a la justicia con conocimientos médicos.
+- **[mezcla de ADN](../../docs/glosarios/letra-m.md):** Muestra con material genético de más de una persona.
+- **[muestra biológica](../../docs/glosarios/letra-m.md):** Sangre, saliva u otro fluido del cuerpo que se analiza.
+- **[muestra dubitada](../../docs/glosarios/letra-m.md):** Rastro cuyo origen se desconoce y se quiere averiguar.
+- **[muestra indubitada](../../docs/glosarios/letra-m.md):** Muestra de la que se sabe con certeza de quién o de qué viene.
+- **[muestra testigo](../../docs/glosarios/letra-m.md):** Muestra tomada de una zona sin rastro para comparar y detectar contaminación.
+- **[odontología forense](../../docs/glosarios/letra-o.md):** Identificación de personas y lesiones a partir de los dientes.
+- **[patrón de manchas de sangre](../../docs/glosarios/letra-p.md):** Estudio de la forma de las manchas para reconstruir cómo se produjeron.
+- **[perfil de ADN](../../docs/glosarios/letra-p.md):** Es la huella genética de una persona, que sirve para identificarla comparando muestras de sangre, saliva u otros restos.
 - **[perito](../../docs/glosarios/letra-p.md):** Es un experto que, por su conocimiento especial, explica al tribunal asuntos técnicos de un caso.
-- **[política criminal](../../docs/glosarios/letra-p.md):** Decisiones del Estado sobre cómo prevenir y responder al delito.
-- **[pregunta sugestiva](../../docs/glosarios/letra-p.md):** Pregunta que ya insinúa la respuesta esperada.
-- **[prevención situacional](../../docs/glosarios/letra-p.md):** Medidas que reducen la oportunidad de cometer delitos, como mejor iluminación.
-- **[prevención social del delito](../../docs/glosarios/letra-p.md):** Programas que atacan causas sociales como la exclusión o la violencia temprana.
-- **[psicología del testimonio](../../docs/glosarios/letra-p.md):** Estudio de cómo las personas recuerdan y relatan lo que vieron.
-- **[reconocimiento fotográfico](../../docs/glosarios/letra-r.md):** Identificar a una persona entre varias fotografías.
-- **[reinserción social](../../docs/glosarios/letra-r.md):** Es el proceso para que una persona que cumplió una condena pueda volver a vivir en sociedad sin delinquir.
-- **[relato libre](../../docs/glosarios/letra-r.md):** Dejar que la persona cuente lo ocurrido con sus palabras.
-- **[rueda de reconocimiento](../../docs/glosarios/letra-r.md):** Pedir al testigo que señale a la persona entre varias parecidas.
-- **[salud mental](../../docs/glosarios/letra-s.md):** Estado de bienestar psicológico de una persona.
-- **[seguridad ciudadana](../../docs/glosarios/letra-s.md):** Condición de tranquilidad frente al delito en la vida diaria.
-- **[sesgo contextual](../../docs/glosarios/letra-s.md):** Información del caso que influye en la opinión de un experto sin que lo note.
-- **[sesgo de visión de túnel](../../docs/glosarios/letra-s.md):** Aferrarse a una sola explicación y dejar de mirar las demás.
-- **[sesgo retrospectivo](../../docs/glosarios/letra-s.md):** Ver algo como previsible solo porque ya se sabe cómo terminó.
-- **[teoría de la asociación diferencial](../../docs/glosarios/letra-t.md):** Idea de que se aprende a delinquir en el trato con otras personas.
-- **[teoría del etiquetamiento](../../docs/glosarios/letra-t.md):** Idea de que ser rotulado como delincuente puede reforzar esa conducta.
-- **[víctima](../../docs/glosarios/letra-v.md):** Persona que sufre un delito o sus consecuencias.
-- **[victimización primaria](../../docs/glosarios/letra-v.md):** Daño que produce el propio delito a la víctima.
-- **[victimización secundaria](../../docs/glosarios/letra-v.md):** Es el daño extra que sufre una víctima por el trato que recibe en el sistema de justicia, además del delito.
-- **[victimología](../../docs/glosarios/letra-v.md):** Estudio de las víctimas de los delitos y de lo que viven.
-- **[violencia de género](../../docs/glosarios/letra-v.md):** Es la violencia que se ejerce contra alguien por razón de su género, principalmente contra las mujeres.
-- **[violencia intrafamiliar](../../docs/glosarios/letra-v.md):** Es la violencia, física o psicológica, que ocurre entre personas de una misma familia o que conviven.
+- **[población de referencia](../../docs/glosarios/letra-p.md):** Grupo de personas u objetos con el que se compara un rastro para saber qué tan raro es.
+- **[Protocolo de Estambul](../../docs/glosarios/letra-p.md):** Guía internacional para investigar y documentar la tortura.
+- **[prueba de certeza](../../docs/glosarios/letra-p.md):** Examen que confirma la identidad de una sustancia o rastro.
+- **[prueba de orientación](../../docs/glosarios/letra-p.md):** Examen rápido que sugiere qué puede ser algo, sin asegurarlo.
+- **[putrefacción](../../docs/glosarios/letra-p.md):** Descomposición del cuerpo por acción de microorganismos.
+- **[razón de verosimilitud](../../docs/glosarios/letra-r.md):** Comparación entre qué tan esperable es una prueba si una versión es cierta y si lo es la otra.
+- **[reacción en cadena de la polimerasa](../../docs/glosarios/letra-r.md):** Técnica que hace muchas copias de un trozo de ADN.
+- **[repetibilidad](../../docs/glosarios/letra-r.md):** Obtener lo mismo al repetir la medición en iguales condiciones.
+- **[reproducibilidad](../../docs/glosarios/letra-r.md):** Que otra persona o laboratorio llegue a un resultado equivalente.
+- **[residuos de disparo](../../docs/glosarios/letra-r.md):** Partículas que pueden quedar en manos o ropa al disparar.
+- **[rigor mortis](../../docs/glosarios/letra-r.md):** Endurecimiento de los músculos que aparece después de la muerte.
+- **[sensibilidad de una prueba](../../docs/glosarios/letra-s.md):** Capacidad de un examen para detectar lo que sí está presente.
+- **[Servicio Médico Legal](../../docs/glosarios/letra-s.md):** Es el organismo público de expertos que realiza autopsias, peritajes médicos y exámenes que piden fiscales y tribunales.
+- **[tanatología](../../docs/glosarios/letra-t.md):** Estudio de la muerte y de los cambios del cuerpo después de ella.
+- **[tortura](../../docs/glosarios/letra-t.md):** Daño grave, físico o mental, causado a una persona por funcionarios para castigarla u obtener algo.
+- **[toxicología forense](../../docs/glosarios/letra-t.md):** Detección de drogas, alcohol y venenos en el cuerpo o en muestras.
+- **[transferencia secundaria de ADN](../../docs/glosarios/letra-t.md):** Rastro genético que llega a un lugar a través de otra persona u objeto.
+- **[validación de método](../../docs/glosarios/letra-v.md):** Demostrar con pruebas que una técnica sirve para lo que se usa.
 
 ## 🧪 Práctica y cierre
 
@@ -266,11 +299,9 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 ## 🧭 Rutas que incluyen este módulo
 
 - [Fiscalía](../../rutas/fiscalia.md)
-- [Defensa penal](../../rutas/defensa-penal.md)
-- [Familia](../../rutas/familia.md)
+- [Sanitario](../../rutas/sanitario.md)
 - [Criminalística y forense](../../rutas/criminalistica.md)
-- [Género y no discriminación](../../rutas/genero-no-discriminacion.md)
-- [Abogado de víctimas y querellante](../../rutas/abogado-de-victimas.md)
+- [Perito judicial](../../rutas/perito.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

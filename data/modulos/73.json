@@ -1,90 +1,90 @@
 {
- "de_que_trata": "Este módulo enseña a escribir como lo hacen los buenos profesionales del Derecho: con claridad, precisión y orden. Parte por las bases de la escritura jurídica, sus errores frecuentes y la estructura lógica de un texto, y sigue con la forma correcta de citar normas, sentencias y doctrina.\n\nLuego recorre los escritos que un abogado redacta día a día: demandas y contestaciones, escritos de trámite, recursos con su fundamentación, dictámenes y memorandos, y contratos y cláusulas. Se explica cómo se escribe una sentencia y cómo se motiva una decisión, aunque quien aprende sea abogado y no juez, porque entender la motivación mejora cualquier alegato. Se enseña lenguaje claro para documentos públicos, la técnica legislativa de un proyecto de ley y la edición y el control de calidad de un texto antes de firmarlo.\n\nHay clases prácticas sobre listas de verificación, uso de modelos y formularios, qué hacer cuando la norma es oscura o incompleta y cómo escribir en inglés jurídico. Quien termina el módulo debería poder redactar un escrito comprensible para un juez ocupado y un contrato comprensible para un cliente sin formación jurídica, y revisar su propio trabajo con método.",
- "por_que_aqui": "Es el primer módulo del bloque de práctica profesional. Después de estudiar las materias, aquí se aprende a ponerlas por escrito. Antes de él, el bloque de comparado mostró que cada sistema tiene sus formas; aquí se aprenden las nuestras.\n\nDa por sabidas las nociones básicas de proceso civil, de contratos y de fuentes del Derecho, porque se redacta sobre esas materias. No exige conocimientos de lingüística.\n\nHabilita los módulos siguientes de práctica: la oratoria, que lleva a la voz lo que aquí se escribe, la prueba, que exige escritos bien fundados, y la ética y la gestión del estudio, que usan modelos y listas de control. También sirve para los módulos de clínica jurídica y proyecto final, donde se redactarán demandas, recursos y dictámenes completos.",
- "antes_de_empezar": "Conviene tener a mano un escrito jurídico cualquiera, por ejemplo una demanda ficticia, y leerlo como lector, no como autor. Pregúntate qué entiendes y qué no. No se necesita talento literario; se necesita disciplina y revisión.\n\nHábitos de estudio propios: escribir primero la idea en una oración, luego el esqueleto del texto y por último el desarrollo; leer en voz alta cada párrafo; y revisar una vez más buscando solo errores de citas. Nunca se copia una cláusula o un modelo sin entender para qué sirve cada parte.\n\nSi se trabaja con una herramienta de IA para redactar, se declara su uso y se verifica cada cita y cada norma en la fuente oficial. La IA nunca es fuente.",
+ "de_que_trata": "Este módulo enseña a mirar el Derecho propio desde afuera, comparándolo con el de otros países. Parte por el objeto y el método del derecho comparado, las grandes familias jurídicas y la diferencia entre la tradición romano-germánica, con códigos, y la del common law, con precedentes. Explica la influencia francesa y española en el Derecho chileno, cómo circulan los modelos jurídicos en América Latina y cómo usar con responsabilidad el derecho extranjero en un argumento.\n\nSe compara después el papel del juez y del precedente, las fuentes del derecho en ambos sistemas, el proceso inquisitivo y el adversarial, y las convergencias actuales. El módulo es muy largo porque incluye un estudio detallado del proceso estadounidense: conferencias previas al juicio, descubrimiento de pruebas (discovery y e-discovery), deposiciones, mociones, medidas cautelares, privilegio abogado-cliente, deber de preservación, reglas de evidencia, acuerdos y juicio por jurado, junto con el proceso penal federal y estatal, sus garantías, la fianza, el gran jurado y los recursos.\n\nUna tercera parte compara la organización judicial de otros países: Reino Unido, España, Francia, Alemania, Argentina, Brasil, México, Colombia, Perú, la Unión Europea, Canadá, Australia e India. Las fuentes oficiales de cada país (portales de sus tribunales y de su legislación) se identifican y verifican al desarrollar cada clase. Se contrastan siempre con Chile, sin presentar como cierto lo que depende de fuentes que se verifican al desarrollar cada clase. El objetivo es poder explicar con claridad qué se parece y qué no, y evitar importar instituciones sin entender su contexto.",
+ "por_que_aqui": "Viene después de los módulos de derecho internacional, que ya mostraron arbitraje, comercio y cooperación judicial entre países, y cierra el bloque internacional y comparado. Prepara para los módulos de práctica profesional, donde el abogado litiga, negocia y redacta, y donde la comparación sirve para entender mejor las reglas propias.\n\nDa por sabidos el proceso civil y penal chilenos, la idea de precedente y de jurisprudencia y la estructura del sistema de tribunales. Sin esa base la comparación no tiene punto de referencia. No exige conocer el inglés jurídico, aunque ayuda leer algunos términos en su idioma original, que el módulo traduce.\n\nHabilita los módulos de escritura, oratoria y prueba: la deposición, la conferencia previa y el discovery son útiles para entender, por contraste, las audiencias preparatorias y la prueba en Chile. También aporta conceptos al módulo de análisis económico del Derecho y al de clínica jurídica y simulaciones.",
+ "antes_de_empezar": "Conviene conocer cómo se desarrollan un juicio civil y un juicio penal en Chile, porque cada institución extranjera se presenta junto a su equivalente chileno. No se necesita haber visto un proceso estadounidense; no se pretende formar abogados de otro país, sino analistas capaces de comparar.\n\nHábito central del módulo: nunca importar una institución sin preguntar por su contexto. Un instituto extranjero cumple una función dentro de un sistema completo; sacado de él, puede no servir. Para cada clase, escribe qué problema resuelve la institución en su país y cómo se resuelve el mismo problema en Chile.\n\nLos datos de cada país, y de cada estado dentro de Estados Unidos, cambian; se verifican en fuente oficial al desarrollar la clase. No se citan reglas, plazos ni nombres de casos de memoria.",
  "conceptos_clave": [
   {
-   "titulo": "Claridad y concisión",
-   "texto": "Un texto claro es el que se entiende a la primera lectura. Ejemplo FICTICIO: reemplazar una frase de sesenta palabras por tres frases cortas con el mismo contenido."
+   "titulo": "Familia jurídica",
+   "texto": "Es un grupo de sistemas que comparten origen, método y fuentes, como la romano-germánica o el common law. Sirve para clasificar y para anticipar cómo razona un sistema."
   },
   {
-   "titulo": "Estructura lógica",
-   "texto": "Todo escrito jurídico responde a un orden: hechos, derecho, petición. Es como el plano de una casa: sin él, los muros no se sostienen."
+   "titulo": "Precedente",
+   "texto": "En el common law, una decisión anterior de un tribunal superior obliga a los tribunales inferiores en casos parecidos. En Chile la jurisprudencia orienta, pero no tiene ese efecto vinculante general."
   },
   {
-   "titulo": "Citación",
-   "texto": "Citar es decir de dónde viene cada afirmación. Una cita incompleta o inventada resta credibilidad y puede ser falta ética."
+   "titulo": "Discovery",
+   "texto": "Es la etapa en que las partes se intercambian información y documentos antes del juicio. Ejemplo FICTICIO: una empresa debe entregar correos relevantes a la otra antes de que el caso se vea ante un jurado."
   },
   {
-   "titulo": "Motivación",
-   "texto": "Explicar por qué se decide o se pide algo. Una decisión sin motivación no se puede revisar, y un alegato sin motivación no convence."
+   "titulo": "Sistema adversarial",
+   "texto": "El juez dirige y decide, pero las partes llevan la prueba y el debate. Se contrapone al modelo en que el juez investiga; hoy ambos modelos se mezclan en muchos países."
   },
   {
-   "titulo": "Técnica legislativa",
-   "texto": "Es el conjunto de reglas para redactar normas: definiciones, remisiones y coherencia. Sirve a quien redacta una ley y a quien debe interpretarla."
+   "titulo": "Plea bargaining",
+   "texto": "Es un acuerdo en el proceso penal estadounidense por el que el acusado se declara culpable a cambio de beneficios. Se compara con las salidas alternativas y el procedimiento abreviado chileno."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Escribir largo para parecer técnico.",
-   "correccion": "La brevedad y la precisión son signos de dominio; se elimina lo que no aporta."
+   "error": "Pensar que common law significa que no hay leyes escritas.",
+   "correccion": "Existen leyes y códigos; la diferencia está en el peso del precedente y en el método."
   },
   {
-   "error": "Mezclar hechos y argumentos jurídicos.",
-   "correccion": "Se separan en secciones para que el lector distinga lo que ocurrió de lo que se concluye."
+   "error": "Creer que los países de civil law no usan jurisprudencia.",
+   "correccion": "La usan, pero con un valor distinto, a menudo persuasivo."
   },
   {
-   "error": "Copiar un modelo sin adaptarlo.",
-   "correccion": "Un formulario es un punto de partida; hay que ajustarlo al caso y a la norma vigente."
+   "error": "Aplicar al proceso chileno una regla estadounidense de prueba.",
+   "correccion": "Cada sistema tiene reglas propias; se compara pero no se mezcla."
   },
   {
-   "error": "Citar de memoria.",
-   "correccion": "Toda cita se verifica en la fuente oficial y se anota la fecha de consulta."
+   "error": "Hablar de 'el derecho de Estados Unidos' como si fuera uno solo.",
+   "correccion": "Hay un sistema federal y cincuenta estatales con reglas distintas."
   },
   {
-   "error": "Usar latinismos y fórmulas sin necesidad.",
-   "correccion": "El lenguaje claro permite que el ciudadano entienda; se usa lo técnico solo cuando aporta precisión."
+   "error": "Citar derecho extranjero sin indicar fuente ni fecha.",
+   "correccion": "Se identifica la norma o decisión, su jurisdicción y la fecha de consulta; la IA no es fuente."
   },
   {
-   "error": "Entregar el texto sin revisión.",
-   "correccion": "La lista de control previa a firmar o presentar evita errores de plazo, competencia y firma."
+   "error": "Considerar que un sistema es mejor que otro.",
+   "correccion": "Se compara para entender funciones y costos; la valoración requiere criterios claros."
   }
  ],
  "al_terminar": [
-  "redactarás una demanda y una contestación con estructura clara",
-  "fundamentarás un recurso identificando el agravio",
-  "escribirás un dictamen o memorando con conclusión útil",
-  "redactarás cláusulas contractuales claras y completas",
-  "aplicarás lenguaje claro en documentos dirigidos a ciudadanos",
-  "revisarás un texto con una lista de control antes de presentarlo",
-  "resolverás una redacción cuando la norma es oscura o incompleta"
+  "explicarás las diferencias esenciales entre civil law y common law",
+  "describirás cómo ha influido la tradición francesa y española en el Derecho chileno",
+  "compararás el rol del juez y el proceso inquisitivo y adversarial",
+  "identificarás las etapas del proceso civil y penal estadounidense y su equivalente chileno",
+  "entenderás cómo se organiza la justicia de otros países en términos generales",
+  "evaluarás con criterio cuándo se puede citar derecho extranjero en un argumento",
+  "evitarás trasplantar instituciones sin considerar su contexto"
  ],
- "como_estudiar": "Sigue el orden de los escritos: lenguaje y estructura, luego escritos judiciales, después dictámenes y contratos, y al final técnica legislativa y edición. Cada semana redacta un texto breve sobre un caso FICTICIO y pide a un compañero que lo lea y diga qué entendió.\n\nUsa la lista de control del módulo en cada ejercicio. En el laboratorio adversarial toma un escrito generado por IA y busca citas dudosas, frases vagas y errores de estructura. La evaluación aplicada pide redactar un escrito completo con fuentes verificadas. Guarda tus borradores para compararlos con la versión final y medir tu progreso.",
+ "como_estudiar": "Divide el módulo en cuatro tramos: método y familias, civil law y common law, proceso estadounidense (civil y penal) y organización judicial de otros países. Dentro del tramo estadounidense, estudia primero el proceso civil y luego el penal, y arma un cuadro paralelo con Chile.\n\nUsa fichas con tres columnas: institución, función y equivalente chileno. En el laboratorio adversarial busca errores en una comparación generada por IA, sobre todo generalizaciones de 'Estados Unidos' o de 'Europa'. La evaluación aplicada pide proponer qué institución extranjera podría inspirar una mejora y qué riesgos tendría trasplantarla. Termina anotando qué datos debes verificar por vigencia.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Textos vigentes y técnica legislativa",
+   "descripcion": "Textos de derecho chileno y comparado",
    "url": "https://www.bcn.cl"
   },
   {
    "nombre": "Poder Judicial",
-   "descripcion": "Modelos de actuaciones y sentencias públicas",
+   "descripcion": "Organización judicial y proceso en Chile para comparar",
    "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Cámara de Diputadas y Diputados",
-   "descripcion": "Proyectos de ley y su estructura",
-   "url": "https://www.camara.cl"
+   "nombre": "Naciones Unidas: Corte Internacional de Justicia",
+   "descripcion": "Práctica de tribunales internacionales, solo como contraste",
+   "url": "https://www.icj-cij.org"
   },
   {
-   "nombre": "Senado",
-   "descripcion": "Proceso legislativo y textos en tramitación",
-   "url": "https://www.senado.cl"
+   "nombre": "Organización de los Estados Americanos",
+   "descripcion": "Instrumentos regionales que circulan entre sistemas latinoamericanos",
+   "url": "https://www.oas.org"
   },
   {
-   "nombre": "Diario Oficial",
-   "descripcion": "Forma de publicación de las normas",
-   "url": "https://www.diariooficial.interior.gob.cl"
+   "nombre": "Comisión de las Naciones Unidas para el Derecho Mercantil Internacional",
+   "descripcion": "Armonización de reglas entre sistemas",
+   "url": "https://uncitral.un.org"
   }
  ]
 }

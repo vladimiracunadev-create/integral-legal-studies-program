@@ -1,95 +1,90 @@
 {
- "de_que_trata": "El módulo sigue el recorrido de una condena, y de una responsabilidad penal, hasta que se cumple. Se divide en dos mundos. El primero es la justicia penal de adolescentes: sus principios, el procedimiento aplicable, las sanciones y las medidas, y la finalidad de integración social que la distingue del sistema de adultos. El segundo es la ejecución de las penas: el sistema penitenciario y Gendarmería de Chile, los derechos de las personas privadas de libertad, la libertad condicional, los beneficios y las penas sustitutivas.\n\nLa segunda parte se ocupa del control: el juez de garantía vigila la ejecución, hay audiencias de ejecución penal, se realizan visitas judiciales a establecimientos y existen vías para reclamar condiciones inadecuadas. También se estudian los indultos, la eliminación de antecedentes y los tribunales de tratamiento de drogas y de resolución de problemas, que ofrecen una alternativa ligada a tratamiento.\n\nLa tercera parte incorpora estándares internacionales sobre privación de libertad y una clase sobre el régimen jurídico de la seguridad privada y la vigilancia, que se estudia aquí como un régimen de fiscalización distinto del de las policías y del sistema penitenciario.\n\nEl lector aprende que la condena no termina el Derecho: sigue un régimen de derechos, deberes y control. Todo se ilustra con casos FICTICIOS.",
- "por_que_aqui": "El módulo viene después de Penas y consecuencias jurídicas del delito, donde se estudian las penas y sus fines, y de Proceso penal: etapas y garantías, porque la ejecución es la última etapa del camino procesal. Presupone saber qué es una pena sustitutiva y quién es el juez de garantía.\n\nSe conecta con Psicología jurídica, victimología y criminología en su parte de reinserción, y con los módulos de derechos humanos del Bloque G (Derechos humanos: sistema universal y sistema interamericano), porque las condiciones de reclusión son un tema central de ese campo. También dialoga con Infancia, adolescencia y violencia intrafamiliar, del bloque de derecho privado, en lo relativo a la protección de niños, niñas y adolescentes.\n\nEs el único módulo del bloque que sigue a la persona después de la sentencia: su aporte es mostrar que cumplir una pena sigue siendo una relación jurídica con derechos, plazos y control, y no un espacio sin Derecho.",
- "antes_de_empezar": "No se requiere experiencia penitenciaria. Sí conviene tener claro el catálogo de penas y la diferencia entre pena privativa de libertad y pena sustitutiva, estudiada en el módulo de penas. Se recomienda un tono respetuoso: se habla de personas privadas de libertad, no de etiquetas.\n\nPara cada beneficio, completa una ficha con quién lo solicita, quién lo decide, qué requisitos tiene y cómo se revoca; los detalles se verifican en la fuente oficial. Todos los ejemplos son FICTICIOS.",
+ "de_que_trata": "Este módulo lleva el Derecho penal y la prueba al entorno digital. Parte con el concepto y la clasificación de la delincuencia informática, la normativa chilena y los delitos más conocidos: acceso ilícito, sabotaje, fraude informático, suplantación de identidad, interceptación, espionaje, ransomware, extorsión digital y delitos sexuales en línea. Se suman figuras actuales, como los delitos con inteligencia artificial, la difusión no consentida de imágenes íntimas y el hostigamiento en línea.\n\nLa segunda parte se centra en la prueba. Explica qué es evidencia digital, cuándo es admisible, cómo se adquiere y se preserva y qué se analiza en dispositivos móviles y redes. Presenta el OSINT, es decir, investigación en fuentes abiertas, con su metodología y, sobre todo, con sus límites éticos y legales.\n\nLa tercera parte trata de cooperación y garantías: el Convenio de Budapest, la conservación de datos de tráfico, los requerimientos a plataformas extranjeras, las redes de cooperación 24/7, la protección de datos personales y el uso de software de análisis de vínculos. Cierra con el fraude con tarjetas y transferencias, que se distingue del fraude informático.\n\nQuien estudia el módulo aprende a analizar un caso digital FICTICIO sin confundir tecnología con derecho, y sin sacrificar garantías por velocidad.",
+ "por_que_aqui": "El módulo requiere Proceso penal, para saber cómo se autoriza una diligencia, y Criminalística y cadena de custodia, porque la evidencia digital sigue la misma lógica de preservación aunque cambie el soporte. Por eso viene después de ambos y se ubica en la parte final del bloque penal.\n\nSe vincula con Delitos económicos y compliance, donde aparecen fraudes y lavado con medios digitales; con Crimen organizado, por las plataformas y criptoactivos; con Transparencia, datos personales y gobierno abierto (Bloque B), donde se estudian los principios de protección de datos que aquí se aplican a la investigación penal, y con LegalTech, datos, ciberseguridad e inteligencia artificial jurídica (Bloque H), que desarrolla la dimensión técnica y de IA. También dialoga con Telecomunicaciones, medios y plataformas, que trata la responsabilidad de intermediarios.\n\nSu rasgo propio es que obliga a pensar a la vez en tres planos: la técnica (cómo se obtiene el dato), la ley (con qué autorización) y la ética (hasta dónde se puede mirar).",
+ "antes_de_empezar": "No necesitas ser programador. Se explican los conceptos técnicos con ejemplos sencillos, como entender una copia forense como la fotocopia certificada de un documento. Sí se requiere cuidado: no pruebes técnicas de intrusión en sistemas reales ni uses datos de otras personas. Todos los casos son FICTICIOS.\n\nAnte cada fuente digital que proponga una clase, verifica tres cosas: si hay autorización, si se afectó la intimidad y si se puede autenticar. Verifica el alcance de la normativa de datos y de los tratados en las fuentes oficiales.",
  "conceptos_clave": [
   {
-   "titulo": "Principio de integración social en adolescentes",
-   "texto": "El sistema de adolescentes busca responsabilizar y reintegrar, con sanciones proporcionales y programas. En un caso FICTICIO, un joven que comete un robo enfrenta una medida con acompañamiento educativo, distinta a la que recibiría un adulto."
+   "titulo": "Evidencia digital frágil",
+   "texto": "Los datos digitales se copian y se alteran con facilidad, por eso se preservan con copias verificables y registro de cada paso. Es como un papel que se borra al tocarlo: se trabaja sobre una copia y se guarda el original."
   },
   {
-   "titulo": "Derechos que subsisten en la prisión",
-   "texto": "Estar privado de libertad no suprime todos los derechos. Salud, comunicación, defensa y trato digno siguen vigentes, y la autoridad debe justificar toda restricción."
+   "titulo": "Autenticidad e integridad",
+   "texto": "Un archivo vale como prueba si se puede demostrar de dónde viene y que no cambió. Los métodos de verificación ayudan a afirmarlo. Una captura de pantalla FICTICIA sin contexto es débil; una copia con registro es más sólida."
   },
   {
-   "titulo": "Control judicial de la ejecución",
-   "texto": "El juez de garantía puede revisar incidentes de la ejecución: beneficios, traslados, sanciones disciplinarias. Es una garantía de que la pena se cumple dentro de la ley."
+   "titulo": "OSINT y límites",
+   "texto": "Recoger información pública no es lo mismo que invadir la intimidad. Que algo sea accesible no significa que su uso sea libre: importan la finalidad, la protección de datos y la legalidad de la fuente."
   },
   {
-   "titulo": "Pena sustitutiva",
-   "texto": "Es una alternativa a la cárcel, como libertad vigilada o reclusión parcial, sujeta a condiciones. Si se incumple, puede revocarse y se cumple la pena original."
+   "titulo": "Fraude informático y fraude con tarjetas",
+   "texto": "Hackear un sistema y engañar a una persona para que transfiera dinero son hechos distintos, con tipos penales y reclamos diferentes, incluyendo el reclamo ante el emisor de la tarjeta."
   },
   {
-   "titulo": "Tribunales de tratamiento de drogas",
-   "texto": "Combinan supervisión judicial con tratamiento para personas con consumo problemático. El incentivo es completar el programa; el fracaso tiene consecuencias."
+   "titulo": "Cooperación internacional digital",
+   "texto": "Los datos están en servidores en otros países. Para obtenerlos se usan convenios, redes de contacto 24/7 y requerimientos a plataformas, con plazos y requisitos que hay que verificar."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Pensar que un adolescente infractor no recibe sanciones.",
-   "correccion": "Recibe sanciones, pero con finalidad educativa y límites específicos."
+   "error": "Creer que todo lo que se ve en línea puede usarse en un proceso.",
+   "correccion": "Debe obtenerse lícitamente y autenticarse; la finalidad y la protección de datos importan."
   },
   {
-   "error": "Creer que la libertad condicional se concede automáticamente.",
-   "correccion": "Exige requisitos y una decisión del órgano competente."
+   "error": "Pensar que una captura de pantalla es prueba suficiente.",
+   "correccion": "Suele requerir verificación de origen, contexto y, a veces, pericia."
   },
   {
-   "error": "Suponer que las personas privadas de libertad no tienen derechos.",
-   "correccion": "Conservan todos los derechos no afectados por la condena."
+   "error": "Confundir suplantación de identidad con acceso ilícito.",
+   "correccion": "Son conductas distintas con tipos distintos."
   },
   {
-   "error": "Confundir indulto con eliminación de antecedentes.",
-   "correccion": "El indulto afecta la pena; la eliminación de antecedentes afecta los registros."
+   "error": "Suponer que la IA elimina la responsabilidad humana.",
+   "correccion": "La responsabilidad del proveedor y del usuario se analiza con los tipos vigentes."
   },
   {
-   "error": "Pensar que la seguridad privada es una policía.",
-   "correccion": "Es un régimen distinto, con límites y fiscalización específicos."
+   "error": "Creer que el software de análisis de vínculos no necesita control.",
+   "correccion": "Su uso implica tratamiento de datos y afecta derechos; requiere control judicial y límites."
   },
   {
-   "error": "Citar estándares internacionales sin verificar su texto.",
-   "correccion": "Se consultan en el sitio oficial del organismo antes de citarlos."
+   "error": "Considerar que la cooperación informal reemplaza la asistencia mutua.",
+   "correccion": "Puede ser útil como primer paso, pero no siempre vale como prueba."
   }
  ],
  "al_terminar": [
-  "Podrás explicar los principios del sistema penal adolescente y compararlo con el de adultos.",
-  "Podrás describir las sanciones y medidas aplicables a adolescentes.",
-  "Podrás explicar la estructura del sistema penitenciario y los derechos de las personas privadas de libertad.",
-  "Podrás distinguir libertad condicional, beneficios y penas sustitutivas.",
-  "Podrás describir el control judicial de la ejecución y las audiencias ante el juez de garantía.",
-  "Podrás reconocer estándares internacionales sobre privación de libertad.",
-  "Podrás explicar qué son los tribunales de tratamiento de drogas y el régimen de seguridad privada."
+  "Podrás clasificar un delito informático y asociarlo con una figura penal vigente.",
+  "Podrás explicar cómo se preserva y se autentica una evidencia digital.",
+  "Podrás describir qué se analiza en un dispositivo móvil y en una red.",
+  "Podrás aplicar OSINT con reglas éticas y legales a un caso FICTICIO.",
+  "Podrás explicar cómo funciona el Convenio de Budapest y las redes de cooperación.",
+  "Podrás distinguir fraude informático, fraude con tarjetas y suplantación de identidad.",
+  "Podrás evaluar el uso de software de análisis de vínculos desde la protección de datos."
  ],
- "como_estudiar": "Estudia primero adolescentes, luego el sistema penitenciario y por último el control judicial y los estándares. Con un caso FICTICIO de condena, dibuja la línea de tiempo: sentencia, ingreso, beneficios, incidentes, término. En cada hito anota quién decide y con qué control.\n\nEn el laboratorio adversarial revisa los sesgos al hablar de reinserción (suponer que quien delinquió una vez volverá a hacerlo) y los errores sobre beneficios: darlos por automáticos o confundir indulto con eliminación de antecedentes. Si una IA te explica un beneficio penitenciario, contrasta cada requisito con la fuente oficial. Luego realiza la evaluación aplicada y la integración.",
+ "como_estudiar": "Empieza por los tipos penales, sigue con la prueba digital y termina con cooperación y garantías. Después de cada clase, construye una tabla de «qué dato, dónde está, quién lo controla, cómo se obtiene lícitamente». Practica con un caso FICTICIO de ransomware o de suplantación y reconstruye su investigación paso a paso.\n\nEn el laboratorio adversarial detecta errores de preservación (trabajar sobre el original, copias sin verificación), capturas de pantalla sin contexto y búsquedas OSINT que invaden la intimidad. Recuerda que la IA nunca es fuente: si genera o analiza una imagen, se trata como hipótesis hasta que un perito la autentique. Luego resuelve la evaluación aplicada y la integración, y comprueba en la fuente oficial los instrumentos internacionales citados.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Normas sobre justicia penal adolescente, penas sustitutivas y ejecución penal, con texto vigente y fecha de consulta.",
+   "descripcion": "Normas sobre delitos informáticos, prueba digital y datos personales, con texto vigente y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Gendarmería de Chile",
-   "descripcion": "Régimen penitenciario y programas de reinserción.",
-   "url": "https://www.gendarmeria.gob.cl"
+   "nombre": "Ministerio Público: Fiscalía de Chile",
+   "descripcion": "Unidades de cibercrimen y cooperación internacional.",
+   "url": "https://www.fiscaliadechile.cl"
   },
   {
-   "nombre": "Ministerio de Justicia y Derechos Humanos",
-   "descripcion": "Políticas penitenciarias y de justicia juvenil.",
-   "url": "https://www.minjusticia.gob.cl"
+   "nombre": "Consejo para la Transparencia",
+   "descripcion": "Acceso a la información pública y transparencia; la reforma de la protección de datos personales se verifica en la fuente oficial al desarrollar la clase.",
+   "url": "https://www.consejotransparencia.cl"
   },
   {
-   "nombre": "Defensoría Penal Pública",
-   "descripcion": "Defensa en ejecución de penas y justicia adolescente.",
-   "url": "https://www.dpp.cl"
+   "nombre": "Ministerio de Relaciones Exteriores",
+   "descripcion": "Tratados internacionales y cooperación.",
+   "url": "https://www.minrel.gob.cl"
   },
   {
-   "nombre": "Instituto Nacional de Derechos Humanos",
-   "descripcion": "Visitas y estudios sobre condiciones de reclusión.",
-   "url": "https://www.indh.cl"
-  },
-  {
-   "nombre": "Oficina del Alto Comisionado de la ONU para los Derechos Humanos",
-   "descripcion": "Estándares sobre privación de libertad.",
-   "url": "https://www.ohchr.org"
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Resoluciones sobre prueba electrónica y delitos informáticos, con tribunal, rol y fecha.",
+   "url": "https://www.pjud.cl"
   }
  ]
 }

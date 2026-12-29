@@ -1,90 +1,95 @@
 {
- "de_que_trata": "El módulo explica cómo el Estado cobra impuestos y cómo se limita ese poder. Empieza por los principios constitucionales, la potestad tributaria y las fuentes del derecho tributario. Sigue con los conceptos de hecho gravado, obligación tributaria y sujetos, y con un tema delicado: interpretación y elusión, incluida la norma general antielusión. Describe los deberes formales del contribuyente y el rol del Servicio de Impuestos Internos.\n\nLa segunda parte recorre los impuestos principales: renta, con rentas del capital y primera categoría, rentas del trabajo y segunda categoría, impuestos finales y regímenes de tributación de la empresa; el impuesto al valor agregado, su hecho gravado, el crédito fiscal y las exportaciones; herencias y donaciones; impuestos específicos y contribuciones de bienes raíces; tributación municipal; timbres y estampillas.\n\nLa tercera parte trata del mundo internacional: residencia, fuente, establecimiento permanente, convenios para evitar la doble imposición y precios de transferencia. Cierra con infracciones y delitos tributarios y con planificación tributaria lícita.\n\nEl módulo no pretende formar contadores, sino personas que entienden cómo un impuesto nace, cómo se controla y dónde se examinan los derechos del contribuyente, usando casos FICTICIOS.",
- "por_que_aqui": "El módulo requiere Personas y bienes y Acto jurídico, porque el hecho gravado suele ser un acto o una propiedad, y para analizarlos hay que conocer sus categorías civiles. Se ubica al inicio de la zona de finanzas del bloque.\n\nSe conecta con Litigación tributaria y aduanera, que continúa con auditorías y reclamaciones; con Sociedades y gobierno corporativo, porque el régimen tributario de la empresa influye en su estructura; con Contabilidad, finanzas y peritaje económico, que entrega los números; con Banca, mercado de valores y fintech, y con Libre competencia y protección del consumidor. También se relaciona con Derecho constitucional, por los principios de legalidad e igualdad, y con Delitos económicos, por los delitos tributarios.\n\nEs el módulo que da el vocabulario básico para comprender cualquier tema tributario y leer con criterio lo que publica el Servicio de Impuestos Internos.",
- "antes_de_empezar": "No se necesita saber de contabilidad, aunque ayuda tener a mano las ideas de ingreso, gasto y utilidad. Los impuestos cambian con frecuencia: por eso, cada vez que una clase use una tasa o un régimen, se verifica en el sitio del Servicio de Impuestos Internos y en la norma vigente.\n\nPara cada impuesto, contesta cuatro preguntas: qué grava, quién lo paga, cómo se calcula y cómo se controla. Todos los ejemplos numéricos son FICTICIOS y simples.",
+ "de_que_trata": "Este módulo sigue el camino de una deuda que no se paga. Parte de una idea sencilla: el patrimonio del deudor es la garantía general de todos sus acreedores, y por eso existen preferencias para ordenar quién cobra primero. Luego sigue la cobranza extrajudicial y la prescripción de las deudas, el juicio ejecutivo, el cumplimiento de títulos, el embargo, el remate y las tercerías.\n\nCuando las deudas superan lo que una persona o empresa puede pagar, aparecen los procedimientos concursales. El módulo explica la reorganización y la liquidación de la empresa deudora, el acuerdo de reorganización judicial y extrajudicial, la verificación de créditos, la junta de acreedores, la realización de bienes, el pago, las acciones revocatorias, la responsabilidad concursal y los procedimientos para personas deudoras.\n\nSe agregan los delitos concursales, la insolvencia transfronteriza y la mirada comparada. En la parte práctica se trabajan reuniones de acreedores, audiencias de votación y la coordinación de crisis con administradores y acreedores.\n\nCon casos FICTICIOS, el lector aprende a comprender la posición de quien cobra y la de quien debe, y a distinguir cuándo corresponde reorganizar y cuándo liquidar.",
+ "por_que_aqui": "El módulo requiere Contratos civiles, Procesal civil: teoría general y juicio ordinario y Procesos especiales, recursos y ejecución. Se necesita saber cómo se incumple un contrato, cómo funciona el proceso civil y qué es un título ejecutivo. Sociedades y gobierno corporativo no es prerrequisito, pero ayuda cuando la deudora es una empresa. Por eso se ubica después de los módulos de procesal y de contratos.\n\nSe vincula con Delitos económicos y compliance, porque los delitos concursales y la insolvencia fraudulenta se estudian desde ambas orillas; con Contratos comerciales, por las garantías y el efecto del incumplimiento; con Derecho tributario, por créditos fiscales; y con Banca, mercado de valores y fintech, por los acreedores financieros.\n\nEs el módulo que enseña cómo el Derecho trata una crisis financiera, desde la deuda corriente hasta el concurso.",
+ "antes_de_empezar": "Hay que tener claro qué es una obligación, qué es un título que permite cobrar y cómo se notifica en un juicio. No se necesita contabilidad avanzada. Un buen hábito es dibujar siempre dos columnas con activos y deudas de un deudor FICTICIO, para ver qué pasa con cada acreedor.\n\nLos plazos, quórums de votación y montos mínimos se verifican en la norma vigente y en el sitio oficial correspondiente. No uses datos de personas reales: los ejemplos son inventados.",
  "conceptos_clave": [
   {
-   "titulo": "Principio de legalidad tributaria",
-   "texto": "No hay impuesto sin ley que lo cree. La potestad de cobrar impuestos se ejerce dentro de límites constitucionales de igualdad, proporcionalidad y no confiscatoriedad."
+   "titulo": "Prenda general y preferencias",
+   "texto": "Todos los bienes del deudor responden por sus deudas, pero algunos acreedores cobran antes según la ley, como ciertos créditos laborales, fiscales o con garantía real; el orden exacto se verifica en la fuente oficial. Piensa en una fila donde algunos tienen un lugar adelantado."
   },
   {
-   "titulo": "Hecho gravado",
-   "texto": "Es la situación que, al ocurrir, genera la obligación de pagar. Por ejemplo, vender un producto en el IVA o percibir una renta en el impuesto a la renta. Identificarlo es el primer paso de cualquier análisis."
+   "titulo": "Juicio ejecutivo",
+   "texto": "Procede cuando existe un título que lleva fuerza ejecutiva. Es más rápido que un juicio ordinario porque la deuda ya consta. La defensa del deudor se limita a excepciones previstas."
   },
   {
-   "titulo": "Elusión y evasión",
-   "texto": "La evasión oculta hechos para no pagar; la elusión usa formas jurídicas artificiales para reducir el impuesto. La norma antielusión permite desconocer ciertas estructuras abusivas, y distinguirla de la planificación lícita es clave."
+   "titulo": "Reorganización y liquidación",
+   "texto": "La reorganización busca salvar una empresa viable con un acuerdo con sus acreedores; la liquidación vende los bienes para pagar. Elegir bien depende de si el negocio tiene futuro."
   },
   {
-   "titulo": "Crédito fiscal en el IVA",
-   "texto": "Cada empresa FICTICIA paga el IVA por sus ventas y descuenta el que pagó en sus compras. Así el impuesto grava el valor agregado en cada etapa."
+   "titulo": "Junta de acreedores",
+   "texto": "Es el órgano donde los acreedores votan acuerdos. En general, el resultado obliga a todos, incluso a quienes votaron en contra, si se alcanzan las mayorías que fija la ley. Preparar la mesa y los votos es parte del trabajo."
   },
   {
-   "titulo": "Doble imposición",
-   "texto": "Cuando una renta puede ser gravada en dos países, los convenios reparten el derecho a cobrar. Residencia, fuente y establecimiento permanente son las nociones centrales."
+   "titulo": "Acciones revocatorias",
+   "texto": "Permiten dejar sin efecto ciertos actos del deudor hechos antes de la liquidación o del inicio del procedimiento concursal que perjudican a los acreedores, como vender un bien a un familiar a precio muy bajo."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que planificar impuestos es siempre evasión.",
-   "correccion": "La planificación lícita aprovecha opciones que la ley permite; la elusión y la evasión son otra cosa."
+   "error": "Creer que todas las deudas se cobran con el mismo procedimiento.",
+   "correccion": "Hay cobranza extrajudicial, ejecutiva y concursal, cada una con requisitos."
   },
   {
-   "error": "Pensar que el IVA lo paga, en definitiva, la empresa que vende.",
-   "correccion": "En general lo soporta el consumidor final; la empresa lo recauda y lo traspasa al Fisco, descontando el que pagó en sus compras."
+   "error": "Pensar que prescripción borra la deuda sin más.",
+   "correccion": "La prescripción debe alegarse y tiene condiciones; se verifica en la norma."
   },
   {
-   "error": "Confundir contribuciones con patentes municipales.",
-   "correccion": "Son tributos diferentes con hechos gravados y destinatarios distintos."
+   "error": "Confundir embargo con remate.",
+   "correccion": "El embargo es la afectación del bien; el remate es su venta para pagar."
   },
   {
-   "error": "Suponer que una tasa vista en un resumen sigue vigente.",
-   "correccion": "Las tasas se verifican en el sitio del Servicio de Impuestos Internos."
+   "error": "Asumir que un concurso castiga siempre al deudor.",
+   "correccion": "También ofrece salidas ordenadas y protección para continuar la actividad."
   },
   {
-   "error": "Ignorar los deberes formales.",
-   "correccion": "Llevar registros, emitir documentos y declarar a tiempo evita sanciones aunque no haya deuda."
+   "error": "Olvidar la responsabilidad de quienes administran.",
+   "correccion": "Los administradores pueden responder por actuaciones durante la crisis."
   },
   {
-   "error": "Creer que los convenios eliminan todo impuesto.",
-   "correccion": "Solo evitan que una misma renta se grave dos veces; no la dejan sin gravar."
+   "error": "Pasar por alto la dimensión internacional.",
+   "correccion": "Hay empresas con bienes en varios países; se estudia la insolvencia transfronteriza."
   }
  ],
  "al_terminar": [
-  "Podrás explicar los principios constitucionales de la tributación y las fuentes del derecho tributario.",
-  "Podrás identificar el hecho gravado, el sujeto y la base en un caso FICTICIO.",
-  "Podrás explicar la diferencia entre elusión, evasión y planificación lícita.",
-  "Podrás comparar las categorías del impuesto a la renta y los regímenes de la empresa.",
-  "Podrás explicar el funcionamiento del IVA y del crédito fiscal.",
-  "Podrás describir los conceptos de residencia, fuente y establecimiento permanente.",
-  "Podrás reconocer infracciones y delitos tributarios y sus consecuencias."
+  "Podrás explicar el derecho de prenda general y ordenar las preferencias de pago.",
+  "Podrás seguir la cobranza desde la gestión extrajudicial hasta el juicio ejecutivo.",
+  "Podrás distinguir embargo, remate y tercería.",
+  "Podrás comparar reorganización y liquidación de una empresa FICTICIA.",
+  "Podrás describir la verificación de créditos y la votación de acuerdos en la junta.",
+  "Podrás reconocer acciones revocatorias y responsabilidades concursales.",
+  "Podrás identificar delitos concursales y el tratamiento de la insolvencia transfronteriza."
  ],
- "como_estudiar": "Estudia en el orden del módulo y, al final de cada impuesto, escribe una ficha con hecho gravado, sujeto, base, tasa y control. Cuando llegues al impuesto a la renta y al IVA, calcula un ejemplo FICTICIO sencillo para ver la lógica.\n\nEl laboratorio adversarial de este módulo pone ejemplos tributarios con fallas: una tasa desactualizada, un crédito fiscal mal descontado, una operación llamada «planificación» que en realidad oculta hechos. Debes explicar qué falla y qué fuente lo corrige. Desconfía de cualquier cifra que entregue una IA. Resuelve la evaluación aplicada y la integración, y verifica cada tasa y régimen en la fuente oficial.",
+ "como_estudiar": "Sigue el curso de la deuda: cobranza, ejecución, concurso. En cada fase arma un diagrama de flujo con quién actúa, ante quién, qué se discute y cómo termina. Con un caso FICTICIO de empresa en crisis, realiza dos versiones: una de reorganización y otra de liquidación, y compara resultados.\n\nEl laboratorio adversarial de este módulo plantea crisis FICTICIAS con errores sembrados: un acreedor que cobra por la vía equivocada, una preferencia mal ordenada, un acuerdo votado sin las mayorías debidas. Debes detectarlos y explicar la consecuencia. Si una IA te explica mayorías o plazos de un concurso, contrástalo con la fuente. Resuelve luego la evaluación aplicada y la integración, y verifica en la fuente oficial cada quórum y plazo.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente y fecha de publicación de el Código Tributario y las leyes de impuestos, para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente y fecha de publicación de las normas de cobranza y de procedimientos concursales, para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Tribunales civiles, juicios ejecutivos y causas concursales, para ubicar tribunal, rol y fecha de las resoluciones que se estudian.",
+   "url": "https://www.pjud.cl"
+  },
+  {
    "nombre": "Servicio de Impuestos Internos",
-   "descripcion": "Circulares, oficios, formularios y tasas vigentes.",
+   "descripcion": "Créditos fiscales y tributación en la insolvencia.",
    "url": "https://www.sii.cl"
   },
   {
-   "nombre": "Servicio Nacional de Aduanas",
-   "descripcion": "Impuestos de comercio exterior.",
-   "url": "https://www.aduana.cl"
+   "nombre": "Tesorería General de la República",
+   "descripcion": "Cobro de obligaciones fiscales y su lugar entre los acreedores de un deudor.",
+   "url": "https://www.tgr.cl"
   },
   {
-   "nombre": "Tribunal Constitucional",
-   "descripcion": "Jurisprudencia sobre principios tributarios.",
-   "url": "https://www.tcchile.cl"
+   "nombre": "Comisión de las Naciones Unidas para el Derecho Mercantil Internacional",
+   "descripcion": "Textos modelo sobre insolvencia y cooperación transfronteriza, útiles para la clase de insolvencia transfronteriza y derecho comparado.",
+   "url": "https://uncitral.un.org"
   },
   {
-   "nombre": "Poder Judicial de Chile",
-   "descripcion": "Sentencias de cortes que revisan asuntos tributarios, para ubicar tribunal, rol y fecha de los criterios que se comentan.",
-   "url": "https://www.pjud.cl"
+   "nombre": "Superintendencia de Insolvencia y Reemprendimiento",
+   "descripcion": "Organismo del procedimiento concursal: punto de partida para liquidación y reorganización.",
+   "url": "https://www.superir.gob.cl"
   }
  ]
 }

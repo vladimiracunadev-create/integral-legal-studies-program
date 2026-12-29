@@ -45,40 +45,40 @@ El programa **no** te da práctica en tribunales ni te habilita para un cargo. T
 
 ## 🗺️ Tu ruta en el programa
 
-**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 07 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-07.md), [Módulo 08 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-08.md) y [Módulo 77 — Ética y deontología profesional](../curriculum/modulos/modulo-77.md). Hazlos primero; el resto se apoya en ellos.
+**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 78 — Ética y deontología profesional](../curriculum/modulos/modulo-78.md). Hazlos primero; el resto se apoya en ellos.
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 13 — Derecho administrativo general**](../curriculum/modulos/modulo-13.md) (clases 13-01 a 13-24). Es tu base: actos administrativos, control y contencioso administrativo.
-   Clases clave: [13-07 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-13.md), [13-13 · Contencioso administrativo y control judicial](../curriculum/modulos/modulo-13.md), [13-14 · Nulidad de derecho público y acción de plena jurisdicción](../curriculum/modulos/modulo-13.md)
-2. 📚 [**Módulo 14 — Derecho administrativo sancionador y responsabilidad del Estado**](../curriculum/modulos/modulo-14.md) (clases 14-01 a 14-19). Es central: responsabilidad extracontractual del Estado, falta de servicio y sanciones.
-   Clases clave: [14-07 · Responsabilidad extracontractual del Estado](../curriculum/modulos/modulo-14.md), [14-08 · Falta de servicio](../curriculum/modulos/modulo-14.md), [14-09 · Responsabilidad del Estado por actividad lícita y sacrificio especial](../curriculum/modulos/modulo-14.md)
-3. 📚 [**Módulo 15 — Contratación pública, municipalidades, probidad y Contraloría**](../curriculum/modulos/modulo-15.md) (clases 15-01 a 15-22). Cubre contratación pública, probidad y Contraloría, fuentes de muchos litigios.
-   Clases clave: [15-03 · Licitación pública y trato directo](../curriculum/modulos/modulo-15.md), [15-05 · Ejecución y término de contratos administrativos](../curriculum/modulos/modulo-15.md), [15-15 · Contraloría General de la República](../curriculum/modulos/modulo-15.md)
-4. 📚 [**Módulo 21 — Responsabilidad civil contractual y extracontractual**](../curriculum/modulos/modulo-21.md) (clases 21-01 a 21-15). Aporta responsabilidad civil, daño y causalidad.
-   Clases clave: [21-05 · Elementos: hecho, culpa o dolo, daño y causalidad](../curriculum/modulos/modulo-21.md), [21-06 · El daño: patrimonial y moral](../curriculum/modulos/modulo-21.md), [21-07 · Relación de causalidad](../curriculum/modulos/modulo-21.md)
-5. 📚 [**Módulo 26 — Procesal civil: teoría general y juicio ordinario**](../curriculum/modulos/modulo-26.md) (clases 26-01 a 26-32). Es el núcleo procesal: jurisdicción, competencia, demanda, prueba y sentencia.
-   Clases clave: [26-04 · Competencia absoluta y relativa](../curriculum/modulos/modulo-26.md), [26-10 · Demanda y requisitos](../curriculum/modulos/modulo-26.md), [26-15 · Prueba: carga y medios de prueba](../curriculum/modulos/modulo-26.md), [26-20 · La sentencia: requisitos y clases](../curriculum/modulos/modulo-26.md)
-6. 📚 [**Módulo 27 — Procesos especiales, recursos y ejecución**](../curriculum/modulos/modulo-27.md) (clases 27-01 a 27-30). Aborda procedimientos especiales, recursos y ejecución, incluido el juicio de hacienda.
-   Clases clave: [27-07 · Procedimientos especiales: interdictos, jactancia, juicio de cuentas y juicio de hacienda](../curriculum/modulos/modulo-27.md), [27-09 · Recurso de apelación](../curriculum/modulos/modulo-27.md), [27-11 · Recurso de casación en el fondo](../curriculum/modulos/modulo-27.md), [27-13 · Juicio ejecutivo: título ejecutivo y requerimiento](../curriculum/modulos/modulo-27.md)
-7. 📚 [**Módulo 50 — Insolvencia, reorganización y cobranza**](../curriculum/modulos/modulo-50.md) (clases 50-01 a 50-20). Trata cobranza y concursos cuando el Fisco es acreedor.
-   Clases clave: [50-01 · Derecho de prenda general y preferencias de créditos](../curriculum/modulos/modulo-50.md), [50-05 · Ley de reorganización y liquidación de empresas y personas](../curriculum/modulos/modulo-50.md), [50-10 · Realización de bienes y pago a los acreedores](../curriculum/modulos/modulo-50.md)
-8. 📚 [**Módulo 51 — Derecho tributario**](../curriculum/modulos/modulo-51.md) (clases 51-01 a 51-26). Entrega el derecho tributario sustantivo: obligación, interpretación e infracciones.
-   Clases clave: [51-03 · Hecho gravado, obligación tributaria y sujetos](../curriculum/modulos/modulo-51.md), [51-04 · Interpretación y elusión tributaria](../curriculum/modulos/modulo-51.md), [51-21 · Infracciones y delitos tributarios](../curriculum/modulos/modulo-51.md)
-9. 📚 [**Módulo 52 — Litigación tributaria y aduanera**](../curriculum/modulos/modulo-52.md) (clases 52-01 a 52-15). Es el módulo propio de litigación tributaria y aduanera: reclamaciones, prueba y recursos.
-   Clases clave: [52-02 · Procedimiento general de reclamaciones tributarias](../curriculum/modulos/modulo-52.md), [52-03 · Tribunales Tributarios y Aduaneros: competencia](../curriculum/modulos/modulo-52.md), [52-04 · Prueba y sentencia en materia tributaria](../curriculum/modulos/modulo-52.md)
-10. 📚 [**Módulo 74 — Oratoria, alegatos e interrogatorios**](../curriculum/modulos/modulo-74.md) (clases 74-01 a 74-23). Entrena alegatos, interrogatorios y manejo oral de la audiencia.
-   Clases clave: [74-03 · Preparación de la audiencia y teoría del caso oral](../curriculum/modulos/modulo-74.md), [74-04 · Técnica del alegato de apertura](../curriculum/modulos/modulo-74.md), [74-09 · Técnica del alegato de clausura](../curriculum/modulos/modulo-74.md)
+1. 📚 [**Módulo 14 — Derecho administrativo general**](../curriculum/modulos/modulo-14.md) (clases 14-01 a 14-24). Es tu base: actos administrativos, control y contencioso administrativo.
+   Clases clave: [14-07 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-14.md), [14-13 · Contencioso administrativo y control judicial](../curriculum/modulos/modulo-14.md), [14-14 · Nulidad de derecho público y acción de plena jurisdicción](../curriculum/modulos/modulo-14.md)
+2. 📚 [**Módulo 15 — Derecho administrativo sancionador y responsabilidad del Estado**](../curriculum/modulos/modulo-15.md) (clases 15-01 a 15-19). Es central: responsabilidad extracontractual del Estado, falta de servicio y sanciones.
+   Clases clave: [15-07 · Responsabilidad extracontractual del Estado](../curriculum/modulos/modulo-15.md), [15-08 · Falta de servicio](../curriculum/modulos/modulo-15.md), [15-09 · Responsabilidad del Estado por actividad lícita y sacrificio especial](../curriculum/modulos/modulo-15.md)
+3. 📚 [**Módulo 16 — Contratación pública, municipalidades, probidad y Contraloría**](../curriculum/modulos/modulo-16.md) (clases 16-01 a 16-22). Cubre contratación pública, probidad y Contraloría, fuentes de muchos litigios.
+   Clases clave: [16-03 · Licitación pública y trato directo](../curriculum/modulos/modulo-16.md), [16-05 · Ejecución y término de contratos administrativos](../curriculum/modulos/modulo-16.md), [16-15 · Contraloría General de la República](../curriculum/modulos/modulo-16.md)
+4. 📚 [**Módulo 22 — Responsabilidad civil contractual y extracontractual**](../curriculum/modulos/modulo-22.md) (clases 22-01 a 22-15). Aporta responsabilidad civil, daño y causalidad.
+   Clases clave: [22-05 · Elementos: hecho, culpa o dolo, daño y causalidad](../curriculum/modulos/modulo-22.md), [22-06 · El daño: patrimonial y moral](../curriculum/modulos/modulo-22.md), [22-07 · Relación de causalidad](../curriculum/modulos/modulo-22.md)
+5. 📚 [**Módulo 27 — Procesal civil: teoría general y juicio ordinario**](../curriculum/modulos/modulo-27.md) (clases 27-01 a 27-32). Es el núcleo procesal: jurisdicción, competencia, demanda, prueba y sentencia.
+   Clases clave: [27-04 · Competencia absoluta y relativa](../curriculum/modulos/modulo-27.md), [27-10 · Demanda y requisitos](../curriculum/modulos/modulo-27.md), [27-15 · Prueba: carga y medios de prueba](../curriculum/modulos/modulo-27.md), [27-20 · La sentencia: requisitos y clases](../curriculum/modulos/modulo-27.md)
+6. 📚 [**Módulo 28 — Procesos especiales, recursos y ejecución**](../curriculum/modulos/modulo-28.md) (clases 28-01 a 28-30). Aborda procedimientos especiales, recursos y ejecución, incluido el juicio de hacienda.
+   Clases clave: [28-07 · Procedimientos especiales: interdictos, jactancia, juicio de cuentas y juicio de hacienda](../curriculum/modulos/modulo-28.md), [28-09 · Recurso de apelación](../curriculum/modulos/modulo-28.md), [28-11 · Recurso de casación en el fondo](../curriculum/modulos/modulo-28.md), [28-13 · Juicio ejecutivo: título ejecutivo y requerimiento](../curriculum/modulos/modulo-28.md)
+7. 📚 [**Módulo 51 — Insolvencia, reorganización y cobranza**](../curriculum/modulos/modulo-51.md) (clases 51-01 a 51-20). Trata cobranza y concursos cuando el Fisco es acreedor.
+   Clases clave: [51-01 · Derecho de prenda general y preferencias de créditos](../curriculum/modulos/modulo-51.md), [51-05 · Ley de reorganización y liquidación de empresas y personas](../curriculum/modulos/modulo-51.md), [51-10 · Realización de bienes y pago a los acreedores](../curriculum/modulos/modulo-51.md)
+8. 📚 [**Módulo 52 — Derecho tributario**](../curriculum/modulos/modulo-52.md) (clases 52-01 a 52-26). Entrega el derecho tributario sustantivo: obligación, interpretación e infracciones.
+   Clases clave: [52-03 · Hecho gravado, obligación tributaria y sujetos](../curriculum/modulos/modulo-52.md), [52-04 · Interpretación y elusión tributaria](../curriculum/modulos/modulo-52.md), [52-21 · Infracciones y delitos tributarios](../curriculum/modulos/modulo-52.md)
+9. 📚 [**Módulo 53 — Litigación tributaria y aduanera**](../curriculum/modulos/modulo-53.md) (clases 53-01 a 53-15). Es el módulo propio de litigación tributaria y aduanera: reclamaciones, prueba y recursos.
+   Clases clave: [53-02 · Procedimiento general de reclamaciones tributarias](../curriculum/modulos/modulo-53.md), [53-03 · Tribunales Tributarios y Aduaneros: competencia](../curriculum/modulos/modulo-53.md), [53-04 · Prueba y sentencia en materia tributaria](../curriculum/modulos/modulo-53.md)
+10. 📚 [**Módulo 75 — Oratoria, alegatos e interrogatorios**](../curriculum/modulos/modulo-75.md) (clases 75-01 a 75-23). Entrena alegatos, interrogatorios y manejo oral de la audiencia.
+   Clases clave: [75-03 · Preparación de la audiencia y teoría del caso oral](../curriculum/modulos/modulo-75.md), [75-04 · Técnica del alegato de apertura](../curriculum/modulos/modulo-75.md), [75-09 · Técnica del alegato de clausura](../curriculum/modulos/modulo-75.md)
 
 ### Ampliación
 
-- [Módulo 10 — Derechos fundamentales y garantías constitucionales](../curriculum/modulos/modulo-10.md): derechos fundamentales y recurso de protección.
-- [Módulo 12 — Orgánica del Estado: poderes, Congreso y proceso legislativo](../curriculum/modulos/modulo-12.md): orgánica del Estado y potestad reglamentaria.
-- [Módulo 16 — Transparencia, datos personales y gobierno abierto](../curriculum/modulos/modulo-16.md): transparencia y reserva de lo que el Estado custodia.
-- [Módulo 56 — Libre competencia y protección del consumidor](../curriculum/modulos/modulo-56.md): libre competencia y consumo como ámbito de actuación estatal.
-- [Módulo 73 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-73.md): escritura jurídica para demandas, contestaciones y recursos.
-- [Módulo 76 — Profesiones jurídicas y auxiliares de la justicia](../curriculum/modulos/modulo-76.md): profesiones jurídicas y carreras en el sector público.
-- [Módulo 78 — Gestión de estudio, clientes y legal operations](../curriculum/modulos/modulo-78.md): gestión de casos y plazos para organizar la defensa.
+- [Módulo 11 — Derechos fundamentales y garantías constitucionales](../curriculum/modulos/modulo-11.md): derechos fundamentales y recurso de protección.
+- [Módulo 13 — Orgánica del Estado: poderes, Congreso y proceso legislativo](../curriculum/modulos/modulo-13.md): orgánica del Estado y potestad reglamentaria.
+- [Módulo 17 — Transparencia, datos personales y gobierno abierto](../curriculum/modulos/modulo-17.md): transparencia y reserva de lo que el Estado custodia.
+- [Módulo 57 — Libre competencia y protección del consumidor](../curriculum/modulos/modulo-57.md): libre competencia y consumo como ámbito de actuación estatal.
+- [Módulo 74 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-74.md): escritura jurídica para demandas, contestaciones y recursos.
+- [Módulo 77 — Profesiones jurídicas y auxiliares de la justicia](../curriculum/modulos/modulo-77.md): profesiones jurídicas y carreras en el sector público.
+- [Módulo 79 — Gestión de estudio, clientes y legal operations](../curriculum/modulos/modulo-79.md): gestión de casos y plazos para organizar la defensa.
 
 ### Práctica
 
@@ -115,9 +115,9 @@ El programa no habilita, no certifica ni reemplaza el título ni el proceso de a
 
 ## 🚀 Siguientes pasos
 
-1. Haz la base común: módulos 01, 07, 08 y 77.
-2. Estudia el módulo 14 y esquematiza los elementos de la falta de servicio.
-3. Lee el módulo 26 y arma la línea de tiempo procesal de un juicio FICTICIO.
+1. Haz la base común: módulos 01, 08, 09 y 78.
+2. Estudia el módulo 15 y esquematiza los elementos de la falta de servicio.
+3. Lee el módulo 27 y arma la línea de tiempo procesal de un juicio FICTICIO.
 4. Redacta una contestación con el laboratorio 4 y revísala con el [Revisor de escritos](../agents/revisor-de-escritos.md).
 5. Prepara un alegato breve con el [Entrenador oral](../agents/entrenador-oral.md).
 6. Verifica normas con el [Auditor de vigencia](../agents/auditor-de-vigencia.md) y entrega el caso para contrastarlo con la rúbrica.

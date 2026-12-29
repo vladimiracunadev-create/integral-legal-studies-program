@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 93 · Estadística, probabilidad y razonamiento cuantitativo en la prueba
+# Módulo 93 · Sociología jurídica y ciencias sociales del Derecho
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,143 +16,137 @@
 
 ![Módulo 93](../../assets/modulos/modulo-93.svg)
 
-**Bloque I · Materias especiales y transversales** · 16 clases (13 de contenido y 3 de cierre) · Clases 93-01–93-16 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 14 clases (11 de contenido y 3 de cierre) · Clases 93-01–93-14 · Jurisdicción principal: Chile
 
 [← Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 94 →](modulo-94.md)
 
 ## 🎯 Objetivo
 
-razonar correctamente con números en el proceso y evaluar críticamente la evidencia estadística y científica.
+comprender el Derecho como fenómeno social y aplicar métodos empíricos a su estudio.
 
 ## 📖 De qué trata
 
-Este módulo enseña a pensar con números cuando se discute la prueba. Parte de la probabilidad básica y la probabilidad condicional, presenta el teorema de Bayes y las tasas base, y revisa falacias como la del fiscal y la de la defensa. Aplica estas ideas a la evidencia de ADN, a las huellas y a la balística, y al valor de las pruebas científicas. Termina con muestreo, correlación y causalidad, gráficos engañosos y estadísticas oficiales. Sirve para no ser engañado por cifras.
+Este módulo observa el Derecho desde la sociedad. Presenta a los autores clásicos de la sociología jurídica, la brecha entre ley y práctica, el control social, el acceso a la justicia y la cultura jurídica. Luego revisa las profesiones jurídicas, los movimientos sociales y el uso estratégico del Derecho, y enseña métodos para investigar: encuestas, entrevistas, trabajo de campo y estudio cuantitativo de sentencias. Sirve para estudiar cómo funciona el Derecho en la realidad.
 
-Este módulo enseña a pensar con números cuando se discute la prueba. Parte por la probabilidad básica, con eventos, espacio muestral y reglas, y sigue con la probabilidad condicional y la independencia. El eje es el teorema de Bayes aplicado a la prueba: cómo debe cambiar una creencia cuando aparece nueva evidencia, y por qué las tasas base importan.
+Este módulo mira el Derecho como un hecho social. Parte por los clásicos de la sociología jurídica y por una pregunta: ¿se cumple realmente lo que dice la norma? Estudia la eficacia social de la norma y la brecha entre ley y práctica, el control social, el conflicto y el Derecho, el acceso a la justicia y sus barreras, y la cultura jurídica interna y externa.
 
-A partir de ahí se estudian errores de razonamiento muy frecuentes: la falacia del fiscal y la de la defensa, y otras falacias probabilísticas. Luego se pasa a la prueba científica: evidencia de ADN y probabilidad de coincidencia, estadística forense de huellas, balística y cotejos, y valor probatorio de las pruebas científicas. La última parte trata de leer datos: estudios, muestreo y sesgos de selección, correlación y causalidad, variables de confusión, visualización crítica de gráficos engañosos, estadísticas oficiales y datos judiciales abiertos.
+Luego examina a las profesiones jurídicas desde la sociología, los movimientos sociales y el uso estratégico del Derecho. Se explican métodos de investigación empírica: cualitativos, encuestas, entrevistas y trabajo de campo en tribunales, y la jurimetría o estudio cuantitativo de la jurisprudencia. Cierra con una clase sobre captura del Estado y clientelismo.
 
-Los ejemplos usan números inventados y casos FICTICIOS. El objetivo no es calcular como estadístico, sino evitar que se confunda una probabilidad con otra, y entender el alcance real de un informe pericial. Quien lo termina puede preguntar al perito lo que importa y detectar un gráfico o una cifra que engañan.
+El módulo enseña a no creer que una norma funciona solo porque existe. Una ley puede ser clara y no aplicarse por falta de recursos, desconfianza o costumbre. Con ejemplos FICTICIOS se aprende a diseñar una pequeña investigación, a formular preguntas y a leer críticamente un estudio. Quien lo termina entiende mejor por qué las personas acuden, o no, a los tribunales, y cómo se puede medir el funcionamiento real de la justicia.
 
 ![Recorrido de las clases del módulo 93](../../assets/modulos/modulo-93-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo sigue al de sociología jurídica, con el que comparte métodos, y se apoya en el de teoría y estrategia de la prueba, que enseñó qué es una prueba y cómo se valora. Aquí se agrega el lenguaje cuantitativo con que se discuten pericias de ADN, huellas y estadísticas.
+Este módulo sigue al de análisis económico del Derecho, y ambos se complementan: uno asume que las personas responden a incentivos, el otro observa cómo se comportan en realidad. Retoma lo visto en administración de tribunales y en profesiones jurídicas, porque las estadísticas judiciales y los roles profesionales son su materia prima.
 
-Da por sabidas las nociones de prueba pericial, estándar de prueba y sesgos cognitivos. Exige aritmética básica y la voluntad de leer ejemplos con calma.
+Da por sabidos los conceptos de norma, proceso y acceso a la justicia. No exige formación en ciencias sociales.
 
-Habilita el módulo de emergencias y de persuasión, que en parte usan cifras, y retoma, con herramientas numéricas, lo visto sobre pericias dudosas en el módulo de casos históricos, errores judiciales y crisis. Por su carácter transversal, entrega un conjunto de herramientas que se pueden usar en cualquier materia que se apoye en datos.
+Habilita el módulo de estadística y razonamiento cuantitativo, con el que comparte métodos, y el de persuasión y comunicación jurídica, porque entender al auditorio y a la sociedad mejora la argumentación. También da base crítica para las clínicas y el litigio de interés público.
 
 ## 🧰 Antes de empezar
 
-No se necesita saber estadística. Basta con aritmética y paciencia. Los ejemplos se hacen con tablas de frecuencias, por ejemplo 'de cada mil personas', que es la forma más clara de entender un cálculo probabilístico.
+Conviene tener curiosidad por la diferencia entre lo que dicen las normas y lo que ocurre. No se necesita conocimiento estadístico previo; se explican las ideas básicas. Se trabaja con ejemplos FICTICIOS: una encuesta inventada, una entrevista imaginaria, una tabla de datos simulada.
 
-Hábitos propios: escribe siempre la pregunta exacta antes de calcular, por ejemplo, '¿cuál es la probabilidad de que sea culpable dado que coincide?' y no '¿cuál es la probabilidad de que coincida?'. Dibuja la tabla de frecuencias. Revisa qué datos faltan.
+Hábitos propios: distinguir entre lo que se observa, lo que se interpreta y lo que se desea; registrar cómo se obtuvieron los datos; y desconfiar de conclusiones sin muestra o sin método. Una buena pregunta de investigación es corta y se puede responder con evidencia.
 
-Todas las cifras de ejemplo son FICTICIAS. Cuando se mencionen estadísticas oficiales reales, se verifican en la fuente. La IA puede equivocarse en cálculos; se verifica a mano.
+Si se citan datos reales, se verifican en la fuente oficial. La IA no es fuente de datos.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-93-01"></a>
-- **93-01 · Probabilidad básica: eventos, espacio muestral y reglas** — Explica qué es un evento, un espacio muestral y las reglas elementales de probabilidad. Se usan monedas y dados antes de pasar a ejemplos FICTICIOS.  
-  <sub>[← 92-14](modulo-92.md#clase-92-14) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [93-02 →](#clase-93-02)</sub>
+- **93-01 · Derecho y sociedad: clásicos de la sociología jurídica** — Presenta las ideas de autores clásicos sobre la relación entre Derecho y sociedad. Sirve para tener un marco para leer fenómenos jurídicos.  
+  <sub>[← 92-15](modulo-92.md#clase-92-15) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [93-02 →](#clase-93-02)</sub>
 <a id="clase-93-02"></a>
-- **93-02 · Probabilidad condicional e independencia** — Enseña qué cambia cuando se sabe que ocurrió otro hecho y qué significa que dos hechos sean independientes. Sirve para razonar sobre indicios.  
+- **93-02 · Eficacia social de la norma y brecha entre ley y práctica** — Explica por qué una norma puede existir y no cumplirse y cómo estudiarlo. Se usan ejemplos FICTICIOS.  
   <sub>[← 93-01](#clase-93-01) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [93-03 →](#clase-93-03)</sub>
 <a id="clase-93-03"></a>
-- **93-03 · Teorema de Bayes aplicado a la prueba** — Presenta cómo actualizar una probabilidad con nueva información. Se resuelve con números sencillos y un caso FICTICIO.  
+- **93-03 · Control social, conflicto y derecho** — Examina cómo el Derecho organiza el orden social y qué papel tiene en los conflictos. Sirve para pensar más allá de la letra de la norma.  
   <sub>[← 93-02](#clase-93-02) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [93-04 →](#clase-93-04)</sub>
 <a id="clase-93-04"></a>
-- **93-04 · Tasas base y errores de interpretación** — Explica por qué ignorar cuán común es un hecho lleva a errores graves. Sirve para interpretar pruebas con resultados «positivos».  
+- **93-04 · Acceso a la justicia y barreras sociales** — Identifica obstáculos económicos, geográficos y culturales para acudir a la justicia. Sirve para pensar soluciones desde la práctica.  
   <sub>[← 93-03](#clase-93-03) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [93-05 →](#clase-93-05)</sub>
 <a id="clase-93-05"></a>
-- **93-05 · Falacia del fiscal y falacia de la defensa** — Explica dos errores clásicos al leer una probabilidad de coincidencia. Sirve para detectar su uso incorrecto en alegatos.  
+- **93-05 · Cultura jurídica interna y externa** — Distingue la cultura de quienes trabajan en el sistema de la de quienes lo usan. Sirve para explicar diferencias de percepción.  
   <sub>[← 93-04](#clase-93-04) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [93-06 →](#clase-93-06)</sub>
 <a id="clase-93-06"></a>
-- **93-06 · Otras falacias probabilísticas en el razonamiento judicial** — Presenta errores como confundir probabilidad con certeza o ignorar pruebas repetidas. Sirve para revisar escritos con ojo crítico.  
+- **93-06 · Sociología de las profesiones jurídicas** — Presenta cómo se organizan las profesiones jurídicas y cómo cambian. Sirve para pensar el propio oficio con mirada crítica.  
   <sub>[← 93-05](#clase-93-05) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [93-07 →](#clase-93-07)</sub>
 <a id="clase-93-07"></a>
-- **93-07 · Evidencia de ADN y probabilidad de coincidencia** — Explica qué significa una coincidencia genética y cómo se comunica. Se cuida no afirmar más de lo que dicen los datos.  
+- **93-07 · Movimientos sociales y uso estratégico del Derecho** — Explica cómo los grupos sociales usan el Derecho para lograr cambios. Se evita tomar partido y se analizan estrategias.  
   <sub>[← 93-06](#clase-93-06) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [93-08 →](#clase-93-08)</sub>
 <a id="clase-93-08"></a>
-- **93-08 · Estadística forense: huellas, balística y cotejos** — Presenta cómo se comparan huellas y marcas y qué márgenes de error existen. Se verifican las fuentes técnicas al desarrollar la clase.  
+- **93-08 · Métodos cualitativos de investigación jurídica empírica** — Introduce entrevistas, observación y análisis de documentos. Sirve para investigar sin cifras.  
   <sub>[← 93-07](#clase-93-07) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [93-09 →](#clase-93-09)</sub>
 <a id="clase-93-09"></a>
-- **93-09 · Valor probatorio de las pruebas científicas** — Enseña a evaluar si una prueba científica es confiable y cómo se explica a un juez. Sirve para preparar y controvertir peritajes.  
+- **93-09 · Encuestas, entrevistas y trabajo de campo en tribunales** — Enseña a diseñar una encuesta o una entrevista y a cuidar la ética y la reserva. Se practica con un ejemplo FICTICIO.  
   <sub>[← 93-08](#clase-93-08) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [93-10 →](#clase-93-10)</sub>
 <a id="clase-93-10"></a>
-- **93-10 · Estudios, muestreo y sesgos de selección** — Explica cómo se elige una muestra y por qué los sesgos de selección distorsionan conclusiones. Sirve para leer estudios con criterio.  
+- **93-10 · Jurimetría y estudio cuantitativo de la jurisprudencia** — Explica cómo analizar muchas sentencias con herramientas estadísticas y qué precauciones tomar. Se citan fuentes oficiales.  
   <sub>[← 93-09](#clase-93-09) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [93-11 →](#clase-93-11)</sub>
 <a id="clase-93-11"></a>
-- **93-11 · Correlación, causalidad y variables de confusión** — Aclara por qué dos cosas pueden ir juntas sin que una cause la otra. Se usan ejemplos FICTICIOS cotidianos.  
+- **93-11 · Captura del Estado y clientelismo: enfoques sociológicos** — Presenta cómo el poder económico o político puede condicionar decisiones públicas y cómo se estudia. Se analiza en abstracto, sin casos reales.  
   <sub>[← 93-10](#clase-93-10) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [93-12 →](#clase-93-12)</sub>
 <a id="clase-93-12"></a>
-- **93-12 · Visualización crítica de datos y gráficos engañosos** — Enseña a detectar gráficos que exageran o esconden información. Sirve para presentar y cuestionar datos con honestidad.  
+- **93-12 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 93-11](#clase-93-11) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [93-13 →](#clase-93-13)</sub>
 <a id="clase-93-13"></a>
-- **93-13 · Estadísticas oficiales y datos judiciales abiertos** — Muestra dónde encontrar datos oficiales y cómo interpretarlos. Se anota siempre fuente, fecha y definición de cada indicador.  
+- **93-13 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 93-12](#clase-93-12) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [93-14 →](#clase-93-14)</sub>
 <a id="clase-93-14"></a>
-- **93-14 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 93-13](#clase-93-13) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [93-15 →](#clase-93-15)</sub>
-<a id="clase-93-15"></a>
-- **93-15 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 93-14](#clase-93-14) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [93-16 →](#clase-93-16)</sub>
-<a id="clase-93-16"></a>
-- **93-16 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 93-15](#clase-93-15) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [94-01 →](modulo-94.md#clase-94-01)</sub>
+- **93-14 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 93-13](#clase-93-13) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [94-01 →](modulo-94.md#clase-94-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Probabilidad condicional
+### Eficacia social de la norma
 
-Es la probabilidad de un evento sabiendo que ocurrió otro. Ejemplo FICTICIO: la probabilidad de que una prueba dé positivo si la persona tiene la condición, no es la misma que la de tener la condición si la prueba da positivo.
+Es el grado en que una norma se cumple en la práctica. Ejemplo FICTICIO: una ley que exige entregar información, pero nadie la solicita por desconocimiento.
 
-### Tasa base
+### Brecha entre ley y práctica
 
-Es la frecuencia del fenómeno en la población. Ignorarla lleva a sobrestimar la fuerza de un indicio.
+Es la distancia entre el texto y lo que ocurre. Se mide y se explica con factores como recursos, cultura y poder.
 
-### Falacia del fiscal
+### Acceso a la justicia
 
-Es confundir la probabilidad de la coincidencia con la probabilidad de culpabilidad. Es un error de lógica que puede distorsionar un juicio.
+Incluye barreras económicas, geográficas, culturales y de información que impiden usar el sistema.
 
-### Sesgo de selección
+### Cultura jurídica
 
-Ocurre cuando los datos no representan a la población, por cómo se eligieron.
+Son las ideas y actitudes sobre el Derecho: interna (de los profesionales) y externa (de la ciudadanía).
 
-### Variable de confusión
+### Jurimetría
 
-Es un factor que afecta a dos fenómenos y crea la apariencia de una relación entre ellos.
+Es el estudio cuantitativo de decisiones judiciales para detectar patrones, con cuidado por sus límites y sesgos.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Confundir la probabilidad de la evidencia con la probabilidad de la hipótesis. | Son preguntas distintas; el teorema de Bayes las conecta. |
-| Olvidar la tasa base. | Una prueba muy precisa en una población con pocos casos igual produce muchos falsos positivos. |
-| Interpretar 'una en un millón' como certeza. | Se considera cuántas personas podrían coincidir y cómo se obtuvo la cifra. |
-| Concluir causalidad a partir de correlación. | Se buscan variables de confusión y diseños que permitan inferir causa. |
-| Aceptar un gráfico sin mirar los ejes. | Un eje truncado o una escala engañosa distorsiona la lectura. |
-| Creer que una prueba científica es infalible. | Tienen error, límites y dependen del método y del perito. |
+| Suponer que una ley cumplida en el papel se cumple en la realidad. | Se mide la práctica, no solo el texto. |
+| Generalizar a partir de dos entrevistas. | Se explica el alcance de la muestra y el método. |
+| Confundir correlación con causalidad. | Dos fenómenos pueden ocurrir juntos sin que uno cause al otro. |
+| Pensar que el acceso a la justicia es solo cuestión de dinero. | También influyen el lenguaje, la distancia, la confianza y la información. |
+| Usar datos sin conocer cómo se recogieron. | Se revisa la fuente y sus límites. |
+| Creer que la sociología jurídica critica al Derecho por principio. | Busca entenderlo y mejorarlo con evidencia. |
 
 ## ✅ Al terminar podrás
 
-- calcularás probabilidades simples con tablas de frecuencias
-- aplicarás el teorema de Bayes a un ejemplo de prueba
-- identificarás la falacia del fiscal y la de la defensa
-- interpretarás una coincidencia de ADN y sus límites
-- evaluarás el valor probatorio de una prueba científica
-- reconocerás sesgos de muestreo y de confusión
-- leerás gráficos y estadísticas oficiales con ojo crítico
+- explicarás qué estudia la sociología jurídica
+- distinguirás la eficacia social de una norma y la brecha entre ley y práctica
+- identificarás barreras de acceso a la justicia
+- reconocerás rasgos de la cultura jurídica
+- diseñarás una pregunta de investigación empírica sencilla
+- leerás de forma crítica un estudio con encuestas o jurimetría
+- analizarás el uso estratégico del Derecho por movimientos sociales
 
 ## 📚 Cómo estudiar el módulo
 
-Haz el módulo con lápiz y papel. Para cada concepto, resuelve dos ejercicios con tablas de frecuencias naturales, 'sobre mil casos'. Primero entiende con números pequeños y luego pasa a porcentajes.
+Avanza de la teoría al método. Primero, clásicos y conceptos; luego, acceso a la justicia y profesiones; finalmente, métodos. Con cada método, diseña un mini estudio FICTICIO: pregunta, muestra, instrumento y límites.
 
-En el laboratorio adversarial, pide a una IA un cálculo bayesiano y verifícalo a mano; anota si falla. La evaluación aplicada plantea un caso FICTICIO con ADN y pide al estudiante explicar a un juez qué significa la cifra. Cierra con una lista de preguntas para cualquier perito.
+En el laboratorio adversarial toma un informe generado por IA con 'datos' y comprueba si las cifras existen en una fuente. La evaluación aplicada pide proponer un diseño de investigación sobre acceso a la justicia en un tribunal imaginario. Anota al cierre las fuentes oficiales de datos judiciales que usarías.
 
 ## 🏛️ Fuentes del módulo
 
@@ -160,11 +154,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Instituto Nacional de Estadísticas](https://www.ine.gob.cl) | Estadísticas oficiales y métodos |
-| [Servicio Médico Legal](https://www.sml.gob.cl) | Peritajes de ADN y ciencias forenses |
-| [Poder Judicial](https://www.pjud.cl) | Datos judiciales abiertos |
-| [Ministerio Público](https://www.fiscaliadechile.cl) | Información de investigación penal |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Textos normativos sobre prueba |
+| [Poder Judicial](https://www.pjud.cl) | Estadísticas e información judicial |
+| [Instituto Nacional de Estadísticas](https://www.ine.gob.cl) | Datos oficiales y métodos |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas de acceso a la justicia |
+| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Acceso a información pública |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Textos normativos y estudios legislativos |
 
 ## 🔗 Dónde encaja
 
@@ -172,7 +166,8 @@ Este módulo pertenece al [bloque I](../bloques/I/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 75 · Teoría y estrategia de la prueba](modulo-75.md)
+- [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)
+- [Módulo 10 · Teoría de la Constitución y bases de la institucionalidad](modulo-10.md)
 
 ## 📚 Clases
 
@@ -180,146 +175,57 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 93-01 | Probabilidad básica: eventos, espacio muestral y reglas | contenido | planificada |
-| 93-02 | Probabilidad condicional e independencia | contenido | planificada |
-| 93-03 | Teorema de Bayes aplicado a la prueba | contenido | planificada |
-| 93-04 | Tasas base y errores de interpretación | contenido | planificada |
-| 93-05 | Falacia del fiscal y falacia de la defensa | contenido | planificada |
-| 93-06 | Otras falacias probabilísticas en el razonamiento judicial | contenido | planificada |
-| 93-07 | Evidencia de ADN y probabilidad de coincidencia | contenido | planificada |
-| 93-08 | Estadística forense: huellas, balística y cotejos | contenido | planificada |
-| 93-09 | Valor probatorio de las pruebas científicas | contenido | planificada |
-| 93-10 | Estudios, muestreo y sesgos de selección | contenido | planificada |
-| 93-11 | Correlación, causalidad y variables de confusión | contenido | planificada |
-| 93-12 | Visualización crítica de datos y gráficos engañosos | contenido | planificada |
-| 93-13 | Estadísticas oficiales y datos judiciales abiertos | contenido | planificada |
-| 93-14 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 93-15 | Evaluación aplicada | cierre | planificada |
-| 93-16 | Integración y control de vigencia | cierre | planificada |
+| 93-01 | Derecho y sociedad: clásicos de la sociología jurídica | contenido | planificada |
+| 93-02 | Eficacia social de la norma y brecha entre ley y práctica | contenido | planificada |
+| 93-03 | Control social, conflicto y derecho | contenido | planificada |
+| 93-04 | Acceso a la justicia y barreras sociales | contenido | planificada |
+| 93-05 | Cultura jurídica interna y externa | contenido | planificada |
+| 93-06 | Sociología de las profesiones jurídicas | contenido | planificada |
+| 93-07 | Movimientos sociales y uso estratégico del Derecho | contenido | planificada |
+| 93-08 | Métodos cualitativos de investigación jurídica empírica | contenido | planificada |
+| 93-09 | Encuestas, entrevistas y trabajo de campo en tribunales | contenido | planificada |
+| 93-10 | Jurimetría y estudio cuantitativo de la jurisprudencia | contenido | planificada |
+| 93-11 | Captura del Estado y clientelismo: enfoques sociológicos | contenido | planificada |
+| 93-12 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 93-13 | Evaluación aplicada | cierre | planificada |
+| 93-14 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-107 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
+21 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
 
+- **[acceso a la justicia](../../docs/glosarios/letra-a.md):** Posibilidad real de las personas de reclamar sus derechos ante los tribunales.
+- **[anomia](../../docs/glosarios/letra-a.md):** Situación en que las normas pierden fuerza o no se cumplen en la sociedad.
 - **[anonimización](../../docs/glosarios/letra-a.md):** Quitar datos que identifican a las personas de una base de datos.
-- **[características de clase](../../docs/glosarios/letra-c.md):** Rasgos que comparten muchos objetos del mismo tipo.
-- **[características individuales](../../docs/glosarios/letra-c.md):** Marcas propias de un objeto que ayudan a distinguirlo de otros iguales.
-- **[causalidad inversa](../../docs/glosarios/letra-c.md):** Creer que una cosa provoca otra cuando en realidad es al revés.
-- **[clase de referencia](../../docs/glosarios/letra-c.md):** Grupo al que se decide que pertenece un caso para calcular su probabilidad.
-- **[conocimiento científicamente afianzado](../../docs/glosarios/letra-c.md):** Saber respaldado por la ciencia que el tribunal no puede contradecir al valorar la prueba.
-- **[correlación y causalidad](../../docs/glosarios/letra-c.md):** Que dos cosas ocurran juntas no significa que una cause la otra.
-- **[datos judiciales abiertos](../../docs/glosarios/letra-d.md):** Información de tribunales que se publica para que cualquiera la analice.
-- **[desviación estándar](../../docs/glosarios/letra-d.md):** Medida de cuánto se alejan los datos de su promedio.
-- **[distribución normal](../../docs/glosarios/letra-d.md):** Patrón en forma de campana: muchos casos al centro y pocos en los extremos.
-- **[efecto de anclaje](../../docs/glosarios/letra-e.md):** La primera cifra escuchada arrastra las estimaciones posteriores.
+- **[barreras de acceso a la justicia](../../docs/glosarios/letra-b.md):** Obstáculos que impiden que alguien reclame sus derechos, como costos o distancia.
+- **[brecha entre ley y práctica](../../docs/glosarios/letra-b.md):** Diferencia entre lo que dice la norma y lo que realmente ocurre.
+- **[control social](../../docs/glosarios/letra-c.md):** Mecanismos con que la sociedad hace que las personas cumplan las normas.
+- **[cultura jurídica](../../docs/glosarios/letra-c.md):** Ideas y actitudes de la gente y de los juristas sobre el Derecho.
+- **[Durkheim](../../docs/glosarios/letra-d.md):** Sociólogo clásico que estudió cómo las normas y el derecho cohesionan a la sociedad.
+- **[eficacia de la norma](../../docs/glosarios/letra-e.md):** Que la regla realmente se cumpla en la vida diaria y no quede solo escrita.
+- **[eficacia social](../../docs/glosarios/letra-e.md):** Qué tanto la gente realmente sigue una regla en la sociedad.
 - **[encuesta](../../docs/glosarios/letra-e.md):** Cuestionario aplicado a una muestra de personas para medir opiniones o hechos.
-- **[error aleatorio](../../docs/glosarios/letra-e.md):** Variación imprevisible entre mediciones de una misma cosa.
-- **[error de tipo I](../../docs/glosarios/letra-e.md):** Concluir que hay un efecto cuando en realidad no lo hay.
-- **[error de tipo II](../../docs/glosarios/letra-e.md):** No detectar un efecto que sí existe.
-- **[error sistemático](../../docs/glosarios/letra-e.md):** Desviación que empuja los resultados siempre hacia el mismo lado.
-- **[escala verbal de apoyo](../../docs/glosarios/letra-e.md):** Frases con que un perito describe cuánto respalda un hallazgo una versión frente a otra.
-- **[espacio muestral](../../docs/glosarios/letra-e.md):** Todos los resultados posibles de una situación incierta.
-- **[especificidad de una prueba](../../docs/glosarios/letra-e.md):** Capacidad de un examen para descartar lo que no está presente.
-- **[estadística descriptiva](../../docs/glosarios/letra-e.md):** Resume datos con promedios, porcentajes y gráficos.
-- **[estándar de prueba](../../docs/glosarios/letra-e.md):** Qué tan convencido debe estar el tribunal para dar por probado algo.
-- **[estudio observacional](../../docs/glosarios/letra-e.md):** Investigación que mira lo que ocurre sin intervenir.
-- **[evento](../../docs/glosarios/letra-e.md):** Un resultado o grupo de resultados de interés dentro de una situación incierta.
-- **[experimento aleatorio](../../docs/glosarios/letra-e.md):** Acción cuyo resultado no se puede saber de antemano, aunque sí se conocen los resultados posibles.
-- **[falacia](../../docs/glosarios/letra-f.md):** Razonamiento que parece bueno pero tiene un error que lo hace engañoso.
-- **[falacia de la conjunción](../../docs/glosarios/letra-f.md):** Creer que una historia con más detalles es más probable que una con menos.
-- **[falacia de la defensa](../../docs/glosarios/letra-f.md):** Error de restar importancia a una coincidencia de evidencia alegando que otras personas también podrían coincidir.
-- **[falacia del apostador](../../docs/glosarios/letra-f.md):** Creer que después de varios resultados iguales toca el contrario.
-- **[falacia del fiscal](../../docs/glosarios/letra-f.md):** Confundir la probabilidad de una coincidencia con la probabilidad de que el acusado sea culpable.
-- **[falacia del tirador de Texas](../../docs/glosarios/letra-f.md):** Elegir después de ver los datos solo los que forman un patrón y presentarlo como prueba.
-- **[falso negativo](../../docs/glosarios/letra-f.md):** Resultado que dice que algo no está presente cuando sí lo está.
-- **[falso positivo](../../docs/glosarios/letra-f.md):** Resultado que dice que algo está presente cuando en realidad no.
-- **[frecuencia relativa](../../docs/glosarios/letra-f.md):** Proporción de veces que algo aparece respecto del total observado.
-- **[frecuencias naturales](../../docs/glosarios/letra-f.md):** Explicar probabilidades con conteos de personas en vez de porcentajes.
-- **[gráfico engañoso](../../docs/glosarios/letra-g.md):** Gráfico que distorsiona la realidad, por ejemplo con ejes recortados.
-- **[grupo de control](../../docs/glosarios/letra-g.md):** Grupo que no recibe la intervención y sirve para comparar.
-- **[hipótesis alternativa forense](../../docs/glosarios/letra-h.md):** La otra explicación posible del hallazgo, normalmente la que sostiene la defensa.
-- **[hipótesis nula](../../docs/glosarios/letra-h.md):** Punto de partida estadístico que supone que no hay efecto ni diferencia.
-- **[incertidumbre de medición](../../docs/glosarios/letra-i.md):** Margen dentro del cual puede estar el valor real de algo medido.
-- **[independencia estadística](../../docs/glosarios/letra-i.md):** Dos hechos son independientes si saber uno no cambia la probabilidad del otro.
-- **[intervalo de confianza](../../docs/glosarios/letra-i.md):** Rango de valores dentro del cual se estima que está la cifra verdadera.
+- **[incidencia](../../docs/glosarios/letra-i.md):** Esfuerzo organizado para influir en leyes, políticas o decisiones públicas.
+- **[investigación cualitativa](../../docs/glosarios/letra-i.md):** Estudio basado en entrevistas y observación, no en números.
 - **[investigación cuantitativa](../../docs/glosarios/letra-i.md):** Estudio basado en datos numéricos y estadísticas.
+- **[investigación empírica](../../docs/glosarios/letra-i.md):** Estudio del Derecho a partir de datos observados de la realidad.
 - **[jurimetría](../../docs/glosarios/letra-j.md):** Estudio con números y datos de cómo deciden los tribunales.
-- **[marcadores STR](../../docs/glosarios/letra-m.md):** Trozos repetidos del ADN que varían entre personas y sirven para identificar.
-- **[margen de error](../../docs/glosarios/letra-m.md):** Rango de imprecisión que acompaña a una cifra obtenida de una muestra.
-- **[mediana](../../docs/glosarios/letra-m.md):** Valor que queda en el centro al ordenar los datos de menor a mayor.
-- **[metaanálisis](../../docs/glosarios/letra-m.md):** Método que combina los resultados de varios estudios sobre lo mismo.
-- **[mezcla de ADN](../../docs/glosarios/letra-m.md):** Muestra con material genético de más de una persona.
-- **[moda](../../docs/glosarios/letra-m.md):** El valor que más se repite en un conjunto de datos.
-- **[muestra representativa](../../docs/glosarios/letra-m.md):** Parte de un grupo que se parece a él lo suficiente para sacar conclusiones.
-- **[muestreo](../../docs/glosarios/letra-m.md):** Elegir un grupo representativo de casos para estudiar en lugar de todos.
-- **[muestreo aleatorio](../../docs/glosarios/letra-m.md):** Elegir al azar, de modo que todos tengan posibilidad conocida de ser seleccionados.
-- **[muestreo por conveniencia](../../docs/glosarios/letra-m.md):** Estudiar a quienes resulta más fácil encontrar.
-- **[negligencia de la tasa base](../../docs/glosarios/letra-n.md):** Olvidar cuán frecuente es algo en general al valorar un indicio particular.
-- **[niveles de proposición](../../docs/glosarios/letra-n.md):** Distinción entre preguntar de quién es un rastro, cómo llegó allí y si hubo delito.
-- **[paradoja de Simpson](../../docs/glosarios/letra-p.md):** Una tendencia que se ve en cada grupo puede invertirse al juntar todos los datos.
-- **[percentil](../../docs/glosarios/letra-p.md):** Posición que indica qué parte de los datos queda por debajo de un valor.
-- **[peritaje estadístico](../../docs/glosarios/letra-p.md):** Opinión de un experto que usa estadística para aclarar un hecho en un juicio.
-- **[perito de parte](../../docs/glosarios/letra-p.md):** Experto que una de las partes presenta para que informe.
-- **[población de referencia](../../docs/glosarios/letra-p.md):** Grupo de personas u objetos con el que se compara un rastro para saber qué tan raro es.
-- **[población estadística](../../docs/glosarios/letra-p.md):** Total del grupo que se quiere estudiar.
-- **[potencia estadística](../../docs/glosarios/letra-p.md):** Capacidad de un estudio para detectar un efecto cuando existe.
-- **[probabilidad](../../docs/glosarios/letra-p.md):** Medida de qué tan posible es que algo ocurra.
-- **[probabilidad a posteriori](../../docs/glosarios/letra-p.md):** Qué tan probable resulta algo después de considerar una prueba nueva.
-- **[probabilidad a priori](../../docs/glosarios/letra-p.md):** Qué tan probable se consideraba algo antes de conocer una prueba determinada.
-- **[probabilidad condicional](../../docs/glosarios/letra-p.md):** Probabilidad de que algo ocurra sabiendo que otra cosa ya ocurrió.
-- **[probabilidad conjunta](../../docs/glosarios/letra-p.md):** Posibilidad de que dos o más hechos ocurran a la vez.
-- **[probabilidad de coincidencia](../../docs/glosarios/letra-p.md):** Probabilidad de que otra persona al azar tenga el mismo perfil que una muestra.
-- **[probabilidad marginal](../../docs/glosarios/letra-p.md):** Posibilidad de un hecho considerado por sí solo, sin fijarse en los demás.
-- **[probabilidad total](../../docs/glosarios/letra-p.md):** Cálculo de la posibilidad de un hecho sumando todos los caminos por los que puede darse.
-- **[promedio](../../docs/glosarios/letra-p.md):** Valor típico que resulta de sumar datos y dividir por la cantidad.
-- **[prueba de ADN](../../docs/glosarios/letra-p.md):** Examen del material genético para comparar muestras e identificar personas.
-- **[prueba pericial](../../docs/glosarios/letra-p.md):** Informe de una persona experta que explica al tribunal aspectos técnicos que el juez no domina.
-- **[razón de oportunidades (odds ratio)](../../docs/glosarios/letra-r.md):** Compara la ventaja de que algo ocurra frente a que no ocurra en dos grupos.
-- **[razón de verosimilitud](../../docs/glosarios/letra-r.md):** Comparación entre qué tan esperable es una prueba si una versión es cierta y si lo es la otra.
-- **[razonamiento inductivo](../../docs/glosarios/letra-r.md):** Partir de casos particulares para sacar una regla general probable.
-- **[regla de la suma](../../docs/glosarios/letra-r.md):** Forma de calcular la probabilidad de que ocurra al menos uno de varios hechos.
-- **[regla del producto](../../docs/glosarios/letra-r.md):** Forma de calcular la probabilidad de que dos hechos ocurran juntos.
-- **[regresión a la media](../../docs/glosarios/letra-r.md):** Después de un resultado muy extremo suele venir uno más cercano a lo normal.
-- **[relación espuria](../../docs/glosarios/letra-r.md):** Dos cosas parecen ligadas sin que una cause la otra.
-- **[repetibilidad](../../docs/glosarios/letra-r.md):** Obtener lo mismo al repetir la medición en iguales condiciones.
-- **[reproducibilidad](../../docs/glosarios/letra-r.md):** Que otra persona o laboratorio llegue a un resultado equivalente.
-- **[riesgo absoluto](../../docs/glosarios/letra-r.md):** Posibilidad concreta de que algo le ocurra a un miembro de un grupo.
-- **[riesgo relativo](../../docs/glosarios/letra-r.md):** Cuántas veces es más probable algo en un grupo que en otro.
-- **[sensibilidad de una prueba](../../docs/glosarios/letra-s.md):** Capacidad de un examen para detectar lo que sí está presente.
-- **[sesgo de confirmación](../../docs/glosarios/letra-s.md):** Tendencia a buscar solo datos que apoyan lo que ya se cree.
-- **[sesgo de publicación](../../docs/glosarios/letra-s.md):** Se difunden más los estudios con resultados llamativos que los que no encuentran nada.
-- **[sesgo de respuesta](../../docs/glosarios/letra-s.md):** Las personas contestan distinto de lo que realmente piensan o hicieron.
-- **[sesgo de selección](../../docs/glosarios/letra-s.md):** Error por estudiar un grupo que no representa al total.
-- **[sesgo de supervivencia](../../docs/glosarios/letra-s.md):** Sacar conclusiones mirando solo los casos que llegaron al final.
-- **[sesgo retrospectivo](../../docs/glosarios/letra-s.md):** Ver algo como previsible solo porque ya se sabe cómo terminó.
-- **[significación estadística](../../docs/glosarios/letra-s.md):** Indicación de que un resultado sería raro si no existiera ningún efecto.
-- **[suceso complementario](../../docs/glosarios/letra-s.md):** Todo lo que puede ocurrir cuando no ocurre el hecho que interesa.
-- **[sucesos mutuamente excluyentes](../../docs/glosarios/letra-s.md):** Hechos que no pueden ocurrir a la vez.
-- **[tamaño del efecto](../../docs/glosarios/letra-t.md):** Cuán grande es la diferencia encontrada, más allá de si es detectable.
-- **[tasa base](../../docs/glosarios/letra-t.md):** Frecuencia general de algo en la población, que debe considerarse antes de interpretar un caso particular.
-- **[tasa de error del método](../../docs/glosarios/letra-t.md):** Cada cuánto se equivoca una técnica cuando se pone a prueba.
-- **[teorema de Bayes](../../docs/glosarios/letra-t.md):** Fórmula para actualizar qué tan probable es algo cuando aparece nueva información.
-- **[transposición del condicional](../../docs/glosarios/letra-t.md):** Confundir la probabilidad de la prueba si alguien es inocente con la de que sea inocente dada la prueba.
-- **[valor atípico](../../docs/glosarios/letra-v.md):** Dato que se aleja mucho de los demás.
-- **[valor p](../../docs/glosarios/letra-v.md):** Probabilidad de ver datos así o más extremos si no hubiera efecto.
-- **[valor predictivo negativo](../../docs/glosarios/letra-v.md):** Qué tan probable es que un resultado negativo sea correcto.
-- **[valor predictivo positivo](../../docs/glosarios/letra-v.md):** Qué tan probable es que un resultado positivo sea correcto.
-- **[valor probatorio](../../docs/glosarios/letra-v.md):** Fuerza con que una prueba convence al juez de un hecho.
-- **[variable de confusión](../../docs/glosarios/letra-v.md):** Factor oculto que hace parecer que dos cosas se relacionan sin que sea así.
-- **[varianza](../../docs/glosarios/letra-v.md):** Número que indica cuánto se dispersan los datos.
-- **[verificación ciega](../../docs/glosarios/letra-v.md):** Un segundo experto revisa sin saber qué concluyó el primero.
+- **[Max Weber](../../docs/glosarios/letra-m.md):** Sociólogo clásico que estudió la autoridad y el tipo de racionalidad del Derecho.
+- **[movimiento social](../../docs/glosarios/letra-m.md):** Grupo organizado que busca cambios sociales, a veces usando el Derecho.
+- **[profesiones jurídicas](../../docs/glosarios/letra-p.md):** Oficios del Derecho como la abogacía, la judicatura y el notariado.
+- **[sociología del Derecho](../../docs/glosarios/letra-s.md):** Estudia cómo funciona el Derecho dentro de la sociedad.
+- **[trabajo de campo](../../docs/glosarios/letra-t.md):** Observar y recoger datos en el lugar donde ocurre el fenómeno, como un tribunal.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 93-14. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 93-15, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 93-12. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 93-13, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Judicatura](../../rutas/judicatura.md)
-- [Criminalística y forense](../../rutas/criminalistica.md)
-- [Perito judicial](../../rutas/perito.md)
+- [Académico](../../rutas/academico.md)
+- [Derecho electoral y político](../../rutas/electoral-politico.md)
 - [Políticas públicas y análisis económico](../../rutas/politicas-publicas.md)
 
 ## ✅ Antes de dar por estudiada una clase

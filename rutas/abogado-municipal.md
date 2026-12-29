@@ -46,32 +46,32 @@ El programa **no** te da la experiencia de una oficina municipal ni te habilita 
 
 ## 🗺️ Tu ruta en el programa
 
-**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 07 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-07.md), [Módulo 08 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-08.md) y [Módulo 77 — Ética y deontología profesional](../curriculum/modulos/modulo-77.md). Hazlos primero; el resto se apoya en ellos.
+**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 78 — Ética y deontología profesional](../curriculum/modulos/modulo-78.md). Hazlos primero; el resto se apoya en ellos.
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 12 — Orgánica del Estado: poderes, Congreso y proceso legislativo**](../curriculum/modulos/modulo-12.md) (clases 12-01 a 12-24). Ubica a la administración local dentro del Estado y su gobierno regional.
-   Clases clave: [12-01 · Separación de funciones y órganos del Estado](../curriculum/modulos/modulo-12.md), [12-04 · Potestad reglamentaria y decretos](../curriculum/modulos/modulo-12.md), [12-15 · Gobierno y administración regional](../curriculum/modulos/modulo-12.md)
-2. 📚 [**Módulo 13 — Derecho administrativo general**](../curriculum/modulos/modulo-13.md) (clases 13-01 a 13-24). Es tu base: potestades, acto administrativo, procedimiento, recursos y control.
-   Clases clave: [13-06 · Potestades administrativas y discrecionalidad](../curriculum/modulos/modulo-13.md), [13-09 · Procedimiento administrativo general](../curriculum/modulos/modulo-13.md), [13-12 · Recursos administrativos](../curriculum/modulos/modulo-13.md), [13-13 · Contencioso administrativo y control judicial](../curriculum/modulos/modulo-13.md)
-3. 📚 [**Módulo 14 — Derecho administrativo sancionador y responsabilidad del Estado**](../curriculum/modulos/modulo-14.md) (clases 14-01 a 14-19). Aborda la potestad sancionadora y la responsabilidad del Estado y de funcionarios.
-   Clases clave: [14-02 · Principios del Derecho administrativo sancionador](../curriculum/modulos/modulo-14.md), [14-07 · Responsabilidad extracontractual del Estado](../curriculum/modulos/modulo-14.md), [14-11 · Responsabilidad administrativa de funcionarios](../curriculum/modulos/modulo-14.md)
-4. 📚 [**Módulo 15 — Contratación pública, municipalidades, probidad y Contraloría**](../curriculum/modulos/modulo-15.md) (clases 15-01 a 15-22). Es el módulo propio del rol: municipalidades, contratación, probidad y Contraloría.
-   Clases clave: [15-03 · Licitación pública y trato directo](../curriculum/modulos/modulo-15.md), [15-07 · Municipalidades: organización y atribuciones](../curriculum/modulos/modulo-15.md), [15-09 · Reclamo de ilegalidad municipal y control de los actos del municipio](../curriculum/modulos/modulo-15.md), [15-12 · Principio de probidad administrativa](../curriculum/modulos/modulo-15.md)
-5. 📚 [**Módulo 16 — Transparencia, datos personales y gobierno abierto**](../curriculum/modulos/modulo-16.md) (clases 16-01 a 16-14). Regula la transparencia que debe cumplir el municipio y la protección de datos.
-   Clases clave: [16-02 · Transparencia activa y pasiva](../curriculum/modulos/modulo-16.md), [16-04 · Causales de reserva y secreto](../curriculum/modulos/modulo-16.md), [16-06 · Principios y derechos del titular de datos](../curriculum/modulos/modulo-16.md)
-6. 📚 [**Módulo 59 — Urbanismo, construcción e inmobiliario**](../curriculum/modulos/modulo-59.md) (clases 59-01 a 59-17). Cubre permisos de edificación, planificación comunal y Dirección de Obras Municipales.
-   Clases clave: [59-02 · Instrumentos de planificación territorial: regional, intercomunal y comunal](../curriculum/modulos/modulo-59.md), [59-03 · Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales](../curriculum/modulos/modulo-59.md), [59-08 · Loteo, subdivisión y urbanización](../curriculum/modulos/modulo-59.md)
+1. 📚 [**Módulo 13 — Orgánica del Estado: poderes, Congreso y proceso legislativo**](../curriculum/modulos/modulo-13.md) (clases 13-01 a 13-24). Ubica a la administración local dentro del Estado y su gobierno regional.
+   Clases clave: [13-01 · Separación de funciones y órganos del Estado](../curriculum/modulos/modulo-13.md), [13-04 · Potestad reglamentaria y decretos](../curriculum/modulos/modulo-13.md), [13-15 · Gobierno y administración regional](../curriculum/modulos/modulo-13.md)
+2. 📚 [**Módulo 14 — Derecho administrativo general**](../curriculum/modulos/modulo-14.md) (clases 14-01 a 14-24). Es tu base: potestades, acto administrativo, procedimiento, recursos y control.
+   Clases clave: [14-06 · Potestades administrativas y discrecionalidad](../curriculum/modulos/modulo-14.md), [14-09 · Procedimiento administrativo general](../curriculum/modulos/modulo-14.md), [14-12 · Recursos administrativos](../curriculum/modulos/modulo-14.md), [14-13 · Contencioso administrativo y control judicial](../curriculum/modulos/modulo-14.md)
+3. 📚 [**Módulo 15 — Derecho administrativo sancionador y responsabilidad del Estado**](../curriculum/modulos/modulo-15.md) (clases 15-01 a 15-19). Aborda la potestad sancionadora y la responsabilidad del Estado y de funcionarios.
+   Clases clave: [15-02 · Principios del Derecho administrativo sancionador](../curriculum/modulos/modulo-15.md), [15-07 · Responsabilidad extracontractual del Estado](../curriculum/modulos/modulo-15.md), [15-11 · Responsabilidad administrativa de funcionarios](../curriculum/modulos/modulo-15.md)
+4. 📚 [**Módulo 16 — Contratación pública, municipalidades, probidad y Contraloría**](../curriculum/modulos/modulo-16.md) (clases 16-01 a 16-22). Es el módulo propio del rol: municipalidades, contratación, probidad y Contraloría.
+   Clases clave: [16-03 · Licitación pública y trato directo](../curriculum/modulos/modulo-16.md), [16-07 · Municipalidades: organización y atribuciones](../curriculum/modulos/modulo-16.md), [16-09 · Reclamo de ilegalidad municipal y control de los actos del municipio](../curriculum/modulos/modulo-16.md), [16-12 · Principio de probidad administrativa](../curriculum/modulos/modulo-16.md)
+5. 📚 [**Módulo 17 — Transparencia, datos personales y gobierno abierto**](../curriculum/modulos/modulo-17.md) (clases 17-01 a 17-14). Regula la transparencia que debe cumplir el municipio y la protección de datos.
+   Clases clave: [17-02 · Transparencia activa y pasiva](../curriculum/modulos/modulo-17.md), [17-04 · Causales de reserva y secreto](../curriculum/modulos/modulo-17.md), [17-06 · Principios y derechos del titular de datos](../curriculum/modulos/modulo-17.md)
+6. 📚 [**Módulo 60 — Urbanismo, construcción e inmobiliario**](../curriculum/modulos/modulo-60.md) (clases 60-01 a 60-17). Cubre permisos de edificación, planificación comunal y Dirección de Obras Municipales.
+   Clases clave: [60-02 · Instrumentos de planificación territorial: regional, intercomunal y comunal](../curriculum/modulos/modulo-60.md), [60-03 · Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales](../curriculum/modulos/modulo-60.md), [60-08 · Loteo, subdivisión y urbanización](../curriculum/modulos/modulo-60.md)
 
 ### Ampliación
 
-- [Módulo 26 — Procesal civil: teoría general y juicio ordinario](../curriculum/modulos/modulo-26.md): proceso civil: juicio ordinario y defensa en causas contra el municipio.
-- [Módulo 27 — Procesos especiales, recursos y ejecución](../curriculum/modulos/modulo-27.md): procesos especiales, recursos y ejecución, incluida la policía local.
-- [Módulo 10 — Derechos fundamentales y garantías constitucionales](../curriculum/modulos/modulo-10.md): derechos fundamentales frente a la actuación municipal.
-- [Módulo 21 — Responsabilidad civil contractual y extracontractual](../curriculum/modulos/modulo-21.md): responsabilidad civil y del Estado por daños.
-- [Módulo 51 — Derecho tributario](../curriculum/modulos/modulo-51.md): tributación municipal: patentes y derechos.
-- [Módulo 73 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-73.md): escritura jurídica para decretos, dictámenes e informes.
-- [Módulo 78 — Gestión de estudio, clientes y legal operations](../curriculum/modulos/modulo-78.md): gestión de plazos, casos y legal operations para la oficina jurídica.
+- [Módulo 27 — Procesal civil: teoría general y juicio ordinario](../curriculum/modulos/modulo-27.md): proceso civil: juicio ordinario y defensa en causas contra el municipio.
+- [Módulo 28 — Procesos especiales, recursos y ejecución](../curriculum/modulos/modulo-28.md): procesos especiales, recursos y ejecución, incluida la policía local.
+- [Módulo 11 — Derechos fundamentales y garantías constitucionales](../curriculum/modulos/modulo-11.md): derechos fundamentales frente a la actuación municipal.
+- [Módulo 22 — Responsabilidad civil contractual y extracontractual](../curriculum/modulos/modulo-22.md): responsabilidad civil y del Estado por daños.
+- [Módulo 52 — Derecho tributario](../curriculum/modulos/modulo-52.md): tributación municipal: patentes y derechos.
+- [Módulo 74 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-74.md): escritura jurídica para decretos, dictámenes e informes.
+- [Módulo 79 — Gestión de estudio, clientes y legal operations](../curriculum/modulos/modulo-79.md): gestión de plazos, casos y legal operations para la oficina jurídica.
 
 ### Práctica
 
@@ -108,9 +108,9 @@ El programa no habilita, no certifica ni reemplaza el título ni el proceso de a
 
 ## 🚀 Siguientes pasos
 
-1. Haz la base común: módulos 01, 07, 08 y 77.
-2. Estudia el módulo 13 y dibuja el camino de un acto administrativo y sus recursos.
-3. Lee el módulo 15 y esquematiza una licitación FICTICIA con sus controles.
+1. Haz la base común: módulos 01, 08, 09 y 78.
+2. Estudia el módulo 14 y dibuja el camino de un acto administrativo y sus recursos.
+3. Lee el módulo 16 y esquematiza una licitación FICTICIA con sus controles.
 4. Redacta un informe corto con el laboratorio 4 y revísalo con el [Revisor de escritos](../agents/revisor-de-escritos.md).
 5. Verifica una norma con el [Auditor de vigencia](../agents/auditor-de-vigencia.md) y [Ficha de norma](../templates/FICHA_NORMA.md).
 6. Entrega el dictamen y contrástalo con la rúbrica.

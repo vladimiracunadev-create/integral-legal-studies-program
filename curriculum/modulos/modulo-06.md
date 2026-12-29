@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 06 · Lectura jurídica, memoria y estudio
+# Módulo 06 · Lenguaje jurídico, semántica y latín
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,132 +16,126 @@
 
 ![Módulo 06](../../assets/modulos/modulo-06.svg)
 
-**Bloque A · Fundamentos y método** · 14 clases (11 de contenido y 3 de cierre) · Clases 06-01–06-14 · Jurisdicción principal: Chile
+**Bloque A · Fundamentos y método** · 12 clases (9 de contenido y 3 de cierre) · Clases 06-01–06-12 · Jurisdicción principal: Chile
 
 [← Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 07 →](modulo-07.md)
 
 ## 🎯 Objetivo
 
-desarrollar técnicas eficaces de lectura, retención y estudio del material jurídico.
+leer y redactar con precisión el lenguaje técnico del Derecho.
 
 ## 📖 De qué trata
 
-Es el módulo de método de estudio: aprender a leer leyes, sentencias y manuales y a organizar el aprendizaje con fichas, mapas y repaso. Está pensado para que el resto del programa se estudie con orden.
+Se ocupa de las palabras del Derecho: cómo se definen, por qué se vuelven ambiguas y cómo se redacta con precisión y claridad. Incluye latinismos de uso corriente y una introducción al inglés jurídico.
 
-Este módulo trata de cómo estudiar Derecho sin ahogarse. Quien empieza se encuentra con textos largos, densos y llenos de referencias, y no siempre sabe por dónde atacarlos. Aquí se enseña a leerlos con método: cómo se estructura un texto jurídico, qué buscar en cada parte y cómo reconocer lo esencial de lo accesorio.
+Este módulo trata del idioma del Derecho. Un contrato, una sentencia o una ley son textos, y los textos jurídicos tienen sus propias reglas de precisión: palabras que significan algo distinto de lo que dicen en la calle, frases largas con muchas condiciones y expresiones en latín que se heredaron y siguen en uso. Aprender ese lenguaje es el primer paso para leer y escribir con seguridad.
 
-Una clase se dedica especialmente a leer una sentencia, ese texto que cuenta un conflicto, lo que pidió cada parte y cómo lo resolvió el tribunal. Luego se pasa a técnicas de estudio: anotar de forma activa, subrayar con criterio, tomar notas, armar fichas jurídicas y usar técnicas de memoria aplicadas a normas y conceptos, siempre con comprensión previa.
+El módulo explica las características del lenguaje jurídico, sus defectos más comunes y cómo escribir con claridad sin perder rigor. Revisa las definiciones legales y los términos técnicos, y la diferencia entre el sentido natural de una palabra y su sentido técnico. Después dedica un tramo amplio a los brocardos y a las expresiones latinas de uso corriente, tanto las generales como las propias del Derecho civil.
 
-El módulo cierra mirando adelante: cómo preparar el examen de grado, la memoria y los concursos de ingreso, que exigen organizar un estudio largo. Le sirve a estudiantes de pregrado, personas que se preparan para un concurso y profesionales que retoman el estudio. No promete atajos, pero sí un método que ahorra tiempo y reduce el estrés.
+Termina con una introducción al inglés jurídico, útil para leer contratos internacionales y fuentes comparadas. El objetivo no es memorizar frases de adorno, sino entender su sentido, saber cuándo usarlas y cuándo es mejor una expresión simple. Le sirve a quien se enfrenta a textos jurídicos con miedo a no entenderlos o a escribir de forma confusa.
 
 ![Recorrido de las clases del módulo 06](../../assets/modulos/modulo-06-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Viene después de Introducción al Derecho, porque necesitas saber qué es una norma y una sentencia para leerlas con provecho. Se apoya también en el módulo de Lenguaje jurídico: la lectura se facilita cuando ya manejas los términos básicos.
+Se coloca después de Introducción al Derecho porque se apoya en sus conceptos y en la idea de que la norma se expresa en un texto. Todavía no hay materias específicas, y por eso es buen momento para detenerse en el lenguaje.
 
-Habilita a Investigación jurídica, doctrina y citación, que exige leer mucho y bien, y a todas las materias posteriores, donde la cantidad de lectura aumenta. Está pronto en el bloque porque las técnicas de estudio rinden más cuanto antes se adquieren; aprenderlas en el módulo 6 evita acumular malos hábitos durante años.
+Es la base de varios módulos siguientes. Lectura jurídica, memoria y estudio asume que ya sabes qué es un término técnico; Investigación jurídica, doctrina y citación requiere precisión al nombrar y definir; y toda la práctica profesional, desde redactar un escrito hasta un contrato, depende de escribir con exactitud. Por eso se ubica en el bloque de fundamentos y no más adelante.
 
 ## 🧰 Antes de empezar
 
-No se necesita ninguna técnica previa; basta tener un cuaderno o archivo digital y un lugar tranquilo. Lo más importante es la regularidad: sesiones cortas y frecuentes rinden más que maratones la víspera.
+No necesitas saber latín ni inglés avanzado. Basta con leer en español con atención y estar dispuesto a consultar un diccionario jurídico. Ten a mano el diccionario de la lengua española y un glosario de términos legales de una fuente confiable.
 
-Prepárate para probar métodos y quedarte con los que te sirvan; no todas las técnicas funcionan igual para todos. Evita copiar texto sin procesarlo: lo que no puedes explicar con tus palabras aún no lo sabes. Cuando uses una sentencia o norma de ejemplo, la clase se apoya en casos FICTICIOS y remite a la fuente oficial para los textos reales.
+Cuida el hábito de no «traducir» una expresión latina por lo que crees que significa: comprueba su sentido y su uso real. Evita llenar tus textos de latinismos para impresionar; la meta es la claridad. Cuando una clase cite una definición legal, el texto exacto se consulta en la fuente oficial con fecha de consulta.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-06-01"></a>
-- **06-01 · [Cómo se estructura un texto jurídico: ley, sentencia y manual 📄](../clases/06/06-01.md)** — Explica cómo se organizan una ley, una sentencia y un manual, y qué busca el lector en cada uno. Sirve para no leer los tres de la misma forma.  
-  <sub>[← 05-12](modulo-05.md#clase-05-12) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-02 →](#clase-06-02)</sub>
+- **06-01 · [Características del lenguaje jurídico 📄](../clases/06/06-01.md)** — Describe cómo suele escribirse en Derecho: términos técnicos, frases largas y fórmulas fijas. Sirve para entender por qué estos textos cuestan y cómo abordarlos.  
+  <sub>[← 05-16](modulo-05.md#clase-05-16) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-02 →](#clase-06-02)</sub>
 <a id="clase-06-02"></a>
-- **06-02 · [Lectura profunda de una norma 📄](../clases/06/06-02.md)** — Enseña a leer una norma con calma: identificar sujetos, verbos y condiciones, y releer lo difícil. Se practica con una norma FICTICIA sencilla.  
+- **06-02 · [Ambigüedad, vaguedad y textura abierta 📄](../clases/06/06-02.md)** — Explica por qué las palabras de la ley pueden tener más de un sentido o límites borrosos. Enseña a detectar el problema y a explicarlo antes de interpretarlo.  
   <sub>[← 06-01](#clase-06-01) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-03 →](#clase-06-03)</sub>
 <a id="clase-06-03"></a>
-- **06-03 · [Lectura de una sentencia: hechos, cuestión y decisión 📄](../clases/06/06-03.md)** — Enseña a separar en una sentencia los hechos, la pregunta jurídica y la decisión. Sirve para resumirla sin perder lo esencial.  
+- **06-03 · [Definiciones legales y términos técnicos 📄](../clases/06/06-03.md)** — Enseña a diferenciar una definición que da la propia norma de una palabra usada en su sentido corriente. Sirve para no atribuir a un término un significado que no tiene.  
   <sub>[← 06-02](#clase-06-02) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-04 →](#clase-06-04)</sub>
 <a id="clase-06-04"></a>
-- **06-04 · [Lectura acelerada con control de comprensión 📄](../clases/06/06-04.md)** — Presenta técnicas para leer más rápido sin dejar de entender, con preguntas de control. Sirve para repasar textos largos con criterio.  
+- **06-04 · [Claridad y precisión en la redacción jurídica 📄](../clases/06/06-04.md)** — Presenta criterios para redactar sin ambigüedades: frases breves, términos consistentes y orden lógico. Se practica con la corrección de textos FICTICIOS.  
   <sub>[← 06-03](#clase-06-03) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-05 →](#clase-06-05)</sub>
 <a id="clase-06-05"></a>
-- **06-05 · [Anotación activa y subrayado útil 📄](../clases/06/06-05.md)** — Enseña a marcar lo importante y a escribir notas al margen que luego sirvan. Sirve para dejar de subrayar todo y empezar a leer con una pregunta en mente.  
+- **06-05 · [Brocardos y máximas latinas de uso corriente 📄](../clases/06/06-05.md)** — Explica máximas latinas de uso corriente con su sentido actual y su origen. Sirve para reconocerlas en textos y evitar usarlas fuera de lugar.  
   <sub>[← 06-04](#clase-06-04) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-06 →](#clase-06-06)</sub>
 <a id="clase-06-06"></a>
-- **06-06 · [Mapas conceptuales y esquemas de instituciones 📄](../clases/06/06-06.md)** — Enseña a representar una institución jurídica en un esquema claro, con sus requisitos y efectos. Sirve para estudiar y para explicar a otros.  
+- **06-06 · [Locuciones latinas procesales 📄](../clases/06/06-06.md)** — Presenta expresiones latinas del lenguaje procesal y su significado práctico. Sirve para leer resoluciones y escritos sin perder el hilo.  
   <sub>[← 06-05](#clase-06-05) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-07 →](#clase-06-07)</sub>
 <a id="clase-06-07"></a>
-- **06-07 · [Notas de estudio y fichas jurídicas 📄](../clases/06/06-07.md)** — Muestra cómo hacer fichas con concepto, ejemplo, fuente y dudas. Sirve para tener un archivo propio y confiable de estudio.  
+- **06-07 · [Expresiones latinas de uso en el Derecho civil 📄](../clases/06/06-07.md)** — Explica expresiones latinas propias del Derecho civil y cuándo se usan. Sirve para entender los manuales y comentarios de contratos y obligaciones.  
   <sub>[← 06-06](#clase-06-06) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-08 →](#clase-06-08)</sub>
 <a id="clase-06-08"></a>
-- **06-08 · [Estudio espaciado y repaso activo 📄](../clases/06/06-08.md)** — Explica por qué repasar a intervalos funciona mejor que repetir de corrido y cómo organizarlo en la semana. Sirve para recordar durante meses y no solo la víspera.  
+- **06-08 · [Lenguaje claro y su aplicación a documentos jurídicos 📄](../clases/06/06-08.md)** — Enseña a transformar un documento oscuro en uno comprensible para cualquier persona, sin perder precisión jurídica. Se practica con ejemplos FICTICIOS.  
   <sub>[← 06-07](#clase-06-07) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-09 →](#clase-06-09)</sub>
 <a id="clase-06-09"></a>
-- **06-09 · [Técnicas de memoria aplicadas a normas y conceptos 📄](../clases/06/06-09.md)** — Presenta técnicas como asociación, historias e imágenes aplicadas a listas de requisitos y conceptos. Se advierte que la memoria no reemplaza la comprensión.  
+- **06-09 · [Inglés jurídico: lectura de textos, términos clave y falsos amigos frente al español jurídico 📄](../clases/06/06-09.md)** — Introduce el vocabulario jurídico básico en inglés y los falsos amigos que confunden a quien lee en español. Sirve para leer fuentes extranjeras con cuidado.  
   <sub>[← 06-08](#clase-06-08) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-10 →](#clase-06-10)</sub>
 <a id="clase-06-10"></a>
-- **06-10 · [Planificación del estudio y preparación de evaluaciones 📄](../clases/06/06-10.md)** — Enseña a repartir el tiempo, fijar metas semanales y practicar con preguntas de examen. Sirve para llegar con orden y calma a una prueba.  
+- **06-10 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/06/06-10.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 06-09](#clase-06-09) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-11 →](#clase-06-11)</sub>
 <a id="clase-06-11"></a>
-- **06-11 · [Preparación del examen de grado, la memoria y los concursos de ingreso 📄](../clases/06/06-11.md)** — Orienta sobre cómo prepararse para las instancias finales de la carrera y para concursos de ingreso. Se remite a las bases oficiales de cada proceso, que se verifican al desarrollar la clase.  
+- **06-11 · [Evaluación aplicada 📄](../clases/06/06-11.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 06-10](#clase-06-10) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-12 →](#clase-06-12)</sub>
 <a id="clase-06-12"></a>
-- **06-12 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/06/06-12.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 06-11](#clase-06-11) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-13 →](#clase-06-13)</sub>
-<a id="clase-06-13"></a>
-- **06-13 · [Evaluación aplicada 📄](../clases/06/06-13.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 06-12](#clase-06-12) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-14 →](#clase-06-14)</sub>
-<a id="clase-06-14"></a>
-- **06-14 · [Integración y control de vigencia 📄](../clases/06/06-14.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 06-13](#clase-06-13) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [07-01 →](modulo-07.md#clase-07-01)</sub>
+- **06-12 · [Integración y control de vigencia 📄](../clases/06/06-12.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 06-11](#clase-06-11) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [07-01 →](modulo-07.md#clase-07-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Lectura por capas
+### Término técnico
 
-Se lee primero el texto completo de forma rápida para captar el tema, luego con más detalle para entender cada parte y al final se revisa lo marcado. Es como mirar un edificio desde la calle antes de recorrer cada piso.
+Es una palabra con un significado preciso dentro del Derecho, a veces distinto del uso común. Por ejemplo, «dominio» no es lo mismo que «tener algo en la mano»: es el derecho de propiedad. Usar el término correcto evita malentendidos.
 
-### Anatomía de una sentencia
+### Definición legal
 
-Una sentencia suele tener una parte expositiva (qué ocurrió y qué se pide), una considerativa (los razonamientos) y una resolutiva (lo que se decide). Leerla así ayuda a no perderse.
+Es la explicación que la propia ley da de una palabra para que se entienda igual en todo el texto. Piensa en el glosario al inicio de un manual FICTICIO: dentro de ese manual, la palabra significa lo que él dice.
 
-### Anotación activa
+### Brocardo
 
-Consiste en dialogar con el texto: poner preguntas al margen, resumir cada párrafo en una línea y marcar solo lo esencial. Subrayarlo todo equivale a no subrayar nada.
+Es una máxima breve, muchas veces en latín, que resume un principio. Sirve como atajo mental, pero nunca reemplaza el análisis de la norma aplicable.
 
-### Ficha jurídica
+### Claridad y precisión
 
-Es una tarjeta con el concepto, su fuente, un ejemplo y una duda. Sirve para repasar y para armar luego tu propio mapa de la materia.
+Escribir bien en Derecho es decir exactamente lo necesario, con frases bien ordenadas, sin ambigüedad. Una coma mal puesta puede cambiar un derecho.
 
-### Repaso espaciado
+### Inglés jurídico
 
-Memorizar mejor no es repetir más horas seguidas, sino repasar en intervalos crecientes. Así las normas y conceptos se fijan con comprensión.
+Es el vocabulario inglés usado en contratos y documentos internacionales. Conviene saber que algunas palabras no tienen equivalente exacto en español porque nacen de otro sistema jurídico.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Subrayar todo el texto | Lo importante se pierde. Subraya solo ideas centrales y escribe al margen con tus palabras. |
-| Leer una sentencia solo por la decisión | La decisión sin los razonamientos no enseña. Lo valioso está en cómo se llegó a ella. |
-| Memorizar sin entender | Lo que se memoriza sin comprender se olvida pronto y no sirve para aplicar. Primero comprende, luego fija. |
-| Dejar todo para la víspera | El estudio concentrado rinde poco. Planifica repasos distribuidos desde el comienzo. |
-| Copiar apuntes ajenos sin revisarlos | Pueden tener errores. Hay que contrastarlos con la fuente oficial. |
-| Preparar el examen de grado al final | Empieza antes: ordena temas, simula preguntas y revisa tus puntos débiles con tiempo. |
+| Usar latinismos para sonar más serio | El latín debe aclarar, no adornar. Si una frase simple dice lo mismo, prefiérela. |
+| Dar a una palabra su sentido de la calle | Muchos términos tienen sentido técnico. Verifica en la definición legal o en el diccionario especializado. |
+| Memorizar brocardos como si fueran leyes | Son orientaciones. La solución de un caso se justifica con la norma vigente, no con una máxima. |
+| Redactar frases larguísimas | Dividir en frases cortas, con sujeto y verbo claros, no resta seriedad y evita ambigüedades. |
+| Traducir palabra por palabra del inglés | Algunos términos nacen de otro sistema y no tienen equivalente exacto. Se explica el concepto y luego se elige la mejor traducción. |
+| Citar una definición sin revisar la fuente | Una definición legal puede cambiar. Se consulta el texto actualizado y se anota la fecha. |
 
 ## ✅ Al terminar podrás
 
-- Identificarás las partes de un texto jurídico y de una sentencia y qué buscar en cada una.
-- Aplicarás la lectura por capas a un texto largo.
-- Tomarás notas y fichas propias que sirvan para repasar.
-- Usarás técnicas de memoria sin dejar de comprender.
-- Armarás un plan de estudio con repasos espaciados.
-- Prepararás un cronograma realista para el examen de grado, la memoria o un concurso.
+- Reconocerás las características del lenguaje jurídico y sus vicios más comunes.
+- Distinguirás el sentido técnico del sentido natural de una palabra.
+- Usarás una definición legal citando bien su fuente.
+- Explicarás el sentido de los brocardos y expresiones latinas de uso corriente.
+- Reescribirás un párrafo confuso en un texto claro y preciso.
+- Leerás términos básicos de inglés jurídico en un documento sencillo.
 
 ## 📚 Cómo estudiar el módulo
 
-Aplica cada técnica a un material real: lee con el método de capas una sentencia FICTICIA breve que te entregue el laboratorio, anota con preguntas al margen y arma tres fichas. Al día siguiente repasa solo con las fichas; a los tres días, de nuevo; a la semana, otra vez. Registra qué recordaste y qué no.
+Divide el estudio en tres sesiones: lenguaje y definiciones, latín, e inglés. En la primera, toma un párrafo FICTICIO enredado y reescríbelo en frases cortas; compáralo con una versión de un compañero. En la segunda, arma tarjetas con cada expresión latina, su sentido y un ejemplo propio, y repásalas con espaciado de días. En la tercera, lee un contrato sencillo FICTICIO en inglés y subraya los términos que no tienen equivalente exacto.
 
-En la última parte del módulo diseña tu propio cronograma hacia el examen de grado o la memoria, con metas semanales. Usa la evaluación de cierre para comprobar que puedes explicar cada técnica y cuándo conviene. Si trabajas con textos oficiales, descárgalos de la Biblioteca del Congreso o del Poder Judicial y anota la fecha de consulta en cada ficha.
+Usa el laboratorio para ejercicios de reemplazo (frase confusa a frase clara) y la evaluación de cierre para comprobar que explicas con tus palabras los términos y latinismos. Para definiciones oficiales, consulta la Biblioteca del Congreso y el Poder Judicial y anota la fecha de consulta.
 
 ## 🏛️ Fuentes del módulo
 
@@ -149,10 +143,10 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Texto oficial de normas para practicar la lectura jurídica. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias y comunicados para practicar la lectura de fallos. |
-| [Oficina Judicial Virtual](https://oficinajudicialvirtual.pjud.cl) | Consulta de causas, útil para entender la estructura de las resoluciones. |
-| [Senado de la República](https://www.senado.cl) | Información oficial sobre el proceso legislativo, útil para ubicar el contexto de las normas. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Definiciones legales y texto oficial de las normas. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Uso del lenguaje jurídico en resoluciones y comunicados judiciales. |
+| [Tribunal Constitucional de Chile](https://www.tcchile.cl) | Sentencias que permiten observar cómo se redacta y se razona en una decisión de alto nivel. |
+| [Senado de la República](https://www.senado.cl) | Informes y debates legislativos, útiles para observar el lenguaje con que se redactan las leyes. |
 
 ## 🔗 Dónde encaja
 
@@ -168,151 +162,135 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 06-01 | [Cómo se estructura un texto jurídico: ley, sentencia y manual](../clases/06/06-01.md) | contenido | borrador |
-| 06-02 | [Lectura profunda de una norma](../clases/06/06-02.md) | contenido | borrador |
-| 06-03 | [Lectura de una sentencia: hechos, cuestión y decisión](../clases/06/06-03.md) | contenido | borrador |
-| 06-04 | [Lectura acelerada con control de comprensión](../clases/06/06-04.md) | contenido | borrador |
-| 06-05 | [Anotación activa y subrayado útil](../clases/06/06-05.md) | contenido | borrador |
-| 06-06 | [Mapas conceptuales y esquemas de instituciones](../clases/06/06-06.md) | contenido | borrador |
-| 06-07 | [Notas de estudio y fichas jurídicas](../clases/06/06-07.md) | contenido | borrador |
-| 06-08 | [Estudio espaciado y repaso activo](../clases/06/06-08.md) | contenido | borrador |
-| 06-09 | [Técnicas de memoria aplicadas a normas y conceptos](../clases/06/06-09.md) | contenido | borrador |
-| 06-10 | [Planificación del estudio y preparación de evaluaciones](../clases/06/06-10.md) | contenido | borrador |
-| 06-11 | [Preparación del examen de grado, la memoria y los concursos de ingreso](../clases/06/06-11.md) | contenido | borrador |
-| 06-12 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/06/06-12.md) | cierre | borrador |
-| 06-13 | [Evaluación aplicada](../clases/06/06-13.md) | cierre | borrador |
-| 06-14 | [Integración y control de vigencia](../clases/06/06-14.md) | cierre | borrador |
+| 06-01 | [Características del lenguaje jurídico](../clases/06/06-01.md) | contenido | borrador |
+| 06-02 | [Ambigüedad, vaguedad y textura abierta](../clases/06/06-02.md) | contenido | borrador |
+| 06-03 | [Definiciones legales y términos técnicos](../clases/06/06-03.md) | contenido | borrador |
+| 06-04 | [Claridad y precisión en la redacción jurídica](../clases/06/06-04.md) | contenido | borrador |
+| 06-05 | [Brocardos y máximas latinas de uso corriente](../clases/06/06-05.md) | contenido | borrador |
+| 06-06 | [Locuciones latinas procesales](../clases/06/06-06.md) | contenido | borrador |
+| 06-07 | [Expresiones latinas de uso en el Derecho civil](../clases/06/06-07.md) | contenido | borrador |
+| 06-08 | [Lenguaje claro y su aplicación a documentos jurídicos](../clases/06/06-08.md) | contenido | borrador |
+| 06-09 | [Inglés jurídico: lectura de textos, términos clave y falsos amigos frente al español jurídico](../clases/06/06-09.md) | contenido | borrador |
+| 06-10 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/06/06-10.md) | cierre | borrador |
+| 06-11 | [Evaluación aplicada](../clases/06/06-11.md) | cierre | borrador |
+| 06-12 | [Integración y control de vigencia](../clases/06/06-12.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
-115 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
+100 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
 
-- **[acróstico o sigla mnemotécnica](../../docs/glosarios/letra-a.md):** Palabra o frase hecha con las iniciales de lo que se quiere recordar.
-- **[admisibilidad](../../docs/glosarios/letra-a.md):** Control previo de requisitos formales antes de revisar el fondo.
-- **[agrupación de información](../../docs/glosarios/letra-a.md):** Juntar elementos sueltos en bloques con sentido.
-- **[anotación](../../docs/glosarios/letra-a.md):** Todo lo que el lector escribe sobre el texto o a su lado.
-- **[apunte](../../docs/glosarios/letra-a.md):** Registro rápido y provisional de lo que se escucha o se lee.
-- **[árbol de clasificación](../../docs/glosarios/letra-a.md):** Esquema que divide una clase en tipos según un criterio.
-- **[articulado](../../docs/glosarios/letra-a.md):** El cuerpo de una ley ordenado en disposiciones numeradas.
-- **[atomicidad de la ficha](../../docs/glosarios/letra-a.md):** Regla de poner una sola idea en cada ficha.
-- **[autoevaluación](../../docs/glosarios/letra-a.md):** Juzgar el propio trabajo con criterios claros.
-- **[bases de un concurso](../../docs/glosarios/letra-b.md):** Documento que fija las reglas de un concurso concreto.
-- **[cedulario](../../docs/glosarios/letra-c.md):** Lista de temas o preguntas que pueden salir en un examen oral.
-- **[clave de recuperación](../../docs/glosarios/letra-c.md):** Pista que ayuda a encontrar en la memoria lo guardado.
-- **[código de marcas](../../docs/glosarios/letra-c.md):** Conjunto fijo de símbolos, cada uno con un significado.
-- **[concepto](../../docs/glosarios/letra-c.md):** La idea de los rasgos que algo debe reunir.
-- **[concurso de antecedentes](../../docs/glosarios/letra-c.md):** Selección para un cargo comparando los méritos de los postulantes.
-- **[concurso de selección](../../docs/glosarios/letra-c.md):** Proceso con bases públicas, requisitos y etapas para elegir a quien ocupa un cargo o recibe un beneficio.
-- **[condición acumulativa](../../docs/glosarios/letra-c.md):** Requisito que debe cumplirse junto con todos los demás.
-- **[condición alternativa](../../docs/glosarios/letra-c.md):** Requisito que basta por sí solo entre varias opciones.
-- **[considerando](../../docs/glosarios/letra-c.md):** Cada razón o fundamento numerado que el juez expone en la sentencia.
-- **[contaminación de materiales](../../docs/glosarios/letra-c.md):** Que un error se copie a las fichas, mapas o resúmenes hechos a partir de él.
-- **[cotejo con la fuente](../../docs/glosarios/letra-c.md):** Comparar lo que uno produjo con la fuente original.
-- **[criterio de clasificación](../../docs/glosarios/letra-c.md):** La pregunta que separa las ramas de una clasificación.
-- **[cronograma de estudio](../../docs/glosarios/letra-c.md):** Plan con qué estudiar cada día y cuándo repasar.
-- **[cuadro comparativo](../../docs/glosarios/letra-c.md):** Tabla que pone lado a lado instituciones parecidas.
-- **[cuestión jurídica](../../docs/glosarios/letra-c.md):** La pregunta de Derecho que el caso obliga a responder.
-- **[curva del olvido](../../docs/glosarios/letra-c.md):** Lo aprendido se va borrando con el tiempo si no se repasa.
-- **[defensa oral](../../docs/glosarios/letra-d.md):** Explicar un trabajo sin apuntes y responder preguntas.
-- **[deformación mnemotécnica](../../docs/glosarios/letra-d.md):** Error que introduce el propio truco para recordar.
-- **[descriptor de desempeño](../../docs/glosarios/letra-d.md):** La frase que describe cómo se ve un nivel de logro.
-- **[deuda de repaso](../../docs/glosarios/letra-d.md):** Repasos y revisiones atrasados que se van acumulando.
-- **[diagrama de flujo](../../docs/glosarios/letra-d.md):** Dibujo de pasos y decisiones que muestra cómo se avanza en un proceso.
+- **[accessorium sequitur principale](../../docs/glosarios/letra-a.md):** Lo accesorio sigue la suerte de lo principal.
+- **[ambigüedad](../../docs/glosarios/letra-a.md):** Cuando una palabra o frase puede entenderse de dos o más maneras.
+- **[ambigüedad léxica](../../docs/glosarios/letra-a.md):** Duda que nace de una palabra con varios significados posibles.
+- **[ambigüedad referencial](../../docs/glosarios/letra-a.md):** Duda sobre a quién o a qué se refiere una palabra como «su», «dicho» o «el mismo».
+- **[anclaje](../../docs/glosarios/letra-a.md):** Quedarse pegado a la primera cifra o respuesta vista.
+- **[anfibología](../../docs/glosarios/letra-a.md):** Frase que puede entenderse de dos maneras por cómo está armada.
+- **[arcaísmo forense](../../docs/glosarios/letra-a.md):** Palabra o giro antiguo que se sigue usando en los escritos.
+- **[arquitectura del documento](../../docs/glosarios/letra-a.md):** La organización de un texto en títulos, secciones, tablas y remisiones.
+- **[brevedad](../../docs/glosarios/letra-b.md):** Decir lo necesario sin palabras de relleno.
+- **[brocardo](../../docs/glosarios/letra-b.md):** Frase breve, casi siempre en latín, que resume una regla del Derecho.
+- **[calco lingüístico](../../docs/glosarios/letra-c.md):** Copiar la forma de una expresión extranjera y que suene raro o engañe.
+- **[claridad](../../docs/glosarios/letra-c.md):** Facilidad con que el destinatario entiende qué dice un texto.
+- **[cláusula de escape](../../docs/glosarios/letra-c.md):** Frase vaga que permite a una parte decidir sola si cumple.
+- **[cláusula de ley aplicable](../../docs/glosarios/letra-c.md):** Parte del contrato donde se elige qué derecho lo rige.
+- **[cláusula general](../../docs/glosarios/letra-c.md):** Regla amplia que da al juez un criterio flexible.
+- **[concepto jurídico indeterminado](../../docs/glosarios/letra-c.md):** Expresión abierta, como «buena fe», que se precisa en cada caso.
+- **[consideration](../../docs/glosarios/letra-c.md):** En inglés jurídico contractual, «consideration» no suele significar «consideración»: es lo que cada parte entrega o promete a cambio, parecido a una contraprestación.
+- **[definición circular](../../docs/glosarios/letra-d.md):** La que usa la misma palabra definida para explicarla, así que no informa nada.
+- **[definición estipulativa](../../docs/glosarios/letra-d.md):** La que alguien fija para usar una palabra de cierta manera en su documento.
+- **[definición legal](../../docs/glosarios/letra-d.md):** Significado de una palabra que la propia ley establece para sus fines.
+- **[definición lexicográfica](../../docs/glosarios/letra-d.md):** La que cuenta cómo se usa una palabra, como en un diccionario.
+- **[definición por género y diferencia](../../docs/glosarios/letra-d.md):** Definir diciendo a qué clase pertenece algo y qué lo distingue dentro de ella.
+- **[definición trampa](../../docs/glosarios/letra-d.md):** Definición que cambia el sentido esperado de una palabra sin advertirlo.
+- **[definir](../../docs/glosarios/letra-d.md):** Fijar o explicar qué significa una expresión.
+- **[derecho continental](../../docs/glosarios/letra-d.md):** Tradición jurídica, a la que pertenece Chile, organizada en torno a códigos y leyes escritas.
+- **[destinatario](../../docs/glosarios/letra-d.md):** La persona para quien se escribe un texto.
 - **[disparador de actualización](../../docs/glosarios/letra-d.md):** Un suceso que obliga a volver a revisar lo concluido.
-- **[dosier](../../docs/glosarios/letra-d.md):** Conjunto de documentos que se reciben para trabajar.
-- **[efecto jurídico](../../docs/glosarios/letra-e.md):** Lo que se sigue si se cumplen las condiciones de una regla.
-- **[elaboración](../../docs/glosarios/letra-e.md):** Conectar lo nuevo con un porqué, un ejemplo o algo que ya se sabe.
-- **[enlace cruzado](../../docs/glosarios/letra-e.md):** Relación entre ideas que están en ramas distintas de un mapa.
-- **[epígrafe](../../docs/glosarios/letra-e.md):** El título corto de una parte del texto que anuncia su contenido.
-- **[error sembrado](../../docs/glosarios/letra-e.md):** Falla puesta a propósito en un material para que se la encuentre.
-- **[etiqueta temática](../../docs/glosarios/letra-e.md):** Palabra clave que permite reunir materiales de temas cruzados.
-- **[examen de grado](../../docs/glosarios/letra-e.md):** Examen final con que se obtiene el grado o título universitario en Derecho.
-- **[excepción a una regla](../../docs/glosarios/letra-e.md):** Un caso en que la regla general no se aplica o cambia su efecto.
-- **[exposición de motivos](../../docs/glosarios/letra-e.md):** La parte que cuenta por qué se quiso dictar una norma.
-- **[falla crítica](../../docs/glosarios/letra-f.md):** Error que obliga a rehacer un trabajo aunque el puntaje alcance.
-- **[ficha de estudio](../../docs/glosarios/letra-f.md):** Tarjeta o resumen breve de una norma, sentencia o concepto para repasar.
-- **[ficha de sentencia](../../docs/glosarios/letra-f.md):** Resumen ordenado de un fallo: hechos, problema, decisión y razones.
-- **[ficha jurídica](../../docs/glosarios/letra-f.md):** Registro breve y de estructura fija sobre una sola unidad: concepto, norma, fallo o fuente.
-- **[glosa](../../docs/glosarios/letra-g.md):** Una nota explicativa al margen de un texto.
+- **[doblete jurídico (legal doublet)](../../docs/glosarios/letra-d.md):** Parejas de palabras casi iguales, típicas del inglés legal.
+- **[dura lex sed lex](../../docs/glosarios/letra-d.md):** La ley es dura, pero es la ley.
+- **[encabezado de cláusula](../../docs/glosarios/letra-e.md):** Título que orienta sobre el tema de una cláusula, sin reemplazar su lectura.
+- **[enunciado prescriptivo](../../docs/glosarios/letra-e.md):** Frase que ordena, prohíbe o permite algo, aunque no use el modo imperativo.
+- **[equivalencia funcional](../../docs/glosarios/letra-e.md):** Comparar o traducir usando la institución que cumple un papel parecido, aunque no sea idéntica.
+- **[equivalencia jurídica](../../docs/glosarios/letra-e.md):** Que la versión más clara de un texto conserve los mismos derechos, deberes, condiciones y plazos.
+- **[estipulación de significado](../../docs/glosarios/letra-e.md):** Decir en un documento qué se entenderá por una palabra.
+- **[extensión de un concepto](../../docs/glosarios/letra-e.md):** Los casos a los que un término se aplica.
+- **[falacia de equívoco](../../docs/glosarios/letra-f.md):** Cambiar el sentido de una palabra en medio de un razonamiento.
+- **[falsos amigos](../../docs/glosarios/letra-f.md):** Palabras de otro idioma que se parecen a una española pero significan otra cosa.
+- **[fidelidad al texto original](../../docs/glosarios/letra-f.md):** Conservar obligaciones, condiciones, excepciones y plazos al reescribir.
+- **[fórmula procesal romana](../../docs/glosarios/letra-f.md):** Un texto breve que decía al juez qué debía decidir.
+- **[gerundio de posterioridad](../../docs/glosarios/letra-g.md):** Usar un gerundio para algo que ocurrió después, lo que es incorrecto.
 - **[gravedad de un defecto](../../docs/glosarios/letra-g.md):** Cuánto afecta un error a la conclusión.
-- **[hecho relevante](../../docs/glosarios/letra-h.md):** El hecho que, si cambiara, podría cambiar la solución del caso.
-- **[hechos relevantes](../../docs/glosarios/letra-h.md):** Los hechos que, si cambiaran, podrían cambiar la solución.
-- **[historia procesal](../../docs/glosarios/letra-h.md):** El camino del caso: quién demandó, qué se resolvió y quién reclamó.
-- **[hito](../../docs/glosarios/letra-h.md):** Punto intermedio de un plan que se puede comprobar.
-- **[holgura](../../docs/glosarios/letra-h.md):** Tiempo reservado sin tarea asignada para imprevistos.
-- **[ilusión de saber](../../docs/glosarios/letra-i.md):** Creer que se domina algo solo porque resulta familiar o fácil de leer.
-- **[imagen mental](../../docs/glosarios/letra-i.md):** Representación visual creada para fijar una idea.
-- **[inciso](../../docs/glosarios/letra-i.md):** Cada párrafo dentro de un artículo.
-- **[institución jurídica](../../docs/glosarios/letra-i.md):** Una figura con reglas propias, como el arrendamiento o el matrimonio.
-- **[interferencia de memoria](../../docs/glosarios/letra-i.md):** Confusión entre recuerdos parecidos.
-- **[intervalo de repaso](../../docs/glosarios/letra-i.md):** Tiempo entre un repaso y el siguiente.
-- **[inventario](../../docs/glosarios/letra-i.md):** Lista completa de lo que hay que estudiar, entregar o revisar.
-- **[inversor de sentido](../../docs/glosarios/letra-i.md):** Palabra breve que cambia la regla si se pierde, como «no» o «salvo».
-- **[laguna](../../docs/glosarios/letra-l.md):** Falta de regla para un caso que debería tenerla.
-- **[lectura analítica](../../docs/glosarios/letra-l.md):** Leer despacio separando ideas, condiciones, excepciones y efectos.
-- **[lectura crítica](../../docs/glosarios/letra-l.md):** Leer evaluando argumentos, supuestos y calidad de las fuentes.
-- **[lectura de comprensión](../../docs/glosarios/letra-l.md):** Lectura continua que sigue el hilo del argumento.
-- **[lectura exploratoria](../../docs/glosarios/letra-l.md):** Mirada rápida inicial para saber de qué trata un texto y cómo está ordenado.
-- **[mantenimiento de fichas](../../docs/glosarios/letra-m.md):** Detectar fichas sin conexiones o con apoyo normativo desactualizado.
-- **[mapa conceptual](../../docs/glosarios/letra-m.md):** Esquema que une ideas con flechas para ver cómo se relacionan.
-- **[mapa mental](../../docs/glosarios/letra-m.md):** Dibujo radial de ideas asociadas alrededor de un tema central.
-- **[memoria de prueba](../../docs/glosarios/letra-m.md):** Trabajo de investigación escrito para obtener el grado en Derecho.
-- **[memoria de sentido](../../docs/glosarios/letra-m.md):** Recordar la idea y poder decirla de otra manera.
-- **[memoria literal](../../docs/glosarios/letra-m.md):** Recordar las palabras exactas.
-- **[metacognición](../../docs/glosarios/letra-m.md):** Darse cuenta de cuánto se entiende y ajustar la forma de estudiar.
-- **[método de los lugares](../../docs/glosarios/letra-m.md):** Asociar ideas a puntos de un recorrido conocido.
-- **[nemotecnia](../../docs/glosarios/letra-n.md):** Trucos para recordar, como siglas o imágenes.
-- **[nota de estudio](../../docs/glosarios/letra-n.md):** Texto rehecho con palabras propias sobre una idea o pasaje.
-- **[obiter dicta](../../docs/glosarios/letra-o.md):** Comentarios que un juez hace de pasada en una sentencia, sin que sean la razón de su decisión.
-- **[olvido](../../docs/glosarios/letra-o.md):** Pérdida gradual de la capacidad de recordar lo aprendido.
-- **[palabra ancla](../../docs/glosarios/letra-p.md):** Término que al verlo permite reconstruir una idea.
-- **[palacio de la memoria](../../docs/glosarios/letra-p.md):** Imaginar un recorrido conocido y ubicar en él lo que hay que recordar.
-- **[parte considerativa](../../docs/glosarios/letra-p.md):** La parte donde el tribunal explica sus razones.
-- **[parte expositiva](../../docs/glosarios/letra-p.md):** La parte de la sentencia que resume quiénes litigan, qué piden y qué pasó en el juicio.
-- **[parte resolutiva](../../docs/glosarios/letra-p.md):** Parte final de la sentencia donde el tribunal dice qué decide.
-- **[pauta de evaluación](../../docs/glosarios/letra-p.md):** Criterios con los que se corrige un trabajo o examen.
-- **[planificación hacia atrás](../../docs/glosarios/letra-p.md):** Ordenar las tareas partiendo de la fecha límite hasta hoy.
-- **[práctica de recuperación](../../docs/glosarios/letra-p.md):** Intentar recordar sin mirar, porque eso fija mejor lo aprendido.
-- **[práctica intercalada](../../docs/glosarios/letra-p.md):** Mezclar tipos de problemas en vez de repetir siempre el mismo.
-- **[proposición](../../docs/glosarios/letra-p.md):** Lo que se afirma, y puede ser verdadero o falso.
+- **[hallazgo](../../docs/glosarios/letra-h.md):** Un defecto identificado, ubicado y explicado.
+- **[ignorantia juris non excusat](../../docs/glosarios/letra-i.md):** No saber la ley no libera de cumplirla.
+- **[in solidum](../../docs/glosarios/letra-i.md):** Expresión latina para responder cada uno por el total.
+- **[indeterminación del Derecho](../../docs/glosarios/letra-i.md):** Que las normas admitan varias lecturas.
+- **[integración del Derecho](../../docs/glosarios/letra-i.md):** Llenar un vacío cuando no hay regla para un caso.
+- **[jerarquía de información](../../docs/glosarios/letra-j.md):** Ordenar el contenido según lo que el lector necesita primero.
+- **[latinismo decorativo](../../docs/glosarios/letra-l.md):** Expresión en latín que adorna pero no agrega precisión.
+- **[lectura adversarial](../../docs/glosarios/letra-l.md):** Releer un texto buscando a propósito la interpretación que lo haría fallar.
+- **[lectura fácil](../../docs/glosarios/letra-l.md):** Texto adaptado para personas con dificultades de comprensión.
+- **[lectura rival](../../docs/glosarios/letra-l.md):** La otra interpretación defendible de un mismo texto.
+- **[legibilidad](../../docs/glosarios/letra-l.md):** Qué tan fácil es leer un texto.
+- **[lenguaje claro](../../docs/glosarios/letra-l.md):** Escribir los documentos jurídicos de forma que cualquier persona los entienda.
+- **[lenguaje inclusivo en el Derecho](../../docs/glosarios/letra-l.md):** Uso de expresiones que no excluyan a personas, especialmente por género.
+- **[lenguaje jurídico](../../docs/glosarios/letra-l.md):** Forma de hablar y escribir propia del Derecho, con términos técnicos.
+- **[lenguaje natural](../../docs/glosarios/letra-l.md):** La lengua que se aprende hablando, sin reglas fijadas de antemano por una disciplina.
+- **[lex posterior](../../docs/glosarios/letra-l.md):** La regla más nueva desplaza a la anterior del mismo nivel.
+- **[lex specialis](../../docs/glosarios/letra-l.md):** La regla especial prevalece sobre la general.
+- **[léxico](../../docs/glosarios/letra-l.md):** El conjunto de palabras propio de una lengua, una persona o un oficio.
+- **[locución latina](../../docs/glosarios/letra-l.md):** Expresión en latín que se usa en el lenguaje jurídico.
+- **[máxima](../../docs/glosarios/letra-m.md):** Frase corta que resume una orientación general.
+- **[muletilla](../../docs/glosarios/letra-m.md):** Fórmula que se repite sin agregar nada.
+- **[muletilla jurídica](../../docs/glosarios/letra-m.md):** Frase de relleno que se repite sin agregar nada.
+- **[nemo auditur](../../docs/glosarios/letra-n.md):** Nadie puede aprovecharse de su propia mala conducta para pedir algo.
+- **[nominalización](../../docs/glosarios/letra-n.md):** Convertir acciones en sustantivos, lo que vuelve pesada la frase.
+- **[nota de duda](../../docs/glosarios/letra-n.md):** Registro de lo que no se pudo comprobar y cómo se podría comprobar.
+- **[núcleo de significado](../../docs/glosarios/letra-n.md):** Los casos en que claramente se aplica una palabra o regla.
+- **[oración rectora](../../docs/glosarios/letra-o.md):** La oración que contiene la idea principal de un párrafo.
+- **[penumbra](../../docs/glosarios/letra-p.md):** Zona dudosa, donde hay razones para aplicar una regla y también para no aplicarla.
+- **[plantilla](../../docs/glosarios/letra-p.md):** Documento modelo que se reutiliza y puede quedar desactualizado.
+- **[polisemia](../../docs/glosarios/letra-p.md):** Cuando una palabra tiene más de un significado.
+- **[polisemia jurídica](../../docs/glosarios/letra-p.md):** Una misma palabra con varios sentidos según la materia.
+- **[precisión](../../docs/glosarios/letra-p.md):** Cuánto descarta un texto las lecturas que no se querían.
+- **[préstamo lingüístico](../../docs/glosarios/letra-p.md):** Usar la palabra extranjera tal cual, sin traducirla.
+- **[principios generales](../../docs/glosarios/letra-p.md):** Ideas rectoras que se extraen del conjunto del Derecho.
+- **[pro indiviso](../../docs/glosarios/letra-p.md):** Expresión latina para lo que pertenece a varios sin estar dividido en partes materiales.
+- **[propósito del documento](../../docs/glosarios/letra-p.md):** Lo que un texto busca que ocurra después de leerlo.
+- **[prueba con usuarios](../../docs/glosarios/letra-p.md):** Observar a lectores reales usando un texto para ver si lo entienden.
 - **[publicación de las normas](../../docs/glosarios/letra-p.md):** La difusión oficial que permite conocer una norma y exigirla.
-- **[punto de control de lectura](../../docs/glosarios/letra-p.md):** Pausa programada para comprobar lo entendido sin mirar el texto.
-- **[ratio decidendi](../../docs/glosarios/letra-r.md):** Razón central que explica por qué un tribunal decidió como lo hizo.
-- **[recuerdo activo](../../docs/glosarios/letra-r.md):** Estudiar tratando de recordar sin mirar los apuntes.
-- **[recuperación activa](../../docs/glosarios/letra-r.md):** Intentar traer la respuesta a la mente antes de mirarla.
-- **[registro de errores](../../docs/glosarios/letra-r.md):** Lista de fallos con su causa y cuándo se volverán a intentar.
-- **[registro de tiempo](../../docs/glosarios/letra-r.md):** Anotación de cuánto tardó realmente cada tarea.
-- **[regresión ocular](../../docs/glosarios/letra-r.md):** Volver atrás con la vista para releer.
-- **[repaso espaciado](../../docs/glosarios/letra-r.md):** Repasar lo aprendido a intervalos crecientes para recordarlo mejor.
-- **[repaso pasivo](../../docs/glosarios/letra-r.md):** Releer o volver a escuchar sin intentar recordar.
-- **[retroalimentación](../../docs/glosarios/letra-r.md):** Información sobre qué mejorar y cómo.
-- **[sentencia](../../docs/glosarios/letra-s.md):** Decisión final de un tribunal que resuelve un conflicto.
-- **[simulacro](../../docs/glosarios/letra-s.md):** Ensayo en condiciones parecidas a las reales.
-- **[sistema de estudio](../../docs/glosarios/letra-s.md):** Técnicas conectadas donde el resultado de una alimenta la siguiente.
-- **[subvocalización](../../docs/glosarios/letra-s.md):** Pronunciar mentalmente cada palabra mientras se lee.
-- **[sujeto de la norma](../../docs/glosarios/letra-s.md):** Quien debe, puede o no puede actuar según una regla.
-- **[tarjetas de estudio](../../docs/glosarios/letra-t.md):** Fichas con pregunta por un lado y respuesta por otro.
-- **[tenor literal](../../docs/glosarios/letra-t.md):** Lo que dicen las palabras de un texto.
-- **[teoría predictiva del Derecho](../../docs/glosarios/letra-t.md):** Entender el Derecho como lo que probablemente decidirán los tribunales.
-- **[tesis o memoria de título](../../docs/glosarios/letra-t.md):** Trabajo escrito de investigación que algunos programas exigen para obtener un grado o título.
-- **[texto normativo](../../docs/glosarios/letra-t.md):** El que establece reglas obligatorias, como una ley o un reglamento.
+- **[redacción jurídica](../../docs/glosarios/letra-r.md):** Escritura propia de contratos, escritos y sentencias, clara y ordenada.
+- **[registro lingüístico](../../docs/glosarios/letra-r.md):** El nivel de formalidad que se elige según a quién se habla.
+- **[regla positiva](../../docs/glosarios/letra-r.md):** Regla contenida en una norma que está vigente.
+- **[retroactividad](../../docs/glosarios/letra-r.md):** Cuando una ley nueva alcanza hechos anteriores.
+- **[rúbrica](../../docs/glosarios/letra-r.md):** Una tabla de criterios y puntajes para corregir.
+- **[semántica jurídica](../../docs/glosarios/letra-s.md):** El estudio de qué significan las palabras en el Derecho.
+- **[sentido natural y obvio](../../docs/glosarios/letra-s.md):** El significado corriente que una palabra tiene para cualquiera.
+- **[sustento](../../docs/glosarios/letra-s.md):** La norma, texto o dato que respalda una afirmación.
+- **[tecnicismo](../../docs/glosarios/letra-t.md):** Palabra propia de una disciplina, con un sentido preciso.
+- **[tecnicismo jurídico (term of art)](../../docs/glosarios/letra-t.md):** Palabra con un sentido propio del oficio, distinto del corriente.
+- **[término técnico](../../docs/glosarios/letra-t.md):** Palabra cuyo significado ha sido fijado por una disciplina y puede no coincidir con el de la calle.
+- **[texto inalterable](../../docs/glosarios/letra-t.md):** Parte que debe copiarse exactamente, como una cita legal.
+- **[textura abierta](../../docs/glosarios/letra-t.md):** Toda regla tiene zonas dudosas donde su aplicación no es obvia.
+- **[traducción funcional](../../docs/glosarios/letra-t.md):** Traducir pensando en qué hace la figura, no palabra por palabra.
 - **[trazabilidad](../../docs/glosarios/letra-t.md):** Poder reconstruir de dónde salió cada afirmación.
-- **[verbo rector](../../docs/glosarios/letra-v.md):** La acción central que una norma ordena, prohíbe o permite.
-- **[versión de una norma](../../docs/glosarios/letra-v.md):** El texto de una norma tal como regía en cierto período.
-- **[vistos](../../docs/glosarios/letra-v.md):** Parte inicial de ciertos actos donde se listan los antecedentes considerados.
-- **[voto de prevención](../../docs/glosarios/letra-v.md):** Un juez concuerda con el resultado, pero agrega o cambia razones.
-- **[voto disidente](../../docs/glosarios/letra-v.md):** Opinión del juez que no está de acuerdo con la mayoría.
+- **[ubi lex non distinguit](../../docs/glosarios/letra-u.md):** Donde la ley no distingue, el intérprete tampoco debe hacerlo.
+- **[vaguedad](../../docs/glosarios/letra-v.md):** Falta de límites claros en una palabra, que deja dudosos algunos casos.
+- **[versión consultada](../../docs/glosarios/letra-v.md):** El texto concreto que se leyó, identificado por su fecha.
+- **[voz activa](../../docs/glosarios/letra-v.md):** Construcción en que el sujeto de la oración es quien hace la acción.
+- **[voz pasiva encubridora](../../docs/glosarios/letra-v.md):** Frases en que no se sabe quién hizo la acción.
+- **[voz pasiva o impersonal](../../docs/glosarios/letra-v.md):** Construcción en que quien actúa queda al final o desaparece.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 06-12. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 06-13, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 06-10. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 06-11, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Fundamentos](../../rutas/fundamentos.md)
 - [Académico](../../rutas/academico.md)
+- [Derecho romano y tradición civil](../../rutas/derecho-romano.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

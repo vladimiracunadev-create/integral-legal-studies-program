@@ -1,83 +1,89 @@
 {
- "de_que_trata": "Este módulo completa el recorrido del proceso civil con los procedimientos que no siguen el juicio ordinario, las vías para revisar una sentencia y la ejecución forzada. Empieza con el procedimiento sumario y otros procedimientos especiales (incluidos los juzgados de policía local), con los juicios de partición y con asuntos no contenciosos.\n\nLuego se estudian los recursos: apelación, casación en la forma y en el fondo, recurso de hecho y revisión, con sus requisitos, plazos y efectos. Una parte importante se dedica al juicio ejecutivo: título ejecutivo, requerimiento, embargo, excepciones del ejecutado y cumplimiento incidental de la sentencia. Se ve cómo se realizan los bienes embargados, el remate judicial, la tasación y el cobro de costas.\n\nEl módulo enseña qué hacer cuando el deudor no paga y cuál es el camino judicial para exigirlo, y también cómo el deudor puede defenderse. Le sirve a quien quiere comprender cómo se cobra una deuda y cómo se defiende quien es ejecutado, y a quien estudia el proceso civil. Todos los casos son FICTICIOS.",
- "por_que_aqui": "Continúa directamente a Procesal civil: teoría general y juicio ordinario, de donde toma plazos, notificaciones, prueba y cosa juzgada. Sin eso, la ejecución parece un conjunto de trámites sueltos.\n\nTambién se apoya en Obligaciones, porque el juicio ejecutivo parte de un crédito; en Derechos reales, por el embargo y la realización de bienes; y habilita a Medios alternativos y a las materias de insolvencia y de práctica profesional. Es el cierre del bloque procesal civil y el paso previo a las materias de insolvencia y de práctica.",
- "antes_de_empezar": "Conviene dominar antes los conceptos de demanda, notificación y prueba. En este módulo los plazos son críticos, y errar uno puede tener consecuencias graves; se verifican siempre en la fuente oficial vigente.\n\nPiensa el módulo como una pregunta práctica: «si alguien no paga lo que debe, ¿qué hago y en qué orden?». Tendrás que mantener una mirada doble: la del acreedor y la del deudor, porque cada trámite tiene su defensa. Los ejemplos son FICTICIOS.",
+ "de_que_trata": "Este módulo explica cómo funciona un juicio civil de principio a fin. Parte con la teoría general del proceso: jurisdicción, acción, competencia y organización de los tribunales civiles, con la capacidad procesal y la representación en juicio. Sigue con los actos procesales, plazos y notificaciones, que son el pulso de cualquier procedimiento.\n\nEl núcleo es el juicio ordinario: demanda, emplazamiento, contestación, réplica y dúplica, conciliación, prueba y sentencia. Con él se estudian los incidentes, la nulidad procesal y el abandono del procedimiento, y de manera destacada la prueba: medios, carga, valoración, presunciones, inspección personal e informe de peritos.\n\nLuego aborda las medidas prejudiciales y cautelares, la cosa juzgada y las costas, la acumulación de autos y de acciones, y cierra con clases prácticas sobre comparendos y audiencias, diligencias prejudiciales y gestiones preparatorias, y con el manejo de lagunas procesales y supletoriedad entre procedimientos. Es el módulo que traduce los derechos sustantivos en acciones concretas ante un tribunal.",
+ "por_que_aqui": "Requiere Personas y bienes, Acto jurídico y Obligaciones: el proceso civil existe para hacer valer los derechos que esas materias definen. Sin saber qué es una obligación, cuesta entender qué se demanda y qué se prueba.\n\nHabilita Procesos especiales, recursos y ejecución, que continúa con otros procedimientos y con las vías de impugnación; Medios alternativos de solución de conflictos, que presentan salidas al juicio; y todos los módulos de litigación en la práctica profesional. Por eso aparece después de la teoría civil y antes de los procedimientos especiales.",
+ "antes_de_empezar": "No necesitas haber pisado un tribunal. Piensa un juicio como una conversación ordenada por reglas: alguien pide algo, el otro responde, ambos prueban y el juez decide. Ten claro que en este módulo se estudian reglas del proceso, no estrategias para ganar a cualquier costo.\n\nAnota siempre en tu esquema los plazos y las notificaciones como parte esencial: un buen derecho puede perderse por un plazo mal contado. Las normas exactas y los plazos se verifican en la fuente oficial vigente al desarrollar cada clase. Todos los casos son FICTICIOS.",
  "conceptos_clave": [
   {
-   "titulo": "Título ejecutivo",
-   "texto": "Es un documento al que la ley da fuerza para exigir el pago sin pasar por un juicio largo. Como un pagaré FICTICIO: si cumple los requisitos, abre la vía rápida."
+   "titulo": "Jurisdicción y competencia",
+   "texto": "La jurisdicción es el poder de resolver conflictos; la competencia determina qué tribunal concreto debe conocer cada asunto. Es como un edificio FICTICIO con muchos mostradores: cada uno atiende ciertos trámites."
   },
   {
-   "titulo": "Embargo",
-   "texto": "Es la medida por la cual ciertos bienes del deudor quedan afectos al pago de la deuda. No es sinónimo de perder el bien, sino de asegurarlo para su eventual realización."
+   "titulo": "Acción y pretensión",
+   "texto": "La acción es el derecho de acudir al tribunal; la pretensión es lo que concretamente se pide. Para que una demanda prospere, debe tener fundamento y ser presentada en el momento y ante el tribunal correctos."
   },
   {
-   "titulo": "Excepciones del ejecutado",
-   "texto": "Son las defensas que el deudor puede oponer en el juicio ejecutivo. Tienen causas y plazos limitados."
+   "titulo": "Plazos y notificaciones",
+   "texto": "Son los tiempos y las formas en que las partes toman conocimiento de lo que ocurre en el juicio. Su incumplimiento puede producir pérdida de derechos o nulidad."
   },
   {
-   "titulo": "Recursos",
-   "texto": "Son los medios para pedir que se revise una resolución: apelación, casación y otros. Cada uno tiene objetivos, requisitos y plazos propios."
+   "titulo": "Carga de la prueba",
+   "texto": "Quien alega un hecho debe probarlo. La ley establece medios de prueba y reglas de valoración."
   },
   {
-   "titulo": "Remate",
-   "texto": "Es la venta pública y forzada de bienes embargados para pagar la deuda. Tiene reglas de publicidad, postura y adjudicación."
+   "titulo": "Cosa juzgada",
+   "texto": "Es el efecto de una sentencia firme que impide volver a discutir lo mismo entre las mismas partes. Aporta certeza y cierra el conflicto."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que cualquier papel es título ejecutivo",
-   "correccion": "Solo lo son los que la ley señala y que cumplen requisitos."
+   "error": "Creer que el juicio civil comienza con una audiencia",
+   "correccion": "En el procedimiento civil que se estudia aquí se inicia con la demanda escrita y su notificación; antes hay requisitos previos. Si la reforma procesal cambia esto, se verifica en la fuente oficial."
   },
   {
-   "error": "Apelar fuera de plazo",
-   "correccion": "Los plazos de los recursos son breves y se verifican en la fuente oficial."
+   "error": "Contar mal los plazos",
+   "correccion": "Hay reglas de cómputo; se verifican en fuente oficial."
   },
   {
-   "error": "Confundir casación con apelación",
-   "correccion": "Tienen causales y finalidades distintas."
+   "error": "Pensar que toda prueba vale igual",
+   "correccion": "Hay medios de prueba con reglas de admisión y valoración."
   },
   {
-   "error": "Olvidar las excepciones del deudor",
-   "correccion": "Quien ejecuta debe prever las defensas posibles."
+   "error": "Ignorar las medidas cautelares",
+   "correccion": "Pueden ser decisivas para asegurar el resultado del juicio."
   },
   {
-   "error": "Pensar que el embargo extingue la deuda",
-   "correccion": "Solo asegura bienes; la deuda se paga con el producto de su realización."
+   "error": "Confundir nulidad procesal con apelación",
+   "correccion": "Son remedios distintos con requisitos propios."
   },
   {
-   "error": "Pensar que el remate es informal",
-   "correccion": "Tiene reglas estrictas de publicidad y de procedimiento."
+   "error": "Olvidar las costas",
+   "correccion": "El juicio puede implicar condena al pago de costas."
   }
  ],
  "al_terminar": [
-  "Distinguirás el procedimiento ordinario de los procedimientos especiales.",
-  "Explicarás los recursos principales y su finalidad.",
-  "Seguirás las etapas de un juicio ejecutivo ficticio.",
-  "Reconocerás las excepciones que puede oponer el ejecutado.",
-  "Describirás cómo se embarga y se realiza un bien.",
-  "Entenderás el cumplimiento de sentencias y el cobro de costas."
+  "Explicarás jurisdicción, acción y competencia.",
+  "Seguirás las etapas del juicio ordinario desde la demanda hasta la sentencia.",
+  "Identificarás actos procesales, plazos y notificaciones correctas.",
+  "Distinguirás los medios de prueba y su valoración.",
+  "Reconocerás cuándo pedir medidas prejudiciales o cautelares.",
+  "Explicarás cosa juzgada, costas y acumulación.",
+  "Resolverás lagunas procesales usando la supletoriedad."
  ],
- "como_estudiar": "Haz dos esquemas: uno de recursos (cuál, contra qué resolución, ante quién, plazo en la fuente oficial) y otro del juicio ejecutivo (título, requerimiento, embargo, excepciones, remate, pago). Hazlos desde el punto de vista del acreedor y luego desde el del deudor.\n\nCon un pagaré FICTICIO, recorre todo el camino de cobro. Luego plantea tres excepciones posibles y analiza cómo se contestarían. Usa el laboratorio para reproducir estos pasos y la evaluación de cierre para comprobar que distingues recursos y etapas. Verifica los textos y los plazos en la fuente oficial, con fecha de consulta.",
+ "como_estudiar": "Haz una línea de tiempo del juicio ordinario con los actos de cada parte y del tribunal. Colócale plazos de forma genérica, sin cifras: verifícalos en la fuente oficial. Luego simula un juicio FICTICIO de cobro de una deuda inventada con roles claros: demandante, demandado y juez.\n\nRedacta, a modo de ejercicio, el esquema de una demanda y de una contestación con sus partes (identificación, hechos, derecho, petitorio). Usa el laboratorio para la práctica y la evaluación de cierre para comprobar que ordenas bien las etapas. Todo texto legal citado se consulta en la fuente oficial con fecha de consulta.",
  "fuentes": [
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Organización de tribunales civiles y de policía local.",
+   "descripcion": "Organización y funcionamiento de los tribunales civiles.",
    "url": "https://www.pjud.cl"
   },
   {
    "nombre": "Oficina Judicial Virtual",
-   "descripcion": "Tramitación electrónica de causas.",
+   "descripcion": "Consulta y tramitación de causas civiles.",
    "url": "https://oficinajudicialvirtual.pjud.cl"
   },
   {
    "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
-   "descripcion": "Normas procesales y de ejecución con texto actualizado.",
+   "descripcion": "Normas procesales con texto actualizado.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
+   "nombre": "Diario Oficial",
+   "descripcion": "Publicación oficial de cambios procesales.",
+   "url": "https://www.diariooficial.interior.gob.cl"
+  },
+  {
    "nombre": "Ministerio de Justicia y Derechos Humanos",
-   "descripcion": "Políticas del sector justicia; las reglas de ejecución se consultan en Ley Chile.",
+   "descripcion": "Acceso a la justicia y políticas del sector justicia; el estado de la reforma procesal civil se verifica en la fuente oficial.",
    "url": "https://www.minjusticia.gob.cl"
   }
  ]

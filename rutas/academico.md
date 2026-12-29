@@ -3,9 +3,9 @@
 
 # 🎓 Académico
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -62,40 +62,42 @@ El programa **no** reemplaza posgrados, tutorías ni la revisión por pares. Tam
 
 ## 🗺️ Tu ruta en el programa
 
-**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 07 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-07.md), [Módulo 08 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-08.md) y [Módulo 77 — Ética y deontología profesional](../curriculum/modulos/modulo-77.md). Hazlos primero; el resto se apoya en ellos.
+**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 78 — Ética y deontología profesional](../curriculum/modulos/modulo-78.md). Hazlos primero; el resto se apoya en ellos.
 
 Módulos núcleo de este rol, en orden numérico:
 
 1. 📚 [**Módulo 02 — Historia del Derecho**](../curriculum/modulos/modulo-02.md) (clases 02-01 a 02-13). Da perspectiva histórica: sin ella, las instituciones parecen arbitrarias.
    Clases clave: [02-01 · El Derecho romano: periodos y fuentes principales](../curriculum/modulos/modulo-02.md), [02-08 · Andrés Bello y la codificación civil chilena](../curriculum/modulos/modulo-02.md), [02-10 · Constitución de 1925, Constitución de 1980 y debates de reforma](../curriculum/modulos/modulo-02.md)
-2. 📚 [**Módulo 03 — Filosofía y teoría del Derecho**](../curriculum/modulos/modulo-03.md) (clases 03-01 a 03-15). Es el repertorio de teorías con que se discute qué es el Derecho y cómo se justifica.
-   Clases clave: [03-02 · Positivismo jurídico: origen y tesis centrales](../curriculum/modulos/modulo-03.md), [03-04 · Hart y el concepto de Derecho como reglas](../curriculum/modulos/modulo-03.md), [03-08 · Principios y reglas: la teoría de Alexy](../curriculum/modulos/modulo-03.md)
-3. 📚 [**Módulo 04 — Lógica, argumentación y falacias**](../curriculum/modulos/modulo-04.md) (clases 04-01 a 04-16). Entrena la argumentación y la detección de falacias, base de cualquier texto serio.
-   Clases clave: [04-03 · El silogismo jurídico y la subsunción](../curriculum/modulos/modulo-04.md), [04-10 · Falacias formales y falacias informales frecuentes](../curriculum/modulos/modulo-04.md), [04-12 · Contraargumentación y refutación en el debate jurídico](../curriculum/modulos/modulo-04.md)
-4. 📚 [**Módulo 05 — Lenguaje jurídico, semántica y latín**](../curriculum/modulos/modulo-05.md) (clases 05-01 a 05-12). Cuida el lenguaje: ambigüedad, definiciones y lenguaje claro.
-   Clases clave: [05-02 · Ambigüedad, vaguedad y textura abierta](../curriculum/modulos/modulo-05.md), [05-04 · Claridad y precisión en la redacción jurídica](../curriculum/modulos/modulo-05.md), [05-08 · Lenguaje claro y su aplicación a documentos jurídicos](../curriculum/modulos/modulo-05.md)
-5. 📚 [**Módulo 06 — Lectura jurídica, memoria y estudio**](../curriculum/modulos/modulo-06.md) (clases 06-01 a 06-14). Mejora la lectura de normas y sentencias y las técnicas de estudio.
-   Clases clave: [06-02 · Lectura profunda de una norma](../curriculum/modulos/modulo-06.md), [06-03 · Lectura de una sentencia: hechos, cuestión y decisión](../curriculum/modulos/modulo-06.md), [06-08 · Estudio espaciado y repaso activo](../curriculum/modulos/modulo-06.md)
-6. 📚 [**Módulo 07 — Investigación jurídica, doctrina y citación**](../curriculum/modulos/modulo-07.md) (clases 07-01 a 07-15). Es el método propio del rol: problema, fuentes, citación e integridad.
-   Clases clave: [07-02 · Formulación del problema y de la pregunta de investigación](../curriculum/modulos/modulo-07.md), [07-09 · Citación de normas, sentencias y doctrina](../curriculum/modulos/modulo-07.md), [07-11 · Plagio, atribución y ética de la investigación](../curriculum/modulos/modulo-07.md)
-7. 📚 [**Módulo 72 — Derecho comparado: civil law y common law**](../curriculum/modulos/modulo-72.md) (clases 72-01 a 72-62). Introduce el comparado, que sostiene gran parte de la investigación de calidad.
-   Clases clave: [72-01 · Objeto y método del derecho comparado](../curriculum/modulos/modulo-72.md), [72-07 · Precedente y jurisprudencia en civil law y common law](../curriculum/modulos/modulo-72.md), [72-12 · Uso responsable del derecho extranjero en argumentación jurídica](../curriculum/modulos/modulo-72.md)
-8. 📚 [**Módulo 73 — Escritura jurídica y técnica legislativa**](../curriculum/modulos/modulo-73.md) (clases 73-01 a 73-22). Lleva el método a la escritura: informes, dictámenes y técnica legislativa.
-   Clases clave: [73-03 · Estructura lógica de un texto jurídico](../curriculum/modulos/modulo-73.md), [73-09 · Redacción de dictámenes y memorandos jurídicos](../curriculum/modulos/modulo-73.md), [73-15 · Revisión, edición y control de calidad de textos jurídicos](../curriculum/modulos/modulo-73.md)
-9. 📚 [**Módulo 81 — Casos históricos, errores judiciales y crisis**](../curriculum/modulos/modulo-81.md) (clases 81-01 a 81-13). Ofrece casos históricos para el estudio crítico de errores y crisis del sistema judicial.
-   Clases clave: [81-03 · Condenas erróneas y revisión de sentencias](../curriculum/modulos/modulo-81.md), [81-04 · Reconocimiento de testigos y confesiones falsas](../curriculum/modulos/modulo-81.md), [81-10 · Lecciones de prevención y buenas prácticas](../curriculum/modulos/modulo-81.md)
-10. 📚 [**Módulo 92 — Sociología jurídica y ciencias sociales del Derecho**](../curriculum/modulos/modulo-92.md) (clases 92-01 a 92-14). Aporta métodos empíricos y jurimetría para investigar cómo opera el Derecho.
-   Clases clave: [92-02 · Eficacia social de la norma y brecha entre ley y práctica](../curriculum/modulos/modulo-92.md), [92-08 · Métodos cualitativos de investigación jurídica empírica](../curriculum/modulos/modulo-92.md), [92-10 · Jurimetría y estudio cuantitativo de la jurisprudencia](../curriculum/modulos/modulo-92.md)
+2. 📚 [**Módulo 03 — Derecho romano: instituciones, fundamentos y razonamiento jurídico**](../curriculum/modulos/modulo-03.md) (clases 03-01 a 03-33). Lectura de fuentes romanas, método casuístico y recepción: base de la investigación histórica y comparada.
+   Clases clave: [03-03 · Lectura de fuentes: Instituciones de Gayo, Digesto y Corpus Iuris Civilis](../curriculum/modulos/modulo-03.md), [03-04 · El método casuístico romano y la construcción del razonamiento jurídico](../curriculum/modulos/modulo-03.md), [03-02 · Juristas romanos: Gayo, Ulpiano, Paulo, Papiniano y Modestino y sus aportaciones](../curriculum/modulos/modulo-03.md).
+3. 📚 [**Módulo 04 — Filosofía y teoría del Derecho**](../curriculum/modulos/modulo-04.md) (clases 04-01 a 04-15). Es el repertorio de teorías con que se discute qué es el Derecho y cómo se justifica.
+   Clases clave: [04-02 · Positivismo jurídico: origen y tesis centrales](../curriculum/modulos/modulo-04.md), [04-04 · Hart y el concepto de Derecho como reglas](../curriculum/modulos/modulo-04.md), [04-08 · Principios y reglas: la teoría de Alexy](../curriculum/modulos/modulo-04.md)
+4. 📚 [**Módulo 05 — Lógica, argumentación y falacias**](../curriculum/modulos/modulo-05.md) (clases 05-01 a 05-16). Entrena la argumentación y la detección de falacias, base de cualquier texto serio.
+   Clases clave: [05-03 · El silogismo jurídico y la subsunción](../curriculum/modulos/modulo-05.md), [05-10 · Falacias formales y falacias informales frecuentes](../curriculum/modulos/modulo-05.md), [05-12 · Contraargumentación y refutación en el debate jurídico](../curriculum/modulos/modulo-05.md)
+5. 📚 [**Módulo 06 — Lenguaje jurídico, semántica y latín**](../curriculum/modulos/modulo-06.md) (clases 06-01 a 06-12). Cuida el lenguaje: ambigüedad, definiciones y lenguaje claro.
+   Clases clave: [06-02 · Ambigüedad, vaguedad y textura abierta](../curriculum/modulos/modulo-06.md), [06-04 · Claridad y precisión en la redacción jurídica](../curriculum/modulos/modulo-06.md), [06-08 · Lenguaje claro y su aplicación a documentos jurídicos](../curriculum/modulos/modulo-06.md)
+6. 📚 [**Módulo 07 — Lectura jurídica, memoria y estudio**](../curriculum/modulos/modulo-07.md) (clases 07-01 a 07-14). Mejora la lectura de normas y sentencias y las técnicas de estudio.
+   Clases clave: [07-02 · Lectura profunda de una norma](../curriculum/modulos/modulo-07.md), [07-03 · Lectura de una sentencia: hechos, cuestión y decisión](../curriculum/modulos/modulo-07.md), [07-08 · Estudio espaciado y repaso activo](../curriculum/modulos/modulo-07.md)
+7. 📚 [**Módulo 08 — Investigación jurídica, doctrina y citación**](../curriculum/modulos/modulo-08.md) (clases 08-01 a 08-15). Es el método propio del rol: problema, fuentes, citación e integridad.
+   Clases clave: [08-02 · Formulación del problema y de la pregunta de investigación](../curriculum/modulos/modulo-08.md), [08-09 · Citación de normas, sentencias y doctrina](../curriculum/modulos/modulo-08.md), [08-11 · Plagio, atribución y ética de la investigación](../curriculum/modulos/modulo-08.md)
+8. 📚 [**Módulo 73 — Derecho comparado: civil law y common law**](../curriculum/modulos/modulo-73.md) (clases 73-01 a 73-62). Introduce el comparado, que sostiene gran parte de la investigación de calidad.
+   Clases clave: [73-01 · Objeto y método del derecho comparado](../curriculum/modulos/modulo-73.md), [73-07 · Precedente y jurisprudencia en civil law y common law](../curriculum/modulos/modulo-73.md), [73-12 · Uso responsable del derecho extranjero en argumentación jurídica](../curriculum/modulos/modulo-73.md)
+9. 📚 [**Módulo 74 — Escritura jurídica y técnica legislativa**](../curriculum/modulos/modulo-74.md) (clases 74-01 a 74-22). Lleva el método a la escritura: informes, dictámenes y técnica legislativa.
+   Clases clave: [74-03 · Estructura lógica de un texto jurídico](../curriculum/modulos/modulo-74.md), [74-09 · Redacción de dictámenes y memorandos jurídicos](../curriculum/modulos/modulo-74.md), [74-15 · Revisión, edición y control de calidad de textos jurídicos](../curriculum/modulos/modulo-74.md)
+10. 📚 [**Módulo 82 — Casos históricos, errores judiciales y crisis**](../curriculum/modulos/modulo-82.md) (clases 82-01 a 82-13). Ofrece casos históricos para el estudio crítico de errores y crisis del sistema judicial.
+   Clases clave: [82-03 · Condenas erróneas y revisión de sentencias](../curriculum/modulos/modulo-82.md), [82-04 · Reconocimiento de testigos y confesiones falsas](../curriculum/modulos/modulo-82.md), [82-10 · Lecciones de prevención y buenas prácticas](../curriculum/modulos/modulo-82.md)
+11. 📚 [**Módulo 93 — Sociología jurídica y ciencias sociales del Derecho**](../curriculum/modulos/modulo-93.md) (clases 93-01 a 93-14). Aporta métodos empíricos y jurimetría para investigar cómo opera el Derecho.
+   Clases clave: [93-02 · Eficacia social de la norma y brecha entre ley y práctica](../curriculum/modulos/modulo-93.md), [93-08 · Métodos cualitativos de investigación jurídica empírica](../curriculum/modulos/modulo-93.md), [93-10 · Jurimetría y estudio cuantitativo de la jurisprudencia](../curriculum/modulos/modulo-93.md)
 
 ### Ampliación
 
 - [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md): base común; releerlo con ojo crítico ayuda a docentes y tesistas.
-- [Módulo 09 — Teoría de la Constitución y bases de la institucionalidad](../curriculum/modulos/modulo-09.md): teoría de la Constitución, un campo clásico de investigación.
-- [Módulo 10 — Derechos fundamentales y garantías constitucionales](../curriculum/modulos/modulo-10.md): derechos fundamentales, tema frecuente de tesis.
-- [Módulo 26 — Procesal civil: teoría general y juicio ordinario](../curriculum/modulos/modulo-26.md): procesal civil, para quien enseña procedimiento.
-- [Módulo 66 — Derechos humanos: sistema universal](../curriculum/modulos/modulo-66.md): derechos humanos, con fuerte producción académica.
-- [Módulo 74 — Oratoria, alegatos e interrogatorios](../curriculum/modulos/modulo-74.md): oratoria, útil para clases y defensa de tesis.
-- [Módulo 81 — Casos históricos, errores judiciales y crisis](../curriculum/modulos/modulo-81.md): casos históricos y errores judiciales como material docente.
+- [Módulo 10 — Teoría de la Constitución y bases de la institucionalidad](../curriculum/modulos/modulo-10.md): teoría de la Constitución, un campo clásico de investigación.
+- [Módulo 11 — Derechos fundamentales y garantías constitucionales](../curriculum/modulos/modulo-11.md): derechos fundamentales, tema frecuente de tesis.
+- [Módulo 27 — Procesal civil: teoría general y juicio ordinario](../curriculum/modulos/modulo-27.md): procesal civil, para quien enseña procedimiento.
+- [Módulo 67 — Derechos humanos: sistema universal](../curriculum/modulos/modulo-67.md): derechos humanos, con fuerte producción académica.
+- [Módulo 75 — Oratoria, alegatos e interrogatorios](../curriculum/modulos/modulo-75.md): oratoria, útil para clases y defensa de tesis.
+- [Módulo 82 — Casos históricos, errores judiciales y crisis](../curriculum/modulos/modulo-82.md): casos históricos y errores judiciales como material docente.
 
 ### Práctica
 
@@ -132,7 +134,7 @@ El programa no habilita ni certifica para enseñar ni investigar. Es un apoyo de
 
 ## 🚀 Siguientes pasos
 
-1. Haz la base común: módulos 01, 07, 08 y 77.
+1. Haz la base común: módulos 01, 08, 09 y 78.
 2. Redacta una pregunta de investigación de una sola frase y valida su alcance.
 3. Completa una [Ficha de norma](../templates/FICHA_NORMA.md) y una [Ficha de sentencia](../templates/FICHA_SENTENCIA.md) con fuentes oficiales.
 4. Escribe el ensayo y revísalo contra la rúbrica.

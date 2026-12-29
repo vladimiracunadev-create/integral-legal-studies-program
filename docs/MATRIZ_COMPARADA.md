@@ -3,9 +3,9 @@
 
 # Derecho procesal comparado
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -141,18 +141,18 @@ Las siguientes traducciones son **trampas frecuentes**. La figura chilena indica
 
 | Tema | Módulos del programa |
 |---|---|
-| Proceso penal y litigación penal | [módulo 33](../curriculum/modulos/modulo-33.md), [módulo 34](../curriculum/modulos/modulo-34.md) |
-| Proceso civil, recursos y ejecución | [módulo 26](../curriculum/modulos/modulo-26.md), [módulo 27](../curriculum/modulos/modulo-27.md) |
-| Medios alternativos de solución de conflictos | [módulo 28](../curriculum/modulos/modulo-28.md) |
-| Derechos humanos, sistemas universal e interamericano | [módulo 66](../curriculum/modulos/modulo-66.md), [módulo 67](../curriculum/modulos/modulo-67.md) |
-| Derecho internacional público | [módulo 68](../curriculum/modulos/modulo-68.md) |
-| Cooperación judicial internacional | [módulo 69](../curriculum/modulos/modulo-69.md) |
-| Derecho penal internacional | [módulo 70](../curriculum/modulos/modulo-70.md) |
-| Arbitraje internacional | [módulo 71](../curriculum/modulos/modulo-71.md) |
-| Derecho comparado civil law y common law | [módulo 72](../curriculum/modulos/modulo-72.md) |
-| Oratoria, alegatos e interrogatorios | [módulo 74](../curriculum/modulos/modulo-74.md) |
-| Teoría de la prueba | [módulo 75](../curriculum/modulos/modulo-75.md) |
-| Clínica jurídica | [módulo 82](../curriculum/modulos/modulo-82.md) |
+| Proceso penal y litigación penal | [módulo 34](../curriculum/modulos/modulo-34.md), [módulo 35](../curriculum/modulos/modulo-35.md) |
+| Proceso civil, recursos y ejecución | [módulo 27](../curriculum/modulos/modulo-27.md), [módulo 28](../curriculum/modulos/modulo-28.md) |
+| Medios alternativos de solución de conflictos | [módulo 29](../curriculum/modulos/modulo-29.md) |
+| Derechos humanos, sistemas universal e interamericano | [módulo 67](../curriculum/modulos/modulo-67.md), [módulo 68](../curriculum/modulos/modulo-68.md) |
+| Derecho internacional público | [módulo 69](../curriculum/modulos/modulo-69.md) |
+| Cooperación judicial internacional | [módulo 70](../curriculum/modulos/modulo-70.md) |
+| Derecho penal internacional | [módulo 71](../curriculum/modulos/modulo-71.md) |
+| Arbitraje internacional | [módulo 72](../curriculum/modulos/modulo-72.md) |
+| Derecho comparado civil law y common law | [módulo 73](../curriculum/modulos/modulo-73.md) |
+| Oratoria, alegatos e interrogatorios | [módulo 75](../curriculum/modulos/modulo-75.md) |
+| Teoría de la prueba | [módulo 76](../curriculum/modulos/modulo-76.md) |
+| Clínica jurídica | [módulo 83](../curriculum/modulos/modulo-83.md) |
 
 ### Fuentes oficiales a consultar
 

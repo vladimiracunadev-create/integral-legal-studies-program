@@ -1,104 +1,95 @@
 {
- "de_que_trata": "Este módulo trata de proteger lo que la mente produce. Comienza con los fundamentos de la propiedad intelectual e industrial, y con su gran división: el derecho de autor y los derechos conexos, por un lado, y las marcas, patentes, diseños y otros registros industriales, por el otro. La primera parte recorre el derecho de autor: obra y autoría, derechos patrimoniales y morales, limitaciones y excepciones, gestión colectiva, contratos de cesión y licencia, derechos conexos de artistas, productores y organismos de radiodifusión, y la protección del software y de las bases de datos, con licencias abiertas.\n\nLa segunda parte estudia la propiedad industrial y el Instituto Nacional de Propiedad Industrial: registro, oposición y uso de marcas, marcas notorias y conflictos entre signos, patentes de invención, modelos de utilidad, diseños industriales, secretos comerciales, indicaciones geográficas y denominaciones de origen, obtenciones vegetales y conocimientos tradicionales.\n\nLa tercera parte trata de cómo se defienden estos derechos: infracciones, medidas cautelares, acciones civiles y penales; tratados internacionales; comparación con otros sistemas; y la gran pregunta actual de las obras y contenidos generados con inteligencia artificial.\n\nSe usan casos FICTICIOS: una canción, un logotipo, una receta, un invento.\n\nEl módulo dedica además un recorrido completo al software y a sus documentos: quién es titular de un programa, qué dice una licencia cláusula por cláusula, cómo funcionan las licencias abiertas, qué usos permite la ley sin autorización y cómo se prueba una infracción. Cierra con un taller de redacción sobre un caso FICTICIO.",
- "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador, Contratos civiles y Responsabilidad civil. Del derecho administrativo toma la lógica de registro y de procedimientos ante un servicio público; de los contratos, la cesión y la licencia; de la responsabilidad civil, las acciones por infracción.\n\nSe conecta con Startups, venture capital y emprendimiento, donde los activos intangibles son el centro del valor; con Telecomunicaciones, medios, publicidad y plataformas, por contenidos y remoción por infracción; con Delitos económicos, por los delitos contra la propiedad intelectual e industrial; con Comercio internacional, inversión y arbitraje internacional, por tratados; con LegalTech, datos y inteligencia artificial jurídica; y con Pueblos indígenas y derecho, por los conocimientos tradicionales.\n\nAl cerrarlo, quien estudia puede decidir, ante una creación FICTICIA, si le corresponde derecho de autor, marca, patente u otro registro, y qué vía de defensa existe si alguien la copia.",
- "antes_de_empezar": "No se necesita saber de arte ni de ingeniería. Para cada tema conviene pensar en una creación FICTICIA concreta: una melodía, una marca de panadería, un invento mecánico. Observa a qué régimen pertenece cada una.\n\nPara cada creación FICTICIA arma una tabla de cuatro columnas: titular, duración, si exige registro y usos permitidos sin autorización. Los plazos y requisitos se verifican en la norma vigente y en el sitio del Instituto Nacional de Propiedad Industrial; el organismo que lleva el registro del derecho de autor también se verifica en su sitio oficial al desarrollar la clase. El módulo no ofrece asesoría para un caso real.",
+ "de_que_trata": "Este módulo reúne cuatro áreas donde el Derecho debe cuidar que nadie quede fuera: la educación, las personas con discapacidad, las personas mayores y las personas migrantes. Comienza con el derecho a la educación y la libertad de enseñanza, la ley general y el sistema de aseguramiento de la calidad, la educación superior con su acreditación y financiamiento, la convivencia escolar, la inclusión y los derechos de estudiantes, las distintas modalidades del sistema escolar y el financiamiento.\n\nLa segunda parte aborda la discapacidad: la Convención sobre los Derechos de las Personas con Discapacidad, la ley de inclusión y la capacidad jurídica, la accesibilidad universal y la no discriminación. Distingue el estándar de la Convención, que propone reconocer la capacidad de todas las personas con los apoyos necesarios, de lo que dice hoy el derecho interno chileno, que se verifica en la fuente oficial al desarrollar la clase.\n\nLa tercera parte trata de las personas mayores: su protección jurídica, el maltrato, los cuidados y la planificación anticipada de la vejez, donde el mandato de salvaguarda se estudia señalando si es una figura vigente en Chile, de derecho comparado o de proyecto (PENDIENTE DE VERIFICAR). Y de la migración: ley de migración y extranjería, ingreso, residencia y expulsión, refugio y protección complementaria, derechos de las personas migrantes, debido proceso en procedimientos migratorios y audiencias, con una comparación con el immigration court.\n\nSe usan casos FICTICIOS como un estudiante con una barrera de acceso, una persona mayor que quiere dejar dicho quién decidirá por ella y una familia que solicita residencia.",
+ "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Contratación pública, municipalidades, probidad y Contraloría, porque los derechos sociales se ejercen frente a organismos públicos y mediante procedimientos administrativos. Las superintendencias, el servicio de migraciones y los establecimientos educacionales son parte de esa organización.\n\nSe vincula con Derechos fundamentales y garantías constitucionales y con los módulos de Derechos humanos, por los estándares de igualdad y no discriminación. También con Salud, farmacia, bioética y responsabilidad médica; con Género, no discriminación y violencia contra las mujeres; con Infancia, adolescencia y violencia intrafamiliar; y con Pueblos indígenas y derecho. Con Derecho de familia y Sucesiones se cruzan la capacidad jurídica y los cuidados.\n\nAl cerrarlo, quien estudia puede tomar un derecho social, como la educación o la residencia, y seguirlo hasta el organismo, el procedimiento y el reclamo donde se hace efectivo.",
+ "antes_de_empezar": "No se requiere formación en educación ni en trabajo social. Sí se pide un enfoque de derechos: hablar con respeto de las personas, evitar etiquetas y recordar que los apoyos se diseñan junto con quienes los necesitan.\n\nUna forma de ordenarse: para cada grupo, escribe tres líneas, la barrera que enfrenta, el derecho que la contrarresta y el organismo que responde. Las reglas migratorias, de educación superior y de capacidad jurídica cambian con las reformas; se verifican en la norma vigente y en los sitios oficiales de la Superintendencia de Educación y del Servicio Nacional de Migraciones. Los casos son FICTICIOS.",
  "conceptos_clave": [
   {
-   "titulo": "Obra y autoría",
-   "texto": "El derecho de autor protege la expresión original, no la idea. La protección nace con la creación, sin registro obligatorio. Dos personas pueden escribir sobre un mismo tema; lo protegido es el modo propio de expresarlo."
+   "titulo": "Derecho a la educación y libertad de enseñanza",
+   "texto": "Conviven dos ideas: el Estado debe asegurar educación de calidad y las familias y los establecimientos tienen libertad para elegir y ofrecer proyectos educativos. El Derecho busca el equilibrio."
   },
   {
-   "titulo": "Derechos morales y patrimoniales",
-   "texto": "Los morales ligan la obra con su autor, como el derecho a ser reconocido. Los patrimoniales permiten explotarla económicamente y pueden cederse o licenciarse."
+   "titulo": "Modelo social de la discapacidad",
+   "texto": "La discapacidad no está solo en la persona, sino en las barreras del entorno. Una escalera sin rampa FICTICIA es una barrera: eliminarla garantiza el ejercicio de un derecho."
   },
   {
-   "titulo": "Marca",
-   "texto": "Es el signo que distingue productos o servicios en el mercado. Se registra, puede ser objetada si se confunde con otra y se pierde si no se usa. Una marca FICTICIA parecida a otra famosa genera conflicto."
+   "titulo": "Capacidad jurídica y apoyos",
+   "texto": "Según el estándar de la Convención, toda persona tiene capacidad para ejercer sus derechos y algunas necesitan apoyos para decidir; la idea es acompañar la voluntad en vez de sustituirla. Cuánto se ha acercado el derecho interno chileno a ese estándar se verifica en la fuente oficial al desarrollar la clase: aquí se distinguen siempre ambos planos."
   },
   {
-   "titulo": "Patente",
-   "texto": "Protege una invención nueva, con nivel inventivo y aplicación industrial, a cambio de divulgarla. Es un monopolio temporal."
+   "titulo": "Mandato de salvaguarda",
+   "texto": "Es el nombre que da el temario a la planificación anticipada de los cuidados: que una persona, mientras puede decidir, deje dicho quién y cómo decidirá por ella si algún día no puede. Si esta figura existe como tal en Chile, o es derecho comparado o un proyecto, queda PENDIENTE DE VERIFICAR en la fuente oficial al desarrollar la clase."
   },
   {
-   "titulo": "La licencia autoriza, no vende",
-   "texto": "Licenciar un programa es permitir ciertos usos bajo condiciones; la titularidad de la obra no pasa a quien la usa salvo que se ceda. Lo que no aparece autorizado no se presume concedido. Ejemplo FICTICIO: una empresa compra una licencia para diez puestos y la instala en cuarenta."
+   "titulo": "Debido proceso migratorio",
+   "texto": "Las personas migrantes tienen derecho a ser oídas, a defenderse y a reclamar decisiones. Una expulsión, por ejemplo, debe respetar garantías y puede ser revisada judicialmente."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que el derecho de autor protege ideas.",
-   "correccion": "Protege la forma de expresión de una idea."
+   "error": "Creer que la libertad de enseñanza significa ausencia de regulación.",
+   "correccion": "Los establecimientos están sujetos a estándares de calidad y supervisión."
   },
   {
-   "error": "Pensar que sin registro no hay protección de autor.",
-   "correccion": "El derecho nace con la creación, aunque el registro ayuda a probar."
+   "error": "Pensar que discapacidad equivale a incapacidad jurídica.",
+   "correccion": "Según el estándar de la Convención, la regla es la capacidad, con apoyos cuando se necesitan; cuánto lo recoge el derecho interno se verifica en la fuente oficial."
   },
   {
-   "error": "Confundir marca con nombre de empresa.",
-   "correccion": "Son figuras distintas con registros distintos."
+   "error": "Confundir refugio con visa de residencia común.",
+   "correccion": "Tienen fundamentos y procedimientos distintos."
   },
   {
-   "error": "Suponer que toda copia es infracción.",
-   "correccion": "Existen limitaciones y excepciones, como la cita o ciertos usos educativos."
+   "error": "Suponer que una persona mayor pierde derechos con la edad.",
+   "correccion": "Conserva sus derechos y puede requerir protección ante abusos."
   },
   {
-   "error": "Creer que una licencia abierta significa renunciar a todo.",
-   "correccion": "Se otorgan permisos bajo condiciones que se deben cumplir."
+   "error": "Creer que la expulsión no admite reclamo.",
+   "correccion": "Existen vías de reclamo y garantías de debido proceso."
   },
   {
-   "error": "Creer que el código publicado en internet se puede usar libremente.",
-   "correccion": "Que se pueda ver no significa que se pueda copiar o distribuir: hay que leer su licencia; sin licencia, no se presume permiso."
-  },
-  {
-   "error": "Suponer que quien paga un desarrollo siempre recibe todo sin escrito.",
-   "correccion": "La regla depende del vínculo y de lo pactado; se revisa la norma vigente y se deja la titularidad por escrito."
+   "error": "Olvidar el financiamiento de la educación.",
+   "correccion": "Subvenciones, gratuidad y créditos condicionan el acceso y se regulan."
   }
  ],
  "al_terminar": [
-  "Podrás explicar la diferencia entre propiedad intelectual y propiedad industrial.",
-  "Podrás distinguir derechos morales y patrimoniales y los contratos de cesión y licencia.",
-  "Podrás identificar una limitación al derecho de autor aplicable a un caso FICTICIO.",
-  "Podrás explicar el registro, la oposición y el uso de una marca.",
-  "Podrás describir los requisitos de una patente y la diferencia con modelo de utilidad y diseño.",
-  "Podrás reconocer secretos comerciales, indicaciones geográficas y obtenciones vegetales.",
-  "Podrás plantear las vías civiles y penales frente a una infracción y discutir las preguntas sobre obras con IA."
+  "Podrás explicar el derecho a la educación y su equilibrio con la libertad de enseñanza.",
+  "Podrás describir el sistema escolar y de educación superior y los organismos de supervisión.",
+  "Podrás aplicar el modelo de derechos de la discapacidad y la accesibilidad a un caso FICTICIO.",
+  "Podrás distinguir el estándar de la Convención sobre capacidad jurídica de lo que establece el derecho interno, y explicar la planificación anticipada de los cuidados (el mandato de salvaguarda se verifica en la fuente oficial).",
+  "Podrás reconocer formas de maltrato hacia personas mayores y los canales de protección.",
+  "Podrás distinguir residencia, refugio y protección complementaria.",
+  "Podrás analizar garantías de debido proceso en un procedimiento migratorio."
  ],
- "como_estudiar": "Estudia en dos tramos: autor y conexos, y propiedad industrial. Para cada tipo de creación, completa una ficha con titular, protección, duración, registro y límites. Con una creación FICTICIA, simula el proceso de registro de una marca y su oposición.\n\nEn el laboratorio adversarial intenta registrar como marca lo que es una obra, o proteger como patente lo que es solo una idea, y explica el error. Sobre las obras generadas con IA no hay una respuesta segura que memorizar: una IA puede inventar jurisprudencia y no es fuente. Cierra con la evaluación aplicada y la integración, verificando cada plazo y requisito en la fuente oficial.",
+ "como_estudiar": "Estudia por grupo: educación, discapacidad, personas mayores y migración. En cada uno, completa una tabla con barrera, derecho, organismo y vía de reclamo. Con un caso FICTICIO, como una familia migrante con un hijo con discapacidad, une las tablas y descubre dónde se cruzan los regímenes.\n\nEn el laboratorio adversarial reescribe una descripción llena de lenguaje estigmatizante hacia personas con discapacidad, mayores o migrantes, y revisa una regla migratoria pensando en cuánto pudo cambiar con las reformas. Una IA puede reproducir sesgos al describir a estos grupos y no es fuente. Cierra con la evaluación aplicada y la integración, verificando cada requisito en la fuente oficial.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente de las leyes de propiedad intelectual e industrial. Sirve para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente de las normas de educación, discapacidad, personas mayores y migración. Sirve para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Instituto Nacional de Propiedad Industrial",
-   "descripcion": "Registro de marcas y patentes, oposiciones y estado de los trámites de propiedad industrial.",
-   "url": "https://www.inapi.cl"
+   "nombre": "Superintendencia de Educación",
+   "descripcion": "Fiscaliza establecimientos de educación escolar y atiende reclamos de comunidades escolares. La educación superior (acreditación y su superintendencia) tiene otros organismos, que se verifican al desarrollar la clase.",
+   "url": "https://www.supereduc.cl"
   },
   {
-   "nombre": "Poder Judicial de Chile",
-   "descripcion": "Sentencias sobre infracciones de marcas, patentes y derecho de autor, ubicadas por tribunal, rol y fecha.",
-   "url": "https://www.pjud.cl"
+   "nombre": "Servicio Nacional de Migraciones",
+   "descripcion": "Residencia, visas, refugio y procedimientos migratorios.",
+   "url": "https://serviciomigraciones.cl"
   },
   {
-   "nombre": "Servicio Nacional de Aduanas",
-   "descripcion": "Control en frontera de mercancías que infringen derechos de marca o de autor.",
-   "url": "https://www.aduana.cl"
+   "nombre": "Instituto Nacional de Derechos Humanos",
+   "descripcion": "Informes y estándares de derechos humanos sobre discapacidad, personas mayores y migrantes.",
+   "url": "https://www.indh.cl"
   },
   {
-   "nombre": "Organización Mundial de la Propiedad Intelectual",
-   "descripcion": "Tratados internacionales de propiedad intelectual e industrial, para la comparación con otros sistemas.",
-   "url": "https://www.wipo.int"
+   "nombre": "Defensoría de la Niñez",
+   "descripcion": "Derechos de niños, niñas y adolescentes en la escuela y en el sistema de educación.",
+   "url": "https://www.defensorianinez.cl"
   },
   {
-   "nombre": "Departamento de Derechos Intelectuales",
-   "descripcion": "Registro de derechos de autor, incluidos los programas computacionales.",
-   "url": "https://www.propiedadintelectual.gob.cl"
-  },
-  {
-   "nombre": "SPDX · lista de licencias",
-   "descripcion": "Identificadores y textos de licencias de software; referencia técnica, no oficial del Estado.",
-   "url": "https://spdx.org/licenses/"
+   "nombre": "Ministerio de Educación",
+   "descripcion": "Portada del ministerio de educación; punto de partida para educación superior e inclusión.",
+   "url": "https://www.mineduc.cl"
   }
  ]
 }

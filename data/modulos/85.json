@@ -1,90 +1,85 @@
 {
- "de_que_trata": "Este módulo estudia cómo el Derecho reconoce y protege a los pueblos indígenas. Parte por el reconocimiento legal de los pueblos originarios y, si corresponde, su reconocimiento constitucional (el estado vigente se verifica en la fuente oficial al desarrollar la clase), el convenio de la Organización Internacional del Trabajo sobre pueblos indígenas, la declaración de las Naciones Unidas y la jurisprudencia interamericana, que dan el marco de derechos.\n\nLuego baja a la institucionalidad en Chile, con la Corporación Nacional de Desarrollo Indígena, las tierras indígenas, las comunidades y su protección registral, y las aguas y territorios. Se detiene en un derecho central: la consulta previa, libre e informada, con su contenido y procedimiento. Se estudian el derecho propio y la costumbre indígena como fuente, el pluralismo jurídico y la jurisdicción indígena en perspectiva comparada, la interculturalidad en la justicia penal y de familia y los peritajes culturales e informes antropológicos.\n\nUna clase final trata el régimen jurídico especial de Rapa Nui y los derechos del pueblo rapanui. El objetivo es entender que no se trata solo de un grupo con derechos individuales, sino de pueblos con derechos colectivos sobre su cultura, su territorio y su forma de decidir. Se evita el lenguaje condescendiente y se cita siempre fuente oficial.",
- "por_que_aqui": "Este módulo viene después del de derecho electoral, del que retoma la participación política, y entronca con los módulos de derechos humanos del sistema universal y del interamericano, que dieron los estándares sobre pueblos indígenas. Es un caso en que los tratados internacionales cambian la práctica interna.\n\nDa por sabidos los principios constitucionales, la propiedad, la organización del Estado y las nociones de debido proceso. No exige conocimientos de antropología.\n\nHabilita el estudio de módulos vecinos como el de pesca y recursos del mar, por los espacios costeros marinos de pueblos originarios, el de género y no discriminación, y el de sociología jurídica. Se coloca aquí para que las ideas de interculturalidad y de derechos colectivos se vean con herramientas ya adquiridas.",
- "antes_de_empezar": "Conviene tener una idea de qué son los derechos colectivos frente a los individuales, y del funcionamiento de un registro de propiedad. No se necesita conocer culturas particulares; el módulo trabaja con ejemplos FICTICIOS y remite a las fuentes oficiales.\n\nHábitos propios: no generalizar sobre «los indígenas» como si fueran uno; cada pueblo tiene historia, lengua e instituciones propias. Usa las denominaciones oficiales y respeta las formas en que cada pueblo se nombra.\n\nTodo dato sobre reconocimiento, tierras, aguas o consulta se verifica en la fuente oficial al desarrollar la clase. No se cita norma por número ni se afirman hechos que no se puedan comprobar.",
+ "de_que_trata": "Este módulo explica cómo se organiza el poder por medio del voto. Parte por el sufragio, el padrón y los principios del derecho electoral, y sigue con los sistemas electorales, o fórmulas que convierten votos en escaños. Para Chile se estudia la inscripción automática y el voto obligatorio, la administración de los procesos por el Servicio Electoral y la justicia electoral: el Tribunal Calificador de Elecciones y los tribunales electorales regionales.\n\nSe revisan después las reclamaciones, la calificación y el escrutinio, y el mundo de los partidos políticos: su constitución, su democracia interna y la disolución. Una parte importante trata del dinero en la política: financiamiento público y privado, control del gasto electoral, rendición de cuentas y propaganda, con la franja televisiva. Se agregan los plebiscitos, consultas y otros mecanismos de democracia directa.\n\nLa última parte estudia el lado sancionador y práctico: delitos electorales, cohecho vinculado a elecciones (la denominación exacta se verifica en la fuente oficial), transparencia de campañas, intervencionismo electoral, financiamiento irregular y los vínculos entre política y corrupción, junto con las audiencias y alegatos ante la justicia electoral. Quien lo termina sabe quién organiza una elección, cómo se reclama un resultado y qué conductas son infracciones o delitos.",
+ "por_que_aqui": "Este módulo abre el bloque de materias especiales y transversales. Retoma lo visto en derecho constitucional y administrativo sobre el Estado, los derechos políticos y la organización del poder, y lo especializa en la mecánica de elecciones y partidos. Viene después de la práctica profesional porque aplica sus habilidades: reclamar, alegar y probar ante tribunales especiales.\n\nDa por sabidos los principios del Derecho constitucional, la separación de poderes y el procedimiento administrativo. No exige conocimientos de ciencia política.\n\nHabilita el estudio de otros módulos del bloque con un punto de contacto, como el de sociología jurídica, que analiza la participación y los movimientos sociales, y el de pueblos indígenas, donde se vuelven a ver derechos de participación. También prepara para entender los temas de transparencia y probidad que cruzan todo el sector público.",
+ "antes_de_empezar": "Basta con conocer el funcionamiento general del Estado chileno y la idea de que votar es un derecho político. No se necesita militancia ni opinión política: el módulo estudia las reglas, no a los partidos concretos.\n\nHábitos propios: separar siempre la norma electoral de la opinión sobre ella; revisar la fecha de cada proceso o reforma; y comprobar cualquier dato de resultados o de gasto en la fuente oficial del organismo electoral. Los casos de estudio son FICTICIOS, con partidos y candidatos inventados.\n\nLos plazos de reclamación, las reglas de financiamiento y los umbrales cambian con las reformas; se verifican en la fuente oficial al desarrollar cada clase. No se citan números de normas.",
  "conceptos_clave": [
   {
-   "titulo": "Derechos colectivos",
-   "texto": "Son derechos que pertenecen al pueblo como grupo, por ejemplo sobre su cultura o su territorio. No se reducen a la suma de derechos individuales."
+   "titulo": "Sistema electoral",
+   "texto": "Es la fórmula que convierte votos en cargos. Ejemplo FICTICIO: con la misma cantidad de votos, dos fórmulas distintas pueden dar un número diferente de escaños a un partido."
   },
   {
-   "titulo": "Consulta previa, libre e informada",
-   "texto": "Es el deber del Estado de consultar a los pueblos antes de adoptar medidas que los afecten directamente. Ejemplo FICTICIO: antes de un proyecto en un territorio, se abre un proceso de diálogo de buena fe."
+   "titulo": "Voto obligatorio e inscripción automática",
+   "texto": "Hoy los electores quedan inscritos automáticamente y votar es un deber con ciertas excepciones. Se estudia cómo se verifica en la fuente."
   },
   {
-   "titulo": "Pluralismo jurídico",
-   "texto": "Es la coexistencia de más de un orden normativo en un territorio, por ejemplo el derecho estatal y el derecho propio de un pueblo."
+   "titulo": "Justicia electoral",
+   "texto": "Son los tribunales que resuelven reclamaciones y califican elecciones, separados de los tribunales comunes."
   },
   {
-   "titulo": "Peritaje cultural",
-   "texto": "Es un informe que explica al tribunal prácticas y significados de una cultura para entender una conducta o un conflicto."
+   "titulo": "Control del gasto electoral",
+   "texto": "Es la vigilancia de cuánto se gasta en campaña y quién financia. Busca igualdad entre candidatos y transparencia."
   },
   {
-   "titulo": "Régimen especial de Rapa Nui",
-   "texto": "Es un estatuto propio para el territorio y el pueblo rapanui, con reglas particulares sobre tierras, migración y gobierno."
+   "titulo": "Democracia directa",
+   "texto": "Son mecanismos en que la ciudadanía decide o se pronuncia, como plebiscitos y consultas. Complementan, no reemplazan, la representación."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Tratar a los pueblos indígenas como un solo grupo homogéneo.",
-   "correccion": "Cada pueblo tiene instituciones y derechos propios."
+   "error": "Confundir el Servicio Electoral con el Tribunal Calificador de Elecciones.",
+   "correccion": "El primero administra los procesos; el segundo resuelve reclamaciones y califica elecciones."
   },
   {
-   "error": "Creer que la consulta es solo informar.",
-   "correccion": "Debe ser de buena fe, con la finalidad de llegar a acuerdo o consentimiento, según el caso."
+   "error": "Pensar que todo reclamo electoral va a los tribunales comunes.",
+   "correccion": "Hay tribunales y procedimientos especiales con plazos propios."
   },
   {
-   "error": "Pensar que la costumbre indígena siempre prevalece sobre la ley estatal.",
-   "correccion": "Se estudia en qué casos se reconoce y con qué límites."
+   "error": "Creer que financiar una campaña es un asunto privado.",
+   "correccion": "Está regulado por límites, transparencia y rendición de cuentas."
   },
   {
-   "error": "Confundir la protección registral con la propiedad común.",
-   "correccion": "Hay reglas especiales de inscripción y de uso de tierras indígenas."
+   "error": "Mezclar propaganda con intervencionismo.",
+   "correccion": "La propaganda es regulada; el intervencionismo es uso indebido de un cargo para influir en una elección."
   },
   {
-   "error": "Aplicar normas de derecho penal sin considerar la interculturalidad.",
-   "correccion": "Se evalúan aspectos culturales y peritajes."
+   "error": "Entender el plebiscito como una elección más.",
+   "correccion": "Tiene reglas, objeto y efectos distintos."
   },
   {
-   "error": "Citar jurisprudencia interamericana sin comprobar el caso.",
-   "correccion": "Se identifica el caso en la fuente oficial de la Corte."
+   "error": "Citar resultados electorales de memoria.",
+   "correccion": "Se verifican en la fuente oficial con fecha de consulta."
   }
  ],
  "al_terminar": [
-  "explicarás cómo se reconocen los pueblos originarios en el Derecho chileno y verificarás su estado vigente en la fuente oficial",
-  "aplicarás los estándares del convenio de la Organización Internacional del Trabajo y de la declaración de la ONU",
-  "distinguirás tierras, aguas y territorios en el régimen indígena",
-  "describirás el procedimiento de consulta previa y sus requisitos",
-  "reconocerás el valor del derecho propio y de los peritajes culturales",
-  "entenderás el régimen especial de Rapa Nui",
-  "argumentarás con respeto y con fuentes verificadas"
+  "explicarás cómo se organiza el sufragio y el padrón",
+  "compararás sistemas electorales y su efecto en la representación",
+  "distinguirás la función del Servicio Electoral y de la justicia electoral",
+  "explicarás las reglas de partidos políticos y su democracia interna",
+  "analizarás las reglas de financiamiento y control del gasto",
+  "identificarás los delitos e infracciones electorales",
+  "prepararás una reclamación o un alegato ante la justicia electoral"
  ],
- "como_estudiar": "Empieza por el marco nacional e internacional, sigue con tierras y aguas, y luego con consulta, derecho propio y justicia intercultural. Arma un mapa conceptual que relacione derechos colectivos, instituciones y procedimientos.\n\nEn un caso FICTICIO de conflicto por tierras, escribe una lista de preguntas para saber qué normas y qué fuentes consultar. En el laboratorio adversarial revisa una respuesta de IA sobre la consulta previa y contrástala con la fuente. La evaluación aplicada pide diseñar un esquema de consulta respetuoso. Al cierre, anota qué normas debes verificar por vigencia.",
+ "como_estudiar": "Estudia primero el voto y los sistemas, luego las instituciones (Servicio Electoral y tribunales), después partidos y financiamiento, y por último delitos, sanciones y audiencias. Haz un diagrama del ciclo de una elección, desde la convocatoria hasta la calificación.\n\nEjercicio útil: aplica dos fórmulas electorales a una elección FICTICIA y compara los resultados. En el laboratorio adversarial verifica una afirmación de IA sobre el sistema vigente en la fuente oficial. La evaluación aplicada pide redactar un esquema de reclamación. Cierra anotando las reglas que debes revisar por vigencia.",
  "fuentes": [
   {
-   "nombre": "Corporación Nacional de Desarrollo Indígena",
-   "descripcion": "Institucionalidad, tierras y aguas indígenas",
-   "url": "https://www.conadi.gob.cl"
+   "nombre": "Servicio Electoral de Chile",
+   "descripcion": "Padrón, procesos y financiamiento electoral",
+   "url": "https://www.servel.cl"
   },
   {
-   "nombre": "Corte Interamericana de Derechos Humanos",
-   "descripcion": "Jurisprudencia sobre pueblos indígenas",
-   "url": "https://www.corteidh.or.cr"
-  },
-  {
-   "nombre": "Organización Internacional del Trabajo",
-   "descripcion": "Normas internacionales sobre pueblos indígenas",
-   "url": "https://normlex.ilo.org"
-  },
-  {
-   "nombre": "Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos",
-   "descripcion": "Declaración de la ONU y mecanismos",
-   "url": "https://www.ohchr.org"
+   "nombre": "Tribunal Calificador de Elecciones",
+   "descripcion": "Calificación y reclamaciones",
+   "url": "https://www.tricel.cl"
   },
   {
    "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Textos vigentes de normas sobre pueblos indígenas",
+   "descripcion": "Texto vigente de normas electorales",
    "url": "https://www.bcn.cl"
+  },
+  {
+   "nombre": "Cámara de Diputadas y Diputados",
+   "descripcion": "Tramitación de proyectos sobre materia electoral",
+   "url": "https://www.camara.cl"
   }
  ]
 }

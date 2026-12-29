@@ -3,9 +3,9 @@
 
 # 🏦 Financiero y fintech
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,27 +67,27 @@ El programa **no** te da lo que más pesa en el puesto: conocimiento de cómo op
 
 ## 🗺️ Tu ruta en el programa
 
-Todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md) y [77](../curriculum/modulos/modulo-77.md): base del Derecho, investigación y citación, fuentes chilenas con control de vigencia, y ética profesional. Sin ellos, lo demás se apoya en arena.
+Todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [08](../curriculum/modulos/modulo-08.md), [09](../curriculum/modulos/modulo-09.md) y [78](../curriculum/modulos/modulo-78.md): base del Derecho, investigación y citación, fuentes chilenas con control de vigencia, y ética profesional. Sin ellos, lo demás se apoya en arena.
 
-1. 📚 [**Módulo 41 — Delitos económicos, corrupción, lavado de activos y compliance**](../curriculum/modulos/modulo-41.md) (clases 41-01 a 41-34). Porque aquí la infracción regulatoria puede ser delito, y el cumplimiento es la defensa.
-   Clases clave: [41-03 · Delitos de la ley de sociedades anónimas y mercado de valores](../curriculum/modulos/modulo-41.md), [41-14 · Lavado de activos: tipo penal y etapas](../curriculum/modulos/modulo-41.md), [41-17 · Responsabilidad penal de la persona jurídica y modelo de prevención](../curriculum/modulos/modulo-41.md), [41-20 · Canal de denuncias y protección del denunciante](../curriculum/modulos/modulo-41.md)
-2. 📚 [**Módulo 54 — Banca, mercado de valores y fintech**](../curriculum/modulos/modulo-54.md) (clases 54-01 a 54-21). Es el centro del rol: reguladores, productos y servicios financieros tecnológicos.
-   Clases clave: [54-01 · Sistema financiero chileno y sus reguladores](../curriculum/modulos/modulo-54.md), [54-03 · Operaciones de crédito de dinero y contratos bancarios](../curriculum/modulos/modulo-54.md), [54-12 · Información privilegiada y manipulación de mercado](../curriculum/modulos/modulo-54.md), [54-15 · Ley Fintec y servicios financieros tecnológicos](../curriculum/modulos/modulo-54.md)
-3. 📚 [**Módulo 55 — Seguros**](../curriculum/modulos/modulo-55.md) (clases 55-01 a 55-12). Para entender el contrato de seguro, el siniestro y la supervisión.
-   Clases clave: [55-02 · Póliza, riesgo asegurable y declaración del riesgo](../curriculum/modulos/modulo-55.md), [55-04 · Obligaciones del asegurado y del asegurador](../curriculum/modulos/modulo-55.md), [55-07 · Siniestro, liquidación y pago de indemnización](../curriculum/modulos/modulo-55.md)
-4. 📚 [**Módulo 56 — Libre competencia y protección del consumidor**](../curriculum/modulos/modulo-56.md) (clases 56-01 a 56-21). Dos controles que atraviesan todo producto financiero: el mercado y el cliente.
-   Clases clave: [56-02 · Mercado relevante y poder de mercado](../curriculum/modulos/modulo-56.md), [56-03 · Colusión y carteles](../curriculum/modulos/modulo-56.md), [56-10 · Contratos de adhesión y cláusulas abusivas](../curriculum/modulos/modulo-56.md), [56-14 · Acciones colectivas y comercio electrónico](../curriculum/modulos/modulo-56.md)
-5. 📚 [**Módulo 80 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica**](../curriculum/modulos/modulo-80.md) (clases 80-01 a 80-33). Porque el producto financiero actual es software: datos, incidentes y criptoactivos.
-   Clases clave: [80-12 · Protección de datos personales y privacidad en el estudio jurídico](../curriculum/modulos/modulo-80.md), [80-14 · Delitos informáticos y respuesta a incidentes](../curriculum/modulos/modulo-80.md), [80-19 · Criptoactivos y activos digitales ante el Derecho](../curriculum/modulos/modulo-80.md)
+1. 📚 [**Módulo 42 — Delitos económicos, corrupción, lavado de activos y compliance**](../curriculum/modulos/modulo-42.md) (clases 42-01 a 42-34). Porque aquí la infracción regulatoria puede ser delito, y el cumplimiento es la defensa.
+   Clases clave: [42-03 · Delitos de la ley de sociedades anónimas y mercado de valores](../curriculum/modulos/modulo-42.md), [42-14 · Lavado de activos: tipo penal y etapas](../curriculum/modulos/modulo-42.md), [42-17 · Responsabilidad penal de la persona jurídica y modelo de prevención](../curriculum/modulos/modulo-42.md), [42-20 · Canal de denuncias y protección del denunciante](../curriculum/modulos/modulo-42.md)
+2. 📚 [**Módulo 55 — Banca, mercado de valores y fintech**](../curriculum/modulos/modulo-55.md) (clases 55-01 a 55-21). Es el centro del rol: reguladores, productos y servicios financieros tecnológicos.
+   Clases clave: [55-01 · Sistema financiero chileno y sus reguladores](../curriculum/modulos/modulo-55.md), [55-03 · Operaciones de crédito de dinero y contratos bancarios](../curriculum/modulos/modulo-55.md), [55-12 · Información privilegiada y manipulación de mercado](../curriculum/modulos/modulo-55.md), [55-15 · Ley Fintec y servicios financieros tecnológicos](../curriculum/modulos/modulo-55.md)
+3. 📚 [**Módulo 56 — Seguros**](../curriculum/modulos/modulo-56.md) (clases 56-01 a 56-12). Para entender el contrato de seguro, el siniestro y la supervisión.
+   Clases clave: [56-02 · Póliza, riesgo asegurable y declaración del riesgo](../curriculum/modulos/modulo-56.md), [56-04 · Obligaciones del asegurado y del asegurador](../curriculum/modulos/modulo-56.md), [56-07 · Siniestro, liquidación y pago de indemnización](../curriculum/modulos/modulo-56.md)
+4. 📚 [**Módulo 57 — Libre competencia y protección del consumidor**](../curriculum/modulos/modulo-57.md) (clases 57-01 a 57-21). Dos controles que atraviesan todo producto financiero: el mercado y el cliente.
+   Clases clave: [57-02 · Mercado relevante y poder de mercado](../curriculum/modulos/modulo-57.md), [57-03 · Colusión y carteles](../curriculum/modulos/modulo-57.md), [57-10 · Contratos de adhesión y cláusulas abusivas](../curriculum/modulos/modulo-57.md), [57-14 · Acciones colectivas y comercio electrónico](../curriculum/modulos/modulo-57.md)
+5. 📚 [**Módulo 81 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica**](../curriculum/modulos/modulo-81.md) (clases 81-01 a 81-33). Porque el producto financiero actual es software: datos, incidentes y criptoactivos.
+   Clases clave: [81-12 · Protección de datos personales y privacidad en el estudio jurídico](../curriculum/modulos/modulo-81.md), [81-14 · Delitos informáticos y respuesta a incidentes](../curriculum/modulos/modulo-81.md), [81-19 · Criptoactivos y activos digitales ante el Derecho](../curriculum/modulos/modulo-81.md)
 
 ### Ampliación
 
-- [Módulo 20 — Contratos civiles](../curriculum/modulos/modulo-20.md) y [Módulo 48 — Contratos comerciales y fusiones y adquisiciones](../curriculum/modulos/modulo-48.md): base contractual.
-- [Módulo 47 — Sociedades y gobierno corporativo](../curriculum/modulos/modulo-47.md): deberes de los directores.
-- [Módulo 50 — Insolvencia, reorganización y cobranza](../curriculum/modulos/modulo-50.md): cuando el deudor no paga.
-- [Módulo 53 — Contabilidad, finanzas y peritaje económico](../curriculum/modulos/modulo-53.md): leer estados financieros.
-- [Módulo 14 — Derecho administrativo sancionador y responsabilidad del Estado](../curriculum/modulos/modulo-14.md): garantías ante sanciones de reguladores.
-- [Módulo 51 — Derecho tributario](../curriculum/modulos/modulo-51.md): efectos tributarios de las operaciones.
+- [Módulo 21 — Contratos civiles](../curriculum/modulos/modulo-21.md) y [Módulo 49 — Contratos comerciales y fusiones y adquisiciones](../curriculum/modulos/modulo-49.md): base contractual.
+- [Módulo 48 — Sociedades y gobierno corporativo](../curriculum/modulos/modulo-48.md): deberes de los directores.
+- [Módulo 51 — Insolvencia, reorganización y cobranza](../curriculum/modulos/modulo-51.md): cuando el deudor no paga.
+- [Módulo 54 — Contabilidad, finanzas y peritaje económico](../curriculum/modulos/modulo-54.md): leer estados financieros.
+- [Módulo 15 — Derecho administrativo sancionador y responsabilidad del Estado](../curriculum/modulos/modulo-15.md): garantías ante sanciones de reguladores.
+- [Módulo 52 — Derecho tributario](../curriculum/modulos/modulo-52.md): efectos tributarios de las operaciones.
 
 ### Práctica
 
@@ -109,7 +109,7 @@ Se trabaja en estudios, bancos, aseguradoras, fintech, reguladores, áreas de cu
 ## ⚖️ Límites y ética del rol
 
 - No das asesoría de inversión personalizada ni garantizas rentabilidades: este programa tampoco.
-- Conflictos de interés: asesorar al banco y al cliente en el mismo producto, o usar información privilegiada. Ver [módulo 77](../curriculum/modulos/modulo-77.md).
+- Conflictos de interés: asesorar al banco y al cliente en el mismo producto, o usar información privilegiada. Ver [módulo 78](../curriculum/modulos/modulo-78.md).
 - Reserva: la información de clientes y de mercado es sensible; protégela y no la pegues en herramientas externas.
 - IA: nunca es fuente y suele inventar regulación financiera. Lee [IA jurídica](../docs/IA_JURIDICA.md) y declara su uso con la [plantilla](../templates/DECLARACION_USO_IA.md).
 - Sesgos a vigilar: privilegiar el negocio sobre el cumplimiento, o tratar toda innovación como sospechosa.
@@ -124,11 +124,11 @@ Se trabaja en estudios, bancos, aseguradoras, fintech, reguladores, áreas de cu
 
 ## 🚀 Siguientes pasos
 
-1. Completa la base común (módulos 01, 07, 08 y 77).
-2. Estudia el módulo 54 y dibuja el mapa de reguladores con la función de cada uno.
+1. Completa la base común (módulos 01, 08, 09 y 78).
+2. Estudia el módulo 55 y dibuja el mapa de reguladores con la función de cada uno.
 3. Haz el laboratorio 14 (Compliance): una matriz de riesgos de un servicio financiero ficticio.
-4. Lee el módulo 56 y revisa un contrato de adhesión inventado en busca de cláusulas abusivas.
-5. Estudia el módulo 55 y analiza un siniestro ficticio con su póliza.
+4. Lee el módulo 57 y revisa un contrato de adhesión inventado en busca de cláusulas abusivas.
+5. Estudia el módulo 56 y analiza un siniestro ficticio con su póliza.
 6. Entrega la evidencia de aprendizaje y revisa tu trabajo con la rúbrica.
 
 ---

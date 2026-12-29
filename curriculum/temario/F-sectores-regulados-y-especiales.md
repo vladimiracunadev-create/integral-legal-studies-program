@@ -3,9 +3,9 @@
 
 # Bloque F · Sectores regulados y especiales
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -15,9 +15,9 @@
 <!-- cabecera:fin -->
 > Regímenes jurídicos sectoriales de Chile donde la regulación técnica, la fiscalización administrativa y el derecho privado se cruzan.
 
-## 57 · Derecho ambiental
+## 58 · Derecho ambiental
 Objetivo: comprender el sistema chileno de protección ambiental, su institucionalidad, instrumentos de gestión y mecanismos de reparación y sanción.
-Prerrequisitos: 13, 14, 15
+Prerrequisitos: 14, 15, 16
 - Constitución y derecho a vivir en un medio ambiente libre de contaminación
 - Principios del derecho ambiental: prevención, precaución y contaminador pagador
 - Ley sobre Bases Generales del Medio Ambiente: estructura y conceptos
@@ -37,9 +37,9 @@ Prerrequisitos: 13, 14, 15
 - Audiencias, alegatos y conciliación ante los Tribunales Ambientales
 - Tenencia responsable de mascotas y animales de compañía: deberes del tenedor, infracciones y multas, y responsabilidad civil por el daño del animal
 
-## 58 · Aguas, minería y energía
+## 59 · Aguas, minería y energía
 Objetivo: dominar el régimen de los recursos naturales de uso económico y su relación con propiedad, concesiones y regulación sectorial.
-Prerrequisitos: 13, 14, 57
+Prerrequisitos: 14, 15, 58
 - Bienes nacionales de uso público y dominio del Estado sobre recursos naturales
 - Código de Aguas: dominio público y derechos de aprovechamiento
 - Constitución, tramitación y regularización de derechos de aguas
@@ -58,9 +58,9 @@ Prerrequisitos: 13, 14, 57
 - Energías renovables, servidumbres eléctricas y contratos de suministro
 - Energía nuclear: régimen jurídico, seguridad radiológica y autoridades competentes
 
-## 59 · Urbanismo, construcción e inmobiliario
+## 60 · Urbanismo, construcción e inmobiliario
 Objetivo: manejar el marco normativo de uso del suelo, edificación y negocios inmobiliarios, incluyendo la protección de compradores.
-Prerrequisitos: 13, 14, 20
+Prerrequisitos: 14, 15, 21
 - Ley General de Urbanismo y Construcciones y su ordenanza
 - Instrumentos de planificación territorial: regional, intercomunal y comunal
 - Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales
@@ -76,9 +76,9 @@ Prerrequisitos: 13, 14, 20
 - Vivienda social, subsidios y políticas habitacionales
 - Patrimonio cultural y Monumentos Nacionales: protección, declaración y fiscalización
 
-## 60 · Salud, farmacia, bioética y responsabilidad médica
+## 61 · Salud, farmacia, bioética y responsabilidad médica
 Objetivo: analizar el sistema de salud chileno, los derechos de los pacientes y la responsabilidad de los prestadores.
-Prerrequisitos: 13, 14, 30
+Prerrequisitos: 14, 15, 31
 - Derecho a la salud en la Constitución y sistema público y privado
 - Ministerio de Salud, Superintendencia de Salud y Fonasa
 - Isapres y contrato de salud previsional
@@ -100,9 +100,9 @@ Prerrequisitos: 13, 14, 30
 - Medicinas complementarias: qué está regulado, quién puede ejercerlas y límites de la publicidad
 - Cadáver, cementerios y servicios funerarios: régimen sanitario y derechos de los deudos
 
-## 61 · Educación, discapacidad, personas mayores y migración
+## 62 · Educación, discapacidad, personas mayores y migración
 Objetivo: estudiar la protección jurídica de grupos que requieren regulación especial y de la movilidad humana.
-Prerrequisitos: 13, 14, 15
+Prerrequisitos: 14, 15, 16
 - Derecho a la educación y libertad de enseñanza
 - Ley General de Educación y sistema de aseguramiento de la calidad
 - Educación superior: acreditación, Superintendencia y financiamiento estudiantil
@@ -119,9 +119,9 @@ Prerrequisitos: 13, 14, 15
 - Modalidades del sistema escolar: educación parvularia, técnico-profesional y especial
 - Financiamiento de la educación escolar y superior: subvención, gratuidad y créditos
 
-## 62 · Propiedad intelectual e industrial
+## 63 · Propiedad intelectual e industrial
 Objetivo: dominar los regímenes de derecho de autor, marcas, patentes y otras creaciones, con sus procedimientos y su protección.
-Prerrequisitos: 13, 14, 20, 21
+Prerrequisitos: 14, 15, 21, 22
 - Fundamentos de la propiedad intelectual e industrial
 - Ley de propiedad intelectual: obra y autoría
 - Derechos patrimoniales y morales del autor
@@ -151,9 +151,9 @@ Prerrequisitos: 13, 14, 20, 21
 - Tratados internacionales y comparación con otros sistemas
 - Obras y contenidos generados con inteligencia artificial: autoría, titularidad y datos de entrenamiento
 
-## 63 · Telecomunicaciones, medios, publicidad y plataformas
+## 64 · Telecomunicaciones, medios, publicidad y plataformas
 Objetivo: comprender la regulación de comunicaciones, contenidos y servicios digitales y sus efectos sobre derechos y consumidores.
-Prerrequisitos: 13, 14, 20
+Prerrequisitos: 14, 15, 21
 - Ley General de Telecomunicaciones y Subsecretaría de Telecomunicaciones
 - Concesiones, permisos y espectro radioeléctrico
 - Derechos del usuario de servicios de telecomunicaciones
@@ -176,9 +176,9 @@ Prerrequisitos: 13, 14, 20
 - Protección de periodistas en casos de corrupción: amenazas, querellas por injurias y acoso judicial (SLAPP)
 - Actividad audiovisual y cinematográfica: fomento, calificación y exhibición
 
-## 64 · Transporte, marítimo, aeronáutico y espacial
+## 65 · Transporte, marítimo, aeronáutico y espacial
 Objetivo: conocer los regímenes del transporte terrestre, marítimo, aéreo y espacial y sus reglas de responsabilidad.
-Prerrequisitos: 13, 14, 21
+Prerrequisitos: 14, 15, 22
 - Contrato de transporte terrestre de personas y mercaderías
 - Ley de Tránsito, licencias y responsabilidad por accidentes
 - Transporte público y regulación de servicios
@@ -191,9 +191,9 @@ Prerrequisitos: 13, 14, 21
 - Derecho espacial: tratados y responsabilidad internacional
 - Régimen portuario: puertos, empresas portuarias y concesiones
 
-## 65 · Deporte, alimentos, agricultura y turismo
+## 66 · Deporte, alimentos, agricultura y turismo
 Objetivo: analizar regulaciones sectoriales de actividades económicas y sociales con normativa propia.
-Prerrequisitos: 13, 14, 20
+Prerrequisitos: 14, 15, 21
 - Ley del Deporte e institucionalidad deportiva
 - Contrato de trabajo del deportista profesional
 - Violencia en los estadios y régimen disciplinario deportivo

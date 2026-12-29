@@ -45,31 +45,31 @@ El programa **no** te da experiencia de terreno, contacto con la autoridad secto
 
 ## 🗺️ Tu ruta en el programa
 
-**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 07 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-07.md), [Módulo 08 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-08.md) y [Módulo 77 — Ética y deontología profesional](../curriculum/modulos/modulo-77.md). Hazlos primero; el resto se apoya en ellos.
+**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 08 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-08.md), [Módulo 09 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-09.md) y [Módulo 78 — Ética y deontología profesional](../curriculum/modulos/modulo-78.md). Hazlos primero; el resto se apoya en ellos.
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 13 — Derecho administrativo general**](../curriculum/modulos/modulo-13.md) (clases 13-01 a 13-24). Es tu base: potestades, concesiones, procedimiento y control de los actos de la autoridad.
-   Clases clave: [13-01 · Concepto y fuentes del Derecho administrativo](../curriculum/modulos/modulo-13.md), [13-06 · Potestades administrativas y discrecionalidad](../curriculum/modulos/modulo-13.md), [13-17 · Servicios públicos y concesiones](../curriculum/modulos/modulo-13.md)
-2. 📚 [**Módulo 57 — Derecho ambiental**](../curriculum/modulos/modulo-57.md) (clases 57-01 a 57-21). Ordena la evaluación ambiental, la fiscalización y la responsabilidad por daño.
-   Clases clave: [57-04 · Institucionalidad ambiental: Ministerio, Servicio de Evaluación Ambiental y Superintendencia](../curriculum/modulos/modulo-57.md), [57-05 · Sistema de Evaluación de Impacto Ambiental: proyectos y actividades sometidos](../curriculum/modulos/modulo-57.md), [57-11 · Fiscalización y sanción por la Superintendencia del Medio Ambiente](../curriculum/modulos/modulo-57.md)
-3. 📚 [**Módulo 58 — Aguas, minería y energía**](../curriculum/modulos/modulo-58.md) (clases 58-01 a 58-20). Aborda los bienes nacionales y los recursos que rodean al mar y la costa.
-   Clases clave: [58-01 · Bienes nacionales de uso público y dominio del Estado sobre recursos naturales](../curriculum/modulos/modulo-58.md), [58-02 · Código de Aguas: dominio público y derechos de aprovechamiento](../curriculum/modulos/modulo-58.md), [58-07 · Concesión minera: constitución de la pertenencia y amparo](../curriculum/modulos/modulo-58.md)
-4. 📚 [**Módulo 64 — Transporte, marítimo, aeronáutico y espacial**](../curriculum/modulos/modulo-64.md) (clases 64-01 a 64-14). Incluye el régimen marítimo, la autoridad del territorio marítimo y la contaminación marina.
-   Clases clave: [64-04 · Derecho marítimo: nave, armador y Dirección General del Territorio Marítimo](../curriculum/modulos/modulo-64.md), [64-05 · Contrato de fletamento, conocimiento de embarque y avería gruesa](../curriculum/modulos/modulo-64.md), [64-06 · Abordaje, salvamento y contaminación marina](../curriculum/modulos/modulo-64.md)
-5. 📚 [**Módulo 65 — Deporte, alimentos, agricultura y turismo**](../curriculum/modulos/modulo-65.md) (clases 65-01 a 65-17). Cubre el campo agrícola y alimentario cercano a pesca y turismo costero.
-   Clases clave: [65-05 · Reglamento Sanitario de los Alimentos y fiscalización](../curriculum/modulos/modulo-65.md), [65-07 · Servicio Agrícola y Ganadero y sanidad vegetal y animal](../curriculum/modulos/modulo-65.md), [65-09 · Turismo: Servicio Nacional de Turismo y prestadores de servicios](../curriculum/modulos/modulo-65.md)
-6. 📚 [**Módulo 90 — Pesca, acuicultura, recursos forestales y del mar**](../curriculum/modulos/modulo-90.md) (clases 90-01 a 90-15). Es el módulo propio del rol: recursos hidrobiológicos, cuotas, acuicultura, borde costero y fiscalización.
-   Clases clave: [90-02 · Dominio y uso de los recursos hidrobiológicos](../curriculum/modulos/modulo-90.md), [90-04 · Pesca industrial, cuotas y límites de captura](../curriculum/modulos/modulo-90.md), [90-06 · Acuicultura y concesiones acuícolas](../curriculum/modulos/modulo-90.md), [90-07 · Fiscalización pesquera, infracciones y delitos](../curriculum/modulos/modulo-90.md)
+1. 📚 [**Módulo 14 — Derecho administrativo general**](../curriculum/modulos/modulo-14.md) (clases 14-01 a 14-24). Es tu base: potestades, concesiones, procedimiento y control de los actos de la autoridad.
+   Clases clave: [14-01 · Concepto y fuentes del Derecho administrativo](../curriculum/modulos/modulo-14.md), [14-06 · Potestades administrativas y discrecionalidad](../curriculum/modulos/modulo-14.md), [14-17 · Servicios públicos y concesiones](../curriculum/modulos/modulo-14.md)
+2. 📚 [**Módulo 58 — Derecho ambiental**](../curriculum/modulos/modulo-58.md) (clases 58-01 a 58-21). Ordena la evaluación ambiental, la fiscalización y la responsabilidad por daño.
+   Clases clave: [58-04 · Institucionalidad ambiental: Ministerio, Servicio de Evaluación Ambiental y Superintendencia](../curriculum/modulos/modulo-58.md), [58-05 · Sistema de Evaluación de Impacto Ambiental: proyectos y actividades sometidos](../curriculum/modulos/modulo-58.md), [58-11 · Fiscalización y sanción por la Superintendencia del Medio Ambiente](../curriculum/modulos/modulo-58.md)
+3. 📚 [**Módulo 59 — Aguas, minería y energía**](../curriculum/modulos/modulo-59.md) (clases 59-01 a 59-20). Aborda los bienes nacionales y los recursos que rodean al mar y la costa.
+   Clases clave: [59-01 · Bienes nacionales de uso público y dominio del Estado sobre recursos naturales](../curriculum/modulos/modulo-59.md), [59-02 · Código de Aguas: dominio público y derechos de aprovechamiento](../curriculum/modulos/modulo-59.md), [59-07 · Concesión minera: constitución de la pertenencia y amparo](../curriculum/modulos/modulo-59.md)
+4. 📚 [**Módulo 65 — Transporte, marítimo, aeronáutico y espacial**](../curriculum/modulos/modulo-65.md) (clases 65-01 a 65-14). Incluye el régimen marítimo, la autoridad del territorio marítimo y la contaminación marina.
+   Clases clave: [65-04 · Derecho marítimo: nave, armador y Dirección General del Territorio Marítimo](../curriculum/modulos/modulo-65.md), [65-05 · Contrato de fletamento, conocimiento de embarque y avería gruesa](../curriculum/modulos/modulo-65.md), [65-06 · Abordaje, salvamento y contaminación marina](../curriculum/modulos/modulo-65.md)
+5. 📚 [**Módulo 66 — Deporte, alimentos, agricultura y turismo**](../curriculum/modulos/modulo-66.md) (clases 66-01 a 66-17). Cubre el campo agrícola y alimentario cercano a pesca y turismo costero.
+   Clases clave: [66-05 · Reglamento Sanitario de los Alimentos y fiscalización](../curriculum/modulos/modulo-66.md), [66-07 · Servicio Agrícola y Ganadero y sanidad vegetal y animal](../curriculum/modulos/modulo-66.md), [66-09 · Turismo: Servicio Nacional de Turismo y prestadores de servicios](../curriculum/modulos/modulo-66.md)
+6. 📚 [**Módulo 91 — Pesca, acuicultura, recursos forestales y del mar**](../curriculum/modulos/modulo-91.md) (clases 91-01 a 91-15). Es el módulo propio del rol: recursos hidrobiológicos, cuotas, acuicultura, borde costero y fiscalización.
+   Clases clave: [91-02 · Dominio y uso de los recursos hidrobiológicos](../curriculum/modulos/modulo-91.md), [91-04 · Pesca industrial, cuotas y límites de captura](../curriculum/modulos/modulo-91.md), [91-06 · Acuicultura y concesiones acuícolas](../curriculum/modulos/modulo-91.md), [91-07 · Fiscalización pesquera, infracciones y delitos](../curriculum/modulos/modulo-91.md)
 
 ### Ampliación
 
-- [Módulo 10 — Derechos fundamentales y garantías constitucionales](../curriculum/modulos/modulo-10.md): derechos fundamentales: propiedad, libertad económica y medio ambiente.
-- [Módulo 14 — Derecho administrativo sancionador y responsabilidad del Estado](../curriculum/modulos/modulo-14.md): derecho administrativo sancionador, clave en infracciones pesqueras.
-- [Módulo 15 — Contratación pública, municipalidades, probidad y Contraloría](../curriculum/modulos/modulo-15.md): contratación pública y control de la Contraloría.
-- [Módulo 66 — Derechos humanos: sistema universal](../curriculum/modulos/modulo-66.md): derechos humanos universales, incluidos los de pueblos originarios.
-- [Módulo 61 — Educación, discapacidad, personas mayores y migración](../curriculum/modulos/modulo-61.md): migración y otros ámbitos de protección que tocan a comunidades costeras.
-- [Módulo 73 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-73.md): escritura jurídica para descargos, recursos y dictámenes.
+- [Módulo 11 — Derechos fundamentales y garantías constitucionales](../curriculum/modulos/modulo-11.md): derechos fundamentales: propiedad, libertad económica y medio ambiente.
+- [Módulo 15 — Derecho administrativo sancionador y responsabilidad del Estado](../curriculum/modulos/modulo-15.md): derecho administrativo sancionador, clave en infracciones pesqueras.
+- [Módulo 16 — Contratación pública, municipalidades, probidad y Contraloría](../curriculum/modulos/modulo-16.md): contratación pública y control de la Contraloría.
+- [Módulo 67 — Derechos humanos: sistema universal](../curriculum/modulos/modulo-67.md): derechos humanos universales, incluidos los de pueblos originarios.
+- [Módulo 62 — Educación, discapacidad, personas mayores y migración](../curriculum/modulos/modulo-62.md): migración y otros ámbitos de protección que tocan a comunidades costeras.
+- [Módulo 74 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-74.md): escritura jurídica para descargos, recursos y dictámenes.
 
 ### Práctica
 
@@ -106,10 +106,10 @@ El programa no habilita, no certifica ni reemplaza el título ni el proceso de a
 
 ## 🚀 Siguientes pasos
 
-1. Haz la base común: módulos 01, 07, 08 y 77.
-2. Estudia el módulo 13 y dibuja la cadena autoridad, acto y recurso.
-3. Lee el módulo 90 y arma un mapa de actores de un caso FICTICIO de pesca.
-4. Revisa el módulo 57 y practica una lectura de evaluación ambiental.
+1. Haz la base común: módulos 01, 08, 09 y 78.
+2. Estudia el módulo 14 y dibuja la cadena autoridad, acto y recurso.
+3. Lee el módulo 91 y arma un mapa de actores de un caso FICTICIO de pesca.
+4. Revisa el módulo 58 y practica una lectura de evaluación ambiental.
 5. Verifica una norma con el [Auditor de vigencia](../agents/auditor-de-vigencia.md) y [Ficha de norma](../templates/FICHA_NORMA.md).
 6. Entrega el informe y contrástalo con la rúbrica.
 

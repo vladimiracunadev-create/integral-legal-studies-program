@@ -3,9 +3,9 @@
 
 # Módulo 02 · Historia del Derecho
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -40,7 +40,7 @@ La parte final se acerca a nuestro país: la historia constitucional de Chile, d
 
 Viene justo después de la Introducción al Derecho porque necesita el vocabulario básico: fuentes, ley, código, jerarquía. Con eso en mente, la historia deja de ser una lista de nombres y se convierte en la explicación de por qué esas piezas existen.
 
-Habilita varios módulos posteriores. El de Filosofía y teoría del Derecho retoma las grandes escuelas de pensamiento con el contexto histórico ya conocido. El de Teoría de la Constitución y bases de la institucionalidad usa la historia constitucional como telón de fondo, y los módulos de Personas y bienes, Acto jurídico y Derechos reales entienden mejor su origen romano y codificador. Por eso se coloca temprano en el bloque, antes de cualquier materia vigente.
+Habilita varios módulos posteriores. El de Derecho romano, que sigue, estudia por dentro las instituciones que aquí solo se sitúan en el tiempo. El de Filosofía y teoría del Derecho retoma las grandes escuelas de pensamiento con el contexto histórico ya conocido. El de Teoría de la Constitución y bases de la institucionalidad usa la historia constitucional como telón de fondo, y los módulos de Personas y bienes, Acto jurídico y Derechos reales entienden mejor su origen romano y codificador. Por eso se coloca temprano en el bloque, antes de cualquier materia vigente.
 
 ## 🧰 Antes de empezar
 
@@ -313,6 +313,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 - [Fundamentos](../../rutas/fundamentos.md)
 - [Académico](../../rutas/academico.md)
+- [Derecho romano y tradición civil](../../rutas/derecho-romano.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

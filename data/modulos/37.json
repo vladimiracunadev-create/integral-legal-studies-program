@@ -1,90 +1,90 @@
 {
- "de_que_trata": "Este módulo explica cómo nace una evidencia. Parte del principio de intercambio, la idea de que todo contacto deja una huella, y sigue el recorrido de un sitio del suceso FICTICIO: se llega, se protege y se aísla la escena, se observa y se fija con fotografía y plano, se buscan, levantan y embalan las evidencias y se documenta cada paso en la cadena de custodia.\n\nLa segunda parte presenta las pericias más comunes. La dactiloscopía enseña qué es una huella y qué permite concluir. La balística forense relaciona armas, proyectiles y vainillas. La grafotecnia compara escrituras y documentos dubitados. Las huellas de calzado y las marcas de herramientas, las fibras, los pelos y otras trazas muestran cómo evidencias pequeñas pueden ser valiosas. Incendios, explosiones y accidentes de tránsito requieren además reconstrucción de origen y secuencia.\n\nLa tercera parte cierra el circuito jurídico: cómo se escribe un informe pericial, qué valor probatorio tiene y cómo se obtiene y analiza una prueba audiovisual de forma lícita. Todo está pensado para que una persona de Derecho entienda el lenguaje del perito, sepa qué preguntarle y pueda detectar cuándo una cadena de custodia tiene un hueco.\n\nNo se forma al lector como técnico de laboratorio: se le enseña a leer y cuestionar una pericia con criterio.",
- "por_que_aqui": "El módulo sigue a Policías e investigación criminal porque la criminalística es el trabajo técnico que respalda esa investigación: quien aprende primero cómo actúa la policía entiende después por qué importa la preservación de la escena. Presupone también el mapa del proceso penal, para saber dónde se discute la admisibilidad de una evidencia.\n\nDialoga con Medicina legal y ciencias forenses, que continúa con la evidencia biológica, y es base de Ciberdelitos, OSINT y forensia digital, que traslada la lógica de cadena de custodia al ámbito digital. Nutre además la litigación: en Litigación penal y juicio oral se examina a peritos, y para eso hay que saber qué hizo cada uno.\n\nEl aporte que lo distingue es la mirada de quien lee una pericia sin ser perito: una evidencia sin custodia documentada pierde fuerza aunque sea científicamente sólida, y este módulo enseña a ver ese hueco.",
- "antes_de_empezar": "No hace falta formación científica. Basta con curiosidad por los procesos y disposición a trabajar con listas de verificación. Conviene haber estudiado la prueba ilícita en el módulo procesal y tener claro qué es un perito.\n\nPara cada tipo de evidencia, completa una ficha con cuatro datos: cómo se encuentra, cómo se protege, qué pericia se solicita y qué puede o no concluir. No inventes protocolos: si una clase cita una guía institucional, ubícala en la fuente oficial del organismo y registra fecha de consulta. Los casos son FICTICIOS y no incluyen datos personales.",
+ "de_que_trata": "Antes de llegar a un tribunal, casi toda causa penal pasa por manos de la policía. Este módulo estudia a Carabineros y a la Policía de Investigaciones: cómo se organizan, qué pueden hacer por su cuenta y qué solo pueden hacer con instrucciones de la fiscalía o con autorización de un juez. El hilo conductor es simple: cada diligencia tiene un límite, y ese límite protege derechos.\n\nLa primera parte recorre las diligencias que se ven en la calle y en los domicilios: control de identidad, registro, incautación, entrada y registro en lugares cerrados. Luego pasa a técnicas más intrusivas, como la interceptación de comunicaciones, el agente encubierto, la entrega vigilada y el uso de informantes, donde la autorización judicial y el control posterior son esenciales.\n\nLa segunda parte baja a la metodología de investigación: entrevista e interrogatorio, análisis criminal, hipótesis, planificación y coordinación con el fiscal. Se explica cómo se conduce una investigación sin caer en sesgos de confirmación y cómo se registra lo hecho.\n\nLa tercera parte trata de responsabilidad: control de legalidad, uso de la fuerza, control interno y externo, violaciones de derechos humanos, tortura y apremios ilegítimos, y condiciones de la sala de entrevista. Todo con ejemplos FICTICIOS.",
+ "por_que_aqui": "El módulo se ubica después de Proceso penal: etapas y garantías porque presupone el mapa del procedimiento: sin saber qué es el control de detención o la audiencia de exclusión de prueba, no se entiende por qué un registro mal hecho puede costar una causa. Es el primero del bloque dedicado a la investigación.\n\nHabilita a Criminalística y cadena de custodia, que se ocupa de la evidencia que las policías encuentran en el sitio del suceso; a Medicina legal y ciencias forenses; y a Crimen organizado y delitos complejos, donde las técnicas especiales son protagonistas. Se prolonga en Ciberdelitos, OSINT y forensia digital, que traslada estas ideas al mundo digital, y se vincula con Derecho penal especial porque la investigación se orienta por el tipo penal que se persigue.\n\nSu lugar propio es de bisagra entre las garantías y el uso de la fuerza: es donde el estudio de los derechos del detenido se encuentra con el control del poder de las policías, y por eso mira también los módulos de derechos humanos del Bloque G.",
+ "antes_de_empezar": "Conviene conocer el esquema del proceso penal y tener una idea de la diferencia entre actuaciones autónomas de la policía y actuaciones bajo instrucción. No se requiere formación policial ni conocimientos técnicos de criminalística.\n\nPara estudiar cada diligencia, formula tres preguntas: quién la ordena, qué derecho afecta y cómo se controla después. Si alguna queda sin respuesta, esa clase todavía no está comprendida. Cuando una clase mencione un requisito específico, como el contenido de una autorización, anótalo como pendiente de verificación en la fuente oficial. No se necesitan datos personales de nadie: los casos son FICTICIOS.",
  "conceptos_clave": [
   {
-   "titulo": "Principio de intercambio",
-   "texto": "Cuando dos cosas entran en contacto, se transfieren rastros mutuos. Es como pisar harina y luego caminar por la casa: el piso guarda tus pasos y tus zapatos guardan harina. En un robo FICTICIO, quien entra por una ventana puede dejar fibras y llevarse restos de pintura."
+   "titulo": "Autónomo, bajo instrucción o con autorización judicial",
+   "texto": "Las diligencias se ordenan en tres niveles. Algunas la policía puede hacerlas por sí misma, otras requieren instrucción del fiscal y otras exigen la autorización de un juez de garantía. Es como una puerta con tres cerraduras: cuanto más intrusiva la medida, más llaves hacen falta."
   },
   {
-   "titulo": "Preservar la escena",
-   "texto": "Lo primero es proteger el sitio del suceso para que nadie altere la evidencia. Un perímetro, una bitácora de ingreso y una persona a cargo evitan contaminación. Una escena mal resguardada es una evidencia debilitada."
+   "titulo": "Control de identidad y sus límites",
+   "texto": "Pedir a una persona que se identifique afecta su libertad personal. Por eso el módulo explica cuándo procede y cuáles son los límites. En un caso FICTICIO, una patrulla que detiene a alguien solo por su aspecto choca con las garantías."
   },
   {
-   "titulo": "Cadena de custodia",
-   "texto": "Es el registro de quién tuvo la evidencia, cuándo y con qué fin, desde que se levanta hasta que llega al juicio. Si hay un vacío, la defensa puede cuestionar la autenticidad. Se parece a la firma de cada persona que recibe una encomienda importante."
+   "titulo": "Técnicas especiales de investigación",
+   "texto": "Agente encubierto, entrega vigilada, interceptación y uso de informantes sirven para casos graves, pero invaden la intimidad y por eso se someten a control judicial y a reglas estrictas. La regla es excepcionalidad, proporcionalidad y registro."
   },
   {
-   "titulo": "Dubitado e indubitado",
-   "texto": "En peritajes comparativos, el material dubitado es el de origen discutido y el indubitado es el de origen conocido. Comparar una firma dudosa con muestras auténticas ilustra esta distinción."
+   "titulo": "Hipótesis y sesgo de confirmación",
+   "texto": "Una buena investigación formula hipótesis alternativas y busca refutarlas. El sesgo de confirmación ocurre cuando solo se buscan datos que apoyan la primera idea. Analizar un caso FICTICIO con varias hipótesis ayuda a evitarlo."
   },
   {
-   "titulo": "Informe pericial y su valoración",
-   "texto": "El informe debe explicar método, hallazgos y conclusiones con claridad. El tribunal lo valora con sana crítica: no es verdad automática. Un buen contraexamen pregunta por la metodología, los límites y las alternativas."
+   "titulo": "Control de legalidad y responsabilidad",
+   "texto": "Si una diligencia vulnera derechos, el proceso puede excluir la prueba obtenida y el funcionario puede enfrentar responsabilidad administrativa o penal. Entre los casos más graves están la tortura y los apremios ilegítimos, que tienen un tratamiento específico."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que una huella o un ADN prueba por sí solo la culpabilidad.",
-   "correccion": "Una pericia es un elemento de prueba; se valora con el resto y con sus propios límites."
+   "error": "Creer que la policía puede registrar cualquier lugar si sospecha de un delito.",
+   "correccion": "Los registros en lugares cerrados exigen reglas específicas y, según el caso, autorización judicial."
   },
   {
-   "error": "Tocar o mover objetos en la escena para «ayudar» a ordenarla.",
-   "correccion": "Cualquier alteración puede contaminar; se actúa según protocolo y se documenta."
+   "error": "Pensar que una confesión obtenida en una sala de interrogatorio siempre vale.",
+   "correccion": "Su valor depende de que se hayan respetado el derecho a defensa, el silencio y las condiciones de la sala."
   },
   {
-   "error": "Pensar que la cadena de custodia es burocracia sin consecuencias.",
-   "correccion": "Su ruptura puede restar valor probatorio o impedir usar la evidencia."
+   "error": "Confundir informante con agente encubierto.",
+   "correccion": "Son figuras distintas, con regímenes y controles diferentes."
   },
   {
-   "error": "Asumir que toda fotografía o video es prueba válida por existir.",
-   "correccion": "Debe obtenerse lícitamente, autenticarse y, si corresponde, analizarse por un perito."
+   "error": "Suponer que la fiscalía no dirige la investigación policial.",
+   "correccion": "La policía actúa bajo la dirección del Ministerio Público, salvo actuaciones autónomas legalmente previstas."
   },
   {
-   "error": "Copiar conclusiones de una IA sobre balística o grafotecnia.",
-   "correccion": "La IA no es fuente; las conclusiones periciales vienen de profesionales y de la fuente oficial."
+   "error": "Tratar un protocolo o una instrucción interna de una policía como si fuera una ley",
+   "correccion": "Un protocolo orienta la actuación, pero su valor y su jerarquía se verifican en la fuente oficial de la institución, con fecha y vigencia."
   },
   {
-   "error": "Olvidar que la reconstrucción de un accidente o de un incendio es una hipótesis fundada.",
-   "correccion": "Se presenta con sus supuestos y márgenes, no como certeza absoluta."
+   "error": "Considerar el uso de la fuerza como un tema solo operativo.",
+   "correccion": "Es un tema jurídico y de derechos humanos, con control interno y externo."
   }
  ],
  "al_terminar": [
-  "Podrás explicar el principio de intercambio con ejemplos FICTICIOS.",
-  "Podrás describir los pasos de actuación en el sitio del suceso, desde el aislamiento hasta el embalaje.",
-  "Podrás documentar una cadena de custodia y detectar sus vacíos.",
-  "Podrás explicar qué aporta cada pericia, desde dactiloscopía hasta fibras y huellas de calzado.",
-  "Podrás diferenciar lo que una pericia permite concluir de lo que no permite.",
-  "Podrás analizar un informe pericial y formular preguntas para un examen.",
-  "Podrás reconocer requisitos de licitud y autenticación de una prueba audiovisual."
+  "Podrás distinguir las actuaciones policiales autónomas, bajo instrucción y con autorización judicial.",
+  "Podrás explicar los límites del control de identidad y del registro de lugares cerrados en un caso FICTICIO.",
+  "Podrás describir las técnicas especiales de investigación y sus controles.",
+  "Podrás plantear hipótesis alternativas y reconocer el sesgo de confirmación en una investigación.",
+  "Podrás evaluar si una diligencia policial cumple con el control de legalidad.",
+  "Podrás identificar los mecanismos de responsabilidad por uso de la fuerza, tortura y apremios ilegítimos.",
+  "Podrás describir las condiciones adecuadas de una sala de entrevista y el registro de la declaración."
  ],
- "como_estudiar": "Recorre el módulo como si siguieras una escena de principio a fin. Primero la escena y la custodia, luego las pericias por tipo de evidencia y, al final, el informe y la prueba audiovisual. Elabora una ficha por pericia con cuatro campos: qué evidencia necesita, cómo se toma, qué concluye y qué no puede concluir.\n\nEn el laboratorio adversarial trabaja con casos FICTICIOS que tengan fallas: una bolsa sin rotular, un acta sin hora, un video sin origen claro. Para cada uno, anota qué parte de la cadena de custodia se rompe y qué argumentaría la defensa. No tomes conclusiones de balística o grafotecnia de una IA: las conclusiones periciales vienen de peritos. Resuelve la evaluación aplicada y la integración, y verifica en la fuente oficial cualquier protocolo institucional que cites.",
+ "como_estudiar": "Ordena el estudio así: primero las instituciones, luego las diligencias en la calle y en lugares cerrados, después las técnicas especiales, a continuación la metodología de la investigación y, por último, la responsabilidad. Para cada diligencia, completa una ficha con quién ordena, qué derecho afecta, qué control existe y qué pasa si se hace mal.\n\nEn el laboratorio adversarial analiza casos FICTICIOS con diligencias dudosas: un control de identidad sin motivo, un registro sin autorización, una declaración tomada sin defensor. Para cada uno, decide qué prueba podría quedar excluida. Si una IA resume una técnica especial, verifica que no omita la autorización judicial. Luego resuelve la evaluación aplicada y la integración, y comprueba en la fuente oficial las reglas concretas que anotaste como pendientes.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Código Procesal Penal y normas sobre prueba pericial y cadena de custodia, con texto vigente y fecha de consulta.",
+   "descripcion": "Código Procesal Penal y normas orgánicas de las policías, con texto vigente y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
    "nombre": "Ministerio Público: Fiscalía de Chile",
-   "descripcion": "Instrucciones y documentos sobre actuación en el sitio del suceso y cadena de custodia.",
+   "descripcion": "Instrucciones y criterios de la fiscalía sobre investigación y coordinación con policías.",
    "url": "https://www.fiscaliadechile.cl"
   },
   {
-   "nombre": "Servicio Médico Legal",
-   "descripcion": "Peritajes y estándares técnicos del organismo forense.",
-   "url": "https://www.sml.gob.cl"
-  },
-  {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Sentencias donde se discute la autenticidad o la cadena de custodia de una evidencia, con tribunal, rol y fecha.",
+   "descripcion": "Resoluciones sobre control de detención, exclusión de prueba y legalidad de diligencias, con tribunal, rol y fecha.",
    "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Defensoría Penal Pública",
-   "descripcion": "Perspectiva de la defensa frente a la prueba pericial.",
-   "url": "https://www.dpp.cl"
+   "nombre": "Instituto Nacional de Derechos Humanos",
+   "descripcion": "Informes y estándares sobre uso de la fuerza, tortura y derechos de las personas detenidas.",
+   "url": "https://www.indh.cl"
+  },
+  {
+   "nombre": "Oficina del Alto Comisionado de la ONU para los Derechos Humanos",
+   "descripcion": "Estándares internacionales sobre tortura y uso de la fuerza.",
+   "url": "https://www.ohchr.org"
   }
  ]
 }

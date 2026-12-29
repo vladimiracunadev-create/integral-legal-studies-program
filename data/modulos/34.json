@@ -1,90 +1,90 @@
 {
- "de_que_trata": "Aquí el proceso penal deja de ser un mapa y se convierte en oficio. El módulo enseña a litigar: a preparar un caso con una teoría clara, a presentarla en el alegato de apertura, a producir prueba con examen directo, a someter la del adversario con contraexamen y a controlar todo con objeciones. Cada técnica se explica con un ejemplo FICTICIO corto, para ver qué pregunta sirve y cuál perjudica.\n\nLa segunda parte trata de la prueba como material de convicción: documentos y objetos, peritos, testigos de oídas y valoración con sana crítica. Se explica por qué el tribunal debe superar el estándar de la duda razonable para condenar y cómo se argumenta en el alegato de clausura que la prueba alcanzó, o no, ese estándar.\n\nLa tercera parte sigue lo que ocurre después: veredicto, sentencia, determinación de pena, recurso de nulidad, apelación y recursos extraordinarios. Se estudia cómo se fundamenta una sentencia que condena y una que absuelve, y qué errores son reclamables. Tres clases recorren los recursos con enfoque distinto: una visión general de la nulidad frente a la apelación, las causales y los requisitos del recurso de nulidad, y su tramitación junto con los recursos extraordinarios.\n\nEl módulo cierra con la ética de la litigación: lo que un abogado no puede hacer aunque ayude a ganar. Quien lo estudia sale con una mirada práctica de la audiencia y con una disciplina de trabajo: investigar, ordenar, anticipar y respetar límites.",
- "por_que_aqui": "Este módulo depende de Proceso penal: etapas y garantías. Sin saber en qué audiencia se está y qué se puede pedir en ella, las técnicas de litigación se quedan en frases sueltas. Por eso ocupa el segundo lugar de la secuencia procesal, justo cuando ya se conoce el mapa y falta aprender a moverse dentro de él.\n\nDialoga con Ministerio Público, defensa, querellante y víctima, donde se ve cómo cada interviniente usa estas destrezas desde su rol. También se conecta con Criminalística y con Medicina legal, porque el examen de peritos solo se entiende si se conoce cómo nace la evidencia, y con Ciberdelitos, por la prueba digital.\n\nEs el módulo del bloque donde la teoría se convierte en ejercicio oral: ensayar preguntas, objeciones y alegatos sobre casos FICTICIOS antes de tener que hacerlo ante un tribunal, que es una etapa posterior de formación práctica.",
- "antes_de_empezar": "No hace falta experiencia en tribunales ni una voz de orador. Sí conviene tener a mano el mapa de audiencias del módulo anterior y haber entendido qué es la prueba ilícita y cuándo se discute. Tampoco se necesita saber de psicología del testimonio, que se verá en otro módulo del bloque.\n\nLos hábitos que más ayudan son tres. Escribir cada pregunta de práctica en forma breve y abierta o cerrada según el objetivo. Grabarte, aunque sea en audio, leyendo un alegato FICTICIO, para escuchar el ritmo. Y leer sentencias solo desde sitios oficiales, anotando siempre tribunal, rol y fecha; no se cita un fallo sin esos tres datos.",
+ "de_que_trata": "Este módulo recorre el proceso penal chileno como un camino con estaciones. Parte con una pregunta de historia: por qué el país cambió un sistema escrito y reservado por uno acusatorio, con audiencias orales y públicas, y qué ganó la persona imputada con ese cambio. También distingue las clases de acción penal: pública, privada y la figura «mixta» que menciona el título de la clase, cuya existencia y alcance se confirman en la fuente oficial al desarrollarla. Desde ahí presenta los principios del sistema acusatorio, el debido proceso, la presunción de inocencia, la competencia del juez de garantía y los sujetos que intervienen, para que el lector sepa quién es quién antes de seguir el expediente.\n\nLa segunda parte sigue el orden real de un caso FICTICIO. Se inicia con una denuncia o una querella, se investiga, se formaliza, se discuten medidas cautelares como la prisión preventiva y sus alternativas, se controla la detención y se ofrecen salidas como la suspensión condicional o los acuerdos reparatorios. Luego viene el cierre de la investigación, la acusación, la preparación del juicio oral, la exclusión de prueba ilícita y el juicio mismo.\n\nLa tercera parte muestra que no todo caso termina en un juicio oral largo: el procedimiento simplificado, el monitorio, el abreviado, el de acción penal privada y los juzgados de policía local son carriles distintos, cada uno con su propio ritmo. La clase que menciona la justicia vecinal se desarrolla verificando en la fuente oficial qué existe hoy en vigor y qué es todavía proyecto, sin darlo por establecido. El módulo cierra con un mapa de todas las audiencias y su secuencia, para ubicar en qué etapa está un caso y qué garantías protegen a cada persona en ese momento.\n\nPara quien estudia, el provecho es doble. Puede leer una causa penal sin perderse y puede detectar dónde una actuación se aparta del camino previsto. Las clases están planificadas: explican y comparan, y cada regla concreta se verifica en la fuente oficial al desarrollar la clase.",
+ "por_que_aqui": "Este módulo es la puerta del proceso penal y su único prerrequisito es Ley penal y teoría del delito. Sin saber qué es un delito y qué garantías limitan al Estado, las etapas del proceso se memorizan sin entenderse. Por eso queda después de ese módulo y antes de todo lo que es práctica procesal.\n\nDialoga con los módulos siguientes del bloque. Litigación penal y juicio oral toma las audiencias que aquí se describen y enseña a intervenir en ellas. Ministerio Público, defensa, querellante y víctima profundiza a los sujetos que aquí solo se presentan. Policías e investigación criminal explica cómo se produce la prueba que luego se discute en la audiencia de exclusión. Crimen organizado y Responsabilidad penal adolescente y ejecución de penas también parten de las etapas que este módulo ordena.\n\nTambién es el punto donde las garantías estudiadas en los módulos de derecho público, como el derecho a defensa, el plazo razonable, el juez imparcial y el control judicial de la libertad, se vuelven pasos concretos de un procedimiento.",
+ "antes_de_empezar": "Conviene llegar con claridad sobre tres ideas del módulo anterior de teoría del delito: tipicidad, culpabilidad y la diferencia entre delito y pena. No se necesita saber litigar ni haber pisado un tribunal, y tampoco hace falta memorizar plazos: en este módulo se aprende el orden de las etapas y la lógica de cada una.\n\nUn hábito útil es dibujar la línea del tiempo de un caso FICTICIO a medida que avanzas: denuncia, investigación, formalización, cautelares, cierre, acusación, juicio. Cada vez que aparezca una audiencia nueva, ubícala en esa línea y anota quién pide qué y quién decide. Cuando una clase dependa de una regla exacta de plazo o de requisito, anótala como pendiente y verifícala en la fuente oficial antes de usarla.",
  "conceptos_clave": [
   {
-   "titulo": "Teoría del caso",
-   "texto": "Es la historia corta, coherente y apoyada en prueba que cada parte propone al tribunal. Como un mapa que se dibuja antes de empezar el viaje: si no sabes adónde vas, tus preguntas serán un paseo. En un caso FICTICIO de hurto, la teoría de la defensa podría ser que la persona imputada estaba en otro lugar; todo examen se mide contra esa idea."
+   "titulo": "Garantía frente al poder de persecución",
+   "texto": "Imagina que el Estado es un vigilante con linterna: puede iluminar a una persona sospechosa, pero solo si un juez independiente lo autoriza y solo hasta donde sea necesario. El debido proceso y la presunción de inocencia son las reglas de esa linterna. En un caso FICTICIO, una fiscal pide ingresar a una bodega: sin control del juez de garantía, la diligencia puede terminar anulada."
   },
   {
-   "titulo": "Examen directo y contraexamen",
-   "texto": "En el directo, el abogado ayuda a su testigo a contar su relato, con preguntas abiertas y sin sugerir respuestas. En el contraexamen, en cambio, se controla al testigo con preguntas cerradas para exhibir contradicciones o límites de su conocimiento. Son dos herramientas con objetivos opuestos."
+   "titulo": "Etapas con un juez que controla",
+   "texto": "El proceso se divide en investigación, etapa intermedia y juicio oral, y cada una tiene un juez distinto o una función distinta. El juez de garantía cuida los derechos mientras se investiga; el tribunal de juicio oral decide si hay condena. Separar roles evita que quien conoció todos los antecedentes de la investigación sea también quien decide la culpabilidad."
   },
   {
-   "titulo": "Objeción",
-   "texto": "Es el reclamo oportuno ante una pregunta o actuación que infringe una regla probatoria. No sirve para interrumpir por capricho: debe indicarse el motivo y hacerse a tiempo. Por ejemplo, una pregunta que sugiere la respuesta a un testigo propio puede objetarse."
+   "titulo": "Medidas cautelares: excepción y no castigo",
+   "texto": "Una medida cautelar no es una pena anticipada. La prisión preventiva busca asegurar que el proceso pueda seguir, y por eso exige fundamentos y revisión periódica. Piensa en una persona FICTICIA imputada por un robo: el juez evalúa primero medidas menos gravosas, como firma periódica o arresto domiciliario, antes de pensar en la cárcel."
   },
   {
-   "titulo": "Sana crítica y duda razonable",
-   "texto": "El tribunal valora la prueba con sana crítica: lógica, máximas de la experiencia y conocimientos científicamente afianzados. Y para condenar debe llegar a una convicción más allá de toda duda razonable. Si queda una duda fundada, corresponde absolver."
+   "titulo": "Salidas alternativas y procedimientos especiales",
+   "texto": "No todo caso necesita un juicio largo. Una suspensión condicional con condiciones, un acuerdo reparatorio entre víctima e imputado o un procedimiento abreviado son caminos más cortos que exigen consentimiento informado y control del juez. Lo importante es entender qué se cede y qué se gana en cada uno."
   },
   {
-   "titulo": "Recurso de nulidad",
-   "texto": "Es un recurso excepcional para anular un juicio o una sentencia por vicios de procedimiento o errores de derecho señalados como causales. No es una segunda instancia donde se vuelve a valorar toda la prueba; por eso la técnica de redacción del recurso importa."
+   "titulo": "Prueba ilícita",
+   "texto": "La prueba obtenida con vulneración de garantías puede quedar excluida en la audiencia de preparación del juicio. Es la forma en que el proceso castiga el atajo: una evidencia FICTICIA hallada tras un registro sin autorización no sirve de base para condenar, aunque parezca contundente."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Preguntar al testigo propio con preguntas sugestivas.",
-   "correccion": "Se pregunta abierto para que el testigo cuente su relato; las preguntas cerradas están reservadas, en general, para el contraexamen."
+   "error": "Creer que formalizar es lo mismo que acusar o condenar.",
+   "correccion": "La formalización solo comunica al imputado que se investiga un hecho; la acusación llega al cerrar la investigación y la condena solo al final del juicio."
   },
   {
-   "error": "Preparar el caso solo con la prueba favorable.",
-   "correccion": "Una buena teoría del caso anticipa la prueba del adversario y las preguntas difíciles; ignorarlas debilita el alegato."
+   "error": "Pensar que la prisión preventiva es una pena adelantada.",
+   "correccion": "Es una medida cautelar excepcional, con requisitos propios y revisión; la pena solo la impone la sentencia."
   },
   {
-   "error": "Usar el alegato de clausura para volver a contar la historia entera.",
-   "correccion": "Se vincula la prueba rendida con los elementos del caso y se argumenta sobre valoración y duda; no se repite el relato."
+   "error": "Tratar a todas las audiencias como si fueran el juicio oral.",
+   "correccion": "Cada audiencia tiene un objetivo acotado: control de detención, formalización, cautelares, preparación del juicio. Confundirlas lleva a pedir en una lo que solo corresponde en otra."
   },
   {
-   "error": "Pensar que el recurso de nulidad permite revisar toda la prueba otra vez.",
-   "correccion": "Solo procede por causales específicas; los fundamentos deben ajustarse a ellas."
+   "error": "Suponer que una salida alternativa borra la responsabilidad de modo automático.",
+   "correccion": "Exige condiciones, plazo y cumplimiento; si se incumple, puede revocarse y el caso continúa."
   },
   {
-   "error": "Citar sentencias sin tribunal, rol y fecha, o sacadas de resúmenes de IA.",
-   "correccion": "Toda sentencia se cita con esos datos, tomada de una fuente oficial; la IA nunca es fuente."
+   "error": "Memorizar un plazo de una medida o de una salida alternativa sin ubicarla en su etapa",
+   "correccion": "Primero se entiende para qué sirve cada audiencia; el plazo o requisito exacto se verifica después en la norma vigente, con fecha de consulta."
   },
   {
-   "error": "Creer que la ética de la litigación es un tema opcional.",
-   "correccion": "Es una condición de ejercicio: define qué puede decirse al tribunal, cómo se trata a un testigo y qué se hace con una prueba falsa."
+   "error": "Pensar que la víctima no interviene en nada si no se querella.",
+   "correccion": "La víctima tiene derechos propios aunque no sea querellante; se estudian en el módulo de intervinientes."
   }
  ],
  "al_terminar": [
-  "Podrás armar una teoría del caso breve y sostenerla con hechos, prueba y derecho para un caso FICTICIO.",
-  "Podrás redactar un alegato de apertura y uno de clausura con estructura clara.",
-  "Podrás formular un examen directo y un contraexamen con preguntas adecuadas a cada objetivo.",
-  "Podrás reconocer cuándo corresponde objetar y cómo fundamentarlo.",
-  "Podrás explicar cómo se incorpora y se valora la prueba documental, pericial y de referencia.",
-  "Podrás distinguir el recurso de nulidad de la apelación y esbozar sus causales y requisitos.",
-  "Podrás identificar los límites éticos de la litigación frente a un testigo, un perito o un juez."
+  "Podrás ordenar las etapas del proceso penal desde la denuncia hasta la sentencia y ubicar en cuál está un caso FICTICIO.",
+  "Podrás explicar qué protegen el debido proceso y la presunción de inocencia en cada audiencia.",
+  "Podrás distinguir las medidas cautelares personales y reales y explicar por qué la prisión preventiva es excepcional.",
+  "Podrás comparar suspensión condicional, acuerdo reparatorio y procedimiento abreviado y decir qué exige cada uno.",
+  "Podrás explicar cuándo y por qué se excluye una prueba ilícita.",
+  "Podrás elegir el procedimiento adecuado: ordinario, simplificado, monitorio, abreviado, de acción privada o de policía local.",
+  "Podrás leer el mapa de audiencias y decir qué se resuelve en cada una."
  ],
- "como_estudiar": "Estudia en el orden del módulo y practica en voz alta. Después de cada clase de técnica, escribe cinco preguntas FICTICIAS para un testigo y evalúalas: ¿es abierta o cerrada?, ¿busca un hecho o una opinión?, ¿cabe una objeción? Al llegar a los alegatos, redacta uno de apertura y uno de clausura para el mismo caso y compáralos para ver qué cambió entre ambos.\n\nEn el laboratorio adversarial busca las trampas propias de la litigación: preguntas sugestivas al testigo propio, una objeción sin motivo y un alegato de clausura que repite el relato en lugar de valorar la prueba. Si una IA te propone preguntas o resume una sentencia, trátalo como borrador sin valor de fuente. Después resuelve la evaluación aplicada y la integración, y antes de cerrar verifica en la fuente oficial cada regla de procedimiento que hayas citado, sobre todo las causales del recurso de nulidad.",
+ "como_estudiar": "Haz el módulo en tres vueltas. La primera, hasta la formalización, para tener el esqueleto del caso. La segunda, medidas cautelares, detención y salidas alternativas, que es donde más se discute la libertad de las personas. La tercera, acusación, exclusión de prueba, juicio y procedimientos especiales. Al terminar cada vuelta, redacta en media página la historia de un caso FICTICIO que recorra esas estaciones.\n\nEn el laboratorio adversarial busca los errores típicos de este módulo: pedir en una audiencia lo que solo corresponde en otra, tratar una cautelar como pena o dar por terminada la responsabilidad apenas se ofrece una salida alternativa. Si una IA te resume las audiencias, contrasta su orden con el mapa del módulo, porque la IA nunca es fuente. Resuelve después la evaluación aplicada y la integración de cierre, y revisa en la fuente oficial lo que dejaste marcado como pendiente, incluida la clase sobre justicia vecinal.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Código Procesal Penal y normas sobre prueba y recursos, con texto vigente, para citar con su publicación y fecha de consulta.",
+   "descripcion": "Código Procesal Penal y normas sobre juzgados de policía local, con texto vigente y fecha de publicación, para citarlos con fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Sentencias penales y de recursos de nulidad, para leer fundamentaciones con tribunal, rol y fecha.",
+   "descripcion": "Información de los juzgados de garantía y de las audiencias, y sentencias ubicables por tribunal, rol y fecha.",
    "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Defensoría Penal Pública",
-   "descripcion": "Material sobre defensa y litigación en el sistema acusatorio.",
-   "url": "https://www.dpp.cl"
-  },
-  {
    "nombre": "Ministerio Público: Fiscalía de Chile",
-   "descripcion": "Perspectiva de la persecución penal y de la litigación del fiscal.",
+   "descripcion": "Organización de la persecución penal y sus unidades.",
    "url": "https://www.fiscaliadechile.cl"
   },
   {
-   "nombre": "Corte Interamericana de Derechos Humanos",
-   "descripcion": "Estándares sobre debido proceso y presunción de inocencia.",
-   "url": "https://www.corteidh.or.cr"
+   "nombre": "Defensoría Penal Pública",
+   "descripcion": "Defensa técnica y materiales sobre el sistema acusatorio.",
+   "url": "https://www.dpp.cl"
+  },
+  {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Políticas del sistema de justicia penal.",
+   "url": "https://www.minjusticia.gob.cl"
   }
  ]
 }

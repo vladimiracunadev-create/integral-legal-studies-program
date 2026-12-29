@@ -3,9 +3,9 @@
 
 # Bloque C · Derecho privado y procesal civil
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -15,7 +15,7 @@
 <!-- cabecera:fin -->
 > Instituciones del Derecho civil chileno, familia, sucesiones, proceso civil, medios alternativos y función notarial y registral.
 
-## 17 · Personas y bienes
+## 18 · Personas y bienes
 Objetivo: Comprender la persona natural y jurídica y la clasificación de los bienes en el Código Civil chileno.
 Prerrequisitos: 01, 02
 - El Código Civil chileno: estructura y principios
@@ -35,9 +35,9 @@ Prerrequisitos: 01, 02
 - El patrimonio y sus características
 - Derechos de la personalidad: honor, imagen e intimidad
 
-## 18 · Acto jurídico
+## 19 · Acto jurídico
 Objetivo: Analizar los requisitos, vicios, efectos y extinción del acto jurídico.
-Prerrequisitos: 17
+Prerrequisitos: 18
 - Hecho jurídico y acto jurídico: concepto y clasificación
 - Clasificación de los actos jurídicos
 - Requisitos de existencia y de validez
@@ -54,9 +54,9 @@ Prerrequisitos: 17
 - Interpretación del acto jurídico
 - Principios generales: buena fe, abuso del derecho y fraude a la ley
 
-## 19 · Obligaciones
+## 20 · Obligaciones
 Objetivo: Dominar la teoría general de las obligaciones, sus efectos y modos de extinguirlas.
-Prerrequisitos: 17, 18
+Prerrequisitos: 18, 19
 - Concepto y elementos de la obligación
 - Fuentes de las obligaciones
 - Cuasicontratos: gestión de negocios ajenos y pago de lo no debido
@@ -82,9 +82,9 @@ Prerrequisitos: 17, 18
 - Garantías y prelación de créditos
 - Acción oblicua, acción pauliana y medidas conservativas del acreedor
 
-## 20 · Contratos civiles
+## 21 · Contratos civiles
 Objetivo: Conocer la teoría general del contrato y los principales contratos civiles.
-Prerrequisitos: 18, 19
+Prerrequisitos: 19, 20
 - Concepto y clasificación de los contratos
 - Contratos atípicos, mixtos y buena fe contractual
 - Principios: autonomía de la voluntad y fuerza obligatoria
@@ -113,9 +113,9 @@ Prerrequisitos: 18, 19
 - Donación entre vivos
 - Contratos de adhesión y protección del consumidor
 
-## 21 · Responsabilidad civil contractual y extracontractual
+## 22 · Responsabilidad civil contractual y extracontractual
 Objetivo: Distinguir y aplicar los estatutos de responsabilidad civil y sus reglas de indemnización.
-Prerrequisitos: 18, 19, 20
+Prerrequisitos: 19, 20, 21
 - Fundamentos de la responsabilidad civil
 - Responsabilidad contractual: requisitos
 - Incumplimiento, culpa y dolo contractual
@@ -129,9 +129,9 @@ Prerrequisitos: 18, 19, 20
 - Causales de exoneración y eximentes
 - Acción indemnizatoria, prescripción y avaluación del daño
 
-## 22 · Derechos reales, posesión y propiedad
+## 23 · Derechos reales, posesión y propiedad
 Objetivo: Estudiar los derechos reales, la posesión y los modos de adquirir el dominio.
-Prerrequisitos: 17
+Prerrequisitos: 18
 - Derechos reales y derechos personales
 - La posesión: concepto, elementos y clases
 - Posesión regular e irregular
@@ -150,9 +150,9 @@ Prerrequisitos: 17
 - Derechos reales de garantía: prenda e hipoteca
 - Fideicomiso y propiedad fiduciaria
 
-## 23 · Derecho de familia
+## 24 · Derecho de familia
 Objetivo: Analizar el matrimonio, filiación, regímenes patrimoniales y el procedimiento ante tribunales de familia.
-Prerrequisitos: 17, 18
+Prerrequisitos: 18, 19
 - Principios y fuentes del Derecho de familia
 - Parentesco y sus efectos
 - Esponsales y requisitos del matrimonio
@@ -182,9 +182,9 @@ Prerrequisitos: 17, 18
 - Audiencias en divorcio, compensación económica y filiación
 - Cumplimiento de resoluciones de familia: audiencias de apremio e incumplimiento
 
-## 24 · Infancia, adolescencia y violencia intrafamiliar
+## 25 · Infancia, adolescencia y violencia intrafamiliar
 Objetivo: Conocer la protección de niños y adolescentes y el tratamiento de la violencia intrafamiliar.
-Prerrequisitos: 23
+Prerrequisitos: 24
 - Convención sobre los Derechos del Niño
 - Interés superior del niño y derecho a ser oído
 - Sistema de protección de la niñez en Chile
@@ -202,9 +202,9 @@ Prerrequisitos: 23
 - Audiencias de violencia intrafamiliar: cautelares y juicio
 - Entrevista reservada y escucha de niños, niñas y adolescentes en el proceso
 
-## 25 · Sucesiones y patrimonio
+## 26 · Sucesiones y patrimonio
 Objetivo: Comprender la sucesión por causa de muerte y la transmisión del patrimonio.
-Prerrequisitos: 17, 19, 22, 23
+Prerrequisitos: 18, 20, 23, 24
 - Concepto de sucesión por causa de muerte
 - Apertura de la sucesión y delación de la herencia
 - Capacidad e indignidad para suceder
@@ -222,9 +222,9 @@ Prerrequisitos: 17, 19, 22, 23
 - Partición de bienes y comunidad hereditaria
 - Posesión efectiva y pago de las deudas hereditarias
 
-## 26 · Procesal civil: teoría general y juicio ordinario
+## 27 · Procesal civil: teoría general y juicio ordinario
 Objetivo: Dominar la jurisdicción, la acción y el desarrollo del juicio ordinario civil.
-Prerrequisitos: 17, 18, 19
+Prerrequisitos: 18, 19, 20
 - Jurisdicción: concepto, características y límites
 - Acción, pretensión y proceso
 - Organización de los tribunales civiles
@@ -255,9 +255,9 @@ Prerrequisitos: 17, 18, 19
 - Reforma procesal civil y su efecto en las audiencias: estado de la reforma
 - Lagunas procesales y supletoriedad entre procedimientos
 
-## 27 · Procesos especiales, recursos y ejecución
+## 28 · Procesos especiales, recursos y ejecución
 Objetivo: Conocer los procedimientos especiales, los recursos procesales y la ejecución civil.
-Prerrequisitos: 26
+Prerrequisitos: 27
 - Procedimiento sumario
 - Procedimiento de menor cuantía y de mínima cuantía
 - Juzgados de policía local: competencia y procedimiento
@@ -286,9 +286,9 @@ Prerrequisitos: 26
 - Liquidación de obligaciones, reajustes e intereses en la ejecución
 - Diligencias de ejecución: remate, lanzamiento, embargo y retiro de bienes
 
-## 28 · Medios alternativos: negociación, mediación y arbitraje
+## 29 · Medios alternativos: negociación, mediación y arbitraje
 Objetivo: Aplicar los mecanismos alternativos de solución de controversias.
-Prerrequisitos: 19, 26
+Prerrequisitos: 20, 27
 - Autocomposición y heterocomposición
 - Negociación colaborativa
 - Conciliación judicial
@@ -323,9 +323,9 @@ Prerrequisitos: 19, 26
 - Mecanismos híbridos: Med-Arb y Arb-Med
 - Sesiones de mediación familiar y acuerdo parental: preparación del abogado y del cliente
 
-## 29 · Función notarial, registral y fe pública
+## 30 · Función notarial, registral y fe pública
 Objetivo: Comprender la función de notarios, conservadores y archiveros y el valor de la fe pública.
-Prerrequisitos: 18, 22
+Prerrequisitos: 19, 23
 - Fe pública y su fundamento
 - El Código Orgánico de Tribunales y los auxiliares de la administración de justicia
 - Notarios: nombramiento y funciones

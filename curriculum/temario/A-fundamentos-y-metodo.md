@@ -3,9 +3,9 @@
 
 # Bloque A · Fundamentos y método
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -54,7 +54,41 @@ Prerrequisitos: 01
 - Historia constitucional de Chile: de la Independencia a 1925
 - Constitución de 1925, Constitución de 1980 y debates de reforma
 
-## 03 · Filosofía y teoría del Derecho
+## 03 · Derecho romano: instituciones, fundamentos y razonamiento jurídico
+Objetivo: comprender las instituciones del Derecho romano, leer sus fuentes y razonar casos como sus juristas, comparando con el Derecho chileno vigente sin confundirlo con él.
+Prerrequisitos: 01, 02
+- Organización política y funciones de las instituciones jurídicas romanas
+- Juristas romanos: Gayo, Ulpiano, Paulo, Papiniano y Modestino y sus aportaciones
+- Lectura de fuentes: Instituciones de Gayo, Digesto y Corpus Iuris Civilis
+- El método casuístico romano y la construcción del razonamiento jurídico
+- Personalidad, ciudadanía, capacidad, status y capitis deminutio
+- Esclavitud, manumisión y condición jurídica en perspectiva histórica y crítica
+- Familia romana, parentesco, pater familias y patria potestad
+- Matrimonio romano, dote, efectos patrimoniales y disolución
+- Tutela, curatela y administración de intereses ajenos
+- Clasificación de las cosas y formas históricas de propiedad
+- Posesión, corpus, animus, protección posesoria e interdictos
+- Modos de adquirir el dominio: mancipatio, traditio, ocupación y accesión
+- Usucapión, prescripción y adquisición por el transcurso del tiempo
+- Servidumbres, usufructo, uso, habitación y otros derechos reales
+- Prenda, hipoteca y garantías reales romanas
+- Negocio jurídico, voluntad, formalidades y condiciones
+- Concepto, fuentes y clasificación de las obligaciones romanas
+- Cumplimiento, incumplimiento, responsabilidad y extinción de las obligaciones
+- Contratos reales: mutuo, comodato, depósito y prenda
+- Contratos consensuales: compraventa, arrendamiento, sociedad y mandato
+- Stipulatio, contratos verbales y literales, innominados y pactos
+- Delitos privados, cuasidelitos, cuasicontratos y responsabilidad patrimonial
+- Sucesión intestada y orden sucesorio romano
+- Sucesión testamentaria: capacidad y formalidades
+- Herencia, adquisición, legados y fideicomisos
+- Protección de los herederos, desheredación y controversias sucesorias
+- Las legis actiones y el procedimiento arcaico
+- El procedimiento formulario: estructura, participantes y funciones
+- La cognitio extra ordinem y la transformación del proceso romano
+- Acciones, excepciones y defensas: resolución integral de una controversia
+
+## 04 · Filosofía y teoría del Derecho
 Objetivo: examinar las principales concepciones sobre la naturaleza, validez y justicia del Derecho.
 Prerrequisitos: 01, 02
 - Iusnaturalismo clásico y moderno
@@ -70,7 +104,7 @@ Prerrequisitos: 01, 02
 - Derecho y sociedad: enfoque sociológico del Derecho
 - Eficacia, obediencia al Derecho y objeción de conciencia
 
-## 04 · Lógica, argumentación y falacias
+## 05 · Lógica, argumentación y falacias
 Objetivo: construir y evaluar razonamientos jurídicos con rigor lógico y argumentativo.
 Prerrequisitos: 01
 - Proposiciones, términos y enunciados normativos
@@ -87,7 +121,7 @@ Prerrequisitos: 01
 - Contraargumentación y refutación en el debate jurídico
 - Argumentar ante una laguna: construir la regla aplicable y justificarla
 
-## 05 · Lenguaje jurídico, semántica y latín
+## 06 · Lenguaje jurídico, semántica y latín
 Objetivo: leer y redactar con precisión el lenguaje técnico del Derecho.
 Prerrequisitos: 01
 - Características del lenguaje jurídico
@@ -100,7 +134,7 @@ Prerrequisitos: 01
 - Lenguaje claro y su aplicación a documentos jurídicos
 - Inglés jurídico: lectura de textos, términos clave y falsos amigos frente al español jurídico
 
-## 06 · Lectura jurídica, memoria y estudio
+## 07 · Lectura jurídica, memoria y estudio
 Objetivo: desarrollar técnicas eficaces de lectura, retención y estudio del material jurídico.
 Prerrequisitos: 01
 - Cómo se estructura un texto jurídico: ley, sentencia y manual
@@ -115,9 +149,9 @@ Prerrequisitos: 01
 - Planificación del estudio y preparación de evaluaciones
 - Preparación del examen de grado, la memoria y los concursos de ingreso
 
-## 07 · Investigación jurídica, doctrina y citación
+## 08 · Investigación jurídica, doctrina y citación
 Objetivo: investigar, contrastar y citar fuentes jurídicas con método y honestidad intelectual.
-Prerrequisitos: 01, 05, 06
+Prerrequisitos: 01, 06, 07
 - Qué es la investigación jurídica y sus tipos
 - Formulación del problema y de la pregunta de investigación
 - Búsqueda de doctrina: libros, revistas y tesis
@@ -131,9 +165,9 @@ Prerrequisitos: 01, 05, 06
 - Plagio, atribución y ética de la investigación
 - Uso responsable de la inteligencia artificial en la investigación
 
-## 08 · Fuentes chilenas, vigencia e historia de la ley
+## 09 · Fuentes chilenas, vigencia e historia de la ley
 Objetivo: localizar y verificar normas, su vigencia y su historia en fuentes oficiales chilenas.
-Prerrequisitos: 01, 07
+Prerrequisitos: 01, 08
 - La Biblioteca del Congreso Nacional y la Ley Chile
 - El Diario Oficial como medio de publicación
 - Texto actualizado, versiones y fecha de consulta

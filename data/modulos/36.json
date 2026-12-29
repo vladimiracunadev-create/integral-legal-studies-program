@@ -1,90 +1,90 @@
 {
- "de_que_trata": "Antes de llegar a un tribunal, casi toda causa penal pasa por manos de la policía. Este módulo estudia a Carabineros y a la Policía de Investigaciones: cómo se organizan, qué pueden hacer por su cuenta y qué solo pueden hacer con instrucciones de la fiscalía o con autorización de un juez. El hilo conductor es simple: cada diligencia tiene un límite, y ese límite protege derechos.\n\nLa primera parte recorre las diligencias que se ven en la calle y en los domicilios: control de identidad, registro, incautación, entrada y registro en lugares cerrados. Luego pasa a técnicas más intrusivas, como la interceptación de comunicaciones, el agente encubierto, la entrega vigilada y el uso de informantes, donde la autorización judicial y el control posterior son esenciales.\n\nLa segunda parte baja a la metodología de investigación: entrevista e interrogatorio, análisis criminal, hipótesis, planificación y coordinación con el fiscal. Se explica cómo se conduce una investigación sin caer en sesgos de confirmación y cómo se registra lo hecho.\n\nLa tercera parte trata de responsabilidad: control de legalidad, uso de la fuerza, control interno y externo, violaciones de derechos humanos, tortura y apremios ilegítimos, y condiciones de la sala de entrevista. Todo con ejemplos FICTICIOS.",
- "por_que_aqui": "El módulo se ubica después de Proceso penal: etapas y garantías porque presupone el mapa del procedimiento: sin saber qué es el control de detención o la audiencia de exclusión de prueba, no se entiende por qué un registro mal hecho puede costar una causa. Es el primero del bloque dedicado a la investigación.\n\nHabilita a Criminalística y cadena de custodia, que se ocupa de la evidencia que las policías encuentran en el sitio del suceso; a Medicina legal y ciencias forenses; y a Crimen organizado y delitos complejos, donde las técnicas especiales son protagonistas. Se prolonga en Ciberdelitos, OSINT y forensia digital, que traslada estas ideas al mundo digital, y se vincula con Derecho penal especial porque la investigación se orienta por el tipo penal que se persigue.\n\nSu lugar propio es de bisagra entre las garantías y el uso de la fuerza: es donde el estudio de los derechos del detenido se encuentra con el control del poder de las policías, y por eso mira también los módulos de derechos humanos del Bloque G.",
- "antes_de_empezar": "Conviene conocer el esquema del proceso penal y tener una idea de la diferencia entre actuaciones autónomas de la policía y actuaciones bajo instrucción. No se requiere formación policial ni conocimientos técnicos de criminalística.\n\nPara estudiar cada diligencia, formula tres preguntas: quién la ordena, qué derecho afecta y cómo se controla después. Si alguna queda sin respuesta, esa clase todavía no está comprendida. Cuando una clase mencione un requisito específico, como el contenido de una autorización, anótalo como pendiente de verificación en la fuente oficial. No se necesitan datos personales de nadie: los casos son FICTICIOS.",
+ "de_que_trata": "Un proceso penal funciona porque varias personas e instituciones hacen su parte. Este módulo las estudia una por una. Comienza con el Ministerio Público: cómo está organizado, qué significa su autonomía, qué es el principio de objetividad y por qué la fiscalía debe investigar también lo que favorece a la persona imputada. Sigue con la política de persecución penal, que explica cómo se priorizan casos cuando los recursos son limitados.\n\nLuego pasa a la defensa. Explica la Defensoría Penal Pública, la defensa técnica, el derecho a ser asistido por un abogado desde el primer momento y los deberes de quien defiende en forma privada, entre ellos la lealtad con su cliente y la honestidad con el tribunal.\n\nLa tercera parte se dedica a la víctima y al querellante: sus derechos, las unidades que las atienden, las medidas de protección para víctimas y testigos y la reparación, incluida la acción civil. Se incluye la entrevista investigativa videograbada y la declaración de niños, niñas y adolescentes, que exige cuidados particulares.\n\nEl módulo termina con responsabilidad: control disciplinario, filtraciones, trato con la prensa y obligación de denunciar de los funcionarios públicos. Todo se explica con casos FICTICIOS, para que cada rol se entienda desde sus deberes y no solo desde sus poderes.",
+ "por_que_aqui": "Este módulo viene después de Proceso penal: etapas y garantías porque aquel presenta a los sujetos de forma breve y este los desarrolla. Si no se conocen las etapas, los roles parecen una lista de cargos; con las etapas claras, se ve que cada interviniente actúa en momentos precisos.\n\nSe complementa con Litigación penal y juicio oral: allí se aprende a intervenir en audiencias y aquí a entender desde qué función se interviene y con qué límites. Se vincula con Policías e investigación criminal, donde se analiza la relación entre fiscal y policía, y con Psicología jurídica, victimología y criminología, que ofrece otra mirada sobre la experiencia de la víctima.\n\nSu aporte propio es la ética de cada rol: quien termina el módulo sabe qué le está prohibido a un fiscal, a un defensor y a un querellante aunque la estrategia lo tiente, y qué deberes de reserva y de denuncia pesan sobre ellos.",
+ "antes_de_empezar": "Se recomienda tener clara la estructura del proceso penal y la diferencia entre investigación, etapa intermedia y juicio. No se necesitan conocimientos de psicología para las clases sobre niños, niñas y adolescentes: se enseña el marco jurídico y los cuidados, no técnicas clínicas.\n\nUn buen hábito es estudiar cada rol con tres preguntas: qué puede hacer, qué debe hacer y qué no puede hacer. Anótalas para cada interviniente en un cuadro. Y al leer sobre prensa y filtraciones, recuerda que los límites éticos se verifican en las normas y códigos vigentes de cada institución.",
  "conceptos_clave": [
   {
-   "titulo": "Autónomo, bajo instrucción o con autorización judicial",
-   "texto": "Las diligencias se ordenan en tres niveles. Algunas la policía puede hacerlas por sí misma, otras requieren instrucción del fiscal y otras exigen la autorización de un juez de garantía. Es como una puerta con tres cerraduras: cuanto más intrusiva la medida, más llaves hacen falta."
+   "titulo": "Autonomía y objetividad del fiscal",
+   "texto": "La fiscalía no es una parte que solo busca condenar. Es una institución autónoma que dirige la investigación y debe considerar también las circunstancias que favorecen al imputado. Piensa en una fiscal FICTICIA que encuentra una grabación que apoya la coartada del imputado: su deber es incorporarla, no esconderla."
   },
   {
-   "titulo": "Control de identidad y sus límites",
-   "texto": "Pedir a una persona que se identifique afecta su libertad personal. Por eso el módulo explica cuándo procede y cuáles son los límites. En un caso FICTICIO, una patrulla que detiene a alguien solo por su aspecto choca con las garantías."
+   "titulo": "Defensa técnica",
+   "texto": "Toda persona imputada tiene derecho a un abogado desde el inicio del procedimiento. No es una formalidad: sin defensor, una declaración o una diligencia puede perder valor. La defensa pública y la privada comparten los mismos deberes de diligencia y lealtad."
   },
   {
-   "titulo": "Técnicas especiales de investigación",
-   "texto": "Agente encubierto, entrega vigilada, interceptación y uso de informantes sirven para casos graves, pero invaden la intimidad y por eso se someten a control judicial y a reglas estrictas. La regla es excepcionalidad, proporcionalidad y registro."
+   "titulo": "Víctima y querellante",
+   "texto": "La víctima tiene derechos aunque no se querelle: ser informada, ser protegida y ser oída en ciertas decisiones. El querellante, además, es parte del proceso y puede aportar prueba. Son figuras distintas: una persona puede ser víctima sin ser querellante."
   },
   {
-   "titulo": "Hipótesis y sesgo de confirmación",
-   "texto": "Una buena investigación formula hipótesis alternativas y busca refutarlas. El sesgo de confirmación ocurre cuando solo se buscan datos que apoyan la primera idea. Analizar un caso FICTICIO con varias hipótesis ayuda a evitarlo."
+   "titulo": "Protección de víctimas y testigos",
+   "texto": "Existen medidas para evitar represalias y reducir el daño del proceso. Un testigo FICTICIO que teme a la persona imputada puede pedir resguardo; la medida concreta se verifica en la norma vigente y la decide la autoridad competente."
   },
   {
-   "titulo": "Control de legalidad y responsabilidad",
-   "texto": "Si una diligencia vulnera derechos, el proceso puede excluir la prueba obtenida y el funcionario puede enfrentar responsabilidad administrativa o penal. Entre los casos más graves están la tortura y los apremios ilegítimos, que tienen un tratamiento específico."
+   "titulo": "Deberes éticos frente a la prensa",
+   "texto": "Fiscales y defensores no deben filtrar antecedentes de la investigación ni usar los medios para presionar. La presunción de inocencia y la protección de víctimas sirven de freno. Se trata de equilibrio entre información pública y reserva de la investigación."
   }
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que la policía puede registrar cualquier lugar si sospecha de un delito.",
-   "correccion": "Los registros en lugares cerrados exigen reglas específicas y, según el caso, autorización judicial."
+   "error": "Pensar que el fiscal solo representa a la víctima.",
+   "correccion": "El fiscal actúa en nombre del interés público y de la persecución penal, con deber de objetividad; la víctima tiene sus propios derechos."
   },
   {
-   "error": "Pensar que una confesión obtenida en una sala de interrogatorio siempre vale.",
-   "correccion": "Su valor depende de que se hayan respetado el derecho a defensa, el silencio y las condiciones de la sala."
+   "error": "Creer que la defensa pública es de menor calidad que la privada por definición.",
+   "correccion": "Ambas tienen los mismos deberes técnicos y éticos; la diferencia está en quién la presta, no en su exigencia."
   },
   {
-   "error": "Confundir informante con agente encubierto.",
-   "correccion": "Son figuras distintas, con regímenes y controles diferentes."
+   "error": "Confundir víctima con querellante.",
+   "correccion": "La víctima tiene derechos por serlo; el querellante es quien decidió ejercer la acción como parte."
   },
   {
-   "error": "Suponer que la fiscalía no dirige la investigación policial.",
-   "correccion": "La policía actúa bajo la dirección del Ministerio Público, salvo actuaciones autónomas legalmente previstas."
+   "error": "Suponer que toda declaración de un niño, niña o adolescente se toma como la de un adulto.",
+   "correccion": "Se aplican reglas especiales para evitar la victimización secundaria; se estudian en la clase correspondiente."
   },
   {
-   "error": "Tratar un protocolo o una instrucción interna de una policía como si fuera una ley",
-   "correccion": "Un protocolo orienta la actuación, pero su valor y su jerarquía se verifican en la fuente oficial de la institución, con fecha y vigencia."
+   "error": "Citar un deber ético de fiscales o defensores como si fuera el mismo para todos los roles",
+   "correccion": "Cada interviniente tiene deberes distintos (objetividad, lealtad, reserva); se ubican en las normas y códigos vigentes de cada institución al desarrollar la clase."
   },
   {
-   "error": "Considerar el uso de la fuerza como un tema solo operativo.",
-   "correccion": "Es un tema jurídico y de derechos humanos, con control interno y externo."
+   "error": "Olvidar que los funcionarios públicos pueden tener obligación de denunciar.",
+   "correccion": "Existen deberes de denuncia con alcance y excepciones; se verifican en la norma vigente al desarrollar la clase."
   }
  ],
  "al_terminar": [
-  "Podrás distinguir las actuaciones policiales autónomas, bajo instrucción y con autorización judicial.",
-  "Podrás explicar los límites del control de identidad y del registro de lugares cerrados en un caso FICTICIO.",
-  "Podrás describir las técnicas especiales de investigación y sus controles.",
-  "Podrás plantear hipótesis alternativas y reconocer el sesgo de confirmación en una investigación.",
-  "Podrás evaluar si una diligencia policial cumple con el control de legalidad.",
-  "Podrás identificar los mecanismos de responsabilidad por uso de la fuerza, tortura y apremios ilegítimos.",
-  "Podrás describir las condiciones adecuadas de una sala de entrevista y el registro de la declaración."
+  "Podrás explicar cómo se organiza el Ministerio Público y qué implica su autonomía y su deber de objetividad.",
+  "Podrás distinguir la defensa pública de la privada y enumerar los deberes del abogado defensor.",
+  "Podrás describir los derechos de la víctima y las diferencias con el querellante.",
+  "Podrás identificar medidas de protección y de reparación disponibles en un caso FICTICIO.",
+  "Podrás explicar por qué la entrevista a niños, niñas y adolescentes exige un procedimiento especial.",
+  "Podrás reconocer los límites éticos al hablar con la prensa y los mecanismos de control disciplinario.",
+  "Podrás ubicar el deber de denuncia de funcionarios públicos y sus excepciones."
  ],
- "como_estudiar": "Ordena el estudio así: primero las instituciones, luego las diligencias en la calle y en lugares cerrados, después las técnicas especiales, a continuación la metodología de la investigación y, por último, la responsabilidad. Para cada diligencia, completa una ficha con quién ordena, qué derecho afecta, qué control existe y qué pasa si se hace mal.\n\nEn el laboratorio adversarial analiza casos FICTICIOS con diligencias dudosas: un control de identidad sin motivo, un registro sin autorización, una declaración tomada sin defensor. Para cada uno, decide qué prueba podría quedar excluida. Si una IA resume una técnica especial, verifica que no omita la autorización judicial. Luego resuelve la evaluación aplicada y la integración, y comprueba en la fuente oficial las reglas concretas que anotaste como pendientes.",
+ "como_estudiar": "Sigue el orden: fiscalía, defensa, víctima y querellante, y por último responsabilidad. Para cada rol arma una ficha con tres columnas: facultades, deberes y límites. Contrasta las fichas al terminar el módulo para ver dónde se cruzan los roles, por ejemplo entre fiscal y víctima, o entre defensor y cliente.\n\nEn el laboratorio adversarial revisa un caso FICTICIO donde varios intervinientes actúan a la vez y detecta quién se excede de su rol: un fiscal que filtra a la prensa, un defensor que oculta una prueba falsa, una víctima que cree que debe querellarse para ser protegida. Si una IA te resume derechos de la víctima, comprueba que no omita la diferencia con el querellante. Cierra con la evaluación aplicada y la integración, y marca como pendiente toda regla que debas verificar en la fuente oficial.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Código Procesal Penal y normas orgánicas de las policías, con texto vigente y fecha de consulta.",
+   "descripcion": "Código Procesal Penal y normas orgánicas del Ministerio Público y la Defensoría, con texto vigente y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
    "nombre": "Ministerio Público: Fiscalía de Chile",
-   "descripcion": "Instrucciones y criterios de la fiscalía sobre investigación y coordinación con policías.",
+   "descripcion": "Organización, política de persecución y unidades de atención a víctimas y testigos.",
    "url": "https://www.fiscaliadechile.cl"
   },
   {
+   "nombre": "Defensoría Penal Pública",
+   "descripcion": "Defensa pública, estándares de actuación y derechos de las personas imputadas.",
+   "url": "https://www.dpp.cl"
+  },
+  {
+   "nombre": "Defensoría de la Niñez",
+   "descripcion": "Derechos de niños, niñas y adolescentes en procesos judiciales.",
+   "url": "https://www.defensorianinez.cl"
+  },
+  {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Resoluciones sobre control de detención, exclusión de prueba y legalidad de diligencias, con tribunal, rol y fecha.",
+   "descripcion": "Resoluciones que muestran cómo los tribunales resuelven querellas, protección de víctimas y deberes de los intervinientes.",
    "url": "https://www.pjud.cl"
-  },
-  {
-   "nombre": "Instituto Nacional de Derechos Humanos",
-   "descripcion": "Informes y estándares sobre uso de la fuerza, tortura y derechos de las personas detenidas.",
-   "url": "https://www.indh.cl"
-  },
-  {
-   "nombre": "Oficina del Alto Comisionado de la ONU para los Derechos Humanos",
-   "descripcion": "Estándares internacionales sobre tortura y uso de la fuerza.",
-   "url": "https://www.ohchr.org"
   }
  ]
 }

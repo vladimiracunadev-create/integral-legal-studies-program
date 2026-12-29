@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 59 · Urbanismo, construcción e inmobiliario
+# Módulo 59 · Aguas, minería y energía
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,146 +16,155 @@
 
 ![Módulo 59](../../assets/modulos/modulo-59.svg)
 
-**Bloque F · Sectores regulados y especiales** · 17 clases (14 de contenido y 3 de cierre) · Clases 59-01–59-17 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 20 clases (17 de contenido y 3 de cierre) · Clases 59-01–59-20 · Jurisdicción principal: Chile
 
 [← Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 60 →](modulo-60.md)
 
 ## 🎯 Objetivo
 
-manejar el marco normativo de uso del suelo, edificación y negocios inmobiliarios, incluyendo la protección de compradores.
+dominar el régimen de los recursos naturales de uso económico y su relación con propiedad, concesiones y regulación sectorial.
 
 ## 📖 De qué trata
 
-Cubre urbanismo, construcción e inmobiliario: planificación del territorio, permisos, contratos de construcción, compraventa, condominios, arriendo, expropiación, vivienda social y patrimonio. Sirve para comprender las reglas que afectan a quien construye, compra, arrienda o administra un inmueble.
+Estudia los recursos naturales y su explotación: aguas, minería y energía. Explica quién es dueño de qué, cómo se otorgan derechos, qué organismos regulan y cómo se resuelven conflictos. Sirve para analizar proyectos de infraestructura, minería y energía con una mirada jurídica completa.
 
-El módulo trata de los lugares donde vivimos y de cómo se construyen, se compran, se administran y se arriendan. Parte por la ley general de urbanismo y construcciones y su ordenanza, y por los instrumentos de planificación territorial: regional, intercomunal y comunal. Sigue con los permisos de edificación, la recepción final y la responsabilidad de la Dirección de Obras Municipales y de los distintos profesionales.
+El módulo estudia recursos naturales que tienen valor económico y que el Estado regula con cuidado: el agua, los minerales y la energía. Comienza con la idea de bienes nacionales de uso público y el dominio del Estado sobre los recursos. Luego estudia el agua: dominio público, derechos de aprovechamiento, su constitución, tramitación y regularización, las organizaciones de usuarios, la Dirección General de Aguas, los conflictos por extracción y caudales ecológicos, y los servicios sanitarios.
 
-La segunda parte estudia el contrato de construcción, a suma alzada y a precios unitarios, y las garantías y responsabilidades por vicios. Luego pasa a los negocios inmobiliarios: promesa de compraventa, compraventa de inmuebles nuevos, loteo, subdivisión y urbanización.
+La segunda parte aborda la minería: concesión minera, pertenencia, amparo, dominio minero, exploración y explotación, contratos mineros, pequeña minería y seguridad, cierre de faenas y pasivos ambientales, y el debate regulatorio sobre litio y minerales estratégicos.
 
-La tercera parte se ocupa de vivir en comunidad y de los derechos sobre el espacio: la copropiedad inmobiliaria, con su régimen de condominios y su administración, y por separado la propiedad horizontal, donde se estudian la asamblea, los gastos comunes y los litigios entre copropietarios; arrendamiento de inmuebles urbanos; expropiación y servidumbres de utilidad pública; vivienda social y subsidios; y patrimonio cultural, con la protección de Monumentos Nacionales.
+La tercera parte trata de energía: régimen eléctrico con generación, transmisión y distribución; hidrocarburos; el Coordinador Eléctrico Nacional y la Comisión Nacional de Energía; energías renovables, servidumbres y contratos de suministro; y energía nuclear con su régimen de seguridad radiológica.
 
-Se trabaja con casos FICTICIOS, como un edificio con una falla, un loteo sin urbanizar o un conflicto en una asamblea, para que cada regla tenga una cara concreta.
+En todos los casos hay una pregunta común: quién es dueño, quién puede usar y bajo qué condiciones. Se responde con ejemplos FICTICIOS de un proyecto agrícola, minero o solar.
 
 ![Recorrido de las clases del módulo 59](../../assets/modulos/modulo-59-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Contratos civiles. Los permisos municipales y la planificación son derecho administrativo, y la compraventa, el arriendo y la construcción son contratos con reglas propias. Por eso viene después de ambos.
+Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Derecho ambiental. Se ubica después del marco ambiental porque cada actividad que aquí se estudia, como explotar una mina o instalar una central, debe pasar por los controles ambientales. Las concesiones y permisos son actos administrativos, por eso se parte desde la base administrativa.
 
-Se conecta con Derecho ambiental, porque los grandes proyectos urbanos pueden requerir evaluación; con Derechos reales, posesión y propiedad, por la copropiedad y el dominio; con Responsabilidad civil contractual y extracontractual, por los vicios de construcción; con Derecho tributario, por contribuciones; y con Seguros, por las garantías de obra. También dialoga con Derecho de familia y Sucesiones, ya que la vivienda es un patrimonio familiar clave.
+Es complemento de Urbanismo, construcción e inmobiliario, que regula el territorio; de Pesca, acuicultura, recursos forestales y del mar, que trata otros recursos; y de Pueblos indígenas y derecho, porque muchos proyectos afectan tierras y aguas indígenas. También se conecta con Derecho tributario por regalías y patentes, y con Libre competencia por el mercado eléctrico.
 
-Al cerrar el módulo, quien estudia puede ubicar cualquier conflicto sobre una casa, un edificio o un terreno FICTICIO en su etapa (planificación, permiso, obra, venta, vida en comunidad) y reconocer qué organismo y qué contrato intervienen en ella.
+Su aporte propio es una pregunta que se repite en cada recurso: quién es dueño, quién otorga el derecho y bajo qué condiciones se pierde.
 
 ## 🧰 Antes de empezar
 
-Es útil recordar qué es un contrato de compraventa y qué es una responsabilidad por daños. No hace falta saber de arquitectura. Conviene hacer un croquis simple de un terreno FICTICIO con un edificio para visualizar la relación entre planificación, permiso y recepción.
+Hay que tener claro qué es un bien de dominio público y qué es una concesión. No se necesitan conocimientos de hidrología, geología ni ingeniería eléctrica. Los términos se explican con ejemplos FICTICIOS, como un vecino que tiene derecho a sacar una cantidad de agua de un canal compartido.
 
-Una costumbre que ayuda: pon fecha a cada papel del edificio FICTICIO (permiso, recepción, entrega, garantía) y ordénalos en una línea de tiempo, anotando quién lo emite y quién responde. Los plazos de garantía y los requisitos de permisos no se memorizan: se verifican en la norma vigente y en el sitio de la municipalidad o del ministerio correspondiente.
+Un hábito que rinde: ante cada recurso, responde quién es el dueño, quién otorga derechos, cómo se pierden y quién fiscaliza. El régimen de aguas y de minería ha tenido reformas, por lo que cada regla concreta se verifica en la norma vigente. Los casos son FICTICIOS.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-59-01"></a>
-- **59-01 · Ley General de Urbanismo y Construcciones y su ordenanza** — Explica la ley que ordena lo que se puede construir y la ordenanza que la detalla. Sirve para saber en qué texto buscar las normas sobre seguridad, altura o uso antes de tramitar una obra.  
-  <sub>[← 58-20](modulo-58.md#clase-58-20) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-02 →](#clase-59-02)</sub>
+- **59-01 · Bienes nacionales de uso público y dominio del Estado sobre recursos naturales** — Enseña qué son los bienes nacionales de uso público y qué significa que el Estado tenga dominio sobre ciertos recursos, como el agua o los minerales. Es la base para entender por qué los particulares reciben derechos de uso o de explotación y no la propiedad del recurso.  
+  <sub>[← 58-21](modulo-58.md#clase-58-21) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-02 →](#clase-59-02)</sub>
 <a id="clase-59-02"></a>
-- **59-02 · Instrumentos de planificación territorial: regional, intercomunal y comunal** — Compara los planes regional, intercomunal y comunal y cómo encajan, de lo general a lo local. Sirve para saber qué plan decide si un terreno admite una vivienda, un comercio o una industria.  
+- **59-02 · Código de Aguas: dominio público y derechos de aprovechamiento** — Explica que el agua es un bien nacional de uso público y qué es el derecho de aprovechamiento: un derecho para usarla, que se estudia como derecho real. Su alcance, su duración y su término se verifican en el Código vigente.  
   <sub>[← 59-01](#clase-59-01) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-03 →](#clase-59-03)</sub>
 <a id="clase-59-03"></a>
-- **59-03 · Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales** — Sigue el trámite de un edificio desde el permiso hasta la recepción final que permite habitarlo, y explica qué revisa la Dirección de Obras Municipales y cuándo responde.  
+- **59-03 · Constitución, tramitación y regularización de derechos de aguas** — Sigue el camino de un derecho de aguas, desde su solicitud hasta su registro, y cómo se regulariza un uso antiguo que no tiene título. Enseña a revisar un título y a detectar sus fallas más comunes.  
   <sub>[← 59-02](#clase-59-02) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-04 →](#clase-59-04)</sub>
 <a id="clase-59-04"></a>
-- **59-04 · Responsabilidad de propietario, constructor, arquitecto y revisor** — Distingue quién responde si una obra falla: el dueño del proyecto, la constructora, el arquitecto o el revisor independiente. Sirve para ubicar al responsable en un caso FICTICIO de grietas en un edificio.  
+- **59-04 · Organizaciones de usuarios y Dirección General de Aguas** — Presenta las comunidades y juntas de usuarios que reparten el agua y el organismo estatal que administra el recurso y lleva su información. Sirve para saber ante quién se pide un derecho y ante quién se reclama un reparto.  
   <sub>[← 59-03](#clase-59-03) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-05 →](#clase-59-05)</sub>
 <a id="clase-59-05"></a>
-- **59-05 · Contrato de construcción: suma alzada y precios unitarios** — Compara el contrato a suma alzada, con un precio total fijo, y el de precios unitarios, que se paga por cantidades ejecutadas. Enseña cómo cambia el riesgo de cada parte y qué cláusulas conviene mirar.  
+- **59-05 · Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso** — Analiza conflictos entre quien extrae agua, quien necesita que el río conserve un caudal mínimo y quien tiene un uso prioritario, como el consumo humano. Se trabaja con un caso FICTICIO de un valle con poca agua.  
   <sub>[← 59-04](#clase-59-04) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-06 →](#clase-59-06)</sub>
 <a id="clase-59-06"></a>
-- **59-06 · Garantías y responsabilidad por vicios de construcción** — Estudia la garantía que debe dar quien construye después de entregar la obra y la responsabilidad por defectos que aparecen más tarde. Los plazos exactos se verifican en la fuente oficial.  
+- **59-06 · Servicios sanitarios: agua potable y alcantarillado regulados** — Explica cómo se regulan el agua potable y el alcantarillado como servicios públicos: quién los presta, qué derechos tiene la persona usuaria y ante quién reclama. Se distingue de los derechos de aprovechamiento del agua.  
   <sub>[← 59-05](#clase-59-05) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-07 →](#clase-59-07)</sub>
 <a id="clase-59-07"></a>
-- **59-07 · Promesa de compraventa y compraventa de inmuebles nuevos** — Distingue la promesa, que obliga a firmar el contrato más adelante, de la compraventa ya celebrada de una vivienda nueva, y explica los derechos del comprador frente a la inmobiliaria.  
+- **59-07 · Concesión minera: constitución de la pertenencia y amparo** — Enseña cómo se obtiene una concesión minera, qué significa que la pertenencia quede constituida y qué debe hacer su titular para mantenerla amparada. Sirve para entender por qué una concesión se puede perder.  
   <sub>[← 59-06](#clase-59-06) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-08 →](#clase-59-08)</sub>
 <a id="clase-59-08"></a>
-- **59-08 · Loteo, subdivisión y urbanización** — Explica la diferencia entre dividir un terreno en lotes, subdividirlo y urbanizarlo con calles y servicios, y qué permiso exige cada operación.  
+- **59-08 · Código de Minería y dominio minero** — Presenta el código del sector y la idea de dominio minero: el Estado conserva el dominio de los minerales y el particular obtiene el derecho a explorarlos y explotarlos. Aclara la diferencia entre ser dueño del suelo y tener una concesión.  
   <sub>[← 59-07](#clase-59-07) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-09 →](#clase-59-09)</sub>
 <a id="clase-59-09"></a>
-- **59-09 · Copropiedad inmobiliaria: régimen de condominios y administración** — Presenta el régimen de condominios: qué es propio, qué es común y cómo se administra con un comité y un administrador. Sirve para ubicar el marco general antes de estudiar sus conflictos.  
+- **59-09 · Exploración y explotación minera y contratos mineros** — Recorre las etapas de una operación minera, de la búsqueda de yacimientos a la extracción, y los contratos habituales entre quien tiene la concesión y quien la trabaja. Enseña qué suelen pactar las partes en cada etapa.  
   <sub>[← 59-08](#clase-59-08) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-10 →](#clase-59-10)</sub>
 <a id="clase-59-10"></a>
-- **59-10 · Propiedad horizontal: asamblea, gastos comunes y litigios** — Se centra en la vida diaria del edificio: cómo funciona la asamblea de copropietarios, cómo se fijan y se cobran los gastos comunes y cómo se resuelven los litigios entre vecinos. Complementa la clase anterior, que trata el régimen general.  
+- **59-10 · Pequeña minería y seguridad minera** — Explica qué distingue a la pequeña minería de la grande y qué reglas de seguridad protegen a quienes trabajan en faenas, con la autoridad que las fiscaliza. Sirve para ver cómo cambia la carga regulatoria según el tamaño.  
   <sub>[← 59-09](#clase-59-09) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-11 →](#clase-59-11)</sub>
 <a id="clase-59-11"></a>
-- **59-11 · Arrendamiento de inmuebles urbanos** — Estudia el contrato de arriendo de viviendas y locales: qué debe pagar y cuidar cada parte, cuándo termina y cómo se reclama ante un incumplimiento.  
+- **59-11 · Cierre de faenas mineras y pasivos ambientales** — Enseña qué debe hacer una empresa al terminar una faena, cómo se asegura que el cierre se cumpla y quién responde por el daño que queda. Las reglas vigentes se verifican en la fuente oficial.  
   <sub>[← 59-10](#clase-59-10) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-12 →](#clase-59-12)</sub>
 <a id="clase-59-12"></a>
-- **59-12 · Expropiación y servidumbres de utilidad pública** — Explica cómo el Estado puede quitar una propiedad por utilidad pública pagando una indemnización, y las servidumbres que limitan un predio sin quitarlo. Sirve para ver las garantías de la persona afectada.  
+- **59-12 · Litio y minerales estratégicos en la discusión regulatoria** — Presenta, sin tomar partido, las distintas posiciones sobre quién debe explotar el litio y los minerales considerados estratégicos. Enseña a separar lo que está vigente de lo que es solo propuesta política.  
   <sub>[← 59-11](#clase-59-11) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-13 →](#clase-59-13)</sub>
 <a id="clase-59-13"></a>
-- **59-13 · Vivienda social, subsidios y políticas habitacionales** — Presenta qué es la vivienda social, cómo funcionan los subsidios habitacionales y qué políticas orientan el acceso. Los requisitos concretos se verifican en la fuente oficial.  
+- **59-13 · Régimen eléctrico: generación, transmisión y distribución** — Describe las tres etapas del sistema eléctrico: producir la energía, transportarla por líneas de alta tensión y llevarla a hogares y empresas. Sirve para saber qué reglas y qué actores corresponden a cada etapa.  
   <sub>[← 59-12](#clase-59-12) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-14 →](#clase-59-14)</sub>
 <a id="clase-59-14"></a>
-- **59-14 · Patrimonio cultural y Monumentos Nacionales: protección, declaración y fiscalización** — Explica cómo se declara un bien como monumento o patrimonio, qué protección recibe y quién fiscaliza que no se dañe. Sirve para saber qué autorización exige intervenir un edificio histórico.  
+- **59-14 · Hidrocarburos: exploración, combustibles y distribución** — Explica cómo se busca y se produce petróleo y gas, y cómo se regula la distribución de combustibles hasta el consumidor. Enseña qué autoridades intervienen en cada tramo.  
   <sub>[← 59-13](#clase-59-13) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-15 →](#clase-59-15)</sub>
 <a id="clase-59-15"></a>
-- **59-15 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **59-15 · Coordinador Eléctrico Nacional y Comisión Nacional de Energía** — Distingue el organismo que coordina la operación del sistema eléctrico día a día de aquel que define normas y precios del sector. Sirve para saber a quién acudir según el problema.  
   <sub>[← 59-14](#clase-59-14) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-16 →](#clase-59-16)</sub>
 <a id="clase-59-16"></a>
-- **59-16 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **59-16 · Energías renovables, servidumbres eléctricas y contratos de suministro** — Estudia cómo se desarrollan proyectos de energía solar, eólica y otras renovables, qué servidumbres necesitan para pasar líneas por terrenos ajenos y cómo se pactan los contratos de suministro.  
   <sub>[← 59-15](#clase-59-15) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-17 →](#clase-59-17)</sub>
 <a id="clase-59-17"></a>
-- **59-17 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 59-16](#clase-59-16) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [60-01 →](modulo-60.md#clase-60-01)</sub>
+- **59-17 · Energía nuclear: régimen jurídico, seguridad radiológica y autoridades competentes** — Explica quién autoriza y vigila las instalaciones y los materiales nucleares y radiactivos y qué reglas de seguridad radiológica se aplican. Cada dato se verifica en la fuente oficial.  
+  <sub>[← 59-16](#clase-59-16) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-18 →](#clase-59-18)</sub>
+<a id="clase-59-18"></a>
+- **59-18 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 59-17](#clase-59-17) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-19 →](#clase-59-19)</sub>
+<a id="clase-59-19"></a>
+- **59-19 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 59-18](#clase-59-18) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-20 →](#clase-59-20)</sub>
+<a id="clase-59-20"></a>
+- **59-20 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 59-19](#clase-59-19) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [60-01 →](modulo-60.md#clase-60-01)</sub>
 
 ## 💡 Conceptos clave
 
-### Planificación territorial
+### Dominio público y derecho de aprovechamiento
 
-Es el mapa de reglas que dice qué se puede construir y dónde. Se parece a un plano de ciudad con colores: cada zona admite ciertos usos.
+El agua es un bien nacional de uso público, pero una persona puede tener un derecho de aprovechamiento para usarla. Ese derecho se estudia como derecho real, protegido por el ordenamiento: no se es dueño del río, sino titular de un derecho sobre su uso, cuyo alcance, duración y causales de término se verifican en el Código de Aguas vigente.
 
-### Permiso y recepción
+### Concesión minera
 
-El permiso autoriza construir; la recepción final certifica que lo construido cumple. Habitar o vender sin recepción puede traer problemas.
+El Estado conserva el dominio de los minerales, pero otorga a particulares el derecho exclusivo de explorarlos o explotarlos. Para mantenerlo existen obligaciones, como el pago de patentes.
 
-### Suma alzada y precios unitarios
+### Cierre de faenas y pasivos ambientales
 
-En la suma alzada, el constructor cobra un precio total fijo por la obra; en precios unitarios, se paga por cantidad de trabajo realizado. Cambia quién asume el riesgo de mayores costos.
+Una mina debe prever su cierre. Los pasivos son daños que quedan después de la actividad; planificar su manejo evita que los pague la comunidad.
 
-### Responsabilidad por vicios
+### Sistema eléctrico
 
-Los defectos de construcción pueden dar lugar a reclamos contra distintos profesionales, dentro de plazos que se verifican. La asignación de responsabilidad depende de quién tuvo la función que falló.
+Se divide en generar, transportar y distribuir electricidad, cada etapa con reglas propias. Coordinar el sistema permite que el suministro llegue sin cortes.
 
-### Copropiedad y comunidad
+### Servidumbres
 
-En un condominio, cada persona tiene un espacio propio y comparte espacios comunes. La asamblea decide los asuntos comunes, y los gastos comunes financian su mantención.
+Son derechos para pasar líneas, cañerías o caminos por terrenos ajenos. Permiten que los proyectos se conecten, pero exigen compensación y procedimiento.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que el permiso de edificación basta para vender o habitar. | Se requiere recepción final de las obras. |
-| Confundir promesa de compraventa con compraventa. | La promesa obliga a celebrar el contrato futuro; la compraventa transfiere el derecho. |
-| Pensar que la responsabilidad de todos los profesionales es la misma. | Depende de su rol: propietario, constructor, arquitecto o revisor. |
-| Suponer que la asamblea puede decidir cualquier cosa. | Debe respetar la ley, el reglamento y los quórums. |
-| Creer que la vivienda social queda fuera del Derecho común. | Se rige por reglas especiales además del régimen general. |
-| Ignorar la protección del patrimonio cultural. | Declarar un bien como monumento impone limitaciones y deberes. |
+| Creer que tener un derecho de agua es ser dueño del agua. | Se tiene un derecho de aprovechamiento, de naturaleza real, sobre el uso del agua en las condiciones del título; el agua misma sigue siendo un bien nacional de uso público. |
+| Pensar que una concesión minera es propiedad plena del mineral. | Es un derecho con su régimen propio, y el dominio del Estado persiste. |
+| Suponer que un proyecto energético no pasa por evaluación ambiental. | Puede requerirla según sus características. |
+| Confundir regulación sanitaria con derechos de agua. | Los servicios sanitarios son un servicio público regulado, distinto de los derechos de aprovechamiento de aguas. |
+| Creer que el litio está regulado como cualquier mineral. | Hay un debate regulatorio y regímenes especiales; se verifica en la fuente. |
+| Olvidar los pasivos al cierre. | La responsabilidad no termina con el cese de la actividad. |
 
 ## ✅ Al terminar podrás
 
-- Podrás explicar cómo se relacionan planificación territorial, permiso y recepción de obras.
-- Podrás reconocer la responsabilidad de propietario, constructor, arquitecto y revisor.
-- Podrás comparar contrato a suma alzada y a precios unitarios.
-- Podrás explicar la promesa y la compraventa de inmuebles nuevos.
-- Podrás describir el régimen de condominios y la función de la asamblea.
-- Podrás aplicar las reglas del arrendamiento urbano a un caso FICTICIO.
-- Podrás explicar la expropiación, las servidumbres y la protección del patrimonio.
+- Podrás explicar el dominio del Estado sobre los recursos naturales y la categoría de bienes nacionales de uso público.
+- Podrás describir cómo se constituye y regulariza un derecho de aguas y cómo se organiza su gestión.
+- Podrás analizar un conflicto FICTICIO por extracción y caudal ecológico.
+- Podrás explicar la concesión minera y sus obligaciones.
+- Podrás reconocer las responsabilidades de cierre de faenas.
+- Podrás describir el régimen eléctrico y los roles de sus organismos.
+- Podrás distinguir los regímenes de hidrocarburos, energías renovables y energía nuclear.
 
 ## 📚 Cómo estudiar el módulo
 
-Sigue la vida de un edificio FICTICIO: terreno, planificación, permiso, construcción, recepción, venta, vida en comunidad y mejoras. En cada etapa, anota quién interviene y qué responsabilidades surgen. Haz un cuadro de plazos de garantía marcándolos como pendientes de verificación.
+Estudia por recurso: agua, minería, energía. Para cada uno, completa una ficha con dominio, título, organismo, obligaciones y causas de término. Con un caso FICTICIO de un proyecto minero con uso de agua y energía, une las fichas y detecta conflictos.
 
-En el laboratorio adversarial ponle trampas a tu propia línea de tiempo: vende el departamento FICTICIO antes de la recepción, o culpa al revisor de un defecto que nació en la obra, y explica por qué cada paso está mal. Después resuelve la evaluación aplicada y la integración, y deja anotado, junto a cada plazo de garantía, qué fuente oficial lo fija.
+En el laboratorio adversarial recibirás un caso FICTICIO donde un título de aguas se trata como propiedad del agua y una concesión minera como dueña del mineral: corrige ambas ideas y revisa si alguna reforma cambia el resultado. Luego resuelve la evaluación aplicada y la integración uniendo tus fichas de agua, minería y energía, sin apoyarte en una IA como fuente.
 
 ## 🏛️ Fuentes del módulo
 
@@ -163,12 +172,12 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de la ley de urbanismo y construcciones, su ordenanza y las normas de condominios, arriendo y expropiación. Sirve para citarlas con jurisdicción, número y fecha de consulta. |
-| [Contraloría General de la República](https://www.contraloria.cl) | Dictámenes sobre permisos, planificación y actuación de las municipalidades y de las direcciones de obras. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias sobre vicios de construcción, copropiedad y arriendo, para ubicarlas por tribunal, rol y fecha. |
-| [Servicio de Evaluación Ambiental](https://www.sea.gob.cl) | Proyectos inmobiliarios y urbanos que ingresan a evaluación ambiental. |
-| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Derechos de quienes compran una vivienda nueva o contratan servicios inmobiliarios. |
-| [Ministerio de Vivienda y Urbanismo](https://www.minvu.cl) | Portada del ministerio de vivienda y urbanismo; punto de partida para instrumentos de planificación y construcción. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de los códigos de aguas y de minería y de las normas eléctricas, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta. |
+| [Servicio de Evaluación Ambiental](https://www.sea.gob.cl) | Evaluación de proyectos mineros, energéticos y de uso de agua. |
+| [Superintendencia del Medio Ambiente](https://portal.sma.gob.cl) | Fiscalización ambiental de actividades extractivas. |
+| [Contraloría General de la República](https://www.contraloria.cl) | Control de actos de la autoridad en materia de recursos. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones sobre derechos de agua, concesiones y servidumbres, que se citan con tribunal, rol y fecha. |
+| [Dirección General de Aguas](https://dga.mop.gob.cl) | Organismo que administra la información sobre aguas; para el módulo sirve de punto de partida para derechos de aprovechamiento. |
 
 ## 🔗 Dónde encaja
 
@@ -176,9 +185,9 @@ Este módulo pertenece al [bloque F](../bloques/F/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 13 · Derecho administrativo general](modulo-13.md)
-- [Módulo 14 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-14.md)
-- [Módulo 20 · Contratos civiles](modulo-20.md)
+- [Módulo 14 · Derecho administrativo general](modulo-14.md)
+- [Módulo 15 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-15.md)
+- [Módulo 58 · Derecho ambiental](modulo-58.md)
 
 ## 📚 Clases
 
@@ -186,88 +195,106 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 59-01 | Ley General de Urbanismo y Construcciones y su ordenanza | contenido | planificada |
-| 59-02 | Instrumentos de planificación territorial: regional, intercomunal y comunal | contenido | planificada |
-| 59-03 | Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales | contenido | planificada |
-| 59-04 | Responsabilidad de propietario, constructor, arquitecto y revisor | contenido | planificada |
-| 59-05 | Contrato de construcción: suma alzada y precios unitarios | contenido | planificada |
-| 59-06 | Garantías y responsabilidad por vicios de construcción | contenido | planificada |
-| 59-07 | Promesa de compraventa y compraventa de inmuebles nuevos | contenido | planificada |
-| 59-08 | Loteo, subdivisión y urbanización | contenido | planificada |
-| 59-09 | Copropiedad inmobiliaria: régimen de condominios y administración | contenido | planificada |
-| 59-10 | Propiedad horizontal: asamblea, gastos comunes y litigios | contenido | planificada |
-| 59-11 | Arrendamiento de inmuebles urbanos | contenido | planificada |
-| 59-12 | Expropiación y servidumbres de utilidad pública | contenido | planificada |
-| 59-13 | Vivienda social, subsidios y políticas habitacionales | contenido | planificada |
-| 59-14 | Patrimonio cultural y Monumentos Nacionales: protección, declaración y fiscalización | contenido | planificada |
-| 59-15 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 59-16 | Evaluación aplicada | cierre | planificada |
-| 59-17 | Integración y control de vigencia | cierre | planificada |
+| 59-01 | Bienes nacionales de uso público y dominio del Estado sobre recursos naturales | contenido | planificada |
+| 59-02 | Código de Aguas: dominio público y derechos de aprovechamiento | contenido | planificada |
+| 59-03 | Constitución, tramitación y regularización de derechos de aguas | contenido | planificada |
+| 59-04 | Organizaciones de usuarios y Dirección General de Aguas | contenido | planificada |
+| 59-05 | Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso | contenido | planificada |
+| 59-06 | Servicios sanitarios: agua potable y alcantarillado regulados | contenido | planificada |
+| 59-07 | Concesión minera: constitución de la pertenencia y amparo | contenido | planificada |
+| 59-08 | Código de Minería y dominio minero | contenido | planificada |
+| 59-09 | Exploración y explotación minera y contratos mineros | contenido | planificada |
+| 59-10 | Pequeña minería y seguridad minera | contenido | planificada |
+| 59-11 | Cierre de faenas mineras y pasivos ambientales | contenido | planificada |
+| 59-12 | Litio y minerales estratégicos en la discusión regulatoria | contenido | planificada |
+| 59-13 | Régimen eléctrico: generación, transmisión y distribución | contenido | planificada |
+| 59-14 | Hidrocarburos: exploración, combustibles y distribución | contenido | planificada |
+| 59-15 | Coordinador Eléctrico Nacional y Comisión Nacional de Energía | contenido | planificada |
+| 59-16 | Energías renovables, servidumbres eléctricas y contratos de suministro | contenido | planificada |
+| 59-17 | Energía nuclear: régimen jurídico, seguridad radiológica y autoridades competentes | contenido | planificada |
+| 59-18 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 59-19 | Evaluación aplicada | cierre | planificada |
+| 59-20 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-46 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
+63 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
 
-- **[administrador de condominio](../../docs/glosarios/letra-a.md):** Persona encargada de gestionar el edificio o condominio.
-- **[altura máxima y densidad](../../docs/glosarios/letra-a.md):** Reglas que limitan qué tan alto y con cuántas viviendas se puede construir.
-- **[antejardín](../../docs/glosarios/letra-a.md):** Espacio libre entre la calle y la fachada de la casa.
-- **[anteproyecto de edificación](../../docs/glosarios/letra-a.md):** Primer diseño de una obra que se somete a revisión antes del proyecto definitivo.
-- **[arquitecto proyectista](../../docs/glosarios/letra-a.md):** Profesional que diseña los planos de una obra.
-- **[arrendamiento de inmuebles urbanos](../../docs/glosarios/letra-a.md):** Contrato para usar una casa o departamento a cambio de un pago periódico.
-- **[bien común](../../docs/glosarios/letra-b.md):** Parte de un edificio o condominio que pertenece a todos los dueños.
-- **[bienes fiscales](../../docs/glosarios/letra-b.md):** Bienes del Estado que usa la Administración y que no están a disposición de todos.
-- **[cambio de uso de suelo rural](../../docs/glosarios/letra-c.md):** Autorización para usar un terreno rural en algo que no sea agrícola.
-- **[campamento](../../docs/glosarios/letra-c.md):** Asentamiento informal de viviendas en terrenos sin autorización.
-- **[certificado de informaciones previas](../../docs/glosarios/letra-c.md):** Documento municipal que informa qué se puede construir en un terreno.
-- **[comité de administración](../../docs/glosarios/letra-c.md):** Grupo de copropietarios que supervisa al administrador del edificio.
-- **[constructor](../../docs/glosarios/letra-c.md):** Persona o empresa que ejecuta la obra de construcción.
-- **[contrato a precios unitarios](../../docs/glosarios/letra-c.md):** Contrato de obra en que se paga según la cantidad de trabajo realizado.
-- **[contrato a suma alzada](../../docs/glosarios/letra-c.md):** Contrato de construcción donde el precio total se pacta de antemano, sin importar los cambios en la cantidad exacta de obra.
-- **[copropiedad inmobiliaria](../../docs/glosarios/letra-c.md):** Régimen que regula edificios y condominios con partes comunes y partes privadas.
-- **[derecho de propiedad](../../docs/glosarios/letra-d.md):** El derecho a ser dueño de bienes y a que no se los quiten sin una causa legal y compensación.
-- **[Dirección de Obras Municipales](../../docs/glosarios/letra-d.md):** Es la oficina de la municipalidad que revisa y autoriza las construcciones.
-- **[estado de pago](../../docs/glosarios/letra-e.md):** Cobro parcial de una obra según su avance.
-- **[expropiación](../../docs/glosarios/letra-e.md):** Cuando el Estado toma una propiedad privada por razones de interés público y debe pagar una indemnización.
-- **[gastos comunes](../../docs/glosarios/letra-g.md):** Son los pagos mensuales que hacen los dueños de un edificio para mantener las áreas compartidas.
-- **[inmueble de conservación histórica](../../docs/glosarios/letra-i.md):** Construcción que se protege por su valor histórico o arquitectónico.
-- **[inspección técnica de obra](../../docs/glosarios/letra-i.md):** Revisión independiente de que la obra se construya según lo proyectado.
-- **[límite urbano](../../docs/glosarios/letra-l.md):** Línea que separa la ciudad del campo para efectos de planificación.
-- **[línea oficial](../../docs/glosarios/letra-l.md):** Límite entre el terreno privado y la calle o espacio público.
-- **[loteo](../../docs/glosarios/letra-l.md):** Es dividir un terreno en varios sitios para venderlos, con calles y servicios.
-- **[monumento nacional](../../docs/glosarios/letra-m.md):** Bien histórico, natural o arqueológico protegido por el Estado.
-- **[ocupación de suelo](../../docs/glosarios/letra-o.md):** Parte del terreno que se puede cubrir con construcción.
-- **[ordenanza ambiental municipal](../../docs/glosarios/letra-o.md):** Norma que dicta una municipalidad para proteger el ambiente en su comuna.
-- **[Ordenanza General de Urbanismo y Construcciones](../../docs/glosarios/letra-o.md):** Reglamento detallado que dice cómo se debe construir y urbanizar.
-- **[permiso de edificación](../../docs/glosarios/letra-p.md):** Es la autorización de la municipalidad para construir.
-- **[plan regulador comunal](../../docs/glosarios/letra-p.md):** El plan que define cómo se pueden usar los terrenos de una comuna.
-- **[plan regulador intercomunal](../../docs/glosarios/letra-p.md):** Plan que ordena el uso del suelo de varias comunas que forman una unidad urbana.
-- **[plan regulador metropolitano](../../docs/glosarios/letra-p.md):** Plan que ordena el territorio de una gran área urbana compuesta de varias comunas.
-- **[recepción final](../../docs/glosarios/letra-r.md):** Es la aprobación de la municipalidad que certifica que la obra terminada cumple lo autorizado.
-- **[reglamento de copropiedad](../../docs/glosarios/letra-r.md):** Reglas internas que rigen la convivencia en un edificio o condominio.
-- **[restitución del inmueble arrendado](../../docs/glosarios/letra-r.md):** Devolver la propiedad al dueño cuando termina el arriendo.
-- **[retención de garantía](../../docs/glosarios/letra-r.md):** Parte del pago que el cliente guarda para asegurar la buena calidad de la obra.
-- **[seccional](../../docs/glosarios/letra-s.md):** Plan de detalle para una zona pequeña de una comuna.
-- **[servidumbre de utilidad pública](../../docs/glosarios/letra-s.md):** Restricción que se impone a un terreno por una necesidad colectiva.
-- **[subdivisión predial](../../docs/glosarios/letra-s.md):** Dividir un terreno en terrenos más pequeños.
-- **[subsidio habitacional](../../docs/glosarios/letra-s.md):** Ayuda económica del Estado para comprar, construir o arrendar una vivienda.
-- **[urbanización](../../docs/glosarios/letra-u.md):** Obras de calles, agua, luz y alcantarillado necesarias para que un terreno sea habitable.
-- **[uso de suelo](../../docs/glosarios/letra-u.md):** Para qué actividad está permitido usar un terreno: vivienda, comercio, industria.
-- **[vicios de construcción](../../docs/glosarios/letra-v.md):** Son defectos o fallas en una obra terminada que afectan su calidad o seguridad.
-- **[vivienda social](../../docs/glosarios/letra-v.md):** Casa o departamento de bajo costo para familias con menos recursos.
+- **[aguas subterráneas](../../docs/glosarios/letra-a.md):** Aguas que están bajo la tierra y se sacan con pozos.
+- **[aguas superficiales](../../docs/glosarios/letra-a.md):** Aguas que corren o están sobre la tierra, como ríos y lagos.
+- **[amparo minero](../../docs/glosarios/letra-a.md):** Es el pago o actividad que debe cumplir el dueño de una concesión para no perderla.
+- **[asociación de canalistas](../../docs/glosarios/letra-a.md):** Agrupación de regantes que usan un mismo canal.
+- **[bien nacional de uso público](../../docs/glosarios/letra-b.md):** Es un bien que pertenece a la nación y que todos pueden usar, como calles, plazas o playas.
+- **[catastro público de aguas](../../docs/glosarios/letra-c.md):** Base de datos oficial con información de las aguas y sus derechos.
+- **[cauce](../../docs/glosarios/letra-c.md):** El lugar por donde corre un río o arroyo.
+- **[caudal ecológico](../../docs/glosarios/letra-c.md):** Es la cantidad mínima de agua que debe quedar en un río para que su ecosistema siga vivo.
+- **[cierre de faenas mineras](../../docs/glosarios/letra-c.md):** Es el conjunto de tareas para dejar un lugar seguro y estable cuando una mina termina de operar.
+- **[cliente libre](../../docs/glosarios/letra-c.md):** Consumidor grande que negocia directamente el precio de su electricidad.
+- **[cliente regulado](../../docs/glosarios/letra-c.md):** Consumidor de electricidad que paga una tarifa fijada por la autoridad.
+- **[combustible líquido](../../docs/glosarios/letra-c.md):** Producto como bencina o diésel que se usa para mover motores.
+- **[comunidad de aguas](../../docs/glosarios/letra-c.md):** Grupo de personas que comparten un mismo canal o fuente de agua.
+- **[concesión de exploración](../../docs/glosarios/letra-c.md):** Permiso para buscar minerales en un terreno.
+- **[concesión de explotación](../../docs/glosarios/letra-c.md):** Permiso para extraer y aprovechar los minerales descubiertos.
+- **[concesión eléctrica](../../docs/glosarios/letra-c.md):** Autorización del Estado para instalar y operar líneas u obras eléctricas.
+- **[concesión minera](../../docs/glosarios/letra-c.md):** Es la autorización que da el Estado a una persona para explorar o explotar minerales en un lugar determinado.
+- **[concesión sanitaria](../../docs/glosarios/letra-c.md):** Autorización para que una empresa preste agua potable o alcantarillado en un territorio.
+- **[contrato de opción minero](../../docs/glosarios/letra-c.md):** Acuerdo por el cual una persona se reserva el derecho de comprar una concesión minera dentro de un plazo.
+- **[contrato de suministro eléctrico](../../docs/glosarios/letra-c.md):** Acuerdo por el que una empresa se obliga a entregar electricidad a un cliente.
+- **[contrato especial de operación petrolera](../../docs/glosarios/letra-c.md):** Acuerdo entre el Estado y una empresa para explorar o explotar petróleo.
+- **[cuenca hidrográfica](../../docs/glosarios/letra-c.md):** Territorio cuyas aguas desembocan en un mismo río, lago o mar.
+- **[demanda de mensura](../../docs/glosarios/letra-d.md):** Solicitud para medir y fijar los límites exactos de una concesión minera.
+- **[derecho de aprovechamiento consuntivo](../../docs/glosarios/letra-d.md):** Derecho a usar el agua gastándola, sin devolverla a su cauce.
+- **[derecho de aprovechamiento de aguas](../../docs/glosarios/letra-d.md):** Es el derecho a usar una cantidad de agua de ríos, lagos o napas, sin ser dueño del agua misma.
+- **[derecho de aprovechamiento de ejercicio eventual](../../docs/glosarios/letra-d.md):** Derecho a usar agua solo cuando sobra después de atender a los demás.
+- **[derecho de aprovechamiento de ejercicio permanente](../../docs/glosarios/letra-d.md):** Derecho a usar agua de manera continua, todo el año.
+- **[derecho de aprovechamiento no consuntivo](../../docs/glosarios/letra-d.md):** Derecho a usar el agua y devolverla, como en una central hidroeléctrica.
+- **[Dirección General de Aguas](../../docs/glosarios/letra-d.md):** Es el servicio público que administra y vigila el uso de las aguas del país.
+- **[distribución eléctrica](../../docs/glosarios/letra-d.md):** Entrega de la electricidad a hogares, comercios e industrias.
+- **[dominio minero](../../docs/glosarios/letra-d.md):** Es la idea de que el Estado es dueño de las minas y puede entregar derechos para trabajarlas.
+- **[empresa de servicios sanitarios](../../docs/glosarios/letra-e.md):** Compañía que entrega agua potable y recoge aguas servidas.
+- **[estudio de impacto en la red eléctrica](../../docs/glosarios/letra-e.md):** Análisis que ve cómo afectará un nuevo proyecto de energía al sistema.
+- **[generación eléctrica](../../docs/glosarios/letra-g.md):** Producción de electricidad en centrales, solares, eólicas, hidráulicas u otras.
+- **[glaciar](../../docs/glosarios/letra-g.md):** Gran masa de hielo en las montañas o zonas frías, que guarda agua dulce.
+- **[hidrocarburo](../../docs/glosarios/letra-h.md):** Combustible natural como el petróleo y el gas.
+- **[juicio de oposición minero](../../docs/glosarios/letra-j.md):** Pleito para impugnar una solicitud minera que afecta derechos propios.
+- **[junta de vigilancia](../../docs/glosarios/letra-j.md):** Es la organización de los usuarios de un mismo río que reparte y cuida el agua entre ellos.
+- **[junta de vigilancia (cuenca)](../../docs/glosarios/letra-j.md):** Organización que reparte el agua entre usuarios de un río o sección de él.
+- **[litio](../../docs/glosarios/letra-l.md):** Metal liviano usado en baterías, que genera debate sobre quién debe explotarlo.
+- **[manifestación minera](../../docs/glosarios/letra-m.md):** Aviso que hace quien descubre un mineral para iniciar el trámite de su concesión.
+- **[merced de agua](../../docs/glosarios/letra-m.md):** Antiguo nombre de los permisos para usar agua dados antes del código vigente.
+- **[mina](../../docs/glosarios/letra-m.md):** Lugar de donde se extraen minerales.
+- **[net billing](../../docs/glosarios/letra-n.md):** Sistema para que un hogar con paneles solares venda a la red la energía que le sobra.
+- **[pasivo ambiental minero](../../docs/glosarios/letra-p.md):** Es el daño o riesgo que una mina abandonada deja en el ambiente.
+- **[patente minera](../../docs/glosarios/letra-p.md):** Pago anual que debe hacer el dueño de una concesión para mantenerla.
+- **[pequeña minería](../../docs/glosarios/letra-p.md):** Es la minería hecha por productores de menor tamaño, con apoyo especial del Estado.
+- **[pertenencia minera](../../docs/glosarios/letra-p.md):** Es el terreno concreto sobre el que se tiene el derecho a explotar una mina.
+- **[regalía minera](../../docs/glosarios/letra-r.md):** Pago adicional que una empresa minera hace al Estado por explotar recursos que pertenecen a todos.
+- **[registro de propiedad de aguas](../../docs/glosarios/letra-r.md):** Libro público donde se anotan los derechos de agua y sus traspasos.
+- **[regularización de derechos de agua](../../docs/glosarios/letra-r.md):** Trámite para formalizar el uso de agua que se venía haciendo sin papeles al día.
+- **[relave](../../docs/glosarios/letra-r.md):** Residuo líquido o pastoso que queda tras procesar el mineral.
+- **[riego](../../docs/glosarios/letra-r.md):** Aportar agua a los cultivos de forma artificial.
+- **[sentencia constitutiva de concesión minera](../../docs/glosarios/letra-s.md):** Resolución del juez que crea la concesión minera.
+- **[sequía](../../docs/glosarios/letra-s.md):** Período largo con mucha menos agua de la normal.
+- **[servicio sanitario](../../docs/glosarios/letra-s.md):** Es el servicio de agua potable, alcantarillado y tratamiento de aguas servidas.
+- **[servidumbre de acueducto](../../docs/glosarios/letra-s.md):** Derecho a hacer pasar agua por un terreno ajeno.
+- **[servidumbre eléctrica](../../docs/glosarios/letra-s.md):** Derecho a pasar líneas o instalar torres eléctricas en terrenos ajenos.
+- **[servidumbre minera](../../docs/glosarios/letra-s.md):** Es el derecho a usar terrenos vecinos para poder trabajar una mina.
+- **[sustancia concesible](../../docs/glosarios/letra-s.md):** Mineral que cualquier persona puede pedir permiso para explotar.
+- **[tarifa de servicios sanitarios](../../docs/glosarios/letra-t.md):** Precio regulado que se cobra por el agua potable y alcantarillado.
+- **[transmisión eléctrica](../../docs/glosarios/letra-t.md):** Transporte de electricidad en alta tensión desde las centrales hacia las ciudades.
+- **[zona de escasez hídrica](../../docs/glosarios/letra-z.md):** Territorio donde se declara que falta agua y se permiten medidas especiales.
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 59-15. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 59-16, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 59-18. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 59-19, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Ambiental](../../rutas/ambiental.md)
-- [Notarial y registral](../../rutas/notarial.md)
-- [Emergencias y protección civil](../../rutas/emergencias-proteccion-civil.md)
-- [Abogado municipal](../../rutas/abogado-municipal.md)
-- [Juez de policía local](../../rutas/juez-policia-local.md)
+- [Pueblos indígenas y derechos de grupos](../../rutas/pueblos-indigenas.md)
+- [Recursos naturales, pesca y mar](../../rutas/recursos-naturales-pesca.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

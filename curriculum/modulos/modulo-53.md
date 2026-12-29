@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 53 · Contabilidad, finanzas y peritaje económico
+# Módulo 53 · Litigación tributaria y aduanera
 
-**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
+**Integral Legal Studies Program · 96 módulos · 2.059 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.059-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-96-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -22,75 +22,75 @@
 
 ## 🎯 Objetivo
 
-Leer información financiera y emplear herramientas económicas en la práctica jurídica y pericial.
+Dominar los procedimientos de reclamación y defensa en materia tributaria y aduanera.
 
 ## 📖 De qué trata
 
-Entrega el lenguaje numérico que un abogado necesita: contabilidad, estados financieros, indicadores, valor del dinero en el tiempo, valoración de empresas y peritajes económicos. Se enseña desde cero, con ejemplos ficticios.
+Estudia cómo se discuten los conflictos entre el Estado y el contribuyente: auditorías, reclamaciones, tribunales tributarios y aduaneros, prueba, recursos y cobro. Incluye derecho aduanero y las audiencias y diligencias propias.
 
-Este módulo enseña el idioma de los números, pensado para quienes vienen del Derecho. La primera parte presenta la contabilidad desde cero: qué principios la rigen, cómo se lee un balance general, qué muestra un estado de resultados, qué cuenta el flujo de efectivo y cómo se compone el patrimonio. Sigue el análisis de estados financieros con indicadores, y la auditoría externa y el control interno, que son las formas de comprobar que esos estados dicen la verdad.
+Este módulo trata de las discusiones entre el contribuyente y el Estado. Empieza por la auditoría: cómo se fiscaliza, qué derechos tiene la persona o empresa fiscalizada y cómo se prepara. Sigue con el procedimiento general de reclamaciones, la competencia de los Tribunales Tributarios y Aduaneros, la prueba y la sentencia, los recursos y el cobro ejecutivo de obligaciones tributarias.
 
-La segunda parte trae las herramientas de la economía financiera: valor del dinero en el tiempo, valoración de empresas y activos, costo de capital y estructura de financiamiento. Son ideas que se usan a diario en negociaciones, en litigios y en operaciones de compra y venta.
+La segunda parte entra al derecho aduanero: potestad aduanera, régimen de importación, valoración, clasificación y origen de las mercancías, infracciones y procedimiento. Se estudia cómo una disputa por el valor o la clasificación de un producto FICTICIO se discute ante la autoridad.
 
-La tercera parte lleva todo a la práctica pericial: cálculo de daños y lucro cesante, peritaje contable y económico, contenido y valoración de un informe pericial y detección de fraudes mediante análisis forense financiero.
+La tercera parte se dedica a la práctica: audiencias de conciliación, prueba y vista; diligencias probatorias y de fiscalización; acciones constitucionales para defender al contribuyente. El módulo no repite los impuestos, sino que enseña a analizar y a cuestionar decisiones sobre ellos.
 
-Todo se enseña con ejemplos FICTICIOS pequeños: una panadería, una consultora, un taller. La meta no es calcular como un contador, sino entender qué dice un informe, qué preguntas hacerle a un perito y cómo detectar un supuesto débil.
+El lector aprende a leer una liquidación, a reclamarla en tiempo y forma y a preparar una audiencia con documentos y peritos.
 
 ![Recorrido de las clases del módulo 53](../../assets/modulos/modulo-53-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-El módulo tiene un solo prerrequisito, Sociedades y gobierno corporativo, porque los estados financieros son los documentos de una sociedad y su lectura exige saber qué es el capital, una utilidad o un dividendo. Es el puente entre el Derecho de empresa y los módulos que usan números.
+Este módulo requiere Procesal civil y Derecho tributario. Del primero toma las reglas de proceso, de prueba y de recursos; del segundo, los impuestos que se discuten. Por eso viene después de ambos y cierra el recorrido tributario del bloque.
 
-Se conecta con Derecho tributario, que parte de la renta y los ingresos; con Litigación tributaria y aduanera, donde la prueba es muchas veces contable; con Banca, mercado de valores y fintech, por el análisis de riesgo; con Insolvencia, reorganización y cobranza, por la lectura de la situación del deudor; y con Delitos económicos, por el fraude. También sirve al módulo de Estadística, probabilidad y razonamiento cuantitativo en la prueba y al de Teoría y estrategia de la prueba.
+Se conecta con Contabilidad, finanzas y peritaje económico, que aporta la lectura de balances y los informes periciales útiles en reclamaciones; con Delitos económicos y compliance, por los delitos tributarios y aduaneros; con Comercio internacional, inversión y arbitraje internacional, en el área aduanera; y con Derecho administrativo sancionador, porque las infracciones aduaneras y tributarias son sanciones administrativas.
 
-Dentro de su bloque aporta la base numérica que luego usan Banca, Seguros y Libre competencia, cuando se discuten riesgos, primas y precios.
+Es el módulo de litigio de la ruta tributaria: transforma el conocimiento teórico en un análisis con plazos y prueba.
 
 ## 🧰 Antes de empezar
 
-No se necesita saber matemática avanzada: bastan las cuatro operaciones y porcentajes. Se recomienda tener una calculadora a mano. Si los números te intimidan, avanza lento y repite cada ejemplo FICTICIO cambiando una cifra.
+Conviene recordar los conceptos de demanda, contestación, prueba y recurso del proceso civil. No hace falta conocer aduanas. Tener a mano un ejemplo FICTICIO de liquidación o de infracción ayuda a seguir cada etapa.
 
-Un hábito que rinde: ante cualquier cifra, pregunta qué mide, de qué período es y quién la preparó. Las normas contables y de auditoría se consultan en las fuentes oficiales; el módulo explica su lógica, no entrega fórmulas para cualquier caso. Una IA puede equivocarse al calcular: siempre se recalcula.
+Un recurso práctico es llevar un calendario FICTICIO de plazos para cada etapa del reclamo y recordar que los plazos reales se verifican en la norma vigente: en materia tributaria un plazo vencido puede cerrar la puerta. Las tasas y criterios se consultan en el sitio del Servicio de Impuestos Internos y de Aduanas.
 
 ## 🔎 Clase por clase
 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-53-01"></a>
-- **53-01 · Principios contables y normas de información financiera** — Explica qué son las normas contables y por qué las empresas las usan para presentar su información de forma comparable.  
-  <sub>[← 52-15](modulo-52.md#clase-52-15) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-02 →](#clase-53-02)</sub>
+- **53-01 · Fiscalización y proceso de auditoría tributaria** — Explica cómo se desarrolla una auditoría, qué antecedentes se piden y qué derechos tiene la persona fiscalizada.  
+  <sub>[← 52-26](modulo-52.md#clase-52-26) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-02 →](#clase-53-02)</sub>
 <a id="clase-53-02"></a>
-- **53-02 · Balance general y estado de resultados** — Enseña a leer los dos informes principales de una empresa: el balance, que muestra lo que tiene y debe, y el estado de resultados, que muestra lo que ganó o perdió.  
+- **53-02 · Procedimiento general de reclamaciones tributarias** — Describe las etapas del reclamo ante los tribunales tributarios, desde la presentación hasta la sentencia.  
   <sub>[← 53-01](#clase-53-01) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-03 →](#clase-53-03)</sub>
 <a id="clase-53-03"></a>
-- **53-03 · Flujo de efectivo y patrimonio** — Explica cómo entra y sale el dinero de la empresa y qué representa el patrimonio en sus estados financieros.  
+- **53-03 · Tribunales Tributarios y Aduaneros: competencia** — Explica qué tribunales conocen los asuntos tributarios y aduaneros y qué materias son de su competencia.  
   <sub>[← 53-02](#clase-53-02) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-04 →](#clase-53-04)</sub>
 <a id="clase-53-04"></a>
-- **53-04 · Análisis de estados financieros e indicadores** — Presenta indicadores simples y cómo se interpretan sin sacar conclusiones apresuradas de una sola cifra.  
+- **53-04 · Prueba y sentencia en materia tributaria** — Enseña cómo se prueba una posición en este ámbito, con documentos y peritajes, y cómo se estructura la sentencia.  
   <sub>[← 53-03](#clase-53-03) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-05 →](#clase-53-05)</sub>
 <a id="clase-53-05"></a>
-- **53-05 · Auditoría externa y control interno** — Describe cómo una persona independiente revisa la información financiera y para qué sirve el control interno de la empresa.  
+- **53-05 · Recursos contra resoluciones tributarias** — Presenta los recursos disponibles contra las decisiones en esta materia y cuándo procede cada uno.  
   <sub>[← 53-04](#clase-53-04) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-06 →](#clase-53-06)</sub>
 <a id="clase-53-06"></a>
-- **53-06 · Valor del dinero en el tiempo** — Explica por qué una suma recibida hoy vale distinto que la misma suma recibida más adelante, con un ejemplo numérico ficticio.  
+- **53-06 · Procedimiento de cobro ejecutivo de obligaciones tributarias** — Describe cómo se cobra una deuda tributaria y qué defensas tiene el contribuyente en esa etapa.  
   <sub>[← 53-05](#clase-53-05) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-07 →](#clase-53-07)</sub>
 <a id="clase-53-07"></a>
-- **53-07 · Valoración de empresas y de activos** — Presenta métodos para fijar el valor de una empresa o de un bien y qué supuestos hay detrás de cada uno.  
+- **53-07 · Derecho aduanero: potestad y régimen de importación** — Explica las facultades del servicio de aduanas y cómo funciona el régimen de importación de mercancías.  
   <sub>[← 53-06](#clase-53-06) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-08 →](#clase-53-08)</sub>
 <a id="clase-53-08"></a>
-- **53-08 · Costo de capital y estructura de financiamiento** — Explica cuánto cuesta financiarse y cómo se combinan deuda y capital propio al decidir cómo pagar un proyecto.  
+- **53-08 · Valoración, clasificación y origen de las mercancías** — Enseña cómo se determinan el valor, la clasificación y el origen de una mercancía y por qué cambian el impuesto a pagar.  
   <sub>[← 53-07](#clase-53-07) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-09 →](#clase-53-09)</sub>
 <a id="clase-53-09"></a>
-- **53-09 · Cálculo de daños y lucro cesante** — Enseña cómo se calculan los daños y las ganancias dejadas de percibir en un juicio y qué datos se necesitan para hacerlo.  
+- **53-09 · Infracciones aduaneras y procedimiento** — Explica qué conductas son infracciones aduaneras y cómo se tramita su sanción, distinta del procedimiento tributario.  
   <sub>[← 53-08](#clase-53-08) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-10 →](#clase-53-10)</sub>
 <a id="clase-53-10"></a>
-- **53-10 · Peritaje contable y económico en juicio** — Describe el rol de la persona perita en juicio y cómo se presenta su trabajo ante el tribunal.  
+- **53-10 · Defensa del contribuyente y acciones constitucionales** — Presenta las vías constitucionales y administrativas de defensa de quien enfrenta una decisión tributaria, y sus requisitos propios.  
   <sub>[← 53-09](#clase-53-09) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-11 →](#clase-53-11)</sub>
 <a id="clase-53-11"></a>
-- **53-11 · Informe pericial: contenido y valoración probatoria** — Explica qué debe contener un informe pericial y cómo lo valora un tribunal frente a las demás pruebas.  
+- **53-11 · Audiencias ante los Tribunales Tributarios y Aduaneros: conciliación, prueba y vista** — Explica qué ocurre en las audiencias, incluidas la conciliación, la presentación de la prueba y la vista de la causa.  
   <sub>[← 53-10](#clase-53-10) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-12 →](#clase-53-12)</sub>
 <a id="clase-53-12"></a>
-- **53-12 · Detección de fraudes y análisis forense financiero** — Presenta señales de alerta de fraude financiero y métodos para analizarlas con cuidado, sin acusar sin pruebas.  
+- **53-12 · Diligencias probatorias y de fiscalización en materia tributaria y aduanera** — Describe cómo se llevan a cabo las diligencias de prueba y de fiscalización cuando se discute un asunto tributario o aduanero.  
   <sub>[← 53-11](#clase-53-11) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-13 →](#clase-53-13)</sub>
 <a id="clase-53-13"></a>
 - **53-13 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
@@ -104,52 +104,52 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 
 ## 💡 Conceptos clave
 
-### Balance y estado de resultados
+### Fiscalización y derecho a defensa
 
-El balance es una foto de lo que la empresa tiene y debe en un día; el estado de resultados es una película de lo que ganó o perdió en un período. Juntos muestran si una empresa FICTICIA es sólida y si es rentable.
+La auditoría es una facultad de control con límites. El contribuyente puede aportar antecedentes y debe conocer lo que se le imputa antes de que se liquide un impuesto.
 
-### Flujo de efectivo
+### Reclamación tributaria
 
-Una empresa puede tener utilidades y no tener dinero para pagar. El flujo de efectivo muestra la caja real, y por eso es clave para ver si podrá cumplir sus obligaciones.
+Es el procedimiento ante los tribunales especializados para impugnar una liquidación o una resolución. Tiene plazos fatales: una buena defensa tardía es una defensa perdida.
 
-### Valor del dinero en el tiempo
+### Prueba en materia tributaria
 
-Un peso hoy vale más que uno mañana, porque puede invertirse. Este principio sirve para valorar empresas, calcular indemnizaciones y comparar ofertas con pagos en cuotas.
+Contratos, facturas, registros contables y peritajes sostienen la posición del contribuyente. La coherencia documental pesa más que un buen discurso.
 
-### Lucro cesante y daño emergente
+### Valoración, clasificación y origen aduaneros
 
-El daño emergente es lo que se perdió; el lucro cesante es lo que se dejó de ganar. Calcular el segundo exige un supuesto razonable y evidencia, no solo una cifra.
+Son los tres pilares de la discusión aduanera: cuánto vale la mercancía, en qué categoría se clasifica y de dónde proviene. Un cambio en cualquiera altera el impuesto a pagar.
 
-### Informe pericial
+### Defensa constitucional
 
-Un buen informe explica método, supuestos, datos y límites. Debe poder ser examinado y discutido. Un informe FICTICIO que oculta sus supuestos es fácil de cuestionar.
+Cuando existe una vulneración clara de derechos, hay acciones constitucionales como vía complementaria, sujetas a sus propios requisitos.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que utilidad significa dinero disponible. | La utilidad es contable; el dinero disponible se ve en el flujo de efectivo. |
-| Usar un indicador aislado para concluir. | Los indicadores se leen en conjunto y comparados en el tiempo o con otras empresas. |
-| Pensar que auditoría garantiza que no hay fraude. | Reduce el riesgo, pero no lo elimina. |
-| Calcular daños sin explicar supuestos. | El tribunal valora el razonamiento, no solo el resultado. |
-| Confiar ciegamente en números de una IA. | Siempre se recalculan con datos verificables. |
-| Olvidar la tasa de descuento al valorar. | Cambiarla altera mucho el resultado; debe justificarse. |
+| Creer que se puede reclamar sin límite de tiempo. | Los plazos son estrictos y se verifican en la norma vigente. |
+| Confundir reclamación con recurso. | La reclamación abre el juicio ante el tribunal tributario; los recursos impugnan sus resoluciones. |
+| Pensar que una factura sola prueba la operación. | Se acompañan documentos y se explica la realidad económica. |
+| Asumir que las infracciones aduaneras siguen el mismo procedimiento que las tributarias. | Tienen reglas propias. |
+| Dar por segura una interpretación administrativa sin comprobar su vigencia. | Los criterios se consultan en el sitio oficial. |
+| Descuidar el cobro ejecutivo. | Una deuda firme puede cobrarse con embargo y otras medidas; la defensa debe prever esa etapa. |
 
 ## ✅ Al terminar podrás
 
-- Podrás leer un balance y un estado de resultados FICTICIOS y explicar qué muestran.
-- Podrás interpretar el flujo de efectivo y el patrimonio.
-- Podrás calcular y comentar indicadores financieros básicos.
-- Podrás explicar el rol de la auditoría externa y del control interno.
-- Podrás aplicar el valor del dinero en el tiempo a un caso simple.
-- Podrás cuestionar un cálculo de daños y lucro cesante con preguntas precisas.
-- Podrás detectar señales de alerta de fraude financiero en un caso FICTICIO.
+- Podrás explicar cómo se desarrolla una auditoría tributaria y qué derechos tiene el fiscalizado.
+- Podrás elegir y plantear una reclamación ante los tribunales tributarios y aduaneros.
+- Podrás organizar la prueba de un caso FICTICIO de liquidación.
+- Podrás describir los recursos y el cobro ejecutivo.
+- Podrás explicar los pilares del derecho aduanero: valoración, clasificación y origen.
+- Podrás preparar una audiencia de conciliación, prueba y vista.
+- Podrás identificar cuándo corresponde una acción constitucional.
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia en el orden del módulo y resuelve a mano un ejemplo después de cada clase: arma un balance de una empresa FICTICIA, calcula dos indicadores y compáralos entre dos años. Para valoración y daños, repite los cálculos cambiando un supuesto y mira cómo varía el resultado.
+Estudia por línea de tiempo: fiscalización, reclamo, prueba, sentencia, recursos, cobro. Luego haz el mismo recorrido con aduanas. Para cada etapa arma un cuadro de plazos, documentos y riesgos, con el aviso de que los plazos reales se verifican.
 
-En el laboratorio adversarial recibirás un informe pericial FICTICIO con un supuesto escondido y una suma mal hecha: tu tarea es encontrar ambas fallas y redactar las preguntas que le harías al perito. Antes de resolver la evaluación aplicada y la integración, recalcula cada cifra con calculadora, porque una IA puede equivocarse al sumar o al descontar y nunca es fuente.
+En el laboratorio adversarial analiza expedientes FICTICIOS con errores sembrados: un reclamo fuera de plazo, una prueba incompleta, una infracción aduanera tramitada como si fuera tributaria. Contrasta con la fuente los criterios administrativos que te resuma una IA. Resuelve la evaluación aplicada y la integración con un caso FICTICIO de importación.
 
 ## 🏛️ Fuentes del módulo
 
@@ -157,10 +157,12 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas sobre contabilidad, auditoría y prueba pericial, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta. |
-| [Comisión para el Mercado Financiero](https://www.cmfchile.cl) | Información financiera que entregan las sociedades supervisadas y normas de información al mercado. |
-| [Servicio de Impuestos Internos](https://www.sii.cl) | Registros y documentos contables con efectos tributarios. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones donde los tribunales examinan peritajes e informes contables, que se citan con tribunal, rol y fecha. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de el Código Tributario, la normativa aduanera y las normas de procedimiento, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Servicio de Impuestos Internos](https://www.sii.cl) | Circulares, procedimientos de fiscalización y cobro. |
+| [Servicio Nacional de Aduanas](https://www.aduana.cl) | Régimen de importación, valoración y clasificación. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias que resuelven reclamaciones y recursos tributarios, para ubicar tribunal, rol y fecha de los casos que se estudian. |
+| [Tesorería General de la República](https://www.tgr.cl) | Cobro de deudas tributarias y convenios de pago, para la clase de cobro ejecutivo. |
+| [Tribunal Constitucional](https://www.tcchile.cl) | Decisiones sobre acciones constitucionales, para la clase de defensa del contribuyente. |
 
 ## 🔗 Dónde encaja
 
@@ -168,7 +170,8 @@ Este módulo pertenece al [bloque E](../bloques/E/README.md), que explica el lug
 
 ## 🧩 Prerrequisitos
 
-- [Módulo 47 · Sociedades y gobierno corporativo](modulo-47.md)
+- [Módulo 27 · Procesal civil: teoría general y juicio ordinario](modulo-27.md)
+- [Módulo 52 · Derecho tributario](modulo-52.md)
 
 ## 📚 Clases
 
@@ -176,58 +179,49 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 53-01 | Principios contables y normas de información financiera | contenido | planificada |
-| 53-02 | Balance general y estado de resultados | contenido | planificada |
-| 53-03 | Flujo de efectivo y patrimonio | contenido | planificada |
-| 53-04 | Análisis de estados financieros e indicadores | contenido | planificada |
-| 53-05 | Auditoría externa y control interno | contenido | planificada |
-| 53-06 | Valor del dinero en el tiempo | contenido | planificada |
-| 53-07 | Valoración de empresas y de activos | contenido | planificada |
-| 53-08 | Costo de capital y estructura de financiamiento | contenido | planificada |
-| 53-09 | Cálculo de daños y lucro cesante | contenido | planificada |
-| 53-10 | Peritaje contable y económico en juicio | contenido | planificada |
-| 53-11 | Informe pericial: contenido y valoración probatoria | contenido | planificada |
-| 53-12 | Detección de fraudes y análisis forense financiero | contenido | planificada |
+| 53-01 | Fiscalización y proceso de auditoría tributaria | contenido | planificada |
+| 53-02 | Procedimiento general de reclamaciones tributarias | contenido | planificada |
+| 53-03 | Tribunales Tributarios y Aduaneros: competencia | contenido | planificada |
+| 53-04 | Prueba y sentencia en materia tributaria | contenido | planificada |
+| 53-05 | Recursos contra resoluciones tributarias | contenido | planificada |
+| 53-06 | Procedimiento de cobro ejecutivo de obligaciones tributarias | contenido | planificada |
+| 53-07 | Derecho aduanero: potestad y régimen de importación | contenido | planificada |
+| 53-08 | Valoración, clasificación y origen de las mercancías | contenido | planificada |
+| 53-09 | Infracciones aduaneras y procedimiento | contenido | planificada |
+| 53-10 | Defensa del contribuyente y acciones constitucionales | contenido | planificada |
+| 53-11 | Audiencias ante los Tribunales Tributarios y Aduaneros: conciliación, prueba y vista | contenido | planificada |
+| 53-12 | Diligencias probatorias y de fiscalización en materia tributaria y aduanera | contenido | planificada |
 | 53-13 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
 | 53-14 | Evaluación aplicada | cierre | planificada |
 | 53-15 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
-32 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
+23 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
 
-- **[activo](../../docs/glosarios/letra-a.md):** Todo lo que una empresa posee y tiene valor, como dinero, bienes y derechos.
-- **[amortización](../../docs/glosarios/letra-a.md):** Reducción gradual de una deuda con pagos, o reparto del costo de un bien intangible en el tiempo.
-- **[análisis forense financiero](../../docs/glosarios/letra-a.md):** Rastreo de movimientos de dinero para descubrir fraudes o pérdidas, usable como prueba.
-- **[apalancamiento financiero](../../docs/glosarios/letra-a.md):** Uso de deuda para financiar un negocio y aumentar lo que podría ganar, a costa de más riesgo.
-- **[auditoría externa](../../docs/glosarios/letra-a.md):** Revisión independiente de las cuentas de una empresa.
-- **[auditoría interna](../../docs/glosarios/letra-a.md):** Revisión que una empresa hace de sus propios procesos para detectar fallas.
-- **[balance general](../../docs/glosarios/letra-b.md):** Foto de lo que tiene y lo que debe una empresa en un momento dado.
-- **[contabilidad tributaria](../../docs/glosarios/letra-c.md):** Registros de la empresa que sirven para calcular y justificar los impuestos que paga.
-- **[control interno](../../docs/glosarios/letra-c.md):** Procedimientos de una empresa para evitar errores y fraudes y cuidar sus recursos.
-- **[costo de capital](../../docs/glosarios/letra-c.md):** Lo que le cuesta a una empresa financiarse con deuda o con aportes de sus dueños.
-- **[depreciación](../../docs/glosarios/letra-d.md):** Pérdida de valor de un bien físico por el uso o el paso del tiempo.
-- **[estado de resultados](../../docs/glosarios/letra-e.md):** Documento que muestra cuánto ganó o perdió una empresa en un período.
-- **[estados financieros](../../docs/glosarios/letra-e.md):** Informes que muestran la situación y los resultados de una empresa.
-- **[flujo de caja descontado](../../docs/glosarios/letra-f.md):** Método para valorar un negocio sumando el valor actual de lo que se espera que genere.
-- **[flujo de efectivo](../../docs/glosarios/letra-f.md):** Registro de cuánto dinero entró y salió de una empresa en un período.
-- **[fraude contable](../../docs/glosarios/letra-f.md):** Falsear los registros de una empresa para engañar sobre su situación real.
-- **[indicador financiero](../../docs/glosarios/letra-i.md):** Cifra calculada con los estados financieros para entender cómo anda una empresa.
-- **[interés compuesto](../../docs/glosarios/letra-i.md):** Interés que se calcula sobre el capital más los intereses ya acumulados.
-- **[liquidez](../../docs/glosarios/letra-l.md):** Facilidad con que una empresa puede pagar sus deudas de corto plazo.
-- **[lucro cesante](../../docs/glosarios/letra-l.md):** La ganancia que alguien dejó de recibir por culpa de un daño.
-- **[normas internacionales de información financiera](../../docs/glosarios/letra-n.md):** Reglas contables comunes que usan muchos países para que los estados financieros sean comparables.
-- **[opinión de auditoría](../../docs/glosarios/letra-o.md):** Conclusión final del auditor sobre si los estados financieros son confiables.
-- **[pasivo](../../docs/glosarios/letra-p.md):** Todas las deudas y obligaciones que una empresa debe pagar.
-- **[patrimonio contable](../../docs/glosarios/letra-p.md):** Lo que realmente le queda a los dueños de la empresa después de pagar todas sus deudas.
-- **[peritaje contable](../../docs/glosarios/letra-p.md):** Informe de un experto en contabilidad que ayuda al juez a entender cuentas y cifras.
-- **[provisión](../../docs/glosarios/letra-p.md):** Dinero que la empresa aparta en sus cuentas por una deuda probable pero aún incierta.
-- **[rastreo de fondos](../../docs/glosarios/letra-r.md):** Seguimiento del camino que sigue el dinero entre cuentas para saber de dónde viene y a dónde fue.
-- **[solvencia](../../docs/glosarios/letra-s.md):** Capacidad de una empresa para pagar todas sus deudas a largo plazo.
-- **[tasa de descuento](../../docs/glosarios/letra-t.md):** Porcentaje usado para calcular cuánto vale hoy un dinero que se recibirá en el futuro.
-- **[utilidad](../../docs/glosarios/letra-u.md):** Ganancia que queda a una empresa después de restar todos sus costos y gastos.
-- **[valor actual](../../docs/glosarios/letra-v.md):** Lo que vale hoy una suma de dinero que se recibirá más adelante.
-- **[valor del dinero en el tiempo](../../docs/glosarios/letra-v.md):** Una suma hoy vale más que la misma suma en el futuro.
+- **[aduana](../../docs/glosarios/letra-a.md):** Servicio público que controla lo que entra y sale del país y cobra los derechos correspondientes.
+- **[arancel aduanero](../../docs/glosarios/letra-a.md):** Tabla de porcentajes de impuesto que se cobran a los productos importados.
+- **[citación tributaria](../../docs/glosarios/letra-c.md):** Aviso del Fisco que pide a un contribuyente aclarar o probar información de su declaración.
+- **[clasificación arancelaria](../../docs/glosarios/letra-c.md):** Asignar a cada producto importado un código para saber qué arancel le corresponde.
+- **[cobro ejecutivo tributario](../../docs/glosarios/letra-c.md):** Procedimiento con que la Tesorería cobra por la vía forzada los impuestos que no se pagaron.
+- **[declaración de ingreso](../../docs/glosarios/letra-d.md):** Documento que presenta el importador a la Aduana para declarar las mercancías que traen.
+- **[derechos de aduana](../../docs/glosarios/letra-d.md):** Impuesto que se paga al hacer entrar productos desde el extranjero.
+- **[despachador de aduanas](../../docs/glosarios/letra-d.md):** Profesional autorizado que tramita ante la Aduana la entrada o salida de mercancías.
+- **[exportación](../../docs/glosarios/letra-e.md):** Venta de bienes o servicios al extranjero.
+- **[giro de impuestos](../../docs/glosarios/letra-g.md):** Cobro formal que el Fisco emite cuando determina que se debe un impuesto.
+- **[importación](../../docs/glosarios/letra-i.md):** Entrada de productos del extranjero para consumo o uso dentro del país.
+- **[impuesto adicional](../../docs/glosarios/letra-i.md):** Impuesto que paga quien no vive ni tiene domicilio en Chile por rentas obtenidas en el país.
+- **[liquidación de impuestos](../../docs/glosarios/letra-l.md):** Cálculo que hace el Fisco de cuánto debe pagar un contribuyente tras revisar sus datos.
+- **[origen de las mercancías](../../docs/glosarios/letra-o.md):** País donde se produjo un bien, relevante para pagar menos arancel si hay un tratado.
+- **[prescripción tributaria](../../docs/glosarios/letra-p.md):** Pérdida del derecho del Fisco de cobrar o del contribuyente de pedir por el paso del tiempo.
+- **[querella por delito tributario](../../docs/glosarios/letra-q.md):** Acción penal que el Fisco presenta contra quien cometió un delito de impuestos.
+- **[reclamación tributaria](../../docs/glosarios/letra-r.md):** Demanda para discutir ante un tribunal una liquidación o cobro del Fisco.
+- **[recurso de apelación tributario](../../docs/glosarios/letra-r.md):** Petición de que un tribunal superior revise lo resuelto por el tribunal tributario.
+- **[recurso de protección tributario](../../docs/glosarios/letra-r.md):** Acción que se usa en casos excepcionales para pedir a una Corte que ampare derechos afectados por el Fisco.
+- **[Tesorería General de la República](../../docs/glosarios/letra-t.md):** Organismo del Estado que recauda impuestos y cobra las deudas con el Fisco.
+- **[Tribunal Tributario y Aduanero](../../docs/glosarios/letra-t.md):** Tribunal que resuelve los desacuerdos entre contribuyentes y el Fisco o la Aduana.
+- **[valor aduanero](../../docs/glosarios/letra-v.md):** Precio con que la Aduana mide un producto importado para cobrar los derechos.
+- **[zona franca](../../docs/glosarios/letra-z.md):** Área del país donde las mercancías pueden entrar sin pagar ciertos impuestos mientras estén allí.
 
 ## 🧪 Práctica y cierre
 
@@ -237,12 +231,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Corporativo y M&A](../../rutas/corporativo.md)
-- [Compliance y derecho penal económico](../../rutas/compliance.md)
 - [Tributario](../../rutas/tributario.md)
-- [Perito judicial](../../rutas/perito.md)
-- [Abogado interno de empresa](../../rutas/abogado-in-house.md)
-- [Liquidador, veedor y asesor concursal](../../rutas/liquidador-concursal.md)
+- [Abogado del Estado y defensa fiscal](../../rutas/abogado-del-estado.md)
 
 ## ✅ Antes de dar por estudiada una clase
 
